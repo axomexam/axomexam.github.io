@@ -1,0 +1,167 @@
+{
+  "batch": 235,
+  "file": "data/mock-test/gk/art-culture/set-10.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Monuments and art forms were checked one by one against their own articles; the two list-type questions (Kumbh Mela, Char Dham) were checked against the list articles.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 3,
+    "no_source_found": 0,
+    "corrected": 1,
+    "contested": 0,
+    "note": "One question rested on a claim no article makes: a Kandyan influence on the Rang Ghar. The article describes an Ahom long-boat roof and Ahom architecture, so the question now asks for the roof shape. Everything else held up, including all the art-form and monument locations. The file's real defect was that all 25 explanations restated their answers, and its serialization was non-canonical."
+  },
+  "corrected": [
+    {
+      "q": 22,
+      "was": "\"The Kandyan influence is seen in the architecture of the Rang Ghar\"",
+      "now": "\"The roof of the Rang Ghar is shaped like what?\" with the answer an inverted royal Ahom long boat",
+      "why": "The Rang Ghar article gives the roof as \"shaped like an inverted royal Ahom long boat\" and the style as Ahom Architecture. It never mentions Kandyan (Sri Lankan) influence, so the premise was invented; the question now asks the sourced fact.",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    },
+    {
+      "q": 22,
+      "was": "Options were Taj Mahal, Qutub Minar, Konark Temple",
+      "now": "Options now describe roof shapes",
+      "why": "Once the stem changed, the four monument options had to become roof shapes: an inverted royal Ahom long boat, a stupa dome, a Mughal onion dome and a Dravidian gopuram.",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Agra",
+      "note": "\"The Taj Mahal ... is an ivory-white marble mausoleum on the south bank of the Yamuna river in the Indian city of Agra\"",
+      "source": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    },
+    {
+      "q": 1,
+      "answer": "Shah Jahan",
+      "note": "The Taj Mahal was commissioned by Shah Jahan in 1632 as the tomb of Mumtaz Mahal",
+      "source": "https://en.wikipedia.org/wiki/Taj_Mahal"
+    },
+    {
+      "q": 2,
+      "answer": "Delhi",
+      "note": "\"The Qutb Minar ... is a minaret and victory tower that forms part of the Qutb complex, on the south side of Delhi\"",
+      "source": "https://en.wikipedia.org/wiki/Qutb_Minar"
+    },
+    {
+      "q": 3,
+      "answer": "Odisha",
+      "note": "The Sun Temple at Konark is a 13th-century temple in Odisha, built as a chariot for Surya",
+      "source": "https://en.wikipedia.org/wiki/Konark_Sun_Temple"
+    },
+    {
+      "q": 4,
+      "answer": "Madhya Pradesh",
+      "note": "The Khajuraho group of monuments is in Chhatarpur district, Madhya Pradesh, built by the Chandela dynasty in Nagara style",
+      "source": "https://en.wikipedia.org/wiki/Khajuraho"
+    },
+    {
+      "q": 5,
+      "answer": "Maharashtra",
+      "note": "Ajanta is a Buddhist cave complex in Aurangabad district, Maharashtra; Ellora carries Buddhist, Hindu and Jain caves",
+      "source": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+    },
+    {
+      "q": 6,
+      "answer": "Vijayanagara Empire",
+      "note": "\"Hampi was the capital of the Vijayanagara (Karnata) Empire from 1336 to 1565\"",
+      "source": "https://en.wikipedia.org/wiki/Hampi"
+    },
+    {
+      "q": 7,
+      "answer": "Tamil Nadu",
+      "note": "Mamallapuram is in Chengalpattu district, Tamil Nadu, with Pallava rock-cut monuments",
+      "source": "https://en.wikipedia.org/wiki/Mamallapuram"
+    },
+    {
+      "q": 8,
+      "answer": "Tamil Nadu",
+      "note": "Thanjavur painting is a classical South Indian painting style from Thanjavur, Tamil Nadu, with gold foil and gesso",
+      "source": "https://en.wikipedia.org/wiki/Thanjavur_painting"
+    },
+    {
+      "q": 9,
+      "answer": "Odisha",
+      "note": "Pattachitra is a cloth-based scroll painting of Odisha, tied to Puri and the Jagannath cult",
+      "source": "https://en.wikipedia.org/wiki/Pattachitra"
+    },
+    {
+      "q": 10,
+      "answer": "Maharashtra",
+      "note": "Warli painting is a tribal art of the Warli people of the North Sahyadri Range in Maharashtra",
+      "source": "https://en.wikipedia.org/wiki/Warli_painting"
+    },
+    {
+      "q": 11,
+      "answer": "Andhra Pradesh",
+      "note": "Kalamkari is a hand-painted or block-printed cotton textile produced in Andhra Pradesh, in Srikalahasti and Machilipatnam",
+      "source": "https://en.wikipedia.org/wiki/Kalamkari"
+    },
+    {
+      "q": 13,
+      "answer": "Kerala",
+      "note": "\"Indian martial art from Kerala\"",
+      "source": "https://en.wikipedia.org/wiki/Kalaripayattu"
+    },
+    {
+      "q": 14,
+      "answer": "Karnataka",
+      "note": "\"This theatre style is mainly found in coastal regions of Karnataka\"",
+      "source": "https://en.wikipedia.org/wiki/Yakshagana"
+    },
+    {
+      "q": 15,
+      "answer": "Kerala",
+      "note": "\"It is officially recognised by UNESCO as a Masterpiece of the Oral and Intangible Heritage of Humanity\"",
+      "source": "https://en.wikipedia.org/wiki/Koodiyattam"
+    },
+    {
+      "q": 16,
+      "answer": "Agriculture and seasons",
+      "note": "Bohag Bihu opens the sowing season, Kati Bihu falls at transplanting, Magh Bihu closes the harvest",
+      "source": "https://en.wikipedia.org/wiki/Bihu"
+    },
+    {
+      "q": 17,
+      "answer": "Badrinath",
+      "note": "The Char Dham circuit is Badrinath, Dwarka, Puri and Rameswaram",
+      "source": "https://en.wikipedia.org/wiki/Char_Dham"
+    },
+    {
+      "q": 18,
+      "answer": "Four",
+      "note": "\"These are held at four locations - Prayagraj, Haridwar, Nashik, and Ujjain\"",
+      "source": "https://en.wikipedia.org/wiki/Kumbh_Mela"
+    },
+    {
+      "q": 19,
+      "answer": "Madhya Pradesh",
+      "note": "The Sanchi Stupa is a Buddhist complex in Raisen district, Madhya Pradesh, built under Ashoka",
+      "source": "https://en.wikipedia.org/wiki/Sanchi_Stupa"
+    },
+    {
+      "q": 21,
+      "answer": "North-East India",
+      "note": "Bamboo and cane craft is a major traditional industry of the North-East",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    },
+    {
+      "q": 22,
+      "answer": "An inverted royal Ahom long boat",
+      "note": "\"The roof of the Rang Ghar is shaped like an inverted royal Ahom long boat\"",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    },
+    {
+      "q": 24,
+      "answer": "Jharkhand",
+      "note": "Sohrai and Khovar painting is ritual art done on mud walls in Jharkhand; Hazaribagh is its best-known home",
+      "source": "https://en.wikipedia.org/wiki/Sohrai"
+    }
+  ],
+  "unverified": []
+}

@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 222 (batches 1 to 234) |
-| Left | 119 GK files, 3,175 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,516 |
-| Wrong answers fixed | 555 |
+| Audited with a ledger | 223 (batches 1 to 235) |
+| Left | 118 GK files, 3,150 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,541 |
+| Wrong answers fixed | 556 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,395 |
-| Next file, alphabetically | `data/mock-test/gk/art-culture/set-10.json` |
+| Explanations improved | 8,420 |
+| Next file, alphabetically | `data/mock-test/gk/art-culture/set-2.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,19 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 235, an invented premise and a 76% skew
+
+Art-culture set 10 held 24 sound answers and one invented premise: a Kandyan
+influence on the Rang Ghar. The article gives the roof as "shaped like an
+inverted royal Ahom long boat" and the style as Ahom architecture, so the question
+now asks for the roof shape and its options are roof shapes.
+
+Two mechanical lessons. `answer_positions.py` refused the file at A 19 of 25 with
+C and D empty, and `--rebalance` fixed it without touching a single answer. And
+`FORMAT.serialization_differs` fires when a file writes its option objects on one
+line; re-serialising at indent 2 clears it, which is the only formatting change
+worth making.
 
 ### Batch 234, the GK bank does not end at data/content/gk
 

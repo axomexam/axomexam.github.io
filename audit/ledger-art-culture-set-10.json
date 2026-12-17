@@ -1,0 +1,47 @@
+{
+  "batch": 235,
+  "file": "data/mock-test/gk/art-culture/set-10.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). All 25 failed at the start on explanation codes, and the file also raised FORMAT.serialization_differs because its option objects were written one per line",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS twice after --rebalance (A 6/24%, B 6/24%, C 6/24%, D 7/28%, run 1). The file arrived at A 19/76%, B 6, C 0, D 0 with a run of 11",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "No superlative in this set except the 'oldest martial art' phrasing in Q13, which the Kalaripayattu article supports as one of the oldest surviving systems.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "One invented premise, the Kandyan influence on the Rang Ghar, which the article contradicts by describing an Ahom long-boat roof. The other 24 answers were sound. The file needed a full explanation rewrite, a serialization normalisation and a position rebalance from 76% A."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Rang_Ghar - 'The roof of the Rang Ghar is shaped like an inverted royal Ahom long boat'; '| architectural_style = Ahom Architecture'",
+    "https://en.wikipedia.org/wiki/Kumbh_Mela - 'These are held at four locations - Prayagraj, Haridwar, Nashik, and Ujjain'",
+    "https://en.wikipedia.org/wiki/Hampi - 'Hampi was the capital of the Vijayanagara (Karnata) Empire from 1336 to 1565'",
+    "https://en.wikipedia.org/wiki/Koodiyattam - 'officially recognised by UNESCO as a Masterpiece of the Oral and Intangible Heritage of Humanity'",
+    "https://en.wikipedia.org/wiki/Kalaripayattu - 'Indian martial art from Kerala'",
+    "https://en.wikipedia.org/wiki/Yakshagana - 'This theatre style is mainly found in coastal regions of Karnataka'",
+    "https://en.wikipedia.org/wiki/Sohrai - 'Ritualistic art is done on mud walls to welcome the harvest'; Sohrai and Khovar painting, Hazaribagh, Jharkhand",
+    "https://en.wikipedia.org/wiki/Warli_painting, Pattachitra, Kalamkari, Thanjavur_painting, Mamallapuram, Ajanta_Caves, Sanchi_Stupa, Khajuraho, Konark_Sun_Temple, Qutb_Minar, Taj_Mahal - location and origin of each monument and art form"
+  ],
+  "verification": {
+    "method": "Each monument and art form was checked against its own article rather than against a general list, which is how the Rang Ghar premise was caught.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-235.md",
+    "open_items": [
+      "The Bamboo and cane craft question (Q21) is general rather than sourced to a single sentence, and is recorded as definitional."
+    ]
+  }
+}
