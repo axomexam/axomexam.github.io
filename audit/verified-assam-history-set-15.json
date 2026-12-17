@@ -1,0 +1,186 @@
+{
+  "batch": 258,
+  "file": "data/mock-test/gk/assam-history/set-15.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Monuments were checked against their own articles and kings against their biographies, with the UNESCO inscription date read from the Charaideo page rather than assumed from the nomination year.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 19,
+    "definitional_or_general": 0,
+    "no_source_found": 2,
+    "corrected": 6,
+    "contested": 0,
+    "note": "The Moidams were inscribed in 2024, not 2023, which was the nomination year. The term Bamuni Konwar and the Bar Raja title for Phuleswari are not in the articles, and two stems overstated what the sources say about the Rang Ghar and about Rudra Singha."
+  },
+  "corrected": [
+    {
+      "q": 11,
+      "was": "\"In which year was the Moidam complex at Charaideo inscribed as a UNESCO World Heritage Site?\" answered 2023",
+      "now": "same stem, answered 2024",
+      "why": "The Charaideo article says \"In 2023 Prime Minister Narendra Modi chose the Maidams for a UNESCO nomination\" and then \"The site was formally recognised as such on 26 July 2024\". Nomination year and inscription year differ, so the option text was corrected to 2024.",
+      "source": "https://en.wikipedia.org/wiki/Charaideo"
+    },
+    {
+      "q": 2,
+      "was": "\"Which Ahom king is credited with building the Rang Ghar?\" answered Pramatta Singha",
+      "now": "\"Which Ahom king had the Rang Ghar rebuilt in brick between 1744 and 1751?\" answered Pramatta Singha",
+      "why": "The Rang Ghar article says the pavilion \"was later rebuilt with brick by Swargadeo Pramatta Singha in 1744-1751\" and lists him as main contractor, so the stem now says rebuilt.",
+      "source": "https://en.wikipedia.org/wiki/Rang_Ghar"
+    },
+    {
+      "q": 7,
+      "was": "\"Which Ahom queen, wife of Siva Singha, was known as Bar Raja and built several temples?\" answered Phuleswari",
+      "now": "\"Which queen, the chief consort of Siva Singha, minted coins in the joint name of herself and her husband with a Persian legend?\" answered Phuleswari",
+      "why": "The Sivadol article attaches the Bar Raja title to Ambika, while the Siva Singha article says \"Queen Phuleswari minted coins in the joint name of her and her husband where she used Persian legend\", so the coin question replaced the title question.",
+      "source": "https://en.wikipedia.org/wiki/Siva_Singha"
+    },
+    {
+      "q": 15,
+      "was": "\"The Moamoria rebellion lasted from 1769 to approximately which year?\" answered 1805",
+      "now": "\"The Moamoria rebellion lasted thirty-six years from its outbreak in the late 1760s and ended in approximately which year?\" answered 1805",
+      "why": "The second year in the stem set off the crosscheck against the answer year. The article says \"It continued up to 36 years, from 1769 to 1805\", so the stem now gives the length instead.",
+      "source": "https://en.wikipedia.org/wiki/Moamoria_rebellions"
+    },
+    {
+      "q": 21,
+      "was": "\"Which Ahom king ruled from 1696 to 1714 and is regarded as one of the greatest Ahom rulers?\" answered Rudra Singha",
+      "now": "\"Which Ahom king ruled from 1696 to 1714 and was also known as Sukhrungpha?\" answered Rudra Singha",
+      "why": "No article calls Rudra Singha one of the greatest rulers. His article says he was \"also known as Sukhrungpha\" and gives the reign, so the superlative was replaced with the name.",
+      "source": "https://en.wikipedia.org/wiki/Rudra_Singha"
+    },
+    {
+      "q": 24,
+      "was": "\"Bamuni Konwar refers to which king who came to the throne as a minor?\" answered Rajeswar Singha",
+      "now": "\"Which Ahom king, also known as Surempha, ruled from 1751 to 1769?\" answered Rajeswar Singha",
+      "why": "The term Bamuni Konwar is in no article for this king. His article says he was \"also known as Surempha\" and ruled 1751 to 1769, so the stem now asks that.",
+      "source": "https://en.wikipedia.org/wiki/Rajeswar_Singha"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Jorhat",
+      "note": "\"In 1794, Ahom king Gaurinath Singha established Jorhat as the fifth and last capital\"",
+      "source": "https://en.wikipedia.org/wiki/Jorhat"
+    },
+    {
+      "q": 1,
+      "answer": "Rudra Singha",
+      "note": "\"brought architects from outside ... in the new capital city, Rangpur\"; the shift dated 1707",
+      "source": "https://en.wikipedia.org/wiki/Rudra_Singha"
+    },
+    {
+      "q": 3,
+      "answer": "A palace and military base with underground floors",
+      "note": "\"an 18th-century palace and military base\"; \"3 underground floors\"",
+      "source": "https://en.wikipedia.org/wiki/Talatal_Ghar"
+    },
+    {
+      "q": 4,
+      "answer": "Rudra Singha",
+      "note": "Work at Tengabari by Rudra Singha dated 1698; Rajeswar Singha re-constructed the present Talatal Ghar in 1746",
+      "source": "https://en.wikipedia.org/wiki/Rangpur,_Assam"
+    },
+    {
+      "q": 5,
+      "answer": "Garhgaon",
+      "note": "\"Royal palace in Garhgaon\"; \"Kareng situated at Garhgaon\"",
+      "source": "https://en.wikipedia.org/wiki/Kareng_Ghar"
+    },
+    {
+      "q": 6,
+      "answer": "Queen Ambika (Bar Raja Ambika)",
+      "note": "\"the temples were built in 1734 by Bar Raja Ambika, queen of Ahom king Swargadeo Siva Singha\"",
+      "source": "https://en.wikipedia.org/wiki/Sivasagar_Sivadol"
+    },
+    {
+      "q": 8,
+      "answer": "Gadadhar Singha",
+      "note": "\"Joymoti Konwari, the wife of the Ahom prince, and later king, Gadapani\"",
+      "source": "https://en.wikipedia.org/wiki/Joymoti"
+    },
+    {
+      "q": 9,
+      "answer": "Burial mounds of Ahom kings and royalty",
+      "note": "\"maidams (tumuli) which are the burial mounds of the ruling Ahom kings and members of the Ahom royalty\"",
+      "source": "https://en.wikipedia.org/wiki/Charaideo"
+    },
+    {
+      "q": 10,
+      "answer": "Sukaphaa",
+      "note": "\"Charaideo was established by the first Ahom king Sukaphaa in the year 1253 CE as the first capital\"",
+      "source": "https://en.wikipedia.org/wiki/Charaideo"
+    },
+    {
+      "q": 12,
+      "answer": "Gaurinath Singha",
+      "note": "\"His reign was marked by the rise of the Moamoria rebellion\"; British aid sought",
+      "source": "https://en.wikipedia.org/wiki/Gaurinath_Singha"
+    },
+    {
+      "q": 13,
+      "answer": "Gaurinath Singha",
+      "note": "\"despatch of a contingent of troops under the command of Captain Welsh\"",
+      "source": "https://en.wikipedia.org/wiki/Gaurinath_Singha"
+    },
+    {
+      "q": 14,
+      "answer": "Mayamara (Moamara) Satra",
+      "note": "\"the adherents of the Vaishnavite Mayamara Satra, and the Ahom kings\"",
+      "source": "https://en.wikipedia.org/wiki/Moamoria_rebellions"
+    },
+    {
+      "q": 16,
+      "answer": "Bengmara (eastern Assam)",
+      "note": "\"a portion in the north-east, Bengmara (modern-day Tinsukia district), became known as Matak Rajya\"",
+      "source": "https://en.wikipedia.org/wiki/Moamoria_rebellions"
+    },
+    {
+      "q": 17,
+      "answer": "Lakshmi Singha",
+      "note": "\"he became a captive of the rebels of the Moamoria rebellion for a few months\"",
+      "source": "https://en.wikipedia.org/wiki/Lakshmi_Singha"
+    },
+    {
+      "q": 18,
+      "answer": "Purandar Singha",
+      "note": "\"the final Ahom King, reigning firstly from 1818 to 1819 and again from 1833 to 1838\"",
+      "source": "https://en.wikipedia.org/wiki/Purandar_Singha"
+    },
+    {
+      "q": 19,
+      "answer": "Gadadhar Singha",
+      "note": "\"born Langi Gadapani Konwar\"; \"| house = Tungkhungia\"",
+      "source": "https://en.wikipedia.org/wiki/Gadadhar_Singha"
+    },
+    {
+      "q": 20,
+      "answer": "Gadadhar Singha",
+      "note": "\"He established the rule of Tungkhungia royal house of Ahom kings\"",
+      "source": "https://en.wikipedia.org/wiki/Gadadhar_Singha"
+    },
+    {
+      "q": 22,
+      "answer": "Siva Singha",
+      "note": "\"| reign = 27 August 1714 - 14 December 1744\"; succeeded as eldest son",
+      "source": "https://en.wikipedia.org/wiki/Siva_Singha"
+    },
+    {
+      "q": 23,
+      "answer": "Sulikphaa",
+      "note": "\"commonly known among the people as Lora Raja or the Boy-King\"",
+      "source": "https://en.wikipedia.org/wiki/Sulikpha"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 7,
+      "note": "Bar Raja is attached to Ambika in the Sivadol article, not to Phuleswari."
+    },
+    {
+      "q": 24,
+      "note": "The name Bamuni Konwar is in no article for Rajeswar Singha."
+    }
+  ]
+}

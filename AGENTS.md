@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 245 (batches 1 to 257) |
-| Left | 94 GK files, 2,350 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,091 |
-| Wrong answers fixed | 600 |
+| Audited with a ledger | 246 (batches 1 to 258) |
+| Left | 93 GK files, 2,325 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,116 |
+| Wrong answers fixed | 601 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 8,970 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-15.json` |
+| Explanations improved | 8,995 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-16.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,26 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 258, the nomination year is not the inscription year
+
+Q11 said the Moidams were inscribed as a World Heritage Site in 2023. The Charaideo
+article says "In 2023 Prime Minister Narendra Modi chose the Maidams for a UNESCO
+nomination" and then "The site was formally recognised as such on 26 July 2024". The
+option is now 2024. This is a class of error to watch for on any heritage question:
+the year a site is nominated is a year earlier than the year it is inscribed.
+
+Q10 needed care the other way: Charaideo says Sukapha established it "in the year
+1253 CE as the first capital", which supports the question as written.
+
+Q7 called Phuleswari Bar Raja, but the Sivadol article gives that title to Ambika.
+The Siva Singha article does credit Phuleswari with joint-name coins and a Persian
+legend, so the question now asks that.
+
+Q24 used the name Bamuni Konwar, which no article gives Rajeswar Singha; his page
+gives Surempha and the years 1751 to 1769, so the stem asks that instead. Q2 now
+says the Rang Ghar was rebuilt in brick, which is what its article states, and Q21
+drops the unsourced claim that Rudra Singha was one of the greatest rulers.
 
 ### Batch 257, offices that exist in textbooks and not in articles
 
