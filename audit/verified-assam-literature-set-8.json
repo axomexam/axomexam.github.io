@@ -1,0 +1,218 @@
+{
+  "batch": 280,
+  "file": "data/mock-test/gk/assam-literature/set-8.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "method": "This set is Jonaki, Bezbaroa and the epithets, so the as.wiki list of Assamese pseudonyms and titles was the controlling source for nine questions and the Jonaki page for the first three. Every title was matched to the person the list gives it to, and every one that the list does not carry was treated as unsourced.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 5,
+    "contested": 0,
+    "note": "Five stems rested on a claim no page carries: father of modern Assamese literature, the Jonaki trio (twice, once as a negative), the Kavitar Rupal title and the poem Ei Aan Ei Baan. Each was replaced with a sourced fact about the same keyed person, so no answer changed and no option text was touched."
+  },
+  "corrected": [
+    {
+      "q": 11,
+      "was": "\"Who is regarded as the father of modern Assamese literature?\" answered Lakshminath Bezbaroa",
+      "now": "\"Who wrote 'O Mur Apunar Dex', the song known as Assam's national song?\" answered Lakshminath Bezbaroa",
+      "why": "No page calls anyone the father of modern Assamese literature. His own pages give him the father of the Assamese short story, and the Assamese page calls him a path-shower of modern Assamese literature, not its father. The national song is stated outright on his page, so the stem now asks that. Answer stayed A.",
+      "source": "https://as.wikipedia.org/wiki/লক্ষ্মীনাথ_বেজবৰুৱা"
+    },
+    {
+      "q": 12,
+      "was": "\"The 'Jonaki' trio consisted of Chandra Kumar Agarwala, Hemchandra Goswami and which third member?\" answered Lakshminath Bezbaroa",
+      "now": "\"Besides Chandra Kumar Agarwala and Hemchandra Goswami, which of these writers was a staff writer of 'Jonaki'?\" answered Lakshminath Bezbaroa",
+      "why": "Neither wiki uses the term Jonaki trio, so the premise had no source. The Jonaki page does carry a staff writer list, Agarwala, Goswami, Bezbaroa and Kanaklal Barua, and of the four options only Bezbaroa is on it. Answer stayed A.",
+      "source": "https://as.wikipedia.org/wiki/জোনাকী_(আলোচনী)"
+    },
+    {
+      "q": 13,
+      "was": "\"Who among the following was NOT a member of the Jonaki trio?\" answered Rajanikanta Bordoloi",
+      "now": "\"Which of these writers is known as 'Upanyas Samrat' (emperor of the novel)?\" answered Rajanikanta Bordoloi",
+      "why": "The negative stem rested on the same unsourced trio, and a negative claim about Bordoloi is unsafe because his page says he contributed to many literary magazines. The titles list gives him Upanyas Samrat, which is positive, sourced and does not repeat the novel question. Answer stayed D.",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্যিকৰ_ছদ্ম_নাম_আৰু_বিভূষিত_উপাধিৰ_তালিকা"
+    },
+    {
+      "q": 23,
+      "was": "\"Who is known as 'Kavitar Rupal' (the magician of poetry)?\" answered Hiren Bhattacharyya",
+      "now": "\"Who is known as 'Sugandhi Pokhilar Kabi' (the poet of the fragrant butterfly)?\" answered Hiren Bhattacharyya",
+      "why": "Kavitar Rupal appears nowhere on either wiki, in title or in body. His page gives him two titles, the poet of the fragrant butterfly and the poet of love and sunshine, and the titles list agrees, so the stem now uses the first. Answer stayed C.",
+      "source": "https://as.wikipedia.org/wiki/হীৰেন_ভট্টাচাৰ্য"
+    },
+    {
+      "q": 24,
+      "was": "\"Who wrote the poem 'Ei Aan, Ei Baan'?\" answered Jyoti Prasad Agarwala",
+      "now": "\"Who wrote the play 'Karengar Ligiri'?\" answered Jyoti Prasad Agarwala",
+      "why": "The poem is not named on either wiki, and an insource search for এই আৱান returns nothing. Karengar Ligiri has its own article and is called his second play, written from 1925 and published in 1937, so the stem now asks for that. Answer stayed D.",
+      "source": "https://as.wikipedia.org/wiki/কাৰেঙৰ_লিগিৰী"
+    },
+    {
+      "q": 18,
+      "was": "\"'Manomati', 'Dandua Droh' and 'Miri Jiyori'\"",
+      "now": "\"'Manomoti', 'Donduadrah' and 'Miri Jiyori'\"",
+      "why": "The novel list on his page spells them Manomoti (1900) and Donduadrah (1909). The old spellings were transliterations of the same two novels, so only the stem spelling changed. Answer stayed B.",
+      "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1889",
+      "note": "\"firstdate = ফেব্ৰুৱাৰী ৯, ১৮৮৯\"",
+      "source": "https://as.wikipedia.org/wiki/জোনাকী_(আলোচনী)"
+    },
+    {
+      "q": 1,
+      "answer": "Calcutta (Kolkata)",
+      "note": "\"১৮৮৯ চনৰ ৯ ফেব্ৰুৱাৰীত … [[কলিকতা]]ৰপৰা প্ৰকাশ কৰা হয়\"; based = কলকাতা",
+      "source": "https://as.wikipedia.org/wiki/জোনাকী_(আলোচনী)"
+    },
+    {
+      "q": 2,
+      "answer": "Chandra Kumar Agarwala",
+      "note": "\"চন্দ্ৰ কুমাৰ আগৰৱালাৰ সম্পাদনাত কলিকতাৰপৰা প্ৰকাশ কৰা হয়। … ইয়াৰ দ্বিতীয় সম্পাদক আছিল হেমচন্দ্ৰ গোস্বামী\"",
+      "source": "https://as.wikipedia.org/wiki/জোনাকী_(আলোচনী)"
+    },
+    {
+      "q": 3,
+      "answer": "Modern Assamese literature",
+      "note": "\"The period of modern literature began with the publication the Assamese journal Jonaki (1889)\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 4,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"ৰসৰাজ লক্ষ্মীনাথ বেজবৰুৱা\"; titles list: ৰসৰাজ → লক্ষ্মীনাথ বেজবৰুৱা",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্যিকৰ_ছদ্ম_নাম_আৰু_বিভূষিত_উপাধিৰ_তালিকা"
+    },
+    {
+      "q": 5,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"‘ৰসৰাজ’ আৰু ‘সাহিত্যৰথী’ ৰূপে খ্যাত\"; titles list gives both to him",
+      "source": "https://as.wikipedia.org/wiki/লক্ষ্মীনাথ_বেজবৰুৱা"
+    },
+    {
+      "q": 6,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "infobox: author = লক্ষ্মীনাথ বেজবৰুৱা, pub_date = ১৯১২",
+      "source": "https://as.wikipedia.org/wiki/বুঢ়ী_আইৰ_সাধু"
+    },
+    {
+      "q": 7,
+      "answer": "Assamese folk tales",
+      "note": "infobox: genre = সাধু সংকলন; tales চিলনীৰ জীয়েকৰ সাধু, তেজীমলা",
+      "source": "https://as.wikipedia.org/wiki/বুঢ়ী_আইৰ_সাধু"
+    },
+    {
+      "q": 8,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "notable works মোৰ জীৱন সোঁৱৰণ; আত্মজীৱনী among the forms he wrote",
+      "source": "https://as.wikipedia.org/wiki/লক্ষ্মীনাথ_বেজবৰুৱা"
+    },
+    {
+      "q": 9,
+      "answer": "Banhi",
+      "note": "\"১৯০৯ চনত তেওঁ ‘বাঁহী’ আলোচনী প্ৰকাশ আৰু সম্পাদনা কৰিছিল\"",
+      "source": "https://as.wikipedia.org/wiki/লক্ষ্মীনাথ_বেজবৰুৱা"
+    },
+    {
+      "q": 10,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"তিনিখন গল্পপুথি … সুৰভি (১৯০৯), সাধুকথাৰ কুঁকি (১৯১০), জোনবিৰি (১৯১৩)\"",
+      "source": "https://as.wikipedia.org/wiki/লক্ষ্মীনাথ_বেজবৰুৱা"
+    },
+    {
+      "q": 11,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"অসমৰ জাতীয় সংগীত লক্ষ্মীনাথ বেজবৰুৱাৰ দ্বাৰাই ৰচিত\"; notable works Ö Mür Apünar Dex",
+      "source": "https://as.wikipedia.org/wiki/লক্ষ্মীনাথ_বেজবৰুৱা"
+    },
+    {
+      "q": 12,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "staff writers of Jonaki: চন্দ্ৰ কুমাৰ আগৰৱালা, হেমচন্দ্ৰ গোস্বামী, লক্ষ্মীনাথ বেজবৰুৱা, কনকলাল বৰুৱা",
+      "source": "https://as.wikipedia.org/wiki/জোনাকী_(আলোচনী)"
+    },
+    {
+      "q": 13,
+      "answer": "Rajanikanta Bordoloi",
+      "note": "titles list: উপন্যাস সম্ৰাট → ৰজনীকান্ত বৰদলৈ",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্যিকৰ_ছদ্ম_নাম_আৰু_বিভূষিত_উপাধিৰ_তালিকা"
+    },
+    {
+      "q": 14,
+      "answer": "Kamalakanta Bhattacharya",
+      "note": "\"pseudonym = অগ্নিকবি\"; \"তেখেতক ‘অগ্নিকবি’ বুলি অভিহিত কৰা হয়\"",
+      "source": "https://as.wikipedia.org/wiki/কমলাকান্ত_ভট্টাচাৰ্য্য"
+    },
+    {
+      "q": 15,
+      "answer": "Raghunath Choudhary",
+      "note": "\"প্ৰকৃতি … বাবে তেখেত ‘বিহগী কবি’ নামেৰে জনাজাত\"; কামৰূপ সঞ্জীৱনী সভাই ‘কবিৰত্ন’",
+      "source": "https://as.wikipedia.org/wiki/ৰঘুনাথ_চৌধাৰী"
+    },
+    {
+      "q": 16,
+      "answer": "Mafizuddin Ahmed Hazarika",
+      "note": "\"বিখ্যাত কবিতা পুথি ‘জ্ঞান মালিনী’(১৮৯৬)ৰ ৰচক\"; nickname জ্ঞান-মালিনীৰ কবি",
+      "source": "https://as.wikipedia.org/wiki/মফিজুদ্দিন_আহমদ_হাজৰিকা"
+    },
+    {
+      "q": 17,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"Commonly known as the father of the Assamese short story\"; \"introduced the short story form first by Lakshminath Bezbaroa\"",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbaroa"
+    },
+    {
+      "q": 18,
+      "answer": "Rajanikanta Bordoloi",
+      "note": "novels: Miri Jiyori (1894), Manomoti (1900), Donduadrah (1909)",
+      "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+    },
+    {
+      "q": 19,
+      "answer": "Phani Sarma",
+      "note": "\"১৯৫০ চনত … সাংস্কৃতিক সন্মিলনত ‘নটসূৰ্য’ উপাধিৰে বিভূষিত কৰা হয়\"",
+      "source": "https://as.wikipedia.org/wiki/ফণী_শৰ্মা"
+    },
+    {
+      "q": 20,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "\"অসমীয়া সংস্কৃতিলৈ আগবঢ়োৱা অৱদানৰ বাবে তেখেতক ‘ৰূপকোঁৱৰ’ বুলি কোৱা হয়\"",
+      "source": "https://as.wikipedia.org/wiki/জ্যোতিপ্ৰসাদ_আগৰৱালা"
+    },
+    {
+      "q": 21,
+      "answer": "Bishnu Prasad Rabha",
+      "note": "titles list: কলাগুৰু → বিষ্ণুপ্ৰসাদ ৰাভা; statue caption groups him with ৰূপকোঁৱৰ and নটসূৰ্য",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্যিকৰ_ছদ্ম_নাম_আৰু_বিভূষিত_উপাধিৰ_তালিকা"
+    },
+    {
+      "q": 22,
+      "answer": "Bhupen Hazarika",
+      "note": "\"other_names = সুধাকণ্ঠ\"; \"‘সুধাকণ্ঠ’ নামেৰে পৰিচিত ভূপেন হাজৰিকা\"",
+      "source": "https://as.wikipedia.org/wiki/ভূপেন_হাজৰিকা"
+    },
+    {
+      "q": 23,
+      "answer": "Hiren Bhattacharyya",
+      "note": "\"‘সুগন্ধি পখিলাৰ কবি’ আৰু ‘প্ৰেম আৰু ৰ’দালিৰ কবি’ বুলি … পৰিচিত\"",
+      "source": "https://as.wikipedia.org/wiki/হীৰেন_ভট্টাচাৰ্য"
+    },
+    {
+      "q": 24,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "\"কাৰেঙৰ লিগিৰী হৈছে জ্যোতিপ্ৰসাদ আগৰৱালাৰ দ্বাৰা ৰচিত দ্বিতীয়খন নাটক … প্ৰথম প্ৰকাশ ১৯৩৭\"",
+      "source": "https://as.wikipedia.org/wiki/কাৰেঙৰ_লিগিৰী"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "The as.wiki page অসমীয়া সাহিত্যিকৰ ছদ্ম নাম আৰু বিভূষিত উপাধিৰ তালিকা is the fastest check for epithet questions and should be read first in any set like this. It carries ৰসৰাজ, সাহিত্যৰথী, অগ্নিকবি, বিহগী কবি, নটসূৰ্য, ৰূপকোঁৱৰ, কলাগুৰু, উপন্যাস সম্ৰাট and জ্ঞানমালিনী কবি, and it does not carry কবিতাৰ ৰূপাল.",
+    "en.wiki puts the start of modern Assamese literature at Jonaki in 1889, while as.wiki puts আধুনিক অসমীয়া সাহিত্যৰ আৰম্ভণি at Orunodoi in 1846. Both questions exist in this family and each is sourced to its own page, so do not \"fix\" one into the other.",
+    "The Assamese explanations were rewritten with ASCII digits after the first pass used Assamese digits, which the gate rejects."
+  ]
+}

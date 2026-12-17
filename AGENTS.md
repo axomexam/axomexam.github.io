@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 279 (batches 1 to 279) |
-| Left | 72 GK files, 1,800 questions |
-| Questions scanned | 11,641 |
-| Wrong answers fixed | 643, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,211 |
-| Explanations improved | 9,520 |
+| Audited with a ledger | 280 (batches 1 to 280) |
+| Left | 71 GK files, 1,775 questions |
+| Questions scanned | 11,666 |
+| Wrong answers fixed | 648, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,217 |
+| Explanations improved | 9,545 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-8.json` |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-9.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,36 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 280, the epithets, and the page that settles them
+
+set-8.json is Jonaki, Bezbaroa and the titles, and the first thing to open for a file like this
+is not the person's page but as.wiki's অসমীয়া সাহিত্যিকৰ ছদ্ম নাম আৰু বিভূষিত উপাধিৰ তালিকা.
+It lists the titles in two columns and a table, and it settles most of the set in one read:
+ৰসৰাজ and সাহিত্যৰথী for Bezbaroa, অগ্নিকবি for Kamalakanta, বিহগী কবি for Raghunath Choudhary,
+নটসূৰ্য for Phani Sarma, ৰূপকোঁৱৰ for Jyotiprasad, কলাগুৰু for Bishnu Rabha, উপন্যাস সম্ৰাট
+for Rajanikanta Bordoloi and জ্ঞানমালিনী কবি for Mafizuddin. The same read shows what the list
+does not carry, and that is where the wrong stems were.
+
+Four claims had no source anywhere. "Father of modern Assamese literature" is on neither wiki;
+his pages give him the father of the Assamese short story and call him a path-shower of modern
+Assamese literature. "Jonaki trio" is not a term either wiki uses, which took out two questions
+at once, the trio question and the negative one that asked who was not in it; the Jonaki page
+does list staff writers, so both now rest on that list, and the negative one became the
+Upanyas Samrat question because a negative claim about Bordoloi would have needed me to prove
+he never wrote for Jonaki. "Kavitar Rupal" is absent, while his page gives him সুগন্ধি পখিলাৰ কবি
+and প্ৰেম আৰু ৰ'দালিৰ কবি. The poem "Ei Aan, Ei Baan" returns nothing to an insource search, and
+his own article on কাৰেঙৰ লিগিৰী gave a clean replacement.
+
+Two traps worth keeping. The as.wiki Jonaki page does support "first editor" for Chandra Kumar
+Agarwala, even though batch 264 concluded from the en page that only the publisher was recorded:
+"চন্দ্ৰ কুমাৰ আগৰৱালাৰ সম্পাদনাত কলিকতাৰপৰা প্ৰকাশ কৰা হয়", with Hemchandra Goswami named as the
+second editor. And the two wikis disagree on when modern Assamese literature begins, en at
+Jonaki 1889 and as at Orunodoi 1846; both questions exist in this family, so leave each one
+anchored to its own page.
+
+The Assamese explanations were written with Assamese digits on the first pass and the gate
+rejected eleven of them. Convert before checking, not after.
 
 ### Batch 279, three titles that belong to someone else, and a key spread that had to be rebuilt
 
