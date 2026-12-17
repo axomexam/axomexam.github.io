@@ -1,0 +1,185 @@
+{
+  "batch": 249,
+  "file": "data/mock-test/gk/assam-history/set-6.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The dynastic sequence was checked against each dynasty article and its predecessor field, and the two rebuilt questions against the river and coin articles that carry the facts.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 20,
+    "definitional_or_general": 0,
+    "no_source_found": 2,
+    "corrected": 5,
+    "contested": 0,
+    "note": "One answer was half right: Pragjyotisha is first mentioned in the Ramayana and the Mahabharata, not the Mahabharata alone. Two claims had no source at all, Lauhitya as the old name of the Brahmaputra and Naranarayan as the greatest Koch ruler, so those questions were rebuilt on the Assamese name Luit and on the Narayani coin. Two stems overstated what the source says, friendship with Harsha and a Muslim rather than Turko-Afghan invasion."
+  },
+  "corrected": [
+    {
+      "q": 20,
+      "was": "\"The earliest mention of Pragjyotisha is found in which ancient epic?\" answered Mahabharata",
+      "now": "Same question, option text replaced with Ramayana and Mahabharata",
+      "why": "The Pragjyotisha kingdom article says \"The first mentions of this kingdom are found in the Ramayana and the Mahabharata\", so naming only the Mahabharata was half the answer and \"Ramayana only\" was the other half of the same mistake.",
+      "source": "https://en.wikipedia.org/wiki/Pragjyotisha_kingdom"
+    },
+    {
+      "q": 10,
+      "was": "\"The old name of the Brahmaputra river in ancient Assam\" answered Lauhitya",
+      "now": "\"By which name is the Brahmaputra known in Assamese?\" answered Luit",
+      "why": "No article calls Lauhitya the old name of the Brahmaputra: the Lauhitya article says only that Lauhitya \"is also the name of a river\", and the Kamarupa article ties Lauhitya to the valley, not the river. The Brahmaputra article does say \"in Assamese ... Brohmoputro and Luit\", so the question was rebuilt on that.",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
+    },
+    {
+      "q": 14,
+      "was": "\"Which Koch king is regarded as the greatest ruler of the Koch kingdom?\" answered Naranarayan",
+      "now": "\"Which Koch king introduced the Narayani silver coin?\" answered Naranarayan",
+      "why": "No article calls Naranarayan the greatest Koch ruler. The Nara Narayan article does say \"He introduced a silver coin, called the Narayani, that greatly influenced the numismatics of Assam\", so the stem asks that instead.",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 5,
+      "was": "\"Which Varman king was a friend and contemporary of Emperor Harshavardhana?\" answered Bhaskaravarman",
+      "now": "\"Which Varman king allied with Emperor Harshavardhana?\" answered Bhaskaravarman",
+      "why": "The Bhaskaravarman article says he \"allied with Harshavardhana of Thaneswar during a conflict against Gauda and East Malwa\", which is alliance, not the friendship the stem claimed.",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 11,
+      "was": "\"Who led the first Muslim invasion of Kamarupa around 1206 AD?\" answered Bakhtiyar Khalji",
+      "now": "\"Who led the first Turko-Afghan invasion of Kamarupa, in 1206?\" answered Bakhtiyar Khalji",
+      "why": "The Kamarupa article says \"In 1206 the Turko Afghan Bakhtiyar Khalji passed through Kamarupa against Tibet ... the first of many Turko-Afghan invasions\", so the stem now uses the source wording and the exact year.",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Danava dynasty",
+      "note": "\"The Danava dynasty was the first legendary line of rulers in Pragjyotisha\"",
+      "source": "https://en.wikipedia.org/wiki/Danava_dynasty"
+    },
+    {
+      "q": 1,
+      "answer": "Mahiranga Danava",
+      "note": "\"established by Mahiranga Danava\"; infobox \"|leader1 = Mahiranga\"",
+      "source": "https://en.wikipedia.org/wiki/Danava_dynasty"
+    },
+    {
+      "q": 2,
+      "answer": "Narakasura",
+      "note": "\"| common_name = Naraka dynasty\"; \"| leader1 = Narakasura\"",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 3,
+      "answer": "Bhagadatta",
+      "note": "Table: \"Bhagadatta | son of Naraka\"; Bhagadatta fought for the Kauravas in the Kurukshetra War",
+      "source": "https://en.wikipedia.org/wiki/Bhauma_dynasty"
+    },
+    {
+      "q": 4,
+      "answer": "Pushyavarman",
+      "note": "The Dubi grant gives \"the line of kings from ... Sri Pushyavarma ... to Bhaskaravarman\"; the Varman line starts with Pushyavarman",
+      "source": "https://en.wikipedia.org/wiki/Varman_dynasty"
+    },
+    {
+      "q": 6,
+      "answer": "Mlechchha (Salastambha) dynasty",
+      "note": "Mlechchha infobox \"| p1 = Varman dynasty\"; the Salastambha line ruled before the Palas",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 7,
+      "answer": "Salastambha",
+      "note": "\"Salastambha was a Bodo-Kachari chief of Mech\"; the dynasty carries his name",
+      "source": "https://en.wikipedia.org/wiki/Mlechchha_dynasty"
+    },
+    {
+      "q": 8,
+      "answer": "Pala dynasty",
+      "note": "Pala infobox \"| p1 = Mlechchha dynasty\"; \"Vaidyadeva, who ruled between 1126 and 1140\"",
+      "source": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)"
+    },
+    {
+      "q": 9,
+      "answer": "Brahmapala",
+      "note": "\"The Bhauma-Naraka or the Pala Dynasty of Brahmapala\"",
+      "source": "https://en.wikipedia.org/wiki/Pala_dynasty_(Kamarupa)"
+    },
+    {
+      "q": 12,
+      "answer": "Kamata kingdom",
+      "note": "Kamata infobox \"| p1 = Pala dynasty (Kamarupa)\"; \"emerged in western Kamarupa\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 13,
+      "answer": "Biswa Singha",
+      "note": "\"In 1515, Biswa Singha removed the Baro-Bhuyan confederacy and established the Koch dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 15,
+      "answer": "Both Chilarai and Sukladhwaj",
+      "note": "Chilarai infobox \"| birth_name = Sukladhwaja\"; \"Biswa Singha (father), Nara Narayan (brother)\"",
+      "source": "https://en.wikipedia.org/wiki/Chilarai"
+    },
+    {
+      "q": 16,
+      "answer": "Naranarayan",
+      "note": "\"rebuilt in its present form by his son Naranarayana (1540-86)\"; \"Rebuilt by Koch King Nara Narayan\"",
+      "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple"
+    },
+    {
+      "q": 17,
+      "answer": "Eastern Assam (Sadiya region)",
+      "note": "\"the capital of the Chutia kingdom, Sadiya was suddenly attacked by the Ahom forces\"; Sadiya is in eastern Assam",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 18,
+      "answer": "Dimasa kingdom",
+      "note": "Dimasa article \"| conventional_long_name = Kachari Kingdom\" and \"also known as Kachari kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 19,
+      "answer": "Dimapur",
+      "note": "\"| capital = Dimapur<br>Maibang<br>Khaspur\"; \"with its capital at Dimapur\"",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 21,
+      "answer": "Assam and adjoining areas",
+      "note": "\"Kamarupa at its height covered the entire Brahmaputra Valley, parts of North Bengal, Bhutan and northern part of Bangladesh\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 22,
+      "answer": "Banabhatta",
+      "note": "\"Biography of Indian emperor Harsha by Banabhatta\"; \"| author = Banabhatta\"",
+      "source": "https://en.wikipedia.org/wiki/Harshacharita"
+    },
+    {
+      "q": 23,
+      "answer": "Pragjyotishpur",
+      "note": "Kamarupa infobox \"| capital = Pragjyotishpura\"",
+      "source": "https://en.wikipedia.org/wiki/Kamarupa"
+    },
+    {
+      "q": 24,
+      "answer": "Astrology and astronomy",
+      "note": "\"The location of a temple of planet worship called Navagraha ... and its connection with ancient research on astronomy and astrology lends weight to the origin of its name\"",
+      "source": "https://en.wikipedia.org/wiki/Pragjyotishpura"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 10,
+      "note": "Lauhitya is described as a river name and as a valley, never as the old name of the Brahmaputra."
+    },
+    {
+      "q": 14,
+      "note": "No article ranks Koch rulers, so the greatest-ruler claim could not be kept."
+    }
+  ]
+}

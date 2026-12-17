@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 236 (batches 1 to 248) |
-| Left | 103 GK files, 2,575 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,866 |
-| Wrong answers fixed | 588 |
+| Audited with a ledger | 237 (batches 1 to 249) |
+| Left | 102 GK files, 2,550 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,891 |
+| Wrong answers fixed | 589 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,745 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-6.json` |
+| Explanations improved | 8,770 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-7.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 249, two standard facts Wikipedia will not carry
+
+Set 6 held two pairings that every Assam GK book prints and no Wikipedia article
+states: Lauhitya as the old name of the Brahmaputra, and Naranarayan as the
+greatest Koch king. The Lauhitya article says only that Lauhitya "is also the name
+of a river", and the Kamarupa article ties it to the valley. The Brahmaputra
+article does give the Assamese names, so Q10 now asks for Luit. No article ranks
+the Koch rulers, so Q14 now asks for the Narayani silver coin, which the Nara
+Narayan article states outright.
+
+The same set had one half-right answer: the earliest mention of Pragjyotisha is in
+"the Ramayana and the Mahabharata", so an option naming only the Mahabharata was
+replaced with both epics.
+
+Two stems claimed more than their sources. Bhaskaravarman "allied with"
+Harshavardhana, which is not the same as being his friend, and the 1206 incursion
+is "the first of many Turko-Afghan invasions", not simply a Muslim invasion.
+
+The lesson repeats from batch 248: a fact being true is not enough, it has to be
+in the source, and when it is not, the question moves to a fact that is.
 
 ### Batch 248, Bamuni Konwar was not Rajeswar
 
