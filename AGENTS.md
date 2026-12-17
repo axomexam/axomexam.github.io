@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 223 (batches 1 to 235) |
-| Left | 118 GK files, 3,150 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,541 |
-| Wrong answers fixed | 556 |
+| Audited with a ledger | 224 (batches 1 to 236) |
+| Left | 117 GK files, 3,125 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,566 |
+| Wrong answers fixed | 558 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,420 |
-| Next file, alphabetically | `data/mock-test/gk/art-culture/set-2.json` |
+| Explanations improved | 8,445 |
+| Next file, alphabetically | `data/mock-test/gk/art-culture/set-3.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,20 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 236, epithets are not facts
+
+Art-culture set 2 had no wrong answer but two unsourced stems. One called Madan
+Kamdev "the Khajuraho of Assam", an epithet no article uses; the site is described
+as an archaeological site in Kamrup with Uma-Maheshwar carvings on medieval temple
+stones. The other called Joysagar the largest tank of Assam when the Rudra Singha
+article says India's largest man-made tank, so the stem was raised rather than
+lowered.
+
+The lesson is that a popular epithet is a claim like any other and needs the same
+check. The Assam questions here were settled by the article for each monument, not
+by a general Assam page, which is also how the Sivadol's builder was fixed to Bar
+Raja Ambika in 1734.
 
 ### Batch 235, an invented premise and a 76% skew
 
