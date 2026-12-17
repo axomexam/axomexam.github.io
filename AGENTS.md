@@ -7121,6 +7121,20 @@ All touched files re-passed the gate, crosscheck, no-removal and positions. Repo
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
 
+### Push of batches 310 to 330 (17 December 2026) - merged after a credential detour
+
+The first attempt was blocked: the remote URL carried no token and the credential helper supplied the
+`GITHUB_TOKEN` of ARATI1880, which has `push: false` on this repo, so git returned 403. The owner then
+supplied a PAT for `axomexam` (push and admin true). The push used the token in the push URL only,
+never stored in `.git/config`:
+
+    git push https://axomexam:<PAT>@github.com/axomexam/axomexam.github.io.git audit/batches-310-330
+    tools/safe-push.sh origin main "https://axomexam:<PAT>@github.com/axomexam/axomexam.github.io.git"
+
+`safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
+secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
+completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
 ### Push attempt for batches 310 to 330 - BLOCKED on credentials (17 December 2026)
 
 All 21 batches from 310 to 330 are committed on `main` and on the branch `audit/batches-310-330`,

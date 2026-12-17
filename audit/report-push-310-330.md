@@ -1,10 +1,15 @@
 # Push report — batches 310 to 330 (21 batches, 28 files, 525 questions)
 
-Attempted 2026-12-17. **Push did not go through: the credentials in this environment cannot write to
-the repository.** Everything below is committed locally on `main` and on the branch
-`audit/batches-310-330`.
+Attempted 2026-12-17. **Merged: PR #116, squash commit `6b889ae7c6b7`, Pages build success.** The first
+attempt failed on credentials; the section below records why, and what fixed it.
 
-## Why the push failed
+## Outcome
+
+PR #116 (https://github.com/axomexam/axomexam.github.io/pull/116) squash merged as `6b889ae7c6b7`. The
+tree is identical to the audited branch tip `18c233c`. The workflow "pages build and deployment"
+completed with conclusion success on `6b889ae`.
+
+## Why the first push attempt failed
 
 ```
 remote: Permission to axomexam/axomexam.github.io.git denied to ARATI1880.
@@ -21,11 +26,12 @@ so git falls back to the credential helper, which hands out the `GITHUB_TOKEN` o
 | `$OH_GIT_CREDENTIAL_ACCESS_TOKEN_GITHUB` | — | 401 Bad credentials |
 | `git remote get-url origin` | no token embedded | — |
 
-To finish the push, either add ARATI1880 as a collaborator with write access, or drop a PAT with
-`repo` scope for a user who owns or administers `axomexam/axomexam.github.io` into the remote URL:
+The owner supplied a PAT for `axomexam` (push and admin true). The push used the token in the push URL
+only, so nothing was written to `.git/config`:
 
 ```
-git remote set-url origin https://<user>:<PAT>@github.com/axomexam/axomexam.github.io.git
+git push https://axomexam:<PAT>@github.com/axomexam/axomexam.github.io.git audit/batches-310-330
+tools/safe-push.sh origin main "https://axomexam:<PAT>@github.com/axomexam/axomexam.github.io.git"
 ```
 
 ## What is ready to push
