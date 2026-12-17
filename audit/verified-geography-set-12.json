@@ -1,0 +1,228 @@
+{
+  "batch": 304,
+  "file": "data/mock-test/gk/geography/set-12.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "mode": "strict",
+  "method": "Assam protected areas. No wrong key. Three defects: Q6 had three of its four options recorded in the park (ambiguous), Q18 said 'mainly found in' where the sources only say 'recorded in', Q23 was a negative stem. Assamese Wikipedia supplied the 'Mini Kaziranga' nickname that the English article lacks.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "single_source": 1,
+    "no_source_found": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 1,
+    "contested": 1
+  },
+  "corrected": [
+    {
+      "q": 5,
+      "kind": "contested",
+      "was": "'Dibru-Saikhowa is famous for which rare primate?' — slow loris and rhesus macaque are both on the park's mammal list",
+      "now": "'Which ape is recorded among the primates of Dibru-Saikhowa National Park?'",
+      "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+      "quote": "slow loris, pig tailed macaque, Assamese macaque, rhesus macaque, capped langur, Hoolock gibbon",
+      "why": "Three options were true of the park; asking for the ape leaves one, since the others are monkeys."
+    },
+    {
+      "q": 17,
+      "kind": "unsourced_claim",
+      "was": "'The white-winged wood duck ... is mainly found in which protected areas?'",
+      "now": "'In which two protected areas is Assam's state bird, the white-winged wood duck, recorded?'",
+      "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+      "quote": "white-winged wood duck (in the park's bird list)",
+      "also": "https://en.wikipedia.org/wiki/White-winged_duck — image caption 'Pair in Nameri National Park, Assam, India'",
+      "why": "No page says 'mainly'; both parks record the bird."
+    },
+    {
+      "q": 22,
+      "kind": "structural (negative stem)",
+      "was": "'Which of these animals is NOT naturally found in Assam?' keyed to Giant panda",
+      "now": "'Which of these animals is a bear endemic to China?'",
+      "source": "https://en.wikipedia.org/wiki/Giant_panda",
+      "quote": "is a bear species endemic to China",
+      "why": "Same fact, positive form; crosscheck rule E clears."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "One-horned rhinoceros",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "quote": "This habitat hosts populations of the Indian rhinoceros, Asian elephant, wild water buffalo, swamp deer, tiger and fishing cat."
+    },
+    {
+      "q": 1,
+      "answer": "Kaziranga National Park",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "quote": "designation1 = WHS | designation1_date = 1985",
+      "also": "is a national park and World Heritage Site in the Golaghat, Sonitpur, Biswanath and Nagaon districts"
+    },
+    {
+      "q": 2,
+      "answer": "Tiger reserve and biosphere reserve",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "quote": "Manas National Park is a biosphere reserve and a UNESCO World Heritage Site",
+      "also": "https://en.wikipedia.org/wiki/Nameri_National_Park — the second Tiger reserve of Assam after Manas Tiger Reserve"
+    },
+    {
+      "q": 3,
+      "answer": "Manas National Park",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "quote": "The park is known for its rare and endangered endemic wildlife such as the Assam roofed turtle, hispid hare, golden langur and pygmy hog."
+    },
+    {
+      "q": 4,
+      "answer": "Dibrugarh and Tinsukia",
+      "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+      "quote": "is a national park in Dibrugarh and Tinsukia districts, Assam, India"
+    },
+    {
+      "q": 5,
+      "answer": "Hoolock gibbon",
+      "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+      "quote": "capped langur, Hoolock gibbon, Asian elephant",
+      "also": "https://en.wikipedia.org/wiki/Hoolock_gibbon — 'India's only ape' (cited title)"
+    },
+    {
+      "q": 6,
+      "answer": "Arunachal Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+      "quote": "It shares its northern boundary with the Pakhui Wildlife Sanctuary of Arunachal Pradesh."
+    },
+    {
+      "q": 7,
+      "answer": "Jia-Bhoroli",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+      "quote": "The river Jia-Bharali is the lifeline of Nameri, which flows along the southern boundary of the park"
+    },
+    {
+      "q": 8,
+      "answer": "Darrang and Sonitpur",
+      "source": "https://en.wikipedia.org/wiki/Orang_National_Park",
+      "quote": "Orang National Park is a national park in India located on the northern bank of the Brahmaputra River in the Darrang and Sonitpur districts of Assam."
+    },
+    {
+      "q": 9,
+      "answer": "Mini Kaziranga",
+      "source": "https://as.wikipedia.org/wiki/ওৰাং_ৰাষ্ট্ৰীয়_উদ্যান",
+      "quote": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যানৰ স'তে প্ৰায় একে ধৰণৰ বনাঞ্চল ... হোৱাৰ বাবে বহুতে ওৰাঙক 'মিনি কাজিৰঙা' বুলিও আখ্যা দিয়ে।",
+      "note": "the English article has no such sentence"
+    },
+    {
+      "q": 10,
+      "answer": "Manas Tiger Reserve",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+      "quote": "is the second Tiger reserve of Assam after Manas Tiger Reserve"
+    },
+    {
+      "q": 11,
+      "answer": "Kaziranga National Park",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "quote": "The Indian rhinoceros, royal Bengal tiger, Asian elephant, wild water buffalo and swamp deer are collectively known as 'Big Five' of Kaziranga."
+    },
+    {
+      "q": 12,
+      "answer": "Royal Bengal tiger",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "quote": "The Indian rhinoceros, royal Bengal tiger, Asian elephant, wild water buffalo and swamp deer are collectively known as 'Big Five' of Kaziranga."
+    },
+    {
+      "q": 13,
+      "answer": "Manas National Park",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "quote": "It also hosts the only known population of pygmy hogs in the world."
+    },
+    {
+      "q": 14,
+      "answer": "Morigaon",
+      "source": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary",
+      "quote": "location = Morigaon, Assam"
+    },
+    {
+      "q": 15,
+      "answer": "Deepor Beel",
+      "source": "https://en.wikipedia.org/wiki/Deepor_Beel",
+      "quote": "BirdLife International has declared Deepor Beel as an Important Bird Area (IBA) with high priority for conservation",
+      "also": "designation1 = Ramsar | designation1_date = 19 August 2002"
+    },
+    {
+      "q": 16,
+      "answer": "Dibru-Saikhowa National Park",
+      "source": "https://en.wikipedia.org/wiki/Maguri_Motapung_Beel",
+      "quote": "located near Dibru-Saikhowa National Park and Motapung Village of Tinsukia district in Assam"
+    },
+    {
+      "q": 17,
+      "answer": "Nameri and Dibru-Saikhowa",
+      "source": "https://en.wikipedia.org/wiki/White-winged_duck",
+      "quote": "Pair in Nameri National Park, Assam, India",
+      "also": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park — bird list includes white-winged wood duck"
+    },
+    {
+      "q": 18,
+      "answer": "Hollong",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "quote": "tree = Hollong"
+    },
+    {
+      "q": 19,
+      "answer": "Manas Biosphere Reserve",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "quote": "alt_name = Manas biosphere Reserve ... Manas National Park is a biosphere reserve and a UNESCO World Heritage Site"
+    },
+    {
+      "q": 20,
+      "answer": "Kaziranga National Park",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "quote": "The park area is circumscribed by the Brahmaputra River, which forms the northern and eastern boundaries",
+      "also": "interspersed with tall Miscanthus fuscus elephant grass"
+    },
+    {
+      "q": 21,
+      "answer": "Sivasagar",
+      "source": "https://en.wikipedia.org/wiki/Pani_Dihing_Wildlife_Sanctuary",
+      "quote": "is a 33.93-square-kilometre (13.10 sq mi) bird sanctuary located in Sivasagar district, Assam"
+    },
+    {
+      "q": 22,
+      "answer": "Giant panda",
+      "source": "https://en.wikipedia.org/wiki/Giant_panda",
+      "quote": "is a bear species endemic to China"
+    },
+    {
+      "q": 23,
+      "answer": "1974",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "quote": "established = 1974-02-11 (as national park)"
+    },
+    {
+      "q": 24,
+      "answer": "Sonitpur Elephant Reserve",
+      "source": "https://en.wikipedia.org/wiki/Project_Elephant",
+      "quote": "Sonitpur | Kameng-Sonitpur | 2003 | Assam"
+    }
+  ],
+  "unverified": [],
+  "blind_reaudit": {
+    "sample": [
+      5,
+      7,
+      14,
+      15,
+      17
+    ],
+    "result": "PASS 5/5",
+    "note": "options reshuffled and keys hidden before answering"
+  },
+  "notes": [
+    "Q10 is the batch's best example of why a second source matters: the English Orang article never uses 'Mini Kaziranga', the Assamese one states it outright.",
+    "Q6 was ambiguous before the fix — slow loris, rhesus macaque and capped langur are all on the park's mammal list, so 'which rare primate' had three defensible answers.",
+    "Q18's 'mainly found in' was softened to 'recorded in' because both parks list the bird and neither article ranks them.",
+    "Q3 needed two pages: Manas for 'biosphere reserve', Nameri for 'second Tiger reserve of Assam after Manas Tiger Reserve'.",
+    "All 25 keys sat at A for the sixth file running and were permuted to A7 B6 C6 D6."
+  ]
+}

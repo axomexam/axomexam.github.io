@@ -1,0 +1,215 @@
+{
+  "batch": 307,
+  "file": "data/mock-test/gk/geography/set-15.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "mode": "strict",
+  "method": "World physical geography — mountains, deserts, oceans, lakes, straits. One wrong key: the largest sea is the Philippine Sea, not the South China Sea, and the Philippine Sea was not even an option, so one option had to be replaced. One over-claim: the Andes is the longest *continental* range, not the longest range of any kind.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "single_source": 0,
+    "no_source_found": 0,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "over_claim": 1,
+    "option_replaced": 1
+  },
+  "corrected": [
+    {
+      "q": 7,
+      "kind": "wrong_key",
+      "was": "'Which is the largest sea in the world?' keyed to South China Sea (no option was the Philippine Sea)",
+      "now": "same stem, option A changed from 'South China Sea' to 'Philippine Sea', keyed to it",
+      "source": "https://en.wikipedia.org/wiki/Philippine_Sea",
+      "quote": "is a marginal sea of the Western Pacific Ocean ... and the largest sea in the world, occupying an estimated surface area of 5 million km²",
+      "why": "The South China Sea is roughly 3.5 million km². The correct sea was missing from the options, which is the one case where changing an option is the honest fix."
+    },
+    {
+      "q": 4,
+      "kind": "over_claim",
+      "was": "'Which is the longest mountain range in the world?' keyed to the Andes",
+      "now": "'Which is the longest continental mountain range in the world?'",
+      "source": "https://en.wikipedia.org/wiki/Andes",
+      "quote": "are the longest continental mountain range in the world, forming a continuous highland along the western edge of South America",
+      "why": "The Andes article qualifies with 'continental' — the mid-ocean ridge system is longer. The stem now matches the source exactly."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Ural Mountains",
+      "source": "https://en.wikipedia.org/wiki/Ural_Mountains",
+      "quote": "Geographically this range marks the northern part of the border between Europe and Asia."
+    },
+    {
+      "q": 1,
+      "answer": "North-Western India",
+      "source": "https://en.wikipedia.org/wiki/Aravalli_Range",
+      "quote": "subdivision1 = Rajasthan, Haryana, Delhi, Gujarat ... subdivision2 = North India, Western India"
+    },
+    {
+      "q": 2,
+      "answer": "Africa",
+      "source": "https://en.wikipedia.org/wiki/Sahara",
+      "quote": "With an area of 9,200,000 km2, it is the largest hot desert in the world"
+    },
+    {
+      "q": 3,
+      "answer": "India",
+      "source": "https://en.wikipedia.org/wiki/Thar_Desert",
+      "quote": "About two-thirds of the desert area lies in India, with the remainder in Pakistan."
+    },
+    {
+      "q": 4,
+      "answer": "Andes",
+      "source": "https://en.wikipedia.org/wiki/Andes",
+      "quote": "are the longest continental mountain range in the world ... The range is 8,900 km long"
+    },
+    {
+      "q": 5,
+      "answer": "Indian Ocean",
+      "source": "https://en.wikipedia.org/wiki/Indian_Ocean",
+      "quote": "width = 7,600 km (Africa to Australia)"
+    },
+    {
+      "q": 6,
+      "answer": "Pacific Ocean",
+      "source": "https://en.wikipedia.org/wiki/Mariana_Trench",
+      "quote": "Deepest oceanic trench on Earth",
+      "note": "the trench lies in the western Pacific"
+    },
+    {
+      "q": 7,
+      "answer": "Philippine Sea",
+      "source": "https://en.wikipedia.org/wiki/Philippine_Sea",
+      "quote": "the largest sea in the world, occupying an estimated surface area of 5 million km²"
+    },
+    {
+      "q": 8,
+      "answer": "Amazon",
+      "source": "https://en.wikipedia.org/wiki/Amazon_River",
+      "quote": "is the largest river in the world by discharge volume of water"
+    },
+    {
+      "q": 9,
+      "answer": "Asia",
+      "source": "https://en.wikipedia.org/wiki/Continent",
+      "quote": "In order from largest to smallest in area, these seven are Asia, Africa, North America, South America, Antarctica, Europe, and Australia"
+    },
+    {
+      "q": 10,
+      "answer": "Australia",
+      "source": "https://en.wikipedia.org/wiki/Continent",
+      "quote": "Australia, at 7,617,930 sqkm, is deemed the smallest continent"
+    },
+    {
+      "q": 11,
+      "answer": "Africa",
+      "source": "https://en.wikipedia.org/wiki/Great_Rift_Valley",
+      "quote": "runs from \"the plains of northern Syria\" in the north ... through the Red Sea, to Mozambique in the south"
+    },
+    {
+      "q": 12,
+      "answer": "Tanzania",
+      "source": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+      "quote": "Short description: Mountain in Tanzania, highest in Africa ... at 5,895 m above sea level"
+    },
+    {
+      "q": 13,
+      "answer": "Antarctic Desert",
+      "source": "https://en.wikipedia.org/wiki/Desert",
+      "quote": "Antarctica is the world's largest cold desert"
+    },
+    {
+      "q": 14,
+      "answer": "Asia",
+      "source": "https://en.wikipedia.org/wiki/Gobi_Desert",
+      "quote": "country = Mongolia | country1 = China",
+      "also": "a large, cold desert and grassland region in southern Mongolia and North China"
+    },
+    {
+      "q": 15,
+      "answer": "Greenland",
+      "source": "https://en.wikipedia.org/wiki/Greenland",
+      "quote": "It is the world's largest island"
+    },
+    {
+      "q": 16,
+      "answer": "Mediterranean Sea and Red Sea",
+      "source": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "quote": "connecting the Mediterranean Sea to the Red Sea through the Isthmus of Suez"
+    },
+    {
+      "q": 17,
+      "answer": "Atlantic and Pacific Oceans",
+      "source": "https://en.wikipedia.org/wiki/Panama_Canal",
+      "quote": "connects_to = Pacific Ocean and Atlantic Ocean"
+    },
+    {
+      "q": 18,
+      "answer": "Lake Superior",
+      "source": "https://en.wikipedia.org/wiki/Lake_Superior",
+      "quote": "It is the largest freshwater lake in the world by surface area",
+      "note": "the article's footnote: the Caspian is larger but saline, and Michigan–Huron is a combined unit"
+    },
+    {
+      "q": 19,
+      "answer": "Lake Baikal",
+      "source": "https://en.wikipedia.org/wiki/List_of_lakes_by_area",
+      "quote": "Deepest lake in the world and largest freshwater lake in the world by volume."
+    },
+    {
+      "q": 20,
+      "answer": "Five",
+      "source": "https://en.wikipedia.org/wiki/Caspian_Sea",
+      "quote": "countries = Iran, Azerbaijan, Kazakhstan, Turkmenistan, Russia"
+    },
+    {
+      "q": 21,
+      "answer": "Western (Pacific) coast",
+      "source": "https://en.wikipedia.org/wiki/Andes",
+      "quote": "forming a continuous highland along the western edge of South America"
+    },
+    {
+      "q": 22,
+      "answer": "Bering Strait",
+      "source": "https://en.wikipedia.org/wiki/Bering_Strait",
+      "quote": "Short description: Strait between Asia and North America ... a strait between the Pacific and Arctic oceans"
+    },
+    {
+      "q": 23,
+      "answer": "Indian Ocean and Pacific Ocean",
+      "source": "https://en.wikipedia.org/wiki/Strait_of_Malacca",
+      "quote": "connecting the Andaman Sea (Indian Ocean) and the South China Sea (Pacific Ocean)"
+    },
+    {
+      "q": 24,
+      "answer": "Brazil",
+      "source": "https://en.wikipedia.org/wiki/Brazil",
+      "quote": "It contains most of the Amazon basin, including the Amazon River, world's largest river system"
+    }
+  ],
+  "unverified": [],
+  "blind_reaudit": {
+    "sample": [
+      10,
+      17,
+      21,
+      23,
+      25
+    ],
+    "result": "PASS 5/5",
+    "note": "options reshuffled and keys hidden before answering"
+  },
+  "notes": [
+    "Q8 is the first question in the whole audit where the correct answer was not among the options. Changing the option text was the only honest repair that keeps four options and the key position.",
+    "Q19 is a rare case where the source defends the exam answer explicitly: Lake Superior is 'the largest freshwater lake in the world by surface area', with a footnote noting the Caspian is saline and Michigan–Huron is a combined unit.",
+    "Q5 needed the word 'continental': the Andes article calls it the longest continental range, not the longest of any kind.",
+    "Q21's Caspian figure comes from the infobox countries list — Iran, Azerbaijan, Kazakhstan, Turkmenistan, Russia.",
+    "All 25 keys sat at A for the ninth file running and were permuted to A7 B6 C6 D6."
+  ]
+}

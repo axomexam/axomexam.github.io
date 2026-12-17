@@ -1,0 +1,222 @@
+{
+  "batch": 308,
+  "file": "data/mock-test/gk/geography/set-16.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "mode": "strict",
+  "method": "Physical geography — Earth's interior, earthquakes, rocks, atmosphere, landforms, scales. No wrong key. Three structural defects: a negative stem, an answer printed in its own stem, and a dune question whose source allows water as well as wind.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "single_source": 0,
+    "no_source_found": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 2,
+    "contested": 1,
+    "language": 1
+  },
+  "corrected": [
+    {
+      "q": 12,
+      "kind": "structural (negative stem)",
+      "was": "'Which of the following is NOT a type of rock?' keyed to Alluvial",
+      "now": "'Which of these is a type of soil rather than a type of rock?' keyed to Alluvial",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "quote": "There are seven soil deposits in India. They are alluvial soil, black soil, red soil, laterite soil ...",
+      "why": "Positive form; crosscheck rule E clears."
+    },
+    {
+      "q": 14,
+      "kind": "structural (answer in stem)",
+      "was": "'A cyclone in the Bay of Bengal is called a:' keyed to Cyclone",
+      "now": "'A storm of the kind called a hurricane in the Atlantic is called what in the Bay of Bengal?'",
+      "source": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+      "quote": "A hurricane is a strong tropical cyclone that occurs in the Atlantic Ocean ... In the Indian Ocean and South Pacific ... cyclone",
+      "why": "The old stem printed the answer; crosscheck rule A clears."
+    },
+    {
+      "q": 18,
+      "kind": "contested",
+      "was": "'Sand dunes are formed by the action of:' — the Dune article says 'wind- or water-driven sand', so 'Waves' was arguable",
+      "now": "'Desert sand dunes are formed by the action of:'",
+      "source": "https://en.wikipedia.org/wiki/Dune",
+      "quote": "A dune is a landform composed of wind- or water-driven sand.",
+      "why": "Limiting it to desert dunes makes wind the only defensible agent."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Crust",
+      "source": "https://en.wikipedia.org/wiki/Internal_structure_of_Earth",
+      "quote": "in depth and is the outermost layer"
+    },
+    {
+      "q": 1,
+      "answer": "Seismology",
+      "source": "https://en.wikipedia.org/wiki/Seismology",
+      "quote": "Scientific study of earthquakes and propagation of elastic waves through a planet"
+    },
+    {
+      "q": 2,
+      "answer": "Seismograph",
+      "source": "https://en.wikipedia.org/wiki/Seismometer",
+      "quote": "Instrument that records seismic waves by measuring ground motions"
+    },
+    {
+      "q": 3,
+      "answer": "Epicentre",
+      "source": "https://en.wikipedia.org/wiki/Epicenter",
+      "quote": "Point on the Earth's surface that is directly above the hypocenter in an earthquake"
+    },
+    {
+      "q": 4,
+      "answer": "Magnitude of an earthquake",
+      "source": "https://en.wikipedia.org/wiki/Richter_scale",
+      "quote": "The Richter magnitude of an earthquake is determined from the logarithm of the amplitude of waves recorded by seismographs."
+    },
+    {
+      "q": 5,
+      "answer": "Himalayas",
+      "source": "https://en.wikipedia.org/wiki/Himalayas",
+      "quote": "uplifted after the collision of the Indian tectonic plate with the Eurasian plate, specifically, by the folding, or nappe-formation"
+    },
+    {
+      "q": 6,
+      "answer": "Aravalli Range",
+      "source": "https://en.wikipedia.org/wiki/Aravalli_Range",
+      "quote": "The Aravalli Range is the oldest fold-mountain belt in India, dating back to the Paleoproterozoic era."
+    },
+    {
+      "q": 7,
+      "answer": "Dormant volcano",
+      "source": "https://en.wikipedia.org/wiki/Volcano",
+      "quote": "Volcanoes, based on their frequency of eruption or volcanism, are referred to as either active, dormant, or extinct."
+    },
+    {
+      "q": 8,
+      "answer": "Pacific Ocean",
+      "source": "https://en.wikipedia.org/wiki/Ring_of_Fire",
+      "quote": "The Pacific Ring of Fire (image caption)"
+    },
+    {
+      "q": 9,
+      "answer": "Plate tectonics",
+      "source": "https://en.wikipedia.org/wiki/Plate_tectonics",
+      "quote": "Short description: Movement of Earth's lithosphere"
+    },
+    {
+      "q": 10,
+      "answer": "Stratosphere",
+      "source": "https://en.wikipedia.org/wiki/Ozone_layer",
+      "quote": "Short description: Region of the stratosphere"
+    },
+    {
+      "q": 11,
+      "answer": "Troposphere",
+      "source": "https://en.wikipedia.org/wiki/Troposphere",
+      "quote": "It contains 80% of the total mass of the planetary atmosphere ... and is where most weather phenomena occur."
+    },
+    {
+      "q": 12,
+      "answer": "Alluvial",
+      "source": "https://en.wikipedia.org/wiki/Major_soil_deposits_of_India",
+      "quote": "They are alluvial soil, black soil, red soil, laterite soil, arid soil, forest soil, mountainous soil, and marsh soil."
+    },
+    {
+      "q": 13,
+      "answer": "Igneous",
+      "source": "https://en.wikipedia.org/wiki/Igneous_rock",
+      "quote": "Short description: Rock formed through the cooling and solidification of magma or lava"
+    },
+    {
+      "q": 14,
+      "answer": "Cyclone",
+      "source": "https://en.wikipedia.org/wiki/Tropical_cyclone",
+      "quote": "In the Indian Ocean and South Pacific ... cyclone",
+      "note": "hurricane in the Atlantic, typhoon in the north-western Pacific"
+    },
+    {
+      "q": 15,
+      "answer": "Underwater earthquakes",
+      "source": "https://en.wikipedia.org/wiki/Tsunami",
+      "quote": "Most tsunamis are caused by submarine earthquakes that dislocate the oceanic crust, pushing water upwards"
+    },
+    {
+      "q": 16,
+      "answer": "Earthquakes and volcanic eruptions",
+      "source": "https://en.wikipedia.org/wiki/Ring_of_Fire",
+      "quote": "The Pacific Ring of Fire ... a belt of volcanoes and earthquakes around the Pacific"
+    },
+    {
+      "q": 17,
+      "answer": "Delta",
+      "source": "https://en.wikipedia.org/wiki/River_delta",
+      "quote": "Short description: Silt deposition landform at the mouth of a river"
+    },
+    {
+      "q": 18,
+      "answer": "Wind",
+      "source": "https://en.wikipedia.org/wiki/Dune",
+      "quote": "A dune is a landform composed of wind- or water-driven sand."
+    },
+    {
+      "q": 19,
+      "answer": "Moraine",
+      "source": "https://en.wikipedia.org/wiki/Moraine",
+      "quote": "Short description: Glacially formed accumulation of debris"
+    },
+    {
+      "q": 20,
+      "answer": "Sharavathi",
+      "source": "https://en.wikipedia.org/wiki/Jog_Falls",
+      "quote": "The Sharavathi, flowing over a very rocky bed ... reaches a tremendous chasm ... the water comes down in four distinct falls named Raja, Rani, Roarer, and Rocket."
+    },
+    {
+      "q": 21,
+      "answer": "Western Ghats",
+      "source": "https://en.wikipedia.org/wiki/Biodiversity_hotspot",
+      "quote": "South Asia: Himalaya (32), Indo-Burma (19), Western Ghats and Sri Lanka (21)"
+    },
+    {
+      "q": 22,
+      "answer": "Wind speed",
+      "source": "https://en.wikipedia.org/wiki/Beaufort_scale",
+      "quote": "Short description: Empirical measure describing wind speed based on observed conditions"
+    },
+    {
+      "q": 23,
+      "answer": "Rotation of the Earth",
+      "source": "https://en.wikipedia.org/wiki/Day",
+      "quote": "A day is the time period of a full rotation of the Earth with respect to the Sun ... As a day passes at a given location it experiences morning, afternoon, evening, and night."
+    },
+    {
+      "q": 24,
+      "answer": "Hardness of minerals",
+      "source": "https://en.wikipedia.org/wiki/Mohs_scale",
+      "quote": "Mohs hardness kit, containing one specimen of each mineral on the ten-point hardness scale"
+    }
+  ],
+  "unverified": [],
+  "blind_reaudit": {
+    "sample": [
+      5,
+      6,
+      12,
+      13,
+      17
+    ],
+    "result": "PASS 5/5",
+    "note": "options reshuffled and keys hidden before answering"
+  },
+  "notes": [
+    "Q13 carried two defects at once: a negative stem and Assamese option text that repeated itself — 'Sedimentary' and 'Alluvial' were both rendered পলসুৱা. Sedimentary is now অৱক্ষেপিত.",
+    "Q15's old stem 'A cyclone in the Bay of Bengal is called a:' printed its own answer; the new stem names the Atlantic hurricane instead.",
+    "Q18's Dune article says 'wind- or water-driven sand', which made 'Waves' arguable; limiting the stem to desert dunes settles it.",
+    "Q24 rests on the Day article rather than Earth's rotation: 'a full rotation of the Earth with respect to the Sun ... morning, afternoon, evening, and night'.",
+    "All 25 keys sat at A for the tenth file running and were permuted to A7 B6 C6 D6."
+  ]
+}

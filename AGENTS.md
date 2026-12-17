@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 302 and the rules learned
+## Session record — 16 December 2026, batches 175 to 309 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 302 (batches 1 to 302) |
-| Left | 49 GK files, 1,225 questions |
-| Questions scanned | 12,216 |
-| Wrong answers fixed | 668, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,253 |
-| Explanations improved | 10,073 |
+| Audited with a ledger | 309 (batches 1 to 309) |
+| Left | 42 GK files, 1,050 questions |
+| Questions scanned | 12,391 |
+| Wrong answers fixed | 670, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,257 |
+| Explanations improved | 10,248 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-11.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-18.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,133 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 309, state-level labels that no page carries
+
+geography/set-17.json (districts of Assam) had no wrong key and seven defects, the most so far. Three
+were popular labels Wikipedia does not use: "Chirang borders Bhutan", "Dibrugarh is the Tea Capital of
+India", "the BTR lies in western Assam". Each question was rebuilt around what a page does state —
+BTR membership, "Dibrugarh has the world's largest area covered by tea gardens", "five districts on
+the north bank of the Brahmaputra".
+
+Q3 taught the sharpest lesson of the run: "smallest district of Assam" keyed to Kamrup Metropolitan
+(1,527.84 sq km) is false, because South Salmara-Mankachar is 568 sq km and Majuli 880. It is the
+smallest of the four options only, so the stem now says so.
+
+Q4's source dates its own claim — "at the time of the 2011 census ... before Hojai district was split
+from it in 2016" — so the stem now says 2011.
+
+Q5 printed its answer in the stem and Q25 was a negative stem; both were rebuilt. Q17's four options
+had to be replaced because the regional claim had no source.
+
+### Batch 308, the defect hiding in the Assamese
+
+geography/set-16.json had no wrong key and three defects. Q13 was a negative stem ("NOT a type of
+rock"), which crosscheck caught, but it also had two options that read the same in Assamese:
+Sedimentary and Alluvial were both পলসুৱা. The English side looked clean; only the Assamese side
+showed the collision. Sedimentary is now অৱক্ষেপিত.
+
+Q15's stem "A cyclone in the Bay of Bengal is called a:" printed its own answer — crosscheck rule A.
+It now names the Atlantic hurricane and asks what the same storm is called in the Bay of Bengal.
+
+Q19 asked what forms sand dunes; the Dune article says "wind- or water-driven sand", which made the
+"Waves" option arguable. "Desert sand dunes" settles it.
+
+Q24 is a good example of finding the right page: Earth's rotation does not say "day and night", but
+the Day article does — "a full rotation of the Earth with respect to the Sun ... morning, afternoon,
+evening, and night".
+
+### Batch 307, when the right answer is not among the options
+
+geography/set-15.json is almost nothing but superlatives and it produced the second wrong key. Q8
+asked the largest sea and keyed the South China Sea, but the Philippine Sea article says it "is the
+largest sea in the world, occupying an estimated surface area of 5 million km²". The Philippine Sea
+was not even one of the four options — South China Sea, Mediterranean, Caribbean, Red Sea. That is
+the case the rules reserve an option change for: option A now reads "Philippine Sea".
+
+Q5's Andes is the "longest continental mountain range", not the longest range of any kind; the
+mid-ocean ridge is longer. The stem now carries the word continental.
+
+Q19 survived because Lake Superior's article states "largest freshwater lake in the world by
+surface area" and footnotes the two caveats (the Caspian is saline; Michigan–Huron is a single
+hydrological unit). Those caveats belong in the explanation, not in silence.
+
+### Batch 306, a true key with no source
+
+geography/set-14.json (climate, soils, crops) had no wrong key and still five defects. Q3 asked the
+largest wheat-producing state and keyed Uttar Pradesh, which is correct, but no article ranks the
+states; the only figure available is "Punjab produces 18% of India's wheat, which has led to the
+state getting the title of Granary of India". The stem now asks that. A right answer without a
+source counts as a defect, exactly like a wrong one.
+
+Q19 keyed "Brahmaputra and Barak valleys"; the Assam tea article names only the Brahmaputra, so the
+option was narrowed. Q25's "most fertile" became "very fertile, rich in potash, phosphoric acid and
+lime" because that is what the soil article actually says.
+
+Q14 and Q22 repeated facts from Q6 and Q13. Replacements: jute's "plain alluvial soil and standing
+water", and the Rabi classification.
+
+Watch out for stems that echo their own keyed option — a first draft of Q17 did that and had to be
+reverted.
+
+### Batch 305, "largest" doing two jobs
+
+geography/set-13.json had the first wrong key since batch 301. Q6 asked the largest tributary of the
+Ganga and keyed the Yamuna. The Ganges article says "The Ghaghara (Karnali) ... is the largest
+tributary of the Ganges by discharge", while the Yamuna article calls itself "the second-largest
+tributary river of the Ganges by discharge and the longest tributary in India". The word largest was
+carrying both meanings; the stem now asks the longest.
+
+Two questions repeated facts already in the same file (Narmada flowing west, Godavari as Dakshin
+Ganga). dup_answers.py compares text across files and never sees this; it takes reading all 25
+questions together. Both were replaced with different sourced facts.
+
+"Largest river basin in India" has no source on Wikipedia at all. The Godavari article states
+"third largest basin in India, covering about 10% of the total geographical area", so the question
+now asks that and the key moved to the Godavari.
+
+All 25 keys were at A for the seventh file running.
+
+### Batch 304, three defects the tools cannot see
+
+geography/set-12.json (Assam protected areas) scored 3 under the strict rule, 0 under the old one,
+and no wrong key. The three are worth keeping because two of them passed every automated check.
+
+Q6 asked "which rare primate" about Dibru-Saikhowa. The park's mammal list carries slow loris,
+rhesus macaque, capped langur and hoolock gibbon in one sentence, so three of the four options were
+true. Asking for the ape fixes it, since only the gibbon is one. Ambiguity of this kind is invisible
+to audit_file.py and crosscheck.py; it only shows when the options are checked against the same
+sentence as the answer.
+
+Q10 ("Mini Kaziranga") has no English sentence at all — the Assamese Orang article states it. One
+more reason to fetch the Assamese page for anything Assam-specific.
+
+Q18 said "mainly found in", which neither park article supports; both simply record the bird, so
+the stem now says "recorded".
+
+Blind re-audit seed 304 matched 5/5. All 25 keys were at A for the sixth file running.
+
+### Batch 303, strict mode: unsourced counts as a defect
+
+From batch 303 the ledger scores four kinds of defect, not one: `wrong_key`, `unsourced_claim`,
+`wrong_figure` and `structural`. A question whose answer is true but whose claim has no sentence
+behind it now counts. geography/set-11.json scored 6 under this rule and 0 under the old one.
+
+The six: "second longest river of Assam" (no page ranks Assam's rivers), the Dhansiri "forming the
+boundary" (the article gives districts in two states), "Sorrow of Assam" (an epithet no article
+states), "does NOT pass through Karbi Anglong" (replaced by Assam's physiography sentence), the
+answer "Barak" printed in the stem, and a second negative stem. Every replacement is anchored to a
+quoted sentence.
+
+Two lessons. First, a textbook epithet is not a source; the Assamese article's own sentence
+("লুইতৰ বানপানী অসমৰ এটা প্ৰধান সমস্যা") carries the same fact and can be quoted. Second, a
+negative stem can always be turned into a positive one about the same fact, and that also clears
+crosscheck rule E.
+
+Blind re-audit is now part of every batch: five questions drawn with a fixed seed, options
+reshuffled, keys hidden, answered from sources. Batch 303 matched 5/5.
+
+All 25 keys were at A for the fifth file running.
 
 ### Batch 302, an Assam-only set and the qualifier rule
 

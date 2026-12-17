@@ -1,0 +1,95 @@
+{
+  "batch": 304,
+  "file": "data/mock-test/gk/geography/set-12.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-17",
+  "mode": "strict",
+  "summary": {
+    "scanned": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 1,
+    "contested": 1,
+    "defects_total": 3,
+    "single_source": 1,
+    "no_source_found": 0,
+    "explanation_rewrites": 25,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "blind_reaudit": "5/5 PASS",
+    "note": "Strict mode. No wrong key; one ambiguous question (three true options), one over-claimed 'mainly', one negative stem.",
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 3
+  },
+  "defects": [
+    {
+      "q": 6,
+      "kind": "contested",
+      "detail": "slow loris, rhesus macaque and capped langur are all on Dibru-Saikhowa's mammal list, so 'which rare primate' had three true options; now asks for the ape"
+    },
+    {
+      "q": 18,
+      "kind": "unsourced_claim",
+      "detail": "'mainly found in Nameri and Dibru-Saikhowa' — both parks record the bird, neither article ranks them; stem now says 'recorded'"
+    },
+    {
+      "q": 23,
+      "kind": "structural",
+      "detail": "negative stem 'is NOT naturally found in Assam' — rewritten as 'which of these animals is a bear endemic to China'"
+    }
+  ],
+  "factual": [],
+  "structural": [],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0,
+    "note": "before the fix: E1 (Q23)"
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "dup_answers": "no duplicate entry for this file",
+  "superlatives": "no superlative question flagged in this file",
+  "verified_file": "audit/verified-geography-set-12.json",
+  "report": "audit/report-batch-304.md",
+  "notes": [
+    "Second strict-mode batch: 3 defects where the old rule would have said 0.",
+    "Q10 rests on Assamese Wikipedia alone; the English Orang article has no 'Mini Kaziranga' sentence. Logged as single_source.",
+    "Q6 is the first ambiguity caught by strict review rather than by a tool: three of four options were species recorded in the park.",
+    "Blind re-audit seed 304: Q5, Q7, Q14, Q15, Q17 — 5/5 matched."
+  ]
+}

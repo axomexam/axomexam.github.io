@@ -1,0 +1,107 @@
+{
+  "batch": 306,
+  "file": "data/mock-test/gk/geography/set-14.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-17",
+  "mode": "strict",
+  "summary": {
+    "scanned": 25,
+    "already_correct": 20,
+    "removed": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 2,
+    "over_claim": 1,
+    "contested": 1,
+    "defects_total": 5,
+    "single_source": 0,
+    "no_source_found": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 5,
+    "explanation_rewrites": 25,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "blind_reaudit": "5/5 PASS",
+    "note": "Strict mode. No wrong key; two unsourced rankings/superlatives, one over-claim, two duplicate facts."
+  },
+  "defects": [
+    {
+      "q": 3,
+      "kind": "unsourced_claim",
+      "detail": "'largest wheat producer' keyed to Uttar Pradesh; no page ranks states, only Punjab's 18% is stated, so the stem now asks that and the key moved to Punjab"
+    },
+    {
+      "q": 14,
+      "kind": "duplicate_fact",
+      "detail": "same fact as Q6 (black soil ↔ cotton); replaced with jute's need for alluvial soil and standing water"
+    },
+    {
+      "q": 19,
+      "kind": "over_claim",
+      "detail": "'Brahmaputra and Barak valleys' — the Assam tea article names only the Brahmaputra valley; option narrowed to 'Brahmaputra valley'"
+    },
+    {
+      "q": 22,
+      "kind": "duplicate_fact",
+      "detail": "same fact as Q13 (a millet identification); replaced with the Rabi classification, key wheat"
+    },
+    {
+      "q": 25,
+      "kind": "unsourced_claim",
+      "detail": "'most fertile soil' — sources say 'very fertile'; stem now quotes the potash/phosphoric acid/lime description"
+    }
+  ],
+  "factual": [],
+  "structural": [],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0,
+    "note": "clean before the fixes as well"
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "dup_answers": "no duplicate entry for this file",
+  "superlatives": "no superlative question flagged in this file",
+  "verified_file": "audit/verified-geography-set-14.json",
+  "report": "audit/report-batch-306.md",
+  "notes": [
+    "Fourth strict-mode batch, second in a row with no wrong key but real sourcing defects.",
+    "Q3 shows the other half of the problem: a true answer with no source still counts as a defect.",
+    "Two intra-file duplicates again, both invisible to dup_answers.py.",
+    "Blind re-audit seed 306: Q7, Q9, Q14, Q17, Q25 — 5/5 matched."
+  ]
+}

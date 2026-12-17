@@ -1,0 +1,123 @@
+{
+  "batch": 309,
+  "file": "data/mock-test/gk/geography/set-17.json",
+  "subject": "GK — Geography (Assam districts)",
+  "questions": 25,
+  "checked_on": "2026-12-17",
+  "mode": "strict",
+  "summary": {
+    "scanned": 25,
+    "already_correct": 18,
+    "removed": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 2,
+    "over_claim": 2,
+    "duplicate_fact": 0,
+    "defects_total": 7,
+    "single_source": 0,
+    "no_source_found": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 2,
+    "total_corrections": 7,
+    "explanation_rewrites": 25,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "blind_reaudit": "5/5 PASS",
+    "note": "Strict mode. No wrong key. Two over-claims, three unsourced labels, two structural."
+  },
+  "defects": [
+    {
+      "q": 3,
+      "kind": "over_claim",
+      "detail": "'smallest district of Assam' keyed to Kamrup Metropolitan (1527.84 sq km); South Salmara-Mankachar is 568 and Majuli 880, so the stem now says 'of these districts'"
+    },
+    {
+      "q": 4,
+      "kind": "over_claim",
+      "detail": "'highest population' — the Nagaon article ties it to the 2011 census and notes Hojai was split off in 2016; stem now says 2011"
+    },
+    {
+      "q": 5,
+      "kind": "structural",
+      "detail": "stem printed its own answer (Karbi Anglong -> Karbi); now asks about the district headquartered at Diphu"
+    },
+    {
+      "q": 10,
+      "kind": "unsourced_claim",
+      "detail": "no article says Chirang borders Bhutan; question now asks BTR membership, which the BTR table states"
+    },
+    {
+      "q": 15,
+      "kind": "unsourced_claim",
+      "detail": "'Tea Capital of India' is not on any page; replaced with 'world's largest area under tea gardens'"
+    },
+    {
+      "q": 17,
+      "kind": "unsourced_claim",
+      "detail": "the BTR article never says 'western Assam'; question now asks how many districts, options replaced"
+    },
+    {
+      "q": 25,
+      "kind": "structural",
+      "detail": "negative stem 'does NOT border Bangladesh' replaced with 'headquarters at Silchar', key Cachar"
+    }
+  ],
+  "factual": [],
+  "structural": [
+    {
+      "q": 5
+    },
+    {
+      "q": 25
+    }
+  ],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0,
+    "note": "before the fixes: A1 (Q5), E1 (Q25)"
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD (Q17's four options were rewritten)",
+  "dup_answers": "no duplicate entry for this file",
+  "superlatives": "no superlative question flagged by the tool, though Q3 and Q4 are superlatives",
+  "verified_file": "audit/verified-geography-set-17.json",
+  "report": "audit/report-batch-309.md",
+  "notes": [
+    "Seventh strict-mode batch; the most defects so far without a single wrong key.",
+    "State-level exam facts lean on labels ('Tea Capital', 'western Assam', 'Manchester of Assam') that Wikipedia often does not carry; each was replaced with a stated fact.",
+    "Q3 shows the danger of 'of Assam' against 'of these four' — the district ranking changes with the frame.",
+    "Blind re-audit seed 309: Q1, Q3, Q5, Q7, Q10 — 5/5 matched."
+  ]
+}

@@ -1,0 +1,253 @@
+{
+  "batch": 303,
+  "file": "data/mock-test/gk/geography/set-11.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "mode": "strict",
+  "method": "Brahmaputra river system and Assam rivers. No wrong key; six questions carried a claim no page states (the 'second longest river', the 'Sorrow of Assam' epithet, the Dhansiri boundary, Karbi Anglong's absence from the river) or a form defect (answer printed in the stem, negative stem). Each was rebuilt onto a sentence the sources do state. Assamese Wikipedia used as the second source for Q9, Q14, Q19 and Q25.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "single_source": 0,
+    "no_source_found": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 4,
+    "wrong_figure": 0,
+    "structural": 2,
+    "contested": 1
+  },
+  "corrected": [
+    {
+      "q": 5,
+      "kind": "unsourced_claim",
+      "was": "'Which is the second longest river of Assam?' keyed to Barak",
+      "now": "'Which of these rivers flows through Mizoram before entering Assam?' keyed to Barak",
+      "source": "https://en.wikipedia.org/wiki/Barak_River",
+      "quote": "through the states of Manipur, Mizoram and Assam in India",
+      "why": "No article ranks Assam's rivers by length; the route through three states is stated."
+    },
+    {
+      "q": 9,
+      "kind": "unsourced_claim",
+      "was": "'The Dhansiri river forms the boundary between which two states?' keyed to Assam and Nagaland",
+      "now": "'The Dhansiri, a tributary of the Brahmaputra, flows through which two states?'",
+      "source": "https://en.wikipedia.org/wiki/Dhansiri_River",
+      "quote": "The Dhansiri is an Indian river of Golaghat District of Assam and the Chümoukedima District and Dimapur District of Nagaland.",
+      "why": "The article gives the districts in two states, not a boundary claim."
+    },
+    {
+      "q": 13,
+      "kind": "unsourced_claim",
+      "was": "'Which river is known as the Sorrow of Assam due to frequent floods?' keyed to Brahmaputra",
+      "now": "'Which river's floods are described as a major problem of Assam, eroding villages and fields every year?'",
+      "source": "https://as.wikipedia.org/wiki/ব্ৰহ্মপুত্ৰ",
+      "quote": "লুইতৰ বানপানী অসমৰ এটা প্ৰধান সমস্যা হৈ উঠিছে।",
+      "why": "The epithet 'Sorrow of Assam' is not stated in any article; the Assamese article calls the Brahmaputra's floods a major problem of Assam outright."
+    },
+    {
+      "q": 15,
+      "kind": "unsourced_claim + negative stem",
+      "was": "'The Brahmaputra does NOT pass through which of these Assam districts?' keyed to Karbi Anglong",
+      "now": "'Which of these districts forms the Deccan Plateau part of Assam's physiography?'",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "quote": "The Northern Himalayas (Eastern Hills), The Northern Plains (Brahmaputra plain) and Deccan Plateau (Karbi Anglong).",
+      "why": "No page states where the river does not flow; Assam's physiography assigns the Deccan Plateau block to Karbi Anglong, which is the same fact stated positively."
+    },
+    {
+      "q": 20,
+      "kind": "structural (answer in stem)",
+      "was": "'Which is the principal and longest river of the Barak valley?' keyed to Barak",
+      "now": "'Which river drains the valley of southern Assam and enters Bangladesh as the Surma?'",
+      "source": "https://en.wikipedia.org/wiki/Barak_River",
+      "quote": "It flows into Bangladesh where it bifurcates into the Surma River and the Kushiyara River",
+      "why": "The old stem printed the answer; the new one asks the same fact without naming it."
+    },
+    {
+      "q": 23,
+      "kind": "structural (negative stem)",
+      "was": "'Which of these rivers does NOT join the Brahmaputra within India?' keyed to Barak",
+      "now": "'Which of these rivers joins the Meghna system in Bangladesh?'",
+      "source": "https://en.wikipedia.org/wiki/Barak_River",
+      "quote": "bifurcates into the Surma River and the Kushiyara River which converge again to become the Meghna River",
+      "why": "Same fact, positive form; crosscheck rule E clears."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Yarlung Tsangpo",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "It is known as the Brahmaputra in Assam, Yarlung Tsangpo in Tibetan, the Siang/Dihang River in the Mishmi language, and Jamuna River in Bangladesh."
+    },
+    {
+      "q": 1,
+      "answer": "Subansiri",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River",
+      "quote": "It is the largest tributary of the Brahmaputra contributing 7.92% of the Brahmaputra's total flow."
+    },
+    {
+      "q": 2,
+      "answer": "Sadiya",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "descends into a low-lying basin as it enters northeastern Assam state. Just west of the town of Sadiya, the river again turns to the southwest"
+    },
+    {
+      "q": 3,
+      "answer": "Bangladesh",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "and Jamuna River in Bangladesh",
+      "also": "https://as.wikipedia.org/wiki/ব্ৰহ্মপুত্ৰ — যমুনা নামেৰে বাংলাদেশত সোমাই"
+    },
+    {
+      "q": 4,
+      "answer": "Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Majuli",
+      "quote": "World's largest river island, Majuli, becomes India's first island district"
+    },
+    {
+      "q": 5,
+      "answer": "Barak",
+      "source": "https://en.wikipedia.org/wiki/Barak_River",
+      "quote": "through the states of Manipur, Mizoram and Assam in India"
+    },
+    {
+      "q": 6,
+      "answer": "Manipur",
+      "source": "https://en.wikipedia.org/wiki/Barak_River",
+      "quote": "From its source at Liyai Kullen Village in the Senapati district of Manipur"
+    },
+    {
+      "q": 7,
+      "answer": "Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Kopili_River",
+      "quote": "mouth_location = Brahmaputra River"
+    },
+    {
+      "q": 8,
+      "answer": "Manas",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "tributaries_right = Kameng, Jia Bhoroli, Manas, Beki, Raidak, Jaldhaka, Teesta, Subansiri",
+      "also": "https://as.wikipedia.org/wiki/ব্ৰহ্মপুত্ৰ — section অসমত ব্ৰহ্মপুত্ৰ নদীৰ উপনদীসমূহ, উত্তৰ দিশৰ উপনৈ lists মানস"
+    },
+    {
+      "q": 9,
+      "answer": "Assam and Nagaland",
+      "source": "https://en.wikipedia.org/wiki/Dhansiri_River",
+      "quote": "of Golaghat District of Assam and the Chümoukedima District and Dimapur District of Nagaland"
+    },
+    {
+      "q": 10,
+      "answer": "Bangladesh",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "and Jamuna River in Bangladesh"
+    },
+    {
+      "q": 11,
+      "answer": "Subansiri",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River",
+      "quote": "It is the largest tributary of the Brahmaputra",
+      "also": "infobox tributaries_right places Subansiri on the north bank"
+    },
+    {
+      "q": 12,
+      "answer": "Himalayas",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_Valley",
+      "quote": "is a region situated between hill ranges of the eastern Himalayan range"
+    },
+    {
+      "q": 13,
+      "answer": "Brahmaputra",
+      "source": "https://as.wikipedia.org/wiki/ব্ৰহ্মপুত্ৰ",
+      "quote": "লুইতৰ বানপানী অসমৰ এটা প্ৰধান সমস্যা হৈ উঠিছে।",
+      "also": "en: Such a rise in discharge often results in severe catastrophic issues, including flooding and erosion"
+    },
+    {
+      "q": 14,
+      "answer": "Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "is joined by two mountain streams, the Lohit, and the Dibang. Below that confluence ... the river is known as the Brahmaputra"
+    },
+    {
+      "q": 15,
+      "answer": "Karbi Anglong",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "quote": "The Northern Himalayas (Eastern Hills), The Northern Plains (Brahmaputra plain) and Deccan Plateau (Karbi Anglong)."
+    },
+    {
+      "q": 16,
+      "answer": "Dibrugarh",
+      "source": "https://en.wikipedia.org/wiki/Burhi_Dihing",
+      "quote": "flows through Tinsukia and Dibrugarh Districts in Assam to its confluence with the Brahmaputra at Dihingmukh"
+    },
+    {
+      "q": 17,
+      "answer": "Manas",
+      "source": "https://en.wikipedia.org/wiki/Manas_River",
+      "quote": "Manas River on the Assam-Bhutan border",
+      "also": "before it joins the Brahmaputra at Jogighopa"
+    },
+    {
+      "q": 18,
+      "answer": "Arunachal Pradesh",
+      "source": "https://as.wikipedia.org/wiki/ব্ৰহ্মপুত্ৰ",
+      "quote": "প্ৰথমে চিয়াং তাৰ পিছত দিহাং নামেৰে অৰুণাচল ৰাজ্যৰ মাজেৰে বৈ গৈ অসমত প্ৰৱেশ কৰে।"
+    },
+    {
+      "q": 19,
+      "answer": "Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Umananda_Island",
+      "quote": "is the smallest inhabited river islet in the middle of river Brahmaputra, flowing through the city of Guwahati"
+    },
+    {
+      "q": 20,
+      "answer": "Barak",
+      "source": "https://en.wikipedia.org/wiki/Barak_River",
+      "quote": "It flows into Bangladesh where it bifurcates into the Surma River and the Kushiyara River"
+    },
+    {
+      "q": 21,
+      "answer": "Flood control and water resource management",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "Flood-control measures are taken by the water resource department and the Brahmaputra Board"
+    },
+    {
+      "q": 22,
+      "answer": "National Waterway 2",
+      "source": "https://en.wikipedia.org/wiki/National_Waterway_2",
+      "quote": "is a section of the Brahmaputra River having a length of 891 km between the Bangladesh border near Dhubri and Sadiya in Assam"
+    },
+    {
+      "q": 23,
+      "answer": "Barak",
+      "source": "https://en.wikipedia.org/wiki/Barak_River",
+      "quote": "bifurcates into the Surma River and the Kushiyara River which converge again to become the Meghna River"
+    },
+    {
+      "q": 24,
+      "answer": "High discharge and loose alluvial soil",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "Such a rise in discharge often results in severe catastrophic issues, including flooding and erosion",
+      "also": "as WP: ব্ৰহ্মপুত্ৰৰ গৰাখহনীয়াই বছৰি অসমৰ অনেক গাঁও-ভুই, খেতি-পথাৰ আদি খহাই"
+    }
+  ],
+  "unverified": [],
+  "blind_reaudit": {
+    "sample": [
+      2,
+      3,
+      7,
+      8,
+      24
+    ],
+    "result": "PASS 5/5",
+    "note": "options reshuffled and keys hidden before answering"
+  },
+  "notes": [
+    "Strict mode: an answer that is true but whose claim has no sentence behind it counts as a defect. Six questions fell in that class and were rebuilt.",
+    "'Sorrow of Assam' is a textbook epithet with no Wikipedia sentence; the Assamese article says the Brahmaputra's floods are a major problem of Assam, which is the same claim in sourced words.",
+    "Q16 was both negative in form and unsourced as written; Assam's physiography sentence ('Deccan Plateau (Karbi Anglong)') gave a positive replacement.",
+    "Q22's explanation dropped the year 1980, which the Brahmaputra Board article (404) could not confirm; the flood-control role is stated on the river page.",
+    "All 25 keys sat at A for the fifth file running and were permuted to A7 B6 C6 D6."
+  ]
+}
