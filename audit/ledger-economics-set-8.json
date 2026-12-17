@@ -1,0 +1,112 @@
+{
+  "batch": 290,
+  "file": "data/mock-test/gk/economics/set-8.json",
+  "subject": "GK — Economics / Banking",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 23,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 25,
+    "total_corrections": 34,
+    "language_fixes": 12,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "No wrong answers. Two stems reworded to clear consistency rules: the demonetisation stem printed '1000' and tripped crosscheck C, and the RBI NOT-question tripped crosscheck E. Twelve Assamese repairs, including 'ৰত্নপত্ৰ বজাৰ' which meant a gems market, not a securities market."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 15,
+      "fix": "stem: '500 and 1000 rupee notes' -> '₹500 and ₹1,000 notes' so the denomination stops reading as a year (crosscheck C)"
+    },
+    {
+      "q": 20,
+      "fix": "stem: 'Which of the following is NOT a function of the RBI?' -> 'Which of these is performed by commercial banks rather than the Reserve Bank?' (crosscheck E); key unchanged"
+    }
+  ],
+  "language": [
+    {
+      "q": 4,
+      "fix": "option SEBI given Assamese text"
+    },
+    {
+      "q": 10,
+      "fix": "option NABARD given Assamese text"
+    },
+    {
+      "q": 11,
+      "fix": "options IRDAI, SEBI, RBI, NABARD given Assamese text"
+    },
+    {
+      "q": 24,
+      "fix": "options SIDBI, SEBI, DICGC, NABARD given Assamese text"
+    },
+    {
+      "q": 11,
+      "fix": "AS stem and explanation: 'ৰত্নপত্ৰ বজাৰ' (gems market) -> 'চিকিউৰিটিজ বজাৰ'"
+    },
+    {
+      "q": 25,
+      "fix": "AS option and explanation: 'চৰকাৰী ৰত্নপত্ৰ' -> 'চৰকাৰী চিকিউৰিটিজ'"
+    },
+    {
+      "q": 18,
+      "fix": "AS stem 'কিৰ সৈতে' -> 'কিহৰ সৈতে'"
+    },
+    {
+      "q": 22,
+      "fix": "AS stem 'কিসকুৱা ক্ষেত্ৰত' -> 'কি ক্ষেত্ৰত'"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 5,
+      "B": 7,
+      "C": 7,
+      "D": 6,
+      "longest_run": 2,
+      "result": "PASS"
+    },
+    "after": {
+      "A": 5,
+      "B": 7,
+      "C": 7,
+      "D": 6,
+      "longest_run": 2,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-8.json",
+  "report": "audit/report-batch-290.md",
+  "notes": [
+    "'ৰত্নপত্ৰ' means gem or jewel, so 'ৰত্নপত্ৰ বজাৰ' read as a gems market. Securities is 'চিকিউৰিটিজ'.",
+    "Both crosscheck hits were real: C on a denomination that looked like a year, E on a NOT stem.",
+    "Spread passed on arrival, so no rebalance."
+  ]
+}

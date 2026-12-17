@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 289 and the rules learned
+## Session record — 16 December 2026, batches 175 to 290 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 289 (batches 1 to 289) |
-| Left | 62 GK files, 1,550 questions |
-| Questions scanned | 11,891 |
+| Audited with a ledger | 290 (batches 1 to 290) |
+| Left | 61 GK files, 1,525 questions |
+| Questions scanned | 11,916 |
 | Wrong answers fixed | 662, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,252 |
-| Explanations improved | 9,770 |
+| Explanations improved | 9,795 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-8.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-9.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 290, "securities" translated as gems, and a denomination read as a year
+
+economics/set-8.json is RBI, policy rates, reserve ratios, nationalisation and payments. No
+wrong answers.
+
+Q11's Assamese stem read "ৰত্নপত্ৰ বজাৰ", which is a gems market: ৰত্নপত্ৰ means gem or
+jewel, not a security. The English said securities market, so the two columns asked
+different questions and no gate noticed, because the Assamese was fully Assamese. Watch for
+"securities": machine translation lands on jewellery, and the fix is চিকিউৰিটিজ.
+
+Crosscheck C read the denomination in "500 and 1000 rupee notes" as a year against the
+answer 2016. Writing "₹500 and ₹1,000" breaks the year pattern without changing the fact.
+This is the second flavour of rule C after the real year mismatches: a number that is not a
+year at all.
+
+Crosscheck E rejected the RBI NOT-question, as it did in batch 284. The positive rewrite
+("Which of these is performed by commercial banks rather than the Reserve Bank?") keeps the
+key and the teaching point.
 
 ### Batch 289, search the text before declaring a term unsourced
 
