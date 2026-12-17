@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 329 (batches 1 to 329) |
+| Audited with a ledger | 330 (batches 1 to 330) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 23 GK files, 575 questions |
-| Questions scanned | 12,891 |
+| Left | 22 GK files, 550 questions |
+| Questions scanned | 12,916 |
 | Wrong answers fixed | 681, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,279 |
-| Explanations improved | 10,748 |
+| Structural fixes (answer text did not match its option) | 3,281 |
+| Explanations improved | 10,773 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-6.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-7.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 330, a label and a president the page does not quite give
+
+Q2 was built on "Father of the Indian Constitution", a label the Ambedkar page never uses - the only
+"Father" there is the meaning of "Babasaheb" - so the stem moved to a fact the page states outright,
+"Sworn in as India's first Law and Justice Minister", with the same key. Q4 asked for the President of
+the Constituent Assembly while the page's infobox separates "First President: Sachchidananda Sinha"
+from "President (Permanent): Dr. Rajendra Prasad", and both names were in the options, so the stem now
+says permanent. Q13 was the second lower-case negative stem in two files ("and not to foreigners"),
+confirming that rule E's capitals-only regex needs a human read every time. Q14's explanation cited
+Article 300A again, the same number no page carries as in batch 328, so the clause was dropped. No key
+moved in this file.
 
 ### Batch 329, a district that was added after the file was written
 

@@ -1,0 +1,106 @@
+{
+ "batch": 330,
+ "file": "data/mock-test/gk/polity/set-6.json",
+ "subject": "Political Science - Constitution & Fundamental Rights",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 4,
+  "single_source": 0,
+  "no_source_found": 2,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 4,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Constitution basics and Fundamental Rights. Every key held: 26 November 1949 adoption, 26 January 1950 commencement, Ambedkar chairing the Drafting Committee, Rajendra Prasad as president of the Constituent Assembly, the Preamble from the USA, the 42nd Amendment words, six Fundamental Rights, Articles 17, 18, 14, 21, 21A, 19, 23, 24, 25-28, 29-30, 32, habeas corpus, Articles 20 and 21 surviving an emergency, the 44th Amendment and the Preamble text. Q2's 'Father of the Indian Constitution' label is not on the Ambedkar page, so the question now asks for the first Minister of Law and Justice, which the page states. Q4 needed 'permanent' because the page lists Sinha as first president. Q13 was a lower-case negative stem. Q14's explanation cited Article 300A, which no page carries. All 25 explanations rewritten and all 25 quotes verify verbatim."
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "unsourced_claim",
+   "detail": "'Father of the Indian Constitution' appears on no page; replaced with the first Minister of Law and Justice, which the Ambedkar page states."
+  },
+  {
+   "q": 4,
+   "type": "unsourced_claim",
+   "detail": "the page separates the first president (Sinha) from the permanent one (Prasad); the stem now says permanent."
+  },
+  {
+   "q": 13,
+   "type": "structural",
+   "detail": "negative stem in lower case ('not to foreigners'); reworded positively."
+  },
+  {
+   "q": 14,
+   "type": "unsourced_claim",
+   "detail": "Article 300A is on no page; dropped from the explanation."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   2,
+   4,
+   14
+  ],
+  "corrected_explanations": [
+   14
+  ]
+ },
+ "structural": {
+  "stem_reworded": [
+   2,
+   4,
+   13
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=4 B=9 C=10 D=2",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 330,
+  "picked": [
+   1,
+   2,
+   12,
+   17,
+   19
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 8,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-6.json",
+  "audit/ledger-polity-set-6.json",
+  "audit/report-batch-330.md"
+ ]
+}
