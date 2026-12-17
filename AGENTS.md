@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 295 and the rules learned
+## Session record — 16 December 2026, batches 175 to 296 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 295 (batches 1 to 295) |
-| Left | 56 GK files, 1,400 questions |
-| Questions scanned | 12,041 |
-| Wrong answers fixed | 665, as `python3 audit/progress.py` reports |
+| Audited with a ledger | 296 (batches 1 to 296) |
+| Left | 55 GK files, 1,375 questions |
+| Questions scanned | 12,066 |
+| Wrong answers fixed | 666, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,252 |
-| Explanations improved | 9,898 |
+| Explanations improved | 9,923 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-4.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-5.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,23 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 296, the rice bowl sits on another state, and Manas contradicts itself
+
+geography/set-4.json keyed "Rice Bowl of India" to Andhra Pradesh. No article says that;
+Chhattisgarh carries `nickname = Rice bowl of India` in its infobox. The keyed option was replaced
+and the answer left at D. That is the second epithet-on-the-wrong-subject in three batches after
+Orang/"Mini Kaziranga", so treat every nickname as a claim needing its own quote.
+
+Manas showed the opposite failure. The standard wording is "the Manas rises in Bhutan", but the
+article says the main stem, the Tawang Chu, rises in Tawang district of Arunachal Pradesh, while
+Bhutan carries the longest stretch (272 km against 104 in Assam). The stem now asks the longest
+stretch. When the article contradicts the guide-book sentence, ask what the article can carry.
+
+Two smaller things. Himadri is the *highest* range, not the northernmost, because Wikipedia's
+four-range scheme puts the Tibetan Himalaya north of it. And the Assamese name for the
+white-winged duck (দেওহাঁহ, from its eerie call) exists only on Assamese Wikipedia — that is a
+legitimate source and should be used rather than leaving a name unsourced.
 
 ### Batch 295, no wrong answer but two overstated stems
 
