@@ -1,0 +1,183 @@
+{
+  "batch": 252,
+  "file": "data/mock-test/gk/assam-history/set-9.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Every date in this file was checked against the treaty, uprising, magazine, province or district article that carries it, and the three stems that claimed a first or a credited reform were tested against those same articles.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 0,
+    "no_source_found": 2,
+    "corrected": 3,
+    "contested": 0,
+    "note": "No answer in this set was wrong. Three stems claimed more than their sources: David Scott as the first agent in Assam, Phulaguri as the first peasant uprising, and Scott as the reorganiser of Assam's administration. All three were rewritten on facts the articles state, with the answers unchanged."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "was": "\"Who was the first British Agent to the Governor-General appointed in Assam after 1826?\" answered David Scott",
+      "now": "\"Who was the British Agent to the Governor-General in North East India under whom Maniram Dewan served?\" answered David Scott",
+      "why": "David Scott is sourced as the agent, but no article calls him the first such appointee in Assam. The Shillong article calls him \"the agent of the governor-general for North East Frontier\" and the Maniram Dewan article places Maniram under him, so the stem now asks that.",
+      "source": "https://en.wikipedia.org/wiki/Shillong"
+    },
+    {
+      "q": 3,
+      "was": "\"The first peasant uprising against British rule in Assam was which of the following?\" answered Phulaguri Dhawa",
+      "now": "\"Which of these was an agrarian uprising in the Brahmaputra Valley in October 1861 against new British taxes?\" answered Phulaguri Dhawa",
+      "why": "The Phulaguri article never claims the uprising was the first; it says only that it \"was an agrarian uprising in Phulaguri village ... in October 1861 against the new income and farm taxation policies\". The Moamoria rebellion also predates it, so the superlative was removed.",
+      "source": "https://en.wikipedia.org/wiki/Phulaguri_Uprising"
+    },
+    {
+      "q": 22,
+      "was": "\"Which British administrator is credited with reorganising the administration of Assam after 1826 and promoting communication?\" answered David Scott",
+      "now": "\"Which British officer overcame Khasi opposition to open the road linking Sylhet with Assam?\" answered David Scott",
+      "why": "The claims of reorganising the administration are not in any article. The Shillong article does say \"the British authorities felt the need for a road to connect Sylhet and Assam\" and that \"David Scott overcame the difficulties his administration faced due to opposition from the Khasi Syiems\", so the stem now asks that.",
+      "source": "https://en.wikipedia.org/wiki/Shillong"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1826",
+      "note": "\"| date_signed = 24 February 1826\"; short description \"1826 treaty ending the First Anglo-Burmese War\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 2,
+      "answer": "Manor Din",
+      "note": "\"this period, called the manor din (Assamese: 'The days/period of the Burmese')\"",
+      "source": "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam"
+    },
+    {
+      "q": 4,
+      "answer": "1861",
+      "note": "\"| date = October 1861\"; \"in October 1861 against the new income and farm taxation policies\"",
+      "source": "https://en.wikipedia.org/wiki/Phulaguri_Uprising"
+    },
+    {
+      "q": 5,
+      "answer": "New taxes on peasants",
+      "note": "\"against the new income and farm taxation policies\"; \"taxation of betel leaf and areca nut farming was the final spark\"",
+      "source": "https://en.wikipedia.org/wiki/Phulaguri_Uprising"
+    },
+    {
+      "q": 6,
+      "answer": "1894",
+      "note": "\"a bayonet charge against the protesters at Patharughat in 1894\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 7,
+      "answer": "Increase in land revenue",
+      "note": "\"Numerous raiz mels decided against paying the taxes. The protests culminated in a bayonet charge ... at Patharughat in 1894\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 8,
+      "answer": "Maniram Dewan",
+      "note": "\"He and Piyali Barua were publicly hanged on 26 February 1858 at the Jorhat Central Jail\"; hanged \"for conspiring against them during the 1857 uprising\"",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 9,
+      "answer": "Tea industry",
+      "note": "\"| occupation = Dewan, Tea cultivator\"; \"| organization = Assam Tea Company\"; \"one of the first people to establish tea gardens in Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 10,
+      "answer": "1874",
+      "note": "\"The Assam territory was first separated from Bengal in 1874 as the 'North-East Frontier' non-regulation province\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 11,
+      "answer": "1846",
+      "note": "\"the first Assamese-language magazine published monthly from Sibsagar, Assam, in 1846\"; \"| first_issue = January 1846\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 12,
+      "answer": "American Baptist Mission",
+      "note": "\"printed by the Baptist Missionary Press in Sibsagar\"; the publisher served the American Baptist Missionary Union",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 13,
+      "answer": "1836",
+      "note": "\"In April 1836, Bengali was declared the language of the courts in Assam, replacing Assamese\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_Language_Movement"
+    },
+    {
+      "q": 14,
+      "answer": "1873",
+      "note": "\"the administration eventually declared Assamese the official vernacular in 1873\"; \"Assamese was reinstated in 1873 as the state language\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_language"
+    },
+    {
+      "q": 15,
+      "answer": "1903",
+      "note": "\"In 1903, Assam Association was formed with Manik Chandra Baruah as the first secretary\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 16,
+      "answer": "East Bengal and Assam",
+      "note": "Assam Province infobox \"| p1 = Eastern Bengal and Assam\"; \"incorporated into the new province of Eastern Bengal and Assam in 1905\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 17,
+      "answer": "1912",
+      "note": "\"The province was annulled in 1911 ... on 1 April 1912 the two parts of Bengal were reunited ... Assam Province to the east\"; \"| year_start = 1912\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 18,
+      "answer": "A Governor's province",
+      "note": "The governor list begins \"3 January 1921\", after the Montagu-Chelmsford reforms",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 19,
+      "answer": "Digboi",
+      "note": "\"Digboi is known as the Oil City of Assam where the first oil well in Asia was drilled\"; first well started September 1889",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 20,
+      "answer": "Charles Bruce",
+      "note": "\"He is known as the father of the tea industry in Assam\"; \"in 1836 ... appointed as the superintendent of the Assam tea plantations\"",
+      "source": "https://en.wikipedia.org/wiki/Charles_Alexander_Bruce"
+    },
+    {
+      "q": 21,
+      "answer": "Bengal",
+      "note": "\"Assam was included as a part of the Bengal Presidency\"; \"first separated from Bengal in 1874\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 23,
+      "answer": "Darrang",
+      "note": "\"Patharighat, previously known as Patharughat, is a town ... in Darrang district\"",
+      "source": "https://en.wikipedia.org/wiki/Patharighat"
+    },
+    {
+      "q": 24,
+      "answer": "1824",
+      "note": "\"1824-1826 war in Southeast Asia\"; \"The British launched an amphibious assault on Rangoon on 11 May 1824\"",
+      "source": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 1,
+      "note": "David Scott's agency is sourced; his being the first such appointee is not."
+    },
+    {
+      "q": 3,
+      "note": "The Phulaguri uprising is sourced as an agrarian uprising, not as the first peasant uprising."
+    }
+  ]
+}

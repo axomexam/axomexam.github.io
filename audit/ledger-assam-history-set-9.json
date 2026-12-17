@@ -1,0 +1,53 @@
+{
+  "batch": 252,
+  "file": "data/mock-test/gk/assam-history/set-9.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). All 25 arrived failing on explanation length and tautology; my first pass then failed 19 questions on LANG.as_non_ascii_digits because I had typed the years in Assamese numerals, and 20 strings were converted to ASCII digits",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 7/28%, B 6/24%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived with a run of 2 and A at 8",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; no option text changed, four stems rewritten)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Two superlatives were tested and both failed: Phulaguri as the first peasant uprising and David Scott as the first British agent. Neither article makes the claim, so both stems were rewritten without it",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 25,
+    "total_corrections": 29,
+    "language_fixes": 20,
+    "rebalanced": 1,
+    "note": "This set had no wrong answer; all 25 keys were confirmed against Wikipedia. Four stems were rewritten because they claimed a first or a reform the sources do not carry, and 20 Assamese strings with Assamese numerals were converted to ASCII digits."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo - '| date_signed = 24 February 1826'",
+    "https://en.wikipedia.org/wiki/Burmese_invasions_of_Assam - 'called the manor din (Assamese: The days/period of the Burmese)'",
+    "https://en.wikipedia.org/wiki/Phulaguri_Uprising - 'an agrarian uprising ... in October 1861 against the new income and farm taxation policies'",
+    "https://en.wikipedia.org/wiki/British_rule_in_Assam - 'bayonet charge against the protesters at Patharughat in 1894'; 'In 1903, Assam Association was formed with Manik Chandra Baruah as the first secretary'",
+    "https://en.wikipedia.org/wiki/Maniram_Dewan - 'publicly hanged on 26 February 1858 at the Jorhat Central Jail'; '| occupation = Dewan, Tea cultivator'",
+    "https://en.wikipedia.org/wiki/Assam_Province - 'first separated from Bengal in 1874'; 'annulled in 1911 ... on 1 April 1912'; governors from '3 January 1921'",
+    "https://en.wikipedia.org/wiki/Orunodoi - 'the first Assamese-language magazine published monthly from Sibsagar, Assam, in 1846'",
+    "https://en.wikipedia.org/wiki/Assamese_Language_Movement - 'In April 1836, Bengali was declared the language of the courts in Assam'",
+    "https://en.wikipedia.org/wiki/Assamese_language - 'declared Assamese the official vernacular in 1873'",
+    "https://en.wikipedia.org/wiki/Digboi - 'the first oil well in Asia was drilled'",
+    "https://en.wikipedia.org/wiki/Charles_Alexander_Bruce - 'known as the father of the tea industry in Assam'",
+    "https://en.wikipedia.org/wiki/Shillong - 'the agent of the governor-general for North East Frontier'; 'a road to connect Sylhet and Assam'",
+    "https://en.wikipedia.org/wiki/Patharighat - 'previously known as Patharughat ... in Darrang district'",
+    "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War - '1824-1826'"
+  ],
+  "verification": {
+    "method": "Each date was checked against the article for that specific treaty, uprising, magazine or province, and the superlative stems were tested by searching the article for a first-claim before keeping the wording.",
+    "unverified": 2,
+    "contested": 0,
+    "detail": "audit/report-batch-252.md",
+    "open_items": [
+      "Neither David Scott as first agent nor Phulaguri as first peasant uprising can be sourced from Wikipedia, so those superlatives were dropped rather than reworded around."
+    ]
+  }
+}

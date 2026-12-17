@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 239 (batches 1 to 251) |
-| Left | 100 GK files, 2,500 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,941 |
+| Audited with a ledger | 240 (batches 1 to 252) |
+| Left | 99 GK files, 2,475 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,966 |
 | Wrong answers fixed | 594 |
 | Structural fixes (answer text did not match its option) | 3,178 |
-| Explanations improved | 8,820 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-9.json` |
+| Explanations improved | 8,845 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-10.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 252, a clean set and two superlatives that were not there
+
+Set 9 of assam-history had no wrong answer at all; all 25 keys stood up to
+Wikipedia. What it did have was two superlatives the sources never make. No
+article calls Phulaguri the first peasant uprising, and the Moamoria rebellion
+comes sixty years earlier. No article calls David Scott the first British agent in
+Assam either, only "the agent of the governor-general for North East Frontier". A
+third stem credited Scott with reorganising the administration, which is in no
+article; the Shillong page does carry his road between Sylhet and Assam. All three
+stems were rewritten, answers unchanged.
+
+The other mistake was mine. I typed the years in Assamese numerals, and the gate
+caught nineteen questions on LANG.as_non_ascii_digits. Twenty strings were
+converted to ASCII digits. Rule 6 in the brief exists for this exact slip.
+
+Sets 1 to 9 of assam-history are now audited, 225 questions. The directory holds
+twenty sets, so set-10 is the next file, not a new subject.
 
 ### Batch 251, the words the articles do not define
 
