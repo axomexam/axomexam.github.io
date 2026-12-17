@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 249 (batches 1 to 261) |
-| Left | 90 GK files, 2,250 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,191 |
-| Wrong answers fixed | 605 |
+| Audited with a ledger | 250 (batches 1 to 262) |
+| Left | 89 GK files, 2,225 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,216 |
+| Wrong answers fixed | 606 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,070 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-19.json` |
+| Explanations improved | 9,095 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-20.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 262, the modern half is the weak half
+
+Bhogeswari Phukanani was keyed to Kamrup. Her article gives "birth_place = Nagaon
+district" and "death_place = Berhampur, Nagaon", so the key moved to Nagaon. A one
+word district slip is exactly the kind of error that reads as plausible and never
+gets noticed.
+
+The post-1947 questions were where the sourcing fell down. The Line System has no
+article at all; the only page that mentions it is Saadulla's, and it gives no 1920
+and no 1946, so Q10, Q11 and Q12 were rebuilt out of the three sentences that page
+does contain. Article 371B does not appear anywhere in the corpus, so Q15 and Q16
+moved to the Sixth Schedule and the 1993 Bodoland agreement. Clause 6 of the Assam
+Accord is real but the accord article never numbers its clauses, so that question
+now asks how long the movement ran.
+
+Deep-check habit worth keeping: for a batch like this, name the page before writing
+the question. Every question here has a named page behind it, and four terms had
+none.
 
 ### Batch 261, Bordoloi was Premier from September 1938, not 1937
 
