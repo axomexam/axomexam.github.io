@@ -1,0 +1,173 @@
+{
+  "batch": 246,
+  "file": "data/mock-test/gk/assam-history/set-3.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Kamarupa, Ahom and colonial facts were checked against the article for each person, building or treaty; the Assam Association and the 1926 Congress session were traced to the articles that mention them.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 21,
+    "definitional_or_general": 0,
+    "no_source_found": 1,
+    "corrected": 3,
+    "contested": 0,
+    "note": "No answer was wrong. One title could not be sourced at all: Raja Prabhat Chandra Barua as the first president of the Assam Association, where the articles name Manik Chandra Baruah as first secretary, so that option was changed. Turbak was not the first Muslim invader in any article, and the 1926 Congress session is not described as the first in Assam."
+  },
+  "corrected": [
+    {
+      "q": 8,
+      "was": "\"Who was the Ahom commander who fought the first Muslim invader Turbak?\"",
+      "now": "\"Which Ahom commander was killed fighting Turbak's invasion of Assam in 1532?\"",
+      "why": "Turbak was \"a Turco-Afghan commander\" who invaded in 1532, and no article calls him the first Muslim invader. The Turbak article says \"eight of its commanders, including Phrasengmung, were killed\", which the stem now asks.",
+      "source": "https://en.wikipedia.org/wiki/Turbak%27s_invasion_of_Assam"
+    },
+    {
+      "q": 19,
+      "was": "\"Who was the first President of the Assam Association?\" answered Raja Prabhat Chandra Barua",
+      "now": "\"Who was the first secretary of the Assam Association, formed in 1903?\" answered Manik Chandra Baruah, replacing the option text",
+      "why": "No Wikipedia article names Raja Prabhat Chandra Barua as the first president. The History of Assam and British rule in Assam articles both say \"In 1903, Assam Association was formed with Manik Chandra Baruah as the first secretary\", so the option text was changed and the key stayed on that slot.",
+      "source": "https://en.wikipedia.org/wiki/History_of_Assam"
+    },
+    {
+      "q": 24,
+      "was": "\"The first session of the Indian National Congress held in Assam was at which place in 1926?\"",
+      "now": "\"The 1926 session of the Indian National Congress in Assam was held at which place?\"",
+      "why": "The Tarun Ram Phukan article says he \"became the Chairman of the Reception Committee, Pandu Session of the Indian National Congress in 1926\", which gives the place but not a first. The word first was dropped.",
+      "source": "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Bhaskaravarman",
+      "note": "\"The Nidhanpur copperplate inscription of the 7th-century Kamarupa king Bhaskaravarman\"",
+      "source": "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription"
+    },
+    {
+      "q": 1,
+      "answer": "Pushyavarman",
+      "note": "\"was the first historical ruler of Kamarupa ... who established the Varman dynasty in 350 AD\"",
+      "source": "https://en.wikipedia.org/wiki/Pushyavarman"
+    },
+    {
+      "q": 2,
+      "answer": "Harshavardhana",
+      "note": "\"allied with Harshavardhana of Thaneswar during a conflict against Gauda and East Malwa\"",
+      "source": "https://en.wikipedia.org/wiki/Bhaskaravarman"
+    },
+    {
+      "q": 4,
+      "answer": "Garhgaon",
+      "note": "\"Royal palace in Garhgaon\"; \"it was rebuilt around 1752 as the present seven-storied structure by Suremphaa\"",
+      "source": "https://en.wikipedia.org/wiki/Kareng_Ghar"
+    },
+    {
+      "q": 5,
+      "answer": "Rajeswar Singha",
+      "note": "\"his successor king Rajeswar Singha constructed the Talatal Ghar with major additions in bricks\"",
+      "source": "https://en.wikipedia.org/wiki/Talatal_Ghar"
+    },
+    {
+      "q": 6,
+      "answer": "Queen Ambika (Bar Raja Ambika)",
+      "note": "\"the temples were built in 1734 by Bar Raja Ambika, queen of Ahom king Siva Singha\"",
+      "source": "https://en.wikipedia.org/wiki/Sivasagar_Sivadol"
+    },
+    {
+      "q": 7,
+      "answer": "Rudra Singha",
+      "note": "\"King Rudra Singha had shifted his capital from Garhgaon to Rangpur in 1707\"",
+      "source": "https://en.wikipedia.org/wiki/Talatal_Ghar"
+    },
+    {
+      "q": 9,
+      "answer": "Fighting the invaders after her husband's death in battle",
+      "note": "\"She organised women warriors after her husband had fallen in battle against Turbak ... and herself fell in the Battle of Kachua\"",
+      "source": "https://en.wikipedia.org/wiki/Mula_Gabharu"
+    },
+    {
+      "q": 10,
+      "answer": "Maibong",
+      "note": "\"the Dimasas to Maibong, the new capital, located on the bank of the Mahur river in the north Cachar hills\"",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 11,
+      "answer": "Khaspur",
+      "note": "\"the centre of administration was moved from Maibang to Khaspur in the plains of Cachar\"; capital list Dimapur, Maibang, Khaspur",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 12,
+      "answer": "Treaty of Yandabo",
+      "note": "The First Anglo-Burmese War ended with the Treaty of Yandabo in 1826",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 13,
+      "answer": "British East India Company and Burma (Ava)",
+      "note": "The treaty was signed by the Company and the Burmese court at Ava",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 14,
+      "answer": "Rajendra Singh",
+      "note": "\"Rajendra Singh Syiem Sutnga (1832-1835)\"; \"|year_end = 1835\"",
+      "source": "https://en.wikipedia.org/wiki/Jaintia_Kingdom"
+    },
+    {
+      "q": 15,
+      "answer": "Govinda Chandra",
+      "note": "\"The last king of Cachar was Raja Govindra Chandra ... Because he died without a natural heir, his territories were annexed by the British under doctrine of lapse\"",
+      "source": "https://en.wikipedia.org/wiki/Cachar_district"
+    },
+    {
+      "q": 16,
+      "answer": "Maniram Dewan",
+      "note": "\"becoming the first Indian Tea Planter to grow tea commercially in Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 17,
+      "answer": "Piyoli Barua",
+      "note": "\"He and Piyali Barua were publicly hanged on 26 February 1858 at the Jorhat Central Jail\"",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 18,
+      "answer": "1903",
+      "note": "\"In 1903, Assam Association was formed with Manik Chandra Baruah as the first secretary\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 20,
+      "answer": "Quit India Movement, 1942",
+      "note": "\"shot dead ... during the Quit India Movement of 1942\"",
+      "source": "https://en.wikipedia.org/wiki/Kanaklata_Barua"
+    },
+    {
+      "q": 21,
+      "answer": "Sarupathar train derailment case",
+      "note": "\"removed sleepers from a railway line near Sarupathar\"; \"At dawn on 15 June 1943 ... Kushal Konwar was hanged in Jorhat Jail\"",
+      "source": "https://en.wikipedia.org/wiki/Kushal_Konwar"
+    },
+    {
+      "q": 22,
+      "answer": "Gopinath Bordoloi",
+      "note": "\"posthumously given the title of Lokpriya (beloved of the people) by the Governor of Assam Jairamdas Daulatram\"",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 23,
+      "answer": "Tarun Ram Phukan",
+      "note": "\"He was popularly known as Deshbhakta\"",
+      "source": "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 19,
+      "note": "The original first-president claim could not be sourced anywhere on Wikipedia, and the question was rebuilt on the first secretary named in two articles."
+    }
+  ]
+}

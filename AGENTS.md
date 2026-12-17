@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 233 (batches 1 to 245) |
-| Left | 106 GK files, 2,650 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,791 |
+| Audited with a ledger | 234 (batches 1 to 246) |
+| Left | 105 GK files, 2,625 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,816 |
 | Wrong answers fixed | 585 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,670 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-3.json` |
+| Explanations improved | 8,695 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-4.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,30 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 246, a title no article carries
+
+Assam-history set 3 has no wrong answer at all, but three stems claimed titles
+Wikipedia does not support.
+
+Q19 asked for the first president of the Assam Association, answered Raja Prabhat
+Chandra Barua. No article names him. Two articles do say "In 1903, Assam
+Association was formed with Manik Chandra Baruah as the first secretary", so the
+option text was changed to Manik Chandra Baruah and the question now asks for the
+first secretary. This is the cleanest way to rescue a question whose key cannot be
+sourced: change one option, keep the count, keep the key slot.
+
+Q8 called Turbak the first Muslim invader. The Turbak article calls him "a
+Turco-Afghan commander" and records that eight Ahom commanders including
+Phrasengmung were killed, which the stem now asks.
+
+Q24 called the 1926 Congress session at Pandu the first held in Assam. The Tarun
+Ram Phukan article gives the Pandu session of 1926 and his role there, but not a
+first, so the word was dropped.
+
+Two self-checks worth repeating: the gate passes an explanation that mentions the
+answer anywhere, so an explanation that spells Maibang while the option says
+Maibong trips only the advisory off_topic code, and that is what happened here.
 
 ### Batch 245, the Borphukan sat at Kaliabor first
 

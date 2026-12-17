@@ -1,0 +1,54 @@
+{
+  "batch": 246,
+  "file": "data/mock-test/gk/assam-history/set-3.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). The file arrived with 23 of 25 failing on explanation codes, and one advisory off_topic of my own making fired because the explanation spelt Maibang while the option says Maibong, which was fixed by giving both spellings",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 7/28%, B 6/24%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived with a run of 5",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; one option text changed on Q19)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Three title claims were tested: Turbak as the first Muslim invader, Raja Prabhat Chandra Barua as the first president of the Assam Association, and the 1926 Congress session as the first in Assam. None was supported, and all three stems were rebuilt on sourced facts.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Every answer held under checking. Three stems carried unsourced titles, one of them with a first president no article names, so the option text was changed to the first secretary instead. All 25 explanations rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription - 'of the 7th-century Kamarupa king Bhaskaravarman'",
+    "https://en.wikipedia.org/wiki/Pushyavarman - 'the first historical ruler of Kamarupa ... who established the Varman dynasty in 350 AD'",
+    "https://en.wikipedia.org/wiki/Turbak%27s_invasion_of_Assam - 'eight of its commanders, including Phrasengmung, were killed'; 'a Turco-Afghan commander named Turbak invaded Ahom territory'",
+    "https://en.wikipedia.org/wiki/Mula_Gabharu - 'after her husband had fallen in battle against Turbak ... and herself fell in the Battle of Kachua'",
+    "https://en.wikipedia.org/wiki/Sivasagar_Sivadol - 'the temples were built in 1734 by Bar Raja Ambika, queen of Ahom king Siva Singha'",
+    "https://en.wikipedia.org/wiki/Talatal_Ghar - 'Rajeshwar Singha constructed the Talatal Ghar with major additions in bricks'; 'shifted his capital from Garhgaon to Rangpur in 1707'",
+    "https://en.wikipedia.org/wiki/Kareng_Ghar - 'Royal palace in Garhgaon'; 'rebuilt around 1752 ... by Suremphaa'",
+    "https://en.wikipedia.org/wiki/Dimasa_Kingdom - 'the Dimasas to Maibong, the new capital'; 'moved from Maibang to Khaspur'",
+    "https://en.wikipedia.org/wiki/Jaintia_Kingdom - 'Rajendra Singh Syiem Sutnga (1832-1835)'; '|year_end = 1835'",
+    "https://en.wikipedia.org/wiki/Cachar_district - 'Because he died without a natural heir, his territories were annexed by the British under doctrine of lapse'",
+    "https://en.wikipedia.org/wiki/History_of_Assam - 'In 1903, Assam Association was formed with Manik Chandra Baruah as the first secretary'",
+    "https://en.wikipedia.org/wiki/Kanaklata_Barua - 'shot dead ... during the Quit India Movement of 1942'",
+    "https://en.wikipedia.org/wiki/Kushal_Konwar - 'At dawn on 15 June 1943 ... hanged in Jorhat Jail'",
+    "https://en.wikipedia.org/wiki/Gopinath_Bordoloi - 'posthumously given the title of Lokpriya ... by the Governor of Assam Jairamdas Daulatram'",
+    "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan - 'popularly known as Deshbhakta'; 'Chairman of the Reception Committee, Pandu Session of the Indian National Congress in 1926'"
+  ],
+  "verification": {
+    "method": "Every building and title was checked against its own article, which is how the Assam Association president turned into the sourced first secretary.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-246.md",
+    "open_items": [
+      "The Cachar district article gives both 1832 for the annexation of the plains and 1840 for the assassination of Govinda Chandra, so the question avoids a date."
+    ]
+  }
+}
