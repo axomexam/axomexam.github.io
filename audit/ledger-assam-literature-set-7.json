@@ -1,0 +1,43 @@
+{
+  "batch": 279,
+  "file": "data/mock-test/gk/assam-literature/set-7.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-17",
+  "gate": "audit_file.py --check -> PASS (25/25 clean, 0 advisory). Arrived with 25 of 25 failing on explanations (25 EN tautology, 25 EN short, 22 AS tautology, 22 AS short)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> FAIL on arrival (A 5, B 11 = 44%, C 6, D 3); rebalanced with --rebalance to A 6, B 6, C 6, D 7, longest run 1. 18 answers moved index; keyed option text identical for all 25; no option text changed",
+  "removal": "no_removal.py --base HEAD -> PASS (25->25 questions, 100->100 options)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none in this file",
+  "superlatives": "superlatives.py -> 197 across data/mock-test/gk; this file carried five firsts (newspaper, magazine, novelist, novel, president) and each was checked. The magazine first was wrong and the drama first was too wide; the rest are stated by their pages",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 3,
+    "fixed": 25,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 4,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 25,
+    "total_corrections": 29,
+    "language_fixes": 3,
+    "rebalanced": 18,
+    "note": "Father of modern Assamese prose, first Assamese magazine and the Kaviraj title are unsupported; the first-drama label was narrowed to first social drama. Answer positions were 44% B on arrival and were rebalanced."
+  },
+  "sources": [
+    "https://as.wikipedia.org/wiki/অৰুণোদই - first Assamese newspaper and magazine, January 1846, American Baptist Mission",
+    "https://en.wikipedia.org/wiki/Orunodoi - first Assamese-language magazine, monthly, 1846-1883",
+    "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary) - founded Orunodoi, Assamese New Testament from 1843",
+    "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan - A Few Remarks on Assamese Language, 1855; language restoration",
+    "https://en.wikipedia.org/wiki/Hemchandra_Barua - Hemkosh 1900, Byakaran 1859, Bhaxar Oja",
+    "https://en.wikipedia.org/wiki/Gunabhiram_Barua - Ramnabami-Natak 1857, first social drama; Assam-Bandhu 1885-86",
+    "https://as.wikipedia.org/wiki/আসাম_বিলাসিনী_(আলোচনী) - 1871 Majuli, Auniati Satra, Dharmaprakash press, closed 1883",
+    "https://en.wikipedia.org/wiki/Assamese_language - Bengali introduced in 1836; Assamese official vernacular 19 April 1873",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah - Bhanumati 1890, first Assamese novel",
+    "https://en.wikipedia.org/wiki/Miri_Jiyori - 1894, Mising society",
+    "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্য - modern Assamese begins with Orunodoi 1846",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha - first president Padmanath Gohain Baruah, Sibsagar 1917",
+    "https://as.wikipedia.org/wiki/হেমচন্দ্ৰ_গোস্বামী - first Assamese sonnet, প্ৰিয়তমাৰ চিঠি"
+  ]
+}

@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 278 (batches 1 to 278) |
-| Left | 73 GK files, 1,825 questions |
-| Questions scanned | 11,616 |
-| Wrong answers fixed | 640, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,207 |
-| Explanations improved | 9,495 |
+| Audited with a ledger | 279 (batches 1 to 279) |
+| Left | 72 GK files, 1,800 questions |
+| Questions scanned | 11,641 |
+| Wrong answers fixed | 643, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,211 |
+| Explanations improved | 9,520 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-7.json` |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-8.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,38 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 279, three titles that belong to someone else, and a key spread that had to be rebuilt
+
+set-7.json is the Orunodoi and language-movement set. Every date in it is checkable and
+checked: 1846 for Orunodoi, 1836 for Bengali in the courts, 1873 for the restoration, 1890 for
+Bhanumati, 1900 for Hemkosh, 1917 for the Sabha. The danger in this file is not dates but
+titles, and three of them were attached to the wrong person or periodical.
+
+The father of modern Assamese prose is not Hemchandra Baruah. Both pages give the father of
+Assamese prose to Bhattadeva, and Barua's own title is Bhaxar Oja, which his page states
+plainly: "Barua was known by pseudonym Bhaxar Oja". That stem now asks for Bhaxar Oja. This is
+the second time this file family has produced the same false title, so expect it in set-8.
+
+Assam Bilasini was not the first Assamese magazine, and the file said so twice in different
+places: Q1 called Orunodoi the first newspaper while Q11 called Assam Bilasini the first
+magazine. The Orunodoi page settles it in its first line, "the first Assamese-language magazine
+published monthly from Sibsagar, Assam, in 1846". The Assam Bilasini page makes no first claim
+at all; what it gives is Majuli in 1871, the initiative of Dattadev Goswami at Auniati Satra,
+the Dharmaprakash press, and closure in 1883. The stem now rests on those facts.
+
+Kaviraj is not Hemchandra Goswami's title either. The as.wiki article কবিৰাজ describes a
+medieval Gujarat and Rajasthan court title, and the Assamese poets list gives it to কবিৰাজ
+চক্ৰৱৰ্তী and কবিৰাজ ৰামনাৰায়ণ চক্ৰৱৰ্ত্তী. What his own page does say is that he wrote the
+first Assamese sonnet, প্ৰিয়তমাৰ চিঠি, on the Petrarchan model, so that is the question now.
+
+The fourth stem change is a narrowing rather than a repair: Ramnabami-Natak is the first social
+drama in Assamese, written in 1857 and printed in 1870, not simply the first drama.
+
+Answer positions failed on arrival, B holding 11 of 25 keys, and `--rebalance` permuted 18
+questions. Check the keyed option text, not the letter, when reviewing a rebalanced file: all 25
+keyed options are byte-identical before and after. The report script counts those permutations
+as fixes, so the batch report carries a note separating them from the four real stem changes.
 
 ### Batch 278, the Ratnavali belongs to Madhavdev, and two earlier notes that were too hasty
 
