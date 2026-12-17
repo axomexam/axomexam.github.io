@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 225 (batches 1 to 237) |
-| Left | 116 GK files, 3,100 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,591 |
-| Wrong answers fixed | 559 |
+| Audited with a ledger | 226 (batches 1 to 238) |
+| Left | 115 GK files, 3,075 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,616 |
+| Wrong answers fixed | 560 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,470 |
-| Next file, alphabetically | `data/mock-test/gk/art-culture/set-4.json` |
+| Explanations improved | 8,495 |
+| Next file, alphabetically | `data/mock-test/gk/art-culture/set-5.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,20 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 238, who compiled the Kirtan Ghosha
+
+Art-culture set 4 asked who compiled the Kirtan Ghosha from Sankardeva's verses
+and answered Madhavdeva. The article is narrower: Sankardev "instructed Madhabdev
+... to compile the kirtans", and the single text "were posthumously compiled ...
+by Ramcharan Thakur, the nephew of Madhabdev". The stem now asks who was given
+the instruction, which is what the source supports.
+
+The rest of the file held, including four first-claims (Joymoti as the first
+Assamese film, Gohain Baruah as the first Sabha president, Subbulakshmi as the
+first musician with a Bharat Ratna, Rukmini Devi as the chief revivalist of
+Bharatanatyam). Those are worth checking one by one rather than assuming, because
+a first-claim is where these files fail most often.
 
 ### Batch 237, the first-claim trap
 
