@@ -7075,6 +7075,7 @@ items were written during batches 175 to 211 and still apply.
 |---|---|
 | Files in `data/content/gk/` | 221 |
 | Audited with a ledger | 309 (batches 1 to 309) |
+| Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
 | Left | 42 GK files, 1,050 questions |
 | Questions scanned | 12,391 |
 | Wrong answers fixed | 670, as `python3 audit/progress.py` reports |
