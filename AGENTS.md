@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 219 (batches 1 to 231) |
-| Left | 2 files, 75 questions |
-| Questions scanned | 10,416 |
-| Wrong answers fixed | 534 |
-| Structural fixes (answer text did not match its option) | 3,116 |
-| Explanations improved | 8,295 |
-| Next file, alphabetically | `upsc-apsc.json` |
+| Audited with a ledger | 220 (batches 1 to 232) |
+| Left | 1 file, 25 questions |
+| Questions scanned | 10,441 |
+| Wrong answers fixed | 535 |
+| Structural fixes (answer text did not match its option) | 3,141 |
+| Explanations improved | 8,320 |
+| Next file, alphabetically | `varman-dynasty.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,22 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 232, a constitutional file that held up
+
+This file was almost entirely correct, which is unusual enough to record. The
+Union Public Service Commission article quotes Articles 315 to 321, so the whole
+constitutional half could be checked against quoted text rather than memory, and
+only one answer was too strong: Article 319 lets a member other than the chairman
+become chairman of the UPSC or of a State Public Service Commission, so the flat
+"not eligible for further employment" needed that exception written in.
+
+The state half is weaker ground. The Assam commission article gives its formation
+date, 1 April 1937, and its recruitment role, and nothing else, so the Governor's
+appointment power, the 62-year retirement age, the examination name and the age
+band are recorded as unverified. The APSC age band of 21 to 38 in particular is a
+notification figure that Assam has been reviewing, and it should be re-checked
+against the current advertisement rather than trusted.
 
 ### Batch 231, every date in a space file has moved
 
