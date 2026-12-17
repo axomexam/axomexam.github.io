@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 297 and the rules learned
+## Session record — 16 December 2026, batches 175 to 298 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 297 (batches 1 to 297) |
-| Left | 54 GK files, 1,350 questions |
-| Questions scanned | 12,091 |
+| Audited with a ledger | 298 (batches 1 to 298) |
+| Left | 53 GK files, 1,325 questions |
+| Questions scanned | 12,116 |
 | Wrong answers fixed | 667, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,252 |
-| Explanations improved | 9,948 |
+| Structural fixes (answer text did not match its option) | 3,253 |
+| Explanations improved | 9,973 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-6.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-7.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,21 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 298, a file that answered A twenty-one times
+
+geography/set-6.json had no wrong answers and no unsourced key, but its keys were useless as a
+test: 21 of 25 sat at A, with a run of eighteen and no D at all. The answer-position gate failed on
+arrival and the options were permuted to A7 B6 C6 D6 with no run over one. Nothing was deleted;
+only the order changed. A candidate who guesses A would have scored 84 per cent without knowing
+any geography, which is the strongest argument for running that gate on every file.
+
+Two more things this batch shows. A stem that prints its own answer ("Which river drains the Barak
+Valley?") passes the explanation gate and only `crosscheck` catches it. And two superlatives had
+no page behind them at all — Assam's longest interstate boundary (884 km appears nowhere) and the
+Subansiri as a "north-bank" tributary — so both questions moved to facts the pages do state
+(Meghalaya carved out of Assam in 1972; Subansiri as the largest tributary outright) rather than
+being reworded into vagueness.
 
 ### Batch 297, stale claims and a page that miscounts its own rows
 
