@@ -1,0 +1,134 @@
+{
+ "batch": 316,
+ "file": "data/mock-test/gk/indian-history/set-12.json",
+ "subject": "GK — Indian History (Buddhism, Jainism and the Mauryas)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 1,
+  "duplicate_fact": 2,
+  "duplicate_answer": 0,
+  "defects_total": 4,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 4,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Buddhism, Jainism, Mauryas. No key was factually wrong; the file's problem was repetition and two over-claims. Q5 asked the same thing as Q1 (third council, Ashoka) and Q7 the same as Q4 (founder of the dynasty), so both were rebuilt on adjacent sourced facts with the same option sets - Q7's key moved to Bindusara as a consequence. Q0 called Vaishali the venue of the second council, which the councils page never says (it says the ten points came from the monks of Vaisali), and Q10 said the Arthashastra was 'written by' Kautilya when the page calls him the main compiler of a multi-author work."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "kind": "unsourced_claim",
+   "detail": "'Where was the Second Buddhist Council held?' - the venue is never stated; the page ties the council to the Vaisali monks' ten points. Stem rebuilt on that, key unchanged."
+  },
+  {
+   "q": 5,
+   "kind": "duplicate_fact",
+   "detail": "Same fact and answer as Q1 (Third Council, Ashoka). Now asks which ruler sent missions to the Hellenistic kingdoms after that council; Ashoka stays key."
+  },
+  {
+   "q": 7,
+   "kind": "duplicate_fact",
+   "detail": "Same question as Q4 (who founded the Mauryan dynasty). Now asks who was Ashoka's father, key moved to Bindusara within the existing options."
+  },
+  {
+   "q": 10,
+   "kind": "over_claim",
+   "detail": "'Arthashastra was written by Kautilya' - page: 'multiple authors; main compiler or redactor Kautilya'. Stem now says 'traditionally attributed to'."
+  }
+ ],
+ "factual": [],
+ "structural": [],
+ "language": [],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "clean at intake and after four stem rewrites"
+ },
+ "positions": {
+  "before": {
+   "A": 7,
+   "B": 5,
+   "C": 7,
+   "D": 6,
+   "longest_run": 2,
+   "result": "PASS"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 1,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question or option removed; four stems reworded, one key moved (Q7) inside its own options",
+ "blind": {
+  "seed": 316,
+  "picked": [
+   0,
+   7,
+   10,
+   15,
+   24
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 19,
+  "list": [
+   "Buddhist_councils",
+   "Sarnath",
+   "Kushinagar",
+   "Maurya_Empire",
+   "Kanishka",
+   "Ashoka",
+   "Chanakya",
+   "Mahavira",
+   "Edicts_of_Ashoka",
+   "Mahinda_(Buddhist_monk)",
+   "Kalinga_War",
+   "Brihadratha_Maurya",
+   "Pushyamitra_Shunga",
+   "Milinda_Panha",
+   "Buddhacharita",
+   "Four_Noble_Truths",
+   "Noble_Eightfold_Path",
+   "Buddhist_canons",
+   "Rishabhanatha",
+   "Ahimsa",
+   "Bindusara",
+   "Arthashastra"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-316.md",
+  "audit/verified-indian-history-set-12.json"
+ ]
+}

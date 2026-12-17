@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 315 (batches 1 to 315) |
+| Audited with a ledger | 316 (batches 1 to 316) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 37 GK files, 925 questions |
-| Questions scanned | 12,541 |
+| Left | 36 GK files, 900 questions |
+| Questions scanned | 12,566 |
 | Wrong answers fixed | 673, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,259 |
-| Explanations improved | 10,398 |
+| Explanations improved | 10,423 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-12.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-13.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,30 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 316, the same question twice
+
+set-12 is Buddhism, Jainism and the Mauryas, and for once no key was factually wrong. The file's defect
+was repetition: Q1 and Q5 both asked for the patron of the Third Buddhist Council with Ashoka as the
+answer, and Q4 and Q7 both asked who founded the Mauryan dynasty with Chandragupta as the answer. Two
+identical facts in one 25-question file is a distortion of the score, so both duplicates were rebuilt on
+adjacent facts with the same option sets: Q5 now asks which ruler sent missions to the Hellenistic
+kingdoms after that council ("the council and Ashoka sent the following missionaries ... These reached as
+far as the Hellenistic kingdoms"), and Q7 now asks who was Ashoka's father (Bindusara, whose infobox
+lists `issue = Susima, Ashoka, Vitashoka`).
+
+The Q7 key move is worth remembering as a process point: the stem was rewritten before the key, and the
+post-fix mismatch check caught "Chandragupta Maurya" sitting on a question about Ashoka's father. Rewrite
+the stem and move the key in the same edit, then verify.
+
+Two over-claims elsewhere. Q0 called Vaishali the venue of the Second Council; the councils page never
+says where it was held, only that the Vaisali monks practised the ten points, so the stem now asks that.
+Q10 said the Arthashastra was "written by Kautilya" while the page says `author = multiple authors` with
+Kautilya as "main compiler or redactor" - the stem now says "traditionally attributed", which is a
+distinction worth keeping because the page spends a paragraph arguing it.
+
+Blind re-audit seed 316: 5/5 (Q0, Q7, Q10, Q15, Q24). Positions went A7 B5 C7 D6 to A7 B6 C6 D6 with
+longest run 1. Nine Assamese explanations started under 100 characters and each gained a sourced clause.
 
 ### Batch 315, the assembly, and the word that is not on Wikipedia
 
