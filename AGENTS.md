@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 243 (batches 1 to 255) |
-| Left | 96 GK files, 2,400 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,041 |
-| Wrong answers fixed | 597 |
+| Audited with a ledger | 244 (batches 1 to 256) |
+| Left | 95 GK files, 2,375 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,066 |
+| Wrong answers fixed | 599 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 8,920 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-13.json` |
+| Explanations improved | 8,945 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-14.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 256, two names no article has
+
+Q4 answered "Khunlung and Khunlai". Only Khunlung is in the sources: the Ahom
+dynasty article says "Sukapha was a descendant of Khunlung, the grandson of the king
+of the heavens Leungdon". Khunlai is in no article, so the option gives Khunlung
+alone.
+
+Q15 answered Sheikh Kamal as the 1615 Mughal invader. No article mentions him. The
+Battle of Bharali (1615) article says "The two imperial commanders--Sayyid Hakim and
+Sayyid Abu Bakr were in charge of the expedition", so the option became Sayyid
+Hakim. Both these names are standard in Assam GK books and absent from Wikipedia,
+which is the same trap as the Tang embassy in batch 254.
+
+Q10 is a folk etymology worth remembering. "Buranji" is often glossed as a
+storehouse of knowledge for the ignorant, but the Buranji article gives "ancient
+writings" and says buran is cognate with Thai boran, ancient. The option was
+changed.
+
+Q21 had 1608 for the Paik system; the Momai Tamuli Borbarua article and the Ahom
+kingdom article both say 1609.
 
 ### Batch 255, read the infobox before the prose
 

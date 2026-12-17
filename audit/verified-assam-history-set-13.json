@@ -1,0 +1,189 @@
+{
+  "batch": 256,
+  "file": "data/mock-test/gk/assam-history/set-13.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Every Ahom institution was checked against the article for the office or system rather than a general history, and both 1608 and Sheikh Kamal were searched across the whole cached corpus.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 20,
+    "definitional_or_general": 0,
+    "no_source_found": 3,
+    "corrected": 5,
+    "contested": 0,
+    "note": "Two answers were unsourced as worded: Khunlai is in no article, and Sheikh Kamal is in none either, the Bharali commanders being Sayyid Hakim and Sayyid Abu Bakr. The Buranji gloss was the wrong meaning, the Paik exemption claim was not the sourced one, and the Paik system was systemized in 1609, not 1608."
+  },
+  "corrected": [
+    {
+      "q": 4,
+      "was": "\"The Ahom kings traced their ancestry to which legendary figure?\" answered \"Khunlung and Khunlai\"",
+      "now": "\"The Ahom kings traced their descent from which heavenly figure of Tai tradition?\" answered Khunlung",
+      "why": "The Ahom dynasty article names Khunlung only: \"Sukapha was a descendant of Khunlung, the grandson of the king of the heavens Leungdon\". Khunlai appears in no article, so the option now gives Khunlung alone.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_dynasty"
+    },
+    {
+      "q": 10,
+      "was": "\"The word 'Buranji' in the Ahom language originally means what?\" answered \"A storehouse of knowledge of the ignorant\"",
+      "now": "same stem, answered \"Ancient writings\"",
+      "why": "The Buranji article gives the Ahom meaning as \"ancient writings\" and says buran is cognate with the Thai boran, ancient. The storehouse gloss is not in the article, so the option text was changed and the key stayed in place.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 15,
+      "was": "\"Which Mughal general invaded Assam in 1615 during the reign of Susenghphaa?\" answered Sheikh Kamal",
+      "now": "\"Which Mughal commander led the 1615 expedition against the Ahoms at the Battle of Bharali?\" answered Sayyid Hakim",
+      "why": "No article mentions Sheikh Kamal. The Battle of Bharali (1615) article says \"The two imperial commanders--Sayyid Hakim and Sayyid Abu Bakr were in charge of the expedition\", so the option became Sayyid Hakim.",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Bharali_(1615)"
+    },
+    {
+      "q": 20,
+      "was": "\"In the Paik system, who was exempt from paik duties?\" answered \"Nobles, priests and high-caste persons\"",
+      "now": "\"In the Paik system, which class was freed from khel duties and paid only a money tax?\" answered the same",
+      "why": "The exact claim of exemption is not stated. The Ahom kingdom article does say \"The apaikan chamua was the gentry that was freed from the khels and paid only money-tax\", so the stem now asks that.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 21,
+      "was": "\"The Paik system was given its mature form by which Ahom official in 1608?\"",
+      "now": "same stem with 1609",
+      "why": "The Momai Tamuli Borbarua article says he systemized the paik system in 1609 under Pratap Singha, and the Ahom kingdom article gives 1609 as well, so the year in the stem was corrected.",
+      "source": "https://en.wikipedia.org/wiki/Momai_Tamuli_Borborua"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Möng Mao (Mong Mao)",
+      "note": "\"a Tai prince ... from Möng Mao\"; \"crossed the Patkai mountain range from Möng Mao\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 1,
+      "answer": "The Patkai range",
+      "note": "\"proceeded to cross the Patkai hills at the Pangsau pass and reached Namrup ... in December 1228\"",
+      "source": "https://en.wikipedia.org/wiki/Sukapha"
+    },
+    {
+      "q": 2,
+      "answer": "Charaideo district",
+      "note": "\"a historic town situated in Charaideo district\"; \"about 30 km from Sivasagar town\"",
+      "source": "https://en.wikipedia.org/wiki/Charaideo"
+    },
+    {
+      "q": 3,
+      "answer": "Suteuphaa",
+      "note": "\"Suteupha was the second king of Ahom kingdom who ruled from 1268 CE to 1281 CE\"",
+      "source": "https://en.wikipedia.org/wiki/Suteupha"
+    },
+    {
+      "q": 5,
+      "answer": "Phuralung (the Ahom traditional faith)",
+      "note": "\"The Ahom religion, also known as Phuralung religion, is the ethnic religion of the Ahom people\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_religion"
+    },
+    {
+      "q": 6,
+      "answer": "Deodhai, Bailung and Mohan",
+      "note": "\"four priestly lineages—the Deodhai, the Mohan, the Bailung and the Chiring Phukan\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 7,
+      "answer": "Shan",
+      "note": "\"close affinities with Shan, Khamti and, more distantly, Thai\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_language"
+    },
+    {
+      "q": 8,
+      "answer": "The Brahmic (Indic) family",
+      "note": "\"derived from the Indic, or Brahmi script\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_script"
+    },
+    {
+      "q": 9,
+      "answer": "Buranjis",
+      "note": "\"Buranjis ... are ancient writings\" that record the kingdom",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 11,
+      "answer": "Suhungmung",
+      "note": "\"called the Dihingia Raja, because he made Bakata on the Dihing River his capital\"",
+      "source": "https://en.wikipedia.org/wiki/Suhungmung"
+    },
+    {
+      "q": 12,
+      "answer": "Swarga Narayan",
+      "note": "\"Tsaopha Swarganarayana Of Ahom Kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Suhungmung"
+    },
+    {
+      "q": 13,
+      "answer": "1523",
+      "note": "\"later in 1523-24, the rest of the Chutia Kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Suhungmung"
+    },
+    {
+      "q": 14,
+      "answer": "Suklenmung",
+      "note": "\"established his capital at Garhgaon ... called the Garhgaiya roja in the Buranjis\"",
+      "source": "https://en.wikipedia.org/wiki/Suklenmung"
+    },
+    {
+      "q": 16,
+      "answer": "The Mughals",
+      "note": "\"1615 battle of the Ahom-Mughal Wars\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Bharali_(1615)"
+    },
+    {
+      "q": 17,
+      "answer": "Susenghphaa (Pratap Singha)",
+      "note": "\"he is also called the burha Raja (Old king)\"; Paik system \"designed by Momai Tamuli Borbarua\"",
+      "source": "https://en.wikipedia.org/wiki/Pratap_Singha"
+    },
+    {
+      "q": 18,
+      "answer": "Borbarua and Borphukan",
+      "note": "\"the two new offices that he created: that of the Borbarua and the Borphukan\"",
+      "source": "https://en.wikipedia.org/wiki/Pratap_Singha"
+    },
+    {
+      "q": 19,
+      "answer": "Compulsory labour and military service in return for land",
+      "note": "\"obligated to render service to the state and form its militia in return for a piece of land for cultivation\"",
+      "source": "https://en.wikipedia.org/wiki/Paiks"
+    },
+    {
+      "q": 22,
+      "answer": "Got",
+      "note": "\"organized into four-member groups called gots\"",
+      "source": "https://en.wikipedia.org/wiki/Paiks"
+    },
+    {
+      "q": 23,
+      "answer": "A group of paiks organized for labour or military service",
+      "note": "\"organised under a got ... and further under a khel (department)\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 24,
+      "answer": "Borphukan",
+      "note": "\"Borphukan or the ruler of Lower Assam\"; headquarters at Guwahati after 1681",
+      "source": "https://en.wikipedia.org/wiki/Borphukan"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 4,
+      "note": "Khunlai is not mentioned in any article; only Khunlung is."
+    },
+    {
+      "q": 10,
+      "note": "The storehouse gloss is not the meaning the article gives."
+    },
+    {
+      "q": 15,
+      "note": "Sheikh Kamal is in no article; the Bharali commanders are Sayyid Hakim and Sayyid Abu Bakr."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "batch": 256,
+  "file": "data/mock-test/gk/assam-history/set-13.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). All 25 arrived failing on explanation length and tautology; my rewrites needed three passes because Q22's Assamese kept coming in under the tautology limit and Q20 argued for the gentry without naming nobles or priests",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 7/28%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived at D 10 with a run of 3",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; four stems rewritten, three option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "The first-capital and second-king claims held. Two proper names did not: Kunlai and Sheikh Kamal are in no article, and both were replaced with the names the sources give. The 1608 date for the Paik system was a plain year error",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 20,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 25,
+    "total_corrections": 30,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Two answers carried names no source has: Khunlai and Sheikh Kamal. The Buranji meaning was also wrong, the Paik exemption claim was not the sourced formulation, and the stem's 1608 should be 1609."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ahom_kingdom - 'crossed the Patkai mountain range from Möng Mao'; 'Deodhai, the Mohan, the Bailung'; 'khel (department)'; 'apaikan chamua was the gentry that was freed from the khels'",
+    "https://en.wikipedia.org/wiki/Sukapha - 'crossed the Patkai hills at the Pangsau pass'; 'Tai state of Möng Mao'",
+    "https://en.wikipedia.org/wiki/Ahom_dynasty - 'Sukapha was a descendant of Khunlung'",
+    "https://en.wikipedia.org/wiki/Charaideo - 'situated in Charaideo district'",
+    "https://en.wikipedia.org/wiki/Suteupha - 'the second king of Ahom kingdom who ruled from 1268 CE to 1281 CE'",
+    "https://en.wikipedia.org/wiki/Ahom_religion - 'also known as Phuralung religion'",
+    "https://en.wikipedia.org/wiki/Ahom_language - 'close affinities with Shan, Khamti'",
+    "https://en.wikipedia.org/wiki/Ahom_script - 'derived from the Indic, or Brahmi script'",
+    "https://en.wikipedia.org/wiki/Buranji - 'ancient writings'; 'buran is cognate with boran (ancient)'",
+    "https://en.wikipedia.org/wiki/Suhungmung - 'Dihingia Roja'; 'Swarganarayana'; 'in 1523-24, the rest of the Chutia Kingdom'",
+    "https://en.wikipedia.org/wiki/Suklenmung - 'Garhgaiya roja'; Garhgaon capital",
+    "https://en.wikipedia.org/wiki/Battle_of_Bharali_(1615) - 'Sayyid Hakim and Sayyid Abu Bakr were in charge of the expedition'; Mughal combatant",
+    "https://en.wikipedia.org/wiki/Pratap_Singha - 'burha Raja (Old king)'; 'Borbarua and the Borphukan'; 'Momai Tamuli Borbarua'",
+    "https://en.wikipedia.org/wiki/Paiks - 'render service ... in return for a piece of land'; 'four-member groups called gots'",
+    "https://en.wikipedia.org/wiki/Momai_Tamuli_Borborua - 'systemized the paik system in 1609'",
+    "https://en.wikipedia.org/wiki/Borphukan - 'ruler of Lower Assam'; Guwahati headquarters after Itakhuli"
+  ],
+  "verification": {
+    "method": "Proper names were checked against the article for the event or office, and the two that no article carries were replaced rather than kept on reputation.",
+    "unverified": 3,
+    "contested": 0,
+    "detail": "audit/report-batch-256.md",
+    "open_items": [
+      "Khunlai and Sheikh Kamal are standard in Assam GK books but absent from Wikipedia.",
+      "The 'storehouse of knowledge of the ignorant' gloss of Buranji is a folk etymology; the article gives ancient writings."
+    ]
+  }
+}
