@@ -1,0 +1,49 @@
+{
+  "batch": 239,
+  "file": "data/mock-test/gk/art-culture/set-5.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0; all 25 failed at the start on explanation codes)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS twice after --rebalance (A 6/24%, B 7/28%, C 6/24%, D 6/24%, run 1). The file arrived at A 2/8%, B 9, C 9, D 5",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Two superlatives failed and were removed: Pobitora's highest rhino density and Majuli's world-famous Raas. Neither is in the articles.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 3,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Three unsourced stem claims, all superlatives or location wording, with every answer sound. The file also needed the full explanation rewrite and a position rebalance from 8% A."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Bihu - three types Rongali, Kongali and Bhogali; 'bonfire or Meji'; 'makeshift cottage called Bhelaghar'; 'earthen lamps (saki) are lit at the foot of the household tulsi plant'; 'Uruka (derived from the Deori-Chutia Urukuwa meaning to end)'",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park - 'The park area is circumscribed by the Brahmaputra River, which forms the northern and eastern boundaries'; designated 1985",
+    "https://en.wikipedia.org/wiki/Manas_National_Park - 'The name of the park is originated from the Manas River'",
+    "https://en.wikipedia.org/wiki/Nameri_National_Park - '| location = Sonitpur, Assam'",
+    "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary - '| location = Morigaon, Assam'; grassland and wetland habitat for the Indian rhinoceros",
+    "https://en.wikipedia.org/wiki/Majuli - Dakhinpat Satra 'known for celebrating Raasleela'; 'Both parts celebrate Raasleela at the end of autumn'",
+    "https://en.wikipedia.org/wiki/Kamakhya_Temple - 'one among the oldest 4 of the 51 pithas in the Shakta tradition'",
+    "https://en.wikipedia.org/wiki/Vallam_kali - 'closely associated with the Onam festival'",
+    "https://en.wikipedia.org/wiki/Ganesh_Chaturthi - 'Celebrations were re-popularized by Bal Gangadhar Tilak in the 1880s'",
+    "https://en.wikipedia.org/wiki/Hornbill_Festival - 'Annual festival in Nagaland'; Kisama Heritage Village, Kohima district"
+  ],
+  "verification": {
+    "method": "Park questions were checked against each park's own article, which is how the boundary wording and the density claim were caught.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-239.md",
+    "open_items": [
+      "Q12 and Q13 (Diwali as lights, Holi as colours) are general knowledge and are recorded as definitional."
+    ]
+  }
+}

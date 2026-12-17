@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 226 (batches 1 to 238) |
-| Left | 115 GK files, 3,075 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,616 |
-| Wrong answers fixed | 560 |
+| Audited with a ledger | 227 (batches 1 to 239) |
+| Left | 114 GK files, 3,050 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,641 |
+| Wrong answers fixed | 563 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,495 |
-| Next file, alphabetically | `data/mock-test/gk/art-culture/set-5.json` |
+| Explanations improved | 8,520 |
+| Next file, alphabetically | `data/mock-test/gk/art-culture/set-6.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,19 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 239, three claims the articles do not carry
+
+Art-culture set 5 had three stems with unsourced wording and no wrong answer.
+Kaziranga was said to lie "on the southern bank" when the article gives the
+Brahmaputra as its "northern and eastern boundaries"; Pobitora was said to have
+"the highest density of one-horned rhinos", which the article never claims; and
+Majuli was "world famous" for a Raas Mahotsav, where the article ties Raasleela
+to the satras at the end of autumn. All three stems now use the article's own
+wording and every answer stayed the same.
+
+The file also arrived at A 2 of 25 with C and D at 36% each, which --rebalance
+fixed to A6 B7 C6 D6 without touching an answer.
 
 ### Batch 238, who compiled the Kirtan Ghosha
 
