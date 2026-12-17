@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 287 and the rules learned
+## Session record — 16 December 2026, batches 175 to 288 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 287 (batches 1 to 287) |
-| Left | 64 GK files, 1,600 questions |
-| Questions scanned | 11,841 |
+| Audited with a ledger | 288 (batches 1 to 288) |
+| Left | 63 GK files, 1,575 questions |
+| Questions scanned | 11,866 |
 | Wrong answers fixed | 662, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,250 |
-| Explanations improved | 9,720 |
+| Explanations improved | 9,745 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-6.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-7.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,23 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 288, terms without articles, and Assamese the gate cannot see
+
+economics/set-6.json is all definitions and every answer was right. Three terms have no
+Wikipedia article, and each was sourced from a page that uses the term while defining
+something else: capital receipts from the FRBM Act ("capital receipts of the Government
+(including market borrowings)"), base year from Real versus nominal value and the CPI
+page, and India's fiscal year from the Union budget page, because the Fiscal year table's
+India row parses empty. When the obvious article 404s, search the term inside ministry,
+act and indicator pages before recording no source.
+
+The gate cannot see broken Assamese. Two stems passed every check while carrying an
+English verb ("deals কৰে") and a non-word ("কিসকুৱা"). Read the Assamese stems as prose;
+the machine checks script and digits, not grammar.
+
+The spread passed on arrival (A7 B6 C6 D6, run 3), so no rebalance ran and no key moved.
+A batch where the key is never touched is the cheapest kind.
 
 ### Batch 287, correct answers inside false premises
 

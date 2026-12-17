@@ -1,0 +1,91 @@
+{
+  "batch": 288,
+  "file": "data/mock-test/gk/economics/set-6.json",
+  "subject": "GK — Economics",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 25,
+    "total_corrections": 32,
+    "language_fixes": 5,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "Definition-only file: all 25 answers right, nothing factual changed. Two Assamese stems carried defects (an English word 'deals' and the non-word 'কিসকুৱা'), five acronym options had no Assamese text, and all 25 explanations were rewritten from 13 tautologies and 18 too-short English versions."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 2,
+      "fix": "AS stem: 'বৃহৎ অৰ্থনীতিয়ে কিৰ সৈতে deals কৰে?' -> 'বৃহৎ অৰ্থনীতিয়ে কি অধ্যয়ন কৰে?'"
+    },
+    {
+      "q": 21,
+      "fix": "AS stem: 'কিসকুৱা কামত' -> 'কি কামত'"
+    },
+    {
+      "q": 6,
+      "fix": "option GST given Assamese text"
+    },
+    {
+      "q": 11,
+      "fix": "options UNDP, WTO and IMF given Assamese text"
+    },
+    {
+      "q": 17,
+      "fix": "option GST given Assamese text"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 3,
+      "result": "PASS"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 3,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-6.json",
+  "report": "audit/report-batch-288.md",
+  "notes": [
+    "Spread passed on arrival, so no rebalance and no risk of moving a key.",
+    "Capital receipts and base year have no articles; both were sourced from pages that use the term inside a definition (FRBM Act, Real versus nominal value).",
+    "The Fiscal year page's India row renders empty, so the Union budget page supplied the 1 April to 31 March quote.",
+    "Two Assamese stems needed repair: an English verb left in the sentence and a non-word for 'what'."
+  ]
+}
