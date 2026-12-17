@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 312 | 253 | 12466 | 671 | 3258 | 10323 | 1045 |
+| 313 | 253 | 12491 | 672 | 3259 | 10348 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -323,6 +323,7 @@ every change, question by question with the old text and the new text, is in
 | 310 | `set-18.json` | 25 | 1 | 0 | 25 | 0 |
 | 311 | `set-19.json` | 25 | 0 | 1 | 25 | 0 |
 | 312 | `set-20.json` | 25 | 0 | 0 | 25 | 0 |
+| 313 | `set-1.json` | 25 | 1 | 1 | 25 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1309,4 +1310,8 @@ Strict mode. One wrong key (largest sea), one over-claim (longest range).
 **Batch 310 — `set-18.json`**
 
 Strict mode. One wrong key: Tokyo is no longer the world's most populous urban area (UN 2025 puts Jakarta first), so the New York option was replaced by Jakarta. Three unsourced claims and one over-claim; all 25 explanations were one-line tautologies.
+
+**Batch 313 — `set-1.json`**
+
+Strict mode, first indian-history file. One wrong key: Sukapha's homeland. Wikipedia places Mong Mao near Ruili in Yunnan, China and describes his route 'from Yunnan to Assam', so the distractor 'China (Yunnan)' is the answer and 'Upper Burma (Mong Mao)' was wrong - the batch-307 shape, where the right answer is already among the options. Two unsourced stems (INC 'founded by', the Delhi Chalo slogan), one negative stem, and four over-claims (Shaka era, 'dethroned', Razia 'first and only', Samaveda 'foundation'). Everything else came back word for word from Wikipedia.
 

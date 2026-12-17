@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 312 (batches 1 to 312) |
+| Audited with a ledger | 313 (batches 1 to 313) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 40 GK files, 1,000 questions |
-| Questions scanned | 12,466 |
-| Wrong answers fixed | 671, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,258 |
-| Explanations improved | 10,323 |
+| Left | 39 GK files, 975 questions |
+| Questions scanned | 12,491 |
+| Wrong answers fixed | 672, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,259 |
+| Explanations improved | 10,348 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-1.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-10.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,38 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 313, the textbook answer that Wikipedia contradicts
+
+indian-history/set-1.json is the first file of the folder, and it produced the second wrong key of the
+cycle. Q9 keyed Sukapha's origin as "Upper Burma (Mong Mao)", the answer every Assam guide gives. The
+Sukapha article says Möng Mao lay "close to present-day Ruili in Yunnan, China" and that he "followed
+an older known route from Yunnan to Assam that passed through Myitkyina, Mogaung and the upper
+Irrawaddy River valley". So the homeland is Yunnan, and "China (Yunnan)" was already sitting in the
+options as a distractor — the 307 Q8 shape for the second time in five batches. The key moved to it;
+nothing was deleted. "Upper Burma" survives as a plausible distractor because the route crossed it.
+
+Q0 taught a different lesson: a question can be true and still have three right answers. The INC
+infobox lists ten founders, and two of them, W. C. Bonnerjee and Dadabhai Naoroji, were options
+alongside Hume. The fix was a qualifier only Hume satisfies — "retired British civil servant" — which
+is also how his own article describes him ("Founder of Indian National Congress, 1885–1887").
+
+Q2 shows how Wikipedia hedges a fact exams state flatly: "A previously more common view was that the
+beginning of the Shaka era corresponds to the ascension of Kanishka I in 78 CE. Moreover, Kanishka
+was not a Shaka, but a Kushana ruler." The stem now says "traditionally identified with the accession
+of" instead of "started an era". Q12 lost half its stem to an unsourced slogan: "Delhi Chalo" is on no
+article, and a full-text search returns a Trincomalee-style dead end (a party election poster). Q24's
+"foundation of Indian classical music" became "rooted in", the word Guy Beck's statement actually uses,
+and the explanation now keeps the Upanishads and Agamas that a "foundation" claim hides.
+
+Two sourcing notes for the next session. `Robert Clive` never mentions the dual government and
+`History of India` establishes it without naming him; the sentence that ties Clive to 1765 dual
+governance is on **Nawabs of Bengal**. And "Dyer ordered the firing" is on **Reginald Dyer**, not on
+the Jallianwala Bagh article, which gives only "Dyer, in charge of 51 soldiers".
+
+Keys sat at A4 B4 C6 D11, so this file was not the usual all-A case; rebalance with `seed_extra='x'`
+gave A7 B6 C6 D6 with the keyed texts preserved. Blind re-audit seed 313 matched 5/5 (Q5, Q13, Q15,
+Q18, Q21).
 
 ### Batch 312, the cleanest file, and the one word Wikipedia never defines
 

@@ -1,0 +1,170 @@
+{
+ "batch": 313,
+ "file": "data/mock-test/gk/indian-history/set-1.json",
+ "subject": "GK — Indian History (mixed practice set)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 4,
+  "duplicate_fact": 0,
+  "defects_total": 8,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 1,
+  "total_corrections": 8,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Strict mode, first indian-history file. One wrong key: Sukapha's homeland. Wikipedia places Mong Mao near Ruili in Yunnan, China and describes his route 'from Yunnan to Assam', so the distractor 'China (Yunnan)' is the answer and 'Upper Burma (Mong Mao)' was wrong - the batch-307 shape, where the right answer is already among the options. Two unsourced stems (INC 'founded by', the Delhi Chalo slogan), one negative stem, and four over-claims (Shaka era, 'dethroned', Razia 'first and only', Samaveda 'foundation'). Everything else came back word for word from Wikipedia."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "kind": "over_claim",
+   "detail": "INC infobox names ten founders, two of them (Bonnerjee, Naoroji) in the options, so 'founded by whom' had three defensible answers. Stem now names the 'retired British civil servant' - Hume."
+  },
+  {
+   "q": 2,
+   "kind": "over_claim",
+   "detail": "'Kanishka started the Saka era' - the page calls it 'a previously more common view' and adds he was a Kushana, not a Shaka. Stem now says 'traditionally identified with the accession of'."
+  },
+  {
+   "q": 3,
+   "kind": "unsourced_claim",
+   "detail": "'Dethroned' is not the page's word; Purandar Singha says the British 'formally annexed his kingdom' in 1838, ending a 600-year reign. Stem uses that."
+  },
+  {
+   "q": 9,
+   "kind": "wrong_key",
+   "detail": "Sukapha came from Mong Mao near Ruili in Yunnan, China ('route from Yunnan to Assam'), not 'Upper Burma'. Key moved to the existing option 'China (Yunnan)'."
+  },
+  {
+   "q": 12,
+   "kind": "unsourced_claim",
+   "detail": "'Delhi Chalo' is on no article (full-text search returns a party poster). Stem rebuilt on 'With Japanese support, Bose revamped the Indian National Army'."
+  },
+  {
+   "q": 13,
+   "kind": "structural",
+   "detail": "Negative stem ('NOT written by Kalidasa') - rule E. Rebuilt as the positive 'Which Sanskrit play was written by Vishakhadatta?', same options and key."
+  },
+  {
+   "q": 18,
+   "kind": "over_claim",
+   "detail": "'First and only woman ruler of the Delhi Sultanate' vs the page's 'She remains the only woman to have sat upon the throne of Delhi'. Stem now quotes it."
+  },
+  {
+   "q": 24,
+   "kind": "over_claim",
+   "detail": "'Foundation of Indian classical music' vs 'rooted in the sonic and musical dimensions of the Sama Veda, along with the Upanishads and Agamas'. Stem now says 'rooted'."
+  }
+ ],
+ "factual": [
+  {
+   "q": 9,
+   "was": "Upper Burma (Mong Mao)",
+   "now": "China (Yunnan)"
+  }
+ ],
+ "structural": [
+  {
+   "q": 13,
+   "was": "negative stem keyed to Mudrarakshasa",
+   "now": "positive 'written by Vishakhadatta' stem, same key"
+  }
+ ],
+ "language": [],
+ "gate": {
+  "result": "PASS",
+  "clean": 25,
+  "failing": 0,
+  "advisory": 0
+ },
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0,
+  "note": "one E hit at intake (Q13), zero after the rewrite; two transient explanation trips fixed (Q8 topic word, Q18 AS length)"
+ },
+ "positions": {
+  "before": {
+   "A": 4,
+   "B": 4,
+   "C": 6,
+   "D": 11,
+   "longest_run": 5,
+   "result": "FAIL"
+  },
+  "after": {
+   "A": 7,
+   "B": 6,
+   "C": 6,
+   "D": 6,
+   "longest_run": 1,
+   "result": "PASS"
+  }
+ },
+ "parity": {
+  "en": 25,
+  "as": 25
+ },
+ "removal": "PASS - no question and no option removed since HEAD (Q9's key moved, four options kept; Q13's stem changed, options kept)",
+ "blind": {
+  "seed": 313,
+  "picked": [
+   5,
+   13,
+   15,
+   18,
+   21
+  ],
+  "score": "5/5"
+ },
+ "sources": {
+  "articles": 19,
+  "list": [
+   "Indian_National_Congress",
+   "Allan_Octavian_Hume",
+   "Pragjyotishpura",
+   "Shaka_era",
+   "Purandar_Singha",
+   "Kalinga_War",
+   "Reginald_Dyer",
+   "Jallianwala_Bagh_massacre",
+   "Nawabs_of_Bengal",
+   "Partition_of_Bengal_(1905)",
+   "Anekantavada",
+   "Sukapha",
+   "Ahom_kingdom",
+   "Sher_Shah_Suri",
+   "Buddhist_councils",
+   "Subhas_Chandra_Bose",
+   "Mudrarakshasa",
+   "Maniram_Dewan",
+   "Indian_Rebellion_of_1857",
+   "Arya_Samaj",
+   "Sangam_literature",
+   "Razia_Sultan",
+   "Salt_March",
+   "Harappa",
+   "Mahavira",
+   "Battle_of_Khanwa",
+   "Samaveda"
+  ]
+ },
+ "artifacts": [
+  "audit/report-batch-313.md",
+  "audit/verified-indian-history-set-1.json"
+ ]
+}
