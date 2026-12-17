@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 288 and the rules learned
+## Session record — 16 December 2026, batches 175 to 289 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 288 (batches 1 to 288) |
-| Left | 63 GK files, 1,575 questions |
-| Questions scanned | 11,866 |
+| Audited with a ledger | 289 (batches 1 to 289) |
+| Left | 62 GK files, 1,550 questions |
+| Questions scanned | 11,891 |
 | Wrong answers fixed | 662, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,250 |
-| Explanations improved | 9,745 |
+| Structural fixes (answer text did not match its option) | 3,252 |
+| Explanations improved | 9,770 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-7.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-8.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,30 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 289, search the text before declaring a term unsourced
+
+economics/set-7.json is plans, colour revolutions, MSP and Assam's tea and rice economy. No
+wrong answers. Two stems moved.
+
+The Yellow Revolution looked unsourced because the title is the 1986 Philippines uprising.
+`wsearch.py "Yellow Revolution oilseeds"` found it inside `History of agriculture in the
+Indian subcontinent`: "The many 'production revolutions' initiated from 1960s onwards
+included Green Revolution in India, Yellow Revolution (oilseed: 1986–1990), Operation Flood
+(dairy: 1970–1996), and Blue Revolution (fishing: 1973–2002)". One sentence settled two
+questions. A 404 or a wrong redirect is not evidence of a missing fact, and it is not a
+reason to rebuild a question either.
+
+The Golden Revolution genuinely has nothing, in any namespace, so the slot was rebuilt on
+the `Horticulture` definition ("distinct from conventional extensive farming and row crop
+agronomy") with the key left where it was, rather than moving the key as batch 284 had to.
+Rebuilding a stem while keeping the key position is the cheaper repair when the option set
+still makes sense.
+
+Assamese: "কিৰ সৈতে" appeared in three stems and "কিহৰ সৈতে" is correct; Q2 had the
+direction reversed ("প্ৰতিষ্ঠাপন কৰিছিল" for a body that was replaced, not created). Two
+explanations carried Assamese digits and the gate caught them, which is the one Assamese
+error class the machine does see.
 
 ### Batch 288, terms without articles, and Assamese the gate cannot see
 
