@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 227 (batches 1 to 239) |
-| Left | 114 GK files, 3,050 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,641 |
-| Wrong answers fixed | 563 |
+| Audited with a ledger | 228 (batches 1 to 240) |
+| Left | 113 GK files, 3,025 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,666 |
+| Wrong answers fixed | 567 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,520 |
-| Next file, alphabetically | `data/mock-test/gk/art-culture/set-6.json` |
+| Explanations improved | 8,545 |
+| Next file, alphabetically | `data/mock-test/gk/art-culture/set-7.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,19 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 240, sowing is not harvest
+
+Art-culture set 6 called Ali-Ai-Ligang the harvest festival of the Mishing. The
+festival article says "The festival marks onset of sowing seeds", so the stem was
+corrected to the spring sowing festival. A festival labelled with the wrong half
+of the agricultural year is a factual error even when the tribe is right.
+
+Three smaller stem corrections came with it: Sattriya is attributed to
+Sankaradeva's systematisation rather than simply introduced by him, the Bhortal
+Nritya belongs to Barpeta, and Majuli is a cultural and religious centre rather
+than a "cultural capital". The file also arrived at B 14 of 25 with D empty, and
+--rebalance brought it to A7 B6 C6 D6.
 
 ### Batch 239, three claims the articles do not carry
 

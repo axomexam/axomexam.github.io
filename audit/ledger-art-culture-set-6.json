@@ -1,0 +1,48 @@
+{
+  "batch": 240,
+  "file": "data/mock-test/gk/art-culture/set-6.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). The file arrived with FORMAT.serialization_differs as well as explanation codes; re-serialising at indent 2 cleared the format code",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS twice after --rebalance (A 7/28%, B 6/24%, C 6/24%, D 6/24%, run 1). The file arrived at A 8, B 14/56%, C 3, D 0 with a run of 6",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "One superlative was tested: Majuli as the cultural capital. The article says it emerged as a cultural and religious centre in the 16th century, so the stem now says that.",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 4,
+    "fixed": 25,
+    "already_correct": 21,
+    "removed": 0,
+    "factual_wrong": 4,
+    "structural_fixes": 0,
+    "question_level_fixes": 4,
+    "explanation_rewrites": 25,
+    "total_corrections": 29,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Four stem corrections, the most serious being Ali-Ai-Ligang labelled a harvest festival when it is a sowing festival. Every answer was already right. The file also needed the explanation rewrite, the serialisation normalisation and a rebalance from 56% B."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sattriya - 'The modern form of Sattriya is attributed to the 16th century Sankaradeva'; 'On November 15 of the year 2000, the Sangeet Natak Akademi of India recognised Sattriya as one of the eight classical dances'",
+    "https://en.wikipedia.org/wiki/Bihu - three Bihus in April, October/November and January; 'goru bihu or cattle worship rites are observed on the last day of the year'; 'manuh bihu on 15 April, the New Year Day'; 'Uruka'",
+    "https://en.wikipedia.org/wiki/Ali_A:yé_Lígang - 'The festival marks onset of sowing seeds'",
+    "https://en.wikipedia.org/wiki/Bwisagu - '|holiday_name = Bwisagu<br />Bodo New Year'",
+    "https://en.wikipedia.org/wiki/Ojapali - 'an Assamese narrative song-dance tradition'; 'blends sung narration, dialogue, gesture and semi-improvised dramatisation'",
+    "https://en.wikipedia.org/wiki/Xorai - 'As an offering tray for tamul-pan ... to guests as a sign of welcome and thanks'",
+    "https://en.wikipedia.org/wiki/Majuli - 'Majuli emerged as a cultural and religious centre of Assam in the 16th century'",
+    "https://en.wikipedia.org/wiki/Muga_silk - 'Wild Silk from Assam with a yellowish golden tint'",
+    "https://en.wikipedia.org/wiki/Assam - 'Barpeta's Bhortal Nritya' listed among the dance forms"
+  ],
+  "verification": {
+    "method": "Each dance, instrument and festival was checked against its own article, which is how the harvest-for-sowing error was caught.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-240.md",
+    "open_items": [
+      "Q17's option also carries the name Endi, which the Eri silk article does not use; the sourced half is ahimsa silk, and the option was left as it stands because Endi is a correct Assamese name."
+    ]
+  }
+}
