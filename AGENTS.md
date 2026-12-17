@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 277 (batches 1 to 277) |
-| Left | 74 GK files, 1,850 questions |
-| Questions scanned | 11,591 |
-| Wrong answers fixed | 639, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,205 |
-| Explanations improved | 9,470 |
+| Audited with a ledger | 278 (batches 1 to 278) |
+| Left | 73 GK files, 1,825 questions |
+| Questions scanned | 11,616 |
+| Wrong answers fixed | 640, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,207 |
+| Explanations improved | 9,495 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-6.json` |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-7.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,36 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 278, the Ratnavali belongs to Madhavdev, and two earlier notes that were too hasty
+
+set-6.json is the Sankarite core and arrived with every explanation failing. One answer was
+wrong and it is worth remembering: the Bhakti Ratnavali is Madhavdev's, not Sankardev's. The
+Assamese page counts it among the four books placed in the namghar, beside Sankardev's Kirtan
+and Dasam and Madhavdev's Naam Ghosa, and the source it cites is titled "The Bhakti Ratnavali
+of Madhavadeva". Sankardev's own work in this line is the Sanskrit Bhakti Ratnakara, and
+Bhattadeva has a third title, Katha Ratnavali, so the old stem had three works in a knot. The
+question now asks which of the four namghar books is Madhavdev's.
+
+Two notes from earlier batches were too quick and are corrected here:
+
+The father of Assamese prose is not exam-book invention. Batch 264 recorded that no page
+carries the title, but the Assamese page on Bhattadeva says it outright: "সেয়ে এওঁকেই
+প্ৰকৃতাৰ্থত অসমীয়া গদ্য সাহিত্যৰ জনকৰূপে আখ্যায়িত কৰিব পাৰি". The English page words it
+differently ("gave a distinct shape to Assamese prose"), which is what misled that batch. A
+claim missing from en.wiki is not a claim missing from as.wiki.
+
+Chihna Yatra is not absent from every article either. Batch 264 found no page for it and
+rebuilt the Ankia Naat question. The page অঙ্কীয়া নাট does name it, and calls it the first
+play Sankardev staged: "শংকৰদেৱৰ দ্বাৰা প্ৰদৰ্শিত সৰ্বপ্ৰথম নাট বা ভাওনা আছিল 'চিহ্ন-যাত্ৰা'".
+So Q8 of this set keeps the Chihna Yatra answer, with the painted seven Vaikunthas as its
+explanation.
+
+Kandali's commission is recorded as patronage rather than as a request, so that stem now says
+"under the patronage of which king" in both languages. Bhaona's venue is the one contested
+point left in the file: the Assamese page holds it in the satra or public namghar, the English
+page says usually an open stage in a public area and sometimes a namghar. The keyed answer is
+Namghar, which the Assamese page supports, so it stands and the explanation follows that page.
 
 ### Batch 277, a film that looks like a poem, and a buranji that looks like a kavya
 
