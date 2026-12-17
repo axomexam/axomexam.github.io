@@ -1,0 +1,89 @@
+{
+  "batch": 292,
+  "file": "data/mock-test/gk/economics/set-10.json",
+  "pass": 2,
+  "subject": "GK — Economics / Assam economy",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 4,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 3,
+    "total_corrections": 4,
+    "language_fixes": 3,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "Second pass. No wrong answer this time, but batch 283's own rewrite of Q14 rested on '2.28 lakh hectares' and '850 gardens', which no article carries, so that stem was rebuilt on the Assam tea sentence. Two explanations credited Economy of Assam with claims it does not make. Three Assamese 'কিৰ' typos."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 14,
+      "fix": "stem: 'About 2.28 lakh hectares of Assam are under the plantations of which industry?' -> 'Which industry dominates the plantations on either side of the Brahmaputra in Assam?'"
+    }
+  ],
+  "language": [
+    {
+      "q": 15,
+      "fix": "AS stem 'কিৰ বাবে' -> 'কিহৰ বাবে'"
+    },
+    {
+      "q": 17,
+      "fix": "AS stem 'কিৰ পালন' -> 'কিহৰ পালন'"
+    },
+    {
+      "q": 22,
+      "fix": "AS stem 'কিৰ ওপৰত' -> 'কিহৰ ওপৰত'"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 6,
+      "B": 7,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    },
+    "after": {
+      "A": 6,
+      "B": 7,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-10.json",
+  "report": "audit/report-batch-292.md",
+  "notes": [
+    "A second pass is not busywork: this file's first pass left a number in the stem that no article supports, and the gate cannot see it because the number is plausible.",
+    "Both explanation fixes were mis-citations rather than errors of fact, which is the commonest defect in these hand-written explanations.",
+    "Spread passed on arrival; the key never moved."
+  ]
+}

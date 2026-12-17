@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 291 and the rules learned
+## Session record — 16 December 2026, batches 175 to 292 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 291 (batches 1 to 291) |
-| Left | 60 GK files, 1,500 questions |
-| Questions scanned | 11,941 |
+| Audited with a ledger | 292 (batches 1 to 292) |
+| Left | 59 GK files, 1,475 questions |
+| Questions scanned | 11,966 |
 | Wrong answers fixed | 663, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,252 |
-| Explanations improved | 9,820 |
+| Explanations improved | 9,823 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-10.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-1.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 292, a second pass caught a number the first pass invented
+
+economics/set-10.json had already been audited in batch 283 and passed every gate. The second
+pass still found work: batch 283's own rewrite of Q14 asked about "2.28 lakh hectares" and
+"850 tea gardens", and neither figure appears on Economy of Assam, Assam or Assam tea. The
+first fix had traded an unsourced claim for an unquotable number, and no gate can tell.
+
+The rule this adds: when a stem is rebuilt, the new stem must land on a sentence that exists,
+quoted in the verified file. A remembered figure that feels right is the single most dangerous
+thing to put into a question, because plausibility is all a gate can check.
+
+Two explanations also credited Economy of Assam with statements it does not make (tourist
+income around Kaziranga, bamboo as the commonest article of daily use). Mis-citation is the
+commonest defect in the hand-written explanations: the fact is true, the attribution is not.
+
+Second passes are worth scheduling for every file that was fixed in a hurry, and worth it
+especially where a reword replaced a claim rather than correcting one.
 
 ### Batch 291, the GST top slab moved and no option carried it
 

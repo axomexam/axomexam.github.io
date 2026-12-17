@@ -1,15 +1,15 @@
 {
-  "batch": 283,
+  "batch": 292,
   "file": "data/mock-test/gk/economics/set-10.json",
   "questions": 25,
   "verified_on": "2026-12-16",
-  "method": "Assam's economy: agriculture and tea, silk and handloom, oil and minerals, forests and tourism, then GSDP and the Look East policy. Each answer was matched to a sentence on the state, district or industry page, and the Assamese economy pages were used where the English ones are thin.",
+  "method": "Assam's tea, oil, silk, forest and handicraft economy. First pass in batch 283; this pass re-opened every answer and found that one of that pass's own rewrites rested on a number no page carries.",
   "counts": {
     "high_risk_answers": 25,
     "confirmed_by_source": 25,
     "definitional_or_general": 0,
     "no_source_found": 0,
-    "corrected": 9,
+    "corrected": 8,
     "contested": 0,
     "note": "One answer was wrong: Sualkuchi is in Kamrup district, not Nagaon, so option A now reads Kamrup (Sualkuchi). Seven stems carried claims no page makes and were rebuilt on sourced facts, one stem was reworded, and one answer-position spread was rebuilt."
   },
@@ -41,10 +41,11 @@
     {
       "q": 13,
       "was": "'largest agro-based industry of Assam'",
-      "now": "'About 2.28 lakh hectares of Assam are under the plantations of which industry?'",
+      "now": "'Which industry dominates the plantations on either side of the Brahmaputra in Assam?'",
       "answer": "Tea industry",
-      "source": "https://as.wikipedia.org/wiki/অসম",
-      "quote": "অসমত মুঠ ৮৫০খনমান চাহ বাগিছা আছে আৰু প্ৰায় ২লাখ ২৮হাজাৰ হেক্টৰ মাটিত চাহ খেতি কৰা হয়"
+      "source": "https://en.wikipedia.org/wiki/Assam_tea",
+      "quote": "The state of Assam is the world's largest tea-growing region by production, lying on either side of the Brahmaputra River",
+      "reason": "Batch 283 replaced the original stem with 'About 2.28 lakh hectares of Assam are under the plantations of which industry?'. That figure, and the 850 gardens that went with it, appear on no article: Economy of Assam, Assam and Assam tea all lack it. A reword that lands on an unquotable number is no better than the claim it replaced, so the stem now rests on the sentence above. Key unchanged at C."
     },
     {
       "q": 15,
@@ -236,6 +237,12 @@
     "Sualkuchi is in Kamrup district. The old option said Nagaon, which is where Kaziranga partly lies, so the two districts were probably swapped in the file.",
     "Seven stems asked for something no page states: cash crop, lifeline river, largest agro-based industry, largest cultivated area, tea-factory coal, flood-plain livelihood and a nameless 'ASSAM scheme'.",
     "The two wikis disagree on Assam's world tea rank: en Assam tea calls it the largest tea-growing region, as অসম calls it the second largest. No question in this file rests on that rank.",
-    "economics set-1 and set-10 share several questions (budget date, RBI, tea share, Tocklai, auction centre, agrarian economy). Nothing was removed; the duplication is noted for the owner."
+    "economics set-1 and set-10 share several questions (budget date, RBI, tea share, Tocklai, auction centre, agrarian economy). Nothing was removed; the duplication is noted for the owner.",
+    "Q10 and Q15 explanations credited Economy of Assam with statements it does not make (tourism income around Kaziranga, bamboo as the commonest article of daily use); both now use what Assam and Economy of Assam actually say.",
+    "Three Assamese stems read 'কিৰ' for 'কিহৰ' (Q15, Q17, Q22)."
+  ],
+  "passes": [
+    283,
+    292
   ]
 }
