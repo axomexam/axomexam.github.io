@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 258 (batches 1 to 270) |
-| Left | 81 GK files, 2,025 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,416 |
-| Wrong answers fixed | 622 |
+| Audited with a ledger | 259 (batches 1 to 271) |
+| Left | 80 GK files, 2,000 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,441 |
+| Wrong answers fixed | 625 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,295 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-16.json` |
+| Explanations improved | 9,320 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-17.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,26 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 271, the Sabha and award file
+
+set-16.json asks about the Asam Sahitya Sabha, the Sahitya Akademi and the Jnanpith.
+Three pages carry it: Asam Sahitya Sabha (1917, Padmanath, Sibsagar, Chandrakanta
+Handique Bhawan at Jorhat), Sahitya Akademi (National Academy of Letters, 12 March 1954,
+prizes in 24 languages) and Jnanpith Award (presented by the Bharatiya Jnanpith). The
+Chandrakanta Abhidhan page supplies the 1933 Sabha publication.
+
+Author-side facts that hold: Jatindra Nath Duwara was the first Akademi winner, in 1955
+for Bon Phul; Rita Chowdhury won in 2008 for Deo Langkhui; Indira Goswami's Jnanpith is
+2000; Homen Borgohain was Sabha president from 2001 to 2002; Hemchandra Goswami was born
+8 January 1872 and was a poet, historian and linguist; Kamalakanta's Chintanala is 1870.
+
+Titles that do not exist on Wikipedia and had to go: Sewali Kobi (Ratnakanta Borkakati has
+no page), Sahityacharya, Yuddhagatha (not in Bhattacharya's novel list), Kali Bharat (not
+in Kamalakanta's works), and a Sabha award scheme.
+
+Q19 printed "Sahitya Akademi" in its own stem. The crosscheck catches that as A, so the
+stem now describes the academy instead of naming it.
 
 ### Batch 270, modern novelists and poets, where the titles are mostly invisible
 
