@@ -1,0 +1,113 @@
+{
+  "batch": 310,
+  "file": "data/mock-test/gk/geography/set-18.json",
+  "subject": "GK — Geography (world climate, population, economic geography)",
+  "questions": 25,
+  "checked_on": "2026-12-17",
+  "mode": "strict",
+  "summary": {
+    "scanned": 25,
+    "already_correct": 0,
+    "removed": 0,
+    "wrong_key": 1,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 0,
+    "over_claim": 1,
+    "duplicate_fact": 0,
+    "defects_total": 5,
+    "single_source": 0,
+    "no_source_found": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "total_corrections": 5,
+    "explanation_rewrites": 25,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "blind_reaudit": "5/5 PASS",
+    "note": "Strict mode. One wrong key: Tokyo is no longer the world's most populous urban area (UN 2025 puts Jakarta first), so the New York option was replaced by Jakarta. Three unsourced claims and one over-claim; all 25 explanations were one-line tautologies."
+  },
+  "defects": [
+    {
+      "q": 6,
+      "kind": "unsourced_claim",
+      "detail": "'most densely populated large country' - 'large country' is an invented qualifier; the Bangladesh article says only 'one of the most densely populated countries on Earth'. Stem now asks about the four options."
+    },
+    {
+      "q": 12,
+      "kind": "over_claim",
+      "detail": "'largest continent by population density' had no ranking sentence behind it; explanation now carries Asia 100/km2 against Europe 72.9 (marked 2nd) and South America 21.4."
+    },
+    {
+      "q": 15,
+      "kind": "unsourced_claim",
+      "detail": "'busiest international shipping canal' appears on no page, and Kiel also claims busiest by transits. Rebuilt on the Suez article's own sentence: opened 1869, links Mediterranean to Red Sea."
+    },
+    {
+      "q": 17,
+      "kind": "wrong_key",
+      "detail": "Tokyo keyed as the most populous city; UN 2025 puts Jakarta (41.9m) first and Tokyo third. New York replaced by Jakarta, key moved, stem now says urban area."
+    },
+    {
+      "q": 19,
+      "kind": "unsourced_claim",
+      "detail": "'largest exporter of tea' - the Kenya article says 'largest exporter and producer of black tea' in 2018; stem now carries black tea and the year."
+    }
+  ],
+  "factual": [
+    {
+      "q": 17,
+      "was": "Tokyo",
+      "now": "Jakarta"
+    }
+  ],
+  "structural": [],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0,
+    "note": "clean before and after the fixes"
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD (Q17's New York option became Jakarta; still four options)",
+  "dup_answers": "no duplicate entry for this file (118 mock-test GK files scanned)",
+  "superlatives": "15 superlative questions in this file, all now backed by a quoted sentence",
+  "verified_file": "audit/verified-geography-set-18.json",
+  "report": "audit/report-batch-310.md",
+  "notes": [
+    "Eighth strict-mode batch. Superlative density is the highest so far: 15 of 25 questions ask for a largest/highest.",
+    "Q17 is the first wrong key since batch 307 and the same shape as 307 Q8: the true answer (Jakarta) was not among the options, which is the one case the rules reserve an option change for.",
+    "Q6 and Q15 are both the batch-309 lesson repeating: a qualifier nobody wrote down ('large country', 'busiest').",
+    "Q16 kept its key but the explanation now says Norway is second (0.973) behind Iceland, so a student is not taught that Norway is first.",
+    "Blind re-audit seed 310: Q2, Q6, Q8, Q17, Q21 - 5/5 matched."
+  ]
+}

@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Equator (0° latitude) divides the Earth into the Northern and Southern Hemispheres.",
-        "as": "নিরক্ষৰেখা (0° অক্ষাংশ)এ পৃথিৱীক উত্তৰ আৰু দক্ষিণ গোলাৰ্ধত বিভক্ত কৰে।"
+        "en": "The Equator is the circle of latitude at 0 degrees that divides Earth into the Northern and Southern Hemispheres; the Prime Meridian marks 0 degrees longitude instead.",
+        "as": "নিরক্ষৰেখা হৈছে 0 ডিগ্ৰী অক্ষাংশৰ ৰেখা, যিয়ে পৃথিৱীক উত্তৰ আৰু দক্ষিণ গোলাৰ্ধত বিভক্ত কৰে; মূল মধ্যৰেখাই কিন্তু 0 ডিগ্ৰী দ্ৰাঘিমাংশ সূচায়।"
       }
     },
     {
@@ -39,12 +39,12 @@
       },
       "options": [
         {
-          "en": "Greenwich",
-          "as": "গ্ৰীনিচ"
-        },
-        {
           "en": "Paris",
           "as": "পেৰিছ"
+        },
+        {
+          "en": "Greenwich",
+          "as": "গ্ৰীনিচ"
         },
         {
           "en": "New York",
@@ -55,10 +55,10 @@
           "as": "দিল্লী"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The Prime Meridian (0° longitude) passes through Greenwich, London.",
-        "as": "মূল মধ্যৰেখা (0° দ্ৰাঘিমাংশ) লণ্ডনৰ গ্ৰীনিচৰ মাজেৰে পাৰ হয়।"
+        "en": "The Prime Meridian passes through the Royal Observatory at Greenwich in London, and every longitude is measured east or west from this 0-degree line.",
+        "as": "মূল মধ্যৰেখা লণ্ডনৰ গ্ৰীনিচস্থ ৰয়েল অবজাৰ্ভেটৰিৰ মাজেৰে পাৰ হয়; এই 0 ডিগ্ৰী ৰেখাৰ পৰাই পূব আৰু পশ্চিম দ্ৰাঘিমাংশ জোখা হয়।"
       }
     },
     {
@@ -68,26 +68,26 @@
       },
       "options": [
         {
-          "en": "Eleven",
-          "as": "এঘাৰটা"
+          "en": "Nine",
+          "as": "নটা"
         },
         {
           "en": "Five",
           "as": "পাঁচটা"
         },
         {
-          "en": "Nine",
-          "as": "নটা"
+          "en": "Eleven",
+          "as": "এঘাৰটা"
         },
         {
           "en": "Three",
           "as": "তিনিটা"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Russia, the largest country by area, spans eleven time zones.",
-        "as": "কালি অনুসৰি আটাইতকৈ ডাঙৰ দেশ ৰাছিয়া এঘাৰটা সময় অঞ্চলত বিস্তৃত।"
+        "en": "Russia spans eleven time zones, from UTC+2 at Kaliningrad to UTC+12 at Kamchatka, the most of any country because of its huge east-west extent.",
+        "as": "ৰাছিয়া এঘাৰটা সময় অঞ্চলত বিস্তৃত — কালিনিনগ্ৰাডত UTC+2 ৰ পৰা কামচাটকাত UTC+12 লৈ; দেশখনৰ বিশাল পূব-পশ্চিম বিস্তাৰেই ইয়াৰ কাৰণ।"
       }
     },
     {
@@ -97,8 +97,8 @@
       },
       "options": [
         {
-          "en": "India",
-          "as": "ভাৰত"
+          "en": "Indonesia",
+          "as": "ইণ্ডোনেছিয়া"
         },
         {
           "en": "China",
@@ -109,14 +109,14 @@
           "as": "আমেৰিকা যুক্তৰাষ্ট্ৰ"
         },
         {
-          "en": "Indonesia",
-          "as": "ইণ্ডোনেছিয়া"
+          "en": "India",
+          "as": "ভাৰত"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "India became the world's most populous country, surpassing China in 2023.",
-        "as": "2023 চনত চীনক অতিক্ৰমি ভাৰত বিশ্বৰ আটাইতকৈ জনবহুল দেশ হৈ পৰিছে।"
+        "en": "India overtook China in 2023 and is now the most populous country in the world, with both nations above 1.4 billion people in UN-based estimates.",
+        "as": "2023 চনত ভাৰতে চীনক অতিক্ৰম কৰি বিশ্বৰ আটাইতকৈ জনবহুল দেশ হৈ পৰে; ৰাষ্ট্ৰসংঘৰ ভিত্তিত দুয়োখন দেশৰে জনসংখ্যা 1.4 বিলিয়নৰ ওপৰত।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Asia is the most populous continent, home to about 60% of the world's people.",
-        "as": "এছিয়া আটাইতকৈ জনবহুল মহাদেশ; ইয়াত বিশ্বৰ প্ৰায় 60% মানুহ বাস কৰে।"
+        "en": "Asia is the most populous continent: its 4.7 billion people make up roughly 60% of the world's population, far ahead of Africa and Europe.",
+        "as": "এছিয়া আটাইতকৈ জনবহুল মহাদেশ — ইয়াৰ 4.7 বিলিয়ন মানুহে বিশ্বৰ প্ৰায় 60% জনসংখ্যা গঠন কৰে, আফ্ৰিকা আৰু ইউৰোপতকৈ বহু আগত।"
       }
     },
     {
@@ -155,12 +155,12 @@
       },
       "options": [
         {
-          "en": "Russia",
-          "as": "ৰাছিয়া"
-        },
-        {
           "en": "Canada",
           "as": "কানাডা"
+        },
+        {
+          "en": "Russia",
+          "as": "ৰাছিয়া"
         },
         {
           "en": "China",
@@ -171,39 +171,39 @@
           "as": "আমেৰিকা যুক্তৰাষ্ট্ৰ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Russia is the largest country in the world by land area.",
-        "as": "ৰাছিয়া ভূমি কালি অনুসৰি বিশ্বৰ আটাইতকৈ ডাঙৰ দেশ।"
+        "en": "Russia is the largest country in the world by area, spanning eleven time zones and sharing land borders with fourteen countries across Europe and Asia.",
+        "as": "ৰাছিয়া মাটিকালি অনুসৰি বিশ্বৰ আটাইতকৈ ডাঙৰ দেশ — ই এঘাৰটা সময় অঞ্চলত বিস্তৃত আৰু ইউৰোপ-এছিয়াৰ চৈধ্যখন দেশৰ সৈতে স্থল সীমান্ত ভাগ কৰে।"
       }
     },
     {
       "q": {
-        "en": "Which is the most densely populated large country in the world?",
-        "as": "বিশ্বৰ আটাইতকৈ ঘন জনসংখ্যাৰ ডাঙৰ দেশ কোনখন?"
+        "en": "Which of these countries has the highest population density?",
+        "as": "তলৰ কোনখন দেশৰ জনঘনত্ব সৰ্বাধিক?"
       },
       "options": [
         {
-          "en": "Bangladesh",
-          "as": "বাংলাদেশ"
+          "en": "Canada",
+          "as": "কানাডা"
         },
         {
           "en": "Russia",
           "as": "ৰাছিয়া"
         },
         {
-          "en": "Canada",
-          "as": "কানাডা"
+          "en": "Bangladesh",
+          "as": "বাংলাদেশ"
         },
         {
           "en": "Australia",
           "as": "অষ্ট্ৰেলিয়া"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Bangladesh is among the most densely populated large countries in the world.",
-        "as": "বাংলাদেশ বিশ্বৰ আটাইতকৈ ঘন জনসংখ্যাৰ ডাঙৰ দেশসমূহৰ এটা।"
+        "en": "Bangladesh packs almost 180 million people into a small delta and is described as one of the most densely populated countries on Earth, while Russia, Canada and Australia are among the least dense.",
+        "as": "বাংলাদেশে প্ৰায় 180 মিলিয়ন মানুহ সৰু ব-দ্বীপ অঞ্চলত ৰাখে, সেয়ে ই পৃথিৱীৰ আটাইতকৈ ঘন জনসংখ্যাৰ দেশসমূহৰ এটা; ৰাছিয়া, কানাডা আৰু অষ্ট্ৰেলিয়াৰ জনঘনত্ব অতি কম।"
       }
     },
     {
@@ -213,8 +213,8 @@
       },
       "options": [
         {
-          "en": "A large working-age population",
-          "as": "বৃহৎ কৰ্ম-বয়সীয়া জনসংখ্যা"
+          "en": "A high dependency ratio",
+          "as": "উচ্চ নিৰ্ভৰশীলতা অনুপাত"
         },
         {
           "en": "A high death rate",
@@ -225,14 +225,14 @@
           "as": "হ্ৰাস পোৱা জন্মৰ হাৰ"
         },
         {
-          "en": "A high dependency ratio",
-          "as": "উচ্চ নিৰ্ভৰশীলতা অনুপাত"
+          "en": "A large working-age population",
+          "as": "বৃহৎ কৰ্ম-বয়সীয়া জনসংখ্যা"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A demographic dividend arises when a country has a large share of working-age population.",
-        "as": "দেশত কৰ্ম-বয়সীয়া জনসংখ্যাৰ ভাগ বেছি হ'লে জনসংখ্যা লভ্যাংশ সৃষ্টি হয়।"
+        "en": "A demographic dividend is the economic gain a country gets when its working-age population, aged 15 to 64, grows larger than the dependent share, as the UNFPA defines it.",
+        "as": "জনসংখ্যা লভ্যাংশ হৈছে 15 ৰ পৰা 64 বছৰীয়া কৰ্ম-বয়সীয়া জনসংখ্যা নিৰ্ভৰশীল অংশতকৈ বেছি হ'লে অৰ্থনীতিয়ে পোৱা লাভ, যেনেকৈ UNFPA-য়ে সংজ্ঞা দিছে।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Thailand is the largest producer of natural rubber in the world.",
-        "as": "থাইলেণ্ড বিশ্বৰ আটাইতকৈ ডাঙৰ প্ৰাকৃতিক ৰবৰ উৎপাদক দেশ।"
+        "en": "Thailand is the largest producer of natural rubber; its output in 2018 was about 4.7 million tonnes, with Indonesia and Vietnam next in the ranking.",
+        "as": "থাইলেণ্ড প্ৰাকৃতিক ৰবৰৰ আটাইতকৈ ডাঙৰ উৎপাদক — 2018 চনত ইয়াৰ উৎপাদন প্ৰায় 4.7 মিলিয়ন টন আছিল, ইয়াৰ পিছত ইণ্ডোনেছিয়া আৰু ভিয়েটনাম।"
       }
     },
     {
@@ -271,12 +271,12 @@
       },
       "options": [
         {
-          "en": "United States",
-          "as": "আমেৰিকা যুক্তৰাষ্ট্ৰ"
-        },
-        {
           "en": "Saudi Arabia",
           "as": "চৌদি আৰব"
+        },
+        {
+          "en": "United States",
+          "as": "আমেৰিকা যুক্তৰাষ্ট্ৰ"
         },
         {
           "en": "Russia",
@@ -287,10 +287,10 @@
           "as": "ইৰাণ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The United States is the largest producer of crude oil in the world.",
-        "as": "আমেৰিকা যুক্তৰাষ্ট্ৰ বিশ্বৰ আটাইতকৈ ডাঙৰ অশোধিত তেল উৎপাদক।"
+        "en": "The United States extracts the most crude oil, about 13.2 million barrels a day in January 2026, ahead of Saudi Arabia and Russia, on EIA figures.",
+        "as": "আমেৰিকা যুক্তৰাষ্ট্ৰই আটাইতকৈ বেছি অশোধিত তেল উলিয়ায় — EIA ৰ তথ্য অনুসৰি 2026 চনৰ জানুৱাৰীত দিনে প্ৰায় 13.2 মিলিয়ন বেৰেল, চৌদি আৰব আৰু ৰাছিয়াৰ আগত।"
       }
     },
     {
@@ -300,26 +300,26 @@
       },
       "options": [
         {
-          "en": "Brazil",
-          "as": "ব্ৰাজিল"
+          "en": "Vietnam",
+          "as": "ভিয়েটনাম"
         },
         {
           "en": "India",
           "as": "ভাৰত"
         },
         {
-          "en": "Vietnam",
-          "as": "ভিয়েটনাম"
+          "en": "Brazil",
+          "as": "ব্ৰাজিল"
         },
         {
           "en": "Colombia",
           "as": "কলম্বিয়া"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Brazil is the largest coffee producer in the world, followed by Vietnam.",
-        "as": "ব্ৰাজিল বিশ্বৰ আটাইতকৈ ডাঙৰ কফি উৎপাদক; ইয়াৰ পিছত ভিয়েটনাম।"
+        "en": "Brazil grows about a third of the world's coffee, which makes it by far the largest producer; Vietnam is a distant second with about 18% of world output.",
+        "as": "ব্ৰাজিলে বিশ্বৰ প্ৰায় এক তৃতীয়াংশ কফি উৎপাদন কৰে, সেয়ে ই বহু দূৰে আগত; ভিয়েটনাম প্ৰায় 18 শতাংশৰ সৈতে দ্বিতীয় স্থানত।"
       }
     },
     {
@@ -329,8 +329,8 @@
       },
       "options": [
         {
-          "en": "China",
-          "as": "চীন"
+          "en": "Sri Lanka",
+          "as": "শ্ৰীলংকা"
         },
         {
           "en": "India",
@@ -341,20 +341,20 @@
           "as": "কেনিয়া"
         },
         {
-          "en": "Sri Lanka",
-          "as": "শ্ৰীলংকা"
+          "en": "China",
+          "as": "চীন"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "China is the largest tea producer in the world; India is the second largest.",
-        "as": "চীন বিশ্বৰ আটাইতকৈ ডাঙৰ চাহ উৎপাদক; ভাৰত দ্বিতীয়।"
+        "en": "China is the largest tea producer in the world; India ranks second, growing the famous Assam and Darjeeling teas, and most Indian tea is drunk at home.",
+        "as": "চীন বিশ্বৰ আটাইতকৈ ডাঙৰ চাহ উৎপাদক; ভাৰত দ্বিতীয় স্থানত, য'ত বিখ্যাত অসম আৰু দাৰ্জিলিং চাহ উৎপাদন হয়, আৰু বেছিভাগ ভাৰতীয় চাহ দেশতে খোৱা হয়।"
       }
     },
     {
       "q": {
-        "en": "Which is the largest continent by population density?",
-        "as": "জনসংখ্যাৰ ঘনত্ব অনুসৰি আটাইতকৈ ঘন মহাদেশ কোনটো?"
+        "en": "Which continent has the highest population density?",
+        "as": "কোন মহাদেশৰ জনঘনত্ব সৰ্বাধিক?"
       },
       "options": [
         {
@@ -376,8 +376,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Asia has the highest population density among the continents.",
-        "as": "মহাদেশসমূহৰ ভিতৰত এছিয়াৰ জনসংখ্যাৰ ঘনত্ব সৰ্বাধিক।"
+        "en": "Asia carries about 100 people per square kilometre; Europe's own figures place it second at 72.9, and South America has only about 21 per square kilometre.",
+        "as": "এছিয়াৰ প্ৰতি বৰ্গ কিলোমিটাৰত প্ৰায় 100 জন মানুহ আছে; ইউৰোপ নিজে 72.9 ৰে দ্বিতীয় স্থানত আৰু দক্ষিণ আমেৰিকাত মাত্ৰ প্ৰায় 21 জন।"
       }
     },
     {
@@ -387,12 +387,12 @@
       },
       "options": [
         {
-          "en": "Three",
-          "as": "তিনিখন"
-        },
-        {
           "en": "Two",
           "as": "দুখন"
+        },
+        {
+          "en": "Three",
+          "as": "তিনিখন"
         },
         {
           "en": "Five",
@@ -403,10 +403,10 @@
           "as": "এখন"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The Equator passes through Ecuador, Colombia and Brazil in South America.",
-        "as": "নিরক্ষৰেখা দক্ষিণ আমেৰিকাৰ ইকুৱেডৰ, কলম্বিয়া আৰু ব্ৰাজিলৰ মাজেৰে পাৰ হয়।"
+        "en": "In South America the Equator crosses three countries — Ecuador, Colombia and Brazil; it also passes through Indonesia, and Ecuador's Galapagos island of Isabela sits on the line.",
+        "as": "দক্ষিণ আমেৰিকাত নিরক্ষৰেখাই ইকুৱেডৰ, কলম্বিয়া আৰু ব্ৰাজিলৰ মাজেৰে পাৰ হয়; ই ইণ্ডোনেছিয়াৰ মাজেৰেও যায় আৰু ইকুৱেডৰৰ গালাপাগোছ দ্বীপপুঞ্জও ইয়াৰ ওপৰত।"
       }
     },
     {
@@ -416,37 +416,37 @@
       },
       "options": [
         {
-          "en": "Tropic of Cancer",
-          "as": "কৰ্কটক্ৰান্তি ৰেখা"
+          "en": "Tropic of Capricorn",
+          "as": "মকৰক্ৰান্তি ৰেখা"
         },
         {
           "en": "Equator",
           "as": "নিরক্ষৰেখা"
         },
         {
-          "en": "Tropic of Capricorn",
-          "as": "মকৰক্ৰান্তি ৰেখা"
+          "en": "Tropic of Cancer",
+          "as": "কৰ্কটক্ৰান্তি ৰেখা"
         },
         {
           "en": "Arctic Circle",
           "as": "উত্তৰ মেৰু বৃত্ত"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The Tropic of Cancer (23.5°N) passes through the middle of India.",
-        "as": "কৰ্কটক্ৰান্তি ৰেখা (23.5° উত্তৰ) ভাৰতৰ মাজেৰে পাৰ হয়।"
+        "en": "The Tropic of Cancer, the boundary between the tropics and the subtropics, passes through the middle of India, crossing Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand and West Bengal.",
+        "as": "কৰ্কটক্ৰান্তি ৰেখা, যি গ্ৰীষ্মমণ্ডল আৰু উপগ্ৰীষ্মমণ্ডলৰ সীমা, ভাৰতৰ মাজেৰে পাৰ হয় — গুজৰাট, ৰাজস্থান, মধ্য প্ৰদেশ, ছত্তীশগড়, ঝাৰখণ্ড আৰু পশ্চিম বংগৰ মাজেৰে।"
       }
     },
     {
       "q": {
-        "en": "Which is the busiest international shipping canal in the world?",
-        "as": "বিশ্বৰ আটাইতকৈ ব্যস্ত আন্তঃৰাষ্ট্ৰীয় জাহাজ পৰিবহণ খাল কোনটো?"
+        "en": "Which canal, opened in 1869, connects the Mediterranean Sea with the Red Sea?",
+        "as": "1869 চনত মুকলি হোৱা কোনটো খালে ভূমধ্য সাগৰক লোহিত সাগৰৰ সৈতে সংযোগ কৰে?"
       },
       "options": [
         {
-          "en": "Suez Canal",
-          "as": "চুৱেজ খাল"
+          "en": "Grand Canal",
+          "as": "মহান খাল"
         },
         {
           "en": "Panama Canal",
@@ -457,14 +457,14 @@
           "as": "কিল খাল"
         },
         {
-          "en": "Grand Canal",
-          "as": "মহান খাল"
+          "en": "Suez Canal",
+          "as": "চুৱেজ খাল"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The Suez Canal is one of the busiest shipping canals, linking the Mediterranean and the Red Sea.",
-        "as": "চুৱেজ খাল আটাইতকৈ ব্যস্ত জাহাজ পৰিবহণ খালসমূহৰ এটা; ই ভূমধ্য আৰু লোহিত সাগৰক সংযোগ কৰে।"
+        "en": "The Suez Canal in Egypt opened in 1869 and links the Mediterranean Sea to the Red Sea, giving ships a short route between Europe and Asia instead of sailing around Africa.",
+        "as": "ইজিপ্তৰ চুৱেজ খাল 1869 চনত মুকলি হয় আৰু ভূমধ্য সাগৰক লোহিত সাগৰৰ সৈতে সংযোগ কৰে; ইয়াৰ ফলত জাহাজে আফ্ৰিকা ঘূৰি নগৈ ইউৰোপ-এছিয়াৰ চুটি পথ পায়।"
       }
     },
     {
@@ -492,14 +492,14 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Norway consistently ranks among the highest on the Human Development Index.",
-        "as": "নৰৱে মানৱ উন্নয়ন সূচকত নিয়মীয়াকৈ সৰ্বোচ্চ শ্ৰেণীত থাকে।"
+        "en": "Norway ranks second in the 2025 Human Development Index at 0.973, just behind Iceland, while Niger, Chad and Mali sit near the bottom of the same list.",
+        "as": "নৰৱে 2025 চনৰ মানৱ উন্নয়ন সূচকত 0.973 ৰে আইচলেণ্ডৰ ঠিক পিছত দ্বিতীয় স্থানত; নাইজাৰ, চাদ আৰু মালি একেই তালিকাৰ একেবাৰে তলত আছে।"
       }
     },
     {
       "q": {
-        "en": "Which is the most populous city in the world?",
-        "as": "বিশ্বৰ আটাইতকৈ জনবহুল চহৰ কোনখন?"
+        "en": "According to United Nations estimates, which city is the world's most populous urban area?",
+        "as": "ৰাষ্ট্ৰসংঘৰ অনুমান অনুসৰি বিশ্বৰ আটাইতকৈ জনবহুল নগৰীয় অঞ্চল কোনখন চহৰ?"
       },
       "options": [
         {
@@ -507,22 +507,22 @@
           "as": "টকিঅ'"
         },
         {
-          "en": "Delhi",
-          "as": "দিল্লী"
+          "en": "Jakarta",
+          "as": "জাকাৰ্টা"
         },
         {
           "en": "Shanghai",
           "as": "ছাংহাই"
         },
         {
-          "en": "New York",
-          "as": "নিউয়ৰ্ক"
+          "en": "Delhi",
+          "as": "দিল্লী"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Tokyo is generally regarded as the most populous metropolitan area in the world.",
-        "as": "টকিঅ'ক সাধাৰণতে বিশ্বৰ আটাইতকৈ জনবহুল মহানগৰীয় অঞ্চল বুলি গণ্য কৰা হয়।"
+        "en": "Jakarta heads the UN's 2025 list of urban agglomerations at about 41.9 million people, ahead of Dhaka, Tokyo and Delhi.",
+        "as": "ৰাষ্ট্ৰসংঘৰ 2025 চনৰ তালিকাত জাকাৰ্টা প্ৰায় 41.9 মিলিয়ন জনসংখ্যাৰে আগত; ইয়াৰ পিছত ঢাকা, টকিঅ' আৰু দিল্লী আছে।"
       }
     },
     {
@@ -532,37 +532,37 @@
       },
       "options": [
         {
-          "en": "China",
-          "as": "চীন"
+          "en": "United States",
+          "as": "আমেৰিকা যুক্তৰাষ্ট্ৰ"
         },
         {
           "en": "India",
           "as": "ভাৰত"
         },
         {
-          "en": "United States",
-          "as": "আমেৰিকা যুক্তৰাষ্ট্ৰ"
+          "en": "China",
+          "as": "চীন"
         },
         {
           "en": "Russia",
           "as": "ৰাছিয়া"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "China is the largest wheat producer in the world, followed closely by India.",
-        "as": "চীন বিশ্বৰ আটাইতকৈ ডাঙৰ ঘেঁহু উৎপাদক; ভাৰত ইয়াৰ নিচেই কাষত দ্বিতীয়।"
+        "en": "China grew 137.7 million tonnes of wheat in 2022, ahead of India at 107.7 and Russia at 104.2, according to FAO figures.",
+        "as": "চীনে 2022 চনত 137.7 মিলিয়ন টন ঘেঁহু উৎপাদন কৰিছিল; FAO ৰ তথ্য অনুসৰি ভাৰত 107.7 আৰু ৰাছিয়া 104.2 মিলিয়ন টনৰ সৈতে পিছত আছিল।"
       }
     },
     {
       "q": {
-        "en": "Which is the largest exporter of tea in the world?",
-        "as": "বিশ্বৰ আটাইতকৈ ডাঙৰ চাহ ৰপ্তানিকাৰী দেশ কোনখন?"
+        "en": "Which country was the world's largest exporter of black tea in 2018?",
+        "as": "2018 চনত বিশ্বৰ আটাইতকৈ ডাঙৰ কৃষ্ণ চাহ (black tea) ৰপ্তানিকাৰী দেশ কোনখন?"
       },
       "options": [
         {
-          "en": "Kenya",
-          "as": "কেনিয়া"
+          "en": "Sri Lanka",
+          "as": "শ্ৰীলংকা"
         },
         {
           "en": "China",
@@ -573,14 +573,14 @@
           "as": "ভাৰত"
         },
         {
-          "en": "Sri Lanka",
-          "as": "শ্ৰীলংকা"
+          "en": "Kenya",
+          "as": "কেনিয়া"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Kenya is among the world's leading tea exporters, alongside China and Sri Lanka.",
-        "as": "কেনিয়া চীন আৰু শ্ৰীলংকাৰ লগতে বিশ্বৰ আগশাৰীৰ চাহ ৰপ্তানিকাৰী দেশসমূহৰ এটা।"
+        "en": "Kenya was the largest exporter and producer of black tea in 2018, with exports worth about 1.36 billion dollars, much of it shipped through Mombasa.",
+        "as": "কেনিয়া 2018 চনত কৃষ্ণ চাহৰ আটাইতকৈ ডাঙৰ ৰপ্তানিকাৰী আৰু উৎপাদক আছিল; ইয়াৰ ৰপ্তানিৰ মূল্য প্ৰায় 1.36 বিলিয়ন ডলাৰ আছিল।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Population explosion refers to a rapid, unsustainable increase in population.",
-        "as": "জনসংখ্যা বিস্ফোৰণে জনসংখ্যাৰ দ্ৰুত, অসহনীয় বৃদ্ধিক বুজায়।"
+        "en": "A population explosion is a very rapid rise in numbers; the Population growth article records world population climbing from 1.6 billion in 1900 to 7.7 billion by 2019.",
+        "as": "জনসংখ্যা বিস্ফোৰণ মানে সংখ্যাৰ অতি দ্ৰুত বৃদ্ধি; বিশ্বৰ জনসংখ্যা 1900 চনৰ 1.6 বিলিয়নৰ পৰা 2019 চনলৈ 7.7 বিলিয়নলৈ বৃদ্ধি পাইছিল।"
       }
     },
     {
@@ -619,12 +619,12 @@
       },
       "options": [
         {
-          "en": "Agriculture",
-          "as": "কৃষি"
-        },
-        {
           "en": "Manufacturing",
           "as": "উৎপাদন"
+        },
+        {
+          "en": "Agriculture",
+          "as": "কৃষি"
         },
         {
           "en": "Banking",
@@ -635,10 +635,10 @@
           "as": "পৰিবহণ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Agriculture is a primary activity; manufacturing is secondary, while banking and transport are tertiary.",
-        "as": "কৃষি এটা প্ৰাথমিক কাৰ্যকলাপ; উৎপাদন দ্বিতীয়িক, আনহাতে বেংকিং আৰু পৰিবহণ তৃতীয়িক।"
+        "en": "Agriculture is a primary activity because it takes raw materials straight from nature; manufacturing is secondary, while banking and transport are tertiary services.",
+        "as": "খেতি প্ৰাথমিক কাৰ্যকলাপ, কাৰণ ই প্ৰকৃতিৰ পৰা পোনপটীয়াকৈ কেঁচা সামগ্ৰী লয়; উৎপাদন দ্বিতীয়িক আৰু বেংকিং-পৰিবহণ তৃতীয়িক সেৱা।"
       }
     },
     {
@@ -648,26 +648,26 @@
       },
       "options": [
         {
-          "en": "India",
-          "as": "ভাৰত"
+          "en": "China",
+          "as": "চীন"
         },
         {
           "en": "Bangladesh",
           "as": "বাংলাদেশ"
         },
         {
-          "en": "China",
-          "as": "চীন"
+          "en": "India",
+          "as": "ভাৰত"
         },
         {
           "en": "Thailand",
           "as": "থাইলেণ্ড"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "India is the largest producer of jute in the world, followed by Bangladesh.",
-        "as": "ভাৰত বিশ্বৰ আটাইতকৈ ডাঙৰ পাট উৎপাদক; ইয়াৰ পিছত বাংলাদেশ।"
+        "en": "India is the world's largest producer of jute, and within India, West Bengal is the leading jute-growing state.",
+        "as": "ভাৰত বিশ্বৰ আটাইতকৈ ডাঙৰ পাট উৎপাদক; ভাৰতৰ ভিতৰত পশ্চিম বংগেই আগশাৰীৰ পাট উৎপাদক ৰাজ্য, কাৰণ বংগৰ মাটিত শতিকাজুৰি পাট খেতি কৰা হৈছে।"
       }
     },
     {
@@ -677,8 +677,8 @@
       },
       "options": [
         {
-          "en": "China",
-          "as": "চীন"
+          "en": "Japan",
+          "as": "জাপান"
         },
         {
           "en": "United States",
@@ -689,14 +689,14 @@
           "as": "ৰাছিয়া"
         },
         {
-          "en": "Japan",
-          "as": "জাপান"
+          "en": "China",
+          "as": "চীন"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The Belt and Road Initiative is a global infrastructure strategy led by China.",
-        "as": "বেল্ট এণ্ড ৰোড ইনিচিয়েটিভ চীনৰ নেতৃত্বত এখন বিশ্বব্যাপী আন্তঃগাঁথনি কৌশল।"
+        "en": "The Belt and Road Initiative is China's global infrastructure strategy, launched in 2013 and named after the Silk Road Economic Belt and the 21st-century Maritime Silk Road.",
+        "as": "বেল্ট এণ্ড ৰোড ইনিচিয়েটিভ চীনৰ বিশ্বব্যাপী আন্তঃগাঁথনি কৌশল, 2013 চনত আৰম্ভ হোৱা আৰু চিল্ক ৰোড অৰ্থনৈতিক বেল্টৰ নামেৰে নামকৰণ কৰা।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "China is the largest coal-producing country in the world, followed by India.",
-        "as": "চীন বিশ্বৰ আটাইতকৈ ডাঙৰ কয়লা উৎপাদক দেশ; ইয়াৰ পিছত ভাৰত।"
+        "en": "China mined about 4.4 billion tonnes of coal in 2024, far ahead of India at 1.0 billion and Indonesia at 0.84 billion, on EIA figures.",
+        "as": "চীনে 2024 চনত প্ৰায় 4.4 বিলিয়ন টন কয়লা উৎপাদন কৰিছিল; EIA ৰ তথ্য অনুসৰি ভাৰত 1.0 আৰু ইণ্ডোনেছিয়া 0.84 বিলিয়ন টনৰ সৈতে বহু পিছত।"
       }
     }
   ]

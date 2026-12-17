@@ -1,0 +1,177 @@
+{
+  "batch": 310,
+  "file": "data/mock-test/gk/geography/set-18.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "mode": "strict",
+  "method": "World climate, population and economic geography. Every one of the 25 answers was fetched from Wikipedia with a quote. One wrong key (Q17, Tokyo -> Jakarta), three unsourced claims (Q6 'large country', Q15 'busiest canal', Q19 'tea exporter' without black tea or year) and one over-claim (Q12 continent density).",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 20,
+    "single_source": 0,
+    "no_source_found": 0,
+    "wrong_key": 1,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 0,
+    "over_claim": 1,
+    "option_replaced": 1
+  },
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/Equator",
+      "quote": "The equator is the circle of latitude that divides Earth into the Northern and Southern Hemispheres."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/Royal_Observatory,_Greenwich",
+      "quote": "because the Prime Meridian passed through it, it gave its name to Greenwich Mean Time, the precursor to today's Coordinated Universal Time (UTC)"
+    },
+    {
+      "q": 2,
+      "source": "https://en.wikipedia.org/wiki/Time_in_Russia",
+      "quote": "There are 11 time zones in Russia, which currently observe times ranging from UTC+02:00 to UTC+12:00."
+    },
+    {
+      "q": 3,
+      "source": "https://en.wikipedia.org/wiki/List_of_countries_and_dependencies_by_population",
+      "quote": "the most populous country in the world is India, followed closely by China, with both exceeding 1.4 billion"
+    },
+    {
+      "q": 4,
+      "source": "https://en.wikipedia.org/wiki/Asia",
+      "quote": "Its 4.7 billion people constitute roughly 60% of the world's population."
+    },
+    {
+      "q": 5,
+      "source": "https://en.wikipedia.org/wiki/Russia",
+      "quote": "It is the largest country in the world, spanning eleven time zones and sharing land borders with fourteen countries."
+    },
+    {
+      "q": 7,
+      "source": "https://en.wikipedia.org/wiki/Demographic_dividend",
+      "quote": "the economic growth potential that can result from shifts in a population's age structure, mainly when the share of the working-age population (15 to 64) is larger than the non-working-age share"
+    },
+    {
+      "q": 8,
+      "source": "https://en.wikipedia.org/wiki/Agriculture_in_Thailand",
+      "quote": "4.7 million tons of natural rubber (largest producer in the world)"
+    },
+    {
+      "q": 9,
+      "source": "https://en.wikipedia.org/wiki/List_of_countries_by_oil_extraction",
+      "quote": "World total 84,533; United States of America 13,246; Saudi Arabia 10,110; Russia 10,027 (crude oil including lease condensate, January 2026, EIA)"
+    },
+    {
+      "q": 10,
+      "source": "https://en.wikipedia.org/wiki/Coffee_production_in_Brazil",
+      "quote": "Brazil produces about a third of the world's coffee, making the country by far the world's largest producer."
+    },
+    {
+      "q": 11,
+      "source": "https://en.wikipedia.org/wiki/Indian_tea_culture",
+      "quote": "India is the second largest producer of tea in the world after China, including the famous Assam tea and Darjeeling tea."
+    },
+    {
+      "q": 13,
+      "source": "https://en.wikipedia.org/wiki/Equator",
+      "quote": "List of places crossed: Ecuador (Isabela Island, Galapagos; then 24 km north of Quito), Colombia (4.3 km north of the Peru border), Brazil (Amazonas, Roraima, Para, Amapa)"
+    },
+    {
+      "q": 14,
+      "source": "https://en.wikipedia.org/wiki/Geography_of_India",
+      "quote": "Although the Tropic of Cancer—the boundary between the tropics and subtropics—passes through the middle of India, the whole country is considered to be tropical."
+    },
+    {
+      "q": 16,
+      "source": "https://en.wikipedia.org/wiki/List_of_countries_by_Human_Development_Index",
+      "quote": "1 Iceland 0.975; 2 Norway 0.973; 3 Switzerland 0.971 ... 186 Niger 0.466; 189 Chad 0.435; 191 Mali 0.427"
+    },
+    {
+      "q": 18,
+      "source": "https://en.wikipedia.org/wiki/List_of_countries_by_wheat_production",
+      "quote": "China 137.7; India 107.7; Russia 104.2; United States 44.9 (million tonnes, 2022, FAOSTAT)"
+    },
+    {
+      "q": 20,
+      "source": "https://en.wikipedia.org/wiki/Population_growth",
+      "quote": "enabling the global population to increase from 1.6 billion in 1900 to 7.7 billion by November 2019"
+    },
+    {
+      "q": 21,
+      "source": "https://en.wikipedia.org/wiki/Primary_sector",
+      "quote": "the primary sector is the economic sector which comprises industry involved in the extraction and production of raw materials, such as farming, logging, fishing, forestry and mining"
+    },
+    {
+      "q": 22,
+      "source": "https://en.wikipedia.org/wiki/Jute",
+      "quote": "India is the world's largest producer of jute ... In India, West Bengal is the largest producer of jute."
+    },
+    {
+      "q": 23,
+      "source": "https://en.wikipedia.org/wiki/Belt_and_Road_Initiative",
+      "quote": "founder = China; formation = 2013 (infobox); 21st-century Maritime Silk Road"
+    },
+    {
+      "q": 24,
+      "source": "https://en.wikipedia.org/wiki/List_of_countries_by_coal_production",
+      "quote": "China 4,402.5; India 1,012.9; Indonesia 836.0; Australia 467.7; United States 464.9 (million tonnes, 2024, EIA)"
+    }
+  ],
+  "corrected": [
+    {
+      "q": 6,
+      "kind": "unsourced_claim",
+      "was": "'Which is the most densely populated large country in the world?' keyed to Bangladesh",
+      "now": "'Which of these countries has the highest population density?' — same key, a frame the four options settle",
+      "source": "https://en.wikipedia.org/wiki/Bangladesh",
+      "quote": "It is the eighth-most populous country in the world with a population of almost 180 million within an area of ..., making it one of the most densely populated countries on Earth.",
+      "why": "No page calls Bangladesh 'the most densely populated large country'; 'large country' is an invented qualifier. The page says 'one of the most densely populated countries on Earth', so the stem now asks only about the four options, where Bangladesh is plainly the densest."
+    },
+    {
+      "q": 12,
+      "kind": "over_claim",
+      "was": "'Which is the largest continent by population density?' explained only as 'Asia has the highest population density among the continents'",
+      "now": "'Which continent has the highest population density?' with the figures in the explanation (Asia about 100/km2; Europe 72.9, marked 2nd; South America 21.4)",
+      "source": "https://en.wikipedia.org/wiki/Europe",
+      "quote": "population_density = 72.9/km2 (188/sq mi) (2nd)",
+      "why": "No article ranks the continents by density in prose. Europe's own infobox marks Europe second at 72.9 and Asia's infobox gives 100/km2, which settles the ranking without asserting a sentence no page carries.",
+      "also": [
+        "https://en.wikipedia.org/wiki/Asia",
+        "https://en.wikipedia.org/wiki/South_America"
+      ]
+    },
+    {
+      "q": 15,
+      "kind": "unsourced_claim",
+      "was": "'Which is the busiest international shipping canal in the world?' keyed to the Suez Canal",
+      "now": "'Which canal, opened in 1869, connects the Mediterranean Sea with the Red Sea?' — same key, same four options",
+      "source": "https://en.wikipedia.org/wiki/Suez_Canal",
+      "quote": "is an artificial sea-level waterway in Egypt, connecting the Mediterranean Sea to the Red Sea ... Opened in 1869, the 193.3-kilometre canal is a key trade route between Europe and Asia",
+      "why": "The word 'busiest' appears nowhere on the Suez Canal or Panama Canal articles, and the Kiel Canal is also claimed as the world's busiest waterway by transits, so the superlative had two answers. The question now asks the sourced fact."
+    },
+    {
+      "q": 17,
+      "kind": "wrong_key",
+      "was": "'Which is the most populous city in the world?' keyed to Tokyo (option A)",
+      "now": "'According to United Nations estimates, which city is the world's most populous urban area?' keyed to Jakarta; the New York option was replaced by Jakarta because the right answer was not among the options",
+      "source": "https://en.wikipedia.org/wiki/List_of_largest_cities",
+      "quote": "UN 2025 column: Jakarta 41,913,860; Dhaka 36,585,479; Tokyo 33,412,512; Delhi 30,222,405; Shanghai 29,558,908",
+      "why": "Tokyo is no longer first. The Greater Tokyo Area article now says it 'is the third most populous metropolitan area in the world'. The UN 2025 list puts Jakarta first, so the key had to move; New York was the option replaced because it was not in the top eleven at all.",
+      "also": [
+        "https://en.wikipedia.org/wiki/Greater_Tokyo_Area"
+      ]
+    },
+    {
+      "q": 19,
+      "kind": "unsourced_claim",
+      "was": "'Which is the largest exporter of tea in the world?' keyed to Kenya",
+      "now": "'Which country was the world's largest exporter of black tea in 2018?' — same key",
+      "source": "https://en.wikipedia.org/wiki/Tea_production_in_Kenya",
+      "quote": "In 2018, Kenya was the world's largest exporter and producer of black tea, with a total export value of US$1,355,994,000",
+      "why": "The page's claim is about black tea in 2018, not tea in general, so the stem now carries both the variety and the year the figure belongs to."
+    }
+  ]
+}

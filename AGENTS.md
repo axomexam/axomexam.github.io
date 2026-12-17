@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 309 (batches 1 to 309) |
+| Audited with a ledger | 310 (batches 1 to 310) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 42 GK files, 1,050 questions |
-| Questions scanned | 12,391 |
-| Wrong answers fixed | 670, as `python3 audit/progress.py` reports |
+| Left | 41 GK files, 1,025 questions |
+| Questions scanned | 12,416 |
+| Wrong answers fixed | 671, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,257 |
-| Explanations improved | 10,248 |
+| Explanations improved | 10,273 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-18.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-19.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,36 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 310, a wrong key of the batch-307 shape
+
+geography/set-18.json is the densest superlative file so far: 15 of its 25 questions ask for a
+largest, highest or most. One of those superlatives was simply out of date. Q17 keyed Tokyo as the
+world's most populous city; the List of largest cities table puts Jakarta first at 41.9 million in
+the UN 2025 column, Dhaka second and Tokyo third, and the Greater Tokyo Area article now says it
+"is the third most populous metropolitan area in the world". Jakarta was not among the options, so
+this is the 307 Q8 case again: the New York option was replaced and the key moved. The stem now
+says urban area, because city proper is a different ranking in which Chongqing leads.
+
+Three claims were stated more strongly than any page states them. Q6's "most densely populated
+large country" rests on a qualifier nobody wrote: the Bangladesh article says only "one of the most
+densely populated countries on Earth", so the stem now asks about the four options. Q15's "busiest
+international shipping canal" appears on no page, and the Kiel Canal has its own claim to busiest
+by transits, so the question was rebuilt on the Suez article's own sentence (opened 1869, links the
+Mediterranean to the Red Sea). Q19's "largest exporter of tea" is really "largest exporter and
+producer of black tea" in 2018, and the stem now says both.
+
+Q12 needed a ranking that no article writes in prose. Europe's infobox marks Europe "72.9/km2
+... (2nd)" and Asia's gives 100/km2, so the explanation carries both figures instead of asserting a
+sentence that does not exist.
+
+Q16 kept its key, but Norway is second in the 2025 HDI list at 0.973 behind Iceland, not first, and
+the explanation now says so; the old wording ("consistently ranks among the highest") would have
+taught the wrong rank. The four options make the question safe, since Niger, Chad and Mali sit at
+186, 189 and 191.
+
+All 25 keys were at A, the eighth file running; rebalanced to A7 B6 C6 D6. Blind re-audit seed 310
+matched 5/5 (Q2, Q6, Q8, Q17, Q21).
 
 ### Batch 309, state-level labels that no page carries
 

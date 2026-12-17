@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 230 | 230 | 10391 | 527 | 3090 | 8270 | 679 |
+| 310 | 253 | 12416 | 671 | 3257 | 10273 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -241,6 +241,86 @@ every change, question by question with the old text and the new text, is in
 | 228 | `vijayanagar-bahmani.json` | 50 | 7 | 2 | 50 | 6 |
 | 229 | `xuanzang-visit.json` | 25 | 9 | 3 | 25 | 6 |
 | 230 | `yandabo-ahom-fall.json` | 50 | 0 | 36 | 50 | 5 |
+| 231 | `upcoming-missions-space-telescopes.json` | 25 | 5 | 25 | 25 | 3 |
+| 232 | `upsc-apsc.json` | 25 | 1 | 25 | 25 | 0 |
+| 233 | `varman-dynasty.json` | 50 | 18 | 50 | 50 | 18 |
+| 234 | `set-1.json` | 25 | 2 | 0 | 25 | 3 |
+| 235 | `set-10.json` | 25 | 1 | 0 | 25 | 2 |
+| 236 | `set-2.json` | 25 | 2 | 0 | 25 | 2 |
+| 237 | `set-3.json` | 25 | 1 | 0 | 25 | 1 |
+| 238 | `set-4.json` | 25 | 1 | 0 | 25 | 1 |
+| 239 | `set-5.json` | 25 | 3 | 0 | 25 | 3 |
+| 240 | `set-6.json` | 25 | 4 | 0 | 25 | 4 |
+| 241 | `set-7.json` | 25 | 3 | 0 | 25 | 3 |
+| 242 | `set-8.json` | 25 | 8 | 0 | 25 | 8 |
+| 243 | `set-9.json` | 25 | 1 | 0 | 25 | 1 |
+| 244 | `set-1.json` | 25 | 5 | 0 | 25 | 5 |
+| 245 | `set-2.json` | 25 | 1 | 0 | 25 | 3 |
+| 246 | `set-3.json` | 25 | 0 | 0 | 25 | 3 |
+| 247 | `set-4.json` | 25 | 2 | 0 | 25 | 3 |
+| 248 | `set-5.json` | 25 | 1 | 0 | 25 | 3 |
+| 249 | `set-6.json` | 25 | 1 | 0 | 25 | 5 |
+| 250 | `set-7.json` | 25 | 2 | 1 | 25 | 5 |
+| 251 | `set-8.json` | 25 | 3 | 0 | 25 | 3 |
+| 252 | `set-9.json` | 25 | 0 | 0 | 25 | 4 |
+| 253 | `set-10.json` | 25 | 0 | 1 | 25 | 3 |
+| 254 | `set-11.json` | 25 | 2 | 0 | 25 | 4 |
+| 255 | `set-12.json` | 25 | 1 | 0 | 25 | 3 |
+| 256 | `set-13.json` | 25 | 2 | 0 | 25 | 5 |
+| 257 | `set-14.json` | 25 | 1 | 0 | 25 | 6 |
+| 258 | `set-15.json` | 25 | 1 | 0 | 25 | 6 |
+| 259 | `set-16.json` | 25 | 1 | 0 | 25 | 8 |
+| 260 | `set-17.json` | 25 | 2 | 0 | 25 | 11 |
+| 261 | `set-18.json` | 25 | 1 | 0 | 25 | 10 |
+| 262 | `set-19.json` | 25 | 1 | 0 | 25 | 10 |
+| 263 | `set-20.json` | 25 | 2 | 0 | 25 | 8 |
+| 264 | `set-1.json` | 25 | 0 | 0 | 25 | 8 |
+| 265 | `set-10.json` | 25 | 1 | 0 | 25 | 15 |
+| 266 | `set-11.json` | 25 | 2 | 0 | 25 | 9 |
+| 267 | `set-12.json` | 25 | 4 | 0 | 25 | 17 |
+| 268 | `set-13.json` | 25 | 4 | 0 | 25 | 11 |
+| 269 | `set-14.json` | 25 | 2 | 0 | 25 | 10 |
+| 270 | `set-15.json` | 25 | 1 | 0 | 25 | 13 |
+| 271 | `set-16.json` | 25 | 3 | 0 | 25 | 9 |
+| 272 | `set-17.json` | 25 | 1 | 0 | 25 | 7 |
+| 273 | `set-18.json` | 25 | 2 | 0 | 25 | 12 |
+| 274 | `set-2.json` | 25 | 1 | 1 | 25 | 4 |
+| 275 | `set-3.json` | 25 | 3 | 4 | 25 | 4 |
+| 276 | `set-4.json` | 25 | 5 | 4 | 25 | 4 |
+| 277 | `set-5.json` | 25 | 4 | 4 | 25 | 4 |
+| 278 | `set-6.json` | 25 | 1 | 2 | 25 | 2 |
+| 279 | `set-7.json` | 25 | 3 | 4 | 25 | 4 |
+| 280 | `set-8.json` | 25 | 5 | 6 | 25 | 6 |
+| 281 | `set-9.json` | 25 | 12 | 14 | 25 | 14 |
+| 282 | `set-1.json` | 25 | 0 | 2 | 25 | 1 |
+| 283 | `set-10.json` | 25 | 1 | 9 | 25 | 8 |
+| 284 | `set-2.json` | 25 | 1 | 3 | 25 | 3 |
+| 285 | `set-3.json` | 25 | 0 | 3 | 25 | 3 |
+| 286 | `set-4.json` | 25 | 0 | 0 | 25 | 0 |
+| 287 | `set-5.json` | 25 | 0 | 2 | 25 | 2 |
+| 288 | `set-6.json` | 25 | 0 | 0 | 25 | 2 |
+| 289 | `set-7.json` | 25 | 0 | 2 | 25 | 2 |
+| 290 | `set-8.json` | 25 | 0 | 0 | 25 | 2 |
+| 291 | `set-9.json` | 25 | 1 | 0 | 25 | 1 |
+| 292 | `set-10.json` | 25 | 0 | 0 | 3 | 1 |
+| 293 | `set-1.json` | 25 | 1 | 0 | 25 | 4 |
+| 294 | `set-2.json` | 25 | 1 | 0 | 25 | 1 |
+| 295 | `set-3.json` | 25 | 0 | 0 | 25 | 2 |
+| 296 | `set-4.json` | 25 | 1 | 0 | 25 | 3 |
+| 297 | `set-5.json` | 25 | 1 | 0 | 25 | 3 |
+| 298 | `set-6.json` | 25 | 0 | 1 | 25 | 5 |
+| 299 | `set-7.json` | 25 | 0 | 0 | 25 | 1 |
+| 300 | `set-8.json` | 25 | 0 | 0 | 25 | 6 |
+| 301 | `set-9.json` | 25 | 1 | 0 | 25 | 6 |
+| 302 | `set-10.json` | 25 | 0 | 0 | 25 | 0 |
+| 303 | `set-11.json` | 25 | 0 | 0 | 25 | 0 |
+| 304 | `set-12.json` | 25 | 0 | 0 | 25 | 0 |
+| 305 | `set-13.json` | 25 | 1 | 0 | 25 | 0 |
+| 306 | `set-14.json` | 25 | 0 | 0 | 25 | 0 |
+| 307 | `set-15.json` | 25 | 1 | 0 | 25 | 0 |
+| 308 | `set-16.json` | 25 | 0 | 2 | 25 | 0 |
+| 309 | `set-17.json` | 25 | 0 | 2 | 25 | 0 |
+| 310 | `set-18.json` | 25 | 1 | 0 | 25 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -935,4 +1015,296 @@ Twelve answers were wrong. The circuit question was 1000 li in two places where 
 **Batch 230 — `yandabo-ahom-fall.json`**
 
 This file was right on the facts and wrong on the form. All 50 explanations were tautologies or too short, and 34 answers in Assamese did not match their option text. Two rule C hits came from stems carrying a year that clashed with the answer, and three rule E hits from capitalised NOT and FALSE in the stems. One cession list was incomplete, leaving out Tripura, which the treaty terms include.
+
+**Batch 231 — `upcoming-missions-space-telescopes.json`**
+
+Five answers were wrong. The mission duration was three days where the Gaganyaan article says up to seven. TV-D1 was called a pad abort test twice, but it was a high altitude abort test that aborted at Mach 1 and separated the crew module at 126 km. Shukrayaan's launch was given as 2025-2026; the government approved the mission in September 2024 and set the launch for March 2028. Four answers rested on unsourced material and were rewritten: the Vyomanaut Training Facility name, Roscosmos as the training partner where the article says Russia, a Sanskrit etymology for vyoma, and an ISRO Lunar Gateway collaboration that appears in no article.
+
+**Batch 232 — `upsc-apsc.json`**
+
+One answer was wrong. Article 319 lets a UPSC member other than the chairman become chairman of the UPSC or of a State Public Service Commission, so the flat statement that members are barred from all further employment was too strong; the option now carries the exception. Everything else held, and the twelve questions failing at the gate were failing on Assamese tautologies and short explanations rather than on content.
+
+**Batch 233 — `varman-dynasty.json`**
+
+This was the worst file of the recent batches: 18 of 50 answers were wrong or rested on nothing. Six were plain factual errors, including the Asvamedha performers, Mahasenagupta's name, two questions crediting Bhaskaravarman with a title the article gives to Mahendravarman, an inscription attributed to Pushyavarman who left none, and the dynasty's end, which the king list dates to Avantivarman rather than Bhaskaravarman. Twelve more were claims no article makes: a golden age, a Gupta marriage alliance, Narayanavarman as a Vishnu and goddess devotee, a Nagaon copperplate, an administrative-system description, and a Harsha biography detail. Each was replaced with the sourced fact. The Assamese answer text also disagreed with its own option in 36 questions.
+
+**Batch 234 — `set-1.json`**
+
+No answer was wrong in this set, which is unusual for a mock-test file. Two stems made claims the sources do not support, the Hollong Ahom-period clause and the Silk Town nickname, and one printed its own answer. The file's problem was explanations: all 25 simply restated the answer, which the gate refuses.
+
+**Batch 235 — `set-10.json`**
+
+One invented premise, the Kandyan influence on the Rang Ghar, which the article contradicts by describing an Ahom long-boat roof. The other 24 answers were sound. The file needed a full explanation rewrite, a serialization normalisation and a position rebalance from 76% A.
+
+**Batch 236 — `set-2.json`**
+
+Two unsourced stem claims, the Khajuraho of Assam epithet and an understated Joysagar claim, were replaced with the sourced statements. All 25 answers were correct and all 25 explanations restated their answers.
+
+**Batch 237 — `set-3.json`**
+
+One unsourced first-claim, the Muga GI. The remaining 24 answers were sound, and the work was the full explanation rewrite.
+
+**Batch 238 — `set-4.json`**
+
+One overstatement, the Kirtan Ghosha compilation. The file's other 24 answers were sound and its four first-claims all survived checking.
+
+**Batch 239 — `set-5.json`**
+
+Three unsourced stem claims, all superlatives or location wording, with every answer sound. The file also needed the full explanation rewrite and a position rebalance from 8% A.
+
+**Batch 240 — `set-6.json`**
+
+Four stem corrections, the most serious being Ali-Ai-Ligang labelled a harvest festival when it is a sowing festival. Every answer was already right. The file also needed the explanation rewrite, the serialisation normalisation and a rebalance from 56% B.
+
+**Batch 241 — `set-7.json`**
+
+One wrong answer, the 2023 inscription year for the Moidams, which is 2024. Two stems narrowed: the Rang Ghar completion king and the Kareng Ghar's Garhgaon site. All 25 explanations restated their answers and the file was serialised non-canonically at 48% A.
+
+**Batch 242 — `set-8.json`**
+
+The heaviest set so far: one wrong language, one wrong author, two unsourced titles, one double-answer Jnanpith question, one circular script question and one answer printed in the stem. All 25 explanations restated their answers and the file was serialised non-canonically at 72% A.
+
+**Batch 243 — `set-9.json`**
+
+A clean factual set: no wrong answer, one stem printing its own answer. All 25 explanations restated their answers and the file was serialised non-canonically.
+
+**Batch 244 — `set-1.json`**
+
+A new folder, assam-history. Five stem repairs, no wrong keys apart from the Q12 key that my own stem rewrite had left pointing at Pramatta Singha, which was corrected to Rudra Singha before the checks were signed off. All 25 explanations rewritten.
+
+**Batch 245 — `set-2.json`**
+
+A Mughal-era set. One answer did not fit its stem, the Borphukan's station, and two title claims were narrowed. All 25 explanations rewritten, and the set arrived with a run of three on one position.
+
+**Batch 246 — `set-3.json`**
+
+Every answer held under checking. Three stems carried unsourced titles, one of them with a first president no article names, so the option text was changed to the first secretary instead. All 25 explanations rewritten.
+
+**Batch 247 — `set-4.json`**
+
+One answer carried an unsourced title, one named the father of the right man, and one stem described a building as a reconstruction. All 25 explanations rewritten.
+
+**Batch 248 — `set-5.json`**
+
+Bamuni Konwar was identified as the wrong king, and the right king was not among the options, so one option text was replaced. The 1874 chief commissioner could not be sourced at all and the question was rebuilt on David Scott. All 25 explanations rewritten.
+
+**Batch 249 — `set-6.json`**
+
+One answer was half right, two claims had no source and were rebuilt on sourced facts, and two stems overstated the source. All 25 explanations rewritten from scratch.
+
+**Batch 250 — `set-7.json`**
+
+The Buranji answer named the wrong reign and the Itakhuli answer named no commander at all. Q5 printed its own answer and was circular. Two monument stems credited a rebuild to the original builder. All 25 explanations rewritten.
+
+**Batch 251 — `set-8.json`**
+
+Three answers had no source at all, the khel-got arithmetic, the Borbhandari treasury and the bihan rule. Two questions were rebuilt on sourced facts and one was narrowed to the Bora. All 25 explanations rewritten.
+
+**Batch 252 — `set-9.json`**
+
+This set had no wrong answer; all 25 keys were confirmed against Wikipedia. Four stems were rewritten because they claimed a first or a reform the sources do not carry, and 20 Assamese strings with Assamese numerals were converted to ASCII digits.
+
+**Batch 253 — `set-10.json`**
+
+No answer was wrong; all 25 keys were confirmed. One stem printed its own answer, one claimed a fact about Bordoloi that no article supports, and one carried an unsourced first-claim about the Phalke Award.
+
+**Batch 254 — `set-11.json`**
+
+Two answers rested on a Tang embassy that no article records, and both were rebuilt on sourced facts with the keys moved. One stem merged the Apsad and Nidhanpur inscriptions, and one used a spelling of the Mlechchha capital that the source does not use.
+
+**Batch 255 — `set-12.json`**
+
+One wrong answer: the last Mlechchha king is Tyagasimha, not Vanamala. One question credited Indrapala with copper-plate grants no article gives him, so it was rebuilt around Ratnapala. One superlative was removed from the Naranarayan stem.
+
+**Batch 256 — `set-13.json`**
+
+Two answers carried names no source has: Khunlai and Sheikh Kamal. The Buranji meaning was also wrong, the Paik exemption claim was not the sourced formulation, and the stem's 1608 should be 1609.
+
+**Batch 257 — `set-14.json`**
+
+Samdhara was fought in 1616, not 1615. Three questions rested on offices or terms no article has, and two used office descriptions the source contradicts. The Ram Singh province question was rebuilt on the one province his article ties him to.
+
+**Batch 258 — `set-15.json`**
+
+The Moidams were inscribed in 2024 and the file said 2023, the nomination year. Two stems overstated the sources and two questions used terms no article carries, Bamuni Konwar and Bar Raja for Phuleswari.
+
+**Batch 259 — `set-16.json`**
+
+Suhungmung cannot have met the Mughals in Kamrup, since the first organised Mughal attack came in November 1615 and the Battle of Bharali names Pratap Singh. The posa system has no article at all, so three questions were rebuilt on the Katakis, the Khamjangia Gohain and the Mohongia Gohain.
+
+**Batch 260 — `set-17.json`**
+
+Phulaguri was fought over a tax on betel leaf and areca nut, not opium, and Yandabo's indemnity was one million pounds. The lower Assam year was 1826, not 1828, and Piyoli Phukan was the son of a Borphukan rather than a Barbarua himself.
+
+**Batch 261 — `set-18.json`**
+
+Q12 put Bordoloi at the head of the first ministry after 1937, but his own article has Saadulla invited to be Premier then and Bordoloi Premier from September 1938. Kanaklata's title is Birangana, not Birbala. The Cunningham Circular's issuer is in no article.
+
+**Batch 262 — `set-19.json`**
+
+Bhogeswari Phukanani was from Nagaon district, not Kamrup; her own article gives both her birth and death place there. The modern half of the file was the weak half: the Line System years, Article 371B and Clause 6 all had no page behind them.
+
+**Batch 263 — `set-20.json`**
+
+The first tea consignment was auctioned in 1839, not sent in 1838. Manipur and Tripura were never carved out of Assam; Meghalaya was, on 21 January 1972. The Digboi well year is internally inconsistent in the article, 1866 for a hand dug well and 1889 for the first well started, so the question moved to the unambiguous 1901 refinery.
+
+**Batch 264 — `set-1.json`**
+
+No key was flatly wrong in this file. The damage was in the framing: four titles the corpus writer supplied that no article carries, and the father of Assamese prose is Bhattadeva, not Hemchandra Barua.
+
+**Batch 265 — `set-10.json`**
+
+Asamar Buranji is Padmanath Gohain Baruah's, not Suryya Kumar Bhuyan's, and the Rangpur article cites it to him. Fifteen questions named a book that no article has, so they were rebuilt on the bibliography the author's own page carries.
+
+**Batch 266 — `set-11.json`**
+
+Jayadratha-vadha is Kaviratna Saraswati's, not Rudra Kandali's, whose work is Satyaki-pravesa. The Charyapada article names Vajrayana, not Sahajayana. The poet is Harivara Vipra, not Harihara. Brajavali is Maithili and Assamese, without Bengali.
+
+**Batch 267 — `set-12.json`**
+
+Ratnavali belongs to Madhavdev in the Ekasarana page. The Kirtan Ghosha has thirty-one kirtans in twenty-six sections, not four khandas. Beltola was wrong for Belaguri. There is no Dhuwahat Satra. A negative stem was also rebuilt as a positive one.
+
+**Batch 268 — `set-13.json`**
+
+Three questions printed their answer in the stem. Padshah Buranji and Koch Buranji have no article, and Charit Puthi does not either, so five questions were rebuilt on the Buranji page. The Mahabharata translation was Koch, by Naranarayan.
+
+**Batch 269 — `set-14.json`**
+
+Assam Bilasini and the Assamese Phoolmoni have no article, and the Wikipedia Phoolmoni page is a Bengali serial. Anandaram Dhekial Phukan is a pioneer of literature in the Orunodoi era, not of journalism. The first novel is contested between Bhanumati (1890) and Mirijiyori (1894), so both questions were reframed.
+
+**Batch 270 — `set-15.json`**
+
+Two poets share the name Nilmani Phukan. The Jnanpith of 2020 belongs to the junior, while the senior of 1880 to 1978 is Bagmibor. Thirteen titles were in no article at all.
+
+**Batch 271 — `set-16.json`**
+
+Yuddhagatha is not among Bhattacharya's novels, Kali Bharat is not among Kamalakanta's works, and the Sewali Kobi and Sahityacharya titles have no article. The Sabha article names no award scheme.
+
+**Batch 272 — `set-17.json`**
+
+The studio was wrong: Chitralekha Movietone distributed Joymoti, the studio Jyoti Prasad started was Chitraban at the Bholaguri Tea Estate. Sudhakantha and Luit Konwar are not on the Bhupen Hazarika page, and Ei Aan Ei Baan and the Majuli Raas festival have no article.
+
+**Batch 273 — `set-18.json`**
+
+Bon Phul belongs to Jatindra Nath Duwara, not Raghunath Choudhary, whose books are Xaadori, Keteki, Kaarbala and others. The Kirtan Ghosha is second to the Bhagavat, so the primary text is the Bhagavata.
+
+**Batch 274 — `set-2.json`**
+
+Bon Phul was credited to Raghunath Choudhary again; it is Duwara's book. Q22 asked who wrote a work while its answer described what the work is, so the stem was rebuilt as a what-kind question.
+
+**Batch 275 — `set-3.json`**
+
+Two epithets in the file belong to other people: 'Priyambada' to no source at all and 'Kaviratna' to Bhattadeva, not Ram Saraswati. Manomati's explanation gave the Mughal wars where the novel's subject is the third Burmese invasion. Assamese side cleaned of 12 typos (তেঁও for তেওঁ, a Devanagari e-matra in আগতে, ৱ for ব in বিশ্বনাথ, সৰস্বতী, গোস্বামী, and হিসাপে for হিচাপে).
+
+**Batch 276 — `set-4.json`**
+
+Luit Konwar is Rudra Barua's title and Rudra Barua was not an option, so that stem had to be rebuilt on Hazarika's own names. Sahityacharya is no title of Padmanath Gohain Baruah, and Mor Desh and Aai are in no source for the authors the file gave them to. Mahim Bora's Akademi went to Edhani Mahir Hahi, not Kesa Pator Kapani.
+
+**Batch 277 — `set-5.json`**
+
+Xagoroloi Bohu Dur is a 1995 Jahnu Barua film, not a Hiren Bhattacharyya poem. Kali Bharat is a buranji by Dutaram Hazarika, not a Kamalakanta kavya. Greatest Vaishnava saint-poet has no source; first modern epic is disputed on the Sitaharan Kavya page itself.
+
+**Batch 278 — `set-6.json`**
+
+The Bhakti Ratnavali is Madhavdev's, not Sankardev's, so Q20 was rebuilt on the four namghar books. Kandali's commission is recorded as patronage, so the Q4 stem says patronage in both languages. Bhaona's venue is a contested emphasis only and the keyed Namghar answer stands on the Assamese page.
+
+**Batch 279 — `set-7.json`**
+
+Father of modern Assamese prose, first Assamese magazine and the Kaviraj title are unsupported; the first-drama label was narrowed to first social drama. Answer positions were 44% B on arrival and were rebalanced.
+
+**Batch 280 — `set-8.json`**
+
+Father of modern Assamese literature, the Jonaki trio (twice), the Kavitar Rupal title and the poem Ei Aan Ei Baan are unsourced. Five stems were rebuilt on sourced facts about the same keyed person; the sixth was a spelling alignment to Donduadrah and Manomoti. No answer moved.
+
+**Batch 281 — `set-9.json`**
+
+Four answers were wrong: the Gita Govinda translation (Rama Saraswati, not Sankardeva), Ananda Lahari (Ananta Acharya, not Sankardeva), the first Assamese novel (Bhanumati, not Phoolmoni) and Agnikobi (Kamalakanta, not Hem Barua). Eight stems carried a claim no page supports. Two option texts were replaced because the right person was not among the four; no question or option was removed.
+
+**Batch 282 — `set-1.json`**
+
+No answer was wrong. Q24's 'principal cash crop' has no source and now asks what the Economy of Assam page calls Assam's biggest contribution to the world. Q16 option C was left as 'SEBI' in Assamese and now carries the Assamese name. Every explanation was rewritten in both languages, and answer positions were rebalanced from B=8 per cent.
+
+**Batch 283 — `set-10.json`**
+
+Sualkuchi is in Kamrup district, not Nagaon, so option A was corrected. Seven stems carried claims no page makes (cash crop, lifeline, largest agro-based industry, largest cultivated area, coal for tea factories, flood-plain livelihood, a nameless ASSAM scheme) and one stem was reworded. All explanations rewritten; positions rebalanced from D=8 per cent.
+
+**Batch 284 — `set-2.json`**
+
+Q23 credited ONGC with the Naharkatiya discovery; Oil India's page says Assam Oil found it in the early 1950s. Q10 asked the Golden Revolution, which has no page on either wiki, and now asks the Green Revolution (key D to B). Q21 was a NOT stem with a positive answer and is now positive. Q24 dropped the unsourced East India Company attribution. Ten Latin-script options got Assamese text.
+
+**Batch 285 — `set-3.json`**
+
+No wrong answer this batch. Three stems carried unsourced claims (the north-east oil superlative, 'coal mainly in which district', the flat 'first bank in India') and were rebuilt on sourced facts. Three acronym options got Assamese text. All 25 explanations rewritten.
+
+**Batch 287 — `set-5.json`**
+
+No wrong answer. Two stems asserted more than the sources support: 'largest industry of Assam in terms of employment' and 'World Bank also known as IBRD'. Both were rebuilt on sourced facts with the key unchanged. Five acronym options got Assamese text, 25 explanations were rewritten, and the spread was rebalanced from A9 B5 C9 D2 to A7 B6 C6 D6.
+
+**Batch 288 — `set-6.json`**
+
+Definition-only file: all 25 answers right, nothing factual changed. Two Assamese stems carried defects (an English word 'deals' and the non-word 'কিসকুৱা'), five acronym options had no Assamese text, and all 25 explanations were rewritten from 13 tautologies and 18 too-short English versions.
+
+**Batch 289 — `set-7.json`**
+
+No wrong answer. Two stems rebuilt: 'principal cash crop of Assam' (unsourced) and the Golden Revolution (no article anywhere, so the slot now asks horticulture's definition with the key unmoved). Four Assamese repairs: three 'কিৰ' typos, a reversed 'প্ৰতিষ্ঠাপন', Assamese digits in two explanations, and untranslated RBI and SEBI options.
+
+**Batch 290 — `set-8.json`**
+
+No wrong answers. Two stems reworded to clear consistency rules: the demonetisation stem printed '1000' and tripped crosscheck C, and the RBI NOT-question tripped crosscheck E. Twelve Assamese repairs, including 'ৰত্নপত্ৰ বজাৰ' which meant a gems market, not a securities market.
+
+**Batch 291 — `set-9.json`**
+
+One wrong answer: the top GST slab became 40% on 22 September 2025 when the 12 and 28% slabs were removed, and the file still keyed 28% with no 40% among the options. One unsourced label ('social sector expenditure') replaced by the revenue-versus-capital split.
+
+**Batch 292 — `set-10.json`**
+
+Second pass. No wrong answer this time, but batch 283's own rewrite of Q14 rested on '2.28 lakh hectares' and '850 gardens', which no article carries, so that stem was rebuilt on the Assam tea sentence. Two explanations credited Economy of Assam with claims it does not make. Three Assamese 'কিৰ' typos.
+
+**Batch 293 — `set-1.json`**
+
+One wrong answer: Dehing Patkai is not on the UNESCO tentative list. Three stems asserted things no article says ('Sorrow of Assam', state sugarcane ranking, a river flowing through a park it only borders). Fourteen superlatives checked against every option's figure.
+
+**Batch 294 — `set-2.json`**
+
+One wrong answer: Orang is called 'Mini Kaziranga' by no article, and the one page that uses the nickname gives it to Pobitora, so the question now asks the year Orang became a national park (1999). All 25 explanations were tautologies or stubs.
+
+**Batch 295 — `set-3.json`**
+
+No wrong answer. Two stems claimed more than the source does: Son Beel is 'one of the largest lakes in southern Assam', not 'the largest wetland of Assam', and its district is now Sribhumi; and no page ranks states by bauxite output, so that question asks the reserve share instead. All 25 explanations were stubs.
+
+**Batch 296 — `set-4.json`**
+
+One wrong answer: the 'Rice Bowl of India' epithet is Chhattisgarh's on Wikipedia, not Andhra Pradesh's, so the keyed option was replaced. Three stems narrowed to what the source says (Himadri, golden fibre, Manas), one option updated for the Karimganj renaming, all 25 explanations rewritten.
+
+**Batch 297 — `set-5.json`**
+
+One wrong answer: India's largest port is Mundra, not Deendayal, whose own article is out of date against the ranking page. Two stems were rebuilt where no article states the claim (wheat lead, Subansiri's bank). All 25 explanations rewritten.
+
+**Batch 298 — `set-6.json`**
+
+No wrong answer. The file arrived with 21 of 25 keys at A (run of 18) and one stem printing its own answer; keys were rebuilt to A7 B6 C6 D6 with no run over one. Five stems were rebuilt where the page says something narrower, and all 25 explanations rewritten.
+
+**Batch 299 — `set-7.json`**
+
+No wrong answer in a set of pure superlatives. Every one of the 25 keys sat at A, so the position gate failed and all keys were redistributed to A7 B6 C6 D6 with no run over one. Q25's 'northernmost range' became 'highest and central' because the four-range scheme puts the Tibetan Himalaya north of it. All 25 explanations rewritten.
+
+**Batch 300 — `set-8.json`**
+
+No wrong answer, but five 'largest producer' claims were unsourced and were replaced with facts the pages state, and the rainfall figure in Q22 was double the source. All 25 keys sat at A and were redistributed. All 25 explanations rewritten.
+
+**Batch 301 — `set-9.json`**
+
+One wrong answer: the largest container port is Mundra, not JNPT. Four mineral producer questions moved to reserve shares because no ranking exists, and the 'black gold' epithet had no sentence behind it. All 25 keys sat at A and were redistributed.
+
+**Batch 305 — `set-13.json`**
+
+Strict mode. One wrong key (Yamuna called the largest tributary), two duplicates, two unsourced rankings, one negative stem.
+
+**Batch 307 — `set-15.json`**
+
+Strict mode. One wrong key (largest sea), one over-claim (longest range).
+
+**Batch 310 — `set-18.json`**
+
+Strict mode. One wrong key: Tokyo is no longer the world's most populous urban area (UN 2025 puts Jakarta first), so the New York option was replaced by Jakarta. Three unsourced claims and one over-claim; all 25 explanations were one-line tautologies.
 
