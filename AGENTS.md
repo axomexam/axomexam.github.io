@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 253 (batches 1 to 265) |
-| Left | 86 GK files, 2,150 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,291 |
-| Wrong answers fixed | 609 |
+| Audited with a ledger | 254 (batches 1 to 266) |
+| Left | 85 GK files, 2,125 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,316 |
+| Wrong answers fixed | 611 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,170 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-11.json` |
+| Explanations improved | 9,195 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-12.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,26 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 266, the early poets: two wrong attributions and two drifted names
+
+Jayadratha-vadha is Kaviratna Saraswati's, not Rudra Kandali's. The Assamese
+literature page puts them side by side: "Kaviratna Saravati's Jayadratha-vadha; Rudra
+Kandali's Satyaki-pravesa are prominent works of this era". Q5 now asks for Rudra
+Kandali's own work.
+
+The Charyapada page names Vajrayana, not Sahajayana, and the corpus had the poet as
+Harihara Vipra where the Hema Saraswati page says Harivara Vipra. Brajavali is Maithili
+with Assamese added, no Bengali.
+
+Unsourced and replaced: Babrubahanar Yuddha, Dak and Khanar Vachan, a Mahabharata
+translation by Ananta Kandali, a definition of the word charya, the bhakat preachers,
+and a 13th to 15th century span for the pre-Vaishnavite period. The replacements rest
+on Satyaki-pravesa, the Buranji chronicles, the Kamrup district line, Munidatta's
+commentary, Harivara Vipra, Vajrayana and the sattras.
+
+Patching note: Q23's options were rewritten but the key was left at the old position,
+so the answer print showed Bhaonas. Read the answer print every time.
 
 ### Batch 265, book titles are the weak spot in the literature folder
 

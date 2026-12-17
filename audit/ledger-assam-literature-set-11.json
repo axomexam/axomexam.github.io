@@ -1,0 +1,52 @@
+{
+  "batch": 266,
+  "file": "data/mock-test/gk/assam-literature/set-11.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Three passes: five Assamese tautologies and one advisory flag, then two more tautologies",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 7/28%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived at B 8, C 9 with A at only 3 (12%)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; eight stems rewritten, twenty-five option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "The one claim of prominence, Kanha among the Charyapada poets, was checked against the poet table and holds, twelve songs",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 16,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 9,
+    "explanation_rewrites": 25,
+    "total_corrections": 41,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Jayadratha-vadha is Kaviratna Saraswati's, not Rudra Kandali's, whose work is Satyaki-pravesa. The Charyapada article names Vajrayana, not Sahajayana. The poet is Harivara Vipra, not Harihara. Brajavali is Maithili and Assamese, without Bengali."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Charyapada - 'rediscovered ... by Haraprasad Shastri at the Nepal Royal Court Library'; 'Charyagiti-koshavrtti ... written by Munidatta'; 'late Apabhramsa or various Abahatta dialects'; 'songs of realization in the Vajrayana tradition'; Kanhapa twelve songs",
+    "https://en.wikipedia.org/wiki/Assamese_literature - 'Kaviratna Saravati's Jayadratha-vadha; Rudra Kandali's Satyaki-pravesa'; 'emerged in the 14th century'; 'prose chronicles (Buranji) of the Ahom court'",
+    "https://en.wikipedia.org/wiki/Hema_Saraswati - 'court poet under the patronage of Kamtapur's King Durlabh Narayan'; 'Har-Gauri-Sambaad'; 'contemporary, Harivara Vipra'",
+    "https://en.wikipedia.org/wiki/Brajavali_dialect - 'had Maithili as its basis to which Assamese was added'",
+    "https://en.wikipedia.org/wiki/Assamese_language - 'fam4 = Eastern'; 'from the middle Indo-Aryan Magadhi Prakrit'; '9th-century Buddhist verses called Charyapada'",
+    "https://en.wikipedia.org/wiki/Manasa - 'Legend of Behula - Lakhinder'; 'Padmapurana ... especially performed in Ojapali dance'",
+    "https://en.wikipedia.org/wiki/Ananta_Kandali - 'Ananta Kandali ... and Bhattadeva ... all hailed from the present district of Kamrup'",
+    "https://en.wikipedia.org/wiki/Kamarupa_inscriptions - 'The common language of these inscriptions is Sanskrit'",
+    "https://en.wikipedia.org/wiki/Sattriya - 'Hindu monasteries called Sattra'",
+    "https://en.wikipedia.org/wiki/Madhava_Kandali - 'patron was the Kachari King of Baraha lineage Mahamanikya'",
+    "https://en.wikipedia.org/wiki/Kamata_Kingdom - Durlabhnarayan, capital Kamatapur"
+  ],
+  "verification": {
+    "method": "Every Charyapada claim was checked on its own page, and every early poet on his own page. Two attributions were wrong and two names or categories had drifted.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-266.md",
+    "open_items": [
+      "Babrubahanar Yuddha, Dak, Khanar Vachan and a Mahabharata translation by Ananta Kandali have no article anywhere.",
+      "The word charya is not defined in any article.",
+      "Q14's purpose answer is inferred from the two literary activities the page lists."
+    ]
+  }
+}
