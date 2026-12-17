@@ -1,0 +1,212 @@
+{
+ "batch": 325,
+ "file": "data/mock-test/gk/polity/set-1.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Constitution, judiciary and elections. No wrong key, but two claims had no page behind them. Q19 asked which Article deals with adult suffrage and keyed Article 326; no Wikipedia page states that, though the Sixty-first Amendment page says Article 326 'concerns elections to the Lok Sabha and the Assemblies', so the stem now asks exactly that. Q22 asked who is known as the Father of the Indian Constitution; that label appears on neither the Ambedkar page nor the Constitution page, while the Ambedkar infobox records him as the 1st Minister of Law and Justice, so the stem now asks that. Two explanations also cited article numbers no page carries (Article 65 for the Vice President acting as President, Article 54 for the electoral college); both now state the sourced fact without the number. The file title was the bare 'Mock Test Set 1' against the 'Political Science - <topic> (Set N)' pattern of the other polity files.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "The president appoints the [[Chief Justice of India|chief justice of India]] and other judges on the advice of the chief justice.",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Vice_President_of_India",
+   "quote": "when the president dies in office and vice president takes over as president, the vice president can continue serving as the president for a maximum of 6 months within which a new president shall be elected.",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "Article 21A, pertaining to the right to education, was inserted by the 86th Amendment Act",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/H._J._Kania",
+   "quote": "After India became a republic on 26 January 1950, Kania was appointed the first Chief Justice of the [[Supreme Court of India]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Judiciary_of_India",
+   "quote": "The retirement age for the judicial officers is 60 years in the District court, 62 years in the High Courts, and 65 in the Supreme Court.",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Caste_system_in_India",
+   "quote": "Article 17 declared the practice of untouchability to be illegal",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Article_14_of_the_Constitution_of_India",
+   "quote": "'''Article 14''' of the [[Constitution of India]] provides for equality before the [[law]] or equal protection of the laws",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "The president is [[indirect election|indirectly elected]] by an [[electoral College (India)|electoral college]] comprising both houses of the [[Parliament of India]] and the [[state Legislative Assembly (India)|legislative assemblies]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+   "quote": "It was established on 28 January 1950, two days after India became a republic",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "The election commissioners are appointed by the [[President of India|president]] on the recommendation of a selection committee headed by the [[Prime Minister of India|prime minister]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "The president is required to make and subscribe in the presence of the [[Chief Justice of India|chief justice of India]]—or in their absence, the senior-most judge of the supreme court—an oath or affirmation",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+   "quote": "| terms = Mandatory retirement at 65 years of age",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "The [[Constituent Assembly of India]] adopted the constitution on 26 November 1949 and became effective on 26 January 1950.",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "Impeachment by parliament with a majority of not less than two-thirds of the total membership of each house of the parliament for violation of the constitution as per [[s:Constitution of India/Part V|Article 61]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "The ECI is a body constitutionally empowered to conduct free and fair elections to parliament, the [[State legislative assemblies of India|state legislative assemblies]], [[State legislative councils of India|state legislative councils]] and the offices of the president and [[Vice-President of India|vice-president]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "Removal from office by each house of the parliament supported by a majority of the total membership of that house",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "adopted the constitution on 26 November 1949 and became effective on 26 January 1950",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "Members sit for [[staggered terms]] lasting six years, with about a third of the 233 members retiring every two years",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "[[Babasaheb Ambedkar]], chairman of the drafting committee, presenting the final draft of the Indian constitution to Constituent Assembly president [[Rajendra Prasad]] on 25 November 1949",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Sixty-first_Amendment_of_the_Constitution_of_India",
+   "quote": "This was done by amending Article 326 of the Constitution, which concerns elections to the Lok Sabha and the Assemblies.",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "# [[Freedom of expression in India|Right to freedom (Article 19–22)]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Article 21, which prevents the encroachment of life or personal liberty by the State except in accordance with the procedure established by law",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+   "quote": "| order                     = 1st | office                    = Minister of Law and Justice",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "| leader2_type = President (Permanent) | leader2 = [[Dr. Rajendra Prasad]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "It operates under the powers granted by [[Part XV of the Constitution of India|Article 324]] of the [[Constitution of India|Constitution]]",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 19,
+   "was": "stem asked which Article deals with adult suffrage; key Article 326",
+   "now": "stem asks which Article concerns elections to the Lok Sabha and the State Legislative Assemblies",
+   "source": "https://en.wikipedia.org/wiki/Sixty-first_Amendment_of_the_Constitution_of_India",
+   "quote": "This was done by amending Article 326 of the Constitution, which concerns elections to the Lok Sabha and the Assemblies.",
+   "why": "no page says Article 326 is the adult-suffrage article; this page states what it does cover"
+  },
+  {
+   "q": 22,
+   "was": "stem asked who is known as the Father of the Indian Constitution",
+   "now": "stem asks who was the first Minister of Law and Justice of independent India",
+   "source": "https://en.wikipedia.org/wiki/B._R._Ambedkar",
+   "quote": "| order                     = 1st | office                    = Minister of Law and Justice",
+   "why": "the 'Father of the Indian Constitution' label is not on Wikipedia"
+  },
+  {
+   "q": 1,
+   "was": "explanation cited Article 65",
+   "now": "explanation states the six-month acting presidency without an article number",
+   "source": "https://en.wikipedia.org/wiki/Vice_President_of_India",
+   "quote": "when the president dies in office and vice president takes over as president, the vice president can continue serving as the president for a maximum of 6 months within which a new president shall be elected.",
+   "why": "no page carries Article 65"
+  },
+  {
+   "q": 7,
+   "was": "explanation cited Article 54",
+   "now": "explanation describes the electoral college without an article number",
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "The president is [[indirect election|indirectly elected]] by an [[electoral College (India)|electoral college]] comprising both houses of the [[Parliament of India]] and the [[state Legislative Assembly (India)|legislative assemblies]]",
+   "why": "no page carries Article 54"
+  },
+  {
+   "q": 0,
+   "was": "title 'Mock Test Set 1'",
+   "now": "title 'Political Science - Constitution, Judiciary & Elections (Set 1)'",
+   "source": "",
+   "quote": "",
+   "why": "file title did not follow the polity series naming"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py, audit/deep_check.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}

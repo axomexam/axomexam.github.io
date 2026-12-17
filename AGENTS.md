@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 324 (batches 1 to 324) |
+| Audited with a ledger | 325 (batches 1 to 325) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 28 GK files, 700 questions |
-| Questions scanned | 12,766 |
+| Left | 27 GK files, 675 questions |
+| Questions scanned | 12,791 |
 | Wrong answers fixed | 679, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,265 |
-| Explanations improved | 10,623 |
+| Structural fixes (answer text did not match its option) | 3,267 |
+| Explanations improved | 10,648 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-1.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-2.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,19 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 325, article numbers that no page carries
+
+Polity set 1 held on the law - all 25 keys survived - but three habits needed repair. Q19 keyed
+Article 326 as the adult-suffrage article; no page says that, while the Sixty-first Amendment page
+says Article 326 "concerns elections to the Lok Sabha and the Assemblies", so the stem now asks that.
+Q22 asked who is called the Father of the Indian Constitution; that label is on neither the Ambedkar
+page nor the Constitution page, but his infobox records "order = 1st, office = Minister of Law and
+Justice", so the stem now asks that. Two explanations cited Article 65 and Article 54, neither of
+which appears on any page used, so both now give the sourced fact and drop the number. Lesson: an
+article number is a citation like any other, and a citation needs a page behind it - verify the
+number, not just the rule. The file title was the bare "Mock Test Set 1" and now follows the
+"Political Science - <topic> (Set N)" pattern.
 
 ### Batch 324, a key that contradicted its own explanation
 
