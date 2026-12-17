@@ -1,0 +1,241 @@
+{
+  "batch": 283,
+  "file": "data/mock-test/gk/economics/set-10.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Assam's economy: agriculture and tea, silk and handloom, oil and minerals, forests and tourism, then GSDP and the Look East policy. Each answer was matched to a sentence on the state, district or industry page, and the Assamese economy pages were used where the English ones are thin.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 9,
+    "contested": 0,
+    "note": "One answer was wrong: Sualkuchi is in Kamrup district, not Nagaon, so option A now reads Kamrup (Sualkuchi). Seven stems carried claims no page makes and were rebuilt on sourced facts, one stem was reworded, and one answer-position spread was rebuilt."
+  },
+  "corrected": [
+    {
+      "q": 8,
+      "was": "option A 'Nagaon (Sualkuchi)'",
+      "now": "option A 'Kamrup (Sualkuchi)'",
+      "answer": "Kamrup (Sualkuchi)",
+      "source": "https://en.wikipedia.org/wiki/Sualkuchi",
+      "quote": "Sualkuchi is a block of Kamrup District"
+    },
+    {
+      "q": 1,
+      "was": "'principal cash crop of Assam'",
+      "now": "'Assam is one of only two regions in the world with native plants of which crop?'",
+      "answer": "Tea",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea",
+      "quote": "Assam has been the second commercial tea production region after southern China, the only two regions in the world with native tea plants"
+    },
+    {
+      "q": 11,
+      "was": "'lifeline of Assam's agriculture and fisheries'",
+      "now": "'Which river enters Assam below the Lohit and flows on into Bangladesh as the Jamuna?'",
+      "answer": "Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "Below the Lohit, the river is called Brahmaputra ... it then enters the state of Assam, and becomes very wide"
+    },
+    {
+      "q": 13,
+      "was": "'largest agro-based industry of Assam'",
+      "now": "'About 2.28 lakh hectares of Assam are under the plantations of which industry?'",
+      "answer": "Tea industry",
+      "source": "https://as.wikipedia.org/wiki/অসম",
+      "quote": "অসমত মুঠ ৮৫০খনমান চাহ বাগিছা আছে আৰু প্ৰায় ২লাখ ২৮হাজাৰ হেক্টৰ মাটিত চাহ খেতি কৰা হয়"
+    },
+    {
+      "q": 15,
+      "was": "'largest area of cultivated land in Assam'",
+      "now": "'Which is the main crop produced in Assam?'",
+      "answer": "Rice",
+      "source": "https://as.wikipedia.org/wiki/অসমৰ_অৰ্থনীতি",
+      "quote": "উৎপাদিত কৃষিজাত সামগ্ৰীসমূহ হৈছে: চাহপাত, মৰাপাট, ধান, কুঁহিয়াৰ ইত্যাদি। মূল উৎপাদন ধান।"
+    },
+    {
+      "q": 17,
+      "was": "'Which ASSAM scheme is aimed at flood and erosion control?'",
+      "now": "'Which of these is aimed at flood and erosion control in Assam?'",
+      "answer": "Brahmaputra Board measures",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "Flood-control measures are taken by the water resource department and the Brahmaputra Board"
+    },
+    {
+      "q": 19,
+      "was": "'principal source of power for Assam's tea factories earlier was coal'",
+      "now": "'Which of these is listed among the mineral resources of Assam?'",
+      "answer": "Coal",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "quote": "Assam has petroleum, natural gas, coal, limestone and other minor minerals such as magnetic quartzite, kaolin, sillimanite, clay and feldspar"
+    },
+    {
+      "q": 23,
+      "was": "'major source of livelihood in Assam's flood plains'",
+      "now": "'Which of these activities is a traditional source of livelihood for the people of Assam?'",
+      "answer": "Fishing and paddy cultivation",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "quote": "fishing is still in its traditional form and production is not self-sufficient; as.wiki gives মূল উৎপাদন ধান"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Agriculture",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "\"largely agrarian, with a majority of the population engaged in agriculture\""
+    },
+    {
+      "q": 1,
+      "answer": "Tea",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea",
+      "note": "\"the only two regions in the world with native tea plants\""
+    },
+    {
+      "q": 2,
+      "answer": "More than half (above 50%)",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "\"Assam produces more than half of India's tea\"; as.wiki অসম gives 52.94 per cent of India's output"
+    },
+    {
+      "q": 3,
+      "answer": "Jorhat",
+      "source": "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute",
+      "note": "\"located in Jorhat, Assam ... Founded in 1911, it is the world's oldest tea research institute\""
+    },
+    {
+      "q": 4,
+      "answer": "Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+      "note": "\"It is located in Guwahati and its primary commodity under the hammer is Assam tea\""
+    },
+    {
+      "q": 5,
+      "answer": "Digboi",
+      "source": "https://en.wikipedia.org/wiki/Digboi_Refinery",
+      "note": "\"Digboi Refinery, commissioned in 1901. It is India's oldest operating refinery ... Asia's first refinery\""
+    },
+    {
+      "q": 6,
+      "answer": "Petroleum and natural gas",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "\"Assam is a major producer of crude oil and natural gas in India\""
+    },
+    {
+      "q": 7,
+      "answer": "Muga silk",
+      "source": "https://en.wikipedia.org/wiki/Muga_silk",
+      "note": "\"muga, 'the golden fibre' is produced only in Assam\""
+    },
+    {
+      "q": 8,
+      "answer": "Kamrup (Sualkuchi)",
+      "source": "https://en.wikipedia.org/wiki/Sualkuchi",
+      "note": "\"Sualkuchi is a block of Kamrup District ... known as the 'Manchester of Assam'\""
+    },
+    {
+      "q": 9,
+      "answer": "Kaziranga National Park",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "\"Increase in tourist inflow has led to the economic empowerment of the people living at the fringes of the park\""
+    },
+    {
+      "q": 10,
+      "answer": "One-horned rhinoceros",
+      "source": "https://en.wikipedia.org/wiki/Indian_rhinoceros",
+      "note": "\"over 70% of its population occurs at a single site, Kaziranga National Park\""
+    },
+    {
+      "q": 11,
+      "answer": "Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "note": "\"Below the Lohit, the river is called Brahmaputra ... it then enters the state of Assam ... flows south through Bangladesh as the Jamuna\""
+    },
+    {
+      "q": 12,
+      "answer": "Agrarian",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "\"The Economy of Assam is largely agrarian\""
+    },
+    {
+      "q": 13,
+      "answer": "Tea industry",
+      "source": "https://as.wikipedia.org/wiki/অসম",
+      "note": "\"অসমত মুঠ ৮৫০খনমান চাহ বাগিছা আছে আৰু প্ৰায় ২লাখ ২৮হাজাৰ হেক্টৰ মাটিত চাহ খেতি কৰা হয়\""
+    },
+    {
+      "q": 14,
+      "answer": "Bamboo and cane products",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "\"bamboo craft provide the most commonly used utilities in daily life, ranging from household utilities, weaving accessories ... furniture, musical instruments, construction materials\""
+    },
+    {
+      "q": 15,
+      "answer": "Rice",
+      "source": "https://as.wikipedia.org/wiki/অসমৰ_অৰ্থনীতি",
+      "note": "\"উৎপাদিত কৃষিজাত সামগ্ৰীসমূহ হৈছে: চাহপাত, মৰাপাট, ধান, কুঁহিয়াৰ ইত্যাদি। মূল উৎপাদন ধান।\""
+    },
+    {
+      "q": 16,
+      "answer": "Silkworms",
+      "source": "https://en.wikipedia.org/wiki/Sericulture",
+      "note": "\"Sericulture, or silk farming, is the cultivation of silkworms to produce silk\""
+    },
+    {
+      "q": 17,
+      "answer": "Brahmaputra Board measures",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "note": "\"Flood-control measures are taken by the water resource department and the Brahmaputra Board ... At least a third of the land of Majuli Island has been eroded\""
+    },
+    {
+      "q": 18,
+      "answer": "Timber and bamboo",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "\"forest composition in Assam is dominated by deciduous & semi-evergreen timber species such as sal, needlewood & teak\"; the industry list carries \"Cane and bamboo-based industries\""
+    },
+    {
+      "q": 19,
+      "answer": "Coal",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "\"Assam has petroleum, natural gas, coal, limestone and other minor minerals\""
+    },
+    {
+      "q": 20,
+      "answer": "Sualkuchi",
+      "source": "https://en.wikipedia.org/wiki/Sualkuchi",
+      "note": "\"Sualkuchi is a block of Kamrup District ... known as the 'Manchester of Assam'\""
+    },
+    {
+      "q": 21,
+      "answer": "Agriculture",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "\"largely agrarian, with a majority of the population engaged in agriculture\"; \"Assam's agriculture has yet to experience modernisation in a real sense\""
+    },
+    {
+      "q": 22,
+      "answer": "Services (tertiary) sector",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "infobox: \"sectors = Agriculture 25% / Industry 30% / Services 45% (2021-22)\""
+    },
+    {
+      "q": 23,
+      "answer": "Fishing and paddy cultivation",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "\"fishing is still in its traditional form and production is not self-sufficient\"; as.wiki: \"মূল উৎপাদন ধান\""
+    },
+    {
+      "q": 24,
+      "answer": "Increasing trade and connectivity with South-East Asian countries",
+      "source": "https://en.wikipedia.org/wiki/Act_East_policy",
+      "note": "\"Initiated in 1991 as the Look East policy ... to cultivate extensive economic and strategic relations with the nations of Southeast Asia\""
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "Sualkuchi is in Kamrup district. The old option said Nagaon, which is where Kaziranga partly lies, so the two districts were probably swapped in the file.",
+    "Seven stems asked for something no page states: cash crop, lifeline river, largest agro-based industry, largest cultivated area, tea-factory coal, flood-plain livelihood and a nameless 'ASSAM scheme'.",
+    "The two wikis disagree on Assam's world tea rank: en Assam tea calls it the largest tea-growing region, as অসম calls it the second largest. No question in this file rests on that rank.",
+    "economics set-1 and set-10 share several questions (budget date, RBI, tea share, Tocklai, auction centre, agrarian economy). Nothing was removed; the duplication is noted for the owner."
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "batch": 283,
+  "file": "data/mock-test/gk/economics/set-10.json",
+  "subject": "GK — Economics",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 9,
+    "question_level_fixes": 8,
+    "explanation_rewrites": 25,
+    "total_corrections": 34,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "Sualkuchi is in Kamrup district, not Nagaon, so option A was corrected. Seven stems carried claims no page makes (cash crop, lifeline, largest agro-based industry, largest cultivated area, coal for tea factories, flood-plain livelihood, a nameless ASSAM scheme) and one stem was reworded. All explanations rewritten; positions rebalanced from D=8 per cent."
+  },
+  "factual": [
+    {
+      "q": 8,
+      "was": "Nagaon (Sualkuchi)",
+      "now": "Kamrup (Sualkuchi)",
+      "source": "https://en.wikipedia.org/wiki/Sualkuchi",
+      "quote": "Sualkuchi is a block of Kamrup District"
+    }
+  ],
+  "structural": [
+    {
+      "q": 1,
+      "fix": "stem replaced: 'principal cash crop' has no source; now the native-tea-plants fact"
+    },
+    {
+      "q": 11,
+      "fix": "stem replaced: no page calls the Brahmaputra the lifeline; now the river's course"
+    },
+    {
+      "q": 13,
+      "fix": "stem replaced: 'largest agro-based industry' has no source; now the 2.28 lakh hectares of plantations"
+    },
+    {
+      "q": 15,
+      "fix": "stem replaced: no source for largest cultivated area; now the main crop"
+    },
+    {
+      "q": 17,
+      "fix": "stem reworded: 'Which ASSAM scheme' now reads 'Which of these is aimed at flood and erosion control'"
+    },
+    {
+      "q": 19,
+      "fix": "stem replaced: no source for coal powering tea factories; now the state's mineral list"
+    },
+    {
+      "q": 23,
+      "fix": "stem replaced: flood-plain livelihood claim has no page; now traditional livelihoods"
+    },
+    {
+      "q": 8,
+      "fix": "option A text: Nagaon to Kamrup"
+    },
+    {
+      "q": 0,
+      "fix": "no change to text; rebalance only"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "A": 6,
+    "B": 7,
+    "C": 6,
+    "D": 6,
+    "longest_run": 1,
+    "result": "PASS",
+    "before": {
+      "A": 6,
+      "B": 8,
+      "C": 7,
+      "D": 2,
+      "longest_run": 4
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-10.json",
+  "report": "audit/report-batch-283.md",
+  "notes": [
+    "One wrong answer: Sualkuchi is a block of Kamrup district, not Nagaon.",
+    "Seven stems asked for claims no page states; all were rebuilt on sourced facts with the key unchanged.",
+    "en and as disagree on Assam's world tea rank; no question here depends on it.",
+    "economics set-1 and set-10 overlap on several questions; nothing removed."
+  ]
+}

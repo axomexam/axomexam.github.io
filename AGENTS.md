@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 282 and the rules learned
+## Session record — 16 December 2026, batches 175 to 283 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 282 (batches 1 to 282) |
-| Left | 69 GK files, 1,725 questions |
-| Questions scanned | 11,716 |
-| Wrong answers fixed | 660, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,233 |
-| Explanations improved | 9,595 |
+| Audited with a ledger | 283 (batches 1 to 283) |
+| Left | 68 GK files, 1,700 questions |
+| Questions scanned | 11,741 |
+| Wrong answers fixed | 661, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,242 |
+| Explanations improved | 9,620 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/economics/set-10.json` |
+| Next file, alphabetically | `data/mock-test/gk/economics/set-2.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,47 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 283, Sualkuchi is in Kamrup, and seven stems nobody could source
+
+economics/set-10.json is Assam's own economy: tea and paddy, silk and handloom, oil, coal and
+forest produce, Kaziranga, then GSDP and the Look East policy. Twenty-five answers checked, one
+wrong.
+
+Sualkuchi is a block of **Kamrup** district, on the north bank of the Brahmaputra about 35 km from
+Guwahati. The file offered "Nagaon (Sualkuchi)" and marked it correct. Nagaon is a real tea and
+Kaziranga district, so the two were probably swapped somewhere upstream. Option A now reads
+Kamrup (Sualkuchi) and the key did not move.
+
+Seven stems asked for something no page states. This is the batch's real lesson: a stem can be
+wrong even when its answer is right, and the gate will not catch it because the gate only reads
+length, tautology, script and answer-in-stem.
+
+- "principal cash crop of Assam" - on neither wiki. Replaced with the native-tea-plants fact.
+- "lifeline of Assam's agriculture and fisheries" - the word appears on no page. Replaced with the
+  Brahmaputra's course below the Lohit.
+- "largest agro-based industry of Assam" - the phrase is on no page, and the two wikis do not even
+  agree how big the tea industry is. Replaced with the 2.28 lakh hectares of plantations.
+- "largest area of cultivated land" - no source. as.wiki says only মূল উৎপাদন ধান, so the stem now
+  asks for the main crop.
+- "coal was the principal source of power for the tea factories" - no page says this. The state's
+  geology section lists coal, so the stem now asks which fuel is listed among the minerals.
+- "major source of livelihood in the flood plains" - a synthesis. The economy page says fishing is
+  still traditional, so the stem now asks for a traditional livelihood.
+- "Which ASSAM scheme ..." - the answer is the Brahmaputra Board's measures, not a scheme.
+
+Where to look for Assam economy facts, in order: en Economy of Assam (agrarian share, oil and gas,
+fishing, the 25/30/45 sector split), as অসম (850 tea gardens, 2.28 lakh hectares, 52.94 per cent of
+India's tea), as অসমৰ অৰ্থনীতি (ধান as the main produce, 69 per cent in agriculture), then the
+single-industry pages (Tocklai, Guwahati Tea Auction Centre, Digboi Refinery, Muga silk, Sualkuchi).
+
+The tea rank is contested between the wikis: en Assam tea calls Assam the world's largest
+tea-growing region by production, as অসম calls it the second largest after southern China. Do not
+build a question on that rank without naming the page.
+
+economics set-1 and set-10 overlap on six questions (budget date, RBI founding, tea share,
+Tocklai, auction centre, agrarian economy). R54 forbids removal, so both stand, but the owner
+should know the two sets repeat each other.
 
 ### Batch 282, a clean file, a title that belongs to another revolution
 
