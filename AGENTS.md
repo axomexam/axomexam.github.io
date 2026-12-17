@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 328 (batches 1 to 328) |
+| Audited with a ledger | 329 (batches 1 to 329) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 24 GK files, 600 questions |
-| Questions scanned | 12,866 |
-| Wrong answers fixed | 680, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,277 |
-| Explanations improved | 10,723 |
+| Left | 23 GK files, 575 questions |
+| Questions scanned | 12,891 |
+| Wrong answers fixed | 681, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,279 |
+| Explanations improved | 10,748 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-5.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-6.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,19 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 329, a district that was added after the file was written
+
+Q22 said the Bodoland Territorial Region has four districts and keyed 4. The BTR page says "It is made
+up of five districts" and its table lists Tamulpur, carved out of Baksa. So the key became 5, and Q7 -
+a banned negative stem built on the same four-district list - could not simply be flipped, because
+three of its four options really are in the BTR; it now asks for the region's headquarters, Kokrajhar,
+which the infobox gives. Q9 keyed Article 213 for the Governor's ordinance power, but the Governor page
+mentions 213 only in a list of powers and never ties it to ordinances, while the Constitution page ties
+Article 123 to the President's ordinances, so the stem moved to the President. Q15 read "available only
+to citizens and not to foreigners" - a negative stem in lower case, which rule E cannot see because it
+matches NOT in capitals; it is now positive. Lesson: rule E is case-sensitive, so read stems for
+negation by hand, and district lists in Assam keep changing, so count them from the page's table.
 
 ### Batch 328, a number that the page gives twice
 
