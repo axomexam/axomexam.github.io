@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 326 (batches 1 to 326) |
+| Audited with a ledger | 327 (batches 1 to 327) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 26 GK files, 650 questions |
-| Questions scanned | 12,816 |
+| Left | 25 GK files, 625 questions |
+| Questions scanned | 12,841 |
 | Wrong answers fixed | 680, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,272 |
-| Explanations improved | 10,673 |
+| Structural fixes (answer text did not match its option) | 3,276 |
+| Explanations improved | 10,698 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-3.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-4.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,19 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 327, exam shorthand that no page carries
+
+Every key in set-3 held, but four writ questions were phrased in coaching shorthand the pages do not
+carry - "quash the order of a lower court", "release a person who is illegally detained", "prevent a
+court exceeding its jurisdiction", "enquire into a claim to a public office" - so each stem now uses
+the page's own definition and the keys stayed put. Q5 said the Assam Accord was signed with "AASU and
+AAGSP"; the Accord page lists AASU and others, the Government of India and the Government of Assam,
+and never AAGSP, while the Assam Movement page says the movement was "Led by AASU and AAGSP", so the
+stem moved to the movement. Q24 keyed Article 214 for High Courts, a number no page carries; it now
+asks which Article lets the High Courts issue writs, and the key moved to Article 226. Lesson: a
+correct article number is still an unsourced claim if no page prints it, and a paraphrase in a stem
+is a fact of its own that has to be checked.
 
 ### Batch 326, a number that moved while the file slept
 
