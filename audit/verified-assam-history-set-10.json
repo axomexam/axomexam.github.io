@@ -1,0 +1,183 @@
+{
+  "batch": 253,
+  "file": "data/mock-test/gk/assam-history/set-10.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Names, dates and honours were checked against the person or institution article that carries them, and the two superlative stems were tested by searching the article for a first-claim before keeping the wording.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 0,
+    "no_source_found": 3,
+    "corrected": 3,
+    "contested": 0,
+    "note": "No answer was factually wrong, but three stems could not stand. One printed its own answer, one claimed Bordoloi gave up his legal practice, which no article says, and one called Bhupen Hazarika the first Assamese Phalke winner, which no article says either."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "was": "\"Which Indian National Congress session was held at Guwahati in 1926?\" answered \"The Guwahati session of the INC\"",
+      "now": "\"Which city hosted the 1926 session of the Indian National Congress?\" answered Guwahati",
+      "why": "The answer printed the stem and said nothing new. The Iyengar article states \"He presided over the Guwahati session of the Congress in 1926\", so the option now gives the city alone and the stem asks for it.",
+      "source": "https://en.wikipedia.org/wiki/S._Srinivasa_Iyengar"
+    },
+    {
+      "q": 10,
+      "was": "\"In the Non-Cooperation Movement, which Assam leader gave up his legal practice to join the struggle?\" answered Gopinath Bordoloi",
+      "now": "\"During Mahatma Gandhi's 1921 visit to Assam, which leader became his political protégée?\" answered Gopinath Bordoloi",
+      "why": "The Bordoloi article never says he gave up his practice. It does say that during Gandhi's visit to Assam in 1921 \"Bardoloi became a spiritual and political protégée of Gandhi\", so the stem now uses that.",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 24,
+      "was": "\"Who was the first Assamese to be awarded the Dada Saheb Phalke Award?\" answered Bhupen Hazarika",
+      "now": "\"Which of these Assamese artists received the Dadasaheb Phalke Award in 1992?\" answered Bhupen Hazarika",
+      "why": "The Bhupen Hazarika article lists the award for 1992 but never says he was the first Assamese to get it, so the superlative was dropped rather than kept unsourced.",
+      "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Gopinath Bordoloi",
+      "note": "\"served as the 1st Chief Minister of Assam from 1946 to his death in 1950\"",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 1,
+      "answer": "Bharat Ratna",
+      "note": "\"| awards = Bharat Ratna (1999)\"; \"Vajpayee conferred upon him the Bharat Ratna posthumously in 1999\"",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 3,
+      "answer": "S. Srinivasa Iyengar",
+      "note": "\"He presided over the Guwahati session of the Congress in 1926\"",
+      "source": "https://en.wikipedia.org/wiki/S._Srinivasa_Iyengar"
+    },
+    {
+      "q": 4,
+      "answer": "Quit India Movement",
+      "note": "\"shot dead ... while leading a procession bearing the National Flag during the Quit India Movement of 1942\"",
+      "source": "https://en.wikipedia.org/wiki/Kanaklata_Barua"
+    },
+    {
+      "q": 5,
+      "answer": "Gohpur police station",
+      "note": "\"the Bahini decided she would hoist the nationalist flag at the local police station\"; birth place Gohpur",
+      "source": "https://en.wikipedia.org/wiki/Kanaklata_Barua"
+    },
+    {
+      "q": 6,
+      "answer": "Quit India Movement",
+      "note": "\"hanged at dawn on 15 June 1943 at 4:30 am ... in Jorhat Jail\"; section \"Quit India Movement\"",
+      "source": "https://en.wikipedia.org/wiki/Kushal_Konwar"
+    },
+    {
+      "q": 7,
+      "answer": "Kushal Konwar",
+      "note": "\"A military train passing by derailed\"; hanged 1943 for it during the Quit India Movement",
+      "source": "https://en.wikipedia.org/wiki/Kushal_Konwar"
+    },
+    {
+      "q": 8,
+      "answer": "Bishnuram Medhi",
+      "note": "\"2nd Chief Minister of Assam\"; \"Chief Minister of Assam from 1950 to 1957\"",
+      "source": "https://en.wikipedia.org/wiki/Bishnuram_Medhi"
+    },
+    {
+      "q": 9,
+      "answer": "Grouping with Pakistan in the Cabinet Mission Plan",
+      "note": "\"When the Mission stuck with its grouping plan, the Assam Congress sent a message ... strongly disapproving of the Cabinet Mission Plan\"",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 11,
+      "answer": "1921",
+      "note": "\"among the first leaders of the Assam Pradesh Congress Committee (APCC) when it was founded in June 1921\"",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    },
+    {
+      "q": 12,
+      "answer": "1917",
+      "note": "\"| formation = 26 December 1917\"; \"founded in December 1917\"",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 13,
+      "answer": "1948",
+      "note": "\"established ... 26 January 1948\"; \"the oldest university in Northeast India\"",
+      "source": "https://en.wikipedia.org/wiki/Gauhati_University"
+    },
+    {
+      "q": 14,
+      "answer": "Birendra Kumar Bhattacharya",
+      "note": "\"the first ever Assamese writer to receive the Jnanpith Award ... in the year 1979 for his novel Mrityunjay\"",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+    },
+    {
+      "q": 15,
+      "answer": "1973",
+      "note": "\"It became the capital in 1973, when Shillong ... became the capital of the state of Meghalaya\"",
+      "source": "https://en.wikipedia.org/wiki/Dispur"
+    },
+    {
+      "q": 16,
+      "answer": "1979",
+      "note": "\"a popular uprising in Assam, India, from 1979 to 1985\"; led by the All Assam Students Union",
+      "source": "https://en.wikipedia.org/wiki/Assam_Movement"
+    },
+    {
+      "q": 17,
+      "answer": "1985",
+      "note": "\"| date_signed = 15 August 1985\"; \"1985 agreement between the Indian government and the Assam Movement\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 18,
+      "answer": "1971",
+      "note": "\"identify and deport all refugees and migrants after March 25 1971\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 19,
+      "answer": "Nagaland",
+      "note": "\"formally inaugurated on 1 December 1963, as the 16th state of the Indian Union\"",
+      "source": "https://en.wikipedia.org/wiki/Nagaland"
+    },
+    {
+      "q": 20,
+      "answer": "1972",
+      "note": "\"attained statehood on 21 January 1972\"; the 1971 Reorganisation Act conferred full statehood",
+      "source": "https://en.wikipedia.org/wiki/Meghalaya"
+    },
+    {
+      "q": 21,
+      "answer": "Sir Muhammad Saleh Akbar Hydari",
+      "note": "\"In January 1947, he was appointed as the Governor of Assam\"; term start 4 May 1947",
+      "source": "https://en.wikipedia.org/wiki/Muhammad_Saleh_Akbar_Hydari"
+    },
+    {
+      "q": 22,
+      "answer": "Assamese language and education",
+      "note": "\"remembered for his efforts in promoting the Assamese language\"; \"one of the pioneers of Assamese literature\"",
+      "source": "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan"
+    },
+    {
+      "q": 23,
+      "answer": "Dibrugarh",
+      "note": "\"| city = Barbari, Dibrugarh, Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Medical_College"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 10,
+      "note": "Bordoloi's giving up his practice is not in the article; his 1921 protégé status is."
+    },
+    {
+      "q": 24,
+      "note": "Bhupen Hazarika's 1992 Phalke Award is sourced; his being the first Assamese is not."
+    }
+  ]
+}

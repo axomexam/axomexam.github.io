@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 240 (batches 1 to 252) |
-| Left | 99 GK files, 2,475 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,966 |
+| Audited with a ledger | 241 (batches 1 to 253) |
+| Left | 98 GK files, 2,450 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,991 |
 | Wrong answers fixed | 594 |
-| Structural fixes (answer text did not match its option) | 3,178 |
-| Explanations improved | 8,845 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-10.json` |
+| Structural fixes (answer text did not match its option) | 3,179 |
+| Explanations improved | 8,870 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-11.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 253, an answer that printed itself and a protégé in place of a practice
+
+Q2 asked "Which Indian National Congress session was held at Guwahati in 1926?"
+and answered "The Guwahati session of the INC". The answer repeated the stem and
+said nothing. The Iyengar article says "He presided over the Guwahati session of
+the Congress in 1926", so the stem now asks which city hosted it.
+
+Q10 said Bordoloi gave up his legal practice for Non-Cooperation. His article never
+says that; it does say that during Gandhi's 1921 visit to Assam "Bardoloi became a
+spiritual and political protégée of Gandhi", so the stem asks that instead.
+
+Q24 called Bhupen Hazarika the first Assamese to win the Dadasaheb Phalke Award.
+The article lists the 1992 award and nothing about being first, so the stem now
+asks who received the 1992 award.
+
+The rest of the set was clean, all 25 keys confirmed, and the gate passed on the
+first attempt because the Assamese explanations used ASCII digits from the start.
 
 ### Batch 252, a clean set and two superlatives that were not there
 
