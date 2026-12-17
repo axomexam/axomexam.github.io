@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 228 (batches 1 to 240) |
-| Left | 113 GK files, 3,025 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,666 |
-| Wrong answers fixed | 567 |
+| Audited with a ledger | 229 (batches 1 to 241) |
+| Left | 112 GK files, 3,000 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,691 |
+| Wrong answers fixed | 570 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,545 |
-| Next file, alphabetically | `data/mock-test/gk/art-culture/set-7.json` |
+| Explanations improved | 8,570 |
+| Next file, alphabetically | `data/mock-test/gk/art-culture/set-8.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,22 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 241, the Moidams are 2024
+
+Art-culture set 7 gave 2023 as the year the Charaideo Moidams were inscribed, and
+no option offered 2024. The World Heritage list row reads "Assam | 2024 | 1711;
+iii, iv (cultural)". The 2020 distractor was replaced by 2024 and the key moved.
+
+Two stems were also too loose. The Rang Ghar question credited the building to
+one king while the article gives Rudra Singha for the first bamboo-and-wood
+construction and Pramatta Singha as contractor with completion in 1746, so the
+stem now asks about completion. The Kareng Ghar was said to be at Sivasagar when
+the article places it "in Garhgaon 15 km from Sivasagar", and its seven storeys
+belong to the Talatal Ghar.
+
+Lesson: a date question with no correct option is the same defect as a wrong key,
+and the fix is to correct the option set rather than pick the nearest year.
 
 ### Batch 240, sowing is not harvest
 
