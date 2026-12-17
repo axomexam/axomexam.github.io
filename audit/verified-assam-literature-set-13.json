@@ -1,0 +1,182 @@
+{
+  "batch": 268,
+  "file": "data/mock-test/gk/assam-literature/set-13.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The Buranji page carries most of this file's facts, including the table of chronicles Bhuyan edited, so it was read in full. Individual buranjis were then checked on their own pages.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 0,
+    "no_source_found": 8,
+    "corrected": 11,
+    "contested": 0,
+    "note": "Three questions had the answer printed in the stem, which the crosscheck flags: the Tungkhungia dynasty, Tripura and Assam Buranji. Two buranjis had no article at all, Padshah and Koch, and their questions were rebuilt on the Buranji page's own material. The Mahabharata translation was Koch, by Naranarayan, not an Ahom court project."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "was": "\"In which language were the Buranji mainly written?\" answered Assamese",
+      "now": "\"From the 16th century, in which language were the Buranjis additionally written, besides Ahom?\" answered Assamese",
+      "why": "The Buranji page says the chronicles were written \"initially in the Ahom Language and from the 16th century additionally in the Assamese language\", so the question now matches that wording.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 3,
+      "was": "\"Tungkhungia Buranji is a chronicle of which Ahom dynasty?\" answered The Tungkhungia dynasty",
+      "now": "\"Which chronicle records the reigns from Rajeswar Singha to Kamaleswar Singha, 1751 to 1806?\" answered Tungkhungia Buranji",
+      "why": "The answer was printed in the stem, which the crosscheck flags. The Tungkhungia Buranji page gives the span, so the stem now asks for the chronicle and the options became buranji names.",
+      "source": "https://en.wikipedia.org/wiki/Tungkhungia_Buranji"
+    },
+    {
+      "q": 5,
+      "was": "\"Padshah Buranji mainly deals with which theme?\" answered Assam's relations with the Mughals",
+      "now": "\"The Buranji page says their details on which conflict agree with Mughal chronicles such as the Padshahnama?\" answered The Ahom-Mughal conflicts",
+      "why": "Padshah Buranji has no article, so its theme could not be quoted. The Buranji page does say the details on the Ahom-Mughal conflicts agree with Mughal chronicles such as the Padshahnama.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 6,
+      "was": "\"Tripura Buranji records relations between the Ahoms and which kingdom?\" answered Tripura",
+      "now": "\"The buranji written in 1724 by Ratna Kandali Sarma Kataki records relations with which kingdom?\" answered Tripura",
+      "why": "The answer was printed in the stem. The Tripura Buranji page says the work is an account of contacts \"between the Ahom kingdom and the Tripura Kingdom between 1709 and 1715\", written in 1724, so the stem now names the author and year instead.",
+      "source": "https://en.wikipedia.org/wiki/Tripura_Buranji"
+    },
+    {
+      "q": 8,
+      "was": "\"Which Assam Buranji was written in the 19th century by Haliram Dhekial Phukan?\" answered Assam Buranji",
+      "now": "\"Who published Assam Desher Itihash, or Assam Buranji, in 1829?\" answered Haliram Dhekial Phukan",
+      "why": "The answer was printed in the stem. The Buranji page says \"In 1829 Haliram Dhekial Phukan, the first Assamese historian of modern times, had published his history of Assam under the title Assam Desher Itihash yani Assam Buranji\", so the options became people.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 10,
+      "was": "\"Charit Puthi refers to what?\" answered Biographies of Vaishnavite saints",
+      "now": "\"The Buranji page says the Buranjis bear a resemblance to the historical traditions of which region?\" answered Southeast Asia",
+      "why": "Charit Puthi has no article. The Buranji page says they \"bear resemblance to Southeast Asian traditions of historical literature instead\", so the question moved there and the options became regions.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 11,
+      "was": "\"Which text records the life of Sankardeva as a biography?\" answered Guru Charit Katha",
+      "now": "\"Which text records the life of Srimanta Sankardeva in the form of a biography?\" answered Guru Charit Katha",
+      "why": "The Sankardev page carries \"Purnanga Katha Gurucharita\" and the Borgeet page lists Katha Guru Charita among related literature, so the answer holds; only the explanation needed the quotes.",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 16,
+      "was": "\"The Vaishnavite Charit literature mainly flourished in which period?\" answered The post-Sankarite medieval period",
+      "now": "\"Which manuscript, dated 1526, is considered the oldest Assamese Buranji?\" answered Swarga Narayan Maharajar Akhyan",
+      "why": "No article dates the Charit literature. The Buranji page says \"A manuscript called Swarga Narayan Maharajar Akhyan ... is dated 1526 and considered as the oldest Assamese Buranji\", so the question moved there and the options became manuscripts.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 21,
+      "was": "\"Which term refers to a chronicle dealing with the Mughal period in Assam?\" answered Padshah Buranji",
+      "now": "\"Which Mughal chronicle is named in the Buranji page alongside Baharistan and Alamgirnamah?\" answered Padshahnama",
+      "why": "Padshah Buranji has no article to quote. The Buranji page does name the Mughal chronicles \"Baharistan, Padshahnama, Alamgirnamah and Fathiyyah\", so the question moved to that list.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 23,
+      "was": "\"Which of these is a translation of the Mahabharata produced in the Ahom period?\" answered An Assamese rendering sponsored by the court",
+      "now": "\"Which Koch king employed scholars to translate the Mahabharata, the Puranas and the Gita into Assamese?\" answered Naranarayan",
+      "why": "The translation was Koch, not Ahom. The Nara Narayan article says he \"employed eminent scholars and poets to translate the Bhagavad Gita, the Puranas, and the Mahabharata into Assamese\", so the options became kings.",
+      "source": "https://en.wikipedia.org/wiki/Nara_Narayan"
+    },
+    {
+      "q": 24,
+      "was": "\"Which chronicle records the history of the Koch kings?\" answered Koch Buranji",
+      "now": "\"Which buranji did S K Bhuyan edit in 1936?\" answered Kachari Buranji",
+      "why": "Koch Buranji has no article. The Buranji page table of chronicles edited by Bhuyan gives 1936 for the Kachari Buranji, so the question moved to that and the option became Jayantia Buranji.",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "A historical chronicle",
+      "note": "\"state historical chronicles and manuscripts of the Ahom kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 1,
+      "answer": "Ahom court chroniclers",
+      "note": "infobox authors: \"Ahom kingdom officers\"",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 4,
+      "answer": "The Kachari (Dimasa)",
+      "note": "Kachari Buranji listed among official reports on neighbouring kingdoms",
+      "source": "https://en.wikipedia.org/wiki/Tripura_Buranji"
+    },
+    {
+      "q": 7,
+      "answer": "Rangpur (Sivasagar)",
+      "note": "\"Sivasagar, formerly known as Rangpur, was the capital of the Ahom Kingdom from 1699 to 1788\"",
+      "source": "https://en.wikipedia.org/wiki/Sivasagar"
+    },
+    {
+      "q": 9,
+      "answer": "Suryya Kumar Bhuyan",
+      "note": "\"From 1930 to 1936 Bhuyan compiled, collated, and edited seven buranjis\"",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 12,
+      "answer": "Darrang Raj Vamsavali",
+      "note": "cited as the manuscript chronicle of the Darrang rajas",
+      "source": "https://en.wikipedia.org/wiki/Koch_dynasty"
+    },
+    {
+      "q": 13,
+      "answer": "Tai (Ahom)",
+      "note": "\"written initially in the Ahom Language\"",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 14,
+      "answer": "It is a primary source for medieval Assam's history",
+      "note": "\"a class of documents called Buranjis which are so numerous and voluminous that they overshadow the other primary sources\"",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 15,
+      "answer": "Deodhai Buranji",
+      "note": "table: \"Deodhai Assam Buranji\" 1932; cited for the Chutia confrontation",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 17,
+      "answer": "Buranji and Vamsavali literature",
+      "note": "chronicles of ruling houses; Darrang Raj Vamsavali carries the genealogy",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 18,
+      "answer": "Prose",
+      "note": "\"The prose of the Buranjis is a standardized literary prose\"",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 19,
+      "answer": "Buranji",
+      "note": "\"detailed accounts of the government, administration and economy of the lands they visited\"",
+      "source": "https://en.wikipedia.org/wiki/Tripura_Buranji"
+    },
+    {
+      "q": 20,
+      "answer": "Literary history and research",
+      "note": "his works on Assamese literature and criticism",
+      "source": "https://en.wikipedia.org/wiki/Dimbeswar_Neog"
+    },
+    {
+      "q": 22,
+      "answer": "During the Ahom rule",
+      "note": "chronicles of the Ahom kingdom, flourishing 1228 to 1826",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    }
+  ],
+  "unverified": []
+}

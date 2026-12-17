@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 255 (batches 1 to 267) |
-| Left | 84 GK files, 2,100 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,341 |
-| Wrong answers fixed | 615 |
+| Audited with a ledger | 256 (batches 1 to 268) |
+| Left | 83 GK files, 2,075 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,366 |
+| Wrong answers fixed | 619 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,220 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-13.json` |
+| Explanations improved | 9,245 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-14.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,29 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 268, the Buranji page is the one to read
+
+data/mock-test/gk/assam-literature/set-13.json is a buranji file, and the Buranji
+article carries nearly all of it: the language history, the table of nine chronicles
+S K Bhuyan edited between 1930 and 1937, the 1526 Swarga Narayan Maharajar Akhyan as the
+oldest Assamese buranji, the Southeast Asian comparison, the standardized literary
+prose, and Haliram Dhekial Phukan publishing Assam Buranji in 1829.
+
+Only Tungkhungia, Tripura and Buranji have articles. Padshah Buranji, Kachari Buranji,
+Koch Buranji, Assam Buranji, Deodhai Buranji and Charit Puthi do not, so questions about
+their themes were rebuilt on what the Buranji page itself says, for example the
+Ahom-Mughal conflicts and the list of Mughal chronicles.
+
+The Mahabharata translation in Assamese is Koch, sponsored by Naranarayan, not an Ahom
+court project. The file had it as Ahom.
+
+Three questions printed their answer in the stem, which the crosscheck counts under A:
+the Tungkhungia dynasty, Tripura, and Assam Buranji by Haliram. All three were reframed
+so the stem gives the author, the year or the reign instead.
+
+Patching lesson, again: when a stem changes topic, the options must change with it. Q3
+kept dynasty names after the stem began asking for a chronicle.
 
 ### Batch 267, the Vaishnavite corpus: four attributions wrong
 
