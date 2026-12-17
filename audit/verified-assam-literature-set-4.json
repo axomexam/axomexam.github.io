@@ -1,0 +1,206 @@
+{
+  "batch": 276,
+  "file": "data/mock-test/gk/assam-literature/set-4.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "method": "Each claim checked on the page of the work, the person or the magazine it names. The as.wikipedia pages carried what the English ones miss: the Jonaki trimurti sentence, the Barpeta internment and its three collections, the Uttara Kanda sentence, the Banhi year. Four questions had to be rebuilt because the keyed answer was not among the options or the named work is in no source.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 5,
+    "contested": 0,
+    "note": "Luit Konwar belongs to Rudra Barua, so that question could not stand; Sahityacharya is no title of Padmanath Gohain Baruah, Mor Desh is in no source for Ambikagiri, and Aai is in no source for Bhubanmohan Baruah. Mahim Bora's Akademi was for Edhani Mahir Hahi, not Kesa Pator Kapani. No answer changed and no answer moved."
+  },
+  "corrected": [
+    {
+      "q": 9,
+      "was": "\"Who is known as 'Luit Konwar'?\" answered Bhupen Hazarika",
+      "now": "\"Who is known as the 'Bard of Brahmaputra'?\" answered Bhupen Hazarika",
+      "why": "Luit Konwar is Rudra Barua's title, not Hazarika's: \"'''Luit Konwar Rudra Barua''' was one of the foremost music pioneers of Assam ... He was conferred the title '''Luit Konwar''' in honour of his sterling work towards the development of music and cinema in Assam.\" Rudra Barua is not among the four options, so the question as written could not be answered from its choices. It was rebuilt on Hazarika's own documented names (Sudhakantha, Bard of Brahmaputra). The answer stayed Bhupen Hazarika at D and all four options were kept.",
+      "source": "https://en.wikipedia.org/wiki/Rudra_Baruah"
+    },
+    {
+      "q": 1,
+      "was": "\"By which title is Padmanath Gohain Baruah commonly known?\" answered Sahityacharya",
+      "now": "\"Who was the first president of the Asam Sahitya Sabha?\" answered Padmanath Gohain Baruah",
+      "why": "Neither the English nor the Assamese page of Padmanath Gohain Baruah carries the word Sahityacharya or Sahityacharyya; the honours it does record are Rai Bahadur and Rai Saheb from the British, and the title Sahityacharyya is conferred by the Sabha on other writers (Mahim Bora, 2007). The other three options are other people's titles (Rupkonwar is Jyoti Prasad's, Sahityarathi is Bezbaroa's, Kalaguru is Rabha's), so no option answered the old stem. It now asks the distinction the page states first: he was the first president of the Asam Sahitya Sabha. Answer stayed A.",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 4,
+      "was": "\"Who wrote the patriotic poem 'Mor Desh'?\" answered Ambikagiri Raichoudhury",
+      "now": "\"Which Assamese poet wrote the poems of 'Bina', 'Tumi' and 'Anubhuti' while interned at Barpeta between 1907 and 1915?\" answered Ambikagiri Raichoudhury",
+      "why": "No page gives Ambikagiri a poem called Mor Desh; his page lists the collections বীণা, তুমি, অনুভূতি, বেদনাৰ উল্কা, দেশেই ভগৱান and the song collection বন্দো কি ছন্দেৰে, and a full-text search for মোৰ দেশ lands on Bhupen Hazarika's পাটকাইৰ ইপাৰে মোৰ দেশ. The internment and the three collections written during it are on his page, so the stem was rebuilt on those. Answer stayed D.",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A7%B0%E0%A7%80_%E0%A7%B0%E0%A6%BE%E0%A7%9F%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A7%B0%E0%A7%80"
+    },
+    {
+      "q": 8,
+      "was": "\"Who wrote the famous Assamese novel 'Aai'?\" answered Dr. Bhubanmohan Baruah",
+      "now": "\"Which Assamese novelist wrote 'Mrita Bihanga' and 'Urmilar Sokulu' under the pen name Kanchan Baruah?\" answered Dr. Bhubanmohan Baruah",
+      "why": "Bhubanmohan Baruah has a page but no Aai on it; his novels there are Puwoti tora, Mrita bihanga, Joya mohol, Ashanto prohor and Urmilar sokulu, all written as Kanchan Baruah, and no article exists for an Assamese novel called আই. The stem now rests on the works and the pen name the page does give. Answer stayed D.",
+      "source": "https://en.wikipedia.org/wiki/Bhubanmohan_Baruah"
+    },
+    {
+      "q": 5,
+      "was": "Explanation: \"Mahim Bora wrote Kesa Pator Kapani, for which he received the Sahitya Akademi Award.\"",
+      "now": "Explanation: Kesa Pator Kapani is his, but the 2001 Akademi went to the novel Edhani Mahir Hahi; Padma Shri came in 2011.",
+      "why": "The award citation on the Mahim Bora page reads \"Sahitya Akademi Award (for Assamese) in 2001 for his novel Edhani Mahir Hahi\", so the explanation had attached the award to the wrong book. The key (Mahim Bora) was right.",
+      "source": "https://en.wikipedia.org/wiki/Mahim_Bora"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Srimanta Sankardev",
+      "note": "\"He wrote four plays: Rukmini harana, Parijata harana, Keligopala and Kalidamana. Another play written at Patbausi, Kansa Vadha, is lost\"; as.wiki work list also carries Parijat-haran under Drama (Ankia Naat)",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 1,
+      "answer": "Padmanath Gohain Baruah",
+      "note": "\"was the first president of Asam Sahitya Sabha and a prominent name in the early part of modern Assamese literature ... He was a novelist, poet, dramatist of excellence\"",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 2,
+      "answer": "Indo-Aryan",
+      "note": "family_color = Indo-European, fam2 Indo-Iranian, fam3 Indo-Aryan, fam4 Eastern Indo-Aryan, ancestor Magadhi Prakrit",
+      "source": "https://en.wikipedia.org/wiki/Assamese_language"
+    },
+    {
+      "q": 3,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "play list under সম্পূৰ্ণ নাটক: শোণিত কুঁৱৰী (১৯২৫), কাৰেঙৰ লিগিৰী (১৯৩০), লভিতা (১৯৪৮), ৰূপালীম (১৯৩৮)",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%A6_%E0%A6%86%E0%A6%97%E0%A7%B0%E0%A7%B1%E0%A6%BE%E0%A6%B2%E0%A6%BE"
+    },
+    {
+      "q": 4,
+      "answer": "Ambikagiri Raichoudhury",
+      "note": "\"তেওঁক ইংৰাজ চৰকাৰে ১৯০৭ চনৰপৰা ১৯১৫ চনলৈ বৰপেটাত নজৰবন্দী কৰি ৰাখে। নজৰবন্দী হৈ থকা সময়ছোৱাতে তেওঁ ''বীণা'', ''তুমি'', ''অনুভূতি'' আদি কবিতা সংকলনৰ কবিতাসমূহ লিখে\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%AE%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%97%E0%A6%BF%E0%A7%B0%E0%A7%80_%E0%A7%B0%E0%A6%BE%E0%A7%9F%E0%A6%9A%E0%A7%8C%E0%A6%A7%E0%A7%81%E0%A7%B0%E0%A7%80"
+    },
+    {
+      "q": 5,
+      "answer": "Mahim Bora",
+      "note": "\"the Sahitya Akademi Award in 2001 ... for his novel Edhani Mahir Hahi\"; Padma Shri in 2011; Kesa Pator Kapani is not in the award citation",
+      "source": "https://en.wikipedia.org/wiki/Mahim_Bora"
+    },
+    {
+      "q": 6,
+      "answer": "Bengali-Assamese script",
+      "note": "\"the local derivative of Siddhamatrka was the script known as Proto-Bengali or Gaudi, which was current from the tenth to the fourteenth centuries\"; fam9 = Bengali-Assamese script",
+      "source": "https://en.wikipedia.org/wiki/Assamese_alphabet"
+    },
+    {
+      "q": 7,
+      "answer": "Banhi",
+      "note": "\"১৯০৯ চনত তেওঁ 'বাঁহী' আলোচনী প্ৰকাশ আৰু সম্পাদনা কৰিছিল\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AC%E0%A7%87%E0%A6%9C%E0%A6%AC%E0%A7%B0%E0%A7%81%E0%A7%B1%E0%A6%BE"
+    },
+    {
+      "q": 8,
+      "answer": "Dr. Bhubanmohan Baruah",
+      "note": "\"He wrote many novels under the pen-name of Kanchan Baruah\"; works listed: Puwoti tora, Mrita bihanga, Joya mohol, Ashanto prohor, Urmilar sokulu",
+      "source": "https://en.wikipedia.org/wiki/Bhubanmohan_Baruah"
+    },
+    {
+      "q": 9,
+      "answer": "Bhupen Hazarika",
+      "note": "infobox other_names = Sudhākanṭha, Bard of Brahmaputra; as.wiki other_names = সুধাকণ্ঠ",
+      "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika"
+    },
+    {
+      "q": 10,
+      "answer": "Syed Abdul Malik",
+      "note": "notable_works includes Xurujmukhir Swopno, beside Poroxmoni, Bonjui and Ruptirthor Jatri; the play Rajdrohi (1958) is also his",
+      "source": "https://en.wikipedia.org/wiki/Syed_Abdul_Malik"
+    },
+    {
+      "q": 11,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"A regular humorous column titled Kripabor Boruar Kakotor Topola, by Lakshminath Bezbaroa, was also included\"; as.wiki: \"'কৃপাবৰ বৰুৱাৰ কাকতৰ টোপোলা' নামৰ এলানি খুহুতীয়া ৰচনাও নিয়মীয়াকৈ প্ৰকাশ পাইছিল\"",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 12,
+      "answer": "Bezbaroa, Chandra Kumar Agarwala and Hemchandra Goswami",
+      "note": "\"আগৰৱালাৰ লগত লক্ষ্মীনাথ বেজবৰুৱা আৰু হেমচন্দ্ৰ গোস্বামীক একেলগে 'জোনাকী যুগৰ ত্ৰিমূৰ্তি' বুলি কোৱা হয়\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%9A%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%86%E0%A6%97%E0%A7%B0%E0%A7%B1%E0%A6%BE%E0%A6%B2%E0%A6%BE"
+    },
+    {
+      "q": 13,
+      "answer": "Chandra Kumar Agarwala",
+      "note": "\"Bin-boragi (বীণবৰাগী) (1923)\"; \"'বনকুঁৱৰী'য়েই আছিল প্ৰথম অসমীয়া ৰোমাণ্টিক কবিতা\", printed in the first issue of Jonaki",
+      "source": "https://en.wikipedia.org/wiki/Chandra_Kumar_Agarwala"
+    },
+    {
+      "q": 14,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "play list: ৰূপালীম (১৯৩৮) beside শোণিত কুঁৱৰী (১৯২৫) and লভিতা (১৯৪৮)",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%A6_%E0%A6%86%E0%A6%97%E0%A7%B0%E0%A7%B1%E0%A6%BE%E0%A6%B2%E0%A6%BE"
+    },
+    {
+      "q": 15,
+      "answer": "Jatindra Nath Duwara",
+      "note": "\"the first writer awarded with Sahitya Akademi Award in 1955 for his poetry book Bon Phul\"",
+      "source": "https://en.wikipedia.org/wiki/Jatindra_Nath_Duwara"
+    },
+    {
+      "q": 16,
+      "answer": "Bonphul",
+      "note": "Sahitya Akademi Award 1955 for Bon Phul; সন্ধিয়াৰ সুৰ (১৯২৮) is listed on Nalinibala Devi's page instead",
+      "source": "https://en.wikipedia.org/wiki/Jatindra_Nath_Duwara"
+    },
+    {
+      "q": 17,
+      "answer": "Madhava Kandali's Ramayana",
+      "note": "\"Pre-Shankari literature (1300-1490 AD) ... The major work from this period that left a lasting impression is Saptakanda Ramayana, composed by Madhava Kandali in verse\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 18,
+      "answer": "Srimanta Sankardev",
+      "note": "\"তাৰ পিছত শঙ্কৰদেৱে মাধৱদেৱক আদিকাণ্ড লিখিবলৈ দি নিজে উত্তৰাকাণ্ড লিখি উলিয়ায়\"; Sankardev's work list carries \"Ramayana, Uttara-kanda\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%AE%E0%A6%BE%E0%A6%A7%E0%A6%B1_%E0%A6%95%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B2%E0%A6%BF"
+    },
+    {
+      "q": 19,
+      "answer": "Hema Saraswati",
+      "note": "\"most known for his poem, Prahlada Charita, the earliest known poetic work in Assamese language ... court poet under the patronage of Kamtapur's King Durlabh Narayan\"; story from the Vamana Purana",
+      "source": "https://en.wikipedia.org/wiki/Hema_Saraswati"
+    },
+    {
+      "q": 20,
+      "answer": "Babrubahanar Yuddha",
+      "note": "\"His compositions, Babrubahanar Yudha, Lava-Kushar Yudha, Tamradwajar Yudha ... are taken from Jyimiyanashamedh\", patronised by Durlava Narayan of Kamatapur",
+      "source": "https://en.wikipedia.org/wiki/Harivara_Vipra"
+    },
+    {
+      "q": 21,
+      "answer": "Jogesh Das",
+      "note": "\"His first novel Kolpotuwar Mrityu was published in 1953. His second novel Daawor aru nai published in the year 1955 ... translated into numerous other Indian languages by the National Book Trust\"",
+      "source": "https://en.wikipedia.org/wiki/Jogesh_Das"
+    },
+    {
+      "q": 22,
+      "answer": "Hemchandra Goswami",
+      "note": "\"Phular Saki (The Bunch of Flowers, 1907), which contains the first sonnet in Assamese — 'Priyatamar Sithi'\"; as.wiki Jonaki page: \"হেমচন্দ্ৰ গোস্বামীৰ প্ৰথম অসমীয়া চনেট 'প্ৰিয়তমাৰ চিঠি'\"",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Goswami"
+    },
+    {
+      "q": 23,
+      "answer": "Priyatamar Chithi",
+      "note": "\"the first sonnet in Assamese — 'Priyatamar Cithi' (A letter from the beloved)\"",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Goswami"
+    },
+    {
+      "q": 24,
+      "answer": "Purani Asamiya Sahitya",
+      "note": "\"His Purani Asomiya Sahitya provides the axes for the appreciation of Vaishnavite literature of medieval Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Banikanta_Kakati"
+    }
+  ],
+  "unverified": []
+}

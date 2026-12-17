@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 275 (batches 1 to 275) |
-| Left | 76 GK files, 1,900 questions |
-| Questions scanned | 11,541 |
-| Wrong answers fixed | 630, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,197 |
-| Explanations improved | 9,420 |
+| Audited with a ledger | 276 (batches 1 to 276) |
+| Left | 75 GK files, 1,875 questions |
+| Questions scanned | 11,566 |
+| Wrong answers fixed | 635, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,201 |
+| Explanations improved | 9,445 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-4.json` |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-5.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,48 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 276, four questions whose answer was not in the options, and Luit Konwar
+
+set-4.json arrived with 23 of 25 failing on explanations plus one Bangla-digit explanation,
+and five factual problems. Four of them were the same shape: the stem named a work or a title
+that no page gives to the keyed person, so the question as written could not be answered from
+its own four options. Those four were rebuilt on a fact the person's page does state, with the
+answer text and its letter untouched.
+
+Luit Konwar is **Rudra Barua**, not Bhupen Hazarika: "He was conferred the title Luit Konwar
+in honour of his sterling work towards the development of music and cinema in Assam." Rudra
+Barua was not among the options, so Q10 now asks for "Bard of Brahmaputra", which is in
+Hazarika's own infobox beside Sudhakantha. Batch 274 used Sudhakantha, so this set uses the
+other name and the two sets do not repeat.
+
+Sahityacharya is not a title of Padmanath Gohain Baruah. Neither his English nor his Assamese
+page carries the word; the honours they give him are Rai Bahadur and Rai Saheb, and
+Sahityacharyya is a Sabha title held by others (Mahim Bora, 2007). The other three options are
+other people's titles, so Q2 now asks the first thing his page says: first president of the
+Asam Sahitya Sabha.
+
+Mor Desh is in no source for Ambikagiri. His page lists বীণা, তুমি, অনুভূতি, বেদনাৰ উল্কা,
+দেশেই ভগৱান and বন্দো কি ছন্দেৰে, and a search for মোৰ দেশ lands on Bhupen Hazarika's
+পাটকাইৰ ইপাৰে মোৰ দেশ. What the page does give is the Barpeta internment of 1907 to 1915 and
+the three collections written there, so Q5 rests on that.
+
+Aai is in no source for Bhubanmohan Baruah either; his page lists Puwoti tora, Mrita bihanga,
+Joya mohol, Ashanto prohor and Urmilar sokulu, all under the pen name Kanchan Baruah. Q9 now
+asks for the pen name and two of those novels.
+
+The fifth error was in an explanation only: Mahim Bora's Sahitya Akademi Award of 2001 was for
+the novel Edhani Mahir Hahi, not for Kesa Pator Kapani. The key was right.
+
+The pre-Shankari question and the Uttara Kanda question both needed the Assamese pages. The
+English Sankardev page says he "instructed Madhavdev to translate the last canto", while the
+same page's work list and as.wiki both give the Uttara Kanda to Sankardev ("শঙ্কৰদেৱে
+মাধৱদেৱক আদিকাণ্ড লিখিবলৈ দি নিজে উত্তৰাকাণ্ড লিখি উলিয়ায়"). When a page disagrees with
+itself, weigh the work list and the second language before moving a key.
+
+Two advisory hits are deliberate contrasts: the Bahi explanation names Orunodoi and the Bon
+Phul explanation names Sandhiyar Sur, each to say what the other option is. R11 allows a wrong
+option as an explicit contrast.
 
 ### Batch 275, two epithets that belong to someone else, and a novel set in the wrong war
 
