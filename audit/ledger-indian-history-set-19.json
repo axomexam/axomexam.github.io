@@ -1,0 +1,139 @@
+{
+ "batch": 323,
+ "file": "data/mock-test/gk/indian-history/set-19.json",
+ "subject": "Indian History - Socio-Religious Reform Movements",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 2,
+  "unsourced_claim": 1,
+  "wrong_figure": 1,
+  "structural": 0,
+  "over_claim": 2,
+  "duplicate_fact": 0,
+  "defects_total": 9,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 2,
+  "total_corrections": 9,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Reform movements. Two keys did not answer their own stems: Q8 (who moved the Theosophical Society to Adyar - the page credits Blavatsky and Olcott, not Annie Besant) and Q23 (the 1878 breakaway from the Brahmo Samaj of India was the Sadharan Brahmo Samaj of Sivanath Sastri, not Keshab). Q9's National Social Conference has no Wikipedia page at all. Q7 listed the same man twice (Allan Octavian Hume and A. O. Hume) and its founder claim is shared with Olcott. Q12 keyed 'Shudras and women' where the page says 'women, peasants, and Dalits'. Q17's explanation said 1887, the page says 1886. Q15 and Q24 printed their answers in the stem. All 25 explanations rewritten, and all 25 ledger quotes verify verbatim."
+ },
+ "defects": [
+  {
+   "q": 8,
+   "type": "wrong_key",
+   "detail": "stem asked who shifted the Theosophical Society headquarters to Adyar; the Theosophical Society page credits Blavatsky and Olcott around 1880, and Annie Besant only became president in 1907. Both Blavatsky and Olcott were options, so the question had no single answer. Stem now asks the 1907 presidency, which the Annie Besant page states."
+  },
+  {
+   "q": 23,
+   "type": "wrong_key",
+   "detail": "'Brahmo Samaj of India was later split, with a section led by which leader' - the breakaway of 1878 was the Sadharan Brahmo Samaj, led by Sivanath Sastri, who was not among the options. Stem now asks who led the Brahmo Samaj of India formed in 1866, which the Brahmo Samaj page states."
+  },
+  {
+   "q": 9,
+   "type": "unsourced_claim",
+   "detail": "'National Social Conference founded in 1887 by M. G. Ranade' - no Wikipedia article for the body and the Ranade page does not mention it. Stem now asks about Induprakash, which the Ranade page states."
+  },
+  {
+   "q": 7,
+   "type": "structural",
+   "detail": "options 1 and 3 named the same man, Allan Octavian Hume and A. O. Hume. Option 3 became Dayanand Saraswati, and the stem now names Olcott because the page credits both founders."
+  },
+  {
+   "q": 12,
+   "type": "wrong_figure",
+   "detail": "keyed option said 'Shudras and women'; the Satyashodhak Samaj page says 'Advocating the rights of women, peasants, and Dalits'. Option now reads 'Dalits and women'."
+  },
+  {
+   "q": 17,
+   "type": "over_claim",
+   "detail": "explanation dated the Dev Samaj to 1887; the page says 1886."
+  },
+  {
+   "q": 15,
+   "type": "over_claim",
+   "detail": "rule A - 'Aligarh' printed in the stem inside 'Aligarh Muslim University'."
+  },
+  {
+   "q": 24,
+   "type": "over_claim",
+   "detail": "rule A - 'Brahmo Samaj' printed in the stem inside 'Sadharan Brahmo Samaj'."
+  },
+  {
+   "q": 20,
+   "type": "language_fixes",
+   "detail": "stem now states the 1867 Keshub Chandra Sen visit that the Prarthana Samaj page records, instead of the unsupported 'influenced by the Brahmo Samaj' phrasing; explanation names both."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   8,
+   23
+  ],
+  "unsourced": [
+   9
+  ],
+  "corrected_explanations": [
+   17
+  ]
+ },
+ "structural": {
+  "duplicate_option_person": [
+   7
+  ],
+  "option_text": [
+   12
+  ],
+  "rule_a_stems": [
+   15,
+   24
+  ]
+ },
+ "language": {
+  "q": [
+   20
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=3 B=7 C=6 D=9",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 323,
+  "picked": [
+   3,
+   4,
+   9,
+   19,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 23,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-19.json",
+  "audit/ledger-indian-history-set-19.json",
+  "audit/report-batch-323.md"
+ ]
+}

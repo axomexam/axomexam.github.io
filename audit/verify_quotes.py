@@ -31,10 +31,12 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import wp
 
 
-def plain(text):
+def plain(text, keep_refs=False):
     """Strip the wiki markup that gets in the way of a substring test."""
-    text = re.sub(r'<ref[^>]*>.*?</ref>', ' ', text, flags=re.S)
-    text = re.sub(r'<ref[^>]*/>', ' ', text)
+    if not keep_refs:
+        text = re.sub(r'<ref[^>]*>.*?</ref>', ' ', text, flags=re.S)
+    if not keep_refs:
+        text = re.sub(r'<ref[^>]*/>', ' ', text)
     text = re.sub(r'<!--.*?-->', ' ', text, flags=re.S)
     text = text.replace('{{', ' ').replace('}}', ' ')
     text = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', text)
@@ -70,6 +72,7 @@ def check(url, quote):
     except Exception as exc:
         return 'ERR', f'{type(exc).__name__}: {exc}', []
     body = plain(raw)
+    body_raw = plain(raw, keep_refs=True)
     flat = re.sub(r'\[\[(?:[^\]|]*\|)?([^\]]*)\]\]', r'\1', quote)
     atoms = []
     for part in re.split(r'\s*\.\.\.\s*', flat):
@@ -77,7 +80,7 @@ def check(url, quote):
     frags = [f for f in (plain(p) for p in atoms) if len(f) > 3]
     if not frags:
         return 'ERR', 'quote empty after normalisation', []
-    missing = [f for f in frags if not fragment_ok(f, body)]
+    missing = [f for f in frags if not fragment_ok(f, body) and not fragment_ok(f, body_raw)]
     if not missing:
         return 'OK', '', []
     return ('PART' if len(missing) < len(frags) else 'MISS'), '', missing

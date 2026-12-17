@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 322 (batches 1 to 322) |
+| Audited with a ledger | 323 (batches 1 to 323) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 30 GK files, 750 questions |
-| Questions scanned | 12,716 |
-| Wrong answers fixed | 675, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,262 |
-| Explanations improved | 10,573 |
+| Left | 29 GK files, 725 questions |
+| Questions scanned | 12,741 |
+| Wrong answers fixed | 677, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,264 |
+| Explanations improved | 10,598 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-19.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-20.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,21 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 323, two keys that did not answer their own stems
+
+The reform-movements file, first one audited with the two new checkers. Q8 asked who moved the
+Theosophical Society to Adyar and keyed Annie Besant; the Theosophical Society page gives the move to
+"Blavatsky and Olcott" around 1880, and both were options, so the question had two right answers and
+the key was neither. The Besant page supports her 1907 presidency, so the stem now asks that. Q23
+asked who led the section produced when the "Brahmo Samaj of India" split and keyed Keshab; the 1878
+breakaway was the Sadharan Brahmo Samaj of Sivanath Sastri, who was not an option, so the stem now
+asks who led the 1866 body. Q9's National Social Conference has no Wikipedia page at all; the stem
+now asks about Induprakash, which the Ranade page states. Q7 offered "Allan Octavian Hume" and "A. O.
+Hume" as separate options - the crosscheck compares text, not people, so it passed. Q12 keyed
+"Shudras and women" where the page says "women, peasants, and Dalits", and Q17's explanation said
+1887 for the Dev Samaj where the page says 1886. Lesson: read the cited sentence against the stem,
+not just against the key; a key can be a true fact about the wrong question.
 
 ### Batch 322, the Doctrine of Lapse that was not used
 
