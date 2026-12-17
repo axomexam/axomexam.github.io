@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 220 (batches 1 to 232) |
-| Left | 1 file, 25 questions |
-| Questions scanned | 10,441 |
-| Wrong answers fixed | 535 |
-| Structural fixes (answer text did not match its option) | 3,141 |
-| Explanations improved | 8,320 |
-| Next file, alphabetically | `varman-dynasty.json` |
+| Audited with a ledger | 221 (batches 1 to 233) |
+| Left | 0 files, 0 questions |
+| Questions scanned | 10,491 |
+| Wrong answers fixed | 553 |
+| Structural fixes (answer text did not match its option) | 3,177 |
+| Explanations improved | 8,370 |
+| Next file, alphabetically | none, the corpus is finished |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 233, the last file, and the worst of the recent ones
+
+Fifty questions and eighteen wrong answers. The dynasty's king list in the
+Varman article settled the succession, but the file had built a lot on top of it
+that no article says: a golden age, a Gupta marriage alliance, Narayanavarman as
+a Vishnu devotee and a goddess devotee in two separate questions, a Nagaon
+copperplate, an administrative-system description and a Harsha biography detail.
+Six were flat errors: the Asvamedha performers, Mahasenagupta's name, two
+questions giving Bhaskaravarman a title the article gives to Mahendravarman, an
+inscription attributed to Pushyavarman who left none, and the dynasty's end,
+which the king list puts at Avantivarman rather than Bhaskaravarman.
+
+Two habits are worth keeping. A superlative in the stem, "the greatest king",
+"the golden age", is usually a claim the article never makes, so the stem should
+be rewritten around the sourced sentence instead. And a question naming an
+inscription, a plate or a seal must be checked against the article for that
+object, because the file's list of plates had two entries that do not exist.
 
 ### Batch 232, a constitutional file that held up
 

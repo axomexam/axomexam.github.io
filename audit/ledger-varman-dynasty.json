@@ -1,0 +1,56 @@
+{
+  "batch": 233,
+  "file": "data/content/gk/varman-dynasty.json",
+  "questions": 50,
+  "shape": "flat keys: question_en/as, answer_en/as, options_en/as, correct, explanation_en/as (answer must equal the correct option)",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (50/50 clean with advisory 0; all 50 failed at the start: 36 STRUCT.answer_as_ne_option, 42 EXPL.en_too_short, 37 EXPL.en_tautology, 35 EXPL.as_too_short, 10 EXPL.as_tautology)",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0 (Q30 first tripped rule A because its stem named Bhaskaravarman while the key was still on that option; the key was wrong and moved to Avantivarman)",
+  "positions": "answer_positions.py -> PASS twice (A 16/32%, B 10/20%, C 13/26%, D 11/22%, longest run 2) after four keys moved: Q21 3->2, Q30 1->0, Q33 1->0, Q41 1->0",
+  "removal": "no_removal.py -> PASS (50 questions, 200 options, none removed)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "Two superlatives were removed rather than checked. Q10 called Bhaskaravarman the greatest king and Q35 called the period a golden age; neither phrase is in any article, so both questions now ask for the sourced claim instead.",
+  "summary": {
+    "scanned": 50,
+    "wrong_found": 18,
+    "fixed": 50,
+    "already_correct": 32,
+    "removed": 0,
+    "factual_wrong": 18,
+    "structural_fixes": 50,
+    "question_level_fixes": 18,
+    "explanation_rewrites": 50,
+    "total_corrections": 68,
+    "language_fixes": 0,
+    "rebalanced": 4,
+    "note": "This was the worst file of the recent batches: 18 of 50 answers were wrong or rested on nothing. Six were plain factual errors, including the Asvamedha performers, Mahasenagupta's name, two questions crediting Bhaskaravarman with a title the article gives to Mahendravarman, an inscription attributed to Pushyavarman who left none, and the dynasty's end, which the king list dates to Avantivarman rather than Bhaskaravarman. Twelve more were claims no article makes: a golden age, a Gupta marriage alliance, Narayanavarman as a Vishnu and goddess devotee, a Nagaon copperplate, an administrative-system description, and a Harsha biography detail. Each was replaced with the sourced fact. The Assamese answer text also disagreed with its own option in 36 questions."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Varman_dynasty - 'The Varman dynasty (350-650) was the first historical dynasty of the Kamarupa kingdom'; 'It was established by Pushyavarman, a contemporary of Samudragupta'",
+    "https://en.wikipedia.org/wiki/Varman_dynasty - king list rows: 1 Pushyavarman 350-374; 2 Samudravarman 374-398, son, queen Dattadevi; 13 Bhaskaravarman 600-650; 14 Avantivarman 650-655",
+    "https://en.wikipedia.org/wiki/Varman_dynasty - 'the earlier Varmans were subordinates of the Gupta Empire'; '| capital = Pragjyotishpura'; '| title_leader = Maharajadhiraja'",
+    "https://en.wikipedia.org/wiki/Varman_dynasty - 'till the sixth king, Mahendravarman, who established a rock temple and assumed the title of Maharajadhiraja (king-of-kings) in the last quarter of the fifth century'",
+    "https://en.wikipedia.org/wiki/Varman_dynasty - 'The resemblance between the names of Pushyavarman's son, Samudravarman, and daughter-in-law, DattadevI ... and those of Gupta emperor Samudragupta and his queen Dattadevl ... may not be accidental'",
+    "https://en.wikipedia.org/wiki/Varman_dynasty - 'there are indirect evidence of a king who ruled for a short period after Bhaskaravarman, but was ousted by Salasthamba'",
+    "https://en.wikipedia.org/wiki/Varman_dynasty - 'The dynastic line from Pushyavarman first appear in the 7th century, in Dubi and Nidhanpur copperplate inscriptions issued by Bhaskaravarman ... and not earlier in any inscription from his ancestors'",
+    "https://en.wikipedia.org/wiki/Pushyavarman - 'Samudra Gupta fought and defeated Samudravarman's son Balavarman, in connection with his performance of the Asvamedha sacrifice', as recounted in the Dubi plates",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'He restored Varman rule after his father, Susthitavarman, was defeated'; 'sent an envoy, Hangsavega, to Thaneswar to form an alliance'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'patronized Buddhism, although he was not a Buddhist himself'; 'A clay seal bearing his name was found at Nalanda'",
+    "https://en.wikipedia.org/wiki/Bhaskaravarman - 'After Shashanka killed Harshavardhana's brother and successor, Rajyavardhana'; '| succession = King of Kamarupa'",
+    "https://en.wikipedia.org/wiki/Nidhanpur_copperplate_inscription - 'a renewal of a land grant to Brahmins ... originally settled by the king's great-great-grandfather Bhutivarman'; 'more than two hundred vaidika brahmanas belonging to 56 gotras'",
+    "https://en.wikipedia.org/wiki/Dubi_copperplate_inscription - 'the inscriptions of a grant issued by Bhaskaravarman'",
+    "https://en.wikipedia.org/wiki/Narayanavarman - 'Ganapativarman was generous in his gifts while Narayanavarman was, like king Janaka, deeply versed in the knowledge of the self'",
+    "https://en.wikipedia.org/wiki/Kamarupa - 'covered the entire Brahmaputra Valley, parts of North Bengal, Bhutan and northern part of Bangladesh'; 'the traditional boundary of Kamarupa ... Karatoya River in the west'"
+  ],
+  "verification": {
+    "method": "The dynasty's king list was the backbone: every date and succession question was checked against its rows rather than against memory, and the two copperplate articles were used for the inscriptions.",
+    "unverified": 1,
+    "contested": 1,
+    "detail": "audit/report-batch-233.md",
+    "open_items": [
+      "Whether Avantivarman or Bhaskaravarman counts as the last Varman king is contested. The king list gives Avantivarman 650-655 on indirect evidence, so Q39 now asks for the last great ruler.",
+      "The Asvamedha performers among the later Varmans are stated vaguely in the article as a descendant of Bhutivarman performing two sacrifices; no question now depends on that identity.",
+      "Q24's Nagaon copperplate was removed rather than corrected, since no article mentions it. If a source turns up, the plate can return."
+    ]
+  }
+}
