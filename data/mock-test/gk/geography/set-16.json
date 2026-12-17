@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The crust is the outermost, thin solid layer of the Earth on which we live.",
-        "as": "ভূত্বক পৃথিৱীৰ আটাইতকৈ বাহিৰৰ, পাতল কঠিন স্তৰ, য'ত আমি বাস কৰোঁ।"
+        "en": "The crust is the outermost layer of rock, and the mantle, outer core and inner core lie beneath it, deeper and hotter.",
+        "as": "ভূত্বক পৃথিৱীৰ আটাইতকৈ বাহিৰৰ শিলৰ স্তৰ; ইয়াৰ তলত ক্ৰমে মেণ্টল, বাহ্যিক কেন্দ্ৰ আৰু অভ্যন্তৰীণ কেন্দ্ৰ আছে, যি গভীৰ আৰু উষ্ণ।"
       }
     },
     {
@@ -39,12 +39,12 @@
       },
       "options": [
         {
-          "en": "Seismology",
-          "as": "ভূকম্পবিজ্ঞান"
-        },
-        {
           "en": "Meteorology",
           "as": "বতৰাবিজ্ঞান"
+        },
+        {
+          "en": "Seismology",
+          "as": "ভূকম্পবিজ্ঞান"
         },
         {
           "en": "Geology",
@@ -55,10 +55,10 @@
           "as": "মৃত্তিকাবিজ্ঞান"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Seismology is the scientific study of earthquakes and seismic waves.",
-        "as": "ভূকম্পবিজ্ঞান হ'ল ভূমিকম্প আৰু ভূকম্পীয় তৰংগৰ বৈজ্ঞানিক অধ্যয়ন।"
+        "en": "Seismology studies earthquakes and the seismic waves they send through the Earth, which is how the interior is mapped.",
+        "as": "ভূকম্পবিজ্ঞানে ভূমিকম্প আৰু ইয়াৰ পৰা ওলোৱা ভূকম্পীয় তৰংগৰ অধ্যয়ন কৰে; এই তৰংগৰ দ্বাৰাই পৃথিৱীৰ ভিতৰভাগৰ মানচিত্ৰ অঁকা হয়।"
       }
     },
     {
@@ -68,26 +68,26 @@
       },
       "options": [
         {
-          "en": "Seismograph",
-          "as": "ভূকম্পলিপি যন্ত্ৰ"
+          "en": "Thermometer",
+          "as": "তাপমাপক"
         },
         {
           "en": "Barometer",
           "as": "বায়ুচাপ মাপক"
         },
         {
-          "en": "Thermometer",
-          "as": "তাপমাপক"
+          "en": "Seismograph",
+          "as": "ভূকম্পলিপি যন্ত্ৰ"
         },
         {
           "en": "Hygrometer",
           "as": "আৰ্দ্ৰতা মাপক"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "A seismograph records the intensity and duration of earthquake waves.",
-        "as": "ভূকম্পলিপি যন্ত্ৰই ভূমিকম্পৰ তৰংগৰ তীব্ৰতা আৰু সময় লিপিবদ্ধ কৰে।"
+        "en": "A seismograph records the ground motion of an earthquake, and the trace it draws is called a seismogram.",
+        "as": "ভূকম্পলিপি যন্ত্ৰই ভূমিকম্পৰ সময়ত মাটিৰ কম্পন লিপিবদ্ধ কৰে; ইয়াৰ পৰা পোৱা লেখক ভূকম্পলিপি বোলা হয়।"
       }
     },
     {
@@ -97,8 +97,8 @@
       },
       "options": [
         {
-          "en": "Epicentre",
-          "as": "উপকেন্দ্ৰ"
+          "en": "Crater",
+          "as": "জ্বালামুখ"
         },
         {
           "en": "Focus",
@@ -109,14 +109,14 @@
           "as": "চ্যুতি"
         },
         {
-          "en": "Crater",
-          "as": "জ্বালামুখ"
+          "en": "Epicentre",
+          "as": "উপকেন্দ্ৰ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The epicentre is the point on the surface vertically above the earthquake's focus.",
-        "as": "উপকেন্দ্ৰ হ'ল ভূমিকম্পৰ কেন্দ্ৰৰ ঠিক ওপৰত পৃষ্ঠত থকা বিন্দু।"
+        "en": "The focus is where the rock actually breaks underground; the epicentre is the point on the surface straight above it.",
+        "as": "ভূমিকম্পৰ কেন্দ্ৰ হ'ল ভূগৰ্ভত শিল ভঙা ঠাই; উপকেন্দ্ৰ হ'ল তাৰ ঠিক ওপৰত, পৃথিৱীৰ পৃষ্ঠত অৱস্থিত বিন্দু।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Richter scale measures the magnitude (energy) of an earthquake.",
-        "as": "ৰিখটাৰ স্কেলে ভূমিকম্পৰ প্ৰাবল্য (শক্তি) জোখে।"
+        "en": "The Richter scale gives an earthquake's magnitude from the logarithm of the largest wave recorded on a seismograph.",
+        "as": "ৰিখটাৰ স্কেলে ভূকম্পলিপিত লিপিবদ্ধ আটাইতকৈ ডাঙৰ তৰংগৰ লগাৰিদমৰ পৰা ভূমিকম্পৰ প্ৰাবল্য নিৰ্ণয় কৰে বুলি কোৱা হয়।"
       }
     },
     {
@@ -155,12 +155,12 @@
       },
       "options": [
         {
-          "en": "Himalayas",
-          "as": "হিমালয়"
-        },
-        {
           "en": "Vindhya Range",
           "as": "বিন্ধ্য পৰ্বতমালা"
+        },
+        {
+          "en": "Himalayas",
+          "as": "হিমালয়"
         },
         {
           "en": "Aravalli Range",
@@ -171,10 +171,10 @@
           "as": "দাক্ষিণাত্য মালভূমি"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The Himalayas are young fold mountains formed by the collision of tectonic plates.",
-        "as": "হিমালয় ভূ-গাঠনিক প্লেটৰ সংঘৰ্ষত গঠিত নৱীন ভাঁজ পৰ্বত।"
+        "en": "The Himalayas rose when the Indian plate collided with the Eurasian plate, folding the crust along the line of contact.",
+        "as": "ভাৰতীয় প্লেট ইউৰেছিয়ান প্লেটৰ সৈতে সংঘৰ্ষ কৰি ভূত্বক ভাঁজ হোৱাৰ ফলত হিমালয়ৰ উত্থান ঘটিছে; সেয়ে ই ভাঁজ পৰ্বত।"
       }
     },
     {
@@ -184,26 +184,26 @@
       },
       "options": [
         {
-          "en": "Aravalli Range",
-          "as": "আৰাৱলী পৰ্বতমালা"
+          "en": "Vindhya Range",
+          "as": "বিন্ধ্য পৰ্বতমালা"
         },
         {
           "en": "Himalayas",
           "as": "হিমালয়"
         },
         {
-          "en": "Vindhya Range",
-          "as": "বিন্ধ্য পৰ্বতমালা"
+          "en": "Aravalli Range",
+          "as": "আৰাৱলী পৰ্বতমালা"
         },
         {
           "en": "Satpura Range",
           "as": "সৎপুৰা পৰ্বতমালা"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The Aravalli Range is the oldest fold mountain range in India.",
-        "as": "আৰাৱলী পৰ্বতমালা ভাৰতৰ আটাইতকৈ পুৰণি ভাঁজ পৰ্বতমালা।"
+        "en": "The Aravalli is the oldest fold-mountain belt in India, dating back to the Paleoproterozoic era.",
+        "as": "আৰাৱলী ভাৰতৰ আটাইতকৈ পুৰণি ভাঁজ পৰ্বতমালা; ইয়াৰ সৃষ্টি পেলিঅ'প্ৰ'টেৰ'জ'ইক যুগৰ পৰা হৈছে।"
       }
     },
     {
@@ -213,8 +213,8 @@
       },
       "options": [
         {
-          "en": "Dormant volcano",
-          "as": "সুপ্ত আগ্নেয়গিৰি"
+          "en": "Shield volcano",
+          "as": "ঢাল আগ্নেয়গিৰি"
         },
         {
           "en": "Active volcano",
@@ -225,14 +225,14 @@
           "as": "বিলুপ্ত আগ্নেয়গিৰি"
         },
         {
-          "en": "Shield volcano",
-          "as": "ঢাল আগ্নেয়গিৰি"
+          "en": "Dormant volcano",
+          "as": "সুপ্ত আগ্নেয়গিৰি"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A dormant (sleeping) volcano has not erupted recently but is not extinct.",
-        "as": "সুপ্ত আগ্নেয়গিৰি শেহতীয়াকৈ উৎপাত হোৱা নাই কিন্তু বিলুপ্ত নহয়।"
+        "en": "A dormant volcano is one that has not erupted for a long time but is not yet extinct and may wake again.",
+        "as": "সুপ্ত আগ্নেয়গিৰি বহু দিন ধৰি অগ্ন্যুৎপাত নকৰা কিন্তু সম্পূৰ্ণ বিলুপ্ত নোহোৱা, পুনৰ জাগিব পৰা আগ্নেয়গিৰি।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Ring of Fire is a horseshoe-shaped belt around the Pacific Ocean with intense seismic activity.",
-        "as": "ৰিং অৱ ফায়াৰ প্ৰশান্ত মহাসাগৰৰ চাৰিওফালে ঘোঁৰাৰ নাল আকৃতিৰ এখন বেল্ট, য'ত তীব্ৰ ভূকম্পীয় কাৰ্যকলাপ ঘটে।"
+        "en": "The Ring of Fire is a horseshoe-shaped belt of trenches and volcanoes around the Pacific Ocean, where many quakes strike.",
+        "as": "ৰিং অৱ ফায়াৰ প্ৰশান্ত মহাসাগৰৰ চাৰিওফালে অশ্বখুৰাকৃতিৰ খাদ আৰু আগ্নেয়গিৰিৰ বেল্ট; ইয়াতেই বহু ভূমিকম্প হয়।"
       }
     },
     {
@@ -271,12 +271,12 @@
       },
       "options": [
         {
-          "en": "Plate tectonics",
-          "as": "প্লেট টেকটনিকছ"
-        },
-        {
           "en": "Big Bang theory",
           "as": "মহা বিস্ফোৰণ তত্ত্ব"
+        },
+        {
+          "en": "Plate tectonics",
+          "as": "প্লেট টেকটনিকছ"
         },
         {
           "en": "Theory of evolution",
@@ -287,10 +287,10 @@
           "as": "সেউজগৃহ তত্ত্ব"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Plate tectonics explains the movement of the Earth's lithospheric plates and continental drift.",
-        "as": "প্লেট টেকটনিকে পৃথিৱীৰ লিথ'স্ফিয়াৰিক প্লেটৰ গতি আৰু মহাদেশীয় প্ৰবাহ ব্যাখ্যা কৰে।"
+        "en": "Plate tectonics treats the lithosphere as plates that move, carrying the continents with them over the mantle.",
+        "as": "প্লেট টেকটনিকে পৃথিৱীৰ লিথ'স্ফিয়াৰক চলনশীল প্লেট হিচাপে গণ্য কৰে; এই প্লেটবোৰৰ লগতে মহাদেশসমূহো মেণ্টলৰ ওপৰেৰে গতি কৰে।"
       }
     },
     {
@@ -300,26 +300,26 @@
       },
       "options": [
         {
-          "en": "Stratosphere",
-          "as": "ষ্ট্ৰেট'স্ফিয়াৰ"
+          "en": "Mesosphere",
+          "as": "মেছ'স্ফিয়াৰ"
         },
         {
           "en": "Troposphere",
           "as": "ট্ৰ'প'স্ফিয়াৰ"
         },
         {
-          "en": "Mesosphere",
-          "as": "মেছ'স্ফিয়াৰ"
+          "en": "Stratosphere",
+          "as": "ষ্ট্ৰেট'স্ফিয়াৰ"
         },
         {
           "en": "Thermosphere",
           "as": "থাৰ্ম'স্ফিয়াৰ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The ozone layer lies in the stratosphere and absorbs harmful ultraviolet radiation.",
-        "as": "অ'জ'ন স্তৰ ষ্ট্ৰেট'স্ফিয়াৰত অৱস্থিত আৰু ক্ষতিকাৰক অতি-বেঙুনীয় ৰশ্মি শোষণ কৰে।"
+        "en": "The ozone layer sits in the stratosphere, where it absorbs the harmful ultraviolet light coming from the Sun.",
+        "as": "অ'জ'ন স্তৰ ষ্ট্ৰেট'স্ফিয়াৰত অৱস্থিত; তাতেই সূৰ্যৰ পৰা অহা ক্ষতিকাৰক অতি-বেঙুনীয়া ৰশ্মি শোষিত হৈ জীৱক ৰক্ষা কৰে।"
       }
     },
     {
@@ -329,8 +329,8 @@
       },
       "options": [
         {
-          "en": "Troposphere",
-          "as": "ট্ৰ'প'স্ফিয়াৰ"
+          "en": "Exosphere",
+          "as": "এক্স'স্ফিয়াৰ"
         },
         {
           "en": "Stratosphere",
@@ -341,25 +341,25 @@
           "as": "মেছ'স্ফিয়াৰ"
         },
         {
-          "en": "Exosphere",
-          "as": "এক্স'স্ফিয়াৰ"
+          "en": "Troposphere",
+          "as": "ট্ৰ'প'স্ফিয়াৰ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The troposphere, the lowest layer, contains most of the water vapour and weather.",
-        "as": "সৰ্বনিম্ন স্তৰ ট্ৰ'প'স্ফিয়াৰত বেছিভাগ জলীয় বাষ্প আৰু বতৰ থাকে।"
+        "en": "The troposphere holds nearly all the water vapour and is where most weather phenomena occur, from clouds to storms.",
+        "as": "ট্ৰ'প'স্ফিয়াৰত প্ৰায় গোটেই জলীয় বাষ্প থাকে; ডাৱৰৰ পৰা ধুমুহালৈকে বতৰৰ বেছিভাগ পৰিঘটনা এই স্তৰতেই ঘটে।"
       }
     },
     {
       "q": {
-        "en": "Which of the following is NOT a type of rock?",
-        "as": "তলৰ কোনটো শিলৰ প্ৰকাৰ নহয়?"
+        "en": "Which of these is a type of soil rather than a type of rock?",
+        "as": "এইবোৰৰ কোনটো শিলৰ প্ৰকাৰ নহয়, মাটিৰ প্ৰকাৰ?"
       },
       "options": [
         {
-          "en": "Sedimentary",
-          "as": "পলসুৱা"
+          "en": "Alluvial",
+          "as": "পলসুৱা মাটি"
         },
         {
           "en": "Igneous",
@@ -370,14 +370,14 @@
           "as": "ৰূপান্তৰিত"
         },
         {
-          "en": "Alluvial",
-          "as": "পলসুৱা মাটি"
+          "en": "Sedimentary",
+          "as": "অৱক্ষেপিত"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The three rock types are igneous, sedimentary and metamorphic; alluvial refers to soil.",
-        "as": "শিলৰ তিনি প্ৰকাৰ হ'ল আগ্নেয়, পলসুৱা আৰু ৰূপান্তৰিত; পলসুৱা মাটিক বুজায়।"
+        "en": "Alluvial describes soil laid down by rivers; the three rock types are igneous, sedimentary and metamorphic.",
+        "as": "পলসুৱা মাটি নদীয়ে জমা কৰা মাটি, শিল নহয়; শিলৰ তিনিটা প্ৰকাৰ হ'ল আগ্নেয়, অৱক্ষেপিত আৰু ৰূপান্তৰিত।"
       }
     },
     {
@@ -387,12 +387,12 @@
       },
       "options": [
         {
-          "en": "Igneous",
-          "as": "আগ্নেয়"
+          "en": "Sedimentary",
+          "as": "অৱক্ষেপিত"
         },
         {
-          "en": "Sedimentary",
-          "as": "পলসুৱা"
+          "en": "Igneous",
+          "as": "আগ্নেয়"
         },
         {
           "en": "Metamorphic",
@@ -403,39 +403,39 @@
           "as": "জৈৱিক"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Igneous rocks form when magma or lava cools and solidifies.",
-        "as": "মেগমা বা লাভা ঠাণ্ডা হৈ কঠিন হ'লে আগ্নেয় শিল গঠন হয়।"
+        "en": "Igneous rock forms when magma or lava cools and solidifies underground or at the surface, as in basalt and granite.",
+        "as": "মেগমা বা লাভা ঠাণ্ড হৈ কঠিন হোৱাৰ পৰা আগ্নেয় শিল গঠন হয়; এই শিল ভূগৰ্ভত বা পৃষ্ঠত গঠন হ'ব পাৰে, যেনে বেছাল্ট।"
       }
     },
     {
       "q": {
-        "en": "A cyclone in the Bay of Bengal is called a:",
-        "as": "বংগোপসাগৰত সৃষ্ট ঘূৰ্ণীবতাহক কি বোলা হয়?"
+        "en": "A storm of the kind called a hurricane in the Atlantic is called what in the Bay of Bengal?",
+        "as": "আটলাণ্টিকত হাৰিকেন বুলি কোৱা ধৰণৰ ধুমুহাক বংগোপসাগৰত কি বোলা হয়?"
       },
       "options": [
         {
-          "en": "Cyclone",
-          "as": "ঘূৰ্ণীবতাহ"
+          "en": "Hurricane",
+          "as": "হাৰিকেন"
         },
         {
           "en": "Typhoon",
           "as": "টাইফুন"
         },
         {
-          "en": "Hurricane",
-          "as": "হাৰিকেন"
+          "en": "Cyclone",
+          "as": "ঘূৰ্ণীবতাহ"
         },
         {
           "en": "Tornado",
           "as": "টৰ্নেড'"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Tropical cyclones in the Bay of Bengal and Arabian Sea are called cyclones.",
-        "as": "বংগোপসাগৰ আৰু আৰব সাগৰত সৃষ্ট ক্ৰান্তীয় ঘূৰ্ণীবতাহক ঘূৰ্ণীবতাহ বোলা হয়।"
+        "en": "In the Indian Ocean such storms are called cyclones, while the same system is a typhoon in the north-western Pacific.",
+        "as": "ভাৰত মহাসাগৰত এনে ধুমুহাক ঘূৰ্ণীবতাহ বোলা হয়; একেই ধৰণৰ ধুমুহাক উত্তৰ-পশ্চিম প্ৰশান্ত মহাসাগৰত টাইফুন বোলে।"
       }
     },
     {
@@ -445,8 +445,8 @@
       },
       "options": [
         {
-          "en": "Underwater earthquakes",
-          "as": "সমুদ্ৰতলৰ ভূমিকম্প"
+          "en": "Tidal changes",
+          "as": "জোৱাৰৰ পৰিবৰ্তন"
         },
         {
           "en": "Heavy rainfall",
@@ -457,14 +457,14 @@
           "as": "প্ৰবল বতাহ"
         },
         {
-          "en": "Tidal changes",
-          "as": "জোৱাৰৰ পৰিবৰ্তন"
+          "en": "Underwater earthquakes",
+          "as": "সমুদ্ৰতলৰ ভূমিকম্প"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Tsunamis are most commonly triggered by underwater earthquakes, and sometimes by volcanic eruptions.",
-        "as": "চুনামি সাধাৰণতে সমুদ্ৰতলৰ ভূমিকম্পৰ দ্বাৰা আৰু কেতিয়াবা আগ্নেয়গিৰিৰ উৎপাতৰ দ্বাৰা সৃষ্টি হয়।"
+        "en": "Most tsunamis are caused by submarine earthquakes that dislocate the ocean floor and push the water up.",
+        "as": "বেছিভাগ চুনামি সমুদ্ৰতলৰ ভূমিকম্পৰ পৰা হয়; সাগৰৰ তলিৰ স্থানচ্যুতিয়ে পানী ওপৰলৈ ঠেলি দিয়াৰ ফলত ইয়াৰ সৃষ্টি হয়।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Ring of Fire is characterised by frequent earthquakes and volcanic eruptions along plate boundaries.",
-        "as": "ৰিং অৱ ফায়াৰ প্লেট সীমাৰ কাষেৰে ঘন ঘন ভূমিকম্প আৰু আগ্নেয়গিৰিৰ উৎপাতৰ দ্বাৰা চিহ্নিত।"
+        "en": "The Ring of Fire is defined by frequent earthquakes and volcanic eruptions along the plate margins that ring the Pacific.",
+        "as": "ৰিং অৱ ফায়াৰ প্ৰশান্ত মহাসাগৰক আগুৰি থকা প্লেট সীমাৰ ঘন ঘন ভূমিকম্প আৰু আগ্নেয়গিৰিৰ উৎপাতৰ বাবেই জনাজাত।"
       }
     },
     {
@@ -503,12 +503,12 @@
       },
       "options": [
         {
-          "en": "Delta",
-          "as": "বদ্বীপ"
-        },
-        {
           "en": "Cirque",
           "as": "চিৰ্ক"
+        },
+        {
+          "en": "Delta",
+          "as": "বদ্বীপ"
         },
         {
           "en": "Dune",
@@ -519,39 +519,39 @@
           "as": "মৰেইন"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A delta is formed by the deposition of sediments at a river's mouth; cirques and moraines are glacial, dunes are aeolian.",
-        "as": "বদ্বীপ নদীৰ মুখত পলসুৱা সঞ্চয়ৰ দ্বাৰা গঠিত হয়; চিৰ্ক আৰু মৰেইন হিমবাহীয়, বালিৰ টিলা বায়ুজনিত।"
+        "en": "A delta is silt dropped where a river slows at its mouth; cirques and moraines are glacial and dunes are wind-made.",
+        "as": "নদীৰ মুখত গতি লেহেমীয়া হ'লে পলি জমা হৈ বদ্বীপ গঢ়ে; চিৰ্ক আৰু মৰেইন হিমবাহৰ, বালিৰ টিলা বতাহৰ সৃষ্টি।"
       }
     },
     {
       "q": {
-        "en": "Sand dunes are formed by the action of:",
-        "as": "বালিৰ টিলা কাৰ ক্ৰিয়াৰ দ্বাৰা গঠিত হয়?"
+        "en": "Desert sand dunes are formed by the action of:",
+        "as": "মৰুভূমিৰ বালিৰ টিলা কাৰ ক্ৰিয়াৰ দ্বাৰা গঠিত হয়?"
       },
       "options": [
         {
-          "en": "Wind",
-          "as": "বতাহ"
+          "en": "Glaciers",
+          "as": "হিমবাহ"
         },
         {
           "en": "Rivers",
           "as": "নদী"
         },
         {
-          "en": "Glaciers",
-          "as": "হিমবাহ"
+          "en": "Wind",
+          "as": "বতাহ"
         },
         {
           "en": "Waves",
           "as": "ঢৌ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Sand dunes are formed by wind deposition in desert and coastal areas.",
-        "as": "মৰুভূমি আৰু উপকূলীয় অঞ্চলত বতাহৰ সঞ্চয়ৰ দ্বাৰা বালিৰ টিলা গঠিত হয়।"
+        "en": "Sand dunes are heaps of loose sand piled up by the wind, common in deserts and on some exposed coasts.",
+        "as": "মৰেইন হ'ল হিমবাহে এৰি যোৱা শিল-মাটিৰ আৱৰ্জনা; হিমবাহ গলি যোৱাৰ পিছত এই ঢিপিবোৰ তাৰ কাষত বা আগত ৰৈ যায় আৰু ভূমিৰূপ ৰচে।"
       }
     },
     {
@@ -561,8 +561,8 @@
       },
       "options": [
         {
-          "en": "Moraine",
-          "as": "মৰেইন"
+          "en": "Dune",
+          "as": "বালিৰ টিলা"
         },
         {
           "en": "Delta",
@@ -573,14 +573,14 @@
           "as": "নদীৰ বেঁকা"
         },
         {
-          "en": "Dune",
-          "as": "বালিৰ টিলা"
+          "en": "Moraine",
+          "as": "মৰেইন"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A moraine is an accumulation of glacial debris; deltas and meanders are fluvial, dunes are aeolian.",
-        "as": "মৰেইন হ'ল হিমবাহীয় ধ্বংসাৱশেষৰ সঞ্চয়; বদ্বীপ আৰু নদীৰ বেঁকা নদীজনিত, বালিৰ টিলা বায়ুজনিত।"
+        "en": "A moraine is the debris a glacier leaves behind, piled up along its sides or heaped at the snout of the ice.",
+        "as": "মৰেইন হিমবাহৰ ক্ৰিয়াৰ পৰা সৃষ্টি হোৱা আৱৰ্জনাৰ ঢিপি; হিমবাহ গলি যোৱাৰ পিছত এইবোৰ তাৰ কাষত বা আগত ৰৈ যায়।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Jog Falls, one of India's highest waterfalls, is on the Sharavathi river in Karnataka.",
-        "as": "ভাৰতৰ আটাইতকৈ ওখ জলপ্ৰপাতসমূহৰ এটা জোগ জলপ্ৰপাত কৰ্ণাটকৰ শৰাৱতী নদীত অৱস্থিত।"
+        "en": "Jog Falls on the Sharavathi in Karnataka drops in four streams named Raja, Rani, Roarer and Rocket, in the Western Ghats.",
+        "as": "কৰ্ণাটকৰ পশ্চিম ঘাটত শৰাৱতী নদীৰ জোগ জলপ্ৰপাতে ৰাজা, ৰাণী, ৰোৰাৰ আৰু ৰকেট নামৰ চাৰিটা ধাৰাত নামি যায়।"
       }
     },
     {
@@ -619,12 +619,12 @@
       },
       "options": [
         {
-          "en": "Western Ghats",
-          "as": "পশ্চিমঘাট"
-        },
-        {
           "en": "Thar Desert",
           "as": "থাৰ মৰুভূমি"
+        },
+        {
+          "en": "Western Ghats",
+          "as": "পশ্চিমঘাট"
         },
         {
           "en": "Gangetic plain",
@@ -635,10 +635,10 @@
           "as": "দাক্ষিণাত্য মালভূমি"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The Western Ghats and the Eastern Himalayas are biodiversity hotspots in India.",
-        "as": "পশ্চিমঘাট আৰু পূব হিমালয় ভাৰতৰ জৈৱ-বৈচিত্ৰ্যৰ হটস্পট।"
+        "en": "The Western Ghats and Sri Lanka form one biodiversity hotspot on the conservation list, and the Himalaya another.",
+        "as": "পশ্চিমঘাট আৰু শ্ৰীলংকা একেলগে এখন জৈৱ-বৈচিত্ৰ্যৰ হটস্পট বুলি তালিকাভুক্ত; হিমালয় অঞ্চল ভাৰতৰ আন এখন হটস্পট।"
       }
     },
     {
@@ -648,26 +648,26 @@
       },
       "options": [
         {
-          "en": "Wind speed",
-          "as": "বতাহৰ গতি"
+          "en": "Rainfall",
+          "as": "বৰষুণ"
         },
         {
           "en": "Earthquake",
           "as": "ভূমিকম্প"
         },
         {
-          "en": "Rainfall",
-          "as": "বৰষুণ"
+          "en": "Wind speed",
+          "as": "বতাহৰ গতি"
         },
         {
           "en": "Humidity",
           "as": "আৰ্দ্ৰতা"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The Beaufort scale measures wind speed based on observable effects.",
-        "as": "বিউফৰ্ট স্কেলে পৰ্যবেক্ষণযোগ্য প্ৰভাৱৰ ভিত্তিত বতাহৰ গতি জোখে।"
+        "en": "The Beaufort scale runs from calm to hurricane force, describing wind speed by what it does at sea and on land.",
+        "as": "বিউফৰ্ট স্কেল শান্ত অৱস্থাৰ পৰা হাৰিকেন পৰ্যন্ত; সাগৰ আৰু মাটিত বতাহে কৰা কাৰ্যৰ দ্বাৰা গতি নিৰ্ণয় কৰা হয়।"
       }
     },
     {
@@ -677,8 +677,8 @@
       },
       "options": [
         {
-          "en": "Rotation of the Earth",
-          "as": "পৃথিৱীৰ ঘূৰ্ণন"
+          "en": "Movement of the Moon",
+          "as": "চন্দ্ৰৰ গতি"
         },
         {
           "en": "Revolution of the Earth",
@@ -689,14 +689,14 @@
           "as": "পৃথিৱীৰ অক্ষৰ হাল"
         },
         {
-          "en": "Movement of the Moon",
-          "as": "চন্দ্ৰৰ গতি"
+          "en": "Rotation of the Earth",
+          "as": "পৃথিৱীৰ ঘূৰ্ণন"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The rotation of the Earth on its axis causes day and night.",
-        "as": "পৃথিৱীয়ে নিজৰ অক্ষত ঘূৰ্ণন কৰাৰ বাবে দিন আৰু ৰাতি হয়।"
+        "en": "The Earth turns once on its axis in about 24 hours, and each place swings through daylight and darkness as it does.",
+        "as": "পৃথিৱীয়ে নিজৰ অক্ষত প্ৰায় 24 ঘণ্টাত এবাৰ ঘূৰে; এই ঘূৰ্ণনৰ ফলতেই প্ৰতিখন ঠাইত দিন আৰু ৰাতি হয়।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Mohs scale measures the relative hardness of minerals, from talc (1) to diamond (10).",
-        "as": "ম'হছ স্কেলে খনিজৰ তুলনামূলক কাঠিন্য জোখে; টেল্ক (1)ৰ পৰা হীৰা (10)লৈ।"
+        "en": "The Mohs scale ranks ten minerals by hardness, running from talc at 1 to diamond at 10 at the top.",
+        "as": "ম'হছ স্কেলে দহটা খনিজ কাঠিন্য অনুসৰি ৰাখে — টাল্ক 1 ৰ পৰা আটাইতকৈ কঠিন ডায়মণ্ড 10 লৈকে।"
       }
     }
   ]

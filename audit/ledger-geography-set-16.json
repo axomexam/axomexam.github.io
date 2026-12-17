@@ -1,0 +1,108 @@
+{
+  "batch": 308,
+  "file": "data/mock-test/gk/geography/set-16.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-17",
+  "mode": "strict",
+  "summary": {
+    "scanned": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 2,
+    "contested": 1,
+    "language": 1,
+    "duplicate_fact": 0,
+    "defects_total": 3,
+    "single_source": 0,
+    "no_source_found": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 2,
+    "total_corrections": 3,
+    "explanation_rewrites": 25,
+    "language_fixes": 1,
+    "rebalanced": 25,
+    "blind_reaudit": "5/5 PASS",
+    "note": "Strict mode. No wrong key. Two structural defects (negative stem, answer in stem) and one ambiguity."
+  },
+  "defects": [
+    {
+      "q": 13,
+      "kind": "structural",
+      "detail": "negative stem 'NOT a type of rock' -> 'a type of soil rather than a type of rock'; Assamese option text also de-duplicated (Sedimentary পলসুৱা -> অৱক্ষেপিত)"
+    },
+    {
+      "q": 15,
+      "kind": "structural",
+      "detail": "'A cyclone in the Bay of Bengal is called a:' printed its own answer; now names the Atlantic hurricane"
+    },
+    {
+      "q": 19,
+      "kind": "contested",
+      "detail": "the Dune article allows water-driven dunes, so 'Waves' was arguable; stem now says 'Desert sand dunes'"
+    }
+  ],
+  "factual": [],
+  "structural": [
+    {
+      "q": 13
+    },
+    {
+      "q": 15
+    }
+  ],
+  "language": [
+    {
+      "q": 13,
+      "detail": "Assamese for Sedimentary corrected"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0,
+    "note": "before the fixes: E1 (Q13), A1 (Q15)"
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "dup_answers": "no duplicate entry for this file",
+  "superlatives": "no superlative question flagged in this file",
+  "verified_file": "audit/verified-geography-set-16.json",
+  "report": "audit/report-batch-308.md",
+  "notes": [
+    "Sixth strict-mode batch and the first where crosscheck caught two of the three defects before reading.",
+    "Q13's Assamese had 'Sedimentary' and 'Alluvial' both as পলসুৱা — an English-side check alone would have missed it.",
+    "Blind re-audit seed 308: Q5, Q6, Q12, Q13, Q17 — 5/5 matched."
+  ]
+}
