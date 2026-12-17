@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 317 (batches 1 to 317) |
+| Audited with a ledger | 318 (batches 1 to 318) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 35 GK files, 875 questions |
-| Questions scanned | 12,591 |
+| Left | 34 GK files, 850 questions |
+| Questions scanned | 12,616 |
 | Wrong answers fixed | 673, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,260 |
-| Explanations improved | 10,448 |
+| Explanations improved | 10,473 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-14.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-15.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,32 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 318, the Gupta era that may not have begun then
+
+set-14 (Gupta age, Harsha, early South India) had no wrong key and five over-claims, all of them phrases
+an exam book prints without blinking.
+
+Q1 said Chandragupta I "began the Gupta Era". His page says the Maharajadhiraja title "has led to
+suggestions that he founded the Gupta calendar era ... However, this is merely an assumption, and the
+identity of the founder of the Gupta era is not certain", with Sircar and Majumdar putting the era at
+Samudragupta's coronation instead. The stem now says the title has led several historians to date the
+era from 319-320.
+
+Q5 and Q8 leaned on the Navaratnas of Chandragupta II's court, and the Varahamihira page - one of the
+supposed gems - calls them "purported" and notes Kalidasa was "much older". Both stems now ask the
+work or the author directly.
+
+Q11 was the batch 309 Q3 trap in reverse: "last important ruler" was broad enough to invite Vishnugupta,
+the actual last ruler, who sits in the options. The Skandagupta page says "generally considered the last
+of the great Gupta Emperors", and that is now the stem.
+
+Q16 said Pulakeshin I "founded" the Badami Chalukyas; his page says "the first sovereign ruler", the
+family being Kadamba subordinates until 543.
+
+Blind re-audit seed 318: 5/5 (Q1, Q12, Q14, Q20, Q22). Positions unchanged A7 B6 C6 D6, no key moved.
+The Assamese digit gate bit once - "১৬ নম্বৰ গুহা" - and was rewritten with ASCII 16, as was an English
+"poet-saints" that had slipped into an Assamese explanation.
 
 ### Batch 317, the epics that are not Sangam age
 
