@@ -7636,3 +7636,19 @@ bad = [f for f in files
 print(len(files), 'checked,', len(bad), 'failing')
 EOF
 ```
+
+### The seventh check: nothing was undone
+
+A gate passes a wrong answer as easily as a right one, so a later batch can undo
+an earlier correction and no check will notice. `audit/flip_check.py` walks every
+commit that touched a file and reports any question whose key or answer returned
+to an earlier value.
+
+```bash
+python3 audit/flip_check.py                                   # whole corpus
+python3 audit/flip_check.py --file <path> --trail             # every change, oldest first
+```
+
+The tool was tested against a synthetic history that changes an answer and then
+changes it back, which it reports, and against the corpus, where it reports 0.
+Run it before a handoff and after any batch that touches a file already audited.
