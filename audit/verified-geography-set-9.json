@@ -1,0 +1,232 @@
+{
+  "batch": 301,
+  "file": "data/mock-test/gk/geography/set-9.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Geography: minerals, ports, dams, refineries and industrial nicknames. One wrong answer (the container port), five stems moved to reserve shares where no state ranking exists, all 25 keys at A redistributed, all 25 explanations rewritten.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 6,
+    "contested": 2
+  },
+  "corrected": [
+    {
+      "q": 12,
+      "was": "'Which is the largest container port of India?' keyed to Jawaharlal Nehru Port (JNPT)",
+      "now": "same stem, option D replaced with Mundra Port (Gujarat)",
+      "answer": "Mundra Port",
+      "source": "https://en.wikipedia.org/wiki/Jawaharlal_Nehru_Port",
+      "quote": "The port was established on 26 May 1989 and became the second largest and premier container handling port in India",
+      "reason": "The JNPT article itself says second, citing a report headed 'Mundra pips JNPT to become India's biggest container port', and List of ports in India calls Mundra the largest container port by volume. Mundra took Kochi's slot so JNPT stays in the options as the true second."
+    },
+    {
+      "q": 0,
+      "was": "'Which state has the largest coal reserves in India?' keyed to Jharkhand",
+      "now": "'Which state holds about 40 per cent of India's mineral reserves?' keyed to Jharkhand",
+      "answer": "Jharkhand",
+      "source": "https://en.wikipedia.org/wiki/Jharkhand",
+      "quote": "although it contains 40% of India's mineral reserves it has some of India's poorest people",
+      "reason": "Coal in India says only that Jharkhand, Odisha and Chhattisgarh together hold almost 70% of reserves, with no single leader. The 40% figure is stated for Jharkhand alone."
+    },
+    {
+      "q": 1,
+      "was": "'Which state is the largest producer of iron ore in India?' keyed to Odisha",
+      "now": "'Which state holds about a quarter of India's iron ore?' keyed to Odisha",
+      "answer": "Odisha",
+      "source": "https://en.wikipedia.org/wiki/Odisha",
+      "quote": "It contains a fifth of India's coal, a quarter of its iron ore, a third of its bauxite reserves and most of the chromite.",
+      "reason": "No page ranks states by iron ore production; the reserve share is stated and is the largest of any state."
+    },
+    {
+      "q": 2,
+      "was": "'Which state is the largest producer of bauxite in India?' keyed to Odisha",
+      "now": "'Which state holds about a third of India's bauxite reserves?' keyed to Odisha",
+      "answer": "Odisha",
+      "source": "https://en.wikipedia.org/wiki/Odisha",
+      "quote": "a third of its bauxite reserves",
+      "reason": "Same sentence as Q2's source; the production ranking itself is not stated anywhere."
+    },
+    {
+      "q": 3,
+      "was": "'Which state is the largest producer of manganese ore in India?' keyed to Madhya Pradesh",
+      "now": "'Which state has the largest reserves of diamond and copper in India?' keyed to Madhya Pradesh",
+      "answer": "Madhya Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Madhya_Pradesh",
+      "quote": "The state has the largest reserves of diamond and copper in India.",
+      "reason": "Manganese is produced mainly by MOIL, whose mines straddle Maharashtra and Madhya Pradesh, and no page ranks the states; the diamond and copper lead is stated outright."
+    },
+    {
+      "q": 20,
+      "was": "'Which mineral is called black gold?' keyed to Petroleum",
+      "now": "'Which raw material is refined into petrol, diesel and kerosene?' keyed to Petroleum",
+      "answer": "Petroleum",
+      "source": "https://en.wikipedia.org/wiki/Oil_refinery",
+      "quote": "An oil refinery or petroleum refinery is an industrial plant that turns petroleum (crude oil) into useful products. These include gasoline (petrol), diesel fuel ... kerosene",
+      "reason": "No article calls petroleum 'black gold' in a sentence, only in passing titles. The refining fact is stated plainly and keeps the same answer."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Jharkhand",
+      "source": "https://en.wikipedia.org/wiki/Jharkhand",
+      "note": "\"it contains 40% of India's mineral reserves\""
+    },
+    {
+      "q": 1,
+      "answer": "Odisha",
+      "source": "https://en.wikipedia.org/wiki/Odisha",
+      "note": "\"a quarter of its iron ore\""
+    },
+    {
+      "q": 2,
+      "answer": "Odisha",
+      "source": "https://en.wikipedia.org/wiki/Odisha",
+      "note": "\"a third of its bauxite reserves\""
+    },
+    {
+      "q": 3,
+      "answer": "Madhya Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Madhya_Pradesh",
+      "note": "\"The state has the largest reserves of diamond and copper in India\""
+    },
+    {
+      "q": 4,
+      "answer": "Assam",
+      "source": "https://en.wikipedia.org/wiki/Digboi",
+      "note": "\"first oil well was dug in 1866 ... the first oil well in Asia was drilled. The first refinery was started here as early as 1901\""
+    },
+    {
+      "q": 5,
+      "answer": "Gujarat",
+      "source": "https://en.wikipedia.org/wiki/Jamnagar_Refinery",
+      "note": "\"the world's largest refining complex with an aggregate refining capacity of 1.24 million barrels of oil per day\""
+    },
+    {
+      "q": 6,
+      "answer": "Sutlej",
+      "source": "https://en.wikipedia.org/wiki/Bhakra_Dam",
+      "note": "the dam stands on the Sutlej in Bilaspur, Himachal Pradesh"
+    },
+    {
+      "q": 7,
+      "answer": "Mahanadi",
+      "source": "https://en.wikipedia.org/wiki/Hirakud_Dam",
+      "note": "\"a composite earthen dam built across the Mahanadi River ... It is the longest earthen dam in the world\""
+    },
+    {
+      "q": 8,
+      "answer": "Jamshedpur",
+      "source": "https://en.wikipedia.org/wiki/Jamshedpur",
+      "note": "infobox nickname = 'Steel City of India'"
+    },
+    {
+      "q": 9,
+      "answer": "Ahmedabad",
+      "source": "https://en.wikipedia.org/wiki/Ahmedabad",
+      "note": "\"It is the second-largest producer of cotton in India, due to which it was known as the 'Manchester of India' along with Kanpur\""
+    },
+    {
+      "q": 10,
+      "answer": "Bengaluru",
+      "source": "https://en.wikipedia.org/wiki/Bengaluru",
+      "note": "infobox nicknames include \"Silicon Valley of India, IT Capital of India, Garden City of India\""
+    },
+    {
+      "q": 11,
+      "answer": "NH 44",
+      "source": "https://en.wikipedia.org/wiki/National_Highway_44_(India)",
+      "note": "\"is the longest in the country ... running over 4,112 km from Srinagar to Kanyakumari\""
+    },
+    {
+      "q": 12,
+      "answer": "Mundra Port (Gujarat)",
+      "source": "https://en.wikipedia.org/wiki/List_of_ports_in_India",
+      "note": "Mundra is the largest container port by volume; JNPT's own article says it is second"
+    },
+    {
+      "q": 13,
+      "answer": "Kolkata (Haldia)",
+      "source": "https://en.wikipedia.org/wiki/Kolkata_Port",
+      "note": "\"the only riverine major port in India\""
+    },
+    {
+      "q": 14,
+      "answer": "1853",
+      "source": "https://en.wikipedia.org/wiki/Rail_transport_in_India",
+      "note": "\"In 1853, the first passenger train on broad gauge ran for 34 km between Bombay and Thane\""
+    },
+    {
+      "q": 15,
+      "answer": "Crude oil and natural gas",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "\"Assam has petroleum, natural gas, coal, limestone and other minor minerals\""
+    },
+    {
+      "q": 16,
+      "answer": "Assam",
+      "source": "https://en.wikipedia.org/wiki/Numaligarh_Refinery",
+      "note": "\"Oil refinery in Assam, India\"; it stands at Golaghat"
+    },
+    {
+      "q": 17,
+      "answer": "Jamsetji Tata",
+      "source": "https://en.wikipedia.org/wiki/Tata_Steel",
+      "note": "infobox founder = Jamsetji Tata, Dorabji Tata; founded 1907 at Jamshedpur"
+    },
+    {
+      "q": 18,
+      "answer": "Coal",
+      "source": "https://en.wikipedia.org/wiki/Coal_in_India",
+      "note": "\"Most coal is burned to generate electricity and most electricity is generated by coal\""
+    },
+    {
+      "q": 19,
+      "answer": "Maharashtra",
+      "source": "https://en.wikipedia.org/wiki/Koyna_Dam",
+      "note": "the dam is in Satara district, Maharashtra, across the Koyna river"
+    },
+    {
+      "q": 20,
+      "answer": "Petroleum",
+      "source": "https://en.wikipedia.org/wiki/Oil_refinery",
+      "note": "refineries turn petroleum into petrol, diesel, kerosene, LPG and naphtha"
+    },
+    {
+      "q": 21,
+      "answer": "Coimbatore",
+      "source": "https://en.wikipedia.org/wiki/Coimbatore",
+      "note": "infobox nickname = \"Manchester of South India\""
+    },
+    {
+      "q": 22,
+      "answer": "Tamil Nadu",
+      "source": "https://en.wikipedia.org/wiki/Neyveli_Lignite_Corporation",
+      "note": "NLC India's headquarters is Neyveli, Tamil Nadu"
+    },
+    {
+      "q": 23,
+      "answer": "Gujarat",
+      "source": "https://en.wikipedia.org/wiki/Deendayal_Port",
+      "note": "Kandla, renamed Deendayal Port in 2017, is in Gujarat on the Gulf of Kutch"
+    },
+    {
+      "q": 24,
+      "answer": "Gujarat",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Gujarat",
+      "note": "\"gives the country about 66% of its national requirement of salt\""
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "One wrong answer: the largest container port is Mundra, not JNPT, whose own article says it became the second largest. Mundra replaced Kochi in the options so JNPT remains as the true runner-up.",
+    "Four mineral 'largest producer' questions had no ranking page; each moved to the reserve share the state's own article states (Jharkhand 40% of minerals, Odisha a quarter of iron ore and a third of bauxite, Madhya Pradesh diamond and copper).",
+    "Q21's 'black gold' epithet is not stated in any article sentence, so it now asks what refineries turn into petrol and diesel.",
+    "Q8's stem was narrowed to the exact claim: Hirakud is the longest earthen dam in the world, not just 'one of the longest dams'.",
+    "All 25 keys sat at A with a run of 25 — third file in a row — and were permuted to A7 B6 C6 D6."
+  ]
+}
