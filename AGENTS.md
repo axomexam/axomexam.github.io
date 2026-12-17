@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 256 (batches 1 to 268) |
-| Left | 83 GK files, 2,075 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,366 |
-| Wrong answers fixed | 619 |
+| Audited with a ledger | 257 (batches 1 to 269) |
+| Left | 82 GK files, 2,050 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,391 |
+| Wrong answers fixed | 621 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,245 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-14.json` |
+| Explanations improved | 9,270 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-15.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,31 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 269, the modern era, and a first that two pages disagree on
+
+set-14.json is the Jonaki and Orunodoi file. The Jonaki page carries the 1889 date, the
+trio of founders, the first sonnet Priyotomar Sithi by Hemchandra Goswami, the first
+romantic poem Bon Kunwori by Chandra Kumar Agarwala, and the first editor, also Agarwala.
+The Orunodoi page carries 1846 at Sibsagar, the Baptist Missionary Press, Nathan Brown,
+the authors it brought up, the Assamese dialect policy and the news it carried.
+
+The first Assamese novel is contested. The Padmanath Gohain Baruah page says Bhanumati
+(1890) is the first; the Assamese literature page says Mirijiyori (1894) is. Neither
+question now claims the title: one asks who wrote Bhanumati, the other which 1894 work
+the literature page calls first.
+
+Watch the Phoolmoni trap. The Wikipedia page of that name is a Bengali television series,
+so the Assamese work by Gunabhiram Barua has no source at all. Assam Bilasini and
+Manomati also have no article, and Banhi only appears as a magazine in the Saurabh Kumar
+Chaliha and Rajanikanta Bordoloi pages.
+
+Anandaram Dhekial Phukan is a pioneer of Assamese literature in the Orunodoi era, not of
+journalism. The first Assamese dictionary is Miles Bronson's of 1867; Hemkosh is the
+second, published in 1900.
+
+Assamese explanations must use ASCII digits: I wrote "ড০" once and the gate caught it as
+LANG.as_non_ascii_digits.
 
 ### Batch 268, the Buranji page is the one to read
 
