@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 247 (batches 1 to 259) |
-| Left | 92 GK files, 2,300 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,141 |
-| Wrong answers fixed | 602 |
+| Audited with a ledger | 248 (batches 1 to 260) |
+| Left | 91 GK files, 2,275 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,166 |
+| Wrong answers fixed | 604 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,020 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-17.json` |
+| Explanations improved | 9,045 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-18.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,26 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 260, the Phulaguri tax was betel, not opium
+
+Q13 said the Phulaguri peasants rose against the opium tax. The Phulaguri Uprising
+article says "The British move to taxation of betel leaf and areca nut farming was
+the final spark for the farmer revolt", and the British rule in Assam article says
+they gathered "to protest against taxes on betel-nut and paan". Opium only appears as
+an earlier British policy. Q3 also had Yandabo's indemnity as one crore rupees when
+the treaty article says "one million pounds sterling".
+
+Two keys were wrong. Q6 put lower Assam under direct British administration in 1828;
+the Assam Province article has Assam ceded on 24 February 1826 and part of Bengal
+from 1826 to 1832, so the key moved to 1826. Q20 gave Piyoli Phukan the office of
+Barbarua; his article says only that he was "the son of Badan Borphukan", so the
+question now asks the father's office.
+
+Two "first" claims came out: Phulaguri as the first peasant uprising and Piyoli as
+the first martyr. Both events are sourced, the ranking is not. R.H. Keatinge, named
+as the first Chief Commissioner, is in no article, so that question now asks the
+capital of the 1874 province, which the article gives as Shillong.
 
 ### Batch 259, the first Mughal attack was in 1615
 

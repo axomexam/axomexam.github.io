@@ -1,0 +1,211 @@
+{
+  "batch": 260,
+  "file": "data/mock-test/gk/assam-history/set-17.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Treaty terms were read from the treaty page, the uprisings from the pages for Phulaguri and Patharighat, and the colonial dates from the British rule in Assam article. The two events had their own articles, which corrected one tax and two epithets.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 14,
+    "definitional_or_general": 0,
+    "no_source_found": 6,
+    "corrected": 11,
+    "contested": 0,
+    "note": "The Phulaguri tax was betel leaf and areca nut, not opium, and the indemnity was one million pounds, not a crore of rupees. Two keys were plainly wrong: the cession year is 1826, not 1828 for lower Assam, and Piyoli Phukan is sourced as the son of a Borphukan, not as a Barbarua himself."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "was": "\"Burma had to pay an indemnity of how much?\" answered One crore rupees",
+      "now": "same stem, answered One million pounds sterling",
+      "why": "The Treaty of Yandabo article lists the terms as \"Pay an indemnity of one million pounds sterling in four installments\". The rupee figure was an approximation the article never gives, so the option text was corrected and the key stayed in place.",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 5,
+      "was": "\"Who was the first British Agent appointed to administer Assam after 1826?\" answered David Scott",
+      "now": "\"Which British officer was the Agent of the Governor-General in North East India in the years after 1826?\" answered David Scott",
+      "why": "No article calls him the first Agent for Assam. The Maniram Dewan article does call him \"David Scott, the Agent of the Governor General in North East India\", and the Shillong article calls him agent for the North East Frontier, so the stem now uses that.",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 6,
+      "was": "\"Lower Assam was brought under direct British administration in which year?\" answered 1828",
+      "now": "\"Under the Treaty of Yandabo, in which year was Assam ceded to Britain and made part of the Bengal Presidency?\" answered 1826",
+      "why": "Nothing supports 1828 for lower Assam; that year belongs to the Kachari annexation and the Gomdhar Konwar revolt. The Assam Province article says Assam \"was ceded to Britain by Burma\" on 24 February 1826 and that between 1826 and 1832 it was part of Bengal. The key moved from 1828 to 1826.",
+      "source": "https://en.wikipedia.org/wiki/Assam_Province"
+    },
+    {
+      "q": 9,
+      "was": "\"Assam became a Governor's province under the Montagu-Chelmsford Reforms in which year?\" answered 1921",
+      "now": "\"The dyarchy introduced by the Montagu-Chelmsford Reforms began in Assam in which year?\" answered 1921",
+      "why": "The British rule in Assam article titles its section \"Dyarchy (1921-1937)\", which supports the year and the dyarchy framing; the phrase Governor's province was not sourced.",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 10,
+      "was": "\"Who was the first Chief Commissioner of Assam in 1874?\" answered R.H. Keatinge",
+      "now": "\"When Assam became a separate Chief Commissioner's province in 1874, which city was made its capital?\" answered Shillong",
+      "why": "No article names Keatinge. The British rule in Assam article does say the province was upgraded to a Chief Commissioner's Province in 1874 with the capital at Shillong, so the question now asks the capital and the four options became cities.",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 11,
+      "was": "\"The first peasant uprising against British rule in Assam took place at which village?\" answered Phulaguri",
+      "now": "\"In which village did the 1861 peasant uprising in Assam take place?\" answered Phulaguri",
+      "why": "The Phulaguri Uprising article calls the event an agrarian uprising in Phulaguri village, but nothing ranks it as the first. The stem now states the year and asks the village.",
+      "source": "https://en.wikipedia.org/wiki/Phulaguri_Uprising"
+    },
+    {
+      "q": 13,
+      "was": "\"The Phulaguri peasants rose against which British tax?\" answered The opium tax",
+      "now": "same stem, answered \"A tax on betel leaf and areca nut\"",
+      "why": "The Phulaguri Uprising article says \"The British move to taxation of betel leaf and areca nut farming was the final spark for the farmer revolt\", and the British rule in Assam article says the peasants protested taxes on betel-nut and paan. Opium was an earlier British policy, not the trigger.",
+      "source": "https://en.wikipedia.org/wiki/Phulaguri_Uprising"
+    },
+    {
+      "q": 16,
+      "was": "\"The Patharughat uprising began as a protest against what British action?\" answered \"A sharp increase in land revenue\"",
+      "now": "\"The day of the Patharughat firing is commemorated in Assam as what?\" answered Krishak Swahid Divas",
+      "why": "No article states the revenue demand behind the 1894 protest. The Patharighat article does say the day is commemorated as \"Krishak Swahid Divas (Farmer Martyrs Day)\", so the question was rebuilt on that and the options became commemorations.",
+      "source": "https://en.wikipedia.org/wiki/Patharighat"
+    },
+    {
+      "q": 19,
+      "was": "\"Who is regarded as the first martyr of the freedom movement in Assam, hanged in 1830?\" answered Piyoli Phukan",
+      "now": "\"Which Assamese noble was hanged by the British at Jorhat in 1830 for revolting against their rule?\" answered Piyoli Phukan",
+      "why": "The martyr ranking is not in the article, though the hanging is: \"sentenced to death and hanged in 1830 at Jorhat\". The stem now rests on the sourced fact.",
+      "source": "https://en.wikipedia.org/wiki/Piyoli_Phukan"
+    },
+    {
+      "q": 20,
+      "was": "\"Piyoli Phukan had earlier held which office in the Ahom kingdom?\" answered Barbarua",
+      "now": "\"Piyoli Phukan, hanged in 1830, was the son of which Ahom officer?\" answered Borphukan",
+      "why": "The article does not give Piyoli an office; it says \"Piyoli Phukan was the son of Badan Borphukan\". The question now asks the father's office and the key moved from Barbarua to Borphukan.",
+      "source": "https://en.wikipedia.org/wiki/Piyoli_Phukan"
+    },
+    {
+      "q": 21,
+      "was": "\"Who led the anti-British uprising in Upper Assam in 1828 and was later exiled?\" answered Gomdhar Konwar",
+      "now": "\"Who led the revolt against the British in Assam in 1828, two years after the Treaty of Yandabo?\" answered Gomdhar Konwar",
+      "why": "The exile is not in the article. It does say \"In 1828, two years after the Treaty of Yandabo, Gomdhar Konwar rose in revolt against the British\", which is now the whole stem.",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1824-1826",
+      "note": "\"| date = 5 March 1824 - 24 February 1826\"",
+      "source": "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War"
+    },
+    {
+      "q": 1,
+      "answer": "The Irrawaddy",
+      "note": "\"Yandabo is a village on the Irrawaddy River\"",
+      "source": "https://en.wikipedia.org/wiki/Yandabo"
+    },
+    {
+      "q": 2,
+      "answer": "Sir Archibald Campbell",
+      "note": "\"signed ... by General Sir Archibald Campbell on the British side\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 4,
+      "answer": "Cachar and Jaintia",
+      "note": "\"Cease all interference in Cachar and Jaintia\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo"
+    },
+    {
+      "q": 7,
+      "answer": "1833",
+      "note": "\"In 1833, upper Assam became a British protectorate under ... Purandhar Singha\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 8,
+      "answer": "1838",
+      "note": "\"in 1838 the region was formally annexed into the British empire\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 12,
+      "answer": "Nagaon (Nowgong)",
+      "note": "\"peasants in Nagaon gathered at Phulaguri\"; Nowgong deputy commissioner",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 14,
+      "answer": "Lt. Singer",
+      "note": "\"The murders of Lieutenant G B Singer and two police constables on 18 October 1861\"",
+      "source": "https://en.wikipedia.org/wiki/Phulaguri_Uprising"
+    },
+    {
+      "q": 15,
+      "answer": "Darrang",
+      "note": "\"a town and headquarter of eponymous revenue circle in Darrang district\"",
+      "source": "https://en.wikipedia.org/wiki/Patharighat"
+    },
+    {
+      "q": 17,
+      "answer": "Raijmel",
+      "note": "\"gathered at Phulaguri for a raiz mel (peoples assembly)\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 18,
+      "answer": "28 January 1894",
+      "note": "\"the Patharughat massacre caused on 28 January 1894\"",
+      "source": "https://en.wikipedia.org/wiki/Patharighat"
+    },
+    {
+      "q": 22,
+      "answer": "Sibsagar",
+      "note": "\"published monthly from Sibsagar, Assam, in 1846\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 23,
+      "answer": "The American Baptist Mission",
+      "note": "\"printed by the Baptist Missionary Press in Sibsagar\"; American Baptist Missionary Union",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 24,
+      "answer": "1836",
+      "note": "\"took complete administrative control of Assam in 1836 ... introduced Bengali language in its offices, schools and courts\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_language"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 5,
+      "note": "David Scott is sourced as Agent, not as the first Agent for Assam."
+    },
+    {
+      "q": 9,
+      "note": "The Governor's province wording is not sourced; dyarchy 1921 is."
+    },
+    {
+      "q": 10,
+      "note": "R.H. Keatinge appears in no article."
+    },
+    {
+      "q": 11,
+      "note": "The first-peasant-uprising ranking is not stated."
+    },
+    {
+      "q": 16,
+      "note": "The land revenue demand behind Patharughat is not stated in any article."
+    },
+    {
+      "q": 19,
+      "note": "The first-martyr ranking is not stated."
+    },
+    {
+      "q": 21,
+      "note": "The exile of Gomdhar Konwar is not stated."
+    }
+  ]
+}

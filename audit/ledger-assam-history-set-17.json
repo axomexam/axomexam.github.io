@@ -1,0 +1,52 @@
+{
+  "batch": 260,
+  "file": "data/mock-test/gk/assam-history/set-17.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Two passes: four Assamese explanations were tautologies and Q17 argued about a raiz mel without naming the raijmel in the stem",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, run 1) after one --rebalance; the file arrived at A 8 and B 8 with a run of 2",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; ten stems rewritten, ten option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "Two rankings failed: Phulaguri as the first peasant uprising and Piyoli Phukan as the first martyr. Both events are sourced, the ranks are not, so the stems now state the year or the hanging instead",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 14,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 11,
+    "explanation_rewrites": 25,
+    "total_corrections": 36,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Phulaguri was fought over a tax on betel leaf and areca nut, not opium, and Yandabo's indemnity was one million pounds. The lower Assam year was 1826, not 1828, and Piyoli Phukan was the son of a Borphukan rather than a Barbarua himself."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Treaty_of_Yandabo - '24 February 1826'; 'General Sir Archibald Campbell'; 'one million pounds sterling in four installments'; 'Cease all interference in Cachar and Jaintia'",
+    "https://en.wikipedia.org/wiki/First_Anglo-Burmese_War - '5 March 1824 - 24 February 1826'",
+    "https://en.wikipedia.org/wiki/Yandabo - 'a village on the Irrawaddy River'",
+    "https://en.wikipedia.org/wiki/Assam_Province - 'ceded to Britain by Burma'; 'Between 1826 and 1832, Assam was made part of Bengal'",
+    "https://en.wikipedia.org/wiki/British_rule_in_Assam - 1833 protectorate under Purandar Singha; 1838 annexation; 'Dyarchy (1921-1937)'; Chief Commissioner's Province 1874 with capital at Shillong; 'Gomdhar Konwar rose in revolt'; 'raiz mel'",
+    "https://en.wikipedia.org/wiki/Maniram_Dewan - 'David Scott, the Agent of the Governor General in North East India'",
+    "https://en.wikipedia.org/wiki/Phulaguri_Uprising - 'taxation of betel leaf and areca nut'; 'Lieutenant G B Singer and two police constables on 18 October 1861'",
+    "https://en.wikipedia.org/wiki/Patharighat - '28 January 1894'; 'Darrang district'; 'Krishak Swahid Divas'",
+    "https://en.wikipedia.org/wiki/Piyoli_Phukan - 'hanged in 1830 at Jorhat'; 'son of Badan Borphukan'",
+    "https://en.wikipedia.org/wiki/Orunodoi - 'published monthly from Sibsagar'; 'Baptist Missionary Press'",
+    "https://en.wikipedia.org/wiki/Assamese_language - 'in 1836 ... introduced Bengali language in its offices, schools and courts'"
+  ],
+  "verification": {
+    "method": "Treaty, uprising and colonial-era questions each went to the page for that treaty, uprising or period rather than to a general history, which is how the opium error and the two year errors surfaced.",
+    "unverified": 7,
+    "contested": 0,
+    "detail": "audit/report-batch-260.md",
+    "open_items": [
+      "R.H. Keatinge has no article; the 1874 question now asks the capital, Shillong.",
+      "The Patharughat land-revenue demand and the exile of Gomdhar Konwar are not in the articles.",
+      "The 'first' rankings for Phulaguri and Piyoli Phukan are textbook claims, not article claims."
+    ]
+  }
+}
