@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 244 (batches 1 to 256) |
-| Left | 95 GK files, 2,375 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,066 |
-| Wrong answers fixed | 599 |
+| Audited with a ledger | 245 (batches 1 to 257) |
+| Left | 94 GK files, 2,350 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,091 |
+| Wrong answers fixed | 600 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 8,945 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-14.json` |
+| Explanations improved | 8,970 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-15.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,25 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 257, offices that exist in textbooks and not in articles
+
+Three questions in this set were built on administrative terms no article covers: a
+Borbhandari in charge of the royal treasury, a bihan as a regulation on paik
+transfers, and the Borbarua as governor of the capital. The Borbarua article says
+something different and more useful, that the office was created in 1621 with
+jurisdiction east of Kaliabor, and that "the region to the west of Kaliabor was
+governed by the Borphukan". Q1 and Q2 were rebuilt on those two sentences, which
+cost one key change.
+
+For Q6 the Ahom kingdom article gave a replacement term: the Paik system was
+reorganised in 1609 "replacing the kinship-based phoid system". The question now
+asks about phoid.
+
+Q11 had Samdhara in 1615. The battle's own article dates it 27 January 1616. Q20
+called Ram Singh the Mughal governor of Bengal, but his article makes him Subahdar
+of Kashmir; what it does say is that he "left Bengal and returned to the Mughal
+court in 1676", which is now the stem.
 
 ### Batch 256, two names no article has
 

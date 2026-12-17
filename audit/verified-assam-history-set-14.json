@@ -1,0 +1,190 @@
+{
+  "batch": 257,
+  "file": "data/mock-test/gk/assam-history/set-14.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Every office was checked against the article for that office and every treaty and battle against its own article, including the Samdhara and Asurar Ali dates that the file had rounded or misplaced.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 19,
+    "definitional_or_general": 0,
+    "no_source_found": 3,
+    "corrected": 6,
+    "contested": 0,
+    "note": "The Samdhara battle was dated 1616, not 1615. Three questions rested on things no article has: a Borbhandari treasury office, a bihan regulation, and Ram Singh as governor of Bengal. Two more used office descriptions the sources do not give. All were rebuilt on sourced statements, no question removed."
+  },
+  "corrected": [
+    {
+      "q": 1,
+      "was": "\"Which Ahom officer was the governor of the capital region and the king's chief civil administrator?\" answered Borbarua",
+      "now": "\"Which officer, created by Pratap Singha in 1621, held executive and judicial authority over the Ahom kingdom east of Kaliabor?\" answered Borbarua",
+      "why": "The Borborua article does not describe the office as governor of the capital or chief civil administrator. It says the position was created by Pratap Singha in 1621 and held executive and judicial powers over the kingdom east of Kaliabor, which is what the stem now asks.",
+      "source": "https://en.wikipedia.org/wiki/Borborua"
+    },
+    {
+      "q": 2,
+      "was": "\"Which Ahom official was responsible for the royal treasury and stores?\" answered Borbhandari Borua",
+      "now": "\"Which Ahom officer governed the region west of Kaliabor?\" answered Borphukan",
+      "why": "No article covers a Borbhandari treasury office; the only Bhandari hit in the corpus is the Dimasa Barbhandari. The Borborua article does say \"The region to the west of Kaliabor was governed by the Borphukan\", so the question was rebuilt on that and the key moved to Borphukan.",
+      "source": "https://en.wikipedia.org/wiki/Borborua"
+    },
+    {
+      "q": 6,
+      "was": "\"The Bihan in Ahom administration referred to what?\" answered \"A regulation governing transfer between paik groups\"",
+      "now": "\"What was the phoid in the early Ahom paik organisation?\" answered \"A kinship-based unit that the khel system replaced\"",
+      "why": "No article mentions a bihan. The Ahom kingdom article does say the Paik system was reorganised in 1609 \"replacing the kinship-based phoid system\", so the question now asks about phoid and the key stayed on option 2.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 8,
+      "was": "\"Ahom kings were also known by which Tai term meaning 'great lord'?\" answered Chao-Pha",
+      "now": "\"Along with Swargadeo, which Tai title did the Ahom kings bear?\" answered Chao-Pha",
+      "why": "The Chaopha article carries no gloss of the title and nothing says great lord. The Ahom kingdom infobox does give the ruler as \"Chao Pha, Swargadeo\", so the stem now asks which Tai title was borne alongside Swargadeo.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 11,
+      "was": "\"The Battle of Samdhara, fought in which year?\" answered 1615",
+      "now": "same stem, answered 1616",
+      "why": "The Battle of Samdhara article dates the battle to 27 January 1616 and describes it as a battle of 1616, so the option text was corrected.",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Samdhara"
+    },
+    {
+      "q": 20,
+      "was": "\"Raja Ram Singh of Amber came to Assam as the Mughal governor of which province?\" answered Bengal",
+      "now": "\"After the Battle of Saraighat, Ram Singh left which province and returned to the Mughal court in 1676?\" answered Bengal",
+      "why": "Nothing says he came as governor of Bengal; his article makes him Subahdar of Kashmir and a Mughal commander. It does say \"he retired to Rangamati and left Bengal and returned to the Mughal court in 1676\", so the stem now uses that.",
+      "source": "https://en.wikipedia.org/wiki/Ram_Singh_I"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Borpatrogohain",
+      "note": "\"The three classes of ministers Burhagohain, Borgohain and Borpatrogohain\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 3,
+      "answer": "Bora",
+      "note": "\"Most of the lower paik officers—Bora, Saikia, Hazarika, Tamuli, Pachani\"; Rajkhowas command three thousand paiks",
+      "source": "https://en.wikipedia.org/wiki/Paiks"
+    },
+    {
+      "q": 4,
+      "answer": "Three thousand",
+      "note": "\"The Rajkhowas were governors of given territories and commanders of three thousand paiks\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 5,
+      "answer": "Khel",
+      "note": "\"organised under a got (group of four paiks), and further under a khel (department)\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 7,
+      "answer": "Lord of Heaven",
+      "note": "Suhungmung assumed \"Swarganarayana (Swargadeo)\"; \"Svarga-narayanaa (god of heaven)\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 9,
+      "answer": "Suhungmung",
+      "note": "\"To provide legitimacy to the rule of the Ahom kings among the new subjects Suhungmung assumed the title Swarganarayana\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 10,
+      "answer": "The Mughal Empire",
+      "note": "The Ahom-Mughal conflicts follow the western expansion of the seventeenth century",
+      "source": "https://en.wikipedia.org/wiki/Ahom–Mughal_conflicts"
+    },
+    {
+      "q": 12,
+      "answer": "The Mughals",
+      "note": "\"The Treaty of Asurar Ali in early February 1639 was signed between the Mughal faujdar Allah Yar Khan and the Ahom general\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Asurar_Ali"
+    },
+    {
+      "q": 13,
+      "answer": "Mir Jumla",
+      "note": "\"Mir Jumla's invasion of Assam of 1662–1663\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Ghilajharighat"
+    },
+    {
+      "q": 14,
+      "answer": "Treaty of Ghilajharighat",
+      "note": "\"signed between the Ahom kingdom and the Mughal forces led by Mir Jumla II on 23 January 1663\"",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Ghilajharighat"
+    },
+    {
+      "q": 15,
+      "answer": "Chakradhwaj Singha",
+      "note": "\"During his reign, the Ahom kingdom took back Guwahati from the Mughals ... and the Treaty of Ghilajharighat\"",
+      "source": "https://en.wikipedia.org/wiki/Chakradhwaj_Singha"
+    },
+    {
+      "q": 16,
+      "answer": "Lachit Borphukan",
+      "note": "\"between the Mughal Empire ... and the Ahom Kingdom (led by Lachit Borphukan)\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 17,
+      "answer": "The Brahmaputra",
+      "note": "\"on the Brahmaputra river at Saraighat, now in Guwahati\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 18,
+      "answer": "A naval battle",
+      "note": "\"The Battle of Saraighat was a naval battle fought in 1671\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 19,
+      "answer": "Mirza Raja Ram Singh I",
+      "note": "\"led by the Kachwaha raja, Ram Singh I\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 21,
+      "answer": "The Mughals",
+      "note": "\"fought between the Ahom Kingdom and the Mughal Empire around 5 August 1669\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Alaboi"
+    },
+    {
+      "q": 22,
+      "answer": "The Mughal threat",
+      "note": "\"1682 battle during the Mughal-Ahom war\"; Ahoms reconquered to the Manas",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+    },
+    {
+      "q": 23,
+      "answer": "Gadadhar Singha",
+      "note": "\"After Gadadhar Singha became the Ahom king in 1681, preparations began in March 1682\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+    },
+    {
+      "q": 24,
+      "answer": "The Manas river",
+      "note": "\"The Ahoms pushed back Mughal control to the west of the Manas River\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 2,
+      "note": "No article covers a Borbhandari treasury office."
+    },
+    {
+      "q": 6,
+      "note": "No article mentions a bihan."
+    },
+    {
+      "q": 20,
+      "note": "Ram Singh is Subahdar of Kashmir in his article, not governor of Bengal."
+    }
+  ]
+}

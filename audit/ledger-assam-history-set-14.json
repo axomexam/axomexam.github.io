@@ -1,0 +1,51 @@
+{
+  "batch": 257,
+  "file": "data/mock-test/gk/assam-history/set-14.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). All 25 arrived failing on explanation length and tautology; my rewrites needed two passes, one because Q1's explanation described the office without naming Borbarua and one because Q4's Assamese was under the tautology limit",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 7/28%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived at C 11, D 2 with a run of 6",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; five stems rewritten, two option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "No superlative in this file needed moving, but three office descriptions did: the Borbarua as governor of the capital, a Borbhandari treasury, and a bihan regulation. None of the three is in any article",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 19,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 25,
+    "total_corrections": 31,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Samdhara was fought in 1616, not 1615. Three questions rested on offices or terms no article has, and two used office descriptions the source contradicts. The Ram Singh province question was rebuilt on the one province his article ties him to."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ahom_kingdom - 'Burhagohain, Borgohain and Borpatrogohain'; 'Rajkhowas ... commanders of three thousand paiks'; 'khel (department)'; 'replacing the kinship-based phoid system'; 'Chao Pha, Swargadeo'",
+    "https://en.wikipedia.org/wiki/Borborua - 'created by Pratap Singha in 1621'; 'The region to the west of Kaliabor was governed by the Borphukan'",
+    "https://en.wikipedia.org/wiki/Paiks - 'Bora, Saikia, Hazarika, Tamuli, Pachani'",
+    "https://en.wikipedia.org/wiki/Battle_of_Samdhara - '| date = 27 January 1616'; 'Battle between Mughals and Ahoms in 1616'",
+    "https://en.wikipedia.org/wiki/Treaty_of_Asurar_Ali - 'early February 1639 was signed between the Mughal faujdar Allah Yar Khan and the Ahom general'",
+    "https://en.wikipedia.org/wiki/Treaty_of_Ghilajharighat - '| date_signed = 23 January 1663'; 'Mir Jumla's invasion of Assam of 1662-1663'",
+    "https://en.wikipedia.org/wiki/Chakradhwaj_Singha - 'took back Guwahati from the Mughals'",
+    "https://en.wikipedia.org/wiki/Battle_of_Saraighat - 'a naval battle fought in 1671'; 'on the Brahmaputra river'; 'led by Lachit Borphukan'; 'Ram Singh I'",
+    "https://en.wikipedia.org/wiki/Ram_Singh_I - '| Subahdar of Kashmir'; 'left Bengal and returned to the Mughal court in 1676'",
+    "https://en.wikipedia.org/wiki/Battle_of_Alaboi - 'around 5 August 1669 ... between the Ahom Kingdom and the Mughal Empire'",
+    "https://en.wikipedia.org/wiki/Battle_of_Itakhuli - '1682 battle during the Mughal-Ahom war'; 'pushed back Mughal control to the west of the Manas River'; Gadadhar Singha from 1681"
+  ],
+  "verification": {
+    "method": "Office holders were checked against the article for each office, and battle and treaty dates against each treaty's own page. Anything with no page was rebuilt rather than kept.",
+    "unverified": 3,
+    "contested": 0,
+    "detail": "audit/report-batch-257.md",
+    "open_items": [
+      "Borbhandari as treasury officer and bihan as a transfer regulation are textbook terms with no article.",
+      "Ram Singh's governorship of Bengal is not stated; his article makes him Subahdar of Kashmir."
+    ]
+  }
+}
