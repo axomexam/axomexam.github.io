@@ -7063,10 +7063,11 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 211 and the rules learned
+## Session record — 16 December 2026, batches 175 to 230 and the rules learned
 
 This section is the handoff. A new session should read this before touching
-`data/content/gk/`.
+`data/content/gk/`. The table below is kept current; the rules and the open
+items were written during batches 175 to 211 and still apply.
 
 ### Where the audit stands
 
@@ -7491,8 +7492,8 @@ file's answers were checked one by one against a source.
 3. `solar-system.json` Q53 keys Deimos as the smallest natural satellite. It is
    the smallest of the four options offered, which the explanation now says, but
    it is not the smallest moon in the Solar System.
-4. 22 files have no ledger yet. `python3 audit/progress.py --next` prints the
-   next one.
+4. Three files have no ledger yet. `python3 audit/progress.py --next` prints the
+   next one; the name must be read off `ls data/content/gk/`, never guessed.
 
 ### Finishing a batch
 
@@ -7609,11 +7610,12 @@ their ledger notes.
 
 ### Integrity check run before this handoff
 
-Every file that has a ledger was put back through the gate:
+Every file that has a ledger was put back through the gate, and every file in
+`data/content/gk/` was compared byte for byte with what the live site serves:
 
 ```
-audited files re-checked: 199
-still failing the gate   : 0
+audited files: 218 | failing gate: 0
+live files: 221 | match: 221 | differ: 0 | fetch fail: 0
 ```
 
 So the record is not just written down, it is still true of the files on disk.
