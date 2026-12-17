@@ -1,0 +1,193 @@
+{
+  "batch": 289,
+  "file": "data/mock-test/gk/economics/set-7.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Plan machinery, the colour revolutions, MSP, and Assam's tea and rice economy. Every answer now carries a source sentence. The Golden Revolution question could not be sourced, so its slot was rebuilt around the definition of horticulture, the way batch 284 handled the same term.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 23,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 2,
+    "contested": 0
+  },
+  "corrected": [
+    {
+      "q": 22,
+      "was": "'Which crop is regarded as the principal cash crop of Assam?'",
+      "now": "'Which crop, grown on estates in the Brahmaputra valley, is called Assam's biggest contribution to the world?'",
+      "answer": "Tea",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "quote": "Assam's biggest contribution to the world is its tea. Assam produces some of the finest and most expensive teas in the world."
+    },
+    {
+      "q": 9,
+      "was": "'The Golden Revolution in India is related to?' keyed to 'Horticulture and honey production'",
+      "now": "'Which of these falls within horticulture?' keyed to 'Fruit and vegetable cultivation'",
+      "answer": "Fruit and vegetable cultivation",
+      "source": "https://en.wikipedia.org/wiki/Horticulture",
+      "quote": "Horticulture ... is the science and art of growing ornamental plants, flowers, as well as fruits, vegetables, and other economically valuable crops or trees on a controlled scale. Horticulture is distinct from conventional extensive farming and row crop agronomy.",
+      "reason": "The Golden Revolution has no article. 'Golden Revolution' lands on the 2007 Myanmar protests, 'Golden Revolution (India)' is a 404, and a full-text search finds no Indian horticulture use. Batch 284 hit the same wall and moved its Golden Revolution key to a sourced one; this slot now asks the definition of horticulture, which keeps the option set and the key position."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1951",
+      "source": "https://en.wikipedia.org/wiki/Five-Year_Plans_of_India",
+      "note": "\"==First Plan (1951–1956)== ... The First Five-year Plan was launched in 1951 which mainly focused on the development of the primary sector\""
+    },
+    {
+      "q": 1,
+      "answer": "Planning Commission",
+      "source": "https://en.wikipedia.org/wiki/NITI_Aayog",
+      "note": "\"It was established in 2015, by the NDA government, to replace the Planning Commission which followed a top-down model.\""
+    },
+    {
+      "q": 2,
+      "answer": "2015",
+      "source": "https://en.wikipedia.org/wiki/NITI_Aayog",
+      "note": "infobox formed 2015-01-01; \"On 1 January 2015, a Cabinet resolution was passed to replace the Planning Commission with the newly formed NITI Aayog\""
+    },
+    {
+      "q": 3,
+      "answer": "Foodgrain production",
+      "source": "https://en.wikipedia.org/wiki/Agriculture_in_India",
+      "note": "\"The Green Revolution of the late 1960s made India self-sufficient in wheat and rice\""
+    },
+    {
+      "q": 4,
+      "answer": "M. S. Swaminathan",
+      "source": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "note": "\"M. S. Swaminathan, the main architect or the Father of the Green Revolution in India\""
+    },
+    {
+      "q": 5,
+      "answer": "Milk and dairy",
+      "source": "https://en.wikipedia.org/wiki/White_revolution_(India)",
+      "note": "\"The White Revolution, or Operation Flood, launched on 13 January 1970, was the world's largest dairy development programme ... It transformed India from a milk-deficient nation into the world's largest milk producer\""
+    },
+    {
+      "q": 6,
+      "answer": "Oilseeds",
+      "source": "https://en.wikipedia.org/wiki/History_of_agriculture_in_the_Indian_subcontinent",
+      "note": "\"The many 'production revolutions' initiated from 1960s onwards included Green Revolution in India, Yellow Revolution (oilseed: 1986–1990), Operation Flood (dairy: 1970–1996), and Blue Revolution (fishing: 1973–2002)\""
+    },
+    {
+      "q": 7,
+      "answer": "Fisheries",
+      "source": "https://en.wikipedia.org/wiki/Blue_Revolution",
+      "note": "\"Era of growth in aquaculture, 1960s–2000s\"; the article covers fish and aquatic plants"
+    },
+    {
+      "q": 8,
+      "answer": "1970",
+      "source": "https://en.wikipedia.org/wiki/White_revolution_(India)",
+      "note": "\"launched on 13 January 1970\""
+    },
+    {
+      "q": 10,
+      "answer": "Minimum Support Price",
+      "source": "https://en.wikipedia.org/wiki/Minimum_support_price_(India)",
+      "note": "\"MSP is fixed on the recommendations of the Commission for Agricultural Costs and Prices (CACP)\""
+    },
+    {
+      "q": 11,
+      "answer": "Commission for Agricultural Costs and Prices (CACP)",
+      "source": "https://en.wikipedia.org/wiki/Minimum_support_price_(India)",
+      "note": "\"MSP is fixed on the recommendations of the Commission for Agricultural Costs and Prices (CACP)\""
+    },
+    {
+      "q": 12,
+      "answer": "Rice",
+      "source": "https://as.wikipedia.org/wiki/ধান",
+      "note": "\"উৎপাদিত কৃষিজাত সামগ্ৰীসমূহ হৈছে: চাহপাত, মৰাপাট, ধান, কুঁহিয়াৰ ইত্যাদি। মূল উৎপাদন ধান।\" (as.wiki Economy of Assam) and Assamese cuisine: \"centred on the main ingredient — rice\""
+    },
+    {
+      "q": 13,
+      "answer": "Assam",
+      "source": "https://en.wikipedia.org/wiki/Assam_tea",
+      "note": "\"The state of Assam is the world's largest tea-growing region by production\" — no Indian state can produce more, so Assam is the largest tea-producing state in India. The statement is an entailment, not a direct sentence."
+    },
+    {
+      "q": 14,
+      "answer": "Jorhat",
+      "source": "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute",
+      "note": "\"Founded in 1911, it is the world's oldest tea research institute\"; infobox location Sadar, Cinnamara, Jorhat, Assam"
+    },
+    {
+      "q": 15,
+      "answer": "Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+      "note": "tea trading facility in Guwahati; infobox inauguration 25 September 1970"
+    },
+    {
+      "q": 16,
+      "answer": "Punjab",
+      "source": "https://en.wikipedia.org/wiki/Agriculture_in_India",
+      "note": "\"The state of Punjab led India's Green Revolution and earned the distinction of being the country's breadbasket\""
+    },
+    {
+      "q": 17,
+      "answer": "Green Revolution",
+      "source": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "note": "\"agriculture in India was converted into a modern industrial system by the adoption of technology, such as the use of high-yielding varieties of crops, and fertilisers\""
+    },
+    {
+      "q": 18,
+      "answer": "Rice",
+      "source": "https://en.wikipedia.org/wiki/Kharif_crop",
+      "note": "\"Rice crop is a major kharif crop grown in the monsoon season\""
+    },
+    {
+      "q": 19,
+      "answer": "Wheat",
+      "source": "https://en.wikipedia.org/wiki/Rabi_crop",
+      "note": "\"Rabi crops or the rabi harvest, also known as winter crops, are agricultural crops that are sown in winter and harvested in the spring\"; wheat is the leading example illustrated"
+    },
+    {
+      "q": 20,
+      "answer": "Jhum",
+      "source": "https://en.wikipedia.org/wiki/Jhum",
+      "note": "\"Jhum or jhoom cultivation is the form of slash-and-burn agriculture that is practised in certain parts of Northeast India\""
+    },
+    {
+      "q": 21,
+      "answer": "Rice",
+      "source": "https://as.wikipedia.org/wiki/ধান",
+      "note": "\"ভাৰতবৰ্ষত প্ৰধানকৈ চাৰিবিধ ধানৰ খেতি কৰা হয়। যেনে - শালিধান, আহুধান, বাওধান আৰু বড়োধান।\" — Boro, Sali and Ahu are rice varieties"
+    },
+    {
+      "q": 22,
+      "answer": "Tea",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "\"Assam's biggest contribution to the world is its tea\" — no page calls tea the 'principal cash crop', so the stem now uses the sourced wording"
+    },
+    {
+      "q": 23,
+      "answer": "Well-drained acidic soil",
+      "source": "https://en.wikipedia.org/wiki/Tea",
+      "note": "\"tea plants require at least 1,200 mm of rainfall per year and prefer acidic soils\""
+    },
+    {
+      "q": 24,
+      "answer": "The largest source of employment",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Assam",
+      "note": "\"Agriculture accounts for more than a third of Assam's income and employs 69 percent of total workforce\""
+    },
+    {
+      "q": 9,
+      "answer": "Fruit and vegetable cultivation",
+      "source": "https://en.wikipedia.org/wiki/Horticulture",
+      "note": "\"the science and art of growing ornamental plants, flowers, as well as fruits, vegetables ... on a controlled scale\" and \"distinct from conventional extensive farming and row crop agronomy\""
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "Both colour revolutions are settled: Yellow now has a source (History of agriculture in the Indian subcontinent), and Golden has none anywhere, so its slot asks the definition of horticulture.",
+    "Q14 is an entailment: Assam tea says Assam is the world's largest tea-growing region, from which India's largest tea state follows.",
+    "Q23 was reworded because 'principal cash crop' has no source; Economy of Assam says tea is 'Assam's biggest contribution to the world'.",
+    "Q7's earlier 'no article' reading was wrong: the phrase lives inside the History of agriculture article, not on a page of its own. wsearch found it after a title lookup had failed."
+  ]
+}

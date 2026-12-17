@@ -1,0 +1,200 @@
+{
+  "batch": 275,
+  "file": "data/mock-test/gk/assam-literature/set-3.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "method": "Every question checked on the page of the work or the person it names, in English where an article exists and on as.wikipedia where the English one has no coverage (Sewali Kobi, Rasoraj, Manomati, Gunamala, Ramdhenu, Bhattadeva, Ram Saraswati, Orunodoi editor, Homen Borgohain, Birinchi Kumar Barua). Two titles turned out to belong to other people, and one explanation carried the wrong war.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 5,
+    "contested": 0,
+    "note": "Five stems or explanations were rewritten: Priyambada (Q11) and Kaviratna (Q20) are titles no page gives to the person in the stem, Manomati (Q8) is about the third Burmese invasion and not the Mughal wars, and two stems were put in the source's own words (Q19 father-of-prose, Q16 Assamese parity). No answer changed, and no answer moved."
+  },
+  "corrected": [
+    {
+      "q": 10,
+      "was": "\"Who is known as 'Priyambada' in Assamese poetry?\" answered Nalinibala Devi, explanation said she published under that pen name",
+      "now": "\"Which Assamese poet was given the title 'Kavyabharati' in 1956?\" answered Nalinibala Devi, explanation gives the 1956 Nalbari session",
+      "why": "No Wikipedia article ties the name Priyambada to Nalinibala Devi: the en and as pages for her mention no pen name at all, and the as search for প্ৰিয়ম্বদা returns only unrelated people. The title that her page does record is কাব্যভাৰতী, given in 1956 at the Nalbari session of the Sadou Bharat Sanskrit Sanjivani Sabha, so the question was rebuilt on that. The answer stayed Nalinibala Devi and stayed at B.",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%A8%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BE_%E0%A6%A6%E0%A7%87%E0%A7%B1%E0%A7%80"
+    },
+    {
+      "q": 19,
+      "was": "\"Who is called 'Kaviratna' Ram Saraswati in Assamese literature for translating which epic?\" answered Mahabharata",
+      "now": "\"Which epic did Ram Saraswati translate into Assamese at the request of Koch king Naranarayan?\" answered Mahabharata",
+      "why": "The Kaviratna title belongs to Bhattadeva, not Ram Saraswati: the Bhattadeva page says the pandits gave him কবিৰত্ন and ভাগৱত ভট্টাচাৰ্য, and the Ram Saraswati page never uses the word. What that page does record is the Mahabharata translation for Naranarayan and the title ভাৰতভূষণ, so the stem was rebuilt on that. The answer and its position (C) did not change.",
+      "source": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A6%BE%E0%A6%AE_%E0%A6%B8%E0%A7%B0%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%80"
+    },
+    {
+      "q": 7,
+      "was": "Explanation: \"Rajanikanta Bordoloi wrote the novel Manomati, a historical romance set in the Ahom-Mughal conflict.\"",
+      "now": "Explanation: finished at Barpeta before April 1897, published February 1900, subject is the third Burmese invasion of Assam.",
+      "why": "The মনোমতী page says \"মানৰ তৃতীয়বাৰ অসম আক্ৰমণৰ ঘটনাই ইয়াৰ মূল উপজীৱ্য\", the third Burmese invasion, not the Mughal wars. The answer was already right; the explanation carried the wrong setting.",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%AE%E0%A6%A8%E0%A7%8B%E0%A6%AE%E0%A6%A4%E0%A7%80"
+    },
+    {
+      "q": 18,
+      "was": "\"Bhattadeva is regarded as the father of Assamese prose for which work?\"",
+      "now": "\"Bhattadeva gave a distinct shape to Assamese prose with which work?\"",
+      "why": "The phrase \"father of Assamese prose\" is exam-book language; no Wikipedia page carries it. The en page says \"it was Bhattadeva who gave a distinct shape to Assamese prose\" and the as page says he was the first to take prose as the only medium of literary composition, so the stem was put in the source's own words. The answer, Katha Bhagavata, did not change.",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 15,
+      "was": "Assamese stem: \"আধুনিক যুগৰ প্ৰথমগৰাকী উল্লেখযোগ্য অসমীয়া কবি নলিনীবালা দেৱীৰ প্ৰসিদ্ধ কাব্যগ্ৰন্থ কোনখন?\" against the English \"Which is the famous poetry collection of Nalinibala Devi?\"",
+      "now": "Both sides ask the same question: \"নলিনীবালা দেৱীৰ এটা প্ৰসিদ্ধ কবিতা সংকলন কোনটো?\"",
+      "why": "The Assamese side carried an extra claim, that she was the first notable poet of the modern age, which the English side did not make and no source states. Parity fix: the two sides now ask one question.",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%A8%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BE_%E0%A6%A6%E0%A7%87%E0%A7%B1%E0%A7%80"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Ambikagiri Raichoudhury",
+      "note": "Raichoudhury is known as \"Assam Kesari\" (The lion of Assam) because of his firebrand nationalist character; president of Asam Sahitya Sabha 1950; edited Setonaa and Dekaa Asom",
+      "source": "https://en.wikipedia.org/wiki/Ambikagiri_Raichoudhury"
+    },
+    {
+      "q": 1,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"It was written by Lakshminath Bezbarua and the tune was made by Kamala Prasad Agarwala. It was first published in 1909\" in the magazine Bahi; adopted as state song 15 December 2013",
+      "source": "https://en.wikipedia.org/wiki/O_Mur_Apunar_Desh"
+    },
+    {
+      "q": 2,
+      "answer": "Kamala Kanta Bhattacharya",
+      "note": "pseudonym = অগ্নিকবি, \"তেখেতক 'অগ্নিকবি' বুলি অভিহিত কৰা হয়\"; Orunodoi-age poet and essayist of Biswanath Chariali",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%95%E0%A6%AE%E0%A6%B2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%AD%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%9A%E0%A6%BE%E0%A7%B0%E0%A7%8D%E0%A6%AF%E0%A7%8D"
+    },
+    {
+      "q": 3,
+      "answer": "Srimanta Sankardev",
+      "note": "\"The modern form of Sattriya is attributed to the 16th century Sankaradeva, who systematized the dance using the ancient texts\"; genre = Indian classical dance",
+      "source": "https://en.wikipedia.org/wiki/Sattriya"
+    },
+    {
+      "q": 4,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "infobox author = Lakshminath Bezbaruah; \"This book was first published in October–November 1911\"",
+      "source": "https://en.wikipedia.org/wiki/Burhi_Aair_Sadhu"
+    },
+    {
+      "q": 5,
+      "answer": "Ratnakanta Borkakati",
+      "note": "\"তেওঁৰ প্ৰথম কবিতা পুথি “শেৱালি’’ৰ নামেৰে তেওঁক শেৱালি কবি হিচাপে জনা যায়\"; born at Dhing, Nagaon; presided over the Nazira session of Asam Sahitya Sabha",
+      "source": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A6%A4%E0%A7%8D%E0%A6%A8%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%AC%E0%A7%B0%E0%A6%95%E0%A6%BE%E0%A6%95%E0%A6%A4%E0%A7%80"
+    },
+    {
+      "q": 6,
+      "answer": "Bhaona",
+      "note": "\"A particular presentation of an Ankia Naat is called a Bhaona\"; Bhaona was made in Brajavali, the language made by Srimanta Sankardeva",
+      "source": "https://en.wikipedia.org/wiki/Ankia_Naat"
+    },
+    {
+      "q": 7,
+      "answer": "Rajanikanta Bordoloi",
+      "note": "\"ৰজনীকান্ত বৰদলৈয়ে ... ১৮৯৭ চনৰ এপ্ৰিল মাহৰ আগতে লিখি শেষ কৰে আৰু ১৯০০ চনৰ ফেব্ৰুৱাৰী মাহত ইয়াক ছপাই উলিয়ায়\"; \"মানৰ তৃতীয়বাৰ অসম আক্ৰমণৰ ঘটনাই ইয়াৰ মূল উপজীৱ্য\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%AE%E0%A6%A8%E0%A7%8B%E0%A6%AE%E0%A6%A4%E0%A7%80"
+    },
+    {
+      "q": 8,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"অসমীয়া সাহিত্য আৰু বৌদ্ধিক জগতত 'ৰসৰাজ' আৰু 'সাহিত্যৰথী' ৰূপে খ্যাত\"; the section on titles says he preferred the second one",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%B2%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A7%8D%E0%A6%AE%E0%A7%80%E0%A6%A8%E0%A6%BE%E0%A6%A5_%E0%A6%AC%E0%A7%87%E0%A6%9C%E0%A6%AC%E0%A7%B0%E0%A7%81%E0%A7%B1%E0%A6%BE"
+    },
+    {
+      "q": 9,
+      "answer": "Jyoti Prasad Agarwala",
+      "note": "play list under সম্পূৰ্ণ নাটক: শোণিত কুঁৱৰী (১৯২৫), কাৰেঙৰ লিগিৰী (১৯৩০), লভিতা (১৯৪৮)",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A6%BE%E0%A6%A6_%E0%A6%86%E0%A6%97%E0%A7%B0%E0%A7%B1%E0%A6%BE%E0%A6%B2%E0%A6%BE"
+    },
+    {
+      "q": 11,
+      "answer": "Homen Borgohain",
+      "note": "notable works list opens with পিতা-পুত্ৰ (গ্ৰন্থ); \"'পিতা-পুত্ৰ (গ্ৰন্থ)' গ্ৰন্থখনৰ বাবে বৰগোহাঞিক ১৯৭৮ চনত ... সাহিত্য অকাডেমি বঁটা প্ৰদান কৰা হৈছিল\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%A8_%E0%A6%AC%E0%A7%B0%E0%A6%97%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%9E%E0%A6%BF"
+    },
+    {
+      "q": 12,
+      "answer": "Bina Barua (Birinchi Kumar Barua)",
+      "note": "pseudonym = ৰাস্না বৰুৱা / বীণা বৰুৱা; \"জীৱনৰ বাটত (বীণা বৰুৱা ছদ্ম নামত) (১৯৪৪)\"; notable work অসমৰ লোক-সংস্কৃতি",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%AC%E0%A6%BF%E0%A7%B0%E0%A6%BF%E0%A6%9E%E0%A7%8D%E0%A6%9A%E0%A6%BF_%E0%A6%95%E0%A7%81%E0%A6%AE%E0%A6%BE%E0%A7%B0_%E0%A6%AC%E0%A7%B0%E0%A7%81%E0%A7%B1%E0%A6%BE"
+    },
+    {
+      "q": 13,
+      "answer": "Ramdhenu Age (modern poetry)",
+      "note": "\"১৯৫০ চনৰ মাৰ্চ মাহৰ পৰা প্ৰকাশ পোৱা এখন অসমীয়া আলোচনী\", edited by ইন্দ্ৰকমল বেজবৰুৱা; \"১৯৪০ চনৰ পৰা ১৯৭০ চনলৈকে সময়ছোৱাক ৰামধেনু যুগ বুলি কোৱা হয়\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A6%BE%E0%A6%AE%E0%A6%A7%E0%A7%87%E0%A6%A8%E0%A7%81_(%E0%A6%86%E0%A6%B2%E0%A7%8B%E0%A6%9A%E0%A6%A8%E0%A7%80)"
+    },
+    {
+      "q": 14,
+      "answer": "Srimanta Sankardev",
+      "note": "\"গুণমালা পুথি মহাপুৰুষ শংকৰদেৱৰ এক অনন্য সৃষ্টি। মহাভাগৱতৰ সাৰমৰ্ম মাত্ৰ ৬ টি অধ্যায়ত সামৰি ৰচনা কৰা\"; written when the pandits at Naranarayan's court said the Bhagavata could not be read in a day",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%97%E0%A7%81%E0%A6%A3%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%BE"
+    },
+    {
+      "q": 15,
+      "answer": "Sandhiyar Sur",
+      "note": "published collections list opens \"সন্ধিয়াৰ সুৰ (১৯২৮)\" and includes অলকানন্দা (১৯৬৭); \"'পিতা' নামৰ কবিতাটিৰে মাত্ৰ দহ বছৰ বয়সতে কবি জীৱনৰ পাতনি মেলিছিল\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%A8%E0%A6%B2%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A6%BE_%E0%A6%A6%E0%A7%87%E0%A7%B1%E0%A7%80"
+    },
+    {
+      "q": 16,
+      "answer": "Rajanikanta Bordoloi",
+      "note": "\"বুৰঞ্জীমূলক উপন্যাস হ’ল মনোমতী (১৯০০), দন্দুৱা দ্ৰোহ (১৯০৯), ৰঙ্গিলী (১৯২৫), নিৰ্ম্মল ভকত (১৯২৬), তাম্ৰেশ্বৰীৰ মন্দিৰ (১৯২৬), ৰহদৈ লিগিৰী (১৯৩০)\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A6%9C%E0%A6%A8%E0%A7%80%E0%A6%95%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%AC%E0%A7%B0%E0%A6%A6%E0%A6%B2%E0%A7%88"
+    },
+    {
+      "q": 17,
+      "answer": "Bhattadeva (Baikunthanath Bhagavat Bhattacharya)",
+      "note": "\"ভট্টদেৱে ভাগৱতৰ সাৰমৰ্ম 'কথা-ভাগৱত' ৰচনা কৰে। ইয়াৰ পিছত ভট্টদেৱে 'কথা গীতা', 'কথা-ৰত্নাৱলী' আদি গ্ৰন্থ ৰচনা কৰে\"; \"ওঁক কবিৰত্ন আৰু ভাগৱত ভট্টাচাৰ্য এই দুটা উপাধিৰে বিভূষিত কৰিছিল\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%AD%E0%A6%9F%E0%A7%8D%E0%A6%9F%E0%A6%A6%E0%A7%87%E0%A7%B1"
+    },
+    {
+      "q": 18,
+      "answer": "Katha Bhagavata",
+      "note": "\"এএই সময়তে ভট্টদেৱে প্ৰথমবাৰৰ কাৰণে সাহিত্য ৰচনাত গদ্যক একমাত্ৰ প্ৰকাশৰ মাধ্যম হিচাপে গ্ৰহণ কৰে\"; EN: \"it was Bhattadeva who gave a distinct shape to Assamese prose\"",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 19,
+      "answer": "Mahabharata",
+      "note": "\"মহাৰজা নৰনাৰায়ণৰ অনুৰোধত শতসহস্ৰী মহাভাৰতৰ প্ৰায় ত্ৰিশ হাজাৰ শ্লোক তেওঁ অসমীয়ালৈ অনুবাদ কৰে\"; \"মহাভাৰতৰ ভাঙনিৰ বাবে তেওঁক 'ভাৰতভূষণ' উপাধি প্ৰদান কৰা হৈছিল\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A7%B0%E0%A6%BE%E0%A6%AE_%E0%A6%B8%E0%A7%B0%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%80"
+    },
+    {
+      "q": 20,
+      "answer": "American Baptist Mission, Sivasagar",
+      "note": "based_in = Sibsagar, company = Baptist Missionary Printing Press, first issue January 1846, publisher Oliver Thomas Cutter; as.wiki: headquarters শিৱসাগৰ, founders আমেৰিকান ব্যপ্টিষ্ট মিছনেৰীসকল",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 21,
+      "answer": "Nathan Brown",
+      "note": "\"Orunodoi was founded by Dr. Nathan Brown\"; as.wiki infobox: editor = নাথান ব্ৰাউন (প্ৰতিষ্ঠাপক সম্পাদক)",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 22,
+      "answer": "Homen Borgohain",
+      "note": "notable works list: পিতা-পুত্ৰ (গ্ৰন্থ), অস্তৰাগ, হালধীয়া চৰায়ে বাওধান খায়, আত্মানুসন্ধান, সুবালা, মৎস্যগন্ধা",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%B9%E0%A7%8B%E0%A6%AE%E0%A7%87%E0%A6%A8_%E0%A6%AC%E0%A7%B0%E0%A6%97%E0%A7%8B%E0%A6%B9%E0%A6%BE%E0%A6%9E%E0%A6%BF"
+    },
+    {
+      "q": 23,
+      "answer": "2020",
+      "note": "Jnanpith Award table: \"2020 (56th) Nilamani Phookan — Assamese — Lifetime contribution\"",
+      "source": "https://en.wikipedia.org/wiki/Jnanpith_Award"
+    },
+    {
+      "q": 24,
+      "answer": "2000",
+      "note": "awards = ... Jnanpith Award (2000); pen name Mamoni Raisom Goswami; notable work The Moth Eaten Howdah of the Tusker",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami"
+    }
+  ],
+  "unverified": []
+}

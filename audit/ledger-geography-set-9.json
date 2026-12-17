@@ -1,0 +1,103 @@
+{
+  "batch": 301,
+  "file": "data/mock-test/gk/geography/set-9.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 31,
+    "already_correct": 24,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 6,
+    "explanation_rewrites": 25,
+    "total_corrections": 32,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "high_risk_answers": 25,
+    "contested": 2,
+    "no_source_found": 0,
+    "note": "One wrong answer: the largest container port is Mundra, not JNPT. Four mineral producer questions moved to reserve shares because no ranking exists, and the 'black gold' epithet had no sentence behind it. All 25 keys sat at A and were redistributed."
+  },
+  "factual": [
+    {
+      "q": 13,
+      "was": "Jawaharlal Nehru Port (JNPT)",
+      "now": "Mundra Port (Gujarat), option D replaced",
+      "why": "JNPT's own article calls it the second largest container port, citing 'Mundra pips JNPT to become India's biggest container port'; List of ports in India calls Mundra the largest container port by volume."
+    }
+  ],
+  "structural": [
+    {
+      "q": 1,
+      "fix": "stem: 'largest coal reserves' -> 'about 40 per cent of India's mineral reserves' (no state coal ranking; Jharkhand's 40% is stated)"
+    },
+    {
+      "q": 2,
+      "fix": "stem: 'largest producer of iron ore' -> 'about a quarter of India's iron ore' (reserve share stated)"
+    },
+    {
+      "q": 3,
+      "fix": "stem: 'largest producer of bauxite' -> 'about a third of India's bauxite reserves' (reserve share stated)"
+    },
+    {
+      "q": 4,
+      "fix": "stem: 'largest producer of manganese ore' -> 'largest reserves of diamond and copper' (MOIL, not a state, is the manganese leader)"
+    },
+    {
+      "q": 8,
+      "fix": "stem: 'one of the longest dams in the world' -> 'the longest earthen dam in the world' (exact claim)"
+    },
+    {
+      "q": 21,
+      "fix": "stem: \"mineral called 'black gold'\" -> 'raw material refined into petrol, diesel and kerosene' (epithet unsourced)"
+    }
+  ],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-geography-set-9.json",
+  "report": "audit/report-batch-301.md",
+  "notes": [
+    "Third file in a row with every key at A; the permutation is now routine, the underlying generator is not.",
+    "Mineral production rankings are the weakest area in Wikipedia: coal, iron ore, bauxite and manganese have no state ranking, only reserve shares or a company (MOIL) named as the leader.",
+    "Q13 was the real error of the batch: the container-port crown moved to Mundra years ago and the JNPT article says so itself.",
+    "Q21's 'black gold' had no supporting sentence anywhere in the corpus sources, so the question moved to refining."
+  ]
+}

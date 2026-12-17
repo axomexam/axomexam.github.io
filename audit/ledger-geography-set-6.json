@@ -1,0 +1,92 @@
+{
+  "batch": 298,
+  "file": "data/mock-test/gk/geography/set-6.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 30,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "question_level_fixes": 5,
+    "explanation_rewrites": 25,
+    "total_corrections": 31,
+    "language_fixes": 0,
+    "rebalanced": 21,
+    "high_risk_answers": 25,
+    "contested": 1,
+    "no_source_found": 0,
+    "note": "No wrong answer. The file arrived with 21 of 25 keys at A (run of 18) and one stem printing its own answer; keys were rebuilt to A7 B6 C6 D6 with no run over one. Five stems were rebuilt where the page says something narrower, and all 25 explanations rewritten."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 6,
+      "fix": "stem: 'separates the Assam valley from the Meghalaya plateau' -> 'form the ridges of the Shillong plateau' (the old framing was circular)"
+    },
+    {
+      "q": 13,
+      "fix": "stem: 'flows through Nameri' -> 'lifeline of Nameri' (the river runs along the boundary)"
+    },
+    {
+      "q": 17,
+      "fix": "stem: removed the answer — 'Barak Valley' -> 'the southern valley of Assam where Cachar and Hailakandi lie' (crosscheck A)"
+    },
+    {
+      "q": 6,
+      "fix": "stem: 'largest north-bank tributary' -> 'largest tributary' (article states the outright claim)"
+    },
+    {
+      "q": 20,
+      "fix": "stem: 'longest interstate boundary' -> 'created out of Assam in 1972' (no page gives border lengths)"
+    }
+  ],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 21,
+      "B": 3,
+      "C": 1,
+      "D": 0,
+      "longest_run": 18,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-geography-set-6.json",
+  "report": "audit/report-batch-298.md",
+  "notes": [
+    "The answer-position gate failed on arrival: 21 A's, longest run 18. Options were permuted so the keys read A7 B6 C6 D6 with no run over one; nothing was deleted.",
+    "crosscheck flagged Q17 for printing 'Barak' in its own stem; the stem now describes the valley by its districts.",
+    "Two 'superlative' claims turned out to have no page behind them and were replaced with stated facts, not softened wording.",
+    "Chakrashila's district was wrong in the explanation (Dhubri); the sanctuary is in Kokrajhar with parts in Dhubri."
+  ]
+}

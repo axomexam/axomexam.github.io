@@ -1,0 +1,110 @@
+{
+  "batch": 289,
+  "file": "data/mock-test/gk/economics/set-7.json",
+  "subject": "GK — Economics / Agriculture",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 2,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 25,
+    "total_corrections": 31,
+    "language_fixes": 4,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "No wrong answer. Two stems rebuilt: 'principal cash crop of Assam' (unsourced) and the Golden Revolution (no article anywhere, so the slot now asks horticulture's definition with the key unmoved). Four Assamese repairs: three 'কিৰ' typos, a reversed 'প্ৰতিষ্ঠাপন', Assamese digits in two explanations, and untranslated RBI and SEBI options."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 22,
+      "fix": "stem: 'principal cash crop of Assam' -> 'grown on estates in the Brahmaputra valley, is called Assam's biggest contribution to the world'"
+    },
+    {
+      "q": 9,
+      "fix": "stem 'The Golden Revolution in India is related to?' -> 'Which of these falls within horticulture?'; option D 'Horticulture and honey production' -> 'Fruit and vegetable cultivation'; key stays at D"
+    }
+  ],
+  "language": [
+    {
+      "q": 1,
+      "fix": "AS stem: 'কোন সংস্থাক প্ৰতিষ্ঠাপন কৰিছিল?' (reversed) -> 'কোন সংস্থাৰ ঠাই লৈছিল?'"
+    },
+    {
+      "q": 3,
+      "fix": "AS stem 'কিৰ সৈতে' -> 'কিহৰ সৈতে'"
+    },
+    {
+      "q": 5,
+      "fix": "AS stem 'কিৰ সৈতে' -> 'কিহৰ সৈতে'"
+    },
+    {
+      "q": 9,
+      "fix": "AS stem 'কিৰ সৈতে' -> 'কিহৰ সৈতে'"
+    },
+    {
+      "q": 3,
+      "fix": "AS explanation used Assamese digits ১৯৬০ -> 1960"
+    },
+    {
+      "q": 7,
+      "fix": "AS explanation used Assamese digits ১৯৮০ -> 1980"
+    },
+    {
+      "q": 11,
+      "fix": "options RBI and SEBI given Assamese text"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 5,
+      "B": 4,
+      "C": 7,
+      "D": 9,
+      "longest_run": 2,
+      "result": "PASS"
+    },
+    "after": {
+      "A": 5,
+      "B": 4,
+      "C": 7,
+      "D": 9,
+      "longest_run": 2,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-7.json",
+  "report": "audit/report-batch-289.md",
+  "notes": [
+    "Yellow Revolution turned out to be sourced after all: History of agriculture in the Indian subcontinent lists it as oilseed 1986-1990. A title lookup had returned the Philippines article and I nearly parked it.",
+    "The Golden Revolution has no article in any namespace, matching batch 284. The slot was rebuilt on the Horticulture definition rather than left unsourced.",
+    "Assamese digits slipped into two explanations; the LANG.as_non_ascii_digits gate caught them.",
+    "'কিৰ সৈতে' appeared in three stems; 'কিহৰ সৈতে' is correct.",
+    "Spread passed on arrival, so no rebalance."
+  ]
+}

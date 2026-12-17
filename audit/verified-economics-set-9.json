@@ -1,0 +1,181 @@
+{
+  "batch": 291,
+  "file": "data/mock-test/gk/economics/set-9.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Public finance: budget procedure, GST, deficits, the Finance Commission and receipts. One wrong answer found (the top GST slab), one unsourced label replaced, the rest confirmed sentence by sentence.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 23,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 2,
+    "contested": 0
+  },
+  "corrected": [
+    {
+      "q": 6,
+      "was": "'What is the highest GST slab rate in India?' keyed to 28%",
+      "now": "same stem, options now 28% / 5% / 40% / 18%, keyed to 40%",
+      "answer": "40%",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "quote": "The changes, effective from 22 September 2025, replaced the 12 and 28% rates with two primary rates: 5% and 18%, and a 40% rate for luxury and 'sin' goods. ... As of 22 September 2025, GST in India follows a simplified structure with four standard rates: 0% and 5% for essential goods and services, 18% as the standard rate, and 40% for luxury and sin goods.",
+      "reason": "The 28% slab no longer exists. The key was 28%, and none of the four options held the current top rate, so the question had no correct option at all. 28% moved to option A as the historical distractor and 40% took its place at C, so the key position did not move."
+    },
+    {
+      "q": 22,
+      "was": "'Public expenditure on education and health is an example of?' keyed to 'Social sector expenditure'",
+      "now": "'Government spending on education and health services, such as salaries and medicines, is an example of?' keyed to 'Revenue expenditure'",
+      "answer": "Revenue expenditure",
+      "source": "https://en.wikipedia.org/wiki/Capital_expenditure",
+      "quote": "Capital expenditure or capital expense is the money an organization or corporate entity spends to buy or improve its fixed assets, such as buildings, vehicles, equipment or land.",
+      "reason": "'Social sector expenditure' is an Indian budget-document label with no article; the revenue-versus-capital split is defined. Salaries and medicines are running costs, so they are revenue expenditure, and the key stays at C."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "1st February",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India",
+      "note": "\"In 2017 ... announced that the budget would now be presented on February 1\"; \"The Government of India presents the Union Budget on the first day of February\""
+    },
+    {
+      "q": 1,
+      "answer": "The Finance Minister",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India",
+      "note": "\"Prior to 2017, the budget was presented by the Finance Minister in the Parliament\"; the budget division of the Department of Economic Affairs prepares it"
+    },
+    {
+      "q": 2,
+      "answer": "Annual Financial Statement",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India",
+      "note": "\"The Union Budget of India, also known as the Annual Financial Statement under Article 112 of the Indian Constitution\""
+    },
+    {
+      "q": 3,
+      "answer": "1st July 2017",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "\"The tax took effect on 1 July 2017 through the 101st Amendment to the Indian Constitution; the day is marked as GST day\""
+    },
+    {
+      "q": 4,
+      "answer": "The Union Finance Minister",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "\"The Union Finance Minister, who serves as the Chairperson\"; \"Nirmala Sitharaman, in her capacity as the Union Finance Minister, is the incumbent Chairperson of the GST Council\""
+    },
+    {
+      "q": 5,
+      "answer": "A destination-based indirect tax",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "\"The revenue accrues to the state where goods or services are consumed rather than where they are produced\""
+    },
+    {
+      "q": 7,
+      "answer": "Total expenditure over total receipts excluding borrowings",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India",
+      "note": "\"fiscal deficit is defined as revenue receipts plus total non-debt receipts minus total expenditure\" — the same statement, written as expenditure minus non-debt receipts"
+    },
+    {
+      "q": 8,
+      "answer": "Revenue expenditure over revenue receipts",
+      "source": "https://en.wikipedia.org/wiki/Fiscal_Responsibility_and_Budget_Management_Act,_2003",
+      "note": "\"Revenue Deficit is defined in the act as the difference between the revenue expenditure and revenue receipts\""
+    },
+    {
+      "q": 9,
+      "answer": "Interest payments",
+      "source": "https://en.wikipedia.org/wiki/Government_budget_balance",
+      "note": "\"The government budget balance can be broken down into the primary balance and interest payments on accumulated government debt\"; OECD defines primary balance as net borrowing \"excluding interest payments\""
+    },
+    {
+      "q": 10,
+      "answer": "5 years",
+      "source": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "\"As per the constitution, the commission is appointed every five years and consists of a chairman and four other members\""
+    },
+    {
+      "q": 11,
+      "answer": "Distribution of taxes between the Centre and the States",
+      "source": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "commissions \"to define the financial relations between the central government of India and the individual state governments\"; the 14th FC page describes \"tax devolution ... the primary route of resources to the states\""
+    },
+    {
+      "q": 12,
+      "answer": "Article 280",
+      "source": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "\"constituted by the President of India under Article 280 of the Indian Constitution\""
+    },
+    {
+      "q": 13,
+      "answer": "Article 112",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India",
+      "note": "\"also known as the Annual Financial Statement under Article 112\""
+    },
+    {
+      "q": 14,
+      "answer": "42%",
+      "source": "https://en.wikipedia.org/wiki/Fourteenth_Finance_Commission",
+      "note": "\"recommends to increase the tax devolution of the divisible pool to states to 42% for years 2015 to 2020. This is 10% more compared to 32% target set by 13th financial commission\""
+    },
+    {
+      "q": 15,
+      "answer": "Preparing the budget afresh without reference to the previous year",
+      "source": "https://en.wikipedia.org/wiki/Zero-based_budgeting",
+      "note": "\"a budgeting method that requires all expenses to be justified and approved in each new budget period\""
+    },
+    {
+      "q": 16,
+      "answer": "Borrowings",
+      "source": "https://en.wikipedia.org/wiki/Fiscal_Responsibility_and_Budget_Management_Act,_2003",
+      "note": "\"the use of capital receipts of the Government (including market borrowings)\" — borrowings sit inside capital receipts"
+    },
+    {
+      "q": 17,
+      "answer": "Tax revenue",
+      "source": "https://en.wikipedia.org/wiki/Union_budget_of_India",
+      "note": "\"Total Receipts includes tax revenue, non-tax revenue and capital receipts\" — tax revenue is on the revenue side, since capital receipts are defined by borrowing and asset sales"
+    },
+    {
+      "q": 18,
+      "answer": "Income tax",
+      "source": "https://en.wikipedia.org/wiki/Direct_tax",
+      "note": "a direct tax is \"imposed upon an individual person ... as distinct from a tax imposed upon a transaction\", so its burden cannot be shifted"
+    },
+    {
+      "q": 19,
+      "answer": "Land revenue",
+      "source": "https://en.wikipedia.org/wiki/Taxation_in_India",
+      "note": "State List entry 45: \"Land revenue, including the assessment and collection of revenue, the maintenance of land records\""
+    },
+    {
+      "q": 20,
+      "answer": "Borrowing or printing money to cover a budget deficit",
+      "source": "https://en.wikipedia.org/wiki/Debt_monetization",
+      "note": "\"the practice of a government borrowing money from the central bank to finance public spending\"; Deficit spending: \"Where deficits are being funded by borrowing\""
+    },
+    {
+      "q": 21,
+      "answer": "The Ministry of Finance",
+      "source": "https://en.wikipedia.org/wiki/Economic_Survey_of_India",
+      "note": "\"an annual document of the Ministry of Finance ... The Department of Economic Affairs presents the Survey in Parliament every year, just before the Union budget\""
+    },
+    {
+      "q": 23,
+      "answer": "An indirect tax",
+      "source": "https://en.wikipedia.org/wiki/Indirect_tax",
+      "note": "\"An indirect tax is collected by an intermediary (such as a retail store) from the person (such as the consumer) who pays the tax included in the price\""
+    },
+    {
+      "q": 24,
+      "answer": "K. C. Neogy",
+      "source": "https://en.wikipedia.org/wiki/Finance_Commission",
+      "note": "table: First Finance Commission, year of establishment 1951, chairman K. C. Neogy"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "One real wrong answer: the top GST slab is 40% since 22 September 2025, and the file still keyed 28% with no 40% option at all.",
+    "Q23's 'social sector expenditure' has no article, so the slot now asks the revenue-versus-capital split, which does.",
+    "Q17 is the weakest of the confirmations: no article says 'tax revenue is a revenue receipt' in those words, so the Union budget's receipts breakdown plus the FRBM definition of capital receipts carries it."
+  ]
+}

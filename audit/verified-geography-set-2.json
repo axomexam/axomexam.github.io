@@ -1,0 +1,180 @@
+{
+  "batch": 294,
+  "file": "data/mock-test/gk/geography/set-2.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Geography: Assam's wetlands and rivers, Indian physical geography, and the standard superlatives. One wrong answer, one explanation rebuilt from scratch, the rest confirmed by quote.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 24,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 1,
+    "contested": 0
+  },
+  "corrected": [
+    {
+      "q": 5,
+      "was": "'Orang National Park is popularly known by which nickname?' keyed to 'Mini Kaziranga'",
+      "now": "'Orang National Park was declared a national park in which year?' keyed to 1999",
+      "answer": "1999",
+      "source": "https://en.wikipedia.org/wiki/Orang_National_Park",
+      "quote": "It was established as a sanctuary in 1985 and declared a national park on 13 April 1999.",
+      "reason": "The answer was wrong as sourced: no article gives Orang that nickname, and the only page that uses it — Jagiroad — applies it to Pobitora Wildlife Sanctuary. The park's own article gives the 1999 upgrade, so the slot was rebuilt on that; key stays at C, with 1985 (sanctuary) and 1974 (Kaziranga's park year) as distractors."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Kanyakumari (Cape Comorin)",
+      "source": "https://en.wikipedia.org/wiki/Kanyakumari",
+      "note": "\"is the southernmost tip of the contiguous Indian subcontinent and the southernmost city in mainland India\""
+    },
+    {
+      "q": 1,
+      "answer": "Gravitational pull of the Moon and the Sun",
+      "source": "https://en.wikipedia.org/wiki/Tide",
+      "note": "tides are the rise and fall of sea levels caused by the combined gravitational pull of the Moon and the Sun"
+    },
+    {
+      "q": 2,
+      "answer": "Siang (Dihang)",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "note": "\"it crosses the China-India line of actual control to enter northern Arunachal Pradesh, where it is known as the Dihang (or Siang) River\""
+    },
+    {
+      "q": 3,
+      "answer": "Sahara",
+      "source": "https://en.wikipedia.org/wiki/Sahara",
+      "note": "\"With an area of 9,200,000 km2, it is the largest hot desert in the world and the third-largest desert overall\""
+    },
+    {
+      "q": 4,
+      "answer": "Deepor Beel",
+      "source": "https://en.wikipedia.org/wiki/List_of_Ramsar_sites_in_India",
+      "note": "state table: Assam — 1 site, Deepor Beel, designated 19 August 2002; being the only one, it is also the first"
+    },
+    {
+      "q": 6,
+      "answer": "Srinagar to Kanyakumari",
+      "source": "https://en.wikipedia.org/wiki/National_Highway_44_(India)",
+      "note": "\"officially listed as running over 4,112 km from Srinagar to Kanyakumari. It is the longest national highway in India.\""
+    },
+    {
+      "q": 7,
+      "answer": "Golden langur",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "note": "\"known for its rare and endangered endemic wildlife such as the Assam roofed turtle, hispid hare, golden langur and pygmy hog\""
+    },
+    {
+      "q": 8,
+      "answer": "Aravalli range",
+      "source": "https://en.wikipedia.org/wiki/Aravalli_Range",
+      "note": "\"The Aravalli Range is the oldest fold-mountain belt in India, dating back to the Paleoproterozoic era\""
+    },
+    {
+      "q": 9,
+      "answer": "West Bengal",
+      "source": "https://en.wikipedia.org/wiki/Jute",
+      "note": "\"In India, West Bengal is the largest producer of jute.\""
+    },
+    {
+      "q": 10,
+      "answer": "1985",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "infobox: designation1 = WHS, designation1_date = 1985 (9th session), criteria ix, x"
+    },
+    {
+      "q": 11,
+      "answer": "5 hours 30 minutes",
+      "source": "https://en.wikipedia.org/wiki/Indian_Standard_Time",
+      "note": "IST is UTC+05:30, on the 82 degrees 30 minutes east meridian"
+    },
+    {
+      "q": 12,
+      "answer": "Meghna",
+      "source": "https://en.wikipedia.org/wiki/Barak_River",
+      "note": "\"It flows into Bangladesh where it bifurcates into the Surma River and the Kushiyara River which converge again to become the Meghna\""
+    },
+    {
+      "q": 13,
+      "answer": "West to East",
+      "source": "https://en.wikipedia.org/wiki/Earth%27s_rotation",
+      "note": "the Earth rotates eastward, counter-clockwise seen from the north pole"
+    },
+    {
+      "q": 14,
+      "answer": "Ganga",
+      "source": "https://en.wikipedia.org/wiki/National_Waterway_1",
+      "note": "\"NW-1 or Ganga-Bhagirathi-Hooghly river system ... runs from Prayagraj ... to Haldia ... across the Ganges river\""
+    },
+    {
+      "q": 15,
+      "answer": "Meghalaya",
+      "source": "https://en.wikipedia.org/wiki/Kopili_River",
+      "note": "infobox: source1_location = Meghalaya Plateau, elevation 1,967 m"
+    },
+    {
+      "q": 16,
+      "answer": "Sharavati",
+      "source": "https://en.wikipedia.org/wiki/Jog_Falls",
+      "note": "infobox: watercourse = Sharavati River; the falls drop in four streams, Raja, Rani, Roarer and Rocket"
+    },
+    {
+      "q": 17,
+      "answer": "M. S. Swaminathan",
+      "source": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+      "note": "led the introduction of high-yielding wheat and rice varieties, called the father of the Green Revolution in India"
+    },
+    {
+      "q": 18,
+      "answer": "Guwahati",
+      "source": "https://en.wikipedia.org/wiki/Deepor_Beel",
+      "note": "infobox: location = Guwahati, Kamrup district, Assam"
+    },
+    {
+      "q": 19,
+      "answer": "Pacific Ocean",
+      "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+      "note": "largest and deepest of the oceans, about a third of the earth's surface"
+    },
+    {
+      "q": 20,
+      "answer": "Luit",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "note": "Names section: the Assamese names are Brohmoputro and Luit"
+    },
+    {
+      "q": 21,
+      "answer": "1974",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "infobox: established 11 February 1974 as national park"
+    },
+    {
+      "q": 22,
+      "answer": "High temperature and heavy rainfall",
+      "source": "https://en.wikipedia.org/wiki/Laterite",
+      "note": "laterite forms in hot, wet tropical areas by intense leaching of the parent rock"
+    },
+    {
+      "q": 23,
+      "answer": "Richter scale",
+      "source": "https://en.wikipedia.org/wiki/Richter_scale",
+      "note": "the Richter magnitude scale measures earthquake size from seismograph records"
+    },
+    {
+      "q": 24,
+      "answer": "West Bengal",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_West_Bengal",
+      "note": "\"The state is the largest source of the important food crop of rice ... with an annual output of around 16.76 million tonnes\""
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "One wrong answer: Orang is not 'Mini Kaziranga' on any article, and the page that uses the nickname applies it to Pobitora.",
+    "Deepor Beel is Assam's only Ramsar site, so 'first' is entailed rather than stated.",
+    "Q22 and Q11 both concern Kaziranga years; the audit left them apart because one is the park declaration (1974) and the other the World Heritage inscription (1985).",
+    "Assamese had no typos this time; all 25 explanations were tautologies or stubs and were rewritten."
+  ],
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py"
+}

@@ -1,0 +1,75 @@
+{
+  "batch": 282,
+  "file": "data/mock-test/gk/economics/set-1.json",
+  "subject": "GK — Economics",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 2,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 25,
+    "total_corrections": 27,
+    "language_fixes": 1,
+    "rebalanced": 25,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "No answer was wrong. Q24's 'principal cash crop' has no source and now asks what the Economy of Assam page calls Assam's biggest contribution to the world. Q16 option C was left as 'SEBI' in Assamese and now carries the Assamese name. Every explanation was rewritten in both languages, and answer positions were rebalanced from B=8 per cent."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 23,
+      "fix": "stem replaced (EN and AS): 'principal cash crop of Assam' is on neither wiki, the page says 'Assam's biggest contribution to the world is its tea'"
+    },
+    {
+      "q": 15,
+      "fix": "option C Assamese text: 'SEBI' to 'ভাৰতীয় চিকিউৰিটিজ আৰু বিনিময় পৰিষদ (SEBI)'"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "A": 6,
+    "B": 7,
+    "C": 6,
+    "D": 6,
+    "longest_run": 1,
+    "result": "PASS",
+    "before": {
+      "A": 7,
+      "B": 2,
+      "C": 10,
+      "D": 6,
+      "longest_run": 4
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-1.json",
+  "report": "audit/report-batch-282.md",
+  "notes": [
+    "All 25 answers confirmed against Wikipedia with a quote; the counter does not move because nothing was wrong.",
+    "Yellow Revolution, the plain en.wiki title, is the Philippine revolution; the oilseed fact comes from History of agriculture in the Indian subcontinent.",
+    "The RBI page has both 1934 and 1935; the infobox and history give 1 April 1935."
+  ]
+}

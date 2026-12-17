@@ -1,0 +1,210 @@
+{
+  "batch": 284,
+  "file": "data/mock-test/gk/economics/set-2.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "National income, money and banking, taxation and food security, then Assam's oil history. Each answer was matched to a sentence on its own page; the RBI page was used for the policy rates and the coin and note rule, and the Oil India page for the Naharkatiya discovery.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 4,
+    "contested": 0,
+    "note": "One stem named the wrong company: the first post-independence oilfield at Naharkatiya was found by Assam Oil, not ONGC. One question asked about the Golden Revolution, which has no page on either wiki, and now asks the Green Revolution instead. Two stems were reworded, and ten options that were pure Latin script in Assamese were given Assamese text."
+  },
+  "corrected": [
+    {
+      "q": 22,
+      "was": "'first oil discovery made by ONGC in independent India ... at which place'",
+      "now": "'Early in the 1950s, Assam Oil discovered the first new oilfield of post-independence India. Where was it?'",
+      "answer": "Naharkatia (Naharkatiya)",
+      "source": "https://en.wikipedia.org/wiki/Oil_India",
+      "quote": "Early in 1950s, Assam Oil discovered the first new oilfield in post-independence India, under the leadership of the geologist W. B. Metre, at Naharkatiya."
+    },
+    {
+      "q": 9,
+      "was": "'Golden Revolution' ... which product",
+      "now": "'Green Revolution in India' ... which crop",
+      "answer": "Wheat",
+      "source": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "quote": "Major milestones in this undertaking were the development of high-yielding varieties of wheat, and rust-resistant strains of wheat."
+    },
+    {
+      "q": 20,
+      "was": "'Which of the following taxes was NOT subsumed into GST?'",
+      "now": "'GST subsumed a group of taxes in 2017. Which of these taxes was left outside GST?'",
+      "answer": "Income Tax",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "quote": "subsumed several taxes and levies, which includes central excise duty, services tax, additional customs duty, surcharges, state-level value added tax and octroi"
+    },
+    {
+      "q": 23,
+      "was": "'first tea garden of Assam (set up by the East India Company) ... 1830s'",
+      "now": "'The first tea garden of Assam, established in 1837, was at which place?'",
+      "answer": "Chabua",
+      "source": "https://en.wikipedia.org/wiki/Chabua",
+      "quote": "In 1837, the first English tea garden was established at Chabua in Upper Assam"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Depreciation",
+      "source": "https://en.wikipedia.org/wiki/Net_national_income",
+      "note": "\"net national income (NNI) is Gross national income (GNI) minus depreciation\""
+    },
+    {
+      "q": 1,
+      "answer": "Agriculture (primary) sector",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_India",
+      "note": "\"the sector employed 51.2 crore persons or 45.5% of the workforce in India are employed in agriculture\"; services 34%"
+    },
+    {
+      "q": 2,
+      "answer": "Central Board of Indirect Taxes and Customs (CBIC)",
+      "source": "https://en.wikipedia.org/wiki/Central_Board_of_Indirect_Taxes_and_Customs",
+      "note": "\"oversees the administration of indirect taxes, including customs duties, excise duties, and the Goods and Services Tax\""
+    },
+    {
+      "q": 3,
+      "answer": "1965",
+      "source": "https://en.wikipedia.org/wiki/Food_Corporation_of_India",
+      "note": "infobox \"founded = 1965-01-14\"; the lead names the Food Corporation Act, 1964 as the enabling law"
+    },
+    {
+      "q": 4,
+      "answer": "National income divided by total population",
+      "source": "https://en.wikipedia.org/wiki/Per_capita_income",
+      "note": "\"measures the average income earned per person in a given area\""
+    },
+    {
+      "q": 5,
+      "answer": "Poorest of the poor families",
+      "source": "https://en.wikipedia.org/wiki/Antyodaya_Anna_Yojana",
+      "note": "\"to provide highly subsidised food to millions of the poorest families\", launched 25 December 2000"
+    },
+    {
+      "q": 6,
+      "answer": "Income Tax",
+      "source": "https://en.wikipedia.org/wiki/Direct_tax",
+      "note": "\"a direct tax is a tax imposed upon a person or property as distinct from a tax imposed upon a transaction\""
+    },
+    {
+      "q": 7,
+      "answer": "2013",
+      "source": "https://en.wikipedia.org/wiki/National_Food_Security_Act,_2013",
+      "note": "\"It was signed into law on 12 September 2013, effective retroactively from 5 July 2013\""
+    },
+    {
+      "q": 8,
+      "answer": "Repo rate",
+      "source": "https://en.wikipedia.org/wiki/Repurchase_agreement",
+      "note": "\"The rate at which the RBI lends to commercial banks is called the repo rate\""
+    },
+    {
+      "q": 9,
+      "answer": "Wheat",
+      "source": "https://en.wikipedia.org/wiki/Green_Revolution_in_India",
+      "note": "\"Major milestones in this undertaking were the development of high-yielding varieties of wheat, and rust-resistant strains of wheat\"; introduced in Punjab in late 1966-67"
+    },
+    {
+      "q": 10,
+      "answer": "The RBI in the form of cash",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "note": "\"The share of net demand and time liabilities that banks must maintain as cash with the RBI\""
+    },
+    {
+      "q": 11,
+      "answer": "Government of India",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "note": "\"coins are minted by, and ₹1 notes are issued by the Government of India (GoI)\"; 1-rupee note page: \"the only one being issued by the Government of India\""
+    },
+    {
+      "q": 12,
+      "answer": "Digboi",
+      "source": "https://en.wikipedia.org/wiki/Digboi",
+      "note": "\"the first oil well in Asia was drilled\" at Digboi; Economy of Assam separately credits a 1867 well at Makum, noted below"
+    },
+    {
+      "q": 13,
+      "answer": "Indian Oil Corporation (IOC)",
+      "source": "https://en.wikipedia.org/wiki/Digboi_Refinery",
+      "note": "\"came into the fold of the Indian Oil Corporation Limited\"; infobox owner IOC, taken over in 1981"
+    },
+    {
+      "q": 14,
+      "answer": "1962",
+      "source": "https://en.wikipedia.org/wiki/Guwahati_Refinery",
+      "note": "\"commissioned on 1 January 1962 and is the first public sector refinery in India\", at Noonmati"
+    },
+    {
+      "q": 15,
+      "answer": "GST",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "\"GST is an indirect tax in India that replaced several earlier taxes\""
+    },
+    {
+      "q": 16,
+      "answer": "The Central Bank (RBI)",
+      "source": "https://en.wikipedia.org/wiki/Reserve_Bank_of_India",
+      "note": "\"It acts as the lender of the last resort by providing emergency advances to the banks\""
+    },
+    {
+      "q": 17,
+      "answer": "A sustained rise in the general price level",
+      "source": "https://en.wikipedia.org/wiki/Inflation",
+      "note": "\"The opposite of inflation is deflation, a decrease in the general price level\"; \"inflation corresponds to a reduction in the purchasing power of money\""
+    },
+    {
+      "q": 18,
+      "answer": "Central Board of Direct Taxes (CBDT)",
+      "source": "https://en.wikipedia.org/wiki/Central_Board_of_Direct_Taxes",
+      "note": "\"oversees the administration of direct taxes, including income tax and corporate tax\""
+    },
+    {
+      "q": 19,
+      "answer": "Service (tertiary) sector",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_India",
+      "note": "infobox: \"Agriculture: 17.7% / Industry: 27.6% / Services: 54.7% (FY 2023-24)\""
+    },
+    {
+      "q": 20,
+      "answer": "Income Tax",
+      "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+      "note": "\"subsumed several taxes ... central excise duty, services tax, additional customs duty, surcharges, state-level value added tax and octroi\" - income tax is not among them"
+    },
+    {
+      "q": 21,
+      "answer": "Fair price shops (ration shops)",
+      "source": "https://en.wikipedia.org/wiki/Public_distribution_system",
+      "note": "\"through a network of fair price shops (also known as ration shops)\""
+    },
+    {
+      "q": 22,
+      "answer": "Naharkatia (Naharkatiya)",
+      "source": "https://en.wikipedia.org/wiki/Oil_India",
+      "note": "\"Early in 1950s, Assam Oil discovered the first new oilfield in post-independence India ... at Naharkatiya\"; Oil India was formed in 1959 to operate it"
+    },
+    {
+      "q": 23,
+      "answer": "Chabua",
+      "source": "https://en.wikipedia.org/wiki/Chabua",
+      "note": "\"In 1837, the first English tea garden was established at Chabua in Upper Assam; in 1840, the Assam Tea Company began the commercial\""
+    },
+    {
+      "q": 24,
+      "answer": "Reverse repo rate",
+      "source": "https://en.wikipedia.org/wiki/Repurchase_agreement",
+      "note": "\"a reverse repo facility is a security-selling party allowing buyers with cash to effectively lend it to the facility at interest\" - the RBI borrows in a reverse repo"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "The Golden Revolution could not be sourced: en Golden Revolution redirects to Saffron Revolution, the 2007 protests in Myanmar, and neither Agriculture in India nor as.wiki carries the phrase. That question now asks the Green Revolution, whose wheat milestones are on the Green Revolution in India page.",
+    "The answer to Q23 was right (Naharkatiya) but the stem credited ONGC, which did not exist until 1956; Oil India's own page says Assam Oil found the field in the early 1950s.",
+    "Digboi and Makum compete for the first Asian oil well: en Digboi says the first oil well in Asia was drilled there, Economy of Assam credits a 1867 well at Makum. The question follows the Digboi page.",
+    "FCI's infobox says founded 14 January 1965 while its lead names the Food Corporations Act, 1964; the Act is the enabling law, the corporation began in 1965.",
+    "Ten options were pure Latin script in the Assamese column (GST, BPCL, HPCL, ONGC, NABARD, SIDBI, SEBI, SLR, CRR) and now carry Assamese names with the acronym in brackets."
+  ]
+}

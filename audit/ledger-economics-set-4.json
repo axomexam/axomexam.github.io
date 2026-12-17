@@ -1,0 +1,78 @@
+{
+  "batch": 286,
+  "file": "data/mock-test/gk/economics/set-4.json",
+  "subject": "GK — Economics",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 25,
+    "total_corrections": 29,
+    "language_fixes": 4,
+    "rebalanced": 1,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "Cleanest file of the session on facts: every one of the 25 answers is right and no stem invented anything. All the work was language and explanation: 25 explanations rewritten from 19 tautologies and 14 too-short English versions, four acronym options given Assamese text, and the answer spread rebalanced from A6 B8 C9 D2 to A6 B6 C6 D7."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 3,
+      "fix": "options UNDP, WTO and IMF got Assamese text"
+    },
+    {
+      "q": 22,
+      "fix": "option SEBI got Assamese text"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 6,
+      "B": 8,
+      "C": 9,
+      "D": 2,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 6,
+      "B": 6,
+      "C": 6,
+      "D": 7,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-4.json",
+  "report": "audit/report-batch-286.md",
+  "notes": [
+    "First batch this session with zero wrong answers and zero invented stem claims.",
+    "The 1979 Task Force wording had to carry the year, otherwise the 2100-calorie option reads as correct for the urban line.",
+    "The fiscal deficit answer rests on the Indian convention that borrowings are not receipts; the encyclopaedia gives the same gap only as expenditures minus revenue.",
+    "Rebalancing moved options but the answer text of all 25 questions was checked after the move."
+  ]
+}

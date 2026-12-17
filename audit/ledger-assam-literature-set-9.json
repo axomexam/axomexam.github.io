@@ -1,0 +1,202 @@
+{
+  "batch": 281,
+  "file": "data/mock-test/gk/assam-literature/set-9.json",
+  "subject": "assam-literature",
+  "questions": 25,
+  "checked_on": "2026-12-17",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 12,
+    "fixed": 25,
+    "already_correct": 0,
+    "removed": 0,
+    "factual_wrong": 12,
+    "structural_fixes": 14,
+    "question_level_fixes": 14,
+    "explanation_rewrites": 25,
+    "total_corrections": 39,
+    "language_fixes": 1,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "Four answers were wrong: the Gita Govinda translation (Rama Saraswati, not Sankardeva), Ananda Lahari (Ananta Acharya, not Sankardeva), the first Assamese novel (Bhanumati, not Phoolmoni) and Agnikobi (Kamalakanta, not Hem Barua). Eight stems carried a claim no page supports. Two option texts were replaced because the right person was not among the four; no question or option was removed."
+  },
+  "factual": [
+    {
+      "q": 6,
+      "was": "'Gita Govinda' translated into Assamese by Sankardeva",
+      "now": "Rama Saraswati",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature",
+      "quote": "Rama Saraswati's translation of the Mahabharata, Geeta Govinda and Vadha Kavyas"
+    },
+    {
+      "q": 7,
+      "was": "'Ananda Lahari' composed by Sankardeva",
+      "now": "Ananta Acharya (option A rewritten)",
+      "source": "https://as.wikipedia.org/wiki/অনন্ত_আচাৰ্য",
+      "quote": "‘আনন্দ লহৰী’ গ্ৰন্থখন তেওঁ ৰচনা কৰা"
+    },
+    {
+      "q": 9,
+      "was": "first Assamese novel = Phoolmoni (1868) by Gunabhiram Barua",
+      "now": "Bhanumati (1891)",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_উপন্যাস",
+      "quote": "ভানুমতীক প্ৰথম পূৰ্ণাংগ অসমীয়া উপন্যাস হিচাপে গণ্য কৰা হয়"
+    },
+    {
+      "q": 20,
+      "was": "Agnikabi = Hem Barua",
+      "now": "Kamalakanta Bhattacharya (option A rewritten)",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্যিকৰ_ছদ্ম_নাম_আৰু_বিভূষিত_উপাধিৰ_তালিকা",
+      "quote": "অগ্নিকবি → কমলাকান্ত ভট্টাচাৰ্য্য"
+    },
+    {
+      "q": 1,
+      "was": "'Naam Guru' = Madhavdeva (title not on any page)",
+      "now": "'Who composed the Naam Ghosha?' = Madhavdeva",
+      "source": "https://en.wikipedia.org/wiki/Naam_Ghosa",
+      "quote": "composed by Madhavdeva … the foremost disciple of Sankardeva"
+    },
+    {
+      "q": 4,
+      "was": "Buranjis 'primarily written' in Assamese",
+      "now": "first in Ahom, from the 16th century also in Assamese",
+      "source": "https://en.wikipedia.org/wiki/Buranji",
+      "quote": "written initially in the Ahom Language and from the 16th century additionally in the Assamese language"
+    },
+    {
+      "q": 11,
+      "was": "play 'Nilamani' by Padmanath (work not on his page)",
+      "now": "play 'Joymoti' (1900) by Padmanath",
+      "source": "https://as.wikipedia.org/wiki/পদ্মনাথ_গোহাঞি_বৰুৱা",
+      "quote": "সেই নাটকৰ ভিতৰত হ’ল – জয়মতী (১৯০০), গদাধৰ (১৯০৭)"
+    },
+    {
+      "q": 14,
+      "was": "Burhi Aair Sadhu called the 'first' children's collection",
+      "now": "the collection published in 1912",
+      "source": "https://as.wikipedia.org/wiki/বুঢ়ী_আইৰ_সাধু",
+      "quote": "author = লক্ষ্মীনাথ বেজবৰুৱা … pub_date = ১৯১২"
+    },
+    {
+      "q": 16,
+      "was": "'editor of Orunodoi' (two defensible answers)",
+      "now": "the name printed as editor from 1850 = Nathan Brown",
+      "source": "https://as.wikipedia.org/wiki/অৰুণোদই",
+      "quote": "১৮৫০ চনৰ পৰাহে সম্পাদক হিচাপে নাথান ব্ৰাউনৰ নাম প্ৰকাশ কৰা হয়"
+    },
+    {
+      "q": 19,
+      "was": "'Buranji Bidushi' = Suryya Kumar Bhuyan (title not on any page)",
+      "now": "recovered and edited many old Buranjis = Bhuyan",
+      "source": "https://as.wikipedia.org/wiki/সূৰ্যকুমাৰ_ভূঞা",
+      "quote": "প্ৰাচীন বুৰঞ্জী বিষয়ক বহুবোৰ গ্ৰন্থ উদ্ধাৰ কৰি সম্পাদনা কৰাৰ"
+    },
+    {
+      "q": 21,
+      "was": "novel 'Saudor' by Chaliha (no such work on any page)",
+      "now": "story collection 'Ashanta Electron' (1962)",
+      "source": "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha",
+      "quote": "anthologies – Ashanta Electron (1962)"
+    },
+    {
+      "q": 24,
+      "was": "'Kabi Guru' = Raghunath Choudhary (Tagore's title)",
+      "now": "'Kabi Ratna' from the Kamrup Sanjivani Sabha = Raghunath Choudhary",
+      "source": "https://as.wikipedia.org/wiki/ৰঘুনাথ_চৌধাৰী",
+      "quote": "কামৰূপ সঞ্জীৱনী সভাই তেখেতক ‘কবিৰত্ন’ উপাধিৰে বিভূষিত কৰে"
+    }
+  ],
+  "structural": [
+    {
+      "q": 6,
+      "fix": "key moved from D to B"
+    },
+    {
+      "q": 9,
+      "fix": "key moved from A to B"
+    },
+    {
+      "q": 7,
+      "fix": "option A rewritten from Sankardeva to Ananta Acharya"
+    },
+    {
+      "q": 20,
+      "fix": "option A rewritten from Hem Barua to Kamalakanta Bhattacharya"
+    },
+    {
+      "q": 1,
+      "fix": "stem replaced (EN and AS)"
+    },
+    {
+      "q": 4,
+      "fix": "stem replaced (EN and AS)"
+    },
+    {
+      "q": 11,
+      "fix": "stem replaced (EN and AS)"
+    },
+    {
+      "q": 14,
+      "fix": "stem replaced (EN and AS)"
+    },
+    {
+      "q": 16,
+      "fix": "stem replaced (EN and AS)"
+    },
+    {
+      "q": 19,
+      "fix": "stem replaced (EN and AS)"
+    },
+    {
+      "q": 21,
+      "fix": "stem replaced (EN and AS)"
+    },
+    {
+      "q": 24,
+      "fix": "stem replaced (EN and AS)"
+    },
+    {
+      "q": 17,
+      "fix": "AS stem kept the English book title instead of a transliteration"
+    },
+    {
+      "q": 11,
+      "fix": "explanation dropped the unsourced 'first Assamese playwright' claim"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "A": 6,
+    "B": 4,
+    "C": 10,
+    "D": 5,
+    "longest_run": 4,
+    "result": "PASS"
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-assam-literature-set-9.json",
+  "report": "audit/report-batch-281.md",
+  "notes": [
+    "Bhanumati is now the first novel in three batches; the year is 1891 on the novel page and in Padmanath's infobox, 1890 in the Padmanath page lead.",
+    "Four answers were wrong and eight stems carried a claim no page supports. Nothing was reworded to hide a wrong key.",
+    "Two option texts had to change because the correct person was not among the four: Ananta Acharya and Kamalakanta Bhattacharya.",
+    "Positions sit at the 40% limit on C, which the gate allows; the spread was not reshuffled because the check passes."
+  ]
+}

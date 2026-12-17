@@ -1,0 +1,203 @@
+{
+  "batch": 279,
+  "file": "data/mock-test/gk/assam-literature/set-7.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "method": "This is the Orunodoi and language-movement set, so every date was checked against the page that states it rather than against memory: 1846, 1836, 1873, 1890, 1900 and 1917. Three titles turned out to belong elsewhere, all of them epithets or firsts that exam books repeat: father of modern Assamese prose, first Assamese magazine, and the Kaviraj title.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 3,
+    "contested": 0,
+    "note": "The father of modern Assamese prose, the first Assamese magazine and the Kaviraj title are all unsupported; three stems were rebuilt on sourced facts about the same person or periodical. The first-drama label was narrowed to first social drama, which is what the source says. No answer text changed and no answer moved."
+  },
+  "corrected": [
+    {
+      "q": 7,
+      "was": "\"Who is regarded as the father of modern Assamese prose?\" answered Hemchandra Baruah",
+      "now": "\"Who was known in Assamese literature as 'Bhaxar Oja'?\" answered Hemchandra Baruah",
+      "why": "Neither of his pages calls Hemchandra Baruah the father of modern Assamese prose. The Assamese literature page gives the father of Assamese prose to Bhattadeva, and the Assamese page on Bhattadeva says the same outright. What both Barua pages do give him is the name Bhaxar Oja, so the stem now asks for that. Answer stayed D.",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    },
+    {
+      "q": 10,
+      "was": "\"Which was the first Assamese magazine?\" answered Assam Bilasini",
+      "now": "\"Which periodical, begun in 1871, came out from Majuli as the mouthpiece of the Auniati Satra?\" answered Assam Bilasini",
+      "why": "The first Assamese magazine is Orunodoi, and the Orunodoi page says so in its first line; the Assam Bilasini page makes no such claim and only records its own history. The 1871 start, the Auniati Satra initiative of Dattadev Goswami and the 1883 closure are all on that page, so the stem now rests on them. Answer stayed B.",
+      "source": "https://as.wikipedia.org/wiki/আসাম_বিলাসিনী_(আলোচনী)"
+    },
+    {
+      "q": 24,
+      "was": "\"Who is known by the title 'Kaviraj' in Assamese literature?\" answered Hemchandra Goswami",
+      "now": "\"Who wrote the first Assamese sonnet, 'Priyotomar Chithi'?\" answered Hemchandra Goswami",
+      "why": "No page gives Hemchandra Goswami the title Kaviraj. The as.wiki article কবিৰাজ describes a medieval Gujarat and Rajasthan court title, and the list of Assamese poets uses it for কবিৰাজ চক্ৰৱৰ্তী and কবিৰাজ ৰামনাৰায়ণ চক্ৰৱৰ্ত্তী, both eighteenth century. His own page does say he wrote the first Assamese sonnet, so the stem now asks for that. Answer stayed A.",
+      "source": "https://as.wikipedia.org/wiki/হেমচন্দ্ৰ_গোস্বামী"
+    },
+    {
+      "q": 8,
+      "was": "\"Who wrote the first Assamese drama 'Ram-Navami'?\"",
+      "now": "\"Who wrote the first social drama in Assamese, 'Ramnabami-Natak'?\"",
+      "why": "The sources qualify the claim: Ramnabami-Natak is the first social drama in Assamese, written in 1857 and printed as a book in 1870. The answer was right and the play was right, only the label was too wide, so the stem now carries the sources' own words. Answer stayed B.",
+      "source": "https://en.wikipedia.org/wiki/Gunabhiram_Barua"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Orunodoi",
+      "note": "\"অৰুণোদই অসমৰ প্ৰথম অসমীয়া ভাষাৰ সংবাদ পত্ৰ তথা আলোচনী\"; Gunabhiram Barua page: \"Arunodoi, the first Assamese newspaper\"",
+      "source": "https://as.wikipedia.org/wiki/অৰুণোদই"
+    },
+    {
+      "q": 1,
+      "answer": "1846",
+      "note": "\"first_issue = January 1846\"; \"first published in January 1846, printed by the Baptist Missionary Press in Sibsagar\"",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi"
+    },
+    {
+      "q": 2,
+      "answer": "American Baptist Mission",
+      "note": "\"for the American Baptist Mission in Assam\" in the masthead; founders = আমেৰিকান ব্যপ্টিষ্ট মিছনেৰীসকল",
+      "source": "https://as.wikipedia.org/wiki/অৰুণোদই"
+    },
+    {
+      "q": 3,
+      "answer": "Nathan Brown",
+      "note": "\"Orunodoi was founded by Dr. Nathan Brown\"; \"In around 1843, based in Sibsagar, he began translating the New Testament into Assamese\"",
+      "source": "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary)"
+    },
+    {
+      "q": 4,
+      "answer": "Anandaram Dhekial Phukan",
+      "note": "\"He published another book, A few remarks on Assamese language, in English in 1855\"",
+      "source": "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan"
+    },
+    {
+      "q": 5,
+      "answer": "Hemchandra Baruah",
+      "note": "\"He was the compiler of the first exhaustive Assamese dictionary Hemkosh\"",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    },
+    {
+      "q": 6,
+      "answer": "Hemchandra Baruah",
+      "note": "\"Ôxômiya Byakôrôn (Assamese grammar) (1859)\"; Adipath 1873, Pathmala 1882, children's grammar 1886",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    },
+    {
+      "q": 7,
+      "answer": "Hemchandra Baruah",
+      "note": "\"Barua was known by pseudonym Bhaxar Oja\"; as.wiki: \"‘অসমীয়া ভাষাৰ ওজা’ নামেৰে সম্বোধিত হেমচন্দ্ৰ বৰুৱা\"",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    },
+    {
+      "q": 8,
+      "answer": "Gunabhiram Barua",
+      "note": "\"The first social drama in Assamese – Ramnabami-Natak – was written by Gunabhiram in 1857 and published as a book in 1870\"",
+      "source": "https://en.wikipedia.org/wiki/Gunabhiram_Barua"
+    },
+    {
+      "q": 9,
+      "answer": "Assam Bandhu",
+      "note": "\"Gunabhiram Barua published and edited the short-lived but hugely influential literary journal Assam-Bandhu (1885-1886)\"",
+      "source": "https://en.wikipedia.org/wiki/Gunabhiram_Barua"
+    },
+    {
+      "q": 10,
+      "answer": "Assam Bilasini",
+      "note": "\"১৮৭১ চনত মাজুলীৰ আউনীআটি সত্ৰৰ সত্ৰাধিকাৰ দত্তদেৱ গোস্বামীৰ প্ৰচেষ্টাত মাজুলীৰ ধৰ্মপ্ৰকাশ যন্ত্ৰৰ পৰা প্ৰকাশ পায় … ১৮৮৩ চনৰ পৰা এই কাকতখন ওলোৱাটো বন্ধ হয়\"",
+      "source": "https://as.wikipedia.org/wiki/আসাম_বিলাসিনী_(আলোচনী)"
+    },
+    {
+      "q": 11,
+      "answer": "1836",
+      "note": "\"after the … EIC … took complete administrative control of Assam in 1836, it … introduced Bengali language in its offices, schools and courts\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_language"
+    },
+    {
+      "q": 12,
+      "answer": "1873",
+      "note": "\"the administration eventually declared Assamese the official vernacular in 1873 (19 April 1873)\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_language"
+    },
+    {
+      "q": 13,
+      "answer": "Padmanath Gohain Baruah",
+      "note": "\"notable_works = Bhanumati (novel) (1890), the first Assamese novel\"; born Nakari, North Lakhimpur, 1871; occupation novelist, poet, dramatist",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 14,
+      "answer": "Bhanumati",
+      "note": "\"Bhanumati (novel) (1890), the first Assamese novel\"",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 15,
+      "answer": "1890",
+      "note": "\"Bhanumati (novel) (1890), the first Assamese novel\"",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 16,
+      "answer": "Rajanikanta Bordoloi",
+      "note": "\"Miri Jiyori … is an Assamese novel written by Rajanikanta Bordoloi\", publication_date 1894, followed by Manomoti (1900)",
+      "source": "https://en.wikipedia.org/wiki/Miri_Jiyori"
+    },
+    {
+      "q": 17,
+      "answer": "Mising (Miri)",
+      "note": "\"The book focuses on Mising society customs and traditions\"; \"set in the Miri (now referred to as the Mishing) community\"",
+      "source": "https://en.wikipedia.org/wiki/Miri_Jiyori"
+    },
+    {
+      "q": 18,
+      "answer": "1900",
+      "note": "\"It was published in 1900 after his death under the supervision of Capt. P. R. Gordon, ISC and Hemchandra Goswami\"",
+      "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua"
+    },
+    {
+      "q": 19,
+      "answer": "The mid-19th century phase",
+      "note": "as.wiki: \"আধুনিক অসমীয়া সাহিত্যৰ আৰম্ভণি … অৰুণোদয় (১৮৪৬) আলোচনী\"; the period is a named article, অসমীয়া সাহিত্যৰ অৰুণোদয় যুগ",
+      "source": "https://as.wikipedia.org/wiki/অসমীয়া_সাহিত্য"
+    },
+    {
+      "q": 20,
+      "answer": "The Assamese language movement",
+      "note": "\"He was remembered for his efforts in promoting the Assamese language. He played a major role in reinstating the Assamese language as the official language of Assam\"",
+      "source": "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan"
+    },
+    {
+      "q": 21,
+      "answer": "American Baptist Mission",
+      "note": "Nathan Brown, \"American Baptist missionary\", began the Assamese New Testament around 1843; category \"Translators of the Bible into Assamese\"",
+      "source": "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary)"
+    },
+    {
+      "q": 22,
+      "answer": "Padmanath Gohain Baruah",
+      "note": "\"The first president of Asam Sahitya Sabha was Padmanath Gohain Baruah during the inaugural conference at Sibsagar in 1917\"",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 23,
+      "answer": "Sivasagar",
+      "note": "\"formation 26 December 1917\"; \"founding_location = Sivasagar\"; inaugural conference at Sibsagar in 1917",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 24,
+      "answer": "Hemchandra Goswami",
+      "note": "\"অসমীয়া সাহিত্যত প্ৰথম ছনেট প্ৰণেতা … পেট্ৰাৰ্কৰ আৰ্হিত প্ৰথম ছনেট লিখি … ছনেটটোৰ নাম হৈছে প্ৰিয়তমাৰ চিঠি\"",
+      "source": "https://as.wikipedia.org/wiki/হেমচন্দ্ৰ_গোস্বামী"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "Q1 and Q10 no longer contradict each other. Orunodoi is the first Assamese newspaper and magazine; Assam Bilasini is not claimed as a first by its own page.",
+    "The answer positions failed on arrival at B=44% and were rebalanced with audit/answer_positions.py --rebalance: 18 answers moved index, the keyed option text is identical for every question, and no option text changed."
+  ]
+}

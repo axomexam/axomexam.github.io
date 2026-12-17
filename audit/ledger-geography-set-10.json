@@ -1,0 +1,76 @@
+{
+  "batch": 302,
+  "file": "data/mock-test/gk/geography/set-10.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 26,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 0,
+    "explanation_rewrites": 25,
+    "total_corrections": 26,
+    "language_fixes": 1,
+    "rebalanced": 25,
+    "high_risk_answers": 25,
+    "contested": 2,
+    "no_source_found": 0,
+    "note": "No wrong answer. One Assamese option carried a Latin word and was cleaned; all 25 explanations rewritten and all 25 keys moved off A."
+  },
+  "factual": [],
+  "structural": [],
+  "language": [
+    {
+      "q": 17,
+      "fix": "Assamese option A: '(সমাধি-stupa)' -> '(সমাধি ঢিপি)' — Latin word removed from Assamese text"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-geography-set-10.json",
+  "report": "audit/report-batch-302.md",
+  "notes": [
+    "An Assam-only set, so every answer sat on a state article rather than a national one; no ranking question and no contested superlative.",
+    "Q11's source limits the claim to plains tribes, and the explanation says so; the bare 'largest tribe of Assam' in the stem is still true.",
+    "Q14's 'mainly inhabits Majuli' is looser than the source, which lists Dhemaji, Lakhimpur and Majuli together; the explanation gives the full list.",
+    "Fourth consecutive file with every key at A."
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "batch": 278,
+  "file": "data/mock-test/gk/assam-literature/set-6.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "method": "This set is the Sankarite core: the Charyapada, Kandali, Sankardev, Madhavdev, Bhattadeva, Ram Saraswati, the four namghar books, the three plays and the sanghatis. Twenty-four of the twenty-five answers are named in a page and were checked one by one. The single rebuild is Q20, where the Ratnavali was given to the wrong author: the Bhakti Ratnavali belongs to Madhavdev.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 1,
+    "contested": 1,
+    "note": "The Bhakti Ratnavali is Madhavdev's work, so Q20 was rebuilt. Bhaona is contested in emphasis only: the Assamese page places it in the satra or public namghar, the English page says usually an open stage in a public area and sometimes a namghar. The keyed answer Namghar is supported by the Assamese page, so it was left alone and the explanation follows that wording."
+  },
+  "corrected": [
+    {
+      "q": 19,
+      "was": "\"Sankardev's 'Ratnavali' is an Assamese rendering of which work?\" answered Bhakti Ratnavali",
+      "now": "\"Which of the four books kept in the namghar was composed by Madhavdev?\" answered Bhakti Ratnavali",
+      "why": "The Bhakti Ratnavali is Madhavdev's, not Sankardev's. The Assamese page counts it among the four books placed in the namghar, the others being Sankardev's Kirtan and Dasam and Madhavdev's Naam Ghosa, and its source is titled 'The Bhakti Ratnavali of Madhavadeva'. Sankardev's own doctrinal work in this line is the Sanskrit Bhakti Ratnakara, and Bhattadeva has a third title, Katha Ratnavali, so the old stem mixed three works. The question now asks which of the four namghar books is Madhavdev's. Answer stayed C.",
+      "source": "https://as.wikipedia.org/wiki/ভক্তি_ৰত্নাৱলী"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Charyapada",
+      "note": "\"চৰ্যাপদসমূহক অসমীয়া ভাষাৰ প্ৰথম লিখিত ৰূপৰ চানেকি হিচাপে চিহ্নিত কৰা হৈছে\"; the literature survey calls the dohas the starting point of Assamese language and literature",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%9A%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%A6"
+    },
+    {
+      "q": 1,
+      "answer": "Sahajiya mystic tradition",
+      "note": "\"চৰ্যাপদ ৮ম-১৩শ শতিকামানত ৰচিত মূলতঃ বৌদ্ধ ধৰ্মৰ সহজযানী পন্থাৰ ধৰ্ম সাধনাৰ গীত\"; language called সন্ধ্যাভাষা",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%9A%E0%A6%B0%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%AA%E0%A6%A6"
+    },
+    {
+      "q": 2,
+      "answer": "Madhava Kandali",
+      "note": "Kandali's verse Ramayana is the Saptakanda Ramayana, the major work of the pre-Shankari age",
+      "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+    },
+    {
+      "q": 3,
+      "answer": "Mahamanikya",
+      "note": "\"Kandali's patron was the Kachari King of Barāha lineage Mahamanikya (mid 14th century)\"",
+      "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+    },
+    {
+      "q": 4,
+      "answer": "14th century",
+      "note": "\"Mahamanikya (mid 14th century)\"; Sankardev calls him the apramadi purvakavi",
+      "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+    },
+    {
+      "q": 5,
+      "answer": "Srimanta Sankardev",
+      "note": "the Kirtan Ghosha is Sankardev's; Madhavdev composed the Dhyana Varnana after two chapters were lost",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    },
+    {
+      "q": 6,
+      "answer": "Madhavdev",
+      "note": "\"He is known particularly for his book of hymns, the Naam Ghosa\"",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    },
+    {
+      "q": 7,
+      "answer": "Chihna Yatra",
+      "note": "\"শংকৰদেৱৰ দ্বাৰা প্ৰদৰ্শিত সৰ্বপ্ৰথম নাট বা ভাওনা আছিল 'চিহ্ন-যাত্ৰা'; এই চিহ্নযাত্ৰা পৰিবেশনৰ বাবে গুৰুজনাই সাত বৈকুণ্ঠৰ চিত্ৰপট অংকন কৰিছিল\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%85%E0%A6%99%E0%A7%8D%E0%A6%95%E0%A7%80%E0%A6%AF%E0%A6%BC%E0%A6%BE_%E0%A6%A8%E0%A6%BE%E0%A6%9F"
+    },
+    {
+      "q": 8,
+      "answer": "Rukmini Haran",
+      "note": "Drama (Ankia Naat) list: Kali-daman, Keli-gopal, Rukmini-haran, Parijat-haran, Ram-vijay",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 9,
+      "answer": "Arjun Bhanjan",
+      "note": "\"Drama: Arjun Bhanjan (also known as Dadhimathan), Chordhara, Pimpara Guchowa, Bhumi Letowa, Bhojan Bihar. Except Arjun Bhanjan, his other dramas are called Jumuras\"",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    },
+    {
+      "q": 10,
+      "answer": "Sankardev and Madhavdev",
+      "note": "\"These songs, composed by Srimanta Sankardeva and Madhavdeva in the 15th-16th centuries, are used to begin prayer services\"",
+      "source": "https://en.wikipedia.org/wiki/Borgeet"
+    },
+    {
+      "q": 11,
+      "answer": "Bordowa (Nagaon)",
+      "note": "birth_place = বৰদোৱা; the English page gives Bordowa, Nagaon",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4_%E0%A6%B6%E0%A6%82%E0%A6%95%E0%A6%B0%E0%A6%A6%E0%A7%87%E0%A6%B1"
+    },
+    {
+      "q": 12,
+      "answer": "Letekupukhuri (Narayanpur)",
+      "note": "\"birth_place = Leteku Pukhuri, Narayanpur\", born May 1489, died 1596 at Bhela Sattra",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    },
+    {
+      "q": 13,
+      "answer": "Eka Sarana Nam Dharma",
+      "note": "\"Others call it Ekasarana Hari-naam-Dharma\"",
+      "source": "https://en.wikipedia.org/wiki/Ekasarana_Dharma"
+    },
+    {
+      "q": 14,
+      "answer": "Sattra",
+      "note": "\"Satra are institutional centres associated with the Ekasarana tradition of Vaishnavism\"",
+      "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)"
+    },
+    {
+      "q": 15,
+      "answer": "Bhattadeva",
+      "note": "as.wiki: \"সেয়ে এওঁকেই প্ৰকৃতাৰ্থত অসমীয়া গদ্য সাহিত্যৰ জনকৰূপে আখ্যায়িত কৰিব পাৰি\"; en: \"it was Bhattadeva who gave a distinct shape to Assamese prose\"",
+      "source": "https://as.wikipedia.org/wiki/ভট্টদেৱ"
+    },
+    {
+      "q": 16,
+      "answer": "Bhagavata Purana",
+      "note": "notable works Katha Bhagavata, Katha Gita, Katha Ratnavali; short description \"Assamese prose writer, translator\"",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 17,
+      "answer": "Ram Saraswati",
+      "note": "\"মহাৰজা নৰনাৰায়ণৰ অনুৰোধত শতসহস্ৰী মহাভাৰতৰ প্ৰায় ত্ৰিশ হাজাৰ শ্লোক তেওঁ অসমীয়ালৈ অনুবাদ কৰে\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%B0%E0%A6%BE%E0%A6%AE_%E0%A6%B8%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%80"
+    },
+    {
+      "q": 18,
+      "answer": "Naranarayan",
+      "note": "\"মহাৰজা নৰনাৰায়ণৰ অনুৰোধত ... অনুবাদ কৰে\"; \"মহাভাৰতৰ ভাঙনিৰ বাবে তেওঁক 'ভাৰতভূষণ' উপাধি প্ৰদান কৰি...\"",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%B0%E0%A6%BE%E0%A6%AE_%E0%A6%B8%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%A4%E0%A7%80"
+    },
+    {
+      "q": 19,
+      "answer": "Bhakti Ratnavali",
+      "note": "\"নামঘৰ ... প্ৰতিষ্ঠানত স্থাপন কৰা চাৰিখন প্ৰধান ধৰ্মপুথিৰ ভিতৰত অন্যতম ... শংকৰদেৱৰ দ্বাৰা ৰচিত কীৰ্তন, দশম আৰু মাধৱদেৱৰ দ্বাৰা ৰচিত নামঘোষা\"; reference title \"The Bhakti Ratnavali of Madhavadeva\"",
+      "source": "https://as.wikipedia.org/wiki/ভক্তি_ৰত্নাৱলী"
+    },
+    {
+      "q": 20,
+      "answer": "Madhavdev",
+      "note": "\"became the religious as well as artistic successor of Sankardeva after the latter's death in 1568\"; appointed next spiritual successor in 1568",
+      "source": "https://en.wikipedia.org/wiki/Madhavdev"
+    },
+    {
+      "q": 21,
+      "answer": "Ankiya Naat",
+      "note": "\"A Bhaona is a performance of a nat or one-act play. A sutradhar acts as the director and narrator\"; actors called bhaoriya",
+      "source": "https://en.wikipedia.org/wiki/Bhaona"
+    },
+    {
+      "q": 22,
+      "answer": "Namghar",
+      "note": "\"ভাওনাৰ দিনা সত্ৰ বা ৰাজহুৱা নামঘৰত এটি পবিত্ৰ অনুষ্ঠানৰূপে পালন কৰা হয়\"; the English page says usually an open stage in a public area and also in namghars",
+      "source": "https://as.wikipedia.org/wiki/%E0%A6%AD%E0%A6%BE%E0%A6%93%E0%A6%A8%E0%A6%BE"
+    },
+    {
+      "q": 23,
+      "answer": "Brahma Sanghati",
+      "note": "\"He started his own order after the death of Sankardev that came to be called the Brahma sanghati, which admitted Brahmanical rituals and greater adherence to the caste system\"",
+      "source": "https://en.wikipedia.org/wiki/Damodardev"
+    },
+    {
+      "q": 24,
+      "answer": "Sole refuge in one God",
+      "note": "\"Ekasarana Dharma (lit. Shelter-in-One dharma) is a Vaishnavite sect propagated by Srimanta Sankardeva\"",
+      "source": "https://en.wikipedia.org/wiki/Ekasarana_Dharma"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "\"Father of Assamese prose\" for Bhattadeva is not exam-book invention: the Assamese page says \"সেয়ে এওঁকেই প্ৰকৃতাৰ্থত অসমীয়া গদ্য সাহিত্যৰ জনকৰূপে আখ্যায়িত কৰিব পাৰি\". The earlier note in AGENTS.md that no page carries this title is wrong and has been corrected there.",
+    "Kandali's commission is recorded as patronage, not as a request, so the Q4 stem now says \"under the patronage of which king\" in both languages.",
+    "Madhavdev's play is চোৰধৰা on the Assamese page, not the transliteration চৰ্দ্ধৰা."
+  ]
+}

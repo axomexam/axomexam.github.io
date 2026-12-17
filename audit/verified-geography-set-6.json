@@ -1,0 +1,223 @@
+{
+  "batch": 298,
+  "file": "data/mock-test/gk/geography/set-6.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Geography: the Brahmaputra's names and course, Assam's parks and districts, and the state's hill ranges. No wrong answer; five stems rebuilt to match what a page states, one answer was printed in its own stem, and the key distribution had to be rebuilt from 21 A's.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 24,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 5,
+    "contested": 1
+  },
+  "corrected": [
+    {
+      "q": 5,
+      "was": "'Which is the largest north-bank tributary of the Brahmaputra?'",
+      "now": "'Which is the largest tributary of the Brahmaputra?'",
+      "answer": "Subansiri",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River",
+      "quote": "It is the largest tributary of the Brahmaputra contributing 7.92% of the Brahmaputra's total flow.",
+      "reason": "The article states the outright claim, not a north-bank ranking, so the stem now asks what it says. The other three options are tributaries from the south, so the answer is unchanged."
+    },
+    {
+      "q": 6,
+      "was": "'Which hill range separates the Assam valley from the Meghalaya plateau?'",
+      "now": "'Which three hill ranges form the ridges of the Shillong plateau?'",
+      "answer": "Khasi-Garo-Jaintia Hills",
+      "source": "https://en.wikipedia.org/wiki/Shillong_Plateau",
+      "quote": "The plateau's western, northern, and southern ridges form the [[Garo Hills|Garo]], [[Khasi Hills|Khasi]] and [[Jaintia Hills]], respectively.",
+      "reason": "The separating-range framing is circular — the hills are the plateau's edge — and no page states it that way. The ridge statement is exact and gives the same answer."
+    },
+    {
+      "q": 12,
+      "was": "'Which river flows through Nameri National Park?'",
+      "now": "'Which river is called the lifeline of Nameri National Park?'",
+      "answer": "Jia Bharali",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+      "quote": "The river Jia-Bharali is the lifeline of Nameri, which flows along the southern boundary of the park from northwest to southeast.",
+      "reason": "The article has the river along the boundary, not through the park, so the stem now uses its own words."
+    },
+    {
+      "q": 16,
+      "was": "'Which river drains the Barak Valley of southern Assam?'",
+      "now": "'Which river drains the southern valley of Assam where Cachar and Hailakandi lie?'",
+      "answer": "Barak",
+      "source": "https://en.wikipedia.org/wiki/Barak_Valley",
+      "quote": "It is named after the [[Barak River]], whose watershed roughly forms its northern border.",
+      "reason": "The old stem printed the answer ('Barak Valley'), which crosscheck flagged. The valley is now described by its districts instead."
+    },
+    {
+      "q": 19,
+      "was": "'Assam shares its longest interstate boundary with which state?'",
+      "now": "'Which state was created out of Assam in 1972?'",
+      "answer": "Meghalaya",
+      "source": "https://en.wikipedia.org/wiki/Meghalaya",
+      "quote": "Meghalaya was formed on 21 January 1972 as a new state by carving out two districts from the state of [[Assam]]: the united [[Khasi Hills]] and [[Jaintia Hills]].",
+      "reason": "No page gives Assam's border lengths, so the 884 km claim had no source. The carving fact is stated outright and keeps the same answer and the same four states."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Majuli",
+      "source": "https://en.wikipedia.org/wiki/Majuli",
+      "note": "\"recognized by Guinness World Records as the world's largest inland river island\"; Britannica gives the title to Bananal Island"
+    },
+    {
+      "q": 1,
+      "answer": "Yarlung Tsangpo",
+      "source": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo",
+      "note": "source1_location Angsi Glacier, Shigatse, Tibet; flows into India as the Brahmaputra"
+    },
+    {
+      "q": 2,
+      "answer": "Bangladesh",
+      "source": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo",
+      "note": "\"flows into India as the Brahmaputra and later into Bangladesh as the Jamuna River\""
+    },
+    {
+      "q": 3,
+      "answer": "Arunachal Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "note": "\"It enters India near the village of Gelling in Arunachal Pradesh\""
+    },
+    {
+      "q": 4,
+      "answer": "Siang (Dihang)",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "note": "known as the Dihang or Siang in Arunachal Pradesh"
+    },
+    {
+      "q": 5,
+      "answer": "Subansiri",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River",
+      "note": "\"the largest tributary of the Brahmaputra contributing 7.92% of the Brahmaputra's total flow\""
+    },
+    {
+      "q": 6,
+      "answer": "Khasi-Garo-Jaintia Hills",
+      "source": "https://en.wikipedia.org/wiki/Shillong_Plateau",
+      "note": "\"The plateau's western, northern, and southern ridges form the Garo, Khasi and Jaintia Hills\""
+    },
+    {
+      "q": 7,
+      "answer": "Patkai Hills",
+      "source": "https://en.wikipedia.org/wiki/Patkai",
+      "note": "\"are a series of mountains on the Indo-Myanmar border\"; highest point Mount Saramati, 3,826 m"
+    },
+    {
+      "q": 8,
+      "answer": "Chirang and Baksa (Bodoland)",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "note": "infobox: location = Chirang and Baksa District, Bodoland Territorial Region"
+    },
+    {
+      "q": 9,
+      "answer": "Golden Langur",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "note": "\"known for its rare and endangered endemic wildlife such as the Assam roofed turtle, hispid hare, golden langur and pygmy hog\""
+    },
+    {
+      "q": 10,
+      "answer": "UNESCO World Heritage Site",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "note": "inscribed as a World Heritage Site in 1985, also a tiger reserve and biosphere reserve"
+    },
+    {
+      "q": 11,
+      "answer": "Sonitpur",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+      "note": "infobox: location = Sonitpur, Assam; area 200 sq km; second tiger reserve of Assam"
+    },
+    {
+      "q": 12,
+      "answer": "Jia Bharali",
+      "source": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+      "note": "\"The river Jia-Bharali is the lifeline of Nameri, which flows along the southern boundary\""
+    },
+    {
+      "q": 13,
+      "answer": "Golden Langur",
+      "source": "https://en.wikipedia.org/wiki/Chakrashila_Wildlife_Sanctuary",
+      "note": "\"It is famous for the golden langur and is the second protected habitat for golden langurs in India\"; location Kokrajhar with adjacent parts of Dhubri"
+    },
+    {
+      "q": 14,
+      "answer": "Haflong",
+      "source": "https://en.wikipedia.org/wiki/Haflong",
+      "note": "\"It is the only hill station in the state\""
+    },
+    {
+      "q": 15,
+      "answer": "Dima Hasao",
+      "source": "https://en.wikipedia.org/wiki/Haflong",
+      "note": "\"a town and the headquarters of the Dima Hasao district\""
+    },
+    {
+      "q": 16,
+      "answer": "Barak",
+      "source": "https://en.wikipedia.org/wiki/Barak_Valley",
+      "note": "the valley named after the Barak, made of Cachar, Karimganj (Sribhumi) and Hailakandi"
+    },
+    {
+      "q": 17,
+      "answer": "Surma",
+      "source": "https://en.wikipedia.org/wiki/Barak_River",
+      "note": "\"It flows into Bangladesh where it bifurcates into the Surma River and the Kushiyara River which converge again to become the Meghna\""
+    },
+    {
+      "q": 18,
+      "answer": "Karbi Anglong",
+      "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+      "note": "infobox: area_total_km2 = 10,434, the largest district of Assam"
+    },
+    {
+      "q": 19,
+      "answer": "Meghalaya",
+      "source": "https://en.wikipedia.org/wiki/Meghalaya",
+      "note": "\"formed on 21 January 1972 as a new state by carving out two districts from the state of Assam\""
+    },
+    {
+      "q": 20,
+      "answer": "Bangladesh and Bhutan",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "\"It shares international borders with Bhutan to the north and with Bangladesh to the southwest\""
+    },
+    {
+      "q": 21,
+      "answer": "7",
+      "source": "https://en.wikipedia.org/wiki/List_of_national_parks_of_India",
+      "note": "the Assam table lists seven parks; the section heading says eight and contradicts its own rows"
+    },
+    {
+      "q": 22,
+      "answer": "Kaziranga",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "declared a national park on 11 February 1974; Manas followed in 1990, so Kaziranga is the first"
+    },
+    {
+      "q": 23,
+      "answer": "1985",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "infobox: WHS designation date 1985, ninth session, criteria ix and x"
+    },
+    {
+      "q": 24,
+      "answer": "Dibrugarh and Tinsukia",
+      "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+      "note": "the park lies in Dibrugarh and Tinsukia districts of Upper Assam"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "No wrong answer this time; the file's problem was its keys — 21 of 25 sat at A with a run of 18 — plus one stem that printed its own answer.",
+    "Two claims had no page behind them: Assam's border lengths (so the 884 km question became the 1972 carving) and the Subansiri as a 'north-bank' tributary (the article just says largest tributary).",
+    "Q7's old framing was circular, since the hills are the plateau's own edge; the ridge statement is exact.",
+    "Chakrashila is in Kokrajhar with parts in Dhubri; the old explanation said Dhubri alone and is corrected.",
+    "Keys were rebuilt by moving each correct option to a new slot; no question, option or option text was lost."
+  ]
+}

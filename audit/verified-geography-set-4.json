@@ -1,0 +1,181 @@
+{
+  "batch": 296,
+  "file": "data/mock-test/gk/geography/set-4.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Geography: state nicknames and crop leads, Himalayan ranges, Assam's parks and rivers, world physical geography. One wrong answer (the rice-bowl epithet sits on another state), three stems narrowed, all 25 explanations rewritten.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 24,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 1,
+    "contested": 1
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "'Which state is traditionally known as the Rice Bowl of India?' keyed to Andhra Pradesh",
+      "now": "same stem, option D changed to Chhattisgarh",
+      "answer": "Chhattisgarh",
+      "source": "https://en.wikipedia.org/wiki/Chhattisgarh",
+      "quote": "| nickname = Rice bowl of India",
+      "reason": "Andhra Pradesh appears nowhere as the rice bowl on any article; Chhattisgarh carries the epithet in its own infobox, and its cuisine article repeats it. The keyed option was replaced so the answer sits where it did, at D."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "Jamshedpur",
+      "source": "https://en.wikipedia.org/wiki/Jamshedpur",
+      "note": "infobox: nickname = 'Steel City of India'"
+    },
+    {
+      "q": 2,
+      "answer": "The Great Himalaya",
+      "source": "https://en.wikipedia.org/wiki/Great_Himalayas",
+      "note": "\"The Great Himalayas (also known as Greater Himalayas, Inner Himalayas, or Himadri)\""
+    },
+    {
+      "q": 3,
+      "answer": "Tsangpo",
+      "source": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo",
+      "note": "infobox: source1_location Angsi Glacier, Shigatse, Tibet; the river flows into India as the Brahmaputra"
+    },
+    {
+      "q": 4,
+      "answer": "Karnataka",
+      "source": "https://en.wikipedia.org/wiki/Coffee_production_in_India",
+      "note": "\"Karnataka accounting for 71%, followed by Kerala with 21% and Tamil Nadu (5%)\""
+    },
+    {
+      "q": 5,
+      "answer": "Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "\"Located on the edge of the Brahmaputra River\""
+    },
+    {
+      "q": 6,
+      "answer": "Deo hah (Deohah)",
+      "source": "https://as.wikipedia.org/wiki/দেওহাঁহ",
+      "note": "\"এই প্ৰজাতিৰ হাঁহৰ বিশেষ ধৰণৰ বিকট মাতৰ বাবে অসমীয়াত ইয়াক 'দেওহাঁহ' বুলি কোৱা হয়।\" — the Assamese article for the species; English Wikipedia has the duck as critically endangered"
+    },
+    {
+      "q": 7,
+      "answer": "Leeward side",
+      "source": "https://en.wikipedia.org/wiki/Rain_shadow",
+      "note": "the leeward side of a mountain is the dry side, in the rain shadow"
+    },
+    {
+      "q": 8,
+      "answer": "1990",
+      "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+      "note": "infobox: established = 1990; area 850 sq km"
+    },
+    {
+      "q": 9,
+      "answer": "Jute",
+      "source": "https://en.wikipedia.org/wiki/Jute",
+      "note": "\"In Bangladesh, jute is called the 'golden fiber' for its color and monetary value\" — the epithet is stated for the crop, which is why the stem no longer says 'of India'"
+    },
+    {
+      "q": 10,
+      "answer": "Ganga and Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Ganges_Delta",
+      "note": "\"also known the Ganges-Brahmaputra Delta, the Sundarbans Delta or the Bengal Delta ... It is the world's largest river delta ... combined waters of several river systems, mainly those of the Brahmaputra River and the Ganges River\""
+    },
+    {
+      "q": 11,
+      "answer": "Arctic Ocean",
+      "source": "https://en.wikipedia.org/wiki/Arctic_Ocean",
+      "note": "the smallest and shallowest of the world's five oceans"
+    },
+    {
+      "q": 12,
+      "answer": "Cachar, Karimganj (Sribhumi) and Hailakandi",
+      "source": "https://en.wikipedia.org/wiki/Barak_Valley",
+      "note": "\"The Barak valley consists of three administrative districts of Assam: Cachar, Karimganj, and Hailakandi.\" — Karimganj is now Sribhumi, so the option carries both"
+    },
+    {
+      "q": 13,
+      "answer": "Kokrajhar",
+      "source": "https://en.wikipedia.org/wiki/Raimona_National_Park",
+      "note": "infobox: created 9 June 2021; location Gossaigaon, Kokrajhar District"
+    },
+    {
+      "q": 14,
+      "answer": "Gangotri glacier",
+      "source": "https://en.wikipedia.org/wiki/Ganges",
+      "note": "\"The Bhagirathi rises at the foot of Gangotri Glacier at Gomukh\" — the headstream that becomes the Ganga at Devprayag"
+    },
+    {
+      "q": 15,
+      "answer": "Alluvial soil",
+      "source": "https://en.wikipedia.org/wiki/Alluvium",
+      "note": "alluvium is loose soil deposited by rivers, and the northern plains and deltas are built of it"
+    },
+    {
+      "q": 16,
+      "answer": "Southwest monsoon",
+      "source": "https://en.wikipedia.org/wiki/Climate_of_India",
+      "note": "the south-west monsoon from June to September supplies the bulk of India's rainfall"
+    },
+    {
+      "q": 17,
+      "answer": "Green Revolution (world)",
+      "source": "https://en.wikipedia.org/wiki/Norman_Borlaug",
+      "note": "1970 Nobel Peace Prize; breeder of the dwarf wheat varieties behind the Green Revolution"
+    },
+    {
+      "q": 18,
+      "answer": "Australia",
+      "source": "https://en.wikipedia.org/wiki/Great_Barrier_Reef",
+      "note": "the world's largest coral reef system, off the coast of Queensland"
+    },
+    {
+      "q": 19,
+      "answer": "Upper (eastern) Assam",
+      "source": "https://en.wikipedia.org/wiki/Upper_Assam",
+      "note": "the Upper Assam division contains Dibrugarh and Tinsukia; Dehing Patkai lies in those two districts"
+    },
+    {
+      "q": 20,
+      "answer": "Troposphere",
+      "source": "https://en.wikipedia.org/wiki/Troposphere",
+      "note": "the lowest layer of the atmosphere, holding most of the air mass and all weather"
+    },
+    {
+      "q": 21,
+      "answer": "Shillong plateau",
+      "source": "https://en.wikipedia.org/wiki/Outline_of_India",
+      "note": "\"an extension of this is also seen in the northeast, in the form of Shillong and Karbi-Anglong plateau\""
+    },
+    {
+      "q": 22,
+      "answer": "Cooling and solidification of magma/lava",
+      "source": "https://en.wikipedia.org/wiki/Igneous_rock",
+      "note": "igneous rock forms from the cooling and solidification of magma or lava"
+    },
+    {
+      "q": 23,
+      "answer": "Kaziranga National Park",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "note": "area 1,090 sq km, ahead of Manas at 850 and Dibru-Saikhowa at 340"
+    },
+    {
+      "q": 24,
+      "answer": "Bhutan",
+      "source": "https://en.wikipedia.org/wiki/Manas_River",
+      "note": "\"It is the largest of Bhutan's four major river systems ... the river flows ... Bhutan for 272 km, and Assam for 104 km\" — the main stem, the Tawang Chu, rises in Arunachal Pradesh, so the stem asks about the longest stretch, not the source"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "One wrong answer: the rice-bowl epithet belongs to Chhattisgarh on Wikipedia, and Andhra Pradesh is not called that anywhere, so the keyed option was replaced rather than the key moved.",
+    "Manas is the one answer where the article undercuts the usual wording: its main stem rises in Tawang, Arunachal, so the question now asks which country carries the longest stretch (272 km in Bhutan).",
+    "'Golden fibre' is stated for jute in Bangladesh, so the stem dropped 'of India'.",
+    "Q22's plateau answer is supported by Outline of India naming the Shillong and Karbi-Anglong plateaus together as the peninsular extension; the Shillong Plateau article itself only names the Garo, Khasi and Jaintia ridges.",
+    "Deo hah is sourced from Assamese Wikipedia, which explains the name comes from the bird's eerie call."
+  ]
+}

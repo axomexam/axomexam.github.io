@@ -1,0 +1,90 @@
+{
+  "batch": 291,
+  "file": "data/mock-test/gk/economics/set-9.json",
+  "subject": "GK — Economics / Public finance",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 23,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 25,
+    "total_corrections": 29,
+    "language_fixes": 3,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "One wrong answer: the top GST slab became 40% on 22 September 2025 when the 12 and 28% slabs were removed, and the file still keyed 28% with no 40% among the options. One unsourced label ('social sector expenditure') replaced by the revenue-versus-capital split."
+  },
+  "factual": [
+    {
+      "q": 7,
+      "was": "28%",
+      "now": "40%",
+      "why": "The 12% and 28% slabs were replaced on 22 September 2025 by 5%, 18% and a 40% rate for luxury and sin goods. None of the four options carried the current top rate, so the question had no correct option. 28% moved to option A as the historical distractor; the key stayed at C."
+    }
+  ],
+  "structural": [],
+  "language": [
+    {
+      "q": 17,
+      "fix": "option GST given Assamese text"
+    },
+    {
+      "q": 19,
+      "fix": "option GST given Assamese text"
+    },
+    {
+      "q": 12,
+      "fix": "option MSP given Assamese text"
+    }
+  ],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 7,
+      "B": 6,
+      "C": 5,
+      "D": 7,
+      "longest_run": 3,
+      "result": "PASS"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 5,
+      "D": 7,
+      "longest_run": 3,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-economics-set-9.json",
+  "report": "audit/report-batch-291.md",
+  "notes": [
+    "A rate that changed inside the last two years is exactly what a static question bank misses; the GST page dates the change to 22 September 2025.",
+    "Q23 was a classification label with no article, replaced rather than left unsourced.",
+    "Spread passed on arrival and the key did not move, so the correction cost nothing structurally."
+  ]
+}

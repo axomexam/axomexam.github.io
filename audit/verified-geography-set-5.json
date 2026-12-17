@@ -1,0 +1,187 @@
+{
+  "batch": 297,
+  "file": "data/mock-test/gk/geography/set-5.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Geography: Assam's parks, districts and rivers, Indian physical and economic geography, world extremes. One wrong answer (the port ranking), two stems rebuilt where no page states the claim, all 25 explanations rewritten.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 1,
+    "contested": 1
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "was": "'Which is the largest port of India by cargo handled?' keyed to Deendayal Port (Kandla)",
+      "now": "same stem, option D changed to Mundra Port (Gujarat)",
+      "answer": "Mundra Port",
+      "source": "https://en.wikipedia.org/wiki/List_of_ports_in_India",
+      "quote": "[[Mundra Port]] is the largest port as well as the highest capacity port in India, and it is also the largest container port by volume. It has a capacity to handle 338 MMT ... [[Kandla Port]] has 3rd highest capacity.",
+      "reason": "The Deendayal article still claims 'largest port of India by volume of cargo handled', but the ranking page and the Mundra article both put Mundra first and Kandla third by capacity. The keyed option was replaced so the answer stays at D."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Feral (wild) horses",
+      "source": "https://en.wikipedia.org/wiki/Dibru-Saikhowa_National_Park",
+      "note": "\"The feral horses living in the park are descendants of army horses let loose after the end of World War II\""
+    },
+    {
+      "q": 1,
+      "answer": "Madhya Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Panna,_Madhya_Pradesh",
+      "note": "\"Panna is a city ... in the state of Madhya Pradesh. It is known for its diamond mines and temples\""
+    },
+    {
+      "q": 2,
+      "answer": "Mawsynram (Meghalaya)",
+      "source": "https://en.wikipedia.org/wiki/Mawsynram",
+      "note": "\"Mawsynram receives the highest rainfall in India. It is reportedly the wettest place on Earth, with an average annual rainfall of 11,872 mm\""
+    },
+    {
+      "q": 3,
+      "answer": "Mundra Port (Gujarat)",
+      "source": "https://en.wikipedia.org/wiki/List_of_ports_in_India",
+      "note": "Mundra is the largest and highest-capacity port; Kandla (Deendayal) is third by capacity"
+    },
+    {
+      "q": 4,
+      "answer": "Indian and Eurasian plates",
+      "source": "https://en.wikipedia.org/wiki/Himalayas",
+      "note": "the range formed by the collision of the Indian and Eurasian plates, still rising"
+    },
+    {
+      "q": 5,
+      "answer": "Nile",
+      "source": "https://en.wikipedia.org/wiki/Nile",
+      "note": "7,088 km; the article notes the title of longest river is controversial, with the Amazon close"
+    },
+    {
+      "q": 6,
+      "answer": "Rajasthan",
+      "source": "https://en.wikipedia.org/wiki/Rajasthan",
+      "note": "largest state by area, about 342,239 sq km"
+    },
+    {
+      "q": 7,
+      "answer": "Salt",
+      "source": "https://en.wikipedia.org/wiki/Sambhar_Lake",
+      "note": "a saline lake in Rajasthan, one of India's largest inland salt sources"
+    },
+    {
+      "q": 8,
+      "answer": "Foxtail orchid (Kopou phool)",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "infobox: flower = Foxtail orchid"
+    },
+    {
+      "q": 9,
+      "answer": "Karbi Anglong",
+      "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+      "note": "infobox: area_total_km2 = 10,434, the largest of Assam's districts; headquarters Diphu"
+    },
+    {
+      "q": 10,
+      "answer": "Majuli district",
+      "source": "https://en.wikipedia.org/wiki/Majuli",
+      "note": "\"Majuli became the first island in India to be designated as a district in 2016\""
+    },
+    {
+      "q": 11,
+      "answer": "7",
+      "source": "https://en.wikipedia.org/wiki/List_of_national_parks_of_India",
+      "note": "the Assam table lists seven parks — Dibru-Saikhowa, Dihing Patkai, Raimona, Kaziranga, Manas, Nameri, Orang; the section heading says 'Assam(8)' and contradicts its own rows, and the state count is seven"
+    },
+    {
+      "q": 12,
+      "answer": "Highest density of one-horned rhino in the world",
+      "source": "https://en.wikipedia.org/wiki/Mayong,_Assam",
+      "note": "\"This Sanctuary has the highest density of one horned rhinoceros in the world\""
+    },
+    {
+      "q": 13,
+      "answer": "With the onset of monsoon (June-July)",
+      "source": "https://en.wikipedia.org/wiki/Kharif_crop",
+      "note": "kharif crops are sown with the arrival of the monsoon and harvested in autumn"
+    },
+    {
+      "q": 14,
+      "answer": "Pacific Ocean",
+      "source": "https://en.wikipedia.org/wiki/Mariana_Trench",
+      "note": "the deepest known point on earth, in the western Pacific"
+    },
+    {
+      "q": 15,
+      "answer": "White-winged wood duck",
+      "source": "https://en.wikipedia.org/wiki/Assam",
+      "note": "infobox: bird = White-winged duck"
+    },
+    {
+      "q": 16,
+      "answer": "Damodar",
+      "source": "https://en.wikipedia.org/wiki/Damodar_River",
+      "note": "\"It was also known as the 'Sorrow of Bengal'\""
+    },
+    {
+      "q": 17,
+      "answer": "Barak valley",
+      "source": "https://en.wikipedia.org/wiki/Barak_Valley",
+      "note": "the valley named after the Barak, made of Cachar, Karimganj (Sribhumi) and Hailakandi"
+    },
+    {
+      "q": 18,
+      "answer": "Kanchenjunga",
+      "source": "https://en.wikipedia.org/wiki/Kangchenjunga",
+      "note": "listing includes 'Country high point (India)'; 8,586 m on the Sikkim-Nepal border"
+    },
+    {
+      "q": 19,
+      "answer": "Sutlej",
+      "source": "https://en.wikipedia.org/wiki/Bhakra_Dam",
+      "note": "the dam stands on the Sutlej in Bilaspur, Himachal Pradesh"
+    },
+    {
+      "q": 20,
+      "answer": "Venezuela",
+      "source": "https://en.wikipedia.org/wiki/Angel_Falls",
+      "note": "the world's highest uninterrupted waterfall, dropping from Auyán-Tepui in Venezuela"
+    },
+    {
+      "q": 21,
+      "answer": "Uttar Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Economy_of_Uttar_Pradesh",
+      "note": "\"Uttar Pradesh is the largest producer of food grains in India and accounted for about 20% share ... 72,512 thousand tonnes in 2024-25\""
+    },
+    {
+      "q": 22,
+      "answer": "Mercury",
+      "source": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+      "note": "the smallest planet and the closest to the Sun, orbiting in 88 days"
+    },
+    {
+      "q": 23,
+      "answer": "Nagaland",
+      "source": "https://en.wikipedia.org/wiki/Dhansiri_River",
+      "note": "infobox: source1_location = Laisang Peak (Nagaland); mouth at the Brahmaputra"
+    },
+    {
+      "q": 24,
+      "answer": "Subansiri",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River",
+      "note": "\"(Chayul Chu in Tibet) ... a tributary of the Brahmaputra ... flows through Tibet's Lhuntse County\""
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "One wrong answer: Deendayal's own article claims the cargo crown, but the port ranking page and the Mundra article both give it to Mundra, with Kandla third by capacity. Two articles disagreeing is not a licence to keep the older claim.",
+    "Assam's national-park count is seven; the list page's heading says 'Assam(8)' while its own table lists seven rows, so the enumeration wins and the explanation names all seven.",
+    "No article ranks states by wheat output, but Uttar Pradesh's food-grain lead is stated with a figure, so Q22 asks that.",
+    "No article calls the Subansiri a north-bank tributary; that it rises in Tibet is stated, so Q25 asks that instead.",
+    "Pobitora's own article has no density sentence; the claim is sourced from Mayong, Assam, which says it in one line."
+  ]
+}

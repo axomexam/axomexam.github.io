@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 230 and the rules learned
+## Session record — 16 December 2026, batches 175 to 302 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 274 (batches 1 to 274) |
-| Left | 77 GK files, 1,925 questions |
-| Questions scanned | 11,516 |
-| Wrong answers fixed | 627, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,193 |
-| Explanations improved | 9,395 |
+| Audited with a ledger | 302 (batches 1 to 302) |
+| Left | 49 GK files, 1,225 questions |
+| Questions scanned | 12,216 |
+| Wrong answers fixed | 668, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,253 |
+| Explanations improved | 10,073 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-3.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-11.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,687 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 302, an Assam-only set and the qualifier rule
+
+geography/set-10.json stays inside Assam: state symbols, the three Bihus, tribal festivals, Ahom
+monuments, national parks. No wrong answer, because nothing depended on a national ranking.
+
+Two stems were broader than their source and the explanations carry the difference. Q11's only
+ranking sentence is "Amongst the plains tribals in the state of Assam, the Bodos are the largest
+group", so the explanation says plains tribes. Q14's source lists Dhemaji, Lakhimpur and Majuli
+together, so the explanation names all three rather than the island alone. A right answer with an
+over-broad stem still needs the stem's claim to be the source's claim, or the explanation has to
+say where the difference lies.
+
+Language check: Q17's Assamese option had the English word "stupa" spliced in; now "(সমাধি ঢিপি)".
+
+All 25 keys were at A for the fourth file running.
+
+### Batch 301, minerals Wikipedia ranks by share, and a port that lost its crown
+
+geography/set-9.json keyed the largest container port to JNPT, whose own article says it "became
+the second largest" and cites "Mundra pips JNPT to become India's biggest container port". Mundra
+went into Kochi's slot; JNPT stayed in the options as the true second. Same fact as batch 297's
+Deendayal case, different port.
+
+Mineral production has no state ranking anywhere: coal, iron ore, bauxite and manganese are given
+only as reserve shares (Jharkhand 40% of minerals, Odisha a quarter of iron ore and a third of
+bauxite) or as a company (MOIL for manganese, with mines in two states). Those four questions now
+ask the share, with the same answer states.
+
+Epithets need a sentence, not a habit. "Black gold" for petroleum exists only in article titles, so
+that question moved to what refineries produce.
+
+All 25 keys were at A for the third file running.
+
+### Batch 300, production rankings Wikipedia does not keep
+
+geography/set-8.json was almost all "largest producer of X". Wikipedia ranks rice by state with a
+table and has nothing equivalent for wheat, rubber, milk, pepper or sugarcane, so five questions
+moved onto the narrower facts the pages do state: Punjab's 18 per cent of wheat and its "Granary of
+India" title, Kerala's first place in coconut area, Rajasthan's wool lead, Kerala's 90 per cent of
+cardamom, and Uttar Pradesh's sugar lead. Three of the five kept the same answer state; the wheat
+and milk questions changed state (Punjab, Rajasthan).
+
+A number can be wrong even when the answer is right: Q22 said rice needs more than 200 cm of rain
+where the article says more than 100 cm. Check every figure in a stem, not just the key.
+
+All 25 keys were at A again, the second file in a row with that shape. Permute and re-check.
+
+### Batch 299, twenty-five superlatives and twenty-five A's
+
+geography/set-7.json is a pure superlative set and every key was right, but all 25 sat at A. The
+position gate failed with a run of 25; the options were permuted to A7 B6 C6 D6 with no run over
+one and no option text touched. This is the clearest case yet of why that gate is not cosmetic.
+
+Superlatives need their qualifier stated. "Longest river of India" is the Ganga because the Indus
+and Brahmaputra, longer overall, spend most of their courses abroad; "highest peak of India" is
+Kanchenjunga because the taller peaks are in Nepal or Pakistan-administered territory. The
+explanations say this without naming the distractor options, so the answer is not given away.
+
+One stem had to move: "northernmost range of the Himalayas" is contradicted by the four-range
+scheme, which puts the Tibetan Himalaya north of the Great Himalaya, so it now asks for the highest
+and central range.
+
+Where no page states a superlative, the counts are the evidence: the Andaman group has 572 islands
+against Lakshadweep's 36, and the explanation gives both.
+
+### Batch 298, a file that answered A twenty-one times
+
+geography/set-6.json had no wrong answers and no unsourced key, but its keys were useless as a
+test: 21 of 25 sat at A, with a run of eighteen and no D at all. The answer-position gate failed on
+arrival and the options were permuted to A7 B6 C6 D6 with no run over one. Nothing was deleted;
+only the order changed. A candidate who guesses A would have scored 84 per cent without knowing
+any geography, which is the strongest argument for running that gate on every file.
+
+Two more things this batch shows. A stem that prints its own answer ("Which river drains the Barak
+Valley?") passes the explanation gate and only `crosscheck` catches it. And two superlatives had
+no page behind them at all — Assam's longest interstate boundary (884 km appears nowhere) and the
+Subansiri as a "north-bank" tributary — so both questions moved to facts the pages do state
+(Meghalaya carved out of Assam in 1972; Subansiri as the largest tributary outright) rather than
+being reworded into vagueness.
+
+### Batch 297, stale claims and a page that miscounts its own rows
+
+geography/set-5.json keyed India's largest port to Deendayal (Kandla). Deendayal's article still
+says so, but `List of ports in India` and `Mundra Port` both put Mundra first with Kandla third by
+capacity. When two articles disagree, the ranking page plus the contender's own article beat the
+incumbent's stale sentence.
+
+The national-parks list page is headed "Assam(8)" and its summary table says 8, while the table
+under that heading lists seven parks. The enumeration is right; the heading is wrong. Count the
+rows before trusting a number in a heading, and name them in the explanation so a reader can check.
+
+Two stems moved because no page carries the claim: wheat-by-state has no ranking (so the question
+asks Uttar Pradesh's food-grain lead, which is stated with tonnage), and no page calls the
+Subansiri a north-bank tributary (so the question asks which tributary rises in Tibet, which is
+stated).
+
+One claim lived only on a neighbouring page: Pobitora's "highest density of rhinos" is a line on
+`Mayong, Assam`, not on the sanctuary's own article, which gives 84 rhinos in 38.80 sq km instead.
+
+### Batch 296, the rice bowl sits on another state, and Manas contradicts itself
+
+geography/set-4.json keyed "Rice Bowl of India" to Andhra Pradesh. No article says that;
+Chhattisgarh carries `nickname = Rice bowl of India` in its infobox. The keyed option was replaced
+and the answer left at D. That is the second epithet-on-the-wrong-subject in three batches after
+Orang/"Mini Kaziranga", so treat every nickname as a claim needing its own quote.
+
+Manas showed the opposite failure. The standard wording is "the Manas rises in Bhutan", but the
+article says the main stem, the Tawang Chu, rises in Tawang district of Arunachal Pradesh, while
+Bhutan carries the longest stretch (272 km against 104 in Assam). The stem now asks the longest
+stretch. When the article contradicts the guide-book sentence, ask what the article can carry.
+
+Two smaller things. Himadri is the *highest* range, not the northernmost, because Wikipedia's
+four-range scheme puts the Tibetan Himalaya north of it. And the Assamese name for the
+white-winged duck (দেওহাঁহ, from its eerie call) exists only on Assamese Wikipedia — that is a
+legitimate source and should be used rather than leaving a name unsourced.
+
+### Batch 295, no wrong answer but two overstated stems
+
+geography/set-3.json had every key right. Its defects were claims larger than the source: Son Beel
+was called "the largest wetland of Assam" when the article says "one of the largest lakes in
+southern Assam", and the question asked for the largest bauxite producer when no article ranks
+states by bauxite output. Both stems were narrowed to what a page actually states, keys unmoved.
+
+Two smaller lessons. Districts get renamed: Karimganj is now Sribhumi and the article already uses
+the new name, so the option carries both rather than choosing. And Majuli's Guinness title is a
+live disagreement — Britannica gives it to Bananal Island — so the explanation states both
+positions. Hiding a disagreement teaches the wrong thing about how facts work.
+
+A batch with no wrong answer is still work: 25 explanations rewritten and two stems corrected.
+
+### Batch 294, the nickname belonged to another park
+
+geography/set-2.json keyed "Mini Kaziranga" to Orang. Orang's article has no nickname, and the
+only page that uses the phrase — Jagiroad — gives it to Pobitora. So the file had attached an
+epithet to the wrong sanctuary. The slot moved to Orang's dated record (national park, 13 April
+1999), which the park's own article states, with 1985 and 1974 as distractors.
+
+The rule this adds: a nickname is a claim about a specific place, and it needs the same quote as
+a date. Where Wikipedia assigns the epithet to someone else, the question is wrong even if every
+guide book agrees with it.
+
+Every explanation in the file was a stub or a tautology — the gate caught all 25 — so all 25
+were rewritten in both languages. Two answers rest on a table rather than a sentence (Assam's
+single Ramsar site, West Bengal's 16.76 million tonnes of rice), which is acceptable when the
+table is the only statement the fact has.
+
+### Batch 293, an invented UNESCO listing and an epithet with no article
+
+geography/set-1.json is Assam's parks and rivers plus the usual superlatives. One wrong answer:
+Q3 said Dehing Patkai had joined the UNESCO World Heritage tentative list. It has not. Assam's
+tentative entries are Majuli and the Saree Weaving Clusters, and the park's own article never
+mentions UNESCO. The slot was rebuilt on the park's real superlative, the largest stretch of
+lowland rainforest in India, with the key left at C.
+
+Two more stems rested on things no article says. "Sorrow of Assam" returns nothing on a full-text
+search, though the Kosi's "Sorrow of Bihar" is stated plainly in North Bihar, which shows the
+epithet can be sourced when it is real. And no page ranks states by sugarcane, while the Uttar
+Pradesh article's own ISMA table puts Maharashtra ahead for 2015, so that question now asks about
+sugar, where the lead is stated.
+
+Every superlative was settled by comparing all four options' figures rather than the key alone:
+basin areas, park areas, river lengths, the 60 per cent tea share. That is the only way a
+"largest" question can be trusted, because the wrong option is usually plausible.
+
+### Batch 292, a second pass caught a number the first pass invented
+
+economics/set-10.json had already been audited in batch 283 and passed every gate. The second
+pass still found work: batch 283's own rewrite of Q14 asked about "2.28 lakh hectares" and
+"850 tea gardens", and neither figure appears on Economy of Assam, Assam or Assam tea. The
+first fix had traded an unsourced claim for an unquotable number, and no gate can tell.
+
+The rule this adds: when a stem is rebuilt, the new stem must land on a sentence that exists,
+quoted in the verified file. A remembered figure that feels right is the single most dangerous
+thing to put into a question, because plausibility is all a gate can check.
+
+Two explanations also credited Economy of Assam with statements it does not make (tourist
+income around Kaziranga, bamboo as the commonest article of daily use). Mis-citation is the
+commonest defect in the hand-written explanations: the fact is true, the attribution is not.
+
+Second passes are worth scheduling for every file that was fixed in a hurry, and worth it
+especially where a reword replaced a claim rather than correcting one.
+
+### Batch 291, the GST top slab moved and no option carried it
+
+economics/set-9.json is budget procedure, GST, deficits and the Finance Commission. One wrong
+answer, and it is the kind that only a dated page catches: Q7 asked for the highest GST slab
+and keyed 28%. Since 22 September 2025 the slabs are 0, 5, 18 and 40, so not one of the four
+options held the current top rate. 28% moved to option A as the historical distractor and 40%
+took C, so the key never moved.
+
+Two lessons. First, any question about a rate, a slab, a threshold or a limit is a candidate
+for silent rot; open the page rather than trusting the shape of the numbers. Second, a stale
+key can leave a question with no correct option at all, which is worse than a wrong key and
+invisible to every gate, because all four options stay plausible.
+
+Q23's "social sector expenditure" has no article; the slot now asks revenue versus capital
+expenditure, which does, and the key stayed at C.
+
+### Batch 290, "securities" translated as gems, and a denomination read as a year
+
+economics/set-8.json is RBI, policy rates, reserve ratios, nationalisation and payments. No
+wrong answers.
+
+Q11's Assamese stem read "ৰত্নপত্ৰ বজাৰ", which is a gems market: ৰত্নপত্ৰ means gem or
+jewel, not a security. The English said securities market, so the two columns asked
+different questions and no gate noticed, because the Assamese was fully Assamese. Watch for
+"securities": machine translation lands on jewellery, and the fix is চিকিউৰিটিজ.
+
+Crosscheck C read the denomination in "500 and 1000 rupee notes" as a year against the
+answer 2016. Writing "₹500 and ₹1,000" breaks the year pattern without changing the fact.
+This is the second flavour of rule C after the real year mismatches: a number that is not a
+year at all.
+
+Crosscheck E rejected the RBI NOT-question, as it did in batch 284. The positive rewrite
+("Which of these is performed by commercial banks rather than the Reserve Bank?") keeps the
+key and the teaching point.
+
+### Batch 289, search the text before declaring a term unsourced
+
+economics/set-7.json is plans, colour revolutions, MSP and Assam's tea and rice economy. No
+wrong answers. Two stems moved.
+
+The Yellow Revolution looked unsourced because the title is the 1986 Philippines uprising.
+`wsearch.py "Yellow Revolution oilseeds"` found it inside `History of agriculture in the
+Indian subcontinent`: "The many 'production revolutions' initiated from 1960s onwards
+included Green Revolution in India, Yellow Revolution (oilseed: 1986–1990), Operation Flood
+(dairy: 1970–1996), and Blue Revolution (fishing: 1973–2002)". One sentence settled two
+questions. A 404 or a wrong redirect is not evidence of a missing fact, and it is not a
+reason to rebuild a question either.
+
+The Golden Revolution genuinely has nothing, in any namespace, so the slot was rebuilt on
+the `Horticulture` definition ("distinct from conventional extensive farming and row crop
+agronomy") with the key left where it was, rather than moving the key as batch 284 had to.
+Rebuilding a stem while keeping the key position is the cheaper repair when the option set
+still makes sense.
+
+Assamese: "কিৰ সৈতে" appeared in three stems and "কিহৰ সৈতে" is correct; Q2 had the
+direction reversed ("প্ৰতিষ্ঠাপন কৰিছিল" for a body that was replaced, not created). Two
+explanations carried Assamese digits and the gate caught them, which is the one Assamese
+error class the machine does see.
+
+### Batch 288, terms without articles, and Assamese the gate cannot see
+
+economics/set-6.json is all definitions and every answer was right. Three terms have no
+Wikipedia article, and each was sourced from a page that uses the term while defining
+something else: capital receipts from the FRBM Act ("capital receipts of the Government
+(including market borrowings)"), base year from Real versus nominal value and the CPI
+page, and India's fiscal year from the Union budget page, because the Fiscal year table's
+India row parses empty. When the obvious article 404s, search the term inside ministry,
+act and indicator pages before recording no source.
+
+The gate cannot see broken Assamese. Two stems passed every check while carrying an
+English verb ("deals কৰে") and a non-word ("কিসকুৱা"). Read the Assamese stems as prose;
+the machine checks script and digits, not grammar.
+
+The spread passed on arrival (A7 B6 C6 D6, run 3), so no rebalance ran and no key moved.
+A batch where the key is never touched is the cheapest kind.
+
+### Batch 287, correct answers inside false premises
+
+economics/set-5.json had no wrong answer either, but two stems asserted things the pages
+do not say. "Largest industry of Assam in terms of employment" has no source: Economy of
+Assam only says agriculture employs 69 per cent of the workforce, and Assam tea gives a
+production superlative, "the world's largest tea-growing region by production", which the
+stem now asks for. "The World Bank is also known as IBRD" is exam shorthand and false as
+written: the World Bank page says the term refers to the IBRD and IDA together, and IBRD
+is one of five group bodies. The stem now asks what the Bank began as in 1944.
+
+Both were fixed by narrowing the stem, not by changing the key. A correct answer inside a
+false premise is still a bad question, and the fix is to make the premise true rather than
+to delete the question.
+
+NEDFi has no Wikipedia article, only a red link on the MDoNER page. The headquarters
+answer survives on the Guwahati page, which names "NEDFi House" in Dispur. When a topic
+has no article, look for the institution named inside a city or ministry page before
+declaring no source.
+
+Acronym-only explanations keep failing the off-topic advisory. mentions() ignores words
+under five letters, so "the IMF" proves nothing about a question whose answer is
+"International Monetary Fund". Write the full name once.
+
+### Batch 286, the first clean file, and where the Indian deficit wording lives
+
+economics/set-4.json needed no factual repair at all. All 25 answers are right and no
+stem invented a claim. The batch was pure language work: 19 tautological and 14
+too-short English explanations, 11 and 9 on the Assamese side, four untranslated
+acronym options, and an answer spread of A6 B8 C9 D2 that had to be rebalanced.
+
+Two answers were harder to source than they looked. The Indian fiscal deficit formula,
+total expenditure minus total receipts excluding borrowings, is not stated on the
+generic budget pages; they only say that a deficit is expenditure above revenue and that
+the fiscal deficit equals the primary deficit plus interest. The poverty line question
+belongs to the 1979 Task Force, whose paragraph gives 2400 calories for rural and 2100
+for urban. Both answers stand, but the explanation has to carry the urban figure and the
+year, otherwise the distractor reads as correct.
+
+Rebalancing is safe only if you check afterwards. The tool moves options and the key
+together, but a wrong move would be worse than a skewed spread, so the answer text of
+every question was re-checked against the verified list after the rebalance.
+
+### Batch 285, no wrong answers but three invented claims, and a contested bank
+
+economics/set-3.json is banking history, industrial classification, inflation measures,
+fiscal and monetary policy, then Assam's minerals and industry. Every answer was right.
+The stems were not.
+
+Three stems asserted things no page says. "Among the northeastern states, Assam is the
+largest producer" has no source; what the pages give is "Assam is a producer of crude
+oil and it accounts for about 15% of India's crude output". "The coal mines of Assam are
+mainly located in" Tinsukia is not defensible either, because Dima Hasao (Umrangso) and
+Karbi Anglong also hold coal and Dima Hasao is an option; the Ledo page settles the 1882
+first-mine fact instead. The third, "the first bank established in India", is contested:
+as.wiki says the Bank of Hindustan was first, en's list of oldest banks puts Madras Bank
+and Bank of Bombay (1720) ahead of it, and the bank's own article calls itself third
+oldest. That one is carried as contested and the stem now states only 1770 and Alexander
+and Company.
+
+A superlative with no source is a wrong claim even when the answer is right. "Largest
+among the north-eastern states" and "mainly located in" both had to go.
+
+Two gate traps, both new to this session. An Assamese explanation under 100 characters
+that names the answer trips EXPL.as_tautology even when the English version is fine;
+extend the Assamese sentence instead of rewriting the English. And an explanation that
+names a wrong option's abbreviation trips EXPL.en_credits_wrong_option: writing "the WPI
+covers wholesale trade instead" in the CPI question looked like crediting option B, and
+the abbreviation alone did not satisfy the off-topic rule. Spell the answer's full name
+out and leave the rival index out.
+
+### Batch 284, the Golden Revolution has no page, and ONGC was not there yet
+
+economics/set-2.json is national income, money and banking, taxation and food security, then
+Assam's oil history. One wrong fact, three stems that had to move, and ten options that were still
+Latin script in Assamese.
+
+The wrong fact is an attribution, not an answer. "The first oil discovery made by ONGC in
+independent India" is false: the field at Naharkatiya is real, but ONGC was not formed until 1956.
+Oil India's page settles it - "Early in 1950s, Assam Oil discovered the first new oilfield in
+post-independence India, under the leadership of the geologist W. B. Metre, at Naharkatiya" - and
+Oil India itself was formed in 1959 to operate that field. The answer stayed Naharkatia; the stem
+now credits Assam Oil.
+
+The Golden Revolution has no Wikipedia page. `Golden Revolution` redirects to `Saffron Revolution`,
+the 2007 protests in Myanmar, and neither `Agriculture in India` nor as.wiki uses the phrase. An
+unsourced but true exam fact is still an unverifiable question, so it now asks the Green
+Revolution: `Green Revolution in India` gives "Major milestones ... high-yielding varieties of
+wheat, and rust-resistant strains of wheat", and the key moved from Horticulture and honey to
+Wheat. This is the third colour-revolution title to lead somewhere else after Yellow (Philippines)
+and Golden (Myanmar); always open the page before trusting the name.
+
+A NOT stem trips crosscheck E when the answer reads positive. `Which of these was NOT subsumed into
+GST?` with the answer Income Tax is a real hit, not a false alarm. The fix is a positive stem -
+"GST subsumed a group of taxes in 2017. Which of these taxes was left outside GST?" - which keeps
+the same key and clears the rule.
+
+Ten options were acronyms only in the Assamese column: GST, BPCL, HPCL, ONGC, NABARD, SIDBI, SEBI,
+SLR, CRR. The gate reads a Latin-only option as untranslated, so each now carries the Assamese name
+with the acronym in brackets. Do this for every acronym option in the mock-test sets.
+
+Two page traps worth keeping: Digboi says "the first oil well in Asia was drilled" there while
+Economy of Assam credits Makum 1867; and the FCI infobox says founded 1965 while its lead names the
+Food Corporations Act, 1964 (the Act enables, the corporation starts in 1965).
+
+### Batch 283, Sualkuchi is in Kamrup, and seven stems nobody could source
+
+economics/set-10.json is Assam's own economy: tea and paddy, silk and handloom, oil, coal and
+forest produce, Kaziranga, then GSDP and the Look East policy. Twenty-five answers checked, one
+wrong.
+
+Sualkuchi is a block of **Kamrup** district, on the north bank of the Brahmaputra about 35 km from
+Guwahati. The file offered "Nagaon (Sualkuchi)" and marked it correct. Nagaon is a real tea and
+Kaziranga district, so the two were probably swapped somewhere upstream. Option A now reads
+Kamrup (Sualkuchi) and the key did not move.
+
+Seven stems asked for something no page states. This is the batch's real lesson: a stem can be
+wrong even when its answer is right, and the gate will not catch it because the gate only reads
+length, tautology, script and answer-in-stem.
+
+- "principal cash crop of Assam" - on neither wiki. Replaced with the native-tea-plants fact.
+- "lifeline of Assam's agriculture and fisheries" - the word appears on no page. Replaced with the
+  Brahmaputra's course below the Lohit.
+- "largest agro-based industry of Assam" - the phrase is on no page, and the two wikis do not even
+  agree how big the tea industry is. Replaced with the 2.28 lakh hectares of plantations.
+- "largest area of cultivated land" - no source. as.wiki says only মূল উৎপাদন ধান, so the stem now
+  asks for the main crop.
+- "coal was the principal source of power for the tea factories" - no page says this. The state's
+  geology section lists coal, so the stem now asks which fuel is listed among the minerals.
+- "major source of livelihood in the flood plains" - a synthesis. The economy page says fishing is
+  still traditional, so the stem now asks for a traditional livelihood.
+- "Which ASSAM scheme ..." - the answer is the Brahmaputra Board's measures, not a scheme.
+
+Where to look for Assam economy facts, in order: en Economy of Assam (agrarian share, oil and gas,
+fishing, the 25/30/45 sector split), as অসম (850 tea gardens, 2.28 lakh hectares, 52.94 per cent of
+India's tea), as অসমৰ অৰ্থনীতি (ধান as the main produce, 69 per cent in agriculture), then the
+single-industry pages (Tocklai, Guwahati Tea Auction Centre, Digboi Refinery, Muga silk, Sualkuchi).
+
+The tea rank is contested between the wikis: en Assam tea calls Assam the world's largest
+tea-growing region by production, as অসম calls it the second largest after southern China. Do not
+build a question on that rank without naming the page.
+
+economics set-1 and set-10 overlap on six questions (budget date, RBI founding, tea share,
+Tocklai, auction centre, agrarian economy). R54 forbids removal, so both stand, but the owner
+should know the two sets repeat each other.
+
+### Batch 282, a clean file, a title that belongs to another revolution
+
+economics/set-1.json is the budget, the RBI, GST, the national-income terms and the farm
+revolutions, then Assam's tea and agriculture. Every one of the 25 answers was checked against a
+sentence on its own page and none was wrong, so this is the first batch in a long while where the
+wrong-answer counter does not move. The work was explanations (all 25 failed on arrival) and one
+stem with no source.
+
+`Yellow Revolution` on en.wiki is not the Indian oilseed programme. The title redirects to the
+People Power Revolution in the Philippines, so a reader who follows the obvious link lands on
+EDSA. The oilseed claim has to come from History of agriculture in the Indian subcontinent, which
+lists it in one sentence with the others: "Yellow Revolution (oilseed: 1986–1990), Operation
+Flood (dairy: 1970–1996), and Blue Revolution (fishing: 1973–2002)". Use that page for all three
+colour-revolution questions and the trap disappears.
+
+"Principal cash crop of Assam" is on neither wiki, which is the sort of stem that survives every
+gate because the answer (tea) is right. The Economy of Assam page gives a usable sentence
+instead: "Assam's biggest contribution to the world is its tea." The key did not move; only the
+stem did. Note that the tea facts are split across three pages and none of them carries all of
+them: en Assam for the share ("more than half of India's tea"), Assam tea for the world position
+("the world's largest tea-growing region by production"), and as অসম চাহ for the state claim.
+
+The RBI page contradicts itself on the founding year. One line reads "The Reserve Bank of India
+was established in 1934, under the Reserve Bank of India Act", while the infobox and the history
+section both give 1 April 1935 with operations from 2 April 1935. 1935 is the answer; the
+explanation names the Act's year so the two do not read as a conflict.
+
+Two gate mechanics came up. A question label in the gate's per-question list is a zero-based
+index, so `[015]` is Q16 - read the list against the file, not the number. And an option left in
+Latin script ("SEBI") is flagged as untranslated even when the acronym is correct, so it now
+reads ভাৰতীয় চিকিউৰিটিজ আৰু বিনিময় পৰিষদ (SEBI).
+
+The file arrived with B holding 2 of 25 keys (8 per cent). `--rebalance` permuted the option order
+of all 25 and the key spread is now A 6, B 7, C 6, D 6 with no run longer than 1. The report
+script counts those permutations as answer fixes, so the batch report carries a note that
+separates them from the two real repairs.
+
+### Batch 281, four wrong keys and the page that carries the titles
+
+set-9.json is the early-literature set: Kirtan and Naam Ghosa, Kandali, the Buranjis, then the
+nineteenth-century prose and the two Jnanpiths. It arrived with 24 of 25 explanations failing
+and, once those were written, four answers turned out to be wrong. All four are worth knowing.
+
+The Gita Govinda's Assamese translation is Rama Saraswati's, not Sankardeva's. The en Assamese
+literature page puts it in the middle of his list: "Rama Saraswati's translation of the
+Mahabharata, Geeta Govinda and Vadha Kavyas". Neither wiki gives the work to Sankardeva, and his
+own works table does not carry it either. The key moved from D to B.
+
+Ananda Lahari is Ananta Acharya's, an eighteenth-century poet who wrote it for Barraja
+Phuleshwari and Siva Singha on the model of Sankaracharya's Saundarya Lahari. Sankardeva was the
+keyed option, and the right man was not among the four at all, so option A was rewritten to him.
+The same happened to Agnikobi, which is Kamalakanta Bhattacharya's pseudonym in the titles list
+and on his page; the keyed option had been Hem Barua. Both are option rewrites, not key moves,
+because the answer had nowhere to move to.
+
+The fourth is the one this file family keeps producing. The first Assamese novel is Bhanumati,
+not Phoolmoni, and Phoolmoni is not a Gunabhiram Barua novel at all: it is not on his page, and
+the only Phoolmoni on either wiki is a Bengali television series. That is three batches in a row
+where a question about the first novel had to be rebuilt around Bhanumati.
+
+Eight more stems carried a claim no page makes, and none of them needed the key to move. Naam
+Guru is nobody's title, so the question now asks who composed the Naam Ghosa, which is
+Madhavdeva's and says so in its first line. Buranjis were not "primarily" in Assamese: the page
+says initially Ahom and from the sixteenth century additionally Assamese. Nilamani is not among
+Padmanath's plays, which the page lists as Joymoti, Gadadhar, Sadhani and Lachit Barphukan, so
+the stem now asks for Joymoti, and the explanation dropped the "first Assamese playwright" line
+that no page makes. Burhi Aair Sadhu is not called the first children's collection anywhere, so
+the stem carries the 1912 date instead. Buranji Bidushi is absent from both wikis, so the stem
+asks what his page does say, that he recovered and edited the old Buranjis. No novel called
+Saudor exists, and Chaliha's published works are all story collections, so the stem asks for
+Ashanta Electron. Kabi Guru is Tagore's title and is not in the titles list, so the stem asks for
+Kabiratna from the Kamrup Sanjivani Sabha.
+
+Orunodoi needed a different repair. The page names O. T. Cutter as the first editor and then says
+his name appeared only as printer and publisher until 1850, when Brown's name began to be printed
+as editor. The old stem had two defensible answers; the new one says "from 1850" and has one.
+Any editor question about this paper has to choose between the two men.
+
+Answer positions passed on arrival this time: A 6, B 4, C 10, D 5, longest run 4. C sits exactly
+on the 40% limit, which the gate allows (`> MAX_SHARE`, not `>=`), so the file was not reshuffled.
+
+### Batch 280, the epithets, and the page that settles them
+
+set-8.json is Jonaki, Bezbaroa and the titles, and the first thing to open for a file like this
+is not the person's page but as.wiki's অসমীয়া সাহিত্যিকৰ ছদ্ম নাম আৰু বিভূষিত উপাধিৰ তালিকা.
+It lists the titles in two columns and a table, and it settles most of the set in one read:
+ৰসৰাজ and সাহিত্যৰথী for Bezbaroa, অগ্নিকবি for Kamalakanta, বিহগী কবি for Raghunath Choudhary,
+নটসূৰ্য for Phani Sarma, ৰূপকোঁৱৰ for Jyotiprasad, কলাগুৰু for Bishnu Rabha, উপন্যাস সম্ৰাট
+for Rajanikanta Bordoloi and জ্ঞানমালিনী কবি for Mafizuddin. The same read shows what the list
+does not carry, and that is where the wrong stems were.
+
+Four claims had no source anywhere. "Father of modern Assamese literature" is on neither wiki;
+his pages give him the father of the Assamese short story and call him a path-shower of modern
+Assamese literature. "Jonaki trio" is not a term either wiki uses, which took out two questions
+at once, the trio question and the negative one that asked who was not in it; the Jonaki page
+does list staff writers, so both now rest on that list, and the negative one became the
+Upanyas Samrat question because a negative claim about Bordoloi would have needed me to prove
+he never wrote for Jonaki. "Kavitar Rupal" is absent, while his page gives him সুগন্ধি পখিলাৰ কবি
+and প্ৰেম আৰু ৰ'দালিৰ কবি. The poem "Ei Aan, Ei Baan" returns nothing to an insource search, and
+his own article on কাৰেঙৰ লিগিৰী gave a clean replacement.
+
+Two traps worth keeping. The as.wiki Jonaki page does support "first editor" for Chandra Kumar
+Agarwala, even though batch 264 concluded from the en page that only the publisher was recorded:
+"চন্দ্ৰ কুমাৰ আগৰৱালাৰ সম্পাদনাত কলিকতাৰপৰা প্ৰকাশ কৰা হয়", with Hemchandra Goswami named as the
+second editor. And the two wikis disagree on when modern Assamese literature begins, en at
+Jonaki 1889 and as at Orunodoi 1846; both questions exist in this family, so leave each one
+anchored to its own page.
+
+The Assamese explanations were written with Assamese digits on the first pass and the gate
+rejected eleven of them. Convert before checking, not after.
+
+### Batch 279, three titles that belong to someone else, and a key spread that had to be rebuilt
+
+set-7.json is the Orunodoi and language-movement set. Every date in it is checkable and
+checked: 1846 for Orunodoi, 1836 for Bengali in the courts, 1873 for the restoration, 1890 for
+Bhanumati, 1900 for Hemkosh, 1917 for the Sabha. The danger in this file is not dates but
+titles, and three of them were attached to the wrong person or periodical.
+
+The father of modern Assamese prose is not Hemchandra Baruah. Both pages give the father of
+Assamese prose to Bhattadeva, and Barua's own title is Bhaxar Oja, which his page states
+plainly: "Barua was known by pseudonym Bhaxar Oja". That stem now asks for Bhaxar Oja. This is
+the second time this file family has produced the same false title, so expect it in set-8.
+
+Assam Bilasini was not the first Assamese magazine, and the file said so twice in different
+places: Q1 called Orunodoi the first newspaper while Q11 called Assam Bilasini the first
+magazine. The Orunodoi page settles it in its first line, "the first Assamese-language magazine
+published monthly from Sibsagar, Assam, in 1846". The Assam Bilasini page makes no first claim
+at all; what it gives is Majuli in 1871, the initiative of Dattadev Goswami at Auniati Satra,
+the Dharmaprakash press, and closure in 1883. The stem now rests on those facts.
+
+Kaviraj is not Hemchandra Goswami's title either. The as.wiki article কবিৰাজ describes a
+medieval Gujarat and Rajasthan court title, and the Assamese poets list gives it to কবিৰাজ
+চক্ৰৱৰ্তী and কবিৰাজ ৰামনাৰায়ণ চক্ৰৱৰ্ত্তী. What his own page does say is that he wrote the
+first Assamese sonnet, প্ৰিয়তমাৰ চিঠি, on the Petrarchan model, so that is the question now.
+
+The fourth stem change is a narrowing rather than a repair: Ramnabami-Natak is the first social
+drama in Assamese, written in 1857 and printed in 1870, not simply the first drama.
+
+Answer positions failed on arrival, B holding 11 of 25 keys, and `--rebalance` permuted 18
+questions. Check the keyed option text, not the letter, when reviewing a rebalanced file: all 25
+keyed options are byte-identical before and after. The report script counts those permutations
+as fixes, so the batch report carries a note separating them from the four real stem changes.
+
+### Batch 278, the Ratnavali belongs to Madhavdev, and two earlier notes that were too hasty
+
+set-6.json is the Sankarite core and arrived with every explanation failing. One answer was
+wrong and it is worth remembering: the Bhakti Ratnavali is Madhavdev's, not Sankardev's. The
+Assamese page counts it among the four books placed in the namghar, beside Sankardev's Kirtan
+and Dasam and Madhavdev's Naam Ghosa, and the source it cites is titled "The Bhakti Ratnavali
+of Madhavadeva". Sankardev's own work in this line is the Sanskrit Bhakti Ratnakara, and
+Bhattadeva has a third title, Katha Ratnavali, so the old stem had three works in a knot. The
+question now asks which of the four namghar books is Madhavdev's.
+
+Two notes from earlier batches were too quick and are corrected here:
+
+The father of Assamese prose is not exam-book invention. Batch 264 recorded that no page
+carries the title, but the Assamese page on Bhattadeva says it outright: "সেয়ে এওঁকেই
+প্ৰকৃতাৰ্থত অসমীয়া গদ্য সাহিত্যৰ জনকৰূপে আখ্যায়িত কৰিব পাৰি". The English page words it
+differently ("gave a distinct shape to Assamese prose"), which is what misled that batch. A
+claim missing from en.wiki is not a claim missing from as.wiki.
+
+Chihna Yatra is not absent from every article either. Batch 264 found no page for it and
+rebuilt the Ankia Naat question. The page অঙ্কীয়া নাট does name it, and calls it the first
+play Sankardev staged: "শংকৰদেৱৰ দ্বাৰা প্ৰদৰ্শিত সৰ্বপ্ৰথম নাট বা ভাওনা আছিল 'চিহ্ন-যাত্ৰা'".
+So Q8 of this set keeps the Chihna Yatra answer, with the painted seven Vaikunthas as its
+explanation.
+
+Kandali's commission is recorded as patronage rather than as a request, so that stem now says
+"under the patronage of which king" in both languages. Bhaona's venue is the one contested
+point left in the file: the Assamese page holds it in the satra or public namghar, the English
+page says usually an open stage in a public area and sometimes a namghar. The keyed answer is
+Namghar, which the Assamese page supports, so it stands and the explanation follows that page.
+
+### Batch 277, a film that looks like a poem, and a buranji that looks like a kavya
+
+set-5.json arrived with 23 of 25 failing on explanations only. Four stems had to be rebuilt,
+and two of them are the reason this batch is worth a note: both named a work that exists, but
+not as the question said.
+
+সাগৰলৈ বহু দূৰ is not a Hiren Bhattacharyya poem. It is a 1995 Assamese film directed by
+Jahnu Barua, which took the National Film Award for Best Assamese Film and Best Director that
+year. Hiren's page lists thirteen poetry collections and this title is not one of them; a
+search on as.wiki lands on the film's own page. The question now asks for his 1992 Sahitya
+Akademi, given for শইচৰ পথাৰ মানুহ.
+
+কলি ভাৰত is a buranji, and the page that carries the name gives it to দুতিৰাম হাজৰিকা
+("দুতিৰাম হাজৰিকাৰ কলি ভাৰত বুৰঞ্জী"). Kamalakanta Bhattacharya's page lists চিন্তানল and
+চিন্তাতৰংগিনী as his works and কঃ পন্থা (1919) as his prose book, with no Kali Bharat
+anywhere. The question now asks for the two collections his page does give.
+
+The other two rebuilds were superlatives, which is the pattern to watch in this folder. No page
+calls Sankardev the greatest Vaishnava saint-poet, though both his pages carry মহাপুৰুষ, so
+that stem now asks for the honorific. And the Sitaharan Kavya page disputes its own "first"
+label: "কোনো কোনোৱে এই কাব্যখনক ... প্ৰথম ... মহাকাব্য বুলি কৈছে যদিও ৰচনাৰ সমাপ্তিলৈ চাই
+এইখন কাব্যক দ্বিতীয় কাহিনী কাব্য বুলিহে কোৱা উচিত।" Authorship was never in doubt there, so
+only the label went and the dates 1871 and 1888 took its place.
+
+Half this file turns on things rather than poets — a dictionary, a magazine, a film, a body of
+chronicles — so the page of the thing itself is what settles the question. The Charit Puthi
+page, for instance, is where both the "biographies of the gurus" answer and the
+seventeenth-century dating come from.
+
+### Batch 276, four questions whose answer was not in the options, and Luit Konwar
+
+set-4.json arrived with 23 of 25 failing on explanations plus one Bangla-digit explanation,
+and five factual problems. Four of them were the same shape: the stem named a work or a title
+that no page gives to the keyed person, so the question as written could not be answered from
+its own four options. Those four were rebuilt on a fact the person's page does state, with the
+answer text and its letter untouched.
+
+Luit Konwar is **Rudra Barua**, not Bhupen Hazarika: "He was conferred the title Luit Konwar
+in honour of his sterling work towards the development of music and cinema in Assam." Rudra
+Barua was not among the options, so Q10 now asks for "Bard of Brahmaputra", which is in
+Hazarika's own infobox beside Sudhakantha. Batch 274 used Sudhakantha, so this set uses the
+other name and the two sets do not repeat.
+
+Sahityacharya is not a title of Padmanath Gohain Baruah. Neither his English nor his Assamese
+page carries the word; the honours they give him are Rai Bahadur and Rai Saheb, and
+Sahityacharyya is a Sabha title held by others (Mahim Bora, 2007). The other three options are
+other people's titles, so Q2 now asks the first thing his page says: first president of the
+Asam Sahitya Sabha.
+
+Mor Desh is in no source for Ambikagiri. His page lists বীণা, তুমি, অনুভূতি, বেদনাৰ উল্কা,
+দেশেই ভগৱান and বন্দো কি ছন্দেৰে, and a search for মোৰ দেশ lands on Bhupen Hazarika's
+পাটকাইৰ ইপাৰে মোৰ দেশ. What the page does give is the Barpeta internment of 1907 to 1915 and
+the three collections written there, so Q5 rests on that.
+
+Aai is in no source for Bhubanmohan Baruah either; his page lists Puwoti tora, Mrita bihanga,
+Joya mohol, Ashanto prohor and Urmilar sokulu, all under the pen name Kanchan Baruah. Q9 now
+asks for the pen name and two of those novels.
+
+The fifth error was in an explanation only: Mahim Bora's Sahitya Akademi Award of 2001 was for
+the novel Edhani Mahir Hahi, not for Kesa Pator Kapani. The key was right.
+
+The pre-Shankari question and the Uttara Kanda question both needed the Assamese pages. The
+English Sankardev page says he "instructed Madhavdev to translate the last canto", while the
+same page's work list and as.wiki both give the Uttara Kanda to Sankardev ("শঙ্কৰদেৱে
+মাধৱদেৱক আদিকাণ্ড লিখিবলৈ দি নিজে উত্তৰাকাণ্ড লিখি উলিয়ায়"). When a page disagrees with
+itself, weigh the work list and the second language before moving a key.
+
+Two advisory hits are deliberate contrasts: the Bahi explanation names Orunodoi and the Bon
+Phul explanation names Sandhiyar Sur, each to say what the other option is. R11 allows a wrong
+option as an explicit contrast.
+
+### Batch 275, two epithets that belong to someone else, and a novel set in the wrong war
+
+set-3.json arrived with 22 of 25 questions failing on explanations only — no structural
+failure, no answer printed in the stem, positions already spread (A 7, B 6, C 6, D 6, run 2).
+The 25 explanations were rewritten with a supporting fact each, and three claims in the file
+turned out to be wrong.
+
+"Priyambada" as a pen name of Nalinibala Devi appears in no source. The English page gives her
+no pen name, and an as.wikipedia search for প্ৰিয়ম্বদা returns only unrelated people. Her page
+does record কাব্যভাৰতী, given in 1956 at the Nalbari session of the Sadou Bharat Sanskrit
+Sanjivani Sabha, so Q11 was rebuilt on that title. The answer and its position did not move.
+This is the R22/R50 case: an epithet with no source is a defect, not a fact.
+
+"Kaviratna" belongs to Bhattadeva, not Ram Saraswati. The Bhattadeva page says the pandits
+gave him কবিৰত্ন and ভাগৱত ভট্টাচাৰ্য; the Ram Saraswati page never uses the word. What it does
+say is that he translated about thirty thousand verses of the Mahabharata for Naranarayan and
+was given the title ভাৰতভূষণ. Q20 now asks that. The answer stayed Mahabharata at C.
+
+Manomati is set against the third Burmese invasion, not the Ahom-Mughal wars: the novel's own
+page says "মানৰ তৃতীয়বাৰ অসম আক্ৰমণৰ ঘটনাই ইয়াৰ মূল উপজীৱ্য", and that it was finished at
+Barpeta before April 1897 and printed in February 1900. The key was right, the explanation was
+wrong.
+
+"Father of Assamese prose" is exam-book wording that no page carries. The English Bhattadeva
+page says "it was Bhattadeva who gave a distinct shape to Assamese prose", so Q19 was put in
+those words; the answer did not change. Q16's Assamese stem had drifted from the English one
+and added an unsourced "first notable poet of the modern age" claim, so both sides now ask one
+question.
+
+Assamese side: 12 typos fixed before closing — তেঁও for তেওঁ throughout, a Devanagari e-matra
+inside আগতে, ৱ for ব in বিশ্বনাথ, সৰস্বতী and গোস্বামী, and হিসাপে for হিচাপে. Writing the
+Assamese first as \u escapes keeps the shell safe but lets this class of slip through, so read
+the Assamese back before the gate, not after.
 
 ### Batch 274, back to the start of assam-literature, and a title with diacritics
 
