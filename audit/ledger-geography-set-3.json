@@ -1,0 +1,80 @@
+{
+  "batch": 295,
+  "file": "data/mock-test/gk/geography/set-3.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 25,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 2,
+    "explanation_rewrites": 25,
+    "total_corrections": 27,
+    "language_fixes": 0,
+    "rebalanced": 0,
+    "high_risk_answers": 25,
+    "contested": 0,
+    "no_source_found": 0,
+    "note": "No wrong answer. Two stems claimed more than the source does: Son Beel is 'one of the largest lakes in southern Assam', not 'the largest wetland of Assam', and its district is now Sribhumi; and no page ranks states by bauxite output, so that question asks the reserve share instead. All 25 explanations were stubs."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 3,
+      "fix": "stem: 'largest wetland of Assam' -> 'one of the largest lakes of southern Assam'; option A 'Karimganj' -> 'Karimganj (now Sribhumi)'"
+    },
+    {
+      "q": 4,
+      "fix": "stem: 'largest producer of bauxite in India' -> 'holds about a third of India's bauxite reserves'"
+    }
+  ],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 6,
+      "B": 8,
+      "C": 7,
+      "D": 4,
+      "longest_run": 4,
+      "result": "PASS"
+    },
+    "after": {
+      "A": 6,
+      "B": 8,
+      "C": 7,
+      "D": 4,
+      "longest_run": 4,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-geography-set-3.json",
+  "report": "audit/report-batch-295.md",
+  "notes": [
+    "The gate found all 25 explanation defects and nothing else, which is what a clean file looks like structurally.",
+    "Karimganj was renamed Sribhumi and the article already uses the new name; the option now carries both so neither is wrong.",
+    "Bauxite-by-state has no ranking page, but Odisha's reserve share is stated, so the question asks that and the key stays put.",
+    "Majuli's Guinness title is quoted with the Britannica disagreement in the explanation."
+  ]
+}

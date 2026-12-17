@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 294 and the rules learned
+## Session record — 16 December 2026, batches 175 to 295 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 294 (batches 1 to 294) |
-| Left | 57 GK files, 1,425 questions |
-| Questions scanned | 12,016 |
+| Audited with a ledger | 295 (batches 1 to 295) |
+| Left | 56 GK files, 1,400 questions |
+| Questions scanned | 12,041 |
 | Wrong answers fixed | 665, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,252 |
-| Explanations improved | 9,873 |
+| Explanations improved | 9,898 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-3.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-4.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,20 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 295, no wrong answer but two overstated stems
+
+geography/set-3.json had every key right. Its defects were claims larger than the source: Son Beel
+was called "the largest wetland of Assam" when the article says "one of the largest lakes in
+southern Assam", and the question asked for the largest bauxite producer when no article ranks
+states by bauxite output. Both stems were narrowed to what a page actually states, keys unmoved.
+
+Two smaller lessons. Districts get renamed: Karimganj is now Sribhumi and the article already uses
+the new name, so the option carries both rather than choosing. And Majuli's Guinness title is a
+live disagreement — Britannica gives it to Bananal Island — so the explanation states both
+positions. Hiding a disagreement teaches the wrong thing about how facts work.
+
+A batch with no wrong answer is still work: 25 explanations rewritten and two stems corrected.
 
 ### Batch 294, the nickname belonged to another park
 
