@@ -1,0 +1,77 @@
+{
+  "batch": 299,
+  "file": "data/mock-test/gk/geography/set-7.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-16",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 0,
+    "fixed": 26,
+    "already_correct": 25,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "question_level_fixes": 1,
+    "explanation_rewrites": 25,
+    "total_corrections": 26,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "high_risk_answers": 25,
+    "contested": 2,
+    "no_source_found": 0,
+    "note": "No wrong answer in a set of pure superlatives. Every one of the 25 keys sat at A, so the position gate failed and all keys were redistributed to A7 B6 C6 D6 with no run over one. Q25's 'northernmost range' became 'highest and central' because the four-range scheme puts the Tibetan Himalaya north of it. All 25 explanations rewritten."
+  },
+  "factual": [],
+  "structural": [
+    {
+      "q": 25,
+      "fix": "stem: 'northernmost range of the Himalayas' -> 'highest and central part of the Himalayas' (Tibetan Himalaya lies north of the Great Himalaya)"
+    }
+  ],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "verified_file": "audit/verified-geography-set-7.json",
+  "report": "audit/report-batch-299.md",
+  "notes": [
+    "All 25 answers were at A with a run of 25 — the worst case so far. Options were permuted; no text was changed by the move.",
+    "Superlative sets are where 'longest' needs a qualifier: the Ganges is India's longest river, but the Indus and Brahmaputra are longer overall and mostly outside the country.",
+    "Q22's 'largest island group' is an entailment from 572 islands against Lakshadweep's 36, and the explanation gives both counts.",
+    "Q1's answer is Kanchenjunga because K2 is in Pakistan-administered territory; the explanation says so without printing an option.",
+    "Only one stem needed narrowing; the other 24 keys held against the sources."
+  ]
+}

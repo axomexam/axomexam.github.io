@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 298 and the rules learned
+## Session record — 16 December 2026, batches 175 to 299 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 298 (batches 1 to 298) |
-| Left | 53 GK files, 1,325 questions |
-| Questions scanned | 12,116 |
+| Audited with a ledger | 299 (batches 1 to 299) |
+| Left | 52 GK files, 1,300 questions |
+| Questions scanned | 12,141 |
 | Wrong answers fixed | 667, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,253 |
-| Explanations improved | 9,973 |
+| Explanations improved | 9,998 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-7.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-8.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 299, twenty-five superlatives and twenty-five A's
+
+geography/set-7.json is a pure superlative set and every key was right, but all 25 sat at A. The
+position gate failed with a run of 25; the options were permuted to A7 B6 C6 D6 with no run over
+one and no option text touched. This is the clearest case yet of why that gate is not cosmetic.
+
+Superlatives need their qualifier stated. "Longest river of India" is the Ganga because the Indus
+and Brahmaputra, longer overall, spend most of their courses abroad; "highest peak of India" is
+Kanchenjunga because the taller peaks are in Nepal or Pakistan-administered territory. The
+explanations say this without naming the distractor options, so the answer is not given away.
+
+One stem had to move: "northernmost range of the Himalayas" is contradicted by the four-range
+scheme, which puts the Tibetan Himalaya north of the Great Himalaya, so it now asks for the highest
+and central range.
+
+Where no page states a superlative, the counts are the evidence: the Andaman group has 572 islands
+against Lakshadweep's 36, and the explanation gives both.
 
 ### Batch 298, a file that answered A twenty-one times
 

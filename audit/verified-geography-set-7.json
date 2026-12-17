@@ -1,0 +1,187 @@
+{
+  "batch": 299,
+  "file": "data/mock-test/gk/geography/set-7.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Geography superlatives: peaks, rivers, deltas, coasts, lakes, passes and plateaus of India. No wrong answer; one stem narrowed (Himalayan ranges); all 25 keys sat at A and had to be redistributed; all 25 explanations rewritten.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 24,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 1,
+    "contested": 2
+  },
+  "corrected": [
+    {
+      "q": 24,
+      "was": "'Which is the northernmost range of the Himalayas?'",
+      "now": "'Which range forms the highest and central part of the Himalayas?'",
+      "answer": "Greater Himalaya (Himadri)",
+      "source": "https://en.wikipedia.org/wiki/Himalayas",
+      "quote": "The Himalayas consists of four parallel mountain ranges from south to north: the Sivalik Hills on the south; the Lower Himalayan Range; the Great Himalayas, which is the highest and central range; and the Tibetan Himalayas on the north.",
+      "reason": "The article's four-range scheme puts the Tibetan Himalaya north of the Great Himalaya, so 'northernmost' is only true inside the older three-range textbook. Among the four options the answer is unchanged, but the stem now states what the page states."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Kanchenjunga",
+      "source": "https://en.wikipedia.org/wiki/Kangchenjunga",
+      "note": "listing includes 'Country high point (India)'; 8,586 m on the Sikkim-Nepal border"
+    },
+    {
+      "q": 1,
+      "answer": "Mount Everest",
+      "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+      "note": "8,848.86 m on the Nepal-China border, re-measured jointly in 2020"
+    },
+    {
+      "q": 2,
+      "answer": "Ganga",
+      "source": "https://en.wikipedia.org/wiki/Geography_of_India",
+      "note": "infobox: longest river = Ganges (or Ganga), 2,525 km; text adds \"The Ganges is the longest river originating in India\""
+    },
+    {
+      "q": 3,
+      "answer": "Godavari",
+      "source": "https://en.wikipedia.org/wiki/Godavari_River",
+      "note": "\"In terms of length, catchment area and discharge, the Godavari is the largest in peninsular India\"; 1,465 km"
+    },
+    {
+      "q": 4,
+      "answer": "Godavari",
+      "source": "https://en.wikipedia.org/wiki/Godavari_River",
+      "note": "\"had been dubbed as the Dakshina Ganga (Southern Ganges)\""
+    },
+    {
+      "q": 5,
+      "answer": "Sundarbans Delta",
+      "source": "https://en.wikipedia.org/wiki/Ganges_Delta",
+      "note": "\"also known the Ganges-Brahmaputra Delta, the Sundarbans Delta or the Bengal Delta ... It is the world's largest river delta\""
+    },
+    {
+      "q": 6,
+      "answer": "Damodar",
+      "source": "https://en.wikipedia.org/wiki/Damodar_River",
+      "note": "\"It was also known as the 'Sorrow of Bengal'\""
+    },
+    {
+      "q": 7,
+      "answer": "Yamuna",
+      "source": "https://en.wikipedia.org/wiki/Yamuna",
+      "note": "\"the second-largest tributary river of the Ganges by discharge and the longest tributary in India\""
+    },
+    {
+      "q": 8,
+      "answer": "8",
+      "source": "https://en.wikipedia.org/wiki/Tropic_of_Cancer",
+      "note": "India entries in the crossing table: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, then Tripura and Mizoram — eight"
+    },
+    {
+      "q": 9,
+      "answer": "Indira Point",
+      "source": "https://en.wikipedia.org/wiki/Indira_Point",
+      "note": "\"Indira Point, the southernmost point of India's territory\" on Great Nicobar"
+    },
+    {
+      "q": 10,
+      "answer": "Kanyakumari",
+      "source": "https://en.wikipedia.org/wiki/Kanyakumari",
+      "note": "\"the southernmost tip of the contiguous Indian subcontinent and the southernmost city in mainland India\""
+    },
+    {
+      "q": 11,
+      "answer": "Gujarat",
+      "source": "https://en.wikipedia.org/wiki/Gujarat",
+      "note": "\"Its coastline of about 2,340 km is the longest in the country\""
+    },
+    {
+      "q": 12,
+      "answer": "Rajasthan",
+      "source": "https://en.wikipedia.org/wiki/Rajasthan",
+      "note": "\"It is the largest Indian state by area ... 342,239 km2\""
+    },
+    {
+      "q": 13,
+      "answer": "Goa",
+      "source": "https://en.wikipedia.org/wiki/Goa",
+      "note": "\"It is India's smallest state by area and fourth-smallest by population\""
+    },
+    {
+      "q": 14,
+      "answer": "Mineral wealth",
+      "source": "https://en.wikipedia.org/wiki/Ranchi",
+      "note": "\"in the region called 'Ruhr of India' (Chota Nagpur) making it an ideal place for mineral based industries\""
+    },
+    {
+      "q": 15,
+      "answer": "Sharavati",
+      "source": "https://en.wikipedia.org/wiki/Jog_Falls",
+      "note": "infobox: watercourse = Sharavati River; the falls drop in four streams, Raja, Rani, Roarer and Rocket"
+    },
+    {
+      "q": 16,
+      "answer": "Odisha",
+      "source": "https://en.wikipedia.org/wiki/Chilika_Lake",
+      "note": "\"Chilika Lake is the largest brackish water lagoon with estuarine characteristics along the east coast of Indian sub-continent in Asia\"; location Odisha"
+    },
+    {
+      "q": 17,
+      "answer": "Nathu La",
+      "source": "https://en.wikipedia.org/wiki/Nathu_La",
+      "note": "\"Mountain pass on the Sikkim, India–China border\""
+    },
+    {
+      "q": 18,
+      "answer": "Aravalli",
+      "source": "https://en.wikipedia.org/wiki/Aravalli_Range",
+      "note": "\"The Aravalli Range is the oldest fold-mountain belt in India, dating back to the Paleoproterozoic era\""
+    },
+    {
+      "q": 19,
+      "answer": "Anamudi",
+      "source": "https://en.wikipedia.org/wiki/Anamudi",
+      "note": "\"With an elevation of 2,695 m, it is the highest peak in the Western Ghats and in South India\""
+    },
+    {
+      "q": 20,
+      "answer": "Narmada",
+      "source": "https://en.wikipedia.org/wiki/Narmada_River",
+      "note": "\"one of a few rivers in India that flows in a rift valley, bordered by the Satpura and Vindhya ranges\"; drains to the Arabian Sea"
+    },
+    {
+      "q": 21,
+      "answer": "Andaman and Nicobar Islands",
+      "source": "https://en.wikipedia.org/wiki/Andaman_Islands",
+      "note": "total_islands = 572, archipelago = Andaman and Nicobar Islands; Lakshadweep is \"an archipelago of 36 islands\", so the group is the largest by count and area"
+    },
+    {
+      "q": 22,
+      "answer": "Sambhar Lake",
+      "source": "https://en.wikipedia.org/wiki/Sambhar_Lake",
+      "note": "\"The Sambhar Salt Lake is India's largest inland salt lake\""
+    },
+    {
+      "q": 23,
+      "answer": "Kerala and Tamil Nadu",
+      "source": "https://en.wikipedia.org/wiki/Palakkad_Gap",
+      "note": "infobox: location = Tamil Nadu–Kerala, India; elevation 140 m"
+    },
+    {
+      "q": 24,
+      "answer": "Greater Himalaya (Himadri)",
+      "source": "https://en.wikipedia.org/wiki/Great_Himalayas",
+      "note": "\"also known as Greater Himalayas, Inner Himalayas, or Himadri\"; the highest and central range"
+    }
+  ],
+  "unverified": [],
+  "notes": [
+    "No wrong answer in a file of nothing but superlatives, but the keys were all at A — 25 of 25 — so the answer-position gate failed on arrival and the options were permuted.",
+    "Q3's answer needs the qualifier: the Indus and the Brahmaputra are longer overall but spend most of their courses outside India, which is why Geography of India lists the Ganges as the country's longest river.",
+    "Q22 is an entailment from island counts — 572 in the Andaman group against 36 in Lakshadweep — because no article calls it 'the largest island group'.",
+    "Q1 needs care: K2 stands higher but is in Pakistan-administered territory, so the Indian high point is Kanchenjunga; the explanation says this without naming the option.",
+    "Q25's 'northernmost' was contradicted by the four-range scheme and is now 'highest and central'."
+  ]
+}
