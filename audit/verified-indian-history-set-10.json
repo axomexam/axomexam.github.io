@@ -1,0 +1,166 @@
+{
+ "batch": 314,
+ "file": "data/mock-test/gk/indian-history/set-10.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Assam history, all 25 answers correct. No wrong key. One anachronistic stem (Q2: the Ahom kingdom did not exist in 1206, and Wikipedia's campaign article says the army went through 'mainland Kamrup' towards Tibet), one wrong figure in an explanation (Q0: Charaideo is 1253, not 1228), and two stems using imperial wording that the sources do not (Q11 'annexed' vs ceded, Q12 'Chief Commissioner's Province' vs 'North-East Frontier' non-regulation province).",
+ "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+ "counts": {
+  "high_risk_answers": 25,
+  "confirmed_by_source": 21,
+  "single_source": 0,
+  "no_source_found": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 1,
+  "structural": 0,
+  "over_claim": 3,
+  "option_replaced": 0
+ },
+ "confirmed": [
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Sukapha",
+   "quote": "proceeded to cross the [[Patkai]] hills at the [[Pangsau Pass|Pangsau pass]] and reached [[Namrup]] (in the [[Brahmaputra Valley]]) in December 1228."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+   "quote": "{{Short description|1671 battle of the Ahom-Mughal conflicts}} ... | date = {{start date and age|March 1671}} | result = Ahom victory"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Lachit_Borphukan",
+   "quote": "A few Buranjis briefly describe Lachit's victory over the Mughal naval fleet, led by Ram Singh, in the [[Battle of Saraighat]]."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo",
+   "quote": "| long_name = Treaty of Peace between the East India Company and His Majesty the King of Ava ... {{Short description|1826 treaty ending the First Anglo-Burmese War}}"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Assam",
+   "quote": "The Burmese occupation ended with the [[Treaty of Yandabo]] in 1826, after which the East India Company established control over Assam."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Ekasarana_Dharma",
+   "quote": "''Ekasarana Dharma'' ... is a [[Vaishnavism|Vaishnavite]] sect propagated by [[Srimanta Sankardeva]] in the 15th–16th century in the Indian state of Assam."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha",
+   "quote": "The '''''Kirtan Ghosha''''' ... is a collection of poetical works, primarily composed by the medieval saint [[Srimanta Sankardev|Srimanta Sankardev]] in the [[Brajavali]] language."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Madhavdev",
+   "quote": "| teacher = [[Sankardev|Srimanta Sankardev]] ... Madhavdev ... is an important preceptor of the [[Ekasarana Dharma]] known for his loyalty to his guru, Srimanta Sankardev"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Satra_(Ekasarana_Dharma)",
+   "quote": "''Satra'' are institutional centres associated with the ''[[Ekasarana Dharma|Ekasarana]]'' tradition of [[Vaishnavism]], largely found in the Indian state of Assam ... Numbering in the hundreds"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Assam_Province",
+   "quote": "It was incorporated into the new province of Eastern Bengal and Assam in 1905 and re-established as a province in 1912."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam",
+   "quote": "In 1903, Assam Association was formed with Manik Chandra Baruah as the first secretary."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+   "quote": "| formation = {{start date and age|1917|12|26|df=y}} | founders = [[Padmanath Gohain Baruah]], Chandranath Sharma, and [[Sarat Chandra Goswami]] | founding_location = [[Sivasagar]]"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah",
+   "quote": "was the first president of [[Asam Sahitya Sabha]] and a prominent name in the early part of modern [[Assamese literature]]."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi",
+   "quote": "| order = 1st | office = Chief Minister of Assam | term_start = 11 February 1946 | term_end = 5 August 1950 ... served as the 1st Chief Minister of Assam from 1946 to his death in 1950"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi",
+   "quote": "Bordoloi was posthumously given the title of ''Lokpriya'' (lit. beloved of the people) by the Governor of Assam"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Moamoria_rebellions",
+   "quote": "{{Short description|18th century uprising in Ahom kingdom of present-day Assam}} ... | date = 1769–1770, 1782, 1786–1805 | location = Assam"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Buranji",
+   "quote": "{{Short description|Class of historical chronicles}} ... [[Ahom script]] chronicle on ''[[sanchipat]]''"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Suhungmung",
+   "quote": "| title = [[Saopha|Tsaopha]] Swarganarayana Of Ahom Kingdom ... [[Sadiya Serpent Pillar|Serpent pillar]], containing the first inscription of Swarganarayan Suhunmung"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Paiks",
+   "quote": "{{Short description|Labour system of medieval Assam}} The '''Paiks''' or '''Paik''' ... worked in various system on which the economy of the [[Ahom kingdom]] ... depended. In Paik system, adult and able males, called ''paiks'' were obligated to render service to the state and form its [[militia]]"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Sankardev",
+   "quote": "{{short description|Indian polymath (1449–1568)}} ... | birth_date = 1449 | birth_place = [[Bordowa Than|Bordowa]], old name is Alipukhuri, Tembuani"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Assam_Accord",
+   "quote": "Led by the [[All Assam Students’ Union]] (AASU), the protestors demanded the identification and [[deportation]] of all [[Illegal immigration to India|illegal foreigners]] – predominantly [[Bangladeshis in India|Bangladeshi immigrants]]."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "kind": "wrong_figure",
+   "was": "explanation: 'The first Ahom capital Charaideo was founded by Sukapha in 1228.'",
+   "now": "explanation: Charaideo was established by Sukapha in 1253 CE; the key stays Sukapha",
+   "source": "https://en.wikipedia.org/wiki/Charaideo",
+   "quote": "As per conventional chronology, Charaideo was established by the first Ahom king Sukaphaa in the year 1253 CE as the first capital of the Ahom kingdom. ... | established_date = Traditionally c. 1253",
+   "why": "1228 is the year Sukapha reached Namrup and the Ahom kingdom is counted as founded; Charaideo itself is dated 1253 both in the infobox and in the text. The stem never printed the year, so only the explanation was wrong."
+  },
+  {
+   "q": 2,
+   "kind": "over_claim",
+   "was": "'Who was the first Muslim invader to attack the Ahom kingdom of Assam in 1206?' keyed to Muhammad bin Bakhtiyar Khalji",
+   "now": "'Which Ghurid general led a campaign through the valley of mainland Kamrup towards Tibet in 1206?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Bakhtiyar_Khalji%27s_Tibet_campaign",
+   "quote": "{{Short description|1206 Ghurid campaign to invade Tibet}} ... Bakhtiyar Khalji led his army through harsh terrain into the cultivated valley of mainland Kamrup and [[Tibet]], where he met fierce resistance and a guerrilla uprising ... | date = March – June 1206",
+   "why": "Anachronism: the Ahom kingdom was founded in 1228, twenty-two years after the campaign, so nothing could attack it in 1206. Wikipedia's own campaign article says the army passed through mainland Kamrup towards Tibet, and that is what the stem now asks. The keyed answer did not change."
+  },
+  {
+   "q": 11,
+   "kind": "over_claim",
+   "was": "'Assam was annexed by the British in which year?' keyed to 1826",
+   "now": "'Burma ceded Assam to the British by the Treaty of Yandabo in which year?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Assam_Province",
+   "quote": "In 1824, Assam was occupied by British forces following the [[First Anglo-Burmese War]] and on 24 February 1826 it was ceded to Britain by Burma under the [[Treaty of Yandabo|Yandaboo Treaty of 1826]].",
+   "why": "1826 is a cession by Burma, not an annexation, and the word matters here: the annexation of the remaining Ahom kingdom is the 1838 event audited as batch 313 Q3. Using 'ceded ... under the Treaty of Yandabo' keeps the two questions from contradicting each other. The year 1826 is no longer printed in this stem."
+  },
+  {
+   "q": 12,
+   "kind": "over_claim",
+   "was": "'Assam was made a separate Chief Commissioner's Province in which year?' keyed to 1874",
+   "now": "'Assam was first separated from Bengal as a separate province in which year?' - same key",
+   "source": "https://en.wikipedia.org/wiki/Assam_Province",
+   "quote": "The Assam territory was first separated from Bengal in 1874 as the 'North-East Frontier' [[Non-regulation province|non-regulation province]]. ... ===Chief commissioners=== * 1889 – 1891: James Wallace Quinton",
+   "why": "The 1874 unit was the 'North-East Frontier' non-regulation province; the Chief Commissioner's title is not attached to it in the article (its chief commissioner list starts in 1889). The stem now uses the page's wording and still keys 1874."
+  }
+ ]
+}

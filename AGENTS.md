@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 313 (batches 1 to 313) |
+| Audited with a ledger | 314 (batches 1 to 314) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 39 GK files, 975 questions |
-| Questions scanned | 12,491 |
+| Left | 38 GK files, 950 questions |
+| Questions scanned | 12,516 |
 | Wrong answers fixed | 672, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,259 |
-| Explanations improved | 10,348 |
+| Explanations improved | 10,373 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-10.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-11.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7095,6 +7095,35 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 314, twenty-five right answers and four wrong questions
+
+set-10 is the Assam-history file, and for the first time in this run every keyed answer was on
+Wikipedia: Lachit at Saraighat, Yandabo, Ekasarana Dharma, satras, paiks, buranjis, Swarganarayana,
+Sankardeva's 1449, the 1903 Assam Association, the 1917 Sabha, Bordoloi. All four defects were in the
+wrapping rather than the answer.
+
+Q2 was the sharpest: "the first Muslim invader to attack the Ahom kingdom in 1206" is impossible,
+because the Ahom kingdom is founded in 1228. The expedition article says Bakhtiyar Khalji went through
+"the cultivated valley of mainland Kamrup and Tibet" in March–June 1206, and that is what the stem now
+asks, key unchanged. When a date and a polity appear in one stem, check that the polity existed on
+that date — that is a new failure mode for the checklist.
+
+Q0 shows wrong figures hiding in explanations, where no gate looks at the number: Charaideo is 1253
+("established by the first Ahom king Sukaphaa in the year 1253 CE as the first capital"), while 1228 is
+the founding of the kingdom and the Namrup arrival. And Q11/Q12 are the same trap from the other
+side — exam shorthand ("annexed in 1826", "Chief Commissioner's Province in 1874") that the source
+does not use. The 1826 one mattered beyond wording: batch 313 Q3 established 1838 as the annexation of
+Purandar Singha's kingdom, so calling 1826 an annexation would have created two annexations three
+years apart. The page says "ceded to Britain by Burma under the Yandaboo Treaty"; cession versus
+annexation now separates the two questions.
+
+Two articles to reuse: `Assam Association` has no page (the 1903 sentence lives on **British rule in
+Assam**), and the Kamrup detail is on **Bakhtiyar Khalji's Tibet campaign**, not on the biography.
+
+Keys were A25 with a run of 25, so the whole file was rebalanced; `seed_extra='v'` gave A7 B6 C6 D6
+with keyed texts intact. Blind re-audit seed 314: 5/5 (Q0, Q3, Q5, Q6, Q14). Note for the counter:
+this batch contributes zero wrong answers, so SINCE LAST PUSH stays at 2/100.
 
 ### Batch 313, the textbook answer that Wikipedia contradicts
 
