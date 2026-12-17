@@ -1,0 +1,179 @@
+{
+  "batch": 263,
+  "file": "data/mock-test/gk/assam-history/set-20.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Every question was matched to a named page before it was touched: Digboi, Charles Alexander Bruce, the Jingpo page for the Singpho, Maniram Dewan, Jonaki, Nathan Brown, the two universities, Assam Medical College, Chaliha, Nagaland, Meghalaya, Arunachal Pradesh, the NRC and the Accord.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 17,
+    "definitional_or_general": 0,
+    "no_source_found": 0,
+    "corrected": 8,
+    "contested": 0,
+    "note": "Two answers were wrong. The first tea consignment went to auction in 1839, not 1838. Manipur and Tripura were never carved out of Assam; Meghalaya was, on 21 January 1972. Three titles were invented by the question writer, architect of modern Assam, birthplace of the Indian oil industry and founder of Jonaki, and were replaced with the words the articles use."
+  },
+  "corrected": [
+    {
+      "q": 3,
+      "was": "\"The first consignment of Assam tea was sent to England in which year?\" answered 1838",
+      "now": "\"The first consignment of Indian tea was put up for auction in London in which year?\" answered 1839",
+      "why": "The Charles Alexander Bruce article says \"In 1839 the first consignment of Indian tea was put up for auction in Mincing Lane, London\". No article gives 1838 for the consignment, so the key moved from position 2 to position 0.",
+      "source": "https://en.wikipedia.org/wiki/Charles_Alexander_Bruce"
+    },
+    {
+      "q": 20,
+      "was": "\"Which two northeastern states were carved out of Assam as full states in 1972?\" answered Manipur and Tripura",
+      "now": "\"Which state was carved out of Assam and became a full state on 21 January 1972?\" answered Meghalaya",
+      "why": "Manipur and Tripura were never part of Assam; they were union territories that became states. The Meghalaya article says it \"was formed on 21 January 1972 as a new state by carving out two districts from the state of Assam\". The options became single states and the key moved to position 0.",
+      "source": "https://en.wikipedia.org/wiki/Meghalaya"
+    },
+    {
+      "q": 6,
+      "was": "\"Maniram Dewan managed the estates of which deposed Ahom royal family?\" answered The family of Purandar Singha",
+      "now": "\"Maniram Dewan was made borbhandar, or prime minister, by which titular Ahom ruler during 1833 to 1838?\" answered The family of Purandar Singha",
+      "why": "Estate management is not in the article. It does say \"Later, Maniram was made a borbhandar (Prime Minister) by Purandar Singha, the titular ruler of Assam during 1833-1838\", so the stem now asks that.",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 7,
+      "was": "\"The first oil well in Asia was drilled at Digboi in which year?\" answered 1889",
+      "now": "\"Asia's first oil refinery was started at Digboi in which year?\" answered 1901",
+      "why": "The Digboi article carries two conflicting well dates, 1866 for a hand dug well and 1889 for the first well started, but it is unambiguous on the refinery: \"In the year 1901, an oil refinery was started at Digboi, thus providing India as well as the continent of Asia with its first refinery\". The question now rests on that sentence and the key moved to position 2.",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 8,
+      "was": "\"Which town of Assam is regarded as the birthplace of the Indian oil industry?\" answered Digboi",
+      "now": "\"Which town of Assam is known as the Oil City of Assam?\" answered Digboi",
+      "why": "The article calls Digboi \"the Oil City of Assam where the first oil well in Asia was drilled\", not the birthplace of the industry, so the stem uses its own words.",
+      "source": "https://en.wikipedia.org/wiki/Digboi"
+    },
+    {
+      "q": 9,
+      "was": "\"Who served as the first editor of the Assamese monthly magazine Orunodoi?\" answered Nathan Brown",
+      "now": "\"Who, with his colleague Oliver Cutter, published Orunodoi, the first Assamese periodical, in 1846?\" answered Nathan Brown",
+      "why": "The Nathan Brown article does not use the word editor; it says \"In 1846, with his colleague Oliver Cutter, he published Orunodoi, the first Assamese periodical\". The stem now says that.",
+      "source": "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary)"
+    },
+    {
+      "q": 11,
+      "was": "\"Who founded the Assamese literary magazine Jonaki?\" answered Chandra Kumar Agarwala",
+      "now": "\"Who was the publisher of Jonaki, the Assamese magazine launched in 1889?\" answered Chandra Kumar Agarwala",
+      "why": "The Jonaki article lists him as publisher and as one of the editors, with Bezbaroa, Hemchandra Goswami and Kanaklal Baruah alongside, so founding is not the article's word. The stem now asks the publisher.",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 15,
+      "was": "\"Which Assamese leader is remembered as the architect of modern Assam for guiding the state after independence?\" answered Gopinath Bordoloi",
+      "now": "\"Who served as the first Chief Minister of Assam, from 1946 until his death in 1950?\" answered Gopinath Bordoloi",
+      "why": "No article uses the title architect of modern Assam. The Bordoloi article says he \"served as the 1st Chief Minister of Assam from 1946 to his death in 1950\", which is now the question.",
+      "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "The Supreme Court of India",
+      "note": "\"The process of updating Assam's NRC started in 2013 when the Supreme Court of India passed an order\"; \"has been closely monitoring the process\"",
+      "source": "https://en.wikipedia.org/wiki/National_Register_of_Citizens_for_Assam"
+    },
+    {
+      "q": 1,
+      "answer": "The Singpho",
+      "note": "\"they discovered that the Singpho people cultivated tea\"",
+      "source": "https://en.wikipedia.org/wiki/Jingpo_people"
+    },
+    {
+      "q": 2,
+      "answer": "Charles Alexander Bruce",
+      "note": "\"known as the father of the tea industry in Assam\"; Robert \"told Charles of its existence\"",
+      "source": "https://en.wikipedia.org/wiki/Charles_Alexander_Bruce"
+    },
+    {
+      "q": 4,
+      "answer": "1839",
+      "note": "\"the beginning of the Assam Company in 1839\"",
+      "source": "https://en.wikipedia.org/wiki/British_rule_in_Assam"
+    },
+    {
+      "q": 5,
+      "answer": "Maniram Dewan",
+      "note": "\"popular among the people of Upper Assam as Kalita Raja\"",
+      "source": "https://en.wikipedia.org/wiki/Maniram_Dewan"
+    },
+    {
+      "q": 10,
+      "answer": "1889",
+      "note": "\"published from Calcutta in 1889\"; first issue 9 February 1889",
+      "source": "https://en.wikipedia.org/wiki/Jonaki_(magazine)"
+    },
+    {
+      "q": 12,
+      "answer": "1965",
+      "note": "\"It was set up on 1 July 1965 under the provisions of the Dibrugarh University Act, 1965\"",
+      "source": "https://en.wikipedia.org/wiki/Dibrugarh_University"
+    },
+    {
+      "q": 13,
+      "answer": "Krishna Kanta Handique",
+      "note": "\"K Handique as the first vice-chancellor\"",
+      "source": "https://en.wikipedia.org/wiki/Gauhati_University"
+    },
+    {
+      "q": 14,
+      "answer": "The Berry White Medical School",
+      "note": "\"former_names = Berry White Medical School (1900-1947)\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Medical_College"
+    },
+    {
+      "q": 16,
+      "answer": "Illegal foreign immigrants",
+      "note": "\"detect, disenfranchise and deport illegal aliens\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Movement"
+    },
+    {
+      "q": 17,
+      "answer": "25 March 1971",
+      "note": "\"identify and deport all refugees and migrants after March 25 1971\"",
+      "source": "https://en.wikipedia.org/wiki/Assam_Accord"
+    },
+    {
+      "q": 18,
+      "answer": "Mizoram and Arunachal Pradesh",
+      "note": "Arunachal \"became a state on 20 February 1987\"; Mizoram statehood 20 February 1987",
+      "source": "https://en.wikipedia.org/wiki/Arunachal_Pradesh"
+    },
+    {
+      "q": 19,
+      "answer": "Mizoram and Arunachal Pradesh",
+      "note": "Arunachal \"became a union territory under the name Arunachal Pradesh\" in 1972; Mizoram \"became a union territory in 1972\"",
+      "source": "https://en.wikipedia.org/wiki/Arunachal_Pradesh"
+    },
+    {
+      "q": 21,
+      "answer": "Bimala Prasad Chaliha",
+      "note": "\"28 December 1957 - 6 November 1970\"",
+      "source": "https://en.wikipedia.org/wiki/Bimala_Prasad_Chaliha"
+    },
+    {
+      "q": 22,
+      "answer": "1960",
+      "note": "\"The Assam Official Language Act was passed in 1960\"",
+      "source": "https://en.wikipedia.org/wiki/Assamese_Language_Movement"
+    },
+    {
+      "q": 23,
+      "answer": "Nagaland",
+      "note": "\"formally inaugurated on 1 December 1963, as the 16th state\"",
+      "source": "https://en.wikipedia.org/wiki/Nagaland"
+    },
+    {
+      "q": 24,
+      "answer": "Manipur and Tripura",
+      "note": "\"formation_date2 = 21 January 1972\"",
+      "source": "https://en.wikipedia.org/wiki/Manipur"
+    }
+  ],
+  "unverified": []
+}

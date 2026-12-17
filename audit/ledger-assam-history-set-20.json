@@ -1,0 +1,60 @@
+{
+  "batch": 263,
+  "file": "data/mock-test/gk/assam-history/set-20.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Two passes: Q8's Assamese explanation was a tautology",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 7/28%, B 6/24%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived at C 8 with a run of 3",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; eight stems rewritten, four option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file; Q18 and Q19 share the answer pair Mizoram and Arunachal Pradesh because the same two territories were union territories in 1972 and states in 1987",
+  "superlatives": "Three invented titles came out: architect of modern Assam, birthplace of the Indian oil industry and founder of Jonaki. Each was replaced with the sentence the article actually has",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 17,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 8,
+    "explanation_rewrites": 25,
+    "total_corrections": 33,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "The first tea consignment was auctioned in 1839, not sent in 1838. Manipur and Tripura were never carved out of Assam; Meghalaya was, on 21 January 1972. The Digboi well year is internally inconsistent in the article, 1866 for a hand dug well and 1889 for the first well started, so the question moved to the unambiguous 1901 refinery."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/National_Register_of_Citizens_for_Assam - 'started in 2013 when the Supreme Court of India passed an order'; 'closely monitoring the process'",
+    "https://en.wikipedia.org/wiki/Jingpo_people - 'they discovered that the Singpho people cultivated tea'",
+    "https://en.wikipedia.org/wiki/Charles_Alexander_Bruce - 'father of the tea industry in Assam'; Robert 'told Charles of its existence'; 'In 1839 the first consignment of Indian tea was put up for auction in Mincing Lane, London'",
+    "https://en.wikipedia.org/wiki/British_rule_in_Assam - 'the beginning of the Assam Company in 1839'",
+    "https://en.wikipedia.org/wiki/Maniram_Dewan - 'popular among the people of Upper Assam as Kalita Raja'; 'made a borbhandar (Prime Minister) by Purandar Singha'",
+    "https://en.wikipedia.org/wiki/Digboi - 'Oil City of Assam where the first oil well in Asia was drilled'; 'In the year 1901, an oil refinery was started at Digboi'",
+    "https://en.wikipedia.org/wiki/Nathan_Brown_(missionary) - 'In 1846, with his colleague Oliver Cutter, he published Orunodoi, the first Assamese periodical'",
+    "https://en.wikipedia.org/wiki/Jonaki_(magazine) - 'published from Calcutta in 1889'; '| publisher = Chandra Kumar Agarwala'",
+    "https://en.wikipedia.org/wiki/Dibrugarh_University - 'set up on 1 July 1965'",
+    "https://en.wikipedia.org/wiki/Gauhati_University - 'K Handique as the first vice-chancellor'; established 26 January 1948",
+    "https://en.wikipedia.org/wiki/Assam_Medical_College - 'former_names = Berry White Medical School (1900-1947)'",
+    "https://en.wikipedia.org/wiki/Gopinath_Bordoloi - 'served as the 1st Chief Minister of Assam from 1946 to his death in 1950'",
+    "https://en.wikipedia.org/wiki/Assam_Movement - 'detect, disenfranchise and deport illegal aliens'",
+    "https://en.wikipedia.org/wiki/Assam_Accord - 'identify and deport all refugees and migrants after March 25 1971'",
+    "https://en.wikipedia.org/wiki/Arunachal_Pradesh - UT in 1972; 'became a state on 20 February 1987'",
+    "https://en.wikipedia.org/wiki/Meghalaya - 'formed on 21 January 1972 as a new state by carving out two districts from the state of Assam'",
+    "https://en.wikipedia.org/wiki/Bimala_Prasad_Chaliha - '28 December 1957 - 6 November 1970'",
+    "https://en.wikipedia.org/wiki/Assamese_Language_Movement - 'The Assam Official Language Act was passed in 1960'",
+    "https://en.wikipedia.org/wiki/Nagaland - 'formally inaugurated on 1 December 1963, as the 16th state'",
+    "https://en.wikipedia.org/wiki/Manipur - 'formation_date2 = 21 January 1972'"
+  ],
+  "verification": {
+    "method": "Each question was matched to a named page first, then answered from that page. Two answers were wrong and three titles were the question writer's own invention rather than the article's.",
+    "unverified": 0,
+    "contested": 0,
+    "detail": "audit/report-batch-263.md",
+    "open_items": [
+      "The Digboi article contradicts itself on the first well, 1866 for a hand dug well and 1889 for the first well started; the refinery date of 1901 is clean.",
+      "Q18 and Q19 share the same answer pair by design, 1972 as union territories and 1987 as states."
+    ]
+  }
+}

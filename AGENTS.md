@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 250 (batches 1 to 262) |
-| Left | 89 GK files, 2,225 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,216 |
-| Wrong answers fixed | 606 |
+| Audited with a ledger | 251 (batches 1 to 263) |
+| Left | 88 GK files, 2,200 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,241 |
+| Wrong answers fixed | 608 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,095 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-20.json` |
+| Explanations improved | 9,120 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-21.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,28 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 263, 1838 and the two states that were never Assam's
+
+Q3 had the first tea consignment going to England in 1838. The Charles Alexander
+Bruce article says "In 1839 the first consignment of Indian tea was put up for
+auction in Mincing Lane, London". The 1838 figure is the year of the first sample
+chests, not the consignment, and no article here supports it.
+
+Q20 asked which two states were carved out of Assam in 1972 and keyed Manipur and
+Tripura. Neither was ever part of Assam: both were union territories that became
+states. Meghalaya is the one "formed on 21 January 1972 as a new state by carving out
+two districts from the state of Assam". The question now names Meghalaya alone.
+
+Digboi is a page that argues with itself: a hand dug well in 1866, the first well
+started in September 1889, and an oil installation in 1889. Rather than pick a side,
+Q7 now asks the refinery, where the page is unambiguous: "In the year 1901, an oil
+refinery was started at Digboi, thus providing India as well as the continent of Asia
+with its first refinery".
+
+Three titles were the question writer's, not the sources': architect of modern Assam,
+birthplace of the Indian oil industry, and founder of Jonaki. Each stem now uses the
+article's own words, first Chief Minister, Oil City of Assam, and publisher.
 
 ### Batch 262, the modern half is the weak half
 
