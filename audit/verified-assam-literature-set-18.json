@@ -1,0 +1,183 @@
+{
+  "batch": 273,
+  "file": "data/mock-test/gk/assam-literature/set-18.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "This is a survey file across the whole literature, so every claim was checked on the work's own page or the writer's page. Nine titles had no source at all.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 13,
+    "definitional_or_general": 0,
+    "no_source_found": 9,
+    "corrected": 12,
+    "contested": 1,
+    "note": "Bon Phul was credited to Raghunath Choudhary but belongs to Jatindra Nath Duwara, whose 1955 award it won. The Kirtan Ghosha is second to the Bhagavat, not the primary text. Dandua Droh, Mor Desh, Kotha Kobi, Sadhukathar Kuki and Manomati are in no article, and the first novel is contested as before."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "\"Which work is the sacred scripture of the Assamese Vaishnava faith?\" answered Kirtan Ghosha",
+      "now": "\"Which work is the primary text whose importance the Kirtan Ghosha comes second to?\" answered Bhagavata",
+      "why": "The Kirtan Ghosha page ranks it second: \"Its importance in the religion is second only to the primary text, the Bhagavat of Sankardeva\". The question now asks for that primary text and the key moved to the Bhagavata.",
+      "source": "https://en.wikipedia.org/wiki/Kirtan_Ghosha"
+    },
+    {
+      "q": 2,
+      "was": "\"Who wrote the historical novel Dandua Droh?\" answered Rajanikanta Bordoloi",
+      "now": "\"Who wrote the 1894 Assamese novel Miri Jiyori?\" answered Rajanikanta Bordoloi",
+      "why": "Dandua Droh is not on his page. The literature page says \"In 1894 Rajanikanta Bordoloi published the first Assamese novel Mirijiyori\", so the question moved to that and the answer holds.",
+      "source": "https://en.wikipedia.org/wiki/Assamese_literature"
+    },
+    {
+      "q": 7,
+      "was": "\"Who is known as the father of modern Assamese literature?\" answered Lakshminath Bezbaroa",
+      "now": "\"Which of these writers does the Bezbarua article place in the Trinity of the Jonaki Era?\" answered Lakshminath Bezbaroa",
+      "why": "No article gives him that exact title. His page says the Trinity of the Jonaki Era are \"the three legendary pioneers who laid the foundation for modern Assamese literature\", and he is one of them.",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 10,
+      "was": "\"Which magazine is associated with the Ramdhenu age of Assamese poetry?\" answered Ramdhenu",
+      "now": "\"Which magazine did Birendra Kumar Bhattacharya edit, according to his article?\" answered Ramdhenu",
+      "why": "The Ramdhenu page is a 2011 music channel, not the magazine. The Bhattacharya page has a section headed Editor of Ramdhenu, so the question now rests on that.",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+    },
+    {
+      "q": 11,
+      "was": "\"Who wrote the poem Mor Desh?\" answered Ambikagiri Raichoudhury",
+      "now": "\"Whose collection Mor Desh aru Mor Premor Kobita appeared in 1972?\" answered Hiren Bhattacharyya",
+      "why": "Mor Desh alone is in no article. The Hiren Bhattacharyya page lists \"Mor Desh aru Mor Premor Kobita (1972)\", so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Hiren_Bhattacharyya"
+    },
+    {
+      "q": 15,
+      "was": "\"Which writer wrote the poetry collection Bon Phul?\" answered Raghunath Choudhary",
+      "now": "\"Which poet won the first Sahitya Akademi Award for Bon Phul?\" answered Jatindra Nath Duwara",
+      "why": "Raghunath Choudhary wrote Xaadori, Keteki, Kaarbala, Dohikatara, Navamallika and Gulap, not Bon Phul. The Duwara page says he was \"the first writer awarded with Sahitya Akademi Award in 1955 for his poetry book Bon Phul\".",
+      "source": "https://en.wikipedia.org/wiki/Jatindra_Nath_Duwara"
+    },
+    {
+      "q": 18,
+      "was": "\"Which writer is known for the essay collection Kotha Kobi?\" answered Saurabh Kumar Chaliha",
+      "now": "\"Which short story collection won Chaliha the Sahitya Akademi Award in 1974?\" answered Golam",
+      "why": "Kotha Kobi is in no article. His page says he \"won the Sahitya Akademi Award in 1974 for his short story collection Golam\", so the question moved there and the options became books.",
+      "source": "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha"
+    },
+    {
+      "q": 19,
+      "was": "\"Who founded the Asam Sahitya Sabha and became its first president?\" answered Padmanath Gohain Baruah",
+      "now": "\"Which novelist presided over the Sabha session at Nagaon in 1925?\" answered Rajanikanta Bordoloi",
+      "why": "The old question repeated Q9. The Bordoloi page says he was \"President of the Asam Sahitya Sabha in 1925 which was held at Nagaon\", so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi"
+    },
+    {
+      "q": 20,
+      "was": "\"Who wrote the patriotic poem Mor Desh?\" answered Ambikagiri Raichoudhury",
+      "now": "\"Which poet and freedom fighter founded the Asom Songrokhini Sobhaa?\" answered Ambikagiri Raichoudhury",
+      "why": "Mor Desh is in no article. His page does say he was \"the founder of Asom Songrokhini Sobhaa (Assam Preservation Council)\", so the stem now uses that.",
+      "source": "https://en.wikipedia.org/wiki/Ambikagiri_Raichoudhury"
+    },
+    {
+      "q": 21,
+      "was": "\"Which writer wrote the poetry collection Bon Phul?\" answered Raghunath Choudhary",
+      "now": "\"Whose collection Keteki appeared in 1918?\" answered Raghunath Choudhary",
+      "why": "Bon Phul belongs to Duwara, not to him. His own poetry list gives Keteki of 1918, so the question now uses that and the answer holds.",
+      "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary"
+    },
+    {
+      "q": 22,
+      "was": "\"Which writer wrote the children story collection Sadhukathar Kuki?\" answered Lakshminath Bezbaroa",
+      "now": "\"Which writer published the folktale collection Junuka?\" answered Lakshminath Bezbaroa",
+      "why": "Sadhukathar Kuki is in no article. His page names the three folktale collections he published, the last of them Junuka, so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 24,
+      "was": "\"Which writer is famous for the historical novels Manomati and Miri Jiyori?\" answered Rajanikanta Bordoloi",
+      "now": "\"Who wrote Bhanumati, published in 1890?\" answered Padmanath Gohain Baruah",
+      "why": "Manomati is not on his page, only Miri Jiyori, and that is asked at Q2. The Gohain Baruah page carries Bhanumati of 1890, so the question moved there.",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "Neo-Vaishnavite movement",
+      "note": "\"prayer house ... of the Ekasarana sect\", introduced by Sankaradeva, Madhavdev and Damodardev",
+      "source": "https://en.wikipedia.org/wiki/Namghar"
+    },
+    {
+      "q": 3,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"composed by Rasaraj Lakshminath Bezbaroa\"",
+      "source": "https://en.wikipedia.org/wiki/Culture_of_Assam"
+    },
+    {
+      "q": 4,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "Burhi Air Xadhu in notable works",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 5,
+      "answer": "Madhava Kandali",
+      "note": "\"attributed to the famous Assamese poet Madhava Kandali\"",
+      "source": "https://en.wikipedia.org/wiki/Saptakanda_Ramayana"
+    },
+    {
+      "q": 6,
+      "answer": "Bhattadeva",
+      "note": "\"acknowledged as the father of Assamese prose\"",
+      "source": "https://en.wikipedia.org/wiki/Bhattadeva"
+    },
+    {
+      "q": 8,
+      "answer": "Bhanumati",
+      "note": "\"Bhanumati (novel) (1890), the first Assamese novel\"",
+      "source": "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah"
+    },
+    {
+      "q": 9,
+      "answer": "Padmanath Gohain Baruah",
+      "note": "formation 1917, first president",
+      "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha"
+    },
+    {
+      "q": 12,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "\"father of the Assamese short story\"",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    },
+    {
+      "q": 13,
+      "answer": "The medieval Ahom period",
+      "note": "\"state historical chronicles\" of the Ahom kingdom",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 14,
+      "answer": "Birendra Kumar Bhattacharya",
+      "note": "Mrityunjay (1979) Jnanpith",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya"
+    },
+    {
+      "q": 16,
+      "answer": "Saurabh Kumar Chaliha",
+      "note": "\"Ashanta Electron (1962)\"",
+      "source": "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha"
+    },
+    {
+      "q": 17,
+      "answer": "Madhava Kandali",
+      "note": "\"the first of its kind among all the regional languages of North and Northeast India\"",
+      "source": "https://en.wikipedia.org/wiki/Madhava_Kandali"
+    },
+    {
+      "q": 23,
+      "answer": "Lakshminath Bezbaroa",
+      "note": "Mur Jiwon Xuworon in notable works",
+      "source": "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua"
+    }
+  ],
+  "unverified": []
+}

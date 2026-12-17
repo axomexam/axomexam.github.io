@@ -1,0 +1,59 @@
+{
+  "batch": 273,
+  "file": "data/mock-test/gk/assam-literature/set-18.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Two passes: three tautologies and one short English explanation",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS on arrival (A 3, B 8, C 4, D 10, run 2) and PASS after one --rebalance (A 6, B 7, C 6, D 6, run 1)",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; twelve stems rewritten, six option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file; two internal repeats, Bon Phul twice and Mor Desh twice, were split",
+  "superlatives": "Three firsts: the first novel, the first short-story writer and the first Ramayana poet. Two hold with a quote, the first novel is contested between two pages",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 2,
+    "fixed": 25,
+    "already_correct": 13,
+    "removed": 0,
+    "factual_wrong": 2,
+    "structural_fixes": 0,
+    "question_level_fixes": 12,
+    "explanation_rewrites": 25,
+    "total_corrections": 37,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Bon Phul belongs to Jatindra Nath Duwara, not Raghunath Choudhary, whose books are Xaadori, Keteki, Kaarbala and others. The Kirtan Ghosha is second to the Bhagavat, so the primary text is the Bhagavata."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Kirtan_Ghosha - 'second only to the primary text, the Bhagavat of Sankardeva'",
+    "https://en.wikipedia.org/wiki/Namghar - 'prayer house ... Ekasarana sect'; introduced by Sankaradeva, Madhavdev and Damodardev",
+    "https://en.wikipedia.org/wiki/Assamese_literature - 'In 1894 Rajanikanta Bordoloi published the first Assamese novel Mirijiyori'",
+    "https://en.wikipedia.org/wiki/Culture_of_Assam - 'composed by Rasaraj Lakshminath Bezbaroa'",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua - Burhi Air Xadhu, Junuka, Mur Jiwon Xuworon; father of the Assamese short story; Trinity of the Jonaki Era",
+    "https://en.wikipedia.org/wiki/Saptakanda_Ramayana - 'attributed to ... Madhava Kandali'",
+    "https://en.wikipedia.org/wiki/Bhattadeva - 'acknowledged as the father of Assamese prose'",
+    "https://en.wikipedia.org/wiki/Madhava_Kandali - 'the first of its kind among all the regional languages of North and Northeast India'",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah - 'Bhanumati (novel) (1890), the first Assamese novel'",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha - formation 1917, first president",
+    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya - section 'Editor of Ramdhenu'; Mrityunjay (1979)",
+    "https://en.wikipedia.org/wiki/Hiren_Bhattacharyya - 'Mor Desh aru Mor Premor Kobita (1972)'",
+    "https://en.wikipedia.org/wiki/Jatindra_Nath_Duwara - 'first writer awarded with Sahitya Akademi Award in 1955 for his poetry book Bon Phul'",
+    "https://en.wikipedia.org/wiki/Raghunath_Choudhary - poetry books Xaadori (1910), Keteki (1918), Kaarbala (1923)",
+    "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha - Ashanta Electron (1962); Akademi 1974 for Golam",
+    "https://en.wikipedia.org/wiki/Rajanikanta_Bordoloi - President of the Sabha in 1925 at Nagaon",
+    "https://en.wikipedia.org/wiki/Ambikagiri_Raichoudhury - founder of Asom Songrokhini Sobhaa",
+    "https://en.wikipedia.org/wiki/Buranji - state historical chronicles of the Ahom kingdom"
+  ],
+  "verification": {
+    "method": "Each work was checked on its own page, and where the page did not exist the writer's page was used for a fact it does state. The first novel stays contested.",
+    "unverified": 0,
+    "contested": 1,
+    "detail": "audit/report-batch-273.md",
+    "open_items": [
+      "Dandua Droh, Mor Desh, Kotha Kobi, Sadhukathar Kuki and Manomati are in no article.",
+      "The Ramdhenu article is about a 2011 music channel, not the magazine.",
+      "The first Assamese novel is contested between Bhanumati (1890) and Mirijiyori (1894)."
+    ]
+  }
+}

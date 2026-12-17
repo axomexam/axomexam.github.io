@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 260 (batches 1 to 272) |
-| Left | 79 GK files, 1,975 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,466 |
-| Wrong answers fixed | 626 |
+| Audited with a ledger | 261 (batches 1 to 273) |
+| Left | 78 GK files, 1,950 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,491 |
+| Wrong answers fixed | 628 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,345 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-18.json` |
+| Explanations improved | 9,370 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-19.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,22 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 273, the survey file, and Bon Phul going to the wrong poet
+
+set-18.json ranges over the whole literature, so each claim had to be checked on the work's
+own page. Two answers were wrong. Bon Phul is Jatindra Nath Duwara's, the book that won him
+the first Sahitya Akademi Award in 1955, not Raghunath Choudhary's, whose poetry books are
+Xaadori (1910), Keteki (1918), Kaarbala (1923), Dohikatara, Navamallika and Gulap. The
+Kirtan Ghosha is also second to the Bhagavat of Sankardeva, so the primary text question
+now answers Bhagavata.
+
+Titles with no article at all: Dandua Droh, Mor Desh, Kotha Kobi, Sadhukathar Kuki,
+Manomati, Sadhukathar Kuki. The Ramdhenu article is a 2011 music channel, not the magazine,
+so the Ramdhenu question now rests on the Bhattacharya page section "Editor of Ramdhenu".
+
+Rasaraj does hold, but not on Bezbaroa's own page: the Culture of Assam article says
+"composed by Rasaraj Lakshminath Bezbaroa".
 
 ### Batch 272, the culture file, and a studio that was really a distributor
 
