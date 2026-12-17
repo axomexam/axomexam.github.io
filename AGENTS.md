@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 274 (batches 1 to 274) |
-| Left | 77 GK files, 1,925 questions |
-| Questions scanned | 11,516 |
-| Wrong answers fixed | 627, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,193 |
-| Explanations improved | 9,395 |
+| Audited with a ledger | 275 (batches 1 to 275) |
+| Left | 76 GK files, 1,900 questions |
+| Questions scanned | 11,541 |
+| Wrong answers fixed | 630, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,197 |
+| Explanations improved | 9,420 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-3.json` |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-4.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,40 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 275, two epithets that belong to someone else, and a novel set in the wrong war
+
+set-3.json arrived with 22 of 25 questions failing on explanations only — no structural
+failure, no answer printed in the stem, positions already spread (A 7, B 6, C 6, D 6, run 2).
+The 25 explanations were rewritten with a supporting fact each, and three claims in the file
+turned out to be wrong.
+
+"Priyambada" as a pen name of Nalinibala Devi appears in no source. The English page gives her
+no pen name, and an as.wikipedia search for প্ৰিয়ম্বদা returns only unrelated people. Her page
+does record কাব্যভাৰতী, given in 1956 at the Nalbari session of the Sadou Bharat Sanskrit
+Sanjivani Sabha, so Q11 was rebuilt on that title. The answer and its position did not move.
+This is the R22/R50 case: an epithet with no source is a defect, not a fact.
+
+"Kaviratna" belongs to Bhattadeva, not Ram Saraswati. The Bhattadeva page says the pandits
+gave him কবিৰত্ন and ভাগৱত ভট্টাচাৰ্য; the Ram Saraswati page never uses the word. What it does
+say is that he translated about thirty thousand verses of the Mahabharata for Naranarayan and
+was given the title ভাৰতভূষণ. Q20 now asks that. The answer stayed Mahabharata at C.
+
+Manomati is set against the third Burmese invasion, not the Ahom-Mughal wars: the novel's own
+page says "মানৰ তৃতীয়বাৰ অসম আক্ৰমণৰ ঘটনাই ইয়াৰ মূল উপজীৱ্য", and that it was finished at
+Barpeta before April 1897 and printed in February 1900. The key was right, the explanation was
+wrong.
+
+"Father of Assamese prose" is exam-book wording that no page carries. The English Bhattadeva
+page says "it was Bhattadeva who gave a distinct shape to Assamese prose", so Q19 was put in
+those words; the answer did not change. Q16's Assamese stem had drifted from the English one
+and added an unsourced "first notable poet of the modern age" claim, so both sides now ask one
+question.
+
+Assamese side: 12 typos fixed before closing — তেঁও for তেওঁ throughout, a Devanagari e-matra
+inside আগতে, ৱ for ব in বিশ্বনাথ, সৰস্বতী and গোস্বামী, and হিসাপে for হিচাপে. Writing the
+Assamese first as \u escapes keeps the shell safe but lets this class of slip through, so read
+the Assamese back before the gate, not after.
 
 ### Batch 274, back to the start of assam-literature, and a title with diacritics
 
