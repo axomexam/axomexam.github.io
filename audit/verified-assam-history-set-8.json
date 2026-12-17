@@ -1,0 +1,187 @@
+{
+  "batch": 251,
+  "file": "data/mock-test/gk/assam-history/set-8.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "The administrative vocabulary was checked against the Ahom kingdom, Paiks, Borphukan and Singarigharutha articles, and the satra and chronicle facts against their own pages.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 22,
+    "definitional_or_general": 0,
+    "no_source_found": 3,
+    "corrected": 3,
+    "contested": 0,
+    "note": "Three answers had no source: twenty gots made a khel, Borbhandari kept the treasury, and bihan was a transfer rule. The first was rebuilt on the Bora the article names, and the other two were replaced by sourced questions on the Borbarua's jurisdiction and the Singarigharutha rite."
+  },
+  "corrected": [
+    {
+      "q": 2,
+      "was": "\"In the Paik system, a group of twenty gots formed a what?\" answered Khel",
+      "now": "\"In the paik system, twenty gots were placed under a headman called what?\" answered Bora",
+      "why": "No article says twenty gots made a khel. The Ahom kingdom article says \"Twenty such gots were placed under a headman-the Bora\", while a khel is described only as a department above the got. The question now asks the relationship the source states.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 20,
+      "was": "\"Which Ahom official was in charge of the royal treasury and stores?\" answered Borbhandari",
+      "now": "\"Which Ahom official governed the region east of the Kaliabor?\" answered Borbarua",
+      "why": "No article gives Borbhandari as an Ahom treasury officer; the only Bhandari in the sources is a Dimasa minister. The Borphukan article does say \"The region to the east of Kaliabor was governed by the Borbarua\", so the question was rebuilt on that.",
+      "source": "https://en.wikipedia.org/wiki/Borphukan"
+    },
+    {
+      "q": 21,
+      "was": "\"The term 'Bihan' in Ahom administration referred to what?\" answered a regulation on transfer between paik groups",
+      "now": "\"The Singarigharutha ceremony of the Ahom kings was what?\" answered a coronation ceremony",
+      "why": "The word bihan appears in no article, so nothing could be checked. The Singarigharutha article calls the rite \"the traditional coronation ceremony of the king of the Ahom kingdom\", which keeps the question inside Ahom administration and ritual.",
+      "source": "https://en.wikipedia.org/wiki/Singarigharutha"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Paik system",
+      "note": "\"The Paik system was reorganized in 1609 under the professional khel system\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 1,
+      "answer": "Four",
+      "note": "\"The paiks were organized into four-member groups called gots\"",
+      "source": "https://en.wikipedia.org/wiki/Paiks"
+    },
+    {
+      "q": 3,
+      "answer": "Buragohain and Borgohain",
+      "note": "The four principal ministers are \"Burhagohain, Borgohain, Borpatrogohain and Borbarua\", the two Gohains standing first",
+      "source": "https://en.wikipedia.org/wiki/Singarigharutha"
+    },
+    {
+      "q": 4,
+      "answer": "Momai Tamuli Borbarua",
+      "note": "\"the first incumbent to the office of the Borbarua\"",
+      "source": "https://en.wikipedia.org/wiki/Momai_Tamuli_Borborua"
+    },
+    {
+      "q": 5,
+      "answer": "Historical chronicles",
+      "note": "\"buranji is used instead for 'history' in the Assamese language\"; the records are the Ahom chronicles",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 6,
+      "answer": "Ahom (Tai) language",
+      "note": "\"These were written initially in the Ahom Language and from the 16th century additionally in the Assamese language\"",
+      "source": "https://en.wikipedia.org/wiki/Buranji"
+    },
+    {
+      "q": 7,
+      "answer": "Tai-Kadai",
+      "note": "The Ahom language sits under {{Tai-Kadai languages}} with the Taikadai map",
+      "source": "https://en.wikipedia.org/wiki/Ahom_language"
+    },
+    {
+      "q": 8,
+      "answer": "Ahom state and orthodox Vaishnavite order",
+      "note": "\"began as power struggle between the Moamorias (Mataks), the adherents of the Vaishnavite Mayamara Satra, and the Ahom kings\"; Mayamara was the non-conformist Kala-samhati against the royalist satras",
+      "source": "https://en.wikipedia.org/wiki/Moamoria_rebellions"
+    },
+    {
+      "q": 9,
+      "answer": "Lakshmi Singha",
+      "note": "\"also known as Sunyeopha, was Ahom King from 1769 until his death in 1780\"; \"His reign witnessed the first challenge to the Ahom government in the form of Moamoria rebellion\"",
+      "source": "https://en.wikipedia.org/wiki/Lakshmi_Singha"
+    },
+    {
+      "q": 10,
+      "answer": "Naranarayan",
+      "note": "\"Sankardev began to attend Naranarayana's court regularly and received the freedom to propagate his teachings\"; \"enjoyed unstinted royal patronage\"",
+      "source": "https://en.wikipedia.org/wiki/Sankardev"
+    },
+    {
+      "q": 11,
+      "answer": "Ahom traditional (Phuralung) religion",
+      "note": "\"The Ahom religion, also known as Phuralung religion, is the ethnic religion of the Ahom people\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_religion"
+    },
+    {
+      "q": 12,
+      "answer": "Suhungmung",
+      "note": "\"He annexed Habung, a Chutia dependency in 1512 and later in 1523-24, the rest of the Chutia Kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Suhungmung"
+    },
+    {
+      "q": 13,
+      "answer": "Dimapur and Maibong monuments",
+      "note": "\"| capital = Dimapur<br>Maibang<br>Khaspur\"; the Dimasa capitals are the Kachari ruins of Assam",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 14,
+      "answer": "Charaideo",
+      "note": "\"Most of the Ahom rulers preferred to perform the Singarigharutha ceremony in Charaideo, which was considered very sacred\"",
+      "source": "https://en.wikipedia.org/wiki/Singarigharutha"
+    },
+    {
+      "q": 15,
+      "answer": "Ahom kings and royalty",
+      "note": "\"Moidams - the Mound-Burial System of the Ahom Dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Moidam"
+    },
+    {
+      "q": 16,
+      "answer": "Majuli",
+      "note": "\"serves as a hub of Assamese neo-Vaishnavite culture\"; the page pictures the Auniati Satra on the island",
+      "source": "https://en.wikipedia.org/wiki/Majuli"
+    },
+    {
+      "q": 17,
+      "answer": "Madhavdev",
+      "note": "\"It was established by vaishnavite saint Madhabdev in 1505 shakabda (1583 AD)\"",
+      "source": "https://en.wikipedia.org/wiki/Barpeta_Satra"
+    },
+    {
+      "q": 18,
+      "answer": "Military and civil administration of Lower Assam",
+      "note": "\"jurisdiction of the Ahom kingdom west of Kaliabor River\"; the Bujarbarua assisted \"in the civil administration of Kamrup region\"",
+      "source": "https://en.wikipedia.org/wiki/Borphukan"
+    },
+    {
+      "q": 19,
+      "answer": "Groups of paiks for labour and military service",
+      "note": "\"further under a khel (department)\"; \"reorganised in 1609 under the professional khel system\"",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 22,
+      "answer": "Kamata kingdom",
+      "note": "\"| event3 = Niladhwaj establishes Khen dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 23,
+      "answer": "Alauddin Husain Shah of Bengal",
+      "note": "\"The last rulers were the Khens, who were later displaced in 1498 by Alauddin Hussain Shah\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    },
+    {
+      "q": 24,
+      "answer": "Koch kingdom",
+      "note": "\"In 1515, Biswa Singha removed the Baro-Bhuyan confederacy and established the Koch dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Kamata_Kingdom"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 2,
+      "note": "The khel-got arithmetic is not in any article; only the Bora headman over twenty gots is."
+    },
+    {
+      "q": 20,
+      "note": "Borbhandari is not an Ahom treasury office in the sources."
+    },
+    {
+      "q": 21,
+      "note": "The term bihan does not appear in any article."
+    }
+  ]
+}

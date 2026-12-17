@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 238 (batches 1 to 250) |
-| Left | 101 GK files, 2,525 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,916 |
-| Wrong answers fixed | 591 |
+| Audited with a ledger | 239 (batches 1 to 251) |
+| Left | 100 GK files, 2,500 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,941 |
+| Wrong answers fixed | 594 |
 | Structural fixes (answer text did not match its option) | 3,178 |
-| Explanations improved | 8,795 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-8.json` |
+| Explanations improved | 8,820 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-9.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 251, the words the articles do not define
+
+Set 8 leaned on three pieces of administrative vocabulary. Two of them do not
+exist in any Wikipedia article: Borbhandari as the keeper of the Ahom treasury,
+and bihan as a rule about moving between paik groups. The third, "twenty gots
+formed a khel", is close to the text but not in it; the Ahom kingdom article says
+"Twenty such gots were placed under a headman-the Bora", and calls a khel only a
+department above the got.
+
+So Q2 now asks for the Bora, Q20 asks which official governed east of the Kaliabor
+(the Borbarua, from the Borphukan article), and Q21 asks what the Singarigharutha
+was. Nothing was deleted; two option texts and one key changed.
+
+The explanations also taught me a smaller lesson: five of them were marked
+off_topic because the answer said "Naranarayan" and the prose said "Nara Narayan",
+or "Madhavdev" against "Madhabdev". The gate compares strings, so the explanation
+has to spell the answer the way the option does.
 
 ### Batch 250, a commander who died eleven years earlier
 

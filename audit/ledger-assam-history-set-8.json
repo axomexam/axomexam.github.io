@@ -1,0 +1,55 @@
+{
+  "batch": 251,
+  "file": "data/mock-test/gk/assam-history/set-8.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). All 25 arrived failing on explanation length and tautology; five of my own rewrites then tripped off_topic advisories because the answer word was spelled differently in the explanation (Nara Narayan, Madhabdev, Ahom dynasty), all fixed",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, run 1) after one --rebalance; the file arrived with C 8 and D 8 and a run of 3",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; three option texts changed on Q2, Q20 and Q21)",
+  "dup": "dup_answers.py -> no group touches this file",
+  "superlatives": "No superlative claim in this file. The three administrative definitions were the risk instead, and all three were checked against the article text",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 3,
+    "fixed": 25,
+    "already_correct": 22,
+    "removed": 0,
+    "factual_wrong": 3,
+    "structural_fixes": 0,
+    "question_level_fixes": 3,
+    "explanation_rewrites": 25,
+    "total_corrections": 28,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Three answers had no source at all, the khel-got arithmetic, the Borbhandari treasury and the bihan rule. Two questions were rebuilt on sourced facts and one was narrowed to the Bora. All 25 explanations rewritten."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Ahom_kingdom - 'The paiks were organised under a got (group of four paiks), and further under a khel (department)'; 'Twenty such gots were placed under a headman-the Bora'",
+    "https://en.wikipedia.org/wiki/Paiks - 'organized into four-member groups called gots'",
+    "https://en.wikipedia.org/wiki/Singarigharutha - 'the traditional coronation ceremony'; 'preferred to perform ... in Charaideo'",
+    "https://en.wikipedia.org/wiki/Momai_Tamuli_Borborua - 'the first incumbent to the office of the Borbarua'",
+    "https://en.wikipedia.org/wiki/Buranji - 'written initially in the Ahom Language and from the 16th century additionally in the Assamese language'",
+    "https://en.wikipedia.org/wiki/Moamoria_rebellions - 'the adherents of the Vaishnavite Mayamara Satra, and the Ahom kings'",
+    "https://en.wikipedia.org/wiki/Lakshmi_Singha - 'also known as Sunyeopha, was Ahom King from 1769'; 'first challenge ... Moamoria rebellion'",
+    "https://en.wikipedia.org/wiki/Sankardev - 'Sankardev began to attend Naranarayana's court regularly and received the freedom to propagate his teachings'",
+    "https://en.wikipedia.org/wiki/Ahom_religion - 'also known as Phuralung religion'",
+    "https://en.wikipedia.org/wiki/Suhungmung - 'annexed Habung ... in 1512 and later in 1523-24, the rest of the Chutia Kingdom'",
+    "https://en.wikipedia.org/wiki/Moidam - 'Moidams - the Mound-Burial System of the Ahom Dynasty'",
+    "https://en.wikipedia.org/wiki/Majuli - 'hub of Assamese neo-Vaishnavite culture'",
+    "https://en.wikipedia.org/wiki/Barpeta_Satra - 'established by vaishnavite saint Madhabdev in 1505 shakabda (1583 AD)'",
+    "https://en.wikipedia.org/wiki/Borphukan - 'jurisdiction of the Ahom kingdom west of Kaliabor'; 'The region to the east of Kaliabor was governed by the Borbarua'",
+    "https://en.wikipedia.org/wiki/Kamata_Kingdom - 'Niladhwaj establishes Khen dynasty'; 'displaced in 1498 by Alauddin Hussain Shah'"
+  ],
+  "verification": {
+    "method": "Administrative terms were checked against the article that defines them, not against a general history page, and any term the corpus could not find was treated as unsourced rather than assumed.",
+    "unverified": 3,
+    "contested": 0,
+    "detail": "audit/report-batch-251.md",
+    "open_items": [
+      "The common claim that twenty gots formed a khel is not in any article; only the Bora over twenty gots is.",
+      "Borbhandari as an Ahom treasury officer and bihan as a paik transfer rule have no Wikipedia support at all."
+    ]
+  }
+}
