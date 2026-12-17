@@ -1,0 +1,200 @@
+{
+  "batch": 259,
+  "file": "data/mock-test/gk/assam-history/set-16.json",
+  "questions": 25,
+  "verified_on": "2026-12-16",
+  "method": "Kingdom facts were checked against the article for each kingdom, and the Ahom administrative posts against the officer list in the Ahom kingdom article. Anything with no page, including the posa system, was rebuilt rather than kept.",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 17,
+    "definitional_or_general": 0,
+    "no_source_found": 5,
+    "corrected": 8,
+    "contested": 0,
+    "note": "One key was plainly wrong: the first Mughal attack of 1615 is under Pratap Singha, not Suhungmung, who died in 1539. Three questions stood on the posa system, which has no article, and one on a Chutia founder the sources call a legend. Two more used claims of a greatest extent and a Mughal embassy that no article states."
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "\"Who is regarded as the founder of the Chutia kingdom?\" answered Birpal",
+      "now": "\"Which Chutia king was defeated by the Ahom king Suhungmung when the kingdom fell in 1523?\" answered Dhirnarayana",
+      "why": "The Chutia kingdom article only says a document \"relates the legend of Birpal\" and that it is not known when that story was made, so it cannot be used as a founder. The Suhungmung article names the defeated king: \"after defeating Dhirnarayana and his minister Kasitora\". The option text was changed and the key stayed at position 0.",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 14,
+      "was": "\"Which Ahom king was the first to come into conflict with the Mughals by attacking their outposts in Kamrup?\" answered Suhungmung",
+      "now": "\"Under which Ahom king did the first organised Mughal attack on Assam take place in 1615?\" answered Pratap Singha",
+      "why": "The Ahom-Mughal conflicts article dates the whole series from November 1615, when \"the first organised Mughal attack upon Assam was made\", and Suhungmung died in 1539. The Battle of Bharali article names Pratap Singh as the Ahom commander in 1615, so the key moved from Suhungmung to Pratap Singha.",
+      "source": "https://en.wikipedia.org/wiki/Ahom–Mughal_conflicts"
+    },
+    {
+      "q": 15,
+      "was": "\"The Ahom kingdom reached its greatest territorial extent under which king in the 18th century?\" answered Rudra Singha",
+      "now": "\"Which Ahom king dug the Joysagar tank in memory of his mother Joymoti?\" answered Rudra Singha",
+      "why": "No article states the greatest extent. The Rudra Singha article does say \"In honour of the memory of his mother Joymoti Konwari, he dug the Joysagar Tank\", so the unanswered claim was replaced with a sourced one about the same king.",
+      "source": "https://en.wikipedia.org/wiki/Rudra_Singha"
+    },
+    {
+      "q": 16,
+      "was": "\"Which Ahom king sent an embassy to the Mughal court and is known for his diplomatic relations?\" answered Suhungmung",
+      "now": "\"Which Ahom king annexed Habung, a Chutia dependency, in 1512?\" answered Suhungmung",
+      "why": "No article records an embassy from an Ahom king to the Mughal court. The Suhungmung article does say \"He annexed Habung, a Chutia dependency in 1512\", so the stem now asks that and the key stays on Suhungmung.",
+      "source": "https://en.wikipedia.org/wiki/Suhungmung"
+    },
+    {
+      "q": 19,
+      "was": "\"The Ahom state's relations with hill tribes were mainly managed through which practice?\" answered \"Payment of posa (periodic tribute in kind)\"",
+      "now": "\"The Katakis in the Ahom administration were what?\" answered \"Envoys who dealt with foreign countries and hill tribes\"",
+      "why": "The word posa appears in no article; the Posa page is a disambiguation list of people. The Ahom kingdom article does say \"The Katakis were envoys who dealt with foreign countries and hill tribes\", so the question and its four options were rebuilt on that sentence.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 20,
+      "was": "\"The posa system in Ahom administration was a form of what?\" answered \"Periodic payment made to hill chiefs to keep trade routes open\"",
+      "now": "\"Which Ahom office administered Khamjang, in the Naga hills?\" answered The Khamjangia Gohain",
+      "why": "With no source for posa the question was rebuilt. The Ahom kingdom article lists a \"Khamjangia Gohain administered the region of Khamjang (part of Naga hills)\", so the options became offices and the key stayed at position 1.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 21,
+      "was": "\"Which Ahom officer was responsible for relations with hill tribes and the posa system?\" answered \"The Barbarua of the hill region\"",
+      "now": "\"Which Ahom office was based in the salt mines of Sadiya and Mohong, conquered from the Chutias and the Nagas?\" answered The Mohongia Gohain",
+      "why": "No article has a Barbarua of the hill region. The Ahom kingdom article lists the \"Mohongia Gohain and Mohongor Gohain based in the salt mines of Sadiya and Mohong ... conquered from Chutia kingdom and Nagas\", so the question was rebuilt on that.",
+      "source": "https://en.wikipedia.org/wiki/Ahom_kingdom"
+    },
+    {
+      "q": 24,
+      "was": "\"Which day is observed in Assam as Lachit Divas?\" answered 24 November",
+      "now": "\"Lachit Borphukan, the general of Saraighat, was born on which date?\" answered 24 November",
+      "why": "The Lachit Borphukan article carries no Lachit Divas section in the retrieved text, so the observance could not be sourced. The same date is sourced as his birth: \"Lachit Borphukan (24 November 1622 - 25 April 1672)\".",
+      "source": "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 1,
+      "answer": "Sadiya",
+      "note": "\"| capital = Sadhayapura\"; \"founded in the early 13th century around Sadiya\"",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 2,
+      "answer": "Chutia kingdom",
+      "note": "\"Sati Sadhani was a 16th-century queen of the Chutia dynasty\"",
+      "source": "https://en.wikipedia.org/wiki/Sati_Sadhani"
+    },
+    {
+      "q": 3,
+      "answer": "Suhungmung",
+      "note": "\"The kingdom fell around the year 1523-24 to the Ahom Kingdom\"",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 4,
+      "answer": "Sadia Khowa Gohain",
+      "note": "\"became the administrative domain of the office of Sadia Khowa Gohain\"",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom"
+    },
+    {
+      "q": 5,
+      "answer": "The Barak valley (Cachar)",
+      "note": "\"covered modern South Assam (Barak Valley ...)\"",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 6,
+      "answer": "Dimapur",
+      "note": "\"with its capital at Dimapur\"",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 7,
+      "answer": "Maibong",
+      "note": "\"Dersongpha who led the Dimasas to Maibong, the new capital\"",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 8,
+      "answer": "Khaspur",
+      "note": "\"the centre of administration was moved from Maibang to Khaspur in the plains of Cachar\"",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 9,
+      "answer": "The early 1830s",
+      "note": "\"| year_end = 1832\"; \"the plains in 1832\"",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom"
+    },
+    {
+      "q": 10,
+      "answer": "The region west of the Kachari kingdom",
+      "note": "\"They occupied the region west of the Kachari kingdom on the south bank of the Brahmaputra River\"",
+      "source": "https://en.wikipedia.org/wiki/Baro-Bhuyan"
+    },
+    {
+      "q": 11,
+      "answer": "Sylhet division of Bangladesh",
+      "note": "\"some parts of present-day Bangladesh's Sylhet Division and India's Meghalaya state\"",
+      "source": "https://en.wikipedia.org/wiki/Jaintia_Kingdom"
+    },
+    {
+      "q": 12,
+      "answer": "1835",
+      "note": "\"It was annexed by the British East India Company in 1835\"",
+      "source": "https://en.wikipedia.org/wiki/Jaintia_Kingdom"
+    },
+    {
+      "q": 13,
+      "answer": "The Syiem Sutnga clan",
+      "note": "\"All the Pnar Rajahs of the Jaintia Kingdom are from the Syiem Sutnga clan\"",
+      "source": "https://en.wikipedia.org/wiki/Jaintia_Kingdom"
+    },
+    {
+      "q": 17,
+      "answer": "The Battle of Itakhuli",
+      "note": "\"1682 battle during the Mughal-Ahom war\"; conflict ends 16 August 1682",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+    },
+    {
+      "q": 18,
+      "answer": "The Manas",
+      "note": "\"The Ahoms pushed back Mughal control to the west of the Manas River\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Itakhuli"
+    },
+    {
+      "q": 22,
+      "answer": "Its difficult terrain and riverine defence",
+      "note": "\"The Brahmaputra at Saraighat, at its narrowest 1 km wide, was ideal for a naval defense\"; the Ahoms \"fought back with their naval forces\"",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat"
+    },
+    {
+      "q": 23,
+      "answer": "1672",
+      "note": "\"24 November 1622 - 25 April 1672\"; \"He died about a year later in April 1672\"",
+      "source": "https://en.wikipedia.org/wiki/Lachit_Borphukan"
+    }
+  ],
+  "unverified": [
+    {
+      "q": 0,
+      "note": "Birpal is a legend in a late king-list, not a sourced founder; the question now rests on Dhirnarayana."
+    },
+    {
+      "q": 19,
+      "note": "The posa system has no article; the Posa page is a disambiguation list."
+    },
+    {
+      "q": 20,
+      "note": "Posa dropped; question rebuilt on the Khamjangia Gohain."
+    },
+    {
+      "q": 21,
+      "note": "No Barbarua of the hill region exists in the articles; rebuilt on the Mohongia Gohain."
+    },
+    {
+      "q": 24,
+      "note": "Lachit Divas is not in the retrieved article text, so the question now asks his birth date."
+    }
+  ]
+}

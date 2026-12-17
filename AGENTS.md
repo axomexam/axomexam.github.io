@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 246 (batches 1 to 258) |
-| Left | 93 GK files, 2,325 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,116 |
-| Wrong answers fixed | 601 |
+| Audited with a ledger | 247 (batches 1 to 259) |
+| Left | 92 GK files, 2,300 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,141 |
+| Wrong answers fixed | 602 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 8,995 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-16.json` |
+| Explanations improved | 9,020 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-17.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,28 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 259, the first Mughal attack was in 1615
+
+Q14 had Suhungmung attacking Mughal outposts in Kamrup. The Ahom-Mughal conflicts
+article dates the series from November 1615, calling it "the first organised Mughal
+attack upon Assam", and Suhungmung died in 1539. The Battle of Bharali article names
+Pratap Singh on the Ahom side in 1615. The key moved to Pratap Singha. Any question
+that puts Ahoms and Mughals together before 1615 is wrong on its face.
+
+Posa is the second lesson. It is a standard term in Assam GK books, and it has no
+article: the Posa page is a disambiguation list of people. Q19, Q20 and Q21 all
+stood on it. They were rebuilt on the officer list in the Ahom kingdom article,
+which gives "The Katakis were envoys who dealt with foreign countries and hill
+tribes", a Khamjangia Gohain over Khamjang in the Naga hills, and a Mohongia Gohain
+in the salt mines of Sadiya and Mohong.
+
+Two more claims had no source. No article says the Ahom kingdom reached its greatest
+extent under Rudra Singha, though his own page does credit him with the Joysagar
+tank. No article records an Ahom embassy to the Mughal court. Birpal is only a
+legend in a nineteenth-century king list, so the Chutia founder question now asks
+which Chutia king Suhungmung defeated, Dhirnarayana. Lachit Divas is not in the
+retrieved article text, so that question now asks his birth date, 24 November.
 
 ### Batch 258, the nomination year is not the inscription year
 
