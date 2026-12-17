@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 234 (batches 1 to 246) |
-| Left | 105 GK files, 2,625 questions (then 1,037 non-GK files) |
-| Questions scanned | 10,816 |
-| Wrong answers fixed | 585 |
+| Audited with a ledger | 235 (batches 1 to 247) |
+| Left | 104 GK files, 2,600 questions (then 1,037 non-GK files) |
+| Questions scanned | 10,841 |
+| Wrong answers fixed | 587 |
 | Structural fixes (answer text did not match its option) | 3,177 |
-| Explanations improved | 8,695 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-4.json` |
+| Explanations improved | 8,720 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-5.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,32 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 247, the Governor who was the son
+
+Assam-history set 4 turned up two answers that named the wrong thing.
+
+Q7 asked for the first Ahom king to take the Hindu title Singha, answered
+Suhungmung. The Ahom dynasty article says Suhungmung was "the first Ahom king to
+... accept a non-Ahom title-Swarganarayan". No article says he took Singha, and
+none says who first used Singha, so the stem now asks the sourced question.
+
+Q22 asked for the first Governor of Assam, answered Sir Akbar Hydari. The List of
+governors of Assam gives "Sir Muhammad Saleh Akbar Hydari", and the Akbar Hydari
+article warns he is "to be distinguished from his son, Muhammad Saleh Akbar
+Hydari, who was the Governor of Assam". The option text was corrected to the son.
+
+Q18 said an Ahom king reconstructed Umananda. The article says the brick temple
+"was built in 1694CE in the order of Ahom King Gadadhar Singha", so the stem says
+built.
+
+**The superlatives script has been scanning the wrong tree.** `audit/superlatives.py`
+defaults to `--dir data/content/gk`, while every batch from 242 on has audited
+files under `data/mock-test/gk`. It printed "609 questions" each time and none of
+them came from the file under audit. Run it as
+`python3 audit/superlatives.py --dir data/mock-test/gk --glob '**/*.json'`
+until the default changes. Hand-checking did cover the 24 superlative-word
+questions in batches 242 to 247, but the tool was not the reason they were covered.
 
 ### The source-entry gate, added after batch 246
 
