@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 252 (batches 1 to 264) |
-| Left | 87 GK files, 2,175 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,266 |
-| Wrong answers fixed | 608 |
+| Audited with a ledger | 253 (batches 1 to 265) |
+| Left | 86 GK files, 2,150 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,291 |
+| Wrong answers fixed | 609 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,145 |
-| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-10.json` |
+| Explanations improved | 9,170 |
+| Next file, alphabetically | `data/mock-test/gk/assam-literature/set-11.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,26 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 265, book titles are the weak spot in the literature folder
+
+Fifteen of the twenty-five questions in assam-literature/set-10.json named a book that
+no article has: Bonhi, Sahitya Ratna, Asamiya Bhasa Aru Sahitya, Sonali Samay,
+Kavitara Rup, Chakratirtha, Yuddhagatha, Sesa Basanta, Kotha Kobi, Chihna Yatra,
+Nritya Natya, and a Lachit Borphukan play. The method that works is to open the
+author's own page and read the bibliography, then rebuild the question on a title that
+is actually listed.
+
+The one wrong key: Asamar Buranji is Padmanath Gohain Baruah's book, cited to him in
+the Rangpur article, not Suryya Kumar Bhuyan's. Bhuyan's own page lists the chronicles
+he compiled, Kamrupar Buranji, Padshah Buranji, Kachari Buranji and others.
+
+Silpi divas on 17 January is Jyoti Prasad Agarwala's, so the title "Silpi" cannot be
+used for Sankardev; Sankardev's sourced forms are Borgeet, Ankia Naat and Sattriya.
+
+Patching lesson from this batch: after rewriting options, read the option order again
+before writing the key. Two keys were set to the wrong position and only the answer
+print caught it.
 
 ### Batch 264, assam-history ends at set-20, and the father of Assamese prose
 

@@ -1,0 +1,61 @@
+{
+  "batch": 265,
+  "file": "data/mock-test/gk/assam-literature/set-10.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Three passes: five tautologies and two advisory flags first, then two keys that my own patch had set to the wrong option position",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 7/28%, C 6/24%, D 6/24%, run 1) after one --rebalance; the file arrived at C 10 (40%) with a run of 3",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; sixteen stems rewritten, twelve option texts changed)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "No superlative survived unsourced: father of Assamese grammar, the Silpi of Assamese music and the Nritya Natya composer all came out",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 10,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 15,
+    "explanation_rewrites": 25,
+    "total_corrections": 40,
+    "language_fixes": 0,
+    "rebalanced": 1,
+    "note": "Asamar Buranji is Padmanath Gohain Baruah's, not Suryya Kumar Bhuyan's, and the Rangpur article cites it to him. Fifteen questions named a book that no article has, so they were rebuilt on the bibliography the author's own page carries."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala - 'Karengar Ligiri (1930)'; 'Silpi divas (Artists' Day)' on 17 January",
+    "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha - 'formation = 1917-12-26'; first president Padmanath Gohain Baruah",
+    "https://en.wikipedia.org/wiki/Lakshminath_Bezbarua - 'Kodom-Koli (1915)' under poetry collections",
+    "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya - 'Iyaruingam (1960) - Sahitya Akademi Award winning novel'; 'Mrityunjay (1979) - Jnanpith award winning novel'",
+    "https://en.wikipedia.org/wiki/Raghunath_Choudhary - 'known as Bihogi Kobi (poet of birds)'",
+    "https://en.wikipedia.org/wiki/Sattriya - 'grew ... in Hindu monasteries called Sattra'",
+    "https://en.wikipedia.org/wiki/Sankardev - 'He wrote four plays: Rukmini harana, Parijata harana, Keligopala and Kalidamana'",
+    "https://en.wikipedia.org/wiki/Ankia_Naat - 'a form of one-act play'; invention attributed to Srimanta Sankardeva",
+    "https://en.wikipedia.org/wiki/Padmanath_Gohain_Baruah - 'Raibahadur title, a rare honour conferred for the first time to an Assamese person'",
+    "https://en.wikipedia.org/wiki/Dimbeswar_Neog - 'known as Indradhenu kobi (Rainbow poet)'",
+    "https://en.wikipedia.org/wiki/Saurabh_Kumar_Chaliha - 'Ashanta Electron (1962)'; 'won the Sahitya Akademi Award in 1974 for his short story collection, Golam'",
+    "https://en.wikipedia.org/wiki/Nabakanta_Barua - 'He was also known as Ekhud Kokaideu'",
+    "https://en.wikipedia.org/wiki/Hem_Barua - 'Sagar Dekhicha? (1954)' in his works",
+    "https://en.wikipedia.org/wiki/Jonaki_(magazine) - 'published from Calcutta in 1889'",
+    "https://en.wikipedia.org/wiki/Jogesh_Das - 'won the Sahitya Akademi Award for his book Prithivir Oxukh'",
+    "https://en.wikipedia.org/wiki/Surya_Kumar_Bhuyan - 'Kamrupar Buranji (1930)' among the chronicles he compiled",
+    "https://en.wikipedia.org/wiki/Koch_dynasty - 'Darrang Raja Vamsavali' as the manuscript chronicle",
+    "https://en.wikipedia.org/wiki/Rangpur,_Assam - citation 'Gohainbaruah, Padmanath (2004), Asamar Buranji'",
+    "https://en.wikipedia.org/wiki/Hemchandra_Barua - 'Oxiomiya Byakoron (Assamese grammar) (1859)'",
+    "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami - Jnanpith Award (2000)"
+  ],
+  "verification": {
+    "method": "Every book title was looked for in its author's own bibliography. Fifteen were not there and were replaced with titles that are. One attribution was wrong outright: Asamar Buranji belongs to Padmanath Gohain Baruah.",
+    "unverified": 1,
+    "contested": 0,
+    "detail": "audit/report-batch-265.md",
+    "open_items": [
+      "Asamar Buranji is supported only by a book citation in the Rangpur article, not by a sentence about the book.",
+      "Twelve book titles in this file had no article anywhere: Bonhi, Sahitya Ratna, Asamiya Bhasa Aru Sahitya, Sonali Samay, Kavitara Rup, Chakratirtha, Yuddhagatha, Sesa Basanta, Kotha Kobi, Chihna Yatra, Nritya Natya and the Lachit play.",
+      "Careful when patching: two keys were set to the wrong option position because the option order was not read again before writing CORRECT."
+    ]
+  }
+}
