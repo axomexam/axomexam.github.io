@@ -1,0 +1,249 @@
+{
+  "batch": 305,
+  "file": "data/mock-test/gk/geography/set-13.json",
+  "questions": 25,
+  "verified_on": "2026-12-17",
+  "mode": "strict",
+  "method": "Indian rivers, dams and lagoons. One wrong key: Q6 called the Yamuna the largest tributary of the Ganga, but the Ganges article says the Ghaghara is the largest by discharge and the Yamuna is the longest. Two questions repeated a fact already asked in the same file, two rested on unsourced rankings, one had a negative stem.",
+  "index_note": "q values are 0-based question indices, matching verified_coverage.py",
+  "counts": {
+    "high_risk_answers": 25,
+    "confirmed_by_source": 25,
+    "single_source": 0,
+    "no_source_found": 0,
+    "wrong_key": 1,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 2,
+    "contested": 1
+  },
+  "corrected": [
+    {
+      "q": 5,
+      "kind": "wrong_key",
+      "was": "'Which river is the largest tributary of the Ganga?' keyed to Yamuna",
+      "now": "'Which is the longest tributary of the Ganga?' keyed to Yamuna",
+      "source": "https://en.wikipedia.org/wiki/Ganges",
+      "quote": "The Ghaghara (Karnali), with its average annual flow of about 2991 m3/s, is the largest tributary of the Ganges by discharge.",
+      "also": "https://en.wikipedia.org/wiki/Yamuna — 'is the second-largest tributary river of the Ganges by discharge and the longest tributary in India'",
+      "why": "By discharge the largest is the Ghaghara and the Yamuna is second; the Yamuna is the longest. The stem now asks length, which the source states."
+    },
+    {
+      "q": 15,
+      "kind": "unsourced_claim",
+      "was": "'Which river is the longest tributary of the Brahmaputra?' keyed to Subansiri",
+      "now": "'Which is the largest tributary of the Brahmaputra by flow?'",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River",
+      "quote": "It is the largest tributary of the Brahmaputra contributing 7.92% of the Brahmaputra's total flow.",
+      "why": "No page calls the Subansiri the longest tributary; it is the largest by flow, which is stated."
+    },
+    {
+      "q": 17,
+      "kind": "duplicate_fact",
+      "was": "'Which of the following is a west-flowing river of Peninsular India?' keyed to Narmada — the same fact as Q4",
+      "now": "'Which of these rivers ends in an estuary rather than a delta?'",
+      "source": "https://en.wikipedia.org/wiki/Narmada_River",
+      "quote": "As a rift valley river, the Narmada does not form a delta: rift valley rivers form estuaries.",
+      "why": "The file already asked which river flows west into the Arabian Sea; the estuary fact is different and sourced."
+    },
+    {
+      "q": 19,
+      "kind": "unsourced_claim",
+      "was": "'Which is the largest river basin in India?' keyed to the Ganga basin",
+      "now": "'Which of these river basins is the third largest in India, covering about a tenth of its area?' keyed to the Godavari basin",
+      "source": "https://en.wikipedia.org/wiki/Godavari_River",
+      "quote": "drains the third largest basin in India, covering about 10% of the total geographical area",
+      "why": "No article ranks Indian basins outright, so the keyed claim had no source. The Godavari's third place is stated explicitly."
+    },
+    {
+      "q": 21,
+      "kind": "duplicate_fact",
+      "was": "'Which river is called the Ganga of the South?' keyed to Godavari — the same fact as Q3",
+      "now": "'Which of these rivers flows through Odisha before reaching the Bay of Bengal?'",
+      "source": "https://en.wikipedia.org/wiki/Mahanadi",
+      "quote": "States: Chhattisgarh, Odisha",
+      "why": "Q3 already asks the Godavari's nickname; the Odisha course is a separate sourced fact."
+    },
+    {
+      "q": 24,
+      "kind": "structural (negative stem)",
+      "was": "'Which of the following rivers does NOT originate in India?' keyed to Brahmaputra",
+      "now": "'Which of these rivers rises in Tibet?'",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "known as the Brahmaputra in Assam, Yarlung Tsangpo in Tibetan",
+      "why": "Same fact in positive form; crosscheck rule E clears."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Bhagirathi and Alaknanda",
+      "source": "https://en.wikipedia.org/wiki/Ganges",
+      "quote": "source1 = Confluence at Devprayag, Uttarakhand of the Alaknanda River ... and the Bhagirathi River"
+    },
+    {
+      "q": 1,
+      "answer": "Godavari",
+      "source": "https://en.wikipedia.org/wiki/Godavari_River",
+      "quote": "In terms of length, catchment area and discharge, the Godavari is the largest in peninsular India"
+    },
+    {
+      "q": 2,
+      "answer": "Dakshin Ganga",
+      "source": "https://en.wikipedia.org/wiki/Godavari_River",
+      "quote": "had been dubbed as the Dakshina Ganga (Southern Ganges)"
+    },
+    {
+      "q": 3,
+      "answer": "Narmada",
+      "source": "https://en.wikipedia.org/wiki/Narmada_River",
+      "quote": "it is one of only two major rivers in peninsular India that runs from east to west, and the peninsula's longest west flowing river"
+    },
+    {
+      "q": 4,
+      "answer": "Arabian Sea",
+      "source": "https://en.wikipedia.org/wiki/Tapti_River",
+      "quote": "flows westward before draining into the Arabian Sea"
+    },
+    {
+      "q": 5,
+      "answer": "Yamuna",
+      "source": "https://en.wikipedia.org/wiki/Yamuna",
+      "quote": "is the second-largest tributary river of the Ganges by discharge and the longest tributary in India"
+    },
+    {
+      "q": 6,
+      "answer": "Gangotri",
+      "source": "https://en.wikipedia.org/wiki/Ganges",
+      "quote": "The Bhagirathi rises at the foot of Gangotri Glacier at Gomukh"
+    },
+    {
+      "q": 7,
+      "answer": "Krishna",
+      "source": "https://en.wikipedia.org/wiki/Nagarjuna_Sagar_Dam",
+      "quote": "a masonry dam across the Krishna River ... straddles the border between Nalgonda district in Telangana, and Palnadu district in Andhra Pradesh"
+    },
+    {
+      "q": 8,
+      "answer": "China (Tibet)",
+      "source": "https://en.wikipedia.org/wiki/Indus_River",
+      "quote": "subdivision_name2 = Tibet Autonomous Region, Indian-administered Ladakh, Pakistani-administered Gilgit-Baltistan"
+    },
+    {
+      "q": 9,
+      "answer": "Mahanadi",
+      "source": "https://en.wikipedia.org/wiki/Hirakud_Dam",
+      "quote": "built across the Mahanadi River, about 10 km from Sambalpur, in the state of Odisha ... the longest earthen dam in the world"
+    },
+    {
+      "q": 10,
+      "answer": "Narmada",
+      "source": "https://en.wikipedia.org/wiki/Sardar_Sarovar_Dam",
+      "quote": "The Sardar Sarovar Dam on Narmada river ... location Navagam, Kevadia, Narmada District, Gujarat"
+    },
+    {
+      "q": 11,
+      "answer": "Andhra Pradesh and Tamil Nadu",
+      "source": "https://en.wikipedia.org/wiki/Pulicat_Lake",
+      "quote": "is the second-largest brackish-water lagoon in India (after Chilika Lake) ... location = Coromandel Coast, Andhra Pradesh–Tamil Nadu border"
+    },
+    {
+      "q": 12,
+      "answer": "Odisha",
+      "source": "https://en.wikipedia.org/wiki/Chilika_Lake",
+      "quote": "is the largest brackish water lagoon with estuarine characteristics along the east coast of Indian sub-continent"
+    },
+    {
+      "q": 13,
+      "answer": "Rajasthan",
+      "source": "https://en.wikipedia.org/wiki/Sambhar_Salt_Lake",
+      "quote": "The Sambhar Salt Lake is India's largest inland salt lake. It is located in Sambhar Lake Town, Jaipur district of Rajasthan"
+    },
+    {
+      "q": 14,
+      "answer": "Manipur",
+      "source": "https://en.wikipedia.org/wiki/Loktak_Lake",
+      "quote": "It is famous for the phumdi ... floating over it",
+      "also": "location = Manipur"
+    },
+    {
+      "q": 15,
+      "answer": "Subansiri",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River",
+      "quote": "It is the largest tributary of the Brahmaputra contributing 7.92% of the Brahmaputra's total flow."
+    },
+    {
+      "q": 16,
+      "answer": "Karnataka and Tamil Nadu",
+      "source": "https://en.wikipedia.org/wiki/Kaveri",
+      "quote": "The Kaveri originates in Karnataka and later flows through Tamil Nadu"
+    },
+    {
+      "q": 17,
+      "answer": "Narmada",
+      "source": "https://en.wikipedia.org/wiki/Narmada_River",
+      "quote": "As a rift valley river, the Narmada does not form a delta: rift valley rivers form estuaries."
+    },
+    {
+      "q": 18,
+      "answer": "Padma",
+      "source": "https://en.wikipedia.org/wiki/Ganges",
+      "quote": "The Ganges (known as Ganga in India and Padma in Bangladesh)"
+    },
+    {
+      "q": 19,
+      "answer": "Godavari basin",
+      "source": "https://en.wikipedia.org/wiki/Godavari_River",
+      "quote": "drains the third largest basin in India, covering about 10% of the total geographical area"
+    },
+    {
+      "q": 20,
+      "answer": "Pakistan",
+      "source": "https://en.wikipedia.org/wiki/Indus_Waters_Treaty",
+      "quote": "date_signed = 19 September 1960 ... parties = India, Pakistan"
+    },
+    {
+      "q": 21,
+      "answer": "Mahanadi",
+      "source": "https://en.wikipedia.org/wiki/Mahanadi",
+      "quote": "States: Chhattisgarh, Odisha"
+    },
+    {
+      "q": 22,
+      "answer": "Mahabaleshwar",
+      "source": "https://en.wikipedia.org/wiki/Krishna_River",
+      "quote": "source1 = Near Mahabaleshwar, Jor village, Dist- Satara ... It originates near Mahabaleshwar"
+    },
+    {
+      "q": 23,
+      "answer": "Madhya Pradesh",
+      "source": "https://en.wikipedia.org/wiki/Amarkantak",
+      "quote": "a site where three rivers including the Narmada, Sone River start ... Location in Madhya Pradesh"
+    },
+    {
+      "q": 24,
+      "answer": "Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "known as the Brahmaputra in Assam, Yarlung Tsangpo in Tibetan, the Siang/Dihang River ... and Jamuna River in Bangladesh"
+    }
+  ],
+  "unverified": [],
+  "blind_reaudit": {
+    "sample": [
+      6,
+      13,
+      19,
+      21,
+      22
+    ],
+    "result": "PASS 5/5",
+    "note": "options reshuffled and keys hidden before answering"
+  },
+  "notes": [
+    "First wrong key since batch 301. The Ganges article says the Ghaghara is 'the largest tributary of the Ganges by discharge' and the Yamuna article calls itself 'the second-largest ... by discharge and the longest tributary in India'. 'Largest' keyed to Yamuna was therefore wrong.",
+    "Two questions repeated a fact already in the file: Narmada's westward flow (Q4 and Q18) and the Godavari's Dakshin Ganga nickname (Q3 and Q22). Both were replaced with different sourced facts.",
+    "Q20's 'largest river basin in India' has no source anywhere on Wikipedia; the Godavari article states 'third largest basin' outright, so the question now asks that.",
+    "All 25 keys sat at A for the seventh file running and were permuted to A7 B6 C6 D6."
+  ]
+}

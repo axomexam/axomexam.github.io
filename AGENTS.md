@@ -7063,7 +7063,7 @@ Rights, Vitamins, SI Units). The subject list is flat — one small card per
 name, no category/sub-category tree. Subjects without notes show a dashed
 "Soon" card and get no page, so no thin pages are published.
 
-## Session record — 16 December 2026, batches 175 to 304 and the rules learned
+## Session record — 16 December 2026, batches 175 to 305 and the rules learned
 
 This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
@@ -7074,18 +7074,18 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 304 (batches 1 to 304) |
-| Left | 47 GK files, 1,175 questions |
-| Questions scanned | 12,266 |
-| Wrong answers fixed | 668, as `python3 audit/progress.py` reports |
+| Audited with a ledger | 305 (batches 1 to 305) |
+| Left | 46 GK files, 1,150 questions |
+| Questions scanned | 12,291 |
+| Wrong answers fixed | 669, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,253 |
-| Explanations improved | 10,123 |
+| Explanations improved | 10,148 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/geography/set-13.json` |
+| Next file, alphabetically | `data/mock-test/gk/geography/set-14.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7094,6 +7094,24 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 305, "largest" doing two jobs
+
+geography/set-13.json had the first wrong key since batch 301. Q6 asked the largest tributary of the
+Ganga and keyed the Yamuna. The Ganges article says "The Ghaghara (Karnali) ... is the largest
+tributary of the Ganges by discharge", while the Yamuna article calls itself "the second-largest
+tributary river of the Ganges by discharge and the longest tributary in India". The word largest was
+carrying both meanings; the stem now asks the longest.
+
+Two questions repeated facts already in the same file (Narmada flowing west, Godavari as Dakshin
+Ganga). dup_answers.py compares text across files and never sees this; it takes reading all 25
+questions together. Both were replaced with different sourced facts.
+
+"Largest river basin in India" has no source on Wikipedia at all. The Godavari article states
+"third largest basin in India, covering about 10% of the total geographical area", so the question
+now asks that and the key moved to the Godavari.
+
+All 25 keys were at A for the seventh file running.
 
 ### Batch 304, three defects the tools cannot see
 

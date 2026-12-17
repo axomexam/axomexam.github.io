@@ -1,0 +1,115 @@
+{
+  "batch": 305,
+  "file": "data/mock-test/gk/geography/set-13.json",
+  "subject": "GK — Geography",
+  "questions": 25,
+  "checked_on": "2026-12-17",
+  "mode": "strict",
+  "summary": {
+    "scanned": 25,
+    "already_correct": 19,
+    "removed": 0,
+    "wrong_key": 1,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 2,
+    "contested": 1,
+    "defects_total": 6,
+    "single_source": 0,
+    "no_source_found": 0,
+    "explanation_rewrites": 25,
+    "language_fixes": 0,
+    "rebalanced": 25,
+    "blind_reaudit": "5/5 PASS",
+    "note": "Strict mode. One wrong key (Yamuna called the largest tributary), two duplicates, two unsourced rankings, one negative stem."
+  },
+  "defects": [
+    {
+      "q": 6,
+      "kind": "wrong_key",
+      "detail": "Yamuna keyed as the largest tributary of the Ganga; the Ganges article says the Ghaghara is largest by discharge and the Yamuna second. Stem now asks the longest tributary, which the Yamuna article states."
+    },
+    {
+      "q": 16,
+      "kind": "unsourced_claim",
+      "detail": "'longest tributary of the Brahmaputra' — no page says longest; the Subansiri article says largest by flow (7.92%)"
+    },
+    {
+      "q": 18,
+      "kind": "duplicate_fact",
+      "detail": "same fact as Q4 (Narmada flows west); replaced with the estuary/rift-valley fact"
+    },
+    {
+      "q": 20,
+      "kind": "unsourced_claim",
+      "detail": "'largest river basin in India' — no page ranks basins; replaced with the Godavari's stated third place, which changes the key to Godavari"
+    },
+    {
+      "q": 22,
+      "kind": "duplicate_fact",
+      "detail": "same fact as Q3 (Godavari = Dakshin Ganga); replaced with the Mahanadi's course through Odisha"
+    },
+    {
+      "q": 25,
+      "kind": "structural",
+      "detail": "negative stem 'does NOT originate in India' — rewritten as 'which of these rivers rises in Tibet'"
+    }
+  ],
+  "factual": [
+    {
+      "q": 6,
+      "was": "Yamuna as largest tributary",
+      "now": "Yamuna as longest tributary",
+      "source": "https://en.wikipedia.org/wiki/Ganges"
+    }
+  ],
+  "structural": [],
+  "language": [],
+  "gate": {
+    "result": "PASS",
+    "clean": 25,
+    "failing": 0,
+    "advisory": 0
+  },
+  "crosscheck": {
+    "A": 0,
+    "C": 0,
+    "E": 0,
+    "F": 0,
+    "note": "before the fix: E1 (Q25)"
+  },
+  "positions": {
+    "before": {
+      "A": 25,
+      "B": 0,
+      "C": 0,
+      "D": 0,
+      "longest_run": 25,
+      "result": "FAIL"
+    },
+    "after": {
+      "A": 7,
+      "B": 6,
+      "C": 6,
+      "D": 6,
+      "longest_run": 1,
+      "result": "PASS"
+    }
+  },
+  "parity": {
+    "en": 25,
+    "as": 25
+  },
+  "removal": "PASS - no question and no option removed since HEAD",
+  "dup_answers": "no duplicate entry for this file",
+  "superlatives": "no superlative question flagged in this file",
+  "verified_file": "audit/verified-geography-set-13.json",
+  "report": "audit/report-batch-305.md",
+  "notes": [
+    "Third strict-mode batch and the first with a wrong key since batch 301.",
+    "The Yamuna/Ghaghara confusion is a classic: 'largest' by discharge is the Ghaghara, 'longest' is the Yamuna. The stem now says longest.",
+    "Two intra-file duplicates were found by reading the whole file, not by any tool: Narmada westward flow asked twice, Godavari's nickname asked twice.",
+    "Blind re-audit seed 305: Q6, Q13, Q19, Q21, Q22 — 5/5 matched."
+  ]
+}
