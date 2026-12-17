@@ -1,0 +1,53 @@
+{
+  "batch": 261,
+  "file": "data/mock-test/gk/assam-history/set-18.json",
+  "questions": 25,
+  "shape": "q{en,as}, options[{en,as}], correct, explanation{en,as}",
+  "audited_at": "2026-12-16",
+  "gate": "audit_file.py --check -> PASS (25/25, advisory 0). Three passes: Assamese digits slipped into Q7, two Assamese explanations were tautologies, and Q7 still carried its old reform options under the new movement stem until the advisory off-topic note pointed at the mismatch",
+  "crosscheck": "crosscheck.py --file -> A 0, C 0, E 0, F 0",
+  "positions": "answer_positions.py -> PASS (A 6/24%, B 6/24%, C 7/28%, D 6/24%, run 1) after one --rebalance; the file arrived at B 8, C 4 with a run of 3",
+  "removal": "no_removal.py -> PASS (25 questions, 100 options, none removed; nine stems rewritten, thirteen option texts changed, and Q7's options replaced wholesale with movements)",
+  "dup": "dup_answers.py -> 50 duplicate groups across 221 files, none of them in this file",
+  "superlatives": "Two 'first' claims failed: the 1926 Guwahati session as the first Congress session in Assam, and the 1937 ministry as Bordoloi's. The session president is sourced, and Bordoloi's premiership is dated September 1938",
+  "summary": {
+    "scanned": 25,
+    "wrong_found": 1,
+    "fixed": 25,
+    "already_correct": 15,
+    "removed": 0,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "question_level_fixes": 10,
+    "explanation_rewrites": 25,
+    "total_corrections": 35,
+    "language_fixes": 1,
+    "rebalanced": 1,
+    "note": "Q12 put Bordoloi at the head of the first ministry after 1937, but his own article has Saadulla invited to be Premier then and Bordoloi Premier from September 1938. Kanaklata's title is Birangana, not Birbala. The Cunningham Circular's issuer is in no article."
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/Orunodoi - 'created a new era in the world of Assamese literature'",
+    "https://en.wikipedia.org/wiki/Anandaram_Dhekial_Phukan - 'one of the pioneers of Assamese literature in the Orunodoi era'; 'efforts in promoting the Assamese language'",
+    "https://en.wikipedia.org/wiki/Assamese_Language_Movement - 'the only sole official language'; 'The use of Bengali in Assam as the language of the courts was resented'",
+    "https://en.wikipedia.org/wiki/Eastern_Bengal_and_Assam - '16 October 1905'; '| year_end = 21 March 1912'",
+    "https://en.wikipedia.org/wiki/British_rule_in_Assam - 'In 1903, Assam Association was formed with Manik Chandra Baruah as the first secretary'; 'Assam provincial Congress Committee was constituted in June, 1921'",
+    "https://en.wikipedia.org/wiki/S._Srinivasa_Iyengar - 'He presided over the Guwahati session of the Congress in 1926'",
+    "https://en.wikipedia.org/wiki/Tarun_Ram_Phukan - 'took a leading part'; 'one year's rigorous imprisonment in 1921'; 'Deshbhakta'; APCC hosted the session 'in 1926, at Pandu, Guwahati'",
+    "https://en.wikipedia.org/wiki/Gopinath_Bordoloi - 1937 elections and leader on 22 February 1937; 'Premier of Assam (September 1938 - November 1939)'; Saadulla invited to become Premier",
+    "https://en.wikipedia.org/wiki/Non-cooperation_movement_(1919–1922) - 'launched on 4 September 1920'; 'called off ... following the Chauri Chaura incident'",
+    "https://en.wikipedia.org/wiki/Quit_India_Movement - '8 August 1942'; 'Do or Die'",
+    "https://en.wikipedia.org/wiki/All_Assam_Students'_Union - Asom Chattra Sanmilan 'held a special session in Gauhati and launched a strike and picketing campaign against the Cunningham Circular of 1930'",
+    "https://en.wikipedia.org/wiki/Kanaklata_Barua - 'Borangabari, Gohpur, Darrang district'; 'hoist the nationalist flag at the local police station'; 'Birangana'"
+  ],
+  "verification": {
+    "method": "Leaders were checked against their own biographies rather than the movement pages, which is where the Bordoloi dating and the Tarun Ram Phukan practice claim broke. The Cunningham Circular survives only as an object of protest in the students union page.",
+    "unverified": 4,
+    "contested": 0,
+    "detail": "audit/report-batch-261.md",
+    "open_items": [
+      "The Cunningham Circular's issuing officer and its target are not in any article.",
+      "Cotton College's role in the anti-Circular boycott is not in any article.",
+      "Birbala is a popular title for Kanaklata but the article gives Birangana."
+    ]
+  }
+}

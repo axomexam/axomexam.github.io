@@ -7073,13 +7073,13 @@ This section is the handoff. A new session should read this before touching
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 248 (batches 1 to 260) |
-| Left | 91 GK files, 2,275 questions (then 1,037 non-GK files) |
-| Questions scanned | 11,166 |
-| Wrong answers fixed | 604 |
+| Audited with a ledger | 249 (batches 1 to 261) |
+| Left | 90 GK files, 2,250 questions (then 1,037 non-GK files) |
+| Questions scanned | 11,191 |
+| Wrong answers fixed | 605 |
 | Structural fixes (answer text did not match its option) | 3,179 |
-| Explanations improved | 9,045 |
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-18.json` |
+| Explanations improved | 9,070 |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-19.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7088,6 +7088,27 @@ exist; the real next file was `tiger-reserves-ramsar-conservation-india.json`.
 `python3 audit/progress.py --mark-pushed` was run after the merge of PR 104, so
 batches 175 to 211 are settled and the push counter is back to 0. Batches 212
 to 230 are pushed as PR #106, squash commit 03fdfe7, Pages built. Batch 231 starts the next cycle.
+
+### Batch 261, Bordoloi was Premier from September 1938, not 1937
+
+Q12 asked who headed Assam's ministry after 1937 and keyed Bordoloi. His own article
+has the Governor invite Saadulla to become Premier in 1937, then headings Bordoloi's
+tenure "Premier of Assam (September 1938 - November 1939)". The stem now fixes the
+date at September 1938, which keeps Bordoloi and removes the ambiguity.
+
+Q24 gave Kanaklata Barua the title Birbala. Her article says "also called Birangana
+and Shaheed", so the option now reads Birangana.
+
+The Cunningham Circular is a good example of a term that survives only in passing.
+The All Assam Students' Union article records that the Asom Chattra Sanmilan "held a
+special session in Gauhati and launched a strike and picketing campaign against the
+Cunningham Circular of 1930". It does not say who issued it, what it said, or that
+Cotton College boycotted it. Q17, Q18 and Q19 were rebuilt on the one sentence that
+exists, which turned them into questions about the students' organisation.
+
+One gate lesson: after replacing Q7's stem with a question about a national
+movement, its four reform options were left behind and the advisory off-topic note
+was the only signal. Check the options whenever a stem changes topic.
 
 ### Batch 260, the Phulaguri tax was betel, not opium
 
