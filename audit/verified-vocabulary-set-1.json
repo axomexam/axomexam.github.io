@@ -1,0 +1,288 @@
+{
+ "batch": 384,
+ "file": "data/mock-test/english/vocabulary/set-1.json",
+ "subject": "English Vocabulary (Set 1)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 8,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "modest",
+   "source": "https://en.wikipedia.org/wiki/Humility",
+   "quote": "This modern view includes expressing [[modesty]] appropriately, possessing clear goal orientation, openness, broad-mindedness",
+   "verdict": "confirmed",
+   "note": "the article links humility to expressing modesty, which is the synonym Q0 needs"
+  },
+  {
+   "q": 1,
+   "answer": "depart",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'arrive depart antonym': no article"
+  },
+  {
+   "q": 2,
+   "answer": "Arsenal",
+   "source": "https://en.wikipedia.org/wiki/Arsenal",
+   "quote": "An '''arsenal''' is a place where [[weapon|arms]] and [[ammunition]] are made, [[maintenance, repair, and operations|maintained and repaired]], stored, or issued",
+   "verdict": "confirmed",
+   "note": "the quote is the definition Q2 asks for"
+  },
+  {
+   "q": 3,
+   "answer": "To change one's behaviour for the better",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "only a Wiktionary pointer, no gloss"
+  },
+  {
+   "q": 4,
+   "answer": "occasion",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 5,
+   "answer": "hardworking",
+   "source": "https://en.wikipedia.org/wiki/Diligence",
+   "quote": "Carefulness and persistent effort or work",
+   "verdict": "confirmed",
+   "note": "the short description is the definition of the quality diligent names"
+  },
+  {
+   "q": 6,
+   "answer": "scarce",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'abundant scarce': no article"
+  },
+  {
+   "q": 7,
+   "answer": "Pedestrian",
+   "source": "https://en.wikipedia.org/wiki/Pedestrian",
+   "quote": "Person traveling on foot",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q7 asks for"
+  },
+  {
+   "q": 8,
+   "answer": "To avoid the main point",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "only a Wiktionary pointer, no gloss"
+  },
+  {
+   "q": 9,
+   "answer": "To take care of",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "phrasal verbs have no article"
+  },
+  {
+   "q": 10,
+   "answer": "huge",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'enormous': no article"
+  },
+  {
+   "q": 11,
+   "answer": "reveal",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'conceal reveal': no article"
+  },
+  {
+   "q": 12,
+   "answer": "Incorrigible",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'incorrigible': no article"
+  },
+  {
+   "q": 13,
+   "answer": "To exaggerate a small problem",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "only a Wiktionary pointer, no gloss"
+  },
+  {
+   "q": 14,
+   "answer": "parallel",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 15,
+   "answer": "real",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'genuine': no article"
+  },
+  {
+   "q": 16,
+   "answer": "pessimistic",
+   "source": "https://en.wikipedia.org/wiki/Pessimism",
+   "quote": "Negative mental attitude",
+   "verdict": "confirmed",
+   "note": "Pessimism is defined as a negative mental attitude, the opposite of the optimism in Q16"
+  },
+  {
+   "q": 17,
+   "answer": "Democracy",
+   "source": "https://en.wikipedia.org/wiki/Democracy",
+   "quote": "Government system where political power lies with the people",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q17 asks for"
+  },
+  {
+   "q": 18,
+   "answer": "To work or study late at night",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'burn the midnight oil': no article"
+  },
+  {
+   "q": 19,
+   "answer": "To postpone",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "phrasal verbs have no article"
+  },
+  {
+   "q": 20,
+   "answer": "wise",
+   "source": "https://en.wikipedia.org/wiki/Prudence",
+   "quote": "prudence was preparation, foresight and judgement from experience and human history",
+   "verdict": "confirmed",
+   "note": "the quote names foresight and judgement, which is what prudent means"
+  },
+  {
+   "q": 21,
+   "answer": "defeat",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Victory gives no antonym gloss"
+  },
+  {
+   "q": 22,
+   "answer": "Philanthropist",
+   "source": "https://en.wikipedia.org/wiki/Philanthropy",
+   "quote": "''Philanthrôpía'' is now often translated as \"love of humanity\"",
+   "verdict": "confirmed",
+   "note": "the quote gives the 'love of humanity' sense Q22 asks for"
+  },
+  {
+   "q": 23,
+   "answer": "To suspect something wrong",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'smell a rat': no article"
+  },
+  {
+   "q": 24,
+   "answer": "recommend",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 2,
+   "field": "stem+options",
+   "was": "A person who loves his country is called a: -> Patriot",
+   "now": "A place where weapons are stored is called an: -> Arsenal",
+   "source": "https://en.wikipedia.org/wiki/Arsenal",
+   "quote": "An arsenal is a place where arms and ammunition are made ... stored, or issued",
+   "why": "identical to grammar/set-4 Q6"
+  },
+  {
+   "q": 3,
+   "field": "stem+options",
+   "was": "The idiom 'a blessing in disguise' means:",
+   "now": "The idiom 'to turn over a new leaf' means:",
+   "source": null,
+   "quote": null,
+   "why": "identical to grammar/set-4 Q11"
+  },
+  {
+   "q": 4,
+   "field": "options",
+   "was": "seperate / separate / seprate / separrate",
+   "now": "ocassion / occasion / occassion / ocasion",
+   "source": null,
+   "quote": null,
+   "why": "identical to grammar/set-4 Q18, which also keys separate"
+  },
+  {
+   "q": 7,
+   "field": "stem+options",
+   "was": "A person who cannot read or write is: -> Illiterate",
+   "now": "A person who walks on foot is called a: -> Pedestrian",
+   "source": "https://en.wikipedia.org/wiki/Pedestrian",
+   "quote": "Person traveling on foot",
+   "why": "identical to grammar/set-4 Q7"
+  },
+  {
+   "q": 8,
+   "field": "stem+options",
+   "was": "'Once in a blue moon' means:",
+   "now": "The idiom 'to beat about the bush' means:",
+   "source": null,
+   "quote": null,
+   "why": "identical to grammar/set-4 Q13"
+  },
+  {
+   "q": 12,
+   "field": "stem+options",
+   "was": "One who is present everywhere is: -> Omnipresent",
+   "now": "One who cannot be corrected is called: -> Incorrigible",
+   "source": null,
+   "quote": null,
+   "why": "identical to grammar/set-4 Q9"
+  },
+  {
+   "q": 13,
+   "field": "stem+options",
+   "was": "'A white elephant' means:",
+   "now": "The idiom 'to make a mountain out of a molehill' means:",
+   "source": null,
+   "quote": null,
+   "why": "identical to grammar/set-4 Q15"
+  },
+  {
+   "q": 14,
+   "field": "options",
+   "was": "accomodation / acommodation / accommodation / acomodation",
+   "now": "paralel / parrallel / parallel / parralel",
+   "source": null,
+   "quote": null,
+   "why": "identical to grammar/set-4 Q19, which also keys accommodation"
+  },
+  {
+   "q": 24,
+   "field": "options",
+   "was": "recieve / receive / receve / receeve",
+   "now": "recomend / reccommend / recommed / recommend",
+   "source": null,
+   "quote": null,
+   "why": "identical to grammar/set-5 Q10, which also keys receive"
+  }
+ ],
+ "deep_check": {
+  "summary": "The keys were all correct, but nine of the twenty-five questions were the same questions as grammar/set-4 and grammar/set-5. Q2, Q3, Q4, Q7, Q8, Q12, Q13 and Q14 matched grammar/set-4 Q6, Q11, Q18, Q7, Q13, Q9, Q15 and Q19, and Q24 matched grammar/set-5 Q10 - same stems, same keys, sometimes the same options. The answer-text scan found all nine at once, which shows the scan was never run across the two sub-folders: every earlier batch scanned only within its own folder. All nine are replaced with fresh items of the same type (three one-word substitutions, three idioms, three spelling items), each checked against the whole english bank first. Every explanation in this file was a tautology of the answer and had to be written from scratch, and every option gloss for the spelling items just repeated the English word. Keys sat at A1 B14 C5 D5 with a longest run of 5 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 8 of 25: Humility for modest, Arsenal, Diligence, Pedestrian, Pessimism for the optimistic/pessimistic pair, Democracy, Prudence and Philanthropy. The idioms and the spelling items have no article at all, and Wikipedia only carries Wiktionary pointers for three of them."
+ },
+ "blind_full": {
+  "seed": 384,
+  "answered": 25,
+  "correct": 25
+ },
+ "scope_flag": {
+  "issue": "grammar/set-4 Q6-Q19 is itself a vocabulary block (patriot, illiterate, aviary, omnipresent, illegible, three idioms, two spellings)",
+  "decision_needed": "the overlap is now removed from the vocabulary side only; grammar/set-4 still carries those items and may deserve re-scoping in a later pass, which would mean editing an already-audited file"
+ }
+}

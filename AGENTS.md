@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 383 (batches 1 to 383) |
+| Audited with a ledger | 384 (batches 1 to 384) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 99 files, 2,475 questions — GK, comp-fundamentals, ms-office and all 10 english grammar sets done |
-| Questions scanned | 14,241 |
+| Left | 98 files, 2,450 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1 done |
+| Questions scanned | 14,266 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,087 |
+| Explanations improved | 12,112 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-10.json` done — next is `data/mock-test/english/vocabulary/set-1.json` if present, else the next english sub-folder (batch 384) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-2.json` (batch 385) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,25 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 384, the duplicate scan's scope was the bug
+
+`english/vocabulary/set-1.json`, strict mode: 0 wrong keys, **9 duplicates**, 0 structural, 8 of 25 quoted, blind
+read **25/25**.
+
+- **Nine of the 25 questions were byte-for-byte the same questions as grammar/set-4 (8) and grammar/set-5 (1).**
+  Every earlier batch ran the duplicate scan inside one folder; running it once over the whole english bank found
+  all nine at once. **Always scan the whole subject folder, not just the file's own sub-folder.**
+- `grammar/set-4` Q6-Q19 is itself a vocabulary block (patriot, illiterate, aviary, omnipresent, illegible, three
+  idioms, two spellings). The overlap was removed on the vocabulary side only; re-scoping grammar/set-4 is left to
+  the owner because it is an already-audited file.
+- Replacements must keep the item's type: the file still has 5 synonyms, 5 antonyms, 5 one-word substitutions,
+  7 idiom/phrasal items and 3 spelling items after the swap.
+- This file's explanations were pure tautologies ("'Modest' is a synonym of 'humble'.") and the spelling glosses
+  repeated the English word (`seperate [seperate]`). Whole-file rewrite.
+- Sourcing is thin here by nature: idioms and spelling have no Wikipedia article, and three idioms only have a
+  Wiktionary pointer. The eight that do have sources are Humility, Arsenal, Diligence, Pedestrian, Pessimism,
+  Democracy, Prudence and Philanthropy.
 
 ### Batch 383, padding passes the gate and still reads badly
 
