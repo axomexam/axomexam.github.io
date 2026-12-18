@@ -1,0 +1,277 @@
+{
+ "batch": 381,
+ "file": "data/mock-test/english/grammar/set-8.json",
+ "subject": "English Grammar (Set 8)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 14,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "an",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "the indefinite article ''[[a]]'' (which takes the alternate form ''an'' when followed by a vowel sound)",
+   "verdict": "confirmed",
+   "note": "the article states an before a vowel sound; umbrella begins with one"
+  },
+  {
+   "q": 1,
+   "answer": "The",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'the + sacred book': no article"
+  },
+  {
+   "q": 2,
+   "answer": "data",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "English plurals has no datum row and Data never says data is its plural"
+  },
+  {
+   "q": 3,
+   "answer": "teeth",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|tooth||teeth|",
+   "verdict": "confirmed",
+   "note": "the plural table on the page lists tooth against teeth"
+  },
+  {
+   "q": 4,
+   "answer": "freedom",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'freedom abstract noun': no article"
+  },
+  {
+   "q": 5,
+   "answer": "swarm",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Swarm behaviour is about the phenomenon, never 'a group of bees is a swarm'"
+  },
+  {
+   "q": 6,
+   "answer": "Whose",
+   "source": "https://en.wikipedia.org/wiki/Interrogative_word",
+   "quote": "An '''interrogative word''' or '''question word''' is a function word used to ask a question, such as ''what, which'', ''when'', ''where'', ''who, whom, whose''",
+   "verdict": "confirmed",
+   "note": "the quote lists whose among the interrogative words, which is the possessive question word Q6 needs"
+  },
+  {
+   "q": 7,
+   "answer": "whose",
+   "source": "https://en.wikipedia.org/wiki/Relative_pronoun",
+   "quote": "The relative pronouns in English are ''who'' (with ''whom''), ''whose'', ''which''",
+   "verdict": "confirmed",
+   "note": "the quote lists whose among the English relative pronouns, which is Q7's possessive relative"
+  },
+  {
+   "q": 8,
+   "answer": "themselves",
+   "source": "https://en.wikipedia.org/wiki/Reflexive_pronoun",
+   "quote": "a reflexive pronoun will end in ''-self'' or ''-selves'', and refer to a previously named noun or pronoun",
+   "verdict": "confirmed",
+   "note": "the quote defines the -self form, which is what Q8 needs for themselves"
+  },
+  {
+   "q": 9,
+   "answer": "me",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'between you and me': no article"
+  },
+  {
+   "q": 10,
+   "answer": "better",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "irregular forms, such as ''better'' and ''best'' (from ''good'')",
+   "verdict": "confirmed",
+   "note": "the quote names better and best as the irregular forms of good"
+  },
+  {
+   "q": 11,
+   "answer": "least",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "''less'' and ''least'' (from ''little/few'')",
+   "verdict": "confirmed",
+   "note": "the same sentence names less and least as the irregular forms of little"
+  },
+  {
+   "q": 12,
+   "answer": "with",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'angry with': no article"
+  },
+  {
+   "q": 13,
+   "answer": "over",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "English prepositions gives no gloss for over as across"
+  },
+  {
+   "q": 14,
+   "answer": "but",
+   "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+   "quote": "two [[independent clause]]s joined by a coordinating conjunction (''for'', ''and'', ''nor'', ''but'', ''or'', ''yet'', ''so'')",
+   "verdict": "confirmed",
+   "note": "the quote lists but among the coordinating conjunctions"
+  },
+  {
+   "q": 15,
+   "answer": "is",
+   "source": "https://en.wikipedia.org/wiki/Mass_noun",
+   "quote": "a '''mass noun''' ... is a [[noun]] with the [[Syntax|syntactic]] property that any part and quantity of it is treated as an undifferentiated unit",
+   "verdict": "confirmed",
+   "note": "the quote defines the mass-noun class; furniture belongs to it and so takes a singular verb"
+  },
+  {
+   "q": 16,
+   "answer": "will have completed",
+   "source": "https://en.wikipedia.org/wiki/Future_perfect",
+   "quote": "Grammatical tense+aspect indicating an event will have finished by a future time",
+   "verdict": "confirmed",
+   "note": "the description is the future perfect definition Q16 needs"
+  },
+  {
+   "q": 17,
+   "answer": "is crying",
+   "source": "https://en.wikipedia.org/wiki/Present_continuous",
+   "quote": "is a verb form used in modern English that combines the present tense with the continuous aspect. It is formed by the present tense form of be and the present participle",
+   "verdict": "confirmed",
+   "note": "the quote is the present continuous definition Q17 needs"
+  },
+  {
+   "q": 18,
+   "answer": "The wall is being painted.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "In sentences using the active voice, the subject is the {{em|performer}} of the action",
+   "verdict": "confirmed",
+   "note": "the quote defines the active voice, the starting point of Q18"
+  },
+  {
+   "q": 19,
+   "answer": "He has done the work.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "The recipient of a sentence's action is referred to as the [[Patient (grammar)|patient]]",
+   "verdict": "confirmed",
+   "note": "the quote defines the patient, which the active sentence must restore as subject"
+  },
+  {
+   "q": 20,
+   "answer": "The teacher told me to open the door.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Indirect speech has no imperative example"
+  },
+  {
+   "q": 21,
+   "answer": "could",
+   "source": "https://en.wikipedia.org/wiki/English_modal_auxiliary_verbs",
+   "quote": "The central English modal auxiliary verbs are ''can'' (with ''could''), ''may'' (with ''might'')",
+   "verdict": "confirmed",
+   "note": "the quote pairs can with could, which is the past form Q21 needs"
+  },
+  {
+   "q": 22,
+   "answer": "There are fewer students today than yesterday.",
+   "source": "https://en.wikipedia.org/wiki/Fewer_versus_less",
+   "quote": "Linguistic prescriptivists usually say that ''fewer'' should only be used with plural countable nouns, and that ''less'' should be used only with uncountable nouns",
+   "verdict": "confirmed",
+   "note": "the quote states the fewer/less rule verbatim, which is exactly Q22"
+  },
+  {
+   "q": 23,
+   "answer": "melts",
+   "source": "https://en.wikipedia.org/wiki/English_conditional_sentences",
+   "quote": "conditional sentences are often classified under the headings '''zero conditional''', '''first conditional'''",
+   "verdict": "confirmed",
+   "note": "the quote names the zero conditional, the general-truth pattern Q23 uses"
+  },
+  {
+   "q": 24,
+   "answer": "One of my friends is a doctor.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'one of + plural': no article"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 15,
+   "field": "stem",
+   "was": "The news ___ shocking.",
+   "now": "The furniture in this room ___ very old.",
+   "source": "https://en.wikipedia.org/wiki/Mass_noun",
+   "quote": "a mass noun ... is a noun with the syntactic property that any part and quantity of it is treated as an undifferentiated unit",
+   "why": "same noun and same rule as set-5 Q17 ('The news is good.'), which batch 378 created. The bank keeps one news-agreement item and this one moves to another uncountable noun"
+  },
+  {
+   "q": 22,
+   "field": "option_text",
+   "was": "Let us go for a walk, ___? -> shall we",
+   "now": "Choose the correct sentence: -> There are fewer students today than yesterday.",
+   "source": "https://en.wikipedia.org/wiki/Fewer_versus_less",
+   "quote": "fewer should only be used with plural countable nouns, and ... less should be used only with uncountable nouns",
+   "why": "duplicate of set-5 Q3 (Let's go, ___? -> shall we): same tag, same structure. The scan missed it because the two stems share almost no words. Fewer/less was not covered anywhere in the bank"
+  },
+  {
+   "q": 6,
+   "field": "stem_as",
+   "was": "এইখন কাৰ কিতাপ?",
+   "now": "এইখন ___ কিতাপ?",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem was a full translation with the blank filled in"
+  },
+  {
+   "q": 7,
+   "field": "stem_as",
+   "was": "তেওঁ সেই ল'ৰাটো যাৰ পিতৃ এজন চিকিৎসক।",
+   "now": "তেওঁ সেই ল'ৰাটো ___ পিতৃ এজন চিকিৎসক।",
+   "source": null,
+   "quote": null,
+   "why": "same, and it printed যাৰ, which is the answer whose"
+  },
+  {
+   "q": 8,
+   "field": "stem_as",
+   "was": "তেওঁলোকে মেলত নিজকে আমোদ দিলে।",
+   "now": "তেওঁলোকে মেলত ___ আমোদ দিলে।",
+   "source": null,
+   "quote": null,
+   "why": "same, and it printed নিজকে, the answer themselves"
+  },
+  {
+   "q": 12,
+   "field": "stem_as",
+   "was": "তেওঁ মোৰ ওপৰত খং কৰিছে।",
+   "now": "তেওঁ মোলৈ খং কৰিছে: 'He is angry ___ me.'",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem had no blank, and the natural Assamese postposition (ওপৰত) would have cued the wrong word, so the gap sits in the quoted English sentence"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct and no item had two defensible answers. Two duplicates. Q15 tested the same news + singular-verb fact as set-5 Q17, which batch 378 created, so Q15 moved to another uncountable noun (furniture) and the bank keeps one news item. Q22 was a duplicate of set-5 Q3 - both 'Let's/Let us' with the tag shall we - and the scan missed it because the two stems share almost no words; it now tests fewer versus less, which was not covered anywhere in the bank. That is the second blind spot in the duplicate scan: same fact, completely different wording. Four Assamese stems were full translations with the blank filled in (Q6, Q7, Q8, Q12) and two of them printed the answer itself (যাৰ for whose, নিজকে for themselves); Q12's blank had to sit in the quoted English sentence because the natural Assamese postposition would have pointed at the wrong word. Keys sat at A5 B9 C9 D2 with a run of 2 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 16 of 25: English plurals for the tooth row, Interrogative word for whose, Relative pronoun for the possessive relative, Reflexive pronoun, both irregular-degree quotes from Degrees of comparison, Conjunction, Mass noun for furniture, Future perfect, Present continuous, English passive voice twice, English modal auxiliary verbs for can/could, Fewer versus less and English conditional sentences for the zero conditional. Nine have no article: the Gita, datum, freedom, swarm, between you and me, angry with, over, the reported imperative and one of."
+ },
+ "blind_full": {
+  "seed": 381,
+  "answered": 25,
+  "correct": 25
+ },
+ "pending_cross_file": [
+  {
+   "files": "set-2 Q13 / set-7 Q15",
+   "fact": "neither he/Ram nor his friends + present",
+   "note": "same structure and same nearer-subject trick, answers are/were; one should move in a later pass"
+  },
+  {
+   "files": "set-1 Q0 / set-9 Q0",
+   "fact": "honest + an",
+   "note": "same adjective and same silent-h point, man/girl; one should move in a later pass"
+  }
+ ]
+}

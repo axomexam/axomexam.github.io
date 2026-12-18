@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 380 (batches 1 to 380) |
+| Audited with a ledger | 381 (batches 1 to 381) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 102 files, 2,550 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 14,166 |
+| Left | 101 files, 2,525 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 14,191 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,444 |
-| Explanations improved | 12,023 |
+| Explanations improved | 12,048 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-8.json` (batch 381) |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-9.json` (batch 382) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,22 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 381, the scan is blind to same-fact-different-words
+
+`english/grammar/set-8.json`, strict mode: 0 wrong keys, 0 two-answer items, 2 duplicates (**both missed by the
+scan**), 16 of 25 quoted, blind read **25/25**.
+
+- The duplicate scan compares answer text and stem words. It therefore misses (a) the same fact at different
+  answer granularity (`is` vs `The news is good.`) and (b) the same fact in completely different words
+  ("Let's go, ___?" vs "Let us go for a walk, ___?"). Both set-8 duplicates were of this kind.
+  **For template families - tags, agreement, articles, degrees, plurals, collectives - scan by fact, not text.**
+- A preposition item has no natural Assamese gap when the Assamese postposition would cue the wrong word
+  (angry ___ me / ওপৰত). Put the gap in the quoted English sentence instead.
+- `Fewer versus less` exists and quotes the rule verbatim; `Swarm behaviour` is about the phenomenon and never
+  says a group of bees is a swarm; `English plurals` has rows for tooth and leaf but not datum.
+- Two cross-file duplicates are still open in already-audited files: set-2 Q13 vs set-7 Q15 (neither ... nor his
+  friends), set-1 Q0 vs set-9 Q0 (honest + an).
 
 ### Batch 380, a replacement item created a new duplicate
 
