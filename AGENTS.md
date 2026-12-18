@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 346 (batches 1 to 346) |
+| Audited with a ledger | 347 (batches 1 to 347) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 6 GK files, 150 questions |
-| Questions scanned | 13,316 |
-| Wrong answers fixed | 689, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,356 |
-| Explanations improved | 11,173 |
+| Left | 5 GK files, 125 questions |
+| Questions scanned | 13,341 |
+| Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,357 |
+| Explanations improved | 11,198 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-4.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-5.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,16 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 347, Har Dayal led the Ghadar Party but did not found it
+
+Q8 keyed Lala Har Dayal as founder of the Ghadar Party. The Ghadar movement page never names a founder; it lists
+Har Dayal among key participants and says he led the student outreach. The Sohan Singh Bhakna page calls Bhakna
+"the founding president of the Ghadar Party". No option was Bhakna, so Madan Lal Dhingra's option text became
+Sohan Singh Bhakna and the key moved. Har Dayal stays as a distractor. Everything else held, including the
+Navaratnas of Chandragupta II and Kalidasa's Shakuntala.
+
+Lesson: "founded by" is a strong verb. Check for the exact word before keying a founder.
 
 ### Batch 346, Belgaum not Poona
 

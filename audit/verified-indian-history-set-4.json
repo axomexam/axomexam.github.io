@@ -1,0 +1,180 @@
+{
+ "batch": 347,
+ "file": "data/mock-test/gk/indian-history/set-4.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Mixed Indian history, strict pass over all 25. No wrong keys, one question needed a new keyed fact. Q8 asked who founded the Ghadar Party and keyed Lala Har Dayal, but no page says he founded it: the Ghadar movement page lists him among key participants and says he led the student outreach, and the Sohan Singh Bhakna page calls Bhakna the founding president. Q8 now asks for the founding president and the option Madan Lal Dhingra was replaced with Sohan Singh Bhakna, since the correct answer was not among the four options.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Faxian",
+   "quote": "Faxian's visit to India occurred during the reign of [[Chandragupta II]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Plassey",
+   "quote": "{{flagicon image|Bengal subah flag (Nautical).svg}} '''[[Siraj ud-Daulah]]'''",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/A%C5%9Bvagho%E1%B9%A3a",
+   "quote": "It seems probable that he was the contemporary and spiritual adviser of [[Kanishka]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+   "quote": "Bronze Age civilisation in South Asia",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
+   "quote": "It was commissioned in 1631 by the fifth [[Mughal Empire|Mughal emperor]], [[Shah Jahan]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi",
+   "quote": "| order            = 1st | office           = Chief Minister of Assam | term_start       = 11 February 1946",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Megasthenes",
+   "quote": "Megasthenes was then an ambassador for Seleucid king [[Seleucus I Nicator]] and to the court of the Mauryan Emperor [[Chandragupta Maurya]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Bimbisara",
+   "quote": "Bimbisara's first capital was at ''Girivraja'' (identified with [[Rajgir|Rajagriha]]).",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Sohan_Singh_Bhakna",
+   "quote": "was an Indian revolutionary, the founding president of the [[Ghadar Party]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Iron_pillar_of_Delhi",
+   "quote": "that was constructed by [[Chandragupta II]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Treaty_of_Yandabo",
+   "quote": "Cede to the British [[Assam]], [[Manipur]], [[Rakhine State|Rakhine]] (Arakan)",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Lothal",
+   "quote": "clearly indicating that sea water once filled the structure and it was definitely a dockyard",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Permanent_Settlement",
+   "quote": "It was concluded in 1793 by the [[Cornwallis in India|Company administration]] headed by [[Charles Cornwallis, 1st Marquess Cornwallis|Charles, Earl Cornwallis]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Surat_Split",
+   "quote": "The '''Surat Split''' was the splitting of the (INC) [[Indian National Congress]] into two groups - the Early Nationalists aka Moderates and Radicals aka Extremists - at the Surat session in 1907.",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Non-cooperation_movement_%281919%E2%80%931922%29",
+   "quote": "\"suddenly\" on 4 February 1922 after the [[Chauri Chaura incident]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Rigveda",
+   "quote": "The ''Rigveda'' is the oldest known [[Vedic Sanskrit]] text.",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Quit_India_Movement",
+   "quote": "The '''Quit India Movement''' was a political campaign launched at the Bombay session of the [[All India Congress Committee]] by [[Mahatma Gandhi]] on 8 August 1942",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq",
+   "quote": "In 1327, Tughluq ordered to move his capital from Delhi to [[Daulatabad Fort|Daulatabad]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Firuz_Shah_Tughlaq",
+   "quote": "has been regarded as a great builder with the creation of [[Firozpur]], [[Hisar (city)|Hisar]] and [[Fatehabad, Haryana|Fatehabad]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Charles_Canning%2C_1st_Earl_Canning",
+   "quote": "was a British politician and [[Governor-General of India]] during the [[Indian Rebellion of 1857]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Gayatri_Mantra",
+   "quote": "is a sacred [[mantra]] from the ''Ṛig [[Veda]]'' ([[Mandala 3]].62.10)",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Kunwar_Singh",
+   "quote": "was a chief organiser of the [[Indian Rebellion of 1857]] from the [[Bhojpuri region|Bhojpur]] region of Bihar",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Vijayanagara_Empire",
+   "quote": "It was established in 1336 by the brothers [[Harihara I]] and [[Bukka Raya I]] of the [[Sangama dynasty]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Lachit_Borphukan",
+   "quote": "the victory in the naval [[Battle of Saraighat]] (1671) that thwarted an invasion by the vastly superior [[Army of the Mughal Empire|Mughal Forces]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Chandragupta_II",
+   "quote": "his court is said to have hosted a group of nine scholars known as the [[Navaratnas]] (nine gems)",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 8,
+   "was": "'The Ghadar Party (1913) was founded by whom?', keyed Lala Har Dayal",
+   "now": "'Who was the founding president of the Ghadar Party, founded in 1913 at San Francisco?', keyed Sohan Singh Bhakna",
+   "source": "https://en.wikipedia.org/wiki/Sohan_Singh_Bhakna",
+   "quote": "was an Indian revolutionary, the founding president of the Ghadar Party",
+   "why": "no page says Har Dayal founded the party; the Ghadar movement page lists him among key participants, while Bhakna is the founding president, so one option text was replaced"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}
