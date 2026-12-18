@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 331 (batches 1 to 331) |
+| Audited with a ledger | 332 (batches 1 to 332) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 21 GK files, 525 questions |
-| Questions scanned | 12,941 |
+| Left | 20 GK files, 500 questions |
+| Questions scanned | 12,966 |
 | Wrong answers fixed | 682, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,281 |
-| Explanations improved | 10,798 |
+| Explanations improved | 10,823 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-8.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-9.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 332, two maxima on one page
+
+Q2 asked for the Rajya Sabha's "maximum strength" while the page prints both 250 (total allowed capacity
+under Article 80) and 245 (current seating capacity after the Jammu and Kashmir Reorganisation Act). The
+key 250 was defensible, but the stem was not: it now names Article 80. Q14 had certiorari described with
+prohibition's wording - "transfer a case to a higher court" is what the Writ page says about prohibition,
+while certiorari sends the record up for review - so the stem now uses the certiorari sentence. Q10's
+explanation said "in consultation with the Chief Justice" where the page describes the collegium.
+
+Lesson: when a page carries two numbers for the same-sounding quantity, the stem must name the clause
+(Article 80 here), otherwise the question is a coin toss between two sourced answers.
 
 ### Batch 331, a ceiling that dropped by two seats
 
