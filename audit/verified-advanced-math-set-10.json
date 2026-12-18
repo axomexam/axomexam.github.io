@@ -1,0 +1,450 @@
+{
+ "batch": 403,
+ "file": "data/mock-test/math/advanced-math/set-10.json",
+ "subject": "Advanced Mathematics (Set 10, coordinate geometry, logarithms, calculus)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 5,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "5",
+   "source": "https://en.wikipedia.org/wiki/Euclidean_distance",
+   "quote": "Using the Pythagorean theorem to compute two-dimensional Euclidean distance",
+   "verdict": "confirmed",
+   "note": "the distance formula is the Pythagorean theorem on the coordinate differences"
+  },
+  {
+   "q": 1,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Slope",
+   "quote": "m = dy/dx = (y2 - y1)/(x2 - x1), the change in the y coordinate divided by the corresponding change in the x coordinate",
+   "verdict": "confirmed",
+   "note": "the slope is the stated difference quotient"
+  },
+  {
+   "q": 2,
+   "answer": "(4, 6)",
+   "source": "https://en.wikipedia.org/wiki/Midpoint",
+   "quote": "Point on a line segment which is equidistant from both endpoints",
+   "verdict": "confirmed",
+   "note": "the midpoint is the point equidistant from both ends"
+  },
+  {
+   "q": 3,
+   "answer": "y = 0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Cartesian coordinate system names the axes but states no equation for the x-axis"
+  },
+  {
+   "q": 4,
+   "answer": "5",
+   "source": "https://en.wikipedia.org/wiki/Euclidean_distance",
+   "quote": "Length of a line segment, computed with the Pythagorean theorem",
+   "verdict": "confirmed",
+   "note": "the same formula written for a point and the origin"
+  },
+  {
+   "q": 5,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Slope",
+   "quote": "m = dy/dx = (y2 - y1)/(x2 - x1)",
+   "verdict": "confirmed",
+   "note": "the slope is the coefficient of x in y = mx + c"
+  },
+  {
+   "q": 6,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Logarithm",
+   "quote": "log10 1000 is 3, because 1000 is 10 to the 3rd power",
+   "verdict": "confirmed",
+   "note": "a logarithm is the power, so log10 100 is the power that gives 100"
+  },
+  {
+   "q": 7,
+   "answer": "3",
+   "source": "https://en.wikipedia.org/wiki/Logarithm",
+   "quote": "log10 1000 is 3, because 1000 is 10 to the 3rd power",
+   "verdict": "confirmed",
+   "note": "the same definition with base 2"
+  },
+  {
+   "q": 8,
+   "answer": "2x",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states the power rule for x squared"
+  },
+  {
+   "q": 9,
+   "answer": "cos x",
+   "source": "https://en.wikipedia.org/wiki/Differentiation_rules",
+   "quote": "d/dx sin x = cos x",
+   "verdict": "confirmed",
+   "note": "the rule is stated in the differentiation rules table"
+  },
+  {
+   "q": 10,
+   "answer": "x²/2 + C",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Antiderivative has no captured sentence giving the integral of x"
+  },
+  {
+   "q": 11,
+   "answer": "x + C",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the integral of a constant"
+  },
+  {
+   "q": 12,
+   "answer": "2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Limit (mathematics) defines the idea but states no value for this quotient"
+  },
+  {
+   "q": 13,
+   "answer": "eˣ",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states that e^x is its own derivative"
+  },
+  {
+   "q": 14,
+   "answer": "log(ab)",
+   "source": "https://en.wikipedia.org/wiki/Logarithm",
+   "quote": "log_b(xy) = log_b x + log_b y",
+   "verdict": "confirmed",
+   "note": "the product rule is stated as an equation"
+  },
+  {
+   "q": 15,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states log 1 = 0"
+  },
+  {
+   "q": 16,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states the derivative of a constant"
+  },
+  {
+   "q": 17,
+   "answer": "3/2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence evaluates a definite integral of x"
+  },
+  {
+   "q": 18,
+   "answer": "−2/3",
+   "source": "https://en.wikipedia.org/wiki/Slope",
+   "quote": "m = dy/dx = (y2 - y1)/(x2 - x1)",
+   "verdict": "confirmed",
+   "note": "solving for y puts the line in the form whose x coefficient is the slope"
+  },
+  {
+   "q": 19,
+   "answer": "6",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the area of this triangle"
+  },
+  {
+   "q": 20,
+   "answer": "1/x",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states the derivative of the natural logarithm"
+  },
+  {
+   "q": 21,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states log_a 1 = 0"
+  },
+  {
+   "q": 22,
+   "answer": "y = 2x + 3",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence builds a line from its slope and intercept"
+  },
+  {
+   "q": 23,
+   "answer": "sin x + C",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the integral of cosine"
+  },
+  {
+   "q": 24,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence evaluates the limit of 1/x"
+  }
+ ],
+ "verification_note": "Every key was computed: dist((0,0),(3,4)) = 5, slope = 4/2 = 2, midpoint = (4, 6), dist = 5, slope of y = 2x + 3 is 2, log10 100 = 2, log2 8 = 3, d/dx x^2 = 2x, d/dx sin x = cos x, integral of x = x^2/2 + C, integral of 1 = x + C, the limit of (x^2 - 1)/(x - 1) is 2, d/dx e^x = e^x, log a + log b = log(ab), log 1 = 0, derivative of a constant is 0, definite integral 2 - 1/2 = 3/2, slope of 2x + 3y = 6 is -2/3, area 6, d/dx ln x = 1/x, log_a 1 = 0, y = 2x + 3, integral of cos x = sin x + C, limit of 1/x is 0. Numeric options compared as values: no duplicate.",
+ "corrected": [
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text y = 0 unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2 unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 3 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text cos x unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text x + C unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text e^x unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 0 unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 3/2 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 6 unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 0 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text sin x + C unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text log(ab) unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 0 unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text -2/3 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1/x unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text y = 2x + 3 unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 0 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "four equations with no Assamese",
+   "now": "each carries a gloss such as y = 0 (x-অক্ষৰ সমীকৰণ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "four expressions with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "four expressions with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  },
+  {
+   "q": 11,
+   "field": "option_as",
+   "was": "four expressions with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_3_untranslated fired"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "four expressions with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "four log expressions with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "four expressions with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "four values with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_2_untranslated fired"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "four lines with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_2_untranslated fired"
+  }
+ ],
+ "deep_check": {
+  "summary": "Coordinate geometry, logarithms and first calculus. All 25 keys are correct. All 25 explanations were the formula alone and were rewritten in two sentences each, because a single Assamese sentence kept falling below the length bar. This is the third file in a row with every key on A - A25 B0 C0 D0, run 25 - so 18 questions moved, the DP minimum, to reach A7 B6 C6 D6 with a run of 1. Nine option sets of symbolic answers needed an Assamese gloss. Sourcing is 10 of 25: the Slope, Logarithm, Midpoint, Euclidean distance and Differentiation rules articles state the rules used here."
+ },
+ "blind_full": {
+  "seed": 403,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

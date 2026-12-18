@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 401 ledgers (batch numbers 1 to 402, **383 was never used**) |
+| Audited with a ledger | 402 ledgers (batch numbers 1 to 403, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 81 files, 2,025 questions — `math/` in progress (advanced-math sets 1-9 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,691 |
+| Left | 80 files, 2,000 questions — `math/` in progress (advanced-math sets 1-10 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,716 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,462 (math sets 5 and 7 each had an option that duplicated the keyed value) |
-| Explanations improved | 12,505 |
+| Explanations improved | 12,530 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-10.json` (batch 403) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-1.json` (batch 404) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 403, two sentences for Assamese, and nine glosses
+
+`math/advanced-math/set-10.json` (coordinate geometry, logs, first calculus), deep mode: **0 wrong keys**, 25
+explanations rewritten, **9 option glosses**, **18 questions repositioned**, **10 of 25 sourced**, blind read **25/25**.
+
+- **Assamese length: write two sentences, not one.** A single Assamese sentence kept landing at 85-99 characters while
+  the English was 110-130, and patching string by string failed four times in this batch. Two sentences - reason first,
+  contrast second - clear the bar by content. This is now the standard shape.
+- **Third file in a row with every key on A** (`A25 B0 C0 D0`, run 25). 401, 402, 403 all identical. Eighteen DP moves.
+- **Nine symbolic option sets** (`y = 0`, `2x`, `cos x`, `x + C`, `eˣ`, `log(ab)`, `1/x`, `logₐ 1`, four lines) had no
+  Assamese at all - the largest gloss count of the run. Every equation option needs a gloss; the gate catches it.
 
 ### Batch 402, all twenty-five keys on A again, and the table saved the sourcing
 

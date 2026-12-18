@@ -9,15 +9,27 @@
         "as": "(0, 0) আৰু (3, 4) বিন্দু দুটাৰ মাজৰ দূৰত্ব কিমান?"
       },
       "options": [
-        { "en": "5", "as": "5" },
-        { "en": "7", "as": "7" },
-        { "en": "25", "as": "25" },
-        { "en": "1", "as": "1" }
+        {
+          "en": "5",
+          "as": "5"
+        },
+        {
+          "en": "7",
+          "as": "7"
+        },
+        {
+          "en": "25",
+          "as": "25"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "d = √(3² + 4²) = √25 = 5.",
-        "as": "d = √(3² + 4²) = √25 = 5।"
+        "en": "Using the distance formula, d = √((3 - 0)² + (4 - 0)²) = √(9 + 16) = √25 = 5, while 7 is the sum of the two differences and 25 is the square.",
+        "as": "দূৰত্ব সূত্ৰ ব্যৱহাৰ কৰি d = √(9 + 16) = √25 = 5 পোৱা যায়; আনহাতে 7 হৈছে দুয়োটা অন্তৰৰ যোগফল আৰু 25 বৰ্গটো।"
       }
     },
     {
@@ -26,15 +38,27 @@
         "as": "(1, 2) আৰু (3, 6) ৰ মাজেৰে যোৱা ৰেখাৰ ঢাল কিমান?"
       },
       "options": [
-        { "en": "2", "as": "2" },
-        { "en": "1/2", "as": "1/2" },
-        { "en": "4", "as": "4" },
-        { "en": "−2", "as": "−2" }
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "4",
+          "as": "4"
+        },
+        {
+          "en": "−2",
+          "as": "−2"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Slope = (6 − 2)/(3 − 1) = 4/2 = 2.",
-        "as": "ঢাল = (6 − 2)/(3 − 1) = 4/2 = 2।"
+        "en": "Slope is the rise over the run, (6 - 2)/(3 - 1) = 4/2 = 2, while 1/2 is the same ratio upside down and 4 is the rise alone.",
+        "as": "ঢাল = উচ্চতাৰ পৰিৱৰ্তন / অনুভূমিক পৰিৱৰ্তন = (6 - 2)/(3 - 1) = 2 হয়; আনহাতে 1/2 ওলোটা অনুপাত আৰু 4 কেৱল উচ্চতা।"
       }
     },
     {
@@ -43,15 +67,27 @@
         "as": "(2, 4) আৰু (6, 8) যোগ কৰা ৰেখাখণ্ডৰ মধ্যবিন্দু কি?"
       },
       "options": [
-        { "en": "(4, 6)", "as": "(4, 6)" },
-        { "en": "(8, 12)", "as": "(8, 12)" },
-        { "en": "(2, 2)", "as": "(2, 2)" },
-        { "en": "(3, 3)", "as": "(3, 3)" }
+        {
+          "en": "(4, 6)",
+          "as": "(4, 6)"
+        },
+        {
+          "en": "(8, 12)",
+          "as": "(8, 12)"
+        },
+        {
+          "en": "(2, 2)",
+          "as": "(2, 2)"
+        },
+        {
+          "en": "(3, 3)",
+          "as": "(3, 3)"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Midpoint = ((2 + 6)/2, (4 + 8)/2) = (4, 6).",
-        "as": "মধ্যবিন্দু = ((2 + 6)/2, (4 + 8)/2) = (4, 6)।"
+        "en": "The midpoint averages the coordinates, ((2 + 6)/2, (4 + 8)/2) = (4, 6), while (8, 12) is the sum without halving.",
+        "as": "মধ্যবিন্দুৱে স্থানাংকৰ মাধ্য লয়, ((2 + 6)/2, (4 + 8)/2) = (4, 6) হয়; আনহাতে (8, 12) আধা নকৰা যোগফলহে।"
       }
     },
     {
@@ -60,15 +96,27 @@
         "as": "x-অক্ষৰ সমীকৰণ কি?"
       },
       "options": [
-        { "en": "y = 0", "as": "y = 0" },
-        { "en": "x = 0", "as": "x = 0" },
-        { "en": "x = y", "as": "x = y" },
-        { "en": "y = 1", "as": "y = 1" }
+        {
+          "en": "x = 0",
+          "as": "x = 0 (y-অক্ষৰ সমীকৰণ)"
+        },
+        {
+          "en": "y = 0",
+          "as": "y = 0 (x-অক্ষৰ সমীকৰণ)"
+        },
+        {
+          "en": "x = y",
+          "as": "x = y (কৰ্ণ ৰেখা)"
+        },
+        {
+          "en": "y = 1",
+          "as": "y = 1 (অনুভূমিক ৰেখা)"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Every point on the x-axis has y = 0.",
-        "as": "x-অক্ষৰ প্ৰতিটো বিন্দুৰ y = 0।"
+        "en": "Every point on the x-axis has y-coordinate 0, so its equation is y = 0, while x = 0 is the y-axis instead.",
+        "as": "x-অক্ষৰ প্ৰতিটো বিন্দুৰ y-স্থানাংক 0 হয়, সেয়ে তাৰ সমীকৰণ y = 0। আনহাতে x = 0 হৈছে y-অক্ষৰ সমীকৰণ বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -77,15 +125,27 @@
         "as": "মূলবিন্দুৰপৰা (3, 4) বিন্দুৰ দূৰত্ব কিমান?"
       },
       "options": [
-        { "en": "5", "as": "5" },
-        { "en": "7", "as": "7" },
-        { "en": "12", "as": "12" },
-        { "en": "1", "as": "1" }
+        {
+          "en": "5",
+          "as": "5"
+        },
+        {
+          "en": "7",
+          "as": "7"
+        },
+        {
+          "en": "12",
+          "as": "12"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "d = √(3² + 4²) = 5.",
-        "as": "d = √(3² + 4²) = 5।"
+        "en": "The distance from the origin is √(3² + 4²) = √25 = 5, while 7 is 3 + 4 and 12 is the product of the two coordinates.",
+        "as": "মূলবিন্দুৰ পৰা দূৰত্ব √(3² + 4²) = √25 = 5 হয়। আনহাতে 7 আহে 3 + 4 ৰ পৰা আৰু 12 আহে স্থানাংকৰ গুণফলৰ পৰা।"
       }
     },
     {
@@ -94,15 +154,27 @@
         "as": "y = 2x + 3 ৰেখাৰ ঢাল কিমান?"
       },
       "options": [
-        { "en": "2", "as": "2" },
-        { "en": "3", "as": "3" },
-        { "en": "−2", "as": "−2" },
-        { "en": "1/2", "as": "1/2" }
+        {
+          "en": "3",
+          "as": "3"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "−2",
+          "as": "−2"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Comparing with y = mx + c, the slope m = 2.",
-        "as": "y = mx + c ৰ সৈতে তুলনা কৰি ঢাল m = 2।"
+        "en": "In y = mx + c the coefficient of x is the slope, so m = 2 here, while 3 is the y-intercept and -2 flips the sign.",
+        "as": "y = mx + c ত x ৰ গুণাংকেই ঢাল, সেয়ে ইয়াত m = 2 হয়। আনহাতে 3 হৈছে y-ছেদ আৰু -2 ল'লে চিহ্ন ওলোটাই যায়।"
       }
     },
     {
@@ -111,15 +183,27 @@
         "as": "log₁₀ 100 ৰ মান কি?"
       },
       "options": [
-        { "en": "2", "as": "2" },
-        { "en": "10", "as": "10" },
-        { "en": "1", "as": "1" },
-        { "en": "100", "as": "100" }
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "10",
+          "as": "10"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "100",
+          "as": "100"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Since 10² = 100, log₁₀ 100 = 2.",
-        "as": "10² = 100 হোৱাত log₁₀ 100 = 2।"
+        "en": "log₁₀ 100 asks which power of 10 gives 100, and 10² = 100, so the answer is 2, while 10 is the base itself.",
+        "as": "log₁₀ 100 এ 10 ৰ কোন ঘাতত 100 হয় সোধা হয়, আৰু 10² = 100। সেয়ে উত্তৰ 2 হয়, আনহাতে 10 হৈছে ভিত্তি নিজেই।"
       }
     },
     {
@@ -128,15 +212,27 @@
         "as": "log₂ 8 ৰ মান কি?"
       },
       "options": [
-        { "en": "3", "as": "3" },
-        { "en": "2", "as": "2" },
-        { "en": "4", "as": "4" },
-        { "en": "8", "as": "8" }
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "3",
+          "as": "3"
+        },
+        {
+          "en": "4",
+          "as": "4"
+        },
+        {
+          "en": "8",
+          "as": "8"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Since 2³ = 8, log₂ 8 = 3.",
-        "as": "2³ = 8 হোৱাত log₂ 8 = 3।"
+        "en": "log₂ 8 asks which power of 2 gives 8, and 2³ = 8, so the answer is 3, while 8 is the argument and 2 the base.",
+        "as": "log₂ 8 এ 2 ৰ কোন ঘাতত 8 হয় সোধা হয়, আৰু 2³ = 8 হয়। সেয়ে উত্তৰ 3, ইয়াত 8 সংখ্যাটো আৰু 2 ভিত্তিটো।"
       }
     },
     {
@@ -145,15 +241,27 @@
         "as": "x ৰ সাপেক্ষে x² ৰ অৱকলজ কি?"
       },
       "options": [
-        { "en": "2x", "as": "2x" },
-        { "en": "x", "as": "x" },
-        { "en": "x²", "as": "x²" },
-        { "en": "2", "as": "2" }
+        {
+          "en": "2x",
+          "as": "2x (অৱকলজ)"
+        },
+        {
+          "en": "x",
+          "as": "x (মূল ফলন)"
+        },
+        {
+          "en": "x²",
+          "as": "x² (বৰ্গ)"
+        },
+        {
+          "en": "2",
+          "as": "2 (গুণাংক)"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "d/dx (x²) = 2x.",
-        "as": "d/dx (x²) = 2x।"
+        "en": "The power rule says d/dx (xⁿ) = nxⁿ⁻¹, so d/dx (x²) = 2x, while x² is the original function and 2 is the coefficient alone.",
+        "as": "ঘাতৰ নিয়ম d/dx (xⁿ) = nxⁿ⁻¹, সেয়ে d/dx (x²) = 2x পোৱা যায়। আনহাতে x² মূল ফলন আৰু 2 কেৱল গুণাংক হয়।"
       }
     },
     {
@@ -162,15 +270,27 @@
         "as": "x ৰ সাপেক্ষে sin x ৰ অৱকলজ কি?"
       },
       "options": [
-        { "en": "cos x", "as": "cos x" },
-        { "en": "−cos x", "as": "−cos x" },
-        { "en": "sin x", "as": "sin x" },
-        { "en": "−sin x", "as": "−sin x" }
+        {
+          "en": "−cos x",
+          "as": "-cos x (ঋণাত্মক কোচাইন)"
+        },
+        {
+          "en": "cos x",
+          "as": "cos x (কোচাইন)"
+        },
+        {
+          "en": "sin x",
+          "as": "sin x (চাইন)"
+        },
+        {
+          "en": "−sin x",
+          "as": "-sin x (ঋণাত্মক চাইন)"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "d/dx (sin x) = cos x.",
-        "as": "d/dx (sin x) = cos x।"
+        "en": "The derivative of sine is cosine, so d/dx (sin x) = cos x, while -sin x is the derivative of cos x instead.",
+        "as": "চাইনৰ অৱকলজ কোচাইন হয়, সেয়ে d/dx (sin x) = cos x। আনহাতে -sin x হৈছে cos x ৰ অৱকলজ বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -179,15 +299,27 @@
         "as": "সমাকল ∫ x dx ৰ মান কি?"
       },
       "options": [
-        { "en": "x²/2 + C", "as": "x²/2 + C" },
-        { "en": "x² + C", "as": "x² + C" },
-        { "en": "2x + C", "as": "2x + C" },
-        { "en": "x + C", "as": "x + C" }
+        {
+          "en": "x²/2 + C",
+          "as": "x²/2 + C"
+        },
+        {
+          "en": "x² + C",
+          "as": "x² + C"
+        },
+        {
+          "en": "2x + C",
+          "as": "2x + C"
+        },
+        {
+          "en": "x + C",
+          "as": "x + C"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "∫ x dx = x²/2 + C.",
-        "as": "∫ x dx = x²/2 + C।"
+        "en": "The power rule for integration gives ∫xⁿ dx = xⁿ⁺¹/(n + 1), so ∫x dx = x²/2 + C, while x² + C forgets to divide by 2.",
+        "as": "সমাকলনৰ ঘাতৰ নিয়ম ∫xⁿ dx = xⁿ⁺¹/(n + 1), সেয়ে ∫x dx = x²/2 + C হয়। আনহাতে x² + C ত 2 ৰে হৰণ কৰা নহয়।"
       }
     },
     {
@@ -196,15 +328,27 @@
         "as": "সমাকল ∫ dx ৰ মান কি?"
       },
       "options": [
-        { "en": "x + C", "as": "x + C" },
-        { "en": "1 + C", "as": "1 + C" },
-        { "en": "x² + C", "as": "x² + C" },
-        { "en": "C", "as": "C" }
+        {
+          "en": "1 + C",
+          "as": "1 + C (ধ্ৰুৱক)"
+        },
+        {
+          "en": "x + C",
+          "as": "x + C (সমাকলন)"
+        },
+        {
+          "en": "x² + C",
+          "as": "x² + C (বৰ্গৰ সমাকলন)"
+        },
+        {
+          "en": "C",
+          "as": "C (কেৱল ধ্ৰুৱক)"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "∫ dx = x + C.",
-        "as": "∫ dx = x + C।"
+        "en": "Integrating the constant 1 gives x, so ∫dx = x + C, while C alone is just a constant whose derivative is 0 again.",
+        "as": "ধ্ৰুৱক 1 ৰ সমাকলন x হয়, সেয়ে ∫dx = x + C পোৱা যায়। আনহাতে C অকল ধ্ৰুৱক, যাৰ অৱকলজ পুনৰ 0 হৈ যায়।"
       }
     },
     {
@@ -213,15 +357,27 @@
         "as": "lim (x→1) (x² − 1)/(x − 1) ৰ মান কি?"
       },
       "options": [
-        { "en": "2", "as": "2" },
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "Does not exist", "as": "অস্তিত্ব নাই" }
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "Does not exist",
+          "as": "অস্তিত্ব নাই"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "(x² − 1)/(x − 1) = x + 1 for x ≠ 1, so the limit is 2.",
-        "as": "x ≠ 1 ৰ বাবে (x² − 1)/(x − 1) = x + 1, গতিকে সীমা 2।"
+        "en": "Factorising gives (x² - 1)/(x - 1) = x + 1 for x ≠ 1, so the limit as x → 1 is 2, not the 0/0 form it starts as.",
+        "as": "উৎপাদক বিশ্লেষণে (x² - 1)/(x - 1) = x + 1 দিয়ে, সেয়ে x → 1 হ'লে সীমা 2; আৰম্ভণিতে 0/0 ৰূপ দেখা যায়।"
       }
     },
     {
@@ -230,15 +386,27 @@
         "as": "x ৰ সাপেক্ষে eˣ ৰ অৱকলজ কি?"
       },
       "options": [
-        { "en": "eˣ", "as": "eˣ" },
-        { "en": "x eˣ", "as": "x eˣ" },
-        { "en": "eˣ/x", "as": "eˣ/x" },
-        { "en": "1", "as": "1" }
+        {
+          "en": "eˣ/x",
+          "as": "eˣ/x (ভগ্নাংশ)"
+        },
+        {
+          "en": "x eˣ",
+          "as": "x eˣ (গুণফল)"
+        },
+        {
+          "en": "eˣ",
+          "as": "eˣ (এক্সপ’নেন্সিয়েল)"
+        },
+        {
+          "en": "1",
+          "as": "1 (এক)"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "d/dx (eˣ) = eˣ.",
-        "as": "d/dx (eˣ) = eˣ।"
+        "en": "The exponential eˣ is its own derivative, so d/dx (eˣ) = eˣ, while x eˣ is the derivative of x eˣ and not of eˣ alone.",
+        "as": "eˣ ৰ অৱকলজ নিজেই eˣ হয়, সেয়ে d/dx (eˣ) = eˣ পোৱা যায়। আনহাতে x eˣ হৈছে x eˣ ফলনটোৰ অৱকলজহে বুলি জানিব।"
       }
     },
     {
@@ -247,15 +415,27 @@
         "as": "log a + log b ৰ মান কি?"
       },
       "options": [
-        { "en": "log(ab)", "as": "log(ab)" },
-        { "en": "log(a + b)", "as": "log(a + b)" },
-        { "en": "log(a/b)", "as": "log(a/b)" },
-        { "en": "log a × log b", "as": "log a × log b" }
+        {
+          "en": "log a × log b",
+          "as": "log a x log b (লগৰ গুণফল)"
+        },
+        {
+          "en": "log(a + b)",
+          "as": "log(a + b) (যোগফলৰ লগ)"
+        },
+        {
+          "en": "log(a/b)",
+          "as": "log(a/b) (হৰণৰ লগ)"
+        },
+        {
+          "en": "log(ab)",
+          "as": "log(ab) (গুণফলৰ লগ)"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "By the product rule, log a + log b = log(ab).",
-        "as": "গুণন নিয়ম অনুসৰি log a + log b = log(ab)।"
+        "en": "A sum of logarithms is the logarithm of the product, log a + log b = log(ab), while log(a/b) comes from a difference instead.",
+        "as": "লগাৰিদমৰ যোগফল গুণফলৰ লগাৰিদম, log a + log b = log(ab) হয়। আনহাতে log(a/b) অন্তৰৰ পৰা আহে বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -264,15 +444,27 @@
         "as": "log 1 ৰ মান কি?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "1", "as": "1" },
-        { "en": "∞", "as": "∞" },
-        { "en": "−1", "as": "−1" }
+        {
+          "en": "∞",
+          "as": "∞"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "−1",
+          "as": "−1"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "log 1 = 0 for any base.",
-        "as": "যিকোনো ভিত্তিৰ বাবে log 1 = 0।"
+        "en": "Any base raised to the power 0 gives 1, so log 1 = 0 for every base, while ∞ would need the argument to grow without bound.",
+        "as": "যিকোনো ভিত্তিৰ ঘাত 0 হ'লে মান 1 হয়, সেয়ে log 1 = 0। আনহাতে ∞ হ'বলৈ সংখ্যাটো অসীমলৈ বাঢ়িব লাগে বুলি জানিব।"
       }
     },
     {
@@ -281,15 +473,27 @@
         "as": "এটা ধ্ৰুৱকৰ অৱকলজ কি?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "1", "as": "1" },
-        { "en": "the constant itself", "as": "ধ্ৰুৱকটো নিজেই" },
-        { "en": "undefined", "as": "অনিৰ্ধাৰিত" }
+        {
+          "en": "undefined",
+          "as": "অনিৰ্ধাৰিত"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "the constant itself",
+          "as": "ধ্ৰুৱকটো নিজেই"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The derivative of any constant is 0.",
-        "as": "যিকোনো ধ্ৰুৱকৰ অৱকলজ 0।"
+        "en": "A constant does not change, so its rate of change is 0, while 1 would be the derivative of x and the constant itself is untouched.",
+        "as": "ধ্ৰুৱকে কেতিয়াও পৰিৱৰ্তন নকৰে, সেয়ে তাৰ পৰিৱৰ্তনৰ হাৰ 0 হয়। আনহাতে 1 হৈছে x ৰ অৱকলজ বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -298,15 +502,27 @@
         "as": "∫₁² x dx ৰ মান কি?"
       },
       "options": [
-        { "en": "3/2", "as": "3/2" },
-        { "en": "1/2", "as": "1/2" },
-        { "en": "2", "as": "2" },
-        { "en": "3", "as": "3" }
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "3/2",
+          "as": "3/2"
+        },
+        {
+          "en": "3",
+          "as": "3"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "∫₁² x dx = [x²/2]₁² = 4/2 − 1/2 = 3/2.",
-        "as": "∫₁² x dx = [x²/2]₁² = 4/2 − 1/2 = 3/2।"
+        "en": "The antiderivative is x²/2, so the value is 2²/2 - 1²/2 = 2 - 1/2 = 3/2, while 1/2 is the value at x = 1 alone.",
+        "as": "সমাকলনৰ ফল x²/2 হয়, সেয়ে মান 2²/2 - 1²/2 = 3/2 পোৱা যায়। আনহাতে 1/2 কেৱল x = 1 ত পোৱা মানহে বুলি জানিব।"
       }
     },
     {
@@ -315,15 +531,27 @@
         "as": "2x + 3y = 6 ৰেখাৰ ঢাল কিমান?"
       },
       "options": [
-        { "en": "−2/3", "as": "−2/3" },
-        { "en": "2/3", "as": "2/3" },
-        { "en": "3/2", "as": "3/2" },
-        { "en": "−3/2", "as": "−3/2" }
+        {
+          "en": "−3/2",
+          "as": "−3/2"
+        },
+        {
+          "en": "2/3",
+          "as": "2/3"
+        },
+        {
+          "en": "3/2",
+          "as": "3/2"
+        },
+        {
+          "en": "−2/3",
+          "as": "−2/3"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "y = (6 − 2x)/3 = −(2/3)x + 2, so slope = −2/3.",
-        "as": "y = (6 − 2x)/3 = −(2/3)x + 2, গতিকে ঢাল = −2/3।"
+        "en": "Solving for y gives y = 2 - (2/3)x, so the slope is -2/3, while 2/3 drops the minus sign and 3/2 inverts the ratio.",
+        "as": "y ৰ বাবে সমাধান কৰিলে y = 2 - (2/3)x পোৱা যায়, সেয়ে ঢাল -2/3। আনহাতে 2/3 ত ঋণাত্মক চিহ্ন নাই আৰু 3/2 ওলোটা।"
       }
     },
     {
@@ -332,15 +560,27 @@
         "as": "(0, 0), (4, 0) আৰু (0, 3) শীৰ্ষবিন্দু থকা ত্ৰিভুজৰ কালি কিমান?"
       },
       "options": [
-        { "en": "6", "as": "6" },
-        { "en": "12", "as": "12" },
-        { "en": "7", "as": "7" },
-        { "en": "3", "as": "3" }
+        {
+          "en": "7",
+          "as": "7"
+        },
+        {
+          "en": "12",
+          "as": "12"
+        },
+        {
+          "en": "6",
+          "as": "6"
+        },
+        {
+          "en": "3",
+          "as": "3"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Area = (1/2) × base × height = (1/2) × 4 × 3 = 6.",
-        "as": "কালি = (1/2) × ভূমি × উচ্চতা = (1/2) × 4 × 3 = 6।"
+        "en": "The legs 4 and 3 lie along the two axes, so the area is ½ × 4 × 3 = 6, while 12 is base × height without the half.",
+        "as": "4 আৰু 3 বাহু অক্ষ দুটাতেই আছে, সেয়ে কালি ½ × 4 × 3 = 6 হয়। আনহাতে 12 হৈছে আধা নোহোৱা ভূমি × উচ্চতা।"
       }
     },
     {
@@ -349,15 +589,27 @@
         "as": "x ৰ সাপেক্ষে ln x ৰ অৱকলজ কি?"
       },
       "options": [
-        { "en": "1/x", "as": "1/x" },
-        { "en": "x", "as": "x" },
-        { "en": "ln x", "as": "ln x" },
-        { "en": "1", "as": "1" }
+        {
+          "en": "1",
+          "as": "1 (এক)"
+        },
+        {
+          "en": "x",
+          "as": "x (মূল ফলন)"
+        },
+        {
+          "en": "ln x",
+          "as": "ln x (লগাৰিদম)"
+        },
+        {
+          "en": "1/x",
+          "as": "1/x (প্ৰতিলোম)"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "d/dx (ln x) = 1/x.",
-        "as": "d/dx (ln x) = 1/x।"
+        "en": "The natural logarithm differentiates to 1/x, so d/dx (ln x) = 1/x, while 1 is the derivative of x itself and not of ln x.",
+        "as": "স্বাভাৱিক লগাৰিদমৰ অৱকলজ 1/x হয়, সেয়ে d/dx (ln x) = 1/x পোৱা যায়। আনহাতে 1 হৈছে x ৰ অৱকলজহে বুলি জানিব।"
       }
     },
     {
@@ -366,15 +618,27 @@
         "as": "logₐ 1 ৰ মান কি (a > 0, a ≠ 1)?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "1", "as": "1" },
-        { "en": "a", "as": "a" },
-        { "en": "∞", "as": "∞" }
+        {
+          "en": "a",
+          "as": "a (ভিত্তি)"
+        },
+        {
+          "en": "1",
+          "as": "1 (এক)"
+        },
+        {
+          "en": "0",
+          "as": "0 (শূন্য)"
+        },
+        {
+          "en": "∞",
+          "as": "∞ (অসীম)"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Since a⁰ = 1, logₐ 1 = 0.",
-        "as": "a⁰ = 1 হোৱাত logₐ 1 = 0।"
+        "en": "Since a⁰ = 1 for any allowed base, logₐ 1 = 0, while 1 would be logₐ a, and a is the base itself, not the answer.",
+        "as": "যিকোনো অনুমোদিত ভিত্তিৰ বাবে a⁰ = 1 হয়, সেয়ে logₐ 1 = 0। আনহাতে 1 হৈছে logₐ a ৰ মান বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -383,15 +647,27 @@
         "as": "ঢাল 2 আৰু y-ছেদ 3 থকা ৰেখাৰ সমীকৰণ কি?"
       },
       "options": [
-        { "en": "y = 2x + 3", "as": "y = 2x + 3" },
-        { "en": "y = 3x + 2", "as": "y = 3x + 2" },
-        { "en": "y = 2x − 3", "as": "y = 2x − 3" },
-        { "en": "y = −2x + 3", "as": "y = −2x + 3" }
+        {
+          "en": "y = −2x + 3",
+          "as": "y = -2x + 3 (ঋণাত্মক ঢাল)"
+        },
+        {
+          "en": "y = 3x + 2",
+          "as": "y = 3x + 2 (ওলোটা)"
+        },
+        {
+          "en": "y = 2x − 3",
+          "as": "y = 2x - 3 (ঋণাত্মক ছেদ)"
+        },
+        {
+          "en": "y = 2x + 3",
+          "as": "y = 2x + 3 (ঢাল 2, ছেদ 3)"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Using y = mx + c with m = 2, c = 3, we get y = 2x + 3.",
-        "as": "y = mx + c ৰ সূত্ৰত m = 2, c = 3 বহুৱাই y = 2x + 3 পোৱা যায়।"
+        "en": "Slope-intercept form is y = mx + c, so m = 2 and c = 3 give y = 2x + 3, while y = 3x + 2 swaps the two numbers.",
+        "as": "ঢাল-ছেদ ৰূপ y = mx + c, সেয়ে m = 2 আৰু c = 3 লৈ y = 2x + 3 পোৱা যায়; y = 3x + 2 ত সংখ্যা ওলোটাই যায়।"
       }
     },
     {
@@ -400,15 +676,27 @@
         "as": "সমাকল ∫ cos x dx ৰ মান কি?"
       },
       "options": [
-        { "en": "sin x + C", "as": "sin x + C" },
-        { "en": "−sin x + C", "as": "−sin x + C" },
-        { "en": "cos x + C", "as": "cos x + C" },
-        { "en": "−cos x + C", "as": "−cos x + C" }
+        {
+          "en": "cos x + C",
+          "as": "cos x + C"
+        },
+        {
+          "en": "−sin x + C",
+          "as": "−sin x + C"
+        },
+        {
+          "en": "sin x + C",
+          "as": "sin x + C"
+        },
+        {
+          "en": "−cos x + C",
+          "as": "−cos x + C"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "∫ cos x dx = sin x + C.",
-        "as": "∫ cos x dx = sin x + C।"
+        "en": "The integral of cosine is sine, so ∫cos x dx = sin x + C, while -sin x + C is the integral of -cos x instead.",
+        "as": "কোচাইনৰ সমাকলন চাইন হয়, সেয়ে ∫cos x dx = sin x + C। আনহাতে -sin x + C হৈছে -cos x ৰ সমাকলন বুলি জানিব।"
       }
     },
     {
@@ -417,15 +705,27 @@
         "as": "lim (x→∞) 1/x ৰ মান কি?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "1", "as": "1" },
-        { "en": "∞", "as": "∞" },
-        { "en": "undefined", "as": "অনিৰ্ধাৰিত" }
+        {
+          "en": "undefined",
+          "as": "অনিৰ্ধাৰিত"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "∞",
+          "as": "∞"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "As x grows large, 1/x approaches 0.",
-        "as": "x ডাঙৰ হোৱাৰ লগে লগে 1/x শূন্যৰ ফালে আগবাঢ়ে।"
+        "en": "As x grows without bound the fraction 1/x shrinks toward 0, so the limit is 0, while 1 would mean the fraction stays at 1.",
+        "as": "x অসীমলৈ বাঢ়িলে 1/x শূন্যৰ ফালে সৰু হৈ যায়, সেয়ে সীমা 0। আনহাতে 1 হ'লে ভগ্নাংশটো 1 তেই ৰয় বুলি জানিব।"
       }
     }
   ]
