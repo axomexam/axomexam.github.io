@@ -1,0 +1,113 @@
+{
+ "batch": 394,
+ "file": "data/mock-test/math/advanced-math/set-1.json",
+ "subject": "Advanced Mathematics (Set 1)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 26,
+  "single_source": 0,
+  "no_source_found": 7,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 26,
+  "explanation_rewrites": 24,
+  "language_fixes": 2,
+  "rebalanced": 3,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "First math file. All 25 keys were recomputed in Python rather than read, and all 25 are correct. The gate failed on 24 one-line explanations that only restated the formula, and on two options whose Assamese was the English repeated. All 24 explanations now show the step and name what the near distractor would have been. The spread was A6 B8 C7 D4 with a run of 2; three option swaps bring it to A7 B6 C6 D6 with a run of 1 and no key text changed. Sourcing is 18 of 25, the highest so far, because algebra identities have real articles."
+ },
+ "defects": [
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "24 explanations restated the formula without a step or a contrast"
+  },
+  {
+   "q": 2,
+   "type": "untranslated_options",
+   "detail": "abc glossed as abc"
+  },
+  {
+   "q": 5,
+   "type": "untranslated_options",
+   "detail": "a² - b² glossed as a² - b²"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   0,
+   2,
+   4,
+   5,
+   8,
+   13,
+   17
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "rebalanced": [
+   1,
+   4,
+   17
+  ]
+ },
+ "language": {
+  "count": 2,
+  "wrong_glosses": [
+   2,
+   5
+  ],
+  "note": "24 explanations were one-line tautologies"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=8 C=7 D=4, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 394,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text, minus sign normalised"
+ },
+ "strict_extra": {
+  "compute_dont_read": "the first math file, so each key was evaluated in Python. This caught nothing wrong, but it is the only honest way to sign off arithmetic: reading '117' looks right whether or not it is",
+  "near_miss_distractors": "the rewritten explanations name the wrong path, for example Q0 saying 9 is the square alone and 5 would come from subtracting 4, so the explanation teaches the difference",
+  "rebalance_order": "the key was set to the new index before swapping the option objects, the trap that broke set-16 Q13 and set-17 Q25",
+  "discriminant_note": "the Discriminant article's negative-discriminant sentence describes the cubic case, so Q21 is confirmed against the general short description only and that limitation is recorded",
+  "duplicates": "0 across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 10,
+  "verbatim_quotes": 18,
+  "no_wikipedia_article": 7
+ },
+ "artifacts": [
+  "audit/verified-advanced-math-set-1.json",
+  "audit/ledger-advanced-math-set-1.json",
+  "audit/report-batch-394.md"
+ ]
+}

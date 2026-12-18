@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 392 ledgers (batch numbers 1 to 393, **383 was never used**) |
+| Audited with a ledger | 393 ledgers (batch numbers 1 to 394, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 90 files, 2,250 questions — all of `math/` is untouched; GK, comp-fundamentals, ms-office, english grammar and english vocabulary (sets 1..10) are done |
-| Questions scanned | 14,466 |
+| Left | 89 files, 2,225 questions — `math/` just started (advanced-math set-1 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,491 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,460 |
-| Explanations improved | 12,282 |
+| Structural fixes (answer text did not match its option) | 3,460 (math set-1 needed 0; its 3 fixes were option swaps for position balance) |
+| Explanations improved | 12,306 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-1.json` (batch 394) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-2.json` (batch 395) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 394, the first math file: compute the key, never read it
+
+`math/advanced-math/set-1.json`, deep mode: **0 wrong keys, 0 structural defects**, 24 explanations rewritten, 3 option
+swaps for balance, **18 of 25 sourced** (the best so far), blind read **25/25**.
+
+- **In math a key cannot be checked by reading.** `117` looks right whether or not it is. Every key was evaluated in
+  Python; Q18 is the one that would have fooled a reader, since the data force x = 5, y = 2 and the direct cube
+  subtraction also gives 117.
+- **24 of 25 explanations were one-line tautologies.** The line was arithmetically correct and pedagogically empty. The
+  bar for math is: show the step, then name the near miss ("9 is the square alone and 5 would come from subtracting 4").
+- Spread was A6 B8 C7 D4 run 2 -> A7 B6 C6 D6 run 1 by three swaps, key set before the swap.
+- Recorded limits: the `Discriminant` article's negative-discriminant sentence is about **cubics**, so the quadratic
+  case rests on the general description; `Ratio` confirms A:B notation but not the substitution method.
 
 ### Batch 394 opening, the record was off by one batch and the vocabulary bank is finished
 
