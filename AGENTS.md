@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 382 (batches 1 to 382) |
+| Audited with a ledger | 383 (batches 1 to 383) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 100 files, 2,500 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 14,216 |
+| Left | 99 files, 2,475 questions — GK, comp-fundamentals, ms-office and all 10 english grammar sets done |
+| Questions scanned | 14,241 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,447 |
-| Explanations improved | 12,073 |
+| Structural fixes (answer text did not match its option) | 3,448 |
+| Explanations improved | 12,087 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-10.json` (batch 383) |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-10.json` done — next is `data/mock-test/english/vocabulary/set-1.json` if present, else the next english sub-folder (batch 384) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,23 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 383, padding passes the gate and still reads badly
+
+`english/grammar/set-10.json`, strict mode: 0 wrong keys, 1 competing option (*braveness*), **no rebalance needed**,
+14 of 25 quoted, blind read **25/25**. This closes all ten grammar sets.
+
+- The file was already in shape because batches 377 and 378 had moved set-4 Q4 and set-5 Q19 out of its way. A file
+  can be clean simply because earlier batches paid for it.
+- **Thirteen Assamese explanations had been padded to reach the character count** by repeating the verb -
+  "বহে সদায়েই বহে" (*takes always takes*), "কৰিব নোৱাৰে কেতিয়াও নহয়" (*can never do never*). Padding clears
+  `MIN_EXP_AS` and still reads badly. When a length fix is needed, add information, never a repeated verb.
+- *braveness* is a dictionary abstract noun, so keying *bravery* and listing *braveness* made two options right -
+  the same shape as *cactuses/cacti* in set-9. **Check the distractor against a dictionary, not just the key
+  against the source.**
+- Best sources of this batch: `The` for rivers, `English possessive` for *whose* + inanimate antecedents,
+  `English modal auxiliary verbs` for *could* being more polite, and `Do-support` for the bare infinitive.
+  Gaps worth knowing: `Degrees of comparison` has **no *well* row**, and `Tag question` never mentions *everyone*.
 
 ### Batch 382, a right key does not make the other options wrong
 
