@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 353 (batches 1 to 353) |
+| Audited with a ledger | 354 (batches 1 to 354) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 129 files, 3,225 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,491 |
-| Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,375 |
-| Explanations improved | 11,348 |
+| Left | 128 files, 3,200 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,516 |
+| Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,378 |
+| Explanations improved | 11,373 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-10.json` (batch 354) |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-2.json` (batch 355) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,27 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 354, the same two traps travelling through the sets, and a Wi-Fi that is not an abbreviation
+
+`computer/comp-fundamentals/set-10.json` carried two defects that batch 353 had already fixed in set-1: "the
+smallest unit of data" (the Bit page says "most basic unit of information") and "1 KB = 1024 bytes" with 1000
+bytes among the options. Fixing one file does not fix the set; the same wrong wording is copy-pasted across a
+subject, so expect these three checks on every computer file:
+
+- `smallest unit` -> check the Bit page wording.
+- `KB`/`MB` with 1024 and 1000 both on offer -> name the kibibyte.
+- `WiFi stands for Wireless Fidelity` -> the Wi-Fi page says the name "has no expanded meaning" and only that
+  early Alliance material "used the phrase wireless fidelity, but this was quickly dropped". The question was
+  reworded to ask for that phrase; the keyed option text stayed. This is the one wrong answer of the batch.
+
+Verification notes for this subject: the F5 and F2 claims live in `Table of keyboard shortcuts`, where the key
+is produced by a template, so quote the row ("Refresh a webpage", "Rename object") and note the rendered key.
+The Wi-Fi sentence sits inside a footnote template, so quote it from the page source and mark it as a footnote.
+
+Twelve questions had every Assamese option in English (key names, Microsoft products, search engines,
+language names). The gate reports only the first offending option per question, so it undercounts badly in
+this subject - translate every option, not the flagged one.
 
 ### Batch 353, the first computer file and three stems that outran their pages
 

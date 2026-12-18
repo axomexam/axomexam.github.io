@@ -5,37 +5,37 @@
   "questions": [
     {
       "q": {
-        "en": "Which is the smallest unit of data in a computer?",
-        "as": "কম্পিউটাৰত তথ্যৰ আটাইতকৈ সৰু একক কোনটো?"
+        "en": "The most basic unit of information in computing is?",
+        "as": "কম্পিউটিঙত তথ্যৰ আটাইতকৈ মৌলিক একক কি?"
       },
       "options": [
         {
-          "en": "Byte",
-          "as": "বাইট"
-        },
-        {
           "en": "Bit",
           "as": "বিট"
+        },
+        {
+          "en": "Kilobyte",
+          "as": "কিলোবাইট"
         },
         {
           "en": "Nibble",
           "as": "নিবল"
         },
         {
-          "en": "Kilobyte",
-          "as": "কিলোবাইট"
+          "en": "Byte",
+          "as": "বাইট"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "A bit is the smallest unit of data and can have a value of either 0 or 1.",
-        "as": "বিট হৈছে তথ্যৰ আটাইতকৈ সৰু একক, যাৰ মান 0 বা 1 হ'ব পাৰে।"
+        "en": "The bit is the most basic unit of information in computing and digital communication, and each bit holds a 0 or a 1.",
+        "as": "বিট কম্পিউটিং আৰু ডিজিটেল যোগাযোগত তথ্যৰ আটাইতকৈ মৌলিক একক, আৰু প্ৰতিটো বিটে 0 বা 1 মান ধৰি ৰাখে; 8 বিটে এটা বাইট হয়।"
       }
     },
     {
       "q": {
-        "en": "1 KB is equal to how many bytes?",
-        "as": "1 KB কিমান বাইটৰ সমান?"
+        "en": "1 Kibibyte (KiB) is equal to how many bytes?",
+        "as": "1 কিউবাইট (KiB) কিমান বাইটৰ সমান?"
       },
       "options": [
         {
@@ -57,8 +57,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "1 KB (kilobyte) is equal to 1024 bytes.",
-        "as": "1 KB (কিলোবাইট) = 1024 বাইট।"
+        "en": "The kibibyte is defined as 1024 bytes, the figure the kilobyte page cites to avoid the decimal ambiguity.",
+        "as": "কিউবাইটক 1024 বাইট বুলি সংজ্ঞায়িত কৰা হয়; দশমিক অস্পষ্টতা এৰাবলৈ কিলোবাইট পৃষ্ঠাই এই সংখ্যা দিয়ে।"
       }
     },
     {
@@ -73,7 +73,7 @@
         },
         {
           "en": "RAM",
-          "as": "RAM"
+          "as": "RAM (ৰেন্ডম এক্সেছ মেমেৰী)"
         },
         {
           "en": "Register",
@@ -86,8 +86,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Registers are located inside the CPU and are the fastest type of memory.",
-        "as": "ৰেজিষ্টাৰ CPU-ৰ ভিতৰত থাকে আৰু আটাইতকৈ দ্ৰুত স্মৃতি।"
+        "en": "Processor registers sit at the top of the memory hierarchy and provide the fastest way to access data, ahead of cache and RAM.",
+        "as": "প্ৰচেছৰ ৰেজিষ্টাৰ মেমেৰী পদানুক্ৰমৰ আটাইতকৈ ওপৰত থাকে আৰু কেশ্ব আৰু RAM তকৈ তথ্যলৈ আটাইতকৈ দ্ৰুত প্ৰৱেশ দিয়ে।"
       }
     },
     {
@@ -101,22 +101,22 @@
           "as": "চেণ্ট্ৰেল প্ৰচেছ ইউনিট"
         },
         {
-          "en": "Central Processing Unit",
-          "as": "চেণ্ট্ৰেল প্ৰচেছিং ইউনিট"
-        },
-        {
           "en": "Computer Processing Unit",
           "as": "কম্পিউটাৰ প্ৰচেছিং ইউনিট"
         },
         {
           "en": "Central Program Unit",
           "as": "চেণ্ট্ৰেল প্ৰগ্ৰাম ইউনিট"
+        },
+        {
+          "en": "Central Processing Unit",
+          "as": "চেণ্ট্ৰেল প্ৰচেছিং ইউনিট"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "CPU stands for Central Processing Unit, which executes instructions and processes data.",
-        "as": "CPU ৰ সম্পূৰ্ণ ৰূপ Central Processing Unit, যি নিৰ্দেশনা সম্পাদন আৰু তথ্য প্ৰক্ৰিয়া কৰে।"
+        "en": "CPU stands for Central Processing Unit, the primary processor that executes the instructions of a running program.",
+        "as": "CPU ৰ সম্পূৰ্ণ ৰূপ Central Processing Unit, যি চলি থকা প্ৰগ্ৰামৰ নিৰ্দেশাৱলী কাৰ্যকৰী কৰা প্ৰধান প্ৰচেছৰ।"
       }
     },
     {
@@ -126,26 +126,26 @@
       },
       "options": [
         {
-          "en": "Rapid Access Memory",
-          "as": "ৰেপিড এক্সেছ মেম’ৰী"
+          "en": "Random Access Memory",
+          "as": "ৰেনডম এক্সেছ মেম’ৰী"
         },
         {
           "en": "Read Access Memory",
           "as": "ৰিড এক্সেছ মেম’ৰী"
         },
         {
-          "en": "Random Access Memory",
-          "as": "ৰেনডম এক্সেছ মেম’ৰী"
-        },
-        {
           "en": "Random Available Memory",
           "as": "ৰেনডম এভেইলেবল মেম’ৰী"
+        },
+        {
+          "en": "Rapid Access Memory",
+          "as": "ৰেপিড এক্সেছ মেম’ৰী"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "RAM stands for Random Access Memory, where data can be read and written randomly.",
-        "as": "RAM ৰ সম্পূৰ্ণ ৰূপ Random Access Memory, য'ত তথ্য যিকোনো ক্ৰমত পঢ়া আৰু লিখা যায়।"
+        "en": "RAM stands for Random Access Memory, electronic memory that can be read and changed in any order while the computer runs.",
+        "as": "RAM ৰ সম্পূৰ্ণ ৰূপ Random Access Memory, যি কম্পিউটাৰ চলি থাকোতে যিকোনো ক্ৰমত পঢ়া আৰু সলনি কৰিব পৰা মেমেৰী।"
       }
     },
     {
@@ -155,26 +155,26 @@
       },
       "options": [
         {
-          "en": "CMOS",
-          "as": "CMOS"
+          "en": "RAM",
+          "as": "RAM (ৰেন্ডম এক্সেছ মেমেৰী)"
         },
         {
-          "en": "RAM",
-          "as": "RAM"
+          "en": "CMOS",
+          "as": "CMOS (চি এম অ' এছ)"
         },
         {
           "en": "ROM",
-          "as": "ROM"
+          "as": "ROM (ৰিড অনলি মেমেৰী)"
         },
         {
           "en": "Cache",
           "as": "কেশ্ব"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "BIOS settings are stored in the CMOS chip, which is backed up by a small battery.",
-        "as": "BIOS ছেটিং CMOS চিপত সংৰক্ষিত হয়, যি এটা সৰু বেটাৰীৰ দ্বাৰা সমৰ্থিত।"
+        "en": "The nonvolatile BIOS memory page says this small chip, traditionally called CMOS RAM, is used to store BIOS settings.",
+        "as": "BIOS মেমেৰী পৃষ্ঠাই কয় যে CMOS RAM বুলি জনাজাত এই সৰু চিপটো BIOS ছেটিং সংৰক্ষণ কৰিবলৈ ব্যৱহাৰ হয়, আৰু বেটাৰীয়ে ইয়াক পাৱাৰ দিয়ে।"
       }
     },
     {
@@ -188,22 +188,22 @@
           "as": "মনিটৰ"
         },
         {
-          "en": "Speaker",
-          "as": "স্পীকাৰ"
-        },
-        {
           "en": "Projector",
           "as": "প্ৰজেক্টৰ"
         },
         {
           "en": "Printer",
           "as": "প্ৰিণ্টাৰ"
+        },
+        {
+          "en": "Speaker",
+          "as": "স্পীকাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "A printer produces a hard copy of digital documents on paper.",
-        "as": "প্ৰিণ্টাৰে ডিজিটেল নথিৰ কাগজত হাৰ্ড কপি উৎপন্ন কৰে।"
+        "en": "A printer is a peripheral machine that makes a durable representation of graphics or text, usually on paper, which is the hard copy.",
+        "as": "প্ৰিণ্টাৰ এটা পেৰিফেৰেল যন্ত্ৰ যি গ্ৰাফিক্স বা পাঠৰ টিকি থকা প্ৰতিচ্ছবি সাধাৰণতে কাগজত তৈয়াৰ কৰে, অৰ্থাৎ হাৰ্ড কপি।"
       }
     },
     {
@@ -221,18 +221,18 @@
           "as": "ৱাইড ৱৰ্ল্ড ৱেব"
         },
         {
-          "en": "World Wide Web",
-          "as": "ৱৰ্ল্ড ৱাইড ৱেব"
-        },
-        {
           "en": "Web World Wide",
           "as": "ৱেব ৱৰ্ল্ড ৱাইড"
+        },
+        {
+          "en": "World Wide Web",
+          "as": "ৱৰ্ল্ড ৱাইড ৱেব"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "WWW stands for World Wide Web, a system of linked documents on the internet.",
-        "as": "WWW ৰ সম্পূৰ্ণ ৰূপ World Wide Web; ই ইন্টাৰনেটত সংযুক্ত নথিৰ ব্যৱস্থা।"
+        "en": "The World Wide Web page gives WWW as another name for the World Wide Web, a system of linked documents on the internet.",
+        "as": "ৱৰ্ল্ড ৱাইড ৱেব পৃষ্ঠাই WWW ক ৱৰ্ল্ড ৱাইড ৱেবৰ আন নাম বুলি দিয়ে, যি ইন্টাৰনেটৰ সংযুক্ত নথিৰ ব্যৱস্থা।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "HTTP stands for HyperText Transfer Protocol, used to transfer web pages over the internet.",
-        "as": "HTTP ৰ সম্পূৰ্ণ ৰূপ HyperText Transfer Protocol, যি ইন্টাৰনেটত ৱেব পৃষ্ঠা প্ৰেৰণ কৰিবলৈ ব্যৱহৃত হয়।"
+        "en": "HTTP expands to Hypertext Transfer Protocol, the application layer protocol that carries web pages between browser and server.",
+        "as": "HTTP ৰ সম্পূৰ্ণ ৰূপ Hypertext Transfer Protocol, যি ব্ৰাউজাৰ আৰু ছাৰ্ভাৰৰ মাজত ৱেব পৃষ্ঠা কঢ়িয়াই নিয়া প্ৰট'কল।"
       }
     },
     {
@@ -271,26 +271,26 @@
       },
       "options": [
         {
-          "en": "HyperText Transfer Protocol System",
-          "as": "হাইপাৰটেক্সট ট্ৰান্সফাৰ প্ৰ’ট’কল চিষ্টেম"
-        },
-        {
           "en": "HyperText Transfer Protocol Server",
           "as": "হাইপাৰটেক্সট ট্ৰান্সফাৰ প্ৰ’ট’কল ছাৰ্ভাৰ"
+        },
+        {
+          "en": "HyperText Transfer Protocol Secure",
+          "as": "হাইপাৰটেক্সট ট্ৰান্সফাৰ প্ৰ’ট’কল ছিকিউৰ"
         },
         {
           "en": "HyperText Transfer Protocol Standard",
           "as": "হাইপাৰটেক্সট ট্ৰান্সফাৰ প্ৰ’ট’কল ষ্টেণ্ডাৰ্ড"
         },
         {
-          "en": "HyperText Transfer Protocol Secure",
-          "as": "হাইপাৰটেক্সট ট্ৰান্সফাৰ প্ৰ’ট’কল ছিকিউৰ"
+          "en": "HyperText Transfer Protocol System",
+          "as": "হাইপাৰটেক্সট ট্ৰান্সফাৰ প্ৰ’ট’কল চিষ্টেম"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "HTTPS stands for HyperText Transfer Protocol Secure, which encrypts data between the browser and server.",
-        "as": "HTTPS ৰ সম্পূৰ্ণ ৰূপ HyperText Transfer Protocol Secure, যি ব্ৰাউজাৰ আৰু ছাৰ্ভাৰৰ মাজত তথ্য এনক্ৰিপ্ট কৰে।"
+        "en": "HTTPS is Hypertext Transfer Protocol Secure, an extension of HTTP that uses encryption for secure communication over a network.",
+        "as": "HTTPS ৰ সম্পূৰ্ণ ৰূপ Hypertext Transfer Protocol Secure, যি HTTP ৰ এটা সম্প্ৰসাৰণ আৰু নেটৱৰ্কত এনক্ৰিপশন ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -304,28 +304,28 @@
           "as": "ইণ্টাৰনেট প্ৰগ্ৰাম"
         },
         {
-          "en": "Internet Protocol",
-          "as": "ইণ্টাৰনেট প্ৰ’ট’কল"
-        },
-        {
           "en": "Internal Protocol",
           "as": "ইণ্টাৰনেল প্ৰ’ট’কল"
+        },
+        {
+          "en": "Internet Protocol",
+          "as": "ইণ্টাৰনেট প্ৰ’ট’কল"
         },
         {
           "en": "Internet Provider",
           "as": "ইণ্টাৰনেট প্ৰ’ভাইডাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "IP stands for Internet Protocol, which identifies devices and routes data on a network.",
-        "as": "IP ৰ সম্পূৰ্ণ ৰূপ Internet Protocol, যি নেটৱৰ্কত সঁজুলি চিনাক্ত কৰে আৰু তথ্য পথ প্ৰদৰ্শন কৰে।"
+        "en": "Internet Protocol (IP) is the network layer protocol that relays datagrams across network boundaries and addresses each host.",
+        "as": "ইণ্টাৰনেট প্ৰট'কল (IP) নেটৱৰ্ক স্তৰৰ প্ৰট'কল, যি নেটৱৰ্কৰ মাজেৰে ডেটাগ্ৰাম পঠিয়ায় আৰু প্ৰতিটো হ'ষ্টক ঠিকনা দিয়ে।"
       }
     },
     {
       "q": {
-        "en": "The full form of WiFi is?",
-        "as": "WiFi-ৰ সম্পূৰ্ণ অৰ্থ কি?"
+        "en": "Which phrase did some early Wi-Fi Alliance material use for the technology?",
+        "as": "কিছুমান প্ৰাৰম্ভিক Wi-Fi Alliance সামগ্ৰীয়ে এই প্ৰযুক্তিৰ বাবে কোনটো বাক্যাংশ ব্যৱহাৰ কৰিছিল?"
       },
       "options": [
         {
@@ -337,18 +337,18 @@
           "as": "ৱায়াৰ ফিডেলিটি"
         },
         {
-          "en": "Wireless Fidelity",
-          "as": "ৱায়াৰলেছ ফিডেলিটি"
-        },
-        {
           "en": "Wide Fidelity",
           "as": "ৱাইড ফিডেলিটি"
+        },
+        {
+          "en": "Wireless Fidelity",
+          "as": "ৱায়াৰলেছ ফিডেলিটি"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "WiFi stands for Wireless Fidelity, a technology used for wireless network connections.",
-        "as": "WiFi ৰ সম্পূৰ্ণ ৰূপ Wireless Fidelity, যি তাৰবিহীন নেটৱৰ্ক সংযোগৰ বাবে ব্যৱহৃত প্ৰযুক্তি।"
+        "en": "The Wi-Fi page says the name has no expanded meaning, though some early Wi-Fi Alliance material used the phrase wireless fidelity.",
+        "as": "Wi-Fi পৃষ্ঠাই কয় যে নামটোৰ কোনো বিস্তৃত অৰ্থ নাই, যদিও কিছুমান প্ৰাৰম্ভিক সামগ্ৰীত wireless fidelity বাক্যাংশ ব্যৱহাৰ হৈছিল।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Every email address contains the @ symbol, which separates the user name from the domain name.",
-        "as": "প্ৰতিটো ইমেইল ঠিকনাত @ চিহ্ন থাকে, যি ব্যৱহাৰকাৰী নাম আৰু ডমেইন নাম পৃথক কৰে।"
+        "en": "An email address is made up of a local-part, the symbol @, and a domain, so the at sign appears in every address.",
+        "as": "ইমেইল ঠিকনা এটা local-part, @ চিহ্ন আৰু domain ৰে গঠিত, সেয়ে প্ৰতিটো ইমেইল ঠিকনাত @ চিহ্ন থাকিয়েই।"
       }
     },
     {
@@ -387,26 +387,26 @@
       },
       "options": [
         {
-          "en": "F1",
-          "as": "F1"
-        },
-        {
           "en": "F2",
           "as": "F2"
+        },
+        {
+          "en": "F5",
+          "as": "F5"
         },
         {
           "en": "F3",
           "as": "F3"
         },
         {
-          "en": "F5",
-          "as": "F5"
+          "en": "F1",
+          "as": "F1"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "F5 is commonly used to refresh or reload a web page in most browsers.",
-        "as": "অধিকাংশ ব্ৰাউজাৰত ৱেব পৃষ্ঠা ৰিফ্ৰেশ বা পুনৰ লোড কৰিবলৈ F5 ব্যৱহাৰ হয়।"
+        "en": "The keyboard shortcut table lists F5, or Ctrl + R, against the row Refresh a webpage, so F5 reloads the page.",
+        "as": "কীব'ৰ্ড শ্বৰ্টকাট তালিকাই ৱেবপৃষ্ঠা ৰিফ্ৰেশ কৰা শাৰীত F5 বা Ctrl + R দিয়ে, সেয়ে F5 এ পৃষ্ঠা পুনৰ ল'ড কৰে।"
       }
     },
     {
@@ -420,22 +420,22 @@
           "as": "F1"
         },
         {
-          "en": "F2",
-          "as": "F2"
-        },
-        {
           "en": "F3",
           "as": "F3"
+        },
+        {
+          "en": "F2",
+          "as": "F2"
         },
         {
           "en": "F5",
           "as": "F5"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Pressing F2 on a selected file allows you to rename it in Windows.",
-        "as": "Windows-ত বাছনি কৰা ফাইলত F2 টিপিলে ইয়াৰ নাম সলনি কৰিব পাৰি।"
+        "en": "The same keyboard shortcut table lists F2 against the row Rename object, and Windows uses it to rename a selected file.",
+        "as": "একেই শ্বৰ্টকাট তালিকাই Rename object শাৰীত F2 দিয়ে, আৰু Windows এ বাছনি কৰা ফাইলৰ নাম সলনি কৰিবলৈ ইয়াক ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -446,25 +446,25 @@
       "options": [
         {
           "en": "Recycle Bin",
-          "as": "Recycle Bin"
+          "as": "ৰিচাইকেল বিন"
         },
         {
           "en": "Control Panel",
-          "as": "Control Panel"
-        },
-        {
-          "en": "Task Manager",
-          "as": "Task Manager"
+          "as": "কণ্ট্ৰোল পেনেল"
         },
         {
           "en": "My Computer",
-          "as": "My Computer"
+          "as": "মাই কম্পিউটাৰ"
+        },
+        {
+          "en": "Task Manager",
+          "as": "টাস্ক মেনেজাৰ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Ctrl + Alt + Delete opens the security screen from which Task Manager can be opened.",
-        "as": "Ctrl + Alt + Delete এ ছিকিউৰিটি স্ক্ৰীন খোলে, যাৰ পৰা Task Manager খুলিব পাৰি।"
+        "en": "The Control-Alt-Delete page says the combination invokes a task manager or security component that can end a frozen application.",
+        "as": "Control-Alt-Delete পৃষ্ঠাই কয় যে এই সংমিশ্ৰণে টাস্ক মেনেজাৰ বা সুৰক্ষা অংশ খোলে যি আটকি যোৱা এপ্লিকেচন বন্ধ কৰে।"
       }
     },
     {
@@ -475,25 +475,25 @@
       "options": [
         {
           "en": "Esc",
-          "as": "Esc"
+          "as": "এস্ক"
         },
         {
           "en": "Enter",
-          "as": "Enter"
+          "as": "এণ্টাৰ"
         },
         {
           "en": "Tab",
-          "as": "Tab"
+          "as": "টেব"
         },
         {
           "en": "Shift",
-          "as": "Shift"
+          "as": "শ্বিফ্ট"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Esc (Escape) key is generally used to cancel or exit an operation.",
-        "as": "Esc (Escape) কী সাধাৰণতে কোনো কাৰ্য বাতিল বা ওলাই যাবলৈ ব্যৱহাৰ হয়।"
+        "en": "The Esc key page says system and application software often interpret this key as stop, cancel or exit, so it ends an operation.",
+        "as": "Esc কী পৃষ্ঠাই কয় যে চিষ্টেম আৰু এপ্লিকেচন ছফ্টৱেৰে এই কীটো প্ৰায়ে stop, cancel বা exit বুলি লয়, সেয়ে ই কাৰ্য বাতিল কৰে।"
       }
     },
     {
@@ -503,26 +503,26 @@
       },
       "options": [
         {
-          "en": "Home",
-          "as": "Home"
-        },
-        {
           "en": "Insert",
-          "as": "Insert"
+          "as": "ইনছাৰ্ট"
         },
         {
           "en": "End",
-          "as": "End"
+          "as": "এণ্ড"
+        },
+        {
+          "en": "Home",
+          "as": "হোম"
         },
         {
           "en": "Page Up",
-          "as": "Page Up"
+          "as": "পেজ আপ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The End key moves the cursor to the end of the current line.",
-        "as": "End কীএ কাৰ্চৰক বৰ্তমান শাৰীৰ শেষলৈ লৈ যায়।"
+        "en": "In Windows text editing the End key moves the cursor to the end of the line in which it is positioned.",
+        "as": "Windows ৰ পাঠ সম্পাদনত এণ্ড কিয়ে কাৰ্ছৰক ই থকা শাৰীৰ শেষলৈ লৈ যায়, আনহাতে হোম কিয়ে শাৰীৰ আৰম্ভণিলৈ লৈ যায়।"
       }
     },
     {
@@ -533,25 +533,25 @@
       "options": [
         {
           "en": "Delete",
-          "as": "Delete"
-        },
-        {
-          "en": "Backspace",
-          "as": "Backspace"
+          "as": "ডিলিট"
         },
         {
           "en": "Enter",
-          "as": "Enter"
+          "as": "এণ্টাৰ"
+        },
+        {
+          "en": "Backspace",
+          "as": "বেকস্পেছ"
         },
         {
           "en": "Tab",
-          "as": "Tab"
+          "as": "টেব"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The Backspace key deletes the character immediately to the left of the cursor.",
-        "as": "Backspace কীএ কাৰ্চৰৰ ঠিক বাওঁফালে থকা আখৰ মচি পেলায়।"
+        "en": "The Backspace page says the key moves the cursor one position backwards and deletes the character at that position.",
+        "as": "বেকস্পেছ পৃষ্ঠাই কয় যে ই কাৰ্ছৰ এঘৰ পিছলৈ লৈ গৈ সেই স্থানৰ আখৰটো মচি পেলায় আৰু পিছৰ পাঠ আগলৈ আনে; ডিলিটে আগলৈ মচে।"
       }
     },
     {
@@ -562,25 +562,25 @@
       "options": [
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এম এছ এক্সেল"
         },
         {
           "en": "MS Access",
-          "as": "MS Access"
+          "as": "এম এছ এক্সেছ"
         },
         {
           "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "as": "এম এছ পাৱাৰপইণ্ট"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "MS PowerPoint is application software used to create slideshow presentations.",
-        "as": "MS PowerPoint এপ্লিকেশ্যন ছফ্টৱেৰ, যি স্লাইডশ্ব’ উপস্থাপন তৈয়াৰ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Microsoft PowerPoint is a presentation program, which is why it is the tool used to build slideshow presentations.",
+        "as": "মাইক্ৰছফ্ট পাৱাৰপইণ্ট এটা প্ৰজেন্টেশ্যন প্ৰগ্ৰাম, সেয়ে স্লাইড শ্ব' উপস্থাপন তৈয়াৰ কৰিবলৈ ইয়াক ব্যৱহাৰ কৰা হয়।"
       }
     },
     {
@@ -591,25 +591,25 @@
       "options": [
         {
           "en": "Photoshop",
-          "as": "Photoshop"
+          "as": "ফটোশ্বপ"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
           "en": "Notepad",
-          "as": "Notepad"
+          "as": "নোটপেড"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এম এছ এক্সেল"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Photoshop is a popular application software used for editing and manipulating images.",
-        "as": "Photoshop এটা জনপ্ৰিয় এপ্লিকেশ্যন ছফ্টৱেৰ, যি ছবি সম্পাদনা আৰু পৰিৱৰ্তন কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Adobe Photoshop is a proprietary raster graphics editor, the standard tool for editing and manipulating images.",
+        "as": "এডবি ফটোশ্বপ এটা মালিকানাধীন ৰাষ্টাৰ গ্ৰাফিক্স এডিটৰ, ছবি সম্পাদনা আৰু পৰিৱৰ্তনৰ বাবে ব্যৱহৃত মানক সঁজুলি।"
       }
     },
     {
@@ -619,26 +619,26 @@
       },
       "options": [
         {
-          "en": "Facebook",
-          "as": "Facebook"
-        },
-        {
           "en": "YouTube",
-          "as": "YouTube"
+          "as": "ইউটিউব"
         },
         {
           "en": "Google",
-          "as": "Google"
+          "as": "গুগল"
+        },
+        {
+          "en": "Facebook",
+          "as": "ফেচবুক"
         },
         {
           "en": "WhatsApp",
-          "as": "WhatsApp"
+          "as": "হোৱাটছএপ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Google is a search engine used to find information on the internet.",
-        "as": "Google এটা ছাৰ্চ ইঞ্জিন, যি ইন্টাৰনেটত তথ্য বিচাৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Google Search, also known simply as Google, is a search engine that lets users find information by entering keywords.",
+        "as": "গুগল ছাৰ্চ, চমুকৈ গুগল, এটা ছাৰ্চ ইঞ্জিন যি ব্যৱহাৰকাৰীক শব্দ লিখি ইন্টাৰনেটত তথ্য বিচাৰিবলৈ দিয়ে আৰু ফলাফলৰ তালিকা দেখুৱায়।"
       }
     },
     {
@@ -648,26 +648,26 @@
       },
       "options": [
         {
-          "en": "HTML",
-          "as": "HTML"
-        },
-        {
           "en": "Java",
-          "as": "Java"
+          "as": "জাভা"
         },
         {
           "en": "Python",
-          "as": "Python"
+          "as": "পাইথন"
+        },
+        {
+          "en": "HTML",
+          "as": "HTML (হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ)"
         },
         {
           "en": "C",
-          "as": "C"
+          "as": "চি"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "HTML is a markup language used to structure content on web pages.",
-        "as": "HTML এটা মাৰ্কআপ ভাষা, যি ৱেব পৃষ্ঠাত সমলৰ গঠন তৈয়াৰ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "HTML is the standard markup language for documents designed to be displayed in a web browser, not a programming language.",
+        "as": "HTML ৱেব ব্ৰাউজাৰত দেখুৱাবলৈ তৈয়াৰী নথিৰ মানক মাৰ্কআপ ভাষা; ই প্ৰগ্ৰামিং ভাষা নহয়, মাত্ৰ গঠন নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -677,26 +677,26 @@
       },
       "options": [
         {
-          "en": "CSS",
-          "as": "CSS"
+          "en": "Java",
+          "as": "জাভা"
         },
         {
           "en": "HTML",
-          "as": "HTML"
-        },
-        {
-          "en": "Java",
-          "as": "Java"
+          "as": "HTML (হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ)"
         },
         {
           "en": "SQL",
-          "as": "SQL"
+          "as": "এছ কিউ এল"
+        },
+        {
+          "en": "CSS",
+          "as": "CSS (কাস্কেডিং ষ্টাইল ছিট)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "CSS (Cascading Style Sheets) is used to control the layout and appearance of web pages.",
-        "as": "CSS (Cascading Style Sheets) ব্যৱহাৰ কৰি ৱেব পৃষ্ঠাৰ বিন্যাস আৰু ৰূপ নিয়ন্ত্ৰণ কৰা হয়।"
+        "en": "CSS is a style sheet language used for specifying the presentation and styling of a document written in HTML.",
+        "as": "CSS এটা ষ্টাইল ছিট ভাষা, যি HTML ত লিখা নথিৰ উপস্থাপন, ৰং, ফন্ট আৰু বিন্যাস নিৰ্ধাৰণ কৰিবলৈ ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -706,26 +706,26 @@
       },
       "options": [
         {
-          "en": "HTML",
-          "as": "HTML"
+          "en": "JavaScript",
+          "as": "জাভাস্ক্ৰিপ্ট"
         },
         {
           "en": "CSS",
-          "as": "CSS"
+          "as": "CSS (কাস্কেডিং ষ্টাইল ছিট)"
         },
         {
           "en": "SQL",
-          "as": "SQL"
+          "as": "এছ কিউ এল"
         },
         {
-          "en": "JavaScript",
-          "as": "JavaScript"
+          "en": "HTML",
+          "as": "HTML (হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "JavaScript is a scripting language used to make web pages interactive.",
-        "as": "JavaScript এটা স্ক্ৰিপ্টিং ভাষা, যি ৱেব পৃষ্ঠাক ইন্টাৰেক্টিভ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "The JavaScript page records that 98.9% of websites use it for client side webpage behaviour, which is the interactivity.",
+        "as": "জাভাস্ক্ৰিপ্ট পৃষ্ঠাৰ মতে 98.9% ৱেবছাইটে ক্লায়ণ্ট পক্ষৰ ৱেবপৃষ্ঠা আচৰণৰ বাবে ইয়াক ব্যৱহাৰ কৰে, অৰ্থাৎ ইন্টাৰেক্টিভিটিৰ বাবে।"
       }
     }
   ]

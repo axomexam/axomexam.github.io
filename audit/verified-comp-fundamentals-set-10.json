@@ -1,0 +1,328 @@
+{
+ "batch": 354,
+ "file": "data/mock-test/computer/comp-fundamentals/set-10.json",
+ "subject": "Computer Fundamentals (Set 10)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 24,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Bit",
+   "source": "https://en.wikipedia.org/wiki/Bit",
+   "quote": "The bit is the most basic unit of information in computing and digital communication.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "1024 bytes",
+   "source": "https://en.wikipedia.org/wiki/Kilobyte",
+   "quote": "The kibibyte is defined as 1024 bytes, avoiding the ambiguity issues of the kilobyte.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "Register",
+   "source": "https://en.wikipedia.org/wiki/Processor_register",
+   "quote": "Processor registers are normally at the top of the memory hierarchy, and provide the fastest way to access data.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 3,
+   "answer": "Central Processing Unit",
+   "source": "https://en.wikipedia.org/wiki/Central_processing_unit",
+   "quote": "A central processing unit (CPU), also known as a central processor, main processor, or simply processor, is the primary processor in a computer.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 4,
+   "answer": "Random Access Memory",
+   "source": "https://en.wikipedia.org/wiki/Random-access_memory",
+   "quote": "is a form of electronic computer memory that can be read and changed in any order",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "CMOS",
+   "source": "https://en.wikipedia.org/wiki/Nonvolatile_BIOS_memory",
+   "quote": "Nonvolatile BIOS memory refers to a small memory on PC motherboards that is used to store BIOS settings.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 6,
+   "answer": "Printer",
+   "source": "https://en.wikipedia.org/wiki/Printer_(computing)",
+   "quote": "makes a durable representation of graphics or text, usually on paper",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "answer": "World Wide Web",
+   "source": "https://en.wikipedia.org/wiki/World_Wide_Web",
+   "quote": "World Wide Web (also known as WWW, W3, or simply the Web)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "HyperText Transfer Protocol",
+   "source": "https://en.wikipedia.org/wiki/HTTP",
+   "quote": "HTTP (Hypertext Transfer Protocol) is an application layer protocol in the Internet protocol suite",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "HyperText Transfer Protocol Secure",
+   "source": "https://en.wikipedia.org/wiki/HTTPS",
+   "quote": "Hypertext Transfer Protocol Secure (HTTPS) is an extension of the Hypertext Transfer Protocol (HTTP).",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "Internet Protocol",
+   "source": "https://en.wikipedia.org/wiki/Internet_Protocol",
+   "quote": "Internet Protocol (IP) is the network layer communications protocol in the internet protocol suite for relaying datagrams across network boundaries.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "Wireless Fidelity",
+   "source": "https://en.wikipedia.org/wiki/Wi-Fi",
+   "quote": "has no expanded meaning, and was simply chosen as a more memorable name for the technology",
+   "verdict": "confirmed",
+   "note": "sentence sits inside an explanatory footnote template, so it shows as a note on the rendered page"
+  },
+  {
+   "q": 12,
+   "answer": "@",
+   "source": "https://en.wikipedia.org/wiki/Email_address",
+   "quote": "is made up of a local-part, the symbol @, and a domain",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "F5",
+   "source": "https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts",
+   "quote": "Refresh a webpage",
+   "verdict": "confirmed",
+   "note": "table row: Refresh a webpage | {{#invoke:key|press|F5}} (the key renders from the template)"
+  },
+  {
+   "q": 14,
+   "answer": "F2",
+   "source": "https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts",
+   "quote": "Rename object",
+   "verdict": "confirmed",
+   "note": "table row: Rename object | {{#invoke:key|press|F2}} (the key renders from the template)"
+  },
+  {
+   "q": 15,
+   "answer": "Task Manager",
+   "source": "https://en.wikipedia.org/wiki/Control-Alt-Delete",
+   "quote": "invokes a task manager or security related component",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "Esc",
+   "source": "https://en.wikipedia.org/wiki/Esc_key",
+   "quote": "often interprets this as \"stop\", \"cancel\" or \"exit\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "answer": "End",
+   "source": "https://en.wikipedia.org/wiki/End_key",
+   "quote": "is primarily used to move the cursor to the end of the line in which it is positioned",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 18,
+   "answer": "Backspace",
+   "source": "https://en.wikipedia.org/wiki/Backspace",
+   "quote": "moves the display cursor one position backwards, deletes the character at that position",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "MS PowerPoint",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": "Microsoft PowerPoint, or simply PowerPoint, is a presentation program",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Photoshop",
+   "source": "https://en.wikipedia.org/wiki/Adobe_Photoshop",
+   "quote": "Adobe Photoshop is a proprietary raster graphics editor",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "Google",
+   "source": "https://en.wikipedia.org/wiki/Google_Search",
+   "quote": "Google Search (also known simply as Google) is a search engine",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "answer": "HTML",
+   "source": "https://en.wikipedia.org/wiki/HTML",
+   "quote": "Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "CSS",
+   "source": "https://en.wikipedia.org/wiki/CSS",
+   "quote": "Cascading Style Sheets (CSS) is a style sheet language used for specifying the presentation and styling of a document",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "JavaScript",
+   "source": "https://en.wikipedia.org/wiki/JavaScript",
+   "quote": "98.9% of websites use JavaScript for client side webpage behavior",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "field": "stem",
+   "was": "Which is the smallest unit of data in a computer?",
+   "now": "The most basic unit of information in computing is?",
+   "source": "https://en.wikipedia.org/wiki/Bit",
+   "quote": "The bit is the most basic unit of information in computing and digital communication.",
+   "why": "the page never says smallest; the wording was adopted and Bit stays the key"
+  },
+  {
+   "q": 1,
+   "field": "stem",
+   "was": "1 KB is equal to how many bytes?",
+   "now": "1 Kibibyte (KiB) is equal to how many bytes?",
+   "source": "https://en.wikipedia.org/wiki/Kilobyte",
+   "quote": "The kibibyte is defined as 1024 bytes, avoiding the ambiguity issues of the kilobyte.",
+   "why": "1000 bytes was among the options and is the SI kilobyte, so the unit was named exactly; key stays 1024 bytes"
+  },
+  {
+   "q": 11,
+   "field": "stem_and_answer",
+   "was": "The full form of WiFi is? -> Wireless Fidelity",
+   "now": "Which phrase did some early Wi-Fi Alliance material use for the technology? -> Wireless Fidelity",
+   "source": "https://en.wikipedia.org/wiki/Wi-Fi",
+   "quote": "has no expanded meaning, and was simply chosen as a more memorable name for the technology",
+   "why": "Wi-Fi is not an abbreviation, so 'Wireless Fidelity' was not a full form; the page does record that early Alliance material used that phrase, which is what the question now asks"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "RAM",
+   "now": "RAM (ৰেন্ডম এক্সেছ মেমেৰী)",
+   "source": "https://en.wikipedia.org/wiki/Random-access_memory",
+   "quote": "Random-access memory (RAM)",
+   "why": "Assamese option was the bare English acronym"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "CMOS / RAM / ROM",
+   "now": "CMOS (চি এম অ' এছ) / RAM (ৰেন্ডম এক্সেছ মেমেৰী) / ROM (ৰিড অনলি মেমেৰী)",
+   "source": "https://en.wikipedia.org/wiki/Nonvolatile_BIOS_memory",
+   "quote": "It is traditionally called CMOS RAM",
+   "why": "three Assamese options were untranslated English"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "Recycle Bin / Control Panel / Task Manager / My Computer",
+   "now": "ৰিচাইকেল বিন / কণ্ট্ৰোল পেনেল / টাস্ক মেনেজাৰ / মাই কম্পিউটাৰ",
+   "source": "https://en.wikipedia.org/wiki/Control-Alt-Delete",
+   "quote": "invokes a task manager or security related component",
+   "why": "all four Assamese options were untranslated"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "Esc / Enter / Tab / Shift",
+   "now": "এস্ক / এণ্টাৰ / টেব / শ্বিফ্ট",
+   "source": "https://en.wikipedia.org/wiki/Esc_key",
+   "quote": "often interprets this as \"stop\", \"cancel\" or \"exit\"",
+   "why": "all four Assamese options were untranslated key names"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "Home / Insert / End / Page Up",
+   "now": "হোম / ইনছাৰ্ট / এণ্ড / পেজ আপ",
+   "source": "https://en.wikipedia.org/wiki/End_key",
+   "quote": "is primarily used to move the cursor to the end of the line in which it is positioned",
+   "why": "all four Assamese options were untranslated key names"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "Delete / Backspace / Enter / Tab",
+   "now": "ডিলিট / বেকস্পেছ / এণ্টাৰ / টেব",
+   "source": "https://en.wikipedia.org/wiki/Backspace",
+   "quote": "deletes the character at that position",
+   "why": "all four Assamese options were untranslated key names"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "MS Word / MS Excel / MS Access / MS PowerPoint",
+   "now": "এম এছ ৱৰ্ড / এম এছ এক্সেল / এম এছ এক্সেছ / এম এছ পাৱাৰপইণ্ট",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": "is a presentation program",
+   "why": "all four Assamese options were untranslated product names"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "Photoshop / MS Word / Notepad / MS Excel",
+   "now": "ফটোশ্বপ / এম এছ ৱৰ্ড / নোটপেড / এম এছ এক্সেল",
+   "source": "https://en.wikipedia.org/wiki/Adobe_Photoshop",
+   "quote": "Adobe Photoshop is a proprietary raster graphics editor",
+   "why": "all four Assamese options were untranslated product names"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "Facebook / YouTube / Google / WhatsApp",
+   "now": "ফেচবুক / ইউটিউব / গুগল / হোৱাটছএপ",
+   "source": "https://en.wikipedia.org/wiki/Google_Search",
+   "quote": "Google Search (also known simply as Google) is a search engine",
+   "why": "all four Assamese options were untranslated product names"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "HTML / Java / Python / C",
+   "now": "HTML (হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ) / জাভা / পাইথন / চি",
+   "source": "https://en.wikipedia.org/wiki/HTML",
+   "quote": "Hypertext Markup Language (HTML) is the standard markup language",
+   "why": "all four Assamese options were untranslated"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": "CSS / HTML / Java / SQL",
+   "now": "CSS (কাস্কেডিং ষ্টাইল ছিট) / HTML (হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ) / জাভা / এছ কিউ এল",
+   "source": "https://en.wikipedia.org/wiki/CSS",
+   "quote": "Cascading Style Sheets (CSS) is a style sheet language",
+   "why": "all four Assamese options were untranslated"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "HTML / CSS / SQL / JavaScript",
+   "now": "HTML (হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ) / CSS (কাস্কেডিং ষ্টাইল ছিট) / এছ কিউ এল / জাভাস্ক্ৰিপ্ট",
+   "source": "https://en.wikipedia.org/wiki/JavaScript",
+   "quote": "98.9% of websites use JavaScript for client side webpage behavior",
+   "why": "all four Assamese options were untranslated"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 questions checked against Wikipedia. Three premises had to change: Q0's smallest unit and Q1's kilobyte label repeat the batch 353 defects, and Q11 treated Wi-Fi as an abbreviation when the page says the name has no expanded meaning - the question now asks for the phrase early Alliance material used, which the page records. Twelve questions carried untranslated Assamese options. No keyed option text changed; Q11's premise did."
+ }
+}
