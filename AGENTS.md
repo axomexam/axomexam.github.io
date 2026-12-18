@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 450 ledgers (batch numbers 1 to 451, **383 was never used**) |
+| Audited with a ledger | 451 ledgers (batch numbers 1 to 452, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 32 files, 800 questions — `reasoning/verbal-reasoning` in progress (sets 1-8 done, 2 left). Then science biology/chemistry/physics (30) |
-| Questions scanned | 15,916 |
+| Left | 31 files, 775 questions — `reasoning/verbal-reasoning` in progress (sets 1-9 done, 1 left). Then science biology/chemistry/physics (30) |
+| Questions scanned | 15,941 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,695 |
+| Explanations improved | 13,717 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-9.json` (batch 452) |
+| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-10.json` (batch 453, last verbal set) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 452, cancelling legs and whole weeks print the answer
+
+`reasoning/verbal-reasoning/set-9.json`, deep mode: **0 wrong keys**, 5 structural fixes (2 rebuilt), 2 language fixes, 22
+explanations rewritten, **6 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A whole number of weeks prints the answer.** Q8 asked for 1 April, exactly 91 days after 1 January, so the answer was the
+  weekday in the stem. Asking for 1 March (60 days) puts the answer outside the stem.
+- **Cancelling legs print the answer.** Q15 walked north, west, south by equal distances, so the net was always the printed
+  middle leg. The walk changed to 9 and 12, giving 15 km, and **all four options had to change**.
+- **`Nail` was glossed `কাঁইট`**, which is a thorn; a metal nail is `গজাল`.
+- **20 of 25 explanations failed**, the shortest at 39 characters.
 
 ### Batch 451, the Assamese side named the wrong thing
 

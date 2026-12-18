@@ -1,0 +1,141 @@
+{
+ "batch": 452,
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-9.json",
+ "subject": "Reasoning (Verbal reasoning, Set 9, analogies, odd one out, series, coding, blood relations)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 5,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 28,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 5,
+  "total_corrections": 28,
+  "explanation_rewrites": 22,
+  "language_fixes": 2,
+  "rebalanced": 6,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and the calendar item matches the real 2024 calendar. Two items printed their answer by structure: Q8 because 91 days is a whole number of weeks, and Q15 because the north and south legs cancel and leave the printed middle leg, which also needed four new options. Q17 glossed Nail as কাঁইট, a thorn. 20 of 25 explanations failed, the shortest at 39 characters."
+ },
+ "defects": [
+  {
+   "q": 8,
+   "type": "structural",
+   "detail": "rule A by structure: 91 days is a whole number of weeks, so the answer was the printed weekday"
+  },
+  {
+   "q": 15,
+   "type": "structural",
+   "detail": "rule A by structure: the north and south legs cancel and leave the printed middle leg"
+  },
+  {
+   "q": 17,
+   "type": "language",
+   "detail": "Nail glossed as কাঁইট, which means a thorn"
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "five numbers listed for four options, key 20 among them"
+  },
+  {
+   "q": 10,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 20,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 11,
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "20 of 25 explanations failed"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   8,
+   15,
+   1,
+   10,
+   20
+  ],
+  "option_rewrites": [
+   15
+  ],
+  "language_option_rewrites": [
+   11,
+   17
+  ],
+  "rebalanced": 6
+ },
+ "language": {
+  "count": 2,
+  "wrong_glosses": [
+   {
+    "q": 17,
+    "was": "Nail = কাঁইট",
+    "now": "Nail = গজাল"
+   }
+  ],
+  "note": "letters glossed as (ইংৰাজী আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "ADCAACBDBADBAADABBCCDABBA, A9 B6 C4 D6, run 2",
+  "after": "ADCBACBCDADBACDABDCBDACBA, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 452,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "a_whole_number_of_weeks_prints_the_answer": "Q8 asked for 1 April, which is 91 days after 1 January, and 91 is exactly 13 weeks, so the answer was the weekday given in the stem. Any date that many days ahead has the same fault. 1 March is 60 days later, which leaves 4, so the answer Friday is outside the stem",
+  "cancelling_legs_print_the_answer": "Q15 walked north, west, then south by the same distance, so the net displacement was always the printed middle leg. The right angled 9 and 12 walk has an answer, 15 km, that appears nowhere in the stem",
+  "the_new_options_were_needed": "once the walk changed, none of the four old options could be right, so all four were replaced. This is the case where changing option text is the only correct repair",
+  "the_calendar_item_matches_the_real_calendar": "1 January 2024 was a Monday and 1 March 2024 was a Friday",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 20,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-verbal-reasoning-set-9.json",
+  "audit/ledger-verbal-reasoning-set-9.json",
+  "audit/report-batch-452.md"
+ ]
+}
