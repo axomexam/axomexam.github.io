@@ -7097,19 +7097,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 391 (batches 1 to 391) |
+| Audited with a ledger | 392 (batches 1 to 392) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 91 files, 2,275 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..8 done |
-| Questions scanned | 14,441 |
+| Left | 90 files, 2,250 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..9 done |
+| Questions scanned | 14,466 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,267 |
+| Explanations improved | 12,284 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-9.json` (batch 392) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-10.json` (batch 393) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7413,6 +7413,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 392, the key and a distractor read identically in Assamese
+
+`english/vocabulary/set-9.json`, deep mode: 0 wrong keys, 0 duplicates, **9 Assamese defects, 19 gloss fixes**, 10 of
+25 quoted, blind read **25/25**.
+
+- **Q24 keyed `at [ত]` and distractored `in [ত]`** - the Assamese reader saw two identical options and one of them
+  was the answer. The worst form of the collision: not a useless distractor, but a question with two
+  indistinguishable right answers.
+- **`advices [উপদেশসমূহ]`** presented a non-word as a normal plural. A gloss that teaches the wrong thing is worse
+  than a missing gloss; it now reads `(অশুদ্ধ ৰূপ)`.
+- **`whether [কি নাইবা]`** was simply the wrong sense; it is `হয় নে নহয়`.
+- **"to bite the dust" could not be sourced.** The only hit is a disambiguation page glossing it as "a figure of
+  speech for death", while our key is "fail or be defeated". Recorded unsourced rather than confirmed against a
+  page that says something else.
 
 ### Batch 391, the keyed option carried the wrong Assamese word
 
