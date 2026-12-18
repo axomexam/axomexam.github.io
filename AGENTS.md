@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 367 (batches 1 to 367) |
+| Audited with a ledger | 368 (batches 1 to 368) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 115 files, 2,875 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,841 |
+| Left | 114 files, 2,850 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,866 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,411 |
-| Explanations improved | 11,698 |
+| Structural fixes (answer text did not match its option) | 3,412 |
+| Explanations improved | 11,723 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/ms-office/set-5.json` (batch 368) |
+| Next file, alphabetically | `data/mock-test/computer/ms-office/set-6.json` (batch 369) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 368, the narrow Office articles beat the product pages
+
+`computer/ms-office/set-5.json`: 0 wrong keys, 1 structural (rule A), 16 of 25 quoted, 9 no-source.
+
+- `Microsoft Office password protection` exists and settles Q6 outright: "allows Microsoft Office documents
+  (e.g. Word, Excel, PowerPoint) to be protected with a user-provided password". For this sub-bank, look for the
+  narrow articles first - `Alt-Tab`, `PowerPoint animation`, `Template (word processing)`, this one - before
+  declaring a product fact unsourceable.
+- `Slide show` defines a slide, `Line chart` carries "visualize a trend in data over intervals of time", `PDF`
+  carries the independence-from-application-software sentence, `Clipboard (computing)` what the clipboard holds.
+- Rule A on AVERAGE: "finds the average of values" printed the key; now "works out the mean".
 
 ### Batch 367, four unexpected Office sources
 
