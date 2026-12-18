@@ -1,0 +1,383 @@
+{
+ "batch": 421,
+ "file": "data/mock-test/math/arithmetic/set-8.json",
+ "subject": "Arithmetic (Set 8, ratio, proportion and average)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 4,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "3 : 5",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "a ratio compares two numbers of the same kind, here reduced by 5"
+  },
+  {
+   "q": 1,
+   "answer": "8 : 15",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, chained through the shared term"
+  },
+  {
+   "q": 2,
+   "answer": "6",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "an average stands for the whole list"
+  },
+  {
+   "q": 3,
+   "answer": "72",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence divides an amount by a ratio"
+  },
+  {
+   "q": 4,
+   "answer": "12",
+   "source": "https://en.wikipedia.org/wiki/Proportionality_(mathematics)",
+   "quote": "Property of two varying quantities with a constant ratio",
+   "verdict": "confirmed",
+   "note": "a proportion states a constant ratio between two quantities"
+  },
+  {
+   "q": 5,
+   "answer": "5.5",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same idea, the midpoint of the first ten naturals"
+  },
+  {
+   "q": 6,
+   "answer": "100",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same idea, the sum recovered from the average"
+  },
+  {
+   "q": 7,
+   "answer": "2 : 1",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, once both amounts are in paise"
+  },
+  {
+   "q": 8,
+   "answer": "1 : 1",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, with capital multiplied by time"
+  },
+  {
+   "q": 9,
+   "answer": "18",
+   "source": "https://en.wikipedia.org/wiki/Proportionality_(mathematics)",
+   "quote": "Property of two varying quantities with a constant ratio",
+   "verdict": "confirmed",
+   "note": "the same constant ratio, solved for the fourth term"
+  },
+  {
+   "q": 10,
+   "answer": "6",
+   "source": "https://en.wikipedia.org/wiki/Geometric_mean",
+   "quote": "N-th root of the product of n numbers",
+   "verdict": "confirmed",
+   "note": "the mean proportional of two numbers is their geometric mean, the square root of the product"
+  },
+  {
+   "q": 11,
+   "answer": "25",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same idea, four values"
+  },
+  {
+   "q": 12,
+   "answer": "30 and 40",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, with the two parts adding to 70"
+  },
+  {
+   "q": 13,
+   "answer": "18",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, with the parts adding to 30"
+  },
+  {
+   "q": 14,
+   "answer": "2 : 5",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, with the terms multiplied"
+  },
+  {
+   "q": 15,
+   "answer": "16",
+   "source": "https://en.wikipedia.org/wiki/Proportionality_(mathematics)",
+   "quote": "Property of two varying quantities with a constant ratio",
+   "verdict": "confirmed",
+   "note": "the same constant ratio, extended to a third term"
+  },
+  {
+   "q": 16,
+   "answer": "5",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same idea, five odd numbers"
+  },
+  {
+   "q": 17,
+   "answer": "5 : 3",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, of two capitals"
+  },
+  {
+   "q": 18,
+   "answer": "3 : 2",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, inverted because time falls as speed rises"
+  },
+  {
+   "q": 19,
+   "answer": "75",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same idea, a total recovered from an average"
+  },
+  {
+   "q": 20,
+   "answer": "25",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, with the parts differing by 10"
+  },
+  {
+   "q": 21,
+   "answer": "3 : 2",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, found by dividing the two coefficients"
+  },
+  {
+   "q": 22,
+   "answer": "90",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same idea, a target average set for four tests"
+  },
+  {
+   "q": 23,
+   "answer": "240",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "the same comparison, split three ways"
+  },
+  {
+   "q": 24,
+   "answer": "15",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same idea, five values"
+  }
+ ],
+ "verification_note": "Every key was computed: 15:25 reduced, a:b:c = 8:12:15, 30/5, 3/5 of 120, 3/5 = x/20, the midpoint of 1 to 10, 20x5, 100 paise to 50, 1000x12 against 2000x6, 4/9 = 8/x, sqrt(4x9), 100/4, 3x+4x = 70, 2x+3x = 30, (1x4):(2x5) = 4:10, 8 squared over 4, the five odd numbers, 5000:3000, the inverted speed ratio, 25x3, 7x-5x = 10, 0.2x = 0.3y, 300-210, 3/10 of 800, and 75/5.",
+ "corrected": [
+  {
+   "q": 14,
+   "field": "stem",
+   "was": "The compound ratio of 2 : 3 and 4 : 5 is:",
+   "now": "The compound ratio of 1 : 2 and 4 : 5 is:",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "why": "Q1 chains 2:3 and 4:5 through the shared term and arrives at a:c = 8:15, which is exactly the compound ratio Q14 asked for, so the file asked one fact twice. Q14 now compounds 1:2 with 4:5, giving 4:10, which must be reduced to 2:5. That answer was already among its four options, and no option changed"
+  },
+  {
+   "q": 19,
+   "field": "stem",
+   "was": "The average age of 4 persons is 25. Their total age is:",
+   "now": "The average age of 3 persons is 25. Their total age is:",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "why": "Q6 asked for the sum from an average of 20 over five terms and answered 100. Q19 applied the same formula and also answered 100, so one fact carried two questions. Three persons instead of four gives 75, which was already one of its four options, and the count now differs from Q6 as well"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 8 : 15 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 72 unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5.5 unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2 : 1 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 18 unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 25 unchanged"
+  },
+  {
+   "q": 12,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 18 unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5 unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5 : 3 unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 3 : 2 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 25 unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 3 : 2 unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 90 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 240 unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 15 unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Ratio, proportion and average. All 25 keys are correct and every one was computed. Two duplicate facts: Q14 repeated the compound ratio that Q1 computes, and Q19 repeated Q6's sum-from-average with the same answer 100. Both were retargeted inside their existing options. No structural and no language defect. All 25 explanations were rewritten. The file arrived with 23 of 25 keys on A, so 16 moves were needed. Sourcing is 24 of 25, the highest of any file so far."
+ },
+ "blind_full": {
+  "seed": 421,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

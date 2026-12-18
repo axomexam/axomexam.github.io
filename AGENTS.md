@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 419 ledgers (batch numbers 1 to 420, **383 was never used**) |
+| Audited with a ledger | 420 ledgers (batch numbers 1 to 421, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 63 files, 1,575 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic sets 8-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 15,141 |
+| Left | 62 files, 1,550 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic sets 9-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 15,166 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 12,955 |
+| Explanations improved | 12,980 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-8.json` (batch 421) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-9.json` (batch 422) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 421, two duplicates in one file, and opening an explanation with its formula
+
+`math/arithmetic/set-8.json` (ratio, proportion, average), deep mode: **0 wrong keys, 2 duplicate facts**, 25
+explanations rewritten, **16 swaps**, **24 of 25 sourced** (highest of any file), blind read **25/25**.
+
+- **Two duplicates in one file.** Q14 asked for the compound ratio of the very pair Q1 chains, so both gave 8:15. Q6 and
+  Q19 both applied sum = average x count and both answered 100. Both were retargeted inside their existing options: Q14 now
+  needs the reduction 4:10 to 2:5, and Q19 uses three persons to give 75.
+- **Check the option list before designing a replacement.** Both new answers already existed as options, so no option text
+  moved - the cheapest possible rewrite.
+- **When Assamese lands short, open with the formula.** For average and share items the contrast clause was not enough;
+  starting with "গড় = মুঠ যোগফল ÷ পদ সংখ্যা" added length and real content at the same time.
 
 ### Batch 420, a fraction that is a percentage, and why the obvious replacement failed rule A
 
