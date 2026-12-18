@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 423 ledgers (batch numbers 1 to 424, **383 was never used**) |
+| Audited with a ledger | 424 ledgers (batch numbers 1 to 425, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 59 files, 1,475 questions — `reasoning/analytical-critical-reasoning` started (set-1 done, 9 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,241 |
+| Left | 58 files, 1,450 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-2 done, 8 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,266 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,055 |
+| Explanations improved | 13,080 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-2.json` (batch 425) |
+| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-3.json` (batch 426) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 425, a one-word key that leaked, and the same layout as set-1
+
+`reasoning/analytical-critical-reasoning/set-2.json`, deep mode: **0 wrong keys, 0 duplicate facts, 0 language defects**,
+1 crosscheck rule A fix, 25 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **Rule A bites hardest on one-word logical answers.** Q24 asked "If A is necessary for B, and B is true, then A is?" with
+  the key "True", so the key was printed in the stem. The stem now says "B holds". A stem has to state its premise, and a
+  single-word answer is that premise's own word, so this shape will keep recurring in logic sets.
+- **The explanation defect repeated exactly.** 23 of 25 only restated the option, same as set-1. Expect this in the
+  remaining eight files.
+- **The layout repeated exactly too:** A7 B6 C6 D6 in four blocks, run 7, 12 moves. Same generator, same shape.
+- **A `"0-24"` range in a verified file fails coverage.** It registers as an extra index. Bulk changes go in
+  `bulk_corrections`, never in `corrected`.
 
 ### Batch 424, the first reasoning file, and a spread that was right but blocked
 
