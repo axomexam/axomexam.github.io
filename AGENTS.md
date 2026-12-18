@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 355 (batches 1 to 355) |
+| Audited with a ledger | 356 (batches 1 to 356) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 127 files, 3,175 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,541 |
+| Left | 126 files, 3,150 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,566 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,383 |
-| Explanations improved | 11,398 |
+| Structural fixes (answer text did not match its option) | 3,385 |
+| Explanations improved | 11,423 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-3.json` (batch 356) |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-4.json` (batch 357) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,23 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 356, the password rule the page argues against
+
+`computer/comp-fundamentals/set-3.json` was the cleanest computer file so far: no wrong key, 21 of 25 matched
+their pages on the first pass. Two premises moved:
+
+- "A strong password should have letters, numbers and special characters" is textbook, but Password strength
+  says strength "is a function of length, complexity, and unpredictability" and warns that requiring character
+  classes "can be expected to reduce an attacker's work factor". The page does state the policy in the context
+  of generated passwords ("by always producing a mix of letters, numbers, and special characters"), so the stem
+  became "Password policies commonly require a mix of?" - same key, true statement.
+- A plotter prints "vector graphics drawings" and kept "a niche for producing very large drawings". It never
+  mentions maps, so the option dropped "and maps" in both languages.
+
+Network and security definitions in this subject are safe: LAN/WAN/MAN all carry the textbook definitions
+verbatim, and the WAN page even says "The Internet may be considered a WAN." The Recycle Bin question is
+answered from Trash (computing), which names the Windows implementation and the grace period.
 
 ### Batch 355, megabytes and gigabytes with two readings, and a label no page states
 
