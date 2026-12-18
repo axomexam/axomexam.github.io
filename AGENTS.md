@@ -7097,19 +7097,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 387 (batches 1 to 387) |
+| Audited with a ledger | 388 (batches 1 to 388) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 95 files, 2,375 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..4 done |
-| Questions scanned | 14,341 |
+| Left | 94 files, 2,350 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..5 done |
+| Questions scanned | 14,366 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,181 |
+| Explanations improved | 12,204 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-5.json` (batch 388) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-6.json` (batch 389) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7413,6 +7413,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 388, deep check mode found what the gate cannot
+
+`english/vocabulary/set-5.json`, deep mode: 0 wrong keys, 0 duplicates, **1 stem rewrite, 2 wrong Assamese glosses**,
+14 of 25 quoted, blind read **25/25**.
+
+- **Q16 `peace` was glossed শাস্তি** (punishment) instead of শান্তি. The English side is spotless. This is the
+  batch-308 Q13 trap in its purest form - only a side-by-side read of the two option sets finds it.
+- **Rule E fired on Q22** because the stem said "pretends to be what he is **not**". The negation was part of the
+  definition, not of the question, but the rule is the rule: a stem that trips it is a defect. Reworded to
+  "pretends to be better than he really is", meaning and source unchanged. **Do not waive the gate because the
+  rule is technically a false positive - reword the stem.**
+- **`wsearch.py` earned its place**: `Call a spade a spade` and `At sixes and sevens` are real Wikipedia articles
+  that a title guess never finds. Two of the 14 sources in this file came from full-text search.
 
 ### Batch 387, the answer-naming check caught my own sentence
 
