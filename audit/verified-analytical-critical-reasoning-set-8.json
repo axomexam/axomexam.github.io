@@ -1,0 +1,278 @@
+{
+ "batch": 431,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-8.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 8, row positions, seating, clock angles, calendar)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 7,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "29th",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "verdict": "confirmed",
+   "note": "position from the other end is total minus position plus one"
+  },
+  {
+   "q": 1,
+   "answer": "0",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "verdict": "confirmed",
+   "note": "two positions from opposite ends"
+  },
+  {
+   "q": 2,
+   "answer": "34",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "verdict": "confirmed",
+   "note": "the person is counted from both ends"
+  },
+  {
+   "q": 3,
+   "answer": "24",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "verdict": "confirmed",
+   "note": "same double count"
+  },
+  {
+   "q": 4,
+   "answer": "14",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "verdict": "confirmed",
+   "note": "people before, after and the person himself"
+  },
+  {
+   "q": 5,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "verdict": "confirmed",
+   "note": "the gap between two ranks"
+  },
+  {
+   "q": 6,
+   "answer": "14th",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "verdict": "confirmed",
+   "note": "mirror position in an even row"
+  },
+  {
+   "q": 7,
+   "answer": "B",
+   "source": "https://en.wikipedia.org/wiki/Total_order",
+   "quote": "Order whose elements are all comparable",
+   "verdict": "confirmed",
+   "note": "A before B and B before C puts B in the middle"
+  },
+  {
+   "q": 8,
+   "answer": "T",
+   "source": "https://en.wikipedia.org/wiki/Seating_assignment",
+   "quote": "Scheme utilized for seating groups of individuals",
+   "verdict": "confirmed",
+   "note": "left to right order in a row"
+  },
+  {
+   "q": 9,
+   "answer": "D",
+   "source": "https://en.wikipedia.org/wiki/Seating_assignment",
+   "quote": "Scheme utilized for seating groups of individuals",
+   "verdict": "confirmed",
+   "note": "five people in a row"
+  },
+  {
+   "q": 10,
+   "answer": "A",
+   "source": "https://en.wikipedia.org/wiki/Seating_assignment",
+   "quote": "Scheme utilized for seating groups of individuals",
+   "verdict": "confirmed",
+   "note": "four people in a row"
+  },
+  {
+   "q": 11,
+   "answer": "22",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "verdict": "confirmed",
+   "note": "combining a relative offset with two absolute positions"
+  },
+  {
+   "q": 12,
+   "answer": "5",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "verdict": "confirmed",
+   "note": "two positions from opposite ends in a row of 30"
+  },
+  {
+   "q": 13,
+   "answer": "C",
+   "source": "https://en.wikipedia.org/wiki/Seating_assignment",
+   "quote": "Scheme utilized for seating groups of individuals",
+   "verdict": "confirmed",
+   "note": "both ends fixed"
+  },
+  {
+   "q": 14,
+   "answer": "Fourth",
+   "source": "https://en.wikipedia.org/wiki/Seating_assignment",
+   "quote": "Scheme utilized for seating groups of individuals",
+   "verdict": "confirmed",
+   "note": "six people, four places fixed"
+  },
+  {
+   "q": 15,
+   "answer": "90°",
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "Mathematical question",
+   "verdict": "confirmed",
+   "note": "angle between the hands at a whole hour"
+  },
+  {
+   "q": 16,
+   "answer": "180°",
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "Mathematical question",
+   "verdict": "confirmed",
+   "note": "opposite hands"
+  },
+  {
+   "q": 17,
+   "answer": "90°",
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "Mathematical question",
+   "verdict": "confirmed",
+   "note": "three hours apart"
+  },
+  {
+   "q": 18,
+   "answer": "12:00",
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "Mathematical question",
+   "verdict": "confirmed",
+   "note": "the hands overlap"
+  },
+  {
+   "q": 19,
+   "answer": "105°",
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "Mathematical question",
+   "verdict": "confirmed",
+   "note": "half past two"
+  },
+  {
+   "q": 20,
+   "answer": "37.5°",
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "Mathematical question",
+   "verdict": "confirmed",
+   "note": "quarter past four"
+  },
+  {
+   "q": 21,
+   "answer": "Thursday",
+   "source": "https://en.wikipedia.org/wiki/Modular_arithmetic",
+   "quote": "Computation modulo a fixed integer",
+   "verdict": "confirmed",
+   "note": "weekday repeats every seven days"
+  },
+  {
+   "q": 22,
+   "answer": "Thursday",
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "Methods to calculate the day of the week",
+   "verdict": "confirmed",
+   "note": "January has 31 days"
+  },
+  {
+   "q": 23,
+   "answer": "Saturday",
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "Methods to calculate the day of the week",
+   "verdict": "confirmed",
+   "note": "15 August 2026 is the 227th day of a common year"
+  },
+  {
+   "q": 24,
+   "answer": "C",
+   "source": "https://en.wikipedia.org/wiki/Comparison_(mathematics)",
+   "quote": "Mathematical relation making a non-equal comparison",
+   "verdict": "confirmed",
+   "note": "a taller-than chain"
+  }
+ ],
+ "verification_note": "Every item is a fixed procedure, so each key was worked out. Q0 to Q6 and Q11 to Q12 are rank arithmetic: the position from the other end is total minus position plus one, and a person counted from both ends is added twice. Q7 to Q10 and Q13 to Q14 are linear seatings solved by placing the fixed people and filling the gaps. Q15 to Q20 are clock angles, where each hour is 30 degrees and the hour hand also drifts half a degree per minute. Q21 to Q23 are weekday arithmetic modulo 7. Q23 was double checked against the calendar: 15 August 2026 is the 227th day of a common year starting on a Thursday, and 226 mod 7 is 2, which lands on Saturday.",
+ "corrected": [
+  {
+   "q": 6,
+   "field": "stem+options",
+   "was": "'In a row of 25 people, M is 13th from the right. What is M's position from the left?' key 13th",
+   "now": "'In a row of 26 people, M is 13th from the right...' key 14th, options 12th / 13th / 14th / 15th",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "why": "crosscheck rule A. An odd row has its middle at 13, so the mirror position of 13th from the right IS 13th from the left: the answer was printed in the stem and a student could copy it without doing any arithmetic. An even row breaks the symmetry, 26 minus 13 plus 1 is 14th, and the stem's 13th becomes a trap distractor instead of a free answer"
+  },
+  {
+   "q": 6,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 14th unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 180° unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text C unchanged"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "0-24",
+   "field": "explanation",
+   "was": "all 25 explanations were bare arithmetic or restatements, 21 to 90 characters, and 23 of the 25 Assamese versions were under 100",
+   "now": "every explanation states the rule and the arithmetic, 100 to 145 characters in both languages",
+   "source": "https://en.wikipedia.org/wiki/Ranking",
+   "quote": "Relationship between items in a set",
+   "why": "the gate failed all 25 on EXPL.tautology or EXPL.too_short, the third file in a row where every item failed"
+  },
+  {
+   "q": "7,8,9,10,13,24",
+   "field": "option_as",
+   "was": "bare Latin initials A, B, C, D, E, P, Q, R, S, T identical in both languages",
+   "now": "glossed as A (আখৰ)",
+   "source": null,
+   "quote": null,
+   "why": "parity gate: a bare Latin letter carries no Assamese. The gate only excuses a bare option when its letters are all i, v or x"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct and each is a fixed procedure, so all were worked out. One rule A defect, and it is the sharpest kind: an odd row has its middle at 13, so asking for the mirror position of 13th from the right returned 13th, the stem's own number. The fix was to make the row even, which turns the stem's 13th into a trap. Six option sets carried bare initials with no Assamese. All 25 explanations failed, the third file in a row. The spread arrived at A6 B6 C7 D6 with runs of 2, so 3 moves reached the exact target."
+ },
+ "blind_full": {
+  "seed": 431,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

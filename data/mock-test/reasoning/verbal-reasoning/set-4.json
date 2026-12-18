@@ -34,31 +34,31 @@
     },
     {
       "q": {
-        "en": "Find the odd one: Dog, Cat, Goat, Crow",
-        "as": "বেলেগটো বাছক: কুকুৰ, মেকুৰী, ছাগলী, কাউৰী"
+        "en": "Which of these four animals is the odd one out?",
+        "as": "এই চাৰিটা প্ৰাণীৰ কোনটো বেলেগ?"
       },
       "options": [
         {
-          "en": "Crow",
-          "as": "কাউৰী"
+          "en": "Cat",
+          "as": "মেকুৰী"
         },
         {
           "en": "Dog",
           "as": "কুকুৰ"
         },
         {
-          "en": "Cat",
-          "as": "মেকুৰী"
+          "en": "Crow",
+          "as": "কাউৰী"
         },
         {
           "en": "Goat",
           "as": "ছাগলী"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Crow is a bird, whereas dog, cat and goat are mammals. Hence Crow is the odd one out.",
-        "as": "কাউৰী এটা চৰাই, কিন্তু কুকুৰ, মেকুৰী আৰু ছাগলী স্তন্যপায়ী প্ৰাণী। সেয়ে কাউৰী বেলেগ।"
+        "en": "A dog, a cat and a goat are all mammals, while a crow is a bird, so the crow is the odd one out here.",
+        "as": "কুকুৰ, মেকুৰী আৰু ছাগলী স্তন্যপায়ী, কিন্তু কাউৰী এটা চৰাই, সেয়ে কাউৰী বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো কাউৰী হয়।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The terms are squares of 2, 3, 4 and 5 (4=2², 9=3², 16=4², 25=5²); the next term is 6² = 36.",
-        "as": "সংখ্যাকেইটা ক্ৰমে 2, 3, 4 আৰু 5 ৰ বৰ্গ (4=2², 9=3², 16=4², 25=5²); সেয়ে পৰৱৰ্তী সংখ্যা 6² = 36।"
+        "en": "The terms are the squares of 2, 3, 4 and 5, so the next term is the square of 6, which is 36 exactly.",
+        "as": "পদবোৰ 2, 3, 4, 5 ৰ বৰ্গ, সেয়ে পৰৱৰ্তী পদ 6 ৰ বৰ্গ, অৰ্থাৎ 36 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 36 হয়।"
       }
     },
     {
@@ -97,26 +97,26 @@
       },
       "options": [
         {
-          "en": "UJHFS",
-          "as": "UJHFS"
+          "en": "SHFDQ",
+          "as": "SHFDQ (ইংৰাজী আখৰ)"
         },
         {
-          "en": "SHFDQ",
-          "as": "SHFDQ"
+          "en": "UJHFS",
+          "as": "UJHFS (ইংৰাজী আখৰ)"
         },
         {
           "en": "UJHFR",
-          "as": "UJHFR"
+          "as": "UJHFR (ইংৰাজী আখৰ)"
         },
         {
           "en": "VJIGT",
-          "as": "VJIGT"
+          "as": "VJIGT (ইংৰাজী আখৰ)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "In the given code each letter of LION moves one step forward (L→M, I→J, O→P, N→O). Applying the same rule, TIGER becomes UJHFS.",
-        "as": "দিয়া সংকেতত LION ৰ প্ৰতিটো আখৰ এখোজ আগুৱাইছে (L→M, I→J, O→P, N→O)। একে নিয়ম প্ৰয়োগ কৰি TIGER → UJHFS।"
+        "en": "Each letter moves one step forward, so T becomes U, I becomes J, G becomes H, E becomes F and R becomes S, giving UJHFS.",
+        "as": "প্ৰতিটো আখৰ এখোজ আগবাঢ়ে, সেয়ে T→U, I→J, G→H, E→F, R→S হৈ UJHFS পোৱা যায় সেয়ে উত্তৰটো UJHFS হয়।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The brother of her mother is her maternal uncle, so his son is her cousin.",
-        "as": "তাইৰ মাকৰ ভাই তাইৰ মামা; তেওঁৰ পুত্ৰই তাইৰ খেৰুৱা ভাই (cousin) হয়।"
+        "en": "The brother of the woman's mother is her maternal uncle, and the son of that uncle is her own cousin.",
+        "as": "মহিলাগৰাকীৰ মাকৰ ভাই তাইৰ মামা, আৰু সেই মামাৰ পুত্ৰই তাইৰ খেৰুৱা ভাই হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো খেৰুৱা ভাই হয়।"
       }
     },
     {
@@ -155,32 +155,32 @@
       },
       "options": [
         {
-          "en": "Answer",
-          "as": "উত্তৰ"
+          "en": "Book",
+          "as": "কিতাপ"
         },
         {
           "en": "Exam",
           "as": "পৰীক্ষা"
         },
         {
-          "en": "Book",
-          "as": "কিতাপ"
+          "en": "Answer",
+          "as": "উত্তৰ"
         },
         {
           "en": "Doubt",
           "as": "সন্দেহ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "A key is used to open or solve a lock; in the same way an answer is used to solve a question.",
-        "as": "চাবিৰে তলা খোলা বা সমাধান কৰা হয়; একেদৰে উত্তৰৰে প্ৰশ্ন সমাধান কৰা হয়।"
+        "en": "A key opens a lock and an answer solves a question, so the relation is the thing that resolves the other.",
+        "as": "চাবিয়ে তলা খোলে আৰু উত্তৰে প্ৰশ্ন সমাধান কৰে, সেয়ে সম্পৰ্কটো এটাই আনটো সমাধান কৰাৰ সম্পৰ্ক সেয়ে উত্তৰটো উত্তৰ হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: 2, 3, 5, 7, 9, 11",
-        "as": "বেলেগটো বাছক: 2, 3, 5, 7, 9, 11"
+        "en": "Which of these four numbers is the odd one out?",
+        "as": "এই চাৰিটা সংখ্যাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -202,8 +202,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "2, 3, 5, 7 and 11 are prime numbers, but 9 is composite (9 = 3×3). Hence 9 is the odd one.",
-        "as": "2, 3, 5, 7 আৰু 11 মৌলিক সংখ্যা, কিন্তু 9 যৌগিক (9 = 3×3)। সেয়ে 9 বেলেগ।"
+        "en": "2, 3, 5, 7 and 11 are prime numbers, while 9 is 3 times 3 and so composite, which makes 9 the odd one out.",
+        "as": "2, 3, 5, 7 আৰু 11 মৌলিক সংখ্যা, কিন্তু 9 = 3 × 3, সেয়ে 9 বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো 9 হয় সেয়ে উত্তৰটো 9 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -214,25 +214,25 @@
       "options": [
         {
           "en": "DEF",
-          "as": "DEF"
-        },
-        {
-          "en": "DFH",
-          "as": "DFH"
-        },
-        {
-          "en": "CEH",
-          "as": "CEH"
+          "as": "DEF (ইংৰাজী আখৰ)"
         },
         {
           "en": "DGI",
-          "as": "DGI"
+          "as": "DGI (ইংৰাজী আখৰ)"
+        },
+        {
+          "en": "CEH",
+          "as": "CEH (ইংৰাজী আখৰ)"
+        },
+        {
+          "en": "DFH",
+          "as": "DFH (ইংৰাজী আখৰ)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Each term is obtained by moving all its letters one step forward: ACE→BDF→CEG. The next term is therefore DFH.",
-        "as": "প্ৰতিটো পদত সকলো আখৰ এখোজ আগুৱাইছে: ACE→BDF→CEG। সেয়ে পৰৱৰ্তী পদ DFH।"
+        "en": "Every letter of each term moves one step forward, ACE then BDF then CEG, so the next term in the series is DFH.",
+        "as": "প্ৰতিটো পদৰ সকলো আখৰ এখোজ আগবাঢ়ে, ACE, BDF, CEG, সেয়ে পৰৱৰ্তী পদ DFH হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো DFH হয়।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "If today is Wednesday, tomorrow is Thursday and the day after tomorrow is Friday.",
-        "as": "আজি বুধবাৰ হ'লে কাইলৈ বৃহস্পতিবাৰ আৰু পৰহু শুক্ৰবাৰ হয়।"
+        "en": "Tomorrow after Wednesday is Thursday, and the day after tomorrow is Friday, so the answer is Friday.",
+        "as": "বুধবাৰৰ পিছদিনা বৃহস্পতিবাৰ আৰু তাৰ পিছদিনা শুক্ৰবাৰ, সেয়ে উত্তৰটো শুক্ৰবাৰ হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো শুক্ৰবাৰ হয়।"
       }
     },
     {
@@ -271,12 +271,12 @@
       },
       "options": [
         {
-          "en": "7 km",
-          "as": "7 কি.মি."
-        },
-        {
           "en": "5 km",
           "as": "5 কি.মি."
+        },
+        {
+          "en": "7 km",
+          "as": "7 কি.মি."
         },
         {
           "en": "1 km",
@@ -287,7 +287,7 @@
           "as": "12 কি.মি."
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "The 4 km east and 3 km north motions are at right angles, so by Pythagoras the distance is √(4²+3²) = √25 = 5 km.",
         "as": "4 কি.মি. পূব আৰু 3 কি.মি. উত্তৰৰ গতিপথে সমকোণ কৰে; পাইথাগোৰাছৰ সূত্ৰমতে দূৰত্ব = √(4²+3²) = √25 = 5 কি.মি.।"
@@ -318,14 +318,14 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Thread is used together with a needle, just as ink is used together with a pen.",
-        "as": "চূঁচাৰ লগত সূতা ব্যৱহাৰ হয়, একেদৰে কলমৰ লগত চিয়াহী ব্যৱহাৰ হয়।"
+        "en": "Thread is used together with a needle, and ink is used together with a pen, so the relation is the thing used with it.",
+        "as": "চূঁচাৰ লগত সূতা ব্যৱহাৰ হয় আৰু কলমৰ লগত চিয়াহী, সেয়ে সম্পৰ্কটো লগত ব্যৱহৃত বস্তুৰ সম্পৰ্ক সেয়ে উত্তৰটো চিয়াহী হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Hockey, Cricket, Chess, Football",
-        "as": "বেলেগটো বাছক: হকী, ক্ৰিকেট, দবা, ফুটবল"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -333,22 +333,22 @@
           "as": "হকী"
         },
         {
-          "en": "Chess",
-          "as": "দবা"
+          "en": "Football",
+          "as": "ফুটবল"
         },
         {
           "en": "Cricket",
           "as": "ক্ৰিকেট"
         },
         {
-          "en": "Football",
-          "as": "ফুটবল"
+          "en": "Chess",
+          "as": "দবা"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Hockey, cricket and football are outdoor games played with a ball, while chess is an indoor board game. Hence Chess is the odd one.",
-        "as": "হকী, ক্ৰিকেট আৰু ফুটবল বলৰে খেলা বাহিৰৰ খেল, কিন্তু দবা ঘৰৰ ভিতৰত খেলা ব'ৰ্ড গেম। সেয়ে দবা বেলেগ।"
+        "en": "Hockey, cricket and football are played with a ball out of doors, while chess is an indoor board game, so chess is the odd one.",
+        "as": "হকী, ক্ৰিকেট আৰু ফুটবল বাহিৰত বলেৰে খেলা হয়, কিন্তু দবা ঘৰৰ ভিতৰৰ ব'ৰ্ড গেম, সেয়ে দবা বেলেগ সেয়ে উত্তৰটো দবা হয়।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Each term is one-third of the previous term: 81÷3=27, 27÷3=9, 9÷3=3, so 3÷3 = 1.",
-        "as": "প্ৰতিটো সংখ্যা পূৰ্বৰ সংখ্যাৰ এক তৃতীয়াংশ: 81÷3=27, 27÷3=9, 9÷3=3, সেয়ে 3÷3 = 1।"
+        "en": "Each term is one third of the one before it, so 81, 27, 9 and 3 are followed by 3 divided by 3, which is 1.",
+        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ এক তৃতীয়াংশ, সেয়ে 81, 27, 9, 3 ৰ পিছত 3 ÷ 3 = 1 আহে বুলি ক'ব পাৰি সেয়ে উত্তৰটো 1 হয়।"
       }
     },
     {
@@ -387,23 +387,23 @@
       },
       "options": [
         {
-          "en": "Must be true",
-          "as": "অৱশ্যে সত্য"
+          "en": "Cannot be concluded",
+          "as": "সিদ্ধান্ত কৰিব নোৱাৰি"
         },
         {
           "en": "Must be false",
           "as": "অৱশ্যে অসত্য"
         },
         {
-          "en": "Cannot be concluded",
-          "as": "সিদ্ধান্ত কৰিব নোৱাৰি"
+          "en": "Must be true",
+          "as": "অৱশ্যে সত্য"
         },
         {
           "en": "True always",
           "as": "সদায় সত্য"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "No cat is a dog, so cats and dogs are completely separate; that some dogs are pets gives no definite link between cats and pets. Hence it cannot be concluded.",
         "as": "কোনো মেকুৰী কুকুৰ নহয়, গতিকে মেকুৰী আৰু কুকুৰ সম্পূৰ্ণ সুকীয়া; কিছুমান কুকুৰ পোহনীয়া বুলি জানিলেও মেকুৰী আৰু পোহনীয়াৰ মাজত নিশ্চিত সম্পৰ্ক নাই। সেয়ে সিদ্ধান্ত কৰিব নোৱাৰি।"
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Total students = rank from left + rank from right − 1 = 8 + 12 − 1 = 19.",
-        "as": "মুঠ ছাত্ৰ = বাওঁফালৰ স্থান + সোঁফালৰ স্থান − 1 = 8 + 12 − 1 = 19।"
+        "en": "The total is the left rank plus the right rank minus one, so 8 plus 12 minus 1 gives a total of 19 here.",
+        "as": "মুঠ = বাওঁফালৰ স্থান + সোঁফালৰ স্থান − 1 = 8 + 12 − 1 = 19 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 19 হয় সেয়ে উত্তৰটো 19 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -453,24 +453,24 @@
           "as": "ৰন্ধা"
         },
         {
-          "en": "Hunger",
-          "as": "ভোক"
-        },
-        {
           "en": "Plate",
           "as": "থালী"
+        },
+        {
+          "en": "Hunger",
+          "as": "ভোক"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Water removes thirst; in the same way food removes hunger, so Food is related to Hunger.",
-        "as": "পানীয়ে পিয়াহ নিবাৰণ কৰে; একেদৰে খাদ্যই ভোক নিবাৰণ কৰে, সেয়ে খাদ্যৰ লগত ভোক।"
+        "en": "Water removes thirst and food removes hunger, so the relation is the thing that satisfies that need.",
+        "as": "পানীয়ে পিয়াহ নিবাৰণ কৰে আৰু খাদ্যই ভোক, সেয়ে সম্পৰ্কটো প্ৰয়োজন পূৰণ কৰা বস্তুৰ সম্পৰ্ক সেয়ে উত্তৰটো ভোক হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd pair: Hot-Cold, Day-Night, Tall-Short, Black-Dark",
-        "as": "বেলেগ যোৰ: গৰম-ঠাণ্ডা, দিন-ৰাতি, ওখ-চুটি, ক'লা-আন্ধাৰ"
+        "en": "In three of these pairs the two words are opposites. Which pair is of a different kind?",
+        "as": "এই চাৰিটা যোৰৰ তিনিটাত দুয়োটা শব্দ পৰস্পৰ বিপৰীত। কোনটো যোৰ বেলেগ ধৰণৰ?"
       },
       "options": [
         {
@@ -507,22 +507,22 @@
           "as": "28"
         },
         {
-          "en": "29",
-          "as": "29"
-        },
-        {
           "en": "30",
           "as": "30"
+        },
+        {
+          "en": "29",
+          "as": "29"
         },
         {
           "en": "32",
           "as": "32"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The differences between consecutive terms are 1, 3, 5, 7, ...; the next difference is 9, so 21 + 9 = 30.",
-        "as": "ক্ৰমিক পদবোৰৰ পাৰ্থক্য ক্ৰমে 1, 3, 5, 7, ...; পৰৱৰ্তী পাৰ্থক্য 9, সেয়ে 21 + 9 = 30।"
+        "en": "The gaps between the terms are 1, 3, 5 and 7, so the next gap is 9 and 21 plus 9 gives the term 30 here.",
+        "as": "পদবোৰৰ পাৰ্থক্য 1, 3, 5, 7, সেয়ে পৰৱৰ্তী পাৰ্থক্য 9 আৰু 21 + 9 = 30 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 30 হয়।"
       }
     },
     {
@@ -533,25 +533,25 @@
       "options": [
         {
           "en": "TXBO",
-          "as": "TXBO"
+          "as": "TXBO (ইংৰাজী আখৰ)"
         },
         {
           "en": "VZDP",
-          "as": "VZDP"
+          "as": "VZDP (ইংৰাজী আখৰ)"
         },
         {
           "en": "VZDQ",
-          "as": "VZDQ"
+          "as": "VZDQ (ইংৰাজী আখৰ)"
         },
         {
           "en": "PXDQ",
-          "as": "PXDQ"
+          "as": "PXDQ (ইংৰাজী আখৰ)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "Each letter of ROAD moves three steps forward (R→U, O→R, A→D, D→G). Applying the same rule, SWAN becomes VZDQ.",
-        "as": "ROAD ৰ প্ৰতিটো আখৰ তিনিখোজ আগুৱাইছে (R→U, O→R, A→D, D→G)। একে নিয়ম প্ৰয়োগ কৰি SWAN → VZDQ।"
+        "en": "Each letter moves three steps forward, so S becomes V, W becomes Z, A becomes D and N becomes Q, giving VZDQ.",
+        "as": "প্ৰতিটো আখৰ তিনিখোজ আগবাঢ়ে, সেয়ে S→V, W→Z, A→D, N→Q হৈ VZDQ পোৱা যায় সেয়ে উত্তৰটো VZDQ হয় সেয়ে উত্তৰটো VZDQ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A + B means A is the father of B, so P + Q means P is the father of Q.",
-        "as": "A + B ৰ অৰ্থ A হৈছে Bৰ পিতৃ, সেয়ে P + Q ৰ অৰ্থ P হৈছে Qৰ পিতৃ।"
+        "en": "The stem fixes A plus B as A being the father of B, so P plus Q says that P is the father of Q here.",
+        "as": "A + B ৰ অৰ্থ A হৈছে B ৰ পিতৃ, সেয়ে P + Q ৰ অৰ্থ P হৈছে Q ৰ পিতৃ হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 'P হৈছে Qৰ পিতৃ' হয়।"
       }
     },
     {
@@ -594,28 +594,28 @@
           "as": "কেৱল সাগৰ"
         },
         {
-          "en": "Fish",
-          "as": "মাছ"
+          "en": "Ship",
+          "as": "জাহাজ"
         },
         {
           "en": "Port",
           "as": "বন্দৰ"
         },
         {
-          "en": "Ship",
-          "as": "জাহাজ"
+          "en": "Fish",
+          "as": "মাছ"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "A farmer works in the field; similarly a sailor works on a ship, which is his place of work.",
-        "as": "কৃষকে পথাৰত কাম কৰে; একেদৰে নাৱিকে জাহাজত কাম কৰে, যিটো তেওঁৰ কৰ্মক্ষেত্ৰ।"
+        "en": "A farmer works in a field and a sailor works on a ship, so the relation is a worker and the place of work.",
+        "as": "কৃষকে পথাৰত কাম কৰে আৰু নাৱিকে জাহাজত, সেয়ে সম্পৰ্কটো কৰ্মী আৰু কৰ্মক্ষেত্ৰৰ সম্পৰ্ক সেয়ে উত্তৰটো জাহাজ হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Oxygen, Hydrogen, Nitrogen, Water",
-        "as": "বেলেগটো বাছক: অক্সিজেন, হাইড্ৰজেন, নাইট্ৰজেন, পানী"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -637,8 +637,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Oxygen, hydrogen and nitrogen are chemical elements, while water is a compound (H₂O). Hence Water is the odd one.",
-        "as": "অক্সিজেন, হাইড্ৰজেন আৰু নাইট্ৰজেন ৰাসায়নিক মৌল, কিন্তু পানী এটা যৌগ (H₂O)। সেয়ে পানী বেলেগ।"
+        "en": "Oxygen, hydrogen and nitrogen are elements, while water is a compound of hydrogen and oxygen, so water is the odd one.",
+        "as": "অক্সিজেন, হাইড্ৰজেন আৰু নাইট্ৰজেন মৌল, কিন্তু পানী এটা যৌগ, সেয়ে পানী বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো পানী হয়।"
       }
     },
     {
@@ -648,8 +648,8 @@
       },
       "options": [
         {
-          "en": "10",
-          "as": "10"
+          "en": "4",
+          "as": "4"
         },
         {
           "en": "21",
@@ -660,14 +660,14 @@
           "as": "1"
         },
         {
-          "en": "4",
-          "as": "4"
+          "en": "10",
+          "as": "10"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The rule is subtraction: 8−6=2 and 9−5=4, so 7−3 = 4.",
-        "as": "নিয়মটো হৈছে বিয়োগ: 8−6=2 আৰু 9−5=4, সেয়ে 7−3 = 4।"
+        "en": "The rule is subtraction, since 8 minus 6 is 2 and 9 minus 5 is 4, so 7 minus 3 gives the answer 4 exactly.",
+        "as": "নিয়মটো বিয়োগ, কাৰণ 8 − 6 = 2 আৰু 9 − 5 = 4, সেয়ে 7 − 3 = 4 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 4 হয়।"
       }
     },
     {
@@ -695,14 +695,14 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "In the series, only the number 34 has the digit 4 preceded by the digit 3, so there is exactly one such 4.",
-        "as": "শ্ৰেণীত কেৱল 34 সংখ্যাটোতহে 3ৰ পিছত 4 আছে, সেয়ে এনে 4 কেৱল এটা।"
+        "en": "Only in 34 does a 4 follow a 3, since 14, 24 and 44 have other digits before their 4, so there is one.",
+        "as": "কেৱল 34 তহে 3 ৰ পিছত 4 আছে; 14, 24, 44 ত 4 ৰ আগত অন্য অংক, সেয়ে এনে 4 এটাই আছে সেয়ে উত্তৰটো এটা হয়।"
       }
     },
     {
       "q": {
-        "en": "If North-East becomes North, then South-East becomes?",
-        "as": "যদি উত্তৰ-পূব উত্তৰ হয়, তেন্তে দক্ষিণ-পূব কি হ’ব?"
+        "en": "If West becomes South, then East becomes?",
+        "as": "পশ্চিমৰ নাম দক্ষিণ হ'লে পূবৰ নাম কি হ'ব?"
       },
       "options": [
         {
@@ -722,10 +722,10 @@
           "as": "পূব"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "North-East becoming North means a 45° anticlockwise rotation; applying the same to South-East gives East.",
-        "as": "উত্তৰ-পূব উত্তৰ হোৱাৰ অৰ্থ 45° ঘূৰণ; একেদৰে দক্ষিণ-পূব ঘূৰালে পূব হয়।"
+        "en": "West becoming South is a quarter turn anticlockwise, and that same turn carries East round to North.",
+        "as": "পশ্চিমক দক্ষিণ নাম দিলে কম্পাছ চতুৰ্থাংশ ঘড়ীৰ বিপৰীত দিশে ঘূৰে, আৰু একে ঘূৰ্ণণে পূবক উত্তৰলৈ লৈ যায়।"
       }
     }
   ]

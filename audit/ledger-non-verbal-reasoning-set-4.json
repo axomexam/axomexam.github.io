@@ -1,0 +1,151 @@
+{
+ "batch": 437,
+ "file": "data/mock-test/reasoning/non-verbal-reasoning/set-4.json",
+ "subject": "Reasoning (Non-verbal reasoning, Set 4, solids, dice, nets, symmetry and counting)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 7,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 30,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 7,
+  "total_corrections": 31,
+  "explanation_rewrites": 25,
+  "language_fixes": 3,
+  "rebalanced": 12,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. Three negative stems (Q0, Q5, Q18). Q0 also had two options saying the same thing and a negative option, so it was rebuilt; Q5 had garbled option text. Q1, Q13 and Q23 printed their key in the stem, and Q23 was missed by the crosscheck because the answer is one character. Q12 named the solid that answers it. 12 swaps, all 25 explanations rewritten.",
+  "late_correction": "Q16 was keyed 4 and is 8. Found in batch 439 while auditing the same fact in set-6. The key counted only the four regions round the centre; counting every triangle also gives the four halves of the square, each made of two adjacent regions."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "structural",
+   "detail": "negative stem, two options with the same meaning, one negative option"
+  },
+  {
+   "q": 5,
+   "type": "structural",
+   "detail": "negative stem and garbled option text"
+  },
+  {
+   "q": 18,
+   "type": "structural",
+   "detail": "negative stem and an option that called itself valid"
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 13,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 23,
+   "type": "structural",
+   "detail": "the stem listed the members; the crosscheck misses single character answers"
+  },
+  {
+   "q": 12,
+   "type": "structural",
+   "detail": "the stem named the solid that answers it"
+  },
+  {
+   "q": "7,17,23",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   {
+    "q": 16,
+    "was": "4",
+    "now": "8",
+    "source": "https://en.wikipedia.org/wiki/Square",
+    "quote": "Shape with four equal sides and angles",
+    "why": "a square with both diagonals holds four small triangles round the centre plus four halves of the square, so 8"
+   }
+  ],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   0,
+   5,
+   18,
+   1,
+   13,
+   23,
+   12
+  ],
+  "option_rewrites": [
+   0,
+   5,
+   18
+  ],
+  "language_option_rewrites": [
+   7,
+   17,
+   23
+  ],
+  "rebalanced": 12
+ },
+ "language": {
+  "count": 3,
+  "wrong_glosses": [],
+  "note": "letters glossed as (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AAAAAAABBBBBBCCCCCCDDDDDD, run 7",
+  "after": "ADABACABCDBABCACBCDADCDBD, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 437,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "three_negative_stems_in_one_file": "Q0 'does not look like', Q5 'cannot be', Q18 'cannot have'. Rule E only catches the phrasings 'which ... is not' and 'and not', so all three passed the automated crosscheck and were found by reading. The crosscheck is a net, not the standard",
+  "the_crosscheck_misses_single_character_answers": "Q23's key is the letter O and the stem listed F, L, P, O. Rule A did not fire, because a one character answer is too short to match. Any stem that enumerates its members has to be read by eye",
+  "an_item_can_fail_three_ways_at_once": "Q0 had a negative stem, options 1 and 2 that meant the same thing, and a negative option. Fixing one would not have saved it, which is why the option set was rebuilt",
+  "garbled_option_text": "Q5 option 1 read '6 only always unknown', which is not a possible answer to any question. Garbled text in an option is as bad as a wrong key, because the item cannot be answered as written",
+  "fourth_file_with_the_same_blocked_skeleton": "sets 1 to 4 all arrive as AAAAAAABBBBBBCCCCCCDDDDDD, 12 swaps each",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 14,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-non-verbal-reasoning-set-4.json",
+  "audit/ledger-non-verbal-reasoning-set-4.json",
+  "audit/report-batch-437.md"
+ ]
+}

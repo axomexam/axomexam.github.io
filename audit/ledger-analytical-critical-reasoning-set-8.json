@@ -1,0 +1,115 @@
+{
+ "batch": 431,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-8.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 8, row positions, seating, clock angles, calendar)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 32,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 32,
+  "explanation_rewrites": 25,
+  "language_fixes": 6,
+  "rebalanced": 3,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is a fixed procedure, so all were worked out. One rule A defect and it is the sharpest kind: an odd row has its middle at 13, so the mirror position of 13th from the right is 13th, the stem's own number. The row is now 26 long so the mirror is 14th and the stem's 13th becomes a trap distractor. Six option sets carried bare Latin initials with no Assamese. All 25 explanations failed, the third file in a row. The spread arrived at A6 B6 C7 D6 with runs of 2, so 3 moves reached the exact target."
+ },
+ "defects": [
+  {
+   "q": 6,
+   "type": "structural",
+   "detail": "rule A: an odd row makes the mirror position equal to the given position, so the key 13th was printed in the stem"
+  },
+  {
+   "q": "7,8,9,10,13,24",
+   "type": "language",
+   "detail": "bare Latin initials carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "all 25 explanations were bare arithmetic, 21 to 90 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   6
+  ],
+  "option_rewrites": [
+   6
+  ],
+  "language_option_rewrites": [
+   7,
+   8,
+   9,
+   10,
+   13,
+   24
+  ],
+  "rebalanced": [
+   6,
+   16,
+   24
+  ]
+ },
+ "language": {
+  "count": 6,
+  "wrong_glosses": [],
+  "note": "bare initials in the seating and ordering items glossed as (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=6 C=7 D=6, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 431,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "an_odd_row_hides_its_own_answer": "With 25 people the middle seat is 13 and the mirror of 13 is 13, so the key equalled the stem number. Any question of the form 'row of 2n+1, given the middle position' has this defect. Use an even row, or ask for the number of people on one side instead",
+  "the_leak_can_become_a_trap": "Making the row 26 long turns the stem's 13th into a distractor that punishes copying, which is better than deleting the number",
+  "clock_angle_half_hour_rule": "Q19 and Q20 need the hour hand drift of 0.5 degrees per minute. At 2:30 the hour hand is at 75, not 60, and the answer is 105 not 120",
+  "calendar_check_by_two_routes": "Q23 was computed twice, once as the 227th day of a year starting Thursday and once with the calendar library, and both give Saturday",
+  "third_file_in_a_row_with_all_25_failing": "Row, seating and clock items all invite bare arithmetic. The shortest here was Q2 at 25 characters",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 7,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-analytical-critical-reasoning-set-8.json",
+  "audit/ledger-analytical-critical-reasoning-set-8.json",
+  "audit/report-batch-431.md"
+ ]
+}

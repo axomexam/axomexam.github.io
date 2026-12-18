@@ -1,0 +1,121 @@
+{
+ "batch": 455,
+ "file": "data/mock-test/science/biology/set-2.json",
+ "subject": "Science (Biology, Set 2, blood, disease, glands, bones, chromosomes)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 29,
+  "explanation_rewrites": 25,
+  "language_fixes": 3,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. One unsourced claim: the 'master gland' label appears nowhere on Wikipedia, so Q13 was rewritten around growth hormone, which keeps the same key. Three option sets were bare Latin symbols and are now Assamese, matching the blood groups already written that way. All 25 explanations failed, the shortest at 24 characters."
+ },
+ "defects": [
+  {
+   "q": 13,
+   "type": "unsourced",
+   "detail": "'master gland' has no sentence on Wikipedia, growth hormone does"
+  },
+  {
+   "q": 9,
+   "type": "language",
+   "detail": "HIV left as bare Latin"
+  },
+  {
+   "q": 20,
+   "type": "language",
+   "detail": "XX, YY, XO, XY left as bare Latin"
+  },
+  {
+   "q": 21,
+   "type": "language",
+   "detail": "XX, XY, YY, XO left as bare Latin"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "25 of 25 explanations failed, the shortest at 24 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   {
+    "q": 13,
+    "claim": "pituitary is the master gland",
+    "action": "rewritten as growth hormone"
+   }
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   13
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   9,
+   20,
+   21
+  ],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 3,
+  "wrong_glosses": [],
+  "note": "symbols now transliterated, as the blood groups already were"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "ABCDABCDABCDABCDABACDABCD, A7 B6 C6 D6, run 1",
+  "after": "unchanged, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 455,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "the_master_gland_label_is_not_on_wikipedia": "the phrase appears in no sentence of the pituitary gland, endocrine system, hypothalamus or hypopituitarism articles. It is a popular label, which AGENTS.md rule 11 says must not be the basis of a question. Growth hormone is stated on the pituitary page, so the item was rebuilt around it with the same key",
+  "the_universal_donor_carries_a_qualifier": "the article says type O Rh D negative blood is often called the universal donor and type AB Rh D positive the universal recipient. The explanations keep those qualifiers",
+  "symbols_are_written_like_the_blood_groups": "this set already wrote the ABO groups as এ, বি, এবি, ও, so HIV, XX, XY, YY and XO follow the same pattern instead of staying Latin",
+  "the_bone_counts_are_both_stated": "270 bones at birth falling to around 206 by adulthood, so Q18 and its explanation agree",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 21,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-biology-set-2.json",
+  "audit/ledger-biology-set-2.json",
+  "audit/report-batch-455.md"
+ ]
+}

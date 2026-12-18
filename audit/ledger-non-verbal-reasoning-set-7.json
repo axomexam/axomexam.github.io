@@ -1,0 +1,146 @@
+{
+ "batch": 440,
+ "file": "data/mock-test/reasoning/non-verbal-reasoning/set-7.json",
+ "subject": "Reasoning (Non-verbal reasoning, Set 7, mirrors, symmetry, solids and folding)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 34,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 4,
+  "total_corrections": 35,
+  "explanation_rewrites": 25,
+  "language_fixes": 5,
+  "rebalanced": 6,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. Two rule A defects, one negative stem at Q17, and Q6 did not say where the punch was, so its key 2 was only right once the stem said away from the fold. Assamese solid names were inconsistent again and five option sets carried bare letters. All 25 explanations failed. The keys arrived with B in ten places.",
+  "late_correction": "Q12 had more than one correct option. Found in batch 443 by a sweep of every letter-symmetry item in the subject. The offending distractor was replaced; the key letter and its index did not change, so the answer positions stayed as they were."
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 17,
+   "type": "structural",
+   "detail": "negative stem, 'cannot tessellate'"
+  },
+  {
+   "q": 6,
+   "type": "structural",
+   "detail": "the stem did not say where the punch was, so the key could not be checked"
+  },
+  {
+   "q": "13,21",
+   "type": "language",
+   "detail": "cone and cylinder named two different ways in Assamese"
+  },
+  {
+   "q": "0,1,8,12,22",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "all 25 explanations failed, the shortest at 37 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   {
+    "q": 12,
+    "was": "H, E, F, L with key H",
+    "now": "H, K, F, L with key H",
+    "source": "https://en.wikipedia.org/wiki/Symmetry",
+    "quote": "Mathematical invariance under transformations",
+    "why": "two options were correct. E survives a top-bottom flip just as H does, so E was replaced by K"
+   }
+  ],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   2,
+   21,
+   17,
+   6
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   0,
+   1,
+   8,
+   12,
+   22
+  ],
+  "rebalanced": 6
+ },
+ "language": {
+  "count": 5,
+  "wrong_glosses": [
+   {
+    "q": "13,21",
+    "was": "চুঙা / শংকু",
+    "now": "চিলিণ্ডাৰ / শঙ্কু"
+   }
+  ],
+  "note": "letters glossed as (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AADBABCCABCBABBDBCBCBCBAD, A6 B10 C6 D3, run 2",
+  "after": "ACDBADACABCBADBDACBCDCBAD, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 440,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "a_punch_needs_a_location": "Q6 said a hole is punched but not where. A punch on the fold line unfolds to one hole, a punch away from it to two. This is the third paper-cutting item in the subject with that gap, so the location is now stated in the stem every time",
+  "second_file_where_all_25_explanations_failed": "The shortest was Q20 at 37 characters and Q5 at 39. A one line explanation cannot carry the reason as well as the answer",
+  "assamese_solid_names_drift_again": "The same চুঙা / শংকু pair appeared in set-6 and again here, while the rest of the bank uses চিলিণ্ডাৰ / শঙ্কু. Worth a bank wide check at the end of the subject",
+  "the_spread_was_wrong_in_the_other_direction": "Ten B and three D, so the file needed 6 swaps even though the run was only 2. A run gate alone would have passed this file",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 15,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-non-verbal-reasoning-set-7.json",
+  "audit/ledger-non-verbal-reasoning-set-7.json",
+  "audit/report-batch-440.md"
+ ]
+}

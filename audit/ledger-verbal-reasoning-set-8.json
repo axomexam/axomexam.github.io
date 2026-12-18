@@ -1,0 +1,135 @@
+{
+ "batch": 451,
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-8.json",
+ "subject": "Reasoning (Verbal reasoning, Set 8, analogies, odd one out, series, coding, blood relations)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 30,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 30,
+  "explanation_rewrites": 25,
+  "language_fixes": 3,
+  "rebalanced": 6,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and the calendar item matches the real 2024 calendar. Q23 printed its answer by structure and was rebuilt. Q17 had two wrong Assamese glosses, Fins as পাখি and Scales as আঁহ. Three stems listed their members. All 25 explanations failed, the shortest at 41 characters."
+ },
+ "defects": [
+  {
+   "q": 23,
+   "type": "structural",
+   "detail": "rule A by structure: a renaming scheme lists all four names"
+  },
+  {
+   "q": 17,
+   "type": "language",
+   "detail": "Fins glossed as পাখি and Scales as আঁহ"
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "five numbers listed for four options, key 25 among them"
+  },
+  {
+   "q": 10,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 20,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 11,
+   "type": "language",
+   "detail": "bare letter pairs carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "25 of 25 explanations failed"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   23,
+   1,
+   10,
+   20
+  ],
+  "option_rewrites": [
+   17
+  ],
+  "language_option_rewrites": [
+   11,
+   17
+  ],
+  "rebalanced": 6
+ },
+ "language": {
+  "count": 3,
+  "wrong_glosses": [
+   {
+    "q": 17,
+    "was": "Fins = পাখি, Scales = আঁহ",
+    "now": "Fins = পাখনা, Scales = শল্ক"
+   }
+  ],
+  "note": "letters glossed as (ইংৰাজী আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "ACBBCCBABADABBDBAACBDABBA, A8 B10 C4 D3, run 2",
+  "after": "ACDBCDCABADACBDBADCBDABAC, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 451,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "the_assamese_side_named_the_wrong_thing": "Q17 glossed Fins as পাখি, which means a bird or a feather, and Scales as আঁহ, which means fibre. The English side was clean, so only a check of the Assamese options finds this class",
+  "a_renaming_scheme_always_prints_its_answer": "Q23 lists all four names, so every possible question has its answer in the stem. The painted arrow version keeps the same compass logic and prints only the starting direction",
+  "the_calendar_item_matches_the_real_calendar": "15 August 2024 was a Thursday and 15 September 2024 was a Sunday, so the key is right on the actual calendar",
+  "the_age_puzzle_has_one_answer": "24 plus x equals twice 6 plus x gives 12. 6, 18 and 24 all fail when put back",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 20,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-verbal-reasoning-set-8.json",
+  "audit/ledger-verbal-reasoning-set-8.json",
+  "audit/report-batch-451.md"
+ ]
+}

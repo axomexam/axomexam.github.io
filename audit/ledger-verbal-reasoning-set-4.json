@@ -1,0 +1,135 @@
+{
+ "batch": 447,
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-4.json",
+ "subject": "Reasoning (Verbal reasoning, Set 4, analogies, odd one out, series, coding, blood relations)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 6,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 6,
+  "total_corrections": 29,
+  "explanation_rewrites": 21,
+  "language_fixes": 3,
+  "rebalanced": 11,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. Six rule A defects: five stems listed their members and Q24 printed its answer inside the compound South-East. Q24 could not be fixed by wording, because a 45 degree turn always leaves the answer inside the asked compound, so the item moved to a quarter turn. Three option sets carried bare letters and 21 of 25 explanations failed."
+ },
+ "defects": [
+  {
+   "q": 24,
+   "type": "structural",
+   "detail": "rule A: the answer East was inside the compound South-East, and a 45 degree frame cannot avoid it"
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 6,
+   "type": "structural",
+   "detail": "rule A: the stem listed six numbers for four options"
+  },
+  {
+   "q": 11,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 16,
+   "type": "structural",
+   "detail": "rule A: the stem listed the keyed pair"
+  },
+  {
+   "q": "3,7,18",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "21 of 25 explanations failed"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   24,
+   1,
+   6,
+   11,
+   21,
+   16
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   3,
+   7,
+   18
+  ],
+  "rebalanced": 11
+ },
+ "language": {
+  "count": 3,
+  "wrong_glosses": [],
+  "note": "letters glossed as (ইংৰাজী আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AAAAAAABBBBBBCCCCCCDDDDDD, run 7",
+  "after": "ACABACADBABDBACDCBCDBDADC, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 447,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "a_45_degree_turn_cannot_pass_rule_a": "If the given is a compound like North-East and the asked figure is another compound, the answer is one of the four letters of that compound, so the answer is always printed. Only a quarter turn leaves the answer outside the stem, and that is what Q24 now uses",
+  "a_stem_can_list_more_numbers_than_there_are_options": "Q6 listed six numbers for four options, the same fault as set-3 Q6",
+  "the_negative_frame_was_avoided": "Q16 first read 'which pair is not a pair of opposites', which the negative-stem rule caught at once. It now reads 'which pair is of a different kind'",
+  "blocked_skeleton_again": "AAAAAAABBBBBBCCCCCCDDDDDD with a run of 7, the same skeleton as sets 1 to 3",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 20,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-verbal-reasoning-set-4.json",
+  "audit/ledger-verbal-reasoning-set-4.json",
+  "audit/report-batch-447.md"
+ ]
+}

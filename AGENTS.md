@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 429 ledgers (batch numbers 1 to 430, **383 was never used**) |
+| Audited with a ledger | 454 ledgers (batch numbers 1 to 455, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 53 files, 1,325 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-7 done, 3 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,391 |
+| Left | 28 files, 700 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-2 done, 8 left), then chemistry (10), physics (10) |
+| Questions scanned | 16,016 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,205 |
+| Explanations improved | 13,790 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-8.json` (batch 431) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-3.json` (batch 456) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,348 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 455, "master gland" is not on Wikipedia
+
+`science/biology/set-2.json`, deep mode: **0 wrong keys**, 1 unsourced claim fixed, 3 language fixes, **0 swaps**, **25 of 25
+sourced**, blind **25/25**.
+
+- **"Master gland" appears in no sentence** of the pituitary, endocrine, hypothalamus or hypopituitarism articles, so Q13 now
+  asks about growth hormone, which the pituitary page does state. Same key.
+- **Bare Latin symbols fail the parity gate**: HIV and the XX/XY/YY/XO sets were untranslated. This file already wrote the ABO
+  groups as `এ`, `বি`, `এবি`, `ও`, so the symbols now follow that pattern.
+- **A `q: "all"` entry inside `corrected` makes `verified_coverage.py` report `extra=['all']`** and fail. Bulk rows belong in
+  `bulk_corrections`, not in `corrected`.
+- **25 of 25 explanations failed**, the shortest at 24 characters.
+
+### Batch 454, biology needs a quoted sentence for every key
+
+`science/biology/set-1.json`, deep mode, first biology batch: **0 wrong keys**, **0 structural defects**, 2 language fixes,
+**4 swaps** (run only), **25 of 25 sourced**, blind **25/25**.
+
+- **A biology key cannot be settled by arithmetic**, so all 25 were matched to a Wikipedia sentence before being accepted.
+- **The largest items carry their qualifiers**: skin by mass at about 16 percent, liver as the heaviest *internal* organ and
+  the largest *gland*, cerebrum as the large *part* of the brain.
+- **Assamese glosses again**: `RBC` was plain `ৰক্ত কণিকা` (the same word as the white cell option) and `Carotene` was spelled
+  `কেৰটিন`, one vowel from keratin `কেৰাটিন`.
+- **`audit/verified_coverage.py` wants `audit/verified-<parent>-<stem>.json`**, so biology files use `verified-biology-set-N.json`
+  and `ledger-biology-set-N.json`. `verified-science-biology-set-1.json` was not found by the checker.
+- **24 of 25 explanations failed**, the shortest at 31 characters, the weakest set so far.
+
+### Batch 453, verbal-reasoning complete after three structural rebuilds
+
+`reasoning/verbal-reasoning/set-10.json`, deep mode: **0 wrong keys**, 6 structural fixes (3 rebuilt), 1 language fix, 24
+explanations rewritten, **5 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Three items printed their answer by structure.** Q5 turned clockwise then anticlockwise and returned to the printed start;
+  Q15 walked north, east, south by equal distances so the net was the printed middle leg; Q23 renamed all four directions.
+  All three were rebuilt, and Q15 also needed four new options.
+- **The calendar item matches the real calendar** through the leap day: 15 August 2023 Tuesday, 15 August 2024 Thursday.
+- **Two numeric stems listed five numbers for four options** (Q1, Q14).
+- **`reasoning` is complete**: non-verbal 10 sets and verbal 10 sets, all at spread A7 B6 C6 D6 and blind 25 of 25.
+
+### Batch 452, cancelling legs and whole weeks print the answer
+
+`reasoning/verbal-reasoning/set-9.json`, deep mode: **0 wrong keys**, 5 structural fixes (2 rebuilt), 2 language fixes, 22
+explanations rewritten, **6 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A whole number of weeks prints the answer.** Q8 asked for 1 April, exactly 91 days after 1 January, so the answer was the
+  weekday in the stem. Asking for 1 March (60 days) puts the answer outside the stem.
+- **Cancelling legs print the answer.** Q15 walked north, west, south by equal distances, so the net was always the printed
+  middle leg. The walk changed to 9 and 12, giving 15 km, and **all four options had to change**.
+- **`Nail` was glossed `কাঁইট`**, which is a thorn; a metal nail is `গজাল`.
+- **20 of 25 explanations failed**, the shortest at 39 characters.
+
+### Batch 451, the Assamese side named the wrong thing
+
+`reasoning/verbal-reasoning/set-8.json`, deep mode: **0 wrong keys**, 4 structural fixes (1 rebuilt), 3 language fixes, 25
+explanations rewritten, **6 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Check the Assamese options, not just the English ones.** Q17 glossed `Fins` as `পাখি` (a bird or a feather) and `Scales`
+  as `আঁহ` (fibre). The English side was clean. Same class as set-3 Q13.
+- **A renaming scheme always prints its answer**, so Q23 was rebuilt as a wrongly painted signpost.
+- **The calendar item matches the real calendar**: 15 August 2024 Thursday, 15 September 2024 Sunday.
+- **All 25 explanations failed**, the shortest at 41 characters.
+
+### Batch 450, two items printed their answer by structure
+
+`reasoning/verbal-reasoning/set-7.json`, deep mode: **0 wrong keys**, 6 structural fixes (2 rebuilt), 1 language fix, 23
+explanations rewritten, **7 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Some items print their answer no matter how they are worded.** Q5 turned left then right, which always returns to the
+  printed start direction; Q23 renamed all four directions, so any question printed its answer. Both were **rebuilt**.
+- **Rule A skips digits.** Q1 and Q14 passed the script while naming every option in the stem, so numeric stems still need
+  an eye check.
+- **The calendar item matches the real calendar**: 1 January 2024 was a Monday and 1 February 2024 a Thursday.
+- **23 of 25 explanations failed**, the shortest at 39 characters.
+
+### Batch 449, four-option syllogisms need each conclusion tested
+
+`reasoning/verbal-reasoning/set-6.json`, deep mode: **0 wrong keys**, 4 rule A fixes, 3 language fixes, 21 explanations
+rewritten, **7 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Four-option syllogisms need each conclusion tested separately.** Q7 and Q22 offer combinations ("Only I", "Both"), so
+  checking only the keyed option would miss a second right answer. Both came out with exactly one conclusion following.
+- **This file is not the blocked skeleton.** It arrived as `AACABDBBCBDBBBDAACBDABBCC` with run 3, so only **7 swaps** were
+  needed, the smallest rebalance in the subject.
+- **Five numbers for four options** again (Q1), the fourth file running.
+- **The age puzzle has one answer**: 15, 25 and 30 all fail when put back into `40 + x = 2(10 + x)`.
+
+### Batch 448, a syllogism can hide its answer in the premise
+
+`reasoning/verbal-reasoning/set-5.json`, deep mode: **0 wrong keys**, 6 rule A fixes, 4 language fixes, 19 explanations
+rewritten, **12 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A syllogism can hide its answer in the premise.** Q13 had to say fruits grow on trees, and the answer said the same
+  words. `every fruit grows on a tree` keeps the logic and moves the wording off the answer.
+- **The capital pair is settled by the source**: Chandigarh is the capital of Punjab, Mumbai of Maharashtra.
+- **The nephew-or-niece answer needed care** because D's sex is never given, so only the option naming both is right.
+- **Q6 listed five numbers for four options**, the third file in a row with that count mismatch.
+
+### Batch 447, a 45 degree turn cannot pass rule A
+
+`reasoning/verbal-reasoning/set-4.json`, deep mode: **0 wrong keys**, 6 rule A fixes, 3 language fixes, 21 explanations
+rewritten, **11 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A 45 degree turn cannot pass rule A.** If the given is `North-East` and the asked figure is `South-East`, the answer
+  `East` is inside the asked compound, and no wording can change that. Only a **quarter turn** leaves the answer outside the
+  stem, so the item moved to `West becomes South, then East becomes?` with the answer North.
+- **A stem can list more numbers than there are options**, again (Q6 listed six for four options).
+- **The negative frame is caught at once.** `Which pair is not a pair of opposites?` tripped rule E; it had to be rebuilt as
+  `Which pair is of a different kind?`, not softened.
+- **Same blocked skeleton** with run 7.
+
+### Batch 446, the letter count found a second correct option
+
+`reasoning/verbal-reasoning/set-3.json`, deep mode: **1 item with two correct options**, 6 rule A fixes, 4 language fixes,
+16 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Count the letters with a script.** Q23 asked which word cannot be formed from EDUCATION. EDUCATION has one C **and one
+  N**, so NATION failed as well as CONDUCT and the item had two right answers. NATION became ACTION, and the negative stem
+  became "which word needs a letter EDUCATION does not have".
+- **A stem can list more numbers than there are options.** Q6 listed five numbers for four options.
+- **Six rule A defects**, including Q4 where the relation had to be restated through a woman with two children.
+- **Same blocked skeleton** with run 7.
+
+### Batch 445, ten rule A defects and a substring that tripped the rule
+
+`reasoning/verbal-reasoning/set-2.json`, deep mode: **0 wrong keys**, 10 rule A fixes, 4 language fixes, 19 explanations
+rewritten, **10 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A substring can trip rule A.** Q9's answer `0 km` was inside the stem's `10 km`. Rule A matches substrings, so the walk
+  became 12 km and the answer stayed the same.
+- **Two items had to move their question** because the given and the answer were the same word: Q8 now asks about the 9th of
+  January (Tuesday) and Q24 about North (West) under the same quarter turn.
+- **A given relation can be given without naming it.** Q4's stem said *daughter*; saying *child* with a girl pointed at keeps
+  the answer at Daughter.
+- **Q16's rewrite avoided `not`, `incorrect` and `false`** while asking the same thing, because the negative-stem rule
+  watches those words.
+- **Same blocked skeleton** `AAAAAAABBBBBBCCCCCCDDDDDD` with run 7.
+
+### Batch 444, the compass turn was applied the wrong way
+
+`reasoning/verbal-reasoning/set-1.json`, first file of the subject, deep mode: **1 wrong key**, 6 rule A fixes,
+2 language fixes, 21 explanations rewritten, **11 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The compass turn was applied the wrong way.** Q24 keyed North for "if South becomes East, then West becomes". That turn
+  is a quarter anticlockwise, which carries West to **South**. The file's own explanation said anticlockwise and then drew
+  the opposite conclusion. North is what a *mirror* would give. Fixed, then rebuilt to ask about North, because with the key
+  at South the stem printed the answer.
+- **A three-letter answer slips past rule A.** The crosscheck only compares answers longer than three characters, so Q11's
+  `Bat` in the stem was silent. Check odd-one-out stems by hand.
+- **Six rule A defects**, five from stems listing their members and one where the word *Father* was unavoidable until the
+  stem was rebuilt around a named person with a stated gender.
+- **Same blocked skeleton** `AAAAAAABBBBBBCCCCCCDDDDDD` with run 7, so the same generator produced this subject too.
+
+### Batch 443, the letter-symmetry sweep
+
+`reasoning/non-verbal-reasoning/set-10.json`, last file of the subject, deep mode: **1 defect here plus 3 late ones**,
+2 rule A fixes, 6 language fixes, 25 explanations rewritten, **9 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The letter-symmetry sweep.** A capital that survives a top-bottom flip is one of **B C D E H I O X**; for a vertical
+  mirror it is **A H I M O T U V W X Y**. A "which letter looks the same" item must offer exactly one of those. The sweep
+  found four offenders: set-1 Q21 had **three** correct options (C, B, E), and set-7 Q12 (E), set-9 Q12 (D) and set-10 Q12
+  (D) had two each. Only the distractor was changed, so keys and positions stayed put.
+- **Digit items are different** because the stem names one digit, so only one option can be its image.
+- **Nine swaps, ten B** (A7 B10 C5 D3). Again the run was only 3.
+- **Assamese solid names, fifth file running** (শংকু / চুঙা in sets 6 to 10). All five now normalised, so the bank-wide
+  check for this subject is done.
+- **Late corrections go in their own file's ledger**, or the counter double counts them.
+
+### Batch 442, pieces and triangles are different counts
+
+`reasoning/non-verbal-reasoning/set-9.json`, deep mode: **0 wrong keys**, 3 structural fixes, 5 language fixes,
+25 explanations rewritten, **7 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Pieces and triangles are different counts.** Q20 asked for the pieces a rectangle is cut into by both diagonals, so 4 is
+  right. The triangle count for the same figure is 8, the fact that was wrong in set-4 Q16 and set-8 Q7. The wording is the
+  only separator, so read it in both directions.
+- **A punch needs a location, fourth time.** Q6 now says the punches are away from the fold.
+- **Three A in the whole file** (A3 B9 C8 D5), so 7 swaps were needed, the most in the subject. The run was only 3.
+- **Assamese solid names, fourth file running** (শংকু / চুঙা in sets 6 to 9). The bank-wide check is overdue.
+- **24 of 25 explanations failed**; only the regular hexagon item was over 100 characters on arrival.
+
+### Batch 441, the rectangle-diagonals fact was wrong again
+
+`reasoning/non-verbal-reasoning/set-8.json`, deep mode: **1 wrong key**, 3 structural fixes, 5 language fixes,
+25 explanations rewritten, **6 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The same fact was wrong again.** Q7 asked for the triangles in a rectangle cut along both diagonals and keyed 4, which
+  counts regions; the diagonals also make four halves, so the answer is 8. This is the rectangle version of set-4 Q16,
+  keyed 4 as well and fixed in batch 439. **Compare every recurring fact against the earlier file.**
+- **One D in the whole file** (A8 B7 C9 D1, run 3). The run gate alone would have passed it; the counts were the problem.
+- **Assamese solid names, third file running** (শংকু / চুঙা in sets 6, 7 and 8). A bank-wide check at the end of the
+  subject is now required.
+- **Third file in a row where all 25 explanations failed.** Sets 6, 7 and 8 read like the same generator.
+
+### Batch 440, a punch needs a location, and the counts can fail while the run passes
+
+`reasoning/non-verbal-reasoning/set-7.json`, deep mode: **0 wrong keys**, 4 structural fixes, 5 language fixes,
+25 explanations rewritten, **6 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A punch needs a location.** Q6 said a hole is punched but not where. On the fold line it unfolds to one hole, away from
+  it to two. Third paper-cutting item in the subject with that gap, so the location is stated in the stem every time.
+- **The run can pass while the counts fail.** This file arrived A6 B10 C6 D3 with run only 2, so a run gate alone would
+  have passed it. Sets 1 to 5 were the opposite: right counts, run 7.
+- **Assamese solid names drift across files.** চুঙা / শংকু appeared in set-6 and again in set-7 while the bank uses
+  চিলিণ্ডাৰ / শঙ্কু. Needs a bank-wide check at the end of the subject.
+- **All 25 explanations failed**, the second file in the subject where every one did; both look like the same generator.
+
+### Batch 439, two correct options, and a wrong key found in an earlier file
+
+`reasoning/non-verbal-reasoning/set-6.json`, deep mode: **1 wrong key (in set-4, found from here)**, 4 structural fixes,
+3 language fixes, 25 explanations rewritten, **4 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Two correct options is as broken as a wrong key.** Q12 asked which letter looks the same in a vertical mirror and
+  offered A, H, F, G. The capital A is symmetric about a vertical axis exactly as H is. A was replaced by B.
+- **Cross-file consistency found a wrong key.** set-6 Q20 keyed 8 and set-4 Q16 keyed 4 for the same question. A square with
+  both diagonals holds 4 small triangles plus 4 halves, so 8 is right and **set-4 was wrong**. Corrected there, with the
+  ledger updated (wrong_key 1, factual_wrong 1). When a fact recurs across a series, compare the two keys.
+- **All 25 explanations failed**, the first file in the subject where every one did. The shortest was 46 characters.
+- **Assamese solid names were inconsistent** in this file only (শংকু/চুঙা instead of শঙ্কু/চিলিণ্ডাৰ).
+- **No blocked skeleton here.** The keys arrived scattered, A9 B4 C8 D4 with run 3, so the spread was wrong as well.
+
+### Batch 438, cevians to the vertices give three parts, not six
+
+`reasoning/non-verbal-reasoning/set-5.json`, deep mode: **0 wrong keys**, 7 structural fixes, 2 language fixes,
+25 explanations rewritten, **11 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Second stem that contradicted its key in this subject.** Q18 said three lines join the vertices, which cuts a triangle
+  into 3 parts, while the key said 6. The key was right for three lines that each meet two sides, so the stem was fixed.
+- **A sentence cannot be an option.** Q8's keyed option read `3 is on bottom so 2 cannot be bottom`, a worked answer in the
+  option list. Rebuilt as four numbers with a positive stem.
+- **The stem printed the angle it asked for** (Q24 said 90 degrees, then asked what order 4 means).
+- **Q13 failed three ways**: listed members, a negative verb, and an option that stated its own reason.
+- **A blocked skeleton can have wrong counts too.** This one was `AAAAAAABABBBBCCCCCCDDDDDD`, A8 B5 C6 D6 with run 7, so
+  both the spread and the run gates would have failed. 11 swaps.
+
+### Batch 437, three negative stems the crosscheck could not see
+
+`reasoning/non-verbal-reasoning/set-4.json`, deep mode: **0 wrong keys**, 7 structural fixes, 3 language fixes,
+25 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Rule E only fires on `which ... is not` and `and not`.** Q0 (`does not look like`), Q5 (`cannot be`) and Q18
+  (`cannot have`) all passed the automated crosscheck. Read every stem for negation; the crosscheck is a net, not the
+  standard.
+- **The crosscheck misses single character answers.** Q23 printed its key `O` in a stem listing F, L, P, O and rule A did
+  not fire. Any stem that enumerates its members must be read by eye.
+- **One item can fail three ways at once.** Q0 had a negative stem, options 1 and 2 that meant the same thing, and a
+  negative option. The option set was rebuilt rather than patched.
+- **Garbled option text is as bad as a wrong key.** Q5 option 1 read `6 only always unknown`; Q18 option 3 called itself
+  `valid`. Neither item could be answered as written.
+- **Fourth file with the blocked skeleton**, 12 swaps each time.
+
+### Batch 436, a stem that contradicted its own key
+
+`reasoning/non-verbal-reasoning/set-3.json`, deep mode: **0 wrong keys**, 5 structural fixes (Q12, Q1, Q13, Q11, Q0/Q24),
+2 language fixes, 25 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q12's stem contradicted its key, and that is worse than a wrong key.** "Hole at a corner ON the fold" unfolds to ONE
+  hole, because the two half holes join; the key said 2. The key was right for the usual version of the item, so the stem
+  was fixed to say "away from the fold". Check stem and key against each other, not only against the source.
+- **An option that states its own reason, second file running** (Q13 option 2, Q11 option 1). An option must be the same
+  kind of thing as its three neighbours; a parenthetical reason is a worked answer in the option list.
+- **Negative stem at Q11** ("cannot be drawn"). Reworded positively as "needs the pencil to be lifted at least once".
+- **Seven odd-one-out rule A defects across sets 1 to 3.**
+- **Third file with the same blocked skeleton**, 12 swaps each time.
+
+### Batch 435, an option that explained itself
+
+`reasoning/non-verbal-reasoning/set-2.json`, deep mode: **0 wrong keys, 0 duplicate facts**, 3 rule A fixes (Q1, Q13, Q23),
+4 language fixes, 25 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q23 was the worst item of the run so far.** Option 3 read `Triangle (not a 3-D net of a solid with faces like others)`,
+  which is a worked answer inside the option list, and not even the same kind of thing as the other three bare names.
+  Option text must stay uniform across the four choices.
+- **Odd-one-out is the most repeated rule A shape.** Five defects across sets 1 and 2, all odd-one-out. Fix is always the
+  same: drop the enumeration from the stem, because the four options already are the enumeration.
+- **The blocked skeleton repeats across the series.** set-1 and set-2 both arrive as `AAAAAAABBBBBBCCCCCCDDDDDD`, run 7,
+  spread already right. Expect it in sets 3 to 10 and rebalance with the no-repeating-block search, not the plain DP.
+- **Nineteen of 25 explanations failed**, the seventh file in a row with heavy explanation work.
+
+### Batch 434, a blocked skeleton, and why run 1 is not enough on its own
+
+`reasoning/non-verbal-reasoning/set-1.json` (note the directory name), deep mode: **0 wrong keys, 0 duplicate facts**,
+2 rule A fixes (Q1, Q18), 3 language fixes, 25 explanations rewritten, **18 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The file arrived as `AAAAAAABBBBBBCCCCCCDDDDDD`** - spread already correct, run 7. The counts alone would have passed the
+  position gate; the run is what failed, and fixing it meant reordering the whole file (18 swaps, the largest in the run).
+- **Satisfying run 1 is not enough.** The first fix gave `ABABABABABABACDCDCDCDCDCD` (answer A on odd items, B on even),
+  the second gave `ABCDABCDABCD...`. Both pass the gate and both are guessable. Search now forbids any repeated block of 2,
+  3 or 4 letters.
+- **Fixing rule A can trip rule E.** Rewording Q18 as "which of these is not like the other three" made a negative stem.
+  The positive form, "different from the other three", is what shipped.
+- **Odd-one-out is a rule A shape, twice.** Any stem that lists its members prints the answer when the odd member is the
+  key. Remove the enumeration and let the four options be the complete set.
+- **Sixth file in a row where all 25 explanations failed.** Geometric answers are one number or one shape, so the
+  explanation drifts into repeating them.
+
+### Batch 433, the subject closes, and this file has no rule A defect
+
+`reasoning/analytical-critical-reasoning/set-10.json`, deep mode: **0 wrong keys, 0 duplicate facts, 0 rule A defects**,
+1 language fix (Q18), 25 explanations rewritten, **3 swaps**, **25 of 25 sourced**, blind read **25/25**.
+This is the tenth and last file of the subject: **250 questions across ten files, all now gated**.
+
+- **A rule A leak needs a named answer.** This file asks for reasons, flaws and assumptions, so the options are arguments
+  and the stems are statements, and the key text cannot appear in the stem. When the item type is "which reason", the
+  defect cannot happen.
+- **Q12 and Q24 are the necessity pair.** "Attendance alone is not enough" and "coaching is not necessary" both rest on one
+  counter example, and both reject the absolute option (`Classes are useless`, `Coaching is useless`). One case cannot
+  support the absolute claim, which is the point of the item.
+- **Strong-argument items use irrelevant options, not false ones** (Q5, Q14, Q15). `teachers like holidays` is irrelevant,
+  not untrue, and that is the correct design.
+- **Fifth file in a row where all 25 explanations failed.** Critical reasoning answers are one line, so the explanation
+  drifts into repeating them.
+
+### Batch 432, disjunctive syllogism cannot avoid rule A either
+
+`reasoning/analytical-critical-reasoning/set-9.json`, deep mode: **0 wrong keys, 0 duplicate facts**, 1 rule A fix (Q16),
+0 language fixes, 25 explanations rewritten, **3 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **"Either X or Y, not X, therefore Y" always prints the answer in the stem**, because the answer is one of the two named
+  alternatives. Same structural trap as odd-one-out. Fix by describing the surviving alternative instead of naming it
+  ("a writing tool with a graphite core").
+- **The affirming-the-consequent block (Q1, Q4, Q7, Q9, Q14, Q17) is sound**, including Q17: nothing says *only* metals
+  conduct, so copper may conduct without being a metal.
+- **Q10 and Q22 are necessity items and Q7 is a sufficiency item**, and the bank gets all three right. Necessity makes the
+  effect prove the condition; sufficiency does not.
+- **Fourth file in a row where all 25 explanations failed.** Logic answers are short, so explanations drift into repeating
+  them.
+
+### Batch 431, an odd row hides its own answer
+
+`reasoning/analytical-critical-reasoning/set-8.json`, deep mode: **0 wrong keys, 0 duplicate facts**, 1 rule A fix (Q6),
+6 language fixes, 25 explanations rewritten, **3 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **An odd row makes the mirror position equal to the given position.** "Row of 25, M is 13th from the right, position from
+  the left?" answers 13th, because 13 is the middle of 25. The key was printed in the stem. Any item of the form "row of
+  2n+1, given the middle position" has this defect. Fix by making the row even: 26 people put the mirror at 14th.
+- **A leak can be turned into a trap.** With 26 people the stem's `13th` becomes a distractor that punishes copying, which
+  is better than deleting the number.
+- **Half-hour clock items need the hour hand drift** of 0.5° per minute. At 2:30 the hour hand is at 75°, not 60°, so the
+  answer is 105°, and the tempting 120° is an option.
+- **Bare initials are not language-neutral** either (`A`, `P`, `T`). Same gloss as letter series: `A (আখৰ)`.
+- **Third file in a row where all 25 explanations failed.** Row, seating and clock items all invite the bare formula.
 
 ### Batch 430, five rule A leaks, and kinship items cannot avoid them
 

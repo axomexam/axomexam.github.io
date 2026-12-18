@@ -28,14 +28,14 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A doctor works in a hospital and a teacher works in a school, so the answer is School.",
-        "as": "চিকিৎসকে চিকিৎসালয়ত কাম কৰে আৰু শিক্ষকে বিদ্যালয়ত কাম কৰে; সেয়ে উত্তৰ 'বিদ্যালয়'।"
+        "en": "A doctor works in a hospital and a teacher works in a school, so the relation is a worker and the place of work.",
+        "as": "চিকিৎসকে চিকিৎসালয়ত কাম কৰে আৰু শিক্ষকে বিদ্যালয়ত কাম কৰে, সেয়ে সম্পৰ্কটো কৰ্মী আৰু কৰ্মক্ষেত্ৰৰ মাজত।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one out: 8, 27, 64, 100",
-        "as": "বেলেগটো বাছক: 8, 27, 64, 100"
+        "en": "Which of these four numbers is the odd one out?",
+        "as": "এই চাৰিটা সংখ্যাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -57,8 +57,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "8, 27 and 64 are perfect cubes (2 cubed, 3 cubed, 4 cubed), but 100 is not a perfect cube, so 100 is the odd one.",
-        "as": "8, 27 আৰু 64 পূৰ্ণঘন (2³, 3³, 4³), কিন্তু 100 পূৰ্ণঘন নহয়; সেয়ে 100 বেলেগ।"
+        "en": "8, 27 and 64 are the cubes of 2, 3 and 4, while 100 is not a perfect cube at all, so 100 is the odd one.",
+        "as": "8, 27 আৰু 64 ক্ৰমে 2, 3, 4 ৰ ঘন, কিন্তু 100 পূৰ্ণঘন নহয়, সেয়ে 100 বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো 100 হয়।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The differences are 3, 5 and 7 (odd numbers), so the next difference is 9 and the next term is 17 + 9 = 26.",
-        "as": "পাৰ্থক্যবোৰ 3, 5, 7 (অযুগ্ম সংখ্যা); সেয়ে পৰৱৰ্তী পাৰ্থক্য 9 আৰু সংখ্যাটো 17 + 9 = 26।"
+        "en": "The gaps between the terms are 3, 5 and 7, so the next gap is 9 and 17 plus 9 gives the term 26 here.",
+        "as": "পদবোৰৰ পাৰ্থক্য 3, 5, 7, সেয়ে পৰৱৰ্তী পাৰ্থক্য 9 আৰু 17 + 9 = 26 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 26 হয়।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "D=4, O=15 and G=7, so DOG = 4 + 15 + 7 = 26.",
-        "as": "D=4, O=15 আৰু G=7; সেয়ে DOG = 4 + 15 + 7 = 26।"
+        "en": "D is 4, O is 15 and G is 7, so adding the three values of the word DOG gives 4 plus 15 plus 7, which is 26.",
+        "as": "D = 4, O = 15 আৰু G = 7, সেয়ে DOG ৰ মান 4 + 15 + 7 = 26 হয় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো 26 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -126,32 +126,32 @@
       },
       "options": [
         {
-          "en": "Aunt",
-          "as": "মাহী"
+          "en": "Cousin",
+          "as": "খুৰাত ভাই"
         },
         {
           "en": "Sister",
           "as": "ভনী"
         },
         {
-          "en": "Cousin",
-          "as": "খুৰাত ভাই"
+          "en": "Aunt",
+          "as": "মাহী"
         },
         {
           "en": "Niece",
           "as": "ভতিজী"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The sister of one's mother is one's aunt (maternal aunt), so the answer is Aunt.",
-        "as": "মাকৰ ভনী হৈছে মাহী; সেয়ে উত্তৰ 'মাহী'।"
+        "en": "The sister of one's mother is one's maternal aunt, so the correct answer to this question is Aunt here.",
+        "as": "মাকৰ ভনী হৈছে মাহী, সেয়ে এই প্ৰশ্নৰ উত্তৰ মাহী হয় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো মাহী হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "A man facing east turns left and then turns right. Which direction is he facing now?",
-        "as": "পূবলৈ মুখ কৰি থকা এজন মানুহে বাওঁফালে ঘূৰে আৰু তাৰ পিছত সোঁফালে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+        "en": "A man facing east turns left, then turns left again. Which direction is he facing now?",
+        "as": "পূবমুৱা মানুহ এজনে বাওঁফালে ঘূৰিল, তাৰ পিছত পুনৰ বাওঁফালে ঘূৰিল। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
       },
       "options": [
         {
@@ -171,10 +171,10 @@
           "as": "পশ্চিম"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Facing east, a left turn makes him face north; a right turn from north brings him back to east.",
-        "as": "পূবলৈ মুখ কৰি বাওঁফালে ঘূৰিলে উত্তৰলৈ মুখ কৰে; তাৰ পৰা সোঁফালে ঘূৰিলে পুনৰ পূবলৈ আহে।"
+        "en": "Two left turns together make a half turn, and a half turn from east leaves him facing the west direction.",
+        "as": "দুইবাৰ বাওঁফালে ঘূৰিলে আধা ঘূৰণ হয়, আৰু পূবৰ পৰা আধা ঘূৰণে তেওঁক পশ্চিমলৈ মুখ কৰায় সেয়ে উত্তৰটো পশ্চিম হয়।"
       }
     },
     {
@@ -188,22 +188,22 @@
           "as": "25 নম্বৰ"
         },
         {
-          "en": "26th",
-          "as": "26 নম্বৰ"
-        },
-        {
           "en": "27th",
           "as": "27 নম্বৰ"
+        },
+        {
+          "en": "26th",
+          "as": "26 নম্বৰ"
         },
         {
           "en": "24th",
           "as": "24 নম্বৰ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Rank from the top = total - rank from the bottom + 1 = 40 - 15 + 1 = 26th.",
-        "as": "ওপৰৰ পৰা স্থান = মুঠ - তলৰ পৰা স্থান + 1 = 40 - 15 + 1 = 26 নম্বৰ।"
+        "en": "The rank from the top is total minus rank from the bottom plus one, so 40 minus 15 plus 1 gives 26 here.",
+        "as": "ওপৰৰ পৰা স্থান = মুঠ − তলৰ পৰা স্থান + 1 = 40 − 15 + 1 = 26 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 26 নম্বৰ হয়।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "All roses are flowers and all flowers are plants, so all roses are plants.",
-        "as": "সকলো গোলাপ ফুল আৰু সকলো ফুল উদ্ভিদ; সেয়ে সকলো গোলাপ উদ্ভিদ।"
+        "en": "All roses are flowers and all flowers are plants, so by the syllogism all roses are plants in this case.",
+        "as": "সকলো গোলাপ ফুল আৰু সকলো ফুল উদ্ভিদ, সেয়ে যুক্তি অনুসৰি সকলো গোলাপ উদ্ভিদ হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 'সকলো গোলাপ উদ্ভিদ' হয়।"
       }
     },
     {
@@ -289,14 +289,14 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A book is created by an author and a painting is created by an artist, so the answer is Artist.",
-        "as": "কিতাপ লেখকে সৃষ্টি কৰে আৰু চিত্ৰ শিল্পীয়ে সৃষ্টি কৰে; সেয়ে উত্তৰ 'শিল্পী'।"
+        "en": "A book is created by an author and a painting is created by an artist, so the relation is a work and its maker.",
+        "as": "কিতাপ লেখকে সৃষ্টি কৰে আৰু চিত্ৰ শিল্পীয়ে সৃষ্টি কৰে, সেয়ে সম্পৰ্কটো সৃষ্টি আৰু স্ৰষ্টাৰ মাজত সেয়ে উত্তৰটো শিল্পী হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Triangle, Square, Rectangle, Cube",
-        "as": "বেলেগটো বাছক: ত্ৰিভুজ, বৰ্গ, আয়ত, ঘনক"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -318,8 +318,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Triangle, square and rectangle are two-dimensional figures, while a cube is a three-dimensional solid, so Cube is the odd one.",
-        "as": "ত্ৰিভুজ, বৰ্গ আৰু আয়ত দ্বিমাত্ৰিক আকৃতি, কিন্তু ঘনক ত্ৰিমাত্ৰিক ঘনবস্তু; সেয়ে ঘনক বেলেগ।"
+        "en": "A triangle, a square and a rectangle are flat two-dimensional figures, while a cube is a solid, so the cube is the odd one.",
+        "as": "ত্ৰিভুজ, বৰ্গ আৰু আয়ত সমতল দ্বিমাত্ৰিক আকৃতি, কিন্তু ঘনক এটা ঘনবস্তু, সেয়ে ঘনক বেলেগ বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -330,25 +330,25 @@
       "options": [
         {
           "en": "DV",
-          "as": "DV"
+          "as": "DV (ইংৰাজী আখৰ)"
         },
         {
           "en": "DW",
-          "as": "DW"
+          "as": "DW (ইংৰাজী আখৰ)"
         },
         {
           "en": "DX",
-          "as": "DX"
+          "as": "DX (ইংৰাজী আখৰ)"
         },
         {
           "en": "EW",
-          "as": "EW"
+          "as": "EW (ইংৰাজী আখৰ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The first letter moves forward (A, B, C, D) and the second moves backward (Z, Y, X, W), so the next pair is DW.",
-        "as": "প্ৰথম আখৰটো আগবাঢ়ে (A, B, C, D) আৰু দ্বিতীয়টো পিছলৈ যায় (Z, Y, X, W); সেয়ে পৰৱৰ্তী যোৰ DW।"
+        "en": "The first letter steps forward A, B, C, D while the second steps backward Z, Y, X, W, so the next term is DW.",
+        "as": "প্ৰথম আখৰ A, B, C, D আগবাঢ়ে আৰু দ্বিতীয় আখৰ Z, Y, X, W পিছলৈ যায়, সেয়ে পৰৱৰ্তী পদ DW সেয়ে উত্তৰটো DW হয়।"
       }
     },
     {
@@ -358,12 +358,12 @@
       },
       "options": [
         {
-          "en": "6 years",
-          "as": "6 বছৰ"
-        },
-        {
           "en": "9 years",
           "as": "9 বছৰ"
+        },
+        {
+          "en": "6 years",
+          "as": "6 বছৰ"
         },
         {
           "en": "12 years",
@@ -374,10 +374,10 @@
           "as": "15 বছৰ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Let x be the number of years: 36 + x = 3(6 + x), which gives x = 9 years.",
-        "as": "x বছৰ ধৰিলে: 36 + x = 3(6 + x); ইয়াৰ পৰা x = 9 বছৰ।"
+        "en": "Let x be the number of years, then 36 plus x equals three times 6 plus x, which gives x equal to 9 years.",
+        "as": "x বছৰ ধৰিলে 36 + x = 3(6 + x), যাৰ পৰা x = 9 বছৰ পোৱা যায় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো 9 বছৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -405,14 +405,14 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "At 6:00 the two hands point in exactly opposite directions, so the angle between them is 180 degrees.",
-        "as": "6 বজাত দুয়োখন কাঁটা পৰস্পৰ বিপৰীত দিশত থাকে; সেয়ে তেওঁলোকৰ মাজৰ কোণ 180 ডিগ্ৰী।"
+        "en": "At 6:00 the two hands point in exactly opposite directions, so the angle between them is 180 degrees here.",
+        "as": "6 বজাত দুয়োখন কাঁটা পৰস্পৰ ঠিক বিপৰীত দিশত থাকে, সেয়ে তেওঁলোকৰ মাজৰ কোণ 180 ডিগ্ৰী হয় সেয়ে উত্তৰটো 180 ডিগ্ৰী হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: 11, 13, 17, 21",
-        "as": "বেলেগটো বাছক: 11, 13, 17, 21"
+        "en": "Which of these four numbers is the odd one out?",
+        "as": "এই চাৰিটা সংখ্যাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -434,8 +434,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "11, 13 and 17 are prime numbers, but 21 is composite (3 x 7), so 21 is the odd one.",
-        "as": "11, 13 আৰু 17 মৌলিক সংখ্যা, কিন্তু 21 যৌগিক (3x7); সেয়ে 21 বেলেগ।"
+        "en": "11, 13 and 17 are prime numbers, while 21 is 3 times 7 and so composite, which makes 21 the odd one out.",
+        "as": "11, 13 আৰু 17 মৌলিক সংখ্যা, কিন্তু 21 = 3 × 7 যৌগিক, সেয়ে 21 বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো 21 হয়।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "He goes 5 km north and returns 3 km south, so he is 5 - 3 = 2 km north of the starting point.",
-        "as": "তেওঁ 5 কি.মি. উত্তৰে গৈ 3 কি.মি. দক্ষিণে ঘূৰি আহে; সেয়ে আৰম্ভণিৰ পৰা 5 - 3 = 2 কি.মি. উত্তৰত থাকে।"
+        "en": "He goes 5 km north and comes back 3 km south, so he stands 5 minus 3, that is 2 km north of the start.",
+        "as": "তেওঁ 5 কি.মি. উত্তৰে গৈ 3 কি.মি. দক্ষিণে ঘূৰি আহে, সেয়ে আৰম্ভণিৰ পৰা 2 কি.মি. উত্তৰত থাকে সেয়ে উত্তৰটো 2 কি.মি. উত্তৰ হয়।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Using T, E and N once each, the meaningful words NET and TEN can be formed, i.e. two words.",
-        "as": "T, E, N প্ৰত্যেক এবাৰ ব্যৱহাৰ কৰি NET আৰু TEN — এই দুটা অৰ্থপূৰ্ণ শব্দ গঠন হয়।"
+        "en": "T, E and N make NET and TEN when each letter is used exactly once, so exactly two words are possible here.",
+        "as": "T, E, N ৰ প্ৰতিটো এবাৰ ব্যৱহাৰ কৰি NET আৰু TEN, এই দুটা শব্দ হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো দুটা হয়।"
       }
     },
     {
@@ -507,22 +507,22 @@
           "as": "গোৰোহা"
         },
         {
-          "en": "Toes",
-          "as": "আঙুলি (ভৰিৰ)"
+          "en": "Leg",
+          "as": "ভৰি"
         },
         {
           "en": "Shoes",
           "as": "জোতা"
         },
         {
-          "en": "Leg",
-          "as": "ভৰি"
+          "en": "Toes",
+          "as": "আঙুলি (ভৰিৰ)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "A hand has fingers and a foot has toes, so the answer is Toes.",
-        "as": "হাতত আঙুলি থাকে আৰু ভৰিত ভৰিৰ আঙুলি থাকে; সেয়ে উত্তৰ 'ভৰিৰ আঙুলি'।"
+        "en": "A hand ends in fingers and a foot ends in toes, so the relation is a limb and the digits on the end of it.",
+        "as": "হাতৰ আগত আঙুলি থাকে আৰু ভৰিৰ আগত ভৰিৰ আঙুলি থাকে, সেয়ে সম্পৰ্কটো অংগ আৰু তাৰ আঙুলিৰ সেয়ে উত্তৰটো ভৰিৰ আঙুলি হয়।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The terms are cubes of 1, 2, 3 and 4, so the next term is 5 cubed = 125.",
-        "as": "পদবোৰ 1, 2, 3 আৰু 4-ৰ ঘন; সেয়ে পৰৱৰ্তী পদ 5³ = 125।"
+        "en": "The terms are the cubes of 1, 2, 3 and 4, so the next term is the cube of 5, which works out to 125 exactly.",
+        "as": "পদবোৰ 1, 2, 3, 4 ৰ ঘন, সেয়ে পৰৱৰ্তী পদ 5 ৰ ঘন, অৰ্থাৎ 125 হয় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো 125 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -565,28 +565,28 @@
           "as": "ভাই"
         },
         {
-          "en": "Brother-in-law",
-          "as": "ভিনীহি"
-        },
-        {
           "en": "Cousin",
           "as": "খুৰাত ভাই"
+        },
+        {
+          "en": "Brother-in-law",
+          "as": "ভিনীহি"
         },
         {
           "en": "Uncle",
           "as": "খুৰা"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The husband of one's sister is one's brother-in-law, so the answer is Brother-in-law.",
-        "as": "ভনীৰ স্বামী হৈছে ভিনীহি; সেয়ে উত্তৰ 'ভিনীহি'।"
+        "en": "The husband of one's own sister is one's brother-in-law, so the answer to this question is Brother-in-law.",
+        "as": "ভনীৰ স্বামী হৈছে ভিনীহি, সেয়ে এই প্ৰশ্নৰ উত্তৰ ভিনীহি হয় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো ভিনীহি হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Mango, Apple, Orange, Carrot",
-        "as": "বেলেগটো বাছক: আম, আপেল, কমলা, গাজৰ"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -608,8 +608,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Mango, apple and orange are fruits, while carrot is a vegetable, so Carrot is the odd one.",
-        "as": "আম, আপেল আৰু কমলা ফল, কিন্তু গাজৰ পাচলি; সেয়ে গাজৰ বেলেগ।"
+        "en": "A mango, an apple and an orange are fruits, while a carrot is a root vegetable, so the carrot is the odd one.",
+        "as": "আম, আপেল আৰু কমলা ফল, কিন্তু গাজৰ শিপা পাচলি, সেয়ে গাজৰ বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো গাজৰ হয়।"
       }
     },
     {
@@ -619,8 +619,8 @@
       },
       "options": [
         {
-          "en": "Some students are successful",
-          "as": "কিছুমান ছাত্ৰ সফল"
+          "en": "None of these",
+          "as": "ইয়াৰ কোনোটো নহয়"
         },
         {
           "en": "All successful people are students",
@@ -631,11 +631,11 @@
           "as": "কোনো ছাত্ৰ সফল নহয়"
         },
         {
-          "en": "None of these",
-          "as": "ইয়াৰ কোনোটো নহয়"
+          "en": "Some students are successful",
+          "as": "কিছুমান ছাত্ৰ সফল"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "The successful hardworking people may or may not be students, so no definite conclusion follows; the answer is None of these.",
         "as": "সফল পৰিশ্ৰমী লোকসকল ছাত্ৰ হ'বও পাৰে, নহ'বও পাৰে; সেয়ে কোনো নিশ্চিত সিদ্ধান্ত নহয় — উত্তৰ 'ইয়াৰ কোনোটো নহয়'।"
@@ -666,14 +666,14 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Position from the right = total - position from the left + 1 = 20 - 8 + 1 = 13th.",
-        "as": "সোঁফালৰ পৰা স্থান = মুঠ - বাওঁফালৰ স্থান + 1 = 20 - 8 + 1 = 13 নম্বৰ।"
+        "en": "The position from the right is total minus position from the left plus one, so 20 minus 8 plus 1 gives 13.",
+        "as": "সোঁফালৰ পৰা স্থান = মুঠ − বাওঁফালৰ স্থান + 1 = 20 − 8 + 1 = 13 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 13 নম্বৰ হয়।"
       }
     },
     {
       "q": {
-        "en": "If North is called East, East is called South, South is called West and West is called North, what is the direction of sunrise called?",
-        "as": "যদি উত্তৰক পূব, পূবক দক্ষিণ, দক্ষিণক পশ্চিম আৰু পশ্চিমক উত্তৰ বোলা হয়, তেন্তে সূৰ্যোদয়ৰ দিশক কি বোলা হয়?"
+        "en": "A faulty compass prints, for every direction, the name of the direction a quarter turn clockwise from it. What does it print when the needle points east?",
+        "as": "এটা বিকল কম্পাছে প্ৰতিটো দিশৰ বাবে তাৰ পৰা ঘড়ীৰ কাঁটাৰ দিশে চতুৰ্থাংশ ঘূৰণৰ দিশটোৰ নাম দেখুৱায়। কাঁটাই পূব দেখুৱালে ই কি নাম দেখুৱাব?"
       },
       "options": [
         {
@@ -681,22 +681,22 @@
           "as": "উত্তৰ"
         },
         {
-          "en": "South",
-          "as": "দক্ষিণ"
-        },
-        {
           "en": "East",
           "as": "পূব"
+        },
+        {
+          "en": "South",
+          "as": "দক্ষিণ"
         },
         {
           "en": "West",
           "as": "পশ্চিম"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The sun rises in the east, and in this naming scheme east is called south, so the answer is South.",
-        "as": "সূৰ্য পূব দিশে উদয় হয়; এই নামকৰণত পূবক দক্ষিণ বোলা হয়; সেয়ে উত্তৰ 'দক্ষিণ'।"
+        "en": "A quarter turn clockwise from east is south, so the faulty compass prints South when the needle points east.",
+        "as": "পূবৰ পৰা ঘড়ীৰ কাঁটাৰ দিশে চতুৰ্থাংশ ঘূৰণ কৰিলে দক্ষিণ পোৱা যায়, সেয়ে কম্পাছে দক্ষিণ দেখুৱাব সেয়ে উত্তৰটো দক্ষিণ হয়।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The young one of a cow is a calf and the young one of a sheep is a lamb, so the answer is Lamb.",
-        "as": "গৰুৰ পোৱালি গৰুপোৱালি আৰু ভেড়াৰ পোৱালি ভেড়াপোৱালি (lamb); সেয়ে উত্তৰ 'Lamb'।"
+        "en": "The young one of a cow is a calf and the young one of a sheep is a lamb, so the relation is an animal and its young.",
+        "as": "গৰুৰ পোৱালি গৰুপোৱালি আৰু ভেড়াৰ পোৱালি ভেড়াপোৱালি, সেয়ে সম্পৰ্কটো জন্তু আৰু তাৰ পোৱালিৰ মাজত সেয়ে উত্তৰটো ভেড়াপোৱালি হয়।"
       }
     }
   ]

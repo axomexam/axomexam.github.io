@@ -28,19 +28,19 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A bird lives in a nest and a bee lives in a hive, so the answer is Hive.",
-        "as": "চৰাই বাহত থাকে আৰু মৌমাখি মৌচাকত থাকে; সেয়ে উত্তৰ 'মৌচাক'।"
+        "en": "A bird lives in a nest, and a bee lives in a hive, so the relation is an animal and the place it lives in.",
+        "as": "চৰায়ে বাহত বাস কৰে আৰু মৌমাখিয়ে মৌচাকত বাস কৰে, সেয়ে সম্পৰ্কটো প্ৰাণী আৰু তাৰ বাসস্থানৰ মাজত সেয়ে উত্তৰটো মৌচাক হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one out: 4, 9, 16, 25, 30",
-        "as": "বেলেগটো বাছক: 4, 9, 16, 25, 30"
+        "en": "Which of these four numbers is the odd one out?",
+        "as": "এই চাৰিটা সংখ্যাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
-          "en": "30",
-          "as": "30"
+          "en": "25",
+          "as": "25"
         },
         {
           "en": "4",
@@ -51,14 +51,14 @@
           "as": "16"
         },
         {
-          "en": "25",
-          "as": "25"
+          "en": "30",
+          "as": "30"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "4, 9, 16 and 25 are perfect squares, while 30 is not a perfect square, so 30 is the odd one.",
-        "as": "4, 9, 16 আৰু 25 পূৰ্ণবৰ্গ, কিন্তু 30 পূৰ্ণবৰ্গ নহয়; সেয়ে 30 বেলেগ।"
+        "en": "4, 9, 16 and 25 are the squares of 2, 3, 4 and 5, while 30 is not a square at all, so 30 is the odd one.",
+        "as": "4, 9, 16 আৰু 25 ক্ৰমে 2, 3, 4, 5 ৰ বৰ্গ, কিন্তু 30 পূৰ্ণবৰ্গ নহয়, সেয়ে 30 বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো 30 হয়।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Each term is double the previous term (3x2=6, 6x2=12, 12x2=24), so the next term is 24 x 2 = 48.",
-        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ দুগুণ (3x2=6, 6x2=12, 12x2=24); সেয়ে পৰৱৰ্তী সংখ্যা 24 x 2 = 48।"
+        "en": "Each term is twice the one before it, so 3, 6, 12 and 24 are followed by 24 multiplied by 2, which is 48.",
+        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ দুগুণ, সেয়ে 3, 6, 12, 24 ৰ পিছত 24 × 2 = 48 আহে বুলি ক'ব পাৰি সেয়ে উত্তৰটো 48 হয়।"
       }
     },
     {
@@ -98,25 +98,25 @@
       "options": [
         {
           "en": "DBU",
-          "as": "DBU"
+          "as": "DBU (ইংৰাজী আখৰ)"
         },
         {
           "en": "DBT",
-          "as": "DBT"
+          "as": "DBT (ইংৰাজী আখৰ)"
         },
         {
           "en": "EBU",
-          "as": "EBU"
+          "as": "EBU (ইংৰাজী আখৰ)"
         },
         {
           "en": "CBU",
-          "as": "CBU"
+          "as": "CBU (ইংৰাজী আখৰ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "In the code each letter moves one step forward (F to G, R to S, and so on); applying the same, CAT becomes DBU.",
-        "as": "সংকেতত প্ৰতিটো আখৰ এপদ আগবাঢ়ে (F→G, R→S আদি); সেইদৰে CAT ৰ C→D, A→B, T→U কৰিলে DBU পোৱা যায়।"
+        "en": "Each letter moves one step forward, so C becomes D, A becomes B and T becomes U, giving the code DBU.",
+        "as": "প্ৰতিটো আখৰ এখোজ আগবাঢ়ে, সেয়ে C→D, A→B, T→U হৈ DBU পোৱা যায় বুলি ক'ব পাৰি সেয়ে উত্তৰটো DBU হয়।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "A is the mother of B and B is the father of C, so A is the grandmother of C.",
-        "as": "A হৈছে Bৰ মাতৃ আৰু B হৈছে Cৰ পিতৃ; সেয়ে A, Cৰ আইতাক।"
+        "en": "A is the mother of B, and B is the father of C, which makes A the grandmother of C in this family tree.",
+        "as": "A হৈছে B ৰ মাতৃ আৰু B হৈছে C ৰ পিতৃ, সেয়ে A, C ৰ আইতাক হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো আইতাক হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Facing north, the first right turn makes him face east and the second right turn makes him face south.",
-        "as": "উত্তৰলৈ মুখ কৰি প্ৰথমবাৰ সোঁফালে ঘূৰিলে পূবলৈ আৰু দ্বিতীয়বাৰ সোঁফালে ঘূৰিলে দক্ষিণলৈ মুখ কৰে।"
+        "en": "Facing north, one right turn brings him to the east and a second right turn brings him to the south.",
+        "as": "উত্তৰলৈ মুখ কৰি প্ৰথম সোঁ ঘূৰ্ণনে পূবলৈ আৰু দ্বিতীয় সোঁ ঘূৰ্ণনে দক্ষিণলৈ লৈ যায় বুলি ক'ব পাৰি সেয়ে উত্তৰটো দক্ষিণ হয়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Rank from the bottom = total - rank from the top + 1 = 30 - 12 + 1 = 19th.",
-        "as": "তলৰ পৰা স্থান = মুঠ - ওপৰৰ পৰা স্থান + 1 = 30 - 12 + 1 = 19 নম্বৰ।"
+        "en": "The rank from the bottom is total minus rank from the top plus one, so 30 minus 12 plus 1 gives 19.",
+        "as": "তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + 1 = 30 − 12 + 1 = 19 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 19 নম্বৰ হয়।"
       }
     },
     {
@@ -213,12 +213,12 @@
       },
       "options": [
         {
-          "en": "Only I: Some pens are red",
-          "as": "কেৱল I: কিছুমান কলম ৰঙা"
-        },
-        {
           "en": "Only II: Some red things are books",
           "as": "কেৱল II: কিছুমান ৰঙা বস্তু কিতাপ"
+        },
+        {
+          "en": "Only I: Some pens are red",
+          "as": "কেৱল I: কিছুমান কলম ৰঙা"
         },
         {
           "en": "Both I and II",
@@ -229,7 +229,7 @@
           "as": "I আৰু II কোনোটো নহয়"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Some books are red means some red things are books, so only II follows. Some pens being red is not guaranteed.",
         "as": "'কিছুমান কিতাপ ৰঙা' মানে কিছুমান ৰঙা বস্তু কিতাপ; সেয়ে কেৱল II সত্য। কলম ৰঙা হোৱাটো নিশ্চিত নহয়।"
@@ -260,8 +260,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "45 divided by 7 leaves a remainder of 3, so the day moves three days ahead of Tuesday, which is Friday.",
-        "as": "45-ক 7-ৰে হৰণ কৰিলে ভাগশেষ 3 থাকে; মঙ্গলবাৰৰ পৰা তিনি দিন আগবঢ়ালে শুক্ৰবাৰ হয়।"
+        "en": "45 divided by 7 leaves a remainder of 3, and three days after Tuesday is Friday, so the day is Friday.",
+        "as": "45 ÷ 7 ৰ ভাগশেষ 3, আৰু মঙ্গলবাৰৰ পৰা তিনিদিন পিছত শুক্ৰবাৰ, সেয়ে উত্তৰটো শুক্ৰবাৰ হয় সেয়ে উত্তৰটো শুক্ৰবাৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -289,14 +289,14 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "A thermometer measures temperature and a barometer measures atmospheric pressure, so the answer is Pressure.",
-        "as": "থাৰ্মোমিটাৰে উষ্ণতা জোখে আৰু বেৰোমিটাৰে বায়ুমণ্ডলীয় চাপ জোখে; সেয়ে উত্তৰ 'চাপ'।"
+        "en": "A thermometer measures temperature and a barometer measures atmospheric pressure, so the relation is instrument and what it measures.",
+        "as": "থাৰ্মোমিটাৰে উষ্ণতা জোখে আৰু বেৰোমিটাৰে বায়ুমণ্ডলীয় চাপ জোখে, সেয়ে সম্পৰ্কটো যন্ত্ৰ আৰু জোখা ৰাশিৰ।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Dog, Cat, Goat, Lion",
-        "as": "বেলেগটো বাছক: কুকুৰ, মেকুৰী, ছাগলী, সিংহ"
+        "en": "Which of these four animals is the odd one out?",
+        "as": "এই চাৰিটা প্ৰাণীৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -318,8 +318,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Dog, cat and goat are domesticated animals, while a lion is a wild animal, so Lion is the odd one.",
-        "as": "কুকুৰ, মেকুৰী আৰু ছাগলী পোহনীয়া জন্তু, কিন্তু সিংহ বন্য জন্তু; সেয়ে সিংহ বেলেগ।"
+        "en": "A dog, a cat and a goat are domesticated animals, while a lion is a wild animal, so the lion is the odd one.",
+        "as": "কুকুৰ, মেকুৰী আৰু ছাগলী পোহনীয়া জন্তু, কিন্তু সিংহ বনৰীয়া, সেয়ে সিংহ বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো সিংহ হয়।"
       }
     },
     {
@@ -329,26 +329,26 @@
       },
       "options": [
         {
-          "en": "I",
-          "as": "I"
+          "en": "J",
+          "as": "J (ইংৰাজী আখৰ)"
         },
         {
-          "en": "J",
-          "as": "J"
+          "en": "I",
+          "as": "I (ইংৰাজী আখৰ)"
         },
         {
           "en": "K",
-          "as": "K"
+          "as": "K (ইংৰাজী আখৰ)"
         },
         {
           "en": "L",
-          "as": "L"
+          "as": "L (ইংৰাজী আখৰ)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Each letter skips one letter in the alphabet (B, D, F, H), so the next letter is J.",
-        "as": "প্ৰতিটো আখৰে এটা আখৰ এৰি আগবাঢ়ে (B, D, F, H); সেয়ে পৰৱৰ্তী আখৰ J।"
+        "en": "Every letter skips one letter of the alphabet, B then D then F then H, so the next letter after H is J.",
+        "as": "প্ৰতিটো আখৰে এটা আখৰ এৰি যায়, B, D, F, H, সেয়ে H ৰ পিছৰ আখৰ J হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "B=2, A=1 and D=4, so BAD = 2 + 1 + 4 = 7.",
-        "as": "B=2, A=1 আৰু D=4; সেয়ে BAD = 2 + 1 + 4 = 7।"
+        "en": "B is 2, A is 1 and D is 4, so the word BAD adds up to 2 plus 1 plus 4, which is 7 exactly as the question asks.",
+        "as": "B = 2, A = 1 আৰু D = 4, সেয়ে BAD ৰ মান 2 + 1 + 4 = 7 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 7 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -387,12 +387,12 @@
       },
       "options": [
         {
-          "en": "15 years",
-          "as": "15 বছৰ"
-        },
-        {
           "en": "20 years",
           "as": "20 বছৰ"
+        },
+        {
+          "en": "15 years",
+          "as": "15 বছৰ"
         },
         {
           "en": "25 years",
@@ -403,10 +403,10 @@
           "as": "30 বছৰ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Let x be the number of years: 40 + x = 2(10 + x), which gives x = 20 years.",
-        "as": "x বছৰ ধৰিলে: 40 + x = 2(10 + x); ইয়াৰ পৰা x = 20 বছৰ।"
+        "en": "Let x be the number of years, then 40 plus x equals twice 10 plus x, which gives x equal to 20 years.",
+        "as": "x বছৰ ধৰিলে 40 + x = 2(10 + x), যাৰ পৰা x = 20 বছৰ পোৱা যায় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 20 বছৰ হয়।"
       }
     },
     {
@@ -440,31 +440,31 @@
     },
     {
       "q": {
-        "en": "Find the odd one: 2, 3, 5, 7, 9",
-        "as": "বেলেগটো বাছক: 2, 3, 5, 7, 9"
+        "en": "Which of these four numbers is the odd one out?",
+        "as": "এই চাৰিটা সংখ্যাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
-          "en": "9",
-          "as": "9"
+          "en": "3",
+          "as": "3"
         },
         {
           "en": "2",
           "as": "2"
         },
         {
-          "en": "3",
-          "as": "3"
+          "en": "9",
+          "as": "9"
         },
         {
           "en": "7",
           "as": "7"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "2, 3, 5 and 7 are prime numbers, while 9 is composite, so 9 is the odd one.",
-        "as": "2, 3, 5 আৰু 7 মৌলিক সংখ্যা, কিন্তু 9 যৌগিক; সেয়ে 9 বেলেগ।"
+        "en": "2, 3, 5 and 7 are prime numbers, while 9 is 3 times 3 and so composite, which makes 9 the odd one out.",
+        "as": "2, 3, 5 আৰু 7 মৌলিক সংখ্যা, কিন্তু 9 = 3 × 3 যৌগিক, সেয়ে 9 বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো 9 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The path forms a right-angled triangle with sides 3 and 4, so the distance is the square root of (9 + 16) = 5 km.",
-        "as": "পথটোৱে 3 আৰু 4 বাহুৰ সমকোণী ত্ৰিভুজ সৃষ্টি কৰে; সেয়ে দূৰত্ব = √(9+16) = 5 কি.মি.।"
+        "en": "South and east are at right angles, so the distance is the square root of 9 plus 16, which is 5 km exactly.",
+        "as": "দক্ষিণ আৰু পূব লম্ব দিশ, সেয়ে দূৰত্ব = √(9 + 16) = 5 কি.মি. হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 5 কি.মি. হয়।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Using R, A and T once each, the words ART, RAT and TAR can be formed, i.e. three words.",
-        "as": "R, A, T প্ৰত্যেক এবাৰ ব্যৱহাৰ কৰি ART, RAT আৰু TAR — এই তিনিটা শব্দ গঠন হয়।"
+        "en": "R, A and T make ART, RAT and TAR when each letter is used only once, so three words are possible here.",
+        "as": "R, A, T ৰ প্ৰতিটো এবাৰ ব্যৱহাৰ কৰি ART, RAT আৰু TAR, এই তিনিটা শব্দ হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো তিনিটা হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Water removes thirst and food removes hunger, so the answer is Hunger.",
-        "as": "পানীয়ে পিয়াহ নাইকিয়া কৰে আৰু খাদ্যই ভোক নাইকিয়া কৰে; সেয়ে উত্তৰ 'ভোক'।"
+        "en": "Water removes thirst and food removes hunger, so the relation is the thing that satisfies the felt need.",
+        "as": "পানীয়ে পিয়াহ নাইকিয়া কৰে আৰু খাদ্যই ভোক, সেয়ে সম্পৰ্কটো প্ৰয়োজন পূৰণ কৰা বস্তুৰ সম্পৰ্ক সেয়ে উত্তৰটো ভোক হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -562,31 +562,31 @@
       "options": [
         {
           "en": "A",
-          "as": "A"
+          "as": "A (ইংৰাজী আখৰ)"
         },
         {
           "en": "B",
-          "as": "B"
+          "as": "B (ইংৰাজী আখৰ)"
         },
         {
           "en": "C",
-          "as": "C"
+          "as": "C (ইংৰাজী আখৰ)"
         },
         {
           "en": "D",
-          "as": "D"
+          "as": "D (ইংৰাজী আখৰ)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "The order of height is A > B > C > D, so D is the shortest.",
-        "as": "উচ্চতাৰ ক্ৰম A > B > C > D; সেয়ে D আটাইতকৈ চুটি।"
+        "en": "The chain A taller than B, B taller than C and C taller than D puts D at the bottom, so D is the shortest.",
+        "as": "A > B > C > D ক্ৰম অনুসৰি D আটাইতকৈ তলত, সেয়ে D আটাইতকৈ চুটি হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Wood, Copper, Iron, Gold",
-        "as": "বেলেগটো বাছক: কাঠ, তাম, লো, সোণ"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -608,8 +608,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Copper, iron and gold are metals, while wood is not a metal, so Wood is the odd one.",
-        "as": "তাম, লো আৰু সোণ ধাতু, কিন্তু কাঠ ধাতু নহয়; সেয়ে কাঠ বেলেগ।"
+        "en": "Copper, iron and gold are all metals, while wood comes from a tree, so wood is the odd one out here.",
+        "as": "তাম, লো আৰু সোণ ধাতু, কিন্তু কাঠ গছৰ পৰা পোৱা যায়, সেয়ে কাঠ বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো কাঠ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Each term is half the previous term, so the next term is 25 divided by 2 = 12.5.",
-        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ আধা; সেয়ে পৰৱৰ্তী সংখ্যা 25 ÷ 2 = 12.5।"
+        "en": "Each term is half the one before it, so 100, 50 and 25 are followed by 25 divided by 2, which is 12.5.",
+        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ আধা, সেয়ে 100, 50, 25 ৰ পিছত 25 ÷ 2 = 12.5 আহে বুলি ক'ব পাৰি সেয়ে উত্তৰটো 12.5 হয়।"
       }
     },
     {
@@ -652,19 +652,19 @@
           "as": "সকলো মেকুৰী জন্তু"
         },
         {
-          "en": "Some animals are not cats",
-          "as": "কিছুমান জন্তু মেকুৰী নহয়"
-        },
-        {
           "en": "No animals are cats",
           "as": "কোনো জন্তু মেকুৰী নহয়"
+        },
+        {
+          "en": "Some animals are not cats",
+          "as": "কিছুমান জন্তু মেকুৰী নহয়"
         },
         {
           "en": "All dogs are cats",
           "as": "সকলো কুকুৰ মেকুৰী"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "All dogs are animals and no cat is a dog, so dogs are animals that are not cats; hence some animals are not cats.",
         "as": "সকলো কুকুৰ জন্তু আৰু কোনো মেকুৰী কুকুৰ নহয়; অৰ্থাৎ কুকুৰবোৰ এনে জন্তু যিবোৰ মেকুৰী নহয়; সেয়ে কিছু জন্তু মেকুৰী নহয়।"
@@ -685,18 +685,18 @@
           "as": "ভাই"
         },
         {
-          "en": "Nephew",
-          "as": "ভাগিনা"
-        },
-        {
           "en": "Cousin",
           "as": "খুৰাত ভাই"
+        },
+        {
+          "en": "Nephew",
+          "as": "ভাগিনা"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The woman's father's only son is her brother, and his son is her nephew.",
-        "as": "মহিলাগৰাকীৰ পিতৃৰ একমাত্ৰ পুত্ৰ হৈছে তাইৰ ভাই; তেওঁৰ পুত্ৰ তাইৰ ভাগিনা।"
+        "en": "The only son of the woman's father is her own brother, and the son of that brother is her nephew in this puzzle.",
+        "as": "মহিলাগৰাকীৰ পিতৃৰ একমাত্ৰ পুত্ৰ তাইৰ ভাই, আৰু ভাইৰ পুত্ৰ তাইৰ ভাগিনা হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো ভাগিনা হয় বুলি ক'ব পাৰি।"
       }
     },
     {

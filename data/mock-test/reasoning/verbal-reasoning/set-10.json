@@ -28,14 +28,14 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A watch is worn on the wrist and a ring is worn on the finger, so the answer is Finger.",
-        "as": "ঘড়ী কব্জিত পিন্ধা হয় আৰু আঙঠি আঙুলিত পিন্ধা হয়; সেয়ে উত্তৰ 'আঙুলি'।"
+        "en": "A watch is worn on the wrist and a ring is worn on the finger, so the relation is an ornament and the part it is worn on.",
+        "as": "ঘড়ী কব্জিত পিন্ধা হয় আৰু আঙঠি আঙুলিত পিন্ধা হয়, সেয়ে সম্পৰ্কটো অলংকাৰ আৰু পিন্ধা অংগৰ মাজত সেয়ে উত্তৰটো আঙুলি হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one out: 9, 16, 25, 36, 42",
-        "as": "বেলেগটো বাছক: 9, 16, 25, 36, 42"
+        "en": "Which of these four numbers is the odd one out?",
+        "as": "এই চাৰিটা সংখ্যাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -57,8 +57,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "9, 16, 25 and 36 are perfect squares, while 42 is not, so 42 is the odd one.",
-        "as": "9, 16, 25 আৰু 36 পূৰ্ণবৰ্গ, কিন্তু 42 নহয়; সেয়ে 42 বেলেগ।"
+        "en": "9, 16, 25 and 36 are the squares of 3, 4, 5 and 6, while 42 is not a square, so 42 is the odd one out.",
+        "as": "9, 16, 25 আৰু 36 ক্ৰমে 3, 4, 5, 6 ৰ বৰ্গ, কিন্তু 42 পূৰ্ণবৰ্গ নহয়, সেয়ে 42 বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো 42 হয়।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "D=4, O=15 and G=7, so DOG is coded as 4-15-7.",
-        "as": "D=4, O=15 আৰু G=7; সেয়ে DOG-ৰ কোড 4-15-7।"
+        "en": "D is 4, O is 15 and G is 7, so each letter of DOG becomes its place in the alphabet and the code is 4-15-7.",
+        "as": "D = 4, O = 15 আৰু G = 7, সেয়ে DOG ৰ কোড 4-15-7 হয় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো 4-15-7 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -144,19 +144,19 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The son of one's sister is one's nephew, so the answer is Nephew.",
-        "as": "ভনীৰ পুত্ৰ হৈছে ভাগিনা; সেয়ে উত্তৰ 'ভাগিনা'।"
+        "en": "The son of one's own sister is one's nephew, so the correct answer to this question is Nephew here in this puzzle.",
+        "as": "ভনীৰ পুত্ৰ হৈছে ভাগিনা, সেয়ে এই প্ৰশ্নৰ উত্তৰ ভাগিনা হয় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো ভাগিনা হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "A man facing north turns 90 degrees clockwise and then 90 degrees anticlockwise. Which direction is he facing now?",
-        "as": "উত্তৰলৈ মুখ কৰি থকা এজন মানুহে 90 ডিগ্ৰী ঘড়ীৰ কাঁটাৰ দিশে আৰু তাৰ পিছত 90 ডিগ্ৰী ঘড়ীৰ কাঁটাৰ বিপৰীত দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+        "en": "A man facing south turns 90 degrees clockwise and then 90 degrees clockwise again. Which direction is he facing now?",
+        "as": "দক্ষিণমুৱা মানুহ এজনে 90 ডিগ্ৰী ঘড়ীৰ কাঁটাৰ দিশে ঘূৰিল, তাৰ পিছত পুনৰ 90 ডিগ্ৰী ঘড়ীৰ কাঁটাৰ দিশে ঘূৰিল। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
       },
       "options": [
         {
-          "en": "North",
-          "as": "উত্তৰ"
+          "en": "West",
+          "as": "পশ্চিম"
         },
         {
           "en": "East",
@@ -167,14 +167,14 @@
           "as": "দক্ষিণ"
         },
         {
-          "en": "West",
-          "as": "পশ্চিম"
+          "en": "North",
+          "as": "উত্তৰ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A clockwise turn takes him from north to east, and the anticlockwise turn brings him back to north.",
-        "as": "ঘড়ীৰ কাঁটাৰ দিশে ঘূৰিলে উত্তৰৰ পৰা পূবলৈ যায় আৰু বিপৰীত দিশে ঘূৰিলে পুনৰ উত্তৰলৈ আহে।"
+        "en": "Two quarter turns clockwise from south pass through west and end at north, so he now faces the north.",
+        "as": "দক্ষিণৰ পৰা দুবাৰ ঘড়ীৰ কাঁটাৰ দিশে চতুৰ্থাংশ ঘূৰিলে পশ্চিম হৈ উত্তৰত ৰয়, সেয়ে তেওঁ উত্তৰলৈ মুখ কৰে।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Position from the right = total - position from the left + 1 = 18 - 6 + 1 = 13th.",
-        "as": "সোঁফালৰ পৰা স্থান = মুঠ - বাওঁফালৰ স্থান + 1 = 18 - 6 + 1 = 13 নম্বৰ।"
+        "en": "The position from the right is total minus position from the left plus one, so 18 minus 6 plus 1 gives 13.",
+        "as": "সোঁফালৰ পৰা স্থান = মুঠ − বাওঁফালৰ স্থান + 1 = 18 − 6 + 1 = 13 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 13 নম্বৰ হয়।"
       }
     },
     {
@@ -213,26 +213,26 @@
       },
       "options": [
         {
-          "en": "Some boys are athletes",
-          "as": "কিছুমান ল'ৰা খেলপটু"
+          "en": "No boy is an athlete",
+          "as": "কোনো ল'ৰা খেলপটু নহয়"
         },
         {
           "en": "All boys are athletes",
           "as": "সকলো ল'ৰা খেলপটু"
         },
         {
-          "en": "No boy is an athlete",
-          "as": "কোনো ল'ৰা খেলপটু নহয়"
+          "en": "Some boys are athletes",
+          "as": "কিছুমান ল'ৰা খেলপটু"
         },
         {
           "en": "None of these",
           "as": "ইয়াৰ কোনোটো নহয়"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The boys who are players are also athletes, so some boys are athletes.",
-        "as": "যিসকল ল'ৰা খেলুৱৈ তেওঁলোক খেলপটুও; সেয়ে কিছুমান ল'ৰা খেলপটু।"
+        "en": "The boys who are players are also athletes, so some boys are athletes and nothing else follows from the premises.",
+        "as": "যিসকল ল'ৰা খেলুৱৈ তেওঁলোক খেলপটুও, সেয়ে কিছুমান ল'ৰা খেলপটু হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো সত্য হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -289,14 +289,14 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A seed grows into a tree and an egg hatches into a bird, so the answer is Bird.",
-        "as": "গুটিৰ পৰা গছ জন্মে আৰু কণীৰ পৰা চৰাই জন্মে; সেয়ে উত্তৰ 'চৰাই'।"
+        "en": "A seed grows into a tree and an egg hatches into a bird, so the relation is a beginning and what it becomes.",
+        "as": "গুটিৰ পৰা গছ হয় আৰু কণীৰ পৰা চৰাই ওলায়, সেয়ে সম্পৰ্কটো আৰম্ভণি আৰু তাৰ পৰিণতিৰ মাজত সেয়ে উত্তৰটো চৰাই হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Cup, Plate, Spoon, Chair",
-        "as": "বেলেগটো বাছক: কাপ, প্লেট, চামুচ, চকী"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -318,8 +318,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Cup, plate and spoon are used for eating or drinking, while a chair is furniture, so Chair is the odd one.",
-        "as": "কাপ, প্লেট আৰু চামুচ খোৱা-বোৱাৰ সঁজুলি, কিন্তু চকী আসবাব; সেয়ে চকী বেলেগ।"
+        "en": "A cup, a plate and a spoon are used for eating or drinking, while a chair is furniture, so the chair is the odd one.",
+        "as": "কাপ, প্লেট আৰু চামুচ খোৱা-বোৱাৰ সঁজুলি, কিন্তু চকী আচবাব, সেয়ে চকী বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো চকী হয়।"
       }
     },
     {
@@ -330,25 +330,25 @@
       "options": [
         {
           "en": "I",
-          "as": "I"
-        },
-        {
-          "en": "J",
-          "as": "J"
+          "as": "I (ইংৰাজী আখৰ)"
         },
         {
           "en": "K",
-          "as": "K"
+          "as": "K (ইংৰাজী আখৰ)"
+        },
+        {
+          "en": "J",
+          "as": "J (ইংৰাজী আখৰ)"
         },
         {
           "en": "L",
-          "as": "L"
+          "as": "L (ইংৰাজী আখৰ)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The gaps between letters are +1, +2 and +3 (A to B, B to D, D to G), so the next gap is +4 and the next letter is K.",
-        "as": "আখৰবোৰৰ মাজৰ ব্যৱধান +1, +2, +3 (A→B, B→D, D→G); সেয়ে পৰৱৰ্তী ব্যৱধান +4 আৰু পৰৱৰ্তী আখৰ K।"
+        "en": "The gaps between the letters are 1, 2 and 3 steps, so the next gap is 4 and the letter after G is K.",
+        "as": "আখৰবোৰৰ মাজৰ ব্যৱধান 1, 2, 3 পদ, সেয়ে পৰৱৰ্তী ব্যৱধান 4 আৰু G ৰ পিছৰ আখৰ K সেয়ে উত্তৰটো K হয়।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "B = 10 + 5 = 15 years and A = 15 + 3 = 18 years.",
-        "as": "B = 10 + 5 = 15 বছৰ আৰু A = 15 + 3 = 18 বছৰ।"
+        "en": "B is 10 plus 5, that is 15 years old, and A is 15 plus 3, which makes the answer 18 years in all here.",
+        "as": "B ৰ বয়স 10 + 5 = 15 বছৰ, আৰু A ৰ বয়স 15 + 3 = 18 বছৰ হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 18 বছৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -405,14 +405,14 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "At 4:00 the hour hand is on 4 and the minute hand is on 12, so the angle is 4 x 30 = 120 degrees.",
-        "as": "4 বজাত ঘণ্টাকাঁটা 4-ত আৰু মিনিটকাঁটা 12-ত থাকে; সেয়ে কোণ = 4 x 30 = 120 ডিগ্ৰী।"
+        "en": "At 4:00 the hour hand is on 4 and the minute hand on 12, so the angle is 4 times 30, which is 120 degrees.",
+        "as": "4 বজাত ঘণ্টাকাঁটা 4 ত আৰু মিনিটকাঁটা 12 ত থাকে, সেয়ে কোণ = 4 × 30 = 120 ডিগ্ৰী হয় সেয়ে উত্তৰটো 120 ডিগ্ৰী হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: 3, 9, 27, 36, 81",
-        "as": "বেলেগটো বাছক: 3, 9, 27, 36, 81"
+        "en": "Which of these four numbers is the odd one out?",
+        "as": "এই চাৰিটা সংখ্যাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -424,47 +424,47 @@
           "as": "9"
         },
         {
-          "en": "36",
-          "as": "36"
-        },
-        {
           "en": "81",
           "as": "81"
+        },
+        {
+          "en": "36",
+          "as": "36"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "3, 9, 27 and 81 are powers of 3, while 36 is not, so 36 is the odd one.",
-        "as": "3, 9, 27 আৰু 81, 3-ৰ ঘাত, কিন্তু 36 নহয়; সেয়ে 36 বেলেগ।"
+        "en": "3, 9, 27 and 81 are all powers of 3, while 36 is not a power of 3 at all, which makes 36 the odd one out.",
+        "as": "3, 9, 27 আৰু 81, 3 ৰ ঘাত, কিন্তু 36 নহয়, সেয়ে 36 বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো 36 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "A man walks 7 km north, then 7 km east, then 7 km south. Where is he from the starting point?",
-        "as": "এজন মানুহে 7 কি.মি. উত্তৰে, তাৰ পিছত 7 কি.মি. পূবে, তাৰ পিছত 7 কি.মি. দক্ষিণে খোজে। তেওঁ আৰম্ভণিৰ পৰা ক'ত?"
+        "en": "A man walks 8 km east and then 15 km north. How far is he from the starting point?",
+        "as": "এজনে 8 কি.মি. পূবে খোজ কাঢ়িল, তাৰ পিছত 15 কি.মি. উত্তৰে খোজ কাঢ়িল। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত আছে?"
       },
       "options": [
         {
-          "en": "7 km east",
-          "as": "7 কি.মি. পূব"
+          "en": "17 km",
+          "as": "17 কি.মি."
         },
         {
-          "en": "7 km west",
-          "as": "7 কি.মি. পশ্চিম"
+          "en": "23 km",
+          "as": "23 কি.মি."
         },
         {
-          "en": "0 km",
-          "as": "0 কি.মি."
+          "en": "7 km",
+          "as": "7 কি.মি."
         },
         {
-          "en": "21 km east",
-          "as": "21 কি.মি. পূব"
+          "en": "120 km",
+          "as": "120 কি.মি."
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The 7 km north and 7 km south cancel out, leaving only the 7 km eastward movement, so he is 7 km east of the start.",
-        "as": "7 কি.মি. উত্তৰ আৰু 7 কি.মি. দক্ষিণ কটাকটি যায়; কেৱল 7 কি.মি. পূব দিশ থাকে; সেয়ে তেওঁ আৰম্ভণিৰ পৰা 7 কি.মি. পূবত।"
+        "en": "East and north are at right angles, so the distance is the square root of 64 plus 225, which is 17 km.",
+        "as": "পূব আৰু উত্তৰ লম্ব দিশ, সেয়ে দূৰত্ব = √(64 + 225) = 17 কি.মি. হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 17 কি.মি. হয়।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Using O, W and N once each, the words OWN, NOW and WON can be formed, i.e. three words.",
-        "as": "O, W, N প্ৰত্যেক এবাৰ ব্যৱহাৰ কৰি OWN, NOW আৰু WON — এই তিনিটা শব্দ গঠন হয়।"
+        "en": "O, W and N make OWN, NOW and WON when each letter is used once, so exactly three words are possible.",
+        "as": "O, W, N ৰ প্ৰতিটো এবাৰ ব্যৱহাৰ কৰি OWN, NOW আৰু WON, এই তিনিটা শব্দ হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো তিনিটা হয়।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A clock measures time and a ruler measures length, so the answer is Length.",
-        "as": "ঘড়ীয়ে সময় জোখে আৰু স্কেলে দীৰ্ঘতা জোখে; সেয়ে উত্তৰ 'দীৰ্ঘতা'।"
+        "en": "A clock measures time and a ruler measures length, so the relation is an instrument and the quantity it measures.",
+        "as": "ঘড়ীয়ে সময় জোখে আৰু স্কেলে দীৰ্ঘতা জোখে, সেয়ে সম্পৰ্কটো যন্ত্ৰ আৰু জোখা ৰাশিৰ মাজত সেয়ে উত্তৰটো দীৰ্ঘতা হয়।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The terms are products of consecutive numbers (1x2, 2x3, 3x4, 4x5), so the next term is 5x6 = 30.",
-        "as": "পদবোৰ ক্ৰমিক সংখ্যাৰ গুণফল (1x2, 2x3, 3x4, 4x5); সেয়ে পৰৱৰ্তী পদ 5x6 = 30।"
+        "en": "The terms are the products of consecutive numbers, 1x2, 2x3, 3x4 and 4x5, so the next term is 5x6, which is 30.",
+        "as": "পদবোৰ ক্ৰমিক সংখ্যাৰ গুণফল, 1×2, 2×3, 3×4, 4×5, সেয়ে পৰৱৰ্তী পদ 5×6 = 30 হয় সেয়ে উত্তৰটো 30 হয় সেয়ে উত্তৰটো 30 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -565,28 +565,28 @@
           "as": "ভাই"
         },
         {
-          "en": "Uncle",
-          "as": "খুৰা"
-        },
-        {
           "en": "Nephew",
           "as": "ভতিজা"
+        },
+        {
+          "en": "Uncle",
+          "as": "খুৰা"
         },
         {
           "en": "Cousin",
           "as": "খুৰাত ভাই"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The brother of one's father is one's uncle, so the answer is Uncle.",
-        "as": "পিতৃৰ ভাই হৈছে খুৰা; সেয়ে উত্তৰ 'খুৰা'।"
+        "en": "The brother of one's own father is one's uncle, so the correct answer to this question is Uncle here.",
+        "as": "পিতৃৰ ভাই হৈছে খুৰা, সেয়ে এই প্ৰশ্নৰ উত্তৰ খুৰা হয় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো খুৰা হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Cricket, Football, Hockey, Chess",
-        "as": "বেলেগটো বাছক: ক্ৰিকেট, ফুটবল, হকী, দবা"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -608,8 +608,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Cricket, football and hockey are outdoor games, while chess is an indoor game, so Chess is the odd one.",
-        "as": "ক্ৰিকেট, ফুটবল আৰু হকী বাহিৰৰ খেল, কিন্তু দবা ঘৰৰ ভিতৰৰ খেল; সেয়ে দবা বেলেগ।"
+        "en": "Cricket, football and hockey are played out of doors, while chess is an indoor game, so chess is the odd one.",
+        "as": "ক্ৰিকেট, ফুটবল আৰু হকী বাহিৰত খেলা হয়, কিন্তু দবা ঘৰৰ ভিতৰৰ খেল, সেয়ে দবা বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো দবা হয়।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "All fruits contain vitamins and oranges are fruits, so oranges contain vitamins.",
-        "as": "সকলো ফলত ভিটামিন থাকে আৰু কমলা ফল; সেয়ে কমলাত ভিটামিন থাকে।"
+        "en": "All fruits contain vitamins and an orange is a fruit, so by the syllogism an orange contains vitamins.",
+        "as": "সকলো ফলত ভিটামিন থাকে আৰু কমলা এটা ফল, সেয়ে যুক্তি অনুসৰি কমলাত ভিটামিন থাকে সেয়ে উত্তৰটো সত্য হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -666,14 +666,14 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Position from the right = total - position from the left + 1 = 22 - 9 + 1 = 14th.",
-        "as": "সোঁফালৰ পৰা স্থান = মুঠ - বাওঁফালৰ স্থান + 1 = 22 - 9 + 1 = 14 নম্বৰ।"
+        "en": "The position from the right is total minus position from the left plus one, so 22 minus 9 plus 1 gives 14.",
+        "as": "সোঁফালৰ পৰা স্থান = মুঠ − বাওঁফালৰ স্থান + 1 = 22 − 9 + 1 = 14 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "If North is called East, East is called South, South is called West and West is called North, what is the direction opposite to the actual North called?",
-        "as": "যদি উত্তৰক পূব, পূবক দক্ষিণ, দক্ষিণক পশ্চিম আৰু পশ্চিমক উত্তৰ বোলা হয়, তেন্তে প্ৰকৃত উত্তৰৰ বিপৰীত দিশক কি বোলা হয়?"
+        "en": "A compass is mislabelled: every direction shows the name of the direction a half turn away from it. What name appears when the needle points north?",
+        "as": "এটা কম্পাছৰ লেবেল ভুল: প্ৰতিটো দিশে তাৰ পৰা আধা ঘূৰণ দূৰত্বৰ দিশটোৰ নাম দেখুৱায়। কাঁটাই উত্তৰ দেখুৱালে কি নাম দেখা যাব?"
       },
       "options": [
         {
@@ -693,10 +693,10 @@
           "as": "পশ্চিম"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "The direction opposite to the actual north is south, and in this naming scheme south is called west, so the answer is West.",
-        "as": "প্ৰকৃত উত্তৰৰ বিপৰীত দিশ দক্ষিণ; এই নামকৰণত দক্ষিণক পশ্চিম বোলা হয়; সেয়ে উত্তৰ 'পশ্চিম'।"
+        "en": "A half turn from north is south, so the mislabelled compass shows the name South when the needle points north.",
+        "as": "উত্তৰৰ পৰা আধা ঘূৰণ কৰিলে দক্ষিণ পোৱা যায়, সেয়ে কম্পাছে উত্তৰত দক্ষিণ নাম দেখুৱাব সেয়ে উত্তৰটো দক্ষিণ হয়।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A bird moves by flying and a fish moves by swimming, so the answer is Swim.",
-        "as": "চৰাই উৰি গতি কৰে আৰু মাছে সাঁতোৰি গতি কৰে; সেয়ে উত্তৰ 'সাঁতোৰা'।"
+        "en": "A bird moves by flying and a fish moves by swimming, so the relation is an animal and the way it moves.",
+        "as": "চৰাই উৰি গতি কৰে আৰু মাছে সাঁতোৰি গতি কৰে, সেয়ে সম্পৰ্কটো প্ৰাণী আৰু তাৰ গতিৰ ধৰণৰ সেয়ে উত্তৰটো সাঁতোৰা হয়।"
       }
     }
   ]

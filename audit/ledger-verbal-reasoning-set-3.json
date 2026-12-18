@@ -1,0 +1,156 @@
+{
+ "batch": 446,
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-3.json",
+ "subject": "Reasoning (Verbal reasoning, Set 3, analogies, odd one out, series, coding, blood relations)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 24,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 6,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 27,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 6,
+  "total_corrections": 27,
+  "explanation_rewrites": 16,
+  "language_fixes": 4,
+  "rebalanced": 12,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Q23 had two correct options. EDUCATION holds a single N as well as a single C, so NATION could not be formed either, and the letter count confirms it. NATION was replaced by ACTION and the negative stem became a positive question about a missing letter. Five stems listed their members, one printed Mother, four option sets carried bare letters, and 16 of 25 explanations failed."
+ },
+ "defects": [
+  {
+   "q": 23,
+   "type": "factual",
+   "detail": "two correct options, NATION needs a second N and CONDUCT a second C"
+  },
+  {
+   "q": 23,
+   "type": "structural",
+   "detail": "the stem was a negative question (cannot be formed)"
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 6,
+   "type": "structural",
+   "detail": "rule A: the stem listed five numbers for four options"
+  },
+  {
+   "q": 11,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 16,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 4,
+   "type": "structural",
+   "detail": "rule A: the answer word Mother was printed"
+  },
+  {
+   "q": "3,7,18,23",
+   "type": "language",
+   "detail": "bare letters and English words carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "16 of 25 explanations failed"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   {
+    "q": 23,
+    "was": "NATION as a distractor",
+    "now": "ACTION as a distractor",
+    "source": "https://en.wikipedia.org/wiki/Anagram"
+   }
+  ],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   23,
+   1,
+   6,
+   11,
+   16,
+   21,
+   4
+  ],
+  "option_rewrites": [
+   23
+  ],
+  "language_option_rewrites": [
+   3,
+   7,
+   18,
+   23
+  ],
+  "rebalanced": 12
+ },
+ "language": {
+  "count": 4,
+  "wrong_glosses": [],
+  "note": "letters and English words glossed as (ইংৰাজী আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AAAAAAABBBBBBCCCCCCDDDDDD, run 7",
+  "after": "ABADACABCBADBACDCBCADBDCD, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 446,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "the_letter_count_found_the_second_answer": "EDUCATION is E D U C A T I O N, so one C and one N. NATION needs N twice and CONDUCT needs C twice, so both were impossible and the item had two right answers. Counting the letters of every option settles this class of item and should be done by script, not by eye",
+  "the_negative_stem_went_with_it": "The old stem asked which word cannot be formed. Asking which word needs a letter EDUCATION does not have says the same thing positively and no longer trips the negative-stem rule",
+  "a_stem_can_list_more_numbers_than_there_are_options": "Q6 listed five numbers, 16 25 36 48 49, while the options held four, since 36 was left out. The stem now says these four",
+  "blocked_skeleton_again": "AAAAAAABBBBBBCCCCCCDDDDDD with a run of 7, the same skeleton as sets 1 and 2",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 20,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-verbal-reasoning-set-3.json",
+  "audit/ledger-verbal-reasoning-set-3.json",
+  "audit/report-batch-446.md"
+ ]
+}

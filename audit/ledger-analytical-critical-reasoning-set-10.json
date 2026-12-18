@@ -1,0 +1,100 @@
+{
+ "batch": 433,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-10.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 10, assumptions, strong arguments, flaws and inference)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 26,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 26,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 3,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. No rule A defect: every stem is a statement or a situation and the options are reasons, so nothing leaks. One language defect at Q18, where four bare initials carried no Assamese. All 25 explanations failed, the fifth file in a row. The spread arrived at A6 B7 C6 D6 with runs of 2, so 3 moves reached the exact target. This closes the analytical-critical-reasoning subject, ten files and 250 questions."
+ },
+ "defects": [
+  {
+   "q": 18,
+   "type": "language",
+   "detail": "bare Latin initials carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "all 25 explanations were one-line restatements, 39 to 84 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   18
+  ],
+  "rebalanced": [
+   6,
+   16,
+   24
+  ]
+ },
+ "language": {
+  "count": 1,
+  "wrong_glosses": [],
+  "note": "Q18 initials glossed as (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=7 C=6 D=6, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 96 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 433,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "why_this_file_has_no_rule_a_defect": "A rule A leak needs the answer to be a name that the stem must also use. Here every answer is a reason or a description (a strong argument, a flaw, an assumption), and the stems are statements, so the key text cannot appear in the stem",
+  "q24_and_q12_are_the_necessity_pair": "Q12 says attendance alone is not enough, and Q24 says coaching is not necessary for high marks. Both are necessity claims and both are supported by the same kind of counter example, one student who succeeded without the condition",
+  "q5_q14_q15_are_strong_argument_items": "A strong argument must bear on the question asked. Q5 offers access for poor children, Q14 offers distraction, Q15 offers turnout. The weak options are all irrelevant rather than false, which is the correct design for this item type",
+  "fifth_file_in_a_row_with_all_25_failing": "Critical reasoning answers are one line by nature, so the explanation tends to repeat the option. The shortest here was Q18 at 48 characters",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 11,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-analytical-critical-reasoning-set-10.json",
+  "audit/ledger-analytical-critical-reasoning-set-10.json",
+  "audit/report-batch-433.md"
+ ]
+}

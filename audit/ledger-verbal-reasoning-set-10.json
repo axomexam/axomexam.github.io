@@ -1,0 +1,141 @@
+{
+ "batch": 453,
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-10.json",
+ "subject": "Reasoning (Verbal reasoning, Set 10, analogies, odd one out, series, coding, blood relations)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 6,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 6,
+  "total_corrections": 29,
+  "explanation_rewrites": 24,
+  "language_fixes": 1,
+  "rebalanced": 5,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and the calendar item matches the real calendar through the leap day. Three items printed their answer by structure, Q5 with a clockwise then anticlockwise turn, Q15 with cancelling legs and Q23 with a renaming scheme, and Q15 also needed four new options. Two numeric stems listed five numbers for four options. 22 of 25 explanations failed, the shortest at 40 characters. This completes the verbal-reasoning subject."
+ },
+ "defects": [
+  {
+   "q": 5,
+   "type": "structural",
+   "detail": "rule A by structure: clockwise then anticlockwise returns to the printed start"
+  },
+  {
+   "q": 15,
+   "type": "structural",
+   "detail": "rule A by structure: the north and south legs cancel and leave the printed middle leg"
+  },
+  {
+   "q": 23,
+   "type": "structural",
+   "detail": "rule A by structure: a renaming scheme lists all four names"
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "five numbers listed for four options, key 42 among them"
+  },
+  {
+   "q": 14,
+   "type": "structural",
+   "detail": "five numbers listed for four options, key 36 among them"
+  },
+  {
+   "q": 10,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 20,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 11,
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "22 of 25 explanations failed"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   5,
+   15,
+   23,
+   1,
+   14,
+   10,
+   20
+  ],
+  "option_rewrites": [
+   15
+  ],
+  "language_option_rewrites": [
+   11
+  ],
+  "rebalanced": 5
+ },
+ "language": {
+  "count": 1,
+  "wrong_glosses": [],
+  "note": "letters glossed as (ইংৰাজী আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "ADCABABABADCDCCACABBDABDA, A9 B6 C5 D5, run 2",
+  "after": "ADCABDBCBADBDCDACABCDABCA, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 453,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "three_items_printed_their_answer_by_structure": "Q5 turned clockwise then anticlockwise, which always returns to the printed start. Q15 walked north, east, south by equal distances, so the net was the printed middle leg. Q23 renamed all four directions, so every possible question printed its answer. All three were rebuilt rather than reworded",
+  "the_calendar_item_matches_the_real_calendar": "15 August 2023 was a Tuesday and 15 August 2024 was a Thursday, two days later because February 2024 added a leap day",
+  "two_numeric_stems_listed_five_numbers": "Q1 lists 9, 16, 25, 36 and 42, and Q14 lists 3, 9, 27, 36 and 81, while both offer only four options",
+  "verbal_reasoning_is_now_complete": "all ten sets carry a ledger, a verified file and a report, and every set ends with spread A7 B6 C6 D6 and a blind read of 25 of 25",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 20,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-verbal-reasoning-set-10.json",
+  "audit/ledger-verbal-reasoning-set-10.json",
+  "audit/report-batch-453.md"
+ ]
+}
