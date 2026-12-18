@@ -1,0 +1,202 @@
+{
+ "batch": 372,
+ "file": "data/mock-test/computer/ms-office/set-9.json",
+ "subject": "MS Office (Set 9)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 7,
+  "over_claim": 0,
+  "duplicate_fact": 7,
+  "defects_total": 8,
+  "single_source": 0,
+  "no_source_found": 13,
+  "factual_wrong": 0,
+  "structural_fixes": 8,
+  "total_corrections": 8,
+  "explanation_rewrites": 25,
+  "language_fixes": 8,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Strict mode, so two checks that earlier ms-office batches skipped were run (dup_answers and superlatives - both scan only data/content/gk and returned nothing for this sub-bank) and three new ones were added: a distractor audit, a cross-file duplicate scan and an Assamese semantic read. The distractor audit found the batch's real defect: Q5 offered SMALL beside MIN, and SMALL(range,1) returns the smallest value, so two options answered the question. SMALL became COUNT and the stem became a scenario. The same defect existed in set-1 Q20, which was fixed in the same pass. The duplicate scan found 38 near-duplicate pairs across the ten ms-office files, seven involving set-9, so six stems were reworded to a different angle of the same fact (Q5, Q7, Q9, Q15, Q16, Q22). The first Q15 reword asked for a pane name while its options were purposes; the blind read caught the mismatch and it was rebuilt. Q13 also needed a rule-A reword (Transitions was printed in the stem). Eleven answers carry a Wikipedia quote: Control key for Ctrl+B, Ctrl+N and Ctrl+X, the Office extension list for .docm, Line chart for the trend question, Goal seeking for the calculate-backwards question, the Office 2007 SmartArt subsection, Row (database) for the record, Column (database) for the field, Email attachment and PDF. Q16 is recorded as confirmed_partial because the page covers the New mapping but not the blank presentation. Thirteen answers are product facts no article carries. Full blind read: 25/25."
+ },
+ "defects": [
+  {
+   "q": 5,
+   "type": "option_text",
+   "detail": "SMALL also returns the smallest value (SMALL(range,1)); replaced by COUNT"
+  },
+  {
+   "q": 5,
+   "type": "duplicate_fact",
+   "detail": "same definition as set-1 Q20 and set-3 Q7"
+  },
+  {
+   "q": 7,
+   "type": "duplicate_fact",
+   "detail": "identical to set-3 Q3"
+  },
+  {
+   "q": 9,
+   "type": "duplicate_fact",
+   "detail": "near-duplicate of set-5 Q3"
+  },
+  {
+   "q": 13,
+   "type": "structural",
+   "detail": "rule A: Transitions printed in the stem"
+  },
+  {
+   "q": 15,
+   "type": "duplicate_fact",
+   "detail": "near-duplicate of set-4 Q21"
+  },
+  {
+   "q": 16,
+   "type": "duplicate_fact",
+   "detail": "near-duplicate of set-5 Q8"
+  },
+  {
+   "q": 22,
+   "type": "duplicate_fact",
+   "detail": "near-duplicate of set-2 Q8"
+  },
+  {
+   "q": 1,
+   "type": "no_source_found",
+   "detail": "Format Painter - no article"
+  },
+  {
+   "q": 2,
+   "type": "no_source_found",
+   "detail": "watermark - article is about physical watermarks"
+  },
+  {
+   "q": 3,
+   "type": "no_source_found",
+   "detail": "section break - no article"
+  },
+  {
+   "q": 6,
+   "type": "no_source_found",
+   "detail": "COUNTA - no article"
+  },
+  {
+   "q": 7,
+   "type": "no_source_found",
+   "detail": "CONCATENATE - no article"
+  },
+  {
+   "q": 8,
+   "type": "no_source_found",
+   "detail": "Ctrl+D fill down - Control key says Font window"
+  },
+  {
+   "q": 11,
+   "type": "no_source_found",
+   "detail": "Data Validation - no article"
+  },
+  {
+   "q": 12,
+   "type": "no_source_found",
+   "detail": "B key - no article"
+  },
+  {
+   "q": 13,
+   "type": "no_source_found",
+   "detail": "Transitions tab - no article"
+  },
+  {
+   "q": 15,
+   "type": "no_source_found",
+   "detail": "Notes pane - no article"
+  },
+  {
+   "q": 19,
+   "type": "no_source_found",
+   "detail": "Yes/No data type - no article"
+  },
+  {
+   "q": 20,
+   "type": "no_source_found",
+   "detail": "Outbox - Email box covers delivery, not the queue"
+  },
+  {
+   "q": 23,
+   "type": "no_source_found",
+   "detail": "Quick Access Toolbar - no article"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   5,
+   7,
+   9,
+   13,
+   15,
+   16,
+   22
+  ],
+  "option_text": [
+   5
+  ]
+ },
+ "language": {
+  "q": [
+   5,
+   6,
+   12,
+   13,
+   16,
+   22,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 1",
+  "after": "A=7 B=6 C=6 D=6, longest run 1 (no change needed)"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 372,
+  "picked": "all 25",
+  "result": "25/25 PASS, and it caught the Q15 stem-option mismatch"
+ },
+ "strict_extra": {
+  "dup_answers": "221 files, 50 conflicting duplicates - all in data/content/gk, none in this sub-bank",
+  "superlatives": "609 superlative questions across data/content/gk, none here",
+  "distractor_audit": "1 defect (Q5 SMALL), plus the same defect in set-1 Q20, now fixed",
+  "cross_file_duplicates": "38 pairs before, 32 after the rewords; the remaining set-9 hit is set-1 Q20 vs set-9 Q5, which now differ in options and framing",
+  "as_semantics": "read all 25 Assamese option sets and stems against the English; 8 needed glosses, no meaning errors"
+ },
+ "sources": {
+  "articles": 9,
+  "verbatim_quotes": 11,
+  "no_wikipedia_article": 13
+ },
+ "artifacts": [
+  "audit/verified-ms-office-set-9.json",
+  "audit/ledger-ms-office-set-9.json",
+  "audit/report-batch-372.md"
+ ]
+}

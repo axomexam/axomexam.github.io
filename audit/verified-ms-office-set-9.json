@@ -1,0 +1,306 @@
+{
+ "batch": 372,
+ "file": "data/mock-test/computer/ms-office/set-9.json",
+ "subject": "MS Office (Set 9)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 9,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Makes the text bold",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-B|{{keypress|Ctrl|B}}]] || Bold",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "To copy formatting from one place to another",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Format Painter': no article"
+  },
+  {
+   "q": 2,
+   "answer": "To display faint background text or a logo",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'watermark Word': Watermark is {{about|physical watermarks}} and never covers document watermarks"
+  },
+  {
+   "q": 3,
+   "answer": "To apply different formatting to parts of a document",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'section break': no article"
+  },
+  {
+   "q": 4,
+   "answer": "A macro-enabled Word document",
+   "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_Office_filename_extensions",
+   "quote": "* .docm – Word macro-enabled document",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "MIN",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'MIN function': no article"
+  },
+  {
+   "q": 6,
+   "answer": "COUNTA",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'COUNTA': no article"
+  },
+  {
+   "q": 7,
+   "answer": "CONCATENATE",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'CONCATENATE': no article"
+  },
+  {
+   "q": 8,
+   "answer": "Fills down the selected cells",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+D fill down': Control key gives Ctrl+D as Font window, never fill down"
+  },
+  {
+   "q": 9,
+   "answer": "Line chart",
+   "source": "https://en.wikipedia.org/wiki/Line_chart",
+   "quote": "is a type of [[chart]] that displays information as a series of data points called 'markers' connected by straight [[wikt:line|line]] segments",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "Goal Seek",
+   "source": "https://en.wikipedia.org/wiki/Goal_seeking",
+   "quote": "'''goal seeking''' is the ability to calculate backward to obtain an input that would result in a given output",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "To restrict the values that can be entered in a cell",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'data validation': no article defines the Excel feature"
+  },
+  {
+   "q": 12,
+   "answer": "B",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'B key black screen slide show': no article"
+  },
+  {
+   "q": 13,
+   "answer": "Transitions",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Transitions tab': no article"
+  },
+  {
+   "q": 14,
+   "answer": "To create visual diagrams",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office_2007",
+   "quote": "SmartArt, found under the Insert tab in the ribbon in PowerPoint, Word, Excel, and Outlook, is a new group of editable and formatted diagrams",
+   "verdict": "confirmed",
+   "note": "SmartArt has no article of its own; it redirects into the Office 2007 page, which has a dedicated subsection"
+  },
+  {
+   "q": 15,
+   "answer": "To add speaker notes",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Notes pane': no article"
+  },
+  {
+   "q": 16,
+   "answer": "Ctrl + N",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-N|{{keypress|Ctrl|N}}]] || New ([[window (computing)|window]], document, etc.)",
+   "verdict": "confirmed_partial",
+   "note": "the page confirms Ctrl+N is New; that PowerPoint opens a blank presentation with it is product knowledge, recorded as partial"
+  },
+  {
+   "q": 17,
+   "answer": "Record",
+   "source": "https://en.wikipedia.org/wiki/Row_(database)",
+   "quote": "'''record'''",
+   "verdict": "confirmed",
+   "note": "Row (database) redirects here and defines a record as a group of related data"
+  },
+  {
+   "q": 18,
+   "answer": "Field",
+   "source": "https://en.wikipedia.org/wiki/Column_(database)",
+   "quote": "In a [[relational database]], a '''column''' is a set of [[data]] values of a particular [[datatype|type]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "Yes/No",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Yes/No data type Access': no article"
+  },
+  {
+   "q": 20,
+   "answer": "Outbox",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Outbox': Email box covers the delivery mailbox, not the outgoing queue"
+  },
+  {
+   "q": 21,
+   "answer": "A file sent along with an email",
+   "source": "https://en.wikipedia.org/wiki/Email_attachment",
+   "quote": "An '''email attachment''' is a [[computer file]] sent along with an [[Email|email message]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "answer": "Ctrl + X",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-X|{{keypress|Ctrl|X}}]] || [[Cut, copy, and paste|Cut]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "To access commonly used commands quickly",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Quick Access Toolbar': no article"
+  },
+  {
+   "q": 24,
+   "answer": "PDF",
+   "source": "https://en.wikipedia.org/wiki/PDF",
+   "quote": "independent of [[application software]], [[Computer hardware|hardware]], and [[operating system]]",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 5,
+   "field": "option_text",
+   "was": "SMALL",
+   "now": "COUNT",
+   "source": null,
+   "quote": null,
+   "why": "strict mode: SMALL(range,1) returns the smallest value too, so two options answered the question; COUNT is unambiguously wrong here"
+  },
+  {
+   "q": 5,
+   "field": "stem",
+   "was": "Which function returns the smallest value in Excel?",
+   "now": "To pick the lowest score from a column of exam marks, which function is used?",
+   "source": null,
+   "quote": null,
+   "why": "de-duplicate against set-1 Q20 and set-3 Q7, which asked the same definition"
+  },
+  {
+   "q": 7,
+   "field": "stem",
+   "was": "Which function is used to join two or more text strings in Excel?",
+   "now": "Which function combines a first name in one cell and a surname in another into one string?",
+   "source": null,
+   "quote": null,
+   "why": "identical to set-3 Q3"
+  },
+  {
+   "q": 9,
+   "field": "stem",
+   "was": "Which chart is best for showing a trend over time?",
+   "now": "Which chart is best for showing how a value changes month by month?",
+   "source": "https://en.wikipedia.org/wiki/Line_chart",
+   "quote": "displays information as a series of data points called 'markers' connected by straight line segments",
+   "why": "near-duplicate of set-5 Q3"
+  },
+  {
+   "q": 13,
+   "field": "stem",
+   "was": "On which tab are slide transitions found in PowerPoint?",
+   "now": "Which tab holds the effect that plays when one slide gives way to the next?",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: the answer Transitions was printed in the stem"
+  },
+  {
+   "q": 15,
+   "field": "stem",
+   "was": "What is the Notes pane used for in PowerPoint?",
+   "now": "What is the purpose of the panel under each slide where a presenter keeps private reminders?",
+   "source": null,
+   "quote": null,
+   "why": "near-duplicate of set-4 Q21"
+  },
+  {
+   "q": 16,
+   "field": "stem",
+   "was": "Which shortcut creates a new presentation in PowerPoint?",
+   "now": "Which shortcut opens a blank presentation in PowerPoint?",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + N || New",
+   "why": "near-duplicate of set-5 Q8"
+  },
+  {
+   "q": 22,
+   "field": "stem",
+   "was": "Which shortcut is used to cut the selected item in MS Office?",
+   "now": "Which shortcut removes the selected item and places it on the clipboard?",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + X || Cut",
+   "why": "near-duplicate of set-2 Q8"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "SUM / COUNTIF / COUNTA / COUNT",
+   "now": "SUM (যোগ) / COUNTIF (চৰ্ত সাপেক্ষে গণনা) / COUNTA (খালী নোহোৱা গণনা) / COUNT (সংখ্যা গণনা)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "B / W / Esc / Enter",
+   "now": "B (ক'লা পৰ্দা) / W (বগা পৰ্দা) / Esc (শেষ) / Enter (পৰৱৰ্তী)",
+   "source": null,
+   "quote": null,
+   "why": "bare key names"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "Slide Show / Transitions / Animations / Design",
+   "now": "Slide Show (শ্ব') / Transitions (সংক্ৰমণ) / Animations (এনিমেচন) / Design (ডিজাইন)",
+   "source": null,
+   "quote": null,
+   "why": "bare tab names"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "PDF / DOCX / XLSX / PPTX",
+   "now": "PDF (স্থিৰ বিন্যাস) / DOCX (সম্পাদনযোগ্য) / XLSX (শ্বীট) / PPTX (উপস্থাপন)",
+   "source": "https://en.wikipedia.org/wiki/PDF",
+   "quote": "independent of application software, hardware, and operating system",
+   "why": "bare extensions"
+  }
+ ],
+ "deep_check": {
+  "summary": "Strict mode. All six checks were run, including dup_answers and superlatives, which earlier ms-office batches skipped (both only scan data/content/gk, so they report 221 files and 609 superlatives - nothing from this sub-bank). Three checks were added: a distractor audit, a cross-file duplicate scan and an Assamese semantic read. The distractor audit found the real defect of the batch: Q5 offered SMALL beside MIN, and SMALL(range,1) is the smallest value, so two options answered the question. SMALL was replaced by COUNT and the stem was turned into a scenario. The duplicate scan found 38 near-duplicate pairs across the ten ms-office files, seven of them in set-9; six stems were reworded to ask a different angle of the same fact (Q5, Q7, Q9, Q15, Q16, Q22). The first reword of Q15 broke the stem-option agreement - it asked for a pane name while the options were purposes - and the blind read caught it before the gate did, so it was rebuilt as a purpose question. Eleven answers carry a Wikipedia quote, one of them partial (Ctrl+N is New on Control key, but the blank presentation is product knowledge)."
+ },
+ "blind_full": {
+  "seed": 372,
+  "answered": 25,
+  "correct": 25
+ }
+}

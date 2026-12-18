@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 371 (batches 1 to 371) |
+| Audited with a ledger | 372 (batches 1 to 372) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 111 files, 2,775 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,941 |
+| Left | 110 files, 2,750 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,966 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,414 |
-| Explanations improved | 11,798 |
+| Structural fixes (answer text did not match its option) | 3,422 |
+| Explanations improved | 11,823 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/ms-office/set-9.json` (batch 372) |
+| Next file, alphabetically | `data/mock-test/gk/assam-history/set-21.json` (batch 373) — ms-office sub-bank complete |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,24 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 372, strict mode: the distractor audit earns its place
+
+`computer/ms-office/set-9.json`, strict mode: 0 wrong keys, but **one question with two correct answers** and
+seven duplicate facts. Full blind read 25/25.
+
+- **New check, keep it forever: the distractor audit.** Q5 offered MIN and SMALL, and `SMALL(range,1)` returns
+  the smallest value - two correct answers, key still right, no gate can see it. The same defect was in set-1
+  Q20 (batch 363) and was fixed in this pass. Whenever a question asks for a min/max/rank, check whether a second
+  function in the option list also satisfies it.
+- **New check: cross-file duplicates.** 38 near-duplicate pairs across the ten ms-office files; set-9 had seven.
+  De-duplicate by rewording the stem to a different angle of the same fact, never by changing the key.
+- `dup_answers.py` and `superlatives.py` scan only `data/content/gk`; they have never covered `mock-test`. Run
+  them anyway for the record, but do not read their silence as a check.
+- Strict mode caught my own reword: Q15's new stem asked for a pane while the options were purposes. The gate
+  passed it; the blind read did not. Rebuild, then re-read blind.
+- `Goal seeking` (calculate backwards to an input) and the `SmartArt` subsection inside `Microsoft Office 2007`
+  are the two good new sources. `Watermark` is about physical paper only - do not cite it for Word watermarks.
 
 ### Batch 371, three narrow articles carry a clean file
 
