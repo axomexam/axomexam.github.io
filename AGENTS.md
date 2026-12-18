@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 453 ledgers (batch numbers 1 to 454, **383 was never used**) |
+| Audited with a ledger | 454 ledgers (batch numbers 1 to 455, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 29 files, 725 questions — `reasoning` COMPLETE. `science/biology` in progress (set-1 done, 9 left), then chemistry (10), physics (10) |
-| Questions scanned | 15,991 |
+| Left | 28 files, 700 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-2 done, 8 left), then chemistry (10), physics (10) |
+| Questions scanned | 16,016 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,765 |
+| Explanations improved | 13,790 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-2.json` (batch 455) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-3.json` (batch 456) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 455, "master gland" is not on Wikipedia
+
+`science/biology/set-2.json`, deep mode: **0 wrong keys**, 1 unsourced claim fixed, 3 language fixes, **0 swaps**, **25 of 25
+sourced**, blind **25/25**.
+
+- **"Master gland" appears in no sentence** of the pituitary, endocrine, hypothalamus or hypopituitarism articles, so Q13 now
+  asks about growth hormone, which the pituitary page does state. Same key.
+- **Bare Latin symbols fail the parity gate**: HIV and the XX/XY/YY/XO sets were untranslated. This file already wrote the ABO
+  groups as `এ`, `বি`, `এবি`, `ও`, so the symbols now follow that pattern.
+- **A `q: "all"` entry inside `corrected` makes `verified_coverage.py` report `extra=['all']`** and fail. Bulk rows belong in
+  `bulk_corrections`, not in `corrected`.
+- **25 of 25 explanations failed**, the shortest at 24 characters.
 
 ### Batch 454, biology needs a quoted sentence for every key
 

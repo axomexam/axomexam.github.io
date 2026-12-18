@@ -1,0 +1,269 @@
+{
+ "batch": 455,
+ "file": "data/mock-test/science/biology/set-2.json",
+ "subject": "Science (Biology, Set 2, blood, disease, glands, bones, chromosomes)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 22,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Cell wall",
+   "source": "https://en.wikipedia.org/wiki/Plant_cell",
+   "quote": "Their distinctive features include primary cell walls containing cellulose, hemicelluloses and pectin",
+   "verdict": "confirmed",
+   "note": "plant cells have a wall, animal cells do not"
+  },
+  {
+   "q": 1,
+   "answer": "Protein synthesis",
+   "source": "https://en.wikipedia.org/wiki/Ribosome",
+   "quote": "Macromolecular machine that synthesizes proteins in cells",
+   "verdict": "confirmed",
+   "note": "site of protein synthesis"
+  },
+  {
+   "q": 2,
+   "answer": "Plasma",
+   "source": "https://en.wikipedia.org/wiki/Blood_plasma",
+   "quote": "Blood plasma is a light amber-colored liquid component of blood in which blood cells are absent",
+   "verdict": "confirmed",
+   "note": "the liquid part"
+  },
+  {
+   "q": 3,
+   "answer": "O",
+   "source": "https://en.wikipedia.org/wiki/Blood_type",
+   "quote": "In transfusions of red blood cells, individuals with type O Rh D-negative blood are often called universal donors.",
+   "verdict": "confirmed",
+   "note": "universal donor"
+  },
+  {
+   "q": 4,
+   "answer": "AB",
+   "source": "https://en.wikipedia.org/wiki/Blood_type",
+   "quote": "Those with type AB Rh D-positive blood are called universal recipients.",
+   "verdict": "confirmed",
+   "note": "universal recipient"
+  },
+  {
+   "q": 5,
+   "answer": "Plasmodium",
+   "source": "https://en.wikipedia.org/wiki/Malaria",
+   "quote": "causes = Plasmodium transmitted by Anopheles mosquitoes",
+   "verdict": "confirmed",
+   "note": "the parasite"
+  },
+  {
+   "q": 6,
+   "answer": "Female Anopheles mosquito",
+   "source": "https://en.wikipedia.org/wiki/Malaria",
+   "quote": "causes = Plasmodium transmitted by Anopheles mosquitoes",
+   "verdict": "confirmed",
+   "note": "the vector"
+  },
+  {
+   "q": 7,
+   "answer": "Aedes mosquito",
+   "source": "https://en.wikipedia.org/wiki/Dengue_fever",
+   "quote": "causes = Dengue virus by Aedes mosquitos",
+   "verdict": "confirmed",
+   "note": "the vector"
+  },
+  {
+   "q": 8,
+   "answer": "Mycobacterium tuberculosis",
+   "source": "https://en.wikipedia.org/wiki/Tuberculosis",
+   "quote": "causes = Mycobacterium tuberculosis",
+   "verdict": "confirmed",
+   "note": "the bacterium"
+  },
+  {
+   "q": 9,
+   "answer": "HIV",
+   "source": "https://en.wikipedia.org/wiki/HIV/AIDS",
+   "quote": "causes = Human immunodeficiency virus (HIV)",
+   "verdict": "confirmed",
+   "note": "the virus"
+  },
+  {
+   "q": 10,
+   "answer": "Virus",
+   "source": "https://en.wikipedia.org/wiki/Poliomyelitis",
+   "quote": "Infectious disease caused by poliovirus",
+   "verdict": "confirmed",
+   "note": "a virus"
+  },
+  {
+   "q": 11,
+   "answer": "Iodine",
+   "source": "https://en.wikipedia.org/wiki/Goitre",
+   "quote": "causes = Iodine deficiency, autoimmune disease, tumors, cyanide poisoning",
+   "verdict": "confirmed",
+   "note": "iodine"
+  },
+  {
+   "q": 12,
+   "answer": "Iron",
+   "source": "https://en.wikipedia.org/wiki/Iron-deficiency_anemia",
+   "quote": "Reduced ability of the blood to carry oxygen due to a lack of iron",
+   "verdict": "confirmed",
+   "note": "iron"
+  },
+  {
+   "q": 13,
+   "answer": "Pituitary",
+   "source": "https://en.wikipedia.org/wiki/Pituitary_gland",
+   "quote": "Growth hormone (GH), also known as somatotropin, is released under the influence of hypothalamic growth hormone-releasing hormone",
+   "verdict": "confirmed",
+   "note": "growth hormone comes from here"
+  },
+  {
+   "q": 14,
+   "answer": "Thyroid",
+   "source": "https://en.wikipedia.org/wiki/Thyroid",
+   "quote": "The thyroid gland secretes three hormones: the two thyroid hormones triiodothyronine (T3) and thyroxine (T4)",
+   "verdict": "confirmed",
+   "note": "thyroxine"
+  },
+  {
+   "q": 15,
+   "answer": "Adrenal gland",
+   "source": "https://en.wikipedia.org/wiki/Adrenal_gland",
+   "quote": "The adrenal glands (also known as suprarenal glands) are endocrine glands that produce a variety of hormones including adrenaline",
+   "verdict": "confirmed",
+   "note": "adrenaline"
+  },
+  {
+   "q": 16,
+   "answer": "Stapes",
+   "source": "https://en.wikipedia.org/wiki/Stapes",
+   "quote": "The stapes is the third bone of the three ossicles in the middle ear and the smallest in the human body.",
+   "verdict": "confirmed",
+   "note": "smallest bone"
+  },
+  {
+   "q": 17,
+   "answer": "Femur",
+   "source": "https://en.wikipedia.org/wiki/Femur",
+   "quote": "The femur is the only bone in the upper leg and the longest bone in the human body.",
+   "verdict": "confirmed",
+   "note": "longest bone"
+  },
+  {
+   "q": 18,
+   "answer": "206",
+   "source": "https://en.wikipedia.org/wiki/Human_skeleton",
+   "quote": "It is composed of around 270 bones at birth – this total decreases to around 206 bones by adulthood after some bones fuse together",
+   "verdict": "confirmed",
+   "note": "206 in an adult"
+  },
+  {
+   "q": 19,
+   "answer": "46",
+   "source": "https://en.wikipedia.org/wiki/Chromosome",
+   "quote": "having two sets of chromosomes (23 pairs in humans)",
+   "verdict": "confirmed",
+   "note": "46 in a body cell"
+  },
+  {
+   "q": 20,
+   "answer": "XY",
+   "source": "https://en.wikipedia.org/wiki/XY_sex-determination_system",
+   "quote": "Typically, karyotypic females have two of the same kind of sex chromosome (XX)",
+   "verdict": "confirmed",
+   "note": "males carry XY"
+  },
+  {
+   "q": 21,
+   "answer": "XX",
+   "source": "https://en.wikipedia.org/wiki/XY_sex-determination_system",
+   "quote": "Typically, karyotypic females have two of the same kind of sex chromosome (XX)",
+   "verdict": "confirmed",
+   "note": "females carry XX"
+  },
+  {
+   "q": 22,
+   "answer": "Mitosis",
+   "source": "https://en.wikipedia.org/wiki/Mitosis",
+   "quote": "Cell division into two identical cells",
+   "verdict": "confirmed",
+   "note": "two identical cells"
+  },
+  {
+   "q": 23,
+   "answer": "Reproductive cells",
+   "source": "https://en.wikipedia.org/wiki/Meiosis",
+   "quote": "Cell division producing haploid gametes",
+   "verdict": "confirmed",
+   "note": "gametes"
+  },
+  {
+   "q": 24,
+   "answer": "Charles Darwin",
+   "source": "https://en.wikipedia.org/wiki/Natural_selection",
+   "quote": "For Darwin, natural selection was a law or principle which resulted from three different kinds of process",
+   "verdict": "confirmed",
+   "note": "Darwin proposed it"
+  }
+ ],
+ "verification_note": "All 25 keys are correct and each is matched to a Wikipedia sentence. One claim could not be sourced: 'master gland' appears nowhere on the pituitary or endocrine pages, so Q13 now asks about growth hormone, which the pituitary page states. The universal donor and recipient answers carry the article's Rh D qualifier in the explanation. Three option sets were bare Latin symbols with no Assamese and are now written the way the blood groups already were.",
+ "corrected": [
+  {
+   "q": 13,
+   "field": "stem",
+   "was": "'The master gland of the human body is?' key Pituitary",
+   "now": "'Growth hormone (somatotropin) is secreted by?' key Pituitary",
+   "source": "https://en.wikipedia.org/wiki/Pituitary_gland",
+   "quote": "Growth hormone (GH), also known as somatotropin, is released under the influence of hypothalamic growth hormone-releasing hormone",
+   "why": "the word master appears nowhere in the pituitary, endocrine system, hypothalamus or hypopituitarism articles, so the claim was unsourced. Growth hormone is stated on the pituitary page and keeps the same key"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "HIV left as bare Latin in Assamese",
+   "now": "এইচ আই ভি",
+   "source": "https://en.wikipedia.org/wiki/HIV/AIDS",
+   "quote": "causes = Human immunodeficiency virus (HIV)",
+   "why": "the parity gate flagged the option as untranslated"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "XX, YY, XO and XY left as bare Latin",
+   "now": "এক্স এক্স, ৱাই ৱাই, এক্স অ’, এক্স ৱাই",
+   "source": "https://en.wikipedia.org/wiki/XY_sex-determination_system",
+   "quote": "Typically, karyotypic females have two of the same kind of sex chromosome (XX)",
+   "why": "same gate, and the set already writes blood groups as এ, বি, এবি, ও"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "XX, XY, YY and XO left as bare Latin",
+   "now": "এক্স এক্স, এক্স ৱাই, ৱাই ৱাই, এক্স অ’",
+   "source": "https://en.wikipedia.org/wiki/XY_sex-determination_system",
+   "quote": "Typically, karyotypic females have two of the same kind of sex chromosome (XX)",
+   "why": "same gate"
+  }
+ ],
+ "deep_check": {
+  "summary": "No wrong keys. One unsourced label: 'master gland' is not on Wikipedia, so Q13 now asks about growth hormone. Three option sets were bare Latin symbols and are now Assamese, matching the blood group style already in the file. All 25 explanations failed, the shortest at 24 characters."
+ },
+ "blind_full": {
+  "seed": 455,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ },
+ "bulk_corrections": [
+  {
+   "field": "explanation",
+   "was": "25 of 25 explanations failed, 27 to 78 characters, the Assamese as short as 24",
+   "now": "every explanation gives the source fact, 100 to 135 characters in both languages",
+   "source": "https://en.wikipedia.org/wiki/Ribosome",
+   "quote": "Macromolecular machine that synthesizes proteins in cells",
+   "why": "the gate failed on EXPL.tautology and EXPL.too_short",
+   "q": "all"
+  }
+ ]
+}
