@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 352 (batches 1 to 352) |
+| Audited with a ledger | 353 (batches 1 to 353) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 0 GK files, 0 questions — GK bank fully audited |
-| Questions scanned | 13,466 |
+| Left | 129 files, 3,225 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,491 |
 | Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,371 |
-| Explanations improved | 11,323 |
+| Structural fixes (answer text did not match its option) | 3,375 |
+| Explanations improved | 11,348 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | none — all GK files have ledgers |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-10.json` (batch 354) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,27 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 353, the first computer file and three stems that outran their pages
+
+Batch 353 opened the computer subject with `computer/comp-fundamentals/set-1.json`. No answer key was wrong, so
+the wrong-answer counter did not move; the work was four stems, six Assamese option sets and all 25
+explanations. Three lessons worth keeping:
+
+- "Brain of the computer" is a classroom label, not a Wikipedia claim. The CPU page says the chip is "the
+  primary processor in a computer", so the stem moved to that wording.
+- "Smallest unit of data" fails the same way: the Bit page says "the most basic unit of information".
+- Unit labels decide the answer. "1 Kilobyte (KB)" with 1024 bytes keyed and 1000 bytes among the options is a
+  coin flip, because the kilobyte page keeps the SI 1000 and hands 1024 to the kibibyte. Naming the kibibyte
+  in the stem fixed it without touching an option.
+- "Left of the cursor" needed "In left-to-right text": the Backspace page itself warns that backwards depends
+  on writing direction.
+
+Also new for this subject: product names and key names were left in English on the Assamese side (RAM, ROM,
+CD-ROM, MS Excel, Linux, Google Chrome, Enter, Shift, Backspace, Tab). The gate only reports the first such
+option per question, so translate every one of them, not just the flagged index. Positions arrived as
+AAA AAA A BBB BBB CCC CCC DDD DDD - a run of seven - and the rebalance moved 18 questions with the keyed texts
+snapshotted before and after to prove nothing shifted.
 
 ### Push of batches 331 to 352 (17-18 December 2026) - merged after the same credential detour
 
