@@ -1,0 +1,143 @@
+{
+ "batch": 374,
+ "file": "data/mock-test/english/grammar/set-10.json",
+ "subject": "English Grammar (Set 10)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 3,
+  "over_claim": 0,
+  "duplicate_fact": 2,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 4,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "total_corrections": 3,
+  "explanation_rewrites": 25,
+  "language_fixes": 23,
+  "rebalanced": 25,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys correct. Three stems were repaired and all three are the same kind of defect - the stem gave the answer or repeated an earlier question. Q3 asked the plural of deer with deer as the key, and no phrasing of a plural question can avoid printing the noun, so it became 'Ten ___ were grazing in the field.'. Q1 was a copy of set-1 Q1 (the before a river name) and became the rule question itself, 'Which article goes before the name of a river?'. Q2 asked the plural of phenomenon exactly as set-5 Q19 does, so it became a usage frame, 'These ___ are hard to explain.'. The keys sat at A6 B6 C6 D7 with a longest run of 3 and were rebalanced to A7 B6 C6 D6 with a run of 1. 21 of 25 answers carry a Wikipedia quote, led by Who (pronoun) - 'its inflected forms are the objective whom and the possessive whose' - the Degrees of comparison table rows for many/much and good/well, and Conjunction (grammar) for 'neither corporate coldness nor warmth'. Four have no article: abstract noun of brave, different from, postponed until, either with a singular verb. The cross-file scan also showed that this sub-bank reuses about six question frames across all ten sets (choose the correct sentence, collective noun, degree form, plural form); the frames repeat but the facts do not, except the one case fixed here."
+ },
+ "defects": [
+  {
+   "q": 3,
+   "type": "structural",
+   "detail": "rule A: deer printed in the stem; reworded to a usage sentence"
+  },
+  {
+   "q": 1,
+   "type": "duplicate_fact",
+   "detail": "same rule as set-1 Q1; reworded to ask the rule"
+  },
+  {
+   "q": 2,
+   "type": "duplicate_fact",
+   "detail": "same fact as set-5 Q19; reworded to a usage frame"
+  },
+  {
+   "q": 4,
+   "type": "no_source_found",
+   "detail": "abstract noun of brave - no article"
+  },
+  {
+   "q": 12,
+   "type": "no_source_found",
+   "detail": "different from - collocation not stated"
+  },
+  {
+   "q": 13,
+   "type": "no_source_found",
+   "detail": "postponed until - preposition choice not stated"
+  },
+  {
+   "q": 15,
+   "type": "no_source_found",
+   "detail": "either + singular verb - agreement rule not stated"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   1,
+   2,
+   3
+  ],
+  "option_text": []
+ },
+ "language": {
+  "count": 23,
+  "q": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=6 C=6 D=7, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 374,
+  "picked": "all 25",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "distractor_audit": "all 25 checked; no second correct option. Q13 (postponed until Monday) was looked at twice because 'postponed on Monday' is grammatical with a different meaning, but the frame does not set up that reading",
+  "cross_file_duplicates": "110 similarity hits within the grammar files, almost all template reuse (choose the correct sentence, collective noun, degree form). Two were real: Q1 vs set-1 Q1 and Q2 vs set-5 Q19, both fixed by rewording the stem",
+  "as_semantics": "read all 25 Assamese stems and option sets against the English; glosses carry the meaning, no errors"
+ },
+ "sources": {
+  "articles": 16,
+  "verbatim_quotes": 21,
+  "no_wikipedia_article": 4
+ },
+ "artifacts": [
+  "audit/verified-grammar-set-10.json",
+  "audit/ledger-grammar-set-10.json",
+  "audit/report-batch-374.md"
+ ]
+}

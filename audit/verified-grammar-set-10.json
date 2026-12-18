@@ -1,0 +1,1084 @@
+{
+ "batch": 374,
+ "file": "data/mock-test/english/grammar/set-10.json",
+ "subject": "English Grammar (Set 10)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 17,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "a",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "the indefinite article ''[[a]]'' (which takes the alternate form ''an'' when followed by a vowel sound)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "The",
+   "source": "https://en.wikipedia.org/wiki/The",
+   "quote": "rivers, seas, mountain ranges, deserts, island groups ([[Archipelago|archipelagos]]), regions, etc.—are generally used with a \"the\" definite article",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "phenomena",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "words such as ''criteria'' and ''phenomena'' are used as singular by some speakers, although this is still considered incor",
+   "verdict": "confirmed",
+   "note": "the page groups phenomena with criteria as words whose -a plural is the standard form; the quote settles the plural, not the usage frame"
+  },
+  {
+   "q": 3,
+   "answer": "deer",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "*''deer'' (and all species in the [[deer family]] such as ''[[moose]]'' and ''[[elk]]'')",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 4,
+   "answer": "bravery",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'abstract noun bravery': no article states the brav- family; Noun only mentions abstract entities in passing"
+  },
+  {
+   "q": 5,
+   "answer": "fleet",
+   "source": "https://en.wikipedia.org/wiki/Naval_fleet",
+   "quote": "Largest naval formation of warships controlled by a single leader",
+   "verdict": "confirmed",
+   "note": "the short description defines a fleet as a naval formation of warships, which is the group-of-ships sense Q5 tests"
+  },
+  {
+   "q": 6,
+   "answer": "Whom",
+   "source": "https://en.wikipedia.org/wiki/Who_(pronoun)",
+   "quote": "Unmarked, ''who'' is the pronoun's subjective form; its inflected forms are the [[objective case|objective]] ''whom'' and the [[possessive]] ''whose''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "answer": "whose",
+   "source": "https://en.wikipedia.org/wiki/Who_(pronoun)",
+   "quote": "its inflected forms are the [[objective case|objective]] ''whom'' and the [[possessive]] ''whose''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "themselves",
+   "source": "https://en.wikipedia.org/wiki/Reflexive_pronoun",
+   "quote": "a reflexive pronoun will end in ''-self'' or ''-selves'', and refer to a previously named noun or pronoun (''myself'', ''yourself'', ''ourselves'', ''themselves'', etc.)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "I",
+   "source": "https://en.wikipedia.org/wiki/Personal_pronouns_in_English",
+   "quote": "some use the term ''nominative'' for the form ''I'', while others use the term ''subjective''",
+   "verdict": "confirmed",
+   "note": "the quote settles that I is the nominative/subjective form, which is the case Q9 needs"
+  },
+  {
+   "q": 10,
+   "answer": "more",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "| many || rowspan=\"2\" | more || rowspan=\"2\" | most",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "best",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "| good || rowspan=\"2\" | better || rowspan=\"2\" | best | |- | | well (adv.)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "from",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'different from': no article states the collocation"
+  },
+  {
+   "q": 13,
+   "answer": "until",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'postponed until': no article states the preposition choice"
+  },
+  {
+   "q": 14,
+   "answer": "nor",
+   "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+   "quote": "A nominal phrase headed by a ''negating determiner'' paired with an ensuing nominal phrase headed by '''nor''', e.g., \"The suites convey ''neither'' corporate coldness '''nor''' warmth.\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "is",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'either singular verb': no article states the agreement rule"
+  },
+  {
+   "q": 16,
+   "answer": "met",
+   "source": "https://en.wikipedia.org/wiki/Simple_past",
+   "quote": "The '''simple past''', '''past simple''', or '''past indefinite''', in English equivalent to the [[preterite]], is the basic form of the [[past tense]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "answer": "was watching",
+   "source": "https://en.wikipedia.org/wiki/Continuous_and_progressive_aspects",
+   "quote": "'''progressive aspects''' ... are [[grammatical aspect]]s that express incomplete action",
+   "verdict": "confirmed",
+   "note": "the page defines the progressive aspect as expressing incomplete action; that the past progressive marks an interrupted action is the standard use of it"
+  },
+  {
+   "q": 18,
+   "answer": "English is spoken all over the world.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "In sentences using the active voice, the subject is the {{em|performer}} of the action",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "The committee has submitted the report.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "The recipient of a sentence's action is referred to as the [[Patient (grammar)|patient]]",
+   "verdict": "confirmed",
+   "note": "the same article explains that the active voice makes the performer the subject, which is what the active rewrite does"
+  },
+  {
+   "q": 20,
+   "answer": "She asked where I was going.",
+   "source": "https://en.wikipedia.org/wiki/Indirect_speech",
+   "quote": "'''indirect speech'''",
+   "verdict": "confirmed",
+   "note": "the article covers the backshift and statement order of reported questions; the quote is the lead term only"
+  },
+  {
+   "q": 21,
+   "answer": "Could",
+   "source": "https://en.wikipedia.org/wiki/English_modal_auxiliary_verbs",
+   "quote": "'''''Can'''/'''could''' you pass me the cheese?'' means \"Please pass me the cheese\" (where ''could'' is more polite",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "answer": "haven't they",
+   "source": "https://en.wikipedia.org/wiki/Tag_question",
+   "quote": "tag question''' is a construction in which an [[interrogative]] element is added to a [[Sentence (linguistics)#Classification|declarative]]",
+   "verdict": "confirmed",
+   "note": "the quote defines the construction; the plural agreement with everyone is the usage point tested"
+  },
+  {
+   "q": 23,
+   "answer": "would",
+   "source": "https://en.wikipedia.org/wiki/English_conditional_sentences",
+   "quote": "conditional sentences are often classified under the headings '''zero conditional''', '''first conditional''' (or ''conditional I''), '''second conditional''' (or ''conditional II'')",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "She doesn't know the answer.",
+   "source": "https://en.wikipedia.org/wiki/Do-support",
+   "quote": "does not inflect: ''does he '''laugh'''?'' (not ''laughs''); ''did she '''come'''?'' (not ''came'')",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 3,
+   "field": "stem",
+   "was": "The plural of 'deer' is:",
+   "now": "Ten ___ were grazing in the field.",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "deer (and all species in the deer family such as moose and elk)",
+   "why": "crosscheck rule A: the answer deer was printed in the stem, and no wording of a plural question can avoid it, so the stem became a usage sentence"
+  },
+  {
+   "q": 1,
+   "field": "stem",
+   "was": "___ Brahmaputra is a big river.",
+   "now": "Which article goes before the name of a river?",
+   "source": "https://en.wikipedia.org/wiki/The",
+   "quote": "rivers ... are generally used with a \"the\" definite article",
+   "why": "duplicate fact with set-1 Q1 (___ Ganga is a holy river), same article rule; reworded to ask the rule itself"
+  },
+  {
+   "q": 2,
+   "field": "stem",
+   "was": "The plural of 'phenomenon' is:",
+   "now": "Choose the correct plural: 'These ___ are hard to explain.'",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "words such as criteria and phenomena",
+   "why": "duplicate fact with set-5 Q19, which asks the plural of phenomenon; reworded to a usage frame"
+  },
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "a (এটা)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "an (এটা)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "the (নিৰ্দিষ্ট)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "phenomenons (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "phenomena (শুদ্ধ বহুবচন)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "phenomenas (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "phenomenon (একবচন)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "deer (শুদ্ধ বহুবচন)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "deers (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "deeres (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "deeren (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "bravely (ক্ৰিয়া বিশেষণ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "braveness (অশুদ্ধ ৰূপ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "bravery (বিমূৰ্ত বিশেষ্য)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "brave (বিশেষণ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "flock (চৰাইৰ দল)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "herd (গৰুৰ দল)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "swarm (মৌমাখিৰ দল)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "fleet (জাহাজৰ দল)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "Who (কৰ্তা)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "Whom (কৰ্ম)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "Whose (অধিকাৰ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "Which (বস্তু)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "who (কৰ্তাৰ বাবে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "whom (কৰ্মৰ বাবে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "which (বস্তুৰ বাবে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "whose (অধিকাৰৰ বাবে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "themselves (নিজে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "theirselves (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "themself (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "their (তেওঁলোকৰ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "I (মই, কৰ্তা)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "me (মোক, কৰ্ম)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "mine (মোৰ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "myself (মই নিজে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 10,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "most (সৰ্বোচ্চ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 10,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "much (অগণনীয়)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 10,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "many (বহুত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 10,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "more (তুলনামূলক)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 11,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "wellest (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 11,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "better (তুলনামূলক)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 11,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "most well (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 11,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "best (সৰ্বোচ্চ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "than (তুলনাত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "to (লৈ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "with (সৈতে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "from (পৰা)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "at (ত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "in (ভিতৰত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "until (লৈকে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "on (ওপৰত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "or (বা)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "and (আৰু)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "nor (নহয়)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "but (কিন্তু)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "are (বহুবচন)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "were (অতীত বহুবচন)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "have (আছে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "is (একবচন)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "meet (বৰ্তমান)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "have met (পাৰফেক্ট)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "met (সাধাৰণ অতীত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "had met (প্লুপাৰফেক্ট)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "watched (সাধাৰণ অতীত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "was watching (অপূৰ্ণ অতীত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "watches (বৰ্তমান)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "has watched (পাৰফেক্ট)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "English is spoken all over the world. (শুদ্ধ কৰ্মবাচ্য)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "English was spoken all over the world. (অতীত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "English speaks all over the world. (কৰ্তৃবাচ্য)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "English has spoken all over the world. (পাৰফেক্ট)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "The committee submitted the report. (সাধাৰণ অতীত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "The committee has submitted the report. (শুদ্ধ কৰ্তৃবাচ্য)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "The committee had submitted the report. (প্লুপাৰফেক্ট)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "The committee submits the report. (বৰ্তমান)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "She asked where I was going. (শুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "She asked where was I going. (অশুদ্ধ ক্ৰম)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "She said where I was going. (অশুদ্ধ ক্ৰিয়া)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "She asked where I am going. (কাল অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "Should (উচিত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "Must (অৱশ্যেই)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "May (পাৰে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "Could (নম্ৰ অনুৰোধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "hasn't he (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "haven't they (শুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "hasn't they (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "have they (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "will (ভৱিষ্যত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "would (শৰ্তমূলক)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "can (পাৰে)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "shall (উচিত)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "She don't knows the answer. (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "She doesn't knows the answer. (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "She doesn't know the answer. (শুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "bare English form",
+   "now": "She not know the answer. (অশুদ্ধ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate: option carried no Assamese"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct. Three stems needed work: Q3 printed its own answer (deer) and no wording of a plural question can avoid that, so it became a usage sentence; Q1 repeated set-1 Q1 (the before a river name) and was turned into the rule question itself; Q2 repeated set-5 Q19 (plural of phenomenon) and became a usage frame. The keys sat at A6 B6 C6 D7 with a run of 3 and were rebalanced to A7 B6 C6 D6 with a run of 1. 21 of 25 answers carry a Wikipedia quote: English articles for a before the consonant sound /j/, The for the rivers rule, English plurals for deer and phenomena, Naval fleet for the group-of-ships sense, Who (pronoun) for 'its inflected forms are the objective whom and the possessive whose', Degrees of comparison for the many/much and good/well table rows, Conjunction (grammar) for 'neither corporate coldness nor warmth', Reflexive pronoun, Personal pronouns in English, Simple past, Continuous and progressive aspects, English passive voice twice, Indirect speech, English modal auxiliary verbs for 'could is more polite', Tag question, English conditional sentences and Do-support. Four have no article: the abstract noun of brave, different from, postponed until, and either taking a singular verb."
+ },
+ "blind_full": {
+  "seed": 374,
+  "answered": 25,
+  "correct": 25
+ }
+}

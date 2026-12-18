@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 373 (batches 1 to 373) |
+| Audited with a ledger | 374 (batches 1 to 374) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 109 files, 2,725 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 13,991 |
+| Left | 108 files, 2,700 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 14,016 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,423 |
-| Explanations improved | 11,848 |
+| Structural fixes (answer text did not match its option) | 3,426 |
+| Explanations improved | 11,873 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-10.json` (batch 374) — english sub-bank started |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-2.json` (batch 375) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,23 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 374, three stems that gave themselves away
+
+`english/grammar/set-10.json`, strict mode: 0 wrong keys, 3 stems repaired, 2 real duplicates, 21 of 25 quoted,
+blind read **25/25**.
+
+- **A plural question prints its own answer.** "The plural of 'deer' is:" cannot avoid the word deer, because
+  the stem must name the noun. When rule A is structurally unavoidable, convert the item to a usage sentence
+  ("Ten ___ were grazing in the field.") instead of contorting the stem.
+- The cross-file duplicate scan earns its place again: set-10 Q2 asked the plural of phenomenon, exactly as
+  set-5 Q19 does. Neither gate nor crosscheck sees this; only the similarity scan does. Reword the current file
+  to a usage frame rather than editing the file that has not been audited yet.
+- The grammar sub-bank reuses about six frames across all ten sets. The frames repeat, the facts mostly do not.
+  Vary the frame when auditing the remaining eight sets - ten sets of identical wording read as one long question.
+- `Who (pronoun)` is the single best grammar source found so far: "its inflected forms are the objective whom and
+  the possessive whose" settles who/whom/whose in one sentence. The `Degrees of comparison` table rows
+  (good|well -> better|best, many|much -> more|most) settle degree questions verbatim.
 
 ### Batch 373, a new sub-bank: english/grammar, and the best sourcing ratio yet
 
