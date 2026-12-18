@@ -7097,19 +7097,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 390 (batches 1 to 390) |
+| Audited with a ledger | 391 (batches 1 to 391) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 92 files, 2,300 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..7 done |
-| Questions scanned | 14,416 |
+| Left | 91 files, 2,275 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..8 done |
+| Questions scanned | 14,441 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,242 |
+| Explanations improved | 12,267 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-8.json` (batch 391) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-9.json` (batch 392) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7413,6 +7413,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 391, the keyed option carried the wrong Assamese word
+
+`english/vocabulary/set-8.json`, deep mode: 0 wrong keys, 0 duplicates, **9 Assamese defects, 21 gloss fixes**, 10 of
+25 quoted, blind read **25/25**.
+
+- **Q17 glossed the keyed `broth` as `আঠা`** - glue. Gloss checks must include the correct option, not only the
+  distractors; the key is the option a student reads most carefully.
+- **Q13 had three of four options reading `স্থিৰ`** (stationary, stationarry, stational), so the question was
+  **unanswerable in Assamese**. A three-way collision is worse than the usual pair.
+- `you're`/`you` and `yours`/`your` were collapsed the same way, and Q19 wrote `চৰাইে` for `চৰাই`.
+- NASA, conscience and maintenance option sets had no Assamese at all.
 
 ### Batch 390, a right key on a question with two right answers
 
