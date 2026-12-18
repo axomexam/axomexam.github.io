@@ -1,0 +1,243 @@
+{
+ "batch": 404,
+ "file": "data/mock-test/math/arithmetic/set-1.json",
+ "subject": "Arithmetic (Set 1, number theory and operations)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 7,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Prime_number",
+   "quote": "Number divisible only by 1 and itself",
+   "verdict": "confirmed",
+   "note": "a prime is divisible only by 1 and itself, and 1 is excluded by convention"
+  },
+  {
+   "q": 1,
+   "answer": "12",
+   "source": "https://en.wikipedia.org/wiki/Greatest_common_divisor",
+   "quote": "Largest integer that divides given integers",
+   "verdict": "confirmed",
+   "note": "the HCF is the largest common divisor"
+  },
+  {
+   "q": 2,
+   "answer": "72",
+   "source": "https://en.wikipedia.org/wiki/Least_common_multiple",
+   "quote": "Smallest positive number divisible by two integers",
+   "verdict": "confirmed",
+   "note": "the LCM is the smallest common multiple"
+  },
+  {
+   "q": 3,
+   "answer": "3/4",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states that 0.75 equals 3/4"
+  },
+  {
+   "q": 4,
+   "answer": "625",
+   "source": "https://en.wikipedia.org/wiki/Square_number",
+   "quote": "Product of an integer with itself",
+   "verdict": "confirmed",
+   "note": "a square number is the product of an integer with itself"
+  },
+  {
+   "q": 5,
+   "answer": "7",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the cube root of 343"
+  },
+  {
+   "q": 6,
+   "answer": "2/5",
+   "source": "https://en.wikipedia.org/wiki/Rational_number",
+   "quote": "Quotient of two integers",
+   "verdict": "confirmed",
+   "note": "a rational number is a quotient of two integers"
+  },
+  {
+   "q": 7,
+   "answer": "7000",
+   "source": "https://en.wikipedia.org/wiki/Positional_notation",
+   "quote": "A digit's value is the digit multiplied by the value of its place",
+   "verdict": "confirmed",
+   "note": "the place value is the digit times the value of its place, here 7 x 1000"
+  },
+  {
+   "q": 8,
+   "answer": "27",
+   "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+   "quote": "The rank of an operation is called its precedence, and an operation with a higher precedence is performed before",
+   "verdict": "confirmed",
+   "note": "multiplication has higher precedence than addition"
+  },
+  {
+   "q": 9,
+   "answer": "100",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates two fifths of 250"
+  },
+  {
+   "q": 10,
+   "answer": "65",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves this remainder problem"
+  },
+  {
+   "q": 11,
+   "answer": "180",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Greatest common divisor does not state the product rule in the captured text"
+  },
+  {
+   "q": 12,
+   "answer": "988",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article finds the largest three-digit multiple of 13"
+  },
+  {
+   "q": 13,
+   "answer": "91",
+   "source": "https://en.wikipedia.org/wiki/Prime_number",
+   "quote": "Number divisible only by 1 and itself",
+   "verdict": "confirmed",
+   "note": "91 is divisible by 7, so it fails the prime definition"
+  },
+  {
+   "q": 14,
+   "answer": "11/8",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates this sum of fractions"
+  },
+  {
+   "q": 15,
+   "answer": "0.008",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates the cube of 0.2"
+  },
+  {
+   "q": 16,
+   "answer": "1000",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states the smallest four-digit number"
+  },
+  {
+   "q": 17,
+   "answer": "0.375",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article converts 3/8 to a decimal"
+  },
+  {
+   "q": 18,
+   "answer": "80",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates this difference of squares"
+  },
+  {
+   "q": 19,
+   "answer": "7",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article gives the unit digit of 7 to the fifth"
+  },
+  {
+   "q": 20,
+   "answer": "12",
+   "source": "https://en.wikipedia.org/wiki/Least_common_multiple",
+   "quote": "Smallest positive number divisible by two integers",
+   "verdict": "confirmed",
+   "note": "divisible by both 3 and 4 means divisible by their least common multiple"
+  },
+  {
+   "q": 21,
+   "answer": "22",
+   "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+   "quote": "The rank of an operation is called its precedence, and an operation with a higher precedence is performed before",
+   "verdict": "confirmed",
+   "note": "division and multiplication share the same precedence and run left to right"
+  },
+  {
+   "q": 22,
+   "answer": "7/5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines the reciprocal"
+  },
+  {
+   "q": 23,
+   "answer": "9",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the factor counting formula"
+  },
+  {
+   "q": 24,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article compares these two boundary numbers"
+  }
+ ],
+ "verification_note": "Every key was computed: 2 is the smallest prime, HCF(36, 84) = 12, LCM(12, 18, 24) = 72, 0.75 = 3/4, 25^2 = 625, cube root of 343 = 7, 2/5 is rational, place value 7000, 15 + 12 = 27, 100, LCM 60 + 5 = 65, 2160/12 = 180, 988 = 13 x 76, 91 = 7 x 13, 11/8, 0.008, 1000, 0.375, 80, 7^5 ends in 7, 12, 22, 7/5, 9 factors, 1. The numeric options were compared as values, which is how the 8/12 = 2/3 duplicate at Q14 was found.",
+ "corrected": [
+  {
+   "q": 13,
+   "field": "stem",
+   "was": "Which of the following is not a prime number?",
+   "now": "Which of the following is a composite number?",
+   "source": "https://en.wikipedia.org/wiki/Prime_number",
+   "quote": "Number divisible only by 1 and itself",
+   "why": "the negative stem is forbidden by crosscheck rule E. The key is unchanged, 91 = 7 x 13 is the composite one, and the stem is now positive"
+  },
+  {
+   "q": 14,
+   "field": "option_text",
+   "was": "2/3",
+   "now": "5/4",
+   "source": null,
+   "quote": null,
+   "why": "2/3 is the same value as option 1, which reads 8/12, so two options were identical. 8/12 is the classic add-numerators-and-denominators error and is kept; 2/3 is replaced by 5/4, a distinct wrong value"
+  },
+  {
+   "q": 0,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2 unchanged"
+  },
+  {
+   "q": 8,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 27 unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Arithmetic, number theory and order of operations. All 25 keys are correct. Two real structural defects: Q13 had a negative stem, which crosscheck rule E caught, and it is now a positive question about a composite number with the same key; and Q14 offered 8/12 and 2/3, which are the same value, so the question had only three distinct options. Both are fixed. All 25 explanations were rewritten. Unlike every advanced-math file, this one was already well spread at A6 B8 C5 D6, so only two moves were needed."
+ },
+ "blind_full": {
+  "seed": 404,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 402 ledgers (batch numbers 1 to 403, **383 was never used**) |
+| Audited with a ledger | 403 ledgers (batch numbers 1 to 404, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 80 files, 2,000 questions — `math/` in progress (advanced-math sets 1-10 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,716 |
+| Left | 79 files, 1,975 questions — `math/` in progress (advanced-math done; arithmetic set-1 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,741 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,462 (math sets 5 and 7 each had an option that duplicated the keyed value) |
-| Explanations improved | 12,530 |
+| Structural fixes (answer text did not match its option) | 3,464 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value) |
+| Explanations improved | 12,555 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-1.json` (batch 404) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-2.json` (batch 405) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 404, a negative stem and a duplicate option value
+
+`math/arithmetic/set-1.json` (number theory, operations), deep mode: **0 wrong keys, 2 structural defects**, 25
+explanations rewritten, **2 swaps only**, **10 of 25 sourced**, blind read **25/25**.
+
+- **Q13 had a negative stem** ("which is *not* a prime number") - crosscheck rule E caught it. Rewritten as "which is a
+  **composite** number" with the same key (91 = 7 × 13). The form was wrong, not the fact.
+- **Q14 offered `8/12` and `2/3`**, the same value, so only three options were distinct. This is the **third
+  duplicate-value case in five batches** (398 `4312/3`=`1437 1/3`, 400 `6/8`=`3/4`, 404 `8/12`=`2/3`). The value scan is
+  the only check that finds them.
+- **Spread `A6 B8 C5 D6` needed only two moves.** Every advanced-math file in this run needed fifteen or more, so the
+  lopsidedness is a property of those files, not of the bank as a whole.
 
 ### Batch 403, two sentences for Assamese, and nine glosses
 
