@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 420 ledgers (batch numbers 1 to 421, **383 was never used**) |
+| Audited with a ledger | 421 ledgers (batch numbers 1 to 422, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 62 files, 1,550 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic sets 9-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 15,166 |
+| Left | 61 files, 1,525 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic set-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 15,191 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 12,980 |
+| Explanations improved | 13,005 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-9.json` (batch 422) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-10.json` (batch 423) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 422, a question with two correct answers, and why rule F missed it
+
+`math/arithmetic/set-9.json` (time and work, speed and distance), deep mode: **0 wrong keys, 1 structural defect**,
+25 explanations rewritten, **18 swaps**, **15 of 25 sourced**, blind read **25/25**.
+
+- **Q14 offered 2/8 and 1/4 as two options.** They are the same number, so the question had two right answers. Rule F
+  compares option **text** and passed. The numeric scan of all four options of all 25 questions caught it, the first time
+  that scan has found a real defect. `2/8` became `3/8`.
+- **An option text change is legitimate here.** Rule 8 allows it when two options carry the same answer, which is exactly
+  this case - the same reason the two identical Assamese options were rewritten in batch 308.
+- **"Work rate" is a football article.** It cannot support the men-and-days rule, so worker items use `Rate (mathematics)`
+  or stay unsourced.
 
 ### Batch 421, two duplicates in one file, and opening an explanation with its formula
 
