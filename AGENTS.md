@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 393 (batches 1 to 393) |
+| Audited with a ledger | 392 ledgers (batch numbers 1 to 393, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 89 files, 2,225 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..10 done |
-| Questions scanned | 14,491 |
+| Left | 90 files, 2,250 questions — all of `math/` is untouched; GK, comp-fundamentals, ms-office, english grammar and english vocabulary (sets 1..10) are done |
+| Questions scanned | 14,466 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,307 |
+| Structural fixes (answer text did not match its option) | 3,460 |
+| Explanations improved | 12,282 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-11.json` (batch 394) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-1.json` (batch 394) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,22 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 394 opening, the record was off by one batch and the vocabulary bank is finished
+
+Before starting the next file I checked the ledgers against `progress.py` instead of trusting my own +25 arithmetic.
+
+- **Batch number 383 was never used.** `ledger-grammar-set-10.json` carried batch 383 while the commit that added it
+  (`73ffd50`) and `audit/report-batch-374.md` both call it batch 374. The grammar bank runs 373 (set-1), 374 (set-10,
+  done out of order), 375..382 (sets 2..9), so 374 is right and 383 is simply skipped. Corrected, with a
+  `batch_note` in the ledger.
+- **So there are 392 ledgers, not 393**, and the true totals are the tool's: **14,466 scanned, 691 wrong, 3,460
+  structural, 12,282 explanations**. My hand-added figures had drifted 25 questions and ~15 items high.
+- **The vocabulary bank is complete** (sets 1..10, batches 384..393). There is no `set-11.json`; I invented it by
+  incrementing instead of listing the directory. `data/mock-test/english/vocabulary/` holds exactly ten files.
+- The next file is the first of the untouched **`math/`** bank: `math/advanced-math/set-1.json`.
+
+Lesson: list the directory and read `progress.py`; never derive the next file or the next batch number by adding one.
 
 ### Batch 393, the Assamese asked about a different animal
 

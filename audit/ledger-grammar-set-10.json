@@ -1,5 +1,5 @@
 {
- "batch": 383,
+ "batch": 374,
  "file": "data/mock-test/english/grammar/set-10.json",
  "subject": "English Grammar (Set 10)",
  "questions": 25,
@@ -157,5 +157,6 @@
   "audit/verified-grammar-set-10.json",
   "audit/ledger-grammar-set-10.json",
   "audit/report-batch-383.md"
- ]
+ ],
+ "batch_note": "The ledger was written with batch 383, but the commit that added this work (73ffd50) and the report file audit/report-batch-374.md both call it batch 374, so 374 is the number the session used. Corrected at batch 394; no content, question or count changed."
 }

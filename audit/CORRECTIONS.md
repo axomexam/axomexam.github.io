@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 322 | 253 | 12716 | 675 | 3262 | 10573 | 1045 |
+| 392 | 253 | 14466 | 691 | 3460 | 12282 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -333,6 +333,76 @@ every change, question by question with the old text and the new text, is in
 | 320 | `set-16.json` | 25 | 0 | 1 | 25 | 0 |
 | 321 | `set-17.json` | 25 | 0 | 0 | 25 | 0 |
 | 322 | `set-18.json` | 25 | 0 | 0 | 25 | 0 |
+| 323 | `set-19.json` | 25 | 2 | 2 | 25 | 0 |
+| 324 | `set-20.json` | 25 | 2 | 1 | 25 | 0 |
+| 325 | `set-1.json` | 25 | 0 | 2 | 25 | 0 |
+| 326 | `set-2.json` | 25 | 1 | 5 | 25 | 0 |
+| 327 | `set-3.json` | 25 | 0 | 4 | 25 | 0 |
+| 328 | `set-4.json` | 25 | 0 | 1 | 25 | 0 |
+| 329 | `set-5.json` | 25 | 1 | 2 | 25 | 0 |
+| 330 | `set-6.json` | 25 | 0 | 2 | 25 | 0 |
+| 331 | `set-7.json` | 25 | 1 | 0 | 25 | 0 |
+| 332 | `set-8.json` | 25 | 0 | 2 | 25 | 0 |
+| 333 | `set-9.json` | 25 | 0 | 2 | 25 | 0 |
+| 334 | `set-10.json` | 25 | 0 | 1 | 25 | 0 |
+| 335 | `set-11.json` | 25 | 2 | 3 | 25 | 0 |
+| 336 | `set-12.json` | 25 | 0 | 4 | 25 | 0 |
+| 337 | `set-13.json` | 25 | 0 | 13 | 25 | 0 |
+| 338 | `set-14.json` | 25 | 1 | 7 | 25 | 0 |
+| 339 | `set-15.json` | 25 | 0 | 9 | 25 | 0 |
+| 340 | `set-16.json` | 25 | 0 | 7 | 25 | 0 |
+| 341 | `set-17.json` | 25 | 1 | 9 | 25 | 0 |
+| 342 | `set-18.json` | 25 | 1 | 6 | 25 | 0 |
+| 343 | `set-19.json` | 25 | 1 | 2 | 25 | 0 |
+| 344 | `set-20.json` | 25 | 0 | 4 | 25 | 0 |
+| 345 | `set-2.json` | 25 | 0 | 4 | 25 | 0 |
+| 346 | `set-3.json` | 25 | 1 | 3 | 25 | 0 |
+| 347 | `set-4.json` | 25 | 1 | 1 | 25 | 0 |
+| 348 | `set-5.json` | 25 | 0 | 8 | 25 | 0 |
+| 349 | `set-6.json` | 25 | 0 | 2 | 25 | 0 |
+| 350 | `set-7.json` | 25 | 0 | 1 | 25 | 0 |
+| 351 | `set-8.json` | 25 | 0 | 2 | 25 | 0 |
+| 352 | `set-9.json` | 25 | 0 | 0 | 25 | 0 |
+| 353 | `set-1.json` | 25 | 0 | 4 | 25 | 0 |
+| 354 | `set-10.json` | 25 | 1 | 3 | 25 | 0 |
+| 355 | `set-2.json` | 25 | 0 | 5 | 25 | 0 |
+| 356 | `set-3.json` | 25 | 0 | 2 | 25 | 0 |
+| 357 | `set-4.json` | 25 | 0 | 2 | 25 | 0 |
+| 358 | `set-5.json` | 25 | 0 | 2 | 25 | 0 |
+| 359 | `set-6.json` | 25 | 0 | 1 | 25 | 0 |
+| 360 | `set-7.json` | 25 | 0 | 5 | 25 | 0 |
+| 361 | `set-8.json` | 25 | 0 | 3 | 25 | 0 |
+| 362 | `set-9.json` | 25 | 0 | 1 | 25 | 0 |
+| 363 | `set-1.json` | 25 | 0 | 8 | 25 | 0 |
+| 364 | `set-10.json` | 25 | 0 | 2 | 25 | 0 |
+| 365 | `set-2.json` | 25 | 0 | 0 | 25 | 0 |
+| 366 | `set-3.json` | 25 | 0 | 1 | 25 | 0 |
+| 367 | `set-4.json` | 25 | 0 | 1 | 25 | 0 |
+| 368 | `set-5.json` | 25 | 0 | 1 | 25 | 0 |
+| 369 | `set-6.json` | 25 | 0 | 0 | 25 | 0 |
+| 370 | `set-7.json` | 25 | 0 | 2 | 25 | 0 |
+| 371 | `set-8.json` | 25 | 0 | 0 | 25 | 0 |
+| 372 | `set-9.json` | 25 | 0 | 8 | 25 | 0 |
+| 373 | `set-1.json` | 25 | 0 | 1 | 25 | 0 |
+| 375 | `set-2.json` | 25 | 0 | 4 | 25 | 0 |
+| 376 | `set-3.json` | 25 | 0 | 3 | 25 | 0 |
+| 377 | `set-4.json` | 25 | 0 | 4 | 25 | 0 |
+| 378 | `set-5.json` | 25 | 0 | 3 | 25 | 0 |
+| 379 | `set-6.json` | 25 | 0 | 1 | 25 | 0 |
+| 380 | `set-7.json` | 25 | 0 | 3 | 25 | 0 |
+| 381 | `set-8.json` | 25 | 0 | 2 | 25 | 0 |
+| 382 | `set-9.json` | 25 | 0 | 3 | 25 | 0 |
+| 383 | `set-10.json` | 25 | 0 | 1 | 14 | 0 |
+| 384 | `set-1.json` | 25 | 0 | 0 | 25 | 0 |
+| 385 | `set-2.json` | 25 | 0 | 0 | 20 | 0 |
+| 386 | `set-3.json` | 25 | 0 | 0 | 24 | 0 |
+| 387 | `set-4.json` | 25 | 0 | 0 | 25 | 0 |
+| 388 | `set-5.json` | 25 | 0 | 1 | 23 | 0 |
+| 389 | `set-6.json` | 25 | 0 | 2 | 19 | 0 |
+| 390 | `set-7.json` | 25 | 0 | 3 | 19 | 0 |
+| 391 | `set-8.json` | 25 | 0 | 2 | 25 | 0 |
+| 392 | `set-9.json` | 25 | 0 | 2 | 17 | 0 |
+| 393 | `set-10.json` | 25 | 0 | 3 | 23 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1332,7 +1402,55 @@ Indus Valley and Vedic. Q13 keyed Vidatha for the assembly of all free tribesmen
 
 The first file in this run with two plainly wrong keys, and in both cases the question's own explanation contradicted the key. Q2 asked who completed the Qutb Minar, keyed Aibak (who started it in 1199), while its explanation said 'Aibak began the Qutb Minar; Iltutmish completed it'. Q23 asked what field Mahmud Gawan served, keyed 'Military conquest of Delhi' while its explanation called him a reforming prime minister; he was the Peshwa. Both keys moved. Seven wrapper defects came along: a duplicate founding fact (Q0/Q3), a rule A violation (Q5), a wrong city list (Q9), two unsourced labels (Q14 'Akbar of the Sultanate', Q17 Persian wheel = Tughlaq) and one superlative (Q20).
 
+**Batch 323 — `set-19.json`**
 
-**Deep check — whole bank, 17 December 2026**
+Reform movements. Two keys did not answer their own stems: Q8 (who moved the Theosophical Society to Adyar - the page credits Blavatsky and Olcott, not Annie Besant) and Q23 (the 1878 breakaway from the Brahmo Samaj of India was the Sadharan Brahmo Samaj of Sivanath Sastri, not Keshab). Q9's National Social Conference has no Wikipedia page at all. Q7 listed the same man twice (Allan Octavian Hume and A. O. Hume) and its founder claim is shared with Olcott. Q12 keyed 'Shudras and women' where the page says 'women, peasants, and Dalits'. Q17's explanation said 1887, the page says 1886. Q15 and Q24 printed their answers in the stem. All 25 explanations rewritten, and all 25 ledger quotes verify verbatim.
 
-Audited the audit instead of another file. New tools: `audit/verify_quotes.py` (ledger quote is verbatim on the cited page) and `audit/deep_check.py` (keyed answer is on that page). Over 282 ledgers, 5,067 entries carry a source but only 582 carry a quote; of those, 464 verbatim, 28 partial, 90 absent. Real defects fixed: 19 meta-stems that asked what "the article" or "the page" says (assam-literature sets 2, 11, 12, 13, 14, 15, 18 and geography set 20), one question with two correct options (assam-literature set-14 Q3, Ramdhenu → Assam Bandhu), one option spelling (indian-history set-18 Q2 Alfonso → Afonso), one unsupported pair option (set-18 Q17 Munro and Read → single names, Munro keyed), and two ledger sources that did not state the fact (indian-history set-10 Q18 Lokapriya → as.wikipedia; Q2 → Bakhtiyar Khalji biography, the campaign article now 404s). Report: `audit/report-deep-check-322.md`.
+**Batch 324 — `set-20.json`**
+
+National movement. Q22 keyed Nehru for the Poona Pact signatory where the page says Ambedkar - the explanation beside it already said Ambedkar, so the key contradicted its own explanation. Q9 keyed Annie Besant for 'the Home Rule League in India, 1916' while the page says Tilak founded the first league at Belgaum in April 1916 and Besant the second at Adyar in September; both were options. Q12 called Michael O'Dwyer a General; he was Lieutenant Governor of Punjab. All 25 explanations rewritten and all 25 quotes verify verbatim.
+
+**Batch 326 — `set-2.json`**
+
+Borrowed features, fundamental rights and local government. Q9 keyed 34 as the Supreme Court's sanctioned strength, the 2019 figure; the Supreme Court page records '34 in 2019, to 38 in 2026' and no option held 38, so the option was changed to 38 and keyed, with the stem dated. Q17's claim that the Governor's office came from the Government of India Act 1935 appears on no page, while the influence table credits Canada with the appointment of state Governors by the Centre, so the question moved there and the key moved to the Canada option. Q12 asked under which Article judicial review is exercised when the Judicial review page lists Articles 13, 32, 131-136, 143, 226 and 246, three of which were options; the stem now asks what Article 13 does. Q20's distractor 'Members of an electoral college' was also true because Article 66 calls the MPs-only body an electoral college, so it now reads 'of MLAs and MPs'. Explanations citing Articles 64, 123 and 243K dropped the numbers no page carries. All 25 explanations rewritten and all 25 quotes verify verbatim.
+
+**Batch 329 — `set-5.json`**
+
+DPSP, ordinances, Bodoland and state reorganisation. Q22 said the BTR has four districts; the page says five, because Tamulpur was added, so the key moved to 5. Q7 was a negative stem on the same district list, so it now asks for the BTR headquarters, Kokrajhar. Q9 keyed Article 213 for the Governor's ordinance power, which the Governor page never ties to ordinances, while the Constitution page ties Article 123 to the President's, so the stem moved to the President. Q15 was a lower-case negative stem the crosscheck cannot see. All other keys held: Ambedkar on Article 32, DPSP Articles 36-51 in Part IV, Article 72 pardons, Article 44 for a uniform civil code, eleven Fundamental Duties after the 86th Amendment, Article 124(4) removal, the 2003 BTC accord, Nagaland in 1963, Rajya Sabha election by MLAs, no confidence only in the Lok Sabha, the President as head of state and first citizen, Article 1 Union of States, Article 19 for citizens, the Constituent Assembly, Article 74, Governor ordinances when the House is not in session, Meghalaya in 1972, the Speaker elected by members, 35 years for a Governor and Article 40 for panchayats.
+
+**Batch 331 — `set-7.json`**
+
+Fundamental Duties, the executive and Parliament. Q21 keyed 552 as the Lok Sabha ceiling, but that was 530 state seats + 20 union territory seats + 2 nominated Anglo-Indians, and the 104th Amendment abolished the nominated seats in January 2020; the Lok Sabha page gives 550, which was already an option, so the key moved there and the stem is dated 'at present'. Four article numbers came out of explanations because no page carries them: Article 54 for the presidential election, Article 65 for the vice president acting as president, Article 155 for the governor's appointment, and the President's recommendation for a money bill, a rule the Money bill page attributes to Bangladesh. Every other key held, including the 42nd and 86th Amendments, the USSR and Ireland rows of the influence table, Parts III, IV and IVA, the electoral college, five-year terms, the Chief Justice administering the oath, Article 61 impeachment, the ex officio Rajya Sabha chairmanship, Article 76 for the Attorney General, the President appointing the CAG, the Speaker certifying money bills, Zero Hour and the Speaker presiding over joint sittings. All 25 explanations rewritten.
+
+**Batch 335 — `set-11.json`**
+
+Constituent Assembly committees and milestones. Two wrong keys. Q23 keyed Thirteen for the major committees, but the page's summary sentence reads 'Out of these, Eight were major committees' and Eight is an option, so the stem now follows the summary sentence and the key is Eight; the explanation records that the list below names thirteen, which is where the textbook figure comes from. Q20 keyed H. V. R. Iengar as Secretary to the Assembly, a fact no page carries - his own page is about the RBI and the State Bank - so the question now asks for the constitutional adviser, which the Assembly page states plainly: B. N. Rau. Three stems needed narrowing. Q12 said 'adopted', a verb the Preamble page reserves for 26 November 1949, which is also an option, so it now says 'accepted' for 22 January 1947. Q19 asked for the number of women members while the page gives fifteen initially and 17 by 1948, so it now says 'initially'. Q22's option said 'Constitution Hall, Parliament House' and no page has a Constitution Hall, so the option now names the building the Old Parliament House page describes. Everything else held: the committee chairmen (Nehru, Kripalani, Mookerjee, Prasad twice, Munshi, Sitaramayya, Varadachariar, Patel twice), Mookerjee as vice-president, 13 December 1946 and 22 January 1947 for the Objectives Resolution, 22 July 1947 for the flag, 24 January 1950 for both the anthem and the song, 26 January 1950 for the Provisional Parliament, 389 and 299 members, and 284 signatories.
+
+**Batch 338 — `set-14.json`**
+
+Parliament procedures and Articles, strict pass over all 25. Eighteen held outright, each on a page that names the Article: 71(1) for presidential election disputes, 54 and 55, 72 and 161 for pardons, 87(1) for the annual address, 108 for a joint sitting, 110 for the money bill definition, 112 for the Annual Financial Statement, 352 and 360 for the two emergencies, 94 for removing the Speaker, 100 for quorum, 266(2) for the Public Account, 267(1) for the Contingency Fund, and the Tenth Schedule for defection. Seven needed work. Six asked for something no page carries: the Article 86 right to address either House, Article 109, Article 114, the fourteen-day notice for a removal resolution, the Article 78 duty to furnish information, and the Indian adjournment motion. Each was re-anchored to a quoted fact: Article 74 for the Council of Ministers, Article 75 for appointing the Prime Minister, Article 368 for amendment, the fourteen-day money bill rule, the fifty-member threshold for a no-confidence motion, and Article 78's communication channel. The seventh was a stem and key that did not belong together: Q22 quoted the Article 114(3) withdrawal rule while keying Article 266, so it now asks the Public Account clause of 266, which the Public Account page quotes.
+
+**Batch 341 — `set-17.json`**
+
+Federalism and Centre-State relations, strict pass over all 25. Sixteen held on pages that state the Article by number: Article 1 for the Union of States, Article 2 and Article 3 for new States, Article 248 for residuary powers, Article 254 for repugnancy, Article 256 for compliance with Union laws, Article 262 and Article 263 for water disputes and the Inter-State Council, Article 280 for the Finance Commission, Article 156 and Article 201 from the Governor page, Article 239 for Union Territories, and the Seventh Schedule for the three lists. Ten needed work. The worst was Q8: its keyed option attached the President's assent to the Union law, which reverses Article 254(2), so no option stated the rule and the option was rewritten. Q5, Q6 and Q7 gave the original list counts while Q5 asked for the present figure, so all three stems now say originally. Five Articles were on no page at all: the territory clause of Article 1, 257, 279A, 258A and 261. Those questions moved to Articles 73, 356, 162, 131 and 355, each stated by number on a page. Q19 had also offered Article 258A twice, which the crosscheck caught.
+
+**Batch 342 — `set-18.json`**
+
+Elections and constitutional bodies, strict pass over all 25. Nineteen held: Article 315 for the UPSC, Article 148 for the CAG, Article 76 for the Attorney General, every fifth year for the Finance Commission, the 61st Amendment for the voting age, six-year Rajya Sabha terms with a third retiring every two years, the Model Code of Conduct as an ECI guideline, the 1982 Paravur EVM trial, VVPAT verifiability, 25 January for National Voters' Day, Mavlankar as first Speaker, Articles 330 and 332 from the 107th Amendment page, NHRC as a statutory body, Sukumar Sen as first CEC, Articles 56(1)(c) and 62 for the presidential term and the six-month vacancy, the ECI's election remit, the State Election Commission, and NOTA in 2013. Six needed work. Q4 keyed 1993 for when the commission was made multi-member, but the page dates the first multi-member body to the 1989 Act and calls 1993 the restoration. Q5 used the judge-removal analogy where the page describes impeachment by two-thirds of both Houses. Q17 was a negative stem, which the crosscheck bars, and now asks what set NITI Aayog up. Q8, Q10 and Q16 described their facts loosely: the bypoll definition, the Paravur by-election, and the Commission's chair.
+
+**Batch 343 — `set-19.json`**
+
+Amendments, emergency and schedules, strict pass over all 25. Twenty-three held: Article 368(2) initiation in either House, the special majority, ratification by one-half of the States, the simple-majority category excluded from Article 368, the 52nd Amendment and the Tenth Schedule, the 73rd and 74th Amendments, one-month approval and six-month extensions for a National Emergency, the thrice-proclaimed emergency with 1962 first, Article 360 never invoked, Articles 20 and 21 protected by the 44th Amendment, 8 Schedules originally and 12 now, Article 31B and the Ninth Schedule, the Eighth Schedule's 22 languages, the First Amendment of 1951, Article 74 after the 42nd Amendment, the six-year term and its repeal, and Part XIVA inserted by the 42nd. Two defects. Q5 keyed the 44th Amendment for restoring judicial review, but it was the 43rd that repealed the ouster articles 32A, 131A, 144A, 226A and 228A. Q4 asked the count up to 2024 and keyed 106, where the 106th is dated April 2026; the stem now says up to 2026 and keys 107.
+
+**Batch 346 — `set-3.json`**
+
+Mixed Indian history and Assam, strict pass over all 25. Twenty-two held: the Poona Pact with Ambedkar, jizya re-imposed in 1679, sabha and samiti as tribal councils, Assam ceded by Burma in 1826, Hydaspes in May 326 BC, the Second Battle of Tarain in 1192, Rishabhanatha as first Tirthankara, Udayin moving the capital to Pataliputra, the First Battle of Panipat, Bentinck's Bengal Sati Regulation of 1829, Chandragupta's war on the Nanda dynasty, Pulakeshin's victory over Harsha, the Qutb Minar completed by Iltutmish, Kanaklata Barua in the Quit India Movement, Pushyamitra assassinating Brihadratha, the Battle of the Ten Kings in the Rigveda, the Brahmo Samaj in 1828, the three commanders at Buxar, Charaideo as the first Ahom capital, the Varman dynasty under Pushyavarman, John Simon's commission, Dalhousie's Doctrine of Lapse, and the Lucknow Pact of 1916. Three defects, all in the stems. Q20 put Tilak's first Home Rule League at Poona, but the page says Belgaum in April 1916. Q10 named Pragjyotishpura where the page names Bhaskaravarman's court. Q14 said hoisting the flag where the page says leading a procession bearing it.
+
+**Batch 347 — `set-4.json`**
+
+Mixed Indian history, strict pass over all 25. Twenty-four held: Faxian under Chandragupta II, Plassey in 1757, Ashvaghosha and the Buddhacarita under Kanishka, the Indus Valley as a Bronze Age civilisation, the Taj Mahal commissioned by Shah Jahan, Bordoloi as the first Chief Minister of Assam in 1946, Megasthenes as Seleucus's ambassador, Bimbisara's capital at Rajagriha, the iron pillar under Chandragupta II, Assam ceded by the Treaty of Yandabo, Lothal's dockyard, the Permanent Settlement of 1793, the Surat Split of 1907, Chauri Chaura ending the Non-cooperation movement, the Rigveda as oldest Veda, the Quit India launch at Bombay, Daulatabad in 1327, Firoz Shah's canals and cities, Canning during 1857, the Gayatri Mantra in the Rigveda, Kunwar Singh of Bhojpur, Vijayanagara founded in 1336, Lachit at Saraighat, and Kalidasa among the Navaratnas. One wrong key. Q8 keyed Lala Har Dayal as founder of the Ghadar Party, but no page says he founded it; the founding president is Sohan Singh Bhakna, so the question now asks that and one option text was replaced.
+
+**Batch 354 — `set-10.json`**
+
+Q11 is the one wrong answer in this file: 'The full form of WiFi is?' keyed Wireless Fidelity, but the Wi-Fi page says the name 'has no expanded meaning' and only that some early Alliance material used the phrase wireless fidelity. The stem now asks for that phrase, so the keyed option is true as worded; the option text is untouched. Q0 and Q1 repeated the batch 353 defects - 'smallest unit of data' and the kilobyte/kibibyte split - and both stems moved onto their pages. Twelve questions had every option in English on the Assamese side. All 25 explanations were rewritten because they repeated the answer in one short sentence.
+
