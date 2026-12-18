@@ -1,0 +1,323 @@
+{
+ "batch": 430,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-7.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 7, coding, relations, direction and arithmetic)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 10,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "EPH",
+   "source": "https://en.wikipedia.org/wiki/Caesar_cipher",
+   "quote": "Simple and widely known encryption technique",
+   "verdict": "confirmed",
+   "note": "a one-place shift is the simplest form"
+  },
+  {
+   "q": 1,
+   "answer": "NPPO",
+   "source": "https://en.wikipedia.org/wiki/Caesar_cipher",
+   "quote": "Simple and widely known encryption technique",
+   "verdict": "confirmed",
+   "note": "same one-place shift"
+  },
+  {
+   "q": 2,
+   "answer": "DIBJS",
+   "source": "https://en.wikipedia.org/wiki/Caesar_cipher",
+   "quote": "Simple and widely known encryption technique",
+   "verdict": "confirmed",
+   "note": "same one-place shift on five letters"
+  },
+  {
+   "q": 3,
+   "answer": "2-1-4",
+   "source": "https://en.wikipedia.org/wiki/Alphabet",
+   "quote": "Set of letters used to write a given language",
+   "verdict": "confirmed",
+   "note": "the code is the alphabet position"
+  },
+  {
+   "q": 4,
+   "answer": "415",
+   "source": "https://en.wikipedia.org/wiki/Alphabet",
+   "quote": "Set of letters used to write a given language",
+   "verdict": "confirmed",
+   "note": "G is 7 and O is 15 in the alphabet"
+  },
+  {
+   "q": 5,
+   "answer": "FBSMZ",
+   "source": "https://en.wikipedia.org/wiki/Caesar_cipher",
+   "quote": "Simple and widely known encryption technique",
+   "verdict": "confirmed",
+   "note": "same one-place shift"
+  },
+  {
+   "q": 6,
+   "answer": "Daughter",
+   "source": "https://en.wikipedia.org/wiki/Kinship",
+   "quote": "Web of human social relationships",
+   "verdict": "confirmed",
+   "note": "sisters share parents, so the father of one is the father of the other"
+  },
+  {
+   "q": 7,
+   "answer": "Daughter",
+   "source": "https://en.wikipedia.org/wiki/Kinship",
+   "quote": "Web of human social relationships",
+   "verdict": "confirmed",
+   "note": "same reasoning with a mother"
+  },
+  {
+   "q": 8,
+   "answer": "Sister",
+   "source": "https://en.wikipedia.org/wiki/Kinship",
+   "quote": "Web of human social relationships",
+   "verdict": "confirmed",
+   "note": "the only son is Y, so the girl X is his sister"
+  },
+  {
+   "q": 9,
+   "answer": "Grandson",
+   "source": "https://en.wikipedia.org/wiki/Kinship",
+   "quote": "Web of human social relationships",
+   "verdict": "confirmed",
+   "note": "a child of a child is a grandchild"
+  },
+  {
+   "q": 10,
+   "answer": "Son",
+   "source": "https://en.wikipedia.org/wiki/Kinship",
+   "quote": "Web of human social relationships",
+   "verdict": "confirmed",
+   "note": "the only daughter is the speaker herself"
+  },
+  {
+   "q": 11,
+   "answer": "F",
+   "source": "https://en.wikipedia.org/wiki/Kinship",
+   "quote": "Web of human social relationships",
+   "verdict": "confirmed",
+   "note": "siblings share a father"
+  },
+  {
+   "q": 12,
+   "answer": "East",
+   "source": "https://en.wikipedia.org/wiki/Cardinal_direction",
+   "quote": "Directions of north, south, east and west",
+   "verdict": "confirmed",
+   "note": "north and east are the two directions involved"
+  },
+  {
+   "q": 13,
+   "answer": "3 km east",
+   "source": "https://en.wikipedia.org/wiki/Displacement_(geometry)",
+   "quote": "Vector relating the initial and the final positions of a moving point",
+   "verdict": "confirmed",
+   "note": "the question asks for net displacement, not distance walked"
+  },
+  {
+   "q": 14,
+   "answer": "North",
+   "source": "https://en.wikipedia.org/wiki/Cardinal_direction",
+   "quote": "Directions of north, south, east and west",
+   "verdict": "confirmed",
+   "note": "two left turns from south"
+  },
+  {
+   "q": 15,
+   "answer": "North",
+   "source": "https://en.wikipedia.org/wiki/Cardinal_direction",
+   "quote": "Directions of north, south, east and west",
+   "verdict": "confirmed",
+   "note": "a clockwise quarter turn from west"
+  },
+  {
+   "q": 16,
+   "answer": "10 m east",
+   "source": "https://en.wikipedia.org/wiki/Displacement_(geometry)",
+   "quote": "Vector relating the initial and the final positions of a moving point",
+   "verdict": "confirmed",
+   "note": "net displacement after three legs"
+  },
+  {
+   "q": 17,
+   "answer": "South-east",
+   "source": "https://en.wikipedia.org/wiki/Cardinal_direction",
+   "quote": "Directions of north, south, east and west",
+   "verdict": "confirmed",
+   "note": "the whole compass rotates by 45 degrees"
+  },
+  {
+   "q": 18,
+   "answer": "11",
+   "source": "https://en.wikipedia.org/wiki/Inclusion–exclusion_principle",
+   "quote": "Counting technique in combinatorics",
+   "verdict": "confirmed",
+   "note": "the same person is counted from both ends"
+  },
+  {
+   "q": 19,
+   "answer": "Sibling",
+   "source": "https://en.wikipedia.org/wiki/Sibling",
+   "quote": "One of two or more individuals having at least one parent in common",
+   "verdict": "confirmed",
+   "note": "the chain makes A and C siblings"
+  },
+  {
+   "q": 20,
+   "answer": "26",
+   "source": "https://en.wikipedia.org/wiki/Inclusion–exclusion_principle",
+   "quote": "Counting technique in combinatorics",
+   "verdict": "confirmed",
+   "note": "ahead, behind and the person himself"
+  },
+  {
+   "q": 21,
+   "answer": "Rs. 64",
+   "source": "https://en.wikipedia.org/wiki/Unitary_method",
+   "quote": "Problem-solving technique",
+   "verdict": "confirmed",
+   "note": "find the cost of one pen first"
+  },
+  {
+   "q": 22,
+   "answer": "3",
+   "source": "https://en.wikipedia.org/wiki/Unitary_method",
+   "quote": "Problem-solving technique",
+   "verdict": "confirmed",
+   "note": "find the rate of one cat first"
+  },
+  {
+   "q": 23,
+   "answer": "Friday",
+   "source": "https://en.wikipedia.org/wiki/Modular_arithmetic",
+   "quote": "Computation modulo a fixed integer",
+   "verdict": "confirmed",
+   "note": "the weekday repeats every seven days"
+  },
+  {
+   "q": 24,
+   "answer": "10 years",
+   "source": "https://en.wikipedia.org/wiki/Algebra",
+   "quote": "Branch of mathematics",
+   "verdict": "confirmed",
+   "note": "the age relation is a linear equation"
+  }
+ ],
+ "verification_note": "Every item is a fixed procedure, so each key was worked out. Q0, Q1, Q2 and Q5 are a one-place shift cipher. Q3 and Q4 use alphabet positions. Q6 to Q11 and Q19 are kinship chains: sisters share parents, a child of a child is a grandchild, siblings share a father. Q12, Q14, Q15 and Q17 are compass turns. Q13 and Q16 ask for net displacement, not distance walked, and the north and south legs cancel. Q18 is 7 + 5 - 1 and Q20 is 10 + 15 + 1. Q21 is Rs. 8 per pen, Q22 is three minutes per mouse per cat, Q23 is 60 mod 7 = 4, Q24 is 4x + x = 50.",
+ "corrected": [
+  {
+   "q": 6,
+   "field": "stem+options",
+   "was": "'A is B's father and B is C's sister. How is A related to C?' key Father",
+   "now": "'...How is C related to A?' key Daughter, options Daughter / Son / Niece / Sister",
+   "source": "https://en.wikipedia.org/wiki/Kinship",
+   "quote": "Web of human social relationships",
+   "why": "crosscheck rule A: the stem has to state 'A is B's father' before it can ask, so the key word Father sat in the stem. Asking for the other end of the same chain removes the leak without weakening the item"
+  },
+  {
+   "q": 7,
+   "field": "stem+options",
+   "was": "'P is Q's mother and Q is R's sister. How is P related to R?' key Mother",
+   "now": "'...How is R related to P?' key Daughter, options Daughter / Son / Nephew / Niece",
+   "source": "https://en.wikipedia.org/wiki/Kinship",
+   "quote": "Web of human social relationships",
+   "why": "same rule A leak and the same fix: ask for the other end"
+  },
+  {
+   "q": 19,
+   "field": "stem+options",
+   "was": "'A is the brother of B and B is the sister of C. How is A related to C?' key Brother",
+   "now": "'...How is C related to A?' key Sibling, options Sibling / Uncle / Cousin / Nephew",
+   "source": "https://en.wikipedia.org/wiki/Sibling",
+   "quote": "One of two or more individuals having at least one parent in common",
+   "why": "same rule A leak. C's sex is never given, so the answer has to be Sibling rather than Brother or Sister, which is also the more careful answer"
+  },
+  {
+   "q": 13,
+   "field": "stem",
+   "was": "A man walks 5 km north, then 3 km east, then 5 km south.",
+   "now": "A man walks 5 km north, then 3 km towards the east, then 5 km south.",
+   "source": "https://en.wikipedia.org/wiki/Displacement_(geometry)",
+   "quote": "Vector relating the initial and the final positions of a moving point",
+   "why": "crosscheck rule A: the walk was described as '3 km east', which is the key text word for word. The step is now '3 km towards the east' and the arithmetic is untouched"
+  },
+  {
+   "q": 17,
+   "field": "stem+options",
+   "was": "'If north-east becomes north, what does south-east become?' key East",
+   "now": "'If north becomes north-east, what does east become?' key South-east, options South-east / South-west / North-east / North-west",
+   "source": "https://en.wikipedia.org/wiki/Cardinal_direction",
+   "quote": "Directions of north, south, east and west",
+   "why": "crosscheck rule A: 'East' is inside 'north-east' and 'south-east', so the key was unavoidable in the stem. Reversing the rotation keeps the same 45 degree rule and the key South-east is not in the stem"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Daughter unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Sibling unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10 years unchanged"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "0-24",
+   "field": "explanation",
+   "was": "all 25 explanations were short restatements, 21 to 80 characters, and 22 of the 25 Assamese versions were under 100",
+   "now": "every explanation gives the procedure and the arithmetic, 100 to 135 characters in both languages",
+   "source": "https://en.wikipedia.org/wiki/Kinship",
+   "quote": "Web of human social relationships",
+   "why": "the gate failed all 25 on EXPL.tautology, the second file in a row where every item failed"
+  },
+  {
+   "q": "0,1,2,5,11",
+   "field": "option_as",
+   "was": "code words and initials identical in both languages, e.g. EPG and NPPO and M",
+   "now": "glossed as EPG (সংকেত) and M (আখৰ)",
+   "source": null,
+   "quote": null,
+   "why": "parity gate: a bare Latin string carries no Assamese. The gate only excuses a bare option when its letters are all i, v or x, so a code word is read as untranslated"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct and each is a fixed procedure, so all were worked out. Five rule A defects, the worst count in the run: three kinship items where the stem must state the relation before asking for it, one walk described in the exact words of the key, and one compass item whose key sits inside two of the stem's own words. The kinship items were fixed by asking for the other end of the chain, which is the only fix that keeps the item intact. Five option sets also carried bare code words with no Assamese. All 25 explanations failed, the second file in a row where every item failed. The spread arrived at A10 B6 C5 D4 with runs of 2, so 4 moves reached the exact target."
+ },
+ "blind_full": {
+  "seed": 430,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

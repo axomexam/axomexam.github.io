@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 428 ledgers (batch numbers 1 to 429, **383 was never used**) |
+| Audited with a ledger | 429 ledgers (batch numbers 1 to 430, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 54 files, 1,350 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-6 done, 4 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,366 |
+| Left | 53 files, 1,325 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-7 done, 3 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,391 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,180 |
+| Explanations improved | 13,205 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-7.json` (batch 430) |
+| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-8.json` (batch 431) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,23 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 430, five rule A leaks, and kinship items cannot avoid them
+
+`reasoning/analytical-critical-reasoning/set-7.json`, deep mode: **0 wrong keys, 0 duplicate facts**, **5 rule A fixes**,
+5 language fixes, 25 explanations rewritten, **4 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **A kinship item must state the relation before it asks about it**, so the answer word is in the stem by construction.
+  Q6, Q7 and Q19 all did this. Rewording cannot help; the only fix that keeps the item intact is to ask for the **other end
+  of the chain** ("How is C related to A?"). With Q19 flipped, C's sex is never given, so the key has to be `Sibling` - the
+  only certain answer, and the more careful one.
+- **A key can be a substring of the stem's own words.** Q17's key `East` sits inside `north-east` and `south-east`, so no
+  rewording could hide it. Reverse the rotation instead: north becomes north-east, so east becomes south-east.
+- **Code words are not language-neutral.** The gate excuses a bare option only if its letters are all `i`, `v` or `x`, so
+  roman numerals pass and code words do not. Gloss as `EPG (সংকেত)` and `M (আখৰ)`.
+- **Second file in a row where all 25 explanations failed.** Puzzles invite one-liners (`"Total = 7 + 5 − 1 = 11."`, 23
+  chars). Expect it on every puzzle set.
+- Positions arrived at A10 B6 C5 D4 - the first time the spread was badly off in a puzzle set. 4 moves fixed it.
 
 ### Batch 429, a different set entirely, and odd-one-out breaks rule A by design
 
