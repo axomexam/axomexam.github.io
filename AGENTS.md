@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 334 (batches 1 to 334) |
+| Audited with a ledger | 335 (batches 1 to 335) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 18 GK files, 450 questions |
-| Questions scanned | 13,016 |
-| Wrong answers fixed | 682, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,281 |
-| Explanations improved | 10,873 |
+| Left | 17 GK files, 425 questions |
+| Questions scanned | 13,041 |
+| Wrong answers fixed | 684, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,289 |
+| Explanations improved | 10,898 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-11.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-12.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 335, a page that counts its own committees two ways
+
+Two wrong keys. Q23 asked how many major committees the Constituent Assembly had and keyed Thirteen, the
+textbook figure. The page's summary sentence says otherwise: "The Constituent Assembly appointed a total of
+22 committees ... Out of these, Eight were major committees". Its list below then names thirteen. Both 8 and
+13 were options, so the stem now names the summary sentence and the key is Eight, with the thirteen-item list
+explained. Q20 keyed H. V. R. Iengar as Secretary to the Assembly, a fact absent from Wikipedia - his page is
+about the RBI - so the question now asks for the constitutional adviser, B. N. Rau, which the page states.
+
+Lesson: when a page contradicts itself, quote the sentence you key and explain the other one. And a wrong
+key is not always a false fact; sometimes the fact is true and unsourced, which still fails the rule.
 
 ### Batch 334, the textbook line Wikipedia will not confirm
 

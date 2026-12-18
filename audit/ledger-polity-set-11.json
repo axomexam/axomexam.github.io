@@ -1,0 +1,122 @@
+{
+ "batch": 335,
+ "file": "data/mock-test/gk/polity/set-11.json",
+ "subject": "Political Science - Constituent Assembly: Committees & Milestones",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 2,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 3,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 6,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 2,
+  "structural_fixes": 3,
+  "total_corrections": 5,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Constituent Assembly committees and milestones. Two wrong keys. Q23 keyed Thirteen for the major committees, but the page's summary sentence reads 'Out of these, Eight were major committees' and Eight is an option, so the stem now follows the summary sentence and the key is Eight; the explanation records that the list below names thirteen, which is where the textbook figure comes from. Q20 keyed H. V. R. Iengar as Secretary to the Assembly, a fact no page carries - his own page is about the RBI and the State Bank - so the question now asks for the constitutional adviser, which the Assembly page states plainly: B. N. Rau. Three stems needed narrowing. Q12 said 'adopted', a verb the Preamble page reserves for 26 November 1949, which is also an option, so it now says 'accepted' for 22 January 1947. Q19 asked for the number of women members while the page gives fifteen initially and 17 by 1948, so it now says 'initially'. Q22's option said 'Constitution Hall, Parliament House' and no page has a Constitution Hall, so the option now names the building the Old Parliament House page describes. Everything else held: the committee chairmen (Nehru, Kripalani, Mookerjee, Prasad twice, Munshi, Sitaramayya, Varadachariar, Patel twice), Mookerjee as vice-president, 13 December 1946 and 22 January 1947 for the Objectives Resolution, 22 July 1947 for the flag, 24 January 1950 for both the anthem and the song, 26 January 1950 for the Provisional Parliament, 389 and 299 members, and 284 signatories.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 23,
+   "type": "wrong_key",
+   "detail": "keyed Thirteen against the page's 'Eight were major committees'; stem now names the summary sentence, key is Eight."
+  },
+  {
+   "q": 20,
+   "type": "wrong_key",
+   "detail": "Iengar as Secretary is unsourced; question now asks the constitutional adviser, keyed B. N. Rau."
+  },
+  {
+   "q": 12,
+   "type": "structural",
+   "detail": "'adopted' collides with 26 November 1949 in the options; stem now says 'accepted'."
+  },
+  {
+   "q": 19,
+   "type": "structural",
+   "detail": "fifteen initially against 17 by 1948; stem now says 'initially'."
+  },
+  {
+   "q": 22,
+   "type": "structural",
+   "detail": "'Constitution Hall' unsourced; option now names Parliament House, New Delhi."
+  },
+  {
+   "q": 24,
+   "type": "over_claim",
+   "detail": "explanation now says 'credited as designer' with the adaptation note, as the Flag of India page does."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   20,
+   23
+  ],
+  "unsourced": [
+   20
+  ],
+  "corrected_explanations": [
+   24
+  ]
+ },
+ "structural": {
+  "stem_reworded": [
+   12,
+   19,
+   20,
+   23
+  ],
+  "option_text": [
+   22
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 335,
+  "picked": [
+   0,
+   4,
+   14,
+   17,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 6,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-11.json",
+  "audit/ledger-polity-set-11.json",
+  "audit/report-batch-335.md"
+ ]
+}

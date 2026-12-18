@@ -1,0 +1,212 @@
+{
+ "batch": 335,
+ "file": "data/mock-test/gk/polity/set-11.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Constituent Assembly committees and milestones. Two wrong keys. Q23 keyed Thirteen, but the page's summary sentence says 22 committees were appointed and 'Eight were major committees' - and Eight is an option - so the stem now follows the summary sentence and the key is Eight, with the thirteen-item list recorded in the explanation. Q20 keyed H. V. R. Iengar as Secretary to the Assembly, a fact no Wikipedia page carries (Iengar's page is about the RBI and State Bank), so the question now asks for the constitutional adviser, which the Assembly page states: B. N. Rau. Q12 now says 'accepted' because the Preamble page uses 'accepted on 22 January 1947' and reserves 'adopted' for 26 November 1949, which is also an option. Q19 now says 'initially' because the page names fifteen women at the start and 17 by 1948. Q22's option said 'Constitution Hall, Parliament House'; no page has a Constitution Hall, while the Old Parliament House page says the building was the Assembly's seat, so the option now names the building.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "# Union Constitution Committee – [[Jawaharlal Nehru]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "## Fundamental Rights Sub-Committee – [[J. B. Kripalani]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "## Minorities Sub-Committee – [[Harendra Coomar Mookerjee]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "# Steering Committee – [[Rajendra Prasad]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "# Ad hoc Committee on the National Flag ... – [[Rajendra Prasad]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "# Order of Business Committee – ⁣[[Kanaiyalal Maneklal Munshi]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "# House Committee – ⁣[[Bhogaraju Pattabhi Sitaramayya]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Srinivas_Varadachariar",
+   "quote": "Varadachariar headed the ad-hoc committee of the [[Constituent Assembly of India]], which drafted the provisions to set up the [[Supreme Court of India]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "Rajendra Prasad was elected as the president and [[Harendra Coomar Mookerjee]], a Christian from Bengal ... was vice-president",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "# Provincial Constitution Committee – [[Vallabhbhai Patel]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "# Advisory Committee on Fundamental Rights, Minorities and Tribal and Excluded Areas – [[Vallabhbhai Patel]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Preamble_to_the_Constitution_of_India",
+   "quote": "moved in the [[Constituent Assembly of India|Constituent Assembly]] by [[Jawaharlal Nehru]] on 13 December 1946",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Preamble_to_the_Constitution_of_India",
+   "quote": "accepted on 22 January 1947",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Flag_of_India",
+   "quote": "It was adopted in its present form during a meeting of the [[Constituent Assembly of India|Constituent Assembly]] held on 22 July 1947",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Jana_Gana_Mana",
+   "quote": "was adopted by the [[Constituent Assembly of India]] as the [[National anthem|National Anthem]] on 24 January 1950",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Vande_Mataram",
+   "quote": "Adopted by the Constituent Assembly of India on 24 January 1950",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "On 26 January 1950, the constitution took effect (commemorated as [[Republic Day (India)|Republic Day]]), and the Constituent Assembly became the Provisional Parliament of India",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "389 <small>(December 1946 – June 1947)</small>",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "299 <small>(August 1947 – January 1950)</small>",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "Female members were initially Begum Aizaz Rasul",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "Jurist [[B. N. Rau]] was appointed constitutional adviser to the assembly",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "signers= 284 members of the [[Constituent Assembly of India|Constituent Assembly]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Old_Parliament_House%2C_New_Delhi",
+   "quote": "the [[Constituent Assembly of India]] between 15 August 1947 and 26 January 1950",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "The Constituent Assembly appointed a total of 22 committees to deal with different tasks of constitution-making. Out of these, Eight were major committees and the others were minor committees.",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Flag_of_India",
+   "quote": "designer = [[Pingali Venkayya]]",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 23,
+   "was": "'How many major committees did the Constituent Assembly of India have?', keyed Thirteen",
+   "now": "'According to the summary of its committees, how many of the 22 committees of the Constituent Assembly were major committees?', keyed Eight",
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "The Constituent Assembly appointed a total of 22 committees to deal with different tasks of constitution-making. Out of these, Eight were major committees and the others were minor committees.",
+   "why": "the page's own summary gives eight, and Eight is one of the options; its list below names thirteen, so the stem now names the summary sentence and the explanation records both numbers"
+  },
+  {
+   "q": 20,
+   "was": "'Who was the Secretary to the Constituent Assembly of India?', keyed H. V. R. Iengar",
+   "now": "'Who was the Constitutional Adviser to the Constituent Assembly of India?', keyed B. N. Rau",
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "Jurist B. N. Rau was appointed constitutional adviser to the assembly",
+   "why": "no page says Iengar was secretary to the Assembly; the Assembly page names its constitutional adviser, so the question asks that"
+  },
+  {
+   "q": 12,
+   "was": "'The Objectives Resolution was adopted by the Constituent Assembly on which date?'",
+   "now": "'The Objectives Resolution was accepted by the Constituent Assembly on which date?'",
+   "source": "https://en.wikipedia.org/wiki/Preamble_to_the_Constitution_of_India",
+   "quote": "accepted on 22 January 1947",
+   "why": "the page uses 'accepted' for 22 January 1947 and 'adopted' for 26 November 1949, which is also an option"
+  },
+  {
+   "q": 19,
+   "was": "'How many women members were there in the Constituent Assembly of India?'",
+   "now": "'How many women members did the Constituent Assembly have initially?'",
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "Female members were initially Begum Aizaz Rasul ... and by 1948 the assembly had 17 female members.",
+   "why": "the page gives fifteen initially and 17 by 1948, so the stem has to say which count it wants"
+  },
+  {
+   "q": 22,
+   "was": "option: 'Constitution Hall, Parliament House'",
+   "now": "option: 'Parliament House, New Delhi'",
+   "source": "https://en.wikipedia.org/wiki/Old_Parliament_House,_New_Delhi",
+   "quote": "the Constituent Assembly of India between 15 August 1947 and 26 January 1950",
+   "why": "no page mentions a Constitution Hall for the Assembly; the building is what the page supports"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}
