@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 447 ledgers (batch numbers 1 to 448, **383 was never used**) |
+| Audited with a ledger | 448 ledgers (batch numbers 1 to 449, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 35 files, 875 questions — `reasoning/verbal-reasoning` in progress (sets 1-5 done, 5 left). Then science biology/chemistry/physics (30) |
-| Questions scanned | 15,841 |
+| Left | 34 files, 850 questions — `reasoning/verbal-reasoning` in progress (sets 1-6 done, 4 left). Then science biology/chemistry/physics (30) |
+| Questions scanned | 15,866 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,626 |
+| Explanations improved | 13,647 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-6.json` (batch 449) |
+| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-7.json` (batch 450) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 449, four-option syllogisms need each conclusion tested
+
+`reasoning/verbal-reasoning/set-6.json`, deep mode: **0 wrong keys**, 4 rule A fixes, 3 language fixes, 21 explanations
+rewritten, **7 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Four-option syllogisms need each conclusion tested separately.** Q7 and Q22 offer combinations ("Only I", "Both"), so
+  checking only the keyed option would miss a second right answer. Both came out with exactly one conclusion following.
+- **This file is not the blocked skeleton.** It arrived as `AACABDBBCBDBBBDAACBDABBCC` with run 3, so only **7 swaps** were
+  needed, the smallest rebalance in the subject.
+- **Five numbers for four options** again (Q1), the fourth file running.
+- **The age puzzle has one answer**: 15, 25 and 30 all fail when put back into `40 + x = 2(10 + x)`.
 
 ### Batch 448, a syllogism can hide its answer in the premise
 

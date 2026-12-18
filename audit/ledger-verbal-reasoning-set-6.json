@@ -1,0 +1,123 @@
+{
+ "batch": 449,
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-6.json",
+ "subject": "Reasoning (Verbal reasoning, Set 6, analogies, odd one out, series, coding, blood relations)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 28,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 28,
+  "explanation_rewrites": 21,
+  "language_fixes": 3,
+  "rebalanced": 7,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct, and both syllogisms were checked one conclusion at a time, with only one conclusion following in each. Four rule A defects, two of them stems that listed five numbers for four options. Three option sets carried bare letters. 21 of 25 explanations failed, the shortest at 41 characters."
+ },
+ "defects": [
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "rule A: five numbers listed for four options, key 30 among them"
+  },
+  {
+   "q": 10,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 15,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 20,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": "3,11,19",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "21 of 25 explanations failed"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   1,
+   10,
+   15,
+   20
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   3,
+   11,
+   19
+  ],
+  "rebalanced": 7
+ },
+ "language": {
+  "count": 3,
+  "wrong_glosses": [],
+  "note": "letters glossed as (ইংৰাজী আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AACABDBBCBDBBBDAACBDABBCC, A6 B10 C5 D4, run 3",
+  "after": "ADCABDBACBDABADCACBDABCDC, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 449,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "the_syllogisms_were_checked_one_conclusion_at_a_time": "Q7 offers four ways of combining two conclusions, so each conclusion was tested on its own. Some books are red converts to some red things are books, while some pens are red is not guaranteed, so only II follows. Q22 is the same shape and only some animals are not cats follows",
+  "this_file_is_not_the_blocked_skeleton": "Sets 1 to 5 arrived as AAAAAAABBBBBBCCCCCCDDDDDD. This one arrived as AACABDBBCBDBBBDAACBDABBCC with a run of only 3, so the counts were nearly right and only 7 swaps were needed",
+  "a_stem_can_list_five_numbers_for_four_options": "Q1 lists 4, 9, 16, 25 and 30 but offers four of them. The same fault as sets 3, 4 and 5",
+  "the_age_puzzle_has_one_answer": "40 plus x equals twice 10 plus x gives x equal to 20. 15, 25 and 30 all fail when put back into the equation",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 20,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-verbal-reasoning-set-6.json",
+  "audit/ledger-verbal-reasoning-set-6.json",
+  "audit/report-batch-449.md"
+ ]
+}
