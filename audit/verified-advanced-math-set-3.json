@@ -1,0 +1,336 @@
+{
+ "batch": 396,
+ "file": "data/mock-test/math/advanced-math/set-3.json",
+ "subject": "Advanced Mathematics (Set 3, trigonometry)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 5,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'sin 90': the exact-values table gives the standard angles but no sentence states sin 90 = 1"
+  },
+  {
+   "q": 1,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the same table has no sentence for cos 0 = 1"
+  },
+  {
+   "q": 2,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no sentence states tan 45 = 1"
+  },
+  {
+   "q": 3,
+   "answer": "1",
+   "source": "https://en.wikipedia.org/wiki/Pythagorean_trigonometric_identity",
+   "quote": "Relation between sine and cosine",
+   "verdict": "confirmed",
+   "note": "the identity is exactly the relation between sine and cosine"
+  },
+  {
+   "q": 4,
+   "answer": "1/2",
+   "source": "https://en.wikipedia.org/wiki/Exact_trigonometric_values",
+   "quote": "one concludes sin(30°) = 1/2. The Pythagorean and reflection identities then give sin(60°) = cos(30°) = sqrt(1 - 1/4)",
+   "verdict": "confirmed",
+   "note": "the article states sin 30 = 1/2 outright"
+  },
+  {
+   "q": 5,
+   "answer": "1/2",
+   "source": "https://en.wikipedia.org/wiki/Exact_trigonometric_values",
+   "quote": "sin(30°) = 1/2, and cos 60° = sin 30° by the complementary angle rule quoted in Sine and cosine",
+   "verdict": "confirmed",
+   "note": "cos 60 = sin 30 follows from the complement rule, and sin 30 = 1/2 is stated"
+  },
+  {
+   "q": 6,
+   "answer": "sec²θ",
+   "source": "https://en.wikipedia.org/wiki/List_of_trigonometric_identities",
+   "quote": "1 + cot^2 theta = csc^2 theta, and the red triangle shows that tan^2 theta + 1 = sec^2 theta",
+   "verdict": "confirmed",
+   "note": "both forms of the identity are written in the article"
+  },
+  {
+   "q": 7,
+   "answer": "√3",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no sentence states tan 60 = sqrt(3)"
+  },
+  {
+   "q": 8,
+   "answer": "cos θ",
+   "source": "https://en.wikipedia.org/wiki/Sine_and_cosine",
+   "quote": "cosine derives from an abbreviation of the Latin complementi sinus, sine of the complementary angle",
+   "verdict": "confirmed",
+   "note": "the co-function rule is explained through the name cosine itself"
+  },
+  {
+   "q": 9,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no sentence states cot 45 = 1"
+  },
+  {
+   "q": 10,
+   "answer": "4/5",
+   "source": "https://en.wikipedia.org/wiki/Pythagorean_trigonometric_identity",
+   "quote": "Relation between sine and cosine",
+   "verdict": "confirmed",
+   "note": "the identity is the basis of the calculation; the arithmetic follows from it"
+  },
+  {
+   "q": 11,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the reciprocal definition is quoted for Q23 but nothing states sec 0 = 1"
+  },
+  {
+   "q": 12,
+   "answer": "sin θ",
+   "source": "https://en.wikipedia.org/wiki/Sine_and_cosine",
+   "quote": "cosine derives from an abbreviation of the Latin complementi sinus, sine of the complementary angle",
+   "verdict": "confirmed",
+   "note": "same co-function rule, read the other way"
+  },
+  {
+   "q": 13,
+   "answer": "1",
+   "source": "https://en.wikipedia.org/wiki/Sine_and_cosine",
+   "quote": "range = [-1, 1]",
+   "verdict": "confirmed",
+   "note": "the range [-1, 1] caps sin at 1"
+  },
+  {
+   "q": 14,
+   "answer": "45°",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states that tan theta = 1 gives 45 degrees"
+  },
+  {
+   "q": 15,
+   "answer": "cosec²θ",
+   "source": "https://en.wikipedia.org/wiki/List_of_trigonometric_identities",
+   "quote": "1 + cot^2 theta = csc^2 theta, and the red triangle shows that tan^2 theta + 1 = sec^2 theta",
+   "verdict": "confirmed",
+   "note": "both forms of the identity are written in the article"
+  },
+  {
+   "q": 16,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates sin 0 + cos 90"
+  },
+  {
+   "q": 17,
+   "answer": "5/13",
+   "source": "https://en.wikipedia.org/wiki/Pythagorean_trigonometric_identity",
+   "quote": "Relation between sine and cosine",
+   "verdict": "confirmed",
+   "note": "the identity is the basis of the calculation"
+  },
+  {
+   "q": 18,
+   "answer": "√3/2",
+   "source": "https://en.wikipedia.org/wiki/List_of_trigonometric_identities",
+   "quote": "Visual demonstration of the double-angle formula for sine",
+   "verdict": "confirmed",
+   "note": "the double-angle formula for sine is the 2 sin cos form"
+  },
+  {
+   "q": 19,
+   "answer": "sin θ / cos θ",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Trigonometric functions defines tan as opposite/adjacent, not as sin/cos, so the sin/cos form is not quoted"
+  },
+  {
+   "q": 20,
+   "answer": "√3/2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the table row for 30 degrees is not captured in text, only the header"
+  },
+  {
+   "q": 21,
+   "answer": "45°",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states sin A = cos A implies 45 degrees"
+  },
+  {
+   "q": 22,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates tan 30 times tan 60"
+  },
+  {
+   "q": 23,
+   "answer": "1 / sin θ",
+   "source": "https://en.wikipedia.org/wiki/Trigonometric_functions",
+   "quote": "Their reciprocals are respectively the cosecant, the secant, and the cotangent functions",
+   "verdict": "confirmed",
+   "note": "cosecant is named as the reciprocal of sine"
+  },
+  {
+   "q": 24,
+   "answer": "√3",
+   "source": "https://en.wikipedia.org/wiki/Exact_trigonometric_values",
+   "quote": "sin(60°) = cos(30°) = sqrt(1 - 1/4)",
+   "verdict": "confirmed",
+   "note": "sin 60 and cos 30 are both sqrt(3)/2, so the sum is sqrt(3)"
+  }
+ ],
+ "verification_note": "Every value was evaluated in Python with math.sin/cos/tan in radians: sin 90 = 1.0, cos 0 = 1.0, tan 45 = 1.0, sin 30 = 0.5, cos 60 = 0.5, tan 60 = 1.732051 = sqrt(3), cot 45 = 1.0, cos = 0.8 = 4/5 from sin 3/5, sec 0 = 1.0, sin 0 + cos 90 = 0.0, sin = 0.384615 = 5/13 from cos 12/13, 2 sin 30 cos 30 = 0.866025 = sqrt(3)/2, cos 30 = 0.866025, tan 30 * tan 60 = 1.0, sin 60 + cos 30 = 1.732051 = sqrt(3).",
+ "corrected": [
+  {
+   "q": 0,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 6,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text sec2 theta unchanged"
+  },
+  {
+   "q": 8,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text cos theta unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text sin theta / cos theta unchanged"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "symbolic options carried no Assamese",
+   "now": "each carries a short Assamese gloss such as (sine ৰ বৰ্গ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired on the options written only in symbols"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "symbolic options carried no Assamese",
+   "now": "each carries a short Assamese gloss such as (sine ৰ বৰ্গ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired on the options written only in symbols"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "symbolic options carried no Assamese",
+   "now": "each carries a short Assamese gloss such as (sine ৰ বৰ্গ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired on the options written only in symbols"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "symbolic options carried no Assamese",
+   "now": "each carries a short Assamese gloss such as (sine ৰ বৰ্গ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired on the options written only in symbols"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "symbolic options carried no Assamese",
+   "now": "each carries a short Assamese gloss such as (sine ৰ বৰ্গ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired on the options written only in symbols"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "symbolic options carried no Assamese",
+   "now": "each carries a short Assamese gloss such as (sine ৰ বৰ্গ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired on the options written only in symbols"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": "symbolic options carried no Assamese",
+   "now": "each carries a short Assamese gloss such as (sine ৰ বৰ্গ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired on the options written only in symbols"
+  }
+ ],
+ "deep_check": {
+  "summary": "Trigonometry. All 25 values were computed with Python rather than read, and all 25 keys are correct. The gate failed on every explanation (they were the answer written twice, some 11 characters long) and on the symbolic options, whose Assamese was just the symbol again; those now carry a short gloss like (sine ৰ বৰ্গ). The spread was A4 B11 C8 D2 with a run of 3 and is now A7 B6 C6 D6 with a run of 1 after seven option swaps, no key text changed. Sourcing is 13 of 25: the trigonometric identity articles carry exact formulas, but no article states sin 90 = 1, tan 45 = 1 or cot 45 = 1 in words, so those are recorded unsourced rather than waved through."
+ },
+ "blind_full": {
+  "seed": 396,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

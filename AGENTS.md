@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 394 ledgers (batch numbers 1 to 395, **383 was never used**) |
+| Audited with a ledger | 395 ledgers (batch numbers 1 to 396, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 88 files, 2,200 questions — `math/` in progress (advanced-math sets 1-2 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,516 |
+| Left | 87 files, 2,175 questions — `math/` in progress (advanced-math sets 1-3 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,541 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,460 (math set-1 needed 0; its 3 fixes were option swaps for position balance) |
-| Explanations improved | 12,331 |
+| Explanations improved | 12,356 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-3.json` (batch 396) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-4.json` (batch 397) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,22 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 396, the shortest explanations in the run and a reading aid for symbol options
+
+`math/advanced-math/set-3.json` (trigonometry), deep mode: **0 wrong keys**, 25 explanations rewritten, **25 option
+glosses**, 7 swaps, **13 of 25 sourced**, blind read **25/25**.
+
+- **The explanations were 11-12 characters**: "sin 90° = 1." That is the answer written twice, and it is what a
+  generated file looks like when nobody has read it. Every one now gives the unit-circle reading and the value students
+  confuse it with.
+- **Symbol options cannot be translated, only read aloud.** `sec²θ` -> `sec²θ (secant ৰ বৰ্গ)`, `1 / sin θ` ->
+  `1 / sin θ (cosec θ)`. The gate fired on seven questions for this and it was right.
+- **Sourcing dropped to 13/25 for an honest reason**: Wikipedia has *tables* of exact values but rarely writes
+  "sin 90° = 1" as a sentence. Twelve items are recorded unsourced rather than cited to a row I did not read.
+- `verified_coverage.py` failed on my first attempt because I wrote `"q": "3,6,8,12,15,19,23"` in `corrected`. The
+  checker wants one integer per entry, so a grouped correction has to be split. Worth remembering: a grouped `q`
+  silently fails the coverage gate.
 
 ### Batch 395, half the keys on B and how the rebalance was chosen
 
