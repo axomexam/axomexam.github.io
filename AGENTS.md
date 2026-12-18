@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 354 (batches 1 to 354) |
+| Audited with a ledger | 355 (batches 1 to 355) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 128 files, 3,200 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,516 |
+| Left | 127 files, 3,175 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,541 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,378 |
-| Explanations improved | 11,373 |
+| Structural fixes (answer text did not match its option) | 3,383 |
+| Explanations improved | 11,398 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-2.json` (batch 355) |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-3.json` (batch 356) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,29 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 355, megabytes and gigabytes with two readings, and a label no page states
+
+`computer/comp-fundamentals/set-2.json`: no wrong key, five premises to fix. Three new patterns for this
+subject:
+
+- `1 MB = 1024 KB` and `1 GB = 1024 MB` are the binary reading. The megabyte page says "commonly used for
+  1000^2 ... or 1024^2 bytes" and the gigabyte page calls 1024^3 "a discouraged meaning". If the SI option is
+  among the choices - set-2 had "1000 MB only decimal always" - the stem must say "In binary terms", otherwise
+  two options are true. Do not touch the options; qualify the stem.
+- `secondary storage` is a textbook phrase, not a Wikipedia one. Nothing ties it to a pen drive. The property
+  the source supports is non-volatile, so ask for that.
+- `Interpreter ... line by line` is also textbook, not page text. The page says "executes source code without
+  first compiling it to machine code", and that became the option's wording - a legitimate option-text change
+  because the old text carried an unsourced detail.
+
+Also: "father of the World Wide Web" is not stated on the Berners-Lee page; it appears only inside a cited
+article title. Q6 became "Who invented the World Wide Web in 1989?", which the World Wide Web page states
+directly.
+
+Generation labels are safe for once: Vacuum-tube computer ("now termed a first-generation computer"), Transistor
+computer ("now often called a second-generation computer") and History of computing hardware (1960s–present)
+("the third generation ends with the microprocessor-based fourth generation") all state them.
 
 ### Batch 354, the same two traps travelling through the sets, and a Wi-Fi that is not an abbreviation
 
