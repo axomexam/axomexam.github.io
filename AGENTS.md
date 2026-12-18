@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 335 (batches 1 to 335) |
+| Audited with a ledger | 336 (batches 1 to 336) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 17 GK files, 425 questions |
-| Questions scanned | 13,041 |
+| Left | 16 GK files, 400 questions |
+| Questions scanned | 13,066 |
 | Wrong answers fixed | 684, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,289 |
-| Explanations improved | 10,898 |
+| Structural fixes (answer text did not match its option) | 3,293 |
+| Explanations improved | 10,923 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-12.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-13.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,19 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 336, five clause letters exist and the sixth does not
+
+Q6 asked which clause of Article 19 covers assembly. Five of the letters are on Wikipedia: 19(1)(a) on
+Human rights in India, 19(1)(c) on Labour laws in India, 19(1)(d) on Pedestrian rights in India, 19(1)(e) on
+Mohammad Salimullah, 19(1)(g) on First Amendment. The letter for assembly, 19(1)(b), is on no page at all -
+Freedom of assembly stops at "India - Article 19". The question therefore dropped a level and its options
+became Articles. Q19 and Q20 carried 15(4) and 16(4), numbers the Fundamental rights page never writes, so
+the stems now name the Article. Q21 said Subhash Kumar read a clean environment into Article 21; the only
+page on the case says pollution-free water, so the stem says that.
+
+Lesson: clause-level questions need clause-level sources. If the letter is missing, lower the question to
+the Article rather than keeping a number no page backs.
 
 ### Batch 335, a page that counts its own committees two ways
 
