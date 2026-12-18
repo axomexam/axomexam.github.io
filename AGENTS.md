@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 436 ledgers (batch numbers 1 to 437, **383 was never used**) |
+| Audited with a ledger | 437 ledgers (batch numbers 1 to 438, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 46 files, 1,150 questions — `reasoning/non-verbal-reasoning` in progress (sets 1-4 done, 6 left). Also open: reasoning verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,566 |
+| Left | 45 files, 1,125 questions — `reasoning/non-verbal-reasoning` in progress (sets 1-5 done, 5 left). Also open: reasoning verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,591 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,380 |
+| Explanations improved | 13,405 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/non-verbal-reasoning/set-5.json` (batch 438) |
+| Next file, alphabetically | `data/mock-test/reasoning/non-verbal-reasoning/set-6.json` (batch 439) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 438, cevians to the vertices give three parts, not six
+
+`reasoning/non-verbal-reasoning/set-5.json`, deep mode: **0 wrong keys**, 7 structural fixes, 2 language fixes,
+25 explanations rewritten, **11 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Second stem that contradicted its key in this subject.** Q18 said three lines join the vertices, which cuts a triangle
+  into 3 parts, while the key said 6. The key was right for three lines that each meet two sides, so the stem was fixed.
+- **A sentence cannot be an option.** Q8's keyed option read `3 is on bottom so 2 cannot be bottom`, a worked answer in the
+  option list. Rebuilt as four numbers with a positive stem.
+- **The stem printed the angle it asked for** (Q24 said 90 degrees, then asked what order 4 means).
+- **Q13 failed three ways**: listed members, a negative verb, and an option that stated its own reason.
+- **A blocked skeleton can have wrong counts too.** This one was `AAAAAAABABBBBCCCCCCDDDDDD`, A8 B5 C6 D6 with run 7, so
+  both the spread and the run gates would have failed. 11 swaps.
 
 ### Batch 437, three negative stems the crosscheck could not see
 

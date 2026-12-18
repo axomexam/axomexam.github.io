@@ -1,0 +1,142 @@
+{
+ "batch": 438,
+ "file": "data/mock-test/reasoning/non-verbal-reasoning/set-5.json",
+ "subject": "Reasoning (Non-verbal reasoning, Set 5, pyramids, dice, symmetry and counting)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 7,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 31,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 7,
+  "total_corrections": 31,
+  "explanation_rewrites": 25,
+  "language_fixes": 2,
+  "rebalanced": 11,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct, but Q18's stem contradicted its key, so the stem was corrected to the version the explanation describes. Q8 had a negative stem with a sentence as its keyed option, Q13 was a three-way defect, Q24 printed the angle it asked for, and Q1, Q17 and Q9 needed stem work. The file arrived with the spread already right but a run of 7, and needed 11 swaps."
+ },
+ "defects": [
+  {
+   "q": 18,
+   "type": "structural",
+   "detail": "the stem described lines to the vertices, which give 3 parts, while the key said 6"
+  },
+  {
+   "q": 8,
+   "type": "structural",
+   "detail": "negative stem and a sentence as the keyed option"
+  },
+  {
+   "q": 13,
+   "type": "structural",
+   "detail": "listed members, negative wording and an option that stated its reason"
+  },
+  {
+   "q": 24,
+   "type": "structural",
+   "detail": "the stem printed 90 degrees and asked for the angle"
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 17,
+   "type": "structural",
+   "detail": "rule A: the stem named the rectangle"
+  },
+  {
+   "q": 9,
+   "type": "structural",
+   "detail": "a negation in the qualifier, which was doing no work"
+  },
+  {
+   "q": "0,7",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "stem_contradicted_key": [
+   18
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   18,
+   8,
+   13,
+   24,
+   1,
+   17,
+   9
+  ],
+  "option_rewrites": [
+   8,
+   13
+  ],
+  "language_option_rewrites": [
+   0,
+   7
+  ],
+  "rebalanced": 11
+ },
+ "language": {
+  "count": 2,
+  "wrong_glosses": [],
+  "note": "letters glossed as (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AAAAAAABABBBBCCCCCCDDDDDD, run 7",
+  "after": "ABACADABACBABCDCBCDADCDBD, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 438,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "cevians_to_vertices_give_three_not_six": "Q18 is the second stem that contradicted its key in this subject. Three lines from an interior point to the three vertices make 3 triangles; three lines each meeting two sides make 6. The key was right for the second version, so the stem was fixed",
+  "a_sentence_cannot_be_an_option": "Q8 option 1 read '3 is on bottom so 2 cannot be bottom', which is the worked answer sitting in the option list. The four options are now four numbers",
+  "the_stem_printed_the_angle_it_asked_for": "Q24 said that a 90 degree turn maps the square onto itself and then asked what order 4 means. The answer was in the stem",
+  "this_file_arrived_with_the_right_spread_but_a_run_of_7": "AAAAAAABABBBBCCCCCCDDDDDD has 8 A, 5 B, 6 C and 6 D, so the counts were wrong as well as the run. 11 swaps fixed both",
+  "euler_on_the_pyramid": "Q3, Q4 and Q5 give 5 faces, 8 edges and 5 vertices, and 5 minus 8 plus 5 is 2",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 14,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-non-verbal-reasoning-set-5.json",
+  "audit/ledger-non-verbal-reasoning-set-5.json",
+  "audit/report-batch-438.md"
+ ]
+}
