@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 405 ledgers (batch numbers 1 to 406, **383 was never used**) |
+| Audited with a ledger | 406 ledgers (batch numbers 1 to 407, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 77 files, 1,925 questions — `math/` in progress (advanced-math done; arithmetic sets 1-3 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,791 |
+| Left | 76 files, 1,900 questions — `math/` in progress (advanced-math done; arithmetic sets 1-4 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,816 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,464 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value) |
-| Explanations improved | 12,605 |
+| Structural fixes (answer text did not match its option) | 3,465 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 printed its own answer in the stem) |
+| Explanations improved | 12,630 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-4.json` (batch 407) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-5.json` (batch 408) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 407, the answer was printed in the stem
+
+`math/arithmetic/set-4.json` (time and work, speed and distance), deep mode: **0 wrong keys, 1 structural defect**, 25
+explanations rewritten, **9 swaps**, **10 of 25 sourced**, blind read **25/25**.
+
+- **Q18 printed its own answer in the stem.** The keyed answer was 30 km/h and "30 km/h" was one of the data speeds, so a
+  student could pick it without computing. Crosscheck rule A caught it. The fix changed one data value (20 km at 20 km/h
+  became 20 km at 10 km/h), which makes the average 24 km/h - an option that already existed - and no data value equals
+  the answer now.
+- **When you change data, the key changes too.** Q18's correct index moved from 0 to 3 by arithmetic, not by rebalance.
+  Record the two separately in the ledger.
+- **B held 15 of 25 = 60%**, the worst single-letter concentration in the arithmetic run. Nine moves.
 
 ### Batch 406, both position gates failing for opposite reasons
 
