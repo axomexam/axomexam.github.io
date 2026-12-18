@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 412 ledgers (batch numbers 1 to 413, **383 was never used**) |
+| Audited with a ledger | 413 ledgers (batch numbers 1 to 414, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 70 files, 1,750 questions — `math/` in progress (advanced-math done; arithmetic sets 6-10 left; statistics-and-data-interpretation sets 6-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,966 |
+| Left | 69 files, 1,725 questions — `math/` in progress (advanced-math done; arithmetic sets 6-10 left; statistics-and-data-interpretation sets 7-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,991 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,473 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3 and 4 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 12,780 |
+| Structural fixes (answer text did not match its option) | 3,474 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4 and 6 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 12,805 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-6.json` (batch 414) |
+| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-7.json` (batch 415) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 414, the maximum possible run, and a definition asked twice
+
+`math/statistics-and-data-interpretation/set-6.json` (mean, median, mode drills), deep mode: **0 wrong keys, 1 duplicate
+fact, 1 language defect**, 25 explanations rewritten, **17 swaps**, **20 of 25 sourced**, blind read **25/25**.
+
+- **`A=24 B=0 C=1 D=0`, longest run 25** - the worst spread in the run, and 17 moves is the most the DP has needed. Every
+  swap still moved whole option objects with `correct` re-pointed first.
+- **Two wordings of one definition count as a duplicate fact.** Q12 ("middle value of a data set arranged in order") and
+  Q24 ("value that divides an ordered data set into two equal halves") both answered Median. Q24 now asks for the
+  definition of the **range**, which the file otherwise only computes. Options untouched, key moved to `Range`.
+- **20 of 25 sourced, the highest of the run**, because three quarters of the file is a definition or a direct
+  application, and Average, Median and Mode each have a one-line short description.
+- **Q19's options were four bare letters**, glossed all at once as `n আখৰ` and so on, per the batch 412 lesson.
 
 ### Batch 413, rule A and rule C cannot both hold on a which-year question
 
