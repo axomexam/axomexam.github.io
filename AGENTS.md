@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 363 (batches 1 to 363) |
+| Audited with a ledger | 364 (batches 1 to 364) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 119 files, 2,975 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,741 |
+| Left | 118 files, 2,950 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,766 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,407 |
-| Explanations improved | 11,598 |
+| Structural fixes (answer text did not match its option) | 3,409 |
+| Explanations improved | 11,623 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/ms-office/set-10.json` (batch 364) |
+| Next file, alphabetically | `data/mock-test/computer/ms-office/set-2.json` (batch 365) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 364, the Spreadsheet article is the best Excel source on Wikipedia
+
+`computer/ms-office/set-10.json`: 0 wrong keys, 2 structural fixes, 16 of 25 answers quoted, 9 no-source.
+
+- `Control key` again settles the shortcuts from its row table (Ctrl+U Underline, Ctrl+K Insert hyperlink,
+  Ctrl+V Paste). `Spreadsheet` carries the two Excel facts that matter most in this bank: "A formula would begin
+  with the equals sign" and "the cell where its row and column intersect". Use it for Excel basics before
+  concluding there is no source.
+- Q12's rule-A fix found a real citation: Office 2007 says "SmartArt, found under the Insert tab in the ribbon in
+  PowerPoint", so the stem became a SmartArt question. Q5 (COUNT) has no page, so only the wording changed.
+- Nine no-source facts: COUNT family, NOW(), F4 reference toggle, Remove Duplicates, Exit animation category,
+  Notes Page view, Hide Slide, Compact and Repair, Sent Items. Note Function key mentions F4 only as fullscreen
+  and Alt+F4 quit, so it cannot be cited for the reference toggle.
 
 ### Batch 363, the ms-office sub-bank is product documentation
 
