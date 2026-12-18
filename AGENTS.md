@@ -14,6 +14,15 @@ same standard in both English and Assamese (bilingual parity, rule R12 — an
 English-only fix is an unfinished fix); every batch ends with a report generated
 by `audit/report.py`.
 
+### Known state: `audit/dup_answers.py` reports 50 groups bank-wide (17 December 2026)
+
+The script matches on **stem text** across 221 files, so a definition question asked in two banks always trips it.
+Checked at batch 393: **none of the 50 is in the vocabulary bank, and none is a contradiction** - they are the same
+fact written differently ("About 365.25 days" vs "365 days, 5 hours, 48 minutes and 46 seconds"; "The hall of
+private audience" vs "The private audience hall of Mughal rulers"). Treat it as a screening tool, not a verdict: it
+cannot separate *same fact, different words* from *same question, different facts*, so the groups have to be read.
+The genuine duplicate work was the one-word-substitution sweep (23 groups, 28 replacements, 8 files).
+
 ### Deep check mode — ALWAYS ON (owner rule, 17 December 2026)
 
 Deep check mode is the **default for every batch**, not an option that is switched on for hard files.

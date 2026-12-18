@@ -105,3 +105,21 @@ the scorer matches text, so a slip can neither invent a wrong answer nor hide on
 
 Three items are deliberately unsourced: `Lament` is an article about the literary genre, not the verb; "wash dirty
 linen in public" appears only as a quotation inside other articles; "in hot water" has no article at all.
+
+### Bank-wide duplicate scan: 50 flags, 0 in vocabulary
+
+`python3 audit/dup_answers.py` scans 221 files and reports **50 groups with the same stem and different answer
+text**. None of them is in the vocabulary bank and, reading them, none is a contradiction - they are the same fact
+written differently in two files:
+
+> "About 365.25 days" / "365 days, 5 hours, 48 minutes and 46 seconds" - Earth's revolution
+> "The hall of private audience" / "The private audience hall of Mughal rulers, decorated wi..." - Diwan-i-Khas
+> "Krishna I of the Rashtrakutas" / "The Rashtrakuta ruler Krishna I (8th century AD)" - Kailasa temple
+
+The script matches on stem text, so a definition question asked in two banks always trips it. It is a useful
+screening tool, not a verdict: what it cannot tell apart is *same fact, different words* from *same question,
+different facts*. The two entries that looked closest to a conflict (lunar eclipse in `moon-phases-eclipses-tides`
+and in `solar-system`) both describe the Earth standing between Sun and Moon, which is correct for a lunar eclipse.
+
+The real duplicate work in this bank was done by the one-word-substitution sweep, which closed 23 groups with 28
+replacements across 8 files.
