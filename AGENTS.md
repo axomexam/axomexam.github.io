@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 393 ledgers (batch numbers 1 to 394, **383 was never used**) |
+| Audited with a ledger | 394 ledgers (batch numbers 1 to 395, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 89 files, 2,225 questions — `math/` just started (advanced-math set-1 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,491 |
+| Left | 88 files, 2,200 questions — `math/` in progress (advanced-math sets 1-2 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,516 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,460 (math set-1 needed 0; its 3 fixes were option swaps for position balance) |
-| Explanations improved | 12,306 |
+| Explanations improved | 12,331 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-2.json` (batch 395) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-3.json` (batch 396) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 395, half the keys on B and how the rebalance was chosen
+
+`math/advanced-math/set-2.json` (geometry), deep mode: **0 wrong keys, 0 structural defects**, 25 explanations
+rewritten, **9 option swaps**, **22 of 25 sourced** (best so far), blind read **25/25**.
+
+- **Spread was A2 B13 C8 D2, run 3** - half the keys on one letter, the worst file of the run. Nine questions moved.
+  The choice of which nine was made by **searching the assignments in code** and minimising the longest run, not by
+  hand: that is exactly the decision that broke set-16 Q13.
+- Result A7 B6 C6 D6 run 1 with every key text unchanged (180°, 120°, 60°, Hypotenuse, Proportional, 24 cm²...).
+- **All 25 explanations were one-line definitions.** A definition is the answer said twice. Each now gives the reason
+  and the trap value: 360° is the quadrilateral, 48 cm² forgets the half, 30 cm² is the triangle with the same base.
+- Sourcing 22/25. The three unsourced are honest gaps: the subtraction step for a third angle, infinitely many radii,
+  and the centre distance of internally touching circles.
 
 ### Batch 394, the first math file: compute the key, never read it
 

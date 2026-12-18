@@ -1,0 +1,300 @@
+{
+ "batch": 395,
+ "file": "data/mock-test/math/advanced-math/set-2.json",
+ "subject": "Advanced Mathematics (Set 2, geometry)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 18,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "180°",
+   "source": "https://en.wikipedia.org/wiki/Triangle",
+   "quote": "the sum of angles of a triangle always equals a straight angle (180 degrees or pi radians)",
+   "verdict": "confirmed",
+   "note": "the article states the 180 degree sum in one sentence"
+  },
+  {
+   "q": 1,
+   "answer": "Hypotenuse",
+   "source": "https://en.wikipedia.org/wiki/Hypotenuse",
+   "quote": "Longest side of a right-angled triangle, the side opposite of the right angle",
+   "verdict": "confirmed",
+   "note": "the short description is word for word the stem"
+  },
+  {
+   "q": 2,
+   "answer": "Right-angled triangle",
+   "source": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+   "quote": "Relation between sides of a right triangle",
+   "verdict": "confirmed",
+   "note": "the relation is the theorem; the converse used here is the standard converse of the same relation"
+  },
+  {
+   "q": 3,
+   "answer": "6",
+   "source": "https://en.wikipedia.org/wiki/Hexagon",
+   "quote": "Shape with six sides",
+   "verdict": "confirmed",
+   "note": "the short description is the number of sides"
+  },
+  {
+   "q": 4,
+   "answer": "120°",
+   "source": "https://en.wikipedia.org/wiki/Hexagon",
+   "quote": "Its internal angle is one-third of a circle, equal to 120 degrees",
+   "verdict": "confirmed",
+   "note": "the internal angle of the regular hexagon is given as one-third of a circle"
+  },
+  {
+   "q": 5,
+   "answer": "90°",
+   "source": "https://en.wikipedia.org/wiki/Thales%27s_theorem",
+   "quote": "if AC is a diameter and B is a point on the diameter's circle, the angle ABC is a right angle",
+   "verdict": "confirmed",
+   "note": "the theorem is stated as a right angle at the circumference"
+  },
+  {
+   "q": 6,
+   "answer": "90°",
+   "source": "https://en.wikipedia.org/wiki/Angle",
+   "quote": "Complementary angles are angle pairs whose measures sum to a right angle (90 degrees)",
+   "verdict": "confirmed",
+   "note": "the article gives the 90 degree sum directly"
+  },
+  {
+   "q": 7,
+   "answer": "60°",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'triangle third angle': the Triangle article states the sum, which Q0 already uses; the subtraction step itself has no article"
+  },
+  {
+   "q": 8,
+   "answer": "Bisect each other at right angles",
+   "source": "https://en.wikipedia.org/wiki/Rhombus",
+   "quote": "a parallelogram in which the diagonals are perpendicular",
+   "verdict": "confirmed",
+   "note": "perpendicular diagonals are given; that they bisect follows from the rhombus being a parallelogram"
+  },
+  {
+   "q": 9,
+   "answer": "Infinite",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states that a circle has infinitely many radii"
+  },
+  {
+   "q": 10,
+   "answer": "Point of contact",
+   "source": "https://en.wikipedia.org/wiki/Tangent_lines_to_circles",
+   "quote": "the tangent line to a circle at a point P is perpendicular to the radius to that point",
+   "verdict": "confirmed",
+   "note": "the perpendicularity at the point of contact is stated"
+  },
+  {
+   "q": 11,
+   "answer": "Right-angled triangles only",
+   "source": "https://en.wikipedia.org/wiki/Pythagorean_theorem",
+   "quote": "Relation between sides of a right triangle",
+   "verdict": "confirmed",
+   "note": "the theorem applies to right triangles only, which is the relation it states"
+  },
+  {
+   "q": 12,
+   "answer": "12 cm",
+   "source": "https://en.wikipedia.org/wiki/Pythagorean_triple",
+   "quote": "(5, 12, 13)",
+   "verdict": "confirmed",
+   "note": "the triple (5, 12, 13) is listed in the table"
+  },
+  {
+   "q": 13,
+   "answer": "180°",
+   "source": "https://en.wikipedia.org/wiki/Cyclic_quadrilateral",
+   "quote": "opposite angles of a cyclic quadrilateral are supplementary",
+   "verdict": "confirmed",
+   "note": "the supplementary property is stated with the inscribed angle theorem"
+  },
+  {
+   "q": 14,
+   "answer": "2 : 1",
+   "source": "https://en.wikipedia.org/wiki/Centroid",
+   "quote": "The centroid divides each of the medians in the ratio 2:1",
+   "verdict": "confirmed",
+   "note": "the 2:1 ratio is stated word for word"
+  },
+  {
+   "q": 15,
+   "answer": "Proportional",
+   "source": "https://en.wikipedia.org/wiki/Similarity_(geometry)",
+   "quote": "they are similar if and only if the lengths of corresponding sides are proportional",
+   "verdict": "confirmed",
+   "note": "corresponding sides proportional is the definition used"
+  },
+  {
+   "q": 16,
+   "answer": "The two opposite interior angles",
+   "source": "https://en.wikipedia.org/wiki/Exterior_angle_theorem",
+   "quote": "the size of an exterior angle at a vertex of a triangle equals the sum of the sizes of the interior angles at the other two vertices",
+   "verdict": "confirmed",
+   "note": "the high school exterior angle theorem states the equality"
+  },
+  {
+   "q": 17,
+   "answer": "Diameter",
+   "source": "https://en.wikipedia.org/wiki/Chord_(geometry)",
+   "quote": "A chord that passes through the center of a circle is called a diameter and is the longest chord",
+   "verdict": "confirmed",
+   "note": "the diameter is named the longest chord"
+  },
+  {
+   "q": 18,
+   "answer": "Difference of radii",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Tangent circles has no line on internally touching circles and the centre distance"
+  },
+  {
+   "q": 19,
+   "answer": "20",
+   "source": "https://en.wikipedia.org/wiki/Combination",
+   "quote": "the number of k-combinations, denoted by C(n,k), is equal to the binomial coefficient",
+   "verdict": "confirmed",
+   "note": "the binomial coefficient is the count of k-combinations"
+  },
+  {
+   "q": 20,
+   "answer": "3√3 cm",
+   "source": "https://en.wikipedia.org/wiki/Equilateral_triangle",
+   "quote": "an equilateral triangle with a hypotenuse AC of 2 has an altitude AM of sqrt(3)",
+   "verdict": "confirmed",
+   "note": "the altitude of a side-2 equilateral triangle is sqrt(3), so side 6 gives 3 sqrt(3)"
+  },
+  {
+   "q": 21,
+   "answer": "60 cm²",
+   "source": "https://en.wikipedia.org/wiki/Parallelogram",
+   "quote": "area = bh (base x height)",
+   "verdict": "confirmed",
+   "note": "the infobox gives area = bh"
+  },
+  {
+   "q": 22,
+   "answer": "24 cm²",
+   "source": "https://en.wikipedia.org/wiki/Rhombus",
+   "quote": "K = p*q/2 (half the product of the diagonals)",
+   "verdict": "confirmed",
+   "note": "the infobox gives K = p*q/2"
+  },
+  {
+   "q": 23,
+   "answer": "180°",
+   "source": "https://en.wikipedia.org/wiki/Angle",
+   "quote": "Supplementary angles sum to a straight angle (180 degrees)",
+   "verdict": "confirmed",
+   "note": "the article gives the 180 degree sum directly"
+  },
+  {
+   "q": 24,
+   "answer": "Orthocentre",
+   "source": "https://en.wikipedia.org/wiki/Orthocenter",
+   "quote": "Intersection of triangle altitudes",
+   "verdict": "confirmed",
+   "note": "the short description is the intersection of the altitudes"
+  }
+ ],
+ "verification_note": "Computed rather than read: 3^2+4^2 = 25 = 5^2; (6-2)*180/6 = 120; 180-50-70 = 60; sqrt(13^2-5^2) = 12; C(6,3) = 20; (sqrt(3)/2)*6 = 5.196 = 3*sqrt(3); 10*6 = 60; 0.5*8*6 = 24. The remaining keys are definitions whose wording was checked against the article quoted.",
+ "corrected": [
+  {
+   "q": 0,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 180 degrees unchanged"
+  },
+  {
+   "q": 4,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 120 degrees unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 60 degrees unchanged"
+  },
+  {
+   "q": 8,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Proportional unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 24 cm2 unchanged"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Hypotenuse unchanged"
+  },
+  {
+   "q": 2,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Geometry file. Every key is correct and the numeric ones were computed: 3-4-5 gives a right triangle, the hexagon angle is 120 degrees, the 5-12-13 triangle leaves 12 cm, C(6,3) is 20, the height of a side-6 equilateral triangle is 3 sqrt(3), the parallelogram is 60 cm2 and the rhombus 24 cm2. The gate failed on 24 one-line explanations, which restated the definition; all 25 now show the reason and name the distractor that students actually pick (360 degrees for a quadrilateral, 48 cm2 for a rhombus area without the half). The spread was the worst in the run so far, A2 B13 C8 D2 with a run of 3; nine option swaps bring it to A7 B6 C6 D6 with a run of 1 and no key text changed. Sourcing is 22 of 25, the best of any batch, because every geometric fact here has an article."
+ },
+ "blind_full": {
+  "seed": 395,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

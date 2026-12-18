@@ -1,0 +1,102 @@
+{
+ "batch": 395,
+ "file": "data/mock-test/math/advanced-math/set-2.json",
+ "subject": "Advanced Mathematics (Set 2, geometry)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 24,
+  "single_source": 0,
+  "no_source_found": 3,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 24,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 9,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Geometry. All 25 keys are correct, and the numeric ones were computed rather than read: 3-4-5, 120 degrees for the hexagon, 60 degrees for the third angle, 12 cm for the 5-12-13 side, C(6,3) = 20, 3 sqrt(3) for the height, 60 cm2 and 24 cm2. All 25 explanations were one-line definitions and were rewritten. The spread was the worst of the run, A2 B13 C8 D2 with a run of 3, and nine option swaps bring it to A7 B6 C6 D6 with a run of 1, no key text changed. Sourcing is 22 of 25, the best of any batch."
+ },
+ "defects": [
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "25 explanations restated the definition with no reason and no contrast"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   7,
+   9,
+   18
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "rebalanced": [
+   0,
+   4,
+   7,
+   8,
+   15,
+   18,
+   22,
+   1,
+   2
+  ]
+ },
+ "language": {
+  "count": 0,
+  "wrong_glosses": [],
+  "note": "geometry glosses were already sound in both languages"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=2 B=13 C=8 D=2, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 395,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "worst_spread": "A2 B13 C8 D2 is the most lopsided file so far, with half the keys on B. Nine questions had to move, and the search over assignments was done in code rather than by hand",
+  "explanation_bar": "a geometry definition is not an explanation: the rewritten ones say why (medians meet at the centroid) and what the tempting wrong value is (48 cm2 forgets the half)",
+  "exact_quote": "Thales's theorem and the supplementary definition were quoted from the article text, not paraphrased, because a right angle at the circumference is exactly what the article says",
+  "unsourced": "three items have no article statement: the subtraction step for a third angle, the infinitely many radii, and the internal touching distance of two circles",
+  "duplicates": "0 across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 17,
+  "verbatim_quotes": 22,
+  "no_wikipedia_article": 3
+ },
+ "artifacts": [
+  "audit/verified-advanced-math-set-2.json",
+  "audit/ledger-advanced-math-set-2.json",
+  "audit/report-batch-395.md"
+ ]
+}

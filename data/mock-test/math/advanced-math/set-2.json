@@ -10,12 +10,12 @@
       },
       "options": [
         {
-          "en": "90°",
-          "as": "90°"
-        },
-        {
           "en": "180°",
           "as": "180°"
+        },
+        {
+          "en": "90°",
+          "as": "90°"
         },
         {
           "en": "270°",
@@ -26,10 +26,10 @@
           "as": "360°"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The sum of the interior angles of a triangle is 180°.",
-        "as": "ত্ৰিভুজৰ অন্তঃকোণসমূহৰ যোগফল 180°।"
+        "en": "Every triangle has interior angles that add up to a straight angle, 180°, while 360° is the sum for a quadrilateral and 90° is a single right angle.",
+        "as": "প্ৰতিটো ত্ৰিভুজৰ অন্তঃকোণসমূহৰ যোগফল এক সৰল কোণ, অৰ্থাৎ 180°; আনহাতে 360° চতুৰ্ভুজৰ যোগফল আৰু 90° এটা সমকোণহে।"
       }
     },
     {
@@ -47,18 +47,18 @@
           "as": "ভূমি"
         },
         {
-          "en": "Hypotenuse",
-          "as": "অতিভুজ"
-        },
-        {
           "en": "Median",
           "as": "মধ্যমা"
+        },
+        {
+          "en": "Hypotenuse",
+          "as": "অতিভুজ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "In a right-angled triangle, the side opposite the right angle is the hypotenuse.",
-        "as": "সমকোণী ত্ৰিভুজত সমকোণৰ বিপৰীত বাহুক কৰ্ণ (hypotenuse) বোলে।"
+        "en": "The side opposite the right angle is the hypotenuse, the longest side of a right triangle, while the altitude, base and median are other kinds of line.",
+        "as": "সমকোণৰ বিপৰীত বাহুক অতিভুজ (hypotenuse) বোলে, যি সমকোণী ত্ৰিভুজৰ আটাইতকৈ দীঘল বাহু; উচ্চতা, ভূমি আৰু মধ্যমা বেলেগ ধৰণৰ ৰেখা।"
       }
     },
     {
@@ -68,26 +68,26 @@
       },
       "options": [
         {
-          "en": "Equilateral triangle",
-          "as": "সমবাহু ত্ৰিভুজ"
+          "en": "Right-angled triangle",
+          "as": "সমকোণী ত্ৰিভুজ"
         },
         {
           "en": "Obtuse-angled triangle",
           "as": "স্থূলকোণী ত্ৰিভুজ"
         },
         {
-          "en": "Right-angled triangle",
-          "as": "সমকোণী ত্ৰিভুজ"
+          "en": "Equilateral triangle",
+          "as": "সমবাহু ত্ৰিভুজ"
         },
         {
           "en": "Isosceles triangle",
           "as": "সমদ্বিবাহু ত্ৰিভুজ"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "3² + 4² = 9 + 16 = 25 = 5², so by the converse of the Pythagoras theorem it is a right-angled triangle.",
-        "as": "3² + 4² = 9 + 16 = 25 = 5², গতিকে পাইথাগোৰাছ উপপাদ্যৰ বিপৰীতৰপৰা ই সমকোণী ত্ৰিভুজ।"
+        "en": "Here 3² + 4² = 25 = 5², and the converse of the Pythagoras theorem turns that equality into a right angle, so the triangle is right-angled.",
+        "as": "ইয়াত 3² + 4² = 25 = 5², আৰু পাইথাগোৰাছ উপপাদ্যৰ বিপৰীতৰ পৰা এই সমতাই সমকোণ সৃষ্টি কৰে, সেয়ে ত্ৰিভুজটো সমকোণী।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A regular hexagon has 6 sides.",
-        "as": "সুষম ষট্ভুজৰ 6 টা বাহু থাকে।"
+        "en": "A hexagon has 6 sides, as the name itself says (hexa means six), while 5 sides make a pentagon and 8 sides an octagon.",
+        "as": "ষট্ভুজৰ 6 টা বাহু থাকে, নামটোৱেই কয় (hexa অৰ্থাৎ ছয়); আনহাতে 5 বাহুৱে পঞ্চভুজ আৰু 8 বাহুৱে অষ্টভুজ বুজায়।"
       }
     },
     {
@@ -126,12 +126,12 @@
       },
       "options": [
         {
-          "en": "108°",
-          "as": "108°"
-        },
-        {
           "en": "120°",
           "as": "120°"
+        },
+        {
+          "en": "108°",
+          "as": "108°"
         },
         {
           "en": "135°",
@@ -142,10 +142,10 @@
           "as": "150°"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Each interior angle of a regular polygon = (n − 2) × 180°/n = (6 − 2) × 180°/6 = 120°.",
-        "as": "সুষম বহুভুজৰ প্ৰতিটো অন্তঃকোণ = (n − 2) × 180°/n = (6 − 2) × 180°/6 = 120°।"
+        "en": "Each interior angle of a regular polygon is (n - 2) × 180° / n, so a hexagon gives (6 - 2) × 180° / 6 = 120°, while 108° is the pentagon's angle.",
+        "as": "সুষম বহুভুজৰ প্ৰতিটো অন্তঃকোণ (n - 2) × 180° / n, সেয়ে ষট্ভুজৰ বাবে (6 - 2) × 180° / 6 = 120°; আনহাতে 108° পঞ্চভুজৰ কোণ।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The angle in a semicircle is a right angle (90°) by Thales' theorem.",
-        "as": "থেলিছৰ উপপাদ্য অনুসৰি অৰ্ধবৃত্তত অংকিত কোণ 90° (সমকোণ)।"
+        "en": "By Thales' theorem the angle in a semicircle is a right angle, 90°, because the diameter subtends it at the circumference.",
+        "as": "থেলিছৰ উপপাদ্য অনুসৰি অৰ্ধবৃত্তত অংকিত কোণ সমকোণ, অৰ্থাৎ 90°, কাৰণ ব্যাসে পৰিধিত সেই কোণ ধাৰণ কৰে বুলি জনা যায়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Two complementary angles add up to 90°.",
-        "as": "দুটা পৰিপূৰক কোণৰ যোগফল 90°।"
+        "en": "Complementary angles are the pair that completes a right angle, so they add to 90°, while 180° is the sum of supplementary angles.",
+        "as": "পৰিপূৰক কোণৰ যোৰে সমকোণ পূৰণ কৰে, সেয়ে যোগফল 90° হয়; আনহাতে 180° সম্পূৰক কোণৰ যোগফল বুলি জনা যায়।"
       }
     },
     {
@@ -217,22 +217,22 @@
           "as": "40°"
         },
         {
-          "en": "60°",
-          "as": "60°"
+          "en": "70°",
+          "as": "70°"
         },
         {
           "en": "80°",
           "as": "80°"
         },
         {
-          "en": "70°",
-          "as": "70°"
+          "en": "60°",
+          "as": "60°"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Third angle = 180° − 50° − 70° = 60°.",
-        "as": "তৃতীয় কোণ = 180° − 50° − 70° = 60°।"
+        "en": "The three angles of a triangle add to 180°, so the third angle is 180° - 50° - 70° = 60°, and 70° would only repeat a given angle.",
+        "as": "ত্ৰিভুজৰ তিনিওটা কোণৰ যোগফল 180°, সেয়ে তৃতীয় কোণ 180° - 50° - 70° = 60°; 70° ল'লে দিয়া কোণ এটাই পুনৰ আহিলহেঁতেন।"
       }
     },
     {
@@ -242,12 +242,12 @@
       },
       "options": [
         {
-          "en": "Are equal",
-          "as": "সমান"
-        },
-        {
           "en": "Bisect each other at right angles",
           "as": "ইজনে সিজনক সমকোণত সমদ্বিখণ্ডিত কৰে"
+        },
+        {
+          "en": "Are equal",
+          "as": "সমান"
         },
         {
           "en": "Are parallel",
@@ -258,10 +258,10 @@
           "as": "অসমান আৰু সমদ্বিখণ্ডিত নহয়"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The diagonals of a rhombus bisect each other at right angles.",
-        "as": "ৰম্বাছৰ কৰ্ণ দুডালে পৰস্পৰক সমকোণত দ্বিখণ্ডিত কৰে।"
+        "en": "The diagonals of a rhombus bisect each other at right angles, while they are equal only in a square, so 'are equal' is not true of every rhombus.",
+        "as": "ৰম্বাছৰ কৰ্ণ দুডালে পৰস্পৰক সমকোণত সমদ্বিখণ্ডিত কৰে; কৰ্ণ সমান হয় কেৱল বৰ্গত, সেয়ে 'সমান' প্ৰতিটো ৰম্বাছৰ বাবে সত্য নহয়।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "An infinite number of radii can be drawn in a circle.",
-        "as": "বৃত্তত অসীম সংখ্যক ব্যাসাৰ্ধ আঁকিব পাৰি।"
+        "en": "A radius is any segment from the centre to a point on the circle, and the circle has infinitely many points, so the number of radii is infinite.",
+        "as": "ব্যাসাৰ্ধ হৈছে কেন্দ্ৰৰ পৰা বৃত্তৰ এটা বিন্দুলৈ যোৱা ৰেখাখণ্ড, আৰু বৃত্তত অসীম সংখ্যক বিন্দু আছে, সেয়ে ব্যাসাৰ্ধৰ সংখ্যাও অসীম।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "A tangent is perpendicular to the radius at the point of contact.",
-        "as": "স্পৰ্শক স্পৰ্শবিন্দুত ব্যাসাৰ্ধৰ লম্ব।"
+        "en": "A tangent touches the circle at exactly one point, and there it is perpendicular to the radius drawn to that point of contact, not to the centre or a chord.",
+        "as": "স্পৰ্শকে বৃত্তক কেৱল এটা বিন্দুত স্পৰ্শ কৰে, আৰু সেই স্পৰ্শ বিন্দুলৈ টনা ব্যাসাৰ্ধৰ লম্ব হয়, কেন্দ্ৰ বা জ্যাৰ লম্ব নহয়।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The Pythagoras theorem applies only to right-angled triangles.",
-        "as": "পাইথাগোৰাছ উপপাদ্য কেৱল সমকোণী ত্ৰিভুজত প্ৰযোজ্য।"
+        "en": "The Pythagoras theorem relates the squares on the sides of a right-angled triangle, so it applies only there and not to equilateral or isosceles triangles.",
+        "as": "পাইথাগোৰাছ উপপাদ্যই সমকোণী ত্ৰিভুজৰ বাহুৰ বৰ্গৰ সম্পৰ্ক দিয়ে, সেয়ে ই কেৱল তাত প্ৰযোজ্য, সমবাহু বা সমদ্বিবাহু ত্ৰিভুজত নহয়।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Other side = √(13² − 5²) = √(169 − 25) = √144 = 12 cm.",
-        "as": "অন্য বাহু = √(13² − 5²) = √(169 − 25) = √144 = 12 ছে.মি.।"
+        "en": "The hypotenuse is the longest side, so the other side is √(13² - 5²) = √144 = 12 cm, while 8 cm would fail because 5² + 8² ≠ 13².",
+        "as": "অতিভুজ আটাইতকৈ দীঘল বাহু, সেয়ে অন্য বাহু √(13² - 5²) = √144 = 12 ছে.মি.; 8 ছে.মি. হ'লে 5² + 8² ≠ 13² হোৱাত নহ'হেঁতেন।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The sum of opposite angles of a cyclic quadrilateral is 180°.",
-        "as": "চক্ৰীয় চতুৰ্ভুজৰ বিপৰীত কোণসমূহৰ যোগফল 180°।"
+        "en": "In a cyclic quadrilateral the opposite angles are supplementary, so each pair adds to 180°, while 360° is the sum of all four angles together.",
+        "as": "চক্ৰীয় চতুৰ্ভুজত বিপৰীত কোণসমূহ সম্পূৰক, সেয়ে প্ৰতিটো যোৰৰ যোগফল 180°; আনহাতে 360° চাৰিওটা কোণৰ যোগফল হয়।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The centroid divides each median in the ratio 2 : 1.",
-        "as": "ভৰকেন্দ্ৰই প্ৰতিটো মধ্যমাক 2 : 1 অনুপাতত বিভক্ত কৰে।"
+        "en": "The centroid is where the medians meet, and it divides each median in the ratio 2 : 1 measured from the vertex, while 1 : 1 would be a midpoint.",
+        "as": "ভৰকেন্দ্ৰই মধ্যমাসমূহৰ ছেদবিন্দু, আৰু ই শীৰ্ষবিন্দুৰ পৰা প্ৰতিটো মধ্যমাক 2 : 1 অনুপাতত বিভক্ত কৰে; 1 : 1 হ'লে মধ্যবিন্দু হ'লহেঁতেন।"
       }
     },
     {
@@ -445,12 +445,12 @@
       },
       "options": [
         {
-          "en": "Equal",
-          "as": "সমান"
-        },
-        {
           "en": "Proportional",
           "as": "সমানুপাতিক"
+        },
+        {
+          "en": "Equal",
+          "as": "সমান"
         },
         {
           "en": "Perpendicular",
@@ -461,10 +461,10 @@
           "as": "সদায় সমান্তৰাল"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "In similar triangles, corresponding sides are proportional.",
-        "as": "সদৃশ ত্ৰিভুজত অনুৰূপ বাহুবোৰ সমানুপাতিক।"
+        "en": "Similar triangles have the same shape and equal angles, so their corresponding sides are in the same proportion, though not necessarily equal.",
+        "as": "সদৃশ ত্ৰিভুজৰ আকৃতি একে আৰু কোণসমূহ সমান, সেয়ে অনুৰূপ বাহুবোৰ একে অনুপাতত থাকে, অৱশ্যে সমান হ'ব লাগে নহয়।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "An exterior angle of a triangle equals the sum of the two opposite interior angles.",
-        "as": "ত্ৰিভুজৰ বাহ্যিক কোণ ইয়াৰ দুটা বিপৰীত অন্তঃকোণৰ যোগফলৰ সমান।"
+        "en": "An exterior angle of a triangle equals the sum of the two interior angles opposite to it, which follows from the 180° sum of the three angles.",
+        "as": "ত্ৰিভুজৰ বাহ্যিক কোণ ইয়াৰ বিপৰীত দুটা অন্তঃকোণৰ যোগফলৰ সমান, যি তিনিওটা কোণৰ 180° যোগফলৰ পৰাই আহে বুলি বুজিব পাৰি।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The longest chord of a circle is its diameter.",
-        "as": "বৃত্তৰ আটাইতকৈ দীঘল জ্যা হৈছে ব্যাস।"
+        "en": "A chord joins two points on the circle, and the one through the centre is the diameter, longer than any other chord, while the radius is not a chord at all.",
+        "as": "জ্যাই বৃত্তৰ দুটা বিন্দু সংযোগ কৰে, আৰু কেন্দ্ৰৰ মাজেৰে যোৱা জ্যাডাল ব্যাস, যি আন যিকোনো জ্যাতকৈ দীঘল; ব্যাসাৰ্ধ জ্যা নহয়।"
       }
     },
     {
@@ -536,22 +536,22 @@
           "as": "ব্যাসাৰ্ধৰ যোগফল"
         },
         {
-          "en": "Difference of radii",
-          "as": "ব্যাসাৰ্ধৰ পাৰ্থক্য"
+          "en": "Zero",
+          "as": "শূন্য"
         },
         {
           "en": "Product of radii",
           "as": "ব্যাসাৰ্ধৰ গুণফল"
         },
         {
-          "en": "Zero",
-          "as": "শূন্য"
+          "en": "Difference of radii",
+          "as": "ব্যাসাৰ্ধৰ পাৰ্থক্য"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "If two circles touch internally, the distance between their centres equals the difference of their radii.",
-        "as": "দুটা বৃত্ত অন্তঃস্পৰ্শী হ'লে তেওঁলোকৰ কেন্দ্ৰৰ দূৰত্ব ব্যাসাৰ্ধ দুটাৰ অন্তৰৰ সমান।"
+        "en": "When one circle touches another internally, the two centres and the touching point lie in a line, so the centre distance is the difference of the radii, not their sum.",
+        "as": "এটা বৃত্তে আনটোৰ ভিতৰৰ পৰা স্পৰ্শ কৰিলে কেন্দ্ৰ দুটা আৰু স্পৰ্শবিন্দু এডাল ৰেখাত থাকে, সেয়ে কেন্দ্ৰৰ দূৰত্ব ব্যাসাৰ্ধৰ অন্তৰ, যোগফল নহয়।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Number of triangles = ⁶C₃ = 6!/(3! × 3!) = 20.",
-        "as": "ত্ৰিভুজৰ সংখ্যা = ⁶C₃ = 6!/(3! × 3!) = 20।"
+        "en": "A triangle needs 3 of the 6 points and the order does not matter, so the count is ⁶C₃ = 20, while 15 would be the number of chords from 6 points.",
+        "as": "ত্ৰিভুজৰ বাবে 6 টা বিন্দুৰ পৰা 3 টা লাগে, আৰু ক্ৰম গুৰুত্বপূৰ্ণ নহয়, সেয়ে ⁶C₃ = 20; 15 হ'লে 6 টা বিন্দুৰ পৰা পোৱা জ্যাৰ সংখ্যা হ'লহেঁতেন।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Height of an equilateral triangle = (√3/2) × side = (√3/2) × 6 = 3√3 cm.",
-        "as": "সমবাহু ত্ৰিভুজৰ উচ্চতা = (√3/2) × বাহু = (√3/2) × 6 = 3√3 ছে.মি.।"
+        "en": "The height bisects the base into 3 cm and 3 cm, so h = √(6² - 3²) = √27 = 3√3 cm, which is the same as (√3/2) × 6.",
+        "as": "উচ্চতাই ভূমিক 3 ছে.মি. আৰু 3 ছে.মি. হিচাপে সমদ্বিখণ্ডিত কৰে, সেয়ে h = √(6² - 3²) = √27 = 3√3 ছে.মি., অৰ্থাৎ (√3/2) × 6।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Area of a parallelogram = base × height = 10 × 6 = 60 cm².",
-        "as": "সামান্তৰিকৰ কালি = ভূমি × উচ্চতা = 10 × 6 = 60 ছে.মি.²।"
+        "en": "The area of a parallelogram is base × height, so 10 × 6 = 60 cm², while 30 cm² would be the triangle with the same base and height.",
+        "as": "সামান্তৰিকৰ কালি ভূমি × উচ্চতা, সেয়ে 10 × 6 = 60 ছে.মি.²; আনহাতে 30 ছে.মি.² একে ভূমি আৰু উচ্চতাৰ ত্ৰিভুজৰ কালি হয়।"
       }
     },
     {
@@ -652,22 +652,22 @@
           "as": "48 ছেমি²"
         },
         {
-          "en": "24 cm²",
-          "as": "24 ছেমি²"
+          "en": "36 cm²",
+          "as": "36 ছেমি²"
         },
         {
           "en": "14 cm²",
           "as": "14 ছেমি²"
         },
         {
-          "en": "36 cm²",
-          "as": "36 ছেমি²"
+          "en": "24 cm²",
+          "as": "24 ছেমি²"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Area of a rhombus = ½ × d₁ × d₂ = ½ × 8 × 6 = 24 cm².",
-        "as": "ৰম্বাছৰ কালি = ½ × d₁ × d₂ = ½ × 8 × 6 = 24 ছে.মি.²।"
+        "en": "The area of a rhombus is half the product of its diagonals, so ½ × 8 × 6 = 24 cm², while 48 cm² simply forgets the half.",
+        "as": "ৰম্বাছৰ কালি কৰ্ণ দুটাৰ গুণফলৰ আধা, সেয়ে ½ × 8 × 6 = 24 ছে.মি.²; আনহাতে 48 ছে.মি.² ল'লে আধা কৰিবলৈ পাহৰি যায়।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Two supplementary angles add up to 180°.",
-        "as": "দুটা সম্পূৰক কোণৰ যোগফল 180°।"
+        "en": "Supplementary angles complete a straight angle, so they add to 180°, while 90° is the sum of complementary angles and 360° a full turn.",
+        "as": "সম্পূৰক কোণে সৰল কোণ পূৰণ কৰে, সেয়ে যোগফল 180°; আনহাতে 90° পৰিপূৰক কোণৰ যোগফল আৰু 360° সম্পূৰ্ণ ঘূৰণ।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The point of intersection of the altitudes of a triangle is called the orthocentre.",
-        "as": "ত্ৰিভুজৰ উচ্চতাসমূহৰ ছেদবিন্দুক লম্বকেন্দ্ৰ (orthocentre) বোলে।"
+        "en": "The altitudes of a triangle meet at the orthocentre, while the medians meet at the centroid and the perpendicular bisectors at the circumcentre.",
+        "as": "ত্ৰিভুজৰ উচ্চতাসমূহ লম্বকেন্দ্ৰত মিলে, আনহাতে মধ্যমাসমূহ কেন্দ্ৰকত আৰু লম্ব সমদ্বিখণ্ডকসমূহ পৰিবৃত্ত কেন্দ্ৰত মিলে।"
       }
     }
   ]
