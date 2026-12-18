@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 361 (batches 1 to 361) |
+| Audited with a ledger | 362 (batches 1 to 362) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 121 files, 3,025 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,691 |
+| Left | 120 files, 3,000 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,716 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,398 |
-| Explanations improved | 11,548 |
+| Structural fixes (answer text did not match its option) | 3,399 |
+| Explanations improved | 11,573 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-9.json` (batch 362) |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-10.json` (batch 363) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,24 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 362, "the brain of the computer" is not on the CPU page
+
+`computer/comp-fundamentals/set-9.json`: no wrong key, no unsourced answer, one premise moved.
+
+- "Brain of the computer" is the classic popular label and the CPU page never says it (rule 11). The page's
+  Operation section does: "The fundamental operation of most CPUs ... is to execute a sequence of stored
+  instructions that is called a program." The stem now asks that, CPU still keyed.
+- Shift + Delete is not on Delete key or Table of keyboard shortcuts. It is on Trash (computing): "It is
+  possible to bypass the Recycle Bin and directly delete a file by holding the SHIFT key". Also note that
+  "Recycle Bin (computing)" is a 404 - the article is Trash (computing), and Recycle Bin (Windows) redirects
+  there. That same page defines the trash as "temporary storage for files ... not yet permanently erased".
+- Cache "between the CPU and main memory" is a paraphrase: the page says "located closer to a processor core"
+  and "copies of the data from frequently used main memory locations". Record such paraphrases in the verified
+  file rather than pretending the words are there.
+
+Twelve Assamese option sets were pure ASCII (acronyms, digits, product names, key combos, Windows shell
+objects). Positions arrived A6 B8 C5 D6 - off target - so seed 2 rebalanced to A7 B6 C6 D6.
 
 ### Batch 361, "fastest" is a superlative with a date on it
 

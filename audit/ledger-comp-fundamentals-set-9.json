@@ -1,0 +1,159 @@
+{
+ "batch": 362,
+ "file": "data/mock-test/computer/comp-fundamentals/set-9.json",
+ "subject": "Computer Fundamentals (Set 9)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 25,
+  "language_fixes": 12,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No key was wrong and no fact was unsourced. One premise moved: 'the brain of the computer' is a popular label that the CPU page never uses (rule 11), so the stem now asks which component executes the stored instructions of a program, which the CPU Operation section states. Twelve questions had Assamese options in pure ASCII (RAM/CPU, digits, product names, Ctrl combinations, Windows shell objects) and now carry glosses. Positions arrived A6 B8 C5 D6 with run 1 - legal, off target - and were rebalanced to A7 B6 C6 D6 with seed 2."
+ },
+ "defects": [
+  {
+   "q": 1,
+   "type": "unsourced_claim",
+   "detail": "'brain of the computer' is not on the CPU page"
+  },
+  {
+   "q": 1,
+   "type": "language",
+   "detail": "RAM/CPU bare acronyms"
+  },
+  {
+   "q": 7,
+   "type": "language",
+   "detail": "digit options had no Assamese text"
+  },
+  {
+   "q": 8,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 9,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 10,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 11,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 17,
+   "type": "language",
+   "detail": "USB/HDMI bare acronyms"
+  },
+  {
+   "q": 18,
+   "type": "language",
+   "detail": "Ctrl combos without gloss"
+  },
+  {
+   "q": 19,
+   "type": "language",
+   "detail": "Ctrl combos without gloss"
+  },
+  {
+   "q": 20,
+   "type": "language",
+   "detail": "key combos without gloss"
+  },
+  {
+   "q": 21,
+   "type": "language",
+   "detail": "key combos without gloss"
+  },
+  {
+   "q": 22,
+   "type": "language",
+   "detail": "shell object names untranslated"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   1
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   1
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   1,
+   7,
+   8,
+   9,
+   10,
+   11,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=8 C=5 D=6, longest run 1 (gate PASS, off target)",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 362,
+  "picked": [
+   7,
+   11,
+   16,
+   19,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 22,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-9.json",
+  "audit/ledger-comp-fundamentals-set-9.json",
+  "audit/report-batch-362.md"
+ ]
+}

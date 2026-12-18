@@ -28,23 +28,23 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The motherboard is also called the system board because it connects all main components of a computer.",
-        "as": "মাদাৰব’ৰ্ডক চিষ্টেম ব’ৰ্ডও কোৱা হয়, কাৰণ ই কম্পিউটাৰৰ সকলো মূল অংশ সংযুক্ত কৰে।"
+        "en": "A motherboard, also known as a mainboard, system board or logic board, is the main printed circuit board in general-purpose computers.",
+        "as": "মাদাৰব'ৰ্ডক মেইনব'ৰ্ড, চিষ্টেম ব'ৰ্ড বা লজিক ব'ৰ্ড বুলিও কোৱা হয়; ই সাধাৰণ কম্পিউটাৰৰ মূল প্ৰিন্টেড চাৰ্কিট ব'ৰ্ড।"
       }
     },
     {
       "q": {
-        "en": "Which device is known as the brain of the computer?",
-        "as": "কোন সঁজুলিক কম্পিউটাৰৰ মগজু বুলি কোৱা হয়?"
+        "en": "Which component executes the stored instructions of a program?",
+        "as": "কোন অংশই প্ৰগ্ৰামৰ সংৰক্ষিত নিৰ্দেশনা কাৰ্যকৰী কৰে?"
       },
       "options": [
         {
           "en": "RAM",
-          "as": "RAM"
+          "as": "RAM (ৰেন্ডম এক্সেছ মেমেৰী)"
         },
         {
           "en": "CPU",
-          "as": "CPU"
+          "as": "CPU (চেণ্ট্ৰেল প্ৰচেছিং ইউনিট)"
         },
         {
           "en": "Hard disk",
@@ -57,8 +57,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The CPU is called the brain of the computer because it processes all instructions and data.",
-        "as": "CPU ক কম্পিউটাৰৰ মগজু কোৱা হয়, কাৰণ ই সকলো নিৰ্দেশনা আৰু তথ্য প্ৰক্ৰিয়া কৰে।"
+        "en": "The fundamental operation of most CPUs is to execute a sequence of stored instructions that is called a program.",
+        "as": "বেছিভাগ CPU ৰ মূল কাম হৈছে সংৰক্ষিত নিৰ্দেশনাৰ এটা ক্ৰম কাৰ্যকৰী কৰা, যাক কম্পিউটাৰ প্ৰগ্ৰাম বোলা হয়।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "GPU stands for Graphics Processing Unit, used mainly for rendering images and video.",
-        "as": "GPU ৰ সম্পূৰ্ণ ৰূপ Graphics Processing Unit, যি মূলতঃ ছবি আৰু ভিডিঅ’ ৰেণ্ডাৰ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "A graphics processing unit is a specialised electronic circuit designed for digital image processing and to accelerate computer graphics.",
+        "as": "গ্ৰাফিক্স প্ৰচেছিং ইউনিট এটা বিশেষ ইলেক্ট্ৰনিক বৰ্তনী, যি ডিজিটেল ছবি প্ৰক্ৰিয়াকৰণ আৰু কম্পিউটাৰ গ্ৰাফিক্স দ্ৰুত কৰিবলৈ তৈয়াৰ কৰা।"
       }
     },
     {
@@ -101,22 +101,22 @@
           "as": "অস্থিৰ নহয়"
         },
         {
-          "en": "Volatile",
-          "as": "অস্থিৰ"
+          "en": "Read-only",
+          "as": "কেৱল পঢ়িব পৰা"
         },
         {
           "en": "Permanent",
           "as": "স্থায়ী"
         },
         {
-          "en": "Read-only",
-          "as": "কেৱল পঢ়িব পৰা"
+          "en": "Volatile",
+          "as": "অস্থিৰ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "RAM is volatile memory, so its contents are lost when the power is switched off.",
-        "as": "RAM অস্থিৰ স্মৃতি, গতিকে বিদ্যুৎ বন্ধ হ'লে ইয়াৰ তথ্য নোহোৱা হয়।"
+        "en": "RAM is volatile memory, so its contents are lost when the power is switched off, unlike the contents of ROM.",
+        "as": "RAM অস্থিৰ স্মৃতি, সেয়ে পাৱাৰ বন্ধ কৰাৰ লগে লগে ইয়াৰ তথ্য হেৰাই যায়, আনহাতে ROM ৰ তথ্য অপৰিৱৰ্তনশীল।"
       }
     },
     {
@@ -126,8 +126,8 @@
       },
       "options": [
         {
-          "en": "Inside the hard disk",
-          "as": "হাৰ্ড ডিস্কৰ ভিতৰত"
+          "en": "Between the CPU and main memory",
+          "as": "CPU আৰু মূল স্মৃতিৰ মাজত"
         },
         {
           "en": "Inside the monitor",
@@ -138,14 +138,14 @@
           "as": "কীব’ৰ্ডত"
         },
         {
-          "en": "Between the CPU and main memory",
-          "as": "CPU আৰু মূল স্মৃতিৰ মাজত"
+          "en": "Inside the hard disk",
+          "as": "হাৰ্ড ডিস্কৰ ভিতৰত"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Cache memory is placed between the CPU and main memory to provide faster access to frequently used data.",
-        "as": "কেশ্ব স্মৃতি CPU আৰু মূল স্মৃতিৰ মাজত থাকে, যাতে সঘনাই ব্যৱহৃত তথ্য দ্ৰুতভাৱে পাব পাৰি।"
+        "en": "A cache is a smaller, faster memory located closer to a processor core, storing copies of data from frequently used main memory locations.",
+        "as": "কেশ্ব এটা সৰু, দ্ৰুততৰ স্মৃতি, যি প্ৰচেছৰ ক'ৰৰ ওচৰত থাকে আৰু সঘনাই ব্যৱহৃত মূল স্মৃতিৰ তথ্যৰ কপি ৰাখে।"
       }
     },
     {
@@ -155,12 +155,12 @@
       },
       "options": [
         {
-          "en": "8 bits",
-          "as": "8 বিট"
-        },
-        {
           "en": "16 bits",
           "as": "16 বিট"
+        },
+        {
+          "en": "8 bits",
+          "as": "8 বিট"
         },
         {
           "en": "4 bits",
@@ -171,10 +171,10 @@
           "as": "32 বিট"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "One byte is made up of 8 bits.",
-        "as": "এক বাইট 8 টা বিটেৰে গঠিত।"
+        "en": "The modern de facto standard of eight bits per byte is documented in ISO/IEC 2382-1:1993, so one byte is 8 bits.",
+        "as": "এটা বাইটত আঠ বিট থকা আধুনিক প্ৰচলিত মান ISO/IEC 2382-1:1993 ত লিখিত আছে, সেয়ে 1 বাইট 8 বিটৰ সমান ধৰা হয়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The binary number system uses only two digits, 0 and 1.",
-        "as": "বাইনেৰী সংখ্যা পদ্ধতিয়ে কেৱল দুটা অংক, 0 আৰু 1 ব্যৱহাৰ কৰে।"
+        "en": "A binary number is expressed in the base-2 numeral system, which uses only two symbols, 0 and 1, for every value.",
+        "as": "বাইনেৰী সংখ্যা base-2 পদ্ধতিত প্ৰকাশ কৰা হয়, যি প্ৰতিটো মানৰ বাবে কেৱল 0 আৰু 1 এই দুটা চিহ্ন ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -214,25 +214,25 @@
       "options": [
         {
           "en": "2",
-          "as": "2"
+          "as": "2 (দুই)"
         },
         {
           "en": "8",
-          "as": "8"
+          "as": "8 (আঠ)"
         },
         {
           "en": "10",
-          "as": "10"
+          "as": "10 (দহ)"
         },
         {
           "en": "16",
-          "as": "16"
+          "as": "16 (ষোল্ল)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "The hexadecimal number system has base 16 and uses digits 0 to 9 and letters A to F.",
-        "as": "হেক্সাডেচিমেল সংখ্যা পদ্ধতিৰ ভিত্তি 16; ই 0ৰ পৰা 9 লৈকে অংক আৰু Aৰ পৰা F লৈকে আখৰ ব্যৱহাৰ কৰে।"
+        "en": "Hexadecimal is a positional numeral system that represents values as base 16, with digits 0 to 9 and letters A to F.",
+        "as": "হেক্সাডেচিমেল এটা স্থানীয় সংখ্যা পদ্ধতি, যি 16 ভিত্তিত মান প্ৰকাশ কৰে, 0 ৰ পৰা 9 আৰু A ৰ পৰা F লৈকে চিহ্ন ব্যৱহাৰ কৰি।"
       }
     },
     {
@@ -242,26 +242,26 @@
       },
       "options": [
         {
-          "en": "MS Word",
-          "as": "MS Word"
-        },
-        {
           "en": "Operating system",
           "as": "অপাৰেটিং চিষ্টেম"
         },
         {
+          "en": "MS Word",
+          "as": "এম এছ ৱৰ্ড"
+        },
+        {
           "en": "Google Chrome",
-          "as": "Google Chrome"
+          "as": "গুগল ক্ৰোম"
         },
         {
           "en": "VLC player",
           "as": "VLC প্লেয়াৰ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "An operating system manages hardware and provides a platform for other software to run.",
-        "as": "অপাৰেটিং চিষ্টেমে হাৰ্ডৱেৰ পৰিচালনা কৰে আৰু অন্য ছফ্টৱেৰ চলাৰ বাবে প্লেটফৰ্ম প্ৰদান কৰে।"
+        "en": "An operating system is system software that manages computer hardware and software resources and provides services for computer programs.",
+        "as": "অপাৰেটিং চিষ্টেম এনে চিষ্টেম ছফ্টৱেৰ, যি হাৰ্ডৱেৰ আৰু ছফ্টৱেৰ সম্পদ পৰিচালনা কৰি অন্য প্ৰগ্ৰামক সেৱা দিয়ে।"
       }
     },
     {
@@ -272,25 +272,25 @@
       "options": [
         {
           "en": "Windows",
-          "as": "Windows"
-        },
-        {
-          "en": "Linux",
-          "as": "Linux"
+          "as": "Windows (উইণ্ড'জ)"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
+        },
+        {
+          "en": "Linux",
+          "as": "Linux (লিনাক্স)"
         },
         {
           "en": "BIOS",
-          "as": "BIOS"
+          "as": "BIOS (বায়ছ)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "MS Word is application software designed for creating and editing documents.",
-        "as": "MS Word এপ্লিকেশ্যন ছফ্টৱেৰ, যি নথি সৃষ্টি আৰু সম্পাদনাৰ বাবে তৈয়াৰ কৰা হৈছে।"
+        "en": "Application software is software intended for end-user use, and it includes programs such as word processors like MS Word.",
+        "as": "এপ্লিকেচন ছফ্টৱেৰ শেষ ব্যৱহাৰকাৰীৰ বাবে তৈয়াৰী ছফ্টৱেৰ, য'ত MS Word ৰ দৰে শব্দ প্ৰচেছৰ আদি প্ৰগ্ৰাম থাকে।"
       }
     },
     {
@@ -300,26 +300,26 @@
       },
       "options": [
         {
-          "en": "Windows",
-          "as": "Windows"
+          "en": "Photoshop",
+          "as": "ফটোশ্বপ"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
-          "en": "Photoshop",
-          "as": "Photoshop"
+          "en": "Windows",
+          "as": "Windows (উইণ্ড'জ)"
         },
         {
           "en": "Chrome",
-          "as": "Chrome"
+          "as": "Chrome (ক্ৰোম)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Windows is an operating system, while the others are application software.",
-        "as": "Windows এটা অপাৰেটিং চিষ্টেম, আনবোৰ এপ্লিকেশ্যন ছফ্টৱেৰ।"
+        "en": "Microsoft Windows is an operating system, while MS Word, Photoshop and Chrome are application software.",
+        "as": "মাইক্ৰছফ্ট উইণ্ড'জ এটা অপাৰেটিং চিষ্টেম, আনহাতে MS Word, ফটোশ্বপ আৰু ক্ৰোম এপ্লিকেচন ছফ্টৱেৰ, অপাৰেটিং চিষ্টেম নহয়।"
       }
     },
     {
@@ -330,25 +330,25 @@
       "options": [
         {
           "en": "Windows",
-          "as": "Windows"
-        },
-        {
-          "en": "macOS",
-          "as": "macOS"
-        },
-        {
-          "en": "Linux",
-          "as": "Linux"
+          "as": "Windows (উইণ্ড'জ)"
         },
         {
           "en": "Android",
-          "as": "Android"
+          "as": "Android (এণ্ড্ৰয়ড)"
+        },
+        {
+          "en": "Linux",
+          "as": "Linux (লিনাক্স)"
+        },
+        {
+          "en": "macOS",
+          "as": "macOS (মেকঅ'এছ)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "macOS is the operating system developed by Apple for its Mac computers.",
-        "as": "macOS হৈছে Apple-এ ইয়াৰ Mac কম্পিউটাৰৰ বাবে বিকশিত কৰা অপাৰেটিং চিষ্টেম।"
+        "en": "macOS is the Unix-like operating system marketed and developed by Apple since 2001 for its line of Mac computers.",
+        "as": "macOS এটা Unix-সদৃশ অপাৰেটিং চিষ্টেম, যি Apple এ 2001 ৰ পৰা নিজৰ Mac কম্পিউটাৰৰ বাবে বিকশিত আৰু বিতৰণ কৰে।"
       }
     },
     {
@@ -358,8 +358,8 @@
       },
       "options": [
         {
-          "en": "Machine language into high-level language",
-          "as": "মেচিন ভাষাক উচ্চ-স্তৰৰ ভাষালৈ"
+          "en": "High-level language into machine language",
+          "as": "উচ্চ-স্তৰৰ ভাষাক মেচিন ভাষালৈ"
         },
         {
           "en": "High-level language into assembly language",
@@ -370,14 +370,14 @@
           "as": "এছেম্বলি ভাষাক উচ্চ-স্তৰৰ ভাষালৈ"
         },
         {
-          "en": "High-level language into machine language",
-          "as": "উচ্চ-স্তৰৰ ভাষাক মেচিন ভাষালৈ"
+          "en": "Machine language into high-level language",
+          "as": "মেচিন ভাষাক উচ্চ-স্তৰৰ ভাষালৈ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "A compiler translates the entire high-level language program into machine language at once.",
-        "as": "কম্পাইলাৰে সমগ্ৰ উচ্চ-স্তৰৰ ভাষাৰ প্ৰগ্ৰাম একে সময়তে মেচিন ভাষালৈ অনুবাদ কৰে।"
+        "en": "A compiler translates source code from a high-level programming language into a low-level language such as machine code.",
+        "as": "ক'ম্পাইলাৰে উচ্চস্তৰ প্ৰগ্ৰামিং ভাষাৰ ছ'ৰ্ছ ক'ডক মেচিন ক'ডৰ দৰে নিম্নস্তৰ ভাষালৈ অনুবাদ কৰি চলাব পৰা প্ৰগ্ৰাম বনায়।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Assembly language is a low-level language that uses mnemonics instead of binary codes.",
-        "as": "এছেম্বলি ভাষা নিম্ন-স্তৰৰ ভাষা, যি বাইনেৰী কোডৰ সলনি স্মৃতিসহায়ক চিহ্ন ব্যৱহাৰ কৰে।"
+        "en": "Assembly language is a low-level programming language with a strong correspondence between its instructions and machine code.",
+        "as": "এছেম্বলি ভাষা এটা নিম্নস্তৰ প্ৰগ্ৰামিং ভাষা, যাৰ নিৰ্দেশনা আৰু মেচিন ক'ডৰ মাজত পোনপটীয়া সম্পৰ্ক থাকে।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "An algorithm is a finite step-by-step procedure used to solve a problem.",
-        "as": "এলগৰিদম হৈছে সমস্যা সমাধানৰ বাবে সীমিত ধাপে ধাপে পদ্ধতি।"
+        "en": "An algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems.",
+        "as": "এলগৰিদম হৈছে গাণিতিকভাৱে কঠোৰ নিৰ্দেশনাৰ সীমিত ক্ৰম, যি সাধাৰণতে নিৰ্দিষ্ট শ্ৰেণীৰ সমস্যা সমাধানত ব্যৱহৃত।"
       }
     },
     {
@@ -445,8 +445,8 @@
       },
       "options": [
         {
-          "en": "Flowchart",
-          "as": "ফ্ল’চাৰ্ট"
+          "en": "Compiler",
+          "as": "কম্পাইলাৰ"
         },
         {
           "en": "Algorithm",
@@ -457,14 +457,14 @@
           "as": "প্ৰগ্ৰাম"
         },
         {
-          "en": "Compiler",
-          "as": "কম্পাইলাৰ"
+          "en": "Flowchart",
+          "as": "ফ্ল’চাৰ্ট"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A flowchart uses standard symbols to represent the steps of an algorithm graphically.",
-        "as": "ফ্ল’চাৰ্টে মানক চিহ্ন ব্যৱহাৰ কৰি এলগৰিদমৰ ধাপসমূহ graphical ৰূপত দেখুৱায়।"
+        "en": "A flowchart is a diagrammatic representation of an algorithm, showing the steps as boxes connected by arrows.",
+        "as": "ফ্ল'চাৰ্ট এলগৰিদমৰ চিত্ৰগত ৰূপ, যি ধাপবোৰ বিভিন্ন বাকচ হিচাপে দেখুৱাই তীৰৰে সংযোগ কৰি ক্ৰমটো দেখুৱায়।"
       }
     },
     {
@@ -474,8 +474,8 @@
       },
       "options": [
         {
-          "en": "High Definition Media Interface",
-          "as": "হাই ডেফিনিশ্যন মিডিয়া ইন্টাৰফেচ"
+          "en": "High Definition Multimedia Interface",
+          "as": "হাই ডেফিনিশ্যন মাল্টিমিডিয়া ইন্টাৰফেচ"
         },
         {
           "en": "High Digital Multimedia Interface",
@@ -486,14 +486,14 @@
           "as": "হাই ডেফিনিশ্যন মাল্টি ইন্টাৰফেচ"
         },
         {
-          "en": "High Definition Multimedia Interface",
-          "as": "হাই ডেফিনিশ্যন মাল্টিমিডিয়া ইন্টাৰফেচ"
+          "en": "High Definition Media Interface",
+          "as": "হাই ডেফিনিশ্যন মিডিয়া ইন্টাৰফেচ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "HDMI stands for High Definition Multimedia Interface, used to transmit audio and video.",
-        "as": "HDMI ৰ সম্পূৰ্ণ ৰূপ High Definition Multimedia Interface, যি অডিঅ’ আৰু ভিডিঅ’ প্ৰেৰণ কৰে।"
+        "en": "HDMI stands for High-Definition Multimedia Interface, a digital interface used to transmit high-quality video and audio signals.",
+        "as": "HDMI অৰ্থাৎ হাই-ডেফিনিশ্যন মাল্টিমিডিয়া ইন্টাৰফেচ, উচ্চমানৰ ভিডিঅ' আৰু অডিঅ' সংকেত প্ৰেৰণৰ ডিজিটেল ইন্টাৰফেচ।"
       }
     },
     {
@@ -504,11 +504,11 @@
       "options": [
         {
           "en": "USB",
-          "as": "USB"
+          "as": "USB (ইউ এছ বি)"
         },
         {
           "en": "HDMI",
-          "as": "HDMI"
+          "as": "HDMI (এইচ ডি এম আই)"
         },
         {
           "en": "Ethernet",
@@ -521,8 +521,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "HDMI is commonly used to connect a monitor or display to a computer.",
-        "as": "মনিটৰ বা ডিস্প্লে কম্পিউটাৰৰ সৈতে সংযোগ কৰিবলৈ HDMI সাধাৰণতে ব্যৱহৃত হয়।"
+        "en": "A monitor is typically connected to its host computer via DisplayPort, HDMI, USB-C, DVI or VGA, the monitor page says.",
+        "as": "মনিটৰ সাধাৰণতে DisplayPort, HDMI, USB-C, DVI বা VGA ৰ জৰিয়তে হোষ্ট কম্পিউটাৰত সংযোগ কৰা হয়, HDMI ইয়াৰ এটা।"
       }
     },
     {
@@ -532,26 +532,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "en": "Ctrl + X",
+          "as": "Ctrl + X (কাট)"
         },
         {
           "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "as": "Ctrl + V (পেষ্ট)"
         },
         {
-          "en": "Ctrl + X",
-          "as": "Ctrl + X"
+          "en": "Ctrl + C",
+          "as": "Ctrl + C (কপি)"
         },
         {
           "en": "Ctrl + Z",
-          "as": "Ctrl + Z"
+          "as": "Ctrl + Z (আনডু)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Ctrl + C is used to copy the selected content to the clipboard.",
-        "as": "Ctrl + C ব্যৱহাৰ কৰি বাছনি কৰা সমল ক্লিপব’ৰ্ডলৈ কপি কৰা হয়।"
+        "en": "The Control key table lists Ctrl + C with the action Copy, so the shortcut copies the selected text.",
+        "as": "Control key তালিকাত Ctrl + C ৰ কাষত Copy কৰ্ম দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বাছনি কৰা লিখা কপি কৰে।"
       }
     },
     {
@@ -562,25 +562,25 @@
       "options": [
         {
           "en": "Ctrl + C",
-          "as": "Ctrl + C"
-        },
-        {
-          "en": "Ctrl + V",
-          "as": "Ctrl + V"
-        },
-        {
-          "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "as": "Ctrl + C (কপি)"
         },
         {
           "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "as": "Ctrl + P (প্ৰিণ্ট)"
+        },
+        {
+          "en": "Ctrl + S",
+          "as": "Ctrl + S (চেভ)"
+        },
+        {
+          "en": "Ctrl + V",
+          "as": "Ctrl + V (পেষ্ট)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Ctrl + V is used to paste the content available in the clipboard.",
-        "as": "Ctrl + V ব্যৱহাৰ কৰি ক্লিপব’ৰ্ডত থকা সমল পেষ্ট কৰা হয়।"
+        "en": "The same table lists Ctrl + V with the action Paste, so the shortcut pastes what is on the clipboard.",
+        "as": "একেই তালিকাত Ctrl + V ৰ কাষত Paste কৰ্ম দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে ক্লিপবৰ্ডত থকা সমল পেষ্ট কৰে।"
       }
     },
     {
@@ -590,26 +590,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + Tab",
-          "as": "Ctrl + Tab"
+          "en": "Alt + Tab",
+          "as": "Alt + Tab (সলনি)"
         },
         {
           "en": "Shift + Tab",
-          "as": "Shift + Tab"
+          "as": "Shift + Tab (টেব)"
         },
         {
           "en": "Alt + F4",
-          "as": "Alt + F4"
+          "as": "Alt + F4 (বন্ধ)"
         },
         {
-          "en": "Alt + Tab",
-          "as": "Alt + Tab"
+          "en": "Ctrl + Tab",
+          "as": "Ctrl + Tab (টেব)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Alt + Tab is used to switch between currently open windows or applications.",
-        "as": "Alt + Tab ব্যৱহাৰ কৰি বৰ্তমান খোলা উইণ্ড’ বা এপ্লিকেশ্যনৰ মাজত সলনি কৰা হয়।"
+        "en": "Alt+Tab is the keyboard shortcut that switches between application-level windows without using the mouse.",
+        "as": "Alt+Tab এনে এটা কীব'ৰ্ড শ্বৰ্টকাট, যি মাউছ ব্যৱহাৰ নকৰাকৈ এপ্লিকেচন উইণ্ড'ৰ মাজত সলনি কৰিবলৈ দিয়ে, Windows 1.0 ৰ পৰা।"
       }
     },
     {
@@ -620,25 +620,25 @@
       "options": [
         {
           "en": "Ctrl + Delete",
-          "as": "Ctrl + Delete"
-        },
-        {
-          "en": "Alt + Delete",
-          "as": "Alt + Delete"
+          "as": "Ctrl + Delete (মচা)"
         },
         {
           "en": "Shift + Delete",
-          "as": "Shift + Delete"
+          "as": "Shift + Delete (স্থায়ী মচা)"
+        },
+        {
+          "en": "Alt + Delete",
+          "as": "Alt + Delete (মচা)"
         },
         {
           "en": "Delete",
-          "as": "Delete"
+          "as": "Delete (মচা)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Shift + Delete permanently deletes the selected file without moving it to the Recycle Bin.",
-        "as": "Shift + Delete এ বাছনি কৰা ফাইল Recycle Bin-লৈ নিনি স্থায়ীভাৱে মচি পেলায়।"
+        "en": "It is possible to bypass the Recycle Bin and directly delete a file by holding the SHIFT key while deleting.",
+        "as": "SHIFT কী ধৰি ৰাখি মচিলে Recycle Bin প্ৰৱেশ নকৰাকৈয়ে ফাইল পোনপটীয়াকৈ মচি পেলোৱা সম্ভৱ বুলি পৃষ্ঠাই কয়।"
       }
     },
     {
@@ -648,26 +648,26 @@
       },
       "options": [
         {
-          "en": "Recycle Bin",
-          "as": "Recycle Bin"
+          "en": "Control Panel",
+          "as": "Control Panel (নিয়ন্ত্ৰণ পেনেল)"
         },
         {
           "en": "My Computer",
-          "as": "My Computer"
+          "as": "My Computer (মোৰ কম্পিউটাৰ)"
         },
         {
-          "en": "Control Panel",
-          "as": "Control Panel"
+          "en": "Recycle Bin",
+          "as": "Recycle Bin (আৱৰ্জনা পেটিকা)"
         },
         {
           "en": "Task Manager",
-          "as": "Task Manager"
+          "as": "Task Manager (কাৰ্য ব্যৱস্থাপক)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Deleted files are temporarily kept in the Recycle Bin and can be restored.",
-        "as": "মচা ফাইলসমূহ অস্থায়ীভাৱে Recycle Bin-ত থাকে আৰু পুনৰুদ্ধাৰ কৰিব পাৰি।"
+        "en": "A trash bin is temporary storage for files set aside for deletion, and in Windows it is called the Recycle Bin.",
+        "as": "আৱৰ্জনা পেটিকা মচিবলৈ থোৱা ফাইলৰ অস্থায়ী সংৰক্ষণ, আৰু Windows ত ইয়াক Recycle Bin বোলা হয়, য'ৰ পৰা ঘূৰাই পোৱা যায়।"
       }
     },
     {
@@ -681,22 +681,22 @@
           "as": "Excel কৰ্মপত্ৰ"
         },
         {
-          "en": "Word document",
-          "as": "Word নথি"
+          "en": "Notepad file",
+          "as": "Notepad ফাইল"
         },
         {
           "en": "PowerPoint presentation",
           "as": "PowerPoint উপস্থাপন"
         },
         {
-          "en": "Notepad file",
-          "as": "Notepad ফাইল"
+          "en": "Word document",
+          "as": "Word নথি"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The .docx extension is used for documents created in Microsoft Word.",
-        "as": ".docx এক্সটেনশন Microsoft Word-ত তৈয়াৰ কৰা নথিৰ বাবে ব্যৱহৃত হয়।"
+        "en": "The .docx extension signifies the Office Open XML standard and is used by default by Word 2007 and later.",
+        "as": ".docx এক্সটেনশ্যনে Office Open XML মানক সূচায় আৰু Word 2007 ৰ পৰা ই ডিফল্ট ফাইল ফৰ্মেট হিচাপে ব্যৱহৃত হয়।"
       }
     },
     {
@@ -706,8 +706,8 @@
       },
       "options": [
         {
-          "en": "Router",
-          "as": "ৰাউটাৰ"
+          "en": "Modem",
+          "as": "মডেম"
         },
         {
           "en": "Switch",
@@ -718,14 +718,14 @@
           "as": "হাব"
         },
         {
-          "en": "Modem",
-          "as": "মডেম"
+          "en": "Router",
+          "as": "ৰাউটাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "A modem modulates and demodulates signals, converting between digital and analog forms.",
-        "as": "মডেমে সংকেত মডুলেট আৰু ডিমডুলেট কৰি ডিজিটেল আৰু এনালগ ৰূপৰ মাজত ৰূপান্তৰ কৰে।"
+        "en": "A modem converts data from a digital format into a format suitable for an analog transmission medium such as telephone.",
+        "as": "মডেমে ডিজিটেল তথ্যক টেলিফোনৰ দৰে এনালগ মাধ্যমত প্ৰেৰণৰ বাবে উপযুক্ত ৰূপলৈ ৰূপান্তৰ কৰে, আৰু উল্টাকৈও কৰে।"
       }
     }
   ]
