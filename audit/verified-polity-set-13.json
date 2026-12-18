@@ -250,11 +250,19 @@
    "source": "https://en.wikipedia.org/wiki/Fundamental_Rights,_Directive_Principles_and_Fundamental_Duties_of_India",
    "quote": "Article 37, while stating that the Directive Principles are not enforceable in any court of law, declares them to be \"fundamental to the governance of the country\"",
    "why": "'novel feature' is a textbook phrase absent from every page; the description is sourced"
+  },
+  {
+   "q": 16,
+   "was": "'Which Article states that the Directive Principles are not enforceable in any court of law?'",
+   "now": "'Which Article makes the Directive Principles non-justiciable?'",
+   "source": "https://en.wikipedia.org/wiki/Directive_Principles_in_India",
+   "quote": "Directive Principles are affirmative directions and are non-justiciable.",
+   "why": "negative stem flagged by crosscheck rule E; page supplies the positive wording, key stays Article 37"
   }
  ],
  "deep_check": {
   "date": "2026-12-17",
   "tool": "audit/verify_quotes.py",
-  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+  "summary": "All 25 ledger quotes verify verbatim against the live pages. One pre-push fix on 2026-12-17 (Q16 negative stem)."
  }
 }
