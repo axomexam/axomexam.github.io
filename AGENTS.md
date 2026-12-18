@@ -7391,6 +7391,19 @@ never stored in `.git/config`:
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
 
+### Owner challenge: "no wrong answer for a long time — are you checking deeply?"
+
+Answered on 17 December 2026 with `audit/keycheck-ms-office.md`: all 175 ms-office questions printed as
+stem + keyed answer only, judged one by one. 175/175 correct, so the zero is the subject matter, not
+shallow checking - GK files run 1.6-12% wrong (content/gk 5.23% over 9,910 questions), ms-office 0.00%
+over 175. It still found one real defect: set-4 Q18's explanation turned a browser-reload sentence into
+"the refresh Office applies to a view", which the page does not say. Stem narrowed to Access, key
+unchanged. Lesson: a true answer with an over-claimed justification is a defect even when the key is
+right, and the blind stem+key read is the cheapest way to catch it.
+
+Also: `progress.py` counts `summary.factual_wrong`, not `summary.wrong_key`. Older ledgers wrote only the
+former (691 vs 22), so keep both fields in step or the counter and the ledgers will disagree.
+
 ### Batch 369, a file that needed only explanations
 
 `computer/ms-office/set-6.json`: 0 wrong keys, 0 structural, 0 rule-A stems, positions already A7B6C6D6 run 1,
