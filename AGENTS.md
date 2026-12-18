@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 341 (batches 1 to 341) |
+| Audited with a ledger | 342 (batches 1 to 342) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 11 GK files, 275 questions |
-| Questions scanned | 13,191 |
-| Wrong answers fixed | 686, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,337 |
-| Explanations improved | 11,048 |
+| Left | 10 GK files, 250 questions |
+| Questions scanned | 13,216 |
+| Wrong answers fixed | 687, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,343 |
+| Explanations improved | 11,073 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-18.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-19.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 342, 1989 or 1993 for the Election Commission
+
+The Election Commission page dates the first multi-member commission to the 1989 Act, notes the reversion to a
+single member on 1 January 1990, and calls 1 October 1993 the restoration. Q4 asked "was made a multi-member
+body in which year" and keyed 1993, which is the restoration; the stem now says "first made" and keys 1989. Q17
+was a negative stem, which crosscheck rule E rejects outright, and now asks what set NITI Aayog up. Three more
+questions described their facts loosely against their pages: the CEC removal route is impeachment by two-thirds
+of both Houses, the 1982 EVM trial was a by-election in Paravur, and the Delimitation Commission question now
+asks who chairs it.
+
+Lesson: when a body has two dates for one attribute, the stem must say which one it wants.
 
 ### Batch 341, the assent belongs to the State law
 

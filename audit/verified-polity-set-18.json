@@ -1,0 +1,220 @@
+{
+ "batch": 342,
+ "file": "data/mock-test/gk/polity/set-18.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Elections and constitutional bodies, strict pass over all 25. Six defects. Q4 asked when the Election Commission was made multi-member and keyed 1993, but the page dates the first multi-member commission to the 1989 Act and gives 1993 as the restoration, so the stem now says first and keys 1989. Q5's keyed option used the judge analogy while the page describes impeachment by two-thirds of both Houses. Q17 carried a negative stem, which is barred, and the Cabinet resolution is the sourced fact. Q8, Q10 and Q16 described their facts loosely against their pages.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Union_Public_Service_Commission",
+   "quote": "as per ''Art. [[Article 315 of the Constitution of India|315]]'', at the Union level, the Union Public Service Commission is envisaged by it",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India",
+   "quote": "constituting_instrument = Article 148 of the [[Constitution of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Attorney_General_of_India",
+   "quote": "The Attorney General is appointed by the [[President of India]] at the instance of the [[Union Council of Ministers|Union Cabinet]] under Article 76(1) of the [[Constitution of India|Constitution]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Finance_Commission",
+   "quote": "The President will constitute a finance commission within two years from the commencement of the Constitution and thereafter at the end of every fifth year or earlier",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "As per the Election Commissioner Amendment Act, 1989, the commission was made a multi-member body",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Chief_Election_Commissioner_of_India",
+   "quote": "The CEC can be removed from the office through the process of impeachment, requiring a two-thirds majority of the Lok Sabha and the [[Rajya Sabha]] to be present and voting for the same.",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Sixty-first_Amendment_of_the_Constitution_of_India",
+   "quote": "lowered the [[voting age]] from 21 years to 18 years",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "Members sit for [[staggered terms]] lasting six years, with about a third of the 233 members retiring every two years",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/By-election",
+   "quote": "a '''bypoll''' in India, is an election used to fill an office that has become vacant between [[general election|general elections]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Model_Code_of_Conduct",
+   "quote": "The Model Code of Conduct is a set of guidelines issued by the Election Commission of India for the conduct of political parties and candidates during",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Electronic_voting_in_India",
+   "quote": "The EVMs were first trialed in May 1982 in the by-election to [[Paravur (State Assembly constituency)|Paravur]] assembly constituency in [[Kerala]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Voter-verified_paper_audit_trail",
+   "quote": "A VVPAT allows voters to verify that their vote was cast correctly, to detect possible [[election fraud]] or malfunction, and to provide a means to audit the stored electronic results.",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/National_Voters%27_Day",
+   "quote": "National Voters' Day is celebrated annually in India on 25 January to mark the foundation day of Election Commission of India.",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "[[Ganesh Vasudev Mavalankar|G. V. Mavlankar]] was the first [[Speaker of the Lok Sabha]] (the lower house of Parliament) after India turned into a republic.",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/One_Hundred_and_Seventh_Amendment_of_The_Constitution_of_India",
+   "quote": "'''Article 330''' ''(Reservation of seats for [[Scheduled Castes and Scheduled Tribes]] in the House of the People)''",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/One_Hundred_and_Seventh_Amendment_of_The_Constitution_of_India",
+   "quote": "'''Article 332''' ''(Reservation of seats for Scheduled Castes and Scheduled Tribes in State Legislative Assemblies)''",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Delimitation_Commission_of_India",
+   "quote": "reconstituted the Delimitation Commission for these four states as well as the union territory of Jammu and Kashmir on 6 March 2020, under the chairpersonship of former Supreme Court judge [[Ranjana Desai|Ranjana Prakash Desai]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/NITI_Aayog",
+   "quote": "On 1 January 2015, a Cabinet resolution was passed to replace the Planning Commission with the newly formed NITI Aayog",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/National_Human_Rights_Commission_of_India",
+   "quote": "is a [[statutory body]] constituted on 12 October 1993 under the Protection of Human Rights Ordinance of 28 September 1993 ... It was given a statutory basis by the Protection of Human Rights Act, 1993",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Sukumar_Sen_%28civil_servant%29",
+   "quote": "| known_for   = First [[Chief Election Commissioner of India|Election Commissioner of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "Article 56(1)(c) provides that the president shall, notwithstanding the expiration of their term, continue to hold office until their successor enters into office.",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "shall be held as soon as possible after, and in no case later than six months from, the date of occurrence of the vacancy",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "constitutionally empowered to conduct free and fair elections to parliament, the [[State legislative assemblies of India|state legislative assemblies]], [[State legislative councils of India|state legislative councils]] and the offices of the president and [[Vice-President of India|vice-president]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/State_election_commission_%28India%29",
+   "quote": "It is responsible for conducting elections to urban local bodies such as [[Municipal corporations of India|municipal corporations]] and [[Municipal council (India)|municipalities]], and [[Panchayati Raj|panchayat]] institutions",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/None_of_the_above_%28India%29",
+   "quote": "As a result of the 2013 judgement ''PUCL vs. Union of India'', the [[Supreme Court of India]] directed the [[Election Commission of India]] to include NOTA",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 4,
+   "was": "'The Election Commission of India was made a multi-member body in which year?', keyed 1993",
+   "now": "'The Election Commission of India was first made a multi-member body in which year?', keyed 1989",
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "As per the Election Commissioner Amendment Act, 1989, the commission was made a multi-member body",
+   "why": "1989 is the first multi-member commission; 1993 is the restoration after the 1990 reversal"
+  },
+  {
+   "q": 5,
+   "was": "keyed option 'In the same manner as a judge of the Supreme Court'",
+   "now": "keyed option 'Through impeachment by a two-thirds majority of both Houses of Parliament'",
+   "source": "https://en.wikipedia.org/wiki/Chief_Election_Commissioner_of_India",
+   "quote": "The CEC can be removed from the office through the process of impeachment, requiring a two-thirds majority of the Lok Sabha and the Rajya Sabha to be present and voting for the same.",
+   "why": "the page gives the impeachment route and its majority, not the judge analogy"
+  },
+  {
+   "q": 8,
+   "was": "'A by-election is held to fill a casual vacancy in -', keyed 'A seat in either House of Parliament or a State Legislature'",
+   "now": "'A by-election (bypoll) in India is held to -', keyed 'Fill an office that has become vacant between general elections'",
+   "source": "https://en.wikipedia.org/wiki/By-election",
+   "quote": "a bypoll in India, is an election used to fill an office that has become vacant between general elections",
+   "why": "the page defines the bypoll generally; the Parliament-or-State-Legislature scope is on no page"
+  },
+  {
+   "q": 10,
+   "was": "option 'The 1982 Kerala Assembly election (Parur constituency)'",
+   "now": "option 'The 1982 by-election in Paravur, Kerala'",
+   "source": "https://en.wikipedia.org/wiki/Electronic_voting_in_India",
+   "quote": "The EVMs were first trialed in May 1982 in the by-election to Paravur assembly constituency in Kerala",
+   "why": "the 1982 trial was a by-election in Paravur, not an Assembly election"
+  },
+  {
+   "q": 16,
+   "was": "'The Delimitation Commission ... is constituted by -', keyed 'The President of India'",
+   "now": "'The Delimitation Commission is chaired by -', keyed 'A former judge of the Supreme Court'",
+   "source": "https://en.wikipedia.org/wiki/Delimitation_Commission_of_India",
+   "quote": "reconstituted the Delimitation Commission ... under the chairpersonship of former Supreme Court judge Ranjana Prakash Desai",
+   "why": "no page says the President constitutes the Commission"
+  },
+  {
+   "q": 17,
+   "was": "'Which of the following is NOT a constitutional body in India?', keyed NITI Aayog",
+   "now": "'NITI Aayog was set up in 2015 by -', keyed 'A resolution of the Union Cabinet'",
+   "source": "https://en.wikipedia.org/wiki/NITI_Aayog",
+   "quote": "On 1 January 2015, a Cabinet resolution was passed to replace the Planning Commission with the newly formed NITI Aayog",
+   "why": "negative stems are barred, and the resolution is the sourced fact"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}
