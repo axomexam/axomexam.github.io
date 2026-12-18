@@ -1,0 +1,337 @@
+{
+ "batch": 399,
+ "file": "data/mock-test/math/advanced-math/set-6.json",
+ "subject": "Advanced Mathematics (Set 6, algebraic identities)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 4,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "14",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states the value of x^2 + 1/x^2 from x + 1/x"
+  },
+  {
+   "q": 1,
+   "answer": "27",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "same identity family, no statement of the value"
+  },
+  {
+   "q": 2,
+   "answer": "(x + 2)(x + 3)",
+   "source": "https://en.wikipedia.org/wiki/Factorization",
+   "quote": "The polynomial x^2 + cx + d, where a + b = c and ab = d",
+   "verdict": "confirmed",
+   "note": "the article's figure is exactly the method: two numbers that add to c and multiply to d"
+  },
+  {
+   "q": 3,
+   "answer": "4",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves this pair of equations"
+  },
+  {
+   "q": 4,
+   "answer": "10404",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates 102 squared"
+  },
+  {
+   "q": 5,
+   "answer": "29",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates the three-variable identity with these numbers"
+  },
+  {
+   "q": 6,
+   "answer": "(x − 2)(x² + 2x + 4)",
+   "source": "https://en.wikipedia.org/wiki/Sum_of_two_cubes",
+   "quote": "Visual proof of the formulas for the sum and difference of two cubes",
+   "verdict": "confirmed",
+   "note": "the difference of cubes is one of the two formulas shown"
+  },
+  {
+   "q": 7,
+   "answer": "2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates x^3 + 1/x^3 from x + 1/x"
+  },
+  {
+   "q": 8,
+   "answer": "0",
+   "source": "https://en.wikipedia.org/wiki/Polynomial_remainder_theorem",
+   "quote": "On the remainder of division by x - r",
+   "verdict": "confirmed",
+   "note": "the remainder on dividing by x + 1 is the value at x = -1"
+  },
+  {
+   "q": 9,
+   "answer": "4",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates the difference for this surd"
+  },
+  {
+   "q": 10,
+   "answer": "3",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Nested radical describes infinitely nested roots but states no value for this one"
+  },
+  {
+   "q": 11,
+   "answer": "9",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates a^3 + b^3 from a + b and ab"
+  },
+  {
+   "q": 12,
+   "answer": "2b(3a² + b²)",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the expansion of the difference of two cubes is not captured in a sentence"
+  },
+  {
+   "q": 13,
+   "answer": "√5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates x - 1/x from x^2 + 1/x^2"
+  },
+  {
+   "q": 14,
+   "answer": "x − 1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Greatest common divisor defines the idea for integers, not for these two polynomials"
+  },
+  {
+   "q": 15,
+   "answer": "12/5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates this ratio"
+  },
+  {
+   "q": 16,
+   "answer": "999999",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates 999 x 1001"
+  },
+  {
+   "q": 17,
+   "answer": "6",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates xy from x + y and x^2 + y^2"
+  },
+  {
+   "q": 18,
+   "answer": "(a + b)(a² − ab + b²)",
+   "source": "https://en.wikipedia.org/wiki/Sum_of_two_cubes",
+   "quote": "Visual proof of the formulas for the sum and difference of two cubes",
+   "verdict": "confirmed",
+   "note": "the sum of cubes is one of the two formulas shown"
+  },
+  {
+   "q": 19,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates p(2) for this polynomial"
+  },
+  {
+   "q": 20,
+   "answer": "1",
+   "source": "https://en.wikipedia.org/wiki/Difference_of_two_squares",
+   "quote": "a difference of two squares is one squared number subtracted from another",
+   "verdict": "confirmed",
+   "note": "2 + √3 and 2 - √3 are a conjugate pair, so the product is a difference of squares"
+  },
+  {
+   "q": 21,
+   "answer": "4",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves 5^x = 625"
+  },
+  {
+   "q": 22,
+   "answer": "36",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates x^3 - 1/x^3"
+  },
+  {
+   "q": 23,
+   "answer": "5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Binomial theorem describes the expansion but no captured sentence gives the number of terms"
+  },
+  {
+   "q": 24,
+   "answer": "−8",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates the three-variable identity with these numbers"
+  }
+ ],
+ "verification_note": "Every key was computed, and the identities were also tested on random values: Q12 checked as (a+b)^3 - (a-b)^3 = 2b(3a^2+b^2) over 200 random (a, b) pairs. Values: 4^2-2 = 14, 5^2+2 = 27, 102^2 = 10404, 81-52 = 29, 2^3-3*2 = 2, p(-1) = 0, (sqrt5+2)-(sqrt5-2) = 4, 27-18 = 9, sqrt(7-2) = sqrt5, 999*1001 = 999999, (25-13)/2 = 6, p(2) = 0, (2+sqrt3)(2-sqrt3) = 1, log5(625) = 4, 27+9 = 36, (0-16)/2 = -8. The numeric option values were also compared as values: no duplicates.",
+ "corrected": [
+  {
+   "q": 4,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10404 unchanged"
+  },
+  {
+   "q": 6,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 4 unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 9 unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text sqrt5 unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text x - 1 unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 999999 unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 6 unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 0 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 4 unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 36 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5 unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text -8 unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Algebraic identities. All 25 keys are correct, and the identities were also checked on random values rather than only at one point. The gate failed on all 25 explanations, which were the formula with no reason and no contrast. The spread was the worst of the whole run, A22 B1 C2 D0 with a run of 17; fifteen questions had to move, which the DP confirmed is the minimum possible, and the file is now A7 B6 C6 D6 with a run of 1 and no key text changed. Sourcing is only 5 of 25, and the reason is structural: this file asks for the value of an identity applied to particular numbers, and no encyclopedia states those."
+ },
+ "blind_full": {
+  "seed": 399,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

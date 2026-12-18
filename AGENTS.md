@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 397 ledgers (batch numbers 1 to 398, **383 was never used**) |
+| Audited with a ledger | 398 ledgers (batch numbers 1 to 399, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 85 files, 2,125 questions — `math/` in progress (advanced-math sets 1-5 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,591 |
+| Left | 84 files, 2,100 questions — `math/` in progress (advanced-math sets 1-6 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,616 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,461 (math set-5 added one: an option that duplicated the keyed value) |
-| Explanations improved | 12,405 |
+| Explanations improved | 12,430 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-6.json` (batch 399) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-7.json` (batch 400) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 399, twenty-two of twenty-five keys on A
+
+`math/advanced-math/set-6.json` (algebraic identities), deep mode: **0 wrong keys**, 25 explanations rewritten, **15
+questions repositioned**, **5 of 25 sourced**, blind read **25/25**.
+
+- **`A22 B1 C2 D0`, run 17** - the most lopsided file in the whole bank. Fifteen questions had to change letter and the
+  DP proved 15 is the minimum. A file where nearly every answer sits on A is the clearest fingerprint of a generated
+  bank.
+- **Identities were tested on 200 random value pairs**, not only at the given numbers. One example cannot prove an
+  identity; a random sweep can falsify it.
+- **Sourcing fell to 5/25 for a structural reason**: this file asks for the value of an identity at particular numbers
+  (`102²`, `999 × 1001`, `p(2)`). No encyclopedia states those. Citing the identity article as if it confirmed the
+  arithmetic would be fake sourcing, so twenty are recorded unsourced.
+- The numeric option values were compared as values (the batch 398 lesson): no duplicates here.
 
 ### Batch 398, two options that were the same number
 
