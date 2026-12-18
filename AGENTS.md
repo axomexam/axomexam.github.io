@@ -7097,19 +7097,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 389 (batches 1 to 389) |
+| Audited with a ledger | 390 (batches 1 to 390) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 93 files, 2,325 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..6 done |
-| Questions scanned | 14,391 |
+| Left | 92 files, 2,300 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..7 done |
+| Questions scanned | 14,416 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,223 |
+| Explanations improved | 12,242 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-7.json` (batch 390) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-8.json` (batch 391) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7413,6 +7413,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 390, a right key on a question with two right answers
+
+`english/vocabulary/set-7.json`, deep mode: 0 wrong keys, 0 duplicates, **1 option replaced, 2 stem rewrites, 12
+Assamese gloss fixes**, 10 of 25 quoted, blind read **25/25**.
+
+- **Q24 was broken with a correct key.** "He prefers tea ___ coffee" keys `to`, but "prefers tea **over** coffee" is
+  accepted modern English, so `over` was a second right answer. The option is now `with`. **Check the second-best
+  option, not only the key** - the same lesson as batch 382 Q2 (cactuses/cacti).
+- **Two Assamese gloss collisions in one file**: economical/thrifty both `মিতব্যয়ী`, its/its' both `তাৰ`, and
+  `It's` glossed as a possessive. English options with distinct meanings can still collapse in Assamese.
+- Odd-one-out again printed its own answer; the words now live only in the options.
 
 ### Batch 389, four defects outside the keys and one mistake of mine
 
