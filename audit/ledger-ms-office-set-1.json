@@ -1,0 +1,179 @@
+{
+ "batch": 363,
+ "file": "data/mock-test/computer/ms-office/set-1.json",
+ "subject": "MS Office (Set 1)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 6,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 1,
+  "defects_total": 8,
+  "single_source": 0,
+  "no_source_found": 6,
+  "factual_wrong": 0,
+  "structural_fixes": 8,
+  "total_corrections": 8,
+  "explanation_rewrites": 25,
+  "language_fixes": 17,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No key was wrong. The file is product documentation, and Wikipedia covers only part of it. Nineteen answers carry a quote (Control key rows for Ctrl+Z, Ctrl+O, Ctrl+S; Function key for F2 and F5; Delete key; Tab key; Esc key; Page orientation; Animation; Spreadsheet; Microsoft Word; Microsoft Excel; Text editor; Note (typography); Mail merge; Pie chart). Six premises had no page behind them and were rebuilt on sourced claims: the PowerPoint default orientation became the definition of landscape, the line-by-line animation became the definition of animation, IF became SUM (Spreadsheet), the save shortcut common to Office became Ctrl+O (Control key), and Filter became Sort (Microsoft Excel). Q8 also duplicated Q21, so moving it to Open removed the duplicate. Two stems broke crosscheck rule A (Q18 printed 'Slide Show', Q24 printed 'Delete') and were reworded. Six questions remain on product facts with no Wikipedia article - Ctrl+T Font dialog, Track Changes, Home tab New Slide, Slide Show tab, TODAY(), NOW(), MIN() - each searched with the full-text API and recorded as no_wikipedia_article in the verified file. Seventeen questions had Assamese options in pure ASCII."
+ },
+ "defects": [
+  {
+   "q": 1,
+   "type": "unsourced_claim",
+   "detail": "PowerPoint default slide orientation is not on any article; stem rebuilt on Page orientation"
+  },
+  {
+   "q": 3,
+   "type": "unsourced_claim",
+   "detail": "line-by-line text animation is not documented; stem rebuilt on Animation"
+  },
+  {
+   "q": 6,
+   "type": "unsourced_claim",
+   "detail": "IF() is not on any article; question moved to SUM, which Spreadsheet documents"
+  },
+  {
+   "q": 8,
+   "type": "unsourced_claim",
+   "detail": "'common to all MS Office applications' is unsourced and duplicated Q21; moved to Ctrl+O"
+  },
+  {
+   "q": 10,
+   "type": "unsourced_claim",
+   "detail": "filter-by-condition wording is not on the Excel page; moved to Sort"
+  },
+  {
+   "q": 18,
+   "type": "structural",
+   "detail": "rule A: answer 'Slide Show' printed in the stem"
+  },
+  {
+   "q": 24,
+   "type": "structural",
+   "detail": "rule A: 'Delete' printed in the stem"
+  },
+  {
+   "q": 2,
+   "type": "no_source_found",
+   "detail": "Ctrl+T Font dialog in PowerPoint - no article"
+  },
+  {
+   "q": 12,
+   "type": "no_source_found",
+   "detail": "Track Changes - no article"
+  },
+  {
+   "q": 13,
+   "type": "no_source_found",
+   "detail": "Home tab New Slide - no article"
+  },
+  {
+   "q": 15,
+   "type": "no_source_found",
+   "detail": "TODAY() - no article"
+  },
+  {
+   "q": 18,
+   "type": "no_source_found",
+   "detail": "Slide Show tab - no article"
+  },
+  {
+   "q": 19,
+   "type": "no_source_found",
+   "detail": "NOW() - no article"
+  },
+  {
+   "q": 20,
+   "type": "no_source_found",
+   "detail": "MIN() - no article"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   1,
+   3,
+   6,
+   8,
+   10
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   1,
+   3,
+   6,
+   8,
+   10,
+   18,
+   24
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   2,
+   4,
+   5,
+   6,
+   8,
+   9,
+   13,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   23,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=9 B=5 C=6 D=5, longest run 3 (gate PASS, off target)",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 363,
+  "picked": [
+   1,
+   5,
+   9,
+   17,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 11,
+  "verbatim_quotes": 19,
+  "no_wikipedia_article": 6
+ },
+ "artifacts": [
+  "audit/verified-ms-office-set-1.json",
+  "audit/ledger-ms-office-set-1.json",
+  "audit/report-batch-363.md"
+ ]
+}

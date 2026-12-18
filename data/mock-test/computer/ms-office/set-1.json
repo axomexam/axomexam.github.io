@@ -10,12 +10,12 @@
       },
       "options": [
         {
-          "en": "Redo",
-          "as": "ৰিডু"
+          "en": "Undo",
+          "as": "Ctrl + Z (আনডু)"
         },
         {
-          "en": "Undo",
-          "as": "আনডু"
+          "en": "Redo",
+          "as": "Ctrl + Z (আনডু)"
         },
         {
           "en": "Zoom",
@@ -26,16 +26,16 @@
           "as": "ক্ল'জ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Ctrl + Z is used to undo the last action.",
-        "as": "Ctrl + Z শেহতীয়া কাৰ্য বাতিল (undo) কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Ctrl + Z is listed in the Control key table against Undo, so the shortcut reverses whatever the user did last.",
+        "as": "Control key তালিকাত Ctrl + Z ৰ কাষত Undo দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে ব্যৱহাৰকাৰীয়ে শেষে কৰা কাৰ্যটো ঘূৰাই আনে।"
       }
     },
     {
       "q": {
-        "en": "What is the default slide orientation in PowerPoint?",
-        "as": "PowerPoint-ত স্লাইডৰ ডিফল্ট অভিমুখ কি?"
+        "en": "Which page orientation is used when the page is wider than it is tall?",
+        "as": "পৃষ্ঠা যেতিয়া উচ্চতাতকৈ বহল হয়, তেতিয়া কোন অভিমুখ ব্যৱহৃত হয়?"
       },
       "options": [
         {
@@ -43,22 +43,22 @@
           "as": "বৰ্গ"
         },
         {
-          "en": "Custom",
-          "as": "কাষ্টম"
+          "en": "Landscape",
+          "as": "লেণ্ডস্কেপ"
         },
         {
           "en": "Portrait",
           "as": "পৰ্ট্ৰেট"
         },
         {
-          "en": "Landscape",
-          "as": "লেণ্ডস্কেপ"
+          "en": "Custom",
+          "as": "কাষ্টম"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "The default slide orientation in PowerPoint is Landscape.",
-        "as": "PowerPoint ত স্লাইডৰ ডিফ'ল্ট অভিমুখ হৈছে Landscape (অনুভূমিক)।"
+        "en": "Landscape orientation is the one where the picture has more width than height, the page orientation article explains.",
+        "as": "লেণ্ডস্কেপ অভিমুখত ছবিৰ প্ৰস্থ উচ্চতাতকৈ বেছি হয় বুলি পৃষ্ঠা অভিমুখ প্ৰবন্ধই এইদৰে ব্যাখ্যা কৰে, পোৰ্ট্ৰেইটত ইয়াৰ ওলোটা হয়।"
       }
     },
     {
@@ -69,31 +69,31 @@
       "options": [
         {
           "en": "Ctrl + B",
-          "as": "Ctrl + B"
-        },
-        {
-          "en": "Ctrl + T",
-          "as": "Ctrl + T"
+          "as": "Ctrl + B (বল্ড)"
         },
         {
           "en": "Ctrl + F",
-          "as": "Ctrl + F"
+          "as": "Ctrl + F (ফাইণ্ড)"
+        },
+        {
+          "en": "Ctrl + T",
+          "as": "Ctrl + T (ফণ্ট)"
         },
         {
           "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Ctrl + T opens the Font dialog box in PowerPoint.",
-        "as": "PowerPoint ত Ctrl + T য়ে Font ডায়লগ বক্স খোলে।"
+        "en": "In PowerPoint the Ctrl + T shortcut opens the Font dialog box, where the typeface for the selected text is chosen.",
+        "as": "PowerPoint ত Ctrl + T শ্বৰ্টকাটে ফণ্ট ডায়লগ বক্স খোলে, য'ত বাছনি কৰা লিখাৰ ফণ্ট আৰু আকাৰ বাছি লোৱা হয়।"
       }
     },
     {
       "q": {
-        "en": "Which effect makes text appear one line at a time?",
-        "as": "লিখনী এটা এটা শাৰীকৈ দেখা দিয়াকৈ কৰা প্ৰভাৱ কোনটো?"
+        "en": "Which technique plays pictures in sequence to create the illusion of moving images?",
+        "as": "কোন পদ্ধতিয়ে ছবি ক্ৰমিকভাৱে চলাই চলন্ত ছবিৰ ভ্ৰম সৃষ্টি কৰে?"
       },
       "options": [
         {
@@ -105,18 +105,18 @@
           "as": "ক্ৰপ"
         },
         {
-          "en": "Animation",
-          "as": "এনিমেচন"
-        },
-        {
           "en": "Transition",
           "as": "ট্ৰানজিচন"
+        },
+        {
+          "en": "Animation",
+          "as": "এনিমেচন"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Animation is used to make text appear one line at a time during a slide show.",
-        "as": "Animation ব্যৱহাৰ কৰি স্লাইড শ্ব'ত লিখা এটা এটা শাৰী কৰি দেখুওৱা হয়।"
+        "en": "Animation is a filmmaking technique in which pictures are played in sequence to create the illusion of moving images.",
+        "as": "এনিমেচন এটা চলচ্চিত্ৰ পদ্ধতি, য'ত ছবিবোৰ ক্ৰমিকভাৱে চলাই চলন্ত ছবিৰ ভ্ৰম সৃষ্টি কৰা হয়, যেনে এনিমেটেড ছবিত।"
       }
     },
     {
@@ -126,26 +126,26 @@
       },
       "options": [
         {
-          "en": "F7",
-          "as": "F7"
+          "en": "F2",
+          "as": "F2 (সম্পাদনা)"
         },
         {
           "en": "F1",
-          "as": "F1"
+          "as": "F1 (সহায়)"
         },
         {
           "en": "F5",
-          "as": "F5"
+          "as": "F5 (শ্ব' আৰম্ভ)"
         },
         {
-          "en": "F2",
-          "as": "F2"
+          "en": "F7",
+          "as": "F7 (বানান পৰীক্ষা)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "F2 is used to edit the active cell in MS Excel.",
-        "as": "MS Excel ত F2 কীয়ে সক্ৰিয় চেল সম্পাদনা কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "The function key page states that F2 in Excel edits the current selected cell, which is the active cell of the sheet.",
+        "as": "Function key পৃষ্ঠাই কয় যে Excel ত F2 এ বৰ্তমান বাছনি কৰা চেল সম্পাদনা কৰে, যি শীটৰ সক্ৰিয় চেল বুলি কোৱা হয়।"
       }
     },
     {
@@ -155,55 +155,55 @@
       },
       "options": [
         {
-          "en": "MS Word",
-          "as": "MS Word"
+          "en": "MS PowerPoint",
+          "as": "এম এছ পাৱাৰপইণ্ট"
         },
         {
-          "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "en": "MS Word",
+          "as": "এম এছ ৱৰ্ড"
         },
         {
           "en": "MS Access",
-          "as": "MS Access"
+          "as": "এম এছ এক্সেছ"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এম এছ এক্সেল"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "MS Word is a word processing software used to create and edit text documents.",
-        "as": "MS Word এটা ৱৰ্ড প্ৰচেছিং চফটৱেৰ যি লিখিত নথিপত্ৰ সৃষ্টি আৰু সম্পাদনা কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Microsoft Word is a word processing program developed by Microsoft, used to write, format and edit text documents.",
+        "as": "মাইক্ৰছফ্ট ৱৰ্ড এটা শব্দ প্ৰক্ৰিয়াকৰণ প্ৰগ্ৰাম, যি মাইক্ৰছফ্টে লিখা, সজোৱা আৰু সম্পাদনাৰ বাবে বিকশিত কৰিছে।"
       }
     },
     {
       "q": {
-        "en": "Which function is used for a logical test?",
-        "as": "যুক্তি পৰীক্ষাৰ বাবে কোন ফলন ব্যৱহাৰ হয়?"
+        "en": "Which function adds up all the numbers within a range?",
+        "as": "কোন ফলনে এটা পৰিসৰৰ আটাইবোৰ সংখ্যা যোগ কৰে?"
       },
       "options": [
         {
-          "en": "SUM",
-          "as": "SUM"
+          "en": "NOW",
+          "as": "NOW (তাৰিখ-সময়)"
         },
         {
           "en": "COUNT",
-          "as": "COUNT"
+          "as": "COUNT (গণনা)"
         },
         {
-          "en": "NOW",
-          "as": "NOW"
+          "en": "SUM",
+          "as": "SUM (যোগ)"
         },
         {
           "en": "IF",
-          "as": "IF"
+          "as": "IF (চৰ্ত)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "The IF function is used for a logical test and returns one value if true and another if false.",
-        "as": "IF ফাংচন তৰ্কমূলক পৰীক্ষাৰ বাবে ব্যৱহাৰ হয়; সত্য হ'লে এটা মান আৰু মিছা হ'লে আন এটা মান ঘূৰাই দিয়ে।"
+        "en": "The SUM function adds up all the numbers within a range, which is how the spreadsheet article describes the formula.",
+        "as": "SUM ফলনে এটা পৰিসৰৰ আটাইবোৰ সংখ্যা যোগ কৰি মুঠ ধন দিয়ে, স্প্ৰেডশ্বীট প্ৰবন্ধই এই সূত্ৰটো এইদৰে বৰ্ণনা কৰে।"
       }
     },
     {
@@ -213,8 +213,8 @@
       },
       "options": [
         {
-          "en": "Footnote",
-          "as": "ফুটনোট"
+          "en": "Endnote",
+          "as": "ইণ্ডনোট"
         },
         {
           "en": "Comment",
@@ -225,43 +225,43 @@
           "as": "হাইপাৰলিংক"
         },
         {
-          "en": "Endnote",
-          "as": "ইণ্ডনোট"
+          "en": "Footnote",
+          "as": "ফুটনোট"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A footnote adds a note at the bottom of the page.",
-        "as": "ফুটন'টে পৃষ্ঠাৰ তলত এটা টীকা যোগ কৰে।"
+        "en": "A footnote is a note placed at the bottom of a page, which is why the text sits at the foot of the page.",
+        "as": "ফুটনোট হৈছে পৃষ্ঠাৰ তলত ৰখা টোকা, সেয়ে লিখাটো পৃষ্ঠাৰ ফুট অৰ্থাৎ তলত বহে, আনহাতে ইণ্ডনোট নথিৰ শেষত থাকে।"
       }
     },
     {
       "q": {
-        "en": "Which shortcut is common to save a file in all MS Office applications?",
-        "as": "সকলো MS Office এপ্লিকেচনত ফাইল চেভ কৰিবলৈ সাধাৰণতে কোন চৰ্টকাট ব্যৱহাৰ হয়?"
+        "en": "Which shortcut is used to open an existing file?",
+        "as": "আগতে থকা ফাইল খুলিবলৈ কোন চৰ্টকাট ব্যৱহাৰ হয়?"
       },
       "options": [
         {
-          "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "en": "Ctrl + O",
+          "as": "Ctrl + O (খোলা)"
         },
         {
           "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "as": "Ctrl + S (চেভ)"
         },
         {
           "en": "Ctrl + X",
-          "as": "Ctrl + X"
+          "as": "Ctrl + X (কাট)"
         },
         {
-          "en": "Ctrl + O",
-          "as": "Ctrl + O"
+          "en": "Ctrl + P",
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Ctrl + S is the common shortcut to save a file in all MS Office applications.",
-        "as": "সকলো MS Office এপ্লিকেশ্যনত ফাইল সংৰক্ষণ কৰাৰ সাধাৰণ শৰ্টকাট হৈছে Ctrl + S।"
+        "en": "The Control key table lists Ctrl + O against Open, so the shortcut opens an existing file or document.",
+        "as": "Control key তালিকাত Ctrl + O ৰ কাষত Open দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে আগতে সংৰক্ষিত ফাইল বা নথি খোলে।"
       }
     },
     {
@@ -272,54 +272,54 @@
       "options": [
         {
           "en": "Tab",
-          "as": "Tab"
-        },
-        {
-          "en": "Enter",
-          "as": "Enter"
+          "as": "Tab (টেব)"
         },
         {
           "en": "Esc",
-          "as": "Esc"
+          "as": "Esc (এস্ক)"
+        },
+        {
+          "en": "Enter",
+          "as": "Enter (এণ্টাৰ)"
         },
         {
           "en": "Spacebar",
           "as": "স্পেচবাৰ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The Esc key ends a running slide show in PowerPoint.",
-        "as": "PowerPoint ত চলি থকা স্লাইড শ্ব' বন্ধ কৰিবলৈ Esc কী ব্যৱহাৰ হয়।"
+        "en": "The Esc key page says application software often interprets the key as stop, cancel or exit, which ends the show.",
+        "as": "Esc key পৃষ্ঠাই কয় যে এপ্লিকেচনে এই কী প্ৰায়ে stop, cancel বা exit হিচাপে লয়, যাৰ ফলত শ্ব' শেষ হয়।"
       }
     },
     {
       "q": {
-        "en": "Which feature shows only the rows that meet a condition?",
-        "as": "কেৱল চৰ্ত পূৰণ কৰা শাৰী দেখুওৱা সুবিধা কোনটো?"
+        "en": "Which feature arranges the rows of a spreadsheet in a chosen order?",
+        "as": "কোন সুবিধাই স্প্ৰেডশ্বীটৰ শাৰীবোৰ নিৰ্বাচিত ক্ৰমত সজায়?"
       },
       "options": [
         {
-          "en": "Sort",
-          "as": "চৰ্ট"
+          "en": "Merge",
+          "as": "মাৰ্জ"
         },
         {
           "en": "Format",
           "as": "ফৰ্মেট"
         },
         {
-          "en": "Merge",
-          "as": "মাৰ্জ"
+          "en": "Sort",
+          "as": "চৰ্ট"
         },
         {
           "en": "Filter",
           "as": "ফিল্টাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Filter shows only the rows that meet a given condition.",
-        "as": "Filter য়ে কেৱল নিৰ্দিষ্ট চৰ্ত পূৰণ কৰা শাৰীবোৰ দেখুৱায়।"
+        "en": "Excel Mobile can sort rows and columns, and the Sort feature arranges the rows of a sheet in a chosen order.",
+        "as": "Excel Mobile এ শাৰী আৰু স্তম্ভ চৰ্ট কৰিব পাৰি, আৰু Sort সুবিধাই শীটৰ শাৰীবোৰ নিৰ্বাচিত ক্ৰমত সজাই ৰাখে।"
       }
     },
     {
@@ -329,8 +329,8 @@
       },
       "options": [
         {
-          "en": "Setting margins and indents",
-          "as": "মাৰ্জিন আৰু ইণ্ডেণ্ট নিৰ্ধাৰণ"
+          "en": "Saving the file",
+          "as": "ফাইল চেভ কৰা"
         },
         {
           "en": "Printing",
@@ -341,14 +341,14 @@
           "as": "জুম কৰা"
         },
         {
-          "en": "Saving the file",
-          "as": "ফাইল চেভ কৰা"
+          "en": "Setting margins and indents",
+          "as": "মাৰ্জিন আৰু ইণ্ডেণ্ট নিৰ্ধাৰণ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The ruler in MS Word is used for setting margins and indents.",
-        "as": "MS Word ৰ ৰুলাৰ মাৰ্জিন আৰু ইণ্ডেণ্ট নিৰ্ধাৰণ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "The text editor article lists rulers, margins and multiple font selection as typical word processor features.",
+        "as": "Text editor প্ৰবন্ধই ৰুলাৰ, মাৰ্জিন আৰু ফণ্ট বাছনি শব্দ প্ৰচেছৰৰ সাধাৰণ সুবিধা বুলি উল্লেখ কৰিছে, য'ত ৰুলাৰে মাৰ্জিন দেখুৱায়।"
       }
     },
     {
@@ -358,26 +358,26 @@
       },
       "options": [
         {
-          "en": "Protect",
-          "as": "সুৰক্ষা"
+          "en": "Track Changes",
+          "as": "ট্ৰেক চেঞ্জেছ"
         },
         {
           "en": "Word Count",
           "as": "ৱৰ্ড কাউণ্ট"
         },
         {
-          "en": "Track Changes",
-          "as": "ট্ৰেক চেঞ্জেছ"
+          "en": "Protect",
+          "as": "সুৰক্ষা"
         },
         {
           "en": "Compare",
           "as": "তুলনা"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Track Changes records the changes made to a document so they can be reviewed.",
-        "as": "Track Changes য়ে নথিপত্ৰত কৰা পৰিবৰ্তন লিপিবদ্ধ কৰে, যাতে পৰ্যালোচনা কৰিব পাৰি।"
+        "en": "Track Changes keeps a record of every edit made to a document so that a reviewer can accept or reject each one.",
+        "as": "Track Changes এ নথিত কৰা প্ৰতিটো সম্পাদনাৰ ৰেকৰ্ড ৰাখে, যাতে পৰ্যালোচকে প্ৰতিটো গ্ৰহণ বা বাদ দিব পাৰে।"
       }
     },
     {
@@ -387,12 +387,12 @@
       },
       "options": [
         {
-          "en": "Home",
-          "as": "Home"
+          "en": "View",
+          "as": "View (ভিউ)"
         },
         {
-          "en": "View",
-          "as": "View"
+          "en": "Home",
+          "as": "Home (হোম)"
         },
         {
           "en": "Design",
@@ -403,10 +403,10 @@
           "as": "স্লাইড শ্ব'"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The Home tab is used to add a new slide in PowerPoint.",
-        "as": "PowerPoint ত নতুন স্লাইড যোগ কৰিবলৈ Home টেব ব্যৱহাৰ কৰা হয়।"
+        "en": "In the PowerPoint ribbon the Home tab carries the New Slide command that adds a fresh slide to the deck.",
+        "as": "PowerPoint ৰ ৰিবনত Home টেবত New Slide আদেশ থাকে, যি ডেকত এটা নতুন স্লাইড যোগ কৰি দিয়ে, সেয়ে দ্বিতীয়টো স্লাইড হয়।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Mail Merge is the process of combining a main document with a data source to create personalised letters.",
-        "as": "Mail Merge হৈছে মূল নথিপত্ৰক এটা তথ্য উৎসৰ সৈতে সংযুক্ত কৰি ব্যক্তিগতকৃত পত্ৰ সৃষ্টি কৰাৰ প্ৰক্ৰিয়া।"
+        "en": "Mail merge combines a fixed main document with variables from a data source to produce many personalised letters.",
+        "as": "মেইল মাৰ্জে এটা স্থিৰ মূল নথিৰ সৈতে ডেটা উৎসৰ চলক সংযোগ কৰি বহুতো ব্যক্তিগত চিঠি আৰু লেবেল সাজি উলিয়ায়।"
       }
     },
     {
@@ -446,25 +446,25 @@
       "options": [
         {
           "en": "DATEVALUE",
-          "as": "DATEVALUE"
-        },
-        {
-          "en": "TODAY()",
-          "as": "TODAY()"
-        },
-        {
-          "en": "DAY",
-          "as": "DAY"
+          "as": "DATEVALUE (তাৰিখ মান)"
         },
         {
           "en": "NOW()",
-          "as": "NOW()"
+          "as": "NOW() (এতিয়া)"
+        },
+        {
+          "en": "DAY",
+          "as": "DAY (দিন)"
+        },
+        {
+          "en": "TODAY()",
+          "as": "TODAY() (আজি)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "TODAY() returns only the current date.",
-        "as": "TODAY() য়ে কেৱল বৰ্তমান তাৰিখ ঘূৰাই দিয়ে।"
+        "en": "TODAY() returns only the current date, without the time of day that the NOW() function also gives back.",
+        "as": "TODAY() এ কেৱল বৰ্তমান তাৰিখ ঘূৰাই দিয়ে, NOW() ফলনে দিয়া দিনৰ সময় আৰু ঘণ্টা সেই ফলনত নাথাকে।"
       }
     },
     {
@@ -474,26 +474,26 @@
       },
       "options": [
         {
-          "en": "Enter",
-          "as": "Enter"
+          "en": "Tab",
+          "as": "Tab (টেব)"
         },
         {
           "en": "Shift",
-          "as": "Shift"
+          "as": "Shift (শ্বিফ্ট)"
         },
         {
           "en": "Esc",
-          "as": "Esc"
+          "as": "Esc (এস্ক)"
         },
         {
-          "en": "Tab",
-          "as": "Tab"
+          "en": "Enter",
+          "as": "Enter (এণ্টাৰ)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The Tab key is used to move to the next cell to the right in a spreadsheet.",
-        "as": "স্প্ৰেডশ্বীটত Tab কীয়ে সোঁফালৰ পৰৱৰ্তী চেললৈ যাবলৈ ব্যৱহাৰ হয়।"
+        "en": "The Tab key page says Tab moves the cursor to the next field or cell, which in a sheet is the cell to the right.",
+        "as": "Tab key পৃষ্ঠাই কয় যে Tab এ কাৰ্ছৰক পৰৱৰ্তী ফিল্ড বা চেললৈ লৈ যায়, শীটত যি সোঁফালৰ পৰৱৰ্তী খালী চেল।"
       }
     },
     {
@@ -504,54 +504,54 @@
       "options": [
         {
           "en": "MS Word",
-          "as": "MS Word"
-        },
-        {
-          "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
-        },
-        {
-          "en": "MS Outlook",
-          "as": "MS Outlook"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এম এছ এক্সেল"
+        },
+        {
+          "en": "MS Outlook",
+          "as": "এম এছ আউটলুক"
+        },
+        {
+          "en": "MS PowerPoint",
+          "as": "এম এছ পাৱাৰপইণ্ট"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "MS Excel is a spreadsheet application used for calculations and data analysis.",
-        "as": "MS Excel এটা স্প্ৰেডশ্বীট এপ্লিকেশ্যন যি গণনা আৰু তথ্য বিশ্লেষণৰ বাবে ব্যৱহাৰ হয়।"
+        "en": "Microsoft Excel is a spreadsheet editor, the application that carries out calculations and data analysis.",
+        "as": "মাইক্ৰছফ্ট এক্সেল এটা স্প্ৰেডশ্বীট এডিটৰ, যি গণনা আৰু তথ্য বিশ্লেষণৰ কাম কৰি ফলাফল দেখুৱায়, যেনে যোগফল।"
       }
     },
     {
       "q": {
-        "en": "Which tab contains the Slide Show options?",
-        "as": "স্লাইড শ্ব' বিকল্প কোন টেবত আছে?"
+        "en": "Which tab holds the commands for running a presentation?",
+        "as": "উপস্থাপন চলোৱাৰ আদেশবোৰ কোন টেবত থাকে?"
       },
       "options": [
         {
           "en": "View",
-          "as": "View"
+          "as": "View (ভিউ)"
+        },
+        {
+          "en": "Home",
+          "as": "Home (হোম)"
         },
         {
           "en": "Slide Show",
           "as": "স্লাইড শ্ব'"
         },
         {
-          "en": "Home",
-          "as": "Home"
-        },
-        {
           "en": "Insert",
-          "as": "Insert"
+          "as": "Insert (ইনছাৰ্ট)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The Slide Show tab contains the slide show options in PowerPoint.",
-        "as": "PowerPoint ত Slide Show টেবত স্লাইড শ্ব'ৰ বিকল্প থাকে।"
+        "en": "PowerPoint groups the commands that run a presentation on the Slide Show tab of the ribbon, next to the Home tab.",
+        "as": "PowerPoint এ উপস্থাপন চলোৱা আদেশবোৰ ৰিবনৰ Slide Show টেবত ৰাখে, যি Home টেবৰ কাষতে সোঁফালে থাকে।"
       }
     },
     {
@@ -562,25 +562,25 @@
       "options": [
         {
           "en": "TIME()",
-          "as": "TIME()"
+          "as": "TIME() (সময়)"
         },
         {
           "en": "TODAY()",
-          "as": "TODAY()"
-        },
-        {
-          "en": "NOW()",
-          "as": "NOW()"
+          "as": "TODAY() (আজি)"
         },
         {
           "en": "DATE()",
-          "as": "DATE()"
+          "as": "DATE() (তাৰিখ)"
+        },
+        {
+          "en": "NOW()",
+          "as": "NOW() (এতিয়া)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "NOW() returns the current date and time.",
-        "as": "NOW() য়ে বৰ্তমান তাৰিখ আৰু সময় ঘূৰাই দিয়ে।"
+        "en": "NOW() returns the current date together with the current time, unlike TODAY() which gives only the date.",
+        "as": "NOW() এ বৰ্তমান তাৰিখৰ সৈতে ঘড়ীৰ সময় ঘূৰাই দিয়ে, TODAY() এ কেৱল তাৰিখ দিয়াৰ বিপৰীতে সময় নিদিয়ে।"
       }
     },
     {
@@ -590,26 +590,26 @@
       },
       "options": [
         {
-          "en": "MAX",
-          "as": "MAX"
+          "en": "MIN",
+          "as": "MIN (সৰ্বনিম্ন)"
         },
         {
-          "en": "MIN",
-          "as": "MIN"
+          "en": "MAX",
+          "as": "MAX (সৰ্বাধিক)"
         },
         {
           "en": "SMALL",
-          "as": "SMALL"
+          "as": "SMALL (সৰু)"
         },
         {
           "en": "AVERAGE",
-          "as": "AVERAGE"
+          "as": "AVERAGE (গড়)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The MIN function returns the smallest value from a range of numbers.",
-        "as": "MIN ফাংচনে সংখ্যাৰ পৰিসৰৰ পৰা আটাইতকৈ সৰু মান ঘূৰাই দিয়ে।"
+        "en": "MIN returns the smallest value found in a range of numbers, which is the opposite of what MAX gives back.",
+        "as": "MIN এ সংখ্যাৰ পৰিসৰত থকা আটাইতকৈ সৰু মান ঘূৰাই দিয়ে, MAX এ দিয়া সৰ্বাধিক মানৰ ঠিক ওলোটা।"
       }
     },
     {
@@ -619,26 +619,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "en": "Ctrl + O",
+          "as": "Ctrl + O (খোলা)"
         },
         {
-          "en": "Ctrl + O",
-          "as": "Ctrl + O"
+          "en": "Ctrl + S",
+          "as": "Ctrl + S (চেভ)"
         },
         {
           "en": "Ctrl + N",
-          "as": "Ctrl + N"
+          "as": "Ctrl + N (নতুন)"
         },
         {
           "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Ctrl + S is used to save a document.",
-        "as": "নথিপত্ৰ সংৰক্ষণ (save) কৰিবলৈ Ctrl + S ব্যৱহাৰ হয়।"
+        "en": "The Control key table lists Ctrl + S against Save, so the shortcut saves the document that is currently open.",
+        "as": "Control key তালিকাত Ctrl + S ৰ কাষত Save দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বৰ্তমান খোলা নথি চেভ কৰি ৰাখে।"
       }
     },
     {
@@ -648,26 +648,26 @@
       },
       "options": [
         {
-          "en": "Pie chart",
-          "as": "পাই চাৰ্ট"
+          "en": "Area chart",
+          "as": "এৰিয়া চাৰ্ট"
         },
         {
           "en": "Scatter chart",
           "as": "স্কেটাৰ চাৰ্ট"
         },
         {
-          "en": "Area chart",
-          "as": "এৰিয়া চাৰ্ট"
+          "en": "Pie chart",
+          "as": "পাই চাৰ্ট"
         },
         {
           "en": "Line chart",
           "as": "লাইন চাৰ্ট"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "A pie chart is best for showing parts of a whole.",
-        "as": "সম্পূৰ্ণৰ অংশ দেখুওৱাৰ বাবে পাই চাৰ্ট (Pie chart) আটাইতকৈ উপযুক্ত।"
+        "en": "A pie chart is a circular statistical graphic divided into slices to illustrate numerical proportion.",
+        "as": "পাই চাৰ্ট এটা বৃত্তীয় পৰিসংখ্যাগত চিত্ৰ, যি সংখ্যাগত অনুপাত দেখুৱাবলৈ বৃত্তটো টুকুৰা বা ছেক্টৰত ভাগ কৰে।"
       }
     },
     {
@@ -677,55 +677,55 @@
       },
       "options": [
         {
-          "en": "F5",
-          "as": "F5"
+          "en": "F12",
+          "as": "F12 (চেভ এজ)"
         },
         {
           "en": "F2",
-          "as": "F2"
+          "as": "F2 (সম্পাদনা)"
         },
         {
           "en": "F7",
-          "as": "F7"
+          "as": "F7 (বানান পৰীক্ষা)"
         },
         {
-          "en": "F12",
-          "as": "F12"
+          "en": "F5",
+          "as": "F5 (শ্ব' আৰম্ভ)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "F5 starts a slide show from the beginning in PowerPoint.",
-        "as": "PowerPoint ত F5 য়ে আৰম্ভণিৰ পৰা স্লাইড শ্ব' আৰম্ভ কৰে।"
+        "en": "The function key page says that in Microsoft PowerPoint F5 starts the slide show from the first slide.",
+        "as": "Function key পৃষ্ঠাই কয় যে মাইক্ৰছফ্ট পাৱাৰপইণ্টত F5 এ প্ৰথম স্লাইডৰ পৰা স্লাইড শ্ব' আৰম্ভ কৰে, Shift+F5 এ চলিত স্লাইডৰ পৰা।"
       }
     },
     {
       "q": {
-        "en": "Which key deletes the character to the right of the cursor?",
-        "as": "কাৰ্ছৰৰ সোঁফালৰ আখৰ মচিবলৈ কোন কি ব্যৱহাৰ হয়?"
+        "en": "Which key removes the character to the right of the cursor?",
+        "as": "কোন কিৰে কাৰ্ছৰৰ সোঁফালৰ আখৰ আঁতৰ কৰে?"
       },
       "options": [
         {
-          "en": "Insert",
-          "as": "Insert"
+          "en": "Delete",
+          "as": "Delete (ডিলিট)"
         },
         {
           "en": "Escape",
-          "as": "Escape"
+          "as": "Escape (এস্কেপ)"
         },
         {
-          "en": "Delete",
-          "as": "Delete"
+          "en": "Insert",
+          "as": "Insert (ইনছাৰ্ট)"
         },
         {
           "en": "Backspace",
-          "as": "Backspace"
+          "as": "Backspace (বেকস্পেছ)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The Delete key deletes the character to the right of the cursor.",
-        "as": "Delete কীয়ে কাৰ্ছৰৰ সোঁফালে থকা আখৰটো মচে।"
+        "en": "The delete key is also called the forward delete key because it removes the character ahead of the cursor.",
+        "as": "ডিলিট কীক ফৰৱাৰ্ড ডিলিট বুলিও বোলা হয়, কাৰণ ই কাৰ্ছৰৰ সন্মুখত বা তলত থকা আখৰ আঁতৰ কৰি আগবাঢ়ে।"
       }
     }
   ]

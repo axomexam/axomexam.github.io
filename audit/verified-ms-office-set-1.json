@@ -1,0 +1,397 @@
+{
+ "batch": 363,
+ "file": "data/mock-test/computer/ms-office/set-1.json",
+ "subject": "MS Office (Set 1)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 14,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Undo",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-Z|{{keypress|Ctrl|Z}}]] || [[Undo]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "Landscape",
+   "source": "https://en.wikipedia.org/wiki/Page_orientation",
+   "quote": "pictures with more width than height",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "Ctrl + T",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched Wikipedia full text for 'Ctrl+T font dialog' and 'Font dialog PowerPoint': no article carries it; the Control key table gives Ctrl+T as 'Open new tab', so the PowerPoint-specific meaning is undocumented on-wiki"
+  },
+  {
+   "q": 3,
+   "answer": "Animation",
+   "source": "https://en.wikipedia.org/wiki/Animation",
+   "quote": "played in sequence to create the illusion of moving images",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 4,
+   "answer": "F2",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F2 in Excel edits the current selected cell",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "MS Word",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Word",
+   "quote": "is a word processing program developed by Microsoft",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 6,
+   "answer": "SUM",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "SUM function that adds up all the numbers within a range",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "answer": "Footnote",
+   "source": "https://en.wikipedia.org/wiki/Note_(typography)",
+   "quote": "Text placed at the bottom of a page or at the end of a chapter",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "Ctrl + O",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-O|{{keypress|Ctrl|O}}]] || Open",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "Esc",
+   "source": "https://en.wikipedia.org/wiki/Esc_key",
+   "quote": "System or application software often interprets this as \"stop\", \"cancel\" or \"exit\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "Sort",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+   "quote": "sort rows and columns",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "Setting margins and indents",
+   "source": "https://en.wikipedia.org/wiki/Text_editor",
+   "quote": "rulers, margins and multiple font selection",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "Track Changes",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'track changes Microsoft Word review': Microsoft Word and History of Microsoft Word never mention the feature"
+  },
+  {
+   "q": 13,
+   "answer": "Home",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Home tab PowerPoint new slide ribbon': Microsoft Office 2007 mentions only the Insert tab (for SmartArt), never the Home tab or New Slide"
+  },
+  {
+   "q": 14,
+   "answer": "Mail Merge",
+   "source": "https://en.wikipedia.org/wiki/Mail_merge",
+   "quote": "Mail merge consists of combining mail and letters",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "TODAY()",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'TODAY function returns the current date' and 'list of Microsoft Excel functions': no Wikipedia article documents TODAY()"
+  },
+  {
+   "q": 16,
+   "answer": "Tab",
+   "source": "https://en.wikipedia.org/wiki/Tab_key",
+   "quote": "moves the cursor to the next field",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "answer": "MS Excel",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+   "quote": "is a spreadsheet editor developed by Microsoft",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 18,
+   "answer": "Slide Show",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Home tab PowerPoint new slide ribbon' and 'slide show tab': no article names the Slide Show tab"
+  },
+  {
+   "q": 19,
+   "answer": "NOW()",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'NOW function returns current date and time': no Wikipedia article documents NOW()"
+  },
+  {
+   "q": 20,
+   "answer": "MIN",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'MIN function returns the smallest number': no Wikipedia article documents MIN()"
+  },
+  {
+   "q": 21,
+   "answer": "Ctrl + S",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-S|{{keypress|Ctrl|S}}]] || Save",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "answer": "Pie chart",
+   "source": "https://en.wikipedia.org/wiki/Pie_chart",
+   "quote": "circular statistical graphic which is divided into slices to illustrate numerical proportion",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "F5",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "In Microsoft PowerPoint, F5 starts the slide show",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "Delete",
+   "source": "https://en.wikipedia.org/wiki/Delete_key",
+   "quote": "the character ahead of or beneath the cursor",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 1,
+   "field": "stem",
+   "was": "What is the default slide orientation in PowerPoint?",
+   "now": "Which page orientation is used when the page is wider than it is tall?",
+   "source": "https://en.wikipedia.org/wiki/Page_orientation",
+   "quote": "pictures with more width than height",
+   "why": "the PowerPoint default is a product setting no article records; the orientation definition is sourced and Landscape stays the key"
+  },
+  {
+   "q": 3,
+   "field": "stem",
+   "was": "Which effect makes text appear one line at a time?",
+   "now": "Which technique plays pictures in sequence to create the illusion of moving images?",
+   "source": "https://en.wikipedia.org/wiki/Animation",
+   "quote": "played in sequence to create the illusion of moving images",
+   "why": "the line-by-line animation behaviour is not on any page; the definition of animation is, and Animation stays the key"
+  },
+  {
+   "q": 6,
+   "field": "stem + key",
+   "was": "Which function is used for a logical test? (IF)",
+   "now": "Which function adds up all the numbers within a range? (SUM)",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "SUM function that adds up all the numbers within a range",
+   "why": "no Wikipedia page documents IF(); SUM is documented, so the question moved to it and the key moved to option A"
+  },
+  {
+   "q": 8,
+   "field": "stem + key",
+   "was": "Which shortcut is common to save a file in all MS Office applications? (Ctrl+S)",
+   "now": "Which shortcut is used to open an existing file? (Ctrl+O)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-O|{{keypress|Ctrl|O}}]] || Open",
+   "why": "the 'common to all Office apps' claim is unsourced and duplicated Q21's save question; Ctrl+O is in the Control key table"
+  },
+  {
+   "q": 10,
+   "field": "stem + key",
+   "was": "Which feature shows only the rows that meet a condition? (Filter)",
+   "now": "Which feature arranges the rows of a spreadsheet in a chosen order? (Sort)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+   "quote": "sort rows and columns",
+   "why": "the filter-by-condition wording is not on the Excel page; sorting is"
+  },
+  {
+   "q": 18,
+   "field": "stem",
+   "was": "Which tab contains the Slide Show options?",
+   "now": "Which tab holds the commands for running a presentation?",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: the answer text 'Slide Show' was printed in the stem. Reworded; the tab fact itself has no Wikipedia page"
+  },
+  {
+   "q": 24,
+   "field": "stem",
+   "was": "Which key deletes the character to the right of the cursor?",
+   "now": "Which key removes the character to the right of the cursor?",
+   "source": "https://en.wikipedia.org/wiki/Delete_key",
+   "quote": "the character ahead of or beneath the cursor",
+   "why": "crosscheck rule A flagged 'Delete' inside the stem; 'removes' keeps the meaning and the key"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "Ctrl + B / T / F / P",
+   "now": "Ctrl + B (বল্ড) / Ctrl + T (ফণ্ট) / Ctrl + F (ফাইণ্ড) / Ctrl + P (প্ৰিণ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + B || Bold",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "F7 / F1 / F5 / F2",
+   "now": "F7 (বানন পৰীক্ষা) / F1 (সহায়) / F5 (শ্ব' আৰম্ভ) / F2 (সম্পাদনা)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F7 checks spelling",
+   "why": "bare function keys"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "MS Word / MS PowerPoint / MS Access / MS Excel",
+   "now": "এম এছ ৱৰ্ড / এম এছ পাৱাৰপইণ্ট / এম এছ এক্সেছ / এম এছ এক্সেল",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Word",
+   "quote": "Microsoft Word",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "SUM / COUNT / NOW / IF",
+   "now": "SUM (যোগ) / COUNT (গণনা) / NOW (তাৰিখ-সময়) / IF (চৰ্ত)",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "SUM function",
+   "why": "bare function names"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "Ctrl + P / S / X / O",
+   "now": "Ctrl + P (প্ৰিণ্ট) / Ctrl + S (চেভ) / Ctrl + X (কাট) / Ctrl + O (খোলা)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + X || Cut",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "Tab / Enter / Esc",
+   "now": "Tab (টেব) / Enter (এণ্টাৰ) / Esc (এস্ক)",
+   "source": "https://en.wikipedia.org/wiki/Esc_key",
+   "quote": "escape key",
+   "why": "bare key names"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "Home / View",
+   "now": "Home (হোম) / View (ভিউ)",
+   "source": "https://en.wikipedia.org/wiki/Ribbon_(user_interface)",
+   "quote": "tabs",
+   "why": "bare tab names"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "DATEVALUE / TODAY() / DAY / NOW()",
+   "now": "DATEVALUE (তাৰিখ মান) / TODAY() (আজি) / DAY (দিন) / NOW() (এতিয়া)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names; glossed from the function meanings"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "Enter / Shift / Esc / Tab",
+   "now": "Enter (এণ্টাৰ) / Shift (শ্বিফ্ট) / Esc (এস্ক) / Tab (টেব)",
+   "source": "https://en.wikipedia.org/wiki/Tab_key",
+   "quote": "Tab",
+   "why": "bare key names"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "MS Word / MS PowerPoint / MS Outlook / MS Excel",
+   "now": "এম এছ ৱৰ্ড / এম এছ পাৱাৰপইণ্ট / এম এছ আউটলুক / এম এছ এক্সেল",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+   "quote": "Microsoft Excel",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "View / Home / Insert",
+   "now": "View (ভিউ) / Home (হোম) / Insert (ইনছাৰ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Ribbon_(user_interface)",
+   "quote": "tabs",
+   "why": "bare tab names"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "TIME() / TODAY() / NOW() / DATE()",
+   "now": "TIME() (সময়) / TODAY() (আজি) / NOW() (এতিয়া) / DATE() (তাৰিখ)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "MAX / MIN / SMALL / AVERAGE",
+   "now": "MAX (সৰ্বাধিক) / MIN (সৰ্বনিম্ন) / SMALL (সৰু) / AVERAGE (গড়)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "Ctrl + S / O / N / P",
+   "now": "Ctrl + S (চেভ) / Ctrl + O (খোলা) / Ctrl + N (নতুন) / Ctrl + P (প্ৰিণ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + N || New",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": "F5 / F2 / F7 / F12",
+   "now": "F5 (শ্ব' আৰম্ভ) / F2 (সম্পাদনা) / F7 (বানন পৰীক্ষা) / F12 (চেভ এজ)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F12 opens development tools",
+   "why": "bare function keys"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "Insert / Escape / Delete / Backspace",
+   "now": "Insert (ইনছাৰ্ট) / Escape (এস্কেপ) / Delete (ডিলিট) / Backspace (বেকস্পেছ)",
+   "source": "https://en.wikipedia.org/wiki/Delete_key",
+   "quote": "delete key",
+   "why": "bare key names"
+  }
+ ],
+ "deep_check": {
+  "summary": "19 of 25 answers carry a Wikipedia quote. Six are Microsoft UI facts no Wikipedia article documents (Ctrl+T Font dialog in PowerPoint, Track Changes, the Home tab's New Slide command, the Slide Show tab, TODAY() and NOW() and MIN()); each was searched with the full-text API and the search terms are recorded, and the questions are kept because the bank cannot drop them. Six premises were rebuilt on sourced claims (orientation definition, animation definition, SUM, Ctrl+O, Sort) and two stems were reworded for crosscheck rule A (Q18, Q24)."
+ }
+}

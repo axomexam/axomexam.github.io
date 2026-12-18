@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 362 (batches 1 to 362) |
+| Audited with a ledger | 363 (batches 1 to 363) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 120 files, 3,000 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,716 |
+| Left | 119 files, 2,975 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,741 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,399 |
-| Explanations improved | 11,573 |
+| Structural fixes (answer text did not match its option) | 3,407 |
+| Explanations improved | 11,598 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-10.json` (batch 363) |
+| Next file, alphabetically | `data/mock-test/computer/ms-office/set-10.json` (batch 364) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,22 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 363, the ms-office sub-bank is product documentation
+
+`computer/ms-office/set-1.json` (batch 363). comp-fundamentals set-10 was already batch 354, so the path order
+moved to ms-office. 0 wrong keys, 8 corrections, 19 of 25 answers quoted, 6 questions with no Wikipedia source.
+
+- `Function key` and `Control key` are the two pages that make this sub-bank auditable: "F2 in Excel edits the
+  current selected cell", "In Microsoft PowerPoint, F5 starts the slide show", and the Ctrl-row table for
+  Ctrl+Z/Z, Ctrl+O, Ctrl+S. The same table kills "Ctrl+T opens the Font dialog" - it says Ctrl+T is "Open new
+  tab".
+- Five premises were rebuilt on sourced claims: default slide orientation -> definition of landscape; line-by-
+  line animation -> definition of animation; IF -> SUM (Spreadsheet); save-common-to-Office -> Ctrl+O; Filter ->
+  Sort (Microsoft Excel).
+- Six facts have no article at all even after a full-text search: Ctrl+T Font dialog, Track Changes, Home tab
+  New Slide, Slide Show tab, TODAY(), NOW(), MIN(). Recorded as `no_wikipedia_article` in the verified file.
+  Open question for the owner: accept Microsoft documentation for this sub-bank, or rebuild them.
 
 ### Batch 362, "the brain of the computer" is not on the CPU page
 
