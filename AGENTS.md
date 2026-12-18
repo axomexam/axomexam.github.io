@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 351 (batches 1 to 351) |
+| Audited with a ledger | 352 (batches 1 to 352) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 1 GK file, 25 questions |
-| Questions scanned | 13,441 |
+| Left | 0 GK files, 0 questions — GK bank fully audited |
+| Questions scanned | 13,466 |
 | Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,370 |
-| Explanations improved | 11,298 |
+| Explanations improved | 11,323 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-9.json` |
+| Next file, alphabetically | none — all GK files have ledgers |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,12 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 352, the last GK file and the cleanest
+
+Set-9 (Gandhian era) had no wrong keys, no unsourced claim and no stem needing a change: 25 questions, 25
+verified quotes, zero defects. Only positions needed work, 24 keys at A and one at B, rebalanced interleaved to
+A7 B6 C6 D6. This closes the indian-history series (set-1 to set-9, 225 questions) and the whole GK bank.
 
 ### Batch 351, the same wrong stem in two sets
 
