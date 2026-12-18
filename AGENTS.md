@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 418 ledgers (batch numbers 1 to 419, **383 was never used**) |
+| Audited with a ledger | 419 ledgers (batch numbers 1 to 420, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 64 files, 1,600 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic sets 7-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 15,116 |
+| Left | 63 files, 1,575 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic sets 8-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 15,141 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 12,930 |
+| Explanations improved | 12,955 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-7.json` (batch 420) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-8.json` (batch 421) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 420, a fraction that is a percentage, and why the obvious replacement failed rule A
+
+`math/arithmetic/set-7.json` (profit, loss, discount, percentage), deep mode: **0 wrong keys, 1 duplicate fact**,
+25 explanations rewritten, **18 swaps**, **22 of 25 sourced** (highest of the run), blind read **25/25**.
+
+- **6/5 and 120% are the same fact.** Q17 asked for the profit percent at 120% of cost and Q18 at 6/5 of cost; both answer
+  20%. Q18 now tests overheads, where repairs raise the effective cost to 500 and the profit is 100 on 500.
+- **Rule A can veto the better-sounding replacement.** A marked-up-then-discounted item would have been the natural new
+  fact, but its stem prints the percentages that make up the answer. Overheads avoided that.
+- **`Profit (accounting)` is useless as a source** - its short description is "Income distributed to BSC". Use `Markup
+  (business)` for trade profit and loss, and `Discounts and allowances` for discounts.
 
 ### Batch 419, arithmetic sets 6 to 10 exist, and the second clean file
 

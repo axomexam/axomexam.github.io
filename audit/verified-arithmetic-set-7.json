@@ -1,0 +1,390 @@
+{
+ "batch": 420,
+ "file": "data/mock-test/math/arithmetic/set-7.json",
+ "subject": "Arithmetic (Set 7, profit, loss, discount and percentage)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 3,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "30",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "a percentage is a ratio out of 100"
+  },
+  {
+   "q": 1,
+   "answer": "40",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence inverts a percentage increase"
+  },
+  {
+   "q": 2,
+   "answer": "20%",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the profit is the gap between cost and selling price"
+  },
+  {
+   "q": 3,
+   "answer": "10%",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the loss is the same gap, taken the other way"
+  },
+  {
+   "q": 4,
+   "answer": "50",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the loss is the gap between cost and selling price"
+  },
+  {
+   "q": 5,
+   "answer": "25%",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the same gap, 100 on a cost of 400"
+  },
+  {
+   "q": 6,
+   "answer": "30",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the same ratio idea, half of 60"
+  },
+  {
+   "q": 7,
+   "answer": "400",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the same ratio idea, the whole found from 10% of it"
+  },
+  {
+   "q": 8,
+   "answer": "450",
+   "source": "https://en.wikipedia.org/wiki/Discounts_and_allowances",
+   "quote": "Reductions applied to the basic sale price of goods or services",
+   "verdict": "confirmed",
+   "note": "a discount is a reduction on the sale price, so the price falls by 10% of 500"
+  },
+  {
+   "q": 9,
+   "answer": "(Profit / CP) × 100",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the profit-percent formula"
+  },
+  {
+   "q": 10,
+   "answer": "500",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the selling price is the cost plus the profit"
+  },
+  {
+   "q": 11,
+   "answer": "75%",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the same ratio idea, three quarters as a percentage"
+  },
+  {
+   "q": 12,
+   "answer": "25%",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the same ratio idea, a rise of 10 on a base of 40"
+  },
+  {
+   "q": 13,
+   "answer": "72",
+   "source": "https://en.wikipedia.org/wiki/Discounts_and_allowances",
+   "quote": "Reductions applied to the basic sale price of goods or services",
+   "verdict": "confirmed",
+   "note": "the same reduction, applied twice in succession"
+  },
+  {
+   "q": 14,
+   "answer": "400",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the selling price is the cost less the loss"
+  },
+  {
+   "q": 15,
+   "answer": "150",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the same ratio idea, the remaining 75% of 200"
+  },
+  {
+   "q": 16,
+   "answer": "600",
+   "source": "https://en.wikipedia.org/wiki/Discounts_and_allowances",
+   "quote": "Reductions applied to the basic sale price of goods or services",
+   "verdict": "confirmed",
+   "note": "the same reduction, a quarter off the marked price"
+  },
+  {
+   "q": 17,
+   "answer": "20%",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the selling price is 120% of cost, so the gap is 20%"
+  },
+  {
+   "q": 18,
+   "answer": "20%",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the repairs join the cost, so the gap is measured against 500"
+  },
+  {
+   "q": 19,
+   "answer": "900",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the selling price is the cost plus a tenth of it"
+  },
+  {
+   "q": 20,
+   "answer": "25%",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the same ratio idea, 15 out of 60"
+  },
+  {
+   "q": 21,
+   "answer": "25%",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "the selling price is three quarters of cost, so the gap is a quarter"
+  },
+  {
+   "q": 22,
+   "answer": "121",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence compounds two percentage rises"
+  },
+  {
+   "q": 23,
+   "answer": "25%",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "verdict": "confirmed",
+   "note": "twenty cost prices equal sixteen selling prices, so each sale is a quarter above cost"
+  },
+  {
+   "q": 24,
+   "answer": "20%",
+   "source": "https://en.wikipedia.org/wiki/Discounts_and_allowances",
+   "quote": "Reductions applied to the basic sale price of goods or services",
+   "verdict": "confirmed",
+   "note": "the same reduction, 20 off a marked price of 100"
+  }
+ ],
+ "verification_note": "Every key was computed: 20% of 150, 50/1.25, 20 on 100, 20 on 200, 500-450, 100 on 400, half of 60, 40 x 10, 500 less 50, 600/1.20, 3/4 as a percentage, 10 on 40, 100 x 0.9 x 0.8, 380/0.95, 75% of 200, 800 x 0.75, 120% less 100%, effective cost 500 against 600, 990/1.10, 15 of 60, 3/4 of cost, 100 x 1.1 x 1.1, 20/16, and 20 of 100.",
+ "corrected": [
+  {
+   "q": 18,
+   "field": "stem",
+   "was": "If the selling price is 6/5 of the cost price, the profit percent is:",
+   "now": "An article bought for 400 with 100 spent on repairs is sold for 600. The profit percent is:",
+   "source": "https://en.wikipedia.org/wiki/Markup_(business)",
+   "quote": "Difference between the cost and the selling price of a good or service",
+   "why": "Q17 already asked for the profit percent when the selling price is 120% of cost, and 6/5 is exactly 120%, so the file asked one fact twice with the same answer. Q18 now brings in overheads, which the file never covered: the repairs raise the effective cost to 500, so the profit is 100 on 500, which is 20%. That answer was already among its four options, and no percentage is printed in the stem"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 40 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10% unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 25% unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 400 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key formula unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 75% unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 72 unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 400 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 150 unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 600 unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 20% unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance after the stem rewrite, key text 20% unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 900 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 25% unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 25% unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 121 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 25% unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 20% unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Profit, loss, discount and percentage. All 25 keys are correct and every one was computed. One duplicate fact: Q17 and Q18 both asked for the profit percent when the selling price is 1.2 times the cost, so Q18 now brings in repairs, which raise the effective cost. No structural and no language defect. All 25 explanations were rewritten. The file arrived with all 25 keys on A, so 18 moves were needed. Sourcing is 22 of 25, the highest of the run."
+ },
+ "blind_full": {
+  "seed": 420,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}
