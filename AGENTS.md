@@ -7107,7 +7107,7 @@ items were written during batches 175 to 211 and still apply.
 |---|---|
 | Files in `data/content/gk/` | 221 |
 | Audited with a ledger | 429 ledgers (batch numbers 1 to 430, **383 was never used**) |
-| Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
+| Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
 | Left | 53 files, 1,325 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-7 done, 3 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
 | Questions scanned | 15,391 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
@@ -8638,6 +8638,25 @@ never into `.git/config`:
 
     git push https://axomexam:<PAT>@github.com/axomexam/axomexam.github.io.git audit/batches-331-352
     tools/safe-push.sh origin main "https://axomexam:<PAT>@github.com/axomexam/axomexam.github.io.git"
+
+### Push of batches 353 to 430, 18 December 2026
+
+PR #118, squash merged as `2a42a0f` (tree identical to `f2cfbd8`), Pages build for `2a42a0f` completed with
+conclusion success, record commit `b0755db` pushed with the same guarded fast-forward. 78 batches, 77 files, 1,925
+questions, 139 structural fixes, 0 wrong answers.
+
+**The credential lesson, second time.** The platform `GITHUB_TOKEN` belongs to `ARATI1880`, which has **pull only** on
+this repo, so `git push` and `PUT /pulls` both return 403 and `create_pr` is useless. The PAT that works belongs to
+`axomexam` and has admin. It is **not** in the remote URL - `git remote get-url origin` returns a plain HTTPS URL with no
+credentials - so the recipe in the section above is wrong on that point. Load the PAT without echoing it (`read -s`),
+confirm it with `GET /user` and `GET /repos/...` before doing anything else, then push with the URL inline. `tools/safe-push.sh`
+accepts a remote URL as its third argument, so pass the token URL there too, otherwise the guarded push falls back to the
+platform token and 403s after the fast-forward check.
+
+**Pre-push sweep on 77 files, not just the last one.** `audit_file --check` 77/77 PASS, `no_removal --file` 77/77 PASS,
+`verified_coverage --all` PASS, `dup_answers` no conflict inside `data/mock-test`. Note that `no_removal.py --base` only
+walks `data/content/`, so mock-test files need `--file` one at a time; without it the tool prints "no data file changed"
+and looks like a pass.
 
 PR #117 squash merged as `b9791dc` (tree identical to `db6a94d`), Pages build completed successfully, and the
 live files serve the new keys (`gk/indian-history/set-9.json` returns ABCD ABCD ... and `gk/polity/set-13.json`
