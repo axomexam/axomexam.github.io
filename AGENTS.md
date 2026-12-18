@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 377 (batches 1 to 377) |
+| Audited with a ledger | 378 (batches 1 to 378) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 105 files, 2,625 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 14,091 |
+| Left | 104 files, 2,600 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 14,116 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,437 |
-| Explanations improved | 11,948 |
+| Structural fixes (answer text did not match its option) | 3,440 |
+| Explanations improved | 11,973 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-5.json` (batch 378) |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-6.json` (batch 379) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 378, the duplicate scan has a blind spot
+
+`english/grammar/set-5.json`, strict mode: 0 wrong keys, 3 duplicates, 4 AS blanks, **B=18 (72%), run 9**,
+8 of 25 quoted, blind read **25/25**.
+
+- **Answer-text matching misses duplicates that differ in granularity.** set-5 Q17 "I prefer coffee to tea." and
+  set-3 Q4 "I prefer tea ___ coffee." -> "to" are the same fact, but `to` never equals a sentence, so the scan
+  stayed silent. When a file has sentence-choice items, also compare the *rule* being tested, by reading.
+- Worst spread so far: B=18 of 25 with a run of 9 (keys `CBBCBBABCBBCBBBBBBBBBCCBB`). Rebalancing is a straight
+  option-object swap once the key is set first.
+- `Tag question` gives exactly one usable English line ("Let's start, shall we?") and nothing for isn't-he or
+  aren't-I. `English plurals` carries a plural table (crisis -> crises) that is handy for Greek plurals.
+  `Multilingualism`, `Optimism`, `Duke`, `Imperative mood`, `English articles` all quote cleanly.
 
 ### Batch 377, error spotting cannot hide its own answer
 
