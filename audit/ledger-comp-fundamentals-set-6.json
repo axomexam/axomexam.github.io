@@ -1,0 +1,151 @@
+{
+ "batch": 359,
+ "file": "data/mock-test/computer/comp-fundamentals/set-6.json",
+ "subject": "Computer Fundamentals (Set 6)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 25,
+  "language_fixes": 11,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No key was wrong and no fact was unsourced. One structural defect: '1 GB is equal to' offered 1000 MB alongside the keyed 1024 MB, and the Gigabyte page calls 1000 cubed the standard definition and 1024 cubed a discouraged meaning, so the stem now says 'In binary terms' - the same trap as batch 355 Q14, this time in a different set. Eleven questions had Assamese options that were pure ASCII (numbers, acronyms, product names, key combinations) and now carry Assamese glosses. Positions arrived A8 B9 C5 D3 with run 2, which the tool accepts but which is off the house target, so the file was rebalanced to A7 B6 C6 D6."
+ },
+ "defects": [
+  {
+   "q": 5,
+   "type": "structural",
+   "detail": "1 GB = 1024 MB is the binary reading; the SI option 1000 MB was on offer, so the stem needed the qualifier"
+  },
+  {
+   "q": 5,
+   "type": "language",
+   "detail": "unit options had no Assamese text"
+  },
+  {
+   "q": 7,
+   "type": "language",
+   "detail": "RAM/ROM bare acronyms"
+  },
+  {
+   "q": 8,
+   "type": "language",
+   "detail": "RAM/DVD bare acronyms"
+  },
+  {
+   "q": 10,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 11,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 12,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 13,
+   "type": "language",
+   "detail": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 14,
+   "type": "language",
+   "detail": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 15,
+   "type": "language",
+   "detail": "key names without Assamese gloss"
+  },
+  {
+   "q": 18,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 21,
+   "type": "language",
+   "detail": "product names untranslated"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   5
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   5,
+   7,
+   8,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   18,
+   21
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=8 B=9 C=5 D=3, longest run 2 (gate PASS, off target)",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 359,
+  "picked": [
+   2,
+   12,
+   15,
+   16,
+   18
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 24,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-6.json",
+  "audit/ledger-comp-fundamentals-set-6.json",
+  "audit/report-batch-359.md"
+ ]
+}

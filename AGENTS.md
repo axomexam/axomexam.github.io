@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 358 (batches 1 to 358) |
+| Audited with a ledger | 359 (batches 1 to 359) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 124 files, 3,100 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,616 |
+| Left | 123 files, 3,075 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,641 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,389 |
-| Explanations improved | 11,473 |
+| Structural fixes (answer text did not match its option) | 3,390 |
+| Explanations improved | 11,498 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-6.json` (batch 359) |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-7.json` (batch 360) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,27 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 359, the GB trap again, in a different set
+
+`computer/comp-fundamentals/set-6.json`: no wrong key, no unsourced fact, one structural defect - and it is
+batch 355's Q14 again in another file. "1 GB is equal to?" offered 1000 MB next to the keyed 1024 MB, and the
+Gigabyte page calls 1000 cubed "a standard definition" and 1024 cubed "a discouraged meaning". Any MB/GB
+question whose options include the SI value needs "In binary terms" in the stem. Expect this pair again.
+
+Two sourcing notes worth keeping:
+
+- Soft copy is not a dead label: Hard copy says "A file that can be viewed on a screen without being printed is
+  sometimes called a soft copy", and Federal Standard 1037C calls it "a nonpermanent display image".
+- "Primary memory" is better sourced from Computer memory ("The terms memory, main memory, and primary storage
+  are also used for computer memory. Computer memory is often referred to as RAM") than from Computer data
+  storage, where RAM appears only in an image caption.
+
+Eleven questions had Assamese options that were pure ASCII - unit sizes, RAM/ROM, Office product names, Ctrl
+combinations, key names. Gloss them in Assamese rather than leaving the Latin string alone.
+
+Positions arrived A8 B9 C5 D3 with run 2. The position tool passes that, but the house target is A7 B6 C6 D6,
+so rebalance even when the tool is happy.
 
 ### Batch 358, two negative stems and nothing else
 

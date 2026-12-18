@@ -1,0 +1,305 @@
+{
+ "batch": 359,
+ "file": "data/mock-test/computer/comp-fundamentals/set-6.json",
+ "subject": "Computer Fundamentals (Set 6)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 24,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Basic Input Output System",
+   "source": "https://en.wikipedia.org/wiki/BIOS",
+   "quote": "Basic Input/Output System",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "Arithmetic Logic Unit",
+   "source": "https://en.wikipedia.org/wiki/Arithmetic_logic_unit",
+   "quote": "an arithmetic logic unit (ALU) is a combinational digital circuit that performs arithmetic and bitwise operations",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "Mouse",
+   "source": "https://en.wikipedia.org/wiki/Computer_mouse",
+   "quote": "is a hand-held pointing device that detects two-dimensional motion relative to a surface",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 3,
+   "answer": "Monitor",
+   "source": "https://en.wikipedia.org/wiki/Hard_copy",
+   "quote": "A file that can be viewed on a screen without being printed is sometimes called a soft copy",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 4,
+   "answer": "Touch screen",
+   "source": "https://en.wikipedia.org/wiki/Touchscreen",
+   "quote": "It consists of both an input device (a touch panel) and an output device (a visual display).",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "1024 MB",
+   "source": "https://en.wikipedia.org/wiki/Gigabyte",
+   "quote": "meaning of 1024<sup>3</sup> bytes",
+   "verdict": "confirmed",
+   "note": "the full sentence reads '... as well as a discouraged meaning of 1024 cubed bytes'; the SI definition in the same sentence is why the stem now says 'in binary terms'"
+  },
+  {
+   "q": 6,
+   "answer": "4 bits",
+   "source": "https://en.wikipedia.org/wiki/Nibble",
+   "quote": "is a unit of information consisting of four bits",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "answer": "ROM",
+   "source": "https://en.wikipedia.org/wiki/Read-only_memory",
+   "quote": "is a form of non-volatile memory used in computers",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "RAM",
+   "source": "https://en.wikipedia.org/wiki/Computer_memory",
+   "quote": "Computer memory is often referred to as",
+   "verdict": "confirmed",
+   "note": "the Computer memory lead: 'The terms memory, main memory, and primary storage are also used for computer memory. Computer memory is often referred to as RAM'"
+  },
+  {
+   "q": 9,
+   "answer": "Graphical User Interface",
+   "source": "https://en.wikipedia.org/wiki/Graphical_user_interface",
+   "quote": "A graphical user interface, or GUI",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "Operating system",
+   "source": "https://en.wikipedia.org/wiki/Operating_system",
+   "quote": "An operating system (OS) is system software that manages computer hardware and software resources",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "MS Excel",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+   "quote": "Microsoft Excel, or simply Excel, is a spreadsheet editor developed by Microsoft",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "Linux",
+   "source": "https://en.wikipedia.org/wiki/Linux",
+   "quote": "is a family of free and open-source software Unix-like operating systems based on the Linux kernel",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "Ctrl + Z",
+   "source": "https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts",
+   "quote": "Undo the last operation",
+   "verdict": "confirmed",
+   "note": "table row: Undo the last operation | Ctrl + Z"
+  },
+  {
+   "q": 14,
+   "answer": "Ctrl + A",
+   "source": "https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts",
+   "quote": "Select all in focused control or window",
+   "verdict": "confirmed",
+   "note": "table row: Select all in focused control or window | Ctrl + A"
+  },
+  {
+   "q": 15,
+   "answer": "Home",
+   "source": "https://en.wikipedia.org/wiki/Home_key",
+   "quote": "it is primarily used to return the cursor to the beginning of the line where the cursor is located",
+   "verdict": "confirmed",
+   "note": "the Home key page's Microsoft Windows section"
+  },
+  {
+   "q": 16,
+   "answer": "Uniform Resource Locator",
+   "source": "https://en.wikipedia.org/wiki/URL",
+   "quote": "A uniform resource locator (URL), colloquially known as a web address",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "answer": "Domain Name System",
+   "source": "https://en.wikipedia.org/wiki/Domain_Name_System",
+   "quote": "it translates readily memorized domain names to the numerical IP addresses",
+   "verdict": "confirmed",
+   "note": "the DNS lead continues '... needed for locating and identifying computer services and devices'"
+  },
+  {
+   "q": 18,
+   "answer": "Google Chrome",
+   "source": "https://en.wikipedia.org/wiki/Google_Chrome",
+   "quote": "Google Chrome is a cross-platform web browser developed by Google.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "Local Area Network",
+   "source": "https://en.wikipedia.org/wiki/Local_area_network",
+   "quote": "A local area network (LAN) is a computer network that interconnects computers within a limited area",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Wide Area Network",
+   "source": "https://en.wikipedia.org/wiki/Wide_area_network",
+   "quote": "A wide area network (WAN) is a telecommunications network that extends over a large geographic area.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "Norton",
+   "source": "https://en.wikipedia.org/wiki/Norton_AntiVirus",
+   "quote": "is a [[proprietary software]] [[Antivirus software|anti-virus]] and anti-[[malware]] product",
+   "verdict": "confirmed",
+   "note": "the Norton AntiVirus lead continues '... founded by Peter Norton, developed and distributed by Symantec'"
+  },
+  {
+   "q": 22,
+   "answer": "Protect a network from unauthorized access",
+   "source": "https://en.wikipedia.org/wiki/Firewall_(computing)",
+   "quote": "a firewall is a network security system that monitors and controls incoming and outgoing network traffic",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "Portable Document Format",
+   "source": "https://en.wikipedia.org/wiki/PDF",
+   "quote": "Portable Document Format (PDF), standardized as ISO 32000, is a file format developed by Adobe in 1993",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "USB port",
+   "source": "https://en.wikipedia.org/wiki/USB_flash_drive",
+   "quote": "is a data storage device that includes flash memory with an integrated USB interface",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 5,
+   "field": "stem",
+   "was": "1 GB is equal to?",
+   "now": "In binary terms, 1 GB is equal to?",
+   "source": "https://en.wikipedia.org/wiki/Gigabyte",
+   "quote": "meaning of 1024<sup>3</sup> bytes",
+   "why": "the option '1000 MB' states the SI definition the same page calls standard, so without the qualifier two options are true; 1024 MB stays the key"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "1000 MB / 1024 MB / 512 MB / 2048 MB",
+   "now": "1000 MB (মেগাবাইট) ...",
+   "source": "https://en.wikipedia.org/wiki/Megabyte",
+   "quote": "megabyte",
+   "why": "Assamese side was bare ASCII numbers"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "RAM / ROM",
+   "now": "RAM (ৰেন্ডম এক্সেছ মেমেৰী) / ROM (ৰিড অনলি মেমেৰী)",
+   "source": "https://en.wikipedia.org/wiki/Read-only_memory",
+   "quote": "Read-only memory (ROM)",
+   "why": "Assamese options were bare acronyms"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "RAM / DVD",
+   "now": "RAM (ৰেন্ডম এক্সেছ মেমেৰী) / DVD (ডিভিডি)",
+   "source": "https://en.wikipedia.org/wiki/Computer_memory",
+   "quote": "Computer memory is often referred to as",
+   "why": "Assamese options were bare acronyms"
+  },
+  {
+   "q": 10,
+   "field": "option_as",
+   "was": "MS Excel / Google Chrome / Adobe Photoshop",
+   "now": "এম এছ এক্সেল / গুগল ক্ৰোম / এড'বি ফটোশ্বপ",
+   "source": "https://en.wikipedia.org/wiki/Operating_system",
+   "quote": "An operating system (OS) is system software",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 11,
+   "field": "option_as",
+   "was": "MS Excel / MS Word / MS PowerPoint / MS Access",
+   "now": "এম এছ এক্সেল / এম এছ ৱৰ্ড / এম এছ পাৱাৰপইণ্ট / এম এছ এক্সেছ",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+   "quote": "is a spreadsheet editor developed by Microsoft",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "Windows / macOS / Linux / MS Office",
+   "now": "Windows (উইণ্ড'জ) / macOS (মেকঅ'এছ) / Linux (লিনাক্স) / MS Office (এম এছ অফিছ)",
+   "source": "https://en.wikipedia.org/wiki/Linux",
+   "quote": "is a family of free and open-source software Unix-like operating systems",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "Ctrl + Z / Ctrl + C / Ctrl + X / Ctrl + V",
+   "now": "Ctrl + Z (আনডু) / Ctrl + C (কপি) / Ctrl + X (কাট) / Ctrl + V (পেষ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts",
+   "quote": "Undo the last operation",
+   "why": "key combos had no Assamese gloss"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "Ctrl + S / Ctrl + V / Ctrl + P / Ctrl + A",
+   "now": "Ctrl + S (চেভ) / Ctrl + V (পেষ্ট) / Ctrl + P (প্ৰিণ্ট) / Ctrl + A (চিলেক্ট অল)",
+   "source": "https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts",
+   "quote": "Select all in focused control or window",
+   "why": "key combos had no Assamese gloss"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "End / Home / Page Up / Tab",
+   "now": "End (এণ্ড) / Home (হোম) / Page Up (পেজ আপ) / Tab (টেব)",
+   "source": "https://en.wikipedia.org/wiki/Home_key",
+   "quote": "return the cursor to the beginning of the line",
+   "why": "key names had no Assamese gloss"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "Google Chrome / MS Word / Windows / Photoshop",
+   "now": "গুগল ক্ৰোম / এম এছ ৱৰ্ড / Windows (উইণ্ড'জ) / ফটোশ্বপ",
+   "source": "https://en.wikipedia.org/wiki/Google_Chrome",
+   "quote": "Google Chrome is a cross-platform web browser developed by Google.",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "MS Word / Norton / Google Chrome / Photoshop",
+   "now": "এম এছ ৱৰ্ড / Norton (নৰ্টন) / গুগল ক্ৰোম / ফটোশ্বপ",
+   "source": "https://en.wikipedia.org/wiki/Norton_AntiVirus",
+   "quote": "Norton AntiVirus",
+   "why": "product names untranslated"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 questions checked against Wikipedia with 25 verbatim quotes. No key was wrong and no fact was unsourced. One structural defect: 1 GB = 1024 MB needed the binary qualifier because the same Gigabyte page calls 1000 cubed the standard definition and the option 1000 MB was on offer. Eleven questions had Assamese options with no Assamese text at all (numbers, acronyms, product names, key combinations), which are now glossed. Answer positions were A8 B9 C5 D3 with a run of 2, legal but off the house target, so the file was rebalanced to A7 B6 C6 D6."
+ }
+}
