@@ -1,0 +1,113 @@
+{
+ "batch": 454,
+ "file": "data/mock-test/science/biology/set-1.json",
+ "subject": "Science (Biology, Set 1, cell, human body, vitamins)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on, first biology batch",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 26,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 26,
+  "explanation_rewrites": 24,
+  "language_fixes": 2,
+  "rebalanced": 4,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "First biology batch. All 25 keys are correct and each one was matched to a Wikipedia sentence. No structural defect: no stem printed its answer and no stem listed its options. Two Assamese glosses were wrong, RBC as plain ৰক্ত কণিকা and Carotene spelled like keratin. 24 of 25 explanations failed, the shortest at 31 characters, which is the weakest set of explanations seen so far."
+ },
+ "defects": [
+  {
+   "q": 13,
+   "type": "language",
+   "detail": "RBC glossed as ৰক্ত কণিকা, the same word for any blood cell"
+  },
+  {
+   "q": 5,
+   "type": "language",
+   "detail": "Carotene spelled like keratin"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "24 of 25 explanations failed, the shortest at 31 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   13,
+   5
+  ],
+  "rebalanced": 4
+ },
+ "language": {
+  "count": 2,
+  "wrong_glosses": [
+   {
+    "q": 13,
+    "was": "RBC = ৰক্ত কণিকা",
+    "now": "RBC = লোহিত ৰক্ত কণিকা"
+   },
+   {
+    "q": 5,
+    "was": "Carotene = কেৰটিন",
+    "now": "Carotene = কেৰ’টিন"
+   }
+  ],
+  "note": "no letter options in this set"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "ABCDABCDABCDABCCAABCDABDD, A7 B6 C6 D6, run 2",
+  "after": "ABCDABADABCDABDCACBCDABDC, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 454,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "every_key_matched_to_a_sentence": "unlike the reasoning sets, a biology key cannot be settled by arithmetic, so each of the 25 was matched to a Wikipedia sentence before it was accepted",
+  "the_largest_items_keep_their_qualifiers": "skin is the largest organ at about 16 percent of body mass; the liver is the heaviest internal organ and the largest gland; the cerebrum is the large part of the brain containing the cortex. The explanations carry those qualifiers so a reader can see why the near neighbour is not the key",
+  "the_temperature_was_converted_both_ways": "37 C gives 98.6 F and 98.6 F gives 37 C, so the key holds in both units",
+  "the_two_assamese_glosses": "RBC as plain ৰক্ত কণিকা collided with the white cell option, and Carotene written কেৰটিন sits one vowel away from keratin কেৰাটিন",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 24,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-biology-set-1.json",
+  "audit/ledger-biology-set-1.json",
+  "audit/report-batch-454.md"
+ ]
+}

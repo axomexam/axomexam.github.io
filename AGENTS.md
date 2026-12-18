@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 452 ledgers (batch numbers 1 to 453, **383 was never used**) |
+| Audited with a ledger | 453 ledgers (batch numbers 1 to 454, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 30 files, 750 questions — `reasoning` is now COMPLETE (non-verbal 10 + verbal 10). Next: science biology, then chemistry, then physics (30 files) |
-| Questions scanned | 15,966 |
+| Left | 29 files, 725 questions — `reasoning` COMPLETE. `science/biology` in progress (set-1 done, 9 left), then chemistry (10), physics (10) |
+| Questions scanned | 15,991 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,741 |
+| Explanations improved | 13,765 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-1.json` (batch 454) — new subject |
+| Next file, alphabetically | `data/mock-test/science/biology/set-2.json` (batch 455) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 454, biology needs a quoted sentence for every key
+
+`science/biology/set-1.json`, deep mode, first biology batch: **0 wrong keys**, **0 structural defects**, 2 language fixes,
+**4 swaps** (run only), **25 of 25 sourced**, blind **25/25**.
+
+- **A biology key cannot be settled by arithmetic**, so all 25 were matched to a Wikipedia sentence before being accepted.
+- **The largest items carry their qualifiers**: skin by mass at about 16 percent, liver as the heaviest *internal* organ and
+  the largest *gland*, cerebrum as the large *part* of the brain.
+- **Assamese glosses again**: `RBC` was plain `ৰক্ত কণিকা` (the same word as the white cell option) and `Carotene` was spelled
+  `কেৰটিন`, one vowel from keratin `কেৰাটিন`.
+- **`audit/verified_coverage.py` wants `audit/verified-<parent>-<stem>.json`**, so biology files use `verified-biology-set-N.json`
+  and `ledger-biology-set-N.json`. `verified-science-biology-set-1.json` was not found by the checker.
+- **24 of 25 explanations failed**, the shortest at 31 characters, the weakest set so far.
 
 ### Batch 453, verbal-reasoning complete after three structural rebuilds
 
