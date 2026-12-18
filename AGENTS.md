@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 356 (batches 1 to 356) |
+| Audited with a ledger | 357 (batches 1 to 357) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 126 files, 3,150 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,566 |
+| Left | 125 files, 3,125 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,591 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,385 |
-| Explanations improved | 11,423 |
+| Structural fixes (answer text did not match its option) | 3,387 |
+| Explanations improved | 11,448 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-4.json` (batch 357) |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-5.json` (batch 358) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 357, a desktop refresh no page mentions
+
+`computer/comp-fundamentals/set-4.json`: no wrong key again. Two premises:
+
+- "Refresh a Windows desktop or folder" is true in practice and stated nowhere. The shortcut table only has
+  "Refresh a webpage | F5 or Ctrl + R", so the stem now asks about refreshing a web page. Same key, same
+  options. This is the cleanest way out when the fact is real but unsourced: move the stem to the row the
+  table actually carries.
+- A domain name is not called "human-readable" on its page. It is "a simple memorable abstraction of a host's
+  numerical address", so the option now says memorable.
+
+Email Cc/Bcc come from the Email page's header list ("Cc: Carbon copy", "Bcc: Blind carbon copy"), not from the
+Carbon copy article, which is about paper. F1 as help is on two pages: Function key ("F1 was used for Help as
+early as VolksWriter in 1983") and Help key ("the use of F1 on IBM compatible PCs").
 
 ### Batch 356, the password rule the page argues against
 
