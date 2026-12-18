@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 404 ledgers (batch numbers 1 to 405, **383 was never used**) |
+| Audited with a ledger | 405 ledgers (batch numbers 1 to 406, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 78 files, 1,950 questions — `math/` in progress (advanced-math done; arithmetic sets 1-2 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,766 |
+| Left | 77 files, 1,925 questions — `math/` in progress (advanced-math done; arithmetic sets 1-3 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,791 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,464 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value) |
-| Explanations improved | 12,580 |
+| Explanations improved | 12,605 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-3.json` (batch 406) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-4.json` (batch 407) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 406, both position gates failing for opposite reasons
+
+`math/arithmetic/set-3.json` (profit and loss, interest, discount), deep mode: **0 wrong keys, 0 structural defects**, 25
+explanations rewritten, **7 swaps**, **9 of 25 sourced**, blind read **25/25**.
+
+- **`A8 B10 C6 D1`** failed twice over: B at 40% was on the ceiling and D at 4% was under the floor. Seven moves fixed
+  both.
+- **The audit printed 24 issue lines for a 25-question file.** I checked `len(questions)` before choosing the position
+  target. A6 B6 C6 D6 would have been the wrong target - always count the questions, not the report lines.
+- `11 1/9%` must be parsed as 100/9 in the value scan, or it looks like a duplicate of `11%` or `12%` in nearby
+  questions.
 
 ### Batch 405, one key on D, and a scan flag that was not a defect
 
