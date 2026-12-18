@@ -1,0 +1,404 @@
+{
+ "batch": 402,
+ "file": "data/mock-test/math/advanced-math/set-9.json",
+ "subject": "Advanced Mathematics (Set 9, trigonometry)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 2,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "1",
+   "source": "https://en.wikipedia.org/wiki/Pythagorean_trigonometric_identity",
+   "quote": "sin^2 theta + cos^2 theta = 1",
+   "verdict": "confirmed",
+   "note": "the identity is stated in the article as an equation"
+  },
+  {
+   "q": 1,
+   "answer": "1/2",
+   "source": "https://en.wikipedia.org/wiki/Exact_trigonometric_values",
+   "quote": "row 30 degrees: sin = 1/2, cos = sqrt3/2, tan = 1/sqrt3",
+   "verdict": "confirmed",
+   "note": "the 30 degree row of the exact values table"
+  },
+  {
+   "q": 2,
+   "answer": "1/2",
+   "source": "https://en.wikipedia.org/wiki/Exact_trigonometric_values",
+   "quote": "row 30 degrees: sin = 1/2, cos = sqrt3/2; cos 60 is the sine of the complement 30",
+   "verdict": "confirmed",
+   "note": "the table gives the 30 degree row and the complement gives 60"
+  },
+  {
+   "q": 3,
+   "answer": "1",
+   "source": "https://en.wikipedia.org/wiki/Exact_trigonometric_values",
+   "quote": "row 45 degrees: sin = cos = 1/sqrt2, tan = cot = 1",
+   "verdict": "confirmed",
+   "note": "the 45 degree row has a single value for sine and cosine"
+  },
+  {
+   "q": 4,
+   "answer": "4/5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states cos for sin = 3/5"
+  },
+  {
+   "q": 5,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states sin 90 in the captured text"
+  },
+  {
+   "q": 6,
+   "answer": "1",
+   "source": "https://en.wikipedia.org/wiki/Pythagorean_trigonometric_identity",
+   "quote": "1 + tan^2 theta = sec^2 theta",
+   "verdict": "confirmed",
+   "note": "rearranging the stated identity gives sec^2 - tan^2 = 1"
+  },
+  {
+   "q": 7,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states cos 0 in the captured text"
+  },
+  {
+   "q": 8,
+   "answer": "45°",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves tan theta = 1"
+  },
+  {
+   "q": 9,
+   "answer": "cos θ",
+   "source": "https://en.wikipedia.org/wiki/Exact_trigonometric_values",
+   "quote": "trigonometric values can be found by applying reflection and shift identities, such as sin(pi/2 - theta)",
+   "verdict": "confirmed",
+   "note": "the article names this as a shift identity"
+  },
+  {
+   "q": 10,
+   "answer": "√3/2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates this product"
+  },
+  {
+   "q": 11,
+   "answer": "45°",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves sin theta = cos theta"
+  },
+  {
+   "q": 12,
+   "answer": "1",
+   "source": "https://en.wikipedia.org/wiki/Pythagorean_trigonometric_identity",
+   "quote": "1 + cot^2 theta = csc^2 theta",
+   "verdict": "confirmed",
+   "note": "rearranging the stated identity gives csc^2 - cot^2 = 1"
+  },
+  {
+   "q": 13,
+   "answer": "√3",
+   "source": "https://en.wikipedia.org/wiki/Exact_trigonometric_values",
+   "quote": "row 30 degrees: cot = sqrt3, and tan 60 is the cotangent of 30",
+   "verdict": "confirmed",
+   "note": "tan 60 equals cot 30, which the table gives as sqrt3"
+  },
+  {
+   "q": 14,
+   "answer": "−1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states cos 180 in the captured text"
+  },
+  {
+   "q": 15,
+   "answer": "60°",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves cos theta = 1/2"
+  },
+  {
+   "q": 16,
+   "answer": "1/√2",
+   "source": "https://en.wikipedia.org/wiki/Exact_trigonometric_values",
+   "quote": "row 45 degrees: sin = cos = 1/sqrt2",
+   "verdict": "confirmed",
+   "note": "the 45 degree row of the exact values table"
+  },
+  {
+   "q": 17,
+   "answer": "sin²θ",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the rearrangement is one line but no captured sentence states it"
+  },
+  {
+   "q": 18,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the maximum of the sine"
+  },
+  {
+   "q": 19,
+   "answer": "2 sin θ cos θ",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "List of trigonometric identities was not fetched, so the double-angle formula is not quoted"
+  },
+  {
+   "q": 20,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states cos 90 in the captured text"
+  },
+  {
+   "q": 21,
+   "answer": "√3/2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates sin 2 theta for 30 degrees"
+  },
+  {
+   "q": 22,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article states sec 0 in the captured text"
+  },
+  {
+   "q": 23,
+   "answer": "Opposite / Adjacent",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the tangent ratio in words"
+  },
+  {
+   "q": 24,
+   "answer": "√3/2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence evaluates sin 120"
+  }
+ ],
+ "verification_note": "Every key was checked against the exact values table and the standard identities: sin 30 = 1/2, cos 60 = 1/2, tan 45 = 1, sin 45 = 1/sqrt2, tan 60 = sqrt3, sin 90 = 1, cos 90 = 0, cos 180 = -1, sec 0 = 1, sin 120 = sin 60 = sqrt3/2, sin 2(30) = sqrt3/2, 2 sin30 cos30 = sin60 = sqrt3/2, cos theta = sqrt(1 - 9/25) = 4/5, sin^2 + cos^2 = 1, sec^2 - tan^2 = 1, csc^2 - cot^2 = 1, 1 - cos^2 = sin^2, max sin = 1, sin 2theta = 2 sin cos, tan = opposite/adjacent. No two options in a question are the same value: 1/sqrt2 (0.707) and sqrt3/2 (0.866) are different and both appear, which is correct.",
+ "corrected": [
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1/2 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text cos theta unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 45 degrees unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text sqrt3 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 60 degrees unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text sin^2 theta unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2 sin theta cos theta unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text sqrt3/2 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text -1 unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1/sqrt2 unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 0 unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1 unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text sqrt3/2 unchanged"
+  },
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": "sin 2theta [sin 2θ]",
+   "now": "sin 2theta [sin 2θ (দুগুণ কোণৰ চাইন)]",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_3_untranslated fired"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "four trigonometric expressions with no Assamese",
+   "now": "each carries a gloss such as cos theta (কোচাইন θ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "four squared expressions with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "four formulas with no Assamese",
+   "now": "each carries a gloss",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  }
+ ],
+ "deep_check": {
+  "summary": "Trigonometry. All 25 keys are correct against the exact values table and the standard identities. All 25 explanations were one line, the shortest 11 characters, and were rewritten. This file also had every key on A - A25 B0 C0 D0 with a run of 25 - so 18 questions moved, the DP minimum, to reach A7 B6 C6 D6 with a run of 1. Sourcing is 9 of 25, helped by the Exact trigonometric values table, which states the 30 and 45 degree rows exactly, and by the Pythagorean identity article, which states 1 + tan^2 = sec^2 and 1 + cot^2 = csc^2."
+ },
+ "blind_full": {
+  "seed": 402,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

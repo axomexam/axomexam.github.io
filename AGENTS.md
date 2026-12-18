@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 400 ledgers (batch numbers 1 to 401, **383 was never used**) |
+| Audited with a ledger | 401 ledgers (batch numbers 1 to 402, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 82 files, 2,050 questions — `math/` in progress (advanced-math sets 1-8 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,666 |
+| Left | 81 files, 2,025 questions — `math/` in progress (advanced-math sets 1-9 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,691 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,462 (math sets 5 and 7 each had an option that duplicated the keyed value) |
-| Explanations improved | 12,480 |
+| Explanations improved | 12,505 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-9.json` (batch 402) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-10.json` (batch 403) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 402, all twenty-five keys on A again, and the table saved the sourcing
+
+`math/advanced-math/set-9.json` (trigonometry), deep mode: **0 wrong keys**, 25 explanations rewritten, 4 option
+glosses, **18 questions repositioned**, **9 of 25 sourced**, blind read **25/25**.
+
+- **`A25 B0 C0 D0`, run 25 - two files in a row.** 401 (AP/GP) and 402 (trigonometry) both had every key on the first
+  option. Both are files of short recall questions, so this is the shape of the defect, not a coincidence: the generator
+  puts every answer first when the questions are one-liners.
+- Explanations were as short as **11 characters** ("cos 0° = 1."). Each now gives the reason and names the neighbour:
+  *√3/2 belongs to 60°*, *−1 is cos 180°*, *∞ would need cos 0° to be zero*.
+- **`Exact trigonometric values` is the best source found for a trig file**: it gives the 30° and 45° rows as explicit
+  fractions (sin 30 = 1/2, tan 45 = 1, sin 45 = 1/√2, cot 30 = √3), so the values are quoted rather than computed.
+  `Pythagorean trigonometric identity` states 1 + tan² = sec² and 1 + cot² = csc² outright.
 
 ### Batch 401, all twenty-five keys on A
 
