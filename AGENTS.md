@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 416 ledgers (batch numbers 1 to 417, **383 was never used**) |
+| Audited with a ledger | 417 ledgers (batch numbers 1 to 418, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 66 files, 1,650 questions — `math/` in progress (advanced-math done; arithmetic sets 6-10 left; statistics-and-data-interpretation set-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 15,066 |
+| Left | 65 files, 1,625 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic sets 6-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 15,091 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 12,880 |
+| Explanations improved | 12,905 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-10.json` (batch 418) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-6.json` (batch 419) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 418, statistics complete, and how to replace a duplicate without breaking rule A
+
+`math/statistics-and-data-interpretation/set-10.json` (mixed charts and percentages), deep mode: **0 wrong keys,
+1 duplicate fact**, 25 explanations rewritten, **17 swaps**, **19 of 25 sourced**, blind read **25/25**. This closes the
+subject at ten of ten sets, batches 409 to 418, with **no wrong key in any of the ten files**.
+
+- **Replacing a duplicate question has two constraints, not one.** Q0 and Q15 both asked for the angle of a quarter of a
+  pie chart. The replacement had to (a) use a value already among the four options, so no option changes, and (b) name no
+  angle in its stem, so rule A stays clean. "Two sectors are 120° each" failed (b); "one third of the chart" passed both
+  and answers 120°.
+- **Assamese runs 20 to 30 characters shorter than English for the same content.** This file took five passes to get
+  every Assamese explanation over 100 characters, against three for the English 105 bar.
+- **Bar chart and Line chart both have only "Type of chart"** as a Wikipedia short description, so every bar and line
+  item in this family stays unsourced no matter how clear the arithmetic.
 
 ### Batch 417, the first clean file, and the most moves yet
 
