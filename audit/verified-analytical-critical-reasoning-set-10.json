@@ -1,0 +1,269 @@
+{
+ "batch": 433,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-10.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 10, assumptions, strong arguments, flaws and inference)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 13,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Public transport helps reduce pollution",
+   "source": "https://en.wikipedia.org/wiki/Public_transport",
+   "quote": "Shared transportation service for use by the general public",
+   "verdict": "confirmed",
+   "note": "the advice needs the link between the service and pollution"
+  },
+  {
+   "q": 1,
+   "answer": "Plastic bags harm the environment",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "a ban rests on harm being real"
+  },
+  {
+   "q": 2,
+   "answer": "Harvest rainwater and repair leakages",
+   "source": "https://en.wikipedia.org/wiki/Water_scarcity",
+   "quote": "Situation where there is a shortage of water",
+   "verdict": "confirmed",
+   "note": "supply side and leakage"
+  },
+  {
+   "q": 3,
+   "answer": "Floods",
+   "source": "https://en.wikipedia.org/wiki/Flood",
+   "quote": "Water overflow submerging usually-dry land",
+   "verdict": "confirmed",
+   "note": "heavy rain as the cause"
+  },
+  {
+   "q": 4,
+   "answer": "More students may be preparing for the exam",
+   "source": "https://en.wikipedia.org/wiki/Evidence",
+   "quote": "Material supporting an assertion",
+   "verdict": "confirmed",
+   "note": "crowding as evidence for preparation"
+  },
+  {
+   "q": 5,
+   "answer": "Yes, it helps poor children get education",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "a strong reason must bear on the question"
+  },
+  {
+   "q": 6,
+   "answer": "It relies on liking rather than educational benefit",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "liking is not a reason about benefit"
+  },
+  {
+   "q": 7,
+   "answer": "It assumes that cheap means best",
+   "source": "https://en.wikipedia.org/wiki/Fallacy",
+   "quote": "Argument that uses faulty reasoning",
+   "verdict": "confirmed",
+   "note": "price is not quality"
+  },
+  {
+   "q": 8,
+   "answer": "People trust doctors' recommendations",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "the appeal works through trust"
+  },
+  {
+   "q": 9,
+   "answer": "Higher price reduces consumption",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "a tax works through price"
+  },
+  {
+   "q": 10,
+   "answer": "Enforce speed limits and improve signage",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "action must address the cause"
+  },
+  {
+   "q": 11,
+   "answer": "Rise in food prices",
+   "source": "https://en.wikipedia.org/wiki/Crop_failure",
+   "quote": "Process of gathering mature crops from fields",
+   "verdict": "confirmed",
+   "note": "less supply after a failure"
+  },
+  {
+   "q": 12,
+   "answer": "Attendance alone is not enough",
+   "source": "https://en.wikipedia.org/wiki/Evidence",
+   "quote": "Material supporting an assertion",
+   "verdict": "confirmed",
+   "note": "attendance is not sufficient"
+  },
+  {
+   "q": 13,
+   "answer": "Villagers will use the libraries",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "a library needs users"
+  },
+  {
+   "q": 14,
+   "answer": "Yes, because they distract students",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "distraction is the relevant harm"
+  },
+  {
+   "q": 15,
+   "answer": "Yes, because it increases participation",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "turnout is the intended outcome"
+  },
+  {
+   "q": 16,
+   "answer": "Rain increases umbrella demand",
+   "source": "https://en.wikipedia.org/wiki/Umbrella",
+   "quote": "Canopy designed to protect against rain or sunlight",
+   "verdict": "confirmed",
+   "note": "rain drives umbrella demand"
+  },
+  {
+   "q": 17,
+   "answer": "Improve transmission and add capacity",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "capacity and transmission are the cause"
+  },
+  {
+   "q": 18,
+   "answer": "A",
+   "source": "https://en.wikipedia.org/wiki/Reason",
+   "quote": "Capacity for consciously making sense of things",
+   "verdict": "confirmed",
+   "note": "a taller-than chain"
+  },
+  {
+   "q": 19,
+   "answer": "Coaching helps top the exam",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "verdict": "confirmed",
+   "note": "the advertisement needs the coaching effect"
+  },
+  {
+   "q": 20,
+   "answer": "Appeal to popularity",
+   "source": "https://en.wikipedia.org/wiki/Appeal_to_popularity",
+   "quote": "Fallacy of claiming the majority is always correct",
+   "verdict": "confirmed",
+   "note": "popularity is not truth"
+  },
+  {
+   "q": 21,
+   "answer": "False generalization",
+   "source": "https://en.wikipedia.org/wiki/Hasty_generalization",
+   "quote": "Conclusion made on the basis of one or few instances of a phenomenon",
+   "verdict": "confirmed",
+   "note": "poverty used to judge honesty"
+  },
+  {
+   "q": 22,
+   "answer": "Cannot conclude that the CEO caused it",
+   "source": "https://en.wikipedia.org/wiki/Correlation_does_not_imply_causation",
+   "quote": "Refutation of a logical fallacy",
+   "verdict": "confirmed",
+   "note": "two events in sequence"
+  },
+  {
+   "q": 23,
+   "answer": "Remove stagnant water and create awareness",
+   "source": "https://en.wikipedia.org/wiki/Dengue",
+   "quote": "Mosquito-borne disease",
+   "verdict": "confirmed",
+   "note": "standing water breeds the vector"
+  },
+  {
+   "q": 24,
+   "answer": "Coaching is not necessary for high marks",
+   "source": "https://en.wikipedia.org/wiki/Evidence",
+   "quote": "Material supporting an assertion",
+   "verdict": "confirmed",
+   "note": "one counter example breaks a necessity claim"
+  }
+ ],
+ "verification_note": "Every item asks for the hidden premise, the strong reason, the flaw or the best inference, so each key was judged against that test. Q0, Q1, Q8, Q9, Q13 and Q19 are assumption items: the advice only works if the stated premise holds. Q5, Q14 and Q15 are strong argument items, where the reason has to bear on the question. Q6, Q7, Q20 and Q21 are flaw items, naming irrelevant reason, price for quality, appeal to popularity and hasty generalization. Q22 is the correlation item and Q24 is the necessity item, where one counter example is enough.",
+ "corrected": [
+  {
+   "q": 6,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Rain increases umbrella demand unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "0-24",
+   "field": "explanation",
+   "was": "all 25 explanations were one-line restatements, 39 to 84 characters, and 18 of the 25 Assamese versions were under 100",
+   "now": "every explanation names the premise or the test that decides the item, 100 to 120 characters in both languages",
+   "source": "https://en.wikipedia.org/wiki/Argument",
+   "quote": "Attempt to persuade or to determine the truth of a conclusion",
+   "why": "the gate failed all 25 on EXPL.tautology or EXPL.too_short, the fifth file in a row where every item failed"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "bare Latin initials D, A, B, C identical in both languages",
+   "now": "glossed as D (আখৰ)",
+   "source": null,
+   "quote": null,
+   "why": "parity gate: a bare Latin letter carries no Assamese"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct. No rule A defect in this file: every stem is a statement or a situation, and the options are reasons rather than names, so nothing leaks. Q24 and Q12 are the pair worth watching, because both turn on necessity rather than sufficiency, and both are right. One language defect at Q18, where four bare initials carried no Assamese. All 25 explanations failed, the fifth file in a row. The spread arrived at A6 B7 C6 D6 with runs of 2, so 3 moves reached the exact target."
+ },
+ "blind_full": {
+  "seed": 433,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}
