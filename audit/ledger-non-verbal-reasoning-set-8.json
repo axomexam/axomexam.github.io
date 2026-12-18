@@ -1,0 +1,143 @@
+{
+ "batch": 441,
+ "file": "data/mock-test/reasoning/non-verbal-reasoning/set-8.json",
+ "subject": "Reasoning (Non-verbal reasoning, Set 8, mirrors, symmetry, solids and counting)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 24,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 34,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 4,
+  "total_corrections": 34,
+  "explanation_rewrites": 25,
+  "language_fixes": 5,
+  "rebalanced": 6,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Q7 was keyed 4 and is 8: a rectangle cut along both diagonals holds four small triangles plus the four halves the diagonals make. Same fact as set-4 Q16. Two rule A defects, one negative stem, five option sets with bare letters, and the Assamese solid-name drift for the third file running. All 25 explanations failed. The keys arrived with one D in the whole file."
+ },
+ "defects": [
+  {
+   "q": 7,
+   "type": "factual",
+   "detail": "wrong key, 4 instead of 8, counting regions rather than triangles"
+  },
+  {
+   "q": 2,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 17,
+   "type": "structural",
+   "detail": "negative stem, 'cannot tessellate'"
+  },
+  {
+   "q": "2,3,13,21",
+   "type": "language",
+   "detail": "cone and cylinder named two different ways in Assamese"
+  },
+  {
+   "q": "0,1,8,12,22",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "all 25 explanations failed, the shortest at 39 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   {
+    "q": 7,
+    "was": "4",
+    "now": "8",
+    "source": "https://en.wikipedia.org/wiki/Rectangle"
+   }
+  ],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   7,
+   2,
+   21,
+   17
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   0,
+   1,
+   8,
+   12,
+   22
+  ],
+  "rebalanced": 6
+ },
+ "language": {
+  "count": 5,
+  "wrong_glosses": [
+   {
+    "q": "2,3,13,21",
+    "was": "শংকু / চুঙা",
+    "now": "শঙ্কু / চিলিণ্ডাৰ"
+   }
+  ],
+  "note": "letters glossed as (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "BACABBCBAACCACAAACBCBDBCC, A8 B7 C9 D1, run 3",
+  "after": "BACABACDADCDACABADBCBDBCD, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 441,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "the_same_fact_was_wrong_again": "Q7 is the rectangle version of set-4 Q16, and both were keyed 4. Counting every triangle gives 8, four regions plus four halves. The fact recurs, so it has to be checked against the earlier file every time",
+  "one_d_in_the_whole_file": "The keys were A8 B7 C9 D1. The run was only 3, so the counts were the whole problem. 6 swaps",
+  "assamese_solid_names_for_the_third_file_running": "শংকু and চুঙা appeared in set-6, set-7 and now set-8. A bank wide check at the end of the subject is now required, not optional",
+  "third_file_in_a_row_with_all_25_explanations_failing": "The shortest here was Q1 at 39 characters. Sets 6, 7 and 8 all look like the same generator",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 15,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-non-verbal-reasoning-set-8.json",
+  "audit/ledger-non-verbal-reasoning-set-8.json",
+  "audit/report-batch-441.md"
+ ]
+}

@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 439 ledgers (batch numbers 1 to 440, **383 was never used**) |
+| Audited with a ledger | 440 ledgers (batch numbers 1 to 441, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 43 files, 1,075 questions — `reasoning/non-verbal-reasoning` in progress (sets 1-7 done, 3 left). Also open: reasoning verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,641 |
+| Left | 42 files, 1,050 questions — `reasoning/non-verbal-reasoning` in progress (sets 1-8 done, 2 left). Also open: reasoning verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,666 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,455 |
+| Explanations improved | 13,480 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/non-verbal-reasoning/set-8.json` (batch 441) |
+| Next file, alphabetically | `data/mock-test/reasoning/non-verbal-reasoning/set-9.json` (batch 442) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 441, the rectangle-diagonals fact was wrong again
+
+`reasoning/non-verbal-reasoning/set-8.json`, deep mode: **1 wrong key**, 3 structural fixes, 5 language fixes,
+25 explanations rewritten, **6 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The same fact was wrong again.** Q7 asked for the triangles in a rectangle cut along both diagonals and keyed 4, which
+  counts regions; the diagonals also make four halves, so the answer is 8. This is the rectangle version of set-4 Q16,
+  keyed 4 as well and fixed in batch 439. **Compare every recurring fact against the earlier file.**
+- **One D in the whole file** (A8 B7 C9 D1, run 3). The run gate alone would have passed it; the counts were the problem.
+- **Assamese solid names, third file running** (শংকু / চুঙা in sets 6, 7 and 8). A bank-wide check at the end of the
+  subject is now required.
+- **Third file in a row where all 25 explanations failed.** Sets 6, 7 and 8 read like the same generator.
 
 ### Batch 440, a punch needs a location, and the counts can fail while the run passes
 
