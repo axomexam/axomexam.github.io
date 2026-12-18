@@ -1,0 +1,229 @@
+{
+ "batch": 387,
+ "file": "data/mock-test/english/vocabulary/set-4.json",
+ "subject": "English Vocabulary (Set 4)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 7,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "calm",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'serene calm': no article"
+  },
+  {
+   "q": 1,
+   "answer": "plentiful",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'scarce plentiful': no article"
+  },
+  {
+   "q": 2,
+   "answer": "Astronomer",
+   "source": "https://en.wikipedia.org/wiki/Astronomy",
+   "quote": "Scientific study of celestial objects",
+   "verdict": "confirmed",
+   "note": "the short description gives the field, which is the study of stars and planets"
+  },
+  {
+   "q": 3,
+   "answer": "To fulfil a promise",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 4,
+   "answer": "privilege",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 5,
+   "answer": "watchful",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Vigilance has no short description"
+  },
+  {
+   "q": 6,
+   "answer": "profane",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Profanity is about language, not the sacred/profane pair"
+  },
+  {
+   "q": 7,
+   "answer": "Autocracy",
+   "source": "https://en.wikipedia.org/wiki/Autocracy",
+   "quote": "Government where an individual holds absolute power",
+   "verdict": "confirmed",
+   "note": "the short description is word for word the stem of Q7"
+  },
+  {
+   "q": 8,
+   "answer": "Ready to fight",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 9,
+   "answer": "flexible",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'rigid flexible': no article"
+  },
+  {
+   "q": 10,
+   "answer": "enthusiastic",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'zealous enthusiastic': no article"
+  },
+  {
+   "q": 11,
+   "answer": "opaque",
+   "source": "https://en.wikipedia.org/wiki/Opacity_(optics)",
+   "quote": "Property of an object or substance that is impervious to light",
+   "verdict": "confirmed",
+   "note": "opaque means impervious to light, the opposite of transparent"
+  },
+  {
+   "q": 12,
+   "answer": "Misanthrope",
+   "source": "https://en.wikipedia.org/wiki/Misanthropy",
+   "quote": "General dislike of humanity",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q12 asks for"
+  },
+  {
+   "q": 13,
+   "answer": "A scholar",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 14,
+   "answer": "neighbouring",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'adjacent neighbouring': no article"
+  },
+  {
+   "q": 15,
+   "answer": "forsake",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'abandon forsake': no article"
+  },
+  {
+   "q": 16,
+   "answer": "discourage",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'encourage discourage': no article"
+  },
+  {
+   "q": 17,
+   "answer": "Glutton",
+   "source": "https://en.wikipedia.org/wiki/Gluttony",
+   "quote": "Over-indulgence and over-consumption, such as of food",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q17 asks for"
+  },
+  {
+   "q": 18,
+   "answer": "To destroy at an early stage",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 19,
+   "answer": "Posthumous",
+   "source": "https://en.wikipedia.org/wiki/Posthumous_publication",
+   "quote": "Publishing a work after the creator's death",
+   "verdict": "confirmed",
+   "note": "the definition names publication after death, which is exactly Q19"
+  },
+  {
+   "q": 20,
+   "answer": "kind",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Benevolence has no short description"
+  },
+  {
+   "q": 21,
+   "answer": "exclude",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'include exclude': no article"
+  },
+  {
+   "q": 22,
+   "answer": "Autobiography",
+   "source": "https://en.wikipedia.org/wiki/Autobiography",
+   "quote": "Self-written biography",
+   "verdict": "confirmed",
+   "note": "the short description names the self-written life story"
+  },
+  {
+   "q": 23,
+   "answer": "To discourage",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 24,
+   "answer": "independence",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 8,
+   "field": "explanation",
+   "was": "'At daggers drawn' means being so hostile that a fight is likely.",
+   "now": "'At daggers drawn' means being so hostile that both sides are ready to fight, and not being rich, tired or friendly.",
+   "source": null,
+   "quote": null,
+   "why": "the explanation never named the keyed answer 'Ready to fight', so the answer-naming check failed"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "privilege [privilege]",
+   "now": "privilege (শুদ্ধ বানান)",
+   "source": null,
+   "quote": null,
+   "why": "the gloss repeated the English word"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "independence [independence]",
+   "now": "independence (শুদ্ধ বানান)",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct and the file carried no duplicate. Every explanation was a one-line tautology and all 25 were written from scratch. Q2 and Q7 were checked as pairs: astronomer against astrologer (astronomy is the study of celestial objects, astrology is divination) and autocracy against democracy and anarchy, with the Autocracy short description reading word for word like the stem. My own first draft failed the answer-naming check on Q8: the explanation said 'a fight is likely' but the keyed option is 'Ready to fight', so the word ready was missing - the programmatic check caught what my eye did not. Keys sat at A2 B16 C6 D1 with a longest run of 6 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 7 of 25: Astronomy, Autocracy, Opacity, Misanthropy, Gluttony, Posthumous publication and Autobiography."
+ },
+ "blind_full": {
+  "seed": 387,
+  "answered": 25,
+  "correct": 25
+ }
+}

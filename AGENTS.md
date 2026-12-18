@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 386 (batches 1 to 386) |
+| Audited with a ledger | 387 (batches 1 to 387) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 96 files, 2,400 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..3 done |
-| Questions scanned | 14,316 |
+| Left | 95 files, 2,375 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..4 done |
+| Questions scanned | 14,341 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,156 |
+| Explanations improved | 12,181 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-4.json` (batch 387) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-5.json` (batch 388) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 387, the answer-naming check caught my own sentence
+
+`english/vocabulary/set-4.json`, strict mode: 0 wrong keys, 0 duplicates, 0 structural, 7 of 25 quoted, blind read
+**25/25**.
+
+- My first draft of Q8 said "so hostile that **a fight is likely**", but the keyed option is **Ready to fight**.
+  The word *ready* was missing and the check failed. **Reading your own prose back does not catch this; the code
+  does.** Always run the answer-naming check after writing explanations, not before.
+- `Autocracy`'s short description ("Government where an individual holds absolute power") is word for word the
+  stem - when a stem is that standard, the article usually carries it verbatim.
+- `Vigilance` and `Benevolence` exist as articles but have **no short description**, and `Profanity` is about
+  offensive language rather than the sacred/profane pair. A missing gloss is not the same as a missing article.
 
 ### Batch 386, the cleanest file on facts and the worst on prose
 

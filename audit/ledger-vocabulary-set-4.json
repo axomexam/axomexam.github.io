@@ -1,0 +1,173 @@
+{
+ "batch": 387,
+ "file": "data/mock-test/english/vocabulary/set-4.json",
+ "subject": "English Vocabulary (Set 4)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "single_source": 0,
+  "no_source_found": 18,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 25,
+  "language_fixes": 27,
+  "rebalanced": 25,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and the file carried no duplicate. Every explanation was a one-line tautology and all 25 were written from scratch, and the two spelling items got real glosses. Q2 and Q7 were checked as pairs: astronomer against astrologer, and autocracy against democracy and anarchy, where the Autocracy short description reads word for word like the stem. My own first draft failed the answer-naming check on Q8 - the explanation said 'a fight is likely' but the keyed option is 'Ready to fight' - which is the value of running that check as code instead of by eye. Keys sat at A2 B16 C6 D1 with a longest run of 6 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 7 of 25."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "no_source_found",
+   "detail": "serene/calm"
+  },
+  {
+   "q": 1,
+   "type": "no_source_found",
+   "detail": "scarce/plentiful"
+  },
+  {
+   "q": 3,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 4,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  },
+  {
+   "q": 5,
+   "type": "no_source_found",
+   "detail": "Vigilance has no short description"
+  },
+  {
+   "q": 6,
+   "type": "no_source_found",
+   "detail": "Profanity is about language"
+  },
+  {
+   "q": 8,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 9,
+   "type": "no_source_found",
+   "detail": "rigid/flexible"
+  },
+  {
+   "q": 10,
+   "type": "no_source_found",
+   "detail": "zealous/enthusiastic"
+  },
+  {
+   "q": 13,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 14,
+   "type": "no_source_found",
+   "detail": "adjacent/neighbouring"
+  },
+  {
+   "q": 15,
+   "type": "no_source_found",
+   "detail": "abandon/forsake"
+  },
+  {
+   "q": 16,
+   "type": "no_source_found",
+   "detail": "encourage/discourage"
+  },
+  {
+   "q": 18,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 20,
+   "type": "no_source_found",
+   "detail": "Benevolence has no short description"
+  },
+  {
+   "q": 21,
+   "type": "no_source_found",
+   "detail": "include/exclude"
+  },
+  {
+   "q": 23,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 24,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": [
+   8
+  ]
+ },
+ "structural": {},
+ "language": {
+  "count": 27,
+  "spelling_glosses": [
+   4,
+   24
+  ],
+  "note": "all 25 explanations were one-line tautologies"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=2 B=16 C=6 D=1, longest run 6",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 387,
+  "picked": "all 25",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "q8_catch": "my first draft of Q8's explanation said 'a fight is likely' and never used the word ready, so the answer-naming check failed. Caught by code, not by reading",
+  "autocracy": "the Autocracy short description is 'Government where an individual holds absolute power', word for word the stem",
+  "astrologer_distractor": "Q2's astrologer option is a real distractor: astrology is divination, astronomy is the science",
+  "duplicates": "0 - this file was the keeper for several dedup groups, so nothing had to move out",
+  "as_semantics": "read all 25 Assamese stems and option sets; no wrong gloss found"
+ },
+ "sources": {
+  "articles": 7,
+  "verbatim_quotes": 7,
+  "no_wikipedia_article": 18
+ },
+ "artifacts": [
+  "audit/verified-vocabulary-set-4.json",
+  "audit/ledger-vocabulary-set-4.json",
+  "audit/report-batch-387.md"
+ ]
+}
