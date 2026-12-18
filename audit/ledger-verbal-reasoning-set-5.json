@@ -1,0 +1,136 @@
+{
+ "batch": 448,
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-5.json",
+ "subject": "Reasoning (Verbal reasoning, Set 5, analogies, odd one out, series, coding, blood relations)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 6,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 6,
+  "total_corrections": 29,
+  "explanation_rewrites": 19,
+  "language_fixes": 4,
+  "rebalanced": 12,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. Six rule A defects: four stems listed their members, Q13 printed the answer text of a syllogism, and Q16 printed the keyed capital pair. Four option sets carried bare letters. 19 of 25 explanations failed."
+ },
+ "defects": [
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 6,
+   "type": "structural",
+   "detail": "rule A: the stem listed five numbers for four options"
+  },
+  {
+   "q": 11,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 13,
+   "type": "structural",
+   "detail": "rule A: the answer text Grow on trees was printed"
+  },
+  {
+   "q": 16,
+   "type": "structural",
+   "detail": "rule A: the keyed capital pair was printed"
+  },
+  {
+   "q": "3,7,18,23",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "19 of 25 explanations failed"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   1,
+   6,
+   11,
+   21,
+   13,
+   16
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   3,
+   7,
+   18,
+   23
+  ],
+  "rebalanced": 12
+ },
+ "language": {
+  "count": 4,
+  "wrong_glosses": [],
+  "note": "letters glossed as (ইংৰাজী আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AAAAAAABBBBBBCCCCCCDDDDDD, run 7",
+  "after": "ADABACABCBABDCACBCDBDCDAD, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 448,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "the_capital_pair_is_settled_by_the_source": "Q16 turns on Chandigarh being the capital of Punjab, and Mumbai being the capital of Maharashtra. The two short descriptions say exactly that, so the keyed pair is right and the distractor pair is the odd one",
+  "a_syllogism_can_hide_its_answer_in_the_premise": "Q13 had to state that fruits grow on trees for the syllogism to work, and the answer said the same words. Saying every fruit grows on a tree keeps the logic and moves the wording off the answer",
+  "the_nephew_or_niece_answer_needed_care": "Q4 asks what D is to A. A is male and D's sex is never given, so nephew or niece is the only correct answer and the option already said both",
+  "blocked_skeleton_again": "AAAAAAABBBBBBCCCCCCDDDDDD with a run of 7, the same skeleton as sets 1 to 4",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 20,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-verbal-reasoning-set-5.json",
+  "audit/ledger-verbal-reasoning-set-5.json",
+  "audit/report-batch-448.md"
+ ]
+}

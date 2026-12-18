@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 446 ledgers (batch numbers 1 to 447, **383 was never used**) |
+| Audited with a ledger | 447 ledgers (batch numbers 1 to 448, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 36 files, 900 questions — `reasoning/verbal-reasoning` in progress (sets 1-4 done, 6 left). Then science biology/chemistry/physics (30) |
-| Questions scanned | 15,816 |
+| Left | 35 files, 875 questions — `reasoning/verbal-reasoning` in progress (sets 1-5 done, 5 left). Then science biology/chemistry/physics (30) |
+| Questions scanned | 15,841 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,607 |
+| Explanations improved | 13,626 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-5.json` (batch 448) |
+| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-6.json` (batch 449) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,17 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 448, a syllogism can hide its answer in the premise
+
+`reasoning/verbal-reasoning/set-5.json`, deep mode: **0 wrong keys**, 6 rule A fixes, 4 language fixes, 19 explanations
+rewritten, **12 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A syllogism can hide its answer in the premise.** Q13 had to say fruits grow on trees, and the answer said the same
+  words. `every fruit grows on a tree` keeps the logic and moves the wording off the answer.
+- **The capital pair is settled by the source**: Chandigarh is the capital of Punjab, Mumbai of Maharashtra.
+- **The nephew-or-niece answer needed care** because D's sex is never given, so only the option naming both is right.
+- **Q6 listed five numbers for four options**, the third file in a row with that count mismatch.
 
 ### Batch 447, a 45 degree turn cannot pass rule A
 
