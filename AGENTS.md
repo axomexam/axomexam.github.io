@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 421 ledgers (batch numbers 1 to 422, **383 was never used**) |
+| Audited with a ledger | 422 ledgers (batch numbers 1 to 423, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 61 files, 1,525 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic set-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 15,191 |
+| Left | 60 files, 1,500 questions — **`math/` is finished**. What remains is reasoning (30 files: analytical-critical, non-verbal, verbal) and science (30 files: biology, chemistry, physics). Neither subject has ever been opened |
+| Questions scanned | 15,216 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,005 |
+| Explanations improved | 13,030 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-10.json` (batch 423) |
+| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-1.json` (batch 424) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 423, math finished, and three ways to spot a duplicate
+
+`math/arithmetic/set-10.json` (interest, mixtures), deep mode: **0 wrong keys, 2 duplicate facts, 1 language defect**,
+25 explanations rewritten, **16 swaps**, **24 of 25 sourced**, blind read **25/25**. **This closes math/ entirely.**
+
+- **Three questions, one relation, one answer.** Q6 (doubles in 10 years), Q12 (triples in 20) and Q19 (1.5 times in 5)
+  all reduce to R = (interest/principal) x 100 / time and all answered 10%. Q12 now triples in 40 years and answers 5%.
+- **A mixture read from both sides is a duplicate.** Q9 turned 40 L at 3:1 into 10 L of water; Q10 turned 40 L at 25%
+  back into 3:1. Each answer sat inside the other question. Q10 now uses 60 L at 20% and answers 4:1.
+- **A bare formula option is a language defect.** The gate flagged LANG.option_2_untranslated because a formula reads the
+  same in both languages. Glossing the symbols fixed it and also tells the student what P, R and n mean.
+- **What is left is a new country.** Sixty files remain, all reasoning (30) and science (30), never opened.
 
 ### Batch 422, a question with two correct answers, and why rule F missed it
 
