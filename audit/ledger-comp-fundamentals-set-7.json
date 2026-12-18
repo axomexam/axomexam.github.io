@@ -1,0 +1,179 @@
+{
+ "batch": 360,
+ "file": "data/mock-test/computer/comp-fundamentals/set-7.json",
+ "subject": "Computer Fundamentals (Set 7)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 5,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 5,
+  "total_corrections": 5,
+  "explanation_rewrites": 25,
+  "language_fixes": 11,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No key was wrong and no fact was unsourced. Five premises moved onto their pages: the MB stem needed the binary qualifier because the SI option 1000 KB was on offer (third time in this bank); the plotter stem claimed maps, which the Plotter page never mentions (batch 356 lesson); the interpreter stem claimed line-by-line translation and the compiler stem claimed 'whole program at once', neither of which appears on those pages, so both now use the pages' own sentences; and Q24 carried a negative stem. Eleven questions had Assamese options in pure ASCII (acronyms, units, product names, Ctrl combinations)."
+ },
+ "defects": [
+  {
+   "q": 3,
+   "type": "structural",
+   "detail": "1 MB = 1024 KB is the binary reading; the SI option 1000 KB was on offer"
+  },
+  {
+   "q": 6,
+   "type": "unsourced_claim",
+   "detail": "stem claimed maps; the Plotter page never mentions maps"
+  },
+  {
+   "q": 10,
+   "type": "unsourced_claim",
+   "detail": "stem claimed line-by-line translation; not on the Interpreter page"
+  },
+  {
+   "q": 11,
+   "type": "unsourced_claim",
+   "detail": "stem claimed 'whole program at once'; not on the Compiler page"
+  },
+  {
+   "q": 24,
+   "type": "structural",
+   "detail": "negative stem 'not an input device' (crosscheck rule E)"
+  },
+  {
+   "q": 0,
+   "type": "language",
+   "detail": "SRAM/DRAM/ROM bare acronyms"
+  },
+  {
+   "q": 1,
+   "type": "language",
+   "detail": "RAM/ROM bare acronyms"
+  },
+  {
+   "q": 2,
+   "type": "language",
+   "detail": "RAM/DVD bare acronyms"
+  },
+  {
+   "q": 3,
+   "type": "language",
+   "detail": "unit options had no Assamese text"
+  },
+  {
+   "q": 9,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 16,
+   "type": "language",
+   "detail": "Ctrl combos without gloss"
+  },
+  {
+   "q": 17,
+   "type": "language",
+   "detail": "Ctrl combos without gloss"
+  },
+  {
+   "q": 18,
+   "type": "language",
+   "detail": "Ctrl combos without gloss"
+  },
+  {
+   "q": 19,
+   "type": "language",
+   "detail": "URL/HTTP bare acronyms"
+  },
+  {
+   "q": 20,
+   "type": "language",
+   "detail": "product names untranslated"
+  },
+  {
+   "q": 23,
+   "type": "language",
+   "detail": "product names untranslated"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   6,
+   10,
+   11
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   3,
+   6,
+   10,
+   11,
+   24
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   0,
+   1,
+   2,
+   3,
+   9,
+   16,
+   17,
+   18,
+   19,
+   20,
+   23
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=7 C=6 D=5, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 360,
+  "picked": [
+   2,
+   6,
+   7,
+   9,
+   21
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 23,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-7.json",
+  "audit/ledger-comp-fundamentals-set-7.json",
+  "audit/report-batch-360.md"
+ ]
+}

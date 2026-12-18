@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 359 (batches 1 to 359) |
+| Audited with a ledger | 360 (batches 1 to 360) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 123 files, 3,075 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,641 |
+| Left | 122 files, 3,050 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,666 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,390 |
-| Explanations improved | 11,498 |
+| Structural fixes (answer text did not match its option) | 3,395 |
+| Explanations improved | 11,523 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-7.json` (batch 360) |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-8.json` (batch 361) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,24 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 360, four old lessons arriving at once
+
+`computer/comp-fundamentals/set-7.json`: no wrong key, no unsourced answer, five premises moved - and four of
+them were repeats:
+
+- MB again: "1 MB is equal to?" with 1000 KB on offer. Megabyte says "commonly used for 1000 squared ... or
+  1024 squared bytes", so the stem says "In binary terms". Third time in this bank after 355 (MB, GB) and
+  359 (GB). Treat every unit question as needing the qualifier.
+- Plotter again (356): the stem claimed maps. Plotter says only "produces vector graphics drawings" and kept a
+  niche for "very large drawings".
+- Interpreter/compiler pair: "line by line" and "whole program at once" are textbook, not page text. Interpreter
+  says "executes source code without first compiling it to machine code"; Compiler says it translates source
+  code to a low-level language "to create an executable program". Both stems moved to those sentences.
+- Negative stem again (358): "not an input device" became "an output device", Monitor still keyed.
+
+Assamese options here were systematically ASCII: every memory acronym, the unit sizes, Office/OS product names,
+Ctrl combinations and key names. Gloss all of them; `Ctrl + X (কাট)` is the shape that passes.
 
 ### Batch 359, the GB trap again, in a different set
 

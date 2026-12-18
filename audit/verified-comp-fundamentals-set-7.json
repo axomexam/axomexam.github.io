@@ -1,0 +1,342 @@
+{
+ "batch": 360,
+ "file": "data/mock-test/computer/comp-fundamentals/set-7.json",
+ "subject": "Computer Fundamentals (Set 7)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 23,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "SRAM",
+   "source": "https://en.wikipedia.org/wiki/CPU_cache",
+   "quote": "Cache memory is typically implemented with static random-access memory (SRAM)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "ROM",
+   "source": "https://en.wikipedia.org/wiki/Read-only_memory",
+   "quote": "Read-only memory is useful for storing software that is rarely changed during the life of the system, also known as firmware",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "DVD",
+   "source": "https://en.wikipedia.org/wiki/Computer_data_storage",
+   "quote": "Common forms of storage include hard disk drives, optical disc drives",
+   "verdict": "confirmed",
+   "note": "the storage page also names 'secondary or tertiary storage' as the class the CPU cannot reach directly"
+  },
+  {
+   "q": 3,
+   "answer": "1024 KB",
+   "source": "https://en.wikipedia.org/wiki/Megabyte",
+   "quote": "The unit megabyte is commonly used for 1000<sup>2</sup> (one million) bytes or 1024<sup>2</sup> bytes.",
+   "verdict": "confirmed",
+   "note": "the same sentence gives the SI reading; the stem names the binary reading"
+  },
+  {
+   "q": 4,
+   "answer": "American Standard Code for Information Interchange",
+   "source": "https://en.wikipedia.org/wiki/ASCII",
+   "quote": "an acronym for American Standard Code for Information Interchange, is a character encoding standard",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "4 bits",
+   "source": "https://en.wikipedia.org/wiki/Nibble",
+   "quote": "is a unit of information consisting of four bits",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 6,
+   "answer": "Plotter",
+   "source": "https://en.wikipedia.org/wiki/Plotter",
+   "quote": "A plotter is a machine that produces vector graphics drawings.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "answer": "Scanner",
+   "source": "https://en.wikipedia.org/wiki/Image_scanner",
+   "quote": "is a device that optically scans images, printed text, handwriting, or an object and converts it to a digital image",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "Pen drive",
+   "source": "https://en.wikipedia.org/wiki/USB_flash_drive",
+   "quote": "is a data storage device that includes flash memory with an integrated USB interface",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "Python",
+   "source": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+   "quote": "Python is a high-level, general-purpose programming language",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "Interpreter",
+   "source": "https://en.wikipedia.org/wiki/Interpreter_(computing)",
+   "quote": "an interpreter is software that executes source code without first compiling it to machine code",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "Compiler",
+   "source": "https://en.wikipedia.org/wiki/Compiler",
+   "quote": "to create an [[executable]] program",
+   "verdict": "confirmed",
+   "note": "the compiler lead: '... translate source code from a high-level programming language to a low-level programming language ... to create an executable program'"
+  },
+  {
+   "q": 12,
+   "answer": "HyperText Markup Language",
+   "source": "https://en.wikipedia.org/wiki/HTML",
+   "quote": "Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "File Transfer Protocol",
+   "source": "https://en.wikipedia.org/wiki/File_Transfer_Protocol",
+   "quote": "is a standard communication protocol used for the transfer of computer files from a server to a client",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 14,
+   "answer": "Simple Mail Transfer Protocol",
+   "source": "https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol",
+   "quote": "is an Internet standard communication protocol for electronic mail transmission",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "Internet Message Access Protocol",
+   "source": "https://en.wikipedia.org/wiki/Internet_Message_Access_Protocol",
+   "quote": "is an [[Internet standard]] [[protocol (computing)|protocol]] used by [[email client]]s to retrieve [[email]] messages from a [[mail server]]",
+   "verdict": "confirmed",
+   "note": "the IMAP page, article title Internet Message Access Protocol"
+  },
+  {
+   "q": 16,
+   "answer": "Ctrl + X",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-X|{{keypress|Ctrl|X}}]] || [[Cut, copy, and paste|Cut]]",
+   "verdict": "confirmed",
+   "note": "Control key table row: Ctrl + X | Cut"
+  },
+  {
+   "q": 17,
+   "answer": "Ctrl + S",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-S|{{keypress|Ctrl|S}}]] || Save",
+   "verdict": "confirmed",
+   "note": "Control key table row: Ctrl + S | Save"
+  },
+  {
+   "q": 18,
+   "answer": "Ctrl + P",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-P|{{keypress|Ctrl|P}}]] || Print current page",
+   "verdict": "confirmed",
+   "note": "Control key table row: Ctrl + P | Print current page"
+  },
+  {
+   "q": 19,
+   "answer": "URL",
+   "source": "https://en.wikipedia.org/wiki/URL",
+   "quote": "A uniform resource locator (URL), colloquially known as a web address",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Android",
+   "source": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+   "quote": "is an [[operating system]] developed by [[Google]], designed primarily for [[smartphone]]s and [[tablet computer|tablets]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "Database Management System",
+   "source": "https://en.wikipedia.org/wiki/Database",
+   "quote": "database management system (DBMS), the software that interacts with end users, applications, and the database itself",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "answer": "Structured Query Language",
+   "source": "https://en.wikipedia.org/wiki/SQL",
+   "quote": "is a domain-specific language used to manage data",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "Antivirus",
+   "source": "https://en.wikipedia.org/wiki/Utility_software",
+   "quote": "[[Antivirus software| Antivirus]]: Protects the host system from [[computer virus]]es.",
+   "verdict": "confirmed",
+   "note": "Utility software taxonomy, System management: 'Antivirus: Protects the host system from computer viruses.'"
+  },
+  {
+   "q": 24,
+   "answer": "Monitor",
+   "source": "https://en.wikipedia.org/wiki/Computer_monitor",
+   "quote": "A computer monitor is an output device that displays information in pictorial or textual form.",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 3,
+   "field": "stem",
+   "was": "1 MB is equal to?",
+   "source": "https://en.wikipedia.org/wiki/Megabyte",
+   "quote": "The unit megabyte is commonly used for 1000<sup>2</sup> (one million) bytes or 1024<sup>2</sup> bytes.",
+   "why": "the option 1000 KB states the SI reading the same sentence allows, so the stem now says 'In binary terms'; 1024 KB stays the key",
+   "now": "In binary terms, 1 MB is equal to?"
+  },
+  {
+   "q": 6,
+   "field": "stem",
+   "was": "Which device is used to print large drawings and maps?",
+   "now": "Which device is used to produce large drawings?",
+   "source": "https://en.wikipedia.org/wiki/Plotter",
+   "quote": "A plotter is a machine that produces vector graphics drawings.",
+   "why": "the Plotter page never mentions maps (batch 356 lesson); the page does say plotters kept a niche for very large drawings, so the stem asks for drawings only"
+  },
+  {
+   "q": 10,
+   "field": "stem",
+   "was": "Which translator converts a program line by line?",
+   "now": "Which translator executes source code without compiling it first?",
+   "source": "https://en.wikipedia.org/wiki/Interpreter_(computing)",
+   "quote": "an interpreter is software that executes source code without first compiling it to machine code",
+   "why": "'line by line' appears nowhere on the Interpreter page (batch 355 lesson); the stem now uses the page's own sentence, key unchanged"
+  },
+  {
+   "q": 11,
+   "field": "stem",
+   "was": "Which translator converts the whole program at once?",
+   "now": "Which translator converts source code into machine code to create an executable program?",
+   "source": "https://en.wikipedia.org/wiki/Compiler",
+   "quote": "to create an [[executable]] program",
+   "why": "the Compiler page never says 'whole program at once'; it does say a compiler translates source code to a low-level language to create an executable program, so the stem moved there"
+  },
+  {
+   "q": 24,
+   "field": "stem",
+   "was": "Which of the following is not an input device?",
+   "now": "Which of the following is an output device?",
+   "source": "https://en.wikipedia.org/wiki/Computer_monitor",
+   "quote": "A computer monitor is an output device that displays information",
+   "why": "negative stems are banned by crosscheck rule E; the flip keeps Monitor as the key because the other three options are input devices"
+  },
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": "SRAM / DRAM / ROM",
+   "now": "SRAM (ষ্টেটিক ৰেন্ডম এক্সেছ মেমেৰী) / DRAM (ডাইনামিক ...) / ROM (ৰিড অনলি মেমেৰী)",
+   "source": "https://en.wikipedia.org/wiki/CPU_cache",
+   "quote": "static random-access memory (SRAM)",
+   "why": "Assamese options were bare acronyms"
+  },
+  {
+   "q": 1,
+   "field": "option_as",
+   "was": "RAM / ROM",
+   "now": "RAM (ৰেন্ডম এক্সেছ মেমেৰী) / ROM (ৰিড অনলি মেমেৰী)",
+   "source": "https://en.wikipedia.org/wiki/Read-only_memory",
+   "quote": "Read-only memory (ROM)",
+   "why": "bare acronyms"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "RAM / DVD",
+   "now": "RAM (ৰেন্ডম এক্সেছ মেমেৰী) / DVD (ডিভিডি)",
+   "source": "https://en.wikipedia.org/wiki/Computer_data_storage",
+   "quote": "optical disc drives",
+   "why": "bare acronyms"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "1000 KB / 1024 KB / 512 KB / 2048 KB",
+   "now": "1000 KB (কিলোবাইট) ...",
+   "source": "https://en.wikipedia.org/wiki/Kilobyte",
+   "quote": "kilobyte",
+   "why": "units had no Assamese text"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "Python / MS Word / Windows / Google Chrome",
+   "now": "পাইথন / এম এছ ৱৰ্ড / Windows (উইণ্ড'জ) / গুগল ক্ৰোম",
+   "source": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+   "quote": "Python is a high-level, general-purpose programming language",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "Ctrl + C / V / Z / X",
+   "now": "Ctrl + C (কপি) / Ctrl + V (পেষ্ট) / Ctrl + Z (আনডু) / Ctrl + X (কাট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + X || Cut",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "Ctrl + S / P / O / N",
+   "now": "Ctrl + S (চেভ) / P (প্ৰিণ্ট) / O (খোলা) / N (নতুন)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + S || Save",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "Ctrl + O / P / S / F",
+   "now": "Ctrl + O (খোলা) / P (প্ৰিণ্ট) / S (চেভ) / F (বিচৰা)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + P || Print current page",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "URL / HTTP",
+   "now": "URL (ইউনিফৰ্ম ৰিছ'ৰ্চ ল'কেটৰ) / HTTP (হাইপাৰটেক্সট ট্ৰান্সফাৰ প্ৰট'কল)",
+   "source": "https://en.wikipedia.org/wiki/URL",
+   "quote": "A uniform resource locator (URL)",
+   "why": "bare acronyms"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "Windows / Android / Linux / macOS",
+   "now": "Windows (উইণ্ড'জ) / Android (এণ্ড্ৰয়ড) / Linux (লিনাক্স) / macOS (মেকঅ'এছ)",
+   "source": "https://en.wikipedia.org/wiki/Android_(operating_system)",
+   "quote": "designed primarily for smartphones and tablets",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": "MS Excel / Google Chrome / Photoshop",
+   "now": "এম এছ এক্সেল / গুগল ক্ৰোম / ফটোশ্বপ",
+   "source": "https://en.wikipedia.org/wiki/Utility_software",
+   "quote": "Antivirus: Protects the host system from computer viruses.",
+   "why": "product names untranslated"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 questions checked against Wikipedia with 25 verbatim quotes. No key was wrong and no fact was unsourced. Five premises moved: 1 MB = 1024 KB needed the binary qualifier (the SI option 1000 KB was on offer); the plotter stem claimed maps, which its page never mentions; the interpreter stem claimed line-by-line translation and the compiler stem claimed 'whole program at once', neither of which is on the pages; and Q24 was a negative stem. Eleven questions had Assamese options in pure ASCII."
+ }
+}
