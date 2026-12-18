@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 399 ledgers (batch numbers 1 to 400, **383 was never used**) |
+| Audited with a ledger | 400 ledgers (batch numbers 1 to 401, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 83 files, 2,075 questions — `math/` in progress (advanced-math sets 1-7 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,641 |
+| Left | 82 files, 2,050 questions — `math/` in progress (advanced-math sets 1-8 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,666 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,462 (math sets 5 and 7 each had an option that duplicated the keyed value) |
-| Explanations improved | 12,455 |
+| Explanations improved | 12,480 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-8.json` (batch 401) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-9.json` (batch 402) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 401, all twenty-five keys on A
+
+`math/advanced-math/set-8.json` (AP and GP), deep mode: **0 wrong keys**, 25 explanations rewritten, **18 questions
+repositioned**, **9 of 25 sourced**, blind read **25/25**.
+
+- **`A25 B0 C0 D0`, run 25** - every key on the first option, the exact case the position gate exists for. A student who
+  always picks A would score 100%. Eighteen moves is the theoretical minimum: 18 keys had to leave A and 7 stay to fill
+  A's quota.
+- Explanations were 12 to 50 characters, all formula and nothing else; each now names the near option's mistake
+  (*26 comes from 8 gaps instead of 9*, *b² = ac is the GP condition instead*).
+- Sourcing 9/25, the best of the math run, because `Square number`, `Geometric series`, `Triangular number`,
+  `Arithmetic progression` and `Geometric progression` state the exact formulas and definitions used here.
+- No duplicate option values here - the value scan is now run before the rebalance in every math batch.
 
 ### Batch 400, the duplicate-value trap came back, and it is a pattern
 
