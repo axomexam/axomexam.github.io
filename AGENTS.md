@@ -7097,19 +7097,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 388 (batches 1 to 388) |
+| Audited with a ledger | 389 (batches 1 to 389) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 94 files, 2,350 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..5 done |
-| Questions scanned | 14,366 |
+| Left | 93 files, 2,325 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..6 done |
+| Questions scanned | 14,391 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,204 |
+| Explanations improved | 12,223 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-6.json` (batch 389) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-7.json` (batch 390) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7413,6 +7413,22 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 389, four defects outside the keys and one mistake of mine
+
+`english/vocabulary/set-6.json`, deep mode: 0 wrong keys, 0 duplicates, **2 stem rewrites, 4 Assamese gloss
+defects**, 8 of 25 quoted, blind read **25/25**. Spread was already A7 B6 C6 D6.
+
+- **The odd-one-out format always prints its own answer.** The four options *are* the four words in the stem, so
+  rule A fires every time. Fix: move the words out of the stem ("Which of these four words is the odd one out?"),
+  never drop the question.
+- **A correct Assamese gloss can leak the answer.** Q14 asked "সিংহৰ দলক কি বোলে?" while the keyed option was
+  glossed "সিংহৰ দল". The gloss was the question.
+- **`their` and `theirs` both glossed `সেইবোৰৰ`**, and `they're` glossed `তেওঁলোক যাব` ("they will go"). The
+  308 Q13 trap, twice in one question.
+- **My own blind-read score said 18/25 and the file was fine**: my answer list had 24 entries for 25 questions, so
+  every answer shifted by one. **Assert the list length** before scoring.
+- Q17 (proverb) and Q22 (UNO expansion) have no Wikipedia definition. Recorded as unsourced, not dressed up.
 
 ### Batch 388, deep check mode found what the gate cannot
 

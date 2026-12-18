@@ -1,0 +1,249 @@
+{
+ "batch": 389,
+ "file": "data/mock-test/english/vocabulary/set-6.json",
+ "subject": "English Vocabulary (Set 6)",
+ "checked_on": "2026-12-17",
+ "mode": "deep check, always on",
+ "articles": 8,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "plentiful",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'abundant plentiful': no article"
+  },
+  {
+   "q": 1,
+   "answer": "friendly",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Cordial is a drink article"
+  },
+  {
+   "q": 2,
+   "answer": "defiant",
+   "source": "https://en.wikipedia.org/wiki/Obedience",
+   "quote": "Yielding to instructions from an authority figure",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q2 asks for"
+  },
+  {
+   "q": 3,
+   "answer": "narrow",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'wide narrow': no article"
+  },
+  {
+   "q": 4,
+   "answer": "Author",
+   "source": "https://en.wikipedia.org/wiki/Author",
+   "quote": "Although in common usage, the term \"author\" is often associated specifically with the writer of a book, [[Article (publishing)|article]], play, or other [[written work]]",
+   "verdict": "confirmed",
+   "note": "the article names the writer of a book as the author"
+  },
+  {
+   "q": 5,
+   "answer": "Library",
+   "source": "https://en.wikipedia.org/wiki/Library",
+   "quote": "Collection of books, materials and media",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q5 asks for"
+  },
+  {
+   "q": 6,
+   "answer": "To be in strong disagreement",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "wsearch 'at loggerheads' returns only Loggerhead sea turtle and a village"
+  },
+  {
+   "q": 7,
+   "answer": "To reveal a secret",
+   "source": "https://en.wikipedia.org/wiki/Letting_the_cat_out_of_the_bag",
+   "quote": "'''Letting the cat out of the bag''' (also '''...box''') is a [[colloquialism]] that means to reveal facts previously hidden",
+   "verdict": "confirmed",
+   "note": "found by full-text search; the article gives the meaning as revealing hidden facts"
+  },
+  {
+   "q": 8,
+   "answer": "embarrass",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 9,
+   "answer": "questionnaire",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 10,
+   "answer": "To tolerate patiently",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "phrasal verbs have no article"
+  },
+  {
+   "q": 11,
+   "answer": "To await eagerly",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Anticipation does not gloss the phrasal verb"
+  },
+  {
+   "q": 12,
+   "answer": "They're",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "contractions have no article"
+  },
+  {
+   "q": 13,
+   "answer": "affect",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'affect effect': no article"
+  },
+  {
+   "q": 14,
+   "answer": "Pride",
+   "source": "https://en.wikipedia.org/wiki/Pride_of_Lions",
+   "quote": "Pride, the collective noun for a group of [[lion]]s",
+   "verdict": "confirmed",
+   "note": "the disambiguation page states the collective noun in one line"
+  },
+  {
+   "q": 15,
+   "answer": "belief",
+   "source": "https://en.wikipedia.org/wiki/Belief",
+   "quote": "Subjective attitude that something is true",
+   "verdict": "confirmed",
+   "note": "the short description gives the state of mind"
+  },
+  {
+   "q": 16,
+   "answer": "Genuine",
+   "source": "https://en.wikipedia.org/wiki/Good_faith",
+   "quote": "{{lang|la|bona fide}}, meaning \"in good faith\", which is often used in English as an adjective to mean \"genuine\"",
+   "verdict": "confirmed",
+   "note": "the article gives the Latin meaning and the English sense 'genuine' in one sentence"
+  },
+  {
+   "q": 17,
+   "answer": "nine",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "wsearch 'a stitch in time saves nine' returns a Wiktionary pointer and an unrelated Supreme Court article"
+  },
+  {
+   "q": 18,
+   "answer": "Brief and abrupt",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'terse': no article"
+  },
+  {
+   "q": 19,
+   "answer": "School",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "analogies have no article"
+  },
+  {
+   "q": 20,
+   "answer": "gloomy",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "odd-one-out questions have no article"
+  },
+  {
+   "q": 21,
+   "answer": "Life",
+   "source": "https://en.wikipedia.org/wiki/Biology",
+   "quote": "Scientific study of life",
+   "verdict": "confirmed",
+   "note": "biology is the study of life, so the root bio means life"
+  },
+  {
+   "q": 22,
+   "answer": "United Nations Organization",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the UN article never expands UNO; the Charter article carries 'United Nations Organization' only in a citation publisher field"
+  },
+  {
+   "q": 23,
+   "answer": "Dangerous",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Danger has no gloss"
+  },
+  {
+   "q": 24,
+   "answer": "to",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "senior/to is grammar, no article"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 20,
+   "field": "stem",
+   "was": "Which word is different: happy, joyful, elated, gloomy?",
+   "now": "Which of these four words is the odd one out?",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: the answer 'gloomy' was printed in the stem because the odd-one-out format listed all four words. The four words now live only in the options"
+  },
+  {
+   "q": 14,
+   "field": "stem_as",
+   "was": "সিংহৰ দলক কি বোলে?",
+   "now": "সিংহৰ বাবে ব্যৱহৃত সমষ্টিবাচক শব্দটো কি?",
+   "source": null,
+   "quote": null,
+   "why": "the correct option's gloss is 'সিংহৰ দল', so the Assamese stem repeated the answer"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "Their [সেইবোৰৰ] and Theirs [সেইবোৰৰ]",
+   "now": "Their [তেওঁলোকৰ] and Theirs [তেওঁলোকৰ (নিজস্ব)]",
+   "source": null,
+   "quote": null,
+   "why": "two options carried the same Assamese gloss, the batch-308 Q13 trap"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "They're [তেওঁলোক যাব]",
+   "now": "They're [তেওঁলোক (they are)]",
+   "source": null,
+   "quote": null,
+   "why": "'তেওঁলোক যাব' means 'they will go', not 'they are'"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "all four options repeated the English text",
+   "now": "each option carries an Assamese rendering",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired on option 0"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct and the position spread was already A7 B6 C6 D6, so no rebalance was needed. Four defects, none in a key: Q20 printed its own answer in the stem because the odd-one-out format listed all four words, so the stem now names no words; Q14's Assamese stem repeated the gloss of the correct option; Q12 gave 'their' and 'theirs' the same Assamese gloss and glossed 'they're' as 'they will go'; and the four UNO options repeated their English text with no Assamese at all. Nineteen explanations were one-line tautologies and were rewritten. Sourcing is 8 of 25. Q17 could not be sourced: the proverb appears only in a Wiktionary pointer and an unrelated Supreme Court article. Q22's expansion is standard exam knowledge but no Wikipedia article states it as a definition - the Charter article carries 'United Nations Organization' only in a citation publisher field - so it is recorded as unsourced rather than claimed."
+ },
+ "blind_full": {
+  "seed": 389,
+  "answered": 25,
+  "correct": 25,
+  "note": "the first scoring run reported 18/25 because my own answer list had 24 entries for 25 questions and the answers shifted from Q16 on. Re-scored with a length assertion: 25/25. The lesson is to assert the list length, not to trust the count by eye"
+ }
+}
