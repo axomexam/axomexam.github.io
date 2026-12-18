@@ -1,0 +1,109 @@
+{
+ "batch": 429,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-6.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 6, series and analogy)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 29,
+  "explanation_rewrites": 25,
+  "language_fixes": 3,
+  "rebalanced": 3,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and every one is arithmetic or a fixed relation, so each was worked out rather than looked up. One rule A defect at Q20, where the stem repeated the four items that are also the four options. Three sets of bare Latin letter options (Q7, Q8, Q9) carried no Assamese and now have the bank's bracketed gloss. All 25 explanations failed, the first file in the reasoning run where every single item failed. The spread arrived near target at A6 B7 C6 D6 with a run of 2, so only 3 moves were needed. Sourcing is 25 of 25 for the sixth file running."
+ },
+ "defects": [
+  {
+   "q": 20,
+   "type": "structural",
+   "detail": "rule A: the stem listed the four items that are also the options, printing the key Potato"
+  },
+  {
+   "q": "7,8,9",
+   "type": "language",
+   "detail": "bare Latin letter options carry no Assamese, read as untranslated by the parity gate"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "all 25 explanations were short restatements, 26 to 93 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   20
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   7,
+   8,
+   9
+  ],
+  "rebalanced": [
+   6,
+   16,
+   24
+  ]
+ },
+ "language": {
+  "count": 3,
+  "wrong_glosses": [],
+  "note": "Q7, Q8 and Q9 had bare letter options with no Assamese; glossed as (আখৰ) and (আখৰ যোৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=7 C=6 D=6, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 429,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "a_different_set_entirely": "Sets 1 to 5 were argument analysis with a scrambled-skeleton defect. Set 6 is number series, letter series, analogies and odd-one-out, and it arrives with the key spread already near target and runs of 2. The batch script assumes the skeleton; this one did not need it",
+  "odd_one_out_breaks_rule_a_by_design": "An odd-one-out item lists its items, and those items are the options, so the key is in the stem every time. Q19 survived only because the key 9 is one character. Q20 had to lose the list from the stem, which is fine because the four options are the complete set",
+  "bare_letters_are_not_neutral": "Q7 H/J/K/I, Q8 DV/DW/EW/DX and Q9 Q/S/P/R were identical in both languages. The gate only excuses a bare letter if it is made of i, v and x, so roman numerals pass and letter series do not. The gloss convention from the vocabulary files is (আখৰ)",
+  "all_25_explanations_failed": "First file in the reasoning run where every item failed rather than 22 or 24. Series items invite one-line answers, and one-line answers are tautologies",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 14,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-analytical-critical-reasoning-set-6.json",
+  "audit/ledger-analytical-critical-reasoning-set-6.json",
+  "audit/report-batch-429.md"
+ ]
+}
