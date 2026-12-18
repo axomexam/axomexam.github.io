@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 403 ledgers (batch numbers 1 to 404, **383 was never used**) |
+| Audited with a ledger | 404 ledgers (batch numbers 1 to 405, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 79 files, 1,975 questions — `math/` in progress (advanced-math done; arithmetic set-1 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,741 |
+| Left | 78 files, 1,950 questions — `math/` in progress (advanced-math done; arithmetic sets 1-2 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,766 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,464 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value) |
-| Explanations improved | 12,555 |
+| Explanations improved | 12,580 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-2.json` (batch 405) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-3.json` (batch 406) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,17 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 405, one key on D, and a scan flag that was not a defect
+
+`math/arithmetic/set-2.json` (percentage, ratio, average, ages), deep mode: **0 wrong keys, 0 structural defects**, 25
+explanations rewritten, **6 swaps**, **9 of 25 sourced**, blind read **25/25**.
+
+- **`A8 B9 C7 D1`** - D held a single key out of 25, the mirror image of the all-on-A files. Six moves fixed it.
+- **Q3 offers `3 : 7` and `6 : 14`, the same ratio**, and that is *not* a defect: the stem says "in simplest form", so
+  `6 : 14` is wrong by form. The qualifier rule working for the bank for once.
+- **My simple value scanner has a false-positive mode**: it compares only the first token, so it flagged `8 : 12`
+  against `8 : 15` at Q4. A proper ratio comparison showed 2/3 against 8/15. Check the flag before acting on it.
 
 ### Batch 404, a negative stem and a duplicate option value
 

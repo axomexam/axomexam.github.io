@@ -28,8 +28,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "25% of 480 = (25/100) × 480 = 120.",
-        "as": "480 ৰ 25% = (25/100) × 480 = 120।"
+        "en": "A quarter of 480 is 480/4 = 120, while 100 would be the answer for 20% and 140 is more than a quarter of the number.",
+        "as": "480 ৰ এক চতুৰ্থাংশ = 480/4 = 120 পোৱা যায়। আনহাতে 100 হ'লে 20% হ'লহেঁতেন আৰু 140 চতুৰ্থাংশতকৈ বেছি হয়।"
       }
     },
     {
@@ -39,12 +39,12 @@
       },
       "options": [
         {
-          "en": "160",
-          "as": "160"
-        },
-        {
           "en": "200",
           "as": "200"
+        },
+        {
+          "en": "160",
+          "as": "160"
         },
         {
           "en": "240",
@@ -55,10 +55,10 @@
           "as": "180"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Let the number be x; 40% of x = 80, so x = 80 × 100/40 = 200.",
-        "as": "সংখ্যাটো x ধৰি; x ৰ 40% = 80, গতিকে x = 80 × 100/40 = 200।"
+        "en": "If 40% is 80 then 1% is 2, so the whole number is 2 × 100 = 200, while 160 comes from doubling 80 and stopping there.",
+        "as": "40% = 80 হ'লে 1% = 2 হয়, সেয়ে সংখ্যাটো 2 × 100 = 200 পোৱা যায়। আনহাতে 160 আহে 80 ক দুগুণ কৰি তাতে ৰখিলে।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Percentage increase = (15/60) × 100 = 25%.",
-        "as": "শতাংশ বৃদ্ধি = (15/60) × 100 = 25%।"
+        "en": "The increase is 75 − 60 = 15 marks on a base of 60, so 15/60 × 100 = 25%, while 15% comes from dividing by 100 instead.",
+        "as": "বৃদ্ধি 75 − 60 = 15, আৰু ভিত্তি 60, সেয়ে 15/60 × 100 = 25% পোৱা যায়। আনহাতে 15% আহে 100 ৰে হৰণ কৰিলে।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "36 : 84 = 3 : 7 (dividing both by 12).",
-        "as": "36 : 84 = 3 : 7 (দুয়োটাকে 12 ৰে হৰণ কৰি)।"
+        "en": "Both numbers are divisible by 12, and 36/12 = 3 with 84/12 = 7, so the simplest form is 3 : 7, while 6 : 14 is the same ratio left unsimplified.",
+        "as": "দুয়োটা সংখ্যা 12 ৰে বিভাজ্য, 36/12 = 3 আৰু 84/12 = 7, সেয়ে সৰলতম ৰূপ 3 : 7। আনহাতে 6 : 14 একেই অনুপাত কিন্তু অসম্পূৰ্ণ।"
       }
     },
     {
@@ -126,8 +126,8 @@
       },
       "options": [
         {
-          "en": "8 : 15",
-          "as": "8 : 15"
+          "en": "6 : 5",
+          "as": "6 : 5"
         },
         {
           "en": "2 : 5",
@@ -138,14 +138,14 @@
           "as": "8 : 12"
         },
         {
-          "en": "6 : 5",
-          "as": "6 : 5"
+          "en": "8 : 15",
+          "as": "8 : 15"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A : B = 2 : 3 = 8 : 12 and B : C = 4 : 5 = 12 : 15, so A : C = 8 : 15.",
-        "as": "A : B = 2 : 3 = 8 : 12 আৰু B : C = 4 : 5 = 12 : 15, গতিকে A : C = 8 : 15।"
+        "en": "Making B the same in both ratios gives 8 : 12 and 12 : 15, so A : C = 8 : 15, while 2 : 5 ignores B altogether.",
+        "as": "দুয়োটা অনুপাতত B একেই কৰিলে 8 : 12 আৰু 12 : 15 পোৱা যায়, সেয়ে A : C = 8 : 15। আনহাতে 2 : 5 ত B অগ্ৰাহ্য হয়।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Total parts = 2 + 3 + 4 = 9; largest share = (4/9) × 720 = Rs. 320.",
-        "as": "মুঠ অংশ = 2 + 3 + 4 = 9; ডাঙৰ অংশ = (4/9) × 720 = টকা 320।"
+        "en": "The nine parts are worth 720, so one part is 80 and the largest share of four parts is 4 × 80 = Rs. 320, while Rs. 240 is only three parts.",
+        "as": "ন টা অংশৰ মুঠ 720, সেয়ে এভাগ 80 আৰু ডাঙৰ অংশ চাৰিভাগ = 4 × 80 = টকা 320 হয়। আনহাতে টকা 240 তিনি ভাগহে।"
       }
     },
     {
@@ -192,18 +192,18 @@
           "as": "35"
         },
         {
-          "en": "30",
-          "as": "30"
-        },
-        {
           "en": "40",
           "as": "40"
+        },
+        {
+          "en": "30",
+          "as": "30"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Average = (10 + 20 + 30 + 40 + 50)/5 = 150/5 = 30.",
-        "as": "মাধ্য = (10 + 20 + 30 + 40 + 50)/5 = 150/5 = 30।"
+        "en": "The sum is 150 over five numbers, so the average is 150/5 = 30, which is also the middle number of this evenly spaced set.",
+        "as": "পাঁচটা সংখ্যাৰ সমষ্টি 150, সেয়ে মাধ্য 150/5 = 30 হয়। সংখ্যাকেইটা সমান ব্যৱধানৰ হোৱাত মাজৰ সংখ্যাটোৱেই মাধ্য।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Average of the first 10 natural numbers = 55/10 = 5.5.",
-        "as": "প্ৰথম 10 টা স্বাভাৱিক সংখ্যাৰ মাধ্য = 55/10 = 5.5।"
+        "en": "The first 10 natural numbers add to 55, so the average is 55/10 = 5.5, the midpoint of 1 and 10, while 5 is the average of the first nine.",
+        "as": "প্ৰথম 10 টা স্বাভাৱিক সংখ্যাৰ সমষ্টি 55, সেয়ে মাধ্য 55/10 = 5.5, যি 1 আৰু 10 ৰ মধ্যবিন্দু। আনহাতে 5 প্ৰথম ন টাৰ মাধ্য।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Sum = 5 × 20 = 100; after excluding 30, sum = 70 and new average = 70/4 = 17.5.",
-        "as": "সমষ্টি = 5 × 20 = 100; 30 বাদ দিয়াৰ পিছত সমষ্টি = 70 আৰু নতুন মাধ্য = 70/4 = 17.5।"
+        "en": "The total is 5 × 20 = 100, and after removing 30 the remaining four numbers total 70, so the new average is 70/4 = 17.5.",
+        "as": "মুঠ = 5 × 20 = 100, আৰু 30 বাদ দিলে বাকী চাৰিটাৰ সমষ্টি 70 হয়। সেয়ে নতুন মাধ্য 70/4 = 17.5 পোৱা যায়।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A : B = 5 : 4 and A − B = 4; 5x − 4x = 4 gives x = 4, so A = 20 years.",
-        "as": "A : B = 5 : 4 আৰু A − B = 4; 5x − 4x = 4 ৰপৰা x = 4, গতিকে A = 20 বছৰ।"
+        "en": "The ratio 5 : 4 means a gap of one part, and that part is 4 years, so A is 5 × 4 = 20 years, while 16 would be B's age.",
+        "as": "5 : 4 অনুপাতত অন্তৰ এভাগ, আৰু সেই এভাগ 4 বছৰ, সেয়ে A = 5 × 4 = 20 বছৰ হয়। আনহাতে 16 হৈছে B ৰ বয়স।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Let after x years 40 + x = 3(10 + x), which gives x = 5 years.",
-        "as": "x বছৰৰ পিছত 40 + x = 3(10 + x), যাৰপৰা x = 5 বছৰ।"
+        "en": "After x years the ages are 40 + x and 10 + x, and 40 + x = 3(10 + x) gives 2x = 10, so x = 5 years exactly.",
+        "as": "x বছৰৰ পিছত বয়স 40 + x আৰু 10 + x হয়, আৰু 40 + x = 3(10 + x) ৰ পৰা 2x = 10 পোৱা যায়। সেয়ে x = 5 বছৰ।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "20% of x = 50, so x = 50 × 100/20 = 250.",
-        "as": "x ৰ 20% = 50, গতিকে x = 50 × 100/20 = 250।"
+        "en": "Dividing 50 by 20% means multiplying by 100/20, so x = 250, while 200 would be the answer if the rate were 25%.",
+        "as": "50 ক 20% ৰে হৰণ কৰাৰ অৰ্থ 100/20 ৰে পূৰণ, সেয়ে x = 250 হয়। আনহাতে হাৰ 25% হ'লে উত্তৰ 200 হ'লহেঁতেন।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Net change = +20 − 20 − (20 × 20)/100 = −4%, i.e. a 4% decrease.",
-        "as": "নিট পৰিৱৰ্তন = +20 − 20 − (20 × 20)/100 = −4%, অৰ্থাৎ 4% হ্ৰাস।"
+        "en": "Multiplying by 1.2 and then by 0.8 gives 0.96, a fall of 4%, because the second 20% acts on the larger amount.",
+        "as": "1.2 ৰে তাৰ পিছত 0.8 ৰে পূৰণ কৰিলে 0.96 হয়, অৰ্থাৎ 4% হ্ৰাস। কাৰণ দ্বিতীয় 20% ডাঙৰ মানটোৰ ওপৰত প্ৰযোজ্য।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Third proportional to 9 and 12 = 12²/9 = 144/9 = 16.",
-        "as": "9 আৰু 12 ৰ তৃতীয় সমানুপাতিক = 12²/9 = 144/9 = 16।"
+        "en": "For a third proportional to 9 and 12 the ratio 9 : 12 must equal 12 : x, so x = 144/9 = 16, while 15 is just their sum.",
+        "as": "9 আৰু 12 ৰ তৃতীয় সমানুপাতিকত 9 : 12 = 12 : x হ'ব লাগে, সেয়ে x = 144/9 = 16 হয়। আনহাতে 15 হৈছে কেৱল যোগফল।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "3 : 5 = x : 20, so x = (3 × 20)/5 = 12.",
-        "as": "3 : 5 = x : 20, গতিকে x = (3 × 20)/5 = 12।"
+        "en": "Cross-multiplying gives 5x = 60, so x = 12, while 15 would need the ratio to be 3 : 4 rather than 3 : 5.",
+        "as": "ক্ৰছ গুণ কৰিলে 5x = 60 পোৱা যায়, সেয়ে x = 12 হয়। আনহাতে 15 হ'বলৈ অনুপাত 3 : 5 ৰ সলনি 3 : 4 হ'ব লাগিব।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Sum = 5 × 16 = 80; 8 + 12 + 16 + 20 + x = 80, so x = 24.",
-        "as": "সমষ্টি = 5 × 16 = 80; 8 + 12 + 16 + 20 + x = 80, গতিকে x = 24।"
+        "en": "Five numbers with average 16 total 80, and the four known ones add to 56, so x = 80 − 56 = 24, while 20 would pull the average down to 15.2.",
+        "as": "মাধ্য 16 লৈ পাঁচটা সংখ্যাৰ সমষ্টি 80, আৰু জনা চাৰিটাৰ যোগফল 56, সেয়ে x = 80 − 56 = 24। আনহাতে 20 হ'লে মাধ্য 15.2 হয়।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Savings = 20% of 15000 = (20/100) × 15000 = Rs. 3000.",
-        "as": "সঞ্চয় = 15000 ৰ 20% = (20/100) × 15000 = টকা 3000।"
+        "en": "Spending 80% leaves 20%, so the savings are 15000 × 20/100 = Rs. 3000, while Rs. 2000 would be a saving rate of 13.3%.",
+        "as": "80% খৰচ কৰিলে 20% বচে, সেয়ে সঞ্চয় 15000 × 20/100 = টকা 3000 হয়। আনহাতে টকা 2000 হ'লে সঞ্চয়ৰ হাৰ 13.3% হ'লহেঁতেন।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Mean proportional between 4 and 16 = √(4 × 16) = √64 = 8.",
-        "as": "4 আৰু 16 ৰ মধ্যসমানুপাতিক = √(4 × 16) = √64 = 8।"
+        "en": "The mean proportional is the square root of the product, √(4 × 16) = √64 = 8, while 10 is their arithmetic mean instead.",
+        "as": "মধ্যসমানুপাতিক গুণফলৰ বৰ্গমূল, √(4 × 16) = √64 = 8 হয়। আনহাতে 10 হৈছে সিহঁতৰ সমান্তৰ মাধ্য বুলি জানিব।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "15% of 40 = 6 and 20% of x = 6, so x = 6 × 100/20 = 30.",
-        "as": "40 ৰ 15% = 6 আৰু x ৰ 20% = 6, গতিকে x = 6 × 100/20 = 30।"
+        "en": "15% of 40 is 6, and 6 is 20% of 30, so x = 30, while x = 40 would make 20% of x equal to 8 and not 6.",
+        "as": "40 ৰ 15% = 6 হয়, আৰু 6 হৈছে 30 ৰ 20%, সেয়ে x = 30 পোৱা যায়। আনহাতে x = 40 হ'লে 20% ৰ মান 8 হ'লহেঁতেন।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ages are 7x and 5x; (7x + 6)/(5x + 6) = 4/3 gives x = 6, so A = 42 years.",
-        "as": "বয়স 7x আৰু 5x; (7x + 6)/(5x + 6) = 4/3 ৰপৰা x = 6, গতিকে A = 42 বছৰ।"
+        "en": "Writing the ages as 7x and 5x, the equation (7x + 6)/(5x + 6) = 4/3 gives x = 6, so A is 7 × 6 = 42 years.",
+        "as": "বয়স 7x আৰু 5x ধৰি (7x + 6)/(5x + 6) = 4/3 সমাধান কৰিলে x = 6 পোৱা যায়। সেয়ে A ৰ বয়স 7 × 6 = 42 বছৰ।"
       }
     },
     {
@@ -594,22 +594,22 @@
           "as": "650"
         },
         {
-          "en": "700",
-          "as": "700"
+          "en": "750",
+          "as": "750"
         },
         {
           "en": "600",
           "as": "600"
         },
         {
-          "en": "750",
-          "as": "750"
+          "en": "700",
+          "as": "700"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Passed = 65% = 455, so total = 455 × 100/65 = 700.",
-        "as": "উত্তীৰ্ণ = 65% = 455, গতিকে মুঠ = 455 × 100/65 = 700।"
+        "en": "If 35% failed then 65% passed, and 65% of the total is 455, so the total is 455 × 100/65 = 700, while 650 would give only 422.5 passes.",
+        "as": "35% অনুত্তীৰ্ণ হ'লে 65% উত্তীৰ্ণ, আৰু মুঠৰ 65% = 455, সেয়ে মুঠ = 455 × 100/65 = 700 হয়। আনহাতে 650 হ'লে 422.5 হে।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Total = 8 × 45 = 360; new total = 360 + 54 = 414; new average = 414/9 = 46 kg.",
-        "as": "মুঠ = 8 × 45 = 360; নতুন মুঠ = 360 + 54 = 414; নতুন মাধ্য = 414/9 = 46 কি.গ্ৰা.।"
+        "en": "The eight students weigh 8 × 45 = 360 kg, and adding 54 gives 414 over nine students, so the new average is 414/9 = 46 kg.",
+        "as": "আঠজনৰ ওজন 8 × 45 = 360 কি.গ্ৰা., আৰু 54 যোগ কৰিলে নজনৰ মুঠ 414 হয়। সেয়ে নতুন মাধ্য 414/9 = 46 কি.গ্ৰা.।"
       }
     },
     {
@@ -648,8 +648,8 @@
       },
       "options": [
         {
-          "en": "6 : 4 : 3",
-          "as": "6 : 4 : 3"
+          "en": "4 : 3 : 2",
+          "as": "4 : 3 : 2"
         },
         {
           "en": "2 : 3 : 4",
@@ -660,14 +660,14 @@
           "as": "3 : 4 : 6"
         },
         {
-          "en": "4 : 3 : 2",
-          "as": "4 : 3 : 2"
+          "en": "6 : 4 : 3",
+          "as": "6 : 4 : 3"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Let 2A = 3B = 4C = 12k; then A = 6k, B = 4k, C = 3k, so A : B : C = 6 : 4 : 3.",
-        "as": "2A = 3B = 4C = 12k ধৰি; তেতিয়া A = 6k, B = 4k, C = 3k, গতিকে A : B : C = 6 : 4 : 3।"
+        "en": "Taking 2A = 3B = 4C = 12k, the LCM of 2, 3 and 4, gives A = 6k, B = 4k and C = 3k, so A : B : C = 6 : 4 : 3.",
+        "as": "2, 3 আৰু 4 ৰ LCM 12 লৈ 2A = 3B = 4C = 12k ধৰিলে A = 6k, B = 4k, C = 3k হয়। সেয়ে A : B : C = 6 : 4 : 3।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Shares are 2x, 3x, 5x; 5x − 2x = 600 gives x = 200; total = 10x = Rs. 2000.",
-        "as": "অংশ 2x, 3x, 5x; 5x − 2x = 600 ৰপৰা x = 200; মুঠ = 10x = টকা 2000।"
+        "en": "With shares 2x, 3x and 5x, the difference 5x − 2x = 3x = 600 gives x = 200, so the total 10x is Rs. 2000.",
+        "as": "অংশ 2x, 3x আৰু 5x ধৰিলে 5x − 2x = 3x = 600, যাৰ পৰা x = 200 পোৱা যায়। সেয়ে মুঠ 10x = টকা 2000 হয়।"
       }
     },
     {
@@ -710,22 +710,22 @@
           "as": "24000"
         },
         {
-          "en": "24200",
-          "as": "24200"
+          "en": "24400",
+          "as": "24400"
         },
         {
           "en": "22000",
           "as": "22000"
         },
         {
-          "en": "24400",
-          "as": "24400"
+          "en": "24200",
+          "as": "24200"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Population after 2 years = 20000 × (1.1)² = 20000 × 1.21 = 24200.",
-        "as": "2 বছৰৰ পিছত জনসংখ্যা = 20000 × (1.1)² = 20000 × 1.21 = 24200।"
+        "en": "Each year multiplies the population by 1.1, so two years give 20000 × 1.21 = 24200, while 24000 adds 10% twice on the original only.",
+        "as": "প্ৰতি বছৰে জনসংখ্যা 1.1 গুণ হয়, সেয়ে দুই বছৰত 20000 × 1.21 = 24200 হয়। আনহাতে 24000 ত 10% দুবাৰ কেৱল মূলত যোগ হয়।"
       }
     }
   ]
