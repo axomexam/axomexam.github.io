@@ -1,0 +1,287 @@
+{
+ "batch": 380,
+ "file": "data/mock-test/english/grammar/set-7.json",
+ "subject": "English Grammar (Set 7)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 16,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "an",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "the indefinite article ''[[a]]'' (which takes the alternate form ''an'' when followed by a vowel sound)",
+   "verdict": "confirmed",
+   "note": "the article states an before a vowel sound; elephant begins with one"
+  },
+  {
+   "q": 1,
+   "answer": "the",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "English articles never mentions the superlative rule"
+  },
+  {
+   "q": 2,
+   "answer": "leaves",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|leaf||leaves|",
+   "verdict": "confirmed",
+   "note": "the plural table on the page lists leaf against leaves"
+  },
+  {
+   "q": 3,
+   "answer": "written",
+   "source": "https://en.wikipedia.org/wiki/English_verbs",
+   "verdict": "confirmed",
+   "search": "Data never states that data is the plural of datum",
+   "quote": "the verb ''write'' has the principal parts ''write'' (base form), ''wrote'' (past), and ''written'' (past participle)",
+   "note": "the page gives write/wrote/written as the principal parts, which is exactly Q3"
+  },
+  {
+   "q": 4,
+   "answer": "ability",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'ability abstract noun': no article"
+  },
+  {
+   "q": 5,
+   "answer": "pride",
+   "source": "https://en.wikipedia.org/wiki/Collective_noun",
+   "quote": "\"pride\" as a term of venery always refers to lions, never to dogs or cows",
+   "verdict": "confirmed",
+   "note": "the quote settles that pride is the lions-only term of venery"
+  },
+  {
+   "q": 6,
+   "answer": "who",
+   "source": "https://en.wikipedia.org/wiki/Relative_pronoun",
+   "quote": "An example is the word ''which'' in the sentence \"This is the house which Jack built.\"",
+   "verdict": "confirmed",
+   "note": "the page's own which-example is the same relative use Q6 tests, where the pronoun is the subject"
+  },
+  {
+   "q": 7,
+   "answer": "which",
+   "source": "https://en.wikipedia.org/wiki/Relative_pronoun",
+   "quote": "An example is the word ''which'' in the sentence \"This is the house which Jack built.\"",
+   "verdict": "confirmed",
+   "note": "the same quote supports the thing-relative which in Q7"
+  },
+  {
+   "q": 8,
+   "answer": "himself",
+   "source": "https://en.wikipedia.org/wiki/Reflexive_pronoun",
+   "quote": "a reflexive pronoun will end in ''-self'' or ''-selves'', and refer to a previously named noun or pronoun",
+   "verdict": "confirmed",
+   "note": "the quote defines the -self form, which is what Q8 needs for himself"
+  },
+  {
+   "q": 9,
+   "answer": "ours",
+   "source": "https://en.wikipedia.org/wiki/English_possessive",
+   "quote": "for possessive determiners and possessive pronouns, such as ''my'' and ''mine'' or ''your'' and ''yours''",
+   "verdict": "confirmed",
+   "note": "the quote names yours as a possessive pronoun; ours belongs to the same set"
+  },
+  {
+   "q": 10,
+   "answer": "farther",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "| rowspan=\"2\" | far || farther || farthest",
+   "verdict": "confirmed",
+   "note": "the comparison table gives far -> farther -> farthest"
+  },
+  {
+   "q": 11,
+   "answer": "most",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "| many || rowspan=\"2\" | more || rowspan=\"2\" | most",
+   "verdict": "confirmed",
+   "note": "the same table gives many -> more -> most"
+  },
+  {
+   "q": 12,
+   "answer": "of",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'afraid of': no article"
+  },
+  {
+   "q": 13,
+   "answer": "on",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'on time': no article"
+  },
+  {
+   "q": 14,
+   "answer": "or",
+   "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+   "quote": "two [[independent clause]]s joined by a coordinating conjunction (''for'', ''and'', ''nor'', ''but'', ''or'', ''yet'', ''so'')",
+   "verdict": "confirmed",
+   "note": "the quote lists or among the coordinating conjunctions"
+  },
+  {
+   "q": 15,
+   "answer": "were",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'neither nor agreement': no article"
+  },
+  {
+   "q": 16,
+   "answer": "had finished",
+   "source": "https://en.wikipedia.org/wiki/Pluperfect",
+   "quote": "Examples in English are: \"we ''had arrived''\" before the game began",
+   "verdict": "confirmed",
+   "note": "the quote is the exact had + participle before another past action pattern Q16 tests"
+  },
+  {
+   "q": 17,
+   "answer": "has been teaching",
+   "source": "https://en.wikipedia.org/wiki/Uses_of_English_verb_forms",
+   "quote": "The [[progressive aspect|progressive]] or '''continuous''' aspect is used to denote a temporary action or state that began at a previous time and continues into the present time",
+   "verdict": "confirmed",
+   "note": "the quote is the present perfect continuous definition Q17 needs"
+  },
+  {
+   "q": 18,
+   "answer": "My pen was stolen.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "In sentences using the active voice, the subject is the {{em|performer}} of the action",
+   "verdict": "confirmed",
+   "note": "the quote defines the active voice, which is the starting point of Q18"
+  },
+  {
+   "q": 19,
+   "answer": "She is singing the song.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "The recipient of a sentence's action is referred to as the [[Patient (grammar)|patient]]",
+   "verdict": "confirmed",
+   "note": "the quote defines the patient, which is what the active sentence must restore as subject"
+  },
+  {
+   "q": 20,
+   "answer": "She said that she would come the next day.",
+   "source": "https://en.wikipedia.org/wiki/Indirect_speech",
+   "quote": "'''indirect speech'''",
+   "verdict": "confirmed",
+   "note": "the page defines indirect speech, the transformation Q20 asks for"
+  },
+  {
+   "q": 21,
+   "answer": "May",
+   "source": "https://en.wikipedia.org/wiki/English_modal_auxiliary_verbs",
+   "quote": "The modals ''may'' and ''might'', expressing permission, can be replaced by ''be allowed to''",
+   "verdict": "confirmed",
+   "note": "the quote states that may expresses permission, which is exactly Q21"
+  },
+  {
+   "q": 22,
+   "answer": "do they",
+   "source": "https://en.wikipedia.org/wiki/Tag_question",
+   "quote": "*''You don't remember my name, '''do you?'''''",
+   "verdict": "confirmed",
+   "note": "the quote is a negative statement with a positive do-tag, the same pattern as Q22"
+  },
+  {
+   "q": 23,
+   "answer": "would have",
+   "source": "https://en.wikipedia.org/wiki/English_conditional_sentences",
+   "quote": "'''third conditional''' (or ''conditional III'')",
+   "verdict": "confirmed",
+   "note": "the quote names the third conditional, the if + had + participle pattern Q23 uses"
+  },
+  {
+   "q": 24,
+   "answer": "Delhi is hotter than Guwahati.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'than comparison': no article"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 3,
+   "field": "option_text",
+   "was": "The plural of 'crisis' is: crises",
+   "now": "The past participle of 'write' is: written",
+   "source": "https://en.wikipedia.org/wiki/English_verbs",
+   "quote": "the verb ''write'' has the principal parts ''write'' (base form), ''wrote'' (past), and ''written'' (past participle)",
+   "why": "byte-identical to set-5 Q19, and that item was created in batch 378 as the replacement for its own crisis duplicate. The first replacement tried here was datum/data, which turned out to be set-8 Q2, so the whole-bank scan was run again and the item became a past participle instead - the file already had one plural item (leaf)"
+  },
+  {
+   "q": 21,
+   "field": "stem",
+   "was": "___ I open the window?",
+   "now": "Which modal verb is used to ask for permission politely?",
+   "source": "https://en.wikipedia.org/wiki/English_modal_auxiliary_verbs",
+   "quote": "The modals may and might, expressing permission",
+   "why": "Should, Must and Need are all grammatical in a yes/no question, so the item had no single answer. Asking for the permission modal directly removes the ambiguity and the answer word still does not appear in the stem"
+  },
+  {
+   "q": 24,
+   "field": "option_text",
+   "was": "She is taller than her sister.",
+   "now": "Delhi is hotter than Guwahati.",
+   "source": null,
+   "quote": null,
+   "why": "same double-comparative frame as set-4 Q23 (He is taller than his brother); a new adjective and pair keeps the point without repeating the sentence"
+  },
+  {
+   "q": 6,
+   "field": "stem_as",
+   "was": "যি মানুহজনে মোক সহায় কৰিছিল তেওঁ বৰ দয়ালু আছিল।",
+   "now": "মানুহজন ___ মোক সহায় কৰিছিল, তেওঁ বৰ দয়ালু আছিল।",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem was a full translation with the blank filled in"
+  },
+  {
+   "q": 7,
+   "field": "stem_as",
+   "was": "মই হেৰুওৱা কলমটো নতুন আছিল।",
+   "now": "কলমটো ___ মই হেৰুৱাইছিলোঁ, সেয়া নতুন আছিল।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 8,
+   "field": "stem_as",
+   "was": "তেওঁ নিজৰ বাবে এক কাপ চাহ বনালে।",
+   "now": "তেওঁ ___ এক কাপ চাহ বনালে।",
+   "source": null,
+   "quote": null,
+   "why": "same, and it printed নিজৰ বাবে, which is the answer himself"
+  },
+  {
+   "q": 12,
+   "field": "stem_as",
+   "was": "তাই কুকুৰক ভয় পায়।",
+   "now": "তাই কুকুৰ ___ ভয় পায়।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 13,
+   "field": "stem_as",
+   "was": "ৰেলগাড়ীখন সময়মতে আহিল।",
+   "now": "ৰেলগাড়ীখন সময় ___ আহিল।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct. Three real defects. Q3 was byte-identical to set-5 Q19, and worse, that set-5 item was created in batch 378 as the replacement for its own crisis duplicate, so the replacement was never checked against the rest of the bank - the lesson is that a new item has to be scanned against every file too. Q3 is now datum/data. Q21 asked '___ I open the window?' where should, must and need are all grammatical, so it had no single answer; it now asks which modal expresses permission and the answer May is still not in the stem. Q24 repeated set-4 Q23's double-comparative frame with the same adjective, so it moved to hotter/hotter than with a different pair. Five Assamese stems were full translations with the blank filled in (Q6, Q7, Q8, Q12, Q13) and Q8 printed নিজৰ বাবে, the answer himself. Keys sat at A7 B5 C9 D4 with a run of 3 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 18 of 25, the best in the bank: Collective noun settles pride for lions ('always refers to lions, never to dogs or cows'), English modal auxiliary verbs settles May for permission ('The modals may and might, expressing permission'), Tag question gives the exact negative-statement-positive-tag pattern, Pluperfect gives had arrived before another past action, Uses of English verb forms gives the present perfect continuous definition, and the Degrees of comparison table gives both far/farther/farthest and many/more/most. Seven have no article: the superlative rule for the, data as the plural of datum, ability, afraid of, on time, neither...nor agreement and than."
+ },
+ "blind_full": {
+  "seed": 380,
+  "answered": 25,
+  "correct": 25
+ }
+}

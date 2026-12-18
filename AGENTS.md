@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 379 (batches 1 to 379) |
+| Audited with a ledger | 380 (batches 1 to 380) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 103 files, 2,575 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 14,141 |
+| Left | 102 files, 2,550 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 14,166 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,441 |
-| Explanations improved | 11,998 |
+| Structural fixes (answer text did not match its option) | 3,444 |
+| Explanations improved | 12,023 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-7.json` (batch 380) |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-8.json` (batch 381) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 380, a replacement item created a new duplicate
+
+`english/grammar/set-7.json`, strict mode: 0 wrong keys, 1 four-answer stem, 2 duplicates, 18 of 25 quoted
+(best ratio in the bank), blind read **25/25**.
+
+- **A replacement item must be scanned against the whole bank.** Batch 378 replaced set-5 Q19 with
+  "The plural of 'crisis' is:" and never checked it elsewhere; set-7 Q3 was byte-identical. Always run the
+  whole-bank scan on the *new* text before closing the batch.
+- "___ I open the window?" had four grammatical answers (may/should/must/need). Modal questions cannot be
+  settled by grammar alone - ask for the function ("which modal expresses permission") or put the function in
+  the stem. `English modal auxiliary verbs` states may/might express permission.
+- Best sourcing yet: `Collective noun` ("pride ... always refers to lions"), `Tag question` ("You don't
+  remember my name, do you?"), `Pluperfect` ("we had arrived before the game began"), `Uses of English verb
+  forms` (present perfect continuous) and the `Degrees of comparison` table (far/farther, many/more/most).
 
 ### Batch 379, a stem that let two options be right
 
