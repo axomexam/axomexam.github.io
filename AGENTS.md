@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 407 ledgers (batch numbers 1 to 408, **383 was never used**) |
+| Audited with a ledger | 408 ledgers (batch numbers 1 to 409, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 75 files, 1,875 questions — `math/` in progress (advanced-math and arithmetic done; statistics-and-data-interpretation next); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,841 |
+| Left | 74 files, 1,850 questions — `math/` in progress (advanced-math and arithmetic done; statistics-and-data-interpretation set-1 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,866 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,465 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 printed its own answer in the stem) |
-| Explanations improved | 12,655 |
+| Explanations improved | 12,680 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-1.json` (batch 409) |
+| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-2.json` (batch 410) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 409, statistics starts with the best sourcing of the run
+
+`math/statistics-and-data-interpretation/set-1.json` (mean, median, mode, range), deep mode: **0 wrong keys, 0
+structural defects**, 25 explanations rewritten, **7 swaps**, **14 of 25 sourced**, blind read **25/25**.
+
+- **14 of 25 sourced, the best of the whole run.** Statistics is the first subject where the Wikipedia short descriptions
+  carry the actual definitions ("Number taken as representative of a list of numbers", "Middle quantile of a data set"),
+  so the quote answers the question instead of hinting at it.
+- **Do not lean on a quote that says nothing.** `Range (statistics)` has only "Concept in statistics" as its short
+  description, so Q3 stays unsourced rather than citing a sentence that defines nothing.
+- **Artifact names come from the directory, not the subject.** `audit/verified-<parent>-<base>.json` is what the coverage
+  gate looks for. Naming the file `verified-statistics-set-1.json` made the gate report a gap.
+- **`A2 B4 C12 D7`** failed at both ends: C at 48% over the ceiling, A at 8% under the floor. Seven moves.
 
 ### Batch 408, arithmetic finished, and a crosscheck hit that is a false positive
 

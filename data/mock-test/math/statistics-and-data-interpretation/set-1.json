@@ -10,26 +10,26 @@
       },
       "options": [
         {
-          "en": "25",
-          "as": "25"
+          "en": "30",
+          "as": "30"
         },
         {
           "en": "35",
           "as": "35"
         },
         {
-          "en": "30",
-          "as": "30"
+          "en": "25",
+          "as": "25"
         },
         {
           "en": "40",
           "as": "40"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Arithmetic mean = sum of observations / number of observations = (10+20+30+40+50)/5 = 150/5 = 30.",
-        "as": "পাটিগাণিতিক গড় = পৰ্যবেক্ষণৰ যোগফল / পৰ্যবেক্ষণৰ সংখ্যা = (10+20+30+40+50)/5 = 150/5 = 30।"
+        "en": "The five values are evenly spaced, so the mean is the middle one, and 150 divided by 5 also gives 30, while 25 is the mean of the first four only.",
+        "as": "পাঁচোটা মান সমান ব্যৱধানত আছে, সেয়ে গড় মাজৰ মানটোৱেই, আৰু 150 ক 5 ৰে হৰণ কৰিলেও 30 পোৱা যায়। আনহাতে 25 কেৱল প্ৰথম চাৰিটাৰ গড়।"
       }
     },
     {
@@ -43,22 +43,22 @@
           "as": "7"
         },
         {
-          "en": "12",
-          "as": "12"
-        },
-        {
           "en": "9",
           "as": "9"
+        },
+        {
+          "en": "12",
+          "as": "12"
         },
         {
           "en": "15",
           "as": "15"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The data is already in ascending order and n = 5 (odd), so median = ((n+1)/2)th term = 3rd term = 9.",
-        "as": "তথ্য উৰ্দ্ধক্ৰমত আছে আৰু n = 5 (অযুগ্ম), সেয়ে মধ্যমা = ((n+1)/2)তম পদ = তৃতীয় পদ = 9।"
+        "en": "With five values already in ascending order the median is the third, which is 9, while 7 would be the second term and 12 the fourth.",
+        "as": "পাঁচটা মান উৰ্দ্ধক্ৰমত থাকিলে মধ্যমা তৃতীয়টো, অৰ্থাৎ 9 পোৱা যায়। আনহাতে 7 দ্বিতীয় পদ আৰু 12 চতুৰ্থ পদ বুলি জানিব।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Mode is the most frequently occurring value. Here 6 appears three times, more than any other value, so mode = 6.",
-        "as": "প্ৰচলক হৈছে সৰ্বাধিকবাৰ ঘটা মান। ইয়াত 6 তিনিবাৰ ঘটিছে, আন যিকোনো মানতকৈ বেছি, সেয়ে প্ৰচলক = 6।"
+        "en": "The mode is the value that repeats most, and 6 appears three times against a single appearance for each other value, while 7 appears only once.",
+        "as": "প্ৰচলক সেই মান যি সৰ্বাধিকবাৰ পুনৰাবৃত্তি হয়, আৰু 6 তিনিবাৰ ঘটিছে। আনহাতে 7 কেৱল এবাৰহে আহিছে বুলি জানিব।"
       }
     },
     {
@@ -101,22 +101,22 @@
           "as": "18"
         },
         {
-          "en": "30",
-          "as": "30"
-        },
-        {
           "en": "22",
           "as": "22"
+        },
+        {
+          "en": "30",
+          "as": "30"
         },
         {
           "en": "8",
           "as": "8"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Range = maximum - minimum = 30 - 8 = 22.",
-        "as": "পৰিসৰ = সৰ্বাধিক - সৰ্বনিম্ন = 30 - 8 = 22।"
+        "en": "Range is the spread between the extremes, 30 − 8 = 22, while 18 is one of the data values and not a spread at all.",
+        "as": "পৰিসৰ হৈছে চমৰ মানৰ মাজৰ ব্যৱধান, 30 − 8 = 22 পোৱা যায়। আনহাতে 18 তথ্যৰ এটা মানহে, ব্যৱধান নহয় বুলি জানিব।"
       }
     },
     {
@@ -126,8 +126,8 @@
       },
       "options": [
         {
-          "en": "4",
-          "as": "4"
+          "en": "5",
+          "as": "5"
         },
         {
           "en": "6",
@@ -138,14 +138,14 @@
           "as": "3"
         },
         {
-          "en": "5",
-          "as": "5"
+          "en": "4",
+          "as": "4"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The first 5 odd numbers are 1, 3, 5, 7, 9. Their mean = (1+3+5+7+9)/5 = 25/5 = 5.",
-        "as": "প্ৰথম 5 টা অযুগ্ম সংখ্যা হ'ল 1, 3, 5, 7, 9। সিহঁতৰ গড় = (1+3+5+7+9)/5 = 25/5 = 5।"
+        "en": "The first five odd numbers are 1, 3, 5, 7 and 9, and their sum 25 over 5 gives 5, while 6 would be the mean of the first five even numbers.",
+        "as": "প্ৰথম পাঁচটা অযুগ্ম সংখ্যা 1, 3, 5, 7, 9, আৰু 25 ক 5 ৰে হৰণ কৰিলে 5 পোৱা যায়। আনহাতে 6 প্ৰথম পাঁচটা যুগ্ম সংখ্যাৰ গড়।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Mean = sum/number, so sum = mean x number = 15 x 4 = 60.",
-        "as": "গড় = যোগফল/সংখ্যা, সেয়ে যোগফল = গড় x সংখ্যা = 15 x 4 = 60।"
+        "en": "The mean is the sum divided by the count, so the sum is the mean times the count, 15 × 4 = 60, while 45 would be the mean of only three numbers.",
+        "as": "গড় = যোগফল ÷ সংখ্যা, সেয়ে যোগফল = গড় × সংখ্যা = 15 × 4 = 60 হয়। আনহাতে 45 হ'লে কেৱল তিনিটা সংখ্যাৰ গড় হ'লহেঁতেন।"
       }
     },
     {
@@ -184,26 +184,26 @@
       },
       "options": [
         {
-          "en": "5",
-          "as": "5"
+          "en": "6.5",
+          "as": "6.5"
         },
         {
           "en": "8",
           "as": "8"
         },
         {
-          "en": "6.5",
-          "as": "6.5"
+          "en": "5",
+          "as": "5"
         },
         {
           "en": "7",
           "as": "7"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "n = 4 (even), so median = average of the 2nd and 3rd terms = (5+8)/2 = 6.5.",
-        "as": "n = 4 (যুগ্ম), সেয়ে মধ্যমা = দ্বিতীয় আৰু তৃতীয় পদৰ গড় = (5+8)/2 = 6.5।"
+        "en": "With four values the median is the mean of the middle two, (5 + 8)/2 = 6.5, while 7 is neither the mean nor a middle term.",
+        "as": "চাৰিটা মানত মধ্যমা মাজৰ দুটাৰ গড়, (5 + 8)/2 = 6.5 পোৱা যায়। আনহাতে 7 মধ্যমাও নহয়, মাজৰ পদও নহয় বুলি জানিব।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Average = (40+50+60+70+80)/5 = 300/5 = 60 runs.",
-        "as": "গড় = (40+50+60+70+80)/5 = 300/5 = 60 ৰাণ।"
+        "en": "His five innings add to 300, and 300 over 5 gives 60 runs, while 55 would need a total of 275 and 65 a total of 325.",
+        "as": "তেওঁৰ পাঁচখন ইনিংছৰ যোগফল 300, আৰু 300 ক 5 ৰে হৰণ কৰিলে 60 ৰাণ পোৱা যায়। আনহাতে 55 হ'বলৈ 275 আৰু 65 হ'বলৈ 325 লাগিব।"
       }
     },
     {
@@ -271,26 +271,26 @@
       },
       "options": [
         {
-          "en": "70",
-          "as": "70"
+          "en": "72",
+          "as": "72"
         },
         {
           "en": "68",
           "as": "68"
         },
         {
-          "en": "72",
-          "as": "72"
+          "en": "70",
+          "as": "70"
         },
         {
           "en": "75",
           "as": "75"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Combined average = (n1x1 + n2x2)/(n1+n2) = (20x60 + 30x80)/50 = (1200+2400)/50 = 3600/50 = 72.",
-        "as": "সংযুক্ত গড় = (n1x1 + n2x2)/(n1+n2) = (20x60 + 30x80)/50 = (1200+2400)/50 = 3600/50 = 72।"
+        "en": "The combined mean weights each group by its size, (1200 + 2400)/50 = 72, while 70 is the plain average of 60 and 80.",
+        "as": "সংযুক্ত গড়ে প্ৰতিটো দলক তাৰ সংখ্যাৰে ওজন দিয়ে, (1200 + 2400)/50 = 72 হয়। আনহাতে 70 হৈছে 60 আৰু 80 ৰ সৰল গড়।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Geometric mean of two numbers = sqrt(a x b) = sqrt(9 x 16) = sqrt(144) = 12.",
-        "as": "দুটা সংখ্যাৰ গুণোত্তৰ গড় = sqrt(a x b) = sqrt(9 x 16) = sqrt(144) = 12।"
+        "en": "The geometric mean of two numbers is the square root of their product, sqrt(9 × 16) = sqrt(144) = 12, while 12.5 is the plain average.",
+        "as": "দুটা সংখ্যাৰ গুণোত্তৰ গড় তেওঁলোকৰ গুণফলৰ বৰ্গমূল, sqrt(9 × 16) = 12 পোৱা যায়। আনহাতে 12.5 হৈছে সৰল গড় বুলি জানিব।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Harmonic mean of two numbers = 2ab/(a+b) = (2 x 3 x 6)/(3+6) = 36/9 = 4.",
-        "as": "দুটা সংখ্যাৰ সমঞ্জন গড় = 2ab/(a+b) = (2 x 3 x 6)/(3+6) = 36/9 = 4।"
+        "en": "The harmonic mean is 2ab/(a + b) = 36/9 = 4, which sits below the plain average of 4.5, while 5 is above even the plain average.",
+        "as": "সমঞ্জন গড় = 2ab/(a + b) = 36/9 = 4 পোৱা যায়, যি সৰল গড় 4.5 তকৈ কম। আনহাতে 5 সৰল গড়তকৈও বেছি বুলি জানিব।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Weighted average = (w1x1 + w2x2)/(w1+w2) = (2x40 + 3x60)/(2+3) = (80+180)/5 = 260/5 = 52.",
-        "as": "ওজনযুক্ত গড় = (w1x1 + w2x2)/(w1+w2) = (2x40 + 3x60)/(2+3) = (80+180)/5 = 260/5 = 52।"
+        "en": "The weighted average uses the weights as counts, (2 × 40 + 3 × 60)/5 = 260/5 = 52, while 50 is the unweighted average of 40 and 60.",
+        "as": "ওজনযুক্ত গড়ে ওজনক সংখ্যা হিচাপে লয়, (2 × 40 + 3 × 60)/5 = 260/5 = 52 হয়। আনহাতে 50 হৈছে 40 আৰু 60 ৰ ওজনহীন গড়।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Mean = (6+8+10+12+14)/5 = 50/5 = 10.",
-        "as": "গড় = (6+8+10+12+14)/5 = 50/5 = 10।"
+        "en": "The five values are symmetric about 10, so the mean is 10, and the sum 50 over 5 confirms it, while 11 would need a total of 55.",
+        "as": "পাঁচোটা মান 10 ৰ চাৰিওফালে সমমিত, সেয়ে গড় 10 হয়, আৰু 50 ক 5 ৰে হৰণ কৰিলেও 10 পোৱা যায়। 11 হ'বলৈ মুঠ 55 লাগিব।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Adding a constant 3 to each of the 15 numbers increases the mean by 3, so the new average = 18 + 3 = 21.",
-        "as": "15 টা সংখ্যাৰ প্ৰতিটোত 3 যোগ কৰিলে গড় 3 বৃদ্ধি পায়, সেয়ে নতুন গড় = 18 + 3 = 21।"
+        "en": "The mean is a linear measure, so adding the same 3 to every one of the 15 numbers shifts it up by 3, giving 21, while 24 would need 6 added.",
+        "as": "গড় ৰৈখিক, সেয়ে 15 টা সংখ্যাৰ প্ৰতিটোত একেই 3 যোগ কৰিলে গড়ো 3 বৃদ্ধি হৈ 21 হয়। আনহাতে 24 হ'বলৈ 6 যোগ কৰিব লাগিব।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Mid-value of a class interval = (lower limit + upper limit)/2 = (20+30)/2 = 25.",
-        "as": "শ্ৰেণী ব্যৱধানৰ মধ্যমান = (নিম্ন সীমা + উৰ্ধ সীমা)/2 = (20+30)/2 = 25।"
+        "en": "The mid-value is the average of the two class limits, (20 + 30)/2 = 25, while 10 is the width of the interval, not its centre.",
+        "as": "মধ্যমান শ্ৰেণীৰ দুয়ো সীমাৰ গড়, (20 + 30)/2 = 25 হয়। আনহাতে 10 হৈছে ব্যৱধানৰ প্ৰস্থ, কেন্দ্ৰ নহয়।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Mean = (3+5+7+9+11)/5 = 35/5 = 7.",
-        "as": "গড় = (3+5+7+9+11)/5 = 35/5 = 7।"
+        "en": "The five values are symmetric about 7, and the sum 35 over 5 also gives 7, while 6 would need a total of 30.",
+        "as": "পাঁচোটা মান 7 ৰ চাৰিওফালে সমমিত, আৰু 35 ক 5 ৰে হৰণ কৰিলেও 7 পোৱা যায়। আনহাতে 6 হ'বলৈ যোগফল 30 লাগিব।"
       }
     },
     {
@@ -648,26 +648,26 @@
       },
       "options": [
         {
-          "en": "4",
-          "as": "4"
+          "en": "4.5",
+          "as": "4.5"
         },
         {
           "en": "5",
           "as": "5"
         },
         {
-          "en": "4.5",
-          "as": "4.5"
+          "en": "4",
+          "as": "4"
         },
         {
           "en": "5.5",
           "as": "5.5"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Mean = (2.5+3.5+4.5+5.5+6.5)/5 = 22.5/5 = 4.5.",
-        "as": "গড় = (2.5+3.5+4.5+5.5+6.5)/5 = 22.5/5 = 4.5।"
+        "en": "The five values step by 1 and are symmetric about 4.5, and 22.5 over 5 also gives 4.5, while 5 would need a total of 25.",
+        "as": "পাঁচোটা মান 1 ৰ ব্যৱধানত আৰু 4.5 ৰ চাৰিওফালে সমমিত, আৰু 22.5 ক 5 ৰে হৰণ কৰিলেও 4.5 পোৱা যায়। 5 হ'বলৈ মুঠ 25 লাগিব।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Mean = (x + x+2 + x+4)/3 = 12, so 3x + 6 = 36, giving 3x = 30 and x = 10.",
-        "as": "গড় = (x + x+2 + x+4)/3 = 12, সেয়ে 3x + 6 = 36, অৰ্থাৎ 3x = 30 আৰু x = 10।"
+        "en": "The three terms add to 3x + 6, and dividing by 3 gives x + 2 = 12, so x = 10, while 12 would make the mean 14.",
+        "as": "তিনিটা পদৰ যোগফল 3x + 6, আৰু 3 ৰে হৰণ কৰিলে x + 2 = 12, সেয়ে x = 10 হয়। আনহাতে 12 হ'লে গড় 14 হ'লহেঁতেন।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The first 9 natural numbers are 1 to 9. With n = 9 (odd), median = 5th term = 5.",
-        "as": "প্ৰথম 9 টা স্বাভাৱিক সংখ্যা 1 ৰ পৰা 9 লৈকে। n = 9 (অযুগ্ম), সেয়ে মধ্যমা = পঞ্চম পদ = 5।"
+        "en": "The nine numbers run from 1 to 9, so the median is the fifth, which is 5, while 4 would be the fourth term and 6 the sixth.",
+        "as": "নখন সংখ্যা 1 ৰ পৰা 9 লৈকে, সেয়ে মধ্যমা পঞ্চমটো, অৰ্থাৎ 5 পোৱা যায়। আনহাতে 4 চতুৰ্থ পদ আৰু 6 ষষ্ঠ পদ বুলি জানিব।"
       }
     }
   ]
