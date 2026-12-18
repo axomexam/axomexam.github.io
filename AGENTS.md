@@ -7107,11 +7107,11 @@ items were written during batches 175 to 211 and still apply.
 |---|---|
 | Files in `data/content/gk/` | 221 |
 | Audited with a ledger | 454 ledgers (batch numbers 1 to 455, **383 was never used**) |
-| Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
+| Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
 | Left | 28 files, 700 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-2 done, 8 left), then chemistry (10), physics (10) |
 | Questions scanned | 16,016 |
-| Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
 | Explanations improved | 13,790 |
 
 Every number in this table comes from `python3 audit/progress.py` or
@@ -7422,6 +7422,22 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Push of batches 431 to 455, and the token that could not write
+
+The 25 batches from 431 to 455 were merged as **PR #119**, squash `e61c512`, tree identical to `e0dd128`, Pages build for
+`e61c512` completed with success. `progress.py --mark-pushed` recorded 9 corrections and reset the counter to 0.
+
+The first push attempt failed with `Permission to axomexam/axomexam.github.io.git denied to ARATI1880`, and the API answered
+`403 Resource not accessible by integration` for a ref create. The reason: `$GITHUB_TOKEN` belongs to ARATI1880, whose
+repository permission is **pull only** (`push: False`), `~/.git-credentials` does not exist, the credential helper feeds
+`$GITHUB_TOKEN`, and the remote URL carried **no token at all** — the note that the PAT sits inside `git remote get-url origin`
+was not true for this clone. The owner token, once supplied, showed `push: True admin: True` and the same commands went
+through. **Check the token's own permissions before assuming a push failure is a repo problem.**
+
+`git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
+pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
+the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
 
 ### Batch 455, "master gland" is not on Wikipedia
 
