@@ -28,14 +28,14 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A pen runs on ink and a car runs on fuel, so the answer is Fuel.",
-        "as": "কলম চিয়াহীৰে চলে আৰু গাড়ী ইন্ধনৰে চলে; সেয়ে উত্তৰ 'ইন্ধন'।"
+        "en": "A pen runs on ink and a car runs on fuel, so the relation is a thing and what it needs to work properly.",
+        "as": "কলম চিয়াহীৰে চলে আৰু গাড়ী ইন্ধনৰে চলে, সেয়ে সম্পৰ্কটো বস্তু আৰু তাৰ চলোৱাৰ বস্তুৰ মাজত সেয়ে উত্তৰটো ইন্ধন হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one out: 6, 12, 18, 25, 30",
-        "as": "বেলেগটো বাছক: 6, 12, 18, 25, 30"
+        "en": "Which of these four numbers is the odd one out?",
+        "as": "এই চাৰিটা সংখ্যাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -57,8 +57,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "6, 12, 18 and 30 are multiples of 6, while 25 is not, so 25 is the odd one.",
-        "as": "6, 12, 18 আৰু 30, 6-ৰ গুণিতক, কিন্তু 25 নহয়; সেয়ে 25 বেলেগ।"
+        "en": "6, 12, 18 and 30 are all multiples of 6, while 25 is not a multiple of 6 at all, so 25 is the odd one out.",
+        "as": "6, 12, 18 আৰু 30, 6 ৰ গুণিতক, কিন্তু 25, 6 ৰ গুণিতক নহয়, সেয়ে 25 বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো 25 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -72,22 +72,22 @@
           "as": "98"
         },
         {
-          "en": "112",
-          "as": "112"
+          "en": "120",
+          "as": "120"
         },
         {
           "en": "108",
           "as": "108"
         },
         {
-          "en": "120",
-          "as": "120"
+          "en": "112",
+          "as": "112"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Each term is double the previous term, so the next term is 56 x 2 = 112.",
-        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ দুগুণ; সেয়ে পৰৱৰ্তী সংখ্যা 56 x 2 = 112।"
+        "en": "Each term is twice the one before it, so 7, 14, 28 and 56 are followed by 56 multiplied by 2, which is 112.",
+        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ দুগুণ, সেয়ে 7, 14, 28, 56 ৰ পিছত 56 × 2 = 112 আহে বুলি ক'ব পাৰি সেয়ে উত্তৰটো 112 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "C=3, A=1 and B=2, so CAB = 3 + 1 + 2 = 6.",
-        "as": "C=3, A=1 আৰু B=2; সেয়ে CAB = 3 + 1 + 2 = 6।"
+        "en": "C is 3, A is 1 and B is 2, so adding the three values of the word CAB gives 3 plus 1 plus 2, which is 6.",
+        "as": "C = 3, A = 1 আৰু B = 2, সেয়ে CAB ৰ মান 3 + 1 + 2 = 6 হয় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো 6 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The wife of one's father is one's mother, so the answer is Mother.",
-        "as": "পিতৃৰ পত্নী হৈছে মাতৃ; সেয়ে উত্তৰ 'মাতৃ'।"
+        "en": "The wife of one's own father is one's mother, so the correct answer to this question is Mother here.",
+        "as": "পিতৃৰ পত্নী হৈছে মাতৃ, সেয়ে এই প্ৰশ্নৰ উত্তৰ মাতৃ হয় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো মাতৃ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -163,18 +163,18 @@
           "as": "পশ্চিম"
         },
         {
-          "en": "North",
-          "as": "উত্তৰ"
-        },
-        {
           "en": "East",
           "as": "পূব"
+        },
+        {
+          "en": "North",
+          "as": "উত্তৰ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Facing south, the first right turn makes him face west and the second right turn makes him face north.",
-        "as": "দক্ষিণলৈ মুখ কৰি প্ৰথম সোঁ ঘূৰ্ণনত পশ্চিমলৈ আৰু দ্বিতীয় সোঁ ঘূৰ্ণনত উত্তৰলৈ মুখ কৰে।"
+        "en": "Facing south, one right turn brings him to the west and a second right turn brings him to the north.",
+        "as": "দক্ষিণলৈ মুখ কৰি প্ৰথম সোঁ ঘূৰ্ণনে পশ্চিমলৈ আৰু দ্বিতীয়টোৱে উত্তৰলৈ লৈ যায় বুলি ক'ব পাৰি সেয়ে উত্তৰটো উত্তৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -188,22 +188,22 @@
           "as": "16 নম্বৰ"
         },
         {
-          "en": "17th",
-          "as": "17 নম্বৰ"
-        },
-        {
           "en": "18th",
           "as": "18 নম্বৰ"
+        },
+        {
+          "en": "17th",
+          "as": "17 নম্বৰ"
         },
         {
           "en": "19th",
           "as": "19 নম্বৰ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Position from the left = total - position from the right + 1 = 25 - 9 + 1 = 17th.",
-        "as": "বাওঁফালৰ পৰা স্থান = মুঠ - সোঁফালৰ স্থান + 1 = 25 - 9 + 1 = 17 নম্বৰ।"
+        "en": "The position from the left is total minus position from the right plus one, so 25 minus 9 plus 1 gives 17.",
+        "as": "বাওঁফালৰ পৰা স্থান = মুঠ − সোঁফালৰ স্থান + 1 = 25 − 9 + 1 = 17 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 17 নম্বৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The doctors who are teachers are also graduates, so some doctors are graduates.",
-        "as": "যিসকল চিকিৎসক শিক্ষক তেওঁলোক স্নাতকো; সেয়ে কিছুমান চিকিৎসক স্নাতক।"
+        "en": "The doctors who are teachers are also graduates, so some doctors are graduates and nothing more follows.",
+        "as": "যিসকল চিকিৎসক শিক্ষক তেওঁলোক স্নাতকো, সেয়ে কিছুমান চিকিৎসক স্নাতক হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 'কিছুমান চিকিৎসক স্নাতক' হয়।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "August has 31 days and 31 divided by 7 leaves 3, so the day moves three days ahead of Thursday, which is Sunday.",
-        "as": "আগষ্টত 31 দিন; 31-ক 7-ৰে হৰণ কৰিলে 3 বাকী থাকে; বৃহস্পতিবাৰৰ পৰা তিনি দিন আগবঢ়ালে দেওবাৰ হয়।"
+        "en": "August has 31 days and 31 divided by 7 leaves 3, so 15 September is three days after Thursday, which is Sunday.",
+        "as": "আগষ্টত 31 দিন, আৰু 31 ÷ 7 ৰ ভাগশেষ 3, সেয়ে 15 ছেপ্তেম্বৰ বৃহস্পতিবাৰৰ তিনি দিন পিছত দেওবাৰ হয় সেয়ে উত্তৰটো দেওবাৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -289,14 +289,14 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A sailor operates a ship and a pilot operates an aeroplane, so the answer is Aeroplane.",
-        "as": "নাবিকে জাহাজ চলায় আৰু পাইলটে বিমান চলায়; সেয়ে উত্তৰ 'বিমান'।"
+        "en": "A sailor operates a ship and a pilot operates an aeroplane, so the relation is a person and the craft he runs.",
+        "as": "নাবিকে জাহাজ চলায় আৰু পাইলটে বিমান চলায়, সেয়ে সম্পৰ্কটো ব্যক্তি আৰু তেওঁ চলোৱা যানৰ মাজত সেয়ে উত্তৰটো বিমান হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Circle, Triangle, Square, Sphere",
-        "as": "বেলেগটো বাছক: বৃত্ত, ত্ৰিভুজ, বৰ্গ, গোলক"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -318,8 +318,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Circle, triangle and square are two-dimensional figures, while a sphere is a three-dimensional solid, so Sphere is the odd one.",
-        "as": "বৃত্ত, ত্ৰিভুজ আৰু বৰ্গ দ্বিমাত্ৰিক আকৃতি, কিন্তু গোলক ত্ৰিমাত্ৰিক ঘনবস্তু; সেয়ে গোলক বেলেগ।"
+        "en": "A circle, a triangle and a square are flat two-dimensional figures, while a sphere is a solid, so the sphere is the odd one.",
+        "as": "বৃত্ত, ত্ৰিভুজ আৰু বৰ্গ সমতল দ্বিমাত্ৰিক আকৃতি, কিন্তু গোলক এটা ঘনবস্তু, সেয়ে গোলক বেলেগ বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -330,25 +330,25 @@
       "options": [
         {
           "en": "GH",
-          "as": "GH"
+          "as": "GH (ইংৰাজী আখৰ)"
         },
         {
           "en": "HI",
-          "as": "HI"
+          "as": "HI (ইংৰাজী আখৰ)"
         },
         {
           "en": "FG",
-          "as": "FG"
+          "as": "FG (ইংৰাজী আখৰ)"
         },
         {
           "en": "IJ",
-          "as": "IJ"
+          "as": "IJ (ইংৰাজী আখৰ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Each pair uses consecutive letters and the next pair starts after the previous pair, so after EF comes GH.",
-        "as": "প্ৰতিটো যোৰত ক্ৰমিক আখৰ থাকে আৰু পৰৱৰ্তী যোৰ আগৰটোৰ পিছত আৰম্ভ হয়; সেয়ে EF-ৰ পিছত GH।"
+        "en": "Each pair uses two letters in order and the next pair starts just after the last, so after EF comes GH.",
+        "as": "প্ৰতিটো যোৰত দুটা ক্ৰমিক আখৰ থাকে আৰু পৰৱৰ্তী যোৰ তাৰ পিছত আৰম্ভ হয়, সেয়ে EF ৰ পিছত GH আহে সেয়ে উত্তৰটো GH হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -362,22 +362,22 @@
           "as": "6 বছৰ"
         },
         {
-          "en": "12 years",
-          "as": "12 বছৰ"
-        },
-        {
           "en": "18 years",
           "as": "18 বছৰ"
+        },
+        {
+          "en": "12 years",
+          "as": "12 বছৰ"
         },
         {
           "en": "24 years",
           "as": "24 বছৰ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Let x be the number of years: 24 + x = 2(6 + x), which gives x = 12 years.",
-        "as": "x বছৰ ধৰিলে: 24 + x = 2(6 + x); ইয়াৰ পৰা x = 12 বছৰ।"
+        "en": "Let x be the number of years, then 24 plus x equals twice 6 plus x, which gives x equal to 12 years.",
+        "as": "x বছৰ ধৰিলে 24 + x = 2(6 + x), যাৰ পৰা x = 12 বছৰ পোৱা যায় বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো 12 বছৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "At 9:00 the hour hand is on 9 and the minute hand is on 12, so the angle is 3 x 30 = 90 degrees.",
-        "as": "9 বজাত ঘণ্টাকাঁটা 9-ত আৰু মিনিটকাঁটা 12-ত থাকে; সেয়ে কোণ = 3 x 30 = 90 ডিগ্ৰী।"
+        "en": "At 9:00 the hour hand is on 9 and the minute hand on 12, so the angle is 3 times 30, which is 90 degrees.",
+        "as": "9 বজাত ঘণ্টাকাঁটা 9 ত আৰু মিনিটকাঁটা 12 ত থাকে, সেয়ে কোণ = 3 × 30 = 90 ডিগ্ৰী হয় সেয়ে উত্তৰটো 90 ডিগ্ৰী হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "15, 21 and 27 are divisible by 3, while 32 is not, so 32 is the odd one.",
-        "as": "15, 21 আৰু 27, 3-ৰে বিভাজ্য, কিন্তু 32 নহয়; সেয়ে 32 বেলেগ।"
+        "en": "15, 21 and 27 are all divisible by 3, while 32 is not divisible by 3 at all, so 32 is the odd one out.",
+        "as": "15, 21 আৰু 27, 3 ৰে বিভাজ্য, কিন্তু 32 নহয়, সেয়ে 32 বেলেগ বুলি ক'ব পাৰি সেয়ে এই প্ৰশ্নৰ উত্তৰটো 32 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The path forms a right-angled triangle with sides 8 and 6, so the distance is the square root of (64 + 36) = 10 km.",
-        "as": "পথটোৱে 8 আৰু 6 বাহুৰ সমকোণী ত্ৰিভুজ সৃষ্টি কৰে; সেয়ে দূৰত্ব = √(64+36) = 10 কি.মি.।"
+        "en": "East and north are at right angles, so the distance is the square root of 64 plus 36, which is 10 km.",
+        "as": "পূব আৰু উত্তৰ লম্ব দিশ, সেয়ে দূৰত্ব = √(64 + 36) = 10 কি.মি. হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 10 কি.মি. হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Using S, U and N once each, only the word SUN can be formed, so the answer is One.",
-        "as": "S, U, N প্ৰত্যেক এবাৰ ব্যৱহাৰ কৰি কেৱল SUN শব্দটো গঠন হয়; সেয়ে উত্তৰ 'এটা'।"
+        "en": "S, U and N give only the word SUN when each letter is used once, so exactly one word is possible here.",
+        "as": "S, U, N ৰ প্ৰতিটো এবাৰ ব্যৱহাৰ কৰি কেৱল SUN শব্দটো হয়, সেয়ে এটা শব্দই সম্ভৱ বুলি ক'ব পাৰি সেয়ে উত্তৰটো এটা হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -503,26 +503,26 @@
       },
       "options": [
         {
-          "en": "Fins",
-          "as": "পাখি"
+          "en": "Tail",
+          "as": "নেজ"
         },
         {
           "en": "Scales",
-          "as": "আঁহ"
+          "as": "শল্ক"
         },
         {
           "en": "Water",
           "as": "পানী"
         },
         {
-          "en": "Tail",
-          "as": "নেজ"
+          "en": "Fins",
+          "as": "পাখনা"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A bird uses wings to move and a fish uses fins to move, so the answer is Fins.",
-        "as": "চৰাই ডেউকাৰে গতি কৰে আৰু মাছ পাখি (fins)ৰে গতি কৰে; সেয়ে উত্তৰ 'পাখি'।"
+        "en": "A bird moves with its wings and a fish moves with its fins, so the relation is a creature and the part it moves with.",
+        "as": "চৰাই ডেউকাৰে গতি কৰে আৰু মাছে পাখনাৰে গতি কৰে, সেয়ে সম্পৰ্কটো প্ৰাণী আৰু তাৰ গতিৰ অংগৰ সেয়ে উত্তৰটো পাখনা হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The terms are the squares of 1, 2, 3 and 4, so the next term is 5 squared = 25.",
-        "as": "পদবোৰ 1, 2, 3 আৰু 4-ৰ বৰ্গ; সেয়ে পৰৱৰ্তী পদ 5² = 25।"
+        "en": "The terms are the squares of 1, 2, 3 and 4, so the next term is the square of 5, which is 25 exactly.",
+        "as": "পদবোৰ 1, 2, 3, 4 ৰ বৰ্গ, সেয়ে পৰৱৰ্তী পদ 5 ৰ বৰ্গ, অৰ্থাৎ 25 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 25 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -579,14 +579,14 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The wife of one's brother is one's sister-in-law, so the answer is Sister-in-law.",
-        "as": "ভাইৰ পত্নী হৈছে বোৱাৰী (sister-in-law); সেয়ে উত্তৰ 'বোৱাৰী'।"
+        "en": "The wife of one's brother is one's sister-in-law, so the correct answer to this question is Sister-in-law.",
+        "as": "ভাইৰ পত্নীক বোৱাৰী বা sister-in-law বোলে, সেয়ে উত্তৰটো বোৱাৰী হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো বোৱাৰী হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Delhi, Mumbai, Kolkata, Nepal",
-        "as": "বেলেগটো বাছক: দিল্লী, মুম্বাই, কলকাতা, নেপাল"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -608,8 +608,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Delhi, Mumbai and Kolkata are cities in India, while Nepal is a country, so Nepal is the odd one.",
-        "as": "দিল্লী, মুম্বাই আৰু কলকাতা ভাৰতৰ চহৰ, কিন্তু নেপাল এখন দেশ; সেয়ে নেপাল বেলেগ।"
+        "en": "Delhi, Mumbai and Kolkata are Indian cities, while Nepal is a separate country, so Nepal is the odd one.",
+        "as": "দিল্লী, মুম্বাই আৰু কলকাতা ভাৰতৰ চহৰ, কিন্তু নেপাল এখন সুকীয়া দেশ, সেয়ে নেপাল বেলেগ সেয়ে উত্তৰটো নেপাল হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Since all mangoes are sweet, mangoes form a part of sweet things, so some sweet things are mangoes.",
-        "as": "সকলো আম মিঠা; সেয়ে আমবোৰ মিঠা বস্তুৰ অংশ, অৰ্থাৎ কিছুমান মিঠা বস্তু আম।"
+        "en": "All mangoes are sweet, so every mango belongs to the sweet things, which makes some sweet things mangoes.",
+        "as": "সকলো আম মিঠা, সেয়ে প্ৰতিটো আম মিঠা বস্তুৰ ভিতৰত পৰে, অৰ্থাৎ কিছুমান মিঠা বস্তু আম সেয়ে উত্তৰটো 'কিছুমান মিঠা বস্তু আম' হয়।"
       }
     },
     {
@@ -666,14 +666,14 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Position from the right = total - position from the left + 1 = 15 - 5 + 1 = 11th.",
-        "as": "সোঁফালৰ পৰা স্থান = মুঠ - বাওঁফালৰ স্থান + 1 = 15 - 5 + 1 = 11 নম্বৰ।"
+        "en": "The position from the right is total minus position from the left plus one, so 15 minus 5 plus 1 gives 11.",
+        "as": "সোঁফালৰ পৰা স্থান = মুঠ − বাওঁফালৰ স্থান + 1 = 15 − 5 + 1 = 11 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 11 নম্বৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "If East is called North, North is called West, West is called South and South is called East, what is the direction opposite to the actual East called?",
-        "as": "যদি পূবক উত্তৰ, উত্তৰক পশ্চিম, পশ্চিমক দক্ষিণ আৰু দক্ষিণক পূব বোলা হয়, তেন্তে প্ৰকৃত পূবৰ বিপৰীত দিশক কি বোলা হয়?"
+        "en": "A signpost is wrongly painted: every arrow carries the name of the direction a quarter turn anticlockwise from the way it points. What name does the arrow pointing east carry?",
+        "as": "এটা পথচিহ্নত ভুলকৈ লিখা হৈছে: প্ৰতিটো কাঁড়ে যি দিশলৈ দেখুৱায় তাৰ পৰা ঘড়ীৰ কাঁটাৰ বিপৰীত দিশে চতুৰ্থাংশ ঘূৰণৰ দিশটোৰ নাম বহন কৰে। পূবলৈ দেখুওৱা কাঁড়ে কি নাম বহন কৰিব?"
       },
       "options": [
         {
@@ -693,10 +693,10 @@
           "as": "পশ্চিম"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The direction opposite to the actual east is west, and in this naming scheme west is called south, so the answer is South.",
-        "as": "প্ৰকৃত পূবৰ বিপৰীত দিশ পশ্চিম; এই নামকৰণত পশ্চিমক দক্ষিণ বোলা হয়; সেয়ে উত্তৰ 'দক্ষিণ'।"
+        "en": "A quarter turn anticlockwise from east is north, so the arrow pointing east carries the name North here.",
+        "as": "পূবৰ পৰা ঘড়ীৰ কাঁটাৰ বিপৰীত দিশে চতুৰ্থাংশ ঘূৰণ কৰিলে উত্তৰ পোৱা যায়, সেয়ে কাঁড়ে উত্তৰ বহন কৰিব।"
       }
     },
     {
@@ -706,26 +706,26 @@
       },
       "options": [
         {
-          "en": "Symphony",
-          "as": "সিম্ফনি"
+          "en": "Stage",
+          "as": "মঞ্চ"
         },
         {
           "en": "Painter",
           "as": "চিত্ৰশিল্পী"
         },
         {
-          "en": "Stage",
-          "as": "মঞ্চ"
+          "en": "Symphony",
+          "as": "সিম্ফনি"
         },
         {
           "en": "Audience",
           "as": "শ্ৰোতা"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "An author creates a book and a composer creates a symphony, so the answer is Symphony.",
-        "as": "লেখকে কিতাপ সৃষ্টি কৰে আৰু সুৰকাৰে সিম্ফনি সৃষ্টি কৰে; সেয়ে উত্তৰ 'সিম্ফনি'।"
+        "en": "An author creates a book and a composer creates a symphony, so the relation is a maker and his work.",
+        "as": "লেখকে কিতাপ সৃষ্টি কৰে আৰু সুৰকাৰে সিম্ফনি সৃষ্টি কৰে, সেয়ে সম্পৰ্কটো স্ৰষ্টা আৰু তেওঁৰ সৃষ্টিৰ সেয়ে উত্তৰটো সিম্ফনি হয় বুলি ক'ব পাৰি।"
       }
     }
   ]
