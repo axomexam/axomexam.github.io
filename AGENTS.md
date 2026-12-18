@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 340 (batches 1 to 340) |
+| Audited with a ledger | 341 (batches 1 to 341) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 12 GK files, 300 questions |
-| Questions scanned | 13,166 |
-| Wrong answers fixed | 685, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,328 |
-| Explanations improved | 11,023 |
+| Left | 11 GK files, 275 questions |
+| Questions scanned | 13,191 |
+| Wrong answers fixed | 686, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,337 |
+| Explanations improved | 11,048 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-17.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-18.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 341, the assent belongs to the State law
+
+Q8 keyed "The Union law, if it was reserved for and received the President's assent". Article 254(2) attaches
+the reservation and assent to the State law, so the keyed option said the opposite of the rule and no option
+was true. It now reads "The Union law, unless the State law was reserved for and has received the President's
+assent". Q5 also asked for the present Union List count and keyed 97, the original figure, while the page gives
+99 at present and 97 originally; Q5, Q6 and Q7 now all say originally. Five Articles were on no page - the
+territory clause of 1, 257, 279A, 258A and 261 - and moved to 73, 356, 162, 131 and 355. Q19 had offered 258A
+twice.
+
+Lesson: when an option carries a condition, check which noun the condition modifies.
 
 ### Batch 340, the footnote points at the neighbouring clause
 
