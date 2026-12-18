@@ -7075,11 +7075,11 @@ items were written during batches 175 to 211 and still apply.
 |---|---|
 | Files in `data/content/gk/` | 221 |
 | Audited with a ledger | 352 (batches 1 to 352) |
-| Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
+| Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
 | Left | 0 GK files, 0 questions — GK bank fully audited |
 | Questions scanned | 13,466 |
 | Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,370 |
+| Structural fixes (answer text did not match its option) | 3,371 |
 | Explanations improved | 11,323 |
 
 Every number in this table comes from `python3 audit/progress.py` or
@@ -7391,7 +7391,21 @@ never stored in `.git/config`:
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
 
-### Push attempt for batches 331 to 352 - BLOCKED on credentials (17 December 2026)
+### Push of batches 331 to 352 (17-18 December 2026) - merged after the same credential detour
+
+The first attempt was blocked exactly as batches 310 to 330 had been: the remote URL held no token, so git used
+the credential helper's `GITHUB_TOKEN` for ARATI1880, which has `push: false` on this repo. The owner then
+supplied a PAT for `axomexam` (admin, maintain and push all true). The token went into the push URL only,
+never into `.git/config`:
+
+    git push https://axomexam:<PAT>@github.com/axomexam/axomexam.github.io.git audit/batches-331-352
+    tools/safe-push.sh origin main "https://axomexam:<PAT>@github.com/axomexam/axomexam.github.io.git"
+
+PR #117 squash merged as `b9791dc` (tree identical to `db6a94d`), Pages build completed successfully, and the
+live files serve the new keys (`gk/indian-history/set-9.json` returns ABCD ABCD ... and `gk/polity/set-13.json`
+Q16 serves the non-justiciable wording). 22 batches, 22 files, 550 questions, 9 wrong answers. Counter reset to 0.
+
+
 
 Batches 331 to 352 are committed on `main` and on the branch `audit/batches-331-352`, 22 files, 550
 questions, 23 commits since `68b8040`. The gate sweep is in `audit/report-push-331-352.md`: 22/22 PASS on
