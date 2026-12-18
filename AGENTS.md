@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 339 (batches 1 to 339) |
+| Audited with a ledger | 340 (batches 1 to 340) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 13 GK files, 325 questions |
-| Questions scanned | 13,141 |
+| Left | 12 GK files, 300 questions |
+| Questions scanned | 13,166 |
 | Wrong answers fixed | 685, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,321 |
-| Explanations improved | 10,998 |
+| Structural fixes (answer text did not match its option) | 3,328 |
+| Explanations improved | 11,023 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-16.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-17.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 340, the footnote points at the neighbouring clause
+
+Q10 asked which Article lets a Governor reserve Bills for the President and keyed 200. The Governor page
+footnotes that exact sentence to Article 201, which is the President's side of the transaction, while the row
+it titles is "Article 200 - Assent to Bills". The stem moved to assent. Four more Articles were simply absent -
+155, 154, 243-I, 243-K - and 171(5) is never given clause by clause, so those questions ask the fact or the
+body instead of the number. Q2 had cited Article 164 for collective responsibility; the page cites 164 for
+other provisions as to Ministers, and the Government of Odisha page carries the responsibility sentence.
+
+Lesson: read what a footnote is attached to. A citation beside a sentence can name the clause that answers it,
+not the clause that empowers it.
 
 ### Batch 339, the encyclopaedia groups 132, 133 and 134 together
 

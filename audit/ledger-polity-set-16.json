@@ -1,0 +1,150 @@
+{
+ "batch": 340,
+ "file": "data/mock-test/gk/polity/set-16.json",
+ "subject": "Political Science - State Government & Local Administration",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 9,
+  "wrong_figure": 0,
+  "structural": 7,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 9,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 7,
+  "total_corrections": 9,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "State government and local administration, strict pass over all 25. Sixteen held outright. The State Legislative Assemblies page gives the 60 and 500 bounds; the State Legislative Councils page gives Article 169, the one-third ceiling and the floor of 40; the Governor page titles Articles 156, 161, 200 and 207 and quotes the nomination rule of Article 171; the Lawmaking procedure page ties Article 213 to state ordinances; the Seventy-third Amendment page gives 24 April 1993, the Eleventh Schedule and its twenty-nine subjects, and the one-third reservation for women; the Municipal governance page gives the eighteen functions of the Twelfth Schedule; the Panchayati raj page gives the three tiers, the State Finance Commission and the women's reservation; the Oral democracy page defines the Gram Sabha; the State election commission page describes the body. Nine needed work. Articles 155, 154, 243-I, 243-K and 171(5) are on no page, so five questions either dropped the Article or moved to the body. Article 164 was cited for collective responsibility, which no page supports; the Government of Odisha page does. The Governor page footnotes reserving Bills to Article 201, so that stem moved to Article 200 assent. The panchayat age of 21 is on no page; the municipal age is.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "unsourced_claim",
+   "detail": "Article 155 on no page; stem now asks who appoints."
+  },
+  {
+   "q": 1,
+   "type": "unsourced_claim",
+   "detail": "Article 154 on no page; stem now asks in whom the power vests."
+  },
+  {
+   "q": 2,
+   "type": "unsourced_claim",
+   "detail": "Article 164 does not carry collective responsibility; explanation now cites Government of Odisha."
+  },
+  {
+   "q": 10,
+   "type": "unsourced_claim",
+   "detail": "page footnotes reserving Bills to Article 201; stem moved to Article 200 assent."
+  },
+  {
+   "q": 19,
+   "type": "unsourced_claim",
+   "detail": "electoral-roll membership unsourced on the Gram panchayat page; now cites Oral democracy."
+  },
+  {
+   "q": 21,
+   "type": "unsourced_claim",
+   "detail": "panchayat age of 21 on no page; question moved to the municipal age."
+  },
+  {
+   "q": 22,
+   "type": "unsourced_claim",
+   "detail": "Article 243-I on no page; question now asks the State Finance Commission."
+  },
+  {
+   "q": 23,
+   "type": "unsourced_claim",
+   "detail": "Article 243-K on no page; question now asks the State Election Commission."
+  },
+  {
+   "q": 24,
+   "type": "unsourced_claim",
+   "detail": "Article 171(5) never given; question now keys Article 171."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   0,
+   1,
+   2,
+   10,
+   19,
+   21,
+   22,
+   23,
+   24
+  ],
+  "corrected_explanations": [
+   2,
+   19
+  ]
+ },
+ "structural": {
+  "stem_reworded": [
+   0,
+   1,
+   10,
+   21,
+   22,
+   23,
+   24
+  ],
+  "option_text": [
+   0,
+   1,
+   22,
+   23,
+   24
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=7 C=6 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 340,
+  "picked": [
+   3,
+   12,
+   16,
+   17,
+   18
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 12,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-16.json",
+  "audit/ledger-polity-set-16.json",
+  "audit/report-batch-340.md"
+ ]
+}
