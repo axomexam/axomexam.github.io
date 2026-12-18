@@ -1,0 +1,130 @@
+{
+ "batch": 442,
+ "file": "data/mock-test/reasoning/non-verbal-reasoning/set-9.json",
+ "subject": "Reasoning (Non-verbal reasoning, Set 9, mirrors, symmetry, solids, folding and counting)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 3,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 33,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "total_corrections": 33,
+  "explanation_rewrites": 25,
+  "language_fixes": 5,
+  "rebalanced": 7,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. Q20 asks for pieces rather than triangles, which is why 4 is right there while the triangle count for the same figure is 8. Two rule A defects, one stem without a punch location, the Assamese solid-name drift for the fourth file running, and 24 of 25 explanations failed. The keys arrived with three A."
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 6,
+   "type": "structural",
+   "detail": "the stem did not say where the punches are"
+  },
+  {
+   "q": "13,21",
+   "type": "language",
+   "detail": "cone and cylinder named two different ways in Assamese"
+  },
+  {
+   "q": "0,1,8,12,22",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "24 of 25 explanations failed, the shortest at 37 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   2,
+   21,
+   6
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   0,
+   1,
+   8,
+   12,
+   22
+  ],
+  "rebalanced": 7
+ },
+ "language": {
+  "count": 5,
+  "wrong_glosses": [
+   {
+    "q": "13,21",
+    "was": "শংকু / চুঙা",
+    "now": "শঙ্কু / চিলিণ্ডাৰ"
+   }
+  ],
+  "note": "letters glossed as (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "BADCCBBCAACDCDBDCCBBBDBCB, A3 B9 C8 D5, run 3",
+  "after": "BADCABACADCACDBDCDBABDBCA, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 442,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "pieces_and_triangles_are_different_counts": "Q20 asked for the pieces a rectangle is cut into by both diagonals, so 4. The triangle count for the same figure is 8, which is the fact that was wrong in set-4 Q16 and set-8 Q7. The wording is what separates them, so the two must not be confused in either direction",
+  "three_a_in_the_whole_file": "The keys were A3 B9 C8 D5 with run 3, so the counts were the whole problem and 7 swaps were needed, the most in the subject so far",
+  "assamese_solid_names_for_the_fourth_file_running": "শংকু and চুঙা in sets 6, 7, 8 and 9. The bank wide check at the end of the subject is overdue",
+  "one_explanation_passed_on_the_first_read": "Q16, the regular hexagon, was the only item over 100 characters in both languages when the file arrived",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 14,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-non-verbal-reasoning-set-9.json",
+  "audit/ledger-non-verbal-reasoning-set-9.json",
+  "audit/report-batch-442.md"
+ ]
+}
