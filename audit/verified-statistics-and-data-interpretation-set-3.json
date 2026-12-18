@@ -1,0 +1,286 @@
+{
+ "batch": 411,
+ "file": "data/mock-test/math/statistics-and-data-interpretation/set-3.json",
+ "subject": "Statistics and data interpretation (Set 3, frequency distributions and graphs)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 6,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "10",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines class width"
+  },
+  {
+   "q": 1,
+   "answer": "35",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines the class mark"
+  },
+  {
+   "q": 2,
+   "answer": "Grouped continuous data",
+   "source": "https://en.wikipedia.org/wiki/Histogram",
+   "quote": "Graphical representation of the distribution of numerical data",
+   "verdict": "confirmed",
+   "note": "a histogram is the graphical form of a numerical distribution"
+  },
+  {
+   "q": 3,
+   "answer": "Mid-points of the tops of histogram bars",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Frequency polygon article did not load, so there is no quote to use"
+  },
+  {
+   "q": 4,
+   "answer": "Cumulative frequency",
+   "source": "https://en.wikipedia.org/wiki/Cumulative_frequency_analysis",
+   "quote": "Analysis of values below a reference point",
+   "verdict": "confirmed",
+   "note": "the article covers the analysis of values below a reference point, which is what the cumulative curve plots"
+  },
+  {
+   "q": 5,
+   "answer": "Ogive",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence says the median is read from an ogive"
+  },
+  {
+   "q": 6,
+   "answer": "10 included, 20 excluded",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines exclusive class intervals"
+  },
+  {
+   "q": 7,
+   "answer": "N or Σf",
+   "source": "https://en.wikipedia.org/wiki/Frequency_(statistics)",
+   "quote": "Number of occurrences in an experiment or study",
+   "verdict": "confirmed",
+   "note": "frequency is the number of occurrences, so the total of all frequencies is the count of all observations"
+  },
+  {
+   "q": 8,
+   "answer": "13",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines cumulative frequency"
+  },
+  {
+   "q": 9,
+   "answer": "Highest frequency",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines the modal class"
+  },
+  {
+   "q": 10,
+   "answer": "10–20",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence maps a class mark back to its class"
+  },
+  {
+   "q": 11,
+   "answer": "Sectors of a circle",
+   "source": "https://en.wikipedia.org/wiki/Pie_chart",
+   "quote": "Circular statistical graph of proportionality",
+   "verdict": "confirmed",
+   "note": "a pie chart is a circular graph whose sectors show proportionality"
+  },
+  {
+   "q": 12,
+   "answer": "360°",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states that a pie chart totals 360 degrees"
+  },
+  {
+   "q": 13,
+   "answer": "90°",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence converts a percentage to a sector angle"
+  },
+  {
+   "q": 14,
+   "answer": "Comparing categories",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence compares a bar diagram with a pie chart"
+  },
+  {
+   "q": 15,
+   "answer": "Σfx / Σf",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the grouped-mean formula"
+  },
+  {
+   "q": 16,
+   "answer": "18",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence computes a grouped mean"
+  },
+  {
+   "q": 17,
+   "answer": "Total frequency",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines relative frequency"
+  },
+  {
+   "q": 18,
+   "answer": "Upper class limits",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence places the less-than ogive on the upper limits"
+  },
+  {
+   "q": 19,
+   "answer": "Class interval (width)",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines the class interval"
+  },
+  {
+   "q": 20,
+   "answer": "Secondary data",
+   "source": "https://en.wikipedia.org/wiki/Secondary_data",
+   "quote": "Secondary data refers to data that is collected by someone other than the primary user",
+   "verdict": "confirmed",
+   "note": "secondary data is collected by someone other than the primary user, which is exactly the published-report case"
+  },
+  {
+   "q": 21,
+   "answer": "Only isolated values",
+   "source": "https://en.wikipedia.org/wiki/Continuous_or_discrete_variable",
+   "quote": "Types of numerical variables in mathematics",
+   "verdict": "confirmed",
+   "note": "the article covers discrete and continuous numerical variables"
+  },
+  {
+   "q": 22,
+   "answer": "Discrete variable",
+   "source": "https://en.wikipedia.org/wiki/Continuous_or_discrete_variable",
+   "quote": "Types of numerical variables in mathematics",
+   "verdict": "confirmed",
+   "note": "the same distinction, applied to a count"
+  },
+  {
+   "q": 23,
+   "answer": "Continuous variable",
+   "source": "https://en.wikipedia.org/wiki/Continuous_or_discrete_variable",
+   "quote": "Types of numerical variables in mathematics",
+   "verdict": "confirmed",
+   "note": "the same distinction, applied to a measurement"
+  },
+  {
+   "q": 24,
+   "answer": "25%",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence converts a sector angle to a percentage"
+  }
+ ],
+ "verification_note": "Every key was computed or defined: 20-10 = 10, (30+40)/2 = 35, 5+8 = 13, class marks 5/15/25 give (10+45+125)/10 = 18, 25% of 360 = 90 degrees, and 90/360 = 25%. Q10 was recomputed after the stem change: the highest frequency 10 belongs to class mark 15, which lies in the class 10-20.",
+ "corrected": [
+  {
+   "q": 10,
+   "field": "stem",
+   "was": "For classes 0-10 (f=4), 10-20 (f=10), 20-30 (f=6), the modal class is:",
+   "now": "In a distribution the class marks 5, 15 and 25 have frequencies 4, 10 and 6. The modal class is:",
+   "source": "https://en.wikipedia.org/wiki/Histogram",
+   "quote": "Graphical representation of the distribution of numerical data",
+   "why": "the keyed answer 10-20 was printed in the stem as one of the listed classes, which crosscheck rule A flags. The classes are now given by their class marks, so the answer has to be located (mark 15 belongs to class 10-20) instead of copied. Options and the key text are unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_language",
+   "was": "Assamese options were the bare symbols for the four formulas",
+   "now": "মুঠ কম্পাঙ্ক / x ৰ যোগফল, fx ৰ যোগফল / মুঠ কম্পাঙ্ক, x ৰ যোগফল / n, মুঠ কম্পাঙ্ক / n",
+   "source": null,
+   "quote": null,
+   "why": "an option set with no Assamese at all, flagged by the audit as untranslated. The keyed option is still the second one and means the same thing"
+  },
+  {
+   "q": 0,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10 unchanged"
+  },
+  {
+   "q": 2,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 4,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Cumulative frequency unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Highest frequency unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Sectors of a circle unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 18 unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Only isolated values unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Frequency distributions and their graphs. All 25 keys are correct. One structural defect: Q10 printed its own answer 10-20 in the stem as one of the listed classes, so the stem now gives the class marks and the student must place mark 15 in the class 10-20. One language defect: Q15's Assamese options were four bare symbol formulas. All 25 explanations were rewritten. The spread was A2 B12 C7 D4 with B at 48%, so seven moves gave A7 B6 C6 D6 with a run of 1. Sourcing is 8 of 25."
+ },
+ "blind_full": {
+  "seed": 411,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

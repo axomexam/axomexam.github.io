@@ -1,0 +1,129 @@
+{
+ "batch": 411,
+ "file": "data/mock-test/math/statistics-and-data-interpretation/set-3.json",
+ "subject": "Statistics and data interpretation (Set 3, frequency distributions and graphs)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 24,
+  "single_source": 0,
+  "no_source_found": 17,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 24,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 7,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Frequency distributions and their graphs. All 25 keys are correct. One structural defect: Q10 printed its own answer 10-20 in the stem, so the stem now gives class marks instead. One language defect: Q15 had four bare symbol formulas as Assamese options. All 25 explanations were rewritten. The spread was A2 B12 C7 D4, so seven moves gave A7 B6 C6 D6 with a run of 1."
+ },
+ "defects": [
+  {
+   "q": 10,
+   "type": "answer_in_stem",
+   "detail": "the keyed answer 10-20 appeared in the stem as one of the listed classes; stem now gives class marks 5, 15, 25"
+  },
+  {
+   "q": 15,
+   "type": "untranslated_option",
+   "detail": "four bare symbol formulas as Assamese options"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "22 explanations were the calculation or the definition alone"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   24
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   10
+  ],
+  "option_rewrites": [
+   15
+  ],
+  "rebalanced": [
+   0,
+   2,
+   4,
+   9,
+   11,
+   16,
+   21
+  ]
+ },
+ "language": {
+  "count": 1,
+  "wrong_glosses": [
+   15
+  ],
+  "note": "one option set with no Assamese at all"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=2 B=12 C=7 D=4, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 411,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "ogive_article_is_the_wrong_topic": "the Wikipedia article Ogive is about the roundly tapered end of an architectural object, not the statistical cumulative curve, so its short description was rejected even though the page exists and the term matches. Q4 is sourced to Cumulative frequency analysis instead, and Q5 and Q18 stay unsourced",
+  "answer_in_stem_by_construction": "a which-class-is-the-modal-class question must list its classes, so rule A fires on it by construction. The fix moved the classes to class marks rather than deleting the question, so the answer now has to be located",
+  "B_at_48_percent": "B held 12 of 25 answers while A held only 2",
+  "duplicates": "0 across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 5,
+  "verbatim_quotes": 8,
+  "no_wikipedia_article": 17
+ },
+ "artifacts": [
+  "audit/verified-statistics-and-data-interpretation-set-3.json",
+  "audit/ledger-statistics-and-data-interpretation-set-3.json",
+  "audit/report-batch-411.md"
+ ]
+}

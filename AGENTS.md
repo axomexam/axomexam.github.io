@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 409 ledgers (batch numbers 1 to 410, **383 was never used**) |
+| Audited with a ledger | 410 ledgers (batch numbers 1 to 411, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 73 files, 1,825 questions — `math/` in progress (advanced-math and arithmetic done; statistics-and-data-interpretation sets 1-2 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,891 |
+| Left | 72 files, 1,800 questions — `math/` in progress (advanced-math and arithmetic done; statistics-and-data-interpretation sets 1-3 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,916 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,467 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 printed its own answer in the stem; statistics set-2 had two Assamese option sets with no Assamese at all) |
-| Explanations improved | 12,705 |
+| Structural fixes (answer text did not match its option) | 3,469 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics set-3 printed their own answer in the stem; statistics sets 2 and 3 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 12,730 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-3.json` (batch 411) |
+| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-4.json` (batch 412) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 411, a Wikipedia article with the right title and the wrong subject
+
+`math/statistics-and-data-interpretation/set-3.json` (frequency distributions and graphs), deep mode: **0 wrong keys, 2
+structural defects**, 25 explanations rewritten, **7 swaps**, **8 of 25 sourced**, blind read **25/25**.
+
+- **`Ogive` on Wikipedia is about architecture.** Its short description is "Roundly tapered end of a two- or
+  three-dimensional object". The term matches and the page exists, so the quote would have looked fine in a ledger - but
+  it is the wrong subject. Q4 is sourced to `Cumulative frequency analysis` instead, and Q5 and Q18 stay unsourced.
+  **Check that the article is about the same subject, not just the same word.**
+- **Q10 printed its own answer in the stem**, and the question type does that by construction: a "which class is the
+  modal class" item must list its classes. The fix gives the classes as **class marks**, so the answer has to be located
+  (mark 15 lies in class 10–20) instead of copied.
+- **Q15 had four bare symbol formulas as its Assamese options** - the third file in a row with a formula option set that
+  had no Assamese. Look at formula options first in this subject.
 
 ### Batch 410, two Assamese option sets with no Assamese in them
 
