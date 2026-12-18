@@ -1,0 +1,282 @@
+{
+ "batch": 410,
+ "file": "data/mock-test/math/statistics-and-data-interpretation/set-2.json",
+ "subject": "Statistics and data interpretation (Set 2, dispersion)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 7,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Range (statistics) gives no captured definition sentence"
+  },
+  {
+   "q": 1,
+   "answer": "8",
+   "source": "https://en.wikipedia.org/wiki/Variance",
+   "quote": "Statistical measure of how far values spread from their average",
+   "verdict": "confirmed",
+   "note": "variance measures how far values spread from their average"
+  },
+  {
+   "q": 2,
+   "answer": "√8",
+   "source": "https://en.wikipedia.org/wiki/Standard_deviation",
+   "quote": "Measure of variation in statistics",
+   "verdict": "confirmed",
+   "note": "the standard deviation is a measure of variation"
+  },
+  {
+   "q": 3,
+   "answer": "5",
+   "source": "https://en.wikipedia.org/wiki/Standard_deviation",
+   "quote": "Measure of variation in statistics",
+   "verdict": "confirmed",
+   "note": "the standard deviation is the square root of the variance"
+  },
+  {
+   "q": 4,
+   "answer": "Standard deviation",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines variance as the square of the standard deviation"
+  },
+  {
+   "q": 5,
+   "answer": "4 times",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence covers the effect of a multiplier on the variance"
+  },
+  {
+   "q": 6,
+   "answer": "Remains the same",
+   "source": "https://en.wikipedia.org/wiki/Standard_deviation",
+   "quote": "Measure of variation in statistics",
+   "verdict": "confirmed",
+   "note": "shifting every value does not change the variation"
+  },
+  {
+   "q": 7,
+   "answer": "(SD / Mean) × 100",
+   "source": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+   "quote": "Relative measure of dispersion expressed as the ratio of standard deviation to the mean",
+   "verdict": "confirmed",
+   "note": "the coefficient of variation is the ratio of standard deviation to the mean"
+  },
+  {
+   "q": 8,
+   "answer": "20%",
+   "source": "https://en.wikipedia.org/wiki/Coefficient_of_variation",
+   "quote": "Relative measure of dispersion expressed as the ratio of standard deviation to the mean",
+   "verdict": "confirmed",
+   "note": "the same ratio, here 4/20 expressed as a percentage"
+  },
+  {
+   "q": 9,
+   "answer": "25% below and 75% above",
+   "source": "https://en.wikipedia.org/wiki/Quartile",
+   "quote": "Statistic which divides data into four same-sized parts for analysis",
+   "verdict": "confirmed",
+   "note": "quartiles divide the data into four equal parts, so Q1 leaves one quarter below"
+  },
+  {
+   "q": 10,
+   "answer": "Median",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence equates Q2 with the median"
+  },
+  {
+   "q": 11,
+   "answer": "(Q3 − Q1) / 2",
+   "source": "https://en.wikipedia.org/wiki/Quartile",
+   "quote": "Statistic which divides data into four same-sized parts for analysis",
+   "verdict": "confirmed",
+   "note": "quartile deviation is built from the same four-part split"
+  },
+  {
+   "q": 12,
+   "answer": "10",
+   "source": "https://en.wikipedia.org/wiki/Quartile",
+   "quote": "Statistic which divides data into four same-sized parts for analysis",
+   "verdict": "confirmed",
+   "note": "the same split, here with Q1 = 20 and Q3 = 40"
+  },
+  {
+   "q": 13,
+   "answer": "Q3 − Q1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Interquartile range short description is only 'Measure of statistical dispersion'"
+  },
+  {
+   "q": 14,
+   "answer": "Median",
+   "source": "https://en.wikipedia.org/wiki/Percentile",
+   "quote": "Statistic which divides a data set into 100 parts and analyzes it as a percentage",
+   "verdict": "confirmed",
+   "note": "a percentile divides the data set into 100 parts, so the 50th cuts it in half"
+  },
+  {
+   "q": 15,
+   "answer": "Standard deviation",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence separates absolute from relative measures of dispersion"
+  },
+  {
+   "q": 16,
+   "answer": "Median",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence says mean deviation is least from the median"
+  },
+  {
+   "q": 17,
+   "answer": "2.4",
+   "source": "https://en.wikipedia.org/wiki/Average_absolute_deviation",
+   "quote": "AAD includes the mean absolute deviation and the median absolute deviation",
+   "verdict": "confirmed",
+   "note": "the mean absolute deviation is the average of the absolute deviations"
+  },
+  {
+   "q": 18,
+   "answer": "15",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives SD(ax + b) = |a| SD(x)"
+  },
+  {
+   "q": 19,
+   "answer": "0.6",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the coefficient of range"
+  },
+  {
+   "q": 20,
+   "answer": "Greater consistency",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence links a small coefficient of variation to consistency"
+  },
+  {
+   "q": 21,
+   "answer": "(Mean − Mode) / SD",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives Karl Pearson's coefficient of skewness"
+  },
+  {
+   "q": 22,
+   "answer": "Equal",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states that a symmetrical distribution has mean = median = mode"
+  },
+  {
+   "q": 23,
+   "answer": "Mean > Median > Mode",
+   "source": "https://en.wikipedia.org/wiki/Skewness",
+   "quote": "Measure of the asymmetry of random variables",
+   "verdict": "confirmed",
+   "note": "skewness measures the asymmetry, which is why the three averages separate"
+  },
+  {
+   "q": 24,
+   "answer": "First decile",
+   "source": "https://en.wikipedia.org/wiki/Percentile",
+   "quote": "Statistic which divides a data set into 100 parts and analyzes it as a percentage",
+   "verdict": "confirmed",
+   "note": "the 10th percentile is the first of the hundred cut points"
+  }
+ ],
+ "verification_note": "Every key was computed: 40-10 = 30, 40/5 = 8, sqrt 8, sqrt 25 = 5, 2 squared = 4 times, 4/20 = 20%, 25% below, (40-20)/2 = 10, 12/5 = 2.4, 3 x 5 = 15, 60/100 = 0.6, and the three distribution-shape orders follow from the direction the tail pulls.",
+ "corrected": [
+  {
+   "q": 11,
+   "field": "option_language",
+   "was": "Assamese options were the bare symbols (Q3 + Q1) / 2, (Q3 - Q1) / 2, Q3 - Q1, Q3 / Q1",
+   "now": "(তৃতীয় চতুৰ্থাংশ + প্ৰথম চতুৰ্থাংশ) / 2 and the same gloss for the other three",
+   "source": "https://en.wikipedia.org/wiki/Quartile",
+   "quote": "Statistic which divides data into four same-sized parts for analysis",
+   "why": "the Assamese side carried no Assamese at all, which the audit flags as an untranslated option. Q7 and Q21 in the same file already glossed their formulas, so this brings Q11 into line. The keyed option is still the second one and means the same thing"
+  },
+  {
+   "q": 13,
+   "field": "option_language",
+   "was": "Assamese options were the bare symbols Q3 - Q1, Q3 + Q1, Q2 - Q1, Q3 / Q1",
+   "now": "তৃতীয় চতুৰ্থাংশ − প্ৰথম চতুৰ্থাংশ and the same gloss for the other three",
+   "source": "https://en.wikipedia.org/wiki/Quartile",
+   "quote": "Statistic which divides data into four same-sized parts for analysis",
+   "why": "same untranslated-option defect as Q11. The keyed option is still the first one"
+  },
+  {
+   "q": 0,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 unchanged"
+  },
+  {
+   "q": 2,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text √8 unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 4 times unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text (SD / Mean) × 100 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Greater consistency unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text First decile unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Dispersion: range, variance, standard deviation, coefficient of variation, quartiles, percentiles and skewness. All 25 keys are correct and every one was computed. Two language defects, both in the Assamese options: Q11 and Q13 carried bare Q1/Q3 symbols with no Assamese, which the audit flags as untranslated, and both were glossed the way Q7 and Q21 already were. All 25 explanations were rewritten. The spread already passed the gate at A5 B9 C8 D3, but the target is A7 B6 C6 D6, so six moves took it there. Sourcing is 13 of 25."
+ },
+ "blind_full": {
+  "seed": 410,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

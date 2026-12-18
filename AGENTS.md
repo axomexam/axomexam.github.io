@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 408 ledgers (batch numbers 1 to 409, **383 was never used**) |
+| Audited with a ledger | 409 ledgers (batch numbers 1 to 410, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 74 files, 1,850 questions — `math/` in progress (advanced-math and arithmetic done; statistics-and-data-interpretation set-1 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,866 |
+| Left | 73 files, 1,825 questions — `math/` in progress (advanced-math and arithmetic done; statistics-and-data-interpretation sets 1-2 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,891 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,465 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 printed its own answer in the stem) |
-| Explanations improved | 12,680 |
+| Structural fixes (answer text did not match its option) | 3,467 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 printed its own answer in the stem; statistics set-2 had two Assamese option sets with no Assamese at all) |
+| Explanations improved | 12,705 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-2.json` (batch 410) |
+| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-3.json` (batch 411) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 410, two Assamese option sets with no Assamese in them
+
+`math/statistics-and-data-interpretation/set-2.json` (dispersion), deep mode: **0 wrong keys, 2 language defects**, 25
+explanations rewritten, **6 swaps**, **13 of 25 sourced**, blind read **25/25**.
+
+- **Q11 and Q13 had bare `Q3`/`Q1` symbols as their Assamese options** - nothing to read on that side at all. The audit
+  flags it as `LANG.option_N_untranslated`. The giveaway was that **the same file** glossed Q7 and Q21 properly
+  (`(মানক বিচ্যুতি / গড়) × 100`), so these two were inconsistent with their own neighbours. Glossed to
+  `তৃতীয় চতুৰ্থাংশ` / `প্ৰথম চতুৰ্থাংশ`.
+- **A passing position gate is not the target.** `A5 B9 C8 D3` is inside the 40/10 rule, so `answer_positions.py` printed
+  PASS, but the standing target is `A7 B6 C6 D6` with a run of 1. Six moves still had to be made.
+- **Check a formula option set against its neighbours in the same file** before deciding a gloss is optional.
 
 ### Batch 409, statistics starts with the best sourcing of the run
 
