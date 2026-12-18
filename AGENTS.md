@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 370 (batches 1 to 370) |
+| Audited with a ledger | 371 (batches 1 to 371) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 112 files, 2,800 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,916 |
+| Left | 111 files, 2,775 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,941 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,414 |
-| Explanations improved | 11,773 |
+| Explanations improved | 11,798 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/ms-office/set-8.json` (batch 371) |
+| Next file, alphabetically | `data/mock-test/computer/ms-office/set-9.json` (batch 372) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 371, three narrow articles carry a clean file
+
+`computer/ms-office/set-8.json`: 0 wrong keys, 0 structural, crosscheck 0 on arrival, 15 quoted, 10 no-source,
+full blind read **25/25**.
+
+- `AutoNumber` is a standalone article and gives the Access identity-column answer verbatim.
+- `Footnote` redirects to `Note (typography)`; its short description ("Text placed at the bottom of a page or at
+  the end of a chapter") is the definition. Check the redirect target before writing a fact off.
+- `Lookup table` carries "VLOOKUP for vertical lookup", and `Spreadsheet` carries both the workbook definition and
+  conditional formatting ("cell formatting may be conditionally applied to data").
+- Stable no-source set here: Ctrl+Enter, Outline view, MAX, IF, Ctrl+;, #####, Ctrl+D, Design tab, Presenter View,
+  Shift+F5. Control key has no Ctrl+Enter and no M row at all.
 
 ### Batch 370, and the extension table that ends a recurring problem
 
