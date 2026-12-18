@@ -1,0 +1,295 @@
+{
+ "batch": 412,
+ "file": "data/mock-test/math/statistics-and-data-interpretation/set-4.json",
+ "subject": "Statistics and data interpretation (Set 4, data reading, correlation, index numbers, time series)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 6,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "40 units",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines the change between two years of a series"
+  },
+  {
+   "q": 1,
+   "answer": "20%",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the percentage-change formula"
+  },
+  {
+   "q": 2,
+   "answer": "57.5 units",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence averages a four-year series"
+  },
+  {
+   "q": 3,
+   "answer": "40%",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence computes a percentage of a total"
+  },
+  {
+   "q": 4,
+   "answer": "3 : 2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence reduces a ratio"
+  },
+  {
+   "q": 5,
+   "answer": "2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence counts values above a mean"
+  },
+  {
+   "q": 6,
+   "answer": "March",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence picks the maximum of a series"
+  },
+  {
+   "q": 7,
+   "answer": "Rs. 25 lakh",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence averages monthly sales"
+  },
+  {
+   "q": 8,
+   "answer": "30%",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives a share of a total"
+  },
+  {
+   "q": 9,
+   "answer": "Perfect positive correlation",
+   "source": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient",
+   "quote": "Measure of linear correlation",
+   "verdict": "confirmed",
+   "note": "a correlation coefficient of +1 is the maximum of the linear measure, so the fit is perfect and positive"
+  },
+  {
+   "q": 10,
+   "answer": "−1 and +1",
+   "source": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient",
+   "quote": "Measure of linear correlation",
+   "verdict": "confirmed",
+   "note": "the same measure is bounded below by -1 and above by +1"
+  },
+  {
+   "q": 11,
+   "answer": "No linear correlation",
+   "source": "https://en.wikipedia.org/wiki/Pearson_correlation_coefficient",
+   "quote": "Measure of linear correlation",
+   "verdict": "confirmed",
+   "note": "zero means the linear measure finds no relationship, while a curved relation can still exist"
+  },
+  {
+   "q": 12,
+   "answer": "Ranked",
+   "source": "https://en.wikipedia.org/wiki/Spearman%27s_rank_correlation_coefficient",
+   "quote": "Nonparametric measure of rank correlation",
+   "verdict": "confirmed",
+   "note": "rank correlation works on ranks rather than on the raw measurements"
+  },
+  {
+   "q": 13,
+   "answer": "r = ±1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Regression analysis short description does not mention coincident lines"
+  },
+  {
+   "q": 14,
+   "answer": "√(bxy × byx)",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives r as the geometric mean of the two regression coefficients"
+  },
+  {
+   "q": 15,
+   "answer": "Relative change over time",
+   "source": "https://en.wikipedia.org/wiki/Index_(economics)",
+   "quote": "Statistical measure of change",
+   "verdict": "confirmed",
+   "note": "an index number is a statistical measure of change"
+  },
+  {
+   "q": 16,
+   "answer": "100",
+   "source": "https://en.wikipedia.org/wiki/Price_index",
+   "quote": "often expressed relative to a base period set at 100",
+   "verdict": "confirmed",
+   "note": "the article states that the index is expressed relative to a base period set at 100"
+  },
+  {
+   "q": 17,
+   "answer": "125",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence converts two prices into an index"
+  },
+  {
+   "q": 18,
+   "answer": "Base year quantities",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Price index article has a Laspeyres section but the short description does not state the weights"
+  },
+  {
+   "q": 19,
+   "answer": "Current year quantities",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Price index article has a Paasche section but the short description does not state the weights"
+  },
+  {
+   "q": 20,
+   "answer": "Laspeyres' and Paasche's indices",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states that Fisher is the geometric mean of Laspeyres and Paasche"
+  },
+  {
+   "q": 21,
+   "answer": "Consumer Price Index",
+   "source": "https://en.wikipedia.org/wiki/Consumer_price_index",
+   "quote": "Statistic to indicate the change in typical household expenditure",
+   "verdict": "confirmed",
+   "note": "the consumer price index tracks the change in household expenditure"
+  },
+  {
+   "q": 22,
+   "answer": "Chronological order",
+   "source": "https://en.wikipedia.org/wiki/Time_series",
+   "quote": "Sequence of data points over time",
+   "verdict": "confirmed",
+   "note": "a time series is a sequence of data points over time, that is in time order"
+  },
+  {
+   "q": 23,
+   "answer": "One year or less",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence bounds the seasonal period at one year"
+  },
+  {
+   "q": 24,
+   "answer": "Trend",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Trend estimation short description does not define the trend itself"
+  }
+ ],
+ "verification_note": "Every key was computed or defined: 80-40 = 40, 10/50 = 20%, 230/4 = 57.5, 80/200 = 40%, 120:80 = 3:2, 300/5 = 60 with two marks above it, max of 20/25/30/25 is 30 in March, 100/4 = 25, 30/100 = 30%, 25/20 x 100 = 125.",
+ "corrected": [
+  {
+   "q": 13,
+   "field": "option_language",
+   "was": "Assamese options were the bare symbols r = 0, r = ±1, r = 0.5, r = −0.5",
+   "now": "r = 0 (শূন্য), r = ±1 (পূৰ্ণ ৰৈখিক), r = 0.5 (মধ্যমীয়া ধনাত্মক), r = −0.5 (মধ্যমীয়া ঋণাত্মক)",
+   "source": null,
+   "quote": null,
+   "why": "all four options were byte-identical on the two sides, which the audit flags as untranslated. The keyed option is still the second one"
+  },
+  {
+   "q": 14,
+   "field": "option_language",
+   "was": "Assamese options were the bare symbols bxy + byx, bxy − byx, √(bxy × byx), bxy / byx",
+   "now": "the same formulas with (যোগফল), (পাৰ্থক্য), (গুণোত্তৰ গড়) and (অনুপাত) after them",
+   "source": null,
+   "quote": null,
+   "why": "same untranslated-option defect. The keyed option is still the third one"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text r = ±1 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 125 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Trend unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Data reading, correlation, regression, index numbers and time series. All 25 keys are correct. Two language defects: Q13 and Q14 had option sets that were byte-identical on the English and Assamese sides. All 25 explanations were rewritten. The spread was A5 B12 C8 D0, so B held 48% and D held nothing at all; eight moves gave A7 B6 C6 D6 with a run of 1. Sourcing is 8 of 25."
+ },
+ "blind_full": {
+  "seed": 412,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}
