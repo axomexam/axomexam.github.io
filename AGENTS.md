@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 345 (batches 1 to 345) |
+| Audited with a ledger | 346 (batches 1 to 346) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 7 GK files, 175 questions |
-| Questions scanned | 13,291 |
-| Wrong answers fixed | 688, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,353 |
-| Explanations improved | 11,148 |
+| Left | 6 GK files, 150 questions |
+| Questions scanned | 13,316 |
+| Wrong answers fixed | 689, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,356 |
+| Explanations improved | 11,173 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-3.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-4.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,16 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 346, Belgaum not Poona
+
+Q20 put Tilak's first Home Rule League at Poona, but the page says "at the Bombay provincial congress at
+Belgaum in April 1916", and the stem now says Belgaum. Two more stems carried a detail their page does not: Q10
+said Xuanzang visited Pragjyotishpura where the page says he visited Bhaskaravarman's court, and Q14 said
+Kanaklata Barua was hoisting the flag where the page says she was leading a procession bearing it. No wrong
+keys; positions moved from A8 B8 C4 D5 to A7 B6 C6 D6.
+
+Lesson: place names in stems are as fragile as dates. The page's own phrase is the safe one.
 
 ### Batch 345, polity closed and the built-versus-rebuilt trap returned
 

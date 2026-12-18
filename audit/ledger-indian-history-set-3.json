@@ -1,0 +1,100 @@
+{
+ "batch": 346,
+ "file": "data/mock-test/gk/indian-history/set-3.json",
+ "subject": "Indian History - Mixed Practice Set 3",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 1,
+  "structural": 3,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 3,
+  "total_corrections": 3,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Mixed Indian history and Assam, strict pass over all 25. Twenty-two held: the Poona Pact with Ambedkar, jizya re-imposed in 1679, sabha and samiti as tribal councils, Assam ceded by Burma in 1826, Hydaspes in May 326 BC, the Second Battle of Tarain in 1192, Rishabhanatha as first Tirthankara, Udayin moving the capital to Pataliputra, the First Battle of Panipat, Bentinck's Bengal Sati Regulation of 1829, Chandragupta's war on the Nanda dynasty, Pulakeshin's victory over Harsha, the Qutb Minar completed by Iltutmish, Kanaklata Barua in the Quit India Movement, Pushyamitra assassinating Brihadratha, the Battle of the Ten Kings in the Rigveda, the Brahmo Samaj in 1828, the three commanders at Buxar, Charaideo as the first Ahom capital, the Varman dynasty under Pushyavarman, John Simon's commission, Dalhousie's Doctrine of Lapse, and the Lucknow Pact of 1916. Three defects, all in the stems. Q20 put Tilak's first Home Rule League at Poona, but the page says Belgaum in April 1916. Q10 named Pragjyotishpura where the page names Bhaskaravarman's court. Q14 said hoisting the flag where the page says leading a procession bearing it.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 10,
+   "type": "unsourced_claim",
+   "detail": "Pragjyotishpura is not on the page; Xuanzang visited Bhaskaravarman's court."
+  },
+  {
+   "q": 14,
+   "type": "unsourced_claim",
+   "detail": "she was leading a procession bearing the flag, not hoisting it."
+  },
+  {
+   "q": 20,
+   "type": "wrong_figure",
+   "detail": "Tilak's first Home Rule League was founded at Belgaum, not Poona."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   10,
+   14
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   10,
+   14,
+   20
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=8 B=8 C=4 D=5",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 346,
+  "picked": [
+   3,
+   6,
+   16,
+   17,
+   19
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 25,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-3.json",
+  "audit/ledger-indian-history-set-3.json",
+  "audit/report-batch-346.md"
+ ]
+}
