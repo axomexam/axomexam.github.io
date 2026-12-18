@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 429 ledgers (batch numbers 1 to 430, **383 was never used**) |
+| Audited with a ledger | 430 ledgers (batch numbers 1 to 431, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 53 files, 1,325 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-7 done, 3 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,391 |
+| Left | 52 files, 1,300 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-8 done, 2 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,416 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,205 |
+| Explanations improved | 13,230 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-8.json` (batch 431) |
+| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-9.json` (batch 432) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 431, an odd row hides its own answer
+
+`reasoning/analytical-critical-reasoning/set-8.json`, deep mode: **0 wrong keys, 0 duplicate facts**, 1 rule A fix (Q6),
+6 language fixes, 25 explanations rewritten, **3 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **An odd row makes the mirror position equal to the given position.** "Row of 25, M is 13th from the right, position from
+  the left?" answers 13th, because 13 is the middle of 25. The key was printed in the stem. Any item of the form "row of
+  2n+1, given the middle position" has this defect. Fix by making the row even: 26 people put the mirror at 14th.
+- **A leak can be turned into a trap.** With 26 people the stem's `13th` becomes a distractor that punishes copying, which
+  is better than deleting the number.
+- **Half-hour clock items need the hour hand drift** of 0.5° per minute. At 2:30 the hour hand is at 75°, not 60°, so the
+  answer is 105°, and the tempting 120° is an option.
+- **Bare initials are not language-neutral** either (`A`, `P`, `T`). Same gloss as letter series: `A (আখৰ)`.
+- **Third file in a row where all 25 explanations failed.** Row, seating and clock items all invite the bare formula.
 
 ### Batch 430, five rule A leaks, and kinship items cannot avoid them
 

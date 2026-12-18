@@ -28,8 +28,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Position from right = 40 − 12 + 1 = 29th.",
-        "as": "সোঁফালৰ পৰা স্থান = 40 − 12 + 1 = 29তম।"
+        "en": "The position from the right is the total minus the position from the left plus one, so 40 minus 12 plus 1 gives 29th.",
+        "as": "সোঁফালৰ পৰা স্থান উলিয়াবলৈ মুঠৰ পৰা বাওঁফালৰ স্থান বিয়োগ কৰি এটা যোগ কৰা হয়, সেয়ে 40 − 12 + 1 = 29তম হয়।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "B's position from the left is 20 − 12 + 1 = 9th, so nobody is between A (8th) and B (9th).",
-        "as": "B বাওঁফালৰ পৰা 20 − 12 + 1 = 9ম, সেয়ে A (8ম) আৰু B (9ম) ৰ মাজত কোনো নাই।"
+        "en": "B is 20 minus 12 plus 1, that is 9th from the left, and A is 8th, so nobody at all stands between A and B.",
+        "as": "B বাওঁফালৰ পৰা 20 − 12 + 1 = 9ম স্থানত, আৰু A 8ম স্থানত, সেয়ে A আৰু B ৰ মাজত কোনো মানুহ নাই বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Total = 15 + 20 − 1 = 34.",
-        "as": "মুঠ = 15 + 20 − 1 = 34।"
+        "en": "Ravi is counted twice when the two positions are added, so 15 plus 20 minus 1 gives 34 people in the row.",
+        "as": "দুয়োটা স্থান যোগ কৰিলে ৰবিক দুবাৰ ধৰা হয়, সেয়ে 15 + 20 − 1 = 34 জন মানুহ শাৰীত আছে বুলি গণনা কৰি পাওঁ।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Total = 11 + 14 − 1 = 24.",
-        "as": "মুঠ = 11 + 14 − 1 = 24।"
+        "en": "Sita is counted in both positions, so 11 plus 14 minus 1 gives a total of 24 people standing in the row.",
+        "as": "সীতা দুয়োটা স্থানতে ধৰা পৰে, সেয়ে 11 + 14 − 1 = 24 জন মানুহ শাৰীত আছে বুলি গণনা কৰি সহজে উলিয়াওঁ।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Total = 5 + 8 + 1 = 14.",
-        "as": "মুঠ = 5 + 8 + 1 = 14।"
+        "en": "The 5 people before him, the 8 after him and the person himself make 5 plus 8 plus 1, which is 14 people.",
+        "as": "তেওঁৰ আগত 5 জন, পিছত 8 জন আৰু তেওঁ নিজে, সেয়ে 5 + 8 + 1 = 14 জন মানুহ শাৰীত আছে বুলি গণনা কৰি পাওঁ।"
       }
     },
     {
@@ -173,37 +173,37 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "People between them = 12 − 7 − 1 = 4.",
-        "as": "তেওঁলোকৰ মাজৰ লোক = 12 − 7 − 1 = 4।"
+        "en": "The people between them are everyone from the 8th to the 11th place, so 12 minus 7 minus 1 gives 4 people.",
+        "as": "তেওঁলোকৰ মাজত 8মৰ পৰা 11ম স্থানলৈকে মানুহ থাকে, সেয়ে 12 − 7 − 1 = 4 জন মানুহ মাজত আছে বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "In a row of 25 people, M is 13th from the right. What is M's position from the left?",
-        "as": "25 জনীয়া শাৰীত M সোঁফালৰ পৰা 13ম। M বাওঁফালৰ পৰা কিমানতম?"
+        "en": "In a row of 26 people, M is 13th from the right. What is M's position from the left?",
+        "as": "26 জনীয়া এটা শাৰীত M সোঁফালৰ পৰা 13তম। M বাওঁফালৰ পৰা কিমানতম?"
       },
       "options": [
         {
-          "en": "12th",
-          "as": "12তম"
+          "en": "14th",
+          "as": "14তম"
         },
         {
           "en": "13th",
           "as": "13তম"
         },
         {
-          "en": "14th",
-          "as": "14তম"
+          "en": "12th",
+          "as": "12তম"
         },
         {
           "en": "15th",
           "as": "15তম"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Position from left = 25 − 13 + 1 = 13th.",
-        "as": "বাওঁফালৰ পৰা স্থান = 25 − 13 + 1 = 13ম।"
+        "en": "The mirror position is the total minus the given position plus one, so 26 minus 13 plus 1 gives 14th from the left.",
+        "as": "প্ৰতিফলিত স্থান উলিয়াবলৈ মুঠৰ পৰা দিয়া স্থান বিয়োগ কৰি এটা যোগ কৰি, 26 − 13 + 1 = 14তম বাওঁফালৰ পৰা পাওঁ।"
       }
     },
     {
@@ -214,7 +214,7 @@
       "options": [
         {
           "en": "A",
-          "as": "A"
+          "as": "A (আখৰ)"
         },
         {
           "en": "Cannot be determined",
@@ -222,17 +222,17 @@
         },
         {
           "en": "C",
-          "as": "C"
+          "as": "C (আখৰ)"
         },
         {
           "en": "B",
-          "as": "B"
+          "as": "B (আখৰ)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "The order is A, B, C, so B is in the middle.",
-        "as": "ক্ৰমটো A, B, C, সেয়ে মাজত B আছে।"
+        "en": "A is left of B and B is left of C, so the row reads A, B, C from left to right and B stands in the middle.",
+        "as": "A, B ৰ বাওঁফালে আৰু B, C ৰ বাওঁফালে, সেয়ে শাৰীটো বাওঁৰ পৰা A, B, C ক্ৰমত আৰু মাজত B থাকে বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -243,25 +243,25 @@
       "options": [
         {
           "en": "P",
-          "as": "P"
+          "as": "P (আখৰ)"
         },
         {
           "en": "T",
-          "as": "T"
+          "as": "T (আখৰ)"
         },
         {
           "en": "R",
-          "as": "R"
+          "as": "R (আখৰ)"
         },
         {
           "en": "Q",
-          "as": "Q"
+          "as": "Q (আখৰ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The order is S, P, Q, R, T, so T is at the right end.",
-        "as": "ক্ৰমটো S, P, Q, R, T, সেয়ে সোঁমূৰত T আছে।"
+        "en": "S is at the left end, P sits immediately left of Q and R immediately right of Q, so the row is S, P, Q, R, T and T is at the right end.",
+        "as": "S বাওঁমূৰত, P, Q ৰ লগে লগে বাওঁফালে আৰু R সোঁফালে, সেয়ে ক্ৰমটো S, P, Q, R, T আৰু সোঁমূৰত T থাকে বুলি পাওঁ।"
       }
     },
     {
@@ -272,25 +272,25 @@
       "options": [
         {
           "en": "A",
-          "as": "A"
+          "as": "A (আখৰ)"
         },
         {
           "en": "C",
-          "as": "C"
+          "as": "C (আখৰ)"
         },
         {
           "en": "E",
-          "as": "E"
+          "as": "E (আখৰ)"
         },
         {
           "en": "D",
-          "as": "D"
+          "as": "D (আখৰ)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "The order is A, C, D, E, B, so D is in the middle.",
-        "as": "ক্ৰমটো A, C, D, E, B, সেয়ে মাজত D আছে।"
+        "en": "A is at the left end with C immediately right of it, D immediately right of C and B at the right end, so the row is A, C, D, E, B with D in the middle.",
+        "as": "A বাওঁমূৰত, C তাৰ লগে লগে সোঁফালে, D, C ৰ সোঁফালে আৰু B সোঁমূৰত, সেয়ে ক্ৰম A, C, D, E, B আৰু মাজত D।"
       }
     },
     {
@@ -301,25 +301,25 @@
       "options": [
         {
           "en": "A",
-          "as": "A"
+          "as": "A (আখৰ)"
         },
         {
           "en": "B",
-          "as": "B"
+          "as": "B (আখৰ)"
         },
         {
           "en": "C",
-          "as": "C"
+          "as": "C (আখৰ)"
         },
         {
           "en": "D",
-          "as": "D"
+          "as": "D (আখৰ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The order is D, A, B, C, so A is second from the left.",
-        "as": "ক্ৰমটো D, A, B, C, সেয়ে বাওঁফালৰ পৰা দ্বিতীয় A।"
+        "en": "B is third from the left, with A immediately left of it and C immediately right, so D takes the first place and A is second from the left.",
+        "as": "B বাওঁফালৰ পৰা তৃতীয়, A তাৰ লগে লগে বাওঁফালে আৰু C সোঁফালে, সেয়ে D প্ৰথম স্থানত আৰু A দ্বিতীয় হয়।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Q is 12th from the left, so total = 12 + 11 − 1 = 22.",
-        "as": "Q বাওঁফালৰ পৰা 12ম, সেয়ে মুঠ = 12 + 11 − 1 = 22।"
+        "en": "P is 8th from the left and Q is four places right of P, so Q is 12th from the left, and 12 plus 11 minus 1 gives 22 people.",
+        "as": "P বাওঁফালৰ পৰা 8ম আৰু Q তাৰ চাৰি স্থান সোঁফালে, সেয়ে Q 12ম স্থানত, আৰু 12 + 11 − 1 = 22 জন মানুহ হয়।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "B is 16th from the left, so people between them = 16 − 10 − 1 = 5.",
-        "as": "B বাওঁফালৰ পৰা 16ম, সেয়ে মাজৰ লোক = 16 − 10 − 1 = 5।"
+        "en": "B is 30 minus 15 plus 1, that is 16th from the left, so 16 minus 10 minus 1 gives 5 people between them.",
+        "as": "B বাওঁফালৰ পৰা 30 − 15 + 1 = 16ম স্থানত, সেয়ে 16 − 10 − 1 = 5 জন মানুহ মাজত আছে বুলি গণনা কৰি পাওঁ।"
       }
     },
     {
@@ -388,25 +388,25 @@
       "options": [
         {
           "en": "A",
-          "as": "A"
+          "as": "A (আখৰ)"
         },
         {
           "en": "C",
-          "as": "C"
+          "as": "C (আখৰ)"
         },
         {
           "en": "B",
-          "as": "B"
+          "as": "B (আখৰ)"
         },
         {
           "en": "D",
-          "as": "D"
+          "as": "D (আখৰ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The order is A, B, C, D, E, so C is in the middle.",
-        "as": "ক্ৰমটো A, B, C, D, E, সেয়ে মাজত C আছে।"
+        "en": "A is at one end with B immediately right of it, E at the other end with D immediately left, so the row is A, B, C, D, E with C in the middle.",
+        "as": "A এটা মূৰত আৰু B লগে লগে সোঁফালে, E আন মূৰত আৰু D লগে লগে বাওঁফালে, সেয়ে ক্ৰম A, B, C, D, E আৰু মাজত C।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The order is A, B, D, C, E, F, so C is fourth from the left.",
-        "as": "ক্ৰমটো A, B, D, C, E, F, সেয়ে C বাওঁফালৰ পৰা চতুৰ্থ।"
+        "en": "The fixed places give A first, B second, D third, E fifth and F sixth, so C is fourth from the left.",
+        "as": "নিৰ্দিষ্ট স্থানবোৰত A প্ৰথম, B দ্বিতীয়, D তৃতীয়, E পঞ্চম আৰু F ষষ্ঠ, সেয়ে C চতুৰ্থ স্থানত থাকে বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Each hour makes 30°, so the angle at 3 o'clock is 3 × 30° = 90°.",
-        "as": "প্ৰতি ঘণ্টাত 30°, সেয়ে 3 বজাত কোণ 3 × 30° = 90°।"
+        "en": "The hour hand covers 30 degrees in one hour, so at 3 o'clock the gap is 3 times 30, which is 90 degrees.",
+        "as": "ঘণ্টাৰ কাঁটাই এঘণ্টাত 30 ডিগ্ৰী আগবাঢ়ে, সেয়ে 3 বজাত কাঁটা দুটাৰ ব্যৱধান 3 × 30 = 90 ডিগ্ৰী হয় বুলি পাওঁ।"
       }
     },
     {
@@ -474,12 +474,12 @@
       },
       "options": [
         {
-          "en": "180°",
-          "as": "180°"
-        },
-        {
           "en": "120°",
           "as": "120°"
+        },
+        {
+          "en": "180°",
+          "as": "180°"
         },
         {
           "en": "90°",
@@ -490,10 +490,10 @@
           "as": "360°"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "At 6 o'clock the hands are exactly opposite, making 180°.",
-        "as": "6 বজাত কাঁটা দুটা পৰস্পৰ বিপৰীত, সেয়ে কোণ 180°।"
+        "en": "At 6 o'clock the two hands point in opposite directions, six hours apart, so the angle between them is 180 degrees.",
+        "as": "6 বজাত কাঁটা দুটা পৰস্পৰ বিপৰীত দিশত থাকে, সেয়ে তেওঁলোকৰ মাজৰ কোণ 180 ডিগ্ৰী হয় বুলি সহজে ক'ব পাৰি।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "At 9 o'clock the hands are 3 hours apart, so 3 × 30° = 90°.",
-        "as": "9 বজাত কাঁটা দুটা 3 ঘণ্টা আঁতৰত, সেয়ে 3 × 30° = 90°।"
+        "en": "At 9 o'clock the hands are three hours apart and each hour is 30 degrees, so the angle is 90 degrees.",
+        "as": "9 বজাত কাঁটা দুটা তিনি ঘণ্টা আঁতৰত থাকে আৰু এঘণ্টাত 30 ডিগ্ৰী, সেয়ে কোণ 90 ডিগ্ৰী হয় বুলি সহজে ক'ব পাৰি।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "At 12 o'clock both hands point to 12 and coincide.",
-        "as": "12 বজাত দুয়ো কাঁটাই 12 ত থাকে আৰু মিলে।"
+        "en": "At 12 o'clock both the hour hand and the minute hand point to 12, so they overlap and the time is 12:00.",
+        "as": "12 বজাত ঘণ্টা আৰু মিনিটৰ কাঁটা দুয়োটা 12 ত থাকে, সেয়ে দুয়ো মিলি যায় আৰু সময় 12:00 হয় বুলি পাওঁ।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Hour hand = 2 × 30 + 30 × 0.5 = 75°; minute hand = 180°; difference = 105°.",
-        "as": "ঘণ্টাৰ কাঁটা = 2 × 30 + 30 × 0.5 = 75°; মিনিটৰ কাঁটা = 180°; পাৰ্থক্য = 105°।"
+        "en": "The hour hand is at 75 degrees and the minute hand at 180 degrees, and the gap between them is 105 degrees.",
+        "as": "ঘণ্টাৰ কাঁটা 75 ডিগ্ৰীত আৰু মিনিটৰ কাঁটা 180 ডিগ্ৰীত থাকে, সেয়ে তেওঁলোকৰ মাজৰ কোণ 105 ডিগ্ৰী হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Hour hand = 4 × 30 + 15 × 0.5 = 127.5°; minute hand = 90°; difference = 37.5°.",
-        "as": "ঘণ্টাৰ কাঁটা = 4 × 30 + 15 × 0.5 = 127.5°; মিনিটৰ কাঁটা = 90°; পাৰ্থক্য = 37.5°।"
+        "en": "The hour hand has moved 127.5 degrees and the minute hand is at 90, so the smaller angle between them is 37.5 degrees.",
+        "as": "ঘণ্টাৰ কাঁটা 127.5 ডিগ্ৰী আৰু মিনিটৰ কাঁটা 90 ডিগ্ৰীত থাকে, সেয়ে সৰু কোণটো 37.5 ডিগ্ৰী হয় বুলি পাওঁ।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "30 ÷ 7 leaves 2; Tuesday plus 2 days is Thursday.",
-        "as": "30 ÷ 7 ৰ ভাগশেষ 2; মঙ্গলবাৰৰ পৰা 2 দিন পিছত বৃহস্পতিবাৰ।"
+        "en": "Thirty days is four weeks and two days, so from Tuesday the day moves two places forward to Thursday.",
+        "as": "ত্ৰিশ দিন মানে চাৰি সপ্তাহ আৰু দুই দিন, সেয়ে মঙ্গলবাৰৰ পৰা দুই দিন পিছত বৃহস্পতিবাৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "January has 31 days; 31 ÷ 7 leaves 3, so Monday plus 3 is Thursday.",
-        "as": "জানুৱাৰীত 31 দিন; 31 ÷ 7 ৰ ভাগশেষ 3, সেয়ে সোমবাৰৰ পৰা 3 দিন পিছত বৃহস্পতিবাৰ।"
+        "en": "January has 31 days, which is four weeks and three days, so from Monday the first of February is Thursday.",
+        "as": "জানুৱাৰীত 31 দিন, অৰ্থাৎ চাৰি সপ্তাহ আৰু তিনি দিন, সেয়ে সোমবাৰৰ পৰা ফেব্ৰুৱাৰীৰ প্ৰথম বৃহস্পতিবাৰ হয়।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "15 August 2026 falls on a Saturday.",
-        "as": "15 আগষ্ট 2026 শনিবাৰত পৰে।"
+        "en": "In 2026 the first of January is a Thursday, and 15 August is the 227th day, so the date is a Saturday.",
+        "as": "2026 চনত 1 জানুৱাৰী বৃহস্পতিবাৰ, আৰু 15 আগষ্ট বছৰৰ 227তম দিন, সেয়ে সেই তাৰিখ শনিবাৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -706,26 +706,26 @@
       },
       "options": [
         {
-          "en": "A",
-          "as": "A"
+          "en": "C",
+          "as": "C (আখৰ)"
         },
         {
-          "en": "C",
-          "as": "C"
+          "en": "A",
+          "as": "A (আখৰ)"
         },
         {
           "en": "B",
-          "as": "B"
+          "as": "B (আখৰ)"
         },
         {
           "en": "Cannot be determined",
           "as": "নিৰ্ণয় কৰিব নোৱাৰি"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The order is A > B > C, so C is the shortest.",
-        "as": "ক্ৰম A > B > C, সেয়ে C আটাইতকৈ চুটী।"
+        "en": "A is taller than B and B taller than C, so the order of height is A, then B, then C, and C is the shortest.",
+        "as": "A, B তকৈ ওখ আৰু B, C তকৈ ওখ, সেয়ে উচ্চতাৰ ক্ৰম A, তাৰ পিছত B, তাৰ পিছত C আৰু C আটাইতকৈ চুটী হয় বুলি ক'ব পাৰি।"
       }
     }
   ]
