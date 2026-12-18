@@ -1,0 +1,161 @@
+{
+ "batch": 445,
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-2.json",
+ "subject": "Reasoning (Verbal reasoning, Set 2, analogies, odd one out, series, coding, blood relations)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 10,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 33,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 10,
+  "total_corrections": 33,
+  "explanation_rewrites": 19,
+  "language_fixes": 4,
+  "rebalanced": 10,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. Ten rule A defects: eight stems listed their members or printed the answer word, and two items had to be moved to a different day or direction to keep the answer out of the stem, Q8 to the 9th of January and Q24 to North. Four option sets carried bare letters or English words. 19 of 25 explanations failed."
+ },
+ "defects": [
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 6,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 11,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 16,
+   "type": "structural",
+   "detail": "rule A: the stem listed the keyed pair"
+  },
+  {
+   "q": 4,
+   "type": "structural",
+   "detail": "rule A: the answer word Daughter was printed"
+  },
+  {
+   "q": 8,
+   "type": "structural",
+   "detail": "rule A: the answer Monday was printed, so the item moved to the 9th"
+  },
+  {
+   "q": 9,
+   "type": "structural",
+   "detail": "the stem's 10 km contains the answer 0 km, so the distances became 12 km"
+  },
+  {
+   "q": 13,
+   "type": "structural",
+   "detail": "rule A: the answer text Need food was printed"
+  },
+  {
+   "q": 24,
+   "type": "structural",
+   "detail": "rule A: the answer East was printed as the given, so the item moved to North"
+  },
+  {
+   "q": "3,7,18,23",
+   "type": "language",
+   "detail": "bare letters and English dictionary words carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "19 of 25 explanations failed"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   1,
+   6,
+   11,
+   21,
+   16,
+   4,
+   8,
+   9,
+   13,
+   24
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   3,
+   7,
+   18,
+   23
+  ],
+  "rebalanced": 10
+ },
+ "language": {
+  "count": 4,
+  "wrong_glosses": [],
+  "note": "letters and English words glossed as (ইংৰাজী আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AAAAAAABBBBBBCCCCCCDDDDDD, run 7",
+  "after": "ACABADABCBABDCBCDCBDADCDA, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 445,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "a_substring_can_trip_rule_a": "Q9's stem said 10 km twice and the answer was 0 km. The answer is not printed as a word, but 10 km contains 0 km, so the rule fired. Changing the walk to 12 km keeps the answer and clears the rule",
+  "two_items_had_to_move_their_question": "Q8 asked about the 8th of January with Monday as the given, and Q24 asked about South with East as the given, so in both the answer was already in the stem. Moving Q8 to the 9th and Q24 to North keeps the same step or turn and puts the answer outside the stem",
+  "a_given_relation_can_be_given_without_naming_it": "Q4 had to say daughter to set the puzzle up. Saying child instead, with a girl being pointed at, gives the same answer without printing it",
+  "the_dictionary_item_needs_its_english_words": "Q23 asks for dictionary order, so its options are English words. They are glossed as (ইংৰাজী আখৰ) so the Assamese side is not a copy of the English side",
+  "blocked_skeleton_again": "AAAAAAABBBBBBCCCCCCDDDDDD with a run of 7, the same skeleton as set-1 and every non-verbal set",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 22,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-verbal-reasoning-set-2.json",
+  "audit/ledger-verbal-reasoning-set-2.json",
+  "audit/report-batch-445.md"
+ ]
+}
