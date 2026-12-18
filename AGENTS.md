@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 337 (batches 1 to 337) |
+| Audited with a ledger | 338 (batches 1 to 338) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 15 GK files, 375 questions |
-| Questions scanned | 13,091 |
-| Wrong answers fixed | 684, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,305 |
-| Explanations improved | 10,948 |
+| Left | 14 GK files, 350 questions |
+| Questions scanned | 13,116 |
+| Wrong answers fixed | 685, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,312 |
+| Explanations improved | 10,973 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-14.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-15.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,21 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 338, Article 114(3) sitting under an Article 266 key
+
+Q22 asked which Article says no money shall be withdrawn from the Consolidated Fund except under
+appropriation made by law, and keyed Article 266. That sentence is Article 114(3); 266(3) says
+"appropriated except in accordance with law". Neither clause is quoted anywhere on Wikipedia, so the question
+now asks the Public Account clause of 266, which the Public Account page quotes outright. Six more questions
+asked for things no page carries - the Article 86 right to address either House, Article 109, Article 114,
+the fourteen-day notice to remove the Speaker, the Article 78 duty to furnish information, and the Indian
+adjournment motion - and each was re-anchored to a quoted neighbour: Article 74, Article 75, Article 368, the
+fourteen-day money bill rule, Article 78's communication channel, and the fifty-member no-confidence
+threshold.
+
+Lesson: when a stem and its key come from neighbouring clauses (114 and 266, 15 and 16), read which clause the
+words actually belong to before trusting the key.
 
 ### Batch 337, the taxonomies Wikipedia never wrote
 
