@@ -1,0 +1,188 @@
+{
+ "batch": 349,
+ "file": "data/mock-test/gk/indian-history/set-6.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Ancient India, strict pass over all 25. No wrong keys. Two stems changed for source reasons. Q3 used a NOT stem, which rule E bars, so it now asks which metal came into wide use after 1200 BCE, and the answer stays Iron. Q4 claimed the Harappans were the first in the world to produce cotton, where the Cotton page says Gossypium arboreum was first domesticated near the Indus Valley before 6000 BC, so the stem now says that. Every key in the file sat at A, so all 25 were redistributed to A7 B6 C6 D6 with an interleaved A-B-C-D order, because a block-wise rebalance left a run of seven A answers and failed the run-length rule.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+   "quote": "Mohenjo-daro is located off the right (west) bank of the lower",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Lothal",
+   "quote": "Prominent city of the ancient Indus valley civilization (present-day Gujarat, India)",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Great_Bath",
+   "quote": "excavated at [[Mohenjo-daro]] in present-day [[Sindh]] province of [[Pakistan]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Iron_Age_in_India",
+   "quote": "iron metallurgy became widespread only after ''c.'' 1200 BCE, when iron increasingly replaced bronze in tools and weapons",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Cotton",
+   "quote": "It was first domesticated near the Indus Valley before 6000 BC",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Rigveda",
+   "quote": "The ''Rigveda'' is the oldest known [[Vedic Sanskrit]] text.",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Gayatri_Mantra",
+   "quote": "is a sacred [[mantra]] from the ''Ṛig [[Veda]]'' ([[Mandala 3]].62.10)",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Vedas",
+   "quote": "Medicine ([[Ayurveda|{{IAST|Āyurveda}}]]), associated with the Atharvaveda.",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/The_Buddha",
+   "quote": "Founder of Buddhism",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Sarnath",
+   "quote": "It was here that the [[Buddha]] gave his first sermon after attaining enlightenment at [[Bodh Gaya]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Bodh_Gaya",
+   "quote": "It is famous for being the place where [[Gautama Buddha]] is said to have attained [[Enlightenment (Buddhism)|enlightenment]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Lumbini",
+   "quote": "Lumbini, the Birthplace of the Lord Buddha",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Rishabhanatha",
+   "quote": "First Tirthankara of Jainism",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Mahavira",
+   "quote": "The place of his [[Nirvana (Jainism)|nirvana]], [[Pawapuri|Pavapuri]] in present-day Bihar, is a [[pilgrimage]] site for Jains.",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka",
+   "quote": "written in the [[Brahmi]] script",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Maurya_Empire",
+   "quote": "Founded by [[Chandragupta Maurya]] around c.&nbsp;320 BCE",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Arthashastra",
+   "quote": "main compiler or redactor Kautilya",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Megasthenes",
+   "quote": "Megasthenes was then an ambassador for Seleucid king [[Seleucus I Nicator]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Gupta_Empire",
+   "quote": "This period has traditionally been regarded as the [[Golden Age of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Samudragupta",
+   "quote": "Vincent Smith referred to Samudragupta as the \"Indian [[Napoleon]]\"",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Chandragupta_II",
+   "quote": "also known by his title '''Vikramaditya'''",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Faxian",
+   "quote": "Faxian's visit to India occurred during the reign of [[Chandragupta II]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Xuanzang",
+   "quote": "The current monarch is [[Harshavardhana]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/B%C4%81%E1%B9%87abha%E1%B9%AD%E1%B9%ADa",
+   "quote": "| works              = ''[[Harshacharita]]'', ''[[Kadambari]]''",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Sanchi_Stupa",
+   "quote": "It was originally commissioned by the [[Maurya Empire|Mauryan]] emperor [[Ashoka the Great|Ashoka]] in the 3rd century BCE.",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 3,
+   "was": "'Which metal was NOT known to the people of the Indus Valley Civilization?'",
+   "now": "'Which metal came into wide use in India only after about 1200 BCE, well after the Harappan cities declined?'",
+   "source": "https://en.wikipedia.org/wiki/Iron_Age_in_India",
+   "quote": "iron metallurgy became widespread only after c. 1200 BCE, when iron increasingly replaced bronze in tools and weapons",
+   "why": "negative stem, barred by rule E; the sourced fact is the date iron came into use"
+  },
+  {
+   "q": 4,
+   "was": "'The people of the Indus Valley Civilization were the first in the world to produce which crop?'",
+   "now": "'Which fibre crop was first domesticated near the Indus Valley before 6000 BC?'",
+   "source": "https://en.wikipedia.org/wiki/Cotton",
+   "quote": "It was first domesticated near the Indus Valley before 6000 BC",
+   "why": "the page credits domestication near the Indus Valley, not a world-first production claim"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}

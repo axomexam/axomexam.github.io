@@ -1,0 +1,196 @@
+{
+ "batch": 332,
+ "file": "data/mock-test/gk/polity/set-8.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Parliament and the judiciary. No wrong key, but two stems were wrong in shape. Q2 asked for the Rajya Sabha's 'maximum strength' when the page gives two numbers: 250 as the total allowed capacity under Article 80 and 245 as the current seating capacity after the Jammu and Kashmir Reorganisation Act, so the stem now names Article 80. Q14 described certiorari as transferring a case to a higher court, which is the Writ page's definition of prohibition, so the stem now uses the certiorari wording about sending the record up for review. Q10's explanation said 'in consultation with the Chief Justice' where the page says the President acts on the recommendation of the collegium.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "upper house",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Lok_Sabha",
+   "quote": "lower house",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "The total allowed capacity is 250 (238 elected, 12 appointed) according to article 80",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "Members sit for [[staggered terms]] lasting six years",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Speaker_of_the_Lok_Sabha",
+   "quote": "Newly elected Members of Parliament from the [[Lok Sabha]] elect the Speaker among themselves.",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "Unlike the Lok Sabha, members of the Rajya Sabha cannot bring to the house a [[Motion of no confidence|no-confidence motion]] against the government.",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+   "quote": "It was established on 28 January 1950, two days after India became a republic",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+   "quote": "The first [[chief justice of India]] was [[H. J. Kania]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+   "quote": "Mandatory retirement at 65 years of age",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Judiciary_of_India",
+   "quote": "The retirement age for the judicial officers is 60 years in the District court, 62 years in the High Courts, and 65 in the Supreme Court.",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+   "quote": "A judge is appointed to the Supreme Court by the president on the recommendation of the collegium",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+   "quote": "|Article 124 |Constitution and establishment of the Supreme Court",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Judiciary_of_India",
+   "quote": "High courts were instituted as [[constitutional court]]s under",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/High_courts_of_India",
+   "quote": "writ petitions in terms of Articles 226 and 227 of the Constitution",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Writ",
+   "quote": "The ''[[writ of certiorari]]'' (be informed) is issued to a lower court directing that the record of a case be sent up for review",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Writ",
+   "quote": "The ''writ of mandamus'' (command) is issued to a subordinate court, an officer of the government, or a corporation or other institution commanding the performance of certain acts or duties.",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "The president appoints the [[Chief Justice of India|chief justice of India]] and other judges",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Public_interest_litigation_in_India",
+   "quote": "was introduced by Justice [[P. N. Bhagwati]] and Justice [[V.R. Krishna Iyer]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Lok_Sabha",
+   "quote": "They should not be less than 25 years of age.",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "Be at least 30 years old.",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "233 are indirectly elected by the [[state legislative assemblies of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Anti-defection_law_%28India%29",
+   "quote": "added the Tenth Schedule to the constitution",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Speaker_of_the_Lok_Sabha",
+   "quote": "term_length   = During the life of the Lok Sabha (five",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Deputy_Speaker_of_the_Lok_Sabha",
+   "quote": "He acts as the presiding authority in the event of leave or absence",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "the [[President of India]] can nominate 12",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 2,
+   "was": "'What is the maximum strength of the Rajya Sabha?', keyed 250",
+   "now": "'What is the total allowed strength of the Rajya Sabha under Article 80 of the Constitution?', still keyed 250",
+   "source": "https://en.wikipedia.org/wiki/Rajya_Sabha",
+   "quote": "The total allowed capacity is 250 (238 elected, 12 appointed) according to article 80 of the Constitution of India.",
+   "why": "the same page also says 'The council has a maximum membership of 245' for the current seating capacity, so the stem has to say which number it wants"
+  },
+  {
+   "q": 14,
+   "was": "'Which writ is issued to a lower court to transfer a case to a higher court?'",
+   "now": "'Which writ is issued to a lower court directing that the record of a case be sent up for review?'",
+   "source": "https://en.wikipedia.org/wiki/Writ",
+   "quote": "The writ of certiorari (be informed) is issued to a lower court directing that the record of a case be sent up for review",
+   "why": "'the higher court transfers the case to itself' is the page's definition of prohibition, not certiorari"
+  },
+  {
+   "q": 10,
+   "was": "explanation: 'appointed by the President in consultation with the Chief Justice of India'",
+   "now": "explanation: the President appoints on the recommendation of the collegium, under Article 124",
+   "source": "https://en.wikipedia.org/wiki/Supreme_Court_of_India",
+   "quote": "A judge is appointed to the Supreme Court by the president on the recommendation of the collegium",
+   "why": "the page describes the collegium, not a two-person consultation"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}

@@ -1,0 +1,94 @@
+{
+ "batch": 351,
+ "file": "data/mock-test/gk/indian-history/set-8.json",
+ "subject": "Indian History - British Rule & Early Nationalism (Set 8)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 1,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "British rule and early nationalism, strict pass over all 25. No wrong keys. Twenty-three held as written: Siraj ud-Daulah at Plassey, Clive commanding the British, the Buxar combination of Shah Alam II, Mir Qasim and Shuja-ud-Daula, the Permanent Settlement under Cornwallis in 1793, Dalhousie and the Doctrine of Lapse, Warren Hastings as first governor-general of Bengal, Canning as first Viceroy, Bentinck and the 1829 Sati regulation, Ram Mohan Roy and the Brahmo Samaj, Vivekananda and the Ramakrishna Mission, Annie Besant as Theosophical Society president from 1907, Nana Saheb at Kanpur, Rani Lakshmibai at Jhansi, Bonnerjee as first Congress president, the Swadeshi launch of 1905, the Muslim League at Dacca in 1906, the Rowlatt Act of 1919, the Simon Commission of 1928, Purna Swaraj at Lahore, Bose and Jai Hind, Bhagat Singh hanged in 1931, Quit India in 1942, and Tagore's Nobel of 1913. Two stems changed: Q7 repeated the set-5 defect of saying Wellesley introduced the Subsidiary Alliance, and Q14 called Zafar a symbolic leader where the page says the rebels declared him Emperor of India.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 7,
+   "type": "unsourced_claim",
+   "detail": "the page says the policy reached its most systematic form under Wellesley, not that he introduced it."
+  },
+  {
+   "q": 14,
+   "type": "over_claim",
+   "detail": "the page says the rebel forces declared Zafar Emperor of India, not that he was their symbolic leader."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   7,
+   14
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   7,
+   14
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=25 B=0 C=0 D=0",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 351,
+  "picked": [
+   10,
+   11,
+   18,
+   19,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 25,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-8.json",
+  "audit/ledger-indian-history-set-8.json",
+  "audit/report-batch-351.md"
+ ]
+}

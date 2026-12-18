@@ -1,0 +1,99 @@
+{
+ "batch": 332,
+ "file": "data/mock-test/gk/polity/set-8.json",
+ "subject": "Political Science - Parliament & Judiciary",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 3,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Parliament and the judiciary. No wrong key. Two stems were wrong in shape. Q2 asked for the Rajya Sabha's 'maximum strength' while the page carries two numbers, 250 as the total allowed capacity under Article 80 and 245 as the current seating capacity after the Jammu and Kashmir Reorganisation Act; the stem now names Article 80 so 250 is the only answer. Q14 described certiorari as transferring a case to a higher court, which is the Writ page's wording for prohibition; the stem now uses the certiorari definition about sending the record up for review. Q10's explanation replaced 'in consultation with the Chief Justice' with the collegium, which is what the Supreme Court page describes. Everything else held: both Houses' names, the six-year Rajya Sabha term, the Speaker's election and tenure, the no-confidence bar in the Rajya Sabha, 28 January 1950, Kania, the 65 and 62 retirement ages, Articles 124, 214 and 226, the five writs, the President appointing the Chief Justice, Bhagwati and PIL, the 25 and 30 age floors, indirect Rajya Sabha elections, the Tenth Schedule, the Deputy Speaker and the 12 nominated members.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "structural",
+   "detail": "stem asked for a 'maximum' that the page reports twice with different values; now names Article 80 and keeps 250."
+  },
+  {
+   "q": 14,
+   "type": "structural",
+   "detail": "stem borrowed the prohibition definition for certiorari; now uses the record-for-review wording."
+  },
+  {
+   "q": 10,
+   "type": "unsourced_claim",
+   "detail": "'in consultation with the Chief Justice' is not the page's account; the collegium recommends and the President appoints."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   10
+  ],
+  "corrected_explanations": [
+   10
+  ]
+ },
+ "structural": {
+  "stem_reworded": [
+   2,
+   14
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=10 C=6 D=2",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 332,
+  "picked": [
+   7,
+   13,
+   16,
+   18,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 9,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-8.json",
+  "audit/ledger-polity-set-8.json",
+  "audit/report-batch-332.md"
+ ]
+}

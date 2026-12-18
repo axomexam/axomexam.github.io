@@ -1,0 +1,188 @@
+{
+ "batch": 343,
+ "file": "data/mock-test/gk/polity/set-19.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Amendments, emergency and schedules, strict pass over all 25. Two defects, one a wrong key. Q5 keyed the 44th Amendment for restoring judicial review, but the 43rd Amendment page shows the 43rd repealed the six articles 31D, 32A, 131A, 144A, 226A and 228A that the 42nd had inserted, so the key is the 43rd. Q4 asked for the amendment count up to 2024 and keyed 106, but the list dates the 106th to 16 April 2026 and the 107th to 1 December 2026, so the stem now says up to 2026 and keys 107.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Amendment_of_the_Constitution_of_India",
+   "quote": "An amendment of this Constitution may be initiated only by the introduction of a Bill for the purpose in either House of Parliament",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Amendment_of_the_Constitution_of_India",
+   "quote": "when the Bill is passed in each House by a majority of the total membership of that House and by a majority of not less than two-thirds of the members of that House present and voting ... This is known as special majority.",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Amendment_of_the_Constitution_of_India",
+   "quote": "it must be [[Ratification|ratified]] by the Legislatures of not less than one-half of the States.",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Amendment_of_the_Constitution_of_India",
+   "quote": "These amendments can be effected by Parliament by a [[Plurality voting system|simple majority]] such as that required for the passing of any ordinary law.",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/List_of_amendments_of_the_Constitution_of_India",
+   "quote": "[[One Hundred and Seventh Amendment of The Constitution of India|107th]] | 1 December 2026",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Forty-third_Amendment_of_the_Constitution_of_India",
+   "quote": "The 43rd Amendment repealed six{{Nbsp}}articles{{Snd}}31D, 32A, 131A, 144A, 226A and 228A{{Snd}}that had been inserted into the Constitution by the 42nd{{Nbsp}}Amendment.",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Anti-defection_law_%28India%29",
+   "quote": "Constitution (Fifty-second Amendment) Act, 1985",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Seventy-third_Amendment_of_the_Constitution_of_India",
+   "quote": "granted constitutional status to the [[Panchayati raj in India|Panchayati Raj institutions]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Seventy-fourth_Amendment_of_the_Constitution_of_India",
+   "quote": "mandated the setting up and devolution of powers to [[Municipal governance in India|Urban Local Bodies]] (ULBs)",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+   "quote": "Such a proclamation must be laid before both houses of Parliament and the state of emergency expires after one month unless approved within that time by both houses sitting and voting separately.",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+   "quote": "A Parliamentary resolution extends the state of emergency for up to six months, and it can be extended indefinitely by further resolutions in six-monthly increments.",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+   "quote": "protected Articles 20 and 21 from being suspended during an emergency",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+   "quote": "such a state of emergency has been declared thrice",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+   "quote": "The first instance was between 26 October 1962 to 21 November 1962 during the [[Sino-Indian War|India-China]] war",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/States_of_emergency_in_India",
+   "quote": "Article 360 has never been invoked.",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "The Constitution was signed and accepted (with 395 Articles, 8 Schedules, and 22 Parts)",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "With 12 schedules",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Article 31B says that any acts and regulations included in the Ninth Schedule of the constitution by the Parliament can override the fundamental rights and such laws cannot be repealed or made void by the judiciary",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Eighth_Schedule_to_the_Constitution_of_India",
+   "quote": "lists the [[Languages of India|languages]] officially recognized by the [[Government of India]]. {{As of|2024}}, 22 languages have been classified under the schedule.",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Anti-defection_law_%28India%29",
+   "quote": "Addition of Tenth Schedule in the Constitution of India | summary        = Disqualification on grounds of defection.",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/First_Amendment_of_the_Constitution_of_India",
+   "quote": "The '''Constitution (First Amendment) Act, 1951''', enacted in 1951",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India",
+   "quote": "Article 74 was amended and it was explicitly stipulated that \"the President shall act in accordance with the advice of the [[Council of Ministers of the Republic of India|Council of Ministers]]\"",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India",
+   "quote": "The amendment extended the term of Lok Sabha and Legislative Assemblies members from five to six years",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India",
+   "quote": "The 44th Amendment repealed this change, shortening the term of the aforementioned assemblies",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India",
+   "quote": "insert new Parts [[Fundamental Rights, Directive Principles and Fundamental Duties of India|IVA]] and [[Part XIVA of the Constitution of India|XIVA]]",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 4,
+   "was": "'The Constitution of India has been amended how many times up to 2024?', keyed 106 times",
+   "now": "'The Constitution of India has been amended how many times up to 2026?', keyed 107 times",
+   "source": "https://en.wikipedia.org/wiki/List_of_amendments_of_the_Constitution_of_India",
+   "quote": "[[One Hundred and Seventh Amendment of The Constitution of India|107th]] | 1 December 2026",
+   "why": "the 106th is dated 16 April 2026, so the count up to 2024 was 105; the list now runs to 107"
+  },
+  {
+   "q": 5,
+   "was": "'Which amendment restored the power of judicial review ... curtailed by the 42nd Amendment?', keyed 44th Amendment",
+   "now": "same stem, keyed 43rd Amendment",
+   "source": "https://en.wikipedia.org/wiki/Forty-third_Amendment_of_the_Constitution_of_India",
+   "quote": "The 43rd Amendment repealed six{{Nbsp}}articles{{Snd}}31D, 32A, 131A, 144A, 226A and 228A{{Snd}}that had been inserted into the Constitution by the 42nd{{Nbsp}}Amendment.",
+   "why": "the 43rd repealed the ouster clauses; the 44th page does not mention judicial review"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}

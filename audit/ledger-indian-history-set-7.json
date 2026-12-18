@@ -1,0 +1,87 @@
+{
+ "batch": 350,
+ "file": "data/mock-test/gk/indian-history/set-7.json",
+ "subject": "Indian History - Medieval India (Set 7)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Medieval India, strict pass over all 25. No wrong keys. Twenty-four held as written: Aibak and the Mamluk dynasty, the Qutb Minar completed by Iltutmish, Tarain against Prithviraj Chauhan, Iltutmish's tanka and jital, Alauddin's price controls, Daulatabad in 1327, Ghiyasuddin founding the Tughlaq dynasty, Timur in 1398, Khizr Khan and the Sayyids, Bahlul Lodi in 1451, the First Battle of Panipat, the Second Battle of Panipat, Babur founding the Mughal Empire, Shah Jahan and the Taj, Haldighati, Todar Mal as finance minister, Akbar's Din-i Ilahi of 1582, Harihara and Bukka, Talikota, Krishnadevaraya's Tuluva line, Kabir and Ramananda, Guru Nanak, Sher Shah at Kannauj in 1540, and the Grand Trunk Road. Q14's 'Zinda Pir' epithet is not on the Aurangzeb page, so it now asks about the empire's greatest extent, which the page states outright.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 14,
+   "type": "unsourced_claim",
+   "detail": "'Zinda Pir' does not appear on the Aurangzeb page."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   14
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   14
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=25 B=0 C=0 D=0",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 350,
+  "picked": [
+   5,
+   10,
+   11,
+   12,
+   21
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 25,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-7.json",
+  "audit/ledger-indian-history-set-7.json",
+  "audit/report-batch-350.md"
+ ]
+}

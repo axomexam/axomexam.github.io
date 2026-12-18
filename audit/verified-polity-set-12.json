@@ -1,0 +1,204 @@
+{
+ "batch": 336,
+ "file": "data/mock-test/gk/polity/set-12.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Fundamental Rights articles and landmark cases. No wrong key. Four questions needed narrowing or repair. Q6 asked which clause of Article 19 covers assembly; no Wikipedia page carries that clause letter (only 'India - Article 19' on the Freedom of assembly page), so the question drops a level to the Article and its four options become Articles. Q19 and Q20 named sub-clauses 15(4) and 16(4), which the pages never number, so the stems now name the Article only and the answer text is unchanged. Q21 said Subhash Kumar read a clean environment and livelihood into Article 21; the only page that covers the case, Human right to water and sanitation, says pollution-free water, so the stem says that.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Article 15'' prohibits discrimination on the grounds of religion, race, caste, sex (including sexual orientation) or place of birth.",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Article 16'' guarantees [[equality of opportunity]] in matters of public employment",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Protection with respect to a conviction for offences is guaranteed under the right to life and personal liberty. According to Article 20",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Double_jeopardy",
+   "quote": "A partial protection against double jeopardy is a [[Fundamental Rights in India|Fundamental Right]] guaranteed under Article 20 (2) of the [[Constitution of India]], which states \"No person shall be prosecuted and punished for the same offence more than once\"",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Self-incrimination",
+   "quote": "In India, under Article 20 (3) of the Constitution, the defendant has the right against self-incrimination",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Human_rights_in_India",
+   "quote": "provides for ''\"the right to freedom of speech and expression\"'' (Article 19(1) a)",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Freedom_of_assembly",
+   "quote": "[[India]] – Article 19 of the [[Constitution of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Labour_laws_in_India",
+   "quote": "Article 19(1)(c) gives everyone a specific right \"to form associations or unions\"",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Article 25 guarantees all persons the [[freedom of conscience]] and the right to preach, practice and propagate any religion of their choice.",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Article 26 guarantees all [[religious denomination]]s and sects, subject to public order, morality and health, to manage their own affairs in matters of religion",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Article 27 guarantees that no one can be compelled to pay taxes for the promotion of any particular religion or religious institution.",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Article 29 grants any section of citizens having a distinct language, script, or culture of its own, the right to conserve and develop the same",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "Article 35 of the Indian Constitution is a provision that gives the Parliament the exclusive power to make laws on certain matters related to the fundamental rights",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Mohammad_Salimullah_v._Union_of_India",
+   "quote": "The rights guaranteed under [[Article 14 of the Constitution of India|Articles 14]] (equality) and 21 (due process of law) are available to all persons who may or may not be citizens.",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Maneka_Gandhi_v._Union_of_India",
+   "quote": "significantly expanded the interpretation of Article 21",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/I._C._Golaknath_and_Others_v._State_of_Punjab_and_Anothers",
+   "quote": "date decided = 27 February 1967",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Kesavananda_Bharati_v._State_of_Kerala",
+   "quote": "The ''Kesavananda'' judgment also defined the extent to which Parliament could restrict [[Right to property|property rights]], in pursuit of land reform",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Article_12_of_the_Constitution_of_India",
+   "quote": "“the State’’ includes the Government and Parliament of India and the Government and the Legislature of each of the States and all local or other authorities within the territory of India",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "According to '''Article 13'''",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "the State is not precluded from making special provisions for women and children or any socially and educationally backward classes of citizens",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "It creates exceptions for the implementation of measures of [[affirmative action]] for the benefit of any backward class of citizens to ensure adequate representation in public service",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Human_right_to_water_and_sanitation",
+   "quote": "Also notable is the case of ''Subhash Kumar v. State of Bihar''",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/H._J._Kania",
+   "quote": "under Article 19(1)(d) and Article 21 of the Constitution",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Pedestrian_rights_in_India",
+   "quote": "Article 19(1)(d) of the [[Constitution of India]] guarantees citizens the right \"to move freely throughout the territory of India\"",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/First_Amendment_of_the_Constitution_of_India",
+   "quote": "The right of citizens of [[India]] to practice any profession or to carry on any occupation, trade or business conferred by article 19(1)(g)",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 6,
+   "was": "'The freedom to assemble peacefully and without arms is guaranteed under which Article?' with clause options 19(1)(a), 19(1)(c), 19(1)(e), 19(1)(b)",
+   "now": "same stem at Article level, options Article 19, 21, 22, 32, keyed Article 19",
+   "source": "https://en.wikipedia.org/wiki/Freedom_of_assembly",
+   "quote": "India – Article 19 of the Constitution of India",
+   "why": "no page gives the clause letter for assembly, so the clause-level question had no source; the Article-level one is stated outright"
+  },
+  {
+   "q": 19,
+   "was": "'Article 15(4) empowers the State to make special provisions for -'",
+   "now": "'Article 15 empowers the State to make special provisions for -'",
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "the State is not precluded from making special provisions for women and children or any socially and educationally backward classes of citizens",
+   "why": "the page describes the exception without the sub-clause number"
+  },
+  {
+   "q": 20,
+   "was": "'Article 16(4) permits reservation in public employment in favour of -'",
+   "now": "'Article 16 permits reservation in public employment in favour of -'",
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "It creates exceptions for the implementation of measures of affirmative action for the benefit of any backward class of citizens to ensure adequate representation in public service",
+   "why": "the page describes the exception without the sub-clause number"
+  },
+  {
+   "q": 21,
+   "was": "'Which case expanded the scope of Article 21 to include the right to a clean environment and livelihood?'",
+   "now": "'Which case expanded the scope of Article 21 to include the right to pollution-free water?'",
+   "source": "https://en.wikipedia.org/wiki/Human_right_to_water_and_sanitation",
+   "quote": "Also notable is the case of Subhash Kumar v. State of Bihar ... The courts found that the right to life, as protected by Article 21 of the Constitution of India, included the right to enjoy pollution-free water.",
+   "why": "the source states pollution-free water, not a clean environment and livelihood"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}

@@ -1,0 +1,188 @@
+{
+ "batch": 333,
+ "file": "data/mock-test/gk/polity/set-9.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Federalism, local government and elections. No wrong key. Two stems were wrong in shape. Q1 asked how many subjects the Union List has when the pages disagree on the current count (99 on the Seventh Schedule page, 100 on Federalism in India) and agree only on 'originally 97', so the stem now asks for the original figure. Q23 said a tax is 'assigned' to the States, which is the Article 269 category; income tax is levied by the Union and shared through the Finance Commission, so the stem now says 'shared'.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "The first article of the Constitution declares that India is a \"Union of States\"",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Seventh_Schedule_to_the_Constitution_of_India",
+   "quote": "The Union list enumerates a total of 97 subjects",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Seventh_Schedule_to_the_Constitution_of_India",
+   "quote": "It embodies three lists; namely, the [[Union List]], the [[State List]], and the [[Concurrent List]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Concurrent_List",
+   "quote": "[[Education in India|Education]], including [[technical education]], [[medical education]] and universities",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Governor_%28India%29",
+   "quote": "The President of India appoints the governor of each State.",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Seventy-third_Amendment_of_the_Constitution_of_India",
+   "quote": "granted constitutional status to the [[Panchayati raj in India|Panchayati Raj institutions]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Seventy-fourth_Amendment_of_the_Constitution_of_India",
+   "quote": "mandated the setting up and devolution of powers to [[Municipal governance in India|Urban Local Bodies]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Panchayati_raj_in_India",
+   "quote": "29 subjects listed in the [[Constitution of India#Schedules|Eleventh Schedule]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Sixty-first_Amendment_of_the_Constitution_of_India",
+   "quote": "lowered the [[voting age]] of elections to the [[Lok Sabha]] and to the [[Vidhan Sabha|Legislative Assemblies]] of States from 21 years to 18 years",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "is a [[constitutional body]] empowered to conduct free and fair elections in India",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Chief_Election_Commissioner_of_India",
+   "quote": "appointer       = [[President of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "It operates under the powers granted by [[Part XV of the Constitution of India|Article 324]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "* Concept of single citizenship",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Finance_Commission",
+   "quote": "are commissions periodically constituted by the [[President of India]] under ''Article 280''",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Finance_Commission",
+   "quote": "'''Article 280 of the Indian Constitution defines the scope of the commission:'''",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/President%27s_rule",
+   "quote": "Under article 356 of the [[Constitution of India|Constitution]], if a [[State governments of India|state government]] is unable to function according to Constitutional provisions, the Union government can take direct control of the state machinery.",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "The constitution is considered [[Federalism|federal]] in nature, and [[Unitary state|unitary]] in spirit.",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/1951%E2%80%9352_Indian_general_election",
+   "quote": "General elections were held in [[India]] between 25 October 1951 and 21 February 1952",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "formed          = {{Start date and age|1950|01|25|df=yes}}",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Panchayati_raj_in_India",
+   "quote": "Rajasthan was the first state to implement it.",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "any powers not on any of the three lists are reserved for the Union government and not for the states",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Zonal_Councils_of_India",
+   "quote": "These were set up by Part-III of the [[States Reorganisation Act]], 1956.",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Governor_%28India%29",
+   "quote": "A governor shall stay appointed during the pleasure of the President.",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Income_tax_in_India",
+   "quote": "governed by Entry 82 of the [[Union List]] of the [[Seventh Schedule to the Constitution of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Federalism_in_India",
+   "quote": "There are two or more levels (tiers) of government.",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 1,
+   "was": "'How many subjects are listed in the Union List?', keyed 97 with '(now 100)' in the explanation",
+   "now": "'How many subjects were originally listed in the Union List?', still keyed 97, explanation gives 97 / 66 / 47",
+   "source": "https://en.wikipedia.org/wiki/Seventh_Schedule_to_the_Constitution_of_India",
+   "quote": "The Union list enumerates a total of 97 subjects over which the power of the Union parliament extends.",
+   "why": "the same page's Union List section says 'a list of 99 (originally 97)', and Federalism in India says '100 items (earlier 97)'; only the original figure is common to all three sentences"
+  },
+  {
+   "q": 23,
+   "was": "'Which of the following taxes is levied and collected by the Union but assigned to the States?'",
+   "now": "'...but shared with the States?'",
+   "source": "https://en.wikipedia.org/wiki/Income_tax_in_India",
+   "quote": "Income tax in India is governed by Entry 82 of the Union List of the Seventh Schedule to the Constitution of India",
+   "why": "income tax is a shareable central tax distributed through the Finance Commission, not a tax assigned to the States under Article 269"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "batch": 338,
+ "file": "data/mock-test/gk/polity/set-14.json",
+ "subject": "Political Science - Parliament: Procedures & Articles",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 6,
+  "wrong_figure": 0,
+  "structural": 7,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 7,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 7,
+  "total_corrections": 7,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Parliament procedures and Articles, strict pass over all 25. Eighteen held outright, each on a page that names the Article: 71(1) for presidential election disputes, 54 and 55, 72 and 161 for pardons, 87(1) for the annual address, 108 for a joint sitting, 110 for the money bill definition, 112 for the Annual Financial Statement, 352 and 360 for the two emergencies, 94 for removing the Speaker, 100 for quorum, 266(2) for the Public Account, 267(1) for the Contingency Fund, and the Tenth Schedule for defection. Seven needed work. Six asked for something no page carries: the Article 86 right to address either House, Article 109, Article 114, the fourteen-day notice for a removal resolution, the Article 78 duty to furnish information, and the Indian adjournment motion. Each was re-anchored to a quoted fact: Article 74 for the Council of Ministers, Article 75 for appointing the Prime Minister, Article 368 for amendment, the fourteen-day money bill rule, the fifty-member threshold for a no-confidence motion, and Article 78's communication channel. The seventh was a stem and key that did not belong together: Q22 quoted the Article 114(3) withdrawal rule while keying Article 266, so it now asks the Public Account clause of 266, which the Public Account page quotes.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 5,
+   "type": "unsourced_claim",
+   "detail": "no page states the Article 78 duty to furnish information; stem now uses the communication channel."
+  },
+  {
+   "q": 7,
+   "type": "unsourced_claim",
+   "detail": "Article 86 right to address either House is on no page; retargeted to Article 74."
+  },
+  {
+   "q": 9,
+   "type": "unsourced_claim",
+   "detail": "Article 109 is on no page; retargeted to Article 75."
+  },
+  {
+   "q": 12,
+   "type": "unsourced_claim",
+   "detail": "Article 114 is on no page; retargeted to Article 368."
+  },
+  {
+   "q": 16,
+   "type": "unsourced_claim",
+   "detail": "the fourteen-day notice under Article 94 is on no page; retargeted to the money bill rule."
+  },
+  {
+   "q": 20,
+   "type": "unsourced_claim",
+   "detail": "the Indian adjournment motion is on no page; retargeted to the fifty-member threshold."
+  },
+  {
+   "q": 22,
+   "type": "wrong_key",
+   "detail": "stem quoted Article 114(3) while keying Article 266; stem moved to the Public Account clause of 266."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   22
+  ],
+  "unsourced": [
+   5,
+   7,
+   9,
+   12,
+   16,
+   20
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   5,
+   7,
+   9,
+   12,
+   16,
+   20,
+   22
+  ],
+  "option_text": [
+   7,
+   9,
+   12,
+   20
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=6 C=6 D=7",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 338,
+  "picked": [
+   3,
+   8,
+   13,
+   14,
+   15
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 16,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-14.json",
+  "audit/ledger-polity-set-14.json",
+  "audit/report-batch-338.md"
+ ]
+}

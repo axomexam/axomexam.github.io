@@ -1,0 +1,109 @@
+{
+ "batch": 345,
+ "file": "data/mock-test/gk/indian-history/set-2.json",
+ "subject": "Indian History - Mixed Practice Set 2",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 1,
+  "duplicate_fact": 0,
+  "defects_total": 4,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 4,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Mixed Indian history, strict pass over all 25. Twenty-one held: Ryotwari under Munro, the Third Buddhist Council at Pataliputra under Ashoka, Pratishthana as the Satavahana capital, Mahavira's nirvana at Pavapuri, Lakshmibai as queen consort of Jhansi, the mansabdari under Akbar, Robert Bruce and the tea plant in 1823, Vasco da Gama at Kozhikode in 1498, Bahadur Shah Zafar declared Emperor of Hindustan at Delhi, Todar Mal's zabt and dahsala, the Milinda Panha dialogue with Menander, the Great Bath at Mohenjo-daro, Kautilya as compiler of the Arthashastra, Ramsay MacDonald's Communal Award of 1932, Bonnerjee as first Congress president, Gautamiputra counter-striking Nahapana's coins, the Ali brothers, Mahapadma as first Nanda, the Non-cooperation movement of 1920, Samudragupta's Allahabad pillar inscription by Harishena, and Thomas Roe at Jahangir's court. Four defects. Q0 was a NOT stem, now positive. Q5 said built where the page says rebuilt in brick by Pramatta Singha. Q7 said constructed where the page says repaired and widened. Q20 asked what preceded the pact, which the page does not state; it now asks what the pact preceded.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "structural",
+   "detail": "NOT stem barred by rule E; now asks which metal came into wide use after 1200 BCE."
+  },
+  {
+   "q": 5,
+   "type": "unsourced_claim",
+   "detail": "Rang Ghar was first built by Rudra Singha in bamboo and wood; Pramatta Singha rebuilt it in brick."
+  },
+  {
+   "q": 7,
+   "type": "over_claim",
+   "detail": "Sher Shah repaired and widened the older royal road; he did not construct it."
+  },
+  {
+   "q": 20,
+   "type": "unsourced_claim",
+   "detail": "the page does not say which movement preceded the pact; it says which conference followed it."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   5,
+   7,
+   20
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   0,
+   5,
+   7,
+   20
+  ],
+  "option_text": [
+   20
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 345,
+  "picked": [
+   0,
+   5,
+   9,
+   13,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 25,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-2.json",
+  "audit/ledger-indian-history-set-2.json",
+  "audit/report-batch-345.md"
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "batch": 341,
+ "file": "data/mock-test/gk/polity/set-17.json",
+ "subject": "Political Science - Federalism & Centre-State Relations",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 5,
+  "wrong_figure": 0,
+  "structural": 9,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 10,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 9,
+  "total_corrections": 10,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Federalism and Centre-State relations, strict pass over all 25. Sixteen held on pages that state the Article by number: Article 1 for the Union of States, Article 2 and Article 3 for new States, Article 248 for residuary powers, Article 254 for repugnancy, Article 256 for compliance with Union laws, Article 262 and Article 263 for water disputes and the Inter-State Council, Article 280 for the Finance Commission, Article 156 and Article 201 from the Governor page, Article 239 for Union Territories, and the Seventh Schedule for the three lists. Ten needed work. The worst was Q8: its keyed option attached the President's assent to the Union law, which reverses Article 254(2), so no option stated the rule and the option was rewritten. Q5, Q6 and Q7 gave the original list counts while Q5 asked for the present figure, so all three stems now say originally. Five Articles were on no page at all: the territory clause of Article 1, 257, 279A, 258A and 261. Those questions moved to Articles 73, 356, 162, 131 and 355, each stated by number on a page. Q19 had also offered Article 258A twice, which the crosscheck caught.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 1,
+   "type": "unsourced_claim",
+   "detail": "Article 1 territory clause on no page; moved to Article 73."
+  },
+  {
+   "q": 5,
+   "type": "unsourced_claim",
+   "detail": "stem asked the present count, key gave the original 97; stem now says originally."
+  },
+  {
+   "q": 6,
+   "type": "unsourced_claim",
+   "detail": "stem unqualified while page gives 61 at present and 66 originally; stem now says originally."
+  },
+  {
+   "q": 7,
+   "type": "unsourced_claim",
+   "detail": "stem unqualified while the present Concurrent List is longer; stem now says originally."
+  },
+  {
+   "q": 8,
+   "type": "wrong_key",
+   "detail": "keyed option attached the President's assent to the Union law; the assent belongs to the State law under Article 254(2)."
+  },
+  {
+   "q": 11,
+   "type": "unsourced_claim",
+   "detail": "Article 257 on no page; moved to Article 356."
+  },
+  {
+   "q": 18,
+   "type": "unsourced_claim",
+   "detail": "Article 279A on no page; moved to Article 162."
+  },
+  {
+   "q": 19,
+   "type": "unsourced_claim",
+   "detail": "Article 258A on no page and offered twice; moved to Article 131."
+  },
+  {
+   "q": 20,
+   "type": "unsourced_claim",
+   "detail": "Article 261 on no page; moved to Article 355."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   8
+  ],
+  "unsourced": [
+   1,
+   5,
+   6,
+   7,
+   11,
+   18,
+   19,
+   20
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   1,
+   5,
+   6,
+   7,
+   11,
+   18,
+   19,
+   20
+  ],
+  "option_text": [
+   1,
+   5,
+   6,
+   7,
+   8,
+   11,
+   18,
+   19,
+   20
+  ]
+ },
+ "language": {
+  "q": [
+   8
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=6 C=7 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 341,
+  "picked": [
+   1,
+   4,
+   9,
+   17,
+   18
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 12,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-17.json",
+  "audit/ledger-polity-set-17.json",
+  "audit/report-batch-341.md"
+ ]
+}

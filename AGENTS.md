@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 330 (batches 1 to 330) |
+| Audited with a ledger | 352 (batches 1 to 352) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 22 GK files, 550 questions |
-| Questions scanned | 12,916 |
-| Wrong answers fixed | 681, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,281 |
-| Explanations improved | 10,773 |
+| Left | 0 GK files, 0 questions — GK bank fully audited |
+| Questions scanned | 13,466 |
+| Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,370 |
+| Explanations improved | 11,323 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-7.json` |
+| Next file, alphabetically | none — all GK files have ledgers |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7121,6 +7121,262 @@ All touched files re-passed the gate, crosscheck, no-removal and positions. Repo
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
 
+### Batch 352, the last GK file and the cleanest
+
+Set-9 (Gandhian era) had no wrong keys, no unsourced claim and no stem needing a change: 25 questions, 25
+verified quotes, zero defects. Only positions needed work, 24 keys at A and one at B, rebalanced interleaved to
+A7 B6 C6 D6. This closes the indian-history series (set-1 to set-9, 225 questions) and the whole GK bank.
+
+### Batch 351, the same wrong stem in two sets
+
+Set-8 Q7 said Wellesley introduced the Subsidiary Alliance, the identical defect fixed at set-5 Q13 in batch 348.
+Both stems now say the policy reached its most systematic form under him. Q14 called Bahadur Shah Zafar the
+symbolic leader of the revolt, where the page says the rebel forces declared him Emperor of India. All 25 keys
+sat at A for the third file running; interleaved ABCD rebalance again.
+
+Lesson: a defect found in one set can sit in another. When a stem is fixed, grep the other sets for it.
+
+### Batch 350, an epithet the page does not carry
+
+Q14 keyed Aurangzeb as "Zinda Pir", a name the exam guides use but the Aurangzeb page never mentions. The page
+does state that the empire reached its greatest extent under him, so the stem now asks that. Set-7 had all 25
+keys at A for the second file running, so the same interleaved ABCD rebalance applied.
+
+Lesson: epithets are the least documented facts in this bank. If a nickname is not on the page, ask the
+superlative the page does state.
+
+### Batch 349, every key on A and a run-length trap in the rebalance
+
+Set-6 had all 25 answers at index 0. Filling A then B then C then D produced a run of seven A answers and the
+position check failed on run length, not on share. The fix is to lay the keys out interleaved, ABCD repeated,
+which gives A7 B6 C6 D6 with no run longer than one.
+
+Two stems also changed: Q3 was a NOT stem (rule E), now asking which metal came into wide use after 1200 BCE,
+and Q4 claimed a world-first in cotton where the Cotton page says only that it was domesticated near the Indus
+Valley before 6000 BC.
+
+Lesson: rebalance in ABCD order, never in blocks. MAX_RUN is 5.
+
+### Batch 348, exam phrasing against page phrasing, eight times over
+
+No wrong keys, but eight questions in set-5 carried a detail their page does not. Prayag became the Moksha
+assembly (Q0); "only martyr" went (Q6); "discovered Harappa" became "began the first large-scale excavation"
+(Q7); Mohenjo-daro's 1922 became Banerji's 1919-20 visit (Q10); the Mahayana-Hinayana split left the fourth
+council (Q12); "introduced the Subsidiary Alliance" became "reached its most systematic form" (Q13); the 1874
+"chief commissionership" became the North-East Frontier province (Q15). Q19 had a distractor that was the same
+battle under another name, Bannihatti for Talikota, so that option became Seringapatam.
+
+Lesson: a distractor can be the right answer under a second name. Check aliases, not just spellings.
+
+### Batch 347, Har Dayal led the Ghadar Party but did not found it
+
+Q8 keyed Lala Har Dayal as founder of the Ghadar Party. The Ghadar movement page never names a founder; it lists
+Har Dayal among key participants and says he led the student outreach. The Sohan Singh Bhakna page calls Bhakna
+"the founding president of the Ghadar Party". No option was Bhakna, so Madan Lal Dhingra's option text became
+Sohan Singh Bhakna and the key moved. Har Dayal stays as a distractor. Everything else held, including the
+Navaratnas of Chandragupta II and Kalidasa's Shakuntala.
+
+Lesson: "founded by" is a strong verb. Check for the exact word before keying a founder.
+
+### Batch 346, Belgaum not Poona
+
+Q20 put Tilak's first Home Rule League at Poona, but the page says "at the Bombay provincial congress at
+Belgaum in April 1916", and the stem now says Belgaum. Two more stems carried a detail their page does not: Q10
+said Xuanzang visited Pragjyotishpura where the page says he visited Bhaskaravarman's court, and Q14 said
+Kanaklata Barua was hoisting the flag where the page says she was leading a procession bearing it. No wrong
+keys; positions moved from A8 B8 C4 D5 to A7 B6 C6 D6.
+
+Lesson: place names in stems are as fragile as dates. The page's own phrase is the safe one.
+
+### Batch 345, polity closed and the built-versus-rebuilt trap returned
+
+polity/set-20 was the last polity file, so batch 345 opened indian-history with set-2. No wrong key, four
+defects. Q0 carried a NOT stem, which rule E bars, and now asks which metal came into wide use after 1200 BCE.
+Q5 said Pramatta Singha "built" the Rang Ghar, but the page says Rudra Singha first built it in bamboo and wood
+and Pramatta Singha rebuilt it in brick - and Rudra Singha is an option, so two answers were defensible. Q7 said
+Sher Shah "constructed" the Grand Trunk Road, where the page says he repaired the older Mauryan road and widened
+it. Q20 asked which movement preceded the Gandhi-Irwin Pact, which the page never says; it now asks which
+conference the pact preceded.
+
+Lesson: the verb matters as much as the name. Built, rebuilt, repaired and constructed are different claims.
+
+### Batch 344, the influence table is longer than the exam list
+
+Every "borrowed from" question in set-20 sits on the Influence of other constitutions table on the Constitution
+of India page, and the rows carry more items than the standard lists: the UK row includes rule of law, single
+citizenship and the bicameral legislature; the US row includes the preamble and the Vice-President's office. The
+table is also narrower than the guides in places. It attributes emergency provisions to Weimar only as
+"suspension of fundamental rights during emergency", so Q6's broader claim had no source and now asks the
+Vice-President's office. "Doctrine of pleasure" is on no page at all. Two questions counted Constituent Assembly
+sessions and sitting days, which no page gives, so they now ask the adoption and commencement dates.
+
+Lesson: read the table row by row before trusting the standard answer; it both adds and withholds.
+
+### Batch 343, judicial review came back with the 43rd, not the 44th
+
+Q5 keyed the 44th Amendment for restoring the judicial review the 42nd had curtailed. The 44th page never
+mentions judicial review. The 43rd page does: "The 43rd Amendment repealed six articles - 31D, 32A, 131A, 144A,
+226A and 228A - that had been inserted into the Constitution by the 42nd Amendment." Those are the ouster
+clauses, and repealing them is the restoration, so the key is the 43rd. Q4 also asked the amendment count up to
+2024 and keyed 106, but the 106th is dated 16 April 2026 and the 107th 1 December 2026, so the stem now says
+2026 and keys 107.
+
+Lesson: the amendment that undoes a restriction is often not the famous one. Check the ouster articles, not the
+headline.
+
+### Batch 342, 1989 or 1993 for the Election Commission
+
+The Election Commission page dates the first multi-member commission to the 1989 Act, notes the reversion to a
+single member on 1 January 1990, and calls 1 October 1993 the restoration. Q4 asked "was made a multi-member
+body in which year" and keyed 1993, which is the restoration; the stem now says "first made" and keys 1989. Q17
+was a negative stem, which crosscheck rule E rejects outright, and now asks what set NITI Aayog up. Three more
+questions described their facts loosely against their pages: the CEC removal route is impeachment by two-thirds
+of both Houses, the 1982 EVM trial was a by-election in Paravur, and the Delimitation Commission question now
+asks who chairs it.
+
+Lesson: when a body has two dates for one attribute, the stem must say which one it wants.
+
+### Batch 341, the assent belongs to the State law
+
+Q8 keyed "The Union law, if it was reserved for and received the President's assent". Article 254(2) attaches
+the reservation and assent to the State law, so the keyed option said the opposite of the rule and no option
+was true. It now reads "The Union law, unless the State law was reserved for and has received the President's
+assent". Q5 also asked for the present Union List count and keyed 97, the original figure, while the page gives
+99 at present and 97 originally; Q5, Q6 and Q7 now all say originally. Five Articles were on no page - the
+territory clause of 1, 257, 279A, 258A and 261 - and moved to 73, 356, 162, 131 and 355. Q19 had offered 258A
+twice.
+
+Lesson: when an option carries a condition, check which noun the condition modifies.
+
+### Batch 340, the footnote points at the neighbouring clause
+
+Q10 asked which Article lets a Governor reserve Bills for the President and keyed 200. The Governor page
+footnotes that exact sentence to Article 201, which is the President's side of the transaction, while the row
+it titles is "Article 200 - Assent to Bills". The stem moved to assent. Four more Articles were simply absent -
+155, 154, 243-I, 243-K - and 171(5) is never given clause by clause, so those questions ask the fact or the
+body instead of the number. Q2 had cited Article 164 for collective responsibility; the page cites 164 for
+other provisions as to Ministers, and the Government of Odisha page carries the responsibility sentence.
+
+Lesson: read what a footnote is attached to. A citation beside a sentence can name the clause that answers it,
+not the clause that empowers it.
+
+### Batch 339, the encyclopaedia groups 132, 133 and 134 together
+
+The Supreme Court of India page lists appellate jurisdiction as "Articles 132, 133 and 134" in one row and
+never separates them, so no question that asks which of the three covers constitutional appeals, and no
+question that asks which covers criminal appeals, can be settled from Wikipedia. The same wall stood in front
+of Articles 222, 127, 128, 224, 228 and 216. Eight questions moved to Articles the pages do name - 131, 141,
+124, 138, 145, 226, 227 and 214. The ninth defect was an option that said salaries are charged on the
+Consolidated Fund, where the Judicial independence page says fixed service conditions.
+
+Lesson: a wikitable row that bundles several Articles into one description sources none of them separately.
+
+### Batch 338, Article 114(3) sitting under an Article 266 key
+
+Q22 asked which Article says no money shall be withdrawn from the Consolidated Fund except under
+appropriation made by law, and keyed Article 266. That sentence is Article 114(3); 266(3) says
+"appropriated except in accordance with law". Neither clause is quoted anywhere on Wikipedia, so the question
+now asks the Public Account clause of 266, which the Public Account page quotes outright. Six more questions
+asked for things no page carries - the Article 86 right to address either House, Article 109, Article 114,
+the fourteen-day notice to remove the Speaker, the Article 78 duty to furnish information, and the Indian
+adjournment motion - and each was re-anchored to a quoted neighbour: Article 74, Article 75, Article 368, the
+fourteen-day money bill rule, Article 78's communication channel, and the fifty-member no-confidence
+threshold.
+
+Lesson: when a stem and its key come from neighbouring clauses (114 and 266, 15 and 16), read which clause the
+words actually belong to before trusting the key.
+
+### Batch 337, the taxonomies Wikipedia never wrote
+
+Eleven defects, no wrong key. Four questions keyed the sub-clauses 39(b), 39(c), 39(e) and 39(f); neither
+Part IV page carries a single one of those letters, both describing Article 39 whole. Three more keyed the
+textbook socialistic / Gandhian / liberal-intellectual split, which is absent too - the page's own scheme is
+six-part (Economic and Socialistic, Political and Administrative, Justice and Legal, Environmental,
+Protection of Monuments, Peace and Security). All seven now ask for the Article. Q18 had Minerva Mills
+backwards: that case struck down the provision giving the Directive Principles precedence. Q19 said
+Kesavananda declared the Directive Principles part of the basic structure; no page says so, and the stem now
+asks for the doctrine. Q20 gave Article 31C to the 42nd Amendment when the 25th inserted it.
+
+Lesson: the classification schemes in coaching books are often not the ones Wikipedia uses. When a taxonomy
+is missing, ask for the Article, not the label.
+
+### Batch 336, five clause letters exist and the sixth does not
+
+Q6 asked which clause of Article 19 covers assembly. Five of the letters are on Wikipedia: 19(1)(a) on
+Human rights in India, 19(1)(c) on Labour laws in India, 19(1)(d) on Pedestrian rights in India, 19(1)(e) on
+Mohammad Salimullah, 19(1)(g) on First Amendment. The letter for assembly, 19(1)(b), is on no page at all -
+Freedom of assembly stops at "India - Article 19". The question therefore dropped a level and its options
+became Articles. Q19 and Q20 carried 15(4) and 16(4), numbers the Fundamental rights page never writes, so
+the stems now name the Article. Q21 said Subhash Kumar read a clean environment into Article 21; the only
+page on the case says pollution-free water, so the stem says that.
+
+Lesson: clause-level questions need clause-level sources. If the letter is missing, lower the question to
+the Article rather than keeping a number no page backs.
+
+### Batch 335, a page that counts its own committees two ways
+
+Two wrong keys. Q23 asked how many major committees the Constituent Assembly had and keyed Thirteen, the
+textbook figure. The page's summary sentence says otherwise: "The Constituent Assembly appointed a total of
+22 committees ... Out of these, Eight were major committees". Its list below then names thirteen. Both 8 and
+13 were options, so the stem now names the summary sentence and the key is Eight, with the thirteen-item list
+explained. Q20 keyed H. V. R. Iengar as Secretary to the Assembly, a fact absent from Wikipedia - his page is
+about the RBI - so the question now asks for the constitutional adviser, B. N. Rau, which the page states.
+
+Lesson: when a page contradicts itself, quote the sentence you key and explain the other one. And a wrong
+key is not always a false fact; sometimes the fact is true and unsourced, which still fails the rule.
+
+### Batch 334, the textbook line Wikipedia will not confirm
+
+Q5 said M. N. Roy first proposed a Constituent Assembly for India in 1934. True, in every coaching book, and
+absent from Wikipedia: the Roy page only records that he urged capture of power by a Constituent Assembly in
+a 1936 speech, and the Constituent Assembly page never names him. The stem now asks the Roy fact the page
+does carry - founder of the Mexican Communist Party and of the CPI Tashkent group - with the same answer and
+the same options. Q6's explanation credited the First Amendment with the Ninth Schedule, which only the
+Judicial review in India page says, so the explanation cites that instead. Q13's explanation dated the GST
+amendment to 2016; the page titles the Act 2017.
+
+Lesson: a famous textbook sentence can still be unsourced. Before writing a stem around a claim, grep the
+page for the claim itself, not just for the person.
+
+### Batch 333, "assigned" is not "shared"
+
+No wrong key, but two stems named the wrong thing. Q1 asked how many subjects the Union List holds while
+three sentences give three answers - 97 in the Seventh Schedule lead, "99 (originally 97)" in its Union
+List section, "100 items (earlier 97)" on Federalism in India - and the options carried both 97 and 100.
+The stem now asks for the original figure. Q23 said a tax is "levied and collected by the Union but
+assigned to the States", which is the Article 269 category; income tax is a shareable central tax divided
+by the Finance Commission, so the stem now says "shared".
+
+Lesson: in tax and list questions, the verb is the fact. "Assigned", "shared", "levied", "collected" each
+point at a different article, and swapping one for another changes the answer.
+
+### Batch 332, two maxima on one page
+
+Q2 asked for the Rajya Sabha's "maximum strength" while the page prints both 250 (total allowed capacity
+under Article 80) and 245 (current seating capacity after the Jammu and Kashmir Reorganisation Act). The
+key 250 was defensible, but the stem was not: it now names Article 80. Q14 had certiorari described with
+prohibition's wording - "transfer a case to a higher court" is what the Writ page says about prohibition,
+while certiorari sends the record up for review - so the stem now uses the certiorari sentence. Q10's
+explanation said "in consultation with the Chief Justice" where the page describes the collegium.
+
+Lesson: when a page carries two numbers for the same-sounding quantity, the stem must name the clause
+(Article 80 here), otherwise the question is a coin toss between two sourced answers.
+
+### Batch 331, a ceiling that dropped by two seats
+
+Q21 keyed 552 as the Lok Sabha's maximum, the old sum of 530 state seats, 20 union territory seats and 2
+nominated Anglo-Indians. The 104th Amendment ended the nominated seats in January 2020 and the Lok Sabha
+page gives the ceiling as 550, which was already an option, so the key moved there and the stem says "at
+present". Four explanations lost article numbers no page carries: 54 for the presidential election, 65
+for the vice president acting as president, 155 for the governor's appointment, and the President's
+recommendation for a money bill, which the Money bill page attributes to Bangladesh. Lesson: when a
+number is an arithmetic sum of parts, check whether one of the parts still exists.
+
+This batch also changed the tooling: `audit/crosscheck.py` rule E now reads lower-case negation inside
+an exclusion frame (`which ... is not`, `and not`) through NEG_LOWER. The narrow shape is deliberate - a
+blanket case-insensitive match flags honest stems like "Which writ directs a lower court not to proceed"
+and "whether a Bill is a Money Bill or not". No audited file regressed.
+
 ### Push of batches 310 to 330 (17 December 2026) - merged after a credential detour
 
 The first attempt was blocked: the remote URL carried no token and the credential helper supplied the
@@ -7134,6 +7390,23 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Push attempt for batches 331 to 352 - BLOCKED on credentials (17 December 2026)
+
+Batches 331 to 352 are committed on `main` and on the branch `audit/batches-331-352`, 22 files, 550
+questions, 23 commits since `68b8040`. The gate sweep is in `audit/report-push-331-352.md`: 22/22 PASS on
+gate, crosscheck, positions and coverage, after one pre-push fix (polity set-13 Q16 negative stem).
+
+The push failed with the same 403 as batches 310 to 330:
+
+    remote: Permission to axomexam/axomexam.github.io.git denied to ARATI1880.
+
+The remote URL no longer embeds a PAT, so git uses the credential helper, which supplies `GITHUB_TOKEN` of
+ARATI1880 - an account with `push: false` on this repo. `OH_GIT_CREDENTIAL_ACCESS_TOKEN_GITHUB` returns 401
+Bad credentials. Nothing merged, counter not marked pushed.
+
+Next session: get a PAT with write access for `axomexam`, push with the token in the push URL only (never in
+`.git/config`), and run the push procedure from `git push -u origin audit/batches-331-352`.
 
 ### Push attempt for batches 310 to 330 - BLOCKED on credentials (17 December 2026)
 

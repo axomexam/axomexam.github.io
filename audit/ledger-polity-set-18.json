@@ -1,0 +1,128 @@
+{
+ "batch": 342,
+ "file": "data/mock-test/gk/polity/set-18.json",
+ "subject": "Political Science - Elections & Constitutional Bodies",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 4,
+  "wrong_figure": 0,
+  "structural": 6,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 6,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 6,
+  "total_corrections": 6,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Elections and constitutional bodies, strict pass over all 25. Nineteen held: Article 315 for the UPSC, Article 148 for the CAG, Article 76 for the Attorney General, every fifth year for the Finance Commission, the 61st Amendment for the voting age, six-year Rajya Sabha terms with a third retiring every two years, the Model Code of Conduct as an ECI guideline, the 1982 Paravur EVM trial, VVPAT verifiability, 25 January for National Voters' Day, Mavlankar as first Speaker, Articles 330 and 332 from the 107th Amendment page, NHRC as a statutory body, Sukumar Sen as first CEC, Articles 56(1)(c) and 62 for the presidential term and the six-month vacancy, the ECI's election remit, the State Election Commission, and NOTA in 2013. Six needed work. Q4 keyed 1993 for when the commission was made multi-member, but the page dates the first multi-member body to the 1989 Act and calls 1993 the restoration. Q5 used the judge-removal analogy where the page describes impeachment by two-thirds of both Houses. Q17 was a negative stem, which the crosscheck bars, and now asks what set NITI Aayog up. Q8, Q10 and Q16 described their facts loosely: the bypoll definition, the Paravur by-election, and the Commission's chair.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 4,
+   "type": "wrong_key",
+   "detail": "keyed 1993 for when the commission was made multi-member; 1989 is the first, 1993 the restoration."
+  },
+  {
+   "q": 5,
+   "type": "over_claim",
+   "detail": "judge-removal analogy replaced by the impeachment route the page gives."
+  },
+  {
+   "q": 8,
+   "type": "unsourced_claim",
+   "detail": "Parliament-or-State-Legislature scope on no page; question now asks the bypoll definition."
+  },
+  {
+   "q": 10,
+   "type": "unsourced_claim",
+   "detail": "option said Assembly election; the page says by-election in Paravur."
+  },
+  {
+   "q": 16,
+   "type": "unsourced_claim",
+   "detail": "no page says the President constitutes the Commission; question now asks its chair."
+  },
+  {
+   "q": 17,
+   "type": "structural",
+   "detail": "negative stem, barred by crosscheck rule E; now asks what set NITI Aayog up."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   4
+  ],
+  "unsourced": [
+   5,
+   8,
+   10,
+   16,
+   17
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   4,
+   8,
+   16,
+   17
+  ],
+  "option_text": [
+   4,
+   5,
+   8,
+   10,
+   16,
+   17
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=6 C=6 D=7",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 342,
+  "picked": [
+   2,
+   3,
+   6,
+   15,
+   18
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 20,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-18.json",
+  "audit/ledger-polity-set-18.json",
+  "audit/report-batch-342.md"
+ ]
+}

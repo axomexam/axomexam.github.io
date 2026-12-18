@@ -1,0 +1,77 @@
+{
+ "batch": 352,
+ "file": "data/mock-test/gk/indian-history/set-9.json",
+ "subject": "Indian History - Gandhian Era & Freedom Struggle (Set 9)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Gandhian era and the freedom struggle, strict pass over all 25. No defects of fact or wording. Every question matched its page: Gandhi's return in 1915, Champaran as the first civil resistance movement, the non-cooperation launch on 4 September 1920 and its end after Chauri Chaura, the Salt March of 12 March to 6 April 1930, the 1931 Gandhi-Irwin Pact, the first Round Table Conference at the House of Lords in London, the Poona Pact between Gandhi and Ambedkar, the Government of India Act 1935, the Cripps Mission of March 1942, Do or Die, the Forward Bloc founded by Bose on 22 June 1939, the Red Fort trials, the Cabinet Mission of 24 March 1946, the commencement date of 15 August 1947, Nehru as prime minister, Rajagopalachari as the only Indian to hold the governor-generalship, Patel as the Iron Man, Tilak's birthright quote, Gokhale's Servants of India Society of 1905, Ghaffar Khan as the Frontier Gandhi, Besant as the first female Congress president in 1917, Bankim Chandra and Vande Mataram, Tagore and Jana Gana Mana, and Mountbatten as the last Viceroy. The only work was positional: 24 keys sat at A and one at B, so all 25 were redistributed to A7 B6 C6 D6.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [],
+  "option_text": []
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=24 B=1 C=0 D=0",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 352,
+  "picked": [
+   2,
+   4,
+   9,
+   21,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 25,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-9.json",
+  "audit/ledger-indian-history-set-9.json",
+  "audit/report-batch-352.md"
+ ]
+}

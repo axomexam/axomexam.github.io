@@ -1,0 +1,111 @@
+{
+ "batch": 336,
+ "file": "data/mock-test/gk/polity/set-12.json",
+ "subject": "Political Science - Fundamental Rights: Articles & Landmark Cases",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 1,
+  "duplicate_fact": 0,
+  "defects_total": 4,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 4,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Fundamental Rights articles and landmark cases. No wrong key. The problem in this file was clause-level precision. Q6 asked which clause of Article 19 covers assembly, and while the clause letters for speech, association, movement, residence and profession all sit on Wikipedia pages (Human rights in India, Labour laws in India, Pedestrian rights in India, Mohammad Salimullah, First Amendment), no page gives the letter for assembly - the Freedom of assembly page stops at 'India - Article 19'. The question therefore drops to the Article and its options became Articles. Q19 and Q20 named 15(4) and 16(4), and the Fundamental rights page describes both exceptions without ever numbering the sub-clause, so the stems now name the Article and the answers stand unchanged. Q21 said Subhash Kumar read a clean environment and livelihood into Article 21, but the only page covering the case, Human right to water and sanitation, says pollution-free water, so the stem matches that. Everything else held: Articles 12, 13, 14, 15, 16, 19(1)(a), 19(1)(c), 19(1)(d), 19(1)(e), 19(1)(g), 20, 20(2), 20(3), 25, 26, 27, 29 and 35, and the four cases: Maneka Gandhi 1978 on Article 21, Golaknath on 27 February 1967, Kesavananda Bharati on restricting property rights, and Gopalan on Articles 19(1)(d) and 21.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 6,
+   "type": "unsourced_claim",
+   "detail": "clause letter for assembly is not on Wikipedia; question dropped to Article level."
+  },
+  {
+   "q": 19,
+   "type": "unsourced_claim",
+   "detail": "15(4) not numbered on the page; stem now says Article 15."
+  },
+  {
+   "q": 20,
+   "type": "unsourced_claim",
+   "detail": "16(4) not numbered on the page; stem now says Article 16."
+  },
+  {
+   "q": 21,
+   "type": "over_claim",
+   "detail": "'clean environment and livelihood' vs the source's pollution-free water."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   6,
+   19,
+   20
+  ],
+  "corrected_explanations": [
+   21
+  ]
+ },
+ "structural": {
+  "stem_reworded": [
+   6,
+   19,
+   20,
+   21
+  ],
+  "option_text": [
+   6
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=7 C=6 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 336,
+  "picked": [
+   0,
+   6,
+   17,
+   23,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 14,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-12.json",
+  "audit/ledger-polity-set-12.json",
+  "audit/report-batch-336.md"
+ ]
+}

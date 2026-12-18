@@ -1,0 +1,92 @@
+{
+ "batch": 347,
+ "file": "data/mock-test/gk/indian-history/set-4.json",
+ "subject": "Indian History - Mixed Practice Set 4",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Mixed Indian history, strict pass over all 25. Twenty-four held: Faxian under Chandragupta II, Plassey in 1757, Ashvaghosha and the Buddhacarita under Kanishka, the Indus Valley as a Bronze Age civilisation, the Taj Mahal commissioned by Shah Jahan, Bordoloi as the first Chief Minister of Assam in 1946, Megasthenes as Seleucus's ambassador, Bimbisara's capital at Rajagriha, the iron pillar under Chandragupta II, Assam ceded by the Treaty of Yandabo, Lothal's dockyard, the Permanent Settlement of 1793, the Surat Split of 1907, Chauri Chaura ending the Non-cooperation movement, the Rigveda as oldest Veda, the Quit India launch at Bombay, Daulatabad in 1327, Firoz Shah's canals and cities, Canning during 1857, the Gayatri Mantra in the Rigveda, Kunwar Singh of Bhojpur, Vijayanagara founded in 1336, Lachit at Saraighat, and Kalidasa among the Navaratnas. One wrong key. Q8 keyed Lala Har Dayal as founder of the Ghadar Party, but no page says he founded it; the founding president is Sohan Singh Bhakna, so the question now asks that and one option text was replaced.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 8,
+   "type": "wrong_key",
+   "detail": "no page calls Har Dayal the founder; Bhakna is the founding president, and the correct answer was not among the options."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   8
+  ],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   8
+  ],
+  "option_text": [
+   8
+  ]
+ },
+ "language": {
+  "q": [
+   8
+  ],
+  "detail": "Assamese stem had Assamese digits; now ASCII"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=9 B=6 C=5 D=5",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 347,
+  "picked": [
+   8,
+   11,
+   15,
+   19,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 25,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-4.json",
+  "audit/ledger-indian-history-set-4.json",
+  "audit/report-batch-347.md"
+ ]
+}

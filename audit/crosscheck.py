@@ -19,6 +19,10 @@ import re
 
 YEAR = re.compile(r'\b(1[0-9]{3}|20[0-2][0-9])\b')
 NEG = re.compile(r'\b(NOT|INCORRECT|FALSE|EXCEPT)\b')
+# Lower-case negation only counts inside an exclusion frame ("which ... is not",
+# "and not"); "whether a Bill is a Money Bill or not" and "not to proceed" are
+# ordinary phrasing and must not be flagged.
+NEG_LOWER = re.compile(r'(\b(which|who|select|choose|identify|name)\b[^?]{0,60}\b(is|are|was|were)\s+not\b)|(\band\s+not\b)', re.I)
 NEG_ANS = re.compile(r'\b(not|no|never|cannot|false|except)\b')
 STOP = {'the', 'a', 'an', 'of', 'in', 'and', 'is', 'was', 'by', 'to', 'his', 'at', 'on', 'for', 'it', 'with'}
 
@@ -79,7 +83,7 @@ def check_file(path):
         exact = [re.sub(r'\s+', ' ', o).strip() for o in en]
         if len(en) != len(set(exact)):
             out.append(('F', i, 'two options are word-for-word identical'))
-        if NEG.search(s) and not NEG_ANS.search(str(a)):
+        if (NEG.search(s) or NEG_LOWER.search(s)) and not NEG_ANS.search(str(a)):
             out.append(('E', i, f'negative stem, answer reads positive: {a}'))
     return out
 
