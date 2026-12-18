@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 357 (batches 1 to 357) |
+| Audited with a ledger | 358 (batches 1 to 358) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 125 files, 3,125 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,591 |
+| Left | 124 files, 3,100 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,616 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,387 |
-| Explanations improved | 11,448 |
+| Structural fixes (answer text did not match its option) | 3,389 |
+| Explanations improved | 11,473 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-5.json` (batch 358) |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-6.json` (batch 359) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,25 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 358, two negative stems and nothing else
+
+`computer/comp-fundamentals/set-5.json` is the first file in this bank with no wrong key and no unsourced
+fact. All 25 matched their pages first time. The defects were structural:
+
+- "Which of the following is not an input device?" and "Which of the following is not an output device?" both
+  trip crosscheck rule E. The fix is to flip the stem, not the options, when the keyed option is the only
+  member of the other class: a speaker is the only output device among Keyboard/Speaker/Mouse/Scanner, and a
+  microphone the only input device among Monitor/Microphone/Printer/Speaker. Output device page: "A speaker is
+  an output device ... The equivalent input device is a microphone." Input device page: "Examples of input
+  devices include keyboards, computer mice, scanners, cameras, joysticks, and microphones."
+- Five questions had Assamese options still in English (Office product names, SMTP). SMTP now carries its
+  expansion in Assamese too.
+- Watch stray matras when gluing English terms into Assamese sentences: "base-ten ো" was caught by the language
+  check and became "base-ten বা denary".
+
+File extensions are best sourced from each product page (Excel lists .xlsx, Word explains .docx, PowerPoint
+lists .pptx) rather than from Office Open XML alone.
 
 ### Batch 357, a desktop refresh no page mentions
 

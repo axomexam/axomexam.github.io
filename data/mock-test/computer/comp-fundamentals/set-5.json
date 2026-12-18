@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "DBMS stands for Database Management System. It is software used to store, organise and retrieve data in databases.",
-        "as": "DBMS ৰ সম্পূৰ্ণ ৰূপ Database Management System। ই এনে চফটৱেৰ যি ডেটাবেছত তথ্য সংৰক্ষণ, সংগঠন আৰু উদ্ধাৰ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "A database management system (DBMS) is the software that interacts with end users, applications and the database itself to capture and analyze the data.",
+        "as": "ডেটাবেছ মেনেজমেণ্ট চিষ্টেম (DBMS) এনে ছফ্টৱেৰ যি ব্যৱহাৰকাৰী, এপ্লিকেচন আৰু ডেটাবেছৰ সৈতে কাম কৰি তথ্য সংৰক্ষণ আৰু বিশ্লেষণ কৰে।"
       }
     },
     {
@@ -39,12 +39,12 @@
       },
       "options": [
         {
-          "en": "Database software",
-          "as": "ডেটাবেছ ছফটৱেৰ"
-        },
-        {
           "en": "Web browser",
           "as": "ৱেব ব্ৰাউজাৰ"
+        },
+        {
+          "en": "Database software",
+          "as": "ডেটাবেছ ছফটৱেৰ"
         },
         {
           "en": "Antivirus",
@@ -55,10 +55,10 @@
           "as": "ক’ম্পাইলাৰ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "MS Access is an example of database software, used to create and manage databases.",
-        "as": "MS Access ডেটাবেছ চফটৱেৰৰ উদাহৰণ, যি ডেটাবেছ সৃষ্টি আৰু পৰিচালনা কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Microsoft Access is a database management system from Microsoft that combines a relational engine with a graphical user interface.",
+        "as": "মাইক্ৰছফ্ট এক্সেছ মাইক্ৰছফ্টৰ এটা ডেটাবেছ মেনেজমেণ্ট চিষ্টেম, যি ৰিলেচনেল ইঞ্জিনৰ সৈতে গ্ৰাফিকেল ইণ্টাৰফেচ দিয়ে।"
       }
     },
     {
@@ -68,26 +68,26 @@
       },
       "options": [
         {
-          "en": "MS Excel",
-          "as": "MS Excel"
+          "en": "Notepad",
+          "as": "ন'টপেড"
         },
         {
           "en": "PowerPoint",
-          "as": "PowerPoint"
+          "as": "পাৱাৰপইণ্ট"
         },
         {
-          "en": "Notepad",
-          "as": "ন’টপেড"
+          "en": "MS Excel",
+          "as": "এম এছ এক্সেল"
         },
         {
           "en": "Paint",
           "as": "পেইণ্ট"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The file extension .xlsx is related to MS Excel workbooks.",
-        "as": ".xlsx ফাইল এক্সটেনশ্যন MS Excel ৱৰ্কবুকৰ সৈতে জড়িত।"
+        "en": "The Excel page lists .xlsx, .xlsm and .xlsb as the Excel 2007 workbook extensions, so .xlsx belongs to MS Excel.",
+        "as": "এক্সেল পৃষ্ঠাই .xlsx, .xlsm আৰু .xlsb ক Excel 2007 ৰ ৱৰ্কবুক এক্সটেনশ্যন বুলি দেখুৱায়, সেয়ে .xlsx মাইক্ৰছফ্ট এক্সেলৰ।"
       }
     },
     {
@@ -97,26 +97,26 @@
       },
       "options": [
         {
-          "en": "MS Word",
-          "as": "MS Word"
+          "en": "Photoshop",
+          "as": "ফটোশ্বপ"
         },
         {
           "en": "Excel",
-          "as": "Excel"
+          "as": "এক্সেল"
         },
         {
           "en": "Access",
-          "as": "Access"
+          "as": "এক্সেছ"
         },
         {
-          "en": "Photoshop",
-          "as": "Photoshop"
+          "en": "MS Word",
+          "as": "এম এছ ৱৰ্ড"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The file extension .docx is related to MS Word documents.",
-        "as": ".docx ফাইল এক্সটেনশ্যন MS Word নথিপত্ৰৰ সৈতে জড়িত।"
+        "en": "The .docx extension signifies the Office Open XML standard and is used by default by Word 2007 and later.",
+        "as": ".docx এক্সটেনশ্যনে Office Open XML মানক সূচায় আৰু Word 2007 ৰ পৰা ই ডিফল্ট ফাইল ফৰ্মেট হিচাপে ব্যৱহৃত হয়।"
       }
     },
     {
@@ -127,15 +127,15 @@
       "options": [
         {
           "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "as": "এম এছ পাৱাৰপইণ্ট"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এম এছ এক্সেল"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
           "en": "Paint",
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The file extension .pptx is related to MS PowerPoint presentations.",
-        "as": ".pptx ফাইল এক্সটেনশ্যন MS PowerPoint উপস্থাপনৰ সৈতে জড়িত।"
+        "en": "The PowerPoint page lists .pptx and .ppt as its presentation file extensions, so .pptx belongs to MS PowerPoint.",
+        "as": "পাৱাৰপইণ্ট পৃষ্ঠাই .pptx আৰু .ppt ক ইয়াৰ প্ৰজেন্টেশ্যন এক্সটেনশ্যন বুলি দেখুৱায়, সেয়ে .pptx মাইক্ৰছফ্ট পাৱাৰপইণ্টৰ।"
       }
     },
     {
@@ -155,12 +155,12 @@
       },
       "options": [
         {
-          "en": "0 and 1",
-          "as": "0 আৰু 1"
-        },
-        {
           "en": "0 to 9",
           "as": "0ৰ পৰা 9"
+        },
+        {
+          "en": "0 and 1",
+          "as": "0 আৰু 1"
         },
         {
           "en": "1 to 7",
@@ -171,10 +171,10 @@
           "as": "কেৱল A ৰ পৰা F"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The binary number system uses only two digits: 0 and 1.",
-        "as": "বাইনেৰী সংখ্যা পদ্ধতিত কেৱল দুটা অংক ব্যৱহাৰ হয়: 0 আৰু 1।"
+        "en": "A binary number is expressed in the base-2 numeral system, which uses only two symbols, 0 and 1, for every value.",
+        "as": "বাইনেৰী সংখ্যা base-2 পদ্ধতিত প্ৰকাশ কৰা হয়, যি প্ৰতিটো মানৰ বাবে কেৱল 0 আৰু 1 এই দুটা চিহ্ন ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -184,26 +184,26 @@
       },
       "options": [
         {
-          "en": "10",
-          "as": "10"
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "2",
           "as": "2"
         },
         {
-          "en": "8",
-          "as": "8"
+          "en": "10",
+          "as": "10"
         },
         {
           "en": "16",
           "as": "16"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The decimal number system uses base 10, with digits 0 to 9.",
-        "as": "দশমিক সংখ্যা পদ্ধতিৰ ভিত্তি 10, অৰ্থাৎ 0 ৰ পৰা 9 লৈ অংক ব্যৱহাৰ হয়।"
+        "en": "A decimal system, also called base-ten or denary, is a numeral system that uses ten as its radix or base.",
+        "as": "দশমিক পদ্ধতি, যাক base-ten বা denary বুলিও বোলা হয়, এনে সংখ্যা পদ্ধতি যি 10 ক ভিত্তি হিচাপে ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -217,22 +217,22 @@
           "as": "2"
         },
         {
-          "en": "16",
-          "as": "16"
+          "en": "10",
+          "as": "10"
         },
         {
           "en": "8",
           "as": "8"
         },
         {
-          "en": "10",
-          "as": "10"
+          "en": "16",
+          "as": "16"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The hexadecimal number system uses base 16, with digits 0-9 and letters A-F.",
-        "as": "হেক্সাডেচিমেল সংখ্যা পদ্ধতিৰ ভিত্তি 16, য'ত 0-9 আৰু A-F বৰ্ণ ব্যৱহাৰ হয়।"
+        "en": "Hexadecimal is a positional numeral system that represents values as base 16, with digits 0 to 9 and letters A to F.",
+        "as": "ষোড়শিক পদ্ধতি এটা স্থানীয় সংখ্যা পদ্ধতি যি 16 ভিত্তিত মান প্ৰকাশ কৰে, 0 ৰ পৰা 9 আৰু A ৰ পৰা F লৈকে।"
       }
     },
     {
@@ -242,12 +242,12 @@
       },
       "options": [
         {
-          "en": "Printing maps only",
-          "as": "কেৱল মানচিত্ৰ প্ৰিণ্ট"
-        },
-        {
           "en": "Character encoding in computers",
           "as": "কম্পিউটাৰত আখৰ ক’ডিং"
+        },
+        {
+          "en": "Printing maps only",
+          "as": "কেৱল মানচিত্ৰ প্ৰিণ্ট"
         },
         {
           "en": "Cooling CPU",
@@ -258,10 +258,10 @@
           "as": "কেৱল বাৰক’ড স্কেন"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "ASCII is used for character encoding, giving a numeric code to letters, digits and symbols in computers.",
-        "as": "ASCII লিপি এনক'ডিংৰ বাবে ব্যৱহাৰ হয়, যি কম্পিউটাৰত আখৰ, অংক আৰু চিহ্নক সংখ্যাসূচক সংকেত দিয়ে।"
+        "en": "ASCII, the American Standard Code for Information Interchange, is a character encoding standard for representing text.",
+        "as": "ASCII অৰ্থাৎ American Standard Code for Information Interchange, পাঠ প্ৰকাশৰ বাবে এটা আখৰ ক'ডিং মানক।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "UPS stands for Uninterruptible Power Supply.",
-        "as": "UPS ৰ সম্পূৰ্ণ ৰূপ Uninterruptible Power Supply।"
+        "en": "An uninterruptible power supply (UPS) is an electrical apparatus that provides emergency power when the mains supply fails.",
+        "as": "আনইণ্টাৰাপ্টিবল পাৱাৰ চাপ্লাই (UPS) এটা বৈদ্যুতিক সঁজুলি যি মেইন পাৱাৰ বন্ধ হ'লে জৰুৰী শক্তি যোগায়।"
       }
     },
     {
@@ -304,28 +304,28 @@
           "as": "স্ক্ৰীনৰ আকাৰ বৃদ্ধি"
         },
         {
-          "en": "Provide backup power during outage",
-          "as": "বিদ্যুৎ বিচ্ছিন্নতাত বেকআপ পাৱাৰ দিয়া"
-        },
-        {
           "en": "Install software",
           "as": "ছফটৱেৰ ইনষ্টল"
+        },
+        {
+          "en": "Provide backup power during outage",
+          "as": "বিদ্যুৎ বিচ্ছিন্নতাত বেকআপ পাৱাৰ দিয়া"
         },
         {
           "en": "Connect to Wi-Fi only",
           "as": "কেৱল Wi-Fi সংযোগ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The main purpose of a UPS is to provide backup power during a power outage so the system does not shut down abruptly.",
-        "as": "UPS ৰ মূল উদ্দেশ্য হৈছে বিদ্যুৎ বিচ্ছেদৰ সময়ত বিকল্প শক্তি যোগাই চিষ্টেম আকস্মিকভাৱে বন্ধ হোৱাৰ পৰা ৰক্ষা কৰা।"
+        "en": "The UPS page says it provides emergency power to a load when the input power source or mains power fails.",
+        "as": "UPS পৃষ্ঠাই কয় যে ই ইনপুট পাৱাৰ বা মেইন বিদ্যুৎ বন্ধ হ'লে ল'ডলৈ জৰুৰী শক্তি যোগায়, সেয়ে চিষ্টেম হঠাতে বন্ধ নহয়।"
       }
     },
     {
       "q": {
-        "en": "Which of the following is not an input device?",
-        "as": "তলৰ কোনটো ইনপুট ডিভাইচ নহয়?"
+        "en": "Which of the following is an output device?",
+        "as": "তলৰ কোনটো আউটপুট ডিভাইচ?"
       },
       "options": [
         {
@@ -333,37 +333,37 @@
           "as": "কীব’ৰ্ড"
         },
         {
-          "en": "Speaker",
-          "as": "স্পীকাৰ"
+          "en": "Scanner",
+          "as": "স্কেনাৰ"
         },
         {
           "en": "Mouse",
           "as": "মাউছ"
         },
         {
-          "en": "Scanner",
-          "as": "স্কেনাৰ"
+          "en": "Speaker",
+          "as": "স্পীকাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "A speaker is not an input device; it is an output device that produces sound.",
-        "as": "স্পীকাৰ ইনপুট সঁজুলি নহয়; ই এটা আউটপুট সঁজুলি যি শব্দ উৎপন্ন কৰে।"
+        "en": "The output device page states that a speaker is an output device that produces sound through an oscillating transducer.",
+        "as": "আউটপুট ডিভাইচ পৃষ্ঠাই কয় যে স্পীকাৰ এটা আউটপুট ডিভাইচ, যি কম্পনশীল ট্ৰান্সডিউচাৰৰ জৰিয়তে শব্দ উৎপন্ন কৰে।"
       }
     },
     {
       "q": {
-        "en": "Which of the following is not an output device?",
-        "as": "তলৰ কোনটো আউটপুট ডিভাইচ নহয়?"
+        "en": "Which of the following is an input device?",
+        "as": "তলৰ কোনটো ইনপুট ডিভাইচ?"
       },
       "options": [
         {
-          "en": "Monitor",
-          "as": "মনিটৰ"
-        },
-        {
           "en": "Microphone",
           "as": "মাইক্ৰফোন"
+        },
+        {
+          "en": "Monitor",
+          "as": "মনিটৰ"
         },
         {
           "en": "Printer",
@@ -374,10 +374,10 @@
           "as": "স্পীকাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "A microphone is not an output device; it is an input device that captures sound.",
-        "as": "মাইক্ৰ'ফোন আউটপুট সঁজুলি নহয়; ই এটা ইনপুট সঁজুলি যি শব্দ গ্ৰহণ কৰে।"
+        "en": "The input device page lists keyboards, computer mice, scanners, cameras, joysticks and microphones as input devices.",
+        "as": "ইনপুট ডিভাইচ পৃষ্ঠাই কীব'ৰ্ড, মাউছ, স্কেনাৰ, কেমেৰা, জয়ষ্টিক আৰু মাইক্ৰফোনক ইনপুট ডিভাইচৰ উদাহৰণ বুলি দিয়ে।"
       }
     },
     {
@@ -391,22 +391,22 @@
           "as": "ডিজিটেল ভিডিঅ’ ড্ৰাইভ"
         },
         {
-          "en": "Data Virtual Disk",
-          "as": "ডেটা ভাৰ্চুৱেল ডিস্ক"
-        },
-        {
           "en": "Digital Versatile Disc",
           "as": "ডিজিটেল ভাৰ্চেটাইল ডিস্ক"
+        },
+        {
+          "en": "Data Virtual Disk",
+          "as": "ডেটা ভাৰ্চুৱেল ডিস্ক"
         },
         {
           "en": "Direct Video Display",
           "as": "ডাইৰেক্ট ভিডিঅ’ ডিছপ্লে"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "DVD stands for Digital Versatile Disc (also called Digital Video Disc).",
-        "as": "DVD ৰ সম্পূৰ্ণ ৰূপ Digital Versatile Disc (Digital Video Disc বুলিও কোৱা হয়)।"
+        "en": "The DVD page gives the name as Digital Video Disc or Digital Versatile Disc, a digital optical disc storage format.",
+        "as": "DVD পৃষ্ঠাই ইয়াৰ নাম Digital Video Disc বা Digital Versatile Disc বুলি দিয়ে, যি এটা ডিজিটেল অপ্টিকেল ডিস্ক সংৰক্ষণ ফৰ্মেট।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "CD-ROM is a compact disc used to store data, and it is generally read-only.",
-        "as": "CD-ROM এটা কম্পেক্ট ডিস্ক যি তথ্য সংৰক্ষণ কৰে আৰু সাধাৰণতে কেৱল পঢ়িব পৰা যায়।"
+        "en": "A CD-ROM is a pre-pressed optical compact disc holding data that computers can read, but not write or erase.",
+        "as": "CD-ROM এটা আগতেই ছপা অপ্টিকেল কম্পেক্ট ডিস্ক, যি কম্পিউটাৰে পঢ়িব পাৰে কিন্তু সাধাৰণতে লিখিব বা মচিব নোৱাৰে।"
       }
     },
     {
@@ -453,18 +453,18 @@
           "as": "সদায় কেৱল FTP"
         },
         {
-          "en": "SMTP",
-          "as": "SMTP"
-        },
-        {
           "en": "SSH only",
           "as": "কেৱল SSH"
+        },
+        {
+          "en": "SMTP",
+          "as": "SMTP (ছিম্পল মেইল ট্ৰান্সফাৰ প্ৰট'কল)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "SMTP (Simple Mail Transfer Protocol) is used to send email messages.",
-        "as": "SMTP (Simple Mail Transfer Protocol) ইমেইল বাৰ্তা পঠোৱাৰ বাবে ব্যৱহাৰ হয়।"
+        "en": "SMTP, the Simple Mail Transfer Protocol, is the Internet standard protocol that email clients use to send messages.",
+        "as": "SMTP অৰ্থাৎ ছিম্পল মেইল ট্ৰান্সফাৰ প্ৰট'কল, ইমেইল ক্লায়েন্টে বাৰ্তা পঠোৱাৰ বাবে ব্যৱহাৰ কৰা ইন্টাৰনেটৰ মানক প্ৰট'কল।"
       }
     },
     {
@@ -474,26 +474,26 @@
       },
       "options": [
         {
-          "en": "Fast Text Program",
-          "as": "ফাষ্ট টেক্সট প্ৰগ্ৰাম"
+          "en": "File Transfer Protocol",
+          "as": "ফাইল ট্ৰান্সফাৰ প্ৰট’কল"
         },
         {
           "en": "File Type Process",
           "as": "ফাইল টাইপ প্ৰক্ৰিয়া"
         },
         {
-          "en": "File Transfer Protocol",
-          "as": "ফাইল ট্ৰান্সফাৰ প্ৰট’কল"
+          "en": "Fast Text Program",
+          "as": "ফাষ্ট টেক্সট প্ৰগ্ৰাম"
         },
         {
           "en": "Folder Transfer Port",
           "as": "ফ’ল্ডাৰ ট্ৰান্সফাৰ প’ৰ্ট"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "FTP stands for File Transfer Protocol, used to transfer files between computers over a network.",
-        "as": "FTP ৰ সম্পূৰ্ণ ৰূপ File Transfer Protocol, যি নেটৱৰ্কৰ জৰিয়তে কম্পিউটাৰৰ মাজত ফাইল স্থানান্তৰ কৰে।"
+        "en": "FTP, the File Transfer Protocol, is a standard protocol used to transfer computer files from a server to a client.",
+        "as": "FTP অৰ্থাৎ ফাইল ট্ৰান্সফাৰ প্ৰট'কল, ছাৰ্ভাৰৰ পৰা ক্লায়েন্টলৈ কম্পিউটাৰ ফাইল স্থানান্তৰৰ মানক প্ৰট'কল।"
       }
     },
     {
@@ -507,22 +507,22 @@
           "as": "ডাঙৰ ফন্ট"
         },
         {
-          "en": "More advertisements",
-          "as": "অধিক বিজ্ঞাপন"
-        },
-        {
           "en": "Encryption (SSL/TLS)",
           "as": "এনক্ৰিপশ্যন (SSL/TLS)"
+        },
+        {
+          "en": "More advertisements",
+          "as": "অধিক বিজ্ঞাপন"
         },
         {
           "en": "No passwords ever",
           "as": "কেতিয়াও পাছৱৰ্ড নাই"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "HTTPS is more secure than HTTP because it encrypts data using SSL/TLS.",
-        "as": "HTTPS, HTTP তকৈ অধিক সুৰক্ষিত কাৰণ ই SSL/TLS ৰ জৰিয়তে তথ্য এনক্ৰিপ্ট কৰে।"
+        "en": "HTTPS is an extension of HTTP that uses encryption for secure communication over a computer network.",
+        "as": "HTTPS হৈছে HTTP ৰ এটা সম্প্ৰসাৰণ, যি কম্পিউটাৰ নেটৱৰ্কত সুৰক্ষিত যোগাযোগৰ বাবে এনক্ৰিপশ্যন ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Cookies in a browser are used to store small data about the user or site for later visits.",
-        "as": "ব্ৰাউজাৰৰ কুকি ব্যৱহাৰকাৰী বা ছাইটৰ সৰু তথ্য পৰৱৰ্তী পৰিদৰ্শনৰ বাবে সংৰক্ষণ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "An HTTP cookie is a small block of data created by a web server and placed on the user's device while browsing.",
+        "as": "HTTP কুকি ৱেব ছাৰ্ভাৰে ব্ৰাউজিঙৰ সময়ত সৃষ্টি কৰা সৰু তথ্যৰ টুকুৰা, যি ব্যৱহাৰকাৰীৰ ডিভাইচত ৰখা হয়।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Spam in email means unwanted bulk messages sent to many recipients.",
-        "as": "ইমেইলত স্পেম মানে বহু প্ৰাপকলৈ পঠোৱা অবাঞ্ছিত বাহুল্য বাৰ্তা।"
+        "en": "Spamming is the use of messaging systems to send multiple unsolicited messages to large numbers of recipients.",
+        "as": "স্পেমিঙ হৈছে বাৰ্তা প্ৰণালী ব্যৱহাৰ কৰি বহুতো প্ৰাপকলৈ অবাঞ্চিত বাৰ্তা পঠিওৱা কাৰ্য, যি সাধাৰণতে বিজ্ঞাপনৰ বাবে কৰা হয়।"
       }
     },
     {
@@ -590,8 +590,8 @@
       },
       "options": [
         {
-          "en": "Official backup",
-          "as": "চৰকাৰী বেকআপ"
+          "en": "Unauthorised / illegal access",
+          "as": "অননুমোদিত / অবৈধ প্ৰৱেশ"
         },
         {
           "en": "Hardware cooling",
@@ -602,14 +602,14 @@
           "as": "কেৱল বৈধ প্ৰিণ্ট"
         },
         {
-          "en": "Unauthorised / illegal access",
-          "as": "অননুমোদিত / অবৈধ প্ৰৱেশ"
+          "en": "Official backup",
+          "as": "চৰকাৰী বেকআপ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "A hacker who breaks into systems without permission is doing unauthorised or illegal access.",
-        "as": "অনুমতি অবিহনে চিষ্টেমত প্ৰৱেশ কৰা হেকাৰে অননুমোদিত বা অবৈধ প্ৰৱেশ কৰে।"
+        "en": "A hacker is most commonly a person who seeks unauthorized access to a computer system or network, the page says.",
+        "as": "হেকাৰ বুলিলে সাধাৰণতে এনে এজন ব্যক্তি বুজায় যি কম্পিউটাৰ চিষ্টেম বা নেটৱৰ্কলৈ অননুমোদিত প্ৰৱেশ বিচাৰি যায়।"
       }
     },
     {
@@ -623,22 +623,22 @@
           "as": "মূল ফাইল মচা"
         },
         {
-          "en": "Formatting the disk only",
-          "as": "কেৱল ডিস্ক ফৰ্মেট"
+          "en": "Keeping extra copies to restore later",
+          "as": "পাছত ঘূৰাই আনিবলৈ অতিৰিক্ত কপি ৰখা"
         },
         {
           "en": "Turning off antivirus",
           "as": "এণ্টিভাইৰাছ বন্ধ কৰা"
         },
         {
-          "en": "Keeping extra copies to restore later",
-          "as": "পাছত ঘূৰাই আনিবলৈ অতিৰিক্ত কপি ৰখা"
+          "en": "Formatting the disk only",
+          "as": "কেৱল ডিস্ক ফৰ্মেট"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Backup of data means keeping extra copies of data so it can be restored later if needed.",
-        "as": "তথ্যৰ বেকআপ মানে তথ্যৰ অতিৰিক্ত প্ৰতি ৰখা, যাতে প্ৰয়োজনত পিছত পুনৰুদ্ধাৰ কৰিব পাৰি।"
+        "en": "A backup is a copy of computer data stored elsewhere so that it may restore the original after a data loss event.",
+        "as": "বেকআপ হৈছে আন ঠাইত সংৰক্ষণ কৰা কম্পিউটাৰ তথ্যৰ কপি, যি তথ্য হেৰুওৱাৰ পিছত মূল তথ্য ঘূৰাই আনিবলৈ ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -656,18 +656,18 @@
           "as": "এপ্লাইড ইণ্টাৰনেট"
         },
         {
-          "en": "Advanced Ink",
-          "as": "এডভান্সড ইংক"
-        },
-        {
           "en": "Artificial Intelligence",
           "as": "আৰ্টিফিশিয়েল ইণ্টেলিজেঞ্চ"
+        },
+        {
+          "en": "Advanced Ink",
+          "as": "এডভান্সড ইংক"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "AI stands for Artificial Intelligence, the ability of machines to perform tasks that normally need human intelligence.",
-        "as": "AI ৰ সম্পূৰ্ণ ৰূপ Artificial Intelligence, অৰ্থাৎ যন্ত্ৰই মানুহৰ বুদ্ধিমত্তাৰ দৰে কাৰ্য কৰাৰ ক্ষমতা।"
+        "en": "Artificial intelligence is the capability of computational systems to perform tasks typically associated with human intelligence.",
+        "as": "আৰ্টিফিশিয়েল ইণ্টেলিজেঞ্চ হৈছে মানুহৰ বুদ্ধিৰ সৈতে সাধাৰণতে জড়িত কাম কৰাৰ কম্পিউটাৰ চিষ্টেমৰ ক্ষমতা।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "IoT stands for Internet of Things, which means connecting everyday devices to the internet.",
-        "as": "IoT ৰ সম্পূৰ্ণ ৰূপ Internet of Things, অৰ্থাৎ দৈনন্দিন সঁজুলিক ইণ্টাৰনেটৰ সৈতে সংযোগ কৰা।"
+        "en": "The Internet of things describes physical objects embedded with sensors and software that exchange data over the Internet.",
+        "as": "ইণ্টাৰনেট অৱ থিংছ এনে ভৌতিক বস্তু সূচায়, যি চেন্সৰ আৰু ছফ্টৱেৰে সজ্জিত হৈ ইন্টাৰনেটত তথ্য বিনিময় কৰে।"
       }
     },
     {
@@ -706,8 +706,8 @@
       },
       "options": [
         {
-          "en": "Windows kernel only",
-          "as": "কেৱল Windows কাৰ্নেল"
+          "en": "MS Word",
+          "as": "এম এছ ৱৰ্ড"
         },
         {
           "en": "BIOS chip",
@@ -718,14 +718,14 @@
           "as": "ALU চাৰ্কিট"
         },
         {
-          "en": "MS Word",
-          "as": "MS Word"
+          "en": "Windows kernel only",
+          "as": "কেৱল Windows কাৰ্নেল"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "MS Word is application software, used for creating and editing text documents.",
-        "as": "MS Word এপ্লিকেশ্যন চফটৱেৰ, যি লিখিত নথিপত্ৰ সৃষ্টি আৰু সম্পাদনা কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Application software is software intended for end-user use, and it includes programs such as word processors like MS Word.",
+        "as": "এপ্লিকেচন ছফ্টৱেৰ শেষ ব্যৱহাৰকাৰীৰ বাবে তৈয়াৰী ছফ্টৱেৰ, য'ত MS Word ৰ দৰে শব্দ প্ৰচেছৰ আদি প্ৰগ্ৰাম থাকে।"
       }
     }
   ]

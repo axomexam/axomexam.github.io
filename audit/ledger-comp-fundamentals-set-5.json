@@ -1,0 +1,121 @@
+{
+ "batch": 358,
+ "file": "data/mock-test/computer/comp-fundamentals/set-5.json",
+ "subject": "Computer Fundamentals (Set 5)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 25,
+  "language_fixes": 5,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No key was wrong and no fact was unsourced - the first fully clean fact pass in the computer bank. The two defects were structural: Q11 and Q12 used negative stems ('not an input device', 'not an output device'), which crosscheck rule E bans. Flipping each stem to the positive kept the same key, because a speaker is the only output device among its four options and a microphone the only input device among its. Five questions had untranslated Assamese options. DBMS, Access, the xlsx/docx/pptx extensions, base-2/base-10/base-16, ASCII, UPS, DVD, CD-ROM, SMTP, FTP, HTTPS, cookies, spam, hacker, backup, AI, IoT and application software all matched their pages."
+ },
+ "defects": [
+  {
+   "q": 11,
+   "type": "structural",
+   "detail": "negative stem 'not an input device' (crosscheck rule E)"
+  },
+  {
+   "q": 12,
+   "type": "structural",
+   "detail": "negative stem 'not an output device' (crosscheck rule E)"
+  },
+  {
+   "q": 2,
+   "type": "language",
+   "detail": "four product names untranslated"
+  },
+  {
+   "q": 3,
+   "type": "language",
+   "detail": "four product names untranslated"
+  },
+  {
+   "q": 4,
+   "type": "language",
+   "detail": "four product names untranslated"
+  },
+  {
+   "q": 15,
+   "type": "language",
+   "detail": "SMTP untranslated"
+  },
+  {
+   "q": 24,
+   "type": "language",
+   "detail": "MS Word untranslated"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   11,
+   12
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   2,
+   3,
+   4,
+   15,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 7",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 358,
+  "picked": [
+   6,
+   7,
+   12,
+   23,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 23,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-5.json",
+  "audit/ledger-comp-fundamentals-set-5.json",
+  "audit/report-batch-358.md"
+ ]
+}
