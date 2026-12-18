@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 395 ledgers (batch numbers 1 to 396, **383 was never used**) |
+| Audited with a ledger | 396 ledgers (batch numbers 1 to 397, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 87 files, 2,175 questions — `math/` in progress (advanced-math sets 1-3 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,541 |
+| Left | 86 files, 2,150 questions — `math/` in progress (advanced-math sets 1-4 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,566 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,460 (math set-1 needed 0; its 3 fixes were option swaps for position balance) |
-| Explanations improved | 12,356 |
+| Explanations improved | 12,380 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-4.json` (batch 397) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-5.json` (batch 398) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 397, when a greedy rebalance stalls you need a DP
+
+`math/advanced-math/set-4.json` (coordinate geometry, statistics, probability), deep mode: **0 wrong keys**, 24
+explanations rewritten, 2 option glosses, 7 swaps, **13 of 25 sourced**, blind read **25/25**.
+
+- **A greedy rebalance and a pairwise swap hill climb both stalled at run 2.** Swapping one letter at a time cannot fix a
+  run that needs two positions moved together. The fix was a **DP over (position, counts so far, last letter)** that
+  minimises the number of moved questions: 3 moves, run 1, A7 B6 C6 D6. Keep this in the toolbox for the next lopsided
+  file.
+- All 24 explanations were the formula alone. Each now names the near option: *3/5 leaves the blue balls out of the
+  total*, *12 is base × height without the half*.
+- Sourcing 13/25, and the pattern across the whole math bank is now clear: **formulas and definitions have articles,
+  specific counts do not**. No article says four kings in 52 cards is 1/13.
 
 ### Batch 396, the shortest explanations in the run and a reading aid for symbol options
 
