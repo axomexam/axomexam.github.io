@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 347 (batches 1 to 347) |
+| Audited with a ledger | 348 (batches 1 to 348) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 5 GK files, 125 questions |
-| Questions scanned | 13,341 |
+| Left | 4 GK files, 100 questions |
+| Questions scanned | 13,366 |
 | Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,357 |
-| Explanations improved | 11,198 |
+| Structural fixes (answer text did not match its option) | 3,365 |
+| Explanations improved | 11,223 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-5.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-6.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,17 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 348, exam phrasing against page phrasing, eight times over
+
+No wrong keys, but eight questions in set-5 carried a detail their page does not. Prayag became the Moksha
+assembly (Q0); "only martyr" went (Q6); "discovered Harappa" became "began the first large-scale excavation"
+(Q7); Mohenjo-daro's 1922 became Banerji's 1919-20 visit (Q10); the Mahayana-Hinayana split left the fourth
+council (Q12); "introduced the Subsidiary Alliance" became "reached its most systematic form" (Q13); the 1874
+"chief commissionership" became the North-East Frontier province (Q15). Q19 had a distractor that was the same
+battle under another name, Bannihatti for Talikota, so that option became Seringapatam.
+
+Lesson: a distractor can be the right answer under a second name. Check aliases, not just spellings.
 
 ### Batch 347, Har Dayal led the Ghadar Party but did not found it
 

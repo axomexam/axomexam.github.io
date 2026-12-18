@@ -1,0 +1,236 @@
+{
+ "batch": 348,
+ "file": "data/mock-test/gk/indian-history/set-5.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Mixed Indian history, strict pass over all 25. No wrong keys, seven stems trimmed to what the pages state, and one distractor replaced. Q0 named Prayag, which the Harsha page never does, so it now asks about the Moksha assembly. Q6 said 'only martyr', which the page does not claim. Q7 said Sahni discovered Harappa, where the page says he began the first large-scale excavation. Q10 dated the Mohenjo-daro find to 1922, where the page dates Banerji's visit to 1919-20. Q12 attached the Mahayana-Hinayana split to the fourth council, which this page does not do. Q13 said Wellesley introduced the Subsidiary Alliance, where the page says the policy reached its most systematic form under him. Q15 called the 1874 unit a chief commissionership, where the page calls it the North-East Frontier province. Q19's distractor Bannihatti is another name for Talikota, so it was replaced.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Harsha",
+   "quote": "Every five years, he held a great assembly called [[Moksha]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Hem_Barua_%28Tyagbir%29",
+   "quote": "For his remarkable works to the people of Assam, he is called '''Tyagbir'''.",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Hindu_Widows%27_Remarriage_Act%2C_1856",
+   "quote": "[[Ishwar Chandra Vidyasagar]] was the most prominent campaigner.",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Swadeshi_movement",
+   "quote": "In response the Swadeshi movement was formally initiated at the [[Kolkata Town Hall|Calcutta Town Hall]] on 7 August 1905",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+   "quote": "The immediate flashpoint for the 1857 uprising is often associated with the introduction of the [[Pattern 1853 Enfield]] rifle-musket into the Bengal Army.",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Mamluk_dynasty_%28Delhi%29",
+   "quote": "The Mamluk dynasty was founded by [[Qutb al-Din Aibak|Qutb ud-Din Aibak]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Kushal_Konwar",
+   "quote": "He was hanged in 1942 during the [[Quit India Movement]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Harappa",
+   "quote": "Daya Ram Sahni began the first large-scale excavation in 1921.",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Haldighati",
+   "quote": "between the [[Kingdom of Mewar|Mewar forces]] led by [[Maharana Pratap]], and the [[Mughal Empire|Mughal forces]] led by [[Man Singh I]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/%C4%80j%C4%ABvika",
+   "quote": "Believed to have been founded in the 5th century BCE by [[Makkhali Gosala|Makṣali Gośāla]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+   "quote": "until [[R. D. Banerji]], an officer of the [[Archaeological Survey of India]] (ASI), visited the site in 1919–1920",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Champaran_Satyagraha",
+   "quote": "The farmers were protesting against having to grow [[Indigofera tinctoria|indigo]] with barely any payment for it.",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Buddhist_councils",
+   "quote": "is said to have been convened by the [[Kushan Empire|Kushan]] emperor [[Kanishka|Kanishka I]] at Kundalvana [[Vihāra|vihara]] (Kundalban) in [[Kashmir]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Subsidiary_alliance",
+   "quote": "The policy reached its most systematic form under [[Richard Wellesley, 1st Marquess Wellesley|Richard Wellesley]], Governor-General of India from 1798 to 1805.",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Rigvedic_rivers",
+   "quote": "clustering in the Sapta Sindhu region (modern day [[Punjab]] and surrounding regions)",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Assam_Province",
+   "quote": "The Assam territory was first separated from Bengal in 1874 as the 'North-East Frontier'",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Major_Rock_Edicts",
+   "quote": "It talks about the Ashoka's (r.268 - 232 BC) victory over [[Kalinga War|Kalinga]] (262 - 261 BC) and mentions his remorse for the half million killed or deported",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Gupta_era",
+   "quote": "The most prevalent theory about the era's origin credits [[Chandragupta I]] with its establishment.",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Nana_Saheb_Peshwa_II",
+   "quote": "As the adopted son of the exiled Maratha [[Peshwa]], [[Baji Rao II]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+   "quote": "| result         = [[Deccan Sultanates]] alliance victory",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Mahinda_%28Buddhist_monk%29",
+   "quote": "| known_for        = Establishing Theravāda Buddhism in Sri Lanka",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Second_Battle_of_Panipat",
+   "quote": "''The defeat of Hemu'', Second Battle of Panipat",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Alauddin_Khalji",
+   "quote": "related to [[revenue reforms of Alauddin Khalji|revenues]], [[market reforms of Alauddin Khalji|price controls]], and",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Edicts_of_Ashoka",
+   "quote": "written in the [[Brahmi]] script",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/All-India_Muslim_League",
+   "quote": "the All-India Muslim League was founded in the 20th session of the [[All-India Muhammadan Educational Conference]] in [[Dacca]] (modern-day Dhaka)",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "was": "'... convened great assemblies at Prayag (Allahabad) every five years ...'",
+   "now": "'... held a great assembly called Moksha every five years ...'",
+   "source": "https://en.wikipedia.org/wiki/Harsha",
+   "quote": "Every five years, he held a great assembly called Moksha.",
+   "why": "Prayag is not on the page"
+  },
+  {
+   "q": 6,
+   "was": "'Kushal Konwar, the only martyr to be hanged during the Quit India Movement ...'",
+   "now": "'Kushal Konwar, hanged by the British in 1942 during the Quit India Movement ...'",
+   "source": "https://en.wikipedia.org/wiki/Kushal_Konwar",
+   "quote": "He was hanged in 1942 during the Quit India Movement.",
+   "why": "the page does not say he was the only one"
+  },
+  {
+   "q": 7,
+   "was": "'Who discovered the site of Harappa in 1921?'",
+   "now": "'Who began the first large-scale excavation at Harappa in 1921?'",
+   "source": "https://en.wikipedia.org/wiki/Harappa",
+   "quote": "Daya Ram Sahni began the first large-scale excavation in 1921.",
+   "why": "the page credits the excavation, not the discovery"
+  },
+  {
+   "q": 10,
+   "was": "'The site of Mohenjo-daro was discovered in 1922 by whom?'",
+   "now": "'The ruins of Mohenjo-daro were first identified by an officer of the Archaeological Survey of India. Who was he?'",
+   "source": "https://en.wikipedia.org/wiki/Mohenjo-daro",
+   "quote": "until R. D. Banerji, an officer of the Archaeological Survey of India (ASI), visited the site in 1919–1920",
+   "why": "the page gives 1919-20, not 1922"
+  },
+  {
+   "q": 12,
+   "was": "'The Fourth Buddhist Council, which led to the split into Mahayana and Hinayana, was held under whose patronage?'",
+   "now": "'The Fourth Buddhist Council of the Sarvastivada tradition was convened in Kashmir by which emperor?'",
+   "source": "https://en.wikipedia.org/wiki/Buddhist_councils",
+   "quote": "is said to have been convened by the Kushan emperor Kanishka I at Kundalvana vihara (Kundalban) in Kashmir",
+   "why": "the page does not tie the Mahayana-Hinayana split to this council"
+  },
+  {
+   "q": 13,
+   "was": "'The Subsidiary Alliance system was introduced by which British Governor-General?'",
+   "now": "'The Subsidiary Alliance system reached its most systematic form under which Governor-General?'",
+   "source": "https://en.wikipedia.org/wiki/Subsidiary_alliance",
+   "quote": "The policy reached its most systematic form under Richard Wellesley, Governor-General of India from 1798 to 1805.",
+   "why": "the page does not say he introduced it"
+  },
+  {
+   "q": 15,
+   "was": "'In which year was Assam made a separate province (Chief Commissionership)?'",
+   "now": "'In which year was Assam first separated from Bengal as the North-East Frontier province?'",
+   "source": "https://en.wikipedia.org/wiki/Assam_Province",
+   "quote": "The Assam territory was first separated from Bengal in 1874 as the 'North-East Frontier'",
+   "why": "the page describes the 1874 unit as the North-East Frontier province"
+  },
+  {
+   "q": 19,
+   "was": "distractor 'Battle of Bannihatti'",
+   "now": "distractor 'Battle of Seringapatam'",
+   "source": "https://en.wikipedia.org/wiki/Battle_of_Talikota",
+   "quote": "result = Deccan Sultanates alliance victory",
+   "why": "Bannihatti is another name for the same battle, so it could not stand as a wrong option"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}

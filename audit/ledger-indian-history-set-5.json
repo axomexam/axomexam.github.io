@@ -1,0 +1,135 @@
+{
+ "batch": 348,
+ "file": "data/mock-test/gk/indian-history/set-5.json",
+ "subject": "Indian History - Mixed Practice Set 5",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 5,
+  "wrong_figure": 1,
+  "structural": 8,
+  "over_claim": 2,
+  "duplicate_fact": 0,
+  "defects_total": 8,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 8,
+  "total_corrections": 8,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Mixed Indian history, strict pass over all 25. No wrong keys. Seventeen held as written: Hem Barua as Tyagbir, Vidyasagar and the 1856 Act, the Swadeshi launch of 1905, the greased Enfield cartridges, Aibak founding the Mamluk dynasty, Haldighati in 1576, Makkhali Gosala and the Ajivikas, indigo at Champaran, Kanishka's fourth council at Kundalvana, the Sapta Sindhu in the Punjab, Rock Edict XIII and Kalinga, Chandragupta I and the Gupta era, Nana Saheb at Kanpur, Talikota in 1565, Mahinda in Sri Lanka, the Second Battle of Panipat, Alauddin's price controls, the Brahmi script, and the Muslim League at Dacca. Eight needed trimming or replacement: Q0 named Prayag where the page says Moksha; Q6 claimed the only martyr; Q7 said discovered where the page says began excavating; Q10 dated the find to 1922 where the page gives 1919-20; Q12 attached the Mahayana split to the council; Q13 said introduced where the page says most systematic form; Q15 called 1874 a chief commissionership; Q19's Bannihatti distractor is the same battle as Talikota.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "unsourced_claim",
+   "detail": "Prayag is not on the Harsha page; the five-yearly assembly is called Moksha."
+  },
+  {
+   "q": 6,
+   "type": "over_claim",
+   "detail": "the page does not say Kushal Konwar was the only martyr hanged."
+  },
+  {
+   "q": 7,
+   "type": "over_claim",
+   "detail": "the page says Sahni began the first large-scale excavation, not that he discovered the site."
+  },
+  {
+   "q": 10,
+   "type": "wrong_figure",
+   "detail": "the page dates Banerji's visit to 1919-20, not a 1922 discovery."
+  },
+  {
+   "q": 12,
+   "type": "unsourced_claim",
+   "detail": "the Mahayana-Hinayana split is not attached to this council on the page."
+  },
+  {
+   "q": 13,
+   "type": "unsourced_claim",
+   "detail": "the page says the policy reached its most systematic form under Wellesley."
+  },
+  {
+   "q": 15,
+   "type": "unsourced_claim",
+   "detail": "the page calls the 1874 unit the North-East Frontier province."
+  },
+  {
+   "q": 19,
+   "type": "structural",
+   "detail": "Bannihatti is another name for Talikota, so the distractor was replaced."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   0,
+   6,
+   7,
+   12,
+   13,
+   15
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   0,
+   6,
+   7,
+   10,
+   12,
+   13,
+   15
+  ],
+  "option_text": [
+   19
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=8 C=7 D=4",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 348,
+  "picked": [
+   5,
+   6,
+   7,
+   10,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 25,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-5.json",
+  "audit/ledger-indian-history-set-5.json",
+  "audit/report-batch-348.md"
+ ]
+}
