@@ -1,0 +1,100 @@
+{
+ "batch": 432,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-9.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 9, syllogisms and conditional inference)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 26,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 26,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 3,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. One rule A defect at Q16, the same structural trap as odd-one-out: a disjunctive syllogism must name both alternatives, so the answer Pencil sat in the stem and could be copied without reasoning. The alternative is now described by its material, graphite core, which keeps the logic and all four options. The six affirming-the-consequent items are sound. All 25 explanations failed, the fourth file in a row. The spread arrived at A6 B7 C6 D6 with runs of 2, so 3 moves reached the exact target."
+ },
+ "defects": [
+  {
+   "q": 16,
+   "type": "structural",
+   "detail": "rule A: a disjunctive syllogism names both alternatives, so the key Pencil was printed in the stem"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "all 25 explanations were one-line restatements, 41 to 100 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   16
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [],
+  "rebalanced": [
+   6,
+   16,
+   24
+  ]
+ },
+ "language": {
+  "count": 0,
+  "wrong_glosses": [],
+  "note": "no option set needed a gloss in this file"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=7 C=6 D=6, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 432,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "disjunctive_syllogism_cannot_avoid_rule_a": "Either X or Y, not X, therefore Y. The answer is one of the two named alternatives, so it is always in the stem. Fix by describing the surviving alternative instead of naming it: a writing tool with a graphite core, not the word pencil",
+  "the_affirming_the_consequent_block_is_sound": "Q1, Q4, Q7, Q9, Q14 and Q17 all conclude Cannot be determined, and each one is right. Q17 is the subtlest: all metals conduct, copper conducts, but nothing says only metals conduct, so copper may conduct without being a metal",
+  "q10_and_q22_look_alike_but_are_not": "Only graduates can apply, Amit applied, so Amit is a graduate is valid, because applying is the effect of a necessary condition. Only if you study you pass, Ravi passed, so Ravi studied is the same shape and also valid. Compare Q7, where passing does not prove regular attendance, because regular attendance is sufficient rather than necessary",
+  "fourth_file_in_a_row_with_all_25_failing": "Logic items invite the bare conclusion. The shortest here was Q5 at 49 characters",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 6,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-analytical-critical-reasoning-set-9.json",
+  "audit/ledger-analytical-critical-reasoning-set-9.json",
+  "audit/report-batch-432.md"
+ ]
+}

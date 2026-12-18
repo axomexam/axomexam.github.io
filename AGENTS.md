@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 430 ledgers (batch numbers 1 to 431, **383 was never used**) |
+| Audited with a ledger | 431 ledgers (batch numbers 1 to 432, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 52 files, 1,300 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-8 done, 2 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,416 |
+| Left | 51 files, 1,275 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-9 done, 1 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,441 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,230 |
+| Explanations improved | 13,255 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-9.json` (batch 432) |
+| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-10.json` (batch 433) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 432, disjunctive syllogism cannot avoid rule A either
+
+`reasoning/analytical-critical-reasoning/set-9.json`, deep mode: **0 wrong keys, 0 duplicate facts**, 1 rule A fix (Q16),
+0 language fixes, 25 explanations rewritten, **3 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **"Either X or Y, not X, therefore Y" always prints the answer in the stem**, because the answer is one of the two named
+  alternatives. Same structural trap as odd-one-out. Fix by describing the surviving alternative instead of naming it
+  ("a writing tool with a graphite core").
+- **The affirming-the-consequent block (Q1, Q4, Q7, Q9, Q14, Q17) is sound**, including Q17: nothing says *only* metals
+  conduct, so copper may conduct without being a metal.
+- **Q10 and Q22 are necessity items and Q7 is a sufficiency item**, and the bank gets all three right. Necessity makes the
+  effect prove the condition; sufficiency does not.
+- **Fourth file in a row where all 25 explanations failed.** Logic answers are short, so explanations drift into repeating
+  them.
 
 ### Batch 431, an odd row hides its own answer
 

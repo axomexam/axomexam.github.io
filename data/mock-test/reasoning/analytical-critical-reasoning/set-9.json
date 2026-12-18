@@ -28,8 +28,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "All roses are flowers and all flowers are plants, so all roses are plants.",
-        "as": "সকলো গোলাপ ফুল আৰু সকলো ফুল গছ, সেয়ে সকলো গোলাপ গছ।"
+        "en": "Roses lie inside flowers and flowers lie inside plants, so every rose must also be a plant by the chain.",
+        "as": "গোলাপ ফুলৰ ভিতৰত আৰু ফুলবোৰ গছৰ ভিতৰত, সেয়ে শৃংখলাটোৰে প্ৰতিটো গোলাপ নিশ্চিতভাৱে গছ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Some animals being wild does not tell us whether any cat is wild.",
-        "as": "কিছুমান প্ৰাণী বনৰীয়া হোৱাটোৱে মেকুৰী বনৰীয়া হয় নে নহয় নিশ্চিত নকৰে।"
+        "en": "Some animals being wild says nothing about cats, because those wild animals may all be outside the cat group.",
+        "as": "কিছুমান প্ৰাণী বনৰীয়া হোৱাটোৱে মেকুৰীৰ বিষয়ে একো নকয়, কাৰণ সেই বনৰীয়া প্ৰাণীবোৰ মেকুৰীৰ বাহিৰতো থাকিব পাৰে।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Some pens are books and all books are papers, so some pens are papers.",
-        "as": "কিছুমান কলম কিতাপ আৰু সকলো কিতাপ কাগজ, সেয়ে কিছুমান কলম কাগজ।"
+        "en": "The pens that are books must also be papers, so at least those pens are papers, which gives some pens are papers.",
+        "as": "যিবোৰ কলম কিতাপ সেইবোৰ কাগজো, সেয়ে সেই কলমবোৰৰ পৰা কিছুমান কলম কাগজ হয় বুলি নিশ্চিতভাৱে কোৱা যায়।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Sparrows are birds and no bird is a fish, so those sparrows are not fish.",
-        "as": "ঘৰচিৰি চৰাই আৰু কোনো চৰাই মাছ নহয়, সেয়ে সেই ঘৰচিৰিবোৰ মাছ নহয়।"
+        "en": "Sparrows are birds, and no bird is a fish, so the sparrows cannot be fish and some sparrows are not fish.",
+        "as": "ঘৰচিৰি চৰাই আৰু কোনো চৰাই মাছ নহয়, সেয়ে ঘৰচিৰিবোৰ মাছ হ'ব নোৱাৰে, অৰ্থাৎ কিছুমান ঘৰচিৰি মাছ নহয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The rich educated people may or may not include doctors, so no definite conclusion follows.",
-        "as": "ধনী শিক্ষিত ব্যক্তিসকলৰ মাজত চিকিৎসক থাকিবও পাৰে নাথাকিবও পাৰে, সেয়ে নিশ্চিত সিদ্ধান্ত নাই।"
+        "en": "The educated people who are rich may or may not include doctors, so nothing about doctors being rich can be concluded.",
+        "as": "ধনী শিক্ষিতসকলৰ মাজত চিকিৎসক থাকিবও পাৰে নাথাকিবও পাৰে, সেয়ে চিকিৎসক ধনী বুলি একো নিশ্চিত নহয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The A that are B must also be C, so some A are C.",
-        "as": "যিবোৰ A, B সেইবোৰ Cও, সেয়ে কিছুমান A, C।"
+        "en": "The A that are also B must be C, since every B is a C, so at least some A are certainly C as well here.",
+        "as": "যিবোৰ A, B সেইবোৰ C হ'ব লাগিব, কাৰণ প্ৰতিটো B এটা C, সেয়ে অন্ততঃ কিছুমান A নিশ্চিতভাৱে C হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -184,12 +184,12 @@
       },
       "options": [
         {
-          "en": "All mangoes are sour",
-          "as": "সকলো আম টেঙা"
-        },
-        {
           "en": "No mango is sour",
           "as": "কোনো আম টেঙা নহয়"
+        },
+        {
+          "en": "All mangoes are sour",
+          "as": "সকলো আম টেঙা"
         },
         {
           "en": "Some mangoes are sour",
@@ -200,10 +200,10 @@
           "as": "নিৰ্ণয় কৰিব নোৱাৰি"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Mangoes are fruits and no fruit is sour, so no mango is sour.",
-        "as": "আম ফল আৰু কোনো ফল টেঙা নহয়, সেয়ে কোনো আম টেঙা নহয়।"
+        "en": "Mangoes are fruits and no fruit at all is sour, so the mangoes cannot be sour and therefore no mango is sour.",
+        "as": "আম ফল আৰু কোনো ফল টেঙা নহয়, সেয়ে আম টেঙা হ'ব নোৱাৰে, অৰ্থাৎ কোনো আম টেঙা নহয় বুলি সহজেই ক'ব পাৰি।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Passing does not prove regular attendance, because others may also pass.",
-        "as": "উত্তীৰ্ণ হোৱাটোৱে নিয়মিত উপস্থিতি প্ৰমাণ নকৰে, কাৰণ আনেও উত্তীৰ্ণ হ'ব পাৰে।"
+        "en": "Passing proves nothing about attendance, because a student who never attended regularly may also pass.",
+        "as": "উত্তীৰ্ণ হোৱাটোৱে উপস্থিতিৰ একো প্ৰমাণ নিদিয়ে, কাৰণ নিয়মিত উপস্থিত নোহোৱা ছাত্ৰও উত্তীৰ্ণ হ'ব পাৰে।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Wet ground may have another cause, such as a water pipe, so rain cannot be concluded.",
-        "as": "মাটি তিতা হোৱাৰ আন কাৰণো থাকিব পাৰে, যেনে পানীৰ পাইপ, সেয়ে বৰষুণ হৈছিল বুলি নিশ্চিত নহয়।"
+        "en": "Wet ground can have other causes, such as a burst pipe or a sprinkler, so rain cannot be concluded from it.",
+        "as": "মাটি তিতা হোৱাৰ আন কাৰণো থাকিব পাৰে, যেনে ফাটি যোৱা পাইপ বা স্প্ৰিংকলাৰ, সেয়ে বৰষুণ বুলি নিশ্চিত নহয়।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Daily practice is necessary for good players but does not prove that Suresh is one.",
-        "as": "ভাল খেলুৱৈৰ বাবে প্ৰতিদিনৰ অনুশীলন প্ৰয়োজন, কিন্তু ই সুনীল ভাল খেলুৱৈ বুলি প্ৰমাণ নকৰে।"
+        "en": "Daily practice is necessary for a good player but not sufficient, so Suresh may practise and still not be one.",
+        "as": "ভাল খেলুৱৈৰ বাবে প্ৰতিদিনৰ অনুশীলন প্ৰয়োজন, কিন্তু পৰ্যাপ্ত নহয়, সেয়ে সুনীল অনুশীলন কৰিও ভাল নহ'ব পাৰে।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Since only graduates can apply, Amit's application proves that he is a graduate.",
-        "as": "কেৱল স্নাতকসকলে আবেদন কৰিব পাৰে, সেয়ে অমিতৰ আবেদনে তেওঁ স্নাতক বুলি প্ৰমাণ কৰে।"
+        "en": "Applying is allowed only to graduates, so Amit could not have applied at all unless he is a graduate.",
+        "as": "আবেদন কৰাৰ অধিকাৰ কেৱল স্নাতকসকলৰহে, সেয়ে অমিত স্নাতক নহ'লে আবেদন কৰিবই নোৱাৰিলেহেঁতেন বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A trusted person cannot be a liar, so Ram does not lie.",
-        "as": "বিশ্বাসযোগ্য ব্যক্তি মিছলীয়া হ'ব নোৱাৰে, সেয়ে ৰামে মিছা নকয়।"
+        "en": "Anyone who lies is never trusted at all, and Ram is trusted, so Ram cannot be a person who lies.",
+        "as": "মিছা কোৱা ব্যক্তি কেতিয়াও বিশ্বাসযোগ্য নহয়, আৰু ৰাম বিশ্বাসযোগ্য, সেয়ে ৰাম মিছলীয়া হ'ব নোৱাৰেই বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "All A lie inside B and B has no part in C, so no A is C.",
-        "as": "সকলো A, B ৰ ভিতৰত আৰু B ৰ C ৰ সৈতে সম্পৰ্ক নাই, সেয়ে কোনো A, C নহয়।"
+        "en": "Every A sits inside B, and nothing inside B is a C, so no A can be a C at all, whatever else is true.",
+        "as": "প্ৰতিটো A, B ৰ ভিতৰত থাকে আৰু B ৰ ভিতৰৰ একোৱেই C নহয়, সেয়ে কোনো A, C হ'ব নোৱাৰে বুলি সহজে ক'ব পাৰি।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The A that are B cannot be C, so some A are not C.",
-        "as": "যিবোৰ A, B সেইবোৰ C নহয়, সেয়ে কিছুমান A, C নহয়।"
+        "en": "The A that are B are excluded from C, so at least those A are not C, which means some A are not C at all.",
+        "as": "যিবোৰ A, B সেইবোৰ C ৰ পৰা বাদ পৰে, সেয়ে সেইবোৰ A, C নহয়, অৰ্থাৎ কিছুমান A, C নহয় বুলি সহজে ক'ব পাৰি।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Some graduates being women does not decide whether any engineer is a woman.",
-        "as": "কিছুমান স্নাতক মহিলা হোৱাটোৱে কোনো অভিযন্তা মহিলা হয় নে নহয় নিৰ্ণয় নকৰে।"
+        "en": "The women graduates may all be outside the engineer group, so nothing about engineers being women follows.",
+        "as": "মহিলা স্নাতকসকল অভিযন্তাৰ দলৰ বাহিৰতো থাকিব পাৰে, সেয়ে অভিযন্তা মহিলা বুলি একো নিশ্চিত নহয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -463,23 +463,23 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "If P implied Q and Q is false, P must be false (modus tollens).",
-        "as": "P ৰ পৰা Q অনুসৰণ কৰে আৰু Q অসত্য, সেয়ে P অসত্য হ'ব লাগিব।"
+        "en": "If P implied Q and Q turned out false, then P cannot be true, which is the rule called modus tollens.",
+        "as": "P ৰ পৰা Q অনুসৰণ কৰে আৰু Q অসত্য হ'লে P সত্য হ'ব নোৱাৰে, এই যুক্তিৰ নিয়মকেই মডাছ টলেন্স বুলি কোৱা হয়।"
       }
     },
     {
       "q": {
-        "en": "It is either a pen or a pencil. It is not a pen. What is it?",
-        "as": "ই হয় কলম নহয় পেঞ্চিল। ই কলম নহয়। তেন্তে কি?"
+        "en": "The box holds either a pen or a writing tool with a graphite core. It is not a pen. What is in the box?",
+        "as": "বাকচত হয় এটা কলম নাইবা গ্ৰেফাইট ক'ৰ থকা এটা লিখন সঁজুলি আছে। ই কলম নহয়। বাকচত কি আছে?"
       },
       "options": [
         {
-          "en": "Pencil",
-          "as": "পেঞ্চিল"
-        },
-        {
           "en": "Pen",
           "as": "কলম"
+        },
+        {
+          "en": "Pencil",
+          "as": "পেঞ্চিল"
         },
         {
           "en": "Both",
@@ -490,10 +490,10 @@
           "as": "এটাও নহয়"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "One of the two must be true and it is not a pen, so it is a pencil.",
-        "as": "দুটোৰ এটা সত্য হ'ব লাগিব আৰু কলম নহয়, সেয়ে পেঞ্চিল।"
+        "en": "Only two things are possible and a pen is ruled out, so the writing tool with a graphite core, a pencil, remains.",
+        "as": "কেৱল দুটাহে সম্ভৱ আৰু কলম বাদ পৰিছে, সেয়ে গ্ৰেফাইট ক'ৰ থকা লিখন সঁজুলি অৰ্থাৎ পেঞ্চিলহে থাকিল বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Copper may conduct without being a metal; the reverse relation is not given.",
-        "as": "তাম ধাতু নোহোৱাকৈও পৰিবাহী হ'ব পাৰে; ওলোটা সম্পৰ্ক দিয়া নাই।"
+        "en": "Copper may conduct for its own reasons, since the statement only says metals conduct, not that only metals do.",
+        "as": "তাম নিজৰ কাৰণে পৰিবাহী হ'ব পাৰে, কাৰণ ধাতুৱে পৰিবাহী কৰে বুলিহে কোৱা হৈছে, কেৱল ধাতুহে কৰে বুলি নহয়।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The actors who are singers are also dancers, so some actors are dancers.",
-        "as": "যিবোৰ অভিনেতা গায়ক সেইবোৰ নৰ্তকও, সেয়ে কিছুমান অভিনেতা নৰ্তক।"
+        "en": "The actors who are singers fall inside the dancer group, so at least some actors are dancers as well.",
+        "as": "যিবোৰ অভিনেতা গায়ক সেইবোৰ নৰ্তকৰ ভিতৰত পৰে, সেয়ে অন্ততঃ কিছুমান অভিনেতা নৰ্তক হয় বুলি সহজে ক'ব পাৰি।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The lazy students cannot be teachers because no teacher is lazy.",
-        "as": "অলস ছাত্ৰসকল শিক্ষক হ'ব নোৱাৰে, কাৰণ কোনো শিক্ষক অলস নহয়।"
+        "en": "The lazy students cannot be teachers, because no teacher is lazy at all, so some students are not teachers.",
+        "as": "অলস ছাত্ৰসকল শিক্ষক হ'ব নোৱাৰে, কাৰণ কোনো শিক্ষক অলস নহয়, সেয়ে কিছুমান ছাত্ৰ শিক্ষক নহয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "All birds have wings and penguins are birds, so penguins have wings.",
-        "as": "সকলো চৰাইৰ ডেউকা আছে আৰু পেঙ্গুইন চৰাই, সেয়ে পেঙ্গুইনৰ ডেউকা আছে।"
+        "en": "Penguins are birds and every bird has wings, so penguins have wings, even though they cannot fly at all.",
+        "as": "পেঙ্গুইন চৰাই আৰু প্ৰতিটো চৰাইৰ ডেউকা আছে, সেয়ে উৰিব নোৱাৰিলেও পেঙ্গুইনৰ ডেউকা আছে বুলি সহজে ক'ব পাৰি।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "All squares are rectangles and all rectangles are quadrilaterals, so all squares are quadrilaterals.",
-        "as": "সকলো বৰ্গ আয়ত আৰু সকলো আয়ত চতুৰ্ভুজ, সেয়ে সকলো বৰ্গ চতুৰ্ভুজ।"
+        "en": "Squares sit inside rectangles and rectangles inside quadrilaterals, so every square is a quadrilateral.",
+        "as": "বৰ্গ আয়তৰ ভিতৰত আৰু আয়ত চতুৰ্ভুজৰ ভিতৰত, সেয়ে প্ৰতিটো বৰ্গ নিশ্চিতভাৱে চতুৰ্ভুজ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "'Only if you study' means passing implies studying, so Ravi studied.",
-        "as": "'কেৱল পঢ়িলেহে' অৰ্থাৎ উত্তীৰ্ণ হ'লে পঢ়িছে, সেয়ে ৰবিয়ে পঢ়িছিল।"
+        "en": "Saying only if you study means studying is required for passing, so the fact that Ravi passed proves he studied.",
+        "as": "'কেৱল পঢ়িলেহে' মানে উত্তীৰ্ণ হ'বলৈ পঢ়া আৱশ্যক, সেয়ে ৰবি উত্তীৰ্ণ হোৱাটোৱে তেওঁ পঢ়িছিল বুলি প্ৰমাণ কৰে।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Not being late means you avoided the condition of not hurrying, so you hurried.",
-        "as": "দেৰি নোহোৱা অৰ্থাৎ খৰধৰ নকৰা অৱস্থা এৰাই চলিছা, সেয়ে খৰধৰ কৰিছিলা।"
+        "en": "Unless you hurry you would be late, and you were not late, so the condition failed and you did hurry.",
+        "as": "খৰধৰ নকৰিলে দেৰি হ'লহেঁতেন, কিন্তু দেৰি হোৱা নাই, সেয়ে চৰ্তটো ব্যৰ্থ হৈছে আৰু তুমি খৰধৰ কৰিছিলা বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -706,12 +706,12 @@
       },
       "options": [
         {
-          "en": "All books are magazines",
-          "as": "সকলো কিতাপ আলোচনী"
-        },
-        {
           "en": "Some books are not magazines",
           "as": "কিছুমান কিতাপ আলোচনী নহয়"
+        },
+        {
+          "en": "All books are magazines",
+          "as": "সকলো কিতাপ আলোচনী"
         },
         {
           "en": "No book is a magazine",
@@ -722,10 +722,10 @@
           "as": "কিছুমান আলোচনী উপন্যাস"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The books that are novels cannot be magazines, so some books are not magazines.",
-        "as": "যিবোৰ কিতাপ উপন্যাস সেইবোৰ আলোচনী নহয়, সেয়ে কিছুমান কিতাপ আলোচনী নহয়।"
+        "en": "The books that are novels are shut out of the magazine group, so at least those books are not magazines.",
+        "as": "যিবোৰ কিতাপ উপন্যাস সেইবোৰ আলোচনীৰ পৰা বাদ পৰে, সেয়ে সেই কিতাপবোৰ আলোচনী নহয় বুলি সহজেই ক'ব পাৰি।"
       }
     }
   ]
