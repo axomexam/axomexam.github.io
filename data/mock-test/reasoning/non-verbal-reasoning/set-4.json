@@ -5,42 +5,42 @@
   "questions": [
     {
       "q": {
-        "en": "Mirror image of digit 2 (vertical mirror) does not look like?",
-        "as": "অংক 2-ৰ দাপোন প্ৰতিবিম্ব (উলম্ব) কোনটো নহয়?"
+        "en": "The vertical mirror image of the digit 2 looks like which of these?",
+        "as": "2 অংকটোৰ উলম্ব দাপোন প্ৰতিবিম্ব কেনে দেখা যায়?"
       },
       "options": [
-        {
-          "en": "The same as digit 5 exactly",
-          "as": "ঠিক 5 অংকৰ দৰে"
-        },
         {
           "en": "A reversed 2",
           "as": "ওলোটা 2"
         },
         {
-          "en": "A laterally inverted 2",
-          "as": "কাষলৈ উলটি 2"
+          "en": "The digit 5",
+          "as": "5 অংক"
         },
         {
-          "en": "Not identical to original 2",
-          "as": "মূল 2ৰ সৈতে একে নহয়"
+          "en": "The digit 2 unchanged",
+          "as": "অপৰিৱৰ্তিত 2"
+        },
+        {
+          "en": "A reversed 5",
+          "as": "ওলোটা 5"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "In a vertical (side) mirror, digit 2 is laterally inverted and becomes a reversed 2, which is not an exact copy of digit 5. Hence it does not look exactly like 5.",
-        "as": "উলম্ব দাপোনত 2 অংকটো কাষলৈ উলটি যায় আৰু ওলোটা 2 হৈ পৰে, যি ঠিক 5 অংকৰ দৰে নহয়। সেয়ে ই 5-ৰ দৰে দেখা নাযায়।"
+        "en": "A vertical mirror flips the digit 2 from left to right, so it becomes a reversed 2 and never turns into a 5.",
+        "as": "উলম্ব দাপোনে 2 অংকটো বাওঁৰপৰা সোঁলৈ উলটি দিয়ে, সেয়ে ই ওলোটা 2 হৈ দেখা যায় আৰু কেতিয়াও 5 অংকৰ দৰে নহয়।"
       }
     },
     {
       "q": {
-        "en": "Odd one: Cube, Sphere, Cylinder, Triangle",
-        "as": "বেলেগটো: ঘনক, গোলক, চিলিণ্ডাৰ, ত্ৰিভুজ"
+        "en": "Which of these four figures is the odd one out?",
+        "as": "এই চাৰিটা চিত্ৰৰ কোনটো বেলেগ?"
       },
       "options": [
         {
-          "en": "Triangle",
-          "as": "ত্ৰিভুজ"
+          "en": "Cylinder",
+          "as": "চিলিণ্ডাৰ"
         },
         {
           "en": "Cube",
@@ -51,14 +51,14 @@
           "as": "গোলক"
         },
         {
-          "en": "Cylinder",
-          "as": "চিলিণ্ডাৰ"
+          "en": "Triangle",
+          "as": "ত্ৰিভুজ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Triangle is a two-dimensional plane figure, whereas cube, sphere and cylinder are three-dimensional solids.",
-        "as": "ত্ৰিভুজ এটা দ্বিমাত্ৰিক সমতল আকৃতি, কিন্তু ঘনক, গোলক আৰু চিলিণ্ডাৰ ত্ৰিমাত্ৰিক কঠিন বস্তু।"
+        "en": "A cube, a sphere and a cylinder are solids, while a triangle is a flat figure, so the triangle is the odd one.",
+        "as": "ঘনক, গোলক আৰু চিলিণ্ডাৰ ত্ৰিমাত্ৰিক ঘনবস্তু, আনহাতে ত্ৰিভুজ সমতল আকৃতি, সেয়ে ত্ৰিভুজটো বেলেগ বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A polygon's name reflects its number of sides; a heptagon has 7 sides, just as a pentagon has 5.",
-        "as": "বহুভুজৰ নামে তাৰ বাহুৰ সংখ্যা সূচায়; পঞ্চভুজৰ 5 বাহু থকাৰ দৰে সপ্তভুজৰ 7 বাহু থাকে।"
+        "en": "The name of a polygon states its number of sides, so a pentagon has five sides and a heptagon has seven.",
+        "as": "বহুভুজৰ নামে তাৰ বাহুৰ সংখ্যা কয়, সেয়ে পঞ্চভুজৰ পাঁচ আৰু সপ্তভুজৰ সাত বাহু থাকে বুলি সহজে ক'ব পাৰি।"
       }
     },
     {
@@ -97,12 +97,12 @@
       },
       "options": [
         {
-          "en": "1",
-          "as": "1"
-        },
-        {
           "en": "0",
           "as": "0"
+        },
+        {
+          "en": "1",
+          "as": "1"
         },
         {
           "en": "2",
@@ -113,10 +113,10 @@
           "as": "3"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A cone has a circular base and a single apex (vertex) where the curved surface converges, so it has 1 vertex.",
-        "as": "শঙ্কুৰ বৃত্তাকাৰ ভিত্তি আৰু বক্ৰ পৃষ্ঠ মিলি যোৱা এটা শীৰ্ষবিন্দু থাকে, সেয়ে ইয়াৰ 1 টা শীৰ্ষবিন্দু।"
+        "en": "A cone has a circular base and one apex where the curved surface closes, so it has exactly one vertex.",
+        "as": "শঙ্কুৰ এটা বৃত্তাকাৰ ভিত্তি আৰু বক্ৰ পৃষ্ঠ মিলি যোৱা এটা শীৰ্ষবিন্দু থাকে, সেয়ে ইয়াৰ এটা শীৰ্ষবিন্দু।"
       }
     },
     {
@@ -144,37 +144,37 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A cylinder has two circular flat faces and one curved surface but no sharp corners, so it has 0 vertices.",
-        "as": "চিলিণ্ডাৰৰ দুটা বৃত্তাকাৰ সমতল পিঠি আৰু এটা বক্ৰ পৃষ্ঠ থাকে, কিন্তু জোঙা কোণ নাথাকে, সেয়ে শীৰ্ষবিন্দু 0।"
+        "en": "A cylinder has two flat circles and one curved side, and no sharp corner anywhere, so it has 0 vertices.",
+        "as": "চিলিণ্ডাৰৰ দুটা সমতল বৃত্ত আৰু এটা বক্ৰ পাৰ্শ্ব থাকে, কিন্তু জোঙা কোণ নাথাকে, সেয়ে শীৰ্ষবিন্দু 0 হয়।"
       }
     },
     {
       "q": {
-        "en": "If 1, 2, 3 faces of a dice meet at a corner, the opposite of 1 cannot be?",
-        "as": "পাশাৰ 1, 2, 3 একে কোণত মিলিলে 1-ৰ বিপৰীতে কি নহ’ব?"
+        "en": "If the 1, 2 and 3 faces of a die meet at one corner, which of these pairs is adjacent to 1?",
+        "as": "পাশাৰ 1, 2 আৰু 3 পিঠি একে কোণত মিলিলে, তলৰ কোনটো যোৰ 1-ৰ সংলগ্ন?"
       },
       "options": [
+        {
+          "en": "5 or 6",
+          "as": "5 বা 6"
+        },
+        {
+          "en": "4 or 5",
+          "as": "4 বা 5"
+        },
         {
           "en": "2 or 3",
           "as": "2 বা 3"
         },
         {
-          "en": "6 only always unknown",
-          "as": "কেৱল 6"
-        },
-        {
-          "en": "4",
-          "as": "4"
-        },
-        {
-          "en": "5",
-          "as": "5"
+          "en": "4 or 6",
+          "as": "4 বা 6"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Faces meeting at one corner are mutually adjacent, and adjacent faces can never be opposite. Since 1, 2 and 3 meet together, both 2 and 3 are adjacent to 1, so the opposite of 1 cannot be 2 or 3.",
-        "as": "একে কোণত মিলা পিঠিবোৰ পৰস্পৰ সংলগ্ন, আৰু সংলগ্ন পিঠি কেতিয়াও বিপৰীত নহয়। 1, 2, 3 একে কোণত থকা বাবে 2 আৰু 3 দুয়ো 1-ৰ সংলগ্ন, সেয়ে 1-ৰ বিপৰীত 2 বা 3 হ'ব নোৱাৰে।"
+        "en": "Faces that meet at one corner are all adjacent, and an adjacent face can never be opposite, so 2 and 3 are both adjacent to 1.",
+        "as": "একে কোণত মিলা পিঠিবোৰ পৰস্পৰ সংলগ্ন, আৰু সংলগ্ন পিঠি কেতিয়াও বিপৰীত নহয়, সেয়ে 2 আৰু 3 দুয়ো 1-ৰ সংলগ্ন।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Drawing one line from a vertex to the opposite side splits the triangle into 2 smaller triangles.",
-        "as": "এটা শীৰ্ষবিন্দুৰ পৰা বিপৰীত বাহুলৈ এডাল ৰেখা টানিলে ত্ৰিভুজটো 2 টা সৰু ত্ৰিভুজত বিভক্ত হয়।"
+        "en": "One line from a vertex to the opposite side cuts the triangle into two smaller triangles, so there are 2.",
+        "as": "শীৰ্ষবিন্দুৰ পৰা বিপৰীত বাহুলৈ এডাল ৰেখাই ত্ৰিভুজটো দুটা সৰু ত্ৰিভুজত কাটে, সেয়ে মুঠতে ত্ৰিভুজ 2 টা হয়।"
       }
     },
     {
@@ -214,25 +214,25 @@
       "options": [
         {
           "en": "F",
-          "as": "F"
+          "as": "F (আখৰ)"
         },
         {
           "en": "H",
-          "as": "H"
+          "as": "H (আখৰ)"
         },
         {
           "en": "L",
-          "as": "L"
+          "as": "L (আখৰ)"
         },
         {
           "en": "P",
-          "as": "P"
+          "as": "P (আখৰ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "H has point (rotational) symmetry, so it looks unchanged after a 180° rotation; F, L and P point in different directions after rotation.",
-        "as": "H ৰ ঘূৰ্ণন সমমিতি আছে, সেয়ে 180° ঘূৰালে ই একে দেখা যায়; F, L আৰু P ঘূৰালে বেলেগ দিশলৈ যায়।"
+        "en": "The letter H turns onto itself after half a turn, while F, L and P all end up pointing the other way.",
+        "as": "H আখৰ আধা পাক ঘূৰালে নিজৰ ওপৰতেই পৰি থাকে, কিন্তু F, L আৰু P ঘূৰালে বেলেগ দিশলৈ যায় বুলি সহজে ক'ব পাৰি।"
       }
     },
     {
@@ -246,22 +246,22 @@
           "as": "8"
         },
         {
-          "en": "6",
-          "as": "6"
-        },
-        {
           "en": "12",
           "as": "12"
+        },
+        {
+          "en": "6",
+          "as": "6"
         },
         {
           "en": "1",
           "as": "1"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "In a 3×3×3 painted cube, small cubes with exactly one face painted lie at the centre of each of the 6 faces, giving 6.",
-        "as": "3×3×3 ৰঙা ঘনকত কেৱল এটা পিঠি ৰঙা সৰু ঘনকবোৰ 6 টা পিঠিৰ প্ৰতিখনৰ কেন্দ্ৰত থাকে, সেয়ে মুঠ 6 টা।"
+        "en": "A cube has six faces, and one piece at the centre of each face carries paint on exactly one side, so 6.",
+        "as": "ঘনকৰ ছখন পিঠি থাকে, আৰু প্ৰতিখন পিঠিৰ কেন্দ্ৰৰ টুকুৰাত এটাহে পিঠি ৰঙা থাকে, সেয়ে মুঠতে 6 টা পোৱা যায়।"
       }
     },
     {
@@ -275,22 +275,22 @@
           "as": "6"
         },
         {
-          "en": "12",
-          "as": "12"
+          "en": "24",
+          "as": "24"
         },
         {
           "en": "8",
           "as": "8"
         },
         {
-          "en": "24",
-          "as": "24"
+          "en": "12",
+          "as": "12"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Cubes with exactly two faces painted lie on the edges excluding the corners; a cube has 12 edges, each giving one such cube, so 12.",
-        "as": "2 পিঠি ৰঙা সৰু ঘনকবোৰ কাষত (কোণ বাদ দি) থাকে; ঘনকৰ 12 ডাল কাষ থাকে, প্ৰতিডালৰ পৰা এটাকৈ, মুঠ 12।"
+        "en": "Pieces with two painted faces sit along the edges away from the corners, and a cube has twelve edges, so 12.",
+        "as": "দুই পিঠি ৰঙা টুকুৰাবোৰ কোণ এৰি কাষৰ মাজত থাকে, আৰু ঘনকৰ বাৰডাল কাষ থাকে, সেয়ে মুঠতে 12 টা পোৱা যায়।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The number of shaded squares increases by one in each step (1, 2, 3), so the next figure has 4 shaded squares.",
-        "as": "ছাঁ দিয়া বৰ্গৰ সংখ্যা প্ৰতিটো ধাপত এটা বাঢ়ে (1, 2, 3), সেয়ে পৰৱৰ্তী চিত্ৰত 4 টা ছাঁ দিয়া বৰ্গ থাকিব।"
+        "en": "The shaded squares go up by one each time, 1 then 2 then 3, so the next figure has 4 shaded squares.",
+        "as": "ছাঁ দিয়া বৰ্গ প্ৰতিবাৰ এটাকৈ বাঢ়ে, 1 পিছত 2 পিছত 3, সেয়ে পৰৱৰ্তী চিত্ৰত 4 টা ছাঁ দিয়া বৰ্গ থাকিব।"
       }
     },
     {
@@ -329,12 +329,12 @@
       },
       "options": [
         {
-          "en": "1",
-          "as": "1"
-        },
-        {
           "en": "Infinite",
           "as": "অসীম"
+        },
+        {
+          "en": "1",
+          "as": "1"
         },
         {
           "en": "2",
@@ -345,16 +345,16 @@
           "as": "4"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Every diameter of a circle is a line of symmetry, and a circle has infinitely many diameters, so it has infinite lines of symmetry.",
-        "as": "বৃত্তৰ প্ৰতিটো ব্যাস এডাল সমমিতি ৰেখা, আৰু বৃত্তত অসীম সংখ্যক ব্যাস থাকে, সেয়ে বৃত্তৰ সমমিতি ৰেখা অসীম।"
+        "en": "Every diameter of a circle is an axis of symmetry, and there are infinitely many diameters, so the count is infinite.",
+        "as": "বৃত্তৰ প্ৰতিটো ব্যাস এডাল সমমিতি অক্ষ, আৰু বৃত্তত ব্যাস অসীম সংখ্যক থাকে, সেয়ে সমমিতি ৰেখাও অসীম হয়।"
       }
     },
     {
       "q": {
-        "en": "Minimum number of faces in a polyhedron (Euler) commonly taught as tetrahedron has faces = ?",
-        "as": "সাধাৰণতে শিকোৱা ন্যূনতম বহুতলক (টেট্ৰাহেড্ৰন)ৰ পিঠি?"
+        "en": "What is the minimum number of faces a closed polyhedron can have?",
+        "as": "এটা বদ্ধ বহুতলকৰ ন্যুনতম কিমান পিঠি থাকিব পাৰে?"
       },
       "options": [
         {
@@ -376,14 +376,14 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The tetrahedron is the simplest polyhedron and has the minimum number of faces, namely 4 triangular faces.",
-        "as": "টেট্ৰাহেড্ৰন আটাইতকৈ সৰল বহুতলক, ইয়াৰ ন্যূনতম সংখ্যক অৰ্থাৎ 4 টা ত্ৰিভুজাকাৰ পিঠি থাকে।"
+        "en": "Four faces is the fewest any closed polyhedron can have, and the tetrahedron is the solid that reaches it.",
+        "as": "বদ্ধ বহুতলকৰ ন্যূনতম চাৰিখন পিঠি হ'ব পাৰে, আৰু টেট্ৰাহেড্ৰনেই সেই সংখ্যাত উপনীত হয় বুলি সহজে ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "Odd one: Square, Rectangle, Rhombus, Circle",
-        "as": "বেলেগটো: বৰ্গ, আয়ত, ৰম্বছ, বৃত্ত"
+        "en": "Which of these four shapes is the odd one out?",
+        "as": "এই চাৰিটা আকৃতিৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -405,8 +405,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Square, rectangle and rhombus are all quadrilaterals with four straight sides, while a circle has no straight sides, so circle is the odd one.",
-        "as": "বৰ্গ, আয়ত আৰু ৰম্বছ সকলো চাৰি সৰল বাহুৰ চতুৰ্ভুজ, কিন্তু বৃত্তৰ কোনো সৰল বাহু নাই, সেয়ে বৃত্তটোৱেই বেলেগ।"
+        "en": "A square, a rectangle and a rhombus all have four straight sides, while a circle has none, so the circle is the odd one.",
+        "as": "বৰ্গ, আয়ত আৰু ৰম্বছৰ চাৰিটা সৰল বাহু থাকে, কিন্তু বৃত্তৰ এটাও সৰল বাহু নাই, সেয়ে বৃত্তটো বেলেগ হয়।"
       }
     },
     {
@@ -416,26 +416,26 @@
       },
       "options": [
         {
-          "en": "4",
-          "as": "4"
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "2",
           "as": "2"
         },
         {
-          "en": "8",
-          "as": "8"
+          "en": "4",
+          "as": "4"
         },
         {
           "en": "16",
           "as": "16"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Folding the paper into 8 layers (3 folds) and punching 1 hole makes one hole in every layer, so 8 holes appear on unfolding.",
-        "as": "কাগজ 8 স্তৰ কৰি (3 বাৰ ভাঁজ) 1 ফুটা কৰিলে প্ৰতিটো স্তৰত এটাকৈ ফুটা হয়, সেয়ে মেলিলে 8 টা ফুটা দেখা যায়।"
+        "en": "Three folds give eight layers, and one punch passes through every layer, so unfolding shows eight holes.",
+        "as": "তিনিবাৰ ভাঁজে আঠটা স্তৰ কৰে, আৰু এটা ফুটা প্ৰতিটো স্তৰ ভেদ কৰে, সেয়ে মেলিলে আঠটা ফুটা দেখা যায় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A cone has a circular base and a single vertex (apex), unlike the cylinder, sphere or cube.",
-        "as": "শঙ্কুৰ বৃত্তাকাৰ ভিত্তি আৰু এটা শীৰ্ষবিন্দু থাকে; চিলিণ্ডাৰ, গোলক বা ঘনকৰ এনে নহয়।"
+        "en": "A cone is the solid with a circular base and one vertex, which the cylinder, the sphere and the cube lack.",
+        "as": "শঙ্কুৱেই বৃত্তাকাৰ ভিত্তি আৰু এটা শীৰ্ষবিন্দু থকা ঘনবস্তু, চিলিণ্ডাৰ, গোলক বা ঘনকৰ এনে নহয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -478,22 +478,22 @@
           "as": "2"
         },
         {
-          "en": "6",
-          "as": "6"
-        },
-        {
           "en": "4",
           "as": "4"
+        },
+        {
+          "en": "6",
+          "as": "6"
         },
         {
           "en": "8",
           "as": "8"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The two diagonals divide a square into 4 triangular regions meeting at the centre, so 4 triangles are formed.",
-        "as": "দুয়ো কৰ্ণই বৰ্গক কেন্দ্ৰত মিলা 4 টা ত্ৰিভুজাকাৰ অঞ্চলত ভাগ কৰে, সেয়ে 4 টা ত্ৰিভুজ গঠন হয়।"
+        "en": "Both diagonals meet at the centre and cut the square into four triangles, so four triangles are formed.",
+        "as": "দুয়ো কৰ্ণই কেন্দ্ৰত মিলি বৰ্গক চাৰিটা ত্ৰিভুজাকাৰ ভাগত কাটে, সেয়ে মুঠতে 4 টা ত্ৰিভুজ গঠন হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -504,31 +504,31 @@
       "options": [
         {
           "en": "I",
-          "as": "I"
+          "as": "I (আখৰ)"
         },
         {
           "en": "N",
-          "as": "N"
+          "as": "N (আখৰ)"
         },
         {
           "en": "H",
-          "as": "H"
+          "as": "H (আখৰ)"
         },
         {
           "en": "X",
-          "as": "X"
+          "as": "X (আখৰ)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "A water image is the vertical flip of a figure; H is symmetric both top-to-bottom and left-to-right, so its water image is also H.",
-        "as": "জল প্ৰতিবিম্বত আকৃতি ওপৰ-তল উলটি যায়; H ওপৰ-তল আৰু বাওঁ-সোঁ দুয়ো দিশত সমমিত, সেয়ে ইয়াৰ জল প্ৰতিবিম্বও H।"
+        "en": "A water image flips a figure top to bottom, and H is symmetric in both directions, so it comes back as H.",
+        "as": "জল প্ৰতিবিম্বে আকৃতি ওপৰ-তল উলটি দিয়ে, আৰু H দুয়ো দিশত সমমিত, সেয়ে ই আকৌ H হৈ ঘূৰি আহে বুলি ক'ব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "A cube net cannot have which arrangement?",
-        "as": "ঘনকৰ নেট কোনটো নহ’ব?"
+        "en": "Which of these six-square arrangements fails to fold into a cube?",
+        "as": "তলৰ কোনটো ছখন বৰ্গৰ বিন্যাস ঘনকত ভাঁজ কৰি গঠন কৰাত ব্যৰ্থ হয়?"
       },
       "options": [
         {
@@ -540,18 +540,18 @@
           "as": "টি আকৃতি"
         },
         {
-          "en": "A 2×3 rectangle of 6 squares",
-          "as": "2×3 আয়তত 6 বৰ্গ"
+          "en": "A zigzag of 6 squares",
+          "as": "6 বৰ্গৰ জিগজেগ"
         },
         {
-          "en": "A zigzag of 6 valid tree",
-          "as": "বৈধ জিগজেগ"
+          "en": "A 2×3 rectangle of 6 squares",
+          "as": "2×3 আয়তত 6 বৰ্গ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "A 2×3 block of six squares folds onto itself with overlapping faces and cannot close into a cube; valid cube nets are cross or T-type arrangements instead.",
-        "as": "6 টা বৰ্গৰ 2×3 আয়তটো ভাঁজ কৰিলে বৰ্গবোৰ ওপৰত পৰি যায় আৰু বন্ধ ঘনক নহয়; ক্ৰছ বা টি আকৃতিৰ নেটেহে ঘনক গঠন কৰে।"
+        "en": "Six squares in a 2 by 3 block overlap when folded, so that block fails to close into a cube, unlike the cross and T shapes.",
+        "as": "2×3 বিন্যাসত ছখন বৰ্গ ভাঁজ কৰিলে ওপৰত পৰি যায়, সেয়ে সেয়া ঘনকত পৰিণত নহয়, ক্ৰছ বা টি আকৃতিয়ে হয়।"
       }
     },
     {
@@ -561,8 +561,8 @@
       },
       "options": [
         {
-          "en": "90°",
-          "as": "90°"
+          "en": "180°",
+          "as": "180°"
         },
         {
           "en": "60°",
@@ -573,14 +573,14 @@
           "as": "0°"
         },
         {
-          "en": "180°",
-          "as": "180°"
+          "en": "90°",
+          "as": "90°"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "At 6:00 the hour hand points to 6 and the minute hand to 12, which are exactly opposite, forming a straight angle of 180°.",
-        "as": "6:00 বজাত ঘণ্টাৰ কাঁটাই 6 আৰু মিনিটৰ কাঁটাই 12 দেখুৱায়, ই দুয়ো পোনপটীয়া বিপৰীত, সেয়ে সৰল কোণ 180° হয়।"
+        "en": "At six o'clock the hands point to 12 and 6, exactly opposite each other, so the angle between them is 180 degrees.",
+        "as": "ছয় বজাত ঘণ্টাৰ কাঁটা 12 ত আৰু মিনিটৰ কাঁটা 6 ত থাকে, পৰস্পৰ পোনপটীয়া বিপৰীত, সেয়ে কোণ 180 ডিগ্ৰী।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "For an m×n grid, the number of rectangles is [m(m+1)/2] × [n(n+1)/2]; for a 2×3 grid this is 3 × 6 = 18.",
-        "as": "m×n গ্ৰিডত আয়তৰ সংখ্যা = [m(m+1)/2] × [n(n+1)/2]; 2×3 গ্ৰিডৰ বাবে 3 × 6 = 18।"
+        "en": "In an m by n grid the count is m(m+1)/2 times n(n+1)/2, which for a 2 by 3 grid gives 3 times 6, that is 18.",
+        "as": "m × n গ্ৰিডত আয়তৰ সংখ্যা m(m+1)/2 × n(n+1)/2, 2×3 গ্ৰিডৰ বাবে 3 × 6 = 18 টা আয়ত পোৱা যায় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -627,18 +627,18 @@
           "as": "সদায় 90°"
         },
         {
-          "en": "Always 180° only",
-          "as": "কেৱল সদায় 180°"
-        },
-        {
           "en": "Equal",
           "as": "সমান"
+        },
+        {
+          "en": "Always 180° only",
+          "as": "কেৱল সদায় 180°"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "When a transversal cuts two parallel lines, each pair of alternate interior angles is equal.",
-        "as": "এডাল ট্ৰান্সভাৰ্চেলে দুডাল সমান্তৰাল ৰেখাক কাটিলে একান্তৰ অন্তঃকোণৰ প্ৰতিটো যোৰ সমান হয়।"
+        "en": "A transversal cutting two parallel lines makes each pair of alternate interior angles equal to each other.",
+        "as": "দুডাল সমান্তৰাল ৰেখাক ট্ৰান্সভাৰ্চেলে কাটিলে একান্তৰ অন্তঃকোণৰ প্ৰতিটো যোৰ পৰস্পৰ সমান হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -666,37 +666,37 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A triangular prism has 2 triangular bases and 3 rectangular lateral faces, giving 2 + 3 = 5 faces.",
-        "as": "ত্ৰিভুজ ভিত্তিৰ প্ৰিজমৰ 2 টা ত্ৰিভুজাকাৰ ভিত্তি আৰু 3 টা আয়তাকাৰ পাৰ্শ্বপিঠি থাকে, মুঠ 2 + 3 = 5 পিঠি।"
+        "en": "A triangular prism has two triangular bases and three rectangular sides, which gives five faces in all.",
+        "as": "ত্ৰিভুজ ভিত্তিৰ প্ৰিজমত দুটা ত্ৰিভুজাকাৰ ভিত্তি আৰু তিনিটা আয়তাকাৰ পাৰ্শ্ব থাকে, সেয়ে মুঠ পাঁচ পিঠি।"
       }
     },
     {
       "q": {
-        "en": "Which figure is symmetric about both axes among: F, L, P, O?",
-        "as": "তলৰ কোনটো দুয়ো অক্ষত সমমিত: F, L, P, O?"
+        "en": "Which of these four letters is symmetric about both axes?",
+        "as": "এই চাৰিটা আখৰৰ কোনটো দুয়ো অক্ষৰ সাপেক্ষে সমমিত?"
       },
       "options": [
         {
           "en": "F",
-          "as": "F"
-        },
-        {
-          "en": "L",
-          "as": "L"
-        },
-        {
-          "en": "P",
-          "as": "P"
+          "as": "F (আখৰ)"
         },
         {
           "en": "O",
-          "as": "O"
+          "as": "O (আখৰ)"
+        },
+        {
+          "en": "P",
+          "as": "P (আখৰ)"
+        },
+        {
+          "en": "L",
+          "as": "L (আখৰ)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "O is a circle, symmetric about every axis through its centre, so it is symmetric about both axes; F, L and P are not.",
-        "as": "O এটা বৃত্ত, ইয়াৰ কেন্দ্ৰৰ মাজেৰে যোৱা প্ৰতিটো অক্ষত সমমিত, সেয়ে দুয়ো অক্ষতো সমমিত; F, L আৰু P নহয়।"
+        "en": "The letter O is a closed loop, symmetric about every axis through its centre, while F, L and P have no such axis.",
+        "as": "O আখৰ এটা বন্ধ বৃত্ত, কেন্দ্ৰৰ মাজেৰে যোৱা প্ৰতিটো অক্ষতে সমমিত, কিন্তু F, L আৰু P ৰ এনে কোনো অক্ষ নাই।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The number of faces is a shape property; doubling each side of a cube changes its size and volume but it still has 6 faces.",
-        "as": "পিঠিৰ সংখ্যা এটা আকৃতিৰ ধৰ্ম; ঘনকৰ প্ৰতি বাহু দুগুণ কৰিলে আকাৰ আৰু আয়তন সলনি হয়, কিন্তু পিঠি 6-এই থাকে।"
+        "en": "The number of faces belongs to the shape, so enlarging a cube changes its size and volume but it still has 6 faces.",
+        "as": "পিঠিৰ সংখ্যা আকৃতিৰেই ধৰ্ম, ঘনক ডাঙৰ কৰিলে তাৰ আকাৰ আৰু আয়তন সলনি হয়, কিন্তু পিঠি 6-এই থাকে বুলি ক'ব পাৰি।"
       }
     }
   ]
