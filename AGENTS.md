@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 445 ledgers (batch numbers 1 to 446, **383 was never used**) |
+| Audited with a ledger | 446 ledgers (batch numbers 1 to 447, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 37 files, 925 questions — `reasoning/verbal-reasoning` in progress (sets 1-3 done, 7 left). Then science biology/chemistry/physics (30) |
-| Questions scanned | 15,791 |
+| Left | 36 files, 900 questions — `reasoning/verbal-reasoning` in progress (sets 1-4 done, 6 left). Then science biology/chemistry/physics (30) |
+| Questions scanned | 15,816 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,586 |
+| Explanations improved | 13,607 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-4.json` (batch 447) |
+| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-5.json` (batch 448) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 447, a 45 degree turn cannot pass rule A
+
+`reasoning/verbal-reasoning/set-4.json`, deep mode: **0 wrong keys**, 6 rule A fixes, 3 language fixes, 21 explanations
+rewritten, **11 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A 45 degree turn cannot pass rule A.** If the given is `North-East` and the asked figure is `South-East`, the answer
+  `East` is inside the asked compound, and no wording can change that. Only a **quarter turn** leaves the answer outside the
+  stem, so the item moved to `West becomes South, then East becomes?` with the answer North.
+- **A stem can list more numbers than there are options**, again (Q6 listed six for four options).
+- **The negative frame is caught at once.** `Which pair is not a pair of opposites?` tripped rule E; it had to be rebuilt as
+  `Which pair is of a different kind?`, not softened.
+- **Same blocked skeleton** with run 7.
 
 ### Batch 446, the letter count found a second correct option
 
