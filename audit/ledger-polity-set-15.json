@@ -1,0 +1,153 @@
+{
+ "batch": 339,
+ "file": "data/mock-test/gk/polity/set-15.json",
+ "subject": "Political Science - Judiciary: Jurisdiction & Courts",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 8,
+  "wrong_figure": 0,
+  "structural": 9,
+  "over_claim": 1,
+  "duplicate_fact": 0,
+  "defects_total": 9,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 9,
+  "total_corrections": 9,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Judiciary, jurisdiction and courts, strict pass over all 25. Sixteen held on pages that state the point outright: the Supreme Court jurisdiction table gives 124, 129, 131, 136, 137, 138, 141 and 142; the Court of record page gives 215; the High courts of India page gives 141 and 217; the Advocate general page gives 165; the Judiciary of India page gives 214 and 226; the Gujarat High Court page gives 227; the Department of Appointment and Personnel page gives 235; the Governor page cites 233. Nine needed work. Eight asked for an Article no page carries: 222, 132, 134, 127, 128, 224, 228 and 216. The Supreme Court page only ever says 'Articles 132, 133 and 134' together, so the constitutional and criminal appeal questions could not be kept apart. Each moved to a listed Article: 131, 141, 124, 138, 145, 226, 227 and 214. The ninth was an option that over-claimed: Q23's key said salaries are charged on the Consolidated Fund, while the Judicial independence page says fixed service conditions.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 4,
+   "type": "unsourced_claim",
+   "detail": "Article 222 on no page; moved to Article 131."
+  },
+  {
+   "q": 10,
+   "type": "unsourced_claim",
+   "detail": "132 never singled out; moved to Article 141."
+  },
+  {
+   "q": 11,
+   "type": "unsourced_claim",
+   "detail": "134 never singled out; moved to Article 124."
+  },
+  {
+   "q": 16,
+   "type": "unsourced_claim",
+   "detail": "Article 127 on no page; moved to Article 138."
+  },
+  {
+   "q": 17,
+   "type": "unsourced_claim",
+   "detail": "Article 128 on no page; moved to Article 145."
+  },
+  {
+   "q": 19,
+   "type": "unsourced_claim",
+   "detail": "Article 224 on no page; moved to Article 226."
+  },
+  {
+   "q": 20,
+   "type": "unsourced_claim",
+   "detail": "Article 228 on no page; moved to Article 227."
+  },
+  {
+   "q": 21,
+   "type": "unsourced_claim",
+   "detail": "Article 216 only inside a citation; moved to Article 214."
+  },
+  {
+   "q": 23,
+   "type": "over_claim",
+   "detail": "option claimed salaries charged on the Consolidated Fund; page says fixed service conditions."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   4,
+   10,
+   11,
+   16,
+   17,
+   19,
+   20,
+   21
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   4,
+   10,
+   11,
+   16,
+   17,
+   19,
+   20,
+   21
+  ],
+  "option_text": [
+   4,
+   10,
+   11,
+   16,
+   17,
+   19,
+   20,
+   21,
+   23
+  ]
+ },
+ "language": {
+  "q": [
+   23
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 339,
+  "picked": [
+   1,
+   4,
+   14,
+   16,
+   20
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 15,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-15.json",
+  "audit/ledger-polity-set-15.json",
+  "audit/report-batch-339.md"
+ ]
+}

@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 338 (batches 1 to 338) |
+| Audited with a ledger | 339 (batches 1 to 339) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 14 GK files, 350 questions |
-| Questions scanned | 13,116 |
+| Left | 13 GK files, 325 questions |
+| Questions scanned | 13,141 |
 | Wrong answers fixed | 685, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,312 |
-| Explanations improved | 10,973 |
+| Structural fixes (answer text did not match its option) | 3,321 |
+| Explanations improved | 10,998 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-15.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-16.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,17 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 339, the encyclopaedia groups 132, 133 and 134 together
+
+The Supreme Court of India page lists appellate jurisdiction as "Articles 132, 133 and 134" in one row and
+never separates them, so no question that asks which of the three covers constitutional appeals, and no
+question that asks which covers criminal appeals, can be settled from Wikipedia. The same wall stood in front
+of Articles 222, 127, 128, 224, 228 and 216. Eight questions moved to Articles the pages do name - 131, 141,
+124, 138, 145, 226, 227 and 214. The ninth defect was an option that said salaries are charged on the
+Consolidated Fund, where the Judicial independence page says fixed service conditions.
+
+Lesson: a wikitable row that bundles several Articles into one description sources none of them separately.
 
 ### Batch 338, Article 114(3) sitting under an Article 266 key
 
