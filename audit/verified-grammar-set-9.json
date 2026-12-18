@@ -1,0 +1,294 @@
+{
+ "batch": 382,
+ "file": "data/mock-test/english/grammar/set-9.json",
+ "subject": "English Grammar (Set 9)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 12,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "an",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Silent letter gives no heir/honest example"
+  },
+  {
+   "q": 1,
+   "answer": "No article",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "English articles never states the proper-name rule"
+  },
+  {
+   "q": 2,
+   "answer": "cacti",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|cactus||cactuses/cacti (in [[Arizona]] many people avoid either choice with ''cactus'' as both singular and plural)",
+   "verdict": "confirmed",
+   "note": "the page gives both plurals for cactus, which is why the stem had to ask for the Latin one"
+  },
+  {
+   "q": 3,
+   "answer": "Sheep",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "Some nouns have identical singular and plural ([[zero (linguistics)|zero]] inflection). Many of these are the names of animals: *''bison'' *''buffalo'' ... *''sheep''",
+   "verdict": "confirmed",
+   "note": "the page's zero-inflection list names sheep, the fact Q3 tests"
+  },
+  {
+   "q": 4,
+   "answer": "knowledge",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'knowledge abstract noun': no article"
+  },
+  {
+   "q": 5,
+   "answer": "constellation",
+   "source": "https://en.wikipedia.org/wiki/Constellation",
+   "quote": "Group of stars on the celestial sphere",
+   "verdict": "confirmed",
+   "note": "the short description is exactly 'group of stars'"
+  },
+  {
+   "q": 6,
+   "answer": "myself",
+   "source": "https://en.wikipedia.org/wiki/Reflexive_pronoun",
+   "quote": "reflexive pronouns function as [[emphatic pronoun]]s that highlight or emphasize the individuality or particularity of the noun",
+   "verdict": "confirmed",
+   "note": "the quote is the emphatic use Q6 tests"
+  },
+  {
+   "q": 7,
+   "answer": "whom",
+   "source": "https://en.wikipedia.org/wiki/Relative_pronoun",
+   "quote": "The relative pronouns in English are ''who'' (with ''whom''), ''whose'', ''which''",
+   "verdict": "confirmed",
+   "note": "the quote lists whom as the objective relative pronoun"
+  },
+  {
+   "q": 8,
+   "answer": "Each",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'each of the boys singular': no article"
+  },
+  {
+   "q": 9,
+   "answer": "his",
+   "source": "https://en.wikipedia.org/wiki/English_possessive",
+   "quote": "for possessive determiners and possessive pronouns, such as ''my'' and ''mine'' or ''your'' and ''yours''",
+   "verdict": "confirmed",
+   "note": "the quote names the possessive determiners Q9 needs"
+  },
+  {
+   "q": 10,
+   "answer": "worse",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "| bad || rowspan=\"3\" | worse || rowspan=\"3\" | worst",
+   "verdict": "confirmed",
+   "note": "the comparison table gives bad -> worse -> worst"
+  },
+  {
+   "q": 11,
+   "answer": "farthest",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "| rowspan=\"2\" | far || farther || farthest",
+   "verdict": "confirmed",
+   "note": "the same table gives far -> farther -> farthest"
+  },
+  {
+   "q": 12,
+   "answer": "since",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'since point of time': no article"
+  },
+  {
+   "q": 13,
+   "answer": "to",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'married to': no article"
+  },
+  {
+   "q": 14,
+   "answer": "Although",
+   "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+   "quote": "The most common subordinating conjunctions in English include ''after'', ''although'', ''as'', ''as far as''",
+   "verdict": "confirmed",
+   "note": "the quote lists although among the subordinating conjunctions"
+  },
+  {
+   "q": 15,
+   "answer": "is",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Mathematics never states the singular-verb rule"
+  },
+  {
+   "q": 16,
+   "answer": "had written",
+   "source": "https://en.wikipedia.org/wiki/Pluperfect",
+   "quote": "Examples in English are: \"we ''had arrived''\" before the game began",
+   "verdict": "confirmed",
+   "note": "the quote is the had + participle before another past action pattern"
+  },
+  {
+   "q": 17,
+   "answer": "have lived",
+   "source": "https://en.wikipedia.org/wiki/Uses_of_English_verb_forms",
+   "quote": "The [[progressive aspect|progressive]] or '''continuous''' aspect is used to denote a temporary action or state that began at a previous time and continues into the present time",
+   "verdict": "confirmed",
+   "note": "the quote is the present perfect definition Q17 needs"
+  },
+  {
+   "q": 18,
+   "answer": "The lesson will be explained by the teacher.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "In sentences using the active voice, the subject is the {{em|performer}} of the action",
+   "verdict": "confirmed",
+   "note": "the quote defines the active voice, the starting point of Q18"
+  },
+  {
+   "q": 19,
+   "answer": "The police caught the thief.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "The recipient of a sentence's action is referred to as the [[Patient (grammar)|patient]]",
+   "verdict": "confirmed",
+   "note": "the quote defines the patient, which the active sentence restores"
+  },
+  {
+   "q": 20,
+   "answer": "He said that he had finished his work.",
+   "source": "https://en.wikipedia.org/wiki/Indirect_speech",
+   "quote": "The tense changes illustrated above (also called ''backshifting''), which occur because the main verb (\"said\", \"asked\") is in the past tense",
+   "verdict": "confirmed",
+   "note": "the quote is the backshift Q20 tests"
+  },
+  {
+   "q": 21,
+   "answer": "must",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the modal page shows 'must not' but never calls it a prohibition"
+  },
+  {
+   "q": 22,
+   "answer": "can't he",
+   "source": "https://en.wikipedia.org/wiki/Tag_question",
+   "quote": "*''You don't remember my name, '''do you?'''''",
+   "verdict": "confirmed",
+   "note": "the quote is a negative statement with a positive tag; Q22 is the mirror case"
+  },
+  {
+   "q": 23,
+   "answer": "will",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'unless': no article"
+  },
+  {
+   "q": 24,
+   "answer": "He is senior to me.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'senior to': no article"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "field": "stem",
+   "was": "She is ___ honest girl.",
+   "now": "He is ___ heir to the throne.",
+   "source": null,
+   "quote": null,
+   "why": "same adjective and same silent-h point as set-1 Q0 ('He is ___ honest man.'), the duplicate recorded in batch 381. Heir keeps the silent h without repeating the sentence"
+  },
+  {
+   "q": 2,
+   "field": "stem",
+   "was": "The plural of 'cactus' is:",
+   "now": "Which is the Latin plural of 'cactus'?",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|cactus||cactuses/cacti",
+   "why": "English plurals gives BOTH cactuses and cacti as plurals, so 'cactuses' and 'cacti' were both correct options. Asking for the Latin plural makes cacti the only right answer and keeps cactuses as an honest distractor"
+  },
+  {
+   "q": 3,
+   "field": "stem",
+   "was": "The plural of 'sheep' is:",
+   "now": "Which noun has the same singular and plural form?",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "Some nouns have identical singular and plural (zero inflection) ... *''sheep''",
+   "why": "rule A: the answer 'sheep' was printed in the stem. The new stem keeps the fact and moves the answer into the options. A grazing sentence was not usable because set-10 Q3 already uses 'Ten ___ were grazing in the field.' for deer"
+  },
+  {
+   "q": 21,
+   "field": "stem",
+   "was": "You ___ not smoke here.",
+   "now": "Which modal verb expresses a strong prohibition?",
+   "source": null,
+   "quote": null,
+   "why": "may not, must not, should not and can not are all grammatical in that blank, so the item had four answers. Asking for the prohibition modal leaves must as the only answer"
+  },
+  {
+   "q": 6,
+   "field": "stem_as",
+   "was": "মই নিজেই কামটো কৰিলোঁ।",
+   "now": "মই ___ কামটো কৰিলোঁ।",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem was a full translation with the blank filled in"
+  },
+  {
+   "q": 7,
+   "field": "stem_as",
+   "was": "আমি লগ পোৱা মহিলাগৰাকী মোৰ মাহী।",
+   "now": "আমি ___ লগ পোৱা মহিলাগৰাকী মোৰ মাহী।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 12,
+   "field": "stem_as",
+   "was": "তেওঁ সোমবাৰৰ পৰা অনুপস্থিত।",
+   "now": "তেওঁ সোমবাৰ ___ অনুপস্থিত।",
+   "source": null,
+   "quote": null,
+   "why": "same, and it printed পৰা, which is the answer since"
+  },
+  {
+   "q": 13,
+   "field": "stem_as",
+   "was": "তাই এজন চিকিৎসকৰ সৈতে বিবাহপাশত আবদ্ধ।",
+   "now": "তাই এজন চিকিৎসকৰ লগত বিবাহপাশত আবদ্ধ: 'She is married ___ a doctor.'",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem had no blank, and the natural postposition (সৈতে/লগত) would have cued 'with', so the gap sits in the quoted English sentence"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct, but three items were structurally broken and all three were found by reading, not by the tools. Q2 was the worst: English plurals gives BOTH cactuses and cacti as plurals of cactus, so two options were correct. It now asks for the Latin plural, which makes cacti the only answer and leaves cactuses as an honest distractor. Q3 broke rule A - the answer 'sheep' was printed in the stem - and the grazing frame was not available because set-10 Q3 already uses it for deer, so the item now asks which noun keeps one form for both numbers. Q21 had four grammatical answers: may not, must not, should not and can not all work in 'You ___ not smoke here', so it now asks which modal expresses a strong prohibition. Q0 was the duplicate recorded in batch 381 (honest man / honest girl) and is now heir, which keeps the silent h. Four Assamese stems were full translations with the blank filled in (Q6, Q7, Q12, Q13) and Q12 printed পৰা, the answer since. Keys sat at A6 B7 C4 D8 with a run of 2 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 15 of 25: English plurals twice (the cactus row and the zero-inflection list naming sheep), Constellation, Reflexive pronoun for the emphatic use, Relative pronoun, English possessive, both irregular-degree rows from Degrees of comparison, Conjunction for although, Pluperfect, Uses of English verb forms, English passive voice twice, Indirect speech for backshift and Tag question. Ten have no article, including 'must not' - the modal page shows the negation but never calls it a prohibition."
+ },
+ "blind_full": {
+  "seed": 382,
+  "answered": 25,
+  "correct": 25
+ },
+ "pending_cross_file": [
+  {
+   "files": "set-2 Q13 / set-7 Q15",
+   "fact": "neither he/Ram nor his friends + present",
+   "note": "still open; set-9 had no such item so it was not touched"
+  },
+  {
+   "files": "set-4 Q0 / set-9 Q24",
+   "fact": "senior takes to",
+   "note": "error-spotting vs sentence-choice, same fact; left as a rule repeat and recorded"
+  }
+ ]
+}

@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 381 (batches 1 to 381) |
+| Audited with a ledger | 382 (batches 1 to 382) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 101 files, 2,525 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 14,191 |
+| Left | 100 files, 2,500 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 14,216 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,444 |
-| Explanations improved | 12,048 |
+| Structural fixes (answer text did not match its option) | 3,447 |
+| Explanations improved | 12,073 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-9.json` (batch 382) |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-10.json` (batch 383) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 382, a right key does not make the other options wrong
+
+`english/grammar/set-9.json`, strict mode: 0 wrong keys, **3 structural** (two options correct, rule A, four
+grammatical modals), 1 duplicate closed, 15 of 25 quoted, blind read **25/25**.
+
+- `English plurals` gives `|cactus||cactuses/cacti` - **two** accepted plurals - so keying *cacti* and listing
+  *cactuses* made a correct word wrong. **Every option must be checked against the source, not just the key.**
+  The fix asked for the Latin plural.
+- The obvious fix for a rule-A item ("Ten ___ were grazing in the field.") was already set-10 Q3 with *deer*.
+  A fixed template silently creates a duplicate; check the frame, not only the answer.
+- Third four-answer modal item: "You ___ not smoke here" accepts may/must/should/can. Modal items must ask for the
+  function. Both modal fixes so far are function questions (permission, prohibition).
+- Closed the set-1 Q0 / set-9 Q0 duplicate (honest + an) by moving set-9 to *heir*. set-2 Q13 / set-7 Q15
+  (neither ... nor his friends) is **still open**.
 
 ### Batch 381, the scan is blind to same-fact-different-words
 
