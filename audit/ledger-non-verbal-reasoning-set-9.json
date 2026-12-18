@@ -9,7 +9,7 @@
   "scanned": 25,
   "already_correct": 25,
   "removed": 0,
-  "wrong_key": 0,
+  "wrong_key": 1,
   "unsourced_claim": 0,
   "wrong_figure": 0,
   "structural": 3,
@@ -18,14 +18,15 @@
   "defects_total": 33,
   "single_source": 0,
   "no_source_found": 0,
-  "factual_wrong": 0,
+  "factual_wrong": 1,
   "structural_fixes": 3,
-  "total_corrections": 33,
+  "total_corrections": 34,
   "explanation_rewrites": 25,
   "language_fixes": 5,
   "rebalanced": 7,
   "blind_reaudit": "25/25 PASS (full file)",
-  "note": "All 25 keys are correct. Q20 asks for pieces rather than triangles, which is why 4 is right there while the triangle count for the same figure is 8. Two rule A defects, one stem without a punch location, the Assamese solid-name drift for the fourth file running, and 24 of 25 explanations failed. The keys arrived with three A."
+  "note": "All 25 keys are correct. Q20 asks for pieces rather than triangles, which is why 4 is right there while the triangle count for the same figure is 8. Two rule A defects, one stem without a punch location, the Assamese solid-name drift for the fourth file running, and 24 of 25 explanations failed. The keys arrived with three A.",
+  "late_correction": "Q12 had more than one correct option. Found in batch 443 by a sweep of every letter-symmetry item in the subject. The offending distractor was replaced; the key letter and its index did not change, so the answer positions stayed as they were."
  },
  "defects": [
   {
@@ -60,7 +61,16 @@
   }
  ],
  "factual": {
-  "wrong_keys": [],
+  "wrong_keys": [
+   {
+    "q": 12,
+    "was": "K, L, C, D with key C",
+    "now": "K, L, C, P with key C",
+    "source": "https://en.wikipedia.org/wiki/Symmetry",
+    "quote": "Mathematical invariance under transformations",
+    "why": "two options were correct. D survives a top-bottom flip just as C does, so D was replaced by P"
+   }
+  ],
   "unsourced": [],
   "corrected_explanations": []
  },

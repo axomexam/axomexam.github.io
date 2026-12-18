@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 441 ledgers (batch numbers 1 to 442, **383 was never used**) |
+| Audited with a ledger | 442 ledgers (batch numbers 1 to 443, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 41 files, 1,025 questions — `reasoning/non-verbal-reasoning` in progress (sets 1-9 done, 1 left). Also open: reasoning verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,691 |
+| Left | 40 files, 1,000 questions — `reasoning/non-verbal-reasoning` **DONE (sets 1-10)**. Next: reasoning verbal (10 files), then science biology/chemistry/physics (30) |
+| Questions scanned | 15,716 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,505 |
+| Explanations improved | 13,530 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/non-verbal-reasoning/set-10.json` (batch 443) |
+| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-1.json` (batch 444) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 443, the letter-symmetry sweep
+
+`reasoning/non-verbal-reasoning/set-10.json`, last file of the subject, deep mode: **1 defect here plus 3 late ones**,
+2 rule A fixes, 6 language fixes, 25 explanations rewritten, **9 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The letter-symmetry sweep.** A capital that survives a top-bottom flip is one of **B C D E H I O X**; for a vertical
+  mirror it is **A H I M O T U V W X Y**. A "which letter looks the same" item must offer exactly one of those. The sweep
+  found four offenders: set-1 Q21 had **three** correct options (C, B, E), and set-7 Q12 (E), set-9 Q12 (D) and set-10 Q12
+  (D) had two each. Only the distractor was changed, so keys and positions stayed put.
+- **Digit items are different** because the stem names one digit, so only one option can be its image.
+- **Nine swaps, ten B** (A7 B10 C5 D3). Again the run was only 3.
+- **Assamese solid names, fifth file running** (শংকু / চুঙা in sets 6 to 10). All five now normalised, so the bank-wide
+  check for this subject is done.
+- **Late corrections go in their own file's ledger**, or the counter double counts them.
 
 ### Batch 442, pieces and triangles are different counts
 

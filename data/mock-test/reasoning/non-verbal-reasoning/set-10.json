@@ -11,25 +11,25 @@
       "options": [
         {
           "en": "STOP",
-          "as": "STOP"
+          "as": "STOP (আখৰ)"
         },
         {
           "en": "POTS",
-          "as": "POTS"
+          "as": "POTS (আখৰ)"
         },
         {
           "en": "SOPT",
-          "as": "SOPT"
+          "as": "SOPT (আখৰ)"
         },
         {
           "en": "TOSP",
-          "as": "TOSP"
+          "as": "TOSP (আখৰ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "A vertical mirror reverses the order of the letters, so STOP becomes POTS.",
-        "as": "উলম্ব দাপোনে আখৰৰ ক্ৰম ওলোটা কৰে, সেয়ে STOP → POTS।"
+        "en": "A vertical mirror reverses the left-to-right order of the letters but keeps their shapes, so STOP reads as POTS.",
+        "as": "উলম্ব দাপোনে আখৰৰ বাওঁ-সোঁ ক্ৰম ওলোটা কৰি ৰূপ একেই ৰাখে, সেয়ে STOP ৰ প্ৰতিবিম্ব POTS হয় সেয়ে উত্তৰটো POTS হয়।"
       }
     },
     {
@@ -40,31 +40,31 @@
       "options": [
         {
           "en": "H",
-          "as": "H"
+          "as": "H (আখৰ)"
         },
         {
           "en": "N",
-          "as": "N"
+          "as": "N (আখৰ)"
         },
         {
           "en": "M",
-          "as": "M"
+          "as": "M (আখৰ)"
         },
         {
           "en": "W",
-          "as": "W"
+          "as": "W (আখৰ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "H is symmetric about a horizontal axis, so its water image is also H.",
-        "as": "H আড় অক্ষৰ সাপেক্ষে সমমিত, সেয়ে ইয়াৰ জল প্ৰতিবিম্বও H।"
+        "en": "The letter H is symmetric about a horizontal axis, so its top-to-bottom reflection is the letter H again.",
+        "as": "H আখৰ অনুভূমিক অক্ষৰ সাপেক্ষে সমমিত, সেয়ে ইয়াৰ ওপৰ-তল প্ৰতিফলনো H হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো H।"
       }
     },
     {
       "q": {
-        "en": "Which is the odd one: square, rectangle, rhombus, circle?",
-        "as": "কোনটো বেলেগ: বৰ্গ, আয়ত, ৰম্বাছ, বৃত্ত?"
+        "en": "Which of these four figures is the odd one out?",
+        "as": "এই চাৰিটা চিত্ৰৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -86,8 +86,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Square, rectangle and rhombus are four-sided figures, while a circle has no straight sides.",
-        "as": "বৰ্গ, আয়ত আৰু ৰম্বাছ চাৰিবাহুযুক্ত; বৃত্তৰ কোনো সৰল বাহু নাই।"
+        "en": "A square, a rectangle and a rhombus all have four straight sides, while a circle has none, so it is the odd one.",
+        "as": "বৰ্গ, আয়ত আৰু ৰম্বাছৰ চাৰিটা সৰল বাহু, কিন্তু বৃত্তৰ এটাও নাই, সেয়ে বৃত্তটো বেলেগ সেয়ে উত্তৰটো বৃত্ত।"
       }
     },
     {
@@ -97,26 +97,26 @@
       },
       "options": [
         {
-          "en": "Square",
-          "as": "বৰ্গ"
+          "en": "Rectangle",
+          "as": "আয়ত"
         },
         {
           "en": "Triangle",
           "as": "ত্ৰিভুজ"
         },
         {
-          "en": "Rectangle",
-          "as": "আয়ত"
+          "en": "Square",
+          "as": "বৰ্গ"
         },
         {
           "en": "Pentagon",
           "as": "পঞ্চভুজ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "A circle is the flat 2-D form of a sphere; similarly a square is the flat 2-D form of a cube.",
-        "as": "বৃত্ত যেনেকৈ গোলকৰ সমতল দ্বিমাত্ৰিক ৰূপ, বৰ্গও তেনেকৈ ঘনকৰ সমতল দ্বিমাত্ৰিক ৰূপ।"
+        "en": "A circle is the flat face-form of a sphere, and in the same way a square is the flat face-form of a cube.",
+        "as": "বৃত্ত যেনেকৈ গোলকৰ সমতল ৰূপ, সেইদৰে বৰ্গও ঘনকৰ সমতল ৰূপ বুলি ক'ব পাৰি সেয়ে উত্তৰটো বৰ্গ সেয়ে উত্তৰটো বৰ্গ হয়।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Only the single cube at the centre has no painted face.",
-        "as": "কেৱল কেন্দ্ৰত থকা এটা ঘনকতহে কোনো ৰঙা পিঠি নাই।"
+        "en": "Every cube that touches the outside carries paint, and only the single cube at the centre is left bare.",
+        "as": "বাহিৰত থকা প্ৰতিটো ঘনকত ৰং লাগে, আৰু কেৱল কেন্দ্ৰৰ এটা ঘনকেহে ৰঙহীন হৈ থাকে সেয়ে উত্তৰটো 1 টা ঘনক সেয়ে উত্তৰটো 1 টা ঘনক হয়।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The bottom face is opposite 6, so it is 7 - 6 = 1.",
-        "as": "তলৰ পিঠি 6-ৰ বিপৰীত, সেয়ে ই 7 − 6 = 1।"
+        "en": "The bottom face lies opposite the top one, and opposite faces of a die add up to 7, so 7 minus 6 gives 1.",
+        "as": "তলৰ পিঠি ওপৰৰ পিঠিৰ বিপৰীত, আৰু পাশাৰ বিপৰীত পিঠিৰ যোগফল 7, সেয়ে 7 − 6 = 1 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 1।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Each fold doubles the layers, so three folds give 2 x 2 x 2 = 8 layers.",
-        "as": "প্ৰতিটো ভাঁজে স্তৰ দুগুণ কৰে, সেয়ে তিনিটা ভাঁজে 2 × 2 × 2 = 8টা স্তৰ দিয়ে।"
+        "en": "Each fold doubles the number of layers, so three folds give two cubed, that is 8 layers of paper in all.",
+        "as": "প্ৰতিটো ভাঁজে স্তৰ দুগুণ কৰে, সেয়ে তিনিটা ভাঁজে 2 × 2 × 2 = 8 টা স্তৰ দিয়ে সেয়ে উত্তৰটো 8 টা স্তৰ।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Diagonals from one vertex divide a pentagon into 3 triangles.",
-        "as": "এটা শীৰ্ষৰপৰা কৰ্ণবোৰে পঞ্চভুজক 3টা ত্ৰিভুজত ভাগ কৰে।"
+        "en": "Diagonals drawn from one vertex of a pentagon cut it into three triangles, which is five sides minus two.",
+        "as": "পঞ্চভুজৰ এটা শীৰ্ষবিন্দুৰপৰা টনা কৰ্ণই ইয়াক তিনিটা ত্ৰিভুজত ভাগ কৰে, অৰ্থাৎ 5 − 2 = 3 সেয়ে উত্তৰটো 3।"
       }
     },
     {
@@ -243,25 +243,25 @@
       "options": [
         {
           "en": "Y",
-          "as": "Y"
+          "as": "Y (আখৰ)"
         },
         {
           "en": "F",
-          "as": "F"
+          "as": "F (আখৰ)"
         },
         {
           "en": "G",
-          "as": "G"
+          "as": "G (আখৰ)"
         },
         {
           "en": "J",
-          "as": "J"
+          "as": "J (আখৰ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Y is symmetric about its vertical axis, so its vertical mirror image is also Y.",
-        "as": "Y উলম্ব অক্ষৰ সাপেক্ষে সমমিত, সেয়ে ইয়াৰ উলম্ব দাপোন প্ৰতিবিম্বও Y।"
+        "en": "The letter Y is symmetric about its vertical axis, so its image in a vertical mirror is the letter Y again.",
+        "as": "Y আখৰ উলম্ব অক্ষৰ সাপেক্ষে সমমিত, সেয়ে উলম্ব দাপোনত ইয়াৰ প্ৰতিবিম্বও Y হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো Y।"
       }
     },
     {
@@ -271,26 +271,26 @@
       },
       "options": [
         {
-          "en": "WOW",
-          "as": "WOW"
+          "en": "WOM",
+          "as": "WOM (আখৰ)"
         },
         {
           "en": "MOM",
-          "as": "MOM"
+          "as": "MOM (আখৰ)"
         },
         {
           "en": "MOW",
-          "as": "MOW"
+          "as": "MOW (আখৰ)"
         },
         {
-          "en": "WOM",
-          "as": "WOM"
+          "en": "WOW",
+          "as": "WOW (আখৰ)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "In a water image M becomes W and O stays O, so MOM becomes WOW.",
-        "as": "জল প্ৰতিবিম্বত M → W আৰু O একেই থাকে, সেয়ে MOM → WOW।"
+        "en": "A water image turns a figure over from top to bottom, so M becomes W while O stays O, giving the word WOW.",
+        "as": "জল প্ৰতিবিম্বে আকৃতি ওপৰৰপৰা তললৈ ওলটি দিয়ে, সেয়ে M ৰ ৰূপ W আৰু O একেই থাকে, অৰ্থাৎ WOW সেয়ে উত্তৰটো WOW।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Each number is double the previous one, so 40 x 2 = 80.",
-        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ দুগুণ, সেয়ে 40 × 2 = 80।"
+        "en": "Each number is double the one before it, so the term after 40 is 40 multiplied by 2, which gives 80.",
+        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ দুগুণ, সেয়ে 40 ৰ পিছৰ পদ 40 × 2 = 80 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 80 সেয়ে উত্তৰটো 80 হয়।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Its two diagonals are lines of symmetry, so a rhombus has 2.",
-        "as": "ইয়াৰ দুটা কৰ্ণই সমমিতি ৰেখা, সেয়ে ৰম্বাছৰ 2টা সমমিতি ৰেখা আছে।"
+        "en": "A rhombus has two axes of symmetry, one along each diagonal, and both of them cut it into matching halves.",
+        "as": "ৰম্বাছৰ দুডাল অক্ষ থাকে, কৰ্ণ দুডালৰ লগত এডালকৈ, আৰু দুয়োডালে ইয়াক সমান দুই ভাগত কাটে সেয়ে উত্তৰটো 2 ডাল অক্ষ।"
       }
     },
     {
@@ -358,26 +358,26 @@
       },
       "options": [
         {
-          "en": "D",
-          "as": "D"
+          "en": "E",
+          "as": "E (আখৰ)"
         },
         {
-          "en": "E",
-          "as": "E"
+          "en": "K",
+          "as": "K (আখৰ)"
         },
         {
           "en": "F",
-          "as": "F"
+          "as": "F (আখৰ)"
         },
         {
           "en": "G",
-          "as": "G"
+          "as": "G (আখৰ)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "E is symmetric about a horizontal axis, so its water image looks the same.",
-        "as": "E আড় অক্ষৰ সাপেক্ষে সমমিত, সেয়ে ইয়াৰ জল প্ৰতিবিম্ব একেই দেখা যায়।"
+        "en": "The letter E is symmetric about a horizontal axis, so a water image leaves it looking just the same.",
+        "as": "E আখৰ অনুভূমিক অক্ষৰ সাপেক্ষে সমমিত, সেয়ে জল প্ৰতিবিম্বতো ই একেই দেখা যায় বুলি ক'ব পাৰি সেয়ে উত্তৰটো E।"
       }
     },
     {
@@ -396,17 +396,17 @@
         },
         {
           "en": "Cylinder",
-          "as": "চুঙা"
+          "as": "চিলিণ্ডাৰ"
         },
         {
           "en": "Cone",
-          "as": "শংকু"
+          "as": "শঙ্কু"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "A cube has 6 square faces, 12 edges and 8 vertices.",
-        "as": "ঘনকৰ 6টা বৰ্গীয় পিঠি, 12টা ধাৰ আৰু 8টা শীৰ্ষবিন্দু থাকে।"
+        "en": "A cube has six square faces, twelve edges and eight vertices, which is exactly what the question describes.",
+        "as": "ঘনকৰ ছখন বৰ্গীয় পিঠি, বাৰটা ধাৰ আৰু আঠটা শীৰ্ষবিন্দু থাকে, প্ৰশ্নত সেই ঘনকৰ কথাই কোৱা হৈছে সেয়ে উত্তৰটো ঘনক।"
       }
     },
     {
@@ -416,8 +416,8 @@
       },
       "options": [
         {
-          "en": "6",
-          "as": "6"
+          "en": "12",
+          "as": "12"
         },
         {
           "en": "4",
@@ -428,14 +428,14 @@
           "as": "8"
         },
         {
-          "en": "12",
-          "as": "12"
+          "en": "6",
+          "as": "6"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The net of a cube is made of 6 squares, one for each face.",
-        "as": "ঘনকৰ জাল 6টা বৰ্গৰে গঠিত, প্ৰতিটো পিঠিৰ বাবে এটা।"
+        "en": "The net of a cube is made of six squares, one for each of its six faces, so six squares are needed to fold it.",
+        "as": "ঘনকৰ জাল ছখন বৰ্গৰে গঠিত, ইয়াৰ ছখন পিঠিৰ বাবে এখনকৈ, সেয়ে ছখন বৰ্গ লাগে সেয়ে উত্তৰটো ছখন বৰ্গ।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Rotating west by 90 degrees clockwise brings the arrow to the north.",
-        "as": "পশ্চিমৰপৰা ঘড়ীৰ দিশে 90° ঘূৰালে কাঁড়টো উত্তৰফালে পৰে।"
+        "en": "A quarter turn clockwise carries west round to north, so an arrow that pointed west now points north.",
+        "as": "ঘড়ীৰ দিশে চতুৰ্থাংশ ঘূৰ্ণনে পশ্চিমক উত্তৰলৈ লৈ যায়, সেয়ে পশ্চিমলৈ থকা কাঁড় উত্তৰলৈ পৰে সেয়ে উত্তৰটো উত্তৰ।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The line through the apex and the midpoint of the base is its only line of symmetry.",
-        "as": "শীৰ্ষবিন্দু আৰু ভূমিৰ মধ্যবিন্দুৰ মাজেৰে যোৱা ৰেখাই ইয়াৰ একমাত্ৰ সমমিতি ৰেখা।"
+        "en": "An isosceles triangle has one axis of symmetry, the line through its apex and the midpoint of its base.",
+        "as": "সমদ্বিবাহু ত্ৰিভুজৰ এডালহে সমমিতি অক্ষ, শীৰ্ষবিন্দু আৰু ভূমিৰ মধ্যবিন্দুৰ মাজেৰে যোৱা ৰেখাডাল সেয়ে উত্তৰটো 1 ডাল।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Squares fit edge to edge without gaps, so they tile a plane.",
-        "as": "বৰ্গবোৰ কাষে কাষে ফাঁক নোহোৱাকৈ লাগে, সেয়ে সিহঁতে সমতল ঢাকিব পাৰে।"
+        "en": "Squares fit edge to edge with no gap left over at all, so a square can tile a whole plane completely.",
+        "as": "বৰ্গবোৰ কাষে কাষে কোনো ফাঁক নোহোৱাকৈ মিলে, সেয়ে বৰ্গই সমতল সম্পূৰ্ণ ঢাকিব পাৰে সেয়ে উত্তৰটো বৰ্গ সেয়ে উত্তৰটো বৰ্গ হয়।"
       }
     },
     {
@@ -532,12 +532,12 @@
       },
       "options": [
         {
-          "en": "Triangle",
-          "as": "ত্ৰিভুজ"
-        },
-        {
           "en": "Trapezium",
           "as": "ট্ৰেপিজিয়াম"
+        },
+        {
+          "en": "Triangle",
+          "as": "ত্ৰিভুজ"
         },
         {
           "en": "Hexagon",
@@ -548,10 +548,10 @@
           "as": "বৰ্গ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Three equilateral triangles in a row form a trapezium with parallel bases.",
-        "as": "শাৰীত থকা তিনিটা সমবাহু ত্ৰিভুজে সমান্তৰাল ভূমিযুক্ত ট্ৰেপিজিয়াম গঠন কৰে।"
+        "en": "Three equilateral triangles placed side by side in a row make a trapezium, whose two bases are parallel.",
+        "as": "শাৰীত ৰখা তিনিটা সমবাহু ত্ৰিভুজে ট্ৰেপিজিয়াম গঠন কৰে, যাৰ দুটা ভূমি সমান্তৰাল হয় সেয়ে উত্তৰটো ট্ৰেপিজিয়াম।"
       }
     },
     {
@@ -565,22 +565,22 @@
           "as": "1"
         },
         {
-          "en": "2",
-          "as": "2"
-        },
-        {
           "en": "3",
           "as": "3"
+        },
+        {
+          "en": "2",
+          "as": "2"
         },
         {
           "en": "4",
           "as": "4"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "One fold doubles the sheet, so it becomes 2 layers.",
-        "as": "এবাৰ ভাঁজে কাগজ দুগুণ কৰে, সেয়ে 2টা স্তৰ হয়।"
+        "en": "One fold in half doubles the sheet over on itself, so the folded paper is 2 layers thick and no more.",
+        "as": "মাজেৰে এবাৰ ভাঁজ কৰিলে কাগজ দুগুণ হয়, সেয়ে ভাঁজ কৰা কাগজ 2 টা স্তৰ ডাঠ হয় সেয়ে উত্তৰটো 2 টা স্তৰ।"
       }
     },
     {
@@ -608,19 +608,19 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "There are 16 + 9 + 4 + 1 = 30 squares of all sizes.",
-        "as": "সকলো আকাৰৰ বৰ্গ 16 + 9 + 4 + 1 = 30টা।"
+        "en": "A 4 by 4 grid holds 16 unit squares, 9 of size two, 4 of size three and 1 of size four, which is 30.",
+        "as": "4×4 গ্ৰিডত 16 টা একক বৰ্গ, 9 টা দুই একক, 4 টা তিনি একক আৰু 1 টা চাৰি একক বৰ্গ থাকে, মুঠ 30 সেয়ে উত্তৰটো 30।"
       }
     },
     {
       "q": {
-        "en": "Which is the odd one: rectangle, square, parallelogram, triangle?",
-        "as": "কোনটো বেলেগ: আয়ত, বৰ্গ, সমান্তৰালভুজ, ত্ৰিভুজ?"
+        "en": "Which of these four figures is the odd one out?",
+        "as": "এই চাৰিটা চিত্ৰৰ কোনটো বেলেগ?"
       },
       "options": [
         {
-          "en": "Rectangle",
-          "as": "আয়ত"
+          "en": "Triangle",
+          "as": "ত্ৰিভুজ"
         },
         {
           "en": "Square",
@@ -631,14 +631,14 @@
           "as": "সমান্তৰালভুজ"
         },
         {
-          "en": "Triangle",
-          "as": "ত্ৰিভুজ"
+          "en": "Rectangle",
+          "as": "আয়ত"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Rectangle, square and parallelogram are four-sided figures, while a triangle has three sides.",
-        "as": "আয়ত, বৰ্গ আৰু সমান্তৰালভুজ চাৰিবাহুযুক্ত; ত্ৰিভুজৰ তিনিটা বাহু।"
+        "en": "A rectangle, a square and a parallelogram have four sides, while a triangle has three, so it is the odd one.",
+        "as": "আয়ত, বৰ্গ আৰু সমান্তৰালভুজৰ চাৰিটা বাহু, কিন্তু ত্ৰিভুজৰ তিনিটাহে, সেয়ে ত্ৰিভুজটো বেলেগ সেয়ে উত্তৰটো ত্ৰিভুজ।"
       }
     },
     {
@@ -649,25 +649,25 @@
       "options": [
         {
           "en": "BAG",
-          "as": "BAG"
-        },
-        {
-          "en": "GAB",
-          "as": "GAB"
-        },
-        {
-          "en": "ABG",
-          "as": "ABG"
+          "as": "BAG (আখৰ)"
         },
         {
           "en": "GBA",
-          "as": "GBA"
+          "as": "GBA (আখৰ)"
+        },
+        {
+          "en": "ABG",
+          "as": "ABG (আখৰ)"
+        },
+        {
+          "en": "GAB",
+          "as": "GAB (আখৰ)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "A vertical mirror reverses the order, so BAG is seen as G-A-B.",
-        "as": "উলম্ব দাপোনে ক্ৰম ওলোটা কৰে, সেয়ে BAG-ক G-A-B ৰূপে দেখা যায়।"
+        "en": "A vertical mirror reverses the order of the letters but keeps their shapes, so the word BAG is read as GAB.",
+        "as": "উলম্ব দাপোনে আখৰৰ ক্ৰম ওলোটা কৰি ৰূপ একেই ৰাখে, সেয়ে BAG ৰ প্ৰতিবিম্ব GAB হয় সেয়ে উত্তৰটো GAB।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "An octagon has eight sides, so eight straight lines are needed.",
-        "as": "অষ্টভুজৰ আঠটা বাহু, সেয়ে আঠটা সৰলৰেখা লাগে।"
+        "en": "An octagon has eight sides, so at least eight straight line segments are needed to draw the whole figure.",
+        "as": "অষ্টভুজৰ আঠটা বাহু, সেয়ে গোটেই চিত্ৰটো আঁকিবলৈ অন্ততঃ আঠটা সৰলৰেখা লাগে সেয়ে উত্তৰটো আঠটা ৰেখা।"
       }
     },
     {
@@ -714,18 +714,18 @@
           "as": "2"
         },
         {
-          "en": "4",
-          "as": "4"
-        },
-        {
           "en": "Infinite",
           "as": "অসীম"
+        },
+        {
+          "en": "4",
+          "as": "4"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Two separate circles have 2 direct and 2 transverse common tangents, that is 4 in total.",
-        "as": "দুটা পৃথক বৃত্তৰ 2টা প্ৰত্যক্ষ আৰু 2টা তিৰ্যক সাধাৰণ স্পৰ্শৰেখা থাকে, মুঠ 4টা।"
+        "en": "Two separate circles have two direct and two transverse common tangents, which makes 4 tangents in all.",
+        "as": "দুটা পৃথক বৃত্তৰ দুটা প্ৰত্যক্ষ আৰু দুটা তিৰ্যক সাধাৰণ স্পৰ্শৰেখা থাকে, সেয়ে মুঠতে 4 টা সেয়ে উত্তৰটো 4।"
       }
     }
   ]

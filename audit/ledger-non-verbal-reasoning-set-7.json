@@ -9,7 +9,7 @@
   "scanned": 25,
   "already_correct": 25,
   "removed": 0,
-  "wrong_key": 0,
+  "wrong_key": 1,
   "unsourced_claim": 0,
   "wrong_figure": 0,
   "structural": 4,
@@ -18,14 +18,15 @@
   "defects_total": 34,
   "single_source": 0,
   "no_source_found": 0,
-  "factual_wrong": 0,
+  "factual_wrong": 1,
   "structural_fixes": 4,
-  "total_corrections": 34,
+  "total_corrections": 35,
   "explanation_rewrites": 25,
   "language_fixes": 5,
   "rebalanced": 6,
   "blind_reaudit": "25/25 PASS (full file)",
-  "note": "All 25 keys are correct. Two rule A defects, one negative stem at Q17, and Q6 did not say where the punch was, so its key 2 was only right once the stem said away from the fold. Assamese solid names were inconsistent again and five option sets carried bare letters. All 25 explanations failed. The keys arrived with B in ten places."
+  "note": "All 25 keys are correct. Two rule A defects, one negative stem at Q17, and Q6 did not say where the punch was, so its key 2 was only right once the stem said away from the fold. Assamese solid names were inconsistent again and five option sets carried bare letters. All 25 explanations failed. The keys arrived with B in ten places.",
+  "late_correction": "Q12 had more than one correct option. Found in batch 443 by a sweep of every letter-symmetry item in the subject. The offending distractor was replaced; the key letter and its index did not change, so the answer positions stayed as they were."
  },
  "defects": [
   {
@@ -65,7 +66,16 @@
   }
  ],
  "factual": {
-  "wrong_keys": [],
+  "wrong_keys": [
+   {
+    "q": 12,
+    "was": "H, E, F, L with key H",
+    "now": "H, K, F, L with key H",
+    "source": "https://en.wikipedia.org/wiki/Symmetry",
+    "quote": "Mathematical invariance under transformations",
+    "why": "two options were correct. E survives a top-bottom flip just as H does, so E was replaced by K"
+   }
+  ],
   "unsourced": [],
   "corrected_explanations": []
  },

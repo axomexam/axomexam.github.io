@@ -9,7 +9,7 @@
   "scanned": 25,
   "already_correct": 25,
   "removed": 0,
-  "wrong_key": 0,
+  "wrong_key": 1,
   "unsourced_claim": 0,
   "wrong_figure": 0,
   "structural": 2,
@@ -18,14 +18,15 @@
   "defects_total": 31,
   "single_source": 0,
   "no_source_found": 0,
-  "factual_wrong": 0,
+  "factual_wrong": 1,
   "structural_fixes": 2,
-  "total_corrections": 31,
+  "total_corrections": 32,
   "explanation_rewrites": 25,
   "language_fixes": 3,
   "rebalanced": 18,
   "blind_reaudit": "25/25 PASS (full file)",
-  "note": "All 25 keys are correct. Two rule A defects, both the odd-one-out shape, and the first rewording of Q18 briefly created a rule E defect because 'is not like' is a negative stem. Three option sets carried bare letters with no Assamese. The file arrived as a blocked skeleton AAAAAAABBBBBBCCCCCCDDDDDD with a run of 7 and needed 18 swaps; two intermediate orders, ABABABAB and ABCDABCD, were both guessable and were rejected. All 25 explanations failed, the sixth file in a row."
+  "note": "All 25 keys are correct. Two rule A defects, both the odd-one-out shape, and the first rewording of Q18 briefly created a rule E defect because 'is not like' is a negative stem. Three option sets carried bare letters with no Assamese. The file arrived as a blocked skeleton AAAAAAABBBBBBCCCCCCDDDDDD with a run of 7 and needed 18 swaps; two intermediate orders, ABABABAB and ABCDABCD, were both guessable and were rejected. All 25 explanations failed, the sixth file in a row.",
+  "late_correction": "Q21 had more than one correct option. Found in batch 443 by a sweep of every letter-symmetry item in the subject. The offending distractor was replaced; the key letter and its index did not change, so the answer positions stayed as they were."
  },
  "defects": [
   {
@@ -50,7 +51,16 @@
   }
  ],
  "factual": {
-  "wrong_keys": [],
+  "wrong_keys": [
+   {
+    "q": 21,
+    "was": "C, B, E, P with key B",
+    "now": "G, B, F, P with key B",
+    "source": "https://en.wikipedia.org/wiki/Symmetry",
+    "quote": "Mathematical invariance under transformations",
+    "why": "three options were correct. C, B and E all survive a top-bottom flip, so the item had three right answers. C and E were replaced by G and F"
+   }
+  ],
   "unsourced": [],
   "corrected_explanations": []
  },
