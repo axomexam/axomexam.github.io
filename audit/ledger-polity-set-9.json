@@ -1,0 +1,90 @@
+{
+ "batch": 333,
+ "file": "data/mock-test/gk/polity/set-9.json",
+ "subject": "Political Science - Federalism, Local Government & Elections",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Federalism, local government and elections. No wrong key. Two stems were wrong in shape. Q1 asked how many subjects the Union List holds while the pages disagree on the current figure (99 on the Seventh Schedule page, 100 on Federalism in India) and agree only that it was originally 97, so the stem now asks for the original count and the explanation gives 97 / 66 / 47, all from one sentence. Q23 said a tax is 'assigned' to the States, which is the Article 269 category; income tax is a shareable central tax distributed by the Finance Commission, so the stem now says 'shared'. Everything else held: Article 1's 'Union of States', the three lists, education in the Concurrent List, the governor's appointment and pleasure, the 73rd and 74th Amendments, the 29 subjects of the Eleventh Schedule, the 61st Amendment's 18 years, the Election Commission conducting elections and standing on Article 324, the President appointing the CEC, single citizenship from Britain, Article 280 and the Finance Commission, Article 356, the unitary spirit of the Constitution, 1951-52, the ECI's 25 January 1950, Rajasthan at Nagaur, residuary powers with the Union, the Zonal Councils under the 1956 Act and the two tiers of government.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "Union List count differs by date and by page (97 originally, 99, 100); stem now asks for the original figure."
+  },
+  {
+   "q": 23,
+   "type": "structural",
+   "detail": "'assigned to the States' describes Article 269 taxes; income tax is shared, so the stem says 'shared'."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   1,
+   23
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=9 B=11 C=5 D=0",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 333,
+  "picked": [
+   2,
+   6,
+   11,
+   12,
+   17
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 12,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-9.json",
+  "audit/ledger-polity-set-9.json",
+  "audit/report-batch-333.md"
+ ]
+}

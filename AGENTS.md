@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 332 (batches 1 to 332) |
+| Audited with a ledger | 333 (batches 1 to 333) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 20 GK files, 500 questions |
-| Questions scanned | 12,966 |
+| Left | 19 GK files, 475 questions |
+| Questions scanned | 12,991 |
 | Wrong answers fixed | 682, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,281 |
-| Explanations improved | 10,823 |
+| Explanations improved | 10,848 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-9.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-10.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 333, "assigned" is not "shared"
+
+No wrong key, but two stems named the wrong thing. Q1 asked how many subjects the Union List holds while
+three sentences give three answers - 97 in the Seventh Schedule lead, "99 (originally 97)" in its Union
+List section, "100 items (earlier 97)" on Federalism in India - and the options carried both 97 and 100.
+The stem now asks for the original figure. Q23 said a tax is "levied and collected by the Union but
+assigned to the States", which is the Article 269 category; income tax is a shareable central tax divided
+by the Finance Commission, so the stem now says "shared".
+
+Lesson: in tax and list questions, the verb is the fact. "Assigned", "shared", "levied", "collected" each
+point at a different article, and swapping one for another changes the answer.
 
 ### Batch 332, two maxima on one page
 
