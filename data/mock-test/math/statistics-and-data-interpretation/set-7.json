@@ -9,15 +9,27 @@
         "as": "5, 15, 25 আৰু 35 ৰ পৰিসৰ কিমান?"
       },
       "options": [
-        { "en": "30", "as": "30" },
-        { "en": "20", "as": "20" },
-        { "en": "40", "as": "40" },
-        { "en": "25", "as": "25" }
+        {
+          "en": "30",
+          "as": "30"
+        },
+        {
+          "en": "20",
+          "as": "20"
+        },
+        {
+          "en": "40",
+          "as": "40"
+        },
+        {
+          "en": "25",
+          "as": "25"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Range = maximum - minimum = 35 - 5 = 30.",
-        "as": "পৰিসৰ = সৰ্বাধিক - সৰ্বনিম্ন = 35 - 5 = 30।"
+        "en": "The largest value is 35 and the smallest 5, so the range is 35 − 5 = 30, while 25 is simply one of the four observations.",
+        "as": "আটাইতকৈ ডাঙৰ মান 35 আৰু সৰু 5, সেয়ে পৰিসৰ 35 − 5 = 30 পোৱা যায়। আনহাতে 25 চাৰিটাৰ ভিতৰত এটা পৰ্যবেক্ষণহে।"
       }
     },
     {
@@ -26,15 +38,27 @@
         "as": "12, 4, 8 আৰু 20 ৰ পৰিসৰ কিমান?"
       },
       "options": [
-        { "en": "16", "as": "16" },
-        { "en": "12", "as": "12" },
-        { "en": "8", "as": "8" },
-        { "en": "20", "as": "20" }
+        {
+          "en": "12",
+          "as": "12"
+        },
+        {
+          "en": "16",
+          "as": "16"
+        },
+        {
+          "en": "8",
+          "as": "8"
+        },
+        {
+          "en": "20",
+          "as": "20"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Range = 20 - 4 = 16.",
-        "as": "পৰিসৰ = 20 - 4 = 16।"
+        "en": "The largest value is 20 and the smallest 4, so the range is 20 − 4 = 16, while 8 and 12 are two of the observations.",
+        "as": "আটাইতকৈ ডাঙৰ মান 20 আৰু সৰু 4, সেয়ে পৰিসৰ 20 − 4 = 16 পোৱা যায়। আনহাতে 8 আৰু 12 পৰ্যবেক্ষণ দুটাহে।"
       }
     },
     {
@@ -43,15 +67,27 @@
         "as": "তথ্যৰাজিৰ পৰিসৰ কেনেকৈ গণনা কৰা হয়?"
       },
       "options": [
-        { "en": "Maximum - Minimum", "as": "সৰ্বাধিক - সৰ্বনিম্ন" },
-        { "en": "Maximum + Minimum", "as": "সৰ্বাধিক + সৰ্বনিম্ন" },
-        { "en": "Maximum / Minimum", "as": "সৰ্বাধিক / সৰ্বনিম্ন" },
-        { "en": "Maximum x Minimum", "as": "সৰ্বাধিক x সৰ্বনিম্ন" }
+        {
+          "en": "Maximum - Minimum",
+          "as": "সৰ্বাধিক - সৰ্বনিম্ন"
+        },
+        {
+          "en": "Maximum + Minimum",
+          "as": "সৰ্বাধিক + সৰ্বনিম্ন"
+        },
+        {
+          "en": "Maximum / Minimum",
+          "as": "সৰ্বাধিক / সৰ্বনিম্ন"
+        },
+        {
+          "en": "Maximum x Minimum",
+          "as": "সৰ্বাধিক x সৰ্বনিম্ন"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Range is the difference between the largest and smallest observations.",
-        "as": "পৰিসৰ হৈছে আটাইতকৈ ডাঙৰ আৰু আটাইতকৈ সৰু পৰ্যবেক্ষণৰ পাৰ্থক্য।"
+        "en": "The range measures the spread, so it subtracts the smallest observation from the largest, while adding, dividing or multiplying them would not describe a spread.",
+        "as": "পৰিসৰে বিস্তাৰ জোখে, সেয়ে আটাইতকৈ ডাঙৰৰ পৰা সৰু পৰ্যবেক্ষণ বাদ দিয়া হয়। আনহাতে যোগ, হৰণ বা পূৰণে বিস্তাৰ নুবুজায়।"
       }
     },
     {
@@ -60,15 +96,27 @@
         "as": "প্ৰসৰণক কিৰে সংজ্ঞায়িত কৰা হয়?"
       },
       "options": [
-        { "en": "Squared deviations from the mean", "as": "গড়ৰ পৰা বৰ্গ বিচ্যুতি" },
-        { "en": "Absolute deviations from the mean", "as": "গড়ৰ পৰা পৰম বিচ্যুতি" },
-        { "en": "Original observations", "as": "মূল পৰ্যবেক্ষণ" },
-        { "en": "Maximum and minimum values", "as": "সৰ্বাধিক আৰু সৰ্বনিম্ন মান" }
+        {
+          "en": "Absolute deviations from the mean",
+          "as": "গড়ৰ পৰা পৰম বিচ্যুতি"
+        },
+        {
+          "en": "Squared deviations from the mean",
+          "as": "গড়ৰ পৰা বৰ্গ বিচ্যুতি"
+        },
+        {
+          "en": "Original observations",
+          "as": "মূল পৰ্যবেক্ষণ"
+        },
+        {
+          "en": "Maximum and minimum values",
+          "as": "সৰ্বাধিক আৰু সৰ্বনিম্ন মান"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Variance is the average of the squared deviations from the mean.",
-        "as": "প্ৰসৰণ হৈছে গড়ৰ পৰা বৰ্গ বিচ্যুতিৰ গড়।"
+        "en": "Variance squares each deviation from the mean and then averages them, while the absolute deviations give the mean deviation instead.",
+        "as": "প্ৰসৰণে গড়ৰ পৰা প্ৰতিটো বিচ্যুতিৰ বৰ্গ লৈ তাৰ গড় উলিয়ায়। আনহাতে পৰম বিচ্যুতিৰ পৰা মাধ্য বিচ্যুতি পোৱা যায়।"
       }
     },
     {
@@ -77,15 +125,27 @@
         "as": "মানক বিচ্যুতি হ'ল প্ৰসৰণৰ ______।"
       },
       "options": [
-        { "en": "square root", "as": "বৰ্গমূল" },
-        { "en": "square", "as": "বৰ্গ" },
-        { "en": "double", "as": "দুগুণ" },
-        { "en": "half", "as": "আধা" }
+        {
+          "en": "square root",
+          "as": "বৰ্গমূল"
+        },
+        {
+          "en": "square",
+          "as": "বৰ্গ"
+        },
+        {
+          "en": "double",
+          "as": "দুগুণ"
+        },
+        {
+          "en": "half",
+          "as": "আধা"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Standard deviation is the positive square root of the variance.",
-        "as": "মানক বিচ্যুতি হ'ল প্ৰসৰণৰ ধনাত্মক বৰ্গমূল।"
+        "en": "The variance is a squared quantity, so the standard deviation is recovered by taking its positive square root, which restores the original units.",
+        "as": "প্ৰসৰণ বৰ্গ ৰাশি, সেয়ে ধনাত্মক বৰ্গমূল লৈ মানক বিচ্যুতি পোৱা যায়, যিয়ে মূল একক ঘূৰাই আনে বুলি জানিব।"
       }
     },
     {
@@ -94,15 +154,27 @@
         "as": "যদি এটা তথ্যৰাজিৰ প্ৰসৰণ 16 হয়, তাৰ মানক বিচ্যুতি কিমান?"
       },
       "options": [
-        { "en": "4", "as": "4" },
-        { "en": "8", "as": "8" },
-        { "en": "256", "as": "256" },
-        { "en": "2", "as": "2" }
+        {
+          "en": "8",
+          "as": "8"
+        },
+        {
+          "en": "4",
+          "as": "4"
+        },
+        {
+          "en": "256",
+          "as": "256"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "SD = sqrt(variance) = sqrt(16) = 4.",
-        "as": "মানক বিচ্যুতি = sqrt(প্ৰসৰণ) = sqrt(16) = 4।"
+        "en": "The standard deviation is the square root of the variance, so √16 = 4, while 256 is the square of 16, the wrong direction.",
+        "as": "মানক বিচ্যুতি প্ৰসৰণৰ বৰ্গমূল, সেয়ে √16 = 4 পোৱা যায়। আনহাতে 256 হৈছে 16 ৰ বৰ্গ, অৰ্থাৎ ওলোটা দিশ।"
       }
     },
     {
@@ -111,15 +183,27 @@
         "as": "প্ৰথম 10 টা স্বাভাৱিক সংখ্যাৰ পৰিসৰ কিমান?"
       },
       "options": [
-        { "en": "9", "as": "9" },
-        { "en": "10", "as": "10" },
-        { "en": "8", "as": "8" },
-        { "en": "11", "as": "11" }
+        {
+          "en": "9",
+          "as": "9"
+        },
+        {
+          "en": "10",
+          "as": "10"
+        },
+        {
+          "en": "8",
+          "as": "8"
+        },
+        {
+          "en": "11",
+          "as": "11"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Range = 10 - 1 = 9.",
-        "as": "পৰিসৰ = 10 - 1 = 9।"
+        "en": "The first ten natural numbers run from 1 to 10, so the range is 10 − 1 = 9, while 10 is the count of the numbers.",
+        "as": "প্ৰথম দহটা স্বাভাৱিক সংখ্যা 1 ৰ পৰা 10 লৈকে, সেয়ে পৰিসৰ 10 − 1 = 9 পোৱা যায়। আনহাতে 10 সংখ্যাৰ গণনা।"
       }
     },
     {
@@ -128,15 +212,27 @@
         "as": "পাটিগাণিতিক গড়ৰ পৰা পৰ্যবেক্ষণবোৰৰ বিচ্যুতিৰ যোগফল কি?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "1", "as": "1" },
-        { "en": "Equal to the mean", "as": "গড়ৰ সমান" },
-        { "en": "Always positive", "as": "সদায় ধনাত্মক" }
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "Equal to the mean",
+          "as": "গড়ৰ সমান"
+        },
+        {
+          "en": "Always positive",
+          "as": "সদায় ধনাত্মক"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The mean is the balance point, so the deviations sum to zero.",
-        "as": "গড় হৈছে ভাৰসাম্য বিন্দু, সেয়ে বিচ্যুতিৰ যোগফল শূন্য হয়।"
+        "en": "The mean sits at the balance point, so the positive and negative deviations cancel exactly and the total is zero, not one.",
+        "as": "গড় ভাৰসাম্য বিন্দুত থাকে, সেয়ে ধনাত্মক আৰু ঋণাত্মক বিচ্যুতি পৰস্পৰে কটা-কটি যায় আৰু যোগফল শূন্য হয় বুলি জানিব।"
       }
     },
     {
@@ -145,15 +241,27 @@
         "as": "5, 5, 5 আৰু 5 ৰ মানক বিচ্যুতি কিমান?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "5", "as": "5" },
-        { "en": "1", "as": "1" },
-        { "en": "25", "as": "25" }
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "5",
+          "as": "5"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "25",
+          "as": "25"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "All values are equal, so every deviation is zero and SD = 0.",
-        "as": "সকলো মান সমান, সেয়ে প্ৰতিটো বিচ্যুতি শূন্য আৰু SD = 0।"
+        "en": "Every value is 5, so each deviation from the mean is zero and the standard deviation is 0, while 25 would be the variance.",
+        "as": "প্ৰতিটো মান 5, সেয়ে গড়ৰ পৰা প্ৰতিটো বিচ্যুতি শূন্য আৰু মানক বিচ্যুতি 0 পোৱা যায়। আনহাতে 25 হ'লে প্ৰসৰণ।"
       }
     },
     {
@@ -162,15 +270,27 @@
         "as": "যদি তথ্যৰাজিৰ সকলো পৰ্যবেক্ষণ সমান হয়, প্ৰসৰণ কিমান?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "1", "as": "1" },
-        { "en": "Equal to the mean", "as": "গড়ৰ সমান" },
-        { "en": "Maximum", "as": "সৰ্বাধিক" }
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "Equal to the mean",
+          "as": "গড়ৰ সমান"
+        },
+        {
+          "en": "Maximum",
+          "as": "সৰ্বাধিক"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "With no spread, all deviations are zero, so variance = 0.",
-        "as": "কোনো বিস্তাৰ নথকাত আটাইবোৰ বিচ্যুতি শূন্য, সেয়ে প্ৰসৰণ = 0।"
+        "en": "Equal observations leave no spread at all, so every deviation is zero and the variance is 0, while the mean can be any number.",
+        "as": "সমান পৰ্যবেক্ষণত কোনো বিস্তাৰ নাথাকে, সেয়ে প্ৰতিটো বিচ্যুতি শূন্য আৰু প্ৰসৰণ 0 পোৱা যায়। আনহাতে গড় যিকোনো সংখ্যা হ'ব পাৰে।"
       }
     },
     {
@@ -179,15 +299,27 @@
         "as": "3, 3, 3 তথ্যৰ পৰিসৰ কিমান?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "3", "as": "3" },
-        { "en": "1", "as": "1" },
-        { "en": "9", "as": "9" }
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "3",
+          "as": "3"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "9",
+          "as": "9"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Range = 3 - 3 = 0.",
-        "as": "পৰিসৰ = 3 - 3 = 0।"
+        "en": "All three observations are 3, so the largest and smallest are equal and the range is 3 − 3 = 0, not 3 and not 1.",
+        "as": "তিনিওটা পৰ্যবেক্ষণ 3, সেয়ে ডাঙৰ আৰু সৰু সমান আৰু পৰিসৰ 3 − 3 = 0 পোৱা যায় বুলি জানিব। আনহাতে 3 পৰ্যবেক্ষণৰ মানহে, পৰিসৰ নহয়।"
       }
     },
     {
@@ -196,15 +328,27 @@
         "as": "এটা তথ্যৰাজিৰ মধ্যমা কাৰ সমান?"
       },
       "options": [
-        { "en": "Second quartile", "as": "দ্বিতীয় চতুৰ্থাংশ" },
-        { "en": "First quartile", "as": "প্ৰথম চতুৰ্থাংশ" },
-        { "en": "Third quartile", "as": "তৃতীয় চতুৰ্থাংশ" },
-        { "en": "Range", "as": "পৰিসৰ" }
+        {
+          "en": "Third quartile",
+          "as": "তৃতীয় চতুৰ্থাংশ"
+        },
+        {
+          "en": "First quartile",
+          "as": "প্ৰথম চতুৰ্থাংশ"
+        },
+        {
+          "en": "Second quartile",
+          "as": "দ্বিতীয় চতুৰ্থাংশ"
+        },
+        {
+          "en": "Range",
+          "as": "পৰিসৰ"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The median is the second quartile Q2, which divides the data in half.",
-        "as": "মধ্যমা হৈছে দ্বিতীয় চতুৰ্থাংশ Q2, যিয়ে তথ্যক আধা আধা কৰে।"
+        "en": "The median is the second quartile Q2, which leaves half the data on each side, while Q1 and Q3 cut at a quarter and three quarters.",
+        "as": "মধ্যমা হৈছে দ্বিতীয় চতুৰ্থাংশ Q2, যি দুয়োফালে আধা তথ্য ৰাখে। আনহাতে Q1 আৰু Q3 এ চতুৰ্থাংশ আৰু তিনি চতুৰ্থাংশত কাটে।"
       }
     },
     {
@@ -213,15 +357,27 @@
         "as": "চতুৰ্থাংশই এটা তথ্যৰাজিক কিমান ভাগত ভাগ কৰে?"
       },
       "options": [
-        { "en": "4 equal parts", "as": "4 সমান ভাগ" },
-        { "en": "2 equal parts", "as": "2 সমান ভাগ" },
-        { "en": "10 equal parts", "as": "10 সমান ভাগ" },
-        { "en": "100 equal parts", "as": "100 সমান ভাগ" }
+        {
+          "en": "4 equal parts",
+          "as": "4 সমান ভাগ"
+        },
+        {
+          "en": "2 equal parts",
+          "as": "2 সমান ভাগ"
+        },
+        {
+          "en": "10 equal parts",
+          "as": "10 সমান ভাগ"
+        },
+        {
+          "en": "100 equal parts",
+          "as": "100 সমান ভাগ"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The three quartiles Q1, Q2, Q3 divide the data into four equal parts.",
-        "as": "তিনিটা চতুৰ্থাংশ Q1, Q2, Q3 য়ে তথ্যক চাৰিটা সমান ভাগত ভাগ কৰে।"
+        "en": "Three cut points Q1, Q2 and Q3 divide the ordered data into four equal parts, while deciles and percentiles use ten and a hundred.",
+        "as": "তিনিটা কটা বিন্দু Q1, Q2 আৰু Q3 য়ে তথ্যক চাৰিটা সমান ভাগত ভাগ কৰে। আনহাতে দশমাংশ আৰু শতকৰাংশে দহ আৰু এশ ভাগ কৰে।"
       }
     },
     {
@@ -230,15 +386,27 @@
         "as": "মাধ্য বিচ্যুতি কাৰ ওপৰত আধাৰিত?"
       },
       "options": [
-        { "en": "Absolute deviations from the mean", "as": "গড়ৰ পৰা পৰম বিচ্যুতি" },
-        { "en": "Squared deviations from the mean", "as": "গড়ৰ পৰা বৰ্গ বিচ্যুতি" },
-        { "en": "Cubed deviations", "as": "ঘন বিচ্যুতি" },
-        { "en": "Maximum value only", "as": "কেৱল সৰ্বাধিক মান" }
+        {
+          "en": "Maximum value only",
+          "as": "কেৱল সৰ্বাধিক মান"
+        },
+        {
+          "en": "Squared deviations from the mean",
+          "as": "গড়ৰ পৰা বৰ্গ বিচ্যুতি"
+        },
+        {
+          "en": "Cubed deviations",
+          "as": "ঘন বিচ্যুতি"
+        },
+        {
+          "en": "Absolute deviations from the mean",
+          "as": "গড়ৰ পৰা পৰম বিচ্যুতি"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Mean deviation is the average of absolute deviations from a central value.",
-        "as": "মাধ্য বিচ্যুতি হৈছে এটা কেন্দ্ৰীয় মানৰ পৰা পৰম বিচ্যুতিৰ গড়।"
+        "en": "Mean deviation averages the absolute deviations from a central value, so the signs are dropped, while the squared version gives the variance.",
+        "as": "মাধ্য বিচ্যুতিয়ে এটা কেন্দ্ৰীয় মানৰ পৰা পৰম বিচ্যুতিৰ গড় লয়, সেয়ে চিহ্ন বাদ পৰে। আনহাতে বৰ্গ কৰিলে প্ৰসৰণ পোৱা যায়।"
       }
     },
     {
@@ -247,15 +415,27 @@
         "as": "যদি এটা তথ্যৰাজিৰ মানক বিচ্যুতি 5 হয়, তাৰ প্ৰসৰণ কিমান?"
       },
       "options": [
-        { "en": "25", "as": "25" },
-        { "en": "5", "as": "5" },
-        { "en": "10", "as": "10" },
-        { "en": "sqrt(5)", "as": "sqrt(5)" }
+        {
+          "en": "10",
+          "as": "10"
+        },
+        {
+          "en": "5",
+          "as": "5"
+        },
+        {
+          "en": "25",
+          "as": "25"
+        },
+        {
+          "en": "sqrt(5)",
+          "as": "sqrt(5)"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Variance = (SD)² = 5² = 25.",
-        "as": "প্ৰসৰণ = (মানক বিচ্যুতি)² = 5² = 25।"
+        "en": "Variance is the square of the standard deviation, so 5² = 25, while sqrt(5) would be the square root, the wrong direction.",
+        "as": "প্ৰসৰণ মানক বিচ্যুতিৰ বৰ্গ, সেয়ে 5² = 25 পোৱা যায় বুলি জানিব। আনহাতে sqrt(5) হ'লে বৰ্গমূল, অৰ্থাৎ ওলোটা দিশ হ'লহেঁতেন।"
       }
     },
     {
@@ -264,15 +444,27 @@
         "as": "100, 250 আৰু 75 ৰ পৰিসৰ কিমান?"
       },
       "options": [
-        { "en": "175", "as": "175" },
-        { "en": "150", "as": "150" },
-        { "en": "250", "as": "250" },
-        { "en": "75", "as": "75" }
+        {
+          "en": "75",
+          "as": "75"
+        },
+        {
+          "en": "150",
+          "as": "150"
+        },
+        {
+          "en": "250",
+          "as": "250"
+        },
+        {
+          "en": "175",
+          "as": "175"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Range = 250 - 75 = 175.",
-        "as": "পৰিসৰ = 250 - 75 = 175।"
+        "en": "The largest value is 250 and the smallest 75, so the range is 250 − 75 = 175, while 150 would leave the 100 out.",
+        "as": "আটাইতকৈ ডাঙৰ 250 আৰু সৰু 75, সেয়ে পৰিসৰ 250 − 75 = 175 পোৱা যায়। আনহাতে 150 হ'লে 100 ক এৰি দিয়া হ'লহেঁতেন।"
       }
     },
     {
@@ -281,15 +473,27 @@
         "as": "তলৰ কোনটো বিস্তাৰৰ জোখ?"
       },
       "options": [
-        { "en": "Range", "as": "পৰিসৰ" },
-        { "en": "Mean", "as": "গড়" },
-        { "en": "Median", "as": "মধ্যমা" },
-        { "en": "Mode", "as": "প্ৰচলক" }
+        {
+          "en": "Median",
+          "as": "মধ্যমা"
+        },
+        {
+          "en": "Mean",
+          "as": "গড়"
+        },
+        {
+          "en": "Range",
+          "as": "পৰিসৰ"
+        },
+        {
+          "en": "Mode",
+          "as": "প্ৰচলক"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Range measures spread, while mean, median and mode measure central tendency.",
-        "as": "পৰিসৰে বিস্তাৰ জোখে, আনহাতে গড়, মধ্যমা আৰু প্ৰচলকে কেন্দ্ৰীয় প্ৰৱণতা জোখে।"
+        "en": "Range measures spread, so it is a measure of dispersion, while mean, median and mode all describe the centre of the data.",
+        "as": "পৰিসৰে বিস্তাৰ জোখে, সেয়ে ই বিস্তাৰৰ জোখ। আনহাতে গড়, মধ্যমা আৰু প্ৰচলকে তথ্যৰ কেন্দ্ৰ বৰ্ণনা কৰে বুলি জানিব।"
       }
     },
     {
@@ -298,32 +502,56 @@
         "as": "1, 2, 3, 4 আৰু 5 ৰ প্ৰসৰণ কিমান?"
       },
       "options": [
-        { "en": "2", "as": "2" },
-        { "en": "4", "as": "4" },
-        { "en": "10", "as": "10" },
-        { "en": "5", "as": "5" }
+        {
+          "en": "5",
+          "as": "5"
+        },
+        {
+          "en": "4",
+          "as": "4"
+        },
+        {
+          "en": "10",
+          "as": "10"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Mean = 3; squared deviations = 4+1+0+1+4 = 10, so variance = 10/5 = 2.",
-        "as": "গড় = 3; বৰ্গ বিচ্যুতি = 4+1+0+1+4 = 10, সেয়ে প্ৰসৰণ = 10/5 = 2।"
+        "en": "The mean is 3, the squared deviations are 4, 1, 0, 1 and 4 which total 10, and 10/5 gives a variance of 2, while 10 is their total.",
+        "as": "গড় 3, বৰ্গ বিচ্যুতি 4, 1, 0, 1 আৰু 4, যাৰ যোগফল 10, আৰু 10/5 ৰ পৰা প্ৰসৰণ 2 পোৱা যায়। আনহাতে 10 যোগফলহে।"
       }
     },
     {
       "q": {
-        "en": "The standard deviation of 4, 4, 4, 4 and 4 is:",
-        "as": "4, 4, 4, 4 আৰু 4 ৰ মানক বিচ্যুতি কিমান?"
+        "en": "The variance of 2, 2, 6 and 6 is:",
+        "as": "2, 2, 6 আৰু 6 ৰ প্ৰসৰণ কিমান?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "4", "as": "4" },
-        { "en": "2", "as": "2" },
-        { "en": "16", "as": "16" }
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "4",
+          "as": "4"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "16",
+          "as": "16"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "All values are equal, so there is no spread and SD = 0.",
-        "as": "সকলো মান সমান, সেয়ে কোনো বিস্তাৰ নাই আৰু SD = 0।"
+        "en": "The mean is 4, the squared deviations are 4, 4, 4 and 4 which total 16, and 16/4 gives a variance of 4, while 2 is the standard deviation.",
+        "as": "গড় 4, বৰ্গ বিচ্যুতি 4, 4, 4 আৰু 4, যাৰ যোগফল 16, আৰু 16/4 ৰ পৰা প্ৰসৰণ 4 পোৱা যায়। আনহাতে 2 মানক বিচ্যুতি।"
       }
     },
     {
@@ -332,15 +560,27 @@
         "as": "45, 60, 30 আৰু 55 ৰ পৰিসৰ কিমান?"
       },
       "options": [
-        { "en": "30", "as": "30" },
-        { "en": "60", "as": "60" },
-        { "en": "15", "as": "15" },
-        { "en": "25", "as": "25" }
+        {
+          "en": "15",
+          "as": "15"
+        },
+        {
+          "en": "60",
+          "as": "60"
+        },
+        {
+          "en": "30",
+          "as": "30"
+        },
+        {
+          "en": "25",
+          "as": "25"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Range = 60 - 30 = 30.",
-        "as": "পৰিসৰ = 60 - 30 = 30।"
+        "en": "The largest value is 60 and the smallest 30, so the range is 60 − 30 = 30, while 25 would be the gap between 30 and 55.",
+        "as": "আটাইতকৈ ডাঙৰ 60 আৰু সৰু 30, সেয়ে পৰিসৰ 60 − 30 = 30 পোৱা যায় বুলি জানিব। আনহাতে 25 হ'লে 30 আৰু 55 ৰ ব্যৱধানহে।"
       }
     },
     {
@@ -349,15 +589,27 @@
         "as": "যদি এটা তথ্যৰাজিৰ মানক বিচ্যুতি বৃদ্ধি পায়, তথ্যখিনি:"
       },
       "options": [
-        { "en": "More spread out", "as": "অধিক বিস্তৃত" },
-        { "en": "Less spread out", "as": "কম বিস্তৃত" },
-        { "en": "Unchanged", "as": "অপৰিৱৰ্তিত" },
-        { "en": "Equal to the mean", "as": "গড়ৰ সমান" }
+        {
+          "en": "Equal to the mean",
+          "as": "গড়ৰ সমান"
+        },
+        {
+          "en": "Less spread out",
+          "as": "কম বিস্তৃত"
+        },
+        {
+          "en": "Unchanged",
+          "as": "অপৰিৱৰ্তিত"
+        },
+        {
+          "en": "More spread out",
+          "as": "অধিক বিস্তৃত"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A larger standard deviation means the data values are more spread out.",
-        "as": "ডাঙৰ মানক বিচ্যুতিৰ অৰ্থ তথ্যৰ মানবোৰ অধিক বিস্তৃত।"
+        "en": "A larger standard deviation means the values sit further from the mean, so the data are more spread out, while a smaller one means the opposite.",
+        "as": "ডাঙৰ মানক বিচ্যুতিৰ অৰ্থ মানবোৰ গড়ৰ পৰা আঁতৰত, সেয়ে তথ্য অধিক বিস্তৃত। আনহাতে সৰু মানে ওলোটা বুজায় বুলি জানিব।"
       }
     },
     {
@@ -366,15 +618,27 @@
         "as": "তৃতীয় আৰু প্ৰথম চতুৰ্থাংশৰ পাৰ্থক্যক কি বোলা হয়?"
       },
       "options": [
-        { "en": "Interquartile range", "as": "আন্তঃচতুৰ্থাংশ পৰিসৰ" },
-        { "en": "Range", "as": "পৰিসৰ" },
-        { "en": "Variance", "as": "প্ৰসৰণ" },
-        { "en": "Mean deviation", "as": "মাধ্য বিচ্যুতি" }
+        {
+          "en": "Variance",
+          "as": "প্ৰসৰণ"
+        },
+        {
+          "en": "Range",
+          "as": "পৰিসৰ"
+        },
+        {
+          "en": "Interquartile range",
+          "as": "আন্তঃচতুৰ্থাংশ পৰিসৰ"
+        },
+        {
+          "en": "Mean deviation",
+          "as": "মাধ্য বিচ্যুতি"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Interquartile range = Q3 - Q1.",
-        "as": "আন্তঃচতুৰ্থাংশ পৰিসৰ = Q3 - Q1।"
+        "en": "The interquartile range is the distance from the first to the third quartile, Q3 − Q1, while the full range uses the extremes instead.",
+        "as": "আন্তঃচতুৰ্থাংশ পৰিসৰ প্ৰথমৰ পৰা তৃতীয় চতুৰ্থাংশলৈ দূৰত্ব, Q3 − Q1। আনহাতে সম্পূৰ্ণ পৰিসৰে দুই চৰম মান ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -383,15 +647,27 @@
         "as": "3, 6, 9, 12 আৰু 15 ৰ প্ৰসৰণ কিমান?"
       },
       "options": [
-        { "en": "18", "as": "18" },
-        { "en": "9", "as": "9" },
-        { "en": "36", "as": "36" },
-        { "en": "90", "as": "90" }
+        {
+          "en": "90",
+          "as": "90"
+        },
+        {
+          "en": "9",
+          "as": "9"
+        },
+        {
+          "en": "36",
+          "as": "36"
+        },
+        {
+          "en": "18",
+          "as": "18"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Mean = 9; squared deviations = 36+9+0+9+36 = 90, so variance = 90/5 = 18.",
-        "as": "গড় = 9; বৰ্গ বিচ্যুতি = 36+9+0+9+36 = 90, সেয়ে প্ৰসৰণ = 90/5 = 18।"
+        "en": "The mean is 9, the squared deviations are 36, 9, 0, 9 and 36 which total 90, and 90/5 gives a variance of 18, while 90 is their total.",
+        "as": "গড় 9, বৰ্গ বিচ্যুতি 36, 9, 0, 9 আৰু 36, যাৰ যোগফল 90, আৰু 90/5 ৰ পৰা প্ৰসৰণ 18 পোৱা যায়। আনহাতে 90 যোগফলহে।"
       }
     },
     {
@@ -400,15 +676,27 @@
         "as": "মানক বিচ্যুতি হৈছে কিৰ জোখ?"
       },
       "options": [
-        { "en": "Dispersion", "as": "বিস্তাৰ" },
-        { "en": "Central tendency", "as": "কেন্দ্ৰীয় প্ৰৱণতা" },
-        { "en": "Symmetry", "as": "সমমিতি" },
-        { "en": "Correlation", "as": "সহসম্বন্ধ" }
+        {
+          "en": "Symmetry",
+          "as": "সমমিতি"
+        },
+        {
+          "en": "Central tendency",
+          "as": "কেন্দ্ৰীয় প্ৰৱণতা"
+        },
+        {
+          "en": "Dispersion",
+          "as": "বিস্তাৰ"
+        },
+        {
+          "en": "Correlation",
+          "as": "সহসম্বন্ধ"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Standard deviation measures how spread out the data is, i.e. dispersion.",
-        "as": "মানক বিচ্যুতিয়ে তথ্য কিমান বিস্তৃত তাৰ জোখ দিয়ে, অৰ্থাৎ বিস্তাৰ।"
+        "en": "Standard deviation measures how far the values spread from the mean, so it is a measure of dispersion, while the mean measures the centre.",
+        "as": "মানক বিচ্যুতিয়ে মানবোৰ গড়ৰ পৰা কিমান আঁতৰত তাৰ জোখ দিয়ে, সেয়ে ই বিস্তাৰৰ জোখ। আনহাতে গড়ে কেন্দ্ৰ জোখে।"
       }
     },
     {
@@ -417,15 +705,27 @@
         "as": "মানক বিচ্যুতিৰ বৰ্গক কি বোলা হয়?"
       },
       "options": [
-        { "en": "Variance", "as": "প্ৰসৰণ" },
-        { "en": "Range", "as": "পৰিসৰ" },
-        { "en": "Mean", "as": "গড়" },
-        { "en": "Median", "as": "মধ্যমা" }
+        {
+          "en": "Median",
+          "as": "মধ্যমা"
+        },
+        {
+          "en": "Range",
+          "as": "পৰিসৰ"
+        },
+        {
+          "en": "Mean",
+          "as": "গড়"
+        },
+        {
+          "en": "Variance",
+          "as": "প্ৰসৰণ"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Variance = (standard deviation)².",
-        "as": "প্ৰসৰণ = (মানক বিচ্যুতি)²।"
+        "en": "Squaring the standard deviation returns the variance, so the two are linked by variance = (SD)², while the range is a different spread.",
+        "as": "মানক বিচ্যুতিৰ বৰ্গ কৰিলে প্ৰসৰণ পোৱা যায়, সেয়ে প্ৰসৰণ = (মানক বিচ্যুতি)²। আনহাতে পৰিসৰ আন এটা বিস্তাৰ।"
       }
     }
   ]

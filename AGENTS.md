@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 413 ledgers (batch numbers 1 to 414, **383 was never used**) |
+| Audited with a ledger | 414 ledgers (batch numbers 1 to 415, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 69 files, 1,725 questions — `math/` in progress (advanced-math done; arithmetic sets 6-10 left; statistics-and-data-interpretation sets 7-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,991 |
+| Left | 68 files, 1,700 questions — `math/` in progress (advanced-math done; arithmetic sets 6-10 left; statistics-and-data-interpretation sets 8-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 15,016 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,474 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4 and 6 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 12,805 |
+| Explanations improved | 12,830 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-7.json` (batch 415) |
+| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-8.json` (batch 416) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 415, a duplicate of insight is not a duplicate of wording
+
+`math/statistics-and-data-interpretation/set-7.json` (dispersion drills), deep mode: **0 wrong keys, 1 duplicate fact**,
+25 explanations rewritten, **17 swaps**, **13 of 25 sourced**, blind read **25/25**.
+
+- **Q8 and Q18 were the same question with different digits**: standard deviation of constant data, both answering 0. A
+  reworded stem cannot fix that, because every stem of that shape answers 0. Q18 became a **variance computation**
+  (2, 2, 6, 6 gives 4) and the existing options `{0, 4, 2, 16}` already held the answer, so **no option changed**.
+- **The test for a duplicate: same answer and same insight.** Six range drills with six different answers are drill
+  repetition, not duplication - that is how the bank is built.
+- **Sets 6 and 7 both arrived with all 25 keys on A**, each needing 17 moves.
 
 ### Batch 414, the maximum possible run, and a definition asked twice
 
