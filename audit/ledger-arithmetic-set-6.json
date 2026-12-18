@@ -1,0 +1,117 @@
+{
+ "batch": 419,
+ "file": "data/mock-test/math/arithmetic/set-6.json",
+ "subject": "Arithmetic (Set 6, factors, primes, roots and powers)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 25,
+  "single_source": 0,
+  "no_source_found": 9,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 25,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 18,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Factors, primes, roots, powers and decimals. All 25 keys are correct. No structural defect, no language defect and no duplicate fact. All 25 explanations were rewritten. The file arrived with all 25 keys on A and a run of 25, so 18 moves gave A7 B6 C6 D6 with a run of 1. Sourcing is 16 of 25."
+ },
+ "defects": [
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "all 25 explanations were the calculation alone"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   2,
+   3,
+   8,
+   13,
+   14,
+   15,
+   16,
+   17,
+   19
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "rebalanced": [
+   1,
+   3,
+   5,
+   7,
+   9,
+   11,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ]
+ },
+ "language": {
+  "count": 0,
+  "wrong_glosses": [],
+  "note": "no language defect in this file"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=25 B=0 C=0 D=0, longest run 25",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 419,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "arithmetic_sets_6_to_10_were_never_audited": "the earlier note that arithmetic finished at set 5 was wrong. This is the first of the five remaining arithmetic files, and it turned out as clean as the statistics sets",
+  "second_clean_file": "after batch 417, this is the second file with no wrong key, no structural defect and no duplicate fact. The work is explanations and answer spread",
+  "fifth_file_in_a_row_with_all_keys_on_A": "A=25 with a run of 25, and 18 moves again. Sets 6, 7, 8, 9 of statistics and now arithmetic set 6 all arrived keyed on the first option",
+  "formula_items_stay_unsourced": "the sum of the first n naturals, the order of operations, the difference of squares, the sum of odd numbers and the law of exponents all have a one-line truth but no captured sentence, so they stay unsourced rather than lean on a page that does not print the step",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 8,
+  "verbatim_quotes": 16,
+  "no_wikipedia_article": 9
+ },
+ "artifacts": [
+  "audit/verified-arithmetic-set-6.json",
+  "audit/ledger-arithmetic-set-6.json",
+  "audit/report-batch-419.md"
+ ]
+}

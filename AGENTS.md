@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 417 ledgers (batch numbers 1 to 418, **383 was never used**) |
+| Audited with a ledger | 418 ledgers (batch numbers 1 to 419, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 65 files, 1,625 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic sets 6-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 15,091 |
+| Left | 64 files, 1,600 questions — `math/` in progress (advanced-math and statistics-and-data-interpretation done; arithmetic sets 7-10 left); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 15,116 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 12,905 |
+| Explanations improved | 12,930 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-6.json` (batch 419) |
+| Next file, alphabetically | `data/mock-test/math/arithmetic/set-7.json` (batch 420) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 419, arithmetic sets 6 to 10 exist, and the second clean file
+
+`math/arithmetic/set-6.json` (factors, primes, roots, powers), deep mode: **0 wrong keys, 0 structural, 0 duplicate
+facts, 0 language**, 25 explanations rewritten, **18 swaps**, **16 of 25 sourced**, blind read **25/25**.
+
+- **`math/arithmetic` holds ten sets, not five.** The earlier claim that it finished at set 5 was wrong; this is the first
+  of five files that had never been opened. It was as clean as the statistics sets.
+- **Fifth file in a row with all 25 keys on A** (statistics 6, 7, 8, 9, arithmetic 6), each costing 17 or 18 moves.
+- **Formula items stay unsourced by policy.** The sum of the first n naturals, the order of operations, the difference of
+  squares, the odd-number sum, the exponent law, decimal multiplication, place value and the squared-sum expansion are all
+  one-line truths with no captured sentence behind them. An unsourced item beats a quote that does not say what the
+  explanation claims.
 
 ### Batch 418, statistics complete, and how to replace a duplicate without breaking rule A
 
