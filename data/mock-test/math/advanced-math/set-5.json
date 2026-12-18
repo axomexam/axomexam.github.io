@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "aₙ = a + (n − 1)d = 2 + 9 × 3 = 29.",
-        "as": "aₙ = a + (n − 1)d = 2 + 9 × 3 = 29।"
+        "en": "For an AP the nth term is a + (n - 1)d, so a₁₀ = 2 + 9 × 3 = 29, while 26 would come from taking 8 gaps instead of 9.",
+        "as": "AP ৰ n-তম পদ a + (n - 1)d, সেয়ে a₁₀ = 2 + 9 × 3 = 29 হয়; আনহাতে 26 আহে 9 ৰ সলনি 8 টা ব্যৱধান ল'লে বুলি জানিব।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Common difference d = 11 − 7 = 4.",
-        "as": "সাধাৰণ অন্তৰ d = 11 − 7 = 4।"
+        "en": "The common difference is the gap between consecutive terms, 11 - 7 = 4, while 3 or 5 would be the gaps of other sequences.",
+        "as": "সাধাৰণ অন্তৰ হৈছে ক্ৰমিক পদৰ মাজৰ ব্যৱধান, 11 - 7 = 4; আনহাতে 3 বা 5 বেলেগ ক্ৰমৰ ব্যৱধানহে বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Sum = n(n + 1)/2 = 10 × 11/2 = 55.",
-        "as": "সমষ্টি = n(n + 1)/2 = 10 × 11/2 = 55।"
+        "en": "The sum of the first n natural numbers is n(n + 1)/2, so 10 × 11/2 = 55, while 45 is the sum of only the first 9.",
+        "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ যোগফল n(n + 1)/2, সেয়ে 10 × 11/2 = 55; আনহাতে 45 কেৱল প্ৰথম 9 টাৰ যোগফল।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Here a = 3 and r = 2; 5th term = ar⁴ = 3 × 16 = 48.",
-        "as": "ইয়াত a = 3 আৰু r = 2; 5ম পদ = ar⁴ = 3 × 16 = 48।"
+        "en": "Here a = 3 and r = 2, so the 5th term is ar⁴ = 3 × 16 = 48, while 96 would be the 6th term and 24 is the 4th.",
+        "as": "ইয়াত a = 3 আৰু r = 2, সেয়ে 5ম পদ ar⁴ = 3 × 16 = 48 হয়; আনহাতে 96 ষষ্ঠ পদ আৰু 24 চতুৰ্থ পদহে বুলি জনা যায়।"
       }
     },
     {
@@ -130,22 +130,22 @@
           "as": "2"
         },
         {
-          "en": "4",
-          "as": "4"
-        },
-        {
           "en": "3",
           "as": "3"
+        },
+        {
+          "en": "4",
+          "as": "4"
         },
         {
           "en": "6",
           "as": "6"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Common ratio r = 6/2 = 3.",
-        "as": "সাধাৰণ অনুপাত r = 6/2 = 3।"
+        "en": "The common ratio is any term divided by the one before it, 6/2 = 3, while 2 is the first term and 6 the second.",
+        "as": "সাধাৰণ অনুপাত যিকোনো পদক তাৰ আগৰ পদেৰে হৰণ কৰি পোৱা যায়, 6/2 = 3; আনহাতে 2 প্ৰথম আৰু 6 দ্বিতীয় পদ।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "log₁₀ 100 = log₁₀ 10² = 2.",
-        "as": "log₁₀ 100 = log₁₀ 10² = 2।"
+        "en": "log₁₀ 100 asks which power of 10 gives 100, and 10² = 100, so x = 2, while 10 is the base itself and not the power.",
+        "as": "log₁₀ 100 এ 10 ৰ কোন ঘাতত 100 হয় সোধে, আৰু 10² = 100, সেয়ে x = 2; আনহাতে 10 হৈছে ভিত্তি নিজেই, ঘাত নহয়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "log₁₀ 1 = 0, since 10⁰ = 1.",
-        "as": "log₁₀ 1 = 0, কাৰণ 10⁰ = 1।"
+        "en": "Any non-zero number to the power 0 is 1, so log₁₀ 1 = 0; it is log₁₀ 0 that is undefined, and not this one.",
+        "as": "শূন্য নোহোৱা যিকোনো সংখ্যাৰ ঘাত 0 হ'লে মান 1 হয়, সেয়ে log₁₀ 1 = 0; অনিৰ্ধাৰিত হয় log₁₀ 0, এইটো নহয়।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "log 4 = log 2² = 2 log 2 = 2 × 0.3010 = 0.6020.",
-        "as": "log 4 = log 2² = 2 log 2 = 2 × 0.3010 = 0.6020।"
+        "en": "log 4 = log 2² = 2 log 2, so the value doubles to 0.6020, while 0.9030 is log 8 and 1.2040 is log 16.",
+        "as": "log 4 = log 2² = 2 log 2, সেয়ে মান দুগুণ হৈ 0.6020 হয়; আনহাতে 0.9030 হৈছে log 8 আৰু 1.2040 হৈছে log 16।"
       }
     },
     {
@@ -242,26 +242,26 @@
       },
       "options": [
         {
-          "en": "1437 1/3 cm³",
-          "as": "1437 1/3 ছেমি³"
+          "en": "1540 cm³",
+          "as": "1540 ছেমি³"
         },
         {
-          "en": "4312/3 cm³",
-          "as": "4312/3 ছেমি³"
+          "en": "4312 cm³",
+          "as": "4312 ছেমি³"
         },
         {
           "en": "1386 cm³",
           "as": "1386 ছেমি³"
         },
         {
-          "en": "1540 cm³",
-          "as": "1540 ছেমি³"
+          "en": "1437 1/3 cm³",
+          "as": "1437 1/3 ছেমি³"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Volume = (4/3)πr³ = (4/3) × (22/7) × 343 = 4312/3 = 1437 1/3 cm³.",
-        "as": "আয়তন = (4/3)πr³ = (4/3) × (22/7) × 343 = 4312/3 = 1437 1/3 ছে.মি.³।"
+        "en": "Volume = (4/3)πr³ = (4/3) × (22/7) × 343 = 4312/3 = 1437 1/3 cm³, while 4312 cm³ leaves out the division by 3.",
+        "as": "আয়তন = (4/3)πr³ = (4/3) × (22/7) × 343 = 4312/3 = 1437 1/3 ছে.মি.³; আনহাতে 4312 ত 3 ৰে হৰণ কৰা নহয়।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Total surface area of a cube = 6a² = 6 × 16 = 96 cm².",
-        "as": "ঘনকৰ মুঠ পৃষ্ঠকালি = 6a² = 6 × 16 = 96 ছে.মি.²।"
+        "en": "A cube has 6 equal square faces, so the total surface area is 6a² = 6 × 16 = 96 cm², while 64 cm² is the volume a³.",
+        "as": "ঘনকৰ 6 টা সমান বৰ্গ মুখ থাকে, সেয়ে মুঠ পৃষ্ঠকালি 6a² = 6 × 16 = 96 ছে.মি.²; আনহাতে 64 হৈছে আয়তন a³।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Volume of a cylinder = πr²h = (22/7) × 49 × 10 = 1540 cm³.",
-        "as": "চুঙাৰ আয়তন = πr²h = (22/7) × 49 × 10 = 1540 ছে.মি.³।"
+        "en": "Volume of a cylinder = πr²h = (22/7) × 49 × 10 = 1540 cm³, while 440 cm³ is the curved surface area 2πrh.",
+        "as": "চুঙাৰ আয়তন = πr²h = (22/7) × 49 × 10 = 1540 ছে.মি.³; আনহাতে 440 হৈছে বক্ৰ পৃষ্ঠকালি 2πrh বুলি জনা যায়।"
       }
     },
     {
@@ -329,12 +329,12 @@
       },
       "options": [
         {
-          "en": "220 cm²",
-          "as": "220 ছেমি²"
-        },
-        {
           "en": "154 cm²",
           "as": "154 ছেমি²"
+        },
+        {
+          "en": "220 cm²",
+          "as": "220 ছেমি²"
         },
         {
           "en": "440 cm²",
@@ -345,10 +345,10 @@
           "as": "70 ছেমি²"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Curved surface area of a cone = πrl = (22/7) × 7 × 10 = 220 cm².",
-        "as": "শংকুৰ বক্ৰ পৃষ্ঠকালি = πrl = (22/7) × 7 × 10 = 220 ছে.মি.²।"
+        "en": "Curved surface area of a cone = πrl = (22/7) × 7 × 10 = 220 cm², while 154 cm² is the base area πr².",
+        "as": "শংকুৰ বক্ৰ পৃষ্ঠকালি = πrl = (22/7) × 7 × 10 = 220 ছে.মি.² হয়; আনহাতে 154 হৈছে ভূমিৰ কালি πr² বুলি জনা যায়।"
       }
     },
     {
@@ -358,8 +358,8 @@
       },
       "options": [
         {
-          "en": "n/2 [2a + (n − 1)d]",
-          "as": "n/2 [2a + (n − 1)d]"
+          "en": "n(a + d)",
+          "as": "n(a + d)"
         },
         {
           "en": "n[a + (n − 1)d]",
@@ -370,14 +370,14 @@
           "as": "a + (n − 1)d"
         },
         {
-          "en": "n(a + d)",
-          "as": "n(a + d)"
+          "en": "n/2 [2a + (n − 1)d]",
+          "as": "n/2 [2a + (n − 1)d]"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The sum of the first n terms of an AP is Sₙ = n/2 [2a + (n − 1)d].",
-        "as": "AP ৰ প্ৰথম n টা পদৰ যোগফল Sₙ = n/2 [2a + (n − 1)d]।"
+        "en": "The sum of the first n terms of an AP is Sₙ = n/2 [2a + (n - 1)d], half the number of terms times the first-plus-last pair.",
+        "as": "AP ৰ প্ৰথম n টা পদৰ যোগফল Sₙ = n/2 [2a + (n - 1)d], অৰ্থাৎ পদসংখ্যাৰ আধা আৰু প্ৰথম-শেষ যোৰৰ পূৰণফল হয়।"
       }
     },
     {
@@ -396,7 +396,7 @@
         },
         {
           "en": "a − (n − 1)d",
-          "as": "a − (n − 1)d"
+          "as": "a - (n - 1)d (ঋণাত্মক অন্তৰ)"
         },
         {
           "en": "n(a + d)",
@@ -405,8 +405,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The nth term of an AP is aₙ = a + (n − 1)d.",
-        "as": "AP ৰ n-তম পদ aₙ = a + (n − 1)d।"
+        "en": "The nth term of an AP is aₙ = a + (n - 1)d, while a + nd adds one step too many and n(a + d) is not a term at all.",
+        "as": "AP ৰ n-তম পদ aₙ = a + (n - 1)d; আনহাতে a + nd ত এটা ব্যৱধান বেছি যোগ হয় আৰু n(a + d) পদই নহয় বুলি জানিব।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "If 2, x, 8 are in AP, then x = (2 + 8)/2 = 5.",
-        "as": "2, x, 8 AP ত থাকিলে x = (2 + 8)/2 = 5।"
+        "en": "In an AP the middle term is the average of its neighbours, so x = (2 + 8)/2 = 5, while 4 is the value that would make it a GP.",
+        "as": "AP ত মধ্যম পদ তাৰ দুই চুবুৰীয়াৰ মাধ্য, সেয়ে x = (2 + 8)/2 = 5; আনহাতে 4 ল'লে ই GP হ'লহেঁতেন বুলি বুজিব পাৰি।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "If 3, x, 12 are in GP, then x² = 3 × 12, so x = 6.",
-        "as": "3, x, 12 GP ত থাকিলে x² = 3 × 12, গতিকে x = 6।"
+        "en": "In a GP the middle term squared is the product of its neighbours, x² = 3 × 12 = 36, so x = 6, while 7.5 is the AP value.",
+        "as": "GP ত মধ্যম পদৰ বৰ্গ চুবুৰীয়াৰ গুণফল, x² = 3 × 12 = 36, সেয়ে x = 6 হয়; আনহাতে 7.5 AP ৰ মান হ'লহেঁতেন বুলি জানিব।"
       }
     },
     {
@@ -474,8 +474,8 @@
       },
       "options": [
         {
-          "en": "616 cm²",
-          "as": "616 ছেমি²"
+          "en": "440 cm²",
+          "as": "440 ছেমি²"
         },
         {
           "en": "154 cm²",
@@ -486,14 +486,14 @@
           "as": "308 ছেমি²"
         },
         {
-          "en": "440 cm²",
-          "as": "440 ছেমি²"
+          "en": "616 cm²",
+          "as": "616 ছেমি²"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Surface area of a sphere = 4πr² = 4 × (22/7) × 49 = 616 cm².",
-        "as": "গোলকৰ পৃষ্ঠকালি = 4πr² = 4 × (22/7) × 49 = 616 ছে.মি.²।"
+        "en": "Surface area of a sphere = 4πr² = 4 × (22/7) × 49 = 616 cm², while 154 cm² is one great circle and 308 cm² is two.",
+        "as": "গোলকৰ পৃষ্ঠকালি = 4πr² = 4 × (22/7) × 49 = 616 ছে.মি.²; আনহাতে 154 এটা বৃহৎ বৃত্ত আৰু 308 দুটাৰ কালি।"
       }
     },
     {
@@ -508,7 +508,7 @@
         },
         {
           "en": "a",
-          "as": "a"
+          "as": "a (ভিত্তি নিজেই)"
         },
         {
           "en": "1",
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "logₐ a = 1, since a¹ = a.",
-        "as": "logₐ a = 1, কাৰণ a¹ = a।"
+        "en": "A logarithm asks which power gives the argument, and a¹ = a, so logₐ a = 1, while logₐ 1 is the one that equals 0.",
+        "as": "লগাৰিদমে কোন ঘাতে মান দিয়ে সোধে, আৰু a¹ = a, সেয়ে logₐ a = 1 হয়; আনহাতে logₐ 1 ৰ মানহে 0 হয় বুলি জানিব।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "a = 3, d = 4, n = 5; S₅ = 5/2 [2 × 3 + 4 × 4] = 5/2 × 22 = 55.",
-        "as": "a = 3, d = 4, n = 5; S₅ = 5/2 [2 × 3 + 4 × 4] = 5/2 × 22 = 55।"
+        "en": "With a = 3, d = 4 and n = 5, S₅ = 5/2 [2 × 3 + 4 × 4] = 5/2 × 22 = 55, and adding the terms 3+7+11+15+19 confirms it.",
+        "as": "a = 3, d = 4 আৰু n = 5 লৈ S₅ = 5/2 [2 × 3 + 4 × 4] = 5/2 × 22 = 55; 3+7+11+15+19 যোগ কৰিলেও 55 পোৱা যায়।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Volume of a hemisphere = (2/3)πr³ = (2/3) × (22/7) × 343 = 2156/3 = 718 2/3 cm³.",
-        "as": "অৰ্ধগোলকৰ আয়তন = (2/3)πr³ = (2/3) × (22/7) × 343 = 2156/3 = 718 2/3 ছে.মি.³।"
+        "en": "A hemisphere is half the sphere, (2/3)πr³ = (2/3) × (22/7) × 343 = 2156/3 = 718 2/3 cm³, while 1437 1/3 is the whole sphere.",
+        "as": "অৰ্ধগোলক গোলকৰ আধা, (2/3)πr³ = (2/3) × (22/7) × 343 = 2156/3 = 718 2/3 ছে.মি.³; 1437 1/3 সম্পূৰ্ণ গোলকৰ।"
       }
     },
     {
@@ -590,8 +590,8 @@
       },
       "options": [
         {
-          "en": "1.8060",
-          "as": "1.8060"
+          "en": "1.2040",
+          "as": "1.2040"
         },
         {
           "en": "0.9030",
@@ -602,14 +602,14 @@
           "as": "2.7090"
         },
         {
-          "en": "1.2040",
-          "as": "1.2040"
+          "en": "1.8060",
+          "as": "1.8060"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "log 64 = log 8² = 2 log 8 = 2 × 0.9030 = 1.8060.",
-        "as": "log 64 = log 8² = 2 log 8 = 2 × 0.9030 = 1.8060।"
+        "en": "log 64 = log 8² = 2 log 8, so the value doubles to 1.8060, while 2.7090 is log 512 and 1.2040 is log 16.",
+        "as": "log 64 = log 8² = 2 log 8, সেয়ে মান দুগুণ হৈ 1.8060 হয়; আনহাতে 2.7090 log 512 আৰু 1.2040 log 16 ৰ মানহে।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Sₙ = n/2 [2 × 3 + (n − 1)4] = 406, i.e. n(2n + 1) = 406, which gives n = 14.",
-        "as": "Sₙ = n/2 [2 × 3 + (n − 1)4] = 406, অৰ্থাৎ n(2n + 1) = 406, য'ৰপৰা n = 14।"
+        "en": "Sₙ = n/2 [2 × 3 + (n - 1)4] simplifies to n(2n + 1), so n(2n + 1) = 406 gives n = 14, while 13 terms stop at 351.",
+        "as": "Sₙ = n/2 [2 × 3 + (n - 1)4] = n(2n + 1), সেয়ে n(2n + 1) = 406 লৈ n = 14 পোৱা যায়; 13 টা পদ হ'লে 351 ত ৰয়।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Total surface area of a cylinder = 2πr(r + h) = 2 × (22/7) × 7 × 17 = 748 cm².",
-        "as": "চুঙাৰ মুঠ পৃষ্ঠকালি = 2πr(r + h) = 2 × (22/7) × 7 × 17 = 748 ছে.মি.²।"
+        "en": "Total surface area of a cylinder = 2πr(r + h) = 2 × (22/7) × 7 × 17 = 748 cm², while 440 cm² is only the curved part.",
+        "as": "চুঙাৰ মুঠ পৃষ্ঠকালি = 2πr(r + h) = 2 × (22/7) × 7 × 17 = 748 ছে.মি.² হয়; আনহাতে 440 কেৱল বক্ৰ অংশ বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -677,8 +677,8 @@
       },
       "options": [
         {
-          "en": "62",
-          "as": "62"
+          "en": "68",
+          "as": "68"
         },
         {
           "en": "65",
@@ -689,14 +689,14 @@
           "as": "60"
         },
         {
-          "en": "68",
-          "as": "68"
+          "en": "62",
+          "as": "62"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "a₂₀ = a + 19d = 5 + 19 × 3 = 62.",
-        "as": "a₂₀ = a + 19d = 5 + 19 × 3 = 62।"
+        "en": "The 20th term takes 19 steps of d, so a₂₀ = 5 + 19 × 3 = 62, while 65 would come from taking 20 steps instead.",
+        "as": "20-তম পদত d ৰ 19 টা ব্যৱধান লয়, সেয়ে a₂₀ = 5 + 19 × 3 = 62 হয়; আনহাতে 65 আহে 20 টা ব্যৱধান ল'লে বুলি জানিব।"
       }
     },
     {
@@ -707,25 +707,25 @@
       "options": [
         {
           "en": "log(a − b)",
-          "as": "log(a − b)"
+          "as": "log(a - b) (অন্তৰৰ লগ)"
         },
         {
           "en": "log(a/b)",
-          "as": "log(a/b)"
+          "as": "log(a/b) (হৰণৰ লগ)"
         },
         {
           "en": "log(ab)",
-          "as": "log(ab)"
+          "as": "log(ab) (গুণফলৰ লগ)"
         },
         {
           "en": "log(a + b)",
-          "as": "log(a + b)"
+          "as": "log(a + b) (যোগফলৰ লগ)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "log a + log b = log(ab).",
-        "as": "log a + log b = log(ab)।"
+        "en": "A sum of logarithms is the logarithm of the product, log a + log b = log(ab), while log(a/b) comes from a difference.",
+        "as": "লগাৰিদমৰ যোগফল গুণফলৰ লগাৰিদম, log a + log b = log(ab) হয়; আনহাতে log(a/b) অন্তৰৰ পৰা আহে বুলি মনত ৰাখিব।"
       }
     }
   ]

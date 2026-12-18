@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 396 ledgers (batch numbers 1 to 397, **383 was never used**) |
+| Audited with a ledger | 397 ledgers (batch numbers 1 to 398, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 86 files, 2,150 questions — `math/` in progress (advanced-math sets 1-4 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,566 |
+| Left | 85 files, 2,125 questions — `math/` in progress (advanced-math sets 1-5 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,591 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,460 (math set-1 needed 0; its 3 fixes were option swaps for position balance) |
-| Explanations improved | 12,380 |
+| Structural fixes (answer text did not match its option) | 3,461 (math set-5 added one: an option that duplicated the keyed value) |
+| Explanations improved | 12,405 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-5.json` (batch 398) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-6.json` (batch 399) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 398, two options that were the same number
+
+`math/advanced-math/set-5.json` (AP, GP, logarithms, mensuration), deep mode: **0 wrong keys, 1 real structural
+defect**, 25 explanations rewritten, 6 option glosses, 7 swaps, **9 of 25 sourced**, blind read **25/25**.
+
+- **Q8 had two correct options.** The keyed answer was `1437 1/3 cm³` and option 1 was `4312/3 cm³` - the same number
+  written two ways. `crosscheck.py` rule F compares option *text*, so it passed. Fixed by making option 1 `4312 cm³`
+  (the volume without dividing by 3), which is the mistake students make and a distinct wrong value.
+- **Rule for every mensuration and arithmetic file: compare numeric options as values, not as strings.** A fraction and
+  a mixed number are the same answer.
+- Spread `A13 B4 C7 D1` run 3, the most lopsided file of the run; seven DP moves -> A7 B6 C6 D6 run 1.
+- Sourcing 9/25: the Sphere, Cube and Cylinder infoboxes carry the formulas exactly, but no article states the tenth
+  term of a particular AP or that log 1 = 0.
 
 ### Batch 397, when a greedy rebalance stalls you need a DP
 
