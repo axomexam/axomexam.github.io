@@ -1,10 +1,10 @@
 {
- "pass": "english cross-file dedup",
+ "pass": "english cross-file dedup (two waves: 28 fact-key items, then 8 one-word items)",
  "date": "2026-12-17",
- "method": "fact key per item (synonym/antonym target word, idiom, spelling answer, form base, degree, collective noun, plural base) over every file in data/mock-test/english/**, then one replacement per duplicate copy with a fresh item of the same type",
+ "method": "fact key per item (synonym/antonym target word, idiom, spelling answer, form base, degree, collective noun, plural base) over every file in data/mock-test/english/**, then one replacement per duplicate copy with a fresh item of the same type; a second wave added a one-word branch (the answer word is the fact, leading quote stripped) because aviary, illegible, polyglot and optimist were invisible to the first scan",
  "scan_scope": "the whole english bank in one run; per-folder scans had hidden all of these",
- "groups_found": 23,
- "items_replaced": 28,
+ "groups_found": 31,
+ "items_replaced": 36,
  "keeper_rule": "the copy that is already audited and verified stays; if both are unaudited, the file that comes first in batch order stays",
  "collision_check": "each new item's fact key was checked against every other item in the bank before writing; 0 collisions",
  "answer_position": "every replacement keeps the old answer index, so no file's A/B/C/D spread moved",
@@ -288,6 +288,86 @@
    "kept_in": "vocabulary/set-3 Q8",
    "now_stem": "The idiom 'to take to heart' means:",
    "now_answer": "To be deeply affected by something"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 2,
+   "kind": "one-word",
+   "was_stem": "A place where birds are kept is an:",
+   "was_answer": "Aviary",
+   "kept_in": "grammar/set-4 Q8",
+   "now_stem": "A place where ancient objects are kept is a:",
+   "now_answer": "Museum"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 7,
+   "kind": "one-word",
+   "was_stem": "Handwriting that cannot be read is:",
+   "was_answer": "Illegible",
+   "kept_in": "grammar/set-4 Q10",
+   "now_stem": "A person who studies birds is called an:",
+   "now_answer": "Ornithologist"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 12,
+   "kind": "one-word",
+   "was_stem": "A person who speaks many languages is a:",
+   "was_answer": "Polyglot",
+   "kept_in": "grammar/set-5 Q12",
+   "now_stem": "A doctor who treats children is called a:",
+   "now_answer": "Paediatrician"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 17,
+   "kind": "one-word",
+   "was_stem": "One who looks at the bright side of things is an:",
+   "was_answer": "Optimist",
+   "kept_in": "grammar/set-5 Q13",
+   "now_stem": "A person who hates women is called a:",
+   "now_answer": "Misogynist"
+  },
+  {
+   "file": "vocabulary/set-9.json",
+   "q": 5,
+   "kind": "one-word",
+   "was_stem": "A place where bees are kept is an:",
+   "was_answer": "Apiary",
+   "kept_in": "vocabulary/set-3 Q12",
+   "now_stem": "A story of a person's life written by someone else is a:",
+   "now_answer": "Biography"
+  },
+  {
+   "file": "vocabulary/set-7.json",
+   "q": 4,
+   "kind": "one-word",
+   "was_stem": "One who studies the stars and planets is:",
+   "was_answer": "Astronomer",
+   "kept_in": "vocabulary/set-4 Q2",
+   "now_stem": "A person who repairs electrical equipment is called an:",
+   "now_answer": "Electrician"
+  },
+  {
+   "file": "vocabulary/set-7.json",
+   "q": 5,
+   "kind": "one-word",
+   "was_stem": "A speech delivered without any preparation is called:",
+   "was_answer": "Extempore",
+   "kept_in": "vocabulary/set-5 Q17",
+   "now_stem": "A speech made by a person to himself when alone is a:",
+   "now_answer": "Soliloquy"
+  },
+  {
+   "file": "vocabulary/set-9.json",
+   "q": 4,
+   "kind": "one-word",
+   "was_stem": "One who eats too much is a:",
+   "was_answer": "Glutton",
+   "kept_in": "vocabulary/set-4 Q17",
+   "now_stem": "A person who loves money and hates spending it is a:",
+   "now_answer": "Miser"
   }
  ],
  "verified": "all 28 new items pass: 4 options, no duplicate option text, EN explanation >= 105 chars, AS >= 100 chars, answer named in both explanations, AS gloss on every option, ASCII digits, answer not printed in the stem",

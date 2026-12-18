@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 384 (batches 1 to 384) |
+| Audited with a ledger | 385 (batches 1 to 385) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 98 files, 2,450 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1 done |
-| Questions scanned | 14,266 |
+| Left | 97 files, 2,425 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..2 done |
+| Questions scanned | 14,291 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,112 |
+| Explanations improved | 12,132 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-2.json` (batch 385) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-3.json` (batch 386) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 385, the duplicate scan had a hole in the biggest question type
+
+`english/vocabulary/set-2.json`, strict mode: 0 wrong keys, **4 duplicates**, 0 structural, 8 of 25 quoted, blind
+read **25/25**.
+
+- The dedup sweep keyed synonyms, antonyms, idioms, spellings, forms and collective nouns - but **one-word
+  substitution items fell through to a plain stem comparison**, which never matches. Adding a branch that keys them
+  on the answer word (leading quote stripped) found **8 more groups at once**: aviary, illegible, polyglot, optimist
+  in set-2, plus apiary, astronomer, extempore, glutton across set-3/4/5/7/9.
+- **When a question type has no fact key, its duplicates are invisible.** Every type in a sub-bank needs a key.
+- Four replaced in set-2 (museum, ornithologist, paediatrician, misogynist) and four in set-7/set-9 (electrician,
+  soliloquy, biography, miser). Register and record updated: 31 groups, 36 replacements, 0 groups left.
+- Still open: `grammar/set-4` Q6-Q19 remains a vocabulary block inside a grammar file.
 
 ### Dedup sweep (between batches 384 and 385), 23 groups, 28 items replaced
 
