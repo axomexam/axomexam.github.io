@@ -1,0 +1,96 @@
+{
+ "batch": 343,
+ "file": "data/mock-test/gk/polity/set-19.json",
+ "subject": "Political Science - Amendments, Emergency & Schedules",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 1,
+  "wrong_figure": 1,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Amendments, emergency and schedules, strict pass over all 25. Twenty-three held: Article 368(2) initiation in either House, the special majority, ratification by one-half of the States, the simple-majority category excluded from Article 368, the 52nd Amendment and the Tenth Schedule, the 73rd and 74th Amendments, one-month approval and six-month extensions for a National Emergency, the thrice-proclaimed emergency with 1962 first, Article 360 never invoked, Articles 20 and 21 protected by the 44th Amendment, 8 Schedules originally and 12 now, Article 31B and the Ninth Schedule, the Eighth Schedule's 22 languages, the First Amendment of 1951, Article 74 after the 42nd Amendment, the six-year term and its repeal, and Part XIVA inserted by the 42nd. Two defects. Q5 keyed the 44th Amendment for restoring judicial review, but it was the 43rd that repealed the ouster articles 32A, 131A, 144A, 226A and 228A. Q4 asked the count up to 2024 and keyed 106, where the 106th is dated April 2026; the stem now says up to 2026 and keys 107.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 4,
+   "type": "wrong_figure",
+   "detail": "count up to 2024 keyed 106; the 106th is dated April 2026, so the stem now says 2026 and keys 107."
+  },
+  {
+   "q": 5,
+   "type": "wrong_key",
+   "detail": "judicial review was restored by the 43rd Amendment, which repealed 31D, 32A, 131A, 144A, 226A and 228A, not by the 44th."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   5
+  ],
+  "unsourced": [
+   4
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   4
+  ],
+  "option_text": [
+   4
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 343,
+  "picked": [
+   5,
+   6,
+   14,
+   15,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 9,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-19.json",
+  "audit/ledger-polity-set-19.json",
+  "audit/report-batch-343.md"
+ ]
+}
