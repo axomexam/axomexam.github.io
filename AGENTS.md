@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 360 (batches 1 to 360) |
+| Audited with a ledger | 361 (batches 1 to 361) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 122 files, 3,050 questions — GK bank done, 12 other sub-banks open |
-| Questions scanned | 13,666 |
+| Left | 121 files, 3,025 questions — GK bank done, 12 other sub-banks open |
+| Questions scanned | 13,691 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,395 |
-| Explanations improved | 11,523 |
+| Structural fixes (answer text did not match its option) | 3,398 |
+| Explanations improved | 11,548 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-8.json` (batch 361) |
+| Next file, alphabetically | `data/mock-test/computer/comp-fundamentals/set-9.json` (batch 362) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,24 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 361, "fastest" is a superlative with a date on it
+
+`computer/comp-fundamentals/set-8.json`: no wrong key, no unsourced answer, three premises moved.
+
+- "The fastest type of computer" is not on the Supercomputer page. It defines the class as "a type of computer
+  with a high level of performance as compared to a general-purpose computer". "Fastest" belongs to the TOP500
+  list, which changes twice a year, so treat it like a ranking claim: date it or replace it with the definition.
+- The TB trap again (fourth unit question in this bank): 1000 GB on offer next to the keyed 1024 GB. Byte
+  documents both readings ("a power-of-10-based terabyte is about 9% smaller than power-of-2-based tebibyte").
+  Note Terabyte redirects to Byte.
+- Negative stem again (third in four files).
+
+Sourcing note: CMOS storing BIOS settings is on Nonvolatile BIOS memory, not on CMOS, which is about the
+transistor process. Generation history for vacuum tubes and ICs is all on History of computing hardware.
+
+Positions were already A7 B6 C6 D6 with run 1 - no rebalance needed. Check before rebalancing; not every file
+needs it.
 
 ### Batch 360, four old lessons arriving at once
 
