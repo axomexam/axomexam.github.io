@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 432 ledgers (batch numbers 1 to 433, **383 was never used**) |
+| Audited with a ledger | 433 ledgers (batch numbers 1 to 434, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 50 files, 1,250 questions — `reasoning/analytical-critical-reasoning` **finished** (10 files, 250 questions). Open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,466 |
+| Left | 49 files, 1,225 questions — `reasoning/non-verbal-reasoning` in progress (set-1 done, 9 left). Also open: reasoning verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,491 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,280 |
+| Explanations improved | 13,305 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/non-verbal/set-1.json` (batch 434) — subject `analytical-critical-reasoning` is finished |
+| Next file, alphabetically | `data/mock-test/reasoning/non-verbal-reasoning/set-2.json` (batch 435) — note the directory is `non-verbal-reasoning`, not `non-verbal` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,23 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 434, a blocked skeleton, and why run 1 is not enough on its own
+
+`reasoning/non-verbal-reasoning/set-1.json` (note the directory name), deep mode: **0 wrong keys, 0 duplicate facts**,
+2 rule A fixes (Q1, Q18), 3 language fixes, 25 explanations rewritten, **18 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The file arrived as `AAAAAAABBBBBBCCCCCCDDDDDD`** - spread already correct, run 7. The counts alone would have passed the
+  position gate; the run is what failed, and fixing it meant reordering the whole file (18 swaps, the largest in the run).
+- **Satisfying run 1 is not enough.** The first fix gave `ABABABABABABACDCDCDCDCDCD` (answer A on odd items, B on even),
+  the second gave `ABCDABCDABCD...`. Both pass the gate and both are guessable. Search now forbids any repeated block of 2,
+  3 or 4 letters.
+- **Fixing rule A can trip rule E.** Rewording Q18 as "which of these is not like the other three" made a negative stem.
+  The positive form, "different from the other three", is what shipped.
+- **Odd-one-out is a rule A shape, twice.** Any stem that lists its members prints the answer when the odd member is the
+  key. Remove the enumeration and let the four options be the complete set.
+- **Sixth file in a row where all 25 explanations failed.** Geometric answers are one number or one shape, so the
+  explanation drifts into repeating them.
 
 ### Batch 433, the subject closes, and this file has no rule A defect
 
