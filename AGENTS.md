@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 398 ledgers (batch numbers 1 to 399, **383 was never used**) |
+| Audited with a ledger | 399 ledgers (batch numbers 1 to 400, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 84 files, 2,100 questions — `math/` in progress (advanced-math sets 1-6 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,616 |
+| Left | 83 files, 2,075 questions — `math/` in progress (advanced-math sets 1-7 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,641 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,461 (math set-5 added one: an option that duplicated the keyed value) |
-| Explanations improved | 12,430 |
+| Structural fixes (answer text did not match its option) | 3,462 (math sets 5 and 7 each had an option that duplicated the keyed value) |
+| Explanations improved | 12,455 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/advanced-math/set-7.json` (batch 400) |
+| Next file, alphabetically | `data/mock-test/math/advanced-math/set-8.json` (batch 401) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 400, the duplicate-value trap came back, and it is a pattern
+
+`math/advanced-math/set-7.json` (quadratic equations), deep mode: **0 wrong keys, 1 duplicate-value defect**, 25
+explanations rewritten, **16 questions repositioned**, **9 of 25 sourced**, blind read **25/25**.
+
+- **Q19 offered `6/8` beside the keyed `3/4`** - the same number, so two options were correct. Batch 398 had
+  `4312/3` beside `1437 1/3`. **Two batches in a row means the generator writes equivalent fractions as separate
+  options.** The value scan (parse each numeric option, compare as a Fraction) is now a standing step in every math
+  batch, and `crosscheck.py` rule F cannot replace it because it compares text.
+- **`A23 B2 C0 D0`, run 15** - the most extreme spread in the bank, not one key on C or D. Sixteen moves, the DP
+  minimum.
+- Sourcing 9/25, the best of the math run after set-2, because the `Discriminant` article states both cases in words
+  ("If Δ=0 ... a double or repeated root", "a negative discriminant ... non-real complex roots").
 
 ### Batch 399, twenty-two of twenty-five keys on A
 
