@@ -1,0 +1,399 @@
+{
+ "batch": 373,
+ "file": "data/mock-test/english/grammar/set-1.json",
+ "subject": "English Grammar (Set 1)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 15,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "an",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "the indefinite article ''[[a]]'' (which takes the alternate form ''an'' when followed by a vowel sound)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "The",
+   "source": "https://en.wikipedia.org/wiki/The",
+   "quote": "Notable natural landmarks—rivers, seas, mountain ranges, deserts, island groups ([[Archipelago|archipelagos]]), regions, etc.—are generally used with a \"the\" definite article (''the Rhine'', ''the North Sea'', ''the Alps''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "a",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "the indefinite article ''[[a]]'' (which takes the alternate form ''an'' when followed by a vowel sound)",
+   "verdict": "confirmed",
+   "note": "the page states the an-before-vowel rule; a before a consonant sound is the same rule read the other way"
+  },
+  {
+   "q": 3,
+   "answer": "children",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|child||children||(only possible plural; originated as a [[double plural]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 4,
+   "answer": "oxen",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|ox||oxen||",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "strength",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'abstract noun': no article (Abstract noun does not exist); Noun only mentions abstract entities in passing"
+  },
+  {
+   "q": 6,
+   "answer": "herd",
+   "source": "https://en.wikipedia.org/wiki/Herd",
+   "quote": "A '''herd''' is a social group of certain animals of the same species",
+   "verdict": "confirmed",
+   "note": "the article defines a herd as a social group of animals and captions a picture 'A herd of cattle in Punjab'"
+  },
+  {
+   "q": 7,
+   "answer": "who",
+   "source": "https://en.wikipedia.org/wiki/English_relative_clauses",
+   "quote": "The basic relative pronouns are ''[[who (pronoun)|who]]'', ''which'', and ''[[that]]''; ''who'' also has the derived forms ''whom'' and ''whose''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "whom",
+   "source": "https://en.wikipedia.org/wiki/English_relative_clauses",
+   "quote": "''who'' also has the derived forms ''whom'' and ''whose''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "himself",
+   "source": "https://en.wikipedia.org/wiki/Reflexive_pronoun",
+   "quote": "* ''he — himself''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "Adverb",
+   "source": "https://en.wikipedia.org/wiki/Adverb",
+   "quote": "An '''adverb''' is a word or an expression that generally [[modifier (grammar)|modifies]] a [[verb]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "Adjective",
+   "source": "https://en.wikipedia.org/wiki/Adjective",
+   "quote": "is a word that describes or defines a [[noun]] or [[noun phrase]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "Uncountable noun",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "Certain words which were originally plural in form have come to be used almost exclusively as singulars (usually uncountable); for example ''[[billiards]]'', ''[[measles]]'', ''[[news]]''",
+   "verdict": "confirmed",
+   "note": "the page groups news with billiards, measles, mathematics as words used almost exclusively as singulars"
+  },
+  {
+   "q": 13,
+   "answer": "The news is true.",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "Some of these words, such as ''news'', are strongly and consistently",
+   "verdict": "confirmed",
+   "note": "same sentence; the singular agreement follows from news being uncountable"
+  },
+  {
+   "q": 14,
+   "answer": "little",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'little uncountable': English determiners lists a few and a little as compound determiners but never explains the countable split"
+  },
+  {
+   "q": 15,
+   "answer": "many",
+   "source": "https://en.wikipedia.org/wiki/English_determiners",
+   "quote": "they often agree with the [[Number (linguistics)|number]] of the [[Head (linguistics)|head]] noun (e.g., ''<u>a</u> new cat'' but not *''<u>many</u> new cat''",
+   "verdict": "confirmed",
+   "note": "the quote shows many agreeing with a plural head noun, which is the countable case Q15 tests"
+  },
+  {
+   "q": 16,
+   "answer": "Some, but not many",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'a few meaning': English determiners lists the form, never defines the meaning"
+  },
+  {
+   "q": 17,
+   "answer": "best",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "Common adjectives and adverbs often produce irregular forms, such as ''better'' and ''best'' (from ''good'')",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 18,
+   "answer": "more beautiful",
+   "source": "https://en.wikipedia.org/wiki/English_adjectives",
+   "quote": "combine with ''more'' and ''most'' to form comparatives (e.g., ''more interesting'') and superlatives (e.g., ''most interesting'')",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "the",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'the with superlative': English articles and The never state the rule; Degrees of comparison only covers Spanish and Estonian"
+  },
+  {
+   "q": 20,
+   "answer": "Demonstrative adjective",
+   "source": "https://en.wikipedia.org/wiki/Demonstrative",
+   "quote": "are [[word]]s, such as ''this'' and ''that'', used to indicate which entities are being referred to",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "This book is mine.",
+   "source": "https://en.wikipedia.org/wiki/English_possessive",
+   "quote": "*''Your house is nice, but I prefer to stay in '''mine'''",
+   "verdict": "confirmed",
+   "note": "the quote is an example of the independent possessive mine standing alone after a preposition"
+  },
+  {
+   "q": 22,
+   "answer": "each other",
+   "source": "https://en.wikipedia.org/wiki/Reciprocal_pronoun",
+   "quote": "The reciprocal pronouns of English are ''one another'' and ''each other''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "heroine",
+   "source": "https://en.wikipedia.org/wiki/Hero",
+   "quote": "A hero (feminine: heroine) is a real person or fictional character",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "the",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'the poor adjective class': no article states the rule"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 22,
+   "field": "stem",
+   "was": "Two persons looking at each other use:",
+   "now": "Which pronoun pair suits a sentence about two people only?",
+   "source": "https://en.wikipedia.org/wiki/Reciprocal_pronoun",
+   "quote": "The reciprocal pronouns of English are one another and each other",
+   "why": "crosscheck rule A: the answer each other was printed in the stem"
+  },
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": "a / an / the",
+   "now": "a (এটা) / an (এটা) / the (নিৰ্দিষ্ট)",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "an when followed by a vowel sound",
+   "why": "LANG gate: article options carried no Assamese"
+  },
+  {
+   "q": 1,
+   "field": "option_as",
+   "was": "A / An / The",
+   "now": "A (এটা) / An (এটা) / The (নিৰ্দিষ্ট)",
+   "source": "https://en.wikipedia.org/wiki/The",
+   "quote": "rivers ... are generally used with a \"the\" definite article",
+   "why": "LANG gate"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "a / an / the",
+   "now": "a (এটা) / an (এটা) / the (নিৰ্দিষ্ট)",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "an when followed by a vowel sound",
+   "why": "LANG gate"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "childs / childes / children / childrens",
+   "now": "childs (অশুদ্ধ) / childes (অশুদ্ধ) / children (শুদ্ধ বহুবচন) / childrens (অশুদ্ধ)",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|child||children||",
+   "why": "LANG gate"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "oxes / oxen / oxs / ox",
+   "now": "oxes (অশুদ্ধ) / oxen (শুদ্ধ বহুবচন) / oxs (অশুদ্ধ) / ox (একবচন)",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|ox||oxen||",
+   "why": "LANG gate"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "strongly / strengthen / strength / stronger",
+   "now": "strongly (ক্ৰিয়া বিশেষণ) / strengthen (ক্ৰিয়া) / strength (বিমূৰ্ত বিশেষ্য) / stronger (তুলনামূলক)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "flock / herd / swarm / pack",
+   "now": "flock (চৰাইৰ দল) / herd (গৰুৰ দল) / swarm (মৌমাখিৰ দল) / pack (কুকুৰৰ দল)",
+   "source": "https://en.wikipedia.org/wiki/Herd",
+   "quote": "A herd is a social group of certain animals",
+   "why": "LANG gate"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "which / whom / who / whose",
+   "now": "which (বস্তুৰ বাবে) / whom (কৰ্মৰ বাবে) / who (কৰ্তাৰ বাবে) / whose (অধিকাৰৰ বাবে)",
+   "source": "https://en.wikipedia.org/wiki/English_relative_clauses",
+   "quote": "The basic relative pronouns are who, which, and that",
+   "why": "LANG gate"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "who / whom / which / what",
+   "now": "who (কৰ্তাৰ বাবে) / whom (কৰ্মৰ বাবে) / which (বস্তুৰ বাবে) / what (প্ৰশ্নৰ বাবে)",
+   "source": "https://en.wikipedia.org/wiki/English_relative_clauses",
+   "quote": "who also has the derived forms whom and whose",
+   "why": "LANG gate"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "him / his / himself / he",
+   "now": "him (তেওঁক) / his (তেওঁৰ) / himself (নিজকে) / he (তেওঁ)",
+   "source": "https://en.wikipedia.org/wiki/Reflexive_pronoun",
+   "quote": "he — himself",
+   "why": "LANG gate"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "four English sentences",
+   "now": "The news are true. (অশুদ্ধ) / The news is true. (শুদ্ধ) / The news were true. (অশুদ্ধ) / The news have true. (অশুদ্ধ)",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "news ... used almost exclusively as singulars",
+   "why": "LANG gate"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "many / few / little / several",
+   "now": "many (বহুত, গণনীয়) / few (কম, গণনীয়) / little (অলপ, অগণনীয়) / several (কেইবাটাও)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "much / little / many / a little",
+   "now": "much (বহুত, অগণনীয়) / little (অলপ, অগণনীয়) / many (বহুত, গণনীয়) / a little (অলপ, অগণনীয়)",
+   "source": "https://en.wikipedia.org/wiki/English_determiners",
+   "quote": "not *many new cat",
+   "why": "LANG gate"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "gooder / more good / best / better",
+   "now": "gooder (অশুদ্ধ) / more good (অশুদ্ধ) / best (সৰ্বোচ্চ) / better (তুলনামূলক)",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "better and best (from good)",
+   "why": "LANG gate"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "beautifuller / more beautiful / most beautiful / beautifuler",
+   "now": "beautifuller (অশুদ্ধ) / more beautiful (তুলনামূলক) / most beautiful (সৰ্বোচ্চ) / beautifuler (অশুদ্ধ)",
+   "source": "https://en.wikipedia.org/wiki/English_adjectives",
+   "quote": "combine with more and most to form comparatives",
+   "why": "LANG gate"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "a / an / the",
+   "now": "a (এটা) / an (এটা) / the (নিৰ্দিষ্ট)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "four English sentences",
+   "now": "This book is my. (অশুদ্ধ) / This book is mine. (শুদ্ধ) / This book is I. (অশুদ্ধ) / This book is me. (অশুদ্ধ)",
+   "source": "https://en.wikipedia.org/wiki/English_possessive",
+   "quote": "I prefer to stay in mine",
+   "why": "LANG gate"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "one another / each other / themselves / anyone",
+   "now": "one another (দুইৰ অধিকৰ বাবে) / each other (দুজনৰ বাবে) / themselves (নিজে) / anyone (যিকোনো এজন)",
+   "source": "https://en.wikipedia.org/wiki/Reciprocal_pronoun",
+   "quote": "The reciprocal pronouns of English are one another and each other",
+   "why": "LANG gate"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": "heroin / heroine / heroess / hera",
+   "now": "heroin (মাদক) / heroine (নাৰী ৰূপ) / heroess (অশুদ্ধ) / hera (অশুদ্ধ)",
+   "source": "https://en.wikipedia.org/wiki/Hero",
+   "quote": "A hero (feminine: heroine)",
+   "why": "LANG gate"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "a / an / the",
+   "now": "a (এটা) / an (এটা) / the (নিৰ্দিষ্ট)",
+   "source": null,
+   "quote": null,
+   "why": "LANG gate"
+  },
+  {
+   "q": 5,
+   "field": "option_as_extra",
+   "was": "-",
+   "now": "glossed all four word forms",
+   "source": null,
+   "quote": null,
+   "why": "word forms carried no Assamese"
+  }
+ ],
+ "deep_check": {
+  "summary": "A new sub-bank, so the first job was structural: the keys sat at A1 B13 C10 D1 and were rebalanced to A7 B6 C6 D6 with a longest run of 1, one rule-A stem was repaired (Q22 printed 'each other'), and 21 option sets needed Assamese because the options are article forms, word forms and whole sentences. 19 of 25 answers carry a Wikipedia quote, the best ratio anywhere in the mock-test bank, because English grammar rules are actually documented. English articles gave the a/an vowel-sound rule, The gave 'rivers ... are generally used with a \"the\" definite article', English plurals gave the child/children and ox/oxen rows and the news-as-singular sentence, English relative clauses gave who/whom/whose, English adjectives gave more/most for long adjectives, Degrees of comparison gave better/best from good, Hero gave 'A hero (feminine: heroine)', and English possessive, Reflexive pronoun, Reciprocal pronoun, Demonstrative, Adverb, Adjective, Herd and English determiners filled the rest. Six answers have no article: the abstract noun of strong, little with uncountables, the meaning of a few, the with a superlative, and the with an adjective naming a class."
+ },
+ "blind_full": {
+  "seed": 373,
+  "answered": 25,
+  "correct": 25
+ }
+}

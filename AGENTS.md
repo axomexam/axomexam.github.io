@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 372 (batches 1 to 372) |
+| Audited with a ledger | 373 (batches 1 to 373) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 110 files, 2,750 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,966 |
+| Left | 109 files, 2,725 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 13,991 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,422 |
-| Explanations improved | 11,823 |
+| Structural fixes (answer text did not match its option) | 3,423 |
+| Explanations improved | 11,848 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/assam-history/set-21.json` (batch 373) — ms-office sub-bank complete |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-10.json` (batch 374) — english sub-bank started |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,22 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 373, a new sub-bank: english/grammar, and the best sourcing ratio yet
+
+`english/grammar/set-1.json`, strict mode: 0 wrong keys, 1 rule-A stem, **keys rebalanced A1 B13 C10 D1 -> A7 B6
+C6 D6**, 19 of 25 quoted, full blind read **25/25**.
+
+- English grammar is documented, unlike Office UI: `English articles` (a/an + vowel sound), `The` ("rivers ...
+  are generally used with a "the" definite article"), `English plurals` (the child/children and ox/oxen table
+  rows, and news as a singular), `English relative clauses`, `English adjectives` (more/most), `Degrees of
+  comparison` (better/best from good), `Hero` ("feminine: heroine"). Expect 18-20 quoted per file here.
+- The LANG gate treats article forms, word forms and whole sentences as untranslated. Gloss them, keeping the
+  English visible: "children (শুদ্ধ বহুবচন)", "The news is true. (শুদ্ধ)".
+- `Degrees of comparison` is a trap: its definite-article and periphrastic discussion is about Spanish and
+  Estonian. It does not state the English "the + superlative" or "more + long adjective" rules.
+- Artifact names must match `audit/verified-<parent-dir>-<file>.json` or `verified_coverage.py` reports the
+  whole file as uncovered. For this file: `audit/verified-grammar-set-1.json`.
 
 ### Batch 372, strict mode: the distractor audit earns its place
 
