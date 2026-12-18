@@ -7391,6 +7391,23 @@ never stored in `.git/config`:
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
 
+### Push attempt for batches 331 to 352 - BLOCKED on credentials (17 December 2026)
+
+Batches 331 to 352 are committed on `main` and on the branch `audit/batches-331-352`, 22 files, 550
+questions, 23 commits since `68b8040`. The gate sweep is in `audit/report-push-331-352.md`: 22/22 PASS on
+gate, crosscheck, positions and coverage, after one pre-push fix (polity set-13 Q16 negative stem).
+
+The push failed with the same 403 as batches 310 to 330:
+
+    remote: Permission to axomexam/axomexam.github.io.git denied to ARATI1880.
+
+The remote URL no longer embeds a PAT, so git uses the credential helper, which supplies `GITHUB_TOKEN` of
+ARATI1880 - an account with `push: false` on this repo. `OH_GIT_CREDENTIAL_ACCESS_TOKEN_GITHUB` returns 401
+Bad credentials. Nothing merged, counter not marked pushed.
+
+Next session: get a PAT with write access for `axomexam`, push with the token in the push URL only (never in
+`.git/config`), and run the push procedure from `git push -u origin audit/batches-331-352`.
+
 ### Push attempt for batches 310 to 330 - BLOCKED on credentials (17 December 2026)
 
 All 21 batches from 310 to 330 are committed on `main` and on the branch `audit/batches-310-330`,
