@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 374 (batches 1 to 374) |
+| Audited with a ledger | 375 (batches 1 to 375) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 108 files, 2,700 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 14,016 |
+| Left | 107 files, 2,675 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 14,041 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,426 |
-| Explanations improved | 11,873 |
+| Structural fixes (answer text did not match its option) | 3,430 |
+| Explanations improved | 11,898 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-2.json` (batch 375) |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-3.json` (batch 376) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,23 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 375, the gate cannot see a filled-in blank
+
+`english/grammar/set-2.json`, strict mode: 0 wrong keys, 2 rule-A stems, 2 duplicates, **14 Assamese stems
+carrying the answer**, blind read **25/25**.
+
+- **New check, run it on every gapped file: does the AS stem contain the blank?** Fourteen stems here were full
+  translations - "She ___ to school every day." had become "তাই প্ৰতিদিনে বিদ্যালয়লৈ যায়।" - so the Assamese
+  reader saw the answer. `audit_file.py` checks length and parity, never the presence of `___`. One line does it:
+  `[i for i,q in enumerate(Q) if '___' in q['q']['en'] and '___' not in q['q']['as']]`.
+- The same sweep found Q18's Assamese stem to be nonsense ("খিনিখিনি জাননীখন" - not a phrase, and জাননী is a
+  notice, not a window). Read the AS, do not just check that it exists.
+- When a stem must quote the sentence that contains the answer (infinitive/gerund identification), rebuild the
+  item as form recognition instead of contorting the stem. Say "to-infinitive", not "infinitive", or the bare form
+  becomes a second correct answer.
+- A mis-transcribed blind-read answer array looks exactly like a broken file (13/25 first time, 25/25 after
+  re-checking the same shuffle). Re-score before reporting a failure.
 
 ### Batch 374, three stems that gave themselves away
 

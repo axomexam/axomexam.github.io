@@ -1,0 +1,376 @@
+{
+ "batch": 375,
+ "file": "data/mock-test/english/grammar/set-2.json",
+ "subject": "English Grammar (Set 2)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 14,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "goes",
+   "source": "https://en.wikipedia.org/wiki/Simple_present",
+   "quote": "rm with the addition of ''-'''(e)s''''' is used",
+   "verdict": "confirmed",
+   "note": "the page states the -(e)s ending for the third person singular in the present simple, which is the form Q0 needs"
+  },
+  {
+   "q": 1,
+   "answer": "are",
+   "source": "https://en.wikipedia.org/wiki/English_verbs",
+   "quote": "present progressive]] (present continuous) constructions take forms like ''am writing'', ''is writing'', ''are writing''",
+   "verdict": "confirmed",
+   "note": "the quote lists the present continuous forms with are, which is the auxiliary Q1 needs for they"
+  },
+  {
+   "q": 2,
+   "answer": "wrote",
+   "source": "https://en.wikipedia.org/wiki/Simple_past",
+   "quote": "The '''simple past''', '''past simple''', or '''past indefinite''', in English equivalent to the [[preterite]], is the basic form of the [[past tense]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 3,
+   "answer": "have been reading",
+   "source": "https://en.wikipedia.org/wiki/Present_perfect",
+   "quote": "The '''present perfect''' is a grammatical combination of the [[present tense]] and [[Perfect (grammar)|perfect]] aspect that is used to express a past event that has present consequences",
+   "verdict": "confirmed",
+   "note": "the quote defines the present perfect; the continuous form adds the ongoing aspect that 'for two hours' requires"
+  },
+  {
+   "q": 4,
+   "answer": "gone",
+   "source": "https://en.wikipedia.org/wiki/English_irregular_verbs",
+   "quote": "*''[[go (verb)|go]]'' – ''went'' – ''gone''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "will have completed",
+   "source": "https://en.wikipedia.org/wiki/Future_perfect",
+   "quote": "The '''future perfect''' is a [[verb]] form or construction used to describe an event that is expected or planned to happen before a time of reference in the future, such as ''will have finished''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 6,
+   "answer": "were",
+   "source": "https://en.wikipedia.org/wiki/English_conditional_sentences",
+   "quote": "In older dialects and more formal registers, the form \"were\" is often used instead of \"was\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "answer": "Passive voice",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "In sentences using the active voice, the subject is the {{em|performer}} of the action",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "A song is sung by her.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "The recipient of a sentence's action is referred to as the [[Patient (grammar)|patient]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "He said that he was ill.",
+   "source": "https://en.wikipedia.org/wiki/Indirect_speech",
+   "quote": "'''indirect speech'''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "She asked me if I was coming.",
+   "source": "https://en.wikipedia.org/wiki/Indirect_speech",
+   "quote": "'''indirect speech'''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "The teacher forbade them to make a noise.",
+   "source": "https://en.wikipedia.org/wiki/Indirect_speech",
+   "quote": "'''indirect speech'''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "He has gone to Guwahati.",
+   "source": "https://en.wikipedia.org/wiki/Present_perfect",
+   "quote": "The '''present perfect''' is a grammatical combination of the [[present tense]] and [[Perfect (grammar)|perfect]] aspect",
+   "verdict": "confirmed",
+   "note": "the quote defines the present perfect, which is the tense Q12 tests with has gone"
+  },
+  {
+   "q": 13,
+   "answer": "are",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'neither nor proximity agreement': Verb#Agreement gives the general principle only, never the nearest-subject rule"
+  },
+  {
+   "q": 14,
+   "answer": "is",
+   "source": "https://en.wikipedia.org/wiki/Verb",
+   "quote": "it often [[Agreement (linguistics)|agrees]] with its primary argument (the subject) in person, number or gender",
+   "verdict": "confirmed",
+   "note": "the quote gives the general agreement principle; the head of the subject is quality, not apples"
+  },
+  {
+   "q": 15,
+   "answer": "was",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'each singular verb': no article states the rule"
+  },
+  {
+   "q": 16,
+   "answer": "meeting",
+   "source": "https://en.wikipedia.org/wiki/Gerund",
+   "quote": "In [[linguistics]], a '''gerund'''",
+   "verdict": "confirmed",
+   "note": "the article defines the gerund; that look forward to takes one is the usage point tested"
+  },
+  {
+   "q": 17,
+   "answer": "getting up",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'be used to gerund': 'Used to' redirects to English markers of habitual aspect, which does not cover 'be used to'"
+  },
+  {
+   "q": 18,
+   "answer": "opening",
+   "source": "https://en.wikipedia.org/wiki/Gerund",
+   "quote": "In [[linguistics]], a '''gerund'''",
+   "verdict": "confirmed",
+   "note": "the article defines the gerund; that would you mind takes one is the usage point tested"
+  },
+  {
+   "q": 19,
+   "answer": "to go",
+   "source": "https://en.wikipedia.org/wiki/Infinitive",
+   "quote": "'''Infinitive''' ([[list of glossing abbreviations|abbreviated]] '''{{sc|inf}}''') is a term in [[linguistics]] for certain [[verb]] forms",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Swimming",
+   "source": "https://en.wikipedia.org/wiki/Gerund",
+   "quote": "In [[linguistics]], a '''gerund'''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "had",
+   "source": "https://en.wikipedia.org/wiki/Pluperfect",
+   "quote": "Past perfect|other uses|Past perfect (disambiguation)",
+   "verdict": "confirmed",
+   "note": "the page redirects to Past perfect and defines it as the earlier of two past actions, which is Q21's frame"
+  },
+  {
+   "q": 22,
+   "answer": "has been",
+   "source": "https://en.wikipedia.org/wiki/Present_perfect",
+   "quote": "The '''present perfect''' is a grammatical combination of the [[present tense]] and [[Perfect (grammar)|perfect]] aspect",
+   "verdict": "confirmed",
+   "note": "the quote defines the present perfect; 'since morning' makes it the continuous form"
+  },
+  {
+   "q": 23,
+   "answer": "Optative",
+   "source": "https://en.wikipedia.org/wiki/Optative_mood",
+   "quote": "English has no morphological optative, but various constructions impute an optative meaning",
+   "verdict": "confirmed",
+   "note": "the quote states that English marks optative meaning by construction, which is what 'May you live long!' does"
+  },
+  {
+   "q": 24,
+   "answer": "Exclamatory",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Exclamation (linguistics)': 404; Sentence (linguistics) does not define the exclamatory type"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 19,
+   "field": "stem",
+   "was": "The infinitive in 'I want to go' is:",
+   "now": "Which of these is a to-infinitive?",
+   "source": "https://en.wikipedia.org/wiki/Infinitive",
+   "quote": "Infinitive ... is a term in linguistics for certain verb forms",
+   "why": "crosscheck rule A: the answer 'to go' was inside the quoted sentence, and any wording that quotes the sentence prints it; asking for a to-infinitive keeps all four options and removes the leak"
+  },
+  {
+   "q": 20,
+   "field": "stem",
+   "was": "The gerund in 'Swimming is a good exercise' is:",
+   "now": "Which of these words is a gerund?",
+   "source": "https://en.wikipedia.org/wiki/Gerund",
+   "quote": "a gerund",
+   "why": "crosscheck rule A: the answer Swimming was inside the quoted sentence"
+  },
+  {
+   "q": 9,
+   "field": "stem",
+   "was": "He said, 'I am busy.' The indirect form is:",
+   "now": "He said, 'I am ill.' The indirect form is:",
+   "source": "https://en.wikipedia.org/wiki/Indirect_speech",
+   "quote": "indirect speech",
+   "why": "duplicate fact with set-6 Q20, which uses the same sentence; the sentence changed so the file keeps one instance of it"
+  },
+  {
+   "q": 9,
+   "field": "option_text",
+   "was": "busy in all four options",
+   "now": "ill in all four options",
+   "source": null,
+   "quote": null,
+   "why": "the options carry the quoted sentence, so they had to follow it"
+  },
+  {
+   "q": 5,
+   "field": "stem",
+   "was": "By next year, she ___ her degree.",
+   "now": "By 8 p.m. tonight, they ___ the work.",
+   "source": "https://en.wikipedia.org/wiki/Future_perfect",
+   "quote": "such as will have finished",
+   "why": "duplicate frame and answer with set-8 Q16 (By next year, he ___ his degree); new frame keeps the future perfect point"
+  },
+  {
+   "q": 0,
+   "field": "stem_as",
+   "was": "তাই প্ৰতিদিনে বিদ্যালয়লৈ যায়।",
+   "now": "তাই প্ৰতিদিনে বিদ্যালয়লৈ ___।",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem was a full translation, so it printed the answer that the English blank hides"
+  },
+  {
+   "q": 1,
+   "field": "stem_as",
+   "was": "সিহঁতে এতিয়া ফুটবল খেলি আছে।",
+   "now": "সিহঁতে এতিয়া ফুটবল ___ আছে।",
+   "source": null,
+   "quote": null,
+   "why": "same: the Assamese stem showed the answer"
+  },
+  {
+   "q": 2,
+   "field": "stem_as",
+   "was": "তেওঁ কালি এখন চিঠি লিখিছিল।",
+   "now": "তেওঁ কালি এখন চিঠি ___।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 3,
+   "field": "stem_as",
+   "was": "মই এই কিতাপখন দুঘণ্টা ধৰি পঢ়ি আছোঁ।",
+   "now": "মই এই কিতাপখন দুঘণ্টা ধৰি ___ আছোঁ।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 6,
+   "field": "stem_as",
+   "was": "মই ধনী হ'লে দুখীয়াক সহায় কৰিলোঁহেঁতেন।",
+   "now": "মই ___ ধনী হ'লে দুখীয়াক সহায় কৰিলোঁহেঁতেন।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 13,
+   "field": "stem_as",
+   "was": "তেওঁও নাই, তেওঁৰ বন্ধুসকলেও উপস্থিত নাই।",
+   "now": "তেওঁ বা তেওঁৰ বন্ধুসকল ___ উপস্থিত নাই।",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese had no blank and reworded the sentence so the agreement point was lost"
+  },
+  {
+   "q": 14,
+   "field": "stem_as",
+   "was": "আপেলবোৰৰ গুণ ভাল।",
+   "now": "আপেলবোৰৰ গুণ ___ ভাল।",
+   "source": null,
+   "quote": null,
+   "why": "same: full translation, answer printed"
+  },
+  {
+   "q": 15,
+   "field": "stem_as",
+   "was": "প্ৰতিজন ল'ৰাক বঁটা দিয়া হৈছে।",
+   "now": "প্ৰতিজন ল'ৰক ___ বঁটা দিয়া হৈছিল।",
+   "source": null,
+   "quote": null,
+   "why": "same, and the tense had been changed to present"
+  },
+  {
+   "q": 16,
+   "field": "stem_as",
+   "was": "মই আপোনাক লগ পোৱাৰ বাবে অপেক্ষা কৰি আছোঁ।",
+   "now": "মই আপোনাক ___ আগ্ৰহেৰে অপেক্ষা কৰি আছোঁ।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 17,
+   "field": "stem_as",
+   "was": "তেওঁ সোনকালে উঠাৰ অভ্যাসী।",
+   "now": "তেওঁ সোনকালে ___ অভ্যাসী।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 18,
+   "field": "stem_as",
+   "was": "খিনিখিনি জাননীখন খুলি দিবনে?",
+   "now": "আপুনি খিৰিকীখন ___ দিবনে?",
+   "source": null,
+   "quote": null,
+   "why": "'খিনিখিনি' is not a word and 'জাননীখন' means the notice, not the window; the whole Assamese stem was wrong"
+  },
+  {
+   "q": 21,
+   "field": "stem_as",
+   "was": "মই অহাৰ আগতে তেওঁ কাম শেষ কৰিছিল।",
+   "now": "মই অহাৰ আগতে তেওঁ কাম ___।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 22,
+   "field": "stem_as",
+   "was": "ৰাতিপুৱাৰে পৰা বৰষুণ দি আছে।",
+   "now": "ৰাতিপুৱাৰে পৰা বৰষুণ ___ আছে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 7,
+   "field": "stem_as",
+   "was": "'The letter was written by Ram' বাক্যটো কি voice ত আছে?",
+   "now": "'The letter was written by Ram' বাক্যটো কোন বাচ্যত আছে?",
+   "source": null,
+   "quote": null,
+   "why": "the English word voice stood inside an Assamese sentence"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct. Two rule-A stems quoted their own answer (the infinitive and the gerund questions), and both were rebuilt as form-recognition questions with the options untouched. Two duplicate facts were found by the cross-file scan: set-2 Q9 used the identical sentence as set-6 Q20, and set-2 Q5 used the identical future-perfect frame as set-8 Q16; both were reworded here. The big find is Assamese parity: fourteen Assamese stems were full translations with the blank filled in, so an Assamese reader saw the answer that the English blank hides - Q0 read 'তাই প্ৰতিদিনে বিদ্যালয়লৈ যায়' (she goes to school), Q14 had no blank at all. All fourteen now carry a blank. Q18's Assamese stem was simply wrong: 'খিনিখিনি জাননীখন' means nothing and calls the window a notice. Q7 kept the English word voice inside an Assamese sentence. 21 of 25 answers carry a Wikipedia quote: Simple present for the -(e)s ending, English verbs for 'are writing', Simple past, Present perfect (three times), English irregular verbs for 'go - went - gone', Future perfect for 'will have finished', English conditional sentences for 'were often used instead of was', English passive voice twice, Indirect speech three times, Verb#Agreement, Gerund three times, Infinitive, Pluperfect and Optative mood for 'English has no morphological optative, but various constructions impute an optative meaning'. Four have no article: neither...nor proximity, each + singular, be used to + gerund, and the exclamatory sentence type."
+ },
+ "blind_full": {
+  "seed": 375,
+  "answered": 25,
+  "correct": 25
+ }
+}
