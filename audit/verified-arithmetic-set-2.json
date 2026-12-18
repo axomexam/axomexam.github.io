@@ -1,0 +1,260 @@
+{
+ "batch": 405,
+ "file": "data/mock-test/math/arithmetic/set-2.json",
+ "subject": "Arithmetic (Set 2, percentage, ratio, average, ages)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 3,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "120",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "25% is 25 parts in 100, so 25/100 x 480 = 120"
+  },
+  {
+   "q": 1,
+   "answer": "200",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "40% is 40 parts in 100, so the whole is 80 x 100/40"
+  },
+  {
+   "q": 2,
+   "answer": "25%",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the increase is measured as a fraction of the original 60"
+  },
+  {
+   "q": 3,
+   "answer": "3 : 7",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "Relationship between two numbers of the same kind",
+   "verdict": "confirmed",
+   "note": "a ratio compares two numbers of the same kind, here reduced by 12"
+  },
+  {
+   "q": 4,
+   "answer": "8 : 15",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article composes two ratios into A : C"
+  },
+  {
+   "q": 5,
+   "answer": "Rs. 320",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article divides a sum in a given three-part ratio"
+  },
+  {
+   "q": 6,
+   "answer": "30",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "In mathematics, it most commonly refers to the arithmetic mean",
+   "verdict": "confirmed",
+   "note": "the average of a list is its arithmetic mean"
+  },
+  {
+   "q": 7,
+   "answer": "5.5",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "In mathematics, it most commonly refers to the arithmetic mean",
+   "verdict": "confirmed",
+   "note": "the same mean over the first ten natural numbers"
+  },
+  {
+   "q": 8,
+   "answer": "17.5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence covers removing one item from a mean"
+  },
+  {
+   "q": 9,
+   "answer": "20 years",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves an age ratio problem"
+  },
+  {
+   "q": 10,
+   "answer": "5 years",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves this age equation"
+  },
+  {
+   "q": 11,
+   "answer": "250",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the same fraction-of-100 definition, solved for the whole"
+  },
+  {
+   "q": 12,
+   "answer": "4% decrease",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the successive percentage change formula"
+  },
+  {
+   "q": 13,
+   "answer": "16",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines the third proportional"
+  },
+  {
+   "q": 14,
+   "answer": "12",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves this proportion"
+  },
+  {
+   "q": 15,
+   "answer": "24",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence covers a missing value in a mean"
+  },
+  {
+   "q": 16,
+   "answer": "Rs. 3000",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the saving is the remaining 20 parts in 100"
+  },
+  {
+   "q": 17,
+   "answer": "8",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines the mean proportional"
+  },
+  {
+   "q": 18,
+   "answer": "30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article equates two percentages"
+  },
+  {
+   "q": 19,
+   "answer": "42 years",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves this two-stage age ratio"
+  },
+  {
+   "q": 20,
+   "answer": "700",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "the pass rate is the remaining 65 parts in 100"
+  },
+  {
+   "q": 21,
+   "answer": "46 kg",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence covers adding one item to a mean"
+  },
+  {
+   "q": 22,
+   "answer": "6 : 4 : 3",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves 2A = 3B = 4C"
+  },
+  {
+   "q": 23,
+   "answer": "Rs. 2000",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves this share-difference problem"
+  },
+  {
+   "q": 24,
+   "answer": "24200",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives compound growth"
+  }
+ ],
+ "verification_note": "Every key was computed: 25% of 480 = 120, 80 x 100/40 = 200, 15/60 = 25%, 36:84 = 3:7, A:C = 8:15, 4/9 x 720 = 320, 150/5 = 30, 55/10 = 5.5, 70/4 = 17.5, A = 20, x = 5, 250, 1.2 x 0.8 = 0.96, 144/9 = 16, x = 12, x = 24, 3000, sqrt(64) = 8, x = 30, 42, 455 x 100/65 = 700, 414/9 = 46, 6:4:3, 10x = 2000, 20000 x 1.21 = 24200.",
+ "corrected": [
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 200 unchanged"
+  },
+  {
+   "q": 4,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 8 : 15 unchanged"
+  },
+  {
+   "q": 6,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 700 unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 6 : 4 : 3 unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 24200 unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Percentage, ratio, average and ages. All 25 keys are correct and every one was computed. No structural defect. The value scan raised one flag, 3 : 7 against 6 : 14 at Q3, which is not a defect: the stem asks for the simplest form, so 6 : 14 is wrong by form even though it is the same ratio, and the qualifier makes the question fair. All 25 explanations were rewritten. The spread was A8 B9 C7 D1, with only one key on D, so six moves gave A7 B6 C6 D6 with a run of 1."
+ },
+ "blind_full": {
+  "seed": 405,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

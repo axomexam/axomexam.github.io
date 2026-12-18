@@ -14,6 +14,38 @@ same standard in both English and Assamese (bilingual parity, rule R12 — an
 English-only fix is an unfinished fix); every batch ends with a report generated
 by `audit/report.py`.
 
+### Known state: `audit/dup_answers.py` reports 50 groups bank-wide (17 December 2026)
+
+The script matches on **stem text** across 221 files, so a definition question asked in two banks always trips it.
+Checked at batch 393: **none of the 50 is in the vocabulary bank, and none is a contradiction** - they are the same
+fact written differently ("About 365.25 days" vs "365 days, 5 hours, 48 minutes and 46 seconds"; "The hall of
+private audience" vs "The private audience hall of Mughal rulers"). Treat it as a screening tool, not a verdict: it
+cannot separate *same fact, different words* from *same question, different facts*, so the groups have to be read.
+The genuine duplicate work was the one-word-substitution sweep (23 groups, 28 replacements, 8 files).
+
+### Deep check mode — ALWAYS ON (owner rule, 17 December 2026)
+
+Deep check mode is the **default for every batch**, not an option that is switched on for hard files.
+No batch is closed, and no report is written, without all of it:
+
+1. **Every question is verified one by one against Wikipedia**, with the article named and the sentence
+   quoted in `audit/verified-<stem>.json`. Not the file as a whole, not "the facts look right" - each of the
+   25 (or 629) items gets its own line, `confirmed` with a quote or `no_wikipedia_article` with what was
+   searched.
+2. **A miss is searched, not assumed.** `wp.py` failing on a title is not a missing fact (R56). Try
+   `audit/wsearch.py`, try the Assamese Wikipedia, try the wider article that owns the fact (the district
+   page for a district figure, the subject page for a definition).
+3. **Read the Assamese side against the English side**, option by option - the same trap as batch 308 Q13,
+   where two English options were distinct but both read "পলসুৱা" in Assamese.
+4. **Judge every distractor**, not only the key: is the second-best option also defensible? That is how Q2 of
+   batch 382 (cactuses/cacti) and Q4 of batch 383 (bravery/braveness) were caught with the key "correct".
+5. **Run the checks as code after writing**, never by eye: the answer-naming check, the tautology gate, the
+   parity gate, the duplicate scan over the whole bank, the blind read.
+6. **Say what was searched and what came back empty.** "17 of 25 have no article" with the search phrase for
+   each is a result; a silent pass is not.
+
+The cost is time. The batches that skipped this are the ones that shipped a wrong answer.
+
 ### Deploy cadence (owner rule, 15 December 2026)
 
 Batches are finished and committed locally, and nothing goes to the remote per
@@ -7074,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 352 (batches 1 to 352) |
+| Audited with a ledger | 429 ledgers (batch numbers 1 to 430, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 0 GK files, 0 questions — GK bank fully audited |
-| Questions scanned | 13,466 |
-| Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,371 |
-| Explanations improved | 11,323 |
+| Left | 53 files, 1,325 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-7 done, 3 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,391 |
+| Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 13,205 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | none — all GK files have ledgers |
+| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-8.json` (batch 431) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7422,1212 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 430, five rule A leaks, and kinship items cannot avoid them
+
+`reasoning/analytical-critical-reasoning/set-7.json`, deep mode: **0 wrong keys, 0 duplicate facts**, **5 rule A fixes**,
+5 language fixes, 25 explanations rewritten, **4 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **A kinship item must state the relation before it asks about it**, so the answer word is in the stem by construction.
+  Q6, Q7 and Q19 all did this. Rewording cannot help; the only fix that keeps the item intact is to ask for the **other end
+  of the chain** ("How is C related to A?"). With Q19 flipped, C's sex is never given, so the key has to be `Sibling` - the
+  only certain answer, and the more careful one.
+- **A key can be a substring of the stem's own words.** Q17's key `East` sits inside `north-east` and `south-east`, so no
+  rewording could hide it. Reverse the rotation instead: north becomes north-east, so east becomes south-east.
+- **Code words are not language-neutral.** The gate excuses a bare option only if its letters are all `i`, `v` or `x`, so
+  roman numerals pass and code words do not. Gloss as `EPG (সংকেত)` and `M (আখৰ)`.
+- **Second file in a row where all 25 explanations failed.** Puzzles invite one-liners (`"Total = 7 + 5 − 1 = 11."`, 23
+  chars). Expect it on every puzzle set.
+- Positions arrived at A10 B6 C5 D4 - the first time the spread was badly off in a puzzle set. 4 moves fixed it.
+
+### Batch 429, a different set entirely, and odd-one-out breaks rule A by design
+
+`reasoning/analytical-critical-reasoning/set-6.json`, deep mode: **0 wrong keys, 0 duplicate facts**, 1 rule A fix (Q20),
+3 language fixes (Q7-Q9), 25 explanations rewritten, **3 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **The skeleton changed.** This set is number series, letter series, analogies and odd-one-out, not argument analysis.
+  The spread arrived at A6 B7 C6 D6 with a run of 2, so only 3 moves were needed. Do not assume the four-block skeleton.
+- **Odd-one-out always trips rule A.** The items are listed in the stem and are also the options, so the key is in the stem
+  by construction. Q19 survived only because `9` is one character. Q20 lost its list from the stem, which is safe because
+  the four options are the complete set. Q19 keeps its list because the number 7 is not an option.
+- **A bare letter option is not language-neutral.** The gate excuses an option only when its letters are all `i`, `v` or
+  `x`, so roman numerals pass and letter series do not. Gloss them as `H (আখৰ)` and `DV (আখৰ যোৰ)`.
+- **All 25 explanations failed**, the first file in the reasoning run where every item failed. Series items invite
+  one-liners (`"6 × 7 = 42, so 8 × 9 = 72."`, 26 chars) and one-liners are tautologies. The Assamese was worse: 24 of 25
+  under 100, some at 41.
+
+### Batch 428, Q24 leaks a third time, and the sharpest logic item so far
+
+`reasoning/analytical-critical-reasoning/set-5.json`, deep mode: **0 wrong keys, 0 duplicate facts, 0 language defects**,
+1 rule A fix at Q24, 25 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **Q24 has now leaked in three of five files**: set-2 "B is true" (key True), set-3 "A is true" (key True), set-5 "B is
+  false" (key False). Only set-4 was clean. The generator puts a truth-value item last and words its premise with the
+  answer's own word. Always check it first.
+- **Q11 is the best item in the bank so far.** "All even numbers are divisible by 2. 15 is not even." The trap is denying
+  the antecedent and concluding 15 is not divisible by 2. The key refuses the reverse conclusion instead of asserting the
+  opposite. Generated banks rarely get that right.
+- **Five files, five times the same skeleton:** A7 B6 C6 D6 in four blocks, run 7, exactly 12 moves.
+- **Obvious article titles keep failing.** Nine were found by concept: `Child-resistant packaging`, `Shelf life`,
+  `Medium of instruction`, `Denying the antecedent`, `Accessibility`, `Scholarship`, `Fire drill`, `Motivation`,
+  `Motorcycle helmet`.
+
+### Batch 427, checking Q24 first, and the worst explanation round yet
+
+`reasoning/analytical-critical-reasoning/set-4.json`, deep mode: **0 wrong keys, 0 duplicate facts, 0 language defects,
+0 structural defects** (first reasoning file to clear crosscheck completely), 25 explanations rewritten, **12 swaps**,
+**25 of 25 sourced**, blind read **25/25**.
+
+- **Checking Q24 first paid for itself.** set-2 and set-3 both leaked their key at Q24. This one words the premise
+  `cannot both be true` with the key `False`, so it is clean and crosscheck A came back zero. One command, no defect.
+- **24 of 25 explanations failed**, the worst round so far. Q10 was 44 characters and simply wrote the answer twice:
+  "The main aim is to keep public places clean."
+- **Four files, four times the same skeleton:** A7 B6 C6 D6 in four blocks, run 7, exactly 12 moves.
+- **Two article titles did not exist** and had to be replaced: exam malpractice → `Academic dishonesty`, ambulance item →
+  `Emergency vehicle`. When the obvious title 404s, look for the concept, not the phrasing.
+
+### Batch 426, the same leak in the same slot, for the third file running
+
+`reasoning/analytical-critical-reasoning/set-3.json`, deep mode: **0 wrong keys, 0 duplicate facts, 0 language defects**,
+1 rule A fix, 25 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **Check Q24 first on every reasoning file.** set-2 and set-3 both end with a conditional question whose premise is worded
+  with the key's own word ("A is true ... key True"). Both now say "holds". The generator is producing the same tail.
+- **Three files, three times the same skeleton:** A7 B6 C6 D6 in four blocks, run 7, exactly 12 moves to fix.
+- **The explanation defect is now three for three.** 23 of 25 only restate the option every time. Expect it, do not spend
+  time diagnosing it.
+- **Best quote so far:** `Traffic calming` - "An evaluation of 91 traffic calming schemes ... showed that they were
+  successful in reducing road collisions, the number of which decreased by 13%". Speed breakers are traffic calming, so
+  this is direct support for the accident item.
+
+### Batch 425, a one-word key that leaked, and the same layout as set-1
+
+`reasoning/analytical-critical-reasoning/set-2.json`, deep mode: **0 wrong keys, 0 duplicate facts, 0 language defects**,
+1 crosscheck rule A fix, 25 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **Rule A bites hardest on one-word logical answers.** Q24 asked "If A is necessary for B, and B is true, then A is?" with
+  the key "True", so the key was printed in the stem. The stem now says "B holds". A stem has to state its premise, and a
+  single-word answer is that premise's own word, so this shape will keep recurring in logic sets.
+- **The explanation defect repeated exactly.** 23 of 25 only restated the option, same as set-1. Expect this in the
+  remaining eight files.
+- **The layout repeated exactly too:** A7 B6 C6 D6 in four blocks, run 7, 12 moves. Same generator, same shape.
+- **A `"0-24"` range in a verified file fails coverage.** It registers as an extra index. Bulk changes go in
+  `bulk_corrections`, never in `corrected`.
+
+### Batch 424, the first reasoning file, and a spread that was right but blocked
+
+`reasoning/analytical-critical-reasoning/set-1.json`, deep mode: **0 wrong keys, 0 duplicate facts, 0 language defects**,
+25 explanations rewritten, **12 swaps**, **25 of 25 sourced (first perfect file)**, blind read **25/25**.
+
+- **Reasoning needs a different check.** There is no fact to look up, so each item was worked through on its own logic:
+  affirming the consequent, three implicit assumptions, two syllogisms, modus tollens, a necessary condition, exclusive
+  or, the barber paradox. All 25 hold.
+- **The explanations were the worst of any file.** 23 of 25 only restated the conclusion ("The argument assumes that
+  plastic bags are a cause of pollution", 64 chars). A reasoning explanation must carry the *reason*, because the student
+  already knows the answer is one of the four options.
+- **A correct spread can still fail.** This file arrived at exactly A7 B6 C6 D6 but laid out as four blocks, so the run
+  was 7 and the verdict was FAIL. Twelve moves broke the runs without touching a count. Every earlier file needed the
+  counts rebuilt from all-A; this is the first where only the ordering was wrong.
+- **Name artifacts after the parent directory.** `verified_coverage.py` looks for `verified-<parent>-<base>.json`, so
+  `verified-analytical-reasoning-set-1.json` was invisible. Also: never put a range like `"0-24"` in a verified file's
+  `corrected` list, because it registers as an extra index and fails the coverage gate. Use a separate `bulk_corrections`.
+
+### Batch 423, math finished, and three ways to spot a duplicate
+
+`math/arithmetic/set-10.json` (interest, mixtures), deep mode: **0 wrong keys, 2 duplicate facts, 1 language defect**,
+25 explanations rewritten, **16 swaps**, **24 of 25 sourced**, blind read **25/25**. **This closes math/ entirely.**
+
+- **Three questions, one relation, one answer.** Q6 (doubles in 10 years), Q12 (triples in 20) and Q19 (1.5 times in 5)
+  all reduce to R = (interest/principal) x 100 / time and all answered 10%. Q12 now triples in 40 years and answers 5%.
+- **A mixture read from both sides is a duplicate.** Q9 turned 40 L at 3:1 into 10 L of water; Q10 turned 40 L at 25%
+  back into 3:1. Each answer sat inside the other question. Q10 now uses 60 L at 20% and answers 4:1.
+- **A bare formula option is a language defect.** The gate flagged LANG.option_2_untranslated because a formula reads the
+  same in both languages. Glossing the symbols fixed it and also tells the student what P, R and n mean.
+- **What is left is a new country.** Sixty files remain, all reasoning (30) and science (30), never opened.
+
+### Batch 422, a question with two correct answers, and why rule F missed it
+
+`math/arithmetic/set-9.json` (time and work, speed and distance), deep mode: **0 wrong keys, 1 structural defect**,
+25 explanations rewritten, **18 swaps**, **15 of 25 sourced**, blind read **25/25**.
+
+- **Q14 offered 2/8 and 1/4 as two options.** They are the same number, so the question had two right answers. Rule F
+  compares option **text** and passed. The numeric scan of all four options of all 25 questions caught it, the first time
+  that scan has found a real defect. `2/8` became `3/8`.
+- **An option text change is legitimate here.** Rule 8 allows it when two options carry the same answer, which is exactly
+  this case - the same reason the two identical Assamese options were rewritten in batch 308.
+- **"Work rate" is a football article.** It cannot support the men-and-days rule, so worker items use `Rate (mathematics)`
+  or stay unsourced.
+
+### Batch 421, two duplicates in one file, and opening an explanation with its formula
+
+`math/arithmetic/set-8.json` (ratio, proportion, average), deep mode: **0 wrong keys, 2 duplicate facts**, 25
+explanations rewritten, **16 swaps**, **24 of 25 sourced** (highest of any file), blind read **25/25**.
+
+- **Two duplicates in one file.** Q14 asked for the compound ratio of the very pair Q1 chains, so both gave 8:15. Q6 and
+  Q19 both applied sum = average x count and both answered 100. Both were retargeted inside their existing options: Q14 now
+  needs the reduction 4:10 to 2:5, and Q19 uses three persons to give 75.
+- **Check the option list before designing a replacement.** Both new answers already existed as options, so no option text
+  moved - the cheapest possible rewrite.
+- **When Assamese lands short, open with the formula.** For average and share items the contrast clause was not enough;
+  starting with "গড় = মুঠ যোগফল ÷ পদ সংখ্যা" added length and real content at the same time.
+
+### Batch 420, a fraction that is a percentage, and why the obvious replacement failed rule A
+
+`math/arithmetic/set-7.json` (profit, loss, discount, percentage), deep mode: **0 wrong keys, 1 duplicate fact**,
+25 explanations rewritten, **18 swaps**, **22 of 25 sourced** (highest of the run), blind read **25/25**.
+
+- **6/5 and 120% are the same fact.** Q17 asked for the profit percent at 120% of cost and Q18 at 6/5 of cost; both answer
+  20%. Q18 now tests overheads, where repairs raise the effective cost to 500 and the profit is 100 on 500.
+- **Rule A can veto the better-sounding replacement.** A marked-up-then-discounted item would have been the natural new
+  fact, but its stem prints the percentages that make up the answer. Overheads avoided that.
+- **`Profit (accounting)` is useless as a source** - its short description is "Income distributed to BSC". Use `Markup
+  (business)` for trade profit and loss, and `Discounts and allowances` for discounts.
+
+### Batch 419, arithmetic sets 6 to 10 exist, and the second clean file
+
+`math/arithmetic/set-6.json` (factors, primes, roots, powers), deep mode: **0 wrong keys, 0 structural, 0 duplicate
+facts, 0 language**, 25 explanations rewritten, **18 swaps**, **16 of 25 sourced**, blind read **25/25**.
+
+- **`math/arithmetic` holds ten sets, not five.** The earlier claim that it finished at set 5 was wrong; this is the first
+  of five files that had never been opened. It was as clean as the statistics sets.
+- **Fifth file in a row with all 25 keys on A** (statistics 6, 7, 8, 9, arithmetic 6), each costing 17 or 18 moves.
+- **Formula items stay unsourced by policy.** The sum of the first n naturals, the order of operations, the difference of
+  squares, the odd-number sum, the exponent law, decimal multiplication, place value and the squared-sum expansion are all
+  one-line truths with no captured sentence behind them. An unsourced item beats a quote that does not say what the
+  explanation claims.
+
+### Batch 418, statistics complete, and how to replace a duplicate without breaking rule A
+
+`math/statistics-and-data-interpretation/set-10.json` (mixed charts and percentages), deep mode: **0 wrong keys,
+1 duplicate fact**, 25 explanations rewritten, **17 swaps**, **19 of 25 sourced**, blind read **25/25**. This closes the
+subject at ten of ten sets, batches 409 to 418, with **no wrong key in any of the ten files**.
+
+- **Replacing a duplicate question has two constraints, not one.** Q0 and Q15 both asked for the angle of a quarter of a
+  pie chart. The replacement had to (a) use a value already among the four options, so no option changes, and (b) name no
+  angle in its stem, so rule A stays clean. "Two sectors are 120° each" failed (b); "one third of the chart" passed both
+  and answers 120°.
+- **Assamese runs 20 to 30 characters shorter than English for the same content.** This file took five passes to get
+  every Assamese explanation over 100 characters, against three for the English 105 bar.
+- **Bar chart and Line chart both have only "Type of chart"** as a Wikipedia short description, so every bar and line
+  item in this family stays unsourced no matter how clear the arithmetic.
+
+### Batch 417, the first clean file, and the most moves yet
+
+`math/statistics-and-data-interpretation/set-9.json` (percentages, pie charts, bar charts), deep mode: **0 wrong keys,
+0 structural, 0 duplicate facts**, 25 explanations rewritten, **18 swaps**, **16 of 25 sourced**, blind read **25/25**.
+
+- **First file in the run with nothing wrong but the explanations.** Three formulas are repeated on different data, and
+  every item needs its own arithmetic, so none is a duplicate. Q10 and Q16 both answer 25% from different bases and rises.
+- **A useless detail is not a defect.** Q20 mentions five students, who play no part, but 5 × 80 out of 5 × 100 is still
+  80%, so the stem was left alone.
+- **18 moves, the most of any file**, because the keyed option sat first for all 25 questions. Sets 6, 7, 8 and 9 were
+  all generated that way.
+- **Writing the Assamese to length takes several passes**: Assamese runs shorter than English for the same content, so a
+  translation that reads complete can still land at 90 characters and fail the 100-character floor.
+
+### Batch 416, three files in a row with every key on A
+
+`math/statistics-and-data-interpretation/set-8.json` (geometric, harmonic, weighted means), deep mode: **0 wrong keys,
+1 duplicate fact, 1 language defect**, 25 explanations rewritten, **17 swaps**, **15 of 25 sourced**, blind read **25/25**.
+
+- **Q15 and Q24 were one fact in two wordings** (when the weighted mean is used). Q24 now asks for the **positional
+  average**, a classification fact the file lacked, and `Median` was already among its options.
+- **Q11's four options were bare formulas** (`GM² = AM x HM` and three wrong orders), identical on both sides. Glossed
+  as a set into Assamese, the third file to need that pass.
+- **Sets 6, 7 and 8 all arrived with all 25 keys on A**, each costing 17 moves. The generator put the keyed option first
+  every time for three consecutive sets.
+- **Five combined-mean items stay unsourced**: no short description carries that arithmetic.
+
+### Batch 415, a duplicate of insight is not a duplicate of wording
+
+`math/statistics-and-data-interpretation/set-7.json` (dispersion drills), deep mode: **0 wrong keys, 1 duplicate fact**,
+25 explanations rewritten, **17 swaps**, **13 of 25 sourced**, blind read **25/25**.
+
+- **Q8 and Q18 were the same question with different digits**: standard deviation of constant data, both answering 0. A
+  reworded stem cannot fix that, because every stem of that shape answers 0. Q18 became a **variance computation**
+  (2, 2, 6, 6 gives 4) and the existing options `{0, 4, 2, 16}` already held the answer, so **no option changed**.
+- **The test for a duplicate: same answer and same insight.** Six range drills with six different answers are drill
+  repetition, not duplication - that is how the bank is built.
+- **Sets 6 and 7 both arrived with all 25 keys on A**, each needing 17 moves.
+
+### Batch 414, the maximum possible run, and a definition asked twice
+
+`math/statistics-and-data-interpretation/set-6.json` (mean, median, mode drills), deep mode: **0 wrong keys, 1 duplicate
+fact, 1 language defect**, 25 explanations rewritten, **17 swaps**, **20 of 25 sourced**, blind read **25/25**.
+
+- **`A=24 B=0 C=1 D=0`, longest run 25** - the worst spread in the run, and 17 moves is the most the DP has needed. Every
+  swap still moved whole option objects with `correct` re-pointed first.
+- **Two wordings of one definition count as a duplicate fact.** Q12 ("middle value of a data set arranged in order") and
+  Q24 ("value that divides an ordered data set into two equal halves") both answered Median. Q24 now asks for the
+  definition of the **range**, which the file otherwise only computes. Options untouched, key moved to `Range`.
+- **20 of 25 sourced, the highest of the run**, because three quarters of the file is a definition or a direct
+  application, and Average, Median and Mode each have a one-line short description.
+- **Q19's options were four bare letters**, glossed all at once as `n আখৰ` and so on, per the batch 412 lesson.
+
+### Batch 413, rule A and rule C cannot both hold on a which-year question
+
+`math/statistics-and-data-interpretation/set-5.json` (data reading and probability), deep mode: **0 wrong keys, 2
+structural defects**, 25 explanations rewritten, **8 swaps**, **6 of 25 sourced**, blind read **25/25**.
+
+- **A mean can be moved out of its own data; a minimum cannot.** Q11 printed 150 units twice in its data and 150 was the
+  mean, so the data became 110, 130, 170 and 190 - still averaging 150, with 150 no longer in the list. Q6 asked which
+  year had the lowest profit, and that answer is one of the data points by definition, so the only fix was to stop
+  naming the year in the stem.
+- **Rule A and rule C are mutually exclusive on a which-year question.** Name the years and the answer year is in the
+  stem (A fires); name a different year and C fires. Q6 now names only the starting year 2018 and implies the rest. A is
+  clean and **C=1 is documented as a false positive**, the same as batch 408 Q23.
+- **`math/statistics-and-data-interpretation` has ten sets, not five**, and so does `math/arithmetic`. The earlier note
+  that arithmetic was complete at set 5 was wrong: sets 6-10 are still unaudited.
+
+### Batch 412, fixing one flagged option just moves the flag to the next
+
+`math/statistics-and-data-interpretation/set-4.json` (data reading, correlation, index numbers, time series), deep mode:
+**0 wrong keys, 2 language defects**, 25 explanations rewritten, **8 swaps**, **8 of 25 sourced**, blind read **25/25**.
+
+- **The untranslated-option detector fires per option.** Q13 and Q14 had four byte-identical symbol options each. Fixing
+  only the first flagged one moved the flag to `option_1`, then `option_2`. **Gloss the whole symbol set in one pass.**
+- **D held 0 of 25** - the extreme of the batch 405 case where D held one key. B held 48% at the same time.
+- **A redirect is not a source.** Laspeyres, Paasche and Fisher all redirect to `Price index`, whose short description
+  never says which quantities each weights, so Q18, Q19 and Q20 stay unsourced.
+
+### Batch 411, a Wikipedia article with the right title and the wrong subject
+
+`math/statistics-and-data-interpretation/set-3.json` (frequency distributions and graphs), deep mode: **0 wrong keys, 2
+structural defects**, 25 explanations rewritten, **7 swaps**, **8 of 25 sourced**, blind read **25/25**.
+
+- **`Ogive` on Wikipedia is about architecture.** Its short description is "Roundly tapered end of a two- or
+  three-dimensional object". The term matches and the page exists, so the quote would have looked fine in a ledger - but
+  it is the wrong subject. Q4 is sourced to `Cumulative frequency analysis` instead, and Q5 and Q18 stay unsourced.
+  **Check that the article is about the same subject, not just the same word.**
+- **Q10 printed its own answer in the stem**, and the question type does that by construction: a "which class is the
+  modal class" item must list its classes. The fix gives the classes as **class marks**, so the answer has to be located
+  (mark 15 lies in class 10–20) instead of copied.
+- **Q15 had four bare symbol formulas as its Assamese options** - the third file in a row with a formula option set that
+  had no Assamese. Look at formula options first in this subject.
+
+### Batch 410, two Assamese option sets with no Assamese in them
+
+`math/statistics-and-data-interpretation/set-2.json` (dispersion), deep mode: **0 wrong keys, 2 language defects**, 25
+explanations rewritten, **6 swaps**, **13 of 25 sourced**, blind read **25/25**.
+
+- **Q11 and Q13 had bare `Q3`/`Q1` symbols as their Assamese options** - nothing to read on that side at all. The audit
+  flags it as `LANG.option_N_untranslated`. The giveaway was that **the same file** glossed Q7 and Q21 properly
+  (`(মানক বিচ্যুতি / গড়) × 100`), so these two were inconsistent with their own neighbours. Glossed to
+  `তৃতীয় চতুৰ্থাংশ` / `প্ৰথম চতুৰ্থাংশ`.
+- **A passing position gate is not the target.** `A5 B9 C8 D3` is inside the 40/10 rule, so `answer_positions.py` printed
+  PASS, but the standing target is `A7 B6 C6 D6` with a run of 1. Six moves still had to be made.
+- **Check a formula option set against its neighbours in the same file** before deciding a gloss is optional.
+
+### Batch 409, statistics starts with the best sourcing of the run
+
+`math/statistics-and-data-interpretation/set-1.json` (mean, median, mode, range), deep mode: **0 wrong keys, 0
+structural defects**, 25 explanations rewritten, **7 swaps**, **14 of 25 sourced**, blind read **25/25**.
+
+- **14 of 25 sourced, the best of the whole run.** Statistics is the first subject where the Wikipedia short descriptions
+  carry the actual definitions ("Number taken as representative of a list of numbers", "Middle quantile of a data set"),
+  so the quote answers the question instead of hinting at it.
+- **Do not lean on a quote that says nothing.** `Range (statistics)` has only "Concept in statistics" as its short
+  description, so Q3 stays unsourced rather than citing a sentence that defines nothing.
+- **Artifact names come from the directory, not the subject.** `audit/verified-<parent>-<base>.json` is what the coverage
+  gate looks for. Naming the file `verified-statistics-set-1.json` made the gate report a gap.
+- **`A2 B4 C12 D7`** failed at both ends: C at 48% over the ceiling, A at 8% under the floor. Seven moves.
+
+### Batch 408, arithmetic finished, and a crosscheck hit that is a false positive
+
+`math/arithmetic/set-5.json` (partnership, mixtures, mensuration, clocks, calendar), deep mode: **0 wrong keys, 0
+structural defects**, 25 explanations rewritten, **11 swaps**, **12 of 25 sourced**, blind read **25/25**. This closes
+`math/arithmetic` (sets 1-5).
+
+- **Weekday answers were checked with code, not memory.** Python's `datetime` and `calendar` confirm 15 Aug 1947 is a
+  Friday, 1 Jan 2002 a Tuesday, and `calendar(2003) == calendar(2014)` while 2009, 2008 and 2010 all differ. Any date or
+  weekday question gets this treatment from now on.
+- **Crosscheck C reported one hit and it is a false positive.** Q23 asks which year shares 2003's calendar; answering with
+  a *different* year is the point. Document the hit in the ledger with the verification rather than trying to silence it.
+- **`A15 B8 C2 D0`, run 7** - the mirror of batch 407 where B held 60%. Eleven moves.
+
+### Batch 407, the answer was printed in the stem
+
+`math/arithmetic/set-4.json` (time and work, speed and distance), deep mode: **0 wrong keys, 1 structural defect**, 25
+explanations rewritten, **9 swaps**, **10 of 25 sourced**, blind read **25/25**.
+
+- **Q18 printed its own answer in the stem.** The keyed answer was 30 km/h and "30 km/h" was one of the data speeds, so a
+  student could pick it without computing. Crosscheck rule A caught it. The fix changed one data value (20 km at 20 km/h
+  became 20 km at 10 km/h), which makes the average 24 km/h - an option that already existed - and no data value equals
+  the answer now.
+- **When you change data, the key changes too.** Q18's correct index moved from 0 to 3 by arithmetic, not by rebalance.
+  Record the two separately in the ledger.
+- **B held 15 of 25 = 60%**, the worst single-letter concentration in the arithmetic run. Nine moves.
+
+### Batch 406, both position gates failing for opposite reasons
+
+`math/arithmetic/set-3.json` (profit and loss, interest, discount), deep mode: **0 wrong keys, 0 structural defects**, 25
+explanations rewritten, **7 swaps**, **9 of 25 sourced**, blind read **25/25**.
+
+- **`A8 B10 C6 D1`** failed twice over: B at 40% was on the ceiling and D at 4% was under the floor. Seven moves fixed
+  both.
+- **The audit printed 24 issue lines for a 25-question file.** I checked `len(questions)` before choosing the position
+  target. A6 B6 C6 D6 would have been the wrong target - always count the questions, not the report lines.
+- `11 1/9%` must be parsed as 100/9 in the value scan, or it looks like a duplicate of `11%` or `12%` in nearby
+  questions.
+
+### Batch 405, one key on D, and a scan flag that was not a defect
+
+`math/arithmetic/set-2.json` (percentage, ratio, average, ages), deep mode: **0 wrong keys, 0 structural defects**, 25
+explanations rewritten, **6 swaps**, **9 of 25 sourced**, blind read **25/25**.
+
+- **`A8 B9 C7 D1`** - D held a single key out of 25, the mirror image of the all-on-A files. Six moves fixed it.
+- **Q3 offers `3 : 7` and `6 : 14`, the same ratio**, and that is *not* a defect: the stem says "in simplest form", so
+  `6 : 14` is wrong by form. The qualifier rule working for the bank for once.
+- **My simple value scanner has a false-positive mode**: it compares only the first token, so it flagged `8 : 12`
+  against `8 : 15` at Q4. A proper ratio comparison showed 2/3 against 8/15. Check the flag before acting on it.
+
+### Batch 404, a negative stem and a duplicate option value
+
+`math/arithmetic/set-1.json` (number theory, operations), deep mode: **0 wrong keys, 2 structural defects**, 25
+explanations rewritten, **2 swaps only**, **10 of 25 sourced**, blind read **25/25**.
+
+- **Q13 had a negative stem** ("which is *not* a prime number") - crosscheck rule E caught it. Rewritten as "which is a
+  **composite** number" with the same key (91 = 7 × 13). The form was wrong, not the fact.
+- **Q14 offered `8/12` and `2/3`**, the same value, so only three options were distinct. This is the **third
+  duplicate-value case in five batches** (398 `4312/3`=`1437 1/3`, 400 `6/8`=`3/4`, 404 `8/12`=`2/3`). The value scan is
+  the only check that finds them.
+- **Spread `A6 B8 C5 D6` needed only two moves.** Every advanced-math file in this run needed fifteen or more, so the
+  lopsidedness is a property of those files, not of the bank as a whole.
+
+### Batch 403, two sentences for Assamese, and nine glosses
+
+`math/advanced-math/set-10.json` (coordinate geometry, logs, first calculus), deep mode: **0 wrong keys**, 25
+explanations rewritten, **9 option glosses**, **18 questions repositioned**, **10 of 25 sourced**, blind read **25/25**.
+
+- **Assamese length: write two sentences, not one.** A single Assamese sentence kept landing at 85-99 characters while
+  the English was 110-130, and patching string by string failed four times in this batch. Two sentences - reason first,
+  contrast second - clear the bar by content. This is now the standard shape.
+- **Third file in a row with every key on A** (`A25 B0 C0 D0`, run 25). 401, 402, 403 all identical. Eighteen DP moves.
+- **Nine symbolic option sets** (`y = 0`, `2x`, `cos x`, `x + C`, `eˣ`, `log(ab)`, `1/x`, `logₐ 1`, four lines) had no
+  Assamese at all - the largest gloss count of the run. Every equation option needs a gloss; the gate catches it.
+
+### Batch 402, all twenty-five keys on A again, and the table saved the sourcing
+
+`math/advanced-math/set-9.json` (trigonometry), deep mode: **0 wrong keys**, 25 explanations rewritten, 4 option
+glosses, **18 questions repositioned**, **9 of 25 sourced**, blind read **25/25**.
+
+- **`A25 B0 C0 D0`, run 25 - two files in a row.** 401 (AP/GP) and 402 (trigonometry) both had every key on the first
+  option. Both are files of short recall questions, so this is the shape of the defect, not a coincidence: the generator
+  puts every answer first when the questions are one-liners.
+- Explanations were as short as **11 characters** ("cos 0° = 1."). Each now gives the reason and names the neighbour:
+  *√3/2 belongs to 60°*, *−1 is cos 180°*, *∞ would need cos 0° to be zero*.
+- **`Exact trigonometric values` is the best source found for a trig file**: it gives the 30° and 45° rows as explicit
+  fractions (sin 30 = 1/2, tan 45 = 1, sin 45 = 1/√2, cot 30 = √3), so the values are quoted rather than computed.
+  `Pythagorean trigonometric identity` states 1 + tan² = sec² and 1 + cot² = csc² outright.
+
+### Batch 401, all twenty-five keys on A
+
+`math/advanced-math/set-8.json` (AP and GP), deep mode: **0 wrong keys**, 25 explanations rewritten, **18 questions
+repositioned**, **9 of 25 sourced**, blind read **25/25**.
+
+- **`A25 B0 C0 D0`, run 25** - every key on the first option, the exact case the position gate exists for. A student who
+  always picks A would score 100%. Eighteen moves is the theoretical minimum: 18 keys had to leave A and 7 stay to fill
+  A's quota.
+- Explanations were 12 to 50 characters, all formula and nothing else; each now names the near option's mistake
+  (*26 comes from 8 gaps instead of 9*, *b² = ac is the GP condition instead*).
+- Sourcing 9/25, the best of the math run, because `Square number`, `Geometric series`, `Triangular number`,
+  `Arithmetic progression` and `Geometric progression` state the exact formulas and definitions used here.
+- No duplicate option values here - the value scan is now run before the rebalance in every math batch.
+
+### Batch 400, the duplicate-value trap came back, and it is a pattern
+
+`math/advanced-math/set-7.json` (quadratic equations), deep mode: **0 wrong keys, 1 duplicate-value defect**, 25
+explanations rewritten, **16 questions repositioned**, **9 of 25 sourced**, blind read **25/25**.
+
+- **Q19 offered `6/8` beside the keyed `3/4`** - the same number, so two options were correct. Batch 398 had
+  `4312/3` beside `1437 1/3`. **Two batches in a row means the generator writes equivalent fractions as separate
+  options.** The value scan (parse each numeric option, compare as a Fraction) is now a standing step in every math
+  batch, and `crosscheck.py` rule F cannot replace it because it compares text.
+- **`A23 B2 C0 D0`, run 15** - the most extreme spread in the bank, not one key on C or D. Sixteen moves, the DP
+  minimum.
+- Sourcing 9/25, the best of the math run after set-2, because the `Discriminant` article states both cases in words
+  ("If Δ=0 ... a double or repeated root", "a negative discriminant ... non-real complex roots").
+
+### Batch 399, twenty-two of twenty-five keys on A
+
+`math/advanced-math/set-6.json` (algebraic identities), deep mode: **0 wrong keys**, 25 explanations rewritten, **15
+questions repositioned**, **5 of 25 sourced**, blind read **25/25**.
+
+- **`A22 B1 C2 D0`, run 17** - the most lopsided file in the whole bank. Fifteen questions had to change letter and the
+  DP proved 15 is the minimum. A file where nearly every answer sits on A is the clearest fingerprint of a generated
+  bank.
+- **Identities were tested on 200 random value pairs**, not only at the given numbers. One example cannot prove an
+  identity; a random sweep can falsify it.
+- **Sourcing fell to 5/25 for a structural reason**: this file asks for the value of an identity at particular numbers
+  (`102²`, `999 × 1001`, `p(2)`). No encyclopedia states those. Citing the identity article as if it confirmed the
+  arithmetic would be fake sourcing, so twenty are recorded unsourced.
+- The numeric option values were compared as values (the batch 398 lesson): no duplicates here.
+
+### Batch 398, two options that were the same number
+
+`math/advanced-math/set-5.json` (AP, GP, logarithms, mensuration), deep mode: **0 wrong keys, 1 real structural
+defect**, 25 explanations rewritten, 6 option glosses, 7 swaps, **9 of 25 sourced**, blind read **25/25**.
+
+- **Q8 had two correct options.** The keyed answer was `1437 1/3 cm³` and option 1 was `4312/3 cm³` - the same number
+  written two ways. `crosscheck.py` rule F compares option *text*, so it passed. Fixed by making option 1 `4312 cm³`
+  (the volume without dividing by 3), which is the mistake students make and a distinct wrong value.
+- **Rule for every mensuration and arithmetic file: compare numeric options as values, not as strings.** A fraction and
+  a mixed number are the same answer.
+- Spread `A13 B4 C7 D1` run 3, the most lopsided file of the run; seven DP moves -> A7 B6 C6 D6 run 1.
+- Sourcing 9/25: the Sphere, Cube and Cylinder infoboxes carry the formulas exactly, but no article states the tenth
+  term of a particular AP or that log 1 = 0.
+
+### Batch 397, when a greedy rebalance stalls you need a DP
+
+`math/advanced-math/set-4.json` (coordinate geometry, statistics, probability), deep mode: **0 wrong keys**, 24
+explanations rewritten, 2 option glosses, 7 swaps, **13 of 25 sourced**, blind read **25/25**.
+
+- **A greedy rebalance and a pairwise swap hill climb both stalled at run 2.** Swapping one letter at a time cannot fix a
+  run that needs two positions moved together. The fix was a **DP over (position, counts so far, last letter)** that
+  minimises the number of moved questions: 3 moves, run 1, A7 B6 C6 D6. Keep this in the toolbox for the next lopsided
+  file.
+- All 24 explanations were the formula alone. Each now names the near option: *3/5 leaves the blue balls out of the
+  total*, *12 is base × height without the half*.
+- Sourcing 13/25, and the pattern across the whole math bank is now clear: **formulas and definitions have articles,
+  specific counts do not**. No article says four kings in 52 cards is 1/13.
+
+### Batch 396, the shortest explanations in the run and a reading aid for symbol options
+
+`math/advanced-math/set-3.json` (trigonometry), deep mode: **0 wrong keys**, 25 explanations rewritten, **25 option
+glosses**, 7 swaps, **13 of 25 sourced**, blind read **25/25**.
+
+- **The explanations were 11-12 characters**: "sin 90° = 1." That is the answer written twice, and it is what a
+  generated file looks like when nobody has read it. Every one now gives the unit-circle reading and the value students
+  confuse it with.
+- **Symbol options cannot be translated, only read aloud.** `sec²θ` -> `sec²θ (secant ৰ বৰ্গ)`, `1 / sin θ` ->
+  `1 / sin θ (cosec θ)`. The gate fired on seven questions for this and it was right.
+- **Sourcing dropped to 13/25 for an honest reason**: Wikipedia has *tables* of exact values but rarely writes
+  "sin 90° = 1" as a sentence. Twelve items are recorded unsourced rather than cited to a row I did not read.
+- `verified_coverage.py` failed on my first attempt because I wrote `"q": "3,6,8,12,15,19,23"` in `corrected`. The
+  checker wants one integer per entry, so a grouped correction has to be split. Worth remembering: a grouped `q`
+  silently fails the coverage gate.
+
+### Batch 395, half the keys on B and how the rebalance was chosen
+
+`math/advanced-math/set-2.json` (geometry), deep mode: **0 wrong keys, 0 structural defects**, 25 explanations
+rewritten, **9 option swaps**, **22 of 25 sourced** (best so far), blind read **25/25**.
+
+- **Spread was A2 B13 C8 D2, run 3** - half the keys on one letter, the worst file of the run. Nine questions moved.
+  The choice of which nine was made by **searching the assignments in code** and minimising the longest run, not by
+  hand: that is exactly the decision that broke set-16 Q13.
+- Result A7 B6 C6 D6 run 1 with every key text unchanged (180°, 120°, 60°, Hypotenuse, Proportional, 24 cm²...).
+- **All 25 explanations were one-line definitions.** A definition is the answer said twice. Each now gives the reason
+  and the trap value: 360° is the quadrilateral, 48 cm² forgets the half, 30 cm² is the triangle with the same base.
+- Sourcing 22/25. The three unsourced are honest gaps: the subtraction step for a third angle, infinitely many radii,
+  and the centre distance of internally touching circles.
+
+### Batch 394, the first math file: compute the key, never read it
+
+`math/advanced-math/set-1.json`, deep mode: **0 wrong keys, 0 structural defects**, 24 explanations rewritten, 3 option
+swaps for balance, **18 of 25 sourced** (the best so far), blind read **25/25**.
+
+- **In math a key cannot be checked by reading.** `117` looks right whether or not it is. Every key was evaluated in
+  Python; Q18 is the one that would have fooled a reader, since the data force x = 5, y = 2 and the direct cube
+  subtraction also gives 117.
+- **24 of 25 explanations were one-line tautologies.** The line was arithmetically correct and pedagogically empty. The
+  bar for math is: show the step, then name the near miss ("9 is the square alone and 5 would come from subtracting 4").
+- Spread was A6 B8 C7 D4 run 2 -> A7 B6 C6 D6 run 1 by three swaps, key set before the swap.
+- Recorded limits: the `Discriminant` article's negative-discriminant sentence is about **cubics**, so the quadratic
+  case rests on the general description; `Ratio` confirms A:B notation but not the substitution method.
+
+### Batch 394 opening, the record was off by one batch and the vocabulary bank is finished
+
+Before starting the next file I checked the ledgers against `progress.py` instead of trusting my own +25 arithmetic.
+
+- **Batch number 383 was never used.** `ledger-grammar-set-10.json` carried batch 383 while the commit that added it
+  (`73ffd50`) and `audit/report-batch-374.md` both call it batch 374. The grammar bank runs 373 (set-1), 374 (set-10,
+  done out of order), 375..382 (sets 2..9), so 374 is right and 383 is simply skipped. Corrected, with a
+  `batch_note` in the ledger.
+- **So there are 392 ledgers, not 393**, and the true totals are the tool's: **14,466 scanned, 691 wrong, 3,460
+  structural, 12,282 explanations**. My hand-added figures had drifted 25 questions and ~15 items high.
+- **The vocabulary bank is complete** (sets 1..10, batches 384..393). There is no `set-11.json`; I invented it by
+  incrementing instead of listing the directory. `data/mock-test/english/vocabulary/` holds exactly ten files.
+- The next file is the first of the untouched **`math/`** bank: `math/advanced-math/set-1.json`.
+
+Lesson: list the directory and read `progress.py`; never derive the next file or the next batch number by adding one.
+
+### Batch 393, the Assamese asked about a different animal
+
+`english/vocabulary/set-10.json`, deep mode: 0 wrong keys, 0 duplicates, **3 stem rewrites, 16 gloss fixes**, 9 of 25
+quoted, blind read **25/25**.
+
+- **Q14 asked for the group of `নেকুৰি` (cat) in Assamese** while the English asked about **wolves** and keyed `Pack`.
+  That is not a bad gloss, it is a different question, and no English-side check can see it.
+- **Blind answers are now recorded as words, not indices.** Two batches in a row produced a false 23/25 from my own
+  index transcription; the scorer now matches option text, so a slip can neither invent nor hide a wrong answer.
+- Gloss collisions again: `piece`/`peice`/`piese` all `টুকুৰা`, `lose`/`losing` both `হেৰুওৱা`.
+- Unsourced and left that way: `Lament` (article is about the literary genre), "wash dirty linen in public"
+  (only quotations), "in hot water" (no article).
+
+### Batch 392, the key and a distractor read identically in Assamese
+
+`english/vocabulary/set-9.json`, deep mode: 0 wrong keys, 0 duplicates, **9 Assamese defects, 19 gloss fixes**, 10 of
+25 quoted, blind read **25/25**.
+
+- **Q24 keyed `at [ত]` and distractored `in [ত]`** - the Assamese reader saw two identical options and one of them
+  was the answer. The worst form of the collision: not a useless distractor, but a question with two
+  indistinguishable right answers.
+- **`advices [উপদেশসমূহ]`** presented a non-word as a normal plural. A gloss that teaches the wrong thing is worse
+  than a missing gloss; it now reads `(অশুদ্ধ ৰূপ)`.
+- **`whether [কি নাইবা]`** was simply the wrong sense; it is `হয় নে নহয়`.
+- **"to bite the dust" could not be sourced.** The only hit is a disambiguation page glossing it as "a figure of
+  speech for death", while our key is "fail or be defeated". Recorded unsourced rather than confirmed against a
+  page that says something else.
+
+### Batch 391, the keyed option carried the wrong Assamese word
+
+`english/vocabulary/set-8.json`, deep mode: 0 wrong keys, 0 duplicates, **9 Assamese defects, 21 gloss fixes**, 10 of
+25 quoted, blind read **25/25**.
+
+- **Q17 glossed the keyed `broth` as `আঠা`** - glue. Gloss checks must include the correct option, not only the
+  distractors; the key is the option a student reads most carefully.
+- **Q13 had three of four options reading `স্থিৰ`** (stationary, stationarry, stational), so the question was
+  **unanswerable in Assamese**. A three-way collision is worse than the usual pair.
+- `you're`/`you` and `yours`/`your` were collapsed the same way, and Q19 wrote `চৰাইে` for `চৰাই`.
+- NASA, conscience and maintenance option sets had no Assamese at all.
+
+### Batch 390, a right key on a question with two right answers
+
+`english/vocabulary/set-7.json`, deep mode: 0 wrong keys, 0 duplicates, **1 option replaced, 2 stem rewrites, 12
+Assamese gloss fixes**, 10 of 25 quoted, blind read **25/25**.
+
+- **Q24 was broken with a correct key.** "He prefers tea ___ coffee" keys `to`, but "prefers tea **over** coffee" is
+  accepted modern English, so `over` was a second right answer. The option is now `with`. **Check the second-best
+  option, not only the key** - the same lesson as batch 382 Q2 (cactuses/cacti).
+- **Two Assamese gloss collisions in one file**: economical/thrifty both `মিতব্যয়ী`, its/its' both `তাৰ`, and
+  `It's` glossed as a possessive. English options with distinct meanings can still collapse in Assamese.
+- Odd-one-out again printed its own answer; the words now live only in the options.
+
+### Batch 389, four defects outside the keys and one mistake of mine
+
+`english/vocabulary/set-6.json`, deep mode: 0 wrong keys, 0 duplicates, **2 stem rewrites, 4 Assamese gloss
+defects**, 8 of 25 quoted, blind read **25/25**. Spread was already A7 B6 C6 D6.
+
+- **The odd-one-out format always prints its own answer.** The four options *are* the four words in the stem, so
+  rule A fires every time. Fix: move the words out of the stem ("Which of these four words is the odd one out?"),
+  never drop the question.
+- **A correct Assamese gloss can leak the answer.** Q14 asked "সিংহৰ দলক কি বোলে?" while the keyed option was
+  glossed "সিংহৰ দল". The gloss was the question.
+- **`their` and `theirs` both glossed `সেইবোৰৰ`**, and `they're` glossed `তেওঁলোক যাব` ("they will go"). The
+  308 Q13 trap, twice in one question.
+- **My own blind-read score said 18/25 and the file was fine**: my answer list had 24 entries for 25 questions, so
+  every answer shifted by one. **Assert the list length** before scoring.
+- Q17 (proverb) and Q22 (UNO expansion) have no Wikipedia definition. Recorded as unsourced, not dressed up.
+
+### Batch 388, deep check mode found what the gate cannot
+
+`english/vocabulary/set-5.json`, deep mode: 0 wrong keys, 0 duplicates, **1 stem rewrite, 2 wrong Assamese glosses**,
+14 of 25 quoted, blind read **25/25**.
+
+- **Q16 `peace` was glossed শাস্তি** (punishment) instead of শান্তি. The English side is spotless. This is the
+  batch-308 Q13 trap in its purest form - only a side-by-side read of the two option sets finds it.
+- **Rule E fired on Q22** because the stem said "pretends to be what he is **not**". The negation was part of the
+  definition, not of the question, but the rule is the rule: a stem that trips it is a defect. Reworded to
+  "pretends to be better than he really is", meaning and source unchanged. **Do not waive the gate because the
+  rule is technically a false positive - reword the stem.**
+- **`wsearch.py` earned its place**: `Call a spade a spade` and `At sixes and sevens` are real Wikipedia articles
+  that a title guess never finds. Two of the 14 sources in this file came from full-text search.
+
+### Batch 387, the answer-naming check caught my own sentence
+
+`english/vocabulary/set-4.json`, strict mode: 0 wrong keys, 0 duplicates, 0 structural, 7 of 25 quoted, blind read
+**25/25**.
+
+- My first draft of Q8 said "so hostile that **a fight is likely**", but the keyed option is **Ready to fight**.
+  The word *ready* was missing and the check failed. **Reading your own prose back does not catch this; the code
+  does.** Always run the answer-naming check after writing explanations, not before.
+- `Autocracy`'s short description ("Government where an individual holds absolute power") is word for word the
+  stem - when a stem is that standard, the article usually carries it verbatim.
+- `Vigilance` and `Benevolence` exist as articles but have **no short description**, and `Profanity` is about
+  offensive language rather than the sacred/profane pair. A missing gloss is not the same as a missing article.
+
+### Batch 386, the cleanest file on facts and the worst on prose
+
+`english/vocabulary/set-3.json`, strict mode: 0 wrong keys, 0 duplicates, 0 structural, 7 of 25 quoted, blind read
+**25/25**.
+
+- Facts were clean because the dedup sweep and the one-word scan had already paid for this file. **24 of the 25
+  explanations were still one-liners** ("'Concise' is a synonym of 'brief'."). A clean fact sheet is not a finished
+  file.
+- Two keys needed a real judgement call: Q22 keys *oculist* when the modern word is *ophthalmologist* - both name
+  the eye specialist, the option set has no competing correct term, so the key stands and the source is
+  `Ophthalmology`. Q5's answer is the **phrase** "about to happen", so the tautology check keys on the first word
+  and the explanation must carry the whole phrase.
+- `Reluctance` on Wikipedia redirects to `Magnetic reluctance` (physics), and `Stubbornness` returns HTTP 404.
+  Vocabulary items often have no article even when the word is common.
+
+### Batch 385, the duplicate scan had a hole in the biggest question type
+
+`english/vocabulary/set-2.json`, strict mode: 0 wrong keys, **4 duplicates**, 0 structural, 8 of 25 quoted, blind
+read **25/25**.
+
+- The dedup sweep keyed synonyms, antonyms, idioms, spellings, forms and collective nouns - but **one-word
+  substitution items fell through to a plain stem comparison**, which never matches. Adding a branch that keys them
+  on the answer word (leading quote stripped) found **8 more groups at once**: aviary, illegible, polyglot, optimist
+  in set-2, plus apiary, astronomer, extempore, glutton across set-3/4/5/7/9.
+- **When a question type has no fact key, its duplicates are invisible.** Every type in a sub-bank needs a key.
+- Four replaced in set-2 (museum, ornithologist, paediatrician, misogynist) and four in set-7/set-9 (electrician,
+  soliloquy, biography, miser). Register and record updated: 31 groups, 36 replacements, 0 groups left.
+- Still open: `grammar/set-4` Q6-Q19 remains a vocabulary block inside a grammar file.
+
+### Dedup sweep (between batches 384 and 385), 23 groups, 28 items replaced
+
+The batch-384 finding was not one file's problem. A single whole-bank fact-key scan found **23 duplicate groups**
+in the english bank, every one of them involving at least one `vocabulary/` file.
+
+- Rule applied: **the audited copy stays, the other copy is replaced with a fresh item of the same type.** The old
+  answer index was kept, so no file's A/B/C/D spread moved.
+- 28 replacements in `vocabulary/set-{2,3,5,6,7,8,9,10}`: 5 synonyms, 8 antonyms, 11 idioms/phrasal verbs, 2 form
+  items, 2 spelling items. Fact keys were checked against the whole bank before writing: **0 collisions**.
+- After the pass the same scan reports **0 groups**. Register: `audit/duplicates-english.md`,
+  machine record: `audit/dedup-english.json`.
+- Guards used: same type, 4 options, no repeated option text, AS gloss on every option, ASCII digits, EN >= 105 and
+  AS >= 100 chars with the answer named in both, answer never in the stem.
+- The eight touched files still fail `audit_file --check`, but **only on their pre-existing items** - none of the
+  28 replacements is flagged. Batches 385-393 audit those files and should record the replacement as already done.
+- Comparative and superlative of the same adjective (*bad* -> worse / worst) are two facts, not duplicates. Left alone.
+- Still open: `grammar/set-4` Q6-Q19 is a vocabulary block inside a grammar file. The duplicates are gone, the
+  misplaced block is not.
+
+### Batch 384, the duplicate scan's scope was the bug
+
+`english/vocabulary/set-1.json`, strict mode: 0 wrong keys, **9 duplicates**, 0 structural, 8 of 25 quoted, blind
+read **25/25**.
+
+- **Nine of the 25 questions were byte-for-byte the same questions as grammar/set-4 (8) and grammar/set-5 (1).**
+  Every earlier batch ran the duplicate scan inside one folder; running it once over the whole english bank found
+  all nine at once. **Always scan the whole subject folder, not just the file's own sub-folder.**
+- `grammar/set-4` Q6-Q19 is itself a vocabulary block (patriot, illiterate, aviary, omnipresent, illegible, three
+  idioms, two spellings). The overlap was removed on the vocabulary side only; re-scoping grammar/set-4 is left to
+  the owner because it is an already-audited file.
+- Replacements must keep the item's type: the file still has 5 synonyms, 5 antonyms, 5 one-word substitutions,
+  7 idiom/phrasal items and 3 spelling items after the swap.
+- This file's explanations were pure tautologies ("'Modest' is a synonym of 'humble'.") and the spelling glosses
+  repeated the English word (`seperate [seperate]`). Whole-file rewrite.
+- Sourcing is thin here by nature: idioms and spelling have no Wikipedia article, and three idioms only have a
+  Wiktionary pointer. The eight that do have sources are Humility, Arsenal, Diligence, Pedestrian, Pessimism,
+  Democracy, Prudence and Philanthropy.
+
+### Batch 383, padding passes the gate and still reads badly
+
+`english/grammar/set-10.json`, strict mode: 0 wrong keys, 1 competing option (*braveness*), **no rebalance needed**,
+14 of 25 quoted, blind read **25/25**. This closes all ten grammar sets.
+
+- The file was already in shape because batches 377 and 378 had moved set-4 Q4 and set-5 Q19 out of its way. A file
+  can be clean simply because earlier batches paid for it.
+- **Thirteen Assamese explanations had been padded to reach the character count** by repeating the verb -
+  "বহে সদায়েই বহে" (*takes always takes*), "কৰিব নোৱাৰে কেতিয়াও নহয়" (*can never do never*). Padding clears
+  `MIN_EXP_AS` and still reads badly. When a length fix is needed, add information, never a repeated verb.
+- *braveness* is a dictionary abstract noun, so keying *bravery* and listing *braveness* made two options right -
+  the same shape as *cactuses/cacti* in set-9. **Check the distractor against a dictionary, not just the key
+  against the source.**
+- Best sources of this batch: `The` for rivers, `English possessive` for *whose* + inanimate antecedents,
+  `English modal auxiliary verbs` for *could* being more polite, and `Do-support` for the bare infinitive.
+  Gaps worth knowing: `Degrees of comparison` has **no *well* row**, and `Tag question` never mentions *everyone*.
+
+### Batch 382, a right key does not make the other options wrong
+
+`english/grammar/set-9.json`, strict mode: 0 wrong keys, **3 structural** (two options correct, rule A, four
+grammatical modals), 1 duplicate closed, 15 of 25 quoted, blind read **25/25**.
+
+- `English plurals` gives `|cactus||cactuses/cacti` - **two** accepted plurals - so keying *cacti* and listing
+  *cactuses* made a correct word wrong. **Every option must be checked against the source, not just the key.**
+  The fix asked for the Latin plural.
+- The obvious fix for a rule-A item ("Ten ___ were grazing in the field.") was already set-10 Q3 with *deer*.
+  A fixed template silently creates a duplicate; check the frame, not only the answer.
+- Third four-answer modal item: "You ___ not smoke here" accepts may/must/should/can. Modal items must ask for the
+  function. Both modal fixes so far are function questions (permission, prohibition).
+- Closed the set-1 Q0 / set-9 Q0 duplicate (honest + an) by moving set-9 to *heir*. set-2 Q13 / set-7 Q15
+  (neither ... nor his friends) is **still open**.
+
+### Batch 381, the scan is blind to same-fact-different-words
+
+`english/grammar/set-8.json`, strict mode: 0 wrong keys, 0 two-answer items, 2 duplicates (**both missed by the
+scan**), 16 of 25 quoted, blind read **25/25**.
+
+- The duplicate scan compares answer text and stem words. It therefore misses (a) the same fact at different
+  answer granularity (`is` vs `The news is good.`) and (b) the same fact in completely different words
+  ("Let's go, ___?" vs "Let us go for a walk, ___?"). Both set-8 duplicates were of this kind.
+  **For template families - tags, agreement, articles, degrees, plurals, collectives - scan by fact, not text.**
+- A preposition item has no natural Assamese gap when the Assamese postposition would cue the wrong word
+  (angry ___ me / ওপৰত). Put the gap in the quoted English sentence instead.
+- `Fewer versus less` exists and quotes the rule verbatim; `Swarm behaviour` is about the phenomenon and never
+  says a group of bees is a swarm; `English plurals` has rows for tooth and leaf but not datum.
+- Two cross-file duplicates are still open in already-audited files: set-2 Q13 vs set-7 Q15 (neither ... nor his
+  friends), set-1 Q0 vs set-9 Q0 (honest + an).
+
+### Batch 380, a replacement item created a new duplicate
+
+`english/grammar/set-7.json`, strict mode: 0 wrong keys, 1 four-answer stem, 2 duplicates, 18 of 25 quoted
+(best ratio in the bank), blind read **25/25**.
+
+- **A replacement item must be scanned against the whole bank.** Batch 378 replaced set-5 Q19 with
+  "The plural of 'crisis' is:" and never checked it elsewhere; set-7 Q3 was byte-identical. Always run the
+  whole-bank scan on the *new* text before closing the batch.
+- "___ I open the window?" had four grammatical answers (may/should/must/need). Modal questions cannot be
+  settled by grammar alone - ask for the function ("which modal expresses permission") or put the function in
+  the stem. `English modal auxiliary verbs` states may/might express permission.
+- Best sourcing yet: `Collective noun` ("pride ... always refers to lions"), `Tag question` ("You don't
+  remember my name, do you?"), `Pluperfect` ("we had arrived before the game began"), `Uses of English verb
+  forms` (present perfect continuous) and the `Degrees of comparison` table (far/farther, many/more/most).
+
+### Batch 379, a stem that let two options be right
+
+`english/grammar/set-6.json`, strict mode: 0 wrong keys, 1 two-answer stem, 0 duplicates, 16 of 25 quoted,
+blind read **25/25**.
+
+- "___ of the two boys was punished." had **two** correct answers - *Neither ... was* and *Either ... was* are both
+  grammatical and both take the singular verb. The fix is a meaning cue in the stem ("because both were
+  innocent"), not an option change. Watch for this in every neither/either/both item: the word *both* in the
+  options is a clue that the item is under-determined.
+- Fixing a duplicate in the file you are auditing leaves the other file's fact intact: set-6 Q0, Q11, Q12 and Q20
+  are the canonical versions now, because set-5, set-3, set-3 and set-2 were changed instead.
+- `Degrees of comparison` and `English plurals` carry tables that settle degree and plural questions verbatim
+  (`| little || less(er) || least`, `|mouse||mice|`). `Relative pronoun`, `Shall and will` and `Do-support` all
+  quote cleanly. `Flock` is a disambiguation page; `The` never states the unique-object rule.
+
+### Batch 378, the duplicate scan has a blind spot
+
+`english/grammar/set-5.json`, strict mode: 0 wrong keys, 3 duplicates, 4 AS blanks, **B=18 (72%), run 9**,
+8 of 25 quoted, blind read **25/25**.
+
+- **Answer-text matching misses duplicates that differ in granularity.** set-5 Q17 "I prefer coffee to tea." and
+  set-3 Q4 "I prefer tea ___ coffee." -> "to" are the same fact, but `to` never equals a sentence, so the scan
+  stayed silent. When a file has sentence-choice items, also compare the *rule* being tested, by reading.
+- Worst spread so far: B=18 of 25 with a run of 9 (keys `CBBCBBABCBBCBBBBBBBBBCCBB`). Rebalancing is a straight
+  option-object swap once the key is set first.
+- `Tag question` gives exactly one usable English line ("Let's start, shall we?") and nothing for isn't-he or
+  aren't-I. `English plurals` carries a plural table (crisis -> crises) that is handy for Greek plurals.
+  `Multilingualism`, `Optimism`, `Duke`, `Imperative mood`, `English articles` all quote cleanly.
+
+### Batch 377, error spotting cannot hide its own answer
+
+`english/grammar/set-4.json`, strict mode: 0 wrong keys, 2 rule-A, 2 byte-identical duplicates, 11 of 25 quoted,
+blind read **25/25**.
+
+- **Error-spotting stems are rule A by construction.** "Find the error: 'He is senior than me.'" must quote the
+  faulty word. Do not reword the stem - make the option name the correction ("than → to", "friend → friends").
+  That satisfies the check and teaches the fix.
+- **Match duplicates on the answer text, not the stem.** "Choose the correct sentence:" appears in every set, so a
+  stem-based scan returns nothing but false positives; comparing `options[correct].en` found set-4 Q1 = set-9 Q24
+  and Q4 = set-8 Q24.
+- Idioms and one-word substitutions are the best-sourced grammar material: `Kick the bucket`, `White elephant`,
+  `Omnipresence`, `Aviary`, `Literacy`, `Courage` (bravery/valour), `Blue moon`, `Mass noun`, `Legibility`, plus
+  the Double comparatives section. Spellings, word forms and collocations have nothing.
+- `Patriot` is a disambiguation page; `Icebreaker` is about ships and never mentions the metaphor.
+
+### Batch 376, a preposition file cannot be sourced from Wikipedia
+
+`english/grammar/set-3.json`, strict mode: 0 wrong keys, 3 duplicates, **22 of 22 AS stems without a blank**,
+**8 of 25 quoted**, blind read **25/25**.
+
+- The AS-blank defect is not a one-off: set-2 had 14 of 25, set-3 has 22 of 22. Run the check first on every
+  remaining grammar file; assume the Assamese stems are full translations until proven otherwise.
+- **Preposition collocations have no Wikipedia source.** `English prepositions` only says prepositions "denote
+  relations in space and time"; nothing states *fond of*, *good at*, *died of*, *prefer to*, *between two*,
+  *agree to a proposal*, *on Monday*. Expect 8-10 sourced out of 25 for preposition sets and record the rest as
+  no_source with the search that failed. Do not dress a general sentence up as proof of a collocation.
+- `Lest` is a municipality in Slovakia. `Exclamation (linguistics)` is a 404. `Degrees of comparison` discusses
+  Spanish and Estonian. Check what a page is about before quoting it.
+- Conjunction/Correlative lists and `English subordinators` are the usable sources for connectors; `Interjection`
+  for Alas-type items.
+
+### Batch 375, the gate cannot see a filled-in blank
+
+`english/grammar/set-2.json`, strict mode: 0 wrong keys, 2 rule-A stems, 2 duplicates, **14 Assamese stems
+carrying the answer**, blind read **25/25**.
+
+- **New check, run it on every gapped file: does the AS stem contain the blank?** Fourteen stems here were full
+  translations - "She ___ to school every day." had become "তাই প্ৰতিদিনে বিদ্যালয়লৈ যায়।" - so the Assamese
+  reader saw the answer. `audit_file.py` checks length and parity, never the presence of `___`. One line does it:
+  `[i for i,q in enumerate(Q) if '___' in q['q']['en'] and '___' not in q['q']['as']]`.
+- The same sweep found Q18's Assamese stem to be nonsense ("খিনিখিনি জাননীখন" - not a phrase, and জাননী is a
+  notice, not a window). Read the AS, do not just check that it exists.
+- When a stem must quote the sentence that contains the answer (infinitive/gerund identification), rebuild the
+  item as form recognition instead of contorting the stem. Say "to-infinitive", not "infinitive", or the bare form
+  becomes a second correct answer.
+- A mis-transcribed blind-read answer array looks exactly like a broken file (13/25 first time, 25/25 after
+  re-checking the same shuffle). Re-score before reporting a failure.
+
+### Batch 374, three stems that gave themselves away
+
+`english/grammar/set-10.json`, strict mode: 0 wrong keys, 3 stems repaired, 2 real duplicates, 21 of 25 quoted,
+blind read **25/25**.
+
+- **A plural question prints its own answer.** "The plural of 'deer' is:" cannot avoid the word deer, because
+  the stem must name the noun. When rule A is structurally unavoidable, convert the item to a usage sentence
+  ("Ten ___ were grazing in the field.") instead of contorting the stem.
+- The cross-file duplicate scan earns its place again: set-10 Q2 asked the plural of phenomenon, exactly as
+  set-5 Q19 does. Neither gate nor crosscheck sees this; only the similarity scan does. Reword the current file
+  to a usage frame rather than editing the file that has not been audited yet.
+- The grammar sub-bank reuses about six frames across all ten sets. The frames repeat, the facts mostly do not.
+  Vary the frame when auditing the remaining eight sets - ten sets of identical wording read as one long question.
+- `Who (pronoun)` is the single best grammar source found so far: "its inflected forms are the objective whom and
+  the possessive whose" settles who/whom/whose in one sentence. The `Degrees of comparison` table rows
+  (good|well -> better|best, many|much -> more|most) settle degree questions verbatim.
+
+### Batch 373, a new sub-bank: english/grammar, and the best sourcing ratio yet
+
+`english/grammar/set-1.json`, strict mode: 0 wrong keys, 1 rule-A stem, **keys rebalanced A1 B13 C10 D1 -> A7 B6
+C6 D6**, 19 of 25 quoted, full blind read **25/25**.
+
+- English grammar is documented, unlike Office UI: `English articles` (a/an + vowel sound), `The` ("rivers ...
+  are generally used with a "the" definite article"), `English plurals` (the child/children and ox/oxen table
+  rows, and news as a singular), `English relative clauses`, `English adjectives` (more/most), `Degrees of
+  comparison` (better/best from good), `Hero` ("feminine: heroine"). Expect 18-20 quoted per file here.
+- The LANG gate treats article forms, word forms and whole sentences as untranslated. Gloss them, keeping the
+  English visible: "children (শুদ্ধ বহুবচন)", "The news is true. (শুদ্ধ)".
+- `Degrees of comparison` is a trap: its definite-article and periphrastic discussion is about Spanish and
+  Estonian. It does not state the English "the + superlative" or "more + long adjective" rules.
+- Artifact names must match `audit/verified-<parent-dir>-<file>.json` or `verified_coverage.py` reports the
+  whole file as uncovered. For this file: `audit/verified-grammar-set-1.json`.
+
+### Batch 372, strict mode: the distractor audit earns its place
+
+`computer/ms-office/set-9.json`, strict mode: 0 wrong keys, but **one question with two correct answers** and
+seven duplicate facts. Full blind read 25/25.
+
+- **New check, keep it forever: the distractor audit.** Q5 offered MIN and SMALL, and `SMALL(range,1)` returns
+  the smallest value - two correct answers, key still right, no gate can see it. The same defect was in set-1
+  Q20 (batch 363) and was fixed in this pass. Whenever a question asks for a min/max/rank, check whether a second
+  function in the option list also satisfies it.
+- **New check: cross-file duplicates.** 38 near-duplicate pairs across the ten ms-office files; set-9 had seven.
+  De-duplicate by rewording the stem to a different angle of the same fact, never by changing the key.
+- `dup_answers.py` and `superlatives.py` scan only `data/content/gk`; they have never covered `mock-test`. Run
+  them anyway for the record, but do not read their silence as a check.
+- Strict mode caught my own reword: Q15's new stem asked for a pane while the options were purposes. The gate
+  passed it; the blind read did not. Rebuild, then re-read blind.
+- `Goal seeking` (calculate backwards to an input) and the `SmartArt` subsection inside `Microsoft Office 2007`
+  are the two good new sources. `Watermark` is about physical paper only - do not cite it for Word watermarks.
+
+### Batch 371, three narrow articles carry a clean file
+
+`computer/ms-office/set-8.json`: 0 wrong keys, 0 structural, crosscheck 0 on arrival, 15 quoted, 10 no-source,
+full blind read **25/25**.
+
+- `AutoNumber` is a standalone article and gives the Access identity-column answer verbatim.
+- `Footnote` redirects to `Note (typography)`; its short description ("Text placed at the bottom of a page or at
+  the end of a chapter") is the definition. Check the redirect target before writing a fact off.
+- `Lookup table` carries "VLOOKUP for vertical lookup", and `Spreadsheet` carries both the workbook definition and
+  conditional formatting ("cell formatting may be conditionally applied to data").
+- Stable no-source set here: Ctrl+Enter, Outline view, MAX, IF, Ctrl+;, #####, Ctrl+D, Design tab, Presenter View,
+  Shift+F5. Control key has no Ctrl+Enter and no M row at all.
+
+### Batch 370, and the extension table that ends a recurring problem
+
+`computer/ms-office/set-7.json`: 0 wrong keys, 2 rule-A stems, 11 quoted, 14 no-source, **full blind read
+25/25**.
+
+- `List of Microsoft Office filename extensions` is a plain table: ".dotx - Word template", ".ppsx - PowerPoint
+  slideshow", ".pptx", ".potx", ".accdb". Use it for every extension question in this sub-bank; it beats
+  stitching infoboxes from Office Open XML, PowerPoint and Access.
+- Rule A keeps landing on the verb: "find the average" printed AVERAGE, "to insert a PivotTable" printed Insert.
+  When the answer is a function name or a tab name, no paraphrase of the verb is safe.
+- `Pivot table` carries the Insert-tab sentence word for word, so the fact survives even when the stem must
+  change.
+- Blind read is now the whole file, not five questions, per the owner's instruction. Record it as
+  `blind_reaudit: 25/25 PASS (full file)`.
+
+### Owner challenge: "no wrong answer for a long time — are you checking deeply?"
+
+Answered on 17 December 2026 with `audit/keycheck-ms-office.md`: all 175 ms-office questions printed as
+stem + keyed answer only, judged one by one. 175/175 correct, so the zero is the subject matter, not
+shallow checking - GK files run 1.6-12% wrong (content/gk 5.23% over 9,910 questions), ms-office 0.00%
+over 175. It still found one real defect: set-4 Q18's explanation turned a browser-reload sentence into
+"the refresh Office applies to a view", which the page does not say. Stem narrowed to Access, key
+unchanged. Lesson: a true answer with an over-claimed justification is a defect even when the key is
+right, and the blind stem+key read is the cheapest way to catch it.
+
+Also: `progress.py` counts `summary.factual_wrong`, not `summary.wrong_key`. Older ledgers wrote only the
+former (691 vs 22), so keep both fields in step or the counter and the ledgers will disagree.
+
+### Batch 369, a file that needed only explanations
+
+`computer/ms-office/set-6.json`: 0 wrong keys, 0 structural, 0 rule-A stems, positions already A7B6C6D6 run 1,
+20 of 25 quoted. Nothing was rebalanced; the work was 25 explanations and 13 Assamese option sets.
+
+- `Office Open XML` settles .docx/.xlsx/.pptx and `Microsoft Access` settles ACCDB ("Access 2007 introduced a
+  new database format: ACCDB"), so file-format questions can be answered from primary pages, not product pages.
+- `Function key` carries two: "F2 in Excel edits the current selected cell" and "In Microsoft PowerPoint, F5
+  starts the slide show".
+- Known no-source set for this sub-bank, now seen in several files: Print Layout view, TODAY(), #DIV/0!, the
+  default landscape orientation, Slide Master. Do not spend long re-searching them.
+
+### Batch 368, the narrow Office articles beat the product pages
+
+`computer/ms-office/set-5.json`: 0 wrong keys, 1 structural (rule A), 16 of 25 quoted, 9 no-source.
+
+- `Microsoft Office password protection` exists and settles Q6 outright: "allows Microsoft Office documents
+  (e.g. Word, Excel, PowerPoint) to be protected with a user-provided password". For this sub-bank, look for the
+  narrow articles first - `Alt-Tab`, `PowerPoint animation`, `Template (word processing)`, this one - before
+  declaring a product fact unsourceable.
+- `Slide show` defines a slide, `Line chart` carries "visualize a trend in data over intervals of time", `PDF`
+  carries the independence-from-application-software sentence, `Clipboard (computing)` what the clipboard holds.
+- Rule A on AVERAGE: "finds the average of values" printed the key; now "works out the mean".
+
+### Batch 367, four unexpected Office sources
+
+`computer/ms-office/set-4.json`: 0 wrong keys, 1 structural (rule A), 18 of 25 quoted - the best ratio so far.
+
+- New sources worth remembering for this sub-bank: `Microsoft Office XP` ("can accommodate up to 24 clipboard
+  items compared to 12 in Office 2000"), `Microsoft Office 2007` ("The Quick Access toolbar (by default) sits in
+  the title bar"), `PowerPoint animation` ("Transitions ... applied singularly to individual slides as they
+  change from one slide to another") and `Microsoft Word` ("introduced AutoCorrect, which automatically fixed
+  certain typing errors").
+- Rule A bit on COUNT for the third file running: "counts" in the stem prints the answer. Reword to "returns how
+  many cells hold numbers".
+- Explanations must not smuggle version claims: Q16 first said Tell Me came in Office 2016, which no page
+  supports. Describe what the feature does instead.
+
+### Batch 366, a one-word answer makes rule A bite
+
+`computer/ms-office/set-3.json`: 0 wrong keys, 1 structural (rule A), 17 of 25 answers quoted, 8 no-source.
+
+- Q2 asked "Which tab is used to insert headers and footers?" with Insert as the key: the verb itself printed the
+  answer. Reworded to "holds the header and footer commands". Watch for this when the answer is a plain English
+  word (Insert, Delete, Home, Sort) - any paraphrase of the verb can leak it.
+- `Control key` gave seven quotes again, and `Spreadsheet` four (workbook, cell intersection, $ absolute, equals
+  sign). `Concatenation` is the source for CONCATENATE.
+- Two negatives that look like sources but are not: Control key gives Ctrl+D as "Font window / Add to bookmarks"
+  (never duplicate) and Function key documents F5 but not Shift+F5. Citing either would put a contradiction on
+  the page.
+
+### Batch 365, the cleanest ms-office file so far
+
+`computer/ms-office/set-2.json`: 0 wrong keys, 0 structural, 18 of 25 answers quoted, 7 no-source.
+
+- Three pages carry most of it: `Control key` (Ctrl+B Bold, Ctrl+I Italic, Ctrl+X Cut, Ctrl+P Print, Ctrl+End
+  Bottom), `Office Open XML` (infoboxes give .docx/.docm, .xlsx/.xlsm, .pptx/.pptm) and `Spreadsheet` (column
+  letters, row numbers, and "$" as the absolute marker). Check Office Open XML for any file-extension question.
+- Rule A was clean on arrival for the first time in this sub-bank, so no stem had to be touched.
+- Self-inflicted trap: `A4 (২১০ x ২৯৭ মিমি)` used Assamese digits and `LANG.as_non_ascii_digits` caught it.
+  ASCII digits apply to option glosses too, not only stems.
+
+### Batch 364, the Spreadsheet article is the best Excel source on Wikipedia
+
+`computer/ms-office/set-10.json`: 0 wrong keys, 2 structural fixes, 16 of 25 answers quoted, 9 no-source.
+
+- `Control key` again settles the shortcuts from its row table (Ctrl+U Underline, Ctrl+K Insert hyperlink,
+  Ctrl+V Paste). `Spreadsheet` carries the two Excel facts that matter most in this bank: "A formula would begin
+  with the equals sign" and "the cell where its row and column intersect". Use it for Excel basics before
+  concluding there is no source.
+- Q12's rule-A fix found a real citation: Office 2007 says "SmartArt, found under the Insert tab in the ribbon in
+  PowerPoint", so the stem became a SmartArt question. Q5 (COUNT) has no page, so only the wording changed.
+- Nine no-source facts: COUNT family, NOW(), F4 reference toggle, Remove Duplicates, Exit animation category,
+  Notes Page view, Hide Slide, Compact and Repair, Sent Items. Note Function key mentions F4 only as fullscreen
+  and Alt+F4 quit, so it cannot be cited for the reference toggle.
+
+### Batch 363, the ms-office sub-bank is product documentation
+
+`computer/ms-office/set-1.json` (batch 363). comp-fundamentals set-10 was already batch 354, so the path order
+moved to ms-office. 0 wrong keys, 8 corrections, 19 of 25 answers quoted, 6 questions with no Wikipedia source.
+
+- `Function key` and `Control key` are the two pages that make this sub-bank auditable: "F2 in Excel edits the
+  current selected cell", "In Microsoft PowerPoint, F5 starts the slide show", and the Ctrl-row table for
+  Ctrl+Z/Z, Ctrl+O, Ctrl+S. The same table kills "Ctrl+T opens the Font dialog" - it says Ctrl+T is "Open new
+  tab".
+- Five premises were rebuilt on sourced claims: default slide orientation -> definition of landscape; line-by-
+  line animation -> definition of animation; IF -> SUM (Spreadsheet); save-common-to-Office -> Ctrl+O; Filter ->
+  Sort (Microsoft Excel).
+- Six facts have no article at all even after a full-text search: Ctrl+T Font dialog, Track Changes, Home tab
+  New Slide, Slide Show tab, TODAY(), NOW(), MIN(). Recorded as `no_wikipedia_article` in the verified file.
+  Open question for the owner: accept Microsoft documentation for this sub-bank, or rebuild them.
+
+### Batch 362, "the brain of the computer" is not on the CPU page
+
+`computer/comp-fundamentals/set-9.json`: no wrong key, no unsourced answer, one premise moved.
+
+- "Brain of the computer" is the classic popular label and the CPU page never says it (rule 11). The page's
+  Operation section does: "The fundamental operation of most CPUs ... is to execute a sequence of stored
+  instructions that is called a program." The stem now asks that, CPU still keyed.
+- Shift + Delete is not on Delete key or Table of keyboard shortcuts. It is on Trash (computing): "It is
+  possible to bypass the Recycle Bin and directly delete a file by holding the SHIFT key". Also note that
+  "Recycle Bin (computing)" is a 404 - the article is Trash (computing), and Recycle Bin (Windows) redirects
+  there. That same page defines the trash as "temporary storage for files ... not yet permanently erased".
+- Cache "between the CPU and main memory" is a paraphrase: the page says "located closer to a processor core"
+  and "copies of the data from frequently used main memory locations". Record such paraphrases in the verified
+  file rather than pretending the words are there.
+
+Twelve Assamese option sets were pure ASCII (acronyms, digits, product names, key combos, Windows shell
+objects). Positions arrived A6 B8 C5 D6 - off target - so seed 2 rebalanced to A7 B6 C6 D6.
+
+### Batch 361, "fastest" is a superlative with a date on it
+
+`computer/comp-fundamentals/set-8.json`: no wrong key, no unsourced answer, three premises moved.
+
+- "The fastest type of computer" is not on the Supercomputer page. It defines the class as "a type of computer
+  with a high level of performance as compared to a general-purpose computer". "Fastest" belongs to the TOP500
+  list, which changes twice a year, so treat it like a ranking claim: date it or replace it with the definition.
+- The TB trap again (fourth unit question in this bank): 1000 GB on offer next to the keyed 1024 GB. Byte
+  documents both readings ("a power-of-10-based terabyte is about 9% smaller than power-of-2-based tebibyte").
+  Note Terabyte redirects to Byte.
+- Negative stem again (third in four files).
+
+Sourcing note: CMOS storing BIOS settings is on Nonvolatile BIOS memory, not on CMOS, which is about the
+transistor process. Generation history for vacuum tubes and ICs is all on History of computing hardware.
+
+Positions were already A7 B6 C6 D6 with run 1 - no rebalance needed. Check before rebalancing; not every file
+needs it.
+
+### Batch 360, four old lessons arriving at once
+
+`computer/comp-fundamentals/set-7.json`: no wrong key, no unsourced answer, five premises moved - and four of
+them were repeats:
+
+- MB again: "1 MB is equal to?" with 1000 KB on offer. Megabyte says "commonly used for 1000 squared ... or
+  1024 squared bytes", so the stem says "In binary terms". Third time in this bank after 355 (MB, GB) and
+  359 (GB). Treat every unit question as needing the qualifier.
+- Plotter again (356): the stem claimed maps. Plotter says only "produces vector graphics drawings" and kept a
+  niche for "very large drawings".
+- Interpreter/compiler pair: "line by line" and "whole program at once" are textbook, not page text. Interpreter
+  says "executes source code without first compiling it to machine code"; Compiler says it translates source
+  code to a low-level language "to create an executable program". Both stems moved to those sentences.
+- Negative stem again (358): "not an input device" became "an output device", Monitor still keyed.
+
+Assamese options here were systematically ASCII: every memory acronym, the unit sizes, Office/OS product names,
+Ctrl combinations and key names. Gloss all of them; `Ctrl + X (কাট)` is the shape that passes.
+
+### Batch 359, the GB trap again, in a different set
+
+`computer/comp-fundamentals/set-6.json`: no wrong key, no unsourced fact, one structural defect - and it is
+batch 355's Q14 again in another file. "1 GB is equal to?" offered 1000 MB next to the keyed 1024 MB, and the
+Gigabyte page calls 1000 cubed "a standard definition" and 1024 cubed "a discouraged meaning". Any MB/GB
+question whose options include the SI value needs "In binary terms" in the stem. Expect this pair again.
+
+Two sourcing notes worth keeping:
+
+- Soft copy is not a dead label: Hard copy says "A file that can be viewed on a screen without being printed is
+  sometimes called a soft copy", and Federal Standard 1037C calls it "a nonpermanent display image".
+- "Primary memory" is better sourced from Computer memory ("The terms memory, main memory, and primary storage
+  are also used for computer memory. Computer memory is often referred to as RAM") than from Computer data
+  storage, where RAM appears only in an image caption.
+
+Eleven questions had Assamese options that were pure ASCII - unit sizes, RAM/ROM, Office product names, Ctrl
+combinations, key names. Gloss them in Assamese rather than leaving the Latin string alone.
+
+Positions arrived A8 B9 C5 D3 with run 2. The position tool passes that, but the house target is A7 B6 C6 D6,
+so rebalance even when the tool is happy.
+
+### Batch 358, two negative stems and nothing else
+
+`computer/comp-fundamentals/set-5.json` is the first file in this bank with no wrong key and no unsourced
+fact. All 25 matched their pages first time. The defects were structural:
+
+- "Which of the following is not an input device?" and "Which of the following is not an output device?" both
+  trip crosscheck rule E. The fix is to flip the stem, not the options, when the keyed option is the only
+  member of the other class: a speaker is the only output device among Keyboard/Speaker/Mouse/Scanner, and a
+  microphone the only input device among Monitor/Microphone/Printer/Speaker. Output device page: "A speaker is
+  an output device ... The equivalent input device is a microphone." Input device page: "Examples of input
+  devices include keyboards, computer mice, scanners, cameras, joysticks, and microphones."
+- Five questions had Assamese options still in English (Office product names, SMTP). SMTP now carries its
+  expansion in Assamese too.
+- Watch stray matras when gluing English terms into Assamese sentences: "base-ten ো" was caught by the language
+  check and became "base-ten বা denary".
+
+File extensions are best sourced from each product page (Excel lists .xlsx, Word explains .docx, PowerPoint
+lists .pptx) rather than from Office Open XML alone.
+
+### Batch 357, a desktop refresh no page mentions
+
+`computer/comp-fundamentals/set-4.json`: no wrong key again. Two premises:
+
+- "Refresh a Windows desktop or folder" is true in practice and stated nowhere. The shortcut table only has
+  "Refresh a webpage | F5 or Ctrl + R", so the stem now asks about refreshing a web page. Same key, same
+  options. This is the cleanest way out when the fact is real but unsourced: move the stem to the row the
+  table actually carries.
+- A domain name is not called "human-readable" on its page. It is "a simple memorable abstraction of a host's
+  numerical address", so the option now says memorable.
+
+Email Cc/Bcc come from the Email page's header list ("Cc: Carbon copy", "Bcc: Blind carbon copy"), not from the
+Carbon copy article, which is about paper. F1 as help is on two pages: Function key ("F1 was used for Help as
+early as VolksWriter in 1983") and Help key ("the use of F1 on IBM compatible PCs").
+
+### Batch 356, the password rule the page argues against
+
+`computer/comp-fundamentals/set-3.json` was the cleanest computer file so far: no wrong key, 21 of 25 matched
+their pages on the first pass. Two premises moved:
+
+- "A strong password should have letters, numbers and special characters" is textbook, but Password strength
+  says strength "is a function of length, complexity, and unpredictability" and warns that requiring character
+  classes "can be expected to reduce an attacker's work factor". The page does state the policy in the context
+  of generated passwords ("by always producing a mix of letters, numbers, and special characters"), so the stem
+  became "Password policies commonly require a mix of?" - same key, true statement.
+- A plotter prints "vector graphics drawings" and kept "a niche for producing very large drawings". It never
+  mentions maps, so the option dropped "and maps" in both languages.
+
+Network and security definitions in this subject are safe: LAN/WAN/MAN all carry the textbook definitions
+verbatim, and the WAN page even says "The Internet may be considered a WAN." The Recycle Bin question is
+answered from Trash (computing), which names the Windows implementation and the grace period.
+
+### Batch 355, megabytes and gigabytes with two readings, and a label no page states
+
+`computer/comp-fundamentals/set-2.json`: no wrong key, five premises to fix. Three new patterns for this
+subject:
+
+- `1 MB = 1024 KB` and `1 GB = 1024 MB` are the binary reading. The megabyte page says "commonly used for
+  1000^2 ... or 1024^2 bytes" and the gigabyte page calls 1024^3 "a discouraged meaning". If the SI option is
+  among the choices - set-2 had "1000 MB only decimal always" - the stem must say "In binary terms", otherwise
+  two options are true. Do not touch the options; qualify the stem.
+- `secondary storage` is a textbook phrase, not a Wikipedia one. Nothing ties it to a pen drive. The property
+  the source supports is non-volatile, so ask for that.
+- `Interpreter ... line by line` is also textbook, not page text. The page says "executes source code without
+  first compiling it to machine code", and that became the option's wording - a legitimate option-text change
+  because the old text carried an unsourced detail.
+
+Also: "father of the World Wide Web" is not stated on the Berners-Lee page; it appears only inside a cited
+article title. Q6 became "Who invented the World Wide Web in 1989?", which the World Wide Web page states
+directly.
+
+Generation labels are safe for once: Vacuum-tube computer ("now termed a first-generation computer"), Transistor
+computer ("now often called a second-generation computer") and History of computing hardware (1960s–present)
+("the third generation ends with the microprocessor-based fourth generation") all state them.
+
+### Batch 354, the same two traps travelling through the sets, and a Wi-Fi that is not an abbreviation
+
+`computer/comp-fundamentals/set-10.json` carried two defects that batch 353 had already fixed in set-1: "the
+smallest unit of data" (the Bit page says "most basic unit of information") and "1 KB = 1024 bytes" with 1000
+bytes among the options. Fixing one file does not fix the set; the same wrong wording is copy-pasted across a
+subject, so expect these three checks on every computer file:
+
+- `smallest unit` -> check the Bit page wording.
+- `KB`/`MB` with 1024 and 1000 both on offer -> name the kibibyte.
+- `WiFi stands for Wireless Fidelity` -> the Wi-Fi page says the name "has no expanded meaning" and only that
+  early Alliance material "used the phrase wireless fidelity, but this was quickly dropped". The question was
+  reworded to ask for that phrase; the keyed option text stayed. This is the one wrong answer of the batch.
+
+Verification notes for this subject: the F5 and F2 claims live in `Table of keyboard shortcuts`, where the key
+is produced by a template, so quote the row ("Refresh a webpage", "Rename object") and note the rendered key.
+The Wi-Fi sentence sits inside a footnote template, so quote it from the page source and mark it as a footnote.
+
+Twelve questions had every Assamese option in English (key names, Microsoft products, search engines,
+language names). The gate reports only the first offending option per question, so it undercounts badly in
+this subject - translate every option, not the flagged one.
+
+### Batch 353, the first computer file and three stems that outran their pages
+
+Batch 353 opened the computer subject with `computer/comp-fundamentals/set-1.json`. No answer key was wrong, so
+the wrong-answer counter did not move; the work was four stems, six Assamese option sets and all 25
+explanations. Three lessons worth keeping:
+
+- "Brain of the computer" is a classroom label, not a Wikipedia claim. The CPU page says the chip is "the
+  primary processor in a computer", so the stem moved to that wording.
+- "Smallest unit of data" fails the same way: the Bit page says "the most basic unit of information".
+- Unit labels decide the answer. "1 Kilobyte (KB)" with 1024 bytes keyed and 1000 bytes among the options is a
+  coin flip, because the kilobyte page keeps the SI 1000 and hands 1024 to the kibibyte. Naming the kibibyte
+  in the stem fixed it without touching an option.
+- "Left of the cursor" needed "In left-to-right text": the Backspace page itself warns that backwards depends
+  on writing direction.
+
+Also new for this subject: product names and key names were left in English on the Assamese side (RAM, ROM,
+CD-ROM, MS Excel, Linux, Google Chrome, Enter, Shift, Backspace, Tab). The gate only reports the first such
+option per question, so translate every one of them, not just the flagged index. Positions arrived as
+AAA AAA A BBB BBB CCC CCC DDD DDD - a run of seven - and the rebalance moved 18 questions with the keyed texts
+snapshotted before and after to prove nothing shifted.
 
 ### Push of batches 331 to 352 (17-18 December 2026) - merged after the same credential detour
 

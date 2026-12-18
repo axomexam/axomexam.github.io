@@ -10,8 +10,8 @@
       },
       "options": [
         {
-          "en": "Status bar",
-          "as": "ষ্টেটাছ বাৰ"
+          "en": "Slide pane",
+          "as": "স্লাইড পেইন"
         },
         {
           "en": "Notes pane",
@@ -22,14 +22,14 @@
           "as": "টাস্ক পেইন"
         },
         {
-          "en": "Slide pane",
-          "as": "স্লাইড পেইন"
+          "en": "Status bar",
+          "as": "ষ্টেটাছ বাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The Slide pane shows thumbnails of all slides, allowing quick navigation and reordering.",
-        "as": "Slide পেনে সকলো স্লাইডৰ থাম্বনেইল দেখুৱায়, যাৰ দ্বাৰা দ্ৰুতভাৱে বিচৰণ আৰু পুনৰ্বিন্যাস কৰিব পাৰি।"
+        "en": "The Slide pane holds the thumbnail strip of every slide, which is how a slide is picked or dragged into place.",
+        "as": "Slide পেইনত প্ৰতিটো স্লাইডৰ থাম্বনেইলৰ শাৰী থাকে, যাৰ দ্বাৰা স্লাইড বাছি লোৱা বা টানি ঠাই সলোৱা হয়।"
       }
     },
     {
@@ -40,25 +40,25 @@
       "options": [
         {
           "en": "Ctrl + D",
-          "as": "Ctrl + D"
+          "as": "Ctrl + D (ফণ্ট)"
         },
         {
           "en": "Ctrl + B",
-          "as": "Ctrl + B"
+          "as": "Ctrl + B (বল্ড)"
         },
         {
           "en": "Ctrl + I",
-          "as": "Ctrl + I"
+          "as": "Ctrl + I (ইটালিক)"
         },
         {
           "en": "Ctrl + U",
-          "as": "Ctrl + U"
+          "as": "Ctrl + U (আণ্ডাৰলাইন)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "Ctrl + B makes the selected text bold.",
-        "as": "Ctrl + B য়ে বাছনি কৰা লিখাক বোল্ড (গাঢ়) কৰে।"
+        "en": "The Control key table lists Ctrl + B against Bold, so the shortcut thickens the strokes of the selected text.",
+        "as": "Control key তালিকাত Ctrl + B ৰ কাষত Bold দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বাছনি কৰা লিখনীৰ আখৰ ডাঠ কৰে।"
       }
     },
     {
@@ -69,25 +69,25 @@
       "options": [
         {
           "en": ".xlsx",
-          "as": ".xlsx"
+          "as": ".xlsx (এক্সেল)"
         },
         {
           "en": ".pptx",
-          "as": ".pptx"
+          "as": ".pptx (পাৱাৰপইণ্ট)"
         },
         {
           "en": ".docx",
-          "as": ".docx"
+          "as": ".docx (ৱৰ্ড)"
         },
         {
           "en": ".txt",
-          "as": ".txt"
+          "as": ".txt (প্লেইন টেক্সট)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "The default file extension of an MS Word document is .docx.",
-        "as": "MS Word নথিপত্ৰৰ ডিফ'ল্ট ফাইল এক্সটেনশ্যন হৈছে .docx।"
+        "en": "The Office Open XML article lists .docx and .docm as the extension of the Office Open XML Document format.",
+        "as": "Office Open XML প্ৰবন্ধই .docx আৰু .docm ক Office Open XML Document ৰূপৰ এক্সটেনশ্যন বুলি তালিকাভুক্ত কৰে।"
       }
     },
     {
@@ -98,25 +98,25 @@
       "options": [
         {
           "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "as": "Ctrl + S (চেভ)"
         },
         {
           "en": "Ctrl + K",
-          "as": "Ctrl + K"
+          "as": "Ctrl + K (লিংক)"
         },
         {
           "en": "Ctrl + N",
-          "as": "Ctrl + N"
+          "as": "Ctrl + N (নতুন)"
         },
         {
           "en": "Ctrl + M",
-          "as": "Ctrl + M"
+          "as": "Ctrl + M (নতুন স্লাইড)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "Ctrl + M is used to create a new slide in PowerPoint.",
-        "as": "PowerPoint ত নতুন স্লাইড সৃষ্টি কৰিবলৈ Ctrl + M ব্যৱহাৰ হয়।"
+        "en": "In PowerPoint the Ctrl + M shortcut inserts a new slide after the one that is currently selected in the deck.",
+        "as": "PowerPoint ত Ctrl + M শ্বৰ্টকাটে বৰ্তমান বাছনি কৰা স্লাইডৰ পিছতে এটা নতুন স্লাইড সুমুৱাই দিয়ে, লগে লগে।"
       }
     },
     {
@@ -126,26 +126,26 @@
       },
       "options": [
         {
-          "en": "Colors",
-          "as": "ৰং"
+          "en": "Letters",
+          "as": "আখৰ"
         },
         {
           "en": "Numbers",
           "as": "সংখ্যা"
         },
         {
-          "en": "Letters",
-          "as": "আখৰ"
+          "en": "Colors",
+          "as": "ৰং"
         },
         {
           "en": "Symbols",
           "as": "চিহ্ন"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "In Excel, columns are labelled with letters (A, B, C ...).",
-        "as": "Excel ত স্তম্ভবোৰ (columns) আখৰেৰে (A, B, C ...) লেবেল কৰা হয়।"
+        "en": "The spreadsheet article says the columns are normally represented by letters, A, B, C and so on along the top.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই কয় যে স্তম্ভবোৰ সাধাৰণতে ওপৰত A, B, C আদি আখৰেৰে দেখুওৱা হয়, শাৰী সংখ্যাৰে, A1 শৈলীত।"
       }
     },
     {
@@ -156,25 +156,25 @@
       "options": [
         {
           "en": "View",
-          "as": "View"
+          "as": "View (ভিউ)"
         },
         {
           "en": "Insert",
-          "as": "Insert"
+          "as": "Insert (ইনছাৰ্ট)"
         },
         {
           "en": "Design",
-          "as": "Design"
+          "as": "Design (ডিজাইন)"
         },
         {
           "en": "Home",
-          "as": "Home"
+          "as": "Home (হোম)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Insert tab contains the Table option.",
-        "as": "Table বিকল্প Insert টেবত আছে।"
+        "en": "The Table command sits on the Insert tab of the ribbon, beside the picture, shape and chart commands.",
+        "as": "Table আদেশ ৰিবনৰ Insert টেবত থাকে, ছবি, আকৃতি আৰু চাৰ্ট আদেশৰ কাষতে, Home বা View টেবত নহয়।"
       }
     },
     {
@@ -192,18 +192,18 @@
           "as": "ৰিডিং"
         },
         {
-          "en": "Slide Sorter",
-          "as": "স্লাইড চৰ্টাৰ"
-        },
-        {
           "en": "Slide Master",
           "as": "স্লাইড মাষ্টাৰ"
+        },
+        {
+          "en": "Slide Sorter",
+          "as": "স্লাইড চৰ্টাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Slide Master view allows editing the overall design of all slides at once.",
-        "as": "Slide Master দৃশ্যই সকলো স্লাইডৰ সামগ্ৰিক ডিজাইন একেলগে সম্পাদনা কৰিবলৈ দিয়ে।"
+        "en": "Slide Master view edits the master layout, so a change there reaches every slide that uses that master.",
+        "as": "Slide Master ভিউৱে মূল লে'আউট সম্পাদনা কৰে, সেয়ে তাত কৰা সলনি সেই মাষ্টাৰ ব্যৱহাৰ কৰা প্ৰতিটো স্লাইডত পায়।"
       }
     },
     {
@@ -213,8 +213,8 @@
       },
       "options": [
         {
-          "en": "The active cell",
-          "as": "সক্ৰিয় চেল"
+          "en": "The whole sheet",
+          "as": "সমগ্ৰ শ্বীট"
         },
         {
           "en": "The toolbar",
@@ -225,14 +225,14 @@
           "as": "ষ্টেটাছ বাৰ"
         },
         {
-          "en": "The whole sheet",
-          "as": "সমগ্ৰ শ্বীট"
+          "en": "The active cell",
+          "as": "সক্ৰিয় চেল"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The formula bar displays the contents of the active cell.",
-        "as": "ফৰ্মুলা বাৰে সক্ৰিয় চেলৰ সমল দেখুৱায়।"
+        "en": "The formula bar shows what the active cell holds, so a formula is visible there while the cell shows its result.",
+        "as": "ফৰ্মুলা বাৰে সক্ৰিয় চেলত থকা কথাটো দেখুৱায়, সেয়ে সূত্ৰ তাত দেখা যায় যদিও চেলে কেৱল তাৰ ফল দেখুৱায়।"
       }
     },
     {
@@ -242,26 +242,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "en": "Ctrl + X",
+          "as": "Ctrl + X (কাট)"
         },
         {
-          "en": "Ctrl + X",
-          "as": "Ctrl + X"
+          "en": "Ctrl + V",
+          "as": "Ctrl + V (পেষ্ট)"
         },
         {
           "en": "Ctrl + Z",
-          "as": "Ctrl + Z"
+          "as": "Ctrl + Z (আনডু)"
         },
         {
           "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "as": "Ctrl + C (কপি)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Ctrl + X is used to cut the selected content.",
-        "as": "বাছনি কৰা সমল কাট কৰিবলৈ Ctrl + X ব্যৱহাৰ হয়।"
+        "en": "The Control key table lists Ctrl + X against Cut, so the shortcut removes the selection and holds it for pasting.",
+        "as": "Control key তালিকাত Ctrl + X ৰ কাষত Cut দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বাছনি আঁতৰাই পেষ্টৰ বাবে ৰাখে।"
       }
     },
     {
@@ -272,7 +272,7 @@
       "options": [
         {
           "en": "Backspace",
-          "as": "Backspace"
+          "as": "Backspace (বেকস্পেছ)"
         },
         {
           "en": "Spacebar",
@@ -280,17 +280,17 @@
         },
         {
           "en": "Tab",
-          "as": "Tab"
+          "as": "Tab (টেব)"
         },
         {
           "en": "Esc",
-          "as": "Esc"
+          "as": "Esc (এস্ক)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Spacebar advances to the next slide during a slide show.",
-        "as": "স্লাইড শ্ব'ৰ সময়ত Spacebar য়ে পৰৱৰ্তী স্লাইডলৈ যায়।"
+        "en": "During a slide show the Spacebar moves the presentation on to the next slide, the same as a click on the screen.",
+        "as": "স্লাইড শ্ব' চলোঁতে স্পেচবাৰে উপস্থাপন পৰৱৰ্তী স্লাইডলৈ লৈ যায়, পৰ্দাত ক্লিক কৰাৰ দৰেই কাম কৰি আগবঢ়ায়।"
       }
     },
     {
@@ -301,25 +301,25 @@
       "options": [
         {
           "en": "Ctrl + W",
-          "as": "Ctrl + W"
+          "as": "Ctrl + W (উইণ্ড' বন্ধ)"
         },
         {
           "en": "Ctrl + F4",
-          "as": "Ctrl + F4"
+          "as": "Ctrl + F4 (উইণ্ড' বন্ধ)"
         },
         {
           "en": "Alt + F4",
-          "as": "Alt + F4"
+          "as": "Alt + F4 (এপ্লিকেচন বন্ধ)"
         },
         {
           "en": "Shift + F4",
-          "as": "Shift + F4"
+          "as": "Shift + F4 (নাই)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "Alt + F4 is used to close the active window.",
-        "as": "সক্ৰিয় উইণ্ড' বন্ধ কৰিবলৈ Alt + F4 ব্যৱহাৰ হয়।"
+        "en": "The function key page says Alt + F4 is commonly used to quit an application, which closes the active window.",
+        "as": "Function key পৃষ্ঠাই কয় যে Alt + F4 সাধাৰণতে এপ্লিকেচন বন্ধ কৰিবলৈ ব্যৱহাৰ হয়, যি সক্ৰিয় উইণ্ড' বন্ধ কৰে।"
       }
     },
     {
@@ -329,8 +329,8 @@
       },
       "options": [
         {
-          "en": "Style",
-          "as": "ষ্টাইল"
+          "en": "Template",
+          "as": "টেমপ্লেট"
         },
         {
           "en": "Macro",
@@ -341,14 +341,14 @@
           "as": "থীম"
         },
         {
-          "en": "Template",
-          "as": "টেমপ্লেট"
+          "en": "Style",
+          "as": "ষ্টাইল"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A style is a saved collection of formatting settings with a name.",
-        "as": "ষ্টাইল হৈছে এটা নামেৰে সংৰক্ষিত ফৰ্মেটিং ছেটিংছৰ সংগ্ৰহ।"
+        "en": "A style keeps a named set of formatting settings, so one click applies the same font, size and spacing again.",
+        "as": "ষ্টাইলে নাম দিয়া ফৰ্মেটিং ছেটিংছৰ সংগ্ৰহ ৰাখে, সেয়ে এটা ক্লিকতে একে ফণ্ট, আকাৰ আৰু ফাঁকি পুনৰ লগায়।"
       }
     },
     {
@@ -358,26 +358,26 @@
       },
       "options": [
         {
-          "en": "Google Chrome",
-          "as": "গুগল ক্ৰ'ম"
+          "en": "MS Excel",
+          "as": "এম এছ এক্সেল"
         },
         {
           "en": "VLC Media Player",
           "as": "VLC মিডিয়া প্লেয়াৰ"
         },
         {
-          "en": "MS Excel",
-          "as": "MS Excel"
+          "en": "Google Chrome",
+          "as": "গুগল ক্ৰ'ম"
         },
         {
           "en": "Adobe Photoshop",
           "as": "এড'বি ফট'শ্বপ"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "MS Excel is an MS Office application used for spreadsheets.",
-        "as": "MS Excel এটা MS Office এপ্লিকেশ্যন যি স্প্ৰেডশ্বীটৰ বাবে ব্যৱহাৰ হয়।"
+        "en": "The Microsoft Office article names Word, Excel and PowerPoint as the three core products that remain in Office.",
+        "as": "Microsoft Office প্ৰবন্ধই Word, Excel আৰু PowerPoint ক Office ত থকা তিনিটা মূল সামগ্ৰী বুলি নাম দিয়ে।"
       }
     },
     {
@@ -387,26 +387,26 @@
       },
       "options": [
         {
-          "en": "A4",
-          "as": "A4"
+          "en": "M5",
+          "as": "M5 (নাই)"
         },
         {
-          "en": "M5",
-          "as": "M5"
+          "en": "A4",
+          "as": "A4 (210 x 297 মিমি)"
         },
         {
           "en": "Z5",
-          "as": "Z5"
+          "as": "Z5 (নাই)"
         },
         {
           "en": "B5",
-          "as": "B5"
+          "as": "B5 (আই এছ অ' মান)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A4 is a standard paper size in MS Word.",
-        "as": "A4 MS Word ত এটা মানক কাগজৰ আকাৰ।"
+        "en": "The ISO 216 article says the A series includes A4, the most commonly available paper size worldwide.",
+        "as": "ISO 216 প্ৰবন্ধই কয় যে A শৃংখলাত A4 আছে, যি বিশ্বত আটাইতকৈ বেছি উপলব্ধ কাগজৰ আকাৰ, 210 x 297 মিমি বুলি।"
       }
     },
     {
@@ -416,26 +416,26 @@
       },
       "options": [
         {
-          "en": ".xlsx",
-          "as": ".xlsx"
+          "en": ".pptx",
+          "as": ".pptx (উপস্থাপন)"
         },
         {
           "en": ".docx",
-          "as": ".docx"
+          "as": ".docx (ৱৰ্ড নথি)"
         },
         {
-          "en": ".pptx",
-          "as": ".pptx"
+          "en": ".xlsx",
+          "as": ".xlsx (ৱৰ্কবুক)"
         },
         {
           "en": ".txt",
-          "as": ".txt"
+          "as": ".txt (প্লেইন টেক্সট)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The default file extension of an MS Excel workbook is .xlsx.",
-        "as": "MS Excel ৱৰ্কবুকৰ ডিফ'ল্ট ফাইল এক্সটেনশ্যন হৈছে .xlsx।"
+        "en": "The Office Open XML article lists .xlsx and .xlsm as the extension of the Office Open XML Workbook format.",
+        "as": "Office Open XML প্ৰবন্ধই .xlsx আৰু .xlsm ক Office Open XML Workbook ৰূপৰ এক্সটেনশ্যন বুলি তালিকাভুক্ত কৰে।"
       }
     },
     {
@@ -445,26 +445,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + End",
-          "as": "Ctrl + End"
+          "en": "Ctrl + Home",
+          "as": "Ctrl + Home (নথিৰ আৰম্ভণি)"
         },
         {
           "en": "End",
-          "as": "End"
+          "as": "End (শাৰীৰ শেষ)"
         },
         {
           "en": "Alt + End",
-          "as": "Alt + End"
+          "as": "Alt + End (নাই)"
         },
         {
-          "en": "Ctrl + Home",
-          "as": "Ctrl + Home"
+          "en": "Ctrl + End",
+          "as": "Ctrl + End (নথিৰ শেষ)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Ctrl + End moves the cursor to the end of the document.",
-        "as": "Ctrl + End য়ে কাৰ্ছৰক নথিপত্ৰৰ শেষলৈ লৈ যায়।"
+        "en": "The Control key table lists Ctrl + End against Bottom, the end of the document, where the cursor then lands.",
+        "as": "Control key তালিকাত Ctrl + End ৰ কাষত Bottom অৰ্থাৎ নথিৰ শেষ দিয়া আছে, য'ত কাৰ্ছৰ গৈ পৰে, End এ কেৱল শাৰীৰ শেষলৈ।"
       }
     },
     {
@@ -474,26 +474,26 @@
       },
       "options": [
         {
-          "en": "Left side",
-          "as": "বাওঁফালে"
+          "en": "Bottom of the window",
+          "as": "উইণ্ড'ৰ তলত"
         },
         {
           "en": "Right side",
           "as": "সোঁফালে"
         },
         {
-          "en": "Bottom of the window",
-          "as": "উইণ্ড'ৰ তলত"
+          "en": "Left side",
+          "as": "বাওঁফালে"
         },
         {
           "en": "Top of the window",
           "as": "উইণ্ড'ৰ ওপৰত"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The status bar is generally located at the bottom of the window.",
-        "as": "ষ্টেটাছ বাৰ সাধাৰণতে উইণ্ড'ৰ তলত অৱস্থিত।"
+        "en": "The status bar article describes an information area that is typically found at the bottom of the window.",
+        "as": "ষ্টেটাছ বাৰ প্ৰবন্ধই এনে তথ্যৰ অংশৰ কথা কয়, যি সাধাৰণতে উইণ্ড'ৰ তলত পোৱা যায়, ওপৰ বা কাষত নহয় বুলি।"
       }
     },
     {
@@ -503,26 +503,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + I",
-          "as": "Ctrl + I"
+          "en": "Ctrl + U",
+          "as": "Ctrl + U (আণ্ডাৰলাইন)"
         },
         {
-          "en": "Ctrl + U",
-          "as": "Ctrl + U"
+          "en": "Ctrl + I",
+          "as": "Ctrl + I (ইটালিক)"
         },
         {
           "en": "Ctrl + T",
-          "as": "Ctrl + T"
+          "as": "Ctrl + T (ফণ্ট)"
         },
         {
           "en": "Ctrl + B",
-          "as": "Ctrl + B"
+          "as": "Ctrl + B (বল্ড)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Ctrl + I is used to make text italic.",
-        "as": "Ctrl + I য়ে লিখাক ইটালিক কৰে।"
+        "en": "The Control key table lists Ctrl + I against Italic, so the shortcut slants the selected text to the right.",
+        "as": "Control key তালিকাত Ctrl + I ৰ কাষত Italic দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বাছনি কৰা লিখনী সোঁফালে হাউলাই দিয়ে।"
       }
     },
     {
@@ -540,18 +540,18 @@
           "as": "ডিজাইন"
         },
         {
-          "en": "Layout",
-          "as": "লে'আউট"
-        },
-        {
           "en": "Animation",
           "as": "এনিমেচন"
+        },
+        {
+          "en": "Layout",
+          "as": "লে'আউট"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Animation adds movement to objects on a slide.",
-        "as": "এনিমেশ্যনে স্লাইডৰ বস্তুত গতি যোগ কৰে।"
+        "en": "Animation is the technique that plays pictures in sequence, and on a slide it sets objects in motion.",
+        "as": "এনিমেচন হৈছে ছবি ক্ৰমিকভাৱে চলাই চলন্ত ছবিৰ ভ্ৰম দিয়া পদ্ধতি, আৰু স্লাইডত ই বস্তুবোৰক গতি দি সজীৱ কৰি তোলে।"
       }
     },
     {
@@ -562,25 +562,25 @@
       "options": [
         {
           "en": ".mdb",
-          "as": ".mdb"
-        },
-        {
-          "en": ".pptx",
-          "as": ".pptx"
-        },
-        {
-          "en": ".docx",
-          "as": ".docx"
+          "as": ".mdb (এক্সেছ)"
         },
         {
           "en": ".xlsx",
-          "as": ".xlsx"
+          "as": ".xlsx (এক্সেল)"
+        },
+        {
+          "en": ".docx",
+          "as": ".docx (ৱৰ্ড নথি)"
+        },
+        {
+          "en": ".pptx",
+          "as": ".pptx (উপস্থাপন)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The default file extension of a PowerPoint presentation is .pptx.",
-        "as": "PowerPoint উপস্থাপনৰ ডিফ'ল্ট ফাইল এক্সটেনশ্যন হৈছে .pptx।"
+        "en": "The Office Open XML article gives .pptx and .pptm as the extension of the Presentation format used by PowerPoint.",
+        "as": "Office Open XML প্ৰবন্ধই .pptx আৰু .pptm ক PowerPoint এ ব্যৱহাৰ কৰা Presentation ৰূপৰ এক্সটেনশ্যন দিয়ে।"
       }
     },
     {
@@ -590,12 +590,12 @@
       },
       "options": [
         {
-          "en": "Text",
-          "as": "লিখনী"
-        },
-        {
           "en": "Absolute reference",
           "as": "পৰম ৰেফাৰেন্স"
+        },
+        {
+          "en": "Text",
+          "as": "লিখনী"
         },
         {
           "en": "Relative reference",
@@ -606,10 +606,10 @@
           "as": "মুদ্ৰা"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The $ symbol in a cell reference indicates an absolute reference.",
-        "as": "চেল ৰেফাৰেন্সত $ চিহ্নই পৰম (absolute) ৰেফাৰেন্স সূচায়।"
+        "en": "The spreadsheet article says the absolute part of a reference is marked with a $ in front of the column or row.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই কয় যে ৰেফাৰেন্সৰ পৰম অংশ স্তম্ভ বা শাৰীৰ আগত $ চিহ্ন লগাই চিহ্নিত কৰা হয়, সেয়ে ইয়াক absolute বোলে।"
       }
     },
     {
@@ -623,22 +623,22 @@
           "as": "অংশ"
         },
         {
-          "en": "Sheets",
-          "as": "শ্বীট"
-        },
-        {
           "en": "Tabs",
           "as": "টেব"
+        },
+        {
+          "en": "Sheets",
+          "as": "শ্বীট"
         },
         {
           "en": "Pages",
           "as": "পৃষ্ঠা"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The ribbon in MS Office is organised into a set of tabs.",
-        "as": "MS Office ৰ ৰিবন কেইবাটাও টেবত সংগঠিত।"
+        "en": "The ribbon article describes a set of toolbars placed on several tabs, which is how Office groups its commands.",
+        "as": "ৰিবন প্ৰবন্ধই কেইবাটাও টেবত ৰখা টুলবাৰৰ সংগ্ৰহৰ কথা কয়, Office এ তেনেকৈয়ে নিজৰ আদেশবোৰ সজাই ৰাখে বুলি।"
       }
     },
     {
@@ -649,25 +649,25 @@
       "options": [
         {
           "en": "Ctrl + Q",
-          "as": "Ctrl + Q"
+          "as": "Ctrl + Q (নাই)"
         },
         {
           "en": "Ctrl + R",
-          "as": "Ctrl + R"
-        },
-        {
-          "en": "Ctrl + T",
-          "as": "Ctrl + T"
+          "as": "Ctrl + R (নাই)"
         },
         {
           "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "as": "Ctrl + P (প্ৰিণ্ট)"
+        },
+        {
+          "en": "Ctrl + T",
+          "as": "Ctrl + T (ফণ্ট)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Ctrl + P is used to print the active file.",
-        "as": "সক্ৰিয় ফাইল ছপা কৰিবলৈ Ctrl + P ব্যৱহাৰ হয়।"
+        "en": "The Control key table lists Ctrl + P against Print current page, so the shortcut opens the print command.",
+        "as": "Control key তালিকাত Ctrl + P ৰ কাষত Print current page দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে প্ৰিন্ট আদেশ খোলে।"
       }
     },
     {
@@ -677,8 +677,8 @@
       },
       "options": [
         {
-          "en": "Columns",
-          "as": "কলাম"
+          "en": "Styles",
+          "as": "ষ্টাইল"
         },
         {
           "en": "Borders",
@@ -689,14 +689,14 @@
           "as": "শ্বেডিং"
         },
         {
-          "en": "Styles",
-          "as": "ষ্টাইল"
+          "en": "Columns",
+          "as": "কলাম"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Columns feature is used to arrange text in a newspaper-like layout.",
-        "as": "Columns সুবিধা ব্যৱহাৰ কৰি সংবাদপত্ৰৰ দৰে বিন্যাসত লিখা সজোৱা হয়।"
+        "en": "The column article says newspapers very frequently use complex multi-column layouts to break up long stories.",
+        "as": "কলাম প্ৰবন্ধই কয় যে বাতৰি কাকতে দীঘল কাহিনী ভাগ কৰিবলৈ প্ৰায়ে বহু-কলামৰ জটিল বিন্যাস ব্যৱহাৰ কৰে, সেইদৰে Columns সুবিধাও।"
       }
     },
     {
@@ -706,8 +706,8 @@
       },
       "options": [
         {
-          "en": "Colors",
-          "as": "ৰং"
+          "en": "Numbers",
+          "as": "সংখ্যা"
         },
         {
           "en": "Letters",
@@ -718,14 +718,14 @@
           "as": "চিহ্ন"
         },
         {
-          "en": "Numbers",
-          "as": "সংখ্যা"
+          "en": "Colors",
+          "as": "ৰং"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "In Excel, rows are labelled with numbers (1, 2, 3 ...).",
-        "as": "Excel ত শাৰীবোৰ (rows) সংখ্যাৰে (1, 2, 3 ...) লেবেল কৰা হয়।"
+        "en": "The spreadsheet article says the rows are normally represented by numbers, 1, 2, 3 and so on down the side.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই কয় যে শাৰীবোৰ সাধাৰণতে কাষত 1, 2, 3 আদি সংখ্যাৰে দেখুওৱা হয়, স্তম্ভবোৰ আখৰেৰে।"
       }
     }
   ]

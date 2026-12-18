@@ -10,26 +10,26 @@
       },
       "options": [
         {
-          "en": "a",
-          "as": "a"
+          "en": "an",
+          "as": "an (এটা, স্বৰধ্বনি)"
         },
         {
-          "en": "an",
-          "as": "an"
+          "en": "a",
+          "as": "a (এটা)"
         },
         {
           "en": "the",
-          "as": "the"
+          "as": "the (নিৰ্দিষ্ট)"
         },
         {
           "en": "no article",
-          "as": "প্ৰবন্ধ নাই"
+          "as": "no article (প্ৰবন্ধ নাই)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "'Elephant' begins with a vowel sound, so 'an' is used.",
-        "as": "'elephant' ৰ উচ্চাৰণ স্বৰধ্বনিৰে আৰম্ভ হয়; সেয়ে 'an' ব্যৱহাৰ হয়।"
+        "en": "'Elephant' begins with a vowel sound, so the indefinite article before it must be 'an' and can never be 'a'.",
+        "as": "'elephant' ৰ আৰম্ভণিত স্বৰধ্বনি আছে, সেয়ে ইয়াৰ আগত 'a' নহয়, 'an' অনিৰ্দিষ্ট প্ৰবন্ধহে বহিব লাগে সদায়।"
       }
     },
     {
@@ -40,25 +40,25 @@
       "options": [
         {
           "en": "a",
-          "as": "a"
-        },
-        {
-          "en": "an",
-          "as": "an"
+          "as": "a (এটা)"
         },
         {
           "en": "the",
-          "as": "the"
+          "as": "the (নিৰ্দিষ্ট)"
+        },
+        {
+          "en": "an",
+          "as": "an (এটা)"
         },
         {
           "en": "no article",
-          "as": "প্ৰবন্ধ নাই"
+          "as": "no article (প্ৰবন্ধ নাই)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "'The' is used before a superlative degree.",
-        "as": "superlative degree ৰ আগত 'the' ব্যৱহাৰ হয়।"
+        "en": "A superlative takes the definite article, so 'the best student' is correct and 'a' or 'an' can never be used.",
+        "as": "সৰ্বোচ্চ ডিগ্ৰীৰ আগত নিৰ্দিষ্ট প্ৰবন্ধ বহে, সেয়ে 'the best student' শুদ্ধ, 'a' বা 'an' কেতিয়াও নহয়।"
       }
     },
     {
@@ -69,54 +69,54 @@
       "options": [
         {
           "en": "leafs",
-          "as": "leafs"
-        },
-        {
-          "en": "leaves",
-          "as": "leaves"
+          "as": "leafs (অশুদ্ধ)"
         },
         {
           "en": "leafes",
-          "as": "leafes"
+          "as": "leafes (অশুদ্ধ)"
+        },
+        {
+          "en": "leaves",
+          "as": "leaves (শুদ্ধ বহুবচন)"
         },
         {
           "en": "leaf",
-          "as": "leaf"
-        }
-      ],
-      "correct": 1,
-      "explanation": {
-        "en": "The plural of 'leaf' is 'leaves'.",
-        "as": "'leaf' ৰ বহুবচন হৈছে 'leaves'।"
-      }
-    },
-    {
-      "q": {
-        "en": "The plural of 'crisis' is:",
-        "as": "'crisis' ৰ বহুবচন কি?"
-      },
-      "options": [
-        {
-          "en": "crisises",
-          "as": "crisises"
-        },
-        {
-          "en": "crisis",
-          "as": "crisis"
-        },
-        {
-          "en": "crises",
-          "as": "crises"
-        },
-        {
-          "en": "crisi",
-          "as": "crisi"
+          "as": "leaf (একবচন)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "The plural of 'crisis' is 'crises'.",
-        "as": "'crisis' ৰ বহুবচন হৈছে 'crises'।"
+        "en": "'Leaf' ends in -f and changes it to -ves in the plural, which gives 'leaves' and not 'leafs' or 'leafes'.",
+        "as": "'leaf' ৰ শেষত -f আছে, বহুবচনত সি -ves হয়, সেয়ে 'leaves' শুদ্ধ, আনহাতে 'leafs' আৰু 'leafes' অশুদ্ধ বানান।"
+      }
+    },
+    {
+      "q": {
+        "en": "The past participle of 'write' is:",
+        "as": "'write' ৰ অতীত কৃদন্ত কি?"
+      },
+      "options": [
+        {
+          "en": "wrote",
+          "as": "wrote (সাধাৰণ অতীত)"
+        },
+        {
+          "en": "writing",
+          "as": "writing (বৰ্তমান কৃদন্ত)"
+        },
+        {
+          "en": "writed",
+          "as": "writed (অশুদ্ধ)"
+        },
+        {
+          "en": "written",
+          "as": "written (অতীত কৃদন্ত)"
+        }
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "'Write' has the past 'wrote' and the past participle 'written', which is the form used after have or be.",
+        "as": "'write' ৰ সাধাৰণ অতীত 'wrote' আৰু অতীত কৃদন্ত 'written', যি have বা be ৰ পিছত ব্যৱহৃত হয় সদায়।"
       }
     },
     {
@@ -126,26 +126,26 @@
       },
       "options": [
         {
-          "en": "able",
-          "as": "able"
+          "en": "ability",
+          "as": "ability (ভাৱবাচক বিশেষ্য)"
         },
         {
           "en": "ably",
-          "as": "ably"
+          "as": "ably (ক্ৰিয়া বিশেষণ)"
         },
         {
-          "en": "ability",
-          "as": "ability"
+          "en": "able",
+          "as": "able (বিশেষণ)"
         },
         {
           "en": "ablement",
-          "as": "ablement"
+          "as": "ablement (অশুদ্ধ)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The abstract noun of 'able' is 'ability'.",
-        "as": "'able' ৰ ভাৱবাচক বিশেষ্য হৈছে 'ability'।"
+        "en": "The abstract noun made from the adjective 'able' is 'ability', while 'ably' is an adverb of manner and 'ablement' does not exist.",
+        "as": "'able' বিশেষণৰ পৰা হোৱা ভাৱবাচক বিশেষ্য 'ability', আনহাতে 'ably' ক্ৰিয়া বিশেষণ আৰু 'ablement' অশুদ্ধ শব্দ।"
       }
     },
     {
@@ -156,112 +156,112 @@
       "options": [
         {
           "en": "herd",
-          "as": "herd"
-        },
-        {
-          "en": "pack",
-          "as": "pack"
-        },
-        {
-          "en": "flock",
-          "as": "flock"
+          "as": "herd (গৰুৰ দল)"
         },
         {
           "en": "pride",
-          "as": "pride"
+          "as": "pride (সিংহৰ দল)"
+        },
+        {
+          "en": "flock",
+          "as": "flock (ভেড়াৰ দল)"
+        },
+        {
+          "en": "pack",
+          "as": "pack (কুকুৰৰ দল)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "'Pride' is the collective noun used for a group of lions.",
-        "as": "সিংহৰ গোটৰ বাবে ব্যৱহৃত collective noun হৈছে 'pride'।"
+        "en": "A group of lions is a pride, while a herd is a group of cattle, a pack is a group of dogs and a flock is a group of sheep.",
+        "as": "সিংহৰ দলক pride বোলে, আনহাতে herd গৰুৰ, pack কুকুৰৰ আৰু flock ভেড়া বা চৰাইৰ দল বুলি জানিব পাৰি।"
       }
     },
     {
       "q": {
         "en": "The man ___ helped me was very kind.",
-        "as": "যি মানুহজনে মোক সহায় কৰিছিল তেওঁ বৰ দয়ালু আছিল।"
+        "as": "মানুহজন ___ মোক সহায় কৰিছিল, তেওঁ বৰ দয়ালু আছিল।"
       },
       "options": [
         {
-          "en": "who",
-          "as": "who"
+          "en": "which",
+          "as": "which (যি, বস্তু)"
         },
         {
           "en": "whom",
-          "as": "whom"
+          "as": "whom (যাক)"
         },
         {
-          "en": "which",
-          "as": "which"
+          "en": "who",
+          "as": "who (যি, কৰ্তা)"
         },
         {
           "en": "whose",
-          "as": "whose"
+          "as": "whose (যাৰ)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "'Who' is used as the subject relative pronoun for a person.",
-        "as": "ব্যক্তিৰ বাবে কৰ্তা হিচাপে relative pronoun 'who' ব্যৱহাৰ হয়।"
+        "en": "The relative pronoun stands for the subject of its own clause, so the subject form 'who' is needed here.",
+        "as": "সম্বন্ধবাচক সৰ্বনামটো নিজৰ খণ্ডৰ কৰ্তা হিচাপে থাকে, সেয়ে ইয়াত কৰ্তা ৰূপ 'who'হে প্ৰয়োজন হৈ পৰে।"
       }
     },
     {
       "q": {
         "en": "The pen ___ I lost was new.",
-        "as": "মই হেৰুওৱা কলমটো নতুন আছিল।"
+        "as": "কলমটো ___ মই হেৰুৱাইছিলোঁ, সেয়া নতুন আছিল।"
       },
       "options": [
         {
           "en": "who",
-          "as": "who"
+          "as": "who (যি, মানুহ)"
         },
         {
           "en": "whose",
-          "as": "whose"
-        },
-        {
-          "en": "which",
-          "as": "which"
+          "as": "whose (যাৰ)"
         },
         {
           "en": "whom",
-          "as": "whom"
+          "as": "whom (যাক)"
+        },
+        {
+          "en": "which",
+          "as": "which (যি, বস্তু)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "'Which' is used for things, so 'the pen which I lost' is correct.",
-        "as": "বস্তুৰ বাবে 'which' ব্যৱহাৰ হয়; সেয়ে 'the pen which I lost' শুদ্ধ।"
+        "en": "A pen is a thing, and the relative pronoun for things is 'which', so 'the pen which I lost' is correct.",
+        "as": "কলম এটা বস্তু, আৰু বস্তুৰ সম্বন্ধবাচক সৰ্বনাম 'which', সেয়ে 'the pen which I lost' শুদ্ধ হয়।"
       }
     },
     {
       "q": {
         "en": "He made ___ a cup of tea.",
-        "as": "তেওঁ নিজৰ বাবে এক কাপ চাহ বনালে।"
+        "as": "তেওঁ ___ এক কাপ চাহ বনালে।"
       },
       "options": [
         {
-          "en": "him",
-          "as": "him"
+          "en": "himself",
+          "as": "himself (নিজৰ বাবে)"
         },
         {
           "en": "his",
-          "as": "his"
+          "as": "his (তেওঁৰ)"
         },
         {
           "en": "he",
-          "as": "he"
+          "as": "he (তেওঁ)"
         },
         {
-          "en": "himself",
-          "as": "himself"
+          "en": "him",
+          "as": "him (তেওঁক)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "'Himself' is the reflexive pronoun referring back to 'he'.",
-        "as": "'himself' reflexive pronoun য়ে 'he' লৈ উলটি সূচায়।"
+        "en": "The subject 'he' and the object are the same person, so the reflexive 'himself' is needed after 'made'.",
+        "as": "কৰ্তা 'he' আৰু কৰ্ম একে ব্যক্তিয়েই, সেয়ে 'made' ৰ পিছত আত্মবাচক 'himself'হে বহিব লাগে।"
       }
     },
     {
@@ -272,25 +272,25 @@
       "options": [
         {
           "en": "our",
-          "as": "our"
-        },
-        {
-          "en": "us",
-          "as": "us"
+          "as": "our (আমাৰ)"
         },
         {
           "en": "ours",
-          "as": "ours"
+          "as": "ours (আমাৰ, অকলে)"
+        },
+        {
+          "en": "us",
+          "as": "us (আমাক)"
         },
         {
           "en": "we",
-          "as": "we"
+          "as": "we (আমি)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "'Ours' is the possessive pronoun that stands alone without a noun.",
-        "as": "'ours' হৈছে possessive pronoun, যি noun ৰ পিছত অকলে ব্যৱহাৰ হয়।"
+        "en": "A possessive pronoun that stands alone without a following noun is 'ours', while 'our' must have a noun.",
+        "as": "পিছত বিশেষ্য নোহোৱাকৈ অকলেই থকা অধিকাৰবাচক সৰ্বনাম 'ours', আনহাতে 'our' ৰ লগত বিশেষ্য লাগেই।"
       }
     },
     {
@@ -300,26 +300,26 @@
       },
       "options": [
         {
-          "en": "farther",
-          "as": "farther"
+          "en": "more far",
+          "as": "more far (অশুদ্ধ)"
         },
         {
           "en": "farthest",
-          "as": "farthest"
+          "as": "farthest (সৰ্বাধিক দূৰ)"
         },
         {
-          "en": "more far",
-          "as": "more far"
+          "en": "farther",
+          "as": "farther (দূৰত্বত অধিক)"
         },
         {
           "en": "farer",
-          "as": "farer"
+          "as": "farer (অশুদ্ধ)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "For physical distance, the comparative degree of 'far' is 'farther'.",
-        "as": "শাৰীৰিক দূৰত্বৰ বাবে 'far' ৰ তুলনামূলক ডিগ্ৰী 'farther'।"
+        "en": "For physical distance the comparative of 'far' is 'farther', while 'further' is used for degree or extent.",
+        "as": "শাৰীৰিক দূৰত্বৰ বাবে 'far' ৰ তুলনামূলক ৰূপ 'farther', আনহাতে 'further' মাত্ৰা বা পৰিসৰৰ বাবে হয়।"
       }
     },
     {
@@ -330,83 +330,83 @@
       "options": [
         {
           "en": "more",
-          "as": "more"
+          "as": "more (তুলনামূলক)"
         },
         {
           "en": "many",
-          "as": "many"
+          "as": "many (মূল ৰূপ)"
         },
         {
           "en": "much",
-          "as": "much"
+          "as": "much (অগণনীয়)"
         },
         {
           "en": "most",
-          "as": "most"
+          "as": "most (সৰ্বোচ্চ)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "The superlative degree of 'many' is 'most'.",
-        "as": "'many' ৰ সৰ্বোচ্চ ডিগ্ৰী হৈছে 'most'।"
+        "en": "'Many' has the irregular forms 'more' for the comparative and 'most' for the superlative degree of comparison.",
+        "as": "'many' ৰ ৰূপ অনিয়মিত: তুলনামূলক ডিগ্ৰীত 'more' আৰু সৰ্বোচ্চ ডিগ্ৰীত 'most' ব্যৱহাৰ কৰা হয় সদায়েই।"
       }
     },
     {
       "q": {
         "en": "She is afraid ___ dogs.",
-        "as": "তাই কুকুৰক ভয় পায়।"
+        "as": "তাই কুকুৰ ___ ভয় পায়।"
       },
       "options": [
         {
-          "en": "from",
-          "as": "from"
+          "en": "of",
+          "as": "of (ৰ)"
         },
         {
-          "en": "of",
-          "as": "of"
+          "en": "from",
+          "as": "from (পৰা)"
         },
         {
           "en": "with",
-          "as": "with"
+          "as": "with (সৈতে)"
         },
         {
           "en": "at",
-          "as": "at"
+          "as": "at (ত)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The correct preposition after 'afraid' is 'of'.",
-        "as": "'afraid' ৰ পিছত শুদ্ধ preposition হৈছে 'of'।"
+        "en": "Fear of something is expressed with 'afraid of', so 'of' is the preposition that must follow the adjective.",
+        "as": "কিবা এটাৰ ভয় 'afraid of' ৰে প্ৰকাশ কৰা হয়, সেয়ে এই বিশেষণটোৰ পিছত 'of' অব্যয়হে বহিব লাগে সদায়; 'from' বা 'with' ইয়াত অশুদ্ধ।"
       }
     },
     {
       "q": {
         "en": "The train arrived ___ time.",
-        "as": "ৰেলগাড়ীখন সময়মতে আহিল।"
+        "as": "ৰেলগাড়ীখন সময় ___ আহিল।"
       },
       "options": [
         {
           "en": "in",
-          "as": "in"
-        },
-        {
-          "en": "at",
-          "as": "at"
+          "as": "in (ভিতৰত)"
         },
         {
           "en": "on",
-          "as": "on"
+          "as": "on (ওপৰত)"
+        },
+        {
+          "en": "at",
+          "as": "at (ত)"
         },
         {
           "en": "by",
-          "as": "by"
+          "as": "by (দ্বাৰা)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The fixed phrase is 'on time', meaning at the expected time.",
-        "as": "নিৰ্দিষ্ট বাক্যাংশ 'on time', যাৰ অৰ্থ হৈছে নিৰ্ধাৰিত সময়ত।"
+        "en": "The fixed phrase for arriving at the expected moment is 'on time', while 'in time' means before it is too late.",
+        "as": "ঠিক সময়ত উপনীত হোৱাৰ স্থিৰ যুগল 'on time', আনহাতে 'in time' মানে দেৰি নহ'লৈকে উপস্থিত হোৱা।"
       }
     },
     {
@@ -417,25 +417,25 @@
       "options": [
         {
           "en": "and",
-          "as": "and"
+          "as": "and (আৰু)"
         },
         {
           "en": "but",
-          "as": "but"
+          "as": "but (কিন্তু)"
         },
         {
           "en": "or",
-          "as": "or"
+          "as": "or (বা, নহ'লে)"
         },
         {
           "en": "so",
-          "as": "so"
+          "as": "so (সেয়ে)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "'Or' joins two alternatives here: work hard, or else you will fail.",
-        "as": "ইয়াত 'or' য়ে দুটা বিকল্প সংযোগ কৰে: পৰিশ্ৰম কৰা, নহ'লে ব্যৰ্থ হ'ব।"
+        "en": "The two clauses are alternatives, and 'or' links them in the sense of 'otherwise you will fail the exam'.",
+        "as": "দুয়োটা খণ্ড বিকল্প, আৰু 'or' য়ে 'নহ'লে তুমি ব্যৰ্থ হ'বা' অৰ্থত সিহঁতক সংযোগ কৰি দিয়ে সদায়েই।"
       }
     },
     {
@@ -446,25 +446,25 @@
       "options": [
         {
           "en": "was",
-          "as": "was"
+          "as": "was (অতীত একবচন)"
         },
         {
           "en": "is",
-          "as": "is"
-        },
-        {
-          "en": "were",
-          "as": "were"
+          "as": "is (বৰ্তমান একবচন)"
         },
         {
           "en": "has",
-          "as": "has"
+          "as": "has (আছে)"
+        },
+        {
+          "en": "were",
+          "as": "were (অতীত বহুবচন)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "With 'neither...nor', the verb agrees with the nearer subject 'friends', so 'were' is used.",
-        "as": "'neither...nor' ৰ ক্ষেত্ৰত verb ই নিকটৱৰ্তী কৰ্তা 'friends' ৰ সৈতে মিলে; সেয়ে 'were' ব্যৱহাৰ হয়।"
+        "en": "With 'neither ... nor' the verb agrees with the nearer subject, and 'friends' is plural, so 'were' is used.",
+        "as": "'neither ... nor' ৰ লগত ক্ৰিয়া নিকটৱৰ্তী কৰ্তাৰ লগত মিলে, আৰু 'friends' বহুবচন, সেয়ে 'were' ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -475,25 +475,25 @@
       "options": [
         {
           "en": "had finished",
-          "as": "had finished"
+          "as": "had finished (প্লুপাৰফেক্ট)"
         },
         {
           "en": "finished",
-          "as": "finished"
+          "as": "finished (সাধাৰণ অতীত)"
         },
         {
           "en": "have finished",
-          "as": "have finished"
+          "as": "have finished (বৰ্তমান পাৰফেক্ট)"
         },
         {
           "en": "finish",
-          "as": "finish"
+          "as": "finish (বৰ্তমান)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The past perfect 'had finished' shows an action completed before another past action.",
-        "as": "past perfect 'had finished' য়ে আন এটা অতীত কাৰ্যৰ আগতে সম্পূৰ্ণ হোৱা কাৰ্য দেখুৱায়।"
+        "en": "The finishing happened before another past action, so the past perfect 'had finished' is the form needed here.",
+        "as": "কাম শেষ হোৱাটো আন এটা অতীত কাৰ্যৰ আগতে ঘটিছে, সেয়ে অতীত পাৰফেক্ট 'had finished'হে ইয়াত প্ৰয়োজন।"
       }
     },
     {
@@ -504,25 +504,25 @@
       "options": [
         {
           "en": "has taught",
-          "as": "has taught"
+          "as": "has taught (পাৰফেক্ট)"
         },
         {
           "en": "has been teaching",
-          "as": "has been teaching"
+          "as": "has been teaching (পাৰফেক্ট অপূৰ্ণ)"
         },
         {
           "en": "is teaching",
-          "as": "is teaching"
+          "as": "is teaching (বৰ্তমান অপূৰ্ণ)"
         },
         {
           "en": "taught",
-          "as": "taught"
+          "as": "taught (সাধাৰণ অতীত)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The present perfect continuous 'has been teaching' is used for an action continuing from the past until now.",
-        "as": "অতীতৰ পৰা এতিয়ালৈকে চলি থকা কাৰ্যৰ বাবে present perfect continuous 'has been teaching' ব্যৱহাৰ হয়।"
+        "en": "The teaching began ten years ago and still continues, so the present perfect continuous is the right tense.",
+        "as": "পঢ়োৱা কাম দহ বছৰ আগতে আৰম্ভ হৈ এতিয়াও চলি আছে, সেয়ে বৰ্তমান পাৰফেক্ট অপূৰ্ণ কালহে ইয়াত শুদ্ধ।"
       }
     },
     {
@@ -532,26 +532,26 @@
       },
       "options": [
         {
-          "en": "My pen was stolen.",
-          "as": "My pen was stolen."
+          "en": "My pen has stolen.",
+          "as": "My pen has stolen. (অশুদ্ধ)"
         },
         {
           "en": "My pen is stolen.",
-          "as": "My pen is stolen."
+          "as": "My pen is stolen. (বৰ্তমান)"
         },
         {
-          "en": "My pen has stolen.",
-          "as": "My pen has stolen."
+          "en": "My pen was stolen.",
+          "as": "My pen was stolen. (শুদ্ধ কৰ্মবাচ্য)"
         },
         {
           "en": "My pen stole.",
-          "as": "My pen stole."
+          "as": "My pen stole. (অশুদ্ধ)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The simple past passive is formed with 'was/were' plus the past participle, so 'was stolen' is correct.",
-        "as": "simple past ৰ কৰ্মবাচ্য 'was/were' আৰু past participle ৰে গঠিত; সেয়ে 'was stolen' শুদ্ধ।"
+        "en": "The agent 'someone' disappears in the passive, and the past tense becomes 'was' plus the past participle.",
+        "as": "কৰ্মবাচ্যত 'someone' কৰ্তা লুপ্ত হয়, আৰু অতীত কাল 'was' লগত অতীত কৃদন্তলৈ ৰূপান্তৰিত হয় সদায়েই।"
       }
     },
     {
@@ -561,26 +561,26 @@
       },
       "options": [
         {
-          "en": "She is singing the song.",
-          "as": "She is singing the song."
+          "en": "She has sung the song.",
+          "as": "She has sung the song. (পাৰফেক্ট)"
         },
         {
           "en": "She sings the song.",
-          "as": "She sings the song."
+          "as": "She sings the song. (সাধাৰণ বৰ্তমান)"
         },
         {
           "en": "She sang the song.",
-          "as": "She sang the song."
+          "as": "She sang the song. (অতীত)"
         },
         {
-          "en": "She has sung the song.",
-          "as": "She has sung the song."
+          "en": "She is singing the song.",
+          "as": "She is singing the song. (শুদ্ধ কৰ্তৃবাচ্য)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The present continuous passive 'is being sung' corresponds to the active 'is singing'.",
-        "as": "present continuous ৰ কৰ্মবাচ্য 'is being sung' ৰ কৰ্তৃবাচ্য হৈছে 'is singing'।"
+        "en": "The present continuous passive 'is being sung' comes from the active 'is singing', with 'she' as the doer.",
+        "as": "বৰ্তমান অপূৰ্ণ কৰ্মবাচ্য 'is being sung' ৰ কৰ্তৃবাচ্য 'is singing', আৰু কৰ্তা হৈছে 'she' নিজেই হয়।"
       }
     },
     {
@@ -590,55 +590,55 @@
       },
       "options": [
         {
-          "en": "She said that she will come tomorrow.",
-          "as": "She said that she will come tomorrow."
+          "en": "She said that she would come the next day.",
+          "as": "She said that she would come the next day. (শুদ্ধ)"
         },
         {
           "en": "She said that she came tomorrow.",
-          "as": "She said that she came tomorrow."
+          "as": "She said that she came tomorrow. (অশুদ্ধ)"
         },
         {
           "en": "She says that she would come tomorrow.",
-          "as": "She says that she would come tomorrow."
+          "as": "She says that she would come tomorrow. (অশুদ্ধ)"
         },
         {
-          "en": "She said that she would come the next day.",
-          "as": "She said that she would come the next day."
-        }
-      ],
-      "correct": 3,
-      "explanation": {
-        "en": "In indirect speech, 'will' changes to 'would' and 'tomorrow' changes to 'the next day'.",
-        "as": "পৰোক্ষ উক্তিত 'will' 'would' লৈ আৰু 'tomorrow' 'the next day' লৈ সলনি হয়।"
-      }
-    },
-    {
-      "q": {
-        "en": "___ I open the window?",
-        "as": "মই খিৰিকীখন খোলোঁ ___?"
-      },
-      "options": [
-        {
-          "en": "May",
-          "as": "May"
-        },
-        {
-          "en": "Should",
-          "as": "Should"
-        },
-        {
-          "en": "Must",
-          "as": "Must"
-        },
-        {
-          "en": "Need",
-          "as": "Need"
+          "en": "She said that she will come tomorrow.",
+          "as": "She said that she will come tomorrow. (কাল অশুদ্ধ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "'May' is used to ask for permission politely.",
-        "as": "ভদ্ৰভাৱে অনুমতি বিচাৰিবলৈ 'may' ব্যৱহাৰ হয়।"
+        "en": "The reporting verb is past, so 'will' shifts back to 'would' and 'tomorrow' becomes 'the next day'.",
+        "as": "ৰিপৰ্টিং ক্ৰিয়া অতীত, সেয়ে 'will' পিছলৈ গৈ 'would' হয় আৰু 'tomorrow' ৰ ৰূপ 'the next day'লৈ সলনি হৈ পৰে।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which modal verb is used to ask for permission politely?",
+        "as": "নম্ৰভাৱে অনুমতি বিচাৰিবলৈ কোনটো modal verb ব্যৱহাৰ কৰা হয়?"
+      },
+      "options": [
+        {
+          "en": "Should",
+          "as": "Should (উচিত)"
+        },
+        {
+          "en": "May",
+          "as": "May (অনুমতি)"
+        },
+        {
+          "en": "Must",
+          "as": "Must (অৱশ্যেই)"
+        },
+        {
+          "en": "Need",
+          "as": "Need (প্ৰয়োজন)"
+        }
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Permission is asked with 'May', while 'should' asks for advice, 'must' for obligation and 'need' for necessity.",
+        "as": "অনুমতি 'May' ৰে বিচৰা হয়, আনহাতে 'should' পৰামৰ্শ, 'must' বাধ্যবাধকতা আৰু 'need' প্ৰয়োজন বুজাই দিয়ে।"
       }
     },
     {
@@ -649,25 +649,25 @@
       "options": [
         {
           "en": "don't they",
-          "as": "don't they"
-        },
-        {
-          "en": "do they",
-          "as": "do they"
+          "as": "don't they (অশুদ্ধ)"
         },
         {
           "en": "didn't they",
-          "as": "didn't they"
+          "as": "didn't they (অশুদ্ধ)"
+        },
+        {
+          "en": "do they",
+          "as": "do they (শুদ্ধ)"
         },
         {
           "en": "are they",
-          "as": "are they"
+          "as": "are they (অশুদ্ধ)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "A negative statement takes a positive question tag, so 'do they' is correct.",
-        "as": "ঋণাত্মক বাক্যৰ সৈতে ধনাত্মক question tag লগে; সেয়ে 'do they' শুদ্ধ।"
+        "en": "The statement is negative and uses 'do', so the tag is positive and repeats that same auxiliary verb.",
+        "as": "বাক্যটো নঞৰ্থক আৰু 'do' ক্ৰিয়াৰ, সেয়ে টেগ হয়বোধক হয় আৰু একেটা সহায়ক ক্ৰিয়াই পুনৰাবৃত্তি কৰে।"
       }
     },
     {
@@ -678,25 +678,25 @@
       "options": [
         {
           "en": "will have",
-          "as": "will have"
+          "as": "will have (ভৱিষ্যত)"
         },
         {
           "en": "would",
-          "as": "would"
-        },
-        {
-          "en": "would have",
-          "as": "would have"
+          "as": "would (অপূৰ্ণ)"
         },
         {
           "en": "had",
-          "as": "had"
+          "as": "had (প্লুপাৰফেক্ট)"
+        },
+        {
+          "en": "would have",
+          "as": "would have (শুদ্ধ)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "In the third conditional, the main clause uses 'would have' plus the past participle.",
-        "as": "third conditional ত main clause ত 'would have' আৰু past participle ব্যৱহাৰ হয়।"
+        "en": "A third conditional pairs 'had studied' in the if-clause with 'would have' plus the participle in the main clause.",
+        "as": "তৃতীয় শৰ্তমূলকত if-খণ্ডত 'had studied' আৰু মূল খণ্ডত 'would have' লগত অতীত কৃদন্তহে বহিব লাগে।"
       }
     },
     {
@@ -706,26 +706,26 @@
       },
       "options": [
         {
-          "en": "She is taller than her sister.",
-          "as": "She is taller than her sister."
+          "en": "Delhi is hotter than Guwahati.",
+          "as": "Delhi is hotter than Guwahati. (শুদ্ধ)"
         },
         {
-          "en": "She is more tall than her sister.",
-          "as": "She is more tall than her sister."
+          "en": "Delhi is more hotter than Guwahati.",
+          "as": "Delhi is more hotter than Guwahati. (অশুদ্ধ)"
         },
         {
-          "en": "She is tallest than her sister.",
-          "as": "She is tallest than her sister."
+          "en": "Delhi is hottest than Guwahati.",
+          "as": "Delhi is hottest than Guwahati. (অশুদ্ধ)"
         },
         {
-          "en": "She is taller then her sister.",
-          "as": "She is taller then her sister."
+          "en": "Delhi is hotter then Guwahati.",
+          "as": "Delhi is hotter then Guwahati. (অশুদ্ধ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The comparative form is 'taller', and comparison uses 'than', not 'then' or 'more tall'.",
-        "as": "তুলনামূলক ৰূপ 'taller' আৰু তুলনাত 'than' ব্যৱহাৰ হয়, 'then' বা 'more tall' নহয়।"
+        "en": "'Tall' takes -er for the comparative and 'than' for the comparison, so 'hotter than' is the correct pattern.",
+        "as": "'tall' ৰ দৰে একাক্ষৰ শব্দত -er যোগ হয় আৰু তুলনাত 'than' বহে, সেয়ে 'hotter than'হে শুদ্ধ আৰ্হি হয়।"
       }
     }
   ]

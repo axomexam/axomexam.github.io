@@ -1,0 +1,277 @@
+{
+ "batch": 393,
+ "file": "data/mock-test/english/vocabulary/set-10.json",
+ "subject": "English Vocabulary (Set 10)",
+ "checked_on": "2026-12-17",
+ "mode": "deep check, always on",
+ "articles": 9,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "mourn",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Lament is an article about the literary genre, not a definition of the verb"
+  },
+  {
+   "q": 1,
+   "answer": "Temporary",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'transient temporary': no article"
+  },
+  {
+   "q": 2,
+   "answer": "rude",
+   "source": "https://en.wikipedia.org/wiki/Politeness",
+   "quote": "Practical application of good manners or etiquette so as not to offend others",
+   "verdict": "confirmed",
+   "note": "politeness is the application of good manners, so rude is its opposite"
+  },
+  {
+   "q": 3,
+   "answer": "Arrogant",
+   "source": "https://en.wikipedia.org/wiki/Humility",
+   "quote": "Quality of being humble",
+   "verdict": "confirmed",
+   "note": "humility is the quality of being humble, so arrogant is its opposite"
+  },
+  {
+   "q": 4,
+   "answer": "Theist",
+   "source": "https://en.wikipedia.org/wiki/Theism",
+   "quote": "Belief in God or gods",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q4 asks for"
+  },
+  {
+   "q": 5,
+   "answer": "Hangar",
+   "source": "https://en.wikipedia.org/wiki/Hangar",
+   "quote": "Closed structure to hold aircraft or spacecraft in protective storage",
+   "verdict": "confirmed",
+   "note": "the short description names the protected storage of aircraft"
+  },
+  {
+   "q": 6,
+   "answer": "To discuss private matters openly",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "wsearch 'wash dirty linen in public' returns only quotations of the phrase inside other articles, with no definition"
+  },
+  {
+   "q": 7,
+   "answer": "To be in trouble",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "wsearch 'in hot water' returns hot water bottle and water heating"
+  },
+  {
+   "q": 8,
+   "answer": "definitely",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 9,
+   "answer": "rhythm",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 10,
+   "answer": "To find by chance",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "phrasal verbs have no article"
+  },
+  {
+   "q": 11,
+   "answer": "To surrender or yield",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "phrasal verbs have no article"
+  },
+  {
+   "q": 12,
+   "answer": "Piece",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "piece/peace is spelling, no article"
+  },
+  {
+   "q": 13,
+   "answer": "lose",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "lose/loose is grammar, no article"
+  },
+  {
+   "q": 14,
+   "answer": "Pack",
+   "source": "https://en.wikipedia.org/wiki/Pack_(canine)",
+   "quote": "Social group of conspecific canids",
+   "verdict": "confirmed",
+   "note": "wolves are canids, and the pack is their social group"
+  },
+  {
+   "q": 15,
+   "answer": "Development",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'develop development': no article"
+  },
+  {
+   "q": 16,
+   "answer": "In reality or practice",
+   "source": "https://en.wikipedia.org/wiki/De_facto_and_de_jure",
+   "quote": "Latin expressions meaning 'from fact' and 'from law'",
+   "verdict": "confirmed",
+   "note": "the article gives the literal senses of both phrases, so de facto means 'from fact'"
+  },
+  {
+   "q": 17,
+   "answer": "moss",
+   "source": "https://en.wikipedia.org/wiki/A_rolling_stone_gathers_no_moss",
+   "quote": "“A rolling stone gathers no moss” is a proverb, first credited to Publilius Syrus, who in his Sententiae states, “People who are always moving, with no",
+   "verdict": "confirmed",
+   "note": "found by full-text search; the article quotes the proverb and its sense of people always moving"
+  },
+  {
+   "q": 18,
+   "answer": "Very careful",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'meticulous': no article"
+  },
+  {
+   "q": 19,
+   "answer": "Hand",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "analogies have no article"
+  },
+  {
+   "q": 20,
+   "answer": "calm",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "odd-one-out questions have no article"
+  },
+  {
+   "q": 21,
+   "answer": "Water",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Aqua is a disambiguation page"
+  },
+  {
+   "q": 22,
+   "answer": "Automated Teller Machine",
+   "source": "https://en.wikipedia.org/wiki/ATM",
+   "quote": "Device used to perform financial transactions",
+   "verdict": "confirmed",
+   "note": "the article is the device itself"
+  },
+  {
+   "q": 23,
+   "answer": "Heroic",
+   "source": "https://en.wikipedia.org/wiki/Hero",
+   "quote": "Person or character who combats adversity",
+   "verdict": "confirmed",
+   "note": "the hero is the person of heroic action, so heroic is its adjective"
+  },
+  {
+   "q": 24,
+   "answer": "of",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "afraid/of is grammar, no article"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 14,
+   "field": "stem_as",
+   "was": "নেকুৰিৰ দলক কি বোলে?",
+   "now": "কুকুৰনেচীয়া বাঘৰ বাবে ব্যৱহৃত সমষ্টিবাচক শব্দটো কি?",
+   "source": "https://en.wikipedia.org/wiki/Pack_(canine)",
+   "quote": "Social group of conspecific canids",
+   "why": "নেকুৰি means cat. The Assamese stem asked for the group of cats while the keyed answer is the pack of wolves, so the Assamese question had a different subject from the English one"
+  },
+  {
+   "q": 5,
+   "field": "stem_as",
+   "was": "বিমান ৰখা ঠাইক কি বোলে?",
+   "now": "বিমানবোৰ ৰখা ডাঙৰ ঘৰটোক কি বোলে?",
+   "source": null,
+   "quote": null,
+   "why": "the correct option's gloss was 'বিমান ৰখা ঠাই', word for word the stem"
+  },
+  {
+   "q": 20,
+   "field": "stem",
+   "was": "Which word is different: angry, furious, enraged, calm?",
+   "now": "Which of these four words is the odd one out?",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: the odd-one-out format printed the answer 'calm' in the stem"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "piece, peice and piese all glossed টুকুৰা",
+   "now": "the two misspellings marked (অশুদ্ধ বানান)",
+   "source": null,
+   "quote": null,
+   "why": "three options shared one Assamese gloss"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "lose [হেৰুওৱা] and losing [হেৰুওৱা]",
+   "now": "losing [হেৰুৱাই থকা (losing ৰূপ)]",
+   "source": null,
+   "quote": null,
+   "why": "two options shared one Assamese gloss"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "all four options repeated the English text",
+   "now": "each option carries an Assamese rendering",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "all four options repeated the English text",
+   "now": "each option marked শুদ্ধ or অশুদ্ধ বানান",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "all four options repeated the English text",
+   "now": "each option marked শুদ্ধ or অশুদ্ধ বানান",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct and the spread was already A7 B6 C6 D6. The serious find is Q14: the Assamese stem asked for the group of নেকুৰি, which means cat, while the English asked about wolves and the keyed answer is the pack. The Assamese question had a different subject from the English one, which no English-side check can see. Q5's Assamese stem repeated the correct gloss, Q12 gave piece, peice and piese the same gloss টুকুৰা, and Q13 gave lose and losing the same gloss. Q20 printed its own answer in the stem. Three option sets carried no Assamese. Twenty-three explanations were one-line tautologies and were rewritten. Sourcing is 9 of 25."
+ },
+ "blind_full": {
+  "seed": 393,
+  "answered": 25,
+  "correct": 25,
+  "note": "the first scoring run reported 23/25 because I transcribed two of my own answers to the wrong index. Re-scored by matching the option TEXT instead of an index: 25/25. From this batch the blind answers are recorded as words, so a slip cannot pass as a wrong answer or hide one"
+ }
+}

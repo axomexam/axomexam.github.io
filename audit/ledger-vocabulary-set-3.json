@@ -1,0 +1,171 @@
+{
+ "batch": 386,
+ "file": "data/mock-test/english/vocabulary/set-3.json",
+ "subject": "English Vocabulary (Set 3)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "single_source": 0,
+  "no_source_found": 18,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 24,
+  "language_fixes": 27,
+  "rebalanced": 25,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and the file carried no duplicate - the dedup sweep had already replaced Q3 and the one-word scan of batch 385 cleared the rest. The work was the explanations: twenty-four of the twenty-five were one-line tautologies of the form \"'Concise' is a synonym of 'brief'.\", so all twenty-four were written from scratch, and the three spelling items got real glosses instead of repeating the English word. Two keys were checked closely and both held: Q22 keys oculist, the older word for an eye specialist and still the standard exam answer, and Q5 keys the phrase 'about to happen' for imminent, which is a meaning rather than a single word. Keys sat at A3 B14 C6 D2 with a longest run of 3 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 7 of 25: Omnipotence, Omniscience, Mitigation, Apiary, Rural area, Aquarium and Ophthalmology. The idioms have no article at all and four of them only carry a Wiktionary pointer."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "no_source_found",
+   "detail": "brief/concise"
+  },
+  {
+   "q": 1,
+   "type": "no_source_found",
+   "detail": "accept/reject"
+  },
+  {
+   "q": 3,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 4,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  },
+  {
+   "q": 5,
+   "type": "no_source_found",
+   "detail": "Imminence has no gloss"
+  },
+  {
+   "q": 6,
+   "type": "no_source_found",
+   "detail": "innocent/guilty"
+  },
+  {
+   "q": 8,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 9,
+   "type": "no_source_found",
+   "detail": "Poetry gives only an etymology"
+  },
+  {
+   "q": 11,
+   "type": "no_source_found",
+   "detail": "permanent/temporary"
+  },
+  {
+   "q": 13,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 14,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  },
+  {
+   "q": 15,
+   "type": "no_source_found",
+   "detail": "Stubbornness article missing"
+  },
+  {
+   "q": 18,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 19,
+   "type": "no_source_found",
+   "detail": "Abolitionism is about slavery"
+  },
+  {
+   "q": 20,
+   "type": "no_source_found",
+   "detail": "Reluctance redirects to Magnetic reluctance"
+  },
+  {
+   "q": 21,
+   "type": "no_source_found",
+   "detail": "voluntary/compulsory"
+  },
+  {
+   "q": 23,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 24,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {},
+ "language": {
+  "count": 27,
+  "spelling_glosses": [
+   4,
+   14,
+   24
+  ],
+  "note": "twenty-four explanations were one-line tautologies"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=3 B=14 C=6 D=2, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 386,
+  "picked": "all 25",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "oculist": "Q22 keys oculist rather than ophthalmologist. Both name the eye specialist and oculist is the traditional exam answer, so the key stands; the explanation names the other options instead of the modern synonym",
+  "phrase_answer": "Q5's answer is the phrase 'about to happen', not a single word, so the tautology check keys on the first word 'about' - it still passes with a 108-character explanation",
+  "duplicates": "0 - the dedup sweep and the one-word scan of batch 385 already cleared this file",
+  "as_semantics": "read all 25 Assamese stems and option sets; no wrong gloss found"
+ },
+ "sources": {
+  "articles": 7,
+  "verbatim_quotes": 7,
+  "no_wikipedia_article": 18
+ },
+ "artifacts": [
+  "audit/verified-vocabulary-set-3.json",
+  "audit/ledger-vocabulary-set-3.json",
+  "audit/report-batch-386.md"
+ ]
+}

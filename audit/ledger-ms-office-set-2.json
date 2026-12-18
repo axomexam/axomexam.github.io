@@ -1,0 +1,131 @@
+{
+ "batch": 365,
+ "file": "data/mock-test/computer/ms-office/set-2.json",
+ "subject": "MS Office (Set 2)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "single_source": 0,
+  "no_source_found": 7,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 25,
+  "language_fixes": 14,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Cleanest file of the ms-office sub-bank so far: no wrong key, no unsourced premise, no rule-A stem, no duplicate option. Eighteen answers carry a Wikipedia quote - Control key rows for Ctrl+B, Ctrl+I, Ctrl+X, Ctrl+P and Ctrl+End; Office Open XML for .docx, .xlsx and .pptx; Spreadsheet for the column letters, the row numbers and the $ of an absolute reference; Microsoft Office for Excel as a core product; ISO 216 for A4; Status bar; Animation; Function key for Alt+F4; Ribbon for the tabs; Column (typography) for the newspaper layout. Seven answers rest on product facts no article carries: the Slide pane, Ctrl+M, the Table command on the Insert tab, Slide Master view, the formula bar, the Spacebar advance and the Word style. Each was searched with the full-text API and recorded as no_wikipedia_article. The only trap was self-inflicted: the first draft of the A4 option used Assamese digits, which the gate caught and was corrected to ASCII."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "no_source_found",
+   "detail": "Slide pane - no article"
+  },
+  {
+   "q": 3,
+   "type": "no_source_found",
+   "detail": "Ctrl+M new slide - no article, no M row in the Control key table"
+  },
+  {
+   "q": 5,
+   "type": "no_source_found",
+   "detail": "Table command on the Insert tab - no article"
+  },
+  {
+   "q": 6,
+   "type": "no_source_found",
+   "detail": "Slide Master view - no article"
+  },
+  {
+   "q": 7,
+   "type": "no_source_found",
+   "detail": "formula bar - no article"
+  },
+  {
+   "q": 9,
+   "type": "no_source_found",
+   "detail": "Spacebar advance - no article"
+  },
+  {
+   "q": 11,
+   "type": "no_source_found",
+   "detail": "Word style - no article"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   1,
+   2,
+   3,
+   5,
+   8,
+   9,
+   10,
+   12,
+   13,
+   14,
+   15,
+   17,
+   19,
+   22
+  ],
+  "digit_fix": [
+   13
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 365,
+  "picked": [
+   4,
+   9,
+   21,
+   22,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 12,
+  "verbatim_quotes": 18,
+  "no_wikipedia_article": 7
+ },
+ "artifacts": [
+  "audit/verified-ms-office-set-2.json",
+  "audit/ledger-ms-office-set-2.json",
+  "audit/report-batch-365.md"
+ ]
+}

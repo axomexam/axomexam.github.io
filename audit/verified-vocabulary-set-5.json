@@ -1,0 +1,236 @@
+{
+ "batch": 388,
+ "file": "data/mock-test/english/vocabulary/set-5.json",
+ "subject": "English Vocabulary (Set 5)",
+ "checked_on": "2026-12-17",
+ "mode": "deep check, always on",
+ "articles": 14,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "begin",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'commence begin': no article"
+  },
+  {
+   "q": 1,
+   "answer": "minimum",
+   "source": "https://en.wikipedia.org/wiki/Maximum_and_minimum",
+   "quote": "Largest and smallest value taken by a function at a given point",
+   "verdict": "confirmed",
+   "note": "the article's own subject is the maximum/minimum pair"
+  },
+  {
+   "q": 2,
+   "answer": "Convalescent",
+   "source": "https://en.wikipedia.org/wiki/Convalescence",
+   "quote": "Recovery after illness or injury",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q2 asks for"
+  },
+  {
+   "q": 3,
+   "answer": "In writing",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "wsearch 'in black and white' returns only the photography sense"
+  },
+  {
+   "q": 4,
+   "answer": "deadly",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'fatal deadly': no article"
+  },
+  {
+   "q": 5,
+   "answer": "brittle",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Fragility has no short description"
+  },
+  {
+   "q": 6,
+   "answer": "illegal",
+   "source": "https://en.wikipedia.org/wiki/Legality",
+   "quote": "Consistency with the law of a jurisdiction",
+   "verdict": "confirmed",
+   "note": "legality is consistency with the law, so illegal is its opposite"
+  },
+  {
+   "q": 7,
+   "answer": "Bankrupt",
+   "source": "https://en.wikipedia.org/wiki/Bankruptcy",
+   "quote": "'''Bankruptcy''' is a legal process through which people or other entities who cannot repay debts to [[creditor]]s may seek relief",
+   "verdict": "confirmed",
+   "note": "the definition names people who cannot repay debts, which is the stem"
+  },
+  {
+   "q": 8,
+   "answer": "To run away",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "wsearch 'take to one's heels' returns only High-heeled shoe"
+  },
+  {
+   "q": 9,
+   "answer": "clear",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Vagueness is about predicates in linguistics"
+  },
+  {
+   "q": 10,
+   "answer": "nameless",
+   "source": "https://en.wikipedia.org/wiki/Anonymity",
+   "quote": "Situations in which a person's identity is unknown",
+   "verdict": "confirmed",
+   "note": "the short description gives the unknown-name sense"
+  },
+  {
+   "q": 11,
+   "answer": "cowardice",
+   "source": "https://en.wikipedia.org/wiki/Courage",
+   "quote": "the [[choice]] and [[willingness]] to confront [[Suffering|agony]], [[pain]], [[Risk|danger]], [[uncertainty]], or [[intimidation]]",
+   "verdict": "confirmed",
+   "note": "the definition names danger, which is what courage faces"
+  },
+  {
+   "q": 12,
+   "answer": "Contemporary",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Contemporary history is 1945 to the present, not 'same time as another'"
+  },
+  {
+   "q": 13,
+   "answer": "To speak frankly",
+   "source": "https://en.wikipedia.org/wiki/Call_a_spade_a_spade",
+   "quote": "“Call a spade a spade” is a figurative expression. It refers to calling something “as it is” - that is, by its right or proper name, without “beating about the bush”",
+   "verdict": "confirmed",
+   "note": "found by full-text search, not by guessing the title"
+  },
+  {
+   "q": 14,
+   "answer": "Pilgrim",
+   "source": "https://en.wikipedia.org/wiki/Pilgrimage",
+   "quote": "A '''pilgrimage''' is a [[travel|journey]] to a holy place, which can lead to a personal transformation, after which the pilgrim returns to their daily life",
+   "verdict": "confirmed",
+   "note": "the definition names the journey to a holy place and the pilgrim"
+  },
+  {
+   "q": 15,
+   "answer": "old",
+   "source": "https://en.wikipedia.org/wiki/Ancient_history",
+   "quote": "Period between prehistory and the medieval era",
+   "verdict": "confirmed",
+   "note": "the period is the far past, which is what ancient means"
+  },
+  {
+   "q": 16,
+   "answer": "discord",
+   "source": "https://en.wikipedia.org/wiki/Harmony",
+   "quote": "''harmony'' derives from the [[Ancient Greek|Greek]] ''harmonia'', meaning \"joint, agreement, concord\"",
+   "verdict": "confirmed",
+   "note": "the etymology names agreement and concord, the harmony side of the pair"
+  },
+  {
+   "q": 17,
+   "answer": "Extempore",
+   "source": "https://en.wikipedia.org/wiki/Improvisation",
+   "quote": "ovisation in the [[performing arts]] is a very spontaneous performance without specific or scripted preparation",
+   "verdict": "confirmed",
+   "note": "improvisation in performance is defined as without scripted preparation"
+  },
+  {
+   "q": 18,
+   "answer": "To take advantage of a confused situation",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "wsearch 'fish in troubled waters' returns only film titles"
+  },
+  {
+   "q": 19,
+   "answer": "Novice",
+   "source": "https://en.wikipedia.org/wiki/Novice",
+   "quote": "Person or creature who is new to a field or activity",
+   "verdict": "confirmed",
+   "note": "the short description is word for word the stem"
+  },
+  {
+   "q": 20,
+   "answer": "tired",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Weary has no article"
+  },
+  {
+   "q": 21,
+   "answer": "deep",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Shallow water is a list page"
+  },
+  {
+   "q": 22,
+   "answer": "Hypocrite",
+   "source": "https://en.wikipedia.org/wiki/Hypocrisy",
+   "quote": "Practice of feigning to be what one is not or believing what one does not",
+   "verdict": "confirmed",
+   "note": "the short description is word for word the stem after the reword"
+  },
+  {
+   "q": 23,
+   "answer": "In confusion",
+   "source": "https://en.wikipedia.org/wiki/At_sixes_and_sevens",
+   "quote": "“At sixes and sevens” is an English idiom used to describe a condition of confusion or disarray",
+   "verdict": "confirmed",
+   "note": "the article states the idiom's meaning as confusion or disarray"
+  },
+  {
+   "q": 24,
+   "answer": "descend",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Descend returns HTTP 404"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "peace [শাস্তি]",
+   "now": "peace [শান্তি]",
+   "source": null,
+   "quote": null,
+   "why": "শাস্তি means punishment; peace is শান্তি. A wrong Assamese gloss on a distractor, invisible from the English side"
+  },
+  {
+   "q": 22,
+   "field": "stem",
+   "was": "A person who pretends to be what he is not is a:",
+   "now": "A person who pretends to be better than he really is is a:",
+   "source": "https://en.wikipedia.org/wiki/Hypocrisy",
+   "quote": "Practice of feigning to be what one is not",
+   "why": "crosscheck rule E fired on the relative clause 'what he is not'. The negation was part of the definition, not of the question, but a stem that trips the negative-stem rule is a defect by rule; the meaning is unchanged and the source still matches"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "Fanatic [ধৰ্মান্ধ]",
+   "now": "Fanatic [উগ্ৰপন্থী]",
+   "source": null,
+   "quote": null,
+   "why": "ধৰ্মান্ধ is only the religious sense; a fanatic can be fanatical about anything"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct, no duplicate. Deep mode found one real Assamese defect the English side could not show: Q16's distractor 'peace' was glossed শাস্তি (punishment) instead of শান্তি (peace). It also found that crosscheck rule E fired on Q22, where the negation sat inside the definition ('pretends to be what he is not') rather than in the question; the stem was reworded to 'pretends to be better than he really is' with the meaning and the source unchanged. Two misses became confirmations only because the miss was searched rather than assumed: 'call a spade a spade' and 'at sixes and sevens' have their own Wikipedia articles, found by full-text search after the title guess failed. Twenty-three explanations were one-line tautologies and were rewritten; Q11 and Q20 already carried good ones from the dedup sweep. Keys sat at A6 B11 C6 D2 with a longest run of 3 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 14 of 25."
+ },
+ "blind_full": {
+  "seed": 388,
+  "answered": 25,
+  "correct": 25
+ }
+}

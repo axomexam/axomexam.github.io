@@ -1,0 +1,308 @@
+{
+ "batch": 408,
+ "file": "data/mock-test/math/arithmetic/set-5.json",
+ "subject": "Arithmetic (Set 5, partnership, mixtures, mensuration, clocks, calendar)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 5,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Rs. 1000",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Partnership defines a business form but not the capital ratio rule"
+  },
+  {
+   "q": 1,
+   "answer": "Rs. 2000",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence divides profit in a given ratio"
+  },
+  {
+   "q": 2,
+   "answer": "Rs. 1050",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence uses capital-months"
+  },
+  {
+   "q": 3,
+   "answer": "3 : 2",
+   "source": "https://en.wikipedia.org/wiki/Alligation",
+   "quote": "Alligation is an old-fashioned and practical method of solving arithmetic problems related to mixtures of ingredients",
+   "verdict": "confirmed",
+   "note": "the rule compares each ingredient price with the mean price of the mixture"
+  },
+  {
+   "q": 4,
+   "answer": "80 litres",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves this replacement problem"
+  },
+  {
+   "q": 5,
+   "answer": "144 cm²",
+   "source": "https://en.wikipedia.org/wiki/Area",
+   "quote": "Size of a two-dimensional surface",
+   "verdict": "confirmed",
+   "note": "area is the size of a two-dimensional surface"
+  },
+  {
+   "q": 6,
+   "answer": "96 cm²",
+   "source": "https://en.wikipedia.org/wiki/Area",
+   "quote": "Size of a two-dimensional surface",
+   "verdict": "confirmed",
+   "note": "the same definition, applied to a rectangle"
+  },
+  {
+   "q": 7,
+   "answer": "44 cm",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the circumference formula"
+  },
+  {
+   "q": 8,
+   "answer": "154 cm²",
+   "source": "https://en.wikipedia.org/wiki/Area",
+   "quote": "Size of a two-dimensional surface",
+   "verdict": "confirmed",
+   "note": "the same definition, applied to a circle"
+  },
+  {
+   "q": 9,
+   "answer": "216 cm³",
+   "source": "https://en.wikipedia.org/wiki/Volume",
+   "quote": "Quantity of a three-dimensional space",
+   "verdict": "confirmed",
+   "note": "volume is the quantity of three-dimensional space"
+  },
+  {
+   "q": 10,
+   "answer": "400 cm³",
+   "source": "https://en.wikipedia.org/wiki/Volume",
+   "quote": "Quantity of a three-dimensional space",
+   "verdict": "confirmed",
+   "note": "the same definition, applied to a cuboid"
+  },
+  {
+   "q": 11,
+   "answer": "40 cm²",
+   "source": "https://en.wikipedia.org/wiki/Area",
+   "quote": "Size of a two-dimensional surface",
+   "verdict": "confirmed",
+   "note": "the same definition, applied to a triangle"
+  },
+  {
+   "q": 12,
+   "answer": "150 cm²",
+   "source": "https://en.wikipedia.org/wiki/Area",
+   "quote": "Size of a two-dimensional surface",
+   "verdict": "confirmed",
+   "note": "surface area applies the same idea to the six faces"
+  },
+  {
+   "q": 13,
+   "answer": "11 times",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states that the hands coincide 11 times"
+  },
+  {
+   "q": 14,
+   "answer": "16 4/11 minutes past 3",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence solves for the meeting time after 3 o'clock"
+  },
+  {
+   "q": 15,
+   "answer": "90°",
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "The diagram shows the angles formed by the hands of an analog clock",
+   "verdict": "confirmed",
+   "note": "the article is about the angles the hands of a clock form"
+  },
+  {
+   "q": 16,
+   "answer": "Friday",
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "Methods to calculate the day of the week",
+   "verdict": "confirmed",
+   "note": "the weekday was computed with Python's calendar and agrees: 15 August 1947 is a Friday"
+  },
+  {
+   "q": 17,
+   "answer": "2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines odd days"
+  },
+  {
+   "q": 18,
+   "answer": "Tuesday",
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "Methods to calculate the day of the week",
+   "verdict": "confirmed",
+   "note": "computed with Python's calendar: 1 January 2001 is a Monday and 1 January 2002 a Tuesday"
+  },
+  {
+   "q": 19,
+   "answer": "Rs. 2400",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence combines three capital-month figures"
+  },
+  {
+   "q": 20,
+   "answer": "5 litres",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves this dilution problem"
+  },
+  {
+   "q": 21,
+   "answer": "8√2 cm",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the square diagonal formula"
+  },
+  {
+   "q": 22,
+   "answer": "22 times",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states the 22 right angles"
+  },
+  {
+   "q": 23,
+   "answer": "2014",
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "Methods to calculate the day of the week",
+   "verdict": "confirmed",
+   "note": "computed with Python's calendar: 2003 and 2014 both begin on Wednesday and are both ordinary years, while 2009 begins on Thursday, 2008 is a leap year and 2010 begins on Friday"
+  },
+  {
+   "q": 24,
+   "answer": "440 cm²",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the cylinder surface formula"
+  }
+ ],
+ "verification_note": "Every key was computed: 2/5 x 2500 = 1000, 5/10 x 4000 = 2000, 24000:24000 gives 1050, alligation 6:4 = 3:2, 80 litres, 144 cm2, 96 cm2, 44 cm, 154 cm2, 216 cm3, 400 cm3, 40 cm2, 150 cm2, 11 times, 90/5.5 = 16 4/11 minutes, 90 degrees, 2 odd days, 2400, 5 litres, 8 root 2, 22 times, 440 cm2. The three calendar answers were checked with Python's datetime and calendar modules: 15 August 1947 is a Friday, 1 January 2002 is a Tuesday, and the calendars of 2003 and 2014 match while 2009, 2008 and 2010 do not.",
+ "corrected": [
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Rs. 2000 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 3 : 2 unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 144 cm2 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "unchanged, stays on A"
+  },
+  {
+   "q": 12,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 150 cm2 unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "unchanged, stays on C"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Tuesday unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5 litres unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 22 times unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 440 cm2 unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Partnership, mixtures, mensuration, clocks and calendar. All 25 keys are correct, the three calendar answers checked against Python's datetime and calendar modules rather than memory. No structural defect. Crosscheck C reports one hit at Q23, which is a false positive: the question asks which year has the same calendar as 2003, so a different year in the answer is the point of the question, and 2003 and 2014 both begin on Wednesday and are both ordinary years. All 25 explanations were rewritten. The spread was A15 B8 C2 D0 with a run of 7, so eleven moves gave A7 B6 C6 D6 with a run of 1."
+ },
+ "blind_full": {
+  "seed": 408,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

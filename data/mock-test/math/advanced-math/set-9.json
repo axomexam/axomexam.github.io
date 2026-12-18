@@ -9,15 +9,27 @@
         "as": "sin²θ + cos²θ ৰ মান কি?"
       },
       "options": [
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "2", "as": "2" },
-        { "en": "sin 2θ", "as": "sin 2θ" }
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "sin 2θ",
+          "as": "sin 2θ (দুগুণ কোণৰ চাইন)"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "By the fundamental identity, sin²θ + cos²θ = 1.",
-        "as": "মৌলিক অভেদ অনুসৰি sin²θ + cos²θ = 1।"
+        "en": "This is the Pythagorean identity, which holds for every angle: sin²θ + cos²θ = 1, while sin 2θ is a different quantity altogether.",
+        "as": "এইটো পাইথাগৰাছৰ অভেদ, যি প্ৰতিটো কোণৰ বাবে সত্য: sin²θ + cos²θ = 1 হয়; আনহাতে sin 2θ সম্পূৰ্ণ বেলেগ ৰাশি বুলি জানিব।"
       }
     },
     {
@@ -26,15 +38,27 @@
         "as": "sin 30° ৰ মান কি?"
       },
       "options": [
-        { "en": "1/2", "as": "1/2" },
-        { "en": "√3/2", "as": "√3/2" },
-        { "en": "1/√2", "as": "1/√2" },
-        { "en": "1", "as": "1" }
+        {
+          "en": "√3/2",
+          "as": "√3/2"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "1/√2",
+          "as": "1/√2"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "sin 30° = 1/2.",
-        "as": "sin 30° = 1/2।"
+        "en": "In a 30-60-90 triangle the side opposite 30° is half the hypotenuse, so sin 30° = 1/2, while √3/2 belongs to 60°.",
+        "as": "30-60-90 ত্ৰিভুজত 30° ৰ সম্মুখ বাহু অতিভুজৰ আধা, সেয়ে sin 30° = 1/2 হয়; আনহাতে √3/2 হৈছে 60° ৰ মান।"
       }
     },
     {
@@ -43,15 +67,27 @@
         "as": "cos 60° ৰ মান কি?"
       },
       "options": [
-        { "en": "1/2", "as": "1/2" },
-        { "en": "√3/2", "as": "√3/2" },
-        { "en": "1/√2", "as": "1/√2" },
-        { "en": "0", "as": "0" }
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "√3/2",
+          "as": "√3/2"
+        },
+        {
+          "en": "1/√2",
+          "as": "1/√2"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "cos 60° = 1/2.",
-        "as": "cos 60° = 1/2।"
+        "en": "The cosine of 60° is the sine of its complement 30°, and both equal 1/2, while √3/2 is the value of cos 30° instead.",
+        "as": "60° ৰ কোচাইন তাৰ সম্পূৰক 30° ৰ চাইনৰ সমান, আৰু দুয়োটা 1/2 হয়; আনহাতে √3/2 হৈছে cos 30° ৰ মান, যি 0.866 হয়।"
       }
     },
     {
@@ -60,15 +96,27 @@
         "as": "tan 45° ৰ মান কি?"
       },
       "options": [
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "√3", "as": "√3" },
-        { "en": "∞", "as": "∞" }
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "√3",
+          "as": "√3"
+        },
+        {
+          "en": "∞",
+          "as": "∞"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "tan 45° = 1.",
-        "as": "tan 45° = 1।"
+        "en": "At 45° the two legs of the right triangle are equal, so the tangent is opposite over adjacent, that is 1, while √3 is tan 60°.",
+        "as": "45° ত সমকোণী ত্ৰিভুজৰ দুই বাহু সমান, সেয়ে টেনজেণ্ট = সম্মুখ/সংলগ্ন = 1 হয়; আনহাতে √3 হৈছে tan 60° ৰ মান।"
       }
     },
     {
@@ -77,15 +125,27 @@
         "as": "যদি sin θ = 3/5 হয়, তেন্তে cos θ ৰ মান কি?"
       },
       "options": [
-        { "en": "4/5", "as": "4/5" },
-        { "en": "3/5", "as": "3/5" },
-        { "en": "5/3", "as": "5/3" },
-        { "en": "5/4", "as": "5/4" }
+        {
+          "en": "4/5",
+          "as": "4/5"
+        },
+        {
+          "en": "3/5",
+          "as": "3/5"
+        },
+        {
+          "en": "5/3",
+          "as": "5/3"
+        },
+        {
+          "en": "5/4",
+          "as": "5/4"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "cos θ = √(1 − sin²θ) = √(1 − 9/25) = 4/5.",
-        "as": "cos θ = √(1 − sin²θ) = √(1 − 9/25) = 4/5।"
+        "en": "Using sin²θ + cos²θ = 1, cos θ = √(1 - 9/25) = √(16/25) = 4/5, while 5/3 is the reciprocal of the sine value.",
+        "as": "sin²θ + cos²θ = 1 ব্যৱহাৰ কৰি cos θ = √(1 - 9/25) = 4/5 পোৱা যায়; আনহাতে 5/3 হৈছে চাইনৰ প্ৰতিলোম বুলি জানিব।"
       }
     },
     {
@@ -94,15 +154,27 @@
         "as": "sin 90° ৰ মান কি?"
       },
       "options": [
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "1/2", "as": "1/2" },
-        { "en": "√3/2", "as": "√3/2" }
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "√3/2",
+          "as": "√3/2"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "sin 90° = 1.",
-        "as": "sin 90° = 1।"
+        "en": "The sine reaches its peak at 90°, where the opposite side equals the hypotenuse, so sin 90° = 1 and 0 is sin 0°.",
+        "as": "90° ত চাইন সৰ্বোচ্চ হয়, য'ত সম্মুখ বাহু অতিভুজৰ সমান, সেয়ে sin 90° = 1; আনহাতে 0 হৈছে sin 0° ৰ মান।"
       }
     },
     {
@@ -111,15 +183,27 @@
         "as": "sec²θ − tan²θ ৰ মান কি?"
       },
       "options": [
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "2", "as": "2" },
-        { "en": "−1", "as": "−1" }
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "−1",
+          "as": "−1"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "By identity, sec²θ − tan²θ = 1.",
-        "as": "অভেদ অনুসৰি sec²θ − tan²θ = 1।"
+        "en": "Dividing sin²θ + cos²θ = 1 by cos²θ gives tan²θ + 1 = sec²θ, so sec²θ - tan²θ = 1 and not 0 or 2 at any angle.",
+        "as": "sin²θ + cos²θ = 1 ক cos²θ ৰে হৰণ কৰিলে tan²θ + 1 = sec²θ হয়, সেয়ে sec²θ - tan²θ = 1; 0 বা 2 কেতিয়াও নহয়।"
       }
     },
     {
@@ -128,15 +212,27 @@
         "as": "cos 0° ৰ মান কি?"
       },
       "options": [
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "1/2", "as": "1/2" },
-        { "en": "−1", "as": "−1" }
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "−1",
+          "as": "−1"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "cos 0° = 1.",
-        "as": "cos 0° = 1।"
+        "en": "At 0° the adjacent side equals the hypotenuse, so the cosine is 1, while -1 is cos 180° and 0 is cos 90°.",
+        "as": "0° ত সংলগ্ন বাহু অতিভুজৰ সমান, সেয়ে কোচাইন 1 হয়; আনহাতে -1 হৈছে cos 180° আৰু 0 হৈছে cos 90° ৰ মান।"
       }
     },
     {
@@ -145,15 +241,27 @@
         "as": "যদি tan θ = 1 হয়, তেন্তে θ ৰ মান কি?"
       },
       "options": [
-        { "en": "45°", "as": "45°" },
-        { "en": "30°", "as": "30°" },
-        { "en": "60°", "as": "60°" },
-        { "en": "90°", "as": "90°" }
+        {
+          "en": "45°",
+          "as": "45°"
+        },
+        {
+          "en": "30°",
+          "as": "30°"
+        },
+        {
+          "en": "60°",
+          "as": "60°"
+        },
+        {
+          "en": "90°",
+          "as": "90°"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "tan 45° = 1, so θ = 45°.",
-        "as": "tan 45° = 1, গতিকে θ = 45°।"
+        "en": "tan θ = 1 needs the opposite and adjacent sides equal, which happens at 45°, while at 30° the tangent is 1/√3.",
+        "as": "tan θ = 1 ৰ বাবে সম্মুখ আৰু সংলগ্ন বাহু সমান লাগে, যি 45° ত হয়; আনহাতে 30° ত টেনজেণ্ট 1/√3 আৰু 60° ত √3।"
       }
     },
     {
@@ -162,15 +270,27 @@
         "as": "sin(90° − θ) ৰ মান কি?"
       },
       "options": [
-        { "en": "cos θ", "as": "cos θ" },
-        { "en": "sin θ", "as": "sin θ" },
-        { "en": "−cos θ", "as": "−cos θ" },
-        { "en": "tan θ", "as": "tan θ" }
+        {
+          "en": "sin θ",
+          "as": "sin θ (চাইন θ)"
+        },
+        {
+          "en": "cos θ",
+          "as": "cos θ (কোচাইন θ)"
+        },
+        {
+          "en": "−cos θ",
+          "as": "-cos θ (ঋণাত্মক কোচাইন)"
+        },
+        {
+          "en": "tan θ",
+          "as": "tan θ (টেনজেণ্ট θ)"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "By complementary angle identity, sin(90° − θ) = cos θ.",
-        "as": "সম্পূৰক কোণৰ অভেদ অনুসৰি sin(90° − θ) = cos θ।"
+        "en": "Angles 90° - θ and θ are complementary, and the sine of one equals the cosine of the other, so sin(90° - θ) = cos θ.",
+        "as": "90° - θ আৰু θ সম্পূৰক কোণ, আৰু এটাৰ চাইন আনটোৰ কোচাইনৰ সমান, সেয়ে sin(90° - θ) = cos θ; এইটো প্ৰতিটো θ ৰ বাবে সত্য।"
       }
     },
     {
@@ -179,15 +299,27 @@
         "as": "2 sin 30° cos 30° ৰ মান কি?"
       },
       "options": [
-        { "en": "√3/2", "as": "√3/2" },
-        { "en": "1/2", "as": "1/2" },
-        { "en": "1", "as": "1" },
-        { "en": "√3", "as": "√3" }
+        {
+          "en": "√3/2",
+          "as": "√3/2"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "√3",
+          "as": "√3"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "2 sin 30° cos 30° = sin 60° = √3/2.",
-        "as": "2 sin 30° cos 30° = sin 60° = √3/2।"
+        "en": "This is the double-angle formula sin 2θ with θ = 30°, so 2 sin 30° cos 30° = sin 60° = √3/2, while 1/2 is sin 30° itself.",
+        "as": "এইটো sin 2θ সূত্ৰ, য'ত θ = 30°, সেয়ে 2 sin 30° cos 30° = sin 60° = √3/2 হয়; 1/2 হৈছে sin 30° নিজেই।"
       }
     },
     {
@@ -196,15 +328,27 @@
         "as": "যদি sin θ = cos θ হয়, তেন্তে θ ৰ মান কি?"
       },
       "options": [
-        { "en": "45°", "as": "45°" },
-        { "en": "30°", "as": "30°" },
-        { "en": "60°", "as": "60°" },
-        { "en": "0°", "as": "0°" }
+        {
+          "en": "30°",
+          "as": "30°"
+        },
+        {
+          "en": "45°",
+          "as": "45°"
+        },
+        {
+          "en": "60°",
+          "as": "60°"
+        },
+        {
+          "en": "0°",
+          "as": "0°"
+        }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "sin θ = cos θ happens at θ = 45°.",
-        "as": "sin θ = cos θ ৰ মান θ = 45° ত হয়।"
+        "en": "sin θ = cos θ gives tan θ = 1 after dividing by cos θ, and that first happens at 45°, while at 0° the sine is 0.",
+        "as": "sin θ = cos θ ৰ অৰ্থ tan θ = 1 হয়, আৰু এইটো প্ৰথমে 45° ত ঘটে; আনহাতে 0° ত চাইন 0 আৰু 30° ত দুয়োটা সমান নহয়।"
       }
     },
     {
@@ -213,15 +357,27 @@
         "as": "cosec²θ − cot²θ ৰ মান কি?"
       },
       "options": [
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "2", "as": "2" },
-        { "en": "−1", "as": "−1" }
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "2",
+          "as": "2"
+        },
+        {
+          "en": "−1",
+          "as": "−1"
+        }
       ],
       "correct": 0,
       "explanation": {
-        "en": "By identity, cosec²θ − cot²θ = 1.",
-        "as": "অভেদ অনুসৰি cosec²θ − cot²θ = 1।"
+        "en": "Dividing sin²θ + cos²θ = 1 by sin²θ gives 1 + cot²θ = cosec²θ, so cosec²θ - cot²θ = 1, the partner of the secant identity.",
+        "as": "sin²θ + cos²θ = 1 ক sin²θ ৰে হৰণ কৰিলে 1 + cot²θ = cosec²θ হয়, সেয়ে cosec²θ - cot²θ = 1 পোৱা যায়।"
       }
     },
     {
@@ -230,15 +386,27 @@
         "as": "tan 60° ৰ মান কি?"
       },
       "options": [
-        { "en": "√3", "as": "√3" },
-        { "en": "1", "as": "1" },
-        { "en": "1/√3", "as": "1/√3" },
-        { "en": "√3/2", "as": "√3/2" }
+        {
+          "en": "1/√3",
+          "as": "1/√3"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "√3",
+          "as": "√3"
+        },
+        {
+          "en": "√3/2",
+          "as": "√3/2"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "tan 60° = √3.",
-        "as": "tan 60° = √3।"
+        "en": "In a 30-60-90 triangle the side opposite 60° is √3 times the shorter leg, so tan 60° = √3, while 1/√3 is tan 30°.",
+        "as": "30-60-90 ত্ৰিভুজত 60° ৰ সম্মুখ বাহু চুটি বাহুৰ √3 গুণ, সেয়ে tan 60° = √3 হয়; আনহাতে 1/√3 tan 30° ৰ মান।"
       }
     },
     {
@@ -247,15 +415,27 @@
         "as": "cos 180° ৰ মান কি?"
       },
       "options": [
-        { "en": "−1", "as": "−1" },
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "1/2", "as": "1/2" }
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "−1",
+          "as": "−1"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "cos 180° = −1.",
-        "as": "cos 180° = −1।"
+        "en": "At 180° the angle points along the negative x-axis, where the cosine is -1, while the sine at that angle is 0.",
+        "as": "180° ত কোণটো ঋণাত্মক x-অক্ষৰ দিশে থাকে, য'ত কোচাইন -1 হয়; আনহাতে তাত চাইন 0 হয় বুলি মনত ৰাখিব লাগে।"
       }
     },
     {
@@ -264,15 +444,27 @@
         "as": "যদি cos θ = 1/2 হয়, তেন্তে θ ৰ মান কি?"
       },
       "options": [
-        { "en": "60°", "as": "60°" },
-        { "en": "30°", "as": "30°" },
-        { "en": "45°", "as": "45°" },
-        { "en": "90°", "as": "90°" }
+        {
+          "en": "45°",
+          "as": "45°"
+        },
+        {
+          "en": "30°",
+          "as": "30°"
+        },
+        {
+          "en": "60°",
+          "as": "60°"
+        },
+        {
+          "en": "90°",
+          "as": "90°"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "cos 60° = 1/2, so θ = 60°.",
-        "as": "cos 60° = 1/2, গতিকে θ = 60°।"
+        "en": "The cosine is 1/2 at 60°, since cos 60° = sin 30° = 1/2, while cos 30° = √3/2 would not give 1/2 at all.",
+        "as": "60° ত কোচাইন 1/2 হয়, কাৰণ cos 60° = sin 30° = 1/2; আনহাতে cos 30° = √3/2 ল'লে 1/2 নহয় বুলি জানিব লাগে।"
       }
     },
     {
@@ -281,15 +473,27 @@
         "as": "sin 45° ৰ মান কি?"
       },
       "options": [
-        { "en": "1/√2", "as": "1/√2" },
-        { "en": "1/2", "as": "1/2" },
-        { "en": "√3/2", "as": "√3/2" },
-        { "en": "1", "as": "1" }
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "√3/2",
+          "as": "√3/2"
+        },
+        {
+          "en": "1/√2",
+          "as": "1/√2"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "sin 45° = 1/√2.",
-        "as": "sin 45° = 1/√2।"
+        "en": "In a 45-45-90 triangle the legs are equal, so sin 45° = 1/√2, about 0.707, while √3/2 is about 0.866 and belongs to 60°.",
+        "as": "45-45-90 ত্ৰিভুজত বাহু দুটা সমান, সেয়ে sin 45° = 1/√2 ≈ 0.707 হয়; আনহাতে √3/2 ≈ 0.866, যি 60° ৰ মানহে।"
       }
     },
     {
@@ -298,15 +502,27 @@
         "as": "1 − cos²θ ৰ মান কি?"
       },
       "options": [
-        { "en": "sin²θ", "as": "sin²θ" },
-        { "en": "cos²θ", "as": "cos²θ" },
-        { "en": "tan²θ", "as": "tan²θ" },
-        { "en": "1", "as": "1" }
+        {
+          "en": "tan²θ",
+          "as": "tan²θ (টেনজেণ্টৰ বৰ্গ)"
+        },
+        {
+          "en": "cos²θ",
+          "as": "cos²θ (কোচাইনৰ বৰ্গ)"
+        },
+        {
+          "en": "sin²θ",
+          "as": "sin²θ (চাইনৰ বৰ্গ)"
+        },
+        {
+          "en": "1",
+          "as": "1 (এক)"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "1 − cos²θ = sin²θ.",
-        "as": "1 − cos²θ = sin²θ।"
+        "en": "Rearranging the Pythagorean identity sin²θ + cos²θ = 1 gives 1 - cos²θ = sin²θ, while tan²θ comes from dividing by cos²θ.",
+        "as": "পাইথাগৰাছৰ অভেদ sin²θ + cos²θ = 1 ৰ পৰা 1 - cos²θ = sin²θ পোৱা যায়; tan²θ হৰণ কৰিলেহে আহে বুলি জানিব।"
       }
     },
     {
@@ -315,15 +531,27 @@
         "as": "sin θ ৰ সৰ্বোচ্চ মান কি?"
       },
       "options": [
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "−1", "as": "−1" },
-        { "en": "∞", "as": "∞" }
+        {
+          "en": "∞",
+          "as": "∞"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "−1",
+          "as": "−1"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "sin θ always lies between −1 and 1, so the maximum is 1.",
-        "as": "sin θ সদায় −1 আৰু 1 ৰ মাজত থাকে, গতিকে সৰ্বোচ্চ মান 1।"
+        "en": "The sine of any angle lies between -1 and 1, so its maximum is 1 and its minimum -1, while ∞ is never a sine value.",
+        "as": "যিকোনো কোণৰ চাইন -1 ৰ পৰা 1 ৰ ভিতৰত থাকে, সেয়ে সৰ্বোচ্চ 1 আৰু সৰ্বনিম্ন -1 হয়; ∞ কেতিয়াও চাইনৰ মান নহয়।"
       }
     },
     {
@@ -332,15 +560,27 @@
         "as": "sin 2θ ৰ সূত্ৰ কি?"
       },
       "options": [
-        { "en": "2 sin θ cos θ", "as": "2 sin θ cos θ" },
-        { "en": "sin²θ − cos²θ", "as": "sin²θ − cos²θ" },
-        { "en": "sin θ + cos θ", "as": "sin θ + cos θ" },
-        { "en": "2 sin θ", "as": "2 sin θ" }
+        {
+          "en": "sin θ + cos θ",
+          "as": "sin θ + cos θ (যোগফল)"
+        },
+        {
+          "en": "sin²θ − cos²θ",
+          "as": "sin²θ - cos²θ (বৰ্গৰ পাৰ্থক্য)"
+        },
+        {
+          "en": "2 sin θ cos θ",
+          "as": "2 sin θ cos θ (দুগুণ কোণৰ সূত্ৰ)"
+        },
+        {
+          "en": "2 sin θ",
+          "as": "2 sin θ (কেৱল দুগুণ চাইন)"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "sin 2θ = 2 sin θ cos θ.",
-        "as": "sin 2θ = 2 sin θ cos θ।"
+        "en": "The double-angle formula for sine is sin 2θ = 2 sin θ cos θ, while sin²θ - cos²θ is the formula for cos 2θ instead.",
+        "as": "চাইনৰ দুগুণ কোণৰ সূত্ৰ sin 2θ = 2 sin θ cos θ হয়; আনহাতে sin²θ - cos²θ হৈছে cos 2θ ৰ সূত্ৰ বুলি জানিব।"
       }
     },
     {
@@ -349,15 +589,27 @@
         "as": "cos 90° ৰ মান কি?"
       },
       "options": [
-        { "en": "0", "as": "0" },
-        { "en": "1", "as": "1" },
-        { "en": "1/2", "as": "1/2" },
-        { "en": "−1", "as": "−1" }
+        {
+          "en": "−1",
+          "as": "−1"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "cos 90° = 0.",
-        "as": "cos 90° = 0।"
+        "en": "At 90° the adjacent side shrinks to zero, so cos 90° = 0, while 1 is cos 0° and -1 is the value at 180°.",
+        "as": "90° ত সংলগ্ন বাহু শূন্যলৈ সৰি যায়, সেয়ে cos 90° = 0 হয়; আনহাতে 1 হৈছে cos 0° আৰু -1 হৈছে cos 180°।"
       }
     },
     {
@@ -366,15 +618,27 @@
         "as": "যদি θ = 30° হয়, তেন্তে sin 2θ ৰ মান কি?"
       },
       "options": [
-        { "en": "√3/2", "as": "√3/2" },
-        { "en": "1/2", "as": "1/2" },
-        { "en": "1", "as": "1" },
-        { "en": "1/√2", "as": "1/√2" }
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "√3/2",
+          "as": "√3/2"
+        },
+        {
+          "en": "1/√2",
+          "as": "1/√2"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "sin 2θ = sin 60° = √3/2.",
-        "as": "sin 2θ = sin 60° = √3/2।"
+        "en": "sin 2θ with θ = 30° is sin 60°, and sin 60° = √3/2, while 1/2 would be sin 30° itself and 1 is sin 90°.",
+        "as": "θ = 30° লৈ sin 2θ = sin 60° = √3/2 হয়; আনহাতে 1/2 হৈছে sin 30° নিজেই আৰু 1 হৈছে sin 90° ৰ মানহে বুলি জানিব।"
       }
     },
     {
@@ -383,15 +647,27 @@
         "as": "sec 0° ৰ মান কি?"
       },
       "options": [
-        { "en": "1", "as": "1" },
-        { "en": "0", "as": "0" },
-        { "en": "∞", "as": "∞" },
-        { "en": "−1", "as": "−1" }
+        {
+          "en": "−1",
+          "as": "−1"
+        },
+        {
+          "en": "0",
+          "as": "0"
+        },
+        {
+          "en": "∞",
+          "as": "∞"
+        },
+        {
+          "en": "1",
+          "as": "1"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "sec 0° = 1/cos 0° = 1.",
-        "as": "sec 0° = 1/cos 0° = 1।"
+        "en": "sec 0° = 1/cos 0° = 1/1 = 1, while ∞ would need cos 0° to be zero, which it is not, and -1 is sec 180°.",
+        "as": "sec 0° = 1/cos 0° = 1/1 = 1 হয়; ∞ হ'বলৈ cos 0° শূন্য লাগে, যি নহয়; আনহাতে -1 হৈছে sec 180° ৰ মানহে বুলি জানিব।"
       }
     },
     {
@@ -400,15 +676,27 @@
         "as": "সমকোণী ত্ৰিভুজত tan θ ৰ মান কি?"
       },
       "options": [
-        { "en": "Opposite / Adjacent", "as": "সম্মুখ বাহু / সংলগ্ন বাহু" },
-        { "en": "Adjacent / Hypotenuse", "as": "সংলগ্ন বাহু / অতিভুজ" },
-        { "en": "Opposite / Hypotenuse", "as": "সম্মুখ বাহু / অতিভুজ" },
-        { "en": "Hypotenuse / Opposite", "as": "অতিভুজ / সম্মুখ বাহু" }
+        {
+          "en": "Opposite / Hypotenuse",
+          "as": "সম্মুখ বাহু / অতিভুজ"
+        },
+        {
+          "en": "Adjacent / Hypotenuse",
+          "as": "সংলগ্ন বাহু / অতিভুজ"
+        },
+        {
+          "en": "Opposite / Adjacent",
+          "as": "সম্মুখ বাহু / সংলগ্ন বাহু"
+        },
+        {
+          "en": "Hypotenuse / Opposite",
+          "as": "অতিভুজ / সম্মুখ বাহু"
+        }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "tan θ = opposite side / adjacent side.",
-        "as": "tan θ = সম্মুখ বাহু / সংলগ্ন বাহু।"
+        "en": "In a right triangle tan θ = opposite/adjacent, while adjacent/hypotenuse is cos θ and opposite/hypotenuse is sin θ.",
+        "as": "সমকোণী ত্ৰিভুজত tan θ = সম্মুখ/সংলগ্ন হয়; আনহাতে সংলগ্ন/অতিভুজ হৈছে cos θ আৰু সম্মুখ/অতিভুজ sin θ হয়।"
       }
     },
     {
@@ -417,15 +705,27 @@
         "as": "sin 120° ৰ মান কি?"
       },
       "options": [
-        { "en": "√3/2", "as": "√3/2" },
-        { "en": "1/2", "as": "1/2" },
-        { "en": "−√3/2", "as": "−√3/2" },
-        { "en": "1", "as": "1" }
+        {
+          "en": "1",
+          "as": "1"
+        },
+        {
+          "en": "1/2",
+          "as": "1/2"
+        },
+        {
+          "en": "−√3/2",
+          "as": "−√3/2"
+        },
+        {
+          "en": "√3/2",
+          "as": "√3/2"
+        }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "sin 120° = sin 60° = √3/2.",
-        "as": "sin 120° = sin 60° = √3/2।"
+        "en": "sin 120° = sin(180° - 60°) = sin 60° = √3/2, and it stays positive because 120° lies in the second quadrant.",
+        "as": "sin 120° = sin(180° - 60°) = sin 60° = √3/2 হয়; 120° দ্বিতীয় চতুৰ্থাংশত হোৱাত মান ধনাত্মক থাকে বুলি জানিব।"
       }
     }
   ]

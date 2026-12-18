@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Studying daily does not by itself prove success, so the conclusion does not necessarily follow.",
-        "as": "দৈনিক পঢ়িলেই সফলতা প্ৰমাণ নহয়, সেয়ে সিদ্ধান্ত অৱশ্যে অনুসৰণ নকৰে।"
+        "en": "The first statement runs from success to daily study, but Ravi's daily study only reverses that arrow, so success does not necessarily follow from it.",
+        "as": "প্ৰথম বাক্যই সফলতাৰ পৰা দৈনিক অধ্যয়নলৈ যায়, কিন্তু ৰবিৰ অধ্যয়নে কেৱল সেই কাঁড় ওলোটা কৰে, সেয়ে সফলতা তেওঁৰ পৰা অৱশ্যে অনুসৰণ নহয়।"
       }
     },
     {
@@ -39,12 +39,12 @@
       },
       "options": [
         {
-          "en": "Plastic bags contribute to pollution",
-          "as": "প্লাষ্টিক বেগে প্ৰদূষণত অৰিহণা দিয়ে"
-        },
-        {
           "en": "Plastic bags are made of metal",
           "as": "প্লাষ্টিক বেগ ধাতুৰ"
+        },
+        {
+          "en": "Plastic bags contribute to pollution",
+          "as": "প্লাষ্টিক বেগে প্ৰদূষণত অৰিহণা দিয়ে"
         },
         {
           "en": "Cloth bags cause more pollution",
@@ -55,10 +55,10 @@
           "as": "প্ৰদূষণ কমাব নোৱাৰি"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The argument assumes that plastic bags are a cause of pollution.",
-        "as": "যুক্তিটোৱে ধৰি লয় যে প্লাষ্টিক বেগ প্ৰদূষণৰ এটা কাৰণ।"
+        "en": "A ban only reduces pollution if plastic bags contribute to pollution, so that unstated link is the premise the argument quietly needs.",
+        "as": "প্লাষ্টিক বেগ প্ৰদূষণত অৰিহণা যোগালেহে নিষেধাজ্ঞাই প্ৰদূষণ কমাব, সেয়ে সেই সম্পৰ্কটোৱেই যুক্তিৰ অস্পষ্ট পূৰ্বধাৰণা।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The most appropriate action is to stop the source of pollution and start cleaning the river.",
-        "as": "সবাতোকৈ উপযুক্ত পদক্ষেপ হ'ল প্ৰদূষণৰ উৎস বন্ধ কৰি নদী চাফা আৰম্ভ কৰা।"
+        "en": "Pollution at the source must end before cleaning can help, so the sensible course is to stop untreated waste and start cleaning the river.",
+        "as": "উৎসৰ প্ৰদূষণ বন্ধ নহ'লে চাফাইকৰণে সহায় নকৰে, সেয়ে উপযুক্ত পদক্ষেপ হ'ল অনিয়ন্ত্ৰিত আৱৰ্জনা বন্ধ কৰি নদী চাফা কৰা।"
       }
     },
     {
@@ -97,12 +97,12 @@
       },
       "options": [
         {
-          "en": "Waterlogging and rise in river level",
-          "as": "জলাৱদ্ধতা আৰু নদীৰ স্তৰ বৃদ্ধি"
-        },
-        {
           "en": "Drought in the same week",
           "as": "একে সপ্তাহতে খৰাং"
+        },
+        {
+          "en": "Waterlogging and rise in river level",
+          "as": "জলাৱদ্ধতা আৰু নদীৰ স্তৰ বৃদ্ধি"
         },
         {
           "en": "Fall in river water instantly to zero",
@@ -113,10 +113,10 @@
           "as": "ডাৱৰ চিৰদিন বন্ধ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Heavy rain for three days is most likely to cause waterlogging and a rise in river level.",
-        "as": "তিনিদিন ধৰি প্ৰচণ্ড বৰষুণত জলাৱদ্ধতা আৰু নদীৰ স্তৰ বৃদ্ধি হোৱাৰ সম্ভাৱনা বেছি।"
+        "en": "Three days of heavy rain adds water faster than drains and channels carry it away, so waterlogging and rise in river level are the likely effects.",
+        "as": "তিনিদিনৰ প্ৰচণ্ড বৰষুণে নলা আৰু নিজৰাৰে নিয়াৰ লগতকৈ বেগেৰে পানী যোগ কৰে, সেয়ে জলাৱদ্ধতা আৰু নদীৰ স্তৰ বৃদ্ধি সম্ভাৱ্য পৰিণতি।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A claim that a medicine cures all diseases is too absolute and lacks evidence.",
-        "as": "এটা ঔষধে সকলো ৰোগ নিৰাময় কৰে বুলি দাবী অতি চৰম আৰু প্ৰমাণহীন।"
+        "en": "No single medicine treats every disease, and the claim offers no trial data, so it is too absolute without evidence to be credible.",
+        "as": "কোনো এটা ঔষধে সকলো ৰোগ নিৰাময় নকৰে, আৰু দাবীত কোনো পৰীক্ষাৰ তথ্য নাই, সেয়ে ই প্ৰমাণহীনভাৱে অতি চৰম।"
       }
     },
     {
@@ -155,12 +155,12 @@
       },
       "options": [
         {
-          "en": "Some teachers are educated",
-          "as": "কিছুমান শিক্ষক শিক্ষিত"
-        },
-        {
           "en": "All teachers are writers",
           "as": "সকলো শিক্ষক লেখক"
+        },
+        {
+          "en": "Some teachers are educated",
+          "as": "কিছুমান শিক্ষক শিক্ষিত"
         },
         {
           "en": "No teacher is educated",
@@ -171,10 +171,10 @@
           "as": "সকলো শিক্ষিত শিক্ষক"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Since some teachers are writers and all writers are educated, some teachers are educated.",
-        "as": "কিছুমান শিক্ষক লেখক আৰু সকলো লেখক শিক্ষিত, সেয়ে কিছুমান শিক্ষক শিক্ষিত।"
+        "en": "The teachers who are writers fall inside the educated set, so some teachers are educated follows from the two premises.",
+        "as": "যিসকল শিক্ষক লেখক তেওঁলোক শিক্ষিতসকলৰ ভিতৰত পৰে, সেয়ে দুয়োটা প্ৰমাণৰ পৰা কিছুমান শিক্ষক শিক্ষিত হয়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A strong argument is that direct sale can cut middlemen cost and lower prices.",
-        "as": "সবল যুক্তি হ'ল প্ৰত্যক্ষ বিক্ৰীয়ে মধ্যভোগী খৰচ কমাই দাম কমাব পাৰে।"
+        "en": "A strong argument must bear on the stated problem of high prices, and direct sale may reduce middlemen cost, which lowers the price.",
+        "as": "সবল যুক্তি উচ্চ দামৰ সমস্যাৰ সৈতে জড়িত হ'ব লাগে, আৰু প্ৰত্যক্ষ বিক্ৰীয়ে মধ্যভোগীৰ খৰচ কমাই দাম হ্ৰাস কৰিব পাৰে।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The claim is weakened because many students lack devices and personal guidance in online classes.",
-        "as": "অনলাইন শ্ৰেণীত বহু ছাত্ৰৰ ডিভাইচ আৰু ব্যক্তিগত নিৰ্দেশনা নথকাৰ বাবে দাবীটো দুৰ্বল হয়।"
+        "en": "One real case of harm breaks an always-claim, and many students lack devices and personal guidance, so the claim is weakened.",
+        "as": "এটা বাস্তৱ ক্ষতিয়েই 'সদায়' দাবী ভাঙে, আৰু বহু ছাত্ৰৰ ডিভাইচ আৰু ব্যক্তিগত নিৰ্দেশনা নাই, সেয়ে দাবীটো দুৰ্বল হয়।"
       }
     },
     {
@@ -242,12 +242,12 @@
       },
       "options": [
         {
-          "en": "Experience has no value anywhere",
-          "as": "অভিজ্ঞতাৰ ক’তো মূল্য নাই"
-        },
-        {
           "en": "Graduation is treated as a needed qualification",
           "as": "স্নাতকক প্ৰয়োজনীয় যোগ্যতা বুলি ধৰা হৈছে"
+        },
+        {
+          "en": "Experience has no value anywhere",
+          "as": "অভিজ্ঞতাৰ ক’তো মূল্য নাই"
         },
         {
           "en": "All graduates refuse jobs",
@@ -258,10 +258,10 @@
           "as": "বিদ্যালয় বন্ধ হ’ব"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The decision assumes graduation is a necessary qualification for the job.",
-        "as": "সিদ্ধান্তটোৱে ধৰি লয় যে চাকৰিৰ বাবে স্নাতক ডিগ্ৰী এটা প্ৰয়োজনীয় যোগ্যতা।"
+        "en": "Hiring only graduates makes sense only if a degree marks the skill the job needs, so graduation is treated as a needed qualification.",
+        "as": "কেৱল স্নাতক নিয়োগ তেতিয়াহে যুক্তিসঙ্গত যদি ডিগ্ৰীয়ে কামৰ প্ৰয়োজনীয় দক্ষতা দেখুৱায়, সেয়ে স্নাতক ডিগ্ৰীক প্ৰয়োজনীয় যোগ্যতা ধৰি লোৱা হৈছে।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The approaching board exam is a likely cause of the school starting extra classes.",
-        "as": "ব'ৰ্ড পৰীক্ষা ওচৰ চাপাটো বিদ্যালয়ে অতিৰিক্ত শ্ৰেণী আৰম্ভ কৰাৰ সম্ভাৱ্য কাৰণ।"
+        "en": "Exams create a reason to add classes and not the other way round, so II is a likely cause of I and not its effect.",
+        "as": "পৰীক্ষাই অতিৰিক্ত শ্ৰেণীৰ কাৰণ সৃষ্টি কৰে, ওলোটা নহয়, সেয়ে II হৈছে I ৰ সম্ভাৱ্য কাৰণ বুলি কোৱা হয়।"
       }
     },
     {
@@ -300,12 +300,12 @@
       },
       "options": [
         {
-          "en": "To increase petrol sale",
-          "as": "পেট্ৰল বিক্ৰী বৃদ্ধি"
-        },
-        {
           "en": "To reduce head injury risk",
           "as": "মূৰৰ আঘাতৰ আশংকা কমাবলৈ"
+        },
+        {
+          "en": "To increase petrol sale",
+          "as": "পেট্ৰল বিক্ৰী বৃদ্ধি"
         },
         {
           "en": "To decorate the rider",
@@ -316,10 +316,10 @@
           "as": "সকলো পথ নিষেধ কৰিবলৈ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The purpose of the helmet notice is to reduce the risk of head injury.",
-        "as": "হেলমেট জাননীৰ উদ্দেশ্য মূৰৰ আঘাতৰ আশংকা কমোৱা।"
+        "en": "A helmet absorbs the impact that would otherwise reach the skull, so the notice exists to reduce head injury risk.",
+        "as": "হেলমেটে আঘাত শোষণ কৰে যি নহ'লে মূৰৰ খোলালৈ গ'লহেঁতেন, সেয়ে জাননীৰ উদ্দেশ্য মূৰৰ আঘাতৰ আশংকা কমোৱা হয়।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Since no honest person steals and Amit steals, Amit is not honest.",
-        "as": "কোনো সৎ ব্যক্তিয়ে চোৰ নকৰে আৰু অমিতে চোৰ কৰে, সেয়ে অমিত সৎ নহয়।"
+        "en": "Stealing is exactly what an honest person never does, so once Amit steals the only consistent verdict is that Amit is not honest.",
+        "as": "চোৰ কৰাটো সৎ ব্যক্তিয়ে কেতিয়াও নকৰে, সেয়ে অমিতে চোৰ কৰিলে একমাত্ৰ সংগত সিদ্ধান্ত — অমিত সৎ নহয় বুলি কোৱা যায়।"
       }
     },
     {
@@ -358,12 +358,12 @@
       },
       "options": [
         {
-          "en": "Tea is the best drink",
-          "as": "চাহ সৰ্বশ্ৰেষ্ঠ পানীয়"
-        },
-        {
           "en": "Water boils at 100°C at standard pressure",
           "as": "মানক চাপত পানী 100°C-ত উতলে"
+        },
+        {
+          "en": "Tea is the best drink",
+          "as": "চাহ সৰ্বশ্ৰেষ্ঠ পানীয়"
         },
         {
           "en": "Hills are more beautiful than plains",
@@ -374,10 +374,10 @@
           "as": "সকলোৱে ক্ৰিকেট ভাল পাবই লাগিব"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Water boiling at 100 degrees Celsius at standard pressure is a verifiable fact, not an opinion.",
-        "as": "মানক চাপত পানী 100 ডিগ্ৰী চেলছিয়াছত উতলাটো পৰীক্ষা কৰিব পৰা তথ্য, মতামত নহয়।"
+        "en": "Anyone can test it with a thermometer, so the statement that water boils at 100 degrees Celsius at standard pressure is a fact.",
+        "as": "যিকোনোৱে থাৰ্ম'মিটাৰেৰে পৰীক্ষা কৰিব পাৰে, সেয়ে মানক চাপত পানী 100 ডিগ্ৰী চেলছিয়াছত উতলে বুলি কোৱাটো তথ্য।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Evidence that regular newspaper readers score higher in GK tests strengthens the statement.",
-        "as": "নিয়মীয়া পাঠকে GK পৰীক্ষাত অধিক নম্বৰ পোৱাটোৱে কথাটো সবল কৰে।"
+        "en": "New evidence helps only if it links reading to knowledge, and regular readers score higher in GK tests, which does exactly that.",
+        "as": "নতুন প্ৰমাণে তেতিয়াহে সহায় কৰে যদি পঢ়া আৰু জ্ঞানক জোড়ে, আৰু নিয়মীয়া পাঠকে GK পৰীক্ষাত অধিক নম্বৰ পায়, যিয়ে ঠিক তাকেই কৰে।"
       }
     },
     {
@@ -424,18 +424,18 @@
           "as": "স্পষ্টভাৱে কোনেও নাই"
         },
         {
-          "en": "The rule leads to a contradiction",
-          "as": "নিয়মটোৱে বিৰোধৰ সৃষ্টি কৰে"
-        },
-        {
           "en": "Clearly all children",
           "as": "স্পষ্টভাৱে সকলো শিশু"
+        },
+        {
+          "en": "The rule leads to a contradiction",
+          "as": "নিয়মটোৱে বিৰোধৰ সৃষ্টি কৰে"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The barber rule creates a contradiction, because the barber cannot both shave and not shave himself.",
-        "as": "নাপিতৰ নিয়মটোৱে বিৰোধ সৃষ্টি কৰে, কাৰণ নাপিতেয়ে নিজকে খুৰাবও নোৱাৰে আৰু নুখুৰাবও নোৱাৰে।"
+        "en": "If he shaves himself he breaks his own rule, and if he does not his rule forces him to, so the rule leads to a contradiction.",
+        "as": "নিজকে খুৰালে তেওঁ নিজৰ নিয়ম ভাঙে, আৰু নুখুৰালে নিয়মেই তেওঁক খুৰাবলৈ বাধ্য কৰে, সেয়ে নিয়মে বিৰোধৰ সৃষ্টি কৰে।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Trees cleaning air and reducing heat is a strong supporting reason for planting more trees.",
-        "as": "গছে বায়ু চাফা কৰি তাপ কমোৱাটো অধিক গছ ৰোপণৰ সবল কাৰণ।"
+        "en": "A supporting reason must name a benefit, and trees help clean air and reduce heat, which is a direct gain for the whole town.",
+        "as": "সমৰ্থক কাৰণে লাভৰ নাম ল'ব লাগে, আৰু গছে বায়ু চাফা কৰি তাপ কমায়, যি গোটেই চহৰৰ বাবে এটা প্ৰত্যক্ষ লাভ।"
       }
     },
     {
@@ -482,18 +482,18 @@
           "as": "কিছু শিল ফুল"
         },
         {
-          "en": "No rose is a stone",
-          "as": "কোনো গোলাপ শিল নহয়"
-        },
-        {
           "en": "All flowers are stones",
           "as": "সকলো ফুল শিল"
+        },
+        {
+          "en": "No rose is a stone",
+          "as": "কোনো গোলাপ শিল নহয়"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Since all roses are flowers and no flower is a stone, no rose is a stone.",
-        "as": "সকলো গোলাপ ফুল আৰু কোনো ফুল শিল নহয়, সেয়ে কোনো গোলাপ শিল নহয়।"
+        "en": "Every rose lies inside the flowers, and no flower is a stone, so no rose is a stone and the chain cannot reach stone.",
+        "as": "প্ৰতিটো গোলাপ ফুলৰ ভিতৰত পৰে, আৰু কোনো ফুল শিল নহয়, সেয়ে কোনো গোলাপ শিল নহয় বুলি সিদ্ধান্ত ওলায়।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A critical question is whether fatigue from compulsory overtime is reducing work quality.",
-        "as": "সমালোচনাত্মক প্ৰশ্ন হ'ল বাধ্যতামূলক অতিৰিক্ত সময়ৰ ক্লান্তিয়ে কামৰ গুণ কমাইছে নেকি।"
+        "en": "The fall in output needs a cause tied to the overtime order, so the useful question is whether fatigue is reducing work quality.",
+        "as": "উৎপাদন কমাৰ কাৰণ অতিৰিক্ত সময়ৰ আদেশৰ সৈতে জড়িত হ'ব লাগে, সেয়ে উপযোগী প্ৰশ্ন — ক্লান্তিয়ে কামৰ গুণ কমাইছে নেকি।"
       }
     },
     {
@@ -540,18 +540,18 @@
           "as": "120"
         },
         {
-          "en": "80",
-          "as": "80"
-        },
-        {
           "en": "40",
           "as": "40"
+        },
+        {
+          "en": "80",
+          "as": "80"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "40 percent of 200 students is 80 failed students.",
-        "as": "200 জনৰ 40 শতাংশ = 80 জন অনুত্তীৰ্ণ।"
+        "en": "Forty per cent of the 200 students who appeared is (40/100) × 200 = 80, so 80 failed and the other 120 passed.",
+        "as": "উপস্থিত 200 জনৰ চল্লিশ শতাংশ = (40/100) × 200 = 80, সেয়ে 80 জন অনুত্তীৰ্ণ আৰু বাকী 120 জন উত্তীৰ্ণ।"
       }
     },
     {
@@ -569,18 +569,18 @@
           "as": "সুমন নিৰ্বাচিত"
         },
         {
-          "en": "Suman must apply",
-          "as": "সুমনে আবেদন কৰিবই লাগিব"
-        },
-        {
           "en": "Suman may not apply",
           "as": "সুমনে আবেদন কৰিব নোৱাৰে"
+        },
+        {
+          "en": "Suman must apply",
+          "as": "সুমনে আবেদন কৰিবই লাগিব"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Since only graduates may apply and Suman is not a graduate, Suman may not apply.",
-        "as": "কেৱল স্নাতকে আবেদন কৰিব পাৰে আৰু সুমন স্নাতক নহয়, সেয়ে সুমনে আবেদন কৰিব নোৱাৰে।"
+        "en": "Being a graduate is a necessary condition for applying, and Suman lacks it, so Suman may not apply at all.",
+        "as": "স্নাতক হোৱা আবেদনৰ প্ৰয়োজনীয় চৰ্ত, আৰু সুমনৰ সেইটো নাই, সেয়ে সুমনে আবেদন কৰিব নোৱাৰে বুলি কোৱা হয়।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "False cause error is treating an event as a cause only because it happened earlier.",
-        "as": "ভুল কাৰণৰ ত্ৰুটি হ'ল কেৱল আগতে হোৱাৰ বাবে এটা ঘটনাক কাৰণ বুলি ধৰা।"
+        "en": "Order in time is not proof of cause, so calling something a cause merely because it came first is the false cause error.",
+        "as": "সময়ৰ ক্ৰম কাৰণৰ প্ৰমাণ নহয়, সেয়ে কেৱল আগতে ঘটি যোৱাৰ বাবে কাৰণ বুলি ধৰাটোৱেই ভুল কাৰণৰ ত্ৰুটি হয়।"
       }
     },
     {
@@ -627,18 +627,18 @@
           "as": "প্ৰাসংগিক প্ৰশ্ন সোধা"
         },
         {
-          "en": "Giving independent evidence",
-          "as": "স্বাধীন প্ৰমাণ দিয়া"
-        },
-        {
           "en": "Repeating the claim as its own proof",
           "as": "দাবীকে নিজৰ প্ৰমাণ হিচাপে পুনৰাবৃত্তি"
+        },
+        {
+          "en": "Giving independent evidence",
+          "as": "স্বাধীন প্ৰমাণ দিয়া"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "A circular argument repeats the claim itself as its own proof.",
-        "as": "চক্ৰাকাৰ যুক্তিয়ে দাবীকে নিজৰ প্ৰমাণ হিচাপে পুনৰাবৃত্তি কৰে।"
+        "en": "A valid proof must rest on something outside the claim, so repeating the claim as its own proof is circular.",
+        "as": "বৈধ প্ৰমাণ দাবীৰ বাহিৰৰ কিবা এটাৰ ওপৰত ৰ'ব লাগে, সেয়ে দাবীকে নিজৰ প্ৰমাণ হিচাপে পুনৰাবৃত্তি কৰাটো চক্ৰাকাৰ।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The best inference is that more people may be preparing for the newly announced exam.",
-        "as": "শ্ৰেষ্ঠ অনুমান হ'ল নতুন ঘোষিত পৰীক্ষাৰ বাবে অধিক লোকে প্ৰস্তুতি কৰিব পাৰে।"
+        "en": "Crowding rose right after the announcement, so more people may be preparing for the exam rather than some unrelated cause.",
+        "as": "ঘোষণাৰ ঠিক পিছতেই ভিৰ বাঢ়িছে, সেয়ে অধিক লোকে পৰীক্ষাৰ বাবে প্ৰস্তুতি কৰিব পাৰে বুলি অনুমান কৰাটো যুক্তিসঙ্গত।"
       }
     },
     {
@@ -685,18 +685,18 @@
           "as": "মেধা একেবাৰে জুখিব নোৱাৰি"
         },
         {
-          "en": "Scholarships always harm study",
-          "as": "বৃত্তিয়ে সদায় পঢ়া ক্ষতি কৰে"
-        },
-        {
           "en": "Some poor meritorious students need financial help",
           "as": "কিছু দুখীয়া মেধাৱী ছাত্ৰক আৰ্থিক সহায় লাগে"
+        },
+        {
+          "en": "Scholarships always harm study",
+          "as": "বৃত্তিয়ে সদায় পঢ়া ক্ষতি কৰে"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "The proposal assumes that some poor meritorious students need financial help.",
-        "as": "প্ৰস্তাৱটোৱে ধৰি লয় যে কিছু দুখীয়া মেধাৱী ছাত্ৰক আৰ্থিক সহায় লাগে।"
+        "en": "Money only helps if need blocks study, so the scheme assumes some poor meritorious students need financial help.",
+        "as": "অৰ্থই তেতিয়াহে সহায় কৰে যদি অভাৱে পঢ়াত বাধা দিয়ে, সেয়ে আঁচনিখনে ধৰি লয় — কিছু দুখীয়া মেধাৱী ছাত্ৰক আৰ্থিক সহায় লাগে।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "If exactly one of A or B is true and A is true, then B is false.",
-        "as": "A বা B-ৰ এটাহে সত্য আৰু A সত্য, সেয়ে B অসত্য।"
+        "en": "Either-or with not both means exactly one of them holds, so when A is true the second term must be false.",
+        "as": "এটা বা আনটো, দুয়োটা নহয় — অৰ্থাৎ এটা সত্য হ'লে আনটো অসত্য, সেয়ে A সত্য হ'লে B অসত্য বুলি সিদ্ধান্ত হয়।"
       }
     }
   ]

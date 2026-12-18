@@ -1,0 +1,113 @@
+{
+ "batch": 356,
+ "file": "data/mock-test/computer/comp-fundamentals/set-3.json",
+ "subject": "Computer Fundamentals (Set 3)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 25,
+  "language_fixes": 3,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No key was wrong. Two unsourced claims: the strong-password stem asserted a rule the Password strength page actually warns against (it says strength is length, complexity and unpredictability, and that character-class requirements can lower the work factor), so the stem now asks what password policies require, which the page states outright; and the plotter option claimed maps, which the Plotter page never mentions. Three questions had untranslated Assamese options. LAN, WAN, MAN, ISP, PDF, JPEG, MP3, system software, freeware, open-source, reboot, booting, firewall, antivirus, phishing, OTP, monitor, scanner, plotter and ICT all matched their pages on the first pass."
+ },
+ "defects": [
+  {
+   "q": 19,
+   "type": "unsourced_claim",
+   "detail": "'A strong password should have letters, numbers and special characters' - the page says strength is length, complexity and unpredictability and warns that class rules can lower the work factor"
+  },
+  {
+   "q": 23,
+   "type": "unsourced_claim",
+   "detail": "option claimed 'maps', which the Plotter page never mentions"
+  },
+  {
+   "q": 3,
+   "type": "language",
+   "detail": "LAN and WAN untranslated in Assamese"
+  },
+  {
+   "q": 4,
+   "type": "language",
+   "detail": "WAN untranslated in Assamese"
+  },
+  {
+   "q": 9,
+   "type": "language",
+   "detail": "MS Paint and Tally untranslated in Assamese"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   19,
+   23
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   19
+  ],
+  "option_text": [
+   23
+  ]
+ },
+ "language": {
+  "q": [
+   3,
+   4,
+   9
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 7",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 356,
+  "picked": [
+   1,
+   8,
+   13,
+   15,
+   20
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 21,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-3.json",
+  "audit/ledger-comp-fundamentals-set-3.json",
+  "audit/report-batch-356.md"
+ ]
+}

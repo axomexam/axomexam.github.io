@@ -1,0 +1,301 @@
+{
+ "batch": 364,
+ "file": "data/mock-test/computer/ms-office/set-10.json",
+ "subject": "MS Office (Set 10)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 13,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Underlines the text",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-U|{{keypress|Ctrl|U}}]] || Underline",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "To find synonyms of a word",
+   "source": "https://en.wikipedia.org/wiki/Thesaurus",
+   "quote": "is a [[reference work]] for finding words with similar meanings",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "At the bottom of the page",
+   "source": "https://en.wikipedia.org/wiki/Page_header",
+   "quote": "The counterpart at the bottom of the page is called a [[page footer]] (or simply footer)",
+   "verdict": "confirmed",
+   "note": "Page header is the article that carries the footer sentence"
+  },
+  {
+   "q": 3,
+   "answer": "Ctrl + K",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-K|{{keypress|Ctrl|K}}]] || Insert hyperlink (word processing)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 4,
+   "answer": "The number of words and characters",
+   "source": "https://en.wikipedia.org/wiki/Word_count",
+   "quote": "The '''word count''' is the number of [[word]]s in a document or passage of text",
+   "verdict": "confirmed",
+   "note": "word count is defined there; the character, line and page counts are the Word dialog's own fields"
+  },
+  {
+   "q": 5,
+   "answer": "COUNT",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Remove Duplicates', 'Excel functions' and 'list of Microsoft Excel functions': no article documents COUNT, COUNTIF or COUNTA"
+  },
+  {
+   "q": 6,
+   "answer": "NOW()",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'NOW function returns current date and time': no Wikipedia article documents NOW(); same gap as batch 363 Q19"
+  },
+  {
+   "q": 7,
+   "answer": "=",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "A formula would begin with the equals sign",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "Toggles absolute and relative references",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'F4 key absolute reference Excel': Function key gives F4 as fullscreen and Alt+F4 as quit, never the reference toggle"
+  },
+  {
+   "q": 9,
+   "answer": "Remove Duplicates",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Remove Duplicates Excel duplicate rows': only a vendor add-on listing, no article"
+  },
+  {
+   "q": 10,
+   "answer": "Column chart",
+   "source": "https://en.wikipedia.org/wiki/Bar_chart",
+   "quote": "A vertical bar chart is sometimes called a '''column chart'''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "Cell",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "the cell where its row and column intersect",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "Insert",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office_2007",
+   "quote": "SmartArt, found under the Insert tab in the ribbon in PowerPoint",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "Exit",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'PowerPoint animation exit category': no article describes the Entrance/Emphasis/Exit categories"
+  },
+  {
+   "q": 14,
+   "answer": "Notes Page view",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Notes Page view PowerPoint speaker notes': Quick View mentions viewing speaker notes, never the Notes Page view"
+  },
+  {
+   "q": 15,
+   "answer": "Skips the slide during a slide show",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Hide Slide PowerPoint skip slide show': no article documents the command"
+  },
+  {
+   "q": 16,
+   "answer": ".potx",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": ".potx, PowerPoint 2007 XML template",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "answer": "To list and open database objects",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Access",
+   "quote": "In the database container or navigation pane in Access 2007 and later versions, the system automatically categorizes each object by type",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 18,
+   "answer": "Reduces file size and fixes database problems",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Compact and Repair Access database file size': Microsoft Access has no 'compact' string at all"
+  },
+  {
+   "q": 19,
+   "answer": "To link tables using a common field",
+   "source": "https://en.wikipedia.org/wiki/Relational_database",
+   "quote": "Rows in a table can be linked to rows in other tables by adding a column for the unique key of the linked row",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Sent Items",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Sent Items folder Outlook sent messages': no article names the Sent Items folder"
+  },
+  {
+   "q": 21,
+   "answer": "Attaches a file to the email",
+   "source": "https://en.wikipedia.org/wiki/Email_attachment",
+   "quote": "is a [[computer file]] sent along with an [[Email|email message]]",
+   "verdict": "confirmed",
+   "note": "the paperclip button is the client's control for the attachment the page defines"
+  },
+  {
+   "q": 22,
+   "answer": "Ctrl + V",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-V|{{keypress|Ctrl|V}}]] || [[Cut, copy, and paste|Paste]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "To show information about the current document",
+   "source": "https://en.wikipedia.org/wiki/Status_bar",
+   "quote": "is a [[graphical control element]] which poses an information area typically found at the [[Window (computing)|window]]'s bottom",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "Alt + F4",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "{{keypress|Alt}}+{{keypress|F4}} is commonly used to quit an application",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 5,
+   "field": "stem",
+   "was": "Which function counts numeric cells in Excel?",
+   "now": "Which function tallies only the cells that hold numbers?",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: the answer COUNT was printed in the stem as 'counts'. 'tallies' keeps the meaning; the function itself has no Wikipedia page"
+  },
+  {
+   "q": 12,
+   "field": "stem",
+   "was": "Which tab is used to insert pictures and charts in PowerPoint?",
+   "now": "Under which tab is SmartArt found in PowerPoint?",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office_2007",
+   "quote": "SmartArt, found under the Insert tab in the ribbon in PowerPoint",
+   "why": "rule A: 'Insert' was printed in the stem; the Office 2007 article names the Insert tab for SmartArt, so the stem now asks that and Insert stays the key"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "Ctrl + H / L / J / K",
+   "now": "Ctrl + H (প্ৰতিস্থাপন) / Ctrl + L (বাওঁ ফালে) / Ctrl + J (জাষ্টিফাই) / Ctrl + K (লিংক)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + K || Insert hyperlink",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "COUNTIF / COUNT / COUNTA / SUM",
+   "now": "COUNTIF (চৰ্তসহ গণনা) / COUNT (গণনা) / COUNTA (আটাই গণনা) / SUM (যোগ)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "DATE() / TIME() / NOW() / TODAY()",
+   "now": "DATE() (তাৰিখ) / TIME() (সময়) / NOW() (এতিয়া) / TODAY() (আজি)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "+ / # / @ / =",
+   "now": "+ (যোগ চিহ্ন) / # (হেশ চিহ্ন) / @ (এট চিহ্ন) / = (সমান চিহ্ন)",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "A formula would begin with the equals sign",
+   "why": "symbols had no Assamese gloss"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "Freeze Panes / Remove Duplicates / Filter / Sort",
+   "now": "Freeze Panes (পেন স্থিৰ) / Remove Duplicates (পুনৰাবৃত্তি মচা) / Filter (ফিল্টাৰ) / Sort (চৰ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+   "quote": "filter the columns",
+   "why": "feature names untranslated"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "Insert / Home / Design / View",
+   "now": "Insert (ইনছাৰ্ট) / Home (হোম) / Design (ডিজাইন) / View (ভিউ)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office_2007",
+   "quote": "Insert tab",
+   "why": "bare tab names"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "Motion Path / Exit / Entrance / Emphasis",
+   "now": "Motion Path (গতি পথ) / Exit (বহিৰ্গমন) / Entrance (প্ৰৱেশ) / Emphasis (গুৰুত্ব)",
+   "source": null,
+   "quote": null,
+   "why": "animation category names untranslated"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": ".potx / .pptx / .ppsx / .docx",
+   "now": ".potx (টেমপ্লেট) / .pptx (উপস্থাপন) / .ppsx (শ্লাইড শ্ব') / .docx (নথি)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": ".potx, PowerPoint 2007 XML template",
+   "why": "extensions carried no Assamese label"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "Ctrl + X / P / V / C",
+   "now": "Ctrl + X (কাট) / Ctrl + P (প্ৰিণ্ট) / Ctrl + V (পেষ্ট) / Ctrl + C (কপি)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + C || Copy",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "Alt + F4 / Ctrl + W / Alt + F2 / Ctrl + Q",
+   "now": "Alt + F4 (বন্ধ) / Ctrl + W (উইণ্ড' বন্ধ) / Alt + F2 (নাই) / Ctrl + Q (নাই)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "Alt + F4 is commonly used to quit an application",
+   "why": "key combinations without gloss"
+  }
+ ],
+ "deep_check": {
+  "summary": "16 of 25 answers carry a Wikipedia quote, two more than the previous ms-office file. Nine are Microsoft UI facts no article documents (COUNT family, NOW(), the F4 reference toggle, Remove Duplicates, the Exit animation category, Notes Page view, Hide Slide, Compact and Repair, Sent Items); each was searched with the full-text API and recorded. Two stems broke crosscheck rule A (Q5 printed COUNT, Q12 printed Insert); Q12 was rebuilt on the Office 2007 SmartArt sentence, which is sourced, and Q5 was reworded."
+ }
+}

@@ -1,0 +1,352 @@
+{
+ "batch": 366,
+ "file": "data/mock-test/computer/ms-office/set-3.json",
+ "subject": "MS Office (Set 3)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 8,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Ctrl + D",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+D duplicate slide': the Control key table gives Ctrl+D as 'Font window' and 'Add to bookmarks', never duplicate"
+  },
+  {
+   "q": 1,
+   "answer": "Home",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'bullets numbering Home tab': no article places the command"
+  },
+  {
+   "q": 2,
+   "answer": "Insert",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Insert tab header footer Word': no article documents the header and footer commands"
+  },
+  {
+   "q": 3,
+   "answer": "CONCATENATE",
+   "source": "https://en.wikipedia.org/wiki/Concatenation",
+   "quote": "is the operation of joining sequential objects, such as [[character string (computer science)|character strings]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 4,
+   "answer": "Ctrl + A",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-A|{{keypress|Ctrl|A}}]] || Select all",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "Sort",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Excel",
+   "quote": "sort rows and columns",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 6,
+   "answer": "Home",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Font group Home tab ribbon': no article lists the ribbon groups"
+  },
+  {
+   "q": 7,
+   "answer": "MAX",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'MAX function largest value spreadsheet': no article documents MAX"
+  },
+  {
+   "q": 8,
+   "answer": "MS PowerPoint",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": "| type = [[Presentation program]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "Slide Layout",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'slide layout placeholders PowerPoint': Office 2007 mentions custom placeholders but never the layout"
+  },
+  {
+   "q": 10,
+   "answer": "MS Outlook",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Outlook",
+   "quote": "Primarily popular as an [[email client]] for businesses",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "Bottom of the page",
+   "source": "https://en.wikipedia.org/wiki/Page_header",
+   "quote": "The counterpart at the bottom of the page is called a [[page footer]] (or simply footer)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "Workbook",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "are gathered together to form a \"'''workbook'''\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "MS Access",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Access",
+   "quote": "'''Microsoft Access''' is a [[database management system]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 14,
+   "answer": "=",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "A formula would begin with the equals sign",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "Underline",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-U|{{keypress|Ctrl|U}}]] || Underline",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "Ctrl + V",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-V|{{keypress|Ctrl|V}}]] || [[Cut, copy, and paste|Paste]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "answer": "Review",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'word count Review tab Word': no article places the command"
+  },
+  {
+   "q": 18,
+   "answer": "Ctrl + Home",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl|Home}} || Top (start of document",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "Ctrl + Y",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-Y|{{keypress|Ctrl|Y}}]] || [[Undo#Redo models|Redo]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Shift + F5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Shift+F5 slide show current slide': Function key documents F5 only"
+  },
+  {
+   "q": 21,
+   "answer": "Justify",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-J|{{keypress|Ctrl|J}}]]|| Justify",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "answer": "Cell",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "the cell where its row and column intersect",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "Absolute reference",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "absolute (indicated with $ in front of the part concerned of the cell reference)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "Ctrl + H",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-H|{{keypress|Ctrl|H}}]] || Replace",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 2,
+   "field": "stem",
+   "was": "Which tab is used to insert headers and footers?",
+   "now": "Which tab holds the header and footer commands?",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: the answer Insert was printed in the stem as 'to insert'. Reworded; the tab fact itself has no Wikipedia page"
+  },
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": "Ctrl + D / C / V / M",
+   "now": "Ctrl + D (নকল) / Ctrl + C (কপি) / Ctrl + V (পেষ্ট) / Ctrl + M (নতুন স্লাইড)",
+   "source": null,
+   "quote": null,
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 1,
+   "field": "option_as",
+   "was": "Home / Insert / Layout / Design",
+   "now": "Home (হোম) / Insert (ইনছাৰ্ট) / Layout (লে'আউট) / Design (ডিজাইন)",
+   "source": null,
+   "quote": null,
+   "why": "bare tab names"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "Home / Layout / Review / Insert",
+   "now": "Home (হোম) / Layout (লে'আউট) / Review (ৰিভিউ) / Insert (ইনছাৰ্ট)",
+   "source": null,
+   "quote": null,
+   "why": "bare tab names"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "CONCATENATE / SUM / JOIN / MERGE",
+   "now": "CONCATENATE (সংযোগ) / SUM (যোগ) / JOIN (জোৰা) / MERGE (মিলোৱা)",
+   "source": "https://en.wikipedia.org/wiki/Concatenation",
+   "quote": "the operation of joining sequential objects",
+   "why": "bare function names"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "Ctrl + A / E / Q / S",
+   "now": "Ctrl + A (আটাই বাছনি) / Ctrl + E (কেন্দ্ৰ) / Ctrl + Q (নাই) / Ctrl + S (চেভ)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + A || Select all",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "Home / Review / Insert / View",
+   "now": "Home (হোম) / Review (ৰিভিউ) / Insert (ইনছাৰ্ট) / View (ভিউ)",
+   "source": null,
+   "quote": null,
+   "why": "bare tab names"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "MAX / MIN / SUM / LARGE",
+   "now": "MAX (সৰ্বাধিক) / MIN (সৰ্বনিম্ন) / SUM (যোগ) / LARGE (ডাঙৰ)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "MS Excel / MS PowerPoint / MS Access / MS Word",
+   "now": "এম এছ এক্সেল / এম এছ পাৱাৰপইণ্ট / এম এছ এক্সেছ / এম এছ ৱৰ্ড",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": "type = Presentation program",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 10,
+   "field": "option_as",
+   "was": "MS Outlook / MS Word / MS Excel / MS Access",
+   "now": "এম এছ আউটলুক / এম এছ ৱৰ্ড / এম এছ এক্সেল / এম এছ এক্সেছ",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Outlook",
+   "quote": "Microsoft Outlook",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "MS PowerPoint / MS Access / MS Word / MS Excel",
+   "now": "এম এছ পাৱাৰপইণ্ট / এম এছ এক্সেছ / এম এছ ৱৰ্ড / এম এছ এক্সেল",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Access",
+   "quote": "Microsoft Access",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "@ / + / - / =",
+   "now": "@ (এট চিহ্ন) / + (যোগ চিহ্ন) / - (বিয়োগ চিহ্ন) / = (সমান চিহ্ন)",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "A formula would begin with the equals sign",
+   "why": "symbols had no gloss"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "Ctrl + P / V / C / X",
+   "now": "Ctrl + P (প্ৰিণ্ট) / Ctrl + V (পেষ্ট) / Ctrl + C (কপি) / Ctrl + X (কাট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + V || Paste",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "View / Insert / Home / Review",
+   "now": "View (ভিউ) / Insert (ইনছাৰ্ট) / Home (হোম) / Review (ৰিভিউ)",
+   "source": null,
+   "quote": null,
+   "why": "bare tab names"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "Home / Alt + Home / Ctrl + Home / Ctrl + End",
+   "now": "Home (শাৰীৰ আৰম্ভণি) / Alt + Home (নাই) / Ctrl + Home (নথিৰ আৰম্ভণি) / Ctrl + End (নথিৰ শেষ)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl+Home || Top (start of document)",
+   "why": "key names without gloss"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "Ctrl + U / Y / R / Z",
+   "now": "Ctrl + U (আণ্ডাৰলাইন) / Ctrl + Y (ৰিডু) / Ctrl + R (নাই) / Ctrl + Z (আনডু)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + Y || Redo",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "Alt + F5 / F6 / Shift + F5 / Ctrl + F5",
+   "now": "Alt + F5 (নাই) / F6 (পেন) / Shift + F5 (চলিত স্লাইডৰ পৰা) / Ctrl + F5 (নাই)",
+   "source": null,
+   "quote": null,
+   "why": "key names without gloss"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "Ctrl + G / R / F / H",
+   "now": "Ctrl + G (যোৱা) / Ctrl + R (নাই) / Ctrl + F (ফাইণ্ড) / Ctrl + H (ৰিপ্লেইচ)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + H || Replace",
+   "why": "key combinations without gloss"
+  }
+ ],
+ "deep_check": {
+  "summary": "17 of 25 answers carry a Wikipedia quote. One stem broke crosscheck rule A (Q2 printed 'to insert' with the answer Insert) and was reworded. Eight answers are product facts no article documents (Ctrl+D as duplicate, bullets on the Home tab, the header and footer commands, the Font group, MAX, Slide Layout, Word Count on the Review tab, Shift+F5). Each was searched with the full-text API and recorded; two negatives are sharp - the Control key table gives Ctrl+D as 'Font window' and 'Add to bookmarks', never duplicate, and Function key documents F5 but never Shift+F5."
+ }
+}

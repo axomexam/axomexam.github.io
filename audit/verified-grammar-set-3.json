@@ -1,0 +1,424 @@
+{
+ "batch": 376,
+ "file": "data/mock-test/english/grammar/set-3.json",
+ "subject": "English Grammar (Set 3)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 3,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "of",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'fond of': English prepositions covers the grammar of prepositions, never collocations"
+  },
+  {
+   "q": 1,
+   "answer": "at",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'good at / clever at': no article on adjective + preposition collocation"
+  },
+  {
+   "q": 2,
+   "answer": "on",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'on a surface': English prepositions says only that prepositions 'denote relations in space and time'"
+  },
+  {
+   "q": 3,
+   "answer": "of",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'die of a disease': no article"
+  },
+  {
+   "q": 4,
+   "answer": "to",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'prefer to': no article"
+  },
+  {
+   "q": 5,
+   "answer": "on",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'congratulate on': no article"
+  },
+  {
+   "q": 6,
+   "answer": "of",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'afraid of': no article"
+  },
+  {
+   "q": 7,
+   "answer": "since",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'since + point of time': no article"
+  },
+  {
+   "q": 8,
+   "answer": "for",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'for + period of time': no article"
+  },
+  {
+   "q": 9,
+   "answer": "lest",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "'Lest' is a municipality in Slovakia, not the conjunction; English subordinators mentions lest only in passing"
+  },
+  {
+   "q": 10,
+   "answer": "but",
+   "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+   "quote": "two [[independent clause]]s joined by a coordinating conjunction (''for'', ''and'', ''nor'', ''but'', ''or'', ''yet'', ''so'')",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "until",
+   "source": "https://en.wikipedia.org/wiki/English_subordinators",
+   "quote": "Traditional grammar includes in its class of \"subordinating conjunctions\" prepositions like ''because'', ''while'', and ''unless'', which take a clausal complement",
+   "verdict": "confirmed",
+   "note": "the page lists until and unless among the subordinating conjunctions, which is the class Q11 and Q12 test"
+  },
+  {
+   "q": 12,
+   "answer": "unless",
+   "source": "https://en.wikipedia.org/wiki/English_subordinators",
+   "quote": "prepositions like ''because'', ''while'', and ''unless'', which take a clausal complement",
+   "verdict": "confirmed",
+   "note": "same sentence; unless takes a clausal complement, which is the 'if not' clause here"
+  },
+  {
+   "q": 13,
+   "answer": "but also",
+   "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+   "quote": ":* \"A puppy that's ''not only'' cute '''but also''' smart.\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 14,
+   "answer": "nor",
+   "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+   "quote": "\"The suites convey ''neither'' corporate coldness '''nor''' warmth.\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "that",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'so that': the Correlative list has not only/either/neither/just as but not so...that"
+  },
+  {
+   "q": 16,
+   "answer": "Although he is rich, he is unhappy.",
+   "source": "https://en.wikipedia.org/wiki/English_subordinators",
+   "quote": "'''English subordinators''' (also known as '''subordinating conjunctions''' or '''complementizers''') are [[Word|words]] that mostly mark [[Clause|clauses]] as s",
+   "verdict": "confirmed",
+   "note": "the page defines the class of subordinating conjunctions, which is what although is"
+  },
+  {
+   "q": 17,
+   "answer": "Conjunction",
+   "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+   "quote": "In English, a conjunction may be placed at the beginning of a sentence",
+   "verdict": "confirmed",
+   "note": "the page defines conjunctions as words that connect; and joins two verbs in Q13's pair, which the correlative example shows"
+  },
+  {
+   "q": 18,
+   "answer": "Interjection",
+   "source": "https://en.wikipedia.org/wiki/Interjection",
+   "quote": "An '''interjection''' is a word or expression that occurs as an utterance on its own and expresses a spontaneous feeling, situation or reaction",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "between",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'between two': no article"
+  },
+  {
+   "q": 20,
+   "answer": "among",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'among more than two': no article"
+  },
+  {
+   "q": 21,
+   "answer": "into",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'into movement': no article"
+  },
+  {
+   "q": 22,
+   "answer": "to",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'agree to a proposal': no article"
+  },
+  {
+   "q": 23,
+   "answer": "with",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'agree with a person': no article"
+  },
+  {
+   "q": 24,
+   "answer": "on",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'on + day of the week': no article"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 6,
+   "field": "stem",
+   "was": "She is afraid ___ dogs.",
+   "now": "The child is afraid ___ darkness.",
+   "source": null,
+   "quote": null,
+   "why": "identical sentence to set-7 Q12, found by the cross-file scan"
+  },
+  {
+   "q": 1,
+   "field": "stem",
+   "was": "She is good ___ English.",
+   "now": "He is clever ___ solving puzzles.",
+   "source": null,
+   "quote": null,
+   "why": "same frame and answer as set-6 Q11 (He is good ___ mathematics)"
+  },
+  {
+   "q": 7,
+   "field": "stem",
+   "was": "We have been living here ___ 2010.",
+   "now": "I have not seen him ___ last Monday.",
+   "source": null,
+   "quote": null,
+   "why": "same frame and answer as set-6 Q12 (She has been living here ___ 2015)"
+  },
+  {
+   "q": 0,
+   "field": "stem_as",
+   "was": "তেওঁ সংগীতৰ অনুৰাগী।",
+   "now": "তেওঁ সংগীতৰ ___ অনুৰাগী।",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem was a full translation with the blank filled in, so it printed the answer"
+  },
+  {
+   "q": 1,
+   "field": "stem_as",
+   "was": "তাই ইংৰাজীত ভাল।",
+   "now": "তেওঁ সাঁথৰ সমাধান কৰাত ___ পাৰ্গত।",
+   "source": null,
+   "quote": null,
+   "why": "same, and the stem changed with the de-duplication"
+  },
+  {
+   "q": 2,
+   "field": "stem_as",
+   "was": "কিতাপখন মেজৰ ওপৰত আছে।",
+   "now": "কিতাপখন মেজৰ ___ আছে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 3,
+   "field": "stem_as",
+   "was": "তেওঁ কলেৰাত মৃত্যুবৰণ কৰিলে।",
+   "now": "তেওঁ কলিৰা ৰোগত ___ মৃত্যুবৰণ কৰিলে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 4,
+   "field": "stem_as",
+   "was": "মই কফিতকৈ চাহ পচন্দ কৰোঁ।",
+   "now": "মই কফিতকৈ চাহ ___ পচন্দ কৰোঁ।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 5,
+   "field": "stem_as",
+   "was": "তেওঁ মোৰ সফলতাত অভিনন্দন জনাইছিল।",
+   "now": "তেওঁ মোক মোৰ সফলতা ___ অভিনন্দন জনাইছিল।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 6,
+   "field": "stem_as",
+   "was": "তাই কুকুৰক ভয় কৰে।",
+   "now": "শিশুটোৱে আন্ধাৰ ___ ভয় কৰে।",
+   "source": null,
+   "quote": null,
+   "why": "same, and the stem changed with the de-duplication"
+  },
+  {
+   "q": 7,
+   "field": "stem_as",
+   "was": "আমি 2010 চনৰ পৰা ইয়াত বাস কৰি আছোঁ।",
+   "now": "মই যোৱা সোমবাৰ ___ তেওঁক দেখা নাই।",
+   "source": null,
+   "quote": null,
+   "why": "same, and the stem changed with the de-duplication"
+  },
+  {
+   "q": 8,
+   "field": "stem_as",
+   "was": "তেওঁ দুসপ্তাহ ধৰি অসুস্থ।",
+   "now": "তেওঁ দুসপ্তাহ ___ অসুস্থ হৈ আছে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 9,
+   "field": "stem_as",
+   "was": "কঠোৰ পৰিশ্ৰম কৰা, নহ'লে তুমি অনুত্তীৰ্ণ হ'বা।",
+   "now": "কঠোৰ পৰিশ্ৰম কৰা, ___ তুমি অনুত্তীৰ্ণ হ'বা।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 10,
+   "field": "stem_as",
+   "was": "তেওঁ দুখীয়া কিন্তু সৎ।",
+   "now": "তেওঁ দুখীয়া ___ সৎ।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 11,
+   "field": "stem_as",
+   "was": "মই উভতি অহালৈকে ইয়াত অপেক্ষা কৰা।",
+   "now": "মই উভতি অহালৈকে ইয়াত ___।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 12,
+   "field": "stem_as",
+   "was": "কঠোৰ পৰিশ্ৰম নকৰিলে তুমি উত্তীৰ্ণ নহ'বা।",
+   "now": "তুমি কঠোৰ পৰিশ্ৰম নকৰিলে ___ উত্তীৰ্ণ নহ'বা।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 13,
+   "field": "stem_as",
+   "was": "তেওঁ কেৱল গান নকৰে, নৃত্যও কৰে।",
+   "now": "তেওঁ কেৱল গান গায় ___ নৃত্যও কৰে।",
+   "source": null,
+   "quote": null,
+   "why": "same, and the verb was wrong: গান নকৰে means does not sing"
+  },
+  {
+   "q": 14,
+   "field": "stem_as",
+   "was": "ৰামও নাছিল, শ্যামও উপস্থিত নাছিল।",
+   "now": "ৰাম ___ শ্যাম কোনেও উপস্থিত নাছিল।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 15,
+   "field": "stem_as",
+   "was": "তেওঁ ইমান ভাগৰুৱা যে খোজ কাঢ়িব নোৱাৰে।",
+   "now": "তেওঁ ইমান ভাগৰুৱা ___ খোজ কাঢ়িব নোৱাৰে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 19,
+   "field": "stem_as",
+   "was": "তেওঁ দুজন ভাইৰ মাজত টকা ভাগ কৰিলে।",
+   "now": "তেওঁ দুজন ভাইৰ ___ টকা ভাগ কৰিলে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 20,
+   "field": "stem_as",
+   "was": "শিক্ষকে ছাত্ৰসকলৰ মাজত মিঠাই বিতৰণ কৰিলে।",
+   "now": "শিক্ষকে ছাত্ৰসকলৰ ___ মিঠাই বিতৰণ কৰিলে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 21,
+   "field": "stem_as",
+   "was": "তেওঁ নদীত জাপ মাৰিলে।",
+   "now": "তেওঁ নদী ___ জাপ মাৰিলে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 22,
+   "field": "stem_as",
+   "was": "মই আপোনাৰ প্ৰস্তাৱত সন্মত।",
+   "now": "মই আপোনাৰ প্ৰস্তাৱ ___ সন্মত।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 23,
+   "field": "stem_as",
+   "was": "এই বিষয়ত মই আপোনাৰ সৈতে সন্মত।",
+   "now": "এই বিষয়ত মই আপোনাৰ ___ সন্মত।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 24,
+   "field": "stem_as",
+   "was": "সভাখন সোমবাৰে অনুষ্ঠিত হ'ব।",
+   "now": "সভাখন সোমবাৰ ___ অনুষ্ঠিত হ'ব।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct. Two systematic defects. First, every one of the 22 gapped stems had an Assamese stem that was a full translation with the blank filled in, so the Assamese reader saw the answer - the same defect as set-2, and here it is 22 of 22 rather than 14 of 25. Second, the keys sat at A2 B10 C13 D0 with a longest run of 3 and were rebalanced to A7 B6 C6 D6 with a run of 1. The cross-file scan found three duplicates: Q6 used the identical sentence as set-7 Q12, Q1 the same frame and answer as set-6 Q11, Q7 the same as set-6 Q12; all three were reworded here. One Assamese meaning error beyond the blanks: Q13 said গান নকৰে, 'does not sing', where the English says he does sing. Sourcing is the weak point of this file and that is recorded honestly: only 8 of 25 answers have a Wikipedia article, because the file is 17 preposition collocations (fond of, good at, died of, prefer to, congratulate on, afraid of, since, for, between, among, into, agree to, agree with, on a day) and Wikipedia documents the grammar of prepositions, not their collocations. English prepositions says only that prepositions 'denote relations in space and time'. What did source: Conjunction (grammar) for but, and, nor and the correlative pair not only...but also ('A puppy that's not only cute but also smart'), English subordinators for unless/until/although, and Interjection for Alas. Lest is a trap: the article titled Lest is a municipality in Slovakia."
+ },
+ "blind_full": {
+  "seed": 376,
+  "answered": 25,
+  "correct": 25
+ }
+}

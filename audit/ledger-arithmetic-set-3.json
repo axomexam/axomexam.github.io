@@ -1,0 +1,111 @@
+{
+ "batch": 406,
+ "file": "data/mock-test/math/arithmetic/set-3.json",
+ "subject": "Arithmetic (Set 3, profit and loss, interest, discount)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 25,
+  "single_source": 0,
+  "no_source_found": 16,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 25,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 7,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Profit and loss, simple and compound interest, discount. All 25 keys are correct. No structural defect and no duplicate value. All 25 explanations were rewritten. The spread was A8 B10 C7 D1, so B was above the 40% ceiling and D held one key; seven moves gave A7 B6 C6 D6 with a run of 1."
+ },
+ "defects": [
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "25 explanations were the calculation alone"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   1,
+   4,
+   7,
+   8,
+   9,
+   10,
+   11,
+   13,
+   14,
+   15,
+   16,
+   17,
+   19,
+   20,
+   22
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "rebalanced": [
+   2,
+   3,
+   10,
+   12,
+   16,
+   18,
+   24
+  ]
+ },
+ "language": {
+  "count": 0,
+  "wrong_glosses": [],
+  "note": "no language defect in this file"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=8 B=10 C=6 D=1, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 406,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "B_over_ceiling": "B held 10 of 25, which is 40%, right at the ceiling, and D held 1, below the 10% floor. Both are gate failures and both were fixed by the same seven moves",
+  "count_check": "the audit output printed 24 issue lines for a 25-question file, and I verified len(questions) directly before choosing the position target rather than trusting the line count",
+  "value_scan": "no duplicate value. 11 1/9% was parsed as an improper fraction so it would not be confused with 12% or 11%",
+  "duplicates": "0 across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 3,
+  "verbatim_quotes": 9,
+  "no_wikipedia_article": 16
+ },
+ "artifacts": [
+  "audit/verified-arithmetic-set-3.json",
+  "audit/ledger-arithmetic-set-3.json",
+  "audit/report-batch-406.md"
+ ]
+}

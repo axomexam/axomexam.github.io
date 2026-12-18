@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The reasoning is valid if the premise that all fruits contain seeds is accepted as true.",
-        "as": "সকলো ফলত বীজ থাকে বুলি ধৰি ল'লে যুক্তিটো বৈধ।"
+        "en": "The form is correct whatever the premise means, so the reasoning is valid if the first statement is accepted as true.",
+        "as": "প্ৰমাণটো যিয়েই নকওক, যুক্তিৰ গঠনটো শুদ্ধ, সেয়ে প্ৰথম বাক্যটো সত্য বুলি ধৰি ল'লে যুক্তিটো বৈধ হয় বুলি কোৱা যায়।"
       }
     },
     {
@@ -39,12 +39,12 @@
       },
       "options": [
         {
-          "en": "Public spitting is unhealthy or unhygienic",
-          "as": "ৰাজহুৱা থু অস্বাস্থ্যকৰ"
-        },
-        {
           "en": "Spitting is a healthy sport",
           "as": "থু পেলোৱা স্বাস্থ্যকৰ খেল"
+        },
+        {
+          "en": "Public spitting is unhealthy or unhygienic",
+          "as": "ৰাজহুৱা থু অস্বাস্থ্যকৰ"
         },
         {
           "en": "Streets have no people",
@@ -55,10 +55,10 @@
           "as": "থুৱে ফিটনেছ বাঢ়ায়"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The campaign assumes public spitting is unhealthy or unhygienic.",
-        "as": "অভিযানটোৱে ধৰি লয় ৰাজহুৱা থু অস্বাস্থ্যকৰ।"
+        "en": "A ban changes behaviour only if the habit harms someone, so the campaign assumes public spitting is unhealthy or unhygienic.",
+        "as": "অভ্যাসটোৱে কাৰোবাৰ ক্ষতি নকৰিলে নিষেধে আচৰণ নসলায়, সেয়ে অভিযানটোৱে ধৰি লয় ৰাজহুৱা থুৱা অস্বাস্থ্যকৰ।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The best action is to find the causes and provide support such as mid-day meals and counselling.",
-        "as": "শ্ৰেষ্ঠ পদক্ষেপ কাৰণ বিচাৰি মিড-ডে মিল আৰু পৰামৰ্শ আদি সহায় আগবঢ়োৱা।"
+        "en": "Punishment treats a symptom, so the sound course is to find causes and start support like mid-day meal and counselling.",
+        "as": "শাস্তিয়ে লক্ষণহে চোৱা হয়, সেয়ে শুদ্ধ পদক্ষেপ হ'ল কাৰণ বিচাৰি মিড-ডে মিল আৰু পৰামৰ্শ আদি সহায় আগবঢ়োৱা।"
       }
     },
     {
@@ -97,12 +97,12 @@
       },
       "options": [
         {
-          "en": "Traffic congestion on that route may reduce",
-          "as": "সেই পথৰ যানজঁট কমতি হ’ব পাৰে"
-        },
-        {
           "en": "All cars vanish",
           "as": "সকলো গাড়ী নোহোৱা হয়"
+        },
+        {
+          "en": "Traffic congestion on that route may reduce",
+          "as": "সেই পথৰ যানজঁট কমতি হ’ব পাৰে"
         },
         {
           "en": "Rivers change direction",
@@ -113,10 +113,10 @@
           "as": "বিদ্যালয়ে পঢ়োৱা বন্ধ কৰে"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A new flyover is likely to reduce traffic congestion on that route.",
-        "as": "নতুন ফ্লাইঅ'ভাৰে সেই পথৰ যানজঁট কমাব পাৰে।"
+        "en": "A flyover carries through traffic above the local roads, so traffic congestion on that route may reduce during peak hours.",
+        "as": "ফ্লাইঅ'ভাৰে যোৱা-অহা যান স্থানীয় পথৰ ওপৰেৰে লৈ যায়, সেয়ে সেই পথৰ যানজঁট কমিব পাৰে বুলি অনুমান হয়।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The speaker creates a false dilemma by unfairly offering only two choices.",
-        "as": "বক্তাই অন্যায়ভাৱে মাত্ৰ দুটা পথ দি ভুৱা দ্বিধা সৃষ্টি কৰে।"
+        "en": "A nation offers many positions, so forcing a choice between only two of them is a false dilemma built on unfair choices.",
+        "as": "ৰাষ্ট্ৰৰ প্ৰতি বহু মনোৱৃত্তি থাকিব পাৰে, সেয়ে মাত্ৰ দুটাত বাছনি বাধ্য কৰাটো অন্যায়ভাৱে সজা ভুৱা দ্বিধা।"
       }
     },
     {
@@ -155,12 +155,12 @@
       },
       "options": [
         {
-          "en": "Follows",
-          "as": "অনুসৰণ কৰে"
-        },
-        {
           "en": "Does not follow",
           "as": "অনুসৰণ নকৰে"
+        },
+        {
+          "en": "Follows",
+          "as": "অনুসৰণ কৰে"
         },
         {
           "en": "Is unrelated",
@@ -171,10 +171,10 @@
           "as": "প্ৰথম কথাৰ বিৰোধী"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Since all squares are rectangles and the figure is a square, it is a rectangle; the conclusion follows.",
-        "as": "সকলো বৰ্গ আয়ত আৰু চিত্ৰখন বৰ্গ, সেয়ে ই আয়ত; সিদ্ধান্ত অনুসৰণ কৰে।"
+        "en": "The first premise covers every square, so this figure falls inside rectangles and the conclusion follows.",
+        "as": "প্ৰথম প্ৰমাণে প্ৰতিটো বৰ্গক সামৰি লয়, সেয়ে চিত্ৰখন আয়তৰ ভিতৰত পৰে, আৰু সিদ্ধান্ত অনুসৰণ কৰে বুলি কোৱা হয়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The strong argument is that smoke harms patients and creates a fire risk.",
-        "as": "সবল যুক্তি হ'ল ধোঁৱাই ৰোগীক ক্ষতি কৰে আৰু জুইৰ আশংকা সৃষ্টি কৰে।"
+        "en": "A ban needs a concrete harm, and smoke harms patients and is a fire risk in a building full of oxygen and beds.",
+        "as": "নিষেধৰ বাবে স্পষ্ট ক্ষতি লাগে, আৰু ধোঁৱাই ৰোগীক ক্ষতি কৰে আৰু অক্সিজেনেৰে ভৰা ঘৰত জুইৰ আশংকা সৃষ্টি কৰে।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The claim is weakened because crime may remain high if social causes are ignored.",
-        "as": "সামাজিক কাৰণ এৰিলে অপৰাধ বেছি থাকিব পাৰে, সেয়ে দাবীটো দুৰ্বল।"
+        "en": "Police act after the fact, so crime may stay high if social causes are ignored and no prevention follows.",
+        "as": "পুলিচে ঘটনাৰ পিছতহে কাম কৰে, সেয়ে সামাজিক কাৰণ এৰিলে অপৰাধ বেছি থাকিব পাৰে, আৰু দাবীটো দুৰ্বল হৈ পৰে।"
       }
     },
     {
@@ -242,12 +242,12 @@
       },
       "options": [
         {
-          "en": "Forms do not exist",
-          "as": "ফৰ্ম নাই"
-        },
-        {
           "en": "A deadline is needed for processing",
           "as": "প্ৰক্ৰিয়াৰ বাবে সময়সীমাৰ প্ৰয়োজন"
+        },
+        {
+          "en": "Forms do not exist",
+          "as": "ফৰ্ম নাই"
         },
         {
           "en": "Offices never open",
@@ -258,10 +258,10 @@
           "as": "5 বজা ৰ’দ উঠা"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The notice assumes a deadline is needed to process the forms.",
-        "as": "জাননীয়ে ধৰি লয় ফৰ্ম প্ৰক্ৰিয়াকৰণৰ বাবে এটা সময়সীমা প্ৰয়োজন।"
+        "en": "A cut-off time serves the office, so the notice assumes a deadline is needed for processing the forms in order.",
+        "as": "সময়সীমাই কাৰ্যালয়ৰ কামত সহায় কৰে, সেয়ে জাননীয়ে ধৰি লয় ফৰ্ম প্ৰক্ৰিয়াকৰণৰ বাবে এটা সময়সীমা প্ৰয়োজন।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The rain warning is a likely cause of many people buying umbrellas.",
-        "as": "বৰষুণৰ সতৰ্কবাণী বহুতে ছাতা কিনাৰ সম্ভাৱ্য কাৰণ।"
+        "en": "People buy umbrellas when rain is expected, so the warning is a likely cause of I rather than the reverse.",
+        "as": "বৰষুণৰ আশাত মানুহে ছাতা কিনে, সেয়ে সতৰ্কবাণী হৈছে I ৰ সম্ভাৱ্য কাৰণ, ওলোটা নহয় বুলি বুজিব পাৰি।"
       }
     },
     {
@@ -300,12 +300,12 @@
       },
       "options": [
         {
-          "en": "To sell more horns",
-          "as": "অধিক হৰ্ণ বিক্ৰী"
-        },
-        {
           "en": "To reduce noise disturbance for children",
           "as": "শিশুৰ বাবে শব্দৰ বিঘিনি কমাবলৈ"
+        },
+        {
+          "en": "To sell more horns",
+          "as": "অধিক হৰ্ণ বিক্ৰী"
         },
         {
           "en": "To increase noise",
@@ -316,10 +316,10 @@
           "as": "বিদ্যালয় বন্ধ কৰিবলৈ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The purpose of a no-honking zone near a school is to reduce noise disturbance for children.",
-        "as": "বিদ্যালয়ৰ ওচৰত হৰ্ণ নিষেধ অঞ্চলৰ উদ্দেশ্য শিশুৰ বাবে শব্দৰ বিঘিনি কমোৱা।"
+        "en": "Children cannot study through sudden loud sound, so a no-honking zone exists to reduce noise disturbance for them.",
+        "as": "হঠাতে হোৱা ডাঙৰ শব্দত শিশুৱে পঢ়িব নোৱাৰে, সেয়ে হৰ্ণ নিষেধ অঞ্চলে তেওঁলোকৰ বাবে শব্দৰ বিঘিনি কমোৱা।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "All metals are elements and copper is a metal, so copper is an element.",
-        "as": "সকলো ধাতু মৌল আৰু তাম ধাতু, সেয়ে তাম এটা মৌল।"
+        "en": "The first premise puts every metal inside the elements, so copper, being a metal, is an element and not a compound.",
+        "as": "প্ৰথম প্ৰমাণে প্ৰতিটো ধাতুক মৌলৰ ভিতৰত ৰাখে, সেয়ে ধাতু হোৱাৰ বাবে তাম এটা মৌল হয়, যৌগ নহয় বুলি জানিব।"
       }
     },
     {
@@ -358,12 +358,12 @@
       },
       "options": [
         {
-          "en": "The meeting starts at 10 am",
-          "as": "সভা 10 বজাত আৰম্ভ"
-        },
-        {
           "en": "Honesty is the best policy",
           "as": "সততা সৰ্বশ্ৰেষ্ঠ নীতি"
+        },
+        {
+          "en": "The meeting starts at 10 am",
+          "as": "সভা 10 বজাত আৰম্ভ"
         },
         {
           "en": "The room has 20 chairs",
@@ -374,10 +374,10 @@
           "as": "পানী H2O"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Honesty is the best policy is a value judgement, not a factual statement.",
-        "as": "সততা সৰ্বশ্ৰেষ্ঠ নীতিটো এটা মূল্য বিচাৰ, তথ্য নহয়।"
+        "en": "'Best' cannot be measured with an instrument, so saying honesty is the best policy expresses a value judgement, not a fact.",
+        "as": "'শ্ৰেষ্ঠ' যন্ত্ৰৰে জোখ নাযায়, সেয়ে সততা সৰ্বশ্ৰেষ্ঠ নীতি বুলি কোৱাটো এটা মূল্য বিচাৰ, তথ্য নহয় বুলি জানিব।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A fall in accidents after installing speed breakers is useful supporting evidence.",
-        "as": "স্পীড ব্ৰেকাৰ লগোৱাৰ পিছত দুৰ্ঘটনা কমাটো উপযোগী সমৰ্থক প্ৰমাণ।"
+        "en": "Before and after counts on the same road are real evidence, and accident numbers fell after installing them on a road.",
+        "as": "একেই পথত পূৰ্বে আৰু পিছত কৰা গণনা প্ৰকৃত প্ৰমাণ, আৰু স্পীড ব্ৰেকাৰ লগোৱাৰ পিছত দুৰ্ঘটনা কমিছে বুলি দেখা যায়।"
       }
     },
     {
@@ -424,18 +424,18 @@
           "as": "বিশ্বৰ সকলো তথ্য নাকচ"
         },
         {
-          "en": "Check sources and independent evidence",
-          "as": "উৎস আৰু স্বাধীন প্ৰমাণ চাওক"
-        },
-        {
           "en": "Choose the report with bigger font",
           "as": "ডাঙৰ আখৰৰ প্ৰতিবেদন বাছক"
+        },
+        {
+          "en": "Check sources and independent evidence",
+          "as": "উৎস আৰু স্বাধীন প্ৰমাণ চাওক"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "When reports contradict, a critical reader should check sources and independent evidence.",
-        "as": "প্ৰতিবেদন বিৰোধী হ'লে সমালোচক পাঠকে উৎস আৰু স্বাধীন প্ৰমাণ পৰীক্ষা কৰা উচিত।"
+        "en": "Two reports cannot both be right, so the reader must check sources and independent evidence before believing either.",
+        "as": "দুয়োটা প্ৰতিবেদন একে সময়ে সত্য হ'ব নোৱাৰে, সেয়ে পাঠকে উৎস আৰু স্বাধীন প্ৰমাণ পৰীক্ষা কৰিব লাগে বুলি শিকনি।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The support is that lack of toilets causes dropouts and health risks, especially for girls.",
-        "as": "শৌচালয় নথকাত, বিশেষকৈ ছোৱালীৰ বাবে, ড্ৰপআউট আৰু স্বাস্থ্যৰ আশংকা সৃষ্টি হয়।"
+        "en": "A facility is funded when its absence causes harm, and lack of toilets causes dropouts and health risk for girls.",
+        "as": "অনুপস্থিতিয়ে ক্ষতি কৰিলেহে সুবিধা দিয়া হয়, আৰু শৌচালয় নথকাত ছোৱালীৰ ড্ৰপআউট আৰু স্বাস্থ্যৰ আশংকা বাঢ়ে।"
       }
     },
     {
@@ -482,18 +482,18 @@
           "as": "কোনো A C নহয়"
         },
         {
-          "en": "Some A are C",
-          "as": "কিছু A হৈছে C"
-        },
-        {
           "en": "All C are A",
           "as": "সকলো C হৈছে A"
+        },
+        {
+          "en": "Some A are C",
+          "as": "কিছু A হৈছে C"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Since some A are B and all B are C, some A must be C.",
-        "as": "কিছু A হৈছে B আৰু সকলো B হৈছে C, সেয়ে কিছু A হৈছে C।"
+        "en": "The B members that are also A must be C, so some A are C, while all A are C cannot be concluded from these premises.",
+        "as": "A ৰ যি সদস্যসকল B, তেওঁলোক C, সেয়ে কিছু A অৱশ্যে C হয়; কিন্তু সকলো A C হয় বুলি নহয় বুলি সিদ্ধান্ত।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The critical question is whether deforestation reduced water absorption and worsened the flood.",
-        "as": "সমালোচনাত্মক প্ৰশ্ন হ'ল বনধ্বংসই পানী শোষণ কমাই বান বেয়া কৰিলে নেকি।"
+        "en": "Trees slow water down, so the useful question is whether deforestation reduced water absorption and worsened the flood.",
+        "as": "গছে পানীৰ গতি লেহেম কৰে, সেয়ে উপযোগী প্ৰশ্ন — বনধ্বংসই পানী শোষণ কমাই বান বেয়া কৰিলে নেকি বুলি সোধা।"
       }
     },
     {
@@ -540,18 +540,18 @@
           "as": "5"
         },
         {
-          "en": "3",
-          "as": "3"
-        },
-        {
           "en": "7",
           "as": "7"
+        },
+        {
+          "en": "3",
+          "as": "3"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "5 apples plus 4 mangoes is 9, so 12 minus 9 equals 3 bananas.",
-        "as": "5 আপেল + 4 আম = 9, সেয়ে 12 − 9 = 3 টা কল।"
+        "en": "Five apples and four mangoes make nine fruits, so the bananas are 12 minus 9, which is 3 bananas in the basket.",
+        "as": "পাঁচটা আপেল আৰু চাৰিটা আম যোগ কৰিলে 9 টা ফল হয়, সেয়ে কল 12 − 9 = 3 টা হয় বুলি গণনা কৰি উলিয়াব পাৰি।"
       }
     },
     {
@@ -569,18 +569,18 @@
           "as": "বৰষুণ হোৱা নাছিল"
         },
         {
-          "en": "Rain is impossible",
-          "as": "বৰষুণ অসম্ভৱ"
-        },
-        {
           "en": "The match may be postponed",
           "as": "খেল স্থগিত হ’ব পাৰে"
+        },
+        {
+          "en": "Rain is impossible",
+          "as": "বৰষুণ অসম্ভৱ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "If sufficient rain postpones a match and it rains, the match may be postponed.",
-        "as": "পৰ্যাপ্ত বৰষুণে খেল স্থগিত কৰে আৰু বৰষুণ হয়, সেয়ে খেল স্থগিত হ'ব পাৰে।"
+        "en": "Sufficient rain is enough on its own, so once it rains the match may be postponed without further conditions.",
+        "as": "পৰ্যাপ্ত বৰষুণেই যথেষ্ট, সেয়ে বৰষুণ হ'লে আন কোনো চৰ্ত নোহোৱাকৈয়ো খেল স্থগিত হ'ব পাৰে বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Slippery slope wrongly claims one small step will inevitably lead to an extreme result without proof.",
-        "as": "শ্লুইপাৰি শ্লোপে প্ৰমাণ নোহোৱাকৈ ভুলকৈ দাবী কৰে যে সৰু খোজে চৰম ফল নিশ্চিত কৰে।"
+        "en": "The chain from small step to extreme result is assumed, so the fallacy claims it will inevitably happen without proof.",
+        "as": "সৰু খোজৰ পৰা চৰম ফললৈ যোৱা শৃংখলটো ধৰি লোৱা হয়, সেয়ে এই ত্ৰুটিয়ে প্ৰমাণ নোহোৱাকৈ নিশ্চিত পৰিণতি দাবী কৰে।"
       }
     },
     {
@@ -627,18 +627,18 @@
           "as": "সমকক্ষ পৰ্যালোচিত গৱেষণা উদ্ধৃত"
         },
         {
-          "en": "Methods are explained",
-          "as": "পদ্ধতি বুজোৱা হয়"
-        },
-        {
           "en": "A celebrity with no expertise is treated as proof",
           "as": "জ্ঞান নথকা চেলিব্ৰিটিক প্ৰমাণ বুলি ধৰা হয়"
+        },
+        {
+          "en": "Methods are explained",
+          "as": "পদ্ধতি বুজোৱা হয়"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Appeal to authority is weak when a celebrity with no expertise is treated as proof.",
-        "as": "সম্পৰ্কিত জ্ঞান নথকা চেলিব্ৰিটিক প্ৰমাণ বুলি ধৰিলে কৰ্তৃত্বৰ আবেদন দুৰ্বল হয়।"
+        "en": "Authority counts only inside its own field, so a celebrity with no expertise being treated as proof makes the appeal weak.",
+        "as": "কৰ্তৃত্ব নিজৰ ক্ষেত্ৰতহে মানি লোৱা হয়, সেয়ে সম্পৰ্কহীন চেলিব্ৰিটিক প্ৰমাণ বুলি ধৰিলে আবেদন দুৰ্বল হয়।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The cautious inference is that the endorsement may have influenced buyers.",
-        "as": "সাৱধান অনুমান হ'ল সমৰ্থনে ক্ৰেতাক প্ৰভাৱিত কৰিব পাৰে।"
+        "en": "A rise after an advert suggests a link but proves none, so the cautious inference is that the endorsement influenced buyers.",
+        "as": "বিজ্ঞাপনৰ পিছত বিক্ৰী বাঢ়িলে সম্পৰ্কৰ আভাস পোৱা যায়, প্ৰমাণ নহয়, সেয়ে সাৱধান অনুমান — সমৰ্থনে ক্ৰেতাক প্ৰভাৱিত কৰিছে।"
       }
     },
     {
@@ -685,24 +685,24 @@
           "as": "মহামাৰী কাল্পনিক"
         },
         {
-          "en": "People already have all vaccines",
-          "as": "সকলোৰে ইতিমধ্যে সকলো টিকা আছে"
-        },
-        {
           "en": "Vaccination can reduce disease spread",
           "as": "টিকাই ৰোগ বিয়পা কমাব পাৰে"
+        },
+        {
+          "en": "People already have all vaccines",
+          "as": "সকলোৰে ইতিমধ্যে সকলো টিকা আছে"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "The plan assumes vaccination can reduce the spread of the disease.",
-        "as": "পৰিকল্পনাটোৱে ধৰি লয় টিকাই ৰোগ বিয়পা কমাব পাৰে।"
+        "en": "Free doses help only if they block transmission, so the plan assumes vaccination can reduce disease spread.",
+        "as": "বিনামূলীয়া টিকাই ৰোগৰ সংক্ৰমণ ৰোধ কৰিলেহে সহায় কৰে, সেয়ে পৰিকল্পনাই ধৰি লয় টিকাই বিয়পা কমাব পাৰে।"
       }
     },
     {
       "q": {
-        "en": "If A is sufficient for B, and A is true, then B is?",
-        "as": "যদি A, B-ৰ বাবে পৰ্যাপ্ত আৰু A সত্য, তেন্তে B?"
+        "en": "If A is sufficient for B, and A holds, then B is?",
+        "as": "A যদি B ৰ বাবে পৰ্যাপ্ত, আৰু A আছে, তেন্তে B কি?"
       },
       "options": [
         {
@@ -724,8 +724,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "If A is sufficient for B and A is true, then B must be true.",
-        "as": "A, B-ৰ বাবে পৰ্যাপ্ত আৰু A সত্য, সেয়ে B সত্য।"
+        "en": "A sufficient condition guarantees the result by itself, so with A true B must also be true and cannot be false.",
+        "as": "পৰ্যাপ্ত চৰ্তে নিজেই ফলাফল নিশ্চিত কৰে, সেয়ে A সত্য হ'লে Bও সত্য হ'ব লাগিব, আৰু B অসত্য হ'ব নোৱাৰে।"
       }
     }
   ]

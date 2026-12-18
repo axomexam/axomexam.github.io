@@ -10,12 +10,12 @@
       },
       "options": [
         {
-          "en": "8",
-          "as": "8"
-        },
-        {
           "en": "10",
           "as": "10"
+        },
+        {
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "20",
@@ -26,10 +26,10 @@
           "as": "15"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Class width = upper limit - lower limit = 20 - 10 = 10. The frequency (8) does not affect the width.",
-        "as": "শ্ৰেণী প্ৰস্থ = উচ্চ সীমা - নিম্ন সীমা = 20 - 10 = 10। কম্পাঙ্ক (8)এ প্ৰস্থত প্ৰভাৱ নেপেলায়।"
+        "en": "Class width is the gap between the two limits, 20 − 10 = 10, while 8 is the frequency of the class and plays no part in the width.",
+        "as": "শ্ৰেণী প্ৰস্থ দুয়ো সীমাৰ ব্যৱধান, 20 − 10 = 10 হয়। আনহাতে 8 হৈছে শ্ৰেণীটোৰ কম্পাঙ্ক, প্ৰস্থত ইয়াৰ ভূমিকা নাই।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Class mark = (lower limit + upper limit) / 2 = (30 + 40) / 2 = 35.",
-        "as": "শ্ৰেণী চিহ্ন = (নিম্ন সীমা + উচ্চ সীমা) / 2 = (30 + 40) / 2 = 35।"
+        "en": "Class mark is the midpoint of the limits, (30 + 40)/2 = 35, while 10 is the width of the class and 30 and 40 are its edges.",
+        "as": "শ্ৰেণী চিহ্ন সীমা দুটাৰ মধ্যবিন্দু, (30 + 40)/2 = 35 হয়। আনহাতে 10 শ্ৰেণীৰ প্ৰস্থ আৰু 30, 40 তাৰ দুই সীমা।"
       }
     },
     {
@@ -68,12 +68,12 @@
       },
       "options": [
         {
-          "en": "Ungrouped data",
-          "as": "অগোটৱা তথ্য"
-        },
-        {
           "en": "Grouped continuous data",
           "as": "গোটৱা অবিচ্ছিন্ন তথ্য"
+        },
+        {
+          "en": "Ungrouped data",
+          "as": "অগোটৱা তথ্য"
         },
         {
           "en": "Qualitative data only",
@@ -84,10 +84,10 @@
           "as": "কেৱল সময় শ্ৰেণী"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "A histogram displays grouped continuous data using adjacent bars whose heights equal the class frequencies.",
-        "as": "হিষ্টোগ্ৰামে গোটৱা অবিচ্ছিন্ন তথ্য দেখুৱায়, য'ত সংলগ্ন দণ্ডৰ উচ্চতা শ্ৰেণী কম্পাঙ্কৰ সমান হয়।"
+        "en": "A histogram needs classes that sit next to each other with no gaps, so it suits grouped continuous data, while ungrouped or qualitative data need a bar chart or a pie chart.",
+        "as": "হিষ্টোগ্ৰামত শ্ৰেণীবোৰৰ মাজত ফাঁক নাথাকে, সেয়ে ই গোটৱা অবিচ্ছিন্ন তথ্যৰ বাবে উপযুক্ত। আনহাতে অবিন্যস্ত বা গুণগত তথ্যৰ বাবে দণ্ডচিত্ৰ বা পাই চাৰ্ট লাগে।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "A frequency polygon is formed by joining the mid-points of the tops of adjacent histogram bars by straight lines.",
-        "as": "কম্পাঙ্ক বহুভুজ গঠন হয় হিষ্টোগ্ৰাম দণ্ডৰ শীৰ্ষৰ মধ্যবিন্দুবোৰ চৰিয়াৰেখাৰে সংযোগ কৰি।"
+        "en": "A frequency polygon joins the mid-points of the tops of the histogram bars, not the class limits or the frequencies alone, so the shape follows the distribution.",
+        "as": "কম্পাঙ্ক বহুভুজে হিষ্টোগ্ৰাম দণ্ডৰ শীৰ্ষৰ মধ্যবিন্দুবোৰ সংযোগ কৰে, শ্ৰেণী সীমা বা কেৱল কম্পাঙ্ক নহয়। সেয়ে ই বণ্টনৰ আকৃতি অনুসৰণ কৰে।"
       }
     },
     {
@@ -126,26 +126,26 @@
       },
       "options": [
         {
-          "en": "Simple frequency",
-          "as": "সৰল কম্পাঙ্ক"
+          "en": "Cumulative frequency",
+          "as": "সঞ্চিত কম্পাঙ্ক"
         },
         {
           "en": "Relative frequency",
           "as": "আপেক্ষিক কম্পাঙ্ক"
         },
         {
-          "en": "Cumulative frequency",
-          "as": "সঞ্চিত কম্পাঙ্ক"
+          "en": "Simple frequency",
+          "as": "সৰল কম্পাঙ্ক"
         },
         {
           "en": "Class interval",
           "as": "শ্ৰেণী ব্যৱধান"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "An ogive is the graph of cumulative frequency plotted against class limits.",
-        "as": "অ'জাইভ হৈছে শ্ৰেণী সীমাৰ বিপৰীতে অংকন কৰা সঞ্চিত কম্পাঙ্কৰ লেখ।"
+        "en": "An ogive plots cumulative frequency, not the simple frequency, against the class limits, so it rises steadily to the total N.",
+        "as": "অ'জাইভে শ্ৰেণী সীমাৰ বিপৰীতে সঞ্চিত কম্পাঙ্ক অংকন কৰে, কেৱল কম্পাঙ্ক নহয়, সেয়ে ই মুঠ N লৈকে ক্ৰমে বাঢ়ে।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The median of grouped data is read from the ogive as the value corresponding to cumulative frequency N/2.",
-        "as": "গোটৱা তথ্যৰ মধ্যমা অ'জাইভৰ পৰা N/2 সঞ্চিত কম্পাঙ্কৰ সংশ্লিষ্ট মান হিচাপে পঢ়া হয়।"
+        "en": "The median is the value at cumulative frequency N/2, and the ogive is the curve that shows cumulative frequency, so the median is read from the ogive.",
+        "as": "মধ্যমা হৈছে N/2 সঞ্চিত কম্পাঙ্কৰ মান, আৰু অ'জাইভেই সঞ্চিত কম্পাঙ্ক দেখুওৱা লেখ। সেয়ে মধ্যমা অ'জাইভৰ পৰা পঢ়া যায়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "In an exclusive interval 10–20, the lower limit 10 is included while the upper limit 20 is excluded.",
-        "as": "বৰ্জনমূলক ব্যৱধান 10–20 ত নিম্ন সীমা 10 অন্তৰ্ভুক্ত আৰু উচ্চ সীমা 20 বৰ্জিত হয়।"
+        "en": "In an exclusive interval 10–20 the lower limit 10 is included while the upper limit 20 is excluded, and an inclusive interval would take both ends.",
+        "as": "বৰ্জনমূলক ব্যৱধান 10–20 ত নিম্ন সীমা 10 অন্তৰ্ভুক্ত আৰু উচ্চ সীমা 20 বৰ্জিত হয় বুলি জানিব। আনহাতে দুয়ো সীমা ধৰা হ'লে ই সমাবেশমূলক ব্যৱধান হ'লহেঁতেন।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The sum of all frequencies gives the total number of observations, denoted by N or Σf.",
-        "as": "সকলো কম্পাঙ্কৰ যোগফলে মুঠ নিৰীক্ষণ সংখ্যা দিয়ে, যাক N বা Σf ৰে সূচোৱা হয়।"
+        "en": "Adding every frequency counts all the observations, and that total is written N or Σf, while a single class frequency is only one part of it.",
+        "as": "সকলো কম্পাঙ্ক যোগ কৰিলে মুঠ নিৰীক্ষণ গণনা হয়, আৰু সেই যোগফলক N বা Σf বুলি লিখা হয়। আনহাতে এটা শ্ৰেণী কম্পাঙ্ক তাৰ এটা অংশহে।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Cumulative frequency of 10–20 = 5 + 8 = 13, adding all frequencies up to and including that class.",
-        "as": "10–20 ৰ সঞ্চিত কম্পাঙ্ক = 5 + 8 = 13, সেই শ্ৰেণীলৈকে সকলো কম্পাঙ্ক যোগ কৰি পোৱা যায়।"
+        "en": "Cumulative frequency adds every class up to and including 10–20, so 5 + 8 = 13, while 8 is only that class's own frequency.",
+        "as": "সঞ্চিত কম্পাঙ্কই 10–20 লৈকে সকলো শ্ৰেণী যোগ কৰে, সেয়ে 5 + 8 = 13 হয়। আনহাতে 8 কেৱল সেই শ্ৰেণীৰ নিজৰ কম্পাঙ্ক।"
       }
     },
     {
@@ -271,12 +271,12 @@
       },
       "options": [
         {
-          "en": "Lowest frequency",
-          "as": "সৰ্বনিম্ন কম্পাঙ্ক"
-        },
-        {
           "en": "Highest frequency",
           "as": "সৰ্বোচ্চ কম্পাঙ্ক"
+        },
+        {
+          "en": "Lowest frequency",
+          "as": "সৰ্বনিম্ন কম্পাঙ্ক"
         },
         {
           "en": "Middle frequency",
@@ -287,16 +287,16 @@
           "as": "শূন্য কম্পাঙ্ক"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The modal class is the class having the maximum (highest) frequency in the distribution.",
-        "as": "প্ৰচলক শ্ৰেণী হৈছে বণ্টনৰ সৰ্বোচ্চ কম্পাঙ্ক থকা শ্ৰেণী।"
+        "en": "The modal class is the one with the most observations, that is the highest frequency, while the lowest frequency marks the least common class.",
+        "as": "প্ৰচলক শ্ৰেণী হৈছে সৰ্বাধিক নিৰীক্ষণ থকা শ্ৰেণী, অৰ্থাৎ সৰ্বোচ্চ কম্পাঙ্ক। আনহাতে সৰ্বনিম্ন কম্পাঙ্কে কম ঘটা শ্ৰেণীক সূচায়।"
       }
     },
     {
       "q": {
-        "en": "For classes 0–10 (f=4), 10–20 (f=10), 20–30 (f=6), the modal class is:",
-        "as": "শ্ৰেণী 0–10 (f=4), 10–20 (f=10), 20–30 (f=6) ৰ বাবে প্ৰচলক শ্ৰেণী কি?"
+        "en": "In a distribution the class marks 5, 15 and 25 have frequencies 4, 10 and 6. The modal class is:",
+        "as": "এক বণ্টনত শ্ৰেণী চিহ্ন 5, 15 আৰু 25 ৰ কম্পাঙ্ক ক্ৰমে 4, 10 আৰু 6। প্ৰচলক শ্ৰেণী কোনটো?"
       },
       "options": [
         {
@@ -318,8 +318,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The highest frequency is 10, which belongs to class 10–20, so 10–20 is the modal class.",
-        "as": "সৰ্বোচ্চ কম্পাঙ্ক 10, যি 10–20 শ্ৰেণীৰ, সেয়ে 10–20 প্ৰচলক শ্ৰেণী।"
+        "en": "The highest frequency is 10, and it belongs to the class mark 15, which sits in the class 10–20, so that is the modal class.",
+        "as": "সৰ্বোচ্চ কম্পাঙ্ক 10, আৰু ই শ্ৰেণী চিহ্ন 15 ৰ, যি 10–20 শ্ৰেণীত পৰে বুলি জানিব। সেয়ে 10–20 প্ৰচলক শ্ৰেণী হয়।"
       }
     },
     {
@@ -329,12 +329,12 @@
       },
       "options": [
         {
-          "en": "Bars",
-          "as": "দণ্ড"
-        },
-        {
           "en": "Sectors of a circle",
           "as": "বৃত্তৰ খণ্ড"
+        },
+        {
+          "en": "Bars",
+          "as": "দণ্ড"
         },
         {
           "en": "Points",
@@ -345,10 +345,10 @@
           "as": "ৰেখা"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "A pie chart represents data as sectors (slices) of a circle, each sector proportional to its value.",
-        "as": "পাই চাৰ্টে তথ্য বৃত্তৰ খণ্ড (ছেক্টৰ) হিচাপে প্ৰতিনিধিত্ব কৰে, প্ৰতিটো খণ্ড তাৰ মানৰ সমানুপাতিক।"
+        "en": "A pie chart divides a circle into sectors, one for each category, and each sector's angle is proportional to its share, while bars belong to a bar diagram.",
+        "as": "পাই চাৰ্টে বৃত্তক খণ্ডত ভাগ কৰে, প্ৰতিটো শ্ৰেণীৰ বাবে এটা, আৰু প্ৰতিটো খণ্ডৰ কোণ তাৰ অংশৰ সমানুপাতিক। আনহাতে দণ্ড দণ্ডচিত্ৰৰ।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A pie chart is a full circle, so its total angle is 360°.",
-        "as": "পাই চাৰ্ট এটা সম্পূৰ্ণ বৃত্ত, সেয়ে ইয়াৰ মুঠ কোণ 360°।"
+        "en": "The sectors of a pie chart together fill one complete circle, so their angles must add to 360°, while 180° would be only a half turn.",
+        "as": "পাই চাৰ্টৰ খণ্ডবোৰে মিলি এটা সম্পূৰ্ণ বৃত্ত পূৰণ কৰে, সেয়ে কোণবোৰৰ যোগফল 360° হয়। আনহাতে 180° কেৱল আধা ঘূৰণ।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Angle = (25/100) × 360° = 90°.",
-        "as": "কোণ = (25/100) × 360° = 90°।"
+        "en": "The angle is the share of the whole circle, (25/100) × 360° = 90°, while 25° would treat the percentage as if it were already degrees.",
+        "as": "কোণ হৈছে সম্পূৰ্ণ বৃত্তৰ অংশ, (25/100) × 360° = 90° পোৱা যায়। আনহাতে 25° ত শতাংশকেই ডিগ্ৰী বুলি ধৰা হয় বুলি জানিব।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A bar diagram is best suited for comparing the magnitudes of different categories side by side.",
-        "as": "দণ্ডচিত্ৰ বিভিন্ন শ্ৰেণীৰ মান পাশাপাশি তুলনা কৰিবলৈ সৰ্বাধিক উপযোগী।"
+        "en": "Bars of equal width set side by side make the sizes of different categories easy to compare, while parts of a whole are better shown by a pie chart.",
+        "as": "সমান প্ৰস্থৰ দণ্ড পাশাপাশি ৰাখিলে বিভিন্ন শ্ৰেণীৰ মান সহজে তুলনা কৰিব পাৰি। আনহাতে সম্পূৰ্ণৰ অংশ দেখুৱাবলৈ পাই চাৰ্ট ভাল।"
       }
     },
     {
@@ -446,25 +446,25 @@
       "options": [
         {
           "en": "Σf / Σx",
-          "as": "Σf / Σx"
+          "as": "মুঠ কম্পাঙ্ক / x ৰ যোগফল"
         },
         {
           "en": "Σfx / Σf",
-          "as": "Σfx / Σf"
+          "as": "fx ৰ যোগফল / মুঠ কম্পাঙ্ক"
         },
         {
           "en": "Σx / n",
-          "as": "Σx / n"
+          "as": "x ৰ যোগফল / n"
         },
         {
           "en": "Σf / n",
-          "as": "Σf / n"
+          "as": "মুঠ কম্পাঙ্ক / n"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "For grouped data by the direct method, mean = Σfx / Σf, where x is the class mark.",
-        "as": "প্ৰত্যক্ষ পদ্ধতিৰে গোটৱা তথ্যৰ গড় = Σfx / Σf, য'ত x হৈছে শ্ৰেণী চিহ্ন।"
+        "en": "The direct method multiplies each class mark by its frequency, adds the products and divides by the total frequency, Σfx / Σf, while Σx / n suits ungrouped data.",
+        "as": "প্ৰত্যক্ষ পদ্ধতিত শ্ৰেণী চিহ্নক কম্পাঙ্কৰে গুণি যোগফলক মুঠ কম্পাঙ্কৰে হৰণ কৰা হয়, অৰ্থাৎ fx ৰ যোগফল / মুঠ কম্পাঙ্ক।"
       }
     },
     {
@@ -478,22 +478,22 @@
           "as": "15"
         },
         {
-          "en": "18",
-          "as": "18"
+          "en": "10",
+          "as": "10"
         },
         {
           "en": "20",
           "as": "20"
         },
         {
-          "en": "10",
-          "as": "10"
+          "en": "18",
+          "as": "18"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Class marks are 5, 15, 25. Mean = (2×5 + 3×15 + 5×25) / (2+3+5) = 180/10 = 18.",
-        "as": "শ্ৰেণী চিহ্ন 5, 15, 25। গড় = (2×5 + 3×15 + 5×25) / (2+3+5) = 180/10 = 18।"
+        "en": "The class marks are 5, 15 and 25, so Σfx = 10 + 45 + 125 = 180 and Σf = 10, giving a mean of 18, while 15 is the middle class mark alone.",
+        "as": "শ্ৰেণী চিহ্ন 5, 15, 25, সেয়ে fx ৰ যোগফল = 10 + 45 + 125 = 180 আৰু মুঠ কম্পাঙ্ক 10, গড় 18 হয়। আনহাতে 15 কেৱল মাজৰ শ্ৰেণী চিহ্ন।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Relative frequency = class frequency / total frequency (Σf).",
-        "as": "আপেক্ষিক কম্পাঙ্ক = শ্ৰেণী কম্পাঙ্ক / মুঠ কম্পাঙ্ক (Σf)।"
+        "en": "Relative frequency compares a class with the whole set, so it divides the class frequency by the total frequency, while the class width has nothing to do with it.",
+        "as": "আপেক্ষিক কম্পাঙ্কে এটা শ্ৰেণীক গোটেই তথ্যৰ সৈতে তুলনা কৰে, সেয়ে শ্ৰেণী কম্পাঙ্কক মুঠ কম্পাঙ্কৰে হৰণ কৰা হয়। শ্ৰেণী প্ৰস্থৰ সম্পৰ্ক নাই।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "In a less-than ogive, cumulative frequencies are plotted against the upper class limits and joined.",
-        "as": "কম-তকৈ অ'জাইভত সঞ্চিত কম্পাঙ্ক উচ্চ শ্ৰেণী সীমাৰ বিপৰীতে অংকন কৰি সংযোগ কৰা হয়।"
+        "en": "A less-than ogive counts observations up to a limit, so it plots cumulative frequency against the upper class limits, while the lower limits belong to the more-than ogive.",
+        "as": "কম-তকৈ অ'জাইভে এটা সীমালৈকে নিৰীক্ষণ গণে, সেয়ে সঞ্চিত কম্পাঙ্ক উচ্চ শ্ৰেণী সীমাৰ বিপৰীতে অংকন কৰা হয়। আনহাতে নিম্ন সীমা বেছি-তকৈ অ'জাইভৰ।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Class interval (width) = upper class limit − lower class limit.",
-        "as": "শ্ৰেণী ব্যৱধান (প্ৰস্থ) = উচ্চ শ্ৰেণী সীমা − নিম্ন শ্ৰেণী সীমা।"
+        "en": "Subtracting the lower limit from the upper limit gives the class interval or width, while the class mark is the midpoint of the same two limits.",
+        "as": "উচ্চ সীমাৰ পৰা নিম্ন সীমা বাদ দিলে শ্ৰেণী ব্যৱধান বা প্ৰস্থ পোৱা যায়। আনহাতে শ্ৰেণী চিহ্ন একেই দুই সীমাৰ মধ্যবিন্দু।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Data already collected and published by others (reports, records) are called secondary data.",
-        "as": "আনৰ দ্বাৰা আগতে সংগ্ৰহ আৰু প্ৰকাশ কৰা তথ্যক (প্ৰতিবেদন, অভিলেখ) গৌণ তথ্য বোলে।"
+        "en": "Data already gathered and published by someone else are secondary data, while data the investigator collects first-hand are primary data.",
+        "as": "আন কোনোৱে আগতে সংগ্ৰহ আৰু প্ৰকাশ কৰা তথ্য গৌণ তথ্য। আনহাতে গৱেষকে নিজে সংগ্ৰহ কৰা তথ্য প্ৰাথমিক তথ্য।"
       }
     },
     {
@@ -623,22 +623,22 @@
           "as": "ব্যৱধানৰ যিকোনো মান"
         },
         {
-          "en": "Only isolated values",
-          "as": "কেৱল পৃথক মান"
+          "en": "Only negative values",
+          "as": "কেৱল ঋণাত্মক মান"
         },
         {
           "en": "Only percentages",
           "as": "কেৱল শতাংশ"
         },
         {
-          "en": "Only negative values",
-          "as": "কেৱল ঋণাত্মক মান"
+          "en": "Only isolated values",
+          "as": "কেৱল পৃথক মান"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "A discrete variable takes only isolated (distinct) values and cannot take every value in an interval.",
-        "as": "বিচ্ছিন্ন চলকে কেৱল পৃথক (স্পষ্ট) মান লয়, ব্যৱধানৰ প্ৰতিটো মান ল'ব নোৱাৰে।"
+        "en": "A discrete variable takes only isolated distinct values and cannot take every value in an interval, while a continuous variable can take any value in between.",
+        "as": "বিচ্ছিন্ন চলকে কেৱল পৃথক (স্পষ্ট) মান লয়, ব্যৱধানৰ প্ৰতিটো মান ল'ব নোৱাৰে বুলি জানিব। আনহাতে অবিচ্ছিন্ন চলকে যিকোনো মান ল'ব পাৰে।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The number of students is a count that takes only whole isolated values, so it is a discrete variable.",
-        "as": "ছাত্ৰৰ সংখ্যা এটা গণনা যি কেৱল পূৰ্ণসংখ্যা মান লয়, সেয়ে ই বিচ্ছিন্ন চলক।"
+        "en": "The number of students is a count that takes only whole isolated values, so it is a discrete variable, while a measurement such as height is continuous.",
+        "as": "ছাত্ৰৰ সংখ্যা এটা গণনা যি কেৱল পূৰ্ণসংখ্যা মান লয়, সেয়ে ই বিচ্ছিন্ন চলক হয়। আনহাতে উচ্চতাৰ দৰে জোখ অবিচ্ছিন্ন চলক।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Height can take any value within a range, so it is a continuous variable.",
-        "as": "উচ্চতাই এটা পৰিসৰৰ ভিতৰত যিকোনো মান ল'ব পাৰে, সেয়ে ই অবিচ্ছিন্ন চলক।"
+        "en": "Height can take any value in a range, including fractions, so it is continuous, while a count such as the number of students is discrete.",
+        "as": "উচ্চতাই এটা পৰিসৰৰ ভিতৰত যিকোনো মান ল'ব পাৰে, ভগ্নাংশকে ধৰি, সেয়ে ই অবিচ্ছিন্ন। আনহাতে ছাত্ৰৰ সংখ্যাৰ দৰে গণনা বিচ্ছিন্ন।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Percentage = (90/360) × 100 = 25%.",
-        "as": "শতাংশ = (90/360) × 100 = 25%।"
+        "en": "The share is the angle over the whole turn, (90/360) × 100 = 25%, while 90% would treat the 90° as if it were already a percentage.",
+        "as": "অংশ = কোণ / সম্পূৰ্ণ ঘূৰণ × 100 = (90/360) × 100 = 25% হয়। আনহাতে 90% ত 90° কেই শতাংশ বুলি ধৰা হয়।"
       }
     }
   ]

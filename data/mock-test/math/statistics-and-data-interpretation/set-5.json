@@ -10,12 +10,12 @@
       },
       "options": [
         {
-          "en": "28",
-          "as": "28"
-        },
-        {
           "en": "30",
           "as": "30"
+        },
+        {
+          "en": "28",
+          "as": "28"
         },
         {
           "en": "32",
@@ -26,10 +26,10 @@
           "as": "26"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Add all class frequencies: 4 + 6 + 10 + 8 + 2 = 30 students.",
-        "as": "তালিকাত দিয়া আটাইবোৰ কম্পাঙ্ক যোগ কৰিলে 4 + 6 + 10 + 8 + 2 = 30 জন ছাত্ৰ পোৱা যায়।"
+        "en": "The classes hold 4, 6, 10, 8 and 2 students, and the five add to 30, while 32 would be the total if the last class held 4.",
+        "as": "শ্ৰেণীবোৰত 4, 6, 10, 8 আৰু 2 জন ছাত্ৰ আছে, আৰু পাঁচোটাই যোগ দি 30 হয়। আনহাতে শেষ শ্ৰেণীত 4 জন হ'লে 32 হ'লহেঁতেন।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The modal class is the class with the highest frequency; 20-30 has 10 students, the maximum.",
-        "as": "প্ৰচলক শ্ৰেণী হ'ল সৰ্বাধিক কম্পাঙ্ক থকা শ্ৰেণী; 20-30 শ্ৰেণীত 10 জন ছাত্ৰ আছে, যি সৰ্বাধিক।"
+        "en": "The modal class carries the largest frequency, and 20–30 holds 10 students against 8, 6, 4 and 2 for the others, while 10–20 holds only 6.",
+        "as": "প্ৰচলক শ্ৰেণীত সৰ্বাধিক কম্পাঙ্ক থাকে, আৰু 20–30 ত 10 জন ছাত্ৰ, আনবোৰত 8, 6, 4 আৰু 2। আনহাতে 10–20 ত মাত্ৰ 6 জন।"
       }
     },
     {
@@ -68,26 +68,26 @@
       },
       "options": [
         {
-          "en": "10",
-          "as": "10"
+          "en": "20",
+          "as": "20"
         },
         {
           "en": "16",
           "as": "16"
         },
         {
-          "en": "20",
-          "as": "20"
+          "en": "10",
+          "as": "10"
         },
         {
           "en": "18",
           "as": "18"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Students scoring less than 30 = 4 + 6 + 10 = 20.",
-        "as": "30 তকৈ কম নম্বৰ পোৱা ছাত্ৰ = 4 + 6 + 10 = 20 জন।"
+        "en": "Below 30 means the first three classes only, 4 + 6 + 10 = 20, while adding the 30–40 class as well would give 28.",
+        "as": "30 তকৈ কম মানে প্ৰথম তিনি শ্ৰেণী, 4 + 6 + 10 = 20 জন ছাত্ৰ পোৱা যায়। আনহাতে 30–40 শ্ৰেণীও যোগ কৰিলে 28 হ'লহেঁতেন বুলি জানিব।"
       }
     },
     {
@@ -116,7 +116,7 @@
       "correct": 1,
       "explanation": {
         "en": "N = 30, so N/2 = 15; cumulative frequencies are 4, 10 and 20, and 15 is first crossed in the 20-30 class.",
-        "as": "মুঠ N = 30, গতিকে N/2 = 15; সংচিতি কম্পাঙ্ক 4, 10, 20 আৰু 15 প্ৰথমে 20-30 শ্ৰেণীত অতিক্ৰম কৰে, গতিকে মধ্যমা শ্ৰেণী 20-30।"
+        "as": "মুঠ N = 30, গতিকে N/2 = 15; সঞ্চিত কম্পাঙ্ক 4, 10, 20 আৰু 15 প্ৰথমে 20-30 শ্ৰেণীত অতিক্ৰম কৰে, গতিকে মধ্যমা শ্ৰেণী 20-30।"
       }
     },
     {
@@ -130,22 +130,22 @@
           "as": "280 টকা"
         },
         {
-          "en": "Rs. 300",
-          "as": "300 টকা"
+          "en": "Rs. 250",
+          "as": "250 টকা"
         },
         {
           "en": "Rs. 320",
           "as": "320 টকা"
         },
         {
-          "en": "Rs. 250",
-          "as": "250 টকা"
+          "en": "Rs. 300",
+          "as": "300 টকা"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Mean = (200 + 250 + 300 + 350 + 400)/5 = 1500/5 = Rs. 300.",
-        "as": "গড় = (200 + 250 + 300 + 350 + 400)/5 = 1500/5 = 300 টকা।"
+        "en": "The five days add to Rs. 1500, and 1500/5 gives Rs. 300, while Rs. 250 is simply the second day's sale and Rs. 280 is not a divisor of 1500.",
+        "as": "পাঁচ দিনৰ যোগফল 1500 টকা, আৰু 1500/5 ৰ পৰা 300 টকা পোৱা যায়। আনহাতে 250 টকা কেৱল দ্বিতীয় দিনৰ বিক্ৰী।"
       }
     },
     {
@@ -173,14 +173,14 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Mean = (2 + 0 + 4 + 6 + 3 + 3)/6 = 18/6 = 3 cm.",
-        "as": "গড় = (2 + 0 + 4 + 6 + 3 + 3)/6 = 18/6 = 3 ছেমি।"
+        "en": "The six days add to 18 cm, and 18/6 gives 3 cm, while 18 cm is the total rainfall and not the daily average.",
+        "as": "ছয় দিনৰ যোগফল 18 ছেমি, আৰু 18/6 ৰ পৰা 3 ছেমি পোৱা যায়। আনহাতে 18 ছেমি মুঠ বৰষুণ, দৈনিক গড় নহয় বুলি জানিব।"
       }
     },
     {
       "q": {
-        "en": "A company's profit (Rs. crore): 2018: 10, 2019: 12, 2020: 9, 2021: 15. The year of lowest profit is:",
-        "as": "এটা কোম্পানীৰ লাভ (কোটি টকা): 2018: 10, 2019: 12, 2020: 9, 2021: 15। সৰ্বনিম্ন লাভৰ বছৰ কোনটো?"
+        "en": "A company's profits for the four years from 2018 are 10, 12, 9 and 15 crore. The year of lowest profit is:",
+        "as": "এটা কোম্পানীৰ 2018 চনৰ পৰা চাৰিটা বছৰৰ লাভ ক্ৰমে 10, 12, 9 আৰু 15 কোটি টকা। আটাইতকৈ কম লাভৰ বছৰটো:"
       },
       "options": [
         {
@@ -202,8 +202,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Profits are 10, 12, 9 and 15 crore; the lowest value is 9, in 2020.",
-        "as": "লাভসমূহ 10, 12, 9 আৰু 15 কোটি; সৰ্বনিম্ন মান 9, যি 2020 চনত।"
+        "en": "The four profits are 10, 12, 9 and 15 crore for 2018 to 2021 in order, and the smallest is the third, 9 crore, which belongs to 2020.",
+        "as": "2018 ৰ পৰা 2021 লৈ ক্ৰমে লাভ 10, 12, 9 আৰু 15 কোটি, আৰু আটাইতকৈ সৰু তৃতীয়টো, 9 কোটি, যি 2020 চনত পৰে বুলি জানিব।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Percentage increase = ((15 - 10)/10) x 100 = 50%.",
-        "as": "শতাংশ বৃদ্ধি = ((15 - 10)/10) x 100 = 50%।"
+        "en": "The base is the 2018 profit of 10 crore, so (15 − 10)/10 × 100 = 50%, while 15% would wrongly divide by 100 instead of 10.",
+        "as": "আধাৰ 2018 ৰ 10 কোটি, সেয়ে (15 − 10)/10 × 100 = 50% পোৱা যায়। আনহাতে 15% ত 10 ৰ সলনি 100 ৰে হৰণ কৰা হয় বুলি জানিব।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Total = 100; tea share = (40/100) x 360 = 144 degrees.",
-        "as": "মুঠ = 100; চাহৰ অংশ = (40/100) x 360 = 144 ডিগ্ৰী।"
+        "en": "Tea is 40 of the 100 crore total, so its sector is (40/100) × 360° = 144°, while 90° would be a quarter of the circle.",
+        "as": "মুঠ 100 কোটিৰ ভিতৰত চাহ 40, সেয়ে খণ্ডটো (40/100) × 360° = 144° হয়। আনহাতে 90° বৃত্তৰ এক চতুৰ্থাংশহে।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Oil : Jute = 30 : 20 = 3 : 2.",
-        "as": "তেল : পাট = 30 : 20 = 3 : 2।"
+        "en": "Oil is 30 and jute 20, and dividing both by 10 gives 3 : 2, while 2 : 3 would reverse the order of the two.",
+        "as": "তেল 30 আৰু পাট 20, দুয়োটাক 10 ৰে হৰণ কৰিলে 3 : 2 পোৱা যায়। আনহাতে 2 : 3 ত দুয়োটাৰ ক্ৰম ওলোটা হয় বুলি জানিব।"
       }
     },
     {
@@ -318,14 +318,14 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The values are already in order; for 7 items the median is the 4th value = 20 years.",
-        "as": "মানসমূহ আগতেৱে ক্ৰমানুসৰি সজোৱা; 7 টা মানৰ মধ্যমা 4th মান = 20 বছৰ।"
+        "en": "Seven values in order put the median at the fourth, which is 20 years, while 18 and 22 are the third and fifth values.",
+        "as": "ক্ৰমত সজোৱা সাতটা মানৰ মধ্যমা চতুৰ্থটো, অৰ্থাৎ 20 বছৰ পোৱা যায়। আনহাতে 18 তৃতীয় আৰু 22 পঞ্চম মান বুলি জানিব।"
       }
     },
     {
       "q": {
-        "en": "A factory produces 120, 150, 180 and 150 units in 4 weeks. The average weekly production is:",
-        "as": "এটা কাৰখানাই 4 সপ্তাহত 120, 150, 180 আৰু 150 একক উৎপাদন কৰে। গড় সাপ্তাহিক উৎপাদন কিমান?"
+        "en": "A factory produces 110, 130, 170 and 190 units in 4 weeks. The average weekly production is:",
+        "as": "এটা কাৰখানাই 4 সপ্তাহত ক্ৰমে 110, 130, 170 আৰু 190 একক উৎপাদন কৰে। সাপ্তাহিক গড় উৎপাদন কিমান?"
       },
       "options": [
         {
@@ -347,8 +347,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Average = (120 + 150 + 180 + 150)/4 = 600/4 = 150 units.",
-        "as": "গড় = (120 + 150 + 180 + 150)/4 = 600/4 = 150 একক।"
+        "en": "The four weeks add to 600 units, and 600/4 gives 150 units, while 160 would need a total of 640 units instead.",
+        "as": "চাৰি সপ্তাহৰ যোগফল 600 একক, আৰু 600/4 ৰ পৰা 150 একক পোৱা যায়। আনহাতে 160 হ'বলৈ মুঠ 640 একক লাগিব বুলি জানিব।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Average = (70 + 80 + 75 + 85)/4 = 310/4 = 77.5%.",
-        "as": "গড় = (70 + 80 + 75 + 85)/4 = 310/4 = 77.5%।"
+        "en": "The four rates add to 310, and 310/4 gives 77.5%, while 78% would need the four rates to add to 312 instead of 310.",
+        "as": "চাৰিওটা হাৰৰ যোগফল 310, আৰু 310/4 ৰ পৰা 77.5% পোৱা যায়। আনহাতে 78% হ'বলৈ যোগফল 312 লাগিব বুলি জানিব।"
       }
     },
     {
@@ -405,7 +405,7 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A line graph plots values against time, so it best shows the trend of population over the years.",
+        "en": "A line graph puts time on one axis, so it shows how a value rises or falls over the years, which is exactly the trend of the population.",
         "as": "ৰেখাচিত্ৰই সময়ৰ লগে লগে মানৰ পৰিৱৰ্তন দেখুৱায়, গতিকে বছৰ অনুসৰি জনসংখ্যাৰ প্ৰৱণতা অধ্যয়ন কৰিবলৈ ই সৰ্বাধিক উপযোগী।"
       }
     },
@@ -424,18 +424,18 @@
           "as": "শূন্য"
         },
         {
-          "en": "Positive",
-          "as": "ধনাত্মক"
-        },
-        {
           "en": "Undefined",
           "as": "অনিৰ্ধাৰিত"
+        },
+        {
+          "en": "Positive",
+          "as": "ধনাত্মক"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "When two variables move in the same direction, one rises as the other rises, giving positive correlation.",
-        "as": "দুটা চলক একে দিশত গতি কৰিলে এটা বঢ়াৰ লগে লগে আনটোও বাঢ়ে, গতিকে সহসম্বন্ধ ধনাত্মক হয়।"
+        "en": "When both variables rise and fall together the correlation is positive, while a negative value would mean one falls as the other rises.",
+        "as": "দুয়োটা চলক একেলগে বাঢ়ে বা কমে তেতিয়া সহসম্বন্ধ ধনাত্মক হয়। আনহাতে ঋণাত্মক মানে এটা বাঢ়িলে আনটো কমে।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "An index of 140 means a rise of 40 above the base of 100, i.e. a 40% increase.",
-        "as": "সূচকাংক 140 অৰ্থাৎ আধাৰ 100 ৰ পৰা 40 বৃদ্ধি, গতিকে মূল্য বৃদ্ধি = 40%।"
+        "en": "An index of 140 is 40 points above the base of 100, so prices rose by 40%, while 140% would be the index value itself.",
+        "as": "সূচকাংক 140 আধাৰ 100 ৰ পৰা 40 বেছি, সেয়ে মূল্য 40% বৃদ্ধি পালে। আনহাতে 140% হৈছে সূচকাংকৰ মান নিজেই।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "There are 4 aces in 52 cards, so probability = 4/52 = 1/13.",
-        "as": "52 খন তাছত 4 টা এচ আছে, গতিকে সম্ভাৱিতা = 4/52 = 1/13।"
+        "en": "Four of the 52 cards are aces, so the probability is 4/52 = 1/13, while 4/13 would need 16 favourable cards.",
+        "as": "52 খন তাছৰ 4 টা এচ, সেয়ে সম্ভাৱিতা 4/52 = 1/13 পোৱা যায়। আনহাতে 4/13 হ'বলৈ 16 খন অনুকূল তাছ লাগিব বুলি জানিব।"
       }
     },
     {
@@ -511,18 +511,18 @@
           "as": "1/2"
         },
         {
-          "en": "1/3",
-          "as": "1/3"
-        },
-        {
           "en": "2/3",
           "as": "2/3"
+        },
+        {
+          "en": "1/3",
+          "as": "1/3"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Numbers greater than 4 are 5 and 6, i.e. 2 favourable outcomes out of 6; probability = 2/6 = 1/3.",
-        "as": "4 তকৈ ডাঙৰ সংখ্যা 5 আৰু 6, অৰ্থাৎ 6 ৰ ভিতৰত 2 টা অনুকূল ফল; সম্ভাৱিতা = 2/6 = 1/3।"
+        "en": "Only 5 and 6 are greater than 4, so 2 of the 6 outcomes work and the probability is 2/6 = 1/3, while 1/2 would need 3 outcomes.",
+        "as": "4 তকৈ ডাঙৰ কেৱল 5 আৰু 6, সেয়ে 6 টাৰ ভিতৰত 2 টা অনুকূল, সম্ভাৱিতা 2/6 = 1/3। আনহাতে 1/2 হ'বলৈ 3 টা লাগিব।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Relative frequency = favourable outcomes/total trials = 55/100 = 0.55.",
-        "as": "আপেক্ষিক কম্পাঙ্ক = অনুকূল ফল/মুঠ পৰীক্ষা = 55/100 = 0.55।"
+        "en": "Heads came 55 times in 100 trials, so the relative frequency is 55/100 = 0.55, while 0.45 is the relative frequency of tails.",
+        "as": "100 বাৰত 55 বাৰ মুণ্ড উঠিছে, সেয়ে আপেক্ষিক কম্পাঙ্ক 55/100 = 0.55 হয়। আনহাতে 0.45 হৈছে পুচৰ আপেক্ষিক কম্পাঙ্ক।"
       }
     },
     {
@@ -569,18 +569,18 @@
           "as": "12"
         },
         {
-          "en": "8",
-          "as": "8"
-        },
-        {
           "en": "10",
           "as": "10"
+        },
+        {
+          "en": "8",
+          "as": "8"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Mean = sum/n, so n = 96/12 = 8.",
-        "as": "গড় = যোগফল/n, গতিকে n = 96/12 = 8।"
+        "en": "The mean is the total divided by the count, so the count is 96/12 = 8, while 12 is the mean itself and 6 would need a total of 72.",
+        "as": "গড় = মুঠ / সংখ্যা, সেয়ে সংখ্যা = 96/12 = 8 পোৱা যায়। আনহাতে 12 গড় নিজেই, আৰু 6 হ'বলৈ মুঠ 72 লাগিব বুলি জানিব।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Original total = 10 x 30 = 300; replacing 40 with 20 gives 280, so new mean = 280/10 = 28.",
-        "as": "আচল যোগফল = 10 x 30 = 300; 40 ৰ সলনি 20 ৰাখিলে 280 হয়, গতিকে নতুন গড় = 280/10 = 28।"
+        "en": "The ten items first total 300, and swapping 40 for 20 lowers that by 20 to 280, so the new mean is 28, while 26 would need a drop of 40.",
+        "as": "দহটা মানৰ প্ৰথম যোগফল 300, আৰু 40 ৰ সলনি 20 দিলে 20 কমি 280 হয়, সেয়ে নতুন গড় 28। আনহাতে 26 হ'বলৈ 40 কমিব লাগিব।"
       }
     },
     {
@@ -623,22 +623,22 @@
           "as": "20"
         },
         {
-          "en": "25",
-          "as": "25"
+          "en": "90",
+          "as": "90"
         },
         {
           "en": "15",
           "as": "15"
         },
         {
-          "en": "90",
-          "as": "90"
+          "en": "25",
+          "as": "25"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Range = maximum - minimum = 90 - 65 = 25.",
-        "as": "পৰিসৰ = সৰ্বাধিক - সৰ্বনিম্ন = 90 - 65 = 25।"
+        "en": "The range is the gap between the largest and smallest rates, 90 − 65 = 25, while 90 is the largest rate itself.",
+        "as": "পৰিসৰ হৈছে আটাইতকৈ বেছি আৰু কম হাৰৰ ব্যৱধান, 90 − 65 = 25 পোৱা যায়। আনহাতে 90 আটাইতকৈ বেছি হাৰ নিজেই বুলি জানিব।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Women = 40% of 250 = 100, so men = 250 - 100 = 150.",
-        "as": "মহিলা = 250 ৰ 40% = 100, গতিকে পুৰুষ = 250 - 100 = 150।"
+        "en": "Women are 40% of 250, that is 100, so the men are the remaining 250 − 100 = 150, while 100 is the number of women.",
+        "as": "মহিলা 250 ৰ 40%, অৰ্থাৎ 100 জন, সেয়ে পুৰুষ বাকী 250 − 100 = 150 জন হয়। আনহাতে 100 মহিলাৰ সংখ্যা বুলি জানিব।"
       }
     },
     {
@@ -685,18 +685,18 @@
           "as": "50"
         },
         {
-          "en": "30",
-          "as": "30"
-        },
-        {
           "en": "20",
           "as": "20"
+        },
+        {
+          "en": "30",
+          "as": "30"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Only tea = (like tea) - (like both) = 80 - 50 = 30.",
-        "as": "কেৱল চাহ ভাল পোৱা = চাহ ভাল পোৱা - দুয়োটা ভাল পোৱা = 80 - 50 = 30 জন।"
+        "en": "The 80 tea lovers include the 50 who like both, so only-tea is 80 − 50 = 30, while 80 counts everyone who likes tea at all.",
+        "as": "চাহ ভাল পোৱা 80 জনৰ ভিতৰত দুয়োটা ভাল পোৱা 50 জনো আছে, সেয়ে কেৱল চাহ = 80 − 50 = 30 জন। আনহাতে 80 ত সকলো ধৰা হয়।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "At least one = 80 + 70 - 50 = 100, so neither = 200 - 100 = 100.",
-        "as": "অন্তত এটা ভাল পোৱা = 80 + 70 - 50 = 100, গতিকে দুয়োটাই নভালপোৱা = 200 - 100 = 100 জন।"
+        "en": "At least one drink is 80 + 70 − 50 = 100 people, so neither is 200 − 100 = 100, while 50 is only the overlap of the two groups.",
+        "as": "অন্তত এটা পানীয় ভাল পোৱা = 80 + 70 − 50 = 100 জন, সেয়ে দুয়োটাই নভালপোৱা = 200 − 100 = 100 জন। আনহাতে 50 কেৱল দুয়োৰে মিল।"
       }
     }
   ]

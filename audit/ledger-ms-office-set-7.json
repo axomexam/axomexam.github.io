@@ -1,0 +1,170 @@
+{
+ "batch": 370,
+ "file": "data/mock-test/computer/ms-office/set-7.json",
+ "subject": "MS Office (Set 7)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "single_source": 0,
+  "no_source_found": 14,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 25,
+  "language_fixes": 15,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "No wrong key. Two structural defects, both rule A: Q5 asked which function 'finds the average of numbers' with AVERAGE as the key, and Q11 asked which tab 'is used to insert a PivotTable' with Insert as the key. Both stems were reworded and both keys kept. Eleven answers carry a Wikipedia quote. The new source is 'List of Microsoft Office filename extensions', a plain table giving '.dotx - Word template' and '.ppsx - PowerPoint slideshow', which settles Q4 and Q16 better than any product page; Template (file format) confirms .dotx independently, and Pivot table supplies Q11's fact word for word ('go to the Insert tab and select \"Pivot Table\"'). Control key gives Ctrl+P and Ctrl+Z, Function key gives F7, Page header gives the header, PowerPoint animation gives the transition and Email box gives the mailbox definition. Fourteen answers rest on product facts no article carries: Track Changes, AVERAGE, Alt+=, COUNTIF, the purpose of Freeze Panes, LEN, the purpose of Filter, Ctrl+M, the Esc key ending a show, Slide Sorter thumbnails, the Access form/report/query objects and Ctrl+R as reply in Outlook. One of those is a refusal to cite: the Control key table gives Ctrl+R as 'Refresh page; Right align', so it contradicts the Outlook claim. Positions already sat at A7 B6 C6 D6 with a longest run of 1. The owner asked for a full blind read of every file from here on, so all 25 questions were answered with shuffled options and the key hidden: 25/25."
+ },
+ "defects": [
+  {
+   "q": 5,
+   "type": "structural",
+   "detail": "rule A: answer AVERAGE printed in the stem as 'average'"
+  },
+  {
+   "q": 11,
+   "type": "structural",
+   "detail": "rule A: answer Insert printed in the stem as 'to insert'"
+  },
+  {
+   "q": 3,
+   "type": "no_source_found",
+   "detail": "Track Changes - no article"
+  },
+  {
+   "q": 5,
+   "type": "no_source_found",
+   "detail": "AVERAGE - no article"
+  },
+  {
+   "q": 6,
+   "type": "no_source_found",
+   "detail": "Alt+= - no article"
+  },
+  {
+   "q": 7,
+   "type": "no_source_found",
+   "detail": "COUNTIF - no article"
+  },
+  {
+   "q": 8,
+   "type": "no_source_found",
+   "detail": "purpose of Freeze Panes - feature listed, purpose not"
+  },
+  {
+   "q": 9,
+   "type": "no_source_found",
+   "detail": "LEN - no article"
+  },
+  {
+   "q": 10,
+   "type": "no_source_found",
+   "detail": "purpose of Filter - feature listed, purpose not"
+  },
+  {
+   "q": 12,
+   "type": "no_source_found",
+   "detail": "Ctrl+M - no article, no M row in Control key"
+  },
+  {
+   "q": 13,
+   "type": "no_source_found",
+   "detail": "Esc ending a show - no article"
+  },
+  {
+   "q": 15,
+   "type": "no_source_found",
+   "detail": "Slide Sorter thumbnails - view listed, purpose not"
+  },
+  {
+   "q": 17,
+   "type": "no_source_found",
+   "detail": "Access form - no article"
+  },
+  {
+   "q": 18,
+   "type": "no_source_found",
+   "detail": "Access report - no article"
+  },
+  {
+   "q": 19,
+   "type": "no_source_found",
+   "detail": "Access query - no article"
+  },
+  {
+   "q": 21,
+   "type": "no_source_found",
+   "detail": "Ctrl+R reply - Control key contradicts (Refresh page; Right align)"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   5,
+   11
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   0,
+   1,
+   4,
+   5,
+   6,
+   7,
+   9,
+   11,
+   12,
+   13,
+   16,
+   21,
+   22,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 1",
+  "after": "A=7 B=6 C=6 D=6, longest run 1 (no change needed)"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 370,
+  "picked": "all 25",
+  "result": "25/25 PASS"
+ },
+ "sources": {
+  "articles": 9,
+  "verbatim_quotes": 11,
+  "no_wikipedia_article": 14
+ },
+ "artifacts": [
+  "audit/verified-ms-office-set-7.json",
+  "audit/ledger-ms-office-set-7.json",
+  "audit/report-batch-370.md"
+ ]
+}

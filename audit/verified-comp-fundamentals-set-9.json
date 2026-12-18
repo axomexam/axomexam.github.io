@@ -1,0 +1,315 @@
+{
+ "batch": 362,
+ "file": "data/mock-test/computer/comp-fundamentals/set-9.json",
+ "subject": "Computer Fundamentals (Set 9)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 23,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "System board",
+   "source": "https://en.wikipedia.org/wiki/Motherboard",
+   "quote": "also known as a mainboard, system board",
+   "verdict": "confirmed",
+   "note": "the lead continues '... and informally mobo ... is the main printed circuit board in general-purpose computers'"
+  },
+  {
+   "q": 1,
+   "answer": "CPU",
+   "source": "https://en.wikipedia.org/wiki/Central_processing_unit",
+   "quote": "execute a sequence of stored instructions that is called a program",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "Graphics Processing Unit",
+   "source": "https://en.wikipedia.org/wiki/Graphics_processing_unit",
+   "quote": "is a specialized electronic circuit designed for digital image processing",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 3,
+   "answer": "Volatile",
+   "source": "https://en.wikipedia.org/wiki/Random-access_memory",
+   "quote": "RAM is normally associated with volatile types of memory where stored information is lost if power is removed.",
+   "verdict": "confirmed",
+   "note": "the same paragraph names SRAM and DRAM as the two main volatile types"
+  },
+  {
+   "q": 4,
+   "answer": "Between the CPU and main memory",
+   "source": "https://en.wikipedia.org/wiki/CPU_cache",
+   "quote": "A cache is a smaller, faster memory, located closer to a processor core",
+   "verdict": "confirmed",
+   "note": "the option 'between the CPU and main memory' paraphrases the page: cache sits closer to the processor core and holds copies of main-memory data"
+  },
+  {
+   "q": 5,
+   "answer": "8 bits",
+   "source": "https://en.wikipedia.org/wiki/Byte",
+   "quote": "The modern de facto standard of eight bits",
+   "verdict": "confirmed",
+   "note": "the sentence continues '... as documented in ISO/IEC 2382-1:1993'"
+  },
+  {
+   "q": 6,
+   "answer": "0 and 1",
+   "source": "https://en.wikipedia.org/wiki/Binary_number",
+   "quote": "a method for representing numbers that uses only two symbols",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "answer": "16",
+   "source": "https://en.wikipedia.org/wiki/Hexadecimal",
+   "quote": "is a positional numeral system for representing a numeric value as base 16",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "Operating system",
+   "source": "https://en.wikipedia.org/wiki/Operating_system",
+   "quote": "An operating system (OS) is system software that manages computer hardware and software resources",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "MS Word",
+   "source": "https://en.wikipedia.org/wiki/Application_software",
+   "quote": "is software that is intended for end-user use",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "Windows",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Windows",
+   "quote": "is a proprietary operating system developed by Microsoft",
+   "verdict": "confirmed",
+   "note": "the Windows article's own lead; the Microsoft Windows title redirects here"
+  },
+  {
+   "q": 11,
+   "answer": "macOS",
+   "source": "https://en.wikipedia.org/wiki/MacOS",
+   "quote": "which has been marketed and developed by Apple since 2001",
+   "verdict": "confirmed",
+   "note": "macOS lead: '... which has been marketed and developed by Apple since 2001. It is the current operating system for Apple's line of Mac computers.'"
+  },
+  {
+   "q": 12,
+   "answer": "High-level language into machine language",
+   "source": "https://en.wikipedia.org/wiki/Compiler",
+   "quote": "translate source code from a high-level programming language to a low-level programming language",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "Low-level language",
+   "source": "https://en.wikipedia.org/wiki/Assembly_language",
+   "quote": "is any low-level programming language with a very strong correspondence",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 14,
+   "answer": "A step-by-step procedure to solve a problem",
+   "source": "https://en.wikipedia.org/wiki/Algorithm",
+   "quote": "is a finite sequence of mathematically rigorous instructions",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "Flowchart",
+   "source": "https://en.wikipedia.org/wiki/Flowchart",
+   "quote": "A flowchart can also be defined as a diagrammatic representation of an algorithm",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "High Definition Multimedia Interface",
+   "source": "https://en.wikipedia.org/wiki/HDMI",
+   "quote": "is a brand of proprietary digital interface used to transmit high-quality video and audio signals",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "answer": "HDMI",
+   "source": "https://en.wikipedia.org/wiki/Computer_monitor",
+   "quote": "A monitor is typically connected to its host computer via DisplayPort, HDMI, USB-C, DVI, or VGA",
+   "verdict": "confirmed",
+   "note": "the monitor page lists DisplayPort first and HDMI second; the stem says HDMI is commonly used, which the sentence supports"
+  },
+  {
+   "q": 18,
+   "answer": "Ctrl + C",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-C|{{keypress|Ctrl|C}}]] || [[Cut, copy, and paste|Copy]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "Ctrl + V",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-V|{{keypress|Ctrl|V}}]] || [[Cut, copy, and paste|Paste]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Alt + Tab",
+   "source": "https://en.wikipedia.org/wiki/Alt-Tab",
+   "quote": "switches between application-level windows without using the mouse",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "Shift + Delete",
+   "source": "https://en.wikipedia.org/wiki/Trash_(computing)",
+   "quote": "It is possible to bypass the Recycle Bin and directly delete a file by holding the SHIFT key",
+   "verdict": "confirmed",
+   "note": "the Microsoft Windows section of Trash (computing)"
+  },
+  {
+   "q": 22,
+   "answer": "Recycle Bin",
+   "source": "https://en.wikipedia.org/wiki/Trash_(computing)",
+   "quote": "is called the Recycle Bin in Microsoft Windows",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "Word document",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Word",
+   "quote": "The newer .docx extension signifies the Office Open XML international standard",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "Modem",
+   "source": "https://en.wikipedia.org/wiki/Modem",
+   "quote": "is a computer hardware device that converts data from a digital format into a format suitable for an analog transmission medium",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 1,
+   "field": "stem",
+   "was": "Which device is known as the brain of the computer?",
+   "now": "Which component executes the stored instructions of a program?",
+   "source": "https://en.wikipedia.org/wiki/Central_processing_unit",
+   "quote": "execute a sequence of stored instructions that is called a program",
+   "why": "the CPU page never uses 'brain' (a popular label, rule 11); its Operation section says the fundamental operation is to execute a sequence of stored instructions, so the stem now asks that and CPU stays the key"
+  },
+  {
+   "q": 1,
+   "field": "option_as",
+   "was": "RAM / CPU",
+   "now": "RAM (ৰেন্ডম এক্সেছ মেমেৰী) / CPU (চেণ্ট্ৰেল প্ৰচেছিং ইউনিট)",
+   "source": "https://en.wikipedia.org/wiki/Central_processing_unit",
+   "quote": "central processing unit (CPU)",
+   "why": "bare acronyms"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "2 / 8 / 10 / 16",
+   "now": "2 (দুই) / 8 (আঠ) / 10 (দহ) / 16 (ষোল্ল)",
+   "source": "https://en.wikipedia.org/wiki/Hexadecimal",
+   "quote": "base 16",
+   "why": "digits had no Assamese text"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "MS Word / Google Chrome",
+   "now": "এম এছ ৱৰ্ড / গুগল ক্ৰোম",
+   "source": "https://en.wikipedia.org/wiki/Operating_system",
+   "quote": "system software",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "Windows / Linux / MS Word / BIOS",
+   "now": "Windows (উইণ্ড'জ) / Linux (লিনাক্স) / এম এছ ৱৰ্ড / BIOS (বায়ছ)",
+   "source": "https://en.wikipedia.org/wiki/Application_software",
+   "quote": "intended for end-user use",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 10,
+   "field": "option_as",
+   "was": "Windows / MS Word / Photoshop / Chrome",
+   "now": "Windows (উইণ্ড'জ) / এম এছ ৱৰ্ড / ফটোশ্বপ / Chrome (ক্ৰোম)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Windows",
+   "quote": "proprietary operating system developed by Microsoft",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 11,
+   "field": "option_as",
+   "was": "Windows / macOS / Linux / Android",
+   "now": "Windows (উইণ্ড'জ) / macOS (মেকঅ'এছ) / Linux (লিনাক্স) / Android (এণ্ড্ৰয়ড)",
+   "source": "https://en.wikipedia.org/wiki/MacOS",
+   "quote": "marketed and developed by Apple since 2001",
+   "why": "product names untranslated"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "USB / HDMI",
+   "now": "USB (ইউ এছ বি) / HDMI (এইচ ডি এম আই)",
+   "source": "https://en.wikipedia.org/wiki/Computer_monitor",
+   "quote": "DisplayPort, HDMI, USB-C, DVI, or VGA",
+   "why": "bare acronyms"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "Ctrl + C / V / X / Z",
+   "now": "Ctrl + C (কপি) / Ctrl + V (পেষ্ট) / Ctrl + X (কাট) / Ctrl + Z (আনডু)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + C || Copy",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "Ctrl + C / V / S / P",
+   "now": "Ctrl + C (কপি) / Ctrl + V (পেষ্ট) / Ctrl + S (চেভ) / Ctrl + P (প্ৰিণ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + V || Paste",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "Ctrl + Tab / Shift + Tab / Alt + F4 / Alt + Tab",
+   "now": "Ctrl + Tab (টেব) / Shift + Tab (টেব) / Alt + F4 (বন্ধ) / Alt + Tab (সলনি)",
+   "source": "https://en.wikipedia.org/wiki/Alt-Tab",
+   "quote": "switches between application-level windows",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "Ctrl + Delete / Alt + Delete / Shift + Delete / Delete",
+   "now": "Ctrl + Delete (মচা) / Alt + Delete (মচা) / Shift + Delete (স্থায়ী মচা) / Delete (মচা)",
+   "source": "https://en.wikipedia.org/wiki/Trash_(computing)",
+   "quote": "bypass the Recycle Bin and directly delete a file by holding the SHIFT key",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "Recycle Bin / My Computer / Control Panel / Task Manager",
+   "now": "Recycle Bin (আৱৰ্জনা পেটিকা) / My Computer (মোৰ কম্পিউটাৰ) / Control Panel (নিয়ন্ত্ৰণ পেনেল) / Task Manager (কাৰ্য ব্যৱস্থাপক)",
+   "source": "https://en.wikipedia.org/wiki/Trash_(computing)",
+   "quote": "is called the Recycle Bin in Microsoft Windows",
+   "why": "shell object names untranslated"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 questions checked against Wikipedia with 25 verbatim quotes. No key was wrong and no fact was unsourced. One premise moved: 'the brain of the computer' is a popular label the CPU page never uses, so the stem now asks which component executes the stored instructions of a program, which the page's Operation section states. Twelve questions had Assamese options in pure ASCII (acronyms, digits, product names, Ctrl combinations, shell objects). Positions were A6 B8 C5 D6 and were rebalanced to A7 B6 C6 D6."
+ }
+}

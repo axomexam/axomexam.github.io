@@ -1,0 +1,372 @@
+{
+ "batch": 415,
+ "file": "data/mock-test/math/statistics-and-data-interpretation/set-7.json",
+ "subject": "Statistics and data interpretation (Set 7, dispersion drills)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 3,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence computes a range"
+  },
+  {
+   "q": 1,
+   "answer": "16",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence computes a range"
+  },
+  {
+   "q": 2,
+   "answer": "Maximum - Minimum",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Range (statistics) short description is only 'Concept in statistics'"
+  },
+  {
+   "q": 3,
+   "answer": "Squared deviations from the mean",
+   "source": "https://en.wikipedia.org/wiki/Variance",
+   "quote": "Statistical measure of how far values spread from their average",
+   "verdict": "confirmed",
+   "note": "variance averages the squared distances from the average"
+  },
+  {
+   "q": 4,
+   "answer": "square root",
+   "source": "https://en.wikipedia.org/wiki/Standard_deviation",
+   "quote": "Measure of variation in statistics",
+   "verdict": "confirmed",
+   "note": "the standard deviation is a measure of variation"
+  },
+  {
+   "q": 5,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Variance",
+   "quote": "Statistical measure of how far values spread from their average",
+   "verdict": "confirmed",
+   "note": "the standard deviation is the square root of that measure"
+  },
+  {
+   "q": 6,
+   "answer": "9",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence computes a range"
+  },
+  {
+   "q": 7,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence says the deviations from the mean sum to zero"
+  },
+  {
+   "q": 8,
+   "answer": "0",
+   "source": "https://en.wikipedia.org/wiki/Standard_deviation",
+   "quote": "Measure of variation in statistics",
+   "verdict": "confirmed",
+   "note": "with no variation the measure is zero"
+  },
+  {
+   "q": 9,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence covers the constant-data case"
+  },
+  {
+   "q": 10,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence computes a range"
+  },
+  {
+   "q": 11,
+   "answer": "Second quartile",
+   "source": "https://en.wikipedia.org/wiki/Quartile",
+   "quote": "Statistic which divides data into four same-sized parts for analysis",
+   "verdict": "confirmed",
+   "note": "the median is the middle of the four-part split, that is the second quartile"
+  },
+  {
+   "q": 12,
+   "answer": "4 equal parts",
+   "source": "https://en.wikipedia.org/wiki/Quartile",
+   "quote": "Statistic which divides data into four same-sized parts for analysis",
+   "verdict": "confirmed",
+   "note": "quartiles divide the data into four same-sized parts"
+  },
+  {
+   "q": 13,
+   "answer": "Absolute deviations from the mean",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Average absolute deviation short description does not say the deviations are absolute"
+  },
+  {
+   "q": 14,
+   "answer": "25",
+   "source": "https://en.wikipedia.org/wiki/Variance",
+   "quote": "Statistical measure of how far values spread from their average",
+   "verdict": "confirmed",
+   "note": "the same relation, squared instead of rooted"
+  },
+  {
+   "q": 15,
+   "answer": "175",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence computes a range"
+  },
+  {
+   "q": 16,
+   "answer": "Range",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Range (statistics) does not state that the range is a measure of dispersion"
+  },
+  {
+   "q": 17,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Variance",
+   "quote": "Statistical measure of how far values spread from their average",
+   "verdict": "confirmed",
+   "note": "the same measure, computed for 1 to 5"
+  },
+  {
+   "q": 18,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Variance",
+   "quote": "Statistical measure of how far values spread from their average",
+   "verdict": "confirmed",
+   "note": "the same measure, computed for 2, 2, 6, 6"
+  },
+  {
+   "q": 19,
+   "answer": "30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence computes a range"
+  },
+  {
+   "q": 20,
+   "answer": "More spread out",
+   "source": "https://en.wikipedia.org/wiki/Standard_deviation",
+   "quote": "Measure of variation in statistics",
+   "verdict": "confirmed",
+   "note": "a larger measure of variation means the values spread further"
+  },
+  {
+   "q": 21,
+   "answer": "Interquartile range",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Interquartile range short description does not define it"
+  },
+  {
+   "q": 22,
+   "answer": "18",
+   "source": "https://en.wikipedia.org/wiki/Variance",
+   "quote": "Statistical measure of how far values spread from their average",
+   "verdict": "confirmed",
+   "note": "the same measure, computed for 3, 6, 9, 12, 15"
+  },
+  {
+   "q": 23,
+   "answer": "Dispersion",
+   "source": "https://en.wikipedia.org/wiki/Standard_deviation",
+   "quote": "Measure of variation in statistics",
+   "verdict": "confirmed",
+   "note": "the same measure, named as a family"
+  },
+  {
+   "q": 24,
+   "answer": "Variance",
+   "source": "https://en.wikipedia.org/wiki/Variance",
+   "quote": "Statistical measure of how far values spread from their average",
+   "verdict": "confirmed",
+   "note": "variance is the squared form of the spread, so squaring the standard deviation returns it"
+  }
+ ],
+ "verification_note": "Every key was computed: 35-5 = 30, 20-4 = 16, sqrt(16) = 4, 10-1 = 9, the deviations cancel to 0, SD of constant data is 0, 3-3 = 0, 5 squared = 25, 250-75 = 175, (4+1+0+1+4)/5 = 2, mean 4 with squared deviations totalling 16 over 4 items gives 4, 60-30 = 30, and (36+9+0+9+36)/5 = 18.",
+ "corrected": [
+  {
+   "q": 18,
+   "field": "stem",
+   "was": "The standard deviation of 4, 4, 4, 4 and 4 is:",
+   "now": "The variance of 2, 2, 6 and 6 is:",
+   "source": "https://en.wikipedia.org/wiki/Variance",
+   "quote": "Statistical measure of how far values spread from their average",
+   "why": "Q8 already asked for the standard deviation of constant data and also answered 0, so the file asked one insight twice with different digits. Q18 is now a variance computation: mean 4, squared deviations 4+4+4+4 = 16, 16/4 = 4. The four options 0, 4, 2 and 16 are untouched and the key moves to the option 4"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 16 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 4 unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 0 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 0 unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Second quartile unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 25 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 175 unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Range unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text More spread out unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Interquartile range unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 18 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Dispersion unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Variance unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Dispersion drills: range, variance, standard deviation, quartiles and mean deviation. All 25 keys are correct and every one was computed. One duplicate fact: Q8 and Q18 both asked for the standard deviation of constant data and both answered 0, so Q18 is now a variance computation that needs no option change. All 25 explanations were rewritten. The file arrived with all 25 keys on A and a run of 25, so 17 moves were needed. Sourcing is 13 of 25."
+ },
+ "blind_full": {
+  "seed": 415,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

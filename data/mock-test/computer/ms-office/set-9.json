@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ctrl + B makes the selected text bold.",
-        "as": "Ctrl + B য়ে বাছনি কৰা লিখনী বোল্ড কৰে।"
+        "en": "The Control key table lists Ctrl + B against Bold, so the shortcut turns whatever text is selected bold.",
+        "as": "Control key তালিকাত Ctrl + B ৰ কাষত Bold দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বাছনি কৰা লিখনীক বোল্ড কৰি দিয়ে।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Format Painter copies the formatting of selected text to another location.",
-        "as": "Format Painter য়ে বাছনি কৰা লিখনীৰ ফৰ্মেটিং আন ঠাইলৈ কপি কৰে।"
+        "en": "Format Painter copies the formatting of one piece of text and applies it to whatever is selected next.",
+        "as": "Format Painter এ এটা লিখাৰ ফৰ্মেটিং কপি কৰি ইয়াৰ পিছত বাছনি কৰা যিকোনো ঠাইত লগাই দিয়ে একেবাৰে ঠিক।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A watermark displays faint text or a logo behind the text of a document.",
-        "as": "ৱাটাৰমাৰ্কে নথিপত্ৰৰ লিখনীৰ পিছফালে ক্ষীণ লিখনী বা ল'গ' দেখুৱায়।"
+        "en": "A watermark sits behind the body text as a faint word or logo, so the page can still be read normally over it.",
+        "as": "ৱাটাৰমাৰ্ক মূল লিখাৰ পিছফালে ক্ষীণ শব্দ বা ল'গ' হিচাপে থাকে, যাতে পৃষ্ঠাখন তাৰ ওপৰেৰেও স্বাভাৱিকভাৱে পঢ়িব পাৰি।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A section break allows different formatting, such as margins or orientation, in different parts of a document.",
-        "as": "Section break য়ে নথিপত্ৰৰ বেলেগ বেলেগ অংশত বেলেগ ফৰ্মেটিং, যেনে মাৰ্জিন বা অভিমুখ, ব্যৱহাৰ কৰিব দিয়ে।"
+        "en": "A section break ends one section and starts another, so each part can carry its own margins or orientation.",
+        "as": "Section break এ এটা অংশ শেষ কৰি আন এটা আৰম্ভ কৰে, যাতে প্ৰতিটো অংশত নিজৰ মাৰ্জিন বা দিশ ৰাখিব পাৰি সুকীয়াকৈ।"
       }
     },
     {
@@ -144,37 +144,37 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": ".docm is a macro-enabled Word document.",
-        "as": ".docm হৈছে মেক্ৰ' সক্ষম Word ডকুমেণ্ট।"
+        "en": "The Office extension list gives .docm as a Word macro-enabled document, distinct from the plain .docx.",
+        "as": "Office এক্সটেনশ্যন তালিকাই .docm ক Word macro-enabled document বুলি দিয়ে, যি সাধাৰণ .docx ৰ পৰা বেলেগ।"
       }
     },
     {
       "q": {
-        "en": "Which function returns the smallest value in Excel?",
-        "as": "Excel-ত সৰ্বনিম্ন মান ঘূৰাই দিয়া ফলন কোনটো?"
+        "en": "To pick the lowest score from a column of exam marks, which function is used?",
+        "as": "পৰীক্ষাৰ নম্বৰৰ স্তম্ভৰ পৰা আটাইতকৈ কম নম্বৰ বাছি ল'বলৈ কোন ফলন ব্যৱহাৰ হয়?"
       },
       "options": [
         {
           "en": "AVERAGE",
-          "as": "AVERAGE"
+          "as": "AVERAGE (গড়)"
         },
         {
           "en": "MIN",
-          "as": "MIN"
+          "as": "MIN (সৰ্বনিম্ন)"
         },
         {
           "en": "MAX",
-          "as": "MAX"
+          "as": "MAX (সৰ্বোচ্চ)"
         },
         {
-          "en": "SMALL",
-          "as": "SMALL"
+          "en": "COUNT",
+          "as": "COUNT (গণনা)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The MIN function returns the smallest value in a range.",
-        "as": "MIN ফলনে এটা পৰিসৰৰ সৰ্বনিম্ন মান ঘূৰাই দিয়ে।"
+        "en": "MIN reads the numeric cells of the range and returns the lowest of them, so it picks the smallest score.",
+        "as": "MIN এ পৰিসৰৰ সংখ্যা থকা চেলবোৰ পঢ়ি তাৰ ভিতৰত আটাইতকৈ কমটো ঘূৰাই দিয়ে, সেয়ে ই সৰ্বনিম্ন নম্বৰ বাছি লয়।"
       }
     },
     {
@@ -185,54 +185,54 @@
       "options": [
         {
           "en": "SUM",
-          "as": "SUM"
+          "as": "SUM (যোগ)"
         },
         {
           "en": "COUNTIF",
-          "as": "COUNTIF"
+          "as": "COUNTIF (চৰ্ত সাপেক্ষে গণনা)"
         },
         {
           "en": "COUNTA",
-          "as": "COUNTA"
+          "as": "COUNTA (খালী নোহোৱা গণনা)"
         },
         {
           "en": "COUNT",
-          "as": "COUNT"
+          "as": "COUNT (সংখ্যা গণনা)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "COUNTA counts all non-empty cells in a range.",
-        "as": "COUNTA য়ে এটা পৰিসৰৰ সকলো খালী নোহোৱা চেল গণনা কৰে।"
+        "en": "COUNTA counts every cell that holds something, text included, while COUNT only counts cells holding numbers.",
+        "as": "COUNTA এ লিখনীসহ যি কোনো চেল গণে য'ত কিবা আছে, আনহাতে COUNT এ কেৱল সংখ্যা থকা চেলহে গণি উলিয়াই দিয়ে।"
       }
     },
     {
       "q": {
-        "en": "Which function is used to join two or more text strings in Excel?",
-        "as": "Excel-ত দুটা বা ততোধিক লিখনী সংযুক্ত কৰিবলৈ কোন ফলন ব্যৱহাৰ হয়?"
+        "en": "Which function combines a first name in one cell and a surname in another into one string?",
+        "as": "কোন ফলনে এটা চেলৰ নাম আৰু আন এটা চেলৰ উপাধি লগাই এটা লিখনী বনায়?"
       },
       "options": [
         {
           "en": "LEN",
-          "as": "LEN"
+          "as": "LEN (আখৰ গণনা)"
         },
         {
           "en": "TRIM",
-          "as": "TRIM"
+          "as": "TRIM (ফাঁকি আঁতৰোৱা)"
         },
         {
           "en": "MID",
-          "as": "MID"
+          "as": "MID (মাজ অংশ)"
         },
         {
           "en": "CONCATENATE",
-          "as": "CONCATENATE"
+          "as": "CONCATENATE (সংযোগ)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "CONCATENATE joins two or more text strings into one.",
-        "as": "CONCATENATE য়ে দুটা বা ততোধিক লিখনীক এটাত সংযুক্ত কৰে।"
+        "en": "CONCATENATE joins the contents of several cells into one string, so a first name and a surname can be shown together.",
+        "as": "CONCATENATE এ কেইবাটাও চেলৰ সমল এটা লিখনীত লগাই দিয়ে, যাতে নাম আৰু উপাধি একেলগে দেখুৱাব পাৰি ভালে।"
       }
     },
     {
@@ -260,14 +260,14 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ctrl + D fills the contents of the top cell down into the selected cells.",
-        "as": "Ctrl + D য়ে ওপৰৰ চেলৰ বিষয়বস্তু বাছনি কৰা চেলবোৰলৈ তললৈ পূৰণ কৰে।"
+        "en": "In Excel Ctrl + D copies the top cell of the selection down into the cells below it, filling the column.",
+        "as": "Excel ত Ctrl + D এ বাছনিৰ ওপৰৰ চেলটো তাৰ তলৰ চেলবোৰলৈ কপি কৰি গোটেই স্তম্ভটো পূৰণ কৰি দিয়ে।"
       }
     },
     {
       "q": {
-        "en": "Which chart is best for showing a trend over time?",
-        "as": "সময়ৰ সৈতে পৰিৱৰ্তনৰ প্ৰৱণতা দেখুওৱাৰ বাবে কোন চাৰ্ট উত্তম?"
+        "en": "Which chart is best for showing how a value changes month by month?",
+        "as": "মাহে মাহে এটা মান কেনেকৈ সলনি হয় দেখুওৱাৰ বাবে কোন চাৰ্ট উত্তম?"
       },
       "options": [
         {
@@ -289,8 +289,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "A line chart is best for showing trends over time.",
-        "as": "সময়ৰ সৈতে প্ৰৱণতা দেখুওৱাৰ বাবে লাইন চাৰ্ট আটাইতকৈ উপযুক্ত।"
+        "en": "A line chart joins the data points with straight segments, so a rise or fall across the months is easy to read.",
+        "as": "লাইন চাৰ্টে তথ্যবিন্দুবোৰ সৰল ৰেখাৰে সংযোগ কৰে, যাতে মাহবোৰত উঠা বা নামাৰ প্ৰৱণতা সহজে পঢ়িব পাৰি ভাৱে।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Goal Seek finds the input value needed to achieve a target result.",
-        "as": "Goal Seek য়ে লক্ষ্য ফলাফল পাবলৈ প্ৰয়োজনীয় ইনপুট মান বিচাৰি উলিয়ায়।"
+        "en": "Goal seeking works backwards from a target output to the input that produces it, which is what Goal Seek does.",
+        "as": "Goal seeking এ লক্ষ্য আউটপুটৰ পৰা পিছলৈ গৈ সেই ইনপুট বিচাৰে যি তাক উৎপন্ন কৰে, Goal Seek এ ঠিক তাকে কৰে।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Data Validation restricts the type or range of values that can be entered in a cell.",
-        "as": "Data Validation য়ে চেলত প্ৰৱেশ কৰিব পৰা মানৰ প্ৰকাৰ বা পৰিসৰ সীমিত কৰে।"
+        "en": "Data Validation sets the type or range a cell will accept, and rejects any entry that falls outside it.",
+        "as": "Data Validation এ চেলে কোন ধৰণ বা পৰিসৰৰ মান ল'ব সেইটো নিৰ্ধাৰণ কৰে, আৰু তাৰ বাহিৰৰ যিকোনো প্ৰৱেশ নাকচ কৰে।"
       }
     },
     {
@@ -359,54 +359,54 @@
       "options": [
         {
           "en": "B",
-          "as": "B"
+          "as": "B (ক'লা পৰ্দা)"
         },
         {
           "en": "W",
-          "as": "W"
+          "as": "W (বগা পৰ্দা)"
         },
         {
           "en": "Esc",
-          "as": "Esc"
+          "as": "Esc (শেষ)"
         },
         {
           "en": "Enter",
-          "as": "Enter"
+          "as": "Enter (পৰৱৰ্তী)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Pressing B blacks out the screen during a PowerPoint slide show.",
-        "as": "PowerPoint স্লাইড শ্ব'ৰ সময়ত B টিপিলে স্ক্ৰীন ক'লা হয়।"
+        "en": "Pressing B during a slide show blanks the screen to black, and pressing it again brings the slide back.",
+        "as": "স্লাইড শ্ব'ৰ সময়ত B টিপিলে পৰ্দা ক'লা হৈ যায়, আৰু আকৌ এবাৰ টিপিলে স্লাইডটো ঘূৰি আহে লগে লগে।"
       }
     },
     {
       "q": {
-        "en": "On which tab are slide transitions found in PowerPoint?",
-        "as": "PowerPoint-ত স্লাইড ট্ৰানজিচন কোন টেবত থাকে?"
+        "en": "Which tab holds the effect that plays when one slide gives way to the next?",
+        "as": "এটা স্লাইডৰ পৰা আন এটালৈ যাওঁতে চলা প্ৰভাৱ কোন টেবত থাকে?"
       },
       "options": [
         {
           "en": "Slide Show",
-          "as": "Slide Show"
+          "as": "Slide Show (শ্ব')"
         },
         {
           "en": "Transitions",
-          "as": "Transitions"
+          "as": "Transitions (সংক্ৰমণ)"
         },
         {
           "en": "Animations",
-          "as": "Animations"
+          "as": "Animations (এনিমেচন)"
         },
         {
           "en": "Design",
-          "as": "Design"
+          "as": "Design (ডিজাইন)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "Slide transitions are found on the Transitions tab.",
-        "as": "স্লাইড ট্ৰানজিচন Transitions টেবত থাকে।"
+        "en": "The effect that plays as one slide gives way to the next is set on the Transitions tab, not on Animations.",
+        "as": "এটা স্লাইডৰ পৰা আন এটালৈ যাওঁতে চলা প্ৰভাৱ Transitions টেবত সজা হয়, Animations টেবত নহয় কেতিয়াও।"
       }
     },
     {
@@ -434,14 +434,14 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "SmartArt is used to create visual diagrams such as lists, processes and hierarchies.",
-        "as": "SmartArt য়ে তালিকা, প্ৰক্ৰিয়া আৰু শ্ৰেণীবিন্যাসৰ দৰে দৃশ্যমান ডায়াগ্ৰাম তৈয়াৰ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "SmartArt builds editable diagrams, and the Office 2007 article lists its categories as list, process, cycle and hierarchy.",
+        "as": "SmartArt এ সম্পাদনযোগ্য ডায়াগ্ৰাম বনায়, আৰু Office 2007 প্ৰবন্ধই ইয়াৰ শ্ৰেণী list, process, cycle আৰু hierarchy বুলি দিয়ে।"
       }
     },
     {
       "q": {
-        "en": "What is the Notes pane used for in PowerPoint?",
-        "as": "PowerPoint-ত Notes pane কিৰ বাবে ব্যৱহাৰ হয়?"
+        "en": "What is the purpose of the panel under each slide where a presenter keeps private reminders?",
+        "as": "প্ৰতিটো স্লাইডৰ তলত থকা সেই পেনেলৰ উদ্দেশ্য কি, য'ত উপস্থাপকে নিজৰ ব্যক্তিগত অনুস্মাৰক ৰাখে?"
       },
       "options": [
         {
@@ -463,37 +463,37 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Notes pane is used to add speaker notes for each slide.",
-        "as": "Notes pane প্ৰতিটো স্লাইডৰ বাবে স্পীকাৰ নোট যোগ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "That panel is the Notes pane, where the presenter types reminders that the audience never sees.",
+        "as": "সেই পেনেলখনেই Notes pane, য'ত উপস্থাপকে এনে অনুস্মাৰক লিখে যি দৰ্শকে কেতিয়াও নেদেখে।"
       }
     },
     {
       "q": {
-        "en": "Which shortcut creates a new presentation in PowerPoint?",
-        "as": "PowerPoint-ত নতুন প্ৰেজেণ্টেচন তৈয়াৰ কৰিবলৈ কোন চৰ্টকাট ব্যৱহাৰ হয়?"
+        "en": "Which shortcut opens a blank presentation in PowerPoint?",
+        "as": "PowerPoint ত খালী প্ৰেজেণ্টেচন খুলিবলৈ কোন চৰ্টকাট ব্যৱহাৰ হয়?"
       },
       "options": [
         {
           "en": "Ctrl + N",
-          "as": "Ctrl + N"
+          "as": "Ctrl + N (নতুন)"
         },
         {
           "en": "Ctrl + M",
-          "as": "Ctrl + M"
+          "as": "Ctrl + M (নতুন স্লাইড)"
         },
         {
           "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "as": "Ctrl + S (চেভ)"
         },
         {
           "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ctrl + N creates a new presentation in PowerPoint.",
-        "as": "PowerPoint-ত Ctrl + N য়ে নতুন প্ৰেজেণ্টেচন তৈয়াৰ কৰে।"
+        "en": "The Control key table gives Ctrl + N as New, and PowerPoint opens a blank presentation when it is pressed.",
+        "as": "Control key তালিকাই Ctrl + N ক New বুলি দিয়ে, আৰু PowerPoint ত ইয়াক টিপিলে খালী প্ৰেজেণ্টেচন খোলে।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "A row in an Access table is called a record.",
-        "as": "Access টেবুলত এটা শাৰীক ৰেকৰ্ড বোলা হয়।"
+        "en": "The database row article calls a row a record, a group of related data describing one entity in the table.",
+        "as": "Database row প্ৰবন্ধই শাৰীক ৰেকৰ্ড বোলে, যি টেবুলৰ এটা বস্তুৰ বিষয়ে কোৱা সম্পৰ্কিত তথ্যৰ গোট বুলি কয়।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A column in an Access table is called a field.",
-        "as": "Access টেবুলত এটা স্তম্ভক ফিল্ড বোলা হয়।"
+        "en": "The database column article defines a column as a set of values of one type, with one value for each row of the table.",
+        "as": "Database column প্ৰবন্ধই স্তম্ভক এটা ধৰণৰ মানৰ গোট বুলি সংজ্ঞায়িত কৰে, প্ৰতিটো শাৰীৰ বাবে এটা মান লৈ।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Yes/No data type stores true or false values.",
-        "as": "Yes/No ডেটা টাইপে সত্য বা মিছা মান সংৰক্ষণ কৰে।"
+        "en": "The Yes/No data type holds one of two states, so it is the Access type used for true and false values.",
+        "as": "Yes/No ডেটা টাইপে দুটা অৱস্থাৰ এটা ৰাখে, সেয়ে ই Access ত সত্য আৰু মিছা মানৰ বাবে ব্যৱহৃত টাইপ হয়।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Outbox stores messages that are waiting to be sent.",
-        "as": "Outbox য়ে পঠিয়াবলৈ বাকী থকা বাৰ্তাবোৰ সংৰক্ষণ কৰে।"
+        "en": "The Outbox holds mail that has been queued but not yet handed to the server, unlike Sent Items after sending.",
+        "as": "Outbox ত সেই মেইল থাকে যি শাৰীত ৰখা হৈছে কিন্তু চাৰ্ভাৰলৈ এতিয়াও যোৱা নাই, পঠোৱাৰ পিছৰ Sent Items ৰ দৰে নহয়।"
       }
     },
     {
@@ -637,37 +637,37 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "An attachment is a file sent along with an email message.",
-        "as": "সংলগ্ন ফাইল হৈছে ইমেইল বাৰ্তাৰ সৈতে পঠিওৱা ফাইল।"
+        "en": "The email attachment article defines an attachment as a computer file sent along with an email message.",
+        "as": "Email attachment প্ৰবন্ধই সংলগ্নক ইমেইল বাৰ্তাৰ সৈতে পঠিওৱা কম্পিউটাৰ ফাইল বুলি সংজ্ঞায়িত কৰিছে এক।"
       }
     },
     {
       "q": {
-        "en": "Which shortcut is used to cut the selected item in MS Office?",
-        "as": "MS Office-ত বাছনি কৰা বস্তু কাট কৰিবলৈ কোন চৰ্টকাট ব্যৱহাৰ হয়?"
+        "en": "Which shortcut removes the selected item and places it on the clipboard?",
+        "as": "বাছনি কৰা বস্তু আঁতৰাই ক্লিপবৰ্ডত ৰখা শ্বৰ্টকাট কোনটো?"
       },
       "options": [
         {
           "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "as": "Ctrl + V (পেষ্ট)"
         },
         {
           "en": "Ctrl + Z",
-          "as": "Ctrl + Z"
+          "as": "Ctrl + Z (আনডু)"
         },
         {
           "en": "Ctrl + X",
-          "as": "Ctrl + X"
+          "as": "Ctrl + X (কাট)"
         },
         {
           "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "as": "Ctrl + C (কপি)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "Ctrl + X cuts the selected item and places it on the clipboard.",
-        "as": "Ctrl + X য়ে বাছনি কৰা বস্তু কাটি ক্লিপব'ৰ্ডত ৰাখে।"
+        "en": "The Control key table lists Ctrl + X against Cut, so the shortcut moves the selection onto the clipboard.",
+        "as": "Control key তালিকাত Ctrl + X ৰ কাষত Cut দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বাছনিটো ক্লিপবৰ্ডলৈ লৈ যায় এক।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Quick Access Toolbar provides quick access to commonly used commands.",
-        "as": "Quick Access Toolbar য়ে সাধাৰণতে ব্যৱহৃত কামৰ সঁজুলিত দ্ৰুত প্ৰৱেশ প্ৰদান কৰে।"
+        "en": "The Quick Access Toolbar sits beside the title and keeps the commands used most often only one click away.",
+        "as": "Quick Access Toolbar শিৰোনামাৰ কাষত থাকে আৰু আটাইতকৈ বেছি ব্যৱহৃত আদেশবোৰ এটা ক্লিকৰ দূৰত্বত ৰাখি থয়।"
       }
     },
     {
@@ -707,25 +707,25 @@
       "options": [
         {
           "en": "PDF",
-          "as": "PDF"
+          "as": "PDF (স্থিৰ বিন্যাস)"
         },
         {
           "en": "DOCX",
-          "as": "DOCX"
+          "as": "DOCX (সম্পাদনযোগ্য)"
         },
         {
           "en": "XLSX",
-          "as": "XLSX"
+          "as": "XLSX (শ্বীট)"
         },
         {
           "en": "PPTX",
-          "as": "PPTX"
+          "as": "PPTX (উপস্থাপন)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "PDF is commonly used to share documents with a fixed layout.",
-        "as": "স্থিৰ বিন্যাসৰ নথিপত্ৰ ভাগ কৰিবলৈ PDF সাধাৰণতে ব্যৱহাৰ হয়।"
+        "en": "The PDF article says the format presents a document independent of application software, hardware and system.",
+        "as": "PDF প্ৰবন্ধই কয় যে এই ফৰ্মেটে কাৰ্যসূচী, হাৰ্ডৱেৰ আৰু অপাৰেটিং চিষ্টেমৰ পৰা স্বতন্ত্ৰভাৱে নথি উপস্থাপন কৰে।"
       }
     }
   ]

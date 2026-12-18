@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ctrl + U underlines the selected text.",
-        "as": "Ctrl + U য়ে বাছনি কৰা লিখনীৰ তলত ৰেখা দিয়ে।"
+        "en": "The Control key table lists Ctrl + U against Underline, so the shortcut draws a line under the selected text.",
+        "as": "Control key তালিকাত Ctrl + U ৰ কাষত Underline দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বাছনি কৰা লিখনীৰ তলত ৰেখা টানে।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Thesaurus is used to find synonyms and related words.",
-        "as": "Thesaurus সমাৰ্থক আৰু সম্পৰ্কিত শব্দ বিচাৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "A thesaurus is a reference work for finding words with similar meanings, which is what the Thesaurus command opens.",
+        "as": "থেছ'ৰাছ এটা শব্দৰ সমাৰ্থক বিচৰা তথ্যগ্ৰন্থ, আৰু Thesaurus আদেশে তেনেকুৱা সমাৰ্থক শব্দৰ তালিকা খুলি দিয়ে।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A footer appears at the bottom of every page.",
-        "as": "ফুটাৰ প্ৰতিটো পৃষ্ঠাৰ তলত দেখা যায়।"
+        "en": "The page header article says the counterpart at the bottom of the page is called a page footer, or simply footer.",
+        "as": "Page header প্ৰবন্ধই কয় যে পৃষ্ঠাৰ তলত থকা সমকক্ষ অংশক পেজ ফুটাৰ বা চমুকৈ ফুটাৰ বোলা হয়, যি প্ৰতিটো পৃষ্ঠাৰ তলত থাকে।"
       }
     },
     {
@@ -98,25 +98,25 @@
       "options": [
         {
           "en": "Ctrl + H",
-          "as": "Ctrl + H"
+          "as": "Ctrl + H (প্ৰতিস্থাপন)"
         },
         {
           "en": "Ctrl + L",
-          "as": "Ctrl + L"
+          "as": "Ctrl + L (বাওঁ ফালে)"
         },
         {
           "en": "Ctrl + J",
-          "as": "Ctrl + J"
+          "as": "Ctrl + J (জাষ্টিফাই)"
         },
         {
           "en": "Ctrl + K",
-          "as": "Ctrl + K"
+          "as": "Ctrl + K (লিংক)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "Ctrl + K opens the Insert Hyperlink dialog box.",
-        "as": "Ctrl + K য়ে Insert Hyperlink ডায়লগ বক্স খোলে।"
+        "en": "The Control key table lists Ctrl + K against Insert hyperlink in word processing, so the shortcut opens the link dialog.",
+        "as": "Control key তালিকাত Ctrl + K ৰ কাষত Insert hyperlink দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে লিংক ডায়লগ খোলে।"
       }
     },
     {
@@ -144,37 +144,37 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Word Count shows the number of words, characters, lines and pages.",
-        "as": "Word Count য়ে শব্দ, আখৰ, শাৰী আৰু পৃষ্ঠাৰ সংখ্যা দেখুৱায়।"
+        "en": "The word count is the number of words in a document, and Word also reports characters, lines and pages beside it.",
+        "as": "শব্দ গণনা হৈছে নথিৰ শব্দৰ সংখ্যা, আৰু Word এ ইয়াৰ লগতে আখৰ, শাৰী আৰু পৃষ্ঠাৰ সংখ্যাও দেখুৱাই দিয়ে।"
       }
     },
     {
       "q": {
-        "en": "Which function counts numeric cells in Excel?",
-        "as": "Excel-ত সংখ্যাযুক্ত চেল গণনা কৰিবলৈ কোন ফলন ব্যৱহাৰ হয়?"
+        "en": "Which function tallies only the cells that hold numbers?",
+        "as": "কোন ফলনে কেৱল সংখ্যা থকা চেলসমূহ গণনা কৰে?"
       },
       "options": [
         {
           "en": "COUNTIF",
-          "as": "COUNTIF"
+          "as": "COUNTIF (চৰ্তসহ গণনা)"
         },
         {
           "en": "COUNT",
-          "as": "COUNT"
+          "as": "COUNT (গণনা)"
         },
         {
           "en": "COUNTA",
-          "as": "COUNTA"
+          "as": "COUNTA (আটাই গণনা)"
         },
         {
           "en": "SUM",
-          "as": "SUM"
+          "as": "SUM (যোগ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The COUNT function counts cells that contain numbers.",
-        "as": "COUNT ফলনে সংখ্যা থকা চেলবোৰ গণনা কৰে।"
+        "en": "The COUNT function tallies the cells of a range that contain numbers, leaving text and empty cells out of the total.",
+        "as": "COUNT ফলনে পৰিসৰৰ যিবোৰ চেলত সংখ্যা আছে কেৱল সেইবোৰ গণনা কৰে, লিখা আৰু খালী চেলবোৰ মুঠৰপৰা বাদ দি থয়।"
       }
     },
     {
@@ -185,25 +185,25 @@
       "options": [
         {
           "en": "DATE()",
-          "as": "DATE()"
+          "as": "DATE() (তাৰিখ)"
         },
         {
           "en": "TIME()",
-          "as": "TIME()"
+          "as": "TIME() (সময়)"
         },
         {
           "en": "NOW()",
-          "as": "NOW()"
+          "as": "NOW() (এতিয়া)"
         },
         {
           "en": "TODAY()",
-          "as": "TODAY()"
+          "as": "TODAY() (আজি)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "NOW() returns the current date and time.",
-        "as": "NOW() য়ে বৰ্তমান তাৰিখ আৰু সময় ঘূৰাই দিয়ে।"
+        "en": "NOW() returns the current date together with the current time, while TODAY() gives the date and TIME() only the clock.",
+        "as": "NOW() এ বৰ্তমান তাৰিখৰ সৈতে সময় ঘূৰাই দিয়ে, TODAY() এ কেৱল তাৰিখ আৰু TIME() এ কেৱল ঘড়ীৰ সময় দিয়ে।"
       }
     },
     {
@@ -214,25 +214,25 @@
       "options": [
         {
           "en": "+",
-          "as": "+"
+          "as": "+ (যোগ চিহ্ন)"
         },
         {
           "en": "#",
-          "as": "#"
+          "as": "# (হেশ চিহ্ন)"
         },
         {
           "en": "@",
-          "as": "@"
+          "as": "@ (এট চিহ্ন)"
         },
         {
           "en": "=",
-          "as": "="
+          "as": "= (সমান চিহ্ন)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "Every Excel formula begins with an equals sign (=).",
-        "as": "প্ৰতিটো Excel সূত্ৰ সমান চিহ্ন (=) ৰে আৰম্ভ হয়।"
+        "en": "The spreadsheet article says a formula would begin with the equals sign, as in =5*3, which the sheet then evaluates.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই কয় যে সূত্ৰ সমান চিহ্নৰে আৰম্ভ হয়, যেনে =5*3, যাৰ ফল শীটে নিজে গণনা কৰি দেখুৱায়।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "F4 toggles between absolute and relative cell references.",
-        "as": "F4 য়ে পূৰ্ণ আৰু আপেক্ষিক চেল ৰেফাৰেন্সৰ মাজত সলনি কৰে।"
+        "en": "In Excel F4 toggles a reference between absolute and relative form, adding or removing the dollar signs on the cell address.",
+        "as": "Excel ত F4 এ ৰেফাৰেন্সক absolute আৰু relative ৰূপৰ মাজত সলনি কৰে, চেল ঠিকনাত ডলাৰ চিহ্ন যোগ বা বাদ দি।"
       }
     },
     {
@@ -272,25 +272,25 @@
       "options": [
         {
           "en": "Freeze Panes",
-          "as": "Freeze Panes"
+          "as": "Freeze Panes (পেন স্থিৰ)"
         },
         {
           "en": "Remove Duplicates",
-          "as": "Remove Duplicates"
+          "as": "Remove Duplicates (পুনৰাবৃত্তি মচা)"
         },
         {
           "en": "Filter",
-          "as": "Filter"
+          "as": "Filter (ফিল্টাৰ)"
         },
         {
           "en": "Sort",
-          "as": "Sort"
+          "as": "Sort (চৰ্ট)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "Remove Duplicates deletes duplicate rows from the selected data.",
-        "as": "Remove Duplicates য়ে বাছনি কৰা তথ্যৰ পৰা পুনৰাবৃত্ত শাৰী মচে।"
+        "en": "Remove Duplicates deletes the repeated rows from the selected range and keeps one copy of each distinct record.",
+        "as": "Remove Duplicates এ বাছনি কৰা পৰিসৰৰ পুনৰাবৃত্ত শাৰীবোৰ আঁতৰাই প্ৰতিটো পৃথক ৰেকৰ্ডৰ কেৱল এটা কপি ৰাখে।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A column chart is best for comparing values across categories.",
-        "as": "শ্ৰেণী অনুসৰি মান তুলনা কৰিবলৈ কলাম চাৰ্ট আটাইতকৈ উপযুক্ত।"
+        "en": "A bar chart presents categorical data with bars, and its vertical form is the column chart, used to compare categories.",
+        "as": "বাৰ চাৰ্টে শ্ৰেণীগত তথ্য দণ্ডৰে দেখুৱায়, আৰু ইয়াৰ উলম্ব ৰূপটোৱেই কলাম চাৰ্ট, যি শ্ৰেণীৰ মান তুলনা কৰে।"
       }
     },
     {
@@ -347,37 +347,37 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The intersection of a row and a column is called a cell.",
-        "as": "শাৰী আৰু স্তম্ভৰ সংযোগস্থলক চেল বোলা হয়।"
+        "en": "The spreadsheet article describes the cell as the place where a row and a column intersect, addressed like C10.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই চেলক শাৰী আৰু স্তম্ভৰ সংযোগস্থল বুলি বৰ্ণনা কৰে, যাক C10 ৰ দৰে ঠিকনা দিয়া হয়।"
       }
     },
     {
       "q": {
-        "en": "Which tab is used to insert pictures and charts in PowerPoint?",
-        "as": "PowerPoint-ত ছবি আৰু চাৰ্ট সন্নিবেশ কৰিবলৈ কোন টেব ব্যৱহাৰ হয়?"
+        "en": "Under which tab is SmartArt found in PowerPoint?",
+        "as": "PowerPoint ত SmartArt কোন টেবৰ অধীনত পোৱা যায়?"
       },
       "options": [
         {
           "en": "Insert",
-          "as": "Insert"
+          "as": "Insert (ইনছাৰ্ট)"
         },
         {
           "en": "Home",
-          "as": "Home"
+          "as": "Home (হোম)"
         },
         {
           "en": "Design",
-          "as": "Design"
+          "as": "Design (ডিজাইন)"
         },
         {
           "en": "View",
-          "as": "View"
+          "as": "View (ভিউ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Insert tab is used to add pictures, charts, shapes and other objects.",
-        "as": "ছবি, চাৰ্ট, আকৃতি আৰু অন্য বস্তু যোগ কৰিবলৈ Insert টেব ব্যৱহাৰ হয়।"
+        "en": "The Office 2007 article notes that SmartArt is found under the Insert tab in the ribbon in PowerPoint, Word and Excel.",
+        "as": "Office 2007 প্ৰবন্ধই কয় যে SmartArt PowerPoint, Word আৰু Excel ৰ ৰিবনত Insert টেবৰ অধীনত পোৱা যায়।"
       }
     },
     {
@@ -388,25 +388,25 @@
       "options": [
         {
           "en": "Motion Path",
-          "as": "Motion Path"
+          "as": "Motion Path (গতি পথ)"
         },
         {
           "en": "Exit",
-          "as": "Exit"
+          "as": "Exit (বহিৰ্গমন)"
         },
         {
           "en": "Entrance",
-          "as": "Entrance"
+          "as": "Entrance (প্ৰৱেশ)"
         },
         {
           "en": "Emphasis",
-          "as": "Emphasis"
+          "as": "Emphasis (গুৰুত্ব)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "An Exit animation makes an object leave the slide.",
-        "as": "Exit এনিমেচনে বস্তু এটা স্লাইডৰপৰা আঁতৰাই নিয়ে।"
+        "en": "PowerPoint sorts animation effects into four categories, and the Exit category makes an object leave the slide.",
+        "as": "PowerPoint এ এনিমেচনক চাৰিটা শ্ৰেণীত ভাগ কৰে, আৰু Exit শ্ৰেণীয়ে বস্তু এটা স্লাইডৰপৰা আঁতৰাই পঠিয়ায়।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Notes Page view displays each slide along with its speaker notes.",
-        "as": "Notes Page ভিউয়ে প্ৰতিটো স্লাইডৰ সৈতে তাৰ স্পীকাৰ নোট দেখুৱায়।"
+        "en": "Notes Page view shows each slide with its speaker notes beneath it, which is what the presenter reads while speaking.",
+        "as": "Notes Page ভিউৱে প্ৰতিটো স্লাইডৰ তলত তাৰ স্পীকাৰ নোট দেখুৱায়, যি উপস্থাপকে মঞ্চত কথা পাতোঁতে চাই পঢ়ে।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Hide Slide hides a slide so that it is skipped during the slide show.",
-        "as": "Hide Slide য়ে স্লাইডটো লুকুৱাই ৰাখে, যাতে স্লাইড শ্ব'ৰ সময়ত ইয়াক এৰাই যায়।"
+        "en": "Hide Slide marks a slide so that it is skipped when the presentation runs, without deleting it from the deck.",
+        "as": "Hide Slide এ স্লাইড এটাক লুকুৱাই চিহ্নিত কৰে, যাতে উপস্থাপন চলোঁতে সেয়া এৰাই যায়, ডেকৰপৰা নমচাকৈয়ে।"
       }
     },
     {
@@ -475,25 +475,25 @@
       "options": [
         {
           "en": ".potx",
-          "as": ".potx"
+          "as": ".potx (টেমপ্লেট)"
         },
         {
           "en": ".pptx",
-          "as": ".pptx"
+          "as": ".pptx (উপস্থাপন)"
         },
         {
           "en": ".ppsx",
-          "as": ".ppsx"
+          "as": ".ppsx (শ্লাইড শ্ব')"
         },
         {
           "en": ".docx",
-          "as": ".docx"
+          "as": ".docx (নথি)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "A PowerPoint template uses the .potx extension.",
-        "as": "PowerPoint টেমপ্লেটে .potx এক্সটেনশ্যন ব্যৱহাৰ কৰে।"
+        "en": "The PowerPoint article lists .potx as the PowerPoint 2007 XML template, beside .pptx for presentations and .ppsx for shows.",
+        "as": "PowerPoint প্ৰবন্ধই .potx ক PowerPoint 2007 XML টেমপ্লেট বুলি তালিকাভুক্ত কৰে, .pptx উপস্থাপন আৰু .ppsx শ্ব'ৰ বাবে।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Navigation Pane lists all the objects in an Access database.",
-        "as": "Navigation Pane য়ে Access ডেটাবেছৰ সকলো বস্তু তালিকাভুক্ত কৰে।"
+        "en": "In Access 2007 and later the navigation pane categorises every object by type, such as table, query or macro.",
+        "as": "Access 2007 ৰ পৰা নেভিগেশ্যন পেনে প্ৰতিটো বস্তু ধৰণ অনুসৰি শ্ৰেণীবদ্ধ কৰে, যেনে টেবুল, কুৱেৰী বা মেক্ৰ'।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Compact and Repair reduces the size of the database and repairs minor problems.",
-        "as": "Compact and Repair য়ে ডেটাবেছৰ আকাৰ কমায় আৰু সৰু সমস্যাবোৰ ঠিক কৰে।"
+        "en": "Compact and Repair shrinks the database file and fixes minor corruption, and Access runs it when a database is closed.",
+        "as": "Compact and Repair এ ডেটাবেছ ফাইল সৰু কৰি সৰু সমস্যা ঠিক কৰে, আৰু Access এ ডেটাবেছ বন্ধ কৰোঁতে ইয়াক চলায়।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A relationship links two tables through a common field.",
-        "as": "Relationship য়ে সাধাৰণ ফিল্ডৰ জৰিয়তে দুটা টেবুল সংযুক্ত কৰে।"
+        "en": "The relational database article says rows in one table are linked to rows in another by a foreign key, a common field.",
+        "as": "ৰিলেশ্যনেল ডেটাবেছ প্ৰবন্ধই কয় যে এখন টেবুলৰ শাৰী আন এখনৰ সৈতে foreign key অৰ্থাৎ সাধাৰণ ফিল্ডেৰে সংযুক্ত হয়।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Copies of sent messages are stored in the Sent Items folder.",
-        "as": "পঠিওৱা বাৰ্তাৰ প্ৰতিলিপি Sent Items ফোল্ডাৰত সংৰক্ষিত হয়।"
+        "en": "Outgoing mail is kept in the Outbox until it is sent, and a copy then moves to the Sent Items folder of the account.",
+        "as": "পঠিওৱাৰ আগতে মেইল Outbox ত জমা থাকে, আৰু পঠিওৱাৰ পিছত তাৰ এটা প্ৰতিলিপি Sent Items ফোল্ডাৰলৈ গুচি যায়।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The paperclip icon is used to attach a file to an email.",
-        "as": "পেপাৰক্লিপ আইকন ইমেইলত ফাইল সংলগ্ন কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "An email attachment is a computer file sent along with an email message, and the paperclip button adds one to the draft.",
+        "as": "ইমেইল সংলগ্ন হৈছে মেইলৰ সৈতে পঠিওৱা কম্পিউটাৰ ফাইল, আৰু পেপাৰক্লিপ বুটামে ড্ৰাফ্টত এনে ফাইল যোগ কৰে।"
       }
     },
     {
@@ -649,25 +649,25 @@
       "options": [
         {
           "en": "Ctrl + X",
-          "as": "Ctrl + X"
+          "as": "Ctrl + X (কাট)"
         },
         {
           "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         },
         {
           "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "as": "Ctrl + V (পেষ্ট)"
         },
         {
           "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "as": "Ctrl + C (কপি)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "Ctrl + V pastes the item from the clipboard.",
-        "as": "Ctrl + V য়ে ক্লিপব'ৰ্ডৰপৰা বস্তু পেষ্ট কৰে।"
+        "en": "The Control key table lists Ctrl + V against Paste, so the shortcut places the clipboard contents at the cursor.",
+        "as": "Control key তালিকাত Ctrl + V ৰ কাষত Paste দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে ক্লিপবৰ্ডৰ সমল কাৰ্ছৰত ৰাখে।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The status bar displays information such as page number, word count and zoom level.",
-        "as": "ষ্টেটাছ বাৰে পৃষ্ঠা সংখ্যা, শব্দ সংখ্যা আৰু জুম স্তৰৰ দৰে তথ্য দেখুৱায়।"
+        "en": "A status bar is the information area at the bottom of a window, which in Office reports page number, word count and zoom.",
+        "as": "ষ্টেটাছ বাৰ হৈছে উইণ্ড'ৰ তলত থকা তথ্যৰ অংশ, যি Office ত পৃষ্ঠা নম্বৰ, শব্দ সংখ্যা আৰু জুমৰ মাত্ৰা দেখুৱায়।"
       }
     },
     {
@@ -707,25 +707,25 @@
       "options": [
         {
           "en": "Alt + F4",
-          "as": "Alt + F4"
+          "as": "Alt + F4 (বন্ধ)"
         },
         {
           "en": "Ctrl + W",
-          "as": "Ctrl + W"
+          "as": "Ctrl + W (উইণ্ড' বন্ধ)"
         },
         {
           "en": "Alt + F2",
-          "as": "Alt + F2"
+          "as": "Alt + F2 (নাই)"
         },
         {
           "en": "Ctrl + Q",
-          "as": "Ctrl + Q"
+          "as": "Ctrl + Q (নাই)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Alt + F4 closes the active application window.",
-        "as": "Alt + F4 য়ে সক্ৰিয় এপ্লিকেচন উইণ্ডো বন্ধ কৰে।"
+        "en": "The function key page says Alt + F4 is commonly used to quit an application, which closes the active Office window.",
+        "as": "Function key পৃষ্ঠাই কয় যে Alt + F4 সাধাৰণতে এপ্লিকেচন বন্ধ কৰিবলৈ ব্যৱহাৰ হয়, যি সক্ৰিয় Office উইণ্ড' বন্ধ কৰে।"
       }
     }
   ]

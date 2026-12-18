@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "BIOS stands for Basic Input Output System. It starts the computer and checks the hardware during booting.",
-        "as": "BIOS ৰ সম্পূৰ্ণ ৰূপ Basic Input Output System। ই কম্পিউটাৰ আৰম্ভ কৰে আৰু বুটিং সময়ত হাৰ্ডৱেৰ পৰীক্ষা কৰে।"
+        "en": "BIOS stands for Basic Input/Output System, a type of firmware that initializes the hardware during the booting process.",
+        "as": "BIOS অৰ্থাৎ বেচিক ইনপুট/আউটপুট চিষ্টেম, এনে এটা ফাৰ্মৱেৰ যি বুটিংৰ সময়ত হাৰ্ডৱেৰ আৰম্ভ কৰি অপাৰেটিং চিষ্টেম ল'ড কৰাত সহায় কৰে।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Arithmetic Logic Unit (ALU) performs all arithmetic and logical operations inside the CPU.",
-        "as": "ALU (Arithmetic Logic Unit) য়ে CPU ৰ ভিতৰত সকলো গাণিতিক আৰু যুক্তিমূলক কাৰ্য সম্পাদন কৰে।"
+        "en": "An arithmetic logic unit (ALU) is a combinational digital circuit that performs arithmetic and bitwise operations on integers.",
+        "as": "এৰিথমেটিক লজিক ইউনিট (ALU) এটা সংযুক্ত ডিজিটেল বৰ্তনী যি পূৰ্ণসংখ্যাৰ গণিত আৰু যুক্তিমূলক কাৰ্য সম্পাদন কৰে।"
       }
     },
     {
@@ -68,26 +68,26 @@
       },
       "options": [
         {
-          "en": "Mouse",
-          "as": "মাউছ"
+          "en": "Speaker",
+          "as": "স্পীকাৰ"
         },
         {
           "en": "Printer",
           "as": "প্ৰিণ্টাৰ"
         },
         {
-          "en": "Speaker",
-          "as": "স্পীকাৰ"
+          "en": "Mouse",
+          "as": "মাউছ"
         },
         {
           "en": "Plotter",
           "as": "প্লটাৰ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "A mouse is a pointing input device used to move the pointer and select items on the screen.",
-        "as": "মাউছ এটা পইণ্টিং ইনপুট ডিভাইচ, যি পইণ্টাৰ লৈ যাবলৈ আৰু স্ক্ৰীনত বস্তু বাছনি কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "A computer mouse is a hand-held pointing device that detects two-dimensional motion relative to a surface.",
+        "as": "কম্পিউটাৰ মাউছ এটা হাতত ধৰা পইণ্টিং ডিভাইচ, যি পৃষ্ঠিৰ সাপেক্ষে দ্বিমাত্ৰিক গতি ধৰি পেলাই পইণ্টাৰ লৰায়।"
       }
     },
     {
@@ -105,18 +105,18 @@
           "as": "স্কেনাৰ"
         },
         {
-          "en": "Monitor",
-          "as": "মনিটৰ"
-        },
-        {
           "en": "Mouse",
           "as": "মাউছ"
+        },
+        {
+          "en": "Monitor",
+          "as": "মনিটৰ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "A monitor displays output on a screen, which is a soft copy.",
-        "as": "মনিটৰে স্ক্ৰীনত আউটপুট দেখুৱায়, যি ছফট কপি।"
+        "en": "A file that can be viewed on a screen without being printed is called a soft copy, and a monitor shows such output.",
+        "as": "প্ৰিণ্ট নকৰাকৈ স্ক্ৰীনত চাব পৰা ফাইলক ছফট কপি বোলা হয়, আৰু মনিটৰে এনে ছফট কপি আউটপুট দেখুৱাই দিয়ে।"
       }
     },
     {
@@ -144,37 +144,37 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A touch screen accepts input by touch and also displays output, so it works as both.",
-        "as": "টাচ স্ক্ৰীনে স্পৰ্শৰে ইনপুট লয় আৰু আউটপুটও দেখুৱায়; সেয়ে ই দুয়োটা হিচাপে কাম কৰে।"
+        "en": "A touchscreen consists of both an input device (a touch panel) and an output device (a visual display).",
+        "as": "টাচ স্ক্ৰীন এটা ডিচপ্লে, য'ত ইনপুট ডিভাইচ (টাচ পেনেল) আৰু আউটপুট ডিভাইচ (ভিজুৱেল ডিচপ্লে) দুয়োটা অংশ একেলগে থাকে।"
       }
     },
     {
       "q": {
-        "en": "1 GB is equal to?",
-        "as": "1 GB কিমানৰ সমান?"
+        "en": "In binary terms, 1 GB is equal to?",
+        "as": "বাইনেৰী হিচাপত, 1 GB কিমানৰ সমান?"
       },
       "options": [
         {
           "en": "1000 MB",
-          "as": "1000 MB"
+          "as": "1000 MB (মেগাবাইট)"
         },
         {
           "en": "1024 MB",
-          "as": "1024 MB"
+          "as": "1024 MB (মেগাবাইট)"
         },
         {
           "en": "512 MB",
-          "as": "512 MB"
+          "as": "512 MB (মেগাবাইট)"
         },
         {
           "en": "2048 MB",
-          "as": "2048 MB"
+          "as": "2048 MB (মেগাবাইট)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "1 GB (gigabyte) is equal to 1024 MB (megabytes).",
-        "as": "1 GB (গিগাবাইট) = 1024 MB (মেগাবাইট)।"
+        "en": "In binary usage a gigabyte stands for 1024 cubed bytes, which is 1024 megabytes, each of 1024 kilobytes.",
+        "as": "বাইনেৰী ব্যৱহাৰত গিগাবাইট 1024 ৰ ঘন বাইট, অৰ্থাৎ 1024 MB, য'ত প্ৰতিটো MB 1024 KB ৰ সমান ধৰা হয়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A nibble is equal to 4 bits, which is half of a byte.",
-        "as": "1 নিবল = 4 বিট, অৰ্থাৎ এটা বাইটৰ আধা।"
+        "en": "A nibble is a unit of information consisting of four bits, equivalent to one half of a byte or octet.",
+        "as": "নিবল চাৰি বিটৰে গঠিত তথ্যৰ একক, যি এটা বাইট বা অক্টেটৰ আধাৰ সমান, আৰু এটা হেক্সাডেচিমেল ডিজিটত সোমায়।"
       }
     },
     {
@@ -214,25 +214,25 @@
       "options": [
         {
           "en": "RAM",
-          "as": "RAM"
+          "as": "RAM (ৰেন্ডম এক্সেছ মেমেৰী)"
         },
         {
           "en": "Cache",
           "as": "ক্যাশ"
         },
         {
-          "en": "ROM",
-          "as": "ROM"
-        },
-        {
           "en": "Register",
           "as": "ৰেজিষ্টাৰ"
+        },
+        {
+          "en": "ROM",
+          "as": "ROM (ৰিড অনলি মেমেৰী)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "ROM is non-volatile memory, so its contents remain even when the power is switched off.",
-        "as": "ROM অপৰিৱৰ্তনশীল স্মৃতি; বিদ্যুৎ বন্ধ হ'লেও ইয়াৰ তথ্য থাকে।"
+        "en": "Read-only memory (ROM) is a form of non-volatile memory, so its data survives when the power is switched off.",
+        "as": "ৰিড অনলি মেমেৰী (ROM) এটা অপৰিৱৰ্তনশীল স্মৃতি, সেয়ে পাৱাৰ বন্ধ কৰিলেও ইয়াৰ তথ্য নোহোৱা নহয়, ফাৰ্মৱেৰ ৰখাত ব্যৱহৃত।"
       }
     },
     {
@@ -242,26 +242,26 @@
       },
       "options": [
         {
+          "en": "RAM",
+          "as": "RAM (ৰেন্ডম এক্সেছ মেমেৰী)"
+        },
+        {
           "en": "Hard disk",
           "as": "হাৰ্ড ডিস্ক"
         },
         {
-          "en": "RAM",
-          "as": "RAM"
-        },
-        {
           "en": "DVD",
-          "as": "DVD"
+          "as": "DVD (ডিভিডি)"
         },
         {
           "en": "Pen drive",
           "as": "পেন ড্ৰাইভ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "RAM is primary memory, which the CPU can access directly while the computer is running.",
-        "as": "RAM প্ৰাথমিক স্মৃতি; কম্পিউটাৰ চলি থকা সময়ত CPU য়ে ইয়াক পোনপটীয়াকৈ ব্যৱহাৰ কৰিব পাৰে।"
+        "en": "The terms memory, main memory and primary storage are also used for computer memory, which is often referred to as RAM.",
+        "as": "মেমেৰী, মূল মেমেৰী আৰু প্ৰাথমিক সংৰক্ষণ শব্দবোৰ কম্পিউটাৰ মেমেৰীৰ বাবেও ব্যৱহৃত হয়, যাক প্ৰায়ে RAM বোলা হয়।"
       }
     },
     {
@@ -271,12 +271,12 @@
       },
       "options": [
         {
-          "en": "Graphical User Interface",
-          "as": "গ্ৰাফিকেল ইউজাৰ ইন্টাৰফেচ"
-        },
-        {
           "en": "General User Interface",
           "as": "জেনেৰেল ইউজাৰ ইন্টাৰফেচ"
+        },
+        {
+          "en": "Graphical User Interface",
+          "as": "গ্ৰাফিকেল ইউজাৰ ইন্টাৰফেচ"
         },
         {
           "en": "Graphical Utility Interface",
@@ -287,10 +287,10 @@
           "as": "গাইডেড ইউজাৰ ইন্টাৰফেচ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "GUI stands for Graphical User Interface, which uses icons, windows and menus.",
-        "as": "GUI ৰ সম্পূৰ্ণ ৰূপ Graphical User Interface; ই আইকন, ৱিণ্ডো আৰু মেনু ব্যৱহাৰ কৰে।"
+        "en": "A graphical user interface, or GUI, lets users interact with icons, windows and menus instead of typing commands.",
+        "as": "গ্ৰাফিকেল ইউজাৰ ইন্টাৰফেচ, চমুকৈ GUI, এ আইকন, উইণ্ড' আৰু মেনুৰ জৰিয়তে আদেশ টাইপ নকৰাকৈ কাম কৰিবলৈ দিয়ে।"
       }
     },
     {
@@ -301,25 +301,25 @@
       "options": [
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এম এছ এক্সেল"
+        },
+        {
+          "en": "Google Chrome",
+          "as": "গুগল ক্ৰোম"
         },
         {
           "en": "Operating system",
           "as": "অপাৰেটিং চিষ্টেম"
         },
         {
-          "en": "Google Chrome",
-          "as": "Google Chrome"
-        },
-        {
           "en": "Adobe Photoshop",
-          "as": "Adobe Photoshop"
+          "as": "এড'বি ফটোশ্বপ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "An operating system is system software that manages hardware and provides a platform for other programs.",
-        "as": "অপাৰেটিং চিষ্টেম চিষ্টেম ছফটৱেৰ, যি হাৰ্ডৱেৰ পৰিচালনা কৰে আৰু আন প্ৰগ্ৰামৰ বাবে প্লেটফৰ্ম দিয়ে।"
+        "en": "An operating system is system software that manages computer hardware and software resources and provides services for programs.",
+        "as": "অপাৰেটিং চিষ্টেম এনে চিষ্টেম ছফ্টৱেৰ যি হাৰ্ডৱেৰ আৰু ছফ্টৱেৰ সম্পদ নিয়ন্ত্ৰণ কৰি প্ৰগ্ৰামৰ বাবে সেৱা দিয়ে।"
       }
     },
     {
@@ -329,26 +329,26 @@
       },
       "options": [
         {
-          "en": "MS Excel",
-          "as": "MS Excel"
+          "en": "MS Access",
+          "as": "এম এছ এক্সেছ"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
           "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "as": "এম এছ পাৱাৰপইণ্ট"
         },
         {
-          "en": "MS Access",
-          "as": "MS Access"
+          "en": "MS Excel",
+          "as": "এম এছ এক্সেল"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "MS Excel is spreadsheet software used for calculations, tables and charts.",
-        "as": "MS Excel স্প্ৰেডশ্বীট ছফটৱেৰ, যি গণনা, টেবুল আৰু চাৰ্ট তৈয়াৰ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Microsoft Excel is a spreadsheet editor developed by Microsoft, used for calculations, tables and charts.",
+        "as": "মাইক্ৰছফ্ট এক্সেল মাইক্ৰছফ্টে বিকশিত কৰা স্প্ৰেডশ্বীট এডিটৰ, যি গণনা, টেবুল আৰু চাৰ্টৰ বাবে ব্যৱহৃত।"
       }
     },
     {
@@ -358,26 +358,26 @@
       },
       "options": [
         {
-          "en": "Windows",
-          "as": "Windows"
+          "en": "Linux",
+          "as": "Linux (লিনাক্স)"
         },
         {
           "en": "macOS",
-          "as": "macOS"
+          "as": "macOS (মেকঅ'এছ)"
         },
         {
-          "en": "Linux",
-          "as": "Linux"
+          "en": "Windows",
+          "as": "Windows (উইণ্ড'জ)"
         },
         {
           "en": "MS Office",
-          "as": "MS Office"
+          "as": "MS Office (এম এছ অফিছ)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Linux is an open-source operating system whose source code is freely available.",
-        "as": "Linux এটা open-source অপাৰেটিং চিষ্টেম, যাৰ চোৰ্ছ কোড মুকলিকৈ উপলব্ধ।"
+        "en": "Linux is a family of free and open-source Unix-like operating systems built on the Linux kernel, started in 1991.",
+        "as": "লিনাক্স Linux kernel ভিত্তিত গঢ়া বিনামূলীয়া আৰু মুক্ত-উৎস Unix-সদৃশ অপাৰেটিং চিষ্টেমৰ পৰিয়াল, যি 1991 চনত আৰম্ভ হৈছিল।"
       }
     },
     {
@@ -387,26 +387,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + Z",
-          "as": "Ctrl + Z"
+          "en": "Ctrl + C",
+          "as": "Ctrl + C (কপি)"
         },
         {
-          "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "en": "Ctrl + Z",
+          "as": "Ctrl + Z (আনডু)"
         },
         {
           "en": "Ctrl + X",
-          "as": "Ctrl + X"
+          "as": "Ctrl + X (কাট)"
         },
         {
           "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "as": "Ctrl + V (পেষ্ট)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Ctrl + Z is the standard shortcut used to undo the last action.",
-        "as": "Ctrl + Z হৈ শেষ কাৰ্য বাতিল (undo) কৰাৰ সাধাৰণ শ্বৰ্টকাট।"
+        "en": "The keyboard shortcut table lists Ctrl + Z against Undo the last operation, so it undoes the last change.",
+        "as": "কীব'ৰ্ড শ্বৰ্টকাট তালিকাই Ctrl + Z ক Undo the last operation ৰ সৈতে দিয়ে, সেয়ে ই শেষ পৰিৱৰ্তন বাতিল কৰে।"
       }
     },
     {
@@ -417,25 +417,25 @@
       "options": [
         {
           "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "as": "Ctrl + S (চেভ)"
         },
         {
           "en": "Ctrl + V",
-          "as": "Ctrl + V"
-        },
-        {
-          "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "as": "Ctrl + V (পেষ্ট)"
         },
         {
           "en": "Ctrl + A",
-          "as": "Ctrl + A"
+          "as": "Ctrl + A (চিলেক্ট অল)"
+        },
+        {
+          "en": "Ctrl + P",
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Ctrl + A is used to select all text or items in the current window.",
-        "as": "Ctrl + A য়ে বৰ্তমান ৱিণ্ডোৰ সকলো লিখা বা বস্তু বাছনি কৰে।"
+        "en": "The same table lists Ctrl + A against Select all in focused control or window, so it selects everything.",
+        "as": "একেই তালিকাই Ctrl + A ক Select all in focused control or window ৰ সৈতে দিয়ে, সেয়ে ই সকলো বাছনি কৰে।"
       }
     },
     {
@@ -446,25 +446,25 @@
       "options": [
         {
           "en": "End",
-          "as": "End"
-        },
-        {
-          "en": "Home",
-          "as": "Home"
-        },
-        {
-          "en": "Page Up",
-          "as": "Page Up"
+          "as": "End (এণ্ড)"
         },
         {
           "en": "Tab",
-          "as": "Tab"
+          "as": "Tab (টেব)"
+        },
+        {
+          "en": "Page Up",
+          "as": "Page Up (পেজ আপ)"
+        },
+        {
+          "en": "Home",
+          "as": "Home (হোম)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The Home key moves the cursor to the beginning of the current line.",
-        "as": "Home কীয়ে কাৰ্ছৰক বৰ্তমান শাৰীৰ আৰম্ভণিলৈ লৈ যায়।"
+        "en": "In Windows text editing the Home key returns the cursor to the beginning of the line where the cursor is located.",
+        "as": "Windows ত পাঠ সম্পাদনৰ সময়ত Home কীয়ে কাৰ্ছৰক চলিত শাৰীৰ আৰম্ভণিলৈ ঘূৰাই লৈ যায়, End এ শাৰীৰ শেষলৈ।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "URL stands for Uniform Resource Locator, which gives the address of a resource on the web.",
-        "as": "URL ৰ সম্পূৰ্ণ ৰূপ Uniform Resource Locator; ই ৱেবত এটা সম্পদৰ ঠিকনা দিয়ে।"
+        "en": "A uniform resource locator (URL) is a reference to a resource on the World Wide Web and gives its location.",
+        "as": "ইউনিফৰ্ম ৰিছ'ৰ্চ ল'কেটৰ (URL) ৱৰ্ল্ড ৱাইড ৱেবৰ সম্পদৰ প্ৰসংগ, যি তাৰ অৱস্থান আৰু প্ৰাপ্তিৰ পদ্ধতি নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "DNS stands for Domain Name System, which converts domain names into IP addresses.",
-        "as": "DNS ৰ সম্পূৰ্ণ ৰূপ Domain Name System; ই ডমেইন নামক IP ঠিকনালৈ ৰূপান্তৰ কৰে।"
+        "en": "The Domain Name System translates readily memorized domain names to the numerical IP addresses needed for locating devices.",
+        "as": "ডমেইন নেম চিষ্টেমে মনত ৰখা সহজ ডমেইন নামক যন্ত্ৰ বিচাৰি উলিওৱাৰ বাবে প্ৰয়োজনীয় সংখ্যাগত IP ঠিকনালৈ সলনি কৰে।"
       }
     },
     {
@@ -532,26 +532,26 @@
       },
       "options": [
         {
-          "en": "Google Chrome",
-          "as": "Google Chrome"
+          "en": "Windows",
+          "as": "Windows (উইণ্ড'জ)"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
-          "en": "Windows",
-          "as": "Windows"
+          "en": "Google Chrome",
+          "as": "গুগল ক্ৰোম"
         },
         {
           "en": "Photoshop",
-          "as": "Photoshop"
+          "as": "ফটোশ্বপ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Google Chrome is a web browser used to access websites on the internet.",
-        "as": "Google Chrome এটা ৱেব ব্ৰাউজাৰ, যি ইণ্টাৰনেটত ৱেবচাইট চাবলৈ ব্যৱহাৰ হয়।"
+        "en": "Google Chrome is a cross-platform web browser developed by Google, used to open and browse websites.",
+        "as": "গুগল ক্ৰোম গুগলে বিকশিত কৰা ক্ৰছ-প্লেটফৰ্ম ৱেব ব্ৰাউজাৰ, যি ইন্টাৰনেটত ৱেবছাইট খোলিব আৰু চাবলৈ ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -569,18 +569,18 @@
           "as": "লোকেল এক্সেছ নেটৱৰ্ক"
         },
         {
-          "en": "Local Area Network",
-          "as": "লোকেল এৰিয়া নেটৱৰ্ক"
-        },
-        {
           "en": "Linked Area Network",
           "as": "লিংকড এৰিয়া নেটৱৰ্ক"
+        },
+        {
+          "en": "Local Area Network",
+          "as": "লোকেল এৰিয়া নেটৱৰ্ক"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "LAN stands for Local Area Network, which connects devices within a small area such as an office or school.",
-        "as": "LAN ৰ সম্পূৰ্ণ ৰূপ Local Area Network; ই অফিচ বা বিদ্যালয়ৰ দৰে সৰু এলেকাৰ সঁজুলি সংযোগ কৰে।"
+        "en": "A local area network (LAN) interconnects computers within a limited area such as a residence, campus or office building.",
+        "as": "ল'কেল এৰিয়া নেটৱৰ্ক (LAN) এ আবাসস্থল, কেম্পাছ বা কাৰ্যালয়ৰ দৰে সীমিত এলেকাৰ ভিতৰত কম্পিউটাৰ সংযোগ কৰে।"
       }
     },
     {
@@ -590,8 +590,8 @@
       },
       "options": [
         {
-          "en": "World Area Network",
-          "as": "ৱৰ্ল্ড এৰিয়া নেটৱৰ্ক"
+          "en": "Wide Area Network",
+          "as": "ৱাইড এৰিয়া নেটৱৰ্ক"
         },
         {
           "en": "Wireless Area Network",
@@ -602,14 +602,14 @@
           "as": "ৱাইড এক্সেছ নেটৱৰ্ক"
         },
         {
-          "en": "Wide Area Network",
-          "as": "ৱাইড এৰিয়া নেটৱৰ্ক"
+          "en": "World Area Network",
+          "as": "ৱৰ্ল্ড এৰিয়া নেটৱৰ্ক"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "WAN stands for Wide Area Network, which covers a large geographical area.",
-        "as": "WAN ৰ সম্পূৰ্ণ ৰূপ Wide Area Network; ই বৃহৎ ভৌগোলিক এলেকা সামৰি লয়।"
+        "en": "A wide area network (WAN) is a telecommunications network that extends over a large geographic area.",
+        "as": "ৱাইড এৰিয়া নেটৱৰ্ক (WAN) এটা টেলিকমিউনিকেশ্যন নেটৱৰ্ক যি ডাঙৰ ভৌগোলিক এলেকা, যেনে এখন দেশ বা গোটেই পৃথিৱী, সামৰি লয়।"
       }
     },
     {
@@ -620,25 +620,25 @@
       "options": [
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
           "en": "Norton",
-          "as": "Norton"
+          "as": "Norton (নৰ্টন)"
         },
         {
           "en": "Google Chrome",
-          "as": "Google Chrome"
+          "as": "গুগল ক্ৰোম"
         },
         {
           "en": "Photoshop",
-          "as": "Photoshop"
+          "as": "ফটোশ্বপ"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "Norton is antivirus software used to detect and remove malicious programs.",
-        "as": "Norton এণ্টিভাইৰাছ ছফটৱেৰ, যি ক্ষতিকাৰক প্ৰগ্ৰাম চিনাক্ত আৰু আঁতৰ কৰে।"
+        "en": "Norton AntiVirus is a proprietary anti-virus and anti-malware product developed and distributed by Symantec.",
+        "as": "নৰ্টন এণ্টিভাইৰাছ এটা মালিকানাধীন এণ্টি-ভাইৰাছ আৰু এণ্টি-মেলৱেৰ প্ৰডাক্ট, যি Symantec এ বিকশিত আৰু বিতৰণ কৰে।"
       }
     },
     {
@@ -652,22 +652,22 @@
           "as": "ইণ্টাৰনেটৰ গতি বঢ়াবলৈ"
         },
         {
-          "en": "Protect a network from unauthorized access",
-          "as": "অননুমোদিত প্ৰৱেশৰ পৰা নেটৱৰ্ক সুৰক্ষিত কৰিবলৈ"
-        },
-        {
           "en": "Store files permanently",
           "as": "ফাইল স্থায়ীভাৱে সংৰক্ষণ কৰিবলৈ"
+        },
+        {
+          "en": "Protect a network from unauthorized access",
+          "as": "অননুমোদিত প্ৰৱেশৰ পৰা নেটৱৰ্ক সুৰক্ষিত কৰিবলৈ"
         },
         {
           "en": "Print documents",
           "as": "নথিপত্ৰ ছপাবলৈ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "A firewall monitors and filters network traffic to block unauthorized access.",
-        "as": "ফায়াৰৱালে নেটৱৰ্ক ট্ৰেফিক নিৰীক্ষণ আৰু ফিল্টাৰ কৰি অননুমোদিত প্ৰৱেশ বাধা দিয়ে।"
+        "en": "A firewall is a network security system that monitors and controls incoming and outgoing network traffic.",
+        "as": "ফায়াৰৱাল এটা নেটৱৰ্ক সুৰক্ষা ব্যৱস্থা যি সোমোৱা আৰু ওলোৱা নেটৱৰ্ক ট্ৰেফিক নিৰীক্ষণ আৰু নিয়ন্ত্ৰণ কৰে।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "PDF stands for Portable Document Format, a file format that preserves the layout of a document.",
-        "as": "PDF ৰ সম্পূৰ্ণ ৰূপ Portable Document Format; ই নথিপত্ৰৰ বিন্যাস সংৰক্ষণ কৰে।"
+        "en": "Portable Document Format (PDF) presents documents independently of application software, hardware and operating system.",
+        "as": "প'ৰ্টেবল ডকুমেণ্ট ফৰ্মেট (PDF) এ এপ্লিকেচন ছফ্টৱেৰ, হাৰ্ডৱেৰ আৰু অপাৰেটিং চিষ্টেমৰ পৰা স্বতন্ত্ৰভাৱে নথি দেখুৱায়।"
       }
     },
     {
@@ -706,12 +706,12 @@
       },
       "options": [
         {
-          "en": "HDMI port",
-          "as": "HDMI প’ৰ্ট"
-        },
-        {
           "en": "USB port",
           "as": "USB প’ৰ্ট"
+        },
+        {
+          "en": "HDMI port",
+          "as": "HDMI প’ৰ্ট"
         },
         {
           "en": "VGA port",
@@ -722,10 +722,10 @@
           "as": "ইথাৰনেট প’ৰ্ট"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "A pen drive is connected to a USB port for data transfer.",
-        "as": "পেন ড্ৰাইভ তথ্য স্থানান্তৰৰ বাবে USB প’ৰ্টত সংযোগ কৰা হয়।"
+        "en": "A USB flash drive includes flash memory with an integrated USB interface, so it plugs into a USB port.",
+        "as": "পেন ড্ৰাইভত ইন্টিগ্ৰেটেড USB ইণ্টাৰফেচৰ সৈতে ফ্লেশ মেমেৰী থাকে, সেয়ে ই USB প'ৰ্টত সংযোগ কৰি তথ্য বিনিময় কৰে।"
       }
     }
   ]

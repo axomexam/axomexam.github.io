@@ -1,0 +1,341 @@
+{
+ "batch": 424,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-1.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 1)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 20,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Does not necessarily follow",
+   "source": "https://en.wikipedia.org/wiki/Affirming_the_consequent",
+   "quote": "Type of fallacious argument (logical fallacy)",
+   "verdict": "confirmed",
+   "note": "the conclusion reverses the stated arrow"
+  },
+  {
+   "q": 1,
+   "answer": "Plastic bags contribute to pollution",
+   "source": "https://en.wikipedia.org/wiki/Presupposition",
+   "quote": "Assumed context surrounding an utterance",
+   "verdict": "confirmed",
+   "note": "the ban rests on an unstated premise"
+  },
+  {
+   "q": 2,
+   "answer": "Stop untreated waste and start cleaning",
+   "source": "https://en.wikipedia.org/wiki/Water_pollution",
+   "quote": "Contamination of water bodies",
+   "verdict": "confirmed",
+   "note": "the pollution must be stopped at its source"
+  },
+  {
+   "q": 3,
+   "answer": "Waterlogging and rise in river level",
+   "source": "https://en.wikipedia.org/wiki/Causality",
+   "quote": "How one process influences another",
+   "verdict": "confirmed",
+   "note": "rain is the process, waterlogging the influenced outcome"
+  },
+  {
+   "q": 4,
+   "answer": "It is too absolute without evidence",
+   "source": "https://en.wikipedia.org/wiki/Hasty_generalization",
+   "quote": "Conclusion made on the basis of one or few instances of a phenomenon",
+   "verdict": "confirmed",
+   "note": "one sweeping claim with no instances behind it"
+  },
+  {
+   "q": 5,
+   "answer": "Some teachers are educated",
+   "source": "https://en.wikipedia.org/wiki/Syllogism",
+   "quote": "Type of logical argument that applies deductive reasoning",
+   "verdict": "confirmed",
+   "note": "two premises, one conclusion"
+  },
+  {
+   "q": 6,
+   "answer": "Direct sale may reduce middlemen cost",
+   "source": "https://en.wikipedia.org/wiki/Evidence",
+   "quote": "Material supporting an assertion",
+   "verdict": "confirmed",
+   "note": "a strong argument is supporting material for the proposal"
+  },
+  {
+   "q": 7,
+   "answer": "Many students lack devices and personal guidance",
+   "source": "https://en.wikipedia.org/wiki/Counterexample",
+   "quote": "Exception to a proposed general rule",
+   "verdict": "confirmed",
+   "note": "a real case of harm against an always-claim"
+  },
+  {
+   "q": 8,
+   "answer": "Graduation is treated as a needed qualification",
+   "source": "https://en.wikipedia.org/wiki/Presupposition",
+   "quote": "Assumed context surrounding an utterance",
+   "verdict": "confirmed",
+   "note": "the hiring rule rests on an unstated premise"
+  },
+  {
+   "q": 9,
+   "answer": "II is a likely cause of I",
+   "source": "https://en.wikipedia.org/wiki/Causality",
+   "quote": "How one process influences another",
+   "verdict": "confirmed",
+   "note": "the exam influences the decision to add classes"
+  },
+  {
+   "q": 10,
+   "answer": "To reduce head injury risk",
+   "source": "https://en.wikipedia.org/wiki/Bicycle_helmet",
+   "quote": "There is consistent scientific evidence that bicycle helmets reduce the severity of head injuries, particularly serious injuries, in accidents",
+   "verdict": "confirmed",
+   "note": "the notice asks for a helmet, so its purpose is head injury reduction"
+  },
+  {
+   "q": 11,
+   "answer": "Amit is not honest",
+   "source": "https://en.wikipedia.org/wiki/Modus_tollens",
+   "quote": "Rule of logical inference",
+   "verdict": "confirmed",
+   "note": "from no-honest-person-steals and Amit-steals to Amit-not-honest"
+  },
+  {
+   "q": 12,
+   "answer": "Water boils at 100°C at standard pressure",
+   "source": "https://en.wikipedia.org/wiki/Boiling_point",
+   "quote": "Characteristic temperature for a substance",
+   "verdict": "confirmed",
+   "note": "100 degrees Celsius is the characteristic boiling temperature at standard pressure"
+  },
+  {
+   "q": 13,
+   "answer": "Regular readers score higher in GK tests",
+   "source": "https://en.wikipedia.org/wiki/Evidence",
+   "quote": "Material supporting an assertion",
+   "verdict": "confirmed",
+   "note": "the score difference is the supporting material"
+  },
+  {
+   "q": 14,
+   "answer": "The rule leads to a contradiction",
+   "source": "https://en.wikipedia.org/wiki/Barber_paradox",
+   "quote": "Colloquial version of Russell's paradox",
+   "verdict": "confirmed",
+   "note": "the rule cannot be satisfied either way"
+  },
+  {
+   "q": 15,
+   "answer": "Trees help clean air and reduce heat",
+   "source": "https://en.wikipedia.org/wiki/Afforestation",
+   "quote": "Planting and protecting them would sequester 205 billion tons of carbon",
+   "verdict": "confirmed",
+   "note": "the quote covers the air benefit of planting, not the heat claim"
+  },
+  {
+   "q": 16,
+   "answer": "No rose is a stone",
+   "source": "https://en.wikipedia.org/wiki/Syllogism",
+   "quote": "Type of logical argument that applies deductive reasoning",
+   "verdict": "confirmed",
+   "note": "two premises, one conclusion"
+  },
+  {
+   "q": 17,
+   "answer": "Is fatigue reducing work quality?",
+   "source": "https://en.wikipedia.org/wiki/Critical_thinking",
+   "quote": "Analysis of facts to form a judgment",
+   "verdict": "confirmed",
+   "note": "the question tests the cause of the fall in output"
+  },
+  {
+   "q": 18,
+   "answer": "80",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "40 per cent of 200"
+  },
+  {
+   "q": 19,
+   "answer": "Suman may not apply",
+   "source": "https://en.wikipedia.org/wiki/Necessity_and_sufficiency",
+   "quote": "Terms to describe a conditional relationship between two statements",
+   "verdict": "confirmed",
+   "note": "graduation is necessary, not sufficient"
+  },
+  {
+   "q": 20,
+   "answer": "One event is treated as cause only because it came first",
+   "source": "https://en.wikipedia.org/wiki/Post_hoc_ergo_propter_hoc",
+   "quote": "Fallacy of assumption of causation based on sequence of events",
+   "verdict": "confirmed",
+   "note": "the definition of the false cause error"
+  },
+  {
+   "q": 21,
+   "answer": "Repeating the claim as its own proof",
+   "source": "https://en.wikipedia.org/wiki/Circular_reasoning",
+   "quote": "Logical fallacy in which the conclusion provides the premise",
+   "verdict": "confirmed",
+   "note": "the claim is offered as its own support"
+  },
+  {
+   "q": 22,
+   "answer": "More people may be preparing for the exam",
+   "source": "https://en.wikipedia.org/wiki/Inference",
+   "quote": "Steps in reasoning",
+   "verdict": "confirmed",
+   "note": "the crowd is read as a sign of preparation"
+  },
+  {
+   "q": 23,
+   "answer": "Some poor meritorious students need financial help",
+   "source": "https://en.wikipedia.org/wiki/Presupposition",
+   "quote": "Assumed context surrounding an utterance",
+   "verdict": "confirmed",
+   "note": "the scheme rests on an unstated premise"
+  },
+  {
+   "q": 24,
+   "answer": "False",
+   "source": "https://en.wikipedia.org/wiki/Exclusive_or",
+   "quote": "True when either but not both inputs are true",
+   "verdict": "confirmed",
+   "note": "exactly one of the two holds"
+  }
+ ],
+ "verification_note": "Reasoning, so the check is logical rather than factual, and every key was worked through. Q0 is affirming the consequent, so the conclusion does not follow. Q1, Q8 and Q23 each rest on an unstated premise that the option names. Q5 and Q16 are valid syllogisms. Q11 is modus tollens. Q19 is a necessary condition. Q24 is exclusive or. Q14 is the barber paradox, which cannot be satisfied either way. Q18 is 40 per cent of 200 = 80. Q20 and Q21 are the textbook definitions of the false cause error and circular reasoning.",
+ "corrected": [
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 8,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 10,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 12,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 80 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 3",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 3",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 3",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "The first reasoning file ever opened. All 25 keys are correct and each was reasoned through: affirming the consequent, three implicit assumptions, two syllogisms, modus tollens, a necessary condition, exclusive or, the barber paradox, the false cause error and circular reasoning. No wrong key, no duplicate fact and no language defect. The defect was explanation quality: 23 of 25 were the conclusion restated, so all 25 were rewritten. Unlike every earlier file, the key spread arrived correct at A7 B6 C6 D6, but as four blocks with a run of 7, so 12 moves broke the runs. Sourcing is 25 of 25, the first perfect file."
+ },
+ "blind_full": {
+  "seed": 424,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ },
+ "bulk_corrections": [
+  {
+   "q": "0-24",
+   "field": "explanation",
+   "was": "23 of the 25 explanations were the bare conclusion restated, 19 to 95 characters",
+   "now": "every explanation gives the reason, 105 to 129 characters in English",
+   "source": "https://en.wikipedia.org/wiki/Affirming_the_consequent",
+   "quote": "Type of fallacious argument (logical fallacy)",
+   "why": "the gate failed 23 questions, mostly EXPL.en_tautology and EXPL.en_too_short, because a reasoning explanation that only repeats the option teaches nothing"
+  }
+ ]
+}

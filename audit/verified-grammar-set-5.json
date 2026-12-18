@@ -1,0 +1,265 @@
+{
+ "batch": 378,
+ "file": "data/mock-test/english/grammar/set-5.json",
+ "subject": "English Grammar (Set 5)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 7,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "than",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'no sooner than': no article on the correlative pair"
+  },
+  {
+   "q": 1,
+   "answer": "when",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'scarcely when': no article"
+  },
+  {
+   "q": 2,
+   "answer": "isn't he",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Tag question has no English isn't-he example to quote"
+  },
+  {
+   "q": 3,
+   "answer": "shall we",
+   "source": "https://en.wikipedia.org/wiki/Tag_question",
+   "quote": "* ''Let's start, '''shall we'''?''",
+   "verdict": "confirmed",
+   "note": "the example line on the page is exactly the Let's tag Q3 asks for"
+  },
+  {
+   "q": 4,
+   "answer": "aren't I",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Tag question never mentions the irregular aren't I"
+  },
+  {
+   "q": 5,
+   "answer": "Let the door be opened.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'imperative passive let': no article"
+  },
+  {
+   "q": 6,
+   "answer": "By whom was this book written?",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'by whom passive': no article"
+  },
+  {
+   "q": 7,
+   "answer": "He requested me to help him.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Indirect speech has no request example and never mentions requested"
+  },
+  {
+   "q": 8,
+   "answer": "commence",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'commence synonym': no article"
+  },
+  {
+   "q": 9,
+   "answer": "mean",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'mean antonym of generous': no article"
+  },
+  {
+   "q": 10,
+   "answer": "receive",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'receive spelling': no article"
+  },
+  {
+   "q": 11,
+   "answer": "occurrence",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'occurrence spelling': no article"
+  },
+  {
+   "q": 12,
+   "answer": "Polyglot",
+   "source": "https://en.wikipedia.org/wiki/Multilingualism",
+   "quote": "People who speak several languages are also called ''[[#In individuals|polyglot]]s''",
+   "verdict": "confirmed",
+   "note": "the quote settles the many-languages sense that Q12 asks for"
+  },
+  {
+   "q": 13,
+   "answer": "Optimist",
+   "source": "https://en.wikipedia.org/wiki/Optimism",
+   "quote": "an optimist is said to see the glass as half full, while a pessimist sees the glass as half empty",
+   "verdict": "confirmed",
+   "note": "the glass half full example is the bright-side sense Q13 tests"
+  },
+  {
+   "q": 14,
+   "answer": "To do the right thing exactly",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'hit the nail on the head': no article"
+  },
+  {
+   "q": 15,
+   "answer": "To end a quarrel",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Hatchet never mentions bury the hatchet"
+  },
+  {
+   "q": 16,
+   "answer": "He suggested that I should go.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'suggest that clause': no article"
+  },
+  {
+   "q": 17,
+   "answer": "The news is good.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'news singular verb': no article"
+  },
+  {
+   "q": 18,
+   "answer": "duchess",
+   "source": "https://en.wikipedia.org/wiki/Duke",
+   "quote": "In most countries, the word '''''duchess''''' is the female equivalent",
+   "verdict": "confirmed",
+   "note": "the quote settles the feminine of duke"
+  },
+  {
+   "q": 19,
+   "answer": "crises",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|crisis||crises|",
+   "verdict": "confirmed",
+   "note": "the plural table on the page lists crisis against crises"
+  },
+  {
+   "q": 20,
+   "answer": "Imperative",
+   "source": "https://en.wikipedia.org/wiki/Imperative_mood",
+   "quote": "The '''imperative mood''' is a [[grammatical mood]] that forms a command or request",
+   "verdict": "confirmed",
+   "note": "the definition covers the command sense of Q20"
+  },
+  {
+   "q": 21,
+   "answer": "is",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'as well as agreement': no article"
+  },
+  {
+   "q": 22,
+   "answer": "am",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'either or nearest subject': no article"
+  },
+  {
+   "q": 23,
+   "answer": "departure",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'departure opposite of arrival': no article"
+  },
+  {
+   "q": 24,
+   "answer": "an",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "the indefinite article ''[[a]]'' (which takes the alternate form ''an'' when followed by a vowel sound)",
+   "verdict": "confirmed",
+   "note": "the article states an before a vowel sound; hour has one because the h is silent"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 17,
+   "field": "option_text",
+   "was": "I prefer coffee to tea.",
+   "now": "The news is good.",
+   "source": null,
+   "quote": null,
+   "why": "same collocation as set-3 Q4 (I prefer tea ___ coffee -> to); the answer-text scan missed it because one answer is a bare preposition and the other a full sentence, so it was caught by reading. The new item tests news + singular verb"
+  },
+  {
+   "q": 19,
+   "field": "option_text",
+   "was": "phenomena",
+   "now": "crises",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|crisis||crises|",
+   "why": "same fact as set-10 Q2; that one became a usage frame in batch 374 and this one moves to a different Greek plural so the bank keeps one of each"
+  },
+  {
+   "q": 24,
+   "field": "stem",
+   "was": "Fill in the blank: 'He is ___ M.A. in English.'",
+   "now": "Fill in the blank: 'She waited for ___ hour.'",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "an when followed by a vowel sound",
+   "why": "near-identical to set-6 Q0 ('She is ___ M.A. in English.'); hour keeps the same a/an vowel-sound rule with a silent h"
+  },
+  {
+   "q": 0,
+   "field": "stem_as",
+   "was": "তেওঁ ঘৰ পোৱাৰ লগে লগে বৰষুণ আৰম্ভ হ'ল।",
+   "now": "তেওঁ ঘৰ পোৱাৰ লগে লগে ___ বৰষুণ আৰম্ভ হ'ল।",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem was a full translation with the blank filled in"
+  },
+  {
+   "q": 1,
+   "field": "stem_as",
+   "was": "তেওঁ ওলাই যোৱাৰ লগে লগে এজন অতিথি আহিল।",
+   "now": "তেওঁ ওলাই যোৱাৰ লগে লগে ___ এজন অতিথি আহিল।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 21,
+   "field": "stem_as",
+   "was": "তেওঁ আৰু তেওঁৰ বন্ধুসকলে আহি আছে।",
+   "now": "তেওঁ ___ তেওঁৰ বন্ধুসকল আহি আছে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 22,
+   "field": "stem_as",
+   "was": "তেওঁ বা মই যাব লাগিব।",
+   "now": "তেওঁ ___ মই যাব লাগিব।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct. The file had the worst position spread in the sub-bank so far, B=18 of 25 with a longest run of 9, and was rebalanced to A7 B6 C6 D6 with a run of 1. Three duplicates, and the important one was invisible to the scan: Q17's answer 'I prefer coffee to tea.' tests the same collocation as set-3 Q4 ('I prefer tea ___ coffee' -> to), but the scan compares answer text, and a bare preposition never equals a full sentence, so it only showed up on reading - Q17 now tests news + singular verb. Q19 was the same fact as set-10 Q2 and Q24 was near-identical to set-6 Q0; both moved to fresh items (crisis/crises, an hour). Four Assamese stems were full translations with the blank filled in (Q0, Q1, Q21, Q22) and now carry the blank. Sourcing is 8 of 25: Tag question gives the exact Let's example ('Let's start, shall we?'), Multilingualism gives 'People who speak several languages are also called polyglots', Optimism gives 'an optimist is said to see the glass as half full', Duke gives 'the word duchess is the female equivalent', English plurals has crisis/crises in its table, Imperative mood defines the command sense, and English articles gives 'an when followed by a vowel sound'. Seventeen have no article, including the whole question-tag rule, the passive-of-imperative, suggest + that, news + singular, as well as and either...or agreement."
+ },
+ "blind_full": {
+  "seed": 378,
+  "answered": 25,
+  "correct": 25
+ }
+}

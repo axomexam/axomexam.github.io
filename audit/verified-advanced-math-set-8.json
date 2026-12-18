@@ -1,0 +1,377 @@
+{
+ "batch": 401,
+ "file": "data/mock-test/math/advanced-math/set-8.json",
+ "subject": "Advanced Mathematics (Set 8, AP and GP)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 5,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "29",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates the tenth term of a particular AP"
+  },
+  {
+   "q": 1,
+   "answer": "210",
+   "source": "https://en.wikipedia.org/wiki/Triangular_number",
+   "quote": "The fact that the n-th triangular number equals n(n+1)/2",
+   "verdict": "confirmed",
+   "note": "the sum 1 + 2 + ... + n is the nth triangular number"
+  },
+  {
+   "q": 2,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Geometric_progression",
+   "quote": "each term after the first is found by multiplying the previous one by a fixed number called the common ratio",
+   "verdict": "confirmed",
+   "note": "the ratio is the fixed multiplier named in the definition"
+  },
+  {
+   "q": 3,
+   "answer": "162",
+   "source": "https://en.wikipedia.org/wiki/Geometric_progression",
+   "quote": "For example, the sequence 2, 6, 18, 54, ... is a geometric progression",
+   "verdict": "confirmed",
+   "note": "the article uses this very sequence as its example, so the ratio is 3"
+  },
+  {
+   "q": 4,
+   "answer": "120",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates this partial sum"
+  },
+  {
+   "q": 5,
+   "answer": "−21",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates a term with a negative common difference"
+  },
+  {
+   "q": 6,
+   "answer": "4, 8, 16",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Geometric mean defines the idea but not this triple"
+  },
+  {
+   "q": 7,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Geometric_series",
+   "quote": "the sequence of partial sums S_n converge to a limit value of a/(1-r)",
+   "verdict": "confirmed",
+   "note": "the limit of the partial sums is a/(1-r) when |r| < 1"
+  },
+  {
+   "q": 8,
+   "answer": "31",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates a term from a given nth-term formula"
+  },
+  {
+   "q": 9,
+   "answer": "385",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Square pyramidal number does not carry the formula in the captured text"
+  },
+  {
+   "q": 10,
+   "answer": "5050",
+   "source": "https://en.wikipedia.org/wiki/Triangular_number",
+   "quote": "The fact that the n-th triangular number equals n(n+1)/2",
+   "verdict": "confirmed",
+   "note": "same formula with n = 100"
+  },
+  {
+   "q": 11,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+   "quote": "The constant difference is called common difference of that arithmetic progression",
+   "verdict": "confirmed",
+   "note": "equal gaps between the three terms make the gap 2"
+  },
+  {
+   "q": 12,
+   "answer": "15th",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article solves for which term equals 47"
+  },
+  {
+   "q": 13,
+   "answer": "81",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates the fifth term of 1, 3, 9"
+  },
+  {
+   "q": 14,
+   "answer": "100",
+   "source": "https://en.wikipedia.org/wiki/Square_number",
+   "quote": "The sum of the first n odd integers is n^2. 1+3+5+...+(2n-1) = n^2",
+   "verdict": "confirmed",
+   "note": "the identity is stated in the article and in its figure"
+  },
+  {
+   "q": 15,
+   "answer": "2b = a + c",
+   "source": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+   "quote": "The constant difference is called common difference of that arithmetic progression",
+   "verdict": "confirmed",
+   "note": "equal gaps between the three terms give b - a = c - b"
+  },
+  {
+   "q": 16,
+   "answer": "1/2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates the ratio of this GP"
+  },
+  {
+   "q": 17,
+   "answer": "510",
+   "source": "https://en.wikipedia.org/wiki/Geometric_series",
+   "quote": "S_n = a(1-r^(n+1))/(1-r)",
+   "verdict": "confirmed",
+   "note": "the finite sum formula is stated with r = 2 and n + 1 = 8 terms"
+  },
+  {
+   "q": 18,
+   "answer": "9",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates a term of this AP"
+  },
+  {
+   "q": 19,
+   "answer": "3",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article finds d from two given terms"
+  },
+  {
+   "q": 20,
+   "answer": "9",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article counts the terms of this GP"
+  },
+  {
+   "q": 21,
+   "answer": "275",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates this partial sum"
+  },
+  {
+   "q": 22,
+   "answer": "−16",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates a term with a negative ratio"
+  },
+  {
+   "q": 23,
+   "answer": "30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article continues the sequence 2, 6, 12, 20"
+  },
+  {
+   "q": 24,
+   "answer": "120",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article evaluates this partial sum"
+  }
+ ],
+ "verification_note": "Every key was computed: a10 = 2 + 9*3 = 29; 20*21/2 = 210; r = 6/3 = 2; 2*3^4 = 162; 5*(6 + 18) = 120; 7 + 14*(-2) = -21; r^4 = 16 gives 4, 8, 16; 1/(1 - 1/2) = 2; 3*10 + 1 = 31; 10*11*21/6 = 385; 100*101/2 = 5050; (x+2) - x = 2; 5 + 14*3 = 47 so n = 15; 3^4 = 81; n^2 = 100; 2b = a + c; (1/4)/(1/2) = 1/2; 2*(2^8 - 1) = 510; -3 + 12 = 9; 2d = 6 gives d = 3; 2^(n-1) = 2^8 gives n = 9; 10/2*55 = 275; 2*(-8) = -16; 20 + 10 = 30; 15/2*16 = 120. The numeric options were compared as values: no duplicate.",
+ "corrected": [
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 210 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 162 unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text -21 unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 385 unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2 unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 81 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2b = a + c unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 510 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 3 unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 275 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 100 unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1/2 unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 9 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 9 unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text -16 unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 120 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "b^2 = ac [b^2 = ac]",
+   "now": "b^2 = ac [b^2 = ac (GP ৰ চৰ্ত)]",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_2_untranslated fired"
+  }
+ ],
+ "deep_check": {
+  "summary": "AP and GP. All 25 keys are correct and every one was computed. All 25 explanations were the formula alone, several under 25 characters, and were rewritten. This is the file where every single key sat on A: A25 B0 C0 D0 with a run of 25, so 18 questions moved - the DP minimum - to reach A7 B6 C6 D6 with a run of 1, and no key text changed. Sourcing is 9 of 25, better than the other AP/GP file because the Square number, Geometric series and Triangular number articles state the exact formulas used here."
+ },
+ "blind_full": {
+  "seed": 401,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "batch": 422,
+ "file": "data/mock-test/math/arithmetic/set-9.json",
+ "subject": "Arithmetic (Set 9, time and work, speed and distance)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 4,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "1/10",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "verdict": "confirmed",
+   "note": "a work rate is one quantity per another, here work per day"
+  },
+  {
+   "q": 1,
+   "answer": "4 days",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "verdict": "confirmed",
+   "note": "the same rate idea, two rates added"
+  },
+  {
+   "q": 2,
+   "answer": "50 km/h",
+   "source": "https://en.wikipedia.org/wiki/Speed",
+   "quote": "Magnitude of velocity",
+   "verdict": "confirmed",
+   "note": "speed is the magnitude of the motion, here distance over time"
+  },
+  {
+   "q": 3,
+   "answer": "60 km/h",
+   "source": "https://en.wikipedia.org/wiki/Speed",
+   "quote": "Magnitude of velocity",
+   "verdict": "confirmed",
+   "note": "the same magnitude, distance over time"
+  },
+  {
+   "q": 4,
+   "answer": "15 days",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "verdict": "confirmed",
+   "note": "the same rate idea, one rate taken from another"
+  },
+  {
+   "q": 5,
+   "answer": "150 km",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Speed says only 'Magnitude of velocity' and does not give distance = speed x time"
+  },
+  {
+   "q": 6,
+   "answer": "20 m/s",
+   "source": "https://en.wikipedia.org/wiki/Kilometres_per_hour",
+   "quote": "Unit of speed",
+   "verdict": "confirmed",
+   "note": "the kilometre per hour is a unit of speed, and 5/18 converts it to metres per second"
+  },
+  {
+   "q": 7,
+   "answer": "20 s",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives time as distance over speed"
+  },
+  {
+   "q": 8,
+   "answer": "5 days",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Work rate is a football article, so it cannot support the men-days rule"
+  },
+  {
+   "q": 9,
+   "answer": "2.4 hours",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "verdict": "confirmed",
+   "note": "the same rate idea, two filling rates added"
+  },
+  {
+   "q": 10,
+   "answer": "200 s",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence converts a kilometre before dividing"
+  },
+  {
+   "q": 11,
+   "answer": "9 km",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence multiplies speed by time"
+  },
+  {
+   "q": 12,
+   "answer": "2 days",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Work rate is a football article, so it cannot support the men-days rule"
+  },
+  {
+   "q": 13,
+   "answer": "40 km/h",
+   "source": "https://en.wikipedia.org/wiki/Harmonic_mean",
+   "quote": "Inverse of the average of the inverses of a set of numbers",
+   "verdict": "confirmed",
+   "note": "equal distances at different speeds give a harmonic mean, not an arithmetic one"
+  },
+  {
+   "q": 14,
+   "answer": "1/4",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "verdict": "confirmed",
+   "note": "the same rate idea, a rate applied over two days"
+  },
+  {
+   "q": 15,
+   "answer": "5 days",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "verdict": "confirmed",
+   "note": "the same rate idea, time recovered from the rate"
+  },
+  {
+   "q": 16,
+   "answer": "10 s",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the time a train takes to pass a pole"
+  },
+  {
+   "q": 17,
+   "answer": "7.2 hours",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "verdict": "confirmed",
+   "note": "the same rate idea, two filling rates added"
+  },
+  {
+   "q": 18,
+   "answer": "30 km/h",
+   "source": "https://en.wikipedia.org/wiki/Speed",
+   "quote": "Magnitude of velocity",
+   "verdict": "confirmed",
+   "note": "the same magnitude, distance over time"
+  },
+  {
+   "q": 19,
+   "answer": "6 days",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence doubles a work rate"
+  },
+  {
+   "q": 20,
+   "answer": "30 km",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence converts minutes to hours"
+  },
+  {
+   "q": 21,
+   "answer": "12 days",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "verdict": "confirmed",
+   "note": "the same rate idea, two work rates added"
+  },
+  {
+   "q": 22,
+   "answer": "Becomes half",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states that doubling speed halves the time"
+  },
+  {
+   "q": 23,
+   "answer": "7.5 hours",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "verdict": "confirmed",
+   "note": "the same rate idea, an emptying rate taken from a filling rate"
+  },
+  {
+   "q": 24,
+   "answer": "5 m/s",
+   "source": "https://en.wikipedia.org/wiki/Kilometres_per_hour",
+   "quote": "Unit of speed",
+   "verdict": "confirmed",
+   "note": "the same unit of speed and the same 5/18 conversion"
+  }
+ ],
+ "verification_note": "Every key was computed: 1/10, 1/12+1/6, 100/2, 180/3, 1/6-1/10, 60x2.5, 72x5/18, 400/20, 5x10/10, 1/4+1/6, 1000/5, 6x1.5, 3x4/6, the harmonic mean of 30 and 60, 2/8, 1/(1/5), 300/30, 1/12+1/18, 45/1.5, 12/2, 40x3/4, 1/20+1/30, the inverse speed-time relation, 1/3-1/5 and 18x5/18.",
+ "corrected": [
+  {
+   "q": 14,
+   "field": "option_text",
+   "was": "option 0 read 2/8, the unreduced form of the key 1/4",
+   "now": "option 0 reads 3/8",
+   "source": "https://en.wikipedia.org/wiki/Rate_(mathematics)",
+   "quote": "Ratio between two related quantities in different units",
+   "why": "Two of the four options were the same number: 2/8 and 1/4. A student who chose 2/8 was also right, so the question had two correct answers. The duplicate text check cannot see this because the strings differ, so a numeric value scan was run over all 25 questions and caught it. 3/8 appears nowhere else and needs three days of work"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 4 days unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 60 km/h unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 150 km unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 20 s unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2.4 hours unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 9 km unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 40 km/h unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance after the option fix, key text 1/4 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5 days unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10 s unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 7.2 hours unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 km/h unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 6 days unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 km unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 12 days unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Becomes half unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 7.5 hours unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5 m/s unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Time and work, speed and distance. All 25 keys are correct and every one was computed. One serious structural defect: Q14 offered 2/8 and 1/4 as two separate options, which are the same number, so the question had two correct answers. The duplicate text check cannot see this, so a numeric scan over all four options of all 25 questions was run. No duplicate fact and no language defect. All 25 explanations were rewritten. The file arrived with all 25 keys on A, so 18 moves were needed. Sourcing is 15 of 25."
+ },
+ "blind_full": {
+  "seed": 422,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

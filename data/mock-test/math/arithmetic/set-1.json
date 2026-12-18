@@ -10,12 +10,12 @@
       },
       "options": [
         {
-          "en": "1",
-          "as": "1"
-        },
-        {
           "en": "2",
           "as": "2"
+        },
+        {
+          "en": "1",
+          "as": "1"
         },
         {
           "en": "0",
@@ -26,10 +26,10 @@
           "as": "3"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "2 is the smallest prime number (1 is not a prime number).",
-        "as": "2 আটাইতকৈ সৰু মৌলিক সংখ্যা (1 মৌলিক সংখ্যা নহয়)।"
+        "en": "1 is not prime because it has only one factor, itself, so the smallest prime is 2, which is also the only even prime.",
+        "as": "1 মৌলিক নহয়, কাৰণ ইয়াৰ এটা মাত্ৰ উৎপাদক আছে, সেইটো নিজেই। সেয়ে আটাইতকৈ সৰু মৌলিক সংখ্যা 2, যি একমাত্ৰ যুগ্ম মৌলিক।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "36 = 2² × 3² and 84 = 2² × 3 × 7, so HCF = 2² × 3 = 12.",
-        "as": "36 = 2² × 3² আৰু 84 = 2² × 3 × 7, গতিকে HCF = 2² × 3 = 12।"
+        "en": "Both numbers contain 2² × 3, so the HCF is 12, while 18 divides 36 but not 84, and 24 divides neither of them.",
+        "as": "দুয়োটা সংখ্যাত 2² × 3 আছে, সেয়ে HCF 12 হয়। আনহাতে 18 এ 36 ক ভাগ কৰে কিন্তু 84 ক নহয়, আৰু 24 এ দুয়োটাকে নহয়।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "12 = 2² × 3, 18 = 2 × 3², 24 = 2³ × 3, so LCM = 2³ × 3² = 72.",
-        "as": "12 = 2² × 3, 18 = 2 × 3², 24 = 2³ × 3, গতিকে LCM = 2³ × 3² = 72।"
+        "en": "Taking the highest power of each prime gives LCM = 2³ × 3² = 72, while 48 is only 2⁴ × 3 and lacks the second 3.",
+        "as": "প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত ল'লে LCM = 2³ × 3² = 72 পোৱা যায়। আনহাতে 48 = 2⁴ × 3, য'ত দ্বিতীয় 3 নাই বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "0.75 = 75/100 = 3/4 in lowest terms.",
-        "as": "0.75 = 75/100 = 3/4 (আটাইতকৈ সৰল ৰূপ)।"
+        "en": "Dividing 75 and 100 by their HCF 25 gives 3/4, while 2/3 and 4/5 are close but belong to other decimals.",
+        "as": "75 আৰু 100 ক সিহঁতৰ HCF 25 ৰে হৰণ কৰিলে 3/4 পোৱা যায়। আনহাতে 2/3 আৰু 4/5 ওচৰ যদিও বেলেগ দশমিকৰ পৰা আহে।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "25² = 25 × 25 = 625.",
-        "as": "25² = 25 × 25 = 625।"
+        "en": "Squaring 25 means 25 × 25, and the shortcut (25)² = 6|25 shows 625, while 525 and 575 are a hundred short.",
+        "as": "25 ৰ বৰ্গ মানে 25 × 25, আৰু (25)² = 625 হয়। আনহাতে 525 আৰু 575 এশৰ পৰিমাণে সৰু বুলি মনত ৰাখিব লাগে।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "7³ = 343, so the cube root of 343 is 7.",
-        "as": "7³ = 343, গতিকে 343 ৰ ঘনমূল 7।"
+        "en": "Since 7 × 7 × 7 = 343, the cube root of 343 is 7, while 6³ = 216 and 8³ = 512 lie on either side of it.",
+        "as": "7 × 7 × 7 = 343 হয়, সেয়ে 343 ৰ ঘনমূল 7 পোৱা যায়। আনহাতে 6³ = 216 আৰু 8³ = 512, যি ইয়াৰ দুইফালে পৰে।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "2/5 is a rational number (a ratio of two integers), while √2, π and ∛3 are irrational.",
-        "as": "2/5 এটা পৰিমেয় সংখ্যা (দুটা অখণ্ড সংখ্যাৰ অনুপাত), কিন্তু √2, π আৰু ∛3 অপৰিমেয়।"
+        "en": "A rational number is a ratio of two integers, and 2/5 is exactly that, while √2, π and ∛3 have non-repeating decimals.",
+        "as": "পৰিমেয় সংখ্যা দুটা অখণ্ডৰ অনুপাত, আৰু 2/5 ঠিক তেনেকুৱাই। আনহাতে √2, π আৰু ∛3 ৰ দশমিক অসীম আৰু অপৌনঃপুনিক।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "In 57032, the digit 7 is in the thousands place, so its place value is 7000.",
-        "as": "57032 ত 7 অংকটো হাজাৰৰ স্থানত আছে, গতিকে ইয়াৰ স্থানীয় মান 7000।"
+        "en": "In 57032 the digits stand for 50000, 7000, 0, 30 and 2, so the 7 is worth 7000, while 700 is its value in 50732.",
+        "as": "57032 ত 7 এ হাজাৰৰ স্থানত থকাত তাৰ স্থানীয় মান 7000 হয়। আনহাতে 700 হ'লে ই শ শ স্থানত থাকিলহেঁতেন বুলি জানিব।"
       }
     },
     {
@@ -246,22 +246,22 @@
           "as": "72"
         },
         {
-          "en": "27",
-          "as": "27"
-        },
-        {
           "en": "63",
           "as": "63"
+        },
+        {
+          "en": "27",
+          "as": "27"
         },
         {
           "en": "19",
           "as": "19"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "By BODMAS, 15 + 3 × 4 = 15 + 12 = 27.",
-        "as": "BODMAS অনুসৰি 15 + 3 × 4 = 15 + 12 = 27।"
+        "en": "BODMAS multiplies before adding, so 3 × 4 = 12 and 15 + 12 = 27, while 63 comes from adding first and multiplying after.",
+        "as": "BODMAS ত যোগতকৈ পূৰণ আগেয়ে হয়, সেয়ে 3 × 4 = 12 আৰু 15 + 12 = 27। আনহাতে 63 আহে আগে যোগ কৰি পিছত পূৰণ কৰিলে।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "2/5 of 250 = (2/5) × 250 = 100.",
-        "as": "250 ৰ 2/5 = (2/5) × 250 = 100।"
+        "en": "Two-fifths means splitting 250 into five parts of 50 and taking two of them, so the answer is 100, while 125 is one half.",
+        "as": "2/5 মানে 250 ক পাঁচ ভাগ কৰি এভাগ 50 লৈ তাৰ দুভাগ লোৱা, সেয়ে উত্তৰ 100 হয়। আনহাতে 125 হৈছে 250 ৰ আধা।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "LCM of 12, 15, 20 is 60; the required number = 60 + 5 = 65.",
-        "as": "12, 15, 20 ৰ LCM 60; প্ৰয়োজনীয় সংখ্যা = 60 + 5 = 65।"
+        "en": "The LCM of 12, 15 and 20 is 60, and adding the remainder 5 gives 65, while 60 itself leaves remainder 0 in each case.",
+        "as": "12, 15 আৰু 20 ৰ LCM 60, আৰু ভাগশেষ 5 যোগ কৰিলে 65 পোৱা যায়। আনহাতে 60 এ প্ৰতিটো ক্ষেত্ৰতে ভাগশেষ 0 ৰাখে।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "LCM = product of the numbers / HCF = 2160/12 = 180.",
-        "as": "LCM = সংখ্যাৰ গুণফল / HCF = 2160/12 = 180।"
+        "en": "For any two numbers the product equals HCF × LCM, so LCM = 2160/12 = 180, while 216 is 12 × 18 and not the LCM.",
+        "as": "যিকোনো দুটা সংখ্যাৰ গুণফল = HCF × LCM, সেয়ে LCM = 2160/12 = 180 হয়। আনহাতে 216 হৈছে 12 × 18, LCM নহয়।"
       }
     },
     {
@@ -376,14 +376,14 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "999 ÷ 13 leaves remainder 11; 999 − 11 = 988, which is divisible by 13.",
-        "as": "999 ÷ 13 ৰ ভাগশেষ 11; 999 − 11 = 988, যি 13 ৰে বিভাজ্য।"
+        "en": "Dividing 999 by 13 leaves remainder 11, and 999 − 11 = 988 is the largest such number, while 991 still leaves a remainder.",
+        "as": "999 ক 13 ৰে হৰণ কৰিলে ভাগশেষ 11 থাকে, আৰু 999 − 11 = 988 আটাইতকৈ ডাঙৰ এনে সংখ্যা। আনহাতে 991 ত ভাগশেষ থাকে।"
       }
     },
     {
       "q": {
-        "en": "Which of the following is not a prime number?",
-        "as": "তলৰ কোনটো মৌলিক সংখ্যা নহয়?"
+        "en": "Which of the following is a composite number?",
+        "as": "তলৰ কোনটো যৌগিক সংখ্যা?"
       },
       "options": [
         {
@@ -405,8 +405,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "91 = 7 × 13, so it is not a prime number.",
-        "as": "91 = 7 × 13, গতিকে ই মৌলিক সংখ্যা নহয়।"
+        "en": "91 = 7 × 13 has factors other than 1 and itself, so it is composite, while 83, 89 and 97 are all prime numbers.",
+        "as": "91 = 7 × 13, যাৰ 1 আৰু নিজৰ বাহিৰেও উৎপাদক আছে, সেয়ে ই যৌগিক। আনহাতে 83, 89 আৰু 97 মৌলিক সংখ্যা বুলি জানিব।"
       }
     },
     {
@@ -424,8 +424,8 @@
           "as": "8/12"
         },
         {
-          "en": "2/3",
-          "as": "2/3"
+          "en": "5/4",
+          "as": "5/4"
         },
         {
           "en": "15/32",
@@ -434,8 +434,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "3/4 + 5/8 = 6/8 + 5/8 = 11/8.",
-        "as": "3/4 + 5/8 = 6/8 + 5/8 = 11/8।"
+        "en": "Writing 3/4 as 6/8 gives 6/8 + 5/8 = 11/8, while 8/12 comes from adding numerators and denominators separately.",
+        "as": "3/4 ক 6/8 হিচাপে লিখিলে 6/8 + 5/8 = 11/8 পোৱা যায়। আনহাতে 8/12 আহে লৱ আৰু হৰ সুকীয়াকৈ যোগ কৰিলে বুলি জানিব।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "0.2 × 0.2 × 0.2 = 0.008.",
-        "as": "0.2 × 0.2 × 0.2 = 0.008।"
+        "en": "Multiplying 0.2 by itself twice gives 0.008 because three decimal places appear, while 0.08 has only two places.",
+        "as": "0.2 ক দুবাৰ নিজেৰে পূৰণ কৰিলে 0.008 হয়, কাৰণ তিনিটা দশমিক স্থান হয়। আনহাতে 0.08 ত মাত্ৰ দুটা স্থানহে।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The smallest 4-digit number is 1000.",
-        "as": "আটাইতকৈ সৰু 4-অংকৰ সংখ্যা 1000।"
+        "en": "Four-digit numbers start at 1000, since 999 is still three digits, while 1001 is the smallest with a repeated digit.",
+        "as": "চাৰি অংকৰ সংখ্যা 1000 ৰ পৰা আৰম্ভ হয়, কাৰণ 999 এতিয়াও তিনি অংকৰহে। আনহাতে 1001 ত এটা অংক পুনৰাবৃত্তি হয়।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "3/8 = 3 ÷ 8 = 0.375.",
-        "as": "3/8 = 3 ÷ 8 = 0.375।"
+        "en": "Dividing 3 by 8 gives 0.375 exactly, while 0.38 and 0.4 round that value and 0.35 is not the same fraction.",
+        "as": "3 ক 8 ৰে হৰণ কৰিলে 0.375 পোৱা যায়। আনহাতে 0.38 আৰু 0.4 মানটো ঘূৰাই দিয়ে আৰু 0.35 বেলেগ ভগ্নাংশহে বুলি জানিব।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "12² − 8² = 144 − 64 = 80.",
-        "as": "12² − 8² = 144 − 64 = 80।"
+        "en": "Using a² − b² = (a + b)(a − b) gives (12 + 8)(12 − 8) = 20 × 4 = 80, while 64 is 8² alone and 144 is 12².",
+        "as": "a² − b² = (a + b)(a − b) ব্যৱহাৰ কৰি (12 + 8)(12 − 8) = 80 পোৱা যায়। আনহাতে 64 = 8² আৰু 144 = 12² হয়।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The unit digits of powers of 7 cycle as 7, 9, 3, 1; since 7⁵ = 7⁴ × 7, the unit digit is 7.",
-        "as": "7 ৰ ঘাতৰ একক অংক 7, 9, 3, 1 ক্ৰমত ঘূৰে; 7⁵ = 7⁴ × 7 হোৱাত একক অংক 7।"
+        "en": "The unit digits of powers of 7 repeat as 7, 9, 3, 1, so the fifth power is one step past a full cycle and ends in 7.",
+        "as": "7 ৰ ঘাতৰ একক অংক 7, 9, 3, 1 ক্ৰমত ঘূৰে, সেয়ে পঞ্চম ঘাত এটা চক্ৰৰ পিছত পৰে। আনহাতে শেষত 7 তেই ৰয় বুলি জানিব।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A number divisible by both 3 and 4 is divisible by their LCM 12.",
-        "as": "3 আৰু 4 দুয়োটাৰে বিভাজ্য সংখ্যা সিহঁতৰ LCM 12 ৰে বিভাজ্য।"
+        "en": "Being divisible by 3 and by 4 means being divisible by their LCM 12, while 6 divides such a number but 8 need not.",
+        "as": "3 আৰু 4 ৰে বিভাজ্য হ'লে সিহঁতৰ LCM 12 ৰেও বিভাজ্য হ'ব লাগে। আনহাতে 6 এ ভাগ কৰে, কিন্তু 8 এ সদায় নহয়।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "48 ÷ 12 × 4 + 6 = 4 × 4 + 6 = 16 + 6 = 22.",
-        "as": "48 ÷ 12 × 4 + 6 = 4 × 4 + 6 = 16 + 6 = 22।"
+        "en": "Division and multiplication rank equally and run left to right, so 48 ÷ 12 = 4, then 4 × 4 = 16, then + 6 = 22.",
+        "as": "হৰণ আৰু পূৰণ সমান প্ৰাধান্যৰ, বাওঁফালৰ পৰা সোঁফালে চলে। সেয়ে 48 ÷ 12 = 4, 4 × 4 = 16, তাৰ পিছত 16 + 6 = 22।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The reciprocal of 5/7 is 7/5.",
-        "as": "5/7 ৰ প্ৰতিক্ৰম 7/5।"
+        "en": "The reciprocal swaps numerator and denominator, so 5/7 becomes 7/5, while −5/7 only changes the sign of the fraction.",
+        "as": "প্ৰতিক্ৰমে লৱ আৰু হৰ ওলোটাই দিয়ে, সেয়ে 5/7 ৰ প্ৰতিক্ৰম 7/5 হয়। আনহাতে −5/7 ত কেৱল চিহ্ন সলনি হয়।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "36 = 2² × 3², so the number of factors = (2 + 1)(2 + 1) = 9.",
-        "as": "36 = 2² × 3², গতিকে উৎপাদকৰ সংখ্যা = (2 + 1)(2 + 1) = 9।"
+        "en": "For 36 = 2² × 3² the factor count is (2 + 1)(2 + 1) = 9, while 6 would be the count for a number such as 2² × 3.",
+        "as": "36 = 2² × 3² লৈ উৎপাদকৰ সংখ্যা (2 + 1)(2 + 1) = 9 হয়। আনহাতে 2² × 3 ৰ দৰে সংখ্যাৰ উৎপাদক 6 টাহে বুলি জানিব।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Smallest 5-digit number = 10000 and largest 4-digit number = 9999; difference = 1.",
-        "as": "আটাইতকৈ সৰু 5-অংকৰ সংখ্যা = 10000 আৰু আটাইতকৈ ডাঙৰ 4-অংকৰ সংখ্যা = 9999; অন্তৰ = 1।"
+        "en": "The smallest 5-digit number is 10000 and the largest 4-digit number is 9999, so the gap is 1, while 9 would be 9999 − 9990.",
+        "as": "আটাইতকৈ সৰু 5-অংকৰ সংখ্যা 10000 আৰু আটাইতকৈ ডাঙৰ 4-অংকৰ সংখ্যা 9999, সেয়ে অন্তৰ 1। আনহাতে 9 হ'লে 9990 লৈ।"
       }
     }
   ]

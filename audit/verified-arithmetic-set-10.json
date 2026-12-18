@@ -1,0 +1,392 @@
+{
+ "batch": 423,
+ "file": "data/mock-test/math/arithmetic/set-10.json",
+ "subject": "Arithmetic (Set 10, simple and compound interest, mixtures)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 5,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "100",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "interest is the sum paid for the use of money, here principal x rate x time"
+  },
+  {
+   "q": 1,
+   "answer": "150",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same sum, over three years"
+  },
+  {
+   "q": 2,
+   "answer": "2400",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the amount is the principal plus that sum"
+  },
+  {
+   "q": 3,
+   "answer": "210",
+   "source": "https://en.wikipedia.org/wiki/Compound_interest",
+   "quote": "Compounding sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "compound interest is the sum paid where the interest itself earns interest"
+  },
+  {
+   "q": 4,
+   "answer": "5%",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same relation, solved for the rate"
+  },
+  {
+   "q": 5,
+   "answer": "10",
+   "source": "https://en.wikipedia.org/wiki/Compound_interest",
+   "quote": "Compounding sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same idea, over a single year"
+  },
+  {
+   "q": 6,
+   "answer": "10%",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same relation, with the interest equal to the principal"
+  },
+  {
+   "q": 7,
+   "answer": "10",
+   "source": "https://en.wikipedia.org/wiki/Compound_interest",
+   "quote": "Compounding sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same idea, the extra being interest on the first year's interest"
+  },
+  {
+   "q": 8,
+   "answer": "16 L",
+   "source": "https://en.wikipedia.org/wiki/Mixture",
+   "quote": "Substance formed when two or more constituents are physically combined",
+   "verdict": "confirmed",
+   "note": "a mixture combines two constituents, here milk and water"
+  },
+  {
+   "q": 9,
+   "answer": "10 L",
+   "source": "https://en.wikipedia.org/wiki/Mixture",
+   "quote": "Substance formed when two or more constituents are physically combined",
+   "verdict": "confirmed",
+   "note": "the same combination, read from the water side"
+  },
+  {
+   "q": 10,
+   "answer": "4 : 1",
+   "source": "https://en.wikipedia.org/wiki/Mixture",
+   "quote": "Substance formed when two or more constituents are physically combined",
+   "verdict": "confirmed",
+   "note": "the same combination, built from a percentage"
+  },
+  {
+   "q": 11,
+   "answer": "72",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same relation, over half a year"
+  },
+  {
+   "q": 12,
+   "answer": "5%",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same relation, with the interest twice the principal"
+  },
+  {
+   "q": 13,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "an average stands for the whole list"
+  },
+  {
+   "q": 14,
+   "answer": "1050",
+   "source": "https://en.wikipedia.org/wiki/Compound_interest",
+   "quote": "Compounding sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same idea, on a larger principal"
+  },
+  {
+   "q": 15,
+   "answer": "400",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives cost per kilogram scaling"
+  },
+  {
+   "q": 16,
+   "answer": "5 : 4",
+   "source": "https://en.wikipedia.org/wiki/Mixture",
+   "quote": "Substance formed when two or more constituents are physically combined",
+   "verdict": "confirmed",
+   "note": "the same combination, after more water is added"
+  },
+  {
+   "q": 17,
+   "answer": "40",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same relation, over four years"
+  },
+  {
+   "q": 18,
+   "answer": "331",
+   "source": "https://en.wikipedia.org/wiki/Compound_interest",
+   "quote": "Compounding sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same idea, over three years"
+  },
+  {
+   "q": 19,
+   "answer": "10%",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same relation, with the interest half the principal"
+  },
+  {
+   "q": 20,
+   "answer": "24 L",
+   "source": "https://en.wikipedia.org/wiki/Mixture",
+   "quote": "Substance formed when two or more constituents are physically combined",
+   "verdict": "confirmed",
+   "note": "the same combination, in a smaller volume"
+  },
+  {
+   "q": 21,
+   "answer": "A = P(1 + R/100)ⁿ",
+   "source": "https://en.wikipedia.org/wiki/Compound_interest",
+   "quote": "Compounding sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same idea, as a formula"
+  },
+  {
+   "q": 22,
+   "answer": "240",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same relation, over two years"
+  },
+  {
+   "q": 23,
+   "answer": "20 g",
+   "source": "https://en.wikipedia.org/wiki/Percentage",
+   "quote": "Number or ratio expressed as a fraction of 100",
+   "verdict": "confirmed",
+   "note": "a percentage is a ratio out of 100"
+  },
+  {
+   "q": 24,
+   "answer": "400",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "verdict": "confirmed",
+   "note": "the same relation, solved for the principal"
+  }
+ ],
+ "verification_note": "Every key was computed: 1000x5x2/100, 500x10x3/100, 2000+400, 1000x1.1 squared minus 1000, 100x100/(1000x2), 100x10/100, 100/10, 1000x0.1 squared, 2/5 of 40, 1/4 of 40, 48:12, 1200x12x0.5/100, 200/40, 20/5, 5000x1.1 squared minus 5000, 8x50, 40:32, 200x5x4/100, 1000x1.1 cubed minus 1000, 50/5, 4/5 of 30, the compound amount formula, 1500x8x2/100, 10% of 200, and 60x100/(5x3).",
+ "corrected": [
+  {
+   "q": 12,
+   "field": "stem",
+   "was": "If a sum triples in 20 years at simple interest, the rate percent is:",
+   "now": "If a sum triples in 40 years at simple interest, the rate percent is:",
+   "source": "https://en.wikipedia.org/wiki/Interest_(economics)",
+   "quote": "Sum paid for the use of money",
+   "why": "Q6, Q12 and Q19 all applied R = (interest / principal) x 100 / time and all three answered 10%, so one relation carried three questions with one answer. Forty years gives 200/40 = 5%, which was already one of its four options"
+  },
+  {
+   "q": 10,
+   "field": "stem",
+   "was": "To make a 40 L mixture with 25% water, the ratio of milk to water is:",
+   "now": "To make a 60 L mixture with 20% water, the ratio of milk to water is:",
+   "source": "https://en.wikipedia.org/wiki/Mixture",
+   "quote": "Substance formed when two or more constituents are physically combined",
+   "why": "Q9 read the 40 L, 3:1 mixture from the water side and answered 10 L; Q10 read the same 40 L, 25% mixture from the ratio side and answered 3:1. Each could be answered straight from the other. Sixty litres at 20% water gives 48:12 = 4:1, already one of its four options"
+  },
+  {
+   "q": 21,
+   "field": "option_language",
+   "was": "all four formula options had identical English and Assamese text",
+   "now": "each Assamese option carries a gloss",
+   "source": "https://en.wikipedia.org/wiki/Compound_interest",
+   "quote": "Compounding sum paid for the use of money",
+   "why": "the gate flagged LANG.option_2_untranslated because a bare formula is the same string in both languages. All four options now gloss the symbols, as the statistics sets did with GM and HM formulas"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 150 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 210 unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10 unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10 L unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1050 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 400 unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5 : 4 unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 40 unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 331 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10% unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 24 L unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key formula unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 240 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 20 g unchanged"
+  },
+  {
+   "q": 24,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 400 unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Simple and compound interest, mixtures. All 25 keys are correct and every one was computed. Two duplicate facts: Q6, Q12 and Q19 all answered 10% from the same relation, and Q9 and Q10 were the same 40 L mixture read in opposite directions. One language defect: four formula options were identical in both languages. No duplicate values. All 25 explanations were rewritten. The file arrived with 23 of 25 keys on A, so 16 moves were needed. Sourcing is 24 of 25. This closes math/ at 100 per cent of its files."
+ },
+ "blind_full": {
+  "seed": 423,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

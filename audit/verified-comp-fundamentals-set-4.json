@@ -1,0 +1,234 @@
+{
+ "batch": 357,
+ "file": "data/mock-test/computer/comp-fundamentals/set-4.json",
+ "subject": "Computer Fundamentals (Set 4)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 23,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Operating system",
+   "source": "https://en.wikipedia.org/wiki/Operating_system",
+   "quote": "An operating system (OS) is system software that manages computer hardware and software resources",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "Hardware",
+   "source": "https://en.wikipedia.org/wiki/Computer_hardware",
+   "quote": "includes the physical parts of a [[computer]]",
+   "verdict": "confirmed",
+   "note": "the sentence continues '... such as the central processing unit (CPU), random-access memory (RAM), motherboard'"
+  },
+  {
+   "q": 2,
+   "answer": "Software",
+   "source": "https://en.wikipedia.org/wiki/Software",
+   "quote": "Software (SW) consists of computer programs that instruct the execution of a computer.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 3,
+   "answer": "ALU",
+   "source": "https://en.wikipedia.org/wiki/Arithmetic_logic_unit",
+   "quote": "an arithmetic logic unit (ALU) is a combinational digital circuit that performs arithmetic and bitwise operations on integer binary numbers",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 4,
+   "answer": "Control Unit",
+   "source": "https://en.wikipedia.org/wiki/Control_unit",
+   "quote": "directs the operation of the processor",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "Mouse",
+   "source": "https://en.wikipedia.org/wiki/Computer_mouse",
+   "quote": "is a hand-held pointing device that detects two-dimensional motion relative to a surface",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 6,
+   "answer": "Optical Character Reader / Recognition",
+   "source": "https://en.wikipedia.org/wiki/Optical_character_recognition",
+   "quote": "the [[electronics|electronic]] or [[machine|mechanical]] conversion of [[image]]s of typed, handwritten or printed text into machine-encoded text",
+   "verdict": "confirmed",
+   "note": "the page defines OCR as this conversion, which is what the explanation states"
+  },
+  {
+   "q": 7,
+   "answer": "Bank cheques",
+   "source": "https://en.wikipedia.org/wiki/Magnetic_ink_character_recognition",
+   "quote": "used mainly by the banking industry to streamline the processing and clearance of cheques",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "Read printed barcodes on products",
+   "source": "https://en.wikipedia.org/wiki/Barcode_reader",
+   "quote": "is an optical scanner that can read or scan printed barcodes and send the data they contain to a computer",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "Solid State Drive",
+   "source": "https://en.wikipedia.org/wiki/Solid-state_drive",
+   "quote": "Unlike traditional hard disk drives (HDDs), SSDs have no moving parts, allowing them to deliver faster data access speeds",
+   "verdict": "confirmed",
+   "note": "the same paragraph covers Q9 and Q10: no moving parts gives faster data access"
+  },
+  {
+   "q": 10,
+   "answer": "SSD compared with HDD",
+   "source": "https://en.wikipedia.org/wiki/Solid-state_drive",
+   "quote": "Unlike traditional hard disk drives (HDDs), SSDs have no moving parts",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "Using internet-based storage and services",
+   "source": "https://en.wikipedia.org/wiki/Cloud_computing",
+   "quote": "Cloud computing is defined by the International Organization for Standardization (ISO) as",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "Cloud storage",
+   "source": "https://en.wikipedia.org/wiki/Google_Drive",
+   "quote": "Google Drive is a file-hosting service and synchronization service developed by Google.",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "Short-range wireless communication",
+   "source": "https://en.wikipedia.org/wiki/Bluetooth",
+   "quote": "Bluetooth is a short-range wireless technology standard",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 14,
+   "answer": "Connect devices to a wireless network",
+   "source": "https://en.wikipedia.org/wiki/Wi-Fi",
+   "quote": "is a family of wireless network protocols based on the IEEE 802.11 family of standards",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "A device on a network",
+   "source": "https://en.wikipedia.org/wiki/IP_address",
+   "quote": "An Internet Protocol address (IP address) is a numerical label",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "A memorable website address like google.com",
+   "source": "https://en.wikipedia.org/wiki/Domain_name",
+   "quote": "The practice of using a simple memorable abstraction of a host's numerical address",
+   "verdict": "confirmed",
+   "note": "the same page adds 'Domain names are often used to identify services provided through the Internet, such as websites'"
+  },
+  {
+   "q": 17,
+   "answer": "Google",
+   "source": "https://en.wikipedia.org/wiki/Google_Search",
+   "quote": "Google Search (also known simply as Google) is a search engine",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 18,
+   "answer": "Copying a file from internet to your computer",
+   "source": "https://en.wikipedia.org/wiki/Download",
+   "quote": "download means to receive data from a remote system, typically a server",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "Sending a file from your computer to the internet / server",
+   "source": "https://en.wikipedia.org/wiki/Upload",
+   "quote": "'''Uploading''' refers to ''transmitting'' [[Data (computing)|data]] from one [[Computer|computer system]] to another through means of a [[Computer network|network]].",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Carbon Copy",
+   "source": "https://en.wikipedia.org/wiki/Email",
+   "quote": "Cc: Carbon copy",
+   "verdict": "confirmed",
+   "note": "the Email page lists 'Cc: Carbon copy' among the message header fields"
+  },
+  {
+   "q": 21,
+   "answer": "Blind Carbon Copy",
+   "source": "https://en.wikipedia.org/wiki/Email",
+   "quote": "Bcc: Blind carbon copy",
+   "verdict": "confirmed",
+   "note": "the Email page lists 'Bcc: Blind carbon copy' and notes the addresses are not usually listed in the header"
+  },
+  {
+   "q": 22,
+   "answer": "Print",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-P|{{keypress|Ctrl|P}}]] || Print current page",
+   "verdict": "confirmed",
+   "note": "table row: Ctrl + P | Print current page (the key renders from the keypress template)"
+  },
+  {
+   "q": 23,
+   "answer": "Help",
+   "source": "https://en.wikipedia.org/wiki/Help_key",
+   "quote": "the use of [[Function key 1|F1]] on [[IBM PC compatible|IBM compatible PCs]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "F5",
+   "source": "https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts",
+   "quote": "Refresh a webpage",
+   "verdict": "confirmed",
+   "note": "table row: Refresh a webpage | F5 or Ctrl + R"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 24,
+   "field": "stem",
+   "was": "To refresh a Windows desktop or folder, a common shortcut is?",
+   "now": "To refresh a web page in a browser, a common shortcut is?",
+   "source": "https://en.wikipedia.org/wiki/Table_of_keyboard_shortcuts",
+   "quote": "Refresh a webpage",
+   "why": "no page states that F5 refreshes a Windows desktop or folder; the shortcut table does carry the row Refresh a webpage with F5 or Ctrl + R, so the stem moved to the fact the source has; key unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_text",
+   "was": "A human-readable website address like google.com",
+   "now": "A memorable website address like google.com",
+   "source": "https://en.wikipedia.org/wiki/Domain_name",
+   "quote": "The practice of using a simple memorable abstraction of a host's numerical address",
+   "why": "the page never uses 'human-readable'; it says domain names are a memorable abstraction of a numerical address, so the option now uses that word"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "ALU / CU",
+   "now": "ALU (এৰিথমেটিক লজিক ইউনিট) / CU (কণ্ট্ৰোল ইউনিট)",
+   "source": "https://en.wikipedia.org/wiki/Arithmetic_logic_unit",
+   "quote": "an arithmetic logic unit (ALU)",
+   "why": "two Assamese options were bare English acronyms"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "MS Excel / Google",
+   "now": "এম এছ এক্সেল / গুগল",
+   "source": "https://en.wikipedia.org/wiki/Google_Search",
+   "quote": "Google Search (also known simply as Google)",
+   "why": "two Assamese options were untranslated product names"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 questions checked against Wikipedia with 25 verbatim quotes. No key was wrong. Two premises changed: the refresh question asked about a Windows desktop, which no page supports (the shortcut table has Refresh a webpage with F5), and the domain-name option said 'human-readable', a word the page never uses (it says memorable abstraction). Two questions had untranslated Assamese options. Every device, storage, network and email definition matched its page."
+ }
+}

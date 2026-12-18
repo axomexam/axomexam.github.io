@@ -1,0 +1,342 @@
+{
+ "batch": 370,
+ "file": "data/mock-test/computer/ms-office/set-7.json",
+ "subject": "MS Office (Set 7)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 10,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Ctrl + P",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-P|{{keypress|Ctrl|P}}]] || Print current page",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "F7",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "{{keypress|F7}} checks spelling",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "At the top of the page",
+   "source": "https://en.wikipedia.org/wiki/Page_header",
+   "quote": "is text that is separated from the [[body text]] and appears at the top of a printed [[page",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 3,
+   "answer": "To record edits made to a document",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Track changes Word': no article (Track changes returns 404); Microsoft Word never uses the phrase"
+  },
+  {
+   "q": 4,
+   "answer": ".dotx",
+   "source": "https://en.wikipedia.org/wiki/Template_(file_format)",
+   "quote": "In [[Microsoft Office 2007|Word 2007]] and later versions, it's <code>.dotx</code>, instead of <code>.docx</code> for documents",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "AVERAGE",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'AVERAGE function mean': no article documents AVERAGE"
+  },
+  {
+   "q": 6,
+   "answer": "Alt + =",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'AutoSum Alt+=': no article documents the shortcut"
+  },
+  {
+   "q": 7,
+   "answer": "COUNTIF",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'COUNTIF function': no article documents COUNTIF"
+  },
+  {
+   "q": 8,
+   "answer": "Keep rows or columns visible while scrolling",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'freeze panes': Microsoft Excel lists freeze panes as a feature but never says what it does"
+  },
+  {
+   "q": 9,
+   "answer": "LEN",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'LEN function characters': no article documents LEN"
+  },
+  {
+   "q": 10,
+   "answer": "To show only rows that meet a condition",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Filter Excel': Excel lists 'filter' in a feature list but never defines it"
+  },
+  {
+   "q": 11,
+   "answer": "Insert",
+   "source": "https://en.wikipedia.org/wiki/Pivot_table",
+   "quote": "go to the Insert tab and select \"Pivot Table\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "Ctrl + M",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+M new slide': no article, and the Control key table has no M row"
+  },
+  {
+   "q": 13,
+   "answer": "Esc",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Esc end slide show': Slide show never mentions the Esc key"
+  },
+  {
+   "q": 14,
+   "answer": "Two slides",
+   "source": "https://en.wikipedia.org/wiki/PowerPoint_animation",
+   "quote": "can only be applied singularly to individual slides as they change from one slide to another",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "Slide Sorter view",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Slide Sorter thumbnails': LibreOffice Impress lists Slide Sorter as a view but never says thumbnails"
+  },
+  {
+   "q": 16,
+   "answer": ".ppsx",
+   "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_Office_filename_extensions",
+   "quote": "* .ppsx – PowerPoint slideshow",
+   "verdict": "confirmed",
+   "note": "the extension list is a plain table of Office extensions, the cleanest source for this question type"
+  },
+  {
+   "q": 17,
+   "answer": "Form",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Access form data entry': Microsoft Access mentions forms only in the VBA context"
+  },
+  {
+   "q": 18,
+   "answer": "Report",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Access report printable': no article defines the Access report object"
+  },
+  {
+   "q": 19,
+   "answer": "Query",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Access query filter': no article defines the Access query object"
+  },
+  {
+   "q": 20,
+   "answer": "Inbox",
+   "source": "https://en.wikipedia.org/wiki/Email_box",
+   "quote": "is the destination to which [[electronic mail]] messages are delivered",
+   "verdict": "confirmed",
+   "note": "the article defines a mailbox as the delivery destination; the Inbox is that mailbox in Outlook"
+  },
+  {
+   "q": 21,
+   "answer": "Ctrl + R",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+R reply Outlook': the Control key table gives Ctrl+R as 'Refresh page; Right align', so it contradicts rather than supports"
+  },
+  {
+   "q": 22,
+   "answer": "Ctrl + Z",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-Z|{{keypress|Ctrl|Z}}]] || [[Undo]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "Commands organised in tabs",
+   "source": "https://en.wikipedia.org/wiki/Ribbon_(user_interface)",
+   "quote": "in the form of a set of [[toolbar]]s placed on several [[Tab (GUI)|tabs]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "Excel",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "A '''spreadsheet''' is a [[Application software|computer application]] for [[computation]], organization, analysis and [[Data storage|storage]] of [[data]] in [[table (information)|tabular]] form",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 5,
+   "field": "stem",
+   "was": "Which function is used to find the average of numbers in Excel?",
+   "now": "Which function returns the mean of a range of numbers?",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: the answer AVERAGE was printed in the stem as 'average'"
+  },
+  {
+   "q": 11,
+   "field": "stem",
+   "was": "Which tab is used to insert a PivotTable in Excel?",
+   "now": "Which tab holds the PivotTable command in Excel?",
+   "source": "https://en.wikipedia.org/wiki/Pivot_table",
+   "quote": "go to the Insert tab and select \"Pivot Table\"",
+   "why": "crosscheck rule A: the answer Insert was printed in the stem as 'to insert'"
+  },
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": "Ctrl + P / S / O / N",
+   "now": "Ctrl + P (প্ৰিণ্ট) / Ctrl + S (চেভ) / Ctrl + O (খোলা) / Ctrl + N (নতুন)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + P || Print current page",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 1,
+   "field": "option_as",
+   "was": "F9 / F7 / F1 / F5",
+   "now": "F9 (পুনৰ গণনা) / F7 (বানান পৰীক্ষা) / F1 (সহায়) / F5 (ৰিফ্ৰেশ)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F7 checks spelling",
+   "why": "bare function keys"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": ".dotx / .docx / .docm / .pdf",
+   "now": ".dotx (টেমপ্লেট) / .docx (নথি) / .docm (মেক্ৰ' নথি) / .pdf (প'ৰ্টেবল নথি)",
+   "source": "https://en.wikipedia.org/wiki/Template_(file_format)",
+   "quote": "it's .dotx, instead of .docx",
+   "why": "bare extensions"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "MAX / AVERAGE / SUM / COUNT",
+   "now": "MAX (সৰ্বাধিক) / AVERAGE (গড়) / SUM (যোগ) / COUNT (গণনা)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "Alt + S / Ctrl + S / Alt + = / Ctrl + =",
+   "now": "Alt + S (নাই) / Ctrl + S (চেভ) / Alt + = (অট'ছাম) / Ctrl + = (নাই)",
+   "source": null,
+   "quote": null,
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "COUNT / SUMIF / IF / COUNTIF",
+   "now": "COUNT (গণনা) / SUMIF (চৰ্ত সাপেক্ষে যোগ) / IF (চৰ্ত পৰীক্ষা) / COUNTIF (চৰ্ত সাপেক্ষে গণনা)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "TRIM / LEN / LEFT / MID",
+   "now": "TRIM (বৰ্জিত অংশ আঁতৰোৱা) / LEN (আখৰ গণনা) / LEFT (বাওঁ অংশ) / MID (মাজ অংশ)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 11,
+   "field": "option_as",
+   "was": "Home / View / Formulas / Insert",
+   "now": "Home (হোম) / View (ভিউ) / Formulas (ফৰ্মুলা) / Insert (ইনছাৰ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Pivot_table",
+   "quote": "go to the Insert tab",
+   "why": "bare tab names"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "Ctrl + M / N / S / P",
+   "now": "Ctrl + M (নতুন স্লাইড) / Ctrl + N (নতুন নথি) / Ctrl + S (চেভ) / Ctrl + P (প্ৰিণ্ট)",
+   "source": null,
+   "quote": null,
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "Esc / Enter / Tab",
+   "now": "Esc (শেষ) / Enter (পৰৱৰ্তী) / Tab (টেব)",
+   "source": null,
+   "quote": null,
+   "why": "bare key names"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": ".ppsx / .pptx / .potx / .docx",
+   "now": ".ppsx (শ্ব' ম'ড) / .pptx (উপস্থাপন) / .potx (টেমপ্লেট) / .docx (ৱৰ্ড নথি)",
+   "source": "https://en.wikipedia.org/wiki/List_of_Microsoft_Office_filename_extensions",
+   "quote": ".ppsx – PowerPoint slideshow",
+   "why": "bare extensions"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "Ctrl + S / R / F / N",
+   "now": "Ctrl + S (চেভ) / Ctrl + R (উত্তৰ) / Ctrl + F (ফৰৱাৰ্ড) / Ctrl + N (নতুন)",
+   "source": null,
+   "quote": null,
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "Ctrl + X / C / Z / Y",
+   "now": "Ctrl + X (কাট) / Ctrl + C (কপি) / Ctrl + Z (আনডু) / Ctrl + Y (ৰিডু)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + Z || Undo",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "Excel / Word / PowerPoint / Access",
+   "now": "এক্সেল / ৱৰ্ড / পাৱাৰপইণ্ট / এক্ছেছ",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "A spreadsheet is a computer application for computation",
+   "why": "product names untranslated"
+  }
+ ],
+ "deep_check": {
+  "summary": "11 of 25 answers carry a Wikipedia quote. Two rule-A stems were repaired (Q5 printed AVERAGE, Q11 printed Insert). A page new to this audit carried Q16 and Q4: 'List of Microsoft Office filename extensions' is a plain table that says '.dotx - Word template' and '.ppsx - PowerPoint slideshow', which is the right source for every extension question in this sub-bank. Template (file format) confirmed .dotx independently. Pivot table supplied the Insert-tab sentence word for word, so Q11's fact survived even though its stem had to change. Fourteen answers are product facts no article documents, including one deliberate refusal: the Control key table gives Ctrl+R as 'Refresh page; Right align', so it contradicts the Outlook reply claim rather than supporting it."
+ },
+ "blind_full": {
+  "seed": 370,
+  "answered": 25,
+  "correct": 25,
+  "note": "every question answered blind with shuffled options and the key hidden"
+ }
+}

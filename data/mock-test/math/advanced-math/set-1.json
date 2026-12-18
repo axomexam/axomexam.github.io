@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "x² + 1/x² = (x + 1/x)² − 2 = 3² − 2 = 7.",
-        "as": "x² + 1/x² = (x + 1/x)² − 2 = 3² − 2 = 7।"
+        "en": "Squaring x + 1/x gives x² + 2 + 1/x², so x² + 1/x² = 9 - 2 = 7; 9 is the square alone and 5 would come from subtracting 4.",
+        "as": "x + 1/x ক বৰ্গ কৰিলে x² + 2 + 1/x² পোৱা যায়, সেয়ে x² + 1/x² = 9 - 2 = 7; 9 কেৱল বৰ্গটো, আৰু 5 হ'লে 4 বিয়োগ কৰা হ'লহেঁতেন।"
       }
     },
     {
@@ -43,22 +43,22 @@
           "as": "1 আৰু 6"
         },
         {
-          "en": "2 and 3",
-          "as": "2 আৰু 3"
+          "en": "5 and 1",
+          "as": "5 আৰু 1"
         },
         {
           "en": "−2 and −3",
           "as": "−2 আৰু −3"
         },
         {
-          "en": "5 and 1",
-          "as": "5 আৰু 1"
+          "en": "2 and 3",
+          "as": "2 আৰু 3"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "x² − 5x + 6 = (x − 2)(x − 3), so the roots are 2 and 3.",
-        "as": "x² − 5x + 6 = (x − 2)(x − 3), গতিকে মূল দুটা 2 আৰু 3।"
+        "en": "Factorising x² - 5x + 6 gives (x - 2)(x - 3), so the roots are 2 and 3; 1 and 6 multiply to 6 but add to 7, not 5.",
+        "as": "x² - 5x + 6 ক উৎপাদক বিশ্লেষণ কৰিলে (x - 2)(x - 3) পোৱা যায়, সেয়ে মূল 2 আৰু 3; 1 আৰু 6 ৰ গুণফল 6 কিন্তু যোগফল 7, 5 নহয়।"
       }
     },
     {
@@ -73,7 +73,7 @@
         },
         {
           "en": "abc",
-          "as": "abc"
+          "as": "abc (তিনিওৰ গুণফল)"
         },
         {
           "en": "3abc",
@@ -115,8 +115,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Sum of roots = 7 and product = 10, so the equation is x² − 7x + 10 = 0.",
-        "as": "মূলৰ যোগফল 7 আৰু গুণফল 10, গতিকে সমীকৰণ x² − 7x + 10 = 0।"
+        "en": "With roots 2 and 5 the sum is 7 and the product 10, so the equation is x² - 7x + 10 = 0; the sign of the middle term is always negative.",
+        "as": "মূল 2 আৰু 5 হ'লে যোগফল 7 আৰু গুণফল 10, সেয়ে সমীকৰণ x² - 7x + 10 = 0; মধ্য পদৰ চিহ্ন সদায় ঋণাত্মক হয়।"
       }
     },
     {
@@ -134,18 +134,18 @@
           "as": "6"
         },
         {
-          "en": "5",
-          "as": "5"
-        },
-        {
           "en": "7",
           "as": "7"
+        },
+        {
+          "en": "5",
+          "as": "5"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Adding the two equations: 5x + 5y = 25, hence x + y = 5.",
-        "as": "দুয়োটা সমীকৰণ যোগ কৰি: 5x + 5y = 25, গতিকে x + y = 5।"
+        "en": "Adding the two equations gives 5x + 5y = 25, so dividing by 5 leaves x + y = 5; solving separately gives x = 3 and y = 2.",
+        "as": "দুয়োটা সমীকৰণ যোগ কৰিলে 5x + 5y = 25 পোৱা যায়, সেয়ে 5 ৰে হৰণ কৰিলে x + y = 5; পৃথকে সমাধান কৰিলে x = 3 আৰু y = 2।"
       }
     },
     {
@@ -164,7 +164,7 @@
         },
         {
           "en": "a² − b²",
-          "as": "a² − b²"
+          "as": "a² - b² (বৰ্গৰ অন্তৰ)"
         },
         {
           "en": "0",
@@ -173,8 +173,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "(a + b)² − (a − b)² = 4ab.",
-        "as": "(a + b)² − (a − b)² = 4ab।"
+        "en": "Expanding both squares gives a² + 2ab + b² minus a² - 2ab + b², so the squares cancel and the value is 4ab, not 2ab.",
+        "as": "দুয়োটা বৰ্গ বিস্তাৰ কৰিলে a² + 2ab + b² ৰ পৰা a² - 2ab + b² বিয়োগ হয়, সেয়ে বৰ্গবোৰ কটা যায় আৰু মান 4ab, 2ab নহয়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "For x² − 7x + 12 = 0, the sum of roots α + β = −(−7)/1 = 7.",
-        "as": "x² − 7x + 12 = 0 ৰ বাবে মূলৰ যোগফল α + β = 7।"
+        "en": "For ax² + bx + c = 0 the sum of roots is -b/a, so α + β = -(-7)/1 = 7; the product would be 12, which is a different option.",
+        "as": "ax² + bx + c = 0 ৰ বাবে মূলৰ যোগফল -b/a, সেয়ে α + β = -(-7)/1 = 7; গুণফলহে 12 হ'ব, যিটো আন এটা বিকল্প।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "By the remainder theorem, put x = 1: 1 − 2 + 3 − 4 = −2.",
-        "as": "ভাগশেষ উপপাদ্য অনুসৰি x = 1 বহুৱাই: 1 − 2 + 3 − 4 = −2।"
+        "en": "The remainder theorem says the remainder on dividing by x - 1 is p(1), and 1 - 2 + 3 - 4 = -2, so the remainder is -2, not 0.",
+        "as": "ভাগশেষ উপপাদ্য মতে x - 1 ৰে ভাগ কৰাৰ অৱশেষ p(1), আৰু 1 - 2 + 3 - 4 = -2, সেয়ে অৱশেষ -2 হয়, 0 নহয় বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Since x = 2 + √3, 1/x = 2 − √3, so x + 1/x = 4.",
-        "as": "x = 2 + √3 হোৱাত 1/x = 2 − √3, গতিকে x + 1/x = 4।"
+        "en": "The reciprocal of 2 + √3 is 2 - √3 because their product is 4 - 3 = 1, so x + 1/x = (2 + √3) + (2 - √3) = 4.",
+        "as": "2 + √3 ৰ প্ৰতিলোম 2 - √3, কাৰণ দুয়োটাৰ গুণফল 4 - 3 = 1 হয়, সেয়ে x + 1/x = (2 + √3) + (2 - √3) = 4 পোৱা যায়।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The degree is the highest power of x, which is 3.",
-        "as": "বহুপদটোৰ ঘাত x ৰ সৰ্বোচ্চ ঘাত, অৰ্থাৎ 3।"
+        "en": "The degree of a polynomial is its highest power of x, here 3 from the term 5x³, while 5 is only the leading coefficient.",
+        "as": "বহুপদৰ ঘাত হৈছে x ৰ সৰ্বোচ্চ ঘাত, ইয়াত 5x³ ৰ পৰা 3 পোৱা যায়, আনহাতে 5 কেৱল অগ্ৰগুণক বুলি জনা যায়।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Discriminant D = b² − 4ac = (−4)² − 4(1)(4) = 16 − 16 = 0.",
-        "as": "নিৰ্ণায়ক D = b² − 4ac = (−4)² − 4(1)(4) = 16 − 16 = 0।"
+        "en": "The discriminant is b² - 4ac = 16 - 16 = 0, which means the equation has two equal real roots, namely x = 2 twice.",
+        "as": "নিৰ্ণায়ক b² - 4ac = 16 - 16 = 0, যাৰ অৰ্থ সমীকৰণৰ মূল দুটা সমান আৰু বাস্তৱ, অৰ্থাৎ x = 2 দুবাৰকৈ থাকে।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Put x = 2: 4 − 16 + k = 0, so k = 12.",
-        "as": "x = 2 বহুৱাই: 4 − 16 + k = 0, গতিকে k = 12।"
+        "en": "Substituting x = 2 into x² - 8x + k gives 4 - 16 + k = 0, so k = 12; the other root is then 6, since the sum must be 8.",
+        "as": "x = 2 ক x² - 8x + k ত বহুৱালে 4 - 16 + k = 0, সেয়ে k = 12; তেতিয়া আনটো মূল 6, কাৰণ যোগফল 8 হ'ব লাগে।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "32 = 2⁵, so x = 5.",
-        "as": "32 = 2⁵, গতিকে x = 5।"
+        "en": "Since 32 = 2⁵, the equation 2ˣ = 32 gives x = 5 by equating the powers of the same base; x = 4 would give 16 instead.",
+        "as": "32 = 2⁵ হোৱাত 2ˣ = 32 ৰ পৰা একে ভিত্তিৰ ঘাত সমান কৰি x = 5 পোৱা যায়; x = 4 হ'লে মান 16 হ'লহেঁতেন বুলি জানিব।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "x² + y² = (x + y)² − 2xy = 100 − 42 = 58.",
-        "as": "x² + y² = (x + y)² − 2xy = 100 − 42 = 58।"
+        "en": "Using (x + y)² = x² + 2xy + y², we get x² + y² = 100 - 42 = 58; the answer 100 alone forgets the 2xy term.",
+        "as": "(x + y)² = x² + 2xy + y² ব্যৱহাৰ কৰি x² + y² = 100 - 42 = 58 পোৱা যায়; কেৱল 100 ল'লে 2xy পদটো পাহৰি যায়।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Using a² − b² = (a − b)(a + b), x² − 9 = (x − 3)(x + 3).",
-        "as": "a² − b² = (a − b)(a + b) সূত্ৰৰপৰা x² − 9 = (x − 3)(x + 3)।"
+        "en": "This is the difference of two squares, a² - b² = (a - b)(a + b), so x² - 9 = (x - 3)(x + 3), while (x - 3)² gives x² - 6x + 9.",
+        "as": "ই দুটা বৰ্গৰ অন্তৰ, a² - b² = (a - b)(a + b), সেয়ে x² - 9 = (x - 3)(x + 3); (x - 3)² হ'লে x² - 6x + 9 হ'লহেঁতেন।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "(a + b)³ = a³ + b³ + 3ab(a + b).",
-        "as": "(a + b)³ = a³ + b³ + 3ab(a + b)।"
+        "en": "Expanding (a + b)³ gives a³ + 3a²b + 3ab² + b³, which groups as a³ + b³ + 3ab(a + b) and not as a³ + b³ alone.",
+        "as": "(a + b)³ বিস্তাৰ কৰিলে a³ + 3a²b + 3ab² + b³ পোৱা যায়, যাক a³ + b³ + 3ab(a + b) হিচাপে লিখিব পাৰি, কেৱল a³ + b³ নহয়।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Product of roots = c/a = k/1 = k, so k = 8.",
-        "as": "মূলৰ গুণফল = k/1 = k, গতিকে k = 8।"
+        "en": "For x² - 6x + k = 0 the product of roots is c/a = k, so a product of 8 means k = 8; 6 is the sum of the roots, not the product.",
+        "as": "x² - 6x + k = 0 ৰ বাবে মূলৰ গুণফল c/a = k, সেয়ে গুণফল 8 হ'লে k = 8 হয়; 6 হৈছে মূলৰ যোগফল, গুণফল নহয় বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -503,12 +503,12 @@
       },
       "options": [
         {
-          "en": "Circle",
-          "as": "বৃত্ত"
-        },
-        {
           "en": "Straight line",
           "as": "সৰলৰেখা"
+        },
+        {
+          "en": "Circle",
+          "as": "বৃত্ত"
         },
         {
           "en": "Parabola",
@@ -519,10 +519,10 @@
           "as": "বিন্দু"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The graph of a linear equation in two variables is always a straight line.",
-        "as": "দুটা চলকৰ ৰৈখিক সমীকৰণৰ লেখ সদায় এডাল সৰলৰেখা।"
+        "en": "Every solution of ax + by + c = 0 is a point on one straight line, so the graph is a straight line and not a curve or a single point.",
+        "as": "ax + by + c = 0 ৰ প্ৰতিটো সমাধান একেডাল সৰলৰেখাৰ বিন্দু, সেয়ে লেখ সৰলৰেখা, বক্ৰ বা এটা বিন্দু নহয়।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "x³ − y³ = (x − y)³ + 3xy(x − y) = 27 + 3 × 10 × 3 = 117.",
-        "as": "x³ − y³ = (x − y)³ + 3xy(x − y) = 27 + 3 × 10 × 3 = 117।"
+        "en": "Using x³ - y³ = (x - y)³ + 3xy(x - y) with x - y = 3 and xy = 10 gives 27 + 90 = 117; the check x = 5, y = 2 confirms it.",
+        "as": "x³ - y³ = (x - y)³ + 3xy(x - y) সূত্ৰত x - y = 3 আৰু xy = 10 বহুৱালে 27 + 90 = 117; x = 5, y = 2 লৈ পৰীক্ষা কৰিলেও 117।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "2x − 8 = 0 gives x = 4.",
-        "as": "2x − 8 = 0 ৰপৰা x = 4।"
+        "en": "The zero of a polynomial is the value of x that makes it 0, so 2x - 8 = 0 gives x = 4, while 8 is only the constant term.",
+        "as": "বহুপদৰ শূন্য হৈছে যি x ৰ বাবে বহুপদৰ মান 0 হয়, সেয়ে 2x - 8 = 0 ৰ পৰা x = 4 পোৱা যায়; 8 কেৱল ধ্ৰুৱক পদ।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Put a = 3, b = 4: (3a + 2b) : (4a + 3b) = (9 + 8) : (12 + 12) = 17 : 24.",
-        "as": "a = 3, b = 4 বহুৱাই: (3a + 2b) : (4a + 3b) = (9 + 8) : (12 + 12) = 17 : 24।"
+        "en": "Substituting a = 3 and b = 4 gives (9 + 8) : (12 + 12) = 17 : 24, which is not 3 : 4 because both terms were changed.",
+        "as": "a = 3 আৰু b = 4 বহুৱালে (9 + 8) : (12 + 12) = 17 : 24 পোৱা যায়; দুয়োটা পদ সলনি হোৱাত অনুপাতটো 3 : 4 নহয়।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "D = 4² − 4(1)(5) = −4 < 0, so the roots are not real.",
-        "as": "D = 4² − 4(1)(5) = −4 < 0, গতিকে মূলবোৰ অবাস্তৱ।"
+        "en": "The discriminant is 4² - 4 × 1 × 5 = -4, and a negative discriminant means the roots are not real, so they are complex.",
+        "as": "নিৰ্ণায়ক 4² - 4 × 1 × 5 = -4, আৰু ঋণাত্মক নিৰ্ণায়কৰ অৰ্থ মূলবোৰ বাস্তৱ নহয়, সেয়ে সিহঁত জটিল সংখ্যা হয়।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "81 = 3⁴, so x + 1 = 4 and x = 3.",
-        "as": "81 = 3⁴, গতিকে x + 1 = 4 আৰু x = 3।"
+        "en": "Since 81 = 3⁴, the equation 3ˣ⁺¹ = 81 gives x + 1 = 4, so x = 3; x = 4 would make the exponent 5 and the value 243.",
+        "as": "81 = 3⁴ হোৱাত 3ˣ⁺¹ = 81 ৰ পৰা x + 1 = 4, সেয়ে x = 3 পোৱা যায়; x = 4 হ'লে ঘাত 5 আৰু মান 243 হ'লহেঁতেন।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "(x + 4)(x − 4) = x² − 16.",
-        "as": "(x + 4)(x − 4) = x² − 16।"
+        "en": "This is again the difference of two squares, so (x + 4)(x - 4) = x² - 16, while x² - 8x + 16 comes from (x - 4)².",
+        "as": "ইয়ো দুটা বৰ্গৰ অন্তৰ, সেয়ে (x + 4)(x - 4) = x² - 16 পোৱা যায়; আনহাতে x² - 8x + 16 (x - 4)² ৰ পৰা আহে।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The equation is x² − (sum)x + product = 0, i.e. x² − 5x + 6 = 0.",
-        "as": "সমীকৰণ x² − (যোগফল)x + গুণফল = 0, অৰ্থাৎ x² − 5x + 6 = 0।"
+        "en": "An equation with sum s and product p is x² - sx + p = 0, so s = 5 and p = 6 give x² - 5x + 6 = 0, whose roots are 2 and 3.",
+        "as": "যোগফল s আৰু গুণফল p হ'লে সমীকৰণ x² - sx + p = 0, সেয়ে s = 5 আৰু p = 6 লৈ x² - 5x + 6 = 0, যাৰ মূল 2 আৰু 3।"
       }
     }
   ]

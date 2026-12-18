@@ -1,0 +1,131 @@
+{
+ "batch": 430,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-7.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 7, coding, relations, direction and arithmetic)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 5,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 30,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 5,
+  "total_corrections": 30,
+  "explanation_rewrites": 25,
+  "language_fixes": 5,
+  "rebalanced": 4,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is a fixed procedure, so all were worked out. Five rule A defects, the worst count in the run: three kinship items where the stem must state the relation before asking for it, one walk described in the exact words of the key, and one compass item whose key sits inside two of the stem's own words. The kinship items were fixed by asking for the other end of the chain. Five option sets carried bare code words with no Assamese and now have the bracketed gloss. All 25 explanations failed, the second file in a row where every item failed. The spread arrived at A10 B6 C5 D4 with runs of 2, so 4 moves reached the exact target."
+ },
+ "defects": [
+  {
+   "q": "6,7,19",
+   "type": "structural",
+   "detail": "rule A: the kinship stem states the relation, so the key word Father, Mother and Brother sat in the stem"
+  },
+  {
+   "q": 13,
+   "type": "structural",
+   "detail": "rule A: the walk was described as '3 km east', the key text word for word"
+  },
+  {
+   "q": 17,
+   "type": "structural",
+   "detail": "rule A: the key East is inside 'north-east' and 'south-east'"
+  },
+  {
+   "q": "0,1,2,5,11",
+   "type": "language",
+   "detail": "bare Latin code words and initials carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "all 25 explanations were short restatements, 21 to 80 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   6,
+   7,
+   13,
+   17,
+   19
+  ],
+  "option_rewrites": [
+   6,
+   7,
+   17,
+   19
+  ],
+  "language_option_rewrites": [
+   0,
+   1,
+   2,
+   5,
+   11
+  ],
+  "rebalanced": [
+   7,
+   16,
+   19,
+   24
+  ]
+ },
+ "language": {
+  "count": 5,
+  "wrong_glosses": [],
+  "note": "Q0, Q1, Q2, Q5 code words and Q11 initials glossed as (সংকেত) and (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=10 B=6 C=5 D=4, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 430,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "kinship_items_cannot_avoid_rule_a": "A blood relation item must state the relation before it asks about it, so the answer word is in the stem by construction. Three items here. The only fix that keeps the item intact is to ask for the other end of the same chain: 'How is C related to A?' instead of 'How is A related to C?'",
+  "q19_needed_a_careful_answer": "With the question flipped, C's sex is never given, so the answer cannot be Brother or Sister. Sibling is the only certain answer, and it is also the more careful one",
+  "a_key_inside_the_stems_own_words": "Q17's key East is a substring of north-east and south-east, so no rewording of that stem could hide it. The rotation was reversed instead: north becomes north-east, so east becomes south-east",
+  "second_file_in_a_row_with_all_25_failing": "Series and puzzle items both invite one-line answers. The shortest here was Q18 at 23 characters, 'Total = 7 + 5 - 1 = 11.'",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 11,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-analytical-critical-reasoning-set-7.json",
+  "audit/ledger-analytical-critical-reasoning-set-7.json",
+  "audit/report-batch-430.md"
+ ]
+}

@@ -10,26 +10,26 @@
       },
       "options": [
         {
-          "en": "25",
-          "as": "25"
+          "en": "30",
+          "as": "30"
         },
         {
           "en": "40",
           "as": "40"
         },
         {
-          "en": "30",
-          "as": "30"
+          "en": "25",
+          "as": "25"
         },
         {
           "en": "15",
           "as": "15"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Range = Maximum − Minimum = 40 − 10 = 30.",
-        "as": "পৰিসৰ = সৰ্বাধিক − সৰ্বনিম্ন = 40 − 10 = 30।"
+        "en": "Range is the gap between the largest and smallest values, 40 − 10 = 30, while 25 is one of the data values and not a spread.",
+        "as": "পৰিসৰ হৈছে আটাইতকৈ ডাঙৰ আৰু সৰু মানৰ ব্যৱধান, 40 − 10 = 30। আনহাতে 25 তথ্যৰ এটা মানহে, ব্যৱধান নহয়।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Mean = 30/5 = 6. Variance = Σ(x − x̄)²/N = (16+4+0+4+16)/5 = 40/5 = 8.",
-        "as": "গড় = 30/5 = 6। ভেদ = Σ(x − x̄)²/N = (16+4+0+4+16)/5 = 40/5 = 8।"
+        "en": "The mean is 6, so the squared deviations are 16, 4, 0, 4 and 16, and 40/5 gives a variance of 8, while 4 would come from dividing by 10 instead.",
+        "as": "গড় 6, সেয়ে বৰ্গ বিচ্যুতিবোৰ 16, 4, 0, 4 আৰু 16, আৰু 40/5 ৰ পৰা ভেদ 8 পোৱা যায়। আনহাতে 10 ৰে হৰণ কৰিলে 4 হ'লহেঁতেন।"
       }
     },
     {
@@ -68,8 +68,8 @@
       },
       "options": [
         {
-          "en": "√8",
-          "as": "√8"
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "4",
@@ -80,14 +80,14 @@
           "as": "√10"
         },
         {
-          "en": "8",
-          "as": "8"
+          "en": "√8",
+          "as": "√8"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Standard deviation = √Variance = √8.",
-        "as": "মানক বিচ্যুতি = √ভেদ = √8।"
+        "en": "The standard deviation is the square root of the variance 8, so it is √8, while 4 would be the variance divided by two.",
+        "as": "মানক বিচ্যুতি হৈছে ভেদ 8 ৰ বৰ্গমূল, সেয়ে ই √8 পোৱা যায়। আনহাতে 4 হ'লে ভেদক দুভাগ কৰা হ'লহেঁতেন বুলি জানিব।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Standard deviation = √Variance = √25 = 5.",
-        "as": "মানক বিচ্যুতি = √ভেদ = √25 = 5।"
+        "en": "The standard deviation is the positive square root of the variance, so √25 = 5, while 625 is the square of 25, the wrong direction.",
+        "as": "মানক বিচ্যুতি ভেদৰ ধনাত্মক বৰ্গমূল, সেয়ে √25 = 5 পোৱা যায়। আনহাতে 625 হৈছে 25 ৰ বৰ্গ, অৰ্থাৎ ওলোটা দিশ বুলি জানিব।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Variance is the square of the standard deviation, i.e. Variance = (SD)².",
-        "as": "ভেদ হৈছে মানক বিচ্যুতিৰ বৰ্গ, অৰ্থাৎ ভেদ = (মানক বিচ্যুতি)²।"
+        "en": "Variance and standard deviation measure the same spread, and variance is defined as the square of the standard deviation, while the mean and median are centres, not spreads.",
+        "as": "ভেদ আৰু মানক বিচ্যুতি একেই বিস্তাৰ জুখে, আৰু ভেদক মানক বিচ্যুতিৰ বৰ্গ হিচাপে সংজ্ঞায়িত কৰা হয়। আনহাতে গড় আৰু মধ্যমা কেন্দ্ৰ, বিস্তাৰ নহয়।"
       }
     },
     {
@@ -155,26 +155,26 @@
       },
       "options": [
         {
-          "en": "2 times",
-          "as": "2 গুণ"
+          "en": "4 times",
+          "as": "4 গুণ"
         },
         {
           "en": "Unchanged",
           "as": "অপৰিৱৰ্তিত"
         },
         {
-          "en": "4 times",
-          "as": "4 গুণ"
+          "en": "2 times",
+          "as": "2 গুণ"
         },
         {
           "en": "Half",
           "as": "আধা"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Multiplying every observation by k multiplies the variance by k²; here k = 2, so variance becomes 2² = 4 times.",
-        "as": "প্ৰতিটো পৰ্যবেক্ষণ k ৰে গুণ কৰিলে ভেদ k² গুণ হয়; ইয়াত k = 2, গতিকে ভেদ 2² = 4 গুণ হয়।"
+        "en": "Variance scales with the square of the multiplier, so doubling every observation multiplies the variance by 4, while the mean would only double.",
+        "as": "ভেদ গুণকৰ বৰ্গৰ অনুপাতত বাঢ়ে, সেয়ে প্ৰতিটো পৰ্যবেক্ষণ দুগুণ কৰিলে ভেদ 4 গুণ হয়। আনহাতে গড় কেৱল দুগুণহে হ'ব।"
       }
     },
     {
@@ -213,12 +213,12 @@
       },
       "options": [
         {
-          "en": "(Mean / SD) × 100",
-          "as": "(গড় / মানক বিচ্যুতি) × 100"
-        },
-        {
           "en": "(SD / Mean) × 100",
           "as": "(মানক বিচ্যুতি / গড়) × 100"
+        },
+        {
+          "en": "(Mean / SD) × 100",
+          "as": "(গড় / মানক বিচ্যুতি) × 100"
         },
         {
           "en": "SD × Mean",
@@ -229,10 +229,10 @@
           "as": "মানক বিচ্যুতি − গড়"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Coefficient of variation = (Standard deviation / Mean) × 100.",
-        "as": "ভেদাংক = (মানক বিচ্যুতি / গড়) × 100।"
+        "en": "The coefficient of variation expresses the spread as a fraction of the mean, (SD / Mean) × 100, while the inverted form would give the mean per unit of spread.",
+        "as": "ভেদাংক বিস্তাৰক গড়ৰ অনুপাত হিচাপে প্ৰকাশ কৰে, (মানক বিচ্যুতি / গড়) × 100। আনহাতে ওলোটা ৰূপে প্ৰতি একক বিস্তাৰত গড় দিব।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "CV = (SD/Mean) × 100 = (4/20) × 100 = 20%.",
-        "as": "ভেদাংক = (মানক বিচ্যুতি/গড়) × 100 = (4/20) × 100 = 20%।"
+        "en": "The coefficient of variation is the standard deviation as a percentage of the mean, (4/20) × 100 = 20%, while 25% would need a mean of 16.",
+        "as": "ভেদাংক হৈছে গড়ৰ শতাংশ হিচাপে মানক বিচ্যুতি, (4/20) × 100 = 20% পোৱা যায়। আনহাতে 25% হ'বলৈ গড় 16 লাগিব বুলি জানিব।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Q1 is the lower quartile, below which 25% of the data lie and above which 75% lie.",
-        "as": "Q1 হৈছে নিম্ন চতুৰ্থাংশ, যাৰ তলত তথ্যৰ 25% আৰু ওপৰত 75% থাকে।"
+        "en": "Q1 is the lower quartile, so a quarter of the data lies below it and three quarters above, while the 50-50 split describes the median.",
+        "as": "Q1 নিম্ন চতুৰ্থাংশ, সেয়ে ইয়াৰ তলত তথ্যৰ এক চতুৰ্থাংশ আৰু ওপৰত তিনি চতুৰ্থাংশ থাকে। আনহাতে 50-50 ভাগে মধ্যমাক বুজায়।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The second quartile Q2 is the value below which 50% of the data lie, which is the median.",
-        "as": "দ্বিতীয় চতুৰ্থাংশ Q2 হৈছে সেই মান যাৰ তলত তথ্যৰ 50% থাকে, অৰ্থাৎ মধ্যমা।"
+        "en": "Q2 cuts the data in half, with 50% on each side, and that is exactly the definition of the median, while the mean need not sit at that point.",
+        "as": "Q2 য়ে তথ্যক আধাত ভাগ কৰে, দুয়োফালে 50%, আৰু সেয়া মধ্যমাৰ সংজ্ঞাই। আনহাতে গড় সেই বিন্দুত নাথাকিবও পাৰে।"
       }
     },
     {
@@ -330,25 +330,25 @@
       "options": [
         {
           "en": "(Q3 + Q1) / 2",
-          "as": "(Q3 + Q1) / 2"
+          "as": "(তৃতীয় চতুৰ্থাংশ + প্ৰথম চতুৰ্থাংশ) / 2"
         },
         {
           "en": "(Q3 − Q1) / 2",
-          "as": "(Q3 − Q1) / 2"
+          "as": "(তৃতীয় চতুৰ্থাংশ − প্ৰথম চতুৰ্থাংশ) / 2"
         },
         {
           "en": "Q3 − Q1",
-          "as": "Q3 − Q1"
+          "as": "তৃতীয় চতুৰ্থাংশ − প্ৰথম চতুৰ্থাংশ"
         },
         {
           "en": "Q3 / Q1",
-          "as": "Q3 / Q1"
+          "as": "তৃতীয় চতুৰ্থাংশ / প্ৰথম চতুৰ্থাংশ"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "Quartile deviation (semi-interquartile range) = (Q3 − Q1) / 2.",
-        "as": "চতুৰ্থাংশ বিচ্যুতি (অৰ্ধ-আন্তঃচতুৰ্থাংশ পৰিসৰ) = (Q3 − Q1) / 2।"
+        "en": "Quartile deviation is the semi-interquartile range, half the gap between Q3 and Q1, so (Q3 − Q1)/2, while the full gap is the interquartile range.",
+        "as": "চতুৰ্থাংশ বিচ্যুতি হৈছে অৰ্ধ-আন্তঃচতুৰ্থাংশ পৰিসৰ, অৰ্থাৎ Q3 আৰু Q1 ৰ ব্যৱধানৰ আধা। আনহাতে সম্পূৰ্ণ ব্যৱধানেই আন্তঃচতুৰ্থাংশ পৰিসৰ।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Quartile deviation = (Q3 − Q1)/2 = (40 − 20)/2 = 10.",
-        "as": "চতুৰ্থাংশ বিচ্যুতি = (Q3 − Q1)/2 = (40 − 20)/2 = 10।"
+        "en": "The gap is 40 − 20 = 20 and the quartile deviation takes half of it, so 10, while 20 is the interquartile range itself.",
+        "as": "ব্যৱধান 40 − 20 = 20, আৰু চতুৰ্থাংশ বিচ্যুতিয়ে তাৰ আধা লয়, সেয়ে 10 হয়। আনহাতে 20 হৈছে আন্তঃচতুৰ্থাংশ পৰিসৰ নিজেই।"
       }
     },
     {
@@ -388,25 +388,25 @@
       "options": [
         {
           "en": "Q3 − Q1",
-          "as": "Q3 − Q1"
+          "as": "তৃতীয় চতুৰ্থাংশ − প্ৰথম চতুৰ্থাংশ"
         },
         {
           "en": "Q3 + Q1",
-          "as": "Q3 + Q1"
+          "as": "তৃতীয় চতুৰ্থাংশ + প্ৰথম চতুৰ্থাংশ"
         },
         {
           "en": "Q2 − Q1",
-          "as": "Q2 − Q1"
+          "as": "দ্বিতীয় চতুৰ্থাংশ − প্ৰথম চতুৰ্থাংশ"
         },
         {
           "en": "Q3 / Q1",
-          "as": "Q3 / Q1"
+          "as": "তৃতীয় চতুৰ্থাংশ / প্ৰথম চতুৰ্থাংশ"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Interquartile range = Q3 − Q1.",
-        "as": "আন্তঃচতুৰ্থাংশ পৰিসৰ = Q3 − Q1।"
+        "en": "The interquartile range is the distance between the third and first quartiles, Q3 − Q1, while halving it would give the quartile deviation.",
+        "as": "আন্তঃচতুৰ্থাংশ পৰিসৰ হৈছে তৃতীয় আৰু প্ৰথম চতুৰ্থাংশৰ মাজৰ দূৰত্ব, Q3 − Q1। আনহাতে ইয়াৰ আধাই চতুৰ্থাংশ বিচ্যুতি দিয়ে।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The 50th percentile divides the data with 50% below and 50% above, so it equals the median.",
-        "as": "50 তম শতকৰাংশই তথ্যক 50% তলত আৰু 50% ওপৰত ভাগ কৰে, গতিকে ই মধ্যমাৰ সমান।"
+        "en": "The 50th percentile leaves half the data on each side, which is what the median does, while the mean can differ from that split point.",
+        "as": "50 তম শতকৰাংশই দুয়োফালে আধা তথ্য ৰাখে, যি মধ্যমাৰ কাম। আনহাতে গড় সেই ভাগ বিন্দুৰ পৰা বেলেগ হ'ব পাৰে।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Mean deviation is minimum when measured from the median, since the median minimises the sum of absolute deviations.",
-        "as": "মধ্যমাৰ পৰা জুখিলে গড় বিচ্যুতি সৰ্বনিম্ন হয়, কাৰণ মধ্যমাই নিৰপেক্ষ বিচ্যুতিৰ যোগফল ন্যূনতম কৰে।"
+        "en": "The median minimises the sum of absolute deviations, so mean deviation is least when measured from it, while the mean minimises squared deviations instead.",
+        "as": "মধ্যমাই নিৰপেক্ষ বিচ্যুতিৰ যোগফল ন্যূনতম কৰে, সেয়ে ইয়াৰ পৰা জুখিলে গড় বিচ্যুতি সৰ্বনিম্ন হয়। আনহাতে গড়ে বৰ্গ বিচ্যুতি ন্যূনতম কৰে।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Mean = 40/5 = 8. Mean deviation = Σ|x − x̄|/N = (4+2+0+2+4)/5 = 12/5 = 2.4.",
-        "as": "গড় = 40/5 = 8। গড় বিচ্যুতি = Σ|x − x̄|/N = (4+2+0+2+4)/5 = 12/5 = 2.4।"
+        "en": "The mean is 8, so the absolute deviations are 4, 2, 0, 2 and 4, and 12/5 gives 2.4, while 4 is the largest of those deviations.",
+        "as": "গড় 8, সেয়ে নিৰপেক্ষ বিচ্যুতিবোৰ 4, 2, 0, 2 আৰু 4, আৰু 12/5 ৰ পৰা 2.4 পোৱা যায়। আনহাতে 4 সেইবোৰৰ আটাইতকৈ ডাঙৰটো।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "SD is independent of the constant added: SD(ax + b) = |a|·SD(x) = 3 × 5 = 15.",
-        "as": "মানক বিচ্যুতি যোগ কৰা ধ্ৰুৱকৰ ওপৰত নিৰ্ভৰ নকৰে: SD(ax + b) = |a|·SD(x) = 3 × 5 = 15।"
+        "en": "Adding 2 shifts every value but does not change the spread, so only the multiplier matters: 3 × 5 = 15, while 17 wrongly adds the 2 as well.",
+        "as": "2 যোগ কৰিলে প্ৰতিটো মান স্থানান্তৰ হয় কিন্তু বিস্তাৰ নসলনি, সেয়ে কেৱল গুণকহে গুৰুত্বপূৰ্ণ: 3 × 5 = 15। আনহাতে 17 ত 2 ক ভুলকৈ যোগ কৰা হয়।"
       }
     },
     {
@@ -579,8 +579,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Coefficient of range = (L − S)/(L + S) = (80 − 20)/(80 + 20) = 60/100 = 0.6.",
-        "as": "পৰিসৰাংক = (L − S)/(L + S) = (80 − 20)/(80 + 20) = 60/100 = 0.6।"
+        "en": "Coefficient of range is (L − S)/(L + S) = 60/100 = 0.6, while 0.5 would be the case for the values 20 and 60.",
+        "as": "পৰিসৰাংক = (L − S)/(L + S) = 60/100 = 0.6 পোৱা যায়। আনহাতে 20 আৰু 60 মানৰ বাবে 0.5 হ'লহেঁতেন বুলি জানিব।"
       }
     },
     {
@@ -594,22 +594,22 @@
           "as": "অধিক পৰিৱৰ্তনশীলতা"
         },
         {
-          "en": "Greater consistency",
-          "as": "অধিক সামঞ্জস্য"
+          "en": "Lower mean",
+          "as": "নিম্ন গড়"
         },
         {
           "en": "Higher mean",
           "as": "উচ্চ গড়"
         },
         {
-          "en": "Lower mean",
-          "as": "নিম্ন গড়"
+          "en": "Greater consistency",
+          "as": "অধিক সামঞ্জস্য"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "A smaller coefficient of variation means less relative dispersion, i.e. the data are more consistent and stable.",
-        "as": "সৰু ভেদাংকৰ অৰ্থ হৈছে কম আপেক্ষিক বিস্তাৰ, অৰ্থাৎ তথ্য অধিক সামঞ্জস্যপূৰ্ণ আৰু স্থিৰ।"
+        "en": "The coefficient of variation compares spread with the mean, so a smaller value means less relative spread, that is greater consistency, while a higher mean alone says nothing about consistency.",
+        "as": "ভেদাংক বিস্তাৰক গড়ৰ সৈতে তুলনা কৰে, সেয়ে সৰু মানে কম আপেক্ষিক বিস্তাৰ, অৰ্থাৎ অধিক সামঞ্জস্য বুজায়। কেৱল বেছি গড়ে সামঞ্জস্য নকয়।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Karl Pearson's coefficient of skewness for a moderately skewed distribution is (Mean − Mode) / SD.",
-        "as": "মধ্যমভাবে বক্র বণ্টনৰ বাবে কাৰ্ল পিয়াৰছনৰ বক্রতাংক = (গড় − প্ৰচলক) / মানক বিচ্যুতি।"
+        "en": "Karl Pearson's coefficient of skewness is (Mean − Mode)/SD, so a right-skewed set gives a positive value, while (Median − Mean)/SD reverses the sign.",
+        "as": "কাৰ্ল পিয়াৰছনৰ বক্রতাংক = (গড় − প্ৰচলক)/মানক বিচ্যুতি, সেয়ে সোঁ-বক্র তথ্যই ধনাত্মক মান দিয়ে। (মধ্যমা − গড়)/মানক বিচ্যুতিত চিহ্ন ওলোটা হয়।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "In a symmetrical distribution the mean, median and mode coincide, so Mean = Median = Mode.",
-        "as": "সমমিত বণ্টনত গড়, মধ্যমা আৰু প্ৰচলক একে বিন্দুত মিলে, গতিকে গড় = মধ্যমা = প্ৰচলক।"
+        "en": "In a symmetrical distribution the mean, median and mode coincide, so Mean = Median = Mode, while in a skewed set they separate in the order the tail pulls them.",
+        "as": "সমমিত বণ্টনত গড়, মধ্যমা আৰু প্ৰচলক একে বিন্দুত মিলে, গতিকে গড় = মধ্যমা = প্ৰচলক। আনহাতে বক্র বণ্টনত নেজে টনা ক্ৰমে সিহঁত আঁতৰি যায়।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "In a positively (right) skewed distribution, Mean > Median > Mode.",
-        "as": "ধনাত্মক (সোঁ) বক্র বণ্টনত গড় > মধ্যমা > প্ৰচলক।"
+        "en": "A positive skew stretches the right tail, which pulls the mean furthest right, so Mean > Median > Mode, while the reverse order describes a negative skew.",
+        "as": "ধনাত্মক বক্রতাই সোঁ নেজ দীঘল কৰে, যি গড়ক আটাইতকৈ সোঁফালে টানে, সেয়ে গড় > মধ্যমা > প্ৰচলক। ওলোটা ক্ৰমে ঋণাত্মক বক্রতা বুজায়।"
       }
     },
     {
@@ -710,22 +710,22 @@
           "as": "প্ৰথম চতুৰ্থাংশ"
         },
         {
-          "en": "First decile",
-          "as": "প্ৰথম দশমাংশ"
+          "en": "Mode",
+          "as": "প্ৰচলক"
         },
         {
           "en": "Median",
           "as": "মধ্যমা"
         },
         {
-          "en": "Mode",
-          "as": "প্ৰচলক"
+          "en": "First decile",
+          "as": "প্ৰথম দশমাংশ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Deciles divide the data into ten equal parts; the 10th percentile is the first decile (D1).",
-        "as": "দশমাংশই তথ্যক দহটা সমান ভাগত ভাগ কৰে; 10 তম শতকৰাংশ হৈছে প্ৰথম দশমাংশ (D1)।"
+        "en": "Deciles split the data into ten parts, and the 10th percentile is the first of those cut points, D1, while the first quartile sits at the 25th percentile.",
+        "as": "দশমাংশই তথ্যক দহ ভাগত ভাগ কৰে, আৰু 10 তম শতকৰাংশ সেই কটা বিন্দুৰ প্ৰথমটো, অৰ্থাৎ D1। প্ৰথম চতুৰ্থাংশ 25 তম শতকৰাংশত থাকে।"
       }
     }
   ]

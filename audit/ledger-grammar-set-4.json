@@ -1,0 +1,202 @@
+{
+ "batch": 377,
+ "file": "data/mock-test/english/grammar/set-4.json",
+ "subject": "English Grammar (Set 4)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 2,
+  "defects_total": 4,
+  "single_source": 0,
+  "no_source_found": 14,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 4,
+  "explanation_rewrites": 25,
+  "language_fixes": 24,
+  "rebalanced": 25,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys correct. Two rule-A cases and they are the hardest kind: Q0 and Q3 are error-spotting items, and an error-spotting stem has to quote the faulty sentence, so the answer word can never be removed from the stem by rewording. Both options now name the correction instead (than → to, friend → friends), which kills the leak and teaches the fix. Two duplicates came from the cross-file scan: Q1's answer was byte-identical to set-9 Q24 ('He is senior to me.') and Q4's to set-8 Q24 ('One of my friends is a doctor.'), so Q1 moved to the junior family and Q4 to brothers/teacher, keeping both rules without repeating the questions. One Assamese stem (Q24) was a full translation with the blank filled in. Keys sat at A6 B11 C5 D3 with a longest run of 3 and were rebalanced to A7 B6 C6 D6 with a run of 1. Sourcing is 11 of 25, the best of the three grammar sets so far, because idioms and one-word substitutions do have articles: Kick the bucket, White elephant, Omnipresence, Aviary, Literacy, Mass noun, Courage, Blue moon, Legibility, Gerund and the Double comparatives section. Fourteen have no article: senior/junior to, one of + plural noun, patriot (Patriot is a disambiguation page), blessing in disguise, the icebreaker metaphor, the antonym of ancient, the two spellings, the three word-form questions and hardly ... when."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "structural",
+   "detail": "rule A: error-spotting stem quotes the faulty word; option now names the correction"
+  },
+  {
+   "q": 3,
+   "type": "structural",
+   "detail": "rule A: same case"
+  },
+  {
+   "q": 1,
+   "type": "duplicate_fact",
+   "detail": "answer byte-identical to set-9 Q24"
+  },
+  {
+   "q": 4,
+   "type": "duplicate_fact",
+   "detail": "answer byte-identical to set-8 Q24"
+  },
+  {
+   "q": 0,
+   "type": "no_source_found",
+   "detail": "senior + to - no article"
+  },
+  {
+   "q": 1,
+   "type": "no_source_found",
+   "detail": "junior + to - no article"
+  },
+  {
+   "q": 3,
+   "type": "no_source_found",
+   "detail": "one of + plural noun - no article"
+  },
+  {
+   "q": 4,
+   "type": "no_source_found",
+   "detail": "same rule"
+  },
+  {
+   "q": 6,
+   "type": "no_source_found",
+   "detail": "Patriot is a disambiguation page; Patriotism never defines it"
+  },
+  {
+   "q": 11,
+   "type": "no_source_found",
+   "detail": "blessing in disguise - no article"
+  },
+  {
+   "q": 14,
+   "type": "no_source_found",
+   "detail": "Icebreaker is about ships, no social metaphor"
+  },
+  {
+   "q": 17,
+   "type": "no_source_found",
+   "detail": "antonym of ancient - not stated"
+  },
+  {
+   "q": 18,
+   "type": "no_source_found",
+   "detail": "separate spelling - no article"
+  },
+  {
+   "q": 19,
+   "type": "no_source_found",
+   "detail": "accommodation spelling - no article"
+  },
+  {
+   "q": 20,
+   "type": "no_source_found",
+   "detail": "success -> successful - no article"
+  },
+  {
+   "q": 21,
+   "type": "no_source_found",
+   "detail": "decide -> decision - no article"
+  },
+  {
+   "q": 22,
+   "type": "no_source_found",
+   "detail": "life -> live - no article"
+  },
+  {
+   "q": 24,
+   "type": "no_source_found",
+   "detail": "hardly ... when - no article"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [],
+  "option_text": [
+   0,
+   1,
+   3,
+   4
+  ]
+ },
+ "language": {
+  "count": 24,
+  "as_stem_blank_added": [
+   24
+  ],
+  "q": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=11 C=5 D=3, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII, blank present in the one gapped stem",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 377,
+  "picked": "all 25",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "distractor_audit": "all 25 checked. Q0 and Q3 were re-examined after the option change to be sure the other three parts of each sentence are genuinely correct: 'He is senior' and 'me' are fine once than becomes to, and 'One of my' and 'is a doctor' are fine once friend becomes friends",
+  "intra_file_pairs": "Q0/Q1 and Q3/Q4 are spot-then-correct pairs. After the de-duplication they no longer share a sentence, so the file teaches each rule once in each direction without repeating itself",
+  "as_semantics": "read all 25 Assamese stems and option sets; the glosses carry the correction arrow for Q0 and Q3"
+ },
+ "sources": {
+  "articles": 9,
+  "verbatim_quotes": 11,
+  "no_wikipedia_article": 14
+ },
+ "artifacts": [
+  "audit/verified-grammar-set-4.json",
+  "audit/ledger-grammar-set-4.json",
+  "audit/report-batch-377.md"
+ ]
+}

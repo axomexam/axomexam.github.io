@@ -1,0 +1,135 @@
+{
+ "batch": 361,
+ "file": "data/mock-test/computer/comp-fundamentals/set-8.json",
+ "subject": "Computer Fundamentals (Set 8)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "total_corrections": 3,
+  "explanation_rewrites": 25,
+  "language_fixes": 6,
+  "rebalanced": 0,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No key was wrong and no fact was unsourced. Three premises moved: the supercomputer stem called it the fastest type of computer, which the page never says - it defines a supercomputer as 'a type of computer with a high level of performance as compared to a general-purpose computer', so the stem now uses that definition; 1 TB = 1024 GB needed 'In binary terms' because the SI option 1000 GB was on offer (fourth unit question in this bank with the same trap); and Q9 was a negative stem. Six questions had Assamese options in pure ASCII. Positions were already A7 B6 C6 D6 with a run of 1, so no rebalance was needed."
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "unsourced_claim",
+   "detail": "'fastest type of computer' is not on the Supercomputer page, which defines it by performance vs a general-purpose computer"
+  },
+  {
+   "q": 7,
+   "type": "structural",
+   "detail": "1 TB = 1024 GB is the binary reading; the SI option 1000 GB was on offer"
+  },
+  {
+   "q": 9,
+   "type": "structural",
+   "detail": "negative stem 'not a secondary storage device' (crosscheck rule E)"
+  },
+  {
+   "q": 4,
+   "type": "language",
+   "detail": "option names untranslated"
+  },
+  {
+   "q": 6,
+   "type": "language",
+   "detail": "RAM/ROM bare acronyms"
+  },
+  {
+   "q": 7,
+   "type": "language",
+   "detail": "unit options had no Assamese text"
+  },
+  {
+   "q": 9,
+   "type": "language",
+   "detail": "DVD/RAM bare acronyms"
+  },
+  {
+   "q": 10,
+   "type": "language",
+   "detail": "CD/SSD bare acronyms"
+  },
+  {
+   "q": 11,
+   "type": "language",
+   "detail": "CD/DVD bare acronyms"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   2
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   2,
+   7,
+   9
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   4,
+   6,
+   7,
+   9,
+   10,
+   11
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 1 (already on target)",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 361,
+  "picked": [
+   4,
+   12,
+   19,
+   23,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 22,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-8.json",
+  "audit/ledger-comp-fundamentals-set-8.json",
+  "audit/report-batch-361.md"
+ ]
+}

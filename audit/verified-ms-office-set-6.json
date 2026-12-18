@@ -1,0 +1,309 @@
+{
+ "batch": 369,
+ "file": "data/mock-test/computer/ms-office/set-6.json",
+ "subject": "MS Office (Set 6)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 14,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": ".docx",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension              = .docx, .docm",
+   "verdict": "confirmed",
+   "note": "the infobox is the Office Open XML Document entry, which is the Word format"
+  },
+  {
+   "q": 1,
+   "answer": "Ctrl + A",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-A|{{keypress|Ctrl|A}}]] || Select all",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "Mail Merge",
+   "source": "https://en.wikipedia.org/wiki/Mail_merge",
+   "quote": "'''Mail merge''' consists of combining mail",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 3,
+   "answer": "Print Layout",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Print Layout view Word': Microsoft Word lists Outline, Draft, Web Layout and Full-Screen Reading but never Print Layout"
+  },
+  {
+   "q": 4,
+   "answer": "Center align",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-E|{{keypress|Ctrl|E}}]] || Center alignment (word processing)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": ".xlsx",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension              = .xlsx, .xlsm",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 6,
+   "answer": "SUM",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "function that adds up all the numbers within a range",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "answer": "TODAY()",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'TODAY function Excel': no article documents TODAY()"
+  },
+  {
+   "q": 8,
+   "answer": "$",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "absolute (indicated with $ in front of the part concerned of the cell reference)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "F2",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "{{keypress|F2}} in Excel edits the current selected cell",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "Pie chart",
+   "source": "https://en.wikipedia.org/wiki/Pie_chart",
+   "quote": "divided into slices to illustrate numerical proportion",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "Division by zero",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'DIV/0 error Excel': Microsoft Excel has no 'DIV/0' string"
+  },
+  {
+   "q": 12,
+   "answer": ".pptx",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension              = .pptx, .pptm",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "Landscape",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'default slide orientation PowerPoint': no article states the default orientation"
+  },
+  {
+   "q": 14,
+   "answer": "F5",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "In Microsoft PowerPoint, {{keypress|F5}} starts the slide show",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "Animation",
+   "source": "https://en.wikipedia.org/wiki/Animation",
+   "quote": "are created or manipulated and then played in sequence to create the illusion of",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "Apply a consistent design to all slides",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Slide Master PowerPoint': no article documents the master view"
+  },
+  {
+   "q": 17,
+   "answer": ".accdb",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Access",
+   "quote": "Microsoft Access 2007 introduced a new database format: ACCDB",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 18,
+   "answer": "Table",
+   "source": "https://en.wikipedia.org/wiki/Table_(database)",
+   "quote": "is a collection of related data organized in [[Table (information)|table format]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "Uniquely identify each record",
+   "source": "https://en.wikipedia.org/wiki/Primary_key",
+   "quote": "that can reliably identify and distinguish between each individual record",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Sending and receiving emails",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Outlook",
+   "quote": "Primarily popular as an [[email client]] for businesses",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "Blind Carbon Copy",
+   "source": "https://en.wikipedia.org/wiki/Blind_carbon_copy",
+   "quote": "is a message copy sent to an additional recipient, without the primary recipient being made aware",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "answer": "Ctrl + S",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-S|{{keypress|Ctrl|S}}]] || Save",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "Backstage view",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office_2010",
+   "quote": "a [[#Backstage view|Backstage view]] that consolidates document management tasks into a single location",
+   "verdict": "confirmed",
+   "note": "the article says Backstage replaces the Office menu; the File tab is the way in, so the mapping is a fair paraphrase"
+  },
+  {
+   "q": 24,
+   "answer": "PowerPoint",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": "| type = [[Presentation program]]",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": ".docx / .doc / .txt / .rtf",
+   "now": ".docx (ৱৰ্ড) / .doc (পুৰণি ৱৰ্ড) / .txt (প্লেইন টেক্সট) / .rtf (ৰিচ টেক্সট)",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension = .docx, .docm",
+   "why": "bare extensions"
+  },
+  {
+   "q": 1,
+   "field": "option_as",
+   "was": "Ctrl + C / A / S / P",
+   "now": "Ctrl + C (কপি) / Ctrl + A (আটাই বাছনি) / Ctrl + S (চেভ) / Ctrl + P (প্ৰিণ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + A || Select all",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": ".accdb / .xlsx / .docx / .pptx",
+   "now": ".accdb (এক্সেছ) / .xlsx (ৱৰ্কবুক) / .docx (ৱৰ্ড নথি) / .pptx (উপস্থাপন)",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension = .xlsx, .xlsm",
+   "why": "bare extensions"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "COUNT / MAX / SUM / AVERAGE",
+   "now": "COUNT (গণনা) / MAX (সৰ্বাধিক) / SUM (যোগ) / AVERAGE (গড়)",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "SUM function that adds up all the numbers",
+   "why": "bare function names"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "NOW() / DATE() / TIME() / TODAY()",
+   "now": "NOW() (এতিয়া) / DATE() (তাৰিখ) / TIME() (সময়) / TODAY() (আজি)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "$ / % / # / &",
+   "now": "$ (ডলাৰ) / % (শতাংশ) / # (হেশ) / & (এম্পাৰছেণ্ড)",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "absolute (indicated with $ ...)",
+   "why": "bare symbols"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "F9 / F2 / F5 / F7",
+   "now": "F9 (পুনৰ গণনা) / F2 (সম্পাদনা) / F5 (শ্ব' আৰম্ভ) / F7 (বানান)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F2 in Excel edits the current selected cell",
+   "why": "bare function keys"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": ".pptx / .docx / .xlsx / .ppsx",
+   "now": ".pptx (উপস্থাপন) / .docx (ৱৰ্ড নথি) / .xlsx (এক্সেল) / .ppsx (শ্ব' ম'ড)",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension = .pptx, .pptm",
+   "why": "bare extensions"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "F1 / F2 / F5 / Esc",
+   "now": "F1 (সহায়) / F2 (সম্পাদনা) / F5 (শ্ব' আৰম্ভ) / Esc (শেষ)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F5 starts the slide show",
+   "why": "bare function keys"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": ".pptx / .accdb / .xlsx / .docx",
+   "now": ".pptx (উপস্থাপন) / .accdb (এক্সেছ) / .xlsx (এক্সেল) / .docx (ৱৰ্ড)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Access",
+   "quote": "introduced a new database format: ACCDB",
+   "why": "bare extensions"
+  },
+  {
+   "q": 21,
+   "field": "option_as",
+   "was": "Back Carbon Copy / Blind Carbon Copy / Basic Carbon Copy / Blind Computer Copy",
+   "now": "Back Carbon Copy (ভুল) / Blind Carbon Copy (অন্ধ প্ৰতিলিপি) / Basic Carbon Copy (ভুল) / Blind Computer Copy (ভুল)",
+   "source": "https://en.wikipedia.org/wiki/Blind_carbon_copy",
+   "quote": "blind carbon copy (abbreviated Bcc)",
+   "why": "English-only expansions in the Assamese list"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "Ctrl + O / N / S / P",
+   "now": "Ctrl + O (খোলা) / Ctrl + N (নতুন) / Ctrl + S (চেভ) / Ctrl + P (প্ৰিণ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + S || Save",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "PowerPoint / Word / Excel / Access",
+   "now": "পাৱাৰপইণ্ট / ৱৰ্ড / এক্সেল / এক্ছেছ",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": "type = Presentation program",
+   "why": "product names untranslated while the stem is Assamese"
+  }
+ ],
+ "deep_check": {
+  "summary": "20 of 25 answers carry a Wikipedia quote, the best ratio of the sub-bank. Crosscheck A/C/E/F were all 0 on arrival and the positions already sat at A7 B6 C6 D6 with a longest run of 1, so no stem and no rebalance was needed - the work was 25 explanations and 13 Assamese option sets. The finds: Office Open XML infoboxes carry .docx, .xlsx and .pptx; Function key carries F2 ('in Excel edits the current selected cell') and F5 ('In Microsoft PowerPoint, F5 starts the slide show'); Microsoft Access carries ACCDB; Primary key carries the definition; Blind carbon copy carries Bcc; Office 2010 carries the Backstage view; Table (database) and Pie chart supply their definitions. Five answers are product facts no article documents: Print Layout view, TODAY(), the #DIV/0! error, the default landscape orientation and Slide Master."
+ }
+}

@@ -1,0 +1,383 @@
+{
+ "batch": 416,
+ "file": "data/mock-test/math/statistics-and-data-interpretation/set-8.json",
+ "subject": "Statistics and data interpretation (Set 8, geometric, harmonic and weighted means)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 3,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "6",
+   "source": "https://en.wikipedia.org/wiki/Geometric_mean",
+   "quote": "N-th root of the product of n numbers",
+   "verdict": "confirmed",
+   "note": "the geometric mean of two numbers is the square root of their product"
+  },
+  {
+   "q": 1,
+   "answer": "3",
+   "source": "https://en.wikipedia.org/wiki/Harmonic_mean",
+   "quote": "Inverse of the average of the inverses of a set of numbers",
+   "verdict": "confirmed",
+   "note": "the harmonic mean is built from the reciprocals"
+  },
+  {
+   "q": 2,
+   "answer": "17.5",
+   "source": "https://en.wikipedia.org/wiki/Weighted_arithmetic_mean",
+   "quote": "some data points contribute more than others",
+   "verdict": "confirmed",
+   "note": "in a weighted mean the weights make some values count for more"
+  },
+  {
+   "q": 3,
+   "answer": "30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence combines two group means"
+  },
+  {
+   "q": 4,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Geometric_mean",
+   "quote": "N-th root of the product of n numbers",
+   "verdict": "confirmed",
+   "note": "the same definition, for 2 and 8"
+  },
+  {
+   "q": 5,
+   "answer": "4.8",
+   "source": "https://en.wikipedia.org/wiki/Harmonic_mean",
+   "quote": "Inverse of the average of the inverses of a set of numbers",
+   "verdict": "confirmed",
+   "note": "the same definition, for 4 and 6"
+  },
+  {
+   "q": 6,
+   "answer": "40",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence covers the equal-weight case"
+  },
+  {
+   "q": 7,
+   "answer": "45",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence combines two group means"
+  },
+  {
+   "q": 8,
+   "answer": "8",
+   "source": "https://en.wikipedia.org/wiki/Geometric_mean",
+   "quote": "N-th root of the product of n numbers",
+   "verdict": "confirmed",
+   "note": "the same definition, for 4 and 16"
+  },
+  {
+   "q": 9,
+   "answer": "2/3",
+   "source": "https://en.wikipedia.org/wiki/Harmonic_mean",
+   "quote": "Inverse of the average of the inverses of a set of numbers",
+   "verdict": "confirmed",
+   "note": "the same definition, for 1 and one half"
+  },
+  {
+   "q": 10,
+   "answer": "10",
+   "source": "https://en.wikipedia.org/wiki/Weighted_arithmetic_mean",
+   "quote": "some data points contribute more than others",
+   "verdict": "confirmed",
+   "note": "the same idea with three values and three weights"
+  },
+  {
+   "q": 11,
+   "answer": "GM² = AM x HM",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives GM squared = AM x HM"
+  },
+  {
+   "q": 12,
+   "answer": "30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence combines two group means"
+  },
+  {
+   "q": 13,
+   "answer": "30",
+   "source": "https://en.wikipedia.org/wiki/Geometric_mean",
+   "quote": "N-th root of the product of n numbers",
+   "verdict": "confirmed",
+   "note": "the same definition, for 25 and 36"
+  },
+  {
+   "q": 14,
+   "answer": "8",
+   "source": "https://en.wikipedia.org/wiki/Harmonic_mean",
+   "quote": "Inverse of the average of the inverses of a set of numbers",
+   "verdict": "confirmed",
+   "note": "the same definition, for 6 and 12"
+  },
+  {
+   "q": 15,
+   "answer": "Different importance or weights",
+   "source": "https://en.wikipedia.org/wiki/Weighted_arithmetic_mean",
+   "quote": "some data points contribute more than others",
+   "verdict": "confirmed",
+   "note": "the article states that some data points contribute more than others, which is exactly the differing-importance case"
+  },
+  {
+   "q": 16,
+   "answer": "Arithmetic mean",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence covers the equal-weight case"
+  },
+  {
+   "q": 17,
+   "answer": "64",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence combines two group means"
+  },
+  {
+   "q": 18,
+   "answer": "6",
+   "source": "https://en.wikipedia.org/wiki/Geometric_mean",
+   "quote": "N-th root of the product of n numbers",
+   "verdict": "confirmed",
+   "note": "the same definition, for 3 and 12"
+  },
+  {
+   "q": 19,
+   "answer": "2.4",
+   "source": "https://en.wikipedia.org/wiki/Harmonic_mean",
+   "quote": "Inverse of the average of the inverses of a set of numbers",
+   "verdict": "confirmed",
+   "note": "the same definition, for 2 and 3"
+  },
+  {
+   "q": 20,
+   "answer": "6.4",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives GM squared = AM x HM"
+  },
+  {
+   "q": 21,
+   "answer": "74",
+   "source": "https://en.wikipedia.org/wiki/Weighted_arithmetic_mean",
+   "quote": "some data points contribute more than others",
+   "verdict": "confirmed",
+   "note": "the same idea with weights 3 and 2"
+  },
+  {
+   "q": 22,
+   "answer": "10",
+   "source": "https://en.wikipedia.org/wiki/Geometric_mean",
+   "quote": "N-th root of the product of n numbers",
+   "verdict": "confirmed",
+   "note": "the same definition, for 5 and 20"
+  },
+  {
+   "q": 23,
+   "answer": "46",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence combines two group means"
+  },
+  {
+   "q": 24,
+   "answer": "Median",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence classifies averages as positional"
+  }
+ ],
+ "verification_note": "Every key was computed: sqrt(36) = 6, 24/8 = 3, 70/4 = 17.5, 900/30 = 30, sqrt(16) = 4, 48/10 = 4.8, (30+50)/2 = 40, 900/20 = 45, sqrt(64) = 8, 1/(3/2) = 2/3, 40/4 = 10, (20+40)/2 = 30, sqrt(900) = 30, 144/18 = 8, 3200/50 = 64, sqrt(36) = 6, 12/5 = 2.4, 64/10 = 6.4, 370/5 = 74, sqrt(100) = 10, 2300/50 = 46, and the median is the positional average.",
+ "corrected": [
+  {
+   "q": 24,
+   "field": "stem",
+   "was": "The average used when the observations have different levels of importance is the:",
+   "now": "Which of the following is a positional average?",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "why": "Q15 already asked when the weighted average is used, so Q24 repeated that fact. Q24 now tests the positional-versus-computed classification instead, and the existing options already contain the answer, Median. Not a negative stem"
+  },
+  {
+   "q": 11,
+   "field": "option_language",
+   "was": "Assamese options were the bare symbols GM squared = AM x HM and the three wrong orders",
+   "now": "গুণোত্তৰ গড়² = সৰল গড় × সমঞ্জন গড় and the same gloss for the other three",
+   "source": "https://en.wikipedia.org/wiki/Geometric_mean",
+   "quote": "N-th root of the product of n numbers",
+   "why": "all four options were identical on the two sides, so the whole set is glossed in one pass, as batches 412 and 414 taught. The keyed option is still the first"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 3 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 4.8 unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 45 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2/3 unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 8 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Arithmetic mean unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 64 unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 6 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 2.4 unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 6.4 unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 74 unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 46 unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Geometric, harmonic, weighted and combined means. All 25 keys are correct and every one was computed. One duplicate fact: Q15 and Q24 both asked when the weighted average is used, so Q24 now tests the positional-versus-computed classification. One language defect: Q11's four formula options were identical on both sides, glossed in one pass. All 25 explanations were rewritten. The file arrived with all 25 keys on A and a run of 25, so 17 moves were needed. Sourcing is 15 of 25."
+ },
+ "blind_full": {
+  "seed": 416,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

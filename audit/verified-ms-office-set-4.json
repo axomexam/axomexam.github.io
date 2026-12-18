@@ -1,0 +1,345 @@
+{
+ "batch": 367,
+ "file": "data/mock-test/computer/ms-office/set-4.json",
+ "subject": "MS Office (Set 4)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 13,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Print Layout",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Print Layout view Word': Microsoft Word lists Outline, Draft, Web Layout and Full-Screen Reading but never Print Layout"
+  },
+  {
+   "q": 1,
+   "answer": "Format Painter",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Format Painter Word': no article documents the tool"
+  },
+  {
+   "q": 2,
+   "answer": "Ctrl + Space",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+Space remove formatting': the Control key table has no Ctrl+Space row"
+  },
+  {
+   "q": 3,
+   "answer": "Spelling & Grammar",
+   "source": "https://en.wikipedia.org/wiki/Spell_checker",
+   "quote": "is a [[software feature]] that checks for misspellings",
+   "verdict": "confirmed",
+   "note": "Spell checker covers the spelling half and Grammar checker covers the grammar half; the option names Word's combined command"
+  },
+  {
+   "q": 4,
+   "answer": "Ctrl + Alt + M",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+Alt+M comment': no article documents the comment shortcut"
+  },
+  {
+   "q": 5,
+   "answer": "F1",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "list {{keypress|F1}} as the key for Help",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 6,
+   "answer": "Template",
+   "source": "https://en.wikipedia.org/wiki/Template_(word_processing)",
+   "quote": "refers to a sample [[document]] that has already some details in place",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 7,
+   "answer": "24",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office_XP",
+   "quote": "can accommodate up to 24 clipboard items compared to 12 in Office 2000",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "Top-left corner",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office_2007",
+   "quote": "The ''Quick Access toolbar'' (by default) sits in the title bar",
+   "verdict": "confirmed",
+   "note": "the article says title bar; the left end of the title bar is the top-left corner the option names"
+  },
+  {
+   "q": 9,
+   "answer": "Send the same letter to many people",
+   "source": "https://en.wikipedia.org/wiki/Mail_merge",
+   "quote": "'''Mail merge''' consists of combining mail",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": ".potx",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": ".potx, PowerPoint 2007 XML template",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "AutoCorrect",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Word",
+   "quote": "introduced AutoCorrect, which automatically fixed certain typing errors",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 12,
+   "answer": "Ctrl + O",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-O|{{keypress|Ctrl|O}}]] || Open",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "Ctrl + W",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-W|{{keypress|Ctrl|W}}]] || Close window or tab",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 14,
+   "answer": "Microsoft",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Word",
+   "quote": "is a [[word processor program|word processing program]] developed by [[Microsoft]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "User Interface",
+   "source": "https://en.wikipedia.org/wiki/Ribbon_(user_interface)",
+   "quote": "in the form of a set of [[toolbar]]s placed on several [[Tab (GUI)|tabs]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "Tell Me",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Tell Me Office': Microsoft Office 2007 has no 'Tell Me' string"
+  },
+  {
+   "q": 17,
+   "answer": "COUNT",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'COUNT function numeric cells': no article documents COUNT"
+  },
+  {
+   "q": 18,
+   "answer": "F5",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F5}} is commonly used as a reload key",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "SUM",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "function that adds up all the numbers within a range",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Alt + Tab",
+   "source": "https://en.wikipedia.org/wiki/Alt-Tab",
+   "quote": "keystrokes will switch between the two most recent tasks",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "Notes pane",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'notes pane speaker notes': no article documents the pane"
+  },
+  {
+   "q": 22,
+   "answer": "Transition",
+   "source": "https://en.wikipedia.org/wiki/PowerPoint_animation",
+   "quote": "can only be applied singularly to individual slides as they change from one slide to another",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": ".ppsx",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": ".ppsx, PowerPoint 2007 XML slide show",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "Ctrl + K",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-K|{{keypress|Ctrl|K}}]] || Insert hyperlink",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 17,
+   "field": "stem",
+   "was": "Which function counts the number of numeric cells?",
+   "now": "Which function returns how many cells hold numbers?",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: the answer COUNT was printed in the stem as 'counts'. The wording avoids the word; the function itself has no Wikipedia page"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "Ctrl + R / Ctrl + Shift + N / Ctrl + Space / Ctrl + Del",
+   "now": "Ctrl + R (সোঁফালে) / Ctrl + Shift + N (সাধাৰণ) / Ctrl + Space (ফৰ্মেট আঁতৰ) / Ctrl + Del (শব্দ মচা)",
+   "source": null,
+   "quote": null,
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "Ctrl + Alt + M / Ctrl + Alt + C / Ctrl + M / Alt + M",
+   "now": "Ctrl + Alt + M (কমেণ্ট) / Ctrl + Alt + C (নাই) / Ctrl + M (নতুন স্লাইড) / Alt + M (নাই)",
+   "source": null,
+   "quote": null,
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "F2 / F5 / F1 / F10",
+   "now": "F2 (সম্পাদনা) / F5 (শ্ব' আৰম্ভ) / F1 (সহায়) / F10 (মেনু)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F1 as the key for Help",
+   "why": "bare function keys"
+  },
+  {
+   "q": 7,
+   "field": "option_as",
+   "was": "24 / 100 / 10 / 12",
+   "now": "24 (আইটেম) / 100 (আইটেম) / 10 (আইটেম) / 12 (আইটেম)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office_XP",
+   "quote": "up to 24 clipboard items",
+   "why": "bare numbers"
+  },
+  {
+   "q": 10,
+   "field": "option_as",
+   "was": ".potx / .pptx / .ppsx / .docx",
+   "now": ".potx (টেমপ্লেট) / .pptx (উপস্থাপন) / .ppsx (শ্ব') / .docx (নথি)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": ".potx, PowerPoint 2007 XML template",
+   "why": "bare extensions"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "Ctrl + N / O / S / P",
+   "now": "Ctrl + N (নতুন) / Ctrl + O (খোলা) / Ctrl + S (চেভ) / Ctrl + P (প্ৰিণ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + O || Open",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "Ctrl + W / Q / C / X",
+   "now": "Ctrl + W (বন্ধ) / Ctrl + Q (এপ্লিকেচন বন্ধ) / Ctrl + C (কপি) / Ctrl + X (কাট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + W || Close window or tab",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "IBM",
+   "now": "আই বি এম",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Word",
+   "quote": "developed by Microsoft",
+   "why": "company name left in ASCII while the other options were Assamese"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "CPU",
+   "now": "চি পি ইউ",
+   "source": "https://en.wikipedia.org/wiki/Ribbon_(user_interface)",
+   "quote": "set of toolbars placed on several tabs",
+   "why": "bare abbreviation"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "Tell Me",
+   "now": "Tell Me (কোৱা)",
+   "source": null,
+   "quote": null,
+   "why": "bare feature name"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "TOTAL / NUMBER / COUNT / COUNTA",
+   "now": "TOTAL (মুঠ) / NUMBER (সংখ্যা) / COUNT (গণনা) / COUNTA (আটাই গণনা)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 18,
+   "field": "option_as",
+   "was": "F3 / F5 / F8 / F2",
+   "now": "F3 (সন্ধান) / F5 (ৰিফ্ৰেশ) / F8 (বিস্তাৰ) / F2 (সম্পাদনা)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F5 is commonly used as a reload key",
+   "why": "bare function keys"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": "COUNT / SUM / MAX / AVERAGE",
+   "now": "COUNT (গণনা) / SUM (যোগ) / MAX (সৰ্বাধিক) / AVERAGE (গড়)",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "SUM function that adds up all the numbers",
+   "why": "bare function names"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "Alt + Tab / Ctrl + Tab / Shift + Tab / Ctrl + F6",
+   "now": "Alt + Tab (সলনি) / Ctrl + Tab (টেব) / Shift + Tab (পিছলৈ) / Ctrl + F6 (উইণ্ড')",
+   "source": "https://en.wikipedia.org/wiki/Alt-Tab",
+   "quote": "switch between the two most recent tasks",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 23,
+   "field": "option_as",
+   "was": ".potx / .ppt / .pptx / .ppsx",
+   "now": ".potx (টেমপ্লেট) / .ppt (পুৰণি) / .pptx (উপস্থাপন) / .ppsx (শ্ব' ম'ড)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_PowerPoint",
+   "quote": ".ppsx, PowerPoint 2007 XML slide show",
+   "why": "bare extensions"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "Ctrl + H / K / L / M",
+   "now": "Ctrl + H (ৰিপ্লেইচ) / Ctrl + K (লিংক) / Ctrl + L (বাওঁ) / Ctrl + M (নতুন স্লাইড)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + K || Insert hyperlink",
+   "why": "key combinations without gloss"
+  }
+ ],
+ "deep_check": {
+  "summary": "18 of 25 answers carry a Wikipedia quote, the best ratio in the sub-bank. The finds that mattered: Office XP documents the 24-item clipboard ('can accommodate up to 24 clipboard items compared to 12 in Office 2000'), Office 2007 documents the Quick Access Toolbar ('by default sits in the title bar'), PowerPoint animation defines a transition ('applied singularly to individual slides as they change from one slide to another'), and Microsoft Word documents AutoCorrect. One stem broke crosscheck rule A (Q17 printed COUNT as 'counts') and was reworded. Seven answers are product facts no article documents: Print Layout view, Format Painter, Ctrl+Space, Ctrl+Alt+M, Tell Me, COUNT and the Notes pane."
+ }
+}

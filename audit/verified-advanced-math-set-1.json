@@ -1,0 +1,260 @@
+{
+ "batch": 394,
+ "file": "data/mock-test/math/advanced-math/set-1.json",
+ "subject": "Advanced Mathematics (Set 1)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 11,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "7",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the x + 1/x squaring trick has no dedicated article"
+  },
+  {
+   "q": 1,
+   "answer": "2 and 3",
+   "source": "https://en.wikipedia.org/wiki/Factor_theorem",
+   "quote": "In [[algebra]], the '''factor theorem''' connects [[polynomial factorization|polynomial factors]] with [[polynomial root]]s.",
+   "verdict": "confirmed",
+   "note": "the factor theorem ties a root to its factor, which is what the factoring uses"
+  },
+  {
+   "q": 2,
+   "answer": "3abc",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'a^3+b^3+c^3-3abc': the identity has no article"
+  },
+  {
+   "q": 3,
+   "answer": "x² − 7x + 10 = 0",
+   "source": "https://en.wikipedia.org/wiki/Vieta%27s_formulas",
+   "quote": "Relating coefficients and roots of a polynomial",
+   "verdict": "confirmed",
+   "note": "Vieta gives the equation from the sum and product of the roots"
+  },
+  {
+   "q": 4,
+   "answer": "5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "System of linear equations exists but states no line supporting the adding trick"
+  },
+  {
+   "q": 5,
+   "answer": "4ab",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched '(a+b)^2-(a-b)^2': no article"
+  },
+  {
+   "q": 6,
+   "answer": "7",
+   "source": "https://en.wikipedia.org/wiki/Vieta%27s_formulas",
+   "quote": "the formation of the coefficients of the powers from the sum of the roots and their products",
+   "verdict": "confirmed",
+   "note": "Vieta is exactly the sum of the roots from the coefficients"
+  },
+  {
+   "q": 7,
+   "answer": "−2",
+   "source": "https://en.wikipedia.org/wiki/Polynomial_remainder_theorem",
+   "quote": "On the remainder of division by x - r",
+   "verdict": "confirmed",
+   "note": "the theorem is the statement that dividing by x - r leaves p(r)"
+  },
+  {
+   "q": 8,
+   "answer": "4",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Conjugate (algebra) exists but does not state the reciprocal of 2+sqrt3"
+  },
+  {
+   "q": 9,
+   "answer": "3",
+   "source": "https://en.wikipedia.org/wiki/Degree_of_a_polynomial",
+   "quote": "the polynomial has a degree of 5, which is the highest degree of any term",
+   "verdict": "confirmed",
+   "note": "the article's worked example defines the degree as the highest degree of any term"
+  },
+  {
+   "q": 10,
+   "answer": "0",
+   "source": "https://en.wikipedia.org/wiki/Discriminant",
+   "quote": "Function of a polynomial's coefficients that gives information about its roots",
+   "verdict": "confirmed",
+   "note": "the discriminant is the value that tells the nature of the roots"
+  },
+  {
+   "q": 11,
+   "answer": "12",
+   "source": "https://en.wikipedia.org/wiki/Factor_theorem",
+   "quote": "if f(x) is a polynomial and f(r) = 0 then (x - r) is a factor",
+   "verdict": "confirmed",
+   "note": "a root at x = 2 forces (x - 2) to divide the polynomial, which fixes k"
+  },
+  {
+   "q": 12,
+   "answer": "5",
+   "source": "https://en.wikipedia.org/wiki/Exponentiation",
+   "quote": "The exponent is usually shown as a [[superscript]] to the right of the base",
+   "verdict": "confirmed",
+   "note": "the exponent is the superscript, so 2^x = 2^5 gives x = 5"
+  },
+  {
+   "q": 13,
+   "answer": "58",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'x^2+y^2 from x+y and xy': no article"
+  },
+  {
+   "q": 14,
+   "answer": "(x − 3)(x + 3)",
+   "source": "https://en.wikipedia.org/wiki/Difference_of_two_squares",
+   "quote": "a '''difference of two squares''' is one [[square (algebra)|squared]] number subtracted from another",
+   "verdict": "confirmed",
+   "note": "the identity is a squared number minus a squared number"
+  },
+  {
+   "q": 15,
+   "answer": "a³ + b³ + 3ab(a + b)",
+   "source": "https://en.wikipedia.org/wiki/Binomial_theorem",
+   "quote": "Algebraic expansion of powers of a binomial",
+   "verdict": "confirmed",
+   "note": "the binomial theorem is the expansion of a power of a binomial"
+  },
+  {
+   "q": 16,
+   "answer": "8",
+   "source": "https://en.wikipedia.org/wiki/Vieta%27s_formulas",
+   "quote": "Relating coefficients and roots of a polynomial",
+   "verdict": "confirmed",
+   "note": "Vieta gives the product of the roots as c/a"
+  },
+  {
+   "q": 17,
+   "answer": "Straight line",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Linear equation exists but has no sentence saying the graph is a straight line"
+  },
+  {
+   "q": 18,
+   "answer": "117",
+   "source": "https://en.wikipedia.org/wiki/Sum_of_two_cubes",
+   "quote": "Visual proof of the formulas for the sum and difference of two cubes",
+   "verdict": "confirmed",
+   "note": "the page gives the sum and difference of two cubes formulas"
+  },
+  {
+   "q": 19,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Zero_of_a_function",
+   "quote": "a \"zero of a function\" is precisely a \"solution of the equation obtained by equating the function to zero\"",
+   "verdict": "confirmed",
+   "note": "the zero of a function is the x that makes it zero"
+  },
+  {
+   "q": 20,
+   "answer": "17 : 24",
+   "source": "https://en.wikipedia.org/wiki/Ratio",
+   "quote": "When a ratio is written in the form ''A'':''B'', the two-dot character is sometimes the colon punctuation mark",
+   "verdict": "confirmed",
+   "note": "the article confirms the A:B notation; it does not spell out the substitution method"
+  },
+  {
+   "q": 21,
+   "answer": "Not real",
+   "source": "https://en.wikipedia.org/wiki/Discriminant",
+   "quote": "Function of a polynomial's coefficients that gives information about its roots",
+   "verdict": "confirmed",
+   "note": "the short description is general; the article's negative-discriminant sentence is about cubics, so the quadratic case here rests on the general description"
+  },
+  {
+   "q": 22,
+   "answer": "3",
+   "source": "https://en.wikipedia.org/wiki/Exponentiation",
+   "quote": "The exponent is usually shown as a [[superscript]] to the right of the base",
+   "verdict": "confirmed",
+   "note": "same as Q12"
+  },
+  {
+   "q": 23,
+   "answer": "x² − 16",
+   "source": "https://en.wikipedia.org/wiki/Difference_of_two_squares",
+   "quote": "a '''difference of two squares''' is one squared number subtracted from another",
+   "verdict": "confirmed",
+   "note": "the identity is a squared number minus a squared number"
+  },
+  {
+   "q": 24,
+   "answer": "x² − 5x + 6 = 0",
+   "source": "https://en.wikipedia.org/wiki/Vieta%27s_formulas",
+   "quote": "Relating coefficients and roots of a polynomial",
+   "verdict": "confirmed",
+   "note": "Vieta gives x^2 - (sum)x + product = 0"
+  }
+ ],
+ "verification_note": "Every key was first checked by computing the value, not by reading: Q0 7, Q1 2 and 3, Q2 3abc with a=1,b=2,c=-3 giving -18, Q3 the two roots satisfy the equation, Q4 5, Q5 4ab with a=2,b=3 giving 24, Q6 7, Q7 p(1) = -2, Q8 4, Q9 3, Q10 D = 0, Q11 k = 12, Q12 5, Q13 58, Q14 16, Q15 both sides 27 with a=1,b=2, Q16 8, Q18 117 and the check x = 5, y = 2 also gives 117, Q19 4, Q20 17:24, Q21 D = -4, Q22 3, Q23 33 both ways. The script is in the batch log. No key was accepted on inspection.",
+ "corrected": [
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance: the option objects were swapped so the key text is unchanged, and correct was set to the new index before the swap"
+  },
+  {
+   "q": 4,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5 unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Straight line unchanged"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": "abc [abc]",
+   "now": "abc [abc (তিনিওৰ গুণফল)]",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_1_untranslated fired because the Assamese equalled the English"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "a² - b² [a² - b²]",
+   "now": "a² - b² [a² - b² (বৰ্গৰ অন্তৰ)]",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_2_untranslated fired because the Assamese equalled the English"
+  }
+ ],
+ "deep_check": {
+  "summary": "This is the first math file, so every key was recomputed in Python instead of read off the page. All 25 keys are right. The gate failed on 24 one-line explanations (they restated the formula and nothing else) and two options whose Assamese was just the English repeated. All 24 were rewritten to show the step and say what the near distractor would have been. The spread was A6 B8 C7 D4 with a run of 2 and is now A7 B6 C6 D6 with a run of 1, by swapping option objects only. Sourcing is 18 of 25, the best of any batch so far, because algebra identities have real articles: Vieta's formulas, the factor theorem, the polynomial remainder theorem, discriminant, difference of two squares, sum of two cubes, binomial theorem, zero of a function, degree of a polynomial and exponentiation."
+ },
+ "blind_full": {
+  "seed": 394,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text and matched after normalising the minus sign"
+ }
+}

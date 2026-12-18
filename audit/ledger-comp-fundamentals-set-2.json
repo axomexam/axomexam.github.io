@@ -1,0 +1,137 @@
+{
+ "batch": 355,
+ "file": "data/mock-test/computer/comp-fundamentals/set-2.json",
+ "subject": "Computer Fundamentals (Set 2)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 3,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 5,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 5,
+  "total_corrections": 5,
+  "explanation_rewrites": 25,
+  "language_fixes": 4,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No key was wrong. Two unsourced claims sat in stems: the father-of-the-Web title (the Berners-Lee page carries it only inside a cited article title) and the interpreter option's line-by-line wording. Three stems needed a qualifier or a different phrase: MB and GB gave both readings, with the SI option on offer for GB, and no page ties secondary storage to a pen drive. The interpreter option text was rewritten to the page's own sentence, which is the one option-text change in the batch. Four questions had untranslated Assamese options."
+ },
+ "defects": [
+  {
+   "q": 6,
+   "type": "unsourced_claim",
+   "detail": "'father of the World Wide Web' is not stated on the Berners-Lee page"
+  },
+  {
+   "q": 24,
+   "type": "unsourced_claim",
+   "detail": "option claimed 'line by line' execution, which the Interpreter page does not say"
+  },
+  {
+   "q": 13,
+   "type": "structural",
+   "detail": "megabyte page gives both 1000^2 and 1024^2 readings; stem needed the binary qualifier"
+  },
+  {
+   "q": 14,
+   "type": "structural",
+   "detail": "the SI option '1000 MB only decimal always' was on offer; stem needed the binary qualifier"
+  },
+  {
+   "q": 15,
+   "type": "structural",
+   "detail": "'secondary storage' is not tied to pen drive on any page; stem now asks for non-volatile storage"
+  },
+  {
+   "q": 13,
+   "type": "language",
+   "detail": "unit strings untranslated"
+  },
+  {
+   "q": 14,
+   "type": "language",
+   "detail": "unit strings untranslated"
+  },
+  {
+   "q": 15,
+   "type": "language",
+   "detail": "RAM untranslated"
+  },
+  {
+   "q": 19,
+   "type": "language",
+   "detail": "three product names untranslated"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   6,
+   24
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   6,
+   13,
+   14,
+   15
+  ],
+  "option_text": [
+   24
+  ]
+ },
+ "language": {
+  "q": [
+   13,
+   14,
+   15,
+   19
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 7",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 355,
+  "picked": [
+   3,
+   5,
+   10,
+   12,
+   19
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 22,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-2.json",
+  "audit/ledger-comp-fundamentals-set-2.json",
+  "audit/report-batch-355.md"
+ ]
+}

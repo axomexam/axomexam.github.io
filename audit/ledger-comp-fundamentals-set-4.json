@@ -1,0 +1,107 @@
+{
+ "batch": 357,
+ "file": "data/mock-test/computer/comp-fundamentals/set-4.json",
+ "subject": "Computer Fundamentals (Set 4)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 25,
+  "language_fixes": 2,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No key was wrong. Two unsourced premises: the F5 question claimed a Windows desktop or folder refresh, which no page states - the shortcut table carries Refresh a webpage with F5 or Ctrl + R, so the stem moved there; and the domain-name option said 'human-readable', a word the page never uses (it says 'a simple memorable abstraction of a host's numerical address'), so the option now says memorable. Two questions had untranslated Assamese options. All hardware, storage, network, cloud and email facts matched their pages."
+ },
+ "defects": [
+  {
+   "q": 24,
+   "type": "unsourced_claim",
+   "detail": "'refresh a Windows desktop or folder' is not stated anywhere; only Refresh a webpage is"
+  },
+  {
+   "q": 16,
+   "type": "unsourced_claim",
+   "detail": "option said 'human-readable'; the page says 'memorable abstraction'"
+  },
+  {
+   "q": 3,
+   "type": "language",
+   "detail": "ALU and CU untranslated in Assamese"
+  },
+  {
+   "q": 17,
+   "type": "language",
+   "detail": "MS Excel and Google untranslated in Assamese"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   24,
+   16
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   24
+  ],
+  "option_text": [
+   16
+  ]
+ },
+ "language": {
+  "q": [
+   3,
+   17
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 7",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 357,
+  "picked": [
+   2,
+   5,
+   7,
+   11,
+   22
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 24,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-4.json",
+  "audit/ledger-comp-fundamentals-set-4.json",
+  "audit/report-batch-357.md"
+ ]
+}

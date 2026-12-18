@@ -1,0 +1,192 @@
+{
+ "batch": 385,
+ "file": "data/mock-test/english/vocabulary/set-2.json",
+ "subject": "English Vocabulary (Set 2)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 9,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 4,
+  "defects_total": 4,
+  "single_source": 0,
+  "no_source_found": 17,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 4,
+  "explanation_rewrites": 20,
+  "language_fixes": 18,
+  "rebalanced": 25,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct. Four of them were the same questions as the grammar files, and the scan only found them after it learned to read one-word substitution items: Q2 aviary was grammar/set-4 Q8, Q7 illegible was grammar/set-4 Q10, Q12 polyglot was grammar/set-5 Q12 and Q17 optimist was grammar/set-5 Q13. All four are replaced with fresh one-word items - museum, ornithologist, paediatrician and misogynist - so the audited grammar copies stay and this file stops repeating them. The same improved scan found four more one-word groups elsewhere in the bank (apiary, astronomer, extempore, glutton); those copies were replaced in set-7 and set-9 during this batch, leaving 0 duplicate groups in the whole english bank. Sixteen explanations in this file were one-line tautologies and were written from scratch, and the two spelling items carried glosses that just repeated the English word. Keys sat at A6 B12 C6 D1 with a longest run of 5 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 8 of 25: Cowardice, Museum, Artificiality, Ornithology, Barren, Pediatrics, Misogyny and Atheism."
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q8 (aviary)"
+  },
+  {
+   "q": 7,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q10 (illegible)"
+  },
+  {
+   "q": 12,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-5 Q12 (polyglot)"
+  },
+  {
+   "q": 17,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-5 Q13 (optimist)"
+  },
+  {
+   "q": 0,
+   "type": "no_source_found",
+   "detail": "candid/frank"
+  },
+  {
+   "q": 3,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 4,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  },
+  {
+   "q": 5,
+   "type": "no_source_found",
+   "detail": "Adversity redirects to Stress (biology)"
+  },
+  {
+   "q": 8,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 9,
+   "type": "no_source_found",
+   "detail": "phrasal verb"
+  },
+  {
+   "q": 10,
+   "type": "no_source_found",
+   "detail": "feeble"
+  },
+  {
+   "q": 13,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 14,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  },
+  {
+   "q": 15,
+   "type": "no_source_found",
+   "detail": "Hostility gives no gloss"
+  },
+  {
+   "q": 16,
+   "type": "no_source_found",
+   "detail": "expand/contract"
+  },
+  {
+   "q": 18,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 19,
+   "type": "no_source_found",
+   "detail": "phrasal verb"
+  },
+  {
+   "q": 20,
+   "type": "no_source_found",
+   "detail": "lucid/clear"
+  },
+  {
+   "q": 21,
+   "type": "no_source_found",
+   "detail": "harsh/gentle"
+  },
+  {
+   "q": 23,
+   "type": "no_source_found",
+   "detail": "make both ends meet"
+  },
+  {
+   "q": 24,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "duplicate_replacements": [
+   2,
+   7,
+   12,
+   17
+  ]
+ },
+ "language": {
+  "count": 18,
+  "spelling_glosses": [
+   14,
+   24
+  ],
+  "note": "sixteen explanations were one-line tautologies"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=12 C=6 D=1, longest run 5",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 385,
+  "picked": "all 25",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "scan_gap": "the fact-key scan had no branch for one-word substitution items, so aviary/illegible/polyglot/optimist were invisible. It now keys them on the answer word with the leading quote stripped",
+  "other_files_touched": "set-7 Q4, Q5 and set-9 Q4, Q5 were replaced in this batch for the four vocabulary-internal one-word groups; the register audit/duplicates-english.md and audit/dedup-english.json record all 36 replacements",
+  "grammar_set_4": "grammar/set-4 Q6-Q19 is still a vocabulary block inside a grammar file; only the duplicates are gone, not the misplaced block",
+  "as_semantics": "read all 25 Assamese stems and option sets; four new items carry full AS glosses"
+ },
+ "sources": {
+  "articles": 8,
+  "verbatim_quotes": 8,
+  "no_wikipedia_article": 17
+ },
+ "artifacts": [
+  "audit/verified-vocabulary-set-2.json",
+  "audit/ledger-vocabulary-set-2.json",
+  "audit/report-batch-385.md"
+ ]
+}

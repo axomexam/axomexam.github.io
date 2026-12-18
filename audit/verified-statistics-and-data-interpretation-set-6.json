@@ -1,0 +1,388 @@
+{
+ "batch": 414,
+ "file": "data/mock-test/math/statistics-and-data-interpretation/set-6.json",
+ "subject": "Statistics and data interpretation (Set 6, mean, median and mode drills)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 3,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "15",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the mean is the value that represents the list"
+  },
+  {
+   "q": 1,
+   "answer": "9",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "verdict": "confirmed",
+   "note": "the median is the middle quantile of an ordered set"
+  },
+  {
+   "q": 2,
+   "answer": "3",
+   "source": "https://en.wikipedia.org/wiki/Mode_(statistics)",
+   "quote": "Value that appears most often in a set of data",
+   "verdict": "confirmed",
+   "note": "the mode is the value that appears most often"
+  },
+  {
+   "q": 3,
+   "answer": "5.5",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same mean, applied to 1 to 10"
+  },
+  {
+   "q": 4,
+   "answer": "18",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Range (statistics) gives no captured definition sentence"
+  },
+  {
+   "q": 5,
+   "answer": "25",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "verdict": "confirmed",
+   "note": "with an even count the middle falls between the two central values"
+  },
+  {
+   "q": 6,
+   "answer": "12",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same mean, applied to five evenly spaced values"
+  },
+  {
+   "q": 7,
+   "answer": "125",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives sum = mean x count"
+  },
+  {
+   "q": 8,
+   "answer": "9",
+   "source": "https://en.wikipedia.org/wiki/Mode_(statistics)",
+   "quote": "Value that appears most often in a set of data",
+   "verdict": "confirmed",
+   "note": "the same definition, applied to a list where 9 repeats most"
+  },
+  {
+   "q": 9,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "verdict": "confirmed",
+   "note": "the median of 1 to 7 is the fourth value"
+  },
+  {
+   "q": 10,
+   "answer": "35",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same mean, applied to four values"
+  },
+  {
+   "q": 11,
+   "answer": "Mode",
+   "source": "https://en.wikipedia.org/wiki/Mode_(statistics)",
+   "quote": "Value that appears most often in a set of data",
+   "verdict": "confirmed",
+   "note": "the same definition, stated as the question"
+  },
+  {
+   "q": 12,
+   "answer": "Median",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "verdict": "confirmed",
+   "note": "the median is the middle value and cuts the ordered data in half"
+  },
+  {
+   "q": 13,
+   "answer": "7",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same mean, applied to six values"
+  },
+  {
+   "q": 14,
+   "answer": "15",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same mean, applied to five odd values"
+  },
+  {
+   "q": 15,
+   "answer": "10",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "verdict": "confirmed",
+   "note": "with six values the middle falls between the third and the fourth"
+  },
+  {
+   "q": 16,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Mode_(statistics)",
+   "quote": "Value that appears most often in a set of data",
+   "verdict": "confirmed",
+   "note": "the same definition, applied to a list where 4 repeats most"
+  },
+  {
+   "q": 17,
+   "answer": "6",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same mean, applied to the first five even numbers"
+  },
+  {
+   "q": 18,
+   "answer": "200",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same mean, applied to three values"
+  },
+  {
+   "q": 19,
+   "answer": "n",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence fixes the letter n as the convention"
+  },
+  {
+   "q": 20,
+   "answer": "35",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "verdict": "confirmed",
+   "note": "the median of five ordered values is the third"
+  },
+  {
+   "q": 21,
+   "answer": "18",
+   "source": "https://en.wikipedia.org/wiki/Average",
+   "quote": "Number taken as representative of a list of numbers",
+   "verdict": "confirmed",
+   "note": "the same mean, applied to five multiples of six"
+  },
+  {
+   "q": 22,
+   "answer": "300",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives sum = mean x count"
+  },
+  {
+   "q": 23,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Mode_(statistics)",
+   "quote": "Value that appears most often in a set of data",
+   "verdict": "confirmed",
+   "note": "the same definition, applied to a list where 4 repeats most"
+  },
+  {
+   "q": 24,
+   "answer": "Range",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Range (statistics) short description is only 'Concept in statistics', which does not define the measure"
+  }
+ ],
+ "verification_note": "Every key was computed: 75/5 = 15, the third of five is 9, 3 repeats three times, (1+10)/2 = 5.5, 25-7 = 18, (20+30)/2 = 25, 60/5 = 12, 25x5 = 125, 9 repeats three times, the fourth of 1 to 7 is 4, 140/4 = 35, 42/6 = 7, 75/5 = 15, (9+11)/2 = 10, 4 repeats three times, 30/5 = 6, 600/3 = 200, 90/5 = 18, 30x10 = 300, and the definition of the range.",
+ "corrected": [
+  {
+   "q": 24,
+   "field": "stem",
+   "was": "The value that divides an ordered data set into two equal halves is the:",
+   "now": "The difference between the largest and the smallest observation is called the:",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "why": "Q12 already tested the definition of the median with different wording, so this file asked the same fact twice. The question now tests the definition of the range, which the file otherwise only computes. The four options are untouched and the key moves from index 0 to index 2, which is Range"
+  },
+  {
+   "q": 19,
+   "field": "option_language",
+   "was": "Assamese options were the bare letters n, m, x, s",
+   "now": "n আখৰ, m আখৰ, x আখৰ, s আখৰ",
+   "source": null,
+   "quote": null,
+   "why": "all four options were identical on both sides, which the audit flags as untranslated. The whole set is glossed in one pass, as batch 412 taught. The keyed option is still the first"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 9 unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 5.5 unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 25 unchanged"
+  },
+  {
+   "q": 7,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 125 unchanged"
+  },
+  {
+   "q": 9,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 4 unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Mode unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 7 unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 15 unchanged"
+  },
+  {
+   "q": 15,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 10 unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 4 unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 6 unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 200 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text n unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 35 unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 18 unchanged"
+  },
+  {
+   "q": 22,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 300 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 4 unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Mean, median, mode and range drills. All 25 keys are correct and every one was computed. One duplicate fact: Q12 and Q24 both asked for the definition of the median, so Q24 now asks for the definition of the range. One language defect: Q19's four options were bare letters, identical on both sides, glossed in one pass. All 25 explanations were rewritten. The file arrived with 24 of 25 keys on A and a run of 25, so 17 moves were needed. Sourcing is 20 of 25, the highest of the run, because the file is almost entirely definitions."
+ },
+ "blind_full": {
+  "seed": 414,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}

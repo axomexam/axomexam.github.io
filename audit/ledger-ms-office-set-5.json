@@ -1,0 +1,143 @@
+{
+ "batch": 368,
+ "file": "data/mock-test/computer/ms-office/set-5.json",
+ "subject": "MS Office (Set 5)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "single_source": 0,
+  "no_source_found": 9,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 25,
+  "language_fixes": 12,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No wrong key. The one structural defect was a rule-A stem: Q9 asked which function 'finds the average of values' with AVERAGE as the answer, so it now asks which function 'works out the mean'. Sixteen answers carry a Wikipedia quote. The find that mattered is 'Microsoft Office password protection', a page I had not used before: 'allows Microsoft Office documents (e.g. Word, Excel, PowerPoint) to be protected with a user-provided password'. Others: Control key rows for Ctrl+Z, Ctrl+N, Ctrl+P, Ctrl+A and Ctrl+E; Slide show for the definition of a slide; Line chart for trends over time; Clipboard (computing) for what the clipboard holds; PDF for independence from application software; Theme (computing); Spreadsheet for the range; Page header; Microsoft PowerPoint. Nine answers rest on product facts no article carries: Shift+F11, Styles, AVERAGE, the 1638 point limit, Ctrl+Enter, Alt+Shift+D, .dotx, the text box and Slide Sorter view. Each was searched with the full-text API and recorded as no_wikipedia_article. Twelve questions had Assamese options in pure ASCII."
+ },
+ "defects": [
+  {
+   "q": 9,
+   "type": "structural",
+   "detail": "rule A: answer AVERAGE printed in the stem as 'average'"
+  },
+  {
+   "q": 0,
+   "type": "no_source_found",
+   "detail": "Shift+F11 - no article"
+  },
+  {
+   "q": 5,
+   "type": "no_source_found",
+   "detail": "Styles - no article"
+  },
+  {
+   "q": 9,
+   "type": "no_source_found",
+   "detail": "AVERAGE - no article"
+  },
+  {
+   "q": 11,
+   "type": "no_source_found",
+   "detail": "1638 point limit - no article"
+  },
+  {
+   "q": 18,
+   "type": "no_source_found",
+   "detail": "Ctrl+Enter - no row in the Control key table"
+  },
+  {
+   "q": 19,
+   "type": "no_source_found",
+   "detail": "Alt+Shift+D - no article"
+  },
+  {
+   "q": 20,
+   "type": "no_source_found",
+   "detail": ".dotx - no OOXML entry"
+  },
+  {
+   "q": 21,
+   "type": "no_source_found",
+   "detail": "text box - no article"
+  },
+  {
+   "q": 24,
+   "type": "no_source_found",
+   "detail": "Slide Sorter - named but never defined as the reorder view"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   9
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   0,
+   1,
+   4,
+   8,
+   9,
+   11,
+   13,
+   15,
+   16,
+   18,
+   19,
+   20
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 368,
+  "picked": [
+   1,
+   6,
+   15,
+   18,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 11,
+  "verbatim_quotes": 16,
+  "no_wikipedia_article": 9
+ },
+ "artifacts": [
+  "audit/verified-ms-office-set-5.json",
+  "audit/ledger-ms-office-set-5.json",
+  "audit/report-batch-368.md"
+ ]
+}

@@ -1,0 +1,229 @@
+{
+ "batch": 386,
+ "file": "data/mock-test/english/vocabulary/set-3.json",
+ "subject": "English Vocabulary (Set 3)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 7,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "concise",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'brief concise': no article"
+  },
+  {
+   "q": 1,
+   "answer": "reject",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'accept reject': no article"
+  },
+  {
+   "q": 2,
+   "answer": "Omnipotent",
+   "source": "https://en.wikipedia.org/wiki/Omnipotence",
+   "quote": "the prefix ''omni''-, meaning \"all\", and the word ''potens'', meaning \"potent\" or \"powerful\". Thus the term means \"all-powerful\"",
+   "verdict": "confirmed",
+   "note": "the article derives the word and states its meaning"
+  },
+  {
+   "q": 3,
+   "answer": "To listen very attentively",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 4,
+   "answer": "environment",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 5,
+   "answer": "about to happen",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Imminence has no gloss"
+  },
+  {
+   "q": 6,
+   "answer": "guilty",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'innocent guilty': no article"
+  },
+  {
+   "q": 7,
+   "answer": "Omniscient",
+   "source": "https://en.wikipedia.org/wiki/Omniscience",
+   "quote": "Property of possessing maximal knowledge",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q7 asks for"
+  },
+  {
+   "q": 8,
+   "answer": "To ignore",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 9,
+   "answer": "Poet",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Poetry gives only an etymology of poet"
+  },
+  {
+   "q": 10,
+   "answer": "lessen",
+   "source": "https://en.wikipedia.org/wiki/Mitigation",
+   "quote": "Reduction of something harmful or the reduction of its harmful effects",
+   "verdict": "confirmed",
+   "note": "mitigation is defined as reducing harm, which is what lessen means"
+  },
+  {
+   "q": 11,
+   "answer": "temporary",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'permanent temporary': no article"
+  },
+  {
+   "q": 12,
+   "answer": "Apiary",
+   "source": "https://en.wikipedia.org/wiki/Apiary",
+   "quote": "Place containing beehives of honey bees",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q12 asks for"
+  },
+  {
+   "q": 13,
+   "answer": "To make a situation worse",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 14,
+   "answer": "government",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 15,
+   "answer": "stubborn",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Stubbornness article missing"
+  },
+  {
+   "q": 16,
+   "answer": "rural",
+   "source": "https://en.wikipedia.org/wiki/Rural_area",
+   "quote": "Geographic area outside towns and cities",
+   "verdict": "confirmed",
+   "note": "rural is defined as outside towns and cities, the opposite of urban"
+  },
+  {
+   "q": 17,
+   "answer": "Aquarium",
+   "source": "https://en.wikipedia.org/wiki/Aquarium",
+   "quote": "Transparent tank of water for fish and water-dwelling species",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q17 asks for"
+  },
+  {
+   "q": 18,
+   "answer": "To regret something that cannot be undone",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 19,
+   "answer": "do away with",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Abolitionism is about slavery, not the general sense"
+  },
+  {
+   "q": 20,
+   "answer": "unwilling",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Reluctance redirects to Magnetic reluctance"
+  },
+  {
+   "q": 21,
+   "answer": "compulsory",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'voluntary compulsory': no article"
+  },
+  {
+   "q": 22,
+   "answer": "Oculist",
+   "source": "https://en.wikipedia.org/wiki/Ophthalmology",
+   "quote": "Field of medicine treating eye disorders",
+   "verdict": "confirmed",
+   "note": "the short description gives the eye-doctor field, which is what oculist names"
+  },
+  {
+   "q": 23,
+   "answer": "To face the consequences",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Wiktionary pointer only"
+  },
+  {
+   "q": 24,
+   "answer": "necessary",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "enviroment [enviroment]",
+   "now": "enviroment (অশুদ্ধ বানান)",
+   "source": null,
+   "quote": null,
+   "why": "the gloss repeated the English word; all three spelling items now carry a real gloss"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": "goverment [goverment]",
+   "now": "goverment (অশুদ্ধ বানান)",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "necessary [necessary]",
+   "now": "necessary (শুদ্ধ বানান)",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct and the file carried no duplicate - the dedup sweep had already replaced Q3 and the one-word scan of batch 385 cleared the rest. The work was the explanations: twenty-four of the twenty-five were one-line tautologies of the form \"'Concise' is a synonym of 'brief'.\", so all twenty-four were written from scratch and the three spelling items got real glosses instead of repeating the English word. Two keys were checked closely and both held: Q22 keys oculist, which is the older word for an eye specialist and is still the standard exam answer, and Q5 keys the phrase 'about to happen' for imminent, which is a meaning not a single word. Keys sat at A3 B14 C6 D2 with a longest run of 3 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 7 of 25: Omnipotence, Omniscience, Mitigation, Apiary, Rural area, Aquarium and Ophthalmology. The idioms in this file have no article at all and four of them only carry a Wiktionary pointer."
+ },
+ "blind_full": {
+  "seed": 386,
+  "answered": 25,
+  "correct": 25
+ }
+}

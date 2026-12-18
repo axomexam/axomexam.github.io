@@ -1,0 +1,139 @@
+{
+ "batch": 367,
+ "file": "data/mock-test/computer/ms-office/set-4.json",
+ "subject": "MS Office (Set 4)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "single_source": 0,
+  "no_source_found": 7,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 25,
+  "language_fixes": 16,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No wrong key. The one structural defect was a rule-A stem: Q17 asked which function 'counts the number of numeric cells' with COUNT as the answer, so it now asks which function 'returns how many cells hold numbers'. Eighteen answers carry a Wikipedia quote, the best ratio in this sub-bank: Control key rows for Ctrl+O, Ctrl+W and Ctrl+K; Function key for F1 as Help and F5 as a reload key; Microsoft Office XP for the 24-item clipboard; Microsoft Office 2007 for the Quick Access Toolbar in the title bar; PowerPoint for .potx and .ppsx; Microsoft Word for AutoCorrect and for the Microsoft attribution; PowerPoint animation for the definition of a transition; Template (word processing); Spell checker and Grammar checker; Mail merge; Ribbon; Spreadsheet for SUM; and Alt-Tab. Seven answers rest on product facts no article carries: Print Layout view, Format Painter, Ctrl+Space, Ctrl+Alt+M, Tell Me, COUNT and the Notes pane. Each was searched with the full-text API and recorded as no_wikipedia_article. Sixteen questions had Assamese options in pure ASCII. One explanation needed softening: the Tell Me note first claimed it was added in Office 2016, which no page supports, and now describes what the box does instead."
+ },
+ "defects": [
+  {
+   "q": 17,
+   "type": "structural",
+   "detail": "rule A: answer COUNT printed in the stem as 'counts'"
+  },
+  {
+   "q": 0,
+   "type": "no_source_found",
+   "detail": "Print Layout view - no article"
+  },
+  {
+   "q": 1,
+   "type": "no_source_found",
+   "detail": "Format Painter - no article"
+  },
+  {
+   "q": 2,
+   "type": "no_source_found",
+   "detail": "Ctrl+Space - no row in the Control key table"
+  },
+  {
+   "q": 4,
+   "type": "no_source_found",
+   "detail": "Ctrl+Alt+M - no article"
+  },
+  {
+   "q": 16,
+   "type": "no_source_found",
+   "detail": "Tell Me - no article"
+  },
+  {
+   "q": 17,
+   "type": "no_source_found",
+   "detail": "COUNT - no article"
+  },
+  {
+   "q": 21,
+   "type": "no_source_found",
+   "detail": "Notes pane - no article"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": [
+   16
+  ]
+ },
+ "structural": {
+  "stem_reworded": [
+   17
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   2,
+   4,
+   5,
+   7,
+   10,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   23,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 367,
+  "picked": [
+   0,
+   1,
+   15,
+   16,
+   22
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 13,
+  "verbatim_quotes": 18,
+  "no_wikipedia_article": 7
+ },
+ "artifacts": [
+  "audit/verified-ms-office-set-4.json",
+  "audit/ledger-ms-office-set-4.json",
+  "audit/report-batch-367.md"
+ ]
+}

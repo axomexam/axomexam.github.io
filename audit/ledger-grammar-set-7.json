@@ -1,0 +1,161 @@
+{
+ "batch": 380,
+ "file": "data/mock-test/english/grammar/set-7.json",
+ "subject": "English Grammar (Set 7)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 2,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 7,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "total_corrections": 3,
+  "explanation_rewrites": 25,
+  "language_fixes": 20,
+  "rebalanced": 25,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys correct. Three real defects. Q3 was byte-identical to set-5 Q19, and that set-5 item was itself created in batch 378 as the replacement for its own crisis duplicate - so the replacement was never scanned against the rest of the bank. That is the lesson: a new item must be checked against every file, not only against the file it is replacing. Q3 first became datum/data, which the whole-bank scan then showed to be set-8 Q2, so it became a past participle item instead (the file already had one plural, leaf); English verbs gives write/wrote/written verbatim. Q21 asked '___ I open the window?', where should, must and need are all grammatical, so the item had no single answer; it now asks which modal expresses permission, and the answer May still does not appear in the stem. Q24 repeated set-4 Q23's double-comparative frame with the same adjective, so it moved to hotter/hotter than with a different pair of places. Five Assamese stems were full translations with the blank filled in (Q6, Q7, Q8, Q12, Q13) and Q8 printed নিজৰ বাবে, the answer himself. Keys sat at A7 B5 C9 D4 with a longest run of 3 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 18 of 25, the best in the bank: Collective noun settles pride for lions, English modal auxiliary verbs settles May for permission, Tag question gives the exact negative-statement-positive-tag pattern, Pluperfect gives had arrived before another past action, Uses of English verb forms gives the present perfect continuous definition, and the Degrees of comparison table gives both far/farther/farthest and many/more/most. Seven have no article: the superlative rule for the, data as the plural of datum, ability, afraid of, on time, neither...nor agreement and than."
+ },
+ "defects": [
+  {
+   "q": 3,
+   "type": "duplicate_fact",
+   "detail": "byte-identical to set-5 Q19, which batch 378 created"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "should/must/need all grammatical; item had no single answer"
+  },
+  {
+   "q": 24,
+   "type": "duplicate_fact",
+   "detail": "same double-comparative frame and adjective as set-4 Q23"
+  },
+  {
+   "q": 1,
+   "type": "no_source_found",
+   "detail": "the + superlative not stated"
+  },
+  {
+   "q": 4,
+   "type": "no_source_found",
+   "detail": "ability - no article"
+  },
+  {
+   "q": 12,
+   "type": "no_source_found",
+   "detail": "afraid of - collocation"
+  },
+  {
+   "q": 13,
+   "type": "no_source_found",
+   "detail": "on time - collocation"
+  },
+  {
+   "q": 15,
+   "type": "no_source_found",
+   "detail": "neither...nor agreement - no article"
+  },
+  {
+   "q": 24,
+   "type": "no_source_found",
+   "detail": "than - no article"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   21
+  ],
+  "option_text": [
+   3,
+   24
+  ]
+ },
+ "language": {
+  "count": 20,
+  "as_stem_blank_added": [
+   6,
+   7,
+   8,
+   12,
+   13
+  ],
+  "q": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=5 C=9 D=4, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII, blank in every gapped stem",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 380,
+  "picked": "all 25",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "distractor_audit": "Q21 was the only item with more than one grammatical answer; Q10 was checked because 'further' is also a comparative of far, and the stem's '(distance)' qualifier is what makes farther the only right answer",
+  "replacement_rule": "Q3 is the second time a replacement item created a fresh duplicate; any new option text must be run through the whole-bank scan before the batch is closed",
+  "as_semantics": "read all 25 Assamese stems and option sets; five blanks restored, no other errors"
+ },
+ "sources": {
+  "articles": 15,
+  "verbatim_quotes": 19,
+  "no_wikipedia_article": 6
+ },
+ "artifacts": [
+  "audit/verified-grammar-set-7.json",
+  "audit/ledger-grammar-set-7.json",
+  "audit/report-batch-380.md"
+ ]
+}

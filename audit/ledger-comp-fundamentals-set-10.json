@@ -1,0 +1,171 @@
+{
+ "batch": 354,
+ "file": "data/mock-test/computer/comp-fundamentals/set-10.json",
+ "subject": "Computer Fundamentals (Set 10)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 3,
+  "total_corrections": 3,
+  "explanation_rewrites": 25,
+  "language_fixes": 12,
+  "rebalanced": 17,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Q11 is the one wrong answer in this file: 'The full form of WiFi is?' keyed Wireless Fidelity, but the Wi-Fi page says the name 'has no expanded meaning' and only that some early Alliance material used the phrase wireless fidelity. The stem now asks for that phrase, so the keyed option is true as worded; the option text is untouched. Q0 and Q1 repeated the batch 353 defects - 'smallest unit of data' and the kilobyte/kibibyte split - and both stems moved onto their pages. Twelve questions had every option in English on the Assamese side. All 25 explanations were rewritten because they repeated the answer in one short sentence."
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "unsourced_claim",
+   "detail": "'smallest unit of data' - the Bit page says 'most basic unit of information'"
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "'1 KB = 1024 bytes' with 1000 bytes among the options; 1024 belongs to the kibibyte"
+  },
+  {
+   "q": 11,
+   "type": "wrong_key",
+   "detail": "'The full form of WiFi' keyed Wireless Fidelity, but the Wi-Fi page says the name has no expanded meaning"
+  },
+  {
+   "q": 2,
+   "type": "language",
+   "detail": "RAM untranslated"
+  },
+  {
+   "q": 5,
+   "type": "language",
+   "detail": "CMOS, RAM, ROM untranslated"
+  },
+  {
+   "q": 15,
+   "type": "language",
+   "detail": "all four options untranslated"
+  },
+  {
+   "q": 16,
+   "type": "language",
+   "detail": "all four key names untranslated"
+  },
+  {
+   "q": 17,
+   "type": "language",
+   "detail": "all four key names untranslated"
+  },
+  {
+   "q": 18,
+   "type": "language",
+   "detail": "all four key names untranslated"
+  },
+  {
+   "q": 19,
+   "type": "language",
+   "detail": "all four product names untranslated"
+  },
+  {
+   "q": 20,
+   "type": "language",
+   "detail": "all four product names untranslated"
+  },
+  {
+   "q": 21,
+   "type": "language",
+   "detail": "all four product names untranslated"
+  },
+  {
+   "q": 22,
+   "type": "language",
+   "detail": "all four options untranslated"
+  },
+  {
+   "q": 23,
+   "type": "language",
+   "detail": "all four options untranslated"
+  },
+  {
+   "q": 24,
+   "type": "language",
+   "detail": "all four options untranslated"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   11
+  ],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   0,
+   1,
+   11
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   2,
+   5,
+   15,
+   16,
+   17,
+   18,
+   19,
+   20,
+   21,
+   22,
+   23,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=7 D=5, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 354,
+  "picked": [
+   2,
+   3,
+   6,
+   21,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 24,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-10.json",
+  "audit/ledger-comp-fundamentals-set-10.json",
+  "audit/report-batch-354.md"
+ ]
+}

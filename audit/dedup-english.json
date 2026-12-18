@@ -1,0 +1,376 @@
+{
+ "pass": "english cross-file dedup (two waves: 28 fact-key items, then 8 one-word items)",
+ "date": "2026-12-17",
+ "method": "fact key per item (synonym/antonym target word, idiom, spelling answer, form base, degree, collective noun, plural base) over every file in data/mock-test/english/**, then one replacement per duplicate copy with a fresh item of the same type; a second wave added a one-word branch (the answer word is the fact, leading quote stripped) because aviary, illegible, polyglot and optimist were invisible to the first scan",
+ "scan_scope": "the whole english bank in one run; per-folder scans had hidden all of these",
+ "groups_found": 31,
+ "items_replaced": 36,
+ "keeper_rule": "the copy that is already audited and verified stays; if both are unaudited, the file that comes first in batch order stays",
+ "collision_check": "each new item's fact key was checked against every other item in the bank before writing; 0 collisions",
+ "answer_position": "every replacement keeps the old answer index, so no file's A/B/C/D spread moved",
+ "replaced": [
+  {
+   "file": "vocabulary/set-5.json",
+   "q": 20,
+   "kind": "synonym",
+   "was_stem": "Choose the synonym of 'brave'",
+   "was_answer": "courageous",
+   "kept_in": "grammar/set-4 Q16",
+   "now_stem": "Choose the synonym of 'weary'",
+   "now_answer": "tired"
+  },
+  {
+   "file": "vocabulary/set-6.json",
+   "q": 1,
+   "kind": "synonym",
+   "was_stem": "Choose the synonym of 'brave'",
+   "was_answer": "courageous",
+   "kept_in": "grammar/set-4 Q16",
+   "now_stem": "Choose the synonym of 'cordial'",
+   "now_answer": "friendly"
+  },
+  {
+   "file": "vocabulary/set-7.json",
+   "q": 0,
+   "kind": "synonym",
+   "was_stem": "Choose the synonym of 'candid'",
+   "was_answer": "frank",
+   "kept_in": "vocabulary/set-2 Q0",
+   "now_stem": "Choose the synonym of 'audacious'",
+   "now_answer": "bold"
+  },
+  {
+   "file": "vocabulary/set-8.json",
+   "q": 0,
+   "kind": "synonym",
+   "was_stem": "Choose the synonym of 'lucid'",
+   "was_answer": "clear",
+   "kept_in": "vocabulary/set-2 Q20",
+   "now_stem": "Choose the synonym of 'pragmatic'",
+   "now_answer": "practical"
+  },
+  {
+   "file": "vocabulary/set-10.json",
+   "q": 0,
+   "kind": "synonym",
+   "was_stem": "Choose the synonym of 'obstinate'",
+   "was_answer": "stubborn",
+   "kept_in": "vocabulary/set-3 Q15",
+   "now_stem": "Choose the synonym of 'lament'",
+   "now_answer": "mourn"
+  },
+  {
+   "file": "vocabulary/set-5.json",
+   "q": 11,
+   "kind": "antonym",
+   "was_stem": "Choose the antonym of 'ancient'",
+   "was_answer": "modern",
+   "kept_in": "grammar/set-4 Q17",
+   "now_stem": "Choose the antonym of 'courage'",
+   "now_answer": "cowardice"
+  },
+  {
+   "file": "vocabulary/set-6.json",
+   "q": 2,
+   "kind": "antonym",
+   "was_stem": "Choose the antonym of 'ancient'",
+   "was_answer": "modern",
+   "kept_in": "grammar/set-4 Q17",
+   "now_stem": "Choose the antonym of 'obedient'",
+   "now_answer": "defiant"
+  },
+  {
+   "file": "vocabulary/set-9.json",
+   "q": 3,
+   "kind": "antonym",
+   "was_stem": "Choose the antonym of 'expand'",
+   "was_answer": "contract",
+   "kept_in": "vocabulary/set-2 Q16",
+   "now_stem": "Choose the antonym of 'synthetic'",
+   "now_answer": "natural"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 21,
+   "kind": "antonym",
+   "was_stem": "Choose the antonym of 'generous'",
+   "was_answer": "stingy",
+   "kept_in": "grammar/set-5 Q9",
+   "now_stem": "Choose the antonym of 'harsh'",
+   "now_answer": "gentle"
+  },
+  {
+   "file": "vocabulary/set-10.json",
+   "q": 2,
+   "kind": "antonym",
+   "was_stem": "Choose the antonym of 'generous'",
+   "was_answer": "selfish",
+   "kept_in": "grammar/set-5 Q9",
+   "now_stem": "Choose the antonym of 'polite'",
+   "now_answer": "rude"
+  },
+  {
+   "file": "vocabulary/set-8.json",
+   "q": 3,
+   "kind": "antonym",
+   "was_stem": "Choose the antonym of 'rigid'",
+   "was_answer": "flexible",
+   "kept_in": "vocabulary/set-4 Q9",
+   "now_stem": "Choose the antonym of 'noisy'",
+   "now_answer": "silent"
+  },
+  {
+   "file": "vocabulary/set-8.json",
+   "q": 2,
+   "kind": "antonym",
+   "was_stem": "Choose the antonym of 'scarce'",
+   "was_answer": "abundant",
+   "kept_in": "vocabulary/set-4 Q1",
+   "now_stem": "Choose the antonym of 'sour'",
+   "now_answer": "sweet"
+  },
+  {
+   "file": "vocabulary/set-6.json",
+   "q": 3,
+   "kind": "antonym",
+   "was_stem": "Choose the antonym of 'transparent'",
+   "was_answer": "opaque",
+   "kept_in": "vocabulary/set-4 Q11",
+   "now_stem": "Choose the antonym of 'wide'",
+   "now_answer": "narrow"
+  },
+  {
+   "file": "vocabulary/set-6.json",
+   "q": 15,
+   "kind": "noun form",
+   "was_stem": "The noun form of 'decide' is:",
+   "was_answer": "decision",
+   "kept_in": "grammar/set-4 Q21",
+   "now_stem": "The noun form of 'believe' is:",
+   "now_answer": "belief"
+  },
+  {
+   "file": "vocabulary/set-9.json",
+   "q": 23,
+   "kind": "adjective form",
+   "was_stem": "The adjective form of 'success' is:",
+   "was_answer": "successful",
+   "kept_in": "grammar/set-4 Q20",
+   "now_stem": "The adjective form of 'power' is:",
+   "now_answer": "powerful"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 4,
+   "kind": "spelling",
+   "was_stem": "Choose the correctly spelt word:",
+   "was_answer": "occurrence",
+   "kept_in": "grammar/set-5 Q11",
+   "now_stem": "Choose the correctly spelt word:",
+   "now_answer": "harass"
+  },
+  {
+   "file": "vocabulary/set-7.json",
+   "q": 8,
+   "kind": "spelling",
+   "was_stem": "Choose the correctly spelt word:",
+   "was_answer": "occurrence",
+   "kept_in": "grammar/set-5 Q11",
+   "now_stem": "Choose the correctly spelt word:",
+   "now_answer": "vacuum"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 8,
+   "kind": "idiom",
+   "was_stem": "'To break the ice' means:",
+   "was_answer": "To start a conversation",
+   "kept_in": "grammar/set-4 Q14",
+   "now_stem": "The idiom 'to have a narrow escape' means:",
+   "now_answer": "To escape by a very small margin"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 13,
+   "kind": "idiom",
+   "was_stem": "'To bury the hatchet' means:",
+   "was_answer": "To end a quarrel",
+   "kept_in": "grammar/set-5 Q15",
+   "now_stem": "The idiom 'to be in two minds' means:",
+   "now_answer": "To be unable to decide"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 3,
+   "kind": "idiom",
+   "was_stem": "'To kick the bucket' means:",
+   "was_answer": "To die",
+   "kept_in": "grammar/set-4 Q12",
+   "now_stem": "The idiom 'to play second fiddle' means:",
+   "now_answer": "To take a less important role"
+  },
+  {
+   "file": "vocabulary/set-3.json",
+   "q": 3,
+   "kind": "idiom",
+   "was_stem": "'To hit the nail on the head' means:",
+   "was_answer": "To do the right thing exactly",
+   "kept_in": "grammar/set-5 Q14",
+   "now_stem": "The idiom 'to be all ears' means:",
+   "now_answer": "To listen very attentively"
+  },
+  {
+   "file": "vocabulary/set-7.json",
+   "q": 6,
+   "kind": "idiom",
+   "was_stem": "The idiom 'to hit the nail on the head' means:",
+   "was_answer": "To do or say exactly the right thing",
+   "kept_in": "grammar/set-5 Q14",
+   "now_stem": "The idiom 'to pull someone's leg' means:",
+   "now_answer": "To tease someone playfully"
+  },
+  {
+   "file": "vocabulary/set-6.json",
+   "q": 6,
+   "kind": "idiom",
+   "was_stem": "The idiom 'a bolt from the blue' means:",
+   "was_answer": "A sudden shock",
+   "kept_in": "vocabulary/set-2 Q18",
+   "now_stem": "The idiom 'to be at loggerheads' means:",
+   "now_answer": "To be in strong disagreement"
+  },
+  {
+   "file": "vocabulary/set-9.json",
+   "q": 7,
+   "kind": "idiom",
+   "was_stem": "The idiom 'to add fuel to the fire' means:",
+   "was_answer": "To make a situation worse",
+   "kept_in": "vocabulary/set-3 Q13",
+   "now_stem": "The idiom 'to have cold feet' means:",
+   "now_answer": "To lose courage at the last moment"
+  },
+  {
+   "file": "vocabulary/set-7.json",
+   "q": 10,
+   "kind": "phrasal verb",
+   "was_stem": "The phrasal verb 'to call off' means:",
+   "was_answer": "To cancel",
+   "kept_in": "vocabulary/set-2 Q19",
+   "now_stem": "The phrasal verb 'to look into' means:",
+   "now_answer": "To investigate"
+  },
+  {
+   "file": "vocabulary/set-6.json",
+   "q": 10,
+   "kind": "phrasal verb",
+   "was_stem": "The phrasal verb 'to give up' means:",
+   "was_answer": "To stop doing something",
+   "kept_in": "vocabulary/set-2 Q9",
+   "now_stem": "The phrasal verb 'to bear with' means:",
+   "now_answer": "To tolerate patiently"
+  },
+  {
+   "file": "vocabulary/set-10.json",
+   "q": 6,
+   "kind": "idiom",
+   "was_stem": "The idiom 'to cry over spilt milk' means:",
+   "was_answer": "To regret something that cannot be changed",
+   "kept_in": "vocabulary/set-3 Q18",
+   "now_stem": "The idiom 'to wash dirty linen in public' means:",
+   "now_answer": "To discuss private matters openly"
+  },
+  {
+   "file": "vocabulary/set-8.json",
+   "q": 7,
+   "kind": "idiom",
+   "was_stem": "The idiom 'to turn a deaf ear' means:",
+   "was_answer": "To ignore",
+   "kept_in": "vocabulary/set-3 Q8",
+   "now_stem": "The idiom 'to take to heart' means:",
+   "now_answer": "To be deeply affected by something"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 2,
+   "kind": "one-word",
+   "was_stem": "A place where birds are kept is an:",
+   "was_answer": "Aviary",
+   "kept_in": "grammar/set-4 Q8",
+   "now_stem": "A place where ancient objects are kept is a:",
+   "now_answer": "Museum"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 7,
+   "kind": "one-word",
+   "was_stem": "Handwriting that cannot be read is:",
+   "was_answer": "Illegible",
+   "kept_in": "grammar/set-4 Q10",
+   "now_stem": "A person who studies birds is called an:",
+   "now_answer": "Ornithologist"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 12,
+   "kind": "one-word",
+   "was_stem": "A person who speaks many languages is a:",
+   "was_answer": "Polyglot",
+   "kept_in": "grammar/set-5 Q12",
+   "now_stem": "A doctor who treats children is called a:",
+   "now_answer": "Paediatrician"
+  },
+  {
+   "file": "vocabulary/set-2.json",
+   "q": 17,
+   "kind": "one-word",
+   "was_stem": "One who looks at the bright side of things is an:",
+   "was_answer": "Optimist",
+   "kept_in": "grammar/set-5 Q13",
+   "now_stem": "A person who hates women is called a:",
+   "now_answer": "Misogynist"
+  },
+  {
+   "file": "vocabulary/set-9.json",
+   "q": 5,
+   "kind": "one-word",
+   "was_stem": "A place where bees are kept is an:",
+   "was_answer": "Apiary",
+   "kept_in": "vocabulary/set-3 Q12",
+   "now_stem": "A story of a person's life written by someone else is a:",
+   "now_answer": "Biography"
+  },
+  {
+   "file": "vocabulary/set-7.json",
+   "q": 4,
+   "kind": "one-word",
+   "was_stem": "One who studies the stars and planets is:",
+   "was_answer": "Astronomer",
+   "kept_in": "vocabulary/set-4 Q2",
+   "now_stem": "A person who repairs electrical equipment is called an:",
+   "now_answer": "Electrician"
+  },
+  {
+   "file": "vocabulary/set-7.json",
+   "q": 5,
+   "kind": "one-word",
+   "was_stem": "A speech delivered without any preparation is called:",
+   "was_answer": "Extempore",
+   "kept_in": "vocabulary/set-5 Q17",
+   "now_stem": "A speech made by a person to himself when alone is a:",
+   "now_answer": "Soliloquy"
+  },
+  {
+   "file": "vocabulary/set-9.json",
+   "q": 4,
+   "kind": "one-word",
+   "was_stem": "One who eats too much is a:",
+   "was_answer": "Glutton",
+   "kept_in": "vocabulary/set-4 Q17",
+   "now_stem": "A person who loves money and hates spending it is a:",
+   "now_answer": "Miser"
+  }
+ ],
+ "verified": "all 28 new items pass: 4 options, no duplicate option text, EN explanation >= 105 chars, AS >= 100 chars, answer named in both explanations, AS gloss on every option, ASCII digits, answer not printed in the stem",
+ "gate_state": "the eight touched files still fail audit_file --check, but on their pre-existing items only; none of the 28 replacements is flagged",
+ "left_for_batches": "vocabulary/set-2..10 are audited in batches 385-393 and their ledgers should record these replacements as already done"
+}

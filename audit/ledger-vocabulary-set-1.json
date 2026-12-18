@@ -1,0 +1,218 @@
+{
+ "batch": 384,
+ "file": "data/mock-test/english/vocabulary/set-1.json",
+ "subject": "English Vocabulary (Set 1)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 9,
+  "defects_total": 9,
+  "single_source": 0,
+  "no_source_found": 17,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 9,
+  "explanation_rewrites": 25,
+  "language_fixes": 25,
+  "rebalanced": 25,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "The keys were all correct, but nine of the twenty-five questions were the same questions as grammar/set-4 and grammar/set-5. Q2, Q3, Q4, Q7, Q8, Q12, Q13 and Q14 matched grammar/set-4 Q6, Q11, Q18, Q7, Q13, Q9, Q15 and Q19, and Q24 matched grammar/set-5 Q10 - same stems, same keys, and for the spelling items the same options. The answer-text scan found all nine at once, which shows the scan had never been run across the two sub-folders: every earlier batch scanned only inside its own folder. All nine are replaced with fresh items of the same type (three one-word substitutions, three idioms, three spelling items), each checked against the whole english bank before being written. Every explanation in this file was a tautology of the answer and had to be written from scratch, and every option gloss for the spelling items just repeated the English word. Keys sat at A1 B14 C5 D5 with a longest run of 5 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 8 of 25: Humility for modest, Arsenal, Diligence, Pedestrian, Pessimism for the optimistic/pessimistic pair, Democracy, Prudence and Philanthropy. The idioms and the spelling items have no article at all, and Wikipedia carries only a Wiktionary pointer for three of them."
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q6"
+  },
+  {
+   "q": 3,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q11"
+  },
+  {
+   "q": 4,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q18"
+  },
+  {
+   "q": 7,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q7"
+  },
+  {
+   "q": 8,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q13"
+  },
+  {
+   "q": 12,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q9"
+  },
+  {
+   "q": 13,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q15"
+  },
+  {
+   "q": 14,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-4 Q19"
+  },
+  {
+   "q": 24,
+   "type": "duplicate_fact",
+   "detail": "= grammar/set-5 Q10"
+  },
+  {
+   "q": 1,
+   "type": "no_source_found",
+   "detail": "arrive/depart"
+  },
+  {
+   "q": 3,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 4,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  },
+  {
+   "q": 6,
+   "type": "no_source_found",
+   "detail": "abundant/scarce"
+  },
+  {
+   "q": 8,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 9,
+   "type": "no_source_found",
+   "detail": "phrasal verb"
+  },
+  {
+   "q": 10,
+   "type": "no_source_found",
+   "detail": "enormous"
+  },
+  {
+   "q": 11,
+   "type": "no_source_found",
+   "detail": "conceal/reveal"
+  },
+  {
+   "q": 12,
+   "type": "no_source_found",
+   "detail": "incorrigible"
+  },
+  {
+   "q": 13,
+   "type": "no_source_found",
+   "detail": "Wiktionary pointer only"
+  },
+  {
+   "q": 14,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  },
+  {
+   "q": 15,
+   "type": "no_source_found",
+   "detail": "genuine"
+  },
+  {
+   "q": 18,
+   "type": "no_source_found",
+   "detail": "burn the midnight oil"
+  },
+  {
+   "q": 19,
+   "type": "no_source_found",
+   "detail": "phrasal verb"
+  },
+  {
+   "q": 21,
+   "type": "no_source_found",
+   "detail": "Victory gives no antonym gloss"
+  },
+  {
+   "q": 23,
+   "type": "no_source_found",
+   "detail": "smell a rat"
+  },
+  {
+   "q": 24,
+   "type": "no_source_found",
+   "detail": "no article on spelling"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "duplicate_replacements": [
+   2,
+   3,
+   4,
+   7,
+   8,
+   12,
+   13,
+   14,
+   24
+  ]
+ },
+ "language": {
+  "count": 25,
+  "note": "every explanation was a one-line tautology; every spelling gloss repeated the English word"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=1 B=14 C=5 D=5, longest run 5",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 384,
+  "picked": "all 25",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "scan_scope": "the duplicate scan had only ever been run inside one sub-folder. Running it over the whole english bank at once found nine collisions in a single file, all of them invisible to the per-folder runs",
+  "same_type_replacement": "each replaced item keeps its original type (one-word substitution, idiom, spelling), so the file's balance of question types is unchanged",
+  "scope_flag": "grammar/set-4 Q6-Q19 is itself a vocabulary block, so the overlap was removed on the vocabulary side only; re-scoping grammar/set-4 would mean editing an already-audited file and is left to the owner",
+  "as_semantics": "read all 25 Assamese stems and option sets; all explanations rewritten, no wrong gloss found"
+ },
+ "sources": {
+  "articles": 8,
+  "verbatim_quotes": 8,
+  "no_wikipedia_article": 17
+ },
+ "artifacts": [
+  "audit/verified-vocabulary-set-1.json",
+  "audit/ledger-vocabulary-set-1.json",
+  "audit/report-batch-384.md"
+ ]
+}

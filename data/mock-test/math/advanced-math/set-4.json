@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Distance = √((3−0)² + (4−0)²) = √(9 + 16) = √25 = 5.",
-        "as": "দূৰত্ব = √((3−0)² + (4−0)²) = √(9 + 16) = √25 = 5।"
+        "en": "Using the distance formula, √(3² + 4²) = √25 = 5; 7 is the sum 3 + 4 and 12 the product, so neither of them is a distance.",
+        "as": "দূৰত্ব সূত্ৰৰ পৰা √(3² + 4²) = √25 = 5; 7 হৈছে 3 + 4 ৰ যোগফল আৰু 12 গুণফল, সেয়ে দুয়োটা দূৰত্ব নহয় বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -39,26 +39,26 @@
       },
       "options": [
         {
-          "en": "(4, 6)",
-          "as": "(4, 6)"
+          "en": "(2, 4)",
+          "as": "(2, 4)"
         },
         {
           "en": "(8, 12)",
           "as": "(8, 12)"
         },
         {
-          "en": "(2, 4)",
-          "as": "(2, 4)"
+          "en": "(4, 6)",
+          "as": "(4, 6)"
         },
         {
           "en": "(3, 5)",
           "as": "(3, 5)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Midpoint = ((2+6)/2, (4+8)/2) = (4, 6).",
-        "as": "মধ্যবিন্দু = ((2+6)/2, (4+8)/2) = (4, 6)।"
+        "en": "The midpoint formula averages the coordinates: ((2+6)/2, (4+8)/2) = (4, 6), while (8, 12) only adds them without averaging.",
+        "as": "মধ্যবিন্দু সূত্ৰই স্থানাংকৰ মাধ্য লয়: ((2+6)/2, (4+8)/2) = (4, 6); আনহাতে (8, 12) মাধ্য নলৈ কেৱল যোগ কৰে।"
       }
     },
     {
@@ -76,18 +76,18 @@
           "as": "3"
         },
         {
-          "en": "2",
-          "as": "2"
-        },
-        {
           "en": "4",
           "as": "4"
+        },
+        {
+          "en": "2",
+          "as": "2"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Slope = (6 − 2)/(3 − 1) = 4/2 = 2.",
-        "as": "ঢাল = (6 − 2)/(3 − 1) = 4/2 = 2।"
+        "en": "Slope = change in y / change in x = (6 - 2)/(3 - 1) = 4/2 = 2, while 4 is only the rise and 1 is the run.",
+        "as": "ঢাল = y ৰ পৰিৱৰ্তন / x ৰ পৰিৱৰ্তন = (6 - 2)/(3 - 1) = 4/2 = 2; আনহাতে 4 কেৱল উত্থান আৰু 1 অনুভূমিক পৰিৱৰ্তন।"
       }
     },
     {
@@ -97,26 +97,26 @@
       },
       "options": [
         {
+          "en": "y = 0",
+          "as": "y = 0 (x-অক্ষ)"
+        },
+        {
           "en": "x = 0",
           "as": "x = 0"
         },
         {
-          "en": "y = 0",
-          "as": "y = 0"
-        },
-        {
           "en": "x = y",
-          "as": "x = y"
+          "as": "x = y (সমান ৰেখা)"
         },
         {
           "en": "x + y = 0",
           "as": "x + y = 0"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The equation of the x-axis is y = 0.",
-        "as": "x-অক্ষৰ সমীকৰণ y = 0।"
+        "en": "Every point of the x-axis has y = 0, so its equation is y = 0, while x = 0 is the y-axis and x = y a diagonal line.",
+        "as": "x-অক্ষৰ প্ৰতিটো বিন্দুত y = 0, সেয়ে সমীকৰণ y = 0; আনহাতে x = 0 হৈছে y-অক্ষ আৰু x = y এডাল কৰ্ণ ৰেখাহে।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Distance = √(3² + 4²) = √(9 + 16) = 5.",
-        "as": "দূৰত্ব = √(3² + 4²) = √(9 + 16) = 5।"
+        "en": "The distance from the origin is √(x² + y²) = √(9 + 16) = 5, while 3 and 4 are only the two separate coordinates.",
+        "as": "মূলবিন্দুৰ পৰা দূৰত্ব √(x² + y²) = √(9 + 16) = 5; আনহাতে 3 আৰু 4 কেৱল স্থানাংক দুটা, 7 হ'লে যোগফলহে।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "A line parallel to the x-axis is horizontal, so its slope is 0.",
-        "as": "x-অক্ষৰ সমান্তৰাল ৰেখা অনুভূমিক, গতিকে ইয়াৰ ঢাল 0।"
+        "en": "A line parallel to the x-axis is horizontal, so its slope is 0, while an undefined slope belongs to a vertical line.",
+        "as": "x-অক্ষৰ সমান্তৰাল ৰেখা অনুভূমিক, সেয়ে ইয়াৰ ঢাল 0 হয়; আনহাতে অনিৰ্ধাৰিত ঢাল উলম্ব ৰেখাৰহে হয়। সেয়ে 1 বা ∞ দুয়োটা অশুদ্ধ বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Centroid = ((0+6+0)/3, (0+0+6)/3) = (2, 2).",
-        "as": "ভৰকেন্দ্ৰ = ((0+6+0)/3, (0+0+6)/3) = (2, 2)।"
+        "en": "The centroid averages the three vertices: ((0+6+0)/3, (0+0+6)/3) = (2, 2), while (3, 3) is the midpoint of the hypotenuse.",
+        "as": "ভৰকেন্দ্ৰই তিনিওটা শীৰ্ষৰ মাধ্য লয়: ((0+6+0)/3, (0+0+6)/3) = (2, 2); (3, 3) অতিভুজৰ মধ্যবিন্দু আৰু (0, 0) এটা শীৰ্ষ।"
       }
     },
     {
@@ -221,18 +221,18 @@
           "as": "20"
         },
         {
-          "en": "15",
-          "as": "15"
-        },
-        {
           "en": "18",
           "as": "18"
+        },
+        {
+          "en": "15",
+          "as": "15"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Mean = (5 + 10 + 15 + 20 + 25)/5 = 75/5 = 15.",
-        "as": "মাধ্য = (5 + 10 + 15 + 20 + 25)/5 = 75/5 = 15।"
+        "en": "Mean = sum / count = (5 + 10 + 15 + 20 + 25)/5 = 75/5 = 15, and 12 would be too low since four of the five values reach 10.",
+        "as": "মাধ্য = যোগফল / সংখ্যা = (5 + 10 + 15 + 20 + 25)/5 = 75/5 = 15; তথ্যত 10 বা তাতোধিক চাৰিটা মান থকাত 12 অতি কম।"
       }
     },
     {
@@ -260,8 +260,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The data in order is 3, 5, 7, 9, 11; the middle value (median) is 7.",
-        "as": "সজোৱা তথ্য 3, 5, 7, 9, 11; মধ্যম মান 7।"
+        "en": "Arranged in order 3, 5, 7, 9, 11 the middle value is 7, while 5 and 9 are the values on either side of it.",
+        "as": "3, 5, 7, 9, 11 ক্ৰমত সজালে মধ্যম মান 7 হয়; আনহাতে 5 আৰু 9 তাৰ দুয়োফালে থকা মান, মধ্যম নহয়। মধ্যম সদায় সজোৱা তালিকাৰ মাজৰ মানহে হয়।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "3 occurs most frequently (three times), so the mode is 3.",
-        "as": "3 সৰ্বাধিকবাৰ (তিনিবাৰ) থাকে, গতিকে বহুলক 3।"
+        "en": "3 appears three times, more often than any other value, so it is the mode, while 2, 4, 5 and 6 appear only once each.",
+        "as": "3 তিনিবাৰ আহে, আন যিকোনো মানতকৈ বেছি, সেয়ে ই বহুলক হয়; আনহাতে 2, 4, 5 আৰু 6 কেৱল এবাৰকৈ আহে। বহুলক হ'বলৈ এটা মান অন্ততঃ দুবাৰ আহিব লাগে।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Range = maximum − minimum = 25 − 7 = 18.",
-        "as": "পৰিসৰ = সৰ্বোচ্চ − সৰ্বনিম্ন = 25 − 7 = 18।"
+        "en": "Range = maximum - minimum = 25 - 7 = 18, while 25 and 7 are the two ends themselves and not the spread between them.",
+        "as": "পৰিসৰ = সৰ্বোচ্চ - সৰ্বনিম্ন = 25 - 7 = 18; আনহাতে 25 আৰু 7 নিজেই দুই মূৰ, তাৰ মাজৰ বিস্তাৰ নহয়। সেয়ে পৰিসৰ 18 হয় বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -337,18 +337,18 @@
           "as": "25"
         },
         {
-          "en": "100",
-          "as": "100"
-        },
-        {
           "en": "20",
           "as": "20"
+        },
+        {
+          "en": "100",
+          "as": "100"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Sum = mean × number of observations = 20 × 5 = 100.",
-        "as": "সমষ্টি = মাধ্য × নিৰীক্ষণ সংখ্যা = 20 × 5 = 100।"
+        "en": "Sum = mean × count = 20 × 5 = 100, while 4 would come from dividing the mean by the count instead of multiplying.",
+        "as": "সমষ্টি = মাধ্য × সংখ্যা = 20 × 5 = 100; আনহাতে 4 আহে মাধ্যক সংখ্যাৰে হৰণ কৰিলে, গতিকে 4 কেতিয়াও নহয়।"
       }
     },
     {
@@ -358,8 +358,8 @@
       },
       "options": [
         {
-          "en": "0",
-          "as": "0"
+          "en": "1/2",
+          "as": "1/2"
         },
         {
           "en": "1",
@@ -370,14 +370,14 @@
           "as": "1/4"
         },
         {
-          "en": "1/2",
-          "as": "1/2"
+          "en": "0",
+          "as": "0"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "A fair coin has two equally likely outcomes, so P(head) = 1/2.",
-        "as": "সুষম মুদ্ৰাৰ দুটা সমসম্ভাৱ্য ফল থাকে, গতিকে P(হেড) = 1/2।"
+        "en": "A fair coin has two equally likely outcomes, head and tail, so P(head) = 1/2, while 1/4 would need two coins.",
+        "as": "সুষম মুদ্ৰাৰ হেড আৰু টেল দুটা সমসম্ভাৱ্য ফল, সেয়ে P(হেড) = 1/2; আনহাতে 1/4 হ'বলৈ দুটা মুদ্ৰা লাগে। সেয়ে সম্ভাৱিতা 1/2 হয় বুলি বুজিব পাৰি।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Even numbers on a die are 2, 4, 6 (3 out of 6), so probability = 3/6 = 1/2.",
-        "as": "পাশাত যুগ্ম সংখ্যা 2, 4, 6 (6 ৰ ভিতৰত 3), গতিকে সম্ভাৱিতা = 3/6 = 1/2।"
+        "en": "The even faces are 2, 4 and 6, three of the six faces, so the probability is 3/6 = 1/2, while 1/3 belongs to the multiples of 3.",
+        "as": "যুগ্ম ফল 2, 4 আৰু 6, অৰ্থাৎ ছয়টাৰ তিনিটা, সেয়ে সম্ভাৱিতা 3/6 = 1/2; আনহাতে 1/3 হৈছে 3 ৰ গুণিতকৰ। সেয়ে সম্ভাৱিতা 1/2 হয় বুলি বুজিব পাৰি।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "There are 4 kings in 52 cards, so probability = 4/52 = 1/13.",
-        "as": "52 টা কাৰ্ডত 4 টা ৰজা থাকে, গতিকে সম্ভাৱিতা = 4/52 = 1/13।"
+        "en": "There are 4 kings among 52 cards, so P(king) = 4/52 = 1/13, while 1/4 would be the chance among the kings alone.",
+        "as": "52 খন কাৰ্ডত 4 টা ৰজা আছে, সেয়ে P(ৰজা) = 4/52 = 1/13; আনহাতে 1/52 এ কেৱল এটা নিৰ্দিষ্ট কাৰ্ডৰ সম্ভাৱিতা।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The probability of an impossible event is 0.",
-        "as": "অসম্ভৱ ঘটনাৰ সম্ভাৱিতা 0।"
+        "en": "An impossible event cannot happen, so no outcome favours it and its probability is 0, never a negative number.",
+        "as": "অসম্ভৱ ঘটনা ঘটিৱ নোৱাৰে, সেয়ে কোনো ফলই ইয়াৰ পক্ষত নহয় আৰু সম্ভাৱিতা 0 হয়, কেতিয়াও ঋণাত্মক নহয়।"
       }
     },
     {
@@ -492,8 +492,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The probability of a sure event is 1.",
-        "as": "নিশ্চিত ঘটনাৰ সম্ভাৱিতা 1।"
+        "en": "A sure event happens in every trial, so all outcomes favour it and its probability is 1, the largest value possible.",
+        "as": "নিশ্চিত ঘটনা প্ৰতিটো পৰীক্ষাত ঘটিৱে, সেয়ে সকলো ফলই ইয়াৰ পক্ষত আৰু সম্ভাৱিতা 1, যি সৰ্বোচ্চ মানহে। সেয়ে ইয়াৰ মান 1 হয় বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Sample space = {HH, HT, TH, TT}; P(two heads) = 1/4.",
-        "as": "নমুনা ক্ষেত্ৰ = {HH, HT, TH, TT}; P(দুটা হেড) = 1/4।"
+        "en": "The four equally likely outcomes are HH, HT, TH and TT, so P(two heads) = 1/4, while 1/2 is the chance of one head.",
+        "as": "চাৰিটা সমসম্ভাৱ্য ফল HH, HT, TH আৰু TT, সেয়ে P(দুটা হেড) = 1/4; আনহাতে 1/2 এটা হেড পোৱাৰ সম্ভাৱিতা।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The section formula gives the coordinates of the point dividing a line segment internally in a given ratio.",
-        "as": "বিভাজন সূত্ৰই এডাল ৰেখাখণ্ডক দিয়া অনুপাতত অন্তঃভাৱে বিভক্ত কৰা বিন্দুৰ স্থানাংক দিয়ে।"
+        "en": "The section formula gives the coordinates of the point dividing a segment internally in a given ratio, not its slope or its area.",
+        "as": "বিভাজন সূত্ৰই দিয়া অনুপাতত অন্তঃভাৱে বিভক্ত বিন্দুৰ স্থানাংক দিয়ে, ঢাল বা ক্ষেত্ৰফল নহয় বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -570,7 +570,7 @@
         },
         {
           "en": "y = 2x − 3",
-          "as": "y = 2x − 3"
+          "as": "y = 2x - 3 (ঋণাত্মক ছেদ)"
         },
         {
           "en": "x = 2y + 3",
@@ -579,8 +579,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Using y = mx + c with slope m = 2 and y-intercept c = 3 gives y = 2x + 3.",
-        "as": "y = mx + c সূত্ৰত ঢাল m = 2 আৰু y-ছেদ c = 3 বহুৱাই y = 2x + 3 পোৱা যায়।"
+        "en": "In y = mx + c the coefficient of x is the slope and c is the y-intercept, so m = 2 and c = 3 give y = 2x + 3.",
+        "as": "y = mx + c ত x ৰ গুণাংক ঢাল আৰু c হৈছে y-ছেদ, সেয়ে m = 2 আৰু c = 3 লৈ y = 2x + 3 পোৱা যায়। সেয়ে সমীকৰণটো y = 2x + 3 হয় বুলি বুজিব পাৰি।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Sum = 5x + 20 = 12 × 5 = 60, so 5x = 40 and x = 8.",
-        "as": "সমষ্টি = 5x + 20 = 12 × 5 = 60, গতিকে 5x = 40 আৰু x = 8।"
+        "en": "The five terms add to 5x + 20, and a mean of 12 over 5 terms needs a sum of 60, so 5x = 40 and x = 8.",
+        "as": "পাঁচোটা পদৰ যোগফল 5x + 20, আৰু 5 টা পদৰ মাধ্য 12 হ'লে যোগফল 60 লাগে, সেয়ে 5x = 40 আৰু x = 8 হয়। সেয়ে x = 8 হয় বুলি মনত ৰাখিব।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Total balls = 3 + 5 = 8; P(red) = 3/8.",
-        "as": "মুঠ বল = 3 + 5 = 8; P(ৰঙা) = 3/8।"
+        "en": "There are 3 + 5 = 8 balls and 3 of them are red, so P(red) = 3/8, while 3/5 leaves the blue balls out of the total.",
+        "as": "মুঠ 3 + 5 = 8 টা বল, তাৰ 3 টা ৰঙা, সেয়ে P(ৰঙা) = 3/8; আনহাতে 3/5 ত মুঠত নীলা বলবোৰ ধৰা নহয়। সেয়ে P(ৰঙা) = 3/8 হয় বুলি বুজিব পাৰি।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The points (1, 1), (2, 2), (3, 3) all lie on the line y = x, so they are collinear.",
-        "as": "(1, 1), (2, 2), (3, 3) বিন্দুবোৰ y = x ৰেখাত অৱস্থিত, গতিকে ইহঁত সমৰেখ।"
+        "en": "All three points satisfy y = x, so they lie on one straight line, and a triangle needs at least one point off that line.",
+        "as": "তিনিওটা বিন্দুৱে y = x সন্তুষ্ট কৰে, সেয়ে সিহঁত একে সৰলৰেখাত আছে; ত্ৰিভুজৰ বাবে ৰেখাৰ বাহিৰৰ বিন্দু লাগে।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "P(not A) = 1 − P(A) = 1 − 0.4 = 0.6.",
-        "as": "P(A নহয়) = 1 − P(A) = 1 − 0.4 = 0.6।"
+        "en": "The events A and not A fill the sample space, so P(not A) = 1 - 0.4 = 0.6, while 1.4 is larger than 1 and impossible.",
+        "as": "A আৰু A নহয় দুয়োটা মিলি নমুনা ক্ষেত্ৰ পূৰণ কৰে, সেয়ে P(A নহয়) = 1 - 0.4 = 0.6; আনহাতে 1.4 এ 1 অতিক্ৰম কৰে।"
       }
     },
     {
@@ -714,18 +714,18 @@
           "as": "7"
         },
         {
-          "en": "6",
-          "as": "6"
-        },
-        {
           "en": "24",
           "as": "24"
+        },
+        {
+          "en": "6",
+          "as": "6"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Area = ½ × base × height = ½ × 4 × 3 = 6 square units.",
-        "as": "কালি = ½ × ভূমি × উচ্চতা = ½ × 4 × 3 = 6 বৰ্গ একক।"
+        "en": "The legs 4 and 3 are the base and height of a right triangle, so area = ½ × 4 × 3 = 6, while 12 is base × height without the half.",
+        "as": "4 আৰু 3 হৈছে সমকোণী ত্ৰিভুজৰ ভূমি আৰু উচ্চতা, সেয়ে কালি = ½ × 4 × 3 = 6; আনহাতে 12 ত আধা কৰা নহয়। সেয়ে কালি 6 বৰ্গ একক হয় বুলি মনত ৰাখিব।"
       }
     }
   ]

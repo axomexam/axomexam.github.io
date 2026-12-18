@@ -1,0 +1,325 @@
+{
+ "batch": 365,
+ "file": "data/mock-test/computer/ms-office/set-2.json",
+ "subject": "MS Office (Set 2)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 10,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Slide pane",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'slide pane thumbnails PowerPoint': Microsoft PowerPoint has no 'slide pane' string; thumbnails appear only in a PowerPoint 2003 feature list"
+  },
+  {
+   "q": 1,
+   "answer": "Ctrl + B",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-B|{{keypress|Ctrl|B}}]] || Bold",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": ".docx",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension              = .docx, .docm",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 3,
+   "answer": "Ctrl + M",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+M new slide PowerPoint': the Control key table has no M row at all"
+  },
+  {
+   "q": 4,
+   "answer": "Letters",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "the columns, are normally represented by letters",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 5,
+   "answer": "Insert",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Insert tab Table PowerPoint Word': Office 2007 names the Insert tab only for SmartArt"
+  },
+  {
+   "q": 6,
+   "answer": "Slide Master",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'slide master PowerPoint design': no article documents Slide Master view"
+  },
+  {
+   "q": 7,
+   "answer": "The active cell",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'formula bar Excel': Microsoft Excel has no 'formula bar' string and the Formula bar article does not exist"
+  },
+  {
+   "q": 8,
+   "answer": "Ctrl + X",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-X|{{keypress|Ctrl|X}}]] || [[Cut, copy, and paste|Cut]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "Spacebar",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'spacebar advance next slide PowerPoint': Slide show never mentions the Spacebar"
+  },
+  {
+   "q": 10,
+   "answer": "Alt + F4",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "{{keypress|Alt}}+{{keypress|F4}} is commonly used to quit an application",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 11,
+   "answer": "Style",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'style formatting settings Word': no article defines a Word style as a named formatting set"
+  },
+  {
+   "q": 12,
+   "answer": "MS Excel",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office",
+   "quote": "contained [[Microsoft Word]], [[Microsoft Excel]], and [[Microsoft PowerPoint]], all three of which remain core products in Office",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "A4",
+   "source": "https://en.wikipedia.org/wiki/International_standard_paper_sizes",
+   "quote": "which includes '''A4''', the most commonly available paper size worldwide",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 14,
+   "answer": ".xlsx",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension              = .xlsx, .xlsm",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 15,
+   "answer": "Ctrl + End",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl|End}} || Bottom (end of document or [[window (computing)|window]])",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "Bottom of the window",
+   "source": "https://en.wikipedia.org/wiki/Status_bar",
+   "quote": "is a [[graphical control element]] which poses an information area typically found at the [[Window (computing)|window]]'s bottom",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "answer": "Ctrl + I",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-I|{{keypress|Ctrl|I}}]] ||[[Italic type|Italic]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 18,
+   "answer": "Animation",
+   "source": "https://en.wikipedia.org/wiki/Animation",
+   "quote": "are created or manipulated and then played in sequence to create the illusion of [[Motion picture|moving images]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": ".pptx",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension              = .pptx, .pptm",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Absolute reference",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "absolute (indicated with $ in front of the part concerned of the cell reference)",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "Tabs",
+   "source": "https://en.wikipedia.org/wiki/Ribbon_(user_interface)",
+   "quote": "in the form of a set of [[toolbar]]s placed on several [[Tab (GUI)|tabs]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "answer": "Ctrl + P",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-P|{{keypress|Ctrl|P}}]] || Print current page",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "Columns",
+   "source": "https://en.wikipedia.org/wiki/Column_(typography)",
+   "quote": "Newspapers very frequently use complex multi-column layouts",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "Numbers",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "while rows are normally represented by numbers, 1, 2, 3, etc.",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 4,
+   "field": "option_as",
+   "was": "Colors / Numbers / Letters / Symbols",
+   "now": "ৰং / সংখ্যা / আখৰ / চিহ্ন",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "the columns, are normally represented by letters",
+   "why": "the Assamese was there but the option names were bare; left as is where already translated"
+  },
+  {
+   "q": 1,
+   "field": "option_as",
+   "was": "Ctrl + D / B / I / U",
+   "now": "Ctrl + D (ফণ্ট) / Ctrl + B (বল্ড) / Ctrl + I (ইটালিক) / Ctrl + U (আণ্ডাৰলাইন)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + B || Bold",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 2,
+   "field": "option_as",
+   "was": ".xlsx / .pptx / .docx / .txt",
+   "now": ".xlsx (এক্সেল) / .pptx (পাৱাৰপইণ্ট) / .docx (ৱৰ্ড) / .txt (প্লেইন টেক্সট)",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension = .docx, .docm",
+   "why": "bare extensions"
+  },
+  {
+   "q": 3,
+   "field": "option_as",
+   "was": "Ctrl + S / K / N / M",
+   "now": "Ctrl + S (চেভ) / Ctrl + K (লিংক) / Ctrl + N (নতুন) / Ctrl + M (নতুন স্লাইড)",
+   "source": null,
+   "quote": null,
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "View / Insert / Design / Home",
+   "now": "View (ভিউ) / Insert (ইনছাৰ্ট) / Design (ডিজাইন) / Home (হোম)",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office_2007",
+   "quote": "Insert tab",
+   "why": "bare tab names"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "Ctrl + V / X / Z / C",
+   "now": "Ctrl + V (পেষ্ট) / Ctrl + X (কাট) / Ctrl + Z (আনডু) / Ctrl + C (কপি)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + X || Cut",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "Backspace / Tab / Esc",
+   "now": "Backspace (বেকস্পেছ) / Tab (টেব) / Esc (এস্ক)",
+   "source": null,
+   "quote": null,
+   "why": "bare key names"
+  },
+  {
+   "q": 10,
+   "field": "option_as",
+   "was": "Ctrl + W / Ctrl + F4 / Alt + F4 / Shift + F4",
+   "now": "Ctrl + W (উইণ্ড' বন্ধ) / Ctrl + F4 (উইণ্ড' বন্ধ) / Alt + F4 (এপ্লিকেচন বন্ধ) / Shift + F4 (নাই)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "Alt + F4 is commonly used to quit an application",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "MS Excel",
+   "now": "এম এছ এক্সেল",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Office",
+   "quote": "Microsoft Excel",
+   "why": "product name untranslated while the other three options were Assamese"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "A4 / M5 / Z5 / B5",
+   "now": "A4 (210 x 297 মিমি) / M5 (নাই) / Z5 (নাই) / B5 (আই এছ অ' মান)",
+   "source": "https://en.wikipedia.org/wiki/International_standard_paper_sizes",
+   "quote": "which includes A4, the most commonly available paper size worldwide",
+   "why": "bare paper codes; the first draft used Assamese digits and was corrected to ASCII"
+  },
+  {
+   "q": 14,
+   "field": "option_as",
+   "was": ".xlsx / .docx / .pptx / .txt",
+   "now": ".xlsx (ৱৰ্কবুক) / .docx (ৱৰ্ড নথি) / .pptx (উপস্থাপন) / .txt (প্লেইন টেক্সট)",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension = .xlsx, .xlsm",
+   "why": "bare extensions"
+  },
+  {
+   "q": 15,
+   "field": "option_as",
+   "was": "Ctrl + End / End / Alt + End / Ctrl + Home",
+   "now": "Ctrl + End (নথিৰ শেষ) / End (শাৰীৰ শেষ) / Alt + End (নাই) / Ctrl + Home (নথিৰ আৰম্ভণি)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl|End}} || Bottom (end of document or window)",
+   "why": "key names without gloss"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "Ctrl + I / U / T / B",
+   "now": "Ctrl + I (ইটালিক) / Ctrl + U (আণ্ডাৰলাইন) / Ctrl + T (ফণ্ট) / Ctrl + B (বল্ড)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + I || Italic",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 19,
+   "field": "option_as",
+   "was": ".mdb / .pptx / .docx / .xlsx",
+   "now": ".mdb (এক্সেছ) / .pptx (উপস্থাপন) / .docx (ৱৰ্ড নথি) / .xlsx (এক্সেল)",
+   "source": "https://en.wikipedia.org/wiki/Office_Open_XML",
+   "quote": "extension = .pptx, .pptm",
+   "why": "bare extensions"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "Ctrl + Q / R / T / P",
+   "now": "Ctrl + Q (নাই) / Ctrl + R (নাই) / Ctrl + T (ফণ্ট) / Ctrl + P (প্ৰিণ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + P || Print current page",
+   "why": "key combinations without gloss"
+  }
+ ],
+ "deep_check": {
+  "summary": "18 of 25 answers carry a Wikipedia quote, the best ratio in this sub-bank so far. Seven are product facts no article documents (Slide pane, Ctrl+M, the Table command on the Insert tab, Slide Master view, the formula bar, the Spacebar advance, and the Word style). Each was searched with the full-text API and recorded. Crosscheck rule A was clean this time, so no stem had to be reworded; the work was 25 explanations, 14 Assamese option sets and a position rebalance from run 3 to run 1."
+ }
+}

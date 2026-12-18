@@ -11,15 +11,15 @@
       "options": [
         {
           "en": "SRAM",
-          "as": "SRAM"
+          "as": "SRAM (ষ্টেটিক ৰেন্ডম এক্সেছ মেমেৰী)"
         },
         {
           "en": "DRAM",
-          "as": "DRAM"
+          "as": "DRAM (ডাইনামিক ৰেন্ডম এক্সেছ মেমেৰী)"
         },
         {
           "en": "ROM",
-          "as": "ROM"
+          "as": "ROM (ৰিড অনলি মেমেৰী)"
         },
         {
           "en": "Hard disk",
@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Cache memory is usually built with SRAM because it is faster than DRAM.",
-        "as": "কেশ্ব স্মৃতি সাধাৰণতে SRAM ৰে তৈয়াৰ কৰা হয়, কাৰণ ই DRAM তকৈ দ্ৰুত।"
+        "en": "Cache memory is typically implemented with static random-access memory (SRAM), which needs several transistors per bit.",
+        "as": "কেশ্ব স্মৃতি সাধাৰণতে ষ্টেটিক ৰেন্ডম এক্সেছ মেমেৰী (SRAM) ৰে তৈয়াৰ কৰা হয়, য'ত প্ৰতিটো বিটৰ বাবে কেইবাটাও ট্ৰান্সিষ্টৰ লাগে।"
       }
     },
     {
@@ -40,11 +40,11 @@
       "options": [
         {
           "en": "RAM",
-          "as": "RAM"
+          "as": "RAM (ৰেন্ডম এক্সেছ মেমেৰী)"
         },
         {
           "en": "ROM",
-          "as": "ROM"
+          "as": "ROM (ৰিড অনলি মেমেৰী)"
         },
         {
           "en": "Cache",
@@ -57,8 +57,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "ROM stores the BIOS and firmware, which are needed when the computer starts.",
-        "as": "ROM য়ে BIOS আৰু ফাৰ্মৱেৰ সংৰক্ষণ কৰে, যি কম্পিউটাৰ আৰম্ভ হ'বলৈ প্ৰয়োজন।"
+        "en": "ROM stores firmware such as the BIOS, which is needed to initialize the hardware when the computer starts.",
+        "as": "ROM এ BIOS ৰ দৰে ফাৰ্মৱেৰ ৰাখে, যি কম্পিউটাৰ আৰম্ভ হ'লে হাৰ্ডৱেৰ আৰম্ভ কৰিবলৈ প্ৰয়োজন হয়, আৰু সেয়ে ই অপৰিৱৰ্তনশীল।"
       }
     },
     {
@@ -69,7 +69,7 @@
       "options": [
         {
           "en": "RAM",
-          "as": "RAM"
+          "as": "RAM (ৰেন্ডম এক্সেছ মেমেৰী)"
         },
         {
           "en": "Cache",
@@ -77,7 +77,7 @@
         },
         {
           "en": "DVD",
-          "as": "DVD"
+          "as": "DVD (ডিভিডি)"
         },
         {
           "en": "Register",
@@ -86,37 +86,37 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A DVD is secondary storage used to store data permanently for later use.",
-        "as": "DVD গৌণ সংৰক্ষণ, যি তথ্য পিছত ব্যৱহাৰৰ বাবে স্থায়ীভাৱে ৰাখে।"
+        "en": "A DVD is secondary storage: the storage page lists optical disc drives among secondary storage devices.",
+        "as": "DVD গৌণ সংৰক্ষণ; সংৰক্ষণ পৃষ্ঠাই অপ্টিকেল ডিস্ক ড্ৰাইভক গৌণ বা টাৰ্ছিয়ৰি সংৰক্ষণৰ উদাহৰণ হিচাপে দিয়ে।"
       }
     },
     {
       "q": {
-        "en": "1 MB is equal to?",
-        "as": "1 MB কিমানৰ সমান?"
+        "en": "In binary terms, 1 MB is equal to?",
+        "as": "বাইনেৰী হিচাপত, 1 MB কিমানৰ সমান?"
       },
       "options": [
         {
           "en": "1000 KB",
-          "as": "1000 KB"
-        },
-        {
-          "en": "1024 KB",
-          "as": "1024 KB"
-        },
-        {
-          "en": "512 KB",
-          "as": "512 KB"
+          "as": "1000 KB (কিলোবাইট)"
         },
         {
           "en": "2048 KB",
-          "as": "2048 KB"
+          "as": "2048 KB (কিলোবাইট)"
+        },
+        {
+          "en": "512 KB",
+          "as": "512 KB (কিলোবাইট)"
+        },
+        {
+          "en": "1024 KB",
+          "as": "1024 KB (কিলোবাইট)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "1 MB (megabyte) is equal to 1024 KB (kilobytes).",
-        "as": "1 MB (মেগাবাইট) = 1024 KB (কিলোবাইট)।"
+        "en": "In binary usage a megabyte stands for 1024 squared bytes, which is 1024 kilobytes, each of 1024 bytes.",
+        "as": "বাইনেৰী ব্যৱহাৰত মেগাবাইট 1024 ৰ বৰ্গ বাইট, অৰ্থাৎ 1024 KB, য'ত প্ৰতিটো KB 1024 বাইটৰ সমান ধৰা হয়।"
       }
     },
     {
@@ -126,8 +126,8 @@
       },
       "options": [
         {
-          "en": "American National Standard Code",
-          "as": "আমেৰিকান নেশ্যনেল ষ্টেণ্ডাৰ্ড কোড"
+          "en": "American Standard Code for Information Interchange",
+          "as": "আমেৰিকান ষ্টেণ্ডাৰ্ড কোড ফৰ ইনফৰ্মেশ্যন ইন্টাৰচেঞ্জ"
         },
         {
           "en": "American Standard Code for Information Exchange",
@@ -138,14 +138,14 @@
           "as": "আমেৰিকান চিষ্টেম কোড ফৰ ইনফৰ্মেশ্যন ইন্টাৰচেঞ্জ"
         },
         {
-          "en": "American Standard Code for Information Interchange",
-          "as": "আমেৰিকান ষ্টেণ্ডাৰ্ড কোড ফৰ ইনফৰ্মেশ্যন ইন্টাৰচেঞ্জ"
+          "en": "American National Standard Code",
+          "as": "আমেৰিকান নেশ্যনেল ষ্টেণ্ডাৰ্ড কোড"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "ASCII stands for American Standard Code for Information Interchange, a character encoding standard.",
-        "as": "ASCII ৰ সম্পূৰ্ণ ৰূপ American Standard Code for Information Interchange; ই আখৰ এনকোডিংৰ মান।"
+        "en": "ASCII stands for American Standard Code for Information Interchange, a character encoding standard for text.",
+        "as": "ASCII অৰ্থাৎ American Standard Code for Information Interchange, পাঠ দেখুৱাবলৈ ব্যৱহৃত এটা আখৰ ক'ডিং মানক।"
       }
     },
     {
@@ -155,12 +155,12 @@
       },
       "options": [
         {
-          "en": "4 bits",
-          "as": "4 বিট"
-        },
-        {
           "en": "8 bits",
           "as": "8 বিট"
+        },
+        {
+          "en": "4 bits",
+          "as": "4 বিট"
         },
         {
           "en": "2 bits",
@@ -171,16 +171,16 @@
           "as": "16 বিট"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A nibble contains 4 bits, while a byte contains 8 bits.",
-        "as": "এটা নিবলত 4 বিট থাকে, আনহাতে এটা বাইটত 8 বিট থাকে।"
+        "en": "A nibble is a unit of information consisting of four bits, while a byte consists of eight bits in total.",
+        "as": "নিবল চাৰি বিটৰে গঠিত তথ্যৰ একক, আনহাতে এটা বাইট আঠ বিটৰে গঠিত, সেয়ে নিবল এটা বাইটৰ আধা।"
       }
     },
     {
       "q": {
-        "en": "Which device is used to print large drawings and maps?",
-        "as": "ডাঙৰ অংকন আৰু মানচিত্ৰ ছপাবলৈ কোন সঁজুলি ব্যৱহাৰ হয়?"
+        "en": "Which device is used to produce large drawings?",
+        "as": "ডাঙৰ নক্সা তৈয়াৰ কৰিবলৈ কোন সঁজুলি ব্যৱহাৰ হয়?"
       },
       "options": [
         {
@@ -188,22 +188,22 @@
           "as": "প্ৰিণ্টাৰ"
         },
         {
-          "en": "Plotter",
-          "as": "প্লটাৰ"
-        },
-        {
           "en": "Monitor",
           "as": "মনিটৰ"
+        },
+        {
+          "en": "Plotter",
+          "as": "প্লটাৰ"
         },
         {
           "en": "Speaker",
           "as": "স্পীকাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "A plotter is an output device used to print large drawings, maps and designs.",
-        "as": "প্লটাৰ এটা আউটপুট সঁজুলি, যি ডাঙৰ অংকন, মানচিত্ৰ আৰু ডিজাইন ছপাবলৈ ব্যৱহাৰ হয়।"
+        "en": "A plotter is a machine that produces vector graphics drawings, and it kept a niche for very large drawings.",
+        "as": "প্লটাৰ এটা যন্ত্ৰ যি ভেক্টৰ গ্ৰাফিক্স নক্সা তৈয়াৰ কৰে, আৰু ডাঙৰ নক্সাৰ বাবে ইয়াৰ বিশেষ স্থান আছিল।"
       }
     },
     {
@@ -221,18 +221,18 @@
           "as": "কীব’ৰ্ড"
         },
         {
-          "en": "Scanner",
-          "as": "স্কেনাৰ"
-        },
-        {
           "en": "Joystick",
           "as": "জয়ষ্টিক"
+        },
+        {
+          "en": "Scanner",
+          "as": "স্কেনাৰ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "A scanner converts printed documents and images into digital form.",
-        "as": "স্কেনাৰে ছপা নথিপত্ৰ আৰু ছবি ডিজিটেল ৰূপলৈ ৰূপান্তৰ কৰে।"
+        "en": "An image scanner optically scans printed text, images or handwriting and converts it into a digital image.",
+        "as": "ইমেজ স্কেনাৰে ছপা পাঠ, ছবি বা হস্তলিপি অ'প্টিকেলভাৱে স্কেন কৰি ডিজিটেল ছবিলৈ ৰূপান্তৰ কৰে, যি কম্পিউটাৰত ৰখা যায়।"
       }
     },
     {
@@ -242,8 +242,8 @@
       },
       "options": [
         {
-          "en": "Monitor",
-          "as": "মনিটৰ"
+          "en": "Pen drive",
+          "as": "পেন ড্ৰাইভ"
         },
         {
           "en": "Keyboard",
@@ -254,14 +254,14 @@
           "as": "প্ৰিণ্টাৰ"
         },
         {
-          "en": "Pen drive",
-          "as": "পেন ড্ৰাইভ"
+          "en": "Monitor",
+          "as": "মনিটৰ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "A pen drive is a portable storage device used to store and transfer data.",
-        "as": "পেন ড্ৰাইভ এটা বহনযোগ্য সংৰক্ষণ সঁজুলি, যি তথ্য সংৰক্ষণ আৰু স্থানান্তৰ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "A pen drive, or USB flash drive, is a data storage device that includes flash memory with a USB interface.",
+        "as": "পেন ড্ৰাইভ বা USB ফ্লেশ ড্ৰাইভ এটা তথ্য সংৰক্ষণ সঁজুলি, য'ত USB ইণ্টাৰফেচৰ সৈতে ফ্লেশ মেমেৰী থাকে আৰু তথ্য লৈ ফুৰিব পাৰি।"
       }
     },
     {
@@ -271,32 +271,32 @@
       },
       "options": [
         {
-          "en": "Python",
-          "as": "Python"
+          "en": "MS Word",
+          "as": "এম এছ ৱৰ্ড"
         },
         {
-          "en": "MS Word",
-          "as": "MS Word"
+          "en": "Python",
+          "as": "পাইথন"
         },
         {
           "en": "Windows",
-          "as": "Windows"
+          "as": "Windows (উইণ্ড'জ)"
         },
         {
           "en": "Google Chrome",
-          "as": "Google Chrome"
+          "as": "গুগল ক্ৰোম"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Python is a high-level programming language used to write computer programs.",
-        "as": "Python এটা উচ্চস্তৰীয় প্ৰগ্ৰামিং ভাষা, যি কম্পিউটাৰ প্ৰগ্ৰাম লিখিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Python is a high-level, general-purpose programming language that emphasises code readability and simplicity.",
+        "as": "পাইথন এটা উচ্চস্তৰৰ, সাধাৰণ উদ্দেশ্যৰ প্ৰগ্ৰামিং ভাষা, যি ক'ড পঢ়িবলৈ সহজ হোৱা আৰু সৰলতাত গুৰুত্ব দিয়ে।"
       }
     },
     {
       "q": {
-        "en": "Which translator converts a program line by line?",
-        "as": "কোন অনুবাদকে প্ৰগ্ৰাম শাৰী শাৰীকৈ ৰূপান্তৰ কৰে?"
+        "en": "Which translator executes source code without compiling it first?",
+        "as": "কোন অনুবাদকে ছ'ৰ্ছ ক'ড ক'ম্পাইল নকৰাকৈয়ে চলায়?"
       },
       "options": [
         {
@@ -304,28 +304,28 @@
           "as": "ক’ম্পাইলাৰ"
         },
         {
-          "en": "Interpreter",
-          "as": "ইণ্টাৰপ্ৰেটাৰ"
-        },
-        {
           "en": "Assembler",
           "as": "এচেম্বলাৰ"
+        },
+        {
+          "en": "Interpreter",
+          "as": "ইণ্টাৰপ্ৰেটাৰ"
         },
         {
           "en": "Linker",
           "as": "লিংকাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "An interpreter translates and executes a program one line at a time.",
-        "as": "ইণ্টাৰপ্ৰেটাৰে প্ৰগ্ৰাম এটা এটা শাৰীকৈ অনুবাদ আৰু সম্পাদন কৰে।"
+        "en": "An interpreter is software that executes source code directly, without first compiling it to machine code.",
+        "as": "ইণ্টাৰপ্ৰিটাৰ এনে ছফ্টৱেৰ যি ছ'ৰ্ছ ক'ড মেচিন ক'ডলৈ ক'ম্পাইল নকৰাকৈয়ে পোনপটীয়াকৈ চলাই দিয়ে।"
       }
     },
     {
       "q": {
-        "en": "Which translator converts the whole program at once?",
-        "as": "কোন অনুবাদকে সম্পূৰ্ণ প্ৰগ্ৰাম একেলগে ৰূপান্তৰ কৰে?"
+        "en": "Which translator converts source code into machine code to create an executable program?",
+        "as": "কোন অনুবাদকে ছ'ৰ্ছ ক'ড মেচিন ক'ডলৈ ৰূপান্তৰ কৰি চলাব পৰা প্ৰগ্ৰাম তৈয়াৰ কৰে?"
       },
       "options": [
         {
@@ -337,18 +337,18 @@
           "as": "এচেম্বলাৰ"
         },
         {
-          "en": "Compiler",
-          "as": "ক’ম্পাইলাৰ"
-        },
-        {
           "en": "Loader",
           "as": "লোডাৰ"
+        },
+        {
+          "en": "Compiler",
+          "as": "ক’ম্পাইলাৰ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "A compiler translates the entire program into machine code at once.",
-        "as": "ক’ম্পাইলাৰে সম্পূৰ্ণ প্ৰগ্ৰাম একেলগে মেচিন কোডলৈ ৰূপান্তৰ কৰে।"
+        "en": "A compiler translates source code from a high-level language into machine code to create an executable program.",
+        "as": "ক'ম্পাইলাৰে উচ্চস্তৰ ভাষাৰ ছ'ৰ্ছ ক'ড মেচিন ক'ডলৈ অনুবাদ কৰি চলাব পৰা এটা এক্সিকিউটেবল প্ৰগ্ৰাম তৈয়াৰ কৰে।"
       }
     },
     {
@@ -358,8 +358,8 @@
       },
       "options": [
         {
-          "en": "HyperText Machine Language",
-          "as": "হাইপাৰটেক্সট মেচিন লেংগুৱেজ"
+          "en": "HyperText Markup Language",
+          "as": "হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ"
         },
         {
           "en": "Hyperlink Text Markup Language",
@@ -370,14 +370,14 @@
           "as": "হাই টেক্সট মাৰ্কআপ লেংগুৱেজ"
         },
         {
-          "en": "HyperText Markup Language",
-          "as": "হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ"
+          "en": "HyperText Machine Language",
+          "as": "হাইপাৰটেক্সট মেচিন লেংগুৱেজ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "HTML stands for HyperText Markup Language, used to create web pages.",
-        "as": "HTML ৰ সম্পূৰ্ণ ৰূপ HyperText Markup Language, যি ৱেবপৃষ্ঠা তৈয়াৰ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Hypertext Markup Language (HTML) is the standard markup language for documents designed to be displayed in a web browser.",
+        "as": "HTML অৰ্থাৎ হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ, ৱেব ব্ৰাউজাৰত দেখুৱাবলৈ তৈয়াৰী নথিৰ বাবে ব্যৱহৃত মানক মাৰ্কআপ ভাষা।"
       }
     },
     {
@@ -387,12 +387,12 @@
       },
       "options": [
         {
-          "en": "File Transfer Protocol",
-          "as": "ফাইল ট্ৰান্সফাৰ প্ৰট’কল"
-        },
-        {
           "en": "File Transmission Protocol",
           "as": "ফাইল ট্ৰান্সমিছন প্ৰট’কল"
+        },
+        {
+          "en": "File Transfer Protocol",
+          "as": "ফাইল ট্ৰান্সফাৰ প্ৰট’কল"
         },
         {
           "en": "Fast Transfer Protocol",
@@ -403,10 +403,10 @@
           "as": "ফাইল টেক্সট প্ৰট’কল"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "FTP stands for File Transfer Protocol, used to transfer files between computers over a network.",
-        "as": "FTP ৰ সম্পূৰ্ণ ৰূপ File Transfer Protocol, যি নেটৱৰ্কত কম্পিউটাৰৰ মাজত ফাইল স্থানান্তৰ কৰে।"
+        "en": "FTP, the File Transfer Protocol, is a standard protocol used to transfer computer files from a server to a client.",
+        "as": "FTP অৰ্থাৎ ফাইল ট্ৰান্সফাৰ প্ৰট'কল, ছাৰ্ভাৰৰ পৰা ক্লায়েন্টলৈ কম্পিউটাৰ ফাইল স্থানান্তৰৰ মানক প্ৰট'কল।"
       }
     },
     {
@@ -420,22 +420,22 @@
           "as": "ছিম্পল মেইল ট্ৰান্সফাৰ প্ৰগ্ৰাম"
         },
         {
-          "en": "Simple Mail Transfer Protocol",
-          "as": "ছিম্পল মেইল ট্ৰান্সফাৰ প্ৰট’কল"
-        },
-        {
           "en": "Secure Mail Transfer Protocol",
           "as": "ছিকিউৰ মেইল ট্ৰান্সফাৰ প্ৰট’কল"
+        },
+        {
+          "en": "Simple Mail Transfer Protocol",
+          "as": "ছিম্পল মেইল ট্ৰান্সফাৰ প্ৰট’কল"
         },
         {
           "en": "Simple Message Transfer Protocol",
           "as": "ছিম্পল মেছেজ ট্ৰান্সফাৰ প্ৰট’কল"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "SMTP stands for Simple Mail Transfer Protocol, used for sending e-mail.",
-        "as": "SMTP ৰ সম্পূৰ্ণ ৰূপ Simple Mail Transfer Protocol, যি ই-মেইল পঠিয়াবলৈ ব্যৱহাৰ হয়।"
+        "en": "SMTP, the Simple Mail Transfer Protocol, is the Internet standard protocol that email clients use to send messages.",
+        "as": "SMTP অৰ্থাৎ ছিম্পল মেইল ট্ৰান্সফাৰ প্ৰট'কল, ইমেইল ক্লায়েন্টে বাৰ্তা পঠোৱাৰ বাবে ব্যৱহাৰ কৰা মানক প্ৰট'কল।"
       }
     },
     {
@@ -453,18 +453,18 @@
           "as": "ইণ্টাৰনেট মেছেজ এক্সেছ প্ৰগ্ৰাম"
         },
         {
-          "en": "Internet Message Access Protocol",
-          "as": "ইণ্টাৰনেট মেছেজ এক্সেছ প্ৰট’কল"
-        },
-        {
           "en": "Internal Mail Access Protocol",
           "as": "ইণ্টাৰনেল মেইল এক্সেছ প্ৰট’কল"
+        },
+        {
+          "en": "Internet Message Access Protocol",
+          "as": "ইণ্টাৰনেট মেছেজ এক্সেছ প্ৰট’কল"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "IMAP stands for Internet Message Access Protocol, used to retrieve e-mail from a mail server.",
-        "as": "IMAP ৰ সম্পূৰ্ণ ৰূপ Internet Message Access Protocol, যি মেইল চাৰ্ভাৰৰ পৰা ই-মেইল আনিবলৈ ব্যৱহাৰ হয়।"
+        "en": "IMAP, the Internet Message Access Protocol, is used by email clients to retrieve messages from a mail server.",
+        "as": "IMAP অৰ্থাৎ ইন্টাৰনেট মেছেজ এক্সেছ প্ৰট'কল, ইমেইল ক্লায়েন্টে মেইল ছাৰ্ভাৰৰ পৰা বাৰ্তা আনিবলৈ ব্যৱহাৰ কৰে।"
       }
     },
     {
@@ -474,26 +474,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "en": "Ctrl + X",
+          "as": "Ctrl + X (কাট)"
         },
         {
           "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "as": "Ctrl + V (পেষ্ট)"
         },
         {
           "en": "Ctrl + Z",
-          "as": "Ctrl + Z"
+          "as": "Ctrl + Z (আনডু)"
         },
         {
-          "en": "Ctrl + X",
-          "as": "Ctrl + X"
+          "en": "Ctrl + C",
+          "as": "Ctrl + C (কপি)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Ctrl + X is used to cut the selected text or object.",
-        "as": "Ctrl + X য়ে বাছনি কৰা লিখা বা বস্তু কাট (cut) কৰে।"
+        "en": "The Control key table lists Ctrl + X with the action Cut, so the shortcut removes the selection to the clipboard.",
+        "as": "Control key তালিকাত Ctrl + X ৰ কাষত Cut কৰ্ম দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বাছনি কাটি ক্লিপবৰ্ডত ৰাখে।"
       }
     },
     {
@@ -503,26 +503,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "en": "Ctrl + P",
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         },
         {
-          "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "en": "Ctrl + S",
+          "as": "Ctrl + S (চেভ)"
         },
         {
           "en": "Ctrl + O",
-          "as": "Ctrl + O"
+          "as": "Ctrl + O (খোলা)"
         },
         {
           "en": "Ctrl + N",
-          "as": "Ctrl + N"
+          "as": "Ctrl + N (নতুন)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Ctrl + S is the standard shortcut used to save a file.",
-        "as": "Ctrl + S হৈ ফাইল সংৰক্ষণ কৰাৰ সাধাৰণ শ্বৰ্টকাট।"
+        "en": "The same table lists Ctrl + S with the action Save, so the shortcut saves the current document to disk.",
+        "as": "একেই তালিকাত Ctrl + S ৰ কাষত Save কৰ্ম দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে চলিত ফাইল ডিস্কত সংৰক্ষণ কৰে।"
       }
     },
     {
@@ -533,25 +533,25 @@
       "options": [
         {
           "en": "Ctrl + O",
-          "as": "Ctrl + O"
-        },
-        {
-          "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "as": "Ctrl + O (খোলা)"
         },
         {
           "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "as": "Ctrl + S (চেভ)"
+        },
+        {
+          "en": "Ctrl + P",
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         },
         {
           "en": "Ctrl + F",
-          "as": "Ctrl + F"
+          "as": "Ctrl + F (বিচৰা)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Ctrl + P opens the print dialog box in most applications.",
-        "as": "বেছিভাগ এপ্লিকেচনত Ctrl + P য়ে প্ৰিণ্ট ডায়লগ বক্স খোলে।"
+        "en": "The same table lists Ctrl + P with the action Print current page, so the shortcut opens the print dialogue.",
+        "as": "একেই তালিকাত Ctrl + P ৰ কাষত Print current page কৰ্ম দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে চলিত পৃষ্ঠা প্ৰিণ্ট কৰে।"
       }
     },
     {
@@ -569,18 +569,18 @@
           "as": "ডমেইন নাম"
         },
         {
-          "en": "URL",
-          "as": "URL"
+          "en": "HTTP",
+          "as": "HTTP (হাইপাৰটেক্সট ট্ৰান্সফাৰ প্ৰট'কল)"
         },
         {
-          "en": "HTTP",
-          "as": "HTTP"
+          "en": "URL",
+          "as": "URL (ইউনিফৰ্ম ৰিছ'ৰ্চ ল'কেটৰ)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The full address of a website is called a URL (Uniform Resource Locator).",
-        "as": "ৱেবচাইটৰ সম্পূৰ্ণ ঠিকনাক URL (Uniform Resource Locator) বোলা হয়।"
+        "en": "A URL, uniform resource locator, is the reference to a resource on the web, colloquially known as a web address.",
+        "as": "URL অৰ্থাৎ ইউনিফৰ্ম ৰিছ'ৰ্চ ল'কেটৰ, ৱেবৰ সম্পদৰ প্ৰসংগ, যাক সাধাৰণতে ৱেব ঠিকনা বুলি কোৱা হয় আৰু ই অৱস্থান দিয়ে।"
       }
     },
     {
@@ -590,26 +590,26 @@
       },
       "options": [
         {
-          "en": "Windows",
-          "as": "Windows"
+          "en": "Android",
+          "as": "Android (এণ্ড্ৰয়ড)"
         },
         {
-          "en": "Android",
-          "as": "Android"
+          "en": "Windows",
+          "as": "Windows (উইণ্ড'জ)"
         },
         {
           "en": "Linux",
-          "as": "Linux"
+          "as": "Linux (লিনাক্স)"
         },
         {
           "en": "macOS",
-          "as": "macOS"
+          "as": "macOS (মেকঅ'এছ)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Android is a mobile operating system designed for smartphones and tablets.",
-        "as": "Android এটা ম’বাইল অপাৰেটিং চিষ্টেম, যি স্মাৰ্টফোন আৰু টেবলেটৰ বাবে তৈয়াৰ কৰা।"
+        "en": "Android is an operating system developed by Google and designed primarily for smartphones and tablets.",
+        "as": "এণ্ড্ৰয়ড গুগলে বিকশিত কৰা ম'বাইল অপাৰেটিং চিষ্টেম, যি মূলতঃ স্মাৰ্টফোন আৰু টেবিলেট কম্পিউটাৰৰ বাবে তৈয়াৰ কৰা হৈছে।"
       }
     },
     {
@@ -623,22 +623,22 @@
           "as": "ডেটাবেছ মেনেজমেণ্ট ছফটৱেৰ"
         },
         {
-          "en": "Data Management System",
-          "as": "ডেটা মেনেজমেণ্ট চিষ্টেম"
-        },
-        {
           "en": "Database Management System",
           "as": "ডেটাবেছ মেনেজমেণ্ট চিষ্টেম"
+        },
+        {
+          "en": "Data Management System",
+          "as": "ডেটা মেনেজমেণ্ট চিষ্টেম"
         },
         {
           "en": "Database Machine System",
           "as": "ডেটাবেছ মেচিন চিষ্টেম"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "DBMS stands for Database Management System, used to store and manage data in databases.",
-        "as": "DBMS ৰ সম্পূৰ্ণ ৰূপ Database Management System, যি ডেটাবেছত তথ্য সংৰক্ষণ আৰু পৰিচালনা কৰে।"
+        "en": "A database management system (DBMS) is the software that interacts with users, applications and the database itself.",
+        "as": "ডেটাবেছ মেনেজমেণ্ট চিষ্টেম (DBMS) এনে ছফ্টৱেৰ যি ব্যৱহাৰকাৰী, এপ্লিকেচন আৰু ডেটাবেছৰ সৈতে কাম কৰি তথ্য বিশ্লেষণ কৰে।"
       }
     },
     {
@@ -656,18 +656,18 @@
           "as": "ষ্ট্ৰাকচাৰ্ড কোৱেৰী লজিক"
         },
         {
-          "en": "Standard Query Language",
-          "as": "ষ্টেণ্ডাৰ্ড কোৱেৰী লেংগুৱেজ"
-        },
-        {
           "en": "Structured Query Language",
           "as": "ষ্ট্ৰাকচাৰ্ড কোৱেৰী লেংগুৱেজ"
+        },
+        {
+          "en": "Standard Query Language",
+          "as": "ষ্টেণ্ডাৰ্ড কোৱেৰী লেংগুৱেজ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "SQL stands for Structured Query Language, used to work with databases.",
-        "as": "SQL ৰ সম্পূৰ্ণ ৰূপ Structured Query Language, যি ডেটাবেছৰ সৈতে কাম কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "SQL is a domain-specific language used to manage data held in a relational database management system.",
+        "as": "SQL এটা নিৰ্দিষ্ট ক্ষেত্ৰৰ ভাষা, যি ৰিলেচনেল ডেটাবেছ মেনেজমেণ্ট চিষ্টেমত থকা তথ্য পৰিচালনা কৰিবলৈ ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -677,32 +677,32 @@
       },
       "options": [
         {
-          "en": "Antivirus",
-          "as": "এণ্টিভাইৰাছ"
+          "en": "Photoshop",
+          "as": "ফটোশ্বপ"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এম এছ এক্সেল"
         },
         {
           "en": "Google Chrome",
-          "as": "Google Chrome"
+          "as": "গুগল ক্ৰোম"
         },
         {
-          "en": "Photoshop",
-          "as": "Photoshop"
+          "en": "Antivirus",
+          "as": "এণ্টিভাইৰাছ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Antivirus is utility software that helps maintain and protect the computer system.",
-        "as": "এণ্টিভাইৰাছ ইউটিলিটি ছফটৱেৰ, যি কম্পিউটাৰ চিষ্টেম ৰক্ষণাবেক্ষণ আৰু সুৰক্ষিত কৰাত সহায় কৰে।"
+        "en": "Utility software supports managing the computer infrastructure, and its taxonomy lists antivirus as one kind.",
+        "as": "ইউটিলিটি ছফ্টৱেৰে কম্পিউটাৰ আন্তঃগাঁথনি পৰিচালনাত সহায় কৰে, আৰু ইয়াৰ তালিকাত এণ্টিভাইৰাছ এটা প্ৰকাৰ।"
       }
     },
     {
       "q": {
-        "en": "Which of the following is not an input device?",
-        "as": "তলৰ কোনটো ইনপুট ডিভাইচ নহয়?"
+        "en": "Which of the following is an output device?",
+        "as": "তলৰ কোনটো আউটপুট ডিভাইচ?"
       },
       "options": [
         {
@@ -724,8 +724,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A monitor is an output device, not an input device.",
-        "as": "মনিটৰ আউটপুট ডিভাইচ, ইনপুট ডিভাইচ নহয়।"
+        "en": "A computer monitor is an output device that displays information, while keyboards, mice and scanners are input devices.",
+        "as": "কম্পিউটাৰ মনিটৰ এটা আউটপুট ডিভাইচ যি তথ্য দেখুৱায়, আনহাতে কীব'ৰ্ড, মাউছ আৰু স্কেনাৰ ইনপুট ডিভাইচৰ উদাহৰণ।"
       }
     }
   ]

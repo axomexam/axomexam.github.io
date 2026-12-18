@@ -1,0 +1,286 @@
+{
+ "batch": 392,
+ "file": "data/mock-test/english/vocabulary/set-9.json",
+ "subject": "English Vocabulary (Set 9)",
+ "checked_on": "2026-12-17",
+ "mode": "deep check, always on",
+ "articles": 10,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Persistent",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'tenacious persistent': no article"
+  },
+  {
+   "q": 1,
+   "answer": "Lively",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'vivid lively': no article"
+  },
+  {
+   "q": 2,
+   "answer": "Criticize",
+   "source": "https://en.wikipedia.org/wiki/Praise",
+   "quote": "Expression of positive recognition, reassurance or admiration",
+   "verdict": "confirmed",
+   "note": "praise is the expression of positive recognition, so criticize is its opposite"
+  },
+  {
+   "q": 3,
+   "answer": "natural",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Chemical synthesis is a process, not the word pair"
+  },
+  {
+   "q": 4,
+   "answer": "Miser",
+   "source": "https://en.wikipedia.org/wiki/Miser",
+   "quote": "Person who is reluctant to spend",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q4 asks for"
+  },
+  {
+   "q": 5,
+   "answer": "Biography",
+   "source": "https://en.wikipedia.org/wiki/Biography",
+   "quote": "Written account of a person's life",
+   "verdict": "confirmed",
+   "note": "the short description is the definition Q5 asks for"
+  },
+  {
+   "q": 6,
+   "answer": "To fail or be defeated",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "wsearch 'bite the dust' returns a disambiguation page that glosses it as 'a figure of speech for death', not failure"
+  },
+  {
+   "q": 7,
+   "answer": "To lose courage at the last moment",
+   "source": "https://en.wikipedia.org/wiki/Cold_feet",
+   "quote": "Cold feet is a phrase that refers to a person not going through with an action, particularly one which requires long-term commitment, due to fear, uncertainty",
+   "verdict": "confirmed",
+   "note": "found by full-text search; the phrase means backing out through fear"
+  },
+  {
+   "q": 8,
+   "answer": "conscientious",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 9,
+   "answer": "pronunciation",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no article on English spelling"
+  },
+  {
+   "q": 10,
+   "answer": "Rejected",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "phrasal verbs have no article"
+  },
+  {
+   "q": 11,
+   "answer": "To cause to happen",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "phrasal verbs have no article"
+  },
+  {
+   "q": 12,
+   "answer": "Whether",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "whether/weather is grammar, no article"
+  },
+  {
+   "q": 13,
+   "answer": "advice",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "advice/advise is grammar, no article"
+  },
+  {
+   "q": 14,
+   "answer": "Herd",
+   "source": "https://en.wikipedia.org/wiki/Herd",
+   "quote": "Type of social group in some animals",
+   "verdict": "confirmed",
+   "note": "the short description names the social group; the article contrasts a herd with a pack of carnivores, and cattle is the classic case"
+  },
+  {
+   "q": 15,
+   "answer": "Carefully",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'careful carefully': no article"
+  },
+  {
+   "q": 16,
+   "answer": "The existing state of affairs",
+   "source": "https://en.wikipedia.org/wiki/Status_quo",
+   "quote": "Latin term meaning the existing state of affairs",
+   "verdict": "confirmed",
+   "note": "the short description is word for word the stem"
+  },
+  {
+   "q": 17,
+   "answer": "words",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "wsearch returns only a Wiktionary pointer"
+  },
+  {
+   "q": 18,
+   "answer": "Not allowed",
+   "source": "https://en.wikipedia.org/wiki/Admissible_evidence",
+   "quote": "'''Admissible evidence''', in a [[court]] of [[law]], is any [[Testimony|testimonial]], [[Documentary evidence|documentary]], or tangible [[evidence]]",
+   "verdict": "confirmed",
+   "note": "admissible evidence is evidence a court will receive, so inadmissible means it will not"
+  },
+  {
+   "q": 19,
+   "answer": "Artist",
+   "source": "https://en.wikipedia.org/wiki/Artist",
+   "quote": "Person creating art or practicing the arts",
+   "verdict": "confirmed",
+   "note": "the short description names the creator of art"
+  },
+  {
+   "q": 20,
+   "answer": "finish",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "odd-one-out questions have no article"
+  },
+  {
+   "q": 21,
+   "answer": "Write",
+   "source": "https://en.wikipedia.org/wiki/Scribe",
+   "quote": "Person who writes or copies manuscripts",
+   "verdict": "confirmed",
+   "note": "the scribe writes or copies manuscripts, so scrib means write"
+  },
+  {
+   "q": 22,
+   "answer": "Intelligence Quotient",
+   "source": "https://en.wikipedia.org/wiki/Intelligence_quotient",
+   "quote": "Score from a test designed to assess intelligence",
+   "verdict": "confirmed",
+   "note": "the short description names the score that the Q stands for"
+  },
+  {
+   "q": 23,
+   "answer": "powerful",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'power powerful': no article"
+  },
+  {
+   "q": 24,
+   "answer": "at",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "good/at is grammar, no article"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "at [ত] and in [ত]",
+   "now": "at [ত (দক্ষতাৰ ক্ষেত্ৰত)] and in [ত (ভিতৰত)]",
+   "source": null,
+   "quote": null,
+   "why": "the keyed option and a distractor carried the same Assamese gloss"
+  },
+  {
+   "q": 20,
+   "field": "stem",
+   "was": "Which word is different: begin, start, commence, finish?",
+   "now": "Which of these four words is the odd one out?",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: the odd-one-out format printed the answer 'finish' in the stem"
+  },
+  {
+   "q": 14,
+   "field": "stem_as",
+   "was": "গৰুৰ দলক কি বোলে?",
+   "now": "গৰুৰ বাবে ব্যৱহৃত সমষ্টিবাচক শব্দটো কি?",
+   "source": null,
+   "quote": null,
+   "why": "the correct option's gloss is 'গৰুৰ জাক', so the Assamese stem repeated the answer"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "begin [আৰম্ভ কৰা] and commence [আৰম্ভ কৰা]",
+   "now": "commence [আৰম্ভ কৰা (আনুষ্ঠানিক)]",
+   "source": null,
+   "quote": null,
+   "why": "two options carried the same Assamese gloss"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "Whether [কি নাইবা]",
+   "now": "Whether [হয় নে নহয়]",
+   "source": null,
+   "quote": null,
+   "why": "'কি নাইবা' is not the sense of whether; it introduces a doubt between two possibilities"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "advices [উপদেশসমূহ]",
+   "now": "advices [উপদেশসমূহ (অশুদ্ধ ৰূপ)]",
+   "source": null,
+   "quote": null,
+   "why": "advices is not a standard English word and the gloss presented it as one"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "all four options repeated the English text",
+   "now": "each option carries an Assamese rendering",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "all four options repeated the English text",
+   "now": "each option marked শুদ্ধ or অশুদ্ধ বানান",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "all four options repeated the English text",
+   "now": "each option marked শুদ্ধ or অশুদ্ধ বানান",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_untranslated fired"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct and the spread was already A7 B6 C6 D6. The worst defect is Q24, where the keyed 'at' and the distractor 'in' both read only ত, so the key could not be identified from the Assamese. Q12 glossed whether as 'কি নাইবা', Q13 presented the non-word 'advices' as a plain plural, and Q20's begin and commence shared one gloss. Q20 also printed its own answer in the stem, and Q14's Assamese stem repeated the correct gloss. Three option sets (IQ, conscientious, pronunciation) carried no Assamese. Seventeen explanations were one-line tautologies and were rewritten. Sourcing is 10 of 25; 'bite the dust' and 'actions speak louder than words' could not be sourced - the first only has a disambiguation page glossing it as a figure of speech for death."
+ },
+ "blind_full": {
+  "seed": 392,
+  "answered": 25,
+  "correct": 25
+ }
+}

@@ -28,8 +28,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The differences are 4, 6, 8, 10, so the next difference is 12 and 30 + 12 = 42.",
-        "as": "পাৰ্থক্যসমূহ 4, 6, 8, 10; পৰৱৰ্তী পাৰ্থক্য 12, সেয়ে 30 + 12 = 42।"
+        "en": "The gaps between the terms are 4, 6, 8 and 10, so each gap is two more than the last, which makes the next gap 12 and 30 + 12 = 42.",
+        "as": "শৃংখলাৰ পাৰ্থক্যসমূহ 4, 6, 8, 10 — প্ৰতিবাৰে পাৰ্থক্য দুটাৰে বাঢ়ি যায়, সেয়ে পৰৱৰ্তী পাৰ্থক্য 12 হ'ব আৰু 30 + 12 = 42 হয়।"
       }
     },
     {
@@ -57,8 +57,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Each number is multiplied by 3, so 81 × 3 = 243.",
-        "as": "প্ৰতিটো সংখ্যা 3 ৰে পূৰণ হয়, সেয়ে 81 × 3 = 243।"
+        "en": "Every term in the series is three times the term before it, so the missing term is 81 multiplied by 3, which gives 243.",
+        "as": "শৃংখলাৰ প্ৰতিটো পদ তাৰ আগৰ পদৰ তিনি গুণ, সেয়ে অনুপস্থিত পদটো 81 × 3 = 243 হয় বুলি গণনা কৰি উলিয়াব পাৰি।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "These are the squares of 1, 2, 3, 4, 5; the next is 6² = 36.",
-        "as": "এইবোৰ 1, 2, 3, 4, 5 ৰ বৰ্গ; পৰৱৰ্তী 6² = 36।"
+        "en": "The terms are the squares of 1, 2, 3, 4 and 5, so the next term in the series is 6 squared, which is 36.",
+        "as": "শৃংখলাৰ পদসমূহ ক্ৰমে 1, 2, 3, 4, 5 ৰ বৰ্গ, সেয়ে পৰৱৰ্তী পদটো 6² = 36 হয় বুলি সহজে উলিয়াব পাৰি। সংখ্যাবোৰৰ বৰ্গ চিনি পোৱাটোৱেই ইয়াৰ মূল কথা।"
       }
     },
     {
@@ -115,8 +115,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Each term is double the previous term, so 40 × 2 = 80.",
-        "as": "প্ৰতিটো পদ পূৰ্বৰ পদৰ দুগুণ, সেয়ে 40 × 2 = 80।"
+        "en": "Each term in the series is double the term before it, so after 40 the series continues with 40 times 2, which is 80.",
+        "as": "শৃংখলাৰ প্ৰতিটো পদ তাৰ আগৰ পদৰ ঠিক দুগুণ, সেয়ে 40 ৰ পিছত 40 × 2 = 80 আহে বুলি সহজে দেখা যায়। দুগুণ হোৱাটো প্ৰতিটো পদতে স্পষ্ট।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "These are consecutive prime numbers; the next prime after 11 is 13.",
-        "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; 11 ৰ পিছৰ মৌলিক সংখ্যা 13।"
+        "en": "The list runs through the consecutive primes 2, 3, 5, 7 and 11, so the next prime number after 11 is 13.",
+        "as": "তালিকাখনত ক্ৰমিক মৌলিক সংখ্যা 2, 3, 5, 7, 11 আছে, সেয়ে 11 ৰ পিছৰ মৌলিক সংখ্যা 13 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -173,8 +173,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Each term is the sum of the previous two (Fibonacci series), so 5 + 8 = 13.",
-        "as": "প্ৰতিটো পদ পূৰ্বৰ দুটা পদৰ যোগফল (ফিবোনাচি শৃংখলা), সেয়ে 5 + 8 = 13।"
+        "en": "Each term is the sum of the two terms before it, the Fibonacci rule, so the next term is 5 plus 8, which is 13.",
+        "as": "প্ৰতিটো পদ তাৰ আগৰ দুটা পদৰ যোগফল (ফিবোনাচি নিয়ম), সেয়ে পৰৱৰ্তী পদ 5 + 8 = 13 হয় বুলি ক'ব পাৰি। এই নিয়মেৰেই শৃংখলা আগবাঢ়ে।"
       }
     },
     {
@@ -184,12 +184,12 @@
       },
       "options": [
         {
-          "en": "25",
-          "as": "25"
-        },
-        {
           "en": "36",
           "as": "36"
+        },
+        {
+          "en": "25",
+          "as": "25"
         },
         {
           "en": "49",
@@ -200,10 +200,10 @@
           "as": "16"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "These are decreasing squares: 10², 9², 8², 7²; the next is 6² = 36.",
-        "as": "এইবোৰ হ্ৰাসমান বৰ্গ: 10², 9², 8², 7²; পৰৱৰ্তী 6² = 36।"
+        "en": "The terms are 10, 9, 8 and 7 squared in that order, so the next term in the series is 6 squared, which is 36.",
+        "as": "পদসমূহ ক্ৰমে 10, 9, 8, 7 ৰ বৰ্গ, সেয়ে পৰৱৰ্তী পদটো 6² = 36 হয় বুলি গণনা কৰি উলিয়াব পাৰি। বৰ্গসমূহ এটা এটাকৈ কমি আছে।"
       }
     },
     {
@@ -214,25 +214,25 @@
       "options": [
         {
           "en": "H",
-          "as": "H"
+          "as": "H (আখৰ)"
         },
         {
           "en": "J",
-          "as": "J"
+          "as": "J (আখৰ)"
         },
         {
           "en": "K",
-          "as": "K"
+          "as": "K (আখৰ)"
         },
         {
           "en": "I",
-          "as": "I"
+          "as": "I (আখৰ)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "One letter is skipped each time, so after G comes I.",
-        "as": "প্ৰতিবাৰে এটা আখৰ এৰি দিয়া হয়, সেয়ে G ৰ পিছত I আহে।"
+        "en": "The series skips one letter between terms each time, A then C then E then G, so one more skip lands on I.",
+        "as": "শৃংখলাই প্ৰতিবাৰে এটা আখৰ এৰি আগবাঢ়ে — A, C, E, G, সেয়ে পৰৱৰ্তী আখৰটো I হয় বুলি ক'ব পাৰি। আখৰৰ মাজত এটা এৰি দিয়া নিয়ম।"
       }
     },
     {
@@ -243,25 +243,25 @@
       "options": [
         {
           "en": "DV",
-          "as": "DV"
+          "as": "DV (আখৰ যোৰ)"
         },
         {
           "en": "DW",
-          "as": "DW"
+          "as": "DW (আখৰ যোৰ)"
         },
         {
           "en": "EW",
-          "as": "EW"
+          "as": "EW (আখৰ যোৰ)"
         },
         {
           "en": "DX",
-          "as": "DX"
+          "as": "DX (আখৰ যোৰ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "First letters move forward A, B, C, D and second letters move backward Z, Y, X, W, giving DW.",
-        "as": "প্ৰথম আখৰ A, B, C, D আগলৈ আৰু দ্বিতীয় আখৰ Z, Y, X, W পিছলৈ যায়, সেয়ে DW।"
+        "en": "The first letters step forward A, B, C, D while the second letters step back Z, Y, X, W, so the next pair is DW.",
+        "as": "প্ৰথম আখৰ A, B, C, D আগলৈ যায় আৰু দ্বিতীয় আখৰ Z, Y, X, W পিছলৈ, সেয়ে পৰৱৰ্তী যোৰ DW হয়। এফালে আগলৈ, আনফালে পিছলৈ যোৱা নিয়ম।"
       }
     },
     {
@@ -272,25 +272,25 @@
       "options": [
         {
           "en": "Q",
-          "as": "Q"
+          "as": "Q (আখৰ)"
         },
         {
           "en": "S",
-          "as": "S"
+          "as": "S (আখৰ)"
         },
         {
           "en": "P",
-          "as": "P"
+          "as": "P (আখৰ)"
         },
         {
           "en": "R",
-          "as": "R"
+          "as": "R (আখৰ)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "Letters decrease by two places each time: Z, X, V, T, R.",
-        "as": "আখৰসমূহ প্ৰতিবাৰে দুই স্থান কমে: Z, X, V, T, R।"
+        "en": "The letters fall two places each time, Z then X then V then T, so two more places back from T gives R.",
+        "as": "আখৰসমূহ প্ৰতিবাৰে দুই স্থান পিছলৈ যায় — Z, X, V, T, সেয়ে T ৰ পৰা দুস্থান পিছলৈ R আহে বুলি বুজা যায়।"
       }
     },
     {
@@ -318,8 +318,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "These are cubes of 1, 2, 3, 4; the next is 5³ = 125.",
-        "as": "এইবোৰ 1, 2, 3, 4 ৰ ঘন; পৰৱৰ্তী 5³ = 125।"
+        "en": "The terms are the cubes of 1, 2, 3 and 4 in order, so the next term in the series is 5 cubed, which gives 125.",
+        "as": "পদসমূহ ক্ৰমে 1, 2, 3, 4 ৰ ঘন, সেয়ে পৰৱৰ্তী পদটো 5³ = 125 হয় বুলি গণনা কৰি উলিয়াব পাৰি। ঘন সংখ্যাৰ শৃংখলা ইয়াত স্পষ্ট।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Each term is doubled, so 56 × 2 = 112.",
-        "as": "প্ৰতিটো পদ দুগুণ হয়, সেয়ে 56 × 2 = 112।"
+        "en": "Each term is twice the term before it, so the series continues from 56 with 56 multiplied by 2, which is 112.",
+        "as": "শৃংখলাৰ প্ৰতিটো পদ তাৰ আগৰ পদৰ দুগুণ, সেয়ে 56 ৰ পিছত 56 × 2 = 112 আহে বুলি দেখুৱাব পাৰি। দুগুণ কৰাৰ নিয়ম ইয়াতো একেই।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Multiply by 2 and add 1: 4→9→19→39→79.",
-        "as": "2 ৰে পূৰণ কৰি 1 যোগ কৰা হয়: 4→9→19→39→79।"
+        "en": "The rule doubles each term and then adds one, so 39 doubled is 78 and one more gives 79 in the series.",
+        "as": "নিয়মটো হ'ল পদটো দুগুণ কৰি এটা যোগ কৰা, সেয়ে 39 ৰ দুগুণ 78, তাত এটা যোগ কৰিলে 79 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "These are consecutive prime numbers; the next prime after 23 is 29.",
-        "as": "এইবোৰ ক্ৰমিক মৌলিক সংখ্যা; 23 ৰ পিছৰ মৌলিক সংখ্যা 29।"
+        "en": "The list runs through the consecutive primes 11, 13, 17, 19 and 23, so the next prime number after 23 is 29.",
+        "as": "তালিকাখনত ক্ৰমিক মৌলিক সংখ্যা 11, 13, 17, 19, 23 আছে, সেয়ে 23 ৰ পিছৰ মৌলিক সংখ্যা 29 হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "These are squares of 11, 12, 13, 14; the next is 15² = 225.",
-        "as": "এইবোৰ 11, 12, 13, 14 ৰ বৰ্গ; পৰৱৰ্তী 15² = 225।"
+        "en": "The terms are the squares of 11, 12, 13 and 14, so the next term in the series is 15 squared, which is 225.",
+        "as": "পদসমূহ ক্ৰমে 11, 12, 13, 14 ৰ বৰ্গ, সেয়ে পৰৱৰ্তী পদটো 15² = 225 হয় বুলি গণনা কৰি উলিয়াব পাৰি। বৰ্গসমূহ ক্ৰমে বাঢ়ি আছে।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A doctor works in a hospital as a teacher works in a school.",
-        "as": "চিকিৎসকে চিকিৎসালয়ত কাম কৰে যেনেকৈ শিক্ষকে বিদ্যালয়ত।"
+        "en": "The link is the workplace of the profession, so a teacher works in a school as a doctor works in a hospital.",
+        "as": "সম্পৰ্কটো হ'ল বৃত্তিৰ কৰ্মক্ষেত্ৰ, সেয়ে চিকিৎসকে চিকিৎসালয়ত কাম কৰে যেনেকৈ শিক্ষকে বিদ্যালয়ত কৰে বুলি বুজিব পাৰি।"
       }
     },
     {
@@ -474,12 +474,12 @@
       },
       "options": [
         {
-          "en": "Cut",
-          "as": "কটা"
-        },
-        {
           "en": "Sharp",
           "as": "তীক্ষ্ণ"
+        },
+        {
+          "en": "Cut",
+          "as": "কটা"
         },
         {
           "en": "Metal",
@@ -490,10 +490,10 @@
           "as": "ৰান্ধনীঘৰ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A pen is used to write as a knife is used to cut.",
-        "as": "কলম লিখিবলৈ ব্যৱহাৰ হয় যেনেকৈ কটাৰী কাটিবলৈ।"
+        "en": "The link is the use of each tool, so a pen is used to write with and a knife is used to cut things apart.",
+        "as": "সম্পৰ্কটো হ'ল সঁজুলিৰ ব্যৱহাৰ, সেয়ে কলম লিখিবলৈ ব্যৱহাৰ হয় যেনেকৈ কটাৰী কাটিবলৈ ব্যৱহাৰ হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A book is made of pages as a ladder is made of rungs.",
-        "as": "কিতাপ পৃষ্ঠাৰে গঠিত যেনেকৈ জখলা খপ্পৰেৰে গঠিত।"
+        "en": "The link is the part that makes up the whole, so a book is made of pages as a ladder is made of rungs.",
+        "as": "সম্পৰ্কটো হ'ল গঠনকাৰী অংশ, সেয়ে কিতাপ পৃষ্ঠাৰে গঠিত যেনেকৈ জখলা খপ্পৰেৰে গঠিত হয় বুলি ক'ব পাৰি। অংশ আৰু গোটৰ সম্পৰ্ক ইয়াত স্পষ্ট।"
       }
     },
     {
@@ -550,8 +550,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Dispur is the capital of Assam and Shillong is the capital of Meghalaya.",
-        "as": "দিছপুৰ অসমৰ ৰাজধানী আৰু শ্বিলং মেঘালয়ৰ ৰাজধানী।"
+        "en": "The pair is state and capital, so as Dispur is the capital of Assam, Shillong is the capital of Meghalaya.",
+        "as": "যোৰটো ৰাজ্য আৰু ৰাজধানীৰ, সেয়ে দিছপুৰ অসমৰ ৰাজধানী যেনেকৈ শ্বিলং মেঘালয়ৰ ৰাজধানী হয় বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -579,14 +579,14 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "9 is not a prime number, while the others are prime.",
-        "as": "9 মৌলিক সংখ্যা নহয়, কিন্তু বাকীবোৰ মৌলিক।"
+        "en": "Every number in the list except one is a prime, and 9 divides by 3, so 9 is the one that does not belong.",
+        "as": "তালিকাৰ বাকী সংখ্যাবোৰ মৌলিক, কিন্তু 9 ক 3 য়ে হৰণ কৰে, সেয়ে 9 য়েই তালিকাত নিমিলে বুলি ক'ব পাৰি। মৌলিকতা পৰীক্ষা কৰিয়েই ইয়াক ধৰা যায়।"
       }
     },
     {
       "q": {
-        "en": "Choose the odd one out: Mango, Apple, Potato, Orange",
-        "as": "অযুগুতটো বাছনি কৰক: আম, আপেল, আলু, কমলা"
+        "en": "Choose the odd one out:",
+        "as": "অসমটো বাছি উলিওৱা:"
       },
       "options": [
         {
@@ -608,8 +608,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Potato is a vegetable, while the others are fruits.",
-        "as": "আলু শাক-পাচলি, কিন্তু বাকীবোৰ ফল।"
+        "en": "Three of the four items are fruits, and the potato is a vegetable grown for its stem, so it is the odd one out.",
+        "as": "চাৰিটাৰ ভিতৰত তিনিাটা ফল, কিন্তু আলু এবিধ শাক-পাচলি, সেয়ে আলুৱেই অসম বস্তু বুলি সহজে ক'ব পাৰি। শ্ৰেণীৰ পাৰ্থক্যই ইয়াত নিৰ্ণায়ক।"
       }
     },
     {
@@ -637,8 +637,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A bird lives in a nest as a bee lives in a hive.",
-        "as": "চৰাই বাহত থাকে যেনেকৈ মৌমাখি মৌচাকত থাকে।"
+        "en": "The link is the home that the animal builds, so a bird lives in a nest and a bee lives in a hive of its own.",
+        "as": "সম্পৰ্কটো হ'ল জীৱই সজা বাসস্থান, সেয়ে চৰাই বাহত থাকে যেনেকৈ মৌমাখি মৌচাকত থাকে বুলি ক'ব পাৰি। বাসস্থানৰ সম্পৰ্কই ইয়াত মূল কথা।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "6 × 7 = 42, so 8 × 9 = 72.",
-        "as": "6 × 7 = 42, সেয়ে 8 × 9 = 72।"
+        "en": "The first pair multiplies the number by the one after it, since 6 times 7 is 42, so 8 times 9 gives 72.",
+        "as": "প্ৰথম যোৰত সংখ্যাক তাৰ পৰৱৰ্তী সংখ্যাৰে পূৰণ কৰা হৈছে (6 × 7), সেয়ে 8 × 9 = 72 হয় বুলি ক'ব পাৰি। সংখ্যাক তাৰ পৰৱৰ্তী সংখ্যাৰে পূৰণ কৰা নিয়ম।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Day is opposite to night as summer is opposite to winter.",
-        "as": "দিনৰ বিপৰীত ৰাতি যেনেকৈ গ্ৰীষ্মৰ বিপৰীত শীত।"
+        "en": "The pair is a pair of opposites, so as night is the opposite of day, winter is the opposite of summer.",
+        "as": "যোৰটো পৰস্পৰ বিপৰীত, সেয়ে দিনৰ বিপৰীত ৰাতি যেনেকৈ গ্ৰীষ্মৰ বিপৰীত শীত হয় বুলি ক'ব পাৰি। বিপৰীত শব্দৰ যোৰ ইয়াত বিচৰা হৈছে।"
       }
     },
     {
@@ -706,12 +706,12 @@
       },
       "options": [
         {
-          "en": "Cone",
-          "as": "শংকু"
-        },
-        {
           "en": "Sphere",
           "as": "গোলক"
+        },
+        {
+          "en": "Cone",
+          "as": "শংকু"
         },
         {
           "en": "Cylinder",
@@ -722,10 +722,10 @@
           "as": "আয়ত"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "A square is two-dimensional and a cube is three-dimensional; similarly a circle is two-dimensional and a sphere is three-dimensional.",
-        "as": "বৰ্গ দ্বিমাত্ৰিক আৰু ঘন ত্ৰিমাত্ৰিক; সেইদৰে বৃত্ত দ্বিমাত্ৰিক আৰু গোলক ত্ৰিমাত্ৰিক।"
+        "en": "A square is the flat shape and a cube its solid form, so a circle is flat and a sphere is its solid form.",
+        "as": "বৰ্গ সমতল আকৃতি আৰু ঘন তাৰ ঘন ৰূপ, সেয়ে বৃত্ত সমতল আৰু গোলক তাৰ ঘন ৰূপ বুলি ক'ব পাৰি। দ্বিমাত্ৰিকৰ পৰা ত্ৰিমাত্ৰিকলৈ যোৱা সম্পৰ্ক।"
       }
     }
   ]

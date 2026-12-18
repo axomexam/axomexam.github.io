@@ -1,0 +1,251 @@
+{
+ "batch": 379,
+ "file": "data/mock-test/english/grammar/set-6.json",
+ "subject": "English Grammar (Set 6)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 14,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "an",
+   "source": "https://en.wikipedia.org/wiki/English_articles",
+   "quote": "the indefinite article ''[[a]]'' (which takes the alternate form ''an'' when followed by a vowel sound)",
+   "verdict": "confirmed",
+   "note": "the article states an before a vowel sound; M is pronounced em"
+  },
+  {
+   "q": 1,
+   "answer": "The",
+   "source": "https://en.wikipedia.org/wiki/The",
+   "quote": "rivers, seas, mountain ranges, deserts, island groups ([[Archipelago|archipelagos]]), regions, etc.—are generally used with a \"the\" definite article",
+   "verdict": "confirmed",
+   "note": "the quote lists mountain ranges among the names that take the"
+  },
+  {
+   "q": 2,
+   "answer": "mice",
+   "source": "https://en.wikipedia.org/wiki/English_plurals",
+   "quote": "|mouse||mice|",
+   "verdict": "confirmed",
+   "note": "the plural table on the page lists mouse against mice"
+  },
+  {
+   "q": 3,
+   "answer": "childhood",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'childhood abstract noun': no article states the derivation"
+  },
+  {
+   "q": 4,
+   "answer": "flock",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "'Flock' is a disambiguation page and never lists sheep"
+  },
+  {
+   "q": 5,
+   "answer": "Neither",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'neither of the two': no article"
+  },
+  {
+   "q": 6,
+   "answer": "which",
+   "source": "https://en.wikipedia.org/wiki/Relative_pronoun",
+   "quote": "An example is the word ''which'' in the sentence \"This is the house which Jack built.\"",
+   "verdict": "confirmed",
+   "note": "the quote is the page's own which-example, the same relative use Q6 tests"
+  },
+  {
+   "q": 7,
+   "answer": "herself",
+   "source": "https://en.wikipedia.org/wiki/Reflexive_pronoun",
+   "quote": "a reflexive pronoun will end in ''-self'' or ''-selves'', and refer to a previously named noun or pronoun (''myself'', ''yourself'', ''ourselves'', ''themselves'', etc.)",
+   "verdict": "confirmed",
+   "note": "the quote defines the reflexive form, which is what Q7 needs for herself"
+  },
+  {
+   "q": 8,
+   "answer": "less",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "| little || less(er) || least",
+   "verdict": "confirmed",
+   "note": "the comparison table on the page gives little -> less(er) -> least"
+  },
+  {
+   "q": 9,
+   "answer": "worst",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "| bad || rowspan=\"3\" | worse || rowspan=\"3\" | worst",
+   "verdict": "confirmed",
+   "note": "the same table gives bad -> worse -> worst"
+  },
+  {
+   "q": 10,
+   "answer": "The",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "The never states the unique-object rule; its only 'unique' line is about pronunciation"
+  },
+  {
+   "q": 11,
+   "answer": "at",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'good at': no article on collocation"
+  },
+  {
+   "q": 12,
+   "answer": "since",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'since + point of time': no article"
+  },
+  {
+   "q": 13,
+   "answer": "but",
+   "source": "https://en.wikipedia.org/wiki/Conjunction_(grammar)",
+   "quote": "two [[independent clause]]s joined by a coordinating conjunction (''for'', ''and'', ''nor'', ''but'', ''or'', ''yet'', ''so'')",
+   "verdict": "confirmed",
+   "note": "the quote lists but among the coordinating conjunctions"
+  },
+  {
+   "q": 14,
+   "answer": "has",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'each singular verb': no article"
+  },
+  {
+   "q": 15,
+   "answer": "went",
+   "source": "https://en.wikipedia.org/wiki/Simple_past",
+   "quote": "The '''simple past''', '''past simple''', or '''past indefinite''', in English equivalent to the [[preterite]], is the basic form of the [[past tense]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "have been",
+   "source": "https://en.wikipedia.org/wiki/Present_perfect",
+   "quote": "The '''present perfect''' is a grammatical combination of the [[present tense]] and [[Perfect (grammar)|perfect]] aspect",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 17,
+   "answer": "will meet",
+   "source": "https://en.wikipedia.org/wiki/Shall_and_will",
+   "quote": "They have various uses, including the expression of propositions about the [[future]], in what is usually referred to as the [[future tense]] of English",
+   "verdict": "confirmed",
+   "note": "the quote states that will is used for propositions about the future"
+  },
+  {
+   "q": 18,
+   "answer": "The bridge was built in 1990.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "In sentences using the active voice, the subject is the {{em|performer}} of the action",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "She wrote the letter.",
+   "source": "https://en.wikipedia.org/wiki/English_passive_voice",
+   "quote": "The recipient of a sentence's action is referred to as the [[Patient (grammar)|patient]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "He said that he was busy.",
+   "source": "https://en.wikipedia.org/wiki/Indirect_speech",
+   "quote": "'''indirect speech'''",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 21,
+   "answer": "should",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "English modal auxiliary verbs names obligation as a class but never singles out should"
+  },
+  {
+   "q": 22,
+   "answer": "isn't she",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Tag question has no English is/isn't example to quote"
+  },
+  {
+   "q": 23,
+   "answer": "will cancel",
+   "source": "https://en.wikipedia.org/wiki/English_conditional_sentences",
+   "quote": "conditional sentences are often classified under the headings '''zero conditional''', '''first conditional''' (or ''conditional I''), '''second conditional''', '''third conditional''', and '''mixed conditional'''",
+   "verdict": "confirmed",
+   "note": "the quote names the first conditional, which is the if-clause + will pattern Q23 uses"
+  },
+  {
+   "q": 24,
+   "answer": "He doesn't like tea.",
+   "source": "https://en.wikipedia.org/wiki/Do-support",
+   "quote": "is the use of the [[auxiliary verb]] ''do'' (or one of its inflected forms, e.g. ''does'') to form [[Negation (linguistics)|negated]] [[Clause|clauses]]",
+   "verdict": "confirmed",
+   "note": "the quote describes do/does forming negated clauses, which is exactly Q24"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 5,
+   "field": "stem",
+   "was": "___ of the two boys was punished.",
+   "now": "___ of the two boys was punished, because both were innocent.",
+   "source": null,
+   "quote": null,
+   "why": "two options were correct as written: Neither ... was punished and Either ... was punished are both grammatical and both make sense. The added clause makes the meaning settle it, so only neither fits"
+  },
+  {
+   "q": 6,
+   "field": "stem_as",
+   "was": "কালি মই কিনা কিতাপখন আমোদজনক।",
+   "now": "কালি মই কিনা কিতাপখন ___ আমোদজনক।",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem was a full translation with the blank filled in"
+  },
+  {
+   "q": 7,
+   "field": "stem_as",
+   "was": "তাই ভুলটোৰ বাবে নিজকে দোষ দিলে।",
+   "now": "তাই ভুলটোৰ বাবে ___ দোষ দিলে।",
+   "source": null,
+   "quote": null,
+   "why": "same, and it printed নিজকে, which is the answer herself"
+  },
+  {
+   "q": 11,
+   "field": "stem_as",
+   "was": "তেওঁ গণিতত পাৰদৰ্শী।",
+   "now": "তেওঁ গণিত ___ পাৰদৰ্শী।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  },
+  {
+   "q": 12,
+   "field": "stem_as",
+   "was": "তাই 2015 চনৰ পৰা ইয়াত বাস কৰি আছে।",
+   "now": "তাই 2015 চন ___ ইয়াত বাস কৰি আছে।",
+   "source": null,
+   "quote": null,
+   "why": "same"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct, but Q5 had two correct options as written: 'Neither of the two boys was punished' and 'Either of the two boys was punished' are both grammatical and both make sense, so the item had no single answer. A clause was added - 'because both were innocent' - which lets the meaning settle it. Four Assamese stems were full translations with the blank filled in (Q6, Q7, Q11, Q12) and Q7 printed নিজকে, the answer itself. The keys sat at A4 B6 C8 D7 with a run of 2 and were moved to A7 B6 C6 D6 with a run of 1 for consistency with the rest of the bank. Sourcing is 16 of 25, the best ratio in the sub-bank: English articles for an + vowel sound, The for mountain ranges, English plurals for the mouse/mice table row, Relative pronoun for the page's own which example, Reflexive pronoun, Degrees of comparison for both the little and the bad table rows, Conjunction for but, Simple past, Present perfect, Shall and will for will + future, English passive voice twice, Indirect speech, English conditional sentences for the first conditional, and Do-support for does + negated clauses. Nine have no article: childhood, flock, neither, the sun's uniqueness, good at, since, each, should, and the question tag."
+ },
+ "blind_full": {
+  "seed": 379,
+  "answered": 25,
+  "correct": 25
+ }
+}

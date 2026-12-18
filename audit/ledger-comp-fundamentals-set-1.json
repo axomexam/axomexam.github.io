@@ -1,0 +1,139 @@
+{
+ "batch": 353,
+ "file": "data/mock-test/computer/comp-fundamentals/set-1.json",
+ "subject": "Computer Fundamentals (Set 1)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 4,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 4,
+  "explanation_rewrites": 25,
+  "language_fixes": 6,
+  "rebalanced": 18,
+  "blind_reaudit": "5/5 PASS",
+  "note": "First computer-subject file. No key was wrong. Four stems had to move onto their pages: Q1 called the CPU the brain of the computer (the page says primary processor), Q9 said smallest unit of data (the page says most basic unit of information), Q8 keyed 1024 bytes under the label Kilobyte (1024 belongs to the kibibyte, and the SI option 1000 bytes was equally defensible), and Q14 asserted left-of-cursor without the left-to-right qualifier the backspace page itself raises. Six questions had untranslated Assamese options (bare English acronyms and product names). Every explanation was rewritten in both languages: the old ones repeated the answer and several were under the length floor."
+ },
+ "defects": [
+  {
+   "q": 1,
+   "type": "unsourced_claim",
+   "detail": "stem 'The brain of the computer' - the Central processing unit page never uses that epithet"
+  },
+  {
+   "q": 9,
+   "type": "unsourced_claim",
+   "detail": "stem 'smallest unit of data' - the Bit page says 'most basic unit of information'"
+  },
+  {
+   "q": 8,
+   "type": "structural",
+   "detail": "stem labelled the unit Kilobyte while keying 1024 bytes, which the page ties to the kibibyte; 1000 bytes was defensible"
+  },
+  {
+   "q": 14,
+   "type": "structural",
+   "detail": "'left of the cursor' needed the left-to-right qualifier the Backspace page raises"
+  },
+  {
+   "q": 1,
+   "type": "language",
+   "detail": "option 0 Assamese was the bare English acronym"
+  },
+  {
+   "q": 6,
+   "type": "language",
+   "detail": "RAM, ROM and CD-ROM were untranslated in Assamese"
+  },
+  {
+   "q": 12,
+   "type": "language",
+   "detail": "MS Excel, Linux and Google Chrome were untranslated in Assamese"
+  },
+  {
+   "q": 14,
+   "type": "language",
+   "detail": "Enter, Shift, Backspace and Tab were untranslated in Assamese"
+  },
+  {
+   "q": 20,
+   "type": "language",
+   "detail": "all four options were untranslated in Assamese"
+  },
+  {
+   "q": 23,
+   "type": "language",
+   "detail": "RAM was untranslated in Assamese"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   1,
+   8,
+   9,
+   14
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   1,
+   6,
+   12,
+   14,
+   20,
+   23
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 7",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 353,
+  "picked": [
+   2,
+   3,
+   12,
+   19,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 25,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-comp-fundamentals-set-1.json",
+  "audit/ledger-comp-fundamentals-set-1.json",
+  "audit/report-batch-353.md"
+ ]
+}

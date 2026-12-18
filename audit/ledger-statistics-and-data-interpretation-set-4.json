@@ -1,0 +1,130 @@
+{
+ "batch": 412,
+ "file": "data/mock-test/math/statistics-and-data-interpretation/set-4.json",
+ "subject": "Statistics and data interpretation (Set 4, data reading, correlation, index numbers, time series)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 21,
+  "single_source": 0,
+  "no_source_found": 17,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 21,
+  "explanation_rewrites": 25,
+  "language_fixes": 2,
+  "rebalanced": 8,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Data reading, correlation, regression, index numbers and time series. All 25 keys are correct. Two language defects: Q13 and Q14 had option sets identical on both sides, which the audit flags as untranslated. All 25 explanations were rewritten. The spread was A5 B12 C8 D0, so B held 48% and D held none; eight moves gave A7 B6 C6 D6 with a run of 1."
+ },
+ "defects": [
+  {
+   "q": 13,
+   "type": "untranslated_option",
+   "detail": "all four options byte-identical on both sides"
+  },
+  {
+   "q": 14,
+   "type": "untranslated_option",
+   "detail": "all four options byte-identical on both sides"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "17 explanations were the calculation or the definition alone"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   13,
+   14,
+   17,
+   18,
+   19,
+   20,
+   23,
+   24
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [
+   13,
+   14
+  ],
+  "rebalanced": [
+   5,
+   9,
+   13,
+   15,
+   17,
+   19,
+   22,
+   24
+  ]
+ },
+ "language": {
+  "count": 2,
+  "wrong_glosses": [
+   13,
+   14
+  ],
+  "note": "two option sets identical on both sides"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=5 B=12 C=8 D=0, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 412,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "identical_options": "the untranslated detector fires on any option whose Assamese text equals its English text. Fixing only the first flagged option just moves the flag to the next one, so all four options in a symbol set must be glossed at once",
+  "D_held_nothing": "D held 0 of 25 answers, which is the extreme form of the concentration problem seen in batch 405 where D held 1",
+  "price_index_short_description": "Laspeyres, Paasche and Fisher all redirect to Price index, whose short description does not state which quantities each one weights, so Q18, Q19 and Q20 stay unsourced even though the article has the sections",
+  "duplicates": "0 across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 5,
+  "verbatim_quotes": 8,
+  "no_wikipedia_article": 17
+ },
+ "artifacts": [
+  "audit/verified-statistics-and-data-interpretation-set-4.json",
+  "audit/ledger-statistics-and-data-interpretation-set-4.json",
+  "audit/report-batch-412.md"
+ ]
+}

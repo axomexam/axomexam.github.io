@@ -1,0 +1,99 @@
+{
+ "batch": 388,
+ "file": "data/mock-test/english/vocabulary/set-5.json",
+ "subject": "English Vocabulary (Set 5)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 11,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 3,
+  "explanation_rewrites": 23,
+  "language_fixes": 25,
+  "rebalanced": 25,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and there is no duplicate. Deep mode found one real Assamese defect the English side could not show: Q16's distractor 'peace' was glossed শাস্তি (punishment) instead of শান্তি (peace). It also found that crosscheck rule E fired on Q22, where the negation sat inside the definition ('pretends to be what he is not') and not in the question; the stem now reads 'pretends to be better than he really is', meaning and source unchanged. Two misses turned into confirmations only because the miss was searched instead of assumed: 'call a spade a spade' and 'at sixes and sevens' have their own articles and were found by full-text search after the title guess failed. Twenty-three explanations were one-line tautologies and were rewritten; Q11 and Q20 already had good ones from the dedup sweep. Keys sat at A6 B11 C6 D2 with a run of 3 and were moved to A7 B6 C6 D6 with a run of 1. Sourcing is 14 of 25."
+ },
+ "defects": [
+  {
+   "q": 16,
+   "type": "wrong_gloss",
+   "detail": "peace glossed শাস্তি (punishment) instead of শান্তি"
+  },
+  {
+   "q": 22,
+   "type": "negative_stem",
+   "detail": "rule E on 'what he is not'; stem reworded, meaning kept"
+  },
+  {
+   "q": 22,
+   "type": "wrong_gloss",
+   "detail": "Fanatic glossed ধৰ্মান্ধ, only the religious sense"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   22
+  ]
+ },
+ "language": {
+  "count": 25,
+  "wrong_glosses": [
+   16,
+   22
+  ],
+  "note": "23 explanations were one-line tautologies"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=11 C=6 D=2, longest run 3",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 388,
+  "picked": "all 25",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "rule_e": "Q22's negation lived in the relative clause, so the question was not negative - but the rule is the rule, and a stem that trips it is a defect. Reworded rather than waived",
+  "wsearch_wins": "'call a spade a spade' and 'at sixes and sevens' both have Wikipedia articles that a title guess would never find. Two of the 14 sources in this file came from full-text search",
+  "as_defect": "Q16 is the batch-308 Q13 trap again: the English side was clean and only the Assamese gloss was wrong",
+  "duplicates": "0 across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 14,
+  "verbatim_quotes": 14,
+  "no_wikipedia_article": 11
+ },
+ "artifacts": [
+  "audit/verified-vocabulary-set-5.json",
+  "audit/ledger-vocabulary-set-5.json",
+  "audit/report-batch-388.md"
+ ]
+}

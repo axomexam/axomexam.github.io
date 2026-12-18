@@ -1,0 +1,306 @@
+{
+ "batch": 371,
+ "file": "data/mock-test/computer/ms-office/set-8.json",
+ "subject": "MS Office (Set 8)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 12,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Ctrl + F",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-F|{{keypress|Ctrl|F}}]] || Find",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 1,
+   "answer": "Ctrl + H",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-H|{{keypress|Ctrl|H}}]] || Replace",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 2,
+   "answer": "At the bottom of the page",
+   "source": "https://en.wikipedia.org/wiki/Note_(typography)",
+   "quote": "{{Short description|Text placed at the bottom of a page or at the end of a chapter}}",
+   "verdict": "confirmed",
+   "note": "Footnote redirects to Note (typography), whose short description is the definition"
+  },
+  {
+   "q": 3,
+   "answer": "A page break",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+Enter page break': the Control key table has no Ctrl+Enter row"
+  },
+  {
+   "q": 4,
+   "answer": "Outline view",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Outline view headings': Microsoft Word lists Outline among the views but never says it shows headings"
+  },
+  {
+   "q": 5,
+   "answer": "MAX",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'MAX function': no article documents MAX"
+  },
+  {
+   "q": 6,
+   "answer": "IF",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'IF function logical test': no article documents IF"
+  },
+  {
+   "q": 7,
+   "answer": "Workbook",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "are gathered together to form a \"'''workbook'''\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 8,
+   "answer": "Ctrl + ;",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+semicolon date Excel': no article documents the shortcut"
+  },
+  {
+   "q": 9,
+   "answer": "VLOOKUP",
+   "source": "https://en.wikipedia.org/wiki/Lookup_table",
+   "quote": "<code>VLOOKUP</code> for vertical lookup",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "The column is too narrow",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched '##### column too narrow': no article documents the error marker"
+  },
+  {
+   "q": 11,
+   "answer": "Formatting cells based on conditions",
+   "source": "https://en.wikipedia.org/wiki/Spreadsheet",
+   "quote": "cell formatting may be conditionally applied to data",
+   "verdict": "confirmed",
+   "note": "the sentence describes the feature by its behaviour, not by the menu name"
+  },
+  {
+   "q": 12,
+   "answer": "Ctrl + D",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Ctrl+D duplicate slide': the Control key table gives Ctrl+D as 'Font window', never duplicate"
+  },
+  {
+   "q": 13,
+   "answer": "Design",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Design tab themes': Office 2016 mentions a Design tab for Word, not for PowerPoint themes"
+  },
+  {
+   "q": 14,
+   "answer": "Speaker notes and the next slide",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Presenter View': PowerPoint's mentions of 'Presenter' are all about the product's original name"
+  },
+  {
+   "q": 15,
+   "answer": "A single page of a presentation",
+   "source": "https://en.wikipedia.org/wiki/Slide_show",
+   "quote": "is a [[presentation]] consisting of a series of still images",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "Shift + F5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'Shift+F5': Function key documents F5 but never Shift+F5"
+  },
+  {
+   "q": 17,
+   "answer": "Relational database management system",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Access",
+   "quote": "'''Microsoft Access''' is a [[database management system]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 18,
+   "answer": "AutoNumber",
+   "source": "https://en.wikipedia.org/wiki/AutoNumber",
+   "quote": "is a [[data type|type of data]] used in [[Microsoft Access]] tables to generate an automatically incremented numeric counter",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 19,
+   "answer": "Macro",
+   "source": "https://en.wikipedia.org/wiki/Macro_(computer_science)",
+   "quote": "repetitive sequences of keystrokes and mouse movements can be [[automate]]d",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 20,
+   "answer": "Carbon Copy",
+   "source": "https://en.wikipedia.org/wiki/Carbon_copy",
+   "quote": "\"cc\" is used as a merely formal indication of the distribution of letters to secondary recipients",
+   "verdict": "confirmed",
+   "note": "the article explains cc as the formal marker of secondary recipients; the expansion 'carbon copy' is its own title"
+  },
+  {
+   "q": 21,
+   "answer": "Calendar",
+   "source": "https://en.wikipedia.org/wiki/Microsoft_Outlook",
+   "quote": "also includes functions such as [[Calendaring software|calendaring]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 22,
+   "answer": "Ctrl + C",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "[[Control-C|{{keypress|Ctrl|C}}]] || [[Cut, copy, and paste|Copy]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 23,
+   "answer": "A pre-designed document format",
+   "source": "https://en.wikipedia.org/wiki/Template_(word_processing)",
+   "quote": "refers to a sample [[document]] that has already some details in place",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 24,
+   "answer": "F1",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "list {{keypress|F1}} as the key for Help",
+   "verdict": "confirmed"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "field": "option_as",
+   "was": "Ctrl + F / H / P / D",
+   "now": "Ctrl + F (বিচৰা) / Ctrl + H (ৰিপ্লেইচ) / Ctrl + P (প্ৰিণ্ট) / Ctrl + D (ফণ্ট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + F || Find",
+   "why": "key combinations without Assamese gloss"
+  },
+  {
+   "q": 1,
+   "field": "option_as",
+   "was": "Ctrl + T / H / F / R",
+   "now": "Ctrl + T (ফণ্ট) / Ctrl + H (ৰিপ্লেইচ) / Ctrl + F (বিচৰা) / Ctrl + R (সোঁফালে)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + H || Replace",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 5,
+   "field": "option_as",
+   "was": "LARGE / MAX / MIN / SUM",
+   "now": "LARGE (ডাঙৰ) / MAX (সৰ্বোচ্চ) / MIN (সৰ্বনিম্ন) / SUM (যোগ)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 6,
+   "field": "option_as",
+   "was": "COUNT / NOW / IF / SUM",
+   "now": "COUNT (গণনা) / NOW (এতিয়া) / IF (চৰ্ত পৰীক্ষা) / SUM (যোগ)",
+   "source": null,
+   "quote": null,
+   "why": "bare function names"
+  },
+  {
+   "q": 8,
+   "field": "option_as",
+   "was": "Ctrl + ; / Ctrl + : / Ctrl + D / Ctrl + T",
+   "now": "Ctrl + ; (তাৰিখ) / Ctrl + : (সময়) / Ctrl + D (ফণ্ট) / Ctrl + T (ফণ্ট)",
+   "source": null,
+   "quote": null,
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 9,
+   "field": "option_as",
+   "was": "MATCH / VLOOKUP / HLOOKUP / INDEX",
+   "now": "MATCH (স্থান বিচৰা) / VLOOKUP (উলম্ব সন্ধান) / HLOOKUP (অনুভূমিক সন্ধান) / INDEX (সূচী)",
+   "source": "https://en.wikipedia.org/wiki/Lookup_table",
+   "quote": "VLOOKUP for vertical lookup",
+   "why": "bare function names"
+  },
+  {
+   "q": 12,
+   "field": "option_as",
+   "was": "Ctrl + D / M / N / C",
+   "now": "Ctrl + D (প্ৰতিলিপি) / Ctrl + M (নতুন স্লাইড) / Ctrl + N (নতুন নথি) / Ctrl + C (কপি)",
+   "source": null,
+   "quote": null,
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "Transitions / Design / Home / Insert",
+   "now": "Transitions (সংক্ৰমণ) / Design (ডিজাইন) / Home (হোম) / Insert (ইনছাৰ্ট)",
+   "source": null,
+   "quote": null,
+   "why": "bare tab names"
+  },
+  {
+   "q": 16,
+   "field": "option_as",
+   "was": "Shift + F5 / F5 / Ctrl + F5 / Alt + F5",
+   "now": "Shift + F5 (চলিত স্লাইডৰ পৰা) / F5 (আৰম্ভণিৰ পৰা) / Ctrl + F5 (নাই) / Alt + F5 (নাই)",
+   "source": null,
+   "quote": null,
+   "why": "bare function keys"
+  },
+  {
+   "q": 20,
+   "field": "option_as",
+   "was": "Carbon Copy / Blind Carbon Copy / Computer Copy / Common Copy",
+   "now": "Carbon Copy (প্ৰতিলিপি) / Blind Carbon Copy (অন্ধ প্ৰতিলিপি) / Computer Copy (ভুল) / Common Copy (ভুল)",
+   "source": "https://en.wikipedia.org/wiki/Carbon_copy",
+   "quote": "cc is used as a merely formal indication of the distribution of letters to secondary recipients",
+   "why": "English-only expansions in the Assamese list"
+  },
+  {
+   "q": 22,
+   "field": "option_as",
+   "was": "Ctrl + V / Z / C / X",
+   "now": "Ctrl + V (পেষ্ট) / Ctrl + Z (আনডু) / Ctrl + C (কপি) / Ctrl + X (কাট)",
+   "source": "https://en.wikipedia.org/wiki/Control_key",
+   "quote": "Ctrl + C || Copy",
+   "why": "key combinations without gloss"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "F1 / F2 / F5 / F7",
+   "now": "F1 (সহায়) / F2 (সম্পাদনা) / F5 (ৰিফ্ৰেশ) / F7 (বানান)",
+   "source": "https://en.wikipedia.org/wiki/Function_key",
+   "quote": "F1 as the key for Help",
+   "why": "bare function keys"
+  }
+ ],
+ "deep_check": {
+  "summary": "15 of 25 answers carry a Wikipedia quote and no stem needed repair: crosscheck A/C/E/F were 0 on arrival. Three narrow pages did the work: AutoNumber ('a type of data used in Microsoft Access tables to generate an automatically incremented numeric counter'), Lookup table ('VLOOKUP for vertical lookup') and Note (typography), which is where Footnote redirects and whose short description is the definition. Spreadsheet carried two answers, the workbook and conditional formatting. Ten answers are product facts no article documents: Ctrl+Enter, Outline view, MAX, IF, Ctrl+; , #####, Ctrl+D as duplicate, the Design tab, Presenter View and Shift+F5. Two of those are sharp negatives: Control key has no Ctrl+Enter row and no M row, and Function key documents F5 but never Shift+F5."
+ },
+ "blind_full": {
+  "seed": 371,
+  "answered": 25,
+  "correct": 25
+ }
+}

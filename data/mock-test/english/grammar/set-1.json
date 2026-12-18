@@ -10,26 +10,26 @@
       },
       "options": [
         {
-          "en": "a",
-          "as": "a"
+          "en": "an",
+          "as": "an (এটা)"
         },
         {
-          "en": "an",
-          "as": "an"
+          "en": "a",
+          "as": "a (এটা)"
         },
         {
           "en": "the",
-          "as": "the"
+          "as": "the (নিৰ্দিষ্ট)"
         },
         {
           "en": "no article",
           "as": "প্ৰবন্ধ নাই"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "'Honest' begins with a vowel sound, so 'an' is used.",
-        "as": "'honest' ৰ উচ্চাৰণ স্বৰবৰ্ণৰ ধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়।"
+        "en": "The h in 'honest' is silent, so the word opens with the vowel sound /ɒ/ and takes 'an' before it, not 'a'.",
+        "as": "'honest' ৰ h টো নিমাত, সেয়ে শব্দটো স্বৰবৰ্ণৰ ধ্বনিৰে আৰম্ভ হয় আৰু তাৰ আগত 'a' নহয়, 'an' ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -40,25 +40,25 @@
       "options": [
         {
           "en": "A",
-          "as": "A"
-        },
-        {
-          "en": "An",
-          "as": "An"
+          "as": "A (এটা)"
         },
         {
           "en": "The",
-          "as": "The"
+          "as": "The (নিৰ্দিষ্ট)"
+        },
+        {
+          "en": "An",
+          "as": "An (এটা)"
         },
         {
           "en": "No article",
           "as": "প্ৰবন্ধ নাই"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "'The' is used before the names of rivers.",
-        "as": "নদীৰ নামৰ আগত 'The' ব্যৱহাৰ হয়।"
+        "en": "Names of rivers take the definite article, so 'The Ganga' is correct and the capital T is kept at the start.",
+        "as": "নদীৰ নামৰ আগত নিৰ্দিষ্ট প্ৰবন্ধ 'the' ব্যৱহাৰ হয়, সেয়ে 'The Ganga' শুদ্ধ আৰু আৰম্ভণিতে T ডাঙৰ আখৰে থাকে।"
       }
     },
     {
@@ -68,26 +68,26 @@
       },
       "options": [
         {
-          "en": "a",
-          "as": "a"
+          "en": "the",
+          "as": "the (নিৰ্দিষ্ট)"
         },
         {
           "en": "an",
-          "as": "an"
+          "as": "an (এটা)"
         },
         {
-          "en": "the",
-          "as": "the"
+          "en": "a",
+          "as": "a (এটা)"
         },
         {
           "en": "no article",
           "as": "প্ৰবন্ধ নাই"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "'Unique' begins with the consonant sound 'yu', so 'a' is used.",
-        "as": "'unique' ৰ উচ্চাৰণ 'yu' ব্যঞ্জন ধ্বনিৰে আৰম্ভ হয়, সেয়ে 'a' ব্যৱহাৰ হয়।"
+        "en": "'Unique' starts with the consonant sound /j/, so it takes 'a' even though the first letter is a vowel.",
+        "as": "'unique' ৰ উচ্চাৰণ /j/ ব্যঞ্জন ধ্বনিৰে আৰম্ভ হয়, সেয়ে প্ৰথম আখৰ স্বৰবৰ্ণ হ'লেও ইয়াৰ আগত 'a' ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -98,25 +98,25 @@
       "options": [
         {
           "en": "childs",
-          "as": "childs"
+          "as": "childs (অশুদ্ধ)"
         },
         {
           "en": "childes",
-          "as": "childes"
-        },
-        {
-          "en": "children",
-          "as": "children"
+          "as": "childes (অশুদ্ধ)"
         },
         {
           "en": "childrens",
-          "as": "childrens"
+          "as": "childrens (অশুদ্ধ)"
+        },
+        {
+          "en": "children",
+          "as": "children (শুদ্ধ বহুবচন)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The plural of 'child' is 'children'.",
-        "as": "'child' ৰ বহুবচন হৈছে 'children'।"
+        "en": "'Child' is an old irregular noun whose plural 'children' is formed without adding an s at the end of it.",
+        "as": "'child' এটা পুৰণি অনিয়মিত বিশেষ্য, যাৰ বহুবচন 'children' শেষত s নোলগাকৈয়ে গঠন হয়, 'childs' নহয় কেতিয়াও।"
       }
     },
     {
@@ -126,26 +126,26 @@
       },
       "options": [
         {
-          "en": "oxes",
-          "as": "oxes"
+          "en": "oxen",
+          "as": "oxen (শুদ্ধ বহুবচন)"
         },
         {
-          "en": "oxen",
-          "as": "oxen"
+          "en": "oxes",
+          "as": "oxes (অশুদ্ধ)"
         },
         {
           "en": "oxs",
-          "as": "oxs"
+          "as": "oxs (অশুদ্ধ)"
         },
         {
           "en": "ox",
-          "as": "ox"
+          "as": "ox (একবচন)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The plural of 'ox' is 'oxen'.",
-        "as": "'ox' ৰ বহুবচন হৈছে 'oxen'।"
+        "en": "'Ox' keeps the Old English plural 'oxen', which adds -en instead of the usual -s, so 'oxes' is wrong.",
+        "as": "'ox' এ পুৰণি ইংৰাজী বহুবচন 'oxen' ৰাখে, যি সাধাৰণ -s ৰ সলনি -en যোগ কৰি গঠন হয়, সেয়ে 'oxes' অশুদ্ধ।"
       }
     },
     {
@@ -156,25 +156,25 @@
       "options": [
         {
           "en": "strongly",
-          "as": "strongly"
-        },
-        {
-          "en": "strengthen",
-          "as": "strengthen"
+          "as": "strongly (ক্ৰিয়া বিশেষণ)"
         },
         {
           "en": "strength",
-          "as": "strength"
+          "as": "strength (বিমূৰ্ত বিশেষ্য)"
+        },
+        {
+          "en": "strengthen",
+          "as": "strengthen (ক্ৰিয়া)"
         },
         {
           "en": "stronger",
-          "as": "stronger"
+          "as": "stronger (তুলনামূলক)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The abstract noun of 'strong' is 'strength'.",
-        "as": "'strong' ৰ ভাৱবাচক বিশেষ্য হৈছে 'strength'।"
+        "en": "The abstract noun 'strength' names the quality itself, while 'strongly' is an adverb and 'strengthen' a verb.",
+        "as": "বিমূৰ্ত বিশেষ্য 'strength' এ গুণটোৰ নাম কয়, আনহাতে 'strongly' ক্ৰিয়া বিশেষণ আৰু 'strengthen' ক্ৰিয়া হয়।"
       }
     },
     {
@@ -185,25 +185,25 @@
       "options": [
         {
           "en": "flock",
-          "as": "flock"
-        },
-        {
-          "en": "herd",
-          "as": "herd"
+          "as": "flock (চৰাইৰ দল)"
         },
         {
           "en": "swarm",
-          "as": "swarm"
+          "as": "swarm (মৌমাখিৰ দল)"
+        },
+        {
+          "en": "herd",
+          "as": "herd (গৰুৰ দল)"
         },
         {
           "en": "pack",
-          "as": "pack"
+          "as": "pack (কুকুৰৰ দল)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "'Herd' is the collective noun used for a group of cattle.",
-        "as": "গৰুৰ গোটৰ বাবে ব্যৱহৃত collective noun হৈছে 'herd'।"
+        "en": "A group of cattle is called a herd, while flock suits birds, swarm suits bees and pack suits hunting dogs.",
+        "as": "গৰুৰ দলক herd বোলে, আনহাতে flock চৰাইলৈ, swarm মৌমাখিলৈ আৰু pack চিকাৰী কুকুৰলৈ ব্যৱহাৰ কৰা হয় সদায়।"
       }
     },
     {
@@ -214,25 +214,25 @@
       "options": [
         {
           "en": "which",
-          "as": "which"
+          "as": "which (বস্তুৰ বাবে)"
         },
         {
           "en": "whom",
-          "as": "whom"
-        },
-        {
-          "en": "who",
-          "as": "who"
+          "as": "whom (কৰ্মৰ বাবে)"
         },
         {
           "en": "whose",
-          "as": "whose"
+          "as": "whose (অধিকাৰৰ বাবে)"
+        },
+        {
+          "en": "who",
+          "as": "who (কৰ্তাৰ বাবে)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "'Who' is used as the subject relative pronoun for a person.",
-        "as": "ব্যক্তিৰ বাবে কৰ্তা হিচাপে relative pronoun 'who' ব্যৱহাৰ হয়।"
+        "en": "The relative pronoun is the subject of the verb 'won', so the subject form 'who' is the one that fits here.",
+        "as": "relative pronoun টো 'won' ক্ৰিয়াৰ কৰ্তা, সেয়ে ইয়াত কৰ্তাৰ ৰূপ 'who' খাপ খায়, 'whom' নহয় কেতিয়াও।"
       }
     },
     {
@@ -242,26 +242,26 @@
       },
       "options": [
         {
-          "en": "who",
-          "as": "who"
+          "en": "whom",
+          "as": "whom (কৰ্মৰ বাবে)"
         },
         {
-          "en": "whom",
-          "as": "whom"
+          "en": "who",
+          "as": "who (কৰ্তাৰ বাবে)"
         },
         {
           "en": "which",
-          "as": "which"
+          "as": "which (বস্তুৰ বাবে)"
         },
         {
           "en": "what",
-          "as": "what"
+          "as": "what (প্ৰশ্নৰ বাবে)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "'Whom' is used as the object of a verb or preposition.",
-        "as": "ক্ৰিয়া বা পূৰ্বসৰ্গৰ object হিচাপে 'whom' ব্যৱহাৰ হয়।"
+        "en": "The pronoun is the object of the verb 'met', so the object form 'whom' is used instead of the subject 'who'.",
+        "as": "সৰ্বনামটো 'met' ক্ৰিয়াৰ কৰ্ম, সেয়ে কৰ্তাৰ ৰূপ 'who' ৰ সলনি কৰ্মৰ ৰূপ 'whom' ব্যৱহাৰ কৰা হয় ইয়াত।"
       }
     },
     {
@@ -272,25 +272,25 @@
       "options": [
         {
           "en": "him",
-          "as": "him"
-        },
-        {
-          "en": "his",
-          "as": "his"
+          "as": "him (তেওঁক)"
         },
         {
           "en": "himself",
-          "as": "himself"
+          "as": "himself (নিজকে)"
+        },
+        {
+          "en": "his",
+          "as": "his (তেওঁৰ)"
         },
         {
           "en": "he",
-          "as": "he"
+          "as": "he (তেওঁ)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "'Himself' is the reflexive pronoun used here.",
-        "as": "ইয়াত reflexive pronoun হিচাপে 'himself' ব্যৱহাৰ হৈছে।"
+        "en": "The action falls back on the doer, so the reflexive pronoun 'himself' is needed after the verb 'hurt'.",
+        "as": "কাৰ্যটো কৰোঁতাৰ ওপৰতেই ঘূৰি আহে, সেয়ে 'hurt' ক্ৰিয়াৰ পিছত আত্মবাচক সৰ্বনাম 'himself' প্ৰয়োজন হয়।"
       }
     },
     {
@@ -304,22 +304,22 @@
           "as": "বিশেষণ"
         },
         {
-          "en": "Adverb",
-          "as": "ক্ৰিয়া বিশেষণ"
-        },
-        {
           "en": "Noun",
           "as": "বিশেষ্য"
+        },
+        {
+          "en": "Adverb",
+          "as": "ক্ৰিয়া বিশেষণ"
         },
         {
           "en": "Verb",
           "as": "ক্ৰিয়া"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "'Quickly' describes how an action is done, so it is an adverb.",
-        "as": "'quickly' য়ে কাৰ্য কেনেকৈ কৰা হয় বৰ্ণনা কৰে, সেয়ে ই adverb।"
+        "en": "'Quickly' tells how the action happens, which is the work of an adverb rather than an adjective or noun.",
+        "as": "'quickly' য়ে কাৰ্য কেনেকৈ হয় কয়, যি ক্ৰিয়া বিশেষণৰ কাম, বিশেষণ বা বিশেষ্যৰ কাম নহয় কেতিয়াও নহয়।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "'Brave' describes the noun 'boy', so it is an adjective.",
-        "as": "'brave' য়ে 'boy' noun ৰ বৰ্ণনা কৰে, সেয়ে ই adjective।"
+        "en": "'Brave' stands before the noun 'boy' and describes it, which makes the word an adjective in this sentence.",
+        "as": "'brave' শব্দটো 'boy' বিশেষ্যৰ আগত থাকি তাৰ বৰ্ণনা কৰে, সেয়ে এই বাক্যত ই বিশেষণ হিচাপে থাকে সদায়েই।"
       }
     },
     {
@@ -358,12 +358,12 @@
       },
       "options": [
         {
-          "en": "Plural countable noun",
-          "as": "বহুবচন গণনীয় বিশেষ্য"
-        },
-        {
           "en": "Uncountable noun",
           "as": "অগণনীয় বিশেষ্য"
+        },
+        {
+          "en": "Plural countable noun",
+          "as": "বহুবচন গণনীয় বিশেষ্য"
         },
         {
           "en": "Proper noun",
@@ -374,10 +374,10 @@
           "as": "সমষ্টিবাচক বিশেষ্য"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "'News' looks plural but is an uncountable noun.",
-        "as": "'news' ৰূপত বহুবচন যেন লাগিলেও ই uncountable noun।"
+        "en": "'News' ends in s but names one idea and cannot be counted, so it is an uncountable noun, not a plural.",
+        "as": "'news' ৰ শেষত s থাকিলেও ই এটা ধাৰণাহে কয় আৰু গণনীয় নহয়, সেয়ে ই বহুবচন নহয়, অগণনীয় বিশেষ্য হয়।"
       }
     },
     {
@@ -388,25 +388,25 @@
       "options": [
         {
           "en": "The news are true.",
-          "as": "The news are true."
+          "as": "The news are true. (অশুদ্ধ)"
         },
         {
           "en": "The news is true.",
-          "as": "The news is true."
+          "as": "The news is true. (শুদ্ধ)"
         },
         {
           "en": "The news were true.",
-          "as": "The news were true."
+          "as": "The news were true. (অশুদ্ধ)"
         },
         {
           "en": "The news have true.",
-          "as": "The news have true."
+          "as": "The news have true. (অশুদ্ধ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "'News' is uncountable, so it takes the singular verb 'is'.",
-        "as": "'news' uncountable, সেয়ে ই singular verb 'is' লয়।"
+        "en": "Because 'news' is uncountable it takes a singular verb, so 'The news is true' is the correct sentence.",
+        "as": "'news' অগণনীয় হোৱাৰ বাবে একবচন ক্ৰিয়া লয়, সেয়ে 'The news is true' শুদ্ধ বাক্য, 'are' নহয় কেতিয়াও।"
       }
     },
     {
@@ -417,25 +417,25 @@
       "options": [
         {
           "en": "many",
-          "as": "many"
+          "as": "many (বহুত, গণনীয়)"
         },
         {
           "en": "few",
-          "as": "few"
+          "as": "few (কম, গণনীয়)"
         },
         {
           "en": "little",
-          "as": "little"
+          "as": "little (অলপ, অগণনীয়)"
         },
         {
           "en": "several",
-          "as": "several"
+          "as": "several (কেইবাটাও)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "'Little' is used with uncountable nouns to mean a small amount.",
-        "as": "uncountable noun ৰ সৈতে অলপ পৰিমাণ বুজাবলৈ 'little' ব্যৱহাৰ হয়।"
+        "en": "'Milk' cannot be counted, so the small quantity is expressed with 'little' rather than 'few' or 'many'.",
+        "as": "'milk' গণিব নোৱাৰি, সেয়ে অলপ পৰিমাণ বুজাবলৈ 'few' বা 'many' ৰ সলনি 'little' ব্যৱহাৰ কৰা হয় সদায়েই।"
       }
     },
     {
@@ -446,25 +446,25 @@
       "options": [
         {
           "en": "much",
-          "as": "much"
+          "as": "much (বহুত, অগণনীয়)"
         },
         {
           "en": "little",
-          "as": "little"
-        },
-        {
-          "en": "many",
-          "as": "many"
+          "as": "little (অলপ, অগণনীয়)"
         },
         {
           "en": "a little",
-          "as": "a little"
+          "as": "a little (অলপ, অগণনীয়)"
+        },
+        {
+          "en": "many",
+          "as": "many (বহুত, গণনীয়)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "'Many' is used with countable plural nouns.",
-        "as": "গণনাযোগ্য বহুবচন noun ৰ সৈতে 'many' ব্যৱহাৰ হয়।"
+        "en": "'Friends' can be counted one by one, so the plural quantifier 'many' is used here, not 'much' or 'a little'.",
+        "as": "'friends' গণিব পাৰি, সেয়ে ইয়াত বহুবচন নিৰ্দেশক 'many' ব্যৱহাৰ হয়, 'much' বা 'a little' নহয় কেতিয়াও।"
       }
     },
     {
@@ -474,12 +474,12 @@
       },
       "options": [
         {
-          "en": "Almost none",
-          "as": "প্ৰায় একো নাই"
-        },
-        {
           "en": "Some, but not many",
           "as": "কিছুমান, কিন্তু বেছি নহয়"
+        },
+        {
+          "en": "Almost none",
+          "as": "প্ৰায় একো নাই"
         },
         {
           "en": "A large number",
@@ -490,10 +490,10 @@
           "as": "একেবাৰে নাই"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "'A few' means some, but not many.",
-        "as": "'a few' মানে অলপ, কিন্তু বেছি নহয়।"
+        "en": "The phrase 'a few' points to a small number that still exists, so it means some, but not many of them.",
+        "as": "'a few' এ এতিয়াও থকা সৰু সংখ্যা এটালৈ ইংগিত কৰে, সেয়ে ইয়াৰ অৰ্থ কিছুমান, কিন্তু বেছি নহয় বুলি কয়।"
       }
     },
     {
@@ -504,25 +504,25 @@
       "options": [
         {
           "en": "gooder",
-          "as": "gooder"
-        },
-        {
-          "en": "more good",
-          "as": "more good"
+          "as": "gooder (অশুদ্ধ)"
         },
         {
           "en": "best",
-          "as": "best"
+          "as": "best (সৰ্বোচ্চ)"
+        },
+        {
+          "en": "more good",
+          "as": "more good (অশুদ্ধ)"
         },
         {
           "en": "better",
-          "as": "better"
+          "as": "better (তুলনামূলক)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The superlative degree of 'good' is 'best'.",
-        "as": "'good' ৰ superlative degree হৈছে 'best'।"
+        "en": "'Good' is irregular and changes to 'better' and 'best', so the superlative degree of the word is 'best'.",
+        "as": "'good' অনিয়মিত, ই 'better' আৰু 'best' লৈ সলনি হয়, সেয়ে ইয়াৰ সৰ্বোচ্চ ডিগ্ৰী 'best' হয় সদায়েই।"
       }
     },
     {
@@ -533,25 +533,25 @@
       "options": [
         {
           "en": "beautifuller",
-          "as": "beautifuller"
-        },
-        {
-          "en": "more beautiful",
-          "as": "more beautiful"
+          "as": "beautifuller (অশুদ্ধ)"
         },
         {
           "en": "most beautiful",
-          "as": "most beautiful"
+          "as": "most beautiful (সৰ্বোচ্চ)"
+        },
+        {
+          "en": "more beautiful",
+          "as": "more beautiful (তুলনামূলক)"
         },
         {
           "en": "beautifuler",
-          "as": "beautifuler"
+          "as": "beautifuler (অশুদ্ধ)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Longer adjectives like 'beautiful' form the comparative with 'more'.",
-        "as": "'beautiful' ৰ দৰে দীঘল adjective য়ে 'more' ৰ সৈতে comparative গঠন কৰে।"
+        "en": "Adjectives of three syllables or more take 'more' for the comparative, so 'more beautiful' is correct.",
+        "as": "তিনি অক্ষৰ বা তাতোধিকৰ বিশেষণে তুলনামূলক ৰূপত 'more' লয়, সেয়ে 'more beautiful' শুদ্ধ হয় সদায়।"
       }
     },
     {
@@ -562,25 +562,25 @@
       "options": [
         {
           "en": "a",
-          "as": "a"
+          "as": "a (এটা)"
         },
         {
           "en": "an",
-          "as": "an"
-        },
-        {
-          "en": "the",
-          "as": "the"
+          "as": "an (এটা)"
         },
         {
           "en": "no article",
           "as": "প্ৰবন্ধ নাই"
+        },
+        {
+          "en": "the",
+          "as": "the (নিৰ্দিষ্ট)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "'The' is used before a superlative degree.",
-        "as": "superlative degree ৰ আগত 'the' ব্যৱহাৰ হয়।"
+        "en": "A superlative such as 'highest' needs the definite article, so 'the' is placed before it in the sentence.",
+        "as": "'highest' ৰ দৰে সৰ্বোচ্চ ডিগ্ৰীৰ আগত নিৰ্দিষ্ট প্ৰবন্ধ লাগে, সেয়ে বাক্যত তাৰ আগত 'the' বহে সদায়।"
       }
     },
     {
@@ -590,12 +590,12 @@
       },
       "options": [
         {
-          "en": "Personal pronoun",
-          "as": "ব্যক্তিবাচক সৰ্বনাম"
-        },
-        {
           "en": "Demonstrative adjective",
           "as": "নিৰ্দেশক বিশেষণ"
+        },
+        {
+          "en": "Personal pronoun",
+          "as": "ব্যক্তিবাচক সৰ্বনাম"
         },
         {
           "en": "Relative pronoun",
@@ -606,10 +606,10 @@
           "as": "প্ৰশ্নবাচক সৰ্বনাম"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "'This' points to a noun, so it acts as a demonstrative adjective.",
-        "as": "'this' য়ে এটা noun লৈ ইংগিত কৰে, সেয়ে ই demonstrative adjective।"
+        "en": "'This' points at a particular book and stands before a noun, so it works as a demonstrative adjective here.",
+        "as": "'this' এ এটা নিৰ্দিষ্ট কিতাপলৈ ইংগিত কৰি বিশেষ্যৰ আগত থাকে, সেয়ে ইয়াত ই নিৰ্দেশক বিশেষণ হয় সদায়।"
       }
     },
     {
@@ -620,54 +620,54 @@
       "options": [
         {
           "en": "This book is my.",
-          "as": "This book is my."
+          "as": "This book is my. (অশুদ্ধ)"
         },
         {
           "en": "This book is mine.",
-          "as": "This book is mine."
+          "as": "This book is mine. (শুদ্ধ)"
         },
         {
           "en": "This book is I.",
-          "as": "This book is I."
+          "as": "This book is I. (অশুদ্ধ)"
         },
         {
           "en": "This book is me.",
-          "as": "This book is me."
+          "as": "This book is me. (অশুদ্ধ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "'Mine' is the correct possessive pronoun here.",
-        "as": "ইয়াত শুদ্ধ possessive pronoun হৈছে 'mine'।"
+        "en": "A possessive pronoun stands alone after the verb, so 'mine' is right where 'my' would need a noun after it.",
+        "as": "সম্বন্ধবাচক সৰ্বনাম ক্ৰিয়াৰ পিছত অকলে থাকে, সেয়ে 'mine' শুদ্ধ, 'my' ৰ পিছত বিশেষ্য লাগিলহেঁতেন সদায়।"
       }
     },
     {
       "q": {
-        "en": "Two persons looking at each other use:",
-        "as": "দুজনে ইজনে সিজনক চালে ব্যৱহাৰ হয়:"
+        "en": "Which pronoun pair suits a sentence about two people only?",
+        "as": "কেৱল দুজন ব্যক্তিৰ কথা কোৱা বাক্যত কোন সৰ্বনাম যুগল উপযুক্ত?"
       },
       "options": [
         {
           "en": "one another",
-          "as": "one another"
-        },
-        {
-          "en": "each other",
-          "as": "each other"
+          "as": "one another (দুইৰ অধিকৰ বাবে)"
         },
         {
           "en": "themselves",
-          "as": "themselves"
+          "as": "themselves (নিজে)"
+        },
+        {
+          "en": "each other",
+          "as": "each other (দুজনৰ বাবে)"
         },
         {
           "en": "anyone",
-          "as": "anyone"
+          "as": "anyone (যিকোনো এজন)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "'Each other' is used for two persons.",
-        "as": "দুজন ব্যক্তিৰ বাবে 'each other' ব্যৱহাৰ হয়।"
+        "en": "English keeps 'each other' for two people and 'one another' for more than two, so two takes 'each other'.",
+        "as": "ইংৰাজীত দুজনৰ বাবে 'each other' আৰু দুজনৰ অধিকৰ বাবে 'one another' ৰখা হয়, সেয়ে দুজনত 'each other'।"
       }
     },
     {
@@ -678,25 +678,25 @@
       "options": [
         {
           "en": "heroin",
-          "as": "heroin"
-        },
-        {
-          "en": "heroine",
-          "as": "heroine"
-        },
-        {
-          "en": "heroess",
-          "as": "heroess"
+          "as": "heroin (মাদক)"
         },
         {
           "en": "hera",
-          "as": "hera"
+          "as": "hera (অশুদ্ধ)"
+        },
+        {
+          "en": "heroess",
+          "as": "heroess (অশুদ্ধ)"
+        },
+        {
+          "en": "heroine",
+          "as": "heroine (নাৰী ৰূপ)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The feminine of 'hero' is 'heroine'.",
-        "as": "'hero' ৰ স্ত্ৰীলিংগ হৈছে 'heroine'।"
+        "en": "The feminine of 'hero' adds -ine to give 'heroine', while 'heroin' is a drug and 'heroess' is not a word.",
+        "as": "'hero' ৰ স্ত্ৰীলিঙ্গত -ine যোগ হৈ 'heroine' হয়, আনহাতে 'heroin' এটা মাদক আৰু 'heroess' শব্দ নহয় কেতিয়াও।"
       }
     },
     {
@@ -706,26 +706,26 @@
       },
       "options": [
         {
-          "en": "a",
-          "as": "a"
+          "en": "the",
+          "as": "the (নিৰ্দিষ্ট)"
         },
         {
           "en": "an",
-          "as": "an"
+          "as": "an (এটা)"
         },
         {
-          "en": "the",
-          "as": "the"
+          "en": "a",
+          "as": "a (এটা)"
         },
         {
           "en": "no article",
           "as": "প্ৰবন্ধ নাই"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "'The' is used before an adjective to refer to a whole class of people.",
-        "as": "adjective ৰ আগত 'the' ব্যৱহাৰ কৰি এটা শ্ৰেণীৰ লোকক বুজোৱা হয়।"
+        "en": "'The' with an adjective such as 'poor' names a whole class of people, so 'the poor' is the correct form.",
+        "as": "'poor' ৰ দৰে বিশেষণৰ আগত 'the' দিলে এটা গোটৰ মানুহক বুজায়, সেয়ে 'the poor' শুদ্ধ ৰূপ হয় সদায়ে।"
       }
     }
   ]

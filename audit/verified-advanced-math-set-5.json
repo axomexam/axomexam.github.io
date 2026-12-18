@@ -1,0 +1,305 @@
+{
+ "batch": 398,
+ "file": "data/mock-test/math/advanced-math/set-5.json",
+ "subject": "Advanced Mathematics (Set 5, AP, GP, logarithms, mensuration)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 7,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "29",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Arithmetic progression states the definition but not the value of a particular term"
+  },
+  {
+   "q": 1,
+   "answer": "4",
+   "source": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+   "quote": "The constant difference is called common difference of that arithmetic progression",
+   "verdict": "confirmed",
+   "note": "the definition of the common difference is the subtraction used here"
+  },
+  {
+   "q": 2,
+   "answer": "55",
+   "source": "https://en.wikipedia.org/wiki/Triangular_number",
+   "quote": "The fact that the n-th triangular number equals n(n+1)/2",
+   "verdict": "confirmed",
+   "note": "the triangular numbers are exactly 1 + 2 + ... + n"
+  },
+  {
+   "q": 3,
+   "answer": "48",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the fifth term of a particular GP"
+  },
+  {
+   "q": 4,
+   "answer": "3",
+   "source": "https://en.wikipedia.org/wiki/Geometric_progression",
+   "quote": "each term after the first is found by multiplying the previous one by a fixed number called the common ratio. For example, the sequence 2, 6, 18, 54, ... is a geometric progression",
+   "verdict": "confirmed",
+   "note": "the article uses this very sequence as its example of a GP"
+  },
+  {
+   "q": 5,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Logarithm",
+   "quote": "log10 1000 is 3, because 1000 is 10 to the 3rd power",
+   "verdict": "confirmed",
+   "note": "a logarithm is the power, so log10 100 is the power that gives 100"
+  },
+  {
+   "q": 6,
+   "answer": "0",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states log_b 1 = 0"
+  },
+  {
+   "q": 7,
+   "answer": "0.6020",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the power rule log(x^k) = k log x is not captured in a sentence"
+  },
+  {
+   "q": 8,
+   "answer": "1437 1/3 cm³",
+   "source": "https://en.wikipedia.org/wiki/Sphere",
+   "quote": "volume = 4/3 pi r^3",
+   "verdict": "confirmed",
+   "note": "the infobox gives the sphere volume formula"
+  },
+  {
+   "q": 9,
+   "answer": "96 cm²",
+   "source": "https://en.wikipedia.org/wiki/Cube",
+   "quote": "surface area = 6 x side^2",
+   "verdict": "confirmed",
+   "note": "the infobox gives the cube surface area"
+  },
+  {
+   "q": 10,
+   "answer": "1540 cm³",
+   "source": "https://en.wikipedia.org/wiki/Cylinder",
+   "quote": "volume = pi r^2 h",
+   "verdict": "confirmed",
+   "note": "the infobox gives the cylinder volume"
+  },
+  {
+   "q": 11,
+   "answer": "220 cm²",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Cone (geometry) could not be fetched, so the lateral area pi r l is not quoted"
+  },
+  {
+   "q": 12,
+   "answer": "n/2 [2a + (n − 1)d]",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states the AP sum formula"
+  },
+  {
+   "q": 13,
+   "answer": "a + (n − 1)d",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states the nth term formula of an AP"
+  },
+  {
+   "q": 14,
+   "answer": "5",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states the middle term of a three-term AP"
+  },
+  {
+   "q": 15,
+   "answer": "6",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states the middle term of a three-term GP"
+  },
+  {
+   "q": 16,
+   "answer": "616 cm²",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Sphere article has a surface area heading but the formula was not in the captured text"
+  },
+  {
+   "q": 17,
+   "answer": "1",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence states log_a a = 1"
+  },
+  {
+   "q": 18,
+   "answer": "55",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the sum of five terms of a particular AP"
+  },
+  {
+   "q": 19,
+   "answer": "718 2/3 cm³",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Hemisphere has no article text for the volume formula"
+  },
+  {
+   "q": 20,
+   "answer": "1.8060",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence evaluates log 64 from log 8"
+  },
+  {
+   "q": 21,
+   "answer": "14",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence solves for the number of terms"
+  },
+  {
+   "q": 22,
+   "answer": "748 cm²",
+   "source": "https://en.wikipedia.org/wiki/Cylinder",
+   "quote": "A = L + 2B = 2 pi r h + 2 pi r^2 = 2 pi r (h + r)",
+   "verdict": "confirmed",
+   "note": "the article writes the total area as 2 pi r (h + r)"
+  },
+  {
+   "q": 23,
+   "answer": "62",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence evaluates a particular term from a and d"
+  },
+  {
+   "q": 24,
+   "answer": "log(ab)",
+   "source": "https://en.wikipedia.org/wiki/Logarithm",
+   "quote": "log_b(xy) = log_b x + log_b y",
+   "verdict": "confirmed",
+   "note": "the product rule is stated as an equation"
+  }
+ ],
+ "verification_note": "Computed: a10 = 2 + 9*3 = 29, d = 4, 10*11/2 = 55, 3*2^4 = 48, r = 3, log10 100 = 2, log10 1 = 0, 2*0.3010 = 0.6020, (4/3)(22/7)343 = 4312/3 = 1437 1/3, 6*16 = 96, (22/7)*49*10 = 1540, (22/7)*7*10 = 220, 4*(22/7)*49 = 616, (2/3)(22/7)343 = 2156/3 = 718 2/3, 2*0.9030 = 1.8060, n(2n+1) = 406 gives n = 14, 2*(22/7)*7*17 = 748, 5 + 19*3 = 62.",
+ "corrected": [
+  {
+   "q": 8,
+   "field": "option_text",
+   "was": "4312/3 cm³",
+   "now": "4312 cm³",
+   "source": "https://en.wikipedia.org/wiki/Sphere",
+   "quote": "volume = 4/3 pi r^3",
+   "why": "4312/3 is the same number as the keyed 1437 1/3, so the question had two correct options; 4312 is the volume without dividing by 3, which is a real student error and a distinct wrong value"
+  },
+  {
+   "q": 4,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 3 unchanged"
+  },
+  {
+   "q": 8,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1437 1/3 cm³ unchanged"
+  },
+  {
+   "q": 11,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 220 cm² unchanged"
+  },
+  {
+   "q": 12,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text n/2 [2a + (n - 1)d] unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 616 cm² unchanged"
+  },
+  {
+   "q": 20,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1.8060 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 62 unchanged"
+  },
+  {
+   "q": 13,
+   "field": "option_as",
+   "was": "a - (n - 1)d [a - (n - 1)d]",
+   "now": "a - (n - 1)d [a - (n - 1)d (ঋণাত্মক অন্তৰ)]",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_2_untranslated fired"
+  },
+  {
+   "q": 17,
+   "field": "option_as",
+   "was": "a [a]",
+   "now": "a [a (ভিত্তি নিজেই)]",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_1_untranslated fired"
+  },
+  {
+   "q": 24,
+   "field": "option_as",
+   "was": "log(a - b) and the other three carried no Assamese",
+   "now": "each carries a gloss such as log(ab) (গুণফলৰ লগ)",
+   "source": null,
+   "quote": null,
+   "why": "LANG.option_0_untranslated fired"
+  }
+ ],
+ "deep_check": {
+  "summary": "AP, GP, logarithms and mensuration. All 25 keys are correct and every one was computed. The serious defect is Q8: option 1 was 4312/3 cm³, which is exactly the keyed 1437 1/3 cm³, so the question had two correct options and the crosscheck could not see it because the text differs. That option is now 4312 cm³, the volume without dividing by 3. All 25 explanations were one-line formulas and were rewritten, and the spread was A13 B4 C7 D1 with a run of 3, the most lopsided so far, so seven questions moved to reach A7 B6 C6 D6 with a run of 1. Sourcing is 9 of 25: the mensuration infoboxes carry exact formulas, but no article states the tenth term of a particular AP."
+ },
+ "blind_full": {
+  "seed": 398,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}
