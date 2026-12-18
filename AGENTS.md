@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 385 (batches 1 to 385) |
+| Audited with a ledger | 386 (batches 1 to 386) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 97 files, 2,425 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..2 done |
-| Questions scanned | 14,291 |
+| Left | 96 files, 2,400 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..3 done |
+| Questions scanned | 14,316 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,132 |
+| Explanations improved | 12,156 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-3.json` (batch 386) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-4.json` (batch 387) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 386, the cleanest file on facts and the worst on prose
+
+`english/vocabulary/set-3.json`, strict mode: 0 wrong keys, 0 duplicates, 0 structural, 7 of 25 quoted, blind read
+**25/25**.
+
+- Facts were clean because the dedup sweep and the one-word scan had already paid for this file. **24 of the 25
+  explanations were still one-liners** ("'Concise' is a synonym of 'brief'."). A clean fact sheet is not a finished
+  file.
+- Two keys needed a real judgement call: Q22 keys *oculist* when the modern word is *ophthalmologist* - both name
+  the eye specialist, the option set has no competing correct term, so the key stands and the source is
+  `Ophthalmology`. Q5's answer is the **phrase** "about to happen", so the tautology check keys on the first word
+  and the explanation must carry the whole phrase.
+- `Reluctance` on Wikipedia redirects to `Magnetic reluctance` (physics), and `Stubbornness` returns HTTP 404.
+  Vocabulary items often have no article even when the word is common.
 
 ### Batch 385, the duplicate scan had a hole in the biggest question type
 
