@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 422 ledgers (batch numbers 1 to 423, **383 was never used**) |
+| Audited with a ledger | 423 ledgers (batch numbers 1 to 424, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 60 files, 1,500 questions — **`math/` is finished**. What remains is reasoning (30 files: analytical-critical, non-verbal, verbal) and science (30 files: biology, chemistry, physics). Neither subject has ever been opened |
-| Questions scanned | 15,216 |
+| Left | 59 files, 1,475 questions — `reasoning/analytical-critical-reasoning` started (set-1 done, 9 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,241 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,030 |
+| Explanations improved | 13,055 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-1.json` (batch 424) |
+| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-2.json` (batch 425) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,24 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 424, the first reasoning file, and a spread that was right but blocked
+
+`reasoning/analytical-critical-reasoning/set-1.json`, deep mode: **0 wrong keys, 0 duplicate facts, 0 language defects**,
+25 explanations rewritten, **12 swaps**, **25 of 25 sourced (first perfect file)**, blind read **25/25**.
+
+- **Reasoning needs a different check.** There is no fact to look up, so each item was worked through on its own logic:
+  affirming the consequent, three implicit assumptions, two syllogisms, modus tollens, a necessary condition, exclusive
+  or, the barber paradox. All 25 hold.
+- **The explanations were the worst of any file.** 23 of 25 only restated the conclusion ("The argument assumes that
+  plastic bags are a cause of pollution", 64 chars). A reasoning explanation must carry the *reason*, because the student
+  already knows the answer is one of the four options.
+- **A correct spread can still fail.** This file arrived at exactly A7 B6 C6 D6 but laid out as four blocks, so the run
+  was 7 and the verdict was FAIL. Twelve moves broke the runs without touching a count. Every earlier file needed the
+  counts rebuilt from all-A; this is the first where only the ordering was wrong.
+- **Name artifacts after the parent directory.** `verified_coverage.py` looks for `verified-<parent>-<base>.json`, so
+  `verified-analytical-reasoning-set-1.json` was invisible. Also: never put a range like `"0-24"` in a verified file's
+  `corrected` list, because it registers as an extra index and fails the coverage gate. Use a separate `bulk_corrections`.
 
 ### Batch 423, math finished, and three ways to spot a duplicate
 
