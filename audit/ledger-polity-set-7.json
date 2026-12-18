@@ -1,0 +1,116 @@
+{
+ "batch": 331,
+ "file": "data/mock-test/gk/polity/set-7.json",
+ "subject": "Political Science - Fundamental Duties, Executive & Parliament",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 4,
+  "wrong_figure": 1,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 5,
+  "single_source": 0,
+  "no_source_found": 4,
+  "factual_wrong": 1,
+  "structural_fixes": 0,
+  "total_corrections": 5,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Fundamental Duties, the executive and Parliament. Q21 keyed 552 as the Lok Sabha ceiling, but that was 530 state seats + 20 union territory seats + 2 nominated Anglo-Indians, and the 104th Amendment abolished the nominated seats in January 2020; the Lok Sabha page gives 550, which was already an option, so the key moved there and the stem is dated 'at present'. Four article numbers came out of explanations because no page carries them: Article 54 for the presidential election, Article 65 for the vice president acting as president, Article 155 for the governor's appointment, and the President's recommendation for a money bill, a rule the Money bill page attributes to Bangladesh. Every other key held, including the 42nd and 86th Amendments, the USSR and Ireland rows of the influence table, Parts III, IV and IVA, the electoral college, five-year terms, the Chief Justice administering the oath, Article 61 impeachment, the ex officio Rajya Sabha chairmanship, Article 76 for the Attorney General, the President appointing the CAG, the Speaker certifying money bills, Zero Hour and the Speaker presiding over joint sittings. All 25 explanations rewritten.",
+  "tooling": "audit/crosscheck.py rule E now also reads lower-case negation inside an exclusion frame ('which ... is not', 'and not'), after two batches where a lower-case 'not' slipped past the capitals-only regex. No audited file regressed."
+ },
+ "defects": [
+  {
+   "q": 21,
+   "type": "wrong_figure",
+   "detail": "Lok Sabha ceiling is 550 since the 104th Amendment abolished the nominated Anglo-Indian seats; key 552 -> 550."
+  },
+  {
+   "q": 7,
+   "type": "unsourced_claim",
+   "detail": "Article 54 is not on the President page; explanation now rests on the electoral college sentence."
+  },
+  {
+   "q": 12,
+   "type": "unsourced_claim",
+   "detail": "Article 65 is not on the Vice President page; clause dropped."
+  },
+  {
+   "q": 15,
+   "type": "unsourced_claim",
+   "detail": "Article 155 appears only in a citation title on the Governor page; clause dropped."
+  },
+  {
+   "q": 19,
+   "type": "unsourced_claim",
+   "detail": "the President's-recommendation rule belongs to the Bangladesh section of the Money bill page; clause replaced with Article 110, which the page does carry."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   21
+  ],
+  "unsourced": [
+   7,
+   12,
+   15,
+   19
+  ],
+  "corrected_explanations": [
+   7,
+   12,
+   15,
+   19
+  ]
+ },
+ "structural": {
+  "stem_reworded": [
+   21
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=3 B=16 C=5 D=1",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 331,
+  "picked": [
+   5,
+   7,
+   10,
+   20,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 9,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-7.json",
+  "audit/ledger-polity-set-7.json",
+  "audit/report-batch-331.md"
+ ]
+}

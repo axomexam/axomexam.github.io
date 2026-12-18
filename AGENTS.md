@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 330 (batches 1 to 330) |
+| Audited with a ledger | 331 (batches 1 to 331) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 22 GK files, 550 questions |
-| Questions scanned | 12,916 |
-| Wrong answers fixed | 681, as `python3 audit/progress.py` reports |
+| Left | 21 GK files, 525 questions |
+| Questions scanned | 12,941 |
+| Wrong answers fixed | 682, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,281 |
-| Explanations improved | 10,773 |
+| Explanations improved | 10,798 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-7.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-8.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,21 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 331, a ceiling that dropped by two seats
+
+Q21 keyed 552 as the Lok Sabha's maximum, the old sum of 530 state seats, 20 union territory seats and 2
+nominated Anglo-Indians. The 104th Amendment ended the nominated seats in January 2020 and the Lok Sabha
+page gives the ceiling as 550, which was already an option, so the key moved there and the stem says "at
+present". Four explanations lost article numbers no page carries: 54 for the presidential election, 65
+for the vice president acting as president, 155 for the governor's appointment, and the President's
+recommendation for a money bill, which the Money bill page attributes to Bangladesh. Lesson: when a
+number is an arithmetic sum of parts, check whether one of the parts still exists.
+
+This batch also changed the tooling: `audit/crosscheck.py` rule E now reads lower-case negation inside
+an exclusion frame (`which ... is not`, `and not`) through NEG_LOWER. The narrow shape is deliberate - a
+blanket case-insensitive match flags honest stems like "Which writ directs a lower court not to proceed"
+and "whether a Bill is a Money Bill or not". No audited file regressed.
 
 ### Push of batches 310 to 330 (17 December 2026) - merged after a credential detour
 

@@ -1,0 +1,212 @@
+{
+ "batch": 331,
+ "file": "data/mock-test/gk/polity/set-7.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Fundamental Duties, the executive and Parliament basics. One wrong figure: Q21 keyed 552 as the Lok Sabha ceiling, which was 530 state seats + 20 union territory seats + 2 nominated Anglo-Indians. The 104th Amendment abolished the nominated seats in January 2020, so the Lok Sabha page gives the ceiling as 550, which was already an option. Four explanations cited article numbers no page carries (54, 65, 155, and the President's recommendation for a money bill) and lost them. Q19 also lost the President clause because the Money bill page attributes that rule to Bangladesh, not India.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_Rights%2C_Directive_Principles%2C_and_Fundamental_Duties_of_India",
+   "quote": "The fundamental duties of citizens were added to the constitution by the 42nd Amendment in 1976, upon the recommendations of the Swaran Singh Committee",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_Rights%2C_Directive_Principles%2C_and_Fundamental_Duties_of_India",
+   "quote": "Originally ten in number, the fundamental duties were increased to eleven by the 86th Amendment in 2002",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "Fundamental Duties under article 51-A",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "[[Fundamental Rights, Directive Principles and Fundamental Duties of India|Directive principles of state policy]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "Articles 36 to 51",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "Articles 12 to 35",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "Fundamental Duties  – Article 51A",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "the new president is chosen by an [[Electoral College (India)|electoral college]] consisting of the elected members of both houses of [[Parliament of India|parliament]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "term_length = Five years",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "The president is required to make and subscribe in the presence of the [[Chief Justice of India|chief justice of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "Impeachment by parliament with a majority of not less than two-thirds of the total membership of each house of the parliament for violation of the constitution as per",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Vice_President_of_India",
+   "quote": "the vice president is to act as the ''[[ex officio]]'' chairperson of the Rajya Sabha",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Vice_President_of_India",
+   "quote": "when the vice president acts as the president or discharges the duties of the president",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "The president is the nominal head of the executive",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Prime_Minister_of_India",
+   "quote": "There shall be a Council of Ministers with the Prime Minister at the head to aid and advise the president",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Governor_%28India%29",
+   "quote": "The President of India appoints the governor of each State.",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Chief_minister_%28India%29",
+   "quote": "the chief minister is appointed by the governor",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Attorney_General_of_India",
+   "quote": "The Attorney General is appointed by the [[President of India]] at the instance of the [[Union Council of Ministers|Union Cabinet]] under Article 76(1)",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Comptroller_and_Auditor_General_of_India",
+   "quote": "appointer             = [[President of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Money_bill",
+   "quote": "Money Bills can be introduced only in [[Lok Sabha]] (lower House)",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Money_bill",
+   "quote": "The Speaker of the Lok Sabha certifies whether a financial bill is a Money Bill or not.",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Lok_Sabha",
+   "quote": "The maximum membership of the house as allotted by the [[Constitution of India]] is 550 before the abolition of Anglo-Indian seats",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Lok_Sabha",
+   "quote": "they hold their seats for five years or until the body is dissolved by the [[president of India]]",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Lok_Sabha",
+   "quote": "The time immediately following the Question Hour has come to be known as \"Zero Hour\".",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Lok_Sabha",
+   "quote": "It is the Speaker of the Lok Sabha who presides over joint sittings called in the event of disagreement between the two Houses",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 21,
+   "was": "'maximum membership of the Lok Sabha', keyed 552",
+   "now": "keyed 550, stem dated 'at present'",
+   "source": "https://en.wikipedia.org/wiki/Lok_Sabha",
+   "quote": "The maximum membership of the house as allotted by the Constitution of India is 550 before the abolition of Anglo-Indian seats, currently it is 543.",
+   "why": "the 104th Amendment abolished the two nominated Anglo-Indian seats in January 2020"
+  },
+  {
+   "q": 7,
+   "was": "explanation: 'Under Article 54, the President is elected indirectly...'",
+   "now": "explanation cites the electoral college of elected MPs and MLAs, no article number",
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "the new president is chosen by an electoral college consisting of the elected members of both houses of parliament",
+   "why": "Article 54 does not appear on the page"
+  },
+  {
+   "q": 12,
+   "was": "explanation: '...acts as President under Article 65'",
+   "now": "explanation: the vice president acts as the president or discharges his duties",
+   "source": "https://en.wikipedia.org/wiki/Vice_President_of_India",
+   "quote": "when the vice president acts as the president or discharges the duties of the president",
+   "why": "Article 65 does not appear on the page"
+  },
+  {
+   "q": 15,
+   "was": "explanation: '...appointed by the President under Article 155'",
+   "now": "explanation: the President appoints the governor of each State",
+   "source": "https://en.wikipedia.org/wiki/Governor_(India)",
+   "quote": "The President of India appoints the governor of each State.",
+   "why": "Article 155 appears only in a citation title"
+  },
+  {
+   "q": 19,
+   "was": "explanation: '...only in the Lok Sabha, on the recommendation of the President'",
+   "now": "explanation: money bills only in the Lok Sabha, defined by Article 110",
+   "source": "https://en.wikipedia.org/wiki/Money_bill",
+   "quote": "Money Bills can be introduced only in Lok Sabha (lower House)",
+   "why": "the President's-recommendation rule on that page is the Bangladesh section"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}
