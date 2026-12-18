@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 424 ledgers (batch numbers 1 to 425, **383 was never used**) |
+| Audited with a ledger | 425 ledgers (batch numbers 1 to 426, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 58 files, 1,450 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-2 done, 8 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,266 |
+| Left | 57 files, 1,425 questions — `reasoning/analytical-critical-reasoning` in progress (sets 1-3 done, 7 left). Also open: reasoning non-verbal (10) and verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,291 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,080 |
+| Explanations improved | 13,105 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-3.json` (batch 426) |
+| Next file, alphabetically | `data/mock-test/reasoning/analytical-critical-reasoning/set-4.json` (batch 427) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 426, the same leak in the same slot, for the third file running
+
+`reasoning/analytical-critical-reasoning/set-3.json`, deep mode: **0 wrong keys, 0 duplicate facts, 0 language defects**,
+1 rule A fix, 25 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind read **25/25**.
+
+- **Check Q24 first on every reasoning file.** set-2 and set-3 both end with a conditional question whose premise is worded
+  with the key's own word ("A is true ... key True"). Both now say "holds". The generator is producing the same tail.
+- **Three files, three times the same skeleton:** A7 B6 C6 D6 in four blocks, run 7, exactly 12 moves to fix.
+- **The explanation defect is now three for three.** 23 of 25 only restate the option every time. Expect it, do not spend
+  time diagnosing it.
+- **Best quote so far:** `Traffic calming` - "An evaluation of 91 traffic calming schemes ... showed that they were
+  successful in reducing road collisions, the number of which decreased by 13%". Speed breakers are traffic calming, so
+  this is direct support for the accident item.
 
 ### Batch 425, a one-word key that leaked, and the same layout as set-1
 

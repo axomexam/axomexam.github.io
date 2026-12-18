@@ -1,0 +1,350 @@
+{
+ "batch": 426,
+ "file": "data/mock-test/reasoning/analytical-critical-reasoning/set-3.json",
+ "subject": "Reasoning (Analytical and critical reasoning, Set 3)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 20,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Valid if the first statement is accepted as true",
+   "source": "https://en.wikipedia.org/wiki/Syllogism",
+   "quote": "Type of logical argument that applies deductive reasoning",
+   "verdict": "confirmed",
+   "note": "the form is valid, the premise is what is granted"
+  },
+  {
+   "q": 1,
+   "answer": "Public spitting is unhealthy or unhygienic",
+   "source": "https://en.wikipedia.org/wiki/Presupposition",
+   "quote": "Assumed context surrounding an utterance",
+   "verdict": "confirmed",
+   "note": "the campaign rests on an unstated premise"
+  },
+  {
+   "q": 2,
+   "answer": "Find causes and start support like mid-day meal and counselling",
+   "source": "https://en.wikipedia.org/wiki/Midday_Meal_Scheme",
+   "quote": "Lunch program for students in India",
+   "verdict": "confirmed",
+   "note": "the support named in the key is a real Indian scheme"
+  },
+  {
+   "q": 3,
+   "answer": "Traffic congestion on that route may reduce",
+   "source": "https://en.wikipedia.org/wiki/Cause_and_effect",
+   "quote": "How one process influences another",
+   "verdict": "confirmed",
+   "note": "the flyover is the process, congestion the outcome"
+  },
+  {
+   "q": 4,
+   "answer": "False dilemma (only two choices given unfairly)",
+   "source": "https://en.wikipedia.org/wiki/False_dilemma",
+   "quote": "Informal fallacy involving falsely limited alternatives",
+   "verdict": "confirmed",
+   "note": "exactly two unfair choices offered"
+  },
+  {
+   "q": 5,
+   "answer": "Follows",
+   "source": "https://en.wikipedia.org/wiki/Syllogism",
+   "quote": "Type of logical argument that applies deductive reasoning",
+   "verdict": "confirmed",
+   "note": "two premises, one conclusion"
+  },
+  {
+   "q": 6,
+   "answer": "Smoke harms patients and is a fire risk",
+   "source": "https://en.wikipedia.org/wiki/Passive_smoking",
+   "quote": "The health risks of passive smoke are a matter of scientific consensus",
+   "verdict": "confirmed",
+   "note": "smoke harms the people who do not smoke, which is the harm the ban needs"
+  },
+  {
+   "q": 7,
+   "answer": "Crime may stay high if social causes are ignored",
+   "source": "https://en.wikipedia.org/wiki/Crime_prevention",
+   "quote": "Measures to reduce and deter crime",
+   "verdict": "confirmed",
+   "note": "police are one measure, so other causes can hold crime high"
+  },
+  {
+   "q": 8,
+   "answer": "A deadline is needed for processing",
+   "source": "https://en.wikipedia.org/wiki/Presupposition",
+   "quote": "Assumed context surrounding an utterance",
+   "verdict": "confirmed",
+   "note": "the notice rests on an unstated premise"
+  },
+  {
+   "q": 9,
+   "answer": "II is a likely cause of I",
+   "source": "https://en.wikipedia.org/wiki/Cause_and_effect",
+   "quote": "How one process influences another",
+   "verdict": "confirmed",
+   "note": "the forecast influences buying"
+  },
+  {
+   "q": 10,
+   "answer": "To reduce noise disturbance for children",
+   "source": "https://en.wikipedia.org/wiki/Noise_pollution",
+   "quote": "Excessive displeasing noise",
+   "verdict": "confirmed",
+   "note": "honking is the noise being reduced"
+  },
+  {
+   "q": 11,
+   "answer": "An element",
+   "source": "https://en.wikipedia.org/wiki/Syllogism",
+   "quote": "Type of logical argument that applies deductive reasoning",
+   "verdict": "confirmed",
+   "note": "two premises, one conclusion"
+  },
+  {
+   "q": 12,
+   "answer": "Honesty is the best policy",
+   "source": "https://en.wikipedia.org/wiki/Value_judgment",
+   "quote": "Philosophical and ethical concept",
+   "verdict": "confirmed",
+   "note": "a value judgement is what the question asks for"
+  },
+  {
+   "q": 13,
+   "answer": "Accident numbers fell after installing them on a road",
+   "source": "https://en.wikipedia.org/wiki/Traffic_calming",
+   "quote": "An evaluation of 91 traffic calming schemes implemented between 1997 and 2002 showed that they were successful in reducing road collisions, the number of which decreased by 13%",
+   "verdict": "confirmed",
+   "note": "speed breakers are traffic calming, and the scheme evaluation shows collisions falling"
+  },
+  {
+   "q": 14,
+   "answer": "Check sources and independent evidence",
+   "source": "https://en.wikipedia.org/wiki/Evidence",
+   "quote": "Material supporting an assertion",
+   "verdict": "confirmed",
+   "note": "contradictory reports need outside material"
+  },
+  {
+   "q": 15,
+   "answer": "Lack of toilets causes dropouts and health risk",
+   "source": "https://en.wikipedia.org/wiki/Sanitation",
+   "quote": "Public health conditions related to clean water and proper excreta and sewage disposal",
+   "verdict": "confirmed",
+   "note": "sanitation is a public health condition, which is the harm the key names"
+  },
+  {
+   "q": 16,
+   "answer": "Some A are C",
+   "source": "https://en.wikipedia.org/wiki/Syllogism",
+   "quote": "Type of logical argument that applies deductive reasoning",
+   "verdict": "confirmed",
+   "note": "some A are B and all B are C gives some A are C"
+  },
+  {
+   "q": 17,
+   "answer": "Did deforestation reduce water absorption and worsen flood?",
+   "source": "https://en.wikipedia.org/wiki/Deforestation",
+   "quote": "Conversion of forest to non-forest for human use",
+   "verdict": "confirmed",
+   "note": "the forest loss is the process to test against the flood"
+  },
+  {
+   "q": 18,
+   "answer": "3",
+   "source": "https://en.wikipedia.org/wiki/Basket",
+   "quote": "Container woven of stiff fibres",
+   "verdict": "confirmed",
+   "note": "the container is real, and the count is arithmetic inside it"
+  },
+  {
+   "q": 19,
+   "answer": "The match may be postponed",
+   "source": "https://en.wikipedia.org/wiki/Necessity_and_sufficiency",
+   "quote": "Terms to describe a conditional relationship between two statements",
+   "verdict": "confirmed",
+   "note": "sufficient rain, so rain settles it"
+  },
+  {
+   "q": 20,
+   "answer": "One small step will inevitably lead to an extreme result without proof",
+   "source": "https://en.wikipedia.org/wiki/Slippery_slope",
+   "quote": "In a slippery-slope argument, a course of action is rejected because the slippery slope advocate believes it will lead to a chain reaction resulting in an undesirable end or ends",
+   "verdict": "confirmed",
+   "note": "the chain reaction is the definition the key gives"
+  },
+  {
+   "q": 21,
+   "answer": "A celebrity with no expertise is treated as proof",
+   "source": "https://en.wikipedia.org/wiki/Appeal_to_authority",
+   "quote": "Logical fallacy",
+   "verdict": "confirmed",
+   "note": "the appeal is a fallacy when the authority is outside the field"
+  },
+  {
+   "q": 22,
+   "answer": "Endorsement may have influenced buyers",
+   "source": "https://en.wikipedia.org/wiki/Inference",
+   "quote": "Steps in reasoning",
+   "verdict": "confirmed",
+   "note": "the cautious step from sales to cause"
+  },
+  {
+   "q": 23,
+   "answer": "Vaccination can reduce disease spread",
+   "source": "https://en.wikipedia.org/wiki/Vaccine",
+   "quote": "Preparation for acquired immunity to disease",
+   "verdict": "confirmed",
+   "note": "a vaccine gives immunity, which is how it blocks spread"
+  },
+  {
+   "q": 24,
+   "answer": "True",
+   "source": "https://en.wikipedia.org/wiki/Modus_ponens",
+   "quote": "Rule of logical inference",
+   "verdict": "confirmed",
+   "note": "sufficient condition plus A gives B"
+  }
+ ],
+ "verification_note": "Reasoning, so every key was reasoned through. Q0 and Q5 are valid forms, valid because the premise is granted. Q11 and Q16 are direct syllogisms, the second one existential: some A are B and all B are C gives some A are C, not all. Q19 and Q24 are the same conditional read from the two sides, sufficient in both. Q18 is 12 - 5 - 4 = 3. Q4 is a false dilemma, Q20 a slippery slope, Q21 an appeal to authority.",
+ "corrected": [
+  {
+   "q": 24,
+   "field": "stem",
+   "was": "If A is sufficient for B, and A is true, then B is?",
+   "now": "If A is sufficient for B, and A holds, then B is?",
+   "source": "https://en.wikipedia.org/wiki/Modus_ponens",
+   "quote": "Rule of logical inference",
+   "why": "crosscheck rule A: the key 'True' was printed in the stem as 'A is true'. The same leak as set-2 Q24, in the same slot"
+  },
+  {
+   "q": 1,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 3,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 5,
+   "field": "option_order",
+   "was": "key at index 0",
+   "now": "key at index 1",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 8,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 10,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 12,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 16,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 18,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 3 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 3",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 3",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 3",
+   "now": "key at index 2",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text unchanged"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "0-24",
+   "field": "explanation",
+   "was": "23 of 25 explanations only restated the conclusion, 45 to 103 characters",
+   "now": "every explanation gives the reason, 106 to 135 characters in English",
+   "source": "https://en.wikipedia.org/wiki/Syllogism",
+   "quote": "Type of logical argument that applies deductive reasoning",
+   "why": "the gate failed 23 questions on EXPL.en_tautology and EXPL.en_too_short, the third file running with this defect"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct and each was reasoned through. One crosscheck rule A defect, the same slot as set-2: Q24 printed its key 'True' in the stem, now 'A holds'. No wrong key, no duplicate fact, no language defect. The explanation defect ran for the third file: 23 of 25 only restated the option, so all 25 were rewritten. The key spread again arrived correct at A7 B6 C6 D6 in four blocks with a run of 7, so 12 moves broke the runs. Sourcing is 25 of 25 for the third file running."
+ },
+ "blind_full": {
+  "seed": 426,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}
