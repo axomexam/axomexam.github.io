@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 437 ledgers (batch numbers 1 to 438, **383 was never used**) |
+| Audited with a ledger | 438 ledgers (batch numbers 1 to 439, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 45 files, 1,125 questions — `reasoning/non-verbal-reasoning` in progress (sets 1-5 done, 5 left). Also open: reasoning verbal (10), science biology/chemistry/physics (30) |
-| Questions scanned | 15,591 |
+| Left | 44 files, 1,100 questions — `reasoning/non-verbal-reasoning` in progress (sets 1-6 done, 4 left). Also open: reasoning verbal (10), science biology/chemistry/physics (30) |
+| Questions scanned | 15,616 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,405 |
+| Explanations improved | 13,430 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/non-verbal-reasoning/set-6.json` (batch 439) |
+| Next file, alphabetically | `data/mock-test/reasoning/non-verbal-reasoning/set-7.json` (batch 440) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 439, two correct options, and a wrong key found in an earlier file
+
+`reasoning/non-verbal-reasoning/set-6.json`, deep mode: **1 wrong key (in set-4, found from here)**, 4 structural fixes,
+3 language fixes, 25 explanations rewritten, **4 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Two correct options is as broken as a wrong key.** Q12 asked which letter looks the same in a vertical mirror and
+  offered A, H, F, G. The capital A is symmetric about a vertical axis exactly as H is. A was replaced by B.
+- **Cross-file consistency found a wrong key.** set-6 Q20 keyed 8 and set-4 Q16 keyed 4 for the same question. A square with
+  both diagonals holds 4 small triangles plus 4 halves, so 8 is right and **set-4 was wrong**. Corrected there, with the
+  ledger updated (wrong_key 1, factual_wrong 1). When a fact recurs across a series, compare the two keys.
+- **All 25 explanations failed**, the first file in the subject where every one did. The shortest was 46 characters.
+- **Assamese solid names were inconsistent** in this file only (শংকু/চুঙা instead of শঙ্কু/চিলিণ্ডাৰ).
+- **No blocked skeleton here.** The keys arrived scattered, A9 B4 C8 D4 with run 3, so the spread was wrong as well.
 
 ### Batch 438, cevians to the vertices give three parts, not six
 

@@ -469,8 +469,8 @@
     },
     {
       "q": {
-        "en": "If a square is divided by both diagonals, number of triangles formed is?",
-        "as": "বৰ্গক দুয়ো কৰ্ণেৰে ভাগ কৰিলে ত্ৰিভুজ কিমান?"
+        "en": "A square is drawn with both diagonals. Counting every triangle, including the four halves of the square, how many are there?",
+        "as": "বৰ্গ এটাত দুয়ো কৰ্ণ টনা হ'ল। বৰ্গৰ চাৰিটা আধাকে ধৰি মুঠ কিমান ত্ৰিভুজ হয়?"
       },
       "options": [
         {
@@ -478,22 +478,22 @@
           "as": "2"
         },
         {
-          "en": "4",
-          "as": "4"
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "6",
           "as": "6"
         },
         {
-          "en": "8",
-          "as": "8"
+          "en": "4",
+          "as": "4"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "Both diagonals meet at the centre and cut the square into four triangles, so four triangles are formed.",
-        "as": "দুয়ো কৰ্ণই কেন্দ্ৰত মিলি বৰ্গক চাৰিটা ত্ৰিভুজাকাৰ ভাগত কাটে, সেয়ে মুঠতে 4 টা ত্ৰিভুজ গঠন হয় বুলি ক'ব পাৰি।"
+        "en": "Both diagonals give four small triangles round the centre, and each pair of them makes a half of the square, so 8.",
+        "as": "দুয়ো কৰ্ণই কেন্দ্ৰৰ চাৰিওফালে চাৰিটা সৰু ত্ৰিভুজ দিয়ে, আৰু প্ৰতি যোৰে বৰ্গৰ আধা গঠন কৰে, সেয়ে মুঠতে 8 টা।"
       }
     },
     {

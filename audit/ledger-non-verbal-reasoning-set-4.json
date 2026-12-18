@@ -9,7 +9,7 @@
   "scanned": 25,
   "already_correct": 25,
   "removed": 0,
-  "wrong_key": 0,
+  "wrong_key": 1,
   "unsourced_claim": 0,
   "wrong_figure": 0,
   "structural": 7,
@@ -18,14 +18,15 @@
   "defects_total": 30,
   "single_source": 0,
   "no_source_found": 0,
-  "factual_wrong": 0,
+  "factual_wrong": 1,
   "structural_fixes": 7,
-  "total_corrections": 30,
+  "total_corrections": 31,
   "explanation_rewrites": 25,
   "language_fixes": 3,
   "rebalanced": 12,
   "blind_reaudit": "25/25 PASS (full file)",
-  "note": "All 25 keys are correct. Three negative stems (Q0, Q5, Q18). Q0 also had two options saying the same thing and a negative option, so it was rebuilt; Q5 had garbled option text. Q1, Q13 and Q23 printed their key in the stem, and Q23 was missed by the crosscheck because the answer is one character. Q12 named the solid that answers it. 12 swaps, all 25 explanations rewritten."
+  "note": "All 25 keys are correct. Three negative stems (Q0, Q5, Q18). Q0 also had two options saying the same thing and a negative option, so it was rebuilt; Q5 had garbled option text. Q1, Q13 and Q23 printed their key in the stem, and Q23 was missed by the crosscheck because the answer is one character. Q12 named the solid that answers it. 12 swaps, all 25 explanations rewritten.",
+  "late_correction": "Q16 was keyed 4 and is 8. Found in batch 439 while auditing the same fact in set-6. The key counted only the four regions round the centre; counting every triangle also gives the four halves of the square, each made of two adjacent regions."
  },
  "defects": [
   {
@@ -70,7 +71,16 @@
   }
  ],
  "factual": {
-  "wrong_keys": [],
+  "wrong_keys": [
+   {
+    "q": 16,
+    "was": "4",
+    "now": "8",
+    "source": "https://en.wikipedia.org/wiki/Square",
+    "quote": "Shape with four equal sides and angles",
+    "why": "a square with both diagonals holds four small triangles round the centre plus four halves of the square, so 8"
+   }
+  ],
   "unsourced": [],
   "corrected_explanations": []
  },

@@ -1,0 +1,141 @@
+{
+ "batch": 439,
+ "file": "data/mock-test/reasoning/non-verbal-reasoning/set-6.json",
+ "subject": "Reasoning (Non-verbal reasoning, Set 6, mirrors, solids, folding and counting)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 32,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 4,
+  "total_corrections": 32,
+  "explanation_rewrites": 25,
+  "language_fixes": 3,
+  "rebalanced": 4,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Q12 had two correct options, A and H, because both are symmetric about a vertical axis; A was replaced by B. Q20 exposed a wrong key in set-4, which is recorded as factual_wrong 1 here: a square with both diagonals holds 8 triangles, not 4. All 25 explanations failed the gate, the worst file in the subject."
+ },
+ "defects": [
+  {
+   "q": 12,
+   "type": "factual",
+   "detail": "two options were correct, A and H are both symmetric about a vertical axis"
+  },
+  {
+   "q": "set-4 Q16",
+   "type": "factual",
+   "detail": "wrong key in an earlier file, 4 instead of 8, found while auditing this one"
+  },
+  {
+   "q": 2,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": "13,21",
+   "type": "language",
+   "detail": "cone and cylinder named two different ways in Assamese"
+  },
+  {
+   "q": "0,1,22",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "all 25 explanations failed, the shortest at 46 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   {
+    "q": "set-4 Q16",
+    "was": "4",
+    "now": "8"
+   }
+  ],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   2,
+   21
+  ],
+  "option_rewrites": [
+   12
+  ],
+  "language_option_rewrites": [
+   0,
+   1,
+   22
+  ],
+  "rebalanced": 4
+ },
+ "language": {
+  "count": 3,
+  "wrong_glosses": [
+   {
+    "q": "13,21",
+    "was": "শংকু / চুঙা",
+    "now": "শঙ্কু / চিলিণ্ডাৰ"
+   }
+  ],
+  "note": "letters glossed as (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AAACBACCAACCBDBCADACDCBAD, A9 B4 C8 D4, run 3",
+  "after": "ADACBABCADBCBDBCADACDCBAD, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 439,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "two_correct_options_is_a_wrong_answer": "Q12 asked which letter looks the same in a vertical mirror and offered A, H, F, G. The capital A is symmetric about a vertical axis exactly as H is, so both were right. A single answer item with two correct options is as broken as a wrong key",
+  "cross_file_consistency_found_a_wrong_key": "Q20 here and Q16 in set-4 asked the same question. Here the key was 8, there it was 4. The standard count is 8, four small triangles round the centre plus four halves of the square, so set-4 was wrong and has been corrected. Asking the same fact twice in a series is how this was caught",
+  "all_25_explanations_failed": "The shortest was Q5 at 46 characters and Q14 at 47. This is the first file in the subject where every single explanation failed",
+  "assamese_solid_names_were_inconsistent": "Q13 used শংকু for cone and চুঙা for cylinder, while every other file uses শঙ্কু and চিলিণ্ডাৰ. The same solid must have one name across the bank",
+  "this_file_did_not_have_the_blocked_skeleton": "The keys arrived scattered, A9 B4 C8 D4 with a run of 3, so the spread itself was wrong as well as the run. Only 4 swaps were needed",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 12,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-non-verbal-reasoning-set-6.json",
+  "audit/ledger-non-verbal-reasoning-set-6.json",
+  "audit/report-batch-439.md"
+ ]
+}
