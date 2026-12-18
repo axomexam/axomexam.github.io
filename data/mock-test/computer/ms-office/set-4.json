@@ -10,8 +10,8 @@
       },
       "options": [
         {
-          "en": "Outline",
-          "as": "আউটলাইন"
+          "en": "Print Layout",
+          "as": "প্ৰিন্ট লে'আউট"
         },
         {
           "en": "Web Layout",
@@ -22,14 +22,14 @@
           "as": "ৰিড ম'ড"
         },
         {
-          "en": "Print Layout",
-          "as": "প্ৰিন্ট লে'আউট"
+          "en": "Outline",
+          "as": "আউটলাইন"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Print Layout view shows the document exactly as it will appear when printed.",
-        "as": "Print Layout দৃশ্যই নথিপত্ৰখন কাগজত ছপা হ'লে যেনেকৈ দেখা যাব, তেনেকৈ দেখুৱায়।"
+        "en": "Print Layout view draws the page with its margins, so what is on screen matches what the printer will put on paper.",
+        "as": "Print Layout ভিউৱে মাৰ্জিনসহ গোটেই পৃষ্ঠাটো দেখুৱায়, সেয়ে পৰ্দাত দেখা কথাই প্ৰিণ্টাৰে কাগজত দিয়ে।"
       }
     },
     {
@@ -43,22 +43,22 @@
           "as": "ক্লিপবৰ্ড"
         },
         {
-          "en": "Painter",
-          "as": "পেইণ্টাৰ"
+          "en": "Format Painter",
+          "as": "ফৰ্মেট পেইণ্টাৰ"
         },
         {
           "en": "Copy Style",
           "as": "কপি ষ্টাইল"
         },
         {
-          "en": "Format Painter",
-          "as": "ফৰ্মেট পেইণ্টাৰ"
+          "en": "Painter",
+          "as": "পেইণ্টাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Format Painter copies formatting from one part of text to another.",
-        "as": "Format Painter য়ে এটা ঠাইৰ লিখনিৰ পৰা আন ঠাইলৈ ফৰ্মেটিং কপি কৰে।"
+        "en": "Format Painter takes the formatting of the text where the cursor sits and applies it to the text picked next.",
+        "as": "Format Painter এ কাৰ্ছৰ থকা লিখনীৰ ফৰ্মেটিং লৈ, ইয়াৰ পিছত বাছি লোৱা লিখনীত সেই ফৰ্মেটিং লগাই দিয়ে।"
       }
     },
     {
@@ -69,25 +69,25 @@
       "options": [
         {
           "en": "Ctrl + R",
-          "as": "Ctrl + R"
+          "as": "Ctrl + R (সোঁফালে)"
         },
         {
           "en": "Ctrl + Shift + N",
-          "as": "Ctrl + Shift + N"
+          "as": "Ctrl + Shift + N (সাধাৰণ)"
         },
         {
           "en": "Ctrl + Space",
-          "as": "Ctrl + Space"
+          "as": "Ctrl + Space (ফৰ্মেট আঁতৰ)"
         },
         {
           "en": "Ctrl + Del",
-          "as": "Ctrl + Del"
+          "as": "Ctrl + Del (শব্দ মচা)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "Ctrl + Space removes all character formatting from the selected text.",
-        "as": "Ctrl + Space য়ে নিৰ্বাচিত লিখনিৰ পৰা সকলো কেৰেক্টাৰ ফৰ্মেটিং আঁতৰায়।"
+        "en": "In Word Ctrl + Space clears the character formatting of the selection and returns it to the plain style.",
+        "as": "Word ত Ctrl + Space শ্বৰ্টকাটে বাছনিৰ আখৰৰ ফৰ্মেটিং আঁতৰাই ইয়াক সাধাৰণ ৰূপলৈ ঘূৰাই আনে।"
       }
     },
     {
@@ -101,22 +101,22 @@
           "as": "অনুবাদ"
         },
         {
-          "en": "Spelling & Grammar",
-          "as": "স্পেলিং এণ্ড গ্ৰেমাৰ"
+          "en": "Word Count",
+          "as": "ৱৰ্ড কাউণ্ট"
         },
         {
           "en": "Thesaurus",
           "as": "থেছ'ৰাছ"
         },
         {
-          "en": "Word Count",
-          "as": "ৱৰ্ড কাউণ্ট"
+          "en": "Spelling & Grammar",
+          "as": "স্পেলিং এণ্ড গ্ৰেমাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The Spelling & Grammar feature checks spelling and grammar mistakes.",
-        "as": "Spelling & Grammar সুবিধাই বানান আৰু ব্যাকৰণৰ ভুল পৰীক্ষা কৰে।"
+        "en": "The spell checker page defines a spell checker as the feature that checks for misspellings, and grammar is its twin.",
+        "as": "Spell checker প্ৰবন্ধই বানান পৰীক্ষাক ভুল বানান বিচৰা সুবিধা বুলি কয়, আৰু ব্যাকৰণ পৰীক্ষা তাৰ যোৰা।"
       }
     },
     {
@@ -127,25 +127,25 @@
       "options": [
         {
           "en": "Ctrl + Alt + M",
-          "as": "Ctrl + Alt + M"
+          "as": "Ctrl + Alt + M (কমেণ্ট)"
         },
         {
           "en": "Ctrl + Alt + C",
-          "as": "Ctrl + Alt + C"
+          "as": "Ctrl + Alt + C (নাই)"
         },
         {
           "en": "Ctrl + M",
-          "as": "Ctrl + M"
+          "as": "Ctrl + M (নতুন স্লাইড)"
         },
         {
           "en": "Alt + M",
-          "as": "Alt + M"
+          "as": "Alt + M (নাই)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ctrl + Alt + M inserts a comment in MS Word.",
-        "as": "Ctrl + Alt + M য়ে MS Word ত এটা মন্তব্য (comment) সন্নিবিষ্ট কৰে।"
+        "en": "In Word Ctrl + Alt + M drops a comment in the margin beside the text, which a reviewer can then answer.",
+        "as": "Word ত Ctrl + Alt + M এ লিখনীৰ কাষৰ মাৰ্জিনত এটা কমেণ্ট ৰাখে, যাক পৰ্যালোচকে পিছত উত্তৰ দি মিটাব পাৰে।"
       }
     },
     {
@@ -156,25 +156,25 @@
       "options": [
         {
           "en": "F2",
-          "as": "F2"
-        },
-        {
-          "en": "F5",
-          "as": "F5"
+          "as": "F2 (সম্পাদনা)"
         },
         {
           "en": "F1",
-          "as": "F1"
+          "as": "F1 (সহায়)"
+        },
+        {
+          "en": "F5",
+          "as": "F5 (শ্ব' আৰম্ভ)"
         },
         {
           "en": "F10",
-          "as": "F10"
+          "as": "F10 (মেনু)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "F1 opens the Help window in MS Office.",
-        "as": "F1 য়ে MS Office ত Help উইণ্ড' খোলে।"
+        "en": "The function key page says Office programs running in Windows list F1 as the key for Help in the Help menu.",
+        "as": "Function key পৃষ্ঠাই কয় যে Windows ত চলা Office কাৰ্যসূচীয়ে Help মেনুত F1 ক সহায়ৰ কী বুলি দেখুৱায়।"
       }
     },
     {
@@ -192,18 +192,18 @@
           "as": "ষ্টাইল"
         },
         {
-          "en": "Format",
-          "as": "ফৰ্মেট"
-        },
-        {
           "en": "Template",
           "as": "টেমপ্লেট"
+        },
+        {
+          "en": "Format",
+          "as": "ফৰ্মেট"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "A template is a ready-made design used to create a standard document.",
-        "as": "Template হৈছে এক ৰেডিমেড ডিজাইন, যাৰ দ্বাৰা আদৰ্শ নথিপত্ৰ সৃষ্টি কৰা হয়।"
+        "en": "A template, in word processing, is a sample document with some details already in place, ready to be filled.",
+        "as": "শব্দ প্ৰক্ৰিয়াকৰণত টেমপ্লেট হৈছে কিছু কথা আগতেই ভৰোৱা নমুনা নথি, যি নতুন নথিৰ বাবে ভৰাবলৈ সাজু থাকে।"
       }
     },
     {
@@ -213,26 +213,26 @@
       },
       "options": [
         {
-          "en": "24",
-          "as": "24"
+          "en": "12",
+          "as": "12 (আইটেম)"
         },
         {
           "en": "100",
-          "as": "100"
+          "as": "100 (আইটেম)"
         },
         {
           "en": "10",
-          "as": "10"
+          "as": "10 (আইটেম)"
         },
         {
-          "en": "12",
-          "as": "12"
+          "en": "24",
+          "as": "24 (আইটেম)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The Office Clipboard can store up to 24 items.",
-        "as": "Office Clipboard য়ে সৰ্বাধিক 24 টা আইটেম সংৰক্ষণ কৰিব পাৰে।"
+        "en": "The Office XP article says the Clipboard task pane can hold up to 24 items, against 12 in Office 2000.",
+        "as": "Office XP প্ৰবন্ধই কয় যে ক্লিপবৰ্ড টাস্ক পেইনে 24 টালৈকে আইটেম ৰাখিব পাৰে, যি Office 2000 ত 12 আছিল।"
       }
     },
     {
@@ -242,26 +242,26 @@
       },
       "options": [
         {
-          "en": "Center",
-          "as": "মাজত"
+          "en": "Top-left corner",
+          "as": "ওপৰ বাওঁ কোণত"
         },
         {
           "en": "Bottom",
           "as": "তলত"
         },
         {
-          "en": "Top-left corner",
-          "as": "ওপৰ বাওঁ কোণত"
+          "en": "Center",
+          "as": "মাজত"
         },
         {
           "en": "Right side",
           "as": "সোঁফালে"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The Quick Access Toolbar is located at the top-left corner of the Office window.",
-        "as": "Quick Access Toolbar Office উইণ্ড'ৰ ওপৰ-বাওঁ কোণত অৱস্থিত।"
+        "en": "The Office 2007 article places the Quick Access Toolbar in the title bar, at its left end by default.",
+        "as": "Office 2007 প্ৰবন্ধই Quick Access Toolbar ক টাইটেল বাৰত ৰাখে, আৰু সাধাৰণতে তাৰ বাওঁ মূৰত, ওপৰত থাকে।"
       }
     },
     {
@@ -271,12 +271,12 @@
       },
       "options": [
         {
-          "en": "Send the same letter to many people",
-          "as": "এটা চিঠি বহু লোকলৈ পঠোৱা"
-        },
-        {
           "en": "Insert images",
           "as": "ছবি সন্নিবিষ্ট কৰা"
+        },
+        {
+          "en": "Send the same letter to many people",
+          "as": "এটা চিঠি বহু লোকলৈ পঠোৱা"
         },
         {
           "en": "Calculate totals",
@@ -287,10 +287,10 @@
           "as": "চাৰ্ট সৃষ্টি"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Mail Merge is used to send the same letter to many people.",
-        "as": "Mail Merge য়ে একেই এখন চিঠি বহু লোকলৈ পঠিয়াবলৈ ব্যৱহাৰ হয়।"
+        "en": "Mail merge combines a fixed main document with variables from a data source to produce many personalised letters.",
+        "as": "মেইল মাৰ্জে এটা স্থিৰ মূল নথিৰ সৈতে ডেটা উৎসৰ চলক সংযোগ কৰি বহুতো ব্যক্তিগত চিঠি আৰু লেবেল সাজি উলিয়ায়।"
       }
     },
     {
@@ -300,26 +300,26 @@
       },
       "options": [
         {
-          "en": ".potx",
-          "as": ".potx"
+          "en": ".ppsx",
+          "as": ".ppsx (শ্ব')"
         },
         {
           "en": ".pptx",
-          "as": ".pptx"
+          "as": ".pptx (উপস্থাপন)"
         },
         {
-          "en": ".ppsx",
-          "as": ".ppsx"
+          "en": ".potx",
+          "as": ".potx (টেমপ্লেট)"
         },
         {
           "en": ".docx",
-          "as": ".docx"
+          "as": ".docx (নথি)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": ".potx is the file extension that represents a PowerPoint template.",
-        "as": ".potx হৈছে PowerPoint টেমপ্লেটৰ ফাইল এক্সটেনচন।"
+        "en": "The PowerPoint article lists .potx as the PowerPoint 2007 XML template, beside .pptx for a plain presentation.",
+        "as": "PowerPoint প্ৰবন্ধই .potx ক PowerPoint 2007 XML টেমপ্লেট বুলি তালিকাভুক্ত কৰে, সাধাৰণ উপস্থাপনৰ .pptx ৰ কাষতে।"
       }
     },
     {
@@ -333,22 +333,22 @@
           "as": "অটোফৰ্মেট"
         },
         {
-          "en": "AutoCorrect",
-          "as": "অটো কৰেক্ট"
+          "en": "AutoSave",
+          "as": "অটোচেভ"
         },
         {
           "en": "AutoText",
           "as": "অটোটেক্সট"
         },
         {
-          "en": "AutoSave",
-          "as": "অটোচেভ"
+          "en": "AutoCorrect",
+          "as": "অটো কৰেক্ট"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "AutoCorrect automatically corrects common typing errors.",
-        "as": "AutoCorrect য়ে সাধাৰণ টাইপিং ভুল স্বয়ংক্ৰিয়ভাৱে শুধৰায়।"
+        "en": "The Word article says the program introduced AutoCorrect, which automatically fixed certain typing errors.",
+        "as": "Word প্ৰবন্ধই কয় যে কাৰ্যসূচীয়ে AutoCorrect আনিছিল, যি কিছুমান সাধাৰণ টাইপিং ভুল নিজেই ঠিক কৰিছিল।"
       }
     },
     {
@@ -358,26 +358,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + N",
-          "as": "Ctrl + N"
+          "en": "Ctrl + O",
+          "as": "Ctrl + O (খোলা)"
         },
         {
-          "en": "Ctrl + O",
-          "as": "Ctrl + O"
+          "en": "Ctrl + N",
+          "as": "Ctrl + N (নতুন)"
         },
         {
           "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "as": "Ctrl + S (চেভ)"
         },
         {
           "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Ctrl + O displays the Open dialog box.",
-        "as": "Ctrl + O য়ে Open ডায়লগ বক্স দেখুৱায়।"
+        "en": "The Control key table lists Ctrl + O against Open, so the shortcut brings up the dialog that opens a file.",
+        "as": "Control key তালিকাত Ctrl + O ৰ কাষত Open দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে ফাইল খোলা ডায়লগ খুলি দিয়ে।"
       }
     },
     {
@@ -387,26 +387,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + W",
-          "as": "Ctrl + W"
+          "en": "Ctrl + Q",
+          "as": "Ctrl + Q (এপ্লিকেচন বন্ধ)"
         },
         {
-          "en": "Ctrl + Q",
-          "as": "Ctrl + Q"
+          "en": "Ctrl + W",
+          "as": "Ctrl + W (বন্ধ)"
         },
         {
           "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "as": "Ctrl + C (কপি)"
         },
         {
           "en": "Ctrl + X",
-          "as": "Ctrl + X"
+          "as": "Ctrl + X (কাট)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Ctrl + W is used to close a document.",
-        "as": "Ctrl + W য়ে নথিপত্ৰ বন্ধ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "The Control key table lists Ctrl + W against Close window or tab, which closes the document but not the program.",
+        "as": "Control key তালিকাত Ctrl + W ৰ কাষত Close window or tab দিয়া আছে, যি নথি বন্ধ কৰে, কাৰ্যসূচী নুবুজাই।"
       }
     },
     {
@@ -417,7 +417,7 @@
       "options": [
         {
           "en": "IBM",
-          "as": "IBM"
+          "as": "আই বি এম"
         },
         {
           "en": "Google",
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "MS Word was developed by Microsoft.",
-        "as": "MS Word মাইক্ৰ'ছফ্টে বিকশিত কৰিছিল।"
+        "en": "The Microsoft Word article opens by naming Microsoft as the developer of the word processing program.",
+        "as": "Microsoft Word প্ৰবন্ধৰ আৰম্ভণিতে মাইক্ৰ'ছফ্টক এই শব্দ প্ৰক্ৰিয়াকৰণ কাৰ্যসূচীৰ নিৰ্মাতা বুলি কোৱা হৈছে।"
       }
     },
     {
@@ -450,7 +450,7 @@
         },
         {
           "en": "CPU",
-          "as": "CPU"
+          "as": "চি পি ইউ"
         },
         {
           "en": "Keyboard",
@@ -463,8 +463,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Ribbon is a part of the User Interface.",
-        "as": "Ribbon হৈছে User Interface ৰ এটা অংশ।"
+        "en": "The ribbon article calls it a control element made of toolbars on tabs, which is part of the user interface.",
+        "as": "ৰিবন প্ৰবন্ধই ইয়াক টেবত ৰখা টুলবাৰেৰে গঢ়া control element বোলে, যি ব্যৱহাৰকাৰী ইণ্টাৰফেচৰ এটা অংশ।"
       }
     },
     {
@@ -475,7 +475,7 @@
       "options": [
         {
           "en": "Tell Me",
-          "as": "Tell Me"
+          "as": "Tell Me (কোৱা)"
         },
         {
           "en": "Cortana",
@@ -492,37 +492,37 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Tell Me feature is used to search for commands in newer MS Office versions.",
-        "as": "Tell Me সুবিধাই নতুন MS Office সংস্কৰণত কমান্ড সন্ধান কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Tell Me is the search box on the ribbon that finds a command once its name is typed in, instead of hunting through tabs.",
+        "as": "Tell Me বাকচ Office 2016 ত যোগ হৈছিল, যাতে ৰিবনৰ পৰাই নাম লিখি যিকোনো আদেশ বিচাৰি উলিয়াব পাৰি।"
       }
     },
     {
       "q": {
-        "en": "Which function counts the number of numeric cells?",
-        "as": "সংখ্যামূলক চেলৰ সংখ্যা গণনা কৰা ফলন কোনটো?"
+        "en": "Which function returns how many cells hold numbers?",
+        "as": "কোন ফলনে কিমানটা চেলত সংখ্যা আছে তাক ঘূৰাই দিয়ে?"
       },
       "options": [
         {
           "en": "TOTAL",
-          "as": "TOTAL"
-        },
-        {
-          "en": "NUMBER",
-          "as": "NUMBER"
+          "as": "TOTAL (মুঠ)"
         },
         {
           "en": "COUNT",
-          "as": "COUNT"
+          "as": "COUNT (গণনা)"
+        },
+        {
+          "en": "NUMBER",
+          "as": "NUMBER (সংখ্যা)"
         },
         {
           "en": "COUNTA",
-          "as": "COUNTA"
+          "as": "COUNTA (আটাই গণনা)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The COUNT function counts the number of numeric cells.",
-        "as": "COUNT ফলনে সংখ্যামূলক কোষৰ সংখ্যা গণনা কৰে।"
+        "en": "The COUNT function returns how many cells in a range hold numbers, leaving text and blanks out of the total.",
+        "as": "COUNT ফলনে এটা পৰিসৰৰ কিমানটা চেলত সংখ্যা আছে তাক ঘূৰাই দিয়ে, লিখা আৰু খালী চেলবোৰ বাদ দি থয়।"
       }
     },
     {
@@ -533,25 +533,25 @@
       "options": [
         {
           "en": "F3",
-          "as": "F3"
-        },
-        {
-          "en": "F5",
-          "as": "F5"
+          "as": "F3 (সন্ধান)"
         },
         {
           "en": "F8",
-          "as": "F8"
+          "as": "F8 (বিস্তাৰ)"
+        },
+        {
+          "en": "F5",
+          "as": "F5 (ৰিফ্ৰেশ)"
         },
         {
           "en": "F2",
-          "as": "F2"
+          "as": "F2 (সম্পাদনা)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "F5 refreshes the current view or field in MS Office.",
-        "as": "F5 য়ে MS Office ত বৰ্তমান দৃশ্য বা ফিল্ড ৰিফ্ৰেছ কৰে।"
+        "en": "The function key page says F5 is commonly used as a reload key, which is the refresh Office applies to a view.",
+        "as": "Function key পৃষ্ঠাই কয় যে F5 সাধাৰণতে ৰিল'ড কী হিচাপে ব্যৱহাৰ হয়, Office এ ভিউ ৰিফ্ৰেশ কৰোঁতে তাকেই লয়।"
       }
     },
     {
@@ -562,25 +562,25 @@
       "options": [
         {
           "en": "COUNT",
-          "as": "COUNT"
-        },
-        {
-          "en": "SUM",
-          "as": "SUM"
-        },
-        {
-          "en": "MAX",
-          "as": "MAX"
+          "as": "COUNT (গণনা)"
         },
         {
           "en": "AVERAGE",
-          "as": "AVERAGE"
+          "as": "AVERAGE (গড়)"
+        },
+        {
+          "en": "MAX",
+          "as": "MAX (সৰ্বাধিক)"
+        },
+        {
+          "en": "SUM",
+          "as": "SUM (যোগ)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The SUM function is used to add numbers in Excel.",
-        "as": "SUM ফলনে Excel ত সংখ্যা যোগ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "The spreadsheet article describes the SUM function as the one that adds up all the numbers within a range.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই SUM ফলনক এটা পৰিসৰৰ আটাইবোৰ সংখ্যা যোগ কৰি মুঠ দিয়া ফলন বুলি বৰ্ণনা কৰিছে।"
       }
     },
     {
@@ -591,25 +591,25 @@
       "options": [
         {
           "en": "Alt + Tab",
-          "as": "Alt + Tab"
+          "as": "Alt + Tab (সলনি)"
         },
         {
           "en": "Ctrl + Tab",
-          "as": "Ctrl + Tab"
+          "as": "Ctrl + Tab (টেব)"
         },
         {
           "en": "Shift + Tab",
-          "as": "Shift + Tab"
+          "as": "Shift + Tab (পিছলৈ)"
         },
         {
           "en": "Ctrl + F6",
-          "as": "Ctrl + F6"
+          "as": "Ctrl + F6 (উইণ্ড')"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Alt + Tab switches between open Office windows.",
-        "as": "Alt + Tab য়ে খোলা Office উইণ্ড'সমূহৰ মাজত সলনি কৰে।"
+        "en": "The Alt-Tab article says repeated Alt + Tab keystrokes switch between the two most recently used tasks.",
+        "as": "Alt-Tab প্ৰবন্ধই কয় যে বাৰে বাৰে Alt + Tab টিপিলে শেহতীয়াকৈ ব্যৱহাৰ কৰা দুটা কামৰ মাজত সলনি হৈ থাকে।"
       }
     },
     {
@@ -623,22 +623,22 @@
           "as": "কমেণ্ট"
         },
         {
-          "en": "Footnote",
-          "as": "ফুটনোট"
+          "en": "Notes pane",
+          "as": "নোটছ পেইন"
         },
         {
           "en": "Caption",
           "as": "কেপচন"
         },
         {
-          "en": "Notes pane",
-          "as": "নোটছ পেইন"
+          "en": "Footnote",
+          "as": "ফুটনোট"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "The Notes pane is used to add speaker notes.",
-        "as": "Notes pane ব্যৱহাৰ কৰি স্পীকাৰ নোট যোগ কৰা হয়।"
+        "en": "The Notes pane holds the speaker notes, the script the presenter reads while the slide is on the screen.",
+        "as": "Notes পেইনত স্পীকাৰ নোট থাকে, অৰ্থাৎ স্লাইড পৰ্দাত থকা সময়ত উপস্থাপকে চাই পঢ়া লিখাখিনি থাকে।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A transition is the effect that occurs when moving from one slide to another.",
-        "as": "এটা স্লাইডৰ পৰা আন এটালৈ যাওঁতে হোৱা প্ৰভাৱক Transition বোলা হয়।"
+        "en": "The PowerPoint animation article says transitions are the effects applied to slides as they change from one to another.",
+        "as": "PowerPoint animation প্ৰবন্ধই কয় যে ট্ৰানজিচন হৈছে স্লাইড এটাৰ পৰা আন এটালৈ যাওঁতে লগা প্ৰভাৱ, যি এনিমেচনৰ পৰা পৃথক।"
       }
     },
     {
@@ -678,25 +678,25 @@
       "options": [
         {
           "en": ".potx",
-          "as": ".potx"
+          "as": ".potx (টেমপ্লেট)"
         },
         {
           "en": ".ppt",
-          "as": ".ppt"
+          "as": ".ppt (পুৰণি)"
         },
         {
           "en": ".pptx",
-          "as": ".pptx"
+          "as": ".pptx (উপস্থাপন)"
         },
         {
           "en": ".ppsx",
-          "as": ".ppsx"
+          "as": ".ppsx (শ্ব' ম'ড)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": ".ppsx is a saved slide show that opens directly in show mode.",
-        "as": ".ppsx হৈছে এনে এটা সংৰক্ষিত স্লাইড শ্ব' যি পোনপটীয়াকৈ শ্ব' ম'ডত খোলেগৈ।"
+        "en": "The PowerPoint article lists .ppsx as the PowerPoint 2007 XML slide show, which opens straight in show mode.",
+        "as": "PowerPoint প্ৰবন্ধই .ppsx ক PowerPoint 2007 XML slide show বুলি তালিকাভুক্ত কৰে, যি পোনপটীয়াকৈ শ্ব' ম'ডত খোলে।"
       }
     },
     {
@@ -706,26 +706,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + H",
-          "as": "Ctrl + H"
+          "en": "Ctrl + K",
+          "as": "Ctrl + K (লিংক)"
         },
         {
-          "en": "Ctrl + K",
-          "as": "Ctrl + K"
+          "en": "Ctrl + H",
+          "as": "Ctrl + H (ৰিপ্লেইচ)"
         },
         {
           "en": "Ctrl + L",
-          "as": "Ctrl + L"
+          "as": "Ctrl + L (বাওঁ)"
         },
         {
           "en": "Ctrl + M",
-          "as": "Ctrl + M"
+          "as": "Ctrl + M (নতুন স্লাইড)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Ctrl + K is used to insert a hyperlink in MS Word.",
-        "as": "Ctrl + K য়ে MS Word ত হাইপাৰলিংক সন্নিবিষ্ট কৰে।"
+        "en": "The Control key table lists Ctrl + K against Insert hyperlink in word processing, which opens the link dialog.",
+        "as": "Control key তালিকাত Ctrl + K ৰ কাষত Insert hyperlink দিয়া আছে, যি লিংক সুমুৱোৱা ডায়লগ খুলি দিয়ে।"
       }
     }
   ]

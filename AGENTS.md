@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 366 (batches 1 to 366) |
+| Audited with a ledger | 367 (batches 1 to 367) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 116 files, 2,900 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,816 |
+| Left | 115 files, 2,875 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,841 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,410 |
-| Explanations improved | 11,673 |
+| Structural fixes (answer text did not match its option) | 3,411 |
+| Explanations improved | 11,698 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/ms-office/set-4.json` (batch 367) |
+| Next file, alphabetically | `data/mock-test/computer/ms-office/set-5.json` (batch 368) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,20 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 367, four unexpected Office sources
+
+`computer/ms-office/set-4.json`: 0 wrong keys, 1 structural (rule A), 18 of 25 quoted - the best ratio so far.
+
+- New sources worth remembering for this sub-bank: `Microsoft Office XP` ("can accommodate up to 24 clipboard
+  items compared to 12 in Office 2000"), `Microsoft Office 2007` ("The Quick Access toolbar (by default) sits in
+  the title bar"), `PowerPoint animation` ("Transitions ... applied singularly to individual slides as they
+  change from one slide to another") and `Microsoft Word` ("introduced AutoCorrect, which automatically fixed
+  certain typing errors").
+- Rule A bit on COUNT for the third file running: "counts" in the stem prints the answer. Reword to "returns how
+  many cells hold numbers".
+- Explanations must not smuggle version claims: Q16 first said Tell Me came in Office 2016, which no page
+  supports. Describe what the feature does instead.
 
 ### Batch 366, a one-word answer makes rule A bite
 
