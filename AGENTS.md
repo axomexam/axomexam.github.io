@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 344 (batches 1 to 344) |
+| Audited with a ledger | 345 (batches 1 to 345) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 8 GK files, 200 questions |
-| Questions scanned | 13,266 |
+| Left | 7 GK files, 175 questions |
+| Questions scanned | 13,291 |
 | Wrong answers fixed | 688, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,349 |
-| Explanations improved | 11,123 |
+| Structural fixes (answer text did not match its option) | 3,353 |
+| Explanations improved | 11,148 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-21.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-3.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 345, polity closed and the built-versus-rebuilt trap returned
+
+polity/set-20 was the last polity file, so batch 345 opened indian-history with set-2. No wrong key, four
+defects. Q0 carried a NOT stem, which rule E bars, and now asks which metal came into wide use after 1200 BCE.
+Q5 said Pramatta Singha "built" the Rang Ghar, but the page says Rudra Singha first built it in bamboo and wood
+and Pramatta Singha rebuilt it in brick - and Rudra Singha is an option, so two answers were defensible. Q7 said
+Sher Shah "constructed" the Grand Trunk Road, where the page says he repaired the older Mauryan road and widened
+it. Q20 asked which movement preceded the Gandhi-Irwin Pact, which the page never says; it now asks which
+conference the pact preceded.
+
+Lesson: the verb matters as much as the name. Built, rebuilt, repaired and constructed are different claims.
 
 ### Batch 344, the influence table is longer than the exam list
 
