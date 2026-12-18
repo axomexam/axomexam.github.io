@@ -10,26 +10,26 @@
       },
       "options": [
         {
-          "en": "a",
-          "as": "a"
+          "en": "an",
+          "as": "an (এটা, স্বৰধ্বনি)"
         },
         {
-          "en": "an",
-          "as": "an"
+          "en": "a",
+          "as": "a (এটা)"
         },
         {
           "en": "the",
-          "as": "the"
+          "as": "the (নিৰ্দিষ্ট)"
         },
         {
           "en": "no article",
-          "as": "প্ৰবন্ধ নাই"
+          "as": "no article (প্ৰবন্ধ নাই)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The letter M is pronounced 'em', which begins with a vowel sound, so 'an' is used.",
-        "as": "M আখৰৰ উচ্চাৰণ 'em', যি স্বৰধ্বনিৰে আৰম্ভ হয়; সেয়ে 'an' ব্যৱহাৰ হয়।"
+        "en": "The letter M is pronounced 'em', which begins with a vowel sound, so the article before it must be 'an'.",
+        "as": "আখৰ M ক 'em' বুলি উচ্চাৰণ কৰা হয়, যাৰ আৰম্ভণিত স্বৰধ্বনি আছে, সেয়ে ইয়াৰ আগত 'an' প্ৰবন্ধহে বহিব লাগে।"
       }
     },
     {
@@ -40,25 +40,25 @@
       "options": [
         {
           "en": "A",
-          "as": "A"
-        },
-        {
-          "en": "An",
-          "as": "An"
+          "as": "A (এটা)"
         },
         {
           "en": "The",
-          "as": "The"
+          "as": "The (নিৰ্দিষ্ট)"
+        },
+        {
+          "en": "An",
+          "as": "An (এটা, স্বৰধ্বনি)"
         },
         {
           "en": "No article",
-          "as": "প্ৰবন্ধ নাই"
+          "as": "No article (প্ৰবন্ধ নাই)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "'The' is used before the names of mountain ranges.",
-        "as": "পৰ্বতমালাৰ নামৰ আগত 'The' ব্যৱহাৰ হয়।"
+        "en": "Names of mountain ranges take 'the', so 'the Himalayas' is correct, while 'a' and 'an' can never be used.",
+        "as": "পৰ্বতমালাৰ নামৰ আগত 'the' বহে, সেয়ে 'the Himalayas' শুদ্ধ, আনহাতে 'a' বা 'an' কেতিয়াও ব্যৱহাৰ নহয়।"
       }
     },
     {
@@ -69,25 +69,25 @@
       "options": [
         {
           "en": "mouses",
-          "as": "mouses"
-        },
-        {
-          "en": "mice",
-          "as": "mice"
+          "as": "mouses (অশুদ্ধ)"
         },
         {
           "en": "mices",
-          "as": "mices"
+          "as": "mices (অশুদ্ধ)"
+        },
+        {
+          "en": "mice",
+          "as": "mice (শুদ্ধ বহুবচন)"
         },
         {
           "en": "mouse",
-          "as": "mouse"
+          "as": "mouse (একবচন)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The plural of 'mouse' is 'mice'.",
-        "as": "'mouse' ৰ বহুবচন হৈছে 'mice'।"
+        "en": "'Mouse' is an irregular noun whose plural is 'mice', so 'mouses' and the invented 'mices' are both wrong.",
+        "as": "'mouse' অনিয়মিত বিশেষ্য, ইয়াৰ বহুবচন 'mice', সেয়ে 'mouses' আৰু বনোৱা 'mices' দুয়োটাই অশুদ্ধ বানান।"
       }
     },
     {
@@ -98,25 +98,25 @@
       "options": [
         {
           "en": "children",
-          "as": "children"
+          "as": "children (বহুবচন)"
         },
         {
           "en": "childish",
-          "as": "childish"
+          "as": "childish (বিশেষণ)"
         },
         {
           "en": "childly",
-          "as": "childly"
+          "as": "childly (অশুদ্ধ)"
         },
         {
           "en": "childhood",
-          "as": "childhood"
+          "as": "childhood (ভাৱবাচক বিশেষ্য)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "The abstract noun of 'child' is 'childhood'.",
-        "as": "'child' ৰ ভাৱবাচক বিশেষ্য হৈছে 'childhood'।"
+        "en": "The abstract noun for the state of being a child is 'childhood', while 'children' is the plural and 'childish' an adjective.",
+        "as": "শিশু অৱস্থাক বুজোৱা ভাৱবাচক বিশেষ্য 'childhood', আনহাতে 'children' বহুবচন আৰু 'childish' এটা বিশেষণ।"
       }
     },
     {
@@ -126,113 +126,113 @@
       },
       "options": [
         {
-          "en": "herd",
-          "as": "herd"
+          "en": "flock",
+          "as": "flock (ভেড়াৰ দল)"
         },
         {
-          "en": "flock",
-          "as": "flock"
+          "en": "herd",
+          "as": "herd (গৰুৰ দল)"
         },
         {
           "en": "pack",
-          "as": "pack"
+          "as": "pack (কুকুৰৰ দল)"
         },
         {
           "en": "swarm",
-          "as": "swarm"
+          "as": "swarm (মৌমাখিৰ দল)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "'Flock' is the collective noun used for a group of sheep.",
-        "as": "ভেড়াৰ গোটৰ বাবে ব্যৱহৃত collective noun হৈছে 'flock'।"
+        "en": "Sheep are grouped as a flock, while a herd is a group of cattle and a pack is a group of dogs or wolves.",
+        "as": "ভেড়াৰ দলক flock বোলে, আনহাতে herd গৰুৰ দল, pack কুকুৰ বা গোন্ধৰ দল আৰু swarm মৌমাখিৰ দল বুজায়।"
       }
     },
     {
       "q": {
-        "en": "___ of the two boys was punished.",
-        "as": "দুজন ল'ৰাৰ ___ শাস্তি পাইছিল।"
+        "en": "___ of the two boys was punished, because both were innocent.",
+        "as": "দুজন ল'ৰাৰ ___ শাস্তি পাইছিল, কাৰণ দুয়ো নিৰ্দোষী আছিল।"
       },
       "options": [
         {
           "en": "Both",
-          "as": "Both"
-        },
-        {
-          "en": "All",
-          "as": "All"
-        },
-        {
-          "en": "Either",
-          "as": "Either"
+          "as": "Both (দুয়োটা)"
         },
         {
           "en": "Neither",
-          "as": "Neither"
+          "as": "Neither (দুয়োটা নহয়)"
+        },
+        {
+          "en": "Either",
+          "as": "Either (দুয়োটাৰ এটা)"
+        },
+        {
+          "en": "All",
+          "as": "All (সকলো)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "'Neither' means not one of the two; it takes a singular verb, so 'Neither of the two boys was punished' is correct.",
-        "as": "'Neither' মানে দুজনৰ এজনো নহয়; ই singular verb লয়; সেয়ে 'Neither of the two boys was punished' শুদ্ধ।"
+        "en": "'Neither' means not one of the two and takes a singular verb, and the innocent pair rules out 'either'.",
+        "as": "'neither' মানে দুয়োটাৰে কোনো এটাও নহয় আৰু ই একবচন ক্ৰিয়া লয়, নিৰ্দোষী যোৰে 'either' আঁতৰাই দিয়ে।"
       }
     },
     {
       "q": {
         "en": "The book ___ I bought yesterday is interesting.",
-        "as": "কালি মই কিনা কিতাপখন আমোদজনক।"
+        "as": "কালি মই কিনা কিতাপখন ___ আমোদজনক।"
       },
       "options": [
         {
-          "en": "which",
-          "as": "which"
+          "en": "whom",
+          "as": "whom (যাক)"
         },
         {
           "en": "who",
-          "as": "who"
+          "as": "who (যি, মানুহ)"
         },
         {
-          "en": "whom",
-          "as": "whom"
+          "en": "which",
+          "as": "which (যি, বস্তু)"
         },
         {
           "en": "whose",
-          "as": "whose"
+          "as": "whose (যাৰ)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "'Which' is the relative pronoun used for things.",
-        "as": "বস্তুৰ বাবে ব্যৱহৃত relative pronoun হৈছে 'which'।"
+        "en": "The relative pronoun for a thing is 'which', while 'who' and 'whom' are used for people and 'whose' for possession.",
+        "as": "বস্তুৰ বাবে সম্বন্ধবাচক সৰ্বনাম 'which', আনহাতে 'who' আৰু 'whom' মানুহৰ বাবে আৰু 'whose' অধিকাৰৰ বাবে হয়।"
       }
     },
     {
       "q": {
         "en": "She blamed ___ for the mistake.",
-        "as": "তাই ভুলটোৰ বাবে নিজকে দোষ দিলে।"
+        "as": "তাই ভুলটোৰ বাবে ___ দোষ দিলে।"
       },
       "options": [
         {
           "en": "her",
-          "as": "her"
+          "as": "her (তাইক)"
         },
         {
           "en": "hers",
-          "as": "hers"
-        },
-        {
-          "en": "herself",
-          "as": "herself"
+          "as": "hers (তাইৰ)"
         },
         {
           "en": "she",
-          "as": "she"
+          "as": "she (তাই)"
+        },
+        {
+          "en": "herself",
+          "as": "herself (নিজকে)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "'Herself' is the reflexive pronoun used when the subject and object are the same person.",
-        "as": "কৰ্তা আৰু কৰ্ম একেই ব্যক্তি হ'লে reflexive pronoun 'herself' ব্যৱহাৰ হয়।"
+        "en": "The subject and the object are the same person, so the reflexive 'herself' is required after the verb 'blamed'.",
+        "as": "কৰ্তা আৰু কৰ্ম একে ব্যক্তিয়েই, সেয়ে 'blamed' ক্ৰিয়াৰ পিছত আত্মবাচক 'herself' বাধ্যতামূলক হৈ পৰে।"
       }
     },
     {
@@ -242,26 +242,26 @@
       },
       "options": [
         {
-          "en": "littler",
-          "as": "littler"
+          "en": "less",
+          "as": "less (তুলনামূলক)"
         },
         {
           "en": "lesser",
-          "as": "lesser"
+          "as": "lesser (অন্য অৰ্থ)"
         },
         {
           "en": "least",
-          "as": "least"
+          "as": "least (সৰ্বোচ্চ)"
         },
         {
-          "en": "less",
-          "as": "less"
+          "en": "littler",
+          "as": "littler (অশুদ্ধ)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The comparative degree of 'little' is 'less'.",
-        "as": "'little' ৰ তুলনামূলক ডিগ্ৰী হৈছে 'less'।"
+        "en": "'Little' has the irregular comparative 'less' and superlative 'least', so the invented 'littler' is never used.",
+        "as": "'little' ৰ তুলনামূলক ৰূপ অনিয়মিত 'less' আৰু সৰ্বোচ্চ 'least', সেয়ে বনোৱা 'littler' কেতিয়াও ব্যৱহাৰ নহয়।"
       }
     },
     {
@@ -272,25 +272,25 @@
       "options": [
         {
           "en": "badder",
-          "as": "badder"
-        },
-        {
-          "en": "worse",
-          "as": "worse"
+          "as": "badder (অশুদ্ধ)"
         },
         {
           "en": "worst",
-          "as": "worst"
+          "as": "worst (সৰ্বোচ্চ)"
+        },
+        {
+          "en": "worse",
+          "as": "worse (তুলনামূলক)"
         },
         {
           "en": "most bad",
-          "as": "most bad"
+          "as": "most bad (অশুদ্ধ)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The superlative degree of 'bad' is 'worst'.",
-        "as": "'bad' ৰ সৰ্বোচ্চ ডিগ্ৰী হৈছে 'worst'।"
+        "en": "'Bad' has the irregular forms 'worse' for the comparative and 'worst' for the superlative degree of comparison.",
+        "as": "'bad' ৰ ৰূপ অনিয়মিত: তুলনামূলক ডিগ্ৰীত 'worse' আৰু সৰ্বোচ্চ ডিগ্ৰীত 'worst' ব্যৱহাৰ কৰা হয় সদায়।"
       }
     },
     {
@@ -301,83 +301,83 @@
       "options": [
         {
           "en": "A",
-          "as": "A"
+          "as": "A (এটা)"
         },
         {
           "en": "An",
-          "as": "An"
+          "as": "An (এটা)"
         },
         {
           "en": "The",
-          "as": "The"
+          "as": "The (নিৰ্দিষ্ট)"
         },
         {
           "en": "No article",
-          "as": "প্ৰবন্ধ নাই"
+          "as": "No article (প্ৰবন্ধ নাই)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "'The' is used before unique objects like the sun.",
-        "as": "সূৰ্যৰ দৰে একক বস্তুৰ আগত 'The' ব্যৱহাৰ হয়।"
+        "en": "The sun is a unique object, and unique objects take 'the', so 'the Sun rises in the east' is the correct form.",
+        "as": "সূৰ্য এটা অদ্বিতীয় বস্তু, আৰু অদ্বিতীয় বস্তুৰ আগত 'the' বহে, সেয়ে 'the Sun rises in the east' শুদ্ধ।"
       }
     },
     {
       "q": {
         "en": "He is good ___ mathematics.",
-        "as": "তেওঁ গণিতত পাৰদৰ্শী।"
+        "as": "তেওঁ গণিত ___ পাৰদৰ্শী।"
       },
       "options": [
         {
           "en": "in",
-          "as": "in"
-        },
-        {
-          "en": "at",
-          "as": "at"
-        },
-        {
-          "en": "on",
-          "as": "on"
+          "as": "in (ভিতৰত)"
         },
         {
           "en": "with",
-          "as": "with"
+          "as": "with (সৈতে)"
+        },
+        {
+          "en": "on",
+          "as": "on (ওপৰত)"
+        },
+        {
+          "en": "at",
+          "as": "at (ত)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The correct preposition after 'good' meaning skilled is 'at'.",
-        "as": "দক্ষতা বুজাবলৈ 'good' ৰ পিছত শুদ্ধ preposition হৈছে 'at'।"
+        "en": "Skill in a subject is shown with 'good at', so 'at' is the preposition that must follow the adjective here.",
+        "as": "কোনো বিষয়ত পাৰদৰ্শিতা 'good at' ৰে বুজোৱা হয়, সেয়ে ইয়াত বিশেষণটোৰ পিছত 'at' অব্যয়হে বহিব লাগে।"
       }
     },
     {
       "q": {
         "en": "She has been living here ___ 2015.",
-        "as": "তাই 2015 চনৰ পৰা ইয়াত বাস কৰি আছে।"
+        "as": "তাই 2015 চন ___ ইয়াত বাস কৰি আছে।"
       },
       "options": [
         {
-          "en": "for",
-          "as": "for"
+          "en": "since",
+          "as": "since (পৰা, সময়বিন্দু)"
         },
         {
           "en": "from",
-          "as": "from"
+          "as": "from (পৰা)"
         },
         {
-          "en": "since",
-          "as": "since"
+          "en": "for",
+          "as": "for (বাবে)"
         },
         {
           "en": "by",
-          "as": "by"
+          "as": "by (দ্বাৰা)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "'Since' is used with a point of time in the perfect tense.",
-        "as": "perfect tense ত সময়ৰ নিৰ্দিষ্ট বিন্দুৰ সৈতে 'since' ব্যৱহাৰ হয়।"
+        "en": "'Since' marks a point of time, and 2015 is such a point, so 'since 2015' is the correct phrase here.",
+        "as": "'since' এ সময়বিন্দু বুজায়, আৰু 2015 এনে এটা সময়বিন্দু, সেয়ে ইয়াত 'since 2015' শুদ্ধ যুগল হয়।"
       }
     },
     {
@@ -388,25 +388,25 @@
       "options": [
         {
           "en": "and",
-          "as": "and"
-        },
-        {
-          "en": "or",
-          "as": "or"
-        },
-        {
-          "en": "so",
-          "as": "so"
+          "as": "and (আৰু)"
         },
         {
           "en": "but",
-          "as": "but"
+          "as": "but (কিন্তু)"
+        },
+        {
+          "en": "so",
+          "as": "so (সেয়ে)"
+        },
+        {
+          "en": "or",
+          "as": "or (বা)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "'But' shows contrast between being ill and attending the class.",
-        "as": "অসুস্থ হোৱা আৰু শ্ৰেণীত উপস্থিত থকাৰ মাজৰ বিপৰীত ভাৱ দেখুৱাবলৈ 'but' ব্যৱহাৰ হয়।"
+        "en": "Being ill and attending the class pull against each other, and 'but' is the conjunction that marks contrast.",
+        "as": "অসুস্থ হোৱা আৰু শ্ৰেণীত উপস্থিত থকা পৰস্পৰ বিপৰীত, আৰু 'but' সেই বিপৰীততা দেখুওৱা সংযোজক হয়।"
       }
     },
     {
@@ -417,25 +417,25 @@
       "options": [
         {
           "en": "have",
-          "as": "have"
+          "as": "have (আছে, বহুবচন)"
         },
         {
           "en": "having",
-          "as": "having"
-        },
-        {
-          "en": "are",
-          "as": "are"
+          "as": "having (থকা)"
         },
         {
           "en": "has",
-          "as": "has"
+          "as": "has (আছে, একবচন)"
+        },
+        {
+          "en": "are",
+          "as": "are (হয়)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "'Each' is singular, so it takes the singular verb 'has'.",
-        "as": "'Each' singular, সেয়ে ই singular verb 'has' লয়।"
+        "en": "'Each' stays singular even before 'of the students', so the verb takes the singular form 'has' and not 'have'.",
+        "as": "'each' ৰ পিছত 'of the students' থাকিলেও ই একবচন, সেয়ে ক্ৰিয়াই 'have' নহয়, 'has' ৰূপহে লয়।"
       }
     },
     {
@@ -446,25 +446,25 @@
       "options": [
         {
           "en": "go",
-          "as": "go"
+          "as": "go (যায়)"
         },
         {
           "en": "goes",
-          "as": "goes"
-        },
-        {
-          "en": "went",
-          "as": "went"
+          "as": "goes (যায়, একবচন)"
         },
         {
           "en": "has gone",
-          "as": "has gone"
+          "as": "has gone (গৈছে)"
+        },
+        {
+          "en": "went",
+          "as": "went (গৈছিল)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "'Last year' refers to past time, so the simple past 'went' is used.",
-        "as": "'last year' এ অতীত সময় বুজায়; সেয়ে simple past 'went' ব্যৱহাৰ হয়।"
+        "en": "'Last year' fixes the action in the past, so the simple past 'went' is used rather than 'goes' or 'has gone'.",
+        "as": "'last year' এ কাৰ্যটো অতীতত স্থিৰ কৰে, সেয়ে 'goes' বা 'has gone' নহয়, সাধাৰণ অতীত 'went' ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -474,26 +474,26 @@
       },
       "options": [
         {
-          "en": "are",
-          "as": "are"
+          "en": "have been",
+          "as": "have been (হৈছে, বহুবচন)"
         },
         {
           "en": "has been",
-          "as": "has been"
+          "as": "has been (হৈছে, একবচন)"
         },
         {
           "en": "were",
-          "as": "were"
+          "as": "were (আছিল)"
         },
         {
-          "en": "have been",
-          "as": "have been"
+          "en": "are",
+          "as": "are (হয়)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "'They' is plural, so the present perfect form is 'have been'.",
-        "as": "'They' plural, সেয়ে present perfect ৰূপ 'have been' ব্যৱহাৰ হয়।"
+        "en": "The subject 'they' is plural, so the present perfect takes 'have' and never 'has' before the participle 'been'.",
+        "as": "কৰ্তা 'they' বহুবচন, সেয়ে বৰ্তমান পাৰফেক্টত 'been' ৰ আগত 'has' নহয়, 'have'হে বহে সদায়েই।"
       }
     },
     {
@@ -504,25 +504,25 @@
       "options": [
         {
           "en": "meet",
-          "as": "meet"
-        },
-        {
-          "en": "met",
-          "as": "met"
+          "as": "meet (লগ পাওঁ)"
         },
         {
           "en": "will meet",
-          "as": "will meet"
+          "as": "will meet (লগ পাম)"
+        },
+        {
+          "en": "met",
+          "as": "met (লগ পাইছিলোঁ)"
         },
         {
           "en": "have met",
-          "as": "have met"
+          "as": "have met (লগ পাইছোঁ)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "'Tomorrow' refers to future time, so 'will meet' is used.",
-        "as": "'tomorrow' এ ভৱিষ্যৎ সময় বুজায়; সেয়ে 'will meet' ব্যৱহাৰ হয়।"
+        "en": "'Tomorrow' points to the future, so the simple future 'will meet' is the verb form this sentence needs.",
+        "as": "'tomorrow' এ ভৱিষ্যতলৈ আঙুলিয়ায়, সেয়ে এই বাক্যই সাধাৰণ ভৱিষ্যত 'will meet' ৰূপহে বিচাৰে।"
       }
     },
     {
@@ -532,26 +532,26 @@
       },
       "options": [
         {
-          "en": "The bridge was built in 1990.",
-          "as": "The bridge was built in 1990."
+          "en": "The bridge has built in 1990.",
+          "as": "The bridge has built in 1990. (অশুদ্ধ)"
         },
         {
           "en": "The bridge is built in 1990.",
-          "as": "The bridge is built in 1990."
+          "as": "The bridge is built in 1990. (বৰ্তমান)"
         },
         {
-          "en": "The bridge has built in 1990.",
-          "as": "The bridge has built in 1990."
+          "en": "The bridge was built in 1990.",
+          "as": "The bridge was built in 1990. (শুদ্ধ কৰ্মবাচ্য)"
         },
         {
           "en": "The bridge built in 1990.",
-          "as": "The bridge built in 1990."
+          "as": "The bridge built in 1990. (অশুদ্ধ)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The simple past active 'built' becomes 'was built' in the passive voice.",
-        "as": "simple past ৰ কৰ্তৃবাচ্য 'built' কৰ্মবাচ্যত 'was built' হয়।"
+        "en": "The active past 'built' becomes 'was built' in the passive, and the time phrase 'in 1990' stays unchanged.",
+        "as": "কৰ্তৃবাচ্যৰ অতীত 'built' কৰ্মবাচ্যত 'was built' হয়, আৰু 'in 1990' সময়খণ্ডটো অটুট হৈ থাকে সদায়।"
       }
     },
     {
@@ -561,26 +561,26 @@
       },
       "options": [
         {
-          "en": "She wrote the letter.",
-          "as": "She wrote the letter."
+          "en": "The letter wrote her.",
+          "as": "The letter wrote her. (অশুদ্ধ)"
         },
         {
           "en": "She writes the letter.",
-          "as": "She writes the letter."
+          "as": "She writes the letter. (বৰ্তমান)"
         },
         {
           "en": "She has wrote the letter.",
-          "as": "She has wrote the letter."
+          "as": "She has wrote the letter. (অশুদ্ধ)"
         },
         {
-          "en": "The letter wrote her.",
-          "as": "The letter wrote her."
+          "en": "She wrote the letter.",
+          "as": "She wrote the letter. (শুদ্ধ কৰ্তৃবাচ্য)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "In the active voice the subject performs the action: 'She wrote the letter.'",
-        "as": "কৰ্তৃবাচ্যত কৰ্তাই কাৰ্য কৰে: 'She wrote the letter.'"
+        "en": "The doer in the passive sentence is 'her', so the active sentence must begin 'She wrote the letter.'",
+        "as": "কৰ্মবাচ্যৰ কাৰক 'her', সেয়ে কৰ্তৃবাচ্যৰ বাক্য 'She wrote the letter.' ৰে আৰম্ভ হ'ব লাগে সদায়।"
       }
     },
     {
@@ -590,26 +590,26 @@
       },
       "options": [
         {
-          "en": "He said that he is busy.",
-          "as": "He said that he is busy."
+          "en": "He said that he was busy.",
+          "as": "He said that he was busy. (শুদ্ধ)"
         },
         {
-          "en": "He said that he was busy.",
-          "as": "He said that he was busy."
+          "en": "He said that he is busy.",
+          "as": "He said that he is busy. (কাল অশুদ্ধ)"
         },
         {
           "en": "He says that he was busy.",
-          "as": "He says that he was busy."
+          "as": "He says that he was busy. (অশুদ্ধ)"
         },
         {
           "en": "He said that I am busy.",
-          "as": "He said that I am busy."
+          "as": "He said that I am busy. (সৰ্বনাম অশুদ্ধ)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "When the reporting verb is in the past, the present tense 'am' changes to 'was'.",
-        "as": "reporting verb অতীতকালত হ'লে present tense 'am' 'was' লৈ সলনি হয়।"
+        "en": "The reporting verb 'said' is past, so the present 'am' shifts back to the past 'was' in indirect speech.",
+        "as": "ৰিপৰ্টিং ক্ৰিয়া 'said' অতীত, সেয়ে পৰোক্ষ উক্তিত বৰ্তমান 'am' পিছলৈ গৈ অতীত 'was' হৈ পৰে সদায়।"
       }
     },
     {
@@ -619,26 +619,26 @@
       },
       "options": [
         {
-          "en": "should",
-          "as": "should"
+          "en": "may",
+          "as": "may (পাৰে)"
         },
         {
-          "en": "may",
-          "as": "may"
+          "en": "should",
+          "as": "should (উচিত)"
         },
         {
           "en": "can",
-          "as": "can"
+          "as": "can (পাৰে)"
         },
         {
           "en": "would",
-          "as": "would"
+          "as": "would (হ'ব)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "'Should' expresses moral duty or advice.",
-        "as": "'should' য়ে নৈতিক কৰ্তব্য বা উপদেশ বুজায়।"
+        "en": "Respecting parents is a moral duty rather than a possibility, which is exactly what 'should' expresses.",
+        "as": "পিতৃ-মাতৃক সন্মান কৰা এটা নৈতিক কৰ্তব্য, কেৱল সম্ভাৱনা নহয়, আৰু 'should' য়ে এই কৰ্তৱ্যহে প্ৰকাশ কৰে।"
       }
     },
     {
@@ -649,25 +649,25 @@
       "options": [
         {
           "en": "is she",
-          "as": "is she"
-        },
-        {
-          "en": "isn't she",
-          "as": "isn't she"
+          "as": "is she (সি হয়নে)"
         },
         {
           "en": "does she",
-          "as": "does she"
+          "as": "does she (সি কৰেনে)"
+        },
+        {
+          "en": "isn't she",
+          "as": "isn't she (সি নহয়নে)"
         },
         {
           "en": "doesn't she",
-          "as": "doesn't she"
+          "as": "doesn't she (সি নকৰেনে)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "A positive statement takes a negative question tag; the auxiliary is 'is', so the tag is 'isn't she'.",
-        "as": "ধনাত্মক বাক্যৰ সৈতে ঋণাত্মক question tag লগে; auxiliary 'is', সেয়ে tag 'isn't she'।"
+        "en": "The statement is positive and uses 'is', so the tag is negative and repeats that same auxiliary verb.",
+        "as": "বাক্যটো হয়বোধক আৰু 'is' ক্ৰিয়াৰ, সেয়ে টেগ নঞৰ্থক হয় আৰু একেটা সহায়ক ক্ৰিয়াই পুনৰাবৃত্তি কৰে।"
       }
     },
     {
@@ -678,25 +678,25 @@
       "options": [
         {
           "en": "cancel",
-          "as": "cancel"
+          "as": "cancel (বাতিল কৰোঁ)"
         },
         {
           "en": "cancelled",
-          "as": "cancelled"
-        },
-        {
-          "en": "will cancel",
-          "as": "will cancel"
+          "as": "cancelled (বাতিল কৰিছিলোঁ)"
         },
         {
           "en": "would cancel",
-          "as": "would cancel"
+          "as": "would cancel (বাতিল কৰিলোঁহেঁতেন)"
+        },
+        {
+          "en": "will cancel",
+          "as": "will cancel (বাতিল কৰিম)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "In a first conditional sentence, the main clause uses 'will' plus the base verb.",
-        "as": "first conditional বাক্যত main clause ত 'will' আৰু verb ৰ base form ব্যৱহাৰ হয়।"
+        "en": "A first conditional keeps the if-clause in the present and puts 'will' plus the base verb in the main clause.",
+        "as": "প্ৰথম শৰ্তমূলকত if-খণ্ড বৰ্তমানতে থাকে আৰু মূল খণ্ডত 'will' লগত ক্ৰিয়ামূলহে বহে সদায়েই।"
       }
     },
     {
@@ -706,26 +706,26 @@
       },
       "options": [
         {
-          "en": "He don't like tea.",
-          "as": "He don't like tea."
+          "en": "He doesn't like tea.",
+          "as": "He doesn't like tea. (শুদ্ধ)"
         },
         {
           "en": "He not like tea.",
-          "as": "He not like tea."
+          "as": "He not like tea. (অশুদ্ধ)"
         },
         {
           "en": "He didn't likes tea.",
-          "as": "He didn't likes tea."
+          "as": "He didn't likes tea. (অশুদ্ধ)"
         },
         {
-          "en": "He doesn't like tea.",
-          "as": "He doesn't like tea."
+          "en": "He don't like tea.",
+          "as": "He don't like tea. (অশুদ্ধ)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "In the present simple with 'he', the negative is formed with 'doesn't' and the base verb.",
-        "as": "'he' ৰ সৈতে present simple ৰ ঋণাত্মক ৰূপ 'doesn't' আৰু verb ৰ base form ৰে গঠন হয়।"
+        "en": "With 'he' the present simple negative is 'doesn't' plus the base verb, so 'He doesn't like tea.' is correct.",
+        "as": "'he' ৰ সৈতে সৰল বৰ্তমানৰ ঋণাত্মক ৰূপ 'doesn't' আৰু ক্ৰিয়ামূল হয়, সেয়ে 'He doesn't like tea.' শুদ্ধ।"
       }
     }
   ]

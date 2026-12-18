@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 378 (batches 1 to 378) |
+| Audited with a ledger | 379 (batches 1 to 379) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 104 files, 2,600 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 14,116 |
+| Left | 103 files, 2,575 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 14,141 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,440 |
-| Explanations improved | 11,973 |
+| Structural fixes (answer text did not match its option) | 3,441 |
+| Explanations improved | 11,998 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-6.json` (batch 379) |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-7.json` (batch 380) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 379, a stem that let two options be right
+
+`english/grammar/set-6.json`, strict mode: 0 wrong keys, 1 two-answer stem, 0 duplicates, 16 of 25 quoted,
+blind read **25/25**.
+
+- "___ of the two boys was punished." had **two** correct answers - *Neither ... was* and *Either ... was* are both
+  grammatical and both take the singular verb. The fix is a meaning cue in the stem ("because both were
+  innocent"), not an option change. Watch for this in every neither/either/both item: the word *both* in the
+  options is a clue that the item is under-determined.
+- Fixing a duplicate in the file you are auditing leaves the other file's fact intact: set-6 Q0, Q11, Q12 and Q20
+  are the canonical versions now, because set-5, set-3, set-3 and set-2 were changed instead.
+- `Degrees of comparison` and `English plurals` carry tables that settle degree and plural questions verbatim
+  (`| little || less(er) || least`, `|mouse||mice|`). `Relative pronoun`, `Shall and will` and `Do-support` all
+  quote cleanly. `Flock` is a disambiguation page; `The` never states the unique-object rule.
 
 ### Batch 378, the duplicate scan has a blind spot
 
