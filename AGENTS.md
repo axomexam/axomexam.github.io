@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 333 (batches 1 to 333) |
+| Audited with a ledger | 334 (batches 1 to 334) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 19 GK files, 475 questions |
-| Questions scanned | 12,991 |
+| Left | 18 GK files, 450 questions |
+| Questions scanned | 13,016 |
 | Wrong answers fixed | 682, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,281 |
-| Explanations improved | 10,848 |
+| Explanations improved | 10,873 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-10.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-11.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,19 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 334, the textbook line Wikipedia will not confirm
+
+Q5 said M. N. Roy first proposed a Constituent Assembly for India in 1934. True, in every coaching book, and
+absent from Wikipedia: the Roy page only records that he urged capture of power by a Constituent Assembly in
+a 1936 speech, and the Constituent Assembly page never names him. The stem now asks the Roy fact the page
+does carry - founder of the Mexican Communist Party and of the CPI Tashkent group - with the same answer and
+the same options. Q6's explanation credited the First Amendment with the Ninth Schedule, which only the
+Judicial review in India page says, so the explanation cites that instead. Q13's explanation dated the GST
+amendment to 2016; the page titles the Act 2017.
+
+Lesson: a famous textbook sentence can still be unsourced. Before writing a stem around a claim, grep the
+page for the claim itself, not just for the person.
 
 ### Batch 333, "assigned" is not "shared"
 

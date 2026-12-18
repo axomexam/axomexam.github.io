@@ -1,0 +1,196 @@
+{
+ "batch": 334,
+ "file": "data/mock-test/gk/polity/set-10.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Amendments, articles and Assam polity. No wrong key. Q5 was the one unsourced question: the stem said M. N. Roy first proposed a Constituent Assembly for India in 1934, and no Wikipedia page carries that sentence, so the stem now asks the fact the M. N. Roy page does carry (founder of the Mexican Communist Party and of the CPI Tashkent group). Q6's explanation claimed the First Amendment added the Ninth Schedule, which the First Amendment page does not say, so the explanation now cites the Judicial review in India page, which does. Q13's explanation dated GST to 2016 while the amendment page titles the Act 2017.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "The [[Constituent Assembly of India]] adopted the constitution on 26 November 1949 and became effective on 26 January 1950.",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "became effective on 26 January 1950",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "The Drafting Committee of the Constitution was chaired by [[B. R. Ambedkar]].",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "founded = {{Start date|df=yes|1946|12|06}}",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "Rajendra Prasad was elected as the president",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/M._N._Roy",
+   "quote": "Roy was the founder of the Mexican Communist Party and the Communist Party of India (Tashkent group).",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Judicial_review_in_India",
+   "quote": "The [[Parliament of India|Parliament]] enacted the [[First Amendment of the Constitution of India|First Amendment]] to the Constitution on 18 June 1951, adding the Ninth Schedule to Constitution to protect specific laws from judicial review.",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India",
+   "quote": "Owing to its size, it is nicknamed the ''Mini-Constitution''.",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India",
+   "quote": "date_passed = 2 November 1976",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India",
+   "quote": "changed the description of India from",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Eighty-sixth_Amendment_of_the_Constitution_of_India",
+   "quote": "It has inserted Article 21A",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Right_to_property",
+   "quote": "it became a legal right through the 44th Amendment to the Constitution in 1978",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_Rights%2C_Directive_Principles%2C_and_Fundamental_Duties_of_India",
+   "quote": "in Article 300A which states",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/One_Hundred_and_First_Amendment_of_the_Constitution_of_India",
+   "quote": "The Constitution (One Hundred and First Amendment) Act, 2017",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Amendment_of_the_Constitution_of_India",
+   "quote": "The procedure of amendment in the constitution is laid down in Part XX (Article 368)",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Kesavananda_Bharati_v._State_of_Kerala",
+   "quote": "form its '[[Basic structure doctrine|basic structure]]'",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "''Part IV''&nbsp;– [[Fundamental Rights, Directive Principles and Fundamental Duties of India#Directive Principles of State Policy|Directive Principles of State Policy]]   – Articles  36 to 51",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "''[[Fundamental rights in India|Part III]]''&nbsp;– [[Fundamental Rights, Directive Principles and Fundamental Duties of India#Fundamental Rights|Fundamental Rights]]  – Articles 12 to 35",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "''Part IVA''&nbsp;– [[Fundamental Rights, Directive Principles and Fundamental Duties of India#Fundamental Duties|Fundamental Duties]]  – Article 51A",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_Rights%2C_Directive_Principles%2C_and_Fundamental_Duties_of_India",
+   "quote": "Originally ten in number, the fundamental duties were increased to eleven by the 86th Amendment in 2002",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Preamble_to_the_Constitution_of_India",
+   "quote": "SOVEREIGN SOCIALIST SECULAR DEMOCRATIC REPUBLIC",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Fundamental_rights_in_India",
+   "quote": "I could not refer to any other article except this one (Article 32). It is the very soul of the Constitution and the very heart of it.",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi",
+   "quote": "who served as the 1st [[Chief Minister of Assam]] from 1946 to his death in 1950",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Assam_Province",
+   "quote": "On 6 February 1874, Assam, including [[Sylhet]], was severed from Bengal to form the Assam Chief-Commissionership",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Asom_Divas",
+   "quote": "is a state holiday observed annually in the Indian state of [[Assam]] on 2 December to commemorate [[Sukaphaa]]",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 5,
+   "was": "'The idea of a Constituent Assembly for India was first proposed by -', keyed M. N. Roy",
+   "now": "'Who founded the Communist Party of India (Tashkent group) and the Mexican Communist Party?', still keyed M. N. Roy",
+   "source": "https://en.wikipedia.org/wiki/M._N._Roy",
+   "quote": "Roy was the founder of the Mexican Communist Party and the Communist Party of India (Tashkent group).",
+   "why": "neither the M. N. Roy page nor the Constituent Assembly page states that Roy first proposed a Constituent Assembly in 1934, so the 1934 claim had no source; the answer and all four options stay the same"
+  },
+  {
+   "q": 6,
+   "was": "explanation: 'The first Constitutional Amendment was made in 1951, adding the Ninth Schedule.'",
+   "now": "explanation cites the Judicial review in India page for both the 18 June 1951 date and the Ninth Schedule",
+   "source": "https://en.wikipedia.org/wiki/Judicial_review_in_India",
+   "quote": "The Parliament enacted the First Amendment to the Constitution on 18 June 1951, adding the Ninth Schedule to Constitution to protect specific laws from judicial review.",
+   "why": "the First Amendment page never mentions the Ninth Schedule"
+  },
+  {
+   "q": 13,
+   "was": "explanation: 'The 101st Constitutional Amendment (2016)'",
+   "now": "explanation: 'the Constitution (One Hundred and First Amendment) Act, 2017'",
+   "source": "https://en.wikipedia.org/wiki/One_Hundred_and_First_Amendment_of_the_Constitution_of_India",
+   "quote": "The Constitution (One Hundred and First Amendment) Act, 2017",
+   "why": "the page dates the Act to 2017, not 2016"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}

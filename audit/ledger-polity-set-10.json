@@ -1,0 +1,100 @@
+{
+ "batch": 334,
+ "file": "data/mock-test/gk/polity/set-10.json",
+ "subject": "Political Science - Amendments, Articles & Assam Polity",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 1,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 3,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 3,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Amendments, articles and Assam polity. No wrong key. One question had to change its ask: Q5 said M. N. Roy first proposed a Constituent Assembly in 1934, and no Wikipedia page carries that claim (the M. N. Roy page only records that he argued for capture of power by a Constituent Assembly from the Congress Socialist Party platform), so the stem now asks the fact the page does carry - founder of the Mexican Communist Party and of the CPI Tashkent group - with the same answer and the same four options. Q6's explanation credited the First Amendment with the Ninth Schedule, which the First Amendment page never says; the Judicial review in India page says it plainly, so the explanation now cites that. Q13's explanation dated GST to 2016 while the amendment page titles the Act 2017. Everything else held: 26 November 1949 and 26 January 1950, Ambedkar chairing the Drafting Committee, the assembly founded on 6 December 1946, Rajendra Prasad as its president, the 42nd Amendment as the Mini-Constitution passed in 1976 with the Preamble words, Article 21A from the 86th Amendment of 2002, the 44th Amendment and the right to property, Article 300A, Article 368, Kesavananda Bharati, Parts III, IV and IV-A, eleven fundamental duties, the amended Preamble, Article 32 as the heart and soul, Bordoloi, 6 February 1874 and Asom Divas on 2 December.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 5,
+   "type": "unsourced_claim",
+   "detail": "'first proposed a Constituent Assembly in 1934' is not on any Wikipedia page; the stem now asks a sourced Roy fact."
+  },
+  {
+   "q": 6,
+   "type": "unsourced_claim",
+   "detail": "the First Amendment page does not mention the Ninth Schedule; explanation now cites Judicial review in India."
+  },
+  {
+   "q": 13,
+   "type": "wrong_figure",
+   "detail": "GST amendment dated 2016 in the explanation; the page titles the Act 2017."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   5,
+   6
+  ],
+  "corrected_explanations": [
+   6,
+   13
+  ]
+ },
+ "structural": {
+  "stem_reworded": [
+   5
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=10 B=11 C=4 D=0",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 334,
+  "picked": [
+   4,
+   7,
+   12,
+   13,
+   17
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 13,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-10.json",
+  "audit/ledger-polity-set-10.json",
+  "audit/report-batch-334.md"
+ ]
+}
