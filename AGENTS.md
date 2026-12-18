@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 368 (batches 1 to 368) |
+| Audited with a ledger | 369 (batches 1 to 369) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 114 files, 2,850 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,866 |
+| Left | 113 files, 2,825 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,891 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,412 |
-| Explanations improved | 11,723 |
+| Explanations improved | 11,748 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/ms-office/set-6.json` (batch 369) |
+| Next file, alphabetically | `data/mock-test/computer/ms-office/set-7.json` (batch 370) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 369, a file that needed only explanations
+
+`computer/ms-office/set-6.json`: 0 wrong keys, 0 structural, 0 rule-A stems, positions already A7B6C6D6 run 1,
+20 of 25 quoted. Nothing was rebalanced; the work was 25 explanations and 13 Assamese option sets.
+
+- `Office Open XML` settles .docx/.xlsx/.pptx and `Microsoft Access` settles ACCDB ("Access 2007 introduced a
+  new database format: ACCDB"), so file-format questions can be answered from primary pages, not product pages.
+- `Function key` carries two: "F2 in Excel edits the current selected cell" and "In Microsoft PowerPoint, F5
+  starts the slide show".
+- Known no-source set for this sub-bank, now seen in several files: Print Layout view, TODAY(), #DIV/0!, the
+  default landscape orientation, Slide Master. Do not spend long re-searching them.
 
 ### Batch 368, the narrow Office articles beat the product pages
 
