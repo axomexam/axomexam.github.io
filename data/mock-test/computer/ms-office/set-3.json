@@ -11,25 +11,25 @@
       "options": [
         {
           "en": "Ctrl + D",
-          "as": "Ctrl + D"
+          "as": "Ctrl + D (নকল)"
         },
         {
           "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "as": "Ctrl + C (কপি)"
         },
         {
           "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "as": "Ctrl + V (পেষ্ট)"
         },
         {
           "en": "Ctrl + M",
-          "as": "Ctrl + M"
+          "as": "Ctrl + M (নতুন স্লাইড)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ctrl + D is used to duplicate the selected slide quickly.",
-        "as": "বাছনি কৰা স্লাইড দ্ৰুতভাৱে নকল (duplicate) কৰিবলৈ Ctrl + D ব্যৱহাৰ হয়।"
+        "en": "In PowerPoint the Ctrl + D shortcut duplicates the selected slide and drops the copy straight after it in the deck.",
+        "as": "PowerPoint ত Ctrl + D শ্বৰ্টকাটে বাছনি কৰা স্লাইডটো নকল কৰি তাৰ পিছতে ডেকত এটা কপি ৰাখি দিয়ে, লগে লগে।"
       }
     },
     {
@@ -39,55 +39,55 @@
       },
       "options": [
         {
-          "en": "Home",
-          "as": "Home"
+          "en": "Insert",
+          "as": "Insert (ইনছাৰ্ট)"
         },
         {
-          "en": "Insert",
-          "as": "Insert"
+          "en": "Home",
+          "as": "Home (হোম)"
         },
         {
           "en": "Layout",
-          "as": "Layout"
+          "as": "Layout (লে'আউট)"
         },
         {
           "en": "Design",
-          "as": "Design"
+          "as": "Design (ডিজাইন)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Bullets and Numbering options are found under the Home tab.",
-        "as": "Bullets আৰু Numbering বিকল্প Home টেবত পোৱা যায়।"
+        "en": "The bullets, numbering and multilevel list commands sit in the Paragraph group of the Home tab of the ribbon.",
+        "as": "বুলেট, নাম্বাৰিং আৰু বহুস্তৰীয় তালিকাৰ আদেশ ৰিবনৰ Home টেবৰ Paragraph গ্ৰুপত থাকে, Insert বা Review ত নহয়।"
       }
     },
     {
       "q": {
-        "en": "Which tab is used to insert headers and footers?",
-        "as": "হেডাৰ আৰু ফুটৰ সন্নিবিষ্ট কৰিবলৈ কোন টেব ব্যৱহাৰ হয়?"
+        "en": "Which tab holds the header and footer commands?",
+        "as": "হেডাৰ আৰু ফুটৰ আদেশবোৰ কোন টেবত থাকে?"
       },
       "options": [
         {
           "en": "Home",
-          "as": "Home"
+          "as": "Home (হোম)"
         },
         {
           "en": "Layout",
-          "as": "Layout"
-        },
-        {
-          "en": "Review",
-          "as": "Review"
+          "as": "Layout (লে'আউট)"
         },
         {
           "en": "Insert",
-          "as": "Insert"
+          "as": "Insert (ইনছাৰ্ট)"
+        },
+        {
+          "en": "Review",
+          "as": "Review (ৰিভিউ)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "The Insert tab is used to insert headers and footers.",
-        "as": "হেডাৰ আৰু ফুটাৰ যোগ কৰিবলৈ Insert টেব ব্যৱহাৰ হয়।"
+        "en": "The header and footer commands sit on the Insert tab of the ribbon, in the text group beside the text box.",
+        "as": "হেডাৰ আৰু ফুটৰ আদেশ ৰিবনৰ Insert টেবত, টেক্সট বক্স আৰু ছবিৰ কাষতে থকা লিখনী গ্ৰুপত থাকে, Home ত নহয়।"
       }
     },
     {
@@ -97,26 +97,26 @@
       },
       "options": [
         {
-          "en": "CONCATENATE",
-          "as": "CONCATENATE"
+          "en": "MERGE",
+          "as": "MERGE (মিলোৱা)"
         },
         {
           "en": "SUM",
-          "as": "SUM"
+          "as": "SUM (যোগ)"
         },
         {
           "en": "JOIN",
-          "as": "JOIN"
+          "as": "JOIN (জোৰা)"
         },
         {
-          "en": "MERGE",
-          "as": "MERGE"
+          "en": "CONCATENATE",
+          "as": "CONCATENATE (সংযোগ)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "CONCATENATE function is used to join text strings together.",
-        "as": "CONCATENATE ফাংচনে একাধিক লিখা অংশ সংযোগ কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "Concatenation is the operation of joining character strings end-to-end, which is exactly what CONCATENATE does in Excel.",
+        "as": "সংযোগ হৈছে আখৰৰ শৃংখলা এডালৰ পিছত আন এডাল লগোৱা কাৰ্য, আৰু Excel ত CONCATENATE ফলনে ঠিক তাকে কৰে।"
       }
     },
     {
@@ -127,25 +127,25 @@
       "options": [
         {
           "en": "Ctrl + A",
-          "as": "Ctrl + A"
+          "as": "Ctrl + A (আটাই বাছনি)"
         },
         {
           "en": "Ctrl + E",
-          "as": "Ctrl + E"
+          "as": "Ctrl + E (কেন্দ্ৰ)"
         },
         {
           "en": "Ctrl + Q",
-          "as": "Ctrl + Q"
+          "as": "Ctrl + Q (নাই)"
         },
         {
           "en": "Ctrl + S",
-          "as": "Ctrl + S"
+          "as": "Ctrl + S (চেভ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ctrl + A is used to select all content.",
-        "as": "সকলো সমল বাছনি কৰিবলৈ Ctrl + A ব্যৱহাৰ হয়।"
+        "en": "The Control key table lists Ctrl + A against Select all, so the shortcut takes the whole document at once.",
+        "as": "Control key তালিকাত Ctrl + A ৰ কাষত Select all দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে গোটেই নথি একেবাৰে বাছি লয়।"
       }
     },
     {
@@ -159,22 +159,22 @@
           "as": "ফিল্টাৰ"
         },
         {
-          "en": "Format",
-          "as": "ফৰ্মেট"
-        },
-        {
           "en": "Sort",
           "as": "চৰ্ট"
+        },
+        {
+          "en": "Format",
+          "as": "ফৰ্মেট"
         },
         {
           "en": "Find",
           "as": "ফাইণ্ড"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Sort feature is used to arrange data in a particular order.",
-        "as": "Sort সুবিধা ব্যৱহাৰ কৰি তথ্য নিৰ্দিষ্ট ক্ৰমত সজোৱা হয়।"
+        "en": "Excel can sort rows and columns, and the Sort command puts the records in a chosen order, ascending or descending.",
+        "as": "Excel এ শাৰী আৰু স্তম্ভ চৰ্ট কৰিব পাৰি, আৰু Sort আদেশে ৰেকৰ্ডবোৰ বাছনি কৰা ক্ৰমত, ঊৰ্ধ্ব বা অধঃ ক্ৰমত সজায়।"
       }
     },
     {
@@ -184,26 +184,26 @@
       },
       "options": [
         {
-          "en": "Home",
-          "as": "Home"
+          "en": "Insert",
+          "as": "Insert (ইনছাৰ্ট)"
         },
         {
           "en": "Review",
-          "as": "Review"
+          "as": "Review (ৰিভিউ)"
         },
         {
-          "en": "Insert",
-          "as": "Insert"
+          "en": "Home",
+          "as": "Home (হোম)"
         },
         {
           "en": "View",
-          "as": "View"
+          "as": "View (ভিউ)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The Font group is found under the Home tab.",
-        "as": "Font গ্ৰুপ Home টেবত পোৱা যায়।"
+        "en": "The Font group, which holds typeface, size, bold, italic and colour, is the first group on the Home tab of the ribbon.",
+        "as": "ফণ্ট গ্ৰুপত ফণ্ট, আকাৰ, বোল্ড, ইটালিক আৰু ৰঙ থাকে, আৰু ৰিবনৰ Home টেবত এই গ্ৰুপেই প্ৰথমতে থাকে।"
       }
     },
     {
@@ -213,26 +213,26 @@
       },
       "options": [
         {
-          "en": "MAX",
-          "as": "MAX"
+          "en": "LARGE",
+          "as": "LARGE (ডাঙৰ)"
         },
         {
           "en": "MIN",
-          "as": "MIN"
+          "as": "MIN (সৰ্বনিম্ন)"
         },
         {
           "en": "SUM",
-          "as": "SUM"
+          "as": "SUM (যোগ)"
         },
         {
-          "en": "LARGE",
-          "as": "LARGE"
+          "en": "MAX",
+          "as": "MAX (সৰ্বাধিক)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The MAX function returns the largest value from a range.",
-        "as": "MAX ফাংচনে এটা পৰিসৰৰ পৰা আটাইতকৈ ডাঙৰ মান ঘূৰাই দিয়ে।"
+        "en": "The MAX function returns the largest value found in a range of numbers, the counterpart of MIN for the smallest.",
+        "as": "MAX ফলনে সংখ্যাৰ পৰিসৰত থকা সৰ্বাধিক মান ঘূৰাই দিয়ে, MIN ফলনে সৰু মান দিয়াৰ প্ৰতিমুখী হৈ থাকে।"
       }
     },
     {
@@ -242,26 +242,26 @@
       },
       "options": [
         {
-          "en": "MS Excel",
-          "as": "MS Excel"
+          "en": "MS PowerPoint",
+          "as": "এম এছ পাৱাৰপইণ্ট"
         },
         {
-          "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "en": "MS Excel",
+          "as": "এম এছ এক্সেল"
         },
         {
           "en": "MS Access",
-          "as": "MS Access"
+          "as": "এম এছ এক্সেছ"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "MS PowerPoint is best for making slide presentations.",
-        "as": "স্লাইড উপস্থাপন সাজিবলৈ MS PowerPoint আটাইতকৈ উপযুক্ত।"
+        "en": "The PowerPoint infobox gives its type as a presentation program, which is the tool for building and showing slide decks.",
+        "as": "PowerPoint ৰ তথ্যছকত ইয়াৰ ধৰণ presentation program বুলি দিয়া আছে, যি স্লাইড ডেক সজা আৰু দেখুওৱাৰ সঁজুলি।"
       }
     },
     {
@@ -275,22 +275,22 @@
           "as": "থীম"
         },
         {
-          "en": "Slide Design",
-          "as": "স্লাইড ডিজাইন"
+          "en": "Slide Layout",
+          "as": "স্লাইড লে'আউট"
         },
         {
           "en": "Slide Master",
           "as": "স্লাইড মাষ্টাৰ"
         },
         {
-          "en": "Slide Layout",
-          "as": "স্লাইড লে'আউট"
+          "en": "Slide Design",
+          "as": "স্লাইড ডিজাইন"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "The arrangement of placeholders on a slide is called Slide Layout.",
-        "as": "স্লাইডত প্লে'ছহ'ল্ডাৰৰ বিন্যাসক Slide Layout বোলা হয়।"
+        "en": "The arrangement of placeholders on a slide is its layout, and PowerPoint offers several such layouts per master.",
+        "as": "স্লাইডত প্লেইচহোল্ডাৰৰ বিন্যাসেই তাৰ লে'আউট, আৰু PowerPoint এ প্ৰতিটো মাষ্টাৰত কেইবাটাও লে'আউট দিয়ে।"
       }
     },
     {
@@ -300,26 +300,26 @@
       },
       "options": [
         {
-          "en": "MS Outlook",
-          "as": "MS Outlook"
+          "en": "MS Excel",
+          "as": "এম এছ এক্সেল"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
-          "en": "MS Excel",
-          "as": "MS Excel"
+          "en": "MS Outlook",
+          "as": "এম এছ আউটলুক"
         },
         {
           "en": "MS Access",
-          "as": "MS Access"
+          "as": "এম এছ এক্সেছ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "MS Outlook is used to send and receive emails.",
-        "as": "MS Outlook ইমেইল পঠিওৱা আৰু লোৱাৰ বাবে ব্যৱহাৰ হয়।"
+        "en": "The Outlook article calls it a personal information manager that is primarily popular as an email client.",
+        "as": "Outlook প্ৰবন্ধই ইয়াক personal information manager বোলে, যি প্ৰধানকৈ ইমেইল ক্লায়েণ্ট হিচাপে জনপ্ৰিয়।"
       }
     },
     {
@@ -333,22 +333,22 @@
           "as": "বাওঁফালে"
         },
         {
-          "en": "Bottom of the page",
-          "as": "পৃষ্ঠাৰ তলত"
+          "en": "Center of the page",
+          "as": "পৃষ্ঠাৰ মাজত"
         },
         {
           "en": "Top of the page",
           "as": "পৃষ্ঠাৰ ওপৰত"
         },
         {
-          "en": "Center of the page",
-          "as": "পৃষ্ঠাৰ মাজত"
+          "en": "Bottom of the page",
+          "as": "পৃষ্ঠাৰ তলত"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The footer of a document appears at the bottom of the page.",
-        "as": "নথিপত্ৰৰ ফুটাৰ পৃষ্ঠাৰ তলত দেখা যায়।"
+        "en": "The page header article says the counterpart at the bottom of the page is called a page footer, or simply footer.",
+        "as": "Page header প্ৰবন্ধই কয় যে পৃষ্ঠাৰ তলত থকা সমকক্ষ অংশক পেজ ফুটাৰ বা চমুকৈ ফুটাৰ বোলা হয়, ওপৰৰ অংশক হেডাৰ।"
       }
     },
     {
@@ -358,26 +358,26 @@
       },
       "options": [
         {
-          "en": "Database",
-          "as": "ডেটাবেছ"
+          "en": "Workbook",
+          "as": "ৱৰ্কবুক"
         },
         {
           "en": "Document",
           "as": "ডকুমেণ্ট"
         },
         {
-          "en": "Workbook",
-          "as": "ৱৰ্কবুক"
+          "en": "Database",
+          "as": "ডেটাবেছ"
         },
         {
           "en": "Presentation",
           "as": "প্ৰেজেণ্টেচন"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "In MS Excel, a file is known as a workbook.",
-        "as": "MS Excel ত এটা ফাইলক ৱৰ্কবুক বোলা হয়।"
+        "en": "The spreadsheet article says several sheets are gathered to form a workbook, and a workbook is a single file.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই কয় যে কেইবাখন শ্বীট গোট খাই ৱৰ্কবুক হয়, আৰু ৱৰ্কবুক এটা ফাইলৰ ভিতৰত বান্ধি ৰখা হয়।"
       }
     },
     {
@@ -388,25 +388,25 @@
       "options": [
         {
           "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "as": "এম এছ পাৱাৰপইণ্ট"
         },
         {
           "en": "MS Access",
-          "as": "MS Access"
+          "as": "এম এছ এক্সেছ"
         },
         {
           "en": "MS Word",
-          "as": "MS Word"
+          "as": "এম এছ ৱৰ্ড"
         },
         {
           "en": "MS Excel",
-          "as": "MS Excel"
+          "as": "এম এছ এক্সেল"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "MS Access is used to create and manage databases.",
-        "as": "MS Access ডেটাবেছ সৃষ্টি আৰু পৰিচালনা কৰিবলৈ ব্যৱহাৰ হয়।"
+        "en": "The Access article describes it as a database management system that joins a relational engine with a graphical interface.",
+        "as": "Access প্ৰবন্ধই ইয়াক ডেটাবেছ মেনেজমেণ্ট চিষ্টেম বোলে, যি ৰিলেশ্যনেল ইঞ্জিনৰ সৈতে এটা গ্ৰাফিকেল ইন্টাৰফেচ লগায়।"
       }
     },
     {
@@ -417,25 +417,25 @@
       "options": [
         {
           "en": "@",
-          "as": "@"
+          "as": "@ (এট চিহ্ন)"
         },
         {
           "en": "+",
-          "as": "+"
-        },
-        {
-          "en": "-",
-          "as": "-"
+          "as": "+ (যোগ চিহ্ন)"
         },
         {
           "en": "=",
-          "as": "="
+          "as": "= (সমান চিহ্ন)"
+        },
+        {
+          "en": "-",
+          "as": "- (বিয়োগ চিহ্ন)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Every formula in Excel begins with the = symbol.",
-        "as": "Excel ত প্ৰতিটো ফৰ্মুলা = চিহ্নৰ পৰা আৰম্ভ হয়।"
+        "en": "The spreadsheet article says a formula would begin with the equals sign, as in =5*3, which the sheet then evaluates.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই কয় যে সূত্ৰ সমান চিহ্নৰে আৰম্ভ হয়, যেনে =5*3, যাৰ ফল শীটে নিজে গণনা কৰি দেখুৱায়।"
       }
     },
     {
@@ -453,18 +453,18 @@
           "as": "আপডেট"
         },
         {
-          "en": "Underline",
-          "as": "আণ্ডাৰলাইন"
-        },
-        {
           "en": "Undo",
           "as": "আনডু"
+        },
+        {
+          "en": "Underline",
+          "as": "আণ্ডাৰলাইন"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Ctrl + U is used to underline the selected text.",
-        "as": "বাছনি কৰা লিখাৰ তলত ৰেখা (underline) দিবলৈ Ctrl + U ব্যৱহাৰ হয়।"
+        "en": "The Control key table lists Ctrl + U against Underline, so the shortcut draws a line under the selected text.",
+        "as": "Control key তালিকাত Ctrl + U ৰ কাষত Underline দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে বাছনি কৰা লিখনীৰ তলত ৰেখা টানে।"
       }
     },
     {
@@ -474,26 +474,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + P",
-          "as": "Ctrl + P"
+          "en": "Ctrl + V",
+          "as": "Ctrl + V (পেষ্ট)"
         },
         {
-          "en": "Ctrl + V",
-          "as": "Ctrl + V"
+          "en": "Ctrl + P",
+          "as": "Ctrl + P (প্ৰিণ্ট)"
         },
         {
           "en": "Ctrl + C",
-          "as": "Ctrl + C"
+          "as": "Ctrl + C (কপি)"
         },
         {
           "en": "Ctrl + X",
-          "as": "Ctrl + X"
+          "as": "Ctrl + X (কাট)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Ctrl + V is used to paste copied content.",
-        "as": "কপি কৰা সমল পে'ষ্ট কৰিবলৈ Ctrl + V ব্যৱহাৰ হয়।"
+        "en": "The Control key table lists Ctrl + V against Paste, so the shortcut places the clipboard contents at the cursor.",
+        "as": "Control key তালিকাত Ctrl + V ৰ কাষত Paste দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে ক্লিপবৰ্ডৰ সমল কাৰ্ছৰত ৰাখে।"
       }
     },
     {
@@ -504,25 +504,25 @@
       "options": [
         {
           "en": "View",
-          "as": "View"
-        },
-        {
-          "en": "Insert",
-          "as": "Insert"
-        },
-        {
-          "en": "Home",
-          "as": "Home"
+          "as": "View (ভিউ)"
         },
         {
           "en": "Review",
-          "as": "Review"
+          "as": "Review (ৰিভিউ)"
+        },
+        {
+          "en": "Home",
+          "as": "Home (হোম)"
+        },
+        {
+          "en": "Insert",
+          "as": "Insert (ইনছাৰ্ট)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "The Word Count option is available under the Review tab.",
-        "as": "Word Count বিকল্প Review টেবত উপলব্ধ।"
+        "en": "The Word Count command sits on the Review tab of the ribbon, in the proofing group beside spelling and the thesaurus.",
+        "as": "Word Count আদেশ ৰিবনৰ Review টেবত, বানান পৰীক্ষা আৰু থেছ'ৰাছৰ কাষতে থকা প্ৰুফিং গ্ৰুপত থাকে।"
       }
     },
     {
@@ -533,25 +533,25 @@
       "options": [
         {
           "en": "Home",
-          "as": "Home"
+          "as": "Home (শাৰীৰ আৰম্ভণি)"
         },
         {
           "en": "Alt + Home",
-          "as": "Alt + Home"
+          "as": "Alt + Home (নাই)"
         },
         {
           "en": "Ctrl + Home",
-          "as": "Ctrl + Home"
+          "as": "Ctrl + Home (নথিৰ আৰম্ভণি)"
         },
         {
           "en": "Ctrl + End",
-          "as": "Ctrl + End"
+          "as": "Ctrl + End (নথিৰ শেষ)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "Ctrl + Home moves the cursor to the beginning of the document.",
-        "as": "Ctrl + Home য়ে কাৰ্ছৰক নথিপত্ৰৰ আৰম্ভণিলৈ লৈ যায়।"
+        "en": "The Control key table lists Ctrl + Home against Top, the start of the document, which is where the cursor then lands.",
+        "as": "Control key তালিকাত Ctrl + Home ৰ কাষত Top অৰ্থাৎ নথিৰ আৰম্ভণি দিয়া আছে, আৰু কাৰ্ছৰ তাতেই গৈ পৰি থাকে।"
       }
     },
     {
@@ -562,25 +562,25 @@
       "options": [
         {
           "en": "Ctrl + U",
-          "as": "Ctrl + U"
-        },
-        {
-          "en": "Ctrl + Y",
-          "as": "Ctrl + Y"
-        },
-        {
-          "en": "Ctrl + R",
-          "as": "Ctrl + R"
+          "as": "Ctrl + U (আণ্ডাৰলাইন)"
         },
         {
           "en": "Ctrl + Z",
-          "as": "Ctrl + Z"
+          "as": "Ctrl + Z (আনডু)"
+        },
+        {
+          "en": "Ctrl + R",
+          "as": "Ctrl + R (নাই)"
+        },
+        {
+          "en": "Ctrl + Y",
+          "as": "Ctrl + Y (ৰিডু)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Ctrl + Y is used to redo an action that was undone.",
-        "as": "বাতিল কৰা কাৰ্য পুনৰ কৰিবলৈ (redo) Ctrl + Y ব্যৱহাৰ হয়।"
+        "en": "The Control key table lists Ctrl + Y against Redo, so the shortcut repeats the action that was just undone.",
+        "as": "Control key তালিকাত Ctrl + Y ৰ কাষত Redo দিয়া আছে, সেয়ে এই শ্বৰ্টকাটে এইমাত্ৰ বাতিল কৰা কাৰ্যটো পুনৰ কৰে।"
       }
     },
     {
@@ -590,26 +590,26 @@
       },
       "options": [
         {
-          "en": "Alt + F5",
-          "as": "Alt + F5"
+          "en": "Shift + F5",
+          "as": "Shift + F5 (চলিত স্লাইডৰ পৰা)"
         },
         {
           "en": "F6",
-          "as": "F6"
+          "as": "F6 (পেন)"
         },
         {
-          "en": "Shift + F5",
-          "as": "Shift + F5"
+          "en": "Alt + F5",
+          "as": "Alt + F5 (নাই)"
         },
         {
           "en": "Ctrl + F5",
-          "as": "Ctrl + F5"
+          "as": "Ctrl + F5 (নাই)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Shift + F5 starts a slide show from the current slide.",
-        "as": "Shift + F5 য়ে বৰ্তমান স্লাইডৰ পৰা স্লাইড শ্ব' আৰম্ভ কৰে।"
+        "en": "Shift + F5 starts the slide show from the slide that is open, while plain F5 starts from the first slide.",
+        "as": "Shift + F5 এ খোলা স্লাইডৰ পৰা স্লাইড শ্ব' আৰম্ভ হয়, আনহাতে কেৱল F5 এ প্ৰথম স্লাইডৰ পৰাই আৰম্ভ কৰে।"
       }
     },
     {
@@ -623,22 +623,22 @@
           "as": "জয়েন"
         },
         {
-          "en": "Junk",
-          "as": "জাংক"
-        },
-        {
           "en": "Justify",
           "as": "জাষ্টিফাই"
+        },
+        {
+          "en": "Junk",
+          "as": "জাংক"
         },
         {
           "en": "Jump",
           "as": "জাম্প"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Ctrl + J is used for Justify alignment, which aligns text evenly on both sides.",
-        "as": "Ctrl + J য়ে Justify alignment ৰ বাবে ব্যৱহাৰ হয়, যি লিখাক দুয়োফালে সমানভাৱে সজায়।"
+        "en": "The Control key table lists Ctrl + J against Justify, which spaces the text evenly against both margins.",
+        "as": "Control key তালিকাত Ctrl + J ৰ কাষত Justify দিয়া আছে, যি লিখনীক দুয়ো মাৰ্জিনৰ লগত সমানভাৱে ৰাখি মাজত ফাঁকি ভৰ্তি কৰে।"
       }
     },
     {
@@ -652,22 +652,22 @@
           "as": "বক্স"
         },
         {
-          "en": "Cell",
-          "as": "চেল"
-        },
-        {
           "en": "Range",
           "as": "ৰেঞ্জ"
+        },
+        {
+          "en": "Cell",
+          "as": "চেল"
         },
         {
           "en": "Sheet",
           "as": "শ্বীট"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The intersection of a row and a column is called a cell.",
-        "as": "শাৰী আৰু স্তম্ভৰ সংযোগস্থলক চেল (cell) বোলা হয়।"
+        "en": "The spreadsheet article places the cell where its row and column intersect, which is why it is addressed like C10.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই চেলক শাৰী আৰু স্তম্ভৰ সংযোগস্থলত ৰাখে, সেয়ে ইয়াক C10 ৰ দৰে ঠিকনা দি মতা হয়।"
       }
     },
     {
@@ -695,8 +695,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The cell reference that does not change when copied is called an absolute reference.",
-        "as": "কপি কৰিলে যি চেল ৰেফাৰেন্স সলনি নহয় তাক absolute reference বোলা হয়।"
+        "en": "The spreadsheet article says the absolute part of a reference is marked with a $, and that part does not shift on copy.",
+        "as": "স্প্ৰেডশ্বীট প্ৰবন্ধই কয় যে ৰেফাৰেন্সৰ পৰম অংশ $ ৰে চিহ্নিত হয়, আৰু কপি কৰিলেও সেই অংশ নসলনি হৈ থাকে।"
       }
     },
     {
@@ -706,26 +706,26 @@
       },
       "options": [
         {
-          "en": "Ctrl + G",
-          "as": "Ctrl + G"
+          "en": "Ctrl + H",
+          "as": "Ctrl + H (ৰিপ্লেইচ)"
         },
         {
           "en": "Ctrl + R",
-          "as": "Ctrl + R"
+          "as": "Ctrl + R (নাই)"
         },
         {
           "en": "Ctrl + F",
-          "as": "Ctrl + F"
+          "as": "Ctrl + F (ফাইণ্ড)"
         },
         {
-          "en": "Ctrl + H",
-          "as": "Ctrl + H"
+          "en": "Ctrl + G",
+          "as": "Ctrl + G (যোৱা)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Ctrl + H is used for Find and Replace.",
-        "as": "Find and Replace ৰ বাবে Ctrl + H ব্যৱহাৰ হয়।"
+        "en": "The Control key table lists Ctrl + H against Replace, which opens the Find and Replace dialog in Word.",
+        "as": "Control key তালিকাত Ctrl + H ৰ কাষত Replace দিয়া আছে, যি Word ত Find and Replace ডায়লগ খুলি দিয়ে।"
       }
     }
   ]

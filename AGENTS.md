@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 365 (batches 1 to 365) |
+| Audited with a ledger | 366 (batches 1 to 366) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 117 files, 2,925 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,791 |
+| Left | 116 files, 2,900 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,816 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,409 |
-| Explanations improved | 11,648 |
+| Structural fixes (answer text did not match its option) | 3,410 |
+| Explanations improved | 11,673 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/ms-office/set-3.json` (batch 366) |
+| Next file, alphabetically | `data/mock-test/computer/ms-office/set-4.json` (batch 367) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 366, a one-word answer makes rule A bite
+
+`computer/ms-office/set-3.json`: 0 wrong keys, 1 structural (rule A), 17 of 25 answers quoted, 8 no-source.
+
+- Q2 asked "Which tab is used to insert headers and footers?" with Insert as the key: the verb itself printed the
+  answer. Reworded to "holds the header and footer commands". Watch for this when the answer is a plain English
+  word (Insert, Delete, Home, Sort) - any paraphrase of the verb can leak it.
+- `Control key` gave seven quotes again, and `Spreadsheet` four (workbook, cell intersection, $ absolute, equals
+  sign). `Concatenation` is the source for CONCATENATE.
+- Two negatives that look like sources but are not: Control key gives Ctrl+D as "Font window / Add to bookmarks"
+  (never duplicate) and Function key documents F5 but not Shift+F5. Citing either would put a contradiction on
+  the page.
 
 ### Batch 365, the cleanest ms-office file so far
 

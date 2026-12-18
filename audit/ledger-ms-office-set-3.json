@@ -1,0 +1,143 @@
+{
+ "batch": 366,
+ "file": "data/mock-test/computer/ms-office/set-3.json",
+ "subject": "MS Office (Set 3)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "single_source": 0,
+  "no_source_found": 8,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 25,
+  "language_fixes": 18,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "No wrong key. The one structural defect was a rule-A stem: Q2 asked 'Which tab is used to insert headers and footers?' with Insert as the answer, so it now asks which tab holds the header and footer commands. Seventeen answers carry a Wikipedia quote - Control key rows for Ctrl+A, Ctrl+U, Ctrl+V, Ctrl+Home, Ctrl+Y, Ctrl+J and Ctrl+H; Spreadsheet for the workbook, the cell intersection, the $ of an absolute reference and the equals sign; Concatenation; Microsoft Excel for sorting; Microsoft PowerPoint for the presentation program type; Microsoft Outlook for the email client; Microsoft Access as a DBMS; Page header for the footer. Eight answers rest on product facts no article carries: Ctrl+D as duplicate, bullets and numbering on the Home tab, the header and footer commands, the Font group, MAX, Slide Layout, Word Count on the Review tab and Shift+F5. Each was searched with the full-text API and recorded as no_wikipedia_article. Eighteen questions had Assamese options in pure ASCII."
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "structural",
+   "detail": "rule A: answer Insert printed in the stem as 'to insert'"
+  },
+  {
+   "q": 0,
+   "type": "no_source_found",
+   "detail": "Ctrl+D duplicate - Control key gives Font window and Add to bookmarks"
+  },
+  {
+   "q": 1,
+   "type": "no_source_found",
+   "detail": "bullets and numbering on the Home tab - no article"
+  },
+  {
+   "q": 2,
+   "type": "no_source_found",
+   "detail": "header and footer commands - no article"
+  },
+  {
+   "q": 6,
+   "type": "no_source_found",
+   "detail": "Font group on the Home tab - no article"
+  },
+  {
+   "q": 7,
+   "type": "no_source_found",
+   "detail": "MAX - no article"
+  },
+  {
+   "q": 9,
+   "type": "no_source_found",
+   "detail": "Slide Layout - no article"
+  },
+  {
+   "q": 17,
+   "type": "no_source_found",
+   "detail": "Word Count on the Review tab - no article"
+  },
+  {
+   "q": 20,
+   "type": "no_source_found",
+   "detail": "Shift+F5 - Function key documents F5 only"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   2
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8,
+   10,
+   13,
+   14,
+   16,
+   17,
+   18,
+   19,
+   20,
+   24
+  ]
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=7 B=6 C=6 D=6, longest run 2",
+  "after": "A=7 B=6 C=6 D=6, longest run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 366,
+  "picked": [
+   2,
+   3,
+   15,
+   23,
+   24
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 8,
+  "verbatim_quotes": 17,
+  "no_wikipedia_article": 8
+ },
+ "artifacts": [
+  "audit/verified-ms-office-set-3.json",
+  "audit/ledger-ms-office-set-3.json",
+  "audit/report-batch-366.md"
+ ]
+}
