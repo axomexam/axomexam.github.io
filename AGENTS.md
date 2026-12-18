@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 369 (batches 1 to 369) |
+| Audited with a ledger | 370 (batches 1 to 370) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 113 files, 2,825 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,891 |
+| Left | 112 files, 2,800 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,916 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,412 |
-| Explanations improved | 11,748 |
+| Structural fixes (answer text did not match its option) | 3,414 |
+| Explanations improved | 11,773 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/ms-office/set-7.json` (batch 370) |
+| Next file, alphabetically | `data/mock-test/computer/ms-office/set-8.json` (batch 371) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 370, and the extension table that ends a recurring problem
+
+`computer/ms-office/set-7.json`: 0 wrong keys, 2 rule-A stems, 11 quoted, 14 no-source, **full blind read
+25/25**.
+
+- `List of Microsoft Office filename extensions` is a plain table: ".dotx - Word template", ".ppsx - PowerPoint
+  slideshow", ".pptx", ".potx", ".accdb". Use it for every extension question in this sub-bank; it beats
+  stitching infoboxes from Office Open XML, PowerPoint and Access.
+- Rule A keeps landing on the verb: "find the average" printed AVERAGE, "to insert a PivotTable" printed Insert.
+  When the answer is a function name or a tab name, no paraphrase of the verb is safe.
+- `Pivot table` carries the Insert-tab sentence word for word, so the fact survives even when the stem must
+  change.
+- Blind read is now the whole file, not five questions, per the owner's instruction. Record it as
+  `blind_reaudit: 25/25 PASS (full file)`.
 
 ### Owner challenge: "no wrong answer for a long time — are you checking deeply?"
 
