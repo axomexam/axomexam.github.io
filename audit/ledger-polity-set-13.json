@@ -1,0 +1,167 @@
+{
+ "batch": 337,
+ "file": "data/mock-test/gk/polity/set-13.json",
+ "subject": "Political Science - Directive Principles: Articles & Classification",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 8,
+  "wrong_figure": 1,
+  "structural": 12,
+  "over_claim": 2,
+  "duplicate_fact": 0,
+  "defects_total": 11,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 12,
+  "total_corrections": 12,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Directive Principles. No wrong key, but the file leaned on two taxonomies Wikipedia does not carry. The sub-clause letters of Article 39 - (b), (c), (e), (f) - appear on no page; the Directive Principles page and the Fundamental Rights page both describe Article 39 as a whole. The socialistic / Gandhian / liberal-intellectual grouping is not on Wikipedia either: the Directive Principles in India page classifies the principles as Economic and Socialistic, Political and Administrative, Justice and Legal, Environmental, Protection of Monuments, Peace and Security. So Q2-Q5 and Q14-Q16 now ask for the Article, using Articles 39, 40, 39A, 48A, 43, 44 and 37, each quoted. Q0's count of three survives, because the Fundamental Rights page does say the principles may be classified under three categories, though with different names, which the explanation now uses. Three case questions needed repair. Q18 said Minerva Mills gave the Directive Principles primacy; Minerva Mills struck that primacy provision down, so the stem now says so. Q19 said Kesavananda declared the Directive Principles part of the basic structure, which no page states, so it now asks for the doctrine the case laid down. Q20 credited Article 31C to the 42nd Amendment; the 25th inserted it and the 42nd expanded it. Q21's 'novel feature' phrase is absent from Wikipedia, so the stem now asks which description fits, and the answer stays 'non-justiciable but fundamental in governance'. Everything else held: 38(2), 41, 42, 43, 43A, 45 after the 86th Amendment, 46, 47, 48, 49, 50, 51 and the welfare state aim.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "unsourced_claim",
+   "detail": "39(c) letter not on any page; retargeted to Article 39."
+  },
+  {
+   "q": 3,
+   "type": "unsourced_claim",
+   "detail": "39(b) letter not on any page; retargeted to Article 40."
+  },
+  {
+   "q": 4,
+   "type": "unsourced_claim",
+   "detail": "39(e) letter not on any page; retargeted to Article 39A."
+  },
+  {
+   "q": 5,
+   "type": "unsourced_claim",
+   "detail": "39(f) letter not on any page; retargeted to Article 48A."
+  },
+  {
+   "q": 14,
+   "type": "unsourced_claim",
+   "detail": "'Gandhian' label absent; retargeted to Article 43."
+  },
+  {
+   "q": 15,
+   "type": "unsourced_claim",
+   "detail": "'liberal-intellectual' label absent; retargeted to Article 44."
+  },
+  {
+   "q": 16,
+   "type": "unsourced_claim",
+   "detail": "'socialistic' label absent; retargeted to Article 37."
+  },
+  {
+   "q": 18,
+   "type": "over_claim",
+   "detail": "Minerva Mills struck the primacy provision down, it did not grant primacy."
+  },
+  {
+   "q": 19,
+   "type": "unsourced_claim",
+   "detail": "no page says Kesavananda declared the DPSP part of the basic structure."
+  },
+  {
+   "q": 20,
+   "type": "wrong_figure",
+   "detail": "Article 31C came from the 25th Amendment, not the 42nd."
+  },
+  {
+   "q": 21,
+   "type": "over_claim",
+   "detail": "'novel feature' is a textbook phrase absent from Wikipedia."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   2,
+   3,
+   4,
+   5,
+   14,
+   15,
+   16,
+   19
+  ],
+  "corrected_explanations": [
+   18,
+   20,
+   21
+  ]
+ },
+ "structural": {
+  "stem_reworded": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   14,
+   15,
+   16,
+   18,
+   19,
+   20,
+   21
+  ],
+  "option_text": [
+   2,
+   3,
+   4,
+   5,
+   14,
+   15,
+   16
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=6 C=7 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 337,
+  "picked": [
+   6,
+   11,
+   15,
+   16,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 5,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-13.json",
+  "audit/ledger-polity-set-13.json",
+  "audit/report-batch-337.md"
+ ]
+}

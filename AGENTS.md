@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 336 (batches 1 to 336) |
+| Audited with a ledger | 337 (batches 1 to 337) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 16 GK files, 400 questions |
-| Questions scanned | 13,066 |
+| Left | 15 GK files, 375 questions |
+| Questions scanned | 13,091 |
 | Wrong answers fixed | 684, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,293 |
-| Explanations improved | 10,923 |
+| Structural fixes (answer text did not match its option) | 3,305 |
+| Explanations improved | 10,948 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-13.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-14.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,20 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 337, the taxonomies Wikipedia never wrote
+
+Eleven defects, no wrong key. Four questions keyed the sub-clauses 39(b), 39(c), 39(e) and 39(f); neither
+Part IV page carries a single one of those letters, both describing Article 39 whole. Three more keyed the
+textbook socialistic / Gandhian / liberal-intellectual split, which is absent too - the page's own scheme is
+six-part (Economic and Socialistic, Political and Administrative, Justice and Legal, Environmental,
+Protection of Monuments, Peace and Security). All seven now ask for the Article. Q18 had Minerva Mills
+backwards: that case struck down the provision giving the Directive Principles precedence. Q19 said
+Kesavananda declared the Directive Principles part of the basic structure; no page says so, and the stem now
+asks for the doctrine. Q20 gave Article 31C to the 42nd Amendment when the 25th inserted it.
+
+Lesson: the classification schemes in coaching books are often not the ones Wikipedia uses. When a taxonomy
+is missing, ask for the Article, not the label.
 
 ### Batch 336, five clause letters exist and the sixth does not
 
