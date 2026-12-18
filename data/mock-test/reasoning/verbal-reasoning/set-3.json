@@ -34,17 +34,17 @@
     },
     {
       "q": {
-        "en": "Find the odd one: Square, Cube, Rectangle, Triangle",
-        "as": "বেলেগটো বাছক: বৰ্গ, ঘনক, আয়ত, ত্ৰিভুজ"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
-          "en": "Cube",
-          "as": "ঘনক"
-        },
-        {
           "en": "Square",
           "as": "বৰ্গ"
+        },
+        {
+          "en": "Cube",
+          "as": "ঘনক"
         },
         {
           "en": "Rectangle",
@@ -55,7 +55,7 @@
           "as": "ত্ৰিভুজ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Square, rectangle and triangle are two-dimensional plane figures, whereas a cube is a three-dimensional solid. Hence Cube is the odd one.",
         "as": "বৰ্গ, আয়ত আৰু ত্ৰিভুজ দুমাত্ৰিক সমতল আকৃতি, কিন্তু ঘনক (cube) ত্ৰিমাত্ৰিক ঘন বস্তু। সেয়ে ঘনক বেলেগ।"
@@ -97,23 +97,23 @@
       },
       "options": [
         {
-          "en": "CJSE",
-          "as": "CJSE"
+          "en": "DKTF",
+          "as": "DKTF (ইংৰাজী আখৰ)"
         },
         {
           "en": "AHQC",
-          "as": "AHQC"
+          "as": "AHQC (ইংৰাজী আখৰ)"
         },
         {
           "en": "CJSD",
-          "as": "CJSD"
+          "as": "CJSD (ইংৰাজী আখৰ)"
         },
         {
-          "en": "DKTF",
-          "as": "DKTF"
+          "en": "CJSE",
+          "as": "CJSE (ইংৰাজী আখৰ)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "In the given code each letter of FISH is moved one step forward in the alphabet (F to G, I to J, S to T, H to I) to get GJTI. Applying the same shift to BIRD gives CJSE (B to C, I to J, R to S, D to E).",
         "as": "প্ৰদত্ত সংকেতত FISH-ৰ প্ৰতিটো আখৰ বৰ্ণমালাত এখোপ আগুৱাই (F→G, I→J, S→T, H→I) GJTI পোৱা যায়। একেই নিয়ম BIRD-ত প্ৰয়োগ কৰিলে CJSE (B→C, I→J, R→S, D→E) হয়।"
@@ -121,8 +121,8 @@
     },
     {
       "q": {
-        "en": "P is the mother of Q. Q is the brother of R. How is P related to R?",
-        "as": "P হৈছে Qৰ মাক। Q হৈছে Rৰ ভাই। P, Rৰ কি হয়?"
+        "en": "P is a woman with two children, Q and R, and Q is a boy. How is P related to R?",
+        "as": "P এগৰাকী মহিলা, তেওঁৰ Q আৰু R দুটা সন্তান আৰু Q এজন ল'ৰা। P, R ৰ লগত কেনে সম্পৰ্কত আছে?"
       },
       "options": [
         {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Q is the brother of R, so Q and R are siblings and share the same mother P. Therefore P is the mother of R.",
-        "as": "Q, Rৰ ভাই, গতিকে Q আৰু R একেই মাকৰ সন্তান আৰু তেওঁলোকৰ মাক P। সেয়ে P, Rৰ মাক।"
+        "en": "Q is the brother of R, so Q and R are the two children of the woman P, which makes P the mother of R as well.",
+        "as": "Q, R ৰ ভাই, সেয়ে Q আৰু R মহিলা P ৰ দুটা সন্তান, যাৰ ফলত P, R ৰো মাক হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো মাক হয়।"
       }
     },
     {
@@ -155,32 +155,32 @@
       },
       "options": [
         {
-          "en": "Hen",
-          "as": "কুকুৰা"
+          "en": "Chick",
+          "as": "কণীপোৱালি"
         },
         {
           "en": "Nest",
           "as": "বাহ"
         },
         {
-          "en": "Chick",
-          "as": "কণীপোৱালি"
+          "en": "Hen",
+          "as": "কুকুৰা"
         },
         {
           "en": "Farm",
           "as": "খামাৰ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Milk is obtained from a cow, so the cow is the source of milk; similarly an egg is obtained from a hen. Hence Hen.",
-        "as": "গাখীৰ গৰুৰ পৰা পোৱা যায়, অৰ্থাৎ গাখীৰৰ উৎস গৰু; সেইদৰে কণী কুকুৰাৰ পৰা পোৱা যায়। সেয়ে কুকুৰা।"
+        "en": "Milk comes from a cow as its source, and an egg comes from a hen, so the relation is a product and the animal it comes from.",
+        "as": "গাখীৰৰ উৎস গৰু আৰু কণীৰ উৎস কুকুৰা, সেয়ে সম্পৰ্কটো উৎপাদিত বস্তু আৰু তাৰ উৎস প্ৰাণীৰ মাজত সেয়ে উত্তৰটো কুকুৰা হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: 16, 25, 36, 48, 49",
-        "as": "বেলেগটো বাছক: 16, 25, 36, 48, 49"
+        "en": "Which of these four numbers is the odd one out?",
+        "as": "এই চাৰিটা সংখ্যাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -202,8 +202,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "16, 25, 36 and 49 are perfect squares (4 squared, 5 squared, 6 squared, 7 squared), while 48 is not a perfect square. Hence 48 is the odd one.",
-        "as": "16, 25, 36 আৰু 49 পূৰ্ণবৰ্গ (4², 5², 6², 7²), কিন্তু 48 পূৰ্ণবৰ্গ নহয়। সেয়ে 48 বেলেগ।"
+        "en": "16, 25, 36 and 49 are the squares of 4, 5, 6 and 7, while 48 lies between 36 and 49 and is not a square.",
+        "as": "16, 25, 36 আৰু 49 ক্ৰমে 4, 5, 6, 7 ৰ বৰ্গ, কিন্তু 48 পূৰ্ণবৰ্গ নহয়, সেয়ে 48 বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো 48 হয়।"
       }
     },
     {
@@ -214,19 +214,19 @@
       "options": [
         {
           "en": "N",
-          "as": "N"
+          "as": "N (ইংৰাজী আখৰ)"
         },
         {
           "en": "P",
-          "as": "P"
+          "as": "P (ইংৰাজী আখৰ)"
         },
         {
           "en": "O",
-          "as": "O"
+          "as": "O (ইংৰাজী আখৰ)"
         },
         {
           "en": "M",
-          "as": "M"
+          "as": "M (ইংৰাজী আখৰ)"
         }
       ],
       "correct": 1,
@@ -246,19 +246,19 @@
           "as": "365"
         },
         {
-          "en": "366",
-          "as": "366"
-        },
-        {
           "en": "364",
           "as": "364"
+        },
+        {
+          "en": "366",
+          "as": "366"
         },
         {
           "en": "360",
           "as": "360"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "A leap year has 366 days because February has 29 days instead of the usual 28, adding one extra day. Hence 366.",
         "as": "লীপ বৰ্ষত 366 দিন থাকে, কাৰণ ফেব্ৰুৱাৰীত সাধাৰণ 28 দিনৰ সলনি 29 দিন থাকে, অৰ্থাৎ এদিন বেছি। সেয়ে উত্তৰ 366।"
@@ -300,12 +300,12 @@
       },
       "options": [
         {
-          "en": "Spoon",
-          "as": "চামুচ"
-        },
-        {
           "en": "Soup",
           "as": "চুপ"
+        },
+        {
+          "en": "Spoon",
+          "as": "চামুচ"
         },
         {
           "en": "Plate",
@@ -316,16 +316,16 @@
           "as": "পানীৰ গিলাচ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "A cup is the container used to drink tea; similarly a bowl is the container used to serve soup. Hence Soup.",
-        "as": "চাহ খোৱাৰ পাত্ৰ কাপ; সেইদৰে চুপ খোৱাৰ পাত্ৰ বাটি। সেয়ে চুপ।"
+        "en": "A cup is the vessel used for drinking tea, and a bowl is the vessel used for serving soup, so the relation is vessel to its content.",
+        "as": "চাহ খোৱাৰ পাত্ৰ কাপ আৰু চুপ খোৱাৰ পাত্ৰ বাটি, সেয়ে সম্পৰ্কটো পাত্ৰ আৰু তাৰ ভিতৰৰ বস্তুৰ মাজত সেয়ে উত্তৰটো চুপ হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Car, Bus, Train, Aeroplane",
-        "as": "বেলেগটো বাছক: গাড়ী, বাছ, ৰেল, বিমান"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -333,22 +333,22 @@
           "as": "গাড়ী"
         },
         {
-          "en": "Aeroplane",
-          "as": "বিমান"
+          "en": "Train",
+          "as": "ৰেল"
         },
         {
           "en": "Bus",
           "as": "বাছ"
         },
         {
-          "en": "Train",
-          "as": "ৰেল"
+          "en": "Aeroplane",
+          "as": "বিমান"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Car, bus and train run on land, whereas an aeroplane flies in the air. Hence Aeroplane is the odd one.",
-        "as": "গাড়ী, বাছ আৰু ৰেল স্থলপথে চলাচল কৰে, কিন্তু বিমান আকাশত উৰে। সেয়ে বিমান বেলেগ।"
+        "en": "A car, a bus and a train move on land, while an aeroplane flies in the air, so the aeroplane is the odd one.",
+        "as": "গাড়ী, বাছ আৰু ৰেল স্থলপথে চলে, কিন্তু বিমান আকাশত উৰে, সেয়ে বিমান বেলেগ বুলি ক'ব পাৰি সেয়ে উত্তৰটো বিমান হয়।"
       }
     },
     {
@@ -376,8 +376,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The numbers decrease by 4, 8 and 12 respectively, so the next decrease is 16: 76 minus 16 = 60. Hence 60.",
-        "as": "সংখ্যাকেইটা ক্ৰমে 4, 8 আৰু 12 ৰ হাৰত কমিছে; সেয়ে পৰৱৰ্তী হ্ৰাস 16: 76 − 16 = 60। সেয়ে 60।"
+        "en": "The numbers fall by 4, then 8, then 12, so the next fall is 16, and 76 minus 16 gives the answer 60.",
+        "as": "সংখ্যাকেইটা ক্ৰমে 4, 8, 12 ৰে কমে, সেয়ে পৰৱৰ্তী হ্ৰাস 16, আৰু 76 − 16 = 60 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 60 হয়।"
       }
     },
     {
@@ -387,23 +387,23 @@
       },
       "options": [
         {
-          "en": "Definitely true",
-          "as": "নিশ্চিতভাৱে সত্য"
+          "en": "Does not follow",
+          "as": "অনুসৰণ নকৰে"
         },
         {
           "en": "Definitely false",
           "as": "নিশ্চিতভাৱে অসত্য"
         },
         {
-          "en": "Does not follow",
-          "as": "অনুসৰণ নকৰে"
+          "en": "Definitely true",
+          "as": "নিশ্চিতভাৱে সত্য"
         },
         {
           "en": "True only if all books are pens",
           "as": "যদি সকলো কিতাপ কলম হয়"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "All pens are books and some books are tables, but the books that are tables need not be pens. Since the middle term 'books' is not distributed, the conclusion 'some pens are tables' does not follow.",
         "as": "সকলো কলম কিতাপ আৰু কিছুমান কিতাপ টেবুল, কিন্তু যিবোৰ কিতাপ টেবুল সেইবোৰ কলম নহ'বও পাৰে। মধ্যপদ 'কিতাপ' বিতৰণ নোহোৱা বাবে 'কিছুমান কলম টেবুল' সিদ্ধান্ত অনুসৰণ নকৰে।"
@@ -434,8 +434,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Rank from the bottom = total minus rank from the top plus 1 = 40 minus 12 plus 1 = 29. So his rank from the bottom is 29th.",
-        "as": "তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + 1 = 40 − 12 + 1 = 29। সেয়ে তলৰ পৰা তেওঁৰ স্থান 29 নম্বৰ।"
+        "en": "The rank from the bottom is total minus rank from the top plus one, so 40 minus 12 plus 1 gives the 29th place.",
+        "as": "তলৰ পৰা স্থান = মুঠ − ওপৰৰ পৰা স্থান + 1 = 40 − 12 + 1 = 29 নম্বৰ হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 29 নম্বৰ হয়।"
       }
     },
     {
@@ -453,24 +453,24 @@
           "as": "সপ্তাহ"
         },
         {
-          "en": "Second",
-          "as": "ছেকেণ্ড"
-        },
-        {
           "en": "Year",
           "as": "বছৰ"
+        },
+        {
+          "en": "Second",
+          "as": "ছেকেণ্ড"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "An hour is a larger unit of time made of 60 minutes, and a minute is the next smaller unit made of 60 seconds. Hence Second.",
-        "as": "এক ঘণ্টা 60 মিনিটৰ ডাঙৰ একক, আৰু এক মিনিট 60 ছেকেণ্ডৰ সৰু একক। সেয়ে উত্তৰ ছেকেণ্ড।"
+        "en": "An hour holds 60 minutes and a minute holds 60 seconds, so the relation is a larger time unit to the next smaller one.",
+        "as": "এক ঘণ্টাত 60 মিনিট আৰু এক মিনিটত 60 ছেকেণ্ড, সেয়ে সম্পৰ্কটো ডাঙৰ এককৰ পৰা সৰু এককৰ সেয়ে উত্তৰটো ছেকেণ্ড হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Violin, Guitar, Flute, Piano",
-        "as": "বেলেগটো বাছক: বেহেলা, গিটাৰ, বাঁহী, পিয়ান"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -507,22 +507,22 @@
           "as": "70"
         },
         {
-          "en": "84",
-          "as": "84"
-        },
-        {
           "en": "112",
           "as": "112"
+        },
+        {
+          "en": "84",
+          "as": "84"
         },
         {
           "en": "98",
           "as": "98"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Each term is double the previous term (7x2=14, 14x2=28, 28x2=56); so the next term is 56x2=112.",
-        "as": "প্ৰতিটো পদ আগৰ পদৰ দুগুণ (7×2=14, 14×2=28, 28×2=56); সেয়ে পৰৱৰ্তী পদ 56×2=112।"
+        "en": "Each term is twice the one before it, so 7, 14, 28 and 56 are followed by 56 multiplied by 2, which is 112.",
+        "as": "প্ৰতিটো পদ আগৰ পদৰ দুগুণ, সেয়ে 7, 14, 28, 56 ৰ পিছত 56 × 2 = 112 আহে বুলি ক'ব পাৰি সেয়ে উত্তৰটো 112 হয়।"
       }
     },
     {
@@ -533,19 +533,19 @@
       "options": [
         {
           "en": "ZOOKD",
-          "as": "ZOOKD"
+          "as": "ZOOKD (ইংৰাজী আখৰ)"
         },
         {
           "en": "BQQME",
-          "as": "BQQME"
+          "as": "BQQME (ইংৰাজী আখৰ)"
         },
         {
           "en": "BQQMF",
-          "as": "BQQMF"
+          "as": "BQQMF (ইংৰাজী আখৰ)"
         },
         {
           "en": "CRRNG",
-          "as": "CRRNG"
+          "as": "CRRNG (ইংৰাজী আখৰ)"
         }
       ],
       "correct": 2,
@@ -561,8 +561,8 @@
       },
       "options": [
         {
-          "en": "Mother",
-          "as": "মাক"
+          "en": "Maternal aunt",
+          "as": "মামী / পেহী"
         },
         {
           "en": "Grandmother",
@@ -573,11 +573,11 @@
           "as": "ভনী"
         },
         {
-          "en": "Maternal aunt",
-          "as": "মামী / পেহী"
+          "en": "Mother",
+          "as": "মাক"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "X is the sister of Y and Y is the mother of Z, so X is the sister of Z's mother, that is, Z's maternal aunt. Hence Maternal aunt.",
         "as": "X, Yৰ ভনী আৰু Y, Zৰ মাক; গতিকে X হৈছে Zৰ মাকৰ ভনী, অৰ্থাৎ Zৰ মাহী/পেহী (maternal aunt)। সেয়ে মামী/পেহী।"
@@ -608,14 +608,14 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A sculptor creates a statue as the product of his art; similarly a poet creates a poem. Hence Poem.",
-        "as": "ভাস্কৰে তেওঁৰ কলাৰ ফলস্বৰূপে মূৰ্তি সৃষ্টি কৰে; সেইদৰে কবিয়ে কবিতা সৃষ্টি কৰে। সেয়ে কবিতা।"
+        "en": "A sculptor makes a statue as the work of art, and a poet makes a poem, so the relation is an artist and the work.",
+        "as": "ভাস্কৰে মূৰ্তি সৃষ্টি কৰে আৰু কবিয়ে কবিতা, সেয়ে সম্পৰ্কটো শিল্পী আৰু তেওঁৰ সৃষ্টিৰ মাজত সেয়ে উত্তৰটো কবিতা হয়।"
       }
     },
     {
       "q": {
-        "en": "Find the odd one: Wheat, Rice, Mustard, Barley",
-        "as": "বেলেগটো বাছক: ঘেঁহু, চাউল, সৰিয়হ, যৱ"
+        "en": "Which of these four is the odd one out?",
+        "as": "এই চাৰিটাৰ কোনটো বেলেগ?"
       },
       "options": [
         {
@@ -623,22 +623,22 @@
           "as": "ঘেঁহু"
         },
         {
-          "en": "Rice",
-          "as": "চাউল"
+          "en": "Mustard",
+          "as": "সৰিয়হ"
         },
         {
           "en": "Barley",
           "as": "যৱ"
         },
         {
-          "en": "Mustard",
-          "as": "সৰিয়হ"
+          "en": "Rice",
+          "as": "চাউল"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Wheat, rice and barley are cereal grains, whereas mustard is an oilseed crop. Hence Mustard is the odd one.",
-        "as": "ঘেঁহু, চাউল আৰু যৱ ধান্য শস্য, কিন্তু সৰিয়হ তেলবীজ শস্য। সেয়ে সৰিয়হ বেলেগ।"
+        "en": "Wheat, rice and barley are cereal grains, while mustard is grown for its oil seeds, so mustard is the odd one.",
+        "as": "ঘেঁহু, চাউল আৰু যৱ ধান্য শস্য, কিন্তু সৰিয়হ তেলৰ বাবে খেতি কৰা হয়, সেয়ে সৰিয়হ বেলেগ সেয়ে উত্তৰটো সৰিয়হ হয়।"
       }
     },
     {
@@ -666,37 +666,37 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The rule is n squared plus 1: 3 squared +1 = 10 and 4 squared +1 = 17, so 5 squared +1 = 25+1 = 26. Hence 26.",
-        "as": "নিয়মটো হ'ল n² + 1: 3²+1=10 আৰু 4²+1=17, সেয়ে 5²+1=25+1=26। সেয়ে 26।"
+        "en": "The rule is n squared plus one, which gives 10 and 17, so 5 squared plus one is 25 plus 1, that is 26.",
+        "as": "নিয়মটো n² + 1, যিয়ে 10 আৰু 17 দিয়ে যায়, সেয়ে 5² + 1 = 26 হয় বুলি ক'ব পাৰি সেয়ে উত্তৰটো 26 হয়।"
       }
     },
     {
       "q": {
-        "en": "Which word cannot be formed from EDUCATION?",
-        "as": "EDUCATION শব্দৰ পৰা কোনটো শব্দ গঠন নহয়?"
+        "en": "Which of these words needs a letter that EDUCATION does not have?",
+        "as": "এই শব্দবোৰৰ কোনটোত EDUCATION-ত নথকা এটা আখৰ লাগে?"
       },
       "options": [
         {
-          "en": "NATION",
-          "as": "NATION"
+          "en": "ACTION",
+          "as": "ACTION (ইংৰাজী শব্দ)"
         },
         {
           "en": "AUCTION",
-          "as": "AUCTION"
-        },
-        {
-          "en": "CAUTION",
-          "as": "CAUTION"
+          "as": "AUCTION (ইংৰাজী আখৰ)"
         },
         {
           "en": "CONDUCT",
-          "as": "CONDUCT"
+          "as": "CONDUCT (ইংৰাজী আখৰ)"
+        },
+        {
+          "en": "CAUTION",
+          "as": "CAUTION (ইংৰাজী আখৰ)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "EDUCATION contains only one letter C, but CONDUCT requires two C's, so it cannot be formed from EDUCATION. Hence CONDUCT.",
-        "as": "EDUCATION-ত এটা মাত্ৰ 'C' আছে, কিন্তু CONDUCT গঠন কৰিবলৈ দুটা 'C' লাগে; গতিকে ই EDUCATION-ৰ পৰা গঠন নহয়। সেয়ে CONDUCT।"
+        "en": "EDUCATION has only one C, while CONDUCT needs two, so CONDUCT cannot be built from it. ACTION, AUCTION and CAUTION use each letter once.",
+        "as": "EDUCATION-ত এটা মাত্ৰ C আছে, কিন্তু CONDUCT-ত দুটা C লাগে, সেয়ে CONDUCT গঠন নহয়। ACTION, AUCTION, CAUTION-ত প্ৰতিটো আখৰ একবাৰহে লাগে।"
       }
     },
     {

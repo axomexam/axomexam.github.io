@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 444 ledgers (batch numbers 1 to 445, **383 was never used**) |
+| Audited with a ledger | 445 ledgers (batch numbers 1 to 446, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 38 files, 950 questions — `reasoning/verbal-reasoning` in progress (sets 1-2 done, 8 left). Then science biology/chemistry/physics (30) |
-| Questions scanned | 15,766 |
+| Left | 37 files, 925 questions — `reasoning/verbal-reasoning` in progress (sets 1-3 done, 7 left). Then science biology/chemistry/physics (30) |
+| Questions scanned | 15,791 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,570 |
+| Explanations improved | 13,586 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-3.json` (batch 446) |
+| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-4.json` (batch 447) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 446, the letter count found a second correct option
+
+`reasoning/verbal-reasoning/set-3.json`, deep mode: **1 item with two correct options**, 6 rule A fixes, 4 language fixes,
+16 explanations rewritten, **12 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Count the letters with a script.** Q23 asked which word cannot be formed from EDUCATION. EDUCATION has one C **and one
+  N**, so NATION failed as well as CONDUCT and the item had two right answers. NATION became ACTION, and the negative stem
+  became "which word needs a letter EDUCATION does not have".
+- **A stem can list more numbers than there are options.** Q6 listed five numbers for four options.
+- **Six rule A defects**, including Q4 where the relation had to be restated through a woman with two children.
+- **Same blocked skeleton** with run 7.
 
 ### Batch 445, ten rule A defects and a substring that tripped the rule
 
