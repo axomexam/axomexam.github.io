@@ -14,6 +14,29 @@ same standard in both English and Assamese (bilingual parity, rule R12 — an
 English-only fix is an unfinished fix); every batch ends with a report generated
 by `audit/report.py`.
 
+### Deep check mode — ALWAYS ON (owner rule, 17 December 2026)
+
+Deep check mode is the **default for every batch**, not an option that is switched on for hard files.
+No batch is closed, and no report is written, without all of it:
+
+1. **Every question is verified one by one against Wikipedia**, with the article named and the sentence
+   quoted in `audit/verified-<stem>.json`. Not the file as a whole, not "the facts look right" - each of the
+   25 (or 629) items gets its own line, `confirmed` with a quote or `no_wikipedia_article` with what was
+   searched.
+2. **A miss is searched, not assumed.** `wp.py` failing on a title is not a missing fact (R56). Try
+   `audit/wsearch.py`, try the Assamese Wikipedia, try the wider article that owns the fact (the district
+   page for a district figure, the subject page for a definition).
+3. **Read the Assamese side against the English side**, option by option - the same trap as batch 308 Q13,
+   where two English options were distinct but both read "পলসুৱা" in Assamese.
+4. **Judge every distractor**, not only the key: is the second-best option also defensible? That is how Q2 of
+   batch 382 (cactuses/cacti) and Q4 of batch 383 (bravery/braveness) were caught with the key "correct".
+5. **Run the checks as code after writing**, never by eye: the answer-naming check, the tautology gate, the
+   parity gate, the duplicate scan over the whole bank, the blind read.
+6. **Say what was searched and what came back empty.** "17 of 25 have no article" with the search phrase for
+   each is a result; a silent pass is not.
+
+The cost is time. The batches that skipped this are the ones that shipped a wrong answer.
+
 ### Deploy cadence (owner rule, 15 December 2026)
 
 Batches are finished and committed locally, and nothing goes to the remote per
