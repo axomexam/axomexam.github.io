@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 376 (batches 1 to 376) |
+| Audited with a ledger | 377 (batches 1 to 377) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 106 files, 2,650 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 14,066 |
+| Left | 105 files, 2,625 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 14,091 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,433 |
-| Explanations improved | 11,923 |
+| Structural fixes (answer text did not match its option) | 3,437 |
+| Explanations improved | 11,948 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-4.json` (batch 377) |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-5.json` (batch 378) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,22 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 377, error spotting cannot hide its own answer
+
+`english/grammar/set-4.json`, strict mode: 0 wrong keys, 2 rule-A, 2 byte-identical duplicates, 11 of 25 quoted,
+blind read **25/25**.
+
+- **Error-spotting stems are rule A by construction.** "Find the error: 'He is senior than me.'" must quote the
+  faulty word. Do not reword the stem - make the option name the correction ("than → to", "friend → friends").
+  That satisfies the check and teaches the fix.
+- **Match duplicates on the answer text, not the stem.** "Choose the correct sentence:" appears in every set, so a
+  stem-based scan returns nothing but false positives; comparing `options[correct].en` found set-4 Q1 = set-9 Q24
+  and Q4 = set-8 Q24.
+- Idioms and one-word substitutions are the best-sourced grammar material: `Kick the bucket`, `White elephant`,
+  `Omnipresence`, `Aviary`, `Literacy`, `Courage` (bravery/valour), `Blue moon`, `Mass noun`, `Legibility`, plus
+  the Double comparatives section. Spellings, word forms and collocations have nothing.
+- `Patriot` is a disambiguation page; `Icebreaker` is about ships and never mentions the metaphor.
 
 ### Batch 376, a preposition file cannot be sourced from Wikipedia
 

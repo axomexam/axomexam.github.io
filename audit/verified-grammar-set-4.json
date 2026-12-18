@@ -1,0 +1,247 @@
+{
+ "batch": 377,
+ "file": "data/mock-test/english/grammar/set-4.json",
+ "subject": "English Grammar (Set 4)",
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "articles": 11,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "than → to",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'senior to': no article on Latin comparatives taking to"
+  },
+  {
+   "q": 1,
+   "answer": "He is junior to me.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'junior to': same"
+  },
+  {
+   "q": 2,
+   "answer": "I am looking forward to meeting you.",
+   "source": "https://en.wikipedia.org/wiki/Gerund",
+   "quote": "In [[linguistics]], a '''gerund'''",
+   "verdict": "confirmed",
+   "note": "the article defines the gerund; that look forward to takes one is the usage point tested"
+  },
+  {
+   "q": 3,
+   "answer": "friend → friends",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'one of + plural noun': no article"
+  },
+  {
+   "q": 4,
+   "answer": "One of my brothers is a teacher.",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'one of + plural noun': no article"
+  },
+  {
+   "q": 5,
+   "answer": "The scenery of Assam is beautiful.",
+   "source": "https://en.wikipedia.org/wiki/Mass_noun",
+   "quote": "a '''mass noun''', '''uncountable noun''', '''non-count noun''', '''uncount noun''', or just '''uncountable''', is a [[noun]] with the [[Syntax|syntactic]] property that any part and quantity of it is treated as an undifferentiated unit",
+   "verdict": "confirmed",
+   "note": "the quote settles that scenery-type nouns have no plural unit, which is what Q5 tests"
+  },
+  {
+   "q": 6,
+   "answer": "Patriot",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "'Patriot' is a disambiguation page and Patriotism never defines a patriot"
+  },
+  {
+   "q": 7,
+   "answer": "Illiterate",
+   "source": "https://en.wikipedia.org/wiki/Literacy",
+   "quote": "'''Literacy''' is traditionally the [[ability]] to [[Reading|read]] and [[Writing|write]]",
+   "verdict": "confirmed",
+   "note": "the quote defines literacy as the ability to read and write, so its negative is the person who cannot"
+  },
+  {
+   "q": 8,
+   "answer": "Aviary",
+   "source": "https://en.wikipedia.org/wiki/Aviary",
+   "quote": "An '''aviary''' is a large enclosure for confining [[birds]]",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 9,
+   "answer": "Omnipresent",
+   "source": "https://en.wikipedia.org/wiki/Omnipresence",
+   "quote": "'''Omnipresence''' or '''ubiquity''' is the attribute of being present anywhere and everywhere at the same time",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 10,
+   "answer": "Illegible",
+   "source": "https://en.wikipedia.org/wiki/Legibility",
+   "quote": "'''Legibility''' is the ease with which a reader can decode symbols",
+   "verdict": "confirmed",
+   "note": "legibility is the ease of decoding symbols, so writing that cannot be read is illegible"
+  },
+  {
+   "q": 11,
+   "answer": "Something good that seemed bad at first",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'blessing in disguise': no article"
+  },
+  {
+   "q": 12,
+   "answer": "To die",
+   "source": "https://en.wikipedia.org/wiki/Kick_the_bucket",
+   "quote": "To '''kick the bucket''' is an English idiom considered a euphemistic, informal, or slang term meaning \"to die\"",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 13,
+   "answer": "Very rarely",
+   "source": "https://en.wikipedia.org/wiki/Blue_moon",
+   "quote": "blue moons are pretty rare, and everyone knows what you mean when you say \"once in a blue moon!\"",
+   "verdict": "confirmed",
+   "note": "the quoted sentence inside the article states both the rarity and the idiom"
+  },
+  {
+   "q": 14,
+   "answer": "To start a conversation",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "Icebreaker is about ships; the page never mentions the social metaphor"
+  },
+  {
+   "q": 15,
+   "answer": "A costly but useless thing",
+   "source": "https://en.wikipedia.org/wiki/White_elephant",
+   "quote": "A '''white elephant''' is a possession that its owner cannot dispose of without extreme difficulty, and whose cost, particularly that of maintenance, is out of proportion to its usefulness",
+   "verdict": "confirmed"
+  },
+  {
+   "q": 16,
+   "answer": "courageous",
+   "source": "https://en.wikipedia.org/wiki/Courage",
+   "quote": "'''Courage''' (also called '''bravery''', '''valour'''",
+   "verdict": "confirmed",
+   "note": "the quote names bravery and valour as the same thing as courage, which is Q16's synonym pair"
+  },
+  {
+   "q": 17,
+   "answer": "modern",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'antonym of ancient': no article states the pair"
+  },
+  {
+   "q": 18,
+   "answer": "separate",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'separate spelling': no article"
+  },
+  {
+   "q": 19,
+   "answer": "accommodation",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'accommodation spelling': no article"
+  },
+  {
+   "q": 20,
+   "answer": "successful",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'successful adjective': no article on word formation"
+  },
+  {
+   "q": 21,
+   "answer": "decision",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'decision noun form': no article"
+  },
+  {
+   "q": 22,
+   "answer": "live",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'live verb form': no article"
+  },
+  {
+   "q": 23,
+   "answer": "He is taller than his brother.",
+   "source": "https://en.wikipedia.org/wiki/Degrees_of_comparison_of_adjectives_and_adverbs",
+   "quote": "=====Double comparatives=====",
+   "verdict": "confirmed",
+   "note": "the page has a Double comparatives section, which is the error Q23 tests"
+  },
+  {
+   "q": 24,
+   "answer": "when",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "searched 'hardly had when': no article on the correlative pattern"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "field": "option_text",
+   "was": "than",
+   "now": "than → to",
+   "source": null,
+   "quote": null,
+   "why": "crosscheck rule A: an error-spotting stem must quote the faulty sentence, so the bare word than can never leave the stem; the option now names the correction, which also teaches the fix"
+  },
+  {
+   "q": 3,
+   "field": "option_text",
+   "was": "friend",
+   "now": "friend → friends",
+   "source": null,
+   "quote": null,
+   "why": "same rule A case; the option now names the correction"
+  },
+  {
+   "q": 1,
+   "field": "option_text",
+   "was": "senior in all four options",
+   "now": "junior in all four options",
+   "source": null,
+   "quote": null,
+   "why": "the answer 'He is senior to me.' is byte-identical to set-9 Q24, found by the cross-file scan; junior tests the same Latin-comparative rule without repeating the question"
+  },
+  {
+   "q": 4,
+   "field": "option_text",
+   "was": "One of my friends is a doctor.",
+   "now": "One of my brothers is a teacher.",
+   "source": null,
+   "quote": null,
+   "why": "byte-identical to set-8 Q24; the new sentence keeps the one-of rule with different nouns"
+  },
+  {
+   "q": 24,
+   "field": "stem_as",
+   "was": "তেওঁ ষ্টেচন পোৱাৰ লগে লগে ৰেলখন গুচি গ'ল।",
+   "now": "তেওঁ ষ্টেচন পোৱাৰ লগে লগেই ___ ৰেলখন গুচি গ'ল।",
+   "source": null,
+   "quote": null,
+   "why": "the Assamese stem was a full translation with the blank filled in, so it printed the answer"
+  }
+ ],
+ "deep_check": {
+  "summary": "All 25 keys are correct. Two rule-A cases: Q0 and Q3 are error-spotting items, and an error-spotting stem must quote the faulty sentence, so the answer word can never leave the stem - both options now name the correction (than → to, friend → friends), which removes the leak and teaches the fix. Two duplicates found by the cross-file scan: Q1's answer was byte-identical to set-9 Q24 and Q4's to set-8 Q24, so Q1 moved to the junior family and Q4 to different nouns, keeping both rules. One Assamese stem (Q24) was a full translation with the blank filled in. Keys sat at A6 B11 C5 D3 with a longest run of 3 and were rebalanced to A7 B6 C6 D6 with a run of 1. Sourcing is 11 of 25, the best of the three grammar sets so far because idioms and one-word substitutions do have articles: Kick the bucket ('a euphemistic, informal, or slang term meaning \"to die\"'), White elephant ('a possession that its owner cannot dispose of without extreme difficulty ... out of proportion to its usefulness'), Omnipresence ('present anywhere and everywhere at the same time'), Aviary ('a large enclosure for confining birds'), Literacy ('the ability to read and write'), Mass noun, Courage ('also called bravery, valour'), Blue moon, Legibility, Gerund and the Double comparatives section of Degrees of comparison. Fourteen have no article: senior/junior to, one of + plural, patriot, blessing in disguise, the icebreaker metaphor, the antonym of ancient, the two spellings, the three word-form questions and hardly ... when."
+ },
+ "blind_full": {
+  "seed": 377,
+  "answered": 25,
+  "correct": 25
+ }
+}
