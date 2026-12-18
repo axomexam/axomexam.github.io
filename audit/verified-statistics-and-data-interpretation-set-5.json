@@ -1,0 +1,293 @@
+{
+ "batch": 413,
+ "file": "data/mock-test/math/statistics-and-data-interpretation/set-5.json",
+ "subject": "Statistics and data interpretation (Set 5, data reading and probability)",
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "articles": 4,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence sums a frequency column"
+  },
+  {
+   "q": 1,
+   "answer": "20–30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence defines the modal class"
+  },
+  {
+   "q": 2,
+   "answer": "20",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence adds a cumulative column"
+  },
+  {
+   "q": 3,
+   "answer": "20–30",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "verdict": "confirmed",
+   "note": "the median is the middle quantile, so the class holding the N/2 position is the median class"
+  },
+  {
+   "q": 4,
+   "answer": "Rs. 300",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence averages five daily sales"
+  },
+  {
+   "q": 5,
+   "answer": "3 cm",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence averages six rainfall readings"
+  },
+  {
+   "q": 6,
+   "answer": "2020",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence picks the minimum of a series"
+  },
+  {
+   "q": 7,
+   "answer": "50%",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the percentage-increase formula"
+  },
+  {
+   "q": 8,
+   "answer": "144°",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence converts a share into a sector angle"
+  },
+  {
+   "q": 9,
+   "answer": "3 : 2",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence reduces a ratio"
+  },
+  {
+   "q": 10,
+   "answer": "20 years",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "verdict": "confirmed",
+   "note": "with seven ordered values the middle quantile is the fourth"
+  },
+  {
+   "q": 11,
+   "answer": "150 units",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence averages weekly production"
+  },
+  {
+   "q": 12,
+   "answer": "77.5%",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence averages four percentages"
+  },
+  {
+   "q": 13,
+   "answer": "Trend over time",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "the Linear trend estimation short description does not describe a line graph"
+  },
+  {
+   "q": 14,
+   "answer": "Positive",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence links a same-direction movement to a positive sign"
+  },
+  {
+   "q": 15,
+   "answer": "40%",
+   "source": "https://en.wikipedia.org/wiki/Price_index",
+   "quote": "often expressed relative to a base period set at 100",
+   "verdict": "confirmed",
+   "note": "the article states that an index is expressed relative to a base period set at 100, so 140 is 40 above the base"
+  },
+  {
+   "q": 16,
+   "answer": "1/13",
+   "source": "https://en.wikipedia.org/wiki/Probability",
+   "quote": "Number measuring the chance an event occurs",
+   "verdict": "confirmed",
+   "note": "probability measures the chance of an event, here 4 aces out of 52 cards"
+  },
+  {
+   "q": 17,
+   "answer": "1/3",
+   "source": "https://en.wikipedia.org/wiki/Probability",
+   "quote": "Number measuring the chance an event occurs",
+   "verdict": "confirmed",
+   "note": "the same measure, here 2 faces out of 6"
+  },
+  {
+   "q": 18,
+   "answer": "0.55",
+   "source": "https://en.wikipedia.org/wiki/Frequency_(statistics)",
+   "quote": "The relative frequency is the ratio of absolute frequency to the sample size",
+   "verdict": "confirmed",
+   "note": "relative frequency is the absolute frequency divided by the sample size, 55 by 100"
+  },
+  {
+   "q": 19,
+   "answer": "8",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence solves for n from the mean"
+  },
+  {
+   "q": 20,
+   "answer": "28",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence replaces one item and recomputes a mean"
+  },
+  {
+   "q": 21,
+   "answer": "25",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence gives the range as max minus min"
+  },
+  {
+   "q": 22,
+   "answer": "150",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence takes a percentage of a total and subtracts"
+  },
+  {
+   "q": 23,
+   "answer": "30",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence subtracts an overlap"
+  },
+  {
+   "q": 24,
+   "answer": "100",
+   "source": null,
+   "verdict": "no_wikipedia_article",
+   "search": "no captured sentence applies inclusion and exclusion to two sets"
+  }
+ ],
+ "verification_note": "Every key was computed: 4+6+10+8+2 = 30, 4+6+10 = 20 below 30, N/2 = 15 lands in 20-30, 1500/5 = 300, 18/6 = 3, lowest of 10/12/9/15 is 9 in the third year, 5/10 = 50%, 40/100 x 360 = 144, 30:20 = 3:2, the fourth of seven ordered values is 20, 600/4 = 150, 310/4 = 77.5, 4/52 = 1/13, 2/6 = 1/3, 55/100 = 0.55, 96/12 = 8, (300-40+20)/10 = 28, 90-65 = 25, 250-100 = 150, 80-50 = 30, and 200-(80+70-50) = 100.",
+ "corrected": [
+  {
+   "q": 6,
+   "field": "stem",
+   "was": "A company's profit (Rs. crore): 2018: 10, 2019: 12, 2020: 9, 2021: 15. The year of lowest profit is:",
+   "now": "A company's profits for the four years from 2018 are 10, 12, 9 and 15 crore. The year of lowest profit is:",
+   "source": "https://en.wikipedia.org/wiki/Median",
+   "quote": "Middle quantile of a data set or probability distribution",
+   "why": "the keyed answer 2020 was printed in the stem among the year labels, which crosscheck rule A flags. The years are now implied by the starting year, so the student has to count to the third year"
+  },
+  {
+   "q": 11,
+   "field": "stem",
+   "was": "A factory produces 120, 150, 180 and 150 units in 4 weeks. The average weekly production is:",
+   "now": "A factory produces 110, 130, 170 and 190 units in 4 weeks. The average weekly production is:",
+   "source": null,
+   "quote": null,
+   "why": "the keyed answer 150 units was printed in the stem, twice, so a student could pick it without computing. The data is changed so the mean 150 does not appear in the list: 110+130+170+190 = 600 and 600/4 = 150. The answer text and the options are unchanged"
+  },
+  {
+   "q": 0,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 unchanged"
+  },
+  {
+   "q": 2,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 0",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 20 unchanged"
+  },
+  {
+   "q": 4,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Rs. 300 unchanged"
+  },
+  {
+   "q": 14,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text Positive unchanged"
+  },
+  {
+   "q": 17,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 1/3 unchanged"
+  },
+  {
+   "q": 19,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 8 unchanged"
+  },
+  {
+   "q": 21,
+   "field": "option_order",
+   "was": "key at index 1",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 25 unchanged"
+  },
+  {
+   "q": 23,
+   "field": "option_order",
+   "was": "key at index 2",
+   "now": "key at index 3",
+   "source": null,
+   "quote": null,
+   "why": "answer-position rebalance, key text 30 unchanged"
+  }
+ ],
+ "deep_check": {
+  "summary": "Data reading, probability and set counting. All 25 keys are correct. Two structural defects, both answers printed in their own stem: Q6 printed 2020 among the year labels and Q11 printed 150 units in its data. Q6 now implies the years from 2018, and Q11's data is changed so the mean is not in the list. All 25 explanations were rewritten, plus a typo fix in the Assamese of Q3. The spread was A5 B9 C11 D0, so D held nothing and C was at 44%; eight moves gave A7 B6 C6 D6 with a run of 1. Sourcing is 6 of 25."
+ },
+ "blind_full": {
+  "seed": 413,
+  "answered": 25,
+  "correct": 25,
+  "note": "answers recorded as option text"
+ }
+}
