@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 364 (batches 1 to 364) |
+| Audited with a ledger | 365 (batches 1 to 365) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 118 files, 2,950 questions — GK bank and comp-fundamentals done |
-| Questions scanned | 13,766 |
+| Left | 117 files, 2,925 questions — GK bank and comp-fundamentals done |
+| Questions scanned | 13,791 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,409 |
-| Explanations improved | 11,623 |
+| Explanations improved | 11,648 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/computer/ms-office/set-2.json` (batch 365) |
+| Next file, alphabetically | `data/mock-test/computer/ms-office/set-3.json` (batch 366) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,17 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 365, the cleanest ms-office file so far
+
+`computer/ms-office/set-2.json`: 0 wrong keys, 0 structural, 18 of 25 answers quoted, 7 no-source.
+
+- Three pages carry most of it: `Control key` (Ctrl+B Bold, Ctrl+I Italic, Ctrl+X Cut, Ctrl+P Print, Ctrl+End
+  Bottom), `Office Open XML` (infoboxes give .docx/.docm, .xlsx/.xlsm, .pptx/.pptm) and `Spreadsheet` (column
+  letters, row numbers, and "$" as the absolute marker). Check Office Open XML for any file-extension question.
+- Rule A was clean on arrival for the first time in this sub-bank, so no stem had to be touched.
+- Self-inflicted trap: `A4 (২১০ x ২৯৭ মিমি)` used Assamese digits and `LANG.as_non_ascii_digits` caught it.
+  ASCII digits apply to option glosses too, not only stems.
 
 ### Batch 364, the Spreadsheet article is the best Excel source on Wikipedia
 
