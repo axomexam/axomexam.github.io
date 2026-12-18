@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 350 (batches 1 to 350) |
+| Audited with a ledger | 351 (batches 1 to 351) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 2 GK files, 50 questions |
-| Questions scanned | 13,416 |
+| Left | 1 GK file, 25 questions |
+| Questions scanned | 13,441 |
 | Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,368 |
-| Explanations improved | 11,273 |
+| Structural fixes (answer text did not match its option) | 3,370 |
+| Explanations improved | 11,298 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-8.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-9.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,15 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 351, the same wrong stem in two sets
+
+Set-8 Q7 said Wellesley introduced the Subsidiary Alliance, the identical defect fixed at set-5 Q13 in batch 348.
+Both stems now say the policy reached its most systematic form under him. Q14 called Bahadur Shah Zafar the
+symbolic leader of the revolt, where the page says the rebel forces declared him Emperor of India. All 25 keys
+sat at A for the third file running; interleaved ABCD rebalance again.
+
+Lesson: a defect found in one set can sit in another. When a stem is fixed, grep the other sets for it.
 
 ### Batch 350, an epithet the page does not carry
 
