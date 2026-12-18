@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 348 (batches 1 to 348) |
+| Audited with a ledger | 349 (batches 1 to 349) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 4 GK files, 100 questions |
-| Questions scanned | 13,366 |
+| Left | 3 GK files, 75 questions |
+| Questions scanned | 13,391 |
 | Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,365 |
-| Explanations improved | 11,223 |
+| Structural fixes (answer text did not match its option) | 3,367 |
+| Explanations improved | 11,248 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-6.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-7.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 349, every key on A and a run-length trap in the rebalance
+
+Set-6 had all 25 answers at index 0. Filling A then B then C then D produced a run of seven A answers and the
+position check failed on run length, not on share. The fix is to lay the keys out interleaved, ABCD repeated,
+which gives A7 B6 C6 D6 with no run longer than one.
+
+Two stems also changed: Q3 was a NOT stem (rule E), now asking which metal came into wide use after 1200 BCE,
+and Q4 claimed a world-first in cotton where the Cotton page says only that it was domesticated near the Indus
+Valley before 6000 BC.
+
+Lesson: rebalance in ABCD order, never in blocks. MAX_RUN is 5.
 
 ### Batch 348, exam phrasing against page phrasing, eight times over
 

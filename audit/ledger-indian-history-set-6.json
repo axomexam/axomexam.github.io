@@ -1,0 +1,93 @@
+{
+ "batch": 349,
+ "file": "data/mock-test/gk/indian-history/set-6.json",
+ "subject": "Indian History - Ancient India (Set 6)",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 2,
+  "over_claim": 1,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Ancient India, strict pass over all 25. No wrong keys. Twenty-three held as written: Mohenjo-daro on the Indus, Lothal in Gujarat, the Great Bath at Mohenjo-daro, the Rigveda as oldest Veda, the Gayatri Mantra in the Rigveda, Ayurveda as the upaveda of the Atharvaveda, the Buddha as founder of Buddhism, the first sermon at Sarnath, enlightenment at Bodh Gaya, birth at Lumbini, Rishabhanatha as first Tirthankara, Mahavira's nirvana at Pavapuri, the Brahmi script, the Maurya Empire founded around 320 BCE, Kautilya and the Arthashastra, Megasthenes as Seleucus's ambassador, the Golden Age of the Guptas, Samudragupta as the Indian Napoleon, Chandragupta II as Vikramaditya, Faxian under Chandragupta II, Xuanzang under Harsha, Banabhatta's Harshacharita, and Ashoka's commission of the Sanchi stupa. Two stems changed: Q3 was a NOT stem, barred by rule E, so it now asks which metal came into wide use after 1200 BCE, and Q4 claimed a world-first in cotton production where the page says cotton was domesticated near the Indus Valley before 6000 BC. The whole file sat on A, so every key was redistributed.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 3,
+   "type": "structural",
+   "detail": "negative stem on a positive answer, barred by rule E."
+  },
+  {
+   "q": 4,
+   "type": "over_claim",
+   "detail": "the page says cotton was domesticated near the Indus Valley, not that the Harappans were the first in the world to produce it."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   4
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   3,
+   4
+  ],
+  "option_text": []
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=25 B=0 C=0 D=0",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 349,
+  "picked": [
+   9,
+   12,
+   13,
+   16,
+   23
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 25,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-indian-history-set-6.json",
+  "audit/ledger-indian-history-set-6.json",
+  "audit/report-batch-349.md"
+ ]
+}
