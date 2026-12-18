@@ -28,8 +28,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Since all honest officers refuse bribes and Kamal took a bribe, Kamal is not an honest officer.",
-        "as": "সকলো সৎ বিষয়াই ঘুষ নলয় আৰু কমলে ঘুষ ল'লে, সেয়ে কমল সৎ বিষয়া নহয়।"
+        "en": "An honest officer never takes a bribe, so Kamal's bribe rules him out, and he cannot be an honest officer.",
+        "as": "সৎ বিষয়াই কেতিয়াও ঘুষ নলয়, সেয়ে কমলৰ ঘুষ লোৱাটোৱে তেওঁক বাদ দিয়ে, তেওঁ সৎ বিষয়া হ'ব নোৱাৰে বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -39,12 +39,12 @@
       },
       "options": [
         {
-          "en": "Present toilets are insufficient for cleanliness and dignity",
-          "as": "বৰ্তমান শৌচালয় পৰিষ্কাৰ-মৰ্যাদাৰ বাবে অপৰ্যাপ্ত"
-        },
-        {
           "en": "Markets never need toilets",
           "as": "বজাৰত শৌচালয় কেতিয়াও নালাগে"
+        },
+        {
+          "en": "Present toilets are insufficient for cleanliness and dignity",
+          "as": "বৰ্তমান শৌচালয় পৰিষ্কাৰ-মৰ্যাদাৰ বাবে অপৰ্যাপ্ত"
         },
         {
           "en": "People do not visit markets",
@@ -55,10 +55,10 @@
           "as": "শৌচালয়ে সদায় দাম বঢ়ায়"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The plan assumes present toilets are insufficient for cleanliness and dignity.",
-        "as": "পৰিকল্পনাটোৱে ধৰি লয় বৰ্তমান শৌচালয় পৰিষ্কাৰ-মৰ্যাদাৰ বাবে অপৰ্যাপ্ত।"
+        "en": "New toilets are built only when the existing ones fall short, so the plan assumes present toilets are insufficient for cleanliness and dignity.",
+        "as": "বৰ্তমানৰ শৌচালয় পৰ্যাপ্ত হ'লেহে নতুন নবনোৱা হয়, সেয়ে পৰিকল্পনাই ধৰি লয় বৰ্তমান শৌচালয় পৰিষ্কাৰ-মৰ্যাদাৰ বাবে অপৰ্যাপ্ত।"
       }
     },
     {
@@ -86,8 +86,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The best action is to tighten invigilation and punish proven cases fairly.",
-        "as": "শ্ৰেষ্ঠ পদক্ষেপ নিৰীক্ষণ কঠোৰ কৰি প্ৰমাণিত গোচৰত ন্যায্যভাৱে শাস্তি দিয়া।"
+        "en": "Cheating survives where nobody watches, so the sound course is to tighten invigilation and punish proven cases fairly.",
+        "as": "কোনোৱে চকু নৰখা ঠাইতহে কপটতা টিকি থাকে, সেয়ে শুদ্ধ পদক্ষেপ নিৰীক্ষণ কঠোৰ কৰি প্ৰমাণিত গোচৰত ন্যায্যভাৱে শাস্তি দিয়া।"
       }
     },
     {
@@ -97,12 +97,12 @@
       },
       "options": [
         {
-          "en": "People face heat and disruption of work",
-          "as": "মানুহে গৰম আৰু কামৰ বিঘিনি ভোগে"
-        },
-        {
           "en": "Ice production increases without power",
           "as": "বিদ্যুৎ নোহোৱাকৈ বৰফ বাঢ়ে"
+        },
+        {
+          "en": "People face heat and disruption of work",
+          "as": "মানুহে গৰম আৰু কামৰ বিঘিনি ভোগে"
         },
         {
           "en": "All wells freeze",
@@ -113,10 +113,10 @@
           "as": "ৰাতি চুটি হয়"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A long power cut in summer is likely to cause heat problems and disruption of work.",
-        "as": "গ্ৰীষ্মত দীঘলীয়া বিদ্যুৎ বিচ্ছিন্নতাই গৰম আৰু কামৰ বিঘিনি ঘটাব পাৰে।"
+        "en": "Fans and pumps stop with the supply, so people face heat and disruption of work during a long summer cut.",
+        "as": "বিদ্যুৎ নোহোৱা হ'লে ফেন আৰু পাম্প বন্ধ হয়, সেয়ে গ্ৰীষ্মত দীঘলীয়া বিচ্ছিন্নতাত গৰম আৰু কামৰ বিঘিনি হয়।"
       }
     },
     {
@@ -144,8 +144,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Generalising from a small circle of acquaintances is a hasty generalisation.",
-        "as": "চিনি পোৱা সৰু বৃত্তৰ পৰা সাধাৰণীকৰণ কৰাটো তাড়াতাড়ি সাধাৰণীকৰণ।"
+        "en": "A circle of acquaintances is a tiny sample, so calling the film the greatest ever is a hasty generalisation.",
+        "as": "চিনি পোৱা লোকৰ বৃত্ত এটা অতি সৰু নমুনা, সেয়ে চলচ্চিত্ৰখনক সৰ্বশ্ৰেষ্ঠ বুলি কোৱাটো তাড়াতাড়ি সাধাৰণীকৰণ।"
       }
     },
     {
@@ -155,12 +155,12 @@
       },
       "options": [
         {
-          "en": "Not A",
-          "as": "A নহয়"
-        },
-        {
           "en": "Definitely A",
           "as": "নিশ্চিতভাৱে A"
+        },
+        {
+          "en": "Not A",
+          "as": "A নহয়"
         },
         {
           "en": "Both A and B",
@@ -171,10 +171,10 @@
           "as": "সদায় C"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "If all A are B and the object is not B, then the object is not A.",
-        "as": "সকলো A হৈছে B আৰু বস্তুটো B নহয়, সেয়ে বস্তুটো A নহয়।"
+        "en": "The first premise leaves nothing outside B inside A, so an object that is not B cannot be A either.",
+        "as": "প্ৰথম প্ৰমাণে B ৰ বাহিৰত A ৰ একো নেৰে, সেয়ে B নোহোৱা বস্তু Aও হ'ব নোৱাৰে বুলি সিদ্ধান্ত হয়।"
       }
     },
     {
@@ -202,8 +202,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Keeping emergency lanes free is supported because ambulances and fire engines need a clear path.",
-        "as": "জৰুৰী লেন মুকলি ৰখাৰ কাৰণ এম্বুলেন্স আৰু অগ্নিনিৰ্বাপকক মুকলি পথ প্ৰয়োজন।"
+        "en": "A blocked lane delays rescue by minutes that matter, so ambulances and fire engines need a clear path.",
+        "as": "লেন বন্ধ থাকিলে উদ্ধাৰ কেইমিনিটমান পলম হয় যি জীৱন-মৃত্যুৰ গুৰুত্ব বহন কৰে, সেয়ে এম্বুলেন্স আৰু অগ্নিনিৰ্বাপকক মুকলি পথ লাগে।"
       }
     },
     {
@@ -231,8 +231,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The claim is weakened because many cheap goods pass quality tests while some costly ones fail.",
-        "as": "বহু সস্তা সামগ্ৰী গুণ পৰীক্ষাত উত্তীৰ্ণ হয় আৰু কিছু দামী ব্যৰ্থ হয়, সেয়ে দাবীটো দুৰ্বল।"
+        "en": "Price and quality are separate measures, and many cheap goods pass quality tests while some costly ones fail.",
+        "as": "দাম আৰু গুণ বেলেগ বেলেগ জোখ, আৰু বহু সস্তা সামগ্ৰী গুণ পৰীক্ষাত উত্তীৰ্ণ হয় আৰু কিছু দামী ব্যৰ্থ হয়।"
       }
     },
     {
@@ -242,12 +242,12 @@
       },
       "options": [
         {
-          "en": "Soap is unnecessary always",
-          "as": "চাবোন সদায় অপ্ৰয়োজনীয়"
-        },
-        {
           "en": "Dirty hands can spread infection through food",
           "as": "লেতেৰা হাতে খাদ্যৰ জৰিয়তে সংক্ৰমণ বিয়পাব পাৰে"
+        },
+        {
+          "en": "Soap is unnecessary always",
+          "as": "চাবোন সদায় অপ্ৰয়োজনীয়"
         },
         {
           "en": "Food has no germs ever",
@@ -258,10 +258,10 @@
           "as": "হাত লেতেৰা নহয়"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The instruction assumes dirty hands can spread infection through food.",
-        "as": "নিৰ্দেশটোৱে ধৰি লয় লেতেৰা হাতে খাদ্যৰ জৰিয়তে সংক্ৰমণ বিয়পাব পাৰে।"
+        "en": "Washing matters only if the hands carry something harmful, so the instruction assumes dirty hands spread infection through food.",
+        "as": "হাতত ক্ষতিকৰ কিবা নাথাকিলে ধোৱাৰ প্ৰয়োজন নাই, সেয়ে নিৰ্দেশে ধৰি লয় লেতেৰা হাতে খাদ্যৰ জৰিয়তে সংক্ৰমণ বিয়পায়।"
       }
     },
     {
@@ -289,8 +289,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The two events may be independent, so their link is not certain.",
-        "as": "দুয়োটা ঘটনা স্বাধীন হ'ব পাৰে, সেয়ে সম্পৰ্ক নিশ্চিত নহয়।"
+        "en": "Both could follow from a seasonal trend, so the two may be independent and their link is not certain.",
+        "as": "দুয়োটা ঋতুভিত্তিক প্ৰৱণতাৰ পৰা হ'ব পাৰে, সেয়ে দুয়োটা স্বাধীন হ'ব পাৰে আৰু সম্পৰ্ক নিশ্চিত নহয়।"
       }
     },
     {
@@ -300,12 +300,12 @@
       },
       "options": [
         {
-          "en": "To sell more plastic bags",
-          "as": "অধিক প্লাষ্টিক বেগ বিক্ৰী"
-        },
-        {
           "en": "To keep public places clean",
           "as": "ৰাজহুৱা স্থান পৰিষ্কাৰ ৰাখিবলৈ"
+        },
+        {
+          "en": "To sell more plastic bags",
+          "as": "অধিক প্লাষ্টিক বেগ বিক্ৰী"
         },
         {
           "en": "To increase street dirt",
@@ -316,10 +316,10 @@
           "as": "খোজ কাঢ়া নিষেধ কৰিবলৈ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The main aim is to keep public places clean.",
-        "as": "মূল লক্ষ্য ৰাজহুৱা স্থান পৰিষ্কাৰ ৰখা।"
+        "en": "A dustbin exists only to receive waste, so the whole aim of the campaign is to keep public places clean.",
+        "as": "আৱৰ্জনাৰ পাত্ৰ আৱৰ্জনা ল'বলৈহে থাকে, সেয়ে অভিযানৰ লক্ষ্য ৰাজহুৱা স্থান পৰিষ্কাৰ ৰখা হয়।"
       }
     },
     {
@@ -347,8 +347,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "No reptiles are birds and a crocodile is a reptile, so a crocodile is not a bird.",
-        "as": "কোনো সৰীসৃপ চৰাই নহয় আৰু কুম্ভীৰ সৰীসৃপ, সেয়ে কুম্ভীৰ চৰাই নহয়।"
+        "en": "The first premise removes every reptile from the birds, so a crocodile, being a reptile, is not a bird.",
+        "as": "প্ৰথম প্ৰমাণে প্ৰতিটো সৰীসৃপক চৰাইৰ পৰা আঁতৰায়, সেয়ে সৰীসৃপ হোৱাৰ বাবে কুম্ভীৰ চৰাই নহয় বুলি ঠিক।"
       }
     },
     {
@@ -358,12 +358,12 @@
       },
       "options": [
         {
-          "en": "Blue is the nicest colour",
-          "as": "নীলা সৰ্বশ্ৰেষ্ঠ ৰং"
-        },
-        {
           "en": "The boiling point of water is 100°C at 1 atm",
           "as": "1 বায়ুমণ্ডলীয় চাপত পানীৰ উতলাংক 100°C"
+        },
+        {
+          "en": "Blue is the nicest colour",
+          "as": "নীলা সৰ্বশ্ৰেষ্ঠ ৰং"
         },
         {
           "en": "Poetry is better than science",
@@ -374,10 +374,10 @@
           "as": "সকলোৱে চাহ পচন্দ কৰিবই লাগিব"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The boiling point of water at 1 atm is a verifiable fact.",
-        "as": "1 বায়ুমণ্ডলীয় চাপত পানীৰ উতলাংক 100 ডিগ্ৰী চেলছিয়াছ এটা পৰীক্ষাযোগ্য তথ্য।"
+        "en": "Anyone with a thermometer can test it, so the boiling point of water is 100 C at 1 atm is a verifiable fact.",
+        "as": "থাৰ্ম'মিটাৰ থকা যিকোনোৱে পৰীক্ষা কৰিব পাৰে, সেয়ে 1 atm ত পানী 100 ডিগ্ৰী চেলছিয়াছত উতলে বুলি কোৱাটো পৰীক্ষাযোগ্য তথ্য।"
       }
     },
     {
@@ -405,8 +405,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Crash studies showing a lower death rate among belted occupants strengthen the claim.",
-        "as": "বেক্ট থকা যাত্ৰীৰ মৃত্যু হাৰ কম বুলি ধ্বংস অধ্যয়নে কথাটো সবল কৰে।"
+        "en": "Only a comparison of belted and unbelted occupants in real crashes can settle it, and crash studies show a lower death rate.",
+        "as": "প্ৰকৃত দুৰ্ঘটনাত বেক্ট লোৱা আৰু নোলোৱা যাত্ৰীৰ তুলনাহে ইয়াক নিৰ্ণয় কৰিব পাৰে, আৰু অধ্যয়নে মৃত্যু হাৰ কম দেখুৱায়।"
       }
     },
     {
@@ -424,18 +424,18 @@
           "as": "ডুব মৰাই আইচক্ৰীম বিক্ৰী কৰায়"
         },
         {
-          "en": "Both may share a common cause like hot weather",
-          "as": "দুয়োটাৰে উমৈহতীয়া কাৰণ যেনে গৰম বতৰ হ’ব পাৰে"
-        },
-        {
           "en": "Graphs are always false",
           "as": "গ্ৰাফ সদায় অসত্য"
+        },
+        {
+          "en": "Both may share a common cause like hot weather",
+          "as": "দুয়োটাৰে উমৈহতীয়া কাৰণ যেনে গৰম বতৰ হ’ব পাৰে"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Ice-cream sales and drowning both rising in summer likely share a common cause, hot weather.",
-        "as": "গ্ৰীষ্মত আইচক্ৰীম বিক্ৰী আৰু ডুব মৰা দুয়োটা বঢ়াৰ উমৈহতীয়া কাৰণ গৰম বতৰ হ'ব পাৰে।"
+        "en": "Ice-cream does not drown anyone, so both rising together points to a common cause such as hot weather.",
+        "as": "আইচক্ৰীমে কাকো নুবুৰায়, সেয়ে দুয়োটা একেলগে বঢ়াৰ অৰ্থ হ'ল উমৈহতীয়া কাৰণ, যেনে গৰম বতৰ বুলি অনুমান।"
       }
     },
     {
@@ -463,8 +463,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Separating wet and dry waste is supported because segregation helps recycling and composting.",
-        "as": "তিতা আৰু শুকান আৱৰ্জনা পৃথক কৰাৰ কাৰণ পৃথকীকৰণে পুনঃব্যৱহাৰ আৰু কম্পোষ্টত সহায় কৰে।"
+        "en": "Mixed waste cannot be composted or recycled well, so separating the two at home helps recycling and composting.",
+        "as": "মিহলি আৱৰ্জনা ভালদৰে কম্পোষ্ট বা পুনঃব্যৱহাৰ কৰিব নোৱাৰি, সেয়ে পৃথকীকৰণে পুনঃব্যৱহাৰ আৰু কম্পোষ্টত সহায় কৰে।"
       }
     },
     {
@@ -482,18 +482,18 @@
           "as": "কোনো নাগৰিক মন্ত্ৰী নহয়"
         },
         {
-          "en": "Some ministers may or may not be farmers; not certain",
-          "as": "কিছু মন্ত্ৰী কৃষক হ’বও পাৰে নহ’বও পাৰে; নিশ্চিত নহয়"
-        },
-        {
           "en": "All citizens are ministers",
           "as": "সকলো নাগৰিক মন্ত্ৰী"
+        },
+        {
+          "en": "Some ministers may or may not be farmers; not certain",
+          "as": "কিছু মন্ত্ৰী কৃষক হ’বও পাৰে নহ’বও পাৰে; নিশ্চিত নহয়"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The statements do not link ministers and farmers, so no certain conclusion follows.",
-        "as": "বাক্যই মন্ত্ৰী আৰু কৃষকক সংযোগ নকৰে, সেয়ে নিশ্চিত সিদ্ধান্ত নাই।"
+        "en": "The farmers named are just some citizens, and nothing ties them to ministers, so the relation is not certain.",
+        "as": "কোৱা কৃষকসকল কিছুমান নাগৰিকহে, আৰু তেওঁলোকৰ সৈতে মন্ত্ৰীৰ সম্পৰ্ক নাই, সেয়ে সম্পৰ্কটো নিশ্চিত নহয়।"
       }
     },
     {
@@ -521,8 +521,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A critical question is whether customers switched because of price, quality, or both.",
-        "as": "সমালোচনাত্মক প্ৰশ্ন হ'ল গ্ৰাহকে দাম, গুণ, নে দুয়োটাৰ বাবে সলনি কৰিলে।"
+        "en": "Profit fell, but the reason matters, so the critical question is whether customers switched over price, quality, or both.",
+        "as": "লাভ কমিছে, কিন্তু কাৰণটোৱে গুৰুত্ব ৰাখে, সেয়ে সমালোচনাত্মক প্ৰশ্ন — গ্ৰাহকে দাম, গুণ, নে দুয়োটাৰ বাবে সলনি কৰিলে।"
       }
     },
     {
@@ -540,18 +540,18 @@
           "as": "12"
         },
         {
-          "en": "10",
-          "as": "10"
-        },
-        {
           "en": "14",
           "as": "14"
+        },
+        {
+          "en": "10",
+          "as": "10"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "18 plus 20 minus 8 equals 30 who know at least one language, so 40 minus 30 equals 10 who know neither.",
-        "as": "18 + 20 − 8 = 30 (অতি কমেও এটা ভাষা জানে), সেয়ে 40 − 30 = 10 জনে কোনোটো নাজানে।"
+        "en": "The eight who know both are counted twice in 18 plus 20, so 30 know at least one and 40 minus 30 leaves 10.",
+        "as": "দুয়োটা ভাষা জনা 8 জন 18 + 20 ত দুবাৰ গণনা হয়, সেয়ে অতি কমেও এটা জানে 30 জন, আৰু 40 − 30 = 10 জনে নাজানে।"
       }
     },
     {
@@ -569,18 +569,18 @@
           "as": "গৰাকী"
         },
         {
-          "en": "Has already operated it",
-          "as": "ইতিমধ্যে চলাইছে"
-        },
-        {
           "en": "May not operate it",
           "as": "চলাব নোৱাৰে"
+        },
+        {
+          "en": "Has already operated it",
+          "as": "ইতিমধ্যে চলাইছে"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Since only trained persons may operate the machine and Gita is not trained, she may not operate it.",
-        "as": "কেৱল প্ৰশিক্ষিত লোকে মেচিন চলাব পাৰে আৰু গীতা প্ৰশিক্ষিত নহয়, সেয়ে গীতাই চলাব নোৱাৰে।"
+        "en": "Training is a condition on operating the machine, and Gita lacks it, so she may not operate it at all.",
+        "as": "প্ৰশিক্ষণ অবিহনে মেচিন চলোৱা নিয়ম বিৰুদ্ধ, আৰু গীতাই প্ৰশিক্ষণ নাই, সেয়ে তেওঁ চলাব নোৱাৰে বুলি ক'ব পাৰি।"
       }
     },
     {
@@ -608,8 +608,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Post hoc fallacy thinks that because B came after A, A must have caused B.",
-        "as": "Post hoc ত্ৰুটি ভাবে B, A-ৰ পিছত হোৱা বাবেই A-এ B কৰাইলে।"
+        "en": "Order in time proves nothing by itself, so thinking that because B came after A, A must have caused B is the error.",
+        "as": "সময়ৰ ক্ৰমে নিজে একো প্ৰমাণ নকৰে, সেয়ে B, A ৰ পিছত হোৱা বাবে A য়েই B কৰাইলে বুলি ভাবাটোৱেই ত্ৰুটি।"
       }
     },
     {
@@ -627,18 +627,18 @@
           "as": "স্পষ্টকৰণৰ প্ৰশ্ন"
         },
         {
-          "en": "Giving a precise definition",
-          "as": "সঠিক সংজ্ঞা দিয়া"
-        },
-        {
           "en": "Misrepresenting an opponent's view to attack it easily",
           "as": "বিপক্ষৰ মত বিকৃত কৰি সহজে আক্ৰমণ"
+        },
+        {
+          "en": "Giving a precise definition",
+          "as": "সঠিক সংজ্ঞা দিয়া"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Straw man fallacy misrepresents an opponent's view to attack it easily.",
-        "as": "Straw man ত্ৰুটিয়ে বিপক্ষৰ মত বিকৃত কৰি সহজে আক্ৰমণ কৰে।"
+        "en": "The trick is to answer a weaker version of the argument, so misrepresenting an opponent's view to attack it easily is a straw man.",
+        "as": "যুক্তিৰ দুৰ্বল ৰূপটোৰহে উত্তৰ দিয়া হয়, সেয়ে বিপক্ষৰ মত বিকৃত কৰি সহজে আক্ৰমণ কৰাটোৱেই ষ্ট্ৰ মেন বুলি কোৱা হয়।"
       }
     },
     {
@@ -666,8 +666,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The best inference is that extra diesel vehicles may have added pollution.",
-        "as": "শ্ৰেষ্ঠ অনুমান হ'ল অতিৰিক্ত ডিজেল বাহনে প্ৰদূষণ যোগ কৰিব পাৰে।"
+        "en": "Diesel exhaust carries soot and nitrogen oxides, so extra diesel vehicles may have added pollution to the city's air.",
+        "as": "ডিজেলৰ ধোঁৱাত ক'লা ধূলি আৰু নাইট্ৰজেন অক্সাইড থাকে, সেয়ে অতিৰিক্ত ডিজেল বাহনে চহৰৰ বতাহত প্ৰদূষণ যোগ কৰিব পাৰে।"
       }
     },
     {
@@ -685,18 +685,18 @@
           "as": "খাদ্যৰ উপস্থিতিৰ সৈতে সম্পৰ্ক নাই"
         },
         {
-          "en": "Schools should be closed at noon",
-          "as": "দুপৰীত বিদ্যালয় বন্ধ কৰিব লাগে"
-        },
-        {
           "en": "Hunger and poverty can keep children away from school",
           "as": "ভোক আৰু দৰিদ্ৰতাই শিশুক বিদ্যালয়ৰ পৰা আঁতৰাব পাৰে"
+        },
+        {
+          "en": "Schools should be closed at noon",
+          "as": "দুপৰীত বিদ্যালয় বন্ধ কৰিব লাগে"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "The plan assumes hunger and poverty can keep children away from school.",
-        "as": "পৰিকল্পনাটোৱে ধৰি লয় ভোক আৰু দৰিদ্ৰতাই শিশুক বিদ্যালয়ৰ পৰা আঁতৰাব পাৰে।"
+        "en": "A meal pulls a child to school only if hunger is what keeps the child away, so the plan assumes hunger and poverty do that.",
+        "as": "ভোকে শিশুক আঁতৰাই ৰখাই নাথাকিলে আহাৰে শিশুক বিদ্যালয়লৈ নানে, সেয়ে পৰিকল্পনাই ধৰি লয় ভোক আৰু দাৰিদ্ৰই তাক কৰে।"
       }
     },
     {
@@ -724,8 +724,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "If A and B cannot both be true and A is true, then B is false.",
-        "as": "A আৰু B দুয়োটা সত্য হ'ব নোৱাৰে আৰু A সত্য, সেয়ে B অসত্য।"
+        "en": "The two cannot both hold at once, so once A is true B is ruled out entirely, and B must be false here.",
+        "as": "দুয়োটা একে সময়ে সত্য হ'ব নোৱাৰে, সেয়ে A সত্য হ'লে B বাদ পৰে, আৰু B অসত্য হ'ব লাগিব বুলি সিদ্ধান্ত।"
       }
     }
   ]
