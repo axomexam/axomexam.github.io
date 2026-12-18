@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 451 ledgers (batch numbers 1 to 452, **383 was never used**) |
+| Audited with a ledger | 452 ledgers (batch numbers 1 to 453, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 31 files, 775 questions — `reasoning/verbal-reasoning` in progress (sets 1-9 done, 1 left). Then science biology/chemistry/physics (30) |
-| Questions scanned | 15,941 |
+| Left | 30 files, 750 questions — `reasoning` is now COMPLETE (non-verbal 10 + verbal 10). Next: science biology, then chemistry, then physics (30 files) |
+| Questions scanned | 15,966 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,717 |
+| Explanations improved | 13,741 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-10.json` (batch 453, last verbal set) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-1.json` (batch 454) — new subject |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,18 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 453, verbal-reasoning complete after three structural rebuilds
+
+`reasoning/verbal-reasoning/set-10.json`, deep mode: **0 wrong keys**, 6 structural fixes (3 rebuilt), 1 language fix, 24
+explanations rewritten, **5 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Three items printed their answer by structure.** Q5 turned clockwise then anticlockwise and returned to the printed start;
+  Q15 walked north, east, south by equal distances so the net was the printed middle leg; Q23 renamed all four directions.
+  All three were rebuilt, and Q15 also needed four new options.
+- **The calendar item matches the real calendar** through the leap day: 15 August 2023 Tuesday, 15 August 2024 Thursday.
+- **Two numeric stems listed five numbers for four options** (Q1, Q14).
+- **`reasoning` is complete**: non-verbal 10 sets and verbal 10 sets, all at spread A7 B6 C6 D6 and blind 25 of 25.
 
 ### Batch 452, cancelling legs and whole weeks print the answer
 
