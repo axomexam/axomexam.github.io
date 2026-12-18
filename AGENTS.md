@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 375 (batches 1 to 375) |
+| Audited with a ledger | 376 (batches 1 to 376) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 107 files, 2,675 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
-| Questions scanned | 14,041 |
+| Left | 106 files, 2,650 questions — GK, comp-fundamentals and ms-office done; english sub-bank started |
+| Questions scanned | 14,066 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,430 |
-| Explanations improved | 11,898 |
+| Structural fixes (answer text did not match its option) | 3,433 |
+| Explanations improved | 11,923 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/grammar/set-3.json` (batch 376) |
+| Next file, alphabetically | `data/mock-test/english/grammar/set-4.json` (batch 377) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7390,6 +7390,22 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 376, a preposition file cannot be sourced from Wikipedia
+
+`english/grammar/set-3.json`, strict mode: 0 wrong keys, 3 duplicates, **22 of 22 AS stems without a blank**,
+**8 of 25 quoted**, blind read **25/25**.
+
+- The AS-blank defect is not a one-off: set-2 had 14 of 25, set-3 has 22 of 22. Run the check first on every
+  remaining grammar file; assume the Assamese stems are full translations until proven otherwise.
+- **Preposition collocations have no Wikipedia source.** `English prepositions` only says prepositions "denote
+  relations in space and time"; nothing states *fond of*, *good at*, *died of*, *prefer to*, *between two*,
+  *agree to a proposal*, *on Monday*. Expect 8-10 sourced out of 25 for preposition sets and record the rest as
+  no_source with the search that failed. Do not dress a general sentence up as proof of a collocation.
+- `Lest` is a municipality in Slovakia. `Exclamation (linguistics)` is a 404. `Degrees of comparison` discusses
+  Spanish and Estonian. Check what a page is about before quoting it.
+- Conjunction/Correlative lists and `English subordinators` are the usable sources for connectors; `Interjection`
+  for Alas-type items.
 
 ### Batch 375, the gate cannot see a filled-in blank
 
