@@ -1,0 +1,204 @@
+{
+ "batch": 344,
+ "file": "data/mock-test/gk/polity/set-20.json",
+ "questions": 25,
+ "verified_on": "2026-12-17",
+ "mode": "strict",
+ "method": "Sources and miscellany, strict pass over all 25 against the Influence of other constitutions table on the Constitution of India page. Three questions were not on any page: Q6 asked the source of emergency provisions while the Weimar row carries only the suspension of rights, which Q10 already asks, so Q6 now asks the Vice-President's office under the United States; Q23's doctrine of pleasure appears on no page, so it now asks the bicameral legislature under the United Kingdom; Q19 and Q20 counted sessions and sitting days, which no page gives, so they now ask the two dates the Constituent Assembly page does give.",
+ "index_note": "q is the 0-based index in the questions array",
+ "counts": {
+  "verbatim_quotes": 25,
+  "verified": 25
+ },
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "preamble to the constitution",
+   "status": "verbatim"
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "rule of law",
+   "status": "verbatim"
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "bill of rights (fundamental rights)",
+   "status": "verbatim"
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "parliamentary government",
+   "status": "verbatim"
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "concept of single citizenship",
+   "status": "verbatim"
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "fundamental duties under article 51-a",
+   "status": "verbatim"
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "post of the vice president and his functions",
+   "status": "verbatim"
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "nomination of members to the rajya sabha",
+   "status": "verbatim"
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "judicial review",
+   "status": "verbatim"
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "amendment procedure of the constitution",
+   "status": "verbatim"
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "suspension of fundamental rights during emergency",
+   "status": "verbatim"
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "the ideals of republic in the preamble",
+   "status": "verbatim"
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "quasi-federal government-a federal system with a strong central government",
+   "status": "verbatim"
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "directive principles of state policy",
+   "status": "verbatim"
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "The Constitution of India' (with 395 articles, 8 schedules, 22 parts) was signed and accepted by all.",
+   "status": "verbatim"
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "which are grouped into 25 parts",
+   "status": "verbatim"
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "with the words \"socialist\", \"secular\" and 'integrity' added in 1976 by the 42nd amendment",
+   "status": "verbatim"
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "held that there were certain features of the Constitution so integral to its functioning and existence that they could never be cut out of the constitution",
+   "status": "verbatim"
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "came into force after 2 years, 11 months, and 18 Days",
+   "status": "verbatim"
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "The Assembly approved the draft constitution on 26 November 1949.",
+   "status": "verbatim"
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "On 26 January 1950, the constitution took effect",
+   "status": "verbatim"
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "procedure established by law",
+   "status": "verbatim"
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "The constitution is considered [[Federalism|federal]] in nature, and [[Unitary state|unitary]] in spirit.",
+   "status": "verbatim"
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "bicameral legislature",
+   "status": "verbatim"
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "freedom of trade between states",
+   "status": "verbatim"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 6,
+   "was": "'The concept of Emergency Provisions ... is borrowed from which country?', keyed Germany (Weimar Constitution)",
+   "now": "'The post of the Vice-President and his functions is borrowed from which country?', keyed United States",
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "post of the vice president and his functions",
+   "why": "the Weimar row lists only the suspension of fundamental rights, which Q10 asks; the broader claim is not on the page"
+  },
+  {
+   "q": 19,
+   "was": "'The Constituent Assembly held how many sessions in total?', keyed Eleven",
+   "now": "'The Constituent Assembly approved the draft Constitution on -', keyed 26 November 1949",
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "The Assembly approved the draft constitution on 26 November 1949.",
+   "why": "no page counts the sessions"
+  },
+  {
+   "q": 20,
+   "was": "'The Constituent Assembly took how many days in total?', keyed 165 days",
+   "now": "'The Constitution of India came into force on -', keyed 26 January 1950",
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "On 26 January 1950, the constitution took effect",
+   "why": "no page gives 165 sitting days"
+  },
+  {
+   "q": 23,
+   "was": "'The Doctrine of Pleasure ... is borrowed from which country?', keyed Britain",
+   "now": "'The concept of a Bicameral Legislature is borrowed from which country?', keyed Britain",
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "bicameral legislature",
+   "why": "the doctrine of pleasure is on no page; the UK row lists the bicameral legislature"
+  }
+ ],
+ "deep_check": {
+  "date": "2026-12-17",
+  "tool": "audit/verify_quotes.py",
+  "summary": "All 25 ledger quotes verify verbatim against the live pages."
+ }
+}

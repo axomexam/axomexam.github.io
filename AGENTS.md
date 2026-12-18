@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 343 (batches 1 to 343) |
+| Audited with a ledger | 344 (batches 1 to 344) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 9 GK files, 225 questions |
-| Questions scanned | 13,241 |
+| Left | 8 GK files, 200 questions |
+| Questions scanned | 13,266 |
 | Wrong answers fixed | 688, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,345 |
-| Explanations improved | 11,098 |
+| Structural fixes (answer text did not match its option) | 3,349 |
+| Explanations improved | 11,123 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/polity/set-20.json` |
+| Next file, alphabetically | `data/mock-test/gk/polity/set-21.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,18 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 344, the influence table is longer than the exam list
+
+Every "borrowed from" question in set-20 sits on the Influence of other constitutions table on the Constitution
+of India page, and the rows carry more items than the standard lists: the UK row includes rule of law, single
+citizenship and the bicameral legislature; the US row includes the preamble and the Vice-President's office. The
+table is also narrower than the guides in places. It attributes emergency provisions to Weimar only as
+"suspension of fundamental rights during emergency", so Q6's broader claim had no source and now asks the
+Vice-President's office. "Doctrine of pleasure" is on no page at all. Two questions counted Constituent Assembly
+sessions and sitting days, which no page gives, so they now ask the adoption and commencement dates.
+
+Lesson: read the table row by row before trusting the standard answer; it both adds and withholds.
 
 ### Batch 343, judicial review came back with the 43rd, not the 44th
 

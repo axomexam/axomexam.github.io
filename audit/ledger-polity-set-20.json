@@ -1,0 +1,112 @@
+{
+ "batch": 344,
+ "file": "data/mock-test/gk/polity/set-20.json",
+ "subject": "Political Science - Constitution: Sources & Miscellany",
+ "questions": 25,
+ "checked_on": "2026-12-17",
+ "mode": "strict",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 0,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 4,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 0,
+  "duplicate_fact": 1,
+  "defects_total": 4,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 4,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 25,
+  "blind_reaudit": "5/5 PASS",
+  "note": "Sources and miscellany, strict pass over all 25 against the Influence of other constitutions table. Twenty-one held: preamble to the constitution under the United States, rule of law under the United Kingdom, bill of rights under the United States, parliamentary government, single citizenship, fundamental duties under the Soviet Union, nomination to the Rajya Sabha under Ireland, judicial review, amendment procedure under South Africa, suspension of rights under Weimar, the ideals of republic under France, the quasi-federal strong-centre model under Canada, directive principles and the President's election under Ireland, procedure established by law under Japan, the concurrent list and freedom of trade under Australia, 395 articles, 22 parts originally and 25 now, socialist and secular added in 1976, the Basic Structure doctrine, 2 years 11 months 18 days, and federal in nature but unitary in spirit. Four did not hold. Q6's emergency provisions are not attributed to Weimar on the page, only the suspension of rights, which Q10 asks, so Q6 now asks the Vice-President's office. Q23's doctrine of pleasure appears on no page and now asks the bicameral legislature. Q19 and Q20 counted sessions and sitting days, which no page gives, so they now ask the dates of adoption and commencement.",
+  "tooling": "no tooling change in this batch"
+ },
+ "defects": [
+  {
+   "q": 6,
+   "type": "unsourced_claim",
+   "detail": "emergency provisions broadly attributed to Weimar; the page lists only the suspension of rights (Q10)."
+  },
+  {
+   "q": 19,
+   "type": "unsourced_claim",
+   "detail": "eleven sessions is on no page; question now asks the adoption date."
+  },
+  {
+   "q": 20,
+   "type": "unsourced_claim",
+   "detail": "165 sitting days is on no page; question now asks the commencement date."
+  },
+  {
+   "q": 23,
+   "type": "unsourced_claim",
+   "detail": "doctrine of pleasure is on no page; question now asks the bicameral legislature."
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [
+   6,
+   19,
+   20,
+   23
+  ],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_reworded": [
+   6,
+   19,
+   20,
+   23
+  ],
+  "option_text": [
+   6,
+   19,
+   20
+  ]
+ },
+ "language": {
+  "q": []
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "A=6 B=7 C=6 D=6",
+  "after": "A=7 B=6 C=6 D=6"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 344,
+  "picked": [
+   3,
+   9,
+   12,
+   16,
+   21
+  ],
+  "result": "5/5 PASS"
+ },
+ "sources": {
+  "articles": 2,
+  "verbatim_quotes": 25
+ },
+ "artifacts": [
+  "audit/verified-polity-set-20.json",
+  "audit/ledger-polity-set-20.json",
+  "audit/report-batch-344.md"
+ ]
+}
