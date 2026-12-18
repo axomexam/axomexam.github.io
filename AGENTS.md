@@ -7074,19 +7074,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 349 (batches 1 to 349) |
+| Audited with a ledger | 350 (batches 1 to 350) |
 | Last push | PR #115, squash `4fe2665a15`, batches 303 to 309, Pages build success |
-| Left | 3 GK files, 75 questions |
-| Questions scanned | 13,391 |
+| Left | 2 GK files, 50 questions |
+| Questions scanned | 13,416 |
 | Wrong answers fixed | 690, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,367 |
-| Explanations improved | 11,248 |
+| Structural fixes (answer text did not match its option) | 3,368 |
+| Explanations improved | 11,273 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/gk/indian-history/set-7.json` |
+| Next file, alphabetically | `data/mock-test/gk/indian-history/set-8.json` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7120,6 +7120,15 @@ artifacts, and the real defects were these:
 All touched files re-passed the gate, crosscheck, no-removal and positions. Report:
 `audit/report-deep-check-322.md`. Backlog recorded there: 4,485 entries without quotes, 118
 paraphrased quotes.
+
+### Batch 350, an epithet the page does not carry
+
+Q14 keyed Aurangzeb as "Zinda Pir", a name the exam guides use but the Aurangzeb page never mentions. The page
+does state that the empire reached its greatest extent under him, so the stem now asks that. Set-7 had all 25
+keys at A for the second file running, so the same interleaved ABCD rebalance applied.
+
+Lesson: epithets are the least documented facts in this bank. If a nickname is not on the page, ask the
+superlative the page does state.
 
 ### Batch 349, every key on A and a run-length trap in the rebalance
 
