@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 406 ledgers (batch numbers 1 to 407, **383 was never used**) |
+| Audited with a ledger | 407 ledgers (batch numbers 1 to 408, **383 was never used**) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 76 files, 1,900 questions — `math/` in progress (advanced-math done; arithmetic sets 1-4 done); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
-| Questions scanned | 14,816 |
+| Left | 75 files, 1,875 questions — `math/` in progress (advanced-math and arithmetic done; statistics-and-data-interpretation next); GK, comp-fundamentals, ms-office, english grammar and english vocabulary are done |
+| Questions scanned | 14,841 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,465 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 printed its own answer in the stem) |
-| Explanations improved | 12,630 |
+| Explanations improved | 12,655 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/math/arithmetic/set-5.json` (batch 408) |
+| Next file, alphabetically | `data/mock-test/math/statistics-and-data-interpretation/set-1.json` (batch 409) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 408, arithmetic finished, and a crosscheck hit that is a false positive
+
+`math/arithmetic/set-5.json` (partnership, mixtures, mensuration, clocks, calendar), deep mode: **0 wrong keys, 0
+structural defects**, 25 explanations rewritten, **11 swaps**, **12 of 25 sourced**, blind read **25/25**. This closes
+`math/arithmetic` (sets 1-5).
+
+- **Weekday answers were checked with code, not memory.** Python's `datetime` and `calendar` confirm 15 Aug 1947 is a
+  Friday, 1 Jan 2002 a Tuesday, and `calendar(2003) == calendar(2014)` while 2009, 2008 and 2010 all differ. Any date or
+  weekday question gets this treatment from now on.
+- **Crosscheck C reported one hit and it is a false positive.** Q23 asks which year shares 2003's calendar; answering with
+  a *different* year is the point. Document the hit in the ledger with the verification rather than trying to silence it.
+- **`A15 B8 C2 D0`, run 7** - the mirror of batch 407 where B held 60%. Eleven moves.
 
 ### Batch 407, the answer was printed in the stem
 
