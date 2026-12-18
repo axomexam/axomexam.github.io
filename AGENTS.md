@@ -7391,6 +7391,25 @@ never stored in `.git/config`:
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
 
+### Dedup sweep (between batches 384 and 385), 23 groups, 28 items replaced
+
+The batch-384 finding was not one file's problem. A single whole-bank fact-key scan found **23 duplicate groups**
+in the english bank, every one of them involving at least one `vocabulary/` file.
+
+- Rule applied: **the audited copy stays, the other copy is replaced with a fresh item of the same type.** The old
+  answer index was kept, so no file's A/B/C/D spread moved.
+- 28 replacements in `vocabulary/set-{2,3,5,6,7,8,9,10}`: 5 synonyms, 8 antonyms, 11 idioms/phrasal verbs, 2 form
+  items, 2 spelling items. Fact keys were checked against the whole bank before writing: **0 collisions**.
+- After the pass the same scan reports **0 groups**. Register: `audit/duplicates-english.md`,
+  machine record: `audit/dedup-english.json`.
+- Guards used: same type, 4 options, no repeated option text, AS gloss on every option, ASCII digits, EN >= 105 and
+  AS >= 100 chars with the answer named in both, answer never in the stem.
+- The eight touched files still fail `audit_file --check`, but **only on their pre-existing items** - none of the
+  28 replacements is flagged. Batches 385-393 audit those files and should record the replacement as already done.
+- Comparative and superlative of the same adjective (*bad* -> worse / worst) are two facts, not duplicates. Left alone.
+- Still open: `grammar/set-4` Q6-Q19 is a vocabulary block inside a grammar file. The duplicates are gone, the
+  misplaced block is not.
+
 ### Batch 384, the duplicate scan's scope was the bug
 
 `english/vocabulary/set-1.json`, strict mode: 0 wrong keys, **9 duplicates**, 0 structural, 8 of 25 quoted, blind
