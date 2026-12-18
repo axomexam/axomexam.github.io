@@ -7097,19 +7097,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 392 (batches 1 to 392) |
+| Audited with a ledger | 393 (batches 1 to 393) |
 | Last push | PR #117, squash `b9791dc`, batches 331 to 352, Pages build success |
-| Left | 90 files, 2,250 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..9 done |
-| Questions scanned | 14,466 |
+| Left | 89 files, 2,225 questions — GK, comp-fundamentals, ms-office, english grammar and english vocabulary set-1..10 done |
+| Questions scanned | 14,491 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,448 |
-| Explanations improved | 12,284 |
+| Explanations improved | 12,307 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/english/vocabulary/set-10.json` (batch 393) |
+| Next file, alphabetically | `data/mock-test/english/vocabulary/set-11.json` (batch 394) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7413,6 +7413,19 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 393, the Assamese asked about a different animal
+
+`english/vocabulary/set-10.json`, deep mode: 0 wrong keys, 0 duplicates, **3 stem rewrites, 16 gloss fixes**, 9 of 25
+quoted, blind read **25/25**.
+
+- **Q14 asked for the group of `নেকুৰি` (cat) in Assamese** while the English asked about **wolves** and keyed `Pack`.
+  That is not a bad gloss, it is a different question, and no English-side check can see it.
+- **Blind answers are now recorded as words, not indices.** Two batches in a row produced a false 23/25 from my own
+  index transcription; the scorer now matches option text, so a slip can neither invent nor hide a wrong answer.
+- Gloss collisions again: `piece`/`peice`/`piese` all `টুকুৰা`, `lose`/`losing` both `হেৰুওৱা`.
+- Unsourced and left that way: `Lament` (article is about the literary genre), "wash dirty linen in public"
+  (only quotations), "in hot water" (no article).
 
 ### Batch 392, the key and a distractor read identically in Assamese
 
