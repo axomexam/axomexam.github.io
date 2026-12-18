@@ -1,0 +1,147 @@
+{
+ "batch": 444,
+ "file": "data/mock-test/reasoning/verbal-reasoning/set-1.json",
+ "subject": "Reasoning (Verbal reasoning, Set 1, analogies, odd one out, series, coding, blood relations)",
+ "questions": 25,
+ "checked_on": "2026-12-18",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 24,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 6,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 6,
+  "total_corrections": 29,
+  "explanation_rewrites": 21,
+  "language_fixes": 2,
+  "rebalanced": 11,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Q24 was keyed North. Renaming South as East is a quarter turn anticlockwise, which carries West to South, so the old key and its own explanation disagreed. The item now asks about North, whose answer West is not printed in the stem. Six rule A defects, five of them stems that listed their members and one that printed the word Father. 21 of 25 explanations failed."
+ },
+ "defects": [
+  {
+   "q": 24,
+   "type": "factual",
+   "detail": "wrong key, North instead of South, and the explanation contradicted it"
+  },
+  {
+   "q": 1,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 6,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 11,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members, missed by the checker because Bat is short"
+  },
+  {
+   "q": 21,
+   "type": "structural",
+   "detail": "rule A: the stem listed the members"
+  },
+  {
+   "q": 16,
+   "type": "structural",
+   "detail": "rule A: the stem listed the keyed pair"
+  },
+  {
+   "q": 4,
+   "type": "structural",
+   "detail": "rule A: the answer word Father was printed in the stem"
+  },
+  {
+   "q": "3,7",
+   "type": "language",
+   "detail": "bare letters carry no Assamese"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "21 of 25 explanations failed"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [
+   {
+    "q": 24,
+    "was": "North",
+    "now": "West",
+    "source": "https://en.wikipedia.org/wiki/Cardinal_direction"
+   }
+  ],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   1,
+   6,
+   11,
+   16,
+   21,
+   4
+  ],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   3,
+   7
+  ],
+  "rebalanced": 11
+ },
+ "language": {
+  "count": 2,
+  "wrong_glosses": [],
+  "note": "letters glossed as (আখৰ)"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "AAAAAAABBBBBBCCCCCCDDDDDD, run 7",
+  "after": "ACADACABCBDABCDCBCADBDADB, A7 B6 C6 D6, run 1"
+ },
+ "parity": "AS >= 0.5 x EN on all 25, every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 444,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "answers recorded as text"
+ },
+ "strict_extra": {
+  "the_compass_turn_was_applied_the_wrong_way": "South to East is a quarter turn anticlockwise. That same turn carries West to South and North to West. The old key said North, which is what a mirror about the north-west to south-east line would give, and the old explanation said anticlockwise, so the file contradicted itself",
+  "fixing_the_key_exposed_rule_a": "Once the key was South, the stem printed the answer, because South has to appear as the given. Asking about North instead keeps the same fact and puts the answer, West, outside the stem",
+  "a_three_letter_answer_slips_past_rule_a": "Q11 printed Bat in the stem, but the crosscheck only compares answers longer than three characters, so it was silent. Worth fixing by hand every time an odd-one-out stem lists its members",
+  "the_premise_of_q8_is_also_true": "15 August 2024 was a Thursday and 16 August was a Friday, so the item is right whether it is read as a conditional or as a real date",
+  "blocked_skeleton_again": "The file arrived as AAAAAAABBBBBBCCCCCCDDDDDD with a run of 7, the pattern seen in every non-verbal set, so the same generator produced this subject too",
+  "duplicates": "0 value duplicates across the whole bank at the time of the batch"
+ },
+ "sources": {
+  "articles": 16,
+  "verbatim_quotes": 25,
+  "no_wikipedia_article": 0
+ },
+ "artifacts": [
+  "audit/verified-verbal-reasoning-set-1.json",
+  "audit/ledger-verbal-reasoning-set-1.json",
+  "audit/report-batch-444.md"
+ ]
+}

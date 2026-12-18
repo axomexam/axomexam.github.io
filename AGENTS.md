@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 442 ledgers (batch numbers 1 to 443, **383 was never used**) |
+| Audited with a ledger | 443 ledgers (batch numbers 1 to 444, **383 was never used**) |
 | Last push | PR #118, squash `2a42a0f`, batches 353 to 430 (78 batches), Pages build success |
-| Left | 40 files, 1,000 questions — `reasoning/non-verbal-reasoning` **DONE (sets 1-10)**. Next: reasoning verbal (10 files), then science biology/chemistry/physics (30) |
-| Questions scanned | 15,716 |
+| Left | 39 files, 975 questions — `reasoning/verbal-reasoning` in progress (set-1 done, 9 left). Then science biology/chemistry/physics (30) |
+| Questions scanned | 15,741 |
 | Wrong answers fixed | 691, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,475 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,530 |
+| Explanations improved | 13,551 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-1.json` (batch 444) |
+| Next file, alphabetically | `data/mock-test/reasoning/verbal-reasoning/set-2.json` (batch 445) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7422,6 +7422,21 @@ never stored in `.git/config`:
 `safe-push.sh` takes the URL as a third argument, which is the clean way to push without writing the
 secret to disk. PR #116 squash merged as `6b889ae7c6b7` (tree identical to `18c233c`), Pages build
 completed successfully. 21 batches, 28 files, 525 questions, 11 wrong answers.
+
+### Batch 444, the compass turn was applied the wrong way
+
+`reasoning/verbal-reasoning/set-1.json`, first file of the subject, deep mode: **1 wrong key**, 6 rule A fixes,
+2 language fixes, 21 explanations rewritten, **11 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The compass turn was applied the wrong way.** Q24 keyed North for "if South becomes East, then West becomes". That turn
+  is a quarter anticlockwise, which carries West to **South**. The file's own explanation said anticlockwise and then drew
+  the opposite conclusion. North is what a *mirror* would give. Fixed, then rebuilt to ask about North, because with the key
+  at South the stem printed the answer.
+- **A three-letter answer slips past rule A.** The crosscheck only compares answers longer than three characters, so Q11's
+  `Bat` in the stem was silent. Check odd-one-out stems by hand.
+- **Six rule A defects**, five from stems listing their members and one where the word *Father* was unavoidable until the
+  stem was rebuilt around a named person with a stated gender.
+- **Same blocked skeleton** `AAAAAAABBBBBBCCCCCCDDDDDD` with run 7, so the same generator produced this subject too.
 
 ### Batch 443, the letter-symmetry sweep
 
