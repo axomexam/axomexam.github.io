@@ -7140,13 +7140,13 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 492 ledgers (batch numbers 1 to 493, **383 was never used**) |
+| Audited with a ledger | 493 ledgers (batch numbers 1 to 494, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **184 files, 18,437 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 7 (854), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 17,794 |
-| Wrong answers fixed | 852, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,723 (batch 493: clauses had 18 defects. 11 identification stems printed the clause they asked for (Q3, Q4, Q5, Q10, Q13, Q16, Q18, Q19, Q21, Q36 and the Q12 definition word), Q11 said 'in the above sentence', and Q39/Q40 used a dict-of-lists options schema. 4 second-true options: whether/that for Q22/Q24, when/where for Q25, declarative/compound for Q38. Batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
-| Explanations improved | 15,037 |
+| Left | **183 files, 18,396 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 6 (813), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,835 |
+| Wrong answers fixed | 859, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,740 (batch 494: punctuation had 24 defects. 15 "Choose the correctly punctuated sentence: 'raw'" stems quoted the full answer (rule A), so they became targeted instructions; Q39 was an exact duplicate of Q2 and was replaced with a day-capitalisation question; Q39/Q40 used a dict-of-lists options schema. 7 questions had a second correctly punctuated option: "Yes!", "Yours faithfully.", "Dr Bora", "The cat's sleeping.", "Well done.", "How strange that he left.", and the Oxford comma in Q38. Batch 493: clauses had 18 defects. 11 identification stems printed the clause they asked for (Q3, Q4, Q5, Q10, Q13, Q16, Q18, Q19, Q21, Q36 and the Q12 definition word), Q11 said 'in the above sentence', and Q39/Q40 used a dict-of-lists options schema. 4 second-true options: whether/that for Q22/Q24, when/where for Q25, declarative/compound for Q38. Batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
+| Explanations improved | 15,039 |
 
 ### Full-file scan rule (owner, 19 December 2026)
 
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/english/sentence-structure/punctuation.json` (batch 494, 41 questions), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/english/sentence-structure/types-of-sentences.json` (batch 495, 42 questions), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7488,6 +7488,26 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 494, 41 questions: the correct sentence cannot be quoted in the stem
+
+`data/content/english/sentence-structure/punctuation.json`, 41 questions: **24 defects** (15 rule-A
+stems, 1 duplicate, 2 schema, 7 second-true options), **164 options glossed**, blind **41/41**. Gate PASS
+41/0, crosscheck A0 C0 E0 F0, positions A10 B11 C10 D10 (run 1), no removal 41->41, coverage PASS,
+quotes **62/62**, deep check **14 OK / 27 ANSWER**.
+
+- **"Choose the correctly punctuated sentence: 'raw'" quotes the answer.** The raw sentence is the
+  answer minus its punctuation, so all 15 flagged. Replace with a targeted instruction ("Which sentence
+  uses a comma after the interjection?"), not with a shorter quote.
+- **A duplicate can hide in a different wording.** Q39 repeated Q2 word for word; it was replaced with a
+  day-capitalisation question ("We met on Monday."), a fact the file did not test.
+- **Punctuation options are English sentences.** Translating them would erase the punctuation contrast.
+  The AS gloss is the English sentence plus a neutral Assamese description of its marks ("প্ৰশ্নবোধক
+  চিন", "সমাপ্তি চিন", "কমা", "apostrophe", "hyphen", "প্ৰথম আখৰ সৰু"), never "শুদ্ধ"/"ভুল", so it does
+  not reveal the key.
+- **Several styles are also correct.** "Yes!", "Yours faithfully.", "Dr Bora", "The cat's sleeping.",
+  "Well done.", "How strange that he left." and the Oxford comma in "Delhi, Agra, and Jaipur" all made a
+  second option correct; each was changed to a clearly wrong form.
 
 ### Batch 493, 41 questions: identification stems print the clause
 
