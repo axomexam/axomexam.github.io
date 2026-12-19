@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 518 | 289 | 19768 | 882 | 5004 | 15405 | 1045 |
+| 519 | 290 | 19854 | 891 | 5090 | 15491 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -529,6 +529,7 @@ every change, question by question with the old text and the new text, is in
 | 517 | `simple-and-compound-interest.json` | 85 | 0 | 85 | 66 | 0 |
 | 518 | `simplification.json` | 50 | 0 | 0 | 0 | 0 |
 | 519 | `statistics.json` | 50 | 0 | 50 | 50 | 0 |
+| 520 | `surds-and-indices.json` | 86 | 9 | 86 | 86 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1693,6 +1694,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 513 — `pipes-and-cisterns.json`**
+
+_no note recorded_
+
+**Batch 520 — `surds-and-indices.json`**
 
 _no note recorded_
 
