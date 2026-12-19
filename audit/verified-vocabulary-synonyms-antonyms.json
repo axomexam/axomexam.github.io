@@ -1298,7 +1298,13 @@
       "was": "key spread A18 B32 C72 D90, run 15",
       "now": "interleaved A53 B53 C53 D53, run 1",
       "why": "answer-position balance"
+    },
+    {
+      "q": "all",
+      "was": "107 questions had two or more options with the same Assamese gloss; Q22 Desert and Q159 Light had context-wrong glosses",
+      "now": "each option has a distinct context-specific gloss; Q22 Desert মৰুভূমি, Q159 Light জ্বলোৱা",
+      "why": "rule 7 gloss collision; a shared gloss makes two options look identical"
     }
   ],
-  "note": "Synonyms and antonyms, 212 questions. Every question and all 848 options were read; all keys are correct. Q76's 'Tangle' repeated the stem word and was changed to 'Twist'. All 848 options translated (628 unique words). Positions rebalanced from A18 B32 C72 D90 to A53 B53 C53 D53. 99 keyed words have their own Wikipedia page; the rest use the Synonym/Opposite definition."
+  "note": "Synonyms and antonyms, 212 questions. Every question and all 848 options were read; all keys are correct. Q76's 'Tangle' repeated the stem word and was changed to 'Twist'. All 848 options translated (628 unique words); 107 questions had duplicate Assamese glosses and were given context-specific distinct glosses. Deep scan done in five chunks of 50 (last 12). Positions rebalanced from A18 B32 C72 D90 to A53 B53 C53 D53. 99 keyed words have their own Wikipedia page; the rest use the Synonym/Opposite definition."
 }

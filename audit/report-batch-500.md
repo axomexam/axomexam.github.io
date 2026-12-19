@@ -575,7 +575,7 @@ in English and Assamese) before the batch is reported as finished.
 ## Strict analysis — 212 questions, 848 options
 
 Every question and all 848 options were read. **No wrong key**: every keyed option is the correct
-synonym or antonym. The defects are language, one rule-A stem, explanations and positions.
+synonym or antonym. The defects are language, one rule-A stem, **107 gloss collisions**, two context-wrong glosses, explanations and positions.
 
 ### Rule A — Q76
 
@@ -585,8 +585,13 @@ rule A fired. Option B is now **Twist** (also a synonym of entangle); the answer
 
 ### Language — 848 options
 
-All 848 options had no Assamese gloss. **628 unique words** were translated; repeated words share one
-gloss. 17 AS explanations were tautologies (answer repeated in under 100 characters) and were lengthened.
+All 848 options had no Assamese gloss. **628 unique words** were translated. The first pass gave repeated
+words one gloss; a five-chunk re-scan found **107 questions where two or more options shared the same
+Assamese gloss** (e.g. Q28 Courageous/Brave/Daring all সাহসী; Q46 Steady/Stable/Fixed all স্থিৰ; Q81
+Wasteful/Prodigal/Spendthrift all অপব্যয়ী). Each was given a distinct, context-specific gloss; the
+duplicate-gloss detector is now **0**. Q22 Desert (মৰুভূমি) and Q159 Light (জ্বলোৱা) were also wrong for
+their context. 17 AS explanations were tautologies (answer repeated in under 100 characters) and were
+lengthened.
 
 ### Positions — rebalanced
 
@@ -601,6 +606,8 @@ odd-one-out set: three synonyms and one antonym, or three antonyms and one synon
 valid answers. 99 keyed words have their own Wikipedia page; the rest use the **Synonym** or **Opposite**
 definition. Final: **quotes 213/213 OK**, coverage PASS, deep check **111 OK / 1 QUOTE / 100 ANSWER**,
 blind **25/25** (seed 500).
+
+Deep scan was done in **five chunks of 50** (last 12), recorded in `audit/deep-scan-500.md`.
 
 **Final:** gate PASS 212/0, crosscheck A0 C0 E0 F0, positions A53 B53 C53 D53 (run 1), no removal
 212->212 (848 options), coverage PASS.
