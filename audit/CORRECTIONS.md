@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 529 | 300 | 20295 | 906 | 5482 | 15728 | 1045 |
+| 530 | 301 | 20355 | 906 | 5529 | 15772 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -540,6 +540,7 @@ every change, question by question with the old text and the new text, is in
 | 528 | `assertion-reason.json` | 50 | 0 | 50 | 3 | 0 |
 | 529 | `blood-relations.json` | 40 | 0 | 32 | 40 | 0 |
 | 530 | `cause-effect.json` | 50 | 0 | 9 | 24 | 0 |
+| 531 | `classification-odd-one-out.json` | 60 | 0 | 47 | 44 | 0 |
 
 ## What was wrong, batch by batch
 
