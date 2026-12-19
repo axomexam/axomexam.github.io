@@ -1,0 +1,25 @@
+{
+  "batch": 492,
+  "file": "data/content/english/parts-of-speech.json",
+  "date": "2026-12-19",
+  "mode": "deep check, full-file scan in 50-question chunks (50+50+50+50+11)",
+  "summary": {
+    "scanned": 211,
+    "wrong_key": 16,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 15,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 31,
+    "factual_wrong": 16,
+    "structural_fixes": 15,
+    "options_translated": 844,
+    "total_corrections": 31,
+    "explanation_rewrites": 7,
+    "rebalanced": 0,
+    "blind_reaudit": "50-question sample, seed 492",
+    "deep_check": "166 OK / 45 ANSWER (word-level options not on the cited page); rule quotes 242/242 OK",
+    "verified_rows": 211
+  }
+}

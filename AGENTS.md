@@ -7140,13 +7140,13 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 490 ledgers (batch numbers 1 to 491, **383 was never used**) |
+| Audited with a ledger | 491 ledgers (batch numbers 1 to 492, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **186 files, 18,689 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 9 (1,106), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 17,542 |
-| Wrong answers fixed | 832, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,694 (batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
-| Explanations improved | 15,026 |
+| Left | **185 files, 18,478 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 8 (895), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,753 |
+| Wrong answers fixed | 848, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,709 (batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
+| Explanations improved | 15,033 |
 
 ### Full-file scan rule (owner, 19 December 2026)
 
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/english/parts-of-speech.json` (batch 492, 211 questions), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/english/sentence-structure/clauses.json` (batch 493, 41 questions), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7488,6 +7488,30 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 492, 211 questions: identification stems print the answer
+
+`data/content/english/parts-of-speech.json`, 211 questions in five chunks (50+50+50+50+11): **31 defects**
+(15 rule-A stems + 16 second-true options), **473 options translated** (all 844 now glossed), **7 AS
+explanations lengthened**, blind sample **50/50**. Gate PASS 211/0, crosscheck A0 C0 E0 F0, positions
+A54 B52 C53 D52 (run 2), no removal 211->211, coverage PASS, quotes **242/242**, deep check **166 OK /
+45 ANSWER**.
+
+- **"Identify the X in '...'" prints X in the stem.** Q14, Q27, Q28, Q48, Q51, Q52, Q53, Q70, Q92, Q94,
+  Q100, Q157, Q164, Q166 all did this. Rewrite as "Which word is the adverb?" / "Which word is the
+  interjection?" so the target is not in the stem. Q107 printed its own options "(good/well)".
+- **A word-class question often has a second right option.** "speaking" is a gerund/noun; "their" is
+  standard with "everyone"; "None ... are" and "Neither ... are" are accepted; "It was me" is common;
+  "it" is used for ships; "older brother" is correct; "more clever" is correct; "Can I come in?" asks
+  permission; "a number ... was" is possible; "left before" is correct; "goes next week" is scheduled
+  future; "died from fever" is used; "under/at the table" and "beside/near two friends" are correct;
+  "any of the two" is possible.
+- **Word-level options need real glosses, not labels.** 473 of 844 were untranslated. Map each word to
+  its Assamese meaning (or "ভুল ৰূপ" for the deliberately wrong forms).
+- **The AS tautology test fires below 100 characters.** If the keyed option's Assamese gloss is a short
+  word ("ৰ", "ত", "বা"), an explanation under 100 chars that contains it is flagged. Lengthen with the
+  sentence meaning (Q116, Q117, Q118, Q129, Q141, Q143, Q160).
+- **Push threshold is crossed:** SINCE LAST PUSH **147 / 100**. Do not push until the owner says so.
 
 ### Batch 491, 61 questions: a tense blank needs a context that excludes the other tenses
 
