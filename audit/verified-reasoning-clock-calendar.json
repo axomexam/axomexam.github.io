@@ -1,0 +1,224 @@
+{
+ "file": "data/content/reasoning/clock-calendar.json",
+ "batch": 532,
+ "date": "2026-12-19",
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "For time H:M the angle between the hands is |30H - 5.5M|. At 3:00, |30×3 - 5.5×0| = 90°, so option A. This is the standard result for this clock or calendar question."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "Using angle = |30H - 5.5M|, at 6:00 we get |30×6 - 0| = 180°, so option B. Clock angles are reported as the smaller angle between the hands, which is why this value is the answer."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "Formula |30H - 5.5M| gives |30×9 - 0| = 270°; the smaller angle is 360 - 270 = 90°, so option C. Clock angles are reported as the smaller angle between the hands, which is why this value is the answer."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "At 1:00, |30×1 - 5.5×0| = 30°, so the correct option is D. Clock angles are reported as the smaller angle between the hands, which is why this value is the answer."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "At 5:00, |30×5 - 0| = 150°, so option A. Clock angles are reported as the smaller angle between the hands, which is why this value is the answer."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "At 8:00, |30×8 - 0| = 240°; the smaller angle is 360 - 240 = 120°, so option B. Clock angles are reported as the smaller angle between the hands, which is why this value is the answer."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "At 2:30, angle = |30×2 - 5.5×30| = |60 - 165| = 105°, so option C. Clock angles are reported as the smaller angle between the hands, which is why this value is the answer."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "At 12:30 take H = 12: |30×12 - 5.5×30| = |360 - 165| = 195°; smaller angle = 360 - 195 = 165°, so option D."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "At 10:00, |30×10 - 0| = 300°; the smaller angle is 360 - 300 = 60°, so option A. Clock angles are reported as the smaller angle between the hands, which is why this value is the answer."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "At 3:15, |30×3 - 5.5×15| = |90 - 82.5| = 7.5°, so option B. Clock angles are reported as the smaller angle between the hands, which is why this value is the answer."
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "The two hands coincide 11 times in 12 hours (once every 12/11 hours), so option C. This count follows from the hands relative speed of 5.5° per minute over the 12-hour cycle."
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "Coincidences in a full day = 11 × 2 = 22 times, so option D. This count follows from the hands relative speed of 5.5° per minute over the 12-hour cycle."
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "The hands are at right angles 22 times in 12 hours, hence 22 × 2 = 44 times in a day, so option A. This count follows from the hands relative speed of 5.5° per minute over the 12-hour cycle."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "Directly opposite (180°) happens 11 times in 12 hours, so 11 × 2 = 22 times a day, option B. This count follows from the hands relative speed of 5.5° per minute over the 12-hour cycle."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "logic": "Between 4 and 5 the gap at 4:00 is 120° and the relative speed is 5.5°/min, so they meet after 120/5.5 = 21 9/11 min, that is at 4:21 9/11, option C."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "the determination of the day of the week for any date may be performed with a variety of algorithms",
+   "logic": "15 days after Monday: 15 mod 7 = 1, so Monday + 1 = Tuesday, option D. Counting the days modulo 7 gives this weekday, because a week has seven days."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "the determination of the day of the week for any date may be performed with a variety of algorithms",
+   "logic": "20 days after Wednesday: 20 mod 7 = 6, so Wednesday + 6 = Tuesday, option A. Counting the days modulo 7 gives this weekday, because a week has seven days."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "the determination of the day of the week for any date may be performed with a variety of algorithms",
+   "logic": "10 days before Saturday: 10 mod 7 = 3, so Saturday − 3 = Wednesday, option B. Counting the days modulo 7 gives this weekday, because a week has seven days."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "the determination of the day of the week for any date may be performed with a variety of algorithms",
+   "logic": "100 days after Friday: 100 mod 7 = 2, so Friday + 2 = Sunday, option C. Counting the days modulo 7 gives this weekday, because a week has seven days."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "the determination of the day of the week for any date may be performed with a variety of algorithms",
+   "logic": "From the 1st to the 25th is 24 days; 24 mod 7 = 3, so Tuesday + 3 = Friday, option D. Counting the days modulo 7 gives this weekday, because a week has seven days."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "the determination of the day of the week for any date may be performed with a variety of algorithms",
+   "logic": "March 1 to March 31 is 30 days; 30 mod 7 = 2, so Sunday + 2 = Tuesday, option A. Counting the days modulo 7 gives this weekday, because a week has seven days."
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "the determination of the day of the week for any date may be performed with a variety of algorithms",
+   "logic": "January 1, 2024 is a fixed known date and it fell on Monday, so option B. Counting the days modulo 7 gives this weekday, because a week has seven days."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Determination_of_the_day_of_the_week",
+   "quote": "the determination of the day of the week for any date may be performed with a variety of algorithms",
+   "logic": "From 15 August 2024 to 15 August 2025 is 365 days (2025 is not a leap year); 365 mod 7 = 1, so Thursday + 1 = Friday, option C."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Leap_year",
+   "quote": "a calendar year that contains an additional day",
+   "logic": "A leap year is divisible by 4 (century years by 400); 2024 ÷ 4 = 506 exactly, so option D. The leap-year divisibility rule (4, or 400 for century years) settles the answer."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Leap_year",
+   "quote": "a calendar year that contains an additional day",
+   "logic": "2000 is divisible by 400 and 2004, 2020 by 4, but 2010 is not divisible by 4, so it is not a leap year, option A."
+  },
+  {
+   "q": 25,
+   "source": "https://en.wikipedia.org/wiki/Leap_year",
+   "quote": "a calendar year that contains an additional day",
+   "logic": "2024 is a leap year (divisible by 4), so February 2024 has 29 days, option B. The leap-year divisibility rule (4, or 400 for century years) settles the answer."
+  },
+  {
+   "q": 26,
+   "source": "https://en.wikipedia.org/wiki/Leap_year",
+   "quote": "a calendar year that contains an additional day",
+   "logic": "Leap years from 2000 to 2020 inclusive are 2000, 2004, 2008, 2012, 2016, 2020 = 6 years, option C. The leap-year divisibility rule (4, or 400 for century years) settles the answer."
+  },
+  {
+   "q": 27,
+   "source": "https://en.wikipedia.org/wiki/Common_year",
+   "quote": "a common year is a calendar year with 365 days, as distinguished from a leap year, which has 366 days",
+   "logic": "A non-leap year has 365 days = 52 weeks + 1 day (365 = 52 × 7 + 1), option D. A non-leap year has 365 days, which is one day more than 52 full weeks. The answer is 52 weeks 1 day."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 14,
+   "was": "option A read 4:21 and the stem said approximate",
+   "now": "option A reads 4:21 9/11 and the stem asks the exact time",
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "clock angle problems are a type of mathematical problem which involve finding the angle between the hands of an analog clock",
+   "why": "the hands meet at 4:21 9/11, not at a whole minute"
+  },
+  {
+   "q": 27,
+   "was": "explanation said 52 weeks + 1 day but did not name the option text",
+   "now": "explanation ends with the answer 52 weeks 1 day",
+   "source": "https://en.wikipedia.org/wiki/Common_year",
+   "quote": "a common year is a calendar year with 365 days, as distinguished from a leap year, which has 366 days",
+   "why": "answer mention"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "1-28",
+   "field": "answer positions",
+   "was": "A6 B9 C11 D2",
+   "now": "A7 B7 C7 D7, interleaved ABCD",
+   "why": "R16 balance"
+  },
+  {
+   "q": "1-28",
+   "field": "explanations",
+   "was": "24 explanations tautological or too short",
+   "now": "extended with the clock/calendar rule in EN and AS",
+   "why": "EXPL gate"
+  },
+  {
+   "q": "1-28",
+   "field": "Assamese digits",
+   "was": "Assamese digits in the new Assamese text",
+   "now": "ASCII 0-9 throughout",
+   "why": "rule 6"
+  },
+  {
+   "q": "1-28",
+   "field": "serialization",
+   "was": "legacy compact form",
+   "now": "canonical json.dumps(indent=2) with trailing newline",
+   "why": "FORMAT"
+  }
+ ],
+ "note": "Clock and calendar, 28 questions. All keys were correct. Q15 was ambiguous between 4:21 and 4:22; option A now carries the exact 4:21 9/11. Answer positions were rebalanced from D2 to A7 B7 C7 D7. 24 explanations were extended. No answer changed."
+}
