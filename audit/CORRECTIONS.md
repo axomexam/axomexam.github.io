@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 510 | 281 | 19349 | 881 | 4755 | 15175 | 1045 |
+| 511 | 282 | 19399 | 881 | 4805 | 15225 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -521,6 +521,7 @@ every change, question by question with the old text and the new text, is in
 | 509 | `mixture-and-alligation.json` | 42 | 0 | 2 | 2 | 0 |
 | 510 | `number-system.json` | 95 | 0 | 5 | 2 | 0 |
 | 511 | `partnership.json` | 42 | 0 | 2 | 2 | 0 |
+| 512 | `percentage.json` | 50 | 0 | 50 | 50 | 0 |
 
 ## What was wrong, batch by batch
 
