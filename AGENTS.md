@@ -7141,7 +7141,7 @@ items were written during batches 175 to 211 and still apply.
 |---|---|
 | Files in `data/content/gk/` | 221 |
 | Audited with a ledger | 526 ledgers (batch numbers 1 to 527, **383 was never used**) |
-| Last push | PR #122, squash `d8c5f4c98a`, batches 493 to 501 (9 batches), Pages build success |
+| Last push | PR #123, squash `346a4325f8`, batches 502 to 527 (26 batches), Pages build success |
 | Left | **150 files, 16,102 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 0,  `content/reasoning` 37 (1,344), `content/math` 0 (0), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
 | Questions scanned | 20,155 |
 | Wrong answers fixed | 906, as `python3 audit/progress.py` reports |
@@ -7513,7 +7513,7 @@ epithet** (Q55: Wikipedia attributes Gateway of Northeast to Guwahati, not Assam
 mismatch** (Q56: Muga is a type of silk, Assam a type of tea) and **1 over-claim** (Q48: Ganga flows
 through Uttar Pradesh, not mainly). Six gate failures (Q15, Q39, Q40-Q42, Q67) and AS parity fixes
 followed. All 73 pairs were solved independently, 85 source quotes were verified, gate PASS 73/0,
-crosscheck A0 C0 E0 F0, no removal 73->73, deep verification **73/73**.
+crosscheck A0 C0 E0 F0, no removal 73->73, deep verification **73/73**. Pushed as PR #123, squash `346a4325f8`, Pages build success.
 
 - **A correct key can still have a wrong explanation.** Q66 keyed Sock but argued Shoe; only reading the
   reasoning catches it.
