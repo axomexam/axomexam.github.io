@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 522 | 293 | 19995 | 904 | 5231 | 15556 | 1045 |
+| 523 | 294 | 20024 | 904 | 5260 | 15585 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -533,6 +533,7 @@ every change, question by question with the old text and the new text, is in
 | 521 | `time-and-work.json` | 42 | 0 | 42 | 2 | 0 |
 | 522 | `time-speed-and-distance.json` | 42 | 0 | 42 | 6 | 0 |
 | 523 | `trigonometry.json` | 57 | 13 | 57 | 57 | 0 |
+| 524 | `alpha-numeric-series.json` | 29 | 0 | 29 | 29 | 0 |
 
 ## What was wrong, batch by batch
 
