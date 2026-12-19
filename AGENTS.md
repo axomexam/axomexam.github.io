@@ -46,6 +46,40 @@ No batch is closed, and no report is written, without all of it:
 
 The cost is time. The batches that skipped this are the ones that shipped a wrong answer.
 
+### Full strict mode — zero wrong questions (owner rule, 19 December 2026)
+
+**Standing instruction from the owner: not one question may be wrong. Take more time if needed; speed
+is not a goal. This is a direct question-answer bank, not a mock test, so a loose "exam-style" stem is
+a defect, not a style choice.**
+
+The 485 lesson is the reason for the rule. The first pass on the 250-question acoustics file found one
+wrong key and 33 wording rows; a stricter second pass found **four wrong keys**. The first pass asked
+"does the keyed answer appear on the page?" The strict pass asked "is the keyed option the page's
+actual mechanism?" — and megaphone (impedance matching, not reflection), loudness (sone, not decibel),
+reverberation in concert halls (desirable, only excess harms speech) and the shehnai (double reed, not
+air column) all failed that question.
+
+Run this checklist on **every** question before the batch is closed:
+
+1. **Mechanism** — read the page's own explanation of *why* the thing happens; the key must name it.
+2. **Definition** — the unit or term must measure the quantity the stem names (decibel vs sone, sound
+   level vs loudness, speed vs velocity).
+3. **Qualifier** — all/solids/any/high/largest: check the page's scope and add the qualifier the page
+   uses (stretched string, iron, 20 °C, natural frequency, excessive reverberation).
+4. **Distractors** — judge the second-best option; if it is also true, the question is broken.
+5. **Figure** — exact number and its condition, from the page, with the quote (17.2 m, 5,120 m/s in
+   iron, 65-70 dB conversation, 40 ms fusion).
+6. **Duplicate** — the same fact already asked in this file? Make this one a different sourced fact.
+7. **Explanation** — states the mechanism in EN and AS, does not just repeat the answer.
+
+If any item cannot be settled with a quoted sentence, the question is **not done**. Search wider
+(`audit/wsearch.py`, the Assamese Wikipedia, the article that owns the fact), then reword the stem to
+the fact the page carries. Never keep a textbook figure that no page states (the 0.1 s "persistence of
+hearing" trio in batch 485).
+
+A batch closes only when every key has a mechanism quote, every distractor has been judged, the blind
+read is 100%, and no question can be shown wrong. "Gate PASS" alone is not enough.
+
 ### Deploy cadence (owner rule, 15 December 2026)
 
 Batches are finished and committed locally, and nothing goes to the remote per
