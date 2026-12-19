@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 511 | 282 | 19399 | 881 | 4805 | 15225 | 1045 |
+| 512 | 283 | 19441 | 882 | 4813 | 15233 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -522,6 +522,7 @@ every change, question by question with the old text and the new text, is in
 | 510 | `number-system.json` | 95 | 0 | 5 | 2 | 0 |
 | 511 | `partnership.json` | 42 | 0 | 2 | 2 | 0 |
 | 512 | `percentage.json` | 50 | 0 | 50 | 50 | 0 |
+| 513 | `pipes-and-cisterns.json` | 42 | 1 | 8 | 8 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1682,6 +1683,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 508 — `mensuration-3d.json`**
+
+_no note recorded_
+
+**Batch 513 — `pipes-and-cisterns.json`**
 
 _no note recorded_
 

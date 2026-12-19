@@ -1,0 +1,43 @@
+{
+  "batch": 513,
+  "file": "data/content/math/pipes-and-cisterns.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 42 questions",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 8,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 8,
+    "factual_wrong": 1,
+    "structural_fixes": 8,
+    "total_corrections": 8,
+    "explanation_rewrites": 8,
+    "already_correct": 34,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "42/42 (option-shuffle uniqueness 42/42, seed 513); independent recomputation 42/42",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 42/42 and independent recomputation 42/42",
+    "verified_rows": 42,
+    "gate": "PASS 42/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A11 B11 C10 D10 (run 1)",
+    "positions_after": "A11 B12 C10 D9 (run 2)",
+    "removal": "42->42",
+    "parity": "Q4, Q7, Q19, Q20, Q28, Q40, Q41, Q42 EN+AS; 42/42 bilingual pairs present",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {"q": 4, "field": "correct + explanation", "was": "key pointed to (d) 3 hours although 1/12 + 1/6 = 1/4 gives 4 hours", "now": "key points to (a) 4 hours and the explanation concludes 4 hours", "why": "wrong key: the keyed option was not the correct value"},
+    {"q": 7, "field": "question + option + correct + explanation", "was": "fill 6, leak 12 gave 12 hours, the leak time printed in the stem", "now": "leak is 18 hours and the answer is 9 hours", "why": "rule A: the answer was printed in the stem"},
+    {"q": 19, "field": "question + correct + explanation", "was": "A 6, B 12, C empty 8 gave 8 hours, the empty time printed in the stem", "now": "B is 24 hours and the answer is 12 hours", "why": "rule A: the answer was printed in the stem"},
+    {"q": 20, "field": "question + correct + explanation", "was": "A 15, B 30, C empty 20 gave 20 hours, the empty time printed in the stem", "now": "C is 12 hours and the answer is 60 hours", "why": "rule A: the answer was printed in the stem"},
+    {"q": 28, "field": "question + correct + explanation", "was": "A 8, B empty 12, half full gave 12 hours, the empty time printed in the stem", "now": "A is 12 and B is 16; half full takes 24 hours", "why": "rule A: the answer was printed in the stem"},
+    {"q": 40, "field": "question + correct + explanation", "was": "leak 12, fill 6 gave 12 hours, the leak time printed in the stem", "now": "fill is 4 hours and the answer is 6 hours", "why": "rule A: the answer was printed in the stem"},
+    {"q": 41, "field": "question + correct + explanation", "was": "leak 10, fill 5 gave 10 hours, the leak time printed in the stem", "now": "leak is 15 hours and the answer is 7.5 hours", "why": "rule A: the answer was printed in the stem"},
+    {"q": 42, "field": "question + correct + explanation", "was": "leak 8, fill 4 gave 8 hours, the leak time printed in the stem", "now": "leak is 12 hours and the answer is 6 hours", "why": "rule A: the answer was printed in the stem"}
+  ]
+}
