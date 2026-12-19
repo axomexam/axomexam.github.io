@@ -8,7 +8,12 @@
     "en": "An Assertion (A) and a Reason (R) are given. Decide whether both are true, whether R correctly explains A, and mark the correct code.",
     "as": "এটা দাবী (A) আৰু এটা কাৰণ (R) দিয়া আছে। দুয়োটা সত্য হয়নে, R য়ে A ক সঠিকভাৱে ব্যাখ্যা কৰেনে নিৰ্ণয় কৰক আৰু শুদ্ধ ক’ডটো চিনাক্ত কৰক।"
   },
-  "tags": ["reasoning", "assertion-reason", "যুক্তি", "দাবী-আৰু-কাৰণ"],
+  "tags": [
+    "reasoning",
+    "assertion-reason",
+    "যুক্তি",
+    "দাবী-আৰু-কাৰণ"
+  ],
   "pdf": null,
   "questions": [
     {
@@ -18,11 +23,31 @@
         "as": "দাবী (A): কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান এখন ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ।\nকাৰণ (R): কাজিৰঙা এক শিংগা গঁড়ৰ বাবে বিশ্ববিখ্যাত।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -37,11 +62,31 @@
         "as": "দাবী (A): তিব্বতত ব্ৰহ্মপুত্ৰক য়াৰ্লুং চাংপো নামেৰে জনা যায়।\nকাৰণ (R): অৰুণাচল প্ৰদেশত এই একে নদীকে ছিয়াং বুলি কোৱা হয়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -56,11 +101,31 @@
         "as": "দাবী (A): অসমত চাহ খেতি অতি সফল।\nকাৰণ (R): অসমৰ জলবায়ু উষ্ণ আৰু আৰ্দ্ৰ আৰু পৰ্যাপ্ত বৰষুণ হয়, যিটো চাহ খেতিৰ বাবে আদৰ্শ।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -75,11 +140,31 @@
         "as": "দাবী (A): শীত ঋতুত অসমত বৰষুণ অতি কম হয়।\nকাৰণ (R): শীতকালত এই অঞ্চলৰ ওপৰেৰে শুকান স্থলজ বতাহ বয় আৰু তাৰ ফলত প্ৰায় বৰষুণ নহয়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -94,11 +179,31 @@
         "as": "দাবী (A): সকলো বৰ্গক্ষেত্ৰই আয়তক্ষেত্ৰ।\nকাৰণ (R): আয়তক্ষেত্ৰ হৈছে চাৰিটা সমকোণ থকা এটা চতুৰ্ভুজ, আৰু প্ৰতিটো বৰ্গক্ষেত্ৰত চাৰিটা সমকোণ থাকে।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -113,11 +218,31 @@
         "as": "দাবী (A): বাংলাদেশত ব্ৰহ্মপুত্ৰক যমুনা বুলি কোৱা হয়।\nকাৰণ (R): বাংলাদেশত সোমোৱাৰ পিছত নদীখন কেইবাটাও শাখাত বিভক্ত হয়, আৰু তাত ইয়াৰ মূল ধাৰাটোক যমুনা নামেৰে জনা যায়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -132,11 +257,31 @@
         "as": "দাবী (A): মাজুলী পৃথিৱীৰ আটাইতকৈ ডাঙৰ নদীদ্বীপ।\nকাৰণ (R): মাজুলী ব্ৰহ্মপুত্ৰ নদীৰ মাজত অৱস্থিত।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -147,20 +292,40 @@
     {
       "type": "assertion_reason",
       "q": {
-        "en": "Assertion (A): The Rang Ghar is known as the Colosseum of the East.\nReason (R): It is an ancient amphitheatre built by the Ahom kings for watching royal sports.\nCodes:\n(a) Both A and R are true and R is the correct explanation of A.\n(b) Both A and R are true but R is NOT the correct explanation of A.\n(c) A is true but R is false.\n(d) A is false but R is true.\n(e) Both A and R are false.",
-        "as": "দাবী (A): ৰংঘৰক পূৱৰ কল'জিয়াম বুলি জনা যায়।\nকাৰণ (R): ই হৈছে আহোম ৰজাসকলে ৰাজকীয় খেল-ধেমালি চাবলৈ সজোৱা এটা পুৰণি ৰঙ্গশালা।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
+        "en": "Assertion (A): The Rang Ghar is a historic amphitheatre in Assam.\nReason (R): It is an ancient amphitheatre built by the Ahom kings for watching royal sports.\nCodes:\n(a) Both A and R are true and R is the correct explanation of A.\n(b) Both A and R are true but R is NOT the correct explanation of A.\n(c) A is true but R is false.\n(d) A is false but R is true.\n(e) Both A and R are false.",
+        "as": "দাবী (A): ৰংঘৰ অসমৰ এটা ঐতিহাসিক ৰঙ্গশালা।\nকাৰণ (R): ই হৈছে আহোম ৰজাসকলে ৰাজকীয় খেল-ধেমালি চাবলৈ সজোৱা এটা পুৰণি ৰঙ্গশালা।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
-        "en": "Option (a) is correct. The Rang Ghar is called the Colosseum of the East because it is an ancient amphitheatre built by the Ahom kings for watching royal sports. R correctly explains A.",
-        "as": "শুদ্ধ উত্তৰ (a)। ৰংঘৰ আহোম ৰজাসকলে ৰাজকীয় খেল-ধেমালি চাবলৈ নিৰ্মাণ কৰা প্ৰাচীন ৰঙ্গশালা; সেয়ে ইয়াক পূৱৰ কল'জিয়াম বুলি কোৱা হয়। R-এ A শুদ্ধভাৱে ব্যাখ্যা কৰে।"
+        "en": "Option (a) is correct. The Rang Ghar is a historic amphitheatre in Assam, built by the Ahom kings as a royal sports-pavilion for watching games. R correctly explains A.",
+        "as": "শুদ্ধ উত্তৰ (a)। ৰংঘৰ অসমৰ এটা ঐতিহাসিক ৰঙ্গশালা, যিটো আহোম ৰজাসকলে ৰাজকীয় খেল-ধেমালি চাবলৈ নিৰ্মাণ কৰিছিল। R-এ A শুদ্ধভাৱে ব্যাখ্যা কৰে।"
       }
     },
     {
@@ -170,11 +335,31 @@
         "as": "দাবী (A): মানস ৰাষ্ট্ৰীয় উদ্যান এখন ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ।\nকাৰণ (R): মানসত অনন্য জৈৱ বৈচিত্ৰ্য আছে আৰু ই এখন প্ৰজেক্ট টাইগাৰ আৰু প্ৰজেক্ট এলিফেণ্ট সংৰক্ষিত বনাঞ্চল।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -189,11 +374,31 @@
         "as": "দাবী (A): সূৰ্য পূব দিশত উদয় আৰু পশ্চিম দিশত অস্ত যোৱা দেখা যায়।\nকাৰণ (R): পৃথিৱীয়ে পশ্চিমৰ পৰা পূবলৈ ঘূৰে।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -208,11 +413,31 @@
         "as": "দাবী (A): প্ৰতিটো বৰ্গক্ষেত্ৰই এটা ৰম্বাছ।\nকাৰণ (R): ৰম্বাছ হৈছে এনে এটা চতুৰ্ভুজ যাৰ চাৰিওটা বাহু সমান, আৰু বৰ্গক্ষেত্ৰৰ চাৰিওটা বাহু সমান।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -227,11 +452,31 @@
         "as": "দাবী (A): হাড়ৰ ফাট ধৰা পেলাবলৈ এক্স-ৰে ব্যৱহাৰ কৰা হয়।\nকাৰণ (R): এক্স-ৰে কোমল কলাসমূহৰ মাজেৰে পাৰ হৈ যায় কিন্তু ঘন হাড়ই ইয়াক বেছিভাগে শোষণ কৰে, যিটোৱে ছবি গঠনত সহায় কৰে।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -246,11 +491,31 @@
         "as": "দাবী (A): শূন্যতাৰ মাজেৰে শব্দ যাব নোৱাৰে।\nকাৰণ (R): শব্দ যাবলৈ এটা বস্তুগত মাধ্যমৰ প্ৰয়োজন।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -265,11 +530,31 @@
         "as": "দাবী (A): লাচিত বৰফুকনক অসমৰ এজন মহান বীৰ হিচাপে স্মৰণ কৰা হয়।\nকাৰণ (R): তেওঁ আহোম সেনাবাহিনীৰ নেতৃত্ব দি 1671 চনত শৰাইঘাটৰ যুদ্ধত মোগলসকলক পৰাস্ত কৰিছিল।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -284,11 +569,31 @@
         "as": "দাবী (A): চুৱালকুছিক অসমৰ মেনচেষ্টাৰ বুলি কোৱা হয়।\nকাৰণ (R): চুৱালকুছি তাৰ পৰম্পৰাগত হস্ততাঁতৰ ৰেচম বয়নৰ বাবে বিখ্যাত।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -303,11 +608,31 @@
         "as": "দাবী (A): ধুমুহাৰ সময়ত আমি মেঘৰ গৰ্জন শুনাৰ আগতেই বজ্রপাত দেখা পাওঁ।\nকাৰণ (R): পোহৰ শব্দতকৈ বহুত বেছি দ্ৰুতিৰে যায়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -322,11 +647,31 @@
         "as": "দাবী (A): আমি আমাৰ চাৰিওফালে থকা বস্তুবোৰ দেখিবলৈ পাওঁ।\nকাৰণ (R): বস্তুবোৰৰ ওপৰত পৰা পোহৰ সেইবোৰৰ পৰা প্ৰতিফলিত হৈ আমাৰ চকুত প্ৰৱেশ কৰে।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -341,11 +686,31 @@
         "as": "দাবী (A): পানীত এডাল লোৰ গজাল ডুবে যায়।\nকাৰণ (R): লোৰ ঘনত্ব পানীৰ ঘনত্বতকৈ বেছি।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -360,11 +725,31 @@
         "as": "দাবী (A): হাইড্ৰজেন গেছৰে ভৰ্তি বেলুন বতাহত ওপৰলৈ উঠে।\nকাৰণ (R): হাইড্ৰজেন বতাহতকৈ পাতল।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -379,11 +764,31 @@
         "as": "দাবী (A): গৰমৰ দিনত ঘাম ওলোৱাই আমাৰ শৰীৰ ঠাণ্ডা ৰাখিবলৈ সহায় কৰে।\nকাৰণ (R): ছালৰ পৰা ঘাম বাষ্পীভৱন হোৱাৰ সময়ত শৰীৰৰ পৰা তাপ শোষণ হয়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -398,11 +803,31 @@
         "as": "দাবী (A): অসমত দক্ষিণ-পশ্চিম মৌচুমীৰ পৰা অতি প্ৰবল বৰষুণ হয়।\nকাৰণ (R): আৰ্দ্ৰতাপূৰ্ণ মৌচুমী বতাহ অসমৰ পাহাৰবোৰৰ ওপৰত উঠিবলৈ বাধ্য হয় আৰু প্ৰবল বৰষুণ ঘটায়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -417,11 +842,31 @@
         "as": "দাবী (A): লোৰ এটা ঠেকা টুকুৰা পানীত ডুব গ'লেও লোৰে নিৰ্মিত জাহাজ পানীত ভাহে।\nকাৰণ (R): জাহাজখন ফোঁপোলা হয়, সেয়ে জাহাজখনৰ গড় ঘনত্ব পানীৰ ঘনত্বতকৈ কম হয়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -436,11 +881,31 @@
         "as": "দাবী (A): 15 এটা অযুগ্ম সংখ্যা।\nকাৰণ (R): 15, 5 ৰে বিভাজ্য।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -455,11 +920,31 @@
         "as": "দাবী (A): 7 এটা মৌলিক সংখ্যা।\nকাৰণ (R): 7, 5 তকৈ ডাঙৰ।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -474,11 +959,31 @@
         "as": "দাবী (A): 9 এটা পূৰ্ণবৰ্গ সংখ্যা।\nকাৰণ (R): 9, 3 ৰে বিভাজ্য।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -493,11 +998,31 @@
         "as": "দাবী (A): সাধাৰণ বছৰত ফেব্ৰুৱাৰী মাহত 28 দিন থাকে।\nকাৰণ (R): অধিবৰ্ষত ফেব্ৰুৱাৰী মাহত 29 দিন থাকে।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -512,11 +1037,31 @@
         "as": "দাবী (A): প্ৰতিটো আয়তক্ষেত্ৰই এটা সামান্তৰিক।\nকাৰণ (R): প্ৰতিটো আয়তক্ষেত্ৰৰ চাৰিটা বাহু থাকে।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -531,11 +1076,31 @@
         "as": "দাবী (A): পৃথিৱীৰ কেৱল এটাহে প্ৰাকৃতিক উপগ্ৰহ আছে।\nকাৰণ (R): ৰাতি চন্দ্ৰক জিলিকি থকা দেখা যায়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -550,11 +1115,31 @@
         "as": "দাবী (A): সাগৰপৃষ্ঠত পানী 100 ডিগ্রী চেলছিয়াছত উতলে।\nকাৰণ (R): পানী হাইড্ৰজেন আৰু অক্সিজেনৰে গঠিত।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -565,20 +1150,40 @@
     {
       "type": "assertion_reason",
       "q": {
-        "en": "Assertion (A): Delhi is the capital of India.\nReason (R): Delhi is a union territory.\nCodes:\n(a) Both A and R are true and R is the correct explanation of A.\n(b) Both A and R are true but R is NOT the correct explanation of A.\n(c) A is true but R is false.\n(d) A is false but R is true.\n(e) Both A and R are false.",
-        "as": "দাবী (A): দিল্লী ভাৰতৰ ৰাজধানী।\nকাৰণ (R): দিল্লী এটা কেন্দ্ৰীয় শাসিত অঞ্চল।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
+        "en": "Assertion (A): New Delhi is the capital of India.\nReason (R): Delhi is a union territory.\nCodes:\n(a) Both A and R are true and R is the correct explanation of A.\n(b) Both A and R are true but R is NOT the correct explanation of A.\n(c) A is true but R is false.\n(d) A is false but R is true.\n(e) Both A and R are false.",
+        "as": "দাবী (A): নতুন দিল্লী ভাৰতৰ ৰাজধানী।\nকাৰণ (R): দিল্লী এটা কেন্দ্ৰীয় শাসিত অঞ্চল।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
-        "en": "Option (b) is correct. Delhi is the capital of India and is a union territory, so both are true. But being a union territory is not the reason it is the capital, so R is not the correct explanation.",
-        "as": "শুদ্ধ উত্তৰ (b)। দিল্লী ভাৰতৰ ৰাজধানী আৰু ই এখন কেন্দ্ৰীয় শাসিত অঞ্চল, গতিকে দুয়োটা সত্য। কিন্তু কেন্দ্ৰীয় শাসিত অঞ্চল হোৱাৰ বাবেই ৰাজধানী নহয়; সেয়ে R শুদ্ধ ব্যাখ্যা নহয়।"
+        "en": "Option (b) is correct. New Delhi is the capital of India and Delhi is a union territory, so both A and R are true. But being a union territory is not the reason New Delhi is the capital, so R is not the correct explanation.",
+        "as": "শুদ্ধ উত্তৰ (b)। নতুন দিল্লী ভাৰতৰ ৰাজধানী আৰু দিল্লী এখন কেন্দ্ৰীয় শাসিত অঞ্চল; সেয়ে দুয়োটা সত্য। কিন্তু কেন্দ্ৰীয় শাসিত অঞ্চল হোৱাটো ৰাজধানী হোৱাৰ কাৰণ নহয়; সেয়ে R শুদ্ধ ব্যাখ্যা নহয়।"
       }
     },
     {
@@ -588,11 +1193,31 @@
         "as": "দাবী (A): অসমে ভূটানৰ সৈতে আন্তঃৰাষ্ট্ৰীয় সীমান্ত ভাগ কৰে।\nকাৰণ (R): ভূটান এখন স্থলবেষ্টিত দেশ।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -607,11 +1232,31 @@
         "as": "দাবী (A): গুৱাহাটী অসমৰ আটাইতকৈ ডাঙৰ নগৰ।\nকাৰণ (R): গুৱাহাটী ব্ৰহ্মপুত্ৰ নদীৰ দক্ষিণ পাৰত অৱস্থিত।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -626,11 +1271,31 @@
         "as": "দাবী (A): পানীত চেনি সহজে গুলি যায়।\nকাৰণ (R): চেনি খাবলৈ মিঠা।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "B",
       "explanation": {
@@ -645,11 +1310,31 @@
         "as": "দাবী (A): ভাৰতত বছৰি হোৱা বৰষুণৰ বেছিভাগেই দক্ষিণ-পশ্চিম মৌচুমীৰ পৰা পোৱা যায়।\nকাৰণ (R): দক্ষিণ-পশ্চিম মৌচুমী বতাহ স্থলভাগৰ পৰা সাগৰলৈ বয়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "C",
       "explanation": {
@@ -664,11 +1349,31 @@
         "as": "দাবী (A): গুৱাহাটীক উত্তৰ-পূৱৰ দুৱাৰ বুলি জনা যায়।\nকাৰণ (R): গুৱাহাটী অসমৰ ৰাজধানী।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "C",
       "explanation": {
@@ -683,11 +1388,31 @@
         "as": "দাবী (A): গংগা নদী অসম ৰাজ্যৰ মাজেৰে নবয়।\nকাৰণ (R): বংগোপসাগৰত সোমোৱাৰ আগতে গংগা অসমৰ মাজেৰে বয়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "C",
       "explanation": {
@@ -698,20 +1423,40 @@
     {
       "type": "assertion_reason",
       "q": {
-        "en": "Assertion (A): Coal is found in the Dilli-Jeypore coalfield area of Assam.\nReason (R): Coal is a renewable source of energy.\nCodes:\n(a) Both A and R are true and R is the correct explanation of A.\n(b) Both A and R are true but R is NOT the correct explanation of A.\n(c) A is true but R is false.\n(d) A is false but R is true.\n(e) Both A and R are false.",
+        "en": "Assertion (A): The first coal mine in Assam was started near Ledo.\nReason (R): Coal is a renewable source of energy.\nCodes:\n(a) Both A and R are true and R is the correct explanation of A.\n(b) Both A and R are true but R is NOT the correct explanation of A.\n(c) A is true but R is false.\n(d) A is false but R is true.\n(e) Both A and R are false.",
         "as": "দাবী (A): অসমৰ ডিল্লী-জয়পুৰ কয়লাক্ষেত্ৰ অঞ্চলত কয়লা পোৱা যায়।\nকাৰণ (R): কয়লা শক্তিৰ এটা নবীকৰণযোগ্য উৎস।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "C",
       "explanation": {
-        "en": "Option (c) is correct. Coal is found in the Dilli-Jeypore coalfield of Assam, so A is true. But coal is a non-renewable source of energy, so R is false.",
-        "as": "শুদ্ধ উত্তৰ (c)। অসমৰ দিল্লী-জয়পুৰ কয়লাক্ষেত্ৰত কয়লা পোৱা যায়, সেয়ে A সত্য। কিন্তু কয়লা অ-নবীকৰণযোগ্য শক্তিৰ উৎস; সেয়ে R অসত্য।"
+        "en": "Option (c) is correct. The first coal mine in Assam was started near Ledo in 1882, so A is true. Coal is a non-renewable source of energy, so R is false.",
+        "as": "শুদ্ধ উত্তৰ (c)। অসমত 1882 চনত লেডোৰ ওচৰত প্ৰথমটো কয়লা খনি আৰম্ভ হৈছিল; সেয়ে A সত্য। কয়লা এক অনৱীকৰণযোগ্য শক্তি উৎস; সেয়ে R অসত্য।"
       }
     },
     {
@@ -721,11 +1466,31 @@
         "as": "দাবী (A): সোণালী ৰেচম মুগা অসমৰ এটা বিশেষত্ব।\nকাৰণ (R): মুগা ৰেচম তুঁত গছৰ ৰেচম পলুৰ পৰা পোৱা যায়।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "C",
       "explanation": {
@@ -740,11 +1505,31 @@
         "as": "দাবী (A): শুক্ৰগ্ৰহক পুৱা তৰা আৰু গধূলি তৰা বুলি জনা যায়।\nকাৰণ (R): শুক্ৰ সূৰ্যৰ আটাইতকৈ ওচৰৰ গ্ৰহ।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "C",
       "explanation": {
@@ -759,11 +1544,31 @@
         "as": "দাবী (A): মানুহৰ তেজৰ ৰং ৰঙা।\nকাৰণ (R): মানুহৰ তেজত ক্ল'ৰ'ফিল নামৰ সেউজীয়া ৰঞ্জক পদাৰ্থ থাকে।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "C",
       "explanation": {
@@ -778,11 +1583,31 @@
         "as": "দাবী (A): কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান অসমৰ বৰাক উপত্যকাত অৱস্থিত।\nকাৰণ (R): কাজিৰঙা ব্ৰহ্মপুত্ৰ নদীৰ পাৰত অৱস্থিত।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "D",
       "explanation": {
@@ -797,11 +1622,31 @@
         "as": "দাবী (A): পলাশীৰ যুদ্ধ 1764 চনত হৈছিল।\nকাৰণ (R): বক্সাৰৰ যুদ্ধ 1764 চনত হৈছিল।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "D",
       "explanation": {
@@ -816,11 +1661,31 @@
         "as": "দাবী (A): ডিব্ৰুগড় অসমৰ বৰাক উপত্যকাত অৱস্থিত।\nকাৰণ (R): ডিব্ৰুগড় উজনি অসমৰ এটা প্ৰধান নগৰ।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "D",
       "explanation": {
@@ -835,11 +1700,31 @@
         "as": "দাবী (A): তেজপুৰ বৰাক নদীৰ পাৰত অৱস্থিত।\nকাৰণ (R): তেজপুৰ ব্ৰহ্মপুত্ৰ নদীৰ উত্তৰ পাৰত অৱস্থিত।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "D",
       "explanation": {
@@ -854,11 +1739,31 @@
         "as": "দাবী (A): বিশ্বৰ উচ্চতম শৃংগ মাউণ্ট এভাৰেষ্ট অসমত অৱস্থিত।\nকাৰণ (R): মাউণ্ট এভাৰেষ্ট ছিক্কিম ৰাজ্যত অৱস্থিত।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "E",
       "explanation": {
@@ -873,11 +1778,31 @@
         "as": "দাবী (A): ডিহিং পাটকাই ৰাষ্ট্ৰীয় উদ্যান মেঘালয় ৰাজ্যত অৱস্থিত।\nকাৰণ (R): বগা-ডেউকীয়া কাঠহাঁহ মেঘালয়ৰ ৰাজ্যিক চৰাই।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "E",
       "explanation": {
@@ -892,11 +1817,31 @@
         "as": "দাবী (A): এক শিংগা গঁড় কেৱল মানস ৰাষ্ট্ৰীয় উদ্যানতহে পোৱা যায়।\nকাৰণ (R): মানস অসমৰ একমাত্ৰ ৰাষ্ট্ৰীয় উদ্যান।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "E",
       "explanation": {
@@ -911,11 +1856,31 @@
         "as": "দাবী (A): অসমৰ ৰাজ্যিক চৰাই হৈছে ৰাজ ধনেশ।\nকাৰণ (R): অসমৰ ৰাজ্যিক চৰাই হৈছে ময়ূৰ।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "E",
       "explanation": {
@@ -930,11 +1895,31 @@
         "as": "দাবী (A): চন্দ্ৰৰ নিজা পোহৰ নাই।\nকাৰণ (R): চন্দ্ৰ সূৰ্যৰ পোহৰ প্ৰতিফলিত কৰি জিলিকে।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {
@@ -949,11 +1934,31 @@
         "as": "দাবী (A): সাগৰৰ পানীত সাতুৰিবলৈ মুঠ পানীতকৈ সহজ।\nকাৰণ (R): সাগৰৰ পানীত লুণ থাকে, যিটোৱে ইয়াৰ ঘনত্ব বৃদ্ধি কৰে আৰু বেছি ওপৰলৈ ঠেলি দিয়া বল দিয়ে।\nক'ডসমূহ:\n(a) A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা।\n(b) A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়।\n(c) A সত্য কিন্তু R অসত্য।\n(d) A অসত্য কিন্তু R সত্য।\n(e) A আৰু R দুয়োটা অসত্য।"
       },
       "options": [
-        { "option": "A", "en": "Both A and R are true and R is the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা" },
-        { "option": "B", "en": "Both A and R are true but R is not the correct explanation of A", "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়" },
-        { "option": "C", "en": "A is true but R is false", "as": "A সত্য কিন্তু R অসত্য" },
-        { "option": "D", "en": "A is false but R is true", "as": "A অসত্য কিন্তু R সত্য" },
-        { "option": "E", "en": "Both A and R are false", "as": "A আৰু R দুয়োটা অসত্য" }
+        {
+          "option": "A",
+          "en": "Both A and R are true and R is the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য আৰু R, A ৰ শুদ্ধ ব্যাখ্যা"
+        },
+        {
+          "option": "B",
+          "en": "Both A and R are true but R is not the correct explanation of A",
+          "as": "A আৰু R দুয়োটা সত্য কিন্তু R, A ৰ শুদ্ধ ব্যাখ্যা নহয়"
+        },
+        {
+          "option": "C",
+          "en": "A is true but R is false",
+          "as": "A সত্য কিন্তু R অসত্য"
+        },
+        {
+          "option": "D",
+          "en": "A is false but R is true",
+          "as": "A অসত্য কিন্তু R সত্য"
+        },
+        {
+          "option": "E",
+          "en": "Both A and R are false",
+          "as": "A আৰু R দুয়োটা অসত্য"
+        }
       ],
       "a": "A",
       "explanation": {

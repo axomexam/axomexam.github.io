@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 526 | 297 | 20155 | 906 | 5391 | 15661 | 1045 |
+| 547 | 318 | 20915 | 919 | 5708 | 15999 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -537,6 +537,27 @@ every change, question by question with the old text and the new text, is in
 | 525 | `alphabet-series.json` | 37 | 0 | 37 | 37 | 0 |
 | 526 | `alphabet-test-word-formation.json` | 21 | 1 | 21 | 21 | 0 |
 | 527 | `analogy.json` | 73 | 1 | 73 | 18 | 0 |
+| 528 | `assertion-reason.json` | 50 | 0 | 50 | 3 | 0 |
+| 529 | `blood-relations.json` | 40 | 0 | 32 | 40 | 0 |
+| 530 | `cause-effect.json` | 50 | 0 | 9 | 24 | 0 |
+| 531 | `classification-odd-one-out.json` | 60 | 0 | 47 | 44 | 0 |
+| 532 | `clock-calendar.json` | 28 | 0 | 25 | 28 | 0 |
+| 533 | `coding-decoding.json` | 37 | 0 | 30 | 37 | 0 |
+| 534 | `completion-of-incomplete-pattern.json` | 25 | 0 | 16 | 16 | 0 |
+| 535 | `complex-puzzles.json` | 43 | 7 | 41 | 40 | 0 |
+| 536 | `counting-of-figures.json` | 25 | 0 | 6 | 25 | 0 |
+| 537 | `cube-and-dice.json` | 25 | 0 | 16 | 0 | 0 |
+| 538 | `data-sufficiency.json` | 42 | 1 | 0 | 1 | 0 |
+| 539 | `decision-making.json` | 50 | 1 | 0 | 1 | 0 |
+| 540 | `direction-distance.json` | 21 | 2 | 14 | 12 | 0 |
+| 541 | `drawing-inferences.json` | 50 | 0 | 0 | 0 | 0 |
+| 542 | `embedded-figures.json` | 25 | 0 | 3 | 0 | 0 |
+| 543 | `figure-matrix.json` | 25 | 0 | 0 | 0 | 0 |
+| 544 | `image-analogy.json` | 25 | 0 | 0 | 9 | 0 |
+| 545 | `image-classification.json` | 24 | 0 | 2 | 7 | 0 |
+| 546 | `image-series.json` | 25 | 0 | 0 | 2 | 0 |
+| 547 | `inequality.json` | 46 | 0 | 5 | 5 | 0 |
+| 548 | `input-output-machine.json` | 44 | 2 | 21 | 44 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1717,6 +1738,26 @@ _no note recorded_
 _no note recorded_
 
 **Batch 527 — `analogy.json`**
+
+_no note recorded_
+
+**Batch 535 — `complex-puzzles.json`**
+
+_no note recorded_
+
+**Batch 538 — `data-sufficiency.json`**
+
+_no note recorded_
+
+**Batch 539 — `decision-making.json`**
+
+_no note recorded_
+
+**Batch 540 — `direction-distance.json`**
+
+_no note recorded_
+
+**Batch 548 — `input-output-machine.json`**
 
 _no note recorded_
 

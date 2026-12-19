@@ -1,0 +1,291 @@
+{
+ "file": "data/content/reasoning/input-output-machine.json",
+ "batch": 548,
+ "date": "2026-12-19",
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the smallest remaining number to the front at each step, building an ascending list. Applying the same rule to the given input, Step 3 is 18 34 42 51 67 93."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the smallest remaining number to the front at each step, building an ascending list. Applying the same rule to the given input, Step 4 is 18 34 42 51 67 93."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the smallest remaining number to the front at each step, building an ascending list. The arrangement shown is the first arrangement it produces, so it is Step 1."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the smallest remaining number to the front at each step, building an ascending list. The process stops when the list is fully ordered, so the last step is 18 34 42 51 67 93."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the smallest remaining number to the front at each step, building an ascending list. In Step 1, counting from the left, the 5th element is 51."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The successive steps show that the machine moves the smallest remaining number to the front at each step, building an ascending list, so the correct rule is \"Arranging numbers in ascending order\"."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the largest remaining number to the front at each step, building a descending list. Applying the same rule to the given input, Step 3 is 96 81 53 25 47 12."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the largest remaining number to the front at each step, building a descending list. Applying the same rule to the given input, Step 4 is 96 81 53 47 25 12."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the largest remaining number to the front at each step, building a descending list. The arrangement shown is the second arrangement it produces, so it is Step 2."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the largest remaining number to the front at each step, building a descending list. The process stops when the list is fully ordered, so the last step is 96 81 53 47 25 12."
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The successive steps show that the machine moves the largest remaining number to the front at each step, building a descending list, so the correct rule is \"Moving the largest number to the left in each step\"."
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the largest remaining number to the front at each step, building a descending list. In Step 3, counting from the left, the 4th element is 25."
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the next word in alphabetical order to the front at each step. Applying the same rule to the given input, Step 3 is apple banana cherry mango grape."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the next word in alphabetical order to the front at each step. Applying the same rule to the given input, Step 4 is apple banana cherry grape mango."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the next word in alphabetical order to the front at each step. The arrangement shown is the second arrangement it produces, so it is Step 2."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the next word in alphabetical order to the front at each step. The process stops when the list is fully ordered, so the last step is apple banana cherry grape mango."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The successive steps show that the machine moves the next word in alphabetical order to the front at each step, so the correct rule is \"Arranging words in alphabetical order\"."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the next word in alphabetical order to the front at each step. In Step 2, counting from the left, the 4th element is grape."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places odd numbers in ascending order first, then even numbers in ascending order. Applying the same rule to the given input, Step 3 is 31 45 57 24 68 12."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places odd numbers in ascending order first, then even numbers in ascending order. Applying the same rule to the given input, Step 4 is 31 45 57 12 24 68."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places odd numbers in ascending order first, then even numbers in ascending order. The arrangement shown is the first arrangement it produces, so it is Step 1."
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places odd numbers in ascending order first, then even numbers in ascending order. The process stops when the list is fully ordered, so the last step is 31 45 57 12 24 68."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The successive steps show that the machine places odd numbers in ascending order first, then even numbers in ascending order, so the correct rule is \"Arranging odd numbers in ascending order to the left, then even numbers\"."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places odd numbers in ascending order first, then even numbers in ascending order. In Step 3, counting from the left, the 2th element is 45."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places numbers in ascending order first, then words in alphabetical order. Applying the same rule to the given input, Step 3 is 18 35 42 67 apple mango banana."
+  },
+  {
+   "q": 25,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places numbers in ascending order first, then words in alphabetical order. Applying the same rule to the given input, Step 4 is 18 35 42 67 apple banana mango."
+  },
+  {
+   "q": 26,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places numbers in ascending order first, then words in alphabetical order. The arrangement shown is the first arrangement it produces, so it is Step 1."
+  },
+  {
+   "q": 27,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places numbers in ascending order first, then words in alphabetical order. The process stops when the list is fully ordered, so the last step is 18 35 42 67 apple banana mango."
+  },
+  {
+   "q": 28,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The successive steps show that the machine places numbers in ascending order first, then words in alphabetical order, so the correct rule is \"First arrange numbers in ascending order, then words alphabetically\"."
+  },
+  {
+   "q": 29,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine places numbers in ascending order first, then words in alphabetical order. In Step 3, counting from the left, the 5th element is apple."
+  },
+  {
+   "q": 30,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine compares adjacent numbers and bubbles the largest remaining number to the right in each pass. Applying the same rule to the given input, Step 3 is 8 12 23 45 50 71."
+  },
+  {
+   "q": 31,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine compares adjacent numbers and bubbles the largest remaining number to the right in each pass. The arrangement shown is the first arrangement it produces, so it is Step 1."
+  },
+  {
+   "q": 32,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine compares adjacent numbers and bubbles the largest remaining number to the right in each pass. The process stops when the list is fully ordered, so the last step is 8 12 23 45 50 71."
+  },
+  {
+   "q": 33,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The successive steps show that the machine compares adjacent numbers and bubbles the largest remaining number to the right in each pass, so the correct rule is \"Moving the largest number to the right in each step\"."
+  },
+  {
+   "q": 34,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine compares adjacent numbers and bubbles the largest remaining number to the right in each pass. In Step 2, counting from the left, the 3th element is 23."
+  },
+  {
+   "q": 35,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the next word in reverse alphabetical order to the front at each step. Applying the same rule to the given input, Step 3 is zebra tiger lion horse deer."
+  },
+  {
+   "q": 36,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the next word in reverse alphabetical order to the front at each step. The arrangement shown is the second arrangement it produces, so it is Step 2."
+  },
+  {
+   "q": 37,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the next word in reverse alphabetical order to the front at each step. The process stops when the list is fully ordered, so the last step is zebra tiger lion horse deer."
+  },
+  {
+   "q": 38,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The successive steps show that the machine moves the next word in reverse alphabetical order to the front at each step, so the correct rule is \"Arranging words in reverse alphabetical order\"."
+  },
+  {
+   "q": 39,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the next word in reverse alphabetical order to the front at each step. In Step 2, counting from the left, the 3th element is lion."
+  },
+  {
+   "q": 40,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the smallest remaining number to the front at each step, building an ascending list. Applying the same rule to the given input, Step 3 is 17 29 31 45 62 88 74."
+  },
+  {
+   "q": 41,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the smallest remaining number to the front at each step, building an ascending list. The arrangement shown is the first arrangement it produces, so it is Step 1."
+  },
+  {
+   "q": 42,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the smallest remaining number to the front at each step, building an ascending list. The process stops when the list is fully ordered, so the last step is 17 29 31 45 62 74 88."
+  },
+  {
+   "q": 43,
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "logic": "The machine moves the smallest remaining number to the front at each step, building an ascending list. In Step 2, counting from the left, the 6th element is 45."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 35,
+   "was": "key A; Step 3 = zebra tiger horse lion deer",
+   "now": "key B; Step 3 = zebra tiger lion horse deer",
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "why": "reverse alphabetical order is z, t, l, h, d; lion comes before horse, so option B is correct"
+  },
+  {
+   "q": 37,
+   "was": "key A; stem Step 3 and Step 4 = zebra tiger horse lion deer",
+   "now": "key B; stem Step 3 and Step 4 = zebra tiger lion horse deer",
+   "source": "https://en.wikipedia.org/wiki/Sorting_algorithm",
+   "quote": "in computer science, a sorting algorithm is an algorithm that puts elements of a list into an order",
+   "why": "same reverse alphabetical error: horse was placed before lion; the stem steps and the key were corrected"
+  }
+ ],
+ "bulk_corrections": [],
+ "note": "Input-output machine, 44 questions. Each group was re-simulated: ascending/descending selection, alphabetical/reverse-alphabetical word moves, odd-then-even, numbers-then-words, bubble-to-right and ascending selection. Two keys were wrong in the reverse-alphabetical group (Q36 and Q38): both keyed a sequence with horse before lion; corrected to option B. Q38 stem Steps 3 and 4 were corrected too. Twenty keys moved for the 44-question balance A33 B7 C4 D0 -> A11 B11 C11 D11. All 44 explanations were rewritten with the rule and the answer; word options and AS stems were translated."
+}

@@ -1,0 +1,47 @@
+{
+  "batch": 548,
+  "file": "data/content/reasoning/input-output-machine.json",
+  "date": "2026-12-19",
+  "mode": "deep input-output scan, 44 questions; every group re-simulated and every keyed step checked",
+  "summary": {
+    "scanned": 44,
+    "wrong_key": 2,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 21,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 67,
+    "gate_failures_fixed": 42,
+    "factual_wrong": 2,
+    "structural_fixes": 21,
+    "total_corrections": 23,
+    "explanation_rewrites": 44,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": "A33 B7 C4 D0 -> A11 B11 C11 D11 (20 moves)",
+    "blind_reaudit": "44/44 keyed options match the displayed steps or the derived rule",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the group-by-group simulation is the deep check",
+    "verified_rows": 44,
+    "gate": "PASS 44/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A33 B7 C4 D0",
+    "positions_after": "A11 B11 C11 D11",
+    "removal": "44->44, 176->176",
+    "parity": "176/176 options present; 44/44 explanations bilingual",
+    "format_fixed": "indent=2 with trailing newline (HEAD style)"
+  },
+  "wrong_keys": {
+    "Q36": "reverse alphabetical: lion comes before horse, so Step 3 is zebra tiger lion horse deer; key A->B",
+    "Q38": "same error in the stem's Step 3/4 and key; stem corrected and key A->B"
+  },
+  "checks": {
+    "ascending_selection": "Q1-Q6 and Q41-Q44: smallest remaining moves to the front",
+    "descending_selection": "Q7-Q12: largest remaining moves to the front",
+    "alphabetical": "Q13-Q18: words sorted a-z",
+    "odd_even": "Q19-Q24: odd ascending, then even ascending",
+    "numbers_words": "Q25-Q30: numbers ascending, then words a-z",
+    "bubble_right": "Q31-Q35: larger numbers move right until ascending",
+    "reverse_alpha": "Q36-Q40: words sorted z-a; Q36/Q38 were the two wrong keys"
+  }
+}

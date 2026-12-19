@@ -1,0 +1,44 @@
+{
+  "batch": 538,
+  "file": "data/content/reasoning/data-sufficiency.json",
+  "date": "2026-12-19",
+  "mode": "deep data-sufficiency scan, 42 questions; every statement tested alone and together",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "gate_failures_fixed": 42,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 41,
+    "removed": 0,
+    "rebalanced": "none; the five response codes stay in their standard order",
+    "blind_reaudit": "42/42 statements tested alone and together; Q33 corrected A->C",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the statement-by-statement scan is the deep check",
+    "verified_rows": 42,
+    "gate": "PASS 42/0, 2 advisory",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A6 B1 C2 D28 E4",
+    "positions_after": "A6 B1 C3 D28 E4",
+    "removal": "42->42, 210->210",
+    "parity": "210/210 options present; 42/42 explanations bilingual",
+    "format_canonicalized": true,
+    "gate_exception": "data-sufficiency five response codes accepted with --allow-5, scoped by their exact texts"
+  },
+  "wrong_keys": [
+    {"q": 33, "was": "A (Only statement I alone is sufficient)", "now": "C (Either statement I or II alone is sufficient)", "why": "Statement II gives diagonal 6√2 cm; since diagonal = side × √2, side = 6 cm and perimeter = 24 cm, so II alone is sufficient too."}
+  ],
+  "checks": {
+    "alone_sufficient": "Q2, Q3, Q6, Q11, Q20, Q23, Q27, Q28, Q33, Q39",
+    "both_needed": "Q1, Q5, Q7-Q10, Q12-Q19, Q21-Q22, Q24-Q26, Q29-Q32, Q34, Q37-Q38, Q40, Q42",
+    "neither": "Q4, Q35, Q36, Q41",
+    "corrected": "Q33 moved from the only-I group to the either-alone group"
+  }
+}

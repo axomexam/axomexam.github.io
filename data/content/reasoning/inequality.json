@@ -26,8 +26,8 @@
       "options": [
         {
           "option": "A",
-          "en": "Q = R",
-          "as": "Q = R"
+          "en": "P > R",
+          "as": "P > R"
         },
         {
           "option": "B",
@@ -36,8 +36,8 @@
         },
         {
           "option": "C",
-          "en": "P > R",
-          "as": "P > R"
+          "en": "Q = R",
+          "as": "Q = R"
         },
         {
           "option": "D",
@@ -45,10 +45,10 @@
           "as": "P = S"
         }
       ],
-      "a": "C",
+      "a": "A",
       "explanation": {
-        "en": "Decode the symbols: '@' is '>', '#' is '<'. So P > Q > R < S. From P > Q and Q > R we get P > R, so option C holds. Q = R is false because Q > R; Q < S and P = S cannot be fixed since only R < S is known.",
-        "as": "চিহ্ন উদ্ধাৰ কৰিলে '@' অৰ্থ '>' আৰু '#' অৰ্থ '<'। সেয়ে P > Q > R < S। P > Q আৰু Q > R ৰ পৰা P > R পোৱা যায়, গতিকে C শুদ্ধ। Q > R হোৱাৰ বাবে Q = R অসত্য; কেৱল R < S জনা যায়, সেয়ে Q < S আৰু P = S নিশ্চিত নহয়।"
+        "en": "Decode the symbols: '@' is '>', '#' is '<'. So P > Q > R < S. From P > Q and Q > R we get P > R, so option A holds. Q = R is false because Q > R; Q < S and P = S cannot be fixed since only R < S is known.",
+        "as": "চিহ্ন উদ্ধাৰ কৰিলে '@' অৰ্থ '>' আৰু '#' অৰ্থ '<'। সেয়ে P > Q > R < S। P > Q আৰু Q > R ৰ পৰা P > R পোৱা যায়, গতিকে A শুদ্ধ। Q > R হোৱাৰ বাবে Q = R অসত্য; কেৱল R < S জনা যায়, সেয়ে Q < S আৰু P = S নিশ্চিত নহয়।"
       }
     },
     {
@@ -99,13 +99,13 @@
         },
         {
           "option": "B",
-          "en": "Y > W",
-          "as": "Y > W"
+          "en": "X < W",
+          "as": "X < W"
         },
         {
           "option": "C",
-          "en": "X < W",
-          "as": "X < W"
+          "en": "Y > W",
+          "as": "Y > W"
         },
         {
           "option": "D",
@@ -113,10 +113,10 @@
           "as": "X = W"
         }
       ],
-      "a": "C",
+      "a": "B",
       "explanation": {
-        "en": "Decode: '%' is '≤', '#' is '<', '&' is '='. So X ≤ Y < Z = W. Chaining gives X < W, hence C. Y > W is wrong since Y < Z = W; X = Y and X = W are impossible because X ≤ Y and X < W.",
-        "as": "'%' অৰ্থ '≤', '#' অৰ্থ '<', '&' অৰ্থ '='। সেয়ে X ≤ Y < Z = W। শৃংখলাবদ্ধ কৰি X < W পোৱা যায়, গতিকে C। Y < Z = W হোৱাৰ বাবে Y > W অসত্য; X ≤ Y আৰু X < W ৰ বাবে X = Y আৰু X = W অসম্ভৱ।"
+        "en": "Decode: '%' is '≤', '#' is '<', '&' is '='. So X ≤ Y < Z = W. Chaining gives X < W, hence B. Y > W is wrong since Y < Z = W; X = Y and X = W are impossible because X ≤ Y and X < W.",
+        "as": "'%' অৰ্থ '≤', '#' অৰ্থ '<', '&' অৰ্থ '='। সেয়ে X ≤ Y < Z = W। শৃংখলাবদ্ধ কৰি X < W পোৱা যায়, গতিকে B। Y < Z = W হোৱাৰ বাবে Y > W অসত্য; X ≤ Y আৰু X < W ৰ বাবে X = Y আৰু X = W অসম্ভৱ।"
       }
     },
     {
@@ -371,13 +371,13 @@
         },
         {
           "option": "B",
-          "en": "T > S",
-          "as": "T > S"
+          "en": "R > T",
+          "as": "R > T"
         },
         {
           "option": "C",
-          "en": "R > T",
-          "as": "R > T"
+          "en": "T > S",
+          "as": "T > S"
         },
         {
           "option": "D",
@@ -385,10 +385,10 @@
           "as": "R < U"
         }
       ],
-      "a": "C",
+      "a": "B",
       "explanation": {
-        "en": "Statements: R > S = T < U. Because R > S and S = T, we get R > T, so C holds. T > S is false (T = S), R = T is false, and R < U cannot be decided from R > S = T < U.",
-        "as": "উক্তি: R > S = T < U। R > S আৰু S = T ৰ পৰা R > T পোৱা যায়, গতিকে C শুদ্ধ। T = S হোৱাৰ বাবে T > S অসত্য, R = T অসত্য, আৰু R > S = T < U ৰ পৰা R < U নিৰ্ণয় কৰিব নোৱাৰি।"
+        "en": "Statements: R > S = T < U. Because R > S and S = T, we get R > T, so B holds. T > S is false (T = S), R = T is false, and R < U cannot be decided from R > S = T < U.",
+        "as": "উক্তি: R > S = T < U। R > S আৰু S = T ৰ পৰা R > T পোৱা যায়, গতিকে B শুদ্ধ। T = S হোৱাৰ বাবে T > S অসত্য, R = T অসত্য, আৰু R > S = T < U ৰ পৰা R < U নিৰ্ণয় কৰিব নোৱাৰি।"
       }
     },
     {
@@ -842,8 +842,8 @@
       "options": [
         {
           "option": "A",
-          "en": "Q = S",
-          "as": "Q = S"
+          "en": "P > R",
+          "as": "P > R"
         },
         {
           "option": "B",
@@ -852,8 +852,8 @@
         },
         {
           "option": "C",
-          "en": "P > R",
-          "as": "P > R"
+          "en": "Q = S",
+          "as": "Q = S"
         },
         {
           "option": "D",
@@ -861,10 +861,10 @@
           "as": "S > P"
         }
       ],
-      "a": "C",
+      "a": "A",
       "explanation": {
-        "en": "Statements: P ≥ Q > R = S. From P ≥ Q and Q > R we get P > R, so C. Q = S is false because Q > R = S; P = S and S > P are not supported.",
-        "as": "উক্তি: P ≥ Q > R = S। P ≥ Q আৰু Q > R ৰ পৰা P > R পোৱা যায়, গতিকে C। Q > R = S ৰ বাবে Q = S অসত্য; P = S আৰু S > P সমৰ্থিত নহয়।"
+        "en": "Statements: P ≥ Q > R = S. From P ≥ Q and Q > R we get P > R, so A. Q = S is false because Q > R = S; P = S and S > P are not supported.",
+        "as": "উক্তি: P ≥ Q > R = S। P ≥ Q আৰু Q > R ৰ পৰা P > R পোৱা যায়, গতিকে A। Q > R = S ৰ বাবে Q = S অসত্য; P = S আৰু S > P সমৰ্থিত নহয়।"
       }
     },
     {
@@ -1056,19 +1056,19 @@
         },
         {
           "option": "C",
-          "en": "P < S",
-          "as": "P < S"
+          "en": "Q > S",
+          "as": "Q > S"
         },
         {
           "option": "D",
-          "en": "Q > S",
-          "as": "Q > S"
+          "en": "P < S",
+          "as": "P < S"
         }
       ],
-      "a": "C",
+      "a": "D",
       "explanation": {
-        "en": "Statements: P < Q ≤ R = S < T. Chaining gives P < S, so C. Q = S is not certain since Q ≤ S; P = S is false, and Q > S is impossible because Q ≤ S.",
-        "as": "উক্তি: P < Q ≤ R = S < T। শৃংখলাবদ্ধ কৰি P < S পোৱা যায়, গতিকে C। Q ≤ S হোৱাৰ বাবে Q = S নিশ্চিত নহয়; P = S অসত্য, আৰু Q ≤ S হোৱাৰ বাবে Q > S অসম্ভৱ।"
+        "en": "Statements: P < Q ≤ R = S < T. Chaining gives P < S, so D. Q = S is not certain since Q ≤ S; P = S is false, and Q > S is impossible because Q ≤ S.",
+        "as": "উক্তি: P < Q ≤ R = S < T। শৃংখলাবদ্ধ কৰি P < S পোৱা যায়, গতিকে D। Q ≤ S হোৱাৰ বাবে Q = S নিশ্চিত নহয়; P = S অসত্য, আৰু Q ≤ S হোৱাৰ বাবে Q > S অসম্ভৱ।"
       }
     },
     {

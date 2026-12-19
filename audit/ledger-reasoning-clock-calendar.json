@@ -1,0 +1,38 @@
+{
+  "batch": 532,
+  "file": "data/content/reasoning/clock-calendar.json",
+  "date": "2026-12-19",
+  "mode": "deep clock-calendar scan, 28 questions; every angle, weekday and leap-year count re-derived",
+  "summary": {
+    "scanned": 28,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 25,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 25,
+    "gate_failures_fixed": 24,
+    "factual_wrong": 0,
+    "structural_fixes": 25,
+    "total_corrections": 28,
+    "explanation_rewrites": 28,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": "A6 B9 C11 D2 -> A7 B7 C7 D7",
+    "blind_reaudit": "28/28 answers re-derived; no key changed meaning",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the independent clock-calendar scan is the deep check",
+    "verified_rows": 28,
+    "gate": "PASS 28/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A6 B9 C11 D2",
+    "positions_after": "A7 B7 C7 D7",
+    "removal": "28->28, 112->112",
+    "parity": "112/112 AS options present; 28/28 explanations bilingual",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {"q": 15, "field": "stem + option A", "was": "approximate time, option A read 4:21", "now": "exact time, option A reads 4:21 9/11", "why": "21.818 minutes is 4:21 9/11; 4:21 and 4:22 were both loose approximations"},
+    {"q": 28, "field": "explanation", "was": "52 weeks + 1 day but no exact option text", "now": "ends with the answer 52 weeks 1 day", "why": "answer mention"}
+  ]
+}

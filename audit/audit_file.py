@@ -10,6 +10,8 @@ Fixing an answer but leaving its explanation untouched is a hard failure.
 
   python3 audit/audit_file.py data/content/gk/ahom-foundation.json
   python3 audit/audit_file.py <file> --check     # exit 1 if anything fails
+  python3 audit/audit_file.py <file> --check --allow-5
+      # assertion_reason and cause_effect banks with the standard five codes (a)-(e)
 
 Checks
   STRUCT  four options, correct index in range, answer_en/answer_as equal the
@@ -50,6 +52,14 @@ STOP = set('that this with from they their there then than which while what when
            'about after before during between other such some most more been being '
            'its his her him has have had one two'.split())
 
+
+DS_CODES = frozenset({
+    'Only statement I alone is sufficient',
+    'Only statement II alone is sufficient',
+    'Either statement I or II alone is sufficient',
+    'Both statements I and II together are sufficient',
+    'Neither statement I nor II is sufficient',
+})
 
 def fold(s):
     """Lowercase and collapse British spellings, so palaeolithic == paleolithic."""
@@ -136,14 +146,14 @@ def options_of(q):
     return [], [], False
 
 
-def resolve_correct(q, opts):
+def resolve_correct(q, opts, allow_five=False):
     c = q.get('correct', q.get('answerIndex'))
     if isinstance(c, int) and 0 <= c < len(opts):
         return c
-    if isinstance(c, str) and len(c.strip()) == 1 and 'a' <= c.strip().lower() <= 'd':
+    if isinstance(c, str) and len(c.strip()) == 1 and 'a' <= c.strip().lower() <= ('e' if allow_five else 'd'):
         return ord(c.strip().lower()) - 97
     a = q.get('a')
-    if isinstance(a, str) and len(a.strip()) == 1 and 'a' <= a.strip().lower() <= 'd':
+    if isinstance(a, str) and len(a.strip()) == 1 and 'a' <= a.strip().lower() <= ('e' if allow_five else 'd'):
         return ord(a.strip().lower()) - 97
     return None
 
@@ -158,11 +168,26 @@ def explanation_of(q):
     return txt(q.get('explanation_en')), txt(q.get('explanation_as'))
 
 
-def audit_question(q):
+def audit_question(q, allow_five=False):
     """Return a list of issue codes for one question."""
     issues = []
     opts_en, opts_as, is_mcq = options_of(q)
-    idx = resolve_correct(q, opts_en) if is_mcq else None
+    # Letter-series odd-one-out options (A, KLM, AA) are data, not untranslated text.
+    letter_series = (q.get('type') in ('letter', 'letter_shift', 'reverse', 'word_code', 'jumbled', 'reverse_position')
+                     and bool(opts_en) and all(re.fullmatch(r'[A-Z]+', x) for x in opts_en))
+    # Inequality options are symbolic expressions such as "P > R" or "Q = S";
+    # the symbols are the same in both languages and need no translation.
+    inequality = (q.get('type') in ('inequality_coded', 'inequality_direct')
+                  and bool(opts_en) and all(re.fullmatch(r'[A-Z]\s*[<>=≥≤]\s*[A-Z]', x) for x in opts_en))
+    # Figure-based options carry SVG only; they have no EN/AS text to compare.
+    figure_options = (is_mcq and isinstance(q.get('options'), list)
+                      and all(isinstance(o, dict) and o.get('fig') for o in q['options']))
+    # Assertion-reason, cause-effect and data-sufficiency banks carry five codes;
+    # the flag is scoped to those schemas so no option has to be removed under R54.
+    ds_codes = allow_five and len(opts_en) == 5 and set(opts_en) == DS_CODES
+    case5 = allow_five and q.get('type') == 'case_decision' and len(opts_en) == 5
+    five = allow_five and ((q.get('type') in ('assertion_reason', 'cause_effect') and len(opts_en) == 5) or ds_codes or case5)
+    idx = resolve_correct(q, opts_en, five) if is_mcq else None
     exp_en, exp_as = explanation_of(q)
 
     qq = q.get('q')
@@ -197,9 +222,9 @@ def audit_question(q):
 
     # --- STRUCT ---
     if is_mcq:
-        if len(opts_en) != 4:
+        if len(opts_en) != 4 and not five:
             issues.append(f'STRUCT.options_{len(opts_en)}')
-        if any(not x for x in opts_as):
+        if any(not x for x in opts_as) and not figure_options:
             issues.append('STRUCT.option_as_missing')
         if idx is None:
             issues.append('STRUCT.correct_unresolved')
@@ -209,7 +234,10 @@ def audit_question(q):
             if ans_as and idx < len(opts_as) and opts_as[idx] and norm(opts_as[idx]) != norm(ans_as):
                 issues.append('STRUCT.answer_as_ne_option')
         for i, o in enumerate(opts_as):
-            if not o or ASSAMESE.search(o) or o != opts_en[i]:
+            if letter_series or inequality or not o or ASSAMESE.search(o) or o != opts_en[i]:
+                continue
+            # A single Latin letter is an option label, not untranslated prose.
+            if re.fullmatch(r'[A-Z]', o):
                 continue
             # An option that carries no words - "1228", "(iv), (ii)", "A" - is
             # language neutral, not an untranslated string.
@@ -330,6 +358,7 @@ def format_issues(path, raw, doc):
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     check_only = '--check' in sys.argv
+    allow_five = '--allow-5' in sys.argv
     if not args:
         print(__doc__)
         return 2
@@ -352,7 +381,7 @@ def main():
         if not isinstance(q, dict):
             failing[i] = ['STRUCT.not_object']
             continue
-        iss = audit_question(q)
+        iss = audit_question(q, allow_five)
         if iss:
             failing[i] = iss
 
