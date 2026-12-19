@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 543 | 314 | 20776 | 917 | 5680 | 15941 | 1045 |
+| 544 | 315 | 20800 | 917 | 5682 | 15948 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -554,6 +554,7 @@ every change, question by question with the old text and the new text, is in
 | 542 | `embedded-figures.json` | 25 | 0 | 3 | 0 | 0 |
 | 543 | `figure-matrix.json` | 25 | 0 | 0 | 0 | 0 |
 | 544 | `image-analogy.json` | 25 | 0 | 0 | 9 | 0 |
+| 545 | `image-classification.json` | 24 | 0 | 2 | 7 | 0 |
 
 ## What was wrong, batch by batch
 
