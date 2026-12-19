@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 460 ledgers (batch numbers 1 to 461, **383 was never used**) |
+| Audited with a ledger | 461 ledgers (batch numbers 1 to 462, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 22 files, 550 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-8 done, 2 left), then chemistry (10), physics (10) |
-| Questions scanned | 16,166 |
+| Left | 21 files, 525 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-9 done, 1 left), then chemistry (10), physics (10) |
+| Questions scanned | 16,191 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,940 |
+| Explanations improved | 13,965 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-9.json` (batch 462) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-10.json` (batch 463) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,29 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 462, the Assamese said flowers where the answer was fruits
+
+`science/biology/set-9.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 over-claim, 1 precision, 1 Assamese content fix, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A translation drift the English gates cannot see.** Q12's English stem said seeds are enclosed
+  within **fruits**, but the Assamese said **ফুল** (flowers). The key and the English were right, so
+  no English check fired. Read the Assamese stem against the English one, not just the options.
+- **"Largest" was not the page word.** Flowering plant says angiosperms are **by far the most diverse
+  group of land plants**, not the largest group in the plant kingdom. Q13 now says most diverse.
+- **"Insectivorous" was not the page word.** Pitcher plant says **carnivorous plants**. Q24 now says
+  carnivorous and the Assamese changed from পতঙ্গভুক to মাংসভুক.
+- **Ovule to seed needed the Seed page.** Ovule says the integuments become the seed coat; Seed says
+  "after fertilization, the ovules develop into the seeds". Q6 uses Seed.
+- **Gymnosperm lead is template-heavy.** Pronunciation and etymology templates break the quote, so
+  Q11 uses the short description "Clade of non-flowering, naked-seeded vascular plants".
+- **Venation needed Primary vein.** Leaf uses "venation" but does not define it; Primary vein says
+  "The arrangement of veins, including the primary vein, varies among plants".
+- **Carrot storage needed Taproot.** Carrot describes the taproot but does not say it stores food;
+  Taproot says the carrot taproot is a storage organ.
+- **Assamese explanations again needed two passes.** 25 of 25 failed; the final lengths are EN
+  100-123 and AS 101-125, with AS >= 0.89 x EN.
 
 ### Batch 461, the page may not carry the label
 

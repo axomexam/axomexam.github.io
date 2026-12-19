@@ -1,0 +1,80 @@
+{
+ "batch": 462,
+ "file": "data/mock-test/science/biology/set-9.json",
+ "subject": "Science (Biology, Set 9, plant reproduction, morphology and hormones)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 1,
+  "precision": 1,
+  "duplicate_fact": 0,
+  "defects_total": 28,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 28,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong key and no structural defect. Q12 Assamese said seeds are enclosed within flowers; it now says fruits. Q13 said largest group; the page says by far the most diverse group of land plants. Q24 said insectivorous; the Pitcher plant page says carnivorous. All 25 explanations failed and were rewritten; many Assamese ones needed extra passes to reach 100 characters."
+ },
+ "defects": [
+  {"q": 12, "type": "language", "detail": "Assamese said seeds are enclosed within flowers; the English stem and the page say within a fruit"},
+  {"q": 13, "type": "over_claim", "detail": "largest group in the plant kingdom was stronger than the page, which says by far the most diverse group of land plants"},
+  {"q": 24, "type": "precision", "detail": "insectivorous was not the page word; the Pitcher plant page says carnivorous, so the stem now says carnivorous"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [13, 24],
+  "option_rewrites": [],
+  "language_option_rewrites": [],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 1,
+  "wrong_glosses": [],
+  "note": "Q12 Assamese stem corrected from ফুল (flower) to ফল (fruit); no bare Latin in any Assamese field"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A6 B6 C6 D7, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.89), every AS explanation >= 100 chars, digits ASCII, no bare Latin in Assamese fields",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 462,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(462), key hidden, answers recorded as option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "assamese_flower_fruit": "Q12 Assamese said ফুল (flower); the page and the English stem say the seeds are enclosed within a fruit, so it now says ফল",
+  "largest_vs_diverse": "the Flowering plant page says angiosperms are by far the most diverse group of land plants, not the largest group in the plant kingdom",
+  "insectivorous_vs_carnivorous": "the Pitcher plant page says carnivorous plants, not insectivorous",
+  "ovule_to_seed": "the Seed page says after fertilization, the ovules develop into the seeds",
+  "gymnosperm_short_description": "the Gymnosperm lead is cluttered with pronunciation and etymology templates, so Q11 uses the short description Clade of non-flowering, naked-seeded vascular plants",
+  "venation_source": "the Leaf page uses venation but does not define it; Primary vein says the arrangement of veins varies among plants and names reticulate venation",
+  "carrot_storage": "the Taproot page says in some plants, such as the carrot, the taproot is a storage organ",
+  "fruit_is_ovary": "the Ovary (botany) page says a fruit is the mature, ripened ovary of a flower",
+  "gynoecium": "the Gynoecium page calls it the female portion of the flower and says it consists of one or more pistils",
+  "anther_pollen": "the Stamen page says anthers carry pollen and the microsporangia form pollen sacs in the anther",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}
