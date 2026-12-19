@@ -7140,12 +7140,12 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 485 ledgers (batch numbers 1 to 486, **383 was never used**) |
+| Audited with a ledger | 486 ledgers (batch numbers 1 to 487, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **191 files, 19,010 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 14 (1,425), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 17,221 |
-| Wrong answers fixed | 734, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,655 (batch 486: analytical-chemistry Q0's "exact volume in a titration" had two true options, pipette and burette, so the stem was narrowed to "delivers the titrant and measures the volume run in"; Q64-66 and Q78's group reagents were not in the qualitative-analysis page, so the four slots were moved to the page's own six-group/common-reagent/HCl/DMG facts; Q32's "tongs are iron" had no page, so the slot asks what crucibles are made of (clay); Q39 "violet" became the page's "lilac"; Q60 "reddish brown" became the NaOH page's "yellow/brown"; Q157 visible 400-700 became the page's 380-750; Q158 UV 200-400 became 190-400; Q168's fingerprint region had no page, so the slot asks which radiation IR uses; Q186/Q188/Q192/Q199/Q201/Q204/Q208's gravimetric steps were moved to the page's own procedure; Q206 "scarlet" became "bright red"; Q228 "gross error" had no page, so the slot asks for an outlier; Q45's hydrogen pop had no page, so the slot asks metal + acid; eleven stems were reworded to clear crosscheck rule A after their answers were shortened to page wording; the second strict pass caught 18 answers that had stopped answering their own stem — Q30 process for apparatus, Q91 name for formula, Q103 noun for reason, Q116 definition for formula, Q138 term for definition, Q141 one factor for the dependencies, Q160 quantity for the name, Q172 technique for principle, Q191/Q203/Q214 circular, Q192 quantity for reason, Q198 property for advantage, Q207 product for method, Q221 category for cause, Q242 definition for example, Q249 ambiguous between bicarbonate and phosphate, Q34 why-rinse answered with the burette's job; and the full-file scan caught nine more — Q26 apparatus answered with a purpose, Q39 metal answered with a colour, Q46/Q51 sulphate also gives white with silver nitrate, Q70 gas question with method-phrase distractors, Q84 difference answered with one term, Q158 concern answered with a range, Q189 substance question with purpose-phrase distractors, Q223 error question with "an error caused by" distractors) |
+| Left | **190 files, 18,947 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 13 (1,362), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,284 |
+| Wrong answers fixed | 736, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,658 (batch 487: active-passive-voice Q23 had two true active forms, "Assam grows rice" and "People grow rice in Assam", so the distractors became past/continuous; Q30's "He is known by me" was also grammatical, so it became "He is knew by me"; Q44's stem ended with the meta note "(question)". All 252 English options also needed Assamese glosses, because an option whose `as` equals its `en` is flagged as untranslated) |
 | Explanations improved | 14,995 |
 
 ### Full-file scan rule (owner, 19 December 2026)
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/english/grammar/active-passive-voice.json` (batch 487), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/english/grammar/articles-and-determiners.json` (batch 488), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7488,6 +7488,28 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 487, 63 questions: an English grammar option keeps its English and gets an Assamese gloss
+
+`data/content/english/grammar/active-passive-voice.json`, 63 questions, two chunks (50 + 13), strict:
+**2 wrong keys**, **1 meta-stem**, **252 options translated**, blind **63/63**. Gate PASS 63/0, crosscheck
+A0 C0 E0 F0, positions A16 B16 C16 D15, no removal 63->63, coverage PASS, rule quotes **66/66**.
+
+- **An English grammar option is not "untranslated" when it is English on purpose.** The gate flags
+  `as == en`, so every option now carries an Assamese gloss while the English sentence stays intact:
+  "A letter is written by her — তাইৰ দ্বাৰা এখন চিঠি লিখা হয়". The English sentence is the thing the
+  learner chooses; the gloss is what makes the Assamese side readable.
+- **Two true active forms.** Q23 "Choose the active form of 'Rice is grown in Assam'" had B "Assam grows
+  rice" and C "People grow rice in Assam", both grammatical and both true. The distractors became past
+  and continuous forms so only the present-simple active remains.
+- **"He is known by me" is also grammatical.** Q30 keyed "He is known to me" as the only passive, but
+  "known by" is acceptable English; the second true option was replaced with "He is knew by me".
+- **Meta-stem.** Q44 ended with "(question)" after a statement. The stem now asks for the question form
+  directly, with no note.
+- **`deep_check` cannot judge a generated sentence.** It matches the keyed option against a Wikipedia
+  page; 14 words happen to appear on English passive voice, 49 are expected `ANSWER`. The rule behind
+  each question is verified with a quote instead (`verify_quotes` 66/66, `unverified_check` 0 open), and
+  every sentence was read and judged in the full-file grammar scan.
 
 ### Batch 486, 250 questions in one file: a second true option is a wrong key
 
