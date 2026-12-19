@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 482 ledgers (batch numbers 1 to 483, **383 was never used**) |
-| Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | **0 files, 0 questions — the whole bank is audited**: `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE, `science/physics` COMPLETE |
-| Questions scanned | 16,716 |
+| Audited with a ledger | 483 ledgers (batch numbers 1 to 484, **383 was never used**) |
+| Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
+| Left | **193 files, 19,510 questions outside the original 481-file scope**: `content/science` 23 (6,150 q), `content/english` 14 (1,425), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 16,721 |
 | Wrong answers fixed | 701, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,602 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; physics set-10's Q2 domestic-parallel, Q3 tin-lead, Q13 ammeter-zero and Q14 voltmeter-infinite claims were all missing from their pages and were moved to the pages' own wording; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,490 |
+| Structural fixes (answer text did not match its option) | 3,603 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; physics set-10's Q2 domestic-parallel, Q3 tin-lead, Q13 ammeter-zero and Q14 voltmeter-infinite claims were all missing from their pages and were moved to the pages' own wording; content/science human-body Q2's answer field "206 bones." did not equal its keyed option "206"; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 14,495 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | **none — all 28 files are audited** |
+| Next file, alphabetically | `data/content/science/acoustics.json` (batch 485) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,24 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 484, scope extension: the page's own ref markup can hide its sentence
+
+`data/content/science/human-body.json`, 5 questions, deep strict: **0 wrong keys**, **1 unsourced claim
+(source moved)**, **1 structural** (Q2 answer field), 1 Assamese fix, **5 of 5 explanations**, blind
+**5/5**. First file outside the original 481-file scope, which is complete; 193 files remain in
+`content/science`, `content/english`, `content/reasoning`, `content/math`, `exam-mock-sets` and
+`trending-topics`.
+
+- **Q0's claim is on `Human skin`** — "The skin is the largest organ in the human body, comprising
+  roughly 16% of body mass." — but that page has an unclosed `<ref>`, and `verify_quotes.plain()`
+  strips from it to the next `</ref>`, so the checker cannot see the sentence. The identical sentence
+  survives on `Artificial skin`, which is cited. Do not paraphrase a true claim to satisfy the checker;
+  find a page where it survives.
+- **Q2** `answer_en` "206 bones." -> "206": the answer field must equal the keyed option text.
+- **Q3** Assamese `WBC`/`RBC` -> `ডব্লিউ বি চি`/`আৰ বি চি`.
+- **Format**: the inherited file was compact, so `FORMAT.serialization_differs` failed before any
+  content edit. Canonical `json.dumps(indent=2)` fixed it; content unchanged.
 
 ### Batch 483, the last file: the page's claim, not the textbook's
 

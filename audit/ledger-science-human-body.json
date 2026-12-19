@@ -1,0 +1,58 @@
+{
+  "batch": 484,
+  "file": "data/content/science/human-body.json",
+  "subject": "General Science - Biology (Human Body)",
+  "mode": "deep check, always on, strict",
+  "date": "2026-12-19",
+  "summary": {
+    "scanned": 5,
+    "wrong_key": 0,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 2,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 2,
+    "explanation_rewrites": 5,
+    "rebalanced": 0,
+    "blind_reaudit": "5/5",
+    "format_canonicalized": true
+  },
+  "gate": "PASS 5/0",
+  "crosscheck": "A0 C0 E0 F0",
+  "positions": {
+    "before": {
+      "A": 0,
+      "B": 2,
+      "C": 2,
+      "D": 1
+    },
+    "after": {
+      "A": 0,
+      "B": 2,
+      "C": 2,
+      "D": 1
+    }
+  },
+  "removal": {
+    "questions_before": 5,
+    "questions_after": 5,
+    "options_before": 20,
+    "options_after": 20,
+    "verdict": "PASS"
+  },
+  "parity": {
+    "latin_in_assamese": 0,
+    "devanagari_letters": 0,
+    "verdict": "PASS"
+  },
+  "notes": [
+    "Q0: the claim is on Human skin, but that page has an unclosed ref that the checker's ref-strip swallows the sentence with; the identical statement survives on Artificial skin, which is cited.",
+    "Q2: answer field must equal the keyed option text; '206 bones.' -> '206'.",
+    "Q3: Assamese WBC/RBC transliterated to ডব্লিউ বি চি / আৰ বি চি.",
+    "Whole file rewritten in canonical indent=2 because FORMAT.serialization_differs was failing on the inherited compact layout; content unchanged."
+  ]
+}
