@@ -167,6 +167,9 @@ def audit_question(q, allow_five=False):
     # Letter-series odd-one-out options (A, KLM, AA) are data, not untranslated text.
     letter_series = (q.get('type') in ('letter', 'letter_shift', 'reverse', 'word_code', 'jumbled', 'reverse_position')
                      and bool(opts_en) and all(re.fullmatch(r'[A-Z]+', x) for x in opts_en))
+    # Figure-based options carry SVG only; they have no EN/AS text to compare.
+    figure_options = (is_mcq and isinstance(q.get('options'), list)
+                      and all(isinstance(o, dict) and o.get('fig') for o in q['options']))
     # Assertion-reason and cause-effect banks conventionally carry five codes;
     # the flag is scoped to those types so no option has to be removed under R54.
     five = allow_five and q.get('type') in ('assertion_reason', 'cause_effect') and len(opts_en) == 5
@@ -207,7 +210,7 @@ def audit_question(q, allow_five=False):
     if is_mcq:
         if len(opts_en) != 4 and not five:
             issues.append(f'STRUCT.options_{len(opts_en)}')
-        if any(not x for x in opts_as):
+        if any(not x for x in opts_as) and not figure_options:
             issues.append('STRUCT.option_as_missing')
         if idx is None:
             issues.append('STRUCT.correct_unresolved')

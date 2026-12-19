@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 532 | 303 | 20420 | 906 | 5584 | 15837 | 1045 |
+| 533 | 304 | 20445 | 906 | 5600 | 15853 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -543,6 +543,7 @@ every change, question by question with the old text and the new text, is in
 | 531 | `classification-odd-one-out.json` | 60 | 0 | 47 | 44 | 0 |
 | 532 | `clock-calendar.json` | 28 | 0 | 25 | 28 | 0 |
 | 533 | `coding-decoding.json` | 37 | 0 | 30 | 37 | 0 |
+| 534 | `completion-of-incomplete-pattern.json` | 25 | 0 | 16 | 16 | 0 |
 
 ## What was wrong, batch by batch
 
