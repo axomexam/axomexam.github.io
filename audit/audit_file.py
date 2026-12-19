@@ -11,7 +11,7 @@ Fixing an answer but leaving its explanation untouched is a hard failure.
   python3 audit/audit_file.py data/content/gk/ahom-foundation.json
   python3 audit/audit_file.py <file> --check     # exit 1 if anything fails
   python3 audit/audit_file.py <file> --check --allow-5
-      # assertion_reason banks with the standard five codes (a)-(e)
+      # assertion_reason and cause_effect banks with the standard five codes (a)-(e)
 
 Checks
   STRUCT  four options, correct index in range, answer_en/answer_as equal the
@@ -164,9 +164,9 @@ def audit_question(q, allow_five=False):
     """Return a list of issue codes for one question."""
     issues = []
     opts_en, opts_as, is_mcq = options_of(q)
-    # Assertion-reason banks conventionally carry five codes; the flag is
-    # scoped to that type so no option has to be removed under R54.
-    five = allow_five and q.get('type') == 'assertion_reason' and len(opts_en) == 5
+    # Assertion-reason and cause-effect banks conventionally carry five codes;
+    # the flag is scoped to those types so no option has to be removed under R54.
+    five = allow_five and q.get('type') in ('assertion_reason', 'cause_effect') and len(opts_en) == 5
     idx = resolve_correct(q, opts_en, five) if is_mcq else None
     exp_en, exp_as = explanation_of(q)
 
