@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 469 ledgers (batch numbers 1 to 470, **383 was never used**) |
+| Audited with a ledger | 470 ledgers (batch numbers 1 to 471, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 13 files, 325 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-7 done, 3 left), then `science/physics` (10) |
-| Questions scanned | 16,391 |
+| Left | 12 files, 300 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-8 done, 2 left), then `science/physics` (10) |
+| Questions scanned | 16,416 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,165 |
+| Explanations improved | 14,190 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/chemistry/set-8.json` (batch 471) |
+| Next file, alphabetically | `data/mock-test/science/chemistry/set-9.json` (batch 472) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,28 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 471, the page's spelling is sulfuric and sulfate, and alkaline, not basic
+
+`science/chemistry/set-8.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+6 precision wordings, 4 Assamese symbol fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Spelling follows the cited page.** The pages use sulfur and sulfate, so the options now read
+  Sulfuric acid, Oxides of sulfur and nitrogen, Magnesium sulfate. A British spelling that the cited
+  page does not carry is a precision defect even when the chemistry is right.
+- **Q11's option said Basic solution but the Turmeric page says alkaline.** The page's sentence is
+  "yellow under acid and red under alkaline conditions", so the option is now Alkaline solution.
+  The deep check's answer-on-page score caught this at 0.50.
+- **pH is bare Latin in three stems.** Q0, Q8 and Q16 now read পি এইচ (pH); Q21's NaOH now reads
+  এন এ অ' এইচ (NaOH).
+- **Q18 needs the Ammonia page, not Ammonia solution.** The Ammonia page carries both
+  "ammonium hydroxide" and "ammonia is considered to be a weak base"; the Ammonia solution page
+  has no weak-base sentence.
+- **Q20 is a nuance, not a defect.** The Tannic acid page says tea contains many tannins, not
+  exclusively tannic acid; tannic acid is still one of them, so the key stands and the explanation
+  says so.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 100-143 and
+  AS 101-145, with AS >= 0.80 x EN.
 
 ### Batch 470, sodium's valence sentence lives on Alkali metal, not Sodium
 
