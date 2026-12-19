@@ -7144,8 +7144,8 @@ items were written during batches 175 to 211 and still apply.
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
 | Left | **191 files, 19,010 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 14 (1,425), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
 | Questions scanned | 17,221 |
-| Wrong answers fixed | 725, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,646 (batch 486: analytical-chemistry Q0's "exact volume in a titration" had two true options, pipette and burette, so the stem was narrowed to "delivers the titrant and measures the volume run in"; Q64-66 and Q78's group reagents were not in the qualitative-analysis page, so the four slots were moved to the page's own six-group/common-reagent/HCl/DMG facts; Q32's "tongs are iron" had no page, so the slot asks what crucibles are made of (clay); Q39 "violet" became the page's "lilac"; Q60 "reddish brown" became the NaOH page's "yellow/brown"; Q157 visible 400-700 became the page's 380-750; Q158 UV 200-400 became 190-400; Q168's fingerprint region had no page, so the slot asks which radiation IR uses; Q186/Q188/Q192/Q199/Q201/Q204/Q208's gravimetric steps were moved to the page's own procedure; Q206 "scarlet" became "bright red"; Q228 "gross error" had no page, so the slot asks for an outlier; Q45's hydrogen pop had no page, so the slot asks metal + acid; eleven stems were reworded to clear crosscheck rule A after their answers were shortened to page wording; and the second strict pass caught 18 answers that had stopped answering their own stem — Q30 process for apparatus, Q91 name for formula, Q103 noun for reason, Q116 definition for formula, Q138 term for definition, Q141 one factor for the dependencies, Q160 quantity for the name, Q172 technique for principle, Q191/Q203/Q214 circular, Q192 quantity for reason, Q198 property for advantage, Q207 product for method, Q221 category for cause, Q242 definition for example, Q249 ambiguous between bicarbonate and phosphate, Q34 why-rinse answered with the burette's job) |
+| Wrong answers fixed | 734, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,655 (batch 486: analytical-chemistry Q0's "exact volume in a titration" had two true options, pipette and burette, so the stem was narrowed to "delivers the titrant and measures the volume run in"; Q64-66 and Q78's group reagents were not in the qualitative-analysis page, so the four slots were moved to the page's own six-group/common-reagent/HCl/DMG facts; Q32's "tongs are iron" had no page, so the slot asks what crucibles are made of (clay); Q39 "violet" became the page's "lilac"; Q60 "reddish brown" became the NaOH page's "yellow/brown"; Q157 visible 400-700 became the page's 380-750; Q158 UV 200-400 became 190-400; Q168's fingerprint region had no page, so the slot asks which radiation IR uses; Q186/Q188/Q192/Q199/Q201/Q204/Q208's gravimetric steps were moved to the page's own procedure; Q206 "scarlet" became "bright red"; Q228 "gross error" had no page, so the slot asks for an outlier; Q45's hydrogen pop had no page, so the slot asks metal + acid; eleven stems were reworded to clear crosscheck rule A after their answers were shortened to page wording; the second strict pass caught 18 answers that had stopped answering their own stem — Q30 process for apparatus, Q91 name for formula, Q103 noun for reason, Q116 definition for formula, Q138 term for definition, Q141 one factor for the dependencies, Q160 quantity for the name, Q172 technique for principle, Q191/Q203/Q214 circular, Q192 quantity for reason, Q198 property for advantage, Q207 product for method, Q221 category for cause, Q242 definition for example, Q249 ambiguous between bicarbonate and phosphate, Q34 why-rinse answered with the burette's job; and the full-file scan caught nine more — Q26 apparatus answered with a purpose, Q39 metal answered with a colour, Q46/Q51 sulphate also gives white with silver nitrate, Q70 gas question with method-phrase distractors, Q84 difference answered with one term, Q158 concern answered with a range, Q189 substance question with purpose-phrase distractors, Q223 error question with "an error caused by" distractors) |
 | Explanations improved | 14,995 |
 
 Every number in this table comes from `python3 audit/progress.py` or
@@ -7475,12 +7475,12 @@ the whole range as deleted. Fetch first, then reset, then confirm the diff is em
 
 ### Batch 486, 250 questions in one file: a second true option is a wrong key
 
-`data/content/science/analytical-chemistry.json`, 250 questions, strict, **two passes**: **20 wrong keys**
-(Q0 ambiguous, Q186 first step, plus 18 answers the lexical pass had stopped answering their own stem),
-**10 unsourced claims**, **2 wrong figures**, **34 structural**, **73 answer wordings aligned to the page**,
-**250 of 250 explanations**, full-file read **250/250** and blind sample **25/25**. Gate PASS 250/0,
-crosscheck A0 C0 E0 F0, positions **A63 B63 C62 D62** (longest run 1), deep check **250 OK**, quotes
-**250 OK**, 122 articles.
+`data/content/science/analytical-chemistry.json`, 250 questions, strict, **three passes**: **29 wrong keys**
+(Q0 ambiguous, Q186 first step, 18 answers the lexical pass had stopped answering their own stem, and nine
+more from the full-file scan), **11 unsourced claims**, **2 wrong figures**, **43 structural**, **68 answer
+wordings aligned to the page**, **250 of 250 explanations**, full-file read **250/250** and blind sample
+**25/25**. Gate PASS 250/0, crosscheck A0 C0 E0 F0, positions **A63 B63 C62 D62** (longest run 1), deep
+check **250 OK**, quotes **250 OK**, 122 articles.
 
 - **Q0 had two true options.** "Which apparatus measures an exact volume of liquid in a titration?" is true
   of both the pipette and the burette. The key was not wrong, the stem was: narrowed to "delivers the titrant
@@ -7509,6 +7509,13 @@ crosscheck A0 C0 E0 F0, positions **A63 B63 C62 D62** (longest run 1), deep chec
   error?" answered "A constant or systematic error"; Q221 "What causes systematic errors?" answered with
   the category "Systematic errors". Always re-read the stem against the new key after a lexical rewrite:
   the answer must be the *kind* of thing the stem asks for (name, formula, example, reason, cause).
+- **Scan the whole file, not a sample.** The owner had to ask twice. The full-file read found nine more:
+  Q26 asked "which apparatus" and answered with a purpose ("To evaporate excess solvents"), Q39 asked
+  "which metal" and answered "Lilac", Q46/Q51 had a second true option (sulphate gives white with silver
+  nitrate too), Q70 asked for a gas with three method-phrase distractors, Q84 asked for a "difference"
+  and answered with one term, Q158 asked what UV is "concerned with" and answered with a range, Q189
+  asked for a substance with three purpose-phrase distractors, Q223 asked for an error with three
+  "an error caused by..." distractors. Read all 250 in chunks and judge every option, not just the key.
 
 ### Batch 485, 250 questions in one file: deep_check is lexical, so match the page's words
 

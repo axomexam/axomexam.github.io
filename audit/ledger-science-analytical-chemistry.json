@@ -2,42 +2,36 @@
   "batch": 486,
   "file": "data/content/science/analytical-chemistry.json",
   "date": "2026-12-19",
-  "mode": "deep check, always on, strict, second pass",
+  "mode": "deep check, always on, strict, full-file scan",
   "summary": {
     "scanned": 250,
-    "wrong_key": 20,
-    "unsourced_claim": 10,
+    "wrong_key": 29,
+    "unsourced_claim": 11,
     "wrong_figure": 2,
-    "structural": 34,
+    "structural": 43,
     "duplicate_fact": 0,
     "over_claim": 3,
-    "defects_total": 34,
-    "factual_wrong": 20,
-    "structural_fixes": 34,
-    "lexical_alignments": 73,
-    "total_corrections": 120,
+    "defects_total": 43,
+    "factual_wrong": 29,
+    "structural_fixes": 43,
+    "lexical_alignments": 68,
+    "total_corrections": 109,
     "explanation_rewrites": 250,
-    "rebalanced": 0,
+    "rebalanced": 1,
     "blind_reaudit": "full-file read 250/250; sample blind 25/25 (seed 486)",
     "deep_check": "250/250 OK",
     "quotes": "250 OK",
     "verified_rows": 250,
-    "articles": 122,
-    "positions_after": {
-      "A": 63,
-      "B": 63,
-      "C": 62,
-      "D": 62
-    }
+    "articles": 123
   },
   "gate": "PASS 250/0",
   "crosscheck": "A0 C0 E0 F0",
   "positions": {
     "before": {
-      "B": 72,
-      "A": 61,
-      "C": 64,
-      "D": 53
+      "B": 68,
+      "A": 69,
+      "C": 61,
+      "D": 52
     },
     "after": {
       "A": 63,
@@ -49,20 +43,6 @@
   "removal": "PASS 250->250, 1000 options",
   "parity": "PASS 250 EN/AS",
   "corrected": [
-    {
-      "q": 0,
-      "was": {
-        "stem": "Which apparatus is used to measure an exact volume of liquid in a titration?",
-        "answer": "Burette"
-      },
-      "now": {
-        "stem": "Which apparatus delivers the titrant and measures the volume run in during a titration?",
-        "answer": "Burette"
-      },
-      "source": "https://en.wikipedia.org/wiki/Burette",
-      "quote": "a burette (also spelled buret) is a graduated glass tube with a tap at one end, for delivering known volumes of a liquid, especially in titrations.",
-      "why": "wording/qualifier aligned to the source"
-    },
     {
       "q": 30,
       "was": {
@@ -76,20 +56,6 @@
       "source": "https://en.wikipedia.org/wiki/Distillation",
       "quote": "distillation provides a convenient and time-tested solution to separate a diversity of chemicals",
       "why": "process, not apparatus"
-    },
-    {
-      "q": 32,
-      "was": {
-        "stem": "What material are crucible tongs made of?",
-        "answer": "Iron (metal)"
-      },
-      "now": {
-        "stem": "What are crucibles traditionally made of?",
-        "answer": "Clay"
-      },
-      "source": "https://en.wikipedia.org/wiki/Crucible",
-      "quote": "crucibles have historically tended to be made out of clay",
-      "why": "wording/qualifier aligned to the source"
     },
     {
       "q": 34,
@@ -106,60 +72,46 @@
       "why": "why-rinse answered with the burette's job"
     },
     {
-      "q": 45,
+      "q": 39,
       "was": {
-        "stem": "Which gas burns with a popping sound?",
-        "answer": "Hydrogen"
+        "stem": "Which metal gives a violet flame in the flame test?",
+        "answer": "Lilac"
       },
       "now": {
-        "stem": "Which gas is produced when a metal reacts with an acid?",
-        "answer": "Hydrogen"
+        "stem": "What colour does potassium give in the flame test?",
+        "answer": "Lilac"
       },
-      "source": "https://en.wikipedia.org/wiki/Hydrogen",
-      "quote": "hydrogen gas was first produced artificially in the 17th nbsp century by the reaction of acids with metals.",
-      "why": "wording/qualifier aligned to the source"
+      "source": "https://en.wikipedia.org/wiki/Flame_test",
+      "quote": "k potassium lilac",
+      "why": "metal answered with a colour"
     },
     {
-      "q": 64,
+      "q": 46,
       "was": {
-        "stem": "Which reagent is the group reagent for Group II cations?",
-        "answer": "Hydrogen sulphide in acidic medium"
+        "stem": "Which ion gives a white precipitate with silver nitrate?",
+        "answer": "Chloride ion"
       },
       "now": {
-        "stem": "How are cations classified in qualitative analysis?",
-        "answer": "Into six groups"
+        "stem": "Which halide ion gives a white precipitate with silver nitrate?",
+        "answer": "Chloride ion"
       },
-      "source": "https://en.wikipedia.org/wiki/Qualitative_inorganic_analysis",
-      "quote": "the solution is then treated with various reagents to test for reactions characteristic of certain ions, which may cause color change, precipitation and other visible changes.",
-      "why": "wording/qualifier aligned to the source"
+      "source": "https://en.wikipedia.org/wiki/Silver_nitrate",
+      "quote": "these include the dark brown oxide, yellow iodide, pale yellow bromide, and white chloride.",
+      "why": "sulphate also gives white Ag2SO4"
     },
     {
-      "q": 65,
+      "q": 51,
       "was": {
-        "stem": "Which reagent is the group reagent for Group III cations?",
-        "answer": "Hydrogen sulphide in alkaline medium"
+        "stem": "Which reagent is used to test for sulphate ions?",
+        "answer": "Barium chloride solution"
       },
       "now": {
-        "stem": "What does each cation group have in qualitative analysis?",
-        "answer": "A common reagent"
+        "stem": "Which reagent is the standard test for sulphate ions?",
+        "answer": "Barium chloride solution"
       },
-      "source": "https://en.wikipedia.org/wiki/Qualitative_inorganic_analysis",
-      "quote": "the solution is then treated with various reagents to test for reactions characteristic of certain ions, which may cause color change, precipitation and other visible changes.",
-      "why": "wording/qualifier aligned to the source"
-    },
-    {
-      "q": 66,
-      "was": {
-        "stem": "Which reagent is the group reagent for Group IV cations?",
-        "answer": "Ammonium sulphide"
-      },
-      "now": {
-        "stem": "Which reagent precipitates the first group of cations?",
-        "answer": "Dilute hydrochloric acid"
-      },
-      "source": "https://en.wikipedia.org/wiki/Qualitative_inorganic_analysis",
-      "quote": "therefore, hcl in concentrations which completely precipitate hg su b 2 p 2+ and ag + may not be sufficient to do the same to pb 2+ .",
-      "why": "wording/qualifier aligned to the source"
+      "source": "https://en.wikipedia.org/wiki/Barium_chloride",
+      "quote": "its solutions react with sulfate ion to produce a thick white solid precipitate of barium sulfate.",
+      "why": "AgNO3 also gives white with sulphate"
     },
     {
       "q": 70,
@@ -173,7 +125,7 @@
       },
       "source": "https://en.wikipedia.org/wiki/Hydrogen_sulfide",
       "quote": "Lead(II) acetate paper is used to detect hydrogen sulfide because it readily converts to lead(II) sulfide, which is black.",
-      "why": "wording/qualifier aligned to the source"
+      "why": "gas options were method phrases"
     },
     {
       "q": 71,
@@ -190,18 +142,18 @@
       "why": "wording/qualifier aligned to the source"
     },
     {
-      "q": 78,
+      "q": 84,
       "was": {
-        "stem": "Which reagent precipitates Group V cations in qualitative analysis?",
-        "answer": "Ammonium carbonate"
+        "stem": "What is the difference between endpoint and equivalence point?",
+        "answer": "Endpoint is observed by indicator colour change; equivalence point is the theoretical point"
       },
       "now": {
-        "stem": "Which reagent confirms nickel in qualitative analysis?",
-        "answer": "Dimethylglyoxime"
+        "stem": "Which point is theoretical?",
+        "answer": "The equivalence point"
       },
-      "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
-      "quote": "a solution of nickel ions is treated with a > 2 equivalents of dimethylglyoxime to give a bright red precipitate of nickel bis(dimethylglyoximate)",
-      "why": "wording/qualifier aligned to the source"
+      "source": "https://en.wikipedia.org/wiki/Titration",
+      "quote": "equivalence point is the theoretical completion of the reaction",
+      "why": "difference answered with one term"
     },
     {
       "q": 91,
@@ -358,6 +310,20 @@
       "why": "wording/qualifier aligned to the source"
     },
     {
+      "q": 158,
+      "was": {
+        "stem": "What is UV spectroscopy concerned with?",
+        "answer": "Absorption of ultraviolet radiation in the 200-400 nm region"
+      },
+      "now": {
+        "stem": "Which wavelength range does UV spectroscopy use?",
+        "answer": "About 190 to 400 nm"
+      },
+      "source": "https://en.wikipedia.org/wiki/Ultraviolet%E2%80%93visible_spectroscopy",
+      "quote": "a deuterium arc lamp, which is continuous over the ultraviolet region (190-400 nm)",
+      "why": "concern answered with a range"
+    },
+    {
       "q": 160,
       "was": {
         "stem": "What is the wavelength of maximum absorption called?",
@@ -370,20 +336,6 @@
       "source": "https://en.wikipedia.org/wiki/Ultraviolet%E2%80%93visible_spectroscopy",
       "quote": "a peak (a wavelength where the absorbance reaches a maximum)",
       "why": "quantity, not the name"
-    },
-    {
-      "q": 168,
-      "was": {
-        "stem": "What is the fingerprint region in IR spectroscopy?",
-        "answer": "The region (about 1400-600 cm-1) that is unique for each compound"
-      },
-      "now": {
-        "stem": "Which type of radiation does IR spectroscopy use?",
-        "answer": "Infrared"
-      },
-      "source": "https://en.wikipedia.org/wiki/Infrared_spectroscopy",
-      "quote": "infrared spectroscopy (ir spectroscopy or vibrational spectroscopy) is the measurement of the interaction of infrared radiation with matter",
-      "why": "wording/qualifier aligned to the source"
     },
     {
       "q": 172,
@@ -400,34 +352,6 @@
       "why": "technique, not principle"
     },
     {
-      "q": 186,
-      "was": {
-        "stem": "What is the first step in gravimetric analysis?",
-        "answer": "Precipitation"
-      },
-      "now": {
-        "stem": "Which step follows dissolution in gravimetric analysis?",
-        "answer": "Precipitation"
-      },
-      "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
-      "quote": "gravimetric analysis describes a set of methods ... quantitative determination of an analyte ... based on its mass",
-      "why": "wording/qualifier aligned to the source"
-    },
-    {
-      "q": 188,
-      "was": {
-        "stem": "What is digestion in gravimetric analysis?",
-        "answer": "Heating the precipitate in its mother liquor to improve purity"
-      },
-      "now": {
-        "stem": "Why is the precipitate ignited in gravimetric analysis?",
-        "answer": "To convert it to a known composition"
-      },
-      "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
-      "quote": "gravimetric analysis describes a set of methods ... quantitative determination of an analyte ... based on its mass",
-      "why": "wording/qualifier aligned to the source"
-    },
-    {
       "q": 189,
       "was": {
         "stem": "Why is the precipitate washed in gravimetric analysis?",
@@ -438,8 +362,8 @@
         "answer": "Impurities in the solid"
       },
       "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
-      "quote": "gravimetric analysis describes a set of methods ... quantitative determination of an analyte ... based on its mass",
-      "why": "wording/qualifier aligned to the source"
+      "quote": "challenges to precipitations are related to impurities in the solid",
+      "why": "substance options were purpose phrases"
     },
     {
       "q": 191,
@@ -458,8 +382,8 @@
     {
       "q": 192,
       "was": {
-        "stem": "What does weighing to constant weight mean?",
-        "answer": "Repeated heating and weighing until the mass no longer changes"
+        "stem": "Why is the precipitate weighed after ignition?",
+        "answer": "To find the mass of the analyte"
       },
       "now": {
         "stem": "What is measured in gravimetric analysis?",
@@ -663,21 +587,7 @@
       },
       "source": "https://en.wikipedia.org/wiki/Parallax",
       "quote": "parallax is a displacement or difference in the apparent position of an object viewed along two different lines of sight",
-      "why": "wording/qualifier aligned to the source"
-    },
-    {
-      "q": 228,
-      "was": {
-        "stem": "What is a gross error?",
-        "answer": "A large error caused by carelessness or a mistake"
-      },
-      "now": {
-        "stem": "What is an outlier?",
-        "answer": "A data point that differs significantly from others"
-      },
-      "source": "https://en.wikipedia.org/wiki/Outlier",
-      "quote": "an outlier is a data point that differs significantly from other observations.",
-      "why": "wording/qualifier aligned to the source"
+      "why": "error options were 'an error caused by' phrases"
     },
     {
       "q": 242,
@@ -812,12 +722,6 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 26,
-      "was": "Evaporating dish",
-      "now": "To evaporate excess solvents",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 27,
       "was": "To hold small amounts of solids",
       "now": "To cover a beaker",
@@ -854,12 +758,6 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 39,
-      "was": "Potassium",
-      "now": "Lilac",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 55,
       "was": "Ferrous sulphate and concentrated sulphuric acid",
       "now": "Iron(II) sulfate and concentrated sulfuric acid",
@@ -872,15 +770,15 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 60,
-      "was": "Reddish brown",
-      "now": "Yellow-brown",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 61,
       "was": "Effervescence with dilute acid; the gas turns lime water milky",
       "now": "Effervescence with dilute acid",
+      "why": "answer wording aligned to the cited page; fact unchanged"
+    },
+    {
+      "q": 65,
+      "was": "A common reagent that separates it",
+      "now": "A common reagent",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -902,6 +800,12 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
+      "q": 78,
+      "was": "Dimethylglyoxime (DMG)",
+      "now": "Dimethylglyoxime",
+      "why": "answer wording aligned to the cited page; fact unchanged"
+    },
+    {
       "q": 81,
       "was": "A process of adding a solution of known concentration to one of unknown concentration until the reaction is complete",
       "now": "A method to determine the concentration of an analyte",
@@ -917,12 +821,6 @@
       "q": 83,
       "was": "The point at which chemically equivalent amounts have reacted",
       "now": "The point at which chemically equivalent quantities have been mixed",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 84,
-      "was": "Endpoint is observed by indicator colour change; equivalence point is the theoretical point",
-      "now": "The equivalence point",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -1034,18 +932,6 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 157,
-      "was": "About 400 to 700 nm",
-      "now": "About 380 to 750 nm",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 158,
-      "was": "Absorption of ultraviolet radiation in the 200-400 nm region",
-      "now": "About 190 to 400 nm",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 165,
       "was": "The group in a molecule responsible for colour or UV absorption",
       "now": "The part of a molecule responsible for its color",
@@ -1097,12 +983,6 @@
       "q": 204,
       "was": "To cool and keep the precipitate dry before weighing",
       "now": "To preserve moisture-sensitive items",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 206,
-      "was": "Scarlet red",
-      "now": "Bright red",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {

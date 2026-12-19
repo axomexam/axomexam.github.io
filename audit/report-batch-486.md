@@ -669,3 +669,25 @@ the page's 190-400 nm.
 explanations. Gate PASS 250/0, crosscheck A0 C0 E0 F0, positions **A63 B63 C62 D62** (longest run 1),
 no removal 250->250, coverage PASS, deep check 250 OK, quotes 250 OK, full-file read 250/250 + blind
 sample 25/25.
+
+## Full-file scan — 9 more defects (third pass)
+
+The owner was right again: scanning only part of the file misses defects. All 250 questions were read in
+five chunks, every option judged, and nine more were found.
+
+| Q | Defect | Fix | Source (quote) |
+|---|---|---|---|
+| 26 | "Which apparatus?" answered "To evaporate excess solvents" (a purpose) | option -> Evaporating dish | Evaporating dish: "evaporating dishes are used to evaporate excess solvents" |
+| 39 | "Which metal?" answered "Lilac" (a colour) | stem -> "What colour does potassium give?" | Flame test: "k potassium lilac" |
+| 46 | sulphate also gives a white precipitate with AgNO3 | stem -> "Which halide ion...?" | Silver nitrate: "the white sulfate, white sulfite" |
+| 51 | AgNO3 also gives a white precipitate with sulphate | stem -> "standard test for sulphate" | Barium chloride: "react with sulfate ion to produce a thick white solid precipitate" |
+| 70 | gas question had three method-phrase distractors | options -> CO2 / O2 / H2S / NH3 | Hydrogen sulfide: "Lead(II) acetate paper is used to detect hydrogen sulfide" |
+| 84 | "difference" answered with one term | stem -> "Which point is theoretical?" | Titration: "equivalence point is the theoretical completion of the reaction" |
+| 158 | "concerned with" answered with a wavelength range | stem -> "Which wavelength range does UV use?" | UV-vis: "continuous over the ultraviolet region (190-400 nm)" |
+| 189 | substance question had three purpose-phrase distractors | options -> precipitate / impurities / analyte / weighing form | Gravimetric: "impurities in the solid" |
+| 223 | error question had "an error caused by..." distractors | options -> temperature / calibration / reagent / parallax | Parallax: "parallax is a displacement ... viewed along two different lines of sight" |
+
+**Final (after rebalance):** 29 wrong keys, 43 defects, 43 structural, 68 lexical alignments, 250
+explanations. Gate PASS 250/0, crosscheck A0 C0 E0 F0, positions **A63 B63 C62 D62** (longest run 1),
+no removal 250->250, coverage PASS, deep check 250 OK, quotes 250 OK, full-file read 250/250 + blind
+sample 25/25.
