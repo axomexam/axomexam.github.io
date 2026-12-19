@@ -1,0 +1,40 @@
+{
+  "batch": 526,
+  "file": "data/content/reasoning/alphabet-test-word-formation.json",
+  "date": "2026-12-19",
+  "mode": "deep alphabet-test scan, 21 questions; anagram counts, dictionary order and positions recomputed; option translation and explanation rewrite",
+  "summary": {
+    "scanned": 21,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 1,
+    "structural": 21,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 21,
+    "gate_failures_fixed": 20,
+    "factual_wrong": 1,
+    "structural_fixes": 21,
+    "total_corrections": 21,
+    "explanation_rewrites": 21,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": "not applicable: key is the option letter in `a`, no index field",
+    "blind_reaudit": "21/21 (option-shuffle uniqueness 21/21); independent dictionary, position, anagram and count verification 21/21",
+    "deep_check": "custom option-list schema with `option` and `a`; deep_check.py raises KeyError: 'correct'; the independent scan is the deep check",
+    "verified_rows": 21,
+    "gate": "PASS 21/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "not applicable",
+    "positions_after": "not applicable",
+    "removal": "21->21",
+    "parity": "84/84 AS options translated or transliterated; 21/21 explanations bilingual",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {"q": 12, "field": "question + explanation", "was": "THEACR had six letters but TEACHER needs seven (two E)", "now": "TEHACER, seven letters, exact anagram of TEACHER", "why": "answer could not be formed"},
+    {"q": "1-21", "field": "options.as", "was": "AS options were English words or Latin letters identical to EN", "now": "Assamese glosses or transliterations", "why": "LANG.option_untranslated"},
+    {"q": "1-21", "field": "explanation.en/as", "was": "short explanations; 9 AS and 7 EN tautologies, 7 EN too short", "now": "rule for the dictionary, position, formation or jumble answer, then the answer", "why": "EXPL length and tautology"},
+    {"q": "1-21", "field": "serialization", "was": "FORMAT.serialization_differs", "now": "canonical json.dumps(indent=2) with trailing newline", "why": "FORMAT"}
+  ]
+}
