@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 472 ledgers (batch numbers 1 to 473, **383 was never used**) |
+| Audited with a ledger | 473 ledgers (batch numbers 1 to 474, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 10 files, 250 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` remains (10) |
-| Questions scanned | 16,466 |
+| Left | 9 files, 225 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (set-1 done, 9 left) |
+| Questions scanned | 16,491 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,594 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,240 |
+| Explanations improved | 14,265 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/physics/set-1.json` (batch 474) |
+| Next file, alphabetically | `data/mock-test/science/physics/set-2.json` (batch 475) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,25 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 474, physics symbols need readings too
+
+`science/physics/set-1.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+11 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The crosscheck was clean from the start.** No answer in a stem, no negative stem, no duplicate
+  option. The work was all Assamese symbols and explanations.
+- **Physics is symbol-heavy in Assamese.** SI, F = ma, W = F·d, c, V = IR, P = W/t, P = F/A, g, X-ray,
+  AC/DC and atm all needed readings: এছ আই (SI), ভি = আইআৰ (V = IR), এ চি (AC), এক্স-ৰশ্মি. 25 Assamese
+  fields now carry a symbol with its reading.
+- **Q11 needs the Rearview mirror page.** The Curved mirror page only says convex mirrors are used in
+  shops and car parks; the vehicle sentence is on Rearview mirror.
+- **Q17's answer is a symbol.** The Free fall page gives the reason ("gravity is the only force"), not
+  the symbol g; the explanation ties the two.
+- **Assamese digits slipped in once.** I wrote ১৮৯৫ and ১ atm, which the gate caught as
+  `LANG.as_non_ascii_digits`; both are now ASCII 1895 and 1 atm.
+- **Explanations.** 16 of 25 failed the first pass; all 25 were rewritten for consistency, EN 99-147,
+  AS 100-140.
 
 ### Batch 473, the answer can hide inside another word
 
