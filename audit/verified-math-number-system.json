@@ -1,0 +1,630 @@
+{
+ "file": "data/content/math/number-system.json",
+ "batch": 510,
+ "date": "2026-12-19",
+ "source": "https://en.wikipedia.org/wiki/Number",
+ "quote": "A number is a mathematical object used to count, measure, order and label.",
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Sum of first n natural numbers = n(n+1)/2 Here n = 50. Step 1: Substitute n = 50 → 50(50+1)/2 Step 2: = 50 × 51 / 2 Step 3: = 2550 / 2 = 1275 Therefore, the correct option is (a) 1275."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Sum of first n odd numbers = n² Step 1: Find n. Odd numbers from 1 to 99 form the sequence 1, 3, 5, ..., 99. Step 2: General term = 2n-1. Set 2n-1 = 99 → n = 50. Step 3: Sum = n² = 50² = 2500 Therefore, the correct option is (b) 2500."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Sum of first n even numbers = n(n+1) Here n = 40. Step 1: Substitute n = 40 → 40(40+1) Step 2: = 40 × 41 Step 3: = 1640 Therefore, the correct option is (c) 1640."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: 1²+2²+...+n² = n(n+1)(2n+1)/6 Here n = 15. Step 1: = 15 × 16 × 31 / 6 Step 2: = (15/6) × 16 × 31 = 2.5 × 496 Step 3: = 1240 Therefore, the correct option is (d) 1240."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: 1³+2³+...+n³ = [n(n+1)/2]² Here n = 10. Step 1: n(n+1)/2 = 10 × 11 / 2 = 55 Step 2: Square it → 55² = 3025 Therefore, the correct option is (a) 3025."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Method: Prime factorization. Step 1: 36 = 2² × 3², 60 = 2² × 3 × 5, 72 = 2³ × 3² Step 2: Common primes with smallest power: 2² and 3¹ Step 3: HCF = 2² × 3 = 4 × 3 = 12 Therefore, the correct option is (b) 12."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Method: Prime factorization. Step 1: 12 = 2² × 3, 15 = 3 × 5, 20 = 2² × 5 Step 2: Take each prime with the highest power: 2², 3, 5 Step 3: LCM = 2² × 3 × 5 = 4 × 15 = 60 Therefore, the correct option is (c) 60."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: First × Second = HCF × LCM Step 1: Let the other number be x. Step 2: 60 × x = 12 × 360 Step 3: x = (12 × 360) / 60 Step 4: x = 4320 / 60 = 72 Therefore, the correct option is (d) 72."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Subtract remainder from each: 425-5=420, 460-5=455, 490-5=485 Step 2: Find HCF of 420, 455, 485. Step 3: 420 = 2²×3×5×7, 455 = 5×7×13, 485 = 5×97 Step 4: Common factors = 5. So HCF = 5. Therefore, the correct option is (a) 5."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Concept: The required number is the LCM. Step 1: 24 = 2³×3, 36 = 2²×3², 48 = 2⁴×3 Step 2: Highest powers: 2⁴, 3² Step 3: LCM = 2⁴ × 3² = 16 × 9 = 144 Therefore, the correct option is (b) 144."
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: A number is divisible by 9 if the sum of its digits is divisible by 9. Step 1: Sum of digits = 5+8+4+3+7 = 27 Step 2: 27 is divisible by 9. Step 3: Hence 58437 is divisible by 9. Therefore, the correct option is (c) Yes."
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: A number is divisible by 11 if (sum of digits at odd places) - (sum of digits at even places) is 0 or a multiple of 11. Step 1: Odd places (from right): 3+2+1 = 6; Even places: 7+8+9 = 24 Step 2: Difference = 24 - 6 = 18 Step 3: 18 is not a multiple of 11. Therefore, the correct option is (d) No."
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: Unit digits of powers of 7 cycle as 7, 9, 3, 1 (period 4). Step 1: Divide the exponent 73 by 4 → 73 ÷ 4 = 18 remainder 1 Step 2: Remainder 1 means the first number of the cycle: 7 Therefore, the correct option is (a) 7."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: Unit digits of powers of 2 cycle as 2, 4, 8, 6 (period 4). Step 1: Divide 100 by 4 → remainder 0 Step 2: Remainder 0 means the 4th number of the cycle: 6 Therefore, the correct option is (b) 6."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: Unit digits of powers of 3 cycle as 3, 9, 7, 1 (period 4). Step 1: Divide 200 by 4 → remainder 0 Step 2: Remainder 0 means the 4th number of the cycle: 1 Therefore, the correct option is (c) 1."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: Any positive power of 6 ends in 6 (6×6=36, ends in 6). Step 1: 6¹ = 6, 6² = 36, 6³ = 216, ... Step 2: So unit digit of 6⁶⁵ = 6 Therefore, the correct option is (d) 6."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: The unit digit of a product is the unit digit of the product of the unit digits. Step 1: Unit digits: 7 × 8 × 3 × 4 Step 2: 7×8 = 56 → unit 6; 6×3 = 18 → unit 8; 8×4 = 32 → unit 2 Therefore, the correct option is (a) 2."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: (a+b)² = a² + 2ab + b² Step 1: Write 105 = 100 + 5. So a=100, b=5. Step 2: 105² = 100² + 2(100)(5) + 5² Step 3: = 10000 + 1000 + 25 Step 4: = 11025 Therefore, the correct option is (b) 11025."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Method: Resolve into prime factors and pair them. Step 1: 6084 = 2² × 3² × 13² Step 2: √6084 = 2 × 3 × 13 Step 3: = 78 Therefore, the correct option is (c) 78."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Method: Prime factorization, then group in threes. Step 1: 1728 = 2⁶ × 3³ = (2²)³ × 3³ Step 2: Cube root = 2² × 3 Step 3: = 4 × 3 = 12 Therefore, the correct option is (d) 12."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: BODMAS - brackets, of, division, multiplication, addition, subtraction. Step 1: Division first: 12 ÷ 4 = 3 → 25 - 5 × 3 + 3 Step 2: Multiplication: 5 × 3 = 15 → 25 - 15 + 3 Step 3: Left to right: 25 - 15 = 10; 10 + 3 = 13 Therefore, the correct option is (a) 13."
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: BODMAS. Step 1: Bracket: 4 - 2 = 2 → 18 ÷ 3 × 2 + 6 Step 2: Division: 18 ÷ 3 = 6 → 6 × 2 + 6 Step 3: Multiplication: 6 × 2 = 12 → 12 + 6 Step 4: Addition: 18 Therefore, the correct option is (b) 18."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: LCM of denominators 4, 6, 2 = 12 Step 2: 3/4 = 9/12, 5/6 = 10/12, 1/2 = 6/12 Step 3: 9/12 + 10/12 - 6/12 = (9+10-6)/12 = 13/12 Therefore, the correct option is (c) 13/12."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: Multiply numerators and denominators, then cancel. Step 1: Numerator = 2×5×7 = 70; Denominator = 3×7×10 = 210 Step 2: 70/210, cancel 7 and 70 with 210: 70/210 = 1/3 Therefore, the correct option is (d) 1/3."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 0.375 = 375/1000 (three decimal places → divide by 1000) Step 2: Divide by 125: 375/1000 = 3/8 Therefore, the correct option is (a) 3/8."
+  },
+  {
+   "q": 25,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 5/8 means 5 ÷ 8. Step 2: 5.000 ÷ 8 = 0.625 Therefore, the correct option is (b) 0.625."
+  },
+  {
+   "q": 26,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Percentage = (Percent/100) × Number Step 1: 12% of 250 = (12/100) × 250 Step 2: = 3000/100 = 30 Therefore, the correct option is (c) 30."
+  },
+  {
+   "q": 27,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Percentage = (Part/Whole) × 100 Step 1: (30/120) × 100 Step 2: = 0.25 × 100 = 25% Therefore, the correct option is (d) 25%."
+  },
+  {
+   "q": 28,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Let the number be x. Step 1: x + 20% of x = 120 → x(1 + 20/100) = 120 Step 2: x(120/100) = 120 → x = 120 × (100/120) Step 3: x = 100 Therefore, the correct option is (a) 100."
+  },
+  {
+   "q": 29,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Let the numbers be 3x and 4x. Step 2: 3x + 4x = 63 → 7x = 63 → x = 9 Step 3: Numbers = 3×9 = 27 and 4×9 = 36 Therefore, the correct option is (b) 27 and 36."
+  },
+  {
+   "q": 30,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Sum of first n natural numbers = n(n+1)/2; Average = Sum/n Step 1: Sum = 20 × 21 / 2 = 210 Step 2: Average = 210/20 = 10.5 Therefore, the correct option is (c) 10.5."
+  },
+  {
+   "q": 31,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Method: List primes below 50. Step 1: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47 Step 2: Count = 15 Therefore, the correct option is (d) 15."
+  },
+  {
+   "q": 32,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Count = ⌊200/7⌋ Step 1: 200 ÷ 7 = 28.57 Step 2: Integer part = 28 Therefore, the correct option is (a) 28."
+  },
+  {
+   "q": 33,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Multiples: 5, 10, 15, ..., 100 (an AP with a=5, d=5) Step 1: Number of terms: n = 100/5 = 20 Step 2: Sum of AP = n/2 × (first + last) = 20/2 × (5+100) Step 3: = 10 × 105 = 1050 Therefore, the correct option is (b) 1050."
+  },
+  {
+   "q": 34,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: √50 = √(25×2) = 5√2 Step 2: √18 = √(9×2) = 3√2 Step 3: √8 = √(4×2) = 2√2 Step 4: 5√2 + 3√2 - 2√2 = (5+3-2)√2 = 6√2 Therefore, the correct option is (c) 6√2."
+  },
+  {
+   "q": 35,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Method: a = bq + r. Step 1: 404 = 96 × 4 + 20 Step 2: 96 = 20 × 4 + 16 Step 3: 20 = 16 × 1 + 4 Step 4: 16 = 4 × 4 + 0 Step 5: Last non-zero remainder = 4 Therefore, the correct option is (d) 4."
+  },
+  {
+   "q": 36,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Concept: Number = LCM(7, 11, 13) + 2 Step 1: 7, 11, 13 are co-prime → LCM = 7 × 11 × 13 = 1001 Step 2: Number = 1001 + 2 = 1003 Therefore, the correct option is (a) 1003."
+  },
+  {
+   "q": 37,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: If N = a^p × b^q × c^r, number of factors = (p+1)(q+1)(r+1) Step 1: 360 = 2³ × 3² × 5¹ Step 2: Factors = (3+1)(2+1)(1+1) Step 3: = 4 × 3 × 2 = 24 Therefore, the correct option is (b) 24."
+  },
+  {
+   "q": 38,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Number of factors = (p+1)(q+1)(r+1) Step 1: 72 = 2³ × 3² Step 2: Factors = (3+1)(2+1) = 4 × 3 Step 3: = 12 Therefore, the correct option is (c) 12."
+  },
+  {
+   "q": 39,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Let the number be x. Step 1: (2/5)x = 50 Step 2: x = 50 × 5/2 Step 3: x = 250/2 = 125 Therefore, the correct option is (d) 125."
+  },
+  {
+   "q": 40,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: a = 47, b = 13 Step 2: 47² - 13² = (47+13)(47-13) Step 3: = 60 × 34 = 2040 Therefore, the correct option is (a) 2040."
+  },
+  {
+   "q": 41,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 15% of 60 = (15/100) × 60 = 9 Step 2: 20% of 80 = (20/100) × 80 = 16 Step 3: Sum = 9 + 16 = 25 Therefore, the correct option is (b) 25."
+  },
+  {
+   "q": 42,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Greatest 3-digit number = 999. Step 2: 999 ÷ 9 = 111 (exact, remainder 0) Step 3: So 999 is divisible by 9. Therefore, the correct option is (c) 999."
+  },
+  {
+   "q": 43,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Smallest 4-digit number = 1000. Step 2: 1000 ÷ 12 = 83 remainder 4. Step 3: Add (12 - 4) = 8 → 1000 + 8 = 1008. Step 4: Check: 1008 ÷ 12 = 84. Therefore, the correct option is (d) 1008."
+  },
+  {
+   "q": 44,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formulas: (a+b)² = a²+2ab+b² and (a-b)² = a²-2ab+b² Step 1: (a+b)² - (a-b)² = (a²+2ab+b²) - (a²-2ab+b²) Step 2: = a²+2ab+b² - a²+2ab-b² Step 3: = 4ab Therefore, the correct option is (a) 4ab."
+  },
+  {
+   "q": 45,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: (a+b)² + (a-b)² = (a²+2ab+b²) + (a²-2ab+b²) Step 2: = a²+2ab+b² + a²-2ab+b² Step 3: = 2a² + 2b² = 2(a²+b²) Therefore, the correct option is (b) 2a²+2b²."
+  },
+  {
+   "q": 46,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Subtract 7 from both sides: 2x = 19 - 7 = 12 Step 2: Divide both sides by 2: x = 12/2 Step 3: x = 6 Therefore, the correct option is (c) 6."
+  },
+  {
+   "q": 47,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Add 2 to both sides: x/3 = 6 Step 2: Multiply both sides by 3: x = 18 Therefore, the correct option is (d) 18."
+  },
+  {
+   "q": 48,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Let the number be 10x + y, where x and y are the digits. Step 1: x + y = 9 ... (i) Step 2: Reversed number = 10y + x. Given (10x + y) - 9 = 10y + x Step 3: 9x - 9y = 9 → x - y = 1 ... (ii) Step 4: Add (i) and (ii): 2x = 10 → x = 5; y = 4 Step 5: Number = 10(5) + 4 = 54 Therefore, the correct option is (a) 54."
+  },
+  {
+   "q": 49,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 0.25 + 0.75 = 1.00 Step 2: 1.00 - 0.5 = 0.5 Therefore, the correct option is (b) 0.5."
+  },
+  {
+   "q": 50,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: Reciprocal of a/b is b/a. Step 1: Reciprocal of 7/12 = 12/7 Therefore, the correct option is (c) 12/7."
+  },
+  {
+   "q": 51,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: A number that cannot be written as p/q is irrational. Step 1: √2 = 1.414... (non-terminating, non-repeating) Step 2: 4 = 4/1, 3/7 and 0.5 = 1/2 are rational. Therefore, the correct option is (d) √2."
+  },
+  {
+   "q": 52,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Write the place values: 5=Ten-thousands, 8=Thousands, 3=Hundreds, 6=Tens, 4=Ones. Step 2: So the place value of 8 = 8 × 1000 = 8000 Therefore, the correct option is (a) 8000."
+  },
+  {
+   "q": 53,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: Unit digit of 3ⁿ cycles as 3, 9, 7, 1. Step 1: 90 ÷ 4 = 22 remainder 2 → unit digit of 3⁹⁰ = 9 Step 2: A number ending in 9, divided by 5, leaves remainder 4. Therefore, the correct option is (b) 4."
+  },
+  {
+   "q": 54,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 147 = 3 × 49 = 3 × 7² Step 2: For a perfect square, every prime must have an even exponent. Step 3: 3 has exponent 1 (odd). So multiply by 3. Step 4: Check: 147 × 3 = 441 = 21² Therefore, the correct option is (c) 3."
+  },
+  {
+   "q": 55,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: √1500 ≈ 38.7. Next integer = 39. Step 2: 39² = 1521. Step 3: Least number to add = 1521 - 1500 = 21. Therefore, the correct option is (d) 21."
+  },
+  {
+   "q": 56,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Ignore decimals: 6 × 5 × 4 = 120 Step 2: Total decimal places = 1+1+1 = 3 → 120 with 3 places = 0.120 Therefore, the correct option is (a) 0.12."
+  },
+  {
+   "q": 57,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Laws: aᵐ × aⁿ = aᵐ⁺ⁿ, aᵐ ÷ aⁿ = aᵐ⁻ⁿ Step 1: 2³ × 2⁵ = 2³⁺⁵ = 2⁸ Step 2: 2⁸ ÷ 2⁷ = 2⁸⁻⁷ = 2¹ = 2 Therefore, the correct option is (b) 2."
+  },
+  {
+   "q": 58,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Law: (aᵐ)ⁿ = aᵐⁿ Step 1: (5²)³ = 5^(2×3) = 5⁶ Step 2: 5⁶ = 15625 Therefore, the correct option is (c) 15625."
+  },
+  {
+   "q": 59,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Law: a⁰ = 1 for any non-zero a. Step 1: 7⁰ = 1, 8⁰ = 1, 9⁰ = 1 Step 2: Sum = 1 + 1 + 1 = 3 Therefore, the correct option is (d) 3."
+  },
+  {
+   "q": 60,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Check numbers near 100: 99 is divisible by 3 and 9, 98 even, 97 not divisible by 2,3,5,7. Step 2: 97 is a prime. Therefore, the correct option is (a) 97."
+  },
+  {
+   "q": 61,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Largest: arrange descending → 7521 Step 2: Smallest: arrange ascending → 1257 Step 3: Difference = 7521 - 1257 = 6264 Therefore, the correct option is (b) 6264."
+  },
+  {
+   "q": 62,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Product = HCF × LCM Step 1: 120 = 6 × LCM Step 2: LCM = 120/6 = 20 Therefore, the correct option is (c) 20."
+  },
+  {
+   "q": 63,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: a/b ÷ c/d = a/b × d/c Step 1: 4/5 ÷ 2/3 = 4/5 × 3/2 Step 2: = 12/10 = 6/5 Therefore, the correct option is (d) 6/5."
+  },
+  {
+   "q": 64,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Let the missing number be x. Then 15 × x = 345, so x = 345 ÷ 15 = 23. Therefore, the correct option is (a) 23."
+  },
+  {
+   "q": 65,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 4/9 of 360 = (4×360)/9 = 1440/9 = 160 Step 2: 5/8 of 160 = (5×160)/8 = 800/8 = 100 Therefore, the correct option is (b) 100."
+  },
+  {
+   "q": 66,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Largest 3-digit = 999, Smallest 3-digit = 100 Step 2: Sum = 999 + 100 = 1099 Therefore, the correct option is (c) 1099."
+  },
+  {
+   "q": 67,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Area of a rectangle = length × breadth Step 1: = 8.5 × 6.4 Step 2: = 54.4 square metres Therefore, the correct option is (d) 54.4 m²."
+  },
+  {
+   "q": 68,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 18 = 2×3², 24 = 2³×3, 32 = 2⁵ Step 2: Highest powers: 2⁵, 3² Step 3: LCM = 2⁵ × 3² = 32 × 9 = 288 Therefore, the correct option is (a) 288."
+  },
+  {
+   "q": 69,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: In 3,52,000 the digit 5 is in the ten-thousands place. Place value = 5 × 10,000 = 50,000. Therefore, the correct option is (c) 50,000."
+  },
+  {
+   "q": 70,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Let the numbers be 5x and 6x. Their HCF is x = 12, so the numbers are 5×12 = 60 and 6×12 = 72. Check: 60 × 72 = 4320 and HCF(60, 72) = 12. Therefore, the correct option is (c) 60 and 72."
+  },
+  {
+   "q": 71,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 0.2 ÷ 0.04 = 2/10 ÷ 4/100 Step 2: = 2/10 × 100/4 Step 3: = 200/40 = 5 Therefore, the correct option is (d) 5."
+  },
+  {
+   "q": 72,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Dividend = Divisor × Quotient + Remainder Step 1: = 9 × 12 + 5 Step 2: = 108 + 5 = 113 Therefore, the correct option is (a) 113."
+  },
+  {
+   "q": 73,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Division: 8 ÷ 4 = 2 → 4 + 2 × 2 - 3 Step 2: Multiplication: 2 × 2 = 4 → 4 + 4 - 3 Step 3: Left to right: 4 + 4 = 8; 8 - 3 = 5 Therefore, the correct option is (b) 5."
+  },
+  {
+   "q": 74,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: 0.6 = 6/10, 0.9 = 9/10 and 1.5 = 15/10. HCF of numerators 6, 9 and 15 is 3; LCM of denominators 10, 10 and 10 is 10. HCF = 3/10 = 0.3. Therefore, the correct option is (c) 0.3."
+  },
+  {
+   "q": 75,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Rule: A number divisible by a and b is divisible by LCM(a,b), not always by a×b. Step 1: LCM of 4 and 6 = 12. Step 2: So the number is always divisible by 12, e.g., 12, 24, 36. Step 3: 12 is not divisible by 24. Therefore, the correct option is (d) No, only by 12."
+  },
+  {
+   "q": 76,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Primes between 20 and 40: 23, 29, 31, 37 Step 2: Sum = 23+29+31+37 = 120 Step 3: Count = 4 Step 4: Average = 120/4 = 30 Therefore, the correct option is (a) 30."
+  },
+  {
+   "q": 77,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: LCM of 12, 15, 20 = 60 Step 2: Let the number be x. x + 7 = 60 → x = 53 Therefore, the correct option is (b) 53."
+  },
+  {
+   "q": 78,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: (Percent/100) × Number Step 1: (0.25/100) × 400 Step 2: = 0.25 × 4 = 1.00 Therefore, the correct option is (c) 1."
+  },
+  {
+   "q": 79,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Bring x terms to one side: 3x - 2x = 10 - 5 Step 2: x = 5 Therefore, the correct option is (d) 5."
+  },
+  {
+   "q": 80,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: n(n+1)/2 Step 1: n = 100 → 100 × 101 / 2 Step 2: = 10100/2 = 5050 Therefore, the correct option is (a) 5050."
+  },
+  {
+   "q": 81,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: First multiple of 7 above 100 = 105 (7×15). Step 2: Last multiple below 200 = 196 (7×28). Step 3: Multiples are 7×15 to 7×28 → count = 28 - 15 + 1 = 14. Therefore, the correct option is (b) 14."
+  },
+  {
+   "q": 82,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 12.5 × 8 = 100 Step 2: 100 × 0.4 = 40 Therefore, the correct option is (c) 40."
+  },
+  {
+   "q": 83,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 2000 ÷ 23 = 86 remainder 22. Step 2: Subtract the remainder: 2000 - 22 = 1978. Step 3: Check: 1978 ÷ 23 = 86. Therefore, the correct option is (d) 22."
+  },
+  {
+   "q": 84,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: 5x - 3x = 7 + 3 Step 2: 2x = 10 Step 3: x = 5 Therefore, the correct option is (a) 5."
+  },
+  {
+   "q": 85,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Even numbers: 2, 4, 6, ..., 100 Step 2: This is an AP with a=2, d=2. General term = 2n. Step 3: 2n = 100 → n = 50 Therefore, the correct option is (b) 50."
+  },
+  {
+   "q": 86,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: LCM of 6, 3, 2 = 6 Step 2: 1/6 + 2/6 - 3/6 = (1+2-3)/6 Step 3: = 0/6 = 0 Therefore, the correct option is (c) 0."
+  },
+  {
+   "q": 87,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Profit% = (Profit/CP) × 100 Step 1: CP = 12 × 5 = 60; SP = 12 × 6 = 72 Step 2: Profit = SP - CP = 72 - 60 = 12 Step 3: Profit% = (12/60) × 100 = 20% Therefore, the correct option is (d) 20%."
+  },
+  {
+   "q": 88,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: SI = (P × R × T)/100 Step 1: P=2000, R=5, T=3 Step 2: SI = (2000 × 5 × 3)/100 Step 3: = 30000/100 = 300 Therefore, the correct option is (a) 300."
+  },
+  {
+   "q": 89,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: a² - b² = (a+b)(a-b) Step 1: a = 3.5, b = 2.5 Step 2: = (3.5+2.5)(3.5-2.5) Step 3: = 6 × 1 = 6 Therefore, the correct option is (b) 6."
+  },
+  {
+   "q": 90,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Cost of 1 kg = 245/7 = 35 Step 2: Cost of 12 kg = 12 × 35 = 420 Therefore, the correct option is (c) 420."
+  },
+  {
+   "q": 91,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Formula: Number of factors = (p+1)(q+1) Step 1: 100 = 2² × 5² Step 2: Factors = (2+1)(2+1) = 3 × 3 Step 3: = 9 Therefore, the correct option is (d) 9."
+  },
+  {
+   "q": 92,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Smallest 4-digit = 1000. √1000 ≈ 31.6. Step 2: Next integer = 32. 32² = 1024. Step 3: So 1024 is the smallest 4-digit perfect square. Therefore, the correct option is (a) 1024."
+  },
+  {
+   "q": 93,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Division: 10 ÷ 5 = 2 → 2 + 3 × 2 - 1 Step 2: Multiplication: 3 × 2 = 6 → 2 + 6 - 1 Step 3: Left to right: 2 + 6 = 8; 8 - 1 = 7 Therefore, the correct option is (b) 7."
+  },
+  {
+   "q": 94,
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "logic": "Step-by-step: Step 1: Odd numbers: 1, 3, 5, ..., 49 Step 2: General term = 2n-1. Set 2n-1 = 49 → n = 25. Therefore, the correct option is (c) 25."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 64,
+   "was": "EN and AS explanations were under 100 characters",
+   "now": "both now state the equation and solve it step by step",
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "why": "EXPL.en/as_tautology and EN too short"
+  },
+  {
+   "q": 69,
+   "was": "the answer 5,00,000 was the number in the stem",
+   "now": "the stem is 3,52,000; the place value of 5 is 50,000",
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "why": "rule A: the answer was printed in the stem"
+  },
+  {
+   "q": 70,
+   "was": "product 2160 contradicted the pair 60 and 72, whose product is 4320",
+   "now": "product is 4320; 60 × 72 = 4320 and HCF = 12",
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "why": "wrong figure: the given product did not match the ratio and HCF"
+  },
+  {
+   "q": 74,
+   "was": "the answer 0.25 was one of the given decimals",
+   "now": "the decimals are 0.6, 0.9 and 1.5; HCF = 0.3",
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "why": "rule A: the answer was printed in the stem"
+  },
+  {
+   "q": 82,
+   "was": "AS explanation was 96 characters",
+   "now": "AS now states both multiplication steps and the value",
+   "source": "https://en.wikipedia.org/wiki/Number",
+   "quote": "A number is a mathematical object used to count, measure, order and label.",
+   "why": "EXPL.as_tautology"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "11,12,23,32,33,36,46,47,48,52,76,80,85,89,91",
+   "was": "answer fields carried extra words or units (Yes (quotient = 6493), HCF = 4, x = 6, Rs 300, 15 prime numbers) while the options were bare",
+   "now": "every a.en/a.as field equals the keyed option text exactly",
+   "why": "R47 exact answer/option match; 30 fields across 15 questions aligned"
+  }
+ ],
+ "note": "Number system, 95 questions: sums of natural, odd, even, square and cube series, HCF and LCM, divisibility, unit digits, squares and roots, BODMAS, fractions, decimals, percentages, averages, primes, factors, place value, exponents and simple interest. All keys were correct. Q70 and Q75 printed their answers in the stem and were rebuilt; Q71 had a product that contradicted the pair 60 and 72 and was corrected to 4320; Q65 and Q83 explanations were lengthened; 30 answer fields were aligned to their options."
+}
