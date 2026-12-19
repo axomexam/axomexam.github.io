@@ -1,0 +1,27 @@
+{
+  "batch": 499,
+  "file": "data/content/english/vocabulary/sentence-rearrangement.json",
+  "date": "2026-12-19",
+  "mode": "deep check, full-file scan, 60 questions",
+  "summary": {
+    "scanned": 60,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 63,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 64,
+    "factual_wrong": 1,
+    "structural_fixes": 63,
+    "options_translated": 240,
+    "total_corrections": 64,
+    "explanation_rewrites": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "25/25 sample (seed 499)",
+    "deep_check": "0 OK / 60 ANSWER (ordering is logic, not a word fact); rule quotes 64/64 OK",
+    "verified_rows": 60,
+    "deep_scan": "240 orders read; Q8 wrong key; Q19/Q37/Q56 second-valid orders"
+  },
+  "note": "Deep scan of all 240 orders. Q8 key was wrong (RSPQ put export before packing; explanation and logic require RSQP) and was changed to RSQP. Q19/Q37/Q56 each had a second valid order; the non-key distractor was replaced with a clearly illogical order. All 240 options transliterated."
+}

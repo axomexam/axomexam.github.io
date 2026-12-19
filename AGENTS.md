@@ -7140,13 +7140,13 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 491 ledgers (batch numbers 1 to 492, **383 was never used**) |
+| Audited with a ledger | 500 ledgers (batch numbers 1 to 501, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **185 files, 18,478 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 8 (895), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 17,753 |
-| Wrong answers fixed | 848, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,709 (batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
-| Explanations improved | 15,033 |
+| Left | **176 files, 17,496 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 0,  `content/reasoning` 41 (1,481), `content/math` 22 (1,254), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 18,741 |
+| Wrong answers fixed | 876, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 4,645 (batch 501: algebra had 18 defects, **6 wrong questions**. Q66-Q71 gave the father the smaller share of the ratio and produced negative son's ages (−40, −60, −45, −135, −112, −132); the ratios were reversed and the sons are now 20, 36, 30, 108, 84 and 110. Q72-Q77 wrote '1x'/'1y' and were cleaned; Q78-Q83 AS explanations were lengthened; the A31 B28 C18 D18 spread (run 9) became A24 B24 C24 D23. Batch 500: synonyms-antonyms had 339 defects, **0 wrong keys**. All 848 options had no Assamese gloss (628 unique words translated); a five-chunk re-scan found **107 questions with duplicate Assamese glosses** and gave each option a distinct context gloss; Q22 Desert and Q159 Light were context-wrong; Q76's 'Tangle' was inside 'Entangle' (rule A), so the option became 'Twist'; 17 AS explanations were lengthened; the A18 B32 C72 D90 spread (run 15) was rebalanced to A53 B53 C53 D53. Batch 499: sentence-rearrangement had 64 defects, **1 wrong key**. Deep scan of all 240 orders found Q8's key RSPQ put export before packing; the explanation itself said Q before P, so the key became RSQP. Q19/Q37/Q56 each had a second valid order; the non-key option was replaced with a clearly illogical order. All 240 options were bare Latin sequences and were transliterated (আৰ পি কিউ এছ etc.). Batch 498: one-word-substitution had 221 defects. Re-scan found 2 keyed answers not exact for the wording — Q47 'Spinster' needs the older-woman qualifier, Q77 'Virtuoso' needs outstanding talent/ability, not 'perfect example' — and both stems were made exact. Q92's 'Obscure' was a near-synonym distractor and became 'Notorious'. Q21/Q37/Q92 were also negative stems with positive answers (rule E), all 840 options had no Assamese gloss (418 unique words translated), and five AS explanations were lengthened. Batch 497: idioms-phrases had 224 defects. Re-scan fixed 3 wrong keys — Q116 "Jack of all trades" needed the full proverb, Q124 "Out of question" needed "the", Q171's "all in all" option wrongly included the "be-all and end-all" sense — and 3 nonstandard forms (Q26 Greenhorn, Q118 mountain out of a molehill, Q156 play second fiddle). All 864 options had no Assamese gloss (265 unique meanings translated), and Q162/Q202 explanations were lengthened. The file's A62 B56 C54 D44 spread was rebalanced to A54 B54 C54 D54. Batch 496: error-spotting had all 71 keys correct but 284 options with no Assamese gloss and 43 keys on A (run 12). Every option got a neutral gloss — `কোনো ভুল নাই` for "No error", otherwise the English fragment plus `— ইংৰাজী অংশ` — and the options were rebalanced to A17 B18 C18 D18. Batch 495: types-of-sentences had 8 defects. Q23/Q29/Q30 had a second simple-sentence option because a compound predicate ("came home and slept", "poor but honest", "was ill and stayed") still has one subject; each was made a full second clause. Q35 printed the subject "The old man" in the stem; Q39/Q40 had no Assamese glosses; Q41 used a dict-of-lists schema and an explanation that repeated the key. Batch 494: punctuation had 24 defects. 15 "Choose the correctly punctuated sentence: 'raw'" stems quoted the full answer (rule A), so they became targeted instructions; Q39 was an exact duplicate of Q2 and was replaced with a day-capitalisation question; Q39/Q40 used a dict-of-lists options schema. 7 questions had a second correctly punctuated option: "Yes!", "Yours faithfully.", "Dr Bora", "The cat's sleeping.", "Well done.", "How strange that he left.", and the Oxford comma in Q38. Batch 493: clauses had 18 defects. 11 identification stems printed the clause they asked for (Q3, Q4, Q5, Q10, Q13, Q16, Q18, Q19, Q21, Q36 and the Q12 definition word), Q11 said 'in the above sentence', and Q39/Q40 used a dict-of-lists options schema. 4 second-true options: whether/that for Q22/Q24, when/where for Q25, declarative/compound for Q38. Batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
+| Explanations improved | 15,084 |
 
 ### Full-file scan rule (owner, 19 December 2026)
 
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/english/sentence-structure/clauses.json` (batch 493, 41 questions), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/math/average.json` (batch 502, 42 questions), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7488,6 +7488,177 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 496, 71 questions: the fragment must stay English
+
+`data/content/english/vocabulary/error-spotting.json`, 71 questions. The first pass found **no wrong key**; the re-scan found **2** (Q50, Q58). The other defects are
+**284 options with no Assamese gloss** and **43 keys on A (run 12)**, fixed by glossing every option and
+rebalancing to A17 B18 C18 D18. Gate PASS 71/0, crosscheck A0 C0 E0 F0, no removal 71->71, coverage PASS,
+quotes **73/73**, deep check **14 OK / 57 ANSWER**, blind **71/71**.
+
+- **Do not translate the fragment.** The error is an English grammar error ("has went", "more better"); an
+  Assamese translation would remove it. Keep the fragment and add a neutral gloss: `No error` →
+  `কোনো ভুল নাই`, other fragments → the English fragment plus `— ইংৰাজী অংশ`. Never add "শুদ্ধ"/"ভুল".
+- **A whole-file key check can come back clean — but re-scan it.** The first pass found no wrong key; the
+  second pass found Q50 ("as if he knows") and Q58 ("died from cancer"), both standard English that the
+  textbook rule had marked wrong. Do not invent a wrong key, but do not trust a clean first pass either.
+- **The A-heavy default is worst here:** 43 A and a run of 12. Rebalancing is a real fix, not cosmetic.
+
+### Batch 501, 95 questions: six impossible age ratios
+
+`data/content/math/algebra.json`, 95 questions: **18 defects**, **6 wrong questions**. Q66-Q71 said
+*father : son = 2:4* (and 3:5, 2:3, 4:5, 3:4, 5:6) while the father was older; solving gave negative
+ages −40, −60, −45, −135, −112, −132. The ratios were reversed to 2:1, 5:3, 3:2, 5:4, 4:3, 6:5 and
+the sons are now 20, 36, 30, 108, 84, 110. Q72-Q77 wrote '1x'/'1y'; Q78-Q83 AS explanations were
+lengthened; positions A31 B28 C18 D18 (run 9) became A24 B24 C24 D23 (run 1). Gate PASS 95/0,
+crosscheck A0 C0 E0 F0, quotes **101/101**, blind **25/25**.
+
+- **Check that the answer is possible, not just that it matches the key.** Six negative ages passed
+  every structural check because the key agreed with the explanation. Only solving the question caught it.
+- **A legacy dict schema hides from `deep_check.py`.** Arithmetic has to be the deep check here.
+
+### Batch 500, 212 questions: no wrong key, but a D-heavy file
+
+`data/content/english/vocabulary/synonyms-antonyms.json`, 212 questions: **339 defects**, **0 wrong
+keys**. All 848 options had no Assamese gloss (628 unique words translated). A five-chunk re-scan found
+**107 questions with duplicate Assamese glosses** (two or more options sharing one gloss) and gave each a
+distinct context gloss; Q22 Desert and Q159 Light were context-wrong. Q76's keyed 'Tangle' was
+inside the stem word 'Entangle' (rule A), so the option became 'Twist'. 17 AS explanations were
+lengthened. The file's **A18 B32 C72 D90** spread (run 15) was rebalanced to **A53 B53 C53 D53** (run 1).
+Gate PASS 212/0, crosscheck A0 C0 E0 F0, no removal 212->212, coverage PASS, quotes **213/213**, deep
+check **111 OK / 1 QUOTE / 100 ANSWER**, blind **25/25**.
+
+- **A substring can trigger rule A.** 'Tangle' is inside 'Entangle'; the answer looked fine but the gate
+  was right. Rename the option rather than argue with the check.
+- **The odd-one-out pattern makes the key easy, but positions can still be broken.** D had 90 keys and a
+  run of 15; interleaving fixed it without touching the keyed text.
+
+### Batch 499, 60 questions: one wrong key and three second-valid orders
+
+`data/content/english/vocabulary/sentence-rearrangement.json`, 60 questions: **64 defects**, **1 wrong
+key**. Q8's key RSPQ put export before packing; its own explanation said Q before P, so the key became
+RSQP. Q19, Q37 and Q56 each had a second order that also read well; the non-key option was replaced with
+a clearly illogical order. All 240 options were bare Latin sequences and are now transliterated into
+Assamese. Gate PASS 60/0, crosscheck A0 C0 E0 F0, positions A15 B15 C15 D15 (run 2), no removal 60->60,
+coverage PASS, quotes **64/64**, deep check **0 OK / 60 ANSWER** (ordering is logic, not a word fact),
+blind **25/25**.
+
+- **Ordering questions need all four orders read.** Q8's key contradicted its own explanation, and
+  Q19/Q37/Q56 had a distractor that also worked. Read each option as a paragraph, not as a letter string.
+- **A wrong order is easy to miss when every sentence is true.** Q19's C, Q37's A and Q56's A all read
+  naturally; only the sequence of cause and conclusion exposed them.
+
+### Batch 498, 210 questions: two keys were not exact
+
+`data/content/english/vocabulary/one-word-substitution.json`, 210 questions: **221 defects**, **2 keyed
+answers not exact for the wording** (Q47 Spinster, Q77 Virtuoso; both stems made exact), **1 ambiguous
+distractor** (Q92 Obscure -> Notorious), and **3 negative stems** (Q21/Q37/Q92), rewritten positively. All 840
+options had no Assamese gloss (418 unique words translated), and five AS explanations were too short.
+Gate PASS 210/0, crosscheck A0 C0 E0 F0, positions A53 B52 C52 D53 (run 1, no rebalance), no removal
+210->210, coverage PASS, quotes **213/213**, deep check **76 OK / 1 QUOTE / 133 ANSWER**, blind **25/25**.
+
+- **A clean key file can still fail the gate.** The first pass found no wrong key; the re-scan found Q47 and
+  Q77 were not exact for their stems. Read the gate output before assuming a wrong key, but do not trust a
+  clean first pass either.
+- **Rule E catches positive answers behind negative stems.** "What is not..." with a positive noun
+  ("Hypocrite") is banned; rewrite the stem positively ("something other than what he really is").
+- **"Spinster" is not any unmarried woman, and "virtuoso" is not a perfect example.** Q47 needed the
+  older-woman qualifier; Q77 needed outstanding talent/ability. A key can be the best option and still be
+  inexact for the stem.
+- **418 unique words, 840 options.** Translate the repeated distractors once; no option was left in English.
+
+### Batch 497, 216 questions: the missing "the" changes the idiom
+
+`data/content/english/vocabulary/idioms-phrases.json`, 216 questions: **224 defects** (3 wrong keys, 3
+nonstandard idiom forms, 216 language, 2 explanations), **864 options translated**, blind **25/25**. Gate PASS 216/0, crosscheck
+A0 C0 E0 F0, positions A54 B54 C54 D54 (run 1), no removal 216->216, coverage PASS, quotes **222/222**,
+deep check **28 OK / 188 ANSWER**.
+
+- **"Out of question" is not "out of the question".** Q124 quoted the bare form but keyed the meaning
+  "impossible", which belongs to the form with "the". The stem, answer and explanation now use
+  "Out of the question". A missing article can change an idiom completely.
+- **The re-scan found five more.** Q26 "Green horn" -> "Greenhorn"; Q116 "Jack of all trades" -> the full
+  proverb "Jack of all trades, master of none"; Q118 "mountain of" -> "mountain out of"; Q156 "the second
+  fiddle" -> "second fiddle"; Q171's "all in all" option wrongly included the "be-all and end-all" sense.
+- **216 questions, 864 options, 265 unique meanings.** Translating the repeated distractors once and reusing
+  the translation kept the file consistent; no option was left in English.
+- **A 216-question file needs a full key read, not a spot check.** The first pass found Q124; the re-scan
+  found five more. The 25-question blind sample (seed 497) confirmed 25/25.
+- **The English-language idioms table only covers 23 of the 216 idioms.** The rest use the page's definition
+  of an idiom; the meanings are standard dictionary senses.
+
+### Batch 496 re-scan, 71 questions: two "errors" were standard English
+
+The owner asked why batch 496 reported 0 wrong answers. A second independent pass changed **Q50** and **Q58**
+from A to **D (No error)**:
+
+- Q50 "He talks as if he knows everything": indicative "knows" is standard when the situation is presented as
+  possibly true; only the counterfactual needs "knew". Wikipedia: "Vic even talks about Latka as if he knows
+  him personally."
+- Q58 "He died from cancer": "died from cancer" is standard alongside "died of cancer". Wikipedia: "Maslow
+  died from cancer in a therapy facility in West Hills".
+
+Lesson: a textbook rule can be narrower than real usage. When a keyed "error" is a usage preference
+("as if he knows", "died from cancer", "neither of them are"), check edited prose before keying it wrong.
+The two keys were moved to D and both explanations rewritten. Gate PASS 71/0, positions A17 B18 C18 D18,
+quotes 73/73, blind 71/71.
+
+### Batch 495, 42 questions: a simple sentence can hide a compound predicate
+
+`data/content/english/sentence-structure/types-of-sentences.json`, 42 questions: **8 defects** (3 second
+true options, 1 rule-A stem, 2 untranslated option sets, 1 schema, 1 explanation), **168 options
+glossed**, blind **42/42**. Gate PASS 42/0, crosscheck A0 C0 E0 F0, positions A11 B10 C10 D11 (run 1),
+no removal 42->42, coverage PASS, quotes **49/49**, deep check **28 OK / 14 ANSWER**.
+
+- **One subject + two verbs is still a simple sentence.** "He came home and slept", "He is poor but
+  honest" and "He was ill and stayed at home" all have a compound predicate, so they were also valid
+  simple sentences in Q23/Q29/Q30. Give the second clause its own subject ("his brother slept") or a
+  comma + pronoun ("and he stayed") to make the compound reading unambiguous.
+- **"Identify the subject" prints the subject.** Q35 quoted "The old man walks slowly" and the answer was
+  "The old man"; the stem now describes the sentence ("about an old man walking slowly") without
+  printing the answer.
+- **Q41 was another dict-of-lists schema** with a tautological explanation; normalize to `{en, as}` and
+  say what the punctuation does, not just repeat "exclamatory".
+
+### Batch 494, 41 questions: the correct sentence cannot be quoted in the stem
+
+`data/content/english/sentence-structure/punctuation.json`, 41 questions: **24 defects** (15 rule-A
+stems, 1 duplicate, 2 schema, 7 second-true options), **164 options glossed**, blind **41/41**. Gate PASS
+41/0, crosscheck A0 C0 E0 F0, positions A10 B11 C10 D10 (run 1), no removal 41->41, coverage PASS,
+quotes **62/62**, deep check **14 OK / 27 ANSWER**.
+
+- **"Choose the correctly punctuated sentence: 'raw'" quotes the answer.** The raw sentence is the
+  answer minus its punctuation, so all 15 flagged. Replace with a targeted instruction ("Which sentence
+  uses a comma after the interjection?"), not with a shorter quote.
+- **A duplicate can hide in a different wording.** Q39 repeated Q2 word for word; it was replaced with a
+  day-capitalisation question ("We met on Monday."), a fact the file did not test.
+- **Punctuation options are English sentences.** Translating them would erase the punctuation contrast.
+  The AS gloss is the English sentence plus a neutral Assamese description of its marks ("প্ৰশ্নবোধক
+  চিন", "সমাপ্তি চিন", "কমা", "apostrophe", "hyphen", "প্ৰথম আখৰ সৰু"), never "শুদ্ধ"/"ভুল", so it does
+  not reveal the key.
+- **Several styles are also correct.** "Yes!", "Yours faithfully.", "Dr Bora", "The cat's sleeping.",
+  "Well done.", "How strange that he left." and the Oxford comma in "Delhi, Agra, and Jaipur" all made a
+  second option correct; each was changed to a clearly wrong form.
+
+### Batch 493, 41 questions: identification stems print the clause
+
+`data/content/english/sentence-structure/clauses.json`, 41 questions: **18 defects** (11 rule-A stems,
+1 meta-stem, 2 schema, 4 second-true options), **164 options glossed**, blind **41/41**. Gate PASS 41/0,
+crosscheck A0 C0 E0 F0, positions A10 B11 C10 D10 (run 1), no removal 41->41, coverage PASS, quotes
+**59/59**, deep check **28 OK / 13 ANSWER**.
+
+- **"Identify the clause" prints the clause.** Q3/Q4/Q5/Q10/Q13/Q16/Q18/Q19/Q21 quoted the sentence and
+  the answer was one of its parts. Ask "Which part can stand alone / shows the purpose / tells when /
+  states the condition / states the result / shows concession?" instead.
+- **A definition can print its answer word.** Q12 said "modifies a verb, an adjective or another
+  adverb" and asked for "adverb"; "another word of the same class" clears it.
+- **"The above sentence" is a meta-stem.** Q11 was rewritten as a standalone question about a clause
+  introduced by "who".
+- **"Whether he will come is doubtful" and "I doubt that he will come" are correct.** Q22/Q24 needed
+  their other option changed. "Tell me when/where you want" is also grammatical, so Q25 got a second
+  clause ("I will buy it"). "I called him but he did not come" is both declarative and compound, so Q38's
+  "Declarative" became "Interrogative".
+- **Dict-of-lists options are a schema defect.** Q39/Q40 were normalized to a list of `{en, as}`.
 
 ### Batch 492, 211 questions: identification stems print the answer
 

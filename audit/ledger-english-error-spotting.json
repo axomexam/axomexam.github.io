@@ -1,0 +1,26 @@
+{
+  "batch": 496,
+  "file": "data/content/english/vocabulary/error-spotting.json",
+  "date": "2026-12-19",
+  "mode": "deep check, full-file scan, 71 questions",
+  "summary": {
+    "scanned": 71,
+    "wrong_key": 2,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 71,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 73,
+    "factual_wrong": 2,
+    "structural_fixes": 71,
+    "options_translated": 284,
+    "total_corrections": 73,
+    "explanation_rewrites": 2,
+    "rebalanced": 1,
+    "blind_reaudit": "full-file 71/71 after the re-scan",
+    "deep_check": "14 OK / 57 ANSWER; rule quotes 73/73 OK",
+    "verified_rows": 71
+  },
+  "note": "Error spotting, 71 questions. Re-scan changed two keys: Q50 ('as if he knows') and Q58 ('died from cancer') are standard English and are now 'No error'. The other 69 keys stand. The file also needed 284 options glossed and a rebalance to A17 B18 C18 D18."
+}
