@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 477 ledgers (batch numbers 1 to 478, **383 was never used**) |
+| Audited with a ledger | 478 ledgers (batch numbers 1 to 479, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 5 files, 125 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-5 done, 5 left) |
-| Questions scanned | 16,591 |
+| Left | 4 files, 100 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-6 done, 4 left) |
+| Questions scanned | 16,616 |
 | Wrong answers fixed | 701, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,596 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,365 |
+| Structural fixes (answer text did not match its option) | 3,597 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 14,390 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/physics/set-6.json` (batch 479) |
+| Next file, alphabetically | `data/mock-test/science/physics/set-7.json` (batch 480) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,29 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 479, a textbook phrase may not be on Wikipedia
+
+`science/physics/set-6.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **1 structural fix**,
+10 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q23's option was a school phrase.** "Equal distances in equal intervals of time" is the textbook
+  definition of uniform motion, but no page carries it. The stem is now "Uniform motion means motion
+  with?" and the key "Constant velocity in a straight line", the Linear motion page's phrase. Key index
+  D unchanged.
+- **Q2's "screw gauge" is on Micrometer (device).** The sentence is "a device incorporating a calibrated
+  screw for accurate measurement of the size of components".
+- **Q4's "fundamental quantity" is not on Physical quantity.** The SI base unit page's "seven SI base
+  units" supports mass as a base quantity.
+- **Q8/Q12 are on Acceleration.** It carries "at rest or moving at constant velocity" and "starts from a
+  standstill (zero velocity)".
+- **Q11's formula is not printed as text.** The Equations of motion page names u, v, a and t; the answer
+  "v = u + at" has no significant word, so the deep check passes on the quote.
+- **Q15's "millimetre" is not on Ruler.** The Millimetre page shows a "ruler with millimetre and
+  centimetre marks".
+- **Q21's M L T⁻² is a math template.** The Dimensional analysis page says "the dimension of the physical
+  quantity force" and writes M L T−2.
+- **Explanations.** 23 of 25 failed the first pass; all 25 were rewritten, EN 100-138, AS 100-126.
 
 ### Batch 478, a textbook value can be out of date
 
