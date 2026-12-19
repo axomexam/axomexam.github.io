@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 463 ledgers (batch numbers 1 to 464, **383 was never used**) |
+| Audited with a ledger | 464 ledgers (batch numbers 1 to 465, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 19 files, 475 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (set 1 done, 9 left), then `science/physics` (10) |
-| Questions scanned | 16,241 |
+| Left | 18 files, 450 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-2 done, 8 left), then `science/physics` (10) |
+| Questions scanned | 16,266 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,015 |
+| Explanations improved | 14,040 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/chemistry/set-2.json` (batch 465) |
+| Next file, alphabetically | `data/mock-test/science/chemistry/set-3.json` (batch 466) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,31 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 465, the page's formula for bleaching powder is Ca(OCl)2
+
+`science/chemistry/set-2.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 formula correction, 2 precision names, 15 Assamese language fixes, **0 swaps**, **25 of 25 sourced**,
+blind **25/25**.
+
+- **CaOCl2 is not the page's formula.** The calcium hypochlorite page gives Ca(ClO)2, also written
+  Ca(OCl)2, and calls it the main active ingredient of bleaching powder. Q11 now uses Ca(OCl)2. The
+  traditional empirical formula is defensible, but the page does not carry it.
+- **Formula templates force the page's names.** Calcium sulfate says the hemihydrate CaSO4·½H2O is
+  plaster of Paris, but the fraction renders as a template, so Q7 uses "calcium sulfate hemihydrate".
+  Sodium carbonate says sodium carbonate decahydrate (Na2CO3·10H2O) is washing soda, but the formula
+  is split by spaces, so Q9 uses "sodium carbonate decahydrate".
+- **Thirteen option sets were bare formulae.** CO2, H2SO4, CaSO4, Na2CO3, NaHCO3, NH3 and the rest
+  now carry Assamese readings in brackets, the SEBI pattern. pH and LPG in Assamese stems became
+  পি এইচ and এল পি জি. 60 Assamese fields carry a formula with its reading; none is bare Latin only.
+- **Oxygen does not say "supports combustion".** The page says Lavoisier correctly characterized the
+  role oxygen plays in combustion; Q1 uses that sentence.
+- **Aqua regia needs the concentrated-acid sentence.** The page says "upon mixing of concentrated
+  hydrochloric acid and concentrated nitric acid".
+- **Natural gas is "primarily methane (95%)" and LPG is "specifically propane, butane and
+  isobutane"** - both exact page sentences.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 103-145 and
+  AS 100-142, with AS >= 0.85 x EN.
 
 ### Batch 464, chemical symbols keep the symbol but gain an Assamese reading
 
