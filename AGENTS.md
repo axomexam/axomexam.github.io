@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 475 ledgers (batch numbers 1 to 476, **383 was never used**) |
+| Audited with a ledger | 476 ledgers (batch numbers 1 to 477, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 7 files, 175 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-3 done, 7 left) |
-| Questions scanned | 16,541 |
+| Left | 6 files, 150 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-4 done, 6 left) |
+| Questions scanned | 16,566 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,595 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,315 |
+| Explanations improved | 14,340 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/physics/set-4.json` (batch 477) |
+| Next file, alphabetically | `data/mock-test/science/physics/set-5.json` (batch 478) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,26 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 477, the answer can be on a neighbouring page
+
+`science/physics/set-4.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+2 precision wordings, 8 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q4's "metre" is not on the Wavelength page.** The page gives 380-750 nm and "17 m" but never says
+  "metre is the unit". The Metre page says "SI unit of length"; that is the source.
+- **Q5's relation is rearranged.** Wavelength writes "λ = v/f", which is the same as v = f λ. Do not
+  reject the answer because the page writes the other form.
+- **Q8/Q11 needed page wording.** "Harmful ultraviolet rays" and "Fast moving electrons" scored 0.67 and
+  0.33 because "harmful" and "moving" are not on the pages; the options now say "Ultraviolet radiation"
+  and "High-speed electrons".
+- **Q21 needs Displacement.** "Along a straight line from the initial position to the final position" is
+  the condition for distance = displacement.
+- **Q24 needs Kinematics.** The page says "Δr is the area under a velocity–time graph"; the Acceleration
+  and Speed pages do not.
+- **Assamese digits slipped in again.** I wrote এম১ এম২ and কিউ১ কিউ২; the gate caught them, and they
+  are now m1, m2, q1, q2.
+- **Explanations.** 14 of 25 failed; all 25 were rewritten, EN 100-158, AS 100-145.
 
 ### Batch 476, an explanation can be wrong while the key is right
 
