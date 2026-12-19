@@ -1,0 +1,83 @@
+{
+ "batch": 458,
+ "file": "data/mock-test/science/biology/set-5.json",
+ "subject": "Science (Biology, Set 5, cell biology, ecology, Assam wildlife and public health)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 3,
+  "duplicate_fact": 0,
+  "defects_total": 34,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 34,
+  "explanation_rewrites": 25,
+  "language_fixes": 5,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence or infobox entry. No wrong key and no structural defect. Three over-claims were tightened: Q0 dropped taxonomy (Linnaeus, not Aristotle), Q10 says healthy ecosystem instead of always, and Q15 is scoped to India because the golden langur also lives in Bhutan. Q5 now says small molecules because the Vacuole page does not say dissolved substances. Five bare-Latin Assamese fields were transliterated: DNA, CO2, ORS, BCG and DPT. All 25 explanations failed and were rewritten."
+ },
+ "defects": [
+  {"q": 0, "type": "over_claim", "detail": "stem said father of modern biology / taxonomy; the father of modern taxonomy is Linnaeus, not Aristotle, and Linnaeus is not an option"},
+  {"q": 10, "type": "over_claim", "detail": "stem said the energy pyramid is always upright; the source says necessarily upright in healthy ecosystems"},
+  {"q": 15, "type": "over_claim", "detail": "stem said golden langur is found mainly in Assam; the source gives western Assam and Bhutan, so the stem is now scoped to India"},
+  {"q": 5, "type": "precision", "detail": "option said water and dissolved substances; the Vacuole page says water and small molecules and does not use dissolved"},
+  {"q": 5, "type": "language", "detail": "bare Latin DNA in the Assamese option; now ডি এন এ"},
+  {"q": 7, "type": "language", "detail": "bare Latin CO2 in the Assamese option; now কাৰ্বন ডাইঅক্সাইড"},
+  {"q": 20, "type": "language", "detail": "bare Latin ORS in the Assamese question; now অ’ আৰ এছ"},
+  {"q": 21, "type": "language", "detail": "bare Latin BCG in the Assamese question; now বি চি জি"},
+  {"q": 22, "type": "language", "detail": "bare Latin DPT in the Assamese question; now ডি পি টি"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, the shortest at 24 characters"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [0, 10, 15],
+  "option_rewrites": [5],
+  "language_option_rewrites": [5, 7],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 5,
+  "wrong_glosses": [],
+  "note": "Q5 DNA, Q7 CO2, Q20 ORS, Q21 BCG and Q22 DPT transliterated; no two options in one question share a gloss"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.78), every AS explanation >= 100 chars, digits ASCII, no bare Latin left in Assamese fields",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 458,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "options shuffled with random.seed(458), key hidden, answers recorded as option text"
+ },
+ "strict_extra": {
+  "aristotle_is_not_the_father_of_modern_taxonomy": "Linnaeus is the father of modern taxonomy; Aristotle is the father of biology and zoology, so the stem now names those two fields and the key Aristotle stays",
+  "energy_pyramid_qualifier": "the Ecological pyramid page says energy pyramids are necessarily upright in healthy ecosystems; the stem no longer says always",
+  "golden_langur_range": "the golden langur lives in western Assam and Bhutan, so mainly is true only inside India; the stem now says In India",
+  "lysosome_label": "the Lysosome page does not use suicide bags; Outline of cell biology says they are popularly referred to as suicide bags or suicide sacs of the cell",
+  "state_animal_source": "the Assam infobox lists the state mammal as the Indian rhinoceros; the List of Assam state symbols page has a State animal row but its table is not reachable through plain()",
+  "state_bird_source": "the Assam page says for the state bird, the white-winged wood duck, Assam is a globally important area",
+  "vacuole_wording": "the Vacuole page says containing water in plant cells and containing small molecules; dissolved substances was not on the page",
+  "vaccines": "BCG is against tuberculosis, DPT is against diphtheria, pertussis and tetanus, and Pulse Polio uses oral polio vaccine usually given as two drops",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 456 ledgers (batch numbers 1 to 457, **383 was never used**) |
+| Audited with a ledger | 457 ledgers (batch numbers 1 to 458, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 26 files, 650 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-4 done, 6 left), then chemistry (10), physics (10) |
-| Questions scanned | 16,066 |
+| Left | 25 files, 625 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-5 done, 5 left), then chemistry (10), physics (10) |
+| Questions scanned | 16,091 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,840 |
+| Explanations improved | 13,865 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-5.json` (batch 458) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-6.json` (batch 459) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,30 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 458, a label can live on another page
+
+`science/biology/set-5.json`, deep mode: **0 wrong keys**, **0 structural defects**, 3 over-claims tightened,
+1 precision wording, 5 transliterations, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A textbook label may sit on a different article.** The Lysosome page never says "suicide bags"; the
+  Outline of cell biology page does ("popularly referred to as 'suicide bags' or 'suicide sacs' of the
+  cell"). Q3 is sourced there and the key stays.
+- **A slash can join two different fathers.** The old Q0 said "father of modern biology / taxonomy".
+  Linnaeus is the father of modern taxonomy, not Aristotle, and Linnaeus is not an option. The stem now
+  says "father of biology and zoology", which the Aristotle page supports.
+- **"Always" is stronger than the source.** The Ecological pyramid page says "necessarily upright in
+  healthy ecosystems", so Q10 now says "In a healthy ecosystem, the pyramid of energy is?".
+- **A range that crosses a border needs a scope.** The golden langur lives in western Assam **and**
+  Bhutan, so Q15 now says "In India, the golden langur is found mainly in?".
+- **"Dissolved substances" was not on the Vacuole page.** It says "containing water in plant cells" and
+  "containing small molecules", so Q5's option now says "Water and small molecules".
+- **Bare Latin can hide in `question_as`, not only `options_as`.** ORS, BCG and DPT were all in Assamese
+  questions. Scan every Assamese field for `[A-Za-z]` before closing a batch.
+- **The Assam state-symbol table is not reachable through `plain()`.** The List of Assam state symbols
+  page has a "State animal" row, but the table is cut off; the Assam infobox carries "mammal Indian
+  rhinoceros" and the prose names the white-winged wood duck as the state bird.
+- **25 of 25 explanations failed again**, the shortest at 24 characters; all were rewritten.
 
 ### Batch 457, the page's scope tightens the stem
 
