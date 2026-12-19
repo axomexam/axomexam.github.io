@@ -1,0 +1,106 @@
+{
+ "batch": 483,
+ "file": "data/mock-test/science/physics/set-10.json",
+ "subject": "Science (Physics, Set 10, electricity and magnetism)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on, strict (every key treated as suspect)",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 4,
+  "over_claim": 0,
+  "precision": 1,
+  "duplicate_fact": 0,
+  "defects_total": 32,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 4,
+  "total_corrections": 32,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Strict pass: all 25 keys are correct and the crosscheck is clean. Four questions had to be moved to the pages' own claims. Q3's tin-lead alloy is true but the Fuse page lists zinc, copper, silver, aluminium and never tin-lead, so Q3 now asks the page's claim (the element melts on excess current). Q2's domestic parallel wiring is not on any page, so it now asks the Series and parallel circuits lead. Q13/Q14's ideal zero/infinite is not on the Ammeter/Voltmeter pages, which say low/high. Q16's mutual induction became the Transformer page's electromagnetic induction. Q20's Assamese SI is transliterated. All 25 explanations rewritten."
+ },
+ "defects": [
+  {"q": 2, "type": "structural", "detail": "domestic parallel wiring is on no page; stem moved to the Series and parallel circuits lead"},
+  {"q": 3, "type": "unsourced", "detail": "tin-lead is not on the Fuse page; question moved to the page's melts-on-excess-current claim"},
+  {"q": 13, "type": "structural", "detail": "ideal zero resistance is not on the Ammeter page (it says low)"},
+  {"q": 14, "type": "structural", "detail": "ideal infinite resistance is not on the Voltmeter page (it says high)"},
+  {"q": 16, "type": "precision", "detail": "mutual induction -> electromagnetic induction (page word)"},
+  {"q": 20, "type": "language", "detail": "bare SI -> এছ আই"},
+  {"q": "0-24", "type": "tautology", "detail": "all 25 explanations failed; all 25 were rewritten"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [{"q": 3, "was": "Tin and lead", "now": "Melts when too much current flows"}],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [
+   {"q": 2, "was": "In domestic wiring, household appliances are connected in?", "now": "Two-terminal components can be connected in series or?"},
+   {"q": 3, "was": "The wire used in an electric fuse is made of an alloy of?", "now": "The essential part of an electric fuse is a metal wire that?"},
+   {"q": 13, "was": "The ideal resistance of an ammeter is?", "now": "An ammeter is connected in series and usually has what resistance?"},
+   {"q": 14, "was": "The ideal resistance of a voltmeter is?", "now": "A voltmeter is connected in parallel and usually has what resistance?"}
+  ],
+  "option_rewrites": [
+   {"q": 3, "was": "Iron and nickel / Aluminium / Copper and zinc / Tin and lead", "now": "Does not melt at any current / Stores electric charge / Produces light when current flows / Melts when too much current flows"},
+   {"q": 13, "was": "Zero", "now": "Low"},
+   {"q": 14, "was": "Infinite", "now": "High"},
+   {"q": 16, "was": "Mutual induction", "now": "Electromagnetic induction"}
+  ],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 1,
+  "note": "Q20's SI transliterated to এছ আই; 0 Latin letters and 0 Devanagari letters left in the Assamese fields."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C7 D5, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.73), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 483,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(483), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "current": "the Electric current page says flow of charged particles",
+  "resistance": "the resistance page gives length and cross-sectional area",
+  "parallel": "the Series and parallel circuits page says can be connected in series or parallel",
+  "fuse": "the Fuse page says a metal wire that melts when too much current flows",
+  "plating": "the Electroplating page says direct electric current",
+  "bell": "the Electric bell page says functions by means of an electromagnet",
+  "rule": "the Right-hand rule page puts a cylindrical field around a straight wire",
+  "magnet": "the Magnet page says lodestones suspended so they could turn",
+  "cell": "the Electrochemical cell page says convert chemical energy to electricity",
+  "crane": "the Electromagnet page says industrial electromagnet lifting scrap iron",
+  "turns": "the Electromagnet page says thousands of turns of wire",
+  "tungsten": "the Incandescent bulb page names tungsten",
+  "rectifier": "the Rectifier page converts alternating current to direct current",
+  "ammeter": "the Ammeter page says usually has low resistance",
+  "voltmeter": "the Voltmeter page says typically has a high resistance",
+  "ampere": "the Ampere page says one coulomb per second",
+  "transformer": "the Transformer page gives electromagnetic induction",
+  "tarapur": "the Tarapur page says first commercial nuclear power station built in India",
+  "lightning": "the Lightning page says electrostatic discharge",
+  "rod": "the Lightning rod page says conductive materials such as copper",
+  "weber": "the Weber page says SI derived unit of magnetic flux",
+  "induction": "the Electromagnetic induction page says changing magnetic field",
+  "bulb": "the Incandescent bulb page says illumination by Joule heating",
+  "series": "the Fuse page says arranged in series",
+  "dc": "the Direct current page says flow only in one direction",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases"
+ }
+}

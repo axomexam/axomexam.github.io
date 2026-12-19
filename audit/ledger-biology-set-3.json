@@ -1,0 +1,104 @@
+{
+ "batch": 456,
+ "file": "data/mock-test/science/biology/set-3.json",
+ "subject": "Science (Biology, Set 3, plant and animal biology, human physiology)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 29,
+  "explanation_rewrites": 25,
+  "language_fixes": 4,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong key, no structural defect and no unsourced claim. Four Assamese/English language fixes: the fungus spelling, the legume wording, the ptyalin transliteration and the Gallbladder spelling. All 25 explanations failed, the shortest at 24 characters, and all were rewritten."
+ },
+ "defects": [
+  {
+   "q": 2,
+   "type": "language",
+   "detail": "ভঁইকুৰ was the wrong spelling; the Assamese Wikipedia title is ভেঁকুৰ"
+  },
+  {
+   "q": 10,
+   "type": "language",
+   "detail": "শস্য গছ means crop plant; the English says legumes, so the Assamese now says মাহজাতীয় উদ্ভিদ"
+  },
+  {
+   "q": 17,
+   "type": "language",
+   "detail": "টিয়েলিন transliterated ptyalin as ti-yelin; টায়েলিন matches /ˈtaɪəlɪn/"
+  },
+  {
+   "q": 20,
+   "type": "language",
+   "detail": "Gall bladder was written as two words; the article title and lead use Gallbladder"
+  },
+  {
+   "q": "0-24",
+   "type": "tautology",
+   "detail": "25 of 25 explanations failed, the shortest at 24 characters"
+  }
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "language_option_rewrites": [
+   2,
+   17,
+   20
+  ],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 4,
+  "wrong_glosses": [],
+  "note": "Q2 spelling, Q10 stem wording, Q17 transliteration and Q20 English spelling; no two options in one question share a gloss"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {
+  "A": 0,
+  "C": 0,
+  "E": 0,
+  "F": 0
+ },
+ "positions": {
+  "before": "ABCDABCDABCDABCDABACDABCD, A7 B6 C6 D6, run 2",
+  "after": "unchanged, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.73), every AS explanation >= 103 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 456,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "options shuffled with random.seed(456), key hidden, answers recorded as option text"
+ },
+ "strict_extra": {
+  "the_largest_flower_carries_its_qualifier": "Rafflesia arnoldii is the largest singular flower; the titan arum has a larger inflorescence but not a larger single flower, so the option Rafflesia is correct",
+  "the_largest_ocean_animal_is_the_largest_animal_ever": "the blue whale page says it is the largest animal known to have ever existed, which covers the ocean wording",
+  "the_rhino_share_is_dated": "the Indian rhinoceros page gives the 2008 census: 2,613 of 2,885 Assam rhinos were in Kaziranga, so mainly found there is supported and dated",
+  "stomata_are_on_leaves_stems_and_other_organs": "the Stoma page says leaves, stems and other organs, and that most tree species have stomata only on the lower leaf surface; mainly on leaves is safe",
+  "the_assamese_gill_word": "as.wikipedia writes মাছে ফুলৰ সহায়ত উশাহ লয়; কানকোষ is retained as the specific textbook term because ফুল also means flower, and no option inside one question shares a gloss",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

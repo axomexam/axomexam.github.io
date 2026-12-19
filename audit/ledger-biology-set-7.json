@@ -1,0 +1,74 @@
+{
+ "batch": 460,
+ "file": "data/mock-test/science/biology/set-7.json",
+ "subject": "Science (Biology, Set 7, human body systems, skeleton and senses)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 1,
+  "duplicate_fact": 0,
+  "defects_total": 26,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 26,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong key, no unsourced claim and no structural defect. Q3 was tightened from breathing to gas exchange because the Respiratory system page defines the system by gas exchange. Q4's 72 bpm is on the Heart page; the Heart rate page gives the 60-100 range. Q11's elbow is on the Elbow page because the Hinge joint page does not name it. All 25 explanations failed and were rewritten; several Assamese ones needed extra passes to reach 100 characters."
+ },
+ "defects": [
+  {"q": 3, "type": "precision", "detail": "the stem said responsible for breathing; the Respiratory system page defines the system by gas exchange, so the stem now says gas exchange"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [3],
+  "option_rewrites": [],
+  "language_option_rewrites": [],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 0,
+  "wrong_glosses": [],
+  "note": "no bare Latin in Assamese fields and no two options in one question share a gloss"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 2",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.78), every AS explanation >= 100 chars, digits ASCII, no bare Latin in Assamese fields",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 460,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(460), key hidden, answers recorded as option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "gas_exchange_wording": "the Respiratory system page says the system consists of organs used for gas exchange, so Q3 now asks gas exchange rather than breathing",
+  "72_bpm_source": "the Heart page says the adult heart beats at a resting rate close to 72 beats per minute; the Heart rate page gives the 60-100 range, so 72 would not have been sourced there",
+  "elbow_hinge_source": "the Hinge joint page does not name the elbow; the Elbow page says the elbow joint is a hinge joint between the arm and the forearm",
+  "skeleton_source": "the Skeleton page says vertebrate skeletons are typically composed of bones and cartilages",
+  "cerebellum_source": "the Cerebellum page says cerebellar damage produces disorders in fine movement, equilibrium, posture, and motor learning",
+  "gas_exchange_formula": "the Gas exchange sentence has chemical formula parentheticals, so the quote skips them with an ellipsis",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

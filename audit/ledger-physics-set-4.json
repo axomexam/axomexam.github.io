@@ -1,0 +1,88 @@
+{
+ "batch": 477,
+ "file": "data/mock-test/science/physics/set-4.json",
+ "subject": "Science (Physics, Set 4, gravitation, waves, modern physics, optics, kinematics)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 2,
+  "duplicate_fact": 0,
+  "defects_total": 35,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 35,
+  "explanation_rewrites": 25,
+  "language_fixes": 8,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and the crosscheck is clean. No key index changed. Q8's option 'Harmful ultraviolet rays' and Q11's 'Fast moving electrons' were reworded to the pages' 'Ultraviolet radiation' and 'High-speed electrons'. Q4's source moved to the Metre page. The rest was readings for the gravitation formula, T = 2π√(L/g), T ∝ √L, SI, v = f λ, g, X-ray, UV and n = c/v, plus all 25 explanations."
+ },
+ "defects": [
+  {"q": 8, "type": "precision", "detail": "'Harmful ultraviolet rays' reworded to 'Ultraviolet radiation' (page wording)"},
+  {"q": 11, "type": "precision", "detail": "'Fast moving electrons' reworded to 'High-speed electrons' (page wording)"},
+  {"q": 0, "type": "language", "detail": "the gravitation formula and its distractors were bare Latin"},
+  {"q": 2, "type": "language", "detail": "g and T = 2π√(L/g) were bare Latin"},
+  {"q": 3, "type": "language", "detail": "T = 2π√(L/g) and T ∝ √L were bare Latin"},
+  {"q": 4, "type": "language", "detail": "SI was bare Latin"},
+  {"q": 5, "type": "language", "detail": "v, f, λ and the four equations were bare Latin"},
+  {"q": 8, "type": "language", "detail": "X-ray and UV were bare Latin"},
+  {"q": 10, "type": "language", "detail": "He²⁺ was bare Latin"},
+  {"q": 16, "type": "language", "detail": "n = c/v was bare Latin"},
+  {"q": "0-24", "type": "tautology", "detail": "14 of 25 explanations failed; all 25 were rewritten"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "precision_rewrites": [
+   {"q": 8, "was": "Harmful ultraviolet rays", "now": "Ultraviolet radiation"},
+   {"q": 11, "was": "Fast moving electrons", "now": "High-speed electrons"}
+  ],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 8,
+  "wrong_glosses": [],
+  "note": "17 Assamese fields carry a formula or symbol with its reading. Digits are ASCII (m1, m2, q1, q2)."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.70), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 477,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(477), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "pendulum": "the Pendulum page says the period depends on the length and the local strength of gravity",
+  "wave": "the Wavelength page gives λ = v/f, which is v = f λ",
+  "metre": "the Metre page says it is the SI unit of length, so the wavelength unit is the metre",
+  "ultraviolet": "the Ozone layer page says it absorbs most of the Sun's ultraviolet radiation",
+  "beta": "the Beta particle page says high-energy, high-speed electron",
+  "fission": "the Nuclear fission page says the nucleus splits into two or more smaller nuclei",
+  "fibre": "the Optical fiber page says light is kept in the core by total internal reflection",
+  "graph": "the Kinematics page says Δr is the area under a velocity–time graph",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases"
+ }
+}

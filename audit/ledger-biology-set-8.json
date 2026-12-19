@@ -1,0 +1,85 @@
+{
+ "batch": 461,
+ "file": "data/mock-test/science/biology/set-8.json",
+ "subject": "Science (Biology, Set 8, nutrition, vitamins and diseases)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 2,
+  "precision": 2,
+  "duplicate_fact": 0,
+  "defects_total": 33,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 33,
+  "explanation_rewrites": 25,
+  "language_fixes": 44,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong key and no structural defect. Seven stems were tightened: Q0 bones only, Q3 starch and glycogen store, Q4 growth and repair, Q8 and Q9 rich instead of richest, Q16 Assam fever instead of common in Assam, Q20 the definition of obesity. Every vitamin letter in Assamese was transliterated. All 25 explanations failed and were rewritten; many Assamese ones needed extra passes to reach 100 characters."
+ },
+ "defects": [
+  {"q": 0, "type": "precision", "detail": "bones and teeth had no single page; the Bone page supports bones, so the stem now asks bones only"},
+  {"q": 3, "type": "unsourced_claim", "detail": "the Carbohydrate page does not say main source of energy; the stem now asks the starch and glycogen store the page names"},
+  {"q": 4, "type": "unsourced_claim", "detail": "body-building nutrient is a label not on the page; the stem now asks growth and repair"},
+  {"q": 8, "type": "over_claim", "detail": "richest source was stronger than the page, which says citrus fruits are a source; now rich source"},
+  {"q": 9, "type": "over_claim", "detail": "richest source was stronger than the page, which says carrots are a rich source; now rich source"},
+  {"q": 16, "type": "unsourced_claim", "detail": "the page does not say common in Assam; it says Assam gave kala-azar the name Assam fever, so the stem now asks that"},
+  {"q": 20, "type": "precision", "detail": "the page defines obesity as excess body fat, not as caused by excess fat intake, so the stem now asks the definition"},
+  {"q": "0-24", "type": "language", "detail": "44 Assamese fields kept bare Latin vitamin letters; all transliterated"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [0, 3, 4, 8, 9, 16, 20],
+  "option_rewrites": [],
+  "language_option_rewrites": [],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 44,
+  "wrong_glosses": [],
+  "note": "vitamin letters transliterated to এ / বি 1 / বি 2 / বি 3 / বি 9 / বি 12 / চি / ডি / ই / কে; no bare Latin left and no two options in one question share a gloss"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A6 B6 C7 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.84), every AS explanation >= 100 chars, digits ASCII, no bare Latin in Assamese fields",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 461,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(461), key hidden, answers recorded as option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "bones_vs_teeth": "the Bone page says bones store calcium and phosphorus; no single page carries bones and teeth together, so Q0 names bones",
+  "main_energy_source": "the Carbohydrate page does not use main source of energy; it says polysaccharides are an energy store, starch and glycogen",
+  "body_building_label": "the Protein (nutrient) page does not use body-building nutrient; it supports growth and repair through amino acids and protein",
+  "richest_superlatives": "the Vitamin C page says citrus fruits are a source; the Carrot page says carrots are a rich source, not the richest",
+  "assam_claim": "the Visceral leishmaniasis page says Assam gave kala-azar the name Assam fever; it does not say common in Assam",
+  "obesity_definition": "the Obesity page defines excess body fat; it does not single out excess fat intake as the cause",
+  "green_leafy_source": "the Iron page says leaf vegetables; Iron deficiency names dark green leafy vegetables, so Q23 uses that page",
+  "kcal_parentheticals": "the Fat page has non-breaking space markers in the kcal parentheticals, so Q2 skips them with an ellipsis",
+  "lead_not_extracted": "the Chickenpox and Cholera leads were not in the extracted text, so Q17 uses the varicella zoster reactivation sentence and Q18 uses the bacterial short description",
+  "niacin_sentence": "the Pellagra page says classically as a result of niacin (vitamin B3) deficiency",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

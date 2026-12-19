@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 454 ledgers (batch numbers 1 to 455, **383 was never used**) |
+| Audited with a ledger | 482 ledgers (batch numbers 1 to 483, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 28 files, 700 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-2 done, 8 left), then chemistry (10), physics (10) |
-| Questions scanned | 16,016 |
-| Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,790 |
+| Left | **0 files, 0 questions — the whole bank is audited**: `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE, `science/physics` COMPLETE |
+| Questions scanned | 16,716 |
+| Wrong answers fixed | 701, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,602 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; physics set-10's Q2 domestic-parallel, Q3 tin-lead, Q13 ammeter-zero and Q14 voltmeter-infinite claims were all missing from their pages and were moved to the pages' own wording; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 14,490 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-3.json` (batch 456) |
+| Next file, alphabetically | **none — all 28 files are audited** |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,621 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 483, the last file: the page's claim, not the textbook's
+
+`science/physics/set-10.json`, deep mode, strict: **0 wrong keys**, **1 unsourced claim**, **4 structural
+fixes**, 1 precision wording, 1 Assamese fix, **0 swaps**, **25 of 25 sourced**, blind **25/25**. This
+closes all 28 files.
+
+- **Q3's "Tin and lead" is true but not on the Fuse page.** The page lists "zinc, copper, silver,
+  aluminium ... or alloys among these" and never tin-lead. The question now asks the page's own claim:
+  a metal wire that "melts when too much current flows".
+- **Q2's domestic parallel wiring is on no page.** The Series and parallel circuits lead says
+  "can be connected in series or parallel", so the stem now asks that; key C unchanged.
+- **Q13/Q14's "ideal zero/infinite" is not on the Ammeter/Voltmeter pages.** They say "usually has low
+  resistance" and "typically has a high resistance", so both stems now ask the usual resistance and the
+  options are "Low"/"High".
+- **Q16's "Mutual induction"** became the Transformer page's "electromagnetic induction".
+- **Q20's Assamese "SI"** is now "এছ আই"; 0 Latin letters remain.
+
+The lesson: a textbook-true fact still fails when the cited page does not carry it. The fix is to ask
+what the page actually says, not to keep the school wording and hope.
+
+### Batch 482, strict pass: the page's word, not a synonym
+
+`science/physics/set-9.json`, deep mode, strict: **0 wrong keys**, **0 unsourced claims**, **0 structural
+fixes**, 4 precision wordings, 4 Assamese fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q2's "erect" is not the page's word.** Curved mirror says "always virtual ... diminished (smaller),
+  and upright (not inverted)"; the option is now "Virtual, upright and diminished".
+- **Q4's "dentist's head mirror" is not the page's phrase.** Curved mirror says "some dental mirrors use
+  a concave surface"; the option is now "A dental mirror".
+- **Q15's "Steel" is not the page's example.** Speed of sound gives "at 5,120 m/s in iron"; the option
+  is now "Iron" (still a solid, key unchanged).
+- **Q17's "ultrasonic waves" is not the page's phrase.** Bat says "emit ultrasonic sounds"; the option
+  is now "Ultrasonic sounds".
+- **A Devanagari letter hid inside an Assamese word.** Q5's option read "অभিসাৰী" (भ, U+092D) instead
+  of "অভিসাৰী". The Latin scan cannot see this; a Devanagari-letter scan (excluding the shared danda
+  U+0964) now finds 0.
+- **Q8's "টুকৰ মাৰ্নি" is not a word**; twinkling is "টুকুৰি মৰা".
+- **Q9/Q22 gloss collision**: scattering and dispersion were both "বিচ্ছুৰণ". Scattering is now
+  "বিক্ষেপণ".
+- **Q24 is on Lens, not Human eye**, which has no "real" or "inverted" in its plain body.
+
+### Batch 481, the crosscheck reads only the English stem
+
+`science/physics/set-8.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **1 structural fix**,
+3 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q18's Assamese stem printed the answer.** "দুটা ধাতুৰ তাপ-প্ৰসাৰণ সহগ বেলেগ হোৱাৰ বাবে দ্বিধাতুক
+  পটি গৰম কৰিলে বেঁকা হয়, কাৰণ?" contains "তাপ-প্ৰসাৰণ সহগ". The crosscheck reads only the English
+  stem, so the tool said A=0. It now reads "কাৰণ দুয়োটা ধাতুৰ কি বেলেগ?".
+- **Q1's zero work is on Work (physics)**: "this force does zero work because it is perpendicular to
+  the velocity".
+- **Q4's rubber band is on Potential energy**, not Elastic energy: "the action of stretching a spring".
+- **Q6's formula is on Kinetic energy**: "the formula sfrac 1 2 mv 2".
+- **Q8's lead is not on Temperature.** The usable sentence is "reflects the average kinetic energy of
+  the particles", not "proportional to".
+- **Q19's Calorie page has no "CGS" in the plain body.** Use "unit of energy used in nutrition".
+- **Q20 is on Water**, not Ice: "this ice insulates the water below, preventing it from freezing solid".
+- **Explanations.** 24 of 25 failed; all 25 were rewritten, EN 100-149, AS 100-120.
+
+### Batch 480, a true answer can still need the page's word
+
+`science/physics/set-7.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural fixes**,
+2 precision wordings, 2 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q24's "Its midpoint" was true but not the page's word.** The Center of mass page says "if the body
+  has uniform density, it will be located at the centroid"; the option is now "Its centroid", key A.
+- **Q18's "Decreases" is not on Weight.** The Mass versus weight page says "the weight of the bowling
+  ball on the moon would be one-sixth of that on the earth"; the option is now "One-sixth of that on
+  the Earth", key C.
+- **The Friction lead sentence is not in the plain body.** Use "force resisting sliding motion" and
+  "the direction of the frictional force against a surface is opposite to the motion".
+- **Q2 is on Moon**, "about a sixth of Earth's"; Q3 on Gravity of Earth with 9.780 and 9.832 m/s².
+- **Q5's unit is in the Gravitational constant infobox**, written N⋅m²⋅kg⁻².
+- **Q12's quote had to stop at "the object floats at rest because"**; the full sentence is not in the
+  plain body.
+- **Q14 is on Pascal's law**, not Hydraulic brake; Q18 is on Mass versus weight, not Weight.
+- **Explanations.** 24 of 25 failed; all 25 were rewritten, EN 103-154, AS 100-136.
+
+### Batch 479, a textbook phrase may not be on Wikipedia
+
+`science/physics/set-6.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **1 structural fix**,
+10 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q23's option was a school phrase.** "Equal distances in equal intervals of time" is the textbook
+  definition of uniform motion, but no page carries it. The stem is now "Uniform motion means motion
+  with?" and the key "Constant velocity in a straight line", the Linear motion page's phrase. Key index
+  D unchanged.
+- **Q2's "screw gauge" is on Micrometer (device).** The sentence is "a device incorporating a calibrated
+  screw for accurate measurement of the size of components".
+- **Q4's "fundamental quantity" is not on Physical quantity.** The SI base unit page's "seven SI base
+  units" supports mass as a base quantity.
+- **Q8/Q12 are on Acceleration.** It carries "at rest or moving at constant velocity" and "starts from a
+  standstill (zero velocity)".
+- **Q11's formula is not printed as text.** The Equations of motion page names u, v, a and t; the answer
+  "v = u + at" has no significant word, so the deep check passes on the quote.
+- **Q15's "millimetre" is not on Ruler.** The Millimetre page shows a "ruler with millimetre and
+  centimetre marks".
+- **Q21's M L T⁻² is a math template.** The Dimensional analysis page says "the dimension of the physical
+  quantity force" and writes M L T−2.
+- **Explanations.** 23 of 25 failed the first pass; all 25 were rewritten, EN 100-138, AS 100-126.
+
+### Batch 478, a textbook value can be out of date
+
+`science/physics/set-5.json`, deep mode: **1 wrong keyed value**, **0 unsourced claims**, **1 structural fix**,
+3 precision wordings, 10 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q9 said 220 V; India is 230 V.** The India row on Mains electricity by country says "230 V, 50 Hz".
+  The option and explanation now say 230 V; the key index stays B, so the spread is unchanged. A value
+  repeated in every textbook can still be outdated.
+- **Q19 was a negative stem.** "Which is not a unit of energy?" is banned by rule E. It is now "Which
+  is a unit of force?", same key Newton, same distractors.
+- **Q5's compact formula failed the deep check.** "H = I²Rt" is one word, "i2rt", not on the page. The
+  option is now "H = I² × R × t"; the meaning is identical.
+- **Q14 needed the page's term.** The Geostationary orbit page says "one sidereal day", not "24 hours";
+  the option now says that, and the explanation gives the 24-hour approximation.
+- **Q24 needed "body temperature", not "human body temperature".**
+- **Q1/Q2 are two sentences on one page.** Series: "each component has the same electric current
+  through it". Parallel: "both leads of each connected to the same wires".
+- **Q21's exact sentence starts "pressure measurement is ...".** "pressure is ..." is a MISS.
+- **Explanations.** 6 of 25 failed; all 25 were rewritten, EN 100-150, AS 100-124.
+
+### Batch 477, the answer can be on a neighbouring page
+
+`science/physics/set-4.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+2 precision wordings, 8 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q4's "metre" is not on the Wavelength page.** The page gives 380-750 nm and "17 m" but never says
+  "metre is the unit". The Metre page says "SI unit of length"; that is the source.
+- **Q5's relation is rearranged.** Wavelength writes "λ = v/f", which is the same as v = f λ. Do not
+  reject the answer because the page writes the other form.
+- **Q8/Q11 needed page wording.** "Harmful ultraviolet rays" and "Fast moving electrons" scored 0.67 and
+  0.33 because "harmful" and "moving" are not on the pages; the options now say "Ultraviolet radiation"
+  and "High-speed electrons".
+- **Q21 needs Displacement.** "Along a straight line from the initial position to the final position" is
+  the condition for distance = displacement.
+- **Q24 needs Kinematics.** The page says "Δr is the area under a velocity–time graph"; the Acceleration
+  and Speed pages do not.
+- **Assamese digits slipped in again.** I wrote এম১ এম২ and কিউ১ কিউ২; the gate caught them, and they
+  are now m1, m2, q1, q2.
+- **Explanations.** 14 of 25 failed; all 25 were rewritten, EN 100-158, AS 100-145.
+
+### Batch 476, an explanation can be wrong while the key is right
+
+`science/physics/set-3.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **1 structural fix**,
+1 over-claim fixed, 1 precision wording, 1 Assamese gloss fix, **0 swaps**, **25 of 25 sourced**,
+blind **25/25**.
+
+- **Q3's explanation was false while its key was right.** It said "exactly 746 W in the metric (SI)
+  convention". Horsepower gives 1 hp ≈ 745.7 W mechanical and 735.5 W metric. The key 746 W is the
+  rounded mechanical value, so the explanation now says that. Check the explanation's qualifier, not
+  just the key.
+- **Q23's option A was a meta-comment.** "1 J/g°C only in CGS wrongly stated as 4.2" is not a physics
+  value; it is now "1 J/g°C". The key D is unchanged.
+- **Q2 needed the page's wording.** "Rate of doing work" scored 0.67 on the Power page, which says
+  "rate at which work is done"; the option now uses the page phrase.
+- **Q19 needs Electromagnetism.** The Oersted page is about the unit; the sentence "an electric current
+  produces a magnetic field as it flows through a wire" is on Electromagnetism.
+- **Q4, Q6, Q15, Q16, Q24 need their own pages.** Properties of water, Buoyancy, Myopia, Farsightedness
+  and Thermal conductivity each carry the sentence; the general pages do not.
+- **চিহ্ন for lead came back.** The same wrong gloss as batch 475 Q24; now সীছা. Grep for it in the
+  remaining physics sets.
+- **Explanations.** 7 of 25 failed; all 25 were rewritten, EN 93-150, AS 100-147.
+
+### Batch 475, a wrong word can pass the gate
+
+`science/physics/set-2.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+2 Assamese gloss fixes, 14 more symbol readings, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Two Assamese words meant something else.** Q15 used "চুলি" (hair) for furnace; it is now "চুল্লী".
+  Q24 used "চিহ্ন" (mark) for the metal lead; it is now "সীছা". The gate only flagged the bare formulas,
+  not the wrong words, so read the Assamese against the English, not just the gate.
+- **Q5 and Q6 need the colour pages.** The Visible spectrum page gives only 380-750 nm. The Red page says
+  red is at the long-wavelength end; the Violet page says violet is at the short-wavelength end.
+- **Q2/Q3 formulas pass because they have no long words.** The answer text is the formula, the quote is
+  the prose phrase ("kinetic energy", "gravitational potential energy"). Do not force the formula into
+  the quote.
+- **Q19 needs an inference.** Gravity of Earth does not say "zero at the centre"; it says contributions
+  from outside cancel out. The explanation states the step.
+- **Q20/Q21 need neighbouring pages.** The Neutron page has no "no charge" sentence; the Atom page does.
+  The electron-proton equality is on the Atomic number page.
+- **Symbol readings again.** F = ma, p = mv, KE, PE, h, SI, nm, R = V/I, K, g, W = mg, Bq and D2O all
+  needed readings; 36 Assamese fields now carry one.
+- **Explanations.** 5 of 25 failed; all 25 were rewritten with the readings, EN 97-194, AS 101-198.
+
+### Batch 474, physics symbols need readings too
+
+`science/physics/set-1.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+11 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The crosscheck was clean from the start.** No answer in a stem, no negative stem, no duplicate
+  option. The work was all Assamese symbols and explanations.
+- **Physics is symbol-heavy in Assamese.** SI, F = ma, W = F·d, c, V = IR, P = W/t, P = F/A, g, X-ray,
+  AC/DC and atm all needed readings: এছ আই (SI), ভি = আইআৰ (V = IR), এ চি (AC), এক্স-ৰশ্মি. 25 Assamese
+  fields now carry a symbol with its reading.
+- **Q11 needs the Rearview mirror page.** The Curved mirror page only says convex mirrors are used in
+  shops and car parks; the vehicle sentence is on Rearview mirror.
+- **Q17's answer is a symbol.** The Free fall page gives the reason ("gravity is the only force"), not
+  the symbol g; the explanation ties the two.
+- **Assamese digits slipped in once.** I wrote ১৮৯৫ and ১ atm, which the gate caught as
+  `LANG.as_non_ascii_digits`; both are now ASCII 1895 and 1 atm.
+- **Explanations.** 16 of 25 failed the first pass; all 25 were rewritten for consistency, EN 99-147,
+  AS 100-140.
+
+### Batch 473, the answer can hide inside another word
+
+`science/chemistry/set-10.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **1 structural defect**,
+8 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q7's answer was a substring of the stem.** "The next member of the alkane series after methane is?"
+  contains "methane", and "ethane" sits inside it. The stem now asks for "the second member of the alkane
+  series, with two carbon atoms". A substring match is enough; check the keyed word inside longer stem words.
+- **Q5/Q6 are general formulas the pages space out.** The Alkane page says "general formula c n h 2n+2"
+  and the Alkene page "c n h 2n". The answers CnH2n+2 and CnH2n are correct, but `deep_check`'s
+  answer-on-page token test cannot match the unspaced formula. The quotes are on the pages and
+  `verify_quotes` is clean. Report this as a checker limitation, not a content defect.
+- **Q3 needs the Alkane page.** The Methane page never says "saturated"; the Alkane page defines alkanes as
+  saturated hydrocarbons and lists methane.
+- **Q21, Q23 and Q24 need neighbouring pages.** Coke comes from Destructive distillation, vegetable peel
+  from Food loss and waste, and non-biodegradable plastic from Plastic pollution; the element pages do not
+  carry those sentences.
+- **Assamese formulas and symbols again.** CnH2n, -OH, monomer, R/Reduce/Reuse and C2H6 all needed readings;
+  27 Assamese fields now carry a formula with its reading.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 100-128 and
+  AS 100-133, with AS >= 0.81 x EN.
+
+### Batch 472, the ore's name can print the answer
+
+`science/chemistry/set-9.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **1 structural defect**,
+7 precision wordings, 1 Assamese gloss fix, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q13 printed the answer in the stem.** "Zinc blende is an ore of which metal?" contains Zinc. The stem
+  now reads "Sphalerite, also called blende, is an ore of which metal?" and the Sphalerite page describes
+  the ore as a zinc-iron sulfide mineral. Grep a stem for the keyed option's words before clearing it.
+- **Q0 and Q14 are inferences the pages support.** The Aluminium page says "third-most abundant element
+  after oxygen and silicon", not "most abundant metal"; the two above it are non-metals, so the inference
+  is written into the explanation. The Lithium page says "least dense metal", not "lightest"; the
+  explanation ties density to weight.
+- **Q17 needs the Smelting page.** The Carbon page only carries a category tag, so the source for carbon
+  as a reducing agent is Smelting's "the reducing agent is commonly a fossil-fuel source of carbon".
+- **Q20's Assamese gloss was wrong.** "Basic" in basic copper carbonate means alkaline, not fundamental;
+  মৌলিক became ক্ষাৰকীয়. A dictionary sense of "basic" is a trap in chemistry.
+- **Spelling follows the pages again.** Sulfur, Copper sulfate and Hematite replace Sulphur, sulphate
+  and Haematite.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 98-170 and
+  AS 101-147, with AS >= 0.83 x EN.
+
+### Batch 471, the page's spelling is sulfuric and sulfate, and alkaline, not basic
+
+`science/chemistry/set-8.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+6 precision wordings, 4 Assamese symbol fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Spelling follows the cited page.** The pages use sulfur and sulfate, so the options now read
+  Sulfuric acid, Oxides of sulfur and nitrogen, Magnesium sulfate. A British spelling that the cited
+  page does not carry is a precision defect even when the chemistry is right.
+- **Q11's option said Basic solution but the Turmeric page says alkaline.** The page's sentence is
+  "yellow under acid and red under alkaline conditions", so the option is now Alkaline solution.
+  The deep check's answer-on-page score caught this at 0.50.
+- **pH is bare Latin in three stems.** Q0, Q8 and Q16 now read পি এইচ (pH); Q21's NaOH now reads
+  এন এ অ' এইচ (NaOH).
+- **Q18 needs the Ammonia page, not Ammonia solution.** The Ammonia page carries both
+  "ammonium hydroxide" and "ammonia is considered to be a weak base"; the Ammonia solution page
+  has no weak-base sentence.
+- **Q20 is a nuance, not a defect.** The Tannic acid page says tea contains many tannins, not
+  exclusively tannic acid; tannic acid is still one of them, so the key stands and the explanation
+  says so.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 100-143 and
+  AS 101-145, with AS >= 0.80 x EN.
+
+### Batch 470, sodium's valence sentence lives on Alkali metal, not Sodium
+
+`science/chemistry/set-7.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+7 Assamese formula fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The Sodium and Magnesium pages have no valence sentence.** The sources are the Alkali metal page
+  ("an ns1 valence electron configuration") and the Alkaline earth metal page ("two electrons in their
+  valence shell"). Do not force a fact onto an element page that does not carry it.
+- **Co is cobalt, not carbon monoxide.** Q12's fourth option was bare "Co"; it now reads Co (ক'বাল্ট), so
+  the cobalt trap is visible in Assamese as well.
+- **Formula options need a reading.** Q11, Q12, Q18, Q19, Q20 and Q24 had bare CCl4, CO, MgCl2, Al2O3,
+  KMnO4 and H2. Each now carries an Assamese reading; 31 fields carry a formula with its reading, none is
+  bare Latin only.
+- **Q11 CCl4 comes from the chembox.** The Carbon tetrachloride page carries the formula in its chembox and
+  InChI; the quote is the formula string.
+- **The K shell sentence covers Q22 and Q23.** The Electron shell page names the closest shell the K shell
+  and says it holds up to 2 electrons.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 101-143 and
+  AS 100-139, with AS >= 0.88 x EN.
+
+### Batch 469, the cleanest file so far: only explanations failed
+
+`science/chemistry/set-6.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+**0 language defects**, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Every Assamese field was already translated.** 0 Latin letters in the whole Assamese column, so this
+  file needed no symbol gloss and no stem rewrite. It is the first content file with zero text fixes.
+- **The State of matter page carries four keys.** It says solids have tightly packed particles and a
+  definite shape and volume, gases have far-apart freely moving particles, the forces in a solid are
+  strong enough that particles only vibrate, and gas particles move freely, which is why gases diffuse
+  fastest. Q0, Q1, Q13 and Q14 all use it.
+- **The supernatant name is on Precipitation (chemistry), not Sedimentation.** The Sedimentation page
+  defines settling; the Precipitation page says "the supernate or supernatant".
+- **The Centrifugation page gives cream.** It says the dairy industry uses it for the clarification and
+  skimming of milk and the extraction of cream.
+- **The true-solution 1 nm figure comes from the Colloid page.** Its IUPAC definition puts colloids
+  between 1 nm and 1 μm, so a true solution is below 1 nm.
+- **The Chromatography ink example is only an image caption.** The page defines chromatography as the
+  separation of a mixture into its components, so the quote is that definition sentence.
+- **Assamese explanations still needed extra passes.** 25 of 25 failed; final lengths EN 103-155 and
+  AS 100-133, with AS >= 0.70 x EN.
+
+### Batch 468, rust is iron(III) oxide, not the xH2O shorthand
+
+`science/chemistry/set-5.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+2 precision wordings, 9 Assamese symbol fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The Rust page gives Fe2O3, not Fe2O3·xH2O.** It says the composition is iron(III) oxide (Fe2O3) and
+  various hydrous ferric oxides (Fe2O3·nH2O). Q12's option now reads Iron(III) oxide (Fe2O3). The xH2O
+  shorthand is a textbook form, but the page does not carry it.
+- **The Chemical reaction page says combustion, not burning.** Q14's option now reads Combustion of
+  magnesium; the page gives 2Mg + O2 -> 2MgO as a combustion reaction.
+- **The reactivity series supports Q8 and Q9.** Reactivity increases from the bottom to the top, where
+  potassium sits; Gold is the second lowest, with only platinum lower, so it is the least of the four
+  options.
+- **The Sodium page says oil, not kerosene.** Bulk sodium is stored in oil or an inert gas; kerosene is a
+  mineral oil, so the answer stands.
+- **The pH page supplies the lemon figure.** Lemon juice has a pH of 2.2, which fits the 2 to 3 option.
+  The Lemon page has no pH.
+- **Nine option sets or stems had bare symbols.** P, V, T, n, SI, °C, NaCl, KCl, NaOH, Fe2O3, H2O2, D2O,
+  pH and the rest now carry Assamese readings. 37 Assamese fields carry a symbol with its reading; none
+  is bare Latin only.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 100-161 and
+  AS 100-141, with AS >= 0.69 x EN.
+
+### Batch 467, the page's spelling is sulfate, not sulphate
+
+`science/chemistry/set-4.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 precision spelling, 13 Assamese formula fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The Hard water page uses sulfate.** Q12 said sulphates; the page says calcium sulfate and magnesium
+  sulfate. The option now uses the page's spelling. The key index did not change.
+- **The Zinc page does not say hydrogen is evolved.** It says zinc dissolves in hydrochloric acid to give
+  zinc chloride. Q5 uses the Single displacement reaction page, which gives Zn + 2HCl -> ZnCl2 + H2 and
+  says metals react with acids to form salts and hydrogen gas.
+- **Limewater's formula is written with a space.** Calcium hydroxide gives "ca(oh) 2"; the answer
+  Ca(OH)2 matches its tokens.
+- **Three lead lists are split by links or templates.** Q0 quotes the short description "aqueous
+  solution of hydrogen chloride", Q18 quotes "c2h5oh" from the reaction equation, and Q19 quotes
+  "methanol acquired the name wood alcohol".
+- **Thirteen option sets or stems had bare formulae.** HCl, Ca(OH)2, CaCO3, C2H5OH, C6H6 and the rest now
+  carry Assamese readings in brackets; Q5 and Q24 stems also. 51 Assamese fields carry a formula with
+  its reading; none is bare Latin only.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 102-162 and
+  AS 100-145, with AS >= 0.91 x EN.
+
+### Batch 466, চিহ্ন is a sign, not lead
+
+`science/chemistry/set-3.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 wrong Assamese gloss, 1 precision wording, 2 formula transliterations, **0 swaps**, **25 of 25 sourced**,
+blind **25/25**.
+
+- **The Lead option was glossed চিহ্ন.** That word means sign or mark, not the metal. Q18 now reads সীহ.
+  A wrong gloss is a defect even when the English option is correct.
+- **The proton was observed, not discovered, by Goldstein.** The Proton page says observed as H+ by
+  Eugen Goldstein (1886), identified in other nuclei and named by Ernest Rutherford. Q3's explanation
+  now uses that order. The key E. Goldstein / Rutherford stays.
+- **The Sodium page has no "outermost" or "valence".** Q5 uses the Valence electron page: an alkali
+  metal of group 1 has only a single valence electron.
+- **The Water page has no molar mass in the extracted text.** Q7 uses the Molar mass page: the average
+  mass of a water molecule is about 18.0153 da.
+- **Periods and groups come from the same page.** "the first seven rows of the table" gives 7 periods;
+  "18 columns" gives 18 groups.
+- **Two lead sentences are split by templates.** The Neutron sentence breaks at the discovery link, so
+  Q2 quotes the infobox line "discovered James Chadwick (1932)". The Glucose lead formula is a template,
+  so Q19 quotes the sentence about six carbon atoms and an aldehyde group.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 101-149 and
+  AS 100-149, with AS >= 0.88 x EN.
+
+### Batch 465, the page's formula for bleaching powder is Ca(OCl)2
+
+`science/chemistry/set-2.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 formula correction, 2 precision names, 15 Assamese language fixes, **0 swaps**, **25 of 25 sourced**,
+blind **25/25**.
+
+- **CaOCl2 is not the page's formula.** The calcium hypochlorite page gives Ca(ClO)2, also written
+  Ca(OCl)2, and calls it the main active ingredient of bleaching powder. Q11 now uses Ca(OCl)2. The
+  traditional empirical formula is defensible, but the page does not carry it.
+- **Formula templates force the page's names.** Calcium sulfate says the hemihydrate CaSO4·½H2O is
+  plaster of Paris, but the fraction renders as a template, so Q7 uses "calcium sulfate hemihydrate".
+  Sodium carbonate says sodium carbonate decahydrate (Na2CO3·10H2O) is washing soda, but the formula
+  is split by spaces, so Q9 uses "sodium carbonate decahydrate".
+- **Thirteen option sets were bare formulae.** CO2, H2SO4, CaSO4, Na2CO3, NaHCO3, NH3 and the rest
+  now carry Assamese readings in brackets, the SEBI pattern. pH and LPG in Assamese stems became
+  পি এইচ and এল পি জি. 60 Assamese fields carry a formula with its reading; none is bare Latin only.
+- **Oxygen does not say "supports combustion".** The page says Lavoisier correctly characterized the
+  role oxygen plays in combustion; Q1 uses that sentence.
+- **Aqua regia needs the concentrated-acid sentence.** The page says "upon mixing of concentrated
+  hydrochloric acid and concentrated nitric acid".
+- **Natural gas is "primarily methane (95%)" and LPG is "specifically propane, butane and
+  isobutane"** - both exact page sentences.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 103-145 and
+  AS 100-142, with AS >= 0.85 x EN.
+
+### Batch 464, chemical symbols keep the symbol but gain an Assamese reading
+
+`science/chemistry/set-1.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 precision qualifier, 6 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Bare Latin symbols in the Assamese options.** Na, H2O, NaCl and CH4 were identical to the English
+  option, so the gate read them as untranslated. Each now keeps the symbol and adds its Assamese reading
+  in brackets - Na (এন এ), H2O (এইচ 2 অ’), NaCl (এন এ চি এল), CH4 (চি এইচ 4) - the same pattern as
+  SEBI in batch 284. pH and SI in Assamese stems became পি এইচ and এছ আই.
+- **"First arranged" was too strong.** The Periodic table page says "the first periodic table to become
+  generally accepted was that of the Russian chemist Dmitri Mendeleev in 1869". Earlier arrangements
+  existed, so Q20 now carries that qualifier.
+- **The Avogadro constant lead is not in the extracted text.** The 6.02214076 value comes from the
+  Mole (unit) page, which says one mole is an aggregate of exactly that many elementary entities.
+- **The Hydrogen lead has nbsp templates** between the symbol and the number, so Q21's first-element
+  quote comes from Atomic number: "the natural elements have atomic numbers from 1 for hydrogen to
+  92 for uranium."
+- **Template fragments to step around.** Q18's Atomic number sentence has (n p) in the middle, so the
+  quote uses its second half; Q24's Methane sentence has chem2 before ch4, so the quote stops at
+  "has the chemical formula".
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 103-119 and
+  AS 101-120, with AS >= 0.89 x EN.
+
+### Batch 463, the greenhouse effect has two main gases
+
+`science/biology/set-10.json`, deep mode: **0 wrong keys**, **0 structural defects**, 2 unsourced claims,
+1 over-claim, 3 precision wordings, 1 Assamese gloss fix, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Water vapour causes about half of the greenhouse effect.** The Greenhouse gas page says this
+  plainly, so "which gas is mainly responsible for the greenhouse effect" over-claims CO2. The same
+  page says CO2 emissions cause about three-quarters of global warming, so Q10 now asks global
+  warming.
+- **"Functional role" was not the page word.** Ecological niche now uses "ecological role" (Grinnell).
+  Q1 now asks the ecological role.
+- **"Only ape found in India" was not on the page.** Hoolock gibbon says native to northeast India
+  and protected in Assam. Q21 now asks that.
+- **"Largest mammal" was weaker than the page.** Blue whale says "largest animal known to have ever
+  existed", so Q23 now asks that.
+- **"Ship of the desert" was not on the page.** Camel says it is a vital means of transport in
+  deserts. Q24 now asks that.
+- **Assamese infrared was wrong.** Infrared rays was "অৱৰক্ত ৰশ্মি" (bloodless); corrected to
+  "অৱলোহিত ৰশ্মি".
+- **The extracted page did not carry "foxtail orchid".** Rhynchostylis retusa names Kopou phool and
+  bihu orchid, so Q18's option now uses those terms. The tree page no longer carries the state-tree
+  sentence, so Q19 uses the Assam infobox ("tree hollong").
+- **Primary consumer redirects to Herbivore.** Q9 uses the Herbivore definition and its deer image.
+  Q2 uses the Ecosystem short description, Q4 the Autotroph page, and Q7 the Food chain lead.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 100-123 and
+  AS 101-116, with AS >= 0.85 x EN.
+
+### Batch 462, the Assamese said flowers where the answer was fruits
+
+`science/biology/set-9.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 over-claim, 1 precision, 1 Assamese content fix, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A translation drift the English gates cannot see.** Q12's English stem said seeds are enclosed
+  within **fruits**, but the Assamese said **ফুল** (flowers). The key and the English were right, so
+  no English check fired. Read the Assamese stem against the English one, not just the options.
+- **"Largest" was not the page word.** Flowering plant says angiosperms are **by far the most diverse
+  group of land plants**, not the largest group in the plant kingdom. Q13 now says most diverse.
+- **"Insectivorous" was not the page word.** Pitcher plant says **carnivorous plants**. Q24 now says
+  carnivorous and the Assamese changed from পতঙ্গভুক to মাংসভুক.
+- **Ovule to seed needed the Seed page.** Ovule says the integuments become the seed coat; Seed says
+  "after fertilization, the ovules develop into the seeds". Q6 uses Seed.
+- **Gymnosperm lead is template-heavy.** Pronunciation and etymology templates break the quote, so
+  Q11 uses the short description "Clade of non-flowering, naked-seeded vascular plants".
+- **Venation needed Primary vein.** Leaf uses "venation" but does not define it; Primary vein says
+  "The arrangement of veins, including the primary vein, varies among plants".
+- **Carrot storage needed Taproot.** Carrot describes the taproot but does not say it stores food;
+  Taproot says the carrot taproot is a storage organ.
+- **Assamese explanations again needed two passes.** 25 of 25 failed; the final lengths are EN
+  100-123 and AS 101-125, with AS >= 0.89 x EN.
+
+### Batch 461, the page may not carry the label
+
+`science/biology/set-8.json`, deep mode: **0 wrong keys**, **0 structural defects**, 3 unsourced claims,
+2 over-claims, 2 precision wordings, **44 Assamese vitamin transliterations**, **0 swaps**,
+**25 of 25 sourced**, blind **25/25**.
+
+- **Three labels were not on their pages.** "Main source of energy" is not on Carbohydrate (it says
+  starch and glycogen are energy stores); "body-building nutrient" is not on Protein (nutrient); and
+  "common in Assam" is not on Visceral leishmaniasis (it says Assam gave kala-azar the name Assam
+  fever). Q3, Q4 and Q16 now ask the facts the pages carry.
+- **Two superlatives were stronger than the source.** Vitamin C says citrus fruits are a source, and
+  Carrot says carrots are a rich source, not the richest. Q8 and Q9 now say rich source.
+- **No single page carried "bones and teeth".** Bone supports calcium for bones; Tooth has no
+  "calcium". Q0 now asks bones only.
+- **Obesity is defined, not caused, on the page.** Obesity says "excess body fat", not "excess intake
+  of fat". Q20 now asks the definition and the key stays fat.
+- **Vitamin letters must be transliterated in Assamese.** 44 fields held `ভিটামিন A/B1/B2/B3/B9/B12/C/D/E/K`;
+  all now use এ / বি 1 / বি 2 / বি 3 / বি 9 / বি 12 / চি / ডি / ই / কে.
+- **The extracted text can lose the lead.** Chickenpox and Cholera leads were not in `plain()`, so Q17
+  uses the varicella zoster reactivation sentence and Q18 the bacterial short description.
+- **"Leaf vegetables" is not "leafy vegetables".** Iron says "leaf vegetables"; Iron deficiency says
+  "dark green leafy vegetables", which is the page used for Q23.
+- **The report's text-fix count mixes semantics and transliteration.** 7 of the 21 rows are stem
+  rewrites; the other 14 are vitamin transliteration or apostrophe normalisation.
+
+### Batch 460, the number is on the organ page
+
+`science/biology/set-7.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 precision wording, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A figure can live on the neighbouring article.** The Heart rate page gives only the 60-100 bpm
+  range; the Heart page says "the adult heart beats at a resting rate close to 72 beats per minute".
+  Q4 is sourced to Heart.
+- **The example can be on the joint page, not the type page.** The Hinge joint page lists
+  interphalangeal and knee joints but never says elbow; the Elbow page says "the elbow joint is a
+  hinge joint". Q11 is sourced to Elbow.
+- **"Breathing" is not the page's word for the system.** The Respiratory system page defines the
+  system as organs "used for gas exchange". Q3 now asks gas exchange and the key stays the
+  respiratory system.
+- **Chemical formula parentheticals break a quote.** The Gas exchange sentence has `(O2)` and `(CO2)`
+  in the middle, so Q19 and Q20 use "which involves the uptake of oxygen ... and release of carbon
+  dioxide".
+- **The 100-character Assamese threshold needs several passes.** Extending one clause often left the
+  explanation at 97-99 characters; six needed a second extension and one a third.
+- **The report's text-fix count can again be inflated by apostrophes.** Only Q3 was semantic; the
+  other five were straight-to-curly normalisations.
+
+### Batch 459, a nickname is not a fact
+
+`science/biology/set-6.json`, deep mode: **0 wrong keys**, **0 structural defects**, 1 unsourced label,
+1 over-claim, 1 precision wording, 1 transliteration, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A nickname is not a fact.** "Kitchen of the cell" appears on no Wikipedia page (English or Simple
+  English). The Chloroplast page says it "conducts photosynthesis", so Q1 now asks "Which organelle
+  makes food by photosynthesis?" and the key stays chloroplast.
+- **"Cell wall" alone is ambiguous.** The Cell wall page says composition varies across groups: land
+  plants use cellulose, bacteria peptidoglycan, fungi chitin. Q0 now says "The plant cell wall".
+- **Cytoplasm is not the fluid.** The fluid part alone is the cytosol; the Cytoplasm page defines
+  cytoplasm as all the material inside the membrane, including the organelles. Q19 now says "material".
+- **Some article titles resolve to a section.** `Robert Brown (botanist)` resolved to a section, so Q2
+  uses the Cell nucleus sentence that names Brown and 1831. `Sclerenchyma` resolved to Ground tissue,
+  and `Parenchyma` does not say "simple permanent tissue"; Tissue (biology) does. Q24's "site of
+  cellular respiration" is on Cellular respiration, while the mitochondrial-DNA ribosome sentence is on
+  Mitochondria.
+- **Twelve Assamese explanations needed a second pass.** The first rewrite left twelve under 100
+  characters, all flagged `EXPL.as_tautology`; extending them cleared the gate.
+- **The report's text-fix count can be inflated by apostrophes.** Normalising straight apostrophes to
+  curly counted as 11 extra "fixes" in the report; only Q0, Q1, Q10 and Q19 were semantic.
+
+### Batch 458, a label can live on another page
+
+`science/biology/set-5.json`, deep mode: **0 wrong keys**, **0 structural defects**, 3 over-claims tightened,
+1 precision wording, 5 transliterations, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A textbook label may sit on a different article.** The Lysosome page never says "suicide bags"; the
+  Outline of cell biology page does ("popularly referred to as 'suicide bags' or 'suicide sacs' of the
+  cell"). Q3 is sourced there and the key stays.
+- **A slash can join two different fathers.** The old Q0 said "father of modern biology / taxonomy".
+  Linnaeus is the father of modern taxonomy, not Aristotle, and Linnaeus is not an option. The stem now
+  says "father of biology and zoology", which the Aristotle page supports.
+- **"Always" is stronger than the source.** The Ecological pyramid page says "necessarily upright in
+  healthy ecosystems", so Q10 now says "In a healthy ecosystem, the pyramid of energy is?".
+- **A range that crosses a border needs a scope.** The golden langur lives in western Assam **and**
+  Bhutan, so Q15 now says "In India, the golden langur is found mainly in?".
+- **"Dissolved substances" was not on the Vacuole page.** It says "containing water in plant cells" and
+  "containing small molecules", so Q5's option now says "Water and small molecules".
+- **Bare Latin can hide in `question_as`, not only `options_as`.** ORS, BCG and DPT were all in Assamese
+  questions. Scan every Assamese field for `[A-Za-z]` before closing a batch.
+- **The Assam state-symbol table is not reachable through `plain()`.** The List of Assam state symbols
+  page has a "State animal" row, but the table is cut off; the Assam infobox carries "mammal Indian
+  rhinoceros" and the prose names the white-winged wood duck as the state bird.
+- **25 of 25 explanations failed again**, the shortest at 24 characters; all were rewritten.
+
+### Batch 457, the page's scope tightens the stem
+
+`science/biology/set-4.json`, deep mode: **0 wrong keys**, **0 structural defects**, 2 over-claims tightened,
+4 language/parity fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The page's scope is narrower than the textbook phrase.** The Sarcomere page says "the smallest
+  functional unit of striated muscle tissue", not "structural and functional unit of muscle", so Q12
+  lost the extra word and gained *striated*. The Diabetes page says "deficiency of insulin or the
+  insensitivity of its receptors", so Q19 now names deficiency and resistance. Both keys stayed.
+- **A lead can be invisible to `plain()`.** The Larynx lead ("commonly called the voice box") is
+  swallowed by the same template problem that hid the Platypus lead in batch 456, so Q9 is sourced to
+  the Laryngology sentence that calls the larynx the voice box. Check a second page before assuming a
+  fact is unsourced.
+- **British spellings survive when the page carries both.** `Leucocytes` and `Oesophagus` were kept:
+  the White blood cell page carries `leucocyte` and the Esophagus page carries `oesophagus` in its
+  infobox, so `deep_check` matches by prefix. Read the body, not only the title.
+- **Scan every Assamese field for `[A-Za-z]`, not just options.** Q0 and Q1 had `RNA` and `DNA` in
+  `question_as`; Q6 had `AV` and `SA` in `options_as`. All four were transliterated to
+  `আৰ এন এ`, `ডি এন এ`, `এ ভি` and `এছ এ`.
+- **A distractor can break EN/AS parity.** Q2 D said "Plasma proteins only sugar" in English and
+  "কেৱল প্লাজমাৰ চেনি" (only plasma sugar) in Assamese. The English now says "Plasma sugar only";
+  the distractor is still wrong, and both languages say one thing.
+- **25 of 25 explanations failed again**, the shortest at 24 characters; all were rewritten.
+
+### Batch 456, the source's own spelling settles two fixes
+
+`science/biology/set-3.json`, deep mode: **0 wrong keys**, **0 structural defects**, 4 language fixes,
+**0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Not every new file is all-A.** This one already sat at A7 B6 C6 D6 with a longest run of 2, so the
+  position check passed before and after; the rebalance was not run.
+- **The Assamese spelling is on the article title.** `ভঁইকুৰ` was wrong; as.wikipedia titles the page
+  `ভেঁকুৰ`, and its sentence "বিজ্ঞানৰ যি শাখাত ভেঁকুৰ সম্বন্ধে চৰ্চা আৰু গৱেষণা কৰা হয় তাক মাইক'ল'জি
+  (mycology) বোলে।" fixes both the spelling and the subject.
+- **British and American spellings split a key from its page.** The Transpiration article writes
+  `vapor`, so `deep_check` read `vapour` as missing. Q8 is now sourced to the Stoma sentence
+  "Water vapour diffuses through the stomata into the atmosphere as part of a process called
+  transpiration." The key text did not change.
+- **An IPA template splits a sentence.** "A gill (/ɡɪl/) is a specialized respiratory organ" cannot be
+  quoted whole, because `plain()` leaves the IPA in the middle. Gill and Pepsin use the fragment after
+  the IPA; Rafflesia uses the Guinness sentence, "the largest singular flower currently known to exist".
+- **`Gall bladder` vs `Gallbladder`.** `deep_check` tests each word, so the two-word form failed on
+  `bladder`; the article title and lead use one word, and the option now does too.
+- **Ptyalin is /ˈtaɪəlɪn/**, so `টায়েলিন` is closer than `টিয়েলিন`. The legume wording also moved from
+  `শস্য গছ` (crop plant) to `মাহজাতীয় উদ্ভিদ`, the word the Assamese অপৰাজিতা page uses.
+- **25 of 25 explanations failed**, the shortest at 24 characters; all were rewritten.
 
 ### Batch 455, "master gland" is not on Wikipedia
 

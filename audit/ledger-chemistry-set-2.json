@@ -1,0 +1,92 @@
+{
+ "batch": 465,
+ "file": "data/mock-test/science/chemistry/set-2.json",
+ "subject": "Science (Chemistry, Set 2, formulae, acids, salts, industrial processes)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 1,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 2,
+  "duplicate_fact": 0,
+  "defects_total": 43,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 43,
+  "explanation_rewrites": 25,
+  "language_fixes": 15,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong fact and no structural defect. The work was language and formula representation: 13 questions had bare chemical formulae in the Assamese options, so each now carries its Assamese reading; pH and LPG in Assamese stems became পি এইচ and এল পি জি. Q7 and Q9 use the page's names because the fraction and hydrate formulae are split by templates. Q11's CaOCl2 became Ca(OCl)2, the formula the calcium hypochlorite page gives for bleaching powder. All 25 explanations failed and were rewritten."
+ },
+ "defects": [
+  {"q": 0, "type": "language", "detail": "Assamese options were bare CO2, CO, C2O, C2O2"},
+  {"q": 2, "type": "language", "detail": "Assamese options were bare HCl, HNO3, H2SO4, H2CO3"},
+  {"q": 3, "type": "language", "detail": "Assamese options had bare formulae inside Assamese text"},
+  {"q": 6, "type": "language", "detail": "Assamese options were bare NaCl, KCl, SiO2, CaCl2"},
+  {"q": 7, "type": "precision", "detail": "CaSO4·½H2O is rendered as a template on the page; the page's term is calcium sulfate hemihydrate"},
+  {"q": 8, "type": "language", "detail": "Assamese options were bare CaSO4·2H2O, CaSO4, CaCO3, CaO"},
+  {"q": 9, "type": "precision", "detail": "Na2CO3·10H2O is split by spaces on the page; the page's term is sodium carbonate decahydrate"},
+  {"q": 10, "type": "language", "detail": "Assamese options were bare Na2CO3, NaOH, NaHCO3, NaCl"},
+  {"q": 11, "type": "wrong_figure", "detail": "CaOCl2 is not the page's formula; calcium hypochlorite is Ca(ClO)2, also written Ca(OCl)2"},
+  {"q": 12, "type": "language", "detail": "pH was bare Latin in the Assamese stem"},
+  {"q": 15, "type": "language", "detail": "Assamese options were bare HCl, H2SO4, NaCl, NaOH"},
+  {"q": 17, "type": "language", "detail": "LPG was bare Latin in the Assamese stem"},
+  {"q": 19, "type": "language", "detail": "Assamese options were bare O2, O, O4, O3"},
+  {"q": 21, "type": "language", "detail": "Assamese options were bare H2SO4, HNO3, NaOH"},
+  {"q": 23, "type": "language", "detail": "Assamese options were bare NO2, N2O, NH4, NH3"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [12, 17],
+  "option_rewrites": [7, 9, 11],
+  "language_option_rewrites": [0, 2, 3, 6, 7, 8, 9, 10, 11, 15, 19, 21, 23],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 15,
+  "wrong_glosses": [],
+  "note": "60 Assamese fields carry a chemical formula with its Assamese reading in brackets, for example CO2 (চি অ’ 2); no field is bare Latin only. pH and LPG are transliterated in the Assamese stems. No two options in one question share a gloss."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.85), every AS explanation >= 100 chars, digits ASCII, every chemical formula carries an Assamese reading",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 465,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(465), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "formulae_glossed": "CO2, H2SO4, CaSO4, Na2CO3, NaHCO3, NH3 and the rest now carry Assamese readings in brackets",
+  "ph_lpg": "pH and LPG were bare Latin in Assamese stems; they now read পি এইচ and এল পি জি",
+  "plaster_name": "the Calcium sulfate page says the hemihydrate is also known as plaster of Paris, but the fraction formula is a template, so Q7 uses the page's term calcium sulfate hemihydrate",
+  "washing_soda_name": "the Sodium carbonate page says sodium carbonate decahydrate (Na2CO3·10H2O) is washing soda, but the formula is split by spaces, so Q9 uses the page's term sodium carbonate decahydrate",
+  "bleaching_formula": "the calcium hypochlorite page gives Ca(ClO)2, also written Ca(OCl)2, for bleaching powder; Q11 now uses Ca(OCl)2",
+  "aqua_regia": "the Aqua regia page says upon mixing of concentrated hydrochloric acid and concentrated nitric acid",
+  "oxygen_combustion": "the Oxygen page says Lavoisier correctly characterized the role it plays in combustion",
+  "natural_gas": "the Natural gas page says primarily methane (95%)",
+  "lpg": "the LPG page says specifically propane, butane and isobutane",
+  "contact_process": "the Contact process page says it is a method for manufacturing sulfuric acid",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

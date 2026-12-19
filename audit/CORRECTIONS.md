@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 392 | 253 | 14466 | 691 | 3460 | 12282 | 1045 |
+| 482 | 253 | 16716 | 701 | 3602 | 14490 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -384,6 +384,7 @@ every change, question by question with the old text and the new text, is in
 | 371 | `set-8.json` | 25 | 0 | 0 | 25 | 0 |
 | 372 | `set-9.json` | 25 | 0 | 8 | 25 | 0 |
 | 373 | `set-1.json` | 25 | 0 | 1 | 25 | 0 |
+| 374 | `set-10.json` | 25 | 0 | 1 | 14 | 0 |
 | 375 | `set-2.json` | 25 | 0 | 4 | 25 | 0 |
 | 376 | `set-3.json` | 25 | 0 | 3 | 25 | 0 |
 | 377 | `set-4.json` | 25 | 0 | 4 | 25 | 0 |
@@ -392,7 +393,6 @@ every change, question by question with the old text and the new text, is in
 | 380 | `set-7.json` | 25 | 0 | 3 | 25 | 0 |
 | 381 | `set-8.json` | 25 | 0 | 2 | 25 | 0 |
 | 382 | `set-9.json` | 25 | 0 | 3 | 25 | 0 |
-| 383 | `set-10.json` | 25 | 0 | 1 | 14 | 0 |
 | 384 | `set-1.json` | 25 | 0 | 0 | 25 | 0 |
 | 385 | `set-2.json` | 25 | 0 | 0 | 20 | 0 |
 | 386 | `set-3.json` | 25 | 0 | 0 | 24 | 0 |
@@ -403,6 +403,96 @@ every change, question by question with the old text and the new text, is in
 | 391 | `set-8.json` | 25 | 0 | 2 | 25 | 0 |
 | 392 | `set-9.json` | 25 | 0 | 2 | 17 | 0 |
 | 393 | `set-10.json` | 25 | 0 | 3 | 23 | 0 |
+| 394 | `set-1.json` | 25 | 0 | 0 | 24 | 0 |
+| 395 | `set-2.json` | 25 | 0 | 0 | 25 | 0 |
+| 396 | `set-3.json` | 25 | 0 | 0 | 25 | 0 |
+| 397 | `set-4.json` | 25 | 0 | 0 | 24 | 0 |
+| 398 | `set-5.json` | 25 | 0 | 1 | 25 | 0 |
+| 399 | `set-6.json` | 25 | 0 | 0 | 25 | 0 |
+| 400 | `set-7.json` | 25 | 0 | 1 | 25 | 0 |
+| 401 | `set-8.json` | 25 | 0 | 0 | 25 | 0 |
+| 402 | `set-9.json` | 25 | 0 | 0 | 25 | 0 |
+| 403 | `set-10.json` | 25 | 0 | 0 | 25 | 0 |
+| 404 | `set-1.json` | 25 | 0 | 2 | 25 | 0 |
+| 405 | `set-2.json` | 25 | 0 | 0 | 25 | 0 |
+| 406 | `set-3.json` | 25 | 0 | 0 | 25 | 0 |
+| 407 | `set-4.json` | 25 | 0 | 1 | 25 | 0 |
+| 408 | `set-5.json` | 25 | 0 | 0 | 25 | 0 |
+| 409 | `set-1.json` | 25 | 0 | 0 | 25 | 0 |
+| 410 | `set-2.json` | 25 | 0 | 2 | 25 | 0 |
+| 411 | `set-3.json` | 25 | 0 | 2 | 25 | 0 |
+| 412 | `set-4.json` | 25 | 0 | 2 | 25 | 0 |
+| 413 | `set-5.json` | 25 | 0 | 2 | 25 | 0 |
+| 414 | `set-6.json` | 25 | 0 | 1 | 25 | 0 |
+| 415 | `set-7.json` | 25 | 0 | 0 | 25 | 0 |
+| 416 | `set-8.json` | 25 | 0 | 1 | 25 | 0 |
+| 417 | `set-9.json` | 25 | 0 | 0 | 25 | 0 |
+| 418 | `set-10.json` | 25 | 0 | 0 | 25 | 0 |
+| 419 | `set-6.json` | 25 | 0 | 0 | 25 | 0 |
+| 420 | `set-7.json` | 25 | 0 | 0 | 25 | 0 |
+| 421 | `set-8.json` | 25 | 0 | 0 | 25 | 0 |
+| 422 | `set-9.json` | 25 | 0 | 1 | 25 | 0 |
+| 423 | `set-10.json` | 25 | 0 | 0 | 25 | 0 |
+| 424 | `set-1.json` | 25 | 0 | 0 | 25 | 0 |
+| 425 | `set-2.json` | 25 | 0 | 1 | 25 | 0 |
+| 426 | `set-3.json` | 25 | 0 | 1 | 25 | 0 |
+| 427 | `set-4.json` | 25 | 0 | 0 | 25 | 0 |
+| 428 | `set-5.json` | 25 | 0 | 1 | 25 | 0 |
+| 429 | `set-6.json` | 25 | 0 | 4 | 25 | 0 |
+| 430 | `set-7.json` | 25 | 0 | 5 | 25 | 0 |
+| 431 | `set-8.json` | 25 | 0 | 1 | 25 | 0 |
+| 432 | `set-9.json` | 25 | 0 | 1 | 25 | 0 |
+| 433 | `set-10.json` | 25 | 0 | 0 | 25 | 0 |
+| 434 | `set-1.json` | 25 | 1 | 2 | 25 | 0 |
+| 435 | `set-2.json` | 25 | 0 | 3 | 25 | 0 |
+| 436 | `set-3.json` | 25 | 0 | 5 | 25 | 0 |
+| 437 | `set-4.json` | 25 | 1 | 7 | 25 | 0 |
+| 438 | `set-5.json` | 25 | 0 | 7 | 25 | 0 |
+| 439 | `set-6.json` | 25 | 1 | 4 | 25 | 0 |
+| 440 | `set-7.json` | 25 | 1 | 4 | 25 | 0 |
+| 441 | `set-8.json` | 25 | 1 | 4 | 25 | 0 |
+| 442 | `set-9.json` | 25 | 1 | 3 | 25 | 0 |
+| 443 | `set-10.json` | 25 | 1 | 3 | 25 | 0 |
+| 444 | `set-1.json` | 25 | 1 | 6 | 21 | 0 |
+| 445 | `set-2.json` | 25 | 0 | 10 | 19 | 0 |
+| 446 | `set-3.json` | 25 | 1 | 6 | 16 | 0 |
+| 447 | `set-4.json` | 25 | 0 | 6 | 21 | 0 |
+| 448 | `set-5.json` | 25 | 0 | 6 | 19 | 0 |
+| 449 | `set-6.json` | 25 | 0 | 4 | 21 | 0 |
+| 450 | `set-7.json` | 25 | 0 | 6 | 23 | 0 |
+| 451 | `set-8.json` | 25 | 0 | 4 | 25 | 0 |
+| 452 | `set-9.json` | 25 | 0 | 5 | 22 | 0 |
+| 453 | `set-10.json` | 25 | 0 | 6 | 24 | 0 |
+| 454 | `set-1.json` | 25 | 0 | 0 | 24 | 0 |
+| 455 | `set-2.json` | 25 | 0 | 1 | 25 | 0 |
+| 456 | `set-3.json` | 25 | 0 | 0 | 25 | 0 |
+| 457 | `set-4.json` | 25 | 0 | 0 | 25 | 0 |
+| 458 | `set-5.json` | 25 | 0 | 0 | 25 | 0 |
+| 459 | `set-6.json` | 25 | 0 | 0 | 25 | 0 |
+| 460 | `set-7.json` | 25 | 0 | 0 | 25 | 0 |
+| 461 | `set-8.json` | 25 | 0 | 0 | 25 | 0 |
+| 462 | `set-9.json` | 25 | 0 | 0 | 25 | 0 |
+| 463 | `set-10.json` | 25 | 0 | 0 | 25 | 0 |
+| 464 | `set-1.json` | 25 | 0 | 0 | 25 | 0 |
+| 465 | `set-2.json` | 25 | 0 | 0 | 25 | 0 |
+| 466 | `set-3.json` | 25 | 0 | 0 | 25 | 0 |
+| 467 | `set-4.json` | 25 | 0 | 0 | 25 | 0 |
+| 468 | `set-5.json` | 25 | 0 | 0 | 25 | 0 |
+| 469 | `set-6.json` | 25 | 0 | 0 | 25 | 0 |
+| 470 | `set-7.json` | 25 | 0 | 0 | 25 | 0 |
+| 471 | `set-8.json` | 25 | 0 | 0 | 25 | 0 |
+| 472 | `set-9.json` | 25 | 0 | 1 | 25 | 0 |
+| 473 | `set-10.json` | 25 | 0 | 1 | 25 | 0 |
+| 474 | `set-1.json` | 25 | 0 | 0 | 25 | 0 |
+| 475 | `set-2.json` | 25 | 0 | 0 | 25 | 0 |
+| 476 | `set-3.json` | 25 | 0 | 1 | 25 | 0 |
+| 477 | `set-4.json` | 25 | 0 | 0 | 25 | 0 |
+| 478 | `set-5.json` | 25 | 1 | 1 | 25 | 0 |
+| 479 | `set-6.json` | 25 | 0 | 1 | 25 | 0 |
+| 480 | `set-7.json` | 25 | 0 | 0 | 25 | 0 |
+| 481 | `set-8.json` | 25 | 0 | 1 | 25 | 0 |
+| 482 | `set-9.json` | 25 | 0 | 0 | 25 | 0 |
+| 483 | `set-10.json` | 25 | 0 | 4 | 25 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1453,4 +1543,44 @@ Mixed Indian history, strict pass over all 25. Twenty-four held: Faxian under Ch
 **Batch 354 — `set-10.json`**
 
 Q11 is the one wrong answer in this file: 'The full form of WiFi is?' keyed Wireless Fidelity, but the Wi-Fi page says the name 'has no expanded meaning' and only that some early Alliance material used the phrase wireless fidelity. The stem now asks for that phrase, so the keyed option is true as worded; the option text is untouched. Q0 and Q1 repeated the batch 353 defects - 'smallest unit of data' and the kilobyte/kibibyte split - and both stems moved onto their pages. Twelve questions had every option in English on the Assamese side. All 25 explanations were rewritten because they repeated the answer in one short sentence.
+
+**Batch 434 — `set-1.json`**
+
+All 25 keys are correct. Two rule A defects, both the odd-one-out shape, and the first rewording of Q18 briefly created a rule E defect because 'is not like' is a negative stem. Three option sets carried bare letters with no Assamese. The file arrived as a blocked skeleton AAAAAAABBBBBBCCCCCCDDDDDD with a run of 7 and needed 18 swaps; two intermediate orders, ABABABAB and ABCDABCD, were both guessable and were rejected. All 25 explanations failed, the sixth file in a row.
+
+**Batch 437 — `set-4.json`**
+
+All 25 keys are correct. Three negative stems (Q0, Q5, Q18). Q0 also had two options saying the same thing and a negative option, so it was rebuilt; Q5 had garbled option text. Q1, Q13 and Q23 printed their key in the stem, and Q23 was missed by the crosscheck because the answer is one character. Q12 named the solid that answers it. 12 swaps, all 25 explanations rewritten.
+
+**Batch 439 — `set-6.json`**
+
+Q12 had two correct options, A and H, because both are symmetric about a vertical axis; A was replaced by B. Q20 exposed a wrong key in set-4, which is recorded as factual_wrong 1 here: a square with both diagonals holds 8 triangles, not 4. All 25 explanations failed the gate, the worst file in the subject.
+
+**Batch 440 — `set-7.json`**
+
+All 25 keys are correct. Two rule A defects, one negative stem at Q17, and Q6 did not say where the punch was, so its key 2 was only right once the stem said away from the fold. Assamese solid names were inconsistent again and five option sets carried bare letters. All 25 explanations failed. The keys arrived with B in ten places.
+
+**Batch 441 — `set-8.json`**
+
+Q7 was keyed 4 and is 8: a rectangle cut along both diagonals holds four small triangles plus the four halves the diagonals make. Same fact as set-4 Q16. Two rule A defects, one negative stem, five option sets with bare letters, and the Assamese solid-name drift for the third file running. All 25 explanations failed. The keys arrived with one D in the whole file.
+
+**Batch 442 — `set-9.json`**
+
+All 25 keys are correct. Q20 asks for pieces rather than triangles, which is why 4 is right there while the triangle count for the same figure is 8. Two rule A defects, one stem without a punch location, the Assamese solid-name drift for the fourth file running, and 24 of 25 explanations failed. The keys arrived with three A.
+
+**Batch 443 — `set-10.json`**
+
+Q12 had two correct options: D and E both survive a top-bottom flip. A sweep of the whole subject found the same fault in set-1 Q21, set-7 Q12 and set-9 Q12, and those three are recorded in their own ledgers so they are not counted twice here. Two rule A defects, the Assamese solid-name drift for the fifth file running, six option sets with bare letters, all 25 explanations failed, and 9 swaps.
+
+**Batch 444 — `set-1.json`**
+
+Q24 was keyed North. Renaming South as East is a quarter turn anticlockwise, which carries West to South, so the old key and its own explanation disagreed. The item now asks about North, whose answer West is not printed in the stem. Six rule A defects, five of them stems that listed their members and one that printed the word Father. 21 of 25 explanations failed.
+
+**Batch 446 — `set-3.json`**
+
+Q23 had two correct options. EDUCATION holds a single N as well as a single C, so NATION could not be formed either, and the letter count confirms it. NATION was replaced by ACTION and the negative stem became a positive question about a missing letter. Five stems listed their members, one printed Mother, four option sets carried bare letters, and 16 of 25 explanations failed.
+
+**Batch 478 — `set-5.json`**
+
+Q9's keyed value was outdated: India's household supply is 230 V, not 220 V, so option B and the explanation now say 230 V (key index unchanged). Q19 had a negative stem ('which is not a unit of energy'), banned by rule E, and became 'which is a unit of force' with the same key (Newton). Q5's compact formula, Q14's '24 hours' and Q24's 'Human body temperature' were reworded to the pages' 'H = I² × R × t', 'One sidereal day' and 'Body temperature'. Ten Assamese language fixes and all 25 explanations.
 

@@ -1,0 +1,83 @@
+{
+ "batch": 472,
+ "file": "data/mock-test/science/chemistry/set-9.json",
+ "subject": "Science (Chemistry, Set 9, metals, non-metals, ores, extraction)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "precision": 7,
+  "duplicate_fact": 0,
+  "defects_total": 34,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 34,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. Q13's stem printed the answer Zinc in 'Zinc blende', so it now reads Sphalerite, also called blende. The rest was Sulfur/sulfate/Hematite spelling to match the pages, the Q20 Assamese gloss (basic is alkaline, not মৌলিক), and all 25 explanations."
+ },
+ "defects": [
+  {"q": 13, "type": "structural", "detail": "the stem 'Zinc blende is an ore of which metal?' printed the answer Zinc; now Sphalerite, also called blende"},
+  {"q": 1, "type": "precision", "detail": "Sulphur -> Sulfur (page spelling)"},
+  {"q": 10, "type": "precision", "detail": "Sulphur -> Sulfur (page spelling)"},
+  {"q": 18, "type": "precision", "detail": "Sulphur -> Sulfur (page spelling)"},
+  {"q": 19, "type": "precision", "detail": "Sulphur -> Sulfur (page spelling)"},
+  {"q": 20, "type": "precision", "detail": "Copper sulphate -> Copper sulfate (page spelling)"},
+  {"q": 22, "type": "precision", "detail": "Haematite -> Hematite (page spelling)"},
+  {"q": 23, "type": "precision", "detail": "Sulphur -> Sulfur (page spelling)"},
+  {"q": 20, "type": "language", "detail": "basic copper carbonate was glossed মৌলিক, which means fundamental; now ক্ষাৰকীয়"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [13],
+  "option_rewrites": [],
+  "language_option_rewrites": [20],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 1,
+  "wrong_glosses": ["মৌলিক for basic (alkaline) in Q20"],
+  "note": "1 Assamese field carries HgS with its reading এইচ জি এছ (HgS); no field is bare Latin only."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A6 B6 C7 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.83), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 472,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(472), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "aluminium": "the Aluminium page says it is the third-most abundant element in the crust after oxygen and silicon; both are non-metals, so it is the most abundant metal",
+  "lithium": "the Lithium page says it is the least dense metal under standard conditions",
+  "malleability": "the Ductility page says materials were considered malleable if amenable to hammering or rolling",
+  "zinc": "the Sphalerite page describes zinc-iron sulfide, and sphalerite is zinc blende",
+  "carbon": "the Smelting page says the reducing agent is commonly a fossil-fuel source of carbon",
+  "basic_copper": "the Basic copper carbonate page says it is a green solid",
+  "rust": "the Rust page says it forms from iron and oxygen in the presence of water or air moisture",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases after the Q13 rewrite"
+ }
+}

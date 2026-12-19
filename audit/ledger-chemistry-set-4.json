@@ -1,0 +1,89 @@
+{
+ "batch": 467,
+ "file": "data/mock-test/science/chemistry/set-4.json",
+ "subject": "Science (Chemistry, Set 4, acids, lime, water hardness, chemical tests, hydrocarbons)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 1,
+  "duplicate_fact": 0,
+  "defects_total": 39,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 39,
+  "explanation_rewrites": 25,
+  "language_fixes": 13,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong fact and no structural defect. The work was formula transliterations in 13 Assamese option sets or stems, one spelling alignment (Q12 sulphates to sulfates, the page's spelling), and all 25 explanations. Q5 uses the Single displacement reaction equation for zinc and hydrochloric acid; Q7 uses the Calcium hydroxide formula sentence; Q12 uses the Hard water permanent-hardness sentence."
+ },
+ "defects": [
+  {"q": 0, "type": "language", "detail": "Assamese options were bare HCl, HNO3, H2SO4, H2CO3"},
+  {"q": 1, "type": "language", "detail": "Assamese options were bare HCl, HNO3, H3PO4, H2SO4"},
+  {"q": 5, "type": "language", "detail": "HCl was bare Latin in the Assamese stem"},
+  {"q": 7, "type": "language", "detail": "Assamese options were bare CaO, CaCO3, CaCl2, Ca(OH)2"},
+  {"q": 8, "type": "language", "detail": "Assamese options were bare CaO, Ca(OH)2, CaCO3, CaSO4"},
+  {"q": 9, "type": "language", "detail": "Assamese options were bare CaO, CaCO3, Ca(OH)2, CaCl2"},
+  {"q": 10, "type": "language", "detail": "element symbols Na, K, Fe, Cu, Ca, Mg, Zn, Al were bare Latin"},
+  {"q": 11, "type": "language", "detail": "NaCl was bare Latin in the Assamese option"},
+  {"q": 12, "type": "precision", "detail": "the Hard water page uses sulfate; the option said sulphates"},
+  {"q": 12, "type": "language", "detail": "Ca and Mg were bare Latin in the Assamese options"},
+  {"q": 13, "type": "language", "detail": "NaCl, CO2 and N2 were bare Latin"},
+  {"q": 18, "type": "language", "detail": "Assamese options were bare CH3OH, CH3COOH, C2H5OH, C6H6"},
+  {"q": 21, "type": "language", "detail": "Assamese options were bare C6H6, C6H12, C6H14, C2H2"},
+  {"q": 24, "type": "language", "detail": "CNG was bare Latin in the Assamese stem"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [5, 24],
+  "option_rewrites": [12],
+  "language_option_rewrites": [0, 1, 7, 8, 9, 10, 11, 12, 13, 18, 21],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 13,
+  "wrong_glosses": [],
+  "note": "51 Assamese fields carry a chemical formula or element symbol with its Assamese reading in brackets; no field is bare Latin only. No two options in one question share a gloss."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A6 B7 C6 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.91), every AS explanation >= 100 chars, digits ASCII, every formula carries an Assamese reading",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 467,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(467), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "formulae_glossed": "HCl, HNO3, Ca(OH)2, CaCO3, C2H5OH, C6H6 and the rest now carry Assamese readings in brackets",
+  "zinc_hydrogen": "the Zinc page says zinc dissolves in hydrochloric acid but not that hydrogen is evolved; Q5 uses the Single displacement reaction page, which gives Zn + 2HCl -> ZnCl2 + H2",
+  "limewater_formula": "the Calcium hydroxide page gives the formula as ca(oh) 2 with a space; the answer Ca(OH)2 matches its tokens",
+  "permanent_hardness": "the Hard water page lists calcium sulfate/calcium chloride and magnesium sulfate/magnesium chloride",
+  "spelling": "Q12 now says sulfates, the page's spelling",
+  "hydrochloric_quote": "the lead sentence splits at the aqueous solution link, so Q0 quotes the short description aqueous solution of hydrogen chloride",
+  "ethanol_quote": "the also written as phrase is split by the chem2 template, so Q18 quotes c2h5oh from the reaction equation",
+  "methanol_quote": "Q19 quotes methanol acquired the name wood alcohol because the lead list is split by links",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

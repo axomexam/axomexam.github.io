@@ -1,0 +1,94 @@
+{
+ "batch": 480,
+ "file": "data/mock-test/science/physics/set-7.json",
+ "subject": "Science (Physics, Set 7, force, gravitation, pressure and fluids)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 2,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 29,
+  "explanation_rewrites": 25,
+  "language_fixes": 2,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and the crosscheck is clean. Two options were reworded to the pages' own words: Q24 'Its midpoint' became 'Its centroid' (Center of mass), and Q18 'Decreases' became 'One-sixth of that on the Earth' (Mass versus weight); both key indices unchanged. Two Assamese language fixes (g, G, SI and the four unit forms) and all 25 explanations."
+ },
+ "defects": [
+  {"q": 24, "type": "precision", "detail": "'Its midpoint' reworded to 'Its centroid' (page word)"},
+  {"q": 18, "type": "precision", "detail": "'Decreases' reworded to 'One-sixth of that on the Earth' (page sentence)"},
+  {"q": 3, "type": "language", "detail": "g was bare Latin"},
+  {"q": 5, "type": "language", "detail": "G, SI and the four unit forms were bare Latin"},
+  {"q": "0-24", "type": "tautology", "detail": "24 of 25 explanations failed; all 25 were rewritten"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "precision_rewrites": [
+   {"q": 24, "was": "Its midpoint", "now": "Its centroid"},
+   {"q": 18, "was": "Decreases", "now": "One-sixth of that on the Earth"}
+  ],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 2,
+  "wrong_glosses": [],
+  "note": "8 Assamese fields carry a symbol or unit with its reading. Digits are ASCII."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C7 D5, longest run 2",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.85), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 480,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(480), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "friction": "the Friction page says force resisting sliding motion and that friction acts opposite to the motion",
+  "moon": "the Moon page says about a sixth of Earth's surface gravity",
+  "poles": "the Gravity of Earth page gives 9.780 m/s2 at the equator and 9.832 m/s2 at the poles",
+  "spring": "the Spring scale page calls it a spring balance",
+  "G": "the Gravitational constant page lists N⋅m2⋅kg−2",
+  "pressure": "the Pressure page says force per unit area",
+  "depth": "the Pressure page says fluid pressure increases as the depth increases",
+  "buoyancy": "the Buoyancy page gives the upward force and the floats-at-rest sentence",
+  "sink": "the Buoyancy page says an average density greater than the surrounding fluid tends to sink",
+  "relative": "the Relative density page measures solids and liquids with respect to water",
+  "hydrometer": "the Hydrometer page says it makes use of Archimedes' principle",
+  "pascal": "Pascal's law page says Pascal's principle underlies the hydraulic press",
+  "bearing": "the Ball bearing page says the purpose is to reduce rotational friction",
+  "cylinder": "the Graduated cylinder page says it measures the volume of a liquid",
+  "mass": "the Mass page calls mass an intrinsic physical quantity",
+  "weight": "the Mass versus weight page gives the one-sixth weight on the Moon",
+  "weightless": "the Weightlessness page says a body in free fall",
+  "thrust": "the Thrust page says force applied perpendicular to a surface",
+  "atm": "the Atmospheric pressure page gives 101.325 kPa",
+  "centroid": "the Center of mass page locates a uniform body at the centroid",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases"
+ }
+}

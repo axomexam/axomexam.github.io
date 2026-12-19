@@ -1,0 +1,78 @@
+{
+ "batch": 459,
+ "file": "data/mock-test/science/biology/set-6.json",
+ "subject": "Science (Biology, Set 6, cell structure, transport, plant and animal tissues)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 1,
+  "precision": 1,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 29,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong key and no structural defect. Q1 was an unsourced label (kitchen of the cell is on no Wikipedia page), so the stem now asks the photosynthesis fact. Q0 now says plant cell wall because the source says wall composition varies across groups. Q19 now says material including organelles because the fluid part alone is the cytosol. Q10 DNA was transliterated in the Assamese question. All 25 explanations failed and were rewritten; twelve Assamese ones needed a second pass to reach 100 characters."
+ },
+ "defects": [
+  {"q": 1, "type": "unsourced_claim", "detail": "the kitchen of the cell label is not on any Wikipedia page; the stem now asks which organelle makes food by photosynthesis"},
+  {"q": 0, "type": "over_claim", "detail": "the stem said cell wall without naming the plant wall; the source says composition varies across groups, and only land plants use cellulose"},
+  {"q": 19, "type": "precision", "detail": "the stem said fluid inside the cell membrane; the fluid part is the cytosol, while cytoplasm is all the material including organelles"},
+  {"q": 10, "type": "language", "detail": "bare Latin DNA in the Assamese question; now ডি এন এ"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [0, 1, 19],
+  "option_rewrites": [],
+  "language_option_rewrites": [],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 1,
+  "wrong_glosses": [],
+  "note": "Q10 DNA transliterated; no two options in one question share a gloss"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.76), every AS explanation >= 100 chars, digits ASCII, no bare Latin left in Assamese fields",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 459,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(459), key hidden, answers recorded as option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "plant_wall_qualifier": "the Cell wall page says composition varies across taxonomic groups; land plants use cellulose, bacteria peptidoglycan and fungi chitin, so Q0 names the plant wall",
+  "kitchen_label": "no Wikipedia page carries kitchen of the cell; the Chloroplast page says it conducts photosynthesis, so Q1 asks that fact and the key stays chloroplast",
+  "robert_brown_source": "the Cell nucleus page says the nucleus was described in more detail in 1831 by Scottish botanist Robert Brown; the Robert Brown page resolves to a section, so the Cell nucleus sentence is used",
+  "sclerenchyma_source": "the Sclerenchyma article resolves to Ground tissue, which says sclerenchyma provides the main structural support to the plant",
+  "parenchyma_source": "the Parenchyma page does not use simple permanent tissue; Tissue (biology) defines it and lists parenchyma, collenchyma and sclerenchyma",
+  "mitochondria_source": "the Mitochondria page says the ribosomes coded for by the mitochondrial DNA resemble bacterial ribosomes; Cellular respiration says aerobic respiration takes place in the mitochondrion",
+  "cytoplasm_vs_cytosol": "the Cytoplasm page defines cytoplasm as all the material enclosed by the cell membrane, including the organelles; the gel-like fluid alone is the cytosol",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

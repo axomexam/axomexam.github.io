@@ -1,0 +1,86 @@
+{
+ "batch": 468,
+ "file": "data/mock-test/science/chemistry/set-5.json",
+ "subject": "Science (Chemistry, Set 5, gas laws, redox, reactivity, changes, mixtures, formulae)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 2,
+  "duplicate_fact": 0,
+  "defects_total": 36,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 36,
+  "explanation_rewrites": 25,
+  "language_fixes": 9,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong fact and no structural defect. The work was symbol transliterations in nine Assamese option sets or stems, two precision wordings (Q12 uses the Rust page's iron(III) oxide (Fe2O3), Q14 uses combustion not burning), and all 25 explanations."
+ },
+ "defects": [
+  {"q": 2, "type": "language", "detail": "P, V, T and n were bare Latin in the Assamese options"},
+  {"q": 3, "type": "language", "detail": "SI was bare Latin in the Assamese stem and explanation"},
+  {"q": 4, "type": "language", "detail": "°C was bare Latin in the Assamese stem"},
+  {"q": 11, "type": "language", "detail": "NaCl, KCl and NaOH were bare Latin"},
+  {"q": 12, "type": "precision", "detail": "the Rust page gives iron(III) oxide (Fe2O3) and hydrous ferric oxides; the option said Fe2O3·xH2O"},
+  {"q": 12, "type": "language", "detail": "Fe2O3, FeO, FeCl3 and FeSO4 were bare Latin"},
+  {"q": 14, "type": "precision", "detail": "the Chemical reaction page says combustion; the option said burning"},
+  {"q": 20, "type": "language", "detail": "H2O2, H2O, HO2 and H2O3 were bare Latin"},
+  {"q": 21, "type": "language", "detail": "H2O, D2O, H2O2 and T2O2 were bare Latin"},
+  {"q": 22, "type": "language", "detail": "pH was bare Latin in the Assamese stem and explanation"},
+  {"q": 23, "type": "language", "detail": "HCl, H2SO4 and HNO3 were bare Latin"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [3, 4, 22],
+  "option_rewrites": [12, 14],
+  "language_option_rewrites": [2, 11, 12, 20, 21, 23],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 9,
+  "wrong_glosses": [],
+  "note": "37 Assamese fields carry a symbol or formula with its Assamese reading in brackets; no field is bare Latin only. No two options in one question share a gloss."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.69), every AS explanation >= 100 chars, digits ASCII, every symbol carries an Assamese reading",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 468,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(468), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "rust": "the Rust page says iron(III) oxide (Fe2O3) and various hydrous ferric oxides (Fe2O3·nH2O); Q12's option now says Iron(III) oxide (Fe2O3)",
+  "combustion": "the Chemical reaction page says a combustion reaction can result from magnesium reacting with oxygen; Q14 now says Combustion of magnesium",
+  "reactivity": "the Reactivity series page says reactivity increases from the bottom to the top of the table, where potassium sits",
+  "gold": "the Gold page says it is the second lowest in the reactivity series, with only platinum lower; among the four options gold is the least reactive",
+  "sodium_storage": "the Sodium page says bulk sodium is usually stored in oil or an inert gas; kerosene is a mineral oil",
+  "solvent": "the Solution (chemistry) page gives the IUPAC definition of solvent; the explanation adds that it is usually the larger amount",
+  "lemon_ph": "the pH page says lemon juice has a pH of 2.2, so the 2 to 3 option is correct",
+  "heavy_water": "the Heavy water page gives deuterium oxide as D2O",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

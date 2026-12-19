@@ -1,0 +1,85 @@
+{
+ "batch": 471,
+ "file": "data/mock-test/science/chemistry/set-8.json",
+ "subject": "Science (Chemistry, Set 8, acids, bases, indicators, salts, pH)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 6,
+  "duplicate_fact": 0,
+  "defects_total": 35,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 35,
+  "explanation_rewrites": 25,
+  "language_fixes": 4,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong fact and no structural defect. The work was the sulfuric/sulfate spelling to match the source pages (Q2, Q13, Q22, Q23, Q24), Q11's alkaline wording, Assamese readings for pH and NaOH, and all 25 explanations."
+ },
+ "defects": [
+  {"q": 0, "type": "language", "detail": "pH was bare Latin in the Assamese stem and explanation"},
+  {"q": 8, "type": "language", "detail": "pH was bare Latin in the Assamese stem and explanation"},
+  {"q": 16, "type": "language", "detail": "pH was bare Latin in the Assamese stem and explanation"},
+  {"q": 21, "type": "language", "detail": "NaOH was bare Latin in the Assamese explanation"},
+  {"q": 2, "type": "precision", "detail": "Sulphuric acid -> Sulfuric acid (page spelling)"},
+  {"q": 13, "type": "precision", "detail": "Sulphuric acid -> Sulfuric acid (page spelling)"},
+  {"q": 22, "type": "precision", "detail": "sulphur -> sulfur and the option now says Oxides of sulfur and nitrogen"},
+  {"q": 23, "type": "precision", "detail": "Sulphuric acid -> Sulfuric acid (Lead-acid battery page spelling)"},
+  {"q": 24, "type": "precision", "detail": "sulphate -> sulfate in all four options"},
+  {"q": 11, "type": "precision", "detail": "Basic solution -> Alkaline solution, the Turmeric page's wording"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [11, 22, 24],
+  "language_option_rewrites": [],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 4,
+  "wrong_glosses": [],
+  "note": "7 Assamese fields carry pH or NaOH with its Assamese reading in brackets; no field is bare Latin only."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A5 B6 C7 D7, longest run 2",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.80), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 471,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(471), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "basic_ph": "the pH page says solutions with pH greater than 7 are basic",
+  "carbonate": "the Carbonate page says acidification of carbonates generally liberates carbon dioxide",
+  "soap": "the Soap page calls the alkaline substances made into balls soap",
+  "turmeric": "the Turmeric page says turmeric is yellow under acid and red under alkaline conditions; Q11 now says Alkaline solution",
+  "potassium_nitrate": "the Potassium nitrate page gives saltpeter as its other name",
+  "ammonium": "the Ammonia page carries ammonium hydroxide and says ammonia is considered to be a weak base",
+  "tea": "the Tannic acid page says green and black tea contain many tannins, not exclusively tannic acid",
+  "epsom": "the Magnesium sulfate page gives Epsom salt (Magnesium sulfate heptahydrate)",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

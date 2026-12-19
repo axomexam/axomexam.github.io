@@ -1,0 +1,88 @@
+{
+ "batch": 474,
+ "file": "data/mock-test/science/physics/set-1.json",
+ "subject": "Science (Physics, Set 1, units, laws, light, electricity)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 0,
+  "duplicate_fact": 0,
+  "defects_total": 36,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 36,
+  "explanation_rewrites": 25,
+  "language_fixes": 11,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and the crosscheck is clean. No key changed. The work was Assamese readings for SI, F = ma, W = F·d, c, V = IR, P = W/t, P = F/A, g, X-ray, AC/DC and atm, plus all 25 explanations."
+ },
+ "defects": [
+  {"q": 0, "type": "language", "detail": "SI and F = ma were bare Latin"},
+  {"q": 1, "type": "language", "detail": "SI and W = F·d were bare Latin"},
+  {"q": 2, "type": "language", "detail": "c was bare Latin"},
+  {"q": 8, "type": "language", "detail": "SI was bare Latin"},
+  {"q": 9, "type": "language", "detail": "V = I/R, V = IR, V = I + R and V = R/I were bare Latin"},
+  {"q": 15, "type": "language", "detail": "atm was bare in the Assamese explanation"},
+  {"q": 16, "type": "language", "detail": "SI and P = W/t were bare Latin"},
+  {"q": 17, "type": "language", "detail": "g was bare Latin"},
+  {"q": 21, "type": "language", "detail": "X was a bare Latin letter"},
+  {"q": 23, "type": "language", "detail": "AC and DC were bare Latin"},
+  {"q": 24, "type": "language", "detail": "SI and P = F/A were bare Latin"},
+  {"q": "0-24", "type": "tautology", "detail": "16 of 25 explanations failed; the other 9 were rewritten for consistency"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "language_option_rewrites": [9, 17, 23],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 11,
+  "wrong_glosses": [],
+  "note": "25 Assamese fields carry a symbol with its reading; no field is bare Latin only. Digits are ASCII."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.75), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 474,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(474), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "joule": "the Joule page says it is the unit of energy; work and energy share the joule",
+  "scalar": "the Scalar page lists mass among scalar quantities",
+  "inertia": "the Newton's laws page says the first law expresses the principle of inertia",
+  "gravity": "the Gravity of Earth page gives 9.8 m/s2 near the surface",
+  "sound": "the Sound page says sound cannot propagate through a vacuum",
+  "ohms_law": "the Ohm's law page says voltage is directly proportional to current",
+  "rear_view": "the Rearview mirror page describes convex spot mirrors on vehicles",
+  "boiling": "the Boiling point page says water boils at 100 °C under standard pressure",
+  "escape": "the Escape velocity page gives 11.2 km/s on Earth",
+  "transformer": "the Transformer page says transformers change AC voltage levels, step-up or step-down",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases"
+ }
+}
