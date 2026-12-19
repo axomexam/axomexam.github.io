@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 483 ledgers (batch numbers 1 to 484, **383 was never used**) |
+| Audited with a ledger | 484 ledgers (batch numbers 1 to 485, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **193 files, 19,510 questions outside the original 481-file scope**: `content/science` 23 (6,150 q), `content/english` 14 (1,425), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 16,721 |
-| Wrong answers fixed | 701, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,603 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; physics set-10's Q2 domestic-parallel, Q3 tin-lead, Q13 ammeter-zero and Q14 voltmeter-infinite claims were all missing from their pages and were moved to the pages' own wording; content/science human-body Q2's answer field "206 bones." did not equal its keyed option "206"; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,495 |
+| Left | **192 files, 19,260 questions outside the original 481-file scope**: `content/science` 22 (5,900 q), `content/english` 14 (1,425), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 16,971 |
+| Wrong answers fixed | 702, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,608 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; physics set-10's Q2 domestic-parallel, Q3 tin-lead, Q13 ammeter-zero and Q14 voltmeter-infinite claims were all missing from their pages and were moved to the pages' own wording; content/science human-body Q2's answer field "206 bones." did not equal its keyed option "206"; acoustics Q141's "less than 17 m" became the Echo page's 17.2 m condition, and the formula/dB options in Q7, Q90, Q122 and Q188 needed Assamese glosses and matching answer fields; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 14,745 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/science/acoustics.json` (batch 485) |
+| Next file, alphabetically | `data/content/science/analytical-chemistry.json` (batch 486) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,27 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 485, 250 questions in one file: deep_check is lexical, so match the page's words
+
+`data/content/science/acoustics.json`, 250 questions, deep strict: **1 wrong key**, **5 unsourced claims**,
+**5 structural**, **33 precision wording**, **250 of 250 explanations**, blind **25/25**. Gate PASS 250/0,
+crosscheck A0 C0 E0 F0, positions A65 B61 C62 D62, deep check 250 OK, quotes 256 OK.
+
+- **Q217 shehnai**: the page says "with a double reed at one end"; the key moved from "vibrating air
+  column" to "By a double reed". The flute stays on air column (no reed).
+- **Five textbook numbers no page states** were moved to facts the page carries: conversation 65-70 dB,
+  vacuum cleaner 85 dB, cat hearing 79 kHz, reverberation time = 60 dB decay, Doppler stethoscope
+  reflection of ultrasound. Whisper dB and an "ideal 1 s" reverb time do not exist on Wikipedia.
+- **`deep_check` is lexical**: every answer word over three letters must be on the cited page. Long
+  option sentences failed even when the concept was there. 33 answers were reworded to the page's own
+  words ("Increasing tension" -> "Higher tension", "Shrill and grave sounds" -> "High and low sounds").
+  Do this from the start for files with sentence-length options.
+- **Never auto-swap sources by keyword search**: one attempt pulled ZACube-1 and a medical syndrome as
+  "sources" for sound questions. Search only within the semantically right page, and rebuild the ledger
+  if an automated pass goes wrong.
+- AS explanations need **100+ chars**, not 70, whenever the answer word is present: the tautology gate
+  uses the same 100-char threshold in both languages.
 
 ### Batch 484, scope extension: the page's own ref markup can hide its sentence
 

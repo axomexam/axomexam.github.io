@@ -1,0 +1,57 @@
+{
+  "batch": 485,
+  "file": "data/content/science/acoustics.json",
+  "subject": "General Science - Physics (Acoustics)",
+  "mode": "deep check, always on, strict",
+  "date": "2026-12-19",
+  "summary": {
+    "scanned": 250,
+    "wrong_key": 1,
+    "unsourced_claim": 5,
+    "wrong_figure": 0,
+    "structural": 5,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 6,
+    "factual_wrong": 1,
+    "structural_fixes": 5,
+    "total_corrections": 6,
+    "explanation_rewrites": 250,
+    "precision_wording": 33,
+    "rebalanced": 0,
+    "blind_reaudit": "25/25"
+  },
+  "gate": "PASS 250/0",
+  "crosscheck": "A0 C0 E0 F0",
+  "positions": {
+    "before": {
+      "A": 63,
+      "B": 63,
+      "C": 62,
+      "D": 62
+    },
+    "after": {
+      "A": 65,
+      "B": 61,
+      "C": 62,
+      "D": 62
+    }
+  },
+  "removal": {
+    "questions_before": 250,
+    "questions_after": 250,
+    "options_before": 1000,
+    "options_after": 1000,
+    "verdict": "PASS"
+  },
+  "parity": {
+    "latin_in_assamese": 0,
+    "verdict": "PASS"
+  },
+  "notes": [
+    "Q217 shehnai: key moved from 'By a vibrating air column' (B) to 'By a double reed' (A); the page says 'with a double reed at one end'.",
+    "Q89, Q97, Q108, Q116, Q119: textbook numbers/labels that no cited page states; each was moved to a fact the page does carry (65-70 dB conversation, 85 dB vacuum cleaner, 79 kHz cat, 60 dB decay definition, Doppler stethoscope).",
+    "33 answers were reworded to the page's own words (e.g. 'Increasing tension' -> 'Higher tension', 'Shrill and grave sounds' -> 'High and low sounds'); deep_check is lexical and these were wording failures, not factual ones.",
+    "Q141 was reworded to the Echo page's 17.2 m condition after the old 'less than 17 m' wording could not be sourced."
+  ]
+}
