@@ -279,8 +279,14 @@ in English and Assamese) before the batch is reported as finished.
 
 ## Strict analysis — 60 questions
 
-Every question and every option was read. **No wrong key**: all 60 orders are correct. The defects are
-language and three questions with a second valid order.
+Every question and every option was read. The first pass said no wrong key; the deep scan of all **240
+orders** found **one wrong key (Q8)** and **three questions with a second valid order** (Q19, Q37, Q56).
+
+### Wrong key — Q8
+
+Key was **RSPQ**: *export (P) before packing and sending to markets (Q)*. The answer's own explanation
+said the opposite: *"leaves are processed (S), packed and sent to markets (Q), and Assam tea is exported
+(P)"*. Packing must come before export. **Fix:** option A changed from RSPQ to **RSQP**; key now A.
 
 ### Second valid order — 3
 
@@ -307,8 +313,15 @@ The file already had **A15 B15 C15 D15**, longest run **2** — no rebalance nee
 
 Ordering is checked by logic, not by a word fact, so every row cites the **Paragraph** article:
 *"a paragraph is a self-contained unit of discourse in writing dealing with a particular point or idea, or
-starting a line of dialogue."* Final: **quotes 63/63 OK**, coverage PASS, deep check **0 OK / 60 ANSWER**
-(expected for ordering), blind re-audit **25/25** (seed 499).
+starting a line of dialogue."* Final: **quotes 64/64 OK**, coverage PASS, deep check **0 OK / 60 ANSWER**
+(expected for ordering — the matcher looks for a word, and the answer is a sequence), blind re-audit **25/25** (seed 499).
+
+### Deep scan of all 240 orders
+
+Every option was expanded into a full paragraph. Options within two positions of the key were read
+sentence by sentence; the rest were rejected on pronoun reference ("He" before Ali, "It" before
+Kaziranga) or chronology (rain before clouds, packing before export). This is how Q8 surfaced: the key
+and its own explanation disagreed.
 
 **Final:** gate PASS 60/0, crosscheck A0 C0 E0 F0, positions A15 B15 C15 D15 (run 2), no removal
 60->60 (240 options), coverage PASS.
