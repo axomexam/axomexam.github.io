@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 505 | 276 | 18994 | 880 | 4701 | 15128 | 1045 |
+| 506 | 277 | 19087 | 880 | 4729 | 15152 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -516,6 +516,7 @@ every change, question by question with the old text and the new text, is in
 | 504 | `data-interpretation.json` | 56 | 0 | 24 | 24 | 0 |
 | 505 | `geometry.json` | 63 | 0 | 9 | 9 | 0 |
 | 506 | `lcm-and-hcf.json` | 50 | 4 | 7 | 5 | 0 |
+| 507 | `mensuration-2d.json` | 93 | 0 | 28 | 24 | 0 |
 
 ## What was wrong, batch by batch
 
