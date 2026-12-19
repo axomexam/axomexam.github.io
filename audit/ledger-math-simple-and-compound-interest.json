@@ -1,0 +1,42 @@
+{
+  "batch": 517,
+  "file": "data/content/math/simple-and-compound-interest.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 85 questions; answer-position rebalance",
+  "summary": {
+    "scanned": 85,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 85,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 16,
+    "gate_failures_fixed": 6,
+    "factual_wrong": 0,
+    "structural_fixes": 85,
+    "total_corrections": 85,
+    "explanation_rewrites": 66,
+    "already_correct": 69,
+    "removed": 0,
+    "rebalanced": "85 questions, 60 keys moved with their option objects; A36 B17 C14 D18 -> A22 B22 C21 D20",
+    "blind_reaudit": "85/85 (option-shuffle uniqueness 85/85, seed 517); independent recomputation 85/85",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 85/85 and independent recomputation 85/85",
+    "verified_rows": 85,
+    "gate": "PASS 85/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A36 B17 C14 D18 (run 11)",
+    "positions_after": "A22 B22 C21 D20 (run 1)",
+    "removal": "85->85",
+    "parity": "16 content fixes EN+AS; 85/85 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": "31-35", "field": "explanation.en/as", "was": "the amount equation printed P(1 + 0) and a duplicated value", "now": "the factor is shown as 1 + RT/100 with the correct fraction", "why": "arithmetic typo"},
+    {"q": "72-76", "field": "explanation.en/as", "was": "the half-yearly factor was printed as (1.01.0)^2 or (1.02.0)^2", "now": "the factor is (1.05)^2 or (1.10)^2", "why": "arithmetic typo"},
+    {"q": 84, "field": "question + explanation", "was": "answer Rs 100 was a prefix of the principal Rs 1000", "now": "principal Rs 2000 at 5% for 1 year, so CI is Rs 100", "why": "rule A: the answer was printed in the stem"},
+    {"q": "37, 81, 83, 84, 85", "field": "options.as + explanation.as", "was": "option 0 was left in English (10 years, Rs 310, Rs 12100, Rs 100, Rs 4200)", "now": "Assamese options with টকা / বছৰ", "why": "LANG.option_0_untranslated"},
+    {"q": 37, "field": "explanation.as", "was": "the AS explanation was 97 characters and repeated the answer", "now": "the doubling-time formula is stated and the explanation is over 100 characters", "why": "EXPL.as_tautology"},
+    {"q": "1-85", "field": "answer_en/as + correct/options", "was": "answer fields carried Rs while options were bare; A held 42% and a run of 11", "now": "answer fields equal the keyed option; A22 B22 C21 D20 with run 1", "why": "R47 and answer-position balance"}
+  ]
+}
