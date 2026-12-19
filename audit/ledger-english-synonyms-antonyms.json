@@ -1,0 +1,25 @@
+{
+  "batch": 500,
+  "file": "data/content/english/vocabulary/synonyms-antonyms.json",
+  "date": "2026-12-19",
+  "mode": "deep check, full-file scan, 212 questions, all 848 options",
+  "summary": {
+    "scanned": 212,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 213,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 230,
+    "factual_wrong": 0,
+    "structural_fixes": 213,
+    "options_translated": 848,
+    "total_corrections": 230,
+    "explanation_rewrites": 17,
+    "rebalanced": 212,
+    "blind_reaudit": "25/25 sample (seed 500)",
+    "deep_check": "111 OK / 1 QUOTE / 100 ANSWER; rule quotes 213/213 OK",
+    "verified_rows": 212
+  }
+}
