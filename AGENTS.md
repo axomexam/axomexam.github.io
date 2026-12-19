@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 480 ledgers (batch numbers 1 to 481, **383 was never used**) |
+| Audited with a ledger | 481 ledgers (batch numbers 1 to 482, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 2 files, 50 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-8 done, 2 left) |
-| Questions scanned | 16,666 |
+| Left | 1 file, 25 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-9 done, 1 left) |
+| Questions scanned | 16,691 |
 | Wrong answers fixed | 701, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,598 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,440 |
+| Explanations improved | 14,465 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/physics/set-9.json` (batch 482) |
+| Next file, alphabetically | `data/mock-test/science/physics/set-10.json` (batch 483) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,27 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 482, strict pass: the page's word, not a synonym
+
+`science/physics/set-9.json`, deep mode, strict: **0 wrong keys**, **0 unsourced claims**, **0 structural
+fixes**, 4 precision wordings, 4 Assamese fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q2's "erect" is not the page's word.** Curved mirror says "always virtual ... diminished (smaller),
+  and upright (not inverted)"; the option is now "Virtual, upright and diminished".
+- **Q4's "dentist's head mirror" is not the page's phrase.** Curved mirror says "some dental mirrors use
+  a concave surface"; the option is now "A dental mirror".
+- **Q15's "Steel" is not the page's example.** Speed of sound gives "at 5,120 m/s in iron"; the option
+  is now "Iron" (still a solid, key unchanged).
+- **Q17's "ultrasonic waves" is not the page's phrase.** Bat says "emit ultrasonic sounds"; the option
+  is now "Ultrasonic sounds".
+- **A Devanagari letter hid inside an Assamese word.** Q5's option read "অभিসাৰী" (भ, U+092D) instead
+  of "অভিসাৰী". The Latin scan cannot see this; a Devanagari-letter scan (excluding the shared danda
+  U+0964) now finds 0.
+- **Q8's "টুকৰ মাৰ্নি" is not a word**; twinkling is "টুকুৰি মৰা".
+- **Q9/Q22 gloss collision**: scattering and dispersion were both "বিচ্ছুৰণ". Scattering is now
+  "বিক্ষেপণ".
+- **Q24 is on Lens, not Human eye**, which has no "real" or "inverted" in its plain body.
 
 ### Batch 481, the crosscheck reads only the English stem
 

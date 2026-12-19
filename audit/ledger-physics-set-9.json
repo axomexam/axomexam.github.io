@@ -1,0 +1,105 @@
+{
+ "batch": 482,
+ "file": "data/mock-test/science/physics/set-9.json",
+ "subject": "Science (Physics, Set 9, light, sound and the eye)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on, strict (every key treated as suspect)",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 4,
+  "duplicate_fact": 0,
+  "defects_total": 33,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 33,
+  "explanation_rewrites": 25,
+  "language_fixes": 4,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Strict pass: all 25 keys are correct and the crosscheck is clean. Four options were reworded to the pages' own words (Q2 erect->upright, Q4 dentist's head mirror->dental mirror, Q15 Steel->Iron, Q17 ultrasonic waves->ultrasonic sounds); key indices unchanged. Four Assamese fixes, including a Devanagari letter inside 'অভিসাৰী' and the scattering/dispersion gloss collision. All 25 explanations rewritten."
+ },
+ "defects": [
+  {"q": 2, "type": "precision", "detail": "'erect' -> 'upright' (page word)"},
+  {"q": 4, "type": "precision", "detail": "'dentist's head mirror' -> 'dental mirror' (page word)"},
+  {"q": 15, "type": "precision", "detail": "'Steel' -> 'Iron' (the page's solid example)"},
+  {"q": 17, "type": "precision", "detail": "'ultrasonic waves' -> 'ultrasonic sounds' (page word)"},
+  {"q": 5, "type": "language", "detail": "Devanagari letter भ inside 'অভিসাৰী'"},
+  {"q": 8, "type": "language", "detail": "'টুকৰ মাৰ্নি' is not an Assamese word"},
+  {"q": 21, "type": "language", "detail": "'cataract' was bare Latin"},
+  {"q": "9,22", "type": "language", "detail": "scattering and dispersion both glossed 'বিচ্ছুৰণ'"},
+  {"q": "0-24", "type": "tautology", "detail": "all 25 explanations failed; all 25 were rewritten"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "precision_rewrites": [
+   {"q": 2, "was": "Virtual, erect and diminished", "now": "Virtual, upright and diminished"},
+   {"q": 4, "was": "A dentist's head mirror", "now": "A dental mirror"},
+   {"q": 15, "was": "Steel", "now": "Iron"},
+   {"q": 17, "was": "Ultrasonic waves", "now": "Ultrasonic sounds"}
+  ],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 4,
+  "wrong_glosses": [{"q": "9,22", "was": "বিচ্ছুৰণ for both", "now": "বিক্ষেপণ (scattering) / বিচ্ছুৰণ (dispersion)"}],
+  "note": "0 Devanagari letters left after excluding the shared danda. Digits are ASCII."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C7 D5, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.83), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 482,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(482), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "light": "the Light page says light traveled in straight lines",
+  "vacuum": "the Speed of light page says its highest speed is in a vacuum",
+  "convex": "the Curved mirror page gives the always-virtual, diminished, upright image",
+  "plane": "the Plane mirror page says the focal length is infinity",
+  "dental": "the Curved mirror page says some dental mirrors use a concave surface",
+  "lens": "the Lens page calls a convex lens converging",
+  "reflection": "the Reflection page says the angle of incidence equals the angle of reflection",
+  "cinema": "the Persistence of vision page says later in cinema",
+  "twinkle": "the Twinkling page says atmospheric refraction",
+  "sunset": "the Sunset page says shorter wavelengths scatter more strongly",
+  "critical": "the Total internal reflection page says the angle of refraction approaches 90°",
+  "magnifier": "the Magnifying glass page says convex lens",
+  "sound": "the Sound page says longitudinal waves",
+  "pitch": "the Pitch page says quantified as a frequency",
+  "loudness": "the Loudness page relates it to amplitude",
+  "iron": "the Speed of sound page gives 5,120 m/s in iron and fastest in solids",
+  "sonar": "the Sonar page gives depth sounding",
+  "bat": "the Bat page says emit ultrasonic sounds",
+  "transverse": "the Transverse wave page says oscillations perpendicular to the direction",
+  "radio": "the Radio wave page says electromagnetic radiation",
+  "refraction": "the Refraction page says change in speed",
+  "cataract": "the Cataract page says clouding of the lens inside the eye",
+  "dispersion": "the Dispersion page says splitting white light",
+  "retina": "the Retina page is the light-sensitive layer of the eye",
+  "eye_image": "the Lens page gives a real, inverted image",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases"
+ }
+}
