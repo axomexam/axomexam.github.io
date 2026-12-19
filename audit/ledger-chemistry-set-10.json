@@ -1,0 +1,87 @@
+{
+ "batch": 473,
+ "file": "data/mock-test/science/chemistry/set-10.json",
+ "subject": "Science (Chemistry, Set 10, organic chemistry, hydrocarbons, fuels, polymers, waste)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "precision": 0,
+  "duplicate_fact": 0,
+  "defects_total": 34,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 34,
+  "explanation_rewrites": 25,
+  "language_fixes": 8,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a Wikipedia sentence. Q7's stem contained 'methane', which contains the answer 'ethane', so it now asks for the second alkane with two carbon atoms. The rest was Assamese readings for CnH2n formulas (Q5/Q6), functional groups (Q8/Q9) and monomer/R (Q16/Q19/Q20), plus all 25 explanations. The deep check reports Q5/Q6 as ANSWER only because the pages render the general formulas as 'c n h 2n+2' and 'c n h 2n'."
+ },
+ "defects": [
+  {"q": 7, "type": "structural", "detail": "'after methane' contains the answer 'ethane'; now 'second member ... with two carbon atoms'"},
+  {"q": 5, "type": "language", "detail": "CnH2n, CnH2n-2, CnH2n+2 and CnHn were bare Latin"},
+  {"q": 6, "type": "language", "detail": "CnH2n+2, CnH2n, CnH2n-2 and CnHn were bare Latin"},
+  {"q": 8, "type": "language", "detail": "-OH, -COOH, -CHO and -CO- were bare Latin"},
+  {"q": 9, "type": "language", "detail": "-OH, -CHO, -COOH and -CO- were bare Latin"},
+  {"q": 7, "type": "language", "detail": "C2H6 was bare Latin in the Assamese explanation"},
+  {"q": 16, "type": "language", "detail": "monomer was bare Latin in the Assamese stem and explanation"},
+  {"q": 19, "type": "language", "detail": "R, Reduce and Reuse were bare Latin in the Assamese stem and explanation"},
+  {"q": 20, "type": "language", "detail": "monomer was bare Latin in the Assamese explanation"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [7],
+  "option_rewrites": [],
+  "language_option_rewrites": [5, 6, 8, 9],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 8,
+  "wrong_glosses": [],
+  "note": "27 Assamese fields carry a formula or symbol with its reading; no field is bare Latin only."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A6 B7 C7 D5, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.81), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 473,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(473), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "deep_check_limitation": {
+  "q": [5, 6],
+  "detail": "CnH2n+2 and CnH2n are correct, but the Alkane and Alkene pages render them as 'c n h 2n+2' and 'c n h 2n', so answer_on_page cannot match the unspaced formula. The quotes are on the pages and verify_quotes is OK 34."
+ },
+ "strict_extra": {
+  "methane": "the Alkane page calls alkanes saturated hydrocarbons; methane is the simplest alkane",
+  "ethene": "the Alkene page's table marks ethylene as unsaturated and gives ethene as its IUPAC name",
+  "coal": "the Coal page says 'it is a fossil fuel'",
+  "hydrogen": "the Hydrogen page says hydrogen produces water when burned",
+  "coke": "the Destructive distillation page says a tonne of coal can produce 700 kg of coke",
+  "vegetable": "the Food loss and waste page lists peels and rinds as food waste that is composted",
+  "plastic": "the Plastic pollution page says non-biodegradable plastic bags",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases after the Q7 rewrite"
+ }
+}

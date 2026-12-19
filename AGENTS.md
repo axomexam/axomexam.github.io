@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 471 ledgers (batch numbers 1 to 472, **383 was never used**) |
+| Audited with a ledger | 472 ledgers (batch numbers 1 to 473, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 11 files, 275 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-9 done, 1 left), then `science/physics` (10) |
-| Questions scanned | 16,441 |
+| Left | 10 files, 250 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` remains (10) |
+| Questions scanned | 16,466 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,593 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,215 |
+| Structural fixes (answer text did not match its option) | 3,594 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 14,240 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/chemistry/set-10.json` (batch 473) |
+| Next file, alphabetically | `data/mock-test/science/physics/set-1.json` (batch 474) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,28 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 473, the answer can hide inside another word
+
+`science/chemistry/set-10.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **1 structural defect**,
+8 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q7's answer was a substring of the stem.** "The next member of the alkane series after methane is?"
+  contains "methane", and "ethane" sits inside it. The stem now asks for "the second member of the alkane
+  series, with two carbon atoms". A substring match is enough; check the keyed word inside longer stem words.
+- **Q5/Q6 are general formulas the pages space out.** The Alkane page says "general formula c n h 2n+2"
+  and the Alkene page "c n h 2n". The answers CnH2n+2 and CnH2n are correct, but `deep_check`'s
+  answer-on-page token test cannot match the unspaced formula. The quotes are on the pages and
+  `verify_quotes` is clean. Report this as a checker limitation, not a content defect.
+- **Q3 needs the Alkane page.** The Methane page never says "saturated"; the Alkane page defines alkanes as
+  saturated hydrocarbons and lists methane.
+- **Q21, Q23 and Q24 need neighbouring pages.** Coke comes from Destructive distillation, vegetable peel
+  from Food loss and waste, and non-biodegradable plastic from Plastic pollution; the element pages do not
+  carry those sentences.
+- **Assamese formulas and symbols again.** CnH2n, -OH, monomer, R/Reduce/Reuse and C2H6 all needed readings;
+  27 Assamese fields now carry a formula with its reading.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 100-128 and
+  AS 100-133, with AS >= 0.81 x EN.
 
 ### Batch 472, the ore's name can print the answer
 
