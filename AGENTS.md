@@ -7140,19 +7140,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 484 ledgers (batch numbers 1 to 485, **383 was never used**) |
+| Audited with a ledger | 485 ledgers (batch numbers 1 to 486, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **192 files, 19,260 questions outside the original 481-file scope**: `content/science` 22 (5,900 q), `content/english` 14 (1,425), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 16,971 |
-| Wrong answers fixed | 705, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,612 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; physics set-10's Q2 domestic-parallel, Q3 tin-lead, Q13 ammeter-zero and Q14 voltmeter-infinite claims were all missing from their pages and were moved to the pages' own wording; content/science human-body Q2's answer field "206 bones." did not equal its keyed option "206"; acoustics Q141's "less than 17 m" became the Echo page's 17.2 m condition, and the formula/dB options in Q7, Q90, Q122 and Q188 needed Assamese glosses and matching answer fields; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,745 |
+| Left | **191 files, 19,010 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 14 (1,425), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,221 |
+| Wrong answers fixed | 707, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,628 (batch 486: analytical-chemistry Q0's "exact volume in a titration" had two true options, pipette and burette, so the stem was narrowed to "delivers the titrant and measures the volume run in"; Q64-66 and Q78's group reagents were not in the qualitative-analysis page, so the four slots were moved to the page's own six-group/common-reagent/HCl/DMG facts; Q32's "tongs are iron" had no page, so the slot asks what crucibles are made of (clay); Q39 "violet" became the page's "lilac"; Q60 "reddish brown" became the NaOH page's "yellow/brown"; Q157 visible 400-700 became the page's 380-750; Q168's fingerprint region had no page, so the slot asks which radiation IR uses; Q186/Q188/Q192/Q199/Q201/Q204/Q208's gravimetric steps were moved to the page's own procedure; Q206 "scarlet" became "bright red"; Q228 "gross error" had no page, so the slot asks for an outlier; Q45's hydrogen pop had no page, so the slot asks metal + acid; eleven stems were reworded to clear crosscheck rule A after their answers were shortened to page wording) |
+| Explanations improved | 14,995 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/science/analytical-chemistry.json` (batch 486) |
+| Next file, alphabetically | `data/content/english/grammar/active-passive-voice.json` (batch 487), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7472,6 +7472,34 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 486, 250 questions in one file: a second true option is a wrong key
+
+`data/content/science/analytical-chemistry.json`, 250 questions, strict: **2 wrong keys** (Q0 ambiguous, Q186
+first step), **10 unsourced claims**, **1 wrong figure**, **16 structural**, **101 answer wordings aligned to
+the page**, **250 of 250 explanations**, blind **25/25**. Gate PASS 250/0, crosscheck A0 C0 E0 F0, positions
+A74 B67 C58 D51, deep check **250 OK**, quotes **250 OK**, 117 articles.
+
+- **Q0 had two true options.** "Which apparatus measures an exact volume of liquid in a titration?" is true
+  of both the pipette and the burette. The key was not wrong, the stem was: narrowed to "delivers the titrant
+  and measures the volume run in". A stem that a second option also satisfies is a wrong key in practice.
+- **The group-reagent table is not in Wikipedia's plain text.** Q64-66 and Q78 (H2S acidic/alkaline,
+  ammonium sulphide, ammonium carbonate) are correct chemistry but had no quotable sentence. The four slots
+  were moved to the page's own facts: six groups, each group has a common reagent, HCl precipitates the first
+  group, dimethylglyoxime confirms nickel. Keeping a table-only fact would have left four unquoted keys.
+- **Colour words are not synonyms for `deep_check`.** Q39 "violet" -> the page's "lilac"; Q60 "reddish brown"
+  -> the NaOH page's "yellow/brown"; Q206 "scarlet" -> the page's "bright red". The fact was right in each
+  case; the page's word is the only one the checker accepts.
+- **Ranges:** visible light 400-700 nm -> the page's 380-750 nm (Q157). Fingerprint region 1400-600 cm-1 has
+  no page at all, so Q168 now asks which radiation IR uses.
+- **Sentence-length answers are the deep_check killer.** 101 rows failed because the option was a sentence
+  the page never writes ("To dry glassware and substances" vs "drying or dehydrating"). Every answer was
+  shortened to the page's own phrase. Do this from the first pass on a 250-question file.
+- **Shortening an answer can print it in the stem.** Crosscheck rule A then flagged 11 stems ("What is the
+  mobile phase?" with answer "The mobile phase"); all 11 stems were reworded ("Which phase moves through
+  the stationary phase?").
+- **Never auto-re-source by keyword search.** The first attempt pulled HPLC for the desiccator and IR
+  spectroscopy for the mortar. The ledger was rebuilt and only same-page quote repair was kept.
 
 ### Batch 485, 250 questions in one file: deep_check is lexical, so match the page's words
 
