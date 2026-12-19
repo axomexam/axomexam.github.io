@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 534 | 305 | 20488 | 913 | 5641 | 15893 | 1045 |
+| 535 | 306 | 20513 | 913 | 5647 | 15918 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -545,6 +545,7 @@ every change, question by question with the old text and the new text, is in
 | 533 | `coding-decoding.json` | 37 | 0 | 30 | 37 | 0 |
 | 534 | `completion-of-incomplete-pattern.json` | 25 | 0 | 16 | 16 | 0 |
 | 535 | `complex-puzzles.json` | 43 | 7 | 41 | 40 | 0 |
+| 536 | `counting-of-figures.json` | 25 | 0 | 6 | 25 | 0 |
 
 ## What was wrong, batch by batch
 
