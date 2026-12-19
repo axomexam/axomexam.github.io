@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 478 ledgers (batch numbers 1 to 479, **383 was never used**) |
+| Audited with a ledger | 479 ledgers (batch numbers 1 to 480, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 4 files, 100 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-6 done, 4 left) |
-| Questions scanned | 16,616 |
+| Left | 3 files, 75 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-7 done, 3 left) |
+| Questions scanned | 16,641 |
 | Wrong answers fixed | 701, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,597 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,390 |
+| Explanations improved | 14,415 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/physics/set-7.json` (batch 480) |
+| Next file, alphabetically | `data/mock-test/science/physics/set-8.json` (batch 481) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,25 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 480, a true answer can still need the page's word
+
+`science/physics/set-7.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural fixes**,
+2 precision wordings, 2 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q24's "Its midpoint" was true but not the page's word.** The Center of mass page says "if the body
+  has uniform density, it will be located at the centroid"; the option is now "Its centroid", key A.
+- **Q18's "Decreases" is not on Weight.** The Mass versus weight page says "the weight of the bowling
+  ball on the moon would be one-sixth of that on the earth"; the option is now "One-sixth of that on
+  the Earth", key C.
+- **The Friction lead sentence is not in the plain body.** Use "force resisting sliding motion" and
+  "the direction of the frictional force against a surface is opposite to the motion".
+- **Q2 is on Moon**, "about a sixth of Earth's"; Q3 on Gravity of Earth with 9.780 and 9.832 m/s².
+- **Q5's unit is in the Gravitational constant infobox**, written N⋅m²⋅kg⁻².
+- **Q12's quote had to stop at "the object floats at rest because"**; the full sentence is not in the
+  plain body.
+- **Q14 is on Pascal's law**, not Hydraulic brake; Q18 is on Mass versus weight, not Weight.
+- **Explanations.** 24 of 25 failed; all 25 were rewritten, EN 103-154, AS 100-136.
 
 ### Batch 479, a textbook phrase may not be on Wikipedia
 
