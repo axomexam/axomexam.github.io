@@ -1,0 +1,37 @@
+{
+  "batch": 511,
+  "file": "data/content/math/partnership.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 42 questions",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 2,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 2,
+    "factual_wrong": 0,
+    "structural_fixes": 2,
+    "total_corrections": 2,
+    "explanation_rewrites": 2,
+    "already_correct": 40,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "42/42 (option-shuffle uniqueness 42/42, seed 511); independent recomputation 42/42",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 42/42 and independent recomputation 42/42",
+    "verified_rows": 42,
+    "gate": "PASS 42/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A11 B11 C10 D10 (run 1)",
+    "positions_after": "A11 B12 C10 D9 (run 1)",
+    "removal": "42->42",
+    "parity": "Q6/Q12 EN+AS; 42/42 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": 6, "field": "question + explanation", "was": "C invests Rs 30000 and the answer Rs 3000 was a prefix of that capital", "now": "C invests Rs 36000 and the profit is Rs 16500; A gets (2/11) × 16500 = Rs 3000", "why": "rule A: the answer appeared inside the given capital"},
+    {"q": 12, "field": "question + correct + answer + explanation", "was": "profit ratio 2 : 1 and the answer Rs 12000 was the given A capital", "now": "profit ratio 3 : 1; B invests 6 months, so B capital = 48000/6 = Rs 8000", "why": "rule A: the answer was printed in the stem"}
+  ]
+}
