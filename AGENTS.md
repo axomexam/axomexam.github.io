@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 458 ledgers (batch numbers 1 to 459, **383 was never used**) |
+| Audited with a ledger | 459 ledgers (batch numbers 1 to 460, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 24 files, 600 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-6 done, 4 left), then chemistry (10), physics (10) |
-| Questions scanned | 16,116 |
+| Left | 23 files, 575 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-7 done, 3 left), then chemistry (10), physics (10) |
+| Questions scanned | 16,141 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,890 |
+| Explanations improved | 13,915 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-7.json` (batch 460) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-8.json` (batch 461) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,28 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 460, the number is on the organ page
+
+`science/biology/set-7.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 precision wording, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A figure can live on the neighbouring article.** The Heart rate page gives only the 60-100 bpm
+  range; the Heart page says "the adult heart beats at a resting rate close to 72 beats per minute".
+  Q4 is sourced to Heart.
+- **The example can be on the joint page, not the type page.** The Hinge joint page lists
+  interphalangeal and knee joints but never says elbow; the Elbow page says "the elbow joint is a
+  hinge joint". Q11 is sourced to Elbow.
+- **"Breathing" is not the page's word for the system.** The Respiratory system page defines the
+  system as organs "used for gas exchange". Q3 now asks gas exchange and the key stays the
+  respiratory system.
+- **Chemical formula parentheticals break a quote.** The Gas exchange sentence has `(O2)` and `(CO2)`
+  in the middle, so Q19 and Q20 use "which involves the uptake of oxygen ... and release of carbon
+  dioxide".
+- **The 100-character Assamese threshold needs several passes.** Extending one clause often left the
+  explanation at 97-99 characters; six needed a second extension and one a third.
+- **The report's text-fix count can again be inflated by apostrophes.** Only Q3 was semantic; the
+  other five were straight-to-curly normalisations.
 
 ### Batch 459, a nickname is not a fact
 
