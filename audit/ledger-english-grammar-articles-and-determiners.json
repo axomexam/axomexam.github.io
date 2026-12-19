@@ -1,0 +1,141 @@
+{
+  "batch": 488,
+  "file": "data/content/english/grammar/articles-and-determiners.json",
+  "date": "2026-12-19",
+  "mode": "deep check, full-file scan, 50+22 chunks",
+  "summary": {
+    "scanned": 72,
+    "wrong_key": 16,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 17,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 17,
+    "factual_wrong": 16,
+    "structural_fixes": 17,
+    "options_translated": 288,
+    "total_corrections": 17,
+    "explanation_rewrites": 15,
+    "rebalanced": 0,
+    "blind_reaudit": "full-file 72/72",
+    "deep_check": "70 OK / 2 sentence-level ANSWER (Q14, Q29); rule quotes 88/88 OK",
+    "verified_rows": 72
+  },
+  "gate": "PASS 72/0",
+  "crosscheck": "A0 C0 E0 F0",
+  "positions": {
+    "before": {
+      "D": 18,
+      "B": 18,
+      "A": 18,
+      "C": 18
+    },
+    "after": {
+      "D": 18,
+      "B": 18,
+      "A": 18,
+      "C": 18
+    }
+  },
+  "removal": "PASS 72->72, 288 options",
+  "parity": "PASS 72 EN/AS",
+  "corrected": [
+    {
+      "q": 16,
+      "was": "a tea / any tea also possible",
+      "now": "options much/many/some/a few; key some",
+      "why": "second true option"
+    },
+    {
+      "q": 17,
+      "was": "much money also grammatical",
+      "now": "options some/many/a few/any; key any",
+      "why": "second true option"
+    },
+    {
+      "q": 18,
+      "was": "some/many also possible in questions",
+      "now": "options a/any/much/a little; key any",
+      "why": "second true option"
+    },
+    {
+      "q": 24,
+      "was": "few also grammatical",
+      "now": "stem adds 'so she is never alone'; key a few",
+      "why": "second true option"
+    },
+    {
+      "q": 26,
+      "was": "each also grammatical",
+      "now": "stem adds 'but not both'; key either",
+      "why": "second true option"
+    },
+    {
+      "q": 27,
+      "was": "either also grammatical",
+      "now": "stem adds 'both tell lies'; key neither",
+      "why": "second true option"
+    },
+    {
+      "q": 33,
+      "was": "much money also grammatical",
+      "now": "options some/any/many/a few; key any",
+      "why": "second true option"
+    },
+    {
+      "q": 53,
+      "was": "the heir also correct",
+      "now": "stem adds 'two elder brothers'; key an",
+      "why": "second true option"
+    },
+    {
+      "q": 57,
+      "was": "many of these dresses also grammatical",
+      "now": "options some/any/much/a little; key any",
+      "why": "second true option"
+    },
+    {
+      "q": 58,
+      "was": "much milk also grammatical",
+      "now": "options some/any/many/a few; key any",
+      "why": "second true option"
+    },
+    {
+      "q": 59,
+      "was": "plenty of had no page carrying the phrase",
+      "now": "key enough, sourced to English articles",
+      "why": "unsourced answer"
+    },
+    {
+      "q": 62,
+      "was": "much milk also grammatical",
+      "now": "options many/several/a few/a glass of; key a glass of",
+      "why": "second true option"
+    },
+    {
+      "q": 63,
+      "was": "the fifty people also grammatical",
+      "now": "options any/some/much/every; key some",
+      "why": "second true option"
+    },
+    {
+      "q": 64,
+      "was": "few also possible",
+      "now": "options much/the few/a few/little; key a few",
+      "why": "second true option"
+    },
+    {
+      "q": 68,
+      "was": "the other one also grammatical",
+      "now": "options other/others/another/the others; key another",
+      "why": "second true option"
+    },
+    {
+      "q": 70,
+      "was": "any of the students also grammatical",
+      "now": "options none/no/not/every; key none",
+      "why": "second true option"
+    }
+  ]
+}

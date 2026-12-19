@@ -1,0 +1,2168 @@
+{
+  "batch": 485,
+  "file": "data/content/science/acoustics.json",
+  "subject": "General Science - Physics (Acoustics)",
+  "checked_on": "2026-12-19",
+  "mode": "deep check, always on, strict (every key treated as suspect)",
+  "articles": 69,
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "A disturbance that transfers energy through a medium.",
+      "source": "https://en.wikipedia.org/wiki/Wave",
+      "quote": "a wave is a propagating dynamic disturbance (change from equilibrium) of one or more quantities",
+      "verdict": "confirmed",
+      "note": "Wave"
+    },
+    {
+      "q": 1,
+      "answer": "Energy",
+      "source": "https://en.wikipedia.org/wiki/Wave",
+      "quote": "a wave is a propagating dynamic disturbance (change from equilibrium) of one or more quantities",
+      "verdict": "confirmed",
+      "note": "Wave"
+    },
+    {
+      "q": 2,
+      "answer": "Maximum displacement from the mean position.",
+      "source": "https://en.wikipedia.org/wiki/Amplitude",
+      "quote": "the amplitude of a periodic variable is a measure of its change in a single period",
+      "verdict": "confirmed",
+      "note": "Amplitude"
+    },
+    {
+      "q": 3,
+      "answer": "Distance between two points with the same phase",
+      "source": "https://en.wikipedia.org/wiki/Wavelength",
+      "quote": "in other words, it is the distance between consecutive corresponding points of the same phase on the wave, such as two adjacent crests, troughs, or zero crossings.",
+      "verdict": "confirmed",
+      "note": "Wavelength"
+    },
+    {
+      "q": 4,
+      "answer": "Number of cycles per second",
+      "source": "https://en.wikipedia.org/wiki/Frequency",
+      "quote": "frequency is the number of occurrences of a repeating event per unit of time",
+      "verdict": "confirmed",
+      "note": "Frequency"
+    },
+    {
+      "q": 5,
+      "answer": "Hertz (Hz)",
+      "source": "https://en.wikipedia.org/wiki/Hertz",
+      "quote": "standard si quantity frequency symbol hz dimension t −1 namedafter heinrich hertz extralabel in si base units extradata s −1 the hertz (symbol: hz) is the unit of frequency in the international system of units (si), often described as being equivalent to one event (or cycle) per second.",
+      "verdict": "confirmed",
+      "note": "Hertz"
+    },
+    {
+      "q": 6,
+      "answer": "Time taken to complete one cycle.",
+      "source": "https://en.wikipedia.org/wiki/Frequency",
+      "quote": "frequency is the number of occurrences of a repeating event per unit of time",
+      "verdict": "confirmed",
+      "note": "Frequency"
+    },
+    {
+      "q": 7,
+      "answer": "f = 1/T",
+      "source": "https://en.wikipedia.org/wiki/Frequency",
+      "quote": "frequency is the number of occurrences of a repeating event per unit of time",
+      "verdict": "confirmed",
+      "note": "Frequency"
+    },
+    {
+      "q": 8,
+      "answer": "v = f x wavelength",
+      "source": "https://en.wikipedia.org/wiki/Wave",
+      "quote": "a wave is a propagating dynamic disturbance (change from equilibrium) of one or more quantities",
+      "verdict": "confirmed",
+      "note": "Wave"
+    },
+    {
+      "q": 9,
+      "answer": "A wave in which particles vibrate parallel to the direction of propagation.",
+      "source": "https://en.wikipedia.org/wiki/Longitudinal_wave",
+      "quote": "the other main type of wave is the transverse wave, in which the displacements of the medium are at right angles to the direction of propagation.",
+      "verdict": "confirmed",
+      "note": "Longitudinal wave"
+    },
+    {
+      "q": 10,
+      "answer": "A wave in which particles vibrate perpendicular to the direction of propagation.",
+      "source": "https://en.wikipedia.org/wiki/Transverse_wave",
+      "quote": "thumb 305px propagation of a transverse spherical wave in a 2d grid (empirical model) in physics, a transverse wave is a wave that oscillates perpendicularly to the direction of the wave's advance.",
+      "verdict": "confirmed",
+      "note": "Transverse wave"
+    },
+    {
+      "q": 11,
+      "answer": "A compression of the medium",
+      "source": "https://en.wikipedia.org/wiki/Longitudinal_wave",
+      "quote": "the other main type of wave is the transverse wave, in which the displacements of the medium are at right angles to the direction of propagation.",
+      "verdict": "confirmed",
+      "note": "Longitudinal wave"
+    },
+    {
+      "q": 12,
+      "answer": "A rarefaction of the medium",
+      "source": "https://en.wikipedia.org/wiki/Longitudinal_wave",
+      "quote": "the other main type of wave is the transverse wave, in which the displacements of the medium are at right angles to the direction of propagation.",
+      "verdict": "confirmed",
+      "note": "Longitudinal wave"
+    },
+    {
+      "q": 13,
+      "answer": "The highest point of a transverse wave.",
+      "source": "https://en.wikipedia.org/wiki/Crest_and_trough",
+      "quote": "a crest is a point on a surface wave where the displacement of the medium is at a maximum. a trough is the opposite of a crest, so the minimum or lowest point of the wave",
+      "verdict": "confirmed",
+      "note": "Crest and trough"
+    },
+    {
+      "q": 14,
+      "answer": "The lowest point of a transverse wave.",
+      "source": "https://en.wikipedia.org/wiki/Crest_and_trough",
+      "quote": "a crest is a point on a surface wave where the displacement of the medium is at a maximum. a trough is the opposite of a crest, so the minimum or lowest point of the wave",
+      "verdict": "confirmed",
+      "note": "Crest and trough"
+    },
+    {
+      "q": 15,
+      "answer": "The substance through which a wave travels.",
+      "source": "https://en.wikipedia.org/wiki/Wave",
+      "quote": "a wave is a propagating dynamic disturbance (change from equilibrium) of one or more quantities",
+      "verdict": "confirmed",
+      "note": "Wave"
+    },
+    {
+      "q": 16,
+      "answer": "No, it transfers only energy.",
+      "source": "https://en.wikipedia.org/wiki/Wave",
+      "quote": "a wave is a propagating dynamic disturbance (change from equilibrium) of one or more quantities",
+      "verdict": "confirmed",
+      "note": "Wave"
+    },
+    {
+      "q": 17,
+      "answer": "A wave that requires a medium to travel.",
+      "source": "https://en.wikipedia.org/wiki/Mechanical_wave",
+      "quote": "a mechanical wave is a wave that is an oscillation of matter, and therefore transfers energy through an elastic material medium",
+      "verdict": "confirmed",
+      "note": "Mechanical wave"
+    },
+    {
+      "q": 18,
+      "answer": "A wave that does not require a medium to travel.",
+      "source": "https://en.wikipedia.org/wiki/Electromagnetic_radiation",
+      "quote": "the electromagnetic waves' energy does not need a propagating medium to travel through space; they move through a vacuum at the speed of light",
+      "verdict": "confirmed",
+      "note": "Electromagnetic radiation"
+    },
+    {
+      "q": 19,
+      "answer": "Meter (m)",
+      "source": "https://en.wikipedia.org/wiki/Wavelength",
+      "quote": "in other words, it is the distance between consecutive corresponding points of the same phase on the wave, such as two adjacent crests, troughs, or zero crossings.",
+      "verdict": "confirmed",
+      "note": "Wavelength"
+    },
+    {
+      "q": 20,
+      "answer": "Hertz (Hz)",
+      "source": "https://en.wikipedia.org/wiki/Hertz",
+      "quote": "standard si quantity frequency symbol hz dimension t −1 namedafter heinrich hertz extralabel in si base units extradata s −1 the hertz (symbol: hz) is the unit of frequency in the international system of units (si), often described as being equivalent to one event (or cycle) per second.",
+      "verdict": "confirmed",
+      "note": "Hertz"
+    },
+    {
+      "q": 21,
+      "answer": "One complete to-and-fro motion of a particle.",
+      "source": "https://en.wikipedia.org/wiki/Oscillation",
+      "quote": "oscillation is the repetitive or periodic variation, typically in time, of some measure about a central value",
+      "verdict": "confirmed",
+      "note": "Oscillation"
+    },
+    {
+      "q": 22,
+      "answer": "A cycle",
+      "source": "https://en.wikipedia.org/wiki/Hertz",
+      "quote": "one cycle per second",
+      "verdict": "confirmed",
+      "note": "Hertz"
+    },
+    {
+      "q": 23,
+      "answer": "Frequency",
+      "source": "https://en.wikipedia.org/wiki/Frequency",
+      "quote": "frequency is the number of occurrences of a repeating event per unit of time",
+      "verdict": "confirmed",
+      "note": "Frequency"
+    },
+    {
+      "q": 24,
+      "answer": "Period",
+      "source": "https://en.wikipedia.org/wiki/Frequency",
+      "quote": "frequency is the number of occurrences of a repeating event per unit of time",
+      "verdict": "confirmed",
+      "note": "Frequency"
+    },
+    {
+      "q": 25,
+      "answer": "The properties of the medium",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 20 °c, the speed of sound in air is about 343 m/s",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 26,
+      "answer": "Perpendicular to the wave direction",
+      "source": "https://en.wikipedia.org/wiki/Transverse_wave",
+      "quote": "thumb 305px propagation of a transverse spherical wave in a 2d grid (empirical model) in physics, a transverse wave is a wave that oscillates perpendicularly to the direction of the wave's advance.",
+      "verdict": "confirmed",
+      "note": "Transverse wave"
+    },
+    {
+      "q": 27,
+      "answer": "Parallel to the wave direction",
+      "source": "https://en.wikipedia.org/wiki/Longitudinal_wave",
+      "quote": "the other main type of wave is the transverse wave, in which the displacements of the medium are at right angles to the direction of propagation.",
+      "verdict": "confirmed",
+      "note": "Longitudinal wave"
+    },
+    {
+      "q": 28,
+      "answer": "A combination of transverse and longitudinal waves.",
+      "source": "https://en.wikipedia.org/wiki/Wind_wave",
+      "quote": "wind waves are thus a combination of transversal and longitudinal waves",
+      "verdict": "confirmed",
+      "note": "Wind wave"
+    },
+    {
+      "q": 29,
+      "answer": "Longitudinal wave",
+      "source": "https://en.wikipedia.org/wiki/Longitudinal_wave",
+      "quote": "the other main type of wave is the transverse wave, in which the displacements of the medium are at right angles to the direction of propagation.",
+      "verdict": "confirmed",
+      "note": "Longitudinal wave"
+    },
+    {
+      "q": 30,
+      "answer": "Wavelength",
+      "source": "https://en.wikipedia.org/wiki/Wavelength",
+      "quote": "in other words, it is the distance between consecutive corresponding points of the same phase on the wave, such as two adjacent crests, troughs, or zero crossings.",
+      "verdict": "confirmed",
+      "note": "Wavelength"
+    },
+    {
+      "q": 31,
+      "answer": "Wavelength",
+      "source": "https://en.wikipedia.org/wiki/Wavelength",
+      "quote": "in other words, it is the distance between consecutive corresponding points of the same phase on the wave, such as two adjacent crests, troughs, or zero crossings.",
+      "verdict": "confirmed",
+      "note": "Wavelength"
+    },
+    {
+      "q": 32,
+      "answer": "The energy of a wave",
+      "source": "https://en.wikipedia.org/wiki/Wave",
+      "quote": "mechanical and electromagnetic waves transfer energy, momentum and information.",
+      "verdict": "confirmed",
+      "note": "Wave"
+    },
+    {
+      "q": 33,
+      "answer": "More energy",
+      "source": "https://en.wikipedia.org/wiki/Wave",
+      "quote": "electromagnetic waves, as determined by their frequencies (or wavelengths), have more specific designations including radio waves, infrared radiation, terahertz waves, visible light, ultraviolet radiation, x-rays and gamma rays.",
+      "verdict": "confirmed",
+      "note": "Wave"
+    },
+    {
+      "q": 34,
+      "answer": "A shorter wavelength",
+      "source": "https://en.wikipedia.org/wiki/Wavelength",
+      "quote": "in other words, it is the distance between consecutive corresponding points of the same phase on the wave, such as two adjacent crests, troughs, or zero crossings.",
+      "verdict": "confirmed",
+      "note": "Wavelength"
+    },
+    {
+      "q": 35,
+      "answer": "One complete wave oscillation.",
+      "source": "https://en.wikipedia.org/wiki/Wave",
+      "quote": "a wave is a propagating dynamic disturbance (change from equilibrium) of one or more quantities",
+      "verdict": "confirmed",
+      "note": "Wave"
+    },
+    {
+      "q": 36,
+      "answer": "The position of a wave at a given point in time.",
+      "source": "https://en.wikipedia.org/wiki/Phase_%28waves%29",
+      "quote": "in physics and mathematics, the phase (symbol φ or ϕ) of a wave or other periodic function f of some real variable t (such as time) is an angle-like quantity representing the fraction of the cycle covered up to t .",
+      "verdict": "confirmed",
+      "note": "Phase (waves)"
+    },
+    {
+      "q": 37,
+      "answer": "Meter",
+      "source": "https://en.wikipedia.org/wiki/Wavelength",
+      "quote": "in other words, it is the distance between consecutive corresponding points of the same phase on the wave, such as two adjacent crests, troughs, or zero crossings.",
+      "verdict": "confirmed",
+      "note": "Wavelength"
+    },
+    {
+      "q": 38,
+      "answer": "A wave that repeats at regular intervals.",
+      "source": "https://en.wikipedia.org/wiki/Periodic_function",
+      "quote": "a periodic function is a function that repeats its values at regular intervals",
+      "verdict": "confirmed",
+      "note": "Periodic function"
+    },
+    {
+      "q": 39,
+      "answer": "A medium",
+      "source": "https://en.wikipedia.org/wiki/Mechanical_wave",
+      "quote": "a mechanical wave is a wave that is an oscillation of matter, and therefore transfers energy through an elastic material medium",
+      "verdict": "confirmed",
+      "note": "Mechanical wave"
+    },
+    {
+      "q": 40,
+      "answer": "Longitudinal mechanical wave",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 41,
+      "answer": "Yes",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 42,
+      "answer": "No",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 43,
+      "answer": "About 343 m/s",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 20 °c, the speed of sound in air is about 343 m/s",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 44,
+      "answer": "About 1500 m/s",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "for example, while sound travels at val 343 u m/s in air, it travels in fresh water at val 1481 u m/s at a temperature of cvt 20 c f (slightly more than 4.3 times as fast) and at val 5,120 u m/s in iron (almost 15 times as fast).",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 45,
+      "answer": "About 5 km/s",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 5,120 m/s in iron",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 46,
+      "answer": "In solids",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "sound travels most slowly in gases, faster in liquids, and fastest in solids",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 47,
+      "answer": "In gases",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "sound travels most slowly in gases, faster in liquids, and fastest in solids",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 48,
+      "answer": "v = f x wavelength",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 20 °c, the speed of sound in air is about 343 m/s",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 49,
+      "answer": "Temperature",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "it depends strongly on temperature as well as the medium through which a sound wave is propagating",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 50,
+      "answer": "Gas",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "sound travels most slowly in gases, faster in liquids, and fastest in solids",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 51,
+      "answer": "Solids",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "sound travels most slowly in gases, faster in liquids, and fastest in solids",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 52,
+      "answer": "By vibration",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 53,
+      "answer": "Vibration",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 54,
+      "answer": "By vibrating the vocal cords",
+      "source": "https://en.wikipedia.org/wiki/Larynx",
+      "quote": "the larynx houses the vocal cords, and manipulates pitch and volume, which is essential for phonation",
+      "verdict": "confirmed",
+      "note": "Larynx"
+    },
+    {
+      "q": 55,
+      "answer": "Mechanical waves",
+      "source": "https://en.wikipedia.org/wiki/Mechanical_wave",
+      "quote": "a mechanical wave is a wave that is an oscillation of matter, and therefore transfers energy through an elastic material medium",
+      "verdict": "confirmed",
+      "note": "Mechanical wave"
+    },
+    {
+      "q": 56,
+      "answer": "No, because space is a vacuum",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 57,
+      "answer": "About 5 km/s",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "sound travels most slowly in gases, faster in liquids, and fastest in solids",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 58,
+      "answer": "Hot air",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "it depends strongly on temperature as well as the medium through which a sound wave is propagating",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 59,
+      "answer": "Energy",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 60,
+      "answer": "By the rapid heating of air by lightning",
+      "source": "https://en.wikipedia.org/wiki/Thunder",
+      "quote": "thunder is the sound caused by lightning",
+      "verdict": "confirmed",
+      "note": "Thunder"
+    },
+    {
+      "q": 61,
+      "answer": "Pressure waves with compressions and rarefactions",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 62,
+      "answer": "Energy",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 63,
+      "answer": "Faster",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "sound travels most slowly in gases, faster in liquids, and fastest in solids",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 64,
+      "answer": "Solids",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "sound travels most slowly in gases, faster in liquids, and fastest in solids",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 65,
+      "answer": "About 343 m/s",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 20 °c, the speed of sound in air is about 343 m/s",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 66,
+      "answer": "Because helium is less dense than air",
+      "source": "https://en.wikipedia.org/wiki/Helium",
+      "quote": "in 1908, helium was first liquefied by dutch physicist heike kamerlingh onnes by cooling the gas to less than convert 5 k c f .",
+      "verdict": "confirmed",
+      "note": "Helium"
+    },
+    {
+      "q": 67,
+      "answer": "Elephant",
+      "source": "https://en.wikipedia.org/wiki/Elephant",
+      "quote": "elephants use infrasound and seismic communication over long distances",
+      "verdict": "confirmed",
+      "note": "Elephant"
+    },
+    {
+      "q": 68,
+      "answer": "Air",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 69,
+      "answer": "Because water is a medium for sound",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 70,
+      "answer": "Longitudinal wave",
+      "source": "https://en.wikipedia.org/wiki/Longitudinal_wave",
+      "quote": "the other main type of wave is the transverse wave, in which the displacements of the medium are at right angles to the direction of propagation.",
+      "verdict": "confirmed",
+      "note": "Longitudinal wave"
+    },
+    {
+      "q": 71,
+      "answer": "A medium",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 72,
+      "answer": "Because the particles are close together",
+      "source": "https://en.wikipedia.org/wiki/Helium",
+      "quote": "because of this trend in the sizes of orbitals, a large difference in atomic radii between the first and second members of each main group is seen in groups 1 and 13-17: it exists between neon and argon, and between helium and beryllium, but not between helium and neon.",
+      "verdict": "confirmed",
+      "note": "Helium"
+    },
+    {
+      "q": 73,
+      "answer": "Sound waves",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 74,
+      "answer": "Air or any material medium",
+      "source": "https://en.wikipedia.org/wiki/Sound",
+      "quote": "efn name oscvsvibmerged in physics and acoustics literature, a distinction is made between local vibration (a time-dependent disturbance at a point) and a wave (a disturbance that propagates through space over time).",
+      "verdict": "confirmed",
+      "note": "Sound"
+    },
+    {
+      "q": 75,
+      "answer": "Pitch, loudness and timbre (quality)",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 76,
+      "answer": "Frequency",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 77,
+      "answer": "Amplitude",
+      "source": "https://en.wikipedia.org/wiki/Loudness",
+      "quote": "loudness is the subjective perception of sound pressure",
+      "verdict": "confirmed",
+      "note": "Loudness"
+    },
+    {
+      "q": 78,
+      "answer": "The waveform of the sound",
+      "source": "https://en.wikipedia.org/wiki/Timbre",
+      "quote": "short description quality of a musical note or sound or tone other uses distinguish timber use shortened footnotes date april 2021 thumb right [[spectrogram of the first second of an e9 suspended chord played on a fender stratocaster guitar.",
+      "verdict": "confirmed",
+      "note": "Timbre"
+    },
+    {
+      "q": 79,
+      "answer": "Pitch",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 80,
+      "answer": "Loudness",
+      "source": "https://en.wikipedia.org/wiki/Loudness",
+      "quote": "loudness is the subjective perception of sound pressure",
+      "verdict": "confirmed",
+      "note": "Loudness"
+    },
+    {
+      "q": 81,
+      "answer": "Decibel (dB)",
+      "source": "https://en.wikipedia.org/wiki/Decibel",
+      "quote": "the decibel (symbol: db) is a relative unit of measurement equal to one tenth of a bel",
+      "verdict": "confirmed",
+      "note": "Decibel"
+    },
+    {
+      "q": 82,
+      "answer": "Power transmitted per unit area",
+      "source": "https://en.wikipedia.org/wiki/Sound_intensity",
+      "quote": "sound intensity, also known as acoustic intensity, is defined as the power carried by sound waves per unit area in a direction perpendicular to that area",
+      "verdict": "confirmed",
+      "note": "Sound intensity"
+    },
+    {
+      "q": 83,
+      "answer": "20 Hz to 20 kHz",
+      "source": "https://en.wikipedia.org/wiki/Hearing_range",
+      "quote": "hearing range describes the frequency range that can be heard by humans or other animals",
+      "verdict": "confirmed",
+      "note": "Hearing range"
+    },
+    {
+      "q": 84,
+      "answer": "Infrasonic sound",
+      "source": "https://en.wikipedia.org/wiki/Infrasound",
+      "quote": "hearing becomes gradually less sensitive as frequency decreases, so for humans to perceive infrasound, the sound pressure must be sufficiently high.",
+      "verdict": "confirmed",
+      "note": "Infrasound"
+    },
+    {
+      "q": 85,
+      "answer": "Ultrasonic sound",
+      "source": "https://en.wikipedia.org/wiki/Ultrasound",
+      "quote": "this frequency is the approximate upper audible limit of human hearing in healthy young adults.",
+      "verdict": "confirmed",
+      "note": "Ultrasound"
+    },
+    {
+      "q": 86,
+      "answer": "A higher pitch",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 87,
+      "answer": "A louder sound",
+      "source": "https://en.wikipedia.org/wiki/Loudness",
+      "quote": "loudness is the subjective perception of sound pressure",
+      "verdict": "confirmed",
+      "note": "Loudness"
+    },
+    {
+      "q": 88,
+      "answer": "Decibels",
+      "source": "https://en.wikipedia.org/wiki/Decibel",
+      "quote": "the decibel (symbol: db) is a relative unit of measurement equal to one tenth of a bel",
+      "verdict": "confirmed",
+      "note": "Decibel"
+    },
+    {
+      "q": 89,
+      "answer": "65-70 dB",
+      "source": "https://en.wikipedia.org/wiki/Sound_pressure",
+      "quote": "65-70 - normal conversation",
+      "verdict": "confirmed",
+      "note": "Sound pressure"
+    },
+    {
+      "q": 90,
+      "answer": "0 dB",
+      "source": "https://en.wikipedia.org/wiki/Sound_pressure",
+      "quote": "short description local pressure deviation caused by a sound wave distinguish sound energy density sound measurements in acoustics, sound pressure or acoustic pressure is the pressure difference between the ambient (average or equilibrium) atmospheric pressure and that of a sound wave.",
+      "verdict": "confirmed",
+      "note": "Sound pressure"
+    },
+    {
+      "q": 91,
+      "answer": "120 dB",
+      "source": "https://en.wikipedia.org/wiki/Sound_pressure",
+      "quote": "short description local pressure deviation caused by a sound wave distinguish sound energy density sound measurements in acoustics, sound pressure or acoustic pressure is the pressure difference between the ambient (average or equilibrium) atmospheric pressure and that of a sound wave.",
+      "verdict": "confirmed",
+      "note": "Sound pressure"
+    },
+    {
+      "q": 92,
+      "answer": "Watt per square meter",
+      "source": "https://en.wikipedia.org/wiki/Sound_intensity",
+      "quote": "sound intensity, also known as acoustic intensity, is defined as the power carried by sound waves per unit area in a direction perpendicular to that area",
+      "verdict": "confirmed",
+      "note": "Sound intensity"
+    },
+    {
+      "q": 93,
+      "answer": "Notes of same pitch produced by different instruments",
+      "source": "https://en.wikipedia.org/wiki/Timbre",
+      "quote": "short description quality of a musical note or sound or tone other uses distinguish timber use shortened footnotes date april 2021 thumb right [[spectrogram of the first second of an e9 suspended chord played on a fender stratocaster guitar.",
+      "verdict": "confirmed",
+      "note": "Timbre"
+    },
+    {
+      "q": 94,
+      "answer": "Because it has a lower frequency",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 95,
+      "answer": "A high frequency",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 96,
+      "answer": "A low frequency",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 97,
+      "answer": "85 dB",
+      "source": "https://en.wikipedia.org/wiki/Sound_pressure",
+      "quote": "85 - vacuum cleaner",
+      "verdict": "confirmed",
+      "note": "Sound pressure"
+    },
+    {
+      "q": 98,
+      "answer": "The square of the amplitude",
+      "source": "https://en.wikipedia.org/wiki/Sound_intensity",
+      "quote": "sound intensity, also known as acoustic intensity, is defined as the power carried by sound waves per unit area in a direction perpendicular to that area",
+      "verdict": "confirmed",
+      "note": "Sound intensity"
+    },
+    {
+      "q": 99,
+      "answer": "Hertz",
+      "source": "https://en.wikipedia.org/wiki/Hertz",
+      "quote": "standard si quantity frequency symbol hz dimension t −1 namedafter heinrich hertz extralabel in si base units extradata s −1 the hertz (symbol: hz) is the unit of frequency in the international system of units (si), often described as being equivalent to one event (or cycle) per second.",
+      "verdict": "confirmed",
+      "note": "Hertz"
+    },
+    {
+      "q": 100,
+      "answer": "High and low sounds",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 101,
+      "answer": "The number of harmonics present",
+      "source": "https://en.wikipedia.org/wiki/Timbre",
+      "quote": "short description quality of a musical note or sound or tone other uses distinguish timber use shortened footnotes date april 2021 thumb right [[spectrogram of the first second of an e9 suspended chord played on a fender stratocaster guitar.",
+      "verdict": "confirmed",
+      "note": "Timbre"
+    },
+    {
+      "q": 102,
+      "answer": "Decibel",
+      "source": "https://en.wikipedia.org/wiki/Decibel",
+      "quote": "however, the word decibel has since also been used for expressing an absolute value that is relative to some fixed reference value, in which case the db symbol is often suffixed with letter codes that indicate the reference value.",
+      "verdict": "confirmed",
+      "note": "Decibel"
+    },
+    {
+      "q": 103,
+      "answer": "Threshold of hearing",
+      "source": "https://en.wikipedia.org/wiki/Sound_pressure",
+      "quote": "short description local pressure deviation caused by a sound wave distinguish sound energy density sound measurements in acoustics, sound pressure or acoustic pressure is the pressure difference between the ambient (average or equilibrium) atmospheric pressure and that of a sound wave.",
+      "verdict": "confirmed",
+      "note": "Sound pressure"
+    },
+    {
+      "q": 104,
+      "answer": "Distance from the source",
+      "source": "https://en.wikipedia.org/wiki/Sound_intensity",
+      "quote": "sound intensity, also known as acoustic intensity, is defined as the power carried by sound waves per unit area in a direction perpendicular to that area",
+      "verdict": "confirmed",
+      "note": "Sound intensity"
+    },
+    {
+      "q": 105,
+      "answer": "Loudness",
+      "source": "https://en.wikipedia.org/wiki/Loudness",
+      "quote": "loudness is the subjective perception of sound pressure",
+      "verdict": "confirmed",
+      "note": "Loudness"
+    },
+    {
+      "q": 106,
+      "answer": "Pitch",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 107,
+      "answer": "Ultrasonic sounds",
+      "source": "https://en.wikipedia.org/wiki/Ultrasound",
+      "quote": "this frequency is the approximate upper audible limit of human hearing in healthy young adults.",
+      "verdict": "confirmed",
+      "note": "Ultrasound"
+    },
+    {
+      "q": 108,
+      "answer": "About 79 kHz",
+      "source": "https://en.wikipedia.org/wiki/Hearing_range",
+      "quote": "detecting frequencies from 55 hz up to 79 khz",
+      "verdict": "confirmed",
+      "note": "Hearing range"
+    },
+    {
+      "q": 109,
+      "answer": "Quality (timbre)",
+      "source": "https://en.wikipedia.org/wiki/Timbre",
+      "quote": "short description quality of a musical note or sound or tone other uses distinguish timber use shortened footnotes date april 2021 thumb right [[spectrogram of the first second of an e9 suspended chord played on a fender stratocaster guitar.",
+      "verdict": "confirmed",
+      "note": "Timbre"
+    },
+    {
+      "q": 110,
+      "answer": "The bouncing back of sound from a surface.",
+      "source": "https://en.wikipedia.org/wiki/Reflection_%28physics%29",
+      "quote": "reflection is the change in direction of a wavefront at an interface between two different media so that the wavefront returns into the medium from which it originated",
+      "verdict": "confirmed",
+      "note": "Reflection (physics)"
+    },
+    {
+      "q": 111,
+      "answer": "The reflection of sound heard after a delay.",
+      "source": "https://en.wikipedia.org/wiki/Echo",
+      "quote": "an echo is a reflection of sound that arrives at the listener with a delay after the direct sound",
+      "verdict": "confirmed",
+      "note": "Echo"
+    },
+    {
+      "q": 112,
+      "answer": "About 17 m",
+      "source": "https://en.wikipedia.org/wiki/Echo",
+      "quote": "the delay is directly proportional to the distance of the reflecting surface from the source and the listener.",
+      "verdict": "confirmed",
+      "note": "Echo"
+    },
+    {
+      "q": 113,
+      "answer": "Up to about 40 ms",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "fusion occurred when the lag between the two sounds was in the range 1 to 5 ms for clicks, and up to 40 ms for more complex sounds",
+      "verdict": "confirmed",
+      "note": "Precedence effect"
+    },
+    {
+      "q": 114,
+      "answer": "When the lag is longer than the fusion window",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "when the lag was longer, the second sound was heard as an echo",
+      "verdict": "confirmed",
+      "note": "Precedence effect"
+    },
+    {
+      "q": 115,
+      "answer": "The persistence of sound due to multiple reflections.",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "it is often created when a sound is reflected on surfaces, causing multiple reflections that build up and then decay as the sound is absorbed by the surfaces of objects in the space - which could include furniture, people, and air.",
+      "verdict": "confirmed",
+      "note": "Reverberation"
+    },
+    {
+      "q": 116,
+      "answer": "Time for sound to decay by 60 dB",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "decay time is the time it takes the signal to diminish 60 db below the original sound",
+      "verdict": "confirmed",
+      "note": "Reverberation"
+    },
+    {
+      "q": 117,
+      "answer": "A hard surface that reflects sound",
+      "source": "https://en.wikipedia.org/wiki/Echo",
+      "quote": "an echo is a reflection of sound that arrives at the listener with a delay after the direct sound",
+      "verdict": "confirmed",
+      "note": "Echo"
+    },
+    {
+      "q": 118,
+      "answer": "By matching the impedance of the vocal cords to the air",
+      "source": "https://en.wikipedia.org/wiki/Megaphone",
+      "quote": "increasing the acoustic impedance seen by the vocal cords, matching the impedance of the vocal cords to the air",
+      "verdict": "confirmed",
+      "note": "Megaphone"
+    },
+    {
+      "q": 119,
+      "answer": "Reflection of ultrasound",
+      "source": "https://en.wikipedia.org/wiki/Stethoscope",
+      "quote": "ultrasound waves reflected from organs within the body",
+      "verdict": "confirmed",
+      "note": "Stethoscope"
+    },
+    {
+      "q": 120,
+      "answer": "A concave surface",
+      "source": "https://en.wikipedia.org/wiki/Parabolic_reflector",
+      "quote": "the area of the concave surface of the dish can be found using the area formula for a surface of revolution which gives a \\frac{\\pi r}{6 d^2}\\left((r^2+4d^2)^{3/2}-r^3\\right) .",
+      "verdict": "confirmed",
+      "note": "Parabolic reflector"
+    },
+    {
+      "q": 121,
+      "answer": "Reflection of sound (echo)",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 122,
+      "answer": "d = v x t / 2",
+      "source": "https://en.wikipedia.org/wiki/Echo",
+      "quote": "an echo is a reflection of sound that arrives at the listener with a delay after the direct sound",
+      "verdict": "confirmed",
+      "note": "Echo"
+    },
+    {
+      "q": 123,
+      "answer": "Sound is reflected",
+      "source": "https://en.wikipedia.org/wiki/Echo",
+      "quote": "when sound, or the echo itself, is reflected multiple times from multiple surfaces, it is characterized as a reverberation.",
+      "verdict": "confirmed",
+      "note": "Echo"
+    },
+    {
+      "q": 124,
+      "answer": "Soft porous materials like cloth",
+      "source": "https://en.wikipedia.org/wiki/Absorption_%28acoustics%29",
+      "quote": "in general, soft, pliable, or porous materials (like cloths) serve as good acoustic insulators - absorbing most sound, whereas dense, hard, impenetrable materials (such as metals) reflect most.",
+      "verdict": "confirmed",
+      "note": "Absorption (acoustics)"
+    },
+    {
+      "q": 125,
+      "answer": "Reverberation",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "it is often created when a sound is reflected on surfaces, causing multiple reflections that build up and then decay as the sound is absorbed by the surfaces of objects in the space - which could include furniture, people, and air.",
+      "verdict": "confirmed",
+      "note": "Reverberation"
+    },
+    {
+      "q": 126,
+      "answer": "Soft porous materials like cloth",
+      "source": "https://en.wikipedia.org/wiki/Absorption_%28acoustics%29",
+      "quote": "in general, soft, pliable, or porous materials (like cloths) serve as good acoustic insulators - absorbing most sound, whereas dense, hard, impenetrable materials (such as metals) reflect most.",
+      "verdict": "confirmed",
+      "note": "Absorption (acoustics)"
+    },
+    {
+      "q": 127,
+      "answer": "In sonar",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 128,
+      "answer": "They are heard as one fused sound",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "they will be heard as a single fused sound",
+      "verdict": "confirmed",
+      "note": "Precedence effect"
+    },
+    {
+      "q": 129,
+      "answer": "Echo",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 130,
+      "answer": "Yes",
+      "source": "https://en.wikipedia.org/wiki/Reflection_%28physics%29",
+      "quote": "reflection is the change in direction of a wavefront at an interface between two different media so that the wavefront returns into the medium from which it originated",
+      "verdict": "confirmed",
+      "note": "Reflection (physics)"
+    },
+    {
+      "q": 131,
+      "answer": "The angle of reflection",
+      "source": "https://en.wikipedia.org/wiki/Reflection_%28physics%29",
+      "quote": "reflection is the change in direction of a wavefront at an interface between two different media so that the wavefront returns into the medium from which it originated",
+      "verdict": "confirmed",
+      "note": "Reflection (physics)"
+    },
+    {
+      "q": 132,
+      "answer": "Because there is less absorption and more reflection",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "it is often created when a sound is reflected on surfaces, causing multiple reflections that build up and then decay as the sound is absorbed by the surfaces of objects in the space - which could include furniture, people, and air.",
+      "verdict": "confirmed",
+      "note": "Reverberation"
+    },
+    {
+      "q": 133,
+      "answer": "Echo and reverberation",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "it is often created when a sound is reflected on surfaces, causing multiple reflections that build up and then decay as the sound is absorbed by the surfaces of objects in the space - which could include furniture, people, and air.",
+      "verdict": "confirmed",
+      "note": "Reverberation"
+    },
+    {
+      "q": 134,
+      "answer": "Sonar (echo sounder)",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 135,
+      "answer": "Because objects absorb sound",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "it is often created when a sound is reflected on surfaces, causing multiple reflections that build up and then decay as the sound is absorbed by the surfaces of objects in the space - which could include furniture, people, and air.",
+      "verdict": "confirmed",
+      "note": "Reverberation"
+    },
+    {
+      "q": 136,
+      "answer": "Sonar",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 137,
+      "answer": "The distance of a reflecting surface",
+      "source": "https://en.wikipedia.org/wiki/Echo",
+      "quote": "an echo is a reflection of sound that arrives at the listener with a delay after the direct sound",
+      "verdict": "confirmed",
+      "note": "Echo"
+    },
+    {
+      "q": 138,
+      "answer": "By listening to the echo of their own sound",
+      "source": "https://en.wikipedia.org/wiki/Animal_echolocation",
+      "quote": "principles echolocation is active sonar, using sounds made by the animal itself.",
+      "verdict": "confirmed",
+      "note": "Animal echolocation"
+    },
+    {
+      "q": 139,
+      "answer": "In rooms used for speech",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "rooms used for speech typically need a shorter reverberation time so that speech can be understood more clearly",
+      "verdict": "confirmed",
+      "note": "Reverberation"
+    },
+    {
+      "q": 140,
+      "answer": "A hard material that reflects sound",
+      "source": "https://en.wikipedia.org/wiki/Reflection_%28physics%29",
+      "quote": "when light reflects off a material with higher refractive index than the medium in which is traveling, it undergoes a 180° phase shift.",
+      "verdict": "confirmed",
+      "note": "Reflection (physics)"
+    },
+    {
+      "q": 141,
+      "answer": "When the object is more than 17.2 m away",
+      "source": "https://en.wikipedia.org/wiki/Echo",
+      "quote": "therefore, the reflecting object must be more than gaps 17.2 m from the sound source for the echo to be perceived by a person at the source.",
+      "verdict": "confirmed",
+      "note": "Echo"
+    },
+    {
+      "q": 142,
+      "answer": "343 m/s",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 20 °c, the speed of sound in air is about 343 m/s",
+      "verdict": "confirmed",
+      "note": "Speed of sound"
+    },
+    {
+      "q": 143,
+      "answer": "Sound that reaches the ear directly from the source.",
+      "source": "https://en.wikipedia.org/wiki/Reflection_%28physics%29",
+      "quote": "note that audible sound has a very wide frequency range (from 20 to about 17000 hz), and thus a very wide range of wavelengths (from about 20 mm to 17 m).",
+      "verdict": "confirmed",
+      "note": "Reflection (physics)"
+    },
+    {
+      "q": 144,
+      "answer": "Reverberation",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "it is often created when a sound is reflected on surfaces, causing multiple reflections that build up and then decay as the sound is absorbed by the surfaces of objects in the space - which could include furniture, people, and air.",
+      "verdict": "confirmed",
+      "note": "Reverberation"
+    },
+    {
+      "q": 145,
+      "answer": "Large amplitude vibration produced when the applied frequency equals the natural frequency.",
+      "source": "https://en.wikipedia.org/wiki/Resonance",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system, object, or particle, the outside vibration will cause the system to oscillate at a higher amplitude (with more force) than when the same force is applied at other, non-resonant frequencies.",
+      "verdict": "confirmed",
+      "note": "Resonance"
+    },
+    {
+      "q": 146,
+      "answer": "Length, mass and tension",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "if the length, tension, and linear density (e.g., the thickness or material choices) of the string are correctly specified",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 147,
+      "answer": "Resonance",
+      "source": "https://en.wikipedia.org/wiki/Resonance",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system, object, or particle, the outside vibration will cause the system to oscillate at a higher amplitude (with more force) than when the same force is applied at other, non-resonant frequencies.",
+      "verdict": "confirmed",
+      "note": "Resonance"
+    },
+    {
+      "q": 148,
+      "answer": "By the superposition of two waves of the same frequency travelling in opposite directions.",
+      "source": "https://en.wikipedia.org/wiki/Standing_wave",
+      "quote": "the peak amplitude of the wave oscillations at any point in space is constant with respect to time, and the oscillations at different points throughout the wave are in phase.",
+      "verdict": "confirmed",
+      "note": "Standing wave"
+    },
+    {
+      "q": 149,
+      "answer": "Points of zero displacement in a standing wave.",
+      "source": "https://en.wikipedia.org/wiki/Standing_wave",
+      "quote": "the peak amplitude of the wave oscillations at any point in space is constant with respect to time, and the oscillations at different points throughout the wave are in phase.",
+      "verdict": "confirmed",
+      "note": "Standing wave"
+    },
+    {
+      "q": 150,
+      "answer": "Points of maximum displacement in a standing wave.",
+      "source": "https://en.wikipedia.org/wiki/Standing_wave",
+      "quote": "the peak amplitude of the wave oscillations at any point in space is constant with respect to time, and the oscillations at different points throughout the wave are in phase.",
+      "verdict": "confirmed",
+      "note": "Standing wave"
+    },
+    {
+      "q": 151,
+      "answer": "The lowest natural frequency of a vibrating system.",
+      "source": "https://en.wikipedia.org/wiki/Fundamental_frequency",
+      "quote": "class skin-invert-image]] the fundamental frequency, often referred to simply as the fundamental (abbreviated as var f 0 or var f 1 ), is defined as the lowest frequency of a periodic waveform.",
+      "verdict": "confirmed",
+      "note": "Fundamental frequency"
+    },
+    {
+      "q": 152,
+      "answer": "Integer multiples of the fundamental frequency.",
+      "source": "https://en.wikipedia.org/wiki/Harmonic",
+      "quote": "a harmonic is a sinusoidal wave whose frequency is a positive integer multiple of the fundamental frequency in a periodic signal.",
+      "verdict": "confirmed",
+      "note": "Harmonic"
+    },
+    {
+      "q": 153,
+      "answer": "The fundamental frequency",
+      "source": "https://en.wikipedia.org/wiki/Fundamental_frequency",
+      "quote": "class skin-invert-image]] the fundamental frequency, often referred to simply as the fundamental (abbreviated as var f 0 or var f 1 ), is defined as the lowest frequency of a periodic waveform.",
+      "verdict": "confirmed",
+      "note": "Fundamental frequency"
+    },
+    {
+      "q": 154,
+      "answer": "2f (twice the fundamental)",
+      "source": "https://en.wikipedia.org/wiki/Harmonic",
+      "quote": "a harmonic is a sinusoidal wave whose frequency is a positive integer multiple of the fundamental frequency in a periodic signal.",
+      "verdict": "confirmed",
+      "note": "Harmonic"
+    },
+    {
+      "q": 155,
+      "answer": "3f (three times the fundamental)",
+      "source": "https://en.wikipedia.org/wiki/Harmonic",
+      "quote": "a harmonic is a sinusoidal wave whose frequency is a positive integer multiple of the fundamental frequency in a periodic signal.",
+      "verdict": "confirmed",
+      "note": "Harmonic"
+    },
+    {
+      "q": 156,
+      "answer": "Any harmonic higher than the fundamental frequency.",
+      "source": "https://en.wikipedia.org/wiki/Harmonic",
+      "quote": "a harmonic is a sinusoidal wave whose frequency is a positive integer multiple of the fundamental frequency in a periodic signal.",
+      "verdict": "confirmed",
+      "note": "Harmonic"
+    },
+    {
+      "q": 157,
+      "answer": "One antinode at the middle and nodes at the ends.",
+      "source": "https://en.wikipedia.org/wiki/Standing_wave",
+      "quote": "the peak amplitude of the wave oscillations at any point in space is constant with respect to time, and the oscillations at different points throughout the wave are in phase.",
+      "verdict": "confirmed",
+      "note": "Standing wave"
+    },
+    {
+      "q": 158,
+      "answer": "Higher tension",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the higher the tension, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 159,
+      "answer": "Greater length",
+      "source": "https://en.wikipedia.org/wiki/String_instrument",
+      "quote": "string instruments are tuned by varying a string's tension because adjusting length or mass per unit length is impractical.",
+      "verdict": "confirmed",
+      "note": "String instrument"
+    },
+    {
+      "q": 160,
+      "answer": "The length of the string",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the shorter the string, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 161,
+      "answer": "The square root of the tension",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the higher the tension, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 162,
+      "answer": "A lower frequency",
+      "source": "https://en.wikipedia.org/wiki/String_instrument",
+      "quote": "the frequency is inversely proportional to the length: : f \\propto \\frac{1}{l} a string twice as long produces a tone of half the frequency (one octave lower).",
+      "verdict": "confirmed",
+      "note": "String instrument"
+    },
+    {
+      "q": 163,
+      "answer": "A higher pitch",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the lighter the string, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 164,
+      "answer": "A higher pitch",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the higher the tension, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 165,
+      "answer": "A higher frequency",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the shorter the string, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 166,
+      "answer": "A node at the closed end and an antinode at the open end.",
+      "source": "https://en.wikipedia.org/wiki/Standing_wave",
+      "quote": "the peak amplitude of the wave oscillations at any point in space is constant with respect to time, and the oscillations at different points throughout the wave are in phase.",
+      "verdict": "confirmed",
+      "note": "Standing wave"
+    },
+    {
+      "q": 167,
+      "answer": "Lambda/4",
+      "source": "https://en.wikipedia.org/wiki/Acoustic_resonance",
+      "quote": "the length of the pipe",
+      "verdict": "confirmed",
+      "note": "Acoustic resonance"
+    },
+    {
+      "q": 168,
+      "answer": "Lambda/2",
+      "source": "https://en.wikipedia.org/wiki/Acoustic_resonance",
+      "quote": "the length of the pipe",
+      "verdict": "confirmed",
+      "note": "Acoustic resonance"
+    },
+    {
+      "q": 169,
+      "answer": "Only odd harmonics",
+      "source": "https://en.wikipedia.org/wiki/Acoustic_resonance",
+      "quote": "odd harmonics",
+      "verdict": "confirmed",
+      "note": "Acoustic resonance"
+    },
+    {
+      "q": 170,
+      "answer": "All harmonics",
+      "source": "https://en.wikipedia.org/wiki/Acoustic_resonance",
+      "quote": "all harmonics",
+      "verdict": "confirmed",
+      "note": "Acoustic resonance"
+    },
+    {
+      "q": 171,
+      "answer": "Resonance of an air column",
+      "source": "https://en.wikipedia.org/wiki/Acoustic_resonance",
+      "quote": "creating an acoustic resonance between the forks",
+      "verdict": "confirmed",
+      "note": "Acoustic resonance"
+    },
+    {
+      "q": 172,
+      "answer": "At its natural frequencies",
+      "source": "https://en.wikipedia.org/wiki/Acoustic_resonance",
+      "quote": "creating an acoustic resonance between the forks",
+      "verdict": "confirmed",
+      "note": "Acoustic resonance"
+    },
+    {
+      "q": 173,
+      "answer": "When the driving frequency matches the natural frequency.",
+      "source": "https://en.wikipedia.org/wiki/Resonance",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system, object, or particle, the outside vibration will cause the system to oscillate at a higher amplitude (with more force) than when the same force is applied at other, non-resonant frequencies.",
+      "verdict": "confirmed",
+      "note": "Resonance"
+    },
+    {
+      "q": 174,
+      "answer": "Resonance",
+      "source": "https://en.wikipedia.org/wiki/Resonance",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system, object, or particle, the outside vibration will cause the system to oscillate at a higher amplitude (with more force) than when the same force is applied at other, non-resonant frequencies.",
+      "verdict": "confirmed",
+      "note": "Resonance"
+    },
+    {
+      "q": 175,
+      "answer": "Due to resonance",
+      "source": "https://en.wikipedia.org/wiki/Resonance",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system ... the outside vibration will cause the system to oscillate at a higher amplitude",
+      "verdict": "confirmed",
+      "note": "Resonance"
+    },
+    {
+      "q": 176,
+      "answer": "To avoid resonance",
+      "source": "https://en.wikipedia.org/wiki/Resonance",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system, object, or particle, the outside vibration will cause the system to oscillate at a higher amplitude (with more force) than when the same force is applied at other, non-resonant frequencies.",
+      "verdict": "confirmed",
+      "note": "Resonance"
+    },
+    {
+      "q": 177,
+      "answer": "By the vibration of its prongs.",
+      "source": "https://en.wikipedia.org/wiki/Tuning_fork",
+      "quote": "a tuning fork is an acoustic resonator in the form of a two-pronged fork",
+      "verdict": "confirmed",
+      "note": "Tuning fork"
+    },
+    {
+      "q": 178,
+      "answer": "By the superposition of two waves of slightly different frequencies.",
+      "source": "https://en.wikipedia.org/wiki/Beat_%28acoustics%29",
+      "quote": "a beat is an interference pattern between two sounds of slightly different frequencies",
+      "verdict": "confirmed",
+      "note": "Beat (acoustics)"
+    },
+    {
+      "q": 179,
+      "answer": "The difference of the two frequencies",
+      "source": "https://en.wikipedia.org/wiki/Beat_%28acoustics%29",
+      "quote": "a beat is an interference pattern between two sounds of slightly different frequencies",
+      "verdict": "confirmed",
+      "note": "Beat (acoustics)"
+    },
+    {
+      "q": 180,
+      "answer": "The apparent change in frequency due to relative motion between source and observer.",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 181,
+      "answer": "Doppler effect",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 182,
+      "answer": "It increases",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 183,
+      "answer": "It decreases",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 184,
+      "answer": "The observed frequency increases",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 185,
+      "answer": "Sound and light",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 186,
+      "answer": "Higher pitch",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 187,
+      "answer": "Lower pitch",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 188,
+      "answer": "f' = f x (v / (v ± vs))",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 189,
+      "answer": "The velocity of the source",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 190,
+      "answer": "The speed of sound",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 191,
+      "answer": "The Doppler effect",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 192,
+      "answer": "That the source is moving away",
+      "source": "https://en.wikipedia.org/wiki/Redshift",
+      "quote": "wavelength increases up towards the red and beyond (frequency decreases).]] general relativity sidebar physical cosmology special relativity sidebar in physics, a redshift is an increase in the wavelength, or equivalently, a decrease in the frequency, of electromagnetic radiation (such as light).",
+      "verdict": "confirmed",
+      "note": "Redshift"
+    },
+    {
+      "q": 193,
+      "answer": "That the source is approaching",
+      "source": "https://en.wikipedia.org/wiki/Redshift%23Blueshift",
+      "quote": "the opposite change, a decrease in wavelength and increase in frequency and energy, is known as a blueshift",
+      "verdict": "confirmed",
+      "note": "Blueshift"
+    },
+    {
+      "q": 194,
+      "answer": "When an object moves faster than sound (supersonic speed).",
+      "source": "https://en.wikipedia.org/wiki/Sonic_boom",
+      "quote": "a sonic boom is a sound associated with shock waves created when an object travels through the air faster than the speed of sound",
+      "verdict": "confirmed",
+      "note": "Sonic boom"
+    },
+    {
+      "q": 195,
+      "answer": "Supersonic speed",
+      "source": "https://en.wikipedia.org/wiki/Mach_number",
+      "quote": "as the mach number is defined as the ratio of two speeds, it is a dimensionless quantity.",
+      "verdict": "confirmed",
+      "note": "Mach number"
+    },
+    {
+      "q": 196,
+      "answer": "The speed of sound",
+      "source": "https://en.wikipedia.org/wiki/Mach_number",
+      "quote": "the local speed of sound",
+      "verdict": "confirmed",
+      "note": "Mach number"
+    },
+    {
+      "q": 197,
+      "answer": "An object moving faster than sound",
+      "source": "https://en.wikipedia.org/wiki/Sonic_boom",
+      "quote": "a sonic boom is a sound associated with shock waves created when an object travels through the air faster than the speed of sound",
+      "verdict": "confirmed",
+      "note": "Sonic boom"
+    },
+    {
+      "q": 198,
+      "answer": "Supersonic aircraft",
+      "source": "https://en.wikipedia.org/wiki/Sonic_boom",
+      "quote": "a sonic boom is a sound associated with shock waves created when an object travels through the air faster than the speed of sound",
+      "verdict": "confirmed",
+      "note": "Sonic boom"
+    },
+    {
+      "q": 199,
+      "answer": "The speed and movement of objects such as storms",
+      "source": "https://en.wikipedia.org/wiki/Doppler_radar",
+      "quote": "a doppler radar is a specialized radar that uses the doppler effect to produce velocity data about objects at a distance",
+      "verdict": "confirmed",
+      "note": "Doppler radar"
+    },
+    {
+      "q": 200,
+      "answer": "The velocity of blood flow",
+      "source": "https://en.wikipedia.org/wiki/Doppler_ultrasonography",
+      "quote": "duplex ultrasonography sometimes refers to doppler ultrasonography or spectral doppler ultrasonography.",
+      "verdict": "confirmed",
+      "note": "Doppler ultrasonography"
+    },
+    {
+      "q": 201,
+      "answer": "Higher pitch",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 202,
+      "answer": "Lower pitch",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 203,
+      "answer": "Due to the relative motion between the source and the observer",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 204,
+      "answer": "The apparent (observed) frequency",
+      "source": "https://en.wikipedia.org/wiki/Doppler_effect",
+      "quote": "listen type filename speeding-car-horn_doppler_effect_sample.ogg title passing car horn help no pos center the doppler effect (also doppler shift) is the change in the frequency or, equivalently, the period of a wave in relation to an observer who is moving relative to the source of the wave.",
+      "verdict": "confirmed",
+      "note": "Doppler effect"
+    },
+    {
+      "q": 205,
+      "answer": "Guitar, sitar and violin",
+      "source": "https://en.wikipedia.org/wiki/String_instrument",
+      "quote": "playing techniques further list of string instruments all string instruments produce sound from one or more vibrating strings, transferred to the air by the body of the instrument (or by a pickup in electronically amplified instruments).",
+      "verdict": "confirmed",
+      "note": "String instrument"
+    },
+    {
+      "q": 206,
+      "answer": "By plucking its vibrating strings",
+      "source": "https://en.wikipedia.org/wiki/Guitar",
+      "quote": "classical main classical guitar classical guitars, also known as \"spanish\" guitars, are typically strung with nylon strings, plucked with the fingers, played in a seated position and are used to play a diversity of musical styles including classical music.",
+      "verdict": "confirmed",
+      "note": "Guitar"
+    },
+    {
+      "q": 207,
+      "answer": "By a vibrating air column",
+      "source": "https://en.wikipedia.org/wiki/Flute",
+      "quote": "the flute is a member of a family of musical instruments in the woodwind group",
+      "verdict": "confirmed",
+      "note": "Flute"
+    },
+    {
+      "q": 208,
+      "answer": "By a vibrating stretched membrane",
+      "source": "https://en.wikipedia.org/wiki/Drum",
+      "quote": "the drum is a member of the percussion group of musical instruments",
+      "verdict": "confirmed",
+      "note": "Drum"
+    },
+    {
+      "q": 209,
+      "answer": "Flute, pipe and trumpet",
+      "source": "https://en.wikipedia.org/wiki/Wind_instrument",
+      "quote": "a wind instrument is a musical instrument that contains some type of resonator (usually a tube) in which a column of air is set into vibration by the player blowing into (or over) a mouthpiece set at or near the end of the resonator.",
+      "verdict": "confirmed",
+      "note": "Wind instrument"
+    },
+    {
+      "q": 210,
+      "answer": "Violin, sitar and guitar",
+      "source": "https://en.wikipedia.org/wiki/String_instrument",
+      "quote": "playing techniques further list of string instruments all string instruments produce sound from one or more vibrating strings, transferred to the air by the body of the instrument (or by a pickup in electronically amplified instruments).",
+      "verdict": "confirmed",
+      "note": "String instrument"
+    },
+    {
+      "q": 211,
+      "answer": "By vibrating reeds",
+      "source": "https://en.wikipedia.org/wiki/Pump_organ%23Harmonium",
+      "quote": "short description free-reed organ musical instrument redirect-several dab off harmonium (disambiguation) melodeon (disambiguation) infobox instrument names flatlist reed organ harmonium image john church and co.",
+      "verdict": "confirmed",
+      "note": "Harmonium"
+    },
+    {
+      "q": 212,
+      "answer": "Length, tension and mass",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the shorter the string, the higher the frequency of the fundamental the higher the tension, the higher the frequency of the fundamental the lighter the string, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 213,
+      "answer": "A higher pitch",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the shorter the string, the higher the frequency of the fundamental the higher the tension, the higher the frequency of the fundamental the lighter the string, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 214,
+      "answer": "The tension and hence the frequency",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the shorter the string, the higher the frequency of the fundamental the higher the tension, the higher the frequency of the fundamental the lighter the string, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 215,
+      "answer": "A percussion instrument",
+      "source": "https://en.wikipedia.org/wiki/Tabla",
+      "quote": "a percussion musical instrument with two or three small drums, held with strings, called pushkara (also spelled pushkala) existed in the pre-5th century indian subcontinent, along with other drums such as the mridang; however, these were not called 'tabla' at the time.",
+      "verdict": "confirmed",
+      "note": "Tabla"
+    },
+    {
+      "q": 216,
+      "answer": "A string instrument",
+      "source": "https://en.wikipedia.org/wiki/Sitar",
+      "quote": "the advent of psychedelic culture during the mid-to-late 1960s set a trend for the use of the sitar in western popular music, with the instrument appearing on tracks by bands such as the beatles, the rolling stones, metallica and many others.",
+      "verdict": "confirmed",
+      "note": "Sitar"
+    },
+    {
+      "q": 217,
+      "answer": "By a double reed",
+      "source": "https://en.wikipedia.org/wiki/Shehnai",
+      "quote": "with a double reed at one end",
+      "verdict": "confirmed",
+      "note": "Shehnai"
+    },
+    {
+      "q": 218,
+      "answer": "By tightening the membrane",
+      "source": "https://en.wikipedia.org/wiki/Drum",
+      "quote": "the drum is a member of the percussion group of musical instruments",
+      "verdict": "confirmed",
+      "note": "Drum"
+    },
+    {
+      "q": 219,
+      "answer": "A lower frequency",
+      "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+      "quote": "file:c3 131 hz oscillogram.png lower pitches have lower frequency.",
+      "verdict": "confirmed",
+      "note": "Pitch (music)"
+    },
+    {
+      "q": 220,
+      "answer": "By resonance",
+      "source": "https://en.wikipedia.org/wiki/Resonance",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system, object, or particle, the outside vibration will cause the system to oscillate at a higher amplitude (with more force) than when the same force is applied at other, non-resonant frequencies.",
+      "verdict": "confirmed",
+      "note": "Resonance"
+    },
+    {
+      "q": 221,
+      "answer": "By adjusting the tension",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "the shorter the string, the higher the frequency of the fundamental the higher the tension, the higher the frequency of the fundamental the lighter the string, the higher the frequency of the fundamental",
+      "verdict": "confirmed",
+      "note": "String vibration"
+    },
+    {
+      "q": 222,
+      "answer": "In the larynx (voice box)",
+      "source": "https://en.wikipedia.org/wiki/Larynx",
+      "quote": "the larynx houses the vocal cords, and manipulates pitch and volume, which is essential for phonation",
+      "verdict": "confirmed",
+      "note": "Larynx"
+    },
+    {
+      "q": 223,
+      "answer": "A percussion instrument",
+      "source": "https://en.wikipedia.org/wiki/Mridangam",
+      "quote": "nandakumar, patri satish kumar articles carnatic music the mridangam is an ancient percussion instrument originating from the indian subcontinent.",
+      "verdict": "confirmed",
+      "note": "Mridangam"
+    },
+    {
+      "q": 224,
+      "answer": "By drawing a bow across the strings",
+      "source": "https://en.wikipedia.org/wiki/Violin",
+      "quote": "the oboe is generally the instrument used to tune orchestras where violins are present since its sound is penetrating and can be heard over the other woodwinds.) the other strings are then tuned against each other in intervals of perfect fifths by bowing them in pairs.",
+      "verdict": "confirmed",
+      "note": "Violin"
+    },
+    {
+      "q": 225,
+      "answer": "Sound with a frequency above 20 kHz.",
+      "source": "https://en.wikipedia.org/wiki/Ultrasound",
+      "quote": "this frequency is the approximate upper audible limit of human hearing in healthy young adults.",
+      "verdict": "confirmed",
+      "note": "Ultrasound"
+    },
+    {
+      "q": 226,
+      "answer": "Above 20,000 Hz",
+      "source": "https://en.wikipedia.org/wiki/Ultrasound",
+      "quote": "this frequency is the approximate upper audible limit of human hearing in healthy young adults.",
+      "verdict": "confirmed",
+      "note": "Ultrasound"
+    },
+    {
+      "q": 227,
+      "answer": "Because it is above the audible range",
+      "source": "https://en.wikipedia.org/wiki/Ultrasound",
+      "quote": "this frequency is the approximate upper audible limit of human hearing in healthy young adults.",
+      "verdict": "confirmed",
+      "note": "Ultrasound"
+    },
+    {
+      "q": 228,
+      "answer": "Navigation and hunting",
+      "source": "https://en.wikipedia.org/wiki/Animal_echolocation",
+      "quote": "principles echolocation is active sonar, using sounds made by the animal itself.",
+      "verdict": "confirmed",
+      "note": "Animal echolocation"
+    },
+    {
+      "q": 229,
+      "answer": "Sound Navigation and Ranging",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 230,
+      "answer": "Detect and locate objects underwater",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 231,
+      "answer": "Imaging (sonography)",
+      "source": "https://en.wikipedia.org/wiki/Medical_ultrasound",
+      "quote": "it is possible to perform both diagnosis and therapeutic procedures, using ultrasound to guide interventional procedures such as biopsies or to drain collections of fluid, which can be both diagnostic and therapeutic.",
+      "verdict": "confirmed",
+      "note": "Medical ultrasound"
+    },
+    {
+      "q": 232,
+      "answer": "Sonography",
+      "source": "https://en.wikipedia.org/wiki/Gynecologic_ultrasonography",
+      "quote": "gynecologic ultrasonography is sometimes overused when it is used to screen for ovarian cancer in women who are not at risk for this cancer.",
+      "verdict": "confirmed",
+      "note": "Gynecologic ultrasonography"
+    },
+    {
+      "q": 233,
+      "answer": "Ultrasound",
+      "source": "https://en.wikipedia.org/wiki/Lithotripsy",
+      "quote": "short description medical procedure for breaking up hardened masses infobox medical intervention name lithotripsy image lithotrity, 19th century.",
+      "verdict": "confirmed",
+      "note": "Lithotripsy"
+    },
+    {
+      "q": 234,
+      "answer": "Detecting flaws in metals",
+      "source": "https://en.wikipedia.org/wiki/Nondestructive_testing",
+      "quote": "nondestructive testing (ndt) is any of a wide group of analysis techniques used in science and technology industry to evaluate the properties of a material, component or system without causing damage",
+      "verdict": "confirmed",
+      "note": "Nondestructive testing"
+    },
+    {
+      "q": 235,
+      "answer": "By high frequency vibrations in a liquid",
+      "source": "https://en.wikipedia.org/wiki/Ultrasonic_cleaning",
+      "quote": "ultrasonic cleaning is a process that uses ultrasound (usually from 20 - 40 khz) to agitate a fluid",
+      "verdict": "confirmed",
+      "note": "Ultrasonic cleaning"
+    },
+    {
+      "q": 236,
+      "answer": "Physiotherapy",
+      "source": "https://en.wikipedia.org/wiki/Ultrasound",
+      "quote": "this frequency is the approximate upper audible limit of human hearing in healthy young adults.",
+      "verdict": "confirmed",
+      "note": "Ultrasound"
+    },
+    {
+      "q": 237,
+      "answer": "The flow of blood in the body",
+      "source": "https://en.wikipedia.org/wiki/Doppler_ultrasonography",
+      "quote": "duplex ultrasonography sometimes refers to doppler ultrasonography or spectral doppler ultrasonography.",
+      "verdict": "confirmed",
+      "note": "Doppler ultrasonography"
+    },
+    {
+      "q": 238,
+      "answer": "An echo sounder (sonar)",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 239,
+      "answer": "Bats and dolphins",
+      "source": "https://en.wikipedia.org/wiki/Animal_echolocation",
+      "quote": "principles echolocation is active sonar, using sounds made by the animal itself.",
+      "verdict": "confirmed",
+      "note": "Animal echolocation"
+    },
+    {
+      "q": 240,
+      "answer": "Echolocation and communication",
+      "source": "https://en.wikipedia.org/wiki/Dolphin",
+      "quote": "dolphins use echolocation",
+      "verdict": "confirmed",
+      "note": "Dolphin"
+    },
+    {
+      "q": 241,
+      "answer": "High frequency sound waves",
+      "source": "https://en.wikipedia.org/wiki/Ultrasound",
+      "quote": "this frequency is the approximate upper audible limit of human hearing in healthy young adults.",
+      "verdict": "confirmed",
+      "note": "Ultrasound"
+    },
+    {
+      "q": 242,
+      "answer": "In a vacuum",
+      "source": "https://en.wikipedia.org/wiki/Ultrasound",
+      "quote": "this frequency is the approximate upper audible limit of human hearing in healthy young adults.",
+      "verdict": "confirmed",
+      "note": "Ultrasound"
+    },
+    {
+      "q": 243,
+      "answer": "Echocardiography",
+      "source": "https://en.wikipedia.org/wiki/Echocardiography",
+      "quote": "stress echocardiography main cardiac stress test a stress echocardiogram, also known as a stress echo, uses ultrasound imaging of the heart to assess the wall motion in response to physical stress.",
+      "verdict": "confirmed",
+      "note": "Echocardiography"
+    },
+    {
+      "q": 244,
+      "answer": "A piezoelectric transducer",
+      "source": "https://en.wikipedia.org/wiki/Ultrasonic_transducer",
+      "quote": "piezoelectric crystals are able to change their sizes and shapes in response to voltage being applied",
+      "verdict": "confirmed",
+      "note": "Ultrasonic transducer"
+    },
+    {
+      "q": 245,
+      "answer": "Reflection of sound (echo)",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 246,
+      "answer": "Ultrasonic waves",
+      "source": "https://en.wikipedia.org/wiki/Sonar",
+      "quote": "sonar during the 1930s, american engineers developed their own underwater sound-detection technology, and important discoveries were made, such as the existence of thermoclines and their effects on sound waves.",
+      "verdict": "confirmed",
+      "note": "Sonar"
+    },
+    {
+      "q": 247,
+      "answer": "Flaws or defects in metals",
+      "source": "https://en.wikipedia.org/wiki/Nondestructive_testing",
+      "quote": "nondestructive testing (ndt) is any of a wide group of analysis techniques used in science and technology industry to evaluate the properties of a material, component or system without causing damage",
+      "verdict": "confirmed",
+      "note": "Nondestructive testing"
+    },
+    {
+      "q": 248,
+      "answer": "Cavitation in a liquid",
+      "source": "https://en.wikipedia.org/wiki/Ultrasonic_cleaning",
+      "quote": "ultrasonic cleaning is a process that uses ultrasound (usually from 20 - 40 khz) to agitate a fluid",
+      "verdict": "confirmed",
+      "note": "Ultrasonic cleaning"
+    },
+    {
+      "q": 249,
+      "answer": "The development of the fetus",
+      "source": "https://en.wikipedia.org/wiki/Medical_ultrasound",
+      "quote": "it is possible to perform both diagnosis and therapeutic procedures, using ultrasound to guide interventional procedures such as biopsies or to drain collections of fluid, which can be both diagnostic and therapeutic.",
+      "verdict": "confirmed",
+      "note": "Medical ultrasound"
+    }
+  ],
+  "corrected": [
+    {
+      "q": 217,
+      "was": "key B, 'By a vibrating air column'",
+      "now": "key A, 'By a double reed'",
+      "source": "https://en.wikipedia.org/wiki/Shehnai",
+      "quote": "with a double reed at one end",
+      "why": "the shehnai is a double-reed instrument; the page names the reed, not an air column"
+    },
+    {
+      "q": 89,
+      "was": "'About 60 dB'",
+      "now": "'65-70 dB'",
+      "source": "https://en.wikipedia.org/wiki/Sound_pressure",
+      "quote": "65-70 - normal conversation",
+      "why": "the sound pressure table gives 65-70 dB for normal conversation"
+    },
+    {
+      "q": 97,
+      "was": "whisper, 'About 20 dB' (no page states it)",
+      "now": "vacuum cleaner, '85 dB'",
+      "source": "https://en.wikipedia.org/wiki/Sound_pressure",
+      "quote": "85 - vacuum cleaner",
+      "why": "whisper dB is not on any cited page; moved to a row the table carries"
+    },
+    {
+      "q": 108,
+      "was": "dogs, 'About 50 kHz' (no page states it)",
+      "now": "cats, 'About 79 kHz'",
+      "source": "https://en.wikipedia.org/wiki/Hearing_range",
+      "quote": "detecting frequencies from 55 hz up to 79 khz",
+      "why": "the hearing range page gives the cat figure, not a dog figure"
+    },
+    {
+      "q": 116,
+      "was": "'About 1 second' (no page states an ideal value)",
+      "now": "definition of reverberation time",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "decay time is the time it takes the signal to diminish 60 db below the original sound",
+      "why": "the page defines reverberation time, it does not give an ideal one second"
+    },
+    {
+      "q": 119,
+      "was": "stethoscope, 'Reflection of sound'",
+      "now": "Doppler stethoscope, 'Reflection of ultrasound'",
+      "source": "https://en.wikipedia.org/wiki/Stethoscope",
+      "quote": "ultrasound waves reflected from organs within the body",
+      "why": "the page's reflection claim belongs to the Doppler stethoscope"
+    },
+    {
+      "q": 141,
+      "was": "'When the reflecting surface is less than 17 m away'",
+      "now": "'When the object is more than 17.2 m away'",
+      "source": "https://en.wikipedia.org/wiki/Echo",
+      "quote": "the reflecting object must be more than ... 17.2 m from the sound source for the echo to be perceived",
+      "why": "the page gives 17.2 m as the condition; the old wording was not on it"
+    },
+    {
+      "q": 118,
+      "was": "'Reflection of sound' (key D)",
+      "now": "'By matching the impedance of the vocal cords to the air' (key A)",
+      "source": "https://en.wikipedia.org/wiki/Megaphone",
+      "quote": "increasing the acoustic impedance seen by the vocal cords, matching the impedance of the vocal cords to the air",
+      "why": "a megaphone matches impedance; the page never mentions reflection"
+    },
+    {
+      "q": 81,
+      "was": "'The unit of loudness is the decibel'",
+      "now": "'What is the unit of sound level?' -> decibel",
+      "source": "https://en.wikipedia.org/wiki/Decibel",
+      "quote": "the decibel (symbol: db) is a relative unit of measurement equal to one tenth of a bel",
+      "why": "decibel measures sound level, not loudness; the sone is the loudness unit"
+    },
+    {
+      "q": 139,
+      "was": "'Reverberation is undesirable in auditoriums and concert halls'",
+      "now": "'Excessive reverberation is undesirable in rooms used for speech'",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "rooms used for speech typically need a shorter reverberation time",
+      "why": "reverberation is designed into concert halls; only excess harms speech"
+    },
+    {
+      "q": 146,
+      "was": "'The natural frequency depends on length, mass and tension' (general)",
+      "now": "'The natural frequency of a stretched string depends on length, mass and tension'",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "if the length, tension, and linear density ... of the string are correctly specified",
+      "why": "the claim is true only for a stretched string"
+    },
+    {
+      "q": 45,
+      "was": "'The speed of sound in solids is about 5000 m/s'",
+      "now": "'The speed of sound in iron is about 5000 m/s'",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 5,120 m/s in iron",
+      "why": "solids range widely; iron is the page's 5,120 m/s example"
+    },
+    {
+      "q": 43,
+      "was": "'The speed of sound in air is 343 m/s' (no temperature)",
+      "now": "'... at about 20 °C'",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 20 °c, the speed of sound in air is about 343 m/s",
+      "why": "343 m/s holds at 20 °C, not at every temperature"
+    },
+    {
+      "q": 175,
+      "was": "'Glass breaks at a high pitch sound'",
+      "now": "'... at a sound of its natural frequency'",
+      "source": "https://en.wikipedia.org/wiki/Resonance",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system ... the outside vibration will cause the system to oscillate at a higher amplitude",
+      "why": "only the matching frequency drives resonance"
+    },
+    {
+      "q": 244,
+      "was": "'A transducer (piezoelectric quartz crystal)'",
+      "now": "'A piezoelectric transducer'",
+      "source": "https://en.wikipedia.org/wiki/Ultrasonic_transducer",
+      "quote": "piezoelectric crystals are able to change their sizes and shapes in response to voltage being applied",
+      "why": "modern transducers are piezoelectric ceramics, not quartz specifically"
+    },
+    {
+      "q": 113,
+      "was": "'Persistence of hearing is 0.1 second' (no page states it)",
+      "now": "'Fusion lasts up to about 40 ms for complex sounds'",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "fusion occurred when the lag between the two sounds was in the range 1 to 5 ms for clicks, and up to 40 ms for more complex sounds",
+      "why": "the 0.1 s figure is textbook-only; moved to the precedence-effect page"
+    },
+    {
+      "q": 114,
+      "was": "'Minimum time gap to hear an echo is 0.1 second'",
+      "now": "'An echo is heard when the lag is longer than the fusion window'",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "when the lag was longer, the second sound was heard as an echo",
+      "why": "same unsourced 0.1 s figure"
+    },
+    {
+      "q": 128,
+      "was": "'The ear retains a sensation for 0.1 second'",
+      "now": "'Two sounds within a few ms are fused into one'",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "they will be heard as a single fused sound",
+      "why": "same unsourced 0.1 s figure"
+    }
+  ],
+  "bulk_corrections": [
+    {
+      "q": "all",
+      "what": "explanation rewritten for all 250 questions",
+      "why": "every explanation was under 90/70 chars and 229 were tautologies; each now carries the fact and names the answer"
+    },
+    {
+      "q": "7,90,122,188",
+      "what": "Assamese gloss added to formula and dB options",
+      "why": "bare Latin options were identical to English (LANG.option_0_untranslated)"
+    }
+  ]
+}

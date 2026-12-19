@@ -1,0 +1,75 @@
+{
+  "batch": 484,
+  "file": "data/content/science/human-body.json",
+  "subject": "General Science - Biology (Human Body)",
+  "checked_on": "2026-12-19",
+  "mode": "deep check, always on, strict (every key treated as suspect)",
+  "articles": 5,
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "The skin",
+      "source": "https://en.wikipedia.org/wiki/Artificial_skin",
+      "quote": "the skin is the largest organ in the human body",
+      "verdict": "confirmed",
+      "note": "skin; the primary Human skin page carries the same sentence but its unclosed ref hides it from the checker, so the surviving statement on Artificial skin is cited"
+    },
+    {
+      "q": 1,
+      "answer": "The liver",
+      "source": "https://en.wikipedia.org/wiki/Liver",
+      "quote": "It is both the heaviest internal organ and the largest gland in the human body.",
+      "verdict": "confirmed",
+      "note": "largest gland"
+    },
+    {
+      "q": 2,
+      "answer": "206",
+      "source": "https://en.wikipedia.org/wiki/Human_skeleton",
+      "quote": "It is composed of around 270 bones at birth ... around 206 bones by adulthood",
+      "verdict": "confirmed",
+      "note": "206 bones"
+    },
+    {
+      "q": 3,
+      "answer": "White blood cells (WBC / leukocytes)",
+      "source": "https://en.wikipedia.org/wiki/White_blood_cell",
+      "quote": "cells of the immune system that are involved in protecting the body against both infectious disease and foreign entities",
+      "verdict": "confirmed",
+      "note": "leukocytes"
+    },
+    {
+      "q": 4,
+      "answer": "The cerebellum",
+      "source": "https://en.wikipedia.org/wiki/Cerebellum",
+      "quote": "contributes to motor coordination, precision, and accurate timing ... Cerebellar damage produces disorders in fine movement, equilibrium, posture, and motor learning in humans.",
+      "verdict": "confirmed",
+      "note": "coordination and balance"
+    }
+  ],
+  "corrected": [
+    {
+      "q": 2,
+      "was": "answer_en \"206 bones.\" / answer_as \"206টা হাড়।\" did not match the keyed option text",
+      "now": "answer_en \"206\" / answer_as \"206\"",
+      "source": "https://en.wikipedia.org/wiki/Human_skeleton",
+      "quote": "around 206 bones by adulthood",
+      "why": "STRUCT.answer_en_ne_option and STRUCT.answer_as_ne_option: the answer field must equal the keyed option"
+    },
+    {
+      "q": 3,
+      "was": "Assamese options and answer carried bare Latin \"WBC\" / \"RBC\"",
+      "now": "ডব্লিউ বি চি / আৰ বি চি",
+      "source": "https://en.wikipedia.org/wiki/White_blood_cell",
+      "quote": "White blood cells (scientific name leukocytes)",
+      "why": "Latin script parity gate; Assamese fields must not carry bare Latin symbols"
+    }
+  ],
+  "bulk_corrections": [
+    {
+      "q": "all",
+      "what": "explanation rewritten for all 5 questions",
+      "why": "tautology / too short at 24-90 chars; every explanation now names the answer and clears MIN_EXP_EN=90 and MIN_EXP_AS=70"
+    }
+  ]
+}

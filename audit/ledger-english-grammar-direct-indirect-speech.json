@@ -1,0 +1,105 @@
+{
+  "batch": 489,
+  "file": "data/content/english/grammar/direct-indirect-speech.json",
+  "date": "2026-12-19",
+  "mode": "deep check, full-file scan, 50+12 chunks",
+  "summary": {
+    "scanned": 62,
+    "wrong_key": 9,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 10,
+    "factual_wrong": 9,
+    "structural_fixes": 10,
+    "options_translated": 248,
+    "total_corrections": 10,
+    "explanation_rewrites": 10,
+    "rebalanced": 1,
+    "blind_reaudit": "full-file 62/62",
+    "deep_check": "13 OK / 49 sentence-level ANSWER (generated sentences); rule quotes 72/72 OK",
+    "verified_rows": 62
+  },
+  "gate": "PASS 62/0",
+  "crosscheck": "A0 C0 E0 F0",
+  "positions": {
+    "before": {
+      "A": 15,
+      "B": 17,
+      "C": 15,
+      "D": 15
+    },
+    "after": {
+      "A": 15,
+      "B": 15,
+      "C": 16,
+      "D": 16
+    }
+  },
+  "removal": "PASS 62->62, 248 options",
+  "parity": "PASS 62 EN/AS",
+  "corrected": [
+    {
+      "q": 1,
+      "was": "'replied to' was also grammatical",
+      "now": "options told/said/asked/explained; key told",
+      "why": "second true option"
+    },
+    {
+      "q": 3,
+      "was": "'moved' is also acceptable for a universal truth",
+      "now": "options moves/was moving/has moved/moved; key moves",
+      "why": "second true option"
+    },
+    {
+      "q": 27,
+      "was": "'why I was late' is also acceptable",
+      "now": "options was I/am/had I been/had been; key had been",
+      "why": "second true option"
+    },
+    {
+      "q": 36,
+      "was": "'was ill the previous day' is also acceptable",
+      "now": "options is/had been/had ill/was ... yesterday; key had been",
+      "why": "second true option"
+    },
+    {
+      "q": 39,
+      "was": "key said 'they' but the explanation said 'we'; 'we should' was also grammatical",
+      "now": "options ... they should/we would; key they should",
+      "why": "key/explanation mismatch"
+    },
+    {
+      "q": 41,
+      "was": "negative stem 'Which is NOT...' is banned (rule E)",
+      "now": "positive stem asks how 'today' changes; key 'that day'",
+      "why": "negative stem"
+    },
+    {
+      "q": 45,
+      "was": "'prayed that I may live long' is also possible",
+      "now": "options may/will/might/told; key might",
+      "why": "second true option"
+    },
+    {
+      "q": 46,
+      "was": "'He said goodbye to his friends' is also correct indirect speech",
+      "now": "options bade/said his friends goodbye/told goodbye/...; key bade",
+      "why": "second true option"
+    },
+    {
+      "q": 48,
+      "was": "'advised me to never tell' is also grammatical",
+      "now": "options never to tell/never tell/that.../that I...; key never to tell",
+      "why": "second true option"
+    },
+    {
+      "q": 52,
+      "was": "'set' is also acceptable for a universal truth",
+      "now": "options sets/was setting/had set/says ... set; key sets",
+      "why": "second true option"
+    }
+  ]
+}

@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 482 | 253 | 16716 | 701 | 3602 | 14490 | 1045 |
+| 484 | 255 | 16971 | 705 | 3612 | 14745 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -493,6 +493,8 @@ every change, question by question with the old text and the new text, is in
 | 481 | `set-8.json` | 25 | 0 | 1 | 25 | 0 |
 | 482 | `set-9.json` | 25 | 0 | 0 | 25 | 0 |
 | 483 | `set-10.json` | 25 | 0 | 4 | 25 | 0 |
+| 484 | `human-body.json` | 5 | 0 | 1 | 5 | 0 |
+| 485 | `acoustics.json` | 250 | 4 | 9 | 250 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1583,4 +1585,8 @@ Q23 had two correct options. EDUCATION holds a single N as well as a single C, s
 **Batch 478 — `set-5.json`**
 
 Q9's keyed value was outdated: India's household supply is 230 V, not 220 V, so option B and the explanation now say 230 V (key index unchanged). Q19 had a negative stem ('which is not a unit of energy'), banned by rule E, and became 'which is a unit of force' with the same key (Newton). Q5's compact formula, Q14's '24 hours' and Q24's 'Human body temperature' were reworded to the pages' 'H = I² × R × t', 'One sidereal day' and 'Body temperature'. Ten Assamese language fixes and all 25 explanations.
+
+**Batch 485 — `acoustics.json`**
+
+_no note recorded_
 

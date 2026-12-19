@@ -46,6 +46,40 @@ No batch is closed, and no report is written, without all of it:
 
 The cost is time. The batches that skipped this are the ones that shipped a wrong answer.
 
+### Full strict mode — zero wrong questions (owner rule, 19 December 2026)
+
+**Standing instruction from the owner: not one question may be wrong. Take more time if needed; speed
+is not a goal. This is a direct question-answer bank, not a mock test, so a loose "exam-style" stem is
+a defect, not a style choice.**
+
+The 485 lesson is the reason for the rule. The first pass on the 250-question acoustics file found one
+wrong key and 33 wording rows; a stricter second pass found **four wrong keys**. The first pass asked
+"does the keyed answer appear on the page?" The strict pass asked "is the keyed option the page's
+actual mechanism?" — and megaphone (impedance matching, not reflection), loudness (sone, not decibel),
+reverberation in concert halls (desirable, only excess harms speech) and the shehnai (double reed, not
+air column) all failed that question.
+
+Run this checklist on **every** question before the batch is closed:
+
+1. **Mechanism** — read the page's own explanation of *why* the thing happens; the key must name it.
+2. **Definition** — the unit or term must measure the quantity the stem names (decibel vs sone, sound
+   level vs loudness, speed vs velocity).
+3. **Qualifier** — all/solids/any/high/largest: check the page's scope and add the qualifier the page
+   uses (stretched string, iron, 20 °C, natural frequency, excessive reverberation).
+4. **Distractors** — judge the second-best option; if it is also true, the question is broken.
+5. **Figure** — exact number and its condition, from the page, with the quote (17.2 m, 5,120 m/s in
+   iron, 65-70 dB conversation, 40 ms fusion).
+6. **Duplicate** — the same fact already asked in this file? Make this one a different sourced fact.
+7. **Explanation** — states the mechanism in EN and AS, does not just repeat the answer.
+
+If any item cannot be settled with a quoted sentence, the question is **not done**. Search wider
+(`audit/wsearch.py`, the Assamese Wikipedia, the article that owns the fact), then reword the stem to
+the fact the page carries. Never keep a textbook figure that no page states (the 0.1 s "persistence of
+hearing" trio in batch 485).
+
+A batch closes only when every key has a mechanism quote, every distractor has been judged, the blind
+read is 100%, and no question can be shown wrong. "Gate PASS" alone is not enough.
+
 ### Deploy cadence (owner rule, 15 December 2026)
 
 Batches are finished and committed locally, and nothing goes to the remote per
@@ -7106,19 +7140,35 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 482 ledgers (batch numbers 1 to 483, **383 was never used**) |
-| Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | **0 files, 0 questions — the whole bank is audited**: `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE, `science/physics` COMPLETE |
-| Questions scanned | 16,716 |
-| Wrong answers fixed | 701, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,602 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; physics set-10's Q2 domestic-parallel, Q3 tin-lead, Q13 ammeter-zero and Q14 voltmeter-infinite claims were all missing from their pages and were moved to the pages' own wording; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,490 |
+| Audited with a ledger | 491 ledgers (batch numbers 1 to 492, **383 was never used**) |
+| Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
+| Left | **185 files, 18,478 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 8 (895), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,753 |
+| Wrong answers fixed | 848, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,709 (batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
+| Explanations improved | 15,033 |
+
+### Full-file scan rule (owner, 19 December 2026)
+
+- **One file = one batch.** A file is completed inside its own batch. Never split one file across two
+  batches, and never close a batch while part of its file is still unread.
+- **Large files are read in chunks of 50.** If a file has more questions than one sitting, divide it into
+  50-question chunks (50, 50, 50, ...) and scan every chunk before the batch is called complete. A
+  250-question file is five chunks; 300 questions is six.
+- **Judge every option, not just the keyed one.** In each chunk check all four options: a second true
+  option, a distractor of the wrong category, a unit or qualifier that does not match the stem, a circular
+  answer, and an answer that is not the kind of thing the stem asks for (apparatus, metal, formula,
+  example, reason, cause, substance, error).
+- **The last chunk is the gate.** The batch closes only after the final chunk has passed `audit_file`,
+  `crosscheck`, `deep_check`, `verify_quotes`, `answer_positions`, `no_removal` and `verified_coverage`.
+- **A later defect reopens the batch.** If any later pass finds a defect in the file, reopen the batch and
+  rescan the whole file end to end before calling it complete again. Do not patch only the one question.
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | **none — all 28 files are audited** |
+| Next file, alphabetically | `data/content/english/sentence-structure/clauses.json` (batch 493, 41 questions), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7488,238 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 492, 211 questions: identification stems print the answer
+
+`data/content/english/parts-of-speech.json`, 211 questions in five chunks (50+50+50+50+11): **31 defects**
+(15 rule-A stems + 16 second-true options), **473 options translated** (all 844 now glossed), **7 AS
+explanations lengthened**, blind sample **50/50**. Gate PASS 211/0, crosscheck A0 C0 E0 F0, positions
+A54 B52 C53 D52 (run 2), no removal 211->211, coverage PASS, quotes **242/242**, deep check **166 OK /
+45 ANSWER**.
+
+- **"Identify the X in '...'" prints X in the stem.** Q14, Q27, Q28, Q48, Q51, Q52, Q53, Q70, Q92, Q94,
+  Q100, Q157, Q164, Q166 all did this. Rewrite as "Which word is the adverb?" / "Which word is the
+  interjection?" so the target is not in the stem. Q107 printed its own options "(good/well)".
+- **A word-class question often has a second right option.** "speaking" is a gerund/noun; "their" is
+  standard with "everyone"; "None ... are" and "Neither ... are" are accepted; "It was me" is common;
+  "it" is used for ships; "older brother" is correct; "more clever" is correct; "Can I come in?" asks
+  permission; "a number ... was" is possible; "left before" is correct; "goes next week" is scheduled
+  future; "died from fever" is used; "under/at the table" and "beside/near two friends" are correct;
+  "any of the two" is possible.
+- **Word-level options need real glosses, not labels.** 473 of 844 were untranslated. Map each word to
+  its Assamese meaning (or "ভুল ৰূপ" for the deliberately wrong forms).
+- **The AS tautology test fires below 100 characters.** If the keyed option's Assamese gloss is a short
+  word ("ৰ", "ত", "বা"), an explanation under 100 chars that contains it is flagged. Lengthen with the
+  sentence meaning (Q116, Q117, Q118, Q129, Q141, Q143, Q160).
+- **Push threshold is crossed:** SINCE LAST PUSH **147 / 100**. Do not push until the owner says so.
+
+### Batch 491, 61 questions: a tense blank needs a context that excludes the other tenses
+
+`data/content/english/grammar/tenses.json`, 61 questions, one full pass plus a verification pass:
+**47 defects** (46 second-tense options + 2 structural), **22 stems tightened**, **244 options glossed**,
+blind **61/61**. Gate PASS 61/0, crosscheck A0 C0 E0 F0, positions A15 B15 C15 D16 (run 1), no removal
+61->61, coverage PASS, rule quotes **108/108**, deep check **40 OK / 21 ANSWER**.
+
+- **A tense marker rarely excludes the other tenses.** "Every day" also allows past habit ("went"); "by
+  evening" also allows "will finish"; "for two hours" also allows "played"; "while" also allows "walked";
+  "when/before" also allows simple past ("cried", "left", "started"); "as if/as though" also allows the
+  present ("knows") when the situation may be real; "by next year" also allows "graduate"; "this time
+  tomorrow" also allows "will fly" and "am flying"; "next month" also allows "goes" (timetable).
+- **Fix the stem before the options.** "nowadays", "usually", "already", "still", "now", "up to now",
+  "and they are still playing", "so I will not answer the phone", "but he does not" each remove one
+  alternative. When no short context can do it, narrow the options to one finite form.
+- **The verification pass is not optional.** 16 questions needed a second fix and 7 of those were new
+  (Q5, Q16, Q24, Q37, Q39, Q56, Q58). Report only after the whole file has been re-read with the new
+  options in place.
+- **Push threshold is crossed:** SINCE LAST PUSH **131 / 100**. Do not push until the owner says so.
+
+### Batch 490, 63 questions: the base-verb hint can be the answer
+
+`data/content/english/grammar/subject-verb-agreement.json`, 63 questions, two chunks (50 + 13), strict.
+The first pass found 7 defects; the owner said more were left, so the whole file was read again end-to-end
+and **22 more** were found: **29 defects** (25 second-true options + 4 rule-A/stem leaks), **252 options
+translated**, blind **63/63**. Gate PASS 63/0, crosscheck A0 C0 E0 F0, positions A16 B16 C16 D15 (run 2),
+no removal 63->63, coverage PASS, rule quotes **92/92**, deep check **58 OK / 5 ANSWER**.
+
+- **A prescriptive rule does not make the other options wrong.** The second pass found that "Each of the
+  boys were", "Neither of the answers were", "A number of students was", "The committee have", "He as well
+  as his friends are", "The teacher along with the students were", "The wages of sin are", "Slow and steady
+  win", "Bread and butter are", "Time and tide waits", "Neither he nor I was", "More than one person were",
+  "Two and two makes", "Five thousand rupees are", "Twenty kilometres are", "A pair of shoes are", "Every
+  boy and every girl wear", "Either of the two roads lead", "None but the brave deserves", "one of the best
+  boys that is", "The jury was divided in their opinions", "The jury have announced", "Fifty miles are",
+  "Half of the apples was", "A large number of people was", "The majority ... is/was/has been" and "The
+  leader with his followers have" are all used. Each distractor was replaced with a form that is clearly
+  ungrammatical (`am`, `be`, `are being`, `was being`), leaving one answer.
+- **Fix the subject in the stem, not only the options.** Q18 ("There is a book and two pens") became two
+  clauses; Q40 ("A pair of shoes") became "This pair"; Q47 ("The jury were divided in their opinions")
+  became "among themselves yesterday", so the plural verb is forced.
+- **A stem hint like "(have)" is the answer when the answer is "have".** Q2, Q27, Q33 and Q44 printed the
+  base verb in brackets and keyed exactly that form, so the answer was visible in the stem. Removing the
+  hint clears rule A; the blank and the options still make the tense clear.
+- **"The wages of sin are death" is grammatical.** Q22 is a proverb; the stem now says "(proverb)", and
+  "are" became "will be" so only the proverb's "is" fits.
+- **"More than one person were killed" is common.** Q32's "were" became "are being", leaving "was".
+- **"The majority of the students is/was hardworking" is accepted.** Q54's "is" and "was" became "be" and
+  "is being", leaving "are".
+- **"Two and two makes four" is also accepted.** Q33's "makes" became "are making", leaving "make".
+
+### Batch 489, 62 questions: optional backshift is the second true option
+
+`data/content/english/grammar/direct-indirect-speech.json`, 62 questions, two chunks (50 + 12), strict:
+**9 second-true-option defects**, **1 negative stem**, **248 options translated**, blind **62/62**. Gate PASS
+62/0, crosscheck A0 C0 E0 F0, positions A15 B15 C16 D16 (run 1), no removal 62->62, coverage PASS, rule
+quotes **72/72**, deep check **13 OK / 49 sentence-level**.
+
+- **Backshift is optional in more places than the exercise assumes.** "He said that the earth moved"
+  (Q3) and "the sun set" (Q52) are acceptable for universal truths; "he was ill the previous day" (Q36)
+  and "why I was late" (Q27) are acceptable for past simple and past continuous. Each of those
+  distractors became a clearly wrong tense ("was moving", "was setting", "is ill", "am late").
+- **"Replied to me that..." is grammatical.** Q1's D was a second true option, replaced with
+  "explained" (which needs "to me").
+- **"Prayed that I may live long" is also possible** (Q45); the distractor became "will live long".
+- **"He said goodbye to his friends" is valid indirect speech** (Q46); the distractor became the
+  ungrammatical "said his friends goodbye".
+- **A split infinitive is not wrong.** "Advised me to never tell" (Q48) is acceptable; the distractor
+  became "never tell" without "to".
+- **Key and explanation disagreed.** Q39's key was "they should" while the explanation said "we should";
+  the "we" option became "we would", and the explanation now says "they should".
+- **A negative stem is banned even in a "which is wrong" question.** Q41's "Which is NOT a correct
+  change?" became "How does 'today' change?", keyed "that day".
+
+### Batch 488, 72 questions: a determiner question needs a context that rules out the second option
+
+`data/content/english/grammar/articles-and-determiners.json`, 72 questions, two chunks (50 + 22), strict:
+**16 second-true-option defects**, **1 unsourced answer**, **1 schema fix**, **288 options translated**,
+blind **72/72**. Gate PASS 72/0, crosscheck A0 C0 E0 F0, positions A18 B18 C18 D18, no removal 72->72,
+coverage PASS, rule quotes **88/88**, deep check **70 OK / 2 sentence-level**.
+
+- **A determiner blank often has a second grammatical filler.** Sixteen of 72 questions had one:
+  "much money" in a negative (Q17, Q33), "much milk" in a question (Q58) and in a request (Q62), "many of
+  these dresses" in a negative (Q57), "some/many vegetables" in a question (Q18), "each of the two books"
+  (Q26), "either of the two brothers" (Q27), "the heir to the throne" (Q53), "the fifty people" (Q63),
+  "few days" (Q64), "the other one" (Q68), "any of the students" (Q70), "few friends" (Q24), "a tea"/"any
+  tea" (Q16). The fix is either a narrower option set or a context in the stem ("but not both", "both of
+  them tell lies", "so she is never alone", "though he has two elder brothers").
+- **"The" is a real rival in article questions.** "He is the heir to the throne" is as correct as "an
+  heir"; only a context that makes the person one of several forces "an".
+- **"Plenty of" has no Wikipedia page carrying the phrase.** The key became "enough", which the English
+  articles page uses ("not enough to lend you any").
+- **Mixed option schema.** Q15-Q71 stored `options` as `{en: [...], as: [...]}` while Q0-Q14 stored a list
+  of `{en, as}` objects. `audit_file.py` reads both, but `deep_check.py` and the site read the list shape;
+  all five dict-shaped questions were normalised. Check the shape before blaming the checker for a crash.
+- **`deep_check` is 70 OK / 2 sentence-level ANSWER** (Q14, Q29), because those keys are generated
+  sentences; the rule quotes are 88/88 and the full-file grammar read is 72/72.
+
+### Batch 487, 63 questions: an English grammar option keeps its English and gets an Assamese gloss
+
+`data/content/english/grammar/active-passive-voice.json`, 63 questions, two chunks (50 + 13), strict:
+**2 wrong keys**, **1 meta-stem**, **252 options translated**, blind **63/63**. Gate PASS 63/0, crosscheck
+A0 C0 E0 F0, positions A16 B16 C16 D15, no removal 63->63, coverage PASS, rule quotes **66/66**.
+
+- **An English grammar option is not "untranslated" when it is English on purpose.** The gate flags
+  `as == en`, so every option now carries an Assamese gloss while the English sentence stays intact:
+  "A letter is written by her — তাইৰ দ্বাৰা এখন চিঠি লিখা হয়". The English sentence is the thing the
+  learner chooses; the gloss is what makes the Assamese side readable.
+- **Two true active forms.** Q23 "Choose the active form of 'Rice is grown in Assam'" had B "Assam grows
+  rice" and C "People grow rice in Assam", both grammatical and both true. The distractors became past
+  and continuous forms so only the present-simple active remains.
+- **"He is known by me" is also grammatical.** Q30 keyed "He is known to me" as the only passive, but
+  "known by" is acceptable English; the second true option was replaced with "He is knew by me".
+- **Meta-stem.** Q44 ended with "(question)" after a statement. The stem now asks for the question form
+  directly, with no note.
+- **`deep_check` cannot judge a generated sentence.** It matches the keyed option against a Wikipedia
+  page; 14 words happen to appear on English passive voice, 49 are expected `ANSWER`. The rule behind
+  each question is verified with a quote instead (`verify_quotes` 66/66, `unverified_check` 0 open), and
+  every sentence was read and judged in the full-file grammar scan.
+
+### Batch 486, 250 questions in one file: a second true option is a wrong key
+
+`data/content/science/analytical-chemistry.json`, 250 questions, strict, **three passes**: **29 wrong keys**
+(Q0 ambiguous, Q186 first step, 18 answers the lexical pass had stopped answering their own stem, and nine
+more from the full-file scan), **11 unsourced claims**, **2 wrong figures**, **43 structural**, **68 answer
+wordings aligned to the page**, **250 of 250 explanations**, full-file read **250/250** and blind sample
+**25/25**. Gate PASS 250/0, crosscheck A0 C0 E0 F0, positions **A63 B63 C62 D62** (longest run 1), deep
+check **250 OK**, quotes **250 OK**, 122 articles.
+
+- **Q0 had two true options.** "Which apparatus measures an exact volume of liquid in a titration?" is true
+  of both the pipette and the burette. The key was not wrong, the stem was: narrowed to "delivers the titrant
+  and measures the volume run in". A stem that a second option also satisfies is a wrong key in practice.
+- **The group-reagent table is not in Wikipedia's plain text.** Q64-66 and Q78 (H2S acidic/alkaline,
+  ammonium sulphide, ammonium carbonate) are correct chemistry but had no quotable sentence. The four slots
+  were moved to the page's own facts: six groups, each group has a common reagent, HCl precipitates the first
+  group, dimethylglyoxime confirms nickel. Keeping a table-only fact would have left four unquoted keys.
+- **Colour words are not synonyms for `deep_check`.** Q39 "violet" -> the page's "lilac"; Q60 "reddish brown"
+  -> the NaOH page's "yellow/brown"; Q206 "scarlet" -> the page's "bright red". The fact was right in each
+  case; the page's word is the only one the checker accepts.
+- **Ranges:** visible light 400-700 nm -> the page's 380-750 nm (Q157). Fingerprint region 1400-600 cm-1 has
+  no page at all, so Q168 now asks which radiation IR uses.
+- **Sentence-length answers are the deep_check killer.** 101 rows failed because the option was a sentence
+  the page never writes ("To dry glassware and substances" vs "drying or dehydrating"). Every answer was
+  shortened to the page's own phrase. Do this from the first pass on a 250-question file.
+- **Shortening an answer can print it in the stem.** Crosscheck rule A then flagged 11 stems ("What is the
+  mobile phase?" with answer "The mobile phase"); all 11 stems were reworded ("Which phase moves through
+  the stationary phase?").
+- **Never auto-re-source by keyword search.** The first attempt pulled HPLC for the desiccator and IR
+  spectroscopy for the mortar. The ledger was rebuilt and only same-page quote repair was kept.
+- **The owner caught the second pass.** After the 101 answers were shortened to page wording, 18 of them
+  had stopped answering their own stem: Q91 "What is the dilution formula?" answered with the *name*
+  "The dilution equation"; Q242 "Give an example of a basic buffer" answered with the *definition*
+  "A weak base and its conjugate acid"; Q203 "Why dry?" answered "To dry it"; Q214 "What is a systematic
+  error?" answered "A constant or systematic error"; Q221 "What causes systematic errors?" answered with
+  the category "Systematic errors". Always re-read the stem against the new key after a lexical rewrite:
+  the answer must be the *kind* of thing the stem asks for (name, formula, example, reason, cause).
+- **Scan the whole file, not a sample.** The owner had to ask twice. The full-file read found nine more:
+  Q26 asked "which apparatus" and answered with a purpose ("To evaporate excess solvents"), Q39 asked
+  "which metal" and answered "Lilac", Q46/Q51 had a second true option (sulphate gives white with silver
+  nitrate too), Q70 asked for a gas with three method-phrase distractors, Q84 asked for a "difference"
+  and answered with one term, Q158 asked what UV is "concerned with" and answered with a range, Q189
+  asked for a substance with three purpose-phrase distractors, Q223 asked for an error with three
+  "an error caused by..." distractors. Read all 250 in chunks and judge every option, not just the key.
+
+### Batch 485, 250 questions in one file: deep_check is lexical, so match the page's words
+
+`data/content/science/acoustics.json`, 250 questions, deep strict: **4 wrong keys**, **8 unsourced claims**,
+**4 over-claims**, **9 structural**, **34 precision wording**, **250 of 250 explanations**, blind **25/25**.
+Gate PASS 250/0, crosscheck A0 C0 E0 F0, positions A68 B59 C62 D61, deep check 250 OK, quotes 268 OK.
+
+- **Four wrong keys, not one.** Q217 shehnai (page: "with a double reed at one end"; air column was
+  wrong). Q118 megaphone (page: "matching the impedance of the vocal cords to the air"; the page never
+  mentions reflection). Q81 "unit of loudness" (decibel is sound level; the sone is the loudness unit).
+  Q139 reverberation in concert halls (it is designed in there; only excess harms speech).
+- **The first pass missed three of them** because it checked the keyed answer against the page but did
+  not ask whether a *different* principle was the real one. Strict mode means reading the page's own
+  mechanism, not just finding the answer word.
+- **Five textbook numbers no page states** were moved to facts the page carries: conversation 65-70 dB,
+  vacuum cleaner 85 dB, cat hearing 79 kHz, reverberation time = 60 dB decay, Doppler stethoscope
+  reflection of ultrasound. Whisper dB and an "ideal 1 s" reverb time do not exist on Wikipedia.
+- **`deep_check` is lexical**: every answer word over three letters must be on the cited page. Long
+  option sentences failed even when the concept was there. 33 answers were reworded to the page's own
+  words ("Increasing tension" -> "Higher tension", "Shrill and grave sounds" -> "High and low sounds").
+  Do this from the start for files with sentence-length options.
+- **Never auto-swap sources by keyword search**: one attempt pulled ZACube-1 and a medical syndrome as
+  "sources" for sound questions. Search only within the semantically right page, and rebuild the ledger
+  if an automated pass goes wrong.
+- AS explanations need **100+ chars**, not 70, whenever the answer word is present: the tautology gate
+  uses the same 100-char threshold in both languages.
+
+### Batch 484, scope extension: the page's own ref markup can hide its sentence
+
+`data/content/science/human-body.json`, 5 questions, deep strict: **0 wrong keys**, **1 unsourced claim
+(source moved)**, **1 structural** (Q2 answer field), 1 Assamese fix, **5 of 5 explanations**, blind
+**5/5**. First file outside the original 481-file scope, which is complete; 193 files remain in
+`content/science`, `content/english`, `content/reasoning`, `content/math`, `exam-mock-sets` and
+`trending-topics`.
+
+- **Q0's claim is on `Human skin`** — "The skin is the largest organ in the human body, comprising
+  roughly 16% of body mass." — but that page has an unclosed `<ref>`, and `verify_quotes.plain()`
+  strips from it to the next `</ref>`, so the checker cannot see the sentence. The identical sentence
+  survives on `Artificial skin`, which is cited. Do not paraphrase a true claim to satisfy the checker;
+  find a page where it survives.
+- **Q2** `answer_en` "206 bones." -> "206": the answer field must equal the keyed option text.
+- **Q3** Assamese `WBC`/`RBC` -> `ডব্লিউ বি চি`/`আৰ বি চি`.
+- **Format**: the inherited file was compact, so `FORMAT.serialization_differs` failed before any
+  content edit. Canonical `json.dumps(indent=2)` fixed it; content unchanged.
 
 ### Batch 483, the last file: the page's claim, not the textbook's
 

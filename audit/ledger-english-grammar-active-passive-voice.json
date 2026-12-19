@@ -1,0 +1,63 @@
+{
+  "batch": 487,
+  "file": "data/content/english/grammar/active-passive-voice.json",
+  "date": "2026-12-19",
+  "mode": "deep check, full-file grammar scan, 50+13 chunks",
+  "summary": {
+    "scanned": 63,
+    "wrong_key": 2,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 3,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 3,
+    "factual_wrong": 2,
+    "structural_fixes": 3,
+    "options_translated": 252,
+    "total_corrections": 3,
+    "explanation_rewrites": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "full-file 63/63; sample blind 20/20 (seed 487)",
+    "deep_check": "14 OK / 49 sentence-level ANSWER (not applicable to generated transformation sentences); rule quotes 66/66 OK",
+    "verified_rows": 63
+  },
+  "gate": "PASS 63/0",
+  "crosscheck": "A0 C0 E0 F0",
+  "positions": {
+    "before": {
+      "A": 16,
+      "D": 15,
+      "B": 16,
+      "C": 16
+    },
+    "after": {
+      "A": 16,
+      "D": 15,
+      "B": 16,
+      "C": 16
+    }
+  },
+  "removal": "PASS 63->63, 252 options",
+  "parity": "PASS 63 EN/AS",
+  "corrected": [
+    {
+      "q": 23,
+      "was": "B 'Assam grows rice' was also a true active form",
+      "now": "distractors are past/continuous; key 'People grow rice in Assam'",
+      "why": "second true option"
+    },
+    {
+      "q": 30,
+      "was": "A 'He is known by me' was also grammatical",
+      "now": "A replaced with 'He is knew by me'; key 'He is known to me'",
+      "why": "second true option"
+    },
+    {
+      "q": 44,
+      "was": "stem ended with the meta note '(question)'",
+      "now": "stem asks for the question form directly",
+      "why": "meta-stem"
+    }
+  ]
+}
