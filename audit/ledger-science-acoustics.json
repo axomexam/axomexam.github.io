@@ -6,18 +6,18 @@
   "date": "2026-12-19",
   "summary": {
     "scanned": 250,
-    "wrong_key": 1,
-    "unsourced_claim": 5,
+    "wrong_key": 4,
+    "unsourced_claim": 8,
     "wrong_figure": 0,
-    "structural": 5,
+    "structural": 9,
     "duplicate_fact": 0,
-    "over_claim": 0,
-    "defects_total": 6,
-    "factual_wrong": 1,
-    "structural_fixes": 5,
-    "total_corrections": 6,
+    "over_claim": 4,
+    "defects_total": 16,
+    "factual_wrong": 4,
+    "structural_fixes": 9,
+    "total_corrections": 16,
     "explanation_rewrites": 250,
-    "precision_wording": 33,
+    "precision_wording": 34,
     "rebalanced": 0,
     "blind_reaudit": "25/25"
   },
@@ -31,10 +31,10 @@
       "D": 62
     },
     "after": {
-      "A": 65,
-      "B": 61,
+      "A": 68,
+      "B": 59,
       "C": 62,
-      "D": 62
+      "D": 61
     }
   },
   "removal": {
@@ -52,6 +52,9 @@
     "Q217 shehnai: key moved from 'By a vibrating air column' (B) to 'By a double reed' (A); the page says 'with a double reed at one end'.",
     "Q89, Q97, Q108, Q116, Q119: textbook numbers/labels that no cited page states; each was moved to a fact the page does carry (65-70 dB conversation, 85 dB vacuum cleaner, 79 kHz cat, 60 dB decay definition, Doppler stethoscope).",
     "33 answers were reworded to the page's own words (e.g. 'Increasing tension' -> 'Higher tension', 'Shrill and grave sounds' -> 'High and low sounds'); deep_check is lexical and these were wording failures, not factual ones.",
-    "Q141 was reworded to the Echo page's 17.2 m condition after the old 'less than 17 m' wording could not be sourced."
+    "Q141 was reworded to the Echo page's 17.2 m condition after the old 'less than 17 m' wording could not be sourced.",
+    "Strict re-audit the same day found three more wrong keys: Q118 megaphone (impedance matching, not reflection), Q81 'unit of loudness' (decibel is sound level; the sone is loudness), Q139 reverberation in concert halls (it is desirable there; only excess harms speech).",
+    "Four over-claims were qualified: Q146 natural frequency (only a stretched string), Q45 solids 5000 (iron 5,120), Q43 343 m/s (at 20 C), Q175 glass (only at its natural frequency).",
+    "Q113, Q114, Q128 cited a textbook 0.1 s persistence figure that no page states; all three moved to the Precedence effect page (fusion up to 40 ms, echo beyond)."
   ]
 }

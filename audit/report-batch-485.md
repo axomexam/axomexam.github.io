@@ -528,3 +528,33 @@ tautology also needs 100 because the answer word is present).
 ### Blind re-audit
 
 `random.seed(485)`, 25 questions, options shuffled, key hidden: **25/25**.
+
+## Strict re-audit, same day: four wrong keys, not one
+
+The first pass found one wrong key. A second, stricter pass — every key treated as suspect, each page
+read for its own mechanism rather than for the answer word — found three more.
+
+| Q | Was keyed | Correct now | Page says |
+|---|---|---|---|
+| 118 | Reflection of sound | By matching the impedance of the vocal cords to the air | "increasing the acoustic impedance seen by the vocal cords, matching the impedance of the vocal cords to the air"; the word "reflect" does not occur on the page |
+| 81 | Unit of loudness = decibel | Unit of sound level = decibel | "loudness, a subjective measure, is often confused with ... sound pressure level (in decibels)"; loudness is measured in sones |
+| 139 | Reverberation undesirable in auditoriums and concert halls | Excessive reverberation undesirable in rooms used for speech | "rooms used for speech typically need a shorter reverberation time"; concert halls are designed for reverberation |
+| 217 | By a vibrating air column (shehnai) | By a double reed | "with a double reed at one end" |
+
+Four over-claims were qualified, not reworded away:
+
+- Q146 "natural frequency depends on length, mass and tension" -> **of a stretched string** (the page's
+  length/tension/linear density only describes a string).
+- Q45 "speed in solids about 5000 m/s" -> **in iron about 5000 m/s** (page: "at 5,120 m/s in iron").
+- Q43 "speed in air 343 m/s" -> **at about 20 °C** (the page ties 343 to 20 °C).
+- Q175 "glass breaks at a high pitch" -> **at a sound of its natural frequency** (resonance needs the
+  matching frequency).
+
+Three questions cited a textbook "0.1 second persistence of hearing" that no Wikipedia page states.
+They moved to the Precedence effect page: fusion up to 40 ms for complex sounds, echo when the lag is
+longer, two nearby sounds heard as one. Q244's "piezoelectric quartz crystal" became "piezoelectric
+transducer" (the page says piezoelectric crystals, not quartz).
+
+Final: gate PASS 250/0, crosscheck A0 C0 E0 F0, positions A68 B59 C62 D61, deep 250 OK,
+quotes 268 OK, blind 25/25. Ledger: **4 wrong keys, 8 unsourced, 4 over-claims, 9 structural,
+34 wording, 16 defects**.

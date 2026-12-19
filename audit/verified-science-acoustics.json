@@ -370,7 +370,7 @@
       "q": 45,
       "answer": "About 5 km/s",
       "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
-      "quote": "sound travels most slowly in gases, faster in liquids, and fastest in solids",
+      "quote": "at 5,120 m/s in iron",
       "verdict": "confirmed",
       "note": "Speed of sound"
     },
@@ -658,7 +658,7 @@
       "q": 81,
       "answer": "Decibel (dB)",
       "source": "https://en.wikipedia.org/wiki/Decibel",
-      "quote": "however, the word decibel has since also been used for expressing an absolute value that is relative to some fixed reference value, in which case the db symbol is often suffixed with letter codes that indicate the reference value.",
+      "quote": "the decibel (symbol: db) is a relative unit of measurement equal to one tenth of a bel",
       "verdict": "confirmed",
       "note": "Decibel"
     },
@@ -714,7 +714,7 @@
       "q": 88,
       "answer": "Decibels",
       "source": "https://en.wikipedia.org/wiki/Decibel",
-      "quote": "however, the word decibel has since also been used for expressing an absolute value that is relative to some fixed reference value, in which case the db symbol is often suffixed with letter codes that indicate the reference value.",
+      "quote": "the decibel (symbol: db) is a relative unit of measurement equal to one tenth of a bel",
       "verdict": "confirmed",
       "note": "Decibel"
     },
@@ -912,19 +912,19 @@
     },
     {
       "q": 113,
-      "answer": "0.1 second",
-      "source": "https://en.wikipedia.org/wiki/Echo",
-      "quote": "the delay is directly proportional to the distance of the reflecting surface from the source and the listener.",
+      "answer": "Up to about 40 ms",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "fusion occurred when the lag between the two sounds was in the range 1 to 5 ms for clicks, and up to 40 ms for more complex sounds",
       "verdict": "confirmed",
-      "note": "Echo"
+      "note": "Precedence effect"
     },
     {
       "q": 114,
-      "answer": "0.1 second",
-      "source": "https://en.wikipedia.org/wiki/Echo",
-      "quote": "the delay is directly proportional to the distance of the reflecting surface from the source and the listener.",
+      "answer": "When the lag is longer than the fusion window",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "when the lag was longer, the second sound was heard as an echo",
       "verdict": "confirmed",
-      "note": "Echo"
+      "note": "Precedence effect"
     },
     {
       "q": 115,
@@ -952,11 +952,11 @@
     },
     {
       "q": 118,
-      "answer": "Reflection of sound",
-      "source": "https://en.wikipedia.org/wiki/Reflection_%28physics%29",
-      "quote": "reflection is the change in direction of a wavefront at an interface between two different media so that the wavefront returns into the medium from which it originated",
+      "answer": "By matching the impedance of the vocal cords to the air",
+      "source": "https://en.wikipedia.org/wiki/Megaphone",
+      "quote": "increasing the acoustic impedance seen by the vocal cords, matching the impedance of the vocal cords to the air",
       "verdict": "confirmed",
-      "note": "Reflection (physics)"
+      "note": "Megaphone"
     },
     {
       "q": 119,
@@ -1032,11 +1032,11 @@
     },
     {
       "q": 128,
-      "answer": "0.1 second",
-      "source": "https://en.wikipedia.org/wiki/Echo",
-      "quote": "the delay is directly proportional to the distance of the reflecting surface from the source and the listener.",
+      "answer": "They are heard as one fused sound",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "they will be heard as a single fused sound",
       "verdict": "confirmed",
-      "note": "Echo"
+      "note": "Precedence effect"
     },
     {
       "q": 129,
@@ -1120,9 +1120,9 @@
     },
     {
       "q": 139,
-      "answer": "In enclosed rooms",
+      "answer": "In rooms used for speech",
       "source": "https://en.wikipedia.org/wiki/Reverberation",
-      "quote": "it is often created when a sound is reflected on surfaces, causing multiple reflections that build up and then decay as the sound is absorbed by the surfaces of objects in the space - which could include furniture, people, and air.",
+      "quote": "rooms used for speech typically need a shorter reverberation time so that speech can be understood more clearly",
       "verdict": "confirmed",
       "note": "Reverberation"
     },
@@ -1178,7 +1178,7 @@
       "q": 146,
       "answer": "Length, mass and tension",
       "source": "https://en.wikipedia.org/wiki/String_vibration",
-      "quote": "the shorter the string, the higher the frequency of the fundamental",
+      "quote": "if the length, tension, and linear density (e.g., the thickness or material choices) of the string are correctly specified",
       "verdict": "confirmed",
       "note": "String vibration"
     },
@@ -1410,7 +1410,7 @@
       "q": 175,
       "answer": "Due to resonance",
       "source": "https://en.wikipedia.org/wiki/Resonance",
-      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system, object, or particle, the outside vibration will cause the system to oscillate at a higher amplitude (with more force) than when the same force is applied at other, non-resonant frequencies.",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system ... the outside vibration will cause the system to oscillate at a higher amplitude",
       "verdict": "confirmed",
       "note": "Resonance"
     },
@@ -1960,9 +1960,9 @@
     },
     {
       "q": 244,
-      "answer": "A transducer (piezoelectric quartz crystal)",
+      "answer": "A piezoelectric transducer",
       "source": "https://en.wikipedia.org/wiki/Ultrasonic_transducer",
-      "quote": "ultrasonic transducers and ultrasonic sensors are devices that generate or sense ultrasound energy.",
+      "quote": "piezoelectric crystals are able to change their sizes and shapes in response to voltage being applied",
       "verdict": "confirmed",
       "note": "Ultrasonic transducer"
     },
@@ -2063,6 +2063,94 @@
       "source": "https://en.wikipedia.org/wiki/Echo",
       "quote": "the reflecting object must be more than ... 17.2 m from the sound source for the echo to be perceived",
       "why": "the page gives 17.2 m as the condition; the old wording was not on it"
+    },
+    {
+      "q": 118,
+      "was": "'Reflection of sound' (key D)",
+      "now": "'By matching the impedance of the vocal cords to the air' (key A)",
+      "source": "https://en.wikipedia.org/wiki/Megaphone",
+      "quote": "increasing the acoustic impedance seen by the vocal cords, matching the impedance of the vocal cords to the air",
+      "why": "a megaphone matches impedance; the page never mentions reflection"
+    },
+    {
+      "q": 81,
+      "was": "'The unit of loudness is the decibel'",
+      "now": "'What is the unit of sound level?' -> decibel",
+      "source": "https://en.wikipedia.org/wiki/Decibel",
+      "quote": "the decibel (symbol: db) is a relative unit of measurement equal to one tenth of a bel",
+      "why": "decibel measures sound level, not loudness; the sone is the loudness unit"
+    },
+    {
+      "q": 139,
+      "was": "'Reverberation is undesirable in auditoriums and concert halls'",
+      "now": "'Excessive reverberation is undesirable in rooms used for speech'",
+      "source": "https://en.wikipedia.org/wiki/Reverberation",
+      "quote": "rooms used for speech typically need a shorter reverberation time",
+      "why": "reverberation is designed into concert halls; only excess harms speech"
+    },
+    {
+      "q": 146,
+      "was": "'The natural frequency depends on length, mass and tension' (general)",
+      "now": "'The natural frequency of a stretched string depends on length, mass and tension'",
+      "source": "https://en.wikipedia.org/wiki/String_vibration",
+      "quote": "if the length, tension, and linear density ... of the string are correctly specified",
+      "why": "the claim is true only for a stretched string"
+    },
+    {
+      "q": 45,
+      "was": "'The speed of sound in solids is about 5000 m/s'",
+      "now": "'The speed of sound in iron is about 5000 m/s'",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 5,120 m/s in iron",
+      "why": "solids range widely; iron is the page's 5,120 m/s example"
+    },
+    {
+      "q": 43,
+      "was": "'The speed of sound in air is 343 m/s' (no temperature)",
+      "now": "'... at about 20 °C'",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+      "quote": "at 20 °c, the speed of sound in air is about 343 m/s",
+      "why": "343 m/s holds at 20 °C, not at every temperature"
+    },
+    {
+      "q": 175,
+      "was": "'Glass breaks at a high pitch sound'",
+      "now": "'... at a sound of its natural frequency'",
+      "source": "https://en.wikipedia.org/wiki/Resonance",
+      "quote": "when an oscillating force, an external vibration, is applied at a resonant frequency of a dynamic system ... the outside vibration will cause the system to oscillate at a higher amplitude",
+      "why": "only the matching frequency drives resonance"
+    },
+    {
+      "q": 244,
+      "was": "'A transducer (piezoelectric quartz crystal)'",
+      "now": "'A piezoelectric transducer'",
+      "source": "https://en.wikipedia.org/wiki/Ultrasonic_transducer",
+      "quote": "piezoelectric crystals are able to change their sizes and shapes in response to voltage being applied",
+      "why": "modern transducers are piezoelectric ceramics, not quartz specifically"
+    },
+    {
+      "q": 113,
+      "was": "'Persistence of hearing is 0.1 second' (no page states it)",
+      "now": "'Fusion lasts up to about 40 ms for complex sounds'",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "fusion occurred when the lag between the two sounds was in the range 1 to 5 ms for clicks, and up to 40 ms for more complex sounds",
+      "why": "the 0.1 s figure is textbook-only; moved to the precedence-effect page"
+    },
+    {
+      "q": 114,
+      "was": "'Minimum time gap to hear an echo is 0.1 second'",
+      "now": "'An echo is heard when the lag is longer than the fusion window'",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "when the lag was longer, the second sound was heard as an echo",
+      "why": "same unsourced 0.1 s figure"
+    },
+    {
+      "q": 128,
+      "was": "'The ear retains a sensation for 0.1 second'",
+      "now": "'Two sounds within a few ms are fused into one'",
+      "source": "https://en.wikipedia.org/wiki/Precedence_effect",
+      "quote": "they will be heard as a single fused sound",
+      "why": "same unsourced 0.1 s figure"
     }
   ],
   "bulk_corrections": [
