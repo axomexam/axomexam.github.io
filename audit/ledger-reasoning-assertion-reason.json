@@ -1,0 +1,40 @@
+{
+  "batch": 528,
+  "file": "data/content/reasoning/assertion-reason.json",
+  "date": "2026-12-19",
+  "mode": "deep assertion-reason scan, 50 questions; every A/R pair truth-tested; five-option schema preserved",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 50,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 3,
+    "gate_failures_fixed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 50,
+    "total_corrections": 3,
+    "explanation_rewrites": 3,
+    "already_correct": 47,
+    "removed": 0,
+    "rebalanced": "not applicable: five semantic codes in fixed order; no correct index field",
+    "blind_reaudit": "50/50 truth-value verification; option shuffle not applicable because the codes have a fixed semantic order",
+    "deep_check": "custom five-option schema; deep_check.py raises KeyError: 'correct'; the independent truth-value scan is the deep check",
+    "verified_rows": 50,
+    "gate": "PASS 50/0 with audit_file.py --allow-5 (5-option assertion_reason schema); the default 4-option gate is not applicable and would flag STRUCT.options_5",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "not applicable",
+    "positions_after": "not applicable",
+    "removal": "50->50, 250->250",
+    "parity": "250/250 AS options present; 50/50 explanations bilingual",
+    "format_canonicalized": true,
+    "schema_exception": "legacy five-code assertion-reason; options preserved under R54; audit_file.py --allow-5 is scoped to type assertion_reason"
+  },
+  "fixes": [
+    {"q": 8, "field": "assertion", "was": "Rang Ghar is known as the Colosseum of the East", "now": "Rang Ghar is a historic amphitheatre in Assam", "why": "unsourced epithet; Wikipedia supports the amphitheatre and royal sports-pavilion, not the epithet"},
+    {"q": 30, "field": "assertion + explanation", "was": "Delhi is the capital of India", "now": "New Delhi is the capital of India; Delhi is the union territory", "why": "precision"},
+    {"q": 37, "field": "assertion + explanation", "was": "Coal is found in the Dilli-Jeypore coalfield area of Assam", "now": "The first coal mine in Assam was started near Ledo", "why": "the Dilli-Jeypore coalfield has no Wikipedia article; Ledo is sourced"}
+  ]
+}
