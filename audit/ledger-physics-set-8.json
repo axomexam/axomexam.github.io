@@ -1,0 +1,96 @@
+{
+ "batch": 481,
+ "file": "data/mock-test/science/physics/set-8.json",
+ "subject": "Science (Physics, Set 8, work, energy and heat)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "over_claim": 0,
+  "precision": 0,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 29,
+  "explanation_rewrites": 25,
+  "language_fixes": 3,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and the crosscheck is clean. Q18's Assamese stem printed the answer ('তাপ-প্ৰসাৰণ সহগ'), so it now asks 'কাৰণ দুয়োটা ধাতুৰ কি বেলেগ?'. Three language fixes: Q6's ½mv², Q17's broken 'ফahrenheit' (now ফাৰেনহাইট) and Q19's CGS. All 25 explanations rewritten."
+ },
+ "defects": [
+  {"q": 18, "type": "structural", "detail": "the Assamese stem printed the keyed answer"},
+  {"q": 6, "type": "language", "detail": "½mv² was bare Latin"},
+  {"q": 17, "type": "language", "detail": "a broken half-transliteration 'ফahrenheit'"},
+  {"q": 19, "type": "language", "detail": "CGS was bare Latin"},
+  {"q": "0-24", "type": "tautology", "detail": "24 of 25 explanations failed; all 25 were rewritten"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [{"q": 18, "was": "দুটা ধাতুৰ তাপ-প্ৰসাৰণ সহগ বেলেগ হোৱাৰ বাবে দ্বিধাতুক পটি গৰম কৰিলে বেঁকা হয়, কাৰণ?", "now": "দ্বিধাতুক পটি গৰম কৰিলে বেঁকা হয়, কাৰণ দুয়োটা ধাতুৰ কি বেলেগ?"}],
+  "option_rewrites": [],
+  "precision_rewrites": [],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 3,
+  "wrong_glosses": [],
+  "note": "4 Assamese fields carry a formula or unit with its reading. Digits are ASCII."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C7 D5, longest run 2",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.83), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 481,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(481), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "work": "the Work (physics) page defines work via force through displacement",
+  "zero_work": "the Work page says a perpendicular force does zero work",
+  "kinetic": "the Kinetic energy page says energy due to motion",
+  "potential": "the Potential energy page says energy due to position",
+  "spring": "the Potential energy page says stretching a spring stores potential energy",
+  "conservation": "the Conservation of energy page says potential is converted to kinetic",
+  "ke_formula": "the Kinetic energy page gives ½mv²",
+  "heat_flow": "the Heat page says from hotter to colder bodies",
+  "temperature": "the Temperature page reflects the average kinetic energy",
+  "specific_heat": "the Specific heat capacity page defines it per unit mass per degree",
+  "conduction": "the Thermal conduction page attributes it to vibrations of particles",
+  "convection": "the Convection page says movement of a fluid",
+  "radiation": "the Thermal radiation page says it does not require a medium",
+  "sun": "the Sun page says it radiates energy",
+  "melting": "the Melting page says solid to liquid",
+  "latent": "the Latent heat page gives latent heat of fusion (solid to liquid)",
+  "breeze": "the Sea breeze page says driven by convection",
+  "fahrenheit": "the Fahrenheit page gives −40 °F ≘ −40 °C",
+  "expansion": "the Thermal expansion page says the bimetallic strip bends due to differing expansion",
+  "calorie": "the Calorie page calls it a unit of energy",
+  "ice": "the Water page says the surface ice insulates the water below",
+  "calorific": "the Heat of combustion page defines the calorific value",
+  "calorimeter": "the Calorimeter page is an instrument for measuring heat",
+  "equilibrium": "the Thermal equilibrium page says no net flow of thermal energy",
+  "boiling": "the Boiling point page gives the normal boiling point at atmospheric pressure",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases"
+ }
+}
