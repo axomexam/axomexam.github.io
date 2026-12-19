@@ -589,7 +589,8 @@ in English and Assamese) before the batch is reported as finished.
 
 ## Strict analysis — 216 questions
 
-Every question and every option was read. The keys are correct except Q124.
+Every question and every option was read. The first pass found Q124; the re-scan found five more defects
+(Q26, Q116, Q118, Q156, Q171).
 
 ### Factual — 1
 
@@ -620,3 +621,24 @@ idiom's key words). Rule quotes are **217/217 OK**. Blind re-audit **25/25** (se
 
 **Final:** gate PASS 216/0, crosscheck A0 C0 E0 F0, positions A54 B54 C54 D54 (longest run 1), no removal
 216->216 (864 options), coverage PASS.
+
+
+## Re-scan — 5 more defects
+
+The owner asked why only 1 wrong answer was reported for 216 questions. A second pass checked every idiom
+form and every keyed meaning.
+
+| Q | Defect | Fix | Source and quote |
+|---|---|---|---|
+| 26 | stem wrote **"Green horn"** as two words | **"Greenhorn"** | standard spelling |
+| 116 | stem said **"Jack of all trades"** but keyed the meaning of the full proverb ("master of none") | **"Jack of all trades, master of none"** | Jack of all trades: "jack of all trades, master of none" is a figure of speech used in reference to a person who has dabbled in many skills, rather than gaining expertise by focusing on only one." |
+| 118 | stem said **"Make a mountain of a molehill"** | **"Make a mountain out of a molehill"** | Make a mountain out of a molehill: "making a mountain out of a molehill is an idiom referring to over-reactive, histrionic behaviour where a person makes too much of a minor issue." |
+| 156 | stem said **"Play the second fiddle"** | **"Play second fiddle"** | standard form has no "the" |
+| 171 | keyed option said **"the most important person or thing, or everything considered"**; "most important" is **be-all and end-all**, not "all in all" | **"To Consider everything; on the whole"** | "all in all" means "considering everything" |
+
+Q124 ("Out of question" → "Out of the question") was the first pass. After both passes: **3 wrong keys**
+(Q116, Q124, Q171), **3 nonstandard idiom forms** (Q26, Q118, Q156), **2 explanations** (Q162, Q202),
+**864 options translated**.
+
+**After the re-scan:** gate PASS 216/0, crosscheck A0 C0 E0 F0, positions A54 B54 C54 D54 (run 1), no removal
+216->216, coverage PASS, quotes **222/222**, deep check **28 OK / 188 ANSWER**, blind **25/25**.

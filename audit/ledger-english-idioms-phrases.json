@@ -5,21 +5,22 @@
   "mode": "deep check, full-file scan, 216 questions",
   "summary": {
     "scanned": 216,
-    "wrong_key": 1,
+    "wrong_key": 3,
     "unsourced_claim": 0,
     "wrong_figure": 0,
-    "structural": 216,
+    "structural": 219,
     "duplicate_fact": 0,
     "over_claim": 0,
-    "defects_total": 219,
-    "factual_wrong": 1,
-    "structural_fixes": 216,
+    "defects_total": 224,
+    "factual_wrong": 3,
+    "structural_fixes": 219,
     "options_translated": 864,
-    "total_corrections": 219,
-    "explanation_rewrites": 2,
+    "total_corrections": 224,
+    "explanation_rewrites": 8,
     "rebalanced": 1,
-    "blind_reaudit": "25/25 sample (seed 497)",
-    "deep_check": "28 OK / 188 ANSWER (generic idiom definition where the table has no entry); rule quotes 217/217 OK",
+    "blind_reaudit": "25/25 sample (seed 497), plus the re-scan of all 216 keys",
+    "deep_check": "28 OK / 188 ANSWER (generic idiom definition where the table has no entry); rule quotes 222/222 OK",
     "verified_rows": 216
-  }
+  },
+  "note": "Idioms and phrases, 216 questions. Re-scan fixed five more: Q26 'Greenhorn', Q116 full proverb 'Jack of all trades, master of none', Q118 'mountain out of a molehill', Q156 'play second fiddle', and Q171's over-broad 'all in all' option. With Q124, 3 keys were wrong and 3 idiom forms were nonstandard; all 864 options were translated."
 }
