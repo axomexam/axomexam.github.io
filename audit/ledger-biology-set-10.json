@@ -1,0 +1,87 @@
+{
+ "batch": 463,
+ "file": "data/mock-test/science/biology/set-10.json",
+ "subject": "Science (Biology, Set 10, ecology, environment and Assam state symbols)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 2,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 1,
+  "precision": 3,
+  "duplicate_fact": 0,
+  "defects_total": 32,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 32,
+  "explanation_rewrites": 25,
+  "language_fixes": 1,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong key and no structural defect. Six content fixes: Q1 functional role to ecological role, Q10 greenhouse effect to global warming, Q11 infrared gloss, Q18 option to the page's Kopou phool and bihu orchid, Q21 only ape to native to northeast India, Q23 largest mammal to largest animal, Q24 ship of the desert to desert transport. All 25 explanations failed and were rewritten; many Assamese ones needed extra passes to reach 100 characters."
+ },
+ "defects": [
+  {"q": 1, "type": "precision", "detail": "the page uses ecological role, not functional role"},
+  {"q": 10, "type": "over_claim", "detail": "the page says water vapour causes about half of the greenhouse effect, so CO2 is not the main cause of the whole effect; it causes about three-quarters of global warming"},
+  {"q": 11, "type": "language", "detail": "Assamese gloss for Infrared rays was অৱৰক্ত (bloodless); corrected to অৱলোহিত"},
+  {"q": 18, "type": "precision", "detail": "the extracted page text says Kopou phool and bihu orchid, not foxtail orchid, so the option now uses the page's terms"},
+  {"q": 21, "type": "unsourced_claim", "detail": "the page does not say only ape found in India; it says native to northeast India and protected in Assam"},
+  {"q": 23, "type": "precision", "detail": "the page says largest animal known to have ever existed, not largest mammal"},
+  {"q": 24, "type": "unsourced_claim", "detail": "the epithet ship of the desert is not on the page; the page says camels are a vital means of transport in deserts"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [1, 10, 21, 23, 24],
+  "option_rewrites": [11, 18],
+  "language_option_rewrites": [11],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 1,
+  "wrong_glosses": ["Infrared rays was অৱৰক্ত ৰশ্মি, now অৱলোহিত ৰশ্মি"],
+  "note": "no bare Latin in any Assamese field; no two options in one question share a gloss"
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A8 B5 C6 D6, longest run 2",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.85), every AS explanation >= 100 chars, digits ASCII, no bare Latin in Assamese fields",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 463,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(463), key hidden, answers recorded as option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "functional_vs_ecological": "the Ecological niche page uses an ecological role, not functional role",
+  "greenhouse_vs_warming": "the Greenhouse gas page says water vapour causes about half of the greenhouse effect, but carbon dioxide emissions cause about three-quarters of global warming",
+  "infrared_gloss": "Infrared rays was অৱৰক্ত ৰশ্মি (bloodless); corrected to অৱলোহিত ৰশ্মি",
+  "kopou_terms": "the Rhynchostylis retusa page says Kopou phool and bihu orchid; foxtail orchid is not in the extracted text, so the option uses the page's terms",
+  "state_tree_source": "the Dipterocarpus retusus page no longer carries the state-tree sentence; the Assam infobox says tree hollong",
+  "only_ape": "the Hoolock gibbon page says native to northeast India and protected in Assam, not only ape found in India",
+  "largest_animal": "the Blue whale page says largest animal known to have ever existed, not largest mammal",
+  "ship_of_desert": "the Camel page says camels are a vital means of transport in deserts, not ship of the desert",
+  "primary_consumer": "Primary consumer redirects to Herbivore, which defines a herbivore and shows a deer browsing",
+  "biotic_component": "the Ecosystem short description says community of living organisms together with the nonliving components",
+  "producers": "the Autotroph page says autotrophs are the producers in a food chain",
+  "food_chain": "the Food chain lead says a food chain is a linear network of links in a food web",
+  "ultraviolet": "the Ozone layer page says ultraviolet radiation, not ultraviolet rays",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

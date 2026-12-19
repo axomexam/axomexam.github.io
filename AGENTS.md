@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 461 ledgers (batch numbers 1 to 462, **383 was never used**) |
+| Audited with a ledger | 462 ledgers (batch numbers 1 to 463, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 21 files, 525 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-9 done, 1 left), then chemistry (10), physics (10) |
-| Questions scanned | 16,191 |
+| Left | 20 files, 500 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. Next `science/chemistry` (10), then `science/physics` (10) |
+| Questions scanned | 16,216 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,965 |
+| Explanations improved | 13,990 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-10.json` (batch 463) |
+| Next file, alphabetically | `data/mock-test/science/chemistry/set-1.json` (batch 464) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,33 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 463, the greenhouse effect has two main gases
+
+`science/biology/set-10.json`, deep mode: **0 wrong keys**, **0 structural defects**, 2 unsourced claims,
+1 over-claim, 3 precision wordings, 1 Assamese gloss fix, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Water vapour causes about half of the greenhouse effect.** The Greenhouse gas page says this
+  plainly, so "which gas is mainly responsible for the greenhouse effect" over-claims CO2. The same
+  page says CO2 emissions cause about three-quarters of global warming, so Q10 now asks global
+  warming.
+- **"Functional role" was not the page word.** Ecological niche now uses "ecological role" (Grinnell).
+  Q1 now asks the ecological role.
+- **"Only ape found in India" was not on the page.** Hoolock gibbon says native to northeast India
+  and protected in Assam. Q21 now asks that.
+- **"Largest mammal" was weaker than the page.** Blue whale says "largest animal known to have ever
+  existed", so Q23 now asks that.
+- **"Ship of the desert" was not on the page.** Camel says it is a vital means of transport in
+  deserts. Q24 now asks that.
+- **Assamese infrared was wrong.** Infrared rays was "অৱৰক্ত ৰশ্মি" (bloodless); corrected to
+  "অৱলোহিত ৰশ্মি".
+- **The extracted page did not carry "foxtail orchid".** Rhynchostylis retusa names Kopou phool and
+  bihu orchid, so Q18's option now uses those terms. The tree page no longer carries the state-tree
+  sentence, so Q19 uses the Assam infobox ("tree hollong").
+- **Primary consumer redirects to Herbivore.** Q9 uses the Herbivore definition and its deer image.
+  Q2 uses the Ecosystem short description, Q4 the Autotroph page, and Q7 the Food chain lead.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 100-123 and
+  AS 101-116, with AS >= 0.85 x EN.
 
 ### Batch 462, the Assamese said flowers where the answer was fruits
 
