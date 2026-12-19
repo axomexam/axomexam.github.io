@@ -7140,13 +7140,13 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 486 ledgers (batch numbers 1 to 487, **383 was never used**) |
+| Audited with a ledger | 487 ledgers (batch numbers 1 to 488, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **190 files, 18,947 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 13 (1,362), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 17,284 |
-| Wrong answers fixed | 736, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,658 (batch 487: active-passive-voice Q23 had two true active forms, "Assam grows rice" and "People grow rice in Assam", so the distractors became past/continuous; Q30's "He is known by me" was also grammatical, so it became "He is knew by me"; Q44's stem ended with the meta note "(question)". All 252 English options also needed Assamese glosses, because an option whose `as` equals its `en` is flagged as untranslated) |
-| Explanations improved | 14,995 |
+| Left | **189 files, 18,875 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 12 (1,290), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,356 |
+| Wrong answers fixed | 752, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,675 (batch 488: articles-and-determiners had 16 determiner questions where a second option was also grammatical — "a tea"/"any tea" (Q16), "much money" in negatives (Q17, Q33), "some/many vegetables" in questions (Q18), "few friends" (Q24), "each of the two" (Q26), "either of the two" (Q27), "the heir" (Q53), "many of these dresses" (Q57), "much milk" (Q58, Q62), "the fifty people" (Q63), "few days" (Q64), "the other one" (Q68), "any of the students" (Q70); "plenty of" had no page carrying the phrase, so the key became "enough"; and five questions stored `options` as a dict of parallel lists instead of a list of objects, which `deep_check` and the site cannot read, so all five were normalised) |
+| Explanations improved | 15,010 |
 
 ### Full-file scan rule (owner, 19 December 2026)
 
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/english/grammar/articles-and-determiners.json` (batch 488), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/english/grammar/direct-indirect-speech.json` (batch 489), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7488,6 +7488,30 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 488, 72 questions: a determiner question needs a context that rules out the second option
+
+`data/content/english/grammar/articles-and-determiners.json`, 72 questions, two chunks (50 + 22), strict:
+**16 second-true-option defects**, **1 unsourced answer**, **1 schema fix**, **288 options translated**,
+blind **72/72**. Gate PASS 72/0, crosscheck A0 C0 E0 F0, positions A18 B18 C18 D18, no removal 72->72,
+coverage PASS, rule quotes **88/88**, deep check **70 OK / 2 sentence-level**.
+
+- **A determiner blank often has a second grammatical filler.** Sixteen of 72 questions had one:
+  "much money" in a negative (Q17, Q33), "much milk" in a question (Q58) and in a request (Q62), "many of
+  these dresses" in a negative (Q57), "some/many vegetables" in a question (Q18), "each of the two books"
+  (Q26), "either of the two brothers" (Q27), "the heir to the throne" (Q53), "the fifty people" (Q63),
+  "few days" (Q64), "the other one" (Q68), "any of the students" (Q70), "few friends" (Q24), "a tea"/"any
+  tea" (Q16). The fix is either a narrower option set or a context in the stem ("but not both", "both of
+  them tell lies", "so she is never alone", "though he has two elder brothers").
+- **"The" is a real rival in article questions.** "He is the heir to the throne" is as correct as "an
+  heir"; only a context that makes the person one of several forces "an".
+- **"Plenty of" has no Wikipedia page carrying the phrase.** The key became "enough", which the English
+  articles page uses ("not enough to lend you any").
+- **Mixed option schema.** Q15-Q71 stored `options` as `{en: [...], as: [...]}` while Q0-Q14 stored a list
+  of `{en, as}` objects. `audit_file.py` reads both, but `deep_check.py` and the site read the list shape;
+  all five dict-shaped questions were normalised. Check the shape before blaming the checker for a crash.
+- **`deep_check` is 70 OK / 2 sentence-level ANSWER** (Q14, Q29), because those keys are generated
+  sentences; the rule quotes are 88/88 and the full-file grammar read is 72/72.
 
 ### Batch 487, 63 questions: an English grammar option keeps its English and gets an Assamese gloss
 
