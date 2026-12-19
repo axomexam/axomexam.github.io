@@ -222,6 +222,9 @@ def audit_question(q, allow_five=False):
         for i, o in enumerate(opts_as):
             if letter_series or not o or ASSAMESE.search(o) or o != opts_en[i]:
                 continue
+            # A single Latin letter is an option label, not untranslated prose.
+            if re.fullmatch(r'[A-Z]', o):
+                continue
             # An option that carries no words - "1228", "(iv), (ii)", "A" - is
             # language neutral, not an untranslated string.
             letters = re.sub(r'[^A-Za-z\u0980-\u09FF]', '', o)

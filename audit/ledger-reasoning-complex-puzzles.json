@@ -1,0 +1,53 @@
+{
+  "batch": 535,
+  "file": "data/content/reasoning/complex-puzzles.json",
+  "date": "2026-12-19",
+  "mode": "deep floor/box/scheduling puzzle scan, 43 questions; every arrangement re-derived from the clues",
+  "summary": {
+    "scanned": 43,
+    "wrong_key": 7,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 41,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 13,
+    "gate_failures_fixed": 25,
+    "factual_wrong": 7,
+    "structural_fixes": 41,
+    "total_corrections": 41,
+    "explanation_rewrites": 40,
+    "already_correct": 2,
+    "removed": 0,
+    "rebalanced": "A26 B8 C4 D5 -> A11 B11 C11 D10",
+    "blind_reaudit": "43/43 arrangements re-derived; 7 keys changed",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the independent puzzle scan is the deep check",
+    "verified_rows": 43,
+    "gate": "PASS 43/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A26 B8 C4 D5",
+    "positions_after": "A11 B11 C11 D10",
+    "removal": "43->43, 172->172",
+    "parity": "172/172 AS options present; 43/43 explanations bilingual",
+    "format_canonicalized": true,
+    "gate_exception": "single Latin letters are option labels, not untranslated prose"
+  },
+  "wrong_keys": [
+    {"q": 13, "was": "A (B and C)", "now": "D (Cannot be determined)", "why": "A bottom and C immediately above A put C 2nd; E immediately below A was impossible. With E above C, the middle pair is not fixed."},
+    {"q": 14, "was": "D (Cannot be determined)", "now": "A (S)", "why": "P5 Q4 T1; R above S forces R3 S2, so S is immediately above T."},
+    {"q": 16, "was": "A (2nd)", "now": "D (1st)", "why": "A2 from top, B4, C5 from top = 1st from bottom."},
+    {"q": 25, "was": "C (Friday)", "now": "B (Thursday)", "why": "Maths Monday, Science Wednesday, English Thursday."},
+    {"q": 31, "was": "B (3)", "now": "A (2)", "why": "Z Saturday, Y Thursday; Tuesday and Wednesday are between Monday and Thursday."},
+    {"q": 36, "was": "A (3)", "now": "C (4)", "why": "R5, S2, T3; four floors (4-7) are above T."},
+    {"q": 37, "was": "A (3rd)", "now": "B (2nd)", "why": "B3 from top, A5 from top = 2nd from bottom."}
+  ],
+  "stem_repairs": [
+    {"q": 13, "was": "E immediately below A while A is at the bottom", "now": "E immediately above C"},
+    {"q": 17, "was": "R exactly in the middle of eight boxes", "now": "R 4th from the top"},
+    {"q": 18, "was": "which two boxes are adjacent (three valid pairs)", "now": "which two boxes are adjacent at the bottom"},
+    {"q": 27, "was": "meta-stem about an impossible two-days-before", "now": "clean stem, Sita immediately after Ravi"},
+    {"q": 32, "was": "3rd day after A, explained as Thursday", "now": "two days after A"},
+    {"q": 33, "was": "S immediately before P on day 1 (impossible)", "now": "P on day 2, so S day 1, Q day 4, R day 5"},
+    {"q": 43, "was": "D immediately before A on Monday (impossible)", "now": "A on Wednesday, D Tuesday, B Friday"}
+  ]
+}

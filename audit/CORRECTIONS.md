@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 533 | 304 | 20445 | 906 | 5600 | 15853 | 1045 |
+| 534 | 305 | 20488 | 913 | 5641 | 15893 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -544,6 +544,7 @@ every change, question by question with the old text and the new text, is in
 | 532 | `clock-calendar.json` | 28 | 0 | 25 | 28 | 0 |
 | 533 | `coding-decoding.json` | 37 | 0 | 30 | 37 | 0 |
 | 534 | `completion-of-incomplete-pattern.json` | 25 | 0 | 16 | 16 | 0 |
+| 535 | `complex-puzzles.json` | 43 | 7 | 41 | 40 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1724,6 +1725,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 527 — `analogy.json`**
+
+_no note recorded_
+
+**Batch 535 — `complex-puzzles.json`**
 
 _no note recorded_
 
