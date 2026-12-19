@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 454 ledgers (batch numbers 1 to 455, **383 was never used**) |
+| Audited with a ledger | 455 ledgers (batch numbers 1 to 456, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 28 files, 700 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-2 done, 8 left), then chemistry (10), physics (10) |
-| Questions scanned | 16,016 |
+| Left | 27 files, 675 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-3 done, 7 left), then chemistry (10), physics (10) |
+| Questions scanned | 16,041 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,790 |
+| Explanations improved | 13,815 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-3.json` (batch 456) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-4.json` (batch 457) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,29 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 456, the source's own spelling settles two fixes
+
+`science/biology/set-3.json`, deep mode: **0 wrong keys**, **0 structural defects**, 4 language fixes,
+**0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Not every new file is all-A.** This one already sat at A7 B6 C6 D6 with a longest run of 2, so the
+  position check passed before and after; the rebalance was not run.
+- **The Assamese spelling is on the article title.** `ভঁইকুৰ` was wrong; as.wikipedia titles the page
+  `ভেঁকুৰ`, and its sentence "বিজ্ঞানৰ যি শাখাত ভেঁকুৰ সম্বন্ধে চৰ্চা আৰু গৱেষণা কৰা হয় তাক মাইক'ল'জি
+  (mycology) বোলে।" fixes both the spelling and the subject.
+- **British and American spellings split a key from its page.** The Transpiration article writes
+  `vapor`, so `deep_check` read `vapour` as missing. Q8 is now sourced to the Stoma sentence
+  "Water vapour diffuses through the stomata into the atmosphere as part of a process called
+  transpiration." The key text did not change.
+- **An IPA template splits a sentence.** "A gill (/ɡɪl/) is a specialized respiratory organ" cannot be
+  quoted whole, because `plain()` leaves the IPA in the middle. Gill and Pepsin use the fragment after
+  the IPA; Rafflesia uses the Guinness sentence, "the largest singular flower currently known to exist".
+- **`Gall bladder` vs `Gallbladder`.** `deep_check` tests each word, so the two-word form failed on
+  `bladder`; the article title and lead use one word, and the option now does too.
+- **Ptyalin is /ˈtaɪəlɪn/**, so `টায়েলিন` is closer than `টিয়েলিন`. The legume wording also moved from
+  `শস্য গছ` (crop plant) to `মাহজাতীয় উদ্ভিদ`, the word the Assamese অপৰাজিতা page uses.
+- **25 of 25 explanations failed**, the shortest at 24 characters; all were rewritten.
 
 ### Batch 455, "master gland" is not on Wikipedia
 
