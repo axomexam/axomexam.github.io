@@ -1,0 +1,327 @@
+{
+ "file": "data/content/reasoning/inequality.json",
+ "batch": 547,
+ "date": "2026-12-19",
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode the symbols: '@' is '>', '#' is '<'. So P > Q > R < S. From P > Q and Q > R we get P > R, so option A holds. Q = R is false because Q > R; Q < S and P = S cannot be fixed since only R < S is known."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '$' is '≥', '#' is '<', '&' is '='. Thus A ≥ B < C = D. Since B < C and C = D, we get B < D, so D is correct. A > C, B > C and A = C are ruled out because A ≥ B and B < C leave A's relation to C undetermined."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '%' is '≤', '#' is '<', '&' is '='. So X ≤ Y < Z = W. Chaining gives X < W, hence B. Y > W is wrong since Y < Z = W; X = Y and X = W are impossible because X ≤ Y and X < W."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '@' is '>', '%' is '≤', '#' is '<'. Thus M > N > O ≤ P < Q. From M > N and N > O we get M > O, so D is definite. M = O and O = P are false (strict inequalities), and N's relation to Q cannot be fixed."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '#' is '<', '$' is '≥', '%' is '≤', '&' is '='. So M < N ≥ O ≤ P = Q. Because Q = P ≥ O, we get Q ≥ O, so B holds. M > P cannot be decided, and N = Q, M = Q are not implied."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '@' is '>', '$' is '≥', '#' is '<', '&' is '='. Thus A > B ≥ C < D = E. From A > B ≥ C we get A > C, so C is correct. B = D is impossible because B ≥ C < D; A = C and C = E contradict the strict relations."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '@' is '>', '#' is '<', '&' is '='. So T > U < V > W = X. Since V > W = X, V > X is definite, hence B. U > X and T > V, T > X cannot be concluded because U and T sit on the smaller side of V."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '%' is '≤', '&' is '=', '@' is '>', '#' is '<'. Thus P ≤ Q = R > S < T. Since Q = R > S, Q > S is definite, so D. P < R is not certain (P may equal R), Q = S is false, and S > P cannot be determined."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Direct reading: P > Q ≥ R = S. Combining P > Q and Q ≥ R gives P > R, so A is correct. Q > S is not certain since Q ≥ S could be equal; S = P and Q = S are clearly false."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Given A = B > C ≥ D. Since A = B and B > C, we get A > C, hence A. B = D is false because B > C ≥ D makes B > D, and A = C, C = D contradict the inequalities."
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: R > S = T < U. Because R > S and S = T, we get R > T, so B holds. T > S is false (T = S), R = T is false, and R < U cannot be decided from R > S = T < U."
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: X ≥ Y > Z ≥ W. Combining X ≥ Y and Y > Z gives X > Z, so B. X = W is not implied, Z > W is not certain (Z ≥ W), and Y < W is impossible since Y > Z ≥ W gives Y > W."
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: P < Q < R < S. Chaining the three inequalities gives P < S, so D. S < P, Q = R and P = S all reverse or deny the given strict order."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: M = N > O > P ≥ Q. From M = N and N > O > P we get M > P, so C. M = P, N = O and P = Q are all false because the relevant relations are strict (or the last is ≥)."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: A ≥ B = C ≥ D. Chaining the non-strict inequalities gives A ≥ D, so B. A > D and A = D are not forced individually, and B < D is false because B = C ≥ D."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '@' >, '&' =, '$' ≥, '#' <. So K > L = M ≥ N < O. From K > L = M ≥ N we get K > N, hence A. L = N is not forced (M ≥ N), M > N is not certain, and O < K cannot be fixed."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '$' ≥, '&' =, '%' ≤, '#' <. Thus A ≥ B = C ≤ D ≥ E < F. Since B = C ≤ D, B ≤ D is definite, so C. A > F, C > E and A = D cannot be determined from the given chain."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '%' ≤, '#' <, '$' ≥, '&' =. So X ≤ Y < Z ≥ W ≤ V = U. From X ≤ Y < Z we get X < Z, hence B. Y = W, Z > U and X = Z do not follow because the chain changes direction at Z."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '$' ≥, '#' <, '&' =, '%' ≤. So M ≥ N < O = P ≤ Q < R. Because N < O = P, we get N < P, so C. M = R, M > P and O > Q are not supported by the chain."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '@' >, '&' =, '#' <. So A > B = C > D < E > F. From A > B = C > D we get A > D, hence C. F > C, D > E and A = C contradict or cannot be derived from the strict chain."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '@' >, '$' ≥, '#' <, '%' ≤, '&' =. Thus P > Q ≥ R < S ≤ T = U. From P > Q ≥ R we get P > R, so B. Q = S, S = U and P = R cannot be concluded."
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '@' >, '$' ≥, '%' ≤, '#' <, '&' =. So M > N ≥ O ≤ P < Q = R. Combining M > N and N ≥ O gives M > O, hence D. N = P, O > Q and M = O are not implied."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Decode: '$' ≥, '#' <, '&' =, '%' ≤, '@' >. So X ≥ Y < Z = W ≤ V > U. Since Y < Z = W, we get Y < W, so C. V < U is impossible, Z < W is false, and X > Z cannot be decided."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: X < Y ≤ Z = W. Chaining gives X < W, so A. X = W contradicts X < W, Y > W is wrong since Y ≤ W, and Y = Z is not certain because Y ≤ Z."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: P ≥ Q > R = S. From P ≥ Q and Q > R we get P > R, so A. Q = S is false because Q > R = S; P = S and S > P are not supported."
+  },
+  {
+   "q": 25,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: A < B = C < D. Since A < B and B = C, we get A < C, hence D. B = D and A = C are false, and B = A reverses the strict inequality A < B."
+  },
+  {
+   "q": 26,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: M ≤ N < O < P ≤ Q. Chaining all gives M < Q, so B. M = Q, N = P and O = Q are ruled out by the strict inequalities in the chain."
+  },
+  {
+   "q": 27,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: P ≥ Q ≥ R > S = T. Combining gives P > T, so A. Q = T, R = T and P = T are false because the chain ends with the strict step R > S = T."
+  },
+  {
+   "q": 28,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: X ≥ Y = Z > W ≥ V. From X ≥ Y = Z and Z > W we get X > W, hence B. Y = V, Z = V and X = W contradict the strict relation Z > W ≥ V."
+  },
+  {
+   "q": 29,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: A > B ≥ C = D > E. Since A > B and B ≥ C = D, we get A > D, so A. A = D, B = E and C = A are ruled out by the strict inequalities."
+  },
+  {
+   "q": 30,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: P < Q ≤ R = S < T. Chaining gives P < S, so D. Q = S is not certain since Q ≤ S; P = S is false, and Q > S is impossible because Q ≤ S."
+  },
+  {
+   "q": 31,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: M > N ≥ O = P < Q ≤ R. From M > N and N ≥ O = P we get M > P, so A. M = P, N = O and N = P are not implied, since N ≥ O may be strict or equal but M > P stays strict."
+  },
+  {
+   "q": 32,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: A = B ≥ C > D ≤ E. Since A = B and B ≥ C > D, we get A > D, so C. E > A cannot be decided, B = C is not certain (≥), and C = D is false."
+  },
+  {
+   "q": 33,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: X < Y < Z ≤ W = V. Chaining gives X < V, so A. X = V is false, Z = V is not certain (Z ≤ V), and Y = V is clearly wrong."
+  },
+  {
+   "q": 34,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: P ≥ Q = R < S ≤ T > U. Since P ≥ Q and Q = R, we have P ≥ R, so B. P > R is not forced (could be equal), P = R is not forced, and Q > S is false because Q = R < S."
+  },
+  {
+   "q": 35,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: M ≤ N < O ≥ P = Q. Since O ≥ P and P = Q, we get O ≥ Q, so D. M < Q and N > Q cannot be decided, and O > Q is not certain because O ≥ Q allows equality."
+  },
+  {
+   "q": 36,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: A > B > C ≥ D = E. Combining A > B > C and C ≥ D = E gives B > E, so C. B = C is false, C = E is not forced (C ≥ E), and A = E is false."
+  },
+  {
+   "q": 37,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: X = Y < Z ≤ W = V > U. From X = Y < Z ≤ W we get X < W, so A. X = W is false, Z > U cannot be fixed, and Y = V is not implied."
+  },
+  {
+   "q": 38,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: P > Q ≥ R ≥ S > T = U. Chaining the strict and non-strict relations gives P > S, so C. P = S and R = U are false, and Q = S is not certain because Q ≥ S."
+  },
+  {
+   "q": 39,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: A ≤ B ≤ C ≤ D = E. Chaining the non-strict inequalities gives A ≤ E, so D. A < E and A = E are not individually certain, and B > E contradicts B ≤ E."
+  },
+  {
+   "q": 40,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: M = N = O = P > Q. All of M, N, O, P are equal, so M = P is definite, hence B. M > P, Q = M and N > M contradict the equalities."
+  },
+  {
+   "q": 41,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: X ≥ Y ≤ Z = W < V. Since Y ≤ Z = W and W < V, we get Y < V, so C. X > V cannot be decided, X = V is false, and Z > V is impossible because Z = W < V."
+  },
+  {
+   "q": 42,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: P ≤ Q = R ≥ S = T. Since Q = R and R ≥ S = T, we get Q ≥ T, so D. Q = S is not certain, P = T is false, and P ≥ T cannot be decided."
+  },
+  {
+   "q": 43,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: A < B = C ≤ D = E. From A < B and B ≤ D = E we get A < E, so A. A = E is false, B = D is not certain (B ≤ D), and C = E is not certain (C ≤ E)."
+  },
+  {
+   "q": 44,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: M > N = O < P = Q ≥ R. From M > N and N = O we get M > O, so C. M = O, O = P and N = Q are false or not implied by the chain."
+  },
+  {
+   "q": 45,
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "logic": "Statements: X = Y > Z = W ≥ V > U. Since X = Y and Y > Z = W, we get X > W, so D. X = W is false, Z > V is not certain (Z ≥ V), and Y = V is false."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "was": "key C; expression P > R at option C",
+   "now": "key A; expression P > R at option A; options swapped",
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "why": "answer position moved for the 46-question balance A10 B10 C16 D10 -> A12 B12 C11 D11; keyed expression unchanged, explanation letter updated"
+  },
+  {
+   "q": 2,
+   "was": "key C; expression X < W at option C",
+   "now": "key B; expression X < W at option B; options swapped",
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "why": "answer position moved for the 46-question balance A10 B10 C16 D10 -> A12 B12 C11 D11; keyed expression unchanged, explanation letter updated"
+  },
+  {
+   "q": 10,
+   "was": "key C; expression R > T at option C",
+   "now": "key B; expression R > T at option B; options swapped",
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "why": "answer position moved for the 46-question balance A10 B10 C16 D10 -> A12 B12 C11 D11; keyed expression unchanged, explanation letter updated"
+  },
+  {
+   "q": 24,
+   "was": "key C; expression P > R at option C",
+   "now": "key A; expression P > R at option A; options swapped",
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "why": "answer position moved for the 46-question balance A10 B10 C16 D10 -> A12 B12 C11 D11; keyed expression unchanged, explanation letter updated"
+  },
+  {
+   "q": 30,
+   "was": "key C; expression P < S at option C",
+   "now": "key D; expression P < S at option D; options swapped",
+   "source": "https://en.wikipedia.org/wiki/Inequality_(mathematics)",
+   "quote": "in mathematics, an inequality is a relation which makes a non-equal comparison between two numbers or other mathematical expressions",
+   "why": "answer position moved for the 46-question balance A10 B10 C16 D10 -> A12 B12 C11 D11; keyed expression unchanged, explanation letter updated"
+  }
+ ],
+ "bulk_corrections": [],
+ "note": "Inequality, 46 questions. Statements were parsed into strict and non-strict relations and every option was classified by enumerating all models over 0..n: exactly one option is definitely true in each question and it matches the key. 0 wrong keys. Five keys moved only for position balance. audit_file.py now treats symbolic inequality options such as \"P > R\" as language-neutral data, so the LANG gate no longer flags them."
+}

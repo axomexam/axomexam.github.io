@@ -175,6 +175,10 @@ def audit_question(q, allow_five=False):
     # Letter-series odd-one-out options (A, KLM, AA) are data, not untranslated text.
     letter_series = (q.get('type') in ('letter', 'letter_shift', 'reverse', 'word_code', 'jumbled', 'reverse_position')
                      and bool(opts_en) and all(re.fullmatch(r'[A-Z]+', x) for x in opts_en))
+    # Inequality options are symbolic expressions such as "P > R" or "Q = S";
+    # the symbols are the same in both languages and need no translation.
+    inequality = (q.get('type') in ('inequality_coded', 'inequality_direct')
+                  and bool(opts_en) and all(re.fullmatch(r'[A-Z]\s*[<>=≥≤]\s*[A-Z]', x) for x in opts_en))
     # Figure-based options carry SVG only; they have no EN/AS text to compare.
     figure_options = (is_mcq and isinstance(q.get('options'), list)
                       and all(isinstance(o, dict) and o.get('fig') for o in q['options']))
@@ -230,7 +234,7 @@ def audit_question(q, allow_five=False):
             if ans_as and idx < len(opts_as) and opts_as[idx] and norm(opts_as[idx]) != norm(ans_as):
                 issues.append('STRUCT.answer_as_ne_option')
         for i, o in enumerate(opts_as):
-            if letter_series or not o or ASSAMESE.search(o) or o != opts_en[i]:
+            if letter_series or inequality or not o or ASSAMESE.search(o) or o != opts_en[i]:
                 continue
             # A single Latin letter is an option label, not untranslated prose.
             if re.fullmatch(r'[A-Z]', o):

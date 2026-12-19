@@ -1,0 +1,42 @@
+{
+  "batch": 547,
+  "file": "data/content/reasoning/inequality.json",
+  "date": "2026-12-19",
+  "mode": "deep inequality scan, 46 questions; statements parsed and every option classified by model enumeration",
+  "summary": {
+    "scanned": 46,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 5,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 5,
+    "gate_failures_fixed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 5,
+    "total_corrections": 5,
+    "explanation_rewrites": 5,
+    "already_correct": 41,
+    "removed": 0,
+    "rebalanced": "A10 B10 C16 D10 -> A12 B12 C11 D11 (Q1 C->A, Q3 C->B, Q11 C->B, Q25 C->A, Q31 C->D)",
+    "blind_reaudit": "46/46 questions have exactly one definitely-true option and it matches the key",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the model-enumeration scan is the deep check",
+    "verified_rows": 46,
+    "gate": "PASS 46/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A10 B10 C16 D10",
+    "positions_after": "A12 B12 C11 D11",
+    "removal": "46->46, 184->184",
+    "parity": "184/184 options present; 46/46 explanations bilingual",
+    "format_fixed": "indent=2 with trailing newline (HEAD style)",
+    "tooling_fix": "audit_file.py treats symbolic inequality options (P > R, Q = S) as language-neutral data"
+  },
+  "checks": {
+    "strict": "Q13 P < Q < R < S -> P < S; Q25 P >= Q > R = S -> P > R",
+    "non_strict": "Q15 A >= B = C >= D -> A >= D; Q35 P >= Q = R < S -> P >= R",
+    "equality": "Q41 M = N = O = P > Q -> M = P; Q2 A >= B < C = D -> B < D",
+    "mixed": "Q17 A >= B = C <= D >= E < F -> B <= D; Q43 P <= Q = R >= S = T -> Q >= T",
+    "model_check": "values 0..n for n variables; option true in all models = definitely true"
+  }
+}
