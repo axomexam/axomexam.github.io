@@ -208,8 +208,8 @@ in English and Assamese) before the batch is reported as finished.
 
 ## Strict analysis — 71 questions
 
-Every question and every option was read. **All 71 keys are correct**: the error part or "No error" matches the
-explanation in each case. No factual correction was needed.
+Every question and every option was read. The first pass found no wrong key; a second, independent scan found
+**two false errors** (Q50 and Q58), corrected below. The other 69 keys stand.
 
 ### Language — 284 options had no Assamese gloss
 
@@ -257,3 +257,23 @@ quotes are **71/71 OK**. Blind re-audit **71/71**.
 
 **Final:** gate PASS 71/0, crosscheck A0 C0 E0 F0, positions A17 B18 C18 D18 (longest run 1), no removal
 71->71 (284 options), coverage PASS.
+
+
+## Re-scan — 2 keys were false errors
+
+The owner asked why the batch reported 0 wrong answers. A second pass judged every option again, without
+trusting the first pass.
+
+| Q | First key | Why it was wrong | New key | Source and quote |
+|---|---|---|---|---|
+| 50 | A — "He talks as if he knows" | "as if he knows" is standard indicative when the situation is presented as possibly true; only the counterfactual needs "knew" | **D — No error** | Latka Gravas: "Vic even talks about Latka as if he knows him personally." |
+| 58 | A — "He died from cancer" | "died from cancer" is standard alongside "died of cancer" | **D — No error** | Steve Maslow: "Maslow died from cancer in a therapy facility in West Hills" |
+
+Both explanations were rewritten to say the sentence is correct, and both `a.en`/`a.as` fields now read
+"No error — the sentence is grammatically correct." / "কোনো ভুল নাই — বাক্যটো শুদ্ধ।".
+
+The first pass had treated the textbook rule ("as if + past subjunctive", "die of a disease") as the only
+acceptable form. Edited Wikipedia prose uses both alternatives, so the keys were over-strict.
+
+**After the re-scan:** gate PASS 71/0, crosscheck A0 C0 E0 F0, positions A17 B18 C18 D18 (run 1), no removal
+71->71, coverage PASS, quotes **73/73**, deep check **14 OK / 57 ANSWER**, blind **71/71**.

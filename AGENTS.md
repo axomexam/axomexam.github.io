@@ -7144,9 +7144,9 @@ items were written during batches 175 to 211 and still apply.
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
 | Left | **181 files, 18,283 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 4 (700), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
 | Questions scanned | 17,948 |
-| Wrong answers fixed | 862, as `python3 audit/progress.py` reports |
+| Wrong answers fixed | 864, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,815 (batch 496: error-spotting had all 71 keys correct but 284 options with no Assamese gloss and 43 keys on A (run 12). Every option got a neutral gloss — `কোনো ভুল নাই` for "No error", otherwise the English fragment plus `— ইংৰাজী অংশ` — and the options were rebalanced to A17 B18 C18 D18. Batch 495: types-of-sentences had 8 defects. Q23/Q29/Q30 had a second simple-sentence option because a compound predicate ("came home and slept", "poor but honest", "was ill and stayed") still has one subject; each was made a full second clause. Q35 printed the subject "The old man" in the stem; Q39/Q40 had no Assamese glosses; Q41 used a dict-of-lists schema and an explanation that repeated the key. Batch 494: punctuation had 24 defects. 15 "Choose the correctly punctuated sentence: 'raw'" stems quoted the full answer (rule A), so they became targeted instructions; Q39 was an exact duplicate of Q2 and was replaced with a day-capitalisation question; Q39/Q40 used a dict-of-lists options schema. 7 questions had a second correctly punctuated option: "Yes!", "Yours faithfully.", "Dr Bora", "The cat's sleeping.", "Well done.", "How strange that he left.", and the Oxford comma in Q38. Batch 493: clauses had 18 defects. 11 identification stems printed the clause they asked for (Q3, Q4, Q5, Q10, Q13, Q16, Q18, Q19, Q21, Q36 and the Q12 definition word), Q11 said 'in the above sentence', and Q39/Q40 used a dict-of-lists options schema. 4 second-true options: whether/that for Q22/Q24, when/where for Q25, declarative/compound for Q38. Batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
-| Explanations improved | 15,040 |
+| Explanations improved | 15,042 |
 
 ### Full-file scan rule (owner, 19 December 2026)
 
@@ -7491,17 +7491,34 @@ the whole range as deleted. Fetch first, then reset, then confirm the diff is em
 
 ### Batch 496, 71 questions: the fragment must stay English
 
-`data/content/english/vocabulary/error-spotting.json`, 71 questions: **all 71 keys correct**; the defects are
+`data/content/english/vocabulary/error-spotting.json`, 71 questions. The first pass found **no wrong key**; the re-scan found **2** (Q50, Q58). The other defects are
 **284 options with no Assamese gloss** and **43 keys on A (run 12)**, fixed by glossing every option and
 rebalancing to A17 B18 C18 D18. Gate PASS 71/0, crosscheck A0 C0 E0 F0, no removal 71->71, coverage PASS,
-quotes **71/71**, deep check **14 OK / 57 ANSWER**, blind **71/71**.
+quotes **73/73**, deep check **14 OK / 57 ANSWER**, blind **71/71**.
 
 - **Do not translate the fragment.** The error is an English grammar error ("has went", "more better"); an
   Assamese translation would remove it. Keep the fragment and add a neutral gloss: `No error` →
   `কোনো ভুল নাই`, other fragments → the English fragment plus `— ইংৰাজী অংশ`. Never add "শুদ্ধ"/"ভুল".
-- **A whole-file key check can come back clean.** This file needed no factual fix, only parity and balance;
-  do not invent a wrong key to make the batch look busy.
+- **A whole-file key check can come back clean — but re-scan it.** The first pass found no wrong key; the
+  second pass found Q50 ("as if he knows") and Q58 ("died from cancer"), both standard English that the
+  textbook rule had marked wrong. Do not invent a wrong key, but do not trust a clean first pass either.
 - **The A-heavy default is worst here:** 43 A and a run of 12. Rebalancing is a real fix, not cosmetic.
+
+### Batch 496 re-scan, 71 questions: two "errors" were standard English
+
+The owner asked why batch 496 reported 0 wrong answers. A second independent pass changed **Q50** and **Q58**
+from A to **D (No error)**:
+
+- Q50 "He talks as if he knows everything": indicative "knows" is standard when the situation is presented as
+  possibly true; only the counterfactual needs "knew". Wikipedia: "Vic even talks about Latka as if he knows
+  him personally."
+- Q58 "He died from cancer": "died from cancer" is standard alongside "died of cancer". Wikipedia: "Maslow
+  died from cancer in a therapy facility in West Hills".
+
+Lesson: a textbook rule can be narrower than real usage. When a keyed "error" is a usage preference
+("as if he knows", "died from cancer", "neither of them are"), check edited prose before keying it wrong.
+The two keys were moved to D and both explanations rewritten. Gate PASS 71/0, positions A17 B18 C18 D18,
+quotes 73/73, blind 71/71.
 
 ### Batch 495, 42 questions: a simple sentence can hide a compound predicate
 
