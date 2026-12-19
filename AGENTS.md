@@ -7140,13 +7140,13 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 491 ledgers (batch numbers 1 to 492, **383 was never used**) |
+| Audited with a ledger | 492 ledgers (batch numbers 1 to 493, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **185 files, 18,478 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 8 (895), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 17,753 |
-| Wrong answers fixed | 848, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,709 (batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
-| Explanations improved | 15,033 |
+| Left | **184 files, 18,437 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 7 (854), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,794 |
+| Wrong answers fixed | 852, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,723 (batch 493: clauses had 18 defects. 11 identification stems printed the clause they asked for (Q3, Q4, Q5, Q10, Q13, Q16, Q18, Q19, Q21, Q36 and the Q12 definition word), Q11 said 'in the above sentence', and Q39/Q40 used a dict-of-lists options schema. 4 second-true options: whether/that for Q22/Q24, when/where for Q25, declarative/compound for Q38. Batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
+| Explanations improved | 15,037 |
 
 ### Full-file scan rule (owner, 19 December 2026)
 
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/english/sentence-structure/clauses.json` (batch 493, 41 questions), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/english/sentence-structure/punctuation.json` (batch 494, 41 questions), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7488,6 +7488,26 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 493, 41 questions: identification stems print the clause
+
+`data/content/english/sentence-structure/clauses.json`, 41 questions: **18 defects** (11 rule-A stems,
+1 meta-stem, 2 schema, 4 second-true options), **164 options glossed**, blind **41/41**. Gate PASS 41/0,
+crosscheck A0 C0 E0 F0, positions A10 B11 C10 D10 (run 1), no removal 41->41, coverage PASS, quotes
+**59/59**, deep check **28 OK / 13 ANSWER**.
+
+- **"Identify the clause" prints the clause.** Q3/Q4/Q5/Q10/Q13/Q16/Q18/Q19/Q21 quoted the sentence and
+  the answer was one of its parts. Ask "Which part can stand alone / shows the purpose / tells when /
+  states the condition / states the result / shows concession?" instead.
+- **A definition can print its answer word.** Q12 said "modifies a verb, an adjective or another
+  adverb" and asked for "adverb"; "another word of the same class" clears it.
+- **"The above sentence" is a meta-stem.** Q11 was rewritten as a standalone question about a clause
+  introduced by "who".
+- **"Whether he will come is doubtful" and "I doubt that he will come" are correct.** Q22/Q24 needed
+  their other option changed. "Tell me when/where you want" is also grammatical, so Q25 got a second
+  clause ("I will buy it"). "I called him but he did not come" is both declarative and compound, so Q38's
+  "Declarative" became "Interrogative".
+- **Dict-of-lists options are a schema defect.** Q39/Q40 were normalized to a list of `{en, as}`.
 
 ### Batch 492, 211 questions: identification stems print the answer
 
