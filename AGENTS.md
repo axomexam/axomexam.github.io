@@ -7140,13 +7140,13 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 487 ledgers (batch numbers 1 to 488, **383 was never used**) |
+| Audited with a ledger | 488 ledgers (batch numbers 1 to 489, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **189 files, 18,875 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 12 (1,290), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 17,356 |
-| Wrong answers fixed | 752, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,675 (batch 488: articles-and-determiners had 16 determiner questions where a second option was also grammatical — "a tea"/"any tea" (Q16), "much money" in negatives (Q17, Q33), "some/many vegetables" in questions (Q18), "few friends" (Q24), "each of the two" (Q26), "either of the two" (Q27), "the heir" (Q53), "many of these dresses" (Q57), "much milk" (Q58, Q62), "the fifty people" (Q63), "few days" (Q64), "the other one" (Q68), "any of the students" (Q70); "plenty of" had no page carrying the phrase, so the key became "enough"; and five questions stored `options` as a dict of parallel lists instead of a list of objects, which `deep_check` and the site cannot read, so all five were normalised) |
-| Explanations improved | 15,010 |
+| Left | **188 files, 18,813 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 11 (1,228), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,418 |
+| Wrong answers fixed | 761, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,685 (batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
+| Explanations improved | 15,020 |
 
 ### Full-file scan rule (owner, 19 December 2026)
 
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/english/grammar/direct-indirect-speech.json` (batch 489), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/english/grammar/subject-verb-agreement.json` (batch 490), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7488,6 +7488,29 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 489, 62 questions: optional backshift is the second true option
+
+`data/content/english/grammar/direct-indirect-speech.json`, 62 questions, two chunks (50 + 12), strict:
+**9 second-true-option defects**, **1 negative stem**, **248 options translated**, blind **62/62**. Gate PASS
+62/0, crosscheck A0 C0 E0 F0, positions A15 B15 C16 D16 (run 1), no removal 62->62, coverage PASS, rule
+quotes **72/72**, deep check **13 OK / 49 sentence-level**.
+
+- **Backshift is optional in more places than the exercise assumes.** "He said that the earth moved"
+  (Q3) and "the sun set" (Q52) are acceptable for universal truths; "he was ill the previous day" (Q36)
+  and "why I was late" (Q27) are acceptable for past simple and past continuous. Each of those
+  distractors became a clearly wrong tense ("was moving", "was setting", "is ill", "am late").
+- **"Replied to me that..." is grammatical.** Q1's D was a second true option, replaced with
+  "explained" (which needs "to me").
+- **"Prayed that I may live long" is also possible** (Q45); the distractor became "will live long".
+- **"He said goodbye to his friends" is valid indirect speech** (Q46); the distractor became the
+  ungrammatical "said his friends goodbye".
+- **A split infinitive is not wrong.** "Advised me to never tell" (Q48) is acceptable; the distractor
+  became "never tell" without "to".
+- **Key and explanation disagreed.** Q39's key was "they should" while the explanation said "we should";
+  the "we" option became "we would", and the explanation now says "they should".
+- **A negative stem is banned even in a "which is wrong" question.** Q41's "Which is NOT a correct
+  change?" became "How does 'today' change?", keyed "that day".
 
 ### Batch 488, 72 questions: a determiner question needs a context that rules out the second option
 

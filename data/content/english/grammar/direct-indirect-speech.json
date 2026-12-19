@@ -25,22 +25,22 @@
       "options": [
         {
           "en": "He said that I am busy",
-          "as": "He said that I am busy"
-        },
-        {
-          "en": "He said that he was busy",
-          "as": "He said that he was busy"
+          "as": "তেওঁ ক'লে যে মই ব্যস্ত"
         },
         {
           "en": "He says that he was busy",
-          "as": "He says that he was busy"
+          "as": "তেওঁ কয় যে তেওঁ ব্যস্ত আছিল"
+        },
+        {
+          "en": "He said that he was busy",
+          "as": "তেওঁ ক'লে যে তেওঁ ব্যস্ত আছিল"
         },
         {
           "en": "He told that he is busy",
-          "as": "He told that he is busy"
+          "as": "তেওঁ মোক ক'লে যে তেওঁ ব্যস্ত"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "Simple present 'am' changes to simple past 'was', and 'I' changes to 'he'.",
         "as": "simple present 'am' → simple past 'was', আৰু 'I' → 'he' হয়।"
@@ -57,30 +57,30 @@
       },
       "options": [
         {
-          "en": "told",
-          "as": "told"
+          "en": "explained",
+          "as": "explained (ব্যাখ্যা কৰা)"
         },
         {
           "en": "said",
-          "as": "said"
+          "as": "said (কৈছিল)"
         },
         {
           "en": "asked",
-          "as": "asked"
+          "as": "asked (সোধা)"
         },
         {
-          "en": "replied to",
-          "as": "replied to"
+          "en": "told",
+          "as": "told (ক'লে)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "With an object ('me') we use 'told', not 'said'. 'Said to' becomes 'told'.",
         "as": "object ('me') থাকিলে 'said' নহয় 'told' হয়। 'said to' → 'told'।"
       },
       "explanation": {
-        "en": "The correct reporting verb is “told”. With an object ('me') we use 'told', not 'said'. 'Said to' becomes 'told'. The remaining choices do not follow the rules of reported speech.",
-        "as": "শুদ্ধ reporting verb হৈছে “told”। object ('me') থাকিলে 'said' নহয় 'told' হয়। 'said to' → 'told'। আন বিকল্পবোৰে পৰোক্ষ উক্তিৰ নিয়ম মানি চলা নাই।"
+        "en": "With the object 'me', the reporting verb is 'told'. 'Said' needs 'to me', 'asked' needs a question, and 'explained' needs 'to me'.",
+        "as": "কৰ্তা 'me' থকা বাক্যত reporting verb 'told' হয়। 'said'ৰ লগত 'to me' লাগে, 'asked' প্ৰশ্নৰ বাবে, 'explained'ৰ লগত 'to me' লাগে।"
       }
     },
     {
@@ -90,23 +90,23 @@
       },
       "options": [
         {
-          "en": "She said that we are going now",
-          "as": "She said that we are going now"
+          "en": "She said that they were going then",
+          "as": "তাই ক'লে যে তেওঁলোক তেতিয়া যাই আছিল"
         },
         {
-          "en": "She said that they were going then",
-          "as": "She said that they were going then"
+          "en": "She said that we are going now",
+          "as": "তাই ক'লে যে আমি এতিয়া যাই আছোঁ"
         },
         {
           "en": "She said that they are going now",
-          "as": "She said that they are going now"
+          "as": "তাই ক'লে যে তেওঁলোক এতিয়া যাই আছে"
         },
         {
           "en": "She said that they had been going then",
-          "as": "She said that they had been going then"
+          "as": "তাই ক'লে যে তেওঁলোক তেতিয়া যাই আছিল (past perfect continuous)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "a": {
         "en": "'We' changes to 'they', 'are going' to 'were going', and 'now' to 'then'.",
         "as": "'we' → 'they', 'are going' → 'were going', 'now' → 'then' হয়।"
@@ -123,30 +123,30 @@
       },
       "options": [
         {
-          "en": "He said that the earth moves round the sun",
-          "as": "He said that the earth moves round the sun"
+          "en": "He said that the earth was moving round the sun",
+          "as": "তেওঁ ক'লে যে পৃথিৱী সূৰ্যৰ চাৰিওফালে ঘূৰি আছিল"
         },
         {
-          "en": "He said that the earth moved round the sun",
-          "as": "He said that the earth moved round the sun"
+          "en": "He said that the earth moves round the sun",
+          "as": "তেওঁ ক'লে যে পৃথিৱী সূৰ্যৰ চাৰিওফালে ঘূৰে"
         },
         {
           "en": "He said that the earth has moved round the sun",
-          "as": "He said that the earth has moved round the sun"
+          "as": "তেওঁ ক'লে যে পৃথিৱী সূৰ্যৰ চাৰিওফালে ঘূৰিছে"
         },
         {
           "en": "He says that the earth moved round the sun",
-          "as": "He says that the earth moved round the sun"
+          "as": "তেওঁ কয় যে পৃথিৱী সূৰ্যৰ চাৰিওফালে ঘূৰিছিল"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Universal truths and scientific facts do not change their tense in indirect speech.",
         "as": "সাৰ্বজনীন সত্য বা বৈজ্ঞানিক তথ্য indirect speechত কাল সলনি নকৰে।"
       },
       "explanation": {
-        "en": "The correct indirect form is “He said that the earth moves round the sun”. Universal truths and scientific facts do not change their tense in indirect speech. The other options break the rules of changing direct speech into indirect speech.",
-        "as": "শুদ্ধ পৰোক্ষ ৰূপটো হৈছে “He said that the earth moves round the sun”। সাৰ্বজনীন সত্য বা বৈজ্ঞানিক তথ্য indirect speechত কাল সলনি নকৰে। বাকী বিকল্পবোৰে প্ৰত্যক্ষৰ পৰা পৰোক্ষ উক্তি কৰাৰ নিয়ম উলংঘা কৰে।"
+        "en": "A universal truth keeps the present tense: 'the earth moves round the sun'. 'Was moving' and 'has moved' change the fact, and 'says ... moved' mixes the reporting tenses.",
+        "as": "সাৰ্বজনীন সত্যৰ বাবে বৰ্তমান কাল থাকে: 'the earth moves round the sun'। 'was moving'/'has moved'ই তথ্য সলনি কৰে, 'says ... moved'ই reporting tense মিহলায়।"
       }
     },
     {
@@ -157,19 +157,19 @@
       "options": [
         {
           "en": "He told me that he will help me",
-          "as": "He told me that he will help me"
+          "as": "তেওঁ মোক ক'লে যে তেওঁ মোক সহায় কৰিব (will ভুল)"
         },
         {
           "en": "He said to me that he would help you",
-          "as": "He said to me that he would help you"
+          "as": "তেওঁ মোক ক'লে যে তেওঁ আপোনাক সহায় কৰিব"
         },
         {
           "en": "He told me that he would help me",
-          "as": "He told me that he would help me"
+          "as": "তেওঁ মোক ক'লে যে তেওঁ মোক সহায় কৰিব (would শুদ্ধ)"
         },
         {
           "en": "He told me that I would help him",
-          "as": "He told me that I would help him"
+          "as": "তেওঁ মোক ক'লে যে মই তেওঁক সহায় কৰিম"
         }
       ],
       "correct": 2,
@@ -190,19 +190,19 @@
       "options": [
         {
           "en": "He said that he has finished his work",
-          "as": "He said that he has finished his work"
+          "as": "তেওঁ ক'লে যে তেওঁ তেওঁৰ কাম শেষ কৰিছে"
         },
         {
           "en": "He said that he had finish his work",
-          "as": "He said that he had finish his work"
+          "as": "তেওঁ ক'লে যে তেওঁ তেওঁৰ কাম শেষ কৰিছিল (finish ভুল)"
         },
         {
           "en": "He said that I had finished my work",
-          "as": "He said that I had finished my work"
+          "as": "তেওঁ ক'লে যে মই মোৰ কাম শেষ কৰিছিলোঁ"
         },
         {
           "en": "He said that he had finished his work",
-          "as": "He said that he had finished his work"
+          "as": "তেওঁ ক'লে যে তেওঁ তেওঁৰ কাম শেষ কৰিছিল"
         }
       ],
       "correct": 3,
@@ -222,23 +222,23 @@
       },
       "options": [
         {
-          "en": "She said that she went to the market yesterday",
-          "as": "She said that she went to the market yesterday"
+          "en": "She said that she had gone to the market the previous day",
+          "as": "তাই ক'লে যে তাই আগৰ দিনা বজাৰলৈ গৈছিল"
         },
         {
           "en": "She said that she had went to the market the previous day",
-          "as": "She said that she had went to the market the previous day"
+          "as": "তাই ক'লে যে তাই আগৰ দিনা বজাৰলৈ গৈছিল (went ভুল)"
         },
         {
-          "en": "She said that she had gone to the market the previous day",
-          "as": "She said that she had gone to the market the previous day"
+          "en": "She said that she went to the market yesterday",
+          "as": "তাই ক'লে যে তাই যোৱাকালি বজাৰলৈ গৈছিল"
         },
         {
           "en": "She said that she has gone to the market the day before",
-          "as": "She said that she has gone to the market the day before"
+          "as": "তাই ক'লে যে তাই আগৰ দিনা বজাৰলৈ গৈছে"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "a": {
         "en": "Simple past 'went' becomes past perfect 'had gone'; 'yesterday' becomes 'the previous day/the day before'.",
         "as": "simple past 'went' → past perfect 'had gone'; 'yesterday' → 'the previous day/the day before'।"
@@ -255,23 +255,23 @@
       },
       "options": [
         {
-          "en": "He said that he would come the next day",
-          "as": "He said that he would come the next day"
+          "en": "He said that he will come tomorrow",
+          "as": "তেওঁ ক'লে যে তেওঁ কাইলৈ আহিব"
         },
         {
-          "en": "He said that he will come tomorrow",
-          "as": "He said that he will come tomorrow"
+          "en": "He said that he would come the next day",
+          "as": "তেওঁ ক'লে যে তেওঁ পিছদিনা আহিব"
         },
         {
           "en": "He said that he would come tomorrow",
-          "as": "He said that he would come tomorrow"
+          "as": "তেওঁ ক'লে যে তেওঁ কাইলৈ আহিব (would)"
         },
         {
           "en": "He told that he would come the next day",
-          "as": "He told that he would come the next day"
+          "as": "তেওঁ মোক ক'লে যে তেওঁ পিছদিনা আহিব"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Will' becomes 'would' and 'tomorrow' becomes 'the next day'.",
         "as": "'will' → 'would', 'tomorrow' → 'the next day'।"
@@ -289,19 +289,19 @@
       "options": [
         {
           "en": "She said that she is reading a novel",
-          "as": "She said that she is reading a novel"
+          "as": "তাই ক'লে যে তাই এখন উপন্যাস পঢ়ি আছে"
         },
         {
           "en": "She said that she had been reading a novel",
-          "as": "She said that she had been reading a novel"
+          "as": "তাই ক'লে যে তাই উপন্যাস পঢ়ি আছিল (past perfect continuous)"
         },
         {
           "en": "She said that she was reading a novel",
-          "as": "She said that she was reading a novel"
+          "as": "তাই ক'লে যে তাই উপন্যাস পঢ়ি আছিল"
         },
         {
           "en": "She said that I was reading a novel",
-          "as": "She said that I was reading a novel"
+          "as": "তাই ক'লে যে মই উপন্যাস পঢ়ি আছিলোঁ"
         }
       ],
       "correct": 2,
@@ -322,19 +322,19 @@
       "options": [
         {
           "en": "They said that they have been living there for ten years",
-          "as": "They said that they have been living there for ten years"
+          "as": "তেওঁলোকে ক'লে যে তেওঁলোক তাত দহ বছৰ ধৰি বাস কৰি আছে"
         },
         {
           "en": "They said that we have been living here for ten years",
-          "as": "They said that we have been living here for ten years"
+          "as": "তেওঁলোকে ক'লে যে আমি ইয়াত দহ বছৰ ধৰি বাস কৰি আছোঁ"
         },
         {
           "en": "They said that they had living there for ten years",
-          "as": "They said that they had living there for ten years"
+          "as": "তেওঁলোকে ক'লে যে তেওঁলোক তাত দহ বছৰ ধৰি বাস কৰি আছিল (living ভুল)"
         },
         {
           "en": "They said that they had been living there for ten years",
-          "as": "They said that they had been living there for ten years"
+          "as": "তেওঁলোকে ক'লে যে তেওঁলোক তাত দহ বছৰ ধৰি বাস কৰি আছিল"
         }
       ],
       "correct": 3,
@@ -354,23 +354,23 @@
       },
       "options": [
         {
-          "en": "He said that he can swim",
-          "as": "He said that he can swim"
+          "en": "He said that he could swim",
+          "as": "তেওঁ ক'লে যে তেওঁ সাঁতুৰিব পাৰিছিল"
         },
         {
           "en": "He said that he will swim",
-          "as": "He said that he will swim"
+          "as": "তেওঁ ক'লে যে তেওঁ সাঁতুৰিব"
         },
         {
           "en": "He said that he might swim",
-          "as": "He said that he might swim"
+          "as": "তেওঁ ক'লে যে তেওঁ সাঁতুৰিব পাৰে (might)"
         },
         {
-          "en": "He said that he could swim",
-          "as": "He said that he could swim"
+          "en": "He said that he can swim",
+          "as": "তেওঁ ক'লে যে তেওঁ সাঁতুৰিব পাৰে"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "a": {
         "en": "'Can' changes to 'could' in indirect speech.",
         "as": "indirect speechত 'can' → 'could' হয়।"
@@ -387,23 +387,23 @@
       },
       "options": [
         {
-          "en": "She said that she might come to the party",
-          "as": "She said that she might come to the party"
+          "en": "She said that she may come to the party",
+          "as": "তাই ক'লে যে তাই পাৰ্টিলৈ আহিব পাৰে (may)"
         },
         {
-          "en": "She said that she may come to the party",
-          "as": "She said that she may come to the party"
+          "en": "She said that she might come to the party",
+          "as": "তাই ক'লে যে তাই পাৰ্টিলৈ আহিব পাৰে (might)"
         },
         {
           "en": "She said that she would come to the party",
-          "as": "She said that she would come to the party"
+          "as": "তাই ক'লে যে তাই পাৰ্টিলৈ আহিব (would)"
         },
         {
           "en": "She said that she can come to the party",
-          "as": "She said that she can come to the party"
+          "as": "তাই ক'লে যে তাই পাৰ্টিলৈ আহিব পাৰে (can)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'May' changes to 'might' in indirect speech.",
         "as": "indirect speechত 'may' → 'might' হয়।"
@@ -421,22 +421,22 @@
       "options": [
         {
           "en": "He said that he shall help me",
-          "as": "He said that he shall help me"
-        },
-        {
-          "en": "He said that he would help me",
-          "as": "He said that he would help me"
+          "as": "তেওঁ ক'লে যে তেওঁ মোক সহায় কৰিব (shall)"
         },
         {
           "en": "He said that he should help me",
-          "as": "He said that he should help me"
+          "as": "তেওঁ ক'লে যে তেওঁ মোক সহায় কৰা উচিত (should)"
+        },
+        {
+          "en": "He said that he would help me",
+          "as": "তেওঁ ক'লে যে তেওঁ মোক সহায় কৰিব (would)"
         },
         {
           "en": "He said that I would help him",
-          "as": "He said that I would help him"
+          "as": "তেওঁ ক'লে যে মই তেওঁক সহায় কৰিম"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "'Shall' (future with I/we) becomes 'would' after a past reporting verb.",
         "as": "past reporting verbৰ পিছত 'shall' → 'would' হয়।"
@@ -454,22 +454,22 @@
       "options": [
         {
           "en": "She said that she must go now",
-          "as": "She said that she must go now"
-        },
-        {
-          "en": "She said that she had to go then",
-          "as": "She said that she had to go then"
-        },
-        {
-          "en": "She said that she has to go now",
-          "as": "She said that she has to go now"
+          "as": "তাই ক'লে যে তাই এতিয়া যাব লাগিব"
         },
         {
           "en": "She said that she would go then",
-          "as": "She said that she would go then"
+          "as": "তাই ক'লে যে তাই তেতিয়া যাব"
+        },
+        {
+          "en": "She said that she has to go now",
+          "as": "তাই ক'লে যে তাই এতিয়া যাব লাগে"
+        },
+        {
+          "en": "She said that she had to go then",
+          "as": "তাই ক'লে যে তাই তেতিয়া যাব লাগিছিল"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "a": {
         "en": "In indirect speech 'must' often becomes 'had to'.",
         "as": "indirect speechত 'must' প্ৰায়ে 'had to' হয়।"
@@ -487,19 +487,19 @@
       "options": [
         {
           "en": "He told me to open the door",
-          "as": "He told me to open the door"
+          "as": "তেওঁ মোক দুৱাৰখন খুলিবলৈ ক'লে"
         },
         {
           "en": "He told me that open the door",
-          "as": "He told me that open the door"
+          "as": "তেওঁ মোক ক'লে যে দুৱাৰখন খোলা"
         },
         {
           "en": "He said to me to open the door",
-          "as": "He said to me to open the door"
+          "as": "তেওঁ মোক দুৱাৰখন খুলিবলৈ ক'লে (said to me to)"
         },
         {
           "en": "He told me that I open the door",
-          "as": "He told me that I open the door"
+          "as": "তেওঁ মোক ক'লে যে মই দুৱাৰখন খোলোঁ"
         }
       ],
       "correct": 0,
@@ -519,23 +519,23 @@
       },
       "options": [
         {
-          "en": "He told me not to make a noise",
-          "as": "He told me not to make a noise"
+          "en": "He told me to not make a noise",
+          "as": "তেওঁ মোক শব্দ নকৰিবলৈ ক'লে (to not)"
         },
         {
-          "en": "He told me to not make a noise",
-          "as": "He told me to not make a noise"
+          "en": "He told me not to make a noise",
+          "as": "তেওঁ মোক শব্দ নকৰিবলৈ ক'লে"
         },
         {
           "en": "He told me that do not make a noise",
-          "as": "He told me that do not make a noise"
+          "as": "তেওঁ মোক ক'লে যে শব্দ নকৰিবা"
         },
         {
           "en": "He said to me not to make a noise",
-          "as": "He said to me not to make a noise"
+          "as": "তেওঁ মোক শব্দ নকৰিবলৈ ক'লে (said to me not to)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "Negative commands take 'told + object + not + to + verb'.",
         "as": "নেতিবাচক আদেশত 'told + object + not + to + verb' হয়।"
@@ -553,22 +553,22 @@
       "options": [
         {
           "en": "He told me to help him",
-          "as": "He told me to help him"
-        },
-        {
-          "en": "He requested me to help him",
-          "as": "He requested me to help him"
+          "as": "তেওঁ মোক তেওঁক সহায় কৰিবলৈ ক'লে"
         },
         {
           "en": "He asked me that help him",
-          "as": "He asked me that help him"
+          "as": "তেওঁ মোক সোধিলে যে তেওঁক সহায় কৰক"
+        },
+        {
+          "en": "He requested me to help him",
+          "as": "তেওঁ মোক তেওঁক সহায় কৰিবলৈ অনুৰোধ কৰিলে"
         },
         {
           "en": "He requested me to helped him",
-          "as": "He requested me to helped him"
+          "as": "তেওঁ মোক তেওঁক সহায় কৰিবলৈ অনুৰোধ কৰিলে (helped ভুল)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "A request with 'please' becomes 'requested + object + to + verb'.",
         "as": "'please' থকা অনুৰোধ 'requested + object + to + verb' হয়।"
@@ -586,22 +586,22 @@
       "options": [
         {
           "en": "The teacher told the boys that work hard",
-          "as": "The teacher told the boys that work hard"
-        },
-        {
-          "en": "The teacher advised the boys to work hard",
-          "as": "The teacher advised the boys to work hard"
-        },
-        {
-          "en": "The teacher said to the boys to work hard",
-          "as": "The teacher said to the boys to work hard"
+          "as": "শিক্ষকে ল'ৰাবোৰক ক'লে যে কঠোৰ পৰিশ্ৰম কৰা"
         },
         {
           "en": "The teacher advised the boys that work hard",
-          "as": "The teacher advised the boys that work hard"
+          "as": "শিক্ষকে ল'ৰাবোৰক পৰামৰ্শ দিলে যে কঠোৰ পৰিশ্ৰম কৰা"
+        },
+        {
+          "en": "The teacher said to the boys to work hard",
+          "as": "শিক্ষকে ল'ৰাবোৰক কঠোৰ পৰিশ্ৰম কৰিবলৈ ক'লে (said to)"
+        },
+        {
+          "en": "The teacher advised the boys to work hard",
+          "as": "শিক্ষকে ল'ৰাবোৰক কঠোৰ পৰিশ্ৰম কৰিবলৈ পৰামৰ্শ দিলে"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "a": {
         "en": "An advice-like command becomes 'advised + object + to + verb'.",
         "as": "উপদেশমূলক আদেশ 'advised + object + to + verb' হয়।"
@@ -618,23 +618,23 @@
       },
       "options": [
         {
-          "en": "He asked me what was I doing",
-          "as": "He asked me what was I doing"
+          "en": "He asked me what I was doing",
+          "as": "তেওঁ মোক সোধিলে যে মই কি কৰি আছিলোঁ"
         },
         {
           "en": "He asked me what am I doing",
-          "as": "He asked me what am I doing"
+          "as": "তেওঁ মোক সোধিলে যে মই কি কৰি আছোঁ (am I)"
         },
         {
-          "en": "He asked me what I was doing",
-          "as": "He asked me what I was doing"
+          "en": "He asked me what was I doing",
+          "as": "তেওঁ মোক সোধিলে যে মই কি কৰি আছিলোঁ (was I)"
         },
         {
           "en": "He asked me that what I was doing",
-          "as": "He asked me that what I was doing"
+          "as": "তেওঁ মোক সোধিলে যে কি মই কৰি আছিলোঁ (that what)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "a": {
         "en": "Wh-questions keep the question word; the sentence becomes statement order with the tense changed.",
         "as": "wh-প্ৰশ্নত question word থাকে; বাক্য statement ক্ৰমত tense সলনি হয়।"
@@ -652,19 +652,19 @@
       "options": [
         {
           "en": "He asked me that was I ill",
-          "as": "He asked me that was I ill"
+          "as": "তেওঁ মোক সোধিলে যে মই অসুস্থ আছিলোঁ নেকি (that was I)"
         },
         {
           "en": "He asked me if I was ill",
-          "as": "He asked me if I was ill"
+          "as": "তেওঁ মোক সোধিলে যে মই অসুস্থ আছিলোঁ নেকি"
         },
         {
           "en": "He asked me if I am ill",
-          "as": "He asked me if I am ill"
+          "as": "তেওঁ মোক সোধিলে যে মই অসুস্থ আছোঁ নেকি"
         },
         {
           "en": "He said to me if I was ill",
-          "as": "He said to me if I was ill"
+          "as": "তেওঁ মোক সোধিলে যে মই অসুস্থ আছিলোঁ নেকি (said to me if)"
         }
       ],
       "correct": 1,
@@ -685,19 +685,19 @@
       "options": [
         {
           "en": "He said that he will go",
-          "as": "He said that he will go"
+          "as": "তেওঁ ক'লে যে তেওঁ যাব (will)"
         },
         {
           "en": "He said that he shall go",
-          "as": "He said that he shall go"
+          "as": "তেওঁ ক'লে যে তেওঁ যাব (shall)"
         },
         {
           "en": "He said that he would go",
-          "as": "He said that he would go"
+          "as": "তেওঁ ক'লে যে তেওঁ যাব (would)"
         },
         {
           "en": "He told that he would go",
-          "as": "He told that he would go"
+          "as": "তেওঁ মোক ক'লে যে তেওঁ যাব (told that)"
         }
       ],
       "correct": 2,
@@ -718,19 +718,19 @@
       "options": [
         {
           "en": "He says that he was fine",
-          "as": "He says that he was fine"
+          "as": "তেওঁ কয় যে তেওঁ ভাল আছিল"
         },
         {
           "en": "He said that he is fine",
-          "as": "He said that he is fine"
+          "as": "তেওঁ ক'লে যে তেওঁ ভাল আছে"
         },
         {
           "en": "He says that I am fine",
-          "as": "He says that I am fine"
+          "as": "তেওঁ কয় যে মই ভাল আছোঁ"
         },
         {
           "en": "He says that he is fine",
-          "as": "He says that he is fine"
+          "as": "তেওঁ কয় যে তেওঁ ভাল আছে"
         }
       ],
       "correct": 3,
@@ -751,19 +751,19 @@
       "options": [
         {
           "en": "She said that she had been writing a letter",
-          "as": "She said that she had been writing a letter"
+          "as": "তাই ক'লে যে তাই এখন চিঠি লিখি আছিল"
         },
         {
           "en": "She said that she was writing a letter",
-          "as": "She said that she was writing a letter"
+          "as": "তাই ক'লে যে তাই এখন চিঠি লিখি আছিল (was writing)"
         },
         {
           "en": "She said that she has been writing a letter",
-          "as": "She said that she has been writing a letter"
+          "as": "তাই ক'লে যে তাই এখন চিঠি লিখি আছে (has been)"
         },
         {
           "en": "She said that she is writing a letter",
-          "as": "She said that she is writing a letter"
+          "as": "তাই ক'লে যে তাই এখন চিঠি লিখি আছে (is writing)"
         }
       ],
       "correct": 0,
@@ -784,22 +784,22 @@
       "options": [
         {
           "en": "The boy said hurrah that they have won the match",
-          "as": "The boy said hurrah that they have won the match"
-        },
-        {
-          "en": "The boy exclaimed with sorrow that they had won the match",
-          "as": "The boy exclaimed with sorrow that they had won the match"
-        },
-        {
-          "en": "The boy told that they had won the match",
-          "as": "The boy told that they had won the match"
+          "as": "ল'ৰাটোৱে ক'লে হুৰাহ যে তেওঁলোকে খেলখন জিকিছে"
         },
         {
           "en": "The boy exclaimed with joy that they had won the match",
-          "as": "The boy exclaimed with joy that they had won the match"
+          "as": "ল'ৰাটোৱে আনন্দেৰে ক'লে যে তেওঁলোকে খেলখন জিকিছিল"
+        },
+        {
+          "en": "The boy told that they had won the match",
+          "as": "ল'ৰাটোৱে ক'লে যে তেওঁলোকে খেলখন জিকিছিল"
+        },
+        {
+          "en": "The boy exclaimed with sorrow that they had won the match",
+          "as": "ল'ৰাটোৱে দুখেৰে ক'লে যে তেওঁলোকে খেলখন জিকিছিল"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "a": {
         "en": "'Hurrah!' (joy) becomes 'exclaimed with joy that...'.",
         "as": "'hurrah!' (আনন্দ) → 'exclaimed with joy that...'।"
@@ -817,19 +817,19 @@
       "options": [
         {
           "en": "He exclaimed with joy that he had lost his purse",
-          "as": "He exclaimed with joy that he had lost his purse"
+          "as": "তেওঁ আনন্দেৰে ক'লে যে তেওঁৰ পাৰ্ছ হেৰাইছে"
         },
         {
           "en": "He said alas that he has lost his purse",
-          "as": "He said alas that he has lost his purse"
+          "as": "তেওঁ ক'লে হায় যে তেওঁৰ পাৰ্ছ হেৰাইছে"
         },
         {
           "en": "He exclaimed with sorrow that he had lost his purse",
-          "as": "He exclaimed with sorrow that he had lost his purse"
+          "as": "তেওঁ দুখেৰে ক'লে যে তেওঁৰ পাৰ্ছ হেৰাইছিল"
         },
         {
           "en": "He exclaimed that he lost his purse",
-          "as": "He exclaimed that he lost his purse"
+          "as": "তেওঁ ক'লে যে তেওঁৰ পাৰ্ছ হেৰাইছিল (exclaimed)"
         }
       ],
       "correct": 2,
@@ -850,19 +850,19 @@
       "options": [
         {
           "en": "She asked me where do I live",
-          "as": "She asked me where do I live"
+          "as": "তাই মোক সোধিলে যে মই ক'ত থাকোঁ (do I)"
         },
         {
           "en": "She asked me where did I live",
-          "as": "She asked me where did I live"
+          "as": "তাই মোক সোধিলে যে মই ক'ত থাকিছিলোঁ (did I)"
         },
         {
           "en": "She told me where I lived",
-          "as": "She told me where I lived"
+          "as": "তাই মোক ক'লে যে মই ক'ত থাকোঁ (told)"
         },
         {
           "en": "She asked me where I lived",
-          "as": "She asked me where I lived"
+          "as": "তাই মোক সোধিলে যে মই ক'ত থাকোঁ"
         }
       ],
       "correct": 3,
@@ -882,23 +882,23 @@
       },
       "options": [
         {
-          "en": "He asked me if I saw the movie",
-          "as": "He asked me if I saw the movie"
+          "en": "He asked me if I had seen the movie",
+          "as": "তেওঁ মোক সোধিলে যে মই ছবিখন দেখিছিলোঁ নেকি (had seen)"
         },
         {
-          "en": "He asked me if I had seen the movie",
-          "as": "He asked me if I had seen the movie"
+          "en": "He asked me if I saw the movie",
+          "as": "তেওঁ মোক সোধিলে যে মই ছবিখন দেখিছিলোঁ নেকি (saw)"
         },
         {
           "en": "He asked me did I see the movie",
-          "as": "He asked me did I see the movie"
+          "as": "তেওঁ মোক সোধিলে যে মই ছবিখন দেখিছিলোঁ নেকি (did I)"
         },
         {
           "en": "He asked me whether did I see the movie",
-          "as": "He asked me whether did I see the movie"
+          "as": "তেওঁ মোক সোধিলে যে মই ছবিখন দেখিছিলোঁ নেকি (whether did I)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "a": {
         "en": "Past simple question becomes past perfect: 'if I had seen'.",
         "as": "past simple প্ৰশ্ন past perfect হয়: 'if I had seen'।"
@@ -916,29 +916,29 @@
       "options": [
         {
           "en": "The teacher asked me why was I late",
-          "as": "The teacher asked me why was I late"
-        },
-        {
-          "en": "The teacher asked me why I was late",
-          "as": "The teacher asked me why I was late"
-        },
-        {
-          "en": "The teacher asked me why had I been late",
-          "as": "The teacher asked me why had I been late"
+          "as": "শিক্ষকে মোক সোধিলে যে মই কিয় দেৰি কৰিছিলোঁ (was I)"
         },
         {
           "en": "The teacher asked me why I had been late",
-          "as": "The teacher asked me why I had been late"
+          "as": "শিক্ষকে মোক সোধিলে যে মই কিয় দেৰি কৰিছিলোঁ"
+        },
+        {
+          "en": "The teacher asked me why had I been late",
+          "as": "শিক্ষকে মোক সোধিলে যে মই কিয় দেৰি কৰিছিলোঁ (had I been)"
+        },
+        {
+          "en": "The teacher asked me why I am late",
+          "as": "শিক্ষকে মোক সোধিলে যে মই কিয় দেৰি কৰোঁ (am)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "a": {
         "en": "'Were' becomes 'had been' and the word order becomes statement order.",
         "as": "'were' → 'had been'; শব্দক্ৰম statement ৰ দৰে হয়।"
       },
       "explanation": {
-        "en": "The correct indirect form is “The teacher asked me why I had been late”. 'Were' becomes 'had been' and the word order becomes statement order. The other options break the rules of changing direct speech into indirect speech.",
-        "as": "শুদ্ধ পৰোক্ষ ৰূপটো হৈছে “The teacher asked me why I had been late”। 'were' → 'had been'; শব্দক্ৰম statement ৰ দৰে হয়। বাকী বিকল্পবোৰে প্ৰত্যক্ষৰ পৰা পৰোক্ষ উক্তি কৰাৰ নিয়ম উলংঘা কৰে।"
+        "en": "The past continuous 'were' becomes past perfect 'had been', and the question takes statement order: 'why I had been late'.",
+        "as": "past continuous 'were' → past perfect 'had been', আৰু প্ৰশ্নই statement order লয়: 'why I had been late'।"
       }
     },
     {
@@ -949,19 +949,19 @@
       "options": [
         {
           "en": "Ram said that he goes to school by bus",
-          "as": "Ram said that he goes to school by bus"
+          "as": "ৰামে ক'লে যে তেওঁ বাছেৰে বিদ্যালয়লৈ যায়"
         },
         {
           "en": "Ram said that I go to school by bus",
-          "as": "Ram said that I go to school by bus"
+          "as": "ৰামে ক'লে যে মই বাছেৰে বিদ্যালয়লৈ যাওঁ"
         },
         {
           "en": "Ram said that he went to school by bus",
-          "as": "Ram said that he went to school by bus"
+          "as": "ৰামে ক'লে যে তেওঁ বাছেৰে বিদ্যালয়লৈ গৈছিল"
         },
         {
           "en": "Ram said that he had gone to school by bus",
-          "as": "Ram said that he had gone to school by bus"
+          "as": "ৰামে ক'লে যে তেওঁ বাছেৰে বিদ্যালয়লৈ গৈছে (had gone)"
         }
       ],
       "correct": 2,
@@ -981,23 +981,23 @@
       },
       "options": [
         {
-          "en": "She said that she had never seen such a beautiful place",
-          "as": "She said that she had never seen such a beautiful place"
+          "en": "She said that she had never saw such a beautiful place",
+          "as": "তাই ক'লে যে তাই এনে ধুনীয়া ঠাই কেতিয়াও দেখা নাই (had saw)"
         },
         {
           "en": "She said that she has never seen such a beautiful place",
-          "as": "She said that she has never seen such a beautiful place"
+          "as": "তাই ক'লে যে তাই এনে ধুনীয়া ঠাই কেতিয়াও দেখা নাই (has)"
         },
         {
           "en": "She said that she never saw such a beautiful place",
-          "as": "She said that she never saw such a beautiful place"
+          "as": "তাই ক'লে যে তাই এনে ধুনীয়া ঠাই কেতিয়াও দেখা নাই (saw)"
         },
         {
-          "en": "She said that she had never saw such a beautiful place",
-          "as": "She said that she had never saw such a beautiful place"
+          "en": "She said that she had never seen such a beautiful place",
+          "as": "তাই ক'লে যে তাই এনে ধুনীয়া ঠাই কেতিয়াও দেখা নাই"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "Present perfect 'have never seen' becomes past perfect 'had never seen'.",
         "as": "present perfect 'have never seen' → past perfect 'had never seen'।"
@@ -1014,23 +1014,23 @@
       },
       "options": [
         {
-          "en": "He asked her when will she return",
-          "as": "He asked her when will she return"
+          "en": "He asked her when she would return",
+          "as": "তেওঁ তাইক সোধিলে যে তাই কেতিয়া ঘূৰি আহিব"
         },
         {
           "en": "He asked her when she will return",
-          "as": "He asked her when she will return"
+          "as": "তেওঁ তাইক সোধিলে যে তাই কেতিয়া ঘূৰি আহিব (will)"
         },
         {
           "en": "He asked her when would she return",
-          "as": "He asked her when would she return"
+          "as": "তেওঁ তাইক সোধিলে যে তাই কেতিয়া ঘূৰি আহিব (would she)"
         },
         {
-          "en": "He asked her when she would return",
-          "as": "He asked her when she would return"
+          "en": "He asked her when will she return",
+          "as": "তেওঁ তাইক সোধিলে যে তাই কেতিয়া ঘূৰি আহিব (will she)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "a": {
         "en": "'Will' becomes 'would', and the word order becomes statement order.",
         "as": "'will' → 'would'; শব্দক্ৰম statement হয়।"
@@ -1047,23 +1047,23 @@
       },
       "options": [
         {
-          "en": "She asked me if I liked tea",
-          "as": "She asked me if I liked tea"
+          "en": "She asked me if do I like tea",
+          "as": "তাই মোক সোধিলে যে মই চাহ ভাল পাওঁ নেকি (do I)"
         },
         {
-          "en": "She asked me if do I like tea",
-          "as": "She asked me if do I like tea"
+          "en": "She asked me if I liked tea",
+          "as": "তাই মোক সোধিলে যে মই চাহ ভাল পাওঁ নেকি"
         },
         {
           "en": "She asked me that I liked tea",
-          "as": "She asked me that I liked tea"
+          "as": "তাই মোক ক'লে যে মই চাহ ভাল পাওঁ (that)"
         },
         {
           "en": "She asked me if I like tea",
-          "as": "She asked me if I like tea"
+          "as": "তাই মোক সোধিলে যে মই চাহ ভাল পাওঁ (like)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "The 'do' is dropped and the tense changes to past: 'if I liked tea'.",
         "as": "'do' বাদ যায় আৰু কাল সলনি হয়: 'if I liked tea'।"
@@ -1081,22 +1081,22 @@
       "options": [
         {
           "en": "asked",
-          "as": "asked"
-        },
-        {
-          "en": "told",
-          "as": "told"
+          "as": "asked (সোধা)"
         },
         {
           "en": "requested",
-          "as": "requested"
+          "as": "requested (অনুৰোধ কৰা)"
+        },
+        {
+          "en": "told",
+          "as": "told (কোৱা)"
         },
         {
           "en": "advised",
-          "as": "advised"
+          "as": "advised (পৰামৰ্শ দিয়া)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "In a plain statement, 'said to' becomes 'told' when an object follows.",
         "as": "সাধাৰণ statementত object থাকিলে 'said to' → 'told' হয়।"
@@ -1114,19 +1114,19 @@
       "options": [
         {
           "en": "He told her that he met her brother",
-          "as": "He told her that he met her brother"
+          "as": "তেওঁ তাইক ক'লে যে তেওঁ তাইৰ ভাইক লগ পাইছিল (met)"
         },
         {
           "en": "He told her that I met your brother",
-          "as": "He told her that I met your brother"
+          "as": "তেওঁ তাইক ক'লে যে মই তোমাৰ ভাইক লগ পাইছিলোঁ"
         },
         {
           "en": "He said to her that he had met your brother",
-          "as": "He said to her that he had met your brother"
+          "as": "তেওঁ তাইক ক'লে যে তেওঁ তোমাৰ ভাইক লগ পাইছিল (said to her)"
         },
         {
           "en": "He told her that he had met her brother",
-          "as": "He told her that he had met her brother"
+          "as": "তেওঁ তাইক ক'লে যে তেওঁ তাইৰ ভাইক লগ পাইছিল"
         }
       ],
       "correct": 3,
@@ -1146,23 +1146,23 @@
       },
       "options": [
         {
-          "en": "She said that this was my book",
-          "as": "She said that this was my book"
+          "en": "She said that that was her book",
+          "as": "তাই ক'লে যে সেইখন তাইৰ কিতাপ আছিল"
         },
         {
           "en": "She said that that is her book",
-          "as": "She said that that is her book"
+          "as": "তাই ক'লে যে সেইখন তাইৰ কিতাপ (is)"
         },
         {
-          "en": "She said that that was her book",
-          "as": "She said that that was her book"
+          "en": "She said that this was my book",
+          "as": "তাই ক'লে যে এইখন মোৰ কিতাপ"
         },
         {
           "en": "She said that it is her book",
-          "as": "She said that it is her book"
+          "as": "তাই ক'লে যে ই তাইৰ কিতাপ (it is)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "a": {
         "en": "'This' becomes 'that', 'my' becomes 'her', and 'is' becomes 'was'.",
         "as": "'this' → 'that', 'my' → 'her', 'is' → 'was'।"
@@ -1180,22 +1180,22 @@
       "options": [
         {
           "en": "They said that these flowers are fresh",
-          "as": "They said that these flowers are fresh"
-        },
-        {
-          "en": "They said that those flowers are fresh",
-          "as": "They said that those flowers are fresh"
+          "as": "তেওঁলোকে ক'লে যে এইবোৰ ফুল সতেজ"
         },
         {
           "en": "They said that those flowers were fresh",
-          "as": "They said that those flowers were fresh"
+          "as": "তেওঁলোকে ক'লে যে সেইবোৰ ফুল সতেজ আছিল"
+        },
+        {
+          "en": "They said that those flowers are fresh",
+          "as": "তেওঁলোকে ক'লে যে সেইবোৰ ফুল সতেজ (are)"
         },
         {
           "en": "They said that these flowers were fresh",
-          "as": "They said that these flowers were fresh"
+          "as": "তেওঁলোকে ক'লে যে এইবোৰ ফুল সতেজ আছিল (these)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "a": {
         "en": "'These' becomes 'those' and 'are' becomes 'were'.",
         "as": "'these' → 'those', 'are' → 'were'।"
@@ -1212,30 +1212,30 @@
       },
       "options": [
         {
-          "en": "He said that he was ill the previous day",
-          "as": "He said that he was ill the previous day"
-        },
-        {
-          "en": "He said that he had been ill the previous day",
-          "as": "He said that he had been ill the previous day"
+          "en": "He said that he is ill the previous day",
+          "as": "তেওঁ ক'লে যে তেওঁ আগৰ দিনা অসুস্থ আছিল (is)"
         },
         {
           "en": "He said that he had ill the previous day",
-          "as": "He said that he had ill the previous day"
+          "as": "তেওঁ ক'লে যে তেওঁ আগৰ দিনা অসুস্থ (had ill)"
+        },
+        {
+          "en": "He said that he had been ill the previous day",
+          "as": "তেওঁ ক'লে যে তেওঁ আগৰ দিনা অসুস্থ আছিল"
         },
         {
           "en": "He said that he was ill yesterday",
-          "as": "He said that he was ill yesterday"
+          "as": "তেওঁ ক'লে যে তেওঁ যোৱাকালি অসুস্থ আছিল"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "'Was' becomes 'had been' and 'yesterday' becomes 'the previous day'.",
         "as": "'was' → 'had been'; 'yesterday' → 'the previous day'।"
       },
       "explanation": {
-        "en": "The correct indirect form is “He said that he had been ill the previous day”. 'Was' becomes 'had been' and 'yesterday' becomes 'the previous day'. The other options break the rules of changing direct speech into indirect speech.",
-        "as": "শুদ্ধ পৰোক্ষ ৰূপটো হৈছে “He said that he had been ill the previous day”। 'was' → 'had been'; 'yesterday' → 'the previous day'। বাকী বিকল্পবোৰে প্ৰত্যক্ষৰ পৰা পৰোক্ষ উক্তি কৰাৰ নিয়ম উলংঘা কৰে।"
+        "en": "The past simple 'was' becomes past perfect 'had been', and 'yesterday' becomes 'the previous day'. 'Is' is present and 'yesterday' is not changed in D.",
+        "as": "past simple 'was' → past perfect 'had been', আৰু 'yesterday' → 'the previous day'। 'is' বৰ্তমান, D-ত 'yesterday' সলনি হোৱা নাই।"
       }
     },
     {
@@ -1246,19 +1246,19 @@
       "options": [
         {
           "en": "The teacher told us that sit down",
-          "as": "The teacher told us that sit down"
+          "as": "শিক্ষকে আমাক ক'লে যে বহা"
         },
         {
           "en": "The teacher told us that we sit down",
-          "as": "The teacher told us that we sit down"
+          "as": "শিক্ষকে আমাক ক'লে যে আমি বহোঁ"
         },
         {
           "en": "The teacher said us to sit down",
-          "as": "The teacher said us to sit down"
+          "as": "শিক্ষকে আমাক বহিবলৈ ক'লে (said us)"
         },
         {
           "en": "The teacher told us to sit down",
-          "as": "The teacher told us to sit down"
+          "as": "শিক্ষকে আমাক বহিবলৈ ক'লে"
         }
       ],
       "correct": 3,
@@ -1278,23 +1278,23 @@
       },
       "options": [
         {
-          "en": "He said let me go home",
-          "as": "He said let me go home"
+          "en": "He proposed that he should be allowed to go home",
+          "as": "তেওঁ প্ৰস্তাৱ দিলে যে তেওঁক ঘৰলৈ যাবলৈ অনুমতি দিয়া হওক"
         },
         {
-          "en": "He proposed that he should be allowed to go home",
-          "as": "He proposed that he should be allowed to go home"
+          "en": "He said let me go home",
+          "as": "তেওঁ ক'লে মোক ঘৰলৈ যাবলৈ দিয়ক"
         },
         {
           "en": "He told that let him go home",
-          "as": "He told that let him go home"
+          "as": "তেওঁ মোক ক'লে যে তেওঁক ঘৰলৈ যাবলৈ দিয়ক (told that let)"
         },
         {
           "en": "He said that he let me go home",
-          "as": "He said that he let me go home"
+          "as": "তেওঁ ক'লে যে তেওঁ মোক ঘৰলৈ যাবলৈ দিলে"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "a": {
         "en": "'Let me' (a wish/suggestion) is reported with 'proposed/expressed a wish that...'.",
         "as": "'let me' (ইচ্ছা/প্ৰস্তাৱ) 'proposed/expressed a wish that...'ৰে ব্যক্ত হয়।"
@@ -1312,19 +1312,19 @@
       "options": [
         {
           "en": "He said that let us play cricket",
-          "as": "He said that let us play cricket"
+          "as": "তেওঁ ক'লে যে আমি ক্ৰিকেট খেলোঁ"
         },
         {
           "en": "He proposed that they should play cricket",
-          "as": "He proposed that they should play cricket"
+          "as": "তেওঁ প্ৰস্তাৱ দিলে যে তেওঁলোকে ক্ৰিকেট খেলা উচিত"
         },
         {
-          "en": "He proposed that we should play cricket",
-          "as": "He proposed that we should play cricket"
+          "en": "He proposed that we would play cricket",
+          "as": "তেওঁ প্ৰস্তাৱ দিলে যে আমি ক্ৰিকেট খেলিম (would)"
         },
         {
           "en": "He told us to play cricket",
-          "as": "He told us to play cricket"
+          "as": "তেওঁ আমাক ক্ৰিকেট খেলিবলৈ ক'লে"
         }
       ],
       "correct": 1,
@@ -1333,8 +1333,8 @@
         "as": "'let us' (পৰামৰ্শ) → 'proposed/suggested that we should...'।"
       },
       "explanation": {
-        "en": "The correct indirect form is “He proposed that they should play cricket”. 'Let us' (suggestion) becomes 'proposed/suggested that we should...'. The other options break the rules of changing direct speech into indirect speech.",
-        "as": "শুদ্ধ পৰোক্ষ ৰূপটো হৈছে “He proposed that they should play cricket”। 'let us' (পৰামৰ্শ) → 'proposed/suggested that we should...'। বাকী বিকল্পবোৰে প্ৰত্যক্ষৰ পৰা পৰোক্ষ উক্তি কৰাৰ নিয়ম উলংঘা কৰে।"
+        "en": "'Let us' is a suggestion, so it becomes 'proposed that they should...'. 'Would' is wrong after 'proposed', and 'told us to' changes a suggestion into an order.",
+        "as": "'Let us' এটা প্ৰস্তাৱ, গতিকে 'proposed that they should...' হয়। 'proposed'ৰ পিছত 'would' ভুল, 'told us to'ই প্ৰস্তাৱক আদেশলৈ সলনি কৰে।"
       }
     },
     {
@@ -1345,22 +1345,22 @@
       "options": [
         {
           "en": "He said what a clever boy I was",
-          "as": "He said what a clever boy I was"
+          "as": "তেওঁ ক'লে কি চতুৰ ল'ৰা মই"
         },
         {
           "en": "He exclaimed that I am a very clever boy",
-          "as": "He exclaimed that I am a very clever boy"
-        },
-        {
-          "en": "He asked that I was a clever boy",
-          "as": "He asked that I was a clever boy"
+          "as": "তেওঁ ক'লে যে মই বৰ চতুৰ ল'ৰা (am)"
         },
         {
           "en": "He exclaimed that I was a very clever boy",
-          "as": "He exclaimed that I was a very clever boy"
+          "as": "তেওঁ ক'লে যে মই বৰ চতুৰ ল'ৰা আছিলোঁ"
+        },
+        {
+          "en": "He asked that I was a clever boy",
+          "as": "তেওঁ সোধিলে যে মই চতুৰ ল'ৰা"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "a": {
         "en": "Exclamations with 'what/how' become 'exclaimed that...' and 'very' replaces the exclamation.",
         "as": "'what/how' থকা আবেগাত্মক বাক্য 'exclaimed that...' আৰু 'very' ব্যৱহাৰ হয়।"
@@ -1372,35 +1372,35 @@
     },
     {
       "q": {
-        "en": "Which of these is NOT a correct change of time expression?",
-        "as": "কোনটো সময়সূচক শব্দৰ সলনি শুদ্ধ নহয়?"
+        "en": "How does the time expression 'today' change in indirect speech?",
+        "as": "indirect speechত 'today' সময়সূচক শব্দটো কেনেকৈ সলনি হয়?"
       },
       "options": [
         {
-          "en": "today → the next day",
-          "as": "today → the next day"
+          "en": "to the next day",
+          "as": "পিছদিনালৈ"
         },
         {
-          "en": "tomorrow → the next day",
-          "as": "tomorrow → the next day"
+          "en": "to then",
+          "as": "তেতিয়ালৈ"
         },
         {
-          "en": "yesterday → the previous day",
-          "as": "yesterday → the previous day"
+          "en": "to the previous day",
+          "as": "আগৰ দিনালৈ"
         },
         {
-          "en": "now → then",
-          "as": "now → then"
+          "en": "to that day",
+          "as": "সেই দিনালৈ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Today' becomes 'that day', not 'the next day' (which is for 'tomorrow').",
         "as": "'today' → 'that day' হয়; 'the next day' হয় 'tomorrow'ৰ বাবে।"
       },
       "explanation": {
-        "en": "The correct indirect form is “today → the next day”. 'Today' becomes 'that day', not 'the next day' (which is for 'tomorrow'). None of the other options changes the sentence correctly.",
-        "as": "শুদ্ধ পৰোক্ষ ৰূপটো হৈছে “today → the next day”। 'today' → 'that day' হয়; 'the next day' হয় 'tomorrow'ৰ বাবে। বাকী কোনো বিকল্পই বাক্যটো শুদ্ধভাৱে ৰূপান্তৰ কৰা নাই।"
+        "en": "'Today' becomes 'that day'. 'The next day' is for 'tomorrow', 'the previous day' for 'yesterday', and 'then' for 'now'.",
+        "as": "'today' → 'that day'। 'the next day' 'tomorrow'ৰ বাবে, 'the previous day' 'yesterday'ৰ বাবে, 'then' 'now'ৰ বাবে।"
       }
     },
     {
@@ -1410,23 +1410,23 @@
       },
       "options": [
         {
-          "en": "He asked me if I have finished my homework",
-          "as": "He asked me if I have finished my homework"
+          "en": "He asked me if I had finished my homework",
+          "as": "তেওঁ মোক সোধিলে যে মই মোৰ গৃহকৰ্ম শেষ কৰিছিলোঁ নেকি"
         },
         {
-          "en": "He asked me if I had finished my homework",
-          "as": "He asked me if I had finished my homework"
+          "en": "He asked me if I have finished my homework",
+          "as": "তেওঁ মোক সোধিলে যে মই মোৰ গৃহকৰ্ম শেষ কৰিছোঁ নেকি (have)"
         },
         {
           "en": "He asked me if had I finished my homework",
-          "as": "He asked me if had I finished my homework"
+          "as": "তেওঁ মোক সোধিলে যে মই মোৰ গৃহকৰ্ম শেষ কৰিছিলোঁ নেকি (if had I)"
         },
         {
           "en": "He asked me that I had finished my homework",
-          "as": "He asked me that I had finished my homework"
+          "as": "তেওঁ মোক ক'লে যে মই মোৰ গৃহকৰ্ম শেষ কৰিছিলোঁ (that)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "a": {
         "en": "Present perfect question becomes past perfect with 'if': 'if I had finished'.",
         "as": "present perfect প্ৰশ্ন past perfect হয়: 'if I had finished'।"
@@ -1444,19 +1444,19 @@
       "options": [
         {
           "en": "She said that she does not like mangoes",
-          "as": "She said that she does not like mangoes"
+          "as": "তাই ক'লে যে তাই আম ভাল নাপায় (does)"
         },
         {
           "en": "She said that she did not like mangoes",
-          "as": "She said that she did not like mangoes"
+          "as": "তাই ক'লে যে তাই আম ভাল নাপাইছিল"
         },
         {
           "en": "She said that she had not liked mangoes",
-          "as": "She said that she had not liked mangoes"
+          "as": "তাই ক'লে যে তাই আম ভাল পোৱা নাছিল (had not liked)"
         },
         {
           "en": "She said that I did not like mangoes",
-          "as": "She said that I did not like mangoes"
+          "as": "তাই ক'লে যে মই আম ভাল নাপাওঁ"
         }
       ],
       "correct": 1,
@@ -1477,19 +1477,19 @@
       "options": [
         {
           "en": "He told me that he is my friend",
-          "as": "He told me that he is my friend"
+          "as": "তেওঁ মোক ক'লে যে তেওঁ মোৰ বন্ধু (is)"
         },
         {
           "en": "He told me that I was his friend",
-          "as": "He told me that I was his friend"
+          "as": "তেওঁ মোক ক'লে যে মই তেওঁৰ বন্ধু"
         },
         {
           "en": "He told me that he was my friend",
-          "as": "He told me that he was my friend"
+          "as": "তেওঁ মোক ক'লে যে তেওঁ মোৰ বন্ধু আছিল"
         },
         {
           "en": "He told me that he was your friend",
-          "as": "He told me that he was your friend"
+          "as": "তেওঁ মোক ক'লে যে তেওঁ তোমাৰ বন্ধু আছিল"
         }
       ],
       "correct": 2,
@@ -1510,29 +1510,29 @@
       "options": [
         {
           "en": "The old man said that I may live long",
-          "as": "The old man said that I may live long"
+          "as": "বৃদ্ধ মানুহে ক'লে যে মই দীঘলীয়া জীৱন যাপন কৰোঁ"
         },
         {
-          "en": "The old man prayed that I may live long",
-          "as": "The old man prayed that I may live long"
-        },
-        {
-          "en": "The old man prayed that I might live long",
-          "as": "The old man prayed that I might live long"
+          "en": "The old man prayed that I will live long",
+          "as": "বৃদ্ধ মানুহে প্ৰাৰ্থনা কৰিলে যে মই দীঘলীয়া জীৱন যাপন কৰিম"
         },
         {
           "en": "The old man told me to live long",
-          "as": "The old man told me to live long"
+          "as": "বৃদ্ধ মানুহে মোক দীঘলীয়া জীৱন যাপন কৰিবলৈ ক'লে"
+        },
+        {
+          "en": "The old man prayed that I might live long",
+          "as": "বৃদ্ধ মানুহে প্ৰাৰ্থনা কৰিলে যে মই দীঘলীয়া জীৱন যাপন কৰিব পাৰোঁ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "a": {
         "en": "A blessing ('may you') becomes 'prayed that + subject + might + verb'.",
         "as": "আশীৰ্বাদ ('may you') → 'prayed that + subject + might + verb'।"
       },
       "explanation": {
-        "en": "The correct indirect form is “The old man prayed that I might live long”. A blessing ('may you') becomes 'prayed that + subject + might + verb'. The other options break the rules of changing direct speech into indirect speech.",
-        "as": "শুদ্ধ পৰোক্ষ ৰূপটো হৈছে “The old man prayed that I might live long”। আশীৰ্বাদ ('may you') → 'prayed that + subject + might + verb'। বাকী বিকল্পবোৰে প্ৰত্যক্ষৰ পৰা পৰোক্ষ উক্তি কৰাৰ নিয়ম উলংঘা কৰে।"
+        "en": "A blessing with 'may you' becomes 'prayed that + subject + might + verb'. 'Will' does not backshift, and 'told me to' turns a blessing into an order.",
+        "as": "'may you'ৰ আশীৰ্বাদ 'prayed that + subject + might + verb' হয়। 'will' backshift নহয়, 'told me to'ই আশীৰ্বাদক আদেশলৈ সলনি কৰে।"
       }
     },
     {
@@ -1543,19 +1543,19 @@
       "options": [
         {
           "en": "He bade his friends goodbye",
-          "as": "He bade his friends goodbye"
+          "as": "তেওঁ তেওঁৰ বন্ধুবোৰক বিদায় দিলে"
         },
         {
-          "en": "He said goodbye to his friends",
-          "as": "He said goodbye to his friends"
+          "en": "He said his friends goodbye",
+          "as": "তেওঁ তেওঁৰ বন্ধুবোৰক বিদায় ক'লে (word order ভুল)"
         },
         {
           "en": "He told goodbye to his friends",
-          "as": "He told goodbye to his friends"
+          "as": "তেওঁ তেওঁৰ বন্ধুবোৰক বিদায় বুলি ক'লে (told goodbye)"
         },
         {
           "en": "He said that goodbye my friends",
-          "as": "He said that goodbye my friends"
+          "as": "তেওঁ ক'লে যে বিদায় মোৰ বন্ধুবোৰ"
         }
       ],
       "correct": 0,
@@ -1564,8 +1564,8 @@
         "as": "বিদায়সূচক 'goodbye' → 'bade + object + goodbye' হয়।"
       },
       "explanation": {
-        "en": "The correct indirect form is “He bade his friends goodbye”. Parting words 'Goodbye' become 'bade + object + goodbye'. The remaining choices do not follow the rules of reported speech.",
-        "as": "শুদ্ধ পৰোক্ষ ৰূপটো হৈছে “He bade his friends goodbye”। বিদায়সূচক 'goodbye' → 'bade + object + goodbye' হয়। আন বিকল্পবোৰে পৰোক্ষ উক্তিৰ নিয়ম মানি চলা নাই।"
+        "en": "The parting word 'goodbye' becomes 'bade + object + goodbye'. 'Said his friends goodbye' has the wrong order, and 'told goodbye' is not English.",
+        "as": "বিদায়ৰ শব্দ 'goodbye' → 'bade + object + goodbye'। 'said his friends goodbye'ৰ শব্দক্রম ভুল, 'told goodbye' ইংৰাজীত নহয়।"
       }
     },
     {
@@ -1576,22 +1576,22 @@
       "options": [
         {
           "en": "He said thanks to my help",
-          "as": "He said thanks to my help"
-        },
-        {
-          "en": "He thanked me for your help",
-          "as": "He thanked me for your help"
-        },
-        {
-          "en": "He thanked that I helped him",
-          "as": "He thanked that I helped him"
+          "as": "তেওঁ মোৰ সহায়ৰ বাবে ধন্যবাদ ক'লে"
         },
         {
           "en": "He thanked me for my help",
-          "as": "He thanked me for my help"
+          "as": "তেওঁ মোক মোৰ সহায়ৰ বাবে ধন্যবাদ দিলে"
+        },
+        {
+          "en": "He thanked that I helped him",
+          "as": "তেওঁ ধন্যবাদ দিলে যে মই তেওঁক সহায় কৰিছোঁ"
+        },
+        {
+          "en": "He thanked me for your help",
+          "as": "তেওঁ মোক তোমাৰ সহায়ৰ বাবে ধন্যবাদ দিলে"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "a": {
         "en": "'Thank you' becomes 'thanked + object', and 'your' changes to 'my'.",
         "as": "'thank you' → 'thanked + object'; 'your' → 'my'।"
@@ -1608,30 +1608,30 @@
       },
       "options": [
         {
-          "en": "Mother advised me never to tell a lie",
-          "as": "Mother advised me never to tell a lie"
-        },
-        {
-          "en": "Mother advised me to never tell a lie",
-          "as": "Mother advised me to never tell a lie"
-        },
-        {
           "en": "Mother told me that never tell a lie",
-          "as": "Mother told me that never tell a lie"
+          "as": "মাকৰে মোক ক'লে যে কেতিয়াও মিছা নক'বা"
+        },
+        {
+          "en": "Mother advised me never tell a lie",
+          "as": "মাকৰে মোক কেতিয়াও মিছা নক'বলৈ পৰামৰ্শ দিলে (never tell)"
+        },
+        {
+          "en": "Mother advised me never to tell a lie",
+          "as": "মাকৰে মোক কেতিয়াও মিছা নক'বলৈ পৰামৰ্শ দিলে"
         },
         {
           "en": "Mother advised me that I never tell a lie",
-          "as": "Mother advised me that I never tell a lie"
+          "as": "মাকৰে মোক পৰামৰ্শ দিলে যে মই কেতিয়াও মিছা নকওঁ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "A negative advice becomes 'advised + object + never to + verb'.",
         "as": "নেতিবাচক উপদেশ 'advised + object + never to + verb' হয়।"
       },
       "explanation": {
-        "en": "The correct indirect form is “Mother advised me never to tell a lie”. A negative advice becomes 'advised + object + never to + verb'. The other options break the rules of changing direct speech into indirect speech.",
-        "as": "শুদ্ধ পৰোক্ষ ৰূপটো হৈছে “Mother advised me never to tell a lie”। নেতিবাচক উপদেশ 'advised + object + never to + verb' হয়। বাকী বিকল্পবোৰে প্ৰত্যক্ষৰ পৰা পৰোক্ষ উক্তি কৰাৰ নিয়ম উলংঘা কৰে।"
+        "en": "Negative advice takes 'advised + object + never + to + verb'. B drops 'to', and C/D keep a 'that' clause that the verb 'advise' does not take here.",
+        "as": "নঞৰ্থক পৰামৰ্শ 'advised + object + never + to + verb' হয়। B-ত 'to' নাই, C/D-ত 'advise'ৰ লগত নলগা 'that' clause আছে।"
       }
     },
     {
@@ -1642,19 +1642,19 @@
       "options": [
         {
           "en": "He said that he saw the Taj Mahal last year",
-          "as": "He said that he saw the Taj Mahal last year"
+          "as": "তেওঁ ক'লে যে তেওঁ যোৱা বছৰ তাজমহল দেখিছিল"
         },
         {
           "en": "He said that he had saw the Taj Mahal the previous year",
-          "as": "He said that he had saw the Taj Mahal the previous year"
+          "as": "তেওঁ ক'লে যে তেওঁ আগৰ বছৰ তাজমহল দেখিছিল (had saw)"
         },
         {
           "en": "He said that he has seen the Taj Mahal last year",
-          "as": "He said that he has seen the Taj Mahal last year"
+          "as": "তেওঁ ক'লে যে তেওঁ যোৱা বছৰ তাজমহল দেখিছে"
         },
         {
           "en": "He said that he had seen the Taj Mahal the previous year",
-          "as": "He said that he had seen the Taj Mahal the previous year"
+          "as": "তেওঁ ক'লে যে তেওঁ আগৰ বছৰ তাজমহল দেখিছিল"
         }
       ],
       "correct": 3,
@@ -1674,23 +1674,23 @@
       },
       "options": [
         {
-          "en": "She asked him who was he",
-          "as": "She asked him who was he"
+          "en": "She asked him who he was",
+          "as": "তাই তেওঁক সোধিলে যে তেওঁ কোন আছিল"
         },
         {
           "en": "She asked him who are you",
-          "as": "She asked him who are you"
+          "as": "তাই তেওঁক সোধিলে যে তেওঁ কোন (are you)"
         },
         {
-          "en": "She asked him who he was",
-          "as": "She asked him who he was"
+          "en": "She asked him who was he",
+          "as": "তাই তেওঁক সোধিলে যে তেওঁ কোন আছিল (was he)"
         },
         {
           "en": "She asked him that who he was",
-          "as": "She asked him that who he was"
+          "as": "তাই তেওঁক সোধিলে যে কোন তেওঁ আছিল (that who)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "a": {
         "en": "'Who' question keeps the question word but takes statement order: 'who he was'.",
         "as": "'who' প্ৰশ্নত question word থাকে, statement ক্ৰম হয়: 'who he was'।"
@@ -1708,22 +1708,22 @@
       "options": [
         {
           "en": "He said that he came here yesterday",
-          "as": "He said that he came here yesterday"
-        },
-        {
-          "en": "He said that he had come here yesterday",
-          "as": "He said that he had come here yesterday"
-        },
-        {
-          "en": "He said that he had came there the previous day",
-          "as": "He said that he had came there the previous day"
+          "as": "তেওঁ ক'লে যে তেওঁ ইয়াত যোৱাকালি আহিছিল"
         },
         {
           "en": "He said that he had come there the previous day",
-          "as": "He said that he had come there the previous day"
+          "as": "তেওঁ ক'লে যে তেওঁ তাত আগৰ দিনা আহিছিল"
+        },
+        {
+          "en": "He said that he had came there the previous day",
+          "as": "তেওঁ ক'লে যে তেওঁ তাত আগৰ দিনা আহিছিল (had came)"
+        },
+        {
+          "en": "He said that he had come here yesterday",
+          "as": "তেওঁ ক'লে যে তেওঁ ইয়াত যোৱাকালি আহিছিল (here)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "a": {
         "en": "'Came'→'had come', 'here'→'there', and 'yesterday'→'the previous day'.",
         "as": "'came' → 'had come', 'here' → 'there', 'yesterday' → 'the previous day'।"
@@ -1740,30 +1740,30 @@
       },
       "options": [
         {
-          "en": "He said that the sun sets in the west",
-          "as": "He said that the sun sets in the west"
-        },
-        {
-          "en": "He said that the sun set in the west",
-          "as": "He said that the sun set in the west"
-        },
-        {
           "en": "He said that the sun had set in the west",
-          "as": "He said that the sun had set in the west"
+          "as": "তেওঁ ক'লে যে সূৰ্য পশ্চিমে অস্ত গৈছিল"
+        },
+        {
+          "en": "He said that the sun was setting in the west",
+          "as": "তেওঁ ক'লে যে সূৰ্য পশ্চিমে অস্ত যাই আছিল"
+        },
+        {
+          "en": "He said that the sun sets in the west",
+          "as": "তেওঁ ক'লে যে সূৰ্য পশ্চিমে অস্ত যায়"
         },
         {
           "en": "He says that the sun set in the west",
-          "as": "He says that the sun set in the west"
+          "as": "তেওঁ কয় যে সূৰ্য পশ্চিমে অস্ত গৈছিল"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "A universal truth does not change its tense in indirect speech.",
         "as": "সাৰ্বজনীন সত্য indirect speechত কাল সলনি নকৰে।"
       },
       "explanation": {
-        "en": "The correct indirect form is “He said that the sun sets in the west”. A universal truth does not change its tense in indirect speech. The remaining choices do not follow the rules of reported speech.",
-        "as": "শুদ্ধ পৰোক্ষ ৰূপটো হৈছে “He said that the sun sets in the west”। সাৰ্বজনীন সত্য indirect speechত কাল সলনি নকৰে। আন বিকল্পবোৰে পৰোক্ষ উক্তিৰ নিয়ম মানি চলা নাই।"
+        "en": "A universal truth keeps the present tense: 'the sun sets in the west'. 'Was setting' and 'had set' change the fact, and 'says ... set' mixes the reporting tenses.",
+        "as": "সাৰ্বজনীন সত্যৰ বাবে বৰ্তমান কাল থাকে: 'the sun sets in the west'। 'was setting'/'had set'ই তথ্য সলনি কৰে, 'says ... set'ই reporting tense মিহলায়।"
       }
     },
     {
@@ -1774,22 +1774,22 @@
       "options": [
         {
           "en": "He said that he liked a cup of tea",
-          "as": "He said that he liked a cup of tea"
-        },
-        {
-          "en": "He said that he would like a cup of tea",
-          "as": "He said that he would like a cup of tea"
-        },
-        {
-          "en": "He said that I would like a cup of tea",
-          "as": "He said that I would like a cup of tea"
+          "as": "তেওঁ ক'লে যে তেওঁ এক কাপ চাহ ভাল পাইছিল (liked)"
         },
         {
           "en": "He said that he will like a cup of tea",
-          "as": "He said that he will like a cup of tea"
+          "as": "তেওঁ ক'লে যে তেওঁ এক কাপ চাহ ভাল পাব (will)"
+        },
+        {
+          "en": "He said that I would like a cup of tea",
+          "as": "তেওঁ ক'লে যে মই এক কাপ চাহ ভাল পাব"
+        },
+        {
+          "en": "He said that he would like a cup of tea",
+          "as": "তেওঁ ক'লে যে তেওঁ এক কাপ চাহ ভাল পাব"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "a": {
         "en": "'Would' does not change after a past reporting verb.",
         "as": "past reporting verbৰ পিছত 'would' সলনি নহয়।"
@@ -1806,23 +1806,23 @@
       },
       "options": [
         {
-          "en": "The doctor advised me to took that medicine twice a day",
-          "as": "The doctor advised me to took that medicine twice a day"
+          "en": "The doctor advised me to take that medicine twice a day",
+          "as": "ডাক্তৰে মোক সেই ঔষধ দিনত দুবাৰকৈ খাবলৈ পৰামৰ্শ দিলে"
         },
         {
           "en": "The doctor advised me that take this medicine twice a day",
-          "as": "The doctor advised me that take this medicine twice a day"
+          "as": "ডাক্তৰে মোক পৰামৰ্শ দিলে যে সেই ঔষধ দিনত দুবাৰকৈ খোৱা"
         },
         {
-          "en": "The doctor advised me to take that medicine twice a day",
-          "as": "The doctor advised me to take that medicine twice a day"
+          "en": "The doctor advised me to took that medicine twice a day",
+          "as": "ডাক্তৰে মোক সেই ঔষধ দিনত দুবাৰকৈ খাবলৈ পৰামৰ্শ দিলে (took)"
         },
         {
           "en": "The doctor told me take that medicine twice a day",
-          "as": "The doctor told me take that medicine twice a day"
+          "as": "ডাক্তৰে মোক সেই ঔষধ দিনত দুবাৰকৈ খাবলৈ ক'লে (told me take)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "a": {
         "en": "'This' becomes 'that' and the imperative becomes 'advised + me + to + take'.",
         "as": "'this' → 'that'; আদেশাত্মক 'advised + me + to + take' হয়।"
@@ -1840,22 +1840,22 @@
       "options": [
         {
           "en": "He asked me if I ate my lunch",
-          "as": "He asked me if I ate my lunch"
-        },
-        {
-          "en": "He asked me did I eat my lunch",
-          "as": "He asked me did I eat my lunch"
+          "as": "তেওঁ মোক সোধিলে যে মই মোৰ দুপৰীয়াৰ খানা খাইছিলোঁ নেকি (ate)"
         },
         {
           "en": "He asked me if I had eaten my lunch",
-          "as": "He asked me if I had eaten my lunch"
+          "as": "তেওঁ মোক সোধিলে যে মই মোৰ দুপৰীয়াৰ খানা খাইছিলোঁ নেকি"
+        },
+        {
+          "en": "He asked me did I eat my lunch",
+          "as": "তেওঁ মোক সোধিলে যে মই মোৰ দুপৰীয়াৰ খানা খাইছিলোঁ নেকি (did I)"
         },
         {
           "en": "He asked me if I have eaten my lunch",
-          "as": "He asked me if I have eaten my lunch"
+          "as": "তেওঁ মোক সোধিলে যে মই মোৰ দুপৰীয়াৰ খানা খাইছোঁ নেকি (have)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "a": {
         "en": "'Did you eat' (simple past question) becomes 'if I had eaten' (past perfect).",
         "as": "'did you eat' → 'if I had eaten' হয়।"
@@ -1872,23 +1872,23 @@
       },
       "options": [
         {
-          "en": "She said that she had bought a new sari",
-          "as": "She said that she had bought a new sari"
+          "en": "She said that she bought a new sari",
+          "as": "তাই ক'লে যে তাই এখন নতুন চাদৰ কিনিছিল (bought)"
         },
         {
           "en": "She said that she has bought a new sari",
-          "as": "She said that she has bought a new sari"
+          "as": "তাই ক'লে যে তাই এখন নতুন চাদৰ কিনিছে (has)"
         },
         {
-          "en": "She said that she bought a new sari",
-          "as": "She said that she bought a new sari"
+          "en": "She said that she had bought a new sari",
+          "as": "তাই ক'লে যে তাই এখন নতুন চাদৰ কিনিছিল"
         },
         {
           "en": "She said that she had buy a new sari",
-          "as": "She said that she had buy a new sari"
+          "as": "তাই ক'লে যে তাই এখন নতুন চাদৰ কিনিছিল (had buy)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "a": {
         "en": "'Have bought' (present perfect) becomes 'had bought' (past perfect).",
         "as": "'have bought' → 'had bought' হয়।"
@@ -1906,22 +1906,22 @@
       "options": [
         {
           "en": "that",
-          "as": "that"
+          "as": "that (যে)"
         },
         {
           "en": "what",
-          "as": "what"
-        },
-        {
-          "en": "if or whether",
-          "as": "if বা whether"
+          "as": "what (কি)"
         },
         {
           "en": "to",
-          "as": "to"
+          "as": "to (লৈ)"
+        },
+        {
+          "en": "if or whether",
+          "as": "if or whether (যদি বা নেকি)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "a": {
         "en": "Yes/no questions are reported with 'if' or 'whether'.",
         "as": "yes/no প্ৰশ্ন 'if' বা 'whether'ৰে ব্যক্ত হয়।"
@@ -1939,19 +1939,19 @@
       "options": [
         {
           "en": "He exclaimed that the sky was very beautiful",
-          "as": "He exclaimed that the sky was very beautiful"
+          "as": "তেওঁ ক'লে যে আকাশখন বৰ ধুনীয়া আছিল"
         },
         {
           "en": "He said how beautiful the sky was",
-          "as": "He said how beautiful the sky was"
+          "as": "তেওঁ ক'লে যে আকাশখন কেনে ধুনীয়া আছিল (said how)"
         },
         {
           "en": "He exclaimed that the sky is very beautiful",
-          "as": "He exclaimed that the sky is very beautiful"
+          "as": "তেওঁ ক'লে যে আকাশখন বৰ ধুনীয়া (is)"
         },
         {
           "en": "He asked that the sky was beautiful",
-          "as": "He asked that the sky was beautiful"
+          "as": "তেওঁ সোধিলে যে আকাশখন ধুনীয়া আছিল"
         }
       ],
       "correct": 0,
@@ -1972,22 +1972,22 @@
       "options": [
         {
           "en": "He requested me to not disturb him",
-          "as": "He requested me to not disturb him"
-        },
-        {
-          "en": "He told me that do not disturb him",
-          "as": "He told me that do not disturb him"
-        },
-        {
-          "en": "He requested me not to disturbed him",
-          "as": "He requested me not to disturbed him"
+          "as": "তেওঁ মোক তেওঁক নিবিচলিত কৰিবলৈ অনুৰোধ কৰিলে (to not)"
         },
         {
           "en": "He requested me not to disturb him",
-          "as": "He requested me not to disturb him"
+          "as": "তেওঁ মোক তেওঁক নিবিচলিত নকৰিবলৈ অনুৰোধ কৰিলে"
+        },
+        {
+          "en": "He requested me not to disturbed him",
+          "as": "তেওঁ মোক তেওঁক নিবিচলিত কৰিবলৈ অনুৰোধ কৰিলে (disturbed)"
+        },
+        {
+          "en": "He told me that do not disturb him",
+          "as": "তেওঁ মোক ক'লে যে তেওঁক নিবিচলিত নকৰিবা"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "a": {
         "en": "A polite negative request becomes 'requested + me + not + to + disturb'.",
         "as": "সৌজন্য নেতিবাচক অনুৰোধ 'requested + me + not + to + disturb' হয়।"
@@ -2005,22 +2005,22 @@
       "options": [
         {
           "en": "told me",
-          "as": "told me"
-        },
-        {
-          "en": "asked me",
-          "as": "asked me"
+          "as": "told me (মোক ক'লে)"
         },
         {
           "en": "said me",
-          "as": "said me"
+          "as": "said me (মোক ক'লে — ভুল)"
+        },
+        {
+          "en": "asked me",
+          "as": "asked me (মোক সোধিলে)"
         },
         {
           "en": "requested to me",
-          "as": "requested to me"
+          "as": "requested to me (মোক অনুৰোধ — ভুল)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "Interrogative sentences are reported with 'ask/enquire/inquire'.",
         "as": "প্ৰশ্নবোধক বাক্য 'ask/enquire/inquire'ৰে ব্যক্ত হয়।"
@@ -2037,23 +2037,23 @@
       },
       "options": [
         {
-          "en": "She asked me whose book that was",
-          "as": "She asked me whose book that was"
+          "en": "She asked me that whose book it was",
+          "as": "তাই মোক সোধিলে যে কোন কিতাপ আছিল (that whose)"
         },
         {
           "en": "She asked me whose book was that",
-          "as": "She asked me whose book was that"
+          "as": "তাই মোক সোধিলে যে সেইখন কাৰ কিতাপ আছিল (was that)"
         },
         {
           "en": "She asked me whose book is this",
-          "as": "She asked me whose book is this"
+          "as": "তাই মোক সোধিলে যে এইখন কাৰ কিতাপ (is this)"
         },
         {
-          "en": "She asked me that whose book it was",
-          "as": "She asked me that whose book it was"
+          "en": "She asked me whose book that was",
+          "as": "তাই মোক সোধিলে যে সেইখন কাৰ কিতাপ আছিল"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'This'→'that', 'is'→'was', and the order becomes statement order.",
         "as": "'this' → 'that', 'is' → 'was'; শব্দক্ৰম statement হয়।"
