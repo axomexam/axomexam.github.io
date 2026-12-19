@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 465 ledgers (batch numbers 1 to 466, **383 was never used**) |
+| Audited with a ledger | 466 ledgers (batch numbers 1 to 467, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 17 files, 425 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-3 done, 7 left), then `science/physics` (10) |
-| Questions scanned | 16,291 |
+| Left | 16 files, 400 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-4 done, 6 left), then `science/physics` (10) |
+| Questions scanned | 16,316 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,065 |
+| Explanations improved | 14,090 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/chemistry/set-4.json` (batch 467) |
+| Next file, alphabetically | `data/mock-test/science/chemistry/set-5.json` (batch 468) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,27 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 467, the page's spelling is sulfate, not sulphate
+
+`science/chemistry/set-4.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 precision spelling, 13 Assamese formula fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The Hard water page uses sulfate.** Q12 said sulphates; the page says calcium sulfate and magnesium
+  sulfate. The option now uses the page's spelling. The key index did not change.
+- **The Zinc page does not say hydrogen is evolved.** It says zinc dissolves in hydrochloric acid to give
+  zinc chloride. Q5 uses the Single displacement reaction page, which gives Zn + 2HCl -> ZnCl2 + H2 and
+  says metals react with acids to form salts and hydrogen gas.
+- **Limewater's formula is written with a space.** Calcium hydroxide gives "ca(oh) 2"; the answer
+  Ca(OH)2 matches its tokens.
+- **Three lead lists are split by links or templates.** Q0 quotes the short description "aqueous
+  solution of hydrogen chloride", Q18 quotes "c2h5oh" from the reaction equation, and Q19 quotes
+  "methanol acquired the name wood alcohol".
+- **Thirteen option sets or stems had bare formulae.** HCl, Ca(OH)2, CaCO3, C2H5OH, C6H6 and the rest now
+  carry Assamese readings in brackets; Q5 and Q24 stems also. 51 Assamese fields carry a formula with
+  its reading; none is bare Latin only.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 102-162 and
+  AS 100-145, with AS >= 0.91 x EN.
 
 ### Batch 466, চিহ্ন is a sign, not lead
 
