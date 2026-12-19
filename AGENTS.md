@@ -7148,6 +7148,22 @@ items were written during batches 175 to 211 and still apply.
 | Structural fixes (answer text did not match its option) | 3,655 (batch 486: analytical-chemistry Q0's "exact volume in a titration" had two true options, pipette and burette, so the stem was narrowed to "delivers the titrant and measures the volume run in"; Q64-66 and Q78's group reagents were not in the qualitative-analysis page, so the four slots were moved to the page's own six-group/common-reagent/HCl/DMG facts; Q32's "tongs are iron" had no page, so the slot asks what crucibles are made of (clay); Q39 "violet" became the page's "lilac"; Q60 "reddish brown" became the NaOH page's "yellow/brown"; Q157 visible 400-700 became the page's 380-750; Q158 UV 200-400 became 190-400; Q168's fingerprint region had no page, so the slot asks which radiation IR uses; Q186/Q188/Q192/Q199/Q201/Q204/Q208's gravimetric steps were moved to the page's own procedure; Q206 "scarlet" became "bright red"; Q228 "gross error" had no page, so the slot asks for an outlier; Q45's hydrogen pop had no page, so the slot asks metal + acid; eleven stems were reworded to clear crosscheck rule A after their answers were shortened to page wording; the second strict pass caught 18 answers that had stopped answering their own stem — Q30 process for apparatus, Q91 name for formula, Q103 noun for reason, Q116 definition for formula, Q138 term for definition, Q141 one factor for the dependencies, Q160 quantity for the name, Q172 technique for principle, Q191/Q203/Q214 circular, Q192 quantity for reason, Q198 property for advantage, Q207 product for method, Q221 category for cause, Q242 definition for example, Q249 ambiguous between bicarbonate and phosphate, Q34 why-rinse answered with the burette's job; and the full-file scan caught nine more — Q26 apparatus answered with a purpose, Q39 metal answered with a colour, Q46/Q51 sulphate also gives white with silver nitrate, Q70 gas question with method-phrase distractors, Q84 difference answered with one term, Q158 concern answered with a range, Q189 substance question with purpose-phrase distractors, Q223 error question with "an error caused by" distractors) |
 | Explanations improved | 14,995 |
 
+### Full-file scan rule (owner, 19 December 2026)
+
+- **One file = one batch.** A file is completed inside its own batch. Never split one file across two
+  batches, and never close a batch while part of its file is still unread.
+- **Large files are read in chunks of 50.** If a file has more questions than one sitting, divide it into
+  50-question chunks (50, 50, 50, ...) and scan every chunk before the batch is called complete. A
+  250-question file is five chunks; 300 questions is six.
+- **Judge every option, not just the keyed one.** In each chunk check all four options: a second true
+  option, a distractor of the wrong category, a unit or qualifier that does not match the stem, a circular
+  answer, and an answer that is not the kind of thing the stem asks for (apparatus, metal, formula,
+  example, reason, cause, substance, error).
+- **The last chunk is the gate.** The batch closes only after the final chunk has passed `audit_file`,
+  `crosscheck`, `deep_check`, `verify_quotes`, `answer_positions`, `no_removal` and `verified_coverage`.
+- **A later defect reopens the batch.** If any later pass finds a defect in the file, reopen the batch and
+  rescan the whole file end to end before calling it complete again. Do not patch only the one question.
+
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
