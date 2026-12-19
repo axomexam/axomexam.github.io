@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 519 | 290 | 19854 | 891 | 5090 | 15491 | 1045 |
+| 520 | 291 | 19896 | 891 | 5132 | 15493 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -530,6 +530,7 @@ every change, question by question with the old text and the new text, is in
 | 518 | `simplification.json` | 50 | 0 | 0 | 0 | 0 |
 | 519 | `statistics.json` | 50 | 0 | 50 | 50 | 0 |
 | 520 | `surds-and-indices.json` | 86 | 9 | 86 | 86 | 0 |
+| 521 | `time-and-work.json` | 42 | 0 | 42 | 2 | 0 |
 
 ## What was wrong, batch by batch
 
