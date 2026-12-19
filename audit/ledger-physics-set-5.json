@@ -1,0 +1,92 @@
+{
+ "batch": 478,
+ "file": "data/mock-test/science/physics/set-5.json",
+ "subject": "Science (Physics, Set 5, electricity, space, mechanics, heat)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 1,
+  "structural": 1,
+  "over_claim": 0,
+  "precision": 3,
+  "duplicate_fact": 0,
+  "defects_total": 40,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 1,
+  "structural_fixes": 1,
+  "total_corrections": 40,
+  "explanation_rewrites": 25,
+  "language_fixes": 10,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "Q9's keyed value was outdated: India's household supply is 230 V, not 220 V, so option B and the explanation now say 230 V (key index unchanged). Q19 had a negative stem ('which is not a unit of energy'), banned by rule E, and became 'which is a unit of force' with the same key (Newton). Q5's compact formula, Q14's '24 hours' and Q24's 'Human body temperature' were reworded to the pages' 'H = I² × R × t', 'One sidereal day' and 'Body temperature'. Ten Assamese language fixes and all 25 explanations."
+ },
+ "defects": [
+  {"q": 9, "type": "wrong_figure", "detail": "220 V was outdated; India is 230 V, 50 Hz"},
+  {"q": 19, "type": "structural", "detail": "negative stem 'not a unit of energy' rewritten as 'a unit of force'"},
+  {"q": 5, "type": "precision", "detail": "'H = I²Rt' written as 'H = I² × R × t' so the deep check can read it"},
+  {"q": 14, "type": "precision", "detail": "'24 hours' reworded to 'One sidereal day' (page wording)"},
+  {"q": 24, "type": "precision", "detail": "'Human body temperature' reworded to 'Body temperature' (page wording)"},
+  {"q": 0, "type": "language", "detail": "SI and V/J/C were bare Latin"},
+  {"q": 3, "type": "language", "detail": "kWh was mixed with a Bengali shortening"},
+  {"q": 4, "type": "language", "detail": "kWh was bare Latin"},
+  {"q": 5, "type": "language", "detail": "the four formulas were bare Latin"},
+  {"q": 8, "type": "language", "detail": "AC was bare Latin"},
+  {"q": 9, "type": "language", "detail": "AC was bare Latin"},
+  {"q": 11, "type": "language", "detail": "LED was bare Latin"},
+  {"q": 18, "type": "language", "detail": "p = mv and v = 0 were bare Latin"},
+  {"q": 19, "type": "language", "detail": "SI was bare Latin"},
+  {"q": 22, "type": "language", "detail": "ΔQ = ΔU + ΔW was bare Latin"},
+  {"q": "0-24", "type": "tautology", "detail": "6 of 25 explanations failed; all 25 were rewritten"}
+ ],
+ "factual": {
+  "wrong_keys": [{"q": 9, "was": "220 V", "now": "230 V", "source": "https://en.wikipedia.org/wiki/Mains_electricity_by_country", "quote": "230 v, 50 hz"}],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [{"q": 19, "was": "Which of the following is not a unit of energy?", "now": "Which of the following is a unit of force?"}],
+  "option_rewrites": [],
+  "precision_rewrites": [
+   {"q": 5, "was": "H = I²Rt", "now": "H = I² × R × t"},
+   {"q": 14, "was": "24 hours", "now": "One sidereal day"},
+   {"q": 24, "was": "Human body temperature", "now": "Body temperature"}
+  ],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 10,
+  "wrong_glosses": [],
+  "note": "18 Assamese fields carry a formula or symbol with its reading. Digits are ASCII."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.73), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 478,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(478), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "india": "the Mains electricity by country page lists India as 230 V, 50 Hz",
+  "series": "the Series and parallel circuits page says each series component has the same current",
+  "parallel": "the page says parallel components have both leads on the same wires",
+  "joule": "the Joule heating page says the power equals resistance times the square of the current",
+  "geostationary": "the Geostationary orbit page says one sidereal day",
+  "clinical": "the Thermometer page says the clinical thermometer gives a body temperature reading",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases"
+ }
+}

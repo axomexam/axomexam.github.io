@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 476 | 253 | 16566 | 700 | 3595 | 14340 | 1045 |
+| 477 | 253 | 16591 | 701 | 3596 | 14365 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -487,6 +487,7 @@ every change, question by question with the old text and the new text, is in
 | 475 | `set-2.json` | 25 | 0 | 0 | 25 | 0 |
 | 476 | `set-3.json` | 25 | 0 | 1 | 25 | 0 |
 | 477 | `set-4.json` | 25 | 0 | 0 | 25 | 0 |
+| 478 | `set-5.json` | 25 | 1 | 1 | 25 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1573,4 +1574,8 @@ Q24 was keyed North. Renaming South as East is a quarter turn anticlockwise, whi
 **Batch 446 — `set-3.json`**
 
 Q23 had two correct options. EDUCATION holds a single N as well as a single C, so NATION could not be formed either, and the letter count confirms it. NATION was replaced by ACTION and the negative stem became a positive question about a missing letter. Five stems listed their members, one printed Mother, four option sets carried bare letters, and 16 of 25 explanations failed.
+
+**Batch 478 — `set-5.json`**
+
+Q9's keyed value was outdated: India's household supply is 230 V, not 220 V, so option B and the explanation now say 230 V (key index unchanged). Q19 had a negative stem ('which is not a unit of energy'), banned by rule E, and became 'which is a unit of force' with the same key (Newton). Q5's compact formula, Q14's '24 hours' and Q24's 'Human body temperature' were reworded to the pages' 'H = I² × R × t', 'One sidereal day' and 'Body temperature'. Ten Assamese language fixes and all 25 explanations.
 

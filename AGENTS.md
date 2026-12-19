@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 476 ledgers (batch numbers 1 to 477, **383 was never used**) |
+| Audited with a ledger | 477 ledgers (batch numbers 1 to 478, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 6 files, 150 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-4 done, 6 left) |
-| Questions scanned | 16,566 |
-| Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,595 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,340 |
+| Left | 5 files, 125 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-5 done, 5 left) |
+| Questions scanned | 16,591 |
+| Wrong answers fixed | 701, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,596 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 14,365 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/physics/set-5.json` (batch 478) |
+| Next file, alphabetically | `data/mock-test/science/physics/set-6.json` (batch 479) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,26 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 478, a textbook value can be out of date
+
+`science/physics/set-5.json`, deep mode: **1 wrong keyed value**, **0 unsourced claims**, **1 structural fix**,
+3 precision wordings, 10 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q9 said 220 V; India is 230 V.** The India row on Mains electricity by country says "230 V, 50 Hz".
+  The option and explanation now say 230 V; the key index stays B, so the spread is unchanged. A value
+  repeated in every textbook can still be outdated.
+- **Q19 was a negative stem.** "Which is not a unit of energy?" is banned by rule E. It is now "Which
+  is a unit of force?", same key Newton, same distractors.
+- **Q5's compact formula failed the deep check.** "H = I²Rt" is one word, "i2rt", not on the page. The
+  option is now "H = I² × R × t"; the meaning is identical.
+- **Q14 needed the page's term.** The Geostationary orbit page says "one sidereal day", not "24 hours";
+  the option now says that, and the explanation gives the 24-hour approximation.
+- **Q24 needed "body temperature", not "human body temperature".**
+- **Q1/Q2 are two sentences on one page.** Series: "each component has the same electric current
+  through it". Parallel: "both leads of each connected to the same wires".
+- **Q21's exact sentence starts "pressure measurement is ...".** "pressure is ..." is a MISS.
+- **Explanations.** 6 of 25 failed; all 25 were rewritten, EN 100-150, AS 100-124.
 
 ### Batch 477, the answer can be on a neighbouring page
 
