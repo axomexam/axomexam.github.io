@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 512 | 283 | 19441 | 882 | 4813 | 15233 | 1045 |
+| 513 | 284 | 19483 | 882 | 4818 | 15238 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -523,6 +523,7 @@ every change, question by question with the old text and the new text, is in
 | 511 | `partnership.json` | 42 | 0 | 2 | 2 | 0 |
 | 512 | `percentage.json` | 50 | 0 | 50 | 50 | 0 |
 | 513 | `pipes-and-cisterns.json` | 42 | 1 | 8 | 8 | 0 |
+| 514 | `problems-on-ages.json` | 42 | 0 | 5 | 5 | 0 |
 
 ## What was wrong, batch by batch
 
