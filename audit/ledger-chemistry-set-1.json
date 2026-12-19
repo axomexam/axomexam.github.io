@@ -1,0 +1,84 @@
+{
+ "batch": 464,
+ "file": "data/mock-test/science/chemistry/set-1.json",
+ "subject": "Science (Chemistry, Set 1, symbols, formulae, acids, atomic structure)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 1,
+  "duplicate_fact": 0,
+  "defects_total": 32,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 32,
+  "explanation_rewrites": 25,
+  "language_fixes": 6,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong key, no unsourced claim and no structural defect. The work was language plus one qualifier: Na, H2O, NaCl and CH4 were bare Latin in the Assamese options, so each now carries its Assamese reading; pH and SI were bare Latin in Assamese stems and are now পি এইচ and এছ আই. Q20 now says first periodic table to become generally accepted. All 25 explanations failed and were rewritten; several Assamese ones needed extra passes to reach 100 characters."
+ },
+ "defects": [
+  {"q": 0, "type": "language", "detail": "Assamese options were bare Latin symbols Na, So, Sd, S; now Na (এন এ) and so on"},
+  {"q": 1, "type": "language", "detail": "Assamese options were bare Latin formulae HO, H2O, H2O2, OH; now with Assamese readings"},
+  {"q": 4, "type": "language", "detail": "pH was bare Latin in the Assamese stem; now পি এইচ"},
+  {"q": 8, "type": "language", "detail": "Assamese options were bare Latin formulae NaCl, KCl, Na2CO3, CaCO3; now with Assamese readings"},
+  {"q": 16, "type": "language", "detail": "SI was bare Latin in the Assamese stem; now এছ আই"},
+  {"q": 20, "type": "precision", "detail": "the page says first periodic table to become generally accepted, and earlier arrangements existed"},
+  {"q": 24, "type": "language", "detail": "Assamese options were bare Latin formulae CH4, C2H6, C2H4, C3H8; now with Assamese readings"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [20],
+  "option_rewrites": [],
+  "language_option_rewrites": [0, 1, 8, 24],
+  "language_stem_rewrites": [4, 16],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 6,
+  "wrong_glosses": [],
+  "note": "21 Assamese fields carry a chemical symbol with its Assamese reading in brackets, for example Na (এন এ); no field is bare Latin only. pH and SI are transliterated in the Assamese stems. No two options in one question share a gloss."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.89), every AS explanation >= 100 chars, digits ASCII, every chemical symbol carries an Assamese reading",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 464,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(464), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "symbols_glossed": "Na, H2O, NaCl and CH4 now read Na (এন এ), H2O (এইচ 2 অ’), NaCl (এন এ চি এল) and CH4 (চি এইচ 4)",
+  "ph_si": "pH and SI were bare Latin in Assamese stems; they now read পি এইচ and এছ আই",
+  "periodic_table_qualifier": "the page says the first periodic table to become generally accepted was Mendeleev's in 1869; the stem now carries that qualifier",
+  "avogadro_source": "the Avogadro constant lead is not in the extracted text, so Q17 uses the Mole (unit) value 6.02214076",
+  "hydrogen_lead": "the Hydrogen lead has nbsp templates between symbol and number, so Q21 uses the Atomic number sentence about atomic numbers from 1 for hydrogen",
+  "fire_extinguisher": "the page lists co2 among extinguishing agents and says carbon dioxide extinguishes fire mainly by displacing oxygen",
+  "noble_gas": "the Noble gas page says neon, like all noble gases, has a full valence shell",
+  "atomic_number_fragment": "the Atomic number sentence has (n p) in the middle, so the quote uses the second half about the number of protons",
+  "methane_template": "the Methane sentence has chem2 before ch4, so the quote stops at the chemical formula",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

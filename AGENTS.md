@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 462 ledgers (batch numbers 1 to 463, **383 was never used**) |
+| Audited with a ledger | 463 ledgers (batch numbers 1 to 464, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 20 files, 500 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. Next `science/chemistry` (10), then `science/physics` (10) |
-| Questions scanned | 16,216 |
+| Left | 19 files, 475 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (set 1 done, 9 left), then `science/physics` (10) |
+| Questions scanned | 16,241 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,990 |
+| Explanations improved | 14,015 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/chemistry/set-1.json` (batch 464) |
+| Next file, alphabetically | `data/mock-test/science/chemistry/set-2.json` (batch 465) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,29 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 464, chemical symbols keep the symbol but gain an Assamese reading
+
+`science/chemistry/set-1.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 precision qualifier, 6 Assamese language fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Bare Latin symbols in the Assamese options.** Na, H2O, NaCl and CH4 were identical to the English
+  option, so the gate read them as untranslated. Each now keeps the symbol and adds its Assamese reading
+  in brackets - Na (এন এ), H2O (এইচ 2 অ’), NaCl (এন এ চি এল), CH4 (চি এইচ 4) - the same pattern as
+  SEBI in batch 284. pH and SI in Assamese stems became পি এইচ and এছ আই.
+- **"First arranged" was too strong.** The Periodic table page says "the first periodic table to become
+  generally accepted was that of the Russian chemist Dmitri Mendeleev in 1869". Earlier arrangements
+  existed, so Q20 now carries that qualifier.
+- **The Avogadro constant lead is not in the extracted text.** The 6.02214076 value comes from the
+  Mole (unit) page, which says one mole is an aggregate of exactly that many elementary entities.
+- **The Hydrogen lead has nbsp templates** between the symbol and the number, so Q21's first-element
+  quote comes from Atomic number: "the natural elements have atomic numbers from 1 for hydrogen to
+  92 for uranium."
+- **Template fragments to step around.** Q18's Atomic number sentence has (n p) in the middle, so the
+  quote uses its second half; Q24's Methane sentence has chem2 before ch4, so the quote stops at
+  "has the chemical formula".
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 103-119 and
+  AS 101-120, with AS >= 0.89 x EN.
 
 ### Batch 463, the greenhouse effect has two main gases
 
