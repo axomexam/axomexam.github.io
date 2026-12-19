@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 474 ledgers (batch numbers 1 to 475, **383 was never used**) |
+| Audited with a ledger | 475 ledgers (batch numbers 1 to 476, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 8 files, 200 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-2 done, 8 left) |
-| Questions scanned | 16,516 |
+| Left | 7 files, 175 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-3 done, 7 left) |
+| Questions scanned | 16,541 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,594 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,290 |
+| Structural fixes (answer text did not match its option) | 3,595 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 14,315 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/physics/set-3.json` (batch 476) |
+| Next file, alphabetically | `data/mock-test/science/physics/set-4.json` (batch 477) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,28 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 476, an explanation can be wrong while the key is right
+
+`science/physics/set-3.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **1 structural fix**,
+1 over-claim fixed, 1 precision wording, 1 Assamese gloss fix, **0 swaps**, **25 of 25 sourced**,
+blind **25/25**.
+
+- **Q3's explanation was false while its key was right.** It said "exactly 746 W in the metric (SI)
+  convention". Horsepower gives 1 hp ≈ 745.7 W mechanical and 735.5 W metric. The key 746 W is the
+  rounded mechanical value, so the explanation now says that. Check the explanation's qualifier, not
+  just the key.
+- **Q23's option A was a meta-comment.** "1 J/g°C only in CGS wrongly stated as 4.2" is not a physics
+  value; it is now "1 J/g°C". The key D is unchanged.
+- **Q2 needed the page's wording.** "Rate of doing work" scored 0.67 on the Power page, which says
+  "rate at which work is done"; the option now uses the page phrase.
+- **Q19 needs Electromagnetism.** The Oersted page is about the unit; the sentence "an electric current
+  produces a magnetic field as it flows through a wire" is on Electromagnetism.
+- **Q4, Q6, Q15, Q16, Q24 need their own pages.** Properties of water, Buoyancy, Myopia, Farsightedness
+  and Thermal conductivity each carry the sentence; the general pages do not.
+- **চিহ্ন for lead came back.** The same wrong gloss as batch 475 Q24; now সীছা. Grep for it in the
+  remaining physics sets.
+- **Explanations.** 7 of 25 failed; all 25 were rewritten, EN 93-150, AS 100-147.
 
 ### Batch 475, a wrong word can pass the gate
 
