@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 457 ledgers (batch numbers 1 to 458, **383 was never used**) |
+| Audited with a ledger | 458 ledgers (batch numbers 1 to 459, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 25 files, 625 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-5 done, 5 left), then chemistry (10), physics (10) |
-| Questions scanned | 16,091 |
+| Left | 24 files, 600 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-6 done, 4 left), then chemistry (10), physics (10) |
+| Questions scanned | 16,116 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,865 |
+| Explanations improved | 13,890 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-6.json` (batch 459) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-7.json` (batch 460) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,28 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 459, a nickname is not a fact
+
+`science/biology/set-6.json`, deep mode: **0 wrong keys**, **0 structural defects**, 1 unsourced label,
+1 over-claim, 1 precision wording, 1 transliteration, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **A nickname is not a fact.** "Kitchen of the cell" appears on no Wikipedia page (English or Simple
+  English). The Chloroplast page says it "conducts photosynthesis", so Q1 now asks "Which organelle
+  makes food by photosynthesis?" and the key stays chloroplast.
+- **"Cell wall" alone is ambiguous.** The Cell wall page says composition varies across groups: land
+  plants use cellulose, bacteria peptidoglycan, fungi chitin. Q0 now says "The plant cell wall".
+- **Cytoplasm is not the fluid.** The fluid part alone is the cytosol; the Cytoplasm page defines
+  cytoplasm as all the material inside the membrane, including the organelles. Q19 now says "material".
+- **Some article titles resolve to a section.** `Robert Brown (botanist)` resolved to a section, so Q2
+  uses the Cell nucleus sentence that names Brown and 1831. `Sclerenchyma` resolved to Ground tissue,
+  and `Parenchyma` does not say "simple permanent tissue"; Tissue (biology) does. Q24's "site of
+  cellular respiration" is on Cellular respiration, while the mitochondrial-DNA ribosome sentence is on
+  Mitochondria.
+- **Twelve Assamese explanations needed a second pass.** The first rewrite left twelve under 100
+  characters, all flagged `EXPL.as_tautology`; extending them cleared the gate.
+- **The report's text-fix count can be inflated by apostrophes.** Normalising straight apostrophes to
+  curly counted as 11 extra "fixes" in the report; only Q0, Q1, Q10 and Q19 were semantic.
 
 ### Batch 458, a label can live on another page
 
