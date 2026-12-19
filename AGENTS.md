@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 467 ledgers (batch numbers 1 to 468, **383 was never used**) |
+| Audited with a ledger | 468 ledgers (batch numbers 1 to 469, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 15 files, 375 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-5 done, 5 left), then `science/physics` (10) |
-| Questions scanned | 16,341 |
+| Left | 14 files, 350 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-6 done, 4 left), then `science/physics` (10) |
+| Questions scanned | 16,366 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,115 |
+| Explanations improved | 14,140 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/chemistry/set-6.json` (batch 469) |
+| Next file, alphabetically | `data/mock-test/science/chemistry/set-7.json` (batch 470) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,28 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 469, the cleanest file so far: only explanations failed
+
+`science/chemistry/set-6.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+**0 language defects**, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Every Assamese field was already translated.** 0 Latin letters in the whole Assamese column, so this
+  file needed no symbol gloss and no stem rewrite. It is the first content file with zero text fixes.
+- **The State of matter page carries four keys.** It says solids have tightly packed particles and a
+  definite shape and volume, gases have far-apart freely moving particles, the forces in a solid are
+  strong enough that particles only vibrate, and gas particles move freely, which is why gases diffuse
+  fastest. Q0, Q1, Q13 and Q14 all use it.
+- **The supernatant name is on Precipitation (chemistry), not Sedimentation.** The Sedimentation page
+  defines settling; the Precipitation page says "the supernate or supernatant".
+- **The Centrifugation page gives cream.** It says the dairy industry uses it for the clarification and
+  skimming of milk and the extraction of cream.
+- **The true-solution 1 nm figure comes from the Colloid page.** Its IUPAC definition puts colloids
+  between 1 nm and 1 μm, so a true solution is below 1 nm.
+- **The Chromatography ink example is only an image caption.** The page defines chromatography as the
+  separation of a mixture into its components, so the quote is that definition sentence.
+- **Assamese explanations still needed extra passes.** 25 of 25 failed; final lengths EN 103-155 and
+  AS 100-133, with AS >= 0.70 x EN.
 
 ### Batch 468, rust is iron(III) oxide, not the xH2O shorthand
 

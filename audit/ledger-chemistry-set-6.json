@@ -1,0 +1,73 @@
+{
+ "batch": 469,
+ "file": "data/mock-test/science/chemistry/set-6.json",
+ "subject": "Science (Chemistry, Set 6, states of matter, separation, mixtures, colloids, changes)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 0,
+  "duplicate_fact": 0,
+  "defects_total": 25,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 25,
+  "explanation_rewrites": 25,
+  "language_fixes": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong fact, no structural defect and no language defect: every Assamese field was already fully translated. The only work was all 25 explanations."
+ },
+ "defects": [
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "language_option_rewrites": [],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 0,
+  "wrong_glosses": [],
+  "note": "0 Latin letters in any Assamese field; no gloss collision."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A6 B7 C6 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.70), every AS explanation >= 100 chars, digits ASCII",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 469,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(469), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "states": "the State of matter page gives the solid, liquid and gas particle sentences; Q0, Q1, Q13 and Q14 use them",
+  "cream": "the Centrifugation page says the dairy industry uses it for the clarification and skimming of milk and extraction of cream",
+  "salt": "the Evaporation page lists recovering salts from solutions",
+  "supernatant": "the Precipitation (chemistry) page says the liquid above the precipitate or centrifuged solid is the supernate or supernatant",
+  "true_solution": "the Colloid page gives the IUPAC lower bound of 1 nm, so a true solution is below 1 nm",
+  "air": "the Atmosphere of Earth page calls the gas mixture air",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}
