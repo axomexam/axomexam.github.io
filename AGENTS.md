@@ -7141,7 +7141,7 @@ items were written during batches 175 to 211 and still apply.
 |---|---|
 | Files in `data/content/gk/` | 221 |
 | Audited with a ledger | 500 ledgers (batch numbers 1 to 501, **383 was never used**) |
-| Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
+| Last push | PR #122, squash `d8c5f4c98a`, batches 493 to 501 (9 batches), Pages build success |
 | Left | **176 files, 17,496 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 0,  `content/reasoning` 41 (1,481), `content/math` 22 (1,254), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
 | Questions scanned | 18,741 |
 | Wrong answers fixed | 876, as `python3 audit/progress.py` reports |
