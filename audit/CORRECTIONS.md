@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 501 | 272 | 18783 | 876 | 4651 | 15089 | 1045 |
+| 502 | 273 | 18825 | 876 | 4661 | 15090 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -512,6 +512,7 @@ every change, question by question with the old text and the new text, is in
 | 500 | `synonyms-antonyms.json` | 212 | 0 | 322 | 17 | 0 |
 | 501 | `algebra.json` | 95 | 6 | 12 | 12 | 0 |
 | 502 | `average.json` | 42 | 0 | 6 | 5 | 0 |
+| 503 | `boats-and-streams.json` | 42 | 0 | 10 | 1 | 0 |
 
 ## What was wrong, batch by batch
 

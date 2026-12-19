@@ -1,0 +1,105 @@
+{
+  "batch": 503,
+  "file": "data/content/math/boats-and-streams.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan, 42 questions, one chunk of 42, plus rule-A and R47 passes",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 10,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 10,
+    "factual_wrong": 0,
+    "structural_fixes": 10,
+    "total_corrections": 10,
+    "explanation_rewrites": 1,
+    "already_correct": 32,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "42/42 (all 42 solved with the key hidden, seed 503; the 25-question sample was 25/25)",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 42/42",
+    "verified_rows": 42,
+    "gate": "PASS 42/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A11 B11 C10 D10 (run 1)",
+    "positions_after": "A11 B11 C10 D10 (run 1)",
+    "removal": "42->42",
+    "parity": "Q7 EN and AS both changed; Q8/Q10/Q14/Q20/Q22/Q26/Q32/Q34/Q38 AS answer field only (option text already correct); 42/42 bilingual pairs present",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {
+      "q": 7,
+      "field": "question.en/as + explanation",
+      "was": "downstream 12 km/h and upstream 8 km/h; the answer 2 km/h was a substring of 12 km/h",
+      "now": "downstream 14 km/h and upstream 10 km/h; (14 - 10)/2 = 2 km/h",
+      "why": "crosscheck rule A matched the answer inside a larger number; data changed, answer and key kept"
+    },
+    {
+      "q": 8,
+      "field": "answer_as",
+      "was": "3 : 2",
+      "now": "3:2",
+      "why": "R47: answer field must equal the keyed option text exactly"
+    },
+    {
+      "q": 10,
+      "field": "answer_as",
+      "was": "5 : 1",
+      "now": "5:1",
+      "why": "R47: answer field must equal the keyed option text exactly"
+    },
+    {
+      "q": 14,
+      "field": "answer_as",
+      "was": "4 : 1",
+      "now": "4:1",
+      "why": "R47: answer field must equal the keyed option text exactly"
+    },
+    {
+      "q": 20,
+      "field": "answer_as",
+      "was": "5 : 3",
+      "now": "5:3",
+      "why": "R47: answer field must equal the keyed option text exactly"
+    },
+    {
+      "q": 22,
+      "field": "answer_as",
+      "was": "3 : 1",
+      "now": "3:1",
+      "why": "R47: answer field must equal the keyed option text exactly"
+    },
+    {
+      "q": 26,
+      "field": "answer_as",
+      "was": "3 : 1",
+      "now": "3:1",
+      "why": "R47: answer field must equal the keyed option text exactly"
+    },
+    {
+      "q": 32,
+      "field": "answer_as",
+      "was": "2 : 1",
+      "now": "2:1",
+      "why": "R47: answer field must equal the keyed option text exactly"
+    },
+    {
+      "q": 34,
+      "field": "answer_as",
+      "was": "1 : 7",
+      "now": "1:7",
+      "why": "R47: answer field must equal the keyed option text exactly"
+    },
+    {
+      "q": 38,
+      "field": "answer_as",
+      "was": "2 : 1",
+      "now": "2:1",
+      "why": "R47: answer field must equal the keyed option text exactly"
+    }
+  ]
+}
