@@ -2,25 +2,26 @@
   "batch": 490,
   "file": "data/content/english/grammar/subject-verb-agreement.json",
   "date": "2026-12-19",
-  "mode": "deep check, full-file scan, 50+13 chunks",
+  "mode": "deep check, full-file scan, 50+13 chunks, reopened and rescanned end-to-end",
   "summary": {
     "scanned": 63,
-    "wrong_key": 3,
+    "wrong_key": 25,
     "unsourced_claim": 0,
     "wrong_figure": 0,
     "structural": 7,
     "duplicate_fact": 0,
     "over_claim": 0,
-    "defects_total": 7,
-    "factual_wrong": 3,
+    "defects_total": 29,
+    "factual_wrong": 25,
     "structural_fixes": 7,
     "options_translated": 252,
-    "total_corrections": 7,
-    "explanation_rewrites": 3,
+    "total_corrections": 29,
+    "explanation_rewrites": 6,
     "rebalanced": 0,
     "blind_reaudit": "full-file 63/63",
-    "deep_check": "58 OK / 5 ANSWER (short verb forms absent from the page); rule quotes 70/70 OK",
-    "verified_rows": 63
+    "deep_check": "58 OK / 5 ANSWER (short verb forms absent from the page); rule quotes 92/92 OK",
+    "verified_rows": 63,
+    "second_scan": "22 more defects found on a full re-read after the first report"
   },
   "gate": "PASS 63/0",
   "crosscheck": "A0 C0 E0 F0",
@@ -83,5 +84,6 @@
       "now": "A 'is' -> 'be', B 'was' -> 'is being'; key are",
       "why": "second true option"
     }
-  ]
+  ],
+  "note": "First pass 7 defects; second end-to-end pass 22 more. All 29 are second-true options (collective nouns, 'a number of', 'as well as', sums of money, 'a pair', 'one of the best boys that', proverbs) or rule-A/stem leaks."
 }

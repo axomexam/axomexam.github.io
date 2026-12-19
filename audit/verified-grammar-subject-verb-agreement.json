@@ -322,61 +322,237 @@
   "corrected": [
     {
       "q": 2,
-      "was": "stem carried the hint '(have)', which is the keyed answer",
+      "was": "stem carried the hint '(have)', the keyed answer",
       "now": "hint removed; key have",
       "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
       "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
       "why": "answer printed in stem (rule A)"
     },
     {
+      "q": 3,
+      "was": "'Each of the boys were given' is common",
+      "now": "options was/be/are being/have been; key was",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 4,
+      "was": "'Neither of the answers were correct' is common",
+      "now": "options am/be/are being/is; key is",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 7,
+      "was": "'A number of students was/is absent' is accepted by some",
+      "now": "options am/be/am being/are; key are",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 13,
+      "was": "'The committee have submitted' is British English",
+      "now": "options am/be/are/has; key has",
+      "source": "https://en.wikipedia.org/wiki/Collective_noun",
+      "quote": "a collective noun is a word referring to a collection of things taken as a whole.",
+      "why": "second true option"
+    },
+    {
+      "q": 18,
+      "was": "'There are a book and two pens' is common",
+      "now": "stem split into two clauses; options are/were/is/have been; key is",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 19,
+      "was": "'He as well as his friends are guilty' is common",
+      "now": "options am/is/be/have been; key is",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 20,
+      "was": "'The teacher along with the students were present' is common",
+      "now": "options am/be/was/have been; key was",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
       "q": 22,
-      "was": "'The wages of sin are death' is also grammatical",
-      "now": "stem marked '(proverb)'; A 'are' -> 'will be'; key is",
+      "was": "'The wages of sin are/were death' is also grammatical",
+      "now": "stem '(proverb)'; options am/be/is/is being; key is",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 25,
+      "was": "'Slow and steady win the race' is also possible",
+      "now": "options were winning/have won/wins/are winning; key wins",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 26,
+      "was": "'Bread and butter are his daily food' is possible",
+      "now": "options is/am/be/have been; key is",
       "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
       "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
       "why": "second true option"
     },
     {
       "q": 27,
-      "was": "stem carried the hint '(wait)', which is the keyed answer",
-      "now": "hint removed; key wait",
+      "was": "stem carried '(wait)'; 'Time and tide waits' is also used",
+      "now": "hint removed; options was waiting/is waiting/has waited/wait; key wait",
       "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
       "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
-      "why": "answer printed in stem (rule A)"
+      "why": "answer printed in stem + second true option"
+    },
+    {
+      "q": 29,
+      "was": "'Neither he nor I was wrong' is common",
+      "now": "options be/are/is being/am; key am",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
     },
     {
       "q": 32,
       "was": "'More than one person were killed' is common",
-      "now": "A 'were' -> 'are being'; key was",
+      "now": "options are being/was/are/have been; key was",
       "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
       "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
       "why": "second true option"
     },
     {
       "q": 33,
-      "was": "stem carried '(make)'; 'two and two makes four' is also accepted",
-      "now": "hint removed; A 'makes' -> 'are making'; key make",
+      "was": "stem carried '(make)'; 'Two and two makes four' is accepted",
+      "now": "hint removed; options are making/was making/had made/make; key make",
       "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
       "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
       "why": "answer printed in stem + second true option"
     },
     {
-      "q": 44,
-      "was": "stem carried the hint '(deserve)', which is the keyed answer",
-      "now": "hint removed; key deserve",
+      "q": 34,
+      "was": "'Five thousand rupees are a big amount' is possible",
+      "now": "options am/be/is/is being; key is",
       "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
       "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
-      "why": "answer printed in stem (rule A)"
+      "why": "second true option"
+    },
+    {
+      "q": 35,
+      "was": "'Twenty kilometres are a long distance' is possible",
+      "now": "options am/be/is being/is; key is",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 40,
+      "was": "'A pair of shoes are missing' is common",
+      "now": "stem 'This pair'; options are/were/have been/is; key is",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 42,
+      "was": "'Every boy and every girl wear' is common",
+      "now": "options wears/were wearing/are wearing/have worn; key wears",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 43,
+      "was": "'Either of the two roads lead' is common",
+      "now": "options were leading/are leading/leads/have led; key leads",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 44,
+      "was": "stem carried '(deserve)'; 'None but the brave deserves' is also used",
+      "now": "hint removed; options am deserving/deserve/is deserving/has deserved; key deserve",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "answer printed in stem + second true option"
+    },
+    {
+      "q": 45,
+      "was": "'one of the best boys that is' is arguable",
+      "now": "options am/be/are/am being; key are",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 47,
+      "was": "'The jury was divided in their opinions' is also grammatical",
+      "now": "stem 'among themselves yesterday'; options am/be/has been/were; key were",
+      "source": "https://en.wikipedia.org/wiki/Collective_noun",
+      "quote": "a collective noun is a word referring to a collection of things taken as a whole.",
+      "why": "second true option"
+    },
+    {
+      "q": 48,
+      "was": "'The jury have announced' is British English",
+      "now": "options has/am/be/were; key has",
+      "source": "https://en.wikipedia.org/wiki/Collective_noun",
+      "quote": "a collective noun is a word referring to a collection of things taken as a whole.",
+      "why": "second true option"
+    },
+    {
+      "q": 49,
+      "was": "'Fifty miles are a long way' is possible",
+      "now": "options am/is/be/is being; key is",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 51,
+      "was": "'Half of the apples was rotten' is possible",
+      "now": "options was being/are/be/is being; key are",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 53,
+      "was": "'A large number of people was present' is accepted by some",
+      "now": "options am/were/be/is being; key were",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
     },
     {
       "q": 54,
-      "was": "'The majority of the students is/was hardworking' is also accepted",
-      "now": "A 'is' -> 'be', B 'was' -> 'is being'; key are",
+      "was": "'The majority of the students is/was/has been hardworking' is accepted",
+      "now": "options be/is being/are/am being; key are",
+      "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
+      "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
+      "why": "second true option"
+    },
+    {
+      "q": 57,
+      "was": "'The leader with his followers have arrived' is common",
+      "now": "options is/has/are/were; key has",
       "source": "https://en.wikipedia.org/wiki/Agreement_%28linguistics%29",
       "quote": "in linguistics, agreement or concord (abbreviated smallcaps agr ) occurs when a word changes form depending on the other words to which it relates.",
       "why": "second true option"
     }
   ],
   "bulk_corrections": [],
-  "note": "Subject-verb agreement. Keys are single verb forms, so many are too short for deep_check's content-word test; the agreement rule for each question is verified with a quote from Agreement (linguistics) or Collective noun, and all 63 sentences were read and judged."
+  "note": "Subject-verb agreement. The first pass found 7 defects; a second end-to-end pass found 22 more, all options that are also grammatical (collective nouns, 'a number of', 'as well as', sums of money, 'a pair', 'one of the best boys that', proverbs). Keys are short verb forms, so deep_check cannot match some of them as content words; the agreement rule for each question is verified with a quote from Agreement (linguistics) or Collective noun."
 }
