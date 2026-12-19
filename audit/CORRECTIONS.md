@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 531 | 302 | 20383 | 906 | 5554 | 15800 | 1045 |
+| 532 | 303 | 20420 | 906 | 5584 | 15837 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -542,6 +542,7 @@ every change, question by question with the old text and the new text, is in
 | 530 | `cause-effect.json` | 50 | 0 | 9 | 24 | 0 |
 | 531 | `classification-odd-one-out.json` | 60 | 0 | 47 | 44 | 0 |
 | 532 | `clock-calendar.json` | 28 | 0 | 25 | 28 | 0 |
+| 533 | `coding-decoding.json` | 37 | 0 | 30 | 37 | 0 |
 
 ## What was wrong, batch by batch
 

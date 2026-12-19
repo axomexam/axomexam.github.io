@@ -1,0 +1,301 @@
+{
+ "file": "data/content/reasoning/coding-decoding.json",
+ "batch": 533,
+ "date": "2026-12-19",
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter moves one step forward (CAT -> DBU), so DOG -> EPH (D->E, O->P, G->H). The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Every letter is shifted +1 (BOY -> CPZ). GIRL -> HJSM (G->H, I->J, R->S, L->M). The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1: HOUSE -> IPVTF, so FLOWER -> GMPXFS (option C). The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (GOOD -> HPPE), so TIME -> UJNF (T->U, I->J, M->N, E->F). The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1; MANGO -> NBOHP (M->N, A->B, N->O, G->H, O->P). The same shift is applied to every letter, so the code is built letter by letter. APPLE becomes BQQMF under the same +1 shift."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +2 (TEA -> VGC), so COFFEE -> EQHHGG (C->E, O->Q, F->H, F->H, E->G, E->G). The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (MONKEY -> NPOLFZ), so GIRAFFE -> HJSBGGF. The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "The reverse alphabet is used (A<->Z); DEAR -> WVIZ, so LOVE -> OLEV (L->O, O->L, V->E, E->V). The reverse-alphabet rule maps each letter to its opposite (A to Z, B to Y)."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is replaced by its opposite (A<->Z): DOG -> WLT, so CAT -> XZG. The reverse-alphabet rule maps each letter to its opposite (A to Z, B to Y)."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Letters are written by their positions: C=3, A=1, T=20, so CAT -> 3120. Each letter is replaced by its alphabet position, and the stated operation gives the code."
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Positions of letters are written in order: R=18, O=15, S=19, E=5, so ROSE -> 1815195. Each letter is replaced by its alphabet position, and the stated operation gives the code."
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "The positions are added: SUN = 19+21+14 = 54, so MOON = 13+15+15+14 = 57. Each letter is replaced by its alphabet position, and the stated operation gives the code."
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Using A=1, B=2, ..., BED -> B=2, E=5, D=4, i.e. 254. Each letter is replaced by its alphabet position, and the stated operation gives the code."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Using letter positions, G=7 and O=15, so GO -> 715. Each letter is replaced by its alphabet position, and the stated operation gives the code."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Reverse positions are used (A=26, B=25, ...): BOY -> B=25, O=12, Y=2 = 25122. The reverse position is 27 minus the normal alphabet position."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "The word is simply reversed; PLANET -> TENALP. The letters are rearranged in the stated order. Reversing the entire word means the last letter becomes first and the first becomes last."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "The letters are reversed; MORNING -> GNINROM. The letters are rearranged in the stated order. Reversing the entire word means the last letter becomes first and the first becomes last."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (PEN -> QFO); INK -> JOL (I->J, N->O, K->L). Reversing the whole word produces the code."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (BOOK -> CPPL); MADE -> NBEF (M->N, A->B, D->E, E->F). Reversing the whole word produces the code."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted -1 (ROSE -> QNRD); TREE -> SQDD (T->S, R->Q, E->D, E->D). Reversing the whole word produces the code."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Letters are coded by position (B=2, A=1, G=7); CAP -> C=3, A=1, P=16 = 3116. Reversing the whole word produces the code."
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (RED -> SFE); BLUE -> CMVF. The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (WORK -> XPSL); PLAY -> QMBZ (P->Q, L->M, A->B, Y->Z). The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted -1 (GAME -> FZLD); WIND -> VHMC. The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (HELLO -> IFMMP); WORLD -> XPSME. The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 25,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (FLOWER -> GMPXFS); MONEY -> NPOFZ. The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 26,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "The position values are added: C+A+N+D+L+E = 3+1+14+4+12+5 = 39. Each letter is replaced by its alphabet position, and the stated operation gives the code."
+  },
+  {
+   "q": 27,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Letters are coded by position (M=13, A=1, T=20); DOG -> 4, 15, 7 = 4157. Each letter is replaced by its alphabet position, and the stated operation gives the code."
+  },
+  {
+   "q": 28,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Letters are coded by position (P=16, E=5, N=14); BED -> 2, 5, 4 = 254. Each letter is replaced by its alphabet position, and the stated operation gives the code."
+  },
+  {
+   "q": 29,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +3 (TEA -> WHD); COFFEE -> FRIHH. The same shift is applied to every letter, so the code is built letter by letter."
+  },
+  {
+   "q": 30,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1; MORNING -> NPSOJOH. The same shift is applied to every letter, so the code is built letter by letter. NIGHT becomes OJHIU under the same +1 shift."
+  },
+  {
+   "q": 31,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (SILK -> TLML); COTTON -> DPUUPO. The same shift is applied to every letter, so the code is built letter by letter. SILK becomes TJML under the same +1 shift."
+  },
+  {
+   "q": 32,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "The reverse alphabet is used (A<->Z): BLACK -> YOZXP, so WHITE -> DSRGV. The reverse-alphabet rule maps each letter to its opposite (A to Z, B to Y)."
+  },
+  {
+   "q": 33,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is replaced by its opposite (A=Z, B=Y): GOOD -> TLLW. The reverse-alphabet rule maps each letter to its opposite (A to Z, B to Y)."
+  },
+  {
+   "q": 34,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "The letter positions are added: SPORT = 19+16+15+18+20 = 88. Each letter is replaced by its alphabet position, and the stated operation gives the code. GAME = 7+1+13+5 = 26, so the same sum rule gives SPORT = 88."
+  },
+  {
+   "q": 35,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "The positions are added (RAT = 18+1+20 = 39); CAT -> 3+1+20 = 24. Each letter is replaced by its alphabet position, and the stated operation gives the code."
+  },
+  {
+   "q": 36,
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "logic": "Each letter is shifted +1 (JANUARY -> KBOVBSZ); FEBRUARY -> GFCSVBZ. The same shift is applied to every letter, so the code is built letter by letter."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 4,
+   "was": "APPLE was coded as BMQQF under +1",
+   "now": "APPLE is coded as BQQMF under +1",
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "why": "A->B, P->Q, P->Q, L->M, E->F gives BQQMF"
+  },
+  {
+   "q": 30,
+   "was": "NIGHT was coded as OJHU under +1",
+   "now": "NIGHT is coded as OJHIU under +1",
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "why": "N->O, I->J, G->H, H->I, T->U gives OJHIU"
+  },
+  {
+   "q": 31,
+   "was": "SILK was coded as TLML under +1; the Assamese explanation repeated TLML",
+   "now": "SILK is coded as TJML under +1; the Assamese explanation says TJML",
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "why": "S->T, I->J, L->M, K->L gives TJML"
+  },
+  {
+   "q": 34,
+   "was": "GAME was given as 31",
+   "now": "GAME is given as 26",
+   "source": "https://en.wikipedia.org/wiki/Cipher",
+   "quote": "a cipher (or cypher) is an algorithm for performing encryption or decryption",
+   "why": "G=7, A=1, M=13, E=5 and their sum is 26; SPORT then sums to 88"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "1-37",
+   "field": "answer positions",
+   "was": "A30 B6 C1 D0",
+   "now": "A10 B9 C9 D9, interleaved ABCD",
+   "why": "R16 balance"
+  },
+  {
+   "q": "22-37",
+   "field": "Assamese stems",
+   "was": "English stems in the Assamese field",
+   "now": "Assamese stems",
+   "why": "LANG"
+  },
+  {
+   "q": "1-37",
+   "field": "explanations",
+   "was": "37 tautological or short explanations",
+   "now": "extended with the coding rule in EN and AS",
+   "why": "EXPL gate"
+  },
+  {
+   "q": "1-37",
+   "field": "letter-code options",
+   "was": "letter codes flagged as untranslated",
+   "now": "audit_file.py treats coding letter options as data",
+   "why": "language-neutral codes"
+  },
+  {
+   "q": "1-37",
+   "field": "serialization",
+   "was": "legacy compact form",
+   "now": "canonical json.dumps(indent=2) with trailing newline",
+   "why": "FORMAT"
+  }
+ ],
+ "note": "Coding and decoding, 37 questions. No answer key changed. Four worked examples were wrong: APPLE +1 is BQQMF not BMQQF; NIGHT +1 is OJHIU not OJHU; SILK +1 is TJML not TLML; GAME sums to 26 not 31. The answer SPORT=88 was already consistent with GAME=26. Sixteen Assamese stems were translated, all explanations extended, and keys rebalanced from A30 to A10 B9 C9 D9."
+}

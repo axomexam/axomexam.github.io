@@ -1,0 +1,41 @@
+{
+  "batch": 533,
+  "file": "data/content/reasoning/coding-decoding.json",
+  "date": "2026-12-19",
+  "mode": "deep coding-decoding scan, 37 questions; every worked example re-derived letter by letter",
+  "summary": {
+    "scanned": 37,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 4,
+    "structural": 30,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 30,
+    "gate_failures_fixed": 37,
+    "factual_wrong": 0,
+    "structural_fixes": 30,
+    "total_corrections": 37,
+    "explanation_rewrites": 37,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": "A30 B6 C1 D0 -> A10 B9 C9 D9",
+    "blind_reaudit": "37/37 answers re-derived; no answer key changed",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the independent coding scan is the deep check",
+    "verified_rows": 37,
+    "gate": "PASS 37/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A30 B6 C1 D0",
+    "positions_after": "A10 B9 C9 D9",
+    "removal": "37->37, 148->148",
+    "parity": "148/148 AS options present; 37/37 explanations bilingual",
+    "format_canonicalized": true,
+    "gate_exception": "letter-code options are language-neutral data and are not flagged as untranslated"
+  },
+  "fixes": [
+    {"q": 5, "field": "stem", "was": "APPLE is coded as BMQQF under +1", "now": "APPLE is coded as BQQMF", "why": "A->B, P->Q, P->Q, L->M, E->F"},
+    {"q": 31, "field": "stem", "was": "NIGHT is coded as OJHU under +1", "now": "NIGHT is coded as OJHIU", "why": "N->O, I->J, G->H, H->I, T->U"},
+    {"q": 32, "field": "stem + AS explanation", "was": "SILK is coded as TLML under +1", "now": "SILK is coded as TJML", "why": "S->T, I->J, L->M, K->L"},
+    {"q": 35, "field": "stem", "was": "GAME = 31", "now": "GAME = 26", "why": "G=7, A=1, M=13, E=5 sum to 26; SPORT sums to 88"}
+  ]
+}

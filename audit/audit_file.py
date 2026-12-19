@@ -165,8 +165,8 @@ def audit_question(q, allow_five=False):
     issues = []
     opts_en, opts_as, is_mcq = options_of(q)
     # Letter-series odd-one-out options (A, KLM, AA) are data, not untranslated text.
-    letter_series = (q.get('type') == 'letter' and bool(opts_en)
-                     and all(re.fullmatch(r'[A-Z]{1,4}', x) for x in opts_en))
+    letter_series = (q.get('type') in ('letter', 'letter_shift', 'reverse', 'word_code', 'jumbled', 'reverse_position')
+                     and bool(opts_en) and all(re.fullmatch(r'[A-Z]+', x) for x in opts_en))
     # Assertion-reason and cause-effect banks conventionally carry five codes;
     # the flag is scoped to those types so no option has to be removed under R54.
     five = allow_five and q.get('type') in ('assertion_reason', 'cause_effect') and len(opts_en) == 5
