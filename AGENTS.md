@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 455 ledgers (batch numbers 1 to 456, **383 was never used**) |
+| Audited with a ledger | 456 ledgers (batch numbers 1 to 457, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 27 files, 675 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-3 done, 7 left), then chemistry (10), physics (10) |
-| Questions scanned | 16,041 |
+| Left | 26 files, 650 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-4 done, 6 left), then chemistry (10), physics (10) |
+| Questions scanned | 16,066 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,815 |
+| Explanations improved | 13,840 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-4.json` (batch 457) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-5.json` (batch 458) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,30 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 457, the page's scope tightens the stem
+
+`science/biology/set-4.json`, deep mode: **0 wrong keys**, **0 structural defects**, 2 over-claims tightened,
+4 language/parity fixes, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **The page's scope is narrower than the textbook phrase.** The Sarcomere page says "the smallest
+  functional unit of striated muscle tissue", not "structural and functional unit of muscle", so Q12
+  lost the extra word and gained *striated*. The Diabetes page says "deficiency of insulin or the
+  insensitivity of its receptors", so Q19 now names deficiency and resistance. Both keys stayed.
+- **A lead can be invisible to `plain()`.** The Larynx lead ("commonly called the voice box") is
+  swallowed by the same template problem that hid the Platypus lead in batch 456, so Q9 is sourced to
+  the Laryngology sentence that calls the larynx the voice box. Check a second page before assuming a
+  fact is unsourced.
+- **British spellings survive when the page carries both.** `Leucocytes` and `Oesophagus` were kept:
+  the White blood cell page carries `leucocyte` and the Esophagus page carries `oesophagus` in its
+  infobox, so `deep_check` matches by prefix. Read the body, not only the title.
+- **Scan every Assamese field for `[A-Za-z]`, not just options.** Q0 and Q1 had `RNA` and `DNA` in
+  `question_as`; Q6 had `AV` and `SA` in `options_as`. All four were transliterated to
+  `আৰ এন এ`, `ডি এন এ`, `এ ভি` and `এছ এ`.
+- **A distractor can break EN/AS parity.** Q2 D said "Plasma proteins only sugar" in English and
+  "কেৱল প্লাজমাৰ চেনি" (only plasma sugar) in Assamese. The English now says "Plasma sugar only";
+  the distractor is still wrong, and both languages say one thing.
+- **25 of 25 explanations failed again**, the shortest at 24 characters; all were rewritten.
 
 ### Batch 456, the source's own spelling settles two fixes
 

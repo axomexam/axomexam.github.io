@@ -1,0 +1,78 @@
+{
+ "batch": 457,
+ "file": "data/mock-test/science/biology/set-4.json",
+ "subject": "Science (Biology, Set 4, human physiology, nutrition and basic taxonomy)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 2,
+  "duplicate_fact": 0,
+  "defects_total": 31,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 31,
+  "explanation_rewrites": 25,
+  "language_fixes": 4,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong key and no structural defect. Two over-claims were tightened: the sarcomere is the smallest functional unit (not structural and functional), and diabetes is insulin deficiency or resistance (not deficiency alone). Four language fixes: Q2 English option parity, and RNA, DNA, AV/SA transliteration in Assamese. All 25 explanations failed, the shortest at 24 characters, and all were rewritten."
+ },
+ "defects": [
+  {"q": 12, "type": "over_claim", "detail": "stem said smallest structural and functional unit; the Sarcomere page says smallest functional unit of striated muscle tissue"},
+  {"q": 19, "type": "over_claim", "detail": "stem said diabetes is due to deficiency of insulin; the Diabetes page says deficiency of insulin or insensitivity of its receptors"},
+  {"q": 2, "type": "parity", "detail": "English option D said Plasma proteins only sugar while Assamese said only plasma sugar; English now says Plasma sugar only"},
+  {"q": 0, "type": "language", "detail": "bare Latin RNA in the Assamese question; now আৰ এন এ"},
+  {"q": 1, "type": "language", "detail": "bare Latin DNA in the Assamese question; now ডি এন এ"},
+  {"q": 6, "type": "language", "detail": "bare Latin AV and SA in the Assamese options; now এ ভি and এছ এ"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, the shortest at 24 characters"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [12, 19],
+  "option_rewrites": [],
+  "language_option_rewrites": [2, 6],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 4,
+  "wrong_glosses": [],
+  "note": "Q0 RNA, Q1 DNA and Q6 AV/SA transliterated; Q2 English option aligned to its Assamese text. No two options in one question share a gloss."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.81), every AS explanation >= 100 chars, digits ASCII, no bare Latin left in Assamese fields",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 457,
+  "picked": "all 25",
+  "result": "25/25 PASS",
+  "note": "options shuffled with random.seed(457), key hidden, answers recorded as option text"
+ },
+ "strict_extra": {
+  "the_sarcomere_qualifier": "the Sarcomere page says smallest functional unit of striated muscle tissue; the stem no longer says structural and no longer says muscle alone",
+  "the_diabetes_qualifier": "the Diabetes page says deficiency of insulin or insensitivity of its receptors; the stem now names deficiency and resistance, and insulin remains the only plausible option",
+  "kwashiorkor_vs_marasmus": "kwashiorkor is protein deficiency with adequate energy, marasmus is inadequate energy in all forms including protein, so Q17 is protein and Q18 is marasmus",
+  "water_and_fat_soluble": "vitamin C is water-soluble, vitamin A is fat-soluble; D and E are also fat-soluble but are not keys in Q15, and B1/B12 are water-soluble but are not keys in Q16",
+  "british_spellings": "Leucocytes and Oesophagus are kept; the White blood cell page carries leucocyte and the Esophagus page carries oesophagus in its infobox, so deep_check matches",
+  "the_pulmonary_vessels_are_not_swapped": "pulmonary vein carries oxygenated blood to the heart, pulmonary artery carries deoxygenated blood to the lungs; Q7 and Q8 test the pair in opposite directions",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}
