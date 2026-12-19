@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 481 ledgers (batch numbers 1 to 482, **383 was never used**) |
+| Audited with a ledger | 482 ledgers (batch numbers 1 to 483, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 1 file, 25 questions — `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE. `science/physics` in progress (sets 1-9 done, 1 left) |
-| Questions scanned | 16,691 |
+| Left | **0 files, 0 questions — the whole bank is audited**: `reasoning` COMPLETE, `science/biology` COMPLETE, `science/chemistry` COMPLETE, `science/physics` COMPLETE |
+| Questions scanned | 16,716 |
 | Wrong answers fixed | 701, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,598 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,465 |
+| Structural fixes (answer text did not match its option) | 3,602 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; chemistry set-10's "after methane" contained the answer ethane; physics set-3's specific-heat option A carried a meta-comment instead of a value; physics set-5's "not a unit of energy" was a negative stem; physics set-6's "equal distances in equal intervals of time" was a school phrase no page carries; physics set-8's Assamese stem printed the answer "তাপ-প্ৰসাৰণ সহগ"; physics set-10's Q2 domestic-parallel, Q3 tin-lead, Q13 ammeter-zero and Q14 voltmeter-infinite claims were all missing from their pages and were moved to the pages' own wording; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 14,490 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/physics/set-10.json` (batch 483) |
+| Next file, alphabetically | **none — all 28 files are audited** |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,26 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 483, the last file: the page's claim, not the textbook's
+
+`science/physics/set-10.json`, deep mode, strict: **0 wrong keys**, **1 unsourced claim**, **4 structural
+fixes**, 1 precision wording, 1 Assamese fix, **0 swaps**, **25 of 25 sourced**, blind **25/25**. This
+closes all 28 files.
+
+- **Q3's "Tin and lead" is true but not on the Fuse page.** The page lists "zinc, copper, silver,
+  aluminium ... or alloys among these" and never tin-lead. The question now asks the page's own claim:
+  a metal wire that "melts when too much current flows".
+- **Q2's domestic parallel wiring is on no page.** The Series and parallel circuits lead says
+  "can be connected in series or parallel", so the stem now asks that; key C unchanged.
+- **Q13/Q14's "ideal zero/infinite" is not on the Ammeter/Voltmeter pages.** They say "usually has low
+  resistance" and "typically has a high resistance", so both stems now ask the usual resistance and the
+  options are "Low"/"High".
+- **Q16's "Mutual induction"** became the Transformer page's "electromagnetic induction".
+- **Q20's Assamese "SI"** is now "এছ আই"; 0 Latin letters remain.
+
+The lesson: a textbook-true fact still fails when the cited page does not carry it. The fix is to ask
+what the page actually says, not to keep the school wording and hope.
 
 ### Batch 482, strict pass: the page's word, not a synonym
 
