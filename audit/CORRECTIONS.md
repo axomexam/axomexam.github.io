@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 546 | 317 | 20871 | 917 | 5687 | 15955 | 1045 |
+| 547 | 318 | 20915 | 919 | 5708 | 15999 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -557,6 +557,7 @@ every change, question by question with the old text and the new text, is in
 | 545 | `image-classification.json` | 24 | 0 | 2 | 7 | 0 |
 | 546 | `image-series.json` | 25 | 0 | 0 | 2 | 0 |
 | 547 | `inequality.json` | 46 | 0 | 5 | 5 | 0 |
+| 548 | `input-output-machine.json` | 44 | 2 | 21 | 44 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1753,6 +1754,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 540 — `direction-distance.json`**
+
+_no note recorded_
+
+**Batch 548 — `input-output-machine.json`**
 
 _no note recorded_
 
