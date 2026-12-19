@@ -1,0 +1,46 @@
+{
+  "batch": 540,
+  "file": "data/content/reasoning/direction-distance.json",
+  "date": "2026-12-19",
+  "mode": "deep direction/distance scan, 21 questions; every path re-solved in coordinates",
+  "summary": {
+    "scanned": 21,
+    "wrong_key": 2,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 14,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 2,
+    "gate_failures_fixed": 12,
+    "factual_wrong": 2,
+    "structural_fixes": 14,
+    "total_corrections": 16,
+    "explanation_rewrites": 12,
+    "already_correct": 3,
+    "removed": 0,
+    "rebalanced": "A6 B10 C4 D1 -> A6 B5 C5 D5",
+    "blind_reaudit": "21/21 paths re-solved from coordinates; Q16 and Q19 corrected",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the coordinate scan is the deep check",
+    "verified_rows": 21,
+    "gate": "PASS 21/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A6 B10 C4 D1",
+    "positions_after": "A6 B5 C5 D5",
+    "removal": "21->21, 84->84",
+    "parity": "84/84 options present; 21/21 explanations bilingual",
+    "format_canonicalized": true
+  },
+  "wrong_keys": [
+    {"q": 16, "was": "A (North-East)", "now": "D (South-East)", "why": "west is bearing 270 degrees; 135 degrees anticlockwise gives 135 degrees, which is south-east"},
+    {"q": 19, "was": "B (South)", "now": "C (East)", "why": "three left turns from north are north -> west -> south -> east, so the final facing is east"}
+  ],
+  "checks": {
+    "rotations": "Q3, Q4, Q9, Q16, Q17, Q19",
+    "paths": "Q1, Q2, Q6, Q8, Q10, Q11, Q13, Q15, Q20",
+    "pythagoras": "Q5, Q18, Q21",
+    "shadow": "Q7, Q14",
+    "opposite_start": "Q12",
+    "corrected": "Q16 and Q19"
+  }
+}
