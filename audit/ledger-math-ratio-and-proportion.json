@@ -1,0 +1,39 @@
+{
+  "batch": 516,
+  "file": "data/content/math/ratio-and-proportion.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 50 questions; full explanation rewrite",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 50,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 40,
+    "gate_failures_fixed": 39,
+    "factual_wrong": 0,
+    "structural_fixes": 50,
+    "total_corrections": 50,
+    "explanation_rewrites": 50,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "50/50 (option-shuffle uniqueness 50/50, seed 516); independent recomputation 50/50",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 50/50 and independent recomputation 50/50",
+    "verified_rows": 50,
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A13 B13 C12 D12 (run 1)",
+    "positions_after": "A13 B13 C12 D12 (run 1)",
+    "removal": "50->50",
+    "parity": "50 explanations EN+AS; Q47 answer field aligned; 50/50 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": 43, "field": "question + option + correct + answer + explanation", "was": "ratio 2 : 1 with a total of 60 made the added water 60 litres, the total printed in the stem", "now": "ratio 3 : 1; milk 45 L and water 15 L, so 75 litres of water must be added", "why": "rule A: the answer was printed in the stem"},
+    {"q": 47, "field": "answer_en/as", "was": "answer field said 12 workers while the option was bare 12", "now": "answer field equals the keyed option text", "why": "R47 exact answer/option match"},
+    {"q": "all", "field": "explanation.en/as", "was": "39 explanations failed the gate (short or tautology) and most did not name the keyed option", "now": "every explanation has a concept sentence, the steps and a conclusion with the keyed option in EN and AS", "why": "EXPL length and option letter"}
+  ]
+}
