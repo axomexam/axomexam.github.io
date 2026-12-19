@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 470 ledgers (batch numbers 1 to 471, **383 was never used**) |
+| Audited with a ledger | 471 ledgers (batch numbers 1 to 472, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 12 files, 300 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-8 done, 2 left), then `science/physics` (10) |
-| Questions scanned | 16,416 |
+| Left | 11 files, 275 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-9 done, 1 left), then `science/physics` (10) |
+| Questions scanned | 16,441 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,190 |
+| Structural fixes (answer text did not match its option) | 3,593 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; chemistry set-9's "Zinc blende" printed the answer Zinc; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
+| Explanations improved | 14,215 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/chemistry/set-9.json` (batch 472) |
+| Next file, alphabetically | `data/mock-test/science/chemistry/set-10.json` (batch 473) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,27 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 472, the ore's name can print the answer
+
+`science/chemistry/set-9.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **1 structural defect**,
+7 precision wordings, 1 Assamese gloss fix, **0 swaps**, **25 of 25 sourced**, blind **25/25**.
+
+- **Q13 printed the answer in the stem.** "Zinc blende is an ore of which metal?" contains Zinc. The stem
+  now reads "Sphalerite, also called blende, is an ore of which metal?" and the Sphalerite page describes
+  the ore as a zinc-iron sulfide mineral. Grep a stem for the keyed option's words before clearing it.
+- **Q0 and Q14 are inferences the pages support.** The Aluminium page says "third-most abundant element
+  after oxygen and silicon", not "most abundant metal"; the two above it are non-metals, so the inference
+  is written into the explanation. The Lithium page says "least dense metal", not "lightest"; the
+  explanation ties density to weight.
+- **Q17 needs the Smelting page.** The Carbon page only carries a category tag, so the source for carbon
+  as a reducing agent is Smelting's "the reducing agent is commonly a fossil-fuel source of carbon".
+- **Q20's Assamese gloss was wrong.** "Basic" in basic copper carbonate means alkaline, not fundamental;
+  মৌলিক became ক্ষাৰকীয়. A dictionary sense of "basic" is a trap in chemistry.
+- **Spelling follows the pages again.** Sulfur, Copper sulfate and Hematite replace Sulphur, sulphate
+  and Haematite.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 98-170 and
+  AS 101-147, with AS >= 0.83 x EN.
 
 ### Batch 471, the page's spelling is sulfuric and sulfate, and alkaline, not basic
 
