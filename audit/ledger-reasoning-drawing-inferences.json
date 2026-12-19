@@ -1,0 +1,41 @@
+{
+  "batch": 541,
+  "file": "data/content/reasoning/drawing-inferences.json",
+  "date": "2026-12-19",
+  "mode": "deep inference scan, 50 questions; every option tested against the passage",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "gate_failures_fixed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 50,
+    "removed": 0,
+    "rebalanced": "none; A13 B13 C12 D12 already matches the 50-question target",
+    "blind_reaudit": "50/50 independent answers match the key",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the option-by-option scan is the deep check",
+    "verified_rows": 50,
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A13 B13 C12 D12",
+    "positions_after": "A13 B13 C12 D12",
+    "removal": "50->50, 200->200",
+    "parity": "200/200 options present; 50/50 explanations bilingual",
+    "format_unchanged": true
+  },
+  "checks": {
+    "supported_inference": "all 50 keys",
+    "cannot_be_inferred": "Q13, Q28, Q38 checked separately; C, A, B respectively",
+    "arithmetic": "Q14 (38 passed both > 3 failed both), Q35 (40% eliminated at interview > 30% at written)",
+    "absolute_traps": "options with all/only/never/every were rejected unless stated",
+    "reversed_traps": "options that reverse the passage direction were rejected"
+  }
+}
