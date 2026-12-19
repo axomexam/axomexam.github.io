@@ -1,0 +1,43 @@
+{
+  "batch": 522,
+  "file": "data/content/math/time-speed-and-distance.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus fresh recomputation, 42 questions; canonical serialisation",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 42,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 7,
+    "gate_failures_fixed": 7,
+    "factual_wrong": 0,
+    "structural_fixes": 42,
+    "total_corrections": 42,
+    "explanation_rewrites": 6,
+    "already_correct": 36,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "42/42 (option-shuffle uniqueness 42/42, seed 522); fresh recomputation 42/42",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 42/42 and fresh recomputation 42/42",
+    "verified_rows": 42,
+    "gate": "PASS 42/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A10 B10 C11 D11 (run 1)",
+    "positions_after": "A10 B10 C11 D11 (run 1)",
+    "removal": "42->42",
+    "parity": "6 content fixes EN+AS; 42/42 bilingual pairs present",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {"q": 26, "field": "question + option + explanation", "was": "answer 7 km was a substring of the speed 7 km/h", "now": "speeds 6 and 9 km/h, distance 3 km", "why": "rule A crosscheck"},
+    {"q": 27, "field": "question + option + explanation", "was": "answer 15 km was a substring of the speed 15 km/h", "now": "speeds 10 and 20 km/h, distance 5 km", "why": "rule A crosscheck"},
+    {"q": 28, "field": "question + option + explanation", "was": "answer 50 km was a substring of the speed 50 km/h", "now": "speeds 20 and 30 km/h, distance 15 km", "why": "rule A crosscheck"},
+    {"q": 29, "field": "question + explanation", "was": "answer 40 km was a substring of the speed 40 km/h", "now": "100 km apart, speeds 20 and 30 km/h, meeting point 40 km from A", "why": "rule A crosscheck"},
+    {"q": 35, "field": "question + option + explanation", "was": "answer 250 m was the train length printed in the stem", "now": "train 200 m, platform 300 m", "why": "rule A: answer printed in stem"},
+    {"q": 42, "field": "question + option + explanation", "was": "answer 8 km was a substring of the speed 8 km/h", "now": "speeds 5 and 6 km/h, distance 10 km", "why": "rule A crosscheck"},
+    {"q": "1-42", "field": "serialisation", "was": "nested objects were written inline", "now": "canonical json.dumps(indent=2)", "why": "FORMAT.serialization_differs"}
+  ]
+}

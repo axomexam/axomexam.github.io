@@ -1,0 +1,41 @@
+{
+  "batch": 507,
+  "file": "data/content/math/mensuration-2d.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan, 93 questions, plus explanation-length, language and R47 passes",
+  "summary": {
+    "scanned": 93,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 28,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 28,
+    "factual_wrong": 0,
+    "structural_fixes": 28,
+    "total_corrections": 28,
+    "explanation_rewrites": 24,
+    "already_correct": 65,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "93/93 (all 93 solved with the key hidden; option-shuffle uniqueness 93/93, seed 507)",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 93/93",
+    "verified_rows": 93,
+    "gate": "PASS 93/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A23 B18 C27 D25 (run 4)",
+    "positions_after": "A23 B18 C27 D25 (run 4)",
+    "removal": "93->93",
+    "parity": "24 explanations EN+AS; 4 AS option translations; 178 answer fields aligned to option text (bulk); 93/93 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": "17-24", "field": "explanation.en/as", "was": "90-95 characters and restated the answer", "now": "square-area concept added; both over 100 characters", "why": "EXPL.en/as_tautology"},
+    {"q": "25-30", "field": "explanation.as", "was": "89-90 characters and restated the answer", "now": "square-perimeter concept added; AS over 100 characters", "why": "EXPL.as_tautology"},
+    {"q": "31-34", "field": "explanation.en/as", "was": "78-81 characters and restated the answer", "now": "side-is-the-square-root-of-area sentence added; both over 100 characters", "why": "EXPL.en/as_tautology and EN too short"},
+    {"q": "43-48", "field": "explanation.as", "was": "93 characters and restated the answer", "now": "circumference formula sentence added; AS over 100 characters", "why": "EXPL.as_tautology"},
+    {"q": "57-60", "field": "options.as + answer + explanation", "was": "Assamese options used the English unit cm²", "now": "options use ছেমি²; AS answer field and final explanation aligned", "why": "LANG.option_0_untranslated"},
+    {"q": "all", "field": "answer_en/as", "was": "units (80 cm², 12 cm) while the keyed options were bare numbers (80, 12)", "now": "every answer field equals the keyed option text", "why": "R47 exact answer/option match; 178 fields across 89 questions"}
+  ]
+}

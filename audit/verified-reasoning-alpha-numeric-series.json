@@ -1,0 +1,267 @@
+{
+ "file": "data/content/reasoning/alpha-numeric-series.json",
+ "batch": 524,
+ "date": "2026-12-19",
+ "source": "https://en.wikipedia.org/wiki/Sequence",
+ "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "Each term pairs a letter with its position number: A1, B2, C3, D4, and both the letter and the number advance by one. The same rule applies at every step. Therefore, the next term is E5."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters skip one letter each time (A, C, E, G, I), and the numbers rise by two (2, 4, 6, 8, 10). The same rule applies at every step. Therefore, the next term is I10."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters move one step backward (Z, Y, X, W, V), and the numbers fall by one (26, 25, 24, 23, 22). The same rule applies at every step. Therefore, the next term is V22."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The number counts up by one (1, 2, 3, 4, 5), and the letter moves forward by one (A, B, C, D, E). The same rule applies at every step. Therefore, the next term is 5E."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The number counts up by one (1, 2, 3, 4, 5), while the letter moves backward by one (Z, Y, X, W, V). The same rule applies at every step. Therefore, the next term is 5V."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letter advances by one (M, N, O, P, Q), and the number advances by one (13, 14, 15, 16, 17). The same rule applies at every step. Therefore, the next term is Q17."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters advance by one (A, B, C, D, E), while the numbers take the odd values 1, 3, 5, 7, 9. The same rule applies at every step. Therefore, the next term is E9."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "Both parts jump by two: the letters are B, D, F, H, J and the numbers are 2, 4, 6, 8, 10. The same rule applies at every step. Therefore, the next term is J10."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "Each term has a letter, a number and a letter, and all three advance by two: A1B, C3D, E5F, G7H, I9J. The same rule applies at every step. Therefore, the next term is I9J."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The outer numbers rise by two (1, 3, 5, 7), while the middle letter moves forward by one (A, B, C, D). The same rule applies at every step. Therefore, the next term is 7D8."
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters advance by two (A, C, E, G, I), and the numbers are the squares 1, 4, 9, 16, 25. The same rule applies at every step. Therefore, the next term is I25."
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The numbers rise by two (2, 4, 6, 8, 10), and the letters advance by two (A, C, E, G, I). The same rule applies at every step. Therefore, the next term is 10I."
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letter gaps grow by one (A to B, B to D, D to G, G to K), and the number gaps grow by one (1, 2, 4, 7, 11). The same rule applies at every step. Therefore, the next term is K11."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters move two steps backward (Z, X, V, T, R), and the numbers fall by one (9, 8, 7, 6, 5). The same rule applies at every step. Therefore, the next term is R5."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters move two steps backward (P, N, L, J, H), while the numbers rise by four (4, 8, 12, 16, 20). The same rule applies at every step. Therefore, the next term is H20."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters advance by one (A, B, C, D, E), and the numbers are the squares 1, 4, 9, 16, 25. The same rule applies at every step. Therefore, the next term is E25."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters advance by three (A, D, G, J, M), and the numbers rise by two (2, 4, 6, 8, 10). The same rule applies at every step. Therefore, the next term is M10."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The numbers take the odd values 1, 3, 5, 7, 9, while the letters move two steps backward (Z, X, V, T, R). The same rule applies at every step. Therefore, the next term is 9R."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "Both the letter and the number advance by three: B2, E5, H8, K11, N14. The same rule applies at every step. Therefore, the next term is N14."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters skip one letter (A, C, E, G, I), and the numbers rise by one (1, 2, 3, 4, 5). The same rule applies at every step. Therefore, the next term is I5."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters move one step backward (Z, Y, X, W, V), while the numbers rise by one (1, 2, 3, 4, 5). The same rule applies at every step. Therefore, the next term is V5."
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The numbers rise by one (1, 2, 3, 4, 5), and the letters skip one letter (A, C, E, G, I). The same rule applies at every step. Therefore, the next term is 5I."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters advance by one (A, B, C, D, E), while the number gaps grow as 2, 3, 4, 5, giving 1, 3, 6, 10, 15. The same rule applies at every step. Therefore, the next term is E15."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letter gaps grow by one (M to N, N to P, P to S, S to W), and the numbers rise by two (1, 3, 5, 7, 9). The same rule applies at every step. Therefore, the next term is W9."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters skip one letter (A, C, E, G, I), while the numbers fall by one (10, 9, 8, 7, 6). The same rule applies at every step. Therefore, the next term is I6."
+  },
+  {
+   "q": 25,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters advance by one (A, B, C, D, E), and the numbers take the odd values 1, 3, 5, 7, 9. The same rule applies at every step. Therefore, the next term is E9."
+  },
+  {
+   "q": 26,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The number rises by one (1, 2, 3, 4, 5), and the letter skips one letter (B, D, F, H, J). The same rule applies at every step. Therefore, the next term is 5J."
+  },
+  {
+   "q": 27,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letters move one step backward (Z, Y, X, W, V), while the numbers take the odd values 1, 3, 5, 7, 9. The same rule applies at every step. Therefore, the next term is V9."
+  },
+  {
+   "q": 28,
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "logic": "The letter gaps grow by one (A to B, B to D, D to G, G to K), and the numbers double (2, 4, 8, 16, 32). The same rule applies at every step. Therefore, the next term is K32."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 1,
+   "was": "the explanation was a one-line tautology that repeated the answer",
+   "now": "the explanation states the letter and number rule, then the next term",
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "why": "EXPL length and tautology"
+  },
+  {
+   "q": 3,
+   "was": "the explanation was a one-line tautology that repeated the answer",
+   "now": "the explanation states the letter and number rule, then the next term",
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "why": "EXPL length and tautology"
+  },
+  {
+   "q": 4,
+   "was": "the explanation was a one-line tautology that repeated the answer",
+   "now": "the explanation states the letter and number rule, then the next term",
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "why": "EXPL length and tautology"
+  },
+  {
+   "q": 5,
+   "was": "the explanation was a one-line tautology that repeated the answer",
+   "now": "the explanation states the letter and number rule, then the next term",
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "why": "EXPL length and tautology"
+  },
+  {
+   "q": 10,
+   "was": "the explanation was a one-line tautology that repeated the answer",
+   "now": "the explanation states the letter and number rule, then the next term",
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "why": "EXPL length and tautology"
+  },
+  {
+   "q": 11,
+   "was": "the explanation was a one-line tautology that repeated the answer",
+   "now": "the explanation states the letter and number rule, then the next term",
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "why": "EXPL length and tautology"
+  },
+  {
+   "q": 15,
+   "was": "the explanation was a one-line tautology that repeated the answer",
+   "now": "the explanation states the letter and number rule, then the next term",
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "why": "EXPL length and tautology"
+  },
+  {
+   "q": 18,
+   "was": "the explanation was a one-line tautology that repeated the answer",
+   "now": "the explanation states the letter and number rule, then the next term",
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "why": "EXPL length and tautology"
+  },
+  {
+   "q": 26,
+   "was": "the explanation was a one-line tautology that repeated the answer",
+   "now": "the explanation states the letter and number rule, then the next term",
+   "source": "https://en.wikipedia.org/wiki/Sequence",
+   "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+   "why": "EXPL length and tautology"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "1-29",
+   "field": "explanation.en/as",
+   "was": "short explanations, 9 below the tautology gate",
+   "now": "each explanation states the letter and number rule, then the next term",
+   "why": "EXPL length and tautology"
+  }
+ ],
+ "note": "Alpha-numeric series, 29 questions: letter-number pairs, mixed terms, growing gaps and doubling numbers. All 29 keys were correct. Nine explanations failed the tautology gate (Q2, Q4, Q5, Q6, Q11, Q12, Q16, Q19, Q27); all 29 were rewritten with the rule for each series. This file uses option objects with an `option` letter and the key in `a`, so answer positions are not applicable."
+}

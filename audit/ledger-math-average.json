@@ -1,0 +1,77 @@
+{
+  "batch": 502,
+  "file": "data/content/math/average.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan, 42 questions, one chunk of 42, plus a second rule-A pass",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 6,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 6,
+    "factual_wrong": 0,
+    "structural_fixes": 6,
+    "total_corrections": 6,
+    "explanation_rewrites": 5,
+    "already_correct": 36,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "42/42 (all 42 solved with the key hidden, seed 502; the 25-question sample was 25/25)",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 42/42",
+    "verified_rows": 42,
+    "gate": "PASS 42/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A11 B11 C10 D10 (run 1)",
+    "positions_after": "A11 B11 C10 D10 (run 1)",
+    "removal": "42->42",
+    "parity": "Q31 AS-only orthography (EN already correct); Q2/Q3/Q11/Q41/Q42 EN and AS both changed; 42/42 bilingual pairs present",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {
+      "q": 2,
+      "field": "question.en/as + explanation",
+      "was": "average of 25, 30, 35, 40, 45; the answer 35 was the middle listed term",
+      "now": "average of 15, 25, 40, 45, 50; 175/5 = 35 and 35 is not in the list",
+      "why": "rule A: the answer text was printed in the stem; crosscheck skips answers of 3 characters or fewer"
+    },
+    {
+      "q": 3,
+      "field": "question.en/as + explanation",
+      "was": "average of the first 10 odd numbers; the answer 10 was the count printed in the stem",
+      "now": "the ten odd numbers 1 to 19 are listed; 100/10 = 10 and 10 is not in the list",
+      "why": "rule A: the answer text was printed in the stem as the count"
+    },
+    {
+      "q": 11,
+      "field": "question.en/as + explanation",
+      "was": "average 28 with four numbers 20, 24, 32, 36; the fifth number 28 equalled the stated average",
+      "now": "average 30 with 20, 24, 36, 42; 150 - 122 = 28 and 28 is not in the stem",
+      "why": "rule A: the answer was the stated average, so it could be guessed without computing"
+    },
+    {
+      "q": 31,
+      "field": "question.as",
+      "was": "0 ো",
+      "now": "0 টোও",
+      "why": "stray Assamese vowel sign after a space; gate LANG.as_stray_matra_question"
+    },
+    {
+      "q": 41,
+      "field": "question.en/as + explanation",
+      "was": "average of 3, 7, 11, 15, 19; the answer 11 was the middle listed term",
+      "now": "average of 3, 7, 13, 15, 17; 55/5 = 11 and 11 is not in the list",
+      "why": "rule A: the answer text was printed in the stem; crosscheck skips answers of 3 characters or fewer"
+    },
+    {
+      "q": 42,
+      "field": "question.en/as + explanation",
+      "was": "4 peons Rs 3000, 6 clerks Rs 5000, 8 officers Rs 6000; the answer Rs 5000 was also the clerks' salary",
+      "now": "6 clerks Rs 4200, 8 officers Rs 6600; 12000 + 25200 + 52800 = 90000 over 18 persons = Rs 5000",
+      "why": "crosscheck rule A: answer text printed in the stem; salaries changed, key and answer preserved"
+    }
+  ]
+}

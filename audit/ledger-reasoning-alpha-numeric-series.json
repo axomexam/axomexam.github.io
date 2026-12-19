@@ -1,0 +1,38 @@
+{
+  "batch": 524,
+  "file": "data/content/reasoning/alpha-numeric-series.json",
+  "date": "2026-12-19",
+  "mode": "deep series scan, 29 questions; explanation rewrite",
+  "summary": {
+    "scanned": 29,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 29,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 9,
+    "gate_failures_fixed": 9,
+    "factual_wrong": 0,
+    "structural_fixes": 29,
+    "total_corrections": 29,
+    "explanation_rewrites": 29,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": "not applicable: key is the option letter in `a`, no index field",
+    "blind_reaudit": "29/29 (option-shuffle uniqueness 29/29, seed 524); independent series verification 29/29",
+    "deep_check": "custom option-list schema with `option` and `a`; deep_check.py raises KeyError: 'correct'; independent series scan is the deep check",
+    "verified_rows": 29,
+    "gate": "PASS 29/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "not applicable",
+    "positions_after": "not applicable",
+    "removal": "29->29",
+    "parity": "9 explanation fixes EN+AS; 29/29 bilingual pairs present",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {"q": "2,4,5,6,11,12,16,19,27", "field": "explanation.en/as", "was": "one-line tautology that repeated the answer, AS often below 100 chars", "now": "letter and number rule stated, then the next term", "why": "EXPL length and tautology"},
+    {"q": "1-29", "field": "explanation.en/as", "was": "short explanations", "now": "every explanation names the pattern and the next term", "why": "EXPL length"}
+  ]
+}

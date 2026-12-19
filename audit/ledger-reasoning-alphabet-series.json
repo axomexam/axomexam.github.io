@@ -1,0 +1,38 @@
+{
+  "batch": 525,
+  "file": "data/content/reasoning/alphabet-series.json",
+  "date": "2026-12-19",
+  "mode": "deep alphabet-series scan, 37 questions; AS option transliteration and explanation rewrite",
+  "summary": {
+    "scanned": 37,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 37,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 37,
+    "gate_failures_fixed": 37,
+    "factual_wrong": 0,
+    "structural_fixes": 37,
+    "total_corrections": 37,
+    "explanation_rewrites": 37,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": "not applicable: key is the option letter in `a`, no index field",
+    "blind_reaudit": "37/37 (option-shuffle uniqueness 37/37, seed 525); independent series verification 37/37",
+    "deep_check": "custom option-list schema with `option` and `a`; deep_check.py raises KeyError: 'correct'; independent series scan is the deep check",
+    "verified_rows": 37,
+    "gate": "PASS 37/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "not applicable",
+    "positions_after": "not applicable",
+    "removal": "37->37",
+    "parity": "148/148 AS options transliterated; 37/37 explanations bilingual",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {"q": "1-37", "field": "options.as", "was": "AS options were the Latin letters, identical to EN", "now": "Assamese transliterations (H -> এইচ, EGI -> ই জি আই)", "why": "LANG.option_untranslated"},
+    {"q": "1-37", "field": "explanation.en/as", "was": "short explanations; 29 AS and 27 EN tautologies, 25 EN too short", "now": "step rule stated, then the next term", "why": "EXPL length and tautology"}
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "batch": 515,
+  "file": "data/content/math/profit-and-loss.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 50 questions",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 49,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "50/50 (option-shuffle uniqueness 50/50, seed 515); independent recomputation 50/50",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 50/50 and independent recomputation 50/50",
+    "verified_rows": 50,
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A13 B13 C12 D12 (run 1)",
+    "positions_after": "A13 B13 C13 D11 (run 2)",
+    "removal": "50->50",
+    "parity": "Q48 EN+AS; 50/50 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": 48, "field": "question + options + correct + answer + explanation", "was": "CP Rs 1500 and answer Rs 1680 were both read as years, so the year check saw a conflict", "now": "CP Rs 800 and answer Rs 896, outside the year range; options 850, 880, 896, 920", "why": "year-conflict false positive: the stem and the answer were both four-digit amounts"}
+  ]
+}

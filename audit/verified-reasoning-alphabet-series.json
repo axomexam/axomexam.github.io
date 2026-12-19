@@ -1,0 +1,290 @@
+{
+ "file": "data/content/reasoning/alphabet-series.json",
+ "batch": 525,
+ "date": "2026-12-19",
+ "source": "https://en.wikipedia.org/wiki/English_alphabet",
+ "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter skips one letter and moves two steps forward (A, C, E, G). The same step applies to every term. Therefore, the next term is I."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves two steps forward (B, D, F, H). The same step applies to every term. Therefore, the next term is J."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves three steps forward (A, D, G, J). The same step applies to every term. Therefore, the next term is M."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves three steps forward (C, F, I, L). The same step applies to every term. Therefore, the next term is O."
+  },
+  {
+   "q": 4,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves two steps forward (J, L, N, P). The same step applies to every term. Therefore, the next term is R."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves two steps backward (Z, X, V, T). The same step applies to every term. Therefore, the next term is R."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves one step backward (Z, Y, X, W). The same step applies to every term. Therefore, the next term is V."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves four steps backward (Z, V, R, N). The same step applies to every term. Therefore, the next term is J."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "The series alternates: A, B, C move forward while Z, Y move backward. The same step applies to every term. Therefore, the next term is X."
+  },
+  {
+   "q": 9,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "The gaps grow by one each time (+2, +3, +4, +5, +6). The same step applies to every term. Therefore, the next term is U."
+  },
+  {
+   "q": 10,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "The gaps grow by one each time (+1, +2, +3, +4, +5). The same step applies to every term. Therefore, the next term is P."
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves three steps forward (B, E, H, K). The same step applies to every term. Therefore, the next term is N."
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves four steps forward (D, H, L, P). The same step applies to every term. Therefore, the next term is T."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "In each pair the first letter moves one step forward and the second moves one step backward (AZ, BY, CX, DW). The same step applies to every term. Therefore, the next term is EV."
+  },
+  {
+   "q": 14,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "In each triplet every letter is one step ahead of the same letter in the previous triplet (ACE, BDF, CEG, DFH). The same step applies to every term. Therefore, the next term is EGI."
+  },
+  {
+   "q": 15,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "The pairs are consecutive letters advancing by two (AB, CD, EF, GH). The same step applies to every term. Therefore, the next term is IJ."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each triplet is three consecutive letters in reverse, and each new triplet starts three letters before the previous one (ZYX, WVU, TSR). The same step applies to every term. Therefore, the next term is QPO."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "The gaps are +4, +5, +7 and +9 (A to E to J to Q). The same step applies to every term. Therefore, the next term is Z."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves one step forward (M, N, O, P). The same step applies to every term. Therefore, the next term is Q."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "The letters move two steps forward (A, C, E, G, I). The same step applies to every term. Therefore, the next term is C."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each pair's second letter is two steps after the first, and the missing pair sits between AC and FH. The same step applies to every term. Therefore, the next term is CE."
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves two steps backward (Y, W, U, S). The same step applies to every term. Therefore, the next term is Q."
+  },
+  {
+   "q": 22,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves four steps forward (D, H, L, P). The same step applies to every term. Therefore, the next term is T."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves five steps forward (E, J, O, T). The same step applies to every term. Therefore, the next term is Y."
+  },
+  {
+   "q": 24,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves five steps forward (A, F, K, P). The same step applies to every term. Therefore, the next term is U."
+  },
+  {
+   "q": 25,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves four steps forward (H, L, P, T). The same step applies to every term. Therefore, the next term is X."
+  },
+  {
+   "q": 26,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves two steps forward (N, P, R, T). The same step applies to every term. Therefore, the next term is V."
+  },
+  {
+   "q": 27,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves three steps backward (Q, N, K, H). The same step applies to every term. Therefore, the next term is E."
+  },
+  {
+   "q": 28,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves five steps forward (F, K, P, U). The same step applies to every term. Therefore, the next term is Z."
+  },
+  {
+   "q": 29,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each pair is two consecutive letters, and every term starts four letters after the previous one (AB, EF, IJ). The same step applies to every term. Therefore, the next term is MN."
+  },
+  {
+   "q": 30,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Every letter of each pair moves five steps forward (A to F to K to P and C to H to M to R). The same step applies to every term. Therefore, the next term is PR."
+  },
+  {
+   "q": 31,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "The first letters gain alternately 3 and 4 steps (D, G, K, N), while the second letters always gain 4 (F, J, N, R). The same step applies to every term. Therefore, the next term is NR."
+  },
+  {
+   "q": 32,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter of a triplet is one step ahead of the corresponding letter in the previous triplet (ABD, BCE, CDF). The same step applies to every term. Therefore, the next term is DEG."
+  },
+  {
+   "q": 33,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "The first letter moves one step backward (Z, Y, X, W) while the second and third move one step forward (BA, CB, DC, ED). The same step applies to every term. Therefore, the next term is WED."
+  },
+  {
+   "q": 34,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each pair has consecutive letters, and each new pair starts two letters after the previous one (MN, OP, QR). The same step applies to every term. Therefore, the next term is ST."
+  },
+  {
+   "q": 35,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves one step forward (P, Q, R, S). The same step applies to every term. Therefore, the next term is T."
+  },
+  {
+   "q": 36,
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "logic": "Each letter moves two steps backward (M, K, I, G). The same step applies to every term. Therefore, the next term is E."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 0,
+   "was": "AS options were the Latin letters H, J, I, K, identical to EN",
+   "now": "AS options read এইচ, জে, আই, কে",
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "why": "LANG.option_0_untranslated"
+  },
+  {
+   "q": 13,
+   "was": "AS pair options were Latin EV, EU, FU, EX",
+   "now": "AS options read ই ভি, ই ইউ, এফ ইউ, ই এক্স",
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "why": "LANG.option_0_untranslated"
+  },
+  {
+   "q": 14,
+   "was": "AS triplet options were Latin EGI, EIJ, EHK, EHJ",
+   "now": "AS options read ই জি আই, ই আই জে, ই এইচ কে, ই এইচ জে",
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "why": "LANG.option_0_untranslated"
+  },
+  {
+   "q": 16,
+   "was": "AS triplet options were Latin QPO, ONM, PON, RQP",
+   "now": "AS options read কিউ পি ও, ও এন এম, পি ও এন, আৰ কিউ পি",
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "why": "LANG.option_0_untranslated"
+  },
+  {
+   "q": 33,
+   "was": "AS triplet options were Latin WED, WEC, VED, WFC",
+   "now": "AS options read ডব্লিউ ই ডি, ডব্লিউ ই চি, ভি ই ডি, ডব্লিউ এফ চি",
+   "source": "https://en.wikipedia.org/wiki/English_alphabet",
+   "quote": "modern english is written with a latin-script alphabet consisting of 26 letters, with each having both uppercase and lowercase forms",
+   "why": "LANG.option_0_untranslated"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "1-37",
+   "field": "options.as",
+   "was": "AS options were the Latin letters, identical to EN",
+   "now": "every option is transliterated into Assamese letter names",
+   "why": "LANG.option_untranslated"
+  },
+  {
+   "q": "1-37",
+   "field": "explanation.en/as",
+   "was": "short explanations, 29 AS and 27 EN tautologies",
+   "now": "each explanation states the step rule, then the next term",
+   "why": "EXPL length and tautology"
+  }
+ ],
+ "note": "Alphabet series, 37 questions: forward, backward, mixed, pair and triplet series. All 37 keys were correct. Every question failed the language gate because the AS options were the same Latin letters as EN; all 148 options are now Assamese transliterations (H to এইচ, EGI to ই জি আই). All 37 explanations were rewritten with the step rule and the next term. This file keys the answer in `a`, so answer positions are not applicable."
+}

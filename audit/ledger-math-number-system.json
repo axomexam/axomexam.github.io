@@ -1,0 +1,41 @@
+{
+  "batch": 510,
+  "file": "data/content/math/number-system.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 95 questions",
+  "summary": {
+    "scanned": 95,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 1,
+    "structural": 5,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 5,
+    "factual_wrong": 0,
+    "structural_fixes": 5,
+    "total_corrections": 5,
+    "explanation_rewrites": 2,
+    "already_correct": 90,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "95/95 (option-shuffle uniqueness 95/95, seed 510); independent recomputation 95/95",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 95/95 and independent recomputation 95/95",
+    "verified_rows": 95,
+    "gate": "PASS 95/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A24 B24 C24 D23 (run 1)",
+    "positions_after": "A24 B23 C25 D23 (run 2)",
+    "removal": "95->95",
+    "parity": "Q65/Q83 explanations; Q70/Q71/Q75 EN+AS; 30 answer fields across 15 questions aligned (bulk); 95/95 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": 65, "field": "explanation.en/as", "was": "both under 100 characters", "now": "equation stated and solved step by step", "why": "EXPL.en/as_tautology and EN too short"},
+    {"q": 70, "field": "question + options + correct + explanation", "was": "place value of 5 in 5,00,000; the answer was the number itself", "now": "place value of 5 in 3,52,000; answer 50,000", "why": "rule A: the answer was printed in the stem"},
+    {"q": 71, "field": "question + explanation", "was": "product 2160 contradicted the pair 60 and 72, whose product is 4320", "now": "product 4320; 60 × 72 = 4320 and HCF = 12", "why": "wrong figure: the given product did not match the ratio and HCF"},
+    {"q": 75, "field": "question + options + correct + explanation", "was": "HCF of 0.5, 0.25, 0.75; the answer 0.25 was one of the given decimals", "now": "HCF of 0.6, 0.9, 1.5; answer 0.3", "why": "rule A: the answer was printed in the stem"},
+    {"q": 83, "field": "explanation.as", "was": "96 characters", "now": "both multiplication steps and the value stated; over 100 characters", "why": "EXPL.as_tautology"},
+    {"q": "11,12,23,32,33,36,46,47,48,52,76,80,85,89,91", "field": "answer_en/as", "was": "answer fields carried extra words or units (Yes (quotient = 6493), HCF = 4, x = 6, Rs 300, 15 prime numbers) while the options were bare", "now": "every answer field equals the keyed option text", "why": "R47 exact answer/option match; 30 fields across 15 questions"}
+  ]
+}

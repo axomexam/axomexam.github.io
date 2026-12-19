@@ -1,0 +1,37 @@
+{
+  "batch": 509,
+  "file": "data/content/math/mixture-and-alligation.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 42 questions",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 2,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 2,
+    "factual_wrong": 0,
+    "structural_fixes": 2,
+    "total_corrections": 2,
+    "explanation_rewrites": 2,
+    "already_correct": 40,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "42/42 (option-shuffle uniqueness 42/42, seed 509); independent recomputation 42/42",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 42/42 and independent recomputation 42/42",
+    "verified_rows": 42,
+    "gate": "PASS 42/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A11 B11 C10 D10 (run 2)",
+    "positions_after": "A10 B10 C11 D11 (run 2)",
+    "removal": "42->42",
+    "parity": "Q15/Q41 EN+AS; 42/42 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": 15, "field": "question + options + correct + explanation", "was": "total 24 litres and answer 4 litres, which was a substring of 24 litres", "now": "total 30 litres; milk 25, water 5; add 5 litres to reach 5 : 2", "why": "rule A: the answer appeared inside the given total"},
+    {"q": 41, "field": "question + options + correct + explanation", "was": "total 45 litres and answer 5 litres, which was a substring of 45 litres", "now": "total 54 litres; milk 30, water 24; add 6 litres of milk to reach 3 : 2", "why": "rule A: the answer appeared inside the given total"}
+  ]
+}

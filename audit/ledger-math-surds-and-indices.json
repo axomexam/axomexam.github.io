@@ -1,0 +1,78 @@
+{
+ "batch": 520,
+ "file": "data/content/math/surds-and-indices.json",
+ "date": "2026-12-19",
+ "mode": "deep arithmetic scan plus numeric recomputation, 86 questions; answer-position rebalance",
+ "summary": {
+  "scanned": 86,
+  "wrong_key": 8,
+  "unsourced_claim": 0,
+  "wrong_figure": 1,
+  "structural": 86,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 22,
+  "gate_failures_fixed": 75,
+  "factual_wrong": 9,
+  "structural_fixes": 86,
+  "total_corrections": 86,
+  "explanation_rewrites": 86,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": "86 questions, every key moved with its option object; A75 B3 C6 D2 (run 58) -> A22 B22 C21 D21 (run 1)",
+  "blind_reaudit": "86/86 (option-shuffle uniqueness 86/86, seed 520); numeric recomputation 86/86",
+  "deep_check": "dict schema; deep_check.py not applicable; arithmetic 86/86 and numeric recomputation 86/86",
+  "verified_rows": 86,
+  "gate": "PASS 86/0",
+  "crosscheck": "A0 C0 E0 F0",
+  "positions_before": "A75 B3 C6 D2 (run 58)",
+  "positions_after": "A22 B22 C21 D21 (run 1)",
+  "removal": "86->86",
+  "parity": "22 content fixes EN+AS; 86/86 bilingual pairs present",
+  "format_canonicalized": false
+ },
+ "fixes": [
+  {
+   "q": 62,
+   "field": "question + options + explanation",
+   "was": "16^(1/3) was answered as 3; the cube root of 16 is not 3",
+   "now": "216^(1/3) = 6",
+   "why": "wrong figure"
+  },
+  {
+   "q": "66,67,68,70,71,72,73,74",
+   "field": "correct/options",
+   "was": "keys were 3√2, 4√2, 5√2, 8√2, 5√3, 5√3, 12√2, 18√2, none equal to the radicand",
+   "now": "2√3, 3√2, 2√5, 4√2, 3√5, 4√3, 5√2, 6√2",
+   "why": "wrong key"
+  },
+  {
+   "q": "65,69",
+   "field": "explanation.en/as",
+   "was": "wrong intermediate products (2 × 2 for √8, 3 × 3 for √27)",
+   "now": "√8 = √(4 × 2) = 2√2 and √27 = √(9 × 3) = 3√3",
+   "why": "wrong explanation"
+  },
+  {
+   "q": "59,60,61,63,64",
+   "field": "explanation.en/as",
+   "was": "cube-root working ended with a duplicated value",
+   "now": "the working ends with the single value",
+   "why": "explanation clarity"
+  },
+  {
+   "q": "75-80",
+   "field": "options.as",
+   "was": "AS options 2 and 3 were left in English",
+   "now": "দুটোৱেই সমান and নিৰ্ণয় কৰিব নোৱাৰি",
+   "why": "LANG.option_2_untranslated"
+  },
+  {
+   "q": "1-86",
+   "field": "explanation.en/as + correct/options",
+   "was": "short tautological explanations; A75, run 58",
+   "now": "rule sentence in every explanation; A22 B22 C21 D21, run 1",
+   "why": "EXPL gate and position balance"
+  }
+ ]
+}

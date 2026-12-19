@@ -1,0 +1,38 @@
+{
+  "batch": 512,
+  "file": "data/content/math/percentage.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 50 questions; full explanation rewrite",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 50,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 46,
+    "gate_failures_fixed": 46,
+    "factual_wrong": 0,
+    "structural_fixes": 50,
+    "total_corrections": 50,
+    "explanation_rewrites": 50,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "50/50 (option-shuffle uniqueness 50/50, seed 512); independent recomputation 50/50",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 50/50 and independent recomputation 50/50",
+    "verified_rows": 50,
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A13 B13 C12 D12 (run 1)",
+    "positions_after": "A13 B13 C12 D12 (run 1)",
+    "removal": "50->50",
+    "parity": "50 explanations EN+AS; 6 answer fields across 3 questions aligned (Q9, Q20, Q28); 50/50 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": "all", "field": "explanation.en/as", "was": "46 explanations failed the gate (short or tautology); the other 4 were short and stylistically inconsistent", "now": "every explanation has a concept sentence, the full calculation and a conclusion in EN and AS", "why": "EXPL length and tautology"},
+    {"q": "9,20,28", "field": "answer_en/as", "was": "answer fields carried Rs or spaces while the options were bare (Rs 5000 vs 5000, 3 : 2 vs 3:2)", "now": "every answer field equals the keyed option text", "why": "R47 exact answer/option match; 6 fields"}
+  ]
+}

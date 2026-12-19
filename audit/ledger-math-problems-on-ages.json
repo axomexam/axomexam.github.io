@@ -1,0 +1,40 @@
+{
+  "batch": 514,
+  "file": "data/content/math/problems-on-ages.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 42 questions",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 5,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 5,
+    "factual_wrong": 0,
+    "structural_fixes": 5,
+    "total_corrections": 5,
+    "explanation_rewrites": 5,
+    "already_correct": 37,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "42/42 (option-shuffle uniqueness 42/42, seed 514); independent recomputation 42/42",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 42/42 and independent recomputation 42/42",
+    "verified_rows": 42,
+    "gate": "PASS 42/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A11 B11 C12 D8 (run 3)",
+    "positions_after": "A12 B12 C11 D7 (run 3)",
+    "removal": "42->42",
+    "parity": "Q1, Q14, Q22, Q28, Q32 EN+AS; 42/42 bilingual pairs present",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {"q": 1, "field": "question + correct + explanation", "was": "A is 20 years old and B after 4 years is also 20 years", "now": "A is 25 years old; B is 20 and becomes 24 after 4 years", "why": "rule A: the answer was printed in the stem"},
+    {"q": 14, "field": "question + option + correct + explanation", "was": "A is 3 times B and after 15 years B is 15, the same as the after-years", "now": "A is 4 times B and after 10 years A is 3 times B; B is 20", "why": "rule A: the answer was printed in the stem"},
+    {"q": 22, "field": "question + correct + explanation", "was": "the answer 6 years was a suffix of the given sum 36 years", "now": "the sum is 40 years and the son was 7 three years ago", "why": "rule A: the answer was printed in the stem"},
+    {"q": 28, "field": "question + correct + explanation", "was": "mother 5 times, after 12 years daughter is 12, the same as the after-years", "now": "mother is 6 times; after 12 years the daughter is 8", "why": "rule A: the answer was printed in the stem"},
+    {"q": 32, "field": "question + option + correct + explanation", "was": "A is one-third of B, after 12 years A is 12, the same as the after-years", "now": "A is one-fourth of B; after 12 years A is 6", "why": "rule A: the answer was printed in the stem"}
+  ]
+}

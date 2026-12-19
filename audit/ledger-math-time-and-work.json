@@ -1,0 +1,39 @@
+{
+  "batch": 521,
+  "file": "data/content/math/time-and-work.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus formula recomputation, 42 questions; canonical serialisation",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 42,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 3,
+    "gate_failures_fixed": 3,
+    "factual_wrong": 0,
+    "structural_fixes": 42,
+    "total_corrections": 42,
+    "explanation_rewrites": 2,
+    "already_correct": 40,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "42/42 (option-shuffle uniqueness 42/42, seed 521); formula recomputation 42/42",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 42/42 and formula recomputation 42/42",
+    "verified_rows": 42,
+    "gate": "PASS 42/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A12 B11 C10 D9 (run 1)",
+    "positions_after": "A12 B11 C9 D10 (run 1)",
+    "removal": "42->42",
+    "parity": "2 content fixes EN+AS; 42/42 bilingual pairs present",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {"q": 20, "field": "question + options + explanation", "was": "the answer 8 days was a substring of 18 days in the stem", "now": "A 12 days and B 30 days; B alone takes 16 days", "why": "rule A crosscheck"},
+    {"q": 26, "field": "question + correct + explanation", "was": "the answer 12 men was printed in the stem as the starting workforce", "now": "the work must finish in 12 days, so 6 additional men are needed", "why": "rule A: answer printed in stem"},
+    {"q": "1-42", "field": "serialisation", "was": "nested objects were written inline, so the format gate failed", "now": "canonical json.dumps(indent=2)", "why": "FORMAT.serialization_differs"}
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "batch": 523,
+  "file": "data/content/math/trigonometry.json",
+  "date": "2026-12-19",
+  "mode": "deep trigonometric scan plus independent recomputation, 57 questions; explanation rewrite and rebalance",
+  "summary": {
+    "scanned": 57,
+    "wrong_key": 13,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 57,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 46,
+    "gate_failures_fixed": 25,
+    "factual_wrong": 13,
+    "structural_fixes": 57,
+    "total_corrections": 57,
+    "explanation_rewrites": 57,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": "57 questions, every key moved with its option object; A26 B11 C12 D8 (run 9) -> A15 B14 C14 D14 (run 1)",
+    "blind_reaudit": "57/57 (option-shuffle uniqueness 57/57, seed 523); independent trig recomputation 57/57",
+    "deep_check": "dict schema; deep_check.py not applicable; trig recomputation 57/57",
+    "verified_rows": 57,
+    "gate": "PASS 57/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A26 B11 C12 D8 (run 9)",
+    "positions_after": "A15 B14 C14 D14 (run 1)",
+    "removal": "57->57",
+    "parity": "21 content fixes EN+AS; 57/57 bilingual pairs present",
+    "format_canonicalized": true
+  },
+  "fixes": [
+    {"q": "25,28,31,34", "field": "question", "was": "the stem asked for sin θ but the key and working gave tan θ", "now": "the stem asks for tan θ", "why": "wrong question target"},
+    {"q": 36, "field": "correct", "was": "sin² 30° + cos² 60° was answered as 1", "now": "1/4 + 1/4 = 1/2", "why": "wrong key"},
+    {"q": "39-46", "field": "correct", "was": "the key pointed at -1, 1 or 2 while the working said 0", "now": "the key points at the option whose value is 0", "why": "wrong key"},
+    {"q": "47-52", "field": "options + a", "was": "options and a field had no metre unit", "now": "m / মিটাৰ added", "why": "missing unit"},
+    {"q": "48,51", "field": "question + options + explanation", "was": "45° made the shadow equal the printed height", "now": "60° with heights 50 m and 120 m", "why": "rule A: answer in stem"},
+    {"q": "1-57", "field": "explanation.en/as", "was": "one-line tautologies or wrong working", "now": "reason, arithmetic and keyed option in every explanation", "why": "EXPL length and tautology"},
+    {"q": "1-57", "field": "correct/options", "was": "A26 B11 C12 D8, run 9", "now": "A15 B14 C14 D14, run 1", "why": "answer-position balance"}
+  ]
+}

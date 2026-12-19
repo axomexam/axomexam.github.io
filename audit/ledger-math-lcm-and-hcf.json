@@ -1,0 +1,42 @@
+{
+  "batch": 506,
+  "file": "data/content/math/lcm-and-hcf.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan, 50 questions, plus rule-A and R47 passes",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 4,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 7,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 7,
+    "factual_wrong": 4,
+    "structural_fixes": 7,
+    "total_corrections": 7,
+    "explanation_rewrites": 5,
+    "already_correct": 43,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "50/50 (all 50 solved with the key hidden, seed 506; the 25-question sample was 25/25)",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 50/50",
+    "verified_rows": 50,
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A13 B13 C12 D12 (run 1)",
+    "positions_after": "A12 B12 C14 D12 (run 1)",
+    "removal": "50->50",
+    "parity": "Q15/Q29/Q38 EN+AS; Q21/Q39 explanation letters EN+AS; Q11/Q44 answer fields aligned; 50/50 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": 11, "field": "answer_en/as", "was": "180 seconds / 180 ছেকেণ্ড while the option read 180", "now": "180", "why": "R47 exact answer/option match"},
+    {"q": 15, "field": "options + correct + answer + explanation", "was": "correct pair 21 and 28 was absent; key (c) pointed to 36 and 48", "now": "option (c) is 21 and 28; 12x = 84 gives x = 7", "why": "no option was correct; the keyed value was wrong"},
+    {"q": 21, "field": "correct + answer + explanation", "was": "key (a) pointed to 15; HCF(75, 115, 195) = 5", "now": "key (c) points to 5", "why": "wrong key: the arithmetic answer is 5"},
+    {"q": 29, "field": "question + options + correct + explanation", "was": "4 m 40 cm by 5 m 60 cm; answer 40 cm was printed inside 4 m 40 cm", "now": "4 m 20 cm by 5 m 40 cm; HCF(540, 420) = 60 cm", "why": "rule A: the answer appeared inside the given breadth"},
+    {"q": 38, "field": "question + correct + answer + explanation", "was": "HCF 6, LCM 84 with ratio 2:3; 12 and 18 have LCM 36, so the data was inconsistent and key (b) pointed to 24 and 36", "now": "LCM 36; numbers 12 and 18, key (c)", "why": "the stem data contradicted itself and the key was wrong"},
+    {"q": 39, "field": "correct + answer + explanation", "was": "key (c) pointed to 15; HCF(55, 75, 105) = 5", "now": "key (a) points to 5", "why": "wrong key: the arithmetic answer is 5"},
+    {"q": 44, "field": "answer_en/as", "was": "HCF = 4, LCM = 144 while the option read 4 and 144", "now": "4 and 144", "why": "R47 exact answer/option match"}
+  ]
+}

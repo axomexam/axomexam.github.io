@@ -1,0 +1,41 @@
+{
+  "batch": 508,
+  "file": "data/content/math/mensuration-3d.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent formula recomputation, 83 questions",
+  "summary": {
+    "scanned": 83,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 17,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 17,
+    "factual_wrong": 1,
+    "structural_fixes": 17,
+    "total_corrections": 17,
+    "explanation_rewrites": 17,
+    "already_correct": 66,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "83/83 (option-shuffle uniqueness 83/83, seed 508); independent formula recomputation 83/83",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 83/83 and independent recomputation 83/83",
+    "verified_rows": 83,
+    "gate": "PASS 83/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A24 B14 C13 D32 (run 3)",
+    "positions_after": "A23 B14 C13 D33 (run 3)",
+    "removal": "83->83",
+    "parity": "16 explanations EN+AS; Q83 AS option translation; 164 answer fields aligned to option text (bulk); 83/83 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": "1-8", "field": "explanation.en/as", "was": "83-88 characters and restated the answer", "now": "cube-volume concept added; both over 100 characters", "why": "EXPL.en/as_tautology"},
+    {"q": "9-14", "field": "explanation.en", "was": "about 95 characters and restated the answer", "now": "six-equal-square-faces sentence added; EN over 100 characters", "why": "EXPL.en_tautology"},
+    {"q": 32, "field": "explanation.as", "was": "98 characters and restated the answer", "now": "cylinder-volume formula sentence added; AS over 100 characters", "why": "EXPL.as_tautology"},
+    {"q": 69, "field": "correct + answer + explanation", "was": "10.5³ gives 2425.5; both 2425 and 2426 were options and the key chose the truncated 2425", "now": "2425.5 ≈ 2426; key (d) points to 2426", "why": "rounding: the nearest integer is 2426, not the truncation 2425"},
+    {"q": 83, "field": "options.as + answer + explanation", "was": "Assamese options used the English unit litres", "now": "options use লিটাৰ; AS answer field and final explanation aligned", "why": "LANG.option_0_untranslated"},
+    {"q": "all", "field": "answer_en/as", "was": "units (27 cm³, 480 cm²) while the keyed options were bare numbers (27, 480)", "now": "every answer field equals the keyed option text", "why": "R47 exact answer/option match; 164 fields across 82 questions"}
+  ]
+}

@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 484 | 255 | 16971 | 705 | 3612 | 14745 | 1045 |
+| 526 | 297 | 20155 | 906 | 5391 | 15661 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -495,6 +495,48 @@ every change, question by question with the old text and the new text, is in
 | 483 | `set-10.json` | 25 | 0 | 4 | 25 | 0 |
 | 484 | `human-body.json` | 5 | 0 | 1 | 5 | 0 |
 | 485 | `acoustics.json` | 250 | 4 | 9 | 250 | 0 |
+| 486 | `analytical-chemistry.json` | 250 | 29 | 43 | 250 | 0 |
+| 487 | `active-passive-voice.json` | 63 | 2 | 3 | 0 | 0 |
+| 488 | `articles-and-determiners.json` | 72 | 16 | 17 | 15 | 0 |
+| 489 | `direct-indirect-speech.json` | 62 | 9 | 10 | 10 | 0 |
+| 490 | `subject-verb-agreement.json` | 63 | 25 | 7 | 6 | 0 |
+| 491 | `tenses.json` | 61 | 46 | 2 | 0 | 0 |
+| 492 | `parts-of-speech.json` | 211 | 16 | 15 | 7 | 0 |
+| 493 | `clauses.json` | 41 | 4 | 14 | 4 | 0 |
+| 494 | `punctuation.json` | 41 | 7 | 17 | 2 | 0 |
+| 495 | `types-of-sentences.json` | 42 | 3 | 4 | 1 | 0 |
+| 496 | `error-spotting.json` | 71 | 2 | 71 | 2 | 0 |
+| 497 | `idioms-phrases.json` | 216 | 3 | 219 | 8 | 0 |
+| 498 | `one-word-substitution.json` | 210 | 2 | 214 | 5 | 0 |
+| 499 | `sentence-rearrangement.json` | 60 | 1 | 63 | 0 | 0 |
+| 500 | `synonyms-antonyms.json` | 212 | 0 | 322 | 17 | 0 |
+| 501 | `algebra.json` | 95 | 6 | 12 | 12 | 0 |
+| 502 | `average.json` | 42 | 0 | 6 | 5 | 0 |
+| 503 | `boats-and-streams.json` | 42 | 0 | 10 | 1 | 0 |
+| 504 | `data-interpretation.json` | 56 | 0 | 24 | 24 | 0 |
+| 505 | `geometry.json` | 63 | 0 | 9 | 9 | 0 |
+| 506 | `lcm-and-hcf.json` | 50 | 4 | 7 | 5 | 0 |
+| 507 | `mensuration-2d.json` | 93 | 0 | 28 | 24 | 0 |
+| 508 | `mensuration-3d.json` | 83 | 1 | 17 | 17 | 0 |
+| 509 | `mixture-and-alligation.json` | 42 | 0 | 2 | 2 | 0 |
+| 510 | `number-system.json` | 95 | 0 | 5 | 2 | 0 |
+| 511 | `partnership.json` | 42 | 0 | 2 | 2 | 0 |
+| 512 | `percentage.json` | 50 | 0 | 50 | 50 | 0 |
+| 513 | `pipes-and-cisterns.json` | 42 | 1 | 8 | 8 | 0 |
+| 514 | `problems-on-ages.json` | 42 | 0 | 5 | 5 | 0 |
+| 515 | `profit-and-loss.json` | 50 | 0 | 1 | 1 | 0 |
+| 516 | `ratio-and-proportion.json` | 50 | 0 | 50 | 50 | 0 |
+| 517 | `simple-and-compound-interest.json` | 85 | 0 | 85 | 66 | 0 |
+| 518 | `simplification.json` | 50 | 0 | 0 | 0 | 0 |
+| 519 | `statistics.json` | 50 | 0 | 50 | 50 | 0 |
+| 520 | `surds-and-indices.json` | 86 | 9 | 86 | 86 | 0 |
+| 521 | `time-and-work.json` | 42 | 0 | 42 | 2 | 0 |
+| 522 | `time-speed-and-distance.json` | 42 | 0 | 42 | 6 | 0 |
+| 523 | `trigonometry.json` | 57 | 13 | 57 | 57 | 0 |
+| 524 | `alpha-numeric-series.json` | 29 | 0 | 29 | 29 | 0 |
+| 525 | `alphabet-series.json` | 37 | 0 | 37 | 37 | 0 |
+| 526 | `alphabet-test-word-formation.json` | 21 | 1 | 21 | 21 | 0 |
+| 527 | `analogy.json` | 73 | 1 | 73 | 18 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1587,6 +1629,94 @@ Q23 had two correct options. EDUCATION holds a single N as well as a single C, s
 Q9's keyed value was outdated: India's household supply is 230 V, not 220 V, so option B and the explanation now say 230 V (key index unchanged). Q19 had a negative stem ('which is not a unit of energy'), banned by rule E, and became 'which is a unit of force' with the same key (Newton). Q5's compact formula, Q14's '24 hours' and Q24's 'Human body temperature' were reworded to the pages' 'H = I² × R × t', 'One sidereal day' and 'Body temperature'. Ten Assamese language fixes and all 25 explanations.
 
 **Batch 485 — `acoustics.json`**
+
+_no note recorded_
+
+**Batch 486 — `analytical-chemistry.json`**
+
+_no note recorded_
+
+**Batch 487 — `active-passive-voice.json`**
+
+_no note recorded_
+
+**Batch 488 — `articles-and-determiners.json`**
+
+_no note recorded_
+
+**Batch 489 — `direct-indirect-speech.json`**
+
+_no note recorded_
+
+**Batch 490 — `subject-verb-agreement.json`**
+
+_no note recorded_
+
+**Batch 491 — `tenses.json`**
+
+_no note recorded_
+
+**Batch 492 — `parts-of-speech.json`**
+
+_no note recorded_
+
+**Batch 493 — `clauses.json`**
+
+_no note recorded_
+
+**Batch 494 — `punctuation.json`**
+
+_no note recorded_
+
+**Batch 495 — `types-of-sentences.json`**
+
+_no note recorded_
+
+**Batch 496 — `error-spotting.json`**
+
+_no note recorded_
+
+**Batch 497 — `idioms-phrases.json`**
+
+_no note recorded_
+
+**Batch 498 — `one-word-substitution.json`**
+
+_no note recorded_
+
+**Batch 499 — `sentence-rearrangement.json`**
+
+_no note recorded_
+
+**Batch 501 — `algebra.json`**
+
+_no note recorded_
+
+**Batch 506 — `lcm-and-hcf.json`**
+
+_no note recorded_
+
+**Batch 508 — `mensuration-3d.json`**
+
+_no note recorded_
+
+**Batch 513 — `pipes-and-cisterns.json`**
+
+_no note recorded_
+
+**Batch 520 — `surds-and-indices.json`**
+
+_no note recorded_
+
+**Batch 523 — `trigonometry.json`**
+
+_no note recorded_
+
+**Batch 526 — `alphabet-test-word-formation.json`**
+
+_no note recorded_
+
+**Batch 527 — `analogy.json`**
 
 _no note recorded_
 

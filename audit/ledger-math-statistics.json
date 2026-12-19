@@ -1,0 +1,38 @@
+{
+  "batch": 519,
+  "file": "data/content/math/statistics.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan plus independent recomputation, 50 questions; answer-position rebalance",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 50,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 18,
+    "gate_failures_fixed": 18,
+    "factual_wrong": 0,
+    "structural_fixes": 50,
+    "total_corrections": 50,
+    "explanation_rewrites": 50,
+    "already_correct": 32,
+    "removed": 0,
+    "rebalanced": "50 questions, every key moved with its option object; A50 B0 C0 D0 (run 50) -> A13 B13 C12 D12 (run 1)",
+    "blind_reaudit": "50/50 (option-shuffle uniqueness 50/50, seed 519); independent recomputation 50/50",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 50/50 and independent recomputation 50/50",
+    "verified_rows": 50,
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A50 B0 C0 D0 (run 50)",
+    "positions_after": "A13 B13 C12 D12 (run 1)",
+    "removal": "50->50",
+    "parity": "18 explanation fixes EN+AS; 50/50 bilingual pairs present",
+    "format_canonicalized": false
+  },
+  "fixes": [
+    {"q": "1-50", "field": "explanation.en/as", "was": "explanations started directly with the calculation; 18 were short or tautological", "now": "every explanation opens with the definition of its measure, then the calculation and the keyed option", "why": "EXPL length and tautology"},
+    {"q": "1-50", "field": "correct/options", "was": "A50 B0 C0 D0, run 50", "now": "A13 B13 C12 D12, run 1; every key moved with its option object", "why": "answer-position balance"}
+  ]
+}
