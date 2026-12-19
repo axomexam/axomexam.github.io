@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 459 ledgers (batch numbers 1 to 460, **383 was never used**) |
+| Audited with a ledger | 460 ledgers (batch numbers 1 to 461, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 23 files, 575 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-7 done, 3 left), then chemistry (10), physics (10) |
-| Questions scanned | 16,141 |
+| Left | 22 files, 550 questions — `reasoning` COMPLETE. `science/biology` in progress (sets 1-8 done, 2 left), then chemistry (10), physics (10) |
+| Questions scanned | 16,166 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 13,915 |
+| Explanations improved | 13,940 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/biology/set-8.json` (batch 461) |
+| Next file, alphabetically | `data/mock-test/science/biology/set-9.json` (batch 462) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,31 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 461, the page may not carry the label
+
+`science/biology/set-8.json`, deep mode: **0 wrong keys**, **0 structural defects**, 3 unsourced claims,
+2 over-claims, 2 precision wordings, **44 Assamese vitamin transliterations**, **0 swaps**,
+**25 of 25 sourced**, blind **25/25**.
+
+- **Three labels were not on their pages.** "Main source of energy" is not on Carbohydrate (it says
+  starch and glycogen are energy stores); "body-building nutrient" is not on Protein (nutrient); and
+  "common in Assam" is not on Visceral leishmaniasis (it says Assam gave kala-azar the name Assam
+  fever). Q3, Q4 and Q16 now ask the facts the pages carry.
+- **Two superlatives were stronger than the source.** Vitamin C says citrus fruits are a source, and
+  Carrot says carrots are a rich source, not the richest. Q8 and Q9 now say rich source.
+- **No single page carried "bones and teeth".** Bone supports calcium for bones; Tooth has no
+  "calcium". Q0 now asks bones only.
+- **Obesity is defined, not caused, on the page.** Obesity says "excess body fat", not "excess intake
+  of fat". Q20 now asks the definition and the key stays fat.
+- **Vitamin letters must be transliterated in Assamese.** 44 fields held `ভিটামিন A/B1/B2/B3/B9/B12/C/D/E/K`;
+  all now use এ / বি 1 / বি 2 / বি 3 / বি 9 / বি 12 / চি / ডি / ই / কে.
+- **The extracted text can lose the lead.** Chickenpox and Cholera leads were not in `plain()`, so Q17
+  uses the varicella zoster reactivation sentence and Q18 the bacterial short description.
+- **"Leaf vegetables" is not "leafy vegetables".** Iron says "leaf vegetables"; Iron deficiency says
+  "dark green leafy vegetables", which is the page used for Q23.
+- **The report's text-fix count mixes semantics and transliteration.** 7 of the 21 rows are stem
+  rewrites; the other 14 are vitamin transliteration or apostrophe normalisation.
 
 ### Batch 460, the number is on the organ page
 
