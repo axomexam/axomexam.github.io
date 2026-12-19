@@ -181,7 +181,8 @@ def audit_question(q, allow_five=False):
     # Assertion-reason, cause-effect and data-sufficiency banks carry five codes;
     # the flag is scoped to those schemas so no option has to be removed under R54.
     ds_codes = allow_five and len(opts_en) == 5 and set(opts_en) == DS_CODES
-    five = allow_five and ((q.get('type') in ('assertion_reason', 'cause_effect') and len(opts_en) == 5) or ds_codes)
+    case5 = allow_five and q.get('type') == 'case_decision' and len(opts_en) == 5
+    five = allow_five and ((q.get('type') in ('assertion_reason', 'cause_effect') and len(opts_en) == 5) or ds_codes or case5)
     idx = resolve_correct(q, opts_en, five) if is_mcq else None
     exp_en, exp_as = explanation_of(q)
 

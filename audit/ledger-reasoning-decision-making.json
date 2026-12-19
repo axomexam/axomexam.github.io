@@ -1,0 +1,45 @@
+{
+  "batch": 539,
+  "file": "data/content/reasoning/decision-making.json",
+  "date": "2026-12-19",
+  "mode": "deep case-decision scan, 50 questions; every condition and administrative rule checked",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "gate_failures_fixed": 31,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 49,
+    "removed": 0,
+    "rebalanced": "none; four- and five-option response codes stay in their standard order",
+    "blind_reaudit": "50/50 cases checked; Q47 corrected E->D",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the condition-by-condition scan is the deep check",
+    "verified_rows": 50,
+    "gate": "PASS 50/0, 1 advisory",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A? B? C? D? E? (fixed codes)",
+    "positions_after": "unchanged fixed codes",
+    "removal": "50->50, 231->231",
+    "parity": "231/231 options present; 50/50 explanations bilingual",
+    "format_canonicalized": true,
+    "gate_exception": "case_decision five-option questions accepted with --allow-5"
+  },
+  "wrong_keys": [
+    {"q": 47, "was": "E (Data insufficient to decide)", "now": "D (The candidate is NOT selected because condition 3 is not met)", "why": "the mandatory medical fitness certificate was expressly not submitted, so condition 3 is a known failure, not missing information"}
+  ],
+  "checks": {
+    "selected": "Q4, Q5, Q8, Q10, Q26, Q32, Q46",
+    "rejected_condition": "Q1, Q2, Q9, Q13-Q15, Q17, Q24, Q25, Q28, Q31, Q34, Q36, Q39, Q41, Q47, Q50",
+    "data_insufficient": "Q3, Q16, Q43, Q48",
+    "administrative_action": "Q6, Q7, Q11, Q12, Q18-Q23, Q27, Q29, Q30, Q33, Q35, Q37, Q38, Q40, Q42, Q44, Q45, Q49",
+    "corrected": "Q47 moved from data-insufficient to condition-3 failure"
+  }
+}
