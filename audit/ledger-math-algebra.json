@@ -1,0 +1,29 @@
+{
+  "batch": 501,
+  "file": "data/content/math/algebra.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan, 95 questions, two chunks (50 + 45)",
+  "summary": {
+    "scanned": 95,
+    "wrong_key": 6,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 12,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 18,
+    "factual_wrong": 6,
+    "structural_fixes": 12,
+    "total_corrections": 18,
+    "explanation_rewrites": 12,
+    "rebalanced": 95,
+    "blind_reaudit": "25/25 sample (seed 501)",
+    "deep_check": "dict schema; deep_check.py not applicable; arithmetic 95/95",
+    "verified_rows": 95,
+    "gate": "PASS 95/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A31 B28 C18 D18 (run 9)",
+    "positions_after": "A24 B24 C24 D23 (run 1)",
+    "removal": "95->95"
+  }
+}
