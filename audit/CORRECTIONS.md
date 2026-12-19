@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 525 | 296 | 20082 | 905 | 5318 | 15643 | 1045 |
+| 526 | 297 | 20155 | 906 | 5391 | 15661 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -536,6 +536,7 @@ every change, question by question with the old text and the new text, is in
 | 524 | `alpha-numeric-series.json` | 29 | 0 | 29 | 29 | 0 |
 | 525 | `alphabet-series.json` | 37 | 0 | 37 | 37 | 0 |
 | 526 | `alphabet-test-word-formation.json` | 21 | 1 | 21 | 21 | 0 |
+| 527 | `analogy.json` | 73 | 1 | 73 | 18 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1712,6 +1713,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 526 — `alphabet-test-word-formation.json`**
+
+_no note recorded_
+
+**Batch 527 — `analogy.json`**
 
 _no note recorded_
 
