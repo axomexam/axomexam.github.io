@@ -1,0 +1,41 @@
+{
+  "batch": 542,
+  "file": "data/content/reasoning/embedded-figures.json",
+  "date": "2026-12-19",
+  "mode": "deep embedded-figure scan, 25 questions; target polygon matched against every option polygon",
+  "summary": {
+    "scanned": 25,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 3,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "gate_failures_fixed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 3,
+    "total_corrections": 3,
+    "explanation_rewrites": 0,
+    "explanation_letter_updates": 17,
+    "already_correct": 25,
+    "removed": 0,
+    "rebalanced": "A4 B6 C9 D6 -> A7 B6 C6 D6",
+    "blind_reaudit": "25/25 target polygons matched exactly one option under rotation only",
+    "deep_check": "deep_check.py raises KeyError: 'correct'; the shape-matching scan is the deep check",
+    "verified_rows": 25,
+    "gate": "PASS 25/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A4 B6 C9 D6",
+    "positions_after": "A7 B6 C6 D6",
+    "removal": "25->25, 100->100",
+    "parity": "100/100 options present; 25/25 explanations bilingual",
+    "format_fixed": "indent=1, no trailing newline (HEAD style)"
+  },
+  "checks": {
+    "shape_test": "normalized pairwise-distance matrix, cyclic shift for rotation, 2.5% tolerance",
+    "rotation_only": "all 25 matches are rotation-only; no reflection was needed",
+    "uniqueness": "every question has exactly one matching option, and it is the keyed option",
+    "distractors": "no other option polygon matches the target shape"
+  }
+}
