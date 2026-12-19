@@ -1,0 +1,79 @@
+{
+ "batch": 470,
+ "file": "data/mock-test/science/chemistry/set-7.json",
+ "subject": "Science (Chemistry, Set 7, atomic structure, ions, valency, formulae, bonds, shells)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 0,
+  "duplicate_fact": 0,
+  "defects_total": 32,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 32,
+  "explanation_rewrites": 25,
+  "language_fixes": 7,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong fact and no structural defect. The work was Assamese readings for the formula options in Q11, Q12, Q18, Q19, Q20 and Q24, the NH4+ reading in Q15, and all 25 explanations."
+ },
+ "defects": [
+  {"q": 11, "type": "language", "detail": "CCl3, CHCl3, CCl4 and CCl were bare Latin"},
+  {"q": 12, "type": "language", "detail": "CO, CO2, C2O and Co were bare Latin"},
+  {"q": 15, "type": "language", "detail": "NH4+ was bare Latin in the Assamese explanation"},
+  {"q": 18, "type": "language", "detail": "MgCl, Mg2Cl, MgCl2 and Mg2Cl2 were bare Latin"},
+  {"q": 19, "type": "language", "detail": "AlO, Al2O3, Al3O2 and AlO3 were bare Latin"},
+  {"q": 20, "type": "language", "detail": "K2MnO4, KMnO3, K2Mn2O7 and KMnO4 were bare Latin"},
+  {"q": 24, "type": "language", "detail": "H, H3, H2O and H2 were bare Latin"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "language_option_rewrites": [11, 12, 18, 19, 20, 24],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 7,
+  "wrong_glosses": [],
+  "note": "31 Assamese fields carry a formula with its Assamese reading in brackets; no field is bare Latin only. Co is glossed as cobalt, so it is not confused with CO."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A5 B7 C7 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.88), every AS explanation >= 100 chars, digits ASCII, every formula carries an Assamese reading",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 470,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(470), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "sodium": "the Alkali metal page says the alkali metals have an ns1 valence electron configuration, so sodium has one valence electron",
+  "magnesium": "the Alkaline earth metal page says all of them have two electrons in their valence shell",
+  "chlorine": "the Chlorine page says seven electrons in the third and outermost shell, so one is needed",
+  "formulae": "CCl4, CO, MgCl2, Al2O3, KMnO4 and H2 are each given on their own Wikipedia pages",
+  "shells": "the Electron shell page names the K shell as the closest and says it holds up to 2 electrons",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}
