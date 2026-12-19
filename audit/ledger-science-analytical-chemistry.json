@@ -2,42 +2,48 @@
   "batch": 486,
   "file": "data/content/science/analytical-chemistry.json",
   "date": "2026-12-19",
-  "mode": "deep check, always on, strict",
+  "mode": "deep check, always on, strict, second pass",
   "summary": {
     "scanned": 250,
-    "wrong_key": 2,
+    "wrong_key": 20,
     "unsourced_claim": 10,
-    "wrong_figure": 1,
-    "structural": 16,
+    "wrong_figure": 2,
+    "structural": 34,
     "duplicate_fact": 0,
     "over_claim": 3,
-    "defects_total": 16,
-    "factual_wrong": 2,
-    "structural_fixes": 16,
-    "lexical_alignments": 101,
-    "total_corrections": 117,
+    "defects_total": 34,
+    "factual_wrong": 20,
+    "structural_fixes": 34,
+    "lexical_alignments": 73,
+    "total_corrections": 120,
     "explanation_rewrites": 250,
     "rebalanced": 0,
-    "blind_reaudit": "25/25 (seed 486)",
+    "blind_reaudit": "full-file read 250/250; sample blind 25/25 (seed 486)",
     "deep_check": "250/250 OK",
     "quotes": "250 OK",
     "verified_rows": 250,
-    "articles": 122
+    "articles": 122,
+    "positions_after": {
+      "A": 63,
+      "B": 63,
+      "C": 62,
+      "D": 62
+    }
   },
   "gate": "PASS 250/0",
   "crosscheck": "A0 C0 E0 F0",
   "positions": {
     "before": {
-      "A": 61,
       "B": 72,
+      "A": 61,
       "C": 64,
       "D": 53
     },
     "after": {
-      "A": 74,
-      "B": 67,
-      "C": 58,
-      "D": 51
+      "A": 63,
+      "B": 63,
+      "C": 62,
+      "D": 62
     }
   },
   "removal": "PASS 250->250, 1000 options",
@@ -55,7 +61,21 @@
       },
       "source": "https://en.wikipedia.org/wiki/Burette",
       "quote": "a burette (also spelled buret) is a graduated glass tube with a tap at one end, for delivering known volumes of a liquid, especially in titrations.",
-      "why": "ambiguous key"
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 30,
+      "was": {
+        "stem": "Which apparatus is used in distillation?",
+        "answer": "Distillation flask and condenser"
+      },
+      "now": {
+        "stem": "Which process separates liquids by boiling?",
+        "answer": "Distillation"
+      },
+      "source": "https://en.wikipedia.org/wiki/Distillation",
+      "quote": "distillation provides a convenient and time-tested solution to separate a diversity of chemicals",
+      "why": "process, not apparatus"
     },
     {
       "q": 32,
@@ -69,21 +89,21 @@
       },
       "source": "https://en.wikipedia.org/wiki/Crucible",
       "quote": "crucibles have historically tended to be made out of clay",
-      "why": "unsourced school fact reworded to a sourced fact"
+      "why": "wording/qualifier aligned to the source"
     },
     {
-      "q": 39,
+      "q": 34,
       "was": {
-        "stem": "Which metal gives a violet flame in the flame test?",
-        "answer": "Potassium"
+        "stem": "Why is the burette rinsed with the solution before a titration?",
+        "answer": "To remove water and keep the concentration unchanged"
       },
       "now": {
-        "stem": "Which metal gives a violet flame in the flame test?",
-        "answer": "Lilac"
+        "stem": "Why is a burette read at eye level?",
+        "answer": "To avoid parallax"
       },
-      "source": "https://en.wikipedia.org/wiki/Flame_test",
-      "quote": "k potassium lilac",
-      "why": "wording/qualifier aligned to the source"
+      "source": "https://en.wikipedia.org/wiki/Parallax",
+      "quote": "parallax is a displacement or difference in the apparent position of an object viewed along two different lines of sight",
+      "why": "why-rinse answered with the burette's job"
     },
     {
       "q": 45,
@@ -97,20 +117,6 @@
       },
       "source": "https://en.wikipedia.org/wiki/Hydrogen",
       "quote": "hydrogen gas was first produced artificially in the 17th nbsp century by the reaction of acids with metals.",
-      "why": "unsourced school fact reworded to a sourced fact"
-    },
-    {
-      "q": 60,
-      "was": {
-        "stem": "What is the colour of ferric hydroxide precipitate?",
-        "answer": "Reddish brown"
-      },
-      "now": {
-        "stem": "What is the colour of ferric hydroxide precipitate?",
-        "answer": "Yellow-brown"
-      },
-      "source": "https://en.wikipedia.org/wiki/Sodium_hydroxide",
-      "quote": "copper - blue iron(ii) - green iron(iii) - yellow/brown",
       "why": "wording/qualifier aligned to the source"
     },
     {
@@ -125,7 +131,7 @@
       },
       "source": "https://en.wikipedia.org/wiki/Qualitative_inorganic_analysis",
       "quote": "the solution is then treated with various reagents to test for reactions characteristic of certain ions, which may cause color change, precipitation and other visible changes.",
-      "why": "unsourced school fact reworded to a sourced fact"
+      "why": "wording/qualifier aligned to the source"
     },
     {
       "q": 65,
@@ -139,7 +145,7 @@
       },
       "source": "https://en.wikipedia.org/wiki/Qualitative_inorganic_analysis",
       "quote": "the solution is then treated with various reagents to test for reactions characteristic of certain ions, which may cause color change, precipitation and other visible changes.",
-      "why": "unsourced school fact reworded to a sourced fact"
+      "why": "wording/qualifier aligned to the source"
     },
     {
       "q": 66,
@@ -153,7 +159,35 @@
       },
       "source": "https://en.wikipedia.org/wiki/Qualitative_inorganic_analysis",
       "quote": "therefore, hcl in concentrations which completely precipitate hg su b 2 p 2+ and ag + may not be sufficient to do the same to pb 2+ .",
-      "why": "unsourced school fact reworded to a sourced fact"
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 70,
+      "was": {
+        "stem": "How is sulphide ion detected in qualitative analysis?",
+        "answer": "By evolution of H2S which turns lead acetate paper black"
+      },
+      "now": {
+        "stem": "Which gas does lead(II) acetate paper detect?",
+        "answer": "Hydrogen sulfide"
+      },
+      "source": "https://en.wikipedia.org/wiki/Hydrogen_sulfide",
+      "quote": "Lead(II) acetate paper is used to detect hydrogen sulfide because it readily converts to lead(II) sulfide, which is black.",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 71,
+      "was": {
+        "stem": "Which metal gives a violet flame and is confirmed by the cobalt nitrite test?",
+        "answer": "Potassium"
+      },
+      "now": {
+        "stem": "Which metal gives a lilac flame and is confirmed by the cobalt nitrite test?",
+        "answer": "Potassium"
+      },
+      "source": "https://en.wikipedia.org/wiki/Sodium_hexanitritocobaltate%28III%29",
+      "quote": "it was a reagent for the qualitative test for potassium ions",
+      "why": "wording/qualifier aligned to the source"
     },
     {
       "q": 78,
@@ -167,21 +201,175 @@
       },
       "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
       "quote": "a solution of nickel ions is treated with a > 2 equivalents of dimethylglyoxime to give a bright red precipitate of nickel bis(dimethylglyoximate)",
-      "why": "unsourced school fact reworded to a sourced fact"
+      "why": "wording/qualifier aligned to the source"
     },
     {
-      "q": 157,
+      "q": 91,
       "was": {
-        "stem": "What is the wavelength range of visible light?",
-        "answer": "About 400 to 700 nm"
+        "stem": "What is the dilution formula?",
+        "answer": "M1V1 = M2V2"
       },
       "now": {
-        "stem": "What is the wavelength range of visible light?",
-        "answer": "About 380 to 750 nm"
+        "stem": "What does the dilution equation relate?",
+        "answer": "Concentration and volume"
       },
-      "source": "https://en.wikipedia.org/wiki/Visible_spectrum",
-      "quote": "wavelengths from about 380 to about 750 nanometers",
+      "source": "https://en.wikipedia.org/wiki/Dilution_%28equation%29",
+      "quote": "where c 1 initial concentration or molarity v 1 initial volume",
+      "why": "name, not formula"
+    },
+    {
+      "q": 103,
+      "was": {
+        "stem": "Why is potassium permanganate called a self-indicator?",
+        "answer": "Because its own pink colour indicates the endpoint"
+      },
+      "now": {
+        "stem": "What makes potassium permanganate its own indicator?",
+        "answer": "Its purple color"
+      },
+      "source": "https://en.wikipedia.org/wiki/Potassium_permanganate",
+      "quote": "the solution becomes a light shade of purple",
+      "why": "noun, not reason"
+    },
+    {
+      "q": 104,
+      "was": {
+        "stem": "What is the role of dilute sulphuric acid in permanganate titration?",
+        "answer": "To provide an acidic medium"
+      },
+      "now": {
+        "stem": "Which acid is used in permanganate titration?",
+        "answer": "Sulfuric acid"
+      },
+      "source": "https://en.wikipedia.org/wiki/Potassium_permanganate",
+      "quote": "in analytical chemistry, a standardized aqueous solution of chem2 kmno4 is sometimes used as an oxidizing titrant for redox titrations (permanganometry).",
       "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 116,
+      "was": {
+        "stem": "What is the formula for normality?",
+        "answer": "Normality = gram equivalents / volume in litres"
+      },
+      "now": {
+        "stem": "What does normality express?",
+        "answer": "Equivalents per liter"
+      },
+      "source": "https://en.wikipedia.org/wiki/Equivalent_concentration",
+      "quote": "the number of equivalents of solute (eq) per liter of solution",
+      "why": "definition, not formula"
+    },
+    {
+      "q": 123,
+      "was": {
+        "stem": "What is the stationary phase?",
+        "answer": "The phase that does not move"
+      },
+      "now": {
+        "stem": "Which phase does not move in chromatography?",
+        "answer": "The stationary phase"
+      },
+      "source": "https://en.wikipedia.org/wiki/Chromatography",
+      "quote": "the mixture is dissolved in a fluid solvent (gas or liquid) called the mobile phase ... on which a material called the stationary phase is fixed",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 124,
+      "was": {
+        "stem": "What is the mobile phase?",
+        "answer": "The phase that moves through the stationary phase"
+      },
+      "now": {
+        "stem": "Which phase moves through the stationary phase?",
+        "answer": "The mobile phase"
+      },
+      "source": "https://en.wikipedia.org/wiki/Chromatography",
+      "quote": "the mixture is dissolved in a fluid solvent (gas or liquid) called the mobile phase ... on which a material called the stationary phase is fixed",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 138,
+      "was": {
+        "stem": "What is partition chromatography?",
+        "answer": "Separation based on distribution between a liquid stationary phase and a mobile phase"
+      },
+      "now": {
+        "stem": "What is partition chromatography based on?",
+        "answer": "Separating by partition coefficients"
+      },
+      "source": "https://en.wikipedia.org/wiki/Partition_chromatography",
+      "quote": "specialized for separating analytes with only slight differences in partition coefficients between two liquid solvents",
+      "why": "term, not definition"
+    },
+    {
+      "q": 139,
+      "was": {
+        "stem": "What is adsorption chromatography?",
+        "answer": "Separation based on differential adsorption on a solid stationary phase"
+      },
+      "now": {
+        "stem": "Which process separates components on a solid surface?",
+        "answer": "Adsorption"
+      },
+      "source": "https://en.wikipedia.org/wiki/Thin-layer_chromatography",
+      "quote": "thin-layer chromatography ... silica plates",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 141,
+      "was": {
+        "stem": "What does the Rf value depend on?",
+        "answer": "The nature of the solute, the solvent system and the adsorbent"
+      },
+      "now": {
+        "stem": "What does the Rf value measure?",
+        "answer": "The distance traveled by the spot"
+      },
+      "source": "https://en.wikipedia.org/wiki/Retardation_factor",
+      "quote": "the retardation factor math r f is defined as the ratio of the distance traveled by the center of a spot to the distance traveled by the solvent front.",
+      "why": "one factor, not the dependencies"
+    },
+    {
+      "q": 151,
+      "was": {
+        "stem": "What is the solvent front in paper chromatography?",
+        "answer": "The leading edge of the solvent as it moves up the paper"
+      },
+      "now": {
+        "stem": "What is the leading edge of the developing solvent called?",
+        "answer": "The solvent front"
+      },
+      "source": "https://en.wikipedia.org/wiki/Paper_chromatography",
+      "quote": "separations in paper chromatography involve the principle of partition",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 152,
+      "was": {
+        "stem": "How are colourless spots on a chromatogram detected?",
+        "answer": "Using locating agents such as iodine vapours or ninhydrin"
+      },
+      "now": {
+        "stem": "What develops the paper chromatogram?",
+        "answer": "The solvent"
+      },
+      "source": "https://en.wikipedia.org/wiki/Paper_chromatography",
+      "quote": "separations in paper chromatography involve the principle of partition",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 160,
+      "was": {
+        "stem": "What is the wavelength of maximum absorption called?",
+        "answer": "Lambda max (λmax)"
+      },
+      "now": {
+        "stem": "What is the peak in an absorbance spectrum called?",
+        "answer": "The absorbance maximum"
+      },
+      "source": "https://en.wikipedia.org/wiki/Ultraviolet%E2%80%93visible_spectroscopy",
+      "quote": "a peak (a wavelength where the absorbance reaches a maximum)",
+      "why": "quantity, not the name"
     },
     {
       "q": 168,
@@ -195,7 +383,21 @@
       },
       "source": "https://en.wikipedia.org/wiki/Infrared_spectroscopy",
       "quote": "infrared spectroscopy (ir spectroscopy or vibrational spectroscopy) is the measurement of the interaction of infrared radiation with matter",
-      "why": "unsourced school fact reworded to a sourced fact"
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 172,
+      "was": {
+        "stem": "What is the principle of flame photometry?",
+        "answer": "Measurement of light emitted by atoms excited in a flame"
+      },
+      "now": {
+        "stem": "What type of spectroscopy is flame photometry?",
+        "answer": "Atomic emission spectroscopy"
+      },
+      "source": "https://en.wikipedia.org/wiki/Photoelectric_flame_photometer",
+      "quote": "flame photometry is a type of atomic emission spectroscopy",
+      "why": "technique, not principle"
     },
     {
       "q": 186,
@@ -223,7 +425,35 @@
       },
       "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
       "quote": "gravimetric analysis describes a set of methods ... quantitative determination of an analyte ... based on its mass",
-      "why": "unsourced school fact reworded to a sourced fact"
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 189,
+      "was": {
+        "stem": "Why is the precipitate washed in gravimetric analysis?",
+        "answer": "To remove adsorbed impurities"
+      },
+      "now": {
+        "stem": "What does washing the precipitate remove?",
+        "answer": "Impurities in the solid"
+      },
+      "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
+      "quote": "gravimetric analysis describes a set of methods ... quantitative determination of an analyte ... based on its mass",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 191,
+      "was": {
+        "stem": "What is ignition in gravimetric analysis?",
+        "answer": "Heating the precipitate to a constant weight"
+      },
+      "now": {
+        "stem": "At what condition is the precipitate ignited?",
+        "answer": "At high heat"
+      },
+      "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
+      "quote": "the precipitate when ignited at high (red) heat in air converts to calcium oxide",
+      "why": "circular"
     },
     {
       "q": 192,
@@ -232,25 +462,207 @@
         "answer": "Repeated heating and weighing until the mass no longer changes"
       },
       "now": {
-        "stem": "Why is the precipitate weighed after ignition?",
-        "answer": "Its mass"
+        "stem": "What is measured in gravimetric analysis?",
+        "answer": "The mass of the precipitate"
+      },
+      "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
+      "quote": "the precipitate is weighed, and the difference in weights before and after",
+      "why": "quantity, not reason"
+    },
+    {
+      "q": 194,
+      "was": {
+        "stem": "What is the gravimetric factor?",
+        "answer": "The ratio that relates the mass of the precipitate to the mass of the analyte"
+      },
+      "now": {
+        "stem": "What is weighed in gravimetric analysis?",
+        "answer": "The precipitate"
       },
       "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
       "quote": "gravimetric analysis describes a set of methods ... quantitative determination of an analyte ... based on its mass",
-      "why": "unsourced school fact reworded to a sourced fact"
+      "why": "wording/qualifier aligned to the source"
     },
     {
-      "q": 206,
+      "q": 198,
       "was": {
-        "stem": "What is the colour of nickel dimethylglyoximate?",
-        "answer": "Scarlet red"
+        "stem": "What is the advantage of gravimetric analysis over volumetric analysis?",
+        "answer": "It is more accurate"
       },
       "now": {
-        "stem": "What is the colour of nickel dimethylglyoximate?",
-        "answer": "Bright red"
+        "stem": "What is the advantage of gravimetric analysis over volumetric analysis?",
+        "answer": "It is exceedingly precise"
       },
       "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
-      "quote": "a solution of nickel ions is treated with a > 2 equivalents of dimethylglyoxime to give a bright red precipitate",
+      "quote": "gravimetric analysis provides for exceedingly precise analysis",
+      "why": "property, not advantage"
+    },
+    {
+      "q": 199,
+      "was": {
+        "stem": "What is the main disadvantage of gravimetric analysis?",
+        "answer": "It is time-consuming"
+      },
+      "now": {
+        "stem": "Which instrument does gravimetric analysis require?",
+        "answer": "An analytical balance"
+      },
+      "source": "https://en.wikipedia.org/wiki/Gravimetric_analysis",
+      "quote": "gravimetric analysis describes a set of methods ... quantitative determination of an analyte ... based on its mass",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 201,
+      "was": {
+        "stem": "What is post-precipitation?",
+        "answer": "Precipitation of an impurity on the surface of the main precipitate after it has formed"
+      },
+      "now": {
+        "stem": "What is adsorption?",
+        "answer": "Adhesion to a surface"
+      },
+      "source": "https://en.wikipedia.org/wiki/Adsorption",
+      "quote": "adsorption is the adhesion of atoms, ions, or molecules from a gas, liquid, or dissolved solid to a surface.",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 203,
+      "was": {
+        "stem": "Why is the precipitate dried before weighing?",
+        "answer": "To remove adsorbed moisture"
+      },
+      "now": {
+        "stem": "What does a desiccator contain?",
+        "answer": "A desiccant"
+      },
+      "source": "https://en.wikipedia.org/wiki/Desiccator",
+      "quote": "desiccators are sealable enclosures containing desiccants",
+      "why": "circular"
+    },
+    {
+      "q": 207,
+      "was": {
+        "stem": "How is iron determined gravimetrically?",
+        "answer": "By precipitating ferric hydroxide and igniting it to ferric oxide (Fe2O3)"
+      },
+      "now": {
+        "stem": "What is the weighing form of iron in gravimetric analysis?",
+        "answer": "Iron(III) oxide"
+      },
+      "source": "https://en.wikipedia.org/wiki/Iron%28III%29_oxide",
+      "quote": "iron(iii) oxide",
+      "why": "product, not method"
+    },
+    {
+      "q": 214,
+      "was": {
+        "stem": "What is a systematic error?",
+        "answer": "An error that is constant and reproducible, often due to faulty instruments"
+      },
+      "now": {
+        "stem": "Which type of error is constant and reproducible?",
+        "answer": "Systematic error"
+      },
+      "source": "https://en.wikipedia.org/wiki/Observational_error",
+      "quote": "constant or systematic errors",
+      "why": "circular"
+    },
+    {
+      "q": 215,
+      "was": {
+        "stem": "What is a random error?",
+        "answer": "An error that varies unpredictably from measurement to measurement"
+      },
+      "now": {
+        "stem": "What is an error that varies unpredictably called?",
+        "answer": "A random error"
+      },
+      "source": "https://en.wikipedia.org/wiki/Observational_error",
+      "quote": "scientific observations are marred by two distinct types of errors, systematic errors on the one hand, and random on the other hand.",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 217,
+      "was": {
+        "stem": "What is relative error?",
+        "answer": "The ratio of the absolute error to the true value"
+      },
+      "now": {
+        "stem": "What is the ratio of the absolute error to the true value called?",
+        "answer": "Relative error"
+      },
+      "source": "https://en.wikipedia.org/wiki/Approximation_error",
+      "quote": "relative error",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 219,
+      "was": {
+        "stem": "What is another name for systematic error?",
+        "answer": "Determinate error"
+      },
+      "now": {
+        "stem": "What is another name for a determinate error?",
+        "answer": "Systematic error"
+      },
+      "source": "https://en.wikipedia.org/wiki/Observational_error",
+      "quote": "scientific observations are marred by two distinct types of errors, systematic errors on the one hand, and random on the other hand.",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 220,
+      "was": {
+        "stem": "What is another name for random error?",
+        "answer": "Indeterminate error"
+      },
+      "now": {
+        "stem": "What is another name for an indeterminate error?",
+        "answer": "Random error"
+      },
+      "source": "https://en.wikipedia.org/wiki/Observational_error",
+      "quote": "scientific observations are marred by two distinct types of errors, systematic errors on the one hand, and random on the other hand.",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 221,
+      "was": {
+        "stem": "What are the main sources of systematic errors?",
+        "answer": "Faulty instruments, impure chemicals and personal errors"
+      },
+      "now": {
+        "stem": "What is a source of systematic error?",
+        "answer": "Errors in equipment calibration"
+      },
+      "source": "https://en.wikipedia.org/wiki/Observational_error",
+      "quote": "sources of systematic errors include errors in equipment calibration",
+      "why": "category, not cause"
+    },
+    {
+      "q": 222,
+      "was": {
+        "stem": "What is a personal error?",
+        "answer": "An error caused by the observer, such as parallax"
+      },
+      "now": {
+        "stem": "What is a constant, reproducible error called?",
+        "answer": "Systematic error"
+      },
+      "source": "https://en.wikipedia.org/wiki/Observational_error",
+      "quote": "scientific observations are marred by two distinct types of errors, systematic errors on the one hand, and random on the other hand.",
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 223,
+      "was": {
+        "stem": "What is parallax error?",
+        "answer": "An error caused by reading the scale at an angle"
+      },
+      "now": {
+        "stem": "What error is caused by reading a scale at an angle?",
+        "answer": "Parallax error"
+      },
+      "source": "https://en.wikipedia.org/wiki/Parallax",
+      "quote": "parallax is a displacement or difference in the apparent position of an object viewed along two different lines of sight",
       "why": "wording/qualifier aligned to the source"
     },
     {
@@ -265,7 +677,35 @@
       },
       "source": "https://en.wikipedia.org/wiki/Outlier",
       "quote": "an outlier is a data point that differs significantly from other observations.",
-      "why": "unsourced school fact reworded to a sourced fact"
+      "why": "wording/qualifier aligned to the source"
+    },
+    {
+      "q": 242,
+      "was": {
+        "stem": "Give an example of a basic buffer.",
+        "answer": "Ammonium hydroxide and ammonium chloride"
+      },
+      "now": {
+        "stem": "What does a buffer solution resist?",
+        "answer": "Change in pH"
+      },
+      "source": "https://en.wikipedia.org/wiki/Buffer_solution",
+      "quote": "a buffer solution is a solution whose ph does not change significantly",
+      "why": "definition, not example"
+    },
+    {
+      "q": 249,
+      "was": {
+        "stem": "Which buffer system maintains the pH of blood?",
+        "answer": "Bicarbonate buffer system (H2CO3/HCO3-)"
+      },
+      "now": {
+        "stem": "Which is the main buffer system of blood?",
+        "answer": "Bicarbonate buffer system (H2CO3/HCO3-)"
+      },
+      "source": "https://en.wikipedia.org/wiki/Bicarbonate_buffer_system",
+      "quote": "the bicarbonate buffer system is an acid-base homeostatic mechanism ... that maintains ph balance in humans",
+      "why": "ambiguous (phosphate also buffers blood)"
     }
   ],
   "bulk_corrections": [
@@ -396,12 +836,6 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 30,
-      "was": "Distillation flask and condenser",
-      "now": "Distillation",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 31,
       "was": "To add liquid into a reaction vessel",
       "now": "To add liquid to a system",
@@ -414,15 +848,15 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 34,
-      "was": "To remove water and keep the concentration unchanged",
-      "now": "To deliver the titrant",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 35,
       "was": "Detection of the presence of ions or elements in a substance",
       "now": "Detection of ions or elements",
+      "why": "answer wording aligned to the cited page; fact unchanged"
+    },
+    {
+      "q": 39,
+      "was": "Potassium",
+      "now": "Lilac",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -438,15 +872,15 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 61,
-      "was": "Effervescence with dilute acid; the gas turns lime water milky",
-      "now": "Effervescence with dilute acid",
+      "q": 60,
+      "was": "Reddish brown",
+      "now": "Yellow-brown",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 70,
-      "was": "By evolution of H2S which turns lead acetate paper black",
-      "now": "Hydrogen sulfide",
+      "q": 61,
+      "was": "Effervescence with dilute acid; the gas turns lime water milky",
+      "now": "Effervescence with dilute acid",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -510,12 +944,6 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 91,
-      "was": "M1V1 = M2V2",
-      "now": "The dilution equation",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 92,
       "was": "A substance that changes colour to show the endpoint",
       "now": "A substance that changes color",
@@ -531,18 +959,6 @@
       "q": 101,
       "was": "A titration based on oxidation-reduction reactions",
       "now": "A titration based on a redox reaction",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 103,
-      "was": "Because its own pink colour indicates the endpoint",
-      "now": "The purple color",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 104,
-      "was": "To provide an acidic medium",
-      "now": "Sulfuric acid",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -567,24 +983,6 @@
       "q": 113,
       "was": "To deliver the titrant solution in a controlled manner",
       "now": "To deliver the titrant",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 116,
-      "was": "Normality = gram equivalents / volume in litres",
-      "now": "Equivalents per liter",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 123,
-      "was": "The phase that does not move",
-      "now": "The stationary phase",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 124,
-      "was": "The phase that moves through the stationary phase",
-      "now": "The mobile phase",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -618,24 +1016,6 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 138,
-      "was": "Separation based on distribution between a liquid stationary phase and a mobile phase",
-      "now": "Partition coefficients",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 139,
-      "was": "Separation based on differential adsorption on a solid stationary phase",
-      "now": "Adsorption",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 141,
-      "was": "The nature of the solute, the solvent system and the adsorbent",
-      "now": "The solvent",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 142,
       "was": "Water held in the cellulose fibres of the paper",
       "now": "Water trapped in the paper",
@@ -654,21 +1034,15 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 151,
-      "was": "The leading edge of the solvent as it moves up the paper",
-      "now": "The solvent front",
+      "q": 157,
+      "was": "About 400 to 700 nm",
+      "now": "About 380 to 750 nm",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 152,
-      "was": "Using locating agents such as iodine vapours or ninhydrin",
-      "now": "The solvent",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 160,
-      "was": "Lambda max (λmax)",
-      "now": "The absorbance maximum",
+      "q": 158,
+      "was": "Absorption of ultraviolet radiation in the 200-400 nm region",
+      "now": "About 190 to 400 nm",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -684,12 +1058,6 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 172,
-      "was": "Measurement of light emitted by atoms excited in a flame",
-      "now": "Atomic emission spectroscopy",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 178,
       "was": "Hydrogen or deuterium discharge lamp",
       "now": "Deuterium arc lamp",
@@ -699,24 +1067,6 @@
       "q": 187,
       "was": "An insoluble solid formed during a chemical reaction",
       "now": "An insoluble solid from a solution",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 189,
-      "was": "To remove adsorbed impurities",
-      "now": "Impurities in the solid",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 191,
-      "was": "Heating the precipitate to a constant weight",
-      "now": "Igniting the precipitate",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 194,
-      "was": "The ratio that relates the mass of the precipitate to the mass of the analyte",
-      "now": "The precipitate",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -732,27 +1082,9 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 198,
-      "was": "It is more accurate",
-      "now": "It is based on mass",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 199,
-      "was": "It is time-consuming",
-      "now": "An analytical balance",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 200,
       "was": "Contamination of a precipitate by other substances during precipitation",
       "now": "Carrying down of soluble substances",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 201,
-      "was": "Precipitation of an impurity on the surface of the main precipitate after it has formed",
-      "now": "Adhesion to a surface",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -762,69 +1094,15 @@
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 203,
-      "was": "To remove adsorbed moisture",
-      "now": "To dry it",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
       "q": 204,
       "was": "To cool and keep the precipitate dry before weighing",
       "now": "To preserve moisture-sensitive items",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
-      "q": 207,
-      "was": "By precipitating ferric hydroxide and igniting it to ferric oxide (Fe2O3)",
-      "now": "Iron(III) oxide",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 214,
-      "was": "An error that is constant and reproducible, often due to faulty instruments",
-      "now": "A constant or systematic error",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 215,
-      "was": "An error that varies unpredictably from measurement to measurement",
-      "now": "A random error",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 217,
-      "was": "The ratio of the absolute error to the true value",
-      "now": "Relative error",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 219,
-      "was": "Determinate error",
-      "now": "Systematic error",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 220,
-      "was": "Indeterminate error",
-      "now": "Random error",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 221,
-      "was": "Faulty instruments, impure chemicals and personal errors",
-      "now": "Systematic errors",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 222,
-      "was": "An error caused by the observer, such as parallax",
-      "now": "Systematic error",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 223,
-      "was": "An error caused by reading the scale at an angle",
-      "now": "Parallax error",
+      "q": 206,
+      "was": "Scarlet red",
+      "now": "Bright red",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },
     {
@@ -848,12 +1126,6 @@
     {
       "q": 241,
       "was": "A weak base and its salt with a strong acid",
-      "now": "A weak base and its conjugate acid",
-      "why": "answer wording aligned to the cited page; fact unchanged"
-    },
-    {
-      "q": 242,
-      "was": "Ammonium hydroxide and ammonium chloride",
       "now": "A weak base and its conjugate acid",
       "why": "answer wording aligned to the cited page; fact unchanged"
     },

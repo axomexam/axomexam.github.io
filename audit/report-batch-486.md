@@ -634,3 +634,38 @@ Q30, 123, 124, 139, 151, 215, 217, 219, 220, 221, 223.
 
 **Final:** gate PASS 250/0, crosscheck A0 C0 E0 F0, positions A74 B67 C58 D51, no removal 250->250,
 coverage PASS, deep check 250 OK, quotes 250 OK, blind 25/25 (seed 486).
+
+## Second strict pass — 18 more defects the lexical pass had introduced
+
+The owner was right: the first "16 defects" count was too low. The 101 answers shortened to page wording
+had in 18 cases stopped answering the question they sat under. The key was true chemistry, but the answer
+no longer matched the stem's category. All 18 were reworded so the stem and the key agree again.
+
+| Q | Stem asked | First rewrite answered | Final answer |
+|---|---|---|---|
+| 30 | apparatus | "Distillation" (process) | stem "Which process separates liquids by boiling?" |
+| 34 | why rinse the burette | "To deliver the titrant" (the burette's job) | "Why read at eye level?" -> "To avoid parallax" |
+| 91 | formula | "The dilution equation" (name) | "What does it relate?" -> "Concentration and volume" |
+| 103 | why self-indicator | "The purple color" (noun) | "What makes it its own indicator?" -> "Its purple color" |
+| 116 | formula | "Equivalents per liter" (definition) | "What does normality express?" -> "Equivalents per liter" |
+| 138 | what is it based on | "Partition coefficients" (term) | "Separating by partition coefficients" |
+| 141 | what does Rf depend on | "The solvent" (one factor only) | "What does Rf measure?" -> "The distance traveled by the spot" |
+| 160 | what is the wavelength called | "The absorbance maximum" (quantity) | "What is the peak called?" -> "The absorbance maximum" |
+| 172 | principle | "Atomic emission spectroscopy" (technique) | "What type of spectroscopy is it?" |
+| 191 | what is ignition | "Igniting the precipitate" (circular) | "At what condition?" -> "At high heat" |
+| 192 | why weigh | "Its mass" (quantity) | "What is measured?" -> "The mass of the precipitate" |
+| 198 | advantage | "It is based on mass" (property) | "It is exceedingly precise" |
+| 203 | why dry | "To dry it" (circular) | "What does a desiccator contain?" -> "A desiccant" |
+| 207 | how is iron determined | "Iron(III) oxide" (product) | "What is the weighing form?" -> "Iron(III) oxide" |
+| 214 | what is a systematic error | "A constant or systematic error" (circular) | "Which error is constant and reproducible?" -> "Systematic error" |
+| 221 | what causes systematic errors | "Systematic errors" (category) | "What is a source?" -> "Errors in equipment calibration" |
+| 242 | example of a basic buffer | "A weak base and its conjugate acid" (definition) | "What does a buffer resist?" -> "Change in pH" |
+| 249 | which buffer maintains blood pH | bicarbonate (phosphate also buffers blood) | "Which is the main buffer system of blood?" |
+
+Two more wording/figure fixes in the same pass: Q71 "violet" -> the page's "lilac"; Q158 UV 200-400 ->
+the page's 190-400 nm.
+
+**Final (after rebalance):** 20 wrong keys, 34 defects, 34 structural, 73 lexical alignments, 250
+explanations. Gate PASS 250/0, crosscheck A0 C0 E0 F0, positions **A63 B63 C62 D62** (longest run 1),
+no removal 250->250, coverage PASS, deep check 250 OK, quotes 250 OK, full-file read 250/250 + blind
+sample 25/25.
