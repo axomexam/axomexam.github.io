@@ -7140,12 +7140,12 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 489 ledgers (batch numbers 1 to 490, **383 was never used**) |
+| Audited with a ledger | 490 ledgers (batch numbers 1 to 491, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **187 files, 18,750 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 10 (1,167), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 17,481 |
-| Wrong answers fixed | 786, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,692 (batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
+| Left | **186 files, 18,689 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 9 (1,106), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,542 |
+| Wrong answers fixed | 832, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,694 (batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
 | Explanations improved | 15,026 |
 
 ### Full-file scan rule (owner, 19 December 2026)
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/english/grammar/tenses.json` (batch 491), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/english/parts-of-speech.json` (batch 492, 211 questions), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7488,6 +7488,26 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 491, 61 questions: a tense blank needs a context that excludes the other tenses
+
+`data/content/english/grammar/tenses.json`, 61 questions, one full pass plus a verification pass:
+**47 defects** (46 second-tense options + 2 structural), **22 stems tightened**, **244 options glossed**,
+blind **61/61**. Gate PASS 61/0, crosscheck A0 C0 E0 F0, positions A15 B15 C15 D16 (run 1), no removal
+61->61, coverage PASS, rule quotes **108/108**, deep check **40 OK / 21 ANSWER**.
+
+- **A tense marker rarely excludes the other tenses.** "Every day" also allows past habit ("went"); "by
+  evening" also allows "will finish"; "for two hours" also allows "played"; "while" also allows "walked";
+  "when/before" also allows simple past ("cried", "left", "started"); "as if/as though" also allows the
+  present ("knows") when the situation may be real; "by next year" also allows "graduate"; "this time
+  tomorrow" also allows "will fly" and "am flying"; "next month" also allows "goes" (timetable).
+- **Fix the stem before the options.** "nowadays", "usually", "already", "still", "now", "up to now",
+  "and they are still playing", "so I will not answer the phone", "but he does not" each remove one
+  alternative. When no short context can do it, narrow the options to one finite form.
+- **The verification pass is not optional.** 16 questions needed a second fix and 7 of those were new
+  (Q5, Q16, Q24, Q37, Q39, Q56, Q58). Report only after the whole file has been re-read with the new
+  options in place.
+- **Push threshold is crossed:** SINCE LAST PUSH **131 / 100**. Do not push until the owner says so.
 
 ### Batch 490, 63 questions: the base-verb hint can be the answer
 

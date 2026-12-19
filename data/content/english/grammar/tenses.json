@@ -20,25 +20,25 @@
   "questions": [
     {
       "q": {
-        "en": "Fill in the blank: 'She ___ to school every day.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'She ___ to school every day.'"
+        "en": "Fill in the blank: 'She ___ to school every day nowadays.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'She ___ to school every day nowadays.'"
       },
       "options": [
         {
           "en": "go",
-          "as": "go"
+          "as": "go (মূল ৰূপ)"
+        },
+        {
+          "en": "is gone",
+          "as": "is gone (অতীত participle, ভুল)"
         },
         {
           "en": "went",
-          "as": "went"
-        },
-        {
-          "en": "has gone",
-          "as": "has gone"
+          "as": "went (অতীত)"
         },
         {
           "en": "goes",
-          "as": "goes"
+          "as": "goes (তৃতীয় পুৰুষ একবচন)"
         }
       ],
       "correct": 3,
@@ -58,23 +58,23 @@
       },
       "options": [
         {
-          "en": "rise",
-          "as": "rise"
-        },
-        {
-          "en": "rose",
-          "as": "rose"
-        },
-        {
-          "en": "has risen",
-          "as": "has risen"
-        },
-        {
           "en": "rises",
-          "as": "rises"
+          "as": "rises (তৃতীয় পুৰুষ একবচন)"
+        },
+        {
+          "en": "rise",
+          "as": "rise (সাধাৰণ ৰূপ)"
+        },
+        {
+          "en": "risen",
+          "as": "risen (past participle, ভুল)"
+        },
+        {
+          "en": "rising",
+          "as": "rising (participle, ভুল)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "a": {
         "en": "A universal truth is always in the simple present tense.",
         "as": "সৰ্বকালীন সত্য সদায় simple present tenseত থাকে।"
@@ -91,23 +91,23 @@
       },
       "options": [
         {
-          "en": "is raining",
-          "as": "is raining"
+          "en": "rains",
+          "as": "rains (তৃতীয় পুৰুষ একবচন)"
         },
         {
-          "en": "rains",
-          "as": "rains"
+          "en": "is raining",
+          "as": "is raining (চলি আছে)"
         },
         {
           "en": "rained",
-          "as": "rained"
+          "as": "rained (অতীত কাল)"
         },
         {
           "en": "has rained",
-          "as": "has rained"
+          "as": "has rained (present perfect)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "An action happening now uses the present continuous (is + ing).",
         "as": "এতিয়া চলি থকা কাৰ্য present continuous (is + ing)ত হয়।"
@@ -124,20 +124,20 @@
       },
       "options": [
         {
-          "en": "cooks",
-          "as": "cooks"
+          "en": "was cooking",
+          "as": "was cooking (অতীত চলি আছিল)"
         },
         {
           "en": "cooked",
-          "as": "cooked"
+          "as": "cooked (অতীত)"
         },
         {
           "en": "is cooking",
-          "as": "is cooking"
+          "as": "is cooking (বৰ্তমান চলি আছে)"
         },
         {
           "en": "has cooked",
-          "as": "has cooked"
+          "as": "has cooked (present perfect)"
         }
       ],
       "correct": 2,
@@ -157,23 +157,23 @@
       },
       "options": [
         {
-          "en": "have finished",
-          "as": "have finished"
+          "en": "will finish",
+          "as": "will finish (ভৱিষ্যত)"
         },
         {
           "en": "finish",
-          "as": "finish"
+          "as": "finish (সাধাৰণ ৰূপ)"
         },
         {
-          "en": "finished",
-          "as": "finished"
+          "en": "had finished",
+          "as": "had finished (past perfect)"
         },
         {
-          "en": "was finishing",
-          "as": "was finishing"
+          "en": "have finished",
+          "as": "have finished (present perfect)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Just' suggests a recently completed action, so we use the present perfect.",
         "as": "'just'য়ে শেহতীয়াকৈ সম্পন্ন কাৰ্য বুজায়, গতিকে present perfect হয়।"
@@ -190,23 +190,23 @@
       },
       "options": [
         {
-          "en": "lives",
-          "as": "lives"
+          "en": "has lived",
+          "as": "has lived (present perfect)"
         },
         {
-          "en": "is living",
-          "as": "is living"
+          "en": "was living",
+          "as": "was living (চলি আছে)"
         },
         {
           "en": "lived",
-          "as": "lived"
+          "as": "lived (অতীত কাল)"
         },
         {
-          "en": "has lived",
-          "as": "has lived"
+          "en": "lives",
+          "as": "lives (তৃতীয় পুৰুষ একবচন)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "a": {
         "en": "'Since + a point of time' with an action still continuing takes the present perfect.",
         "as": "'since + সময়ৰ বিন্দু' থাকিলে এতিয়াও চলি থকা কাৰ্য present perfect হয়।"
@@ -218,28 +218,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'They ___ (play) cricket for two hours.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'They ___ (play) cricket for two hours.'"
+        "en": "Fill in the blank: 'They ___ cricket for two hours and they are still playing.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'They ___ cricket for two hours and they are still playing.'"
       },
       "options": [
         {
           "en": "are playing",
-          "as": "are playing"
-        },
-        {
-          "en": "played",
-          "as": "played"
+          "as": "are playing (বৰ্তমান চলি আছে)"
         },
         {
           "en": "have been playing",
-          "as": "have been playing"
+          "as": "have been playing (present perfect continuous)"
+        },
+        {
+          "en": "played",
+          "as": "played (অতীত)"
         },
         {
           "en": "play",
-          "as": "play"
+          "as": "play (মূল ৰূপ)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "a": {
         "en": "'For + a period' with an action started in the past and still going on takes the present perfect continuous.",
         "as": "'for + সময়ৰ দৈৰ্ঘ্য' আৰু অতীতত আৰম্ভ হৈ এতিয়াও চলি থকা কাৰ্য present perfect continuous হয়।"
@@ -257,19 +257,19 @@
       "options": [
         {
           "en": "have visited",
-          "as": "have visited"
+          "as": "have visited (present perfect)"
         },
         {
           "en": "visit",
-          "as": "visit"
+          "as": "visit (মূল ৰূপ)"
         },
         {
           "en": "visited",
-          "as": "visited"
+          "as": "visited (অতীত)"
         },
         {
-          "en": "was visiting",
-          "as": "was visiting"
+          "en": "am visiting",
+          "as": "am visiting (বৰ্তমান চলি আছে)"
         }
       ],
       "correct": 2,
@@ -284,28 +284,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'The baby ___ (cry) when I came in.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'The baby ___ (cry) when I came in.'"
+        "en": "Fill in the blank: 'The baby ___ already when I came in.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'The baby ___ already when I came in.'"
       },
       "options": [
         {
           "en": "cried",
-          "as": "cried"
-        },
-        {
-          "en": "was crying",
-          "as": "was crying"
-        },
-        {
-          "en": "cries",
-          "as": "cries"
+          "as": "cried (অতীত)"
         },
         {
           "en": "has cried",
-          "as": "has cried"
+          "as": "has cried (present perfect)"
+        },
+        {
+          "en": "cries",
+          "as": "cries (তৃতীয় পুৰুষ একবচন)"
+        },
+        {
+          "en": "was crying",
+          "as": "was crying (অতীত চলি আছিল)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "a": {
         "en": "An action going on when another past action happened uses the past continuous.",
         "as": "অতীতৰ আন কাৰ্যৰ সময়ত চলি থকা কাৰ্য past continuous হয়।"
@@ -317,28 +317,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'The train ___ (leave) before we reached the station.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'The train ___ (leave) before we reached the station.'"
+        "en": "Fill in the blank: 'The train ___ already before we reached the station.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'The train ___ already before we reached the station.'"
       },
       "options": [
         {
-          "en": "left",
-          "as": "left"
+          "en": "had left",
+          "as": "had left (past perfect)"
+        },
+        {
+          "en": "has left",
+          "as": "has left (present perfect)"
         },
         {
           "en": "leaves",
-          "as": "leaves"
+          "as": "leaves (তৃতীয় পুৰুষ একবচন)"
         },
         {
-          "en": "was leaving",
-          "as": "was leaving"
-        },
-        {
-          "en": "had left",
-          "as": "had left"
+          "en": "is leaving",
+          "as": "is leaving (চলি আছে)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "a": {
         "en": "An action completed before another past action takes the past perfect.",
         "as": "অতীতৰ আন কাৰ্যৰ আগত সম্পন্ন হোৱা কাৰ্য past perfect হয়।"
@@ -355,23 +355,23 @@
       },
       "options": [
         {
-          "en": "had been working",
-          "as": "had been working"
-        },
-        {
           "en": "has been working",
-          "as": "has been working"
+          "as": "has been working (present perfect continuous)"
         },
         {
-          "en": "was working",
-          "as": "was working"
+          "en": "had been working",
+          "as": "had been working (past perfect continuous)"
         },
         {
-          "en": "worked",
-          "as": "worked"
+          "en": "is working",
+          "as": "is working (বৰ্তমান চলি আছে)"
+        },
+        {
+          "en": "will work",
+          "as": "will work (ভৱিষ্যত)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "An action continuing up to a past point uses the past perfect continuous.",
         "as": "অতীতৰ কোনো সময়লৈকে চলি থকা কাৰ্য past perfect continuous হয়।"
@@ -389,19 +389,19 @@
       "options": [
         {
           "en": "call",
-          "as": "call"
+          "as": "call (সাধাৰণ ৰূপ)"
         },
         {
           "en": "called",
-          "as": "called"
+          "as": "called (অতীত কাল)"
         },
         {
           "en": "will call",
-          "as": "will call"
+          "as": "will call (ভৱিষ্যত কাল)"
         },
         {
           "en": "have called",
-          "as": "have called"
+          "as": "have called (present perfect)"
         }
       ],
       "correct": 2,
@@ -421,23 +421,23 @@
       },
       "options": [
         {
-          "en": "will finish",
-          "as": "will finish"
-        },
-        {
-          "en": "will have finished",
-          "as": "will have finished"
-        },
-        {
-          "en": "finishes",
-          "as": "finishes"
+          "en": "was finishing",
+          "as": "was finishing (চলি আছে)"
         },
         {
           "en": "has finished",
-          "as": "has finished"
+          "as": "has finished (present perfect)"
+        },
+        {
+          "en": "finished",
+          "as": "finished (অতীত কাল)"
+        },
+        {
+          "en": "will have finished",
+          "as": "will have finished (future perfect)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "a": {
         "en": "'By + a future time' showing completion takes the future perfect.",
         "as": "'by + ভৱিষ্যত সময়'ত সম্পন্নতা বুজালে future perfect হয়।"
@@ -455,19 +455,19 @@
       "options": [
         {
           "en": "will be travelling",
-          "as": "will be travelling"
+          "as": "will be travelling (future continuous)"
         },
         {
-          "en": "will travel",
-          "as": "will travel"
+          "en": "travel",
+          "as": "travel (মূল ৰূপ)"
         },
         {
-          "en": "am travelling",
-          "as": "am travelling"
+          "en": "travelled",
+          "as": "travelled (অতীত)"
         },
         {
           "en": "have travelled",
-          "as": "have travelled"
+          "as": "have travelled (present perfect)"
         }
       ],
       "correct": 0,
@@ -488,19 +488,19 @@
       "options": [
         {
           "en": "Simple past",
-          "as": "Simple past"
+          "as": "Simple past (সাধাৰণ ৰূপ)"
         },
         {
           "en": "Present perfect continuous",
-          "as": "Present perfect continuous"
+          "as": "Present perfect continuous (তৃতীয় পুৰুষ একবচন)"
         },
         {
           "en": "Past perfect",
-          "as": "Past perfect"
+          "as": "Past perfect (সাধাৰণ ৰূপ)"
         },
         {
           "en": "Future simple",
-          "as": "Future simple"
+          "as": "Future simple (সাধাৰণ ৰূপ)"
         }
       ],
       "correct": 1,
@@ -521,19 +521,19 @@
       "options": [
         {
           "en": "Simple present",
-          "as": "Simple present"
+          "as": "Simple present (সাধাৰণ ৰূপ)"
         },
         {
           "en": "Future perfect",
-          "as": "Future perfect"
+          "as": "Future perfect (সাধাৰণ ৰূপ)"
         },
         {
           "en": "Simple past",
-          "as": "Simple past"
+          "as": "Simple past (সাধাৰণ ৰূপ)"
         },
         {
           "en": "Present continuous",
-          "as": "Present continuous"
+          "as": "Present continuous (তৃতীয় পুৰুষ একবচন)"
         }
       ],
       "correct": 2,
@@ -553,23 +553,23 @@
       },
       "options": [
         {
-          "en": "before",
-          "as": "before"
-        },
-        {
-          "en": "ago",
-          "as": "ago"
-        },
-        {
-          "en": "since",
-          "as": "since"
+          "en": "previous",
+          "as": "previous (ভুল)"
         },
         {
           "en": "for",
-          "as": "for"
+          "as": "for (সাধাৰণ ৰূপ)"
+        },
+        {
+          "en": "since",
+          "as": "since (সাধাৰণ ৰূপ)"
+        },
+        {
+          "en": "ago",
+          "as": "ago (সাধাৰণ ৰূপ)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "a": {
         "en": "'Ago' is used with a past time and the simple past tense.",
         "as": "'ago' অতীত সময় আৰু simple past tenseৰ লগত ব্যৱহাৰ হয়।"
@@ -586,23 +586,23 @@
       },
       "options": [
         {
-          "en": "for",
-          "as": "for"
+          "en": "since",
+          "as": "since (সাধাৰণ ৰূপ)"
         },
         {
-          "en": "since",
-          "as": "since"
+          "en": "for",
+          "as": "for (সাধাৰণ ৰূপ)"
         },
         {
           "en": "from",
-          "as": "from"
+          "as": "from (সাধাৰণ ৰূপ)"
         },
         {
           "en": "ago",
-          "as": "ago"
+          "as": "ago (সাধাৰণ ৰূপ)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "a": {
         "en": "A point of time (2019) takes 'since' in the present perfect.",
         "as": "সময়ৰ বিন্দু (2019) present perfectত 'since' লয়।"
@@ -614,28 +614,28 @@
     },
     {
       "q": {
-        "en": "Which verb does not take the continuous form?",
-        "as": "কোনটো ক্রিয়া continuous ৰূপ নলয়?"
+        "en": "Which of these is a stative verb?",
+        "as": "ইয়াৰ কোনটো stative verb?"
       },
       "options": [
         {
-          "en": "know",
-          "as": "know"
+          "en": "run",
+          "as": "run (মূল ৰূপ)"
         },
         {
-          "en": "run",
-          "as": "run"
+          "en": "know",
+          "as": "know (মূল ৰূপ)"
         },
         {
           "en": "sing",
-          "as": "sing"
+          "as": "sing (মূল ৰূপ)"
         },
         {
           "en": "dance",
-          "as": "dance"
+          "as": "dance (মূল ৰূপ)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Know' is a stative verb (state, not action), so we say 'I know', not 'I am knowing'.",
         "as": "'know' এটা stative (অৱস্থাবোধক) ক্রিয়া; 'I know' হয়, 'I am knowing' নহয়।"
@@ -647,28 +647,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'He ___ (know) the answer to this question.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'He ___ (know) the answer to this question.'"
+        "en": "Fill in the blank: 'He ___ the answer to this question now.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'He ___ the answer to this question now.'"
       },
       "options": [
         {
           "en": "is knowing",
-          "as": "is knowing"
-        },
-        {
-          "en": "knows",
-          "as": "knows"
+          "as": "is knowing (বৰ্তমান চলি আছে, ভুল)"
         },
         {
           "en": "has been knowing",
-          "as": "has been knowing"
+          "as": "has been knowing (present perfect continuous, ভুল)"
+        },
+        {
+          "en": "knows",
+          "as": "knows (তৃতীয় পুৰুষ একবচন)"
         },
         {
           "en": "knew",
-          "as": "knew"
+          "as": "knew (অতীত)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "Stative verbs like 'know' are not used in the continuous form.",
         "as": "'know'ৰ দৰে stative ক্রিয়া continuous ৰূপত নহয়।"
@@ -686,22 +686,22 @@
       "options": [
         {
           "en": "Past perfect",
-          "as": "Past perfect"
+          "as": "Past perfect (সাধাৰণ ৰূপ)"
         },
         {
           "en": "Future continuous",
-          "as": "Future continuous"
-        },
-        {
-          "en": "Simple present",
-          "as": "Simple present"
+          "as": "Future continuous (তৃতীয় পুৰুষ একবচন)"
         },
         {
           "en": "Present perfect continuous",
-          "as": "Present perfect continuous"
+          "as": "Present perfect continuous (তৃতীয় পুৰুষ একবচন)"
+        },
+        {
+          "en": "Simple present",
+          "as": "Simple present (সাধাৰণ ৰূপ)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "a": {
         "en": "'Every day' shows a routine, so the simple present tense is used.",
         "as": "'every day' নিয়মীয়া কাম বুজায়, গতিকে simple present হয়।"
@@ -713,28 +713,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'The earth ___ round the sun.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'The earth ___ round the sun.'"
+        "en": "Fill in the blank: 'The earth always ___ round the sun.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'The earth always ___ round the sun.'"
       },
       "options": [
         {
-          "en": "moved",
-          "as": "moved"
-        },
-        {
-          "en": "is moving",
-          "as": "is moving"
-        },
-        {
-          "en": "has moved",
-          "as": "has moved"
-        },
-        {
           "en": "moves",
-          "as": "moves"
+          "as": "moves (তৃতীয় পুৰুষ একবচন)"
+        },
+        {
+          "en": "was moving",
+          "as": "was moving (অতীত চলি আছিল)"
+        },
+        {
+          "en": "had moved",
+          "as": "had moved (past perfect)"
+        },
+        {
+          "en": "will move",
+          "as": "will move (ভৱিষ্যত)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "a": {
         "en": "Scientific truths are expressed in the simple present tense.",
         "as": "বৈজ্ঞানিক সত্য simple present tenseত প্ৰকাশ হয়।"
@@ -751,23 +751,23 @@
       },
       "options": [
         {
-          "en": "saw",
-          "as": "saw"
+          "en": "seen",
+          "as": "seen (সাধাৰণ ৰূপ)"
         },
         {
-          "en": "seen",
-          "as": "seen"
+          "en": "saw",
+          "as": "saw (সাধাৰণ ৰূপ)"
         },
         {
           "en": "have seen",
-          "as": "have seen"
+          "as": "have seen (present perfect)"
         },
         {
           "en": "see",
-          "as": "see"
+          "as": "see (সাধাৰণ ৰূপ)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Yesterday' takes the simple past. The past of 'see' is 'saw'.",
         "as": "'yesterday' simple past হয়। 'see'ৰ অতীত 'saw'।"
@@ -785,22 +785,22 @@
       "options": [
         {
           "en": "does not go",
-          "as": "does not go"
+          "as": "does not go (বৰ্তমান নঞৰ্থক)"
         },
         {
           "en": "has not gone",
-          "as": "has not gone"
-        },
-        {
-          "en": "was not going",
-          "as": "was not going"
+          "as": "has not gone (present perfect negative)"
         },
         {
           "en": "did not go",
-          "as": "did not go"
+          "as": "did not go (অতীত নঞৰ্থক)"
+        },
+        {
+          "en": "is not going",
+          "as": "is not going (বৰ্তমান চলি আছে, নঞৰ্থক)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "a": {
         "en": "The negative of the simple past is made with 'did not + base verb'.",
         "as": "simple pastৰ নেতিবাচক ৰূপ 'did not + মূল ক্রিয়া'ৰে হয়।"
@@ -818,22 +818,22 @@
       "options": [
         {
           "en": "Did ... ate",
-          "as": "Did ... ate"
+          "as": "Did ... ate (অতীত প্ৰশ্ন/নঞৰ্থক)"
         },
         {
           "en": "Do ... ate",
-          "as": "Do ... ate"
+          "as": "Do ... ate (বৰ্তমান প্ৰশ্ন/নঞৰ্থক)"
+        },
+        {
+          "en": "Are ... eat",
+          "as": "Are ... eat (ভুল গঠন)"
         },
         {
           "en": "Have ... eaten",
-          "as": "Have ... eaten"
-        },
-        {
-          "en": "Are ... eating",
-          "as": "Are ... eating"
+          "as": "Have ... eaten (present perfect)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "a": {
         "en": "'Yet' is used with the present perfect: 'Have + past participle'.",
         "as": "'yet' present perfectৰ লগত হয়: 'Have + past participle'।"
@@ -851,19 +851,19 @@
       "options": [
         {
           "en": "was reading",
-          "as": "was reading"
+          "as": "was reading (অতীত চলি আছিল)"
         },
         {
-          "en": "read",
-          "as": "read"
+          "en": "has read",
+          "as": "has read (present perfect)"
         },
         {
           "en": "reads",
-          "as": "reads"
+          "as": "reads (তৃতীয় পুৰুষ একবচন)"
         },
         {
-          "en": "had read",
-          "as": "had read"
+          "en": "is reading",
+          "as": "is reading (বৰ্তমান চলি আছে)"
         }
       ],
       "correct": 0,
@@ -883,23 +883,23 @@
       },
       "options": [
         {
-          "en": "had already left",
-          "as": "had already left"
+          "en": "has already left",
+          "as": "has already left (present perfect)"
         },
         {
-          "en": "has already left",
-          "as": "has already left"
+          "en": "had already left",
+          "as": "had already left (past perfect)"
         },
         {
           "en": "already leaves",
-          "as": "already leaves"
+          "as": "already leaves (তৃতীয় পুৰুষ একবচন)"
         },
         {
-          "en": "was already leaving",
-          "as": "was already leaving"
+          "en": "is already leaving",
+          "as": "is already leaving (বৰ্তমান চলি আছে)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "An action that happened before another past action is in the past perfect.",
         "as": "অতীতৰ আন কাৰ্যৰ আগত হোৱা কাৰ্য past perfect হয়।"
@@ -916,23 +916,23 @@
       },
       "options": [
         {
-          "en": "will graduate",
-          "as": "will graduate"
+          "en": "graduated",
+          "as": "graduated (অতীত কাল)"
         },
         {
-          "en": "graduate",
-          "as": "graduate"
-        },
-        {
-          "en": "have graduated",
-          "as": "have graduated"
+          "en": "was graduating",
+          "as": "was graduating (অতীত চলি আছিল)"
         },
         {
           "en": "will have graduated",
-          "as": "will have graduated"
+          "as": "will have graduated (future perfect)"
+        },
+        {
+          "en": "had graduated",
+          "as": "had graduated (past perfect)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "a": {
         "en": "'By + future time' takes the future perfect tense.",
         "as": "'by + ভৱিষ্যত সময়'ত future perfect হয়।"
@@ -950,19 +950,19 @@
       "options": [
         {
           "en": "build",
-          "as": "build"
+          "as": "build (মূল ৰূপ)"
         },
         {
           "en": "have built",
-          "as": "have built"
+          "as": "have built (present perfect)"
         },
         {
-          "en": "were building",
-          "as": "were building"
+          "en": "are building",
+          "as": "are building (বৰ্তমান চলি আছে)"
         },
         {
           "en": "built",
-          "as": "built"
+          "as": "built (অতীত)"
         }
       ],
       "correct": 3,
@@ -977,28 +977,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'The movie ___ (start) before we reached the hall.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'The movie ___ (start) before we reached the hall.'"
+        "en": "Fill in the blank: 'The movie ___ already before we reached the hall.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'The movie ___ already before we reached the hall.'"
       },
       "options": [
         {
-          "en": "started",
-          "as": "started"
+          "en": "had started",
+          "as": "had started (past perfect)"
         },
         {
           "en": "starts",
-          "as": "starts"
+          "as": "starts (তৃতীয় পুৰুষ একবচন)"
         },
         {
-          "en": "had started",
-          "as": "had started"
+          "en": "is starting",
+          "as": "is starting (বৰ্তমান চলি আছে)"
         },
         {
           "en": "has started",
-          "as": "has started"
+          "as": "has started (present perfect)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "a": {
         "en": "The earlier of two past actions is in the past perfect.",
         "as": "দুটা অতীত কাৰ্যৰ আগত হোৱাটো past perfect হয়।"
@@ -1016,19 +1016,19 @@
       "options": [
         {
           "en": "am writing",
-          "as": "am writing"
+          "as": "am writing (চলি আছে)"
         },
         {
           "en": "have been writing",
-          "as": "have been writing"
+          "as": "have been writing (present perfect continuous)"
         },
         {
           "en": "wrote",
-          "as": "wrote"
+          "as": "wrote (সাধাৰণ ৰূপ)"
         },
         {
           "en": "write",
-          "as": "write"
+          "as": "write (সাধাৰণ ৰূপ)"
         }
       ],
       "correct": 1,
@@ -1049,22 +1049,22 @@
       "options": [
         {
           "en": "does not raining",
-          "as": "does not raining"
-        },
-        {
-          "en": "is not raining",
-          "as": "is not raining"
+          "as": "does not raining (বৰ্তমান প্ৰশ্ন/নঞৰ্থক)"
         },
         {
           "en": "not raining",
-          "as": "not raining"
+          "as": "not raining (চলি আছে)"
+        },
+        {
+          "en": "is not raining",
+          "as": "is not raining (চলি আছে)"
         },
         {
           "en": "has not raining",
-          "as": "has not raining"
+          "as": "has not raining (present perfect)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "The negative of the present continuous is 'is/am/are + not + ing'.",
         "as": "present continuousৰ নেতিবাচক ৰূপ 'is/am/are + not + ing'।"
@@ -1076,28 +1076,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'How long ___ you ___ (learn) English?'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'How long ___ you ___ (learn) English?'"
+        "en": "Fill in the blank: 'How long ___ you ___ (learn) English up to now?'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'How long ___ you ___ (learn) English up to now?'"
       },
       "options": [
         {
           "en": "are ... learning",
-          "as": "are ... learning"
+          "as": "are ... learning (বৰ্তমান চলি আছে)"
         },
         {
           "en": "do ... learn",
-          "as": "do ... learn"
-        },
-        {
-          "en": "have ... been learning",
-          "as": "have ... been learning"
+          "as": "do ... learn (বৰ্তমান প্ৰশ্ন)"
         },
         {
           "en": "did ... learn",
-          "as": "did ... learn"
+          "as": "did ... learn (অতীত প্ৰশ্ন)"
+        },
+        {
+          "en": "have ... been learning",
+          "as": "have ... been learning (present perfect continuous)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "a": {
         "en": "'How long' asks about duration up to now, so the present perfect continuous is used.",
         "as": "'how long'য়ে এতিয়ালৈকে সময় বিচাৰে, গতিকে present perfect continuous হয়।"
@@ -1109,25 +1109,25 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'My brother ___ (play) cricket every evening.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'My brother ___ (play) cricket every evening.'"
+        "en": "Fill in the blank: 'My brother usually ___ cricket every evening.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'My brother usually ___ cricket every evening.'"
       },
       "options": [
         {
           "en": "plays",
-          "as": "plays"
+          "as": "plays (তৃতীয় পুৰুষ একবচন)"
         },
         {
           "en": "play",
-          "as": "play"
+          "as": "play (মূল ৰূপ)"
         },
         {
           "en": "is playing",
-          "as": "is playing"
+          "as": "is playing (বৰ্তমান চলি আছে)"
         },
         {
           "en": "has played",
-          "as": "has played"
+          "as": "has played (present perfect)"
         }
       ],
       "correct": 0,
@@ -1147,23 +1147,23 @@
       },
       "options": [
         {
-          "en": "washes",
-          "as": "washes"
-        },
-        {
-          "en": "washed",
-          "as": "washed"
-        },
-        {
-          "en": "will wash",
-          "as": "will wash"
+          "en": "has washed",
+          "as": "has washed (present perfect)"
         },
         {
           "en": "is washing",
-          "as": "is washing"
+          "as": "is washing (বৰ্তমান চলি আছে)"
+        },
+        {
+          "en": "will wash",
+          "as": "will wash (ভৱিষ্যত)"
+        },
+        {
+          "en": "washed",
+          "as": "washed (অতীত)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "a": {
         "en": "'At present' shows an action happening now, so present continuous.",
         "as": "'at present' এতিয়া হোৱা কাৰ্য দেখুৱায়, গতিকে present continuous।"
@@ -1175,25 +1175,25 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'The train ___ at 6 pm every day.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'The train ___ at 6 pm every day.'"
+        "en": "Fill in the blank: 'The train usually ___ at 6 pm every day.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'The train usually ___ at 6 pm every day.'"
       },
       "options": [
         {
-          "en": "is leaving",
-          "as": "is leaving"
+          "en": "has left",
+          "as": "has left (present perfect)"
         },
         {
-          "en": "has left",
-          "as": "has left"
+          "en": "will leave",
+          "as": "will leave (ভৱিষ্যত)"
         },
         {
           "en": "leaves",
-          "as": "leaves"
+          "as": "leaves (তৃতীয় পুৰুষ একবচন)"
         },
         {
-          "en": "left",
-          "as": "left"
+          "en": "had left",
+          "as": "had left (past perfect)"
         }
       ],
       "correct": 2,
@@ -1213,23 +1213,23 @@
       },
       "options": [
         {
-          "en": "did not watch",
-          "as": "did not watch"
+          "en": "have not watched",
+          "as": "have not watched (present perfect)"
         },
         {
           "en": "were not watch",
-          "as": "were not watch"
+          "as": "were not watch (সাধাৰণ ৰূপ)"
         },
         {
           "en": "do not watch",
-          "as": "do not watch"
+          "as": "do not watch (বৰ্তমান প্ৰশ্ন/নঞৰ্থক)"
         },
         {
-          "en": "have not watched",
-          "as": "have not watched"
+          "en": "did not watch",
+          "as": "did not watch (অতীত প্ৰশ্ন/নঞৰ্থক)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "'Last night' takes the simple past negative: 'did not + watch'.",
         "as": "'last night' simple past নেতিবাচক হয়: 'did not + watch'।"
@@ -1246,23 +1246,23 @@
       },
       "options": [
         {
-          "en": "live",
-          "as": "live"
+          "en": "have lived",
+          "as": "have lived (present perfect)"
         },
         {
           "en": "lived",
-          "as": "lived"
+          "as": "lived (অতীত কাল)"
         },
         {
-          "en": "are living",
-          "as": "are living"
+          "en": "was living",
+          "as": "was living (চলি আছে)"
         },
         {
-          "en": "have lived",
-          "as": "have lived"
+          "en": "live",
+          "as": "live (সাধাৰণ ৰূপ)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "a": {
         "en": "'For + period + now' shows an action continuing to the present, so the present perfect is used.",
         "as": "'for + সময় + now' বৰ্তমানলৈকে চলি থকা কাৰ্য দেখুৱায়, গতিকে present perfect হয়।"
@@ -1274,28 +1274,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'Look! The boy ___ (drown)!'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'Look! The boy ___ (drown)!'"
+        "en": "Fill in the blank: 'Look! The boy ___ (drown)! Somebody save him!'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'Look! The boy ___ (drown)! Somebody save him!'"
       },
       "options": [
         {
-          "en": "is drowning",
-          "as": "is drowning"
+          "en": "drowns",
+          "as": "drowns (তৃতীয় পুৰুষ একবচন)"
         },
         {
-          "en": "drowns",
-          "as": "drowns"
+          "en": "is drowning",
+          "as": "is drowning (বৰ্তমান চলি আছে)"
         },
         {
           "en": "drowned",
-          "as": "drowned"
+          "as": "drowned (অতীত)"
         },
         {
           "en": "has drowned",
-          "as": "has drowned"
+          "as": "has drowned (present perfect)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Look!' points to an action happening at this moment, so present continuous.",
         "as": "'look!' এতিয়া হোৱা কাৰ্য নিৰ্দেশ কৰে, গতিকে present continuous।"
@@ -1313,22 +1313,22 @@
       "options": [
         {
           "en": "hear",
-          "as": "hear"
+          "as": "hear (সাধাৰণ ৰূপ)"
+        },
+        {
+          "en": "will hear",
+          "as": "will hear (ভৱিষ্যত কাল)"
         },
         {
           "en": "heard",
-          "as": "heard"
-        },
-        {
-          "en": "am hearing",
-          "as": "am hearing"
+          "as": "heard (সাধাৰণ ৰূপ)"
         },
         {
           "en": "have been hearing",
-          "as": "have been hearing"
+          "as": "have been hearing (present perfect continuous)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "'Just now' means a moment ago, so the simple past 'heard' is used.",
         "as": "'just now' অৰ্থাৎ অলপ আগতে, গতিকে simple past 'heard' হয়।"
@@ -1340,28 +1340,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'Water ___ at 100 degrees Celsius.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'Water ___ at 100 degrees Celsius.'"
+        "en": "Fill in the blank: 'Water always ___ at 100 degrees Celsius.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'Water always ___ at 100 degrees Celsius.'"
       },
       "options": [
         {
+          "en": "had boiled",
+          "as": "had boiled (past perfect)"
+        },
+        {
+          "en": "was boiling",
+          "as": "was boiling (অতীত চলি আছিল)"
+        },
+        {
+          "en": "will boil",
+          "as": "will boil (ভৱিষ্যত)"
+        },
+        {
           "en": "boils",
-          "as": "boils"
-        },
-        {
-          "en": "boiled",
-          "as": "boiled"
-        },
-        {
-          "en": "is boiling",
-          "as": "is boiling"
-        },
-        {
-          "en": "has boiled",
-          "as": "has boiled"
+          "as": "boils (তৃতীয় পুৰুষ একবচন)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "a": {
         "en": "A scientific fact is in the simple present tense.",
         "as": "বৈজ্ঞানিক তথ্য simple present tenseত হয়।"
@@ -1373,28 +1373,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'He ___ (sleep) when the phone rang.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'He ___ (sleep) when the phone rang.'"
+        "en": "Fill in the blank: 'He ___ already when the phone rang.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'He ___ already when the phone rang.'"
       },
       "options": [
         {
-          "en": "slept",
-          "as": "slept"
+          "en": "was sleeping",
+          "as": "was sleeping (অতীত চলি আছিল)"
         },
         {
           "en": "sleeps",
-          "as": "sleeps"
+          "as": "sleeps (তৃতীয় পুৰুষ একবচন)"
         },
         {
           "en": "has slept",
-          "as": "has slept"
+          "as": "has slept (present perfect)"
         },
         {
-          "en": "was sleeping",
-          "as": "was sleeping"
+          "en": "slept",
+          "as": "slept (অতীত)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "a": {
         "en": "An action in progress in the past when interrupted uses the past continuous.",
         "as": "অতীতত চলি থকা কাৰ্যত বাধা পৰিলে past continuous হয়।"
@@ -1412,22 +1412,22 @@
       "options": [
         {
           "en": "for",
-          "as": "for"
-        },
-        {
-          "en": "from",
-          "as": "from"
+          "as": "for (সাধাৰণ ৰূপ)"
         },
         {
           "en": "since",
-          "as": "since"
+          "as": "since (সাধাৰণ ৰূপ)"
+        },
+        {
+          "en": "from",
+          "as": "from (সাধাৰণ ৰূপ)"
         },
         {
           "en": "to",
-          "as": "to"
+          "as": "to (সাধাৰণ ৰূপ)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "a": {
         "en": "A point of time (Monday) takes 'since' in the present perfect.",
         "as": "সময়ৰ বিন্দু (সোমবাৰ) present perfectত 'since' লয়।"
@@ -1439,28 +1439,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'By the time we arrived, they ___ (eat) everything.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'By the time we arrived, they ___ (eat) everything.'"
+        "en": "Fill in the blank: 'By the time we arrived, they ___ everything already.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'By the time we arrived, they ___ everything already.'"
       },
       "options": [
         {
-          "en": "ate",
-          "as": "ate"
-        },
-        {
-          "en": "had eaten",
-          "as": "had eaten"
+          "en": "eat",
+          "as": "eat (সাধাৰণ ৰূপ)"
         },
         {
           "en": "have eaten",
-          "as": "have eaten"
+          "as": "have eaten (present perfect)"
+        },
+        {
+          "en": "had eaten",
+          "as": "had eaten (past perfect)"
         },
         {
           "en": "were eating",
-          "as": "were eating"
+          "as": "were eating (চলি আছে)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "'By the time + past' requires the past perfect for the earlier action.",
         "as": "'by the time + অতীত'ত আগৰ কাৰ্যৰ বাবে past perfect লাগে।"
@@ -1472,25 +1472,25 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'This time tomorrow, I ___ (fly) over the clouds.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'This time tomorrow, I ___ (fly) over the clouds.'"
+        "en": "Fill in the blank: 'At that moment tomorrow, I ___ over the clouds, so I will not answer the phone.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'At that moment tomorrow, I ___ over the clouds, so I will not answer the phone.'"
       },
       "options": [
         {
-          "en": "will fly",
-          "as": "will fly"
+          "en": "have flown",
+          "as": "have flown (present perfect)"
         },
         {
-          "en": "am flying",
-          "as": "am flying"
+          "en": "will have flown",
+          "as": "will have flown (future perfect)"
         },
         {
           "en": "flew",
-          "as": "flew"
+          "as": "flew (অতীত)"
         },
         {
           "en": "will be flying",
-          "as": "will be flying"
+          "as": "will be flying (future continuous)"
         }
       ],
       "correct": 3,
@@ -1511,19 +1511,19 @@
       "options": [
         {
           "en": "Have ... seen",
-          "as": "Have ... seen"
+          "as": "Have ... seen (present perfect)"
         },
         {
           "en": "Did ... saw",
-          "as": "Did ... saw"
+          "as": "Did ... saw (অতীত প্ৰশ্ন/নঞৰ্থক)"
         },
         {
           "en": "Do ... saw",
-          "as": "Do ... saw"
+          "as": "Do ... saw (বৰ্তমান প্ৰশ্ন/নঞৰ্থক)"
         },
         {
           "en": "Are ... seeing",
-          "as": "Are ... seeing"
+          "as": "Are ... seeing (চলি আছে)"
         }
       ],
       "correct": 0,
@@ -1538,28 +1538,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'They ___ (build) the road for several months.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'They ___ (build) the road for several months.'"
+        "en": "Fill in the blank: 'They ___ the road for several months now.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'They ___ the road for several months now.'"
       },
       "options": [
         {
           "en": "build",
-          "as": "build"
-        },
-        {
-          "en": "built",
-          "as": "built"
-        },
-        {
-          "en": "had built",
-          "as": "had built"
+          "as": "build (মূল ৰূপ)"
         },
         {
           "en": "have been building",
-          "as": "have been building"
+          "as": "have been building (present perfect continuous)"
+        },
+        {
+          "en": "had built",
+          "as": "had built (past perfect)"
+        },
+        {
+          "en": "built",
+          "as": "built (অতীত)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "a": {
         "en": "'For + period' with an unfinished ongoing action takes the present perfect continuous.",
         "as": "'for + সময়' আৰু সমাপ্ত নোহোৱা চলি থকা কাৰ্য present perfect continuous হয়।"
@@ -1571,28 +1571,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'I will call you as soon as I ___ (reach) home.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'I will call you as soon as I ___ (reach) home.'"
+        "en": "Fill in the blank: 'I will call you as soon as I ___ home.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'I will call you as soon as I ___ home.'"
       },
       "options": [
         {
           "en": "will reach",
-          "as": "will reach"
-        },
-        {
-          "en": "reach",
-          "as": "reach"
+          "as": "will reach (ভৱিষ্যত)"
         },
         {
           "en": "reached",
-          "as": "reached"
+          "as": "reached (অতীত)"
         },
         {
-          "en": "have reached",
-          "as": "have reached"
+          "en": "reach",
+          "as": "reach (মূল ৰূপ)"
+        },
+        {
+          "en": "will have reached",
+          "as": "will have reached (future perfect)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "After 'as soon as / when / if' in a future sentence we use the present tense, not 'will'.",
         "as": "'as soon as / when / if'ৰ পিছত ভৱিষ্যত বুজালেও present tense হয়, 'will' নহয়।"
@@ -1610,22 +1610,22 @@
       "options": [
         {
           "en": "will rain",
-          "as": "will rain"
+          "as": "will rain (ভৱিষ্যত কাল)"
         },
         {
           "en": "rained",
-          "as": "rained"
-        },
-        {
-          "en": "rains",
-          "as": "rains"
+          "as": "rained (অতীত কাল)"
         },
         {
           "en": "would rain",
-          "as": "would rain"
+          "as": "would rain (সাধাৰণ ৰূপ)"
+        },
+        {
+          "en": "rains",
+          "as": "rains (তৃতীয় পুৰুষ একবচন)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "a": {
         "en": "In the first conditional, the 'if' clause takes the simple present and the main clause takes 'will'.",
         "as": "first conditionalত 'if' খণ্ডত simple present আৰু মূল বাক্যত 'will' হয়।"
@@ -1637,28 +1637,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'The earth ___ (be) round.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'The earth ___ (be) round.'"
+        "en": "Fill in the blank: 'The earth ___ always round.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'The earth ___ always round.'"
       },
       "options": [
         {
-          "en": "was",
-          "as": "was"
-        },
-        {
-          "en": "has been",
-          "as": "has been"
-        },
-        {
           "en": "is",
-          "as": "is"
+          "as": "is (একবচন, বৰ্তমান)"
         },
         {
-          "en": "will be",
-          "as": "will be"
+          "en": "were",
+          "as": "were (বহুবচন, অতীত)"
+        },
+        {
+          "en": "had been",
+          "as": "had been (past perfect)"
+        },
+        {
+          "en": "would be",
+          "as": "would be (conditional)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "a": {
         "en": "A universal truth always stays in the simple present.",
         "as": "সাৰ্বজনীন সত্য সদায় simple present tenseত থাকে।"
@@ -1670,28 +1670,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'He speaks as if he ___ everything.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'He speaks as if he ___ everything.'"
+        "en": "Fill in the blank: 'He speaks as if he ___ everything, but he does not.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'He speaks as if he ___ everything, but he does not.'"
       },
       "options": [
         {
-          "en": "knew",
-          "as": "knew"
+          "en": "knows",
+          "as": "knows (তৃতীয় পুৰুষ একবচন)"
         },
         {
-          "en": "knows",
-          "as": "knows"
+          "en": "knew",
+          "as": "knew (অতীত)"
         },
         {
           "en": "know",
-          "as": "know"
+          "as": "know (মূল ৰূপ)"
         },
         {
           "en": "is knowing",
-          "as": "is knowing"
+          "as": "is knowing (বৰ্তমান চলি আছে, ভুল)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "After 'as if / as though' we use a past tense for an unreal or imaginary comparison.",
         "as": "'as if / as though'ৰ পিছত অবাস্তৱ বা কল্পনামূলক তুলনাত past tense হয়।"
@@ -1709,22 +1709,22 @@
       "options": [
         {
           "en": "am",
-          "as": "am"
+          "as": "am (I ৰ সৈতে)"
+        },
+        {
+          "en": "is",
+          "as": "is (একবচন, বৰ্তমান)"
         },
         {
           "en": "were",
-          "as": "were"
-        },
-        {
-          "en": "was",
-          "as": "was"
+          "as": "were (বহুবচন, অতীত)"
         },
         {
           "en": "be",
-          "as": "be"
+          "as": "be (মূল ৰূপ, ভুল)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "After 'wish' we use the subjunctive past 'were' for unreal wishes.",
         "as": "'wish'ৰ পিছত অবাস্তৱ ইচ্ছাত subjunctive 'were' হয়।"
@@ -1741,20 +1741,20 @@
       },
       "options": [
         {
-          "en": "go",
-          "as": "go"
+          "en": "gone",
+          "as": "gone (past participle, ভুল)"
+        },
+        {
+          "en": "going",
+          "as": "going (participle, ভুল)"
         },
         {
           "en": "will go",
-          "as": "will go"
-        },
-        {
-          "en": "have gone",
-          "as": "have gone"
+          "as": "will go (ভৱিষ্যত কাল)"
         },
         {
           "en": "went",
-          "as": "went"
+          "as": "went (সাধাৰণ ৰূপ)"
         }
       ],
       "correct": 3,
@@ -1769,28 +1769,28 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'She talks as though she ___ (know) all the answers.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'She talks as though she ___ (know) all the answers.'"
+        "en": "Fill in the blank: 'She talks as though she ___ all the answers, but she does not.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'She talks as though she ___ all the answers, but she does not.'"
       },
       "options": [
         {
-          "en": "knows",
-          "as": "knows"
+          "en": "knew",
+          "as": "knew (অতীত)"
         },
         {
-          "en": "knew",
-          "as": "knew"
+          "en": "knows",
+          "as": "knows (তৃতীয় পুৰুষ একবচন)"
         },
         {
           "en": "know",
-          "as": "know"
+          "as": "know (মূল ৰূপ)"
         },
         {
           "en": "will know",
-          "as": "will know"
+          "as": "will know (ভৱিষ্যত কাল)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "a": {
         "en": "After 'as though / as if' we use the past tense for an unreal situation.",
         "as": "'as though / as if'ৰ পিছত অবাস্তৱ পৰিস্থিতিত past tense হয়।"
@@ -1807,23 +1807,23 @@
       },
       "options": [
         {
-          "en": "will go",
-          "as": "will go"
+          "en": "gone",
+          "as": "gone (past participle, ভুল)"
         },
         {
-          "en": "goes",
-          "as": "goes"
+          "en": "will go",
+          "as": "will go (ভৱিষ্যত)"
         },
         {
           "en": "went",
-          "as": "went"
+          "as": "went (অতীত)"
         },
         {
           "en": "has gone",
-          "as": "has gone"
+          "as": "has gone (present perfect)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Next month' is future time, so 'will + go' is used.",
         "as": "'next month' ভৱিষ্যত সময়, গতিকে 'will + go' হয়।"
@@ -1841,22 +1841,22 @@
       "options": [
         {
           "en": "Do ... like",
-          "as": "Do ... like"
+          "as": "Do ... like (বৰ্তমান প্ৰশ্ন)"
+        },
+        {
+          "en": "Is ... like",
+          "as": "Is ... like (ভুল গঠন)"
         },
         {
           "en": "Does ... like",
-          "as": "Does ... like"
-        },
-        {
-          "en": "Is ... liking",
-          "as": "Is ... liking"
+          "as": "Does ... like (তৃতীয় পুৰুষ প্ৰশ্ন)"
         },
         {
           "en": "Did ... liked",
-          "as": "Did ... liked"
+          "as": "Did ... liked (ভুল গঠন)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "a": {
         "en": "The interrogative of the simple present with 'she' uses 'Does + base verb'.",
         "as": "'she'ৰ simple present প্ৰশ্নত 'Does + মূল ক্রিয়া' হয়।"
@@ -1874,22 +1874,22 @@
       "options": [
         {
           "en": "did not came",
-          "as": "did not came"
+          "as": "did not came (অতীত প্ৰশ্ন/নঞৰ্থক)"
         },
         {
           "en": "do not came",
-          "as": "do not came"
+          "as": "do not came (বৰ্তমান প্ৰশ্ন/নঞৰ্থক)"
+        },
+        {
+          "en": "not come",
+          "as": "not come (ভুল)"
         },
         {
           "en": "have not come",
-          "as": "have not come"
-        },
-        {
-          "en": "were not coming",
-          "as": "were not coming"
+          "as": "have not come (present perfect)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "a": {
         "en": "'Yet' takes the present perfect negative: 'have not + past participle'.",
         "as": "'yet' present perfect নেতিবাচক হয়: 'have not + past participle'।"
@@ -1906,23 +1906,23 @@
       },
       "options": [
         {
-          "en": "are playing",
-          "as": "are playing"
+          "en": "have been playing",
+          "as": "have been playing (present perfect continuous)"
         },
         {
           "en": "played",
-          "as": "played"
+          "as": "played (অতীত)"
         },
         {
           "en": "play",
-          "as": "play"
+          "as": "play (মূল ৰূপ)"
         },
         {
-          "en": "have been playing",
-          "as": "have been playing"
+          "en": "are playing",
+          "as": "are playing (বৰ্তমান চলি আছে)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "a": {
         "en": "'Since + point of time' with a continuing action takes the present perfect continuous.",
         "as": "'since + সময় বিন্দু' আৰু চলি থকা কাৰ্য present perfect continuous হয়।"
@@ -1939,23 +1939,23 @@
       },
       "options": [
         {
-          "en": "have not seen",
-          "as": "have not seen"
+          "en": "will not see",
+          "as": "will not see (ভৱিষ্যত নঞৰ্থক)"
         },
         {
-          "en": "did not see",
-          "as": "did not see"
+          "en": "have not seen",
+          "as": "have not seen (present perfect)"
         },
         {
           "en": "do not see",
-          "as": "do not see"
+          "as": "do not see (বৰ্তমান প্ৰশ্ন/নঞৰ্থক)"
         },
         {
           "en": "was not seeing",
-          "as": "was not seeing"
+          "as": "was not seeing (চলি আছে)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "a": {
         "en": "'Since + point of time' in a negative sense takes the present perfect negative.",
         "as": "'since + সময় বিন্দু' নেতিবাচক অৰ্থত present perfect negative হয়।"
@@ -1967,25 +1967,25 @@
     },
     {
       "q": {
-        "en": "Fill in the blank: 'We ___ (know) each other for many years.'",
-        "as": "খালী ঠাই পূৰণ কৰক: 'We ___ (know) each other for many years.'"
+        "en": "Fill in the blank: 'We ___ each other for many years now.'",
+        "as": "শূন্যস্থান পূৰণ কৰক: 'We ___ each other for many years now.'"
       },
       "options": [
         {
           "en": "are knowing",
-          "as": "are knowing"
+          "as": "are knowing (বৰ্তমান চলি আছে, ভুল)"
         },
         {
           "en": "knew",
-          "as": "knew"
+          "as": "knew (অতীত)"
         },
         {
           "en": "have known",
-          "as": "have known"
+          "as": "have known (present perfect)"
         },
         {
           "en": "know",
-          "as": "know"
+          "as": "know (মূল ৰূপ)"
         }
       ],
       "correct": 2,
@@ -2005,23 +2005,23 @@
       },
       "options": [
         {
-          "en": "walked",
-          "as": "walked"
-        },
-        {
-          "en": "was walking",
-          "as": "was walking"
-        },
-        {
           "en": "walk",
-          "as": "walk"
+          "as": "walk (মূল ৰূপ)"
         },
         {
           "en": "have walked",
-          "as": "have walked"
+          "as": "have walked (present perfect)"
+        },
+        {
+          "en": "walks",
+          "as": "walks (তৃতীয় পুৰুষ একবচন)"
+        },
+        {
+          "en": "was walking",
+          "as": "was walking (চলি আছে)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "a": {
         "en": "'While' introduces a longer background action, so the past continuous is used.",
         "as": "'while'য়ে দীঘলীয়া পটভূমি কাৰ্য বুজায়, গতিকে past continuous হয়।"
