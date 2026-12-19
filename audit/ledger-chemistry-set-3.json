@@ -1,0 +1,79 @@
+{
+ "batch": 466,
+ "file": "data/mock-test/science/chemistry/set-3.json",
+ "subject": "Science (Chemistry, Set 3, atomic structure, periodic table, ores, alloys, biomolecules)",
+ "questions": 25,
+ "checked_on": "2026-12-19",
+ "mode": "deep check, always on",
+ "summary": {
+  "scanned": 25,
+  "already_correct": 25,
+  "removed": 0,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "over_claim": 0,
+  "precision": 1,
+  "duplicate_fact": 0,
+  "defects_total": 29,
+  "single_source": 0,
+  "no_source_found": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 29,
+  "explanation_rewrites": 25,
+  "language_fixes": 3,
+  "rebalanced": 0,
+  "blind_reaudit": "25/25 PASS (full file)",
+  "note": "All 25 keys are correct and each is matched to a verbatim Wikipedia sentence. No wrong fact and no structural defect. The work was one wrong Assamese gloss (Q18 Lead read চিহ্ন, sign, and now reads সীহ), formula transliterations (Q19 sugars, Q22 NaCl/NaOH/H2SO4), one precision wording (Q3 says Goldstein observed the proton as H+ and Rutherford identified and named it), and all 25 explanations."
+ },
+ "defects": [
+  {"q": 3, "type": "precision", "detail": "the Proton page says Goldstein observed H+ in 1886 and Rutherford identified and named it; the old explanation said Goldstein discovered it"},
+  {"q": 18, "type": "wrong_gloss", "detail": "Lead was glossed চিহ্ন (sign); it now reads সীহ"},
+  {"q": 19, "type": "language", "detail": "Assamese options were bare C6H12O5, C12H22O11, CH3COOH, C6H12O6"},
+  {"q": 22, "type": "language", "detail": "Assamese options were bare NaCl, NaOH, H2SO4"},
+  {"q": "0-24", "type": "tautology", "detail": "25 of 25 explanations failed, all flagged tautological and too short"}
+ ],
+ "factual": {
+  "wrong_keys": [],
+  "unsourced": [],
+  "corrected_explanations": []
+ },
+ "structural": {
+  "stem_rewrites": [],
+  "option_rewrites": [],
+  "language_option_rewrites": [18, 19, 22],
+  "rebalanced": 0
+ },
+ "language": {
+  "count": 3,
+  "wrong_glosses": [{"q": 18, "was": "চিহ্ন", "now": "সীহ"}],
+  "note": "10 Assamese fields carry a chemical formula with its Assamese reading in brackets; no field is bare Latin only. The Q18 Lead gloss was the only wrong word."
+ },
+ "gate": "PASS 25/0",
+ "crosscheck": {"A": 0, "C": 0, "E": 0, "F": 0},
+ "positions": {
+  "before": "A7 B6 C6 D6, longest run 1",
+  "after": "unchanged, PASS, no swap needed"
+ },
+ "parity": "AS >= 0.5 x EN on all 25 (minimum 0.88), every AS explanation >= 100 chars, digits ASCII, every chemical formula carries an Assamese reading",
+ "removal": "PASS - no question and no option removed",
+ "blind": {
+  "seed": 466,
+  "picked": "all 25",
+  "note": "options shuffled with random.seed(466), key hidden, answers recorded as the English option text",
+  "result": "25/25 PASS"
+ },
+ "strict_extra": {
+  "lead_gloss": "Q18 Lead was চিহ্ন, which means sign or mark; it is now সীহ, the metal",
+  "proton_wording": "the Proton page says observed as H+ by Eugen Goldstein (1886), identified in other nuclei and named by Ernest Rutherford; Q3 now uses that order",
+  "sodium_valence": "the Sodium page does not say outermost or valence, so Q5 uses the Valence electron page: an alkali metal of group 1 has only a single valence electron",
+  "water_mass": "the Water page has no molar mass in the extracted text, so Q7 uses the Molar mass page: the average mass of a water molecule is about 18.0153 da",
+  "periods": "the Periodic table page says the first seven rows of the table",
+  "groups": "the Periodic table page says 18 columns",
+  "neutron_quote": "the Neutron lead link splits the sentence, so the quote is the infobox line discovered James Chadwick (1932)",
+  "glucose_quote": "the Glucose lead formula is a template, so the quote is the sentence glucose is a monosaccharide containing six carbon atoms and an aldehyde group",
+  "duplicates": "0 duplicate option values and 0 answer-in-stem cases in this file"
+ }
+}

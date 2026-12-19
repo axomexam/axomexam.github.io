@@ -7106,19 +7106,19 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 464 ledgers (batch numbers 1 to 465, **383 was never used**) |
+| Audited with a ledger | 465 ledgers (batch numbers 1 to 466, **383 was never used**) |
 | Last push | PR #119, squash `e61c512`, batches 431 to 455 (25 batches), Pages build success |
-| Left | 18 files, 450 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-2 done, 8 left), then `science/physics` (10) |
-| Questions scanned | 16,266 |
+| Left | 17 files, 425 questions — `reasoning` COMPLETE, `science/biology` COMPLETE. `science/chemistry` in progress (sets 1-3 done, 7 left), then `science/physics` (10) |
+| Questions scanned | 16,291 |
 | Wrong answers fixed | 700, as `python3 audit/progress.py` reports |
 | Structural fixes (answer text did not match its option) | 3,592 (math sets 5 and 7 had an option duplicating the keyed value; arithmetic set-1 had a negative stem and a duplicate option value; arithmetic set-4 and statistics sets 3 and 5 printed their own answer in the stem; statistics sets 2, 3, 4, 6 and 8 had Assamese option sets with no Assamese at all) |
-| Explanations improved | 14,040 |
+| Explanations improved | 14,065 |
 
 Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/mock-test/science/chemistry/set-3.json` (batch 466) |
+| Next file, alphabetically | `data/mock-test/science/chemistry/set-4.json` (batch 467) |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7438,6 +7438,29 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 466, চিহ্ন is a sign, not lead
+
+`science/chemistry/set-3.json`, deep mode: **0 wrong keys**, **0 unsourced claims**, **0 structural defects**,
+1 wrong Assamese gloss, 1 precision wording, 2 formula transliterations, **0 swaps**, **25 of 25 sourced**,
+blind **25/25**.
+
+- **The Lead option was glossed চিহ্ন.** That word means sign or mark, not the metal. Q18 now reads সীহ.
+  A wrong gloss is a defect even when the English option is correct.
+- **The proton was observed, not discovered, by Goldstein.** The Proton page says observed as H+ by
+  Eugen Goldstein (1886), identified in other nuclei and named by Ernest Rutherford. Q3's explanation
+  now uses that order. The key E. Goldstein / Rutherford stays.
+- **The Sodium page has no "outermost" or "valence".** Q5 uses the Valence electron page: an alkali
+  metal of group 1 has only a single valence electron.
+- **The Water page has no molar mass in the extracted text.** Q7 uses the Molar mass page: the average
+  mass of a water molecule is about 18.0153 da.
+- **Periods and groups come from the same page.** "the first seven rows of the table" gives 7 periods;
+  "18 columns" gives 18 groups.
+- **Two lead sentences are split by templates.** The Neutron sentence breaks at the discovery link, so
+  Q2 quotes the infobox line "discovered James Chadwick (1932)". The Glucose lead formula is a template,
+  so Q19 quotes the sentence about six carbon atoms and an aldehyde group.
+- **Assamese explanations again needed extra passes.** 25 of 25 failed; final lengths EN 101-149 and
+  AS 100-149, with AS >= 0.88 x EN.
 
 ### Batch 465, the page's formula for bleaching powder is Ca(OCl)2
 
