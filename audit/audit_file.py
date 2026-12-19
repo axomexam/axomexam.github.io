@@ -53,6 +53,14 @@ STOP = set('that this with from they their there then than which while what when
            'its his her him has have had one two'.split())
 
 
+DS_CODES = frozenset({
+    'Only statement I alone is sufficient',
+    'Only statement II alone is sufficient',
+    'Either statement I or II alone is sufficient',
+    'Both statements I and II together are sufficient',
+    'Neither statement I nor II is sufficient',
+})
+
 def fold(s):
     """Lowercase and collapse British spellings, so palaeolithic == paleolithic."""
     s = s.lower().replace('ae', 'e').replace('oe', 'e')
@@ -170,9 +178,10 @@ def audit_question(q, allow_five=False):
     # Figure-based options carry SVG only; they have no EN/AS text to compare.
     figure_options = (is_mcq and isinstance(q.get('options'), list)
                       and all(isinstance(o, dict) and o.get('fig') for o in q['options']))
-    # Assertion-reason and cause-effect banks conventionally carry five codes;
-    # the flag is scoped to those types so no option has to be removed under R54.
-    five = allow_five and q.get('type') in ('assertion_reason', 'cause_effect') and len(opts_en) == 5
+    # Assertion-reason, cause-effect and data-sufficiency banks carry five codes;
+    # the flag is scoped to those schemas so no option has to be removed under R54.
+    ds_codes = allow_five and len(opts_en) == 5 and set(opts_en) == DS_CODES
+    five = allow_five and ((q.get('type') in ('assertion_reason', 'cause_effect') and len(opts_en) == 5) or ds_codes)
     idx = resolve_correct(q, opts_en, five) if is_mcq else None
     exp_en, exp_as = explanation_of(q)
 
