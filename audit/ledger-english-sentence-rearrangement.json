@@ -1,0 +1,25 @@
+{
+  "batch": 499,
+  "file": "data/content/english/vocabulary/sentence-rearrangement.json",
+  "date": "2026-12-19",
+  "mode": "deep check, full-file scan, 60 questions",
+  "summary": {
+    "scanned": 60,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 63,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 63,
+    "factual_wrong": 0,
+    "structural_fixes": 63,
+    "options_translated": 240,
+    "total_corrections": 63,
+    "explanation_rewrites": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "25/25 sample (seed 499)",
+    "deep_check": "0 OK / 60 ANSWER (ordering is logic, not a word fact); rule quotes 63/63 OK",
+    "verified_rows": 60
+  }
+}
