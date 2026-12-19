@@ -5,21 +5,22 @@
   "mode": "deep check, full-file scan, 210 questions",
   "summary": {
     "scanned": 210,
-    "wrong_key": 0,
+    "wrong_key": 2,
     "unsourced_claim": 0,
     "wrong_figure": 0,
-    "structural": 210,
+    "structural": 214,
     "duplicate_fact": 0,
-    "over_claim": 0,
-    "defects_total": 218,
-    "factual_wrong": 0,
-    "structural_fixes": 213,
+    "over_claim": 1,
+    "defects_total": 221,
+    "factual_wrong": 2,
+    "structural_fixes": 214,
     "options_translated": 840,
-    "total_corrections": 218,
+    "total_corrections": 221,
     "explanation_rewrites": 5,
     "rebalanced": 0,
-    "blind_reaudit": "25/25 sample (seed 498)",
-    "deep_check": "76 OK / 1 QUOTE / 133 ANSWER; rule quotes 213/213 OK",
+    "blind_reaudit": "25/25 sample (seed 498), plus a full re-scan of all 210 keys",
+    "deep_check": "76 OK / 1 QUOTE / 133 ANSWER; rule quotes 215/215 OK",
     "verified_rows": 210
-  }
+  },
+  "note": "One-word substitution, 210 questions. Re-scan found two keyed answers that were not exact for the wording: Q47 'Spinster' needs the older-woman qualifier, and Q77 'Virtuoso' needs outstanding talent/ability, not 'perfect example'. Both stems were made exact. Q92's near-synonym distractor 'Obscure' was replaced with 'Notorious'. All 840 options translated."
 }

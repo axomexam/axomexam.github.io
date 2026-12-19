@@ -266,8 +266,9 @@ in English and Assamese) before the batch is reported as finished.
 
 ## Strict analysis — 210 questions
 
-Every question and every option was read. **No wrong key**: all 210 one-word answers match the definitions.
-The defects are language and three negative stems.
+Every question and every option was read. The first pass found no wrong key; the re-scan found **two keyed
+answers that were not exact for the wording** (Q47, Q77) and one ambiguous distractor (Q92). The rest of
+the defects are language and three negative stems.
 
 ### Negative stems — 3
 
@@ -299,3 +300,22 @@ deep check **76 OK / 1 QUOTE / 133 ANSWER**. Blind re-audit **25/25** (seed 498)
 
 **Final:** gate PASS 210/0, crosscheck A0 C0 E0 F0, positions A53 B52 C52 D53 (run 1), no removal
 210->210 (840 options), coverage PASS.
+
+
+## Re-scan — 2 keys were not exact
+
+The owner asked why 0 wrong answers was reported for 210 questions. A second pass checked each keyed word
+against its Wikipedia definition, not against memory.
+
+| Q | Defect | Fix | Source and quote |
+|---|---|---|---|
+| 47 | stem said **"an unmarried woman"**, but *spinster* specifically means an unmarried woman **older than the usual marriage age** | stem now says **"an unmarried woman, especially one who is no longer young"** | Spinster: "spinster or old maid is a term referring to an unmarried woman who is older than what is perceived as the prime age range during which women usually marry." |
+| 77 | stem said **"a perfect example of his art or profession"**; a *virtuoso* is defined by **outstanding talent and technical ability**, not by being an example | stem now says **"one who has outstanding talent and technical ability in a particular art or profession"** | Virtuoso: "is an individual who possesses outstanding talent and technical ability in a particular art or field" |
+| 92 | distractor **"Obscure"** was also a fair answer for "name unknown" | replaced with **"Notorious"** | Anonymous: "anonymous work, a work of art or literature that has an unnamed or unknown creator or author" |
+
+The other 207 keyed words match their definitions. After the re-scan: **3 negative stems** (Q21/Q37/Q92),
+**2 keyed answers made exact by rewording the stem** (Q47/Q77), **1 ambiguous distractor** (Q92),
+**840 options translated**, **5 AS explanations** lengthened.
+
+**After the re-scan:** gate PASS 210/0, crosscheck A0 C0 E0 F0, positions A53 B52 C52 D53 (run 1), no removal
+210->210, coverage PASS, quotes **215/215**, deep check **76 OK / 1 QUOTE / 133 ANSWER**, blind **25/25**.
