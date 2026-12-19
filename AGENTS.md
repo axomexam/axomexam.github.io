@@ -7140,13 +7140,13 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 488 ledgers (batch numbers 1 to 489, **383 was never used**) |
+| Audited with a ledger | 489 ledgers (batch numbers 1 to 490, **383 was never used**) |
 | Last push | PR #120, squash `6156633f4b`, batches 456 to 483 (28 batches), Pages build success |
-| Left | **188 files, 18,813 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 11 (1,228), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 17,418 |
-| Wrong answers fixed | 761, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 3,685 (batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
-| Explanations improved | 15,020 |
+| Left | **187 files, 18,750 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 10 (1,167), `content/reasoning` 41 (1,481), `content/math` 23 (1,349), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 17,481 |
+| Wrong answers fixed | 764, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 3,692 (batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
+| Explanations improved | 15,023 |
 
 ### Full-file scan rule (owner, 19 December 2026)
 
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/english/grammar/subject-verb-agreement.json` (batch 490), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/english/grammar/tenses.json` (batch 491), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7488,6 +7488,23 @@ through. **Check the token's own permissions before assuming a push failure is a
 `git checkout main && git reset --hard origin/main` after a merge is not enough on its own: `origin/main` was still the
 pre-merge tip until `git fetch origin` ran, so the first reset landed on `8ac0462` and `git diff --stat e0dd128 HEAD` showed
 the whole range as deleted. Fetch first, then reset, then confirm the diff is empty.
+
+### Batch 490, 63 questions: the base-verb hint can be the answer
+
+`data/content/english/grammar/subject-verb-agreement.json`, 63 questions, two chunks (50 + 13), strict:
+**4 rule-A leaks**, **3 second-true-option defects**, **252 options translated**, blind **63/63**. Gate PASS
+63/0, crosscheck A0 C0 E0 F0, positions A16 B16 C16 D15 (run 2), no removal 63->63, coverage PASS, rule
+quotes **70/70**, deep check **58 OK / 5 ANSWER**.
+
+- **A stem hint like "(have)" is the answer when the answer is "have".** Q2, Q27, Q33 and Q44 printed the
+  base verb in brackets and keyed exactly that form, so the answer was visible in the stem. Removing the
+  hint clears rule A; the blank and the options still make the tense clear.
+- **"The wages of sin are death" is grammatical.** Q22 is a proverb; the stem now says "(proverb)", and
+  "are" became "will be" so only the proverb's "is" fits.
+- **"More than one person were killed" is common.** Q32's "were" became "are being", leaving "was".
+- **"The majority of the students is/was hardworking" is accepted.** Q54's "is" and "was" became "be" and
+  "is being", leaving "are".
+- **"Two and two makes four" is also accepted.** Q33's "makes" became "are making", leaving "make".
 
 ### Batch 489, 62 questions: optional backshift is the second true option
 

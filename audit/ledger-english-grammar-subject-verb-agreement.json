@@ -1,0 +1,87 @@
+{
+  "batch": 490,
+  "file": "data/content/english/grammar/subject-verb-agreement.json",
+  "date": "2026-12-19",
+  "mode": "deep check, full-file scan, 50+13 chunks",
+  "summary": {
+    "scanned": 63,
+    "wrong_key": 3,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 7,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 7,
+    "factual_wrong": 3,
+    "structural_fixes": 7,
+    "options_translated": 252,
+    "total_corrections": 7,
+    "explanation_rewrites": 3,
+    "rebalanced": 0,
+    "blind_reaudit": "full-file 63/63",
+    "deep_check": "58 OK / 5 ANSWER (short verb forms absent from the page); rule quotes 70/70 OK",
+    "verified_rows": 63
+  },
+  "gate": "PASS 63/0",
+  "crosscheck": "A0 C0 E0 F0",
+  "positions": {
+    "before": {
+      "A": 16,
+      "B": 16,
+      "C": 16,
+      "D": 15
+    },
+    "after": {
+      "A": 16,
+      "B": 16,
+      "C": 16,
+      "D": 15
+    }
+  },
+  "removal": "PASS 63->63, 252 options",
+  "parity": "PASS 63 EN/AS",
+  "corrected": [
+    {
+      "q": 2,
+      "was": "stem carried the hint '(have)', the keyed answer",
+      "now": "hint removed; key have",
+      "why": "answer printed in stem (rule A)"
+    },
+    {
+      "q": 22,
+      "was": "'The wages of sin are death' is also grammatical",
+      "now": "stem marked '(proverb)'; A 'are' -> 'will be'; key is",
+      "why": "second true option"
+    },
+    {
+      "q": 27,
+      "was": "stem carried the hint '(wait)', the keyed answer",
+      "now": "hint removed; key wait",
+      "why": "answer printed in stem (rule A)"
+    },
+    {
+      "q": 32,
+      "was": "'More than one person were killed' is common",
+      "now": "A 'were' -> 'are being'; key was",
+      "why": "second true option"
+    },
+    {
+      "q": 33,
+      "was": "stem carried '(make)'; 'two and two makes four' is also accepted",
+      "now": "hint removed; A 'makes' -> 'are making'; key make",
+      "why": "answer printed in stem + second true option"
+    },
+    {
+      "q": 44,
+      "was": "stem carried the hint '(deserve)', the keyed answer",
+      "now": "hint removed; key deserve",
+      "why": "answer printed in stem (rule A)"
+    },
+    {
+      "q": 54,
+      "was": "'The majority of the students is/was hardworking' is also accepted",
+      "now": "A 'is' -> 'be', B 'was' -> 'is being'; key are",
+      "why": "second true option"
+    }
+  ]
+}
