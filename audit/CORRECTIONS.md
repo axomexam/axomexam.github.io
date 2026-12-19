@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 521 | 292 | 19938 | 891 | 5174 | 15499 | 1045 |
+| 522 | 293 | 19995 | 904 | 5231 | 15556 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -532,6 +532,7 @@ every change, question by question with the old text and the new text, is in
 | 520 | `surds-and-indices.json` | 86 | 9 | 86 | 86 | 0 |
 | 521 | `time-and-work.json` | 42 | 0 | 42 | 2 | 0 |
 | 522 | `time-speed-and-distance.json` | 42 | 0 | 42 | 6 | 0 |
+| 523 | `trigonometry.json` | 57 | 13 | 57 | 57 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1700,6 +1701,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 520 — `surds-and-indices.json`**
+
+_no note recorded_
+
+**Batch 523 — `trigonometry.json`**
 
 _no note recorded_
 
