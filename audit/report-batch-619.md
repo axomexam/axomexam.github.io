@@ -9,7 +9,7 @@
 | Galat questions | **0 / 19** |
 | Answer keys changed | **0** |
 | Over-claim / framing fixed | **0** |
-| Explanation-only fix | **1** (figure-series hexagon) |
+| Explanation-only fix | **3** (figure-series; QS detail; Buffett source date) |
 | Questions removed | **0** |
 | Gate | **PASS 19/0** |
 | Crosscheck | **A0 C0 E0 F0** |
@@ -41,4 +41,5 @@
 
 - All 15 current-affairs facts matched December 2026 PIB, UNDP, QS, Lowy, ANI and news records.
 - The four exam items were solved directly: percentage, synonym, number series, polygon series.
-- No key changed; only the figure-series explanation was too short for the gate and was expanded.
+- No key changed. Three explanation defects were fixed: the figure-series explanation was too short; the QS answer carried unverified "1,722 universities / 26 systems / 325 institutions" detail; and the Buffett source date said 1 December although he died on 14 December (reported 15 December).
+- A second deep pass re-read all 19 questions and re-ran the gates on all 13 files.

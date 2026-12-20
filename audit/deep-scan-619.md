@@ -36,3 +36,14 @@ All remaining 1-2 question files were audited together: **13 files, 19 questions
 - Deep check: **1 OK, 0 ANSWER, 18 NOENTRY** (current-affairs sources are news/official releases).
 - Quote check: **0 MISS/ERR**.
 - Blind re-audit: **19/19**.
+
+## Second deep pass
+
+All 19 questions were re-read independently and the gates were re-run on all 13 files.
+
+- **QS Asia 2027** — the explanation carried "1,722 universities from 26 higher education systems" and "325 ranked institutions" that the available QS reports did not confirm. The verified facts are IIT Delhi at 66th (down from 59th), Hong Kong first and 34 new Indian entrants; the explanation now uses only those.
+- **Warren Buffett** — the source line said "The Guardian, 1 December 2026", but he died on 14 December 2026 and the reports are dated 14-15 December. The source line now reads "The Guardian and Reuters, 14-15 December 2026".
+- **Ethel Caterham** — Guinness World Records and BBC/Guardian reports of 11 December 2026 confirm the death at 117; no change.
+- **All other 16 questions** — no new defect. The math, synonym, number-series and polygon logic were re-solved from scratch.
+
+Second-pass result: **0 wrong keys, 3 explanation-only fixes, 0 removals**; all 13 gates still PASS, crosscheck A0 C0 E0 F0.

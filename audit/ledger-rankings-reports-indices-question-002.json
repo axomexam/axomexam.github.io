@@ -8,15 +8,15 @@
     "wrong_key": 0,
     "unsourced_claim": 0,
     "wrong_figure": 0,
-    "structural": 0,
+    "structural": 1,
     "duplicate_fact": 0,
     "over_claim": 0,
-    "defects_total": 0,
+    "defects_total": 1,
     "factual_wrong": 0,
-    "structural_fixes": 0,
-    "total_corrections": 0,
-    "explanation_rewrites": 0,
-    "already_correct": 1,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 0,
     "removed": 0,
     "rebalanced": 0,
     "blind_reaudit": "1/1",
@@ -33,5 +33,7 @@
     "verified_quotes": "0 quoted rows; 0 MISS/ERR",
     "unverified": "none new; the global unverified_check backlog is unchanged"
   },
-  "notes": []
+  "notes": [
+    "Deep recheck: source/date or unverified detail corrected in the explanation."
+  ]
 }

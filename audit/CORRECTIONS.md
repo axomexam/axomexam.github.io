@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 630 | 363 | 28880 | 1091 | 7000 | 22752 | 1045 |
+| 630 | 363 | 28880 | 1091 | 7002 | 22754 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -639,8 +639,8 @@ every change, question by question with the old text and the new text, is in
 | 619 | `logical-reasoning.json` | 1 | 0 | 0 | 0 | 0 |
 | 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
 | 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
-| 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `question-003.json` | 2 | 0 | 1 | 1 | 0 |
+| 619 | `question-002.json` | 1 | 0 | 1 | 1 | 0 |
 
 ## What was wrong, batch by batch
 
