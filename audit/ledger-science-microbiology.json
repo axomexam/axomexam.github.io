@@ -1,0 +1,58 @@
+{
+  "batch": 578,
+  "file": "data/content/science/microbiology.json",
+  "date": "2026-12-19",
+  "mode": "deep scan, Pass A + Pass B + second independent scan",
+  "summary": {
+    "scanned": 300,
+    "pass_a_defects": 14,
+    "pass_b_defects": 10,
+    "defects_total": 24,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 2,
+    "over_claim": 4,
+    "duplicate_fact": 0,
+    "structural": 35,
+    "structural_fixes": 35,
+    "factual_wrong": 6,
+    "total_corrections": 300,
+    "explanation_rewrites": 300,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "pass_b_checks": "numbers/units/formulas; stem-key match; second-correct options; qualifier/scope; negative stems; definition/direction; EN-AS parity",
+    "blind_reaudit": "300/300 solved with the key hidden, then a second independent scan. Pass B found six factual errors and four over-claims; Pass A found 14 source-wording or answer-in-stem defects.",
+    "deep_check": "300 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 300,
+    "gate": "PASS 300/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A75 B75 C75 D75 (25/25/25/25%), longest run 4",
+    "positions_after": "A75 B75 C75 D75 (25/25/25/25%), longest run 4",
+    "positions": {
+      "before": {
+        "A": 75,
+        "B": 75,
+        "C": 75,
+        "D": 75
+      },
+      "after": {
+        "A": 75,
+        "B": 75,
+        "C": 75,
+        "D": 75
+      }
+    },
+    "removal": "300->300, 1200->1200",
+    "parity": "all 300 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q78: most animal viruses DNA was not supported; the page says most viruses have RNA, plant viruses ssRNA and bacteriophages dsDNA. Stem moved to bacteriophages.",
+    "Q254: bacitracin is produced by Bacillus licheniformis, not Bacillus subtilis.",
+    "Q122: Aspergillus flavus has yellow spores and makes aflatoxin; it is not a curry pigment source.",
+    "Q138: Leishmania is oval in the source, not leaf-shaped.",
+    "Q186: housefly page lists bacillary dysentery, tuberculosis and anthrax; the answer now follows that list.",
+    "Q255: chloramphenicol is now labelled historical drug of choice because resistance has changed practice.",
+    "Q256 and Q261: master-key and red-antibiotic labels were removed; the stems now use 1949 synthesis and macrolide use."
+  ]
+}

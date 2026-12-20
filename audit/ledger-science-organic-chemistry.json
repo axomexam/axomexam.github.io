@@ -1,0 +1,57 @@
+{
+  "batch": 582,
+  "file": "data/content/science/organic-chemistry.json",
+  "date": "2026-12-19",
+  "mode": "deep scan, Pass A + Pass B + second independent scan",
+  "summary": {
+    "scanned": 250,
+    "pass_a_defects": 52,
+    "pass_b_defects": 4,
+    "defects_total": 53,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 2,
+    "duplicate_fact": 0,
+    "structural": 53,
+    "structural_fixes": 53,
+    "factual_wrong": 1,
+    "total_corrections": 53,
+    "explanation_rewrites": 250,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "pass_b_checks": "numbers/formulas; stem-key match; second-correct options; qualifier/scope; negative stems; definition/direction; EN-AS parity",
+    "blind_reaudit": "250/250 solved with the key hidden, then a second independent scan. Pass B found four stem/qualifier defects (Q32, Q174, Q224, Q225) and five answer-in-stem defects (Q84, Q110, Q137, Q192, Q193).",
+    "deep_check": "250 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A63 B63 C62 D62 (25/25/25/25%), longest run 4",
+    "positions_after": "A63 B63 C62 D62 (25/25/25/25%), longest run 4",
+    "positions": {
+      "before": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      },
+      "after": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      }
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q32: \"benzene mainly from coal tar\" is outdated; modern benzene is mainly petrochemical, so the stem now asks the historical first industrial source.",
+    "Q174: Bakelite is the first synthetic plastic, not the first synthetic polymer in every sense.",
+    "Q224 and Q225: open-chain glucose has four chiral carbons and sixteen stereoisomers; cyclic forms differ.",
+    "Q84, Q110, Q137, Q192 and Q193 printed the answer in the stem; all five stems were reworded.",
+    "Q214 was a definition tautology; it now asks for the name of the branching isomerism.",
+    "Formula options were spaced to match the source notation; 52 option sets were glossed in Assamese."
+  ]
+}

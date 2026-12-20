@@ -1,0 +1,60 @@
+{
+  "batch": 574,
+  "file": "data/content/science/human-physiology.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 300 answers re-derived; every fact checked against a Wikipedia quote; standard options/correct schema",
+  "summary": {
+    "scanned": 300,
+    "wrong_key": 0,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 12,
+    "duplicate_fact": 3,
+    "over_claim": 2,
+    "defects_total": 10,
+    "factual_wrong": 5,
+    "structural_fixes": 12,
+    "total_corrections": 300,
+    "explanation_rewrites": 300,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "300/300 independently re-derived from the stem and options; 10 content defects found; no key index changed",
+    "deep_check": "300 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY; 300/300 quotes exact",
+    "verified_rows": 300,
+    "gate": "PASS 300/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A68 B75 C78 D79 (23/25/26/26%), longest run 5",
+    "positions_after": "A68 B75 C78 D79 (23/25/26/26%), longest run 5",
+    "positions": {
+      "before": {
+        "A": 68,
+        "B": 75,
+        "C": 78,
+        "D": 79
+      },
+      "after": {
+        "A": 68,
+        "B": 75,
+        "C": 78,
+        "D": 79
+      }
+    },
+    "removal": "300->300, 1200->1200",
+    "parity": "all 300 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q68: the outer layer of the heart wall is the epicardium; the pericardium is the sac around the heart. The option was corrected.",
+    "Q7: the source supports activation of pepsinogen, not the combined claim that HCl kills bacteria and activates pepsin.",
+    "Q75: platelets are cell fragments, not whole cells; the stem now asks for the fragment that clots blood and survives 8 to 10 days.",
+    "Q76: platelet count was re-expressed as 150,000 to 400,000 per microlitre, the unit used by the source.",
+    "Q188: nerve conduction velocity is given as m/s on the source page; the option now uses m/s.",
+    "Q198: insulin lowers blood sugar; glucagon raises it, so the stem now asks for the lowering hormone.",
+    "Q199: glucagon and cortisol both raise blood sugar; the stem now specifies a pancreatic hormone.",
+    "Q207: parathyroid hormone raises blood calcium while calcitonin lowers it; the stem now asks for the raising hormone.",
+    "Q234: love hormone is a popular label; the stem now asks about childbirth and social bonding.",
+    "Q21: the stem no longer contains trypsinogen, so the answer is not printed in the stem.",
+    "All 300 explanations were expanded with a category-specific mechanism sentence; 200 answer fields were aligned to their keyed option (165 were failing the STRUCT gate).",
+    "Assamese transliterations: blood-pressure units mmHg and GABA."
+  ]
+}

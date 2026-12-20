@@ -1,0 +1,63 @@
+{
+  "batch": 576,
+  "file": "data/content/science/inorganic-chemistry.json",
+  "date": "2026-12-19",
+  "mode": "deep scan, Pass A + Pass B",
+  "summary": {
+    "scanned": 250,
+    "pass_a_defects": 19,
+    "pass_b_defects": 10,
+    "defects_total": 29,
+    "wrong_key": 1,
+    "wrong_figure": 1,
+    "unsourced_claim": 4,
+    "over_claim": 7,
+    "duplicate_fact": 0,
+    "structural": 70,
+    "structural_fixes": 70,
+    "factual_wrong": 9,
+    "total_corrections": 250,
+    "explanation_rewrites": 250,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "pass_b_checks": "numbers/units/formulas; mixture vs compound; stem-key match; second-correct options; qualifier/scope; definition/direction; EN-AS parity; popular-label removal",
+    "blind_reaudit": "250/250 solved with the key hidden, then a second independent adversarial scan. Pass B found ten content defects; 19 source-wording rows aligned.",
+    "deep_check": "250 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A57 B74 C63 D56 (23/30/25/22%), longest run 5",
+    "positions_after": "A57 B74 C64 D55 (23/30/26/22%), longest run 5",
+    "positions": {
+      "before": {
+        "A": 57,
+        "B": 74,
+        "C": 63,
+        "D": 56
+      },
+      "after": {
+        "A": 57,
+        "B": 74,
+        "C": 64,
+        "D": 55
+      }
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q32: the source says six commonly recognised metalloids, not seven; polonium is only sometimes added. Option C now lists six.",
+    "Q37: \"smallest atomic size\" has no single answer because atomic radius definitions differ; the stem now asks for the smallest atomic number (hydrogen, 1).",
+    "Q45: caesium melts at 28.5 C, so \"at room temperature\" was too strong; the stem now says at or near room temperature.",
+    "Q100: radon is rarer but radioactive; the stem now asks for the rarest stable noble gas, xenon.",
+    "Q130: osmium and ruthenium reach +8, so the stem now says among these elements; manganese +7 is the highest listed.",
+    "Q200: bauxite is a mixture; the stem now asks for its main mineral gibbsite, Al(OH)3, and the key moved D to C.",
+    "Q160: Tetrammine was misspelled; now Tetraamminecopper(II) ion.",
+    "Nineteen source-wording rows aligned: Q18, Q51, Q129, Q140, Q155, Q157, Q197, Q199, Q204, Q207, Q209, Q210, Q214, Q219, Q222, Q224, Q234, Q236, Q247.",
+    "All 250 explanations expanded with a category mechanism sentence; bare numeric/formula options got Assamese glosses.",
+    "Second independent scan Q9: period 6 and period 7 both have 32 slots; stem now says 32 naturally occurring elements.",
+    "Second independent scan Q136: \"metal of the future\" is a popular label with no source sentence; stem now uses titanium high strength-to-weight ratio and corrosion resistance.",
+    "Second independent scan Q213: \"chief ore of magnesium\" was weak because dolomite is also an ore; stem now asks which ore is mainly magnesium carbonate (magnesite)."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "batch": 586,
+  "file": "data/current-affairs/appointments-resignations/question-001.json",
+  "date": "2026-12-19",
+  "mode": "strict schema-specific; February-2025 snapshot",
+  "summary": {
+    "scanned": 150,
+    "pass_a_defects": 150,
+    "pass_b_defects": 6,
+    "defects_total": 94,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 1,
+    "duplicate_fact": 0,
+    "structural": 88,
+    "structural_fixes": 88,
+    "factual_wrong": 5,
+    "total_corrections": 94,
+    "explanation_rewrites": 150,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "pass_b_checks": "officeholder at February 2025; date qualifiers; answer-name match; source page; EN-AS parity",
+    "blind_reaudit": "150/150 checked. The file is a February-2025 snapshot, not 2026. Five stale officeholders were corrected: Q56 RBI Shaktikanta Das -> Sanjay Malhotra; Q62 Revenue Secretary Sanjay Malhotra -> Tuhin Kanta Pandey; Q66 ISRO S. Somanath -> V. Narayanan; Q67 DRDO Jagannath Nayak -> Samir V. Kamat; Q130 France Michel Barnier -> Francois Bayrou. Q144 mixed two IAF claims and now asks only the Rafale first, Shivangi Singh.",
+    "deep_check": "not applicable: list schema, no options/answer key",
+    "verified_rows": 150,
+    "gate": "PASS 150/0",
+    "crosscheck": "not applicable: no options",
+    "positions": "not applicable: no options",
+    "removal": "not applicable: list schema; 150->150",
+    "parity": "all 150 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "The earliest 2025 marker is Q24/Q25 (Gyanesh Kumar CEC, Vivek Joshi EC); the snapshot is February 2025.",
+    "Q56, Q62, Q66, Q67 and Q130 were stale even for that date and were corrected.",
+    "Q144 conflated the first woman flight commander and the first woman Rafale pilot; it now asks the Rafale first, answered by Shivangi Singh.",
+    "88 current-style stems were date-stamped (as of February 2025) so they do not read as 2026 claims.",
+    "All 150 explanations were expanded with the snapshot date."
+  ]
+}

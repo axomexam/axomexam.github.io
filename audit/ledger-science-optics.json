@@ -1,0 +1,59 @@
+{
+  "batch": 581,
+  "file": "data/content/science/optics.json",
+  "date": "2026-12-19",
+  "mode": "deep scan, Pass A + Pass B + second independent scan",
+  "summary": {
+    "scanned": 250,
+    "pass_a_defects": 45,
+    "pass_b_defects": 7,
+    "defects_total": 52,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 0,
+    "duplicate_fact": 0,
+    "structural": 51,
+    "structural_fixes": 51,
+    "factual_wrong": 0,
+    "total_corrections": 250,
+    "explanation_rewrites": 250,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 3,
+    "pass_b_checks": "numbers/units/formulas; stem-key match; second-correct options; qualifier/scope; negative stems; definition/direction; EN-AS parity",
+    "blind_reaudit": "250/250 solved with the key hidden, then a second independent scan. Pass B found six structural ambiguities (Q34, Q94, Q129, Q142, Q159, Q191); Pass A found 30 source-wording rows and 14 untranslated options.",
+    "deep_check": "250 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A63 B63 C62 D62 (25/25/25/25%), longest run 6",
+    "positions_after": "A63 B63 C62 D62 (25/25/25/25%), longest run 5",
+    "positions": {
+      "before": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      },
+      "after": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      }
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q34: quantum theory of light was ambiguous between Planck and Einstein; stem now asks who proposed photons.",
+    "Q94: answer was printed in the stem; now asks which medium is denser than water.",
+    "Q129: unit of focal length had two valid units; now asks for the SI unit.",
+    "Q142 and Q159: spectrum order and VIBGYOR/ROYGBIV were both valid; direction qualifiers added.",
+    "Q151: dispersive power was not defined on the cited page; replaced with the source-supported Abbe-number relation.",
+    "Q191: pupil and iris were both plausible; stem now asks for the opening.",
+    "Q0, Q2 and Q197 option swaps broke a 6-answer C run and restored A63 B63 C62 D62.",
+    "Q121: \"thick lens has a shorter focal length\" was qualified to same material and curvature."
+  ]
+}

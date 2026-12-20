@@ -1,0 +1,38 @@
+{
+  "batch": 587,
+  "file": "data/current-affairs/appointments-resignations/question-002.json",
+  "date": "2026-12-19",
+  "mode": "strict schema-specific; single question",
+  "summary": {
+    "scanned": 1,
+    "pass_a_defects": 0,
+    "pass_b_defects": 1,
+    "defects_total": 1,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 0,
+    "duplicate_fact": 0,
+    "structural": 1,
+    "structural_fixes": 1,
+    "factual_wrong": 0,
+    "total_corrections": 1,
+    "explanation_rewrites": 0,
+    "already_correct": 1,
+    "removed": 0,
+    "rebalanced": 0,
+    "pass_b_checks": "NCLAT chairperson, appointment date, charge date, predecessor; Wikipedia quote",
+    "blind_reaudit": "1/1. Justice Rajesh Bindal was appointed NCLAT Chairperson on 5 November 2026 and took charge on 19 November 2026, succeeding Justice Ashok Bhushan. The answer and explanation are correct; only the serialization differed.",
+    "deep_check": "not applicable: list schema, no options/answer key",
+    "verified_rows": 1,
+    "gate": "PASS 1/0",
+    "crosscheck": "not applicable: no options",
+    "positions": "not applicable: no options",
+    "removal": "not applicable: list schema; 1->1",
+    "parity": "AS explanation 0.94x EN"
+  },
+  "notes": [
+    "The only defect was FORMAT.serialization_differs; the list is now indent 4 as audit_file.py expects.",
+    "Fact checked against Wikipedia: Rajesh Bindal, appointed 5 November 2026, took charge 19 November 2026, predecessor Ashok Bhushan."
+  ]
+}
