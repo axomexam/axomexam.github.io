@@ -80,6 +80,48 @@ hearing" trio in batch 485).
 A batch closes only when every key has a mechanism quote, every distractor has been judged, the blind
 read is 100%, and no question can be shown wrong. "Gate PASS" alone is not enough.
 
+### Mandatory two-pass rule — no single-pass report (owner rule, 19 December 2026)
+
+**This rule exists because batch 575 was reported after one pass with "1 wrong key". The owner had to ask
+for a second scan, which found four more defects (Q232 saccharin 550x instead of the page's about 500x,
+Q29 bleaching-powder mixture asked for one formula, Q69 thermal cracking stem keyed as catalytic, Q205
+bauxite mixture asked for one formula). That must never happen again.**
+
+A file is not reported, not committed as finished, and not called clean until **two independent passes**
+have both been completed. One pass is not a shortcut; it is an unfinished batch.
+
+**Pass A — blind solve and source.**
+Hide the key, solve every question from the stem and options, then check the chosen answer against the
+cited Wikipedia sentence. Record one row per question in `audit/verified-<stem>.json`.
+
+**Pass B — adversarial re-read, done separately from Pass A.**
+Re-open the finished file and attack it with this checklist. Do not trust Pass A's conclusion.
+
+1. **Number, unit and formula** — every figure is checked against the page's exact value and condition
+   (550x vs about 500x, 200 atm vs 200 bar, CaOCl2 vs Ca(OCl)2, Al2O3.2H2O vs Al(OH)3).
+2. **Mixture vs compound** — if the material is a mixture (bleaching powder, bauxite, cement, glass,
+   petroleum, coal tar), the stem must not ask for one chemical formula. Ask for the named mineral or
+   active ingredient instead.
+3. **Stem-key match** — the stem's mechanism must be the keyed option's mechanism. "Heated under
+   pressure" is thermal cracking, not catalytic cracking; "which is the main active ingredient" is not
+   "which is the chemical formula".
+4. **Second-correct option** — judge every distractor again. If a second option is also true, the
+   question is broken even when the key is defensible.
+5. **Qualifier and scope** — all/only/main/most/largest, temperature, pressure, concentration, "of Assam"
+   vs "of these districts".
+6. **Definition and direction** — the key must measure or name exactly what the stem asks (octane vs
+   cetane, addition vs condensation, hard vs soft soap, cathode vs anode).
+7. **Language parity** — re-read the Assamese option against the English option, not against the key
+   alone; no two options may share a gloss.
+
+**Closing rule.** The ledger's `summary` must carry `pass_a_defects` and `pass_b_defects`. A report may
+say "Pass B: 0 new defects" only after listing the seven checks above and the rows sampled. A report that
+does not name both passes is incomplete, even if every gate is green. When Pass B finds anything, fix it,
+re-run every gate, and rewrite the report; do not append a correction after the owner asks.
+
+**Time rule.** Pass B is expected to take real time. Speed is not a goal; a second scan forced by the
+owner costs more time than doing Pass B before the report.
+
 ### Deploy cadence (owner rule, 15 December 2026)
 
 Batches are finished and committed locally, and nothing goes to the remote per

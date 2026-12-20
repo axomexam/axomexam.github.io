@@ -41,7 +41,10 @@
       }
     },
     "removal": "250->250, 1000->1000",
-    "parity": "all 250 AS explanations >=0.5 of EN"
+    "parity": "all 250 AS explanations >=0.5 of EN",
+    "pass_a_defects": 6,
+    "pass_b_defects": 4,
+    "pass_b_checks": "numbers/units/formulas; mixture vs compound; stem-key match; second-correct options; qualifier; definition/direction; EN-AS parity"
   },
   "notes": [
     "Q147: (NH4)3PO4 is not the common ammonium phosphate fertilizer; diammonium hydrogen phosphate (NH4)2HPO4 is. The key moved from C to B and option C became Ca3(PO4)2.",
