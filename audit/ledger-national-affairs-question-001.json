@@ -1,0 +1,43 @@
+{
+  "batch": 614,
+  "file": "data/current-affairs/national-affairs/question-001.json",
+  "date": "2026-12-20",
+  "mode": "170-question deep check against the 2024-26 government, PIB and news record",
+  "summary": {
+    "scanned": 170,
+    "wrong_key": 2,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 7,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 10,
+    "factual_wrong": 2,
+    "structural_fixes": 7,
+    "total_corrections": 10,
+    "explanation_rewrites": 10,
+    "already_correct": 160,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "170/170",
+    "gate": "PASS 170/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "170->170, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "86 OK, 0 ANSWER, 84 NOENTRY",
+    "verified_rows": 170,
+    "verified_quotes": "0 quoted rows; 0 MISS/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q94: plastic rice is a myth; FSSAI's May 2024 warning was against calcium carbide for ripening mangoes.",
+    "Q132: no official Operation Wayanad; the verified Army action was the Bailey bridge at Chooralmala.",
+    "Q168: Safdarjung is verified for India's first robotic kidney transplant in 2022, not the first robotic surgery in a government hospital.",
+    "Q66 and Q80 tripped the year gate on the 3-digit group inside 30,000 and 21,083; explanations now carry the same figure.",
+    "Q87, Q106, Q107, Q119 and Q128 were expanded past the 90-character and tautology checks."
+  ]
+}
