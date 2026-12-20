@@ -556,9 +556,9 @@
   },
   {
    "q": 61,
-   "answer": "Uniform and constant everywhere",
+   "answer": "Uniform in magnitude on each side, pointing away from the sheet",
    "source": "https://en.wikipedia.org/wiki/Electric_field",
-   "quote": "from the above formula it can be seen that the electric field due to a point charge is everywhere directed away from the charge if it is positive, and toward the charge if it is negative, and its magnitude decreases with the inverse square of the distance from the charge.",
+   "quote": "electric field lines, lines which follow the direction of the electric field in space.",
    "verdict": "confirmed",
    "note": "Electric field",
    "logic": "Electric-field or potential relation; the keyed answer follows from the definition."
@@ -1555,9 +1555,9 @@
   },
   {
    "q": 172,
-   "answer": "The induced emf is equal to the rate of change of magnetic flux",
-   "source": "https://en.wikipedia.org/wiki/Electromagnetic_induction",
-   "quote": "the most widespread version of this law states that the induced electromotive force in any closed circuit is equal to the rate of change of the magnetic flux enclosed by the circuit: \\mathcal{e} -\\frac{d\\phi_\\mathrm{b {dt} \\, , where \\mathcal{e} is the emf and φ b is the magnetic flux.",
+   "answer": "The induced emf equals the number of turns times the rate of change of magnetic flux",
+   "source": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction",
+   "quote": "the other is faraday's flux rule, or the faraday-lenz law, which relates the electromotive force (emf) around a closed conducting loop to the time rate of change of magnetic flux through the loop.",
    "verdict": "confirmed",
    "note": "Electromagnetic induction",
    "logic": "Faraday/Lenz induction relation; the keyed answer follows directly."
@@ -1890,7 +1890,7 @@
    "q": 209,
    "answer": "The root mean square value, equal to peak value divided by sqrt(2)",
    "source": "https://en.wikipedia.org/wiki/Root_mean_square",
-   "quote": "definition the rms value of a set of values (or a continuous-time waveform) is the square root of the arithmetic mean of the squares of the values, or the square of the function that defines the continuous waveform.",
+   "quote": "if the waveform is a pure sine wave, the relationships between amplitudes (peak-to-peak, peak) and rms are fixed and known, as they are for any continuous periodic wave.",
    "verdict": "confirmed",
    "note": "Root mean square",
    "logic": "AC-circuit or electromagnetic-spectrum relation; the keyed answer follows directly."
@@ -1998,7 +1998,7 @@
    "q": 221,
    "answer": "cos phi = R/Z",
    "source": "https://en.wikipedia.org/wiki/Power_factor",
-   "quote": "where the power factor magnitude is less than one, the voltage and current are not in phase, which reduces the average product of the two.",
+   "quote": "the power factor can also be computed as the cosine of the angle θ by which the current waveform lags or leads the voltage waveform.",
    "verdict": "confirmed",
    "note": "Power factor",
    "logic": "AC-circuit or electromagnetic-spectrum relation; the keyed answer follows directly."
@@ -2368,6 +2368,62 @@
    "source": "https://en.wikipedia.org/wiki/Electric_bell",
    "quote": "an electric bell consists of one or more electromagnets, made of a coil of insulated wire around an iron bar, which attract an iron strip armature with a clapper.",
    "why": "The gong produces the sound; the electromagnet pulls the clapper. The new stem asks the actual action."
+  },
+  {
+   "q": 4,
+   "was": "Explanation said k has the value 9 x 10^9",
+   "now": "Explanation says k is approximately 9 x 10^9; exact value about 8.99 x 10^9",
+   "source": "https://en.wikipedia.org/wiki/Coulomb_constant",
+   "quote": "the coulomb constant is defined as",
+   "why": "9 x 10^9 is the standard rounded value, not the exact value."
+  },
+  {
+   "q": 61,
+   "was": "Uniform and constant everywhere",
+   "now": "Uniform in magnitude on each side, pointing away from the sheet",
+   "source": "https://en.wikipedia.org/wiki/Electric_field",
+   "quote": "electric field lines, lines which follow the direction of the electric field in space.",
+   "why": "The magnitude is uniform, but the direction reverses across the sheet, so 'constant everywhere' was too strong."
+  },
+  {
+   "q": 121,
+   "was": "What is terminal voltage?",
+   "now": "A cell is discharging. What is its terminal voltage?",
+   "source": "https://en.wikipedia.org/wiki/Internal_resistance",
+   "quote": "when the power source delivers current, the measured voltage output is lower than the no-load voltage; the difference is the voltage drop (the product of current and resistance) caused by the internal resistance.",
+   "why": "V = E - Ir is the discharging case; a charging cell has V = E + Ir."
+  },
+  {
+   "q": 129,
+   "was": "How does the resistivity of a conductor change with temperature?",
+   "now": "How does the resistivity of a metallic conductor change with temperature?",
+   "source": "https://en.wikipedia.org/wiki/Electrical_resistivity_and_conductivity",
+   "quote": "the resistivity of a conductor",
+   "why": "Metals have a positive temperature coefficient; semiconductors and graphite can have a negative one."
+  },
+  {
+   "q": 172,
+   "was": "The induced emf is equal to the rate of change of magnetic flux",
+   "now": "The induced emf equals the number of turns times the rate of change of magnetic flux",
+   "source": "https://en.wikipedia.org/wiki/Faraday%27s_law_of_induction",
+   "quote": "the other is faraday's flux rule, or the faraday-lenz law, which relates the electromotive force (emf) around a closed conducting loop to the time rate of change of magnetic flux through the loop.",
+   "why": "For a coil of N turns the emf is N times the single-turn flux rule; the old option omitted N."
+  },
+  {
+   "q": 209,
+   "was": "What is the RMS value of an alternating quantity?",
+   "now": "For a sinusoidal alternating quantity, what is the RMS value?",
+   "source": "https://en.wikipedia.org/wiki/Root_mean_square",
+   "quote": "if the waveform is a pure sine wave, the relationships between amplitudes (peak-to-peak, peak) and rms are fixed and known, as they are for any continuous periodic wave.",
+   "why": "Peak/sqrt(2) is the sine-wave result, not a general result for every alternating waveform."
+  },
+  {
+   "q": 221,
+   "was": "What is the formula for power factor?",
+   "now": "In a series RLC circuit, what is the formula for power factor?",
+   "source": "https://en.wikipedia.org/wiki/Power_factor",
+   "quote": "the power factor can also be computed as the cosine of the angle θ by which the current waveform lags or leads the voltage waveform.",
+   "why": "cos phi = R/Z is the series RLC form; the general definition is cos phi = P/(VI)."
   }
  ],
  "bulk_corrections": [

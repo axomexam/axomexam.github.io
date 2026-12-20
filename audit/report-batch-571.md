@@ -5,10 +5,10 @@
 | | |
 |---|---|
 | Questions audited | **250** |
-| Questions corrected | **184** |
-| — answer / options / question text fixed | 23 |
-| — explanation rewritten | 182 |
-| Questions already correct (no change) | 66 |
+| Questions corrected | **187** |
+| — answer / options / question text fixed | 28 |
+| — explanation rewritten | 185 |
+| Questions already correct (no change) | 63 |
 | Questions removed | **0** |
 
 ## Answer, option and question-text fixes
@@ -36,6 +36,10 @@
 | 42 | `options_as` | E = -dV/dr / E = -V/r / E = dV/dr / E = V r | E = -dV/dr (বিভৱৰ ঋণাত্মক নতি) / E = -V/r (বিভৱ ÷ দূৰত্ব) / E = dV/dr (বিভৱৰ পৰিৱৰ্তনৰ হাৰ) / E = V r (বিভৱ ×… |
 | 57 | `answer_as` | F = qE | F = qE (আধান × ক্ষেত্ৰ) |
 | 57 | `options_as` | F = q/E / F = qE / F = q²E / F = E/q | F = q/E (আধান ÷ ক্ষেত্ৰ) / F = qE (আধান × ক্ষেত্ৰ) / F = q²E (আধানৰ বৰ্গ × ক্ষেত্ৰ) / F = E/q (ক্ষেত্ৰ ÷ আধান) |
+| 61 | `answer_en` | Uniform and constant everywhere | Uniform in magnitude on each side, pointing away from the sheet |
+| 61 | `answer_as` | সৰ্বত্ৰ সুষম আৰু ধ্ৰুৱক | প্ৰতিটো পক্ষতে মান সুষম, পৃষ্ঠৰ পৰা বাহিৰলৈ নিৰ্দেশিত |
+| 61 | `options_en` | Varies as 1/r^2 / Zero everywhere / Uniform and constant everywhere / Inversely proportional to the distance | Varies as 1/r^2 / Zero everywhere / Uniform in magnitude on each side, pointing away from the sheet / Inverse… |
+| 61 | `options_as` | 1/r² অনুসৰি পৰিৱৰ্তন হয় / সৰ্বত্ৰ শূন্য / সৰ্বত্ৰ সুষম আৰু ধ্ৰুৱক / দূৰত্বৰ লগত ব্যস্তানুপাতিক | 1/r² অনুসৰি পৰিৱৰ্তন হয় / সৰ্বত্ৰ শূন্য / প্ৰতিটো পক্ষতে মান সুষম, পৃষ্ঠৰ পৰা বাহিৰলৈ নিৰ্দেশিত / দূৰত্বৰ লগ… |
 | 83 | `answer_as` | Q = CV | Q = CV (ধাৰকত্ব × ভল্টেজ) |
 | 83 | `options_as` | Q = C/V / Q = CV² / Q = V/C / Q = CV | Q = C/V (ধাৰকত্ব ÷ ভল্টেজ) / Q = CV² (ধাৰকত্ব × ভল্টেজৰ বৰ্গ) / Q = V/C (ভল্টেজ ÷ ধাৰকত্ব) / Q = CV (ধাৰকত্ব … |
 | 96 | `answer_as` | I = Q/t | I = Q/t (আধান ÷ সময়) |
@@ -50,8 +54,12 @@
 | 110 | `options_as` | বন্ধ লুপ এটাত emf আৰু বিভৱ হ্ৰাসবোৰৰ যোগফল শূন্য / বৰ্তনীত মুঠ আধান সংৰক্ষিত থাকে / সংযোগস্থলীত সোমোৱা মুঠ প্… | বন্ধ লুপ এটাত emf আৰু বিভৱ হ্ৰাসবোৰৰ বীজগণিতীয় যোগফল শূন্য / বৰ্তনীত মুঠ আধান সংৰক্ষিত থাকে / সংযোগস্থলীত সো… |
 | 113 | `answer_as` | P = VI | P = VI (ভল্টেজ × প্ৰবাহ) |
 | 113 | `options_as` | P = I/V / P = VI² / P = VI / P = V/I | P = I/V (প্ৰবাহ ÷ ভল্টেজ) / P = VI² (ভল্টেজ × প্ৰবাহৰ বৰ্গ) / P = VI (ভল্টেজ × প্ৰবাহ) / P = V/I (ভল্টেজ ÷ প্… |
+| 121 | `question_en` | What is terminal voltage? | A cell is discharging. What is its terminal voltage? |
+| 121 | `question_as` | টাৰ্মিনেল ভল্টেজ কি? | এটা কোষ নিৰ্গমন কৰি আছে। ইয়াৰ টাৰ্মিনেল ভল্টেজ কি? |
 | 121 | `answer_as` | V = E - Ir | V = E - Ir (emf - আভ্যন্তৰীণ হ্ৰাস) |
 | 121 | `options_as` | V = E + Ir / V = Ir - E / V = E - Ir / V = E / Ir | V = E + Ir (emf + আভ্যন্তৰীণ হ্ৰাস) / V = Ir - E (আভ্যন্তৰীণ হ্ৰাস - emf) / V = E - Ir (emf - আভ্যন্তৰীণ হ্ৰা… |
+| 129 | `question_en` | How does the resistivity of a conductor change with temperature? | How does the resistivity of a metallic conductor change with temperature? |
+| 129 | `question_as` | উষ্ণতা বৃদ্ধিৰ লগত পৰিবাহীৰ ৰোধকত্ব কেনেকৈ সলনি হয়? | ধাতৱ পৰিবাহী এটাৰ ৰোধকত্ব উষ্ণতাৰ লগত কেনেকৈ সলনি হয়? |
 | 138 | `question_en` | Do like poles of magnets attract or repel each other? | What happens when two north poles are brought near each other? |
 | 138 | `question_as` | চুম্বকৰ সমান ধৰ্মী মেৰুৱে ইজনে সিজনক আকৰ্ষণ নে বিকৰ্ষণ কৰে? | দুটা উত্তৰ মেৰু ওচৰলৈ আনিলে কি হয়? |
 | 138 | `answer_en` | Repel | They repel |
@@ -64,6 +72,10 @@
 | 139 | `answer_as` | আকৰ্ষণ | ইহঁত আকৰ্ষণ কৰে |
 | 139 | `options_en` | Attract / Neither attract nor repel / First repel then attract / Repel | They attract / Neither attract nor repel / First repel then attract / They repel |
 | 139 | `options_as` | আকৰ্ষণ / আকৰ্ষণো নকৰে বিকৰ্ষণো নকৰে / প্ৰথমে বিকৰ্ষণ কৰে তাৰপিছত আকৰ্ষণ কৰে / বিকৰ্ষণ | ইহঁত আকৰ্ষণ কৰে / আকৰ্ষণো নকৰে বিকৰ্ষণো নকৰে / প্ৰথমে বিকৰ্ষণ কৰে তাৰপিছত আকৰ্ষণ কৰে / ইহঁত বিকৰ্ষণ কৰে |
+| 172 | `answer_en` | The induced emf is equal to the rate of change of magnetic flux | The induced emf equals the number of turns times the rate of change of magnetic flux |
+| 172 | `answer_as` | আনিত emf চুম্বকীয় ফ্লাক্সৰ পৰিৱৰ্তনৰ হাৰৰ সমান | আনিত emf পাক সংখ্যা আৰু চুম্বকীয় ফ্লাক্সৰ পৰিৱৰ্তনৰ হাৰৰ পূৰণফলৰ সমান |
+| 172 | `options_en` | The induced emf equals the product of flux and time / The induced emf is inversely proportional to the number… | The induced emf equals the product of flux and time / The induced emf is inversely proportional to the number… |
+| 172 | `options_as` | আনিত emf ফ্লাক্স আৰু সময়ৰ পূৰণফলৰ সমান / আনিত emf পাক সংখ্যাৰ ব্যস্তানুপাতিক / বন্ধ লুপত আনিত emf সদায় শূন্… | আনিত emf ফ্লাক্স আৰু সময়ৰ পূৰণফলৰ সমান / আনিত emf পাক সংখ্যাৰ ব্যস্তানুপাতিক / বন্ধ লুপত আনিত emf সদায় শূন্… |
 | 174 | `correct` | 3 | 0 |
 | 174 | `options_en` | Henry / Farad / Tesla / Weber | Weber / Farad / Tesla / Henry |
 | 174 | `options_as` | হেনৰি / ফেৰাড / টেছলা / ৱেবাৰ | ৱেবাৰ / ফেৰাড / টেছলা / হেনৰি |
@@ -71,6 +83,10 @@
 | 181 | `options_as` | E = -L I/t / E = -L dI/dt / E = L dI/dt / E = -L dt/dI | E = -L I/t (আৱেশাঙ্ক × প্ৰবাহ ÷ সময়) / E = -L dI/dt (আৱেশাঙ্ক × প্ৰবাহৰ পৰিৱৰ্তনৰ হাৰ) / E = L dI/dt (ধনাত্ম… |
 | 199 | `question_en` | What happens when a coil is moved away from a magnet? | Compared with moving a coil towards a magnet, what happens when the coil is moved away? |
 | 199 | `question_as` | কুণ্ডলীখনক চুম্বকৰ পৰা আঁতৰাই নিলে কি হয়? | কুণ্ডলী এটা চুম্বকৰ ফালে লৈ যোৱাৰ তুলনাত, কুণ্ডলীটো আঁতৰাই নিলে কি হয়? |
+| 209 | `question_en` | What is the RMS value of an alternating quantity? | For a sinusoidal alternating quantity, what is the RMS value? |
+| 209 | `question_as` | প্ৰত্যাৱৰ্তী ৰাশিৰ RMS মান কি? | চাইনাছীয় প্ৰত্যাৱৰ্তী ৰাশি এটাৰ বাবে RMS মান কি? |
+| 221 | `question_en` | What is the formula for power factor? | In a series RLC circuit, what is the formula for power factor? |
+| 221 | `question_as` | শক্তি গুণক (power factor) ৰ সূত্ৰ কি? | শ্ৰেণী RLC বৰ্তনীত শক্তি গুণকৰ সূত্ৰ কি? |
 | 227 | `answer_as` | 3 x 10^8 m/s | 3 × 10^8 মিটাৰ/ছেকেণ্ড |
 | 227 | `options_as` | 3 × 10^5 m/s / 3 x 10^8 m/s / 3 × 10^6 m/s / 3 × 10^10 m/s | 3 × 10^5 মিটাৰ/ছেকেণ্ড / 3 × 10^8 মিটাৰ/ছেকেণ্ড / 3 × 10^6 মিটাৰ/ছেকেণ্ড / 3 × 10^10 মিটাৰ/ছেকেণ্ড |
 | 228 | `question_en` | Are electromagnetic waves transverse or longitudinal? | How do the electric and magnetic fields in an electromagnetic wave oscillate relative to the direction of pro… |
@@ -82,7 +98,7 @@
 
 ## Explanations rewritten
 
-182 explanations replaced. Old text was either a tautology
+185 explanations replaced. Old text was either a tautology
 (it restated the answer), too short to teach anything, or carried the same
 wrong fact as a wrong answer.
 
@@ -91,7 +107,7 @@ wrong fact as a wrong answer.
 | 0 | What is the SI unit of electric charge? | The SI unit of electric charge is the coulomb, defined as the charge carried by a current of o… | The SI unit of electric charge is the coulomb, defined as the charge carried by a current of one ampere in one second. In electro… |
 | 1 | What is the charge of an electron? | An electron carries one elementary negative charge of magnitude 1.6 x 10^-19 C. | An electron carries one elementary negative charge of magnitude 1.6 x 10^-19 C. In electrostatics, this follows from the defining… |
 | 2 | What is the charge of a proton? | A proton carries one elementary positive charge of magnitude 1.6 x 10^-19 C. | A proton carries one elementary positive charge of magnitude 1.6 x 10^-19 C. In electrostatics, this follows from the defining re… |
-| 4 | What is the value of Coulomb's constant k in SI uni… | Coulomb's constant k has the value 9 x 10^9 N m^2/C^2 in SI units. | Coulomb's constant k has the value 9 x 10^9 N m^2/C^2 in SI units. In electrostatics, this follows from the defining relation, an… |
+| 4 | What is the value of Coulomb's constant k in SI uni… | Coulomb's constant k has the value 9 x 10^9 N m^2/C^2 in SI units. | Coulomb's constant k is approximately 9 x 10^9 N m^2/C^2 in SI units; the exact value is about 8.99 x 10^9. |
 | 7 | Name a good conductor of electricity. | Copper is a good conductor because it has many free electrons that can carry electric charge. | Copper is a good conductor because it has many free electrons that can carry electric charge. In electrostatics, this follows fro… |
 | 9 | What is the charge of a neutron? | A neutron is electrically neutral and therefore carries zero charge. | A neutron is electrically neutral and therefore carries zero charge. In electrostatics, this follows from the defining relation, … |
 | 10 | What happens when two like charges are brought near… | Like charges repel each other because the electrostatic force between them is repulsive. | Like charges repel each other because the electrostatic force between them is repulsive. In electrostatics, this follows from the… |
@@ -130,6 +146,7 @@ wrong fact as a wrong answer.
 | 56 | What is the electric potential at infinity? | By convention, the electric potential is taken as zero at infinity. | By convention, the electric potential is taken as zero at infinity. In electric field and potential, this follows from the defini… |
 | 57 | What is the force on a charge q placed in an electr… | The force on a charge in an electric field is the product of the charge and the field, F = qE. | The force on a charge in an electric field is the product of the charge and the field, F = qE. In electric field and potential, t… |
 | 59 | Is the electric force a conservative force? | The work done by the electric force around a closed loop is zero, which is the property of a c… | Yes. The electric force is conservative because the work it does around any closed path is zero, so the answer is Yes. In electri… |
+| 61 | What is the electric field due to an infinite plane… | The field due to an infinite plane sheet of charge is independent of distance from the sheet, … | The field of an infinite plane sheet has the same magnitude on each side and points away from the sheet; the direction reverses a… |
 | 62 | Where do electric field lines start from? | Electric field lines originate from positive charges and terminate on negative charges by conv… | Electric field lines originate from positive charges and terminate on negative charges by convention. In electric field and poten… |
 | 63 | Where do electric field lines end? | Electric field lines end on negative charges, since they start from positive and terminate on … | Electric field lines end on negative charges, since they start from positive and terminate on negative charges. In electric field… |
 | 64 | What is the shape of the equipotential surface arou… | The potential is equal at all points at the same distance from a point charge, so the equipote… | The potential is equal at all points at the same distance from a point charge, so the equipotential surface is a sphere. In elect… |
@@ -178,12 +195,13 @@ wrong fact as a wrong answer.
 | 118 | What is electromotive force (emf)? | Electromotive force is the energy supplied by a source per unit charge. | Electromotive force is the energy supplied by a source per unit charge. In electric current and circuit theory, this follows from… |
 | 119 | What is the unit of emf? | The unit of emf is the volt, the same as the unit of potential difference. | The unit of emf is the volt, the same as the unit of potential difference. In electric current and circuit theory, this follows f… |
 | 120 | What is the internal resistance of an ideal cell? | An ideal cell has no internal resistance, so its internal resistance is zero. | An ideal cell has no internal resistance, so its internal resistance is zero. In electric current and circuit theory, this follow… |
-| 121 | What is terminal voltage? | Terminal voltage equals emf minus the voltage drop across the internal resistance, V = E - Ir. | Terminal voltage equals emf minus the voltage drop across the internal resistance, V = E - Ir. In electric current and circuit th… |
+| 121 | A cell is discharging. What is its terminal voltage? | Terminal voltage equals emf minus the voltage drop across the internal resistance, V = E - Ir. | When the cell is discharging, terminal voltage equals emf minus the voltage drop across the internal resistance, V = E - Ir. |
 | 122 | A cell converts which form of energy into electrica… | A cell converts stored chemical energy into electrical energy. | A cell converts stored chemical energy into electrical energy. In electric current and circuit theory, this follows from the defi… |
 | 123 | What is a battery? | A battery is a combination of two or more electric cells connected together. | A battery is a combination of two or more electric cells connected together. In electric current and circuit theory, this follows… |
 | 124 | In a series circuit, which quantity is the same thr… | In a series circuit the same current flows through every element. | In a series circuit the same current flows through every element. In electric current and circuit theory, this follows from the d… |
 | 125 | In a parallel circuit, which quantity is the same a… | In a parallel circuit the same voltage appears across every element. | In a parallel circuit the same voltage appears across every element. In electric current and circuit theory, this follows from th… |
 | 128 | What is the SI unit of conductance? | Conductance is the reciprocal of resistance and its SI unit is the siemens. | Conductance is the reciprocal of resistance and its SI unit is the siemens. In electric current and circuit theory, this follows … |
+| 129 | How does the resistivity of a metallic conductor ch… | For a conductor, increasing temperature increases atomic vibrations, so resistivity increases. | For a metallic conductor, increasing temperature increases atomic vibrations, so resistivity increases. |
 | 130 | What is the resistivity of a superconductor? | A superconductor has exactly zero resistivity below its critical temperature. | A superconductor has exactly zero resistivity below its critical temperature. In electric current and circuit theory, this follow… |
 | 131 | What is the critical temperature of a superconducto… | The critical temperature is the temperature below which a superconductor's resistance becomes … | The critical temperature is the temperature below which a superconductor's resistance becomes zero. In electric current and circu… |
 | 135 | What is the SI unit of magnetic field? | The SI unit of magnetic field (flux density) is the tesla. | The SI unit of magnetic field (flux density) is the tesla. In magnetism, this follows from the defining relation, and the keyed a… |
@@ -209,7 +227,7 @@ wrong fact as a wrong answer.
 | 168 | What is the gauss a unit of? | The gauss is the CGS unit of magnetic field (magnetic flux density). | The gauss is the CGS unit of magnetic field (magnetic flux density). In magnetism, this follows from the defining relation, and t… |
 | 169 | How many gauss are in one tesla? | One tesla equals ten thousand (10^4) gauss in the CGS system. | One tesla equals ten thousand (10^4) gauss in the CGS system. In magnetism, this follows from the defining relation, and the keye… |
 | 170 | Who discovered electromagnetic induction? | Michael Faraday discovered electromagnetic induction in 1831. | Michael Faraday discovered electromagnetic induction in 1831. In electromagnetic induction, this follows from the defining relati… |
-| 172 | What does Faraday's second law state? | Faraday's second law states that the induced emf equals the rate of change of magnetic flux. | Faraday's second law states that the induced emf equals the rate of change of magnetic flux. In electromagnetic induction, this f… |
+| 172 | What does Faraday's second law state? | Faraday's second law states that the induced emf equals the rate of change of magnetic flux. | Faraday's second law states that the induced emf in a coil of N turns equals N times the rate of change of magnetic flux, E = -N … |
 | 173 | What is magnetic flux? | Magnetic flux is the dot product of magnetic field and area, Phi = BA cos theta. | Magnetic flux is the dot product of magnetic field and area, Phi = BA cos theta. In electromagnetic induction, this follows from … |
 | 174 | What is the SI unit of magnetic flux? | The SI unit of magnetic flux is the weber, equal to one tesla-square metre. | The SI unit of magnetic flux is the weber, equal to one tesla-square metre. In electromagnetic induction, this follows from the d… |
 | 176 | Lenz's law is based on which principle? | Lenz's law is a consequence of the law of conservation of energy. | Lenz's law is a consequence of the law of conservation of energy. In electromagnetic induction, this follows from the defining re… |
@@ -234,6 +252,7 @@ wrong fact as a wrong answer.
 | 206 | What does AC stand for? | AC is the abbreviation for alternating current, which reverses its direction periodically. | AC is the abbreviation for alternating current, which reverses its direction periodically. In AC circuits and electromagnetic wav… |
 | 207 | What does DC stand for? | DC stands for direct current, which flows in only one direction. | DC stands for direct current, which flows in only one direction. In AC circuits and electromagnetic waves, this follows from the … |
 | 208 | What is the relation between RMS and peak voltage? | The RMS voltage is the peak voltage divided by the square root of two. | The RMS voltage is the peak voltage divided by the square root of two. In AC circuits and electromagnetic waves, this follows fro… |
+| 209 | For a sinusoidal alternating quantity, what is the … | The RMS value is the root mean square value, obtained by dividing the peak value by the square… | For a sine wave, the RMS value is the root mean square value, obtained by dividing the peak value by the square root of two. |
 | 210 | What is the domestic supply voltage in India? | The domestic alternating current supply in India is 230 V RMS. | The domestic alternating current supply in India is 230 V RMS. In AC circuits and electromagnetic waves, this follows from the de… |
 | 212 | What is the SI unit of impedance? | Impedance is an opposition to current like resistance, so its SI unit is the ohm. | Impedance is an opposition to current like resistance, so its SI unit is the ohm. In AC circuits and electromagnetic waves, this … |
 | 213 | What is reactance? | Reactance is the opposition to AC offered by an inductor or a capacitor. | Reactance is the opposition to AC offered by an inductor or a capacitor. In AC circuits and electromagnetic waves, this follows f… |
@@ -244,7 +263,7 @@ wrong fact as a wrong answer.
 | 218 | What is the phase relation between current and volt… | In a pure resistor, current and voltage rise and fall together, so they are in the same phase. | In a pure resistor, current and voltage rise and fall together, so they are in the same phase. In AC circuits and electromagnetic… |
 | 219 | By how much does current lag voltage in a pure indu… | In a pure inductor the current lags the voltage by a quarter cycle, that is 90 degrees. | In a pure inductor the current lags the voltage by a quarter cycle, that is 90 degrees. In AC circuits and electromagnetic waves,… |
 | 220 | By how much does current lead voltage in a pure cap… | In a pure capacitor the current leads the voltage by a quarter cycle, that is 90 degrees. | In a pure capacitor the current leads the voltage by a quarter cycle, that is 90 degrees. In AC circuits and electromagnetic wave… |
-| 221 | What is the formula for power factor? | The power factor is the cosine of the phase angle, equal to resistance divided by impedance, c… | The power factor is the cosine of the phase angle, equal to resistance divided by impedance, cos phi = R/Z. In AC circuits and el… |
+| 221 | In a series RLC circuit, what is the formula for po… | The power factor is the cosine of the phase angle, equal to resistance divided by impedance, c… | In a series RLC circuit the power factor is the cosine of the phase angle, equal to resistance divided by impedance, cos phi = R/… |
 | 222 | What is the power consumed in a purely reactive cir… | In a purely reactive circuit the phase difference is 90 degrees, so the average power consumed… | In a purely reactive circuit the phase difference is 90 degrees, so the average power consumed is zero. In AC circuits and electr… |
 | 223 | What is a transformer used for? | A transformer is used to step up or step down the voltage of an alternating current. | A transformer is used to step up or step down the voltage of an alternating current. In AC circuits and electromagnetic waves, th… |
 | 224 | What does a step-up transformer increase? | A step-up transformer has more turns in the secondary and increases the output voltage. | A step-up transformer has more turns in the secondary and increases the output voltage. In AC circuits and electromagnetic waves,… |

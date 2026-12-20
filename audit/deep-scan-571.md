@@ -1,8 +1,9 @@
 # Deep scan 571 — `data/content/science/electromagnetism.json`
 
-250 questions, 8 categories, 1,000 options. Every question was solved from the
-stem and options first; the key was then compared with the derived answer and
-with a Wikipedia source.
+250 questions, 8 categories, 1,000 options. Two passes. Pass 1 solved every
+question from the stem and options, then compared the key with the derived answer
+and a Wikipedia source. Pass 2 re-read every statement for exactness, not only
+the key, and found 7 over-general or ambiguous claims.
 
 ## Category coverage
 
@@ -19,9 +20,22 @@ with a Wikipedia source.
 
 ## Key result
 
-No wrong key was found. All 250 keyed answers matched the independently derived
-answer. One key moved position only: Q174 Weber moved from D to A to break a run
+No key letter changed. All 250 keyed answers matched the independently derived
+answer. Pass 2 found three answers that were factually incomplete and four stems
+that were ambiguous; those are listed below. One key moved position only: Q174 Weber moved from D to A to break a run
 of six D answers. The answer text did not change.
+
+## Second pass: exactness corrections
+
+| Q | Problem | Fix | Source |
+|---|---|---|---|
+| 4 | Explanation said k "has the value" 9 x 10^9 | Now says approximately 9 x 10^9; exact value about 8.99 x 10^9 | Coulomb constant |
+| 61 | "Uniform and constant everywhere" ignored the direction reversal across the sheet | Keyed option now says "Uniform in magnitude on each side, pointing away from the sheet" | Electric field |
+| 121 | V = E - Ir is only the discharging case | Stem now says "A cell is discharging" | Internal resistance |
+| 129 | Positive temperature coefficient is not true for every conductor | Stem now says "metallic conductor" | Electrical resistivity and conductivity |
+| 172 | Faraday law option omitted the number of turns N | Keyed option now says "number of turns times the rate of change of magnetic flux" | Faraday's law of induction |
+| 209 | Peak/sqrt(2) is the sine-wave RMS, not every alternating waveform | Stem now says "For a sinusoidal alternating quantity" | Root mean square |
+| 221 | cos phi = R/Z is the series RLC form | Stem now says "In a series RLC circuit" | Power factor |
 
 ## Content and stem fixes
 
@@ -86,9 +100,9 @@ answer_positions       PASS, longest run 5
 no_removal             PASS 250->250, 1000->1000
 verified_coverage      PASS 250/250
 verify_quotes          250 OK, 0 PART, 0 MISS, 0 ERR
-deep_check             42 ANSWER, 0 QUOTE, 0 NOENTRY
+deep_check             43 ANSWER, 0 QUOTE, 0 NOENTRY
 ```
 
-The 42 `ANSWER` rows are paraphrase advisories: the quote supports the concept
+The `ANSWER` rows are paraphrase advisories: the quote supports the concept
 but does not contain the exact answer string. Each was read by hand against the
 derived answer; none required a key change.

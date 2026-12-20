@@ -155,8 +155,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Coulomb's constant k has the value 9 x 10^9 N m^2/C^2 in SI units. In electrostatics, this follows from the defining relation, and the keyed answer is 9 x 10^9 N m^2/C^2.",
-        "as": "SI এককত কুলম্বৰ ধ্ৰুৱক k ৰ মান 9 x 10^9 N m²/C² হয়। স্থিতি বিদ্যুৎত এইটো সংজ্ঞাসূত সম্পৰ্কৰ পৰা পোৱা যায়, আৰু শুদ্ধ উত্তৰটো 9 x 10^9 N m²/C²।"
+        "en": "Coulomb's constant k is approximately 9 x 10^9 N m^2/C^2 in SI units; the exact value is about 8.99 x 10^9.",
+        "as": "SI এককত কুলম্বৰ ধ্ৰুৱক k প্ৰায় 9 x 10^9 N m²/C²; সঠিক মান প্ৰায় 8.99 x 10^9, যি 1/(4πε₀) ৰ পৰা পোৱা যায়।"
       }
     },
     {
@@ -1843,8 +1843,8 @@
       "category": "Electric Field and Potential",
       "question_en": "What is the electric field due to an infinite plane sheet of charge?",
       "question_as": "অসীম সমতল আধান পৃষ্ঠৰ বাবে বৈদ্যুতিক ক্ষেত্ৰ কেনেকুৱা হয়?",
-      "answer_en": "Uniform and constant everywhere",
-      "answer_as": "সৰ্বত্ৰ সুষম আৰু ধ্ৰুৱক",
+      "answer_en": "Uniform in magnitude on each side, pointing away from the sheet",
+      "answer_as": "প্ৰতিটো পক্ষতে মান সুষম, পৃষ্ঠৰ পৰা বাহিৰলৈ নিৰ্দেশিত",
       "options": [
         {
           "en": "Varies as 1/r^2",
@@ -1855,8 +1855,8 @@
           "as": "সৰ্বত্ৰ শূন্য"
         },
         {
-          "en": "Uniform and constant everywhere",
-          "as": "সৰ্বত্ৰ সুষম আৰু ধ্ৰুৱক"
+          "en": "Uniform in magnitude on each side, pointing away from the sheet",
+          "as": "প্ৰতিটো পক্ষতে মান সুষম, পৃষ্ঠৰ পৰা বাহিৰলৈ নিৰ্দেশিত"
         },
         {
           "en": "Inversely proportional to the distance",
@@ -1865,8 +1865,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The field due to an infinite plane sheet of charge is independent of distance from the sheet, so it is uniform.",
-        "as": "অসীম সমতল আধান পৃষ্ঠৰ বাবে ক্ষেত্ৰ পৃষ্ঠৰ পৰা দূৰত্বৰ ওপৰত নিৰ্ভৰ নকৰে, সেয়ে ই সুষম।"
+        "en": "The field of an infinite plane sheet has the same magnitude on each side and points away from the sheet; the direction reverses across the sheet.",
+        "as": "অসীম সমতল আধান পৃষ্ঠৰ ক্ষেত্ৰৰ মান প্ৰতিটো পক্ষতে একে আৰু ই পৃষ্ঠৰ পৰা বাহিৰলৈ নিৰ্দেশিত; পৃষ্ঠৰ সিপাৰে দিশ ওলোটা হয়।"
       }
     },
     {
@@ -3641,8 +3641,8 @@
     },
     {
       "category": "Electric Current and Circuits",
-      "question_en": "What is terminal voltage?",
-      "question_as": "টাৰ্মিনেল ভল্টেজ কি?",
+      "question_en": "A cell is discharging. What is its terminal voltage?",
+      "question_as": "এটা কোষ নিৰ্গমন কৰি আছে। ইয়াৰ টাৰ্মিনেল ভল্টেজ কি?",
       "answer_en": "V = E - Ir",
       "answer_as": "V = E - Ir (emf - আভ্যন্তৰীণ হ্ৰাস)",
       "options": [
@@ -3665,8 +3665,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Terminal voltage equals emf minus the voltage drop across the internal resistance, V = E - Ir. In electric current and circuit theory, this follows from the defining relation, and the keyed answer is V = E - Ir.",
-        "as": "টাৰ্মিনেল ভল্টেজ emf ৰ পৰা আভ্যন্তৰীণ ৰোধৰ বিভৱ হ্ৰাস বিয়োগ কৰিলে পোৱা যায়, V = E - Ir। বৈদ্যুতিক প্ৰবাহ আৰু বৰ্তনী তত্ত্বত এইটো সংজ্ঞাসূত সম্পৰ্কৰ পৰা পোৱা যায়, আৰু শুদ্ধ উত্তৰটো V = E - Ir (emf - আভ্যন্তৰীণ হ্ৰাস)।"
+        "en": "When the cell is discharging, terminal voltage equals emf minus the voltage drop across the internal resistance, V = E - Ir.",
+        "as": "কোষ নিৰ্গমন কৰি থাকোঁতে টাৰ্মিনেল ভল্টেজ emf ৰ পৰা আভ্যন্তৰীণ ৰোধৰ বিভৱ হ্ৰাস বিয়োগ কৰিলে পোৱা যায়, V = E - Ir।"
       }
     },
     {
@@ -3881,8 +3881,8 @@
     },
     {
       "category": "Electric Current and Circuits",
-      "question_en": "How does the resistivity of a conductor change with temperature?",
-      "question_as": "উষ্ণতা বৃদ্ধিৰ লগত পৰিবাহীৰ ৰোধকত্ব কেনেকৈ সলনি হয়?",
+      "question_en": "How does the resistivity of a metallic conductor change with temperature?",
+      "question_as": "ধাতৱ পৰিবাহী এটাৰ ৰোধকত্ব উষ্ণতাৰ লগত কেনেকৈ সলনি হয়?",
       "answer_en": "It increases",
       "answer_as": "ই বৃদ্ধি পায়",
       "options": [
@@ -3905,8 +3905,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "For a conductor, increasing temperature increases atomic vibrations, so resistivity increases.",
-        "as": "পৰিবাহীৰ ক্ষেত্ৰত উষ্ণতা বৃদ্ধি হ'লে পৰমাণুৰ কম্পন বৃদ্ধি পায়, সেয়ে ৰোধকত্ব বৃদ্ধি পায়।"
+        "en": "For a metallic conductor, increasing temperature increases atomic vibrations, so resistivity increases.",
+        "as": "ধাতৱ পৰিবাহীৰ ক্ষেত্ৰত উষ্ণতা বৃদ্ধি হ'লে পৰমাণুৰ কম্পন বৃদ্ধি পায়, সেয়ে ৰোধকত্ব বৃদ্ধি পায়।"
       }
     },
     {
@@ -5173,8 +5173,8 @@
       "category": "Electromagnetic Induction",
       "question_en": "What does Faraday's second law state?",
       "question_as": "ফেৰাডেৰ দ্বিতীয় সূত্ৰই কি কয়?",
-      "answer_en": "The induced emf is equal to the rate of change of magnetic flux",
-      "answer_as": "আনিত emf চুম্বকীয় ফ্লাক্সৰ পৰিৱৰ্তনৰ হাৰৰ সমান",
+      "answer_en": "The induced emf equals the number of turns times the rate of change of magnetic flux",
+      "answer_as": "আনিত emf পাক সংখ্যা আৰু চুম্বকীয় ফ্লাক্সৰ পৰিৱৰ্তনৰ হাৰৰ পূৰণফলৰ সমান",
       "options": [
         {
           "en": "The induced emf equals the product of flux and time",
@@ -5189,14 +5189,14 @@
           "as": "বন্ধ লুপত আনিত emf সদায় শূন্য"
         },
         {
-          "en": "The induced emf is equal to the rate of change of magnetic flux",
-          "as": "আনিত emf চুম্বকীয় ফ্লাক্সৰ পৰিৱৰ্তনৰ হাৰৰ সমান"
+          "en": "The induced emf equals the number of turns times the rate of change of magnetic flux",
+          "as": "আনিত emf পাক সংখ্যা আৰু চুম্বকীয় ফ্লাক্সৰ পৰিৱৰ্তনৰ হাৰৰ পূৰণফলৰ সমান"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "Faraday's second law states that the induced emf equals the rate of change of magnetic flux. In electromagnetic induction, this follows from the defining relation, and the keyed answer is The induced emf is equal to the rate of change of magnetic flux.",
-        "as": "ফেৰাডেৰ দ্বিতীয় সূত্ৰ অনুসৰি আনিত emf চুম্বকীয় ফ্লাক্সৰ পৰিৱৰ্তনৰ হাৰৰ সমান। তড়িৎ-চুম্বকীয় আনয়নত এইটো সংজ্ঞাসূত সম্পৰ্কৰ পৰা পোৱা যায়, আৰু শুদ্ধ উত্তৰটো আনিত emf চুম্বকীয় ফ্লাক্সৰ পৰিৱৰ্তনৰ হাৰৰ সমান।"
+        "en": "Faraday's second law states that the induced emf in a coil of N turns equals N times the rate of change of magnetic flux, E = -N dPhi/dt.",
+        "as": "ফেৰাডেৰ দ্বিতীয় সূত্ৰ অনুসৰি N পাকৰ কুণ্ডলীত আনিত emf ফ্লাক্সৰ পৰিৱৰ্তনৰ হাৰৰ N গুণ, E = -N dΦ/dt।"
       }
     },
     {
@@ -6281,8 +6281,8 @@
     },
     {
       "category": "AC Circuits and Electromagnetic Waves",
-      "question_en": "What is the RMS value of an alternating quantity?",
-      "question_as": "প্ৰত্যাৱৰ্তী ৰাশিৰ RMS মান কি?",
+      "question_en": "For a sinusoidal alternating quantity, what is the RMS value?",
+      "question_as": "চাইনাছীয় প্ৰত্যাৱৰ্তী ৰাশি এটাৰ বাবে RMS মান কি?",
       "answer_en": "The root mean square value, equal to peak value divided by sqrt(2)",
       "answer_as": "বৰ্গমূল-গড়-বৰ্গ মান, শিখৰ মানক √2 ৰে হৰণ কৰিলে পোৱা যায়",
       "options": [
@@ -6305,8 +6305,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The RMS value is the root mean square value, obtained by dividing the peak value by the square root of two.",
-        "as": "RMS মান হৈছে বৰ্গমূল-গড়-বৰ্গ মান, শিখৰ মানক দুইৰ বৰ্গমূলৰে হৰণ কৰি পোৱা যায়।"
+        "en": "For a sine wave, the RMS value is the root mean square value, obtained by dividing the peak value by the square root of two.",
+        "as": "চাইনাছ তৰংগৰ বাবে RMS মান হৈছে বৰ্গমূল-গড়-বৰ্গ মান, শিখৰ মানক দুইৰ বৰ্গমূলৰে হৰণ কৰি পোৱা যায়।"
       }
     },
     {
@@ -6641,8 +6641,8 @@
     },
     {
       "category": "AC Circuits and Electromagnetic Waves",
-      "question_en": "What is the formula for power factor?",
-      "question_as": "শক্তি গুণক (power factor) ৰ সূত্ৰ কি?",
+      "question_en": "In a series RLC circuit, what is the formula for power factor?",
+      "question_as": "শ্ৰেণী RLC বৰ্তনীত শক্তি গুণকৰ সূত্ৰ কি?",
       "answer_en": "cos phi = R/Z",
       "answer_as": "cos φ = R/Z",
       "options": [
@@ -6665,8 +6665,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The power factor is the cosine of the phase angle, equal to resistance divided by impedance, cos phi = R/Z. In AC circuits and electromagnetic waves, this follows from the defining relation, and the keyed answer is cos phi = R/Z.",
-        "as": "শক্তি গুণক হৈছে দশা কোণৰ কোচাইন, ৰোধক প্ৰতিবন্ধৰে হৰণ কৰি পোৱা, cos φ = R/Z। এচি বৰ্তনী আৰু তড়িৎ-চুম্বকীয় তৰংগত এইটো সংজ্ঞাসূত সম্পৰ্কৰ পৰা পোৱা যায়, আৰু শুদ্ধ উত্তৰটো cos φ = R/Z।"
+        "en": "In a series RLC circuit the power factor is the cosine of the phase angle, equal to resistance divided by impedance, cos phi = R/Z.",
+        "as": "শ্ৰেণী RLC বৰ্তনীত শক্তি গুণক হৈছে দশা কোণৰ কোচাইন, ৰোধক প্ৰতিবন্ধৰে হৰণ কৰি পোৱা, cos φ = R/Z, য'ত Z = √(R² + (XL - XC)²)।"
       }
     },
     {

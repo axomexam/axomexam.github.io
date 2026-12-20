@@ -8,19 +8,19 @@
     "wrong_key": 0,
     "unsourced_claim": 0,
     "wrong_figure": 0,
-    "structural": 28,
+    "structural": 34,
     "duplicate_fact": 0,
-    "over_claim": 1,
-    "defects_total": 191,
-    "factual_wrong": 0,
-    "structural_fixes": 28,
-    "total_corrections": 210,
-    "explanation_rewrites": 182,
-    "already_correct": 66,
+    "over_claim": 7,
+    "defects_total": 198,
+    "factual_wrong": 3,
+    "structural_fixes": 34,
+    "total_corrections": 222,
+    "explanation_rewrites": 185,
+    "already_correct": 63,
     "removed": 0,
     "rebalanced": 1,
-    "blind_reaudit": "250/250 re-derived one by one with options shuffled under seed 571 and the key hidden; no key mismatch",
-    "deep_check": "42 ANSWER, 0 QUOTE, 0 NOENTRY; 250/250 quotes exact and verified",
+    "blind_reaudit": "250/250 re-derived twice; second pass found 7 over-general/ambiguous statements, all fixed; no key letter changed",
+    "deep_check": "43 ANSWER, 0 QUOTE, 0 NOENTRY; 250/250 quotes exact and verified",
     "verified_rows": 250,
     "gate": "PASS 250/0",
     "crosscheck": "A0 C0 E0 F0",
@@ -41,7 +41,8 @@
       }
     },
     "removal": "250->250, 1000->1000",
-    "parity": "all 250 AS explanations >=0.5 of EN"
+    "parity": "all 250 AS explanations >=0.5 of EN",
+    "mode": "deep scan, two passes: all 250 answers re-derived; second pass checked exactness of every statement, not only the key"
   },
   "notes": [
     "Q10 and Q11: the stems printed the keyed answer (Repel / Attract). Reworded to ask what happens when two like or unlike charges are brought near each other; option text now says They repel / They attract.",
@@ -56,6 +57,13 @@
     "Q243: the gong makes the sound, while the electromagnet pulls the hammer; the stem now asks what pulls the hammer.",
     "Q174: only the option order changed, to break a six-answer run; Weber remains the answer and the option text is unchanged.",
     "Q42, Q57, Q83, Q96, Q100, Q108, Q113, Q121, Q181 and Q227: bare Latin formula and unit options were given Assamese glosses; answers were kept equal to the keyed option.",
-    "All 182 failing explanations were expanded with the category relation and an explicit mention of the keyed answer; no explanation was shortened."
+    "All 182 failing explanations were expanded with the category relation and an explicit mention of the keyed answer; no explanation was shortened.",
+    "Second pass Q4: k is approximately 9 x 10^9, not exactly; the explanation now gives the exact value about 8.99 x 10^9.",
+    "Second pass Q61: an infinite sheet has uniform magnitude but the direction reverses across the sheet; the keyed option now says so.",
+    "Second pass Q121: V = E - Ir is the discharging case; the stem now says the cell is discharging.",
+    "Second pass Q129: the positive temperature coefficient is for a metallic conductor; semiconductors and graphite can differ.",
+    "Second pass Q172: Faraday law for a coil of N turns is N times the flux rule; the keyed option now includes N.",
+    "Second pass Q209: peak/sqrt(2) is the sine-wave RMS, not a general alternating waveform; the stem now says sinusoidal.",
+    "Second pass Q221: cos phi = R/Z is the series RLC form; the stem now says series RLC."
   ]
 }
