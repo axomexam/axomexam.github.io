@@ -72,6 +72,18 @@ function sumQuestionDir(dir) {
 function homepageTotals() {
   const counts = readJSON(path.join(ROOT, "data", "counts.json")) || {};
 
+  /* The manifest's raw entry count is authoritative: it includes every
+     question-answer entry under data/, including mock-set questions that
+     reuse a core bank question. Fall back to the old deduplicated sum only
+     when an older manifest has no questionsTotal. */
+  if (typeof counts.questionsTotal === "number") {
+    const topics = typeof counts.topicsTotal === "number"
+      ? counts.topicsTotal
+      : Object.keys(counts.topicCounts || {}).length;
+    const pdfs = typeof counts.pdfsTotal === "number" ? counts.pdfsTotal : PDF_NOTE_COUNT;
+    return { questions: counts.questionsTotal, topics, pdfs };
+  }
+
   let questions = 0;
   const topicCounts = counts.topicCounts || {};
   for (const k of Object.keys(topicCounts)) questions += Number(topicCounts[k]) || 0;
@@ -107,7 +119,8 @@ function homepageTotals() {
       ? counts.topicsTotal
       : Object.keys(topicCounts).length + trendingFiles.length;
 
-  return { questions, topics, pdfs: PDF_NOTE_COUNT };
+  const pdfs = typeof counts.pdfsTotal === "number" ? counts.pdfsTotal : PDF_NOTE_COUNT;
+  return { questions, topics, pdfs };
 }
 
 function fmt(n) {

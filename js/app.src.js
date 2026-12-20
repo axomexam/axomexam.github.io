@@ -32,6 +32,8 @@
     examTotalLoaded: false,
     examTotalPromise: null,
     counts: null,
+    questionsTotal: 0,
+    pdfsTotal: 0,
     topicsTotal: 0,
     mockTotal: 0,
     caCounts: null,
@@ -1149,6 +1151,16 @@
       state.mockTotal = counts.mockTotal;
     }
 
+    /* Raw entry count across every question file, including mock-set
+       questions that reuse a core-bank question. This is the number the
+       homepage hero must show so it matches the shipped question bank. */
+    if (typeof counts.questionsTotal === "number") {
+      state.questionsTotal = counts.questionsTotal;
+    }
+    if (typeof counts.pdfsTotal === "number") {
+      state.pdfsTotal = counts.pdfsTotal;
+    }
+
     /* Topic total across every library (practice + exam books + current
        affairs + trending). The practice-library index alone never moved when
        a whole exam book or CA category was added, so the hero counter stuck. */
@@ -1988,13 +2000,16 @@
     /* Page body follows the URL language so /as/ stays Assamese for
        hreflang; the header chrome still follows the interface toggle. */
     const contentAs = state.lang === "as";
-    const totalQuestions = state.topicIndex.reduce((a, r) => a + (r.nQuestions || 0), 0) + (state.examQuestionTotal || 0) + (state.caQuestionTotal || 0) + (state.mockTotal || 0);
+    const totalQuestions = state.questionsTotal || (
+      state.topicIndex.reduce((a, r) => a + (r.nQuestions || 0), 0)
+      + (state.examQuestionTotal || 0) + (state.caQuestionTotal || 0) + (state.mockTotal || 0)
+    );
     /* Topic total comes from counts.json (practice + exam books + current
        affairs + trending); the practice index alone misses the exam books. */
     const totalTopics = state.topicsTotal || state.topicIndex.length;
     /* Only real downloadable PDF files count here; every other study
        resource on the site is an HTML page, not a PDF. */
-    const totalPdfs = PDF_NOTE_COUNT;
+    const totalPdfs = state.pdfsTotal || PDF_NOTE_COUNT;
     const trending = trendingTopics(state.topicIndex).slice(0, typeof CONFIG !== "undefined" ? CONFIG.TRENDING_COUNT : 6);
 
     const seoCopy = contentAs
@@ -5859,13 +5874,15 @@
   function updateHeroTotals() {
     const totalEl = $("#stat-total-questions");
     if (totalEl) {
-      const total = state.topicIndex.reduce((a, r) => a + (r.nQuestions || 0), 0)
-        + (state.examQuestionTotal || 0) + (state.caQuestionTotal || 0) + (state.mockTotal || 0);
+      const total = state.questionsTotal || (
+        state.topicIndex.reduce((a, r) => a + (r.nQuestions || 0), 0)
+        + (state.examQuestionTotal || 0) + (state.caQuestionTotal || 0) + (state.mockTotal || 0)
+      );
       totalEl.textContent = `${total.toLocaleString()}+`;
     }
     const pdfEl = $("#stat-total-pdfs");
     if (pdfEl) {
-      pdfEl.textContent = `${PDF_NOTE_COUNT}+`;
+      pdfEl.textContent = `${state.pdfsTotal || PDF_NOTE_COUNT}+`;
     }
     const topicsEl = $("#stat-total-topics");
     if (topicsEl) {
@@ -5895,8 +5912,10 @@
     let q = heroQ && heroQ.textContent.trim();
     let tp = heroT && heroT.textContent.trim();
     if (!q) {
-      const total = state.topicIndex.reduce((a, r) => a + (r.nQuestions || 0), 0)
-        + (state.examQuestionTotal || 0) + (state.caQuestionTotal || 0) + (state.mockTotal || 0);
+      const total = state.questionsTotal || (
+        state.topicIndex.reduce((a, r) => a + (r.nQuestions || 0), 0)
+        + (state.examQuestionTotal || 0) + (state.caQuestionTotal || 0) + (state.mockTotal || 0)
+      );
       if (!total) return;
       q = `${total.toLocaleString()}+`;
     }

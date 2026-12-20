@@ -11,6 +11,8 @@
        "examSectionCounts":{ "<exam>/<section>[/<subpath>]": n, ... },
        "examsTotal": N,
        "mockTotal": N,
+       "questionsTotal": N,
+       "pdfsTotal": N,
        "topicsTotal": N
      }
 
@@ -53,6 +55,69 @@ function countQuestions(data) {
 
 function countQuestionsFile(file) {
   return countQuestions(readJSON(file));
+}
+
+/* A question bank is a list of objects carrying a stem plus options/key.
+   Metadata lists (index.json, category manifests) do not match. */
+function questionBankLength(data) {
+  if (Array.isArray(data)) {
+    const first = data[0];
+    if (!first || typeof first !== "object" || Array.isArray(first)) return 0;
+    const hasStem = "q" in first || "question" in first ||
+      "question_en" in first || "question_as" in first;
+    const hasAnswer = "options" in first || "options_en" in first ||
+      "correct" in first || "a" in first ||
+      "answer_en" in first || "answer_as" in first;
+    return hasStem && hasAnswer ? data.length : 0;
+  }
+  if (data && Array.isArray(data.questions)) return data.questions.length;
+  return 0;
+}
+
+/* Raw entry count for the hero: every question-answer entry under data/,
+   including questions that mock sets reuse from the core banks. The
+   deduplicated mockTotal stays in the manifest for other consumers. */
+/* Distinct PDF documents under data/. The same note can be served from
+   both data/pdfs and data/download, so count each filename once. */
+function countUniquePdfs() {
+  const names = new Set();
+  const walk = (dir) => {
+    let entries = [];
+    try {
+      entries = fs.readdirSync(dir, { withFileTypes: true });
+    } catch (e) {
+      return;
+    }
+    for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (/\.pdf$/i.test(entry.name)) names.add(entry.name.toLowerCase());
+    }
+  };
+  walk(SAMPLE);
+  return names.size;
+}
+
+function countAllQuestionEntries() {
+  let total = 0;
+  const walk = (dir) => {
+    let entries = [];
+    try {
+      entries = fs.readdirSync(dir, { withFileTypes: true });
+    } catch (e) {
+      return;
+    }
+    for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        walk(full);
+      } else if (/\.json$/i.test(entry.name) && !/^index\.json$/i.test(entry.name)) {
+        total += questionBankLength(readJSON(full));
+      }
+    }
+  };
+  walk(SAMPLE);
+  return total;
 }
 
 /* ------------------------------------------------------------------
@@ -233,6 +298,8 @@ const topicsTotal = practiceTopicCount + examTopicCount + caTopicCount + trendin
    homepage total from double-counting ~2/3 of every mock set.
    ------------------------------------------------------------------ */
 const mockTotal = mockQuestionsNotInCore(ROOT);
+const questionsTotal = countAllQuestionEntries();
+const pdfsTotal = countUniquePdfs();
 
 /* ------------------------------------------------------------------ */
 const output = {
@@ -241,6 +308,8 @@ const output = {
   examSectionCounts,
   examsTotal,
   mockTotal,
+  questionsTotal,
+  pdfsTotal,
   topicsTotal,
 };
 
@@ -252,5 +321,6 @@ console.log(
   `examsTotal=${examsTotal}, topicsTotal=${topicsTotal}` +
   ` (practice ${practiceTopicCount} + exam ${examTopicCount} + ` +
   `current-affairs ${caTopicCount} + trending ${trendingTopicCount}), ` +
-  `mockTotal=${mockTotal} new mock-test questions`
+  `mockTotal=${mockTotal} new mock-test questions, ` +
+  `questionsTotal=${questionsTotal} entries, pdfsTotal=${pdfsTotal} PDFs`
 );

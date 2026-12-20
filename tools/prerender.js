@@ -923,6 +923,10 @@ function examQuestionTotal() {
    the hydrated page from disagreeing. */
 function homepageQuestionTotal() {
   const counts = readJSON(path.join(ROOT, "data", "counts.json")) || {};
+
+  /* Raw entry count across every question file under data/. */
+  if (typeof counts.questionsTotal === "number") return counts.questionsTotal;
+
   let total = 0;
 
   const tc = counts.topicCounts;
@@ -969,6 +973,10 @@ function buildHome() {
     typeof countsForTopics.topicsTotal === "number"
       ? countsForTopics.topicsTotal
       : topicIndex.length;
+  const totalPdfs =
+    typeof countsForTopics.pdfsTotal === "number"
+      ? countsForTopics.pdfsTotal
+      : PDF_NOTE_COUNT;
   const trending = [...topicIndex]
     .filter((r) => r.path.startsWith("trending/") || r.popularity >= 7)
     .sort((a, b) => b.popularity - a.popularity)
@@ -1004,7 +1012,7 @@ function buildHome() {
           <div class="hero-stats">
             <div class="stat"><b>${totalQuestions.toLocaleString()}+</b><span>Questions</span></div>
             <div class="stat"><b>${totalTopics.toLocaleString()}+</b><span>Topics</span></div>
-            <div class="stat"><b>${PDF_NOTE_COUNT}+</b><span>PDFs</span></div>
+            <div class="stat"><b>${totalPdfs.toLocaleString()}+</b><span>PDFs</span></div>
           </div>
         </div>
       </section>
