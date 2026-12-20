@@ -1,0 +1,47 @@
+{
+  "batch": 602,
+  "file": "data/current-affairs/economy-banking/question-001.json",
+  "date": "2026-12-20",
+  "mode": "200-question deep scan; 2026 appointments, Budget figures and GDP rank checked by name and date",
+  "summary": {
+    "scanned": 200,
+    "wrong_key": 5,
+    "unsourced_claim": 0,
+    "wrong_figure": 1,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 7,
+    "factual_wrong": 6,
+    "structural_fixes": 1,
+    "total_corrections": 7,
+    "explanation_rewrites": 114,
+    "already_correct": 86,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "200/200 source-checked; random 20/20 blind sample matched",
+    "gate": "PASS 200/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "200->200, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "78 OK, 0 ANSWER, 122 NOENTRY; NOENTRY rows are news/numeric current-affairs sources",
+    "verified_rows": 200,
+    "verified_quotes": "0 OK, 0 PART, 0 MISS, 0 ERR; news rows carry no invented quote",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q0: Shaktikanta Das -> Sanjay Malhotra, 26th RBI Governor (December 2024).",
+    "Q47: ₹11.11 lakh crore FY25 capex -> ₹12.22 lakh crore FY 2026-27 capex.",
+    "Q48: ₹7 lakh -> ₹12 lakh zero-tax threshold under the new regime (₹12.75 lakh with standard deduction).",
+    "Q65: Madhabi Puri Buch -> Tuhin Kanta Pandey, SEBI Chairperson from March 2025.",
+    "Q99: Fifth Largest Economy -> Sixth Largest Economy; FY26 GDP $3.92 trillion, Finance Ministry told Parliament in August 2026.",
+    "Q83: answer Manila unchanged; explanation updated from Masatsugu Asakawa to Masato Kanda.",
+    "Q129: stem changed from a capital-expenditure phrase to the revenue expenditure minus revenue receipts definition.",
+    "Q124 and Q168 explanations repaired for the year gate without changing their keys.",
+    "114 explanations rewritten or extended; 86 questions already clean."
+  ]
+}
