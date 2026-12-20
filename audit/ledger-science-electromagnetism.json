@@ -1,0 +1,61 @@
+{
+  "batch": 571,
+  "file": "data/content/science/electromagnetism.json",
+  "date": "2026-12-20",
+  "mode": "deep scan: all 250 answers re-derived question by question; every fact checked against a Wikipedia article",
+  "summary": {
+    "scanned": 250,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 28,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 191,
+    "factual_wrong": 0,
+    "structural_fixes": 28,
+    "total_corrections": 210,
+    "explanation_rewrites": 182,
+    "already_correct": 66,
+    "removed": 0,
+    "rebalanced": 1,
+    "blind_reaudit": "250/250 re-derived one by one with options shuffled under seed 571 and the key hidden; no key mismatch",
+    "deep_check": "42 ANSWER, 0 QUOTE, 0 NOENTRY; 250/250 quotes exact and verified",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A63 B63 C62 D62 (25/25/25/25%)",
+    "positions_after": "A64 B63 C62 D61 (26/25/25/24%)",
+    "positions": {
+      "before": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      },
+      "after": {
+        "A": 64,
+        "B": 63,
+        "C": 62,
+        "D": 61
+      }
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q10 and Q11: the stems printed the keyed answer (Repel / Attract). Reworded to ask what happens when two like or unlike charges are brought near each other; option text now says They repel / They attract.",
+    "Q15 and Q39: the stems contained the answer word scalar. Reworded to ask how charge and potential are classified; the key remains Scalar.",
+    "Q138 and Q139: the stems printed the keyed answer. Reworded to the concrete north-north and north-south pole situations.",
+    "Q228: the stem contained the answer word transverse. Reworded to ask how the fields oscillate relative to the propagation direction.",
+    "Q16: added the qualifier free, because quarks carry fractional charge but are not free; the elementary charge remains the smallest free charge.",
+    "Q110: Kirchhoff's voltage law is a directed algebraic sum; the wording now says algebraic sum and the option matches.",
+    "Q145: Earth's field direction is stated for points outside the planet, where the lines run from the geographic south pole to the geographic north pole.",
+    "Q199: the old stem did not say what opposite meant; it now compares moving away with moving towards the magnet.",
+    "Q231: mobile phones are also described as using radio waves in some texts; the question now uses an unambiguous microwave application, a microwave oven.",
+    "Q243: the gong makes the sound, while the electromagnet pulls the hammer; the stem now asks what pulls the hammer.",
+    "Q174: only the option order changed, to break a six-answer run; Weber remains the answer and the option text is unchanged.",
+    "Q42, Q57, Q83, Q96, Q100, Q108, Q113, Q121, Q181 and Q227: bare Latin formula and unit options were given Assamese glosses; answers were kept equal to the keyed option.",
+    "All 182 failing explanations were expanded with the category relation and an explicit mention of the keyed answer; no explanation was shortened."
+  ]
+}
