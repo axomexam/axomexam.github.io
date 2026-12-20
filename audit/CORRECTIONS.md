@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 597 | 360 | 27658 | 1032 | 6965 | 22188 | 1045 |
+| 598 | 360 | 27818 | 1036 | 6968 | 22286 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -608,6 +608,7 @@ every change, question by question with the old text and the new text, is in
 | 596 | `question-001.json` | 160 | 8 | 3 | 125 | 0 |
 | 597 | `question-002.json` | 1 | 0 | 0 | 1 | 0 |
 | 598 | `question-003.json` | 2 | 0 | 0 | 1 | 0 |
+| 599 | `question-001.json` | 160 | 4 | 3 | 98 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1909,5 +1910,9 @@ _no note recorded_
 
 **Batch 596 — `question-001.json`**
 
-8 wrong keys, 3 structural fixes and 17 title/name corrections. Google Books exact-title records exposed invented titles and authors who wrote a different book; 125 explanations were rewritten. List schema, positions N/A.
+_no note recorded_
+
+**Batch 599 — `question-001.json`**
+
+_no note recorded_
 

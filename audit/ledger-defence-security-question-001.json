@@ -1,0 +1,46 @@
+{
+  "batch": 599,
+  "file": "data/current-affairs/defence-security/question-001.json",
+  "date": "2026-12-20",
+  "mode": "strict deep scan of 160 list-schema defence questions; exercises, platforms, appointments, operations and awards checked against Wikipedia and news reports",
+  "summary": {
+    "scanned": 160,
+    "wrong_key": 4,
+    "unsourced_claim": 0,
+    "wrong_figure": 1,
+    "structural": 3,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 7,
+    "factual_wrong": 4,
+    "structural_fixes": 3,
+    "total_corrections": 98,
+    "explanation_rewrites": 98,
+    "already_correct": 62,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "160/160; found 4 wrong keys (Q0, Q2, Q132, Q140) and 3 structural defects (Q23 spelling, Q47 double answer, Q79 not-yet-built wording)",
+    "gate": "PASS 160/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "160->160, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "54 OK, 0 ANSWER, 106 NOENTRY; the NOENTRY rows are news-sourced because Wikipedia has no page for those exercises, appointments or 2026 events",
+    "verified_rows": 160,
+    "verified_quotes": "54 OK, 0 PART, 0 MISS, 0 ERR; 106 news rows carry no Wikipedia quote",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q0: latest Yudh Abhyas (2026) was held at Auli and Mahajan, not only Mahajan; PIB, 15 September 2026.",
+    "Q2: KAZIND 2026 was held at Oskemen, Kazakhstan, not Auli; PIB and ANI, October 2026.",
+    "Q23: official spelling is Sada Tanseeq, not Sada Tanseq; PIB, 29 January 2024.",
+    "Q47: the IAF-developed SAMAR uses refurbished Russian missiles, so the old 'indigenous' stem and the combined 'Akash Prime / SAMAR' answer were both wrong; question and answer narrowed to SAMAR.",
+    "Q79: Shinku La is under construction, not built; stem now says under construction.",
+    "Q132: Sea Vigil is the biennial pan-India coastal defence exercise; Sagar Kavach is annual, so the combined answer was wrong.",
+    "Q140: defence exports reached a record Rs 38,424 crore in 2025-26, not Rs 21,083 crore in 2023-24; The Hindu, 2026.",
+    "Q144: Jagannath Nayak is DRDO chairman, but the Defence Secretary, not Nayak, holds additional charge of DDR&D; Indian Express, 2026."
+  ]
+}
