@@ -1,0 +1,45 @@
+{
+  "batch": 593,
+  "file": "data/current-affairs/awards-honours/question-001.json",
+  "date": "2026-12-20",
+  "mode": "strict schema-specific; list schema, no options; annual awards date-qualified",
+  "summary": {
+    "scanned": 180,
+    "wrong_key": 3,
+    "unsourced_claim": 1,
+    "wrong_figure": 1,
+    "structural": 35,
+    "duplicate_fact": 0,
+    "over_claim": 14,
+    "defects_total": 70,
+    "factual_wrong": 20,
+    "structural_fixes": 35,
+    "total_corrections": 149,
+    "explanation_rewrites": 149,
+    "already_correct": 31,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "21/21; random.seed(593) sample of 21 questions, answer hidden, re-derived from the cited Wikipedia/official source; all 21 matched the key.",
+    "gate": "PASS 180/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "180->180, 0 questions/options removed",
+    "parity": "all 180 AS explanations >=0.5 of EN; 180 AS >=70 chars; 180 EN >=90 chars",
+    "deep_check": "156 OK, 0 ANSWER, 24 NOENTRY; the 24 are local awards with no English Wikipedia page, each with an official/news source",
+    "verified_rows": 180,
+    "verified_quotes": "155 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "25 non-Wikipedia rows recorded with verdict confirmed and an official/news source; no open claim in this file"
+  },
+  "notes": [
+    "Q5: the old answer Ramsing Borole was unsourced; the 2023 Assam Padma Shri mask-maker is Hem Chandra Goswami. Wikipedia: \"Hem Chandra Goswami (born March 1, 1958) is an Indian mask-making artist from Assam's Majuli district.\"",
+    "Q168: the old answer Josefa Belmont was wrong; the 2023 Champions of the Earth laureates are Joy Belmonte and the Ellen MacArthur Foundation. Wikipedia: \"2023 * Joy Belmonte, (The Philippines) - Policy Leadership * Ellen MacArthur Foundation (United Kingdom) - Inspiration and Action\".",
+    "Q39: Raghuveer Chaudhari received the Padma Shri in 2024, not the Padma Bhushan. Wikipedia infobox: \"Padma Shri (2024)\".",
+    "Name/spelling fixes: Q6 Hemoprova Chutia; Q9 Jaal Kota Jui; Q10 Rani Baro; Q11 Biponna Bismoi Khel; Q12 Virgin Jekova Machahary; Q14 Nandeswar Daimari; Q44 Manasi Parekh; Q49 Pavan Malhotra; Q61 Rambhadracharya; Q95 Robert Watson; Q110 Order of Mubarak the Great; Q115 Ravi Kannan R; Q146 Nau Sena Medal; Q155 International Committee of the Red Cross; Q176 C.K. Nayudu Lifetime Achievement Award.",
+    "Date qualifiers added to Q0-Q4, Q13, Q63, Q70, Q76-Q79, Q123 and Q172 because these are annual awards and the stems could be read as current-year claims.",
+    "The 24 NOENTRY rows are local Assam awards or local honourees with no English Wikipedia page. They carry official/news sources in the verified file; deep_check only reads Wikipedia URLs.",
+    "The file is a list schema: answer_positions is not applicable and no rebalancing was possible."
+  ]
+}

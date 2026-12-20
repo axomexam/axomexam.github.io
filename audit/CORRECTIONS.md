@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 591 | 360 | 27312 | 1004 | 6927 | 21909 | 1045 |
+| 592 | 360 | 27492 | 1024 | 6962 | 22058 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -602,6 +602,7 @@ every change, question by question with the old text and the new text, is in
 | 590 | `assam-history-geography-culture.json` | 1 | 0 | 0 | 1 | 0 |
 | 591 | `general-knowledge-current-affairs.json` | 1 | 0 | 0 | 0 | 0 |
 | 592 | `question-001.json` | 23 | 0 | 3 | 23 | 0 |
+| 593 | `question-001.json` | 180 | 20 | 35 | 149 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1894,6 +1895,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 586 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 593 — `question-001.json`**
 
 _no note recorded_
 
