@@ -1,0 +1,39 @@
+{
+  "batch": 588,
+  "file": "data/current-affairs/appointments-resignations/question-003.json",
+  "date": "2026-12-19",
+  "mode": "strict schema-specific; deep search",
+  "summary": {
+    "scanned": 2,
+    "pass_a_defects": 0,
+    "pass_b_defects": 1,
+    "defects_total": 1,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 0,
+    "duplicate_fact": 0,
+    "structural": 1,
+    "structural_fixes": 1,
+    "factual_wrong": 0,
+    "total_corrections": 1,
+    "explanation_rewrites": 0,
+    "already_correct": 2,
+    "removed": 0,
+    "rebalanced": 0,
+    "pass_b_checks": "UPPSC chairperson and charge date; Foreign Secretary appointment, successor and tenure; news + Wikipedia cross-check",
+    "blind_reaudit": "2/2. Q1 Alok Singh: 1995-batch IPS, appointed UPPSC chairman on 26/27 November 2026, took charge in early December 2026; Indian Express 3 December 2026 reports the charge amid PCS prelims protests. Q2 Pavan Kapoor: 36th Foreign Secretary, tenure from 30 December 2026, succeeding Vikram Misri; Times of India 9 December 2026 and Wikipedia agree. No factual change.",
+    "deep_check": "not applicable: list schema, no options/answer key",
+    "verified_rows": 2,
+    "gate": "PASS 2/0",
+    "crosscheck": "not applicable: no options",
+    "positions": "not applicable: no options",
+    "removal": "not applicable: list schema; 2->2",
+    "parity": "both AS explanations >=0.5x EN"
+  },
+  "notes": [
+    "Only defect was FORMAT.serialization_differs; list serialised at indent 4.",
+    "UPPSC: appointment announced 26 November 2026, charge reported 3 December 2026.",
+    "Foreign Secretary: Pavan Kapoor named in December 2026, takes over on 30 December 2026."
+  ]
+}
