@@ -1,0 +1,61 @@
+{
+  "batch": 585,
+  "file": "data/content/science/zoology.json",
+  "date": "2026-12-19",
+  "mode": "strict double deep scan, key-hidden solve + definition pass",
+  "summary": {
+    "scanned": 300,
+    "pass_a_defects": 300,
+    "pass_b_defects": 12,
+    "defects_total": 243,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 3,
+    "duplicate_fact": 0,
+    "structural": 240,
+    "structural_fixes": 240,
+    "factual_wrong": 0,
+    "total_corrections": 243,
+    "explanation_rewrites": 300,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 219,
+    "pass_b_checks": "second-correct options; overlapping disease/pest names; source wording; qualifiers; stem-key match; EN-AS parity; positions",
+    "blind_reaudit": "300/300 solved with the key hidden, then a second definition pass. Fixed Q162 (FMD and rinderpest both viral), Q164/Q165 (pebrine/nosemosis/varroa overlap), Q167 (pink bollworm/whitefly), Q174 (weevil/moth), Q204 (squid/cuttlefish), Q211 (land vs aquatic snail), Q262 (Assam migration claim), Q288 (muga/eri/pat all Assam). No hard wrong key.",
+    "deep_check": "300 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 300,
+    "gate": "PASS 300/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A56 B98 C88 D58 (19/33/29/19%), longest run 4",
+    "positions_after": "A75 B75 C75 D75 (25/25/25/25%), longest run 1",
+    "positions": {
+      "before": {
+        "A": 56,
+        "B": 98,
+        "C": 88,
+        "D": 58
+      },
+      "after": {
+        "A": 75,
+        "B": 75,
+        "C": 75,
+        "D": 75
+      }
+    },
+    "removal": "300->300, 1200->1200",
+    "parity": "all 300 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q162: FMD and rinderpest are both viral; option A became bacterial brucellosis.",
+    "Q164: nosemosis overlaps pebrine in silkworms; option B became varroa infestation.",
+    "Q165: varroa is a mite, so the stem now asks for a protozoan disease (nosemosis).",
+    "Q167: whitefly also damages cotton; stem now asks for the boll-boring caterpillar.",
+    "Q174: moths also damage stored grain; stem now asks for a beetle pest.",
+    "Q204: squid and cuttlefish both have internal shells; stem now asks for the cuttlebone.",
+    "Q211: aquatic snails use gills; stem now specifies a land snail.",
+    "Q262: the Assam claim was unsupported; stem now asks which Siberian migrant visits India.",
+    "Q288: muga, eri and pat are all Assam silks; stem now asks which is unique to Assam.",
+    "219 keys were moved to the ABCD cycle; 300 explanations were expanded; all answer fields were aligned to the keyed option."
+  ]
+}
