@@ -1,0 +1,44 @@
+{
+  "batch": 605,
+  "file": "data/current-affairs/environment-ecology/question-001.json",
+  "date": "2026-12-20",
+  "mode": "150-question deep scan; Ramsar counts, CCPI rank, species naming and all superlatives checked",
+  "summary": {
+    "scanned": 150,
+    "wrong_key": 4,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 6,
+    "factual_wrong": 4,
+    "structural_fixes": 1,
+    "total_corrections": 5,
+    "explanation_rewrites": 89,
+    "already_correct": 61,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "150/150 source-checked; random 20/20 blind sample matched",
+    "gate": "PASS 150/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "150->150, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "101 OK, 0 ANSWER, 49 NOENTRY; NOENTRY rows are 2026 news or page-less current facts",
+    "verified_rows": 150,
+    "verified_quotes": "3 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q25: India's Ramsar count was 85; it is 103 as of 16 October 2026, the highest in Asia and third in the world behind the UK and Mexico.",
+    "Q26: Tamil Nadu has 20 Ramsar Sites, not 16.",
+    "Q32: Renuka Wetland is not uniquely the smallest; it is tied with Vembannur Wetland Complex at 20 hectares, so the stem now says 'one of the two smallest'.",
+    "Q66: India ranked 28th in CCPI 2027 (November 2026), not seventh.",
+    "Q103: Acetabularia jalakanyakae is named after Jalakanyaka, a mermaid in Hindu mythology, not after Mother India.",
+    "89 explanations were rewritten or extended: 29 gate failures, 58 off-topic advisories, and the key-fix rows."
+  ]
+}
