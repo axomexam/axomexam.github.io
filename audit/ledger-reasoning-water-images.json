@@ -1,0 +1,52 @@
+{
+  "batch": 564,
+  "file": "data/content/reasoning/water-images.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: every source reflected across the horizontal water line (y -> 100-y) and compared shape-by-shape with all four options",
+  "summary": {
+    "scanned": 25,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 25,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "25/25: each reflected source matched exactly one option, the key",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); geometric 25/25",
+    "verified_rows": 25,
+    "gate": "PASS 25/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A3 B6 C9 D7 (12/24/36/28%)",
+    "positions_after": "A3 B6 C9 D7 (12/24/36/28%)",
+    "positions": {
+      "before": {
+        "A": 3,
+        "B": 6,
+        "C": 9,
+        "D": 7
+      },
+      "after": {
+        "A": 3,
+        "B": 6,
+        "C": 9,
+        "D": 7
+      }
+    },
+    "removal": "25->25, 100->100",
+    "parity": "all 25 AS explanations already >=0.5 of EN"
+  },
+  "notes": [
+    "0 wrong keys",
+    "all 25 options verified geometrically",
+    "each distractor is the original, the left-right mirror or the 180-degree rotation",
+    "no question or option removed"
+  ]
+}

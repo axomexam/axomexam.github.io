@@ -1,0 +1,57 @@
+{
+  "batch": 553,
+  "file": "data/content/reasoning/order-ranking.json",
+  "date": "2026-12-19",
+  "mode": "deep order/ranking scan, 20 questions; every row/rank/queue and comparison chain re-derived",
+  "summary": {
+    "scanned": 20,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 4,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 4,
+    "factual_wrong": 0,
+    "structural_fixes": 4,
+    "total_corrections": 20,
+    "explanation_rewrites": 20,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 4,
+    "blind_reaudit": "20/20 keyed options match the independent derivation",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); logic 20/20",
+    "verified_rows": 20,
+    "gate": "PASS 20/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A5 B7 C7 D1",
+    "positions_after": "A5 B5 C5 D5",
+    "positions": {
+      "before": {
+        "A": 5,
+        "B": 7,
+        "C": 7,
+        "D": 1
+      },
+      "after": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      }
+    },
+    "removal": "20->20, 80->80",
+    "parity": "20 EN + 20 AS explanation rewrites; 4 option-content swaps in both languages",
+    "format_fixed": "canonicalised to json.dumps(indent=2) with trailing newline (HEAD had inline objects)"
+  },
+  "checks": {
+    "row_rank_queue": "Q0-Q4, Q7, Q9, Q11, Q12, Q15, Q17, Q18: total = left + right - 1 and the reverse formula, with the double count corrected",
+    "comparison": "Q5, Q6, Q8, Q10, Q13, Q14, Q16, Q19: each chain is a total order, so the requested extreme is unique",
+    "positions": "D held only 1 of 20 answers; four content swaps rebalanced to A5 B5 C5 D5"
+  },
+  "notes": [
+    "0 wrong answers: all 20 keys re-derived correctly",
+    "the work was explanation quality (all 20), format and position balance",
+    "unverified_check adds 0 open claims"
+  ]
+}

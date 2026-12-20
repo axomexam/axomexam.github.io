@@ -1,0 +1,138 @@
+{
+  "file": "data/content/reasoning/logical-venn-diagrams.json",
+  "batch": 549,
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "n(A U B) = 30 + 25 - 10 = 45 play at least one game."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "Union = 35 + 28 - 12 = 51; neither = 60 - 51 = 9."
+    },
+    {
+      "q": 2,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "n(A U B) = 70 + 60 - 40 = 90 read at least one newspaper."
+    },
+    {
+      "q": 3,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "Only hockey = n(H) - n(H n F) = 15 - 7 = 8."
+    },
+    {
+      "q": 4,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "n(A U B) = 120 + 110 - 80 = 150 passed at least one subject."
+    },
+    {
+      "q": 5,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "Union = 300 + 250 - 100 = 450; neither = 500 - 450 = 50."
+    },
+    {
+      "q": 6,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "Union = 80 - 15 = 65; both = 45 + 50 - 65 = 30."
+    },
+    {
+      "q": 7,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "Both = 25 + 20 - 40 = 5, since the union is all 40."
+    },
+    {
+      "q": 8,
+      "source": "https://en.wikipedia.org/wiki/Subset",
+      "quote": "a set A is a subset of a set B if and only if all elements of A are also elements of B",
+      "logic": "Apples and Bananas are both subsets of Fruits and disjoint from each other, so both circles lie inside Fruits and do not intersect."
+    },
+    {
+      "q": 9,
+      "source": "https://en.wikipedia.org/wiki/Subset",
+      "quote": "a set A is a subset of a set B if and only if all elements of A are also elements of B",
+      "logic": "Boys and Girls are both subsets of Students and disjoint from each other, so both circles lie inside Students and do not intersect."
+    },
+    {
+      "q": 10,
+      "source": "https://en.wikipedia.org/wiki/Subset",
+      "quote": "a set A is a subset of a set B if and only if all elements of A are also elements of B",
+      "logic": "Dogs and Cats are both subsets of Animals and disjoint from each other, so both circles lie inside Animals and do not intersect."
+    },
+    {
+      "q": 11,
+      "source": "https://en.wikipedia.org/wiki/Subset",
+      "quote": "a set A is a subset of a set B if and only if all elements of A are also elements of B",
+      "logic": "City is a subset of State and State is a subset of Country, so City lies inside State and State inside Country."
+    },
+    {
+      "q": 13,
+      "source": "https://en.wikipedia.org/wiki/Venn_diagram",
+      "quote": "A Venn diagram uses simple closed curves on a plane to represent sets.",
+      "logic": "A person can be a doctor, a teacher and a man in any combination, so all three sets pairwise overlap."
+    },
+    {
+      "q": 14,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "Only Assamese films = n(A) - n(A n H) = 50 - 20 = 30."
+    },
+    {
+      "q": 15,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "Exactly one club = (30 - 20) + (25 - 20) = 10 + 5 = 15."
+    },
+    {
+      "q": 16,
+      "source": "https://en.wikipedia.org/wiki/Subset",
+      "quote": "a set A is a subset of a set B if and only if all elements of A are also elements of B",
+      "logic": "Cars and Buses are both subsets of Vehicles and disjoint from each other, so both circles lie inside Vehicles and do not intersect."
+    },
+    {
+      "q": 17,
+      "source": "https://en.wikipedia.org/wiki/Venn_diagram",
+      "quote": "A Venn diagram uses simple closed curves on a plane to represent sets.",
+      "logic": "All mothers are women, so Mothers is a subset of Women; some teachers are women, so Teachers overlaps Women."
+    },
+    {
+      "q": 18,
+      "source": "https://en.wikipedia.org/wiki/Inclusion%E2%80%93exclusion_principle",
+      "quote": "The double-counted elements are those in the intersection of the two sets and the count is corrected by subtracting the size of the intersection.",
+      "logic": "Union = 120 - 15 = 105; both = 75 + 65 - 105 = 35."
+    },
+    {
+      "q": 19,
+      "source": "https://en.wikipedia.org/wiki/Subset",
+      "quote": "a set A is a subset of a set B if and only if all elements of A are also elements of B",
+      "logic": "Brahmaputra and Ganga are both subsets of Rivers and disjoint from each other, so both circles lie inside Rivers and do not intersect."
+    }
+  ],
+  "corrected": [
+    {
+      "q": 12,
+      "was": "option B: 'Crows inside Birds; Birds and Animals separate'",
+      "now": "option B: 'Crows inside Birds; Birds inside Animals'",
+      "source": "https://en.wikipedia.org/wiki/Bird",
+      "quote": "Birds are vertebrate animals constituting the class Aves",
+      "why": "Birds are vertebrate animals, so Birds must lie inside Animals. The old option wrongly separated the two sets; the correct nesting is Crows inside Birds inside Animals."
+    },
+    {
+      "q": 20,
+      "was": "option C figure: the T and D circles overlapped (centre distance 34 < 40), contradicting the explanation that the two professions are separate",
+      "now": "option A figure (option C before rebalancing): T and D circles are disjoint (distance 46 > 36) and both overlap the M circle; the key follows the corrected figure",
+      "source": "https://en.wikipedia.org/wiki/Venn_diagram",
+      "quote": "A Venn diagram uses simple closed curves on a plane to represent sets.",
+      "why": "The correct diagram for Teachers, Doctors and Males needs two separate profession circles each intersecting the Males circle. The old C geometry drew T and D overlapping; it was replaced with disjoint T and D circles, and the keyed option was moved to A for position balance."
+    }
+  ]
+}

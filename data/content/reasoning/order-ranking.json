@@ -1,308 +1,700 @@
 {
   "id": "order_ranking",
-  "title": { "en": "Order & Ranking (Assam Competitive Exams)", "as": "ক্রম আৰু ৰেংকিং (অসম প্ৰতিযোগিতামূলক পৰীক্ষা)" },
-  "description": { "en": "Find total students, positions from either end, and arrange people by height, age, marks or weight.", "as": "মুঠ শিক্ষার্থী, যিকোনো ফালৰ পৰা স্থান নিৰ্ণয়, আৰু উচ্চতা, বয়স, নম্বৰ বা ওজন অনুসৰি সজোৱা।" },
-  "tags": ["reasoning", "order", "ranking", "যুক্তি", "ক্রম"],
+  "title": {
+    "en": "Order & Ranking (Assam Competitive Exams)",
+    "as": "ক্রম আৰু ৰেংকিং (অসম প্ৰতিযোগিতামূলক পৰীক্ষা)"
+  },
+  "description": {
+    "en": "Find total students, positions from either end, and arrange people by height, age, marks or weight.",
+    "as": "মুঠ শিক্ষার্থী, যিকোনো ফালৰ পৰা স্থান নিৰ্ণয়, আৰু উচ্চতা, বয়স, নম্বৰ বা ওজন অনুসৰি সজোৱা।"
+  },
+  "tags": [
+    "reasoning",
+    "order",
+    "ranking",
+    "যুক্তি",
+    "ক্রম"
+  ],
   "pdf": null,
   "questions": [
     {
       "type": "row",
-      "q": { "en": "In a row, Ramesh is 7th from the left and 9th from the right. How many people are in the row?", "as": "এটা শাৰীত ৰামেশ্বৰ বাওঁ ফালৰ পৰা 7ম আৰু সোঁ ফালৰ পৰা 9ম। শাৰীত মুঠ কিমানজন আছে?" },
+      "q": {
+        "en": "In a row, Ramesh is 7th from the left and 9th from the right. How many people are in the row?",
+        "as": "এটা শাৰীত ৰামেশ্বৰ বাওঁ ফালৰ পৰা 7ম আৰু সোঁ ফালৰ পৰা 9ম। শাৰীত মুঠ কিমানজন আছে?"
+      },
       "options": [
-        { "option": "A", "en": "16", "as": "16" },
-        { "option": "B", "en": "15", "as": "15" },
-        { "option": "C", "en": "17", "as": "17" },
-        { "option": "D", "en": "14", "as": "14" }
+        {
+          "option": "A",
+          "en": "16",
+          "as": "16"
+        },
+        {
+          "option": "B",
+          "en": "15",
+          "as": "15"
+        },
+        {
+          "option": "C",
+          "en": "17",
+          "as": "17"
+        },
+        {
+          "option": "D",
+          "en": "14",
+          "as": "14"
+        }
       ],
       "a": "B",
       "explanation": {
-        "en": "Correct option B. Total = left position + right position - 1 = 7 + 9 - 1 = 15.",
-        "as": "শুদ্ধ বিকল্প B। মুঠ = বাওঁ স্থান + সোঁ স্থান − 1 = 7 + 9 − 1 = 15।"
+        "en": "Total people = left position + right position − 1 = 7 + 9 − 1 = 15. So the row has 15 people and option B (15) is correct.",
+        "as": "মুঠ ব্যক্তি = বাওঁ স্থান + সোঁ স্থান − 1 = 7 + 9 − 1 = 15। গতিকে শাৰীত 15 জন আছে আৰু শুদ্ধ উত্তৰ B (15)।"
       }
     },
     {
       "type": "row",
-      "q": { "en": "In a row of 20 students, A is 8th from the left. What is his position from the right?", "as": "20 জন শিক্ষার্থীৰ শাৰীত A বাওঁ ফালৰ পৰা 8ম। সোঁ ফালৰ পৰা তেওঁৰ স্থান কিমান?" },
+      "q": {
+        "en": "In a row of 20 students, A is 8th from the left. What is his position from the right?",
+        "as": "20 জন শিক্ষার্থীৰ শাৰীত A বাওঁ ফালৰ পৰা 8ম। সোঁ ফালৰ পৰা তেওঁৰ স্থান কিমান?"
+      },
       "options": [
-        { "option": "A", "en": "13th", "as": "13ম" },
-        { "option": "B", "en": "12th", "as": "12ম" },
-        { "option": "C", "en": "11th", "as": "11ম" },
-        { "option": "D", "en": "14th", "as": "14ম" }
+        {
+          "option": "A",
+          "en": "13th",
+          "as": "13ম"
+        },
+        {
+          "option": "B",
+          "en": "12th",
+          "as": "12ম"
+        },
+        {
+          "option": "C",
+          "en": "11th",
+          "as": "11ম"
+        },
+        {
+          "option": "D",
+          "en": "14th",
+          "as": "14ম"
+        }
       ],
       "a": "A",
       "explanation": {
-        "en": "Correct option A. Position from right = total - position from left + 1 = 20 - 8 + 1 = 13th.",
-        "as": "শুদ্ধ বিকল্প A। সোঁ ফালৰ স্থান = মুঠ − বাওঁ স্থান + 1 = 20 − 8 + 1 = 13ম।"
+        "en": "Position from the right = total − position from the left + 1 = 20 − 8 + 1 = 13. So A is 13th from the right and option A (13th) is correct.",
+        "as": "সোঁ ফালৰ স্থান = মুঠ − বাওঁ স্থান + 1 = 20 − 8 + 1 = 13। গতিকে A সোঁ ফালৰ পৰা 13ম আৰু শুদ্ধ উত্তৰ A (13ম)।"
       }
     },
     {
       "type": "rank",
-      "q": { "en": "Rohan is 12th from the top and 15th from the bottom in a merit list. How many students are there?", "as": "এটা মেৰিট তালিকাত ৰোহন ওপৰৰ পৰা 12ম আৰু তলৰ পৰা 15ম। মুঠ কিমানজন শিক্ষার্থী আছে?" },
+      "q": {
+        "en": "Rohan is 12th from the top and 15th from the bottom in a merit list. How many students are there?",
+        "as": "এটা মেৰিট তালিকাত ৰোহন ওপৰৰ পৰা 12ম আৰু তলৰ পৰা 15ম। মুঠ কিমানজন শিক্ষার্থী আছে?"
+      },
       "options": [
-        { "option": "A", "en": "27", "as": "27" },
-        { "option": "B", "en": "25", "as": "25" },
-        { "option": "C", "en": "26", "as": "26" },
-        { "option": "D", "en": "28", "as": "28" }
+        {
+          "option": "A",
+          "en": "27",
+          "as": "27"
+        },
+        {
+          "option": "B",
+          "en": "25",
+          "as": "25"
+        },
+        {
+          "option": "C",
+          "en": "26",
+          "as": "26"
+        },
+        {
+          "option": "D",
+          "en": "28",
+          "as": "28"
+        }
       ],
       "a": "C",
       "explanation": {
-        "en": "Correct option C. Total = top rank + bottom rank - 1 = 12 + 15 - 1 = 26.",
-        "as": "শুদ্ধ বিকল্প C। মুঠ = ওপৰ ৰেংক + তল ৰেংক − 1 = 12 + 15 − 1 = 26।"
+        "en": "Total students = top rank + bottom rank − 1 = 12 + 15 − 1 = 26. So the merit list has 26 students and option C (26) is correct.",
+        "as": "মুঠ শিক্ষার্থী = ওপৰ ৰেংক + তল ৰেংক − 1 = 12 + 15 − 1 = 26। গতিকে মেৰিট তালিকাত 26 জন আছে আৰু শুদ্ধ উত্তৰ C (26)।"
       }
     },
     {
       "type": "queue",
-      "q": { "en": "A person is 10th from both ends of a queue. How many people are in the queue?", "as": "এটা শাৰীত এজন ব্যক্তি দুয়ো ফালৰ পৰা 10ম। শাৰীত মুঠ কিমানজন আছে?" },
+      "q": {
+        "en": "A person is 10th from both ends of a queue. How many people are in the queue?",
+        "as": "এটা শাৰীত এজন ব্যক্তি দুয়ো ফালৰ পৰা 10ম। শাৰীত মুঠ কিমানজন আছে?"
+      },
       "options": [
-        { "option": "A", "en": "20", "as": "20" },
-        { "option": "B", "en": "21", "as": "21" },
-        { "option": "C", "en": "19", "as": "19" },
-        { "option": "D", "en": "18", "as": "18" }
-      ],
-      "a": "C",
-      "explanation": {
-        "en": "Correct option C. Total = 10 + 10 - 1 = 19.",
-        "as": "শুদ্ধ বিকল্প C। মুঠ = 10 + 10 − 1 = 19।"
-      }
-    },
-    {
-      "type": "rank",
-      "q": { "en": "In a class of 40, a student's rank from the top is 5. What is his rank from the bottom?", "as": "40 জনৰ শ্ৰেণীত এজন শিক্ষার্থীৰ ওপৰৰ পৰা ৰেংক 5। তলৰ পৰা তেওঁৰ ৰেংক কিমান?" },
-      "options": [
-        { "option": "A", "en": "35", "as": "35" },
-        { "option": "B", "en": "34", "as": "34" },
-        { "option": "C", "en": "36", "as": "36" },
-        { "option": "D", "en": "33", "as": "33" }
-      ],
-      "a": "C",
-      "explanation": {
-        "en": "Correct option C. Rank from bottom = total - rank from top + 1 = 40 - 5 + 1 = 36.",
-        "as": "শুদ্ধ বিকল্প C। তলৰ পৰা ৰেংক = মুঠ − ওপৰৰ ৰেংক + 1 = 40 − 5 + 1 = 36।"
-      }
-    },
-    {
-      "type": "comparison",
-      "q": { "en": "A is older than B. B is older than C. C is older than D. Who is the youngest?", "as": "A, B তকৈ ডাঙৰ। B, C তকৈ ডাঙৰ। C, D তকৈ ডাঙৰ। সৰুতম কোন?" },
-      "options": [
-        { "option": "A", "en": "A", "as": "A" },
-        { "option": "B", "en": "B", "as": "B" },
-        { "option": "C", "en": "C", "as": "C" },
-        { "option": "D", "en": "D", "as": "D" }
+        {
+          "option": "A",
+          "en": "20",
+          "as": "20"
+        },
+        {
+          "option": "B",
+          "en": "21",
+          "as": "21"
+        },
+        {
+          "option": "C",
+          "en": "18",
+          "as": "18"
+        },
+        {
+          "option": "D",
+          "en": "19",
+          "as": "19"
+        }
       ],
       "a": "D",
       "explanation": {
-        "en": "Correct option D. The order is A > B > C > D, so D is the youngest.",
-        "as": "শুদ্ধ বিকল্প D। ক্রম A > B > C > D, গতিকে D আটাইতকৈ সৰু।"
+        "en": "Being 10th from both ends means the person is counted twice, so total = 10 + 10 − 1 = 19. The queue has 19 people and option D (19) is correct.",
+        "as": "দুয়ো ফালৰ পৰা 10ম হ'লে ব্যক্তিজন দুবাৰ গণনা হয়, সেয়ে মুঠ = 10 + 10 − 1 = 19। শাৰীত 19 জন আছে আৰু শুদ্ধ উত্তৰ D (19)।"
+      }
+    },
+    {
+      "type": "rank",
+      "q": {
+        "en": "In a class of 40, a student's rank from the top is 5. What is his rank from the bottom?",
+        "as": "40 জনৰ শ্ৰেণীত এজন শিক্ষার্থীৰ ওপৰৰ পৰা ৰেংক 5। তলৰ পৰা তেওঁৰ ৰেংক কিমান?"
+      },
+      "options": [
+        {
+          "option": "A",
+          "en": "35",
+          "as": "35"
+        },
+        {
+          "option": "B",
+          "en": "34",
+          "as": "34"
+        },
+        {
+          "option": "C",
+          "en": "36",
+          "as": "36"
+        },
+        {
+          "option": "D",
+          "en": "33",
+          "as": "33"
+        }
+      ],
+      "a": "C",
+      "explanation": {
+        "en": "Rank from the bottom = total − rank from the top + 1 = 40 − 5 + 1 = 36. The student is 36th from the bottom and option C (36) is correct.",
+        "as": "তলৰ পৰা ৰেংক = মুঠ − ওপৰৰ ৰেংক + 1 = 40 − 5 + 1 = 36। শিক্ষার্থীজন তলৰ পৰা 36তম আৰু শুদ্ধ উত্তৰ C (36)।"
       }
     },
     {
       "type": "comparison",
-      "q": { "en": "Among P, Q and R: P is heavier than Q and R. Who is the heaviest?", "as": "P, Q আৰু R ৰ মাজত: P, Q আৰু R দুয়োতকৈ ওজনদাৰ। সৰ্বাধিক ওজনদাৰ কোন?" },
+      "q": {
+        "en": "A is older than B. B is older than C. C is older than D. Who is the youngest?",
+        "as": "A, B তকৈ ডাঙৰ। B, C তকৈ ডাঙৰ। C, D তকৈ ডাঙৰ। সৰুতম কোন?"
+      },
       "options": [
-        { "option": "A", "en": "P", "as": "P" },
-        { "option": "B", "en": "Q", "as": "Q" },
-        { "option": "C", "en": "R", "as": "R" },
-        { "option": "D", "en": "Cannot be determined", "as": "নিৰ্ণয় কৰিব নোৱাৰি" }
+        {
+          "option": "A",
+          "en": "A",
+          "as": "A"
+        },
+        {
+          "option": "B",
+          "en": "B",
+          "as": "B"
+        },
+        {
+          "option": "C",
+          "en": "C",
+          "as": "C"
+        },
+        {
+          "option": "D",
+          "en": "D",
+          "as": "D"
+        }
+      ],
+      "a": "D",
+      "explanation": {
+        "en": "The chain A > B > C > D means A is the oldest and each next person is younger, so D is the youngest. Option D carries the name D and is correct.",
+        "as": "A > B > C > D শৃংখলাৰ অৰ্থ A আটাইতকৈ ডাঙৰ আৰু পিছৰ প্ৰতিজন সৰু, সেয়ে D আটাইতকৈ সৰু। D বিকল্পত D নামটো আছে, গতিকে শুদ্ধ উত্তৰ D।"
+      }
+    },
+    {
+      "type": "comparison",
+      "q": {
+        "en": "Among P, Q and R: P is heavier than Q and R. Who is the heaviest?",
+        "as": "P, Q আৰু R ৰ মাজত: P, Q আৰু R দুয়োতকৈ ওজনদাৰ। সৰ্বাধিক ওজনদাৰ কোন?"
+      },
+      "options": [
+        {
+          "option": "A",
+          "en": "P",
+          "as": "P"
+        },
+        {
+          "option": "B",
+          "en": "Q",
+          "as": "Q"
+        },
+        {
+          "option": "C",
+          "en": "R",
+          "as": "R"
+        },
+        {
+          "option": "D",
+          "en": "Cannot be determined",
+          "as": "নিৰ্ণয় কৰিব নোৱাৰি"
+        }
       ],
       "a": "A",
       "explanation": {
-        "en": "Correct option A. P is heavier than both Q and R, so P is the heaviest.",
-        "as": "শুদ্ধ বিকল্প A। P, Q আৰু R দুয়োতকৈ ওজনদাৰ, গতিকে P আটাইতকৈ ওজনদাৰ।"
+        "en": "P is heavier than Q and also heavier than R, so nobody is heavier than P. P is the heaviest and option A (P) is correct.",
+        "as": "P, Q তকৈ আৰু R তকৈও ওজনদাৰ, সেয়ে P তকৈ কোনো ওজনদাৰ নাই। গতিকে P আটাইতকৈ ওজনদাৰ আৰু শুদ্ধ উত্তৰ A (P)।"
       }
     },
     {
       "type": "row",
-      "q": { "en": "In a row of girls, Kavita is 5th from the left and 12th from the right. How many girls are there?", "as": "ছোৱালীৰ শাৰীত কবিতা বাওঁ ফালৰ পৰা 5ম আৰু সোঁ ফালৰ পৰা 12ম। মুঠ কিমানজনী ছোৱালী আছে?" },
+      "q": {
+        "en": "In a row of girls, Kavita is 5th from the left and 12th from the right. How many girls are there?",
+        "as": "ছোৱালীৰ শাৰীত কবিতা বাওঁ ফালৰ পৰা 5ম আৰু সোঁ ফালৰ পৰা 12ম। মুঠ কিমানজনী ছোৱালী আছে?"
+      },
       "options": [
-        { "option": "A", "en": "17", "as": "17" },
-        { "option": "B", "en": "16", "as": "16" },
-        { "option": "C", "en": "15", "as": "15" },
-        { "option": "D", "en": "18", "as": "18" }
+        {
+          "option": "A",
+          "en": "17",
+          "as": "17"
+        },
+        {
+          "option": "B",
+          "en": "16",
+          "as": "16"
+        },
+        {
+          "option": "C",
+          "en": "15",
+          "as": "15"
+        },
+        {
+          "option": "D",
+          "en": "18",
+          "as": "18"
+        }
       ],
       "a": "B",
       "explanation": {
-        "en": "Correct option B. Total = 5 + 12 - 1 = 16 girls.",
-        "as": "শুদ্ধ বিকল্প B। মুঠ = 5 + 12 − 1 = 16 জনী ছোৱালী।"
+        "en": "Total girls = left position + right position − 1 = 5 + 12 − 1 = 16. So the row has 16 girls and option B (16) is correct.",
+        "as": "মুঠ ছোৱালী = বাওঁ স্থান + সোঁ স্থান − 1 = 5 + 12 − 1 = 16। গতিকে শাৰীত 16 জনী ছোৱালী আছে আৰু শুদ্ধ উত্তৰ B (16)।"
       }
     },
     {
       "type": "comparison",
-      "q": { "en": "Five boys: A is taller than B, B taller than C, C taller than D, D taller than E. Who is the second tallest?", "as": "পাঁচজন ল'ৰা: A, B তকৈ ওখ; B, C তকৈ ওখ; C, D তকৈ ওখ; D, E তকৈ ওখ। দ্বিতীয় সৰ্বোচ্চ কোন?" },
+      "q": {
+        "en": "Five boys: A is taller than B, B taller than C, C taller than D, D taller than E. Who is the second tallest?",
+        "as": "পাঁচজন ল'ৰা: A, B তকৈ ওখ; B, C তকৈ ওখ; C, D তকৈ ওখ; D, E তকৈ ওখ। দ্বিতীয় সৰ্বোচ্চ কোন?"
+      },
       "options": [
-        { "option": "A", "en": "A", "as": "A" },
-        { "option": "B", "en": "B", "as": "B" },
-        { "option": "C", "en": "C", "as": "C" },
-        { "option": "D", "en": "D", "as": "D" }
+        {
+          "option": "A",
+          "en": "A",
+          "as": "A"
+        },
+        {
+          "option": "B",
+          "en": "D",
+          "as": "D"
+        },
+        {
+          "option": "C",
+          "en": "C",
+          "as": "C"
+        },
+        {
+          "option": "D",
+          "en": "B",
+          "as": "B"
+        }
       ],
-      "a": "B",
+      "a": "D",
       "explanation": {
-        "en": "Correct option B. The order is A > B > C > D > E, so the second tallest is B.",
-        "as": "শুদ্ধ বিকল্প B। ক্রম A > B > C > D > E, গতিকে দ্বিতীয় সৰ্বোচ্চ B।"
+        "en": "The chain A > B > C > D > E makes A the tallest and B the second tallest. Option D carries the name B, so option D is correct.",
+        "as": "A > B > C > D > E শৃংখলাত A আটাইতকৈ ওখ আৰু B দ্বিতীয় সৰ্বোচ্চ। D বিকল্পত B নামটো আছে, গতিকে শুদ্ধ উত্তৰ D।"
       }
     },
     {
       "type": "rank",
-      "q": { "en": "In a row of 25 students, if the position from the left is 10, what is the position from the right?", "as": "25 জন শিক্ষার্থীৰ শাৰীত বাওঁ ফালৰ পৰা স্থান 10 হ'লে সোঁ ফালৰ পৰা স্থান কিমান?" },
+      "q": {
+        "en": "In a row of 25 students, if the position from the left is 10, what is the position from the right?",
+        "as": "25 জন শিক্ষার্থীৰ শাৰীত বাওঁ ফালৰ পৰা স্থান 10 হ'লে সোঁ ফালৰ পৰা স্থান কিমান?"
+      },
       "options": [
-        { "option": "A", "en": "15", "as": "15" },
-        { "option": "B", "en": "16", "as": "16" },
-        { "option": "C", "en": "14", "as": "14" },
-        { "option": "D", "en": "17", "as": "17" }
+        {
+          "option": "A",
+          "en": "15",
+          "as": "15"
+        },
+        {
+          "option": "B",
+          "en": "16",
+          "as": "16"
+        },
+        {
+          "option": "C",
+          "en": "14",
+          "as": "14"
+        },
+        {
+          "option": "D",
+          "en": "17",
+          "as": "17"
+        }
       ],
       "a": "B",
       "explanation": {
-        "en": "Correct option B. Position from right = 25 - 10 + 1 = 16th.",
-        "as": "শুদ্ধ বিকল্প B। সোঁ ফালৰ স্থান = 25 − 10 + 1 = 16ম।"
+        "en": "Position from the right = total − position from the left + 1 = 25 − 10 + 1 = 16. The student is 16th from the right and option B (16) is correct.",
+        "as": "সোঁ ফালৰ স্থান = মুঠ − বাওঁ স্থান + 1 = 25 − 10 + 1 = 16। শিক্ষার্থীজন সোঁ ফালৰ পৰা 16তম আৰু শুদ্ধ উত্তৰ B (16)।"
       }
     },
     {
       "type": "comparison",
-      "q": { "en": "A, B, C, D, E are arranged by marks as A > B > C > D > E. Who got the highest marks?", "as": "A, B, C, D, E নম্বৰ অনুসৰি A > B > C > D > E হিচাপে সজোৱা হয়। সৰ্বাধিক নম্বৰ কোনে পাইছে?" },
+      "q": {
+        "en": "A, B, C, D, E are arranged by marks as A > B > C > D > E. Who got the highest marks?",
+        "as": "A, B, C, D, E নম্বৰ অনুসৰি A > B > C > D > E হিচাপে সজোৱা হয়। সৰ্বাধিক নম্বৰ কোনে পাইছে?"
+      },
       "options": [
-        { "option": "A", "en": "A", "as": "A" },
-        { "option": "B", "en": "E", "as": "E" },
-        { "option": "C", "en": "C", "as": "C" },
-        { "option": "D", "en": "B", "as": "B" }
+        {
+          "option": "A",
+          "en": "A",
+          "as": "A"
+        },
+        {
+          "option": "B",
+          "en": "E",
+          "as": "E"
+        },
+        {
+          "option": "C",
+          "en": "C",
+          "as": "C"
+        },
+        {
+          "option": "D",
+          "en": "B",
+          "as": "B"
+        }
       ],
       "a": "A",
       "explanation": {
-        "en": "Correct option A. In A > B > C > D > E, A stands first, so A got the highest marks.",
-        "as": "শুদ্ধ বিকল্প A। A > B > C > D > E ত A প্রথম, গতিকে A য়ে সৰ্বাধিক নম্বৰ পাইছে।"
+        "en": "In the order A > B > C > D > E, A has the largest value, so A got the highest marks. Option A carries the name A and is correct.",
+        "as": "A > B > C > D > E ক্ৰমত A ৰ মান আটাইতকৈ বেছি, সেয়ে A য়ে সৰ্বাধিক নম্বৰ পাইছে। A বিকল্পত A নামটো আছে, গতিকে শুদ্ধ উত্তৰ A।"
       }
     },
     {
       "type": "rank",
-      "q": { "en": "Riya ranks 4th from the top and 6th from the bottom in a class. How many students are in the class?", "as": "শ্ৰেণীত ৰিয়া ওপৰৰ পৰা 4থ আৰু তলৰ পৰা 6ষ্ঠ। শ্ৰেণীত মুঠ কিমানজন শিক্ষার্থী আছে?" },
+      "q": {
+        "en": "Riya ranks 4th from the top and 6th from the bottom in a class. How many students are in the class?",
+        "as": "শ্ৰেণীত ৰিয়া ওপৰৰ পৰা 4থ আৰু তলৰ পৰা 6ষ্ঠ। শ্ৰেণীত মুঠ কিমানজন শিক্ষার্থী আছে?"
+      },
       "options": [
-        { "option": "A", "en": "9", "as": "9" },
-        { "option": "B", "en": "10", "as": "10" },
-        { "option": "C", "en": "8", "as": "8" },
-        { "option": "D", "en": "11", "as": "11" }
+        {
+          "option": "A",
+          "en": "9",
+          "as": "9"
+        },
+        {
+          "option": "B",
+          "en": "10",
+          "as": "10"
+        },
+        {
+          "option": "C",
+          "en": "8",
+          "as": "8"
+        },
+        {
+          "option": "D",
+          "en": "11",
+          "as": "11"
+        }
       ],
       "a": "A",
       "explanation": {
-        "en": "Correct option A. Total = 4 + 6 - 1 = 9 students.",
-        "as": "শুদ্ধ বিকল্প A। মুঠ = 4 + 6 − 1 = 9 জন শিক্ষার্থী।"
+        "en": "Total students = top rank + bottom rank − 1 = 4 + 6 − 1 = 9. So the class has 9 students and option A (9) is correct.",
+        "as": "মুঠ শিক্ষার্থী = ওপৰ ৰেংক + তল ৰেংক − 1 = 4 + 6 − 1 = 9। গতিকে শ্ৰেণীত 9 জন আছে আৰু শুদ্ধ উত্তৰ A (9)।"
       }
     },
     {
       "type": "queue",
-      "q": { "en": "In a queue of 30 people, X is 18th from the front. What is his position from the back?", "as": "30 জনৰ শাৰীত X সন্মুখৰ পৰা 18ম। পিছফালৰ পৰা তেওঁৰ স্থান কিমান?" },
+      "q": {
+        "en": "In a queue of 30 people, X is 18th from the front. What is his position from the back?",
+        "as": "30 জনৰ শাৰীত X সন্মুখৰ পৰা 18ম। পিছফালৰ পৰা তেওঁৰ স্থান কিমান?"
+      },
       "options": [
-        { "option": "A", "en": "12", "as": "12" },
-        { "option": "B", "en": "13", "as": "13" },
-        { "option": "C", "en": "11", "as": "11" },
-        { "option": "D", "en": "14", "as": "14" }
+        {
+          "option": "A",
+          "en": "12",
+          "as": "12"
+        },
+        {
+          "option": "B",
+          "en": "13",
+          "as": "13"
+        },
+        {
+          "option": "C",
+          "en": "11",
+          "as": "11"
+        },
+        {
+          "option": "D",
+          "en": "14",
+          "as": "14"
+        }
       ],
       "a": "B",
       "explanation": {
-        "en": "Correct option B. Position from back = 30 - 18 + 1 = 13th.",
-        "as": "শুদ্ধ বিকল্প B। পিছফালৰ পৰা স্থান = 30 − 18 + 1 = 13ম।"
+        "en": "Position from the back = total − position from the front + 1 = 30 − 18 + 1 = 13. So X is 13th from the back and option B (13) is correct.",
+        "as": "পিছফালৰ স্থান = মুঠ − সন্মুখৰ স্থান + 1 = 30 − 18 + 1 = 13। গতিকে X পিছফালৰ পৰা 13ম আৰু শুদ্ধ উত্তৰ B (13)।"
       }
     },
     {
       "type": "comparison",
-      "q": { "en": "R is richer than S. T is richer than R. Who is the richest among R, S, T?", "as": "R, S তকৈ ধনী। T, R তকৈ ধনী। R, S, T ৰ ভিতৰত সৰ্বাধিক ধনী কোন?" },
+      "q": {
+        "en": "R is richer than S. T is richer than R. Who is the richest among R, S, T?",
+        "as": "R, S তকৈ ধনী। T, R তকৈ ধনী। R, S, T ৰ ভিতৰত সৰ্বাধিক ধনী কোন?"
+      },
       "options": [
-        { "option": "A", "en": "R", "as": "R" },
-        { "option": "B", "en": "S", "as": "S" },
-        { "option": "C", "en": "T", "as": "T" },
-        { "option": "D", "en": "Cannot be determined", "as": "নিৰ্ণয় কৰিব নোৱাৰি" }
+        {
+          "option": "A",
+          "en": "R",
+          "as": "R"
+        },
+        {
+          "option": "B",
+          "en": "S",
+          "as": "S"
+        },
+        {
+          "option": "C",
+          "en": "T",
+          "as": "T"
+        },
+        {
+          "option": "D",
+          "en": "Cannot be determined",
+          "as": "নিৰ্ণয় কৰিব নোৱাৰি"
+        }
       ],
       "a": "C",
       "explanation": {
-        "en": "Correct option C. T is richer than R and R is richer than S, so T is the richest.",
-        "as": "শুদ্ধ বিকল্প C। T, R তকৈ ধনী আৰু R, S তকৈ ধনী, গতিকে T আটাইতকৈ ধনী।"
+        "en": "T is richer than R and R is richer than S, giving T > R > S. So T is the richest and option C (T) is correct.",
+        "as": "T, R তকৈ ধনী আৰু R, S তকৈ ধনী, অৰ্থাৎ T > R > S এই ক্ৰম হয়। গতিকে এই ক্ৰমত T আটাইতকৈ ধনী আৰু শুদ্ধ উত্তৰ C (T)।"
       }
     },
     {
       "type": "comparison",
-      "q": { "en": "A is shorter than B but taller than C. Among A, B and C, who is the shortest?", "as": "A, B তকৈ চুটি কিন্তু C তকৈ ওখ। A, B, C ৰ ভিতৰত সৰ্বাপেক্ষা চুটি কোন?" },
+      "q": {
+        "en": "A is shorter than B but taller than C. Among A, B and C, who is the shortest?",
+        "as": "A, B তকৈ চুটি কিন্তু C তকৈ ওখ। A, B, C ৰ ভিতৰত সৰ্বাপেক্ষা চুটি কোন?"
+      },
       "options": [
-        { "option": "A", "en": "A", "as": "A" },
-        { "option": "B", "en": "B", "as": "B" },
-        { "option": "C", "en": "C", "as": "C" },
-        { "option": "D", "en": "Cannot be determined", "as": "নিৰ্ণয় কৰিব নোৱাৰি" }
+        {
+          "option": "A",
+          "en": "A",
+          "as": "A"
+        },
+        {
+          "option": "B",
+          "en": "B",
+          "as": "B"
+        },
+        {
+          "option": "C",
+          "en": "C",
+          "as": "C"
+        },
+        {
+          "option": "D",
+          "en": "Cannot be determined",
+          "as": "নিৰ্ণয় কৰিব নোৱাৰি"
+        }
       ],
       "a": "C",
       "explanation": {
-        "en": "Correct option C. Since B > A > C, C is the shortest.",
-        "as": "শুদ্ধ বিকল্প C। যিহেতু B > A > C, গতিকে C আটাইতকৈ চুটি।"
+        "en": "A is shorter than B but taller than C, so B > A > C. C is the shortest and option C carries the name C, so option C is correct.",
+        "as": "A, B তকৈ চুটি কিন্তু C তকৈ ওখ, সেয়ে B > A > C। C আটাইতকৈ চুটি আৰু C বিকল্পত C নামটো আছে, গতিকে শুদ্ধ উত্তৰ C।"
       }
     },
     {
       "type": "row",
-      "q": { "en": "In a row, if A is 6th from the left and B is 8th from the right, and there are 5 persons between A and B, how many people are in the row?", "as": "শাৰীত A বাওঁ ফালৰ পৰা 6ষ্ঠ আৰু B সোঁ ফালৰ পৰা 8ম, A আৰু B ৰ মাজত 5 জন থাকিলে শাৰীত মুঠ কিমানজন আছে?" },
+      "q": {
+        "en": "In a row, if A is 6th from the left and B is 8th from the right, and there are 5 persons between A and B, how many people are in the row?",
+        "as": "শাৰীত A বাওঁ ফালৰ পৰা 6ষ্ঠ আৰু B সোঁ ফালৰ পৰা 8ম, A আৰু B ৰ মাজত 5 জন থাকিলে শাৰীত মুঠ কিমানজন আছে?"
+      },
       "options": [
-        { "option": "A", "en": "19", "as": "19" },
-        { "option": "B", "en": "18", "as": "18" },
-        { "option": "C", "en": "20", "as": "20" },
-        { "option": "D", "en": "17", "as": "17" }
+        {
+          "option": "A",
+          "en": "19",
+          "as": "19"
+        },
+        {
+          "option": "B",
+          "en": "18",
+          "as": "18"
+        },
+        {
+          "option": "C",
+          "en": "20",
+          "as": "20"
+        },
+        {
+          "option": "D",
+          "en": "17",
+          "as": "17"
+        }
       ],
       "a": "A",
       "explanation": {
-        "en": "Correct option A. Total = A's left position + B's right position + persons between = 6 + 8 + 5 = 19.",
-        "as": "শুদ্ধ বিকল্প A। মুঠ = A ৰ বাওঁ স্থান + B ৰ সোঁ স্থান + মাজৰ ব্যক্তি = 6 + 8 + 5 = 19।"
+        "en": "With 5 people between A and B, total = A's left position + B's right position + those between = 6 + 8 + 5 = 19. So option A (19) is correct.",
+        "as": "A আৰু B ৰ মাজত 5 জন থকাত, মুঠ = A ৰ বাওঁ স্থান + B ৰ সোঁ স্থান + মাজৰ = 6 + 8 + 5 = 19। গতিকে শুদ্ধ উত্তৰ A (19)।"
       }
     },
     {
       "type": "comparison",
-      "q": { "en": "Among five friends, P is taller than Q and R. S is taller than P but shorter than T. Who is the tallest?", "as": "পাঁচজন বন্ধুৰ ভিতৰত P, Q আৰু R তকৈ ওখ। S, P তকৈ ওখ কিন্তু T তকৈ চুটি। সৰ্বাধিক ওখ কোন?" },
+      "q": {
+        "en": "Among five friends, P is taller than Q and R. S is taller than P but shorter than T. Who is the tallest?",
+        "as": "পাঁচজন বন্ধুৰ ভিতৰত P, Q আৰু R তকৈ ওখ। S, P তকৈ ওখ কিন্তু T তকৈ চুটি। সৰ্বাধিক ওখ কোন?"
+      },
       "options": [
-        { "option": "A", "en": "P", "as": "P" },
-        { "option": "B", "en": "S", "as": "S" },
-        { "option": "C", "en": "T", "as": "T" },
-        { "option": "D", "en": "R", "as": "R" }
+        {
+          "option": "A",
+          "en": "P",
+          "as": "P"
+        },
+        {
+          "option": "B",
+          "en": "S",
+          "as": "S"
+        },
+        {
+          "option": "C",
+          "en": "R",
+          "as": "R"
+        },
+        {
+          "option": "D",
+          "en": "T",
+          "as": "T"
+        }
       ],
-      "a": "C",
+      "a": "D",
       "explanation": {
-        "en": "Correct option C. T > S > P and P > Q, R, so T is the tallest.",
-        "as": "শুদ্ধ বিকল্প C। T > S > P আৰু P > Q, R, গতিকে T আটাইতকৈ ওখ।"
+        "en": "S is taller than P but shorter than T, and P is taller than Q and R, so T > S > P > Q, R. T is the tallest and option D (T) is correct.",
+        "as": "S, P তকৈ ওখ কিন্তু T তকৈ চুটি, আৰু P, Q আৰু R তকৈ ওখ, সেয়ে T > S > P > Q, R। T আটাইতকৈ ওখ আৰু শুদ্ধ উত্তৰ D (T)।"
       }
     },
     {
       "type": "rank",
-      "q": { "en": "In a class of 50, if a student ranks 10th from the bottom, what is his rank from the top?", "as": "50 জনৰ শ্ৰেণীত এজন শিক্ষার্থী তলৰ পৰা 10ম ৰেংকত থাকিলে ওপৰৰ পৰা তেওঁৰ ৰেংক কিমান?" },
+      "q": {
+        "en": "In a class of 50, if a student ranks 10th from the bottom, what is his rank from the top?",
+        "as": "50 জনৰ শ্ৰেণীত এজন শিক্ষার্থী তলৰ পৰা 10ম ৰেংকত থাকিলে ওপৰৰ পৰা তেওঁৰ ৰেংক কিমান?"
+      },
       "options": [
-        { "option": "A", "en": "40", "as": "40" },
-        { "option": "B", "en": "41", "as": "41" },
-        { "option": "C", "en": "39", "as": "39" },
-        { "option": "D", "en": "42", "as": "42" }
+        {
+          "option": "A",
+          "en": "40",
+          "as": "40"
+        },
+        {
+          "option": "B",
+          "en": "42",
+          "as": "42"
+        },
+        {
+          "option": "C",
+          "en": "39",
+          "as": "39"
+        },
+        {
+          "option": "D",
+          "en": "41",
+          "as": "41"
+        }
       ],
-      "a": "B",
+      "a": "D",
       "explanation": {
-        "en": "Correct option B. Rank from top = total - rank from bottom + 1 = 50 - 10 + 1 = 41.",
-        "as": "শুদ্ধ বিকল্প B। ওপৰৰ পৰা ৰেংক = মুঠ − তলৰ ৰেংক + 1 = 50 − 10 + 1 = 41।"
+        "en": "Rank from the top = total − rank from the bottom + 1 = 50 − 10 + 1 = 41. The student ranks 41st from the top and option D (41) is correct.",
+        "as": "ওপৰৰ পৰা ৰেংক = মুঠ − তলৰ ৰেংক + 1 = 50 − 10 + 1 = 41। শিক্ষার্থীজন ওপৰৰ পৰা 41তম আৰু শুদ্ধ উত্তৰ D (41)।"
       }
     },
     {
       "type": "row",
-      "q": { "en": "A row of 15 people: X is 5th from the left. How many people are to his right?", "as": "15 জনৰ শাৰীত X বাওঁ ফালৰ পৰা 5ম। তেওঁৰ সোঁ ফালে কিমানজন আছে?" },
+      "q": {
+        "en": "A row of 15 people: X is 5th from the left. How many people are to his right?",
+        "as": "15 জনৰ শাৰীত X বাওঁ ফালৰ পৰা 5ম। তেওঁৰ সোঁ ফালে কিমানজন আছে?"
+      },
       "options": [
-        { "option": "A", "en": "9", "as": "9" },
-        { "option": "B", "en": "10", "as": "10" },
-        { "option": "C", "en": "11", "as": "11" },
-        { "option": "D", "en": "8", "as": "8" }
+        {
+          "option": "A",
+          "en": "9",
+          "as": "9"
+        },
+        {
+          "option": "B",
+          "en": "10",
+          "as": "10"
+        },
+        {
+          "option": "C",
+          "en": "11",
+          "as": "11"
+        },
+        {
+          "option": "D",
+          "en": "8",
+          "as": "8"
+        }
       ],
       "a": "B",
       "explanation": {
-        "en": "Correct option B. People to the right = total - left position = 15 - 5 = 10.",
-        "as": "শুদ্ধ বিকল্প B। সোঁ ফালে থকা লোক = মুঠ − বাওঁ স্থান = 15 − 5 = 10।"
+        "en": "People to his right = total − his position from the left = 15 − 5 = 10. So 10 people are to his right and option B (10) is correct.",
+        "as": "তেওঁৰ সোঁ ফালে থকা লোক = মুঠ − তেওঁৰ বাওঁ স্থান = 15 − 5 = 10। গতিকে তেওঁৰ সোঁ ফালে 10 জন আছে আৰু শুদ্ধ উত্তৰ B (10)।"
       }
     },
     {
       "type": "comparison",
-      "q": { "en": "Mango is sweeter than Apple. Apple is sweeter than Guava. Which fruit is the least sweet?", "as": "আম আপেলতকৈ মিঠা। আপেল গুৱাৱাতকৈ মিঠা। কোনটো ফল আটাইতকৈ কম মিঠা?" },
+      "q": {
+        "en": "Mango is sweeter than Apple. Apple is sweeter than Guava. Which fruit is the least sweet?",
+        "as": "আম আপেলতকৈ মিঠা। আপেল গুৱাৱাতকৈ মিঠা। কোনটো ফল আটাইতকৈ কম মিঠা?"
+      },
       "options": [
-        { "option": "A", "en": "Mango", "as": "আম" },
-        { "option": "B", "en": "Apple", "as": "আপেল" },
-        { "option": "C", "en": "Guava", "as": "গুৱাৱা" },
-        { "option": "D", "en": "Cannot be determined", "as": "নিৰ্ণয় কৰিব নোৱাৰি" }
+        {
+          "option": "A",
+          "en": "Mango",
+          "as": "আম"
+        },
+        {
+          "option": "B",
+          "en": "Apple",
+          "as": "আপেল"
+        },
+        {
+          "option": "C",
+          "en": "Guava",
+          "as": "গুৱাৱা"
+        },
+        {
+          "option": "D",
+          "en": "Cannot be determined",
+          "as": "নিৰ্ণয় কৰিব নোৱাৰি"
+        }
       ],
       "a": "C",
       "explanation": {
-        "en": "Correct option C. The order is Mango > Apple > Guava, so Guava is the least sweet.",
-        "as": "শুদ্ধ বিকল্প C। ক্রম আম > আপেল > গুৱাৱা, গতিকে গুৱাৱা আটাইতকৈ কম মিঠা।"
+        "en": "Mango is sweeter than Apple and Apple is sweeter than Guava, so Mango > Apple > Guava. Guava is the least sweet and option C (Guava) is correct.",
+        "as": "আম আপেলতকৈ মিঠা আৰু আপেল গুৱাৱাতকৈ মিঠা, সেয়ে আম > আপেল > গুৱাৱা। গুৱাৱা আটাইতকৈ কম মিঠা আৰু শুদ্ধ উত্তৰ C (গুৱাৱা)।"
       }
     }
   ]

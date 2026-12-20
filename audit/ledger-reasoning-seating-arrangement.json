@@ -1,0 +1,61 @@
+{
+  "batch": 557,
+  "file": "data/content/reasoning/seating-arrangement.json",
+  "date": "2026-12-19",
+  "mode": "deep seating scan, 49 questions; every arrangement brute-forced over all permutations with the bank convention right=clockwise",
+  "summary": {
+    "scanned": 49,
+    "wrong_key": 13,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 14,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 27,
+    "factual_wrong": 13,
+    "structural_fixes": 14,
+    "total_corrections": 27,
+    "explanation_rewrites": 27,
+    "already_correct": 22,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "49/49 keyed options match the brute-forced arrangement",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); permutation solver 49/49",
+    "verified_rows": 49,
+    "gate": "PASS 49/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A18 B12 C14 D5",
+    "positions_after": "A16 B11 C13 D9",
+    "positions": {
+      "before": {
+        "A": 18,
+        "B": 12,
+        "C": 14,
+        "D": 5
+      },
+      "after": {
+        "A": 16,
+        "B": 11,
+        "C": 13,
+        "D": 9
+      }
+    },
+    "removal": "49->49, 196->196",
+    "parity": "27 explanations rewritten in EN and AS",
+    "format_fixed": "canonicalised to indent=2 (HEAD used inline objects)"
+  },
+  "checks": {
+    "linear": "Q0-Q15, Q45, Q46: seat arithmetic and block placement",
+    "circular": "Q16-Q28, Q43, Q44, Q47: right=clockwise; opposite=+n/2 (or +2 in a 5-seat circle)",
+    "square": "Q29-Q42, Q48: corners 0=NW clockwise, opposite=+2; 8-seat square opposite=+4",
+    "key_errors": "Q4,5,11 arithmetic; Q16,20,21,25,30,34,38,42,47 geometry or over-claim",
+    "premise_errors": "Q0,3,7,26,28,36,40 had clues that could not all hold; the minimal clue was corrected",
+    "ambiguity": "Q1,2,8,9,13,18,27,44 had an under-specified or misworded rule"
+  },
+  "notes": [
+    "13 wrong keys corrected",
+    "14 stems/options corrected",
+    "0 questions or options removed",
+    "unverified_check adds 0 open claims"
+  ]
+}

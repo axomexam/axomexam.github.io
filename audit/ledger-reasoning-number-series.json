@@ -1,0 +1,56 @@
+{
+  "batch": 552,
+  "file": "data/content/reasoning/number-series.json",
+  "date": "2026-12-19",
+  "mode": "deep series scan, 48 questions; every sequence re-derived independently of the stored key",
+  "summary": {
+    "scanned": 48,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 10,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 11,
+    "factual_wrong": 1,
+    "structural_fixes": 10,
+    "total_corrections": 32,
+    "explanation_rewrites": 32,
+    "already_correct": 16,
+    "removed": 0,
+    "rebalanced": 10,
+    "blind_reaudit": "48/48 keyed options match the independent derivation",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); arithmetic 48/48",
+    "verified_rows": 48,
+    "gate": "PASS 48/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A15 B13 C18 D2",
+    "positions_after": "A12 B12 C12 D12",
+    "positions": {
+      "before": {
+        "A": 15,
+        "B": 13,
+        "C": 18,
+        "D": 2
+      },
+      "after": {
+        "A": 12,
+        "B": 12,
+        "C": 12,
+        "D": 12
+      }
+    },
+    "removal": "48->48, 192->192",
+    "parity": "28 quality rewrites (27 AS + 7 EN, union) and 10 letter updates; 48/48 bilingual",
+    "format_fixed": "already canonical (indent=2)"
+  },
+  "checks": {
+    "arithmetic": "Q0-Q47: constant difference, geometric ratio, squares, cubes, Fibonacci, factorials, prime differences, doubling differences",
+    "wrong_key": "Q21: 4, 8, 17, 35, 72 has no rule producing 145; the differences 4, 9, 18, 37 double alternately with +1, so the next is 72 + 74 = 146 (option B).",
+    "positions": "D held only 2 of 48 answers; ten content swaps rebalanced to A12 B12 C12 D12 without changing any keyed value"
+  },
+  "notes": [
+    "Q21 is the only wrong key; the other 47 keys re-derived correctly",
+    "unverified_check adds 0 open claims"
+  ]
+}

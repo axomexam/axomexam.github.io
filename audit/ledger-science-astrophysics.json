@@ -1,0 +1,46 @@
+{
+  "batch": 566,
+  "file": "data/content/science/astrophysics.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 250 answers re-derived; every fact checked against a Wikipedia article",
+  "summary": {
+    "scanned": 250,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 3,
+    "duplicate_fact": 0,
+    "over_claim": 3,
+    "defects_total": 257,
+    "factual_wrong": 1,
+    "structural_fixes": 3,
+    "total_corrections": 257,
+    "explanation_rewrites": 250,
+    "already_correct": 245,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "250/250 re-derived; Q14 corrected, Q20/Q31/Q209/Q218 reworded or fixed",
+    "deep_check": "183 OK, 35 QUOTE, 32 ANSWER, 0 NOENTRY; all 250 quotes exact and verified",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A58 B58 C64 D70 (23/23/26/28%)",
+    "positions_after": "A59 B58 C63 D70 (24/23/25/28%)",
+    "positions": {
+      "before": {"A": 58, "B": 58, "C": 64, "D": 70},
+      "after": {"A": 59, "B": 58, "C": 63, "D": 70}
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q14 corrected: Uranus, not Neptune, is the coldest planet (49 K tropopause; Uranus article).",
+    "Q20 had two retrograde options (Venus and Uranus); option A became Mars so Venus is the unique answer.",
+    "Q31 'King of the solar system' was not on Wikipedia; reworded to 'most massive of the eight planets'.",
+    "Q209 'first reusable spacecraft' was broader than the source; reworded to 'first operational orbital spacecraft designed for reuse'.",
+    "Q218 'most famous short-period comet' was not on Wikipedia; reworded to the first predicted return by Halley.",
+    "Q93 answer_as was aligned to the keyed option; Q212 launch-vehicle acronyms were transliterated to Assamese.",
+    "193 explanations were below the length/quality gate; all 250 were expanded in EN and AS.",
+    "Positions already passed R16, so no rebalancing."
+  ]
+}

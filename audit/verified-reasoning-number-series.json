@@ -1,0 +1,298 @@
+{
+  "file": "data/content/reasoning/number-series.json",
+  "batch": 552,
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "2,4,6,8: constant difference 2, so 8+2=10."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "3,5,7,9: difference 2, so 9+2=11."
+    },
+    {
+      "q": 2,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "100,90,80,70: difference -10, so 70-10=60."
+    },
+    {
+      "q": 3,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "20,18,16,14: difference -2, so 14-2=12."
+    },
+    {
+      "q": 4,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Multiples of 7; 28+7=35."
+    },
+    {
+      "q": 5,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "3,6,12,24: doubling, so 24*2=48."
+    },
+    {
+      "q": 6,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "5,10,20,40: doubling, so 40*2=80."
+    },
+    {
+      "q": 7,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Powers of 2; 16*2=32."
+    },
+    {
+      "q": 8,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "96,48,24,12: halving, so 12/2=6."
+    },
+    {
+      "q": 9,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "5,15,45,135: tripling, so 135*3=405."
+    },
+    {
+      "q": 10,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Squares 1,4,9,16; next 5^2=25."
+    },
+    {
+      "q": 11,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Squares 4,9,16,25; next 6^2=36."
+    },
+    {
+      "q": 12,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "n^2+1: 1+1,4+1,9+1,16+1,25+1; next 36+1=37."
+    },
+    {
+      "q": 13,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Cubes 1,8,27,64; next 5^3=125."
+    },
+    {
+      "q": 14,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Cubes 8,27,64,125; next 6^3=216."
+    },
+    {
+      "q": 15,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Fibonacci: 8+13=21."
+    },
+    {
+      "q": 16,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Fibonacci: 5+8=13."
+    },
+    {
+      "q": 17,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Fibonacci from 0: 3+5=8."
+    },
+    {
+      "q": 18,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "n(n+1): 1*2,2*3,...,5*6; next 6*7=42."
+    },
+    {
+      "q": 19,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "2^n-1: 2-1,4-1,8-1,16-1,32-1; next 64-1=63."
+    },
+    {
+      "q": 20,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Differences 5,4,3,2,1; 11-1=10."
+    },
+    {
+      "q": 22,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Add 11: 44+11=55."
+    },
+    {
+      "q": 23,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Add 11: 45+11=56."
+    },
+    {
+      "q": 24,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Add 5: 21+5=26."
+    },
+    {
+      "q": 25,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "n^2+1 from 3: 9+1,16+1,25+1,36+1; next 49+1=50."
+    },
+    {
+      "q": 26,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Tripling: 54*3=162."
+    },
+    {
+      "q": 27,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Subtract 3: 91-3=88."
+    },
+    {
+      "q": 28,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Cumulative squares: 30+25=55."
+    },
+    {
+      "q": 29,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Differences 5,10,20,40; 39+40=79."
+    },
+    {
+      "q": 30,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Multiples of 13; 52+13=65."
+    },
+    {
+      "q": 31,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Descending cubes 9^3..7^3; next 6^3=216."
+    },
+    {
+      "q": 32,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Divide by 3: 3/3=1."
+    },
+    {
+      "q": 33,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Differences 3,6,12,24,48; 46+48=94."
+    },
+    {
+      "q": 34,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Differences 5,10,20,40; 38+40=78."
+    },
+    {
+      "q": 35,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Differences 4,8,16,32; 33+32=65."
+    },
+    {
+      "q": 36,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Differences 3,6,12,24; 23+24=47."
+    },
+    {
+      "q": 37,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Subtract 9: 63-9=54."
+    },
+    {
+      "q": 38,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Double minus 1: 113*2-1=225."
+    },
+    {
+      "q": 39,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Factorials 1!..5!; next 6!=720."
+    },
+    {
+      "q": 40,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Divide by 5: 5/5=1."
+    },
+    {
+      "q": 41,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Prime differences 3,5,7,11,13; 33+13=46."
+    },
+    {
+      "q": 42,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Differences -5,-6,-7,-8; 32-8=24."
+    },
+    {
+      "q": 43,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Multiples of 9; 45+9=54."
+    },
+    {
+      "q": 44,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Multiples of 9; 36+9=45."
+    },
+    {
+      "q": 45,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "n^2-1: 4-1,9-1,16-1,25-1; next 36-1=35."
+    },
+    {
+      "q": 46,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Consecutive cubes 6^3..9^3; next 10^3=1000."
+    },
+    {
+      "q": 47,
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "logic": "Multipliers 2,3,4,5; 48*5=240."
+    }
+  ],
+  "corrected": [
+    {
+      "q": 21,
+      "was": "option C (145)",
+      "now": "option B (146)",
+      "source": "https://en.wikipedia.org/wiki/Sequence",
+      "quote": "a sequence is a collection of objects possibly with repetition, that come in a specified order",
+      "why": "The differences 4, 9, 18, 37 double alternately with +1 (4*2+1=9, 9*2=18, 18*2+1=37), so the next difference is 74 and 72+74=146. No consistent rule on 4, 8, 17, 35, 72 produces 145; the old explanation said 'about 72x2+1' and was internally inconsistent."
+    }
+  ]
+}

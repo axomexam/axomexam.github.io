@@ -1,0 +1,53 @@
+{
+  "batch": 561,
+  "file": "data/content/reasoning/statement-conclusions.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: each conclusion tested for strict entailment from the statement; three-conclusion items judged on all three",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 2,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 2,
+    "explanation_rewrites": 1,
+    "already_correct": 49,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "50/50: every conclusion re-derived independently; every keyed response matched",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); manual 50/50",
+    "verified_rows": 50,
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A14 B12 C12 D12 (run 2)",
+    "positions_after": "A14 B12 C12 D12 (run 2)",
+    "positions": {
+      "before": {
+        "A": 14,
+        "B": 12,
+        "C": 12,
+        "D": 12
+      },
+      "after": {
+        "A": 14,
+        "B": 12,
+        "C": 12,
+        "D": 12
+      }
+    },
+    "removal": "50->50, 200->200",
+    "parity": "all 50 AS explanations already >=0.5 of EN",
+    "format_fixed": "HEAD had compact arrays; canonicalised to indent=2, no content change"
+  },
+  "notes": [
+    "0 wrong keys",
+    "1 format fix (compact arrays -> indent=2)",
+    "1 explanation rewrite (Q23)",
+    "no question or option removed"
+  ]
+}

@@ -7140,13 +7140,13 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 547 ledgers (batch numbers 1 to 548, **383 was never used**) |
-| Last push | PR #123, squash `346a4325f8`, batches 502 to 527 (26 batches), Pages build success |
-| Left | **129 files, 15,344 questions outside the original 481-file scope**: `content/science` 21 (5,650 q), `content/english` 0,  `content/reasoning` 16 (586), `content/math` 0 (0), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
-| Questions scanned | 20,915 |
-| Wrong answers fixed | 919, as `python3 audit/progress.py` reports |
-| Structural fixes (answer text did not match its option) | 5,708 (batch 548: input-output-machine had **2 wrong keys**. In the reverse-alphabetical group Q36 and Q38 put horse before lion; Q36 key A→B, Q38 stem Steps 3/4 and key A→B. Twenty keys moved for balance A33 B7 C4 D0 → A11 B11 C11 D11; all 44 explanations rewritten and fruit/animal options translated. Batch 547: inequality had **0 wrong keys**. All 46 chains were parsed into strict/non-strict relations and every option was classified by model enumeration; exactly one definitely-true option matched the key each time. Five keys moved for balance (Q1 C→A, Q3 C→B, Q11 C→B, Q25 C→A, Q31 C→D), spread C16 became A12 B12 C11 D11. `audit_file.py` now treats symbolic inequality options as language-neutral. Batch 546: image-series had **0 wrong keys**. Alternating shape Q1-Q8/Q11-Q18, alternating triangle direction Q9-Q10, side count Q19-Q21, dot count Q22-Q23 and 90° chevron rotation Q24-Q25 were re-derived; every keyed next figure matched. Only Q9/Q10 English explanations were short (77/81 chars) and were expanded. Spread already A7 B6 C6 D6. Batch 545: image-classification had **0 wrong keys**. Side count, symmetry, open/closed, curved boundary, diagonal, equal parts, line position, direction, size and shape were checked for all 24; every keyed figure satisfies its property and every distractor fails it. Two keys moved for balance (Q10 D→B, Q21 D→C) and seven explanations were lengthened. Batch 544: image-analogy had **0 wrong keys**. Size Q1-Q9, dot count Q10-Q13, 180° triangles Q14-Q15, 90° lines Q16-Q19, side count Q20-Q23 and 90° chevrons Q24-Q25 were all re-derived; every keyed candidate matched. Nine Q1-Q9 explanations had a double article ("a small a square"), fixed in EN and AS without touching a key. Batch 543: figure-matrix had **0 wrong keys**. Q1-Q12 dot counts and Q13-Q25 chevron rotations were re-derived from the eight fixed cells; every predicted candidate matched the keyed one, all options shared the same fixed cells, and the four candidates were distinct. Spread already A7 B6 C6 D6, so no changes. Batch 542: embedded-figures had **0 wrong keys**. Every target polygon matched exactly one option polygon under rotation only, using a normalized pairwise-distance test; no distractor matched and no reflection was needed. Positions rebalanced A4 B6 C9 D6 → **A7 B6 C6 D6**; keyed figures unchanged. Batch 541: drawing-inferences had **0 wrong keys**. All 50 options were classified as supported, too absolute, reversed or outside scope, and a blind re-audit matched all 50 keys. The spread was already A13 B13 C12 D12, so no changes were made. Batch 540: direction-distance had **2 wrong keys**. Q16: facing west, 135° anticlockwise is **south-east**, not north-east (A→D). Q19: three left turns from north are north→west→south→east, so the final facing is **east**, not south (B→C). Twelve explanations were rewritten and positions rebalanced A6 B10 C4 D1 → **A6 B5 C5 D5**. Batch 539: decision-making had **1 wrong key**, Q47. The mandatory medical fitness certificate was expressly not submitted, so condition 3 is a known failure, not missing information; key E (Data insufficient) → **D (condition 3 not met)**. The other 49 cases were checked condition by condition or against their administrative rule. Four- and five-option response codes stay fixed, so no rebalancing applies; `audit_file.py --allow-5` now also scopes `case_decision` with five options. Batch 538: data-sufficiency had **1 wrong key**, Q33. The question asked for a square's perimeter; Statement II gives diagonal 6√2 cm, so side = 6 cm and perimeter = 24 cm, meaning Statement II alone is also sufficient. Key A → **C**. The other 41 keys were checked statement by statement. The five standard response codes stay in fixed order, so no positional rebalancing applies; `audit_file.py --allow-5` now recognises the five code texts. Batch 537: cube-and-dice has **0 wrong keys**. Q1-Q17 dice views were parsed as top/front/right, adjacency sets built, and a 720-permutation chirality test confirmed every view belongs to one cube. Q18-Q25 are cross nets; opposite pairs top-bottom, left-right1, centre-right2 all match. Only change: answer positions A9 B5 C4 D7 → **A7 B6 C6 D6**; keyed numerals unchanged. Batch 536: counting-of-figures is visual. Q1-Q19 triangle counts all match the keys (1,3,5,6,10,2,8). Q20-Q25 are square grids/L-shape and their keys 5,8,14,20,30,3 are **square** counts, but the English stem asked for triangles — a triangle count would be 0, not an option. The Assamese stem already said squares; six English stems were corrected. No key changed; all 25 explanations rewritten. Batch 535: complex-puzzles yielded **7 wrong keys** — Q13 A→D (impossible clue), Q14 D→A (S), Q16 A→D (1st), Q25 C→B (Thursday), Q31 B→A (2), Q36 A→C (4), Q37 A→B (2nd). Six more stems were broken or ambiguous: Q17 (eight-box middle), Q18 (three adjacent pairs), Q27 (meta-stem), Q32 (3rd day after), Q33 (S before day 1), Q43 (D before Monday). Keys were rebalanced A26 B8 C4 D5 → **A11 B11 C11 D10**. Batch 534: completion-of-incomplete-pattern is **visual**, with SVG sequences in `fig` and SVG options in `options[].fig`. The gate initially failed all 25 with `STRUCT.option_as_missing`; `audit_file.py` now accepts SVG-only figure options. Every key was re-derived from geometry: sides 3-4-5 → 6, dots 1-2-3 → 4, dots 7-6-5 → 4, and 90° rotations at point-distance 0.0. **0 wrong answers.** Keys were rebalanced A6 B3 C9 D7 → **A7 B6 C6 D6**; 16 explanation letters updated, 9 questions unchanged. Batch 533: coding-decoding had **no wrong answer key** in 37 questions, but four worked examples were wrong: Q5 APPLE +1 = **BQQMF** not BMQQF; Q31 NIGHT +1 = **OJHIU** not OJHU; Q32 SILK +1 = **TJML** not TLML; Q35 GAME = **26** not 31 (SPORT = 88 is consistent with 26). Q22-Q37 had English stems in the Assamese field and were translated; all 37 explanations were extended. The file arrived **A30 B6 C1 D0**; keys were rebalanced to **A10 B9 C9 D9**. Letter-code options are language-neutral data. Batch 532: clock-calendar had **no wrong key** in 28 questions. Q15 was ambiguous between 4:21 and 4:22; the exact time is **4:21 9/11**, so option A now carries that value and the stem asks the exact time. Q28 now names the answer **52 weeks 1 day**. The file arrived **D2**; keys were rebalanced to **A7 B7 C7 D7** and every explanation's option letter was updated. 24 explanations were extended, and Assamese digits in new text were converted to ASCII. Batch 531: classification/odd-one-out had **no wrong key meaning** but five content defects. Q20/Q42/Q49 listed more items in the stem than the options held; Q22 had four consecutive triplets, so TUV was not odd (D became TVX); Q37 used Bear, an omnivore, so Deer was not the only odd item (D became Leopard). Ten Assamese glosses were aligned. The file arrived **D55**; answer positions were rebalanced to **A15 B15 C15 D15**. The gate now treats `type: letter` options (A, KLM, AA) as language-neutral data. Batch 530: cause-effect had **no wrong key** (A13 B13 C10 D10 E4), but strict mode found nine C questions where one statement was an outcome, not an independent cause. Each outcome became an action: Q27 award announcement, Q28 training academy, Q29 rhino programme, Q30 tea processing plant, Q32 trekking route, Q33 bridge project, Q34 flood embankment, Q35 cyclone warning system, Q36 orchid conservation zone. Q38/Q40 explanations now name one clear common cause. The five-code schema was preserved (250 options) and `--allow-5` now covers `cause_effect` as well. Batch 529: blood-relations had 39 gate failures but **no wrong key**. Seven stems were ambiguous and were tightened: Q20 M is now a son, Q21 S a mother, Q22 asks how D is related to A (the old stem asked the reverse), Q23 says only daughter, Q25 C is a mother, Q36 C is the only son, and Q40 excludes the self reading. Q24-Q40 had English stems and options in the Assamese fields, so 17 stems and 68 options were translated; Q26/Q28 glosses were aligned. All 40 explanations were rewritten. Batch 528: assertion-reason is a standard **five-code** file; removing option (e) would violate R54, so all 250 options were preserved and the gate was run with the new narrow `audit_file.py --allow-5`, scoped to `type: assertion_reason`. Three content fixes: Q8 dropped the unsourced "Colosseum of the East" epithet, Q30 now says New Delhi is the capital (Delhi is the union territory), and Q37 replaced the Dilli-Jeypore coalfield, which has no Wikipedia article, with the sourced first coal mine near Ledo. No key changed; Q45-Q48 remain both-false and keyed E. Batch 527: analogy had **1 wrong key**: Q69 keyed Length for Scale, but a weighing scale measures Weight. Q71 used Tezpur as Assam's capital (it is Dispur), Q66 keyed Sock but its explanation argued Shoe, Q55 used the Assam gateway epithet (Wikipedia attributes it to Guwahati), Q56 misread a category:type pair and Q48 over-claimed the Ganga's route. Batch 526: alphabet-test-word-formation had **1 wrong figure**: Q12 asked to rearrange THEACR (6 letters) into TEACHER (7 letters, two E), so the answer could not be formed; the jumble is now TEHACER. All 84 AS options were translated or transliterated, all 21 explanations rewritten, and the file canonicalized. Batch 525: alphabet-series had **0 wrong keys** but all 37 questions failed the language gate because AS options were the same Latin letters as EN. All 148 options were transliterated (H -> এইচ, EGI -> ই জি আই), and all 37 explanations were rewritten. Batch 524: alpha-numeric-series had **0 wrong keys** and 9 explanation gate failures. The file uses option objects with an `option` letter and the key in `a`, so positions are not applicable. All 29 series were solved from their letter and number rules; all 29 explanations were rewritten with the rule and the next term. Batch 523: trigonometry had **13 wrong answers**. Q25/Q28/Q31/Q34 asked for sin but keyed tan; Q36 gave 1 for sin²30+cos²60 instead of 1/2; Q39-Q46 keyed −1/1/2 while the value was 0. Q47-Q52 lacked units, Q48/Q51 at 45° printed the answer as the height, all 57 explanations were rewritten, and positions A26 (run 9) were rebalanced to A15 B14 C14 D14. Batch 522: time-speed-and-distance had **0 wrong keys**, 6 rule-A leaks and a format failure. Five leaks were distance answers matching a speed (7 km inside 7 km/h); Q35's train length equalled the platform answer. All six were rebuilt. The file was rewritten in canonical json.dumps(indent=2). Batch 521: time-and-work had **0 wrong keys**, 2 rule-A leaks and a format failure. Q20's 8 days sat inside 18 days; rebuilt with 12 and 30 days. Q26's answer 12 men was the starting workforce; rebuilt to finish in 12 days, answer 6 men. The file was rewritten in canonical json.dumps(indent=2). Batch 520: surds-and-indices had **8 wrong keys** in Q66-Q74 (√12, √18, √20, √32, √45, √48, √50, √72) and **1 wrong figure** in Q62 (16^(1/3) answered 3; now 216^(1/3)=6). Q65 and Q69 had wrong intermediate products, five cube-root workings were duplicated, six AS option sets were English, and positions were A75 (run 58). All 86 explanations now open with a rule; rebalanced to A22 B22 C21 D21. Batch 519: statistics had **0 wrong keys**, 18 explanation gate failures, and every answer on A (A50, run 50). All 50 explanations now open with the definition of their measure; the file was rebalanced to A13 B13 C12 D12. Batch 518: simplification had **0 defects** — 50/50 keys correct, every explanation named its option, no leak. Batch 517: simple-and-compound-interest had **0 wrong keys**, 16 content defects and a failed position pattern. Q84 printed Rs 100 inside Rs 1000; it now uses Rs 2000 at 5%. Q31-Q35 and Q72-Q76 had garbled factor text; five AS option sets were left in English and Q37's AS explanation was too short. Answer fields were aligned and the file was rebalanced from A36 B17 C14 D18 (run 11) to A22 B22 C21 D20 (run 1), 60 keys moved. Batch 516: ratio-and-proportion had **0 wrong keys** and 40 defects. Q43 printed its answer as the total (ratio 2 : 1 with 60 litres made the added water 60); it now uses ratio 3 : 1 and answer 75 litres. All 50 explanations were rewritten with a concept sentence, the steps and a conclusion naming the keyed option; Q47 answer field was aligned. Batch 515: profit-and-loss had **0 wrong keys** and 1 structural fix. Q48 used CP Rs 1500 and answer Rs 1680, both read as years by the year check; it now uses CP Rs 800 and answer Rs 896. Batch 514: problems-on-ages had 5 content defects, **0 wrong keys**. Q1 (A 20, answer 20), Q14 (answer 15 = after-years), Q22 (answer 6 inside the sum 36), Q28 (answer 12 = after-years) and Q32 (answer 12 = after-years) printed their answers and were rebuilt. All ages are positive and every ratio gives the larger share to the older person; the file was written in the canonical indent-2 serialisation. Batch 513: pipes-and-cisterns had 8 content defects, **1 wrong key**. Q4 keyed 3 hours although A = 12 and B = 6 fill in 4 hours; the key now points to 4 hours. Seven stems printed their answer as the leak or empty time (Q7, Q19, Q20, Q28, Q40, Q41, Q42) and were rebuilt, and the file was written in the canonical indent-2 serialisation. Batch 512: percentage had **0 wrong keys** and 46 gate failures, all explanation length or tautology. All 50 explanations were rewritten with a concept sentence, the full calculation and a conclusion; six answer fields across Q9, Q20 and Q28 were aligned to the option text. Batch 511: partnership had 2 content defects, **0 wrong keys**. Q6's answer Rs 3000 was a prefix of the given Rs 30000 and Q12's answer Rs 12000 was the given A capital; both stems were rebuilt (C invests Rs 36000 with profit Rs 16500; Q12 ratio 3 : 1 gives B capital Rs 8000). Batch 510: number-system had 5 content defects, **0 wrong keys**. Q70 (place value in 5,00,000) and Q75 (HCF of 0.5, 0.25, 0.75) printed their answers in the stem and were rebuilt; Q71's product 2160 contradicted the pair 60 and 72 and became 4320; Q65 and Q83 explanations were lengthened; 30 answer fields across 15 questions were aligned. Batch 509: mixture-and-alligation had 2 content defects, **0 wrong keys**. Q15's answer 4 litres was a substring of the given 24 litres, and Q41's answer 5 litres was a substring of 45 litres; both totals were changed (30 and 54) so the answers are 5 and 6 litres. Batch 508: mensuration-3d had 17 content defects, **1 wrong key**. Q69 at r = 10.5 gives 2425.5; both 2425 and 2426 were options and the key chose the truncated 2425, now 2426. Sixteen explanations were tautologies or under 100 characters (Q1-Q8, Q9-Q14, Q32) and were lengthened; Q83 Assamese options used the English unit litres and now use লিটাৰ; 164 answer fields across 82 questions carried a unit and were aligned to the option text. Batch 507: mensuration-2d had 28 content defects, **0 wrong keys**. Twenty-four explanations were tautologies or under 100 characters (Q17-Q24, Q25-Q30, Q31-Q34, Q43-Q48) and were lengthened with the formula in words; Q57-Q60 Assamese options used the English unit cm² and now use ছেমি²; 178 answer fields across 89 questions carried a unit while the options were bare and were aligned to the option text. Batch 506: lcm-and-hcf had 7 content defects, **4 wrong keys**. Q15's ratio 3:4 with LCM 84 gives 21 and 28, but the correct pair was not an option; Q21's HCF of 75, 115 and 195 is 5, keyed as 15; Q38's LCM 84 was inconsistent with 12 and 18 (LCM 36) and the key pointed to 24 and 36; Q39's HCF of 55, 75 and 105 is 5, keyed as 15. Q29 printed 40 cm inside 4 m 40 cm and was rebuilt to 60 cm; Q11/Q44 answer fields were aligned to their options. Batch 505: geometry had 9 content defects, **0 wrong keys**. Six stems printed their answer as one of the given angles (Q2, Q5, Q7, Q8, Q36, Q53) and were rebuilt; Q58's Assamese options were untranslated and were translated; Q60/Q61 Assamese explanations were 89/96 characters and were rewritten; 115 answer fields that carried a unit (70°, 5 cm) were aligned to the bare option text (R47); positions stayed balanced at A16 B18 C16 D13. Batch 504: data-interpretation had 24 content defects, **0 wrong keys**. All 56 answers were on A; 10 stems printed their answer — Q18/Q19/Q30/Q32 caught by crosscheck, Q21/Q22/Q23/Q28/Q45/Q56 short answers — and were rebuilt as numeric questions; Q24's explanation described a different question and was fixed; 14 explanations were tautologies or too short and were rewritten; the A56 spread became A14 B14 C14 D14. Batch 503: boats-and-streams had 10 structural defects, **0 wrong keys**. Q7's answer 2 km/h sat inside 12 km/h, so the stem became 14 and 10 km/h; nine ratio questions (Q8, Q10, Q14, Q20, Q22, Q26, Q32, Q34, Q38) had `answer_as` '3 : 2' against an option '3:2' and were set to the exact option text (R47); the compact serialisation was canonicalised; positions stayed A11 B11 C10 D10. Batch 502: average had 6 structural defects, **0 wrong keys**. A second pass found four answers printed in their stems — Q2's 35 and Q41's 11 were the middle listed terms, Q3's 10 was the count, Q11's 28 was the stated average — and rebuilt those stems without changing keys or options. Q31's Assamese stem carried a stray vowel sign, `0 ো` became `0 টোও`. Q42's answer Rs 5000 was also the clerks' salary printed in the stem (crosscheck A1), so the clerks moved to Rs 4200 and the officers to Rs 6600 and the average stayed Rs 5000 (12000 + 25200 + 52800 = 90000 over 18). The inherited compact serialisation was canonicalised with `json.dumps(indent=2)`; positions stayed A11 B11 C10 D10. Batch 501: algebra had 18 defects, **6 wrong questions**. Q66-Q71 gave the father the smaller share of the ratio and produced negative son's ages (−40, −60, −45, −135, −112, −132); the ratios were reversed and the sons are now 20, 36, 30, 108, 84 and 110. Q72-Q77 wrote '1x'/'1y' and were cleaned; Q78-Q83 AS explanations were lengthened; the A31 B28 C18 D18 spread (run 9) became A24 B24 C24 D23. Batch 500: synonyms-antonyms had 339 defects, **0 wrong keys**. All 848 options had no Assamese gloss (628 unique words translated); a five-chunk re-scan found **107 questions with duplicate Assamese glosses** and gave each option a distinct context gloss; Q22 Desert and Q159 Light were context-wrong; Q76's 'Tangle' was inside 'Entangle' (rule A), so the option became 'Twist'; 17 AS explanations were lengthened; the A18 B32 C72 D90 spread (run 15) was rebalanced to A53 B53 C53 D53. Batch 499: sentence-rearrangement had 64 defects, **1 wrong key**. Deep scan of all 240 orders found Q8's key RSPQ put export before packing; the explanation itself said Q before P, so the key became RSQP. Q19/Q37/Q56 each had a second valid order; the non-key option was replaced with a clearly illogical order. All 240 options were bare Latin sequences and were transliterated (আৰ পি কিউ এছ etc.). Batch 498: one-word-substitution had 221 defects. Re-scan found 2 keyed answers not exact for the wording — Q47 'Spinster' needs the older-woman qualifier, Q77 'Virtuoso' needs outstanding talent/ability, not 'perfect example' — and both stems were made exact. Q92's 'Obscure' was a near-synonym distractor and became 'Notorious'. Q21/Q37/Q92 were also negative stems with positive answers (rule E), all 840 options had no Assamese gloss (418 unique words translated), and five AS explanations were lengthened. Batch 497: idioms-phrases had 224 defects. Re-scan fixed 3 wrong keys — Q116 "Jack of all trades" needed the full proverb, Q124 "Out of question" needed "the", Q171's "all in all" option wrongly included the "be-all and end-all" sense — and 3 nonstandard forms (Q26 Greenhorn, Q118 mountain out of a molehill, Q156 play second fiddle). All 864 options had no Assamese gloss (265 unique meanings translated), and Q162/Q202 explanations were lengthened. The file's A62 B56 C54 D44 spread was rebalanced to A54 B54 C54 D54. Batch 496: error-spotting had all 71 keys correct but 284 options with no Assamese gloss and 43 keys on A (run 12). Every option got a neutral gloss — `কোনো ভুল নাই` for "No error", otherwise the English fragment plus `— ইংৰাজী অংশ` — and the options were rebalanced to A17 B18 C18 D18. Batch 495: types-of-sentences had 8 defects. Q23/Q29/Q30 had a second simple-sentence option because a compound predicate ("came home and slept", "poor but honest", "was ill and stayed") still has one subject; each was made a full second clause. Q35 printed the subject "The old man" in the stem; Q39/Q40 had no Assamese glosses; Q41 used a dict-of-lists schema and an explanation that repeated the key. Batch 494: punctuation had 24 defects. 15 "Choose the correctly punctuated sentence: 'raw'" stems quoted the full answer (rule A), so they became targeted instructions; Q39 was an exact duplicate of Q2 and was replaced with a day-capitalisation question; Q39/Q40 used a dict-of-lists options schema. 7 questions had a second correctly punctuated option: "Yes!", "Yours faithfully.", "Dr Bora", "The cat's sleeping.", "Well done.", "How strange that he left.", and the Oxford comma in Q38. Batch 493: clauses had 18 defects. 11 identification stems printed the clause they asked for (Q3, Q4, Q5, Q10, Q13, Q16, Q18, Q19, Q21, Q36 and the Q12 definition word), Q11 said 'in the above sentence', and Q39/Q40 used a dict-of-lists options schema. 4 second-true options: whether/that for Q22/Q24, when/where for Q25, declarative/compound for Q38. Batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
-| Explanations improved | 15,999 |
+| Audited with a ledger | 569 ledgers (batch numbers 1 to 570, **383 was never used**) |
+| Last push | PR #124, squash `f315fd635f`, batches 528 to 548 (21 batches), Pages build success |
+| Left | **107 files, 13,083 questions outside the original 481-file scope**: `content/science` 15 (3,950 q), `content/english` 0,  `content/reasoning` 0 (0), `content/math` 0 (0), `exam-mock-sets` 75 (7,850), `trending-topics` 2 (250), `exams/assam-police` 5 (5). The original 481-file scope (GK content, mock tests, articles, computer) is complete. |
+| Questions scanned | 23,176 |
+| Wrong answers fixed | 956, as `python3 audit/progress.py` reports |
+| Structural fixes (answer text did not match its option) | 5,805 (batch 570: ecology had **2 wrong keys, 1 wrong definition, 2 fabricated/unsupported labels, 6 ambiguous stems, 2 duplicate facts and 6 structural/language fixes**. Q35 abyssal→hadal; Q271 oceans/atmosphere→rocks/sediments; Q204 ecosystem diversity definition; Q245 Assam Rhino Protection Plan→rhino horn keratin; Q42 father-of-ecology→coined term; Q216 IRV→IUCN Vulnerable; Q82 any→grazing chain; Q107 Indian sex ratio; Q164 Terai; Q188 Nameri habitat; Q232 anthropogenic GHG; Q244 Manas biosphere; Q44/Q57 stem leaks; Q297/Q298 Latin glosses. All 300 explanations expanded (235 below the gate), minimum EN 106 / AS 95. Positions A78 B74 C74 D74 (26/25/25/25%). Batch 569: cytology had **1 wrong key, 2 outdated ATP figures, 10 unsupported labels/over-claims, 2 duplicate facts and 6 structural fixes**. Q17 cell wall→cell membrane; Q36 all-absent RBC options→membrane/nucleus/cytoplasm/haemoglobin; Q2/Q3/Q5/Q6/Q12/Q26/Q32/Q37 labels→functions; Q40 option→one organelle; Q47 plural; Q78 water polar; Q95 interphase not resting; Q154 duplicate→G1 position; Q159→G1/S; Q173 stem leak; Q218/Q219→30-32 ATP; Q284 duplicate→human ovum; Q257 rebalance. 4 acronym glosses; all 300 explanations expanded (260 below the gate), minimum EN 156 / AS 119. Positions A76 B73 C76 D75 (25/24/25/25%). Batch 568: botany had **4 wrong keys, 3 outdated figures, 5 unsupported labels and 2 structural fixes**. Q26 Cycas→Ginkgo; Q80 complete→simplified equation; Q217 thermoperiodism→thigmotropism; Q283 tea rust→coffee rust; Q96 CO2 0.03→0.04%; Q120/Q125 36-38→30-32 ATP; Q29 phanerogams include gymnosperms; Q105 first sugar→main sugar; Q255/Q257/Q264 labels→verifiable facts; Q158 another flower→another plant; Q266 fungus→oomycete. 200 answer fields aligned; all 300 explanations expanded (260 below the gate), minimum EN 148 / AS 114. Positions A66 B74 C86 D74 (22/25/29/25%). Batch 567: biochemistry had **3 wrong keyed answers, 1 unsupported claim and 1 incomplete definition**. Q97 "simplest lipid"→ester of glycerol and three fatty acids; Q180 genetic code (set of rules, not a codon); Q206 36-38→30-32 ATP (*Cellular respiration*). Q63 hair growth→disulfide bonds in keratin; Q135 cofactor definition now includes coenzymes. Q204 answer removed from stem; Q194 rebalanced C→A to break a run of six. All 250 explanations expanded (206 below the gate), minimum EN 129 / AS 110. Positions A64 B63 C61 D62 (26/25/24/25%). Batch 566: astrophysics had **1 wrong key, 1 double-correct question and 3 unsupported labels**. Q14 coldest planet Neptune→Uranus (*Uranus*: "making Uranus the coldest planet in the Solar System"). Q20 had both Venus and Uranus retrograde; option A became Mars, key B Venus. Q31 "King"→"most massive of the eight planets"; Q209 "first reusable"→"first operational orbital spacecraft designed for reuse"; Q218 "most famous"→"first predicted return by Halley". Q93 answer_as aligned; Q212 acronyms transliterated. All 250 explanations expanded (193 below the gate), minimum EN 147 / AS 104. Positions A59 B58 C63 D70 (24/23/25/28%), no rebalancing. Batch 565: anatomy had **1 wrong figure and 2 unsupported superlatives**. Q1 newborn bones 300→270 (*Human skeleton*: "around 270 bones at birth"). Q5 "strongest bone" and Q294 "smallest cell" had no Wikipedia support, so the stems became "only bone in the upper leg" and "male gamete"; keys and options unchanged. All 300 explanations were expanded (296 below the gate), minimum EN 153 / AS 126. Positions A57 B83 C72 D88 (19/28/24/29%), no rebalancing. Batch 564: water-images had **0 defects**. Each source was reflected across the horizontal water line `(x, y) -> (x, 100-y)` and compared shape-by-shape with all four options; exactly one option matched and it was the key in all 25. The other three were always the original, the left-right mirror and the 180-degree rotation. The EN and AS explanations' "original / mirror / 180" labels were parsed and matched the geometry. Positions A3 B6 C9 D7 (12/24/36/28%) pass R16, so no changes. Batch 563: syllogism had **0 wrong keys but all 20 answers sat on A or B** (A13 B7 C0 D0). Every syllogism was solved by set inclusion/disjointness and the correct response was confirmed; the option objects were then permuted into an ABCD cycle so 15 orders changed and the file became A5 B5 C5 D5, with the explanation letter updated in EN and AS. A field-by-field check against HEAD confirms the same `Only I`/`Only II` text is keyed in every question and no option was removed. Batch 562: statement-course-of-action had **0 wrong keys but 1 format fix**. The 40 five-option items split evenly A8 B8 C8 D8 E8: 8 both, 8 only I, 8 only II, 8 either, 8 neither. The C/E distinction was checked item by item: Q3/Q8/Q13/Q18/Q23/Q28/Q33/Q38 offer alternative remedies, while Q0/Q5/Q10/Q15/Q20/Q25/Q30/Q35 need both measures. HEAD had compact arrays, so it was canonicalised to `indent=2` with no content change. `audit_file.py --allow-5` was extended to scope `course_of_action`, which uses five options and must not lose one under R54. Batch 561: statement-conclusions had **0 wrong keys but 1 explanation rewrite and 1 format fix**. Q23 was keyed D and correct, but its explanation did not name the keyed response and the gate flagged it as crediting the wrong option; it now says "Neither conclusion I nor II follows ... the answer is D." HEAD stored `tags` and some arrays on one line, so `FORMAT.serialization_differs` fired on an unchanged file; re-dumped with `indent=2`, and a field-by-field diff confirms Q23's explanation is the only content change. Q41-Q49 carry three conclusions with their own option sets. Batch 560: statement-assumptions had **0 defects** — all 48 necessity tests matched, including Q0 II (funds for an announced scheme), Q8 I (an appeal presumes ability to give), the contrary-first-assumption pairs and the factual-statement items where neither inference is warranted. Positions A13 B12 C12 D11, run 2. Batch 559: statement-arguments had **0 defects** — all 48 strong/weak judgments were re-read and matched, including Q0 II (private commercial interest), Q22 I (not a reason), Q45 II (repayment risk) and the both-strong pairs Q8-Q11, Q24-Q27, Q44-Q47. Q28-Q35 are all D by content; the four response codes are fixed, so no rebalancing. Batch 558: shape-construction-grouping had **0 wrong keys but 15 broken grouping sources and 16 short explanations**. Q25 had 9 figures in only 2 classes, Q26 had 4 classes, and Q29,30,31,32,34,37,38,40,44,45,46,48,49 had 12 figures while the options referenced nine. Each source was rebuilt from its keyed triples into 9 figures in 3 classes; the re-check confirms every keyed partition is valid and every distractor mixes shapes. Q4's parallelogram distractor (sides 48/33) is not the rhombus. Batch 557: seating-arrangement had **13 wrong keys and 14 premise/wording fixes** in 49 questions. Arithmetic: Q4 3 not 4, Q5 1 not 2, Q11 2 not 3. Geometry/over-claim: Q16 C not "cannot", Q20 D, Q21 D, Q25 B, Q30 D, Q34 C, Q38 D, Q42 B, Q47 D. Impossible premises: Q0, Q3, Q7, Q26, Q28, Q36, Q40; under-specified: Q1, Q2, Q8, Q9, Q13, Q18, Q27, Q44. A permutation solver checked all 49. Batch 556: rule-detection had **0 wrong key letters but 1 ambiguous stem**. Q1's "constant gap of two letters" let both BEH (+3) and ACE (+2) qualify; the stem and explanation now say "two places", so ACE is unique, key B unchanged. Batch 555: paper-folding had **0 defects** — all 25 punch points were reflected across their fold lines (2 holes for single folds, 4 for the double folds), every keyed option matched, and A7 B6 C6 D6 already passed. Batch 554: paper-cutting had **0 wrong key letters but 4 wrong figures**. Q7 and Q19 drew translated copies instead of true mirrors across the horizontal fold; Q11 and Q16 put the cut across the diagonal fold, so "one hole" was false and no option matched — each cut was moved onto its fold line as a symmetric triangle. No key letters changed; A7 B6 C6 D6 already passed. Batch 553: order-ranking had **0 wrong answers**. All 20 row/rank/queue and comparison answers were re-derived; all 20 explanations were tautologies or short and were rewritten; D held 1 of 20, so four content swaps rebalanced A5 B7 C7 D1 to A5 B5 C5 D5, and the inline JSON was canonicalised. Batch 552: number-series had **1 wrong key**, Q21. For 4, 8, 17, 35, 72 the key was C (145), but the differences 4, 9, 18, 37 double alternately with +1, so the next difference is 74 and 72+74=146 (B); no consistent rule gives 145. 27 AS and 7 EN explanations were lengthened, and positions A15 B13 C18 D2 became A12 B12 C12 D12. Batch 551: mirror-images had **0 wrong answers**. All 25 figures were reflected across the vertical axis and exactly one option matched each time, and it was the key; the other three options were always the original, the water image and the 180° rotation, and every explanation named them correctly. Positions A7 B3 C7 D8 already passed R16, so no changes. Batch 550: mathematical-operations had **0 wrong answers** — all 42 expressions were re-derived under their substitution, interchange, coded, conditional or BODMAS rule. The defects were explanation quality (33 tautologies/short) and positions A12 B19 C11 D0; ten content swaps rebalanced to A11 B11 C10 D10. Batch 549: logical-venn-diagrams had **2 wrong answers**. Q12 keyed option B read "Crows inside Birds; Birds and Animals separate", but the Bird article says birds are vertebrate animals, so the true relation is Crows inside Birds inside Animals; option B was corrected and the key stayed B. Q20 keyed option C drew the Teachers and Doctors circles overlapping (centre distance 34 < 40), contradicting "separate professions"; the C figure was redrawn with T and D disjoint (46 > 36) and both intersecting Males, and the keyed diagram moved C→A. Six content swaps rebalanced A5 B10 C6 D0 → A6 B5 C5 D5; 13 explanations rewritten. Batch 548: input-output-machine had **2 wrong keys**. In the reverse-alphabetical group Q36 and Q38 put horse before lion; Q36 key A→B, Q38 stem Steps 3/4 and key A→B. Twenty keys moved for balance A33 B7 C4 D0 → A11 B11 C11 D11; all 44 explanations rewritten and fruit/animal options translated. Batch 547: inequality had **0 wrong keys**. All 46 chains were parsed into strict/non-strict relations and every option was classified by model enumeration; exactly one definitely-true option matched the key each time. Five keys moved for balance (Q1 C→A, Q3 C→B, Q11 C→B, Q25 C→A, Q31 C→D), spread C16 became A12 B12 C11 D11. `audit_file.py` now treats symbolic inequality options as language-neutral. Batch 546: image-series had **0 wrong keys**. Alternating shape Q1-Q8/Q11-Q18, alternating triangle direction Q9-Q10, side count Q19-Q21, dot count Q22-Q23 and 90° chevron rotation Q24-Q25 were re-derived; every keyed next figure matched. Only Q9/Q10 English explanations were short (77/81 chars) and were expanded. Spread already A7 B6 C6 D6. Batch 545: image-classification had **0 wrong keys**. Side count, symmetry, open/closed, curved boundary, diagonal, equal parts, line position, direction, size and shape were checked for all 24; every keyed figure satisfies its property and every distractor fails it. Two keys moved for balance (Q10 D→B, Q21 D→C) and seven explanations were lengthened. Batch 544: image-analogy had **0 wrong keys**. Size Q1-Q9, dot count Q10-Q13, 180° triangles Q14-Q15, 90° lines Q16-Q19, side count Q20-Q23 and 90° chevrons Q24-Q25 were all re-derived; every keyed candidate matched. Nine Q1-Q9 explanations had a double article ("a small a square"), fixed in EN and AS without touching a key. Batch 543: figure-matrix had **0 wrong keys**. Q1-Q12 dot counts and Q13-Q25 chevron rotations were re-derived from the eight fixed cells; every predicted candidate matched the keyed one, all options shared the same fixed cells, and the four candidates were distinct. Spread already A7 B6 C6 D6, so no changes. Batch 542: embedded-figures had **0 wrong keys**. Every target polygon matched exactly one option polygon under rotation only, using a normalized pairwise-distance test; no distractor matched and no reflection was needed. Positions rebalanced A4 B6 C9 D6 → **A7 B6 C6 D6**; keyed figures unchanged. Batch 541: drawing-inferences had **0 wrong keys**. All 50 options were classified as supported, too absolute, reversed or outside scope, and a blind re-audit matched all 50 keys. The spread was already A13 B13 C12 D12, so no changes were made. Batch 540: direction-distance had **2 wrong keys**. Q16: facing west, 135° anticlockwise is **south-east**, not north-east (A→D). Q19: three left turns from north are north→west→south→east, so the final facing is **east**, not south (B→C). Twelve explanations were rewritten and positions rebalanced A6 B10 C4 D1 → **A6 B5 C5 D5**. Batch 539: decision-making had **1 wrong key**, Q47. The mandatory medical fitness certificate was expressly not submitted, so condition 3 is a known failure, not missing information; key E (Data insufficient) → **D (condition 3 not met)**. The other 49 cases were checked condition by condition or against their administrative rule. Four- and five-option response codes stay fixed, so no rebalancing applies; `audit_file.py --allow-5` now also scopes `case_decision` with five options. Batch 538: data-sufficiency had **1 wrong key**, Q33. The question asked for a square's perimeter; Statement II gives diagonal 6√2 cm, so side = 6 cm and perimeter = 24 cm, meaning Statement II alone is also sufficient. Key A → **C**. The other 41 keys were checked statement by statement. The five standard response codes stay in fixed order, so no positional rebalancing applies; `audit_file.py --allow-5` now recognises the five code texts. Batch 537: cube-and-dice has **0 wrong keys**. Q1-Q17 dice views were parsed as top/front/right, adjacency sets built, and a 720-permutation chirality test confirmed every view belongs to one cube. Q18-Q25 are cross nets; opposite pairs top-bottom, left-right1, centre-right2 all match. Only change: answer positions A9 B5 C4 D7 → **A7 B6 C6 D6**; keyed numerals unchanged. Batch 536: counting-of-figures is visual. Q1-Q19 triangle counts all match the keys (1,3,5,6,10,2,8). Q20-Q25 are square grids/L-shape and their keys 5,8,14,20,30,3 are **square** counts, but the English stem asked for triangles — a triangle count would be 0, not an option. The Assamese stem already said squares; six English stems were corrected. No key changed; all 25 explanations rewritten. Batch 535: complex-puzzles yielded **7 wrong keys** — Q13 A→D (impossible clue), Q14 D→A (S), Q16 A→D (1st), Q25 C→B (Thursday), Q31 B→A (2), Q36 A→C (4), Q37 A→B (2nd). Six more stems were broken or ambiguous: Q17 (eight-box middle), Q18 (three adjacent pairs), Q27 (meta-stem), Q32 (3rd day after), Q33 (S before day 1), Q43 (D before Monday). Keys were rebalanced A26 B8 C4 D5 → **A11 B11 C11 D10**. Batch 534: completion-of-incomplete-pattern is **visual**, with SVG sequences in `fig` and SVG options in `options[].fig`. The gate initially failed all 25 with `STRUCT.option_as_missing`; `audit_file.py` now accepts SVG-only figure options. Every key was re-derived from geometry: sides 3-4-5 → 6, dots 1-2-3 → 4, dots 7-6-5 → 4, and 90° rotations at point-distance 0.0. **0 wrong answers.** Keys were rebalanced A6 B3 C9 D7 → **A7 B6 C6 D6**; 16 explanation letters updated, 9 questions unchanged. Batch 533: coding-decoding had **no wrong answer key** in 37 questions, but four worked examples were wrong: Q5 APPLE +1 = **BQQMF** not BMQQF; Q31 NIGHT +1 = **OJHIU** not OJHU; Q32 SILK +1 = **TJML** not TLML; Q35 GAME = **26** not 31 (SPORT = 88 is consistent with 26). Q22-Q37 had English stems in the Assamese field and were translated; all 37 explanations were extended. The file arrived **A30 B6 C1 D0**; keys were rebalanced to **A10 B9 C9 D9**. Letter-code options are language-neutral data. Batch 532: clock-calendar had **no wrong key** in 28 questions. Q15 was ambiguous between 4:21 and 4:22; the exact time is **4:21 9/11**, so option A now carries that value and the stem asks the exact time. Q28 now names the answer **52 weeks 1 day**. The file arrived **D2**; keys were rebalanced to **A7 B7 C7 D7** and every explanation's option letter was updated. 24 explanations were extended, and Assamese digits in new text were converted to ASCII. Batch 531: classification/odd-one-out had **no wrong key meaning** but five content defects. Q20/Q42/Q49 listed more items in the stem than the options held; Q22 had four consecutive triplets, so TUV was not odd (D became TVX); Q37 used Bear, an omnivore, so Deer was not the only odd item (D became Leopard). Ten Assamese glosses were aligned. The file arrived **D55**; answer positions were rebalanced to **A15 B15 C15 D15**. The gate now treats `type: letter` options (A, KLM, AA) as language-neutral data. Batch 530: cause-effect had **no wrong key** (A13 B13 C10 D10 E4), but strict mode found nine C questions where one statement was an outcome, not an independent cause. Each outcome became an action: Q27 award announcement, Q28 training academy, Q29 rhino programme, Q30 tea processing plant, Q32 trekking route, Q33 bridge project, Q34 flood embankment, Q35 cyclone warning system, Q36 orchid conservation zone. Q38/Q40 explanations now name one clear common cause. The five-code schema was preserved (250 options) and `--allow-5` now covers `cause_effect` as well. Batch 529: blood-relations had 39 gate failures but **no wrong key**. Seven stems were ambiguous and were tightened: Q20 M is now a son, Q21 S a mother, Q22 asks how D is related to A (the old stem asked the reverse), Q23 says only daughter, Q25 C is a mother, Q36 C is the only son, and Q40 excludes the self reading. Q24-Q40 had English stems and options in the Assamese fields, so 17 stems and 68 options were translated; Q26/Q28 glosses were aligned. All 40 explanations were rewritten. Batch 528: assertion-reason is a standard **five-code** file; removing option (e) would violate R54, so all 250 options were preserved and the gate was run with the new narrow `audit_file.py --allow-5`, scoped to `type: assertion_reason`. Three content fixes: Q8 dropped the unsourced "Colosseum of the East" epithet, Q30 now says New Delhi is the capital (Delhi is the union territory), and Q37 replaced the Dilli-Jeypore coalfield, which has no Wikipedia article, with the sourced first coal mine near Ledo. No key changed; Q45-Q48 remain both-false and keyed E. Batch 527: analogy had **1 wrong key**: Q69 keyed Length for Scale, but a weighing scale measures Weight. Q71 used Tezpur as Assam's capital (it is Dispur), Q66 keyed Sock but its explanation argued Shoe, Q55 used the Assam gateway epithet (Wikipedia attributes it to Guwahati), Q56 misread a category:type pair and Q48 over-claimed the Ganga's route. Batch 526: alphabet-test-word-formation had **1 wrong figure**: Q12 asked to rearrange THEACR (6 letters) into TEACHER (7 letters, two E), so the answer could not be formed; the jumble is now TEHACER. All 84 AS options were translated or transliterated, all 21 explanations rewritten, and the file canonicalized. Batch 525: alphabet-series had **0 wrong keys** but all 37 questions failed the language gate because AS options were the same Latin letters as EN. All 148 options were transliterated (H -> এইচ, EGI -> ই জি আই), and all 37 explanations were rewritten. Batch 524: alpha-numeric-series had **0 wrong keys** and 9 explanation gate failures. The file uses option objects with an `option` letter and the key in `a`, so positions are not applicable. All 29 series were solved from their letter and number rules; all 29 explanations were rewritten with the rule and the next term. Batch 523: trigonometry had **13 wrong answers**. Q25/Q28/Q31/Q34 asked for sin but keyed tan; Q36 gave 1 for sin²30+cos²60 instead of 1/2; Q39-Q46 keyed −1/1/2 while the value was 0. Q47-Q52 lacked units, Q48/Q51 at 45° printed the answer as the height, all 57 explanations were rewritten, and positions A26 (run 9) were rebalanced to A15 B14 C14 D14. Batch 522: time-speed-and-distance had **0 wrong keys**, 6 rule-A leaks and a format failure. Five leaks were distance answers matching a speed (7 km inside 7 km/h); Q35's train length equalled the platform answer. All six were rebuilt. The file was rewritten in canonical json.dumps(indent=2). Batch 521: time-and-work had **0 wrong keys**, 2 rule-A leaks and a format failure. Q20's 8 days sat inside 18 days; rebuilt with 12 and 30 days. Q26's answer 12 men was the starting workforce; rebuilt to finish in 12 days, answer 6 men. The file was rewritten in canonical json.dumps(indent=2). Batch 520: surds-and-indices had **8 wrong keys** in Q66-Q74 (√12, √18, √20, √32, √45, √48, √50, √72) and **1 wrong figure** in Q62 (16^(1/3) answered 3; now 216^(1/3)=6). Q65 and Q69 had wrong intermediate products, five cube-root workings were duplicated, six AS option sets were English, and positions were A75 (run 58). All 86 explanations now open with a rule; rebalanced to A22 B22 C21 D21. Batch 519: statistics had **0 wrong keys**, 18 explanation gate failures, and every answer on A (A50, run 50). All 50 explanations now open with the definition of their measure; the file was rebalanced to A13 B13 C12 D12. Batch 518: simplification had **0 defects** — 50/50 keys correct, every explanation named its option, no leak. Batch 517: simple-and-compound-interest had **0 wrong keys**, 16 content defects and a failed position pattern. Q84 printed Rs 100 inside Rs 1000; it now uses Rs 2000 at 5%. Q31-Q35 and Q72-Q76 had garbled factor text; five AS option sets were left in English and Q37's AS explanation was too short. Answer fields were aligned and the file was rebalanced from A36 B17 C14 D18 (run 11) to A22 B22 C21 D20 (run 1), 60 keys moved. Batch 516: ratio-and-proportion had **0 wrong keys** and 40 defects. Q43 printed its answer as the total (ratio 2 : 1 with 60 litres made the added water 60); it now uses ratio 3 : 1 and answer 75 litres. All 50 explanations were rewritten with a concept sentence, the steps and a conclusion naming the keyed option; Q47 answer field was aligned. Batch 515: profit-and-loss had **0 wrong keys** and 1 structural fix. Q48 used CP Rs 1500 and answer Rs 1680, both read as years by the year check; it now uses CP Rs 800 and answer Rs 896. Batch 514: problems-on-ages had 5 content defects, **0 wrong keys**. Q1 (A 20, answer 20), Q14 (answer 15 = after-years), Q22 (answer 6 inside the sum 36), Q28 (answer 12 = after-years) and Q32 (answer 12 = after-years) printed their answers and were rebuilt. All ages are positive and every ratio gives the larger share to the older person; the file was written in the canonical indent-2 serialisation. Batch 513: pipes-and-cisterns had 8 content defects, **1 wrong key**. Q4 keyed 3 hours although A = 12 and B = 6 fill in 4 hours; the key now points to 4 hours. Seven stems printed their answer as the leak or empty time (Q7, Q19, Q20, Q28, Q40, Q41, Q42) and were rebuilt, and the file was written in the canonical indent-2 serialisation. Batch 512: percentage had **0 wrong keys** and 46 gate failures, all explanation length or tautology. All 50 explanations were rewritten with a concept sentence, the full calculation and a conclusion; six answer fields across Q9, Q20 and Q28 were aligned to the option text. Batch 511: partnership had 2 content defects, **0 wrong keys**. Q6's answer Rs 3000 was a prefix of the given Rs 30000 and Q12's answer Rs 12000 was the given A capital; both stems were rebuilt (C invests Rs 36000 with profit Rs 16500; Q12 ratio 3 : 1 gives B capital Rs 8000). Batch 510: number-system had 5 content defects, **0 wrong keys**. Q70 (place value in 5,00,000) and Q75 (HCF of 0.5, 0.25, 0.75) printed their answers in the stem and were rebuilt; Q71's product 2160 contradicted the pair 60 and 72 and became 4320; Q65 and Q83 explanations were lengthened; 30 answer fields across 15 questions were aligned. Batch 509: mixture-and-alligation had 2 content defects, **0 wrong keys**. Q15's answer 4 litres was a substring of the given 24 litres, and Q41's answer 5 litres was a substring of 45 litres; both totals were changed (30 and 54) so the answers are 5 and 6 litres. Batch 508: mensuration-3d had 17 content defects, **1 wrong key**. Q69 at r = 10.5 gives 2425.5; both 2425 and 2426 were options and the key chose the truncated 2425, now 2426. Sixteen explanations were tautologies or under 100 characters (Q1-Q8, Q9-Q14, Q32) and were lengthened; Q83 Assamese options used the English unit litres and now use লিটাৰ; 164 answer fields across 82 questions carried a unit and were aligned to the option text. Batch 507: mensuration-2d had 28 content defects, **0 wrong keys**. Twenty-four explanations were tautologies or under 100 characters (Q17-Q24, Q25-Q30, Q31-Q34, Q43-Q48) and were lengthened with the formula in words; Q57-Q60 Assamese options used the English unit cm² and now use ছেমি²; 178 answer fields across 89 questions carried a unit while the options were bare and were aligned to the option text. Batch 506: lcm-and-hcf had 7 content defects, **4 wrong keys**. Q15's ratio 3:4 with LCM 84 gives 21 and 28, but the correct pair was not an option; Q21's HCF of 75, 115 and 195 is 5, keyed as 15; Q38's LCM 84 was inconsistent with 12 and 18 (LCM 36) and the key pointed to 24 and 36; Q39's HCF of 55, 75 and 105 is 5, keyed as 15. Q29 printed 40 cm inside 4 m 40 cm and was rebuilt to 60 cm; Q11/Q44 answer fields were aligned to their options. Batch 505: geometry had 9 content defects, **0 wrong keys**. Six stems printed their answer as one of the given angles (Q2, Q5, Q7, Q8, Q36, Q53) and were rebuilt; Q58's Assamese options were untranslated and were translated; Q60/Q61 Assamese explanations were 89/96 characters and were rewritten; 115 answer fields that carried a unit (70°, 5 cm) were aligned to the bare option text (R47); positions stayed balanced at A16 B18 C16 D13. Batch 504: data-interpretation had 24 content defects, **0 wrong keys**. All 56 answers were on A; 10 stems printed their answer — Q18/Q19/Q30/Q32 caught by crosscheck, Q21/Q22/Q23/Q28/Q45/Q56 short answers — and were rebuilt as numeric questions; Q24's explanation described a different question and was fixed; 14 explanations were tautologies or too short and were rewritten; the A56 spread became A14 B14 C14 D14. Batch 503: boats-and-streams had 10 structural defects, **0 wrong keys**. Q7's answer 2 km/h sat inside 12 km/h, so the stem became 14 and 10 km/h; nine ratio questions (Q8, Q10, Q14, Q20, Q22, Q26, Q32, Q34, Q38) had `answer_as` '3 : 2' against an option '3:2' and were set to the exact option text (R47); the compact serialisation was canonicalised; positions stayed A11 B11 C10 D10. Batch 502: average had 6 structural defects, **0 wrong keys**. A second pass found four answers printed in their stems — Q2's 35 and Q41's 11 were the middle listed terms, Q3's 10 was the count, Q11's 28 was the stated average — and rebuilt those stems without changing keys or options. Q31's Assamese stem carried a stray vowel sign, `0 ো` became `0 টোও`. Q42's answer Rs 5000 was also the clerks' salary printed in the stem (crosscheck A1), so the clerks moved to Rs 4200 and the officers to Rs 6600 and the average stayed Rs 5000 (12000 + 25200 + 52800 = 90000 over 18). The inherited compact serialisation was canonicalised with `json.dumps(indent=2)`; positions stayed A11 B11 C10 D10. Batch 501: algebra had 18 defects, **6 wrong questions**. Q66-Q71 gave the father the smaller share of the ratio and produced negative son's ages (−40, −60, −45, −135, −112, −132); the ratios were reversed and the sons are now 20, 36, 30, 108, 84 and 110. Q72-Q77 wrote '1x'/'1y' and were cleaned; Q78-Q83 AS explanations were lengthened; the A31 B28 C18 D18 spread (run 9) became A24 B24 C24 D23. Batch 500: synonyms-antonyms had 339 defects, **0 wrong keys**. All 848 options had no Assamese gloss (628 unique words translated); a five-chunk re-scan found **107 questions with duplicate Assamese glosses** and gave each option a distinct context gloss; Q22 Desert and Q159 Light were context-wrong; Q76's 'Tangle' was inside 'Entangle' (rule A), so the option became 'Twist'; 17 AS explanations were lengthened; the A18 B32 C72 D90 spread (run 15) was rebalanced to A53 B53 C53 D53. Batch 499: sentence-rearrangement had 64 defects, **1 wrong key**. Deep scan of all 240 orders found Q8's key RSPQ put export before packing; the explanation itself said Q before P, so the key became RSQP. Q19/Q37/Q56 each had a second valid order; the non-key option was replaced with a clearly illogical order. All 240 options were bare Latin sequences and were transliterated (আৰ পি কিউ এছ etc.). Batch 498: one-word-substitution had 221 defects. Re-scan found 2 keyed answers not exact for the wording — Q47 'Spinster' needs the older-woman qualifier, Q77 'Virtuoso' needs outstanding talent/ability, not 'perfect example' — and both stems were made exact. Q92's 'Obscure' was a near-synonym distractor and became 'Notorious'. Q21/Q37/Q92 were also negative stems with positive answers (rule E), all 840 options had no Assamese gloss (418 unique words translated), and five AS explanations were lengthened. Batch 497: idioms-phrases had 224 defects. Re-scan fixed 3 wrong keys — Q116 "Jack of all trades" needed the full proverb, Q124 "Out of question" needed "the", Q171's "all in all" option wrongly included the "be-all and end-all" sense — and 3 nonstandard forms (Q26 Greenhorn, Q118 mountain out of a molehill, Q156 play second fiddle). All 864 options had no Assamese gloss (265 unique meanings translated), and Q162/Q202 explanations were lengthened. The file's A62 B56 C54 D44 spread was rebalanced to A54 B54 C54 D54. Batch 496: error-spotting had all 71 keys correct but 284 options with no Assamese gloss and 43 keys on A (run 12). Every option got a neutral gloss — `কোনো ভুল নাই` for "No error", otherwise the English fragment plus `— ইংৰাজী অংশ` — and the options were rebalanced to A17 B18 C18 D18. Batch 495: types-of-sentences had 8 defects. Q23/Q29/Q30 had a second simple-sentence option because a compound predicate ("came home and slept", "poor but honest", "was ill and stayed") still has one subject; each was made a full second clause. Q35 printed the subject "The old man" in the stem; Q39/Q40 had no Assamese glosses; Q41 used a dict-of-lists schema and an explanation that repeated the key. Batch 494: punctuation had 24 defects. 15 "Choose the correctly punctuated sentence: 'raw'" stems quoted the full answer (rule A), so they became targeted instructions; Q39 was an exact duplicate of Q2 and was replaced with a day-capitalisation question; Q39/Q40 used a dict-of-lists options schema. 7 questions had a second correctly punctuated option: "Yes!", "Yours faithfully.", "Dr Bora", "The cat's sleeping.", "Well done.", "How strange that he left.", and the Oxford comma in Q38. Batch 493: clauses had 18 defects. 11 identification stems printed the clause they asked for (Q3, Q4, Q5, Q10, Q13, Q16, Q18, Q19, Q21, Q36 and the Q12 definition word), Q11 said 'in the above sentence', and Q39/Q40 used a dict-of-lists options schema. 4 second-true options: whether/that for Q22/Q24, when/where for Q25, declarative/compound for Q38. Batch 492: parts-of-speech had 31 defects. 15 stems printed the target word — "Identify the adverb in 'She sings sweetly'" where the answer is "sweetly" — so they were rephrased as "Which word is the adverb?"; Q107 printed its options "(good/well)" and the hint was removed. 16 questions had a second correct option: speaking/speech, their/his, none are, neither are, me/I, it/she, older/elder, more clever, can/may, a number was, left/had left, goes/will go, died from, under/at, beside/near, any/either. Batch 491: tenses had 47 defects — 46 questions where a second tense form was also grammatical and 2 structural (Q18's negative stem, Q47's '(reach)' hint). 22 stems were tightened with 'nowadays', 'usually', 'already', 'still', 'now', 'up to now', 'but he does not', 'so I will not answer' or a second clause; the rest had their options narrowed to one finite form. Batch 490: subject-verb-agreement Q2/Q27/Q33/Q44 printed the base verb in the stem — '(have)', '(wait)', '(make)', '(deserve)' — and that base form was the keyed answer, so rule A fired; the hints were removed. Q22's 'wages of sin are death' is also grammatical, so the stem is marked '(proverb)' and 'are' became 'will be'; Q32's 'more than one person were killed' and Q54's 'the majority of the students is/was' are also accepted, so those distractors became 'are being' and 'be'/'is being'. Batch 489: direct-indirect-speech had nine transformations with a second acceptable report — "replied to me that" (Q1), universal truths with optional backshift "moved"/"set" (Q3, Q52), "why I was late" (Q27), "he was ill the previous day" (Q36), "we should" vs "they should" (Q39), "prayed that I may" (Q45), "said goodbye to his friends" (Q46), "to never tell" (Q48); Q41's negative stem "Which is NOT..." was rewritten as a positive question; all 248 options also needed Assamese glosses) |
+| Explanations improved | 17,844 |
 
 ### Full-file scan rule (owner, 19 December 2026)
 
@@ -7168,7 +7168,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/content/reasoning/logical-venn-diagrams.json` (batch 549, 21 questions), as `python3 audit/coverage.py --next` prints |
+| Next file, alphabetically | `data/content/science/electromagnetism.json` (batch 571, 250 questions), as `python3 audit/coverage.py --next` prints |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -7503,6 +7503,601 @@ quotes **73/73**, deep check **14 OK / 57 ANSWER**, blind **71/71**.
   second pass found Q50 ("as if he knows") and Q58 ("died from cancer"), both standard English that the
   textbook rule had marked wrong. Do not invent a wrong key, but do not trust a clean first pass either.
 - **The A-heavy default is worst here:** 43 A and a run of 12. Rebalancing is a real fix, not cosmetic.
+
+### Batch 570, 300 questions: ecology, two wrong keys and a fabricated rhino programme
+
+Deep scan of all 300 ecology questions found **two wrong keys**: Q35 said the abyssal zone was the
+deepest ocean zone, but *Hadal zone* says the hadal zone is "the deepest region of the ocean, lying
+largely within oceanic trenches"; Q271 said the ocean and atmosphere were the main carbon reservoir,
+but *Carbon cycle* says "of the carbon stored in the geosphere, about 80% is limestone and its
+derivatives", so rocks and sediments are the largest reservoir. Q204 defined ecosystem diversity as
+the variety of life in one ecosystem; it is variation among ecosystems and habitats (species
+diversity is the within-ecosystem term). Q245 keyed a fabricated "Assam Rhino Protection Plan"; it was
+replaced with the sourced fact that the rhino horn is keratin. Q42's "father of ecology" epithet was
+replaced by "who coined the term ecology" (Haeckel, 1866); Q216's Indian Rhino Vision was replaced by
+the IUCN status (Vulnerable, 2018). Six stems were narrowed: Q82 grazing chain, Q107 Indian sex ratio,
+Q164 Terai, Q188 Nameri habitat, Q232 anthropogenic greenhouse gas, Q244 Manas biosphere reserve.
+Q44/Q57 printed their answers; Q297/Q298 had bare Latin options. All 300 explanations were expanded
+(235 below the gate), minimum EN 106 / AS 95. Final gates: PASS 300/0, crosscheck A0 C0 E0 F0,
+positions A78 B74 C74 D74, removal 300→300 / 1,200→1,200, quotes 314/314 OK, deep_check 222 OK /
+78 ANSWER / 0 QUOTE / 0 NOENTRY. The 78 ANSWER rows are paraphrase advisories; every one was read by
+hand. Lesson: a named state programme is not a fact until Wikipedia has it - check the label before
+writing the question around it.
+
+### Batch 569, 300 questions: cytology, labels hiding a wrong key and a many-correct RBC question
+
+`data/content/science/cytology.json`, 300 questions in eight categories. **One keyed answer was wrong
+for the question as written.**
+
+- **Q17** keyed the cell wall as the structure that separates a plant cell from its environment. The
+  plasma membrane is the selectively permeable barrier; the wall is the outer supporting layer.
+- **Q36** asked which organelle is absent in a mature red blood cell, but ribosomes, mitochondria,
+  Golgi and the nucleus are all absent. The options were changed to membrane, nucleus, cytoplasm and
+  haemoglobin so that only the nucleus is absent.
+- **Q2/Q3/Q5/Q6/Q12/Q26/Q32/Q37** used the labels "kitchen of the cell", "suicide bag", "control
+  centre", "storehouse", "scavenger" and "brain of the cell"; none is on Wikipedia. Each stem now asks
+  the underlying function.
+- **Q78** called water a "small nonpolar molecule"; water is polar. **Q95** called interphase the
+  "resting phase"; Wikipedia says it was formerly called that but the cell is active.
+- **Q154** duplicated Q114 (longest phase); it now asks the position of G1. **Q284** duplicated Q275
+  (smallest cell); it now asks the 120-micrometre human ovum.
+- **Q159** asked which checkpoint checks DNA damage, but both G1/S and G2/M do; it now names the
+  G1/S function. **Q173** printed "chromosomes" in the stem; it now starts from chromatin.
+- **Q218/Q219** used 36-38 and 36 ATP; newer sources give about 30-32. **Q40/Q47** were structural
+  (an option named three organelles; a singular stem had a plural answer).
+- **Q257** options were swapped to break a 6-answer run of C; positions are A76 B73 C76 D75.
+
+- **A textbook label is not a source.** Six labels were absent from Wikipedia; the function behind each
+  label was verifiable and became the new stem.
+- **A question can have many correct options.** Mature RBCs lack ribosomes, mitochondria, Golgi and the
+  nucleus, so the options had to be rebuilt, not just re-keyed.
+- **Duplicate stems hide in plain sight.** Q114/Q154 and Q275/Q284 asked the same fact with different
+  wording; one of each pair was moved to a distinct fact.
+- **Water is polar.** "Small nonpolar molecules like water" is a common but wrong shorthand; small size,
+  not nonpolarity, lets water cross.
+
+Gate **PASS 300/0**, crosscheck A0 C0 E0 F0, removal 300→300 / 1,200→1,200, quotes **320/320 OK**.
+
+**Rescan (same batch).** A second independent pass over all 300 found six more defects: Q11 (centriole
+organizes the aster/spindle), Q20 (peroxisome handles very-long-chain fatty acids, mitochondria also
+oxidize fatty acids), Q29 (eukaryotic-cell qualifier), Q66 (plasmolysis is protoplast shrinkage), Q123
+(meiosis **halves** chromosome number), Q286 (ostrich egg is the largest **living-bird egg**). The
+verified source-title map was also shifted by one for Q22–Q48 and Q293 pointed at a disambiguation
+section; it was rebuilt. Final `deep_check` 287 OK / 13 ANSWER / 0 NOENTRY; quotes **326/326 OK**;
+`factual_wrong` 5 (Q17, Q78, Q123, Q218, Q219).
+
+
+### Batch 568, 300 questions: botany, four wrong keys and three outdated figures
+
+`data/content/science/botany.json`, 300 questions in eight categories. **Four keyed answers were wrong
+for the question as written.**
+
+- **Q26** keyed Cycas as the living-fossil gymnosperm. *Ginkgo biloba*: "it is one of the best-known
+  examples of a living fossil"; the *Cycas* article does not use the label. Key C→B.
+- **Q80** keyed the 12-water complete equation as the "general equation". The simplified general
+  equation is 6CO2 + 6H2O → C6H12O6 + 6O2. Key B→D.
+- **Q217** asked for thermoperiodism, which has no Wikipedia article; replaced by thigmotropism
+  (*Thigmotropism*: "a directional growth movement … response to a touch stimulus"). Key C→B.
+- **Q283** keyed Hemileia for tea rust; *Hemileia vastatrix* causes coffee rust, not tea rust.
+
+Q96 updated to 0.0432% CO2 (432 ppm); Q120/Q125 updated to about 30–32 ATP. Q29 corrected so
+phanerogams include gymnosperms; Q105 now asks for the main sugar product; Q255/Q257/Q264 replaced the
+"queen of spices", "wonder drug tree" and "King of Bitters" labels with verifiable facts. Q158 now says
+cross-pollination is to another plant; Q266 calls Phytophthora an oomycete.
+
+- **A familiar label can hide a wrong key.** Cycas is an ancient gymnosperm, but Wikipedia applies
+  "living fossil" to Ginkgo; the label alone is not enough.
+- **"General equation" means the net equation.** The 12-water form is complete but not the general
+  summary; check which equation the stem is asking for.
+- **Outdated figures recur across files.** CO2 0.03% and 36–38 ATP are textbook fossils; use current
+  values and keep the old figure only as a labelled distractor.
+- **Popular epithets are not sources.** Queen of spices, wonder drug tree and King of Bitters were all
+  absent from Wikipedia; replace them with the underlying verifiable fact.
+
+Gate **PASS 300/0**, crosscheck A0 C0 E0 F0, removal 300→300 / 1,200→1,200, quotes **314/314 OK**.
+
+
+### Batch 567, 250 questions: biochemistry, three wrong definitions and an outdated ATP figure
+
+`data/content/science/biochemistry.json`, 250 questions in eight categories. **Three keyed answers were
+wrong for the question as written.**
+
+- **Q97** asked for the "simplest lipid" and keyed triglyceride. Fatty acids are the simplest lipids.
+  The stem now asks for the ester of glycerol and three fatty acids (*Triglyceride*: "is an ester derived
+  from glycerol and three fatty acids").
+- **Q180** defined the genetic code as a nucleotide triplet — that is a codon. *Genetic code*: "genetic
+  code is a set of rules used by living cells to translate information encoded within genetic material".
+- **Q206** keyed 36–38 ATP per glucose. *Cellular respiration*: "according to some newer sources, the
+  atp yield during aerobic respiration is not 36-38, but only about 30-32 atp molecules".
+
+Q63 ("hair growth") was reworded to disulfide bonds in hair keratin; Q135's cofactor option was widened
+to include organic coenzymes. The gate also caught Q204 (answer printed in the stem), Q194 (run of six C
+answers) and Q1 (chemical formulas needed an Assamese gloss). All 250 explanations were expanded
+(206 below the gate), minimum EN 129 / AS 110.
+
+- **A definition can be a wrong answer.** Q180 and Q135 keyed textbook-sounding sentences that defined
+  the wrong term; check the definition, not just the label.
+- **Old ATP yields are still in question banks.** 36–38 is the classic figure; newer sources give 30–32.
+  Keep the old value only as a labelled distractor.
+- **"Simplest" needs a class check.** Triglycerides are simple lipids, but fatty acids are simpler;
+  reword to the structural definition.
+- **Chemical formulas are language-neutral.** Add a short Assamese gloss rather than transliterating
+  symbols.
+
+Gate **PASS 250/0**, crosscheck A0 C0 E0 F0, removal 250→250 / 1,000→1,000, quotes **255/255 OK**.
+
+
+### Batch 566, 250 questions: astrophysics, one wrong key and three unsupported labels
+
+`data/content/science/astrophysics.json`, 250 questions in seven categories. **249 of 250 keys were
+already correct.**
+
+- **Q14** keyed Neptune as the coldest planet. *Uranus*: "The lowest temperature recorded in Uranus's
+  tropopause is 49 K, making Uranus the coldest planet in the Solar System." Key C→A, answer and
+  explanation updated.
+- **Q20** asked which planet spins retrograde, with both Uranus (A) and Venus (B) as options. *Venus*:
+  "Venus has retrograde rotation ... it rotates clockwise around its own axis". Uranus is also
+  retrograde, so the original had two correct options. Option A became Mars (prograde); key B Venus.
+- **Q31** "King of the solar system" is not a Wikipedia label; reworded to "most massive of the eight
+  planets" (*Jupiter*: "As the most massive of the eight planets").
+- **Q209** "first reusable spacecraft" was broader than *Space Shuttle*: "the space shuttle was the
+  first operational orbital spacecraft designed for reuse".
+- **Q218** "most famous short-period comet" is not in Wikipedia; reworded to the comet whose return
+  Halley first predicted (infobox: "first predicted return").
+
+The gate also caught **Q93** (`answer_as` differed from the keyed option), **Q212** (bare Latin
+launch-vehicle acronyms) and **Q31** (Assamese explanation under half the English length). All 250
+explanations were expanded (193 below the gate), minimum EN 147 / AS 104.
+
+- **A lead sentence is a better quote than a keyword match.** The first two sentences of the article
+  identify the subject; for property questions add an exact override sentence and a `logic` note.
+- **Two correct options can hide behind a correct key.** Q20's key Venus was right, but Uranus was also
+  retrograde; the distractor had to change, not the key.
+- **Labels are the new blind spot.** "King", "most famous" and "first reusable" are popular wording,
+  not Wikipedia facts; reword to the source's exact claim.
+- **Special characters break quote checks.** 13 lead quotes failed on `&nbsp;`, zero-width joiners or
+  `M☉`; clean substrings fixed them without changing the fact.
+
+Gate **PASS 250/0**, crosscheck A0 C0 E0 F0, removal 250→250 / 1,000→1,000, quotes **255/255 OK**.
+
+
+### Batch 565, 300 questions: anatomy, one wrong figure and two unsupported superlatives
+
+`data/content/science/anatomy.json`, 300 questions in seven categories. **299 of 300 keys were already
+correct.**
+
+- **Q1** said a newborn has "about 300" bones. *Human skeleton*: "It is composed of around 270 bones at
+  birth – this total decreases to around 206 bones by adulthood after some bones fuse together." Option,
+  answer and explanation now say about 270.
+- **Q5** asked for the "strongest bone". No Wikipedia article states that the femur is the strongest;
+  the verifiable fact is that it is the only bone in the upper leg. Stem reworded, key C and all options
+  unchanged.
+- **Q294** asked for the "smallest cell". No Wikipedia article states that the sperm is the smallest
+  human cell; the verifiable fact is that it is the male gamete. Stem reworded, key D and all options
+  unchanged.
+
+The main defect was explanation quality: **296 explanations** were below the 90/70-character gate or
+tautological. All 300 were expanded in English and Assamese, each naming the keyed answer and adding a
+factual context sentence (minimum EN 153, AS 126). Positions A57 B83 C72 D88 (19/28/24/29%) already
+passed R16, so no rebalancing.
+
+- **A superlative is a claim, not a fact.** "Strongest bone" and "smallest cell" felt safe but no
+  Wikipedia article supports either. If the source does not say it, reword the stem to what the source
+  does say; do not keep the claim on memory.
+- **Check the obvious textbook number too.** 300 newborn bones is the older figure; the source says 270.
+- **Large files are still one batch.** 300 questions, 300 verified rows, 303 quotes; build the quote map
+  from the article's plain text and verify every row before writing the ledger.
+- **`deep_check` ANSWER/QUOTE rows are wording-overlap advisories.** 0 NOENTRY is the hard signal; the
+  36 ANSWER rows were all exact quotes whose wording differs from the option (for example "5 l" vs
+  "five litres").
+
+Gate **PASS 300/0**, crosscheck A0 C0 E0 F0, removal 300→300 / 1,200→1,200, quotes **303/303 OK**.
+
+
+### Batch 564, 25 questions: water images, a clean file
+
+`data/content/reasoning/water-images.json`, 25 questions. **0 wrong keys, 0 defects, 0 changes.**
+A water image is a reflection across the horizontal water line, so every source coordinate was mapped
+`(x, y) -> (x, 100-y)`; circles had their centre mapped and kept the radius.
+
+- All 25 sources were compared shape-by-shape (polygon, polyline, circle) with all four options.
+- Exactly one option equalled the reflection in every question, and it was the key.
+- The other three were always the **original**, the **left-right mirror** and the **180° rotation**.
+- The EN and AS explanations' "original / mirror / 180" labels were parsed and matched the geometry.
+
+Positions A3 B6 C9 D7 (12/24/36/28%) are all inside the 10-40% R16 band, so no rebalancing. The file was
+already canonical `indent=1`.
+
+- **Water image is top-bottom, not left-right.** Reflecting `x` gives the mirror image; the water image
+  reflects `y`. Keep the two apart.
+- **A figure file can be clean.** Do not invent a defect just to fill a batch.
+- **`answer_positions.py` is NOT APPLICABLE on letter-keyed files**, so the letter counts were checked by
+  hand.
+
+Gate **PASS 25/0**, crosscheck A0 C0 E0 F0, removal 25→25 / 100→100, quotes **25/25**.
+
+
+### Batch 563, 20 questions: syllogism, all answers on A or B
+
+`data/content/reasoning/syllogism.json`, 20 questions. **0 wrong keys; 15 option orders rebalanced.**
+The file opened at **A13 B7 C0 D0**; it now reads **A5 B5 C5 D5**.
+
+Every syllogism was solved by set inclusion/disjointness:
+
+- `All A are B` = A is a subset of B; `Some A are B` = the intersection is non-empty;
+  `No A is B` = the intersection is empty.
+- A conclusion follows only if it is true in **every** model of the premises.
+- 13 questions had only I as the correct response, 7 had only II. All 20 were confirmed; the letters
+  were then moved, not the logic.
+
+**Rebalancing:** option objects were permuted into an ABCD cycle (`A,B,C,D,A,B...`), so each letter
+holds 5 questions. Fifteen orders actually changed; five already sat on their target letter. The keyed
+response moved with its text and the explanation prefix was updated in EN (`Correct option X`) and AS
+(`শুদ্ধ উত্তৰ X`). A field-by-field check against HEAD confirms the same `Only I`/`Only II` text is keyed
+in every question and the option set is unchanged.
+
+- **`answer_positions.py` can say NOT APPLICABLE.** It only reads an integer index, so a file keyed by
+  letter (`a: "A"`) slips through even with C0 D0. Check the letter counts by hand for these files.
+- **A/B-only is the same trap as A-only.** 13 A and 7 B is not a balanced spread.
+- **Rebalance the object, not the text.** Keep the four response texts and move the objects; never
+  reword an option to force a letter.
+
+Gate **PASS 20/0**, crosscheck A0 C0 E0 F0, removal 20→20 / 80→80, quotes **20/20**.
+
+
+### Batch 562, 40 questions: statement and course of action, five options
+
+`data/content/reasoning/statement-course-of-action.json`, 40 questions with **five** options: A only I,
+B only II, C either I or II, D neither, E both. **0 wrong keys; 1 format fix.** Keys are a clean 5-cycle
+A8 B8 C8 D8 E8.
+
+- **E — both (8):** Q0, Q5, Q10, Q15, Q20, Q25, Q30, Q35. Two complementary measures are needed.
+- **A — only I (8):** Q1, Q6, Q11, Q16, Q21, Q26, Q31, Q36. Course II is extreme or wrong.
+- **B — only II (8):** Q2, Q7, Q12, Q17, Q22, Q27, Q32, Q37. Course I is impractical or counterproductive.
+- **C — either (8):** Q3, Q8, Q13, Q18, Q23, Q28, Q33, Q38. Two alternative remedies, each sufficient alone.
+- **D — neither (8):** Q4, Q9, Q14, Q19, Q24, Q29, Q34, Q39. Both are irrational, punitive or impossible.
+
+The C/E distinction is the whole judgement: alternative locations or methods (camp site, water source,
+school repair, bridge, embankment vs reroute, ROB vs diversion, relocation vs retrofit, shelter vs
+resettlement) are C, while two measures that must work together are E.
+
+- **`--allow-5` must name every five-option schema.** The gate knew assertion-reason, cause-effect,
+  data-sufficiency and case-decision; `course_of_action` was missing, so a valid five-option file failed
+  `STRUCT.options_5` and `STRUCT.correct_unresolved`. It is now scoped in `audit_file.py`.
+- **A 5-cycle is a clean distribution.** With 40 items each letter holds exactly 8; no rebalancing.
+- **HEAD can carry compact arrays.** Canonicalise with `json.dumps(indent=2, ensure_ascii=False)` and
+  compare parsed fields to prove no content change.
+
+Gate **PASS 40/0 with `--allow-5`**, crosscheck A0 C0 E0 F0, removal 40→40 / 200→200, quotes **40/40**.
+
+
+### Batch 561, 50 questions: statement and conclusions, a format trap
+
+`data/content/reasoning/statement-conclusions.json`, 50 questions. **0 wrong keys; 1 explanation rewrite
+(Q23); 1 format fix.** Q0-Q40 use the four two-conclusion codes; Q41-Q49 carry three conclusions with
+their own four codes.
+
+- **Only I (A):** Q0, Q4, Q8, Q12, Q16, Q20, Q24, Q28, Q32, Q36, Q40.
+- **Only II (B):** Q1, Q5, Q9, Q13, Q17, Q21, Q25, Q29, Q33, Q37.
+- **Both (C):** Q2, Q6, Q10, Q14, Q18, Q22, Q26, Q30, Q34, Q38.
+- **Neither (D):** Q3, Q7, Q11, Q15, Q19, Q23, Q27, Q31, Q35, Q39.
+
+Q41-Q49: Q41/Q45/Q48/Q49 key "Only I and II", Q42/Q46 key "Only I and II", Q43/Q44/Q47 key "Only II".
+Read each from its own option text, not from the two-conclusion codes.
+
+- **`FORMAT.serialization_differs` can fire on an unchanged file.** HEAD stored `tags` and some arrays
+  on one line. Re-dump with `json.dumps(indent=2, ensure_ascii=False)` plus a trailing newline, then
+  compare parsed fields against HEAD to prove the only content change.
+- **An explanation must name the keyed response.** Q23's logic was right and its key was D, but "both
+  conclusions are unsupported" did not name D, so the gate read it as crediting the wrong option.
+- **Three-conclusion items have non-standard option sets.** Do not assume the A/B/C/D codes mean
+  "only I / only II / both / neither".
+
+Gate **PASS 50/0**, crosscheck A0 C0 E0 F0, removal 50→50 / 200→200, quotes **51/51**, positions
+A14 B12 C12 D12 (run 2).
+
+
+### Batch 560, 48 questions: statement and assumptions, another clean file
+
+`data/content/reasoning/statement-assumptions.json`, 48 statement/assumption pairs with the four
+standard response codes. **0 wrong keys, 0 structural fixes, 0 explanation rewrites.**
+
+Each assumption was tested for necessity: would the statement or scheme still make sense if the
+assumption were false? Restatements, contrary statements and unwarranted predictions are not implicit.
+
+- **Only I implicit (A):** Q1, Q5, Q6, Q11, Q14, Q16, Q20, Q24, Q28, Q32, Q36, Q40, Q44.
+- **Only II implicit (B):** Q4, Q7, Q10, Q15, Q17, Q21, Q25, Q29, Q33, Q37, Q41, Q45.
+- **Both implicit (C):** Q0, Q2, Q8, Q12, Q18, Q22, Q26, Q30, Q34, Q38, Q42, Q46.
+- **Neither implicit (D):** Q3, Q9, Q13, Q19, Q23, Q27, Q31, Q35, Q39, Q43, Q47.
+
+Borderline calls: Q0 II (funds for an announced scheme) and Q8 I (an appeal presumes the people can
+give) are implicit; Q4/Q7/Q10/Q15/Q17/Q21/Q25/Q29/Q33/Q37/Q41/Q45 pair a contrary first assumption with
+a necessary second; the factual-statement items (Q3, Q9, Q13, Q19, Q23, Q27, Q31, Q35, Q39, Q43, Q47)
+offer unwarranted inferences, so neither is implicit.
+
+- **Necessity is the test, not truth.** An assumption can be false in fact and still be implicit if the
+  statement only makes sense by taking it for granted.
+- **"Both implicit" needs two independent necessities.** A scheme needs both a problem to solve and the
+  capacity to solve it.
+- **The fixed response codes stay in order**, so a clean distribution (A13 B12 C12 D11, run 2) is a
+  content result, not a rebalancing.
+
+Gate **PASS 48/0**, crosscheck A0 C0 E0 F0, removal 48→48 / 192→192, quotes **48/48**, manual
+**48/48**.
+
+
+### Batch 559, 48 questions: statement and arguments, a clean file
+
+`data/content/reasoning/statement-arguments.json`, 48 statement/argument pairs with the four standard
+response codes. **0 wrong keys, 0 structural fixes, 0 explanation rewrites.**
+
+Each pair was re-read against the strong/weak test: an argument is strong only when it is directly
+relevant, substantial and tied to the public merits of the proposal; trivial sentiment, aesthetic
+appeal, private commercial interest, personal convenience and appeals to tradition are weak.
+
+- **Only I strong (A):** Q0, Q1, Q2, Q3, Q16, Q17, Q18, Q19, Q36, Q37, Q38, Q39.
+- **Only II strong (B):** Q4, Q5, Q6, Q7, Q20, Q21, Q22, Q23, Q40, Q41, Q42, Q43.
+- **Both strong (C):** Q8, Q9, Q10, Q11, Q24, Q25, Q26, Q27, Q44, Q45, Q46, Q47.
+- **Neither strong (D):** Q12, Q13, Q14, Q15, Q28, Q29, Q30, Q31, Q32, Q33, Q34, Q35.
+
+Borderline calls: Q0 II (shopkeepers' livelihood) is private commercial interest against a public-health
+ban, so weak; Q22 I ("crackers are used only during festivals") is not a reason for or against a ban;
+Q45 II (repayment risk) is a real financial consideration, so both are strong; Q8-Q11, Q24-Q27 and
+Q44-Q47 each pair a benefit with a genuine cost or risk.
+
+- **A clean file is a result, not a skipped audit.** The evidence is the 48-row logic table in the
+  verified file, not the absence of a diff.
+- **Fixed response codes cannot be rebalanced.** Q28-Q35 are all D by content; reordering the codes
+  would break the standard "only I / only II / both / neither" order.
+- **`deep_check.py` is schema-bound.** It expects `correct`; this file uses `a`, so the manual table
+  replaces it.
+
+Gate **PASS 48/0**, crosscheck A0 C0 E0 F0, removal 48→48 / 192→192, quotes **48/48**, manual
+**48/48**.
+
+
+### Batch 558, 50 questions: shape construction and broken grouping sources
+
+`data/content/reasoning/shape-construction-grouping.json`, 25 construction joins and 25 grouping-of-nine
+questions. **0 wrong keys; 15 grouping sources rebuilt; 16 explanations lengthened.**
+
+The eight-item construction cycle repeats three times: semicircles→circle, quarter circles→semicircle,
+isosceles right triangles→square, right triangles→rectangle, equilateral triangles→rhombus,
+trapeziums→hexagon, triangle-on-square→pentagon, four squares→larger square. Each keyed option was
+identified from its SVG and is the only option of that shape. Q4's parallelogram distractor has sides
+48/33, so it is not the rhombus.
+
+The grouping questions were parsed into nine shape signatures. **Q25** had 9 figures but only 2 classes
+(6 triangles, 3 hexagons), **Q26** had 4 classes, and **Q29, Q30, Q31, Q32, Q34, Q37, Q38, Q40, Q44,
+Q45, Q46, Q48 and Q49** had 12 figures while every option referenced nine. Each source was rebuilt from
+its keyed triples into nine figures in three classes; re-checking confirms the keyed partition is valid
+and every distractor mixes shapes.
+
+- **Options can outlive their data.** The option text was a valid partition, but the source figure had
+  the wrong number of shapes. Compare the figure count with the number the stem and options assume.
+- **Grouping needs an exact signature.** Circle radius, rectangle dimensions and polygon points all
+  matter: Q39's two diamond sizes are different classes.
+- **A parallelogram is not a rhombus.** Check side lengths, not just the vertex count.
+
+Gate **PASS 50/0**, crosscheck A0 C0 E0 F0, removal 50→50 / 200→200, quotes **65/65**, signature check
+**50/50**, positions A19 B11 C13 D7 (run 4, already inside R16).
+
+
+### Batch 557, 49 questions: seating arrangement, thirteen wrong keys
+
+`data/content/reasoning/seating-arrangement.json`, 49 linear, circular and square puzzles. Every
+arrangement was brute-forced over all permutations under the bank convention (right = clockwise, from
+Q19; opposite = n/2 seats away, or 2 in a five-seat circle). **13 wrong keys; 14 premise/wording fixes;
+27 explanations rewritten.**
+
+Wrong keys: Q4 C→B (3 between, not 4), Q5 A→C (1 left of Amit), Q11 B→A (2 between), Q16 D→A (C is
+B's left neighbour), Q20 B→D (Z and W adjacent), Q21 C→D (genders not forced), Q25 C→B (C's right is
+B), Q30 A→D (corner right can cross sides), Q34 C→A (opposite B is C), Q38 A→D (all three true),
+Q42 A→B (A is opposite the SE corner), Q47 B→D (C or F).
+
+Premise fixes: Q0 (three left of C impossible), Q2 (South reversed D's left), Q3 (Sita/Gita collided),
+Q7 (D second from right left no adjacent pair), Q8 (Y now third from left), Q9 (midpoint 4.5 impossible),
+Q13 (order omitted B), Q18 (second left leaves one between), Q26 (seven contradicted 3+3+2=8),
+Q27 (R and T always adjacent), Q28/Q36/Q40 (A's left and the opposite person's right were the same
+seat), Q44 (third left gives five between).
+
+- **Opposite seats share neighbours.** When A is opposite B, A's left neighbour and B's right neighbour
+  are the same seat; three questions (Q28, Q36, Q40) had put two different people there.
+- **"Cannot be determined" is often the correct key.** Q20, Q21, Q30, Q47 over-claimed a named person;
+  the solver showed two or more valid arrangements.
+- **Count the gap, not the ordinal.** "Third to the right" is +3 seats, so Q4 has 3 between, not 4.
+- **A five-seat circle has no true opposite.** Use the farthest seat (+2) and say so.
+- **Brute force beats prose.** Enumerating permutations caught every impossible premise the gate passed.
+
+Gate **PASS 49/0** (no advisories), crosscheck A0 C0 E0 F0, removal 49→49 / 196→196, quotes **76/76**,
+solver **49/49**, positions A18 B12 C14 D5 → A16 B11 C13 D9.
+
+
+### Batch 556, 25 questions: rule detection, one ambiguous stem
+
+`data/content/reasoning/rule-detection.json`, 25 questions: 15 letter/number rules and 10 figure rules.
+Every rule was recomputed and every figure's sides/dots were counted from the SVG. **0 wrong key letters;
+1 ambiguous stem.**
+
+- **Q1:** "constant gap of two letters" let both BEH (B→E→H, +3) and ACE (A→C→E, +2) qualify. "Gap of
+  two letters" normally means two letters between (+3), but the explanation intended +2. The stem and
+  explanation now say "two places", so ACE is unique; key B unchanged.
+- The other 24 are unique: 144 (÷9), 234 (odd digit sum), 35 (both digits odd), 4:16, 5/9/13 (+4),
+  almost, computer (3 vowels), orange, board (b=2,d=4), papaya, and the figure rules.
+
+- **Check the rule's unit, not just its constant.** "Gap of two letters" and "move two places" describe
+  different sequences; a distractor built for one reading exposes the ambiguity.
+- **Figure rules are cheap to verify.** Polygon vertex count = sides, circle count = dots; evaluate the
+  predicate for all four options and require exactly one match.
+- **A stem fix is not a key fix.** Q1's answer was always ACE; only the wording was underspecified.
+
+Gate **PASS 25/0**, crosscheck A0 C0 E0 F0, no removal 25→25 / 100→100, quotes **26/26**, rules
+**25/25**, blind **25/25**, spread A8 B8 C3 D6 (run 3) already passed.
+
+
+### Batch 555, 25 questions: paper folding, zero defects
+
+`data/content/reasoning/paper-folding.json`, 25 questions. Each setup was parsed into its fold line(s) and
+punched point; the unfolded holes are the orbit of that point under reflection. **All 25 keys, figures and
+explanations are correct.**
+
+- Q0–Q4 fold at x=50, Q5–Q9 at y=50, Q10–Q14 on y=x and Q15–Q19 on x+y=100: 2 holes each.
+- Q20–Q24 fold at x=50 and y=50: 4 holes each.
+- Every punch lies inside the shaded folded half, so the duplication rule applies.
+- Key spread A7 B6 C6 D6 (longest run 1) already passes R16; nothing was rewritten.
+
+- **Check the punch side, not just the count.** A punch on the unshaded half would not duplicate, so test
+  point-in-polygon against the shaded region before trusting the reflection.
+- **The double-fold cases are the real test.** Five questions with both folds catch a generator that only
+  mirrors once.
+- **A clean file is a valid result.** After the Q7/Q19/Q11/Q16 figure fixes in batch 554, this sibling
+  generator was already correct; do not invent defects to fill a report.
+
+Gate **PASS 25/0**, crosscheck A0 C0 E0 F0, no removal 25→25 / 100→100, quotes **25/25**, geometry
+**25/25**, `deep_check.py` KeyError: 'correct' (geometry scan used instead).
+
+
+### Batch 554, 25 questions: paper cutting, four wrong figures
+
+`data/content/reasoning/paper-cutting.json`, 25 questions. Each setup group was parsed into its fold line(s)
+and cut shape; the unfolded pattern is the orbit of the cut under reflection across every fold line.
+**0 wrong key letters, but 4 wrong figures.**
+
+- **Q7 and Q19:** horizontal folds with a vertically asymmetric triangle. The keyed options translated the
+  mirrored copy instead of flipping it. Q7's second hole is now (55,71),(63,59),(47,59); Q19's are
+  (20,68),(28,56),(12,56) and (80,68),(88,56),(72,56).
+- **Q11 and Q16:** the cut straddled the diagonal fold, so "one hole" was false and no option matched. Each
+  cut was moved onto its fold line as a symmetric triangle (Q11: (50,50),(60,52),(52,60); Q16:
+  (50,50),(60,48),(52,40)), whose halves coincide on unfolding; the explanations were rewritten.
+
+- **A reflection flips an asymmetric shape; a translation does not.** Circles and isosceles shapes hide the
+  error, so test the asymmetric cases.
+- **A cut that crosses the fold line is not a duplicate.** It yields one hole only if the cut is symmetric
+  about that line.
+- **Geometry checks need canonical shape keys.** Comparing vertex tuples made a symmetric cut look like two
+  shapes because the reflection reordered the vertices; dedupe by sorted vertices.
+- **Do not assume indent=2.** This file is indent=1; read the HEAD indent before writing.
+
+Gate **PASS 25/0**, crosscheck A0 C0 E0 F0, no removal 25→25 / 100→100, quotes **29/29**, geometry
+**25/25**, `deep_check.py` KeyError: 'correct' (geometry scan used instead).
+
+
+### Batch 553, 20 questions: order and ranking, zero wrong keys
+
+`data/content/reasoning/order-ranking.json`, 20 questions: 12 row/rank/queue totals and 8 comparison
+chains. Every answer was re-derived independently and **all 20 keys are correct**.
+
+Row/rank/queue uses `total = left + right − 1`, correcting the double count (Q0 7+9−1=15, Q2 12+15−1=26,
+Q3 10+10−1=19, Q11 4+6−1=9), and the inverse `from the other end = total − position + 1` (Q1 20−8+1=13,
+Q4 40−5+1=36, Q12 30−18+1=13, Q17 50−10+1=41). The comparison chains are total orders, so each requested
+extreme is unique.
+
+All 20 explanations were tautologies or under 100 characters and were rewritten in EN and AS. The file
+arrived A5 B7 C7 D1 (D at 5%); four content swaps rebalanced it to **A5 B5 C5 D5** (longest run 2), and
+the inline JSON objects were canonicalised to `json.dumps(indent=2)`.
+
+- **The −1 is the whole question.** Left + right double-counts the person.
+- **A comparison chain is a total order; the extreme is unique.** Do not offer "cannot be determined".
+- **An option label can collide with a person's name.** In Q8 the answer is person B in option D; say
+  "option D carries the name B" rather than rewriting the letter blindly.
+
+Gate **PASS 20/0**, crosscheck A0 C0 E0 F0, no removal 20→20 / 80→80, quotes **20/20**, blind re-audit
+**20/20**, `deep_check.py` KeyError: 'correct' (logic scan used instead).
+
+
+### Batch 552, 48 questions: number series, one wrong key
+
+`data/content/reasoning/number-series.json`, 48 sequences. Every sequence was extended independently of
+the stored key: **47 keys were correct and Q21 was wrong.**
+
+**Q21 (4, 8, 17, 35, 72).** The key was C (145), explained as "72 x 2 + 1 = 145", but the earlier steps do
+not follow that rule (35 x 2 + 1 = 71, not 72) and the explanation itself said "about". The differences are
+4, 9, 18, 37: each doubles, alternately with +1 (4 x 2 + 1 = 9, 9 x 2 = 18, 18 x 2 + 1 = 37), so the next
+difference is 74 and 72 + 74 = **146**, option **B**. The same 146 follows from
+`a_n = a_(n-1) + 2*a_(n-2) + (n-2)`, so the answer is robust. Key C → B.
+
+Twenty-seven Assamese and seven English explanations were tautologies under 100 characters; all were
+rewritten with the rule and the arithmetic. The file arrived A15 B13 C18 D2 (D at 4%); ten content swaps
+rebalanced it to **A12 B12 C12 D12** (longest run 3) without changing any keyed value.
+
+- **A sequence can be made to fit anything; look for the rule that fits all terms.** 145 needed an
+  inconsistent step; 146 followed from two independent rules.
+- **"About" in an explanation is a red flag.** It usually hides an arithmetic slip.
+- **Check the empty position even when only one key is wrong.** D held 2 of 48 answers.
+
+Gate **PASS 48/0**, crosscheck A0 C0 E0 F0, no removal 48→48 / 192→192, quotes **48/48**, blind re-audit
+**48/48**, `deep_check.py` KeyError: 'correct' (arithmetic scan used instead).
+
+
+### Batch 551, 25 questions: mirror images, zero wrong keys
+
+`data/content/reasoning/mirror-images.json`, 25 figure questions. Each original `fig` was reflected across
+the vertical axis (`x -> 100-x`, circle `cx -> 100-cx`) and compared element by element with every option.
+**The keyed option is the unique horizontal mirror in all 25 questions**, so there are 0 wrong answers and
+0 changes.
+
+The other three options are always the original figure, the vertical (water) image and the 180° rotation.
+Every explanation names those roles correctly (25/25), and all four option figures are distinct. Answer
+positions A7 B3 C7 D8 (B 12%, D 32%, longest run 3) already pass R16, so no rebalance was needed.
+
+- **A mirror-image bank is checked by geometry, not by the key.** Reflect the points and compare.
+- **Options here carry an `option` label out of list order.** Find the keyed option by its label, not by
+  list index; `water-images.json` uses the same convention.
+- **The distractors have named roles.** Verify that the explanation's original/water/180 labels match the
+  actual option figures.
+
+Gate **PASS 25/0**, crosscheck A0 C0 E0 F0, no removal 25→25 / 100→100, quotes **25/25**, blind re-audit
+**25/25**, `deep_check.py` KeyError: 'correct' (geometry scan used instead).
+
+
+### Batch 550, 42 questions: mathematical operations, zero wrong keys
+
+`data/content/reasoning/mathematical-operations.json`, 42 questions: symbol substitution, sign/number
+interchange, coded operations, conditional operations, equation-correct and BODMAS. Every expression was
+re-evaluated independently of the stored key and **all 42 keys are correct** (0 wrong answers).
+
+The defects were explanation quality and position balance. Thirty-three explanations were tautologies or
+under the 100-character floor (Q0-Q3, Q5, Q7-Q9, Q14-Q22, Q24-Q34, Q36, Q38-Q41) and were rewritten with the
+substitution and arithmetic in EN and AS. The file arrived A12 B19 C11 D0: B held 45% and D was empty, so ten
+content swaps rebalanced it to **A11 B11 C10 D10** (longest run 4). Option labels stayed in place and only
+their text was swapped, so no keyed value changed.
+
+- **Re-evaluate the substituted expression, not the original.** Q0's `8 × 3 + 4 − 2` becomes `8 + 3 − 4 × 2`.
+- **Coded operators bind like a function.** `a @ b` is evaluated before the surrounding `+`.
+- **A near-empty position is a failure even with zero wrong keys.** B19/D0 needed ten swaps.
+
+Gate **PASS 42/0**, crosscheck A0 C0 E0 F0, no removal 42→42 / 168→168, quotes **42/42**, blind re-audit
+**42/42**, `deep_check.py` KeyError: 'correct' (schema-specific arithmetic scan used instead).
+
+
+### Batch 549, 21 questions: Venn diagrams, two wrong answers
+
+`data/content/reasoning/logical-venn-diagrams.json`, 21 questions: 11 set calculations, 9 set-relationship
+questions and 1 figure-Venn. Every calculation was re-derived with `n(A U B) = A + B - A n B`,
+`only A = A - A n B`, `neither = total - union` and `exactly one = (A-AB) + (B-AB)`. All 11 numeric keys
+matched (45, 9, 90, 8, 150, 50, 30, 5, 30, 15, 35).
+
+**Q12 and Q20 were wrong.** Q12 keyed option B said *"Crows inside Birds; Birds and Animals separate"*, but
+the Bird article says "Birds are vertebrate animals constituting the class Aves", so the true relation is
+Crows inside Birds inside Animals; option B now states that nesting and the key stayed B. Q20 keyed option C
+drew the Teachers and Doctors circles overlapping (centres 34 apart, radii sum 40), contradicting the
+explanation's "separate professions"; the C figure was redrawn with T and D disjoint (46 > 36) and both
+intersecting Males, and the keyed diagram moved C→A.
+
+Six content swaps rebalanced A5 B10 C6 D0 → **A6 B5 C5 D5**. Thirteen explanations were rewritten (Q0-Q7,
+Q12, Q14, Q15, Q18, Q20) because they were tautologies or under the length floor.
+
+- **Check the category words, not only the diagram.** "Birds and Animals separate" is false because birds
+  are animals.
+- **A figure can contradict its own explanation.** Q20's C circles overlapped while the text said separate;
+  the geometry had to be fixed.
+- **This bank keys answers as `a`, not `correct`.** `answer_positions.py` reports NOT APPLICABLE, so the
+  A6/B5/C5/D5 spread was checked by hand, and `deep_check.py` raises `KeyError: 'correct'`; the
+  schema-specific Venn scan replaced it.
+
+Gate **PASS 21/0**, crosscheck A0 C0 E0 F0, no removal 21→21 / 84→84, quotes **21/21**, blind re-audit
+**20/20 set+relationship and 21/21 including Q20 geometry**, `deep_check.py` KeyError: 'correct'.
+
 
 ### Batch 548, 44 questions: input-output machine, two wrong keys
 

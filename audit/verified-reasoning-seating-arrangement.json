@@ -1,0 +1,518 @@
+{
+  "file": "data/content/reasoning/seating-arrangement.json",
+  "batch": 557,
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "C0,A1,B2; middle seat 3 is B."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "P1,Q3,R4; middle seats 3,4 are Q,R."
+    },
+    {
+      "q": 2,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "D4; third to the left is seat 1, the extreme left."
+    },
+    {
+      "q": 3,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Ravi1,Sita3,Gita4; between Sita3 and seat5 is Gita4."
+    },
+    {
+      "q": 4,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A1,F4; between F4 and seat8 lie 3 persons."
+    },
+    {
+      "q": 5,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Bhaskar5, Amit2; only seat1 is left of Amit."
+    },
+    {
+      "q": 6,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "P3,Q5; between is seat4, one person."
+    },
+    {
+      "q": 7,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "C1,D4,B2,A3; right of A is D."
+    },
+    {
+      "q": 8,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Y3,X4,Z5; middle seats 3,4 are Y,X."
+    },
+    {
+      "q": 9,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A1,C3,E5; fifth seat is 2nd from the right."
+    },
+    {
+      "q": 10,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Sita1,Meena2,Rekha3; the two are adjacent."
+    },
+    {
+      "q": 11,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "C4,B7; seats 5 and 6 lie between, two persons."
+    },
+    {
+      "q": 12,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "4th from left of 9 is 6th from right."
+    },
+    {
+      "q": 13,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "D1,B2,A3,E4,C5; B is immediately right of D."
+    },
+    {
+      "q": 14,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "7th from left of 10 leaves 3 on the right."
+    },
+    {
+      "q": 15,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Ramesh3,Suresh5; from the right of 8 that is 4th."
+    },
+    {
+      "q": 16,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A0,B2,C1,D3; immediate left of B is C."
+    },
+    {
+      "q": 17,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "P and R opposite, S next to P; Q,T,U permute, so the other pair is not fixed."
+    },
+    {
+      "q": 18,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Ram is adjacent on Shyam's left, so no seat lies between them."
+    },
+    {
+      "q": 19,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A=B+3; the clockwise arc B to A holds 2 persons."
+    },
+    {
+      "q": 20,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "X0,Y3,Z5,W4; opposite Z is an unnamed seat, not W."
+    },
+    {
+      "q": 21,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Couples opposite only; two men can flank Mr. A, so the neighbour is not fixed."
+    },
+    {
+      "q": 22,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "B0,Anil1,Chitra4,D3,E2; opposite B is E."
+    },
+    {
+      "q": 23,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Two on each side plus the pair: 2+2+2=6."
+    },
+    {
+      "q": 24,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "4th to the right in 8 seats leaves 3 between."
+    },
+    {
+      "q": 25,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A0,C2,B3,D1; immediate right of C is B."
+    },
+    {
+      "q": 26,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "3+3+2=8."
+    },
+    {
+      "q": 27,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "P2,Q0,R1,T3,S4; immediate right of P is S."
+    },
+    {
+      "q": 28,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A0,B2,C3,D1; right and left of C are A and B."
+    },
+    {
+      "q": 29,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "B0,A1,C2,D3; right of D is B."
+    },
+    {
+      "q": 30,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Two per side; a corner right can cross to the next side, so the relation is not fixed."
+    },
+    {
+      "q": 31,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "The neighbour of A is opposite A in a four-person square."
+    },
+    {
+      "q": 32,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "All face outside, so B faces away from the centre."
+    },
+    {
+      "q": 33,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "The side and orientation are unknown, so Q's opposite is not fixed."
+    },
+    {
+      "q": 34,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A NW, B NE, C SW, D SE; opposite B is C."
+    },
+    {
+      "q": 35,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "M is top-left; the diagonally opposite corner is bottom-right."
+    },
+    {
+      "q": 36,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A0,C2,B3,D1; opposite B is D."
+    },
+    {
+      "q": 37,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Corner to corner along a side passes 3 persons."
+    },
+    {
+      "q": 38,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A0,B2,C3,D1; all three statements hold."
+    },
+    {
+      "q": 39,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "X is at a side end; the immediate left is the next seat on the same side."
+    },
+    {
+      "q": 40,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A0,B2,C3,D1; immediate left of D is A."
+    },
+    {
+      "q": 41,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "The corner and orientation are unknown, so the seat is not fixed."
+    },
+    {
+      "q": 42,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A NW, B NE; the immediate left of the SE corner is B."
+    },
+    {
+      "q": 43,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "B5,A0,C1,D2; opposite A is E or F."
+    },
+    {
+      "q": 44,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "B0,A4,C5; anticlockwise C to B holds 4 persons."
+    },
+    {
+      "q": 45,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A3,B6; seats 4 and 5 lie between."
+    },
+    {
+      "q": 46,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "Q3,P1,R4; S and T can swap on seats 2 and 5."
+    },
+    {
+      "q": 47,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "A0,D3,B1,E5; opposite B is C or F."
+    },
+    {
+      "q": 48,
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "logic": "C0,A1,B2,D3; opposite C is B."
+    }
+  ],
+  "corrected": [
+    {
+      "q": 1,
+      "was": "key B (S and T)",
+      "now": "key C (Q and R)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Q is on seat 3, so any middle pair must contain Q; S and T cannot be the middle pair. Added the clue R is immediately right of Q, making the middle pair Q,R."
+    },
+    {
+      "q": 4,
+      "was": "key C (4)",
+      "now": "key B (3)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "A is at seat 1 and F third to its right is seat 4; seats 5,6,7 lie between F and seat 8, so three persons, not four."
+    },
+    {
+      "q": 5,
+      "was": "key A (2)",
+      "now": "key C (1)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Bhaskar is seat 5; two persons between puts Amit on seat 2, leaving only seat 1 on his left."
+    },
+    {
+      "q": 11,
+      "was": "key B (3)",
+      "now": "key A (2)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "C is seat 4 and B seat 7; seats 5 and 6 lie between, so two persons."
+    },
+    {
+      "q": 16,
+      "was": "key D (cannot be determined)",
+      "now": "key A (C)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "A and B are opposite and C is immediately right of A, so C is the neighbour of B on that side; the mirror placement would put C on A's left and is excluded."
+    },
+    {
+      "q": 20,
+      "was": "key B (W)",
+      "now": "key D (cannot be determined)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Z and W end up adjacent, not opposite; the seat opposite Z is the unnamed sixth person, so W is impossible."
+    },
+    {
+      "q": 21,
+      "was": "key C (another woman)",
+      "now": "key D (cannot be determined)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Opposite spouses do not force alternating genders; two husbands of other couples can flank Mr. A, so the neighbour may be a man or a woman."
+    },
+    {
+      "q": 25,
+      "was": "key C (D)",
+      "now": "key B (B)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "A and C are opposite and B is left of A, so the immediate right of C is B, not D."
+    },
+    {
+      "q": 30,
+      "was": "key A (same side)",
+      "now": "key D (cannot be determined)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "With two per side, a person at a corner can have their immediate right on the next side; only a non-corner gives the same side, so the relation is not fixed."
+    },
+    {
+      "q": 34,
+      "was": "key C (D)",
+      "now": "key A (C)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "B is adjacent to A, so the corner opposite B is A's other neighbour C; D is opposite A, not B."
+    },
+    {
+      "q": 38,
+      "was": "key A (D opposite C)",
+      "now": "key D (all of the above)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "D is opposite C, immediately right of A and immediately left of B, so all three statements are true."
+    },
+    {
+      "q": 42,
+      "was": "key A (A)",
+      "now": "key B (B)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "A is opposite the south-east corner, so it cannot be its immediate left; the left neighbour of the SE corner is B."
+    },
+    {
+      "q": 47,
+      "was": "key B (F)",
+      "now": "key D (cannot be determined)",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "C and F can swap the two seats opposite B and E, so the person opposite B is C or F."
+    },
+    {
+      "q": 0,
+      "was": "condition 'three people to the left of C'",
+      "now": "'C sits at the extreme left end'",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "With the block C-A-B, three to the left of C needs C on seat 4 and A,B beyond the row; the condition was impossible. C at the left end gives the middle B."
+    },
+    {
+      "q": 2,
+      "was": "row facing South",
+      "now": "row facing North",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Facing South, D's left is the viewer's right, so third left would be the extreme right, which is not an option. Facing North makes the keyed extreme left correct."
+    },
+    {
+      "q": 3,
+      "was": "Gita sits exactly in the middle",
+      "now": "Gita sits to the immediate right of Sita",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Sita on seat 3 and Gita in the middle seat 3 collide. With Gita on seat 4, the only seat between Sita and the right end is Gita."
+    },
+    {
+      "q": 7,
+      "was": "D sits second from the right end",
+      "now": "D sits at the extreme right end",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "With C on seat 1 and D on seat 3, the remaining seats 2 and 4 cannot hold the adjacent pair B,A; D at seat 4 gives B2,A3 and D on A's right."
+    },
+    {
+      "q": 8,
+      "was": "no fixed position for Y",
+      "now": "Y sits third from the left",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Without a position the block can sit anywhere and the middle pair varies; Y on seat 3 puts X on 4, so the middle pair is Y,X."
+    },
+    {
+      "q": 9,
+      "was": "E is exactly between C and the extreme right",
+      "now": "E sits second to the right of C",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "C is seat 3 and the right end seat 6; their midpoint is 4.5, so no seat is exactly between. E second right of C is seat 5, second from the right."
+    },
+    {
+      "q": 13,
+      "was": "order D, A, E, C",
+      "now": "order D, B, A, E, C",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "The old order omitted B and contradicted the neighbour clue. The new order has B immediately left of A in the viewer's frame, which is A's right when facing South, and B immediately right of D."
+    },
+    {
+      "q": 18,
+      "was": "Ram is second to the left of Shyam",
+      "now": "Ram is immediately left of Shyam",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Second to the left leaves one person between them, so 'no one between' was false. Immediate left makes the keyed option correct."
+    },
+    {
+      "q": 26,
+      "was": "Seven people sit around the table",
+      "now": "Some people sit around the table",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Three between on each side gives 3+3+2=8, which contradicts the stated seven; the count is the question, so the premise must not fix it."
+    },
+    {
+      "q": 27,
+      "was": "Who sits between R and T clockwise?",
+      "now": "Who sits to the immediate right of P?",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "The clues always place R and T adjacent, so no one sits between them; the right of P is always S, matching key A."
+    },
+    {
+      "q": 28,
+      "was": "D sits to the immediate right of B; option A 'A and D'",
+      "now": "D sits to the immediate left of B; option A 'A and B'",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "With A and B opposite, A's left and B's right are the same seat, so C and D collided. D left of B separates them, and C's neighbours are A and B."
+    },
+    {
+      "q": 36,
+      "was": "D sits to the immediate right of C",
+      "now": "D sits to the immediate left of C",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "With A and C opposite, A's left and C's right are the same seat, so B and D collided. D left of C makes D the corner opposite B."
+    },
+    {
+      "q": 40,
+      "was": "D sits to the immediate right of B",
+      "now": "D sits to the immediate left of B",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "With A and B opposite, A's left and B's right coincide, so C and D collided. D left of B places D opposite C and A on D's left."
+    },
+    {
+      "q": 44,
+      "was": "A sits third to the left of B",
+      "now": "A sits fourth to the left of B",
+      "source": "https://en.wikipedia.org/wiki/Permutation",
+      "quote": "in mathematics, a permutation is a bijective function of a finite set onto itself. when the set is represented as an ordered sequence of its members, a permutation amounts to change the place of the members of the set",
+      "why": "Third left gives five between C and B, which is not an option; fourth left gives exactly four, matching key C."
+    }
+  ]
+}

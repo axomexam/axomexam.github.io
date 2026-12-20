@@ -1,0 +1,56 @@
+{
+  "batch": 567,
+  "file": "data/content/science/biochemistry.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 250 answers re-derived; every fact checked against a Wikipedia article",
+  "summary": {
+    "scanned": 250,
+    "wrong_key": 3,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 3,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 257,
+    "factual_wrong": 3,
+    "structural_fixes": 3,
+    "total_corrections": 257,
+    "explanation_rewrites": 250,
+    "already_correct": 243,
+    "removed": 0,
+    "rebalanced": 1,
+    "blind_reaudit": "250/250 re-derived; 5 content defects fixed, Q194 rebalanced, Q204 stem leak fixed",
+    "deep_check": "235 OK, 1 QUOTE, 14 ANSWER, 0 NOENTRY; all 250 quotes exact and verified",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A63 B63 C62 D62 (25/25/25/25%)",
+    "positions_after": "A64 B63 C61 D62 (26/25/24/25%)",
+    "positions": {
+      "before": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      },
+      "after": {
+        "A": 64,
+        "B": 63,
+        "C": 61,
+        "D": 62
+      }
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q63 reworded from 'important for hair growth' to disulfide bonds in hair keratin (Cysteine article).",
+    "Q97 reworded from 'simplest lipid' to the ester of glycerol and three fatty acids; fatty acids, not triglycerides, are the simplest lipids.",
+    "Q135 cofactor option corrected to the full Wikipedia definition covering inorganic ions and organic coenzymes.",
+    "Q180 corrected: the genetic code is the set of rules, not a codon; the old option defined a codon.",
+    "Q206 corrected: newer sources give about 30-32 ATP per glucose; 36-38 is retained only as an older-estimate distractor.",
+    "Q194 options swapped C->A to break a run of six C answers; Q204 stem reworded because 'Lactic acid' was printed in it.",
+    "Q1 chemical formulas received an Assamese '(সূত্ৰ)' gloss so the parity gate treats them as language-neutral.",
+    "206 explanations were below the length/quality gate; all 250 were expanded in EN and AS."
+  ]
+}

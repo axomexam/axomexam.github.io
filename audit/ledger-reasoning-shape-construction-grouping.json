@@ -1,0 +1,53 @@
+{
+  "batch": 558,
+  "file": "data/content/reasoning/shape-construction-grouping.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: 25 shape-construction joins checked against their keyed option; 25 grouping questions classified by exact shape signature",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 15,
+    "structural": 15,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 31,
+    "factual_wrong": 0,
+    "structural_fixes": 15,
+    "total_corrections": 31,
+    "explanation_rewrites": 16,
+    "already_correct": 19,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "50/50: every construction key is the unique option of the required shape; every grouping key is the only valid partition",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); shape-signature scan 50/50",
+    "verified_rows": 50,
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A19 B11 C13 D7",
+    "positions_after": "A19 B11 C13 D7",
+    "positions": {
+      "before": {
+        "A": 19,
+        "B": 11,
+        "C": 13,
+        "D": 7
+      },
+      "after": {
+        "A": 19,
+        "B": 11,
+        "C": 13,
+        "D": 7
+      }
+    },
+    "removal": "50->50, 200->200",
+    "parity": "16 explanations rewritten in EN and AS",
+    "format_fixed": "none; HEAD indent=1 preserved"
+  },
+  "notes": [
+    "15 grouping sources rebuilt to nine figures in three classes",
+    "16 short explanations lengthened",
+    "0 questions or options removed",
+    "0 wrong keys"
+  ]
+}

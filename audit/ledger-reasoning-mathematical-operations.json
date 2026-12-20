@@ -1,0 +1,61 @@
+{
+  "batch": 550,
+  "file": "data/content/reasoning/mathematical-operations.json",
+  "date": "2026-12-19",
+  "mode": "deep arithmetic scan, 42 questions; every expression re-evaluated under its substitution, interchange or coded rule",
+  "summary": {
+    "scanned": 42,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 10,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 10,
+    "factual_wrong": 0,
+    "structural_fixes": 10,
+    "total_corrections": 35,
+    "explanation_rewrites": 33,
+    "already_correct": 7,
+    "removed": 0,
+    "rebalanced": 10,
+    "blind_reaudit": "42/42 keyed options match the independent calculation",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); arithmetic 42/42",
+    "verified_rows": 42,
+    "gate": "PASS 42/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A12 B19 C11 D0",
+    "positions_after": "A11 B11 C10 D10",
+    "positions": {
+      "before": {
+        "A": 12,
+        "B": 19,
+        "C": 11,
+        "D": 0
+      },
+      "after": {
+        "A": 11,
+        "B": 11,
+        "C": 10,
+        "D": 10
+      }
+    },
+    "removal": "42->42, 168->168",
+    "parity": "33 EN + 33 AS explanation rewrites; 10 option-content swaps in both languages; 42/42 bilingual",
+    "format_fixed": "indent=2 with trailing newline (HEAD style)"
+  },
+  "checks": {
+    "symbol_substitution": "Q0-Q9: each operator replaced and the new expression evaluated",
+    "interchange": "Q10-Q13, Q37: numbers and signs swapped, then evaluated",
+    "coded_operation": "Q14-Q19, Q36, Q40, Q41: each definition applied to its operands",
+    "equation_correct": "Q20-Q23, Q38: all four options substituted; only the keyed one balances",
+    "bodmas": "Q24-Q29: multiply/divide before add/subtract, left to right",
+    "conditional": "Q30-Q33: condition tested on a (or both) before applying the rule",
+    "mixed": "Q34, Q35, Q39: substitution inside brackets and full BODMAS"
+  },
+  "notes": [
+    "0 wrong answers: all 42 keys re-derived correctly",
+    "the work was explanation length/tautology and position balance",
+    "unverified_check adds 0 open claims"
+  ]
+}

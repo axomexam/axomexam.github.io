@@ -1,0 +1,62 @@
+{
+  "batch": 569,
+  "file": "data/content/science/cytology.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 300 answers re-derived; every fact checked against a Wikipedia article",
+  "summary": {
+    "scanned": 300,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 2,
+    "structural": 6,
+    "duplicate_fact": 2,
+    "over_claim": 16,
+    "defects_total": 327,
+    "factual_wrong": 5,
+    "structural_fixes": 6,
+    "total_corrections": 327,
+    "explanation_rewrites": 300,
+    "already_correct": 273,
+    "removed": 0,
+    "rebalanced": 1,
+    "blind_reaudit": "300/300 re-derived twice; 27 content/structural questions fixed, 4 acronym options glossed, 300 explanations expanded",
+    "deep_check": "287 OK, 0 QUOTE, 13 ANSWER, 0 NOENTRY; all 300 quotes exact and verified",
+    "verified_rows": 300,
+    "gate": "PASS 300/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A75 B75 C75 D75 (25/25/25/25%)",
+    "positions_after": "A76 B73 C76 D75 (25/24/25/25%)",
+    "positions": {
+      "before": {
+        "A": 75,
+        "B": 75,
+        "C": 75,
+        "D": 75
+      },
+      "after": {
+        "A": 76,
+        "B": 73,
+        "C": 76,
+        "D": 75
+      }
+    },
+    "removal": "300->300, 1200->1200",
+    "parity": "all 300 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q17 corrected: the plasma membrane, not the cell wall, separates the cell from its environment.",
+    "Q36 corrected: all four original options are absent in a mature RBC; options now are membrane, nucleus, cytoplasm, haemoglobin.",
+    "Q2/Q3/Q5/Q6/Q12/Q26/Q32/Q37 replaced unsupported labels ('kitchen', 'suicide bag', 'control centre', 'storehouse', 'scavenger', 'brain') with verifiable functions.",
+    "Q40 option now names one double-membrane organelle; Q47 stem made plural.",
+    "Q78 corrected: water is polar, not nonpolar.",
+    "Q95 corrected: interphase is no longer called a resting phase.",
+    "Q154 now asks the position of G1, not the longest phase (Q114 already asked that).",
+    "Q159 now asks the G1/S DNA-damage checkpoint specifically.",
+    "Q173 stem no longer prints the answer 'chromosomes'.",
+    "Q218/Q219 updated to about 30-32 ATP per glucose.",
+    "Q284 now asks the 120-micrometre human ovum, not the smallest cell (Q275 already asked that).",
+    "Q257 option swap broke a 6-run of C answers; positions rebalanced.",
+    "Rescan added Q11 (centriole organizes aster/spindle), Q20 (peroxisome for very-long-chain fatty acids), Q29 (eukaryotic cell qualifier), Q66 (plasmolysis is protoplast shrinkage), Q123 (meiosis halves chromosome number), Q286 (ostrich egg is largest living-bird egg).",
+    "Verified source titles were re-mapped for Q22-Q48, Q286 and Q293; the first map was shifted by one for Q22-Q48."
+  ]
+}

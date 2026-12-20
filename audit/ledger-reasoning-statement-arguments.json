@@ -1,0 +1,41 @@
+{
+  "batch": 559,
+  "file": "data/content/reasoning/statement-arguments.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: every one of the 48 statement/argument pairs judged by direct relevance, substance and public interest",
+  "summary": {
+    "scanned": 48,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 48,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "48/48: each argument re-read and classified independently; every keyed response matched",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); manual 48/48",
+    "verified_rows": 48,
+    "gate": "PASS 48/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "not applicable (fixed response codes)",
+    "positions_after": "not applicable",
+    "removal": "48->48, 192->192",
+    "parity": "all 48 AS explanations already >=0.5 of EN",
+    "format_fixed": "none; HEAD indent=2 preserved",
+    "positions_note": "fixed response codes; Q28-Q35 are all D by content, so rebalancing would break the response-code order"
+  },
+  "notes": [
+    "0 wrong keys",
+    "0 structural fixes",
+    "0 explanations rewritten",
+    "no question or option removed",
+    "Q28-Q35 are all D; the four response codes are fixed, so no rebalancing applies"
+  ]
+}
