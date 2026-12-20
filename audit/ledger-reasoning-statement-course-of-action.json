@@ -1,0 +1,56 @@
+{
+  "batch": 562,
+  "file": "data/content/reasoning/statement-course-of-action.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: every course of action tested for practicality, proportionality and whether it addresses the stated problem",
+  "summary": {
+    "scanned": 40,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 0,
+    "already_correct": 40,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "40/40: each pair re-read independently; every keyed response matched",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); manual 40/40",
+    "verified_rows": 40,
+    "gate": "PASS 40/0 with --allow-5 after scoping course_of_action",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A8 B8 C8 D8 E8 (5-cycle)",
+    "positions_after": "A8 B8 C8 D8 E8 (5-cycle)",
+    "positions": {
+      "before": {
+        "A": 8,
+        "B": 8,
+        "C": 8,
+        "D": 8,
+        "E": 8
+      },
+      "after": {
+        "A": 8,
+        "B": 8,
+        "C": 8,
+        "D": 8,
+        "E": 8
+      }
+    },
+    "removal": "40->40, 200->200",
+    "parity": "all 40 AS explanations already >=0.5 of EN",
+    "format_fixed": "HEAD had compact arrays; canonicalised to indent=2, no content change",
+    "tooling": "audit/audit_file.py --allow-5 now also scopes course_of_action with five options"
+  },
+  "notes": [
+    "0 wrong keys",
+    "1 format fix (compact arrays -> indent=2)",
+    "gate scope extended to course_of_action",
+    "no question or option removed"
+  ]
+}

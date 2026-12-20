@@ -1,0 +1,53 @@
+{
+  "batch": 560,
+  "file": "data/content/reasoning/statement-assumptions.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: every statement re-read and each assumption tested for necessity (would the statement/scheme make sense without it?)",
+  "summary": {
+    "scanned": 48,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 48,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "48/48: each assumption re-tested independently; every keyed response matched",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); manual 48/48",
+    "verified_rows": 48,
+    "gate": "PASS 48/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A13 B12 C12 D11 (run 2)",
+    "positions_after": "A13 B12 C12 D11 (run 2)",
+    "positions": {
+      "before": {
+        "A": 13,
+        "B": 12,
+        "C": 12,
+        "D": 11
+      },
+      "after": {
+        "A": 13,
+        "B": 12,
+        "C": 12,
+        "D": 11
+      }
+    },
+    "removal": "48->48, 192->192",
+    "parity": "all 48 AS explanations already >=0.5 of EN",
+    "format_fixed": "none; HEAD indent=2 preserved"
+  },
+  "notes": [
+    "0 wrong keys",
+    "0 structural fixes",
+    "0 explanations rewritten",
+    "no question or option removed"
+  ]
+}

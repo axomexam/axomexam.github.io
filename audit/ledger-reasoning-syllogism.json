@@ -1,0 +1,53 @@
+{
+  "batch": 563,
+  "file": "data/content/reasoning/syllogism.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: every syllogism solved by set inclusion and disjointness; all conclusions tested for necessity",
+  "summary": {
+    "scanned": 20,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 15,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 15,
+    "factual_wrong": 0,
+    "structural_fixes": 15,
+    "total_corrections": 15,
+    "explanation_rewrites": 0,
+    "already_correct": 5,
+    "removed": 0,
+    "rebalanced": 15,
+    "blind_reaudit": "20/20: every conclusion re-derived from the two premises; every correct response matched",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); manual 20/20",
+    "verified_rows": 20,
+    "gate": "PASS 20/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A13 B7 C0 D0",
+    "positions_after": "A5 B5 C5 D5",
+    "positions": {
+      "before": {
+        "A": 13,
+        "B": 7,
+        "C": 0,
+        "D": 0
+      },
+      "after": {
+        "A": 5,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      }
+    },
+    "removal": "20->20, 80->80",
+    "parity": "all 20 AS explanations already >=0.5 of EN",
+    "format_fixed": "HEAD had compact arrays; canonicalised to indent=2, no content change",
+    "rebalanced_note": "15 of the 20 option orders changed to reach A5/B5/C5/D5; 5 were already at their target letter; explanation letters updated"
+  },
+  "notes": [
+    "0 wrong keys",
+    "15 option orders rebalanced A13/B7/C0/D0 -> A5/B5/C5/D5",
+    "0 questions or options removed"
+  ]
+}

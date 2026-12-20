@@ -1,0 +1,57 @@
+{
+  "batch": 556,
+  "file": "data/content/reasoning/rule-detection.json",
+  "date": "2026-12-19",
+  "mode": "deep rule-detection scan, 25 questions; every letter/number rule recomputed and every figure's sides/dots counted",
+  "summary": {
+    "scanned": 25,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 24,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "25/25 keyed options match the recomputed rule",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); rules 25/25",
+    "verified_rows": 25,
+    "gate": "PASS 25/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A8 B8 C3 D6",
+    "positions_after": "A8 B8 C3 D6",
+    "positions": {
+      "before": {
+        "A": 8,
+        "B": 8,
+        "C": 3,
+        "D": 6
+      },
+      "after": {
+        "A": 8,
+        "B": 8,
+        "C": 3,
+        "D": 6
+      }
+    },
+    "removal": "25->25, 100->100",
+    "parity": "1 explanation rewritten in EN and AS",
+    "format_fixed": "kept HEAD indent=1"
+  },
+  "checks": {
+    "text_rules": "Q0-Q14: consecutive/reverse/gap letters, divisibility, digit parity, digit parity pair, square, constant difference, alphabetical words, vowels, first/last gap, length parity",
+    "figure_rules": "Q15-Q24: sides and dots counted from the SVG polygon and circles; each rule selects exactly one option",
+    "ambiguity": "Q1's 'gap of two letters' let both BEH (+3) and ACE (+2) qualify; the stem now says 'two places'"
+  },
+  "notes": [
+    "0 wrong key letters",
+    "1 ambiguous stem fixed; key B unchanged",
+    "unverified_check adds 0 open claims"
+  ]
+}

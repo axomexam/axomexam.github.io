@@ -1,0 +1,63 @@
+{
+  "batch": 570,
+  "file": "data/content/science/ecology.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 300 answers re-derived question by question; every fact checked against a Wikipedia article",
+  "summary": {
+    "scanned": 300,
+    "wrong_key": 2,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 6,
+    "duplicate_fact": 2,
+    "over_claim": 5,
+    "defects_total": 316,
+    "factual_wrong": 4,
+    "structural_fixes": 6,
+    "total_corrections": 316,
+    "explanation_rewrites": 300,
+    "already_correct": 284,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "300/300 re-derived one by one; 16 questions fixed, 300 explanations expanded, 2 Latin binomial options glossed",
+    "deep_check": "222 OK, 0 QUOTE, 78 ANSWER, 0 NOENTRY; all 314 quotes exact and verified",
+    "verified_rows": 300,
+    "gate": "PASS 300/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A75 B75 C75 D75 (25/25/25/25%)",
+    "positions_after": "A78 B74 C74 D74 (26/25/25/25%)",
+    "positions": {
+      "before": {
+        "A": 75,
+        "B": 75,
+        "C": 75,
+        "D": 75
+      },
+      "after": {
+        "A": 78,
+        "B": 74,
+        "C": 74,
+        "D": 74
+      }
+    },
+    "removal": "300->300, 1200->1200",
+    "parity": "all 300 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q35 corrected: the deepest ocean zone is the hadal zone in trenches, not the abyssal zone.",
+    "Q271 corrected: the largest carbon reservoir is rocks and sediments (lithosphere), not the ocean and atmosphere.",
+    "Q42 corrected: Haeckel coined the term ecology in 1866; the father-of-ecology epithet is not on Wikipedia.",
+    "Q204 corrected: ecosystem diversity is variation among ecosystems; variety of life in one ecosystem is species diversity.",
+    "Q245 replaced: the Assam Rhino Protection Plan is not a verifiable programme; the question now asks what the rhino horn is made of (keratin).",
+    "Q82 narrowed to a grazing food chain; a detritus chain starts with dead matter.",
+    "Q107 narrowed to Indian demographic statistics, where the sex ratio is females per 1000 males.",
+    "Q164 corrected: Terai is a Himalayan foothill grassland, not specifically an Assam biome.",
+    "Q188 corrected: Nameri is an important habitat for the white-winged wood duck, not an unsourced famous-for claim.",
+    "Q232 corrected: CO2 is the main anthropogenic greenhouse gas; water vapour is the most important overall.",
+    "Q244 corrected: Manas is the biosphere reserve; Kaziranga and Manas both have tigers.",
+    "Q216 corrected: the one-horned rhinoceros is Vulnerable on the IUCN Red List (2018).",
+    "Q44/Q57 stems no longer print their answers.",
+    "Q297/Q298 Latin binomial options glossed in Assamese.",
+    "All 300 explanations expanded in English and Assamese to clear the length and tautology gates."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "batch": 565,
+  "file": "data/content/science/anatomy.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 300 answers re-derived and each fact checked against a Wikipedia article",
+  "summary": {
+    "scanned": 300,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 2,
+    "defects_total": 303,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "total_corrections": 303,
+    "explanation_rewrites": 300,
+    "already_correct": 297,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "300/300: every answer re-derived; 299 confirmed, Q1 corrected, Q5 and Q294 reworded to verifiable claims",
+    "deep_check": "251 OK, 36 ANSWER, 13 QUOTE, 0 NOENTRY; all 300 quotes exact and verified",
+    "verified_rows": 300,
+    "gate": "PASS 300/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A57 B83 C72 D88 (19/28/24/29%)",
+    "positions_after": "A57 B83 C72 D88 (19/28/24/29%)",
+    "positions": {
+      "before": {"A": 57, "B": 83, "C": 72, "D": 88},
+      "after": {"A": 57, "B": 83, "C": 72, "D": 88}
+    },
+    "removal": "300->300, 1200->1200",
+    "parity": "all 300 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q1 corrected: newborn bones are about 270, not 300 (Human skeleton).",
+    "Q5 reworded: the femur is the only bone in the upper leg; no Wikipedia article supports 'strongest bone'. Key and options unchanged.",
+    "Q294 reworded: sperm is the male gamete; no Wikipedia article supports 'smallest cell'. Key and options unchanged.",
+    "296 explanations were below the length/quality gate; all 300 were expanded in EN and AS.",
+    "Positions already passed R16 (A 19%, B 28%, C 24%, D 29%), so no rebalancing.",
+    "deep_check's 36 ANSWER and 13 QUOTE rows are wording-overlap advisories; every fact has an exact quote and a logic note where needed."
+  ]
+}

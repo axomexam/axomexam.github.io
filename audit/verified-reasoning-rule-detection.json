@@ -1,0 +1,166 @@
+{
+  "file": "data/content/reasoning/rule-detection.json",
+  "batch": 556,
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/Alphabetical_order",
+      "quote": "alphabetical order is a system whereby character strings are placed in order based on the position of the characters in a specific ordering of an alphabet",
+      "logic": "DEF = D,E,F consecutive; HIK, MOP, QRT each skip a letter."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/Alphabetical_order",
+      "quote": "alphabetical order is a system whereby character strings are placed in order based on the position of the characters in a specific ordering of an alphabet",
+      "logic": "ACE = +2,+2; BEH = +3,+3 is a different rule, so 'two places' selects B."
+    },
+    {
+      "q": 2,
+      "source": "https://en.wikipedia.org/wiki/Alphabetical_order",
+      "quote": "alphabetical order is a system whereby character strings are placed in order based on the position of the characters in a specific ordering of an alphabet",
+      "logic": "ZYX is reverse alphabetical; VWX, LMN, RST are forward."
+    },
+    {
+      "q": 3,
+      "source": "https://en.wikipedia.org/wiki/Divisibility_rule",
+      "quote": "a divisibility rule is a shorthand and useful way of determining whether a given integer is divisible by a fixed divisor without performing the division",
+      "logic": "GIK = 7+9+11 = 27, divisible by 3; JLM 35, ABD 7, CEF 14 are not."
+    },
+    {
+      "q": 4,
+      "source": "https://en.wikipedia.org/wiki/Vowel",
+      "quote": "vowels are one of the two principal classes of speech sounds, the other being the consonant",
+      "logic": "AEP has A and E = 2 vowels; UVX 1, OPQ 1, EFG 1."
+    },
+    {
+      "q": 5,
+      "source": "https://en.wikipedia.org/wiki/Divisibility_rule",
+      "quote": "a divisibility rule is a shorthand and useful way of determining whether a given integer is divisible by a fixed divisor without performing the division",
+      "logic": "144 digit sum 9, divisible by 9; 152, 121, 173 are not."
+    },
+    {
+      "q": 6,
+      "source": "https://en.wikipedia.org/wiki/Parity_%28mathematics%29",
+      "quote": "parity is the property of an integer of whether it is even or odd",
+      "logic": "234 digit sum 9 (odd); 145=10, 345=12, 561=12 are even."
+    },
+    {
+      "q": 7,
+      "source": "https://en.wikipedia.org/wiki/Parity_%28mathematics%29",
+      "quote": "parity is the property of an integer of whether it is even or odd",
+      "logic": "35 has both digits odd; 27, 83, 49 each contain an even digit."
+    },
+    {
+      "q": 8,
+      "source": "https://en.wikipedia.org/wiki/Square_number",
+      "quote": "an integer that is the square of an integer",
+      "logic": "4^2 = 16; 5^2=25 not 26, 6^2=36 not 35, 7^2=49 not 48."
+    },
+    {
+      "q": 9,
+      "source": "https://en.wikipedia.org/wiki/Arithmetic_progression",
+      "quote": "an arithmetic progression, arithmetic sequence or linear sequence is a sequence of numbers such that the difference from any succeeding term to its preceding term remains constant throughout the sequence",
+      "logic": "5,9,13 has constant difference 4; the others change gap."
+    },
+    {
+      "q": 10,
+      "source": "https://en.wikipedia.org/wiki/Alphabetical_order",
+      "quote": "alphabetical order is a system whereby character strings are placed in order based on the position of the characters in a specific ordering of an alphabet",
+      "logic": "almost is a,l,m,o,s,t in order; orange, candle, yellow are not."
+    },
+    {
+      "q": 11,
+      "source": "https://en.wikipedia.org/wiki/Vowel",
+      "quote": "vowels are one of the two principal classes of speech sounds, the other being the consonant",
+      "logic": "computer has o,u,e = 3 vowels; workers, brothers, students have 2."
+    },
+    {
+      "q": 12,
+      "source": "https://en.wikipedia.org/wiki/Vowel",
+      "quote": "vowels are one of the two principal classes of speech sounds, the other being the consonant",
+      "logic": "orange starts and ends with a vowel (o,e); the others do not."
+    },
+    {
+      "q": 13,
+      "source": "https://en.wikipedia.org/wiki/Alphabetical_order",
+      "quote": "alphabetical order is a system whereby character strings are placed in order based on the position of the characters in a specific ordering of an alphabet",
+      "logic": "board: b=2, d=4, difference 2; glass 12, table 15, chair 15."
+    },
+    {
+      "q": 14,
+      "source": "https://en.wikipedia.org/wiki/Parity_%28mathematics%29",
+      "quote": "parity is the property of an integer of whether it is even or odd",
+      "logic": "papaya has 6 letters (even); grape, mango, lemon have 5."
+    },
+    {
+      "q": 15,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "A 3 sides/3 dots; B 4/3, C 5/4, D 6/3."
+    },
+    {
+      "q": 16,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "A 4 sides (even); B 5, C 3, D 5."
+    },
+    {
+      "q": 17,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "C 4 sides/2 dots (even dots); A 5/5, B 6/3, D 3/3."
+    },
+    {
+      "q": 18,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "B 3 sides/4 dots = sides+1; A 6/5, C 4/3, D 5/4."
+    },
+    {
+      "q": 19,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "A 3 sides (triangle); B 4, C 6, D 5."
+    },
+    {
+      "q": 20,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "D 5 sides/3 dots (pentagon); A 4/3, B 6/3, C 5/4."
+    },
+    {
+      "q": 21,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "A 6 sides/4 dots (hexagon); B 5/4, C 6/5, D 4/4."
+    },
+    {
+      "q": 22,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "C 4 sides/6 dots = sides+2; A 5/4, B 3/2, D 6/3."
+    },
+    {
+      "q": 23,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "D 3 sides/5 dots (triangle, odd dots); A 6/3, B 3/2, C 4/3."
+    },
+    {
+      "q": 24,
+      "source": "https://en.wikipedia.org/wiki/Polygon",
+      "quote": "is a plane figure made up of line segments connected to form a closed polygonal chain. the segments of a closed polygonal chain are called its edges or sides",
+      "logic": "B 4 sides/4 dots (quadrilateral); A 3/4, C 4/3, D 5/4."
+    }
+  ],
+  "corrected": [
+    {
+      "q": 1,
+      "was": "stem said 'constant gap of two letters', under which BEH (+3,+3) also qualified",
+      "now": "stem and explanation say 'two places', so ACE (+2,+2) is the unique answer",
+      "source": "https://en.wikipedia.org/wiki/Alphabetical_order",
+      "quote": "alphabetical order is a system whereby character strings are placed in order based on the position of the characters in a specific ordering of an alphabet",
+      "why": "Under the old wording two options were constant-gap groups: BEH advances +3,+3 and ACE +2,+2. 'Gap of two letters' commonly means two letters between (+3), so the stem was ambiguous. Reworded to the intended +2 rule; key B unchanged."
+    }
+  ]
+}

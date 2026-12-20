@@ -1,0 +1,59 @@
+{
+  "batch": 549,
+  "file": "data/content/reasoning/logical-venn-diagrams.json",
+  "date": "2026-12-19",
+  "mode": "deep Venn scan, 21 questions; every set calculation re-derived and every relationship/figure checked",
+  "summary": {
+    "scanned": 21,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 1,
+    "structural": 6,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 8,
+    "factual_wrong": 2,
+    "structural_fixes": 6,
+    "total_corrections": 13,
+    "explanation_rewrites": 13,
+    "already_correct": 8,
+    "removed": 0,
+    "rebalanced": 6,
+    "blind_reaudit": "20/20 set+relationship; 21/21 including Q20 figure geometry",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); Venn logic 21/21",
+    "verified_rows": 21,
+    "gate": "PASS 21/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A5 B10 C6 D0",
+    "positions_after": "A6 B5 C5 D5",
+    "positions": {
+      "before": {
+        "A": 5,
+        "B": 10,
+        "C": 6,
+        "D": 0
+      },
+      "after": {
+        "A": 6,
+        "B": 5,
+        "C": 5,
+        "D": 5
+      }
+    },
+    "removal": "21->21, 84->84",
+    "parity": "13 EN-changed questions, 13 AS-changed questions; 21/21 bilingual",
+    "format_fixed": "indent=1, no trailing newline (HEAD style)"
+  },
+  "wrong_answers": {
+    "Q12": "option B said 'Birds and Animals separate', but birds are vertebrate animals (Bird article), so the true relation is Crows inside Birds inside Animals; option B corrected to that nesting, key stayed B",
+    "Q20": "keyed option C figure drew the Teachers and Doctors circles overlapping (centre distance 34 < radii sum 40), contradicting 'separate professions'; option C figure redrawn with T and D disjoint (46 > 36) and both overlapping Males; keyed diagram moved to A for position balance"
+  },
+  "checks": {
+    "set_calculation": "Q0 45, Q1 9, Q2 90, Q3 8, Q4 150, Q5 50, Q6 30, Q7 5, Q14 30, Q15 15, Q18 35 - all re-derived with n(A U B)=A+B-A n B, only A=A-A n B, neither=total-union, exactly one=(A-AB)+(B-AB)",
+    "relationships": "Q8,Q9,Q10,Q16,Q19 two disjoint subsets inside a superset; Q11 City inside State inside Country; Q13 all three overlap; Q17 Mothers inside Women, Teachers overlap Women; Q12 nesting corrected",
+    "figure_venn": "Q20 option geometry computed from circle centres/radii; only the keyed diagram has T,D disjoint and both intersecting M"
+  },
+  "notes": [
+    "unverified_check still reports the legacy backlog in older verified files; this batch adds 0 open claims"
+  ]
+}

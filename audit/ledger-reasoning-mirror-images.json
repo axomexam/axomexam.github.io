@@ -1,0 +1,56 @@
+{
+  "batch": 551,
+  "file": "data/content/reasoning/mirror-images.json",
+  "date": "2026-12-19",
+  "mode": "deep mirror-image scan, 25 figures; every option re-derived by reflecting the figure and each distractor classified",
+  "summary": {
+    "scanned": 25,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 25,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "25/25: horizontal reflection picks the keyed option",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); mirror geometry 25/25",
+    "verified_rows": 25,
+    "gate": "PASS 25/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A7 B3 C7 D8",
+    "positions_after": "A7 B3 C7 D8",
+    "positions": {
+      "before": {
+        "A": 7,
+        "B": 3,
+        "C": 7,
+        "D": 8
+      },
+      "after": {
+        "A": 7,
+        "B": 3,
+        "C": 7,
+        "D": 8
+      }
+    },
+    "removal": "25->25, 100->100",
+    "parity": "25/25 bilingual; figure options are language-neutral",
+    "format_fixed": "already canonical"
+  },
+  "checks": {
+    "mirror": "for every question, reflecting every polygon/polyline point by x->100-x and every circle cx->100-cx matches exactly one option, and that option is the key",
+    "distractors": "the other three options are always the original, the vertical (water) image and the 180-degree rotation; each explanation names them correctly (25/25)",
+    "uniqueness": "all four option figures are distinct in every question"
+  },
+  "notes": [
+    "0 wrong answers, 0 structural defects, 0 explanation defects: the file was already correct",
+    "unverified_check adds 0 open claims"
+  ]
+}

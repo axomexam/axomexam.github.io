@@ -1,0 +1,259 @@
+{
+  "file": "data/content/reasoning/mathematical-operations.json",
+  "batch": 550,
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "8×3+4−2 with +→−, −→×, ×→+ becomes 8+3−4×2 = 8+3−8 = 3."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "16+4×2−3÷5 becomes 16÷4−2×3+5 = 4−6+5 = 3."
+    },
+    {
+      "q": 2,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "12×2+4÷8−2 becomes 12−2×4+8÷2 = 12−8+4 = 8."
+    },
+    {
+      "q": 3,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "18÷6+2×3−4 becomes 18−6×2÷3+4 = 18−4+4 = 18."
+    },
+    {
+      "q": 4,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "20−4÷2+5×3 becomes 20÷4×2−5+3 = 10−5+3 = 8."
+    },
+    {
+      "q": 5,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "24+4×2÷3−5 becomes 24÷4−2×3+5 = 6−6+5 = 5."
+    },
+    {
+      "q": 6,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "20÷5×2+4−6 becomes 20×5÷2−4+6 = 50−4+6 = 52."
+    },
+    {
+      "q": 7,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "24÷8−2×4+6 becomes 24+8×2÷4−6 = 24+4−6 = 22."
+    },
+    {
+      "q": 8,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "9÷3+4−2×5 becomes 9−3×4÷2+5 = 9−6+5 = 8."
+    },
+    {
+      "q": 9,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "24−6×2÷4+8 becomes 24÷6×2+4−8 = 8+4−8 = 4."
+    },
+    {
+      "q": 10,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "Swap 2 and 4: 2+4×6; swap + and ×: 2×4+6 = 14."
+    },
+    {
+      "q": 11,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "Swap 5 and 8: 5−8+2; swap + and −: 5+8−2 = 11."
+    },
+    {
+      "q": 12,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "Swap 6 and 3: 3×6÷2; swap × and ÷: 3÷6×2 = 1."
+    },
+    {
+      "q": 13,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "Swap 3 and 6: 6+3×2; swap + and ×: 6×3+2 = 20."
+    },
+    {
+      "q": 14,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "a×b = a+b+ab, so 2×3 = 2+3+6 = 11."
+    },
+    {
+      "q": 15,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "a×b = a²+b, so 5×2 = 25+2 = 27."
+    },
+    {
+      "q": 16,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "a@b = a²−b², so 5@3 = 25−9 = 16."
+    },
+    {
+      "q": 17,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "4#6 = 24+2 = 26 and 8$5 = 8+5−3 = 10; total 36."
+    },
+    {
+      "q": 18,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "a⇒b = a÷b+1, so 12⇒3 = 4+1 = 5."
+    },
+    {
+      "q": 19,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "a⊕b = (a×b)−(a+b), so 6⊕4 = 24−10 = 14."
+    },
+    {
+      "q": 20,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "Option A: 2×3−4÷2 = 6−2 = 4, true; B, C and D do not balance."
+    },
+    {
+      "q": 21,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "Option A: 9÷3−2+1 = 3−2+1 = 2, true; the others do not balance."
+    },
+    {
+      "q": 22,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "Option A: 6×2÷3 = 12÷3 = 4, true; the others do not balance."
+    },
+    {
+      "q": 23,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "Option A: swap 2,6 → 2+6×1; swap +,× → 2×6+1 = 13, true."
+    },
+    {
+      "q": 24,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "6×2÷3 = 4, then 12+4−4 = 12."
+    },
+    {
+      "q": 25,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "18÷3×2 = 12, then 12+5−1 = 16."
+    },
+    {
+      "q": 26,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "7×6 = 42 and 24÷6 = 4, then 42+4−8 = 38."
+    },
+    {
+      "q": 27,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "4×12 = 48 and 30÷5 = 6, then 100−48+6 = 58."
+    },
+    {
+      "q": 28,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "48÷6×5 = 40, then 40+12−3 = 49."
+    },
+    {
+      "q": 29,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "25×4 = 100 and 108÷9 = 12, then 100−12+6 = 94."
+    },
+    {
+      "q": 30,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "8 > 3, so a+b applies: 8+3 = 11."
+    },
+    {
+      "q": 31,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "a = 6 is even, so a×b applies: 6×4 = 24."
+    },
+    {
+      "q": 32,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "4 and 6 are both even, so a+b applies: 4+6 = 10."
+    },
+    {
+      "q": 33,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "a = 5 is odd, so a+b applies: 5+3 = 8."
+    },
+    {
+      "q": 34,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "(6+3)÷2×4 = 9÷2×4 = 18."
+    },
+    {
+      "q": 35,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "36+4−2÷6×3 = 36+4−1 = 39."
+    },
+    {
+      "q": 36,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "5^3 = 25+9 = 34 and 4&1 = 16−1 = 15; total 49."
+    },
+    {
+      "q": 37,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "Swap 2 and 5: 2+5×3; swap + and ×: 2×5+3 = 13."
+    },
+    {
+      "q": 38,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "'÷' then '+': 12÷4+5 = 3+5 = 8."
+    },
+    {
+      "q": 39,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "30−6÷3+4×5 = 30−2+20 = 48."
+    },
+    {
+      "q": 40,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "a#b = (a×b)÷2, so 6#8 = 48÷2 = 24."
+    },
+    {
+      "q": 41,
+      "source": "https://en.wikipedia.org/wiki/Order_of_operations",
+      "quote": "the order of operations is a collection of conventions about which arithmetic operations to perform first in order to evaluate a given mathematical expression",
+      "logic": "6#4 = 10, then 10$2 = 10−2 = 8."
+    }
+  ],
+  "corrected": []
+}

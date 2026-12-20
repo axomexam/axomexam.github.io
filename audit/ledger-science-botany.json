@@ -1,0 +1,50 @@
+{
+  "batch": 568,
+  "file": "data/content/science/botany.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 300 answers re-derived; every fact checked against a Wikipedia article",
+  "summary": {
+    "scanned": 300,
+    "wrong_key": 4,
+    "unsourced_claim": 0,
+    "wrong_figure": 3,
+    "structural": 2,
+    "duplicate_fact": 0,
+    "over_claim": 5,
+    "defects_total": 314,
+    "factual_wrong": 7,
+    "structural_fixes": 2,
+    "total_corrections": 314,
+    "explanation_rewrites": 300,
+    "already_correct": 286,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "300/300 re-derived; 14 content defects fixed, Q217 changed to thigmotropism, 200 answer fields aligned",
+    "deep_check": "264 OK, 0 QUOTE, 36 ANSWER, 0 NOENTRY; all 300 quotes exact and verified",
+    "verified_rows": 300,
+    "gate": "PASS 300/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A66 B73 C88 D73 (22/24/29/24%)",
+    "positions_after": "A66 B74 C86 D74 (22/25/29/25%)",
+    "positions": {
+      "before": {"A": 66, "B": 73, "C": 88, "D": 73},
+      "after": {"A": 66, "B": 74, "C": 86, "D": 74}
+    },
+    "removal": "300->300, 1200->1200",
+    "parity": "all 300 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q26 corrected: Ginkgo, not Cycas, is the documented living-fossil gymnosperm.",
+    "Q29 corrected: phanerogams are seed-bearing plants including gymnosperms, not all flowering.",
+    "Q80 corrected: the simplified general equation is 6CO2 + 6H2O -> C6H12O6 + 6O2.",
+    "Q96 updated: atmospheric CO2 is about 0.0432% (432 ppm), not 0.03%.",
+    "Q105 reworded: glucose is the main sugar product; the first stable Calvin-cycle product is 3-PGA.",
+    "Q120/Q125 updated: about 30-32 ATP per glucose, not 36-38/38.",
+    "Q158 corrected: cross-pollination is to a flower on another plant.",
+    "Q217 changed from thermoperiodism (no Wikipedia article) to thigmotropism.",
+    "Q255/Q257/Q264 replaced unsupported labels with verifiable facts.",
+    "Q266 corrected: Phytophthora infestans is an oomycete, not a true fungus.",
+    "Q283 corrected: Hemileia vastatrix causes coffee rust, not tea rust.",
+    "198 AS and 2 EN answer fields were aligned to the keyed option text."
+  ]
+}

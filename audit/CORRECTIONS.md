@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 547 | 318 | 20915 | 919 | 5708 | 15999 | 1045 |
+| 569 | 340 | 23176 | 956 | 5805 | 17844 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -558,6 +558,28 @@ every change, question by question with the old text and the new text, is in
 | 546 | `image-series.json` | 25 | 0 | 0 | 2 | 0 |
 | 547 | `inequality.json` | 46 | 0 | 5 | 5 | 0 |
 | 548 | `input-output-machine.json` | 44 | 2 | 21 | 44 | 0 |
+| 549 | `logical-venn-diagrams.json` | 21 | 2 | 6 | 13 | 0 |
+| 550 | `mathematical-operations.json` | 42 | 0 | 10 | 33 | 0 |
+| 551 | `mirror-images.json` | 25 | 0 | 0 | 0 | 0 |
+| 552 | `number-series.json` | 48 | 1 | 10 | 32 | 0 |
+| 553 | `order-ranking.json` | 20 | 0 | 4 | 20 | 0 |
+| 554 | `paper-cutting.json` | 25 | 0 | 0 | 2 | 0 |
+| 555 | `paper-folding.json` | 25 | 0 | 0 | 0 | 0 |
+| 556 | `rule-detection.json` | 25 | 0 | 1 | 1 | 0 |
+| 557 | `seating-arrangement.json` | 49 | 13 | 14 | 27 | 0 |
+| 558 | `shape-construction-grouping.json` | 50 | 0 | 15 | 16 | 0 |
+| 559 | `statement-arguments.json` | 48 | 0 | 0 | 0 | 0 |
+| 560 | `statement-assumptions.json` | 48 | 0 | 0 | 0 | 0 |
+| 561 | `statement-conclusions.json` | 50 | 0 | 1 | 1 | 0 |
+| 562 | `statement-course-of-action.json` | 40 | 0 | 1 | 0 | 0 |
+| 563 | `syllogism.json` | 20 | 0 | 15 | 0 | 0 |
+| 564 | `water-images.json` | 25 | 0 | 0 | 0 | 0 |
+| 565 | `anatomy.json` | 300 | 1 | 0 | 300 | 0 |
+| 566 | `astrophysics.json` | 250 | 1 | 3 | 250 | 0 |
+| 567 | `biochemistry.json` | 250 | 3 | 3 | 250 | 0 |
+| 568 | `botany.json` | 300 | 7 | 2 | 300 | 0 |
+| 569 | `cytology.json` | 300 | 5 | 6 | 300 | 0 |
+| 570 | `ecology.json` | 300 | 4 | 6 | 300 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1758,6 +1780,42 @@ _no note recorded_
 _no note recorded_
 
 **Batch 548 — `input-output-machine.json`**
+
+_no note recorded_
+
+**Batch 549 — `logical-venn-diagrams.json`**
+
+_no note recorded_
+
+**Batch 552 — `number-series.json`**
+
+_no note recorded_
+
+**Batch 557 — `seating-arrangement.json`**
+
+_no note recorded_
+
+**Batch 565 — `anatomy.json`**
+
+_no note recorded_
+
+**Batch 566 — `astrophysics.json`**
+
+_no note recorded_
+
+**Batch 567 — `biochemistry.json`**
+
+_no note recorded_
+
+**Batch 568 — `botany.json`**
+
+_no note recorded_
+
+**Batch 569 — `cytology.json`**
+
+_no note recorded_
+
+**Batch 570 — `ecology.json`**
 
 _no note recorded_
 

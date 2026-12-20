@@ -1,0 +1,57 @@
+{
+  "batch": 554,
+  "file": "data/content/reasoning/paper-cutting.json",
+  "date": "2026-12-19",
+  "mode": "deep paper-cutting scan, 25 questions; each setup parsed and the unfolded hole pattern computed by reflection",
+  "summary": {
+    "scanned": 25,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 4,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 4,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 6,
+    "explanation_rewrites": 2,
+    "already_correct": 21,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "25/25 keyed options match the reflected hole pattern",
+    "deep_check": "schema-specific; deep_check.py not applicable (KeyError: 'correct'); geometry 25/25",
+    "verified_rows": 25,
+    "gate": "PASS 25/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A7 B6 C6 D6",
+    "positions_after": "A7 B6 C6 D6",
+    "positions": {
+      "before": {
+        "A": 7,
+        "B": 6,
+        "C": 6,
+        "D": 6
+      },
+      "after": {
+        "A": 7,
+        "B": 6,
+        "C": 6,
+        "D": 6
+      }
+    },
+    "removal": "25->25, 100->100",
+    "parity": "2 explanation rewrites (Q11, Q16) in EN and AS; 4 figures redrawn",
+    "format_fixed": "kept HEAD indent=1 with trailing newline"
+  },
+  "checks": {
+    "single_fold": "20 questions: the cut is reflected across one fold line (vertical, horizontal or diagonal); 1 hole when the cut lies on the line, 2 otherwise",
+    "double_fold": "Q17-Q21: folds at x=50 and y=50 give four images, or one when the cut is at the centre",
+    "wrong_figure": "Q7 and Q19 had translated copies instead of mirrors for horizontal folds; Q11 and Q16 had cuts straddling the fold line, so the keyed single hole was false. All four were fixed in the figure; no key letter changed."
+  },
+  "notes": [
+    "0 wrong key letters",
+    "4 option figures corrected; 2 explanations rewritten",
+    "unverified_check adds 0 open claims"
+  ]
+}
