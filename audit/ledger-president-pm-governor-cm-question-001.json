@@ -1,0 +1,58 @@
+{
+  "batch": 592,
+  "file": "data/exams/adre-grade-4/social-studies/polity-constitution/president-pm-governor-cm/question-001.json",
+  "date": "2026-12-19",
+  "mode": "deep check, all 23 questions; options shuffled in a blind re-audit",
+  "summary": {
+    "scanned": 23,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 0,
+    "duplicate_fact": 0,
+    "structural": 3,
+    "structural_fixes": 3,
+    "defects_total": 26,
+    "factual_wrong": 0,
+    "total_corrections": 26,
+    "explanation_rewrites": 23,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 2,
+    "blind_reaudit": "23/23. random.seed(592), options shuffled and the key hidden; the first pass exposed two option-index slips (Q18/Q19 and Q11/Q12), both fixed and rechecked at 23/23.",
+    "gate": "PASS 23/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A4 B8 C6 D5",
+      "after": "A6 B6 C6 D5"
+    },
+    "removal": "23->23 questions, 92->92 options",
+    "parity": "EN 109-192, AS 108-163; minimum AS/EN ratio 0.69",
+    "deep_check": "23/23 OK (0 QUOTE, 0 ANSWER, 0 NOENTRY)",
+    "verified_rows": 23,
+    "quotes": "23/23 OK",
+    "unverified": "no open claim in this file; the global unverified backlog is unchanged"
+  },
+  "notes": [
+    "Q4 option C was 'Assembly is dissolved', which is also a case of the State Legislature not being in session. It became 'Parliament is not in session'; Article 213 ties the Governor's ordinance to the State Legislature.",
+    "Q12 option B was 'Members of an electoral college', also true because the Vice-President's college is both Houses. It became 'Members of State Legislative Assemblies'; Article 66 excludes state assemblies.",
+    "Q19 option D dropped 'respective' so the answer matches the Article 159 source wording; the answer did not change.",
+    "Q2 and Q3 swapped A/B only to balance positions from A4 B8 C6 D5 to A6 B6 C6 D5; their answers did not change.",
+    "All 23 explanations were rewritten to pass the length and tautology gates; minimum EN 109, AS 108."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Motion_of_no_confidence_in_India",
+    "https://en.wikipedia.org/wiki/Chief_minister_(India)",
+    "https://en.wikipedia.org/wiki/Rajendra_Prasad",
+    "https://en.wikipedia.org/wiki/Jawaharlal_Nehru",
+    "https://en.wikipedia.org/wiki/Governor_(India)",
+    "https://en.wikipedia.org/wiki/President_of_India",
+    "https://en.wikipedia.org/wiki/Electoral_College_(India)",
+    "https://en.wikipedia.org/wiki/Consolidated_Fund",
+    "https://en.wikipedia.org/wiki/Vice_President_of_India",
+    "https://en.wikipedia.org/wiki/Constitution_of_India",
+    "https://en.wikipedia.org/wiki/List_of_people_from_Assam",
+    "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+    "https://en.wikipedia.org/wiki/Pratibha_Patil"
+  ]
+}
