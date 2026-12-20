@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 571 | 342 | 23676 | 961 | 6092 | 18277 | 1045 |
+| 572 | 343 | 23976 | 964 | 6113 | 18577 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -582,6 +582,7 @@ every change, question by question with the old text and the new text, is in
 | 570 | `ecology.json` | 300 | 4 | 6 | 300 | 0 |
 | 571 | `electromagnetism.json` | 250 | 3 | 37 | 185 | 0 |
 | 572 | `environmental-chemistry.json` | 250 | 2 | 250 | 248 | 0 |
+| 573 | `genetics.json` | 300 | 3 | 21 | 300 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1826,6 +1827,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 572 — `environmental-chemistry.json`**
+
+_no note recorded_
+
+**Batch 573 — `genetics.json`**
 
 _no note recorded_
 

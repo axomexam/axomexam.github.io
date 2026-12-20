@@ -1,0 +1,62 @@
+{
+  "batch": 573,
+  "file": "data/content/science/genetics.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 300 answers re-derived question by question; every fact checked against a Wikipedia article; standard options/correct schema",
+  "summary": {
+    "scanned": 300,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 21,
+    "duplicate_fact": 4,
+    "over_claim": 2,
+    "defects_total": 11,
+    "factual_wrong": 3,
+    "structural_fixes": 21,
+    "total_corrections": 300,
+    "explanation_rewrites": 300,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "300/300 independently re-derived from the stem and options; 11 content defects found; Q122 key moved B to D only because the rebuilt question asks guanine instead of thymine",
+    "deep_check": "300 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY; 300/300 quotes exact",
+    "verified_rows": 300,
+    "gate": "PASS 300/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A77 B73 C84 D66 (26/24/28/22%), longest run 4",
+    "positions_after": "A77 B72 C84 D67 (26/24/28/22%), longest run 4",
+    "positions": {
+      "before": {
+        "A": 77,
+        "B": 73,
+        "C": 84,
+        "D": 66
+      },
+      "after": {
+        "A": 77,
+        "B": 72,
+        "C": 84,
+        "D": 67
+      }
+    },
+    "removal": "300->300, 1200->1200",
+    "parity": "all 300 AS explanations >=0.5 of EN",
+    "mode": "deep scan: all 300 answers re-derived; every statement checked against a Wikipedia quote; explanations rebuilt for the full file"
+  },
+  "notes": [
+    "Q18: a cross with the recessive parent is both a test cross and a back cross. The stem now names a homozygous recessive individual, so Test cross is unique.",
+    "Q28: offspring of a cross can be called hybrids or progeny. The stem now asks for the generation, so Filial generation is the only answer.",
+    "Q79: a genome is the complete genetic material; a karyotype is the ordered chromosome display. The stem now asks for the ordered display by size, shape and number.",
+    "Q83: a human gamete has one sex chromosome, so \"each human cell\" was over-general. The stem now says somatic cell.",
+    "Q110: mitochondria also replicate DNA. The stem now asks for the main chromosomal DNA, which is nuclear.",
+    "Q126: mitochondrial DNA is also transcribed. The stem now asks for transcription of nuclear DNA.",
+    "Q129: mitochondria also translate proteins. The mitochondrial distractor was replaced with the Golgi apparatus, which does not synthesise proteins.",
+    "Q122: the old stem printed its own answer (30 percent). The question now gives adenine 26 percent and asks for guanine, which is 24 percent.",
+    "Q194: the stem printed \"cancer-causing\" while the answer was Cancer. It now says oncogenes.",
+    "Q106 and Q107: negative stems (\"not found in\") with positive answers. They now ask what replaces thymine/uracil.",
+    "Q2: the source says seven contrasting characters, not \"seven pairs\"; the option and stem were aligned to the source.",
+    "All 300 explanations were below the gate and were expanded with a category-specific mechanism sentence; 300/300 answer fields match their keyed option.",
+    "Assamese transliterations for chromosome symbols and codons: XX/XY/XO, 47,XXY, 45,X, AUG/UAA/UGA/UAG, HIV, DNA, RNA, PCR."
+  ]
+}
