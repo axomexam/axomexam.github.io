@@ -1,0 +1,41 @@
+{
+  "batch": 598,
+  "file": "data/current-affairs/books-authors/question-003.json",
+  "date": "2026-12-20",
+  "mode": "strict list-schema audit; news reports for 2026 releases, Wikipedia for Bhupen Hazarika",
+  "summary": {
+    "scanned": 2,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 1,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "2/2; both keys match the news reports and the Wikipedia Bharat Ratna fact",
+    "gate": "PASS 2/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "2->2, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 0 ANSWER, 1 NOENTRY; Q0 is a news-only source",
+    "verified_rows": 2,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR; Q0 is a news source with no Wikipedia quote",
+    "unverified": "none"
+  },
+  "notes": [
+    "Q0 key Anurag Goel is correct; Indian Masterminds, 25 November 2026, calls him a former IAS officer and names him as the author of Beyond AI.",
+    "Q1 key Bhupen Hazarika is correct; Asianet Newsable, 30 November 2026, reports the book She in His Melodies on women in his songs.",
+    "Q1's explanation now names the book and the November 2026 release. No key or question text changed."
+  ]
+}
