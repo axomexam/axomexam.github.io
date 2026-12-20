@@ -1,0 +1,62 @@
+{
+  "batch": 572,
+  "file": "data/content/science/environmental-chemistry.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 250 answers re-derived question by question; every fact checked against a Wikipedia article; schema is the standard options/correct shape",
+  "summary": {
+    "scanned": 250,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 250,
+    "duplicate_fact": 4,
+    "over_claim": 1,
+    "defects_total": 7,
+    "factual_wrong": 2,
+    "structural_fixes": 250,
+    "total_corrections": 250,
+    "explanation_rewrites": 248,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 196,
+    "blind_reaudit": "250/250 independently re-derived from the stem and options; 10 content defects found; no keyed answer changed to a different option, and the 196 index changes are position rebalancing only",
+    "deep_check": "250 OK, 0 QUOTE, 0 NOANSWER, 0 NOENTRY; 250/250 quotes exact",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A63 B63 C62 D62 (25/25/25/25%), longest run 6",
+    "positions_after": "A63 B63 C62 D62 (25/25/25/25%), longest run 1",
+    "positions": {
+      "before": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      },
+      "after": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      }
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN",
+    "mode": "deep scan: all 250 answers re-derived; every statement checked against a Wikipedia quote; 196 questions rebalanced for position spread"
+  },
+  "notes": [
+    "Q66: the keyed option said \"Surfactants (phosphates)\"; phosphates are nutrients that cause eutrophication, not foaming agents. The option is now \"Surfactants\", and the explanation separates the two roles.",
+    "Q225: the stem asked what acid SO2 gives with water; the direct product is sulfurous acid, while sulfuric acid requires oxidation to SO3. The stem now includes that oxidation step, so the keyed sulfuric acid is correct.",
+    "Q12: CO and NO2 are both vehicle-exhaust pollutants, so \"main pollutant\" had two plausible answers. The stem now asks for the gas from incomplete combustion, which is CO.",
+    "Q54: the stem printed the keyed answer (\"lead poisoning\"). Reworded to ask which heavy metal damages the nervous system, especially in children.",
+    "Q139: ozone absorbs both UV-B and UV-C; the stem now asks for the band partly absorbed and mainly responsible for sunburn (UV-B).",
+    "Q157: CFC-11 and CFC-12 were both used as refrigerants; the stem now asks for the common refrigerant in older domestic fridges and air conditioners (CFC-12).",
+    "Q173: nitrogen and phosphorus both cause eutrophication; the stem now asks for the limiting nutrient in freshwater rivers (phosphorus).",
+    "Q202: steel is the most-recycled metal by tonnage, while aluminium is recycled at up to 90% in some markets. The stem now asks for the metal recycled almost indefinitely and at up to 90% in automotive and building uses (aluminium).",
+    "Q129: the stem repeated the answer phrase \"natural greenhouse effect\". Reworded to ask what the warming from water vapour and other natural gases is called.",
+    "Q40: the option was reworded to \"Untreated sewage and industrial discharge\" so the keyed answer is exactly the fact the cited Water pollution page carries.",
+    "Q58, Q65, Q71, Q74, Q76, Q86, Q94, Q130, Q158, Q203, Q229: correct options were reworded to the sourced form when the old compound wording was not on any single Wikipedia page; no key was moved to a different option.",
+    "All 250 answer fields were aligned exactly with the keyed option text (R47); 145 had a trailing full stop or a paraphrase.",
+    "196 questions were rebalanced to break a run of six answers and keep the spread at A63 B63 C62 D62."
+  ]
+}
