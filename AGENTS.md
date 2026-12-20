@@ -7214,7 +7214,7 @@ items were written during batches 175 to 211 and still apply.
 |---|---|
 | Files in `data/content/gk/` | 221 |
 | Audited with a ledger | 631 ledgers (batch numbers 1 to 620, **383 was never used**) |
-| Last push | PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs**, Pages build success. Earlier: PR #126, squash `781f98ae`, batches 571 to 588 (18 batches); record commit `ca70dd2` |
+| Last push | PR #128, squash `5fd8231a`, batches 589 to 620, Pages build success. Earlier: PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs**; PR #126, squash `781f98ae`, batches 571 to 588 |
 | Left | **742 files, 90,840 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 29,050 distinct (progress.py); `coverage.py` reads 630 audited files / 29,025 questions because one 25-question ledger is duplicated |
 | Wrong answers fixed | 1,047, as `python3 audit/progress.py` reports |
