@@ -21,7 +21,8 @@ def load(path):
     with open(path, encoding='utf8') as f:
         data = json.load(f)
     out = []
-    for i, q in enumerate(data.get('questions', [])):
+    qs = data if isinstance(data, list) else data.get('questions', [])
+    for i, q in enumerate(qs):
         qs = text(q.get('question_en') or q.get('q'))
         ans = text(q.get('answer_en') or q.get('a'))
         opts = q.get('options_en')

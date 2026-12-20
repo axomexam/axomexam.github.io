@@ -325,7 +325,7 @@ def format_issues(path, raw, doc):
         return issues
 
     m = re.search(r'\n( +)"', head)
-    indent = len(m.group(1)) if m else 2
+    indent = 2 if head.lstrip().startswith('[') else (len(m.group(1)) if m else 2)
     want = json.dumps(doc, ensure_ascii=False, indent=indent)
     if head.endswith('\n'):
         want += '\n'

@@ -27,7 +27,7 @@ def show(rev, path):
 
 
 def counts(doc):
-    qs = doc.get('questions') or []
+    qs = doc if isinstance(doc, list) else (doc.get('questions') or [])
     opts = 0
     for q in qs:
         o = q.get('options') or q.get('options_en') or []

@@ -24,7 +24,7 @@ def write(path, doc):
     with open(path, encoding='utf8') as fh:
         old = fh.read()
     m = re.search(r'\n( +)"', old)
-    indent = len(m.group(1)) if m else 2
+    indent = 2 if old.lstrip().startswith('[') else (len(m.group(1)) if m else 2)
     out = json.dumps(doc, ensure_ascii=False, indent=indent)
     if old.endswith('\n'):
         out += '\n'

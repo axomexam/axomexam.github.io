@@ -1,0 +1,56 @@
+{
+  "batch": 589,
+  "file": "data/exams/assam-police-si/general-knowledge-science-current-affairs/indian-world-geography/question-001.json",
+  "date": "2026-12-19",
+  "mode": "deep check, always on; list-schema file",
+  "summary": {
+    "scanned": 8,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 0,
+    "duplicate_fact": 0,
+    "structural": 3,
+    "structural_fixes": 3,
+    "defects_total": 11,
+    "factual_wrong": 0,
+    "total_corrections": 11,
+    "explanation_rewrites": 8,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "8/8. With random.seed(589), options were shuffled and the key hidden. Answers chosen from the facts: Q0 Everest, Q1 1974, Q2 7, Q3 Mercury, Q4 Yarlung Tsangpo, Q5 Subansiri, Q6 Haflong, Q7 Ganges. All eight matched the stored key after unshuffling.",
+    "gate": "PASS 8/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A4 B2 C0 D2",
+      "after": "A4 B2 C0 D2",
+      "verdict": "REPORT ONLY (fewer than 20 questions); no rebalance"
+    },
+    "removal": "8->8 questions, 32->32 options",
+    "parity": "EN 8, AS 8; every AS explanation is at least 0.5x its EN length",
+    "deep_check": "8/8 OK (0 QUOTE, 0 ANSWER, 0 NOENTRY)",
+    "verified_rows": 8,
+    "quotes": "9/9 OK",
+    "unverified": "no open claim in this file; the global unverified backlog is unchanged"
+  },
+  "notes": [
+    "All eight answers were already correct; no key changed.",
+    "Q2 date-qualified: 'at present' became 'as of 2024' because the national-park count can change.",
+    "Q5 aligned to the cited source: the page says 'largest tributary of the Brahmaputra', not 'largest north-bank tributary'.",
+    "Q7 English option aligned to the source spelling Ganges; the Assamese option remains গংগা.",
+    "All eight explanations were tautologies or under the gate and were rewritten in EN and AS.",
+    "List-schema tooling fix: audit_file/write_json now detect indent 2 for top-level lists; crosscheck, answer_positions, no_removal, deep_check, dup_answers and superlatives accept a top-level list.",
+    "Pre-existing global coverage.py --check duplicate ledger for data/mock-test/gk/economics/set-10.json remains outside this batch."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mount_Everest",
+    "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Assam",
+    "https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+    "https://en.wikipedia.org/wiki/Yarlung_Tsangpo",
+    "https://en.wikipedia.org/wiki/Subansiri_River",
+    "https://en.wikipedia.org/wiki/Haflong",
+    "https://en.wikipedia.org/wiki/Godavari_River"
+  ]
+}

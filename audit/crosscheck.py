@@ -65,7 +65,8 @@ def check_file(path):
         d = json.load(open(path, encoding='utf8'))
     except Exception:
         return out
-    for i, q in enumerate(d['questions']):
+    qs = d if isinstance(d, list) else d['questions']
+    for i, q in enumerate(qs):
         if 'correct' not in q or not ('options' in q or 'options_en' in q):
             continue
         s = stem(q)
