@@ -1,0 +1,58 @@
+{
+  "batch": 584,
+  "file": "data/content/science/thermodynamics.json",
+  "date": "2026-12-19",
+  "mode": "double deep scan, Pass A + Pass B + second definition scan",
+  "summary": {
+    "scanned": 250,
+    "pass_a_defects": 54,
+    "pass_b_defects": 10,
+    "defects_total": 64,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 3,
+    "duplicate_fact": 0,
+    "structural": 60,
+    "structural_fixes": 60,
+    "factual_wrong": 1,
+    "total_corrections": 64,
+    "explanation_rewrites": 250,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 1,
+    "pass_b_checks": "definitions; second-correct options; sign conventions; ideal-gas qualifiers; source wording; stem-key match; EN-AS parity",
+    "blind_reaudit": "250/250 solved with the key hidden, then a second definition pass. Found Q31 second-correct (1 g and 1 kg both specific heat), Q190 first-law sign convention, Q27 steam ambiguity, Q160 isothermal ΔU only for an ideal gas, Q164 adiabatic sign convention. No hard wrong key.",
+    "deep_check": "250 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A63 B63 C62 D62 (25/25/25/25%), longest run 6",
+    "positions_after": "A63 B63 C62 D62 (25/25/25/25%), longest run 5",
+    "positions": {
+      "before": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      },
+      "after": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      }
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q31: option C said 1 g by 1 K, which is also specific heat capacity; changed to 1 mole (molar heat capacity).",
+    "Q190: first law had ΔU=Q-W and ΔU=Q+W both present; stem now fixes W as work done by the system.",
+    "Q27: steam at normal pressure can be any temperature above 100°C; stem now says saturated steam.",
+    "Q160: isothermal ΔU=0 holds for an ideal gas; stem now says so.",
+    "Q164: adiabatic ΔU=-W uses the work-by-gas convention; stem now states it.",
+    "Q47, Q68, Q98 and Q176 printed the answer in the stem; reworded.",
+    "54 option sets were aligned to exact source wording, including formulas and 28 Assamese glosses."
+  ]
+}
