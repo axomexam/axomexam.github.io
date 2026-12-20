@@ -1,0 +1,39 @@
+{
+  "batch": 612,
+  "file": "data/current-affairs/international-affairs/question-002.json",
+  "date": "2026-12-20",
+  "mode": "one-question deep check against Wikipedia and UN News",
+  "summary": {
+    "scanned": 1,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 1,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "1/1",
+    "gate": "PASS 1/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "1->1, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 1,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "MINURSO ceased operations on 1 November 2026 after the Security Council failed to extend its mandate; created in 1991 under Resolution 690."
+  ]
+}
