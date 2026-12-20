@@ -1,0 +1,41 @@
+{
+  "batch": 600,
+  "file": "data/current-affairs/defence-security/question-002.json",
+  "date": "2026-12-20",
+  "mode": "single-question deep scan against PIB and the Wikipedia Pralay page",
+  "summary": {
+    "scanned": 1,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 1,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "1/1; Pralay identified from the 5 November 2026 PIB flight-test report",
+    "gate": "PASS 1/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "1->1, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 1,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "PIB, 5 November 2026: DRDO flight-tested the quasi-ballistic missile Pralay from Dr APJ Abdul Kalam Island off the Odisha coast; the test met all objectives and was part of user evaluation trials.",
+    "The 150-500 km range and 500-1,000 kg payload match the Wikipedia Pralay page and the PIB release.",
+    "No question, option, answer or explanation needed a change."
+  ]
+}
