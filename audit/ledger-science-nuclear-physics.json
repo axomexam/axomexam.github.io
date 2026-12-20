@@ -1,0 +1,56 @@
+{
+  "batch": 580,
+  "file": "data/content/science/nuclear-physics.json",
+  "date": "2026-12-19",
+  "mode": "deep scan, Pass A + Pass B + second independent scan",
+  "summary": {
+    "scanned": 250,
+    "pass_a_defects": 14,
+    "pass_b_defects": 2,
+    "defects_total": 16,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 0,
+    "duplicate_fact": 0,
+    "structural": 18,
+    "structural_fixes": 18,
+    "factual_wrong": 1,
+    "total_corrections": 250,
+    "explanation_rewrites": 250,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 2,
+    "pass_b_checks": "numbers/units/formulas; stem-key match; second-correct options; qualifier/scope; negative stems; definition/direction; EN-AS parity",
+    "blind_reaudit": "250/250 solved with the key hidden, then a second independent scan. Pass B found the Iron-56 absolute-claim error and the Q47 negative stem; Pass A found 14 source-wording defects.",
+    "deep_check": "250 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A63 B63 C62 D62 (25/25/25/25%), longest run 7",
+    "positions_after": "A63 B63 C62 D62 (25/25/25/25%), longest run 5",
+    "positions": {
+      "before": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      },
+      "after": {
+        "A": 63,
+        "B": 63,
+        "C": 62,
+        "D": 62
+      }
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q23: Nickel-62 has the highest binding energy per nucleon of any nuclide; the stem now asks which of the listed nuclei is highest, where Fe-56 is correct.",
+    "Q47: negative stem rewritten as a positive question about undeflected radiation.",
+    "Q30, Q62, Q66, Q83, Q98, Q101, Q106, Q130, Q137, Q149, Q152, Q210, Q212 and Q214 were aligned to source wording.",
+    "Two option swaps (Q1, Q220) broke a 7-answer B run and restored A63 B63 C62 D62.",
+    "Q62, Q101 and Q212 were completeness fixes: the stems now match the scope of the answers."
+  ]
+}
