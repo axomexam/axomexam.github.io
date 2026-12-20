@@ -1,0 +1,30 @@
+{
+  "batch": 590,
+  "file": "data/exams/assam-police/assam-history-geography-culture.json",
+  "subject": "Exam GK — Assam history sample (Assam Police)",
+  "checked_on": "2026-12-19",
+  "mode": "deep check, always on; qa sample, no options",
+  "articles": 2,
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Sukapha",
+      "source": "https://en.wikipedia.org/wiki/Sukapha",
+      "quote": "reached Namrup (in the Brahmaputra Valley) in December 1228 ... the year he reached Namrup is considered as the year the Ahom kingdom was established.",
+      "verdict": "confirmed",
+      "note": "Sukapha reached Namrup in December 1228 and that year is treated as the kingdom's establishment"
+    }
+  ],
+  "corrected": [
+    {
+      "q": 0,
+      "was": "Sukapha, a Tai prince, crossed the Patkai hills and established the Ahom kingdom in 1228 AD with its first capital at Charaideo.",
+      "now": "Sukapha, a Tai prince, crossed the Patkai hills and established the Ahom kingdom in 1228 AD; Charaideo became his first permanent capital.",
+      "answer": "Sukapha",
+      "source": "https://en.wikipedia.org/wiki/Sukapha",
+      "quote": "Finally in 1253 he built himself his capital city at Charaideo",
+      "why": "the source says Charaideo was the first permanent capital, not the first capital; Sukapha moved between places before 1253"
+    }
+  ],
+  "verification_note": "One question. The answer Sukapha is confirmed by the Sukapha article. The explanation was corrected from 'first capital' to 'first permanent capital' because the source records earlier moves and dates the Charaideo capital to 1253. No question or option removed."
+}

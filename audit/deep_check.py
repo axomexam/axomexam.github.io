@@ -111,7 +111,12 @@ def main():
         for q, url, quote in entries(data):
             by_q.setdefault(q, (url, quote))
         for i, q in enumerate(qs):
-            ans = q['options'][q['correct']]['en']
+            if 'options' in q and 'correct' in q:
+                ans = q['options'][q['correct']]['en']
+            else:
+                ans = q.get('answer_en') or q.get('answer') or q.get('a') or ''
+                if not isinstance(ans, str):
+                    ans = (ans or {}).get('en', '')
             if i not in by_q:
                 counts['NOENTRY'] += 1
                 continue
