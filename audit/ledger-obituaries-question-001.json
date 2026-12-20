@@ -1,0 +1,45 @@
+{
+  "batch": 617,
+  "file": "data/current-affairs/obituaries/question-001.json",
+  "date": "2026-12-20",
+  "mode": "160-question deep check against dated obituary records and biographies",
+  "summary": {
+    "scanned": 160,
+    "wrong_key": 41,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 18,
+    "duplicate_fact": 0,
+    "over_claim": 13,
+    "defects_total": 92,
+    "factual_wrong": 41,
+    "structural_fixes": 18,
+    "total_corrections": 92,
+    "explanation_rewrites": 92,
+    "already_correct": 68,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "160/160",
+    "gate": "PASS 160/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "160->160, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 160 NOENTRY",
+    "verified_rows": 160,
+    "verified_quotes": "0 quoted rows; 0 MISS/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "41 keys were not a single correct name: they mixed a second person, a non-person description, or a role belonging to someone else.",
+    "13 living subjects were carrying death claims: Q11, Q13, Q48, Q51, Q53, Q92, Q99, Q122, Q125, Q126, Q129, Q144, Q156. Their stems now ask about role or work.",
+    "Q6 Nagen Saikia is a litterateur and former Rajya Sabha member, not a former Assam minister.",
+    "Q23 S.M. Krishna was Karnataka CM and Maharashtra Governor, not Andhra Pradesh Governor.",
+    "Q24 Mangat Ram Sharma was the J&K Deputy CM; Devender Singh Rana was a BJP MLA.",
+    "Q25 Altamas Kabir died in February 2017; Q33 Srikumar Banerjee died in May 2021.",
+    "Q128 Adya Sharma is the mobile-theatre pioneer, not a painter."
+  ]
+}
