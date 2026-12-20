@@ -1,0 +1,39 @@
+{
+  "batch": 619,
+  "file": "data/current-affairs/rankings-reports-indices/question-002.json",
+  "date": "2026-12-20",
+  "mode": "small-file sweep: all remaining 1-2 question files audited together",
+  "summary": {
+    "scanned": 1,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "1/1",
+    "gate": "PASS 1/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: no answer-position target for this file",
+      "after": "not applicable: no answer-position target for this file"
+    },
+    "removal": "1->1, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 1 NOENTRY",
+    "verified_rows": 1,
+    "verified_quotes": "0 quoted rows; 0 MISS/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Deep recheck: source/date or unverified detail corrected in the explanation."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "batch": 594,
+  "file": "data/current-affairs/awards-honours/question-002.json",
+  "questions": 1,
+  "verified_on": "2026-12-20",
+  "method": "Wikipedia API exact quote; answer key checked against the Booker Prize 2026 table and the M. John Harrison article.",
+  "counts": {
+    "confirmed": 0,
+    "corrected": 1,
+    "unverified": 0
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "The award was announced on 9 November 2026 at Old Billingsgate in London. At 81 he is the oldest winner in the prize's history and the first science-fiction writer to win it; the prize carries 50,000 pounds.",
+      "now": "M. John Harrison won the 2026 Booker Prize for his novel The End of Everything. At 81 he is the oldest winner in the prize's history and the first science-fiction author to win it; the prize carries 50,000 pounds.",
+      "why": "The answer was correct, but the old explanation never named the winner or the novel, and it asserted a 2026 ceremony venue that the cited page does not support. The rewrite uses the page's 2026 row and its age/first-genre facts.",
+      "source": "https://en.wikipedia.org/wiki/Booker_Prize",
+      "quote": "2026 saw the first science fiction author and oldest recipient of the prize at 81, with m john harrison for the end of everything.",
+      "answer": "M. John Harrison, for the novel The End of Everything",
+      "logic": "The Booker Prize 2026 table names M. John Harrison and The End of Everything; the same page calls him the first science-fiction author and oldest recipient at 81."
+    }
+  ],
+  "confirmed": [],
+  "unverified": []
+}

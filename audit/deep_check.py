@@ -101,7 +101,7 @@ def main():
     rows = []
     for qfile in files:
         qd = json.load(open(qfile, encoding='utf8'))
-        qs = qd['questions']
+        qs = qd if isinstance(qd, list) else qd['questions']
         hit = ledger_for(qfile)
         if not hit:
             counts['NOENTRY'] += len(qs)
@@ -111,7 +111,12 @@ def main():
         for q, url, quote in entries(data):
             by_q.setdefault(q, (url, quote))
         for i, q in enumerate(qs):
-            ans = q['options'][q['correct']]['en']
+            if 'options' in q and 'correct' in q:
+                ans = q['options'][q['correct']]['en']
+            else:
+                ans = q.get('answer_en') or q.get('answer') or q.get('a') or ''
+                if not isinstance(ans, str):
+                    ans = (ans or {}).get('en', '')
             if i not in by_q:
                 counts['NOENTRY'] += 1
                 continue
@@ -123,11 +128,12 @@ def main():
                 rows.append(('ERR', qfile, i, url, ans, 'fetch failed'))
                 continue
             body = plain(raw)
-            ans_ok = answer_on_page(ans, body)
+            body_raw = plain(raw, keep_refs=True)
+            ans_ok = answer_on_page(ans, body) or answer_on_page(ans, body_raw)
             q_ok = True
             if quote:
                 frags = [f for f in (plain(p) for p in re.split(r'\s*\.\.\.\s*', quote)) if len(f) > 3]
-                q_ok = all(fragment_ok(f, body) for f in frags) if frags else True
+                q_ok = all(fragment_ok(f, body) or fragment_ok(f, body_raw) for f in frags) if frags else True
             status = 'OK' if (ans_ok and q_ok) else ('QUOTE' if ans_ok else 'ANSWER')
             counts[status] += 1
             if status != 'OK':

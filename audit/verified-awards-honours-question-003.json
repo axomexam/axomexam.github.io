@@ -1,0 +1,36 @@
+{
+  "batch": 595,
+  "file": "data/current-affairs/awards-honours/question-003.json",
+  "questions": 2,
+  "verified_on": "2026-12-20",
+  "method": "PIB/news titles for the 2026 award events; Wikipedia for the office-holder and the BEE foundation date.",
+  "counts": {
+    "confirmed": 1,
+    "corrected": 1,
+    "unverified": 0
+  },
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://news.google.com/rss/search?q=%227th%20National%20Water%20Awards%22%2069%20winners",
+      "quote": "",
+      "answer": "69 winners",
+      "note": "PIB release title: 'Winners for 7th National Water Awards declared today' (14 December 2026). News titles confirm the details: 'CR Patil announces 69 winners of 7th National Water Awards'; 'Centre declares TN best state in Jal Jeevan Mission Category at 7th National Water Awards'; '69 Winners Selected for 7th National Water Awards; President Droupadi Murmu to Present Honours on December 28'.",
+      "logic": "The 7th edition is the 2025 awards cycle, announced on 14 December 2026. The count is 69; Tamil Nadu is the best state in the Jal Jeevan Mission category; the presentation is on 28 December 2026."
+    }
+  ],
+  "corrected": [
+    {
+      "q": 1,
+      "was": "The Vice-President felicitated the award winners at the National Energy Conservation Day function; the day is observed on 14 December, the foundation day of the Bureau of Energy Efficiency, to promote efficient use of energy.",
+      "now": "Vice-President C.P. Radhakrishnan felicitated the award winners at the National Energy Conservation Day function. The day is observed on 14 December to promote efficient use of energy and energy conservation across India.",
+      "why": "The answer is correct, but the old explanation called 14 December the foundation day of the Bureau of Energy Efficiency. BEE's own 25th Foundation Day release is dated 1 March 2026, and Wikipedia says BEE was established on 1 March 2002. The foundation-day clause was removed; the 14 December observance remains.",
+      "source": "https://en.wikipedia.org/wiki/C._P._Radhakrishnan",
+      "quote": "c.p. radhakrishnan is the 17th vice-president of india",
+      "answer": "Vice-President C.P. Radhakrishnan",
+      "note": "PIB release title: 'Vice President of India Felicitates Winners of the National Energy Conservation Awards 2026'. BEE official release '25th Foundation Day' is dated 01 March 2026 (PIB PRID 2234134), so 14 December is not BEE's foundation day.",
+      "logic": "The PIB release names the Vice-President as the felicitator on National Energy Conservation Day, 14 December 2026. Wikipedia confirms C.P. Radhakrishnan is the 17th Vice-President of India. The day's purpose is energy efficiency and conservation; BEE's foundation day is 1 March."
+    }
+  ],
+  "unverified": []
+}

@@ -1,0 +1,43 @@
+{
+  "batch": 595,
+  "file": "data/current-affairs/awards-honours/question-003.json",
+  "date": "2026-12-20",
+  "mode": "strict schema-specific; list schema, two questions, no options; December-2026 PIB events",
+  "summary": {
+    "scanned": 2,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 3,
+    "explanation_rewrites": 2,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "2/2; Q0 re-derived from PIB/news titles (69 winners, Tamil Nadu, 28 December); Q1 from the PIB release and the Vice-President page; both matched.",
+    "gate": "PASS 2/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "2->2, 0 questions/options removed",
+    "parity": "both AS explanations >=0.5 of EN; AS >=70 chars; EN >=90 chars",
+    "deep_check": "1 OK, 0 ANSWER, 1 NOENTRY; Q0 is a PIB-only event with no Wikipedia page",
+    "verified_rows": 2,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR; Q0 has a PIB/news source and no Wikipedia quote",
+    "unverified": "none"
+  },
+  "notes": [
+    "Q0 answer 69 is correct. PIB release title: 'Winners for 7th National Water Awards declared today' (14 December 2026). News titles confirm 69 winners, Tamil Nadu as the best state in the Jal Jeevan Mission category, and the 28 December 2026 presentation by President Droupadi Murmu.",
+    "Q0 now says the 7th edition is the 2025 awards cycle, so the 2026 announcement is not read as a 2026 award year.",
+    "Q1 answer Vice-President C.P. Radhakrishnan is correct. PIB release title: 'Vice President of India Felicitates Winners of the National Energy Conservation Awards 2026'.",
+    "Q1's old explanation called 14 December the foundation day of the Bureau of Energy Efficiency. BEE's official '25th Foundation Day' release is dated 01 March 2026, and Wikipedia says BEE was established on 1 March 2002. The false clause was removed.",
+    "The file is a list schema: answer_positions is not applicable and no rebalancing was possible."
+  ]
+}

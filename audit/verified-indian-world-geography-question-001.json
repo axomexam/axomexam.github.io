@@ -1,0 +1,96 @@
+{
+  "batch": 589,
+  "file": "data/exams/assam-police-si/general-knowledge-science-current-affairs/indian-world-geography/question-001.json",
+  "subject": "Exam GK — Indian and world geography (Assam Police SI)",
+  "checked_on": "2026-12-19",
+  "mode": "deep check, always on",
+  "articles": 8,
+  "confirmed": [
+    {
+      "q": 0,
+      "answer": "Mount Everest",
+      "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+      "quote": "Earth's highest mountain",
+      "verdict": "confirmed",
+      "note": "the lead describes Everest as Earth's highest mountain"
+    },
+    {
+      "q": 1,
+      "answer": "1974",
+      "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+      "quote": "1974 ... as national park",
+      "verdict": "confirmed",
+      "note": "the infobox gives 11 February 1974 as the national-park date"
+    },
+    {
+      "q": 3,
+      "answer": "Mercury",
+      "source": "https://en.wikipedia.org/wiki/Mercury_%28planet%29",
+      "quote": "Mercury is closest to the Sun",
+      "verdict": "confirmed",
+      "note": "Mercury is the innermost planet"
+    },
+    {
+      "q": 4,
+      "answer": "Yarlung Tsangpo",
+      "source": "https://en.wikipedia.org/wiki/Yarlung_Tsangpo",
+      "quote": "flows into India as the Brahmaputra",
+      "verdict": "confirmed",
+      "note": "the Tibetan name becomes the Brahmaputra in India"
+    },
+    {
+      "q": 6,
+      "answer": "Haflong",
+      "source": "https://en.wikipedia.org/wiki/Haflong",
+      "quote": "It is the only hill station in the state.",
+      "verdict": "confirmed",
+      "note": "the article calls Haflong Assam's only hill station"
+    },
+    {
+      "q": 7,
+      "answer": "Ganges",
+      "source": "https://en.wikipedia.org/wiki/Godavari_River",
+      "quote": "India's second longest river after the Ganges River",
+      "verdict": "confirmed",
+      "note": "the Godavari article ranks the Ganges first and the Godavari second"
+    }
+  ],
+  "corrected": [
+    {
+      "q": 2,
+      "was": "How many National Parks are there in Assam at present?",
+      "now": "How many National Parks are there in Assam as of 2024?",
+      "answer": "7",
+      "source": "https://en.wikipedia.org/wiki/List_of_protected_areas_of_Assam",
+      "quote": "Assam protected areas includes Seven national parks",
+      "why": "the count is dated because the number of national parks can change; the source lists seven"
+    },
+    {
+      "q": 5,
+      "was": "Which is the largest north-bank tributary of the Brahmaputra in Assam?",
+      "now": "Which is the largest tributary of the Brahmaputra in Assam?",
+      "answer": "Subansiri",
+      "source": "https://en.wikipedia.org/wiki/Subansiri_River",
+      "quote": "It is the largest tributary of the Brahmaputra contributing 7.92% of the Brahmaputra's total flow.",
+      "why": "the source states the largest-tributary claim directly; the north-bank qualifier was not on the cited page"
+    },
+    {
+      "q": 7,
+      "was": "Ganga",
+      "now": "Ganges",
+      "answer": "Ganges",
+      "source": "https://en.wikipedia.org/wiki/Godavari_River",
+      "quote": "India's second longest river after the Ganges River",
+      "why": "the English option now uses the spelling on the cited page; the Assamese option remains গংগা"
+    }
+  ],
+  "bulk_corrections": [
+    {
+      "q": "all",
+      "what": "explanations rewritten",
+      "count": 8,
+      "why": "all eight explanations were tautologies or under the length gate; each now gives the fact and names the keyed answer in EN and AS"
+    }
+  ],
+  "verification_note": "Every answer was checked against the cited Wikipedia article. No answer changed. Q2 is date-qualified, Q5 is aligned to the source's largest-tributary wording, and Q7 uses the source spelling Ganges. All 32 options kept; no question removed."
+}

@@ -1,0 +1,40 @@
+{
+  "batch": 620,
+  "file": "data/current-affairs/rankings-reports-indices/question-001.json",
+  "date": "2026-12-20",
+  "mode": "170-question deep check against index/report pages and 2024-2026 reporting",
+  "summary": {
+    "scanned": 170,
+    "wrong_key": 13,
+    "unsourced_claim": 0,
+    "wrong_figure": 2,
+    "structural": 9,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 74,
+    "factual_wrong": 13,
+    "structural_fixes": 9,
+    "total_corrections": 74,
+    "explanation_rewrites": 74,
+    "already_correct": 96,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "170/170",
+    "gate": "PASS 170/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "170->170, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 170 NOENTRY",
+    "verified_rows": 170,
+    "verified_quotes": "0 quoted rows; 0 MISS/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "13 answer keys were wrong or not a single answer; 9 stems were reworded.",
+    "Two explanation-only factual defects: Dmart is not a unicorn; IIT Bombay was 118th, not 150th."
+  ]
+}

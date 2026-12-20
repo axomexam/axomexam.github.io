@@ -1,0 +1,41 @@
+{
+  "batch": 601,
+  "file": "data/current-affairs/defence-security/question-003.json",
+  "date": "2026-12-20",
+  "mode": "two-question deep scan against December 2026 defence reports",
+  "summary": {
+    "scanned": 2,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 2,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "2/2; BEL's Pralay/QRSAM technology transfer and DSC A21 commissioning both confirmed",
+    "gate": "PASS 2/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "2->2, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 2 NOENTRY; both rows are news-sourced December 2026 reports with no matching Wikipedia page",
+    "verified_rows": 2,
+    "verified_quotes": "0 OK, 0 PART, 0 MISS, 0 ERR; both rows are news-sourced",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Times of India, 13 December 2026: Rajnath Singh handed over DRDO technology to Bharat Electronics for production of the Pralay quasi-ballistic missile and the QRSAM. Swarajya, 14 December 2026, reports the same two licences.",
+    "PIB, 8 December 2026: the Indian Navy commissioned DSC A21, its second indigenously built Diving Support Craft, in Mumbai. News On AIR and The Hindu report the same commissioning.",
+    "No question, answer or explanation needed a change."
+  ]
+}

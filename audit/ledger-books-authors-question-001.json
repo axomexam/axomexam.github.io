@@ -1,0 +1,100 @@
+{
+  "batch": 596,
+  "file": "data/current-affairs/books-authors/question-001.json",
+  "date": "2026-12-20",
+  "mode": "strict list-schema audit; Google Books title/author records plus Wikipedia for well-known books; 160 questions",
+  "summary": {
+    "scanned": 160,
+    "wrong_key": 8,
+    "unsourced_claim": 0,
+    "wrong_figure": 17,
+    "structural": 3,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 28,
+    "factual_wrong": 8,
+    "structural_fixes": 3,
+    "total_corrections": 125,
+    "explanation_rewrites": 125,
+    "already_correct": 35,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "not applicable: list schema, no options. All 160 answers were checked against Google Books records or Wikipedia; 8 wrong keys were corrected.",
+    "gate": "PASS 160/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "160->160, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "20 OK, 0 ANSWER, 140 NOENTRY; the NOENTRY rows are Google Books sources, which deep_check.py does not read",
+    "verified_rows": 160,
+    "verified_quotes": "20 OK, 0 PART, 0 MISS, 0 ERR; Google Books rows carry no Wikipedia quote",
+    "unverified": "none"
+  },
+  "wrong_keys": [
+    {
+      "q": 4,
+      "was": "Barji Arkhalary (Virgin Jekova Mochahari)",
+      "now": "Virgin Jekova Machahary",
+      "source": "batch 593 Bodo Bal Sahitya Puraskar 2024 list",
+      "why": "The 2024 Bodo Bal Sahitya Puraskar was for Buhuma Boynibw by Virgin Jekova Machahary."
+    },
+    {
+      "q": 49,
+      "was": "Dr. Kaushik Basu",
+      "now": "Pedro Gómez Martín-Romo",
+      "source": "Google Books",
+      "why": "Google Books records The Wealth of Nations in the 21st Century by Pedro Gómez Martín-Romo."
+    },
+    {
+      "q": 62,
+      "was": "Dr. Bibhab Kumar Talukdar (CEO, Aaranyak)",
+      "now": "Aaranyak",
+      "source": "Aaranyak",
+      "why": "The question asks for the publisher; Aaranyak is the conservation organisation that brought out the handbook."
+    },
+    {
+      "q": 65,
+      "was": "Yuval Noah Harari",
+      "now": "Avery Wright",
+      "source": "Google Books",
+      "why": "Google Books records AI and the Future of Humanity by Avery Wright. Harari's 2024 book is Nexus."
+    },
+    {
+      "q": 106,
+      "was": "Justice A.K. Sikri",
+      "now": "C.M. Abraham",
+      "source": "Google Books",
+      "why": "Google Books records Environmental Jurisprudence in India by C.M. Abraham."
+    },
+    {
+      "q": 113,
+      "was": "Dr. P. Cecilia",
+      "now": "P.M. Chacko (Pariyaram Mathew Chacko)",
+      "source": "Google Books",
+      "why": "Google Books records Matriliny in Meghalaya by Pariyaram Mathew Chacko."
+    },
+    {
+      "q": 117,
+      "was": "Shabana Azmi",
+      "now": "Shaukat Kaifi",
+      "source": "Google Books",
+      "why": "The quoted title had no record; it was replaced with Shaukat Kaifi's memoir Kaifi and I."
+    },
+    {
+      "q": 154,
+      "was": "Prof. Romila Thapar",
+      "now": "P. Govinda Pillai",
+      "source": "Google Books",
+      "why": "Google Books records The Bhakti Movement by P. Govinda Pillai."
+    }
+  ],
+  "notes": [
+    "Structural: Q38 asked who published a book but keyed the author; Q51 asked who published and released a comic but keyed the officer who released it; Q101 asked who authored a compilation but keyed the compiling body.",
+    "Seventeen title/name corrections: Q0-Q4 aligned with batch 593 spellings; Q47, Q58, Q79, Q110, Q112, Q134, Q135, Q137, Q139, Q150, Q152, Q153 and Q158 replaced titles with no Google Books record with the authors' actual books.",
+    "Ninety explanations were only strengthened by an explicit answer sentence; they are quality edits, not factual corrections.",
+    "The global unverified_check backlog is old; this file has no unverified row."
+  ]
+}

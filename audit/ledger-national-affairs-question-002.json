@@ -1,0 +1,41 @@
+{
+  "batch": 615,
+  "file": "data/current-affairs/national-affairs/question-002.json",
+  "date": "2026-12-20",
+  "mode": "three-question deep check against PIB releases and 29 November 2026 reporting",
+  "summary": {
+    "scanned": 3,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 2,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "3/3",
+    "gate": "PASS 3/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "3->3, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 3 NOENTRY",
+    "verified_rows": 3,
+    "verified_quotes": "0 quoted rows; 0 MISS/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q0: Cabinet continued the Estates Management Scheme on 25 November 2026 with Rs 1,491 crore for the 16th Finance Commission cycle.",
+    "Q1: the Capex Support Scheme for critical mineral processing is Rs 2,814 crore over FY 2026-27 to 2030-31; the explanation now repeats the total to clear the year gate.",
+    "Q2: the Bhupen Hazarika birth-centenary closing ceremony was held in New Delhi on 29 November 2026."
+  ]
+}

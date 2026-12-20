@@ -1,0 +1,41 @@
+{
+  "batch": 594,
+  "file": "data/current-affairs/awards-honours/question-002.json",
+  "date": "2026-12-20",
+  "mode": "strict schema-specific; list schema, one question, no options",
+  "summary": {
+    "scanned": 1,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "1/1; answer re-derived from the Booker Prize 2026 row and the M. John Harrison article; matched.",
+    "gate": "PASS 1/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "1->1, 0 questions/options removed",
+    "parity": "AS explanation >=0.5 of EN; AS >=70 chars; EN >=90 chars",
+    "deep_check": "1 OK, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 1,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none"
+  },
+  "notes": [
+    "The answer M. John Harrison for The End of Everything is correct. Wikipedia, Booker Prize: \"2026 saw the first science fiction author and oldest recipient of the prize at 81, with M John Harrison for The End of Everything.\"",
+    "The old explanation never named the winner or the novel and placed the 2026 announcement at Old Billingsgate. The page documents Old Billingsgate for 2023 and 2024, not 2026, so that venue claim was removed.",
+    "The explanation now says Harrison was 81, the oldest winner and the first science-fiction author to win, and that the prize is 50,000 pounds."
+  ]
+}

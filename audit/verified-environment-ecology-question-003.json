@@ -1,0 +1,25 @@
+{
+  "batch": 607,
+  "file": "data/current-affairs/environment-ecology/question-003.json",
+  "questions": 2,
+  "verified_on": "2026-12-20",
+  "method": "Wikipedia page check for COP31 and Project Cheetah, cross-checked against UN News, PIB and December 2026 reports.",
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/2026_United_Nations_Climate_Change_Conference",
+      "quote": "Talks were scheduled to take place from 9 to 20 November 2026 but overran due to the failure to agree on a cover decision.",
+      "answer": "Antalya, Türkiye",
+      "logic": "The page says COP31 was held at the Expo Center in Antalya, Turkey, from 9 to 20 November 2026; talks overran and the UN said on 22 November 2026 that the conference had collapsed without a cover decision, in the longest-running UN climate summit on record."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/African_cheetah_translocation_to_India",
+      "quote": "",
+      "answer": "66 cheetahs",
+      "logic": "PIB, 4 December 2026, says Project Cheetah moved towards stabilisation with 66 cheetahs after four cubs were born at Kuno on International Cheetah Day; the Wikipedia translocation page carries the same 66 total."
+    }
+  ],
+  "corrected": [],
+  "unverified": []
+}

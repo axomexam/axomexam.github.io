@@ -1,0 +1,42 @@
+{
+  "batch": 608,
+  "file": "data/current-affairs/important-days-themes/question-001.json",
+  "date": "2026-12-20",
+  "mode": "180-day deep scan; every date checked against a Wikipedia observance page or dated news source",
+  "summary": {
+    "scanned": 180,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 2,
+    "factual_wrong": 1,
+    "structural_fixes": 2,
+    "total_corrections": 2,
+    "explanation_rewrites": 77,
+    "already_correct": 103,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "180/180 date-checked; 20/20 random blind sample matched",
+    "gate": "PASS 180/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "180->180, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "126 OK, 0 ANSWER, 54 NOENTRY (news or page-less dates)",
+    "verified_rows": 180,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q17: World Leprosy Day is the last Sunday of January; India separately observes Anti-Leprosy Day on 30 January. The old answer treated the two as the same day.",
+    "Q3: the 11 January National Human Trafficking Awareness Day is not India-specific; the false 'in India' framing was removed while keeping the correct date.",
+    "77 explanations were extended because they described the observance but never stated its date; all 180 now name the keyed date.",
+    "126 rows resolve to a Wikipedia page containing the date; 54 are news or page-less rows recorded as NOENTRY rather than pretending a Wikipedia sentence exists."
+  ]
+}

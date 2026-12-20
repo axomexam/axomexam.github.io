@@ -73,7 +73,7 @@ def longest_run(idxs):
 
 
 def report(path, doc):
-    qs = doc['questions']
+    qs = doc if isinstance(doc, list) else doc['questions']
     if any('correct' not in q for q in qs):
         print(f'{path}')
         print('  verdict   : NOT APPLICABLE (no multiple-choice index in this file)')
@@ -115,7 +115,7 @@ def rebalance(doc, seed_extra=''):
     always rebalances the same way, and the first question does not always start
     at A.
     """
-    qs = doc['questions']
+    qs = doc if isinstance(doc, list) else doc['questions']
     n = len(qs)
     if n < len(LETTERS):
         return 0

@@ -1,0 +1,42 @@
+{
+  "batch": 590,
+  "file": "data/exams/assam-police/assam-history-geography-culture.json",
+  "date": "2026-12-19",
+  "mode": "deep check, always on; qa sample, no options",
+  "summary": {
+    "scanned": 1,
+    "wrong_key": 0,
+    "wrong_figure": 0,
+    "unsourced_claim": 0,
+    "over_claim": 1,
+    "duplicate_fact": 0,
+    "structural": 0,
+    "structural_fixes": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "1/1. With random.seed(590), the answer was hidden and the stem read cold: Sukapha founded the Ahom kingdom in 1228. Matched the stored answer.",
+    "gate": "PASS 1/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": "not applicable: qa sample, no options",
+    "removal": "1->1 question, 0->0 options",
+    "parity": "EN 138, AS 135; AS >= 0.5x EN",
+    "deep_check": "1/1 OK (0 QUOTE, 0 ANSWER, 0 NOENTRY)",
+    "verified_rows": 1,
+    "quotes": "2/2 OK",
+    "unverified": "no open claim in this file; the global unverified backlog is unchanged"
+  },
+  "notes": [
+    "The answer Sukapha is correct; no key changed.",
+    "Explanation over-claim fixed: 'first capital at Charaideo' became 'first permanent capital'. The Sukapha article records earlier moves and dates the Charaideo capital to 1253.",
+    "deep_check.py now reads answer_en for qa/article files that have no options/correct index.",
+    "This is a 1-question sample; the description still says the full bank will be uploaded later."
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sukapha"
+  ]
+}

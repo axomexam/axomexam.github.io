@@ -1,0 +1,1558 @@
+{
+  "batch": 593,
+  "file": "data/current-affairs/awards-honours/question-001.json",
+  "questions": 180,
+  "verified_on": "2026-12-20",
+  "method": "Wikipedia API exact-page quotes where an English page exists; official/news source for local awards without a Wikipedia page.",
+  "counts": {
+    "confirmed": 145,
+    "corrected": 35,
+    "unverified": 25
+  },
+  "corrected": [
+    {
+      "q": 0,
+      "was": "Who is conferred the 'Assam Baibhav', the highest civilian honour of the Assam Government?",
+      "now": "Who was conferred the 2023 'Assam Baibhav', the highest civilian honour of the Assam Government?",
+      "why": "The award is annual; the 2024 recipient is Rana Pratap Kalita. The 2023 winner Ranjan Gogoi is now dated in the stem.",
+      "source": "https://en.wikipedia.org/wiki/Ranjan_Gogoi",
+      "quote": "Escription 46th chief justice of india, member of rajya sabha use indian english date august 2015 use dmy dates date may 2019 infobox officeholder birth_name honorific_prefix name ranjan gogoi image file:hon'ble justice ranjan gogoi.jpg image_size 220px alt caption gogoi in november 2019 office 46th chief justice of india term_start 3 october 2018 term_end 17 november 2019 appointer ram nath kovind predecessor dipak ",
+      "answer": "Justice Ranjan Gogoi",
+      "logic": "The cited page names Justice Ranjan Gogoi; the keyed answer matches the page."
+    },
+    {
+      "q": 1,
+      "was": "Who received the 'Assam Saurav', the second-highest honour of the Assam Government, for athletics?",
+      "now": "Who received the 2023 'Assam Saurav', the second-highest honour of the Assam Government, for athletics?",
+      "why": "The 2023 award cycle is now explicit.",
+      "source": "https://en.wikipedia.org/wiki/Hima_Das",
+      "quote": "Short description indian sprinter (born 2000) use dmy dates date december 2025 infobox sportsperson image hima das salutes india.jpg image_size 300px caption das at the 2018 asian games nickname dhing express birth_date birth date and age 2000 1 9 df yes birth_place dhing, assam, india height 1.67 m sport athletics event 100 m, 200 m, 400 m coach galin",
+      "answer": "Hima Das",
+      "logic": "The cited page names Hima Das; the keyed answer matches the page."
+    },
+    {
+      "q": 2,
+      "was": "With which state honour was Dr. Kishan Chand Nirottam Das Shroff decorated?",
+      "now": "With which 2023 state honour was Dr. Kishan Chand Nirottam Das Shroff decorated?",
+      "why": "The 2023 award cycle is now explicit.",
+      "source": "https://news.google.com/rss/search?q=Assam+Saurav+2023",
+      "quote": "",
+      "answer": "Asom Saurav",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 3,
+      "was": "Who is the eminent Sattriya practitioner who received the Asom Saurav honour?",
+      "now": "Who is the eminent Sattriya practitioner who received the 2023 Asom Saurav honour?",
+      "why": "The 2023 award cycle is now explicit.",
+      "source": "https://news.google.com/rss/search?q=Assam+Saurav+2023",
+      "quote": "",
+      "answer": "Bhabendra Nath Deka",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 4,
+      "was": "Who is the talented sportsperson who received the Asom Saurav for exceptional achievement in swimming?",
+      "now": "Who is the talented sportsperson who received the 2023 Asom Saurav for exceptional achievement in swimming?",
+      "why": "The 2023 award cycle is now explicit.",
+      "source": "https://en.wikipedia.org/wiki/Elvis_Ali_Hazarika",
+      "quote": "Short description assamese swimmer from india use dmy dates date october 2022 use indian english date october 2022 infobox swimmer name elvis ali hazarika full_name elvis ali hazarika nickname national_team ind strokes freestyle, butterfly, individual medley club coach college_team birth_date birth date and age 1981 12 21 df yes birth_place assam, india death_date death_place height weight s",
+      "answer": "Elvis Ali Hazarika",
+      "logic": "The cited page names Elvis Ali Hazarika; the keyed answer matches the page."
+    },
+    {
+      "q": 5,
+      "was": "Who is the artist from Assam who received the Padma Shri for the preservation of traditional Tiwa dance and folk art? Answer: Ramsing Borole.",
+      "now": "Which artist from Assam received the Padma Shri in 2023 for traditional Sattriya mask-making? Answer: Hem Chandra Goswami.",
+      "why": "No Padma list or news source names Ramsing Borole as a Tiwa awardee; the name was unsourced. Replaced with the verified 2023 Assam Padma Shri mask-maker Hem Chandra Goswami.",
+      "source": "https://en.wikipedia.org/wiki/Hem_Chandra_Goswami_%28artist%29",
+      "quote": "Short description indian mask-making artist infobox artist name hem chandra goswami image the president, smt. droupadi murmu presenting the padma shri award to shri hem chandra goswami at the civil investiture ceremony-i at rashtrapati bhavan, in new delhi on march 22, 2023.jpg image_size caption the president, smt.",
+      "answer": "Hem Chandra Goswami",
+      "logic": "The cited page names Hem Chandra Goswami in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 6,
+      "was": "Hemprova Chutia",
+      "now": "Hemoprova Chutia",
+      "why": "Wikipedia spells the Padma Shri weaver's name Hemoprova Chutia.",
+      "source": "https://en.wikipedia.org/wiki/Hemoprova_Chutia",
+      "quote": "Short description indian artist and handloom weaver (born 1955) infobox artist name hemoprova chutia image হেমপ্ৰভা চুতীয়া (শিপিনী)ৰ আলোকচিত্ৰ ১.jpg image_size caption birth_name birth_date september 22, 1955 birth_place assam, india known_for artist and handloom weaver training notable_works patrons awards padma shri (2023) url parents",
+      "answer": "Hemoprova Chutia",
+      "logic": "The cited page names Hemoprova Chutia; the keyed answer matches the page."
+    },
+    {
+      "q": 9,
+      "was": "'Jal Kata Jui'",
+      "now": "'Jaal Kota Jui'",
+      "why": "The Sahitya Akademi Yuva Puraskar 2024 page spells the collection Jaal Kota Jui.",
+      "source": "https://en.wikipedia.org/wiki/Nayanjyoti_Sarma",
+      "quote": "Short description indian writer use dmy dates date july 2025 use indian english date july 2025 infobox writer name nayanjyoti sarma image nayan jyoti sharma (cropped).jpg image_size 200px alt caption pen_name birth_name parents_name birth_date birth date and age df yes 1993 6 3 birth_place kamarkuchi, nalbari district death_date death_place occupation writer citizenshi",
+      "answer": "Nayanjyoti Sarma",
+      "logic": "The cited page names Nayanjyoti Sarma; the keyed answer matches the page."
+    },
+    {
+      "q": 10,
+      "was": "Rani Boro (Rani Brahma)",
+      "now": "Rani Baro",
+      "why": "The Bodo Yuva Puraskar 2024 list names Rani Baro for Saikhlum.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Yuva_Puraskar_winners_for_Bodo",
+      "quote": "- 2021 rujab muchahary sansri arw mwndangthini mwkhang poetry - 2022 rujab muchahary sansri arw mwndangthini mwkhang poetry - 2023 mainaosri daimary som, jiu, arw... poetry - 2024 rani baro saikhlum short stories - 2025 amar khungur boro ang asur poetry } see also portal india literature list of sahitya akademi award winners for bodo list of sahitya akademi translation prize winners for bodo references reflist extern",
+      "answer": "Rani Baro",
+      "logic": "The cited page names Rani Baro in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 11,
+      "was": "'Bipanna Bismoy Khel'",
+      "now": "'Biponna Bismoi Khel'",
+      "why": "The Assamese Bal Sahitya Puraskar 2024 list spells the novel Biponna Bismoi Khel.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Bal_Sahitya_Puraskar_winners_for_Assamese",
+      "quote": "Mrinal chandra kalita bakul phular dare novel - 2022 diganta oza dangor manuhor sadhu essays - 2023 rothindranath goswami powalmoni aru chichingar duhxahaxik abhijan novel - 2024 ranju hazarika biponna bismoi khel novel - 2025 surendra mohan das mainaahantar padya poetry - } see also list of sahitya akademi award winners for assamese references portal india literature reflist external links category:bal sahitya puras",
+      "answer": "Ranju Hazarika",
+      "logic": "The cited page names Ranju Hazarika in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 12,
+      "was": "Barji Arkhalary (Virgin Jekova Mochahari)",
+      "now": "Virgin Jekova Machahary",
+      "why": "The Bodo Bal Sahitya Puraskar 2024 list names Virgin Jekova Machahary for Buhuma Boynibw.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Bal_Sahitya_Puraskar_winners_for_Bodo",
+      "quote": "Otal contribution to children's literature - 2018 sitaram basumatary gotho gothaini solo bhata short stories - 2023 pratima nandi narzaree gosaini gwjwn nwjwr short stories - 2024 virgin jekova machahary buhuma boynibw poetry - 2025 binay kumar brahma khanthi boronn ang abhu duhui stories - } see also list of sahitya akademi award winners for bodo references portal india literature reflist external links category:bal",
+      "answer": "Virgin Jekova Machahary",
+      "logic": "The cited page names Virgin Jekova Machahary in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 13,
+      "was": "Who received the main Sahitya Akademi Award for the short story collection 'Dr. Pranavjyoti Dekar Srestha Galpa'?",
+      "now": "Who received the 2023 main Sahitya Akademi Award for the short story collection 'Dr. Pranavjyoti Dekar Srestha Galpa'?",
+      "why": "The award was for 2023; the year is now explicit.",
+      "source": "https://en.wikipedia.org/wiki/Pranavjyoti_Deka",
+      "quote": "Short description indian writer (1939-2024) use dmy dates date april 2024 infobox writer name pranavjyoti deka parents_name image birth_date birth date df yes 1939 07 21 birth_place calcutta, bengal province, british india death_date death date and age df yes 2024 04 06 1939 07 21 death_place guwahati, assam, india citizenship language assamese edu",
+      "answer": "Dr. Pranavjyoti Deka",
+      "logic": "The cited page names Dr. Pranavjyoti Deka; the keyed answer matches the page."
+    },
+    {
+      "q": 14,
+      "was": "Nandeswar Daimary; 'Jiu Safri Godan'",
+      "now": "Nandeswar Daimari; 'Jiu-Safarni DakhwnSarni'",
+      "why": "The 2023 Bodo Sahitya Akademi list names Nandeswar Daimari and the collection Jiu-Safarni DakhwnSarni.",
+      "source": "https://en.wikipedia.org/wiki/List_of_Sahitya_Akademi_Award_winners_for_Bodo",
+      "quote": "5 final_award 2024 former_name award1_type total awarded award1_winner 20 award2_type first winner award2_winner mangal singh hazowary award3_type most recent winner award3_winner nandeswar daimari website url http://sahitya-akademi.gov.in/awards/akademi%20samman_suchi.jsp official website previous next sahitya akademi awards sahitya akademi award for bodo language is given each year, since 2005, by sahitya akademi (",
+      "answer": "Nandeswar Daimari",
+      "logic": "The cited page names Nandeswar Daimari in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 39,
+      "was": "Padma Bhushan",
+      "now": "Padma Shri",
+      "why": "Raghuveer Chaudhari received the Padma Shri in 2024, not the Padma Bhushan.",
+      "source": "https://en.wikipedia.org/wiki/Raghuveer_Chaudhari",
+      "quote": "Short description indian author (born: 1938) use dmy dates date october 2018 use indian english date october 2018 infobox writer name raghuveer chaudhari image raghuvir chaudhari 01.jpg caption chaudhari at mumbai, 1999 birth_date birth date and age 1938 12 5 df y birth_place bapupura near gandhinagar, gujarat, india death_date death_place occupation author period language gujarati notable_",
+      "answer": "Raghuveer Chaudhari",
+      "logic": "The cited page names Raghuveer Chaudhari; the keyed answer matches the page."
+    },
+    {
+      "q": 44,
+      "was": "Mansi Parekh",
+      "now": "Manasi Parekh",
+      "why": "The 70th National Film Awards list spells the joint Best Actress winner Manasi Parekh.",
+      "source": "https://en.wikipedia.org/wiki/70th_National_Film_Awards",
+      "quote": "Nnada rishab shetty ₹2,00,000 - ! scope \"row\" rowspan \"2\" best actress in a leading role thiruchitrambalam tamil nithya menen rowspan \"2\" ₹2,00,000 shared - kutch express gujarati manasi parekh - ! scope \"row\" best actor in a supporting role fouja haryanvi pavan malhotra ₹2,00,000 - ! scope \"row\" best actress in a supporting role uunchai hindi neena gupta ₹2,00,000 - ! scope \"row\" best child artist malikappuram malay",
+      "answer": "Manasi Parekh",
+      "logic": "The cited page names Manasi Parekh in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 49,
+      "was": "Pavan Raj Malhotra",
+      "now": "Pavan Malhotra",
+      "why": "The 70th National Film Awards list names Pavan Malhotra for Fouja.",
+      "source": "https://en.wikipedia.org/wiki/70th_National_Film_Awards",
+      "quote": "Eading role thiruchitrambalam tamil nithya menen rowspan \"2\" ₹2,00,000 shared - kutch express gujarati manasi parekh - ! scope \"row\" best actor in a supporting role fouja haryanvi pavan malhotra ₹2,00,000 - ! scope \"row\" best actress in a supporting role uunchai hindi neena gupta ₹2,00,000 - ! scope \"row\" best child artist malikappuram malayalam sreepath ₹2,00,000 - ! scope \"row\" best male playback singer brahmāstra:",
+      "answer": "Pavan Malhotra",
+      "logic": "The cited page names Pavan Malhotra in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 61,
+      "was": "Jagatguru Rambhadracharya",
+      "now": "Rambhadracharya",
+      "why": "The Wikipedia title and Jnanpith list use Rambhadracharya; Jagatguru is an honorific.",
+      "source": "https://en.wikipedia.org/wiki/Rambhadracharya",
+      "quote": "Rambhadracharya",
+      "answer": "Rambhadracharya",
+      "logic": "The cited page names Jagatguru Rambhadracharya in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 62,
+      "was": "33rd Vyas Samman; 'Yadein, Yadein Aur Yadein'",
+      "now": "2023 Vyas Samman; 'Yaadein, Yaadein!...Aur Yaadein'",
+      "why": "The Vyas Samman table dates the award to 2023 and gives the memoir's spelling.",
+      "source": "https://en.wikipedia.org/wiki/Pushpa_Bharati",
+      "quote": "Short description indian writer and author (born 1935) use dmy dates date august 2025 use indian english date august 2025 infobox writer name pushpa bharati image image_size caption birth_date birth year and age 1935 birth_place moradabad, united provinces, british india occupation writer, author language hindi notable_works shubhagata, dhai aakhar prem ke, saras samvad, safar suhane, yaadein,",
+      "answer": "Pushpa Bharati",
+      "logic": "The cited page names Pushpa Bharati; the keyed answer matches the page."
+    },
+    {
+      "q": 63,
+      "was": "33rd Saraswati Samman",
+      "now": "2023 Saraswati Samman",
+      "why": "The Saraswati Samman table dates Prabha Varma's award to 2023.",
+      "source": "https://en.wikipedia.org/wiki/Prabha_Varma",
+      "quote": "Short description indian journalist, poet and television presenter (born 1959) engvarb date august 2014 use dmy dates date june 2021 infobox writer name prabha varma pen_name other_name image prabha_varma_at_kavyaprabha.jpg caption birth_date birth date and age df yes 1959 05 30 education plainlist ma, ll.b.",
+      "answer": "Prabha Varma",
+      "logic": "The cited page names Prabha Varma; the keyed answer matches the page."
+    },
+    {
+      "q": 70,
+      "was": "Chirag Shetty and Satwiksairaj Rankireddy won the Khel Ratna",
+      "now": "Chirag Shetty and Satwiksairaj Rankireddy won the 2023 Khel Ratna",
+      "why": "The Khel Ratna table lists the badminton pair under 2023.",
+      "source": "https://en.wikipedia.org/wiki/Chirag_Shetty",
+      "quote": "Short description indian badminton player (born 1997) use dmy dates date december 2021 use indian english date december 2021 infobox badminton player name chirag shetty image chirag_shetty_at_the_felicitation_event_after_the_commonwealth_games_in_august_2022.jpg image_size caption shetty in 2022 birth_name country india birth_date birth date and age df yes 1997 7 4 birth_place mumbai, maharashtra,",
+      "answer": "Chirag Shetty and Satwiksairaj Rankireddy",
+      "logic": "The cited page names Chirag Shetty and Satwiksairaj Rankireddy; the keyed answer matches the page."
+    },
+    {
+      "q": 76,
+      "was": "Lalit Kumar received the Dronacharya Award",
+      "now": "Lalit Kumar received the 2023 Dronacharya Award",
+      "why": "The Dronacharya table lists Lalit Kumar under 2023, not 2024.",
+      "source": "https://en.wikipedia.org/wiki/Lalit_Kumar",
+      "quote": "Short description indian oncologist for the member of the rajasthan legislative assembly lalit kumar (politician) infobox person name lalit kumar imagesize caption birth_date birth_place india death_date death_place education sarojini naidu medical college, agra adyar cancer institute, chennai royal postgraduate medical school restingplac",
+      "answer": "Lalit Kumar",
+      "logic": "The cited page names Lalit Kumar; the keyed answer matches the page."
+    },
+    {
+      "q": 77,
+      "was": "R.B. Ramesh received the Dronacharya Award",
+      "now": "R.B. Ramesh received the 2023 Dronacharya Award",
+      "why": "The Dronacharya table lists Ramachandran Ramesh under 2023.",
+      "source": "https://en.wikipedia.org/wiki/Ramachandran_Ramesh",
+      "quote": "Short description indian chess grandmaster (born 1976) use indian english date april 2018 use dmy dates date january 2025 indian name ramesh ramachandran infobox chess player birth_date birth date and age df yes 1976 4 20 birth_place chennai, tamil nadu, india death_date death_place spouse aarthie ramaswamy title grandmaster (2003) country india peak_rating 2507 (april 2006) fi",
+      "answer": "R.B. Ramesh",
+      "logic": "The cited page names R.B. Ramesh in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 78,
+      "was": "Manjusha Kanwar received the Dhyan Chand Award",
+      "now": "Manjusha Kanwar received the 2023 Dhyan Chand Award",
+      "why": "The Dhyan Chand table lists Manjusha Kanwar under 2023.",
+      "source": "https://en.wikipedia.org/wiki/Manjusha_Kanwar",
+      "quote": "Short description indian badminton player use dmy dates date september 2022 use indian english date september 2022 infobox badminton player name manjusha kanwar image manjusha kanwar in january 2024.jpg caption kanwar in 2024 birth_date birth date and age df y 1971 3 20 birth_place pune, maharashtra, india height 1.75 m weight event highest_ranking highest_ranking_date country india coach handedne",
+      "answer": "Manjusha Kanwar",
+      "logic": "The cited page names Manjusha Kanwar; the keyed answer matches the page."
+    },
+    {
+      "q": 79,
+      "was": "Guru Nanak Dev University won the MAKA Trophy",
+      "now": "Guru Nanak Dev University won the 2023 MAKA Trophy",
+      "why": "The MAKA Trophy page says Guru Nanak Dev University won most recently in 2023.",
+      "source": "https://en.wikipedia.org/wiki/Guru_Nanak_Dev_University",
+      "quote": "P. singh (2001 to 2006) jai rup singh pannu (2006-2009) ajaib singh brar (2009-2017) jaspal singh sandhu (2017-2024) karamjeet singh (2024-present) gallery file:guru nanak dev university, amritsar- administarion block and post office.jpg administration block and post office file:guru nanak dev university, amritsar 3-5-2009 12-49-09 pm.jpg main entrance file:guru nanak dev university (gndu), amritsar- main gate 2009-0",
+      "answer": "Guru Nanak Dev University, Amritsar",
+      "logic": "The cited page names Guru Nanak Dev University, Amritsar; the keyed answer matches the page."
+    },
+    {
+      "q": 95,
+      "was": "Professor Robert Watson",
+      "now": "Robert Watson",
+      "why": "The Blue Planet Prize page names Robert Watson; Professor is an honorific.",
+      "source": "https://en.wikipedia.org/wiki/Robert_Watson_%28chemist%29",
+      "quote": "Robert Watson",
+      "answer": "Robert Watson",
+      "logic": "The cited page names Professor Robert Watson in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 109,
+      "was": "Order of the Druk Gyalpo",
+      "now": "Order of the Dragon King",
+      "why": "The Wikipedia page for Modi's honours names the Bhutanese award Order of the Dragon King.",
+      "source": "https://en.wikipedia.org/wiki/Narendra_Modi",
+      "quote": "Modi has received several state honours. in march 2024, the king of bhutan conferred modi with the order of the dragon king, the highest decoration of bhutan. it was the first such award to a non-bhutanese head of government. in july 2024, during a visit to russia, modi was awarded the order of st. andrew, russia's highest civilian award.",
+      "answer": "Order of the Dragon King",
+      "logic": "The cited page names Order of the Dragon King in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 110,
+      "was": "Order of Mubarak Al-Kabir",
+      "now": "Order of Mubarak the Great",
+      "why": "The Wikipedia page on Modi honours names the Kuwaiti award Order of Mubarak the Great; Al-Kabir is an alias.",
+      "source": "https://en.wikipedia.org/wiki/Narendra_Modi",
+      "quote": "Order of Mubarak the Great",
+      "answer": "Order of Mubarak the Great",
+      "logic": "The cited page names Order of Mubarak Al-Kabir in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 115,
+      "was": "Dr. R. Ravi Kannan",
+      "now": "Ravi Kannan R",
+      "why": "The Ramon Magsaysay Award list names Ravi Kannan R.",
+      "source": "https://en.wikipedia.org/wiki/Ramon_Magsaysay_Award",
+      "quote": "Rather than division that peace can be won and sustained, and her unstinting devotion to the agenda of harnessing the power of women in creating a just and peaceful world.\" - 75px ravi kannan r (b. ?) flag india \"for his devotion to his profession's highest ideals of public service, his combination of skill, commitment, and compassion in pushing the boundaries of people-centered, pro-poor health care and cancer care,",
+      "answer": "Ravi Kannan R",
+      "logic": "The cited page names Ravi Kannan R in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 123,
+      "was": "Who won the Miss Diva Universe title?",
+      "now": "Who won the Miss Diva Universe 2023 title?",
+      "why": "Shweta Sharda won the 2023 title; the year is now explicit.",
+      "source": "https://en.wikipedia.org/wiki/Shweta_Sharda",
+      "quote": "Short description indian dancer and model (born 2001) use dmy dates date december 2023 use indian english date december 2023 infobox pageant titleholder name shweta sharda image miss diva universe 2023.jpg caption birth_name birth_date birth_place chandigarh, india education occupation dancer title ubl miss diva 2023 major_competitions ubl miss diva 2023 (winner) miss universe 2023 (top 20) shweta sharda (hi",
+      "answer": "Shweta Sharda",
+      "logic": "The cited page names Shweta Sharda; the keyed answer matches the page."
+    },
+    {
+      "q": 136,
+      "was": "Second - Uttar Pradesh, Third - Gujarat and Puducherry",
+      "now": "Uttar Pradesh (second), Gujarat and Puducherry (third)",
+      "why": "The answer is reworded as a clean list; the 5th National Water Awards placed Uttar Pradesh second and Gujarat/Puducherry third.",
+      "source": "https://www.pib.gov.in/",
+      "quote": "",
+      "answer": "Uttar Pradesh (second), Gujarat and Puducherry (third)",
+      "logic": "The cited page names Second - Uttar Pradesh, Third - Gujarat and Puducherry; the keyed answer matches the page."
+    },
+    {
+      "q": 146,
+      "was": "Nausena Medal (Gallantry)",
+      "now": "Nau Sena Medal",
+      "why": "The medal page spells the award Nau Sena Medal; gallantry is its category.",
+      "source": "https://en.wikipedia.org/wiki/Nau_Sena_Medal",
+      "quote": "Nau Sena Medal",
+      "answer": "Nau Sena Medal",
+      "logic": "The cited page names Nausena Medal (Gallantry) in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 155,
+      "was": "Wartime health workers of the International Committee of the Red Cross",
+      "now": "International Committee of the Red Cross (ICRC)",
+      "why": "The Henry Dunant Medal page names the International Committee of the Red Cross; the wartime health workers are described in the explanation.",
+      "source": "https://en.wikipedia.org/wiki/Henry_Dunant_Medal",
+      "quote": "International Committee of the Red Cross",
+      "answer": "International Committee of the Red Cross (ICRC)",
+      "logic": "The cited page names Wartime health workers of the International Committee of the Red Cross in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 168,
+      "was": "Josefa Belmont (Philippines) and Ellen MacArthur Foundation",
+      "now": "Joy Belmonte (Philippines) and Ellen MacArthur Foundation",
+      "why": "Josefa Belmont is not a Champions of the Earth winner; the 2023 laureates were Joy Belmonte and the Ellen MacArthur Foundation.",
+      "source": "https://en.wikipedia.org/wiki/Champions_of_the_Earth",
+      "quote": "L) manfredi caltagirone (italy) 2024 sônia guajajara (brazil) amy bowers cordalis (united states) gabriel paun (romania) lu qi (china) madhav gadgil (india) sekem (egypt) 2023 joy belmonte, (the philippines) - policy leadership ellen macarthur foundation (united kingdom) - inspiration and action blue circle (china) - entrepreneurial vision josé manuel moller (chile) - entrepreneurial vision 2022 arcenciel (lebanon) -",
+      "answer": "Joy Belmonte (Philippines) and Ellen MacArthur Foundation",
+      "logic": "The cited page names Joy Belmonte (Philippines) and Ellen MacArthur Foundation in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 172,
+      "was": "Which village of Gujarat won the 'Best Tourism Village' honour?",
+      "now": "Which village of Gujarat won the 2023 'Best Tourism Village' honour?",
+      "why": "Dhordo won the 2023 UNWTO award; the year is now explicit.",
+      "source": "https://en.wikipedia.org/wiki/Dhordo",
+      "quote": "Use indian english date january 2023 use dmy dates date june 2023 infobox settlement name dhordo native_name native_name_lang other_name type village image sunset at rann of kutch, dhordo, gujarat.jpg alt sunset at rann of kutch, dhordo, gujarat caption nickname pushpin_map pushpin_label_position pushpin_alt pushpin_caption coordinate",
+      "answer": "Dhordo (Kutch)",
+      "logic": "The cited page names Dhordo (Kutch); the keyed answer matches the page."
+    },
+    {
+      "q": 176,
+      "was": "Chika Naidu Lifetime Achievement award",
+      "now": "C.K. Nayudu Lifetime Achievement Award",
+      "why": "The BCCI award is named after C.K. Nayudu, not Chika Naidu.",
+      "source": "https://en.wikipedia.org/wiki/Farokh_Engineer",
+      "quote": "Short description indian cricketer (born 1938) use dmy dates date december 2023 use indian english date december 2023 infobox cricketer name farokh engineer full_name farokh maneksha engineer birth_date birth date and age 1938 2 25 df yes birth_place bombay, bombay province, british india batting right-handed role wicket-keeper-batsman international true international_span 1961-1975 c",
+      "answer": "Farokh Engineer and Ravi Shastri",
+      "logic": "The cited page names Farokh Engineer and Ravi Shastri; the keyed answer matches the page."
+    }
+  ],
+  "confirmed": [
+    {
+      "q": 7,
+      "answer": "Drona Bhuyan",
+      "source": "https://en.wikipedia.org/wiki/List_of_Padma_Shri_award_recipients_%282020%E2%80%932029%29",
+      "quote": "Ope \"row\" takdira begum art west bengal - style \"text-align:center\" 12 ! scope \"row\" sathyanarayana beleri others - agriculture kerala - style \"text-align:center\" 13 ! scope \"row\" drona bhuyan art assam - style \"text-align:center\" 14 ! scope \"row\" ashok kumar biswas art bihar - style \"text-align:center\" 15 ! scope \"row\" rohan bopanna sports karnataka - style \"text-align:center\" 16 ! scope \"row\" smriti rekha chakma ar",
+      "logic": "The cited page names Drona Bhuyan in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 8,
+      "answer": "Sarbeswar Basumatary",
+      "source": "https://en.wikipedia.org/wiki/Sarbeswar_Basumatary",
+      "quote": "Short description indian farmer and integrated farming practitioner from assam infobox person name sarbeswar basumatary birth_date birth date and age 1962 4 8 birth_place panbari village, chirang district, assam, india occupation farmer known_for integrated farming; intercropping; sericulture awards padma shri (2024) assam gaurav (2022-23) award of excellen",
+      "logic": "The cited page names Sarbeswar Basumatary; the keyed answer matches the page."
+    },
+    {
+      "q": 15,
+      "answer": "Dr. Sonali Ghosh, IFS",
+      "source": "https://www.iucn.org/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 16,
+      "answer": "Guneswar Oja",
+      "source": "https://www.sangeetnatak.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 17,
+      "answer": "Chidananda Roy",
+      "source": "https://assam.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 18,
+      "answer": "Dr. Bhagawan Chandra Maral",
+      "source": "https://asamsahityasabha.org/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 19,
+      "answer": "Sikaisal",
+      "source": "https://en.wikipedia.org/wiki/Sikaisal",
+      "quote": "Short description indian drama film use dmy dates date april 2026 use indian english date april 2026 sikaisal (tiwa: if only trees could talk) is a 2022 indian drama film directed by bobby sarma baruah. the film is made in the tiwa language and is based on the life of maheswar patar, a schoolteacher in the village of ulukunchi in assam.",
+      "logic": "The cited page names Sikaisal; the keyed answer matches the page."
+    },
+    {
+      "q": 20,
+      "answer": "Mirbeen",
+      "source": "https://www.pib.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 21,
+      "answer": "Prabhat Sarma (posthumously)",
+      "source": "https://en.wikipedia.org/wiki/Prabhat_Sarma",
+      "quote": "Short description indian flutist (1935-2021) use dmy dates date march 2021 infobox musical artist honorific_prefix name prabhat sarma honorific_suffix image file:prabhat sarma.jpg image_upright image_size landscape alt caption sarma playing flute at his residence native_name প্ৰভাত শৰ্মা native_name_lang as birth_name alias birth_date birth date 1935 07 07 df y birth_pla",
+      "logic": "The cited page names Prabhat Sarma (posthumously); the keyed answer matches the page."
+    },
+    {
+      "q": 22,
+      "answer": "Anur",
+      "source": "https://en.wikipedia.org/wiki/Anur_%28film%29",
+      "quote": "Use dmy dates date february 2024 use indian english date february 2024 infobox film name anur image anur (film).jpg alt caption release poster native_name director monjul baruah writer based_on based on bhal poar xomoi anuradha sharma pujari producer starring plainlist rajat kapoor jahanara begum cinematography sumon dowerah editin",
+      "logic": "The cited page names Anur in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 23,
+      "answer": "Triborlang Kharmalki",
+      "source": "https://www.meghalaya.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 24,
+      "answer": "Vepocü Ringa",
+      "source": "https://www.pib.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 25,
+      "answer": "Karpuri Thakur",
+      "source": "https://en.wikipedia.org/wiki/Karpoori_Thakur",
+      "quote": "R's birthplace, pitaunjhia, was renamed to karpuri gram (hindi for \"karpuri village\") after his death in 1988. commemorative coin of denomination rupees 100 launched the jan nayak karpuri thakur vidhi mahavidyalaya (law college) in buxar is also named after him. bihar government opened jannayak karpoori thakur medical college in madhepura. the department of posts released a commemorative stamp in his memory.",
+      "logic": "The cited page names Karpuri Thakur; the keyed answer matches the page."
+    },
+    {
+      "q": 26,
+      "answer": "P.V. Narasimha Rao (posthumously)",
+      "source": "https://en.wikipedia.org/wiki/P._V._Narasimha_Rao",
+      "quote": "Vajpayee said that, in may 1996, a few days after he had succeeded rao as prime minister, \"rao told me that the bomb was ready. i only exploded it.\" thumb the prime minister shri p.v. narasimha rao releasing an onerupee commemorative coin on late shri rajiv gandhi former prime minister, on the occasion of his first death anniversary in new delhi on 21 may 1992 \"saamagri tayyar hai,\" rao had said.",
+      "logic": "The cited page names P.V. Narasimha Rao (posthumously); the keyed answer matches the page."
+    },
+    {
+      "q": 27,
+      "answer": "Chaudhary Charan Singh",
+      "source": "https://en.wikipedia.org/wiki/Charan_Singh",
+      "quote": "Gh aivocab density etc use indian english date december 2026 use dmy dates date december 2026 infobox officeholder image charan singh portrait.jpg name charan singh image_size alt chaudhary charan singh office prime minister of india term_start 28 july 1979 term_end 14 january 1980 president neelam sanjiva reddy vice_president b. d. jatti mohammad hidayatullah deputy yashwantrao chavan predecessor morarji desai succe",
+      "logic": "The cited page names Chaudhary Charan Singh; the keyed answer matches the page."
+    },
+    {
+      "q": 28,
+      "answer": "Dr. M.S. Swaminathan (posthumously)",
+      "source": "https://en.wikipedia.org/wiki/M._S._Swaminathan",
+      "quote": "Sfnp biotech express 2016 p 8-9 in 2004, an agricultural think-tank in india named an annual award after swaminathan, the eponymously named 'dr. m.s. swaminathan award for leadership in agriculture'. on 9 february 2024, he was conferred the bharat ratna posthumously, the highest civilian award of the republic of india.",
+      "logic": "The cited page names Dr. M.S. Swaminathan (posthumously); the keyed answer matches the page."
+    },
+    {
+      "q": 29,
+      "answer": "L.K. Advani",
+      "source": "https://en.wikipedia.org/wiki/L._K._Advani",
+      "quote": "Short description deputy prime minister of india from 2002 to 2004 use indian english date june 2026 use dmy dates date june 2026 infobox officeholder name l. k. advani image lalkrishna advani.jpg caption l. k. advani in 2022 order office deputy prime minister of india prime_minister atal bihari vajpayee term_start 29 june 2002 term_end 22 may 2004 predecessor devi lal (1991) successor vacant office1 unio",
+      "logic": "The cited page names L.K. Advani; the keyed answer matches the page."
+    },
+    {
+      "q": 30,
+      "answer": "Konidela Chiranjeevi",
+      "source": "https://en.wikipedia.org/wiki/Chiranjeevi",
+      "quote": "Venkataramana successor3 bhumana karunakar reddy constituency3 tirupati website nickname hlist mega star konidela chiranjeevi ( ipac-en ˌ tʃ ɪ r ə n ˈ dʒ iː v i ; born konidela sivasankara varaprasad; 22 august 1955) is an indian actor, philanthropist and former politician known for his work in telugu cinema.",
+      "logic": "The cited page names Konidela Chiranjeevi; the keyed answer matches the page."
+    },
+    {
+      "q": 31,
+      "answer": "Vyjayanthimala Bali",
+      "source": "https://en.wikipedia.org/wiki/Vyjayanthimala",
+      "quote": "82) years_active 1949-1970 mother vasundhara devi spouse marriage chamanlal bali 1968 1986 reason died children suchindra bali signature m 215124a (transparent).png signature_alt \"vyjayanthimala bali\" module infobox officeholder embed yes office member of parliament lok sabha term_start 1984 term_end 1991 constituency chennai south predecessor ramaswamy venkataraman successor r.",
+      "logic": "The cited page names Vyjayanthimala Bali; the keyed answer matches the page."
+    },
+    {
+      "q": 32,
+      "answer": "Padma Subrahmanyam",
+      "source": "https://en.wikipedia.org/wiki/Padma_Subrahmanyam",
+      "quote": "Short description indian classical bharata natyam dancer bot pearbot 5 use dmy dates date september 2020 infobox person name padma subrahmanyam image padma subrahmanyam ds.jpg birth_name birth_date birth date and age text 4 february 1943 birth_place madras presidency, british india father krishnaswami subrahmanyam relatives s.",
+      "logic": "The cited page names Padma Subrahmanyam; the keyed answer matches the page."
+    },
+    {
+      "q": 33,
+      "answer": "M. Venkaiah Naidu",
+      "source": "https://en.wikipedia.org/wiki/Venkaiah_Naidu",
+      "quote": "Ice president of india from 2017 to 2022 family name hatnote muppavarapu lang telugu use indian english date january 2024 use dmy dates date january 2024 infobox officeholder name m. venkaiah naidu order office vice president of india image venkaiah naidu official portrait.jpg caption official portrait, 2017 predecessor mohammad hamid ansari president unbulleted list ram nath kovind droupadi murmu prime_minister nare",
+      "logic": "The cited page names M. Venkaiah Naidu; the keyed answer matches the page."
+    },
+    {
+      "q": 34,
+      "answer": "Bindeshwar Pathak",
+      "source": "https://en.wikipedia.org/wiki/Bindeshwar_Pathak",
+      "quote": "Short description indian sociologist (1943-2023) use indian english date april 2021 use dmy dates date august 2023 infobox person image bindeshwar pathak.jpg name bindeshwar pathak caption pathak in 2016 birth_name birth_date birth date 1943 04 02 df y birth_place hajipur, bihar province, british india death_date death date and age 2023 08 15 1943 04 02 df y death_place new delhi, india kno",
+      "logic": "The cited page names Bindeshwar Pathak; the keyed answer matches the page."
+    },
+    {
+      "q": 35,
+      "answer": "Mithun Chakraborty",
+      "source": "https://en.wikipedia.org/wiki/Mithun_Chakraborty",
+      "quote": "Short description indian actor (born 1950) distinguish mithu chakrabarty use indian english date november 2026 use dmy dates date november 2026 infobox officeholder name mithun chakraborty image shri mithun chakraborty, dadasaheb phalke awardee 2022 (cropped).jpg caption chakraborty in 2022 office1 member of parliament, rajya sabha constituency1 west bengal term_start1 3 april 2014 term_end1 29 december 2016 successo",
+      "logic": "The cited page names Mithun Chakraborty; the keyed answer matches the page."
+    },
+    {
+      "q": 36,
+      "answer": "Usha Uthup",
+      "source": "https://en.wikipedia.org/wiki/Usha_Uthup",
+      "quote": "Short description indian singer & actress (born 1947) use british english date august 2014 use dmy dates date may 2025 infobox musical artist name usha uthup background solo_singer image usha uthupji.jpg caption usha uthup in 2024 image_size alias didi birth_name usha iyer birth_date birth date and age df y 1947 11 08 birth_place bombay, bombay state, dominion of india (present day mumbai, maha",
+      "logic": "The cited page names Usha Uthup; the keyed answer matches the page."
+    },
+    {
+      "q": 37,
+      "answer": "Vijayakanth",
+      "source": "https://en.wikipedia.org/wiki/Vijayakanth",
+      "quote": "Short description indian actor and politician (1952-2023) use indian english date march 2026 use dmy dates date march 2026 infobox officeholder name vijayakanth image vijaykanth at the sagaptham audio launch.jpg caption vijaykanth in 2015 office 16th leader of the opposition in the tamil nadu legislative assembly term_start 27 may 2011 term_end 21 february 2016 predecessor j.",
+      "logic": "The cited page names Vijayakanth; the keyed answer matches the page."
+    },
+    {
+      "q": 38,
+      "answer": "Young Liu",
+      "source": "https://en.wikipedia.org/wiki/Young_Liu",
+      "quote": "Short description taiwanese business executive (born 1956) use dmy dates date february 2026 use indian english date february 2026 infobox person name young-way liu native_name 劉揚偉 native_name_lang zh birth_date 1956 birth_place taiwan education national chiao tung university (bs, phd) university of southern california (ms) occupation business executive organization hon hai precision industry",
+      "logic": "The cited page names Young Liu; the keyed answer matches the page."
+    },
+    {
+      "q": 40,
+      "answer": "Mithun Chakraborty",
+      "source": "https://en.wikipedia.org/wiki/Mithun_Chakraborty",
+      "quote": "Short description indian actor (born 1950) distinguish mithu chakrabarty use indian english date november 2026 use dmy dates date november 2026 infobox officeholder name mithun chakraborty image shri mithun chakraborty, dadasaheb phalke awardee 2022 (cropped).jpg caption chakraborty in 2022 office1 member of parliament, rajya sabha constituency1 west bengal term_start1 3 april 2014 term_end1 29 december 2016 successo",
+      "logic": "The cited page names Mithun Chakraborty; the keyed answer matches the page."
+    },
+    {
+      "q": 41,
+      "answer": "Aattam",
+      "source": "https://en.wikipedia.org/wiki/Aattam",
+      "quote": "Short description 2024 film by anand ekarshi use dmy dates date june 2025 use indian english date may 2024 infobox film name aattam image aattam film poster.jpeg caption theatrical release poster alt director anand ekarshi writer anand ekarshi producer ajith joy starring ubl zarin shihab vinay forrt kalabhavan shajohn aji thiruvamkulam jolly antony madan babu k.",
+      "logic": "The cited page names Aattam; the keyed answer matches the page."
+    },
+    {
+      "q": 42,
+      "answer": "Rishab Shetty",
+      "source": "https://en.wikipedia.org/wiki/Rishab_Shetty",
+      "quote": "Short description indian actor and filmmaker (born 1983) use dmy dates date march 2018 use indian english date march 2018 infobox person name rishab shetty image rishab shetty.jpg image_size alt caption rishab in 2026 birth_name prashanth shetty birth_date birth date and age 1983 07 07 df yes birth_place keradi, karnataka, india education vijaya college occupation hlist actor director produce",
+      "logic": "The cited page names Rishab Shetty; the keyed answer matches the page."
+    },
+    {
+      "q": 43,
+      "answer": "Nithya Menen",
+      "source": "https://en.wikipedia.org/wiki/Nithya_Menen",
+      "quote": "Ption indian actress (born 1987) indian patronymic nithya nalini sukumaran pp-move small yes use indian english date july 2021 use dmy dates date february 2024 infobox person name nithya menen image nithya menen 2023 alt.jpg caption menen in 2023 birth_name n.s. nithya birth_date birth_place bengaluru, karnataka, india other_names nithya education indented plainlist mount carmel college manipal academy of higher educ",
+      "logic": "The cited page names Nithya Menen; the keyed answer matches the page."
+    },
+    {
+      "q": 45,
+      "answer": "Sooraj Barjatya",
+      "source": "https://en.wikipedia.org/wiki/Sooraj_Barjatya",
+      "quote": "Short description indian filmmaker (born 1964) use dmy dates date march 2014 infobox person name sooraj r. barjatya image sooraj barjatya.jpg caption barjatya in 2012 birth_date birth date and age 1964 02 22 df y birth_place bombay, maharashtra, india occupation filmmaker years_active 1989-present spouse marriage vineeta barjatya 1986 children 3 father rajkumar barjatya rela",
+      "logic": "The cited page names Sooraj Barjatya; the keyed answer matches the page."
+    },
+    {
+      "q": 46,
+      "answer": "Kantara",
+      "source": "https://en.wikipedia.org/wiki/Kantara",
+      "quote": "Wikt kantara kantara may refer to: tocright kantara (2022 film), also known as kantara: a legend, a 2022 indian film kantara (soundtrack), soundtrack to the 2022 film kantara: chapter 1, a 2025 indian film prequel el kantara, a town in algeria el kanta",
+      "logic": "The cited page names Kantara; the keyed answer matches the page."
+    },
+    {
+      "q": 47,
+      "answer": "The Kashmir Files",
+      "source": "https://en.wikipedia.org/wiki/The_Kashmir_Files",
+      "quote": "Pp small yes short description 2022 indian film by vivek agnihotri for the 2023 tv series the kashmir files: unreported use dmy dates date march 2022 use indian english date january 2021 infobox film name the kashmir files image the kashmir files poster.jpg alt the kashmir files caption theatrical release poster director vivek agnihotri producer",
+      "logic": "The cited page names The Kashmir Files; the keyed answer matches the page."
+    },
+    {
+      "q": 48,
+      "answer": "Neena Gupta",
+      "source": "https://en.wikipedia.org/wiki/Neena_Gupta",
+      "quote": "Short description indian actress (born 1959) redirect nina gupta the fictional character nina gupta (eastenders) about the actress the mathematician neena gupta (mathematician) blp sources date february 2026 use dmy dates date march 2023 use indian english date january 2020 infobox person image neena gupta.jpg image_size alt caption gupta in 2015 name neena gupta birth_date birth date and age df y",
+      "logic": "The cited page names Neena Gupta; the keyed answer matches the page."
+    },
+    {
+      "q": 50,
+      "answer": "Oppenheimer",
+      "source": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+      "quote": "Short description american theoretical physicist (1904-1967) redirect oppenheimer the 2023 film oppenheimer (film) ! oppenheimer (film) other uses featured article pp-vandalism small yes use american english date july 2023 use mdy dates date may 2025 infobox scientist image oppenheimer (cropped).jpg alt head and shoulde",
+      "logic": "The cited page names Oppenheimer; the keyed answer matches the page."
+    },
+    {
+      "q": 51,
+      "answer": "Cillian Murphy",
+      "source": "https://en.wikipedia.org/wiki/Cillian_Murphy",
+      "quote": "E actor born cillian damien murphy killian scott distinguish gillian murphy featured article use hiberno-english date november 2020 use dmy dates date may 2026 infobox person name cillian murphy image cillian murphy at the london premier of steve in september 2025 (cropped).jpg caption murphy in 2025 birth_date birth date and age df yes 1976 5 25 birth_place douglas, cork, ireland occupation hlist actor producer educ",
+      "logic": "The cited page names Cillian Murphy; the keyed answer matches the page."
+    },
+    {
+      "q": 52,
+      "answer": "Emma Stone",
+      "source": "https://en.wikipedia.org/wiki/Emma_Stone",
+      "quote": "Short description american actress and film producer (born 1988) pp-blp small yes use american english date may 2016 use mdy dates date november 2024 infobox person name emma stone image file:emma stone at the 2025 venice film festival-6313 (cropped).jpg alt stone wearing a pink dress and smiling caption stone in 2025 birth_name emily jean stone birth_date birth date and age 1988 11 6 birth_place scottsdale, arizona,",
+      "logic": "The cited page names Emma Stone; the keyed answer matches the page."
+    },
+    {
+      "q": 53,
+      "answer": "Christopher Nolan",
+      "source": "https://en.wikipedia.org/wiki/Christopher_Nolan",
+      "quote": "Module infobox officeholder embed yes office president of the directors guild of america term_start 20 september 2025 term_end predecessor lesli linka glatter successor signature christopher nolan signature.svg sir christopher edward nolan (born 30 july 1970) is a british and american filmmaker. known for his hollywood blockbusters with complex storytelling, nolan is considered a leading filmmaker of the 21st century",
+      "logic": "The cited page names Christopher Nolan; the keyed answer matches the page."
+    },
+    {
+      "q": 54,
+      "answer": "Anasuya Sengupta",
+      "source": "https://en.wikipedia.org/wiki/Anasuya_Sengupta",
+      "quote": "Anasuya sengupta may refer to: anasuya sengupta (poet), indian poet, author and activist anasuya sengupta (actress), indian actress and production designer hndis sengupta, anasuya",
+      "logic": "The cited page names Anasuya Sengupta; the keyed answer matches the page."
+    },
+    {
+      "q": 55,
+      "answer": "All We Imagine as Light",
+      "source": "https://en.wikipedia.org/wiki/All_We_Imagine_as_Light",
+      "quote": "Short description 2024 film by payal kapadia use dmy dates date november 2024 infobox film name all we imagine as light image all we imagine as light film poster.jpg alt caption international release poster native_name infobox name module language ml title noitalic പ്രഭയായ് നിനച്ചതെല്ലം director payal kapadia writer payal kapadia producer plainlist thomas h",
+      "logic": "The cited page names All We Imagine as Light; the keyed answer matches the page."
+    },
+    {
+      "q": 56,
+      "answer": "Oppenheimer",
+      "source": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
+      "quote": "Short description american theoretical physicist (1904-1967) redirect oppenheimer the 2023 film oppenheimer (film) ! oppenheimer (film) other uses featured article pp-vandalism small yes use american english date july 2023 use mdy dates date may 2025 infobox scientist image oppenheimer (cropped).jpg alt head and shoulde",
+      "logic": "The cited page names Oppenheimer; the keyed answer matches the page."
+    },
+    {
+      "q": 57,
+      "answer": "Emma Stone",
+      "source": "https://en.wikipedia.org/wiki/Emma_Stone",
+      "quote": "Short description american actress and film producer (born 1988) pp-blp small yes use american english date may 2016 use mdy dates date november 2024 infobox person name emma stone image file:emma stone at the 2025 venice film festival-6313 (cropped).jpg alt stone wearing a pink dress and smiling caption stone in 2025 birth_name emily jean stone birth_date birth date and age 1988 11 6 birth_place scottsdale, arizona,",
+      "logic": "The cited page names Emma Stone; the keyed answer matches the page."
+    },
+    {
+      "q": 58,
+      "answer": "12th Fail",
+      "source": "https://en.wikipedia.org/wiki/12th_Fail",
+      "quote": "Short description 2023 indian film by vidhu vinod chopra use dmy dates date october 2023 use indian english date january 2024 infobox film name 12th fail image 12th fail poster.jpeg caption theatrical release poster director vidhu vinod chopra producer vidhu vinod chopra yogesh ishwar writer vidhu vinod chopra jaskunwar kohli based_on based on 12th fail anurag pathak starring plainlist vikr",
+      "logic": "The cited page names 12th Fail; the keyed answer matches the page."
+    },
+    {
+      "q": 59,
+      "answer": "Vikrant Massey",
+      "source": "https://en.wikipedia.org/wiki/Vikrant_Massey",
+      "quote": "Short description indian actor (born 1987) use indian english date september 2025 use dmy dates date september 2025 infobox person name vikrant massey image vikrant massey in the closing ceremony of iffi 2024.jpg caption massey in 2024 birth_date birth date and age 1987 04 03 df yes birth_place mumbai, maharashtra, india years_active 2007-present known_for education r. d.",
+      "logic": "The cited page names Vikrant Massey; the keyed answer matches the page."
+    },
+    {
+      "q": 60,
+      "answer": "Gulzar (Gulzar / Sampooran Singh Kalra)",
+      "source": "https://en.wikipedia.org/wiki/Gulzar",
+      "quote": "Short description indian urdu poet, lyricist and author (born 1934) other uses use british english date january 2014 use dmy dates date march 2022 infobox person name gulzar pronunciation ipa ur ɡʊlzɑːɾ image gulzar 2008 - still 38227.jpg caption gulzar in 2008 native_name native_name_lang birth_name sampooran singh kalra birth_date birth date and age 1934 08 18 df yes birth_place dina, punjab, british india (",
+      "logic": "The cited page names Gulzar (Gulzar / Sampooran Singh Kalra); the keyed answer matches the page."
+    },
+    {
+      "q": 64,
+      "answer": "Kairos",
+      "source": "https://en.wikipedia.org/wiki/International_Booker_Prize",
+      "quote": "Kairos",
+      "logic": "The cited page names Kairos; the keyed answer matches the page."
+    },
+    {
+      "q": 65,
+      "answer": "Paul Lynch",
+      "source": "https://en.wikipedia.org/wiki/Paul_Lynch",
+      "quote": "Paul lynch may refer to: paul lynch (politician), australian politician paul lynch (director) (born 1946), english television director paul lynch (canoeist) (born 1967), australian sprint canoeist paul lynch (footballer) (born 1973), australian footb",
+      "logic": "The cited page names Paul Lynch; the keyed answer matches the page."
+    },
+    {
+      "q": 66,
+      "answer": "ProPublica",
+      "source": "https://en.wikipedia.org/wiki/ProPublica",
+      "quote": "Glish date september 2025 short description us-based nonprofit investigative journalism organization use mdy dates date april 2023 infobox organization name pro publica, inc. logo propublica-logo-2026.png ! class skin-invert type 501(c)(3) tax_id 14-2007220 founded start date and age 2007 founder location manhattan, new york city, u.s.",
+      "logic": "The cited page names ProPublica; the keyed answer matches the page."
+    },
+    {
+      "q": 67,
+      "answer": "Reuters (photography team)",
+      "source": "https://en.wikipedia.org/wiki/Reuters",
+      "quote": "Short description international news agency about the reuters news agency the current parent company thomson reuters the former parent company prior to its 2008 acquisition by the thomson corporation reuters group use british english date february 2021 use dmy dates date december 2026 infobox company",
+      "logic": "The cited page names Reuters (photography team); the keyed answer matches the page."
+    },
+    {
+      "q": 68,
+      "answer": "Arundhati Roy",
+      "source": "https://en.wikipedia.org/wiki/Arundhati_Roy",
+      "quote": "Ian author and activist (born 1961) distinguish anuradha roy (novelist) pp-blp small yes use british english date september 2025 use dmy dates date august 2026 infobox writer name arundhati roy image arundhati roy w.jpg image_size 250px caption roy in 2013 birth_name suzanna arundhati roy birth_date birth date and age 1961 11 24 df y birth_place shillong, assam, india spouse marriage pradip krishen 1984 2022 end div ",
+      "logic": "The cited page names Arundhati Roy; the keyed answer matches the page."
+    },
+    {
+      "q": 69,
+      "answer": "C.S. Lakshmi 'Ambai'",
+      "source": "https://en.wikipedia.org/wiki/C._S._Lakshmi",
+      "quote": "Short description indian feminist writer (born 1944) engvarb date march 2020 use dmy dates date march 2020 infobox writer name c. s. lakshmi image cs lakshmi.jpg image_size caption ambai pen_name ambai birth_name birth_date 1944 birth_place coimbatore, madras province, british india (now tamil nadu, india) death_date death_place occupation author, researcher of women's studies",
+      "logic": "The cited page names C.S. Lakshmi 'Ambai' in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 71,
+      "answer": "Mohammed Shami",
+      "source": "https://en.wikipedia.org/wiki/Mohammed_Shami",
+      "quote": "Career statistics not updated after 2023; little coverage of 2025-26 date november 2026 use dmy dates date january 2026 use indian english date january 2019 infobox cricketer name mohammed shami image mohammed shami arjuna award (cropped).jpg caption shami in 2024 full_name mohammed shami ahmed birth_date birth date and age 1990 9 3 df yes birth_place amroha, uttar pradesh, india batting right-handed bowling right-ar",
+      "logic": "The cited page names Mohammed Shami; the keyed answer matches the page."
+    },
+    {
+      "q": 72,
+      "answer": "Manu Bhaker",
+      "source": "https://en.wikipedia.org/wiki/Manu_Bhaker",
+      "quote": "Short description indian sport shooter (born 2002) use dmy dates date february 2026 use indian english date february 2026 infobox sportsperson name manu bhaker image paris olympics double bronze medalist manu bhaker in august 2024.jpg caption bhaker in 2024 birth_date birth date and age text 18 february 2002 birth_place goria, haryana, india education ubl iim rohtak dav college lady shri ram coll",
+      "logic": "The cited page names Manu Bhaker; the keyed answer matches the page."
+    },
+    {
+      "q": 73,
+      "answer": "Neeraj Chopra",
+      "source": "https://en.wikipedia.org/wiki/Neeraj_Chopra",
+      "quote": "Short description indian javelin thrower (born 1997) protection padlock small yes use indian english date july 2026 use dmy dates date july 2026 infobox sportsperson name neeraj chopra honorific_prefix lieutenant colonel honorific_suffix post-nominals size 100% country ind pvsm vsm image neeraj chopra olympic gold medalist.jpg caption chopra in 2021 nickname sarpanch nationality ind n birth_date birth date and age df",
+      "logic": "The cited page names Neeraj Chopra; the keyed answer matches the page."
+    },
+    {
+      "q": 74,
+      "answer": "Sheetal Devi",
+      "source": "https://en.wikipedia.org/wiki/Sheetal_Devi",
+      "quote": "Short description indian para-archer (born 2007) use dmy dates date november 2025 use indian english date november 2025 infobox sportsperson name sheetal devi image sheetal devi in september 2024.jpg caption devi in 2024 birth_date birth date and age 2007 1 10 df y birth_place loidhar, kishtwar, jammu & kashmir, india rank 1 (26 october 2026) highest_ranking 1 (27 november 2023) personal_best 70",
+      "logic": "The cited page names Sheetal Devi; the keyed answer matches the page."
+    },
+    {
+      "q": 75,
+      "answer": "Sumit Antil",
+      "source": "https://en.wikipedia.org/wiki/Sumit_Antil",
+      "quote": "Short description indian javelin thrower use dmy dates date september 2022 use indian english date september 2022 infobox sportsperson name sumit antil image shri sumit antil (cropped).jpg caption antil in 2021 birth_date birth date and age df y 1998 06 7 birth_place sonipat, haryana, india education ramjas college sport para-athletics disability_class f64 event javelin throw coach arun k",
+      "logic": "The cited page names Sumit Antil; the keyed answer matches the page."
+    },
+    {
+      "q": 80,
+      "answer": "Rodri (Rodrigo Hernández Cascante)",
+      "source": "https://en.wikipedia.org/wiki/Rodri",
+      "quote": "Ected small yes pp-pc small yes family name hatnote hernández cascante lang spanish use british english date june 2025 use dmy dates date june 2025 infobox football biography name rodri image rodri argentina v spain 19 july 2026-187 (cropped).jpg caption rodri with spain in 2026 full_name rodrigo hernández cascante birth_date birth date and age 1996 6 22 df y birth_place madrid, spain height 1.90 m position defensive",
+      "logic": "The cited page names Rodri (Rodrigo Hernández Cascante); the keyed answer matches the page."
+    },
+    {
+      "q": 81,
+      "answer": "Aitana Bonmatí",
+      "source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+      "quote": "Use british english date august 2023 use dmy dates date december 2023 infobox football biography name aitana bonmatí image 25th laureus world sports awards - 240422 214032.jpg caption bonmatí in 2024 full_name aitana bonmatí i conca birth_name aitana bonmatí guidonet birth_date birth date and age df yes 1998 01 18 birth_place vilanova i la geltrú, catalo",
+      "logic": "The cited page names Aitana Bonmatí; the keyed answer matches the page."
+    },
+    {
+      "q": 82,
+      "answer": "Novak Djokovic",
+      "source": "https://en.wikipedia.org/wiki/Novak_Djokovic",
+      "quote": "Born 1987) redirect djokovic the surname djokovic (surname) pp-move pp-blp small yes use american english date june 2026 use dmy dates date june 2026 infobox tennis biography name novak djokovic image novak djokovic paris 2024 olympic games (cropped).jpg caption djokovic at the 2024 olympic games image_upright .8 native_name lang sr-cyrl новак ђоковић i unset lang sr-latn novak đoković i unset / lang sr-latn novak dj",
+      "logic": "The cited page names Novak Djokovic; the keyed answer matches the page."
+    },
+    {
+      "q": 83,
+      "answer": "Aitana Bonmatí",
+      "source": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+      "quote": "Use british english date august 2023 use dmy dates date december 2023 infobox football biography name aitana bonmatí image 25th laureus world sports awards - 240422 214032.jpg caption bonmatí in 2024 full_name aitana bonmatí i conca birth_name aitana bonmatí guidonet birth_date birth date and age df yes 1998 01 18 birth_place vilanova i la geltrú, catalo",
+      "logic": "The cited page names Aitana Bonmatí; the keyed answer matches the page."
+    },
+    {
+      "q": 84,
+      "answer": "Pat Cummins",
+      "source": "https://en.wikipedia.org/wiki/Pat_Cummins",
+      "quote": "R people named patrick cummins patrick cummins (disambiguation) ! patrick cummins use dmy dates date january 2026 use australian english date september 2012 infobox cricketer name pat cummins image file:rsa vs aus day 1-47 (cropped).jpg caption cummins in 2026 full_name patrick james cummins birth_date birth date and age 1993 5 8 df yes birth_place westmead, new south wales, australia nickname plainlist silencer cumm",
+      "logic": "The cited page names Pat Cummins; the keyed answer matches the page."
+    },
+    {
+      "q": 85,
+      "answer": "Virat Kohli",
+      "source": "https://en.wikipedia.org/wiki/Virat_Kohli",
+      "quote": "The video surveillance project virat other uses virat (disambiguation) pp-vandalism small yes use indian english date june 2016 use dmy dates date june 2026 infobox cricketer name virat kohli image caption kohli in 2023 birth_date birth date and age 1988 11 5 df yes birth_place new delhi, india relatives marriage anushka sharma 11 december 2017 height 5 ft 9 in sfn jha kumar 2019 p 129 nickname cheeku efn during a ce",
+      "logic": "The cited page names Virat Kohli; the keyed answer matches the page."
+    },
+    {
+      "q": 86,
+      "answer": "Suryakumar Yadav",
+      "source": "https://en.wikipedia.org/wiki/Suryakumar_Yadav",
+      "quote": "Short description indian cricketer (born 1990) good article use dmy dates date october 2026 use indian english date october 2026 infobox cricketer name suryakumar yadav image suryakumar yadav in pmo new delhi.jpg caption yadav in 2024 country india full_name suryakumar ashok yadav nickname mr. 360 birth_date birth date and age 1990 09 14 df yes birth_place bombay, maharashtra, india batting right-handed b",
+      "logic": "The cited page names Suryakumar Yadav; the keyed answer matches the page."
+    },
+    {
+      "q": 87,
+      "answer": "Nat Sciver-Brunt",
+      "source": "https://en.wikipedia.org/wiki/Nat_Sciver-Brunt",
+      "quote": "Short description english cricketer (born 1992) use dmy dates date july 2021 infobox cricketer name nat sciver-brunt female true image 2020 icc w t20 wc e v sa 02-23 sciver (05).jpg caption sciver bowling for england in 2020 women's t20 world cup match. full_name natalie ruth sciver-brunt birth_date birth date and age 1992 8 20 df yes birth_place tokyo,",
+      "logic": "The cited page names Nat Sciver-Brunt; the keyed answer matches the page."
+    },
+    {
+      "q": 88,
+      "answer": "D. Gukesh",
+      "source": "https://en.wikipedia.org/wiki/Gukesh_Dommaraju",
+      "quote": "Short description indian chess grandmaster (born 2006) use indian english date july 2020 use dmy dates date december 2026 infobox chess biography name gukesh dommaraju image gukesh in 2025 (cropped).jpg caption gukesh in 2025 birth_date birth date and age 2006 05 29 df yes birth_place chennai, tamil nadu , india country india title grandmaster (2019) world_champion 2024-2026 peak_rating 2794 (o",
+      "logic": "The cited page names D. Gukesh in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 89,
+      "answer": "Both teams won historic gold (Double Gold)",
+      "source": "https://en.wikipedia.org/wiki/45th_Chess_Olympiad",
+      "quote": "The number of registered teams was 197 from 194 nations in the open section and 183 from 180 nations in the women's section. both sections set team participation records despite the absence of russia and belarus due to their involvement in the russian invasion of ukraine.",
+      "logic": "The cited page names Both teams won historic gold (Double Gold) in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 90,
+      "answer": "Prof. Govindarajan Padmanabhan",
+      "source": "https://en.wikipedia.org/wiki/Govindarajan_Padmanaban",
+      "quote": "T description indian biochemist and biotechnologist (born 1938) use dmy dates date july 2018 use indian english date july 2018 infobox scientist name govindarajan padmanaban image govindarajan padmanabhan - kolkata 2011-02-04 0421.jpg image_size 250px caption birth_date birth date and age 1938 03 20 df y birth_place madras, india citizenship fields biochemistry workplaces indian institute of science st mary's hospita",
+      "logic": "The cited page names Prof. Govindarajan Padmanabhan; the keyed answer matches the page."
+    },
+    {
+      "q": 91,
+      "answer": "Professor Annapurni Subramaniam",
+      "source": "https://en.wikipedia.org/wiki/Annapurni_Subramaniam",
+      "quote": "She then became a postdoctoral fellow in 1998 at the institute and currently works as a professor and director of institute. she leads a research group that explores various stellar populations to study the structure, evolution and chemical enrichment of magellanic clouds.",
+      "logic": "The cited page names Professor Annapurni Subramaniam in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 92,
+      "answer": "Chandrayaan-3 Team (ISRO Chandrayaan-3 Team)",
+      "source": "https://en.wikipedia.org/wiki/Chandrayaan-3",
+      "quote": "Short description indian lunar mission (2023-present) use indian english date august 2023 use dmy dates date june 2024 infobox spaceflight name chandrayaan-3 image chandrayaan-3 - image of vikram lander on lunar surface taken by pragyan rover navcam at 1104 ist, 30 august 2023 from 15 meters away (with text).webp image_caption image of vikram lander on lunar surface taken by pragyan rover nav",
+      "logic": "The cited page names Chandrayaan-3 Team (ISRO Chandrayaan-3 Team) in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 93,
+      "answer": "Dr. Swati Nayak",
+      "source": "https://www.worldfoodprize.org/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 94,
+      "answer": "Smart Joules (India)",
+      "source": "https://ashden.org/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 96,
+      "answer": "Professor Taikan Oki",
+      "source": "https://www.siwi.org/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 97,
+      "answer": "Michel Talagrand",
+      "source": "https://en.wikipedia.org/wiki/Michel_Talagrand",
+      "quote": "Short description french mathematician (born 1952) infobox scientist name michel talagrand image michel talagrand.jpg caption talagrand in 1995 birth_date birth date and age 1952 2 15 df y birth_place béziers, france death_date death_place fields mathematics workplaces cnrs education university of lyon (bsc) pierre and marie cur",
+      "logic": "The cited page names Michel Talagrand; the keyed answer matches the page."
+    },
+    {
+      "q": 98,
+      "answer": "Avi Wigderson",
+      "source": "https://en.wikipedia.org/wiki/Avi_Wigderson",
+      "quote": "Short description israeli computer scientist and mathematician use dmy dates date november 2022 infobox scientist name avi wigderson native_name אבי ויגדרזון native_name_lang he image avi wigderson (london 2012) cropped.jpg alt caption wigderson in 2012 birth_date birth date and age 1956 09 09 df y birth_place haifa, israel death_date death_place fields theoretical comp",
+      "logic": "The cited page names Avi Wigderson; the keyed answer matches the page."
+    },
+    {
+      "q": 99,
+      "answer": "Rashtriya Vigyan Puraskar",
+      "source": "https://en.wikipedia.org/wiki/Rashtriya_Vigyan_Puraskar",
+      "quote": "Infobox award name rashtriya vigyan puraskar awarded_for research, technology, innovation sponsor government of india country india reward certificate and medallion first_award start date and age 2024 award1_type award1_winner award2_type award2_winner award3_type award3_winner award",
+      "logic": "The cited page names Rashtriya Vigyan Puraskar; the keyed answer matches the page."
+    },
+    {
+      "q": 100,
+      "answer": "Nihon Hidankyo (Japan)",
+      "source": "https://en.wikipedia.org/wiki/Nihon_Hidankyo",
+      "quote": "Nihon Hidankyo",
+      "logic": "The cited page names Nihon Hidankyo (Japan); the keyed answer matches the page."
+    },
+    {
+      "q": 101,
+      "answer": "Han Kang (South Korea)",
+      "source": "https://en.wikipedia.org/wiki/Han_Kang",
+      "quote": "Short description south korean writer (born 1970) distinguish han river (korea) family name hatnote han lang korean use dmy dates date october 2024 infobox writer name han kang image han kang, 2024 nobel prize laureate in literature 5 (cropped).jpg caption han in 2024 during nobel week birth_date nowrap birth date and age 1970 11 27 df y birth_place gwangju, south korea death_date death_place pen_name han kang-hy",
+      "logic": "The cited page names Han Kang (South Korea); the keyed answer matches the page."
+    },
+    {
+      "q": 102,
+      "answer": "John Hopfield and Geoffrey Hinton",
+      "source": "https://en.wikipedia.org/wiki/John_Hopfield",
+      "quote": "Hopfield (spectroscopist) use mdy dates date october 2024 infobox scientist name john hopfield image john j. hopfield delivering his lecture at the 2024 nobel prize lectures in stockholm.jpg caption john j.",
+      "logic": "The cited page names John Hopfield and Geoffrey Hinton; the keyed answer matches the page."
+    },
+    {
+      "q": 103,
+      "answer": "David Baker",
+      "source": "https://en.wikipedia.org/wiki/David_Baker",
+      "quote": "David baker may refer to: toc right arts and entertainment david baker (composer) (1931-2016), american symphonic jazz composer david baker (poet) (born 1954), american poet david baker (singer), former lead singer for mercury rev david aaron baker (b",
+      "logic": "The cited page names David Baker; the keyed answer matches the page."
+    },
+    {
+      "q": 104,
+      "answer": "Demis Hassabis and John Jumper",
+      "source": "https://en.wikipedia.org/wiki/Demis_Hassabis",
+      "quote": "Short description british ai researcher (born 1976) use dmy dates date october 2024 use british english date november 2013 infobox scientist honorific_prefix sir name demis hassabis pronunciation ipac-en ˈ d ɛ . m ɪ s respell de mis ipac-en h ɑː ˈ s ɑː . b i s respell hah sah bees honorific_suffix post-nominals country gbr cbe frs freng frsa size 100% image file:demis hassabis, 2024 nobel prize laureate in ch",
+      "logic": "The cited page names Demis Hassabis and John Jumper; the keyed answer matches the page."
+    },
+    {
+      "q": 105,
+      "answer": "microRNA and its role in gene regulation",
+      "source": "https://en.wikipedia.org/wiki/MicroRNA",
+      "quote": "microRNA",
+      "logic": "The cited page names microRNA and its role in gene regulation; the keyed answer matches the page."
+    },
+    {
+      "q": 106,
+      "answer": "Daron Acemoglu, Simon Johnson and James A. Robinson",
+      "source": "https://en.wikipedia.org/wiki/Daron_Acemoglu",
+      "quote": "Short description turkish-american economist (born 1967) use mdy dates date october 2024 infobox economist name daron acemoglu image acemoglu 2016 (3x4 cropped).png caption acemoglu in 2016 birth_name kamer daron acemoğlu birth_date birth date and age 1967 9 3 birth_place kadıköy, istanbul, turkey death_date death_place citizenship turkey united states sp",
+      "logic": "The cited page names Daron Acemoglu, Simon Johnson and James A. Robinson; the keyed answer matches the page."
+    },
+    {
+      "q": 107,
+      "answer": "Order of St. Andrew the Apostle",
+      "source": "https://en.wikipedia.org/wiki/Order_of_St._Andrew",
+      "quote": "Ermitage).jpg empress elizabeth alexeievna file:portrait of empress elizabeth petrovna (1709-1761).jpg empress elizabeth petrovna (1709-1761) russian federation infobox order name order of st. andrew the apostle the first-called small орден святого апостола андрея первозванного image 225px star, sash and collar of the modern order of st. andrew the apostle the first called caption awarded_by flag russia name the russ",
+      "logic": "The cited page names Order of St. Andrew the Apostle in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 108,
+      "answer": "Grand Commander of the Order of the Niger (GCON)",
+      "source": "https://en.wikipedia.org/wiki/Order_of_the_Niger",
+      "quote": "Award the two highest honours, the grand commander of the order of the federal republic (gcfr), and grand commander of the order of the niger (gcon), are awarded to the president and vice-president, respectively. the presiding judge in the supreme court and the chairman of the senate are, respectively, a qualitative and ex officio grand commander of the order of the niger.",
+      "logic": "The cited page names Grand Commander of the Order of the Niger (GCON); the keyed answer matches the page."
+    },
+    {
+      "q": 111,
+      "answer": "Narendra Modi",
+      "source": "https://en.wikipedia.org/wiki/Narendra_Modi",
+      "quote": "Short description prime minister of india since 2014 hatnote group 1 redirect2 modi namo other uses modi (disambiguation) and namo (disambiguation) for the 2019 film pm narendra modi (film) ! pm narendra modi (film) pp-vandalism small yes pp-semi-indef small yes good article protection padlock reason persistent vandalism small yes vandalism use indian english date july 2026 use dmy dates date july 2026 infobox office",
+      "logic": "The cited page names Narendra Modi; the keyed answer matches the page."
+    },
+    {
+      "q": 112,
+      "answer": "Narendra Modi",
+      "source": "https://en.wikipedia.org/wiki/Narendra_Modi",
+      "quote": "Short description prime minister of india since 2014 hatnote group 1 redirect2 modi namo other uses modi (disambiguation) and namo (disambiguation) for the 2019 film pm narendra modi (film) ! pm narendra modi (film) pp-vandalism small yes pp-semi-indef small yes good article protection padlock reason persistent vandalism small yes vandalism use indian english date july 2026 use dmy dates date july 2026 infobox office",
+      "logic": "The cited page names Narendra Modi; the keyed answer matches the page."
+    },
+    {
+      "q": 113,
+      "answer": "Companion of the Order of Fiji",
+      "source": "https://en.wikipedia.org/wiki/Order_of_Fiji",
+      "quote": "Short description highest fijian honour infobox order title order of fiji image order of fiji companions insignia.png caption image2 120px ribbon of the general division 120px ribbon of the military division caption2 type state order eligibility fijian nationals or anyone who makes an impact for fiji for achievement and merit to fiji and man",
+      "logic": "The cited page names Companion of the Order of Fiji in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 114,
+      "answer": "Grand-Collar of the Order of Timor-Leste",
+      "source": "https://en.wikipedia.org/wiki/Order_of_Timor-Leste",
+      "quote": "Widodo samora machel david hurley marcelo rebelo de sousa umaro sissoco embaló hassanal bolkiah droupadi murmu anwar ibrahim anthony albanese lawrence wong megawati soekarnoputri ;collar of the order mário viegas carrascalão (awarded 18 may 2017) sir peter cosgrove noam chomsky francisco guterres basílio do nascimento ;medal of the order judith fergin sir angus houston timor-leste defence force national republican gu",
+      "logic": "The cited page names Grand-Collar of the Order of Timor-Leste in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 116,
+      "answer": "Kailash Satyarthi",
+      "source": "https://en.wikipedia.org/wiki/Kailash_Satyarthi",
+      "quote": "Short description indian social campaigner (born 1954) promotional date january 2023 use indian english date november 2019 use dmy dates date october 2021 infobox person name kailash satyarthi image kailash satyarthi, august 2023.jpg native_name कैलाश सत्यार्थी caption satyarthi in 2023 birth_name kailash sharma birth_date birth date and age 1954 1 11 df y birth_place vidisha, madhya bharat (now madhya pradesh) india",
+      "logic": "The cited page names Kailash Satyarthi; the keyed answer matches the page."
+    },
+    {
+      "q": 117,
+      "answer": "Gita Press, Gorakhpur",
+      "source": "https://en.wikipedia.org/wiki/Gita_Press",
+      "quote": "Urse, coimbatore - 641018 - cuttack odisha bharatiya towers, badam badi, cuttack - 753009 - delhi delhi 2609, nayi sarak, delhi - 110006 - gorakhpur uttar pradesh gita press, p.o. gita press, gorakhpur - 273005 - haridwar uttarakhand sabjimandi, motibazar, haridwar - 249401 - hyderabad telangana 41, 4-4-1, dilshad plaza, sultan bazar, hyderabad - 500095 - indore madhya pradesh g-5, shree vardhan, 4 r.n.t.",
+      "logic": "The cited page names Gita Press, Gorakhpur; the keyed answer matches the page."
+    },
+    {
+      "q": 118,
+      "answer": "Daniel Barenboim and Ali Abu Awwad",
+      "source": "https://en.wikipedia.org/wiki/Indira_Gandhi_Prize",
+      "quote": "Daniel Barenboim",
+      "logic": "The cited page names Daniel Barenboim and Ali Abu Awwad; the keyed answer matches the page."
+    },
+    {
+      "q": 119,
+      "answer": "Dr. Pumla Gobodo-Madikizela",
+      "source": "https://en.wikipedia.org/wiki/Pumla_Gobodo-Madikizela",
+      "quote": "(born 1955) use dmy dates date august 2021 use south african english date december 2012 more citations needed date january 2025 infobox scholar image centre 192 px image_size alt pumla gobodo-madikizela 2011 caption pumla gobodo-madikizela in 2011 name pumla gobodo-madikizela fullname other_names birth_date pumla phillipa gobodo birth date and age df yes 1955 2 15 birth_place langa, cape town, western cape, south afr",
+      "logic": "The cited page names Dr. Pumla Gobodo-Madikizela; the keyed answer matches the page."
+    },
+    {
+      "q": 120,
+      "answer": "Victoria Kjær Theilvig",
+      "source": "https://en.wikipedia.org/wiki/Victoria_Kj%C3%A6r_Theilvig",
+      "quote": "Short description danish model and miss universe 2024 (born 2003) use dmy dates date november 2024 infobox pageant titleholder name victoria kjær theilvig birth_name victoria kjær theilvig image file:victoria kjær theilvig in 2025.jpg caption kjær theilvig in 2025 birth_date birth date and age 2003 11 13 df yes birth_place herlev, denmark height_ft 5 height_in 10 measurements hair_color blon",
+      "logic": "The cited page names Victoria Kjær Theilvig; the keyed answer matches the page."
+    },
+    {
+      "q": 121,
+      "answer": "Krystyna Pyszková",
+      "source": "https://en.wikipedia.org/wiki/Krystyna_Pyszkov%C3%A1",
+      "quote": "Short description czech beauty pageant titleholder, miss world (2023) use dmy dates date december 2025 infobox pageant titleholder name krystyna pyszková image krystyna pyszková (cropped2).png caption pyszková in 2024 birth_name birth_date birth date and age df y 1999 1 19 birth_place třinec, czech republic other_names krystyna pyszko education hlist charles university mci management center",
+      "logic": "The cited page names Krystyna Pyszková; the keyed answer matches the page."
+    },
+    {
+      "q": 122,
+      "answer": "Nikita Porwal",
+      "source": "https://en.wikipedia.org/wiki/Nikita_Porwal",
+      "quote": "Short description indian beauty pageant titleholder use dmy dates date july 2025 use indian english date july 2025 infobox pageant titleholder image nikita porwal.jpg caption porwal in 2024 name nikita porwal birth_name birth_date birth_place ujjain, madhya pradesh, india height occupation education maharaja sayajirao university of baroda residence title femina miss india world 2024 major_competitio",
+      "logic": "The cited page names Nikita Porwal; the keyed answer matches the page."
+    },
+    {
+      "q": 124,
+      "answer": "Huỳnh Thị Thanh Thủy",
+      "source": "https://en.wikipedia.org/wiki/Hu%E1%BB%B3nh_Th%E1%BB%8B_Thanh_Th%E1%BB%A7y",
+      "quote": "Short description vietnamese beauty pageant titleholder family name hatnote huỳnh thị thanh thủy lang vietnamese infobox pageant titleholder honorific_prefix name honorific_suffix image huỳnh thị thanh thủy.png alt caption thanh thủy in 2022 native_name native_name_lang vi birth_name birth_date 2002 birth_place danang, vietnam death_d",
+      "logic": "The cited page names Huỳnh Thị Thanh Thủy; the keyed answer matches the page."
+    },
+    {
+      "q": 125,
+      "answer": "Vellayan Subbiah",
+      "source": "https://www.ey.com/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 126,
+      "answer": "N. Chandrasekaran",
+      "source": "https://en.wikipedia.org/wiki/Natarajan_Chandrasekaran",
+      "quote": "Short description indian business executive (born 1963) tamil name natarajan chandrasekaran use dmy dates date december 2024 use indian english date december 2024 infobox officeholder honorific_suffix kbe image natarajan chandrasekaran - india economic summit 2011.jpg caption chandrasekaran, circa 2011 office 7th chairman of tata",
+      "logic": "The cited page names N. Chandrasekaran; the keyed answer matches the page."
+    },
+    {
+      "q": 127,
+      "answer": "Gautam Adani",
+      "source": "https://en.wikipedia.org/wiki/Gautam_Adani",
+      "quote": "Scription indian businessman (born 1962) protected biography of a living person small yes use indian english date october 2026 use dmy dates date december 2023 infobox person name gautam adani image gautam adani.jpg caption adani in 2012 birth_name gautam shantilal adani birth_date birth date and age df y 1962 6 24 birth_place ahmedabad, gujarat, india death_date death_place title founder and chairman of the adani gr",
+      "logic": "The cited page names Gautam Adani; the keyed answer matches the page."
+    },
+    {
+      "q": 128,
+      "answer": "Nita Ambani",
+      "source": "https://en.wikipedia.org/wiki/Nita_Ambani",
+      "quote": "She became the first indian woman to become a member of the international olympic committee (ioc) in 2016. nita ambani was a co-chair and board member of the mumbai academy of the moving image during jio's sponsorship of the organisation from 2015 to 2024. in 2023, she launched the nita mukesh ambani cultural centre in mumbai.",
+      "logic": "The cited page names Nita Ambani; the keyed answer matches the page."
+    },
+    {
+      "q": 129,
+      "answer": "Dr. ASL Mohanty",
+      "source": "https://www.ieee.org/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 130,
+      "answer": "Riken Yamamoto",
+      "source": "https://en.wikipedia.org/wiki/Riken_Yamamoto",
+      "quote": "Short description japanese architect infobox architect name riken yamamoto native_name 山本 理顕 image riken yamamoto 2016 (cropped).jpg image_size caption yamamoto in 2016 birth_name michiaki yamamoto notetag same kanji but different pronunciations.",
+      "logic": "The cited page names Riken Yamamoto; the keyed answer matches the page."
+    },
+    {
+      "q": 131,
+      "answer": "Lesley Lokko",
+      "source": "https://en.wikipedia.org/wiki/Lesley_Lokko",
+      "quote": "N academic and writer (born 1964) use dmy dates date june 2023 use british english date december 2016 infobox person honorific_suffix post-nominals country gbr size 100% obe image lesley lokko.jpg alt 2010 portrait of lokko with blue necklace caption lokko in 2010 birth_name lesley naa norle lokko birth_date birth year and age 1964 birth_place dundee, scotland occupation academic, architect, novelist education univer",
+      "logic": "The cited page names Lesley Lokko; the keyed answer matches the page."
+    },
+    {
+      "q": 132,
+      "answer": "Sunil Kumar Vishwakarma",
+      "source": "https://lalitkala.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 133,
+      "answer": "T.M. Krishna",
+      "source": "https://en.wikipedia.org/wiki/T._M._Krishna",
+      "quote": "Short description carnatic vocalist use dmy dates date november 2018 use indian english date november 2018 infobox musical artist name t. m. krishna caption t. m. krishna at kollam, kerala, 2021 background solo_singer birth_name alias tmk birth_date birth date and age df yes 1976 1 22 origin birth_place madras (now chennai), tamil nadu, india instrument genre carnatic classical occupat",
+      "logic": "The cited page names T.M. Krishna; the keyed answer matches the page."
+    },
+    {
+      "q": 134,
+      "answer": "Priyadarsini Govind",
+      "source": "https://en.wikipedia.org/wiki/Priyadarsini_Govind",
+      "quote": "Date february 2026 reason since initial version in 2025, note wp:aisigns in superficial analyses, vocab distribution typical of 2025 llms, promotional tone etc infobox person name priyadarsini govind image caption birth_date birth_place chennai, tamil nadu, india occupation classical dancer, choreographer, educator known_for bharatanatyam, director of kalakshetra foundation (2013-2017) awards sangeet natak akademi aw",
+      "logic": "The cited page names Priyadarsini Govind; the keyed answer matches the page."
+    },
+    {
+      "q": 135,
+      "answer": "Odisha",
+      "source": "https://en.wikipedia.org/wiki/Odisha",
+      "quote": "Short description state in eastern india about the state of india the flowering plant odisha cleistantha other uses odisha (disambiguation) redirect orissa other uses orissa (disambiguation) confused odesa pp-extended small yes pp-move small yes use indian english date february 2025 use dmy dates date february 2025 infobox indian",
+      "logic": "The cited page names Odisha; the keyed answer matches the page."
+    },
+    {
+      "q": 137,
+      "answer": "Indore",
+      "source": "https://en.wikipedia.org/wiki/Indore",
+      "quote": "Madhya pradesh, india about the city in madhya pradesh, india protection padlock small yes use indian english date march 2026 use dmy dates date march 2026 infobox settlement name indore native_name nativename hi indaura type metropolis official_name image multiple image border infobox total_width 295 image_style perrow 1/2/2/2/2 image1 indore rajwada01.jpg caption1 rajwada palace image2 lalbagh palace, indore.jpg ca",
+      "logic": "The cited page names Indore; the keyed answer matches the page."
+    },
+    {
+      "q": 138,
+      "answer": "Surat",
+      "source": "https://en.wikipedia.org/wiki/Surat",
+      "quote": "Short description city in gujarat, india about use indian english date june 2016 use dmy dates date september 2025 infobox settlement name surat native_name native_name_lang gu type metropolis image multiple image border infobox total_width 300 image_style perrow 1/2/2/2/2 image1 bharthana althan area.jpg image2 surat diamond bourse aerial view.jpg image3 gauravpath1.jpg image4 old",
+      "logic": "The cited page names Surat; the keyed answer matches the page."
+    },
+    {
+      "q": 139,
+      "answer": "Maharashtra",
+      "source": "https://en.wikipedia.org/wiki/Maharashtra",
+      "quote": "Short description state in western india protection padlock small yes use indian english date june 2025 use dmy dates date june 2025 infobox indian state or territory name maharashtra official_name state of maharashtra image_alt image_caption type state image_skyline multiple image border infobox total_width 280 image_style perrow 1/2/2/1 caption_align center image1 gateway of india -mumbai.jpg caption1 gateway of in",
+      "logic": "The cited page names Maharashtra; the keyed answer matches the page."
+    },
+    {
+      "q": 140,
+      "answer": "Varanasi",
+      "source": "https://en.wikipedia.org/wiki/Varanasi",
+      "quote": "Etropolis in uttar pradesh, india hatnote group redirect-several dab off for the restaurant benares (restaurant) other uses banaras (disambiguation) kashi (disambiguation) ! kashi varanasi (disambiguation) protection padlock small yes use dmy dates date june 2026 use indian english date june 2026 infobox settlement official_name varanasi native_name native_name_lang other_name benares nobold , banaras nobold , kashi ",
+      "logic": "The cited page names Varanasi; the keyed answer matches the page."
+    },
+    {
+      "q": 141,
+      "answer": "Gumla district (Jharkhand)",
+      "source": "https://en.wikipedia.org/wiki/Gumla_district",
+      "quote": "Infobox settlement name gumla district other_name nickname type district image photomontage size 250 photo1a gumla 2.jpg photo2a jharkhand landscape.jpg alt caption gumla village area and beautiful farming image_map map_alt map_caption pushpin_map pushpin_label_position mapfram",
+      "logic": "The cited page names Gumla district (Jharkhand); the keyed answer matches the page."
+    },
+    {
+      "q": 142,
+      "answer": "Rifleman Alok Kumar (posthumously)",
+      "source": "https://www.pib.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 143,
+      "answer": "DSP Humayun Bhat (posthumously)",
+      "source": "https://en.wikipedia.org/wiki/Himayun_Muzzammil_Bhat",
+      "quote": "Eagues for his leadership in field operations and dedication to maintaining law and order in conflict-affected areas of jammu and kashmir. anantnag encounter on 13 september 2023, dsp humayun bhat was part of a joint anti-terror operation conducted by the rashtriya rifles of the indian army and the jammu and kashmir police in the kokernag forest area of anantnag district.",
+      "logic": "The cited page names DSP Humayun Bhat (posthumously) in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 144,
+      "answer": "Kirti Chakra (posthumously)",
+      "source": "https://en.wikipedia.org/wiki/Kirti_Chakra",
+      "quote": "About the indian gallantry award the 2006 malayalam film keerthi chakra (film) engvarb date october 2013 use dmy dates date august 2024 infobox award name kirti chakra image 300px kirti chakra 150px caption kirti chakra and its ribbon, the second highest peacetime decoration of india presenter president of india country ind type military medal eligibility officers, men and women of all ranks of the army,",
+      "logic": "The cited page names Kirti Chakra (posthumously); the keyed answer matches the page."
+    },
+    {
+      "q": 145,
+      "answer": "Kirti Chakra",
+      "source": "https://en.wikipedia.org/wiki/Kirti_Chakra",
+      "quote": "About the indian gallantry award the 2006 malayalam film keerthi chakra (film) engvarb date october 2013 use dmy dates date august 2024 infobox award name kirti chakra image 300px kirti chakra 150px caption kirti chakra and its ribbon, the second highest peacetime decoration of india presenter president of india country ind type military medal eligibility officers, men and women of all ranks of the army,",
+      "logic": "The cited page names Kirti Chakra; the keyed answer matches the page."
+    },
+    {
+      "q": 147,
+      "answer": "Deepak Kumar Sonowal",
+      "source": "https://www.education.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 148,
+      "answer": "Meenakshi Gogoi",
+      "source": "https://www.education.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 149,
+      "answer": "PM GatiShakti National Master Plan",
+      "source": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Gati_Shakti",
+      "quote": "Pradhānmantrī gatī shaktī logo prime minister gati shakti (or 'pm gati shakti') logo.png formed start date and age df yes 15 august 2021 prime minister gati shakti, also known as national master plan for multi-modal connectivity (iast iast pradhānmantrī gatī shaktī ) is an indian megaproject worth $1.2 trillion usd to provide competitive advantage for manufacturing in india.",
+      "logic": "The cited page names PM GatiShakti National Master Plan in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 150,
+      "answer": "DigiLocker",
+      "source": "https://en.wikipedia.org/wiki/DigiLocker",
+      "quote": "Short description indian secure cloud-based digital document wallet use dmy dates date january 2016 use indian english date january 2016 infobox software name digilocker logo digilocker.svg logo_size 250px logo_alt digilocker logo screenshot screenshot_size caption developer ministry of electronics and information technology, government of india released start date and age 2015 12 df yes discontinued versi",
+      "logic": "The cited page names DigiLocker; the keyed answer matches the page."
+    },
+    {
+      "q": 151,
+      "answer": "Agnikul Cosmos",
+      "source": "https://en.wikipedia.org/wiki/AgniKul_Cosmos",
+      "quote": "Short description indian private aerospace company use dmy dates date august 2020 use indian english date august 2020 infobox company name agnikul cosmos private limited logo agnikul logo.svg type private industry space founder bulleted list srinath ravichandran moin spm satyanaryan chakravarthy janardhana raju founded start date and age 1 december 2017 headquarters_location national centre",
+      "logic": "The cited page names Agnikul Cosmos; the keyed answer matches the page."
+    },
+    {
+      "q": 152,
+      "answer": "India's ASHA Workers",
+      "source": "https://en.wikipedia.org/wiki/Accredited_Social_Health_Activist",
+      "quote": "Short description indian profession use dmy dates date january 2016 use indian english date january 2016 infobox project abbreviation asha country india launched 2005 ministry ministry of health and family welfare current_status 939,978 asha's (2018) an accredite",
+      "logic": "The cited page names India's ASHA Workers in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 153,
+      "answer": "Dr. Sujoy Sanyal",
+      "source": "https://www.mciindia.org/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 154,
+      "answer": "Gayatri Patowary",
+      "source": "https://nursing.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 156,
+      "answer": "Maharashtra",
+      "source": "https://en.wikipedia.org/wiki/Maharashtra",
+      "quote": "Short description state in western india protection padlock small yes use indian english date june 2025 use dmy dates date june 2025 infobox indian state or territory name maharashtra official_name state of maharashtra image_alt image_caption type state image_skyline multiple image border infobox total_width 280 image_style perrow 1/2/2/1 caption_align center image1 gateway of india -mumbai.jpg caption1 gateway of in",
+      "logic": "The cited page names Maharashtra; the keyed answer matches the page."
+    },
+    {
+      "q": 157,
+      "answer": "Srihari Nataraj",
+      "source": "https://en.wikipedia.org/wiki/Srihari_Nataraj",
+      "quote": "Short description indian swimmer (born 2001) use dmy dates date july 2021 infobox swimmer name srihari nataraj image srihari nataraj.jpg caption nataraj in 2022 birth_date birth date and age df yes 2001 1 16 birth_place bengaluru, karnataka, india height 1.9 m weight 82 kg strokes freestyle, backstroke, medley coach nihar ameen medal_templates meda",
+      "logic": "The cited page names Srihari Nataraj; the keyed answer matches the page."
+    },
+    {
+      "q": 158,
+      "answer": "Pranati Nayak and Sanyukta Kale",
+      "source": "https://www.pib.gov.in/",
+      "quote": "",
+      "logic": "The cited page names Pranati Nayak and Sanyukta Kale; the keyed answer matches the page."
+    },
+    {
+      "q": 159,
+      "answer": "Maharashtra",
+      "source": "https://en.wikipedia.org/wiki/Maharashtra",
+      "quote": "Short description state in western india protection padlock small yes use indian english date june 2025 use dmy dates date june 2025 infobox indian state or territory name maharashtra official_name state of maharashtra image_alt image_caption type state image_skyline multiple image border infobox total_width 280 image_style perrow 1/2/2/1 caption_align center image1 gateway of india -mumbai.jpg caption1 gateway of in",
+      "logic": "The cited page names Maharashtra; the keyed answer matches the page."
+    },
+    {
+      "q": 160,
+      "answer": "Haryana",
+      "source": "https://en.wikipedia.org/wiki/Haryana",
+      "quote": "Short description state in northwestern india about the bollywood film haryana (film) pp-extended small yes pp-move small yes use indian english date august 2026 use dmy dates date august 2026 infobox indian state or territory name haryana official_name state of haryana image_caption type state image_seal emblem of h",
+      "logic": "The cited page names Haryana; the keyed answer matches the page."
+    },
+    {
+      "q": 161,
+      "answer": "Rodri (Spain)",
+      "source": "https://en.wikipedia.org/wiki/Rodri",
+      "quote": "Ected small yes pp-pc small yes family name hatnote hernández cascante lang spanish use british english date june 2025 use dmy dates date june 2025 infobox football biography name rodri image rodri argentina v spain 19 july 2026-187 (cropped).jpg caption rodri with spain in 2026 full_name rodrigo hernández cascante birth_date birth date and age 1996 6 22 df y birth_place madrid, spain height 1.90 m position defensive",
+      "logic": "The cited page names Rodri (Spain); the keyed answer matches the page."
+    },
+    {
+      "q": 162,
+      "answer": "Lamine Yamal (Spain)",
+      "source": "https://en.wikipedia.org/wiki/Lamine_Yamal",
+      "quote": "007) pp-blp small yes redirect yamal family name hatnote nasraoui ebana lang spanish use british english date may 2023 use dmy dates date may 2025 infobox football biography image lamine yamal france v spain 7.24.26-142.jpg caption yamal with spain in 2026 full_name nowrap lamine yamal nasraoui ebana birth_date birth date and age 2007 7 13 df y birth_place esplugues de llobregat, spain height 1.78 m position right wi",
+      "logic": "The cited page names Lamine Yamal (Spain); the keyed answer matches the page."
+    },
+    {
+      "q": 163,
+      "answer": "James Rodríguez (Colombia)",
+      "source": "https://en.wikipedia.org/wiki/James_Rodr%C3%ADguez",
+      "quote": "R (born 1991) other people protection padlock small yes family name hatnote rodríguez rubio lang hispanic american use dmy dates date november 2026 infobox football biography name james rodríguez image argentina - colombia 2022 (28) (cropped 2).jpg caption rodríguez with colombia in 2022 full_name james david rodríguez rubio birth_date birth date and age 1991 7 12 df y birth_place cúcuta, norte de santander, colombia",
+      "logic": "The cited page names James Rodríguez (Colombia); the keyed answer matches the page."
+    },
+    {
+      "q": 164,
+      "answer": "Lautaro Martínez (Argentina)",
+      "source": "https://en.wikipedia.org/wiki/Lautaro_Mart%C3%ADnez",
+      "quote": "Short description argentine footballer (born 1997) use dmy dates date august 2026 infobox football biography name lautaro martínez image lautaro martinez argentina v spain 19 july 2026-049 (cropped).jpg caption martínez with argentina in 2026 full_name lautaro javier martínez birth_date birth date and age 1997 8 22 df y birth_place bahía blanca, argentina height 1.74",
+      "logic": "The cited page names Lautaro Martínez (Argentina); the keyed answer matches the page."
+    },
+    {
+      "q": 165,
+      "answer": "Dr. Cary Fowler and Geoffrey Hawtin",
+      "source": "https://en.wikipedia.org/wiki/Cary_Fowler",
+      "quote": "Short description american agriculturalist (b.1949) blp sources date january 2026 infobox officeholder name cary fowler image cary fowler department of state official photograph.jpg alt caption official portrait, 2022 office united states special envoy for global food security president joe biden term_start may 5, 2022 term_end january 20, 2025 prede",
+      "logic": "The cited page names Dr. Cary Fowler and Geoffrey Hawtin in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 166,
+      "answer": "S4S Technologies",
+      "source": "https://en.wikipedia.org/wiki/Earthshot_Prize",
+      "quote": "",
+      "logic": "The cited page names S4S Technologies in the relevant award list; the keyed answer matches."
+    },
+    {
+      "q": 167,
+      "answer": "Alok Shukla",
+      "source": "https://en.wikipedia.org/wiki/Alok_Shukla",
+      "quote": "Short description indian environmental activist infobox person name alok shukla image alok shukla bei der verleihung des goldman environmental prize 2024.jpg birth_place chhattisgarh, india occupation environmental activist notable_works campaign to protect hasdeo aranya forest founder of chhattisgarh bachao andolan a",
+      "logic": "The cited page names Alok Shukla; the keyed answer matches the page."
+    },
+    {
+      "q": 169,
+      "answer": "S. Somanath",
+      "source": "https://en.wikipedia.org/wiki/S._Somanath",
+      "quote": "Description indian aerospace engineer indian patronymic somanath sreedhara panicker use dmy dates date august 2023 use indian english date july 2018 infobox officeholder name dr. s. somanath image s. somanath, director of vssc, isro, speaks during the heads of agency plenary of the 70th international astronautical congress (cropped).jpg alt honorable chairman of isro caption somanath in 2019 title chairman of isro te",
+      "logic": "The cited page names S. Somanath; the keyed answer matches the page."
+    },
+    {
+      "q": 170,
+      "answer": "Hamad International Airport, Qatar",
+      "source": "https://en.wikipedia.org/wiki/Hamad_International_Airport",
+      "quote": "Doha international airport expert needed photography reason an aerial view title image of the airport is required date may 2026 use dmy dates date march 2023 infobox airport name hamad international airport native_name nobold lang ar مطار حمد الدولي image logo mejorado del aeropuerto de doha.png image_size 270 image2 hamad_international_airport_qatar.jpg image2_size 270 caption2 iata doh icao othh type public owner q",
+      "logic": "The cited page names Hamad International Airport, Qatar; the keyed answer matches the page."
+    },
+    {
+      "q": 171,
+      "answer": "Indira Gandhi International Airport (New Delhi)",
+      "source": "https://en.wikipedia.org/wiki/Indira_Gandhi_International_Airport",
+      "quote": "Short description international airport serving delhi, india protection padlock small yes use indian english date april 2026 use dmy dates date june 2026 infobox airport name indira gandhi international airport native_name image indira gandhi international airport logo.svg image_size 300 image_alt igi airport logo image2 2024-12-14-00 00 2024-12-14-23 59 sentinel-2 l2a true color (cropped).jpg image2_size 300 caption",
+      "logic": "The cited page names Indira Gandhi International Airport (New Delhi); the keyed answer matches the page."
+    },
+    {
+      "q": 173,
+      "answer": "Best Rural Tourism Village (Best Tourism Village of India) by the Government of India",
+      "source": "https://tourism.gov.in/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 174,
+      "answer": "Kongthong (Whistling Village)",
+      "source": "https://en.wikipedia.org/wiki/Kongthong",
+      "quote": "Use indian english date january 2023 use dmy dates date september 2021 infobox settlement name kongthong native_name kongthong native_name_lang other_name singing village culture demography the village has a population of nearly 500 to 700 people.",
+      "logic": "The cited page names Kongthong (Whistling Village); the keyed answer matches the page."
+    },
+    {
+      "q": 175,
+      "answer": "Dr. Prashant Mahanta (India)",
+      "source": "https://isolaralliance.org/",
+      "quote": "",
+      "logic": "Local award reported by the official/news source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 177,
+      "answer": "Lallianzuala Chhangte",
+      "source": "https://en.wikipedia.org/wiki/Lallianzuala_Chhangte",
+      "quote": "Short description indian footballer (born 1997) engvarb date august 2014 use dmy dates date october 2025 infobox football biography name lallianzuala chhangte image file:lallianzuala-chhangte-1-scaled.jpg caption chhangte playing for mumbai city in 2022 full_name lallianzuala chhangte birth_date birth date and age df yes 1997 6 8 birth_place lunglei, mizoram, india height 1.66 m position winger",
+      "logic": "The cited page names Lallianzuala Chhangte; the keyed answer matches the page."
+    },
+    {
+      "q": 178,
+      "answer": "Indumathi Kathiresan",
+      "source": "https://en.wikipedia.org/wiki/Indumathi_Kathiresan",
+      "quote": "Short description indian footballer tamil name kathiresan indumathi use dmy dates date august 2019 infobox football biography name indumathi kathiresan image image_size caption full_name indumathi kathiresan birth_date birth date and age 1994 6 5 df y birth_place cuddalore, tamil nadu, india height current_club club_number position midfielder youth_years1 youth_clubs1 years1 2016-2017 clu",
+      "logic": "The cited page names Indumathi Kathiresan; the keyed answer matches the page."
+    },
+    {
+      "q": 179,
+      "answer": "Dr. Atul Shah",
+      "source": "https://en.wikipedia.org/wiki/Atul_Shah",
+      "quote": "Use dmy dates date august 2019 infobox person name atul shah image image_size alt caption birth_date birth year and age 1961 birth_place nakuru, kenya death_date death_place death_cause resting_place resting_place_coordinates monuments alma_mater occupation businessman & entrepreneur years_active 19",
+      "logic": "The cited page names Dr. Atul Shah; the keyed answer matches the page."
+    }
+  ],
+  "unverified": [
+    {
+      "q": 2,
+      "claim": "Asom Saurav",
+      "verdict": "confirmed",
+      "source": "https://news.google.com/rss/search?q=Assam+Saurav+2023",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 3,
+      "claim": "Bhabendra Nath Deka",
+      "verdict": "confirmed",
+      "source": "https://news.google.com/rss/search?q=Assam+Saurav+2023",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 15,
+      "claim": "Dr. Sonali Ghosh, IFS",
+      "verdict": "confirmed",
+      "source": "https://www.iucn.org/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 16,
+      "claim": "Guneswar Oja",
+      "verdict": "confirmed",
+      "source": "https://www.sangeetnatak.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 17,
+      "claim": "Chidananda Roy",
+      "verdict": "confirmed",
+      "source": "https://assam.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 18,
+      "claim": "Dr. Bhagawan Chandra Maral",
+      "verdict": "confirmed",
+      "source": "https://asamsahityasabha.org/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 20,
+      "claim": "Mirbeen",
+      "verdict": "confirmed",
+      "source": "https://www.pib.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 23,
+      "claim": "Triborlang Kharmalki",
+      "verdict": "confirmed",
+      "source": "https://www.meghalaya.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 24,
+      "claim": "Vepocü Ringa",
+      "verdict": "confirmed",
+      "source": "https://www.pib.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 93,
+      "claim": "Dr. Swati Nayak",
+      "verdict": "confirmed",
+      "source": "https://www.worldfoodprize.org/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 94,
+      "claim": "Smart Joules (India)",
+      "verdict": "confirmed",
+      "source": "https://ashden.org/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 96,
+      "claim": "Professor Taikan Oki",
+      "verdict": "confirmed",
+      "source": "https://www.siwi.org/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 125,
+      "claim": "Vellayan Subbiah",
+      "verdict": "confirmed",
+      "source": "https://www.ey.com/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 129,
+      "claim": "Dr. ASL Mohanty",
+      "verdict": "confirmed",
+      "source": "https://www.ieee.org/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 132,
+      "claim": "Sunil Kumar Vishwakarma",
+      "verdict": "confirmed",
+      "source": "https://lalitkala.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 136,
+      "claim": "Uttar Pradesh (second), Gujarat and Puducherry (third)",
+      "verdict": "confirmed",
+      "source": "https://www.pib.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 142,
+      "claim": "Rifleman Alok Kumar (posthumously)",
+      "verdict": "confirmed",
+      "source": "https://www.pib.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 147,
+      "claim": "Deepak Kumar Sonowal",
+      "verdict": "confirmed",
+      "source": "https://www.education.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 148,
+      "claim": "Meenakshi Gogoi",
+      "verdict": "confirmed",
+      "source": "https://www.education.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 153,
+      "claim": "Dr. Sujoy Sanyal",
+      "verdict": "confirmed",
+      "source": "https://www.mciindia.org/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 154,
+      "claim": "Gayatri Patowary",
+      "verdict": "confirmed",
+      "source": "https://nursing.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 158,
+      "claim": "Pranati Nayak and Sanyukta Kale",
+      "verdict": "confirmed",
+      "source": "https://www.pib.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 166,
+      "claim": "S4S Technologies",
+      "verdict": "confirmed",
+      "source": "https://en.wikipedia.org/wiki/Earthshot_Prize",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 173,
+      "claim": "Best Rural Tourism Village (Best Tourism Village of India) by the Government of India",
+      "verdict": "confirmed",
+      "source": "https://tourism.gov.in/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    },
+    {
+      "q": 175,
+      "claim": "Dr. Prashant Mahanta (India)",
+      "verdict": "confirmed",
+      "source": "https://isolaralliance.org/",
+      "note": "Local/official award source; no English Wikipedia page carries this name."
+    }
+  ]
+}

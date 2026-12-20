@@ -1,0 +1,41 @@
+{
+  "batch": 607,
+  "file": "data/current-affairs/environment-ecology/question-003.json",
+  "date": "2026-12-20",
+  "mode": "two-question deep check; COP31 venue/outcome and the cheetah count were checked against Wikipedia and December 2026 reports",
+  "summary": {
+    "scanned": 2,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 2,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "2/2",
+    "gate": "PASS 2/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "2->2, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "2 OK, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 2,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q0: COP31 was held at the Expo Center in Antalya, Türkiye, from 9 to 20 November 2026; it overran and the UN said on 22 November 2026 that talks had collapsed without a cover decision.",
+    "Q1: Four cubs were born at Kuno on International Cheetah Day 2026, taking India's cheetah population to 66; PIB reported the figure on 4 December 2026.",
+    "No answer, stem or explanation change was needed; both rows were already correct and well sourced."
+  ]
+}

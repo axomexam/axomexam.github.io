@@ -1,0 +1,25 @@
+{
+  "batch": 610,
+  "file": "data/current-affairs/important-days-themes/question-003.json",
+  "questions": 2,
+  "verified_on": "2026-12-20",
+  "method": "Wikipedia page check plus UN/December 2026 reporting for the 2026 theme and the 55th Vijay Diwas.",
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/Human_Rights_Day",
+      "quote": "Human Rights Day (HRD) is celebrated annually around the world on 10 December.",
+      "answer": "Making Humanity Together",
+      "logic": "The page carries the 2026 theme 'Making Humanity Together'; the UN page for 10 December 2026 and the African Union commemoration use the same theme."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/Victory_Day_(Bangladesh)",
+      "quote": "is a national holiday in Bangladesh celebrated on 16 December to commemorate the Pakistani defeat in the Bangladesh Liberation War.",
+      "logic": "The surrender was signed on 16 December 1971; the observance on 16 December 2026 is the 55th anniversary, so 2026 - 1971 = 55 years.",
+      "answer": "55 years"
+    }
+  ],
+  "corrected": [],
+  "unverified": []
+}
