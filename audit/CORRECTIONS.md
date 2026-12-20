@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 581 | 352 | 26326 | 996 | 6503 | 20927 | 1045 |
+| 582 | 353 | 26576 | 997 | 6528 | 21177 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -592,6 +592,7 @@ every change, question by question with the old text and the new text, is in
 | 580 | `nuclear-physics.json` | 250 | 1 | 18 | 250 | 0 |
 | 581 | `optics.json` | 250 | 0 | 51 | 250 | 0 |
 | 582 | `organic-chemistry.json` | 250 | 1 | 53 | 250 | 0 |
+| 583 | `physical-chemistry.json` | 250 | 1 | 25 | 250 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1872,6 +1873,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 582 — `organic-chemistry.json`**
+
+_no note recorded_
+
+**Batch 583 — `physical-chemistry.json`**
 
 _no note recorded_
 
