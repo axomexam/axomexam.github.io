@@ -923,6 +923,10 @@ function examQuestionTotal() {
    the hydrated page from disagreeing. */
 function homepageQuestionTotal() {
   const counts = readJSON(path.join(ROOT, "data", "counts.json")) || {};
+
+  /* Raw entry count across every question file under data/. */
+  if (typeof counts.questionsTotal === "number") return counts.questionsTotal;
+
   let total = 0;
 
   const tc = counts.topicCounts;
