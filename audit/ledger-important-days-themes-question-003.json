@@ -1,0 +1,41 @@
+{
+  "batch": 610,
+  "file": "data/current-affairs/important-days-themes/question-003.json",
+  "date": "2026-12-20",
+  "mode": "two-question deep check; 2026 theme and 55th Vijay Diwas checked against Wikipedia and December 2026 reporting",
+  "summary": {
+    "scanned": 2,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 1,
+    "already_correct": 1,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "2/2",
+    "gate": "PASS 2/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "2->2, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "2 OK, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 2,
+    "verified_quotes": "2 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q0 Human Rights Day 2026 theme: Making Humanity Together; UN and African Union use the same wording.",
+    "Q1 Vijay Diwas 2026: 55 years after the 16 December 1971 surrender in Dhaka.",
+    "Q1's English explanation said 55th anniversary but not 55 years, so it was extended with the keyed figure."
+  ]
+}
