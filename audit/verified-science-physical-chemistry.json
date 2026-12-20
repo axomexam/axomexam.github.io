@@ -485,11 +485,11 @@
   },
   {
    "q": 51,
-   "answer": "The energy released when ions combine to form a crystal lattice.",
-   "source": "https://en.wikipedia.org/wiki/Ionic_bonding",
-   "quote": "pauling's rules provide guidelines for predicting and rationalizing the crystal structures of ionic crystals strength of the bonding main lattice energy for a solid crystalline ionic compound the enthalpy change in forming the solid from gaseous ions is termed the lattice energy.",
+   "answer": "The energy required to separate one mole of an ionic crystal into its gaseous ions.",
+   "source": "https://en.wikipedia.org/wiki/Lattice_energy",
+   "quote": "as the energy required to convert the crystal into infinitely separated gaseous ions in vacuum, an endothermic process.",
    "verdict": "confirmed",
-   "note": "Ionic bond"
+   "note": "Lattice energy"
   },
   {
    "q": 52,
@@ -893,9 +893,9 @@
   },
   {
    "q": 102,
-   "answer": "The movement of solvent from a region of lower concentration to higher concentration through a semipermeable membrane.",
+   "answer": "The movement of solvent from a region of lower solute concentration to higher solute concentration through a semipermeable membrane.",
    "source": "https://en.wikipedia.org/wiki/Osmosis",
-   "quote": "short description movement of molecules to lower concentration other uses pp small yes pp-move use dmy dates date december 2020 thumb 400px right the process of osmosis over a [[semipermeable membrane.",
+   "quote": "when a cell is submerged in water, the water molecules pass through the cell membrane from an area of low solute concentration to high solute concentration.",
    "verdict": "confirmed",
    "note": "Osmosis"
   },
@@ -2029,11 +2029,11 @@
   },
   {
    "q": 244,
-   "answer": "1 atmosphere pressure and 25°C (298 K).",
-   "source": "https://en.wikipedia.org/wiki/Thermodynamics",
-   "quote": "the earth's atmosphere is often used as a pressure reservoir.",
+   "answer": "25°C (298 K).",
+   "source": "https://en.wikipedia.org/wiki/Standard_temperature_and_pressure",
+   "quote": "short description reference values for temperature and pressure distinguish standard sea-level conditions for the conditions used in thermodynamic evaluations standard state standard temperature and pressure (stp), or st",
    "verdict": "confirmed",
-   "note": "Thermodynamics"
+   "note": "Standard temperature and pressure"
   },
   {
    "q": 245,
@@ -2157,6 +2157,33 @@
    "source": "https://en.wikipedia.org/wiki/Le_Chatelier%27s_principle",
    "quote": "chemistry effects of change in concentration changing the concentration of a chemical will shift the equilibrium to the side (reactants or products) that would counter that change in concentration.",
    "why": "rule A: answer text was printed in the stem"
+  },
+  {
+   "q": 51,
+   "was": "The energy released when ions combine to form a crystal lattice.",
+   "now": "The energy required to separate one mole of an ionic crystal into its gaseous ions.",
+   "answer": "The energy required to separate one mole of an ionic crystal into its gaseous ions.",
+   "source": "https://en.wikipedia.org/wiki/Lattice_energy",
+   "quote": "as the energy required to convert the crystal into infinitely separated gaseous ions in vacuum, an endothermic process.",
+   "why": "lattice energy sign convention"
+  },
+  {
+   "q": 102,
+   "was": "... lower concentration to higher concentration ...",
+   "now": "... lower solute concentration to higher solute concentration ...",
+   "answer": "The movement of solvent from a region of lower solute concentration to higher solute concentration through a semipermeable membrane.",
+   "source": "https://en.wikipedia.org/wiki/Osmosis",
+   "quote": "when a cell is submerged in water, the water molecules pass through the cell membrane from an area of low solute concentration to high solute concentration.",
+   "why": "omitted solute qualifier"
+  },
+  {
+   "q": 244,
+   "was": "What is the standard state condition? 1 atm and 25°C",
+   "now": "What temperature is usually used in thermochemical tables? 25°C (298 K)",
+   "answer": "25°C (298 K).",
+   "source": "https://en.wikipedia.org/wiki/Standard_temperature_and_pressure",
+   "quote": "short description reference values for temperature and pressure distinguish standard sea-level conditions for the conditions used in thermodynamic evaluations standard state standard temperature and pressure (stp), or st",
+   "why": "standard state is 1 bar and has no fixed temperature"
   }
  ],
  "bulk_corrections": [

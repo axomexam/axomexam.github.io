@@ -54,5 +54,16 @@ verify_quotes       250 OK, 0 PART, 0 MISS, 0 ERR
 deep_check          250 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY
 ```
 
-Pass B found one wrong key and one double-definition pair. The second
-independent scan found no further wrong key.
+## Second independent scan
+
+The second pass re-solved all 250 questions from the options with the key
+hidden and checked definitions, not only whether the answer appeared on a page.
+
+| Q | Problem | Fix |
+|---|---|---|
+| 51 | Lattice energy was worded as energy released on formation; the IUPAC definition is the energy required to separate the crystal into gaseous ions | Option and answer now use the separation definition, matching Q243 |
+| 102 | Osmosis said "lower concentration to higher concentration" without naming the solute | Option now says lower solute concentration to higher solute concentration |
+| 244 | Standard state was given as 1 atm and 25°C; standard state uses 1 bar and has no fixed temperature | Question now asks the usual thermochemical-table temperature, 25°C (298 K) |
+
+Q77 remains the only hard wrong key. Q51 and Q244 were conceptual/definition
+defects; Q102 was a missing qualifier. No further wrong key was found.
