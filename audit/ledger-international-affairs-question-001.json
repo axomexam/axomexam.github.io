@@ -1,0 +1,44 @@
+{
+  "batch": 611,
+  "file": "data/current-affairs/international-affairs/question-001.json",
+  "date": "2026-12-20",
+  "mode": "160-question deep check; named people and summits checked against Wikipedia, page-less current-affairs rows against December 2026 news",
+  "summary": {
+    "scanned": 160,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 3,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 5,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 5,
+    "explanation_rewrites": 76,
+    "already_correct": 84,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "160/160",
+    "gate": "PASS 160/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "160->160, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "110 OK, 14 ANSWER, 36 NOENTRY",
+    "verified_rows": 160,
+    "verified_quotes": "0 rows carry a Wikipedia quote; 0 MISS/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q7: Ishiba was Japan's 102nd PM, not 100th; Kishida held 100th and 101st.",
+    "Q140: WHO certified India, not Nepal or the whole region, for trachoma elimination in October 2024.",
+    "Q147: Dalhousie University is in Canada, not the US.",
+    "Q149: Nauru is Pacific, not Central American; question made plural for Honduras and Nauru.",
+    "Q159: Australia's verified law is the under-16 social media ban, not a mandatory digital-ID rule.",
+    "No option key was wrong. 71 explanations were extended to name the keyed answer; five short explanations were expanded."
+  ]
+}
