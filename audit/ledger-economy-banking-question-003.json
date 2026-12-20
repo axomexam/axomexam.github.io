@@ -1,0 +1,41 @@
+{
+  "batch": 604,
+  "file": "data/current-affairs/economy-banking/question-003.json",
+  "date": "2026-12-20",
+  "mode": "two-question deep scan against December 2026 GST and RBI releases",
+  "summary": {
+    "scanned": 2,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 0,
+    "already_correct": 2,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "2/2; GST ₹2.16 lakh crore and forex USD 698.59 billion both confirmed",
+    "gate": "PASS 2/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "2->2, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 2 NOENTRY; both rows are December 2026 news releases with no matching Wikipedia sentence",
+    "verified_rows": 2,
+    "verified_quotes": "0 OK, 0 PART, 0 MISS, 0 ERR; news rows carry no invented quote",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Ministry of Finance data, 1 December 2026: gross GST collections rose 27.2% to about ₹2.16 lakh crore in November 2026; net collections grew 16.8%.",
+    "RBI weekly statistical supplement, reported 11 December 2026: forex reserves fell USD 802 million to USD 698.59 billion; foreign currency assets declined while gold reserves rose USD 4.74 billion.",
+    "No question, answer or explanation needed a change."
+  ]
+}
