@@ -12,6 +12,7 @@
        "examsTotal": N,
        "mockTotal": N,
        "questionsTotal": N,
+       "pdfsTotal": N,
        "topicsTotal": N
      }
 
@@ -76,6 +77,27 @@ function questionBankLength(data) {
 /* Raw entry count for the hero: every question-answer entry under data/,
    including questions that mock sets reuse from the core banks. The
    deduplicated mockTotal stays in the manifest for other consumers. */
+/* Distinct PDF documents under data/. The same note can be served from
+   both data/pdfs and data/download, so count each filename once. */
+function countUniquePdfs() {
+  const names = new Set();
+  const walk = (dir) => {
+    let entries = [];
+    try {
+      entries = fs.readdirSync(dir, { withFileTypes: true });
+    } catch (e) {
+      return;
+    }
+    for (const entry of entries) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) walk(full);
+      else if (/\.pdf$/i.test(entry.name)) names.add(entry.name.toLowerCase());
+    }
+  };
+  walk(SAMPLE);
+  return names.size;
+}
+
 function countAllQuestionEntries() {
   let total = 0;
   const walk = (dir) => {
@@ -277,6 +299,7 @@ const topicsTotal = practiceTopicCount + examTopicCount + caTopicCount + trendin
    ------------------------------------------------------------------ */
 const mockTotal = mockQuestionsNotInCore(ROOT);
 const questionsTotal = countAllQuestionEntries();
+const pdfsTotal = countUniquePdfs();
 
 /* ------------------------------------------------------------------ */
 const output = {
@@ -286,6 +309,7 @@ const output = {
   examsTotal,
   mockTotal,
   questionsTotal,
+  pdfsTotal,
   topicsTotal,
 };
 
@@ -298,5 +322,5 @@ console.log(
   ` (practice ${practiceTopicCount} + exam ${examTopicCount} + ` +
   `current-affairs ${caTopicCount} + trending ${trendingTopicCount}), ` +
   `mockTotal=${mockTotal} new mock-test questions, ` +
-  `questionsTotal=${questionsTotal} entries`
+  `questionsTotal=${questionsTotal} entries, pdfsTotal=${pdfsTotal} PDFs`
 );

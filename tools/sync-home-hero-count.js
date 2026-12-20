@@ -80,7 +80,8 @@ function homepageTotals() {
     const topics = typeof counts.topicsTotal === "number"
       ? counts.topicsTotal
       : Object.keys(counts.topicCounts || {}).length;
-    return { questions: counts.questionsTotal, topics, pdfs: PDF_NOTE_COUNT };
+    const pdfs = typeof counts.pdfsTotal === "number" ? counts.pdfsTotal : PDF_NOTE_COUNT;
+    return { questions: counts.questionsTotal, topics, pdfs };
   }
 
   let questions = 0;
@@ -118,7 +119,8 @@ function homepageTotals() {
       ? counts.topicsTotal
       : Object.keys(topicCounts).length + trendingFiles.length;
 
-  return { questions, topics, pdfs: PDF_NOTE_COUNT };
+  const pdfs = typeof counts.pdfsTotal === "number" ? counts.pdfsTotal : PDF_NOTE_COUNT;
+  return { questions, topics, pdfs };
 }
 
 function fmt(n) {

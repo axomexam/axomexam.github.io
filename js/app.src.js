@@ -33,6 +33,7 @@
     examTotalPromise: null,
     counts: null,
     questionsTotal: 0,
+    pdfsTotal: 0,
     topicsTotal: 0,
     mockTotal: 0,
     caCounts: null,
@@ -1156,6 +1157,9 @@
     if (typeof counts.questionsTotal === "number") {
       state.questionsTotal = counts.questionsTotal;
     }
+    if (typeof counts.pdfsTotal === "number") {
+      state.pdfsTotal = counts.pdfsTotal;
+    }
 
     /* Topic total across every library (practice + exam books + current
        affairs + trending). The practice-library index alone never moved when
@@ -2005,7 +2009,7 @@
     const totalTopics = state.topicsTotal || state.topicIndex.length;
     /* Only real downloadable PDF files count here; every other study
        resource on the site is an HTML page, not a PDF. */
-    const totalPdfs = PDF_NOTE_COUNT;
+    const totalPdfs = state.pdfsTotal || PDF_NOTE_COUNT;
     const trending = trendingTopics(state.topicIndex).slice(0, typeof CONFIG !== "undefined" ? CONFIG.TRENDING_COUNT : 6);
 
     const seoCopy = contentAs
@@ -5878,7 +5882,7 @@
     }
     const pdfEl = $("#stat-total-pdfs");
     if (pdfEl) {
-      pdfEl.textContent = `${PDF_NOTE_COUNT}+`;
+      pdfEl.textContent = `${state.pdfsTotal || PDF_NOTE_COUNT}+`;
     }
     const topicsEl = $("#stat-total-topics");
     if (topicsEl) {
