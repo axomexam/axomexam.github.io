@@ -1,0 +1,32 @@
+{
+  "batch": 609,
+  "file": "data/current-affairs/important-days-themes/question-002.json",
+  "questions": 3,
+  "verified_on": "2026-12-20",
+  "method": "Wikipedia page check for Constitution Day and Navy Day; Verghese Kurien page plus PIB/DD News for National Milk Day.",
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/Constitution_Day_(India)",
+      "quote": "is celebrated in India on 26 November every year to commemorate the adoption of the Constitution of India.",
+      "answer": "26 November",
+      "logic": "The page gives 26 November 1949 as the adoption date and 26 January 1950 as the commencement date; the keyed date is the adoption anniversary."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/Verghese_Kurien",
+      "quote": "Verghese Kurien (26 November 1921 – 9 September 2012) was an Indian dairy engineer and social entrepreneur.",
+      "answer": "Dr Verghese Kurien",
+      "logic": "Kurien was born on 26 November 1921 and led the White Revolution and Operation Flood; National Milk Day marks that birth anniversary."
+    },
+    {
+      "q": 2,
+      "source": "https://en.wikipedia.org/wiki/Navy_Day_(India)",
+      "quote": "Navy Day in India is celebrated on 4 December every year to recognize the achievements of the Indian Navy and its role in the country.",
+      "answer": "4 December",
+      "logic": "The page ties 4 December 1971 to Operation Trident, when the Indian Navy attacked Karachi harbour; the keyed date matches."
+    }
+  ],
+  "corrected": [],
+  "unverified": []
+}

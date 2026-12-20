@@ -1,0 +1,42 @@
+{
+  "batch": 609,
+  "file": "data/current-affairs/important-days-themes/question-002.json",
+  "date": "2026-12-20",
+  "mode": "three-question deep check against Wikipedia and PIB/DD News",
+  "summary": {
+    "scanned": 3,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 0,
+    "explanation_rewrites": 2,
+    "already_correct": 1,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "3/3",
+    "gate": "PASS 3/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "3->3, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "3 OK, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 3,
+    "verified_quotes": "3 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q0 Constitution Day: 26 November; adopted 26 November 1949, in force 26 January 1950.",
+    "Q1 National Milk Day: Dr Verghese Kurien, born 26 November 1921; PIB/DD News mark the day in 2026.",
+    "Q2 Navy Day: 4 December, marking Operation Trident in the 1971 war.",
+    "No key changed. Q0's Assamese explanation was a 95-character tautology and Q2's English explanation did not name the date; both were extended."
+  ]
+}
