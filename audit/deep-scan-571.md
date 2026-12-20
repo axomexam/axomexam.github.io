@@ -1,9 +1,9 @@
 # Deep scan 571 — `data/content/science/electromagnetism.json`
 
-250 questions, 8 categories, 1,000 options. Two passes. Pass 1 solved every
+250 questions, 8 categories, 1,000 options. Three passes. Pass 1 solved every
 question from the stem and options, then compared the key with the derived answer
-and a Wikipedia source. Pass 2 re-read every statement for exactness, not only
-the key, and found 7 over-general or ambiguous claims.
+and a Wikipedia source. Pass 2 re-read every statement for exactness. Pass 3
+checked every option for a second correct answer, not just the key.
 
 ## Category coverage
 
@@ -22,8 +22,17 @@ the key, and found 7 over-general or ambiguous claims.
 
 No key letter changed. All 250 keyed answers matched the independently derived
 answer. Pass 2 found three answers that were factually incomplete and four stems
-that were ambiguous; those are listed below. One key moved position only: Q174 Weber moved from D to A to break a run
+that were ambiguous. Pass 3 found two questions with a second correct option and
+one sine-only formula used as a general one; all are listed below. One key moved position only: Q174 Weber moved from D to A to break a run
 of six D answers. The answer text did not change.
+
+## Third pass: second-correct options
+
+| Q | Problem | Fix | Source |
+|---|---|---|---|
+| 67 | Option D "change in kinetic energy" was also true by the work-energy theorem | Option D is now "the change in electric potential between the points", which is work per unit charge, not total work | Electric potential energy |
+| 208 | Vrms = V0/sqrt(2) was stated for any waveform | Stem now says "For a sinusoidal waveform" | Root mean square |
+| 232 | Radio waves are also used in MRI, so "medical imaging" had two correct options | Stem now asks about bone imaging in a hospital X-ray unit | X-ray |
 
 ## Second pass: exactness corrections
 

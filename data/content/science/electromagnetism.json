@@ -2039,14 +2039,14 @@
           "as": "সদায় শূন্য"
         },
         {
-          "en": "The change in kinetic energy of the charge",
-          "as": "আধানৰ গতিশক্তিৰ পৰিৱৰ্তন"
+          "en": "The change in electric potential between the points",
+          "as": "বিন্দু দুটাৰ মাজৰ বৈদ্যুতিক বিভৱৰ পৰিৱৰ্তন"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The work done by the conservative electric field equals the decrease in the potential energy of the charge. In electric field and potential, this follows from the defining relation, and the keyed answer is The decrease in potential energy of the charge.",
-        "as": "সংৰক্ষণশীল বৈদ্যুতিক ক্ষেত্ৰই কৰা কাম আধানৰ স্থিতিশক্তিৰ হ্ৰাসৰ সমান। বৈদ্যুতিক ক্ষেত্ৰ আৰু বিভৱত এইটো সংজ্ঞাসূত সম্পৰ্কৰ পৰা পোৱা যায়, আৰু শুদ্ধ উত্তৰটো আধানৰ স্থিতিশক্তিৰ হ্ৰাস।"
+        "en": "The work done by the electric field equals the decrease in the charge's potential energy; potential difference is work per unit charge, not total work.",
+        "as": "বৈদ্যুতিক ক্ষেত্ৰই কৰা কাম আধানৰ বিভৱ শক্তিৰ হ্ৰাসৰ সমান; বিভৱ পাৰ্থক্য হৈছে প্ৰতি একক আধানৰ কাম, মুঠ কাম নহয়।"
       }
     },
     {
@@ -6251,8 +6251,8 @@
     },
     {
       "category": "AC Circuits and Electromagnetic Waves",
-      "question_en": "What is the relation between RMS and peak voltage?",
-      "question_as": "RMS আৰু শিখৰ ভল্টেজৰ মাজৰ সম্পৰ্ক কি?",
+      "question_en": "For a sinusoidal waveform, what is the relation between RMS and peak voltage?",
+      "question_as": "চাইনাছীয় তৰংগৰ বাবে RMS আৰু শিখৰ ভল্টেজৰ মাজৰ সম্পৰ্ক কি?",
       "answer_en": "Vrms = V0 / sqrt(2)",
       "answer_as": "Vrms = V₀/√2",
       "options": [
@@ -6275,8 +6275,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The RMS voltage is the peak voltage divided by the square root of two. In AC circuits and electromagnetic waves, this follows from the defining relation, and the keyed answer is Vrms = V0 / sqrt(2).",
-        "as": "RMS ভল্টেজ হৈছে শিখৰ ভল্টেজক দুইৰ বৰ্গমূলৰে হৰণ কৰি পোৱা মান। এচি বৰ্তনী আৰু তড়িৎ-চুম্বকীয় তৰংগত এইটো সংজ্ঞাসূত সম্পৰ্কৰ পৰা পোৱা যায়, আৰু শুদ্ধ উত্তৰটো Vrms = V₀/√2।"
+        "en": "For a sine wave, the RMS voltage is the peak voltage divided by the square root of two, Vrms = V0 / sqrt(2).",
+        "as": "চাইনাছ তৰংগৰ বাবে RMS ভল্টেজ শিখৰ ভল্টেজক দুইৰ বৰ্গমূলৰে হৰণ কৰি পোৱা যায়, Vrms = V0 / √2।"
       }
     },
     {
@@ -6971,8 +6971,8 @@
     },
     {
       "category": "AC Circuits and Electromagnetic Waves",
-      "question_en": "Which electromagnetic radiation is used for medical imaging?",
-      "question_as": "চিকিৎসা চিত্ৰণত কোন তড়িৎ-চুম্বকীয় বিকিৰণ ব্যৱহাৰ হয়?",
+      "question_en": "Which electromagnetic radiation is used to image bones in a hospital X-ray unit?",
+      "question_as": "চিকিৎসালয়ৰ এক্স-ৰে ইউনিটত হাড়ৰ ছবি ল'বলৈ কোনটো বৈদ্যুতচুম্বকীয় বিকিৰণ ব্যৱহাৰ কৰা হয়?",
       "answer_en": "X-rays",
       "answer_as": "এক্স-ৰশ্মি",
       "options": [
@@ -6995,8 +6995,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "X-rays can penetrate body tissues and are used to image bones and internal structures. In AC circuits and electromagnetic waves, this follows from the defining relation, and the keyed answer is X-rays.",
-        "as": "এক্স-ৰশ্মিয়ে শৰীৰৰ কলাৰ মাজেৰে সোমাব পাৰে আৰু হাড় তথা অন্তৰ্নিহিত গঠনৰ চিত্ৰণত ব্যৱহৃত হয়। এচি বৰ্তনী আৰু তড়িৎ-চুম্বকীয় তৰংগত এইটো সংজ্ঞাসূত সম্পৰ্কৰ পৰা পোৱা যায়, আৰু শুদ্ধ উত্তৰটো এক্স-ৰশ্মি।"
+        "en": "X-rays pass through soft tissue but are absorbed more by bone, so they form a shadow image of the bones.",
+        "as": "এক্স-ৰে কোমল কলাৰ মাজেৰে পাৰ হয় কিন্তু হাড়ে বেছি শোষণ কৰে, সেয়ে হাড়ৰ ছাঁ-ছবি গঠন হয়।"
       }
     },
     {

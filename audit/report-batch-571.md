@@ -6,7 +6,7 @@
 |---|---|
 | Questions audited | **250** |
 | Questions corrected | **187** |
-| — answer / options / question text fixed | 28 |
+| — answer / options / question text fixed | 31 |
 | — explanation rewritten | 185 |
 | Questions already correct (no change) | 63 |
 | Questions removed | **0** |
@@ -40,6 +40,8 @@
 | 61 | `answer_as` | সৰ্বত্ৰ সুষম আৰু ধ্ৰুৱক | প্ৰতিটো পক্ষতে মান সুষম, পৃষ্ঠৰ পৰা বাহিৰলৈ নিৰ্দেশিত |
 | 61 | `options_en` | Varies as 1/r^2 / Zero everywhere / Uniform and constant everywhere / Inversely proportional to the distance | Varies as 1/r^2 / Zero everywhere / Uniform in magnitude on each side, pointing away from the sheet / Inverse… |
 | 61 | `options_as` | 1/r² অনুসৰি পৰিৱৰ্তন হয় / সৰ্বত্ৰ শূন্য / সৰ্বত্ৰ সুষম আৰু ধ্ৰুৱক / দূৰত্বৰ লগত ব্যস্তানুপাতিক | 1/r² অনুসৰি পৰিৱৰ্তন হয় / সৰ্বত্ৰ শূন্য / প্ৰতিটো পক্ষতে মান সুষম, পৃষ্ঠৰ পৰা বাহিৰলৈ নিৰ্দেশিত / দূৰত্বৰ লগ… |
+| 67 | `options_en` | The increase in potential energy of the charge / The decrease in potential energy of the charge / Always zero… | The increase in potential energy of the charge / The decrease in potential energy of the charge / Always zero… |
+| 67 | `options_as` | আধানৰ স্থিতিশক্তিৰ বৃদ্ধি / আধানৰ স্থিতিশক্তিৰ হ্ৰাস / সদায় শূন্য / আধানৰ গতিশক্তিৰ পৰিৱৰ্তন | আধানৰ স্থিতিশক্তিৰ বৃদ্ধি / আধানৰ স্থিতিশক্তিৰ হ্ৰাস / সদায় শূন্য / বিন্দু দুটাৰ মাজৰ বৈদ্যুতিক বিভৱৰ পৰিৱৰ্… |
 | 83 | `answer_as` | Q = CV | Q = CV (ধাৰকত্ব × ভল্টেজ) |
 | 83 | `options_as` | Q = C/V / Q = CV² / Q = V/C / Q = CV | Q = C/V (ধাৰকত্ব ÷ ভল্টেজ) / Q = CV² (ধাৰকত্ব × ভল্টেজৰ বৰ্গ) / Q = V/C (ভল্টেজ ÷ ধাৰকত্ব) / Q = CV (ধাৰকত্ব … |
 | 96 | `answer_as` | I = Q/t | I = Q/t (আধান ÷ সময়) |
@@ -83,6 +85,8 @@
 | 181 | `options_as` | E = -L I/t / E = -L dI/dt / E = L dI/dt / E = -L dt/dI | E = -L I/t (আৱেশাঙ্ক × প্ৰবাহ ÷ সময়) / E = -L dI/dt (আৱেশাঙ্ক × প্ৰবাহৰ পৰিৱৰ্তনৰ হাৰ) / E = L dI/dt (ধনাত্ম… |
 | 199 | `question_en` | What happens when a coil is moved away from a magnet? | Compared with moving a coil towards a magnet, what happens when the coil is moved away? |
 | 199 | `question_as` | কুণ্ডলীখনক চুম্বকৰ পৰা আঁতৰাই নিলে কি হয়? | কুণ্ডলী এটা চুম্বকৰ ফালে লৈ যোৱাৰ তুলনাত, কুণ্ডলীটো আঁতৰাই নিলে কি হয়? |
+| 208 | `question_en` | What is the relation between RMS and peak voltage? | For a sinusoidal waveform, what is the relation between RMS and peak voltage? |
+| 208 | `question_as` | RMS আৰু শিখৰ ভল্টেজৰ মাজৰ সম্পৰ্ক কি? | চাইনাছীয় তৰংগৰ বাবে RMS আৰু শিখৰ ভল্টেজৰ মাজৰ সম্পৰ্ক কি? |
 | 209 | `question_en` | What is the RMS value of an alternating quantity? | For a sinusoidal alternating quantity, what is the RMS value? |
 | 209 | `question_as` | প্ৰত্যাৱৰ্তী ৰাশিৰ RMS মান কি? | চাইনাছীয় প্ৰত্যাৱৰ্তী ৰাশি এটাৰ বাবে RMS মান কি? |
 | 221 | `question_en` | What is the formula for power factor? | In a series RLC circuit, what is the formula for power factor? |
@@ -93,6 +97,8 @@
 | 228 | `question_as` | তড়িৎ-চুম্বকীয় তৰংগ অনুপস্থিত নে তিৰ্যক? | তড়িৎ-চুম্বকীয় তৰংগত বৈদ্যুতিক আৰু চুম্বকীয় ক্ষেত্ৰই প্ৰসাৰণ দিশৰ সাপেক্ষে কেনেকৈ দোলে? |
 | 231 | `question_en` | Which electromagnetic waves are used in mobile phones? | Which electromagnetic waves are used in a microwave oven? |
 | 231 | `question_as` | ম'বাইল ফোনত কোন তড়িৎ-চুম্বকীয় তৰংগ ব্যৱহাৰ হয়? | মাইক্ৰ'ৱেভ অভেনত কোনবোৰ তড়িৎ-চুম্বকীয় তৰংগ ব্যৱহাৰ কৰা হয়? |
+| 232 | `question_en` | Which electromagnetic radiation is used for medical imaging? | Which electromagnetic radiation is used to image bones in a hospital X-ray unit? |
+| 232 | `question_as` | চিকিৎসা চিত্ৰণত কোন তড়িৎ-চুম্বকীয় বিকিৰণ ব্যৱহাৰ হয়? | চিকিৎসালয়ৰ এক্স-ৰে ইউনিটত হাড়ৰ ছবি ল'বলৈ কোনটো বৈদ্যুতচুম্বকীয় বিকিৰণ ব্যৱহাৰ কৰা হয়? |
 | 243 | `question_en` | Which device in an electric bell produces the ringing? | What pulls the hammer towards the gong in an electric bell? |
 | 243 | `question_as` | বৈদ্যুতিক ঘণ্টাত বাজনৰ শব্দ কোন যন্ত্ৰই উৎপন্ন কৰে? | বৈদ্যুতিক ঘণ্টাত হাতুৰীক ঘণ্টাৰ ফালে কি টানে? |
 
@@ -152,7 +158,7 @@ wrong fact as a wrong answer.
 | 64 | What is the shape of the equipotential surface arou… | The potential is equal at all points at the same distance from a point charge, so the equipote… | The potential is equal at all points at the same distance from a point charge, so the equipotential surface is a sphere. In elect… |
 | 65 | What is another unit of electric field strength? | Electric field strength is force per unit charge, so its unit is newton per coulomb (N/C). | Electric field strength is force per unit charge, so its unit is newton per coulomb (N/C). In electric field and potential, this … |
 | 66 | What is the electric potential at the midpoint of a… | At the midpoint of a dipole, the potentials due to the two equal and opposite charges cancel, … | At the midpoint of a dipole, the potentials due to the two equal and opposite charges cancel, giving zero. In electric field and … |
-| 67 | What is the work done by the electric field in movi… | The work done by the conservative electric field equals the decrease in the potential energy o… | The work done by the conservative electric field equals the decrease in the potential energy of the charge. In electric field and… |
+| 67 | What is the work done by the electric field in movi… | The work done by the conservative electric field equals the decrease in the potential energy o… | The work done by the electric field equals the decrease in the charge's potential energy; potential difference is work per unit c… |
 | 68 | Which quantity is defined as work done per unit pos… | Electric potential is defined as the work done per unit positive charge in bringing it from in… | Electric potential is defined as the work done per unit positive charge in bringing it from infinity to a point. In electric fiel… |
 | 70 | What is the capacitance of a capacitor? | Capacitance is defined as the charge stored per unit potential difference, C = Q/V. | Capacitance is defined as the charge stored per unit potential difference, C = Q/V. In capacitor theory, this follows from the de… |
 | 71 | What is the SI unit of capacitance? | The SI unit of capacitance is the farad, where one farad equals one coulomb per volt. | The SI unit of capacitance is the farad, where one farad equals one coulomb per volt. In capacitor theory, this follows from the … |
@@ -251,7 +257,7 @@ wrong fact as a wrong answer.
 | 205 | What is the frequency of AC power supply in India? | The standard alternating current supply in India has a frequency of 50 Hz. | The standard alternating current supply in India has a frequency of 50 Hz. In AC circuits and electromagnetic waves, this follows… |
 | 206 | What does AC stand for? | AC is the abbreviation for alternating current, which reverses its direction periodically. | AC is the abbreviation for alternating current, which reverses its direction periodically. In AC circuits and electromagnetic wav… |
 | 207 | What does DC stand for? | DC stands for direct current, which flows in only one direction. | DC stands for direct current, which flows in only one direction. In AC circuits and electromagnetic waves, this follows from the … |
-| 208 | What is the relation between RMS and peak voltage? | The RMS voltage is the peak voltage divided by the square root of two. | The RMS voltage is the peak voltage divided by the square root of two. In AC circuits and electromagnetic waves, this follows fro… |
+| 208 | For a sinusoidal waveform, what is the relation bet… | The RMS voltage is the peak voltage divided by the square root of two. | For a sine wave, the RMS voltage is the peak voltage divided by the square root of two, Vrms = V0 / sqrt(2). |
 | 209 | For a sinusoidal alternating quantity, what is the … | The RMS value is the root mean square value, obtained by dividing the peak value by the square… | For a sine wave, the RMS value is the root mean square value, obtained by dividing the peak value by the square root of two. |
 | 210 | What is the domestic supply voltage in India? | The domestic alternating current supply in India is 230 V RMS. | The domestic alternating current supply in India is 230 V RMS. In AC circuits and electromagnetic waves, this follows from the de… |
 | 212 | What is the SI unit of impedance? | Impedance is an opposition to current like resistance, so its SI unit is the ohm. | Impedance is an opposition to current like resistance, so its SI unit is the ohm. In AC circuits and electromagnetic waves, this … |
@@ -274,7 +280,7 @@ wrong fact as a wrong answer.
 | 229 | Which electromagnetic wave has the longest waveleng… | Radio waves have the longest wavelength and lowest frequency in the electromagnetic spectrum. | Radio waves have the longest wavelength and lowest frequency in the electromagnetic spectrum. In AC circuits and electromagnetic … |
 | 230 | Which electromagnetic wave has the shortest wavelen… | Gamma rays have the shortest wavelength and highest frequency in the electromagnetic spectrum. | Gamma rays have the shortest wavelength and highest frequency in the electromagnetic spectrum. In AC circuits and electromagnetic… |
 | 231 | Which electromagnetic waves are used in a microwave… | Mobile phones use microwaves to carry signals through their communication networks. | A microwave oven uses microwaves to heat food by exciting water molecules. In AC circuits and electromagnetic waves, this follows… |
-| 232 | Which electromagnetic radiation is used for medical… | X-rays can penetrate body tissues and are used to image bones and internal structures. | X-rays can penetrate body tissues and are used to image bones and internal structures. In AC circuits and electromagnetic waves, … |
+| 232 | Which electromagnetic radiation is used to image bo… | X-rays can penetrate body tissues and are used to image bones and internal structures. | X-rays pass through soft tissue but are absorbed more by bone, so they form a shadow image of the bones. |
 | 233 | What is the wavelength range of visible light? | Visible light has wavelengths ranging from about 400 nm (violet) to 700 nm (red). | Visible light has wavelengths ranging from about 400 nm (violet) to 700 nm (red). In AC circuits and electromagnetic waves, this … |
 | 235 | What does an electric motor convert? | An electric motor uses the magnetic effect of current to convert electrical energy into mechan… | An electric motor uses the magnetic effect of current to convert electrical energy into mechanical energy. In electromagnetic dev… |
 | 236 | What does a generator convert? | A generator uses electromagnetic induction to convert mechanical energy into electrical energy. | A generator uses electromagnetic induction to convert mechanical energy into electrical energy. In electromagnetic devices, this … |
