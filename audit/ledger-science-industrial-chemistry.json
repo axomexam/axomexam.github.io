@@ -1,0 +1,61 @@
+{
+  "batch": 575,
+  "file": "data/content/science/industrial-chemistry.json",
+  "date": "2026-12-19",
+  "mode": "deep scan: all 250 answers re-derived; every fact checked against a Wikipedia quote; standard options/correct schema",
+  "summary": {
+    "scanned": 250,
+    "wrong_key": 1,
+    "unsourced_claim": 1,
+    "wrong_figure": 1,
+    "structural": 37,
+    "duplicate_fact": 2,
+    "over_claim": 2,
+    "defects_total": 10,
+    "factual_wrong": 7,
+    "structural_fixes": 37,
+    "total_corrections": 250,
+    "explanation_rewrites": 250,
+    "already_correct": 0,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "250/250 re-derived twice. First pass found 6 defects; second pass found 4 more: Q232 550x to 500x, Q29 bleaching-powder formula ambiguity, Q69 thermal vs catalytic cracking, Q205 bauxite mixture vs gibbsite formula.",
+    "deep_check": "250 OK, 0 QUOTE, 0 ANSWER, 0 NOENTRY; 250/250 quotes exact",
+    "verified_rows": 250,
+    "gate": "PASS 250/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions_before": "A73 B59 C55 D63 (29/24/22/25%), longest run 4",
+    "positions_after": "A73 B60 C54 D63 (29/24/22/25%), longest run 4",
+    "positions": {
+      "before": {
+        "A": 73,
+        "B": 59,
+        "C": 55,
+        "D": 63
+      },
+      "after": {
+        "A": 73,
+        "B": 60,
+        "C": 54,
+        "D": 63
+      }
+    },
+    "removal": "250->250, 1000->1000",
+    "parity": "all 250 AS explanations >=0.5 of EN"
+  },
+  "notes": [
+    "Q147: (NH4)3PO4 is not the common ammonium phosphate fertilizer; diammonium hydrogen phosphate (NH4)2HPO4 is. The key moved from C to B and option C became Ca3(PO4)2.",
+    "Q123: the old explanation said the hydrophobic part remains ionised. Detergents work because they do not form insoluble scum with calcium and magnesium ions.",
+    "Q87: copper oxide can also colour glass, so it was replaced by lead oxide; iron oxide is the standard green colorant.",
+    "Q121: amylases are also used in detergents; the stem now names protein and fat stains, where proteases and lipases are the answer.",
+    "Q115: non-ionic detergents are ethoxylated alcohols, not esters of high molecular weight alcohols.",
+    "Q169: polystyrene contains styrene, so the answer was printed in the stem; the stem now uses PS.",
+    "Nineteen answers were reworded to the exact unit/formula/definition used by the cited page (Q2, Q4, Q14, Q29, Q31, Q43, Q109, Q111, Q113, Q118, Q128, Q150, Q151, Q160, Q168, Q186, Q205, Q228, Q244, Q247).",
+    "All 250 explanations were expanded with a category-specific mechanism sentence; 193 answer_as fields and 4 answer_en fields were aligned to the keyed option.",
+    "Assamese transliterations: HCl, NaOH, CaO, KCl, ZnS, CuO, ZnO, NaCl, KOH.",
+    "Second pass Q232: Wikipedia Saccharin says about 500 times sweeter than sucrose, not 550. Option changed to About 500 times.",
+    "Second pass Q29: bleaching powder is a mixture, so the stem now asks for its main active ingredient; answer Calcium hypochlorite.",
+    "Second pass Q69: the old stem described thermal cracking but keyed Catalytic cracking; stem now names the catalyst.",
+    "Second pass Q205: bauxite has no single formula; the stem now asks for gibbsite, Al(OH)3."
+  ]
+}
