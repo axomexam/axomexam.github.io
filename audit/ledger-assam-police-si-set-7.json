@@ -1,0 +1,43 @@
+{
+  "batch": 654,
+  "file": "data/exam-mock-sets/assam-police-si/set-7.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check: arithmetic recomputed, Assam/India facts checked against Wikipedia, figure geometry measured",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 10,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 4,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 14,
+    "factual_wrong": 10,
+    "structural_fixes": 4,
+    "total_corrections": 14,
+    "explanation_rewrites": 96,
+    "already_correct": 86,
+    "removed": 0,
+    "rebalanced": 10,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A31 B25 C23 D21",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "2 OK, 0 ANSWER, 98 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "2 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q47 wrong: the state high point is an unnamed 1,960 m peak in Dima Hasao, not Hempeupet in Karbi Anglong.",
+    "Nine figure placeholders replaced with 8, Blue, 12, 152, 24, 27, 48, 3 and D.",
+    "Q70 unsourced longest-border claim replaced with the documented dual border.",
+    "Q78 answer leakage rebuilt; Q25 Bodo described as official.",
+    "10 options rebalanced; 96 explanations rewritten."
+  ]
+}
