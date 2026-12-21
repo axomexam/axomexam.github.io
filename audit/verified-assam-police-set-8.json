@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/assam-police/set-8.json",
   "questions": 100,
   "verified_on": "2026-12-20",
-  "method": "All 100 keys checked one by one. One wrong key (Joysagar), three stems rebuilt, 100 explanations rewritten.",
+  "method": "All 100 keys checked twice. Rescan found three wrong keys (Q20, Q50, Q83) and two unsourced claims (Q84, Q88); five stems rebuilt, 100 explanations rewritten.",
   "confirmed": [
     {
       "q": 0,
@@ -686,6 +686,38 @@
       "source": "https://en.wikipedia.org/wiki/Joysagar_Tank",
       "quote": "1697 by Rudra Singha",
       "why": "The tank is Rudra Singha’s work, not a queen’s."
+    },
+    {
+      "q": 50,
+      "was": "Bodo rice beer keyed Zu",
+      "now": "Mishing rice beer keyed Apong",
+      "source": "https://en.wikipedia.org/wiki/Rice_wine",
+      "quote": "Apong ... Indigenous to the Mising tribe",
+      "why": "Zu is a Mizo rice beer, not Bodo; Apong is the documented Mishing drink."
+    },
+    {
+      "q": 83,
+      "was": "Tamradhwaj credited with Vaishnavism and Khaspur",
+      "now": "Krishnachandra Narayan, under whom the 1790 conversion took place",
+      "source": "https://en.wikipedia.org/wiki/Dimasa_Kingdom",
+      "quote": "In 1790, a formal act of conversion took place ... During the reign of Krishnachandra (1790–1813)",
+      "why": "Tamradhwaj ruled 1706-08 from Maibong; the conversion came later at Khaspur."
+    },
+    {
+      "q": 84,
+      "was": "claimed Bhupen Dwip is the largest island of the Barak",
+      "now": "largest river island in Assam keyed Majuli",
+      "source": "https://en.wikipedia.org/wiki/Majuli",
+      "quote": "Majuli ... is the largest river island in Assam",
+      "why": "The Bhupen Dwip claim had no source."
+    },
+    {
+      "q": 88,
+      "was": "claimed Haflong is famous for orange orchards",
+      "now": "Haflong keyed for its lake and Jatinga",
+      "source": "https://en.wikipedia.org/wiki/Haflong",
+      "quote": "Key attractions include: Haflong Lake ... Jatinga",
+      "why": "No source supports the orange-orchard claim."
     },
     {
       "q": 64,
