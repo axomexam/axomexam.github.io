@@ -1,0 +1,42 @@
+{
+  "batch": 644,
+  "file": "data/exam-mock-sets/adre-grade-4/set-7.json",
+  "date": "2026-12-20",
+  "mode": "135-question deep check: arithmetic recomputed, grammar rules applied, figure geometry measured, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 135,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 31,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 31,
+    "factual_wrong": 0,
+    "structural_fixes": 31,
+    "total_corrections": 31,
+    "explanation_rewrites": 132,
+    "already_correct": 104,
+    "removed": 0,
+    "rebalanced": 9,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 135/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A34 B34 C27 D40",
+      "after": "A34 B34 C34 D33"
+    },
+    "removal": "135->135, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "10 OK, 0 ANSWER, 125 NOENTRY",
+    "verified_rows": 135,
+    "verified_quotes": "10 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "No wrong key after independent solving of all 135 questions.",
+    "Structural: Q3, Q20, Q41, Q49, Q131 and figure/LANG labels.",
+    "9 options rebalanced; 132 explanations rewritten.",
+    "Risky facts verified: Bharat Ratna 2024, Magsaysay, dolphin, Eighth Schedule, Ashoka Chakra, Bhupen Hazarika, Brahmaputra width."
+  ]
+}
