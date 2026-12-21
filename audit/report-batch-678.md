@@ -166,10 +166,25 @@ in English and Assamese) before the batch is reported as finished.
 
 ## Analysis — Manas was the wrong park
 
-Most keys held: 5√2 km, eight Tropic states, pH fall, 18 groups, 4 degrees C, 11 clock overlaps, 600 muscles, Rs 64, 20 Hz to 20000 Hz, the chemistry formulas, and the Assam items. **Q50 was wrong**: it asked for the biggest national park in Assam and keyed Manas, but Kaziranga covers about 1,090 sq km against Manas at about 850 sq km, so Kaziranga is larger. **Q25** overclaimed "India's largest oil refinery, located in Assam" — India's largest is Jamnagar — so the stem now asks only which refinery is in Assam, with Numaligarh keyed. **Q3** had "vitamin C" hidden inside "vitamin causes", a Rule A false positive, so the stem now says "leads to". Nine option sets were glossed in Assamese and the distribution was moved from A24/B31/C25/D20 to A25/B25/C25/D25.
+Most keys held: 5√2 km, eight Tropic states, pH fall, 18 groups, 4 degrees C, 11 clock overlaps, 600 muscles, Rs 64, 20 Hz to 20000 Hz, the chemistry formulas, and the Assam items. **Q50 and Q78 were wrong**: Q50 asked for the biggest national park in Assam and keyed Manas, but Kaziranga covers about 1,090 sq km against Manas at about 850 sq km; Q78 asked for the longest river flowing in India and keyed the Ganga, but the Brahmaputra is about 2,880 km against the Ganga's 2,525 km. **Q25** overclaimed "India's largest oil refinery, located in Assam" — India's largest is Jamnagar — so the stem now asks only which refinery is in Assam, with Numaligarh keyed. **Q3** had "vitamin C" hidden inside "vitamin causes", a Rule A false positive, so the stem now says "leads to". Nine option sets were glossed in Assamese and the distribution was moved from A23/B32/C25/D20 to A25/B25/C25/D25.
 
 ## Verification
 
 - Gate **PASS 100/0**; crosscheck **A0 C0 E0 F0**; removal **100 -> 100**.
 - Coverage **PASS, missing=[] extra=[]**; deep check **1 ANSWER (Q50, fixed), 99 NOENTRY**; quote check **1 OK, 0 MISS/ERR**.
 - Positions **A25 B25 C25 D25**, PASS; blind **21/21**.
+
+
+## Repeat deep check — two more defects
+
+A repeat pass solved all 100 again and found two more.
+
+| Q | Was | Now |
+|---:|---|---|
+| 50 | biggest national park in Assam keyed Manas | keyed Kaziranga (1,090 sq km vs Manas 850) |
+| 78 | longest river flowing in India keyed Ganga | keyed Brahmaputra (2,880 km vs Ganga 2,525) |
+| 12 | "Mahabir of Assam" epithet not in the Lachit article | asks who commanded the Ahom forces at Saraighat, keyed Lachit |
+| 25 | "India's largest refinery, located in Assam" | asks which refinery is in Assam, keyed Numaligarh |
+| 3 | "vitamin C" hidden in "vitamin causes" | "leads to" |
+
+Final tally **2 wrong keys, 3 structural fixes, 5 corrections**. Gate **PASS 100/0**; crosscheck **A0 C0 E0 F0**; deep check **3 OK / 0 ANSWER / 97 NOENTRY**; quote check **3 OK / 0 MISS/ERR**; positions **A25 B25 C25 D25**; blind **21/21**.

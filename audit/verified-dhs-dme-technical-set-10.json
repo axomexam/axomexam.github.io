@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/dhs-dme-technical/set-10.json",
   "questions": 100,
   "verified_on": "2026-12-20",
-  "method": "All 100 keys checked twice: physics, chemistry, biology, Assam and reasoning. One wrong key (Q50); one overclaim (Q25); one wording false positive (Q3).",
+  "method": "All 100 keys checked twice, then a repeat deep check. Two wrong keys (Q50, Q78); three structural fixes (Q25, Q3, Q12).",
   "confirmed": [
     {
       "q": 0,
@@ -709,6 +709,22 @@
       "source": "local reasoning: wording",
       "quote": "",
       "why": "Rule A false positive; the keyed text was hidden inside “vitamin causes”."
+    },
+    {
+      "q": 12,
+      "was": "“Who is known as the Mahabir of Assam?” relied on an epithet not present in the Lachit article",
+      "now": "Who commanded the Ahom forces at the Battle of Saraighat? keyed Lachit",
+      "source": "https://en.wikipedia.org/wiki/Lachit_Borphukan",
+      "quote": "commander of the Ahom forces",
+      "why": "The article documents Lachit as commander of the Ahom forces and the Saraighat victory; the unsourced epithet was removed."
+    },
+    {
+      "q": 78,
+      "was": "“longest river flowing in India” keyed Ganga, but the Brahmaputra is longer overall",
+      "now": "same stem, keyed Brahmaputra",
+      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River",
+      "quote": "2,880",
+      "why": "Brahmaputra is about 2,880 km and the Ganga 2,525 km, so the literal longest river flowing in India is the Brahmaputra."
     }
   ],
   "bulk_corrections": [
