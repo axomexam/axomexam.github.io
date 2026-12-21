@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 675 | 363 | 34515 | 1333 | 7609 | 27711 | 1045 |
+| 676 | 363 | 34615 | 1334 | 7612 | 27811 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -686,6 +686,7 @@ every change, question by question with the old text and the new text, is in
 | 662 | `set-5.json` | 100 | 5 | 2 | 99 | 0 |
 | 663 | `set-6.json` | 100 | 0 | 5 | 100 | 0 |
 | 664 | `set-7.json` | 100 | 0 | 5 | 100 | 0 |
+| 665 | `set-8.json` | 100 | 1 | 3 | 100 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -2174,6 +2175,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 662 — `set-5.json`**
+
+_no note recorded_
+
+**Batch 665 — `set-8.json`**
 
 _no note recorded_
 
