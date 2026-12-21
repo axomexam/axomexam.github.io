@@ -1,0 +1,42 @@
+{
+  "batch": 651,
+  "file": "data/exam-mock-sets/assam-police-si/set-4.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check: arithmetic recomputed, grammar rules applied, figure geometry measured, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 0,
+    "unsourced_claim": 4,
+    "wrong_figure": 0,
+    "structural": 14,
+    "duplicate_fact": 0,
+    "over_claim": 4,
+    "defects_total": 14,
+    "factual_wrong": 0,
+    "structural_fixes": 14,
+    "total_corrections": 14,
+    "explanation_rewrites": 88,
+    "already_correct": 86,
+    "removed": 0,
+    "rebalanced": 9,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A31 B26 C27 D16",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "4 OK, 0 ANSWER, 96 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "4 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "No wrong key found; all 100 keys checked one by one against sources.",
+    "Q5, Q48, Q49 and Q69 over-claimed; each was narrowed to a documented fact.",
+    "Q14 and Q84 printed the answer; seven figure sets and one Assamese option set fixed.",
+    "9 options rebalanced; 88 explanations rewritten."
+  ]
+}
