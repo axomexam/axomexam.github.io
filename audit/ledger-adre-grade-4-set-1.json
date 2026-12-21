@@ -1,0 +1,42 @@
+{
+  "batch": 637,
+  "file": "data/exam-mock-sets/adre-grade-4/set-1.json",
+  "date": "2026-12-20",
+  "mode": "135-question deep check: direct calculation for maths/reasoning, standard facts for English/history, Wikipedia and official records for Assam and India facts",
+  "summary": {
+    "scanned": 135,
+    "wrong_key": 2,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 23,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 27,
+    "factual_wrong": 4,
+    "structural_fixes": 23,
+    "total_corrections": 27,
+    "explanation_rewrites": 133,
+    "already_correct": 12,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "135/135",
+    "gate": "PASS 135/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A37 B34 C43 D21",
+      "after": "A37 B36 C41 D21"
+    },
+    "removal": "135->135, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "6 OK, 0 ANSWER, 129 NOENTRY",
+    "verified_rows": 135,
+    "verified_quotes": "6 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "4 factual fixes: Q12 (Assam Kesari spelling), Q38 (God's Own Country), Q57 (Jharkhand mineral share), Q62 (Kutch, not Leh, is the largest district), Q86 (Orunodoi 1846).",
+    "23 structural/parity fixes: Q3, Q8, Q11, Q21, Q31, Q34, Q37, Q40, Q45, Q53, Q56, Q60, Q68, Q70, Q73, Q76, Q77, Q80, Q83, Q104, Q106, Q109, Q127.",
+    "133 explanations rewritten/expanded to clear tautology and length checks.",
+    "Re-check pass found the Leh/Kutch area error and two undocumented labels."
+  ]
+}

@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 641 | 363 | 30465 | 1155 | 7091 | 23767 | 1045 |
+| 662 | 363 | 33215 | 1259 | 7549 | 26445 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -651,7 +651,28 @@ every change, question by question with the old text and the new text, is in
 | 627 | `set-1.json` | 150 | 7 | 11 | 141 | 0 |
 | 628 | `set-10.json` | 150 | 7 | 16 | 149 | 0 |
 | 629 | `set-2.json` | 150 | 7 | 19 | 144 | 0 |
-| 630 | `set-3.json` | 150 | 2 | 16 | 145 | 0 |
+| 630 | `set-3.json` | 150 | 4 | 16 | 145 | 0 |
+| 631 | `set-4.json` | 150 | 8 | 14 | 141 | 0 |
+| 632 | `set-5.json` | 150 | 5 | 18 | 146 | 0 |
+| 633 | `set-6.json` | 150 | 10 | 14 | 147 | 0 |
+| 634 | `set-7.json` | 150 | 7 | 21 | 145 | 0 |
+| 635 | `set-8.json` | 150 | 8 | 17 | 148 | 0 |
+| 636 | `set-9.json` | 150 | 6 | 14 | 148 | 0 |
+| 637 | `set-1.json` | 135 | 4 | 23 | 133 | 0 |
+| 638 | `set-10.json` | 135 | 4 | 31 | 132 | 0 |
+| 639 | `set-2.json` | 135 | 3 | 28 | 134 | 0 |
+| 640 | `set-3.json` | 135 | 3 | 31 | 133 | 0 |
+| 641 | `set-4.json` | 135 | 2 | 27 | 133 | 0 |
+| 642 | `set-5.json` | 135 | 4 | 26 | 134 | 0 |
+| 643 | `set-6.json` | 135 | 4 | 30 | 133 | 0 |
+| 644 | `set-7.json` | 135 | 4 | 31 | 132 | 0 |
+| 645 | `set-8.json` | 135 | 4 | 36 | 133 | 0 |
+| 646 | `set-9.json` | 135 | 3 | 34 | 130 | 0 |
+| 647 | `set-1.json` | 100 | 0 | 15 | 91 | 0 |
+| 648 | `set-10.json` | 100 | 1 | 10 | 88 | 0 |
+| 649 | `set-2.json` | 100 | 4 | 11 | 104 | 0 |
+| 650 | `set-3.json` | 100 | 11 | 13 | 98 | 0 |
+| 651 | `set-4.json` | 100 | 7 | 14 | 95 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -2016,6 +2037,86 @@ _no note recorded_
 _no note recorded_
 
 **Batch 630 — `set-3.json`**
+
+_no note recorded_
+
+**Batch 631 — `set-4.json`**
+
+_no note recorded_
+
+**Batch 632 — `set-5.json`**
+
+_no note recorded_
+
+**Batch 633 — `set-6.json`**
+
+_no note recorded_
+
+**Batch 634 — `set-7.json`**
+
+_no note recorded_
+
+**Batch 635 — `set-8.json`**
+
+_no note recorded_
+
+**Batch 636 — `set-9.json`**
+
+_no note recorded_
+
+**Batch 637 — `set-1.json`**
+
+_no note recorded_
+
+**Batch 638 — `set-10.json`**
+
+_no note recorded_
+
+**Batch 639 — `set-2.json`**
+
+_no note recorded_
+
+**Batch 640 — `set-3.json`**
+
+_no note recorded_
+
+**Batch 641 — `set-4.json`**
+
+_no note recorded_
+
+**Batch 642 — `set-5.json`**
+
+_no note recorded_
+
+**Batch 643 — `set-6.json`**
+
+_no note recorded_
+
+**Batch 644 — `set-7.json`**
+
+_no note recorded_
+
+**Batch 645 — `set-8.json`**
+
+_no note recorded_
+
+**Batch 646 — `set-9.json`**
+
+_no note recorded_
+
+**Batch 648 — `set-10.json`**
+
+_no note recorded_
+
+**Batch 649 — `set-2.json`**
+
+_no note recorded_
+
+**Batch 650 — `set-3.json`**
+
+_no note recorded_
+
+**Batch 651 — `set-4.json`**
 
 _no note recorded_
 

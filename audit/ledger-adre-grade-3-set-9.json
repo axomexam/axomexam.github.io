@@ -1,0 +1,41 @@
+{
+  "batch": 636,
+  "file": "data/exam-mock-sets/adre-grade-3/set-9.json",
+  "date": "2026-12-20",
+  "mode": "150-question deep check: direct calculation for maths/reasoning, standard facts for English/history, Wikipedia and official records for Assam and India facts",
+  "summary": {
+    "scanned": 150,
+    "wrong_key": 4,
+    "unsourced_claim": 4,
+    "wrong_figure": 0,
+    "structural": 14,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 20,
+    "factual_wrong": 6,
+    "structural_fixes": 14,
+    "total_corrections": 20,
+    "explanation_rewrites": 148,
+    "already_correct": 6,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "150/150",
+    "gate": "PASS 150/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A44 B42 C28 D36",
+      "after": "A44 B43 C29 D34"
+    },
+    "removal": "150->150, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "4 OK, 0 ANSWER, 146 NOENTRY",
+    "verified_rows": 150,
+    "verified_quotes": "4 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "6 factual fixes: Q3, Q6, Q39, Q71, Q80, Q83.",
+    "14 structural/parity fixes: Q11, Q17, Q30, Q32, Q38, Q49, Q96, Q98, Q111, Q117, Q120, Q137, Q139, Q140.",
+    "148 explanations rewritten/expanded to clear tautology and length checks."
+  ]
+}

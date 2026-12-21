@@ -1,0 +1,41 @@
+{
+  "batch": 638,
+  "file": "data/exam-mock-sets/adre-grade-4/set-10.json",
+  "date": "2026-12-20",
+  "mode": "135-question deep check: arithmetic recomputed, grammar rules applied, figure geometry inspected, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 135,
+    "wrong_key": 4,
+    "unsourced_claim": 1,
+    "wrong_figure": 1,
+    "structural": 31,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 35,
+    "factual_wrong": 4,
+    "structural_fixes": 31,
+    "total_corrections": 35,
+    "explanation_rewrites": 132,
+    "already_correct": 100,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 135/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A32 B34 C41 D28",
+      "after": "A36 B33 C40 D26"
+    },
+    "removal": "135->135, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "2 OK, 0 ANSWER, 133 NOENTRY",
+    "verified_rows": 135,
+    "verified_quotes": "2 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "4 factual/figure fixes: Q64 (Periyar), Q67 (13), Q116 (radius 22), Q127 (Umananda).",
+    "31 structural/parity fixes: Q3, Q5, Q11, Q12, Q17, Q19, Q29, Q32, Q43, Q47, Q49, Q51, Q52, Q55, Q61, Q62, Q69, Q82, Q83, Q86, Q88, Q98, Q100, Q102, Q104, Q112, Q114, Q118, Q121, Q122, Q129.",
+    "132 explanations rewritten or expanded."
+  ]
+}

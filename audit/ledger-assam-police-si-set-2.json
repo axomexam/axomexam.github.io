@@ -1,0 +1,43 @@
+{
+  "batch": 649,
+  "file": "data/exam-mock-sets/assam-police-si/set-2.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check: arithmetic recomputed, grammar rules applied, figure geometry measured, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 4,
+    "unsourced_claim": 4,
+    "wrong_figure": 0,
+    "structural": 11,
+    "duplicate_fact": 0,
+    "over_claim": 4,
+    "defects_total": 15,
+    "factual_wrong": 4,
+    "structural_fixes": 11,
+    "total_corrections": 15,
+    "explanation_rewrites": 104,
+    "already_correct": 91,
+    "removed": 0,
+    "rebalanced": 15,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A23 B30 C26 D21",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 0 ANSWER, 99 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Deep recheck found Q36 wrong: Jorhat, not Dibrugarh, is the largest town after Guwahati (UA 229,136 vs 154,296).",
+    "Q11, Q23 and Q28 were rebuilt around the documented annexation, signatories and president; Q58 was narrowed.",
+    "Structural: Q34, Q49, Q72, Q79, Q52, Q85, Q87, Q11, Q23, Q28, Q58.",
+    "12 options rebalanced; 101 explanations rewritten.",
+    "Follow-up: 3 figure questions keyed a \"Figure N\" placeholder instead of the real answer; options replaced with the computed values/colours/letters and keys corrected."
+  ]
+}

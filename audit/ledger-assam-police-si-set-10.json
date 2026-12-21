@@ -1,0 +1,42 @@
+{
+  "batch": 648,
+  "file": "data/exam-mock-sets/assam-police-si/set-10.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check: arithmetic recomputed, grammar rules applied, figure geometry measured, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 1,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 10,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 11,
+    "factual_wrong": 1,
+    "structural_fixes": 10,
+    "total_corrections": 11,
+    "explanation_rewrites": 88,
+    "already_correct": 89,
+    "removed": 0,
+    "rebalanced": 13,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A24 B37 C16 D23",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "2 OK, 0 ANSWER, 98 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "2 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q45 wrong key: Gomdhar Konwar, not David Scott.",
+    "Q7 unsupported flight detail replaced with the documented Garhgaon conquest.",
+    "Structural: Q34 and eight figure option sets.",
+    "13 options rebalanced; 88 explanations rewritten."
+  ]
+}

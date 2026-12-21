@@ -1,0 +1,43 @@
+{
+  "batch": 641,
+  "file": "data/exam-mock-sets/adre-grade-4/set-4.json",
+  "date": "2026-12-20",
+  "mode": "135-question deep check: arithmetic recomputed, grammar rules applied, figure geometry inspected, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 135,
+    "wrong_key": 2,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 27,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 30,
+    "factual_wrong": 2,
+    "structural_fixes": 27,
+    "total_corrections": 30,
+    "explanation_rewrites": 133,
+    "already_correct": 105,
+    "removed": 0,
+    "rebalanced": 12,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 135/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A32 B45 C33 D25",
+      "after": "A34 B34 C34 D33"
+    },
+    "removal": "135->135, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "3 OK, 0 ANSWER, 132 NOENTRY",
+    "verified_rows": 135,
+    "verified_quotes": "3 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q43 company date 1882->1881.",
+    "Q45 Rice Bowl ambiguity->largest rice producer, West Bengal.",
+    "Q129 Buranji wording narrowed to earliest chronicles, Ahom.",
+    "Structural: Q112, Q123, Q102 and figure/LANG labels.",
+    "12 options rebalanced; 133 explanations rewritten."
+  ]
+}
