@@ -120,3 +120,8 @@ This is the first DHS-DME technical set. Every key was solved independently. Phy
 - Gate **PASS 100/0**; crosscheck **A0 C0 E0 F0**; removal **100 -> 100**.
 - Coverage **PASS, missing=[] extra=[]**; deep check **0 OK, 0 ANSWER, 100 NOENTRY**; quote check **0 MISS/ERR**.
 - Positions **A25 B25 C25 D25**, PASS; blind **21/21**.
+
+
+## Second deep check
+
+A second independent pass re-solved all 100 questions without trusting the stored key, recomputed the three numeric items (196 J, 11000 binary, F hexadecimal), and checked the clinical statements against source pages (CPR 30:2, vancomycin flushing syndrome, loading dose, DVT embolism, pre-eclampsia headache, mouza, Bhaskaravarman-Harsha, peat wetlands). **No new wrong key and no new structural defect.** The question-wise table is in `audit/deep-scan-677b.md`. Gate remains **PASS 100/0**, crosscheck **A0 C0 E0 F0**, positions **A25 B25 C25 D25**, blind **21/21**.
