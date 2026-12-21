@@ -18,6 +18,7 @@
 - Negative stem: **Q127** “NOT a leap year” became a positive **common year** question.
 - Empty figure options: **Q3, Q11, Q68, Q73, Q77, Q83, Q109** → `Figure 1..4`.
 - Assamese glosses: **Q8, Q21, Q34, Q37, Q45, Q53, Q56, Q76, Q80, Q104, Q106**.
+- **Q70** now asks the documented **Anjaw** district rather than an unsourced state epithet.
 
 ## Checks
 
@@ -25,7 +26,7 @@
 - Crosscheck: **A0 C0 E0 F0**.
 - No removal: **135 -> 135 PASS**.
 - Verified coverage: **PASS, missing=[] extra=[]**.
-- Deep check: **5 OK, 0 ANSWER, 130 NOENTRY**.
-- Quote check: **5 OK, 0 MISS/ERR**.
+- Deep check: **6 OK, 0 ANSWER, 129 NOENTRY**.
+- Quote check: **6 OK, 0 MISS/ERR**.
 - Answer positions: **A37 B36 C41 D21**, PASS.
 - Blind re-audit: **135/135**.

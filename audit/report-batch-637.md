@@ -224,5 +224,5 @@ The first pass accepted **Leh** as the largest district. The Wikipedia area figu
 Two more undocumented labels were replaced: **Jharkhand** “Powerhouse of India” became the sourced **more than 40% of India's mineral production**, and **Assam Bandhu 1885** became **Orunodoi 1846**. The **Axom Keshari** spelling was aligned with the source, **Assam Kesari**.
 
 - Gate: **PASS 135/0**; crosscheck **A0 C0 E0 F0**.
-- Deep check: **5 OK, 0 ANSWER, 130 NOENTRY**; quote check **5 OK, 0 MISS/ERR**.
+- Deep check: **6 OK, 0 ANSWER, 129 NOENTRY**; quote check **6 OK, 0 MISS/ERR**.
 - Positions: **A37 B36 C41 D21**, PASS.
