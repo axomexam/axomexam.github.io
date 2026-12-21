@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/assam-police/set-10.json",
   "questions": 100,
   "verified_on": "2026-12-20",
-  "method": "All 100 keys checked one by one. No wrong key found; three stems rebuilt for an unsourced superlative or answer leakage, and Assamese glosses added to 13 English-only option sets.",
+  "method": "All 100 keys checked twice. The second pass found Q78 wrong: Bamuni Konwar is Sudangpha, not Gadadhar Singha. Q37 said captured where the king abandoned Garhgaon, Q44 called Darranga a pass, and Q13 had an odd Gitanjali comparison.",
   "confirmed": [
     {
       "q": 0,
@@ -87,13 +87,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "7",
-      "logic": "Key checked by direct calculation, grammar rule or the standard fact named in the explanation."
-    },
-    {
-      "q": 13,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Sankardeva and Madhavdeva",
       "logic": "Key checked by direct calculation, grammar rule or the standard fact named in the explanation."
     },
     {
@@ -251,13 +244,6 @@
       "logic": "Key checked by direct calculation, grammar rule or the standard fact named in the explanation."
     },
     {
-      "q": 37,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Jayadhwaj Singha",
-      "logic": "Key checked by direct calculation, grammar rule or the standard fact named in the explanation."
-    },
-    {
       "q": 38,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -297,13 +283,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "lamb",
-      "logic": "Key checked by direct calculation, grammar rule or the standard fact named in the explanation."
-    },
-    {
-      "q": 44,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Darranga",
       "logic": "Key checked by direct calculation, grammar rule or the standard fact named in the explanation."
     },
     {
@@ -531,13 +510,6 @@
       "logic": "Key checked by direct calculation, grammar rule or the standard fact named in the explanation."
     },
     {
-      "q": 78,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Gadadhar Singha",
-      "logic": "Key checked by direct calculation, grammar rule or the standard fact named in the explanation."
-    },
-    {
       "q": 79,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -709,6 +681,38 @@
       "source": "local reasoning: botany",
       "quote": "",
       "why": "Rule A: the answer must not be printed in the stem."
+    },
+    {
+      "q": 78,
+      "was": "Gadadhar Singha keyed as Bamuni Konwar",
+      "now": "Sudangpha",
+      "source": "https://en.wikipedia.org/wiki/Sudangpha",
+      "quote": "popularly known as Bamuni Konwar",
+      "why": "Bamuni Konwar is Sudangpha, not Gadadhar Singha. This was a wrong key."
+    },
+    {
+      "q": 37,
+      "was": "stem said Jayadhwaj was \"captured\" at Garhgaon",
+      "now": "abandoned Garhgaon",
+      "source": "https://en.wikipedia.org/wiki/Jayadhwaj_Singha",
+      "quote": "Mir Jumla overran Jogighopa, Guwahati, Simlagarh, Salagarh and finally Jayadhwaj Singha's capital Garhgaon on March 17, which the Ahom king had abandoned for Namrup",
+      "why": "He fled to Namrup; he was not captured."
+    },
+    {
+      "q": 44,
+      "was": "Darranga called a pass",
+      "now": "border point",
+      "source": "https://en.wikipedia.org/wiki/Darrangamela",
+      "quote": "Darranga",
+      "why": "Darranga is a border trade point, not a mountain pass."
+    },
+    {
+      "q": 13,
+      "was": "\"Gitanjali-style\" wording",
+      "now": "Who composed the Borgeet?",
+      "source": "https://en.wikipedia.org/wiki/Borgeet",
+      "quote": "Borgeet",
+      "why": "The comparison added nothing and the Borgeet question is documented."
     }
   ],
   "bulk_corrections": [

@@ -20,3 +20,14 @@
 - Gate **PASS 100/0**; crosscheck **A0 C0 E0 F0** (Q8 C is a false positive); removal **100 -> 100**.
 - Coverage **PASS, missing=[] extra=[]**; deep check **1 OK, 0 ANSWER, 99 NOENTRY**; quote check **1 OK, 0 MISS/ERR**.
 - Positions **A25 B25 C25 D25**, longest run 4; blind **21/21**.
+
+## Re-deep-scan addendum
+
+| Q | Was | Now | Source / logic |
+|---:|---|---|---|
+| 78 | Gadadhar Singha keyed as Bamuni Konwar | **Sudangpha** | Wikipedia: "popularly known as Bamuni Konwar" |
+| 37 | stem said Jayadhwaj was captured | **abandoned Garhgaon** | Wikipedia: "which the Ahom king had abandoned for Namrup" |
+| 44 | Darranga called a pass | **border point** | Darranga is a border trade point |
+| 13 | "Gitanjali-style" wording | **Who composed the Borgeet?** | Borgeet article |
+
+Final batch tally: **1 wrong key**, 2 over-claims, 6 structural fixes, 7 corrections. Deep check 5 OK / 0 ANSWER / 95 NOENTRY; quote check 5 OK / 0 MISS/ERR.
