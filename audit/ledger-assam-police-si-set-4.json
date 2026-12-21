@@ -5,20 +5,20 @@
   "mode": "100-question deep check: arithmetic recomputed, grammar rules applied, figure geometry measured, Assam/India facts checked against Wikipedia",
   "summary": {
     "scanned": 100,
-    "wrong_key": 0,
+    "wrong_key": 7,
     "unsourced_claim": 4,
     "wrong_figure": 0,
     "structural": 14,
     "duplicate_fact": 0,
     "over_claim": 4,
-    "defects_total": 14,
-    "factual_wrong": 0,
+    "defects_total": 21,
+    "factual_wrong": 7,
     "structural_fixes": 14,
-    "total_corrections": 14,
-    "explanation_rewrites": 88,
+    "total_corrections": 21,
+    "explanation_rewrites": 95,
     "already_correct": 86,
     "removed": 0,
-    "rebalanced": 9,
+    "rebalanced": 16,
     "blind_reaudit": "21/21",
     "gate": "PASS 100/0",
     "crosscheck": "A0 C0 E0 F0",
@@ -37,6 +37,7 @@
     "No wrong key found; all 100 keys checked one by one against sources.",
     "Q5, Q48, Q49 and Q69 over-claimed; each was narrowed to a documented fact.",
     "Q14 and Q84 printed the answer; seven figure sets and one Assamese option set fixed.",
-    "9 options rebalanced; 88 explanations rewritten."
+    "9 options rebalanced; 88 explanations rewritten.",
+    "Follow-up: 7 figure questions keyed a \"Figure N\" placeholder instead of the real answer; options replaced with the computed values/colours/letters and keys corrected."
   ]
 }

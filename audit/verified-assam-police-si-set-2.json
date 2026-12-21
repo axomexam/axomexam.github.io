@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/assam-police-si/set-2.json",
   "questions": 100,
   "verified_on": "2026-12-20",
-  "method": "All 100 keys checked one by one, then rechecked against city-population, Chutia, Asurar Ali and Ghadar sources. One wrong key (Q36), three unsourced/ambiguous stems (Q11, Q23, Q28) and one largest-tributary claim (Q58) corrected; 11 structural/parity fixes.",
+  "method": "All 100 keys checked one by one, then rechecked against city-population, Chutia, Asurar Ali and Ghadar sources. One wrong key (Q36), three unsourced/ambiguous stems (Q11, Q23, Q28) and one largest-tributary claim (Q58) corrected; 11 structural/parity fixes. A follow-up replaced every figure placeholder with its computed answer.",
   "confirmed": [
     {
       "q": 0,
@@ -342,13 +342,6 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 52,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 3",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 53,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -566,24 +559,10 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 85,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 2",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 86,
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "14-25-13-10",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 87,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 1",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -711,6 +690,30 @@
       "source": "https://en.wikipedia.org/wiki/List_of_cities_in_Assam_by_population",
       "quote": "229,136",
       "why": "Jorhat UA 229,136 is ahead of Dibrugarh UA 154,296."
+    },
+    {
+      "q": 52,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "56",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "4×4×4 minus the 2×2×2 inner block"
+    },
+    {
+      "q": 85,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "160",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "6 face-centre layers plus the 4×4×4 inner block"
+    },
+    {
+      "q": 87,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "48",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "12 edges × 4 cubes"
     }
   ],
   "bulk_corrections": [

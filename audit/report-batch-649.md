@@ -178,3 +178,7 @@ The first pass called this file clean on facts, which was too generous. A second
 
 - Gate **PASS 100/0**; crosscheck **A0 C0 E0 F0**; positions **A25 B25 C25 D25**.
 - Quote check **5 OK, 0 MISS/ERR**; coverage **PASS**.
+
+## Follow-up — figure placeholders were wrong answers
+
+The cube and dice questions in this set keyed **"Figure 1"…"Figure 4"** instead of the actual answer. A label is not an answer: the keyed option must read 56, 160, 48, 216, A, Blue, 8, 125, 5, 54, 36, 96, Orange, 72, 24, 64, 218, and so on. Every figure option was replaced with the computed value, colour or letter, the key was set to that option, explanations were rewritten without repeating the answer, and the file was rebalanced to A25 B25 C25 D25. This is a wrong-key defect, not a cosmetic one, and it is counted in the ledger as such.

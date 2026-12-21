@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 662 | 363 | 33215 | 1240 | 7549 | 26426 | 1045 |
+| 662 | 363 | 33215 | 1259 | 7549 | 26445 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -670,9 +670,9 @@ every change, question by question with the old text and the new text, is in
 | 646 | `set-9.json` | 135 | 3 | 34 | 130 | 0 |
 | 647 | `set-1.json` | 100 | 0 | 15 | 91 | 0 |
 | 648 | `set-10.json` | 100 | 1 | 10 | 88 | 0 |
-| 649 | `set-2.json` | 100 | 1 | 11 | 101 | 0 |
-| 650 | `set-3.json` | 100 | 2 | 13 | 89 | 0 |
-| 651 | `set-4.json` | 100 | 0 | 14 | 88 | 0 |
+| 649 | `set-2.json` | 100 | 4 | 11 | 104 | 0 |
+| 650 | `set-3.json` | 100 | 11 | 13 | 98 | 0 |
+| 651 | `set-4.json` | 100 | 7 | 14 | 95 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -2113,6 +2113,10 @@ _no note recorded_
 _no note recorded_
 
 **Batch 650 — `set-3.json`**
+
+_no note recorded_
+
+**Batch 651 — `set-4.json`**
 
 _no note recorded_
 

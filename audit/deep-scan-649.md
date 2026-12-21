@@ -36,3 +36,7 @@
 | 28 | Article lists Bhakna as president, not Har Dayal as founder | asks first president, key **Sohan Singh Bhakna** |
 
 Positions rebalanced back to **A25 B25 C25 D25**; gate PASS, crosscheck A0 C0 E0 F0, quote check 5 OK.
+
+## Follow-up: figure placeholders
+
+Every cube/dice question keyed a "Figure N" placeholder. The options now carry the real values (cube counts, opposite colours or numbers), keys point at them, and positions are back to A25 B25 C25 D25.

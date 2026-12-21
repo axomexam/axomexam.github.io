@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/assam-police-si/set-3.json",
   "questions": 100,
   "verified_on": "2026-12-20",
-  "method": "All 100 keys checked one by one. Two wrong keys (Q37, Q67) and two unsupported/over-claimed stems (Q35, Q49) were corrected; 13 structural/parity fixes; 8 options rebalanced.",
+  "method": "All 100 keys checked one by one. Two wrong keys (Q37, Q67) and two unsupported/over-claimed stems (Q35, Q49) were corrected; 13 structural/parity fixes; 8 options rebalanced. A follow-up replaced every figure placeholder with its computed answer.",
   "confirmed": [
     {
       "q": 0,
@@ -31,13 +31,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Heavy land revenue and opium monopoly",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 4,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 1",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -111,13 +104,6 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 15,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 4",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 16,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -150,13 +136,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "8 : 15",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 21,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 3",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -384,13 +363,6 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 57,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 2",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 58,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -409,13 +381,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Ghiyas-ud-din Tughlaq",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 61,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 1",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -454,24 +419,10 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 68,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 1",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 69,
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Itanagar",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 70,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 4",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -496,13 +447,6 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 74,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 4",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 75,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -521,13 +465,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "9900",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 78,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 1",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -710,6 +647,78 @@
       "source": "https://en.wikipedia.org/wiki/Nagaon_district",
       "quote": "1,892,550",
       "why": "Nagaon had 1,892,550 people in 2011, ahead of Kamrup Metropolitan at 1,253,938."
+    },
+    {
+      "q": 4,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "216",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "6 faces × 6²"
+    },
+    {
+      "q": 15,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "A",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "C is adjacent to B, D, E and F, leaving A"
+    },
+    {
+      "q": 21,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "Blue",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "Purple is adjacent to Green, Orange, Red and Yellow, leaving Blue"
+    },
+    {
+      "q": 57,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "8",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "eight corners"
+    },
+    {
+      "q": 61,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "125",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "5³ inner block"
+    },
+    {
+      "q": 68,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "5",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "1 is adjacent to 2, 3, 4 and 6, leaving 5"
+    },
+    {
+      "q": 70,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "54",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "6 faces × 3²"
+    },
+    {
+      "q": 74,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "36",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "12 edges × 3"
+    },
+    {
+      "q": 78,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "96",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "6 faces × 4²"
     }
   ],
   "bulk_corrections": [

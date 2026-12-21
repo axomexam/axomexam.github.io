@@ -5,20 +5,20 @@
   "mode": "100-question deep check: arithmetic recomputed, grammar rules applied, figure geometry measured, Assam/India facts checked against Wikipedia",
   "summary": {
     "scanned": 100,
-    "wrong_key": 2,
+    "wrong_key": 11,
     "unsourced_claim": 2,
     "wrong_figure": 0,
     "structural": 13,
     "duplicate_fact": 0,
     "over_claim": 2,
-    "defects_total": 15,
-    "factual_wrong": 2,
+    "defects_total": 24,
+    "factual_wrong": 11,
     "structural_fixes": 13,
-    "total_corrections": 15,
-    "explanation_rewrites": 89,
+    "total_corrections": 24,
+    "explanation_rewrites": 98,
     "already_correct": 85,
     "removed": 0,
-    "rebalanced": 8,
+    "rebalanced": 17,
     "blind_reaudit": "21/21",
     "gate": "PASS 100/0",
     "crosscheck": "A0 C0 E0 F0",
@@ -38,6 +38,7 @@
     "Q37 wrong: highest peak is an unnamed 1,960 m point in Dima Hasao, not Hempeupet.",
     "Q35 and Q49 over-claimed the Patkai route and the 'only hill station' label.",
     "Q53 answer-in-stem and Q64 negative stem rebuilt; nine figure sets labelled.",
-    "8 options rebalanced; 89 explanations rewritten."
+    "8 options rebalanced; 89 explanations rewritten.",
+    "Follow-up: 9 figure questions keyed a \"Figure N\" placeholder instead of the real answer; options replaced with the computed values/colours/letters and keys corrected."
   ]
 }

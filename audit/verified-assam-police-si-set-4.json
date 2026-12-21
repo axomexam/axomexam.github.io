@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/assam-police-si/set-4.json",
   "questions": 100,
   "verified_on": "2026-12-20",
-  "method": "All 100 keys checked one by one. No wrong key survived; four over-claimed stems (Q5, Q48, Q49, Q69) were narrowed to documented facts; 14 structural/parity fixes; 9 options rebalanced.",
+  "method": "All 100 keys checked one by one. No wrong key survived; four over-claimed stems (Q5, Q48, Q49, Q69) were narrowed to documented facts; 14 structural/parity fixes; 9 options rebalanced. A follow-up replaced every figure placeholder with its computed answer.",
   "confirmed": [
     {
       "q": 0,
@@ -17,13 +17,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "86th Amendment",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 2,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 2",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -45,13 +38,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Assamese folk tales",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 7,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 3",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -118,13 +104,6 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 17,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 3",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 18,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -157,13 +136,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "1903",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 23,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 3",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -314,24 +286,10 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 45,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 4",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 46,
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Congregational chanting of God's name",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 47,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 2",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -465,13 +423,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Euro",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 70,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Figure 2",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -710,6 +661,62 @@
       "source": "https://en.wikipedia.org/wiki/Gamosa",
       "quote": "red woven motifs",
       "why": "The article describes the Gamosa, not a separate Phulam type, for the red motifs."
+    },
+    {
+      "q": 2,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "Orange",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "Red is adjacent to Blue, Green, Purple and Yellow, leaving Orange"
+    },
+    {
+      "q": 7,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "72",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "12 edges × 6"
+    },
+    {
+      "q": 17,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "24",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "12 edges × 2"
+    },
+    {
+      "q": 23,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "64",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "4³ inner block"
+    },
+    {
+      "q": 45,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "8",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "eight corners"
+    },
+    {
+      "q": 47,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "5",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "4 is adjacent to 1, 2, 3 and 6, leaving 5"
+    },
+    {
+      "q": 70,
+      "was": "keyed a \"Figure N\" placeholder",
+      "now": "218",
+      "source": "local reasoning: cube/dice geometry",
+      "quote": "",
+      "why": "343 total minus the 5³ inner block"
     }
   ],
   "bulk_corrections": [

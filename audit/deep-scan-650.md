@@ -32,3 +32,7 @@
 - Deep check: **4 OK, 0 ANSWER, 96 NOENTRY**.
 - Quote check: **4 OK, 0 MISS/ERR**.
 - Blind re-audit: **21/21**.
+
+## Follow-up: figure placeholders
+
+Every cube/dice question keyed a "Figure N" placeholder. The options now carry the real values (cube counts, opposite colours or numbers), keys point at them, and positions are back to A25 B25 C25 D25.
