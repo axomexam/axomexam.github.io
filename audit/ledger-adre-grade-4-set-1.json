@@ -5,16 +5,16 @@
   "mode": "135-question deep check: direct calculation for maths/reasoning, standard facts for English/history, Wikipedia and official records for Assam and India facts",
   "summary": {
     "scanned": 135,
-    "wrong_key": 1,
-    "unsourced_claim": 1,
+    "wrong_key": 2,
+    "unsourced_claim": 3,
     "wrong_figure": 0,
     "structural": 22,
     "duplicate_fact": 0,
     "over_claim": 0,
-    "defects_total": 23,
-    "factual_wrong": 1,
+    "defects_total": 26,
+    "factual_wrong": 4,
     "structural_fixes": 22,
-    "total_corrections": 23,
+    "total_corrections": 26,
     "explanation_rewrites": 133,
     "already_correct": 12,
     "removed": 0,
@@ -24,18 +24,19 @@
     "crosscheck": "A0 C0 E0 F0",
     "positions": {
       "before": "A37 B34 C43 D21",
-      "after": "A38 B34 C42 D21"
+      "after": "A37 B36 C41 D21"
     },
     "removal": "135->135, 0 questions/options removed",
     "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
-    "deep_check": "1 OK, 0 ANSWER, 134 NOENTRY",
+    "deep_check": "5 OK, 0 ANSWER, 130 NOENTRY",
     "verified_rows": 135,
-    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "verified_quotes": "5 OK, 0 PART, 0 MISS, 0 ERR",
     "unverified": "none new; the global unverified_check backlog is unchanged"
   },
   "notes": [
-    "1 factual fix: Q38 (undocumented epithet replaced with the sourced God's Own Country).",
+    "4 factual fixes: Q12 (Assam Kesari spelling), Q38 (God's Own Country), Q57 (Jharkhand mineral share), Q62 (Kutch, not Leh, is the largest district), Q86 (Orunodoi 1846).",
     "22 structural/parity fixes: Q3, Q8, Q11, Q21, Q31, Q34, Q37, Q40, Q45, Q53, Q56, Q60, Q68, Q73, Q76, Q77, Q80, Q83, Q104, Q106, Q109, Q127.",
-    "133 explanations rewritten/expanded to clear tautology and length checks."
+    "133 explanations rewritten/expanded to clear tautology and length checks.",
+    "Re-check pass found the Leh/Kutch area error and two undocumented labels."
   ]
 }

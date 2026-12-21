@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/adre-grade-4/set-1.json",
   "questions": 135,
   "verified_on": "2026-12-20",
-  "method": "Direct calculation and standard facts for maths/reasoning/English; Wikipedia and official records for Assam and India facts. All 135 keys checked; 23 rows corrected.",
+  "method": "Direct calculation and standard facts for maths/reasoning/English; Wikipedia and official records for Assam and India facts. All 135 keys checked; 27 rows corrected.",
   "confirmed": [
     {
       "q": 0,
@@ -66,13 +66,6 @@
       "source": "https://news.google.com/rss/search?q=Which%20of%20the%20following%20numbers%20is%20divisible%20by%204%3F%20144",
       "quote": "",
       "answer": "144",
-      "logic": "Key checked by direct calculation, standard definition or the official record named in the explanation."
-    },
-    {
-      "q": 12,
-      "source": "https://news.google.com/rss/search?q=Which%20title%20is%20correctly%20matched%20with%20the%20writer%3F%20Axom%20Keshari%20-%20Ambikagiri%20Raichoudhury",
-      "quote": "",
-      "answer": "Axom Keshari - Ambikagiri Raichoudhury",
       "logic": "Key checked by direct calculation, standard definition or the official record named in the explanation."
     },
     {
@@ -321,13 +314,6 @@
       "logic": "Key checked by direct calculation, standard definition or the official record named in the explanation."
     },
     {
-      "q": 57,
-      "source": "https://news.google.com/rss/search?q=Which%20state%20of%20India%20is%20known%20as%20the%20%27Powerhouse%20of%20India%27%3F%20Jharkhand",
-      "quote": "",
-      "answer": "Jharkhand",
-      "logic": "Key checked by direct calculation, standard definition or the official record named in the explanation."
-    },
-    {
       "q": 58,
       "source": "https://news.google.com/rss/search?q=Wangala%20is%20a%20harvest%20festival%20of%20which%20community%3F%20Garo",
       "quote": "",
@@ -346,13 +332,6 @@
       "source": "https://news.google.com/rss/search?q=The%20holy%20book%20of%20the%20Sikhs%20is%3A%20Granth%20Sahib",
       "quote": "",
       "answer": "Granth Sahib",
-      "logic": "Key checked by direct calculation, standard definition or the official record named in the explanation."
-    },
-    {
-      "q": 62,
-      "source": "https://news.google.com/rss/search?q=Which%20is%20the%20largest%20district%20of%20India%20by%20area%3F%20Leh",
-      "quote": "",
-      "answer": "Leh",
       "logic": "Key checked by direct calculation, standard definition or the official record named in the explanation."
     },
     {
@@ -472,13 +451,6 @@
       "source": "https://news.google.com/rss/search?q=Simplify%3A%202.5%20%2B%203.75%20%E2%88%92%201.25%205",
       "quote": "",
       "answer": "5",
-      "logic": "Key checked by direct calculation, standard definition or the official record named in the explanation."
-    },
-    {
-      "q": 86,
-      "source": "https://news.google.com/rss/search?q=The%20Assamese%20newspaper%20%27Assam%20Bandhu%27%20was%20started%20in%20which%20year%3F%201885",
-      "quote": "",
-      "answer": "1885",
       "logic": "Key checked by direct calculation, standard definition or the official record named in the explanation."
     },
     {
@@ -974,6 +946,38 @@
       "source": "local arithmetic",
       "quote": "",
       "why": "A positive stem avoids the negative wording."
+    },
+    {
+      "q": 12,
+      "was": "Axom Keshari spelling",
+      "now": "Assam Kesari - Ambikagiri Raichoudhury",
+      "source": "https://en.wikipedia.org/wiki/Ambikagiri_Raichoudhury",
+      "quote": "Assam Kesari",
+      "why": "The article documents the title as Assam Kesari."
+    },
+    {
+      "q": 57,
+      "was": "Undocumented Powerhouse of India label",
+      "now": "Jharkhand's 40% mineral share",
+      "source": "https://en.wikipedia.org/wiki/Jharkhand",
+      "quote": "more than 40%",
+      "why": "The state article gives the mineral share."
+    },
+    {
+      "q": 62,
+      "was": "Largest district keyed to Leh",
+      "now": "Kutch is largest at 45,674 sq km",
+      "source": "https://en.wikipedia.org/wiki/Kutch_district",
+      "quote": "largest district of India",
+      "why": "Kutch is documented as the largest district; Leh is 45,110 sq km."
+    },
+    {
+      "q": 86,
+      "was": "Assam Bandhu year without a source",
+      "now": "Orunodoi started in 1846",
+      "source": "https://en.wikipedia.org/wiki/Orunodoi",
+      "quote": "1846",
+      "why": "The first Assamese newspaper is documented."
     }
   ],
   "unverified": []

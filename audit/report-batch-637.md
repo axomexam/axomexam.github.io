@@ -216,3 +216,13 @@ in English and Assamese) before the batch is reported as finished.
 - Deep check: **1 OK, 0 ANSWER, 134 NOENTRY**; quote check **1 OK, 0 MISS/ERR**.
 - Positions: **A38 B34 C42 D21**, PASS.
 - The global duplicate, superlative and unverified backlogs are unchanged.
+
+## Re-check pass — the largest district
+
+The first pass accepted **Leh** as the largest district. The Wikipedia area figures are Leh 45,110 sq km and **Kutch 45,674 sq km**, and the Kutch article states plainly that Kutch is the largest district of India. The key is now **Kutch**.
+
+Two more undocumented labels were replaced: **Jharkhand** “Powerhouse of India” became the sourced **more than 40% of India's mineral production**, and **Assam Bandhu 1885** became **Orunodoi 1846**. The **Axom Keshari** spelling was aligned with the source, **Assam Kesari**.
+
+- Gate: **PASS 135/0**; crosscheck **A0 C0 E0 F0**.
+- Deep check: **5 OK, 0 ANSWER, 130 NOENTRY**; quote check **5 OK, 0 MISS/ERR**.
+- Positions: **A37 B36 C41 D21**, PASS.
