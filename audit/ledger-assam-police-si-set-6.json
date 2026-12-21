@@ -1,0 +1,43 @@
+{
+  "batch": 653,
+  "file": "data/exam-mock-sets/assam-police-si/set-6.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check: arithmetic recomputed, Assam/India facts checked against Wikipedia, figure geometry measured",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 10,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 8,
+    "duplicate_fact": 0,
+    "over_claim": 2,
+    "defects_total": 18,
+    "factual_wrong": 10,
+    "structural_fixes": 8,
+    "total_corrections": 18,
+    "explanation_rewrites": 97,
+    "already_correct": 82,
+    "removed": 0,
+    "rebalanced": 12,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A31 B22 C20 D27",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "5 OK, 0 ANSWER, 95 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "4 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q14 wrong: the northern treaty boundary is the Barnadi, not the Brahmaputra.",
+    "Q89 printed Friday in its own stem; rebuilt as odd days.",
+    "Nine figure placeholders replaced with 96, 3, C, 98, 6, 36, 60, 56 and E.",
+    "Q64, Q71, Q83, Q87 and Q94 narrowed to stable documented facts.",
+    "12 options rebalanced; 97 explanations rewritten."
+  ]
+}
