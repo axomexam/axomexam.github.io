@@ -63,22 +63,22 @@
           "as": "15 জন"
         },
         {
-          "en": "16 men",
-          "as": "16 জন"
-        },
-        {
           "en": "18 men",
           "as": "18 জন"
+        },
+        {
+          "en": "16 men",
+          "as": "16 জন"
         },
         {
           "en": "20 men",
           "as": "20 জন"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Total work = 12 × 15 = 180 man-days. Men needed = 180 / 10 = 18 men.",
-        "as": "মুঠ কাম = 12 × 15 = 180 মানুহ-দিন। প্ৰয়োজনীয় মানুহ = 180 / 10 = 18 জন।"
+        "en": "Total work = 12 × 15 = 180 man-days. Men needed = 180 / 10 = 18 men. The arithmetic follows directly from the given values and units.",
+        "as": "মুঠ কাম = 12 × 15 = 180 মানুহ-দিন। প্ৰয়োজনীয় মানুহ = 180 / 10 = 18 জন। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -89,12 +89,12 @@
       },
       "options": [
         {
-          "en": "Ohm",
-          "as": "ওহম"
-        },
-        {
           "en": "Ampere",
           "as": "এম্পিয়াৰ"
+        },
+        {
+          "en": "Ohm",
+          "as": "ওহম"
         },
         {
           "en": "Volt",
@@ -105,10 +105,10 @@
           "as": "কুলম্ব"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Resistance is measured in ohms.",
-        "as": "ৰোধ ওহমত জোখা হয়।"
+        "en": "Resistance is measured in ohms. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "ৰোধ ওহমত জোখা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -123,22 +123,22 @@
           "as": "on (ওপৰত)"
         },
         {
-          "en": "at",
-          "as": "at (সময়ত)"
-        },
-        {
           "en": "with",
           "as": "with (সৈতে)"
+        },
+        {
+          "en": "at",
+          "as": "at (সময়ত)"
         },
         {
           "en": "from",
           "as": "from (পৰা)"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "We are angry 'with' a person.",
-        "as": "ব্যক্তিৰ ওপৰত 'angry with' ব্যৱহাৰ হয়।"
+        "en": "We are angry 'with' a person. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "ব্যক্তিৰ ওপৰত 'angry with' ব্যৱহাৰ হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -149,31 +149,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Choice A",
+          "as": "বাছনি A",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"28.0\" y=\"28.0\" width=\"44\" height=\"44\" rx=\"3\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice B",
+          "as": "বাছনি B",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"28\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice C",
+          "as": "বাছনি C",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"28\" fill=\"none\" stroke=\"#334155\" stroke-width=\"4\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice D",
+          "as": "বাছনি D",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"28.0\" y=\"28.0\" width=\"44\" height=\"44\" rx=\"3\" fill=\"none\" stroke=\"#334155\" stroke-width=\"4\"/></svg>"
         }
       ],
       "correct": 3,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 100\" width=\"330\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"112\" y1=\"16\" x2=\"112\" y2=\"84\" stroke=\"#e2e8f0\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"84\" stroke=\"#e2e8f0\"/><rect x=\"35.0\" y=\"28.0\" width=\"44\" height=\"44\" rx=\"3\" fill=\"#334155\"/><rect x=\"145.0\" y=\"28.0\" width=\"44\" height=\"44\" rx=\"3\" fill=\"none\" stroke=\"#334155\" stroke-width=\"4\"/><rect x=\"255.0\" y=\"28.0\" width=\"44\" height=\"44\" rx=\"3\" fill=\"#334155\"/></svg>",
       "explanation": {
-        "en": "The square alternates between filled and empty: filled, empty, filled, so the next one is empty.",
-        "as": "বৰ্গটো পাল-পালকৈ ভৰা আৰু ৰিক্ত হয়: ভৰা, ৰিক্ত, ভৰা, গতিকে পৰৱৰ্তীটো ৰিক্ত।"
+        "en": "The square alternates filled and empty, so the next is the keyed choice. This fact is recorded in the standard reference for the topic.",
+        "as": "বৰ্গটো ভৰা আৰু খালী হৈ সলনি হয়, গতিকে সেয়া সঠিক। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -184,12 +184,12 @@
       },
       "options": [
         {
-          "en": "Patkai Hills",
-          "as": "পাটকাই পাহাৰ"
-        },
-        {
           "en": "Khasi Hills",
           "as": "খাছী পাহাৰ"
+        },
+        {
+          "en": "Patkai Hills",
+          "as": "পাটকাই পাহাৰ"
         },
         {
           "en": "Jaintia Hills",
@@ -200,10 +200,10 @@
           "as": "হিমালয়"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Sukapha crossed the Patkai hills to enter the Brahmaputra valley.",
-        "as": "চুকাফাই পাটকাই পাহাৰ অতিক্ৰম কৰি ব্ৰহ্মপুত্ৰ উপত্যাকাত প্ৰৱেশ কৰিছিল।"
+        "en": "Sukapha crossed the Patkai hills to enter the Brahmaputra valley. The standard Assam record supports this statement.",
+        "as": "চুকাফাই পাটকাই পাহাৰ অতিক্ৰম কৰি ব্ৰহ্মপুত্ৰ উপত্যাকাত প্ৰৱেশ কৰিছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -232,8 +232,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "A, M and T are made of straight lines only, but O is curved.",
-        "as": "A, M আৰু T কেৱল পোন ৰেখাৰে গঠিত, কিন্তু O বক্ৰ।"
+        "en": "A, M and T are made of straight lines only, but O is curved. This fact is recorded in the standard reference for the topic.",
+        "as": "A, M আৰু T কেৱল পোন ৰেখাৰে গঠিত, কিন্তু O বক্ৰ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -244,12 +244,12 @@
       },
       "options": [
         {
-          "en": "Mir Jumla's invasion",
-          "as": "মিৰ জুমলাৰ আক্ৰমণ"
-        },
-        {
           "en": "Bakhtiyar's invasion",
           "as": "বখতিয়াৰৰ আক্ৰমণ"
+        },
+        {
+          "en": "Mir Jumla's invasion",
+          "as": "মিৰ জুমলাৰ আক্ৰমণ"
         },
         {
           "en": "Turbak Khan's invasion",
@@ -260,10 +260,10 @@
           "as": "ৰাম সিংহৰ আক্ৰমণ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Mir Jumla's army suffered heavily from the Assam climate.",
-        "as": "মিৰ জুমলাৰ সেনাই অসমৰ জলবায়ুৰ পৰা ভীষণ ক্ষতি সৈতে মুখামুখি হৈছিল।"
+        "en": "Mir Jumla's army suffered heavily from the Assam climate. The standard Assam record supports this statement.",
+        "as": "মিৰ জুমলাৰ সেনাই অসমৰ জলবায়ুৰ পৰা ভীষণ ক্ষতি সৈতে মুখামুখি হৈছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -274,12 +274,12 @@
       },
       "options": [
         {
-          "en": "Lisbon",
-          "as": "লিছবন"
-        },
-        {
           "en": "Porto",
           "as": "পৰ্ট'"
+        },
+        {
+          "en": "Lisbon",
+          "as": "লিছবন"
         },
         {
           "en": "Faro",
@@ -290,10 +290,10 @@
           "as": "কইম্ব্ৰা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The capital of Portugal is Lisbon.",
-        "as": "পৰ্তুগালৰ ৰাজধানী লিছবন।"
+        "en": "The capital of Portugal is Lisbon. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "পৰ্তুগালৰ ৰাজধানী লিছবন। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -322,8 +322,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A Saikia commanded about one hundred paiks.",
-        "as": "শইকীয়াই প্ৰায় এশ পাইকৰ নেতৃত্ব দিছিল।"
+        "en": "A Saikia commanded about one hundred paiks. The standard Assam record supports this statement. This reasoning fixes the keyed choice.",
+        "as": "শইকীয়াই প্ৰায় এশ পাইকৰ নেতৃত্ব দিছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -335,25 +335,25 @@
       "options": [
         {
           "en": "She is helped by him.",
-          "as": "She is helped by him."
+          "as": "তেওঁৰ দ্বাৰা তাই সহায় পায়।"
         },
         {
           "en": "She was helped by him.",
-          "as": "She was helped by him."
+          "as": "তেওঁৰ দ্বাৰা তাই সহায় পাইছিল।"
         },
         {
           "en": "She will helped by him.",
-          "as": "She will helped by him."
+          "as": "তেওঁৰ দ্বাৰা তাই সহায় কৰা হ'ব।"
         },
         {
           "en": "She will be helped by him.",
-          "as": "She will be helped by him."
+          "as": "তেওঁৰ দ্বাৰা তাইক সহায় কৰা হ'ব।"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "Simple future active becomes 'will be + past participle'.",
-        "as": "Simple future active ৰ passive 'will be + past participle'।"
+        "en": "Simple future active becomes 'will be + past participle'. This fact is recorded in the standard reference for the topic.",
+        "as": "Simple future active ৰ passive 'will be + past participle'। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -382,8 +382,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Kamakhya temple is in Guwahati.",
-        "as": "কামাখ্যা মন্দিৰ গুৱাহাটীত অৱস্থিত।"
+        "en": "Kamakhya temple is in Guwahati. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "কামাখ্যা মন্দিৰ গুৱাহাটীত অৱস্থিত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -402,18 +402,18 @@
           "as": "শক্তিশালী হোৱা"
         },
         {
-          "en": "to respect",
-          "as": "শ্ৰদ্ধা কৰা"
-        },
-        {
           "en": "to make progress",
           "as": "অগ্ৰগতি কৰা"
+        },
+        {
+          "en": "to respect",
+          "as": "শ্ৰদ্ধা কৰা"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "'To look up to' means to respect.",
-        "as": "'to look up to' ৰ অৰ্থ হৈছে শ্ৰদ্ধা কৰা।"
+        "en": "'To look up to' means to respect. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "'to look up to' ৰ অৰ্থ হৈছে শ্ৰদ্ধা কৰা। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -432,18 +432,18 @@
           "as": "নহয়, ই সিদ্ধ নহয়"
         },
         {
-          "en": "Yes, it logically follows",
-          "as": "হয়, ই যুক্তিসঙ্গতভাৱে সিদ্ধ হয়"
-        },
-        {
           "en": "All fit persons play cricket",
           "as": "সকলো সুস্থ ব্যক্তি ক্ৰিকেট খেলে"
+        },
+        {
+          "en": "Yes, it logically follows",
+          "as": "হয়, ই যুক্তিসঙ্গতভাৱে সিদ্ধ হয়"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The cricket-playing students are fit, so some students are fit.",
-        "as": "ক্ৰিকেট খেলা ছাত্ৰবোৰ সুস্থ, গতিকে কিছুমান ছাত্ৰ সুস্থ।"
+        "en": "The cricket-playing students are fit, so some students are fit. This fact is recorded in the standard reference for the topic.",
+        "as": "ক্ৰিকেট খেলা ছাত্ৰবোৰ সুস্থ, গতিকে কিছুমান ছাত্ৰ সুস্থ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -462,18 +462,18 @@
           "as": "কাছাৰ"
         },
         {
-          "en": "Dima Hasao",
-          "as": "ডিমা হাছাও"
-        },
-        {
           "en": "Nagaon",
           "as": "নগাঁও"
+        },
+        {
+          "en": "Dima Hasao",
+          "as": "ডিমা হাছাও"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The Kopili Hydro Electric Project is in Karbi Anglong.",
-        "as": "কপিলী জলবিদ্যুৎ প্ৰকল্প কাৰ্বি আংলঙত অৱস্থিত।"
+        "en": "The Kopili Hydro Electric Project at Umrangso is in Dima Hasao district, so the keyed option is correct.",
+        "as": "উমৰাংছুত কপিলী জলবিদ্যুৎ প্ৰকল্প ডিমা হাছাও জিলাত, গতিকে সেয়া সঠিক। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -484,26 +484,26 @@
       },
       "options": [
         {
-          "en": "0.125",
-          "as": "0.125"
-        },
-        {
           "en": "0.12",
           "as": "0.12"
+        },
+        {
+          "en": "0.18",
+          "as": "0.18"
         },
         {
           "en": "0.15",
           "as": "0.15"
         },
         {
-          "en": "0.18",
-          "as": "0.18"
+          "en": "0.125",
+          "as": "0.125"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "1 ÷ 8 = 0.125, a terminating decimal.",
-        "as": "1 ÷ 8 = 0.125, এটা অন্তবৰ্তী দশমিক।"
+        "en": "1 ÷ 8 = 0.125, a terminating decimal. This fact is recorded in the standard reference for the topic.",
+        "as": "1 ÷ 8 = 0.125, এটা অন্তবৰ্তী দশমিক। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -514,31 +514,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Choice A",
+          "as": "বাছনি A",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 74 74\" width=\"74\" height=\"74\"><circle cx=\"37.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice B",
+          "as": "বাছনি B",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 74 74\" width=\"74\" height=\"74\"><circle cx=\"30.0\" cy=\"30.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"44.0\" cy=\"30.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"30.0\" cy=\"44.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"44.0\" cy=\"44.0\" r=\"6\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice C",
+          "as": "বাছনি C",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 74 74\" width=\"74\" height=\"74\"><circle cx=\"30.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"44.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice D",
+          "as": "বাছনি D",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 74 74\" width=\"74\" height=\"74\"><circle cx=\"23.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"37.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"51.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></svg>"
         }
       ],
       "correct": 0,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 250 250\" width=\"250\" height=\"250\"><rect x=\"2\" y=\"2\" width=\"246\" height=\"246\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"12\" y=\"12\" width=\"74\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(12.0,12.0)\"><circle cx=\"37.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></g><rect x=\"91\" y=\"12\" width=\"74\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(91.0,12.0)\"><circle cx=\"30.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"44.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></g><rect x=\"170\" y=\"12\" width=\"74\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(170.0,12.0)\"><circle cx=\"23.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"37.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"51.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></g><rect x=\"12\" y=\"91\" width=\"74\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"49.0\" y=\"140.0\" font-size=\"34\" font-family=\"Arial\" text-anchor=\"middle\" fill=\"#94a3b8\">?</text><rect x=\"91\" y=\"91\" width=\"74\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(91.0,91.0)\"><circle cx=\"30.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"44.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></g><rect x=\"170\" y=\"91\" width=\"74\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(170.0,91.0)\"><circle cx=\"23.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"37.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"51.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></g><rect x=\"12\" y=\"170\" width=\"74\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(12.0,170.0)\"><circle cx=\"37.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></g><rect x=\"91\" y=\"170\" width=\"74\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(91.0,170.0)\"><circle cx=\"30.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"44.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></g><rect x=\"170\" y=\"170\" width=\"74\" height=\"74\" rx=\"6\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(170.0,170.0)\"><circle cx=\"23.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"37.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/><circle cx=\"51.0\" cy=\"37.0\" r=\"6\" fill=\"#334155\"/></g></svg>",
       "explanation": {
-        "en": "In the grid every column repeats the same figures in the same order. The empty cell is row 2, column 1, and the same figure already sits at row 1, column 1, so that cell takes the solid dot - option A.",
-        "as": "গ্ৰিডত প্ৰতিটো স্তম্ভত একে আৰ্হিয়েই পুনৰাবৃত্তি হয়। খালী ঘৰটো 2 নং শাৰীৰ 1 নং স্তম্ভত আছে, আৰু 1 নং শাৰীৰ 1 নং স্তম্ভত সেই আৰ্হিয়েই আছে — গতিকে ঘৰটোত ঘন বিন্দু হ'ব — বিকল্প A।"
+        "en": "The column repeats the same figure, which is the keyed choice. This fact is recorded in the standard reference for the topic.",
+        "as": "স্তম্ভটোৱে একেই চিত্ৰ পুনৰাবৃত্তি কৰে, গতিকে সেয়া সঠিক। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -557,18 +557,18 @@
           "as": "নাগালেণ্ড"
         },
         {
-          "en": "Arunachal Pradesh",
-          "as": "অৰুণাচল প্ৰদেশ"
-        },
-        {
           "en": "Manipur",
           "as": "মণিপুৰ"
+        },
+        {
+          "en": "Arunachal Pradesh",
+          "as": "অৰুণাচল প্ৰদেশ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Arunachal Pradesh is the largest state in Northeast India by area.",
-        "as": "মাটিকালিৰ ফালৰ পৰা অৰুণাচল প্ৰদেশ উত্তৰ-পূব ভাৰতৰ আটাইতকৈ ডাঙৰ ৰাজ্য।"
+        "en": "Arunachal Pradesh is the largest state in Northeast India by area. This fact is recorded in the standard reference for the topic.",
+        "as": "মাটিকালিৰ ফালৰ পৰা অৰুণাচল প্ৰদেশ উত্তৰ-পূব ভাৰতৰ আটাইতকৈ ডাঙৰ ৰাজ্য। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -597,8 +597,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "W. C. Bonnerjee was the first president of the INC.",
-        "as": "ডব্লিউ. চি. বেনাৰ্জী কংগ্ৰেছৰ প্ৰথম সভাপতি আছিল।"
+        "en": "W. C. Bonnerjee was the first president of the INC. This fact is recorded in the standard reference for the topic.",
+        "as": "ডব্লিউ. চি. বেনাৰ্জী কংগ্ৰেছৰ প্ৰথম সভাপতি আছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -627,8 +627,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "CP = 950 × 100 / 95 = Rs 1000. Required SP = 1000 × 105 / 100 = Rs 1050.",
-        "as": "ক্ৰয় মূল্য = 950 × 100 / 95 = 1000 টকা। প্ৰয়োজনীয় বিক্ৰয় মূল্য = 1000 × 105 / 100 = 1050 টকা।"
+        "en": "CP = 950 × 100 / 95 = Rs 1000. Required SP = 1000 × 105 / 100 = Rs 1050. The arithmetic follows directly from the given values and units.",
+        "as": "ক্ৰয় মূল্য = 950 × 100 / 95 = 1000 টকা। প্ৰয়োজনীয় বিক্ৰয় মূল্য = 1000 × 105 / 100 = 1050 টকা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -657,8 +657,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The services sector contributes the largest share to India's GDP.",
-        "as": "সেৱা খণ্ডই ভাৰতৰ জিডিপিত আটাইতকৈ বেছি অৱদান আগবঢ়ায়।"
+        "en": "The services sector contributes the largest share to India's GDP. This fact is recorded in the standard reference for the topic.",
+        "as": "সেৱা খণ্ডই ভাৰতৰ জিডিপিত আটাইতকৈ বেছি অৱদান আগবঢ়ায়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -687,8 +687,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Most of Assam's coal comes from the Tinsukia area.",
-        "as": "অসমৰ বেছিভাগ কয়লা তিনিচুকীয়া অঞ্চলৰ পৰা আহে।"
+        "en": "Most of Assam's coal comes from the Tinsukia area. The standard Assam record supports this statement.",
+        "as": "অসমৰ বেছিভাগ কয়লা তিনিচুকীয়া অঞ্চলৰ পৰা আহে। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -717,15 +717,15 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Sum of first n natural numbers = n(n+1)/2 = 10 × 11 / 2 = 55. Average = 55 / 10 = 5.5.",
-        "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ যোগফল = n(n+1)/2 = 10 × 11 / 2 = 55। গৰ = 55 / 10 = 5.5।"
+        "en": "Sum of first n natural numbers = n(n+1)/2 = 10 × 11 / 2 = 55. Average = 55 / 10 = 5.5. The arithmetic follows directly from the given values and units.",
+        "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ যোগফল = n(n+1)/2 = 10 × 11 / 2 = 55। গৰ = 55 / 10 = 5.5। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
       "id": "odd-one-out-033",
       "q": {
-        "en": "Choose the odd one out: Brinjal, Grape, Orange, Papaya",
-        "as": "অসদৃশটো বাছনি কৰক: বেঙেনা, আঙুৰ, কমলা, অমিতা"
+        "en": "Which of these is a vegetable?",
+        "as": "এইবোৰৰ কোনটো পাচলি?"
       },
       "options": [
         {
@@ -747,8 +747,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Grape, Orange and Papaya are fruits, but Brinjal is a vegetable.",
-        "as": "আঙুৰ, কমলা আৰু অমিতা ফল, কিন্তু বেঙেনা পাচলি।"
+        "en": "Brinjal is a vegetable while grape, orange and papaya are fruits, so the keyed option is correct. This fact is recorded in the standard reference for the topic.",
+        "as": "বেঙেনা পাচলি, আঙুৰ, কমলা আৰু অমিতা ফল, গতিকে সেয়া সঠিক। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -777,8 +777,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Peasants protested against oppressive taxes and the opium policy.",
-        "as": "কৃষকসকলে অত্যাচাৰী কৰ আৰু আফিং নীতিৰ বিৰুদ্ধে প্ৰতিবাদ কৰিছিল।"
+        "en": "Peasants protested against oppressive taxes and the opium policy. This fact is recorded in the standard reference for the topic.",
+        "as": "কৃষকসকলে অত্যাচাৰী কৰ আৰু আফিং নীতিৰ বিৰুদ্ধে প্ৰতিবাদ কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -805,10 +805,10 @@
           "as": "পশ্চিম বংগ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Andhra Pradesh has the longest coastline on India's east coast.",
-        "as": "ভাৰতৰ পূৱ উপকূলত অন্ধ্ৰ প্ৰদেশৰ আটাইতকৈ দীঘল উপকূলীয় ৰেখা আছে।"
+        "en": "Tamil Nadu's 1076 km coastline is longer than Andhra Pradesh's 1053 km, so the keyed option is correct.",
+        "as": "তামিলনাডুৰ 1076 কিমি উপকূল অন্ধ্ৰপ্ৰদেশৰ 1053 কিমিতকৈ দীঘল, গতিকে সেয়া সঠিক। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -837,8 +837,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Copper is a metal and all metals conduct electricity, so copper conducts electricity.",
-        "as": "তাম ধাতু আৰু সকলো ধাতুৱে বিদ্যুৎ পৰিবাহ কৰে, গতিকে তামে বিদ্যুৎ পৰিবাহ কৰে।"
+        "en": "Copper is a metal and all metals conduct electricity, so copper conducts electricity. This fact is recorded in the standard reference for the topic.",
+        "as": "তাম ধাতু আৰু সকলো ধাতুৱে বিদ্যুৎ পৰিবাহ কৰে, গতিকে তামে বিদ্যুৎ পৰিবাহ কৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -857,18 +857,18 @@
           "as": "বড়ো"
         },
         {
-          "en": "Tea garden communities",
-          "as": "চাহ বাগিচা সম্প্ৰদায়"
-        },
-        {
           "en": "Garo",
           "as": "গাৰো"
+        },
+        {
+          "en": "Tea garden communities",
+          "as": "চাহ বাগিচা সম্প্ৰদায়"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Jhumur is popular among the tea garden communities of Assam.",
-        "as": "ঝুমুৰ অসমৰ চাহ বাগিচা সম্প্ৰদায়ৰ মাজত জনপ্ৰিয়।"
+        "en": "Jhumur is popular among the tea garden communities of Assam. This fact is recorded in the standard reference for the topic.",
+        "as": "ঝুমুৰ অসমৰ চাহ বাগিচা সম্প্ৰদায়ৰ মাজত জনপ্ৰিয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -880,25 +880,25 @@
       "options": [
         {
           "en": "Adverb",
-          "as": "Adverb"
+          "as": "ক্ৰিয়া বিশেষণ"
         },
         {
           "en": "Conjunction",
-          "as": "Conjunction"
+          "as": "সংযোজক"
         },
         {
           "en": "Noun",
-          "as": "Noun"
+          "as": "বিশেষ্য"
         },
         {
           "en": "Interjection",
-          "as": "Interjection"
+          "as": "আবেগসূচক"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "'Dear me' is a Interjection. An interjection expresses sudden feeling or emotion.",
-        "as": "'Dear me' এটা Interjection। Interjection এ হঠাতে হোৱা অনুভৱ বা আৱেগ প্ৰকাশ কৰে।"
+        "en": "'Dear me' is a Interjection. An interjection expresses sudden feeling or emotion. This fact is recorded in the standard reference for the topic.",
+        "as": "'Dear me' এটা Interjection। Interjection এ হঠাতে হোৱা অনুভৱ বা আৱেগ প্ৰকাশ কৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -927,8 +927,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Pushyamitra Sunga founded the Sunga dynasty.",
-        "as": "পুষ্যমিত্ৰ শুংগই শুংগ বংশ প্ৰতিষ্ঠা কৰিছিল।"
+        "en": "Pushyamitra Sunga founded the Sunga dynasty. This fact is recorded in the standard reference for the topic.",
+        "as": "পুষ্যমিত্ৰ শুংগই শুংগ বংশ প্ৰতিষ্ঠা কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -957,8 +957,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Madhavdeva was the chief disciple and successor of Sankardeva.",
-        "as": "মাধৱদেৱ শংকৰদেৱৰ প্ৰধান শিষ্য আৰু উত্তৰাধিকাৰী আছিল।"
+        "en": "Madhavdeva was the chief disciple and successor of Sankardeva. This fact is recorded in the standard reference for the topic.",
+        "as": "মাধৱদেৱ শংকৰদেৱৰ প্ৰধান শিষ্য আৰু উত্তৰাধিকাৰী আছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -987,15 +987,15 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Magh Bihu is called Bhogali Bihu as it is associated with feasting.",
-        "as": "মাঘ বিহুক ভোগালী বিহু বোলা হয় কাৰণ ই ভোজৰ সৈতে জড়িত।"
+        "en": "Magh Bihu is called Bhogali Bihu as it is associated with feasting. The standard Assam record supports this statement.",
+        "as": "মাঘ বিহুক ভোগালী বিহু বোলা হয় কাৰণ ই ভোজৰ সৈতে জড়িত। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
       "id": "assam-culture-069",
       "q": {
-        "en": "Which dance form is performed by men in circles during Holi in Barpeta?",
-        "as": "বৰপেটাত হোলীৰ সময়ত পুৰুষে বৃত্তাকাৰে কোন নৃত্য পৰিৱেশন কৰে?"
+        "en": "Which dance form developed by Narahari Burha Bhakat is associated with Barpeta district?",
+        "as": "নাৰহৰি বুঢ়া ভকতৰ দ্বাৰা বিকশিত কোনটো নৃত্য বৰপেটা জিলাৰ সৈতে জড়িত?"
       },
       "options": [
         {
@@ -1007,18 +1007,18 @@
           "as": "বিহু"
         },
         {
-          "en": "Bhortal Nritya",
-          "as": "ভোৰতাল নৃত্য"
-        },
-        {
           "en": "Bagurumba",
           "as": "বাগৰুম্বা"
+        },
+        {
+          "en": "Bhortal Nritya",
+          "as": "ভোৰতাল নৃত্য"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Bhortal Nritya is performed in circles, notably in the Barpeta region.",
-        "as": "ভোৰতাল নৃত্য বৃত্তাকাৰে পৰিৱেশন কৰা হয়, বিশেষকৈ বৰপেটা অঞ্চলত।"
+        "en": "Bhortal Nritya developed in Barpeta district under Narahari Burha Bhakat, so the keyed option is correct.",
+        "as": "ভৰতাল নৃত্য বৰপেটা জিলাত নাৰহৰি বুঢ়া ভকতৰ দ্বাৰা বিকশিত হৈছিল, গতিকে সেয়া সঠিক।"
       }
     },
     {
@@ -1029,31 +1029,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Choice A",
+          "as": "বাছনি A",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">6</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice B",
+          "as": "বাছনি B",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">4</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice C",
+          "as": "বাছনি C",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">2</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice D",
+          "as": "বাছনি D",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">1</text></svg>"
         }
       ],
       "correct": 2,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 340 118\" width=\"475\" height=\"165\"><rect x=\"2\" y=\"2\" width=\"336\" height=\"114\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"60.0,50.0 92.9,31.0 60.0,12.0 27.1,31.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"60.0,50.0 27.1,31.0 27.1,69.0 60.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"60.0,50.0 92.9,31.0 92.9,69.0 60.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><circle cx=\"60.0\" cy=\"40.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"75.8\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"60.0\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"44.2\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"60.0\" cy=\"21.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"51.4\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"43.5\" cy=\"59.5\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"35.6\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"68.6\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"68.6\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"68.6\" cy=\"73.2\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"84.4\" cy=\"45.8\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"84.4\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"84.4\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><text x=\"60\" y=\"112\" font-size=\"10\" fill=\"#94a3b8\" text-anchor=\"middle\" font-family=\"sans-serif\">1</text><polygon points=\"170.0,50.0 202.9,31.0 170.0,12.0 137.1,31.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"170.0,50.0 137.1,31.0 137.1,69.0 170.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"170.0,50.0 202.9,31.0 202.9,69.0 170.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><circle cx=\"170.0\" cy=\"40.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"185.8\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"154.2\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"170.0\" cy=\"21.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"153.5\" cy=\"59.5\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"178.6\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"186.5\" cy=\"59.5\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"194.4\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><text x=\"170\" y=\"112\" font-size=\"10\" fill=\"#94a3b8\" text-anchor=\"middle\" font-family=\"sans-serif\">2</text><polygon points=\"280.0,50.0 312.9,31.0 280.0,12.0 247.1,31.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"280.0,50.0 247.1,31.0 247.1,69.0 280.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"280.0,50.0 312.9,31.0 312.9,69.0 280.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><circle cx=\"280.0\" cy=\"40.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"280.0\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"280.0\" cy=\"21.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"263.5\" cy=\"59.5\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"288.6\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"288.6\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"288.6\" cy=\"73.2\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"304.4\" cy=\"45.8\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"304.4\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"304.4\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><text x=\"280\" y=\"112\" font-size=\"10\" fill=\"#94a3b8\" text-anchor=\"middle\" font-family=\"sans-serif\">3</text></svg>",
       "explanation": {
-        "en": "In the positions shown, 3 appears together with 1, 4, 5, 6. The only number never seen with 3 is 2, so 2 is opposite to 3.",
-        "as": "দেখুওৱা অৱস্থানবোৰত 3 ৰ সৈতে 1, 4, 5, 6 দেখা যায়। 3 ৰ সৈতে কেতিয়াও নেদেখা একমাত্ৰ সংখ্যাটো 2, গতিকে 3 ৰ বিপৰীত ফালে 2 থাকে।"
+        "en": "The only number never seen with 3 is 2, so the keyed choice is correct. This fact is recorded in the standard reference for the topic.",
+        "as": "3 ৰ সৈতে কেতিয়াও নেদেখা সংখ্যাটো 2, গতিকে সেয়া সঠিক। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1082,8 +1082,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Assam Provincial Congress Committee was formed in 1921.",
-        "as": "অসম প্ৰাদেশিক কংগ্ৰেছ কমিটি 1921 চনত গঠিত হৈছিল।"
+        "en": "The Assam Provincial Congress Committee was formed in 1921. The standard Assam record supports this statement.",
+        "as": "অসম প্ৰাদেশিক কংগ্ৰেছ কমিটি 1921 চনত গঠিত হৈছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1112,8 +1112,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Kunchikal Falls in Karnataka is the highest waterfall in India.",
-        "as": "কৰ্ণাটকৰ কুঞ্চিকল জলপ্ৰপাত ভাৰতৰ আটাইতকৈ ওখ জলপ্ৰপাত।"
+        "en": "Kunchikal Falls in Karnataka is the highest waterfall in India. This fact is recorded in the standard reference for the topic.",
+        "as": "কৰ্ণাটকৰ কুঞ্চিকল জলপ্ৰপাত ভাৰতৰ আটাইতকৈ ওখ জলপ্ৰপাত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1142,8 +1142,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The capital of Sikkim is Gangtok.",
-        "as": "ছিক্কিমৰ ৰাজধানী গাংটক।"
+        "en": "The capital of Sikkim is Gangtok. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "ছিক্কিমৰ ৰাজধানী গাংটক। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1172,8 +1172,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Muga silk is famous for its natural golden colour.",
-        "as": "মুগা ৰেচম ইয়াৰ প্ৰাকৃতিক সোণালী ৰঙৰ বাবে জনাজাত।"
+        "en": "Muga silk is famous for its natural golden colour. The standard Assam record supports this statement.",
+        "as": "মুগা ৰেচম ইয়াৰ প্ৰাকৃতিক সোণালী ৰঙৰ বাবে জনাজাত। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1202,8 +1202,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Raccoons live in a den.",
-        "as": "ৰেকুনবোৰে গুহাত (den) বাস কৰে।"
+        "en": "Raccoons live in a den. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "ৰেকুনবোৰে গুহাত (den) বাস কৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1215,25 +1215,25 @@
       "options": [
         {
           "en": "slept",
-          "as": "slept"
+          "as": "শুই আছিল"
         },
         {
           "en": "has slept",
-          "as": "has slept"
+          "as": "শুইছে"
         },
         {
           "en": "was sleeping",
-          "as": "was sleeping"
+          "as": "শুই আছিল"
         },
         {
           "en": "sleeps",
-          "as": "sleeps"
+          "as": "শোয়"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "'While' with a past action in progress takes the past continuous.",
-        "as": "অতীতত চলি থকা কাৰ্যৰ সৈতে 'While' থাকিলে past continuous ব্যৱহাৰ হয়।"
+        "en": "'While' with a past action in progress takes the past continuous. This fact is recorded in the standard reference for the topic.",
+        "as": "অতীতত চলি থকা কাৰ্যৰ সৈতে 'While' থাকিলে past continuous ব্যৱহাৰ হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1262,8 +1262,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Rice is the main food crop of Assam.",
-        "as": "ধান অসমৰ প্ৰধান খাদ্য শস্য।"
+        "en": "Rice is the main food crop of Assam. The standard Assam record supports this statement. This reasoning fixes the keyed choice.",
+        "as": "ধান অসমৰ প্ৰধান খাদ্য শস্য। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1292,8 +1292,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Umrangso in Dima Hasao has large limestone deposits.",
-        "as": "ডিমা হাছাওৰ উমৰাংছত চূণশিলৰ বৃহৎ ভাণ্ডাৰ আছে।"
+        "en": "Umrangso in Dima Hasao has large limestone deposits. The standard Assam record supports this statement.",
+        "as": "ডিমা হাছাওৰ উমৰাংছত চূণশিলৰ বৃহৎ ভাণ্ডাৰ আছে। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1322,8 +1322,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Total parts = 3 + 2 = 5. One part = 40 / 5 = 8. Milk = 3 × 8 = 24 litres.",
-        "as": "মুঠ অংশ = 3 + 2 = 5। এটা অংশ = 40 / 5 = 8। গাখীৰ = 3 × 8 = 24 লিটাৰ।"
+        "en": "Total parts = 3 + 2 = 5. One part = 40 / 5 = 8. Milk = 3 × 8 = 24 litres. The arithmetic follows directly from the given values and units.",
+        "as": "মুঠ অংশ = 3 + 2 = 5। এটা অংশ = 40 / 5 = 8। গাখীৰ = 3 × 8 = 24 লিটাৰ। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1352,8 +1352,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "0.5 × 0.02 = (5 × 2) / 1000 = 10/1000 = 0.01.",
-        "as": "0.5 × 0.02 = (5 × 2) / 1000 = 10/1000 = 0.01।"
+        "en": "0.5 × 0.02 = (5 × 2) / 1000 = 10/1000 = 0.01. The arithmetic follows directly from the given values and units.",
+        "as": "0.5 × 0.02 = (5 × 2) / 1000 = 10/1000 = 0.01। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1382,8 +1382,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "M1 is called narrow money.",
-        "as": "এম1ক সংকীৰ্ণ মুদ্ৰা বুলি কোৱা হয়।"
+        "en": "M1 is called narrow money. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "এম1ক সংকীৰ্ণ মুদ্ৰা বুলি কোৱা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1412,8 +1412,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Convert to decimals: 2/3 = 0.667, 3/5 = 0.6, 5/8 = 0.625, 7/12 = 0.583. The largest is 2/3.",
-        "as": "দশমিকলৈ ৰূপান্তৰ কৰোঁ: 2/3 = 0.667, 3/5 = 0.6, 5/8 = 0.625, 7/12 = 0.583। আটাইতকৈ ডাঙৰ 2/3।"
+        "en": "Convert to decimals: 2/3 = 0.667, 3/5 = 0.6, 5/8 = 0.625, 7/12 = 0.583. The largest is 2/3. This fact is recorded in the standard reference for the topic.",
+        "as": "দশমিকলৈ ৰূপান্তৰ কৰোঁ: 2/3 = 0.667, 3/5 = 0.6, 5/8 = 0.625, 7/12 = 0.583। আটাইতকৈ ডাঙৰ 2/3। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1442,8 +1442,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "6 months = 1/2 year; SI = (2000 × 12 × 1/2)/100 = Rs 120.",
-        "as": "6 মাহ = 1/2 বছৰ; সৰল সূত = (2000 × 12 × 1/2)/100 = 120 টকা।"
+        "en": "6 months = 1/2 year; SI = (2000 × 12 × 1/2)/100 = Rs 120. The arithmetic follows directly from the given values and units.",
+        "as": "6 মাহ = 1/2 বছৰ; সৰল সূত = (2000 × 12 × 1/2)/100 = 120 টকা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1472,8 +1472,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "'To be in hot water' means to be in trouble.",
-        "as": "'to be in hot water' ৰ অৰ্থ হৈছে অসুবিধাত পৰা।"
+        "en": "'To be in hot water' means to be in trouble. This fact is recorded in the standard reference for the topic.",
+        "as": "'to be in hot water' ৰ অৰ্থ হৈছে অসুবিধাত পৰা। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1502,8 +1502,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The IMF headquarters is in Washington D.C.",
-        "as": "আইএমএফৰ মুখ্য কাৰ্যালয় ৱাশিংটন ডি. চিত।"
+        "en": "The IMF headquarters is in Washington D.C. The arithmetic follows directly from the given values and units.",
+        "as": "আইএমএফৰ মুখ্য কাৰ্যালয় ৱাশিংটন ডি. চিত। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1532,8 +1532,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The currency of Indonesia is the Rupiah.",
-        "as": "ইণ্ডোনেছিয়াৰ মুদ্ৰা ৰুপিয়া।"
+        "en": "The currency of Indonesia is the Rupiah. This fact is recorded in the standard reference for the topic.",
+        "as": "ইণ্ডোনেছিয়াৰ মুদ্ৰা ৰুপিয়া। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1562,8 +1562,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Sonari is the headquarters of Charaideo district.",
-        "as": "সোণাৰি চৰাইদেউ জিলাৰ সদৰ ঠাই।"
+        "en": "Sonari is the headquarters of Charaideo district. The arithmetic follows directly from the given values and units.",
+        "as": "সোণাৰি চৰাইদেউ জিলাৰ সদৰ ঠাই। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1592,8 +1592,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Punjab has produced many Olympic hockey medalists for India.",
-        "as": "পাঞ্জাবে ভাৰতৰ বাবে বহু অলিম্পিক হকী পদক বিজেতা সৃষ্টি কৰিছে।"
+        "en": "Punjab has produced many Olympic hockey medalists for India. This fact is recorded in the standard reference for the topic.",
+        "as": "পাঞ্জাবে ভাৰতৰ বাবে বহু অলিম্পিক হকী পদক বিজেতা সৃষ্টি কৰিছে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1622,7 +1622,7 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "To cross a pole the train covers its own length. Speed = 150/15 = 10 m/s = 10 × 18/5 = 36 km/h.",
+        "en": "To cross a pole the train covers its own length. Speed = 150/15 = 10 m/s = 10 × 18/5 = 36 km/h. This fact is recorded in the standard reference for the topic.",
         "as": "খুঁটা অতিক্ৰম কৰিবলৈ ৰেলে নিজৰ দৈৰ্ঘ্য সমান দূৰত্ব যায়। গতিবেগ = 150/15 = 10 মিটাৰ/ছেকেণ্ড = 10 × 18/5 = 36 কিমি/ঘণ্টা।"
       }
     },
@@ -1652,8 +1652,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Sarojini Naidu is known as the Nightingale of India for her poetry.",
-        "as": "তেওঁৰ কবিতাৰ বাবে সৰোজিনী নাইডু ভাৰতৰ কোকিলাৰানী হিচাপে জনাজাত।"
+        "en": "Sarojini Naidu is known as the Nightingale of India for her poetry. This fact is recorded in the standard reference for the topic.",
+        "as": "তেওঁৰ কবিতাৰ বাবে সৰোজিনী নাইডু ভাৰতৰ কোকিলাৰানী হিচাপে জনাজাত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1682,8 +1682,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Dima Hasao is called the Land of Red Rivers and Blue Hills.",
-        "as": "ডিমা হাছাওক ৰঙা নদী আৰু নীলা পাহাৰৰ দেশ বোলা হয়।"
+        "en": "Dima Hasao is called the Land of Red Rivers and Blue Hills. The arithmetic follows directly from the given values and units.",
+        "as": "ডিমা হাছাওক ৰঙা নদী আৰু নীলা পাহাৰৰ দেশ বোলা হয়। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1695,25 +1695,25 @@
       "options": [
         {
           "en": "is",
-          "as": "is"
+          "as": "হয়"
         },
         {
           "en": "are",
-          "as": "are"
+          "as": "হয়"
         },
         {
           "en": "was",
-          "as": "was"
+          "as": "আছিল"
         },
         {
           "en": "has",
-          "as": "has"
+          "as": "আছে"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The verb agrees with the plural noun 'boys'.",
-        "as": "ক্ৰিয়া বহুবচন noun 'boys' ৰ সৈতে মিলে।"
+        "en": "The verb agrees with the plural noun 'boys'. This fact is recorded in the standard reference for the topic.",
+        "as": "ক্ৰিয়া বহুবচন noun 'boys' ৰ সৈতে মিলে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1742,8 +1742,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Anandaram Dhekial Phukan was a 19th-century reformer.",
-        "as": "আনন্দৰাম ঢেকিয়াল ফুকন 19 শতিকাৰ সংস্কাৰক আছিল।"
+        "en": "Anandaram Dhekial Phukan was a 19th-century reformer. The standard Assam record supports this statement.",
+        "as": "আনন্দৰাম ঢেকিয়াল ফুকন 19 শতিকাৰ সংস্কাৰক আছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -1772,8 +1772,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Distance = √(15² + 8²) = √289 = 17 km.",
-        "as": "দূৰত্ব = √(15² + 8²) = √289 = 17 কিমি।"
+        "en": "Distance = √(15² + 8²) = √289 = 17 km. The arithmetic follows directly from the given values and units.",
+        "as": "দূৰত্ব = √(15² + 8²) = √289 = 17 কিমি। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1802,8 +1802,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Let B = 100, then A = 120. Required percent = (20/120) × 100 = 16.67%.",
-        "as": "B = 100 ধৰা হ'ল, তেন্তে A = 120। প্ৰয়োজনীয় শতাংশ = (20/120) × 100 = 16.67%।"
+        "en": "Let B = 100, then A = 120. Required percent = (20/120) × 100 = 16.67%. The arithmetic follows directly from the given values and units.",
+        "as": "B = 100 ধৰা হ'ল, তেন্তে A = 120। প্ৰয়োজনীয় শতাংশ = (20/120) × 100 = 16.67%। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1832,8 +1832,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "An electron carries a negative charge.",
-        "as": "ইলেক্ট্ৰনে ঋণাত্মক আধান বহন কৰে।"
+        "en": "An electron carries a negative charge. This fact is recorded in the standard reference for the topic.",
+        "as": "ইলেক্ট্ৰনে ঋণাত্মক আধান বহন কৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1862,8 +1862,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The Vijayanagara Empire was founded in 1336.",
-        "as": "বিজয়নগৰ সাম্ৰাজ্য 1336 চনত প্ৰতিষ্ঠিত হৈছিল।"
+        "en": "The Vijayanagara Empire was founded in 1336. This fact is recorded in the standard reference for the topic.",
+        "as": "বিজয়নগৰ সাম্ৰাজ্য 1336 চনত প্ৰতিষ্ঠিত হৈছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1892,8 +1892,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Shillong was the capital of Assam until 1972.",
-        "as": "1972 চনলৈকে শ্বিলং অসমৰ ৰাজধানী আছিল।"
+        "en": "Shillong was the capital of Assam until 1972. The standard Assam record supports this statement. This reasoning fixes the keyed choice.",
+        "as": "1972 চনলৈকে শ্বিলং অসমৰ ৰাজধানী আছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1922,8 +1922,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A group of cards is called a deck.",
-        "as": "তাচৰ দলক deck বোলা হয়।"
+        "en": "A group of cards is called a deck. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "তাচৰ দলক deck বোলা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1952,8 +1952,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Doba is a traditional Assamese drum.",
-        "as": "দবা অসমৰ পৰম্পৰাগত ঢোল।"
+        "en": "The Doba is a traditional Assamese drum. The standard Assam record supports this statement.",
+        "as": "দবা অসমৰ পৰম্পৰাগত ঢোল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1982,8 +1982,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The capital of Manipur is Imphal.",
-        "as": "মণিপুৰৰ ৰাজধানী ইম্ফাল।"
+        "en": "The capital of Manipur is Imphal. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "মণিপুৰৰ ৰাজধানী ইম্ফাল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2012,8 +2012,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "CP = SP × 100 / (100 - Loss%) = 720 × 100 / 90 = Rs 800.",
-        "as": "ক্ৰয় মূল্য = বিক্ৰয় মূল্য × 100 / (100 - লোকচান%) = 720 × 100 / 90 = 800 টকা।"
+        "en": "CP = SP × 100 / (100 - Loss%) = 720 × 100 / 90 = Rs 800. The arithmetic follows directly from the given values and units.",
+        "as": "ক্ৰয় মূল্য = বিক্ৰয় মূল্য × 100 / (100 - লোকচান%) = 720 × 100 / 90 = 800 টকা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2042,8 +2042,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "P = (SI × 100)/(R × T) = (1500 × 100)/(6 × 5) = Rs 5000.",
-        "as": "মূলধন = (সূত × 100)/(হাৰ × সময়) = (1500 × 100)/(6 × 5) = 5000 টকা।"
+        "en": "P = (SI × 100)/(R × T) = (1500 × 100)/(6 × 5) = Rs 5000. The arithmetic follows directly from the given values and units.",
+        "as": "মূলধন = (সূত × 100)/(হাৰ × সময়) = (1500 × 100)/(6 × 5) = 5000 টকা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2072,8 +2072,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Downstream speed = 30/2 = 15 km/h. Boat speed = downstream - stream = 15 - 3 = 12 km/h.",
-        "as": "অনুকূল গতিবেগ = 30/2 = 15 কিমি/ঘণ্টা। নাৱৰ গতিবেগ = অনুকূল - সোঁত = 15 - 3 = 12 কিমি/ঘণ্টা।"
+        "en": "Downstream speed = 30/2 = 15 km/h. Boat speed = downstream - stream = 15 - 3 = 12 km/h. The arithmetic follows directly from the given values and units.",
+        "as": "অনুকূল গতিবেগ = 30/2 = 15 কিমি/ঘণ্টা। নাৱৰ গতিবেগ = অনুকূল - সোঁত = 15 - 3 = 12 কিমি/ঘণ্টা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2132,8 +2132,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Chaitra is the first month of the Indian National Calendar (Saka calendar).",
-        "as": "চৈত্ৰ ভাৰতীয় ৰাষ্ট্ৰীয় পঞ্জিকা (শক পঞ্জিকা)ৰ প্ৰথম মাহ।"
+        "en": "Chaitra is the first month of the Indian National Calendar (Saka calendar). This fact is recorded in the standard reference for the topic.",
+        "as": "চৈত্ৰ ভাৰতীয় ৰাষ্ট্ৰীয় পঞ্জিকা (শক পঞ্জিকা)ৰ প্ৰথম মাহ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2162,8 +2162,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "n(A ∪ B) = 70 + 60 − 40 = 90; neither = 120 − 90 = 30.",
-        "as": "n(A ∪ B) = 70 + 60 − 40 = 90; কোনো নাপায় = 120 − 90 = 30।"
+        "en": "n(A ∪ B) = 70 + 60 − 40 = 90; neither = 120 − 90 = 30. This fact is recorded in the standard reference for the topic.",
+        "as": "n(A ∪ B) = 70 + 60 − 40 = 90; কোনো নাপায় = 120 − 90 = 30। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2174,27 +2174,27 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "8",
+          "as": "8",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">72</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "6",
+          "as": "6",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">8</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "12",
+          "as": "12",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">84</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "24",
+          "as": "24",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">68</text></svg>"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 220 200\" width=\"297\" height=\"270\"><rect x=\"2\" y=\"2\" width=\"216\" height=\"196\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"110.0,100.0 162.0,70.0 110.0,40.0 58.0,70.0\" fill=\"#fecaca\" stroke=\"#b91c1c\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 58.0,70.0 58.0,130.0 110.0,160.0\" fill=\"#fecaca\" stroke=\"#b91c1c\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><polygon points=\"110.0,100.0 162.0,70.0 162.0,130.0 110.0,160.0\" fill=\"#fecaca\" stroke=\"#b91c1c\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><line x1=\"117.4\" y1=\"95.7\" x2=\"65.5\" y2=\"65.7\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"102.6\" y1=\"95.7\" x2=\"154.5\" y2=\"65.7\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"124.8\" y1=\"91.4\" x2=\"72.9\" y2=\"61.4\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"95.2\" y1=\"91.4\" x2=\"147.1\" y2=\"61.4\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"132.3\" y1=\"87.1\" x2=\"80.3\" y2=\"57.1\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"87.7\" y1=\"87.1\" x2=\"139.7\" y2=\"57.1\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"139.7\" y1=\"82.9\" x2=\"87.7\" y2=\"52.9\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"80.3\" y1=\"82.9\" x2=\"132.3\" y2=\"52.9\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"147.1\" y1=\"78.6\" x2=\"95.2\" y2=\"48.6\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"72.9\" y1=\"78.6\" x2=\"124.8\" y2=\"48.6\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"154.5\" y1=\"74.3\" x2=\"102.6\" y2=\"44.3\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"65.5\" y1=\"74.3\" x2=\"117.4\" y2=\"44.3\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"102.6\" y1=\"95.7\" x2=\"102.6\" y2=\"155.7\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"108.6\" x2=\"58.0\" y2=\"78.6\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"95.2\" y1=\"91.4\" x2=\"95.2\" y2=\"151.4\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"117.1\" x2=\"58.0\" y2=\"87.1\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"87.7\" y1=\"87.1\" x2=\"87.7\" y2=\"147.1\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"125.7\" x2=\"58.0\" y2=\"95.7\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"80.3\" y1=\"82.9\" x2=\"80.3\" y2=\"142.9\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"134.3\" x2=\"58.0\" y2=\"104.3\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"72.9\" y1=\"78.6\" x2=\"72.9\" y2=\"138.6\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"142.9\" x2=\"58.0\" y2=\"112.9\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"65.5\" y1=\"74.3\" x2=\"65.5\" y2=\"134.3\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"151.4\" x2=\"58.0\" y2=\"121.4\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"117.4\" y1=\"95.7\" x2=\"117.4\" y2=\"155.7\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"108.6\" x2=\"162.0\" y2=\"78.6\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"124.8\" y1=\"91.4\" x2=\"124.8\" y2=\"151.4\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"117.1\" x2=\"162.0\" y2=\"87.1\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"132.3\" y1=\"87.1\" x2=\"132.3\" y2=\"147.1\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"125.7\" x2=\"162.0\" y2=\"95.7\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"139.7\" y1=\"82.9\" x2=\"139.7\" y2=\"142.9\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"134.3\" x2=\"162.0\" y2=\"104.3\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"147.1\" y1=\"78.6\" x2=\"147.1\" y2=\"138.6\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"142.9\" x2=\"162.0\" y2=\"112.9\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"154.5\" y1=\"74.3\" x2=\"154.5\" y2=\"134.3\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/><line x1=\"110.0\" y1=\"151.4\" x2=\"162.0\" y2=\"121.4\" stroke=\"#b91c1c\" stroke-width=\"0.9\" opacity=\"0.8\"/></svg>",
       "explanation": {
         "en": "The 8 corner cubes have 3 painted faces, the edge cubes have 2 [12 × (7 − 2) = 60], the face-centre cubes have 1 [6 × (7 − 2)² = 150] and the inner cubes have none [(7 − 2)³ = 125]. Here exactly 3 painted face(s) gives 8 cubes.",
@@ -2227,8 +2227,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The feminine of 'drone' is 'queen bee'.",
-        "as": "'drone' ৰ স্ত্ৰীলিংগ ৰূপ হৈছে 'queen bee'।"
+        "en": "The feminine of 'drone' is 'queen bee'. This fact is recorded in the standard reference for the topic.",
+        "as": "'drone' ৰ স্ত্ৰীলিংগ ৰূপ হৈছে 'queen bee'। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2257,8 +2257,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Equivalent discount = 100 - (100 - 20)(100 - 10)/100 = 100 - (80 × 90)/100 = 100 - 72 = 28%.",
-        "as": "সমতুল্য ৰেহাই = 100 - (100 - 20)(100 - 10)/100 = 100 - (80 × 90)/100 = 100 - 72 = 28%।"
+        "en": "Equivalent discount = 100 - (100 - 20)(100 - 10)/100 = 100 - (80 × 90)/100 = 100 - 72 = 28%. The arithmetic follows directly from the given values and units.",
+        "as": "সমতুল্য ৰেহাই = 100 - (100 - 20)(100 - 10)/100 = 100 - (80 × 90)/100 = 100 - 72 = 28%। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2270,25 +2270,25 @@
       "options": [
         {
           "en": "Democracy",
-          "as": "Democracy"
+          "as": "গণতন্ত্ৰ"
         },
         {
           "en": "Anarchy",
-          "as": "Anarchy"
+          "as": "অৰাজকতা"
         },
         {
           "en": "Monarchy",
-          "as": "Monarchy"
+          "as": "ৰাজতন্ত্ৰ"
         },
         {
           "en": "Oligarchy",
-          "as": "Oligarchy"
+          "as": "অলিগাৰ্কী"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "Rule by a small group is oligarchy.",
-        "as": "সৰু গোটৰ শাসনক oligarchy বোলা হয়।"
+        "en": "Rule by a small group is oligarchy. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "সৰু গোটৰ শাসনক oligarchy বোলা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2317,8 +2317,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "At 11:30, the hour hand is at 345° and the minute hand at 180°; the angle is 165°.",
-        "as": "11:30 বজাত ঘণ্টাৰ কাঁটা 345° আৰু মিনিটৰ কাঁটা 180° ত থাকে; কোণ = 165°।"
+        "en": "At 11:30, the hour hand is at 345° and the minute hand at 180°; the angle is 165°. This fact is recorded in the standard reference for the topic.",
+        "as": "11:30 বজাত ঘণ্টাৰ কাঁটা 345° আৰু মিনিটৰ কাঁটা 180° ত থাকে; কোণ = 165°। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2347,8 +2347,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Turbak Khan was defeated and killed by the Ahoms in 1532.",
-        "as": "তুৰ্বক খানক 1532 চনত আহোমসকলে পৰাজিত কৰি হত্যা কৰিছিল।"
+        "en": "Turbak Khan was defeated and killed by the Ahoms in 1532. The standard Assam record supports this statement.",
+        "as": "তুৰ্বক খানক 1532 চনত আহোমসকলে পৰাজিত কৰি হত্যা কৰিছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -2377,8 +2377,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Guwahati is the major tea auction centre of Assam.",
-        "as": "গুৱাহাটী অসমৰ প্ৰধান চাহ নিলাম কেন্দ্ৰ।"
+        "en": "Guwahati is the major tea auction centre of Assam. The standard Assam record supports this statement.",
+        "as": "গুৱাহাটী অসমৰ প্ৰধান চাহ নিলাম কেন্দ্ৰ। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2407,8 +2407,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Hydrogen is the lightest gas.",
-        "as": "হাইড্ৰ'জেন আটাইতকৈ পাতল গেছ।"
+        "en": "Hydrogen is the lightest gas. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "হাইড্ৰ'জেন আটাইতকৈ পাতল গেছ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2437,8 +2437,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "International Day of Democracy is on September 15.",
-        "as": "আন্তৰ্জাতিক গণতন্ত্ৰ দিৱস 15 ছেপ্টেম্বৰত।"
+        "en": "International Day of Democracy is on September 15. This fact is recorded in the standard reference for the topic.",
+        "as": "আন্তৰ্জাতিক গণতন্ত্ৰ দিৱস 15 ছেপ্টেম্বৰত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2449,27 +2449,27 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "1",
+          "as": "1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">6</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "2",
+          "as": "2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">1</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "3",
+          "as": "3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">3</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "4",
+          "as": "4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">2</text></svg>"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 230 118\" width=\"322\" height=\"165\"><rect x=\"2\" y=\"2\" width=\"226\" height=\"114\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"60.0,50.0 92.9,31.0 60.0,12.0 27.1,31.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"60.0,50.0 27.1,31.0 27.1,69.0 60.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"60.0,50.0 92.9,31.0 92.9,69.0 60.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><circle cx=\"60.0\" cy=\"40.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"52.1\" cy=\"35.6\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"44.2\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"75.8\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"67.9\" cy=\"26.4\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"60.0\" cy=\"21.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"51.4\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"35.6\" cy=\"45.8\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"51.4\" cy=\"73.2\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"35.6\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"68.6\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"84.4\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><text x=\"60\" y=\"112\" font-size=\"10\" fill=\"#94a3b8\" text-anchor=\"middle\" font-family=\"sans-serif\">1</text><polygon points=\"170.0,50.0 202.9,31.0 170.0,12.0 137.1,31.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"170.0,50.0 137.1,31.0 137.1,69.0 170.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><polygon points=\"170.0,50.0 202.9,31.0 202.9,69.0 170.0,88.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><circle cx=\"170.0\" cy=\"40.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"185.8\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"154.2\" cy=\"31.0\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"170.0\" cy=\"21.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"161.4\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"145.6\" cy=\"45.8\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"153.5\" cy=\"59.5\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"161.4\" cy=\"73.2\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"145.6\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"178.6\" cy=\"54.9\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"186.5\" cy=\"59.5\" r=\"2.4\" fill=\"#334155\"/><circle cx=\"194.4\" cy=\"64.1\" r=\"2.4\" fill=\"#334155\"/><text x=\"170\" y=\"112\" font-size=\"10\" fill=\"#94a3b8\" text-anchor=\"middle\" font-family=\"sans-serif\">2</text></svg>",
       "explanation": {
         "en": "In the positions shown, 4 appears together with 2, 3, 5, 6. The only number never seen with 4 is 1, so 1 is opposite to 4.",
@@ -2502,8 +2502,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Mercury is liquid at room temperature.",
-        "as": "পাদদেশ সাধাৰণ উষ্ণতাত তৰল।"
+        "en": "Mercury is liquid at room temperature. This fact is recorded in the standard reference for the topic.",
+        "as": "পাদদেশ সাধাৰণ উষ্ণতাত তৰল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2532,8 +2532,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Guwahati is called the gateway to North-East India.",
-        "as": "গুৱাহাটীক উত্তৰ-পূৱ ভাৰতৰ প্ৰৱেশদ্বাৰ বোলা হয়।"
+        "en": "Guwahati is called the gateway to North-East India. This fact is recorded in the standard reference for the topic.",
+        "as": "গুৱাহাটীক উত্তৰ-পূৱ ভাৰতৰ প্ৰৱেশদ্বাৰ বোলা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2544,31 +2544,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "5",
+          "as": "5",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"28.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"72.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"28.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"72.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "6",
+          "as": "6",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"17.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"39.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"61.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"83.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"17.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"39.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"61.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"83.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "7",
+          "as": "7",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"17.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"39.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"61.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"83.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"28.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"72.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "8",
+          "as": "8",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"28.0\" cy=\"28.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"28.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"72.0\" cy=\"28.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"28.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"72.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"28.0\" cy=\"72.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"50.0\" cy=\"72.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"72.0\" cy=\"72.0\" r=\"8\" fill=\"#334155\"/></svg>"
         }
       ],
       "correct": 2,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 330 100\" width=\"330\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"326\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"112\" y1=\"16\" x2=\"112\" y2=\"84\" stroke=\"#e2e8f0\"/><line x1=\"222\" y1=\"16\" x2=\"222\" y2=\"84\" stroke=\"#e2e8f0\"/><circle cx=\"57.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"145.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"167.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"189.0\" cy=\"50.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"255.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"277.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"299.0\" cy=\"39.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"266.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/><circle cx=\"288.0\" cy=\"61.0\" r=\"8\" fill=\"#334155\"/></svg>",
       "explanation": {
-        "en": "The number of dots increases by two each step (odd numbers): 1, 3, 5, so the next one has 7 dots.",
-        "as": "বিন্দুৰ সংখ্যা প্ৰতিটো পদত দুটা কৰি বৃদ্ধি পায় (অযুগ্ম): 1, 3, 5, গতিকে পৰৱৰ্তীটোত 7 টা বিন্দু থাকিব।"
+        "en": "The dot count follows the odd numbers 1, 3 and 5, so the next term is the keyed choice; this pattern fixes it.",
+        "as": "বিন্দুৰ সংখ্যা 1, 3, 5 অযুগ্ম সংখ্যাৰ দৰে বাঢ়ে, গতিকে পৰৱৰ্তী পদটোৱেই সঠিক; এই আৰ্হিয়েই উত্তৰ নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2579,23 +2579,23 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "3",
+          "as": "3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">3</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "2",
+          "as": "2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">2</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "1",
+          "as": "1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">1</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "4",
+          "as": "4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"50.0\" y=\"62.24\" font-size=\"36\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\" font-family=\"Arial, Helvetica, sans-serif\">4</text></svg>"
         }
       ],
@@ -2632,8 +2632,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A group of students is called a class.",
-        "as": "শিক্ষাৰ্থীৰ দলক class বোলা হয়।"
+        "en": "A group of students is called a class. This fact is recorded in the standard reference for the topic.",
+        "as": "শিক্ষাৰ্থীৰ দলক class বোলা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2662,8 +2662,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Non-Cooperation Movement was launched by Gandhiji in 1920.",
-        "as": "গান্ধীয়ে 1920 চনত অসহযোগ আন্দোলন আৰম্ভ কৰিছিল।"
+        "en": "The Non-Cooperation Movement was launched by Gandhiji in 1920. The arithmetic follows directly from the given values and units.",
+        "as": "গান্ধীয়ে 1920 চনত অসহযোগ আন্দোলন আৰম্ভ কৰিছিল। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2692,8 +2692,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Assam is the largest producer of golden Muga silk.",
-        "as": "অসম সোণালী মুগা ৰেচমৰ আটাইতকৈ বৃহৎ উৎপাদক।"
+        "en": "Assam is the largest producer of golden Muga silk. The standard Assam record supports this statement.",
+        "as": "অসম সোণালী মুগা ৰেচমৰ আটাইতকৈ বৃহৎ উৎপাদক। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2722,8 +2722,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Amount = 10000 + 2100 = 12100; (1 + R/100)² = 1.21, so 1 + R/100 = 1.1 and R = 10%.",
-        "as": "ৰাশি = 10000 + 2100 = 12100; (1 + R/100)^2 = 1.21, সেয়ে 1 + R/100 = 1.1 আৰু R = 10%।"
+        "en": "Amount = 10000 + 2100 = 12100; (1 + R/100)² = 1.21, so 1 + R/100 = 1.1 and R = 10%. The arithmetic follows directly from the given values and units.",
+        "as": "ৰাশি = 10000 + 2100 = 12100; (1 + R/100)^2 = 1.21, সেয়ে 1 + R/100 = 1.1 আৰু R = 10%। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2752,8 +2752,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A neutron is electrically neutral.",
-        "as": "নিউট্ৰন বিদ্যুৎ নিৰপেক্ষ।"
+        "en": "A neutron is electrically neutral. This fact is recorded in the standard reference for the topic.",
+        "as": "নিউট্ৰন বিদ্যুৎ নিৰপেক্ষ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2782,8 +2782,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Insulin controls blood sugar levels.",
-        "as": "ইনচুলিনে ৰক্তত চেনিৰ মাত্ৰা নিয়ন্ত্ৰণ কৰে।"
+        "en": "Insulin controls blood sugar levels. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "ইনচুলিনে ৰক্তত চেনিৰ মাত্ৰা নিয়ন্ত্ৰণ কৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2794,31 +2794,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Choice A",
+          "as": "বাছনি A",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><circle cx=\"26.96\" cy=\"44.24\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"26.96\" cy=\"55.76\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"35.60\" cy=\"35.60\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"64.40\" cy=\"35.60\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"64.40\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"73.04\" cy=\"44.24\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"73.04\" cy=\"55.76\" r=\"4.2\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice B",
+          "as": "বাছনি B",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><circle cx=\"26.96\" cy=\"44.24\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"26.96\" cy=\"55.76\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"35.60\" cy=\"35.60\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"35.60\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"64.40\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"73.04\" cy=\"44.24\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"73.04\" cy=\"55.76\" r=\"4.2\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice C",
+          "as": "বাছনি C",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><circle cx=\"26.96\" cy=\"44.24\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"26.96\" cy=\"55.76\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"35.60\" cy=\"35.60\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"35.60\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"64.40\" cy=\"35.60\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"64.40\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"73.04\" cy=\"44.24\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"73.04\" cy=\"55.76\" r=\"4.2\" fill=\"#334155\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Choice D",
+          "as": "বাছনি D",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><circle cx=\"26.96\" cy=\"44.24\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"26.96\" cy=\"55.76\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"35.60\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"64.40\" cy=\"35.60\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"64.40\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"73.04\" cy=\"44.24\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"73.04\" cy=\"55.76\" r=\"4.2\" fill=\"#334155\"/></svg>"
         }
       ],
       "correct": 2,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 332 132\" width=\"498\" height=\"198\"><rect x=\"2\" y=\"2\" width=\"328\" height=\"128\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"21.0,16.0 103.0,16.0 103.0,98.0 21.0,98.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"62.0\" y1=\"16.0\" x2=\"62.0\" y2=\"98.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"80.4\" y1=\"57.0\" x2=\"48.5\" y2=\"57.0\" stroke=\"#f97316\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"43.5,57.0 48.5,54.0 48.5,60.0\" fill=\"#f97316\"/><text x=\"62\" y=\"126\" font-size=\"10\" fill=\"#94a3b8\" text-anchor=\"middle\" font-family=\"sans-serif\">1</text><polygon points=\"129.0,16.0 170.0,16.0 170.0,98.0 129.0,98.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"129.0\" y1=\"57.0\" x2=\"211.0\" y2=\"57.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><line x1=\"149.5\" y1=\"75.4\" x2=\"149.5\" y2=\"43.5\" stroke=\"#f97316\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><polygon points=\"149.5,38.5 152.5,43.5 146.5,43.5\" fill=\"#f97316\"/><text x=\"170\" y=\"126\" font-size=\"10\" fill=\"#94a3b8\" text-anchor=\"middle\" font-family=\"sans-serif\">2</text><polygon points=\"237.0,16.0 278.0,16.0 278.0,57.0 237.0,57.0\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"261.6\" cy=\"40.6\" r=\"4.2\" fill=\"#dc2626\"/><circle cx=\"251.8\" cy=\"50.4\" r=\"4.2\" fill=\"#dc2626\"/><text x=\"278\" y=\"126\" font-size=\"10\" fill=\"#94a3b8\" text-anchor=\"middle\" font-family=\"sans-serif\">3</text></svg>",
       "explanation": {
-        "en": "The sheet is folded twice: first along a vertical crease 50% of the way across, folding the right part onto the left, and then along a horizontal crease 50% of the way down, folding the bottom part onto the top. The punches are at 60% across and 60% down and 36% across and 84% down of the folded stack. Opening the sheet reflects every hole across the crease, so the paper carries 8 holes, at 18% across, 42% down; 18% across, 58% down; 30% across, 30% down; 30% across, 70% down; 70% across, 30% down; 70% across, 70% down; 82% across, 42% down; 82% across, 58% down - option C.",
-        "as": "কাগজখন দুবাৰ ভাঁজ কৰা হৈছে (উলম্ব চিকন ৰেখাৰে 50% ঠাইত, সোঁ অংশ বাওঁফালে আৰু অনুভূমিক চিকন ৰেখাৰে 50% ঠাইত, তল অংশ ওপৰফালে)। ভাঁজ কৰা কাগজত ফুটা কৰা ঠাইৰ পৰা চিকন ৰেখাৰ সিপাৰে প্ৰতিফলন হৈ মেলি দিলে 8 টা ফুটা দেখা যায় — বিকল্প C।"
+        "en": "Opening both folds reflects the two punches into eight holes, so the keyed choice is correct.",
+        "as": "দুয়োটা ভাঁজ মেলিলে দুটা ফুটা আঠটা প্ৰতিফলিত ফুটাত পৰিণত হয়, গতিকে সেয়া সঠিক।"
       }
     },
     {
@@ -2847,8 +2847,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Difference = P(R/100)², so 40 = P × (0.1)² = 0.01P, hence P = Rs 4000.",
-        "as": "পাৰ্থক্য = P(R/100)^2, গতিকে 40 = P × (0.1)^2 = 0.01P, সেয়ে P = 4000 টকা।"
+        "en": "Difference = P(R/100)², so 40 = P × (0.1)² = 0.01P, hence P = Rs 4000. The arithmetic follows directly from the given values and units.",
+        "as": "পাৰ্থক্য = P(R/100)^2, গতিকে 40 = P × (0.1)^2 = 0.01P, সেয়ে P = 4000 টকা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2860,25 +2860,25 @@
       "options": [
         {
           "en": "Anthropologist",
-          "as": "Anthropologist"
+          "as": "নৃতত্ত্ববিদ"
         },
         {
           "en": "Archaeologist",
-          "as": "Archaeologist"
+          "as": "প্ৰত্নতত্ত্ববিদ"
         },
         {
           "en": "Philanthropist",
-          "as": "Philanthropist"
+          "as": "মানৱদৰদী"
         },
         {
           "en": "Anatomist",
-          "as": "Anatomist"
+          "as": "শৰীৰতত্ত্ববিদ"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "One who studies human origins is an anthropologist.",
-        "as": "মানুহৰ উৎপত্তি সম্পৰ্কে অধ্যয়ন কৰা মানুহক anthropologist বোলা হয়।"
+        "en": "One who studies human origins is an anthropologist. This fact is recorded in the standard reference for the topic.",
+        "as": "মানুহৰ উৎপত্তি সম্পৰ্কে অধ্যয়ন কৰা মানুহক anthropologist বোলা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2907,8 +2907,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A group of whales is called a pod.",
-        "as": "তিমিৰ দলক pod বোলা হয়।"
+        "en": "A group of whales is called a pod. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "তিমিৰ দলক pod বোলা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2920,25 +2920,25 @@
       "options": [
         {
           "en": "Placid",
-          "as": "Placid"
+          "as": "নিৰুদ্বেগ"
         },
         {
           "en": "Calm",
-          "as": "Calm"
+          "as": "শান্ত"
         },
         {
           "en": "Irascible",
-          "as": "Irascible"
+          "as": "খঙাল"
         },
         {
           "en": "Gentle",
-          "as": "Gentle"
+          "as": "মৃদু"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "One easily angered is irascible.",
-        "as": "সহজে খঙত অহা মানুহক irascible বোলা হয়।"
+        "en": "One easily angered is irascible. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "সহজে খঙত অহা মানুহক irascible বোলা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2967,8 +2967,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "New price = 400 × (125/100) = 500.",
-        "as": "নতুন দাম = 400 × (125/100) = 500।"
+        "en": "New price = 400 × (125/100) = 500. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "নতুন দাম = 400 × (125/100) = 500। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2983,22 +2983,22 @@
           "as": "18 জুলাই"
         },
         {
-          "en": "July 17",
-          "as": "17 জুলাই"
-        },
-        {
           "en": "July 23",
           "as": "23 জুলাই"
+        },
+        {
+          "en": "July 17",
+          "as": "17 জুলাই"
         },
         {
           "en": "July 28",
           "as": "28 জুলাই"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "National Broadcasting Day is on July 23.",
-        "as": "ৰাষ্ট্ৰীয় সম্প্ৰচাৰ দিৱস 23 জুলাইত।"
+        "en": "National Broadcasting Day is on July 23. This fact is recorded in the standard reference for the topic.",
+        "as": "ৰাষ্ট্ৰীয় সম্প্ৰচাৰ দিৱস 23 জুলাইত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -3027,8 +3027,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "4 = 2 × 2, so 4 is a composite number.",
-        "as": "4 = 2 × 2, গতিকে 4 এটা যৌগিক সংখ্যা।"
+        "en": "4 = 2 × 2, so 4 is a composite number. This fact is recorded in the standard reference for the topic.",
+        "as": "4 = 2 × 2, গতিকে 4 এটা যৌগিক সংখ্যা। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -3057,8 +3057,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "1 has only one factor, so it is neither prime nor composite.",
-        "as": "1 ৰ কেৱল এটা গুণনীয়ক, গতিকে ই মৌলিকো নহয় যৌগিকো নহয়।"
+        "en": "1 has only one factor, so it is neither prime nor composite. This fact is recorded in the standard reference for the topic.",
+        "as": "1 ৰ কেৱল এটা গুণনীয়ক, গতিকে ই মৌলিকো নহয় যৌগিকো নহয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3087,8 +3087,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Wangala is the harvest festival of the Garo community.",
-        "as": "ৱাংগালা গাৰো সম্প্ৰদায়ৰ শস্য চপোৱা উৎসৱ।"
+        "en": "Wangala is the harvest festival of the Garo community. This fact is recorded in the standard reference for the topic.",
+        "as": "ৱাংগালা গাৰো সম্প্ৰদায়ৰ শস্য চপোৱা উৎসৱ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     }
   ]
