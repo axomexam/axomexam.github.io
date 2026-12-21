@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/assam-police-si/set-2.json",
   "questions": 100,
   "verified_on": "2026-12-20",
-  "method": "All 100 keys checked one by one. No wrong key survived; one largest-tributary claim (Q58) was narrowed; 8 structural/parity fixes; 6 options rebalanced.",
+  "method": "All 100 keys checked one by one, then rechecked against city-population, Chutia, Asurar Ali and Ghadar sources. One wrong key (Q36), three unsourced/ambiguous stems (Q11, Q23, Q28) and one largest-tributary claim (Q58) corrected; 11 structural/parity fixes.",
   "confirmed": [
     {
       "q": 0,
@@ -80,13 +80,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Buffalo horn",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 11,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Nitipal",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -167,13 +160,6 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 23,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Pratap Singha",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 24,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -199,13 +185,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Momai Tamuli Borbarua",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 28,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Lala Har Dayal",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -255,13 +234,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Jia Bharali",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 36,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Dibrugarh",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -707,6 +679,38 @@
       "source": "https://en.wikipedia.org/wiki/Barak_River",
       "quote": "Jiri",
       "why": "The article lists the Jiri among the principal tributaries but does not rank it as the largest."
+    },
+    {
+      "q": 11,
+      "was": "Nitipal keyed as the last Chutia king",
+      "now": "Suhungmung annexed the Chutia kingdom in 1523-24",
+      "source": "https://en.wikipedia.org/wiki/Chutia_kingdom",
+      "quote": "annexed the kingdom in 1523-24",
+      "why": "The article calls the Nitipal name late and spurious; the annexation by Suhungmung is documented."
+    },
+    {
+      "q": 23,
+      "was": "Treaty of Asurar Ali keyed under Pratap Singha",
+      "now": "Treaty signed between the Ahoms and the Mughals",
+      "source": "https://en.wikipedia.org/wiki/Treaty_of_Asurar_Ali",
+      "quote": "signed between the Mughal faujdar Allah Yar Khan and the Ahom general Momai Tamuli Borbarua",
+      "why": "The article names the signatories, not the reigning Ahom king."
+    },
+    {
+      "q": 28,
+      "was": "Lala Har Dayal keyed as founder of the Ghadar Party",
+      "now": "Sohan Singh Bhakna was its first president",
+      "source": "https://en.wikipedia.org/wiki/Ghadar_Party",
+      "quote": "Sohan Singh Bhakna",
+      "why": "The article lists Bhakna as president and describes the party as founded by expatriate Indians."
+    },
+    {
+      "q": 36,
+      "was": "Dibrugarh keyed as the largest town after Guwahati",
+      "now": "Jorhat is the largest after Guwahati",
+      "source": "https://en.wikipedia.org/wiki/List_of_cities_in_Assam_by_population",
+      "quote": "229,136",
+      "why": "Jorhat UA 229,136 is ahead of Dibrugarh UA 154,296."
     }
   ],
   "bulk_corrections": [

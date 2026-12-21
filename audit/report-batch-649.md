@@ -171,3 +171,10 @@ Every key held: the 4×4×4, 6×6×6 and 5×5×5 cube counts (56, 160 and 48), t
 - Gate **PASS 100/0**; crosscheck **A0 C0 E0 F0**; removal **100 -> 100**.
 - Deep check **1 OK, 0 ANSWER, 99 NOENTRY**; quote check **1 OK, 0 MISS/ERR**.
 - Positions **A25 B25 C25 D25**, PASS; blind **21/21**.
+
+## Deep recheck — one wrong key found
+
+The first pass called this file clean on facts, which was too generous. A second source pass found **Q36**: the population list ranks **Jorhat's urban agglomeration at 229,136**, ahead of Dibrugarh at 154,296, so "Dibrugarh" was the wrong key. The key is now Jorhat. Three more stems rested on details the articles do not state: **Q11** keyed Nitipal, but the Chutia article calls that name late and spurious and documents the annexation by **Suhungmung** in 1523-24; **Q23** asked which Ahom king was reigning at the Treaty of Asurar Ali, while the article names the signatories (**Mughal faujdar Allah Yar Khan** and **Momai Tamuli Borbarua**), so the question now asks which power signed; **Q28** keyed Lala Har Dayal as founder, while the Ghadar Party article lists **Sohan Singh Bhakna** as president, so the question now asks for the first president. Final tally: 1 wrong key, 4 unsourced/over-claimed stems, 11 structural fixes, 12 corrections.
+
+- Gate **PASS 100/0**; crosscheck **A0 C0 E0 F0**; positions **A25 B25 C25 D25**.
+- Quote check **5 OK, 0 MISS/ERR**; coverage **PASS**.

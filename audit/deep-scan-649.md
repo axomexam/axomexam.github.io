@@ -25,3 +25,14 @@
 - Quote check: **1 OK, 0 MISS/ERR**.
 - Positions: **A25 B25 C25 D25**, PASS.
 - Blind re-audit: **21/21**.
+
+## Deep recheck (second pass)
+
+| Q | Problem | Fix |
+|---:|---|---|
+| 36 | **Wrong key**: Dibrugarh, but Jorhat UA 229,136 > Dibrugarh UA 154,296 | key **Jorhat** |
+| 11 | Nitipal called late and spurious in the Chutia article | asks which Ahom king annexed the kingdom, key **Suhungmung** |
+| 23 | Treaty article names signatories, not the reigning king | asks which power signed, key **the Mughals** |
+| 28 | Article lists Bhakna as president, not Har Dayal as founder | asks first president, key **Sohan Singh Bhakna** |
+
+Positions rebalanced back to **A25 B25 C25 D25**; gate PASS, crosscheck A0 C0 E0 F0, quote check 5 OK.

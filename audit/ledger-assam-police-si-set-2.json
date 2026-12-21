@@ -5,20 +5,20 @@
   "mode": "100-question deep check: arithmetic recomputed, grammar rules applied, figure geometry measured, Assam/India facts checked against Wikipedia",
   "summary": {
     "scanned": 100,
-    "wrong_key": 0,
-    "unsourced_claim": 1,
+    "wrong_key": 1,
+    "unsourced_claim": 4,
     "wrong_figure": 0,
-    "structural": 8,
+    "structural": 11,
     "duplicate_fact": 0,
-    "over_claim": 1,
-    "defects_total": 8,
-    "factual_wrong": 0,
-    "structural_fixes": 8,
-    "total_corrections": 8,
-    "explanation_rewrites": 97,
+    "over_claim": 4,
+    "defects_total": 12,
+    "factual_wrong": 1,
+    "structural_fixes": 11,
+    "total_corrections": 12,
+    "explanation_rewrites": 101,
     "already_correct": 91,
     "removed": 0,
-    "rebalanced": 6,
+    "rebalanced": 12,
     "blind_reaudit": "21/21",
     "gate": "PASS 100/0",
     "crosscheck": "A0 C0 E0 F0",
@@ -34,9 +34,9 @@
     "unverified": "none new; the global unverified_check backlog is unchanged"
   },
   "notes": [
-    "No wrong key found; all 100 keys checked one by one.",
-    "Q58 largest-tributary claim narrowed to a tributary fact.",
-    "Structural: Q34, Q49, Q72, Q79, Q52, Q85, Q87.",
-    "6 options rebalanced; 97 explanations rewritten."
+    "Deep recheck found Q36 wrong: Jorhat, not Dibrugarh, is the largest town after Guwahati (UA 229,136 vs 154,296).",
+    "Q11, Q23 and Q28 were rebuilt around the documented annexation, signatories and president; Q58 was narrowed.",
+    "Structural: Q34, Q49, Q72, Q79, Q52, Q85, Q87, Q11, Q23, Q28, Q58.",
+    "12 options rebalanced; 101 explanations rewritten."
   ]
 }
