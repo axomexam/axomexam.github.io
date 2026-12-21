@@ -22,3 +22,7 @@
 - Gate **PASS 50/0**; crosscheck **A0 C0 E0 F0**; removal **50 -> 50**.
 - Coverage **PASS, missing=[] extra=[]**; deep check **2 OK, 0 ANSWER, 48 NOENTRY**; quote check **2 OK, 0 MISS/ERR**.
 - Positions **A13 B13 C12 D12**, longest run 3; blind **21/21**.
+
+## Rescan: Q34 ambiguity
+
+"A collective noun for a group of stars" had two defensible answers: **constellation** (keyed) and **galaxy**. The stem now asks for "a perceived pattern of stars in the night sky", which the Constellation article defines, and the explanation distinguishes a galaxy as a much larger system. Gate remains **PASS 50/0**, crosscheck **A0 C0 E0 F0**, positions **A13 B13 C12 D12**.

@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/dhs-dme-grade-4/set-2.json",
   "questions": 50,
   "verified_on": "2026-12-20",
-  "method": "All 50 keys checked twice. No wrong key; three stems rebuilt for an unsourced term, an over-claim and a printed answer. 50 explanations rewritten.",
+  "method": "All 50 keys checked twice. No wrong key; four stems rebuilt (Q1 unsourced term, Q14 over-claim, Q20 printed answer, Q34 ambiguous options). 50 explanations rewritten.",
   "confirmed": [
     {
       "q": 0,
@@ -359,6 +359,14 @@
       "source": "local reasoning: vocabulary",
       "quote": "",
       "why": "Rule A: answer printed in stem."
+    },
+    {
+      "q": 34,
+      "was": "“A collective noun for a group of stars” with constellation and galaxy both defensible",
+      "now": "“A perceived pattern of stars in the night sky” keyed constellation",
+      "source": "https://en.wikipedia.org/wiki/Constellation",
+      "quote": "A constellation is an area on the celestial sphere in which a group of visible stars forms a perceived pattern or outline",
+      "why": "Galaxy is also a group of stars; the pattern definition makes the key unique."
     }
   ],
   "bulk_corrections": [

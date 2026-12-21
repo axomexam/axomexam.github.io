@@ -128,3 +128,7 @@ The keys held. Every arithmetic item was recomputed (49, Rs 1050, 33, 80 litres,
 - Gate **PASS 50/0**; crosscheck **A0 C0 E0 F0**; removal **50 -> 50**.
 - Coverage **PASS, missing=[] extra=[]**; deep check **2 OK, 0 ANSWER, 48 NOENTRY**; quote check **2 OK, 0 MISS/ERR**.
 - Positions **A13 B13 C12 D12**, PASS; blind **21/21**.
+
+## Rescan — one ambiguous stem
+
+The second pass found one ambiguity the first pass accepted: **Q34** asked for "a collective noun for a group of stars", and both *constellation* and *galaxy* fit that description. It now asks for "a perceived pattern of stars in the night sky", which the Constellation article defines, and the explanation separates a galaxy as a much larger system. No key changed; structural fixes for the batch are now 4.
