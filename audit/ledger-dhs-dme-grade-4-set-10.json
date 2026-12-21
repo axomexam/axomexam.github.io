@@ -1,0 +1,42 @@
+{
+  "batch": 668,
+  "file": "data/exam-mock-sets/dhs-dme-grade-4/set-10.json",
+  "date": "2026-12-20",
+  "mode": "50-question deep check, run twice: arithmetic recomputed, India/Assam facts checked against Wikipedia, grammar tested",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 2,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 2,
+    "duplicate_fact": 0,
+    "over_claim": 2,
+    "defects_total": 4,
+    "factual_wrong": 2,
+    "structural_fixes": 2,
+    "total_corrections": 4,
+    "explanation_rewrites": 50,
+    "already_correct": 46,
+    "removed": 0,
+    "rebalanced": 5,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A12 B9 C15 D14",
+      "after": "A13 B13 C12 D12"
+    },
+    "removal": "50->50, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "4 OK, 0 ANSWER, 46 NOENTRY",
+    "verified_rows": 50,
+    "verified_quotes": "4 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q0: Vajrai (560 m) is higher than Kunchikal (455 m); Kunchikal is the tallest tiered waterfall.",
+    "Q49: Bamuni Konwar is Sudangpha, not Suhungmung.",
+    "Q3 and Q43 carried unsourced superlatives and were rebuilt.",
+    "16 option sets glossed in Assamese; 5 options rebalanced; 50 explanations rewritten."
+  ]
+}
