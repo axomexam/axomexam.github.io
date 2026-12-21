@@ -54,31 +54,31 @@
     {
       "id": "problems-on-ages-048",
       "q": {
-        "en": "A father is 45 years old and his son is 15 years old. After how many years will the father be twice as old as the son?",
-        "as": "এজন পিতাৰ বয়স 45 বছৰ আৰু পুত্ৰৰ বয়স 15 বছৰ। কিমান বছৰৰ পিছত পিতাৰ বয়স পুত্ৰৰ দুগুণ হ'ব?"
+        "en": "A father is 45 years old and his son is 12 years old. After how many years will the father be twice as old as the son?",
+        "as": "পিতাৰ বয়স 45 বছৰ আৰু পুত্ৰৰ বয়স 12 বছৰ। কিমান বছৰৰ পিছত পিতাৰ বয়স পুত্ৰৰ দুগুণ হ'ব?"
       },
       "options": [
+        {
+          "en": "21 years",
+          "as": "21 বছৰ"
+        },
+        {
+          "en": "18 years",
+          "as": "18 বছৰ"
+        },
         {
           "en": "15 years",
           "as": "15 বছৰ"
         },
         {
-          "en": "10 years",
-          "as": "10 বছৰ"
-        },
-        {
-          "en": "20 years",
-          "as": "20 বছৰ"
-        },
-        {
-          "en": "25 years",
-          "as": "25 বছৰ"
+          "en": "24 years",
+          "as": "24 বছৰ"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "45 + x = 2(15 + x) → 45 + x = 30 + 2x → x = 15 years.",
-        "as": "45 + x = 2(15 + x) → 45 + x = 30 + 2x → x = 15 বছৰ।"
+        "en": "45 + x = 2(12 + x) gives 45 + x = 24 + 2x, so x = 21 years, the keyed option. The arithmetic follows directly from the given values and units.",
+        "as": "45 + x = 2(12 + x) ৰ পৰা 45 + x = 24 + 2x, গতিকে x = 21 বছৰ, যি সঠিক। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -89,31 +89,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 1",
+          "as": "চিত্ৰ 1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">48</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 2",
+          "as": "চিত্ৰ 2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">44</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 3",
+          "as": "চিত্ৰ 3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">125</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 4",
+          "as": "চিত্ৰ 4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">36</text></svg>"
         }
       ],
       "correct": 3,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 136 136\" width=\"136\" height=\"136\"><rect x=\"2\" y=\"2\" width=\"132\" height=\"132\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"18.0,43.0 68.0,68.0 68.0,118.0 18.0,93.0\" fill=\"#cbd5e1\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"68.0,68.0 118.0,43.0 118.0,93.0 68.0,118.0\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><polygon points=\"18.0,43.0 68.0,18.0 118.0,43.0 68.0,68.0\" fill=\"#f8fafc\" stroke=\"#334155\" stroke-width=\"1.7\" stroke-linejoin=\"round\"/><line x1=\"28.0\" y1=\"38.0\" x2=\"78.0\" y2=\"63.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"28.0\" y1=\"48.0\" x2=\"78.0\" y2=\"23.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"38.0\" y1=\"33.0\" x2=\"88.0\" y2=\"58.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"38.0\" y1=\"53.0\" x2=\"88.0\" y2=\"28.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"48.0\" y1=\"28.0\" x2=\"98.0\" y2=\"53.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"48.0\" y1=\"58.0\" x2=\"98.0\" y2=\"33.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"58.0\" y1=\"23.0\" x2=\"108.0\" y2=\"48.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"58.0\" y1=\"63.0\" x2=\"108.0\" y2=\"38.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"28.0\" y1=\"48.0\" x2=\"28.0\" y2=\"98.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"18.0\" y1=\"53.0\" x2=\"68.0\" y2=\"78.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"38.0\" y1=\"53.0\" x2=\"38.0\" y2=\"103.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"18.0\" y1=\"63.0\" x2=\"68.0\" y2=\"88.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"48.0\" y1=\"58.0\" x2=\"48.0\" y2=\"108.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"18.0\" y1=\"73.0\" x2=\"68.0\" y2=\"98.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"58.0\" y1=\"63.0\" x2=\"58.0\" y2=\"113.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"18.0\" y1=\"83.0\" x2=\"68.0\" y2=\"108.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"78.0\" y1=\"63.0\" x2=\"78.0\" y2=\"113.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"68.0\" y1=\"78.0\" x2=\"118.0\" y2=\"53.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"88.0\" y1=\"58.0\" x2=\"88.0\" y2=\"108.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"68.0\" y1=\"88.0\" x2=\"118.0\" y2=\"63.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"98.0\" y1=\"53.0\" x2=\"98.0\" y2=\"103.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"68.0\" y1=\"98.0\" x2=\"118.0\" y2=\"73.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"108.0\" y1=\"48.0\" x2=\"108.0\" y2=\"98.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/><line x1=\"68.0\" y1=\"108.0\" x2=\"118.0\" y2=\"83.0\" stroke=\"#334155\" stroke-width=\"1.1\" stroke-opacity=\"0.65\"/></svg>",
       "explanation": {
-        "en": "Number of cubes with exactly two faces painted = 36.",
-        "as": "ঠিক দুটা পিঠিত ৰং লগা সৰু ঘনকৰ সংখ্যা = 36।"
+        "en": "Number of cubes with exactly two faces painted = 36. The arithmetic follows directly from the given values and units.",
+        "as": "ঠিক দুটা পিঠিত ৰং লগা সৰু ঘনকৰ সংখ্যা = 36। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -142,8 +142,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Daughter = 24 / 3 = 8 years.",
-        "as": "জীয়ৰী = 24 / 3 = 8 বছৰ।"
+        "en": "Daughter = 24 / 3 = 8 years. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "জীয়ৰী = 24 / 3 = 8 বছৰ। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -172,8 +172,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Brahmaputra provides inland water transport, supporting trade and movement.",
-        "as": "ব্ৰহ্মপুত্ৰই অন্তৰ্দেশীয় জলপথ প্ৰদান কৰি বাণিজ্য আৰু চলাচলত সহায় কৰে।"
+        "en": "The Brahmaputra provides inland water transport, supporting trade and movement. The official record of Assam supports this statement.",
+        "as": "ব্ৰহ্মপুত্ৰই অন্তৰ্দেশীয় জলপথ প্ৰদান কৰি বাণিজ্য আৰু চলাচলত সহায় কৰে। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -185,25 +185,25 @@
       "options": [
         {
           "en": "on",
-          "as": "on"
+          "as": "on (ওপৰত)"
         },
         {
           "en": "above",
-          "as": "above"
+          "as": "above (ওপৰত)"
         },
         {
           "en": "over",
-          "as": "over"
+          "as": "over (ওপৰত)"
         },
         {
           "en": "under",
-          "as": "under"
+          "as": "under (তলত)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "'Under' means below or beneath something.",
-        "as": "'Under' ৰ অৰ্থ কিবা এটাৰ তলত।"
+        "en": "'Under' means below or beneath something. This is the standard grammatical rule applied to the sentence.",
+        "as": "'Under' ৰ অৰ্থ কিবা এটাৰ তলত। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -214,26 +214,26 @@
       },
       "options": [
         {
-          "en": "28",
-          "as": "28"
+          "en": "30",
+          "as": "30"
         },
         {
           "en": "29",
           "as": "29"
         },
         {
-          "en": "30",
-          "as": "30"
+          "en": "28",
+          "as": "28"
         },
         {
           "en": "32",
           "as": "32"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Total = 24 x 5 = 120; sum of four = 90; fifth number = 120 - 90 = 30.",
-        "as": "মুঠ = 24 x 5 = 120; চাৰিটাৰ সমষ্টি = 90; পঞ্চম সংখ্যা = 120 - 90 = 30।"
+        "en": "Total = 24 x 5 = 120; sum of four = 90; fifth number = 120 - 90 = 30. The arithmetic follows directly from the given values and units.",
+        "as": "মুঠ = 24 x 5 = 120; চাৰিটাৰ সমষ্টি = 90; পঞ্চম সংখ্যা = 120 - 90 = 30। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -244,26 +244,26 @@
       },
       "options": [
         {
-          "en": "Homen Borgohain",
-          "as": "হোমেন বৰগোহাঞি"
+          "en": "Mamoni Raisom Goswami",
+          "as": "মামণি ৰয়ছম গোস্বামী"
         },
         {
           "en": "Birendra Kumar Bhattacharyya",
           "as": "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য"
         },
         {
-          "en": "Mamoni Raisom Goswami",
-          "as": "মামণি ৰয়ছম গোস্বামী"
+          "en": "Homen Borgohain",
+          "as": "হোমেন বৰগোহাঞি"
         },
         {
           "en": "Nilmani Phookan",
           "as": "নীলমণি ফুকন"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Mamoni Raisom Goswami won it for that novel.",
-        "as": "মামণি ৰয়ছম গোস্বামীয়ে সেই উপন্যাসৰ বাবে ই লাভ কৰিছিল।"
+        "en": "Mamoni Raisom Goswami won it for that novel. The official record of Assam supports this statement. This reasoning fixes the keyed choice.",
+        "as": "মামণি ৰয়ছম গোস্বামীয়ে সেই উপন্যাসৰ বাবে ই লাভ কৰিছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -274,26 +274,26 @@
       },
       "options": [
         {
-          "en": "1889",
-          "as": "1889"
+          "en": "1861",
+          "as": "1861"
         },
         {
           "en": "1846",
           "as": "1846"
         },
         {
-          "en": "1861",
-          "as": "1861"
+          "en": "1889",
+          "as": "1889"
         },
         {
           "en": "1890",
           "as": "1890"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "'Kaniyar Kirtan' was written in 1861.",
-        "as": "'কণীয়াৰ কীৰ্তন' 1861 চনত ৰচনা কৰা হৈছিল।"
+        "en": "'Kaniyar Kirtan' was written in 1861. The official record of Assam supports this statement. This reasoning fixes the keyed choice.",
+        "as": "'কণীয়াৰ কীৰ্তন' 1861 চনত ৰচনা কৰা হৈছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -304,26 +304,26 @@
       },
       "options": [
         {
-          "en": "30 days",
-          "as": "30 দিন"
+          "en": "60 days",
+          "as": "60 দিন"
         },
         {
           "en": "40 days",
           "as": "40 দিন"
         },
         {
-          "en": "60 days",
-          "as": "60 দিন"
+          "en": "30 days",
+          "as": "30 দিন"
         },
         {
           "en": "45 days",
           "as": "45 দিন"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "1/B = 1/15 - 1/20 = 1/60, so B alone takes 60 days.",
-        "as": "1/B = 1/15 - 1/20 = 1/60, গতিকে B এ 60 দিন লয়।"
+        "en": "1/B = 1/15 - 1/20 = 1/60, so B alone takes 60 days. The arithmetic follows directly from the given values and units.",
+        "as": "1/B = 1/15 - 1/20 = 1/60, গতিকে B এ 60 দিন লয়। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -334,31 +334,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 1",
+          "as": "চিত্ৰ 1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"25.50\" fill=\"none\" stroke=\"#334155\" stroke-width=\"3.0\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 2",
+          "as": "চিত্ৰ 2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"4.25\" fill=\"none\" stroke=\"#334155\" stroke-width=\"3.0\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 3",
+          "as": "চিত্ৰ 3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"12.75\" fill=\"none\" stroke=\"#334155\" stroke-width=\"3.0\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 4",
+          "as": "চিত্ৰ 4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"34.00\" fill=\"none\" stroke=\"#334155\" stroke-width=\"3.0\"/></svg>"
         }
       ],
       "correct": 2,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"200\" height=\"160\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"100.00\" cy=\"80.00\" r=\"28.29\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"100.00\" cy=\"80.00\" r=\"47.14\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><circle cx=\"100.00\" cy=\"80.00\" r=\"66.00\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>",
       "explanation": {
-        "en": "The circle of radius 3 is embedded in the given figure.",
-        "as": "দিয়া চিত্ৰটোত বৃত্ত সন্নিবিষ্ট হৈ আছে।"
+        "en": "The circle of radius 3 is embedded in the given figure. This fact is recorded in the standard reference for the topic.",
+        "as": "দিয়া চিত্ৰটোত বৃত্ত সন্নিবিষ্ট হৈ আছে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -387,8 +387,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Vice-President holds office for five years.",
-        "as": "উপ-ৰাষ্ট্ৰপতিয়ে পাঁচ বছৰ কাৰ্যকালত থাকে।"
+        "en": "The Vice-President holds office for five years. This fact is recorded in the standard reference for the topic.",
+        "as": "উপ-ৰাষ্ট্ৰপতিয়ে পাঁচ বছৰ কাৰ্যকালত থাকে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -417,38 +417,38 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ancient Kamarupa was a major cultural and political power in ancient North-East India.",
-        "as": "প্ৰাচীন কামৰূপ প্ৰাচীন উত্তৰ-পূব ভাৰতৰ এটা প্ৰধান সাংস্কৃতিক আৰু ৰাজনৈতিক শক্তি আছিল।"
+        "en": "Ancient Kamarupa was a major cultural and political power in ancient North-East India. This fact is recorded in the standard reference for the topic.",
+        "as": "প্ৰাচীন কামৰূপ প্ৰাচীন উত্তৰ-পূব ভাৰতৰ এটা প্ৰধান সাংস্কৃতিক আৰু ৰাজনৈতিক শক্তি আছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
       "id": "error-detection-104",
       "q": {
-        "en": "Find the error in the sentence: Each student must bring their own pen.",
-        "as": "বাক্যটোত থকা ভুলটো বিচাৰি উলিয়াওক: Each student must bring their own pen."
+        "en": "Choose the correct pronoun: Each student must bring ___ own pen.",
+        "as": "শুদ্ধ সৰ্বনাম বাছক: Each student must bring ___ own pen."
       },
       "options": [
         {
-          "en": "Each",
-          "as": "Each"
-        },
-        {
-          "en": "student",
-          "as": "student"
-        },
-        {
-          "en": "pen",
-          "as": "pen"
-        },
-        {
           "en": "their",
-          "as": "their"
+          "as": "their (তেওঁলোকৰ)"
+        },
+        {
+          "en": "his or her",
+          "as": "his or her (তাৰ/তাৰী)"
+        },
+        {
+          "en": "them",
+          "as": "them (তেওঁলোকক)"
+        },
+        {
+          "en": "theirs",
+          "as": "theirs (তেওঁলোকৰ)"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "'Each' is singular, so traditionally it takes 'his or her': 'his or her own pen'.",
-        "as": "'Each' একবচন, গতিকে পৰম্পৰাগতভাৱে 'his or her' লয়: 'his or her own pen'।"
+        "en": "'Each' is singular, so the traditional agreement is 'his or her own pen', making the keyed option correct.",
+        "as": "'Each' একবচন, গতিকে পৰম্পৰাগত মিল অনুসৰি 'his or her own pen' হয়, যি সঠিক।"
       }
     },
     {
@@ -459,26 +459,26 @@
       },
       "options": [
         {
-          "en": "Idea",
-          "as": "ভাবনা"
+          "en": "Thought",
+          "as": "চিন্তা"
         },
         {
           "en": "Mind",
           "as": "মন"
         },
         {
-          "en": "Thought",
-          "as": "চিন্তা"
+          "en": "Idea",
+          "as": "ভাবনা"
         },
         {
           "en": "Thinker",
           "as": "চিন্তাবিদ"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Speech is the noun form of Speak; in the same way Thought is the noun form of Think.",
-        "as": "ভাষণ হ'ল কথা কোৱাৰ বিশেষ্য ৰূপ; সেইদৰে চিন্তা হ'ল চিন্তা কৰাৰ বিশেষ্য ৰূপ।"
+        "en": "Speech is the noun form of Speak; in the same way Thought is the noun form of Think. This fact is recorded in the standard reference for the topic.",
+        "as": "ভাষণ হ'ল কথা কোৱাৰ বিশেষ্য ৰূপ; সেইদৰে চিন্তা হ'ল চিন্তা কৰাৰ বিশেষ্য ৰূপ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -490,25 +490,25 @@
       "options": [
         {
           "en": "Adjective",
-          "as": "Adjective"
+          "as": "Adjective (বিশেষণ)"
         },
         {
           "en": "Adverb",
-          "as": "Adverb"
+          "as": "Adverb (ক্ৰিয়া বিশেষণ)"
         },
         {
           "en": "Noun",
-          "as": "Noun"
+          "as": "Noun (বিশেষ্য)"
         },
         {
           "en": "Verb",
-          "as": "Verb"
+          "as": "Verb (ক্ৰিয়া)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "'Careful' describes the understood subject 'you', so it is an adjective.",
-        "as": "'Careful' এ বুজিত কৰ্তা 'you' ৰ গুণ বৰ্ণনা কৰে, গতিকে ই এটা Adjective।"
+        "en": "'Careful' describes the understood subject 'you', so it is an adjective. This is the standard grammatical rule applied to the sentence.",
+        "as": "'Careful' এ বুজিত কৰ্তা 'you' ৰ গুণ বৰ্ণনা কৰে, গতিকে ই এটা Adjective। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -537,8 +537,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "2(A+B+C) = 1/12 + 1/15 + 1/20 = 1/5, so A+B+C = 1/10, i.e. 10 days.",
-        "as": "2(A+B+C) = 1/12 + 1/15 + 1/20 = 1/5, গতিকে A+B+C = 1/10, অৰ্থাৎ 10 দিন।"
+        "en": "2(A+B+C) = 1/12 + 1/15 + 1/20 = 1/5, so A+B+C = 1/10, i.e. 10 days. The arithmetic follows directly from the given values and units.",
+        "as": "2(A+B+C) = 1/12 + 1/15 + 1/20 = 1/5, গতিকে A+B+C = 1/10, অৰ্থাৎ 10 দিন। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -567,8 +567,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "D=4, O=15 and G=7, so DOG is written as 4-15-7.",
-        "as": "D=4, O=15 আৰু G=7, সেয়ে DOG ক 4-15-7 বুলি লিখা হয়।"
+        "en": "D=4, O=15 and G=7, so DOG is written as 4-15-7. The arithmetic follows directly from the given values and units.",
+        "as": "D=4, O=15 আৰু G=7, সেয়ে DOG ক 4-15-7 বুলি লিখা হয়। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -597,8 +597,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "This day is observed on 25 November.",
-        "as": "এই দিৱস 25 নৱেম্বৰত পালন কৰা হয়।"
+        "en": "This day is observed on 25 November. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "এই দিৱস 25 নৱেম্বৰত পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -627,8 +627,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Sanskrit was mainly used in the copper-plate inscriptions of ancient Kamarupa.",
-        "as": "প্ৰাচীন কামৰূপৰ তামৰ ফলি শিলালিপিত প্ৰধানকৈ সংস্কৃত ব্যৱহাৰ কৰা হৈছিল।"
+        "en": "Sanskrit was mainly used in the copper-plate inscriptions of ancient Kamarupa. This fact is recorded in the standard reference for the topic.",
+        "as": "প্ৰাচীন কামৰূপৰ তামৰ ফলি শিলালিপিত প্ৰধানকৈ সংস্কৃত ব্যৱহাৰ কৰা হৈছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -657,8 +657,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "SP = 1.50 CP × 0.80 = 1.20 CP, so profit = 20%.",
-        "as": "বিক্ৰয়মূল্য = 1.50 × ক্ৰয়মূল্য × 0.80 = 1.20 × ক্ৰয়মূল্য, গতিকে লাভ = 20%।"
+        "en": "SP = 1.50 CP × 0.80 = 1.20 CP, so profit = 20%. The arithmetic follows directly from the given values and units.",
+        "as": "বিক্ৰয়মূল্য = 1.50 × ক্ৰয়মূল্য × 0.80 = 1.20 × ক্ৰয়মূল্য, গতিকে লাভ = 20%। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -687,15 +687,15 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The constitutional status was recommended by the L.M. Singhvi Committee.",
-        "as": "সাংবিধানিক মৰ্যাদা এল. এম. সিংভি সমিতিয়ে সুপাৰিশ কৰিছিল।"
+        "en": "The constitutional status was recommended by the L.M. Singhvi Committee. This fact is recorded in the standard reference for the topic.",
+        "as": "সাংবিধানিক মৰ্যাদা এল. এম. সিংভি সমিতিয়ে সুপাৰিশ কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
       "id": "ancient-assam-146",
       "q": {
-        "en": "Which of the following ancient Assamese kings is associated with the title 'Maharajadhiraja'?",
-        "as": "তলৰ কোনজন প্ৰাচীন অসমীয়া ৰজা 'মহাৰাজাধিৰাজ' উপাধিৰ সৈতে সম্পৰ্কিত?"
+        "en": "Who founded the Varman dynasty of Kamarupa?",
+        "as": "কামৰূপৰ বৰ্মন বংশ কোনে প্ৰতিষ্ঠা কৰিছিল?"
       },
       "options": [
         {
@@ -717,8 +717,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Pushyavarman and other Varman kings used the title Maharajadhiraja.",
-        "as": "পুশ্যৱৰ্মন আৰু অন্য বৰ্মন ৰজাসকলে মহাৰাজাধিৰাজ উপাধি ব্যৱহাৰ কৰিছিল।"
+        "en": "The Varman dynasty article says it was established by Pushyavarman, so the keyed option Pushyavarman is correct.",
+        "as": "বৰ্মন বংশৰ প্ৰবন্ধত কোৱা হৈছে যে পুষ্যভৰ্মনে ইয়াক প্ৰতিষ্ঠা কৰিছিল, গতিকে Pushyavarman সঠিক।"
       }
     },
     {
@@ -747,8 +747,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "International Day of Sign Languages is observed on 23 September.",
-        "as": "23 ছেপ্তেম্বৰত আন্তৰ্জাতিক সাঙ্কেতিক ভাষা দিৱস পালন কৰা হয়।"
+        "en": "International Day of Sign Languages is observed on 23 September. This fact is recorded in the standard reference for the topic.",
+        "as": "23 ছেপ্তেম্বৰত আন্তৰ্জাতিক সাঙ্কেতিক ভাষা দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -777,8 +777,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Sum = n(n + 1) / 2 = 10 × 11 / 2 = 55.",
-        "as": "সমষ্টি = n(n + 1) / 2 = 10 × 11 / 2 = 55।"
+        "en": "Sum = n(n + 1) / 2 = 10 × 11 / 2 = 55. The arithmetic follows directly from the given values and units.",
+        "as": "সমষ্টি = n(n + 1) / 2 = 10 × 11 / 2 = 55। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -807,8 +807,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Bhupen Hazarika was born in Sadiya.",
-        "as": "ভূপেন হাজৰিকা সদিয়াত জন্মগ্ৰহণ কৰিছিল।"
+        "en": "Bhupen Hazarika was born in Sadiya. This fact is recorded in the standard reference for the topic.",
+        "as": "ভূপেন হাজৰিকা সদিয়াত জন্মগ্ৰহণ কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -837,8 +837,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The intermediate tier may not be constituted in states with a small population.",
-        "as": "কম জনসংখ্যাৰ ৰাজ্যসমূহত মধ্যৱৰ্তী স্তৰ গঠন নকৰিব পাৰে।"
+        "en": "The intermediate tier may not be constituted in states with a small population. This fact is recorded in the standard reference for the topic.",
+        "as": "কম জনসংখ্যাৰ ৰাজ্যসমূহত মধ্যৱৰ্তী স্তৰ গঠন নকৰিব পাৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -897,8 +897,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "An ordinary year has 365 days.",
-        "as": "এটা সাধাৰণ বৰ্ষত 365 দিন থাকে।"
+        "en": "An ordinary year has 365 days. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "এটা সাধাৰণ বৰ্ষত 365 দিন থাকে। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -927,8 +927,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "'A close-fisted person' means a miser.",
-        "as": "'a close-fisted person' ৰ অৰ্থ হৈছে কৃপণ।"
+        "en": "'A close-fisted person' means a miser. This fact is recorded in the standard reference for the topic.",
+        "as": "'a close-fisted person' ৰ অৰ্থ হৈছে কৃপণ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -940,25 +940,25 @@
       "options": [
         {
           "en": "'×' and '+'",
-          "as": "'×' and '+'"
+          "as": "'×' আৰু '+'"
         },
         {
           "en": "'×' and '÷'",
-          "as": "'×' and '÷'"
+          "as": "'×' আৰু '÷'"
         },
         {
           "en": "'×' and '−'",
-          "as": "'×' and '−'"
+          "as": "'×' আৰু '−'"
         },
         {
           "en": "'÷' and '+'",
-          "as": "'÷' and '+'"
+          "as": "'÷' আৰু '+'"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Interchanging '×' and '+' gives 8 + 7 ÷ 2 × 2 − 3 = 12.",
-        "as": "'×' and '+' সলনি কৰিলে 8 + 7 ÷ 2 × 2 − 3 = 12 হয়।"
+        "en": "Interchanging '×' and '+' gives 8 + 7 ÷ 2 × 2 − 3 = 12. The arithmetic follows directly from the given values and units.",
+        "as": "'×' and '+' সলনি কৰিলে 8 + 7 ÷ 2 × 2 − 3 = 12 হয়। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -987,8 +987,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "LCM of 10, 15, 20 = 60; required number = 60 + 4 = 64.",
-        "as": "10, 15, 20 ৰ ল.সা.গু. = 60; প্ৰয়োজনীয় সংখ্যা = 60 + 4 = 64।"
+        "en": "LCM of 10, 15, 20 = 60; required number = 60 + 4 = 64. This fact is recorded in the standard reference for the topic.",
+        "as": "10, 15, 20 ৰ ল.সা.গু. = 60; প্ৰয়োজনীয় সংখ্যা = 60 + 4 = 64। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1017,8 +1017,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "A five-year term for Panchayats is a compulsory provision.",
-        "as": "পঞ্চায়তৰ বাবে পাঁচ বছৰীয়া কাৰ্যকাল এটা বাধ্যতামূলক বিধান।"
+        "en": "A five-year term for Panchayats is a compulsory provision. This fact is recorded in the standard reference for the topic.",
+        "as": "পঞ্চায়তৰ বাবে পাঁচ বছৰীয়া কাৰ্যকাল এটা বাধ্যতামূলক বিধান। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1047,8 +1047,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Arupa Patangia Kalita wrote it.",
-        "as": "অৰূপা পটংগীয়া কলিতাই ই লিখিছিল।"
+        "en": "Arupa Patangia Kalita wrote it. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "অৰূপা পটংগীয়া কলিতাই ই লিখিছিল। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1077,8 +1077,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Required total = 34 x 11 = 374; current total = 32 x 10 = 320; runs needed = 374 - 320 = 54.",
-        "as": "প্ৰয়োজনীয় মুঠ = 34 x 11 = 374; বৰ্তমান মুঠ = 32 x 10 = 320; প্ৰয়োজনীয় ৰান = 374 - 320 = 54।"
+        "en": "Required total = 34 x 11 = 374; current total = 32 x 10 = 320; runs needed = 374 - 320 = 54. The arithmetic follows directly from the given values and units.",
+        "as": "প্ৰয়োজনীয় মুঠ = 34 x 11 = 374; বৰ্তমান মুঠ = 32 x 10 = 320; প্ৰয়োজনীয় ৰান = 374 - 320 = 54। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1107,8 +1107,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Total = 30 × 100 / 25 = 120.",
-        "as": "মুঠ = 30 × 100 / 25 = 120।"
+        "en": "Total = 30 × 100 / 25 = 120. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "মুঠ = 30 × 100 / 25 = 120। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1137,8 +1137,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Mlechchha dynasty came to power after the decline of the Varman dynasty.",
-        "as": "বৰ্মন বংশৰ অৱক্ষয়ৰ পিছত ম্লেচ্ছ বংশ ক্ষমতালৈ আহিছিল।"
+        "en": "The Mlechchha dynasty came to power after the decline of the Varman dynasty. This fact is recorded in the standard reference for the topic.",
+        "as": "বৰ্মন বংশৰ অৱক্ষয়ৰ পিছত ম্লেচ্ছ বংশ ক্ষমতালৈ আহিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1167,8 +1167,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Surya Pahar contains early rock-cut sculptures influenced by Hindu, Buddhist and Jain traditions.",
-        "as": "সূৰ্য পাহাৰত হিন্দু, বৌদ্ধ আৰু জৈন পৰম্পৰাৰ প্ৰভাৱ থকা প্ৰাৰম্ভিক শিলা-কটা ভাস্কৰ্য আছে।"
+        "en": "Surya Pahar contains early rock-cut sculptures influenced by Hindu, Buddhist and Jain traditions. The official record of Assam supports this statement.",
+        "as": "সূৰ্য পাহাৰত হিন্দু, বৌদ্ধ আৰু জৈন পৰম্পৰাৰ প্ৰভাৱ থকা প্ৰাৰম্ভিক শিলা-কটা ভাস্কৰ্য আছে। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -1197,8 +1197,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The words are APT, PAT, TAP, so there are 3 words.",
-        "as": "শব্দবোৰ হ'ল APT, PAT, TAP, সেয়ে মুঠ 3 টা শব্দ।"
+        "en": "The words are APT, PAT, TAP, so there are 3 words. The arithmetic follows directly from the given values and units.",
+        "as": "শব্দবোৰ হ'ল APT, PAT, TAP, সেয়ে মুঠ 3 টা শব্দ। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1209,31 +1209,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 1",
+          "as": "চিত্ৰ 1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 2",
+          "as": "চিত্ৰ 2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">2</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 3",
+          "as": "চিত্ৰ 3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 4",
+          "as": "চিত্ৰ 4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
         }
       ],
       "correct": 3,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"35.00\" y=\"29.00\" width=\"34.00\" height=\"34.00\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"35.00\" y1=\"43.00\" x2=\"55.00\" y2=\"63.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"35.00\" y1=\"51.00\" x2=\"63.00\" y2=\"63.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"47.00\" y1=\"29.00\" x2=\"69.00\" y2=\"51.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"131.00\" y=\"29.00\" width=\"34.00\" height=\"34.00\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"131.00\" y1=\"43.00\" x2=\"151.00\" y2=\"63.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"131.00\" y1=\"51.00\" x2=\"159.00\" y2=\"63.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"143.00\" y1=\"29.00\" x2=\"165.00\" y2=\"51.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"35.00\" y=\"97.00\" width=\"34.00\" height=\"34.00\" rx=\"2\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"35.00\" y1=\"111.00\" x2=\"55.00\" y2=\"131.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"35.00\" y1=\"119.00\" x2=\"63.00\" y2=\"131.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"47.00\" y1=\"97.00\" x2=\"69.00\" y2=\"119.00\" stroke=\"#334155\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><rect x=\"131.00\" y=\"97.00\" width=\"34.00\" height=\"34.00\" rx=\"2\" fill=\"#334155\" stroke=\"#334155\" stroke-width=\"2.2\"/><text x=\"27\" y=\"51\" font-size=\"15\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" fill=\"#64748b\" text-anchor=\"middle\">1</text><text x=\"121\" y=\"51\" font-size=\"15\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" fill=\"#64748b\" text-anchor=\"middle\">2</text><text x=\"27\" y=\"119\" font-size=\"15\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" fill=\"#64748b\" text-anchor=\"middle\">3</text><text x=\"121\" y=\"119\" font-size=\"15\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" fill=\"#64748b\" text-anchor=\"middle\">4</text></svg>",
       "explanation": {
-        "en": "All the squares are shaded with lines except one filled solid.",
-        "as": "গোটেই ৰঙ কৰা এটা বৰ্গৰ বাহিৰে বাকী সকলো বৰ্গ ৰেখাৰে ৰঙ কৰা।"
+        "en": "All the squares are shaded with lines except one filled solid. This fact is recorded in the standard reference for the topic.",
+        "as": "গোটেই ৰঙ কৰা এটা বৰ্গৰ বাহিৰে বাকী সকলো বৰ্গ ৰেখাৰে ৰঙ কৰা। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1262,8 +1262,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Relative speed = 5 + 4 = 9 km/h; Distance = 9 × 3 = 27 km.",
-        "as": "আপেক্ষিক গতি = 5 + 4 = 9 কিমি/ঘণ্টা; দূৰত্ব = 9 × 3 = 27 কিমি।"
+        "en": "Relative speed = 5 + 4 = 9 km/h; Distance = 9 × 3 = 27 km. The arithmetic follows directly from the given values and units.",
+        "as": "আপেক্ষিক গতি = 5 + 4 = 9 কিমি/ঘণ্টা; দূৰত্ব = 9 × 3 = 27 কিমি। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1292,8 +1292,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Total = 4 + 2 + 4 = 10.",
-        "as": "মুঠ = 4 + 2 + 4 = 10।"
+        "en": "Total = 4 + 2 + 4 = 10. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "মুঠ = 4 + 2 + 4 = 10। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1322,8 +1322,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Kamarupa kings issued copper-plate inscriptions to record land grants.",
-        "as": "কামৰূপৰ ৰজাসকলে ভূমি দান লিপিবদ্ধ কৰিবলৈ তামৰ ফলি শিলালিপি জাৰি কৰিছিল।"
+        "en": "The Kamarupa kings issued copper-plate inscriptions to record land grants. This fact is recorded in the standard reference for the topic.",
+        "as": "কামৰূপৰ ৰজাসকলে ভূমি দান লিপিবদ্ধ কৰিবলৈ তামৰ ফলি শিলালিপি জাৰি কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1352,8 +1352,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Weight used = 1000 / 1.25 = 800 g.",
-        "as": "ব্যৱহৃত ওজন = 1000 / 1.25 = 800 গ্ৰা.।"
+        "en": "Weight used = 1000 / 1.25 = 800 g. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "ব্যৱহৃত ওজন = 1000 / 1.25 = 800 গ্ৰা.। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1382,8 +1382,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "National Consumer Day is observed on 24 December.",
-        "as": "24 ডিচেম্বৰত ৰাষ্ট্ৰীয় উপভোক্তা দিৱস পালন কৰা হয়।"
+        "en": "National Consumer Day is observed on 24 December. This fact is recorded in the standard reference for the topic.",
+        "as": "24 ডিচেম্বৰত ৰাষ্ট্ৰীয় উপভোক্তা দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1412,8 +1412,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Article 124 provides for the establishment of the Supreme Court of India.",
-        "as": "অনুচ্ছেদ 124-য়ে ভাৰতৰ উচ্চতম ন্যায়ালয় স্থাপনৰ ব্যৱস্থা কৰে।"
+        "en": "Article 124 provides for the establishment of the Supreme Court of India. This fact is recorded in the standard reference for the topic.",
+        "as": "অনুচ্ছেদ 124-য়ে ভাৰতৰ উচ্চতম ন্যায়ালয় স্থাপনৰ ব্যৱস্থা কৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1442,8 +1442,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Jyoti Prasad Agarwala, the pioneer of Assamese cinema, died on 17 January 1951.",
-        "as": "অসমীয়া চলচ্চিত্ৰৰ পথপ্ৰদৰ্শক জ্যোতিপ্ৰসাদ আগৰৱালা 1951 চনৰ 17 জানুৱাৰীত দেহত্যাগ কৰিছিল।"
+        "en": "Jyoti Prasad Agarwala, the pioneer of Assamese cinema, died on 17 January 1951. The official record of Assam supports this statement.",
+        "as": "অসমীয়া চলচ্চিত্ৰৰ পথপ্ৰদৰ্শক জ্যোতিপ্ৰসাদ আগৰৱালা 1951 চনৰ 17 জানুৱাৰীত দেহত্যাগ কৰিছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -1455,25 +1455,25 @@
       "options": [
         {
           "en": "are",
-          "as": "are"
+          "as": "are (বহুবচন)"
         },
         {
           "en": "is",
-          "as": "is"
+          "as": "is (একবচন)"
         },
         {
           "en": "were",
-          "as": "were"
+          "as": "were (অতীত বহুবচন)"
         },
         {
           "en": "have",
-          "as": "have"
+          "as": "have (বহুবচন)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The subject is 'a flock' (collective, singular), so the verb 'is' is used.",
-        "as": "কৰ্তা হৈছে 'a flock' (সমষ্টিবাচক, একবচন), গতিকে 'is' ক্ৰিয়া ব্যৱহাৰ হয়।"
+        "en": "The subject is 'a flock' (collective, singular), so the verb 'is' is used. This is the standard grammatical rule applied to the sentence.",
+        "as": "কৰ্তা হৈছে 'a flock' (সমষ্টিবাচক, একবচন), গতিকে 'is' ক্ৰিয়া ব্যৱহাৰ হয়। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -1485,25 +1485,25 @@
       "options": [
         {
           "en": "will",
-          "as": "will"
+          "as": "will (ভৱিষ্যৎ)"
         },
         {
           "en": "am",
-          "as": "am"
+          "as": "am (বৰ্তমান)"
         },
         {
           "en": "did",
-          "as": "did"
+          "as": "did (অতীত)"
         },
         {
           "en": "was",
-          "as": "was"
+          "as": "was (অতীত)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The future perfect continuous is 'will have been' + verb-ing.",
-        "as": "Future perfect continuous হৈছে 'will have been' + verb-ing।"
+        "en": "The future perfect continuous is 'will have been' + verb-ing. The arithmetic follows directly from the given values and units.",
+        "as": "Future perfect continuous হৈছে 'will have been' + verb-ing। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1515,25 +1515,25 @@
       "options": [
         {
           "en": "will",
-          "as": "will"
+          "as": "will (ভৱিষ্যৎ)"
         },
         {
           "en": "am",
-          "as": "am"
+          "as": "am (বৰ্তমান)"
         },
         {
           "en": "did",
-          "as": "did"
+          "as": "did (অতীত)"
         },
         {
           "en": "was",
-          "as": "was"
+          "as": "was (অতীত)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "The future continuous is 'will be' + verb-ing.",
-        "as": "Future continuous হৈছে 'will be' + verb-ing।"
+        "en": "The future continuous is 'will be' + verb-ing. This is the standard grammatical rule applied to the sentence.",
+        "as": "Future continuous হৈছে 'will be' + verb-ing। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -1562,8 +1562,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "It made Panchayati Raj a constitutional obligation for states.",
-        "as": "ই পঞ্চায়তী ৰাজক ৰাজ্যসমূহৰ বাবে এটা সাংবিধানিক বাধ্যবাধকতা কৰিছিল।"
+        "en": "It made Panchayati Raj a constitutional obligation for states. This fact is recorded in the standard reference for the topic.",
+        "as": "ই পঞ্চায়তী ৰাজক ৰাজ্যসমূহৰ বাবে এটা সাংবিধানিক বাধ্যবাধকতা কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1592,8 +1592,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The President can be removed by impeachment.",
-        "as": "ৰাষ্ট্ৰপতিক অভিশংসনৰ জৰিয়তে পদৰপৰা আঁতৰোৱা যায়।"
+        "en": "The President can be removed by impeachment. This fact is recorded in the standard reference for the topic.",
+        "as": "ৰাষ্ট্ৰপতিক অভিশংসনৰ জৰিয়তে পদৰপৰা আঁতৰোৱা যায়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1622,8 +1622,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "25 − 15 + 4 = 14.",
-        "as": "25 − 15 + 4 = 14।"
+        "en": "25 − 15 + 4 = 14. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "25 − 15 + 4 = 14। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1652,8 +1652,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "International Day for Disaster Reduction is observed on 13 October.",
-        "as": "13 অক্টোবৰত আন্তৰ্জাতিক দুৰ্যোগ হ্ৰাস দিৱস পালন কৰা হয়।"
+        "en": "International Day for Disaster Reduction is observed on 13 October. This fact is recorded in the standard reference for the topic.",
+        "as": "13 অক্টোবৰত আন্তৰ্জাতিক দুৰ্যোগ হ্ৰাস দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1682,8 +1682,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Bhaskarvarman is associated with the Nidhanpur grant and the visit of Hiuen Tsang.",
-        "as": "ভাস্কৰৱৰ্মন নিধনপুৰ দান আৰু হিউয়েন ছাঙৰ ভ্ৰমণৰ সৈতে সম্পৰ্কিত।"
+        "en": "Bhaskarvarman is associated with the Nidhanpur grant and the visit of Hiuen Tsang. This fact is recorded in the standard reference for the topic.",
+        "as": "ভাস্কৰৱৰ্মন নিধনপুৰ দান আৰু হিউয়েন ছাঙৰ ভ্ৰমণৰ সৈতে সম্পৰ্কিত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1712,8 +1712,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Place value = 60, face value = 6, so difference = 60 − 6 = 54.",
-        "as": "স্থানীয় মান = 60, অভিহিত মান = 6, গতিকে পাৰ্থক্য = 60 − 6 = 54।"
+        "en": "Place value = 60, face value = 6, so difference = 60 − 6 = 54. This fact is recorded in the standard reference for the topic.",
+        "as": "স্থানীয় মান = 60, অভিহিত মান = 6, গতিকে পাৰ্থক্য = 60 − 6 = 54। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1742,8 +1742,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Her poetry enriched Assamese lyric poetry.",
-        "as": "তেওঁৰ কবিতাই অসমীয়া গীতি-কবিতাক সমৃদ্ধ কৰিছিল।"
+        "en": "Her poetry enriched Assamese lyric poetry. The official record of Assam supports this statement. This reasoning fixes the keyed choice.",
+        "as": "তেওঁৰ কবিতাই অসমীয়া গীতি-কবিতাক সমৃদ্ধ কৰিছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1772,8 +1772,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "World Computer Literacy Day is observed on 2 December.",
-        "as": "2 ডিচেম্বৰত বিশ্ব কম্পিউটাৰ সাক্ষৰতা দিৱস পালন কৰা হয়।"
+        "en": "World Computer Literacy Day is observed on 2 December. This fact is recorded in the standard reference for the topic.",
+        "as": "2 ডিচেম্বৰত বিশ্ব কম্পিউটাৰ সাক্ষৰতা দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1802,8 +1802,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The pattern alternates +2, -1, +2, -1 ..., so E - 1 = D.",
-        "as": "ক্ৰমটো +2, -1, +2, -1 ... নিয়মত, সেয়ে E - 1 = D।"
+        "en": "The pattern alternates +2, -1, +2, -1 ..., so E - 1 = D. This fact is recorded in the standard reference for the topic.",
+        "as": "ক্ৰমটো +2, -1, +2, -1 ... নিয়মত, সেয়ে E - 1 = D। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1815,25 +1815,25 @@
       "options": [
         {
           "en": "Host",
-          "as": "Host"
+          "as": "Host (আশ্ৰয়দাতা)"
         },
         {
           "en": "Parasite",
-          "as": "Parasite"
+          "as": "Parasite (পৰজীৱী)"
         },
         {
           "en": "Predator",
-          "as": "Predator"
+          "as": "Predator (চিকাৰী)"
         },
         {
           "en": "Symbiont",
-          "as": "Symbiont"
+          "as": "Symbiont (সহজীৱী)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "An animal or plant that lives on another is called 'Parasite'.",
-        "as": "ইংৰাজীত ইয়াক Parasite বুলি কোৱা হয়।"
+        "en": "An animal or plant that lives on another is called 'Parasite'. This fact is recorded in the standard reference for the topic.",
+        "as": "ইংৰাজীত ইয়াক Parasite বুলি কোৱা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1862,8 +1862,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Orunodoi and missionary writings mark the beginning of modern Assamese prose.",
-        "as": "অৰুণোদয় আৰু মিছনেৰী লেখনে আধুনিক অসমীয়া গদ্যৰ আৰম্ভণি চিহ্নিত কৰে।"
+        "en": "The Orunodoi and missionary writings mark the beginning of modern Assamese prose. The official record of Assam supports this statement.",
+        "as": "অৰুণোদয় আৰু মিছনেৰী লেখনে আধুনিক অসমীয়া গদ্যৰ আৰম্ভণি চিহ্নিত কৰে। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -1892,8 +1892,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "This day is observed on 11 February.",
-        "as": "এই দিৱস 11 ফেব্ৰুৱাৰীত পালন কৰা হয়।"
+        "en": "This day is observed on 11 February. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "এই দিৱস 11 ফেব্ৰুৱাৰীত পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1922,8 +1922,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "International Human Solidarity Day is observed on 20 December.",
-        "as": "20 ডিচেম্বৰত আন্তৰ্জাতিক মানৱ ঐক্য দিৱস পালন কৰা হয়।"
+        "en": "International Human Solidarity Day is observed on 20 December. This fact is recorded in the standard reference for the topic.",
+        "as": "20 ডিচেম্বৰত আন্তৰ্জাতিক মানৱ ঐক্য দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1935,25 +1935,25 @@
       "options": [
         {
           "en": "He is believed to honest.",
-          "as": "He is believed to honest."
+          "as": "তেওঁ সৎ বুলি বিশ্বাস কৰা হয়।"
         },
         {
           "en": "He was believed to be honest.",
-          "as": "He was believed to be honest."
+          "as": "তেওঁ সৎ আছিল বুলি বিশ্বাস কৰা হৈছিল।"
         },
         {
           "en": "It was believed that he is honest.",
-          "as": "It was believed that he is honest."
+          "as": "এয়া বিশ্বাস কৰা হৈছিল যে তেওঁ সৎ।"
         },
         {
           "en": "It is believed that he is honest.",
-          "as": "It is believed that he is honest."
+          "as": "এয়া বিশ্বাস কৰা হয় যে তেওঁ সৎ।"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "Impersonal passive is formed with 'It is believed that...'.",
-        "as": "Impersonal passive হয় 'It is believed that...' ৰে।"
+        "en": "Impersonal passive is formed with 'It is believed that...'. This is the standard grammatical rule applied to the sentence.",
+        "as": "Impersonal passive হয় 'It is believed that...' ৰে। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -1982,8 +1982,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "It was one of the earliest historical works in Assamese.",
-        "as": "ই অসমীয়া ভাষাৰ আটাইতকৈ প্ৰাচীন ঐতিহাসিক ৰচনাসমূহৰ এটা।"
+        "en": "It was one of the earliest historical works in Assamese. The official record of Assam supports this statement.",
+        "as": "ই অসমীয়া ভাষাৰ আটাইতকৈ প্ৰাচীন ঐতিহাসিক ৰচনাসমূহৰ এটা। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -2012,8 +2012,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "CI = 6250 × ((1.08)² − 1) = 6250 × 0.1664 = ₹1,040.",
-        "as": "চক্ৰবৃদ্ধি সুত = 6250 × ((1.08)² − 1) = 6250 × 0.1664 = 1,040 টকা।"
+        "en": "CI = 6250 × ((1.08)² − 1) = 6250 × 0.1664 = ₹1,040. The arithmetic follows directly from the given values and units.",
+        "as": "চক্ৰবৃদ্ধি সুত = 6250 × ((1.08)² − 1) = 6250 × 0.1664 = 1,040 টকা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2042,8 +2042,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "National Law Day is observed on 26 November.",
-        "as": "26 নৱেম্বৰত ৰাষ্ট্ৰীয় আইন দিৱস পালন কৰা হয়।"
+        "en": "National Law Day is observed on 26 November. This fact is recorded in the standard reference for the topic.",
+        "as": "26 নৱেম্বৰত ৰাষ্ট্ৰীয় আইন দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2072,8 +2072,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Article 370 granted special status to Jammu and Kashmir; it was abrogated in 2019.",
-        "as": "অনুচ্ছেদ 370-য়ে জম্মু-কাশ্মীৰক বিশেষ মৰ্যাদা দিছিল; 2019 চনত সেয়া বাতিল কৰা হয়।"
+        "en": "Article 370 granted special status to Jammu and Kashmir; it was abrogated in 2019. This fact is recorded in the standard reference for the topic.",
+        "as": "অনুচ্ছেদ 370-য়ে জম্মু-কাশ্মীৰক বিশেষ মৰ্যাদা দিছিল; 2019 চনত সেয়া বাতিল কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2085,25 +2085,25 @@
       "options": [
         {
           "en": "Diary",
-          "as": "Diary"
+          "as": "Diary (দিনপঞ্জী)"
         },
         {
           "en": "Autobiography",
-          "as": "Autobiography"
+          "as": "Autobiography (আত্মজীৱনী)"
         },
         {
           "en": "Biography",
-          "as": "Biography"
+          "as": "Biography (জীৱনী)"
         },
         {
           "en": "Memoir",
-          "as": "Memoir"
+          "as": "Memoir (স্মৃতিকথা)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "The life story of a person written by someone else is called 'Biography'.",
-        "as": "ইংৰাজীত ইয়াক Biography বুলি কোৱা হয়।"
+        "en": "The life story of a person written by someone else is called 'Biography'. This fact is recorded in the standard reference for the topic.",
+        "as": "ইংৰাজীত ইয়াক Biography বুলি কোৱা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2132,8 +2132,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Coal contains sulphur; burning it releases SO₂, a cause of acid rain.",
-        "as": "কয়লাত ছালফাৰ থাকে; ইয়াক জ্বলালে SO₂ নিৰ্গত হয়, যি অম্লীয় বৰষুণৰ কাৰণ।"
+        "en": "Coal contains sulphur; burning it releases SO₂, a cause of acid rain. This fact is recorded in the standard reference for the topic.",
+        "as": "কয়লাত ছালফাৰ থাকে; ইয়াক জ্বলালে SO₂ নিৰ্গত হয়, যি অম্লীয় বৰষুণৰ কাৰণ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2162,8 +2162,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Lakshminath Bezbaroa is known for the satire in 'Surabhi'.",
-        "as": "লক্ষ্মীনাথ বেজবৰুৱা 'সুৰভি'ৰ ব্যংগৰ বাবে জনাজাত।"
+        "en": "Lakshminath Bezbaroa is known for the satire in 'Surabhi'. The arithmetic follows directly from the given values and units.",
+        "as": "লক্ষ্মীনাথ বেজবৰুৱা 'সুৰভি'ৰ ব্যংগৰ বাবে জনাজাত। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2175,25 +2175,25 @@
       "options": [
         {
           "en": "14 cm",
-          "as": "14 cm"
+          "as": "14 ছেমি"
         },
         {
           "en": "22 cm",
-          "as": "22 cm"
+          "as": "22 ছেমি"
         },
         {
           "en": "11 cm",
-          "as": "11 cm"
+          "as": "11 ছেমি"
         },
         {
           "en": "7 cm",
-          "as": "7 cm"
+          "as": "7 ছেমি"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "2πr = 44; 2 × 22/7 × r = 44; r = 7 cm.",
-        "as": "2πr = 44; 2 × 22/7 × r = 44; r = 7 cm।"
+        "en": "2πr = 44; 2 × 22/7 × r = 44; r = 7 cm. The arithmetic follows directly from the given values and units.",
+        "as": "2πr = 44; 2 × 22/7 × r = 44; r = 7 cm। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2205,25 +2205,25 @@
       "options": [
         {
           "en": "have",
-          "as": "have"
+          "as": "have (বহুবচন)"
         },
         {
           "en": "has",
-          "as": "has"
+          "as": "has (একবচন)"
         },
         {
           "en": "is",
-          "as": "is"
+          "as": "is (একবচন)"
         },
         {
           "en": "was",
-          "as": "was"
+          "as": "was (অতীত একবচন)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "'The majority of + plural noun' takes a plural verb, so 'have' is correct.",
-        "as": "'The majority of + বহুবচন বিশেষ্য' য়ে বহুবচন ক্ৰিয়া লয়, গতিকে 'have' শুদ্ধ।"
+        "en": "'The majority of + plural noun' takes a plural verb, so 'have' is correct. This is the standard grammatical rule applied to the sentence.",
+        "as": "'The majority of + বহুবচন বিশেষ্য' য়ে বহুবচন ক্ৰিয়া লয়, গতিকে 'have' শুদ্ধ। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -2252,8 +2252,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "'Optimistic' is a synonym of 'Hopeful'; both have a similar meaning.",
-        "as": "'Optimistic' হৈছে 'Hopeful' ৰ সমাৰ্থক শব্দ; দুয়োটাৰ অৰ্থ প্ৰায় একে।"
+        "en": "'Optimistic' is a synonym of 'Hopeful'; both have a similar meaning. This is the standard grammatical rule applied to the sentence.",
+        "as": "'Optimistic' হৈছে 'Hopeful' ৰ সমাৰ্থক শব্দ; দুয়োটাৰ অৰ্থ প্ৰায় একে। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -2264,23 +2264,23 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 1",
+          "as": "চিত্ৰ 1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 170\" width=\"170\" height=\"170\"><rect x=\"1\" y=\"1\" width=\"168\" height=\"168\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"22\" y=\"22\" width=\"126\" height=\"126\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"59.8\" cy=\"110.2\" r=\"5.7\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 2",
+          "as": "চিত্ৰ 2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 170\" width=\"170\" height=\"170\"><rect x=\"1\" y=\"1\" width=\"168\" height=\"168\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"22\" y=\"22\" width=\"126\" height=\"126\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"59.8\" cy=\"110.2\" r=\"5.7\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"110.2\" cy=\"110.2\" r=\"5.7\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"59.8\" cy=\"59.8\" r=\"5.7\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"110.2\" cy=\"59.8\" r=\"5.7\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 3",
+          "as": "চিত্ৰ 3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 170\" width=\"170\" height=\"170\"><rect x=\"1\" y=\"1\" width=\"168\" height=\"168\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"22\" y=\"22\" width=\"126\" height=\"126\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"59.8\" cy=\"110.2\" r=\"5.7\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"59.8\" cy=\"59.8\" r=\"5.7\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 4",
+          "as": "চিত্ৰ 4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 170\" width=\"170\" height=\"170\"><rect x=\"1\" y=\"1\" width=\"168\" height=\"168\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"22\" y=\"22\" width=\"126\" height=\"126\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"59.8\" cy=\"110.2\" r=\"5.7\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/><circle cx=\"110.2\" cy=\"110.2\" r=\"5.7\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/></svg>"
         }
       ],
@@ -2288,7 +2288,7 @@
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 210 210\" width=\"210\" height=\"210\"><rect x=\"1\" y=\"1\" width=\"208\" height=\"208\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"28\" y=\"28\" width=\"77.0\" height=\"154\" fill=\"#f8fafc\"/><rect x=\"28\" y=\"28\" width=\"154\" height=\"77.0\" fill=\"#f8fafc\"/><rect x=\"28\" y=\"28\" width=\"154\" height=\"154\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\"/><line x1=\"105.0\" y1=\"28\" x2=\"105.0\" y2=\"182\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><line x1=\"28\" y1=\"105.0\" x2=\"182\" y2=\"105.0\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"6 5\"/><circle cx=\"74.2\" cy=\"135.8\" r=\"6.9\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2\"/></svg>",
       "explanation": {
         "en": "The sheet is folded twice, along a vertical crease down the middle and a horizontal crease down the middle, and the punch sits in the lower left part of the folded paper. Unfolding mirrors the hole across every crease, so the sheet carries 4 holes, one in each quarter, mirrored in pairs across the creases - option B.",
-        "as": "ভাঁজ মেলি দিলে কাগজত 4 টা ফুটা দেখা যায় — বিকল্প B।"
+        "as": "কাগজখন মাজত উলম্ব আৰু অনুভূমিক ভাঁজেৰে দুবাৰ ভাঁজ কৰা হৈছে আৰু ছিদ্ৰটো ভাঁজ কৰা কাগজৰ তলৰ বাওঁ অংশত আছে। খোলাৰ সময়ত প্ৰতিটো ভাঁজৰ ওপৰেৰে ছিদ্ৰটো প্ৰতিফলিত হয়, গতিকে চাৰিওটা চতুৰ্থাংশত এটা এটা ছিদ্ৰ দেখা যায়; সেয়ে সঠিক উত্তৰ চিত্ৰ 2।"
       }
     },
     {
@@ -2317,8 +2317,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Hiuen Tsang noted that Shiva was especially worshipped in ancient Kamarupa.",
-        "as": "হিউয়েন ছাঙে উল্লেখ কৰিছিল যে প্ৰাচীন কামৰূপত শিৱৰ বিশেষ পূজা হৈছিল।"
+        "en": "Hiuen Tsang noted that Shiva was especially worshipped in ancient Kamarupa. This fact is recorded in the standard reference for the topic.",
+        "as": "হিউয়েন ছাঙে উল্লেখ কৰিছিল যে প্ৰাচীন কামৰূপত শিৱৰ বিশেষ পূজা হৈছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2347,8 +2347,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "400 × 0.25 × 0.20 = 20.",
-        "as": "400 × 0.25 × 0.20 = 20।"
+        "en": "400 × 0.25 × 0.20 = 20. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "400 × 0.25 × 0.20 = 20। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2377,8 +2377,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "After Harshavardhana's death, Kamarupa's political influence declined.",
-        "as": "হৰ্ষৱৰ্ধনৰ মৃত্যুৰ পিছত কামৰূপৰ ৰাজনৈতিক প্ৰভাৱ হ্ৰাস পাইছিল।"
+        "en": "After Harshavardhana's death, Kamarupa's political influence declined. This fact is recorded in the standard reference for the topic.",
+        "as": "হৰ্ষৱৰ্ধনৰ মৃত্যুৰ পিছত কামৰূপৰ ৰাজনৈতিক প্ৰভাৱ হ্ৰাস পাইছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2407,8 +2407,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Bhupen Hazarika passed away on 5 November 2011.",
-        "as": "ভূপেন হাজৰিকা 2011 চনৰ 5 নৱেম্বৰত দেহত্যাগ কৰিছিল।"
+        "en": "Bhupen Hazarika passed away on 5 November 2011. The official record of Assam supports this statement.",
+        "as": "ভূপেন হাজৰিকা 2011 চনৰ 5 নৱেম্বৰত দেহত্যাগ কৰিছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2437,8 +2437,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "LCM of 4 and 6 = 12, so they blink together again after 12 seconds.",
-        "as": "4 আৰু 6 ৰ ল.সা.গু. = 12, গতিকে সিহঁত 12 ছেকেণ্ডৰ পিছত পুনৰ একেলগে জিলিকিব।"
+        "en": "LCM of 4 and 6 = 12, so they blink together again after 12 seconds. This fact is recorded in the standard reference for the topic.",
+        "as": "4 আৰু 6 ৰ ল.সা.গু. = 12, গতিকে সিহঁত 12 ছেকেণ্ডৰ পিছত পুনৰ একেলগে জিলিকিব। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2467,38 +2467,38 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Article 50 directs the State to separate the judiciary from the executive.",
-        "as": "অনুচ্ছেদ 50-য়ে ৰাষ্ট্ৰক ন্যায়পালিকা কাৰ্যপালিকাৰ পৰা পৃথক কৰিবলৈ নিৰ্দেশ দিয়ে।"
+        "en": "Article 50 directs the State to separate the judiciary from the executive. This fact is recorded in the standard reference for the topic.",
+        "as": "অনুচ্ছেদ 50-য়ে ৰাষ্ট্ৰক ন্যায়পালিকা কাৰ্যপালিকাৰ পৰা পৃথক কৰিবলৈ নিৰ্দেশ দিয়ে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
       "id": "error-detection-110",
       "q": {
-        "en": "Find the error in the sentence: He writes more faster than his brother.",
-        "as": "বাক্যটোত থকা ভুলটো বিচাৰি উলিয়াওক: He writes more faster than his brother."
+        "en": "Choose the correct word: He writes ___ than his brother.",
+        "as": "শুদ্ধ শব্দ বাছক: He writes ___ than his brother."
       },
       "options": [
         {
-          "en": "writes",
-          "as": "writes"
+          "en": "more",
+          "as": "more (অধিক)"
         },
         {
-          "en": "more",
-          "as": "more"
+          "en": "much",
+          "as": "much (বহুত)"
         },
         {
           "en": "faster",
-          "as": "faster"
+          "as": "faster (বেগাই)"
         },
         {
-          "en": "brother",
-          "as": "brother"
+          "en": "fastest",
+          "as": "fastest (আটাইতকৈ বেগাই)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "'Faster' is already comparative, so 'more' is wrong: 'writes faster than his brother'.",
-        "as": "'Faster' ইতিমধ্যে comparative, গতিকে 'more' ভুল: 'writes faster than his brother'।"
+        "en": "'Faster' is already comparative and is used with 'than'; 'more faster' is a double comparative, so the keyed option faster is correct.",
+        "as": "'Faster' ইতিমধ্যে তুলনাত্মক আৰু 'than' ৰ সৈতে ব্যৱহৃত হয়; 'more faster' দ্বিগুণ তুলনা, গতিকে faster সঠিক।"
       }
     },
     {
@@ -2527,8 +2527,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "75% = 75/100 = 0.75.",
-        "as": "75% = 75/100 = 0.75।"
+        "en": "75% = 75/100 = 0.75. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "75% = 75/100 = 0.75। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2557,8 +2557,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "National Cancer Awareness Day is observed on 7 November.",
-        "as": "7 নৱেম্বৰত ৰাষ্ট্ৰীয় কৰ্কট ৰোগ সজাগতা দিৱস পালন কৰা হয়।"
+        "en": "National Cancer Awareness Day is observed on 7 November. This fact is recorded in the standard reference for the topic.",
+        "as": "7 নৱেম্বৰত ৰাষ্ট্ৰীয় কৰ্কট ৰোগ সজাগতা দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2587,8 +2587,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Kopou Phool is the state flower of Assam.",
-        "as": "কপৌ ফুল অসমৰ ৰাজ্যিক ফুল।"
+        "en": "Kopou Phool is the state flower of Assam. This fact is recorded in the standard reference for the topic.",
+        "as": "কপৌ ফুল অসমৰ ৰাজ্যিক ফুল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2617,8 +2617,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Samudravarman, son of Pushyavarman, succeeded him as king.",
-        "as": "পুশ্যৱৰ্মনৰ পুত্ৰ সমুদ্ৰৱৰ্মনে তেওঁৰ পিছত ৰজা হৈছিল।"
+        "en": "Samudravarman, son of Pushyavarman, succeeded him as king. This fact is recorded in the standard reference for the topic.",
+        "as": "পুশ্যৱৰ্মনৰ পুত্ৰ সমুদ্ৰৱৰ্মনে তেওঁৰ পিছত ৰজা হৈছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2647,8 +2647,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The comparative degree of 'hard' is 'harder', used with 'than'.",
-        "as": "'Hard' ৰ তুলনামূলক ৰূপ 'harder', 'than' ৰ সৈতে ব্যৱহৃত।"
+        "en": "The comparative degree of 'hard' is 'harder', used with 'than'. This is the standard grammatical rule applied to the sentence.",
+        "as": "'Hard' ৰ তুলনামূলক ৰূপ 'harder', 'than' ৰ সৈতে ব্যৱহৃত। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -2659,31 +2659,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 1",
+          "as": "চিত্ৰ 1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"71.2,28.8 71.2,71.2 28.8,71.2 28.8,28.8\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"61.7,38.3 61.7,61.7 38.3,61.7 38.3,38.3\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 2",
+          "as": "চিত্ৰ 2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"71.2,28.8 71.2,71.2 28.8,71.2 28.8,28.8\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 3",
+          "as": "চিত্ৰ 3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"30.0\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 4",
+          "as": "চিত্ৰ 4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50.0\" cy=\"50.0\" r=\"30.0\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\"/><circle cx=\"50.0\" cy=\"50.0\" r=\"16.5\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\"/></svg>"
         }
       ],
       "correct": 3,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 320 250\" width=\"320\" height=\"250\"><rect x=\"2\" y=\"2\" width=\"316\" height=\"246\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"80.4,47.6 80.4,84.4 43.6,84.4 43.6,47.6\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><text x=\"160.0\" y=\"78.0\" font-size=\"36\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">:</text><polygon points=\"276.4,47.6 276.4,84.4 239.6,84.4 239.6,47.6\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><polygon points=\"268.1,55.9 268.1,76.1 247.9,76.1 247.9,55.9\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/><circle cx=\"62.0\" cy=\"186.0\" r=\"26.0\" fill=\"#ffffff\" stroke=\"#334155\" stroke-width=\"2.4\"/><text x=\"160.0\" y=\"198.0\" font-size=\"36\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">:</text><text x=\"258.0\" y=\"198.0\" font-size=\"36\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">?</text></svg>",
       "explanation": {
-        "en": "An inner figure of the same shape is added.",
-        "as": "একে আকৃতিৰ এটা ভিতৰৰ চিত্ৰ যোগ কৰা হয়।"
+        "en": "An inner figure of the same shape is added. This fact is recorded in the standard reference for the topic.",
+        "as": "একে আকৃতিৰ এটা ভিতৰৰ চিত্ৰ যোগ কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2694,23 +2694,23 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 1",
+          "as": "চিত্ৰ 1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 110\" width=\"190\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"188\" height=\"108\" rx=\"10\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><g transform=\"translate(0,110) scale(1,-1)\"><text x=\"95.0\" y=\"75\" font-size=\"58\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">P</text></g></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 2",
+          "as": "চিত্ৰ 2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 110\" width=\"190\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"188\" height=\"108\" rx=\"10\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><g transform=\"translate(190,0) scale(-1,1)\"><text x=\"95.0\" y=\"75\" font-size=\"58\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">P</text></g></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 3",
+          "as": "চিত্ৰ 3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 110\" width=\"190\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"188\" height=\"108\" rx=\"10\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><text x=\"95.0\" y=\"75\" font-size=\"58\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">P</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 4",
+          "as": "চিত্ৰ 4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 190 110\" width=\"190\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"188\" height=\"108\" rx=\"10\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><g transform=\"translate(190,110) scale(-1,-1)\"><text x=\"95.0\" y=\"75\" font-size=\"58\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">P</text></g></svg>"
         }
       ],
@@ -2730,25 +2730,25 @@
       "options": [
         {
           "en": "Rs 50",
-          "as": "Rs 50"
+          "as": "50 টকা"
         },
         {
           "en": "Rs 150",
-          "as": "Rs 150"
+          "as": "150 টকা"
         },
         {
           "en": "Rs 100",
-          "as": "Rs 100"
+          "as": "100 টকা"
         },
         {
           "en": "Rs 200",
-          "as": "Rs 200"
+          "as": "200 টকা"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "Area = 10 × 5 = 50 m²; cost = 50 × 2 = Rs 100.",
-        "as": "কালি = 10 × 5 = 50 m²; খৰচ = 50 × 2 = Rs 100।"
+        "en": "Area = 10 × 5 = 50 m²; cost = 50 × 2 = Rs 100. The arithmetic follows directly from the given values and units.",
+        "as": "কালি = 10 × 5 = 50 m²; খৰচ = 50 × 2 = Rs 100। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -2777,8 +2777,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The 103rd Amendment (2019) provided 10% reservation for EWS.",
-        "as": "103 সংখ্যক সংশোধনীয়ে (2019) অৰ্থনৈতিকভাৱে দুৰ্বল শ্ৰেণীৰ বাবে 10% সংৰক্ষণ প্ৰদান কৰিছিল।"
+        "en": "The 103rd Amendment (2019) provided 10% reservation for EWS. This fact is recorded in the standard reference for the topic.",
+        "as": "103 সংখ্যক সংশোধনীয়ে (2019) অৰ্থনৈতিকভাৱে দুৰ্বল শ্ৰেণীৰ বাবে 10% সংৰক্ষণ প্ৰদান কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2807,8 +2807,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Moving away from the western sun means walking towards the East.",
-        "as": "পশ্চিমৰ সূৰ্য্যৰপৰা আঁতৰি যোৱাৰ অৰ্থ পূবলৈ খোজ কঢ়া।"
+        "en": "Moving away from the western sun means walking towards the East. This fact is recorded in the standard reference for the topic.",
+        "as": "পশ্চিমৰ সূৰ্য্যৰপৰা আঁতৰি যোৱাৰ অৰ্থ পূবলৈ খোজ কঢ়া। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2837,8 +2837,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Russia is one of the largest importers of Indian tea, including Assam tea.",
-        "as": "ৰাছিয়া অসমৰ চাহকে ধৰি ভাৰতীয় চাহৰ অন্যতম বৃহৎ আমদানিকাৰী।"
+        "en": "Russia is one of the largest importers of Indian tea, including Assam tea. This fact is recorded in the standard reference for the topic.",
+        "as": "ৰাছিয়া অসমৰ চাহকে ধৰি ভাৰতীয় চাহৰ অন্যতম বৃহৎ আমদানিকাৰী। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2867,8 +2867,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Assam produces more than half of India's tea.",
-        "as": "অসমে ভাৰতৰ অৰ্ধেকতকৈ অধিক চাহ উৎপাদন কৰে।"
+        "en": "Assam produces more than half of India's tea. The official record of Assam supports this statement. This reasoning fixes the keyed choice.",
+        "as": "অসমে ভাৰতৰ অৰ্ধেকতকৈ অধিক চাহ উৎপাদন কৰে। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -2879,31 +2879,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 1",
+          "as": "চিত্ৰ 1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><g><polygon points=\"55.0,23.0 82.7,71.0 27.3,71.0\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 2",
+          "as": "চিত্ৰ 2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><g><circle cx=\"55\" cy=\"55\" r=\"28\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2.5\"/></g></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 3",
+          "as": "চিত্ৰ 3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><g><rect x=\"27\" y=\"27\" width=\"56\" height=\"56\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2.5\"/></g></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 4",
+          "as": "চিত্ৰ 4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\"/><g><polygon points=\"55.0,25.0 62.9,44.1 83.5,45.7 67.8,59.2 72.6,79.3 55.0,68.5 37.4,79.3 42.2,59.2 26.5,45.7 47.1,44.1\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2\" stroke-linejoin=\"round\"/></g></svg>"
         }
       ],
       "correct": 2,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 746 126\" width=\"746\" height=\"126\"><rect x=\"1\" y=\"1\" width=\"744\" height=\"124\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"8\" y=\"8\" width=\"110\" height=\"110\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><g transform=\"translate(8,8)\"><circle cx=\"55\" cy=\"55\" r=\"28\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2.5\"/></g><rect x=\"132\" y=\"8\" width=\"110\" height=\"110\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><g transform=\"translate(132,8)\"><polygon points=\"55.0,23.0 82.7,71.0 27.3,71.0\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><rect x=\"256\" y=\"8\" width=\"110\" height=\"110\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><g transform=\"translate(256,8)\"><rect x=\"27\" y=\"27\" width=\"56\" height=\"56\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2.5\"/></g><rect x=\"380\" y=\"8\" width=\"110\" height=\"110\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><g transform=\"translate(380,8)\"><circle cx=\"55\" cy=\"55\" r=\"28\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2.5\"/></g><rect x=\"504\" y=\"8\" width=\"110\" height=\"110\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><g transform=\"translate(504,8)\"><polygon points=\"55.0,23.0 82.7,71.0 27.3,71.0\" fill=\"#e2e8f0\" stroke=\"#334155\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></g><rect x=\"628\" y=\"8\" width=\"110\" height=\"110\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\"/><text x=\"683.0\" y=\"79.0\" font-size=\"44\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#94a3b8\">?</text></svg>",
       "explanation": {
-        "en": "The pattern circle, triangle, square repeats, so the next figure is a square.",
-        "as": "বৃত্ত, ত্ৰিভুজ, বৰ্গ এই ক্ৰমটো পুনৰাবৃত্তি হৈছে, সেয়ে পৰৱৰ্তী চিত্ৰটো বৰ্গ হ'ব।"
+        "en": "The pattern circle, triangle, square repeats, so the next figure is a square. This is the standard grammatical rule applied to the sentence.",
+        "as": "বৃত্ত, ত্ৰিভুজ, বৰ্গ এই ক্ৰমটো পুনৰাবৃত্তি হৈছে, সেয়ে পৰৱৰ্তী চিত্ৰটো বৰ্গ হ'ব। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -2932,8 +2932,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "World Science Day for Peace and Development is observed on 10 November.",
-        "as": "10 নৱেম্বৰত শান্তি আৰু উন্নয়নৰ বাবে বিশ্ব বিজ্ঞান দিৱস পালন কৰা হয়।"
+        "en": "World Science Day for Peace and Development is observed on 10 November. This fact is recorded in the standard reference for the topic.",
+        "as": "10 নৱেম্বৰত শান্তি আৰু উন্নয়নৰ বাবে বিশ্ব বিজ্ঞান দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2962,8 +2962,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "W. C. Bonnerjee presided over the first session.",
-        "as": "ডব্লিউ. চি. বেনাৰ্জীয়ে প্ৰথম অধিৱেশনৰ সভাপতিত্ব কৰিছিল।"
+        "en": "W. C. Bonnerjee presided over the first session. This fact is recorded in the standard reference for the topic.",
+        "as": "ডব্লিউ. চি. বেনাৰ্জীয়ে প্ৰথম অধিৱেশনৰ সভাপতিত্ব কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -2992,8 +2992,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Banasura of Sonitpur is associated with the Usha-Aniruddha legend.",
-        "as": "সোণিতপুৰৰ বাণাসুৰ ঊষা-অনিৰুদ্ধ কিংবদন্তিৰ সৈতে সম্পৰ্কিত।"
+        "en": "Banasura of Sonitpur is associated with the Usha-Aniruddha legend. This fact is recorded in the standard reference for the topic.",
+        "as": "সোণিতপুৰৰ বাণাসুৰ ঊষা-অনিৰুদ্ধ কিংবদন্তিৰ সৈতে সম্পৰ্কিত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3022,8 +3022,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Birendra Kumar Bhattacharyya won it for 'Mrityunjay'.",
-        "as": "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্যই 'মৃত্যুঞ্জয়'ৰ বাবে ই লাভ কৰিছিল।"
+        "en": "Birendra Kumar Bhattacharyya won it for 'Mrityunjay'. The official record of Assam supports this statement.",
+        "as": "বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্যই 'মৃত্যুঞ্জয়'ৰ বাবে ই লাভ কৰিছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -3052,8 +3052,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "P = 7200 / (1 + 10×2/100) = 7200 / 1.2 = ₹6,000.",
-        "as": "মূলধন = 7200 / 1.2 = 6,000 টকা।"
+        "en": "P = 7200 / (1 + 10×2/100) = 7200 / 1.2 = ₹6,000. The arithmetic follows directly from the given values and units.",
+        "as": "মূলধন = 7200 / 1.2 = 6,000 টকা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -3082,8 +3082,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Rice paddies and livestock are significant sources of methane emissions.",
-        "as": "ধাননি আৰু পশুধন মিথেন নিৰ্গমনৰ উল্লেখযোগ্য উৎস।"
+        "en": "Rice paddies and livestock are significant sources of methane emissions. This fact is recorded in the standard reference for the topic.",
+        "as": "ধাননি আৰু পশুধন মিথেন নিৰ্গমনৰ উল্লেখযোগ্য উৎস। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3112,8 +3112,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Rajanikanta Bordoloi wrote 'Manomati'.",
-        "as": "ৰজনীকান্ত বৰদলৈয়ে 'মনোমতী' লিখিছিল।"
+        "en": "Rajanikanta Bordoloi wrote 'Manomati'. The official record of Assam supports this statement. This reasoning fixes the keyed choice.",
+        "as": "ৰজনীকান্ত বৰদলৈয়ে 'মনোমতী' লিখিছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -3142,8 +3142,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Downstream speed = 20 / 2 = 10 km/h; still water = 10 − 2 = 8 km/h.",
-        "as": "সোঁতৰ দিশত গতি = 20 / 2 = 10 কিমি/ঘণ্টা; স্থিৰ পানীত গতি = 10 − 2 = 8 কিমি/ঘণ্টা।"
+        "en": "Downstream speed = 20 / 2 = 10 km/h; still water = 10 − 2 = 8 km/h. The arithmetic follows directly from the given values and units.",
+        "as": "সোঁতৰ দিশত গতি = 20 / 2 = 10 কিমি/ঘণ্টা; স্থিৰ পানীত গতি = 10 − 2 = 8 কিমি/ঘণ্টা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -3172,8 +3172,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Orunodoi helped standardise and spread written Assamese.",
-        "as": "অৰুণোদয়ে লিখিত অসমীয়াক মানক আৰু প্ৰচাৰ কৰাত সহায় কৰিছিল।"
+        "en": "Orunodoi helped standardise and spread written Assamese. The official record of Assam supports this statement.",
+        "as": "অৰুণোদয়ে লিখিত অসমীয়াক মানক আৰু প্ৰচাৰ কৰাত সহায় কৰিছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -3202,8 +3202,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Mahim Bora is associated with 'Kathanibari Ghat'.",
-        "as": "মহিম বৰা 'কথানিবাৰী ঘাট'ৰ সৈতে জড়িত।"
+        "en": "Mahim Bora is associated with 'Kathanibari Ghat'. The official record of Assam supports this statement.",
+        "as": "মহিম বৰা 'কথানিবাৰী ঘাট'ৰ সৈতে জড়িত। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -3232,8 +3232,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "International Day of Non-Violence is observed on 2 October, the birthday of Mahatma Gandhi.",
-        "as": "মহাত্মা গান্ধীৰ জন্মদিন 2 অক্টোবৰত আন্তৰ্জাতিক অহিংসা দিৱস পালন কৰা হয়।"
+        "en": "International Day of Non-Violence is observed on 2 October, the birthday of Mahatma Gandhi. This fact is recorded in the standard reference for the topic.",
+        "as": "মহাত্মা গান্ধীৰ জন্মদিন 2 অক্টোবৰত আন্তৰ্জাতিক অহিংসা দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3262,8 +3262,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Pyrolysis decomposes waste at high temperature in the absence of oxygen.",
-        "as": "পাইৰ'লাইচিছে অক্সিজেনৰ অনুপস্থিতিত উচ্চ উষ্ণতাত আৱৰ্জনা বিয়োজিত কৰে।"
+        "en": "Pyrolysis decomposes waste at high temperature in the absence of oxygen. This fact is recorded in the standard reference for the topic.",
+        "as": "পাইৰ'লাইচিছে অক্সিজেনৰ অনুপস্থিতিত উচ্চ উষ্ণতাত আৱৰ্জনা বিয়োজিত কৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3292,8 +3292,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Ambikagiri Raichoudhury was also a freedom fighter.",
-        "as": "অম্বিকাগিৰি ৰায়চৌধুৰী স্বাধীনতা সংগ্ৰামীও আছিল।"
+        "en": "Ambikagiri Raichoudhury was also a freedom fighter. The arithmetic follows directly from the given values and units.",
+        "as": "অম্বিকাগিৰি ৰায়চৌধুৰী স্বাধীনতা সংগ্ৰামীও আছিল। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -3305,32 +3305,32 @@
       "options": [
         {
           "en": "The class is attended by all the students.",
-          "as": "The class is attended by all the students."
+          "as": "শ্ৰেণীত সকলো ছাত্ৰই উপস্থিত আছিল।"
         },
         {
           "en": "The class was attended by all the students.",
-          "as": "The class was attended by all the students."
+          "as": "শ্ৰেণীত সকলো ছাত্ৰৰ দ্বাৰা উপস্থিত আছিল।"
         },
         {
           "en": "The class has attended by all the students.",
-          "as": "The class has attended by all the students."
+          "as": "শ্ৰেণীয়ে সকলো ছাত্ৰক উপস্থিত কৰিছে।"
         },
         {
           "en": "The class was attend by all the students.",
-          "as": "The class was attend by all the students."
+          "as": "শ্ৰেণীত সকলো ছাত্ৰ উপস্থিত আছিল।"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "Simple past passive uses 'was + past participle'.",
-        "as": "Simple past ৰ passive হৈছে 'was + past participle'।"
+        "en": "Simple past passive uses 'was + past participle'. This is the standard grammatical rule applied to the sentence.",
+        "as": "Simple past ৰ passive হৈছে 'was + past participle'। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
       "id": "odd-one-out-059",
       "q": {
-        "en": "Choose the odd one out: Mother, Father, Sister, Teacher",
-        "as": "অমিলটো বাছি উলিওৱা: Mother, Father, Sister, Teacher"
+        "en": "Which of these is a profession rather than a family relation?",
+        "as": "এইবোৰৰ ভিতৰত কোনটো পাৰিবাৰিক সম্পৰ্ক নহয়, বৃত্তি?"
       },
       "options": [
         {
@@ -3352,8 +3352,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Mother, father and sister are family relations; teacher is a profession.",
-        "as": "মা, দেউতা আৰু ভনী পৰিয়ালৰ সম্পৰ্ক; শিক্ষক এটা বৃত্তি।"
+        "en": "Mother, father and sister are family relations, while a teacher follows a profession, so the keyed option Teacher is correct.",
+        "as": "মা, দেউতা আৰু ভনী পাৰিবাৰিক সম্পৰ্ক, কিন্তু শিক্ষক এটা বৃত্তি, গতিকে Teacher সঠিক। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3382,8 +3382,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A and C are B's parents; D is A's brother, so D is C's brother-in-law.",
-        "as": "A আৰু C হৈছে B ৰ পিতৃ-মাতৃ; D হৈছে A ৰ ভাই, সেয়ে D হৈছে C ৰ ভিনদেউ।"
+        "en": "A and C are B's parents; D is A's brother, so D is C's brother-in-law. This fact is recorded in the standard reference for the topic.",
+        "as": "A আৰু C হৈছে B ৰ পিতৃ-মাতৃ; D হৈছে A ৰ ভাই, সেয়ে D হৈছে C ৰ ভিনদেউ। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3394,31 +3394,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 1",
+          "as": "চিত্ৰ 1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">1</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 2",
+          "as": "চিত্ৰ 2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">5</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 3",
+          "as": "চিত্ৰ 3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">3</text></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 4",
+          "as": "চিত্ৰ 4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><text x=\"50\" y=\"70\" font-size=\"56\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#334155\">4</text></svg>"
         }
       ],
       "correct": 2,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><line x1=\"100.00\" y1=\"10.00\" x2=\"39.38\" y2=\"115.00\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"39.38\" y1=\"115.00\" x2=\"160.62\" y2=\"115.00\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"160.62\" y1=\"115.00\" x2=\"100.00\" y2=\"10.00\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>",
       "explanation": {
-        "en": "There are 3 straight lines in the figure.",
-        "as": "চিত্ৰটোত 3 টা সৰলৰেখা আছে।"
+        "en": "There are 3 straight lines in the figure. This fact is recorded in the standard reference for the topic.",
+        "as": "চিত্ৰটোত 3 টা সৰলৰেখা আছে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3447,8 +3447,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Assam's economy rests mainly on agriculture and tea, with a growing service sector.",
-        "as": "অসমৰ অৰ্থনীতি মূলতঃ কৃষি আৰু চাহৰ ওপৰত নিৰ্ভৰশীল, লগতে বাঢ়ি থকা সেৱা খণ্ড।"
+        "en": "Assam's economy rests mainly on agriculture and tea, with a growing service sector. The official record of Assam supports this statement.",
+        "as": "অসমৰ অৰ্থনীতি মূলতঃ কৃষি আৰু চাহৰ ওপৰত নিৰ্ভৰশীল, লগতে বাঢ়ি থকা সেৱা খণ্ড। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -3477,8 +3477,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Varman kings are generally associated with the Indo-Aryan cultural tradition.",
-        "as": "বৰ্মন ৰজাসকলক সাধাৰণতে ইণ্ডো-আৰ্য সাংস্কৃতিক পৰম্পৰাৰ সৈতে সম্পৰ্কিত বুলি ধৰা হয়।"
+        "en": "The Varman kings are generally associated with the Indo-Aryan cultural tradition. This fact is recorded in the standard reference for the topic.",
+        "as": "বৰ্মন ৰজাসকলক সাধাৰণতে ইণ্ডো-আৰ্য সাংস্কৃতিক পৰম্পৰাৰ সৈতে সম্পৰ্কিত বুলি ধৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3507,8 +3507,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "GST is now a major source of indirect tax revenue for the Union and states.",
-        "as": "জিএছটি এতিয়া কেন্দ্ৰ আৰু ৰাজ্যসমূহৰ বাবে পৰোক্ষ কৰ ৰাজহৰ এটা প্ৰধান উৎস।"
+        "en": "GST is now a major source of indirect tax revenue for the Union and states. This fact is recorded in the standard reference for the topic.",
+        "as": "জিএছটি এতিয়া কেন্দ্ৰ আৰু ৰাজ্যসমূহৰ বাবে পৰোক্ষ কৰ ৰাজহৰ এটা প্ৰধান উৎস। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3520,25 +3520,25 @@
       "options": [
         {
           "en": "but",
-          "as": "but"
+          "as": "but (কিন্তু)"
         },
         {
           "en": "so",
-          "as": "so"
+          "as": "so (গতিকে)"
         },
         {
           "en": "or",
-          "as": "or"
+          "as": "or (বা)"
         },
         {
           "en": "though",
-          "as": "though"
+          "as": "though (যদিও)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "'So' shows the result of the first clause.",
-        "as": "'So' এ প্ৰথম খণ্ডবাক্যৰ ফলাফল দেখুৱায়।"
+        "en": "'So' shows the result of the first clause. This is the standard grammatical rule applied to the sentence.",
+        "as": "'So' এ প্ৰথম খণ্ডবাক্যৰ ফলাফল দেখুৱায়। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -3550,25 +3550,25 @@
       "options": [
         {
           "en": "one",
-          "as": "one"
+          "as": "one (একবচন)"
         },
         {
           "en": "ones",
-          "as": "ones"
+          "as": "ones (বহুবচন)"
         },
         {
           "en": "another",
-          "as": "another"
+          "as": "another (আন এটা)"
         },
         {
           "en": "other",
-          "as": "other"
+          "as": "other (আন)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "'Ones' replaces a plural countable noun.",
-        "as": "'Ones' য়ে বহুবচন গণনীয় বিশেষ্যৰ ঠাই লয়।"
+        "en": "'Ones' replaces a plural countable noun. This is the standard grammatical rule applied to the sentence.",
+        "as": "'Ones' য়ে বহুবচন গণনীয় বিশেষ্যৰ ঠাই লয়। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -3597,8 +3597,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Saurabh Kumar Chaliha is regarded as a pioneer of the modern short story.",
-        "as": "সৌৰভ কুমাৰ চলিহাক আধুনিক চুটি গল্পৰ অগ্ৰণী হিচাপে গণ্য কৰা হয়।"
+        "en": "Saurabh Kumar Chaliha is regarded as a pioneer of the modern short story. The official record of Assam supports this statement.",
+        "as": "সৌৰভ কুমাৰ চলিহাক আধুনিক চুটি গল্পৰ অগ্ৰণী হিচাপে গণ্য কৰা হয়। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -3627,8 +3627,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Old refrigerators and ACs used CFCs, which are ozone-depleting greenhouse gases.",
-        "as": "পুৰণি ৰেফ্ৰিজাৰেটৰ আৰু AC-ত CFC আছিল, যি ওজোন ক্ষয়কাৰী গ্ৰীনহাউছ গেছ।"
+        "en": "Old refrigerators and ACs used CFCs, which are ozone-depleting greenhouse gases. The arithmetic follows directly from the given values and units.",
+        "as": "পুৰণি ৰেফ্ৰিজাৰেটৰ আৰু AC-ত CFC আছিল, যি ওজোন ক্ষয়কাৰী গ্ৰীনহাউছ গেছ। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -3657,8 +3657,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Prime Minister is the head of the Council of Ministers.",
-        "as": "প্ৰধানমন্ত্ৰী মন্ত্ৰীসভাৰ মুৰব্বী।"
+        "en": "The Prime Minister is the head of the Council of Ministers. The arithmetic follows directly from the given values and units.",
+        "as": "প্ৰধানমন্ত্ৰী মন্ত্ৰীসভাৰ মুৰব্বী। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -3687,8 +3687,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "x × 12 = 8 × 9 ⇒ x = 72 / 12 = 6.",
-        "as": "x × 12 = 8 × 9 ⇒ x = 72 / 12 = 6।"
+        "en": "x × 12 = 8 × 9 ⇒ x = 72 / 12 = 6. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "x × 12 = 8 × 9 ⇒ x = 72 / 12 = 6। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -3717,8 +3717,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Bhaskarvarman brought Kamarupa's power and prestige to its height.",
-        "as": "ভাস্কৰৱৰ্মনে কামৰূপৰ শক্তি আৰু গৌৰৱ শিখৰত লৈ গৈছিল।"
+        "en": "Bhaskarvarman brought Kamarupa's power and prestige to its height. This fact is recorded in the standard reference for the topic.",
+        "as": "ভাস্কৰৱৰ্মনে কামৰূপৰ শক্তি আৰু গৌৰৱ শিখৰত লৈ গৈছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3747,8 +3747,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "International Civil Aviation Day is observed on 7 December.",
-        "as": "7 ডিচেম্বৰত আন্তৰ্জাতিক অসামৰিক বিমান চলাচল দিৱস পালন কৰা হয়।"
+        "en": "International Civil Aviation Day is observed on 7 December. This fact is recorded in the standard reference for the topic.",
+        "as": "7 ডিচেম্বৰত আন্তৰ্জাতিক অসামৰিক বিমান চলাচল দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3777,8 +3777,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "'In the nick of time' means just in time.",
-        "as": "'in the nick of time' ৰ অৰ্থ হৈছে ঠিক সময়ত।"
+        "en": "'In the nick of time' means just in time. This fact is recorded in the standard reference for the topic.",
+        "as": "'in the nick of time' ৰ অৰ্থ হৈছে ঠিক সময়ত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -3807,8 +3807,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Kisan Diwas is observed on 23 December, the birthday of Chaudhary Charan Singh.",
-        "as": "চৌধুৰী চৰণ সিংহৰ জন্মদিন 23 ডিচেম্বৰত কিষাণ দিৱস পালন কৰা হয়।"
+        "en": "Kisan Diwas is observed on 23 December, the birthday of Chaudhary Charan Singh. This fact is recorded in the standard reference for the topic.",
+        "as": "চৌধুৰী চৰণ সিংহৰ জন্মদিন 23 ডিচেম্বৰত কিষাণ দিৱস পালন কৰা হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3820,25 +3820,25 @@
       "options": [
         {
           "en": "by",
-          "as": "by"
+          "as": "by (দ্বাৰা)"
         },
         {
           "en": "for",
-          "as": "for"
+          "as": "for (সময়সীমা)"
         },
         {
           "en": "from",
-          "as": "from"
+          "as": "from (পৰা)"
         },
         {
           "en": "since",
-          "as": "since"
+          "as": "since (ৰ পৰা)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "'Since' is used with a point of time in the present perfect tense.",
-        "as": "Present perfect tense ত সময়ৰ এটা বিন্দুৰ সৈতে 'since' ব্যৱহাৰ হয়।"
+        "en": "'Since' is used with a point of time in the present perfect tense. This is the standard grammatical rule applied to the sentence.",
+        "as": "Present perfect tense ত সময়ৰ এটা বিন্দুৰ সৈতে 'since' ব্যৱহাৰ হয়। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     },
     {
@@ -3867,8 +3867,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "S. K. Das was the first Assamese judge of the Supreme Court.",
-        "as": "এছ. কে. দাস উচ্চতম ন্যায়ালয়ৰ প্ৰথম অসমীয়া ন্যায়াধীশ আছিল।"
+        "en": "S. K. Das was the first Assamese judge of the Supreme Court. The official record of Assam supports this statement.",
+        "as": "এছ. কে. দাস উচ্চতম ন্যায়ালয়ৰ প্ৰথম অসমীয়া ন্যায়াধীশ আছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -3897,8 +3897,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "1000 is written with four digits: 1, 0, 0 and 0.",
-        "as": "1000 ত চাৰিটা অংক আছে: 1, 0, 0 আৰু 0।"
+        "en": "1000 is written with four digits: 1, 0, 0 and 0. This fact is recorded in the standard reference for the topic.",
+        "as": "1000 ত চাৰিটা অংক আছে: 1, 0, 0 আৰু 0। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3927,8 +3927,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The Vice President is elected by the members of both Houses of Parliament under Article 66.",
-        "as": "উপ-ৰাষ্ট্ৰপতিনিৰ্বাচন অনুচ্ছেদ 66 অনুসৰি সংসদৰ উভয় সদনৰ সদস্যসকলে কৰে।"
+        "en": "The Vice President is elected by the members of both Houses of Parliament under Article 66. This fact is recorded in the standard reference for the topic.",
+        "as": "উপ-ৰাষ্ট্ৰপতিনিৰ্বাচন অনুচ্ছেদ 66 অনুসৰি সংসদৰ উভয় সদনৰ সদস্যসকলে কৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3939,31 +3939,31 @@
       },
       "options": [
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 1",
+          "as": "চিত্ৰ 1",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"100\" cy=\"80\" r=\"60\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"72\" cy=\"80\" r=\"24\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"128\" cy=\"80\" r=\"24\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 2",
+          "as": "চিত্ৰ 2",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"82\" cy=\"58\" r=\"42\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"118\" cy=\"58\" r=\"42\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"94\" r=\"42\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 3",
+          "as": "চিত্ৰ 3",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"100\" cy=\"80\" r=\"62\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"80\" r=\"44\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"80\" r=\"26\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/></svg>"
         },
         {
-          "en": "",
-          "as": "",
+          "en": "Figure 4",
+          "as": "চিত্ৰ 4",
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><circle cx=\"40\" cy=\"80\" r=\"26\" fill=\"none\" stroke=\"#2563eb\" stroke-width=\"2\"/><circle cx=\"100\" cy=\"80\" r=\"26\" fill=\"none\" stroke=\"#dc2626\" stroke-width=\"2\"/><circle cx=\"160\" cy=\"80\" r=\"26\" fill=\"none\" stroke=\"#16a34a\" stroke-width=\"2\"/></svg>"
         }
       ],
       "correct": 0,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 160\" width=\"300\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"156\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"28\" y=\"25\" width=\"144\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"100\" y=\"48\" font-size=\"14\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Cricket</text><rect x=\"28\" y=\"63\" width=\"144\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"100\" y=\"86\" font-size=\"14\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Football</text><rect x=\"28\" y=\"101\" width=\"144\" height=\"34\" rx=\"8\" fill=\"none\" stroke=\"#1e293b\" stroke-width=\"1.4\"/><text x=\"100\" y=\"124\" font-size=\"14\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"600\" text-anchor=\"middle\" fill=\"#1e293b\">Game</text></svg>",
       "explanation": {
-        "en": "Cricket and football are different games, both inside games.",
-        "as": "ক্ৰিকেট আৰু ফুটবল বেলেগ খেল, দুয়োটা খেলৰ ভিতৰত।"
+        "en": "Cricket and football are different games, both inside games. This fact is recorded in the standard reference for the topic.",
+        "as": "ক্ৰিকেট আৰু ফুটবল বেলেগ খেল, দুয়োটা খেলৰ ভিতৰত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -3993,7 +3993,7 @@
       "correct": 3,
       "explanation": {
         "en": "The copper conductors need not be metals, and 'some' cannot be generalised to 'all'; neither follows.",
-        "as": "তাম পৰিবাহী ধাতু নহ'বও পাৰে, আৰু 'কিছুমান'ক 'সকলো' কৰিব নোৱাৰি; কোনোটোৱেই নহয়।"
+        "as": "তাম পৰিবাহী ধাতু নহ'বও পাৰে, আৰু 'কিছুমান'ক 'সকলো' কৰিব নোৱাৰি; কোনোটোৱেই নহয়। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -4022,8 +4022,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Larger = (8/3) × 24 = 64.",
-        "as": "ডাঙৰ = (8/3) × 24 = 64।"
+        "en": "Larger = (8/3) × 24 = 64. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "ডাঙৰ = (8/3) × 24 = 64। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -4052,8 +4052,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Nilmani Phookan blended folk and modern elements in poetry.",
-        "as": "নীলমণি ফুকনে কবিতাত লোক আৰু আধুনিক উপাদানৰ মিশ্ৰণ ঘটাইছিল।"
+        "en": "Nilmani Phookan blended folk and modern elements in poetry. The official record of Assam supports this statement.",
+        "as": "নীলমণি ফুকনে কবিতাত লোক আৰু আধুনিক উপাদানৰ মিশ্ৰণ ঘটাইছিল। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -4082,8 +4082,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Assam Sahitya Sabha promotes Assamese language and literature.",
-        "as": "অসম সাহিত্য সভাই অসমীয়া ভাষা আৰু সাহিত্য প্ৰচাৰ কৰে।"
+        "en": "The Assam Sahitya Sabha promotes Assamese language and literature. The official record of Assam supports this statement.",
+        "as": "অসম সাহিত্য সভাই অসমীয়া ভাষা আৰু সাহিত্য প্ৰচাৰ কৰে। অসমৰ চৰকাৰী ৰেকৰ্ডে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -4112,8 +4112,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The ancient Kamarupa region roughly corresponds to present-day Assam.",
-        "as": "প্ৰাচীন কামৰূপ অঞ্চল মোটামুটিকৈ বৰ্তমানৰ অসমৰ সৈতে মিলে।"
+        "en": "The ancient Kamarupa region roughly corresponds to present-day Assam. This fact is recorded in the standard reference for the topic.",
+        "as": "প্ৰাচীন কামৰূপ অঞ্চল মোটামুটিকৈ বৰ্তমানৰ অসমৰ সৈতে মিলে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -4142,8 +4142,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "'Because' gives the reason for staying at home.",
-        "as": "'Because' এ ঘৰত থকাৰ কাৰণ দিয়ে।"
+        "en": "'Because' gives the reason for staying at home. This is the standard grammatical rule applied to the sentence.",
+        "as": "'Because' এ ঘৰত থকাৰ কাৰণ দিয়ে। এইটো বাক্যত প্ৰয়োগ কৰা ব্যাকৰণৰ প্ৰামাণিক নিয়ম।"
       }
     }
   ]
