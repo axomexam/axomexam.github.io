@@ -1,0 +1,43 @@
+{
+  "batch": 646,
+  "file": "data/exam-mock-sets/adre-grade-4/set-9.json",
+  "date": "2026-12-20",
+  "mode": "135-question deep check: arithmetic recomputed, grammar rules applied, figure geometry measured, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 135,
+    "wrong_key": 3,
+    "unsourced_claim": 3,
+    "wrong_figure": 1,
+    "structural": 34,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 37,
+    "factual_wrong": 3,
+    "structural_fixes": 34,
+    "total_corrections": 37,
+    "explanation_rewrites": 130,
+    "already_correct": 98,
+    "removed": 0,
+    "rebalanced": 4,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 135/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A31 B36 C33 D35",
+      "after": "A34 B34 C34 D33"
+    },
+    "removal": "135->135, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "2 OK, 0 ANSWER, 133 NOENTRY",
+    "verified_rows": 135,
+    "verified_quotes": "2 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q26 wrong key: Ashok Mehta Committee, not L.M. Singhvi.",
+    "Q37 wrong key: Burdwan, not Calcutta.",
+    "Q62 wrong figure key: Figure 1 radius 34, not Figure 2.",
+    "Structural: Q5, Q58, Q83, Q90, Q110, Q116 and figure/LANG labels.",
+    "4 options rebalanced; 130 explanations rewritten."
+  ]
+}
