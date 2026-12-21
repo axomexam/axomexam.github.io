@@ -695,11 +695,11 @@
   "corrected": [
     {
       "q": 84,
-      "was": "duplicate of Q80: “Bakelite is an example of a” keyed thermosetting plastic",
-      "now": "Which of the following is a synthetic fibre? keyed Nylon",
+      "was": "Q84 keyed elastomer after a bad rebalance; options were the polymer classes, not plastic names",
+      "now": "Which type of polymer softens on heating and can be remoulded repeatedly? keyed thermoplastic",
       "source": "local reasoning: polymer classification",
       "quote": "",
-      "why": "The file already asked the Bakelite/thermosetting fact at Q80; Q84 now tests a different classification using the same options."
+      "why": "The previous synthetic-fibre rewrite had no matching option; the question now uses the existing option set and the correct key."
     },
     {
       "q": 98,
@@ -720,6 +720,11 @@
       "scope": "Q30, Q35, Q55",
       "what": "crosscheck F now skips all-image option sets",
       "why": "Their option text is empty by schema, so the duplicate-text test was a false positive."
+    },
+    {
+      "scope": "Q21, Q39",
+      "what": "restored the original option sets",
+      "why": "A cross-question rebalance had moved one option from each question into the other."
     }
   ],
   "unverified": []

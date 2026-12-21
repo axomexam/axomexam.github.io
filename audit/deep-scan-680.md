@@ -1,6 +1,13 @@
 # Batch 680 deep scan — exam-mock-sets/dhs-dme-technical/set-3.json
 
-100 questions, checked twice. **No wrong key.** Three structural wording fixes: Q29, Q58 and Q67. 100 explanations improved, 18 option moves, no question or option removed.
+100 questions, checked twice. **Two wrong keys found in a recheck: Q74 and Q79.** Four structural wording fixes: Q29, Q58, Q67 and Q33. 100 explanations improved, 18 option moves, no question or option removed.
+
+## Wrong keys
+
+| Q | Was | Now |
+|---:|---|---|
+| 74 | a cross-question rebalance left “Friday” in the lens options and keyed “real, erect and magnified” | original four lens options restored; keyed **real, inverted and diminished** |
+| 79 | the same rebalance left the lens option in the weekday list and keyed “Saturday” | original weekday options restored; keyed **Friday** |
 
 ## Structural fixes
 
@@ -9,6 +16,7 @@
 | 29 | stem printed the keyed term “functional isomers” | Compounds with the same molecular formula but different functional groups are called |
 | 58 | the closing sentence was printed in the stem paragraph | the paragraph stops before the closing sentence, which is the keyed option |
 | 67 | “father of modern biology / taxonomy” mixed two epithets | Who is regarded as the father of biology? keyed Aristotle |
+| 33 | “isotope used in treatment of cancer” had two defensible options | asks for an external gamma-ray source; keyed cobalt-60 |
 
 ## Keys recomputed and held
 

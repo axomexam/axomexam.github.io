@@ -1,12 +1,13 @@
 # Batch 679 deep scan — exam-mock-sets/dhs-dme-technical/set-2.json
 
-100 questions, checked twice. **No wrong key.** Two structural fixes: Q84 (duplicate of Q80) and Q98 (negative stem). 100 explanations improved, 21 option moves, no question or option removed.
+100 questions, checked twice. **Three wrong keys after the recheck.** Q21 and Q39 had their options crossed by a rebalance, and Q84 keyed elastomer. Two structural fixes: Q84 (duplicate of Q80) and Q98 (negative stem). 100 explanations improved, 21 option moves, no question or option removed.
 
 ## Structural fixes
 
 | Q | Was | Now |
 |---:|---|---|
-| 84 | duplicate of Q80: "Bakelite is an example of a" keyed thermosetting plastic | Which of the following is a synthetic fibre? keyed Nylon |
+| 84 | duplicate of Q80, then a synthetic-fibre rewrite with no matching option, keyed elastomer | Which type of polymer softens on heating and can be remoulded repeatedly? keyed thermoplastic |
+| 21/39 | a cross-question rebalance put Q21's and Q39's options into each other | original option sets restored; keys “shares one electron” and “3 kilogram metre per second” |
 | 98 | "Which of the following is not a type of database model?" was a negative stem | Which of the following is a spreadsheet tool rather than a database model? |
 
 ## Keys recomputed and held

@@ -149,3 +149,7 @@ Every key was solved independently and held: 340 m/s, 3 kg m/s, 3.6 × 10^6 J, N
 - Gate **PASS 100/0**; crosscheck **A0 C0 E0 F0**; removal **100 -> 100**.
 - Coverage **PASS, missing=[] extra=[]**; deep check **0 OK, 0 ANSWER, 100 NOENTRY**; quote check **0 MISS/ERR**.
 - Positions **A25 B25 C25 D25**, PASS; blind **21/21**.
+
+## Recheck — three wrong keys restored
+
+A later check found that the answer-position rebalance had crossed one option between Q21 and Q39: Q21 keyed “gains seven electrons” and Q39 keyed “20.15 kilogram metre per second”. Both original option sets were restored and the keys returned to “shares one electron to complete its octet” and “3 kilogram metre per second”. Q84 had also been reworded to a synthetic-fibre question that had no matching option and keyed elastomer; it now asks which polymer softens on heating and keys thermoplastic. Final tally 3 wrong keys, 2 structural fixes, 5 corrections.
