@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/adre-grade-4/set-7.json",
   "questions": 135,
   "verified_on": "2026-12-20",
-  "method": "All 135 keys checked one by one: arithmetic recomputed, grammar rules applied, figure geometry measured, and Assam/India facts checked against Wikipedia. No wrong key found; 31 structural/parity fixes; 9 options rebalanced.",
+  "method": "All 135 keys checked one by one. A second pass found four unsupported Assam-history claims; three stems were narrowed to the documented fact and Q105 was rebuilt around the Padshah Buranji editor. 31 structural fixes; 9 options rebalanced.",
   "confirmed": [
     {
       "q": 0,
@@ -412,13 +412,6 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 58,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Pratap Singha",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 59,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -444,13 +437,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Jia Bharali",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 63,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Naranarayan",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -542,13 +528,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Fishing",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 77,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Chakradhwaj Singha",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -738,13 +717,6 @@
       "source": "local reasoning or standard reference",
       "quote": "",
       "answer": "Gadadhar Singha",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
-      "q": 105,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Pratap Singha",
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
@@ -951,7 +923,40 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     }
   ],
-  "corrected": [],
+  "corrected": [
+    {
+      "q": 58,
+      "was": "first Ahom king to establish contact with the Mughals through diplomacy",
+      "now": "reign saw the beginning of the Ahom-Mughal conflicts",
+      "source": "https://en.wikipedia.org/wiki/Pratap_Singha",
+      "quote": "beginning of the Ahom-Mughal conflicts",
+      "why": "The diplomacy claim is not in the source; the conflict beginning is."
+    },
+    {
+      "q": 63,
+      "was": "Naranarayan keyed for roads, tanks and public works",
+      "now": "Naranarayan as the king and brother of Chilarai",
+      "source": "https://en.wikipedia.org/wiki/Chilarai",
+      "quote": "King Naranarayan and Chilarai",
+      "why": "The public-works claim is not on the article; the royal brother relationship is."
+    },
+    {
+      "q": 77,
+      "was": "Saraighat war effort under the overall direction of Chakradhwaj Singha",
+      "now": "Chakradhwaj Singha ordered the military overhaul before Saraighat",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Saraighat",
+      "quote": "complete overhaul",
+      "why": "The article documents the overhaul after his succession, not overall command in the battle."
+    },
+    {
+      "q": 105,
+      "was": "Pratap Singha keyed as linked with the Padshah Buranji",
+      "now": "S. K. Bhuyan edited the 1935 Padshah Buranji",
+      "source": "https://en.wikipedia.org/wiki/Buranji",
+      "quote": "S K Bhuyan",
+      "why": "The Buranji table names the editor; no source ties the chronicle to Pratap Singha."
+    }
+  ],
   "bulk_corrections": [
     {
       "scope": "Q9, Q22, Q48, Q56, Q65, Q68, Q101, Q103, Q121",

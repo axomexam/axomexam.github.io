@@ -249,3 +249,11 @@ Every key was solved independently before the explanations were touched. The ris
 - Gate **PASS 135/0**; crosscheck **A0 C0 E0 F0**; removal **135 -> 135**.
 - Deep check **10 OK, 0 ANSWER, 125 NOENTRY**; quote check **10 OK, 0 MISS/ERR**.
 - Positions **A34 B34 C34 D33**, PASS; blind **21/21**.
+
+## Second pass — four unsupported Assam-history claims
+
+The first pass checked arithmetic, grammar and the obvious award facts; the second pass went source by source through every Assam-history stem. Four claims were not supported. **Q105** keyed Pratap Singha as the king linked with the *Padshah Buranji*, but the Buranji article only names the chronicle and its 1935 editor, **S. K. Bhuyan**; the question was rebuilt around the editor and the key moved. **Q58** said Pratap Singha was the first to make diplomatic contact with the Mughals; the article documents the **beginning of the Ahom-Mughal conflicts**, so the stem now asks that. **Q63** credited Naranarayan with roads and tanks, which the article does not say; it now asks the documented relationship, that Naranarayan was the king and Chilarai's brother. **Q77** said the Saraighat war effort was under Chakradhwaj Singha's overall direction; the article documents his order for a **complete overhaul** before the battle, so the stem now asks that. Final tally: 4 factual defects, 1 wrong key, 31 structural fixes, 35 corrections.
+
+- Gate **PASS 135/0**; crosscheck **A0 C0 E0 F0**; removal **135 -> 135**.
+- Deep check **14 OK, 0 ANSWER, 121 NOENTRY**; quote check **14 OK, 0 MISS/ERR**.
+- Positions **A34 B34 C34 D33**, PASS; blind **21/21**.
