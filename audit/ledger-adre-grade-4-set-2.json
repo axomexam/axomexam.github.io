@@ -1,0 +1,43 @@
+{
+  "batch": 639,
+  "file": "data/exam-mock-sets/adre-grade-4/set-2.json",
+  "date": "2026-12-20",
+  "mode": "135-question deep check: arithmetic recomputed, grammar rules applied, figure geometry inspected, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 135,
+    "wrong_key": 2,
+    "unsourced_claim": 3,
+    "wrong_figure": 1,
+    "structural": 28,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 34,
+    "factual_wrong": 3,
+    "structural_fixes": 28,
+    "total_corrections": 34,
+    "explanation_rewrites": 134,
+    "already_correct": 101,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 135/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A34 B32 C29 D40",
+      "after": "A35 B32 C30 D38"
+    },
+    "removal": "135->135, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "5 OK, 1 QUOTE, 0 ANSWER, 130 NOENTRY",
+    "verified_rows": 135,
+    "verified_quotes": "5 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Wrong keys: Q39 Ava->Rangoon; Q104 Mumbai Indians->Rajasthan Royals (first IPL).",
+    "Unsourced labels replaced: Q61 Black Gold->Digboi; Q73 influence->1603 Ahom alliance; Q133 Sugar Bowl->sugarcane share.",
+    "Q12 figure explanation corrected.",
+    "Structural/parity: Q3, Q20, Q68, Q71, Q116 and figure/LANG option labels.",
+    "134 explanations rewritten or expanded."
+  ]
+}
