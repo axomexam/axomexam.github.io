@@ -22,3 +22,17 @@
 - Gate **PASS 50/0**; crosscheck **A0 C0 E0 F0**; removal **50 -> 50**.
 - Coverage **PASS, missing=[] extra=[]**; deep check **2 OK, 0 ANSWER, 48 NOENTRY**; quote check **2 OK, 0 MISS/ERR**.
 - Positions **A13 B13 C12 D12**, longest run 3; blind **21/21**.
+
+## Rescan: Assamese gloss collisions
+
+Five option sets had two options with the same Assamese gloss. They were split so every option reads differently.
+
+| Q | Collision | Split |
+|---:|---|---|
+| 8 | would and will both "হ’ব" | would "হ’লহেঁতেন", will "হ’ব" |
+| 10 | a and an both "এটা" | a "এটা (ব্যঞ্জনধ্বনিৰ আগত)", an "এটা (স্বৰধ্বনিৰ আগত)" |
+| 14 | melt and melts both "গলে" | melt "গলিব", melts "গলে" |
+| 27 | cactuses and cactus both "কেকটাছ" | cactuses "কেকটাছবোৰ", cactus "কেকটাছ" |
+| 38 | are and is both "আছে" | are "আছে (বহুবচন)", is "আছে (একবচন)" |
+
+Gate still **PASS 50/0**, crosscheck **A0 C0 E0 F0**, positions **A13 B13 C12 D12**, no duplicate glosses remain.

@@ -112,3 +112,7 @@ The keys held on this paper. Every arithmetic item was recomputed (marked price 
 - Gate **PASS 50/0**; crosscheck **A0 C0 E0 F0**; removal **50 -> 50**.
 - Coverage **PASS, missing=[] extra=[]**; deep check **2 OK, 0 ANSWER, 48 NOENTRY**; quote check **2 OK, 0 MISS/ERR**.
 - Positions **A13 B13 C12 D12**, PASS; blind **21/21**.
+
+## Rescan — five Assamese gloss collisions
+
+A second pass over the Assamese options found five sets where two options carried the same gloss: Q8 (would/will both "হ’ব"), Q10 (a/an both "এটা"), Q14 (melt/melts both "গলে"), Q27 (cactuses/cactus both "কেকটাছ") and Q38 (are/is both "আছে"). Each pair was split with a disambiguating gloss, and a programmatic check now reports no duplicate Assamese options in the file. The keys did not change; gate **PASS 50/0**, crosscheck **A0 C0 E0 F0**, positions **A13 B13 C12 D12**.
