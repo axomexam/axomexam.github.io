@@ -28,12 +28,12 @@ Current position, from `python3 audit/coverage.py`:
 
 | | Files | Questions |
 |---|---:|---:|
-| Audited (distinct) | 586 | 27,254 |
-| Pending | 786 | 92,611 |
+| Audited (distinct) | 647 | 31,475 |
+| Pending | 725 | 88,390 |
 | **Total** | **1,372** | **1,19,865** |
 
-Pending by folder: `exams` 637 files / 78,638 q, `exam-mock-sets` 105 / 11,174,
-`current-affairs` 42 / 2,549, `trending-topics` 2 / 250.
+Pending by folder: `exams` 629 files / 78,601 q, `exam-mock-sets` 94 / 9,539,
+`trending-topics` 2 / 250.
 
 **How the work is done:** one file is one batch, and every question in that file is
 checked one by one — stem, key, all distractors, English and Assamese explanation,
