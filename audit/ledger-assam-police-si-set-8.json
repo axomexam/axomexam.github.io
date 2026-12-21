@@ -1,0 +1,42 @@
+{
+  "batch": 655,
+  "file": "data/exam-mock-sets/assam-police-si/set-8.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check: arithmetic recomputed, Assam/India facts checked against Wikipedia, figure geometry measured",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 8,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 7,
+    "duplicate_fact": 0,
+    "over_claim": 2,
+    "defects_total": 15,
+    "factual_wrong": 8,
+    "structural_fixes": 7,
+    "total_corrections": 15,
+    "explanation_rewrites": 96,
+    "already_correct": 85,
+    "removed": 0,
+    "rebalanced": 13,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A29 B31 C17 D23",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "5 OK, 0 ANSWER, 95 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "5 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Eight figure placeholders replaced with 44, 8, E, 8, B, Red, Red and 54.",
+    "Q13 negative stem, Q24/Q46 answer leakage, Q26 ambiguity and Q37/Q96 unsourced claims rebuilt.",
+    "Q57 replaced by the documented 1882 Dibru-Sadiya Railway centred on Tinsukia.",
+    "13 options rebalanced; 96 explanations rewritten."
+  ]
+}
