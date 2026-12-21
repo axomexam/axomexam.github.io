@@ -1,0 +1,40 @@
+{
+  "batch": 682,
+  "file": "data/exam-mock-sets/dhs-dme-technical/set-5.json",
+  "date": "2026-12-21",
+  "mode": "100-question strict deep check: every key solved independently, arithmetic and science recomputed, Assam and current affairs checked, Assamese glosses audited, positions rebalanced within questions only",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 4,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 4,
+    "factual_wrong": 0,
+    "structural_fixes": 4,
+    "total_corrections": 4,
+    "explanation_rewrites": 34,
+    "already_correct": 100,
+    "removed": 0,
+    "rebalanced": 13,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A38 B15 C24 D23",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 100 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "0 OK, 0 MISS/ERR (no external quote rows)",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "No wrong key: Q4 and Q34 stem leaks, Q24 three-option item and Q12 year-like explanation token fixed.",
+    "34 explanations expanded; 13 option moves inside the same question; no question or option removed."
+  ]
+}
