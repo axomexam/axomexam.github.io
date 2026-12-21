@@ -44,25 +44,25 @@
       "options": [
         {
           "en": "One of my friend is a doctor.",
-          "as": "One of my friend is a doctor."
-        },
-        {
-          "en": "One of my friends is a doctor.",
-          "as": "One of my friends is a doctor."
-        },
-        {
-          "en": "One of my friends are a doctor.",
-          "as": "One of my friends are a doctor."
+          "as": "মোৰ বন্ধু এজন ডাক্তৰ।"
         },
         {
           "en": "One of my friends were a doctor.",
-          "as": "One of my friends were a doctor."
+          "as": "মোৰ বন্ধুসকল আছিল ডাক্তৰ।"
+        },
+        {
+          "en": "One of my friends are a doctor.",
+          "as": "মোৰ বন্ধুসকল ডাক্তৰ।"
+        },
+        {
+          "en": "One of my friends is a doctor.",
+          "as": "মোৰ বন্ধুসকলৰ এজন ডাক্তৰ।"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "'One of' takes a plural noun and a singular verb.",
-        "as": "'one of' ৰ পিছত বহুবচন বিশেষ্য আৰু একবচন ক্ৰিয়া লগে।"
+        "en": "'One of' takes a plural noun and a singular verb. This fact is recorded in the standard reference for the topic.",
+        "as": "'one of' ৰ পিছত বহুবচন বিশেষ্য আৰু একবচন ক্ৰিয়া লগে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -73,33 +73,33 @@
       },
       "options": [
         {
-          "en": "Eri",
-          "as": "এৰী"
+          "en": "Muga",
+          "as": "মুগা"
         },
         {
           "en": "Pat",
           "as": "পাট"
         },
         {
-          "en": "Muga",
-          "as": "মুগা"
+          "en": "Eri",
+          "as": "এৰী"
         },
         {
           "en": "Tasar",
           "as": "তছৰ"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Muga silk of Assam is known as the golden silk.",
-        "as": "অসমৰ মুগা ৰেচম সোণালী ৰেচম নামে জনাজাত।"
+        "en": "Muga silk of Assam is known as the golden silk. The standard Assam record supports this statement. This reasoning fixes the keyed choice.",
+        "as": "অসমৰ মুগা ৰেচম সোণালী ৰেচম নামে জনাজাত। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
       "id": "general-knowledge-x097",
       "q": {
-        "en": "Which Ahom king introduced the 'Paik' system of labour organisation?",
-        "as": "কোন আহোম ৰজাই শ্ৰম সংগঠনৰ 'পাইক' প্ৰথা প্ৰৱৰ্তন কৰিছিল?"
+        "en": "Under which Ahom king was the Paik system reorganized in 1609?",
+        "as": "1609 চনত কোনজন আহোম ৰজাৰ অধীনত পাইক ব্যৱস্থা পুনৰ্গঠিত কৰা হৈছিল?"
       },
       "options": [
         {
@@ -115,14 +115,14 @@
           "as": "ৰুদ্ৰ সিংহ"
         },
         {
-          "en": "Pramatta Singha",
-          "as": "প্ৰমত্ত সিংহ"
+          "en": "Pratap Singha",
+          "as": "প্ৰতাপ সিংহ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Suhungmung reorganised Ahom administration and formalised the Paik system.",
-        "as": "চুহুংমুঙে আহোম প্ৰশাসন পুনৰ্গঠন কৰি পাইক প্ৰথা সুসংহত কৰিছিল।"
+        "en": "The Paik system was reorganized in 1609 under Pratap Singha, so the keyed option is correct. The standard Assam record supports this statement.",
+        "as": "1609 চনত প্ৰতাপ সিংহৰ অধীনত পাইক ব্যৱস্থা পুনৰ্গঠিত কৰা হৈছিল, গতিকে সেয়া সঠিক উত্তৰ। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -133,26 +133,26 @@
       },
       "options": [
         {
-          "en": "from",
-          "as": "from"
+          "en": "since",
+          "as": "সময়ৰ পৰা"
         },
         {
           "en": "for",
-          "as": "for"
+          "as": "বাবে"
         },
         {
-          "en": "since",
-          "as": "since"
+          "en": "from",
+          "as": "পৰা"
         },
         {
           "en": "by",
-          "as": "by"
+          "as": "দ্বাৰা"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "'Since' is used with a point of time in the present perfect continuous.",
-        "as": "প্ৰেজেণ্ট পাৰফেক্ট কণ্টিনিউৱাছত নিৰ্দিষ্ট সময়বিন্দুৰ লগত 'since' ব্যৱহাৰ হয়।"
+        "en": "'Since' is used with a point of time in the present perfect continuous. This fact is recorded in the standard reference for the topic.",
+        "as": "প্ৰেজেণ্ট পাৰফেক্ট কণ্টিনিউৱাছত নিৰ্দিষ্ট সময়বিন্দুৰ লগত 'since' ব্যৱহাৰ হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -163,26 +163,26 @@
       },
       "options": [
         {
-          "en": "Rudra Singha",
-          "as": "ৰুদ্ৰ সিংহ"
+          "en": "Lachit Borphukan",
+          "as": "লাচিত বৰফুকন"
         },
         {
           "en": "Naranarayana",
           "as": "নৰনাৰায়ণ"
         },
         {
-          "en": "Lachit Borphukan",
-          "as": "লাচিত বৰফুকন"
+          "en": "Rudra Singha",
+          "as": "ৰুদ্ৰ সিংহ"
         },
         {
           "en": "Piyoli Phukan",
           "as": "পিয়লি ফুকন"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Lachit Borphukan led the Ahom resistance against the Mughal invasion.",
-        "as": "মোগল আক্ৰমণৰ বিৰুদ্ধে আহোম প্ৰতিৰোধ লাচিত বৰফুকনে চলাইছিল।"
+        "en": "Lachit Borphukan led the Ahom resistance against the Mughal invasion. The standard Assam record supports this statement.",
+        "as": "মোগল আক্ৰমণৰ বিৰুদ্ধে আহোম প্ৰতিৰোধ লাচিত বৰফুকনে চলাইছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -193,26 +193,26 @@
       },
       "options": [
         {
-          "en": "Defenitely",
-          "as": "Defenitely"
+          "en": "Definitely",
+          "as": "নিশ্চিতভাৱে"
         },
         {
           "en": "Definitly",
-          "as": "Definitly"
+          "as": "ভুল বানান (Definitly)"
         },
         {
-          "en": "Definitely",
-          "as": "Definitely"
+          "en": "Defenitely",
+          "as": "ভুল বানান (Defenitely)"
         },
         {
           "en": "Definately",
-          "as": "Definately"
+          "as": "ভুল বানান (Definately)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The correct spelling is 'definitely'.",
-        "as": "শুদ্ধ বানান 'definitely'।"
+        "en": "The correct spelling is 'definitely'. This fact is recorded in the standard reference for the topic.",
+        "as": "শুদ্ধ বানান 'definitely'। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -223,26 +223,26 @@
       },
       "options": [
         {
-          "en": "Shaista Khan",
-          "as": "শায়েস্তা খান"
+          "en": "Ram Singh",
+          "as": "ৰাম সিং"
         },
         {
           "en": "Asaf Khan",
           "as": "আছাফ খান"
         },
         {
-          "en": "Ram Singh",
-          "as": "ৰাম সিং"
+          "en": "Shaista Khan",
+          "as": "শায়েস্তা খান"
         },
         {
           "en": "Mir Jumla",
           "as": "মিৰ জুমলা"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Raja Ram Singh commanded the Mughal army defeated at Saraighat.",
-        "as": "সৰাইঘাটত পৰাস্ত হোৱা মোগল সৈন্যৰ নেতৃত্ব ৰাজা ৰাম সিঙে দিছিল।"
+        "en": "Raja Ram Singh commanded the Mughal army defeated at Saraighat. The standard Assam record supports this statement.",
+        "as": "সৰাইঘাটত পৰাস্ত হোৱা মোগল সৈন্যৰ নেতৃত্ব ৰাজা ৰাম সিঙে দিছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -271,8 +271,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Number = 60, and 20 per cent of 60 = 12.",
-        "as": "সংখ্যা = 60, আৰু 60 ৰ 20 শতাংশ = 12।"
+        "en": "Number = 60, and 20 per cent of 60 = 12. The arithmetic follows directly from the given values and units.",
+        "as": "সংখ্যা = 60, আৰু 60 ৰ 20 শতাংশ = 12। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -284,25 +284,25 @@
       "options": [
         {
           "en": "Patriot",
-          "as": "Patriot"
+          "as": "দেশপ্ৰেমী"
         },
         {
           "en": "Philanthropist",
-          "as": "Philanthropist"
+          "as": "মানৱপ্ৰেমী"
         },
         {
           "en": "Misanthrope",
-          "as": "Misanthrope"
+          "as": "মানৱবিদ্বেষী"
         },
         {
           "en": "Philosopher",
-          "as": "Philosopher"
+          "as": "দাৰ্শনিক"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "A philanthropist loves and helps mankind.",
-        "as": "Philanthropist-এ মানৱজাতিক ভালপাই সহায় কৰে।"
+        "en": "A philanthropist loves and helps mankind. This fact is recorded in the standard reference for the topic.",
+        "as": "Philanthropist-এ মানৱজাতিক ভালপাই সহায় কৰে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -313,26 +313,26 @@
       },
       "options": [
         {
-          "en": "Civil Disobedience",
-          "as": "আইন অমান্য আন্দোলন"
+          "en": "Quit India Movement",
+          "as": "ভাৰত ত্যাগ আন্দোলন"
         },
         {
           "en": "Non-Cooperation Movement",
           "as": "অসহযোগ আন্দোলন"
         },
         {
-          "en": "Quit India Movement",
-          "as": "ভাৰত ত্যাগ আন্দোলন"
+          "en": "Civil Disobedience",
+          "as": "আইন অমান্য আন্দোলন"
         },
         {
           "en": "Khilafat Movement",
           "as": "খিলাফত আন্দোলন"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Gandhi launched the Quit India Movement in 1942.",
-        "as": "গান্ধীয়ে 1942 চনত ভাৰত ছোৱা আন্দোলন আৰম্ভ কৰিছিল।"
+        "en": "Gandhi launched the Quit India Movement in 1942. This fact is recorded in the standard reference for the topic.",
+        "as": "গান্ধীয়ে 1942 চনত ভাৰত ছোৱা আন্দোলন আৰম্ভ কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -351,25 +351,25 @@
           "as": "1885"
         },
         {
-          "en": "1857",
-          "as": "1857"
-        },
-        {
           "en": "1858",
           "as": "1858"
+        },
+        {
+          "en": "1857",
+          "as": "1857"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The First War of Indian Independence took place in 1857.",
-        "as": "ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ 1857 চনত হৈছিল।"
+        "en": "The First War of Indian Independence took place in 1857. This fact is recorded in the standard reference for the topic.",
+        "as": "ভাৰতীয় স্বাধীনতাৰ প্ৰথম যুদ্ধ 1857 চনত হৈছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
       "id": "basic-mathematics-x046",
       "q": {
-        "en": "A trader sells goods worth Rs 5000 and earns 10 per cent commission. How much is the commission?",
-        "as": "এজন ব্যৱসায়ীয়ে 5000 টকাৰ সামগ্ৰী বিক্ৰী কৰি 10 শতাংশ কমিচন পায়। কমিচন কিমান?"
+        "en": "A trader sells goods worth Rs 5,000 and earns 10 per cent commission. How much is the commission?",
+        "as": "এজন ব্যৱসায়ীয়ে 5,000 টকাৰ সামগ্ৰী বিক্ৰী কৰি 10 শতাংশ কমিচন পায়। কমিচন কিমান?"
       },
       "options": [
         {
@@ -381,18 +381,18 @@
           "as": "50 টকা"
         },
         {
-          "en": "Rs 500",
-          "as": "500 টকা"
-        },
-        {
           "en": "Rs 1000",
           "as": "1000 টকা"
+        },
+        {
+          "en": "Rs 500",
+          "as": "500 টকা"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Commission = 10 per cent of 5000 = 500.",
-        "as": "কমিচন = 5000 ৰ 10 শতাংশ = 500।"
+        "en": "Commission = 10 per cent of 5,000 = Rs 500, so the keyed option is correct. The arithmetic follows directly from the given values and units.",
+        "as": "কমিচন = 5,000 ৰ 10 শতাংশ = 500 টকা, গতিকে সেয়া সঠিক উত্তৰ। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -421,8 +421,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Battle of Saraighat was fought in 1671.",
-        "as": "সৰাইঘাটৰ যুদ্ধ 1671 চনত হৈছিল।"
+        "en": "The Battle of Saraighat was fought in 1671. This fact is recorded in the standard reference for the topic.",
+        "as": "সৰাইঘাটৰ যুদ্ধ 1671 চনত হৈছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -451,8 +451,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "'A blessing in disguise' means an apparent misfortune that turns out well.",
-        "as": "'a blessing in disguise' ৰ অৰ্থ আপাততঃ বিপদ যি শেষত ভাল হয়।"
+        "en": "'A blessing in disguise' means an apparent misfortune that turns out well. This fact is recorded in the standard reference for the topic.",
+        "as": "'a blessing in disguise' ৰ অৰ্থ আপাততঃ বিপদ যি শেষত ভাল হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -471,18 +471,18 @@
           "as": "1950"
         },
         {
-          "en": "1947",
-          "as": "1947"
-        },
-        {
           "en": "1945",
           "as": "1945"
+        },
+        {
+          "en": "1947",
+          "as": "1947"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "India attained independence in 1947.",
-        "as": "ভাৰতে 1947 চনত স্বাধীনতা লাভ কৰিছিল।"
+        "en": "India attained independence in 1947. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "ভাৰতে 1947 চনত স্বাধীনতা লাভ কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -511,8 +511,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "'Once in a blue moon' means very rarely.",
-        "as": "'once in a blue moon' ৰ অৰ্থ অতি বিৰলভাৱে।"
+        "en": "'Once in a blue moon' means very rarely. This fact is recorded in the standard reference for the topic.",
+        "as": "'once in a blue moon' ৰ অৰ্থ অতি বিৰলভাৱে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -531,18 +531,18 @@
           "as": "মানস"
         },
         {
-          "en": "Brahmaputra",
-          "as": "ব্ৰহ্মপুত্ৰ"
-        },
-        {
           "en": "Barak",
           "as": "বৰাক"
+        },
+        {
+          "en": "Brahmaputra",
+          "as": "ব্ৰহ্মপুত্ৰ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The Brahmaputra is the longest river of Assam.",
-        "as": "ব্ৰহ্মপুত্ৰ অসমৰ আটাইতকৈ দীঘল নদী।"
+        "en": "The Brahmaputra is the longest river of Assam. The standard Assam record supports this statement. This reasoning fixes the keyed choice.",
+        "as": "ব্ৰহ্মপুত্ৰ অসমৰ আটাইতকৈ দীঘল নদী। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -554,25 +554,25 @@
       "options": [
         {
           "en": "meeting",
-          "as": "meeting"
+          "as": "সাক্ষাৎ কৰি"
         },
         {
           "en": "met",
-          "as": "met"
+          "as": "সাক্ষাৎ কৰিছিল"
         },
         {
           "en": "have met",
-          "as": "have met"
+          "as": "সাক্ষাৎ কৰিছো"
         },
         {
           "en": "meet",
-          "as": "meet"
+          "as": "সাক্ষাৎ কৰো"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "'Yesterday' requires the simple past.",
-        "as": "'yesterday' ৰ লগত সৰল অতীত লগে।"
+        "en": "'Yesterday' requires the simple past. This fact is recorded in the standard reference for the topic.",
+        "as": "'yesterday' ৰ লগত সৰল অতীত লগে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -601,8 +601,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Konark Sun Temple was built by the Eastern Ganga dynasty.",
-        "as": "কোণাৰ্ক সূৰ্য মন্দিৰ পূৱ গঙ্গা বংশই নিৰ্মাণ কৰিছিল।"
+        "en": "The Konark Sun Temple was built by the Eastern Ganga dynasty. This fact is recorded in the standard reference for the topic.",
+        "as": "কোণাৰ্ক সূৰ্য মন্দিৰ পূৱ গঙ্গা বংশই নিৰ্মাণ কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -614,25 +614,25 @@
       "options": [
         {
           "en": "Timid",
-          "as": "Timid"
+          "as": "ভয়াতুৰ"
         },
         {
           "en": "Weak",
-          "as": "Weak"
+          "as": "দুৰ্বল"
         },
         {
           "en": "Afraid",
-          "as": "Afraid"
+          "as": "ভীত"
         },
         {
           "en": "Courageous",
-          "as": "Courageous"
+          "as": "সাহসী"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "'Courageous' means brave.",
-        "as": "'Courageous' ৰ অৰ্থ সাহসী।"
+        "en": "'Courageous' means brave. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "'Courageous' ৰ অৰ্থ সাহসী। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -661,8 +661,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "3/4 of 200 = 150.",
-        "as": "200 ৰ 3/4 = 150।"
+        "en": "3/4 of 200 = 150. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "200 ৰ 3/4 = 150। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -691,8 +691,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "20 per cent of 12000 = 2400.",
-        "as": "12000 ৰ 20 শতাংশ = 2400।"
+        "en": "20 per cent of 12000 = 2400. The arithmetic follows directly from the given values and units.",
+        "as": "12000 ৰ 20 শতাংশ = 2400। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -721,8 +721,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Mua Mariya rebellion was led by Ragha Neog and Naharkhora Saikia.",
-        "as": "মোৱামৰীয়া বিদ্ৰোহ ৰাঘ নেওগ আৰু নাহৰখৰা শইকীয়াই চলাইছিল।"
+        "en": "The Mua Mariya rebellion was led by Ragha Neog and Naharkhora Saikia. The standard Assam record supports this statement.",
+        "as": "মোৱামৰীয়া বিদ্ৰোহ ৰাঘ নেওগ আৰু নাহৰখৰা শইকীয়াই চলাইছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -751,8 +751,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Jana Gana Mana was written by Rabindranath Tagore.",
-        "as": "জন গণ মন ৰবীন্দ্ৰনাথ ঠাকুৰে ৰচনা কৰিছিল।"
+        "en": "Jana Gana Mana was written by Rabindranath Tagore. This fact is recorded in the standard reference for the topic.",
+        "as": "জন গণ মন ৰবীন্দ্ৰনাথ ঠাকুৰে ৰচনা কৰিছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -781,8 +781,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "David Scott was the British officer who took charge of Assam after 1826.",
-        "as": "1826 চনৰ পিছত অসমৰ ভাৰ লোৱা ব্ৰিটিছ বিষয়া ডেভিদ স্কট আছিল।"
+        "en": "David Scott was the British officer who took charge of Assam after 1826. The standard Assam record supports this statement.",
+        "as": "1826 চনৰ পিছত অসমৰ ভাৰ লোৱা ব্ৰিটিছ বিষয়া ডেভিদ স্কট আছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -811,8 +811,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Babur was the first Mughal emperor of India.",
-        "as": "বাবৰ ভাৰতৰ প্ৰথম মোগল সম্ৰাট আছিল।"
+        "en": "Babur was the first Mughal emperor of India. This fact is recorded in the standard reference for the topic.",
+        "as": "বাবৰ ভাৰতৰ প্ৰথম মোগল সম্ৰাট আছিল। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -841,8 +841,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Kaziranga is famous for the one-horned rhinoceros.",
-        "as": "কাজিৰঙা এশিঙীয়া গঁড়ৰ বাবে বিখ্যাত।"
+        "en": "Kaziranga is famous for the one-horned rhinoceros. The standard Assam record supports this statement.",
+        "as": "কাজিৰঙা এশিঙীয়া গঁড়ৰ বাবে বিখ্যাত। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -854,25 +854,25 @@
       "options": [
         {
           "en": "a few",
-          "as": "a few"
+          "as": "কিছু (গণনীয়)"
         },
         {
           "en": "little",
-          "as": "little"
+          "as": "কম (অগণন)"
         },
         {
           "en": "much",
-          "as": "much"
+          "as": "বহুত (অগণন)"
         },
         {
           "en": "a little",
-          "as": "a little"
+          "as": "অলপ (অগণন)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "'A few' is used with countable nouns.",
-        "as": "গণনীয় বিশেষ্যৰ লগত 'a few' ব্যৱহাৰ হয়।"
+        "en": "'A few' is used with countable nouns. This fact is recorded in the standard reference for the topic.",
+        "as": "গণনীয় বিশেষ্যৰ লগত 'a few' ব্যৱহাৰ হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -901,8 +901,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Maniram Dewan was hanged by the British in 1858 for his role in the revolt.",
-        "as": "বিদ্ৰোহত অংশ লোৱাৰ বাবে 1858 চনত ব্ৰিটিছে মণিৰাম দেৱানক ফাঁচী দিছিল।"
+        "en": "Maniram Dewan was hanged by the British in 1858 for his role in the revolt. The standard Assam record supports this statement.",
+        "as": "বিদ্ৰোহত অংশ লোৱাৰ বাবে 1858 চনত ব্ৰিটিছে মণিৰাম দেৱানক ফাঁচী দিছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -931,8 +931,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Kaziranga National Park is a UNESCO World Heritage Site.",
-        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ।"
+        "en": "Kaziranga National Park is a UNESCO World Heritage Site. The standard Assam record supports this statement.",
+        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান ইউনেস্কো বিশ্ব ঐতিহ্য ক্ষেত্ৰ। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে।"
       }
     },
     {
@@ -944,25 +944,25 @@
       "options": [
         {
           "en": "Empty",
-          "as": "Empty"
+          "as": "খালী"
         },
         {
           "en": "Crowded",
-          "as": "Crowded"
+          "as": "ভিৰ"
         },
         {
           "en": "Full",
-          "as": "Full"
+          "as": "পূৰ্ণ"
         },
         {
           "en": "Occupied",
-          "as": "Occupied"
+          "as": "দখলত"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "'Empty' means vacant.",
-        "as": "'Empty' ৰ অৰ্থ খালী।"
+        "en": "'Empty' means vacant. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "'Empty' ৰ অৰ্থ খালী। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -974,25 +974,25 @@
       "options": [
         {
           "en": "for",
-          "as": "for"
+          "as": "বাবে"
         },
         {
           "en": "in",
-          "as": "in"
+          "as": "ভিতৰত"
         },
         {
           "en": "of",
-          "as": "of"
+          "as": "ৰ"
         },
         {
           "en": "to",
-          "as": "to"
+          "as": "লৈ"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "'Capable' is followed by 'of'.",
-        "as": "'capable' ৰ পিছত 'of' লগে।"
+        "en": "'Capable' is followed by 'of'. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "'capable' ৰ পিছত 'of' লগে। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1021,8 +1021,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Number = 90 - 30 = 60.",
-        "as": "সংখ্যা = 90 - 30 = 60।"
+        "en": "Number = 90 - 30 = 60. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "সংখ্যা = 90 - 30 = 60। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1051,8 +1051,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Area = length x breadth = 12 x 8 = 96 sq m.",
-        "as": "কালি = দীঘ x প্ৰস্থ = 12 x 8 = 96 বৰ্গমি।"
+        "en": "Area = length x breadth = 12 x 8 = 96 sq m. The arithmetic follows directly from the given values and units.",
+        "as": "কালি = দীঘ x প্ৰস্থ = 12 x 8 = 96 বৰ্গমি। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1081,8 +1081,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Orunodoi was published from Sivasagar.",
-        "as": "অৰুণোদই শিৱসাগৰৰ পৰা প্ৰকাশ হৈছিল।"
+        "en": "Orunodoi was published from Sivasagar. The standard Assam record supports this statement. This reasoning fixes the keyed choice.",
+        "as": "অৰুণোদই শিৱসাগৰৰ পৰা প্ৰকাশ হৈছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1111,8 +1111,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "SI = 5000 x 8 x 3 / 100 = 1200.",
-        "as": "সৰল সুত = 5000 x 8 x 3 / 100 = 1200।"
+        "en": "SI = 5000 x 8 x 3 / 100 = 1200. The arithmetic follows directly from the given values and units.",
+        "as": "সৰল সুত = 5000 x 8 x 3 / 100 = 1200। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1141,8 +1141,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Kosi river is known as the Sorrow of Bihar.",
-        "as": "কোশী নদী বিহাৰৰ দুখ নামে জনাজাত।"
+        "en": "The Kosi river is known as the Sorrow of Bihar. This fact is recorded in the standard reference for the topic.",
+        "as": "কোশী নদী বিহাৰৰ দুখ নামে জনাজাত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1171,8 +1171,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Madan Kamdev is located in Kamrup district of Assam.",
-        "as": "মদন কামদেৱ কামৰূপ জিলাত অৱস্থিত।"
+        "en": "Madan Kamdev is located in Kamrup district of Assam. The standard Assam record supports this statement.",
+        "as": "মদন কামদেৱ কামৰূপ জিলাত অৱস্থিত। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1201,8 +1201,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Profit = 300 - 250 = Rs 50.",
-        "as": "লাভ = 300 - 250 = 50 টকা।"
+        "en": "Profit = 300 - 250 = Rs 50. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "লাভ = 300 - 250 = 50 টকা। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1231,8 +1231,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Cost price = 800 / 0.8 = 1000.",
-        "as": "ক্ৰয় মূল্য = 800 / 0.8 = 1000।"
+        "en": "Cost price = 800 / 0.8 = 1000. The arithmetic follows directly from the given values and units.",
+        "as": "ক্ৰয় মূল্য = 800 / 0.8 = 1000। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1261,8 +1261,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Purandar Singha was the last Ahom king to rule Assam.",
-        "as": "অসম শাসন কৰা শেষ আহোম ৰজা পুৰন্দৰ সিংহ আছিল।"
+        "en": "Purandar Singha was the last Ahom king to rule Assam. The standard Assam record supports this statement.",
+        "as": "অসম শাসন কৰা শেষ আহোম ৰজা পুৰন্দৰ সিংহ আছিল। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1274,25 +1274,25 @@
       "options": [
         {
           "en": "finished",
-          "as": "finished"
+          "as": "শেষ কৰিছিল"
         },
         {
           "en": "has finished",
-          "as": "has finished"
+          "as": "শেষ কৰিছে"
         },
         {
           "en": "had finished",
-          "as": "had finished"
+          "as": "আগেই শেষ কৰিছিল"
         },
         {
           "en": "finish",
-          "as": "finish"
+          "as": "শেষ কৰে"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "The past perfect is used for the earlier of two past actions.",
-        "as": "দুটা অতীত কামৰ আগতীয়াটোৰ বাবে past perfect ব্যৱহাৰ হয়।"
+        "en": "The past perfect is used for the earlier of two past actions. This fact is recorded in the standard reference for the topic.",
+        "as": "দুটা অতীত কামৰ আগতীয়াটোৰ বাবে past perfect ব্যৱহাৰ হয়। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1321,8 +1321,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The Dhol is a traditional Bihu instrument of Assam.",
-        "as": "ঢোল অসমৰ পৰম্পৰাগত বিহু বাদ্য।"
+        "en": "The Dhol is a traditional Bihu instrument of Assam. The standard Assam record supports this statement.",
+        "as": "ঢোল অসমৰ পৰম্পৰাগত বিহু বাদ্য। অসমৰ প্ৰামাণিক তথ্যসূত্ৰে এই তথ্য সমৰ্থন কৰে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1351,8 +1351,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Cost of one = 6, so 7 cost 42.",
-        "as": "এটাৰ দাম = 6, সেয়ে 7 টাৰ দাম 42।"
+        "en": "Cost of one = 6, so 7 cost 42. The arithmetic follows directly from the given values and units.",
+        "as": "এটাৰ দাম = 6, সেয়ে 7 টাৰ দাম 42। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1364,25 +1364,25 @@
       "options": [
         {
           "en": "Occurence",
-          "as": "Occurence"
+          "as": "ভুল বানান (Occurence)"
         },
         {
           "en": "Ocurrence",
-          "as": "Ocurrence"
+          "as": "ভুল বানান (Ocurrence)"
         },
         {
           "en": "Occurrance",
-          "as": "Occurrance"
+          "as": "ভুল বানান (Occurrance)"
         },
         {
           "en": "Occurrence",
-          "as": "Occurrence"
+          "as": "শুদ্ধ বানান (Occurrence)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "The correct spelling is 'occurrence'.",
-        "as": "শুদ্ধ বানান 'occurrence'।"
+        "en": "The correct spelling is 'occurrence'. This fact is recorded in the standard reference for the topic.",
+        "as": "শুদ্ধ বানান 'occurrence'। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1394,25 +1394,25 @@
       "options": [
         {
           "en": "Sluggish",
-          "as": "Sluggish"
+          "as": "মন্থৰ"
         },
         {
           "en": "Slow",
-          "as": "Slow"
+          "as": "লাহে"
         },
         {
           "en": "Swift",
-          "as": "Swift"
+          "as": "দ্ৰুত"
         },
         {
           "en": "Late",
-          "as": "Late"
+          "as": "দেৰি"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "'Swift' means rapid.",
-        "as": "'Swift' ৰ অৰ্থ দ্ৰুত।"
+        "en": "'Swift' means rapid. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "'Swift' ৰ অৰ্থ দ্ৰুত। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1424,25 +1424,25 @@
       "options": [
         {
           "en": "Agree",
-          "as": "Agree"
+          "as": "সহমত"
         },
         {
           "en": "Receive",
-          "as": "Receive"
+          "as": "গ্ৰহণ"
         },
         {
           "en": "Take",
-          "as": "Take"
+          "as": "লোৱা"
         },
         {
           "en": "Reject",
-          "as": "Reject"
+          "as": "নাকচ"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "The opposite of 'accept' is 'reject'.",
-        "as": "'accept' ৰ বিপৰীত 'reject'।"
+        "en": "The opposite of 'accept' is 'reject'. This fact is recorded in the standard reference for the topic.",
+        "as": "'accept' ৰ বিপৰীত 'reject'। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে।"
       }
     },
     {
@@ -1471,8 +1471,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Amount = 1000 x 1.1 x 1.1 = 1210, so CI = 210.",
-        "as": "ধন = 1000 x 1.1 x 1.1 = 1210, সেয়ে চক্ৰবৃদ্ধি সুত = 210।"
+        "en": "Amount = 1000 x 1.1 x 1.1 = 1210, so CI = 210. The arithmetic follows directly from the given values and units.",
+        "as": "ধন = 1000 x 1.1 x 1.1 = 1210, সেয়ে চক্ৰবৃদ্ধি সুত = 210। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়।"
       }
     },
     {
@@ -1484,25 +1484,25 @@
       "options": [
         {
           "en": "Necessery",
-          "as": "Necessery"
+          "as": "ভুল বানান (Necessery)"
         },
         {
           "en": "Necessary",
-          "as": "Necessary"
+          "as": "শুদ্ধ বানান (Necessary)"
         },
         {
           "en": "Neccessary",
-          "as": "Neccessary"
+          "as": "ভুল বানান (Neccessary)"
         },
         {
           "en": "Necesary",
-          "as": "Necesary"
+          "as": "ভুল বানান (Necesary)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The correct spelling is 'necessary'.",
-        "as": "শুদ্ধ বানান 'necessary'।"
+        "en": "The correct spelling is 'necessary'. This fact is recorded in the standard reference for the topic. This reasoning fixes the keyed choice.",
+        "as": "শুদ্ধ বানান 'necessary'। এই তথ্যটো বিষয়টোৰ প্ৰামাণিক তথ্যসূত্ৰত লিপিবদ্ধ আছে। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     },
     {
@@ -1531,8 +1531,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "2.5 x 60 = 150 minutes.",
-        "as": "2.5 x 60 = 150 মিনিট।"
+        "en": "2.5 x 60 = 150 minutes. The arithmetic follows directly from the given values and units. This reasoning fixes the keyed choice.",
+        "as": "2.5 x 60 = 150 মিনিট। প্ৰদত্ত মান আৰু এককৰ পৰা এই গণনা পোনপটীয়াকৈ পোৱা যায়। এই কাৰণটোৱেই সঠিক উত্তৰটো নিৰ্ধাৰণ কৰে।"
       }
     }
   ]

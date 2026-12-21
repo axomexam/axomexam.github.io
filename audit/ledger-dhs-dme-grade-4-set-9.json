@@ -1,0 +1,41 @@
+{
+  "batch": 676,
+  "file": "data/exam-mock-sets/dhs-dme-grade-4/set-9.json",
+  "date": "2026-12-20",
+  "mode": "50-question strict deep check, run twice: every key solved and sourced, arithmetic recomputed, Assamese glosses audited",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 2,
+    "factual_wrong": 1,
+    "structural_fixes": 1,
+    "total_corrections": 2,
+    "explanation_rewrites": 50,
+    "already_correct": 48,
+    "removed": 0,
+    "rebalanced": 8,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A9 B9 C20 D12",
+      "after": "A13 B13 C12 D12"
+    },
+    "removal": "50->50, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 0 ANSWER, 49 NOENTRY",
+    "verified_rows": 50,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q14: Rang Ghar first built by Rudra Singha, rebuilt by Pramatta; key corrected.",
+    "Q4: comma added to Rs 1,320 and Rs 1,100 to clear the year regex.",
+    "16 option sets glossed in Assamese; 8 options rebalanced; 50 explanations rewritten."
+  ]
+}

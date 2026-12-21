@@ -1,0 +1,44 @@
+{
+  "batch": 679,
+  "file": "data/exam-mock-sets/dhs-dme-technical/set-2.json",
+  "date": "2026-12-20",
+  "mode": "100-question strict deep check, run twice: every key solved, arithmetic and science recomputed, image SVGs parsed, Assamese glosses audited",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 3,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 2,
+    "duplicate_fact": 1,
+    "over_claim": 0,
+    "defects_total": 5,
+    "factual_wrong": 3,
+    "structural_fixes": 2,
+    "total_corrections": 5,
+    "explanation_rewrites": 100,
+    "already_correct": 95,
+    "removed": 0,
+    "rebalanced": 21,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A45 B17 C17 D21",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 100 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged",
+    "notes": "Recheck found two option sets corrupted by a cross-question rebalance (Q21/Q39) and the Q84 key pointing at elastomer; all three restored/corrected. Q84 now asks which polymer softens on heating, keyed thermoplastic."
+  },
+  "notes": [
+    "Q84 repeated Q80's Bakelite fact; changed to synthetic fibre with Nylon keyed.",
+    "Q98 negative stem rewritten as a positive question.",
+    "Image questions Q30/Q35/Q55 verified from SVG rotations and dot counts.",
+    "9 option sets glossed; 21 option moves; 100 explanations improved.",
+    "Recheck: Q21/Q39 options restored; Q84 key corrected from elastomer to thermoplastic."
+  ]
+}

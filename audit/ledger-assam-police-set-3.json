@@ -1,0 +1,42 @@
+{
+  "batch": 660,
+  "file": "data/exam-mock-sets/assam-police/set-3.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check: arithmetic recomputed, Assam/India facts checked against Wikipedia, figure geometry measured",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 10,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 2,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 12,
+    "factual_wrong": 10,
+    "structural_fixes": 2,
+    "total_corrections": 12,
+    "explanation_rewrites": 96,
+    "already_correct": 88,
+    "removed": 0,
+    "rebalanced": 17,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A28 B21 C33 D18",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "3 OK, 0 ANSWER, 97 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "3 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q13 wrong: Kopili HEP is in Dima Hasao, not Karbi Anglong.",
+    "Q24 wrong: Tamil Nadu 1076 km has the longer east-coast coastline than Andhra 1053 km.",
+    "Eight figure placeholders replaced (Q3, Q15, Q32, Q70, Q79, Q82, Q83, Q90).",
+    "Q22 answer leakage and Q31 unsupported Holi/men details rebuilt; 17 options rebalanced."
+  ]
+}

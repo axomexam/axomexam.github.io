@@ -1,0 +1,43 @@
+{
+  "batch": 658,
+  "file": "data/exam-mock-sets/assam-police/set-10.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check: arithmetic recomputed, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 1,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 6,
+    "duplicate_fact": 0,
+    "over_claim": 2,
+    "defects_total": 7,
+    "factual_wrong": 1,
+    "structural_fixes": 6,
+    "total_corrections": 7,
+    "explanation_rewrites": 100,
+    "already_correct": 97,
+    "removed": 0,
+    "rebalanced": 11,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A18 B31 C22 D29",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 0 ANSWER, 99 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q78 was a wrong key: Bamuni Konwar is Sudangpha, not Gadadhar Singha (Wikipedia: \"popularly known as Bamuni Konwar\").",
+    "Q37 said Jayadhwaj was captured; the article says he abandoned Garhgaon for Namrup.",
+    "Q44 called Darranga a pass; it is a border point. Q13 had odd Gitanjali wording.",
+    "Q3 unsourced highest-rainfall claim replaced by the documented climate type; Q34/Q74 answer leakage rebuilt.",
+    "13 option sets glossed in Assamese; 11 options rebalanced; 100 explanations rewritten."
+  ]
+}

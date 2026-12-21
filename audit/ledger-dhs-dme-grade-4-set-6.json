@@ -1,0 +1,40 @@
+{
+  "batch": 673,
+  "file": "data/exam-mock-sets/dhs-dme-grade-4/set-6.json",
+  "date": "2026-12-20",
+  "mode": "50-question strict deep check, run twice: every key solved, arithmetic recomputed, Assamese glosses audited",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 50,
+    "already_correct": 49,
+    "removed": 0,
+    "rebalanced": 8,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A7 B16 C13 D14",
+      "after": "A13 B13 C12 D12"
+    },
+    "removal": "50->50, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 50 NOENTRY",
+    "verified_rows": 50,
+    "verified_quotes": "0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q22 printed its answer in the stem.",
+    "15 option sets glossed in Assamese; 8 options rebalanced; 50 explanations rewritten."
+  ]
+}

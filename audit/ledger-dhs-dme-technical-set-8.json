@@ -1,0 +1,40 @@
+{
+  "batch": 683,
+  "file": "data/exam-mock-sets/dhs-dme-technical/set-8.json",
+  "date": "2026-12-21",
+  "mode": "100-question strict deep check: every key solved independently, awards and science checked against sources, Assamese glosses audited, positions rebalanced within questions only",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 3,
+    "duplicate_fact": 1,
+    "over_claim": 0,
+    "defects_total": 4,
+    "factual_wrong": 1,
+    "structural_fixes": 3,
+    "total_corrections": 4,
+    "explanation_rewrites": 100,
+    "already_correct": 100,
+    "removed": 0,
+    "rebalanced": 6,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A28 B24 C26 D22",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 0 ANSWER, 99 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "1 OK, 0 MISS/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q99 wrong key corrected: Sarojini Naidu Award -> Rani Lakshmibai Award, with a Wikipedia quote.",
+    "Q29 duplicate replaced, Q39 negative stem made positive, Q69 printed conclusion removed; all 100 explanations rewritten."
+  ]
+}

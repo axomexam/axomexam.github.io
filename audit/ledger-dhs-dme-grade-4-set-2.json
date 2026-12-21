@@ -1,0 +1,43 @@
+{
+  "batch": 669,
+  "file": "data/exam-mock-sets/dhs-dme-grade-4/set-2.json",
+  "date": "2026-12-20",
+  "mode": "50-question deep check, run twice: arithmetic recomputed, Assam/India facts checked against Wikipedia, grammar tested",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 0,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 4,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 4,
+    "factual_wrong": 0,
+    "structural_fixes": 4,
+    "total_corrections": 4,
+    "explanation_rewrites": 50,
+    "already_correct": 46,
+    "removed": 0,
+    "rebalanced": 6,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A16 B14 C14 D6",
+      "after": "A13 B13 C12 D12"
+    },
+    "removal": "50->50, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "2 OK, 0 ANSWER, 48 NOENTRY",
+    "verified_rows": 50,
+    "verified_quotes": "2 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q1: Bihan has no verifiable English source; rebuilt around the documented Borphukan office.",
+    "Q14: Majuli's world-famous claim replaced with the documented satra Raasleela.",
+    "Q20 printed its answer in the stem.",
+    "12 option sets glossed in Assamese; 6 options rebalanced; 50 explanations rewritten.",
+    "Q34: “collective noun for a group of stars” had two defensible answers (constellation, galaxy); rebuilt as “perceived pattern of stars”."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "batch": 665,
+  "file": "data/exam-mock-sets/assam-police/set-8.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check, run twice: arithmetic recomputed, Assam/India facts checked against Wikipedia, grammar and pattern logic tested",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 3,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 5,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 8,
+    "factual_wrong": 3,
+    "structural_fixes": 5,
+    "total_corrections": 8,
+    "explanation_rewrites": 100,
+    "already_correct": 92,
+    "removed": 0,
+    "rebalanced": 11,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A28 B30 C23 D19",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "5 OK, 0 ANSWER, 95 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "5 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q20: Joysagar tank was built by Rudra Singha, not Madambika.",
+    "Q50: Zu is a Mizo rice beer; Apong is the Mishing drink.",
+    "Q83: the 1790 conversion came under Krishnachandra Narayan, not Tamradhwaj.",
+    "Q84 and Q88 carried unsourced claims and were rebuilt.",
+    "13 option sets glossed in Assamese; 11 options rebalanced; 100 explanations rewritten."
+  ]
+}

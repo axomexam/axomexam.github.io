@@ -69,8 +69,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Jain teachings are collected as Agamas, which is why the term is used. Tripitaka is Buddhist and the rest Hindu.",
-        "as": "জৈন শিক্ষা আগম হিচাপে সংগৃহীত, সেয়ে শব্দটো ব্যৱহৃত। ত্ৰিপিটক বৌদ্ধ আৰু বাকীবোৰ হিন্দু।"
+        "en": "The Jain teachings are collected as Agamas, which is why the term is used. Tripitaka is the Buddhist canon, while the Vedas and Puranas belong to Hindu tradition.",
+        "as": "জৈন শিক্ষা আগম হিচাপে সংগৃহীত, সেয়ে শব্দটো ব্যৱহৃত। ত্ৰিপিটক বৌদ্ধ ধৰ্মগ্ৰন্থ, আৰু বেদ আৰু পুৰাণ হিন্দু পৰম্পৰাৰ।"
       }
     },
     {
@@ -81,12 +81,12 @@
       },
       "options": [
         {
-          "en": "Speed of light in vacuum / speed of light in medium",
-          "as": "শূন্যত পোহৰৰ বেগ / মাধ্যমত পোহৰৰ বেগ"
-        },
-        {
           "en": "Speed in medium / speed in vacuum",
           "as": "মাধ্যমৰ বেগ / শূন্যৰ বেগ"
+        },
+        {
+          "en": "Speed of light in vacuum / speed of light in medium",
+          "as": "শূন্যত পোহৰৰ বেগ / মাধ্যমত পোহৰৰ বেগ"
         },
         {
           "en": "Always 1",
@@ -97,10 +97,10 @@
           "as": "ভৰ / আয়তন"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The refractive index of a medium is the ratio of the speed of light in vacuum to its speed in the medium: n = c / v.",
-        "as": "মাধ্যমৰ প্ৰতিসৰণাংক = শূন্যত পোহৰৰ বেগ / মাধ্যমত পোহৰৰ বেগ, অৰ্থাৎ n = c / v।"
+        "en": "The refractive index of a medium is the ratio of the speed of light in vacuum to its speed in the medium, written n = c / v; it is never less than one.",
+        "as": "মাধ্যমৰ প্ৰতিসৰণাংক = শূন্যত পোহৰৰ বেগ ÷ মাধ্যমত পোহৰৰ বেগ, অৰ্থাৎ n = c / v; ই কেতিয়াও একতকৈ কম নহয়।"
       }
     },
     {
@@ -159,38 +159,38 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Hardness of water is due to salts of calcium and magnesium.",
-        "as": "পানীৰ কঠিনতা কেলচিয়াম আৰু মেগনেছিয়ামৰ লৱণৰ বাবে হয়।"
+        "en": "Hardness of water is caused by dissolved salts of calcium and magnesium, which form scum with soap and leave scale in pipes.",
+        "as": "পানীৰ কঠিনতা কেলচিয়াম আৰু মেগনেছিয়ামৰ দ্ৰৱীভূত লৱণৰ বাবে হয়, যিয়ে চাবোনৰ সৈতে মলি বনায় আৰু নলীত চুকা জমায়।"
       }
     },
     {
       "id": "cmp-precis-summary-170",
       "q": {
-        "en": "Read the passage: Discipline and time management lead to success. People who plan their day finish tasks on time. They avoid wasting hours on distractions and stay focused on their goals. Question: The passage is mainly concerned with",
-        "as": "Read the passage: Discipline and time management lead to success. People who plan their day finish tasks on time. They avoid wasting hours on distractions and stay focused on their goals. প্ৰশ্ন: The passage is mainly concerned with"
+        "en": "Read the passage: Steady habits and planning lead to success. People who plan their day finish tasks on time. They avoid wasting hours on distractions and stay focused on their goals. Question: The passage is mainly concerned with",
+        "as": "অনুচ্ছেদ পঢ়ক: স্থিৰ অভ্যাস আৰু পৰিকল্পনাই সফলতা আনে। যিসকলে দিনটোৰ পৰিকল্পনা কৰে তেওঁলোকে সময়মতে কাম শেষ কৰে। তেওঁলোকে মনোযোগ হেৰুওৱাত ঘণ্টা নষ্ট নকৰি লক্ষ্যত মন দিয়ে। প্ৰশ্ন: অনুচ্ছেদটো মূলতঃ কি বিষয়ে?"
       },
       "options": [
         {
           "en": "Water Conservation",
-          "as": "Water Conservation"
+          "as": "জল সংৰক্ষণ"
         },
         {
           "en": "Benefits of Reading",
-          "as": "Benefits of Reading"
+          "as": "পঢ়াৰ উপকাৰিতা"
         },
         {
           "en": "Discipline and Time Management",
-          "as": "Discipline and Time Management"
+          "as": "শৃংখলা আৰু সময় ব্যৱস্থাপনা"
         },
         {
           "en": "Exercise and Health",
-          "as": "Exercise and Health"
+          "as": "ব্যায়াম আৰু স্বাস্থ্য"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "The passage supports: Discipline and Time Management.",
-        "as": "অনুচ্ছেদে সমৰ্থন কৰে: Discipline and Time Management।"
+        "en": "The passage links planning the day with finishing tasks on time and avoiding distractions, so its main theme is discipline and time management.",
+        "as": "অনুচ্ছেদে দিনটোৰ পৰিকল্পনা, সময়মতে কাম শেষ কৰা আৰু মনোযোগ হেৰুওৱাৰ পৰা আঁতৰি থকাৰ কথা কয়, সেয়ে মূল বিষয় শৃংখলা আৰু সময় ব্যৱস্থাপনা।"
       }
     },
     {
@@ -270,11 +270,11 @@
         },
         {
           "en": "prothrombin time",
-          "as": "প্ৰ'থ্ৰম্বিন সময়"
+          "as": "প্ৰথ্ৰম্বিন সময়"
         },
         {
           "en": "ESR",
-          "as": "ESR"
+          "as": "ESR (ইৰিথ্ৰসাইট ছেডিমেণ্টেশ্যন ৰেট)"
         }
       ],
       "correct": 0,
@@ -309,8 +309,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "the World Customs Organization was founded in 1952. This year marks its official start.",
-        "as": "বিশ্ব সীমা শুল্ক সংস্থা 1952 চনত প্ৰতিষ্ঠা হৈছিল।"
+        "en": "The World Customs Organization began as the Customs Co-operation Council in 1952, so that year marks its official start.",
+        "as": "বিশ্ব সীমা শুল্ক সংস্থা 1952 চনত কাষ্টমছ ক'অপাৰেচন কাউন্সিল হিচাপে আৰম্ভ হৈছিল, সেয়ে সেই বছৰটোৱে ইয়াৰ আৰম্ভণি বুজায়।"
       }
     },
     {
@@ -369,8 +369,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The capital of Brazil is Brasilia.",
-        "as": "ব্ৰাজিলৰ ৰাজধানী ব্ৰাছিলিয়া।"
+        "en": "Brasilia was built as the planned capital and replaced Rio de Janeiro in 1960, so it is the capital of Brazil today.",
+        "as": "ব্ৰাছিলিয়া পৰিকল্পিত ৰাজধানী হিচাপে নিৰ্মিত আৰু 1960 চনত ৰিঅ' ডি জেনেৰ'ক প্ৰতিস্থাপন কৰিছিল, সেয়ে আজি ই ব্ৰাজিলৰ ৰাজধানী।"
       }
     },
     {
@@ -411,12 +411,12 @@
       },
       "options": [
         {
-          "en": "104.5 degrees",
-          "as": "104.5 ডিগ্ৰী"
-        },
-        {
           "en": "180 degrees",
           "as": "180 ডিগ্ৰী"
+        },
+        {
+          "en": "104.5 degrees",
+          "as": "104.5 ডিগ্ৰী"
         },
         {
           "en": "120 degrees",
@@ -427,10 +427,10 @@
           "as": "90 ডিগ্ৰী"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Two lone pairs on oxygen squeeze the two bonds closer than the tetrahedral angle. A linear 180 degrees would need no lone pairs.",
-        "as": "অক্সিজেনৰ দুটা নিঃসংগ যোৰে দুটা বন্ধন চতুস্তলক কোণতকৈ ওচৰলৈ টানে। ৰৈখিক 180 ডিগ্ৰীলৈ নিঃসংগ যোৰ নাথাকিব লাগে।"
+        "en": "Two lone pairs on oxygen squeeze the two bonds closer than the tetrahedral angle. A straight-line arrangement would need no lone pairs.",
+        "as": "অক্সিজেনৰ দুটা নিঃসঙ্গ যোৰে দুটা বান্ধক টেট্ৰাহেড্ৰেল কোণতকৈ ওচৰলৈ টানে। সৰলৰেখাৰ বিন্যাসত নিঃসঙ্গ যোৰ নাথাকিলহেঁতেন।"
       }
     },
     {
@@ -459,8 +459,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The blood pressure instrument was developed by Scipione Riva-Rocci.",
-        "as": "তেজৰ চাপৰ যন্ত্ৰ কাৰ দ্বাৰা বিকশিত হৈছিল শ্বিপিঅ'নে ৰিভা-ৰচি।"
+        "en": "Scipione Riva-Rocci introduced the mercury sphygmomanometer, the instrument that made blood pressure measurement practical.",
+        "as": "শ্বিপিঅ'নে ৰিভা-ৰচিয়ে পাৰা স্ফিগম'মেন'মিটাৰৰ প্ৰচলন কৰিছিল, যি যন্ত্ৰই ৰক্তচাপ জোখা সহজ কৰি তুলিছিল।"
       }
     },
     {
@@ -489,8 +489,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Step 3: 14 22 41 76 58.",
-        "as": "ধাপ 3: 14 22 41 76 58।"
+        "en": "Selection sort fixes the smallest number first, then the second and then the third, so after three steps the order is 14 22 41 76 58.",
+        "as": "ছিলেকচন ছৰ্টে প্ৰথমে আটাইতকৈ সৰু, তাৰ পিছত দ্বিতীয় আৰু তৃতীয় সৰু সংখ্যা স্থিৰ কৰে, সেয়ে তিনি ধাপৰ পিছত ক্ৰম 14 22 41 76 58 হয়।"
       }
     },
     {
@@ -536,21 +536,21 @@
         },
         {
           "en": "HIV",
-          "as": "HIV"
+          "as": "HIV (হিউমেন ইমিউনোডেফিচিয়েন্সি ভাইৰাছ)"
         },
         {
           "en": "Fungus",
-          "as": "ফাংগাছ"
+          "as": "ভেঁকুৰ"
         },
         {
           "en": "Protozoa",
-          "as": "প্ৰ’ট’জোৱা"
+          "as": "প্ৰটোজোৱা"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "AIDS is caused by the Human Immunodeficiency Virus (HIV).",
-        "as": "এইডছ হিউমেন ইমিউন’ডেফিচিয়েন্সি ভাইৰাছ (HIV)ৰ দ্বাৰা হয়।"
+        "en": "AIDS is caused by the human immunodeficiency virus, which attacks CD4 helper T cells and weakens the immune system over years.",
+        "as": "এইডছ হিউমেন ইমিউন'ডেফিচিয়েন্সি ভাইৰাছৰ দ্বাৰা হয়, যি CD4 সহায়ক টি কোষ আক্ৰমণ কৰি বছৰৰ পিছত বছৰ ৰোগ প্ৰতিৰোধ ক্ষমতা দুৰ্বল কৰে।"
       }
     },
     {
@@ -621,12 +621,12 @@
       },
       "options": [
         {
-          "en": "steel",
-          "as": "ইস্পাত"
-        },
-        {
           "en": "water",
           "as": "পানী"
+        },
+        {
+          "en": "steel",
+          "as": "ইস্পাত"
         },
         {
           "en": "air",
@@ -637,7 +637,7 @@
           "as": "শূন্য"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Solids have closely packed particles that pass vibrations on quickly, so sound is fastest in steel. In vacuum there is nothing to carry it.",
         "as": "কঠিনত কণিকা ওচৰা-ওচৰি আৰু কম্পন দ্ৰুত সঞ্চাৰ কৰে, সেয়ে ইস্পাতত শব্দ আটাই দ্ৰুত। শূন্যত কঢ়িয়াবলৈ একো নাই।"
@@ -772,15 +772,19 @@
       "options": [
         {
           "en": "She said me when he would come.",
-          "as": "She said me when he would come."
+          "as": "She said me when he would come. (ভুল গঠন)"
         },
         {
           "en": "She asked me when he would come.",
-          "as": "She asked me when he would come."
+          "as": "She asked me when he would come. (শুদ্ধ)"
         },
         {
           "en": "She asked me when he will come.",
-          "as": "She asked me when he will come."
+          "as": "She asked me when he will come. (কাল ভুল)"
+        },
+        {
+          "en": "She asked me when will he come.",
+          "as": "She asked me when will he come. (শব্দ ক্ৰম ভুল)"
         }
       ],
       "correct": 1,
@@ -815,8 +819,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Genghis Khan is remembered for the founding of the Mongol empire. The link is taught in every survey course.",
-        "as": "চেঙ্গিজ খান মংগোল সাম্ৰাজ্যৰ প্ৰতিষ্ঠা ৰ বাবে স্মৰণীয়।"
+        "en": "Genghis Khan united the Mongol tribes and founded the Mongol empire in 1206, so that achievement is what he is best known for.",
+        "as": "চেঙ্গিজ খানে মংগোল জনজাতিবোৰ একত্ৰিত কৰি 1206 চনত মংগোল সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল, সেয়ে এই কামৰ বাবে তেওঁ বেছি পৰিচিত।"
       }
     },
     {
@@ -887,12 +891,12 @@
       },
       "options": [
         {
-          "en": "decomposition of calcium carbonate on heating",
-          "as": "গৰম কৰিলে কেল্ছিয়াম কাৰ্বনেটৰ বিয়োজন"
-        },
-        {
           "en": "burning of coal",
           "as": "কয়লা জ্বলোৱা"
+        },
+        {
+          "en": "decomposition of calcium carbonate on heating",
+          "as": "গৰম কৰিলে কেল্ছিয়াম কাৰ্বনেটৰ বিয়োজন"
         },
         {
           "en": "neutralisation of acid by base",
@@ -903,7 +907,7 @@
           "as": "শ্বসন"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Breaking calcium carbonate into quicklime and carbon dioxide needs continuous heat, so it is endothermic. Burning and neutralisation release heat.",
         "as": "কেল্ছিয়াম কাৰ্বনেটক কুইকলাইম আৰু কাৰ্বন ডাইঅক্সাইডলৈ ভাঙিবলৈ নিৰন্তৰ তাপ লাগে, সেয়ে তাপশোষী। দহন আৰু প্ৰশমনে তাপ এৰে।"
@@ -1062,8 +1066,8 @@
     {
       "id": "physics-281",
       "q": {
-        "en": "A body is thrown up with a velocity of 20 metres per second. The maximum height reached is about",
-        "as": "বস্তু এটা 20 মিটাৰ প্ৰতি ছেকেণ্ড বেগৰে ওপৰলৈ দলিয়া হয়। পোৱা সৰ্বোচ্চ উচ্চতা প্ৰায়"
+        "en": "A body is thrown up with a velocity of 20 m/s. The maximum height reached is about",
+        "as": "এটা বস্তু 20 মি/ছে বেগেৰে ওপৰলৈ নিক্ষেপ কৰা হৈছে। ইয়াৰ সৰ্বোচ্চ উচ্চতা প্ৰায়"
       },
       "options": [
         {
@@ -1115,8 +1119,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Manas National Park is located in Assam.",
-        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান অসমত অৱস্থিত।"
+        "en": "Manas National Park lies in Assam, on the Bhutan border, and is a tiger reserve and a UNESCO World Heritage Site.",
+        "as": "মানস ৰাষ্ট্ৰীয় উদ্যান অসমত, ভূটান সীমান্তত অৱস্থিত, আৰু ই বাঘ সংৰক্ষণ আৰু ইউনেস্ক' বিশ্ব ঐতিহ্য স্থান।"
       }
     },
     {
@@ -1145,8 +1149,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "White blood cells (WBCs) are also called leucocytes.",
-        "as": "শ্বেত ৰক্ত কণিকাক লিউক’চাইট বুলিও জনা যায়।"
+        "en": "White blood cells are also called leucocytes; they defend the body against infection, unlike erythrocytes and thrombocytes.",
+        "as": "শ্বেত ৰক্ত কণিকাক লিউক'চাইট বুলিও জনা যায়; ই সংক্ৰমণৰপৰা শৰীৰ ৰক্ষা কৰে, ইৰিথ্ৰ'চাইট আৰু থ্ৰম্ব'চাইটৰ দৰে নহয়।"
       }
     },
     {
@@ -1157,12 +1161,12 @@
       },
       "options": [
         {
-          "en": "2",
-          "as": "2"
-        },
-        {
           "en": "1",
           "as": "1"
+        },
+        {
+          "en": "2",
+          "as": "2"
         },
         {
           "en": "3",
@@ -1173,7 +1177,7 @@
           "as": "4"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Magnesium has two outer electrons and gives both away, so it pairs with two chloride ions.",
         "as": "মেগ্নেছিয়ামৰ দুটা বহিঃস্ত ইলেক্ট্ৰন আৰু দুয়োটা এৰি দিয়ে, সেয়ে ই দুটা ক্লৰাইড আয়নৰ সৈতে যোৰ বান্ধে।"
@@ -1385,8 +1389,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Stainless steel contains iron, carbon and chromium.",
-        "as": "ষ্টেইনলেছ ষ্টীলত লো, কাৰ্বন আৰু ক্ৰমিয়াম থাকে।"
+        "en": "Stainless steel is an alloy of iron with carbon and at least ten percent chromium; the chromium forms a thin oxide layer that resists rust.",
+        "as": "ষ্টেইনলেছ ষ্টীল লো, কাৰ্বন আৰু অন্ততঃ দহ শতাংশ ক্ৰমিয়ামৰ সংকৰ; ক্ৰমিয়ামে পাতল অক্সাইড স্তৰ বনাই মামৰৰপৰা ৰক্ষা কৰে।"
       }
     },
     {
@@ -1397,12 +1401,12 @@
       },
       "options": [
         {
-          "en": "split or cut materials apart",
-          "as": "পদাৰ্থ ফালি বা কাটিবলৈ"
-        },
-        {
           "en": "lift water from a well",
           "as": "কুঁৱাৰপৰা পানী তুলিবলৈ"
+        },
+        {
+          "en": "split or cut materials apart",
+          "as": "পদাৰ্থ ফালি বা কাটিবলৈ"
         },
         {
           "en": "change the direction of a force",
@@ -1413,7 +1417,7 @@
           "as": "বল জুখিবলৈ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "A wedge is two inclined planes back to back, so driving it in pushes the material apart. An axe and a knife are wedges.",
         "as": "কীলক দুটা নত সমতল পিঠি-পিঠি, সেয়ে সোমালে পদাৰ্থ ফাটি যায়। কুঠাৰ আৰু ছুৰী কীলক।"
@@ -1457,26 +1461,26 @@
       },
       "options": [
         {
-          "en": "of",
-          "as": "of"
+          "en": "near",
+          "as": "near (ওচৰত)"
         },
         {
           "en": "against",
-          "as": "against"
+          "as": "against (বিৰুদ্ধে)"
         },
         {
-          "en": "near",
-          "as": "near"
+          "en": "of",
+          "as": "of (ৰ)"
         },
         {
           "en": "off",
-          "as": "off"
+          "as": "off (পৰা)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The line reads «He is guilty of murder.», and the pairing it uses is «guilty of» - that is the word «guilty» goes with, so it is option A.",
-        "as": "«He is guilty of murder.» — ইয়াত «of» উপযুক্ত, অৰ্থাৎ বিকল্প A।"
+        "en": "The adjective guilty is followed by the preposition of, so the correct sentence is “He is guilty of murder”; against, near and off do not fit.",
+        "as": "Guilty বিশেষণৰ পিছত of অব্যয় লাগে, সেয়ে শুদ্ধ বাক্য “He is guilty of murder”; against, near আৰু off ইয়াত খাপ নাখায়।"
       }
     },
     {
@@ -1505,8 +1509,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Isotopes of an element have the same atomic number but different mass numbers.",
-        "as": "এটা মৌলৰ আইছটপৰ পাৰমাণৱিক সংখ্যা একে কিন্তু ভৰ সংখ্যা বেলেগ।"
+        "en": "Isotopes of an element have the same number of protons, so the atomic number is the same, but their neutron count and mass number differ.",
+        "as": "মৌলৰ আইছটপবোৰত প্ৰ'টনৰ সংখ্যা একে, সেয়ে পাৰমাণৱিক সংখ্যা একে, কিন্তু নিউট্ৰনৰ সংখ্যা আৰু ভৰ সংখ্যা বেলেগ।"
       }
     },
     {
@@ -1535,8 +1539,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Increasing the number of turns or the current increases the strength of an electromagnet.",
-        "as": "পাকৰ সংখ্যা বা প্ৰৱাহ বঢ়ালে বিদ্যুৎ-চুম্বকৰ শক্তি বাঢ়ে।"
+        "en": "The magnetic field of a coil grows with the number of turns and with the current, so more turns make the electromagnet stronger.",
+        "as": "কয়েলৰ চুম্বক ক্ষেত্ৰ পাকৰ সংখ্যা আৰু প্ৰৱাহৰ সৈতে বাঢ়ে, সেয়ে বেছি পাকে বিদ্যুৎ-চুম্বকক শক্তিশালী কৰে।"
       }
     },
     {
@@ -1625,8 +1629,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "A sphygmomanometer is used to measure blood pressure.",
-        "as": "স্ফিগম’মেন’মিটাৰ ৰক্তচাপ জুখিবলৈ ব্যৱহাৰ হয়।"
+        "en": "A sphygmomanometer measures blood pressure; a thermometer measures temperature and a stethoscope only helps to hear body sounds.",
+        "as": "স্ফিগম'মেন'মিটাৰে ৰক্তচাপ জোখে; থাৰ্ম'মিটাৰে উষ্ণতা জোখে আৰু ষ্টেথ'স্ক'পে কেৱল শৰীৰৰ শব্দ শুনাত সহায় কৰে।"
       }
     },
     {
@@ -1668,25 +1672,25 @@
       "options": [
         {
           "en": "nyctophobia",
-          "as": "nyctophobia"
+          "as": "nyctophobia (আন্ধাৰৰ ভয়)"
         },
         {
           "en": "arachnophobia",
-          "as": "arachnophobia"
+          "as": "arachnophobia (মকৰাৰ ভয়)"
         },
         {
           "en": "herbivore",
-          "as": "herbivore"
+          "as": "herbivore (তৃণভোজী)"
         },
         {
           "en": "locksmith",
-          "as": "locksmith"
+          "as": "locksmith (তলা মেৰামতি কৰা মানুহ)"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "'A fear of darkness' is expressed by the word 'nyctophobia'.",
-        "as": "'A fear of darkness' ৰ বাবে 'nyctophobia' শব্দ ব্যৱহাৰ হয়।"
+        "en": "Nyctophobia is the fear of darkness, from Greek nyx for night; arachnophobia is the fear of spiders and a herbivore eats plants.",
+        "as": "Nyctophobia ৰ অৰ্থ আন্ধাৰৰ ভয়, গ্ৰীক nyx ৰ অৰ্থ ৰাতি; arachnophobia মকৰাৰ ভয় আৰু herbivore ৰ অৰ্থ তৃণভোজী।"
       }
     },
     {
@@ -1697,12 +1701,12 @@
       },
       "options": [
         {
-          "en": "ignition temperature",
-          "as": "প্ৰজ্বলন উষ্ণতা"
-        },
-        {
           "en": "boiling point",
           "as": "উতলাংক"
+        },
+        {
+          "en": "ignition temperature",
+          "as": "প্ৰজ্বলন উষ্ণতা"
         },
         {
           "en": "melting point",
@@ -1713,7 +1717,7 @@
           "as": "কেৱল ফ্লেছ পইণ্ট"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Ignition temperature is the point at which a substance begins to burn without an external spark. Flash point is the lower temperature at which vapour can ignite.",
         "as": "প্ৰজ্বলন উষ্ণতা সেই বিন্দু য'ত পদাৰ্থ এটা বাহ্যিক স্ফুলিংগ অবিহনে জ্বলিবলৈ আৰম্ভ কৰে। ফ্লেছ পইণ্ট তাতকৈ কম উষ্ণতা য'ত ভাপ জ্বলিব পাৰে।"
@@ -1775,8 +1779,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The hoolock gibbon is the only ape found in India and is found in Assam.",
-        "as": "হলৌ বান্দৰ ভাৰতত পোৱা একমাত্ৰ নৰবান্দৰ আৰু ই অসমত পোৱা যায়।"
+        "en": "The hoolock gibbon is the only ape found in India and lives in the forests of Assam; the langur and rhesus are monkeys, not apes.",
+        "as": "হলৌ বান্দৰ ভাৰতত পোৱা একমাত্ৰ নৰবান্দৰ আৰু ই অসমৰ বনত থাকে; লংগুৰ আৰু ৰিছুছ বান্দৰ, নৰবান্দৰ নহয়, সেয়ে উত্তৰ হলৌ বান্দৰ।"
       }
     },
     {
@@ -1835,8 +1839,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Number +2 and letter +2 give 20L.",
-        "as": "সংখ্যা +2 আৰু আখৰ +2: 20L।"
+        "en": "Each term adds two to the number and moves two letters forward, so 18 becomes 20 and J becomes L, giving the next term 20L.",
+        "as": "প্ৰতিটো পদত সংখ্যাত দুই যোগ হয় আৰু আখৰ দুটা আগবাঢ়ে, সেয়ে 18 ৰপৰা 20 আৰু J ৰপৰা L হয়, সেয়ে পৰৱৰ্তী পদ 20L।"
       }
     },
     {
@@ -1865,8 +1869,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The infant mortality rate is deaths under one year divided by live births, so six divided by 120 gives 0.05, or 50 per thousand live births. Dividing by total population gives a death rate, not an infant rate.",
-        "as": "শৈশৱ মৃত্যুৰ হাৰ = এক বছৰৰ তলৰ মৃত্যু ÷ জীৱিত জন্ম, সেয়ে 6 ÷ 120 = 0.05, অৰ্থাৎ প্ৰতি হাজাৰ জীৱিত জন্মত 50। মুঠ লোকসংখ্যাৰে হৰণ কৰিলে মৃত্যুৰ হাৰ ওলায়, শৈশৱৰ হাৰ নহয়।"
+        "en": "The infant mortality rate divides deaths under one year by live births, so 6 divided by 120 gives 0.05, which is 50 per 1,000 live births.",
+        "as": "শৈশৱ মৃত্যুৰ হাৰত এক বছৰৰ তলৰ মৃত্যুক জীৱিত জন্মৰে ভাগ কৰা হয়, সেয়ে 6 ÷ 120 = 0.05, অৰ্থাৎ প্ৰতি 1,000 জীৱিত জন্মত 50।"
       }
     },
     {
@@ -1955,8 +1959,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The SA node (sinoatrial node) acts as the pacemaker of the heart.",
-        "as": "SA ন’ড (চাইন’এট্ৰিয়েল ন’ড) হৃদযন্ত্ৰৰ পেচমেকাৰ হিচাপে কাম কৰে।"
+        "en": "The sinoatrial node in the right atrium fires first and sets the heart rate, so it is called the pacemaker of the heart.",
+        "as": "সোঁ অলিন্দৰ চাইন'এট্ৰিয়েল ন'ডে প্ৰথমে উদ্দীপনা দি হৃদয়ৰ হাৰ নিৰ্ধাৰণ কৰে, সেয়ে ইয়াক হৃদয়ৰ পেচমেকাৰ বোলা হয়।"
       }
     },
     {
@@ -1997,12 +2001,12 @@
       },
       "options": [
         {
-          "en": "compiler",
-          "as": "কম্পাইলাৰ"
-        },
-        {
           "en": "interpreter",
           "as": "ইন্টাৰপ্ৰেটৰ"
+        },
+        {
+          "en": "compiler",
+          "as": "কম্পাইলাৰ"
         },
         {
           "en": "assembler",
@@ -2013,10 +2017,10 @@
           "as": "লিংকাৰ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A compiler produces an executable file in one pass. An interpreter translates and runs line by line.",
-        "as": "কম্পাইলাৰে এবাৰতে চলনশীল ফাইল বনায়। ইন্টাৰপ্ৰেটৰে শাৰী শাৰী অনুবাদ কৰি চলে।"
+        "en": "A compiler translates the entire source code into an executable before the program runs, while an interpreter translates and runs it line by line.",
+        "as": "কম্পাইলাৰে কাৰ্যসূচী চলাৰ আগতে গোটেই উৎস সংকেতক চলনশীল ফাইললৈ অনুবাদ কৰে, আনহাতে ইন্টাৰপ্ৰেটৰে শাৰী শাৰী অনুবাদ কৰি চলে।"
       }
     },
     {
@@ -2105,8 +2109,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Ammonium sulphate supplies nitrogen, which plants need for proteins. Common salt and limestone are not fertilisers.",
-        "as": "এম'নিয়াম ছালফেটে নাইট্ৰজেন যোগায়, যি উদ্ভিদৰ প্ৰ'টিনলৈ লাগে। সাধাৰণ লৱণ আৰু চূণশিল সাৰ নহয়।"
+        "en": "Ammonium sulphate supplies nitrogen, which plants need for proteins and chlorophyll; common salt and limestone do not supply major nutrients.",
+        "as": "এম'নিয়াম ছালফেটে নাইট্ৰজেন যোগায়, যি উদ্ভিদৰ প্ৰ'টিন আৰু ক্ল'ৰ'ফিললৈ লাগে; সাধাৰণ লৱণ আৰু চূণশিলে প্ৰধান পুষ্টি নিদিয়ে।"
       }
     },
     {
@@ -2156,7 +2160,7 @@
         },
         {
           "en": "PVC",
-          "as": "PVC"
+          "as": "পিভিচি"
         },
         {
           "en": "polystyrene",
@@ -2237,12 +2241,12 @@
       },
       "options": [
         {
-          "en": "cooking oil",
-          "as": "ৰন্ধন তেল"
-        },
-        {
           "en": "common salt",
           "as": "সাধাৰণ লৱণ"
+        },
+        {
+          "en": "cooking oil",
+          "as": "ৰন্ধন তেল"
         },
         {
           "en": "sugar",
@@ -2253,7 +2257,7 @@
           "as": "ধোৱা ছডা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Cooking oil is non-polar and does not mix with polar water, so it floats as a separate layer. Salt, sugar and washing soda all dissolve.",
         "as": "ৰন্ধন তেল অধ্ৰুৱীয় আৰু ধ্ৰুৱীয় পানীৰ সৈতে নিমিলে, সেয়ে সুকীয়া স্তৰ হৈ ওপঙে। নিমখ, চেনি আৰু ধোৱা ছডা সকলো দ্ৰৱে।"
@@ -2285,8 +2289,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Graphite is a form of carbon with delocalised electrons, so it conducts. Sulphur, phosphorus and iodine do not.",
-        "as": "গ্ৰেফাইট কাৰ্বনৰ এটা ৰূপ যাৰ ইলেক্ট্ৰন মুক্ত, সেয়ে ই পৰিবহন কৰে। ছালফাৰ, ফছফৰাছ আৰু আয়ডিনে নকৰে।"
+        "en": "Graphite is carbon with delocalised electrons between its layers, so it conducts electricity even though it is a non-metal.",
+        "as": "গ্ৰেফাইট কাৰ্বনৰ এটা ৰূপ যাৰ স্তৰৰ মাজত মুক্ত ইলেক্ট্ৰন থাকে, সেয়ে অ-ধাতু হোৱা স্বত্বেও ই বিদ্যুৎ পৰিবহন কৰে।"
       }
     },
     {
@@ -2315,8 +2319,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The pyramid of energy in an ecosystem is always upright.",
-        "as": "পৰিস্থিতিতন্ত্ৰত শক্তিৰ পিৰামিড সদায় সৰল (তলত আধাৰ বহল)।"
+        "en": "Energy is lost as heat at every trophic level, so each higher level holds less energy and the pyramid of energy is always upright.",
+        "as": "প্ৰতিটো ট্ৰফিক স্তৰত শক্তি তাপ হিচাপে হেৰায়, সেয়ে ওপৰৰ স্তৰত কম শক্তি থাকে আৰু শক্তিৰ পিৰামিড সদায় সৰল।"
       }
     },
     {
@@ -2375,8 +2379,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Assertion (A): \"The Sun rises in the west\". Reason (R): \"The Earth rotates from west to east\". The assertion is false while the reason is true, so the answer is: A is false but R is true.",
-        "as": "A অসত্য, কিন্তু R সত্য। সেয়ে: A অসত্য কিন্তু R সত্য।"
+        "en": "The Sun rises in the east, not the west, so assertion A is false; the Earth does rotate from west to east, so reason R is true.",
+        "as": "সূৰ্য পূবত উদয় হয়, পশ্চিমত নহয়, সেয়ে A অসত্য; পৃথিৱী পশ্চিমৰপৰা পূবলৈ ঘূৰে, সেয়ে R সত্য।"
       }
     },
     {
@@ -2447,26 +2451,26 @@
       },
       "options": [
         {
-          "en": "Football will have been played by her.",
-          "as": "Football will have been played by her."
+          "en": "Football was played by her.",
+          "as": "Football was played by her. (অতীত)"
         },
         {
           "en": "Football will be played by her.",
-          "as": "Football will be played by her."
+          "as": "Football will be played by her. (সাধাৰণ ভৱিষ্যৎ)"
         },
         {
           "en": "Football has been played by her.",
-          "as": "Football has been played by her."
+          "as": "Football has been played by her. (বৰ্তমান সম্পূৰ্ণ)"
         },
         {
-          "en": "Football was played by her.",
-          "as": "Football was played by her."
+          "en": "Football will have been played by her.",
+          "as": "Football will have been played by her. (ভৱিষ্যৎ সম্পূৰ্ণ কৰ্তৃবাচ্য)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The active sentence \"She will have played football.\" becomes \"Football will have been played by her.\" in the passive: the object moves to the subject position and the verb takes the future perfect form.",
-        "as": "কৰ্মই কৰ্তা হয় আৰু ক্ৰিয়াই পূৰ্ণ ভৱিষ্যৎ কৰ্মবাচ্যৰ ৰূপ লয়।"
+        "en": "In the passive, the object football becomes the subject and the future perfect verb becomes “will have been played”, giving the keyed sentence.",
+        "as": "কৰ্মবাচ্যত কৰ্ম football কৰ্তা হয় আৰু ভৱিষ্যৎ পূৰ্ণ ক্ৰিয়া “will have been played” হয়, সেয়ে নিৰ্দেশিত বাক্যটো ওলায়।"
       }
     },
     {
@@ -2538,19 +2542,19 @@
       "options": [
         {
           "en": "Random Only Memory",
-          "as": "Random Only Memory"
+          "as": "Random Only Memory (ভুল)"
         },
         {
           "en": "Read Open Memory",
-          "as": "Read Open Memory"
+          "as": "Read Open Memory (ভুল)"
         },
         {
           "en": "Rapid Output Memory",
-          "as": "Rapid Output Memory"
+          "as": "Rapid Output Memory (ভুল)"
         },
         {
           "en": "Read Only Memory",
-          "as": "Read Only Memory"
+          "as": "Read Only Memory (শুদ্ধ)"
         }
       ],
       "correct": 3,
@@ -2598,25 +2602,25 @@
       "options": [
         {
           "en": "Digital Network Service",
-          "as": "Digital Network Service"
+          "as": "Digital Network Service (ভুল)"
         },
         {
           "en": "Data Node Server",
-          "as": "Data Node Server"
+          "as": "Data Node Server (ভুল)"
         },
         {
           "en": "Direct Name Search",
-          "as": "Direct Name Search"
+          "as": "Direct Name Search (ভুল)"
         },
         {
           "en": "Domain Name System",
-          "as": "Domain Name System"
+          "as": "Domain Name System (শুদ্ধ)"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "The domain name system turns a name such as axomexam.in into the numeric address the network needs.",
-        "as": "DNS এ axomexam.in ৰ দৰে নামক নেটৱৰ্কই প্ৰয়োজনীয় সংখ্যা ঠিকনালৈ সলায়।"
+        "en": "DNS stands for Domain Name System; it translates a name such as axomexam.in into the numeric IP address that the network uses.",
+        "as": "DNS ৰ পূৰ্ণ ৰূপ Domain Name System; ই axomexam.in ৰ দৰে নামক নেটৱৰ্কে ব্যৱহাৰ কৰা সংখ্যা IP ঠিকনালৈ সলায়।"
       }
     },
     {
@@ -2627,12 +2631,12 @@
       },
       "options": [
         {
-          "en": "7",
-          "as": "7"
-        },
-        {
           "en": "6",
           "as": "6"
+        },
+        {
+          "en": "7",
+          "as": "7"
         },
         {
           "en": "8",
@@ -2643,7 +2647,7 @@
           "as": "5"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "H2SO4 holds two hydrogen, one sulphur and four oxygen atoms, seven in all. Six would leave the formula unbalanced.",
         "as": "H2SO4 ত দুটা হাইড্ৰজেন, এটা ছালফাৰ আৰু চাৰিটা অক্সিজেন, মুঠ সাতটা। ছয় হ'লে সূত্ৰ অসন্তুলিত হ'ব।"
@@ -2688,25 +2692,25 @@
       "options": [
         {
           "en": "MAC",
-          "as": "MAC"
+          "as": "MAC (মেক এড্ৰেছ)"
         },
         {
           "en": "URL",
-          "as": "URL"
+          "as": "URL (ৱেব ঠিকনা)"
         },
         {
           "en": "IPv4",
-          "as": "IPv4"
+          "as": "IPv4 (আইপিভি4)"
         },
         {
           "en": "IPv6",
-          "as": "IPv6"
+          "as": "IPv6 (আইপিভি6)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "IPv4 uses four decimal groups of eight bits each. IPv6 uses hexadecimal groups and is much longer.",
-        "as": "IPv4 এ আঠ বিটৰ চাৰিটা দশমিক গোট ব্যৱহাৰ কৰে। IPv6 এ হেক্সাডেচিমেল গোট ব্যৱহাৰ কৰি বহু দীঘল।"
+        "en": "IPv4 addresses have four decimal groups, each from 0 to 255, so 192.168.1.1 is IPv4; IPv6 uses eight hexadecimal groups.",
+        "as": "IPv4 ঠিকনাত 0 ৰপৰা 255 লৈ চাৰিটা দশমিক গোট থাকে, সেয়ে 192.168.1.1 IPv4; IPv6 ত আঠটা হেক্সাডেচিমেল গোট থাকে।"
       }
     },
     {
@@ -2825,8 +2829,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The first woman IPS officer of India was Kiran Bedi.",
-        "as": "ভাৰতৰ প্ৰথম মহিলা আইপিএছ বিষয়া আছিল কিৰণ বেদী।"
+        "en": "Kiran Bedi joined the Indian Police Service in 1972 and became India's first woman IPS officer, serving later as a prison reformer.",
+        "as": "কিৰণ বেদীয়ে 1972 চনত ভাৰতীয় আৰক্ষী সেৱাত যোগ দি ভাৰতৰ প্ৰথম মহিলা আইপিএছ বিষয়া হৈছিল, আৰু পিছত কাৰাগাৰ সংস্কাৰক হিচাপে কাম কৰিছিল।"
       }
     },
     {
@@ -2915,8 +2919,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Sodium, magnesium and aluminium all have three shells, so they share the third period.",
-        "as": "ছডিয়াম, মেগ্নেছিয়াম আৰু এলুমিনিয়ামৰ তিনি কক্ষ, সেয়ে একেই তৃতীয় পিৰিয়ড।"
+        "en": "Sodium, magnesium and aluminium all fill the third shell, so they lie in the same period of the periodic table.",
+        "as": "ছডিয়াম, মেগ্নেছিয়াম আৰু এলুমিনিয়ামে তৃতীয় কক্ষ পূৰণ কৰে, সেয়ে তেওঁলোক আৱৰ্তনীয় তালিকাৰ একেই পিৰিয়ডত আছে।"
       }
     },
     {
@@ -2975,8 +2979,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Grain is measured by the pura, which is why old records use it. Dhol, jaapi and taat are other objects.",
-        "as": "ধান পুৰাৰে জোখা হয়, সেয়ে পুৰণি অভিলেখত সেয়া ব্যৱহৃত। ঢোল, জাপি আৰু তাত আন বস্তু।"
+        "en": "The pura is a traditional Assamese grain measure used in old records; dhol is a drum, jaapi a woven hat and taat a loom.",
+        "as": "পুৰা পুৰণি অভিলেখত ব্যৱহৃত পৰম্পৰাগত অসমীয়া ধান জোখাৰ একক; ঢোল এটা বাদ্য, জাপি বোৱা টুপী আৰু তাত এটা বয়ন যন্ত্ৰ।"
       }
     },
     {
@@ -2987,8 +2991,8 @@
       },
       "options": [
         {
-          "en": "18",
-          "as": "18"
+          "en": "32",
+          "as": "32"
         },
         {
           "en": "25",
@@ -2999,14 +3003,14 @@
           "as": "20"
         },
         {
-          "en": "32",
-          "as": "32"
+          "en": "18",
+          "as": "18"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Only Music = 25 - 7 = 18.",
-        "as": "কেৱল সংগীত = 18।"
+        "en": "Only Music means the Music set minus the overlap: 25 minus 7 gives 18, so 18 people like only Music.",
+        "as": "কেৱল সংগীত মানে সংগীতৰ সংহতিৰপৰা দুয়োটাৰ মিল অংশ বাদ: 25 ৰপৰা 7 বিয়োগ কৰিলে 18, সেয়ে 18 জনে কেৱল সংগীত ভাল পায়।"
       }
     },
     {

@@ -1,0 +1,43 @@
+{
+  "batch": 666,
+  "file": "data/exam-mock-sets/assam-police/set-9.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check, run twice: arithmetic recomputed, Assam/India facts checked against Wikipedia, grammar and pattern logic tested",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 3,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 5,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 8,
+    "factual_wrong": 3,
+    "structural_fixes": 5,
+    "total_corrections": 8,
+    "explanation_rewrites": 100,
+    "already_correct": 92,
+    "removed": 0,
+    "rebalanced": 4,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A26 B23 C22 D29",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "6 OK, 0 ANSWER, 94 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "6 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q14: the Brahmaputra flows through Dhubri into Bangladesh; it does not form the border.",
+    "Q42: Rudra Singha built the Rang Ghar first; Pramatta rebuilt it in brick.",
+    "Q64: Cachar is a Barak Valley district, not the driest.",
+    "Q41, Q61 and Q98 carried unsourced labels and were rebuilt.",
+    "15 option sets glossed in Assamese; 4 options rebalanced; 100 explanations rewritten."
+  ]
+}

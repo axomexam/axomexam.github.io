@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 662 | 363 | 33215 | 1259 | 7549 | 26445 | 1045 |
+| 697 | 363 | 36215 | 1353 | 7666 | 29285 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -673,6 +673,41 @@ every change, question by question with the old text and the new text, is in
 | 649 | `set-2.json` | 100 | 4 | 11 | 104 | 0 |
 | 650 | `set-3.json` | 100 | 11 | 13 | 98 | 0 |
 | 651 | `set-4.json` | 100 | 7 | 14 | 95 | 0 |
+| 652 | `set-5.json` | 100 | 5 | 7 | 98 | 0 |
+| 653 | `set-6.json` | 100 | 10 | 8 | 97 | 0 |
+| 654 | `set-7.json` | 100 | 10 | 4 | 96 | 0 |
+| 655 | `set-8.json` | 100 | 8 | 7 | 96 | 0 |
+| 656 | `set-9.json` | 100 | 9 | 2 | 97 | 0 |
+| 657 | `set-1.json` | 100 | 7 | 7 | 98 | 0 |
+| 658 | `set-10.json` | 100 | 1 | 6 | 100 | 0 |
+| 659 | `set-2.json` | 100 | 3 | 3 | 96 | 0 |
+| 660 | `set-3.json` | 100 | 10 | 2 | 96 | 0 |
+| 661 | `set-4.json` | 100 | 6 | 2 | 93 | 0 |
+| 662 | `set-5.json` | 100 | 5 | 2 | 99 | 0 |
+| 663 | `set-6.json` | 100 | 0 | 5 | 100 | 0 |
+| 664 | `set-7.json` | 100 | 0 | 5 | 100 | 0 |
+| 665 | `set-8.json` | 100 | 3 | 5 | 100 | 0 |
+| 666 | `set-9.json` | 100 | 3 | 5 | 100 | 0 |
+| 667 | `set-1.json` | 50 | 0 | 3 | 50 | 0 |
+| 668 | `set-10.json` | 50 | 2 | 2 | 50 | 0 |
+| 669 | `set-2.json` | 50 | 0 | 4 | 50 | 0 |
+| 670 | `set-3.json` | 50 | 0 | 2 | 50 | 0 |
+| 671 | `set-4.json` | 50 | 0 | 3 | 50 | 0 |
+| 672 | `set-5.json` | 50 | 1 | 0 | 50 | 0 |
+| 673 | `set-6.json` | 50 | 0 | 1 | 50 | 0 |
+| 674 | `set-7.json` | 50 | 1 | 1 | 50 | 0 |
+| 675 | `set-8.json` | 50 | 0 | 2 | 50 | 0 |
+| 676 | `set-9.json` | 50 | 1 | 1 | 50 | 0 |
+| 677 | `set-1.json` | 100 | 0 | 2 | 100 | 0 |
+| 678 | `set-10.json` | 100 | 2 | 3 | 100 | 0 |
+| 679 | `set-2.json` | 100 | 3 | 2 | 100 | 0 |
+| 680 | `set-3.json` | 100 | 2 | 4 | 100 | 0 |
+| 681 | `set-4.json` | 100 | 1 | 5 | 40 | 0 |
+| 682 | `set-5.json` | 100 | 0 | 4 | 34 | 0 |
+| 683 | `set-8.json` | 100 | 1 | 3 | 100 | 0 |
+| 684 | `set-6.json` | 100 | 0 | 3 | 100 | 0 |
+| 685 | `set-7.json` | 100 | 0 | 1 | 100 | 0 |
+| 686 | `set-9.json` | 100 | 0 | 1 | 100 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -2117,6 +2152,94 @@ _no note recorded_
 _no note recorded_
 
 **Batch 651 — `set-4.json`**
+
+_no note recorded_
+
+**Batch 652 — `set-5.json`**
+
+_no note recorded_
+
+**Batch 653 — `set-6.json`**
+
+_no note recorded_
+
+**Batch 654 — `set-7.json`**
+
+_no note recorded_
+
+**Batch 655 — `set-8.json`**
+
+_no note recorded_
+
+**Batch 656 — `set-9.json`**
+
+_no note recorded_
+
+**Batch 657 — `set-1.json`**
+
+_no note recorded_
+
+**Batch 658 — `set-10.json`**
+
+_no note recorded_
+
+**Batch 659 — `set-2.json`**
+
+_no note recorded_
+
+**Batch 660 — `set-3.json`**
+
+_no note recorded_
+
+**Batch 661 — `set-4.json`**
+
+_no note recorded_
+
+**Batch 662 — `set-5.json`**
+
+_no note recorded_
+
+**Batch 665 — `set-8.json`**
+
+_no note recorded_
+
+**Batch 666 — `set-9.json`**
+
+_no note recorded_
+
+**Batch 668 — `set-10.json`**
+
+_no note recorded_
+
+**Batch 672 — `set-5.json`**
+
+_no note recorded_
+
+**Batch 674 — `set-7.json`**
+
+_no note recorded_
+
+**Batch 676 — `set-9.json`**
+
+_no note recorded_
+
+**Batch 678 — `set-10.json`**
+
+_no note recorded_
+
+**Batch 679 — `set-2.json`**
+
+_no note recorded_
+
+**Batch 680 — `set-3.json`**
+
+_no note recorded_
+
+**Batch 681 — `set-4.json`**
+
+_no note recorded_
+
+**Batch 683 — `set-8.json`**
 
 _no note recorded_
 

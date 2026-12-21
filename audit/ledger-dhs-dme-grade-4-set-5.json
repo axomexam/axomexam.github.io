@@ -1,0 +1,41 @@
+{
+  "batch": 672,
+  "file": "data/exam-mock-sets/dhs-dme-grade-4/set-5.json",
+  "date": "2026-12-20",
+  "mode": "50-question strict deep check, run twice: every key solved and sourced, arithmetic recomputed, Assamese glosses audited",
+  "summary": {
+    "scanned": 50,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 1,
+    "structural_fixes": 0,
+    "total_corrections": 1,
+    "explanation_rewrites": 50,
+    "already_correct": 49,
+    "removed": 0,
+    "rebalanced": 12,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 50/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A21 B10 C10 D9",
+      "after": "A13 B13 C12 D12"
+    },
+    "removal": "50->50, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 1 ANSWER (Q29, fixed), 48 NOENTRY",
+    "verified_rows": 50,
+    "verified_quotes": "2 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q29: Rang Ghar was first built by Rudra Singha; Pramatta rebuilt it in brick. Key changed from Pramatta to Rudra.",
+    "Q41: Deodhani is tied to Marei/Maroi, the local name of Manasa; explanation names both.",
+    "13 option sets glossed in Assamese; 12 options rebalanced; 50 explanations rewritten."
+  ]
+}
