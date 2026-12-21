@@ -1,0 +1,39 @@
+{
+  "batch": 623,
+  "file": "data/current-affairs/sports/question-002.json",
+  "date": "2026-12-20",
+  "mode": "4-question deep check against the Dakar 2026 record and Wikipedia India at the 2026 Summer Youth Olympics",
+  "summary": {
+    "scanned": 4,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 1,
+    "already_correct": 3,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "4/4",
+    "gate": "PASS 4/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "4->4, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "4 OK, 0 ANSWER, 0 NOENTRY",
+    "verified_rows": 4,
+    "verified_quotes": "4 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none"
+  },
+  "notes": [
+    "No wrong answer keys. Q1 answer shortened to the source form Ambekar Meetei; full name retained in the explanation."
+  ]
+}
