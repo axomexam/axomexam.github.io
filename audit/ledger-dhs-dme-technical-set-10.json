@@ -1,0 +1,42 @@
+{
+  "batch": 678,
+  "file": "data/exam-mock-sets/dhs-dme-technical/set-10.json",
+  "date": "2026-12-20",
+  "mode": "100-question strict deep check, run twice: every key solved, arithmetic and science recomputed, Assam facts sourced, Assamese glosses audited",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 1,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 2,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 3,
+    "factual_wrong": 1,
+    "structural_fixes": 2,
+    "total_corrections": 3,
+    "explanation_rewrites": 100,
+    "already_correct": 97,
+    "removed": 0,
+    "rebalanced": 6,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A23 B32 C25 D20",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 ANSWER (Q50, fixed), 99 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q50: Kaziranga 1090 sq km is larger than Manas 850 sq km; key corrected.",
+    "Q25: India's largest refinery is Jamnagar; stem changed to ask which refinery is in Assam.",
+    "Q3: 'vitamin causes' hid 'vitamin C'; stem now says 'leads to'.",
+    "9 option sets glossed in Assamese; 6 options rebalanced; 100 explanations improved."
+  ]
+}
