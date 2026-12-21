@@ -1,0 +1,41 @@
+{
+  "batch": 622,
+  "file": "data/current-affairs/sports/question-001.json",
+  "date": "2026-12-20",
+  "mode": "200-question deep check against official event results, federation pages and contemporaneous reports",
+  "summary": {
+    "scanned": 200,
+    "wrong_key": 9,
+    "unsourced_claim": 1,
+    "wrong_figure": 2,
+    "structural": 8,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 117,
+    "factual_wrong": 11,
+    "structural_fixes": 8,
+    "total_corrections": 117,
+    "explanation_rewrites": 117,
+    "already_correct": 83,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "200/200",
+    "gate": "PASS 200/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "200->200, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 200 NOENTRY",
+    "verified_rows": 200,
+    "verified_quotes": "7 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "9 wrong answer texts: Q76, Q81, Q92, Q97, Q111, Q143, Q144, Q176, Q182.",
+    "2 wrong explanation facts: Q54 (Chhetri fourth, not third), Q171 (Ashwin second-fastest overall, not second-fastest Indian).",
+    "8 stems reworded: Q92, Q97, Q111, Q143, Q144, Q175, Q176, Q182."
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "batch": 630,
+  "file": "data/exam-mock-sets/adre-grade-3/set-3.json",
+  "date": "2026-12-20",
+  "mode": "150-question deep check: direct calculation for maths/reasoning, standard facts for English/history, Wikipedia/news records for Assam and India facts",
+  "summary": {
+    "scanned": 150,
+    "wrong_key": 2,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 16,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 148,
+    "factual_wrong": 4,
+    "structural_fixes": 16,
+    "total_corrections": 148,
+    "explanation_rewrites": 145,
+    "already_correct": 2,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "150/150",
+    "gate": "PASS 150/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A51 B31 C38 D30",
+      "after": "A50 B30 C39 D31"
+    },
+    "removal": "150->150, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "2 OK, 0 ANSWER, 148 NOENTRY",
+    "verified_rows": 150,
+    "verified_quotes": "2 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "4 factual fixes: Q39, Q64, Q110, Q127.",
+    "16 structural/parity fixes: duplicate Q73; error stem Q85; dictionary stem Q116; double negative Q137; figure labels Q33/Q71/Q131; Assamese glosses Q0/Q42/Q53/Q72/Q84/Q103/Q121/Q134/Q135.",
+    "145 explanations rewritten/expanded to clear tautology and length checks."
+  ]
+}

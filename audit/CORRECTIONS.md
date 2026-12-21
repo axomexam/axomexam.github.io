@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 631 | 363 | 29050 | 1104 | 7011 | 22828 | 1045 |
+| 641 | 363 | 30465 | 1155 | 7091 | 23767 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -642,6 +642,16 @@ every change, question by question with the old text and the new text, is in
 | 619 | `question-003.json` | 2 | 0 | 1 | 1 | 0 |
 | 619 | `question-002.json` | 1 | 0 | 1 | 1 | 0 |
 | 620 | `question-001.json` | 170 | 13 | 9 | 74 | 0 |
+| 621 | `question-001.json` | 200 | 3 | 7 | 69 | 0 |
+| 622 | `question-001.json` | 200 | 11 | 8 | 117 | 0 |
+| 623 | `question-002.json` | 4 | 0 | 1 | 1 | 0 |
+| 624 | `question-001.json` | 200 | 3 | 2 | 86 | 0 |
+| 625 | `question-002.json` | 11 | 0 | 0 | 3 | 0 |
+| 626 | `question-001.json` | 200 | 11 | 0 | 84 | 0 |
+| 627 | `set-1.json` | 150 | 7 | 11 | 141 | 0 |
+| 628 | `set-10.json` | 150 | 7 | 16 | 149 | 0 |
+| 629 | `set-2.json` | 150 | 7 | 19 | 144 | 0 |
+| 630 | `set-3.json` | 150 | 2 | 16 | 145 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -1974,6 +1984,38 @@ _no note recorded_
 _no note recorded_
 
 **Batch 620 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 621 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 622 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 624 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 626 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 627 — `set-1.json`**
+
+_no note recorded_
+
+**Batch 628 — `set-10.json`**
+
+_no note recorded_
+
+**Batch 629 — `set-2.json`**
+
+_no note recorded_
+
+**Batch 630 — `set-3.json`**
 
 _no note recorded_
 

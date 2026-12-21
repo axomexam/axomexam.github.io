@@ -1,0 +1,41 @@
+{
+  "batch": 629,
+  "file": "data/exam-mock-sets/adre-grade-3/set-2.json",
+  "date": "2026-12-20",
+  "mode": "150-question deep check: direct calculation for maths/reasoning, standard facts for English/history, Wikipedia/news records for Assam and India facts",
+  "summary": {
+    "scanned": 150,
+    "wrong_key": 2,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 19,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 146,
+    "factual_wrong": 7,
+    "structural_fixes": 19,
+    "total_corrections": 146,
+    "explanation_rewrites": 144,
+    "already_correct": 4,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "150/150",
+    "gate": "PASS 150/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A36 B40 C44 D30",
+      "after": "A36 B39 C44 D31"
+    },
+    "removal": "150->150, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "4 OK, 0 ANSWER, 146 NOENTRY",
+    "verified_rows": 150,
+    "verified_quotes": "3 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "7 factual/logic fixes: Q4, Q50, Q92, Q95, Q103, Q116, Q129.",
+    "19 structural/parity fixes: error stems Q112/Q119/Q126; corrupted Q35/Q137; negative Q58; figure labels Q16/Q73; Assamese glosses Q2/Q9/Q17/Q37/Q44/Q53/Q55/Q91/Q95/Q109/Q135/Q145.",
+    "144 explanations rewritten/expanded to clear tautology and length checks."
+  ]
+}

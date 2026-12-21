@@ -1,0 +1,42 @@
+{
+  "batch": 626,
+  "file": "data/current-affairs/summits-conferences/question-001.json",
+  "date": "2026-12-20",
+  "mode": "200-question deep check against official summit pages, PIB releases, UN/UNESCO pages and contemporaneous reports",
+  "summary": {
+    "scanned": 200,
+    "wrong_key": 8,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 84,
+    "factual_wrong": 11,
+    "structural_fixes": 0,
+    "total_corrections": 84,
+    "explanation_rewrites": 84,
+    "already_correct": 116,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "200/200",
+    "gate": "PASS 200/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "200->200, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "3 OK, 0 ANSWER, 197 NOENTRY",
+    "verified_rows": 200,
+    "verified_quotes": "2 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "8 answer keys corrected: Q5/Q43/Q56/Q79/Q95/Q112/Q123/Q195.",
+    "3 fake-event stems replaced: Q68/Q117/Q152-adjacent explanations; Q152 also corrected from five to four new BRICS members.",
+    "73 short explanations expanded.",
+    "File was compact JSON in HEAD; normalized to indent=2 for the FORMAT gate."
+  ]
+}

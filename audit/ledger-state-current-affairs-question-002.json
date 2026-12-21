@@ -1,0 +1,40 @@
+{
+  "batch": 625,
+  "file": "data/current-affairs/state-current-affairs/question-002.json",
+  "date": "2026-12-20",
+  "mode": "11-question deep check against Assam Cabinet decisions and contemporaneous reports, November-December 2026",
+  "summary": {
+    "scanned": 11,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 0,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 3,
+    "factual_wrong": 0,
+    "structural_fixes": 0,
+    "total_corrections": 3,
+    "explanation_rewrites": 3,
+    "already_correct": 8,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "11/11",
+    "gate": "PASS 11/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "11->11, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "0 OK, 0 ANSWER, 11 NOENTRY",
+    "verified_rows": 11,
+    "verified_quotes": "0 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "No wrong answer keys.",
+    "3 explanations improved to name the keyed answer explicitly: Q2 IARI, Q4 Rs 200 crore, Q10 Karbi Anglong Day."
+  ]
+}

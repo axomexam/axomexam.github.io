@@ -1,0 +1,48 @@
+{
+  "batch": 623,
+  "file": "data/current-affairs/sports/question-002.json",
+  "questions": 4,
+  "verified_on": "2026-12-20",
+  "method": "Wikipedia India at the 2026 Summer Youth Olympics plus contemporaneous ANI/Olympics reports; all four keys checked.",
+  "confirmed": [
+    {
+      "q": 0,
+      "source": "https://en.wikipedia.org/wiki/India_at_the_2026_Summer_Youth_Olympics",
+      "quote": "",
+      "answer": "10 medals - 2 gold, 3 silver and 5 bronze",
+      "logic": "The medal table on the page totals 2 gold, 3 silver and 5 bronze, for 10 medals; the 2018 edition had 13."
+    },
+    {
+      "q": 1,
+      "source": "https://en.wikipedia.org/wiki/India_at_the_2026_Summer_Youth_Olympics",
+      "quote": "Ambekar Meetei",
+      "answer": "Gunjan (girls' 48 kg) and Ambekar Meetei (boys' 50 kg)",
+      "logic": "Gunjan and Ambekar Meetei won the two boxing golds, India’s first at the Youth Olympics."
+    },
+    {
+      "q": 2,
+      "source": "https://en.wikipedia.org/wiki/India_at_the_2026_Summer_Youth_Olympics",
+      "quote": "first Indian player to win multiple medals",
+      "answer": "Dhinidhi Desinghu",
+      "logic": "Dhinidhi Desinghu won bronze in the 100 m and 200 m freestyle, becoming the first Indian with multiple medals at one Youth Olympics."
+    },
+    {
+      "q": 3,
+      "source": "https://en.wikipedia.org/wiki/India_at_the_2026_Summer_Youth_Olympics",
+      "quote": "first Indian woman to win a medal at the Youth Olympics",
+      "answer": "Tanvi Patri",
+      "logic": "Tanvi Patri won silver in girls’ singles, the first Youth Olympics medal by an Indian woman; she lost the final to Zhang Yi Xin."
+    }
+  ],
+  "corrected": [
+    {
+      "q": 1,
+      "was": "Gunjan (girls’ 48 kg) and Lairenlakpam Ambekar Meetei (boys’ 50 kg)",
+      "now": "Gunjan (girls' 48 kg) and Ambekar Meetei (boys' 50 kg)",
+      "source": "https://en.wikipedia.org/wiki/India_at_the_2026_Summer_Youth_Olympics",
+      "quote": "Ambekar Meetei",
+      "why": "The source uses the short form Ambekar Meetei; the full name stays in the explanation."
+    }
+  ],
+  "unverified": []
+}
