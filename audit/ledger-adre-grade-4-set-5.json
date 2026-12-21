@@ -1,0 +1,43 @@
+{
+  "batch": 642,
+  "file": "data/exam-mock-sets/adre-grade-4/set-5.json",
+  "date": "2026-12-20",
+  "mode": "135-question deep check: arithmetic recomputed, grammar rules applied, figure geometry inspected, Assam/India facts checked against Wikipedia",
+  "summary": {
+    "scanned": 135,
+    "wrong_key": 2,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 26,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 30,
+    "factual_wrong": 4,
+    "structural_fixes": 26,
+    "total_corrections": 30,
+    "explanation_rewrites": 134,
+    "already_correct": 105,
+    "removed": 0,
+    "rebalanced": 3,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 135/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A33 B31 C39 D32",
+      "after": "A34 B34 C34 D33"
+    },
+    "removal": "135->135, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "4 OK, 0 ANSWER, 131 NOENTRY",
+    "verified_rows": 135,
+    "verified_quotes": "4 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Q30 doctrine mismatch: Anekantavada is many-sidedness.",
+    "Q37 364->365 days in 2023.",
+    "Q42 Gokhale/Ranade->Tilak as DES founder.",
+    "Q130 Assam->Arunachal Pradesh for Golden Pagoda.",
+    "Q106 rebuilt so only PART can be formed; 134 explanations rewritten."
+  ]
+}
