@@ -1,0 +1,42 @@
+{
+  "batch": 656,
+  "file": "data/exam-mock-sets/assam-police-si/set-9.json",
+  "date": "2026-12-20",
+  "mode": "100-question deep check: arithmetic recomputed, Assam/India facts checked against Wikipedia, figure geometry measured",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 9,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 2,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 11,
+    "factual_wrong": 9,
+    "structural_fixes": 2,
+    "total_corrections": 11,
+    "explanation_rewrites": 97,
+    "already_correct": 89,
+    "removed": 0,
+    "rebalanced": 23,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A41 B20 C15 D24",
+      "after": "A25 B25 C25 D25"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 0 ANSWER, 99 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "Nine figure placeholders replaced with 8, D, 5, 150, Green, 24, Figure C, 32 and 216.",
+    "Q79 blank options labelled A-D; key Figure C.",
+    "Q4 PIL wording narrowed; Q97 answer leakage rebuilt.",
+    "23 options rebalanced; 97 explanations rewritten."
+  ]
+}
