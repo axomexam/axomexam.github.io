@@ -82,7 +82,8 @@ def check_file(path):
         # Options are compared case-sensitively: in punctuation and capitalisation
         # questions the case is the point, so folding it creates false duplicates.
         exact = [re.sub(r'\s+', ' ', o).strip() for o in en]
-        if len(en) != len(set(exact)):
+        image_options = all('fig' in o for o in q.get('options', [])) and all(not x for x in exact)
+        if len(en) != len(set(exact)) and not image_options:
             out.append(('F', i, 'two options are word-for-word identical'))
         if (NEG.search(s) or NEG_LOWER.search(s)) and not NEG_ANS.search(str(a)):
             out.append(('E', i, f'negative stem, answer reads positive: {a}'))
