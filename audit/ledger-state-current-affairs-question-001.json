@@ -1,0 +1,42 @@
+{
+  "batch": 624,
+  "file": "data/current-affairs/state-current-affairs/question-001.json",
+  "date": "2026-12-20",
+  "mode": "200-question deep check against state/central government releases, event records and contemporaneous reports",
+  "summary": {
+    "scanned": 200,
+    "wrong_key": 3,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 2,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 89,
+    "factual_wrong": 3,
+    "structural_fixes": 2,
+    "total_corrections": 89,
+    "explanation_rewrites": 86,
+    "already_correct": 111,
+    "removed": 0,
+    "rebalanced": 0,
+    "blind_reaudit": "200/200",
+    "gate": "PASS 200/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "not applicable: list schema, no options",
+      "after": "not applicable: list schema, no options"
+    },
+    "removal": "200->200, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
+    "deep_check": "1 OK, 0 ANSWER, 199 NOENTRY",
+    "verified_rows": 200,
+    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "3 factual answer/stem fixes: Q0 (Asom, not Assam), Q9 (Rs 16,000, not Rs 15,000), Q123 (70th, not 79th).",
+    "2 structural fixes: Q56 spelling Kumbalanghi; Q113 voucher -> cash assistance.",
+    "84 explanations expanded to meet the 90/70-character floor.",
+    "File was compact JSON in HEAD; normalized to indent=2 so audit_file.py FORMAT check passes."
+  ]
+}
