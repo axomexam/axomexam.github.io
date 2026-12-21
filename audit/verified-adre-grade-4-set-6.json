@@ -3,7 +3,7 @@
   "file": "data/exam-mock-sets/adre-grade-4/set-6.json",
   "questions": 135,
   "verified_on": "2026-12-20",
-  "method": "All 135 keys checked one by one: arithmetic recomputed, grammar rules applied, figure geometry inspected, and Assam/India facts checked against Wikipedia. One unsupported title claim reworded; 30 structural/parity fixes; 5 options rebalanced.",
+  "method": "All 135 keys checked one by one: arithmetic recomputed, grammar rules applied, figure geometry inspected, and Assam/India facts checked against Wikipedia. One wrong figure key, two Jnanpith overclaims and one unsupported title claim corrected; 30 structural/parity fixes; 5 options rebalanced.",
   "confirmed": [
     {
       "q": 0,
@@ -48,13 +48,6 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 6,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Mamoni Raisom Goswami",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 7,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -70,10 +63,10 @@
     },
     {
       "q": 9,
-      "source": "local reasoning or standard reference",
+      "source": "local figure geometry",
       "quote": "",
-      "answer": "Figure 3",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
+      "answer": "Figure 4",
+      "logic": "The stem circles have radii 28.29, 47.14 and 66 in a 200-wide viewBox; halved they are 14.1, 23.6 and 33, and only option 4 has radius 34, so the outer circle is the embedded one."
     },
     {
       "q": 10,
@@ -678,13 +671,6 @@
       "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
     },
     {
-      "q": 97,
-      "source": "local reasoning or standard reference",
-      "quote": "",
-      "answer": "Birendra Kumar Bhattacharyya",
-      "logic": "Key checked by direct calculation, grammar rule, figure geometry or the standard fact named in the explanation."
-    },
-    {
       "q": 98,
       "source": "local reasoning or standard reference",
       "quote": "",
@@ -946,12 +932,28 @@
   ],
   "corrected": [
     {
+      "q": 6,
+      "was": "Jnanpith said to be awarded for the novel",
+      "now": "writer of the novel who also won the Jnanpith",
+      "source": "https://en.wikipedia.org/wiki/Mamoni_Raisom_Goswami",
+      "quote": "Jnanpith Award",
+      "why": "The Jnanpith is for overall literary contribution, not a single novel."
+    },
+    {
       "q": 21,
       "was": "Pushyavarman keyed for the title Maharajadhiraja, which the article attributes to Mahendravarman",
       "now": "Pushyavarman as founder of the Varman dynasty",
       "source": "https://en.wikipedia.org/wiki/Varman_dynasty",
       "quote": "established by Pushyavarman",
       "why": "The title claim was not supported for Pushyavarman; the founder fact is."
+    },
+    {
+      "q": 97,
+      "was": "Jnanpith said to be awarded for the novel",
+      "now": "writer of the novel who also won the Jnanpith",
+      "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+      "quote": "Jnanpith",
+      "why": "The Jnanpith is for overall literary contribution, not a single novel."
     }
   ],
   "bulk_corrections": [

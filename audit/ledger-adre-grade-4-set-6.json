@@ -5,18 +5,18 @@
   "mode": "135-question deep check: arithmetic recomputed, grammar rules applied, figure geometry inspected, Assam/India facts checked against Wikipedia",
   "summary": {
     "scanned": 135,
-    "wrong_key": 0,
+    "wrong_key": 1,
     "unsourced_claim": 1,
     "wrong_figure": 0,
     "structural": 30,
     "duplicate_fact": 0,
     "over_claim": 0,
-    "defects_total": 31,
-    "factual_wrong": 1,
+    "defects_total": 34,
+    "factual_wrong": 4,
     "structural_fixes": 30,
-    "total_corrections": 31,
+    "total_corrections": 34,
     "explanation_rewrites": 133,
-    "already_correct": 104,
+    "already_correct": 101,
     "removed": 0,
     "rebalanced": 5,
     "blind_reaudit": "21/21",
@@ -28,15 +28,16 @@
     },
     "removal": "135->135, 0 questions/options removed",
     "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS",
-    "deep_check": "1 OK, 0 ANSWER, 134 NOENTRY",
+    "deep_check": "3 OK, 0 ANSWER, 132 NOENTRY",
     "verified_rows": 135,
-    "verified_quotes": "1 OK, 0 PART, 0 MISS, 0 ERR",
+    "verified_quotes": "3 OK, 0 PART, 0 MISS, 0 ERR",
     "unverified": "none new; the global unverified_check backlog is unchanged"
   },
   "notes": [
+    "Q9 embedded figure keyed inner circle; only option 4 matches the outer circle (radius 33).",
+    "Q6 and Q97 said the Jnanpith was given for a single novel; reworded to writer plus overall award.",
     "Q21 title Maharajadhiraja reworded to the documented founder fact.",
     "Structural: Q0, Q12, Q80, Q108 and figure/LANG labels.",
-    "Q73 Assamese explanation expanded.",
     "5 options rebalanced; 133 explanations rewritten."
   ]
 }

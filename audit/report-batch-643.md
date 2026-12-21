@@ -243,3 +243,11 @@ in English and Assamese) before the batch is reported as finished.
 - Gate **PASS 135/0**; crosscheck **A0 C0 E0 F0**; removal **135 -> 135**.
 - Deep check **1 OK, 0 ANSWER, 134 NOENTRY**; quote check **1 OK, 0 MISS/ERR**.
 - Positions **A34 B34 C34 D33**, PASS; blind **21/21**.
+
+## Recheck — the embedded-circle key and two Jnanpith overclaims
+
+A second pass over every figure and every literary award found three more defects. **Q9** keyed the inner circle as “embedded” in a figure of three concentric circles; measured against the option scale the stem radii are 14.1, 23.6 and 33, and only option 4 (radius 34) reproduces one of them, so the key moved to option 4. **Q6** and **Q97** said the Jnanpith was given “for the novel” *Dontal Hatir Une Khowa Howdah* and *Mrityunjay*; the Jnanpith is for overall literary contribution, so both stems now ask who wrote the novel and also won the award. With these, batch 643 has **4 factual defects, 1 wrong key, 30 structural fixes and 34 corrections**.
+
+- Gate **PASS 135/0**; crosscheck **A0 C0 E0 F0**; removal **135 -> 135**.
+- Deep check **3 OK, 0 ANSWER, 132 NOENTRY**; quote check **3 OK, 0 MISS/ERR**.
+- Positions **A34 B34 C33 D34**, PASS; blind **21/21**.

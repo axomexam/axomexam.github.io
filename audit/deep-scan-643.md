@@ -1,11 +1,14 @@
 # Batch 643 deep scan — exam-mock-sets/adre-grade-4/set-6.json
 
-135 questions. One unsupported title claim and 30 structural/parity defects were fixed; 133 explanations rewritten and 5 options rebalanced. No question or option removed.
+135 questions. One wrong figure key, two Jnanpith overclaims, one unsupported title claim and 30 structural/parity defects were fixed; 133 explanations rewritten and 5 options rebalanced. No question or option removed.
 
-## Factual fix
+## Factual fixes
 
 | Q | Problem | Fix |
 |---:|---|---|
+| 9 | Keyed the **inner** circle as the embedded figure, but the option radii are 25.5, 4.25, 12.75 and 34 while the stem circles scale to 14.1, 23.6 and 33 | key now **option 4**, the outer circle |
+| 6 | Said the Jnanpith was awarded **for the novel**; the award is for overall contribution | stem now asks who wrote the novel **and also won** the Jnanpith |
+| 97 | Same Jnanpith overclaim for *Mrityunjay* | reworded the same way |
 | 21 | Pushyavarman keyed for the title **Maharajadhiraja**; the article attributes that title to Mahendravarman | stem now asks who **founded the Varman dynasty**, Pushyavarman |
 
 ## Structural fixes
@@ -22,7 +25,7 @@
 - Crosscheck: **A0 C0 E0 F0**.
 - No removal: **135 -> 135 PASS**.
 - Verified coverage: **PASS, missing=[] extra=[]**.
-- Deep check: **1 OK, 0 ANSWER, 134 NOENTRY**.
-- Quote check: **1 OK, 0 MISS/ERR**.
+- Deep check: **3 OK, 0 ANSWER, 132 NOENTRY**.
+- Quote check: **3 OK, 0 MISS/ERR**.
 - Positions: **A34 B34 C34 D33**, PASS.
 - Blind re-audit: **21/21**.
