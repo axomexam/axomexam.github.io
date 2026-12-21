@@ -7,6 +7,8 @@
 | Q | Problem | Fix |
 |---:|---|---|
 | 39 | “earliest known mention of Assam's geography” credited to Bhaskaravarman without tying it to a source | now asks which king's kingdom Xuanzang described — **Bhaskaravarman** |
+| 64 | Jiri river source keyed to “Barail hills”, but the documented source is **Dima Hasao district** | stem now asks the district; option and explanation corrected |
+| 110 | “Kaimur is the highest peak of Kaimur Range”, not supported by the page | now asks the documented identity — **Kaimur Range is the eastern portion of the Vindhya Range** |
 | 127 | “earliest mention of Assamese handicrafts” credited to Brahmapala, unsourced | now asks the **last Pala king** — **Sandhya** |
 
 ## Stem/option parity fixes

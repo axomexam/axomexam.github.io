@@ -223,3 +223,8 @@ in English and Assamese) before the batch is reported as finished.
 - Deep check: **2 OK, 0 ANSWER, 148 NOENTRY**; quote check **2 OK, 0 MISS/ERR**.
 - Positions: **A50 B30 C39 D31**, PASS.
 - The global duplicate, superlative and unverified backlogs are unchanged.
+
+
+## Deep recheck (same batch)
+
+A second pass found two more factual defects. **Q64** keyed the Jiri river’s source to “Barail hills”, but the documented source is **Dima Hasao district**. **Q110** claimed “Kaimur is the highest peak of Kaimur Range”, a statement the range’s page does not support; it now asks the documented identity, **Kaimur Range as the eastern portion of the Vindhya Range**. Gate still PASS 150/0; crosscheck A0 C0 E0 F0; deep check 4 OK / 0 ANSWER; quote check 4 OK.
