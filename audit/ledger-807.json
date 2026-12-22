@@ -1,0 +1,29 @@
+{
+ "batch": 807,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Compliant second pass, rows 21-80. Every row carries the item quoted, its key, the test applied to that item's own words and each rejected option with the reason it fails - no row reuses another row's reasoning.",
+ "summary": {
+  "scanned": 80,
+  "wrong_key": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "total_corrections": 0,
+  "already_correct": 80,
+  "removed": 0,
+  "gate": "scan_quality PASS: 81 rows, 0 duplicated reasoning cells",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "explanation_gate": "PASS 380/380",
+  "removal": "380->380",
+  "second_pass_rows": "81 / 380"
+ },
+ "defects": [],
+ "notes": [
+  "**Sixty new rows written with distinct reasoning** - Krishna/Pennar/Narmada/Tapti/Mahanadi/Kaveri dedications, the Indus tributaries (Beas, Sutlej, Ravi, Chenab, Jhelum), the Ganga tributaries (Ghaghara, Gandak, Kosi, Son, Chambal, Betwa) and the five dams.",
+  "**No new wrong key in 21-80**, but rows 27 and 74 already carry the batch-805 corrections, so the pass validates them rather than re-finding them.",
+  "**Remaining rows: 299** (81-379)."
+ ]
+}

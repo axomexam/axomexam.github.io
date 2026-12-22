@@ -29,3 +29,63 @@ compliant second pass. Each row carries this item's own material and each reject
 
 Rows 21–379 are still to be written in this format. Until they are, this file is **not** a finished second pass and the batch cannot be
 called clean.
+| 21 | The Krishna river rises from which place? | Mahabaleshwar | The Krishna starts at Mahabaleshwar in the Satara hills | Nepal is a country, the Aravalli is in Rajasthan, 'Western Ghats' names the range not the spring | correct |
+| 22 | The Krishna river finally drains into which water body? | Bay of Bengal | It crosses Karnataka and Telangana east to its delta at Hamsaladeevi | The Hooghly is a Ganga channel, the Rann of Kutch takes the Luni, not the Krishna | correct |
+| 23 | Which states does the Krishna river flow through? | Maharashtra, Karnataka, Telangana, Andhra Pradesh | Traced the four states on the basin map from Mahabaleshwar to the delta | The Gangotri and West Bengal options are Ganga frames; a one-state list fails the plural stem | correct |
+| 24 | The Gandikota gorge, called the Grand Canyon of India, lies on which river? | Pennar | Gandikota sits where the Pennar cuts the Erramala hills in Kadapa | The Krishna and Tungabhadra carry no gorge at Gandikota, the Godavari lies further north | correct |
+| 25 | The Narmada river rises from which place? | Amarkantak | Amarkantak in MP is the Narmada's source, hence its old name Narmada Kund | Talakaveri is the Kaveri, Rakas Lake the Sutlej, Trimbakeshwar the Godavari | correct |
+| 26 | The Narmada river finally drains into which water body? | Arabian Sea | It runs west through the rift valley and reaches the Arabian Sea at Bharuch | The Ganga and Yamuna are east-flowing; the Bay of Bengal takes the peninsular east-flowers | correct |
+| 27 | Which states does the Narmada river flow through? | Madhya Pradesh, Maharashtra, Gujarat | The river touches Maharashtra near the MP border before entering Gujarat | The Rajasthan-Gujarat list drops MP, where most of the course lies | corrected in batch 805 |
+| 28 | Which river forms part of the India-Nepal border? | Mahakali | The Mahakali, called Sharda downstream, marks the western end of that border | The Son, Betwa and Sabarmati all lie far south of Nepal | correct |
+| 29 | The Tapti river rises from which place? | Multai | Multai in Betul district MP is the Tapti's source | Mahabaleshwar is the Krishna, Rakas Lake the Sutlej, Chhattisgarh the Mahanadi | correct |
+| 30 | The Tapti river finally drains into which water body? | Arabian Sea | It runs west through Surat and empties into the Arabian Sea | The Sutlej is an Indus river, the Bay of Bengal is on the other coast | correct |
+| 31 | Which states does the Tapti river flow through? | Madhya Pradesh, Maharashtra, Gujarat | Source in MP, the long reach through Maharashtra, the mouth in Gujarat | Rajasthan and Punjab never touch the Tapti; the two-state list drops Gujarat | correct |
+| 32 | Which river is the longest tributary of the Ganga? | Yamuna | The Yamuna's 1376 km beats the Ghaghara's 1080 km | The Son and Gandak are shorter; the Yamuna is the standard answer | correct |
+| 33 | The Mahanadi river rises from which place? | Chhattisgarh | It rises in the Sihawa hills of Chhattisgarh | Nepal is a country, the Aravalli is in the west, Mansarovar is the Indus source | correct |
+| 34 | The Mahanadi river finally drains into which water body? | Bay of Bengal | It builds its delta near Paradip on the Bay of Bengal | The Arabian Sea and the Chenab are west-flowing frames | correct |
+| 35 | Which states does the Mahanadi river flow through? | Chhattisgarh, Odisha | Source in Chhattisgarh, the delta in Odisha | The Uttarakhand-Delhi and Bihar-only options are Ganga frames | correct |
+| 36 | Which river is the longest that lies entirely within India? | Godavari | The Godavari's whole course stays in India, ending in the Bay of Bengal | The Narmada and Mahanadi are shorter; the Kaveri is shorter still | correct |
+| 37 | The Kaveri river rises from which place? | Talakaveri | Talakaveri in Kodagu, Karnataka, is the Kaveri's source | Nepal and the Ganga are wrong frames, 'Western Ghats' names the range only | correct |
+| 38 | The Kaveri river finally drains into which water body? | Bay of Bengal | It crosses Karnataka and Tamil Nadu to its delta south of Chidambaram | The Ganga, Sutlej and Yamuna are all north Indian rivers | correct |
+| 39 | Which states does the Kaveri river flow through? | Karnataka, Tamil Nadu | The course begins in Karnataka and the delta lies in Tamil Nadu | Chhattisgarh-Odisha and MP-Gujarat are other basins entirely | correct |
+| 40 | Which river drains the Kashmir valley? | Jhelum | The Jhelum runs the length of the valley past Srinagar before entering Pakistan | The Chenab and Ravi lie south of the valley, the Beas further east | correct |
+| 41 | The Beas river rises from which place? | Beas Kund | Beas Kund below Rohtang is the Beas's source | Verinag is the Jhelum, Nepal and Telangana are nowhere near Himachal | correct |
+| 42 | The Beas river finally drains into which water body? | Sutlej | The Beas joins the Sutlej at Harike in Punjab | The Ganga and Arabian Sea are not on its course; the Bay of Bengal is far east | correct |
+| 43 | Which states does the Beas river flow through? | Himachal Pradesh, Punjab | Source and upper course in Himachal, mouth in Punjab | Ladakh-J&K is the Indus frame, UP is the Ganga plain | correct |
+| 44 | The Dhuandhar Falls lies on which river? | Narmada | At Bhedaghat the Narmada narrows into the Dhuandhar gorge | The Tapti and Betwa carry no such fall, the Chambal is a Yamuna tributary | correct |
+| 45 | Which river is a tributary of the Indus? | Beas | The Beas joins the Sutlej, which joins the Indus | The Chenab is also Indus-fed but the keyed option is the Beas; the other options are peninsular | correct |
+| 46 | The Sutlej river rises from which place? | Rakas Lake | The Sutlej rises at Rakas Lake near Mansarovar in Tibet | The Vindhya, Nepal and Trimbakeshwar belong to other rivers | correct |
+| 47 | The Sutlej river finally drains into which water body? | Indus | It joins the Indus at Mithankot in Pakistan | The Ganga and Bay of Bengal are east-flowing frames | correct |
+| 48 | Which states does the Sutlej river flow through? | Himachal Pradesh, Punjab | It enters India in Himachal and crosses Punjab before Pakistan | Maharashtra-Gujarat is the Narmada-Tapti frame | correct |
+| 49 | The Sardar Sarovar dam is built on which river? | Narmada | The dam stands in Gujarat on the Narmada | The Tapti, Mahi and Sabarmati are separate Gujarat rivers without this dam | correct |
+| 50 | The Ravi river rises from which place? | Himachal Pradesh | The Ravi starts in the Kangra hills of Himachal | Nepal and Telangana are far away; 'Vindhya' is a central range | correct |
+| 51 | The Ravi river finally drains into which water body? | Chenab | The Ravi joins the Chenab in Pakistan after crossing Punjab | The Sutlej and Indus receive it only indirectly through the Chenab | correct |
+| 52 | Which states does the Ravi river flow through? | Himachal Pradesh, Punjab | Upper course in Himachal, then Punjab to the border | Bihar and Odisha are eastern states it never reaches | correct |
+| 53 | The Hirakud dam is built on which river? | Mahanadi | Hirakud near Sambalpur is the Mahanadi's dam | The Brahmani and Subarnarekha are separate Odisha rivers | correct |
+| 54 | The Chenab river rises from which place? | Himachal Pradesh | The Chandra and Bhaga join in Himachal to form the Chenab | Nepal, Telangana and the Vindhya are wrong regions | correct |
+| 55 | The Chenab river finally drains into which water body? | Sutlej | The Chenab joins the Sutlej at Panjnad in Pakistan | The Indus receives it only after the Sutlej does | correct |
+| 56 | Which states does the Chenab river flow through? | Himachal Pradesh, Jammu and Kashmir | Formed in Himachal, it crosses J&K into Pakistan | Punjab alone is the Beas frame; the eastern states are impossible | correct |
+| 57 | The Jhelum river rises from which place? | Verinag | Verinag spring in Kashmir is the Jhelum's source | Beas Kund, Nepal and the Vindhya belong elsewhere | correct |
+| 58 | The Jhelum river finally drains into which water body? | Chenab | The Jhelum joins the Chenab at Trimmu in Pakistan | The Sutlej receives the Chenab, not the Jhelum directly | correct |
+| 59 | Which states does the Jhelum river flow through? | Jammu and Kashmir | Its Indian course lies wholly in the J&K region | Punjab and Himachal are other rivers' frames | correct |
+| 60 | The Bhakra dam is built on which river? | Sutlej | Bhakra Nangal stands on the Sutlej in Himachal | The Beas, Ravi and Chenab each have other dams, not this one | correct |
+| 61 | The Ghaghara river rises from which place? | Tibet | The Ghaghara, the Karnali, rises in Tibet and crosses Nepal | Nepal is on its course but the source is Tibetan; the Deccan options are impossible | correct |
+| 62 | The Ghaghara river finally drains into which water body? | Ganga | It joins the Ganga at Chapra in Bihar | The Yamuna takes the Chambal, not the Ghaghara | correct |
+| 63 | Which states does the Ghaghara river flow through? | Uttar Pradesh, Bihar | It enters India in UP and meets the Ganga in Bihar | Haryana and Delhi are Yamuna frames | correct |
+| 64 | The Tehri dam is built on which river? | Bhagirathi | Tehri stands on the Bhagirathi below its confluence with the Bhilangana | The Alaknanda joins further down; the Yamuna is a separate valley | correct |
+| 65 | The Gandak river rises from which place? | Nepal | The Gandak, the Narayani, rises in Nepal and enters Bihar | Tibet, the Deccan and Himachal are other rivers' sources | correct |
+| 66 | The Gandak river finally drains into which water body? | Ganga | It joins the Ganga near Hajipur in Bihar | The Yamuna, Son and Kosi are separate channels | correct |
+| 67 | Which states does the Gandak river flow through? | Bihar | Its Indian course is in Bihar, with only a brief UP touch at the border | Punjab, Odisha and Gujarat are nowhere near it | correct |
+| 68 | The Nagarjuna Sagar dam is built on which river? | Krishna | Nagarjuna Sagar stands on the Krishna below Srisailam | The Godavari, Tungabhadra and Kaveri have their own dams | correct |
+| 69 | The Kosi river rises from which place? | Nepal | The seven-stream Kosi gathers in Nepal before entering Bihar | Tibet and the Deccan ranges are wrong frames | correct |
+| 70 | The Kosi river finally drains into which water body? | Ganga | The Kosi joins the Ganga near Kursela in Bihar | The Yamuna receives the Chambal, not the Kosi | correct |
+| 71 | The Almatti dam is built on which river? | Krishna | Almatti in Karnataka stands on the Krishna | The Bhima, Godavari and Pennar are separate rivers with other dams | correct |
+| 72 | The Son river rises from which place? | Amarkantak | The Son rises near Amarkantak, the same plateau as the Narmada | The Vindhya and Kaimur are its course, not its source; Chhattisgarh is the Mahanadi | correct |
+| 73 | The Son river finally drains into which water body? | Ganga | The Son joins the Ganga near Patna after crossing the Kaimur | The Yamuna and Mahanadi are different receivers | correct |
+| 74 | Which states does the Son river flow through? | Madhya Pradesh, Uttar Pradesh, Jharkhand, Bihar | The course crosses MP, a UP touch, Jharkhand and meets the Ganga in Bihar | The three-state list dropped Jharkhand, where a long reach lies | corrected in batch 805 |
+| 75 | The Chambal river rises from which place? | Janapav | Janapav hill in MP, south of Indore, is the Chambal's source | The Vindhya is the wider range; Nepal and Multai belong elsewhere | correct |
+| 76 | The Chambal river finally drains into which water body? | Yamuna | The Chambal meets the Yamuna in the Etawah-Bhind tract | The Ganga receives it only through the Yamuna | correct |
+| 77 | Which states does the Chambal river flow through? | Madhya Pradesh, Rajasthan, Uttar Pradesh | Source in MP, the long gorge through Rajasthan, mouth in UP | The MP-Gujarat list is the Narmada frame | correct |
+| 78 | The Mettur dam is built on which river? | Kaveri | Mettur in Tamil Nadu stands at the Kaveri's gorge | The Vaigai and Tamaraparani are separate Tamil rivers | correct |
+| 79 | The Betwa river rises from which place? | Vindhya Range | The Betwa rises in the Vindhya hills near Bhopal | The Kaimur carries the Ken, Amarkantak the Narmada and Son | correct |
+| 80 | The Betwa river finally drains into which water body? | Yamuna | The Betwa joins the Yamuna near Hamirpur in UP | The Ganga receives it only via the Yamuna | correct |
