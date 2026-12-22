@@ -13,7 +13,11 @@ Nothing in this file is closed by saying it is closed. Every line names a number
 
 ## Open — must be finished before the file can be called audited
 
-**rivers-mountains-states is closed (batch 812)**: two passes, 380 scan rows with distinct reasoning, gate PASS, crosscheck A0, positions 95/95/95/95, 8 wrong answers fixed. The other three files still need their compliant second pass.
+**rivers-mountains-states is closed (batch 812)**: two passes, 380 scan rows with distinct reasoning, gate PASS, crosscheck A0, positions 95/95/95/95, 8 wrong answers fixed.
+- `audit/report-batch-794-812.md` is the consolidated report for that file (no per-batch reports were made while it ran - recorded, not hidden).
+- **quotes pending**: the verified file has 380 URLs and 380 logic cells but empty quote cells; `Ganga` returns a stub, the article is `Ganges`.
+
+The other three files still need their compliant second pass.
 
 ### 1. `assam-police/.../assam-history` — **CLOSED (batch 799)**
 - keys read end to end; fixed Q114 Barnadi, Q287 epithet, Q350 nomination, Q21/Q50/Q143/Q278 structural
