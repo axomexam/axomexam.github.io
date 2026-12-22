@@ -1,0 +1,60 @@
+{
+ "batch": 711,
+ "file": "data/exam-mock-sets/extra/dhs-dme/general-english/question-001.json",
+ "date": "2026-12-22",
+ "schema": "list of 101 question objects: id, q, options (en/as), correct, explanation (en/as); synonyms, antonyms, one-word substitution, idioms, grammar (tense, voice, agreement, prepositions, articles), spelling, confusable words",
+ "mode": "101-question deep check in strict mode: every key derived blind (options shuffled, key hidden, seeds 7111-7112) before it was read; 14 keys proved with a Wikipedia quote (atheism, library, paediatrics, bibliophilia, hydrophobia, English articles, mass noun, English plurals, subjunctive, collective noun, neither/nor, vocative comma, ubiquitous, gregarious), the rest settled by applying the grammar rule named in the verified file",
+ "summary": {
+  "scanned": 101,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 2,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 101,
+  "already_correct": 99,
+  "removed": 0,
+  "rebalanced": 78,
+  "blind_reaudit": "101/101 (whole file, not a sample); the blind pass found no wrong key, and after the two stem repairs the keyed texts still match the original option order",
+  "gate": "PASS 101/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A24 B23 C27 D27, longest run 3",
+   "after": "A26 B25 C25 D25, longest run 1"
+  },
+  "removal": "101->101, 0 questions/options removed",
+  "parity": "EN >=100 chars, AS >=100 chars; 160 option strings glossed in Assamese across 40 questions, every option now carries Assamese text and no two options in a question share a gloss",
+  "deep_check": "11 OK, 3 ANSWER, 87 NOENTRY by design; the three ANSWER rows are single-word keys ('an', 'is', 'of') that the page carries inside sentences",
+  "verified_rows": 101,
+  "verified_quotes": "14 OK, 0 PART, 0 MISS, 0 ERR",
+  "unverified": "none in this file"
+ },
+ "defects": [
+  {
+   "q": 38,
+   "kind": "wrong instruction",
+   "was": "'Choose the correct passive sentence' over four active sentences",
+   "now": "'Choose the grammatically correct sentence'",
+   "why": "no option was passive, so the instruction could not be followed; the keyed sentence ('I have been living here since 2010') is the point of the item"
+  },
+  {
+   "q": 95,
+   "kind": "two grammatical options",
+   "was": "'____ of the two answers is correct' with Both / Neither / Either / None",
+   "now": "'____ of the two answers is correct, so the question will be cancelled'",
+   "why": "'Either of the two answers is correct' is also grammatical, so the blank had two defensible answers; the added clause rules out both and leaves 'neither'"
+  }
+ ],
+ "notes": [
+  "A grammar bank's main risk is not a wrong key but two keys: an item where a second option is also grammatical. Only Q95 had that, and it was fixed by adding context rather than by moving the key.",
+  "Q38 was the opposite defect: a stem that asked for a passive while all four options were active, which makes the instruction false even though the keyed sentence is correct.",
+  "The blind pass matched all 101, so no key changed. The stored explanations, however, were one-liners of 20-70 characters that repeated the answer, and 40 questions had untranslated options: 160 option strings were glossed.",
+  "Gloss collisions had to be cleared after glossing: 'what' and 'that' were both 'যি', 'Both' and 'Either' both 'দুয়োটো', and the forms of 'be' shared one gloss. Each now carries a distinct note (person, tense or grammatical role) that does not give the answer away.",
+  "Positions were rebalanced by swapping option objects; the keyed text of every question was asserted unchanged before and after the swap."
+ ]
+}
