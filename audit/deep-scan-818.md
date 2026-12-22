@@ -52,3 +52,83 @@
 | 47 | The idiom 'beat the air' means — | to make efforts in vain | blows struck at empty air land on nothing | the wrong options gloss refusing to listen and reversing a situation | correct |
 | 48 | The idiom 'bed of roses' means — | a comfortable situation | a bed of roses promises ease and no thorns | the wrong options gloss with all one's strength and showing a sign | correct |
 | 49 | The idiom 'beggar description' means — | beyond the power of words to describe | the thing is so extreme that it beggars, that is exhausts, description | the wrong options gloss feeling unwell, mixed fortunes and a person | correct |
+| 50 | The idiom 'behind the scenes' means — | secretly | the work happens behind the stage curtain, unseen by the audience | the distractors gloss a useless possession and public praise | correct |
+| 51 | The idiom 'bell the cat' means — | to take the risk of doing something | the fable has a mouse tie the bell and face the cat's claws | the distractors gloss earned wages and a cheap bargain | correct |
+| 52 | The idiom 'between the devil and the deep sea' means — | between two equal dangers | the sailor must choose the devil on deck or the sea below | the distractors gloss being armed and good behaviour | correct |
+| 53 | The idiom 'bird's eye view' means — | a general view from above | a bird sees the whole field from the sky | the distractors gloss the start of trouble and following someone | correct |
+| 54 | The idiom 'bite the dust' means — | to be defeated or to die | the fallen fighter's mouth is in the dust | the distractors gloss stopping work and a warning | correct |
+| 55 | The idiom 'black sheep' means — | a disreputable member of a group | the black fleece stands out as the bad one in the flock | the distractors gloss nervousness and a quick profit | correct |
+| 56 | The idiom 'blow hot and cold' means — | to change one's attitude repeatedly | the breath is warm one moment and cold the next | the distractors gloss practicality and getting from someone | correct |
+| 57 | The idiom 'blow one's own trumpet' means — | to praise oneself | the trumpeter sounds his own name, not another's | the distractors gloss a silver lining and careful thought | correct |
+| 58 | The idiom 'blue blood' means — | noble birth | the old belief held that noble veins showed blue through pale skin | the distractors gloss something worth thinking about and a dispute | correct |
+| 59 | The idiom 'bone of contention' means — | a subject of dispute | two dogs fight over one bone | the distractors gloss starting a journey and being in difficulty | correct |
+| 60 | The idiom 'break the ice' means — | to start a conversation | the ice of silence is broken so talk can flow | the distractors gloss avoiding trouble and remembering | correct |
+| 61 | The idiom 'bring to book' means — | to punish or question | the offender is brought to the book of accounts and made to answer | the distractors gloss a quick profit and a bargain | correct |
+| 62 | The idiom 'burn the candle at both ends' means — | to waste energy in two directions | a candle lit at both ends melts twice as fast | the distractors gloss escaping difficulty and a truce | correct |
+| 63 | The idiom 'burn the midnight oil' means — | to study late into the night | the lamp oil burns past midnight over the books | the distractors gloss something very easy and recovering | correct |
+| 64 | The idiom 'bury the hatchet' means — | to make peace | the tomahawk is buried instead of used | the distractors gloss avoiding humiliation and understanding | correct |
+| 65 | The idiom 'by and large' means — | generally speaking | the sailing phrase means on the whole course, taking all winds | the distractors gloss beginning from the start and small parts | correct |
+| 66 | The idiom 'by hook or by crook' means — | by fair or unfair means | any hook or crook that brings the branch down will do | the distractors gloss a small visible part and a bargain | correct |
+| 67 | The idiom 'call a spade a spade' means — | to speak plainly and frankly | the tool is named as a spade and not a garden implement | the distractors gloss passing the worst of a crisis and wealth | correct |
+| 68 | The idiom 'carry coals to Newcastle' means — | to do something unnecessary | Newcastle already has coal, so hauling more there is wasted work | the distractors gloss a hidden blessing and a festive day | correct |
+| 69 | The idiom 'cast a slur' means — | to bring disgrace | a slur is a stain cast on a name | the distractors gloss public praise and settling a matter | correct |
+| 70 | The idiom 'cast pearls before swine' means — | to offer something valuable to those who cannot value it | pigs trample pearls because they cannot price them | the distractors gloss a festive day and a task needing strength | correct |
+| 71 | The idiom 'catch a tartar' means — | to meet one's match | the soldier who caught a Tartar found a fighter stronger than himself | the distractors gloss a talented man and a person of no worth | correct |
+| 72 | The idiom 'catch red handed' means — | to catch in the act of doing wrong | the hand is red with the blood or the theft at the moment of the act | the distractors gloss a hidden enemy and a sore subject | correct |
+| 73 | The idiom 'chicken hearted' means — | cowardly | a chicken's heart is small and easily frightened | the distractors gloss rule-following and plain speech | correct |
+| 74 | The idiom 'chip of the old block' means — | a child very like its parent | the chip is cut from the same timber as the block | the distractors gloss clumsiness and a decisive test | correct |
+| 75 | The idiom 'clear the air' means — | to remove misunderstanding | the air is cleared of the storm clouds of doubt | the distractors gloss freshening a room and ending a trip | correct |
+| 76 | The idiom 'cock and bull story' means — | an unbelievable tale | the tale is as absurd as a talking cock and bull | the distractors gloss being free and knowing thoroughly | correct |
+| 77 | The idiom 'come off with flying colours' means — | to succeed brilliantly | the ship comes home with its colours still flying | the distractors gloss immediacy and ill feeling | correct |
+| 78 | The idiom 'cool one's heels' means — | to wait for a long time | the visitor is kept standing until the heels cool | the distractors gloss comfort and description beyond words | correct |
+| 79 | The idiom 'crocodile tears' means — | false tears of sorrow | the crocodile weeps while it eats its prey | the distractors gloss two equal dangers and a general view | correct |
+| 80 | The idiom 'cross swords' means — | to quarrel or fight | two swords crossed means a duel of words or steel | the distractors gloss self-praise and noble birth | correct |
+| 81 | The idiom 'cut a sorry figure' means — | to make a poor impression | the figure cut is a pitiable one in others' eyes | the distractors gloss wasting energy and a truce | correct |
+| 82 | The idiom 'cut the Gordian knot' means — | to solve a difficult problem boldly | Alexander cut the knot he could not untie | the distractors gloss needless work and an insane idea | correct |
+| 83 | The idiom 'dead against' means — | strongly opposed | dead here means utterly, so the opposition is complete | the distractors gloss catching in the act and good health | correct |
+| 84 | The idiom 'die in harness' means — | to die while working | the horse dies still wearing the harness of work | the distractors gloss long waiting and false tears | correct |
+| 85 | The idiom 'dog in the manger' means — | a person who prevents others from enjoying what he cannot use | the dog blocks the hay it cannot eat | the distractors gloss solving a hard problem and bribing | correct |
+| 86 | The idiom 'double dealing' means — | deceitful behaviour | the dealer serves two hands and cheats both | the distractors gloss a scolding and a zero score | correct |
+| 87 | The idiom 'draw the long bow' means — | to exaggerate | the archer claims a shot beyond any bow's range | the distractors gloss entirety and bearing consequences | correct |
+| 88 | The idiom 'dressing down' means — | a severe scolding | the offender is stripped and dressed down in words | the distractors gloss dishonest enrichment and a bargain | correct |
+| 89 | The idiom 'duck's egg' means — | no score at all | the duck's egg is the round zero on the scoreboard | the distractors gloss repeating an act and confusion | correct |
+| 90 | The idiom 'eat humble pie' means — | to apologise humbly | the humble pie of the umbles was the servant's dish of apology | the distractors gloss dismissal from a job and apology refused | correct |
+| 91 | The idiom 'elbow room' means — | enough space to move | the elbows need space before the body can work | the distractors gloss bribery and inexperience | correct |
+| 92 | The idiom 'end in smoke' means — | to come to nothing | the plan burns away leaving only smoke | the distractors gloss obsession and a strong position | correct |
+| 93 | The idiom 'every inch' means — | completely | every inch of the man is measured and all of it is meant | the distractors gloss logical soundness and few words | correct |
+| 94 | The idiom 'face the music' means — | to bear the consequences | the performer must face the band and the audience after a mistake | the distractors gloss good timing and direct opposition | correct |
+| 95 | The idiom 'fair and square' means — | honest and straightforward | the square deal is measured true, with fair on both sides | the distractors gloss dying and relatives | correct |
+| 96 | The idiom 'fall flat' means — | to fail to produce an effect | the joke falls flat on the floor instead of landing | the distractors gloss a weak person and a mild penalty | correct |
+| 97 | The idiom 'far cry' means — | a great distance | the cry is heard from far off, so the gap is wide | the distractors gloss a loud shout and a short delay | correct |
+| 98 | The idiom 'feather one's own nest' means — | to enrich oneself dishonestly | the bird lines its own nest with what it took | the distractors gloss finding fault with a gift and thin excuses | correct |
+| 99 | The idiom 'feel the pulse' means — | to find out the opinion of others | the doctor feels the pulse before prescribing, as the leader tests opinion | the distractors gloss seizing an opportunity and lying | correct |
+| 100 | The idiom 'fight shy of' means — | to avoid | the fighter shies away from the contest | the distractors gloss arguing and feeling proud | correct |
+| 101 | The idiom 'fish in troubled waters' means — | to take advantage of disturbance | the fisher nets best where the water is muddied | the distractors gloss hard work in difficulty and plain dealing | correct |
+| 102 | The idiom 'fly off the handle' means — | to lose one's temper suddenly | the axe head flies off its handle without warning | the distractors gloss something one likes and thoroughness | correct |
+| 103 | The idiom 'follow suit' means — | to do the same thing | the card player follows the suit led | the distractors gloss pleasing the crowd and acting apart | correct |
+| 104 | The idiom 'fool's paradise' means — | a state of happiness based on false hope | the fool lives in a garden that does not exist | the distractors gloss secret influence and a strong stand | correct |
+| 105 | The idiom 'for good' means — | permanently | the good here means the final state, for ever | the distractors gloss heavy rain and excess | correct |
+| 106 | The idiom 'from hand to mouth' means — | with just enough for immediate needs | each day's food passes from hand straight to mouth | the distractors gloss violent behaviour and acting against | correct |
+| 107 | The idiom 'get on like a house on fire' means — | to become friends quickly | the friendship spreads as fast as fire through a house | the distractors gloss avoiding sides and suspecting | correct |
+| 108 | The idiom 'get the sack' means — | to be dismissed from a job | the worker's bag and tools are handed back at dismissal | the distractors gloss holding one's stand and a bargain | correct |
+| 109 | The idiom 'gift of the gab' means — | the ability to speak fluently | the gab is the mouth, and the gift is fluency | the distractors gloss talking about work and boasting | correct |
+| 110 | The idiom 'give a wide berth' means — | to keep away from | the sailor leaves a wide berth so the ships do not collide | the distractors gloss helping through difficulty and forgiving | correct |
+| 111 | The idiom 'give the cold shoulder' means — | to treat with indifference | the shoulder is turned coldly away from the visitor | the distractors gloss winning and regretting | correct |
+| 112 | The idiom 'go to the wall' means — | to be defeated or ruined | the weaker is pushed against the wall | the distractors gloss forgetting quarrels and coming to terms | correct |
+| 113 | The idiom 'grease the palm' means — | to bribe | the palm is greased so the hand opens | the distractors gloss coming to the point and plain speech | correct |
+| 114 | The idiom 'green horn' means — | an inexperienced person | the young animal's horns are still green and soft | the distractors gloss seeing a hidden meaning and facing danger | correct |
+| 115 | The idiom 'halcyon days' means — | a period of peace and happiness | the halcyon bird calmed the winter sea to nest | the distractors gloss imitating and facing a difficulty | correct |
+| 116 | The idiom 'hand in glove' means — | in close association | the hand fits inside the glove, the two working as one | the distractors gloss great happiness and refusing | correct |
+| 117 | The idiom 'hard nut to crack' means — | a difficult problem | the shell resists every attempt to crack it | the distractors gloss a simple question and a broken promise | correct |
+| 118 | The idiom 'have a bee in one's bonnet' means — | to be obsessed with an idea | the bee buzzing in the bonnet will not leave the head alone | the distractors gloss wide knowledge and a talkative person | correct |
+| 119 | The idiom 'have an axe to grind' means — | to have a selfish motive | the man who wants his axe sharpened has his own purpose | the distractors gloss great closeness and senselessness | correct |
+| 120 | The idiom 'head over heels' means — | completely or deeply | the whole body turns over, so nothing is held back | the distractors gloss a mild punishment and a harmless lie | correct |
+| 121 | The idiom 'high and dry' means — | in a helpless condition | the boat left high and dry by the tide cannot move | the distractors gloss having nothing to do and returning | correct |
+| 122 | The idiom 'hit the nail on the head' means — | to do or say the right thing | the hammer strikes the nail head exactly, not the thumb | the distractors gloss overspending and credit refused | correct |
+| 123 | The idiom 'hold water' means — | to be logically sound | the argument holds water because the vessel has no leak | the distractors gloss stopping work and a warning | correct |
+| 124 | The idiom 'in a nutshell' means — | in a few words | the whole matter is folded into the small shell | the distractors gloss doing a thing badly to save and a bargain | correct |
+| 125 | The idiom 'in cold blood' means — | deliberately and without emotion | the blood is cold, so no passion moved the act | the distractors gloss a tiny amount and being compelled | correct |
+| 126 | The idiom 'in fine fettle' means — | in good health | fettle is condition, so fine fettle means well kept | the distractors gloss a wealthy person and a mild penalty | correct |
+| 127 | The idiom 'in hot water' means — | in trouble | the water is hot enough to scald, and the man is in it | the distractors gloss learning a skill and a mistake | correct |
+| 128 | The idiom 'in the nick of time' means — | just in time | the nick is the exact notch, reached at the exact moment | the distractors gloss very late and after a delay | correct |
+| 129 | The idiom 'in the teeth of' means — | in direct opposition to | the wind blows straight into the teeth of the sailor | the distractors gloss being rather old and losing control | correct |

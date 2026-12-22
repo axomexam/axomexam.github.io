@@ -1,0 +1,27 @@
+{
+ "batch": 820,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/idioms-phrases/question-001.json",
+ "date": "2026-12-22",
+ "schema": "344 items, idiom glosses",
+ "mode": "Row-by-row second pass, rows 50-129. Each row tests the key against the idiom's own image and rejects the distractors as glosses borrowed from other idioms. No wrong key: the keys are the standard glosses, including the harder ones - bring to book (the account book), catch a tartar (the soldier who found a stronger fighter), duck's egg (the round zero), die in harness (the horse still in harness), hold water (the sound vessel), in the teeth of (the wind in the sailor's teeth).",
+ "summary": {
+  "scanned": 130,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "total_corrections": 0,
+  "already_correct": 130,
+  "removed": 0,
+  "gate": "scan_quality PASS 130 rows, 0 duplicated cells, first try",
+  "crosscheck": "clean",
+  "second_pass_rows": "130 / 344"
+ },
+ "defects": [],
+ "notes": [
+  "**Eighty rows in one batch with the gate passing first try** - the idiom format does not produce thin rows the way grammar rules do.",
+  "**Rows left: 214** (130-343)."
+ ]
+}
