@@ -1,0 +1,141 @@
+{
+ "batch": 725,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-2.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items; five of them (11, 24, 29, 55, 90) are figure items whose options are drawn as SVG inside the question and whose option text is empty",
+ "mode": "100-question deep check: 37 fact items checked against a cited Wikipedia article, 39 reasoning puzzles worked out from the clues, 16 arithmetic items recomputed, 5 figure items checked against the drawn figure and its explanation. Every answer was derived before the keyed index was read. My derivation differed from the key once (Q31) and the key was right",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 6,
+  "wrong_figure": 0,
+  "structural": 11,
+  "duplicate_fact": 0,
+  "over_claim": 1,
+  "defects_total": 18,
+  "factual_wrong": 0,
+  "structural_fixes": 11,
+  "total_corrections": 18,
+  "explanation_rewrites": 91,
+  "already_correct": 17,
+  "removed": 0,
+  "rebalanced": 72,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; one derivation (Q31) differed from the key and the key was right",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A20 B25 C33 D22, longest run 4",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "71 option glosses rewritten or added (units, clock times, crore amounts, steps, relations, formulae)",
+  "verified_rows": 100,
+  "verified_quotes": 37,
+  "deep_check": "OK 37, QUOTE 0, ANSWER 0, NOENTRY 63 (arithmetic, reasoning and figure items carry no source field)",
+  "unverified": "six unsourced claims were found and replaced, none left open"
+ },
+ "defects": [
+  {
+   "q": 31,
+   "kind": "my derivation was wrong, the key was right",
+   "was": "I answered Bandung, the 1955 Asian-African conference",
+   "now": "the key Belgrade stands",
+   "why": "the first NAM summit was held at Belgrade in 1961",
+   "source": "https://en.wikipedia.org/wiki/Non-Aligned_Movement"
+  },
+  {
+   "q": 40,
+   "kind": "unsourced claim",
+   "was": "the stem asked how many readings the draft had, which no article supports",
+   "now": "the stem asks how many lists the Seventh Schedule contains",
+   "why": "a question must rest on a source",
+   "source": "https://en.wikipedia.org/wiki/Seventh_Schedule_to_the_Constitution_of_India",
+   "quote": "it embodies three lists; namely, the union list, the state list, and the concurrent list"
+  },
+  {
+   "q": 57,
+   "kind": "unsourced key",
+   "was": "the keyed phrase 'All of the major cities' appears in no article",
+   "now": "the stem asks what the citadel represented, answered centralised authority",
+   "why": "the source states the citadel represented centralised authority",
+   "source": "https://en.wikipedia.org/wiki/Indus_Valley_Civilisation",
+   "quote": "with the citadel representing centralised authority and an increasingly urban quality of life"
+  },
+  {
+   "q": 66,
+   "kind": "unsourced key",
+   "was": "the keyed statement about hills and rivers is in no article",
+   "now": "the stem asks whose former capital the Rajgir wall encircled, answered Magadha",
+   "why": "the source states the wall encircled the former capital of Magadha",
+   "source": "https://en.wikipedia.org/wiki/Magadha",
+   "quote": "cyclopean wall of rajgir which encircled the former capital of magadha, rajgir"
+  },
+  {
+   "q": 95,
+   "kind": "unsourced claim",
+   "was": "Mission Mausam has no article to cite",
+   "now": "the stem asks which ministry the IMD works under",
+   "why": "the IMD article names the Ministry of Earth Sciences",
+   "source": "https://en.wikipedia.org/wiki/India_Meteorological_Department",
+   "quote": "minister2_pfo secretary, ministry of earth sciences"
+  },
+  {
+   "q": 99,
+   "kind": "over-claim",
+   "was": "the stem said he passed away in February 2026, which no source supports",
+   "now": "the stem asks which Pacific nation he presided over",
+   "why": "the source gives his presidency of Nauru, not his death",
+   "source": "https://en.wikipedia.org/wiki/Ludwig_Scotty",
+   "quote": "short description president of nauru (2003; 2004-2007)"
+  },
+  {
+   "q": 22,
+   "kind": "answer printed in the stem, negative stem",
+   "was": "'Three of these are currencies. Which is not' with India in the list",
+   "now": "the stem asks which option is the name of a country",
+   "why": "rules A and E"
+  },
+  {
+   "q": 30,
+   "kind": "answer printed in the stem, negative stem",
+   "was": "'Which organ is not a sense organ' with Lung in the list",
+   "now": "the stem asks which organ is used for breathing",
+   "why": "rules A and E"
+  },
+  {
+   "q": 47,
+   "kind": "answer printed in the stem, negative stem",
+   "was": "'Three of these are metals. Which is not' with Rubber in the list",
+   "now": "the stem asks which option comes from a plant",
+   "why": "rules A and E"
+  },
+  {
+   "q": 33,
+   "kind": "answer printed in the stem",
+   "was": "the ordering puzzle had to name Divya in the stem, and Divya was the answer",
+   "now": "the friends are letters A to E",
+   "why": "rule A"
+  },
+  {
+   "q": 52,
+   "kind": "option wording against the source",
+   "was": "'Providing banking services to all sections of society'",
+   "now": "'Access to financial services for all sections of society'",
+   "why": "the source speaks of access to financial services"
+  },
+  {
+   "q": 88,
+   "kind": "option wording against the source",
+   "was": "'Manufacturing, construction and electricity' while the article names manufacturing and construction",
+   "now": "'Manufacturing and construction industries'",
+   "why": "deep_check could not match the key to the page"
+  }
+ ],
+ "notes": [
+  "**The key was right and I was wrong once**: Q31 asked where NAM was founded. I answered Bandung, which is the 1955 Asian-African conference; the first NAM summit was Belgrade in 1961, so the key stood.",
+  "**Six stems rested on claims no source supports**: the number of readings of the Constitution draft, the keyed phrases of Q57 and Q66, Mission Mausam, and a February 2026 death. Each was replaced by a fact the cited article states, and the key was changed with it.",
+  "**Three odd-one-out stems printed all four options**, so the answer sat in the stem: 'Three of these are currencies. Which is not: Rupee, Dollar, Yen, India'. All three are now positive stems.",
+  "**Eighty-three explanations were stubs** of one formula line; each now carries the working plus why the other three options fail.",
+  "**Five figure items** (11, 24, 29, 55, 90) have their options drawn as SVG with empty text, so their explanations were checked against the drawn figure instead of a source."
+ ]
+}
