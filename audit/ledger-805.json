@@ -1,0 +1,71 @@
+{
+ "batch": 805,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "The owner did not believe one wrong key in 380 items, and he was right. A reference check of every 'which states' item against the real state lists found FIVE incomplete keys that the read-through had passed: Q1 Ganga missing Jharkhand, Q6 Yamuna missing Himachal Pradesh, Q18 Godavari missing Chhattisgarh and Odisha, Q27 Narmada missing Maharashtra, Q74 Son missing Jharkhand. All five keys corrected, and each distractor rebuilt to drop one key state and add a state outside the river's basin so none can be right by accident. Q128 (Hooghly channel) was also rewritten because the old stem asked which states the Hooghly flows through, which is a whole-river frame over a single channel.",
+ "summary": {
+  "scanned": 380,
+  "wrong_key": 5,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 6,
+  "factual_wrong": 5,
+  "structural_fixes": 1,
+  "total_corrections": 6,
+  "explanation_rewrites": 6,
+  "already_correct": 374,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "a reference-set check, not a sample",
+  "gate": "PASS 380/380 (an Assamese tautology on Q128 was caught and rewritten)",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "removal": "380->380"
+ },
+ "defects": [
+  {
+   "q": 1,
+   "type": "wrong_key",
+   "was": "Uttarakhand, UP, Bihar, WB",
+   "now": "+ Jharkhand"
+  },
+  {
+   "q": 6,
+   "type": "wrong_key",
+   "was": "Uttarakhand, Haryana, Delhi, UP",
+   "now": "+ Himachal Pradesh"
+  },
+  {
+   "q": 18,
+   "type": "wrong_key",
+   "was": "Maharashtra, Telangana, AP",
+   "now": "+ Chhattisgarh, Odisha"
+  },
+  {
+   "q": 27,
+   "type": "wrong_key",
+   "was": "MP, Gujarat",
+   "now": "+ Maharashtra"
+  },
+  {
+   "q": 74,
+   "type": "wrong_key",
+   "was": "MP, UP, Bihar",
+   "now": "+ Jharkhand"
+  },
+  {
+   "q": 128,
+   "type": "structural",
+   "was": "whole-river frame over one channel",
+   "now": "which channel passes Kolkata"
+  }
+ ],
+ "notes": [
+  "**The lesson of the day**: a stem-shaped read-through misses incomplete lists. What found these five was a **reference table** compared set-wise against each key.",
+  "**Reference check is cheap and should run on every 'which states' item in the whole bank**, not just this file.",
+  "**Wrong answers in this file: 6, not 1.**"
+ ]
+}

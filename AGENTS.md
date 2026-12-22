@@ -8537,6 +8537,12 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 805, the owner was right: five incomplete state lists
+I reported one wrong key in 380 items. The owner did not believe it, and a reference check proved him right: **Q1 Ganga missing
+Jharkhand, Q6 Yamuna missing Himachal, Q18 Godavari missing Chhattisgarh and Odisha, Q27 Narmada missing Maharashtra, Q74 Son missing
+Jharkhand** - all five keys were incomplete and all five had passed the read-through.
+**Lesson**: reading a stem and checking the answer by memory does not catch a partial list. Only a **set comparison against a reference
+list** catches it. Run that comparison on every "which states" item in the bank.
 ### Batches 802-804, rivers-mountains read end to end
 380 items read with keys. **One real wrong key** in the tail: Q250 asked the largest saltwater lake of India and keyed **Chilika**, a
 brackish lagoon - Sambhar is the salt lake, and Q153 had already keyed it; the item now asks about Chilika's Irrawaddy dolphins and
