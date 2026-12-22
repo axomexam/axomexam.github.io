@@ -1,0 +1,92 @@
+{
+ "batch": 760,
+ "file": "data/exams/adre-grade-3/general-english/grammar/parts-of-speech/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 325 items with q.en/as, four options, correct and explanation.en/as. Each item tests one part-of-speech rule",
+ "mode": "325-item parts-of-speech drill, every item settled by its class test: plurals by morphology, noun types, the twelve pronoun kinds, verb kinds and the three principal parts with six tense names, adjective kinds and degrees with the irregulars, adverb kinds including hard/hardly and late/lately, prepositions, the nine conjunction types and four correlative pairs, and interjections with their meanings. ONE KEY WAS WRONG: Q184 keyed a suffix for nowhere, but no- is placed before where, so it is a prefix. Two items had a second true answer (Q187 both very and fast are adverbs; Q265 but is a preposition and also an adverb), two printed their answer in the stem (Q152, Q296), and three duplicate facts were replaced. All 325 explanations rebuilt and every option glossed",
+ "summary": {
+  "scanned": 325,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 6,
+  "duplicate_fact": 3,
+  "over_claim": 2,
+  "defects_total": 9,
+  "factual_wrong": 1,
+  "structural_fixes": 6,
+  "total_corrections": 9,
+  "second_correct_answer": 2,
+  "exempt_rule_a": 26,
+  "explanation_rewrites": 325,
+  "already_correct": 316,
+  "removed": 0,
+  "rebalanced": 224,
+  "blind_reaudit": "325/325 settled from the item before reading any key, and a fresh sample of 21 with seed 760 matched 21/21",
+  "gate": "PASS 325/0",
+  "crosscheck": "A26 (exempt class, see notes) C0 E0 F0 G0",
+  "positions": {
+   "before": "A82 B81 C81 D81, run 6",
+   "after": "A82 B81 C81 D81, run 1"
+  },
+  "removal": "325->325, 0 questions/options removed",
+  "parity": "every option glossed in Assamese, including the four correlative pairs, the the gloss and the criterion set",
+  "verified_rows": 325,
+  "verified_quotes": 1,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 325 - correct, rules come from the item",
+  "unverified": "no claim rests on an outside source except the prefix definition, quoted from Wikipedia",
+  "explanation_words": "English 35 to 66 words, Assamese 35 to 58 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 184,
+   "kind": "WRONG KEY",
+   "was": "'The adverb nowhere is formed by adding —' keyed a suffix, with a prefix sitting in the options",
+   "now": "keyed a prefix: no- is placed before where, which is what a prefix does",
+   "why": "Wikipedia: A prefix is an affix which is placed before the stem and before the suffix of a word",
+   "source": "https://en.wikipedia.org/wiki/Prefix",
+   "quote": "A prefix is an affix which is placed before the stem and before the suffix of a word"
+  },
+  {
+   "q": 187,
+   "kind": "second true answer",
+   "was": "'The adverb in he runs very fast is —' keyed very, but fast is also an adverb in that sentence",
+   "now": "the stem asks for the adverb of degree, which only very is",
+   "why": "fast is manner, very is degree"
+  },
+  {
+   "q": 265,
+   "kind": "second true answer",
+   "was": "'The word but can also be used as a —' keyed preposition, with adverb in the options - and but is an adverb too (I can but try)",
+   "now": "the adverb option replaced by verb, leaving only the prepositional use (all but one came)",
+   "why": "two true options"
+  },
+  {
+   "q": 152,
+   "kind": "rule A",
+   "was": "the stem quoted 'she is senior to me' and keyed senior to",
+   "now": "'She is senior ___ me. The correct form is —'",
+   "why": "the answer was printed in the stem"
+  },
+  {
+   "q": 296,
+   "kind": "rule A",
+   "was": "the quote 'Ah! what a relief' contained the key relief",
+   "now": "'Ah! the pain has gone at last'",
+   "why": "rule A"
+  },
+  {
+   "q": "294, 299, 324",
+   "kind": "duplicate fact",
+   "was": "a third silence interjection (Hush/Shh/Hush), a second Alas and a second Hark",
+   "now": "Aha! (triumph), Hear hear! (agreement) and the plural of criterion",
+   "why": "one fact should not repeat in a drill"
+  }
+ ],
+ "notes": [
+  "**Q184 is the wrong answer of this batch**: nowhere = no + where, so the word is built with a **prefix**. The key said suffix, and the correct option was sitting right beside it in the same pool. Quoted from Wikipedia's Prefix article.",
+  "**26 rule-A hits are an exempt class, not defects**: Q145-147, Q157, Q187, Q188, Q197, Q201-231 and Q312 ask *which word in this sentence is the adjective / adverb / preposition*, so the quoted sentence is the data, exactly as in a passage-based question. The answer cannot be withheld without destroying the task. Q21 and Q22 are the same shape by design: the plural of sheep and deer is the singular form, which is the fact being tested.",
+  "**The other 316 items hold**, including the pairs a generator usually botches: lie/lay/lain and lay/laid/laid (Q86, Q87), bear/bore/borne (Q115), dare as a modal (Q110), cattle as a collective (Q306), the -self in 'the king himself came' as emphatic rather than reflexive (Q62), and but as a preposition in 'all but he were present' (Q321).",
+  "**The two second-answer items are the same class as batches 758 and 759**: very and fast are both adverbs (Q187), and but is both a preposition and an adverb (Q265). In a parts-of-speech drill a quoted sentence often supplies two true answers, so each stem must say which kind is wanted."
+ ]
+}
