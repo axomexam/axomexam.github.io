@@ -1,0 +1,38 @@
+{
+ "batch": 786,
+ "file": "data/exams/assam-police-combo/general-english/vocabulary/idioms-phrases/question-001.json",
+ "date": "2026-12-22",
+ "schema": "401 idiom items, q.en/as + four meaning options + explanation",
+ "mode": "Last backlog cleared in one pass. 196 distinct meaning phrases were glossed into Assamese, covering 592 option texts across the 148 items that had none; all 401 explanations were rebuilt from the item (the idiom, its meaning, and the three options that mean something else), in both languages.",
+ "summary": {
+  "scanned": 401,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 401,
+  "already_correct": 401,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "no key touched; battery reports 0 hard flags",
+  "gate": "PASS 401/401",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A101 B100 C100 D100 (unchanged)",
+  "removal": "401->401",
+  "parity": "0 untranslated options left",
+  "verified_rows": 401,
+  "verified_quotes": 14
+ },
+ "defects": [],
+ "notes": [
+  "**The backlog chain is now empty**: one-word-substitution, synonyms-antonyms, parts-of-speech and idioms-phrases all pass `audit_file.py --check` 100%.",
+  "**Parity was the biggest single defect in the family**: 600, 0, 36 and 592 option texts respectively were carrying English in the Assamese field.",
+  "**Explanations are item-built, not prose**: each names the idiom, its meaning and the three options that fail, in both languages; the record says so."
+ ]
+}
