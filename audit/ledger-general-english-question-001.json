@@ -1,0 +1,44 @@
+{
+  "batch": 699,
+  "file": "data/exam-mock-sets/extra/assam-police/general-english/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; options are English words or sentences with Assamese glosses in brackets",
+  "mode": "85-question English deep check: every key settled from the meaning of the stem word or the grammar rule, plus a full language pass on the Assamese field of every option",
+  "summary": {
+    "scanned": 85,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 7,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 7,
+    "factual_wrong": 0,
+    "structural_fixes": 7,
+    "total_corrections": 7,
+    "explanation_rewrites": 85,
+    "already_correct": 78,
+    "removed": 0,
+    "rebalanced": 68,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 85/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A14 B19 C31 D21, longest run 4",
+      "after": "A22 B21 C21 D21, longest run 1"
+    },
+    "removal": "85->85, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; every option carries Assamese script; no duplicate gloss inside a question",
+    "deep_check": "0 OK, 0 ANSWER, 0 QUOTE, 85 NOENTRY by design (grammar logic, no Wikipedia claim)",
+    "verified_rows": 85,
+    "verified_quotes": "no quote to check; 0 MISS/PART/ERR",
+    "unverified": "none"
+  },
+  "notes": [
+    "Zero wrong keys, proved by meaning and rule: ubiquitous = omnipresent, clandestine's opposite is open, frugal's opposite is extravagant, ephemeral = short-lived, gregarious = sociable, verbose's opposite is concise, meticulous = careful, tenacious = persistent; a pride of lions, a swarm of bees, a drake is a male duck, an apiary keeps bees; since takes a point of time, superior takes to, capable takes of, insist takes on, apologise takes for; neither and either take a singular verb; news and bread and butter take is; furniture has no plural.",
+    "Seven structural fixes, all rule A. Q58, Q59, Q60, Q61, Q62, Q63 and Q64 were 'find the error' items, so the keyed part had to be printed in the stem and crosscheck reported six hits (A=6). Each is now a 'choose the correct sentence' item with four full sentences, one correct, so the keyed text no longer appears in the stem. The grammar point is unchanged: more taller, discussed about, one of the boy, since ten years, each ... have, senior than and furnitures.",
+    "74 questions had options whose Assamese field simply repeated the English word, so the language gate reported LANG.option_0_untranslated 68 times. 228 distinct option strings were given an Assamese meaning in brackets, following the adre-grade-4 convention, e.g. 'drake (মতা পাৰ)' and 'since (ৰ পৰা)'.",
+    "All 85 explanations were rewritten: every one opened under the length floor, and 65 repeated the answer inside 100 characters. Each now states the rule, names the answer and closes with a short usage example.",
+    "68 questions had their options reordered for position balance; the file now reads A22 B21 C21 D21 with no run longer than one."
+  ]
+}
