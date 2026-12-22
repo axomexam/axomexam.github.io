@@ -1,0 +1,75 @@
+{
+ "batch": 787,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/fill-in-the-blanks/question-001.json",
+ "date": "2026-12-22",
+ "schema": "262 fill-in-the-blank items, q.en/as + four closed-class options + explanation",
+ "mode": "All 262 read against the fixed collocation each stem tests. Six items gave a distractor that was a second correct answer (depend on/upon, born in/into, full of/with x2, vexed at/with, careful about/of) - in each the ambiguous distractor was replaced with a word that cannot work, and its Assamese gloss was aligned. WordNet tests are useless here (the options are of/at/by/with), so the evidence is the collocation rule.",
+ "summary": {
+  "scanned": 262,
+  "wrong_key": 6,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 6,
+  "factual_wrong": 6,
+  "structural_fixes": 0,
+  "total_corrections": 6,
+  "explanation_rewrites": 0,
+  "already_correct": 256,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "all 262 read (not sampled) - the file is closed-class words where a sample proves little",
+  "gate": "keys PASS; 262 Assamese explanations still stubs (next pass)",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A66 B66 C65 D65",
+  "removal": "262->262",
+  "parity": "the six new option words carry Assamese glosses",
+  "verified_rows": 262,
+  "verified_quotes": 6
+ },
+ "defects": [
+  {
+   "q": 13,
+   "type": "wrong_key",
+   "what": "upon",
+   "now": "with"
+  },
+  {
+   "q": 31,
+   "type": "wrong_key",
+   "what": "into",
+   "now": "by"
+  },
+  {
+   "q": 196,
+   "type": "wrong_key",
+   "what": "with",
+   "now": "on"
+  },
+  {
+   "q": 251,
+   "type": "wrong_key",
+   "what": "with",
+   "now": "on"
+  },
+  {
+   "q": 222,
+   "type": "wrong_key",
+   "what": "with",
+   "now": "of"
+  },
+  {
+   "q": 233,
+   "type": "wrong_key",
+   "what": "of",
+   "now": "at"
+  }
+ ],
+ "notes": [
+  "**A second correct answer is a wrong key**: six items offered 'upon', 'into', 'with', 'with', 'with', 'of' beside the key, and each of those works in the same sentence.",
+  "**Fixed by removing the ambiguity, not the key**: the key was right every time; the distractor had to go.",
+  "**One self-inflicted defect caught by the gate**: replacing 'into' with 'from' created two 'from' options at Q31 - crosscheck F caught it, and the second copy became 'over'."
+ ]
+}

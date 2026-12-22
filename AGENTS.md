@@ -7244,7 +7244,7 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 794 ledgers (batches 1 to 786, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
+| Audited with a ledger | 795 ledgers (batches 1 to 787, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
 | Last push | PR #133, squash `f80bfa1f`, batches 731 to 767 (37 files, 16 wrong answers, 9 second-answer repairs, 20 structural), Pages build success. Earlier: PR #132, squash `0ff11604`, batches 687 to 730 (44 files, 4,400 questions, 27 wrong answers); PR #131, squash `4fd76df3`, batches 652 to 686. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
 | Left | **592 files, 75,359 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
@@ -7275,7 +7275,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | the backlog chain is finished (4 files, 1,615 items all PASS); next content file from `python3 audit/coverage.py --next` |
+| Next file, alphabetically | `fill-in-the-blanks` (262): keys fixed, but its 262 Assamese explanations need a rule bank; then `python3 audit/coverage.py --next` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -8537,6 +8537,12 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 787, a second correct answer is a wrong key
+fill-in-the-blanks, 262 q: **no key was wrong, but six items had two correct answers** - *depend on/upon*, *born in/into*, *full
+of/with* (twice), *vexed at/with*, *careful about/of*. The key stayed and the ambiguous distractor was replaced. Also: fixing Q31 led
+to **two `from` options** and crosscheck F caught it at once - the replacement word has to be checked against the rest of the set.
+**Lesson**: in fill-in-the-blank banks the "distractor also works" species is the whole risk; WordNet cannot see it, because of/at/by
+share synsets, so read the collocation.
 ### Batch 786, the backlog chain closed
 idioms-phrases: **332 failing -> PASS 401/401**. 196 distinct meaning phrases glossed (they repeat across items, so 196 glosses
 covered 592 option texts) and all 401 explanations rebuilt from the item. With this, the four files the owner asked about are clean:
