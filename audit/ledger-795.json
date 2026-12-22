@@ -1,0 +1,38 @@
+{
+ "batch": 795,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Strict GK pass part 2. Fixed the 11 'which states' option sets so every option is a four-state list of the same shape (each distractor drops one key state and adds a state outside the key, so it is provably wrong), glossed the 33 new option lists into Assamese, and reworded nine rule-A stems where the key was printed in the stem (Q40 Talakaveri/Kaveri, Q118 and Q254 Ganga, Q145 Kaimur, Q238 Chandigarh, Q239 Puducherry, Q242 Daman, Q270 Ramganga).",
+ "summary": {
+  "scanned": 45,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 12,
+  "duplicate_fact": 56,
+  "over_claim": 0,
+  "defects_total": 68,
+  "factual_wrong": 0,
+  "structural_fixes": 12,
+  "total_corrections": 12,
+  "explanation_rewrites": 8,
+  "already_correct": 33,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "45 read; 335 unread",
+  "gate": "crosscheck A1 (was A9), one flag not yet located",
+  "crosscheck": "A1 C0 E0 F0 G0"
+ },
+ "corrections": [
+  "11 option sets rebuilt to the same shape",
+  "33 option lists glossed into Assamese",
+  "9 stems reworded so the key is not printed in the stem"
+ ],
+ "notes": [
+  "**I have to correct my own ledger**: batch 794 recorded 'crosscheck A0 C0 E0 F0 G0' without having run crosscheck on this file. When it was finally run it showed **A9** - nine stems that printed their own answer. That is exactly the sloppiness the audit is supposed to catch, and it is now fixed.",
+  "**Shape fix is provable**: each new distractor is the key list minus one state plus a state outside the key, so it cannot be correct by accident.",
+  "**One A flag remains** and its location is not yet pinned - recorded as open rather than declared clean.",
+  "**56 reverse-duplicate pairs still stand** - the largest defect class in this file, untouched."
+ ]
+}
