@@ -285,3 +285,34 @@ the adjacent-over-hypotenuse and a neighbouring ratio), keys untouched.
 | `deep_check.py` | NOENTRY 80 — correct, computed from the stem |
 | `verify_quotes.py` | MISS 0 |
 | blind re-audit | 80/80 solved first, 21/21 on seed 757 |
+
+## Correction — the sign-off above was wrong
+
+`crosscheck.py` compares option **text**; `dup_values.py` compares plain **numbers**. Neither sees that
+`sin 45 degrees` and `cos 45 degrees` are the same number (1/√2). Because `sin A = cos(90 − A)`, ten
+questions in this file had two options with one value:
+
+| Q | twins | value | verdict |
+|---|---|---|---|
+| **23** | `sin 45 degrees` / `cos 45 degrees` (**the key**) | 0.7071 | **second correct answer** |
+| 22 | `cos 30` / `sin 60` | 0.8660 | two equal distractors |
+| 24 | `cos 60` / `sin 30` | 0.5 | two equal distractors |
+| 25 | `cos 20` / `sin 70` | 0.9397 | two equal distractors |
+| 26 | `cos 70` / `sin 20` | 0.3420 | two equal distractors |
+| 27 | `cos 15` / `sin 75` | 0.9659 | two equal distractors |
+| 28 | `cos 75` / `sin 15` | 0.2588 | two equal distractors |
+| 29 | `cos 10` / `sin 80` | 0.9848 | two equal distractors |
+| 30 | `cos 80` / `sin 10` | 0.1736 | two equal distractors |
+| 31 | `cos 25` / `sin 65` | 0.9063 | two equal distractors |
+
+Each twin was replaced by a value-distinct option (`tan 30`, `sin 30`, `tan 45`, `sec 70`, `sec 20`,
+`sec 15`, `tan 15`, `sec 80`, `sec 10`, `sec 65`), and the key never moved. Q23's explanation claimed that
+`cos 45` "would be a different angle altogether" — false at 45°, so it was rewritten.
+
+New gate: **`audit/expr_values.py`** evaluates an option as a value (trig at a degree, `a/b`, `sqrt(n)`,
+`sqrt(n)/m`, `1/sqrt(n)`, `coef*sqrt(n)`) and flags questions whose options carry one value. Repo-wide it
+reports **0 live hits**; the remaining "simplest form" cases (0.25 → `1/4` beside `25/100`) are the trap
+the stem is teaching, and the tool exempts stems that ask for the lowest terms.
+
+Corrected counts for this file: **1 wrong answer (Q23)**, 9 equal-distractor questions, 29 structural
+repairs, 80 explanations.
