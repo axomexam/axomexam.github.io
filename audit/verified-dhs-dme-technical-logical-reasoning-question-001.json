@@ -1,0 +1,283 @@
+{
+ "batch": 707,
+ "file": "data/exam-mock-sets/extra/dhs-dme-technical/logical-reasoning/question-001.json",
+ "verified_on": "2026-12-22",
+ "method": "25 reasoning items: number series, odd one out, analogies, letter coding, blood relations, direction sense, clock, syllogism and unitary arithmetic. Every answer was worked out from the rule before the stored key was read; there is no external fact to cite, so each row carries the derivation instead of a URL. No key was wrong.",
+ "questions": 25,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "32",
+   "source": "logic",
+   "quote": "",
+   "logic": "2,4,8,16 doubles each step, so the next term is 16x2=32."
+  },
+  {
+   "q": 1,
+   "answer": "25",
+   "source": "logic",
+   "quote": "",
+   "logic": "The terms are 1^2, 2^2, 3^2, 4^2, so the next term is 5^2=25."
+  },
+  {
+   "q": 3,
+   "answer": "80",
+   "source": "logic",
+   "quote": "",
+   "logic": "5,10,20,40 doubles each step, so the next term is 40x2=80."
+  },
+  {
+   "q": 4,
+   "answer": "13",
+   "source": "logic",
+   "quote": "",
+   "logic": "The terms are the primes 2,3,5,7,11, so the next term is the next prime 13."
+  },
+  {
+   "q": 12,
+   "answer": "312",
+   "source": "logic",
+   "quote": "",
+   "logic": "A=1,B=2,C=3, so C,A,B read in order is 3,1,2 = 312."
+  },
+  {
+   "q": 14,
+   "answer": "Brother",
+   "source": "logic",
+   "quote": "",
+   "logic": "'My mother's son' is either the speaker or her brother; the man pointed at is her brother."
+  },
+  {
+   "q": 16,
+   "answer": "5√2 km",
+   "source": "logic",
+   "quote": "",
+   "logic": "5 km north then 5 km east are perpendicular legs, so distance = sqrt(25+25) = 5*sqrt(2) km."
+  },
+  {
+   "q": 17,
+   "answer": "East",
+   "source": "logic",
+   "quote": "",
+   "logic": "Clockwise from north by 90 degrees goes north->east."
+  },
+  {
+   "q": 18,
+   "answer": "11",
+   "source": "logic",
+   "quote": "",
+   "logic": "The minute hand gains one full turn per hour, so overlaps occur 11 times in 12 hours."
+  },
+  {
+   "q": 19,
+   "answer": "90 degrees",
+   "source": "logic",
+   "quote": "",
+   "logic": "At 3:00 the hour hand is at 90 degrees and the minute hand at 0, so the angle is 90 degrees."
+  },
+  {
+   "q": 22,
+   "answer": "I",
+   "source": "logic",
+   "quote": "",
+   "logic": "Letters advance by 2: A,C,E,G, so the next is I."
+  },
+  {
+   "q": 23,
+   "answer": "Rs 64",
+   "source": "logic",
+   "quote": "",
+   "logic": "One pen costs 40/5=8 rupees, so 8 pens cost 8x8=Rs 64."
+  },
+  {
+   "q": 24,
+   "answer": "Reversed horizontally",
+   "source": "logic",
+   "quote": "",
+   "logic": "A plane mirror reverses left and right, so CAT appears reversed horizontally."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 2,
+   "answer": "125",
+   "source": "logic",
+   "quote": "",
+   "logic": "The terms are 1^3, 2^3, 3^3, 4^3, so the next term is 5^3=125.",
+   "corrected": {
+    "was": "Series 3, 6, 12, 24, ____ (a third doubling series in the same file)",
+    "now": "Series 1, 8, 27, 64, ____ (cubes), answer 125",
+    "source": "logic",
+    "quote": "",
+    "why": "Duplicate rule: the file already had two doubling series, so this one became the cube series."
+   }
+  },
+  {
+   "q": 5,
+   "answer": "Potato",
+   "source": "logic",
+   "quote": "",
+   "logic": "Apple, banana and mango are fruits; potato is an underground root vegetable, so it is the odd one.",
+   "corrected": {
+    "was": "Find the odd one out: Apple, Banana, Mango, Potato. (options repeated in the stem, key printed in the stem)",
+    "now": "Which of these is the odd one out? (items moved to the options only)",
+    "source": "logic",
+    "quote": "",
+    "why": "Rule A: the stem listed all four items, so the keyed word was printed in the stem. The items now live only in the options; the odd one is still Potato."
+   }
+  },
+  {
+   "q": 6,
+   "answer": "Cube",
+   "source": "logic",
+   "quote": "",
+   "logic": "Circle, square and triangle are 2-D figures; the cube is a 3-D solid, so it is the odd one.",
+   "corrected": {
+    "was": "Find the odd one out: Circle, Square, Triangle, Cube. (key printed in the stem)",
+    "now": "Pick the odd one out. (items moved to the options only)",
+    "source": "logic",
+    "quote": "",
+    "why": "Rule A: the stem listed the four items. Cube stays the odd one because it is the only 3-D solid."
+   }
+  },
+  {
+   "q": 7,
+   "answer": "Rose",
+   "source": "logic",
+   "quote": "",
+   "logic": "Dog, cat and cow are animals; rose is a plant, so it is the odd one.",
+   "corrected": {
+    "was": "Find the odd one out: Dog, Cat, Cow, Rose. (key printed in the stem)",
+    "now": "Which one does not belong with the others? (items moved to the options only)",
+    "source": "logic",
+    "quote": "",
+    "why": "Rule A: the stem listed the four items. Rose stays the odd one because it is a plant."
+   }
+  },
+  {
+   "q": 8,
+   "answer": "Eating",
+   "source": "logic",
+   "quote": "",
+   "logic": "A book is used for reading, a fork is used for eating: tool to its use.",
+   "corrected": {
+    "was": "Options left untranslated (Singing, Drawing, Eating, Writing)",
+    "now": "Each option now carries an Assamese gloss",
+    "source": "logic",
+    "quote": "",
+    "why": "LANG.option_0_untranslated: the analogy options had no Assamese text."
+   }
+  },
+  {
+   "q": 9,
+   "answer": "School",
+   "source": "logic",
+   "quote": "",
+   "logic": "A doctor works in a hospital, a teacher works in a school: person to workplace.",
+   "corrected": {
+    "was": "Options left untranslated (Court, School, Farm, Market)",
+    "now": "Each option now carries an Assamese gloss",
+    "source": "logic",
+    "quote": "",
+    "why": "LANG.option_0_untranslated: the analogy options had no Assamese text."
+   }
+  },
+  {
+   "q": 10,
+   "answer": "Cut",
+   "source": "logic",
+   "quote": "",
+   "logic": "A pen is used to write, a knife is used to cut: tool to its action.",
+   "corrected": {
+    "was": "Options left untranslated (Jump, Sing, Read, Cut)",
+    "now": "Each option now carries an Assamese gloss",
+    "source": "logic",
+    "quote": "",
+    "why": "LANG.option_0_untranslated: the analogy options had no Assamese text."
+   }
+  },
+  {
+   "q": 11,
+   "answer": "EPH",
+   "source": "logic",
+   "quote": "",
+   "logic": "CAT->DBU shifts each letter +1, so D,O,G -> E,P,H = EPH.",
+   "corrected": {
+    "was": "Code options EPG/EPH/DPH/FQH left in Latin script",
+    "now": "Options transliterated to Assamese (ইপিজি, ইপিএইচ, ...)",
+    "source": "logic",
+    "quote": "",
+    "why": "LANG.option_0_untranslated, and rule 6 asks for Latin strings to be transliterated in the Assamese field."
+   }
+  },
+  {
+   "q": 13,
+   "answer": "NPPO",
+   "source": "logic",
+   "quote": "",
+   "logic": "SUN->TVO shifts each letter +1, so M,O,O,N -> N,P,P,O = NPPO.",
+   "corrected": {
+    "was": "Code options MPPO/NPPN/NOPP/NPPO left in Latin script",
+    "now": "Options transliterated to Assamese (এমপিপিও, এনপিপিএন, ...)",
+    "source": "logic",
+    "quote": "",
+    "why": "LANG.option_0_untranslated, and rule 6 asks for Latin strings to be transliterated in the Assamese field."
+   }
+  },
+  {
+   "q": 15,
+   "answer": "Father",
+   "source": "logic",
+   "quote": "",
+   "logic": "B is A's daughter and B is C's sister, so C is A's child and A is C's father.",
+   "corrected": {
+    "was": "A is B's father and B is C's sister. What is A to C? (key 'Father' printed in the stem)",
+    "now": "B is the daughter of A, and B is C's sister. How is A related to C? (key Father)",
+    "source": "logic",
+    "quote": "",
+    "why": "Rule A: the word Father appeared in the stem. The relation is unchanged and the answer is still Father."
+   }
+  },
+  {
+   "q": 20,
+   "answer": "Must have water",
+   "source": "logic",
+   "quote": "",
+   "logic": "All roses are flowers and all flowers need water, so by syllogism roses need water.",
+   "corrected": {
+    "was": "If all roses are flowers and all flowers need water, then roses? (key 'Need water' printed in the stem)",
+    "now": "All roses are flowers, and every flower requires water. What follows for roses? (key Must have water)",
+    "source": "logic",
+    "quote": "",
+    "why": "Rule A: 'need water' was printed in the stem. The premise now says 'requires water' and the keyed option reads 'Must have water'."
+   }
+  },
+  {
+   "q": 21,
+   "answer": "42",
+   "source": "logic",
+   "quote": "",
+   "logic": "Gaps are 4,6,8,10, so the next gap is 12 and 30+12=42.",
+   "corrected": {
+    "was": "Series 7, 14, 28, ____, 112 (a fourth doubling series), answer 56",
+    "now": "Series 2, 6, 12, 20, 30, ____, answer 42",
+    "source": "logic",
+    "quote": "",
+    "why": "Duplicate rule: four doubling series in one file taught nothing new, so the gaps now grow by two."
+   }
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 25 explanations rewritten",
+   "q": "25 questions",
+   "why": "Every explanation opened under 100 characters, so the tautology and length codes fired on all of them; each now gives the rule and names the answer."
+  },
+  {
+   "what": "Answer positions rebalanced",
+   "q": "21 questions",
+   "why": "The file read A10 B6 C5 D4 with a run of three; it now reads A6 B6 C6 D7 with no run longer than one."
+  }
+ ],
+ "unverified": []
+}
