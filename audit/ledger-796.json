@@ -1,0 +1,35 @@
+{
+ "batch": 796,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Duplicate replacement, part 1 of the 56 pairs. Ten items that merely reversed another item's fact were rebuilt as distinct river facts: Sorrow of Bihar (Kosi), Sorrow of Bengal (Damodar), Dakshina Ganga (Godavari), Jog Falls (Sharavati), Sundarbans (Ganga and Brahmaputra), Gandikota gorge (Pennar), India-Nepal border river (Mahakali), longest Ganga tributary (Yamuna), longest river wholly inside India (Godavari), Kashmir valley drainage (Jhelum). Each carries four options, Assamese glosses and a two-language explanation.",
+ "summary": {
+  "scanned": 45,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 10,
+  "over_claim": 0,
+  "defects_total": 10,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 10,
+  "explanation_rewrites": 10,
+  "already_correct": 35,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "ten new items checked against river geography: Kosi, Damodar, Godavari, Sharavati, Brahmaputra, Pennar, Mahakali, Yamuna, Jhelum",
+  "gate": "crosscheck A1 as before, unchanged by these ten",
+  "crosscheck": "A1 C0 E0 F0 G0"
+ },
+ "corrections": [
+  "Q2 Kosi, Q7 Damodar, Q11 Dakshina Ganga, Q14 Sharavati, Q19 Brahmaputra, Q24 Pennar, Q28 Mahakali, Q32 Yamuna, Q36 Godavari, Q40 Jhelum - ten duplicate halves replaced with distinct facts"
+ ],
+ "notes": [
+  "**46 reverse-duplicate pairs remain**: the sweep found 56, ten are now distinct facts.",
+  "**Why replace rather than delete**: rule R54 - no question may be removed - so the duplicate half becomes a question about something else.",
+  "**Explanations are subject to the gate** but this file's explanation backlog is untouched so far."
+ ]
+}
