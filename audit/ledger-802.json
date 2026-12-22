@@ -1,0 +1,34 @@
+{
+ "batch": 802,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Strict read of items 45-139 with keys. No wrong key in this stretch: Sutlej from Rakas Lake into the Indus, Ravi and Chenab in Himachal with Chenab into the Sutlej, Jhelum from Verinag into the Chenab, Ghaghara, Gandak and Kosi from Tibet/Nepal into the Ganga, Son from Amarkantak, Chambal from Janapav, Betwa from the Vindhya and Ken from the Kaimur, Gomti from Pilibhit, Damodar from Chota Nagpur into the Hooghly, Sabarmati and Luni from the Aravalli, Luni into the Rann, Tungabhadra and Bhima into the Krishna, the Musi into the Krishna, then the peak set: Everest, K2 for the Karakoram, Arma Konda for the Eastern Ghats, Guru Shikhar for the Aravalli, Amarkantak for the Vindhya, Dhupgarh for the Satpura, Doddabetta for the Nilgiris, Kasauli in the Shivalik.",
+ "summary": {
+  "scanned": 140,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 0,
+  "already_correct": 140,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "95 new items read with keys, not sampled",
+  "gate": "PASS 380/380 unchanged",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "removal": "380->380"
+ },
+ "defects": [],
+ "notes": [
+  "**Coverage now 45-139 read on top of 0-44**: 140 of 380 items have been read fact by fact.",
+  "**No wrong key in 95 items** - river sources, confluences and peak records are the reliable part of this file.",
+  "**Next**: 140-380, where the state-list items and the lake/pass/plateau records sit."
+ ]
+}
