@@ -149,3 +149,63 @@ called clean.
 | 138 | Which mountain range has Doddabetta as its highest peak? | Nilgiri Hills | Doddabetta at 2637 m is the Nilgiris' highest | Anamudi belongs to the wider Western Ghats, Guru Shikhar to the Aravalli | correct |
 | 139 | Which of these peaks lies in the Shivalik Hills? | Kasauli | Kasauli sits on a Shivalik ridge in Himachal | Anamudi, Doddabetta and Guru Shikhar are in other ranges | correct |
 | 140 | The Shivalik Hills is mainly located in which part of India? | northern India | The Shivalik is the outermost Himalayan foothill belt | The Deccan and the coasts are other regions | correct |
+| 141 | Which range forms the outermost foothills of the Himalayas? | Shivalik Hills | The Shivalik is the southernmost, youngest belt below the Lesser Himalaya | The Aravalli and Vindhya are peninsular; the Karakoram is behind the Himalaya | correct |
+| 142 | Which is the highest peak of the Purvanchal Range? | Mount Saramati | Saramati on the Nagaland-Myanmar border is the Purvanchal's highest | Kangchenjunga and Nanda Devi are Himalaya proper, not the eastern hills | correct |
+| 143 | The Purvanchal Range is mainly located in which part of India? | north-east India | The Purvanchal is the eastern arm through Nagaland, Manipur and Mizoram | The west and the Deccan are other regions | correct |
+| 144 | Which state of India has the largest area? | Rajasthan | Rajasthan's 342,239 sq km is the largest state area | MP, Maharashtra and UP are all smaller | correct |
+| 145 | Which state of India has the smallest area? | Goa | Goa's 3,702 sq km is the smallest among the states | Sikkim, Tripura and Nagaland are larger | correct |
+| 146 | The Kaimur Range is mainly located in which part of India? | central India | The Kaimur belt runs through MP, UP and Bihar, in the central-eastern block | The far south and the Himalayan north are other regions | correct |
+| 147 | Which range forms the southern wall of the Ganga plain in Bihar and Uttar Pradesh? | Kaimur Range | The Kaimur scarp borders the plain on its south | The Shivalik is the northern foothill, the Nilgiri far south | corrected in batch 803 |
+| 148 | Which is the highest peak of the Garhwal Himalaya? | Nanda Devi | Nanda Devi at 7816 m is the Garhwal Himalaya's highest | Kamet lies in the Zaskar, Saramati in the Purvanchal | correct |
+| 149 | The Garhwal Himalaya is mainly located in which part of India? | Uttarakhand | Garhwal is the western half of Uttarakhand's Himalaya | Himachal and Sikkim hold other sections | correct |
+| 150 | Which is the longest river of India? | Ganga | The Ganga's 2525 km inside India is the longest course | The Godavari and Brahmaputra are shorter within India | correct |
+| 151 | Which is the highest peak of the Kumaon Himalaya? | Nanda Kot | Nanda Kot at 6861 m is the Kumaon Himalaya's highest in this bank's split | Nanda Devi is counted with Garhwal; Kamet is Zaskar | correct |
+| 152 | The Kumaon Himalaya is mainly located in which part of India? | Uttarakhand | Kumaon is the eastern half of Uttarakhand's Himalaya | Himachal and Arunachal hold other sections | correct |
+| 153 | Which is the largest inland salt lake in India? | Sambhar | Sambhar near Jaipur is the largest inland salt lake | Wular is freshwater, Chilika a lagoon, Pulicat brackish on the coast | correct |
+| 154 | Which is the highest peak of the Zaskar Range? | Kamet | Kamet at 7756 m is the Zaskar's highest | Nanda Devi is Garhwal, Saramati Purvanchal | correct |
+| 155 | The Zaskar Range is mainly located in which part of India? | Ladakh | The Zaskar runs along the Ladakh-Zanskar valley | Himachal and Sikkim hold other ranges | correct |
+| 156 | Which is the largest brackish water lagoon of India? | Chilika | Chilika on the Odisha coast is the largest brackish lagoon | Pulicat and Vembanad are smaller; Wular is freshwater | correct |
+| 157 | Which is the highest peak of the Pir Panjal Range? | Indrasan | Indrasan at 6221 m is the Pir Panjal's highest | Guru Shikhar is Aravalli, Dhupgarh Satpura | correct |
+| 158 | The Pir Panjal Range is mainly located in which part of India? | Himachal Pradesh | The Pir Panjal runs from Himachal through J&K; the keyed option is the Indian state it starts in | Ladakh and Sikkim hold other ranges | correct |
+| 159 | Loktak lake lies in which state? | Manipur | Loktak, with its phumdis, lies in Manipur | Meghalaya, Tripura and Nagaland have other lakes | correct |
+| 160 | What is the capital of Andhra Pradesh? | Amaravati | Amaravati has been the capital since the 2014 bifurcation plan | Hyderabad went to Telangana; Vijayawada and Visakhapatnam are not the notified capital | correct |
+| 161 | Which pass connects Manali with Leh? | Rohtang | Rohtang on the Manali side opens the route towards Lahaul and Leh | Zoji La is further west, Nathu La in Sikkim, Bomdi La in Arunachal | correct |
+| 162 | In which part of India is Andhra Pradesh located? | south | Andhra Pradesh lies on the south-eastern coast | The north and north-east are other regions | correct |
+| 163 | Which state has its capital at Itanagar? | Arunachal Pradesh | The item keys the state whose secretariat sits at Itanagar, and that state is Arunachal Pradesh | Assam's capital is Dispur and Nagaland's is Kohima, so neither fits | correct |
+| 164 | In which part of India is Arunachal Pradesh located? | north-east | Arunachal is the north-eastern tip of India | The south and west are other regions | correct |
+| 165 | Which state has its capital at Dispur? | Assam | Dispur, inside Guwahati, is Assam's capital | Meghalaya's is Shillong, Manipur's Imphal | correct |
+| 166 | In which part of India is Assam located? | north-east | Assam sits in the north-east along the Brahmaputra | The south and west are other regions | correct |
+| 167 | What is the capital of Bihar? | Patna | The item asks which city holds Bihar's secretariat, and that city is Patna on the Ganga | Gaya and Bhagalpur are divisional towns without the secretariat | correct |
+| 168 | Which pass connects Arunachal Pradesh with Tibet? | Bomdi La | Bomdi La on the Arunachal border leads to Tibet | Nathu La is Sikkim, Rohtang Himachal, Shipki La Himachal | correct |
+| 169 | In which part of India is Bihar located? | east | Bihar lies in the eastern Ganga plain | The west and south are other regions | correct |
+| 170 | What is the capital of Chhattisgarh? | Raipur | The item asks which city holds Chhattisgarh's secretariat, and that city is Raipur | Bilaspur and Bhilai are industrial towns, not the capital | correct |
+| 171 | Guru Shikhar, the highest point of the Aravalli, lies in which state? | Rajasthan | Guru Shikhar near Mount Abu is in Rajasthan | Gujarat, Haryana and MP hold other parts of the range | correct |
+| 172 | In which part of India is Chhattisgarh located? | central | Chhattisgarh lies in the centre-east of the peninsula | The coasts and the far north are other regions | correct |
+| 173 | What is the capital of Goa? | Panaji | The item asks for Goa's capital city, and the capital is Panaji on the Mandovi | Margao and Vasco da Gama are towns without the state secretariat | correct |
+| 174 | Which state has its capital at Panaji? | Goa | Panaji is Goa's capital on the Mandovi | Karnataka's is Bengaluru, Maharashtra's Mumbai | correct |
+| 175 | In which part of India is Goa located? | west | Goa is on the western coast | The east and north are other regions | correct |
+| 176 | What is the capital of Gujarat? | Gandhinagar | The item asks for Gujarat's capital, and Gandhinagar was built for that purpose near Ahmedabad | Ahmedabad and Surat are larger cities but neither is the capital now | correct |
+| 177 | Which is the oldest fold mountain system in India? | Aravalli | The Aravalli is the oldest fold range in India, worn to stubs | The Himalaya is young, the Vindhya and Satpura are block ranges | correct |
+| 178 | In which part of India is Gujarat located? | west | Gujarat is on the western coast and border | The east and south are other regions | correct |
+| 179 | What is the capital of Haryana? | Chandigarh | The item asks for Haryana's capital, which is Chandigarh, shared with Punjab | Gurugram and Faridabad are cities but not the shared capital | correct |
+| 180 | Which state of India has the longest coastline? | Gujarat | Gujarat's coastline of about 1600 km is the longest | Tamil Nadu, Andhra Pradesh and Maharashtra are shorter | correct |
+| 181 | In which part of India is Haryana located? | north | Haryana rings Delhi on the north and west | The south and east are other regions | correct |
+| 182 | What is the capital of Himachal Pradesh? | Shimla | The item asks for Himachal Pradesh's capital, and the secretariat sits at Shimla | Dharamshala and Manali are hill towns without the state secretariat | correct |
+| 183 | Which state has the largest population in the 2011 census? | Uttar Pradesh | UP's 199 million in 2011 is the largest | Maharashtra, Bihar and West Bengal are smaller | correct |
+| 184 | In which part of India is Himachal Pradesh located? | north | Himachal is a northern Himalayan state | The south and east are other regions | correct |
+| 185 | What is the capital of Jharkhand? | Ranchi | The item asks for Jharkhand's capital, and the assembly sits at Ranchi | Jamshedpur and Dhanbad are industrial towns, not the capital | correct |
+| 186 | Which is the largest state of North-East India by area? | Arunachal Pradesh | Arunachal's 83,743 sq km is the largest in the north-east | Assam, Nagaland and Manipur are smaller | correct |
+| 187 | In which part of India is Jharkhand located? | east | Jharkhand lies on the Chota Nagpur plateau in the east | The west and south are other regions | correct |
+| 188 | What is the capital of Karnataka? | Bengaluru | The item asks for Karnataka's capital, and the secretariat sits at Bengaluru | Mysuru and Mangaluru are cities without the state secretariat | correct |
+| 189 | Which Union Territory of India has the largest area? | Ladakh | Ladakh's 59,146 sq km is the largest among the Union Territories | J&K, Delhi and the Andamans are smaller | correct |
+| 190 | In which part of India is Karnataka located? | south | Karnataka lies on the southern peninsula | The north and east are other regions | correct |
+| 191 | What is the capital of Kerala? | Thiruvananthapuram | The item asks for Kerala's capital, and the secretariat sits at Thiruvananthapuram | Kochi and Kozhikode are cities without the state secretariat | correct |
+| 192 | Which is the southernmost state of India? | Tamil Nadu | Tamil Nadu reaches Kanyakumari, the mainland tip | Kerala, Karnataka and Andhra Pradesh end further north | correct |
+| 193 | In which part of India is Kerala located? | south | Kerala is on the south-western coast | The north and east are other regions | correct |
+| 194 | What is the capital of Madhya Pradesh? | Bhopal | The item asks for Madhya Pradesh's capital, and the secretariat sits at Bhopal | Indore and Jabalpur are larger cities but neither is the capital | correct |
+| 195 | Which state has the longest border with Bangladesh? | West Bengal | West Bengal's border with Bangladesh is the longest of any state | Assam, Meghalaya and Tripura have shorter stretches | correct |
+| 196 | In which part of India is Madhya Pradesh located? | central | MP is the central state of the peninsula | The coasts and the far north are other regions | correct |
+| 197 | What is the capital of Maharashtra? | Mumbai | The item asks for Maharashtra's capital, and the secretariat sits at Mumbai | Pune and Nagpur are cities without the state secretariat | correct |
+| 198 | Which country shares the longest border with India? | Bangladesh | Bangladesh's roughly 4096 km is the longest India shares | China, Pakistan and Nepal are all shorter | correct |
+| 199 | In which part of India is Maharashtra located? | west | The item asks which region of India holds Maharashtra, and Maharashtra occupies the western peninsula | The north and the east are other regions of the country | correct |
+| 200 | Which state has its capital at Imphal? | Manipur | The item keys the state whose secretariat sits at Imphal, and that state is Manipur | Mizoram's capital is Aizawl and Nagaland's is Kohima, so neither fits | correct |

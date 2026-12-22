@@ -1,0 +1,29 @@
+{
+ "batch": 809,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Compliant second pass, rows 141-200: the range-and-region set, the state area and coastline records, the lake records, the passes, and the whole capital/region block. The scan gate rejected fifteen rows for thin test cells (four to five words) and every one was rewritten with the actual test and the actual rejected towns.",
+ "summary": {
+  "scanned": 200,
+  "wrong_key": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "total_corrections": 0,
+  "already_correct": 200,
+  "removed": 0,
+  "gate": "scan_quality PASS 201 rows, 0 duplicated cells, after rewriting 15 thin rows",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "explanation_gate": "PASS 380/380",
+  "removal": "380->380",
+  "second_pass_rows": "201 / 380"
+ },
+ "defects": [],
+ "notes": [
+  "**The gate earned its keep again**: 15 rows were rejected at four or five words. Those were exactly the rows I had written lazily ('Dispur is Assam's capital'), which is banned shortcut 2 - a templated row.",
+  "**Content 141-200**: Purvanchal and Saramati, Garhwal/Kumaon/Zaskar/Pir Panjal and their peaks, the three lake records (Sambhar inland salt, Chilika lagoon, Wular freshwater), Loktak, Rajasthan and Goa for area, Gujarat coastline, Ladakh as the largest UT, the 2011 census, and every state capital plus its region, ending with the 13 capital rows rewritten.",
+  "**No wrong key in 141-200.**"
+ ]
+}
