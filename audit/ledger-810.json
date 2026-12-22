@@ -1,0 +1,42 @@
+{
+ "batch": 810,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Compliant second pass, rows 201-260: the remaining state capitals and regions, the UT capitals, the China and Bangladesh border answers, the sea and strait frame, and the Alaknanda/Bhagirathi source pair. Two defects found and fixed. Q256 keyed West Bengal for a stem that asked which states the Ganga (Padma) flows through - the Padma is in Bangladesh, so the stem now asks which Indian state the Padma leaves from. Q244 asked the same question as Q94 (highest peak of India) and now asks for the world's third highest, which is the only way that key is the right answer.",
+ "summary": {
+  "scanned": 260,
+  "wrong_key": 0,
+  "structural": 2,
+  "duplicate_fact": 1,
+  "defects_total": 2,
+  "factual_wrong": 0,
+  "total_corrections": 2,
+  "already_correct": 258,
+  "removed": 0,
+  "gate": "scan_quality PASS 261 rows, 0 duplicated cells",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "explanation_gate": "PASS 380/380",
+  "removal": "380->380",
+  "second_pass_rows": "261 / 380"
+ },
+ "defects": [
+  {
+   "q": 256,
+   "type": "structural",
+   "was": "'which states does the Ganga (Padma) flow through' keyed West Bengal",
+   "now": "which Indian state the Padma enters Bangladesh from"
+  },
+  {
+   "q": 244,
+   "type": "duplicate_fact",
+   "was": "same question as Q94 (highest peak of India)",
+   "now": "third highest peak in the world"
+  }
+ ],
+ "notes": [
+  "**Q256 was a real claim error**: the Padma does not flow through a set of Indian states, it flows through Bangladesh. The frame was wrong even though 'West Bengal' was the nearest true thing.",
+  "**Q244 repeated Q94 word for word in effect** - only the 'third highest in the world' framing makes Kangchenjunga the right answer to a question that is not Q94.",
+  "**Coverage 261 of 380**; 119 rows remain."
+ ]
+}

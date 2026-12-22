@@ -209,3 +209,63 @@ called clean.
 | 198 | Which country shares the longest border with India? | Bangladesh | Bangladesh's roughly 4096 km is the longest India shares | China, Pakistan and Nepal are all shorter | correct |
 | 199 | In which part of India is Maharashtra located? | west | The item asks which region of India holds Maharashtra, and Maharashtra occupies the western peninsula | The north and the east are other regions of the country | correct |
 | 200 | Which state has its capital at Imphal? | Manipur | The item keys the state whose secretariat sits at Imphal, and that state is Manipur | Mizoram's capital is Aizawl and Nagaland's is Kohima, so neither fits | correct |
+| 201 | In which part of India is Manipur located? | north-east | Manipur is a north-eastern hill state on the Myanmar border | The west and the southern peninsula are other regions | correct |
+| 202 | Which state has its capital at Shillong? | Meghalaya | Shillong is Meghalaya's capital, the old Assam capital | Assam's capital moved to Dispur, Mizoram's is Aizawl | correct |
+| 203 | In which part of India is Meghalaya located? | north-east | Meghalaya sits in the north-east, wedged between Assam and Bangladesh | The west and south are other regions | correct |
+| 204 | Which state has its capital at Aizawl? | Mizoram | Aizawl is Mizoram's capital in the Mizo hills | Manipur's is Imphal, Tripura's Agartala | correct |
+| 205 | In which part of India is Mizoram located? | north-east | Mizoram is the southernmost north-eastern state, on the Myanmar border | The west and north are other regions | correct |
+| 206 | Which state has its capital at Kohima? | Nagaland | Kohima is Nagaland's capital, where the 1944 battle was fought | Manipur's is Imphal, Meghalaya's Shillong | correct |
+| 207 | In which part of India is Nagaland located? | north-east | Nagaland lies in the north-east on the Myanmar border | The south and west are other regions | correct |
+| 208 | What is the capital of Odisha? | Bhubaneswar | Bhubaneswar is Odisha's capital, the temple city | Cuttack and Puri are not the capital | correct |
+| 209 | Which state shares the longest border with China? | Arunachal Pradesh | The McMahon Line along Arunachal is the longest stretch India holds against China | Sikkim, Uttarakhand and Himachal hold shorter borders | correct |
+| 210 | In which part of India is Odisha located? | east | Odisha lies on the eastern coast along the Bay of Bengal | The north and west are other regions | correct |
+| 211 | What is the capital of Punjab? | Chandigarh | Chandigarh is Punjab's capital, shared with Haryana | Amritsar and Ludhiana are not the capital | correct |
+| 212 | In which part of India is Punjab located? | north | Punjab is a northern plains state on the Pakistan border | The south and east are other regions | correct |
+| 213 | What is the capital of Rajasthan? | Jaipur | Jaipur is Rajasthan's capital, the pink city | Jodhpur and Udaipur are not the capital | correct |
+| 214 | The Tropic of Cancer passes through how many Indian states? | Eight | The line crosses eight states from Gujarat to Mizoram | Six, ten and four are all wrong counts for the present map | correct |
+| 215 | In which part of India is Rajasthan located? | north-west | Rajasthan is the north-western desert state on the Pakistan border | The east and south are other regions | correct |
+| 216 | Which state has its capital at Gangtok? | Sikkim | Gangtok is Sikkim's capital in the eastern Himalaya | Arunachal's is Itanagar, Bhutan's is Thimphu | correct |
+| 217 | In which part of India is Sikkim located? | north-east | Sikkim lies in the north-east between Nepal, Tibet and Bhutan | The south and west are other regions | correct |
+| 218 | What is the capital of Tamil Nadu? | Chennai | Chennai is Tamil Nadu's capital on the Coromandel coast | Madurai and Coimbatore are not the capital | correct |
+| 219 | Which line forms the boundary between India and Pakistan? | Radcliffe Line | Radcliffe drew the 1947 boundary that became the India-Pakistan line | The McMahon Line is the China border, the Durand Line is Afghanistan-Pakistan | correct |
+| 220 | In which part of India is Tamil Nadu located? | south | Tamil Nadu is the southern state reaching Kanyakumari | The north and east are other regions | correct |
+| 221 | What is the capital of Telangana? | Hyderabad | Hyderabad is Telangana's capital, retained for ten years after 2014 | Warangal and Karimnagar are not the capital | correct |
+| 222 | Which sea lies to the west of India? | Arabian Sea | The Arabian Sea washes the west coast from Gujarat to Kerala | The Bay of Bengal is the east coast; the Red Sea and Caspian are elsewhere | correct |
+| 223 | In which part of India is Telangana located? | south | Telangana is a southern Deccan state around Hyderabad | The north and east are other regions | correct |
+| 224 | Which state has its capital at Agartala? | Tripura | Agartala is Tripura's capital near the Bangladesh border | Mizoram's is Aizawl, Manipur's Imphal | correct |
+| 225 | In which part of India is Tripura located? | north-east | Tripura is a north-eastern state surrounded by Bangladesh on three sides | The west and south are other regions | correct |
+| 226 | What is the capital of Uttar Pradesh? | Lucknow | Lucknow is UP's capital, the old Nawabi city | Kanpur and Varanasi are not the capital | correct |
+| 227 | Which bay lies to the east of India? | Bay of Bengal | The Bay of Bengal washes the east coast from Bengal to Tamil Nadu | The Arabian Sea is west; the Persian Gulf and Gulf of Mannar are smaller waters | correct |
+| 228 | In which part of India is Uttar Pradesh located? | north | UP lies in the northern Ganga plain below Uttarakhand | The south and east are other regions | correct |
+| 229 | What is the capital of Uttarakhand? | Dehradun | Dehradun is Uttarakhand's capital in the Doon valley | Haridwar and Nainital are not the capital, though Nainital holds the High Court | correct |
+| 230 | Which strait separates India from Sri Lanka? | Palk Strait | The Palk Strait runs between Rameswaram and the Sri Lankan coast | The Bering and Malacca straits are elsewhere; the Ten Degree Channel splits the Andamans | correct |
+| 231 | In which part of India is Uttarakhand located? | north | Uttarakhand is the northern Himalayan state on the Nepal and Tibet borders | The south and west are other regions | correct |
+| 232 | What is the capital of West Bengal? | Kolkata | Kolkata is West Bengal's capital on the Hooghly | Howrah and Siliguri are not the capital | correct |
+| 233 | How many states share a border with Assam? | Seven | Assam touches Arunachal, Nagaland, Manipur, Mizoram, Tripura, Meghalaya and West Bengal | Five, nine and three are wrong counts | correct |
+| 234 | In which part of India is West Bengal located? | east | West Bengal lies in the east, from the Himalaya to the Sundarbans | The north-west and south are other regions | correct |
+| 235 | Which two cities serve as the capitals of the Union Territory of Jammu and Kashmir? | Srinagar and Jammu | Srinagar is the summer capital and Jammu the winter capital | Leh and Kargil belong to Ladakh; Shimla and Dharamshala to Himachal | corrected in batch 803 |
+| 236 | What is the capital of the Union Territory of Ladakh? | Leh | Leh is the headquarters of the Ladakh Union Territory | Kargil is a district town, not the capital | correct |
+| 237 | What is the capital of the Union Territory of Delhi? | New Delhi | New Delhi is the capital of the National Capital Territory and of India | Old Delhi is a district within the city, not the capital | correct |
+| 238 | Which state lies between Assam and Bangladesh? | Meghalaya | Meghalaya's whole southern edge touches Bangladesh and its north touches Assam | Tripura touches Bangladesh but not Assam; West Bengal touches neither in that way | correct |
+| 239 | Which city is the capital of the Union Territory that includes Karaikal and Yanam? | Puducherry | Puducherry town is the capital of the Union Territory of the same name | Karaikal and Yanam are its own districts, not the capital | correct |
+| 240 | What is the capital of the Union Territory of Andaman and Nicobar? | Port Blair | Port Blair is the headquarters of the island territory | Car Nicobar and Havelock are islands without the secretariat | correct |
+| 241 | What is the capital of the Union Territory of Lakshadweep? | Kavaratti | Kavaratti is the headquarters of Lakshadweep | Minicoy and Agatti are other islands in the group | correct |
+| 242 | Which town is the capital of the merged western Union Territory that includes Silvassa? | Daman | Daman is the capital of the merged Dadra and Nagar Haveli and Daman and Diu territory | Silvassa is the other district headquarters; Diu is a third district | correct |
+| 243 | Which is the longest river of India flowing entirely within India? | Godavari | The Godavari runs about 1465 km without leaving India | The Narmada and Kaveri are shorter; the Ganga and Brahmaputra cross borders | correct |
+| 244 | Which is the third highest mountain peak in the world? | Kangchenjunga | At 8586 m Kangchenjunga follows Everest and K2 | Lhotse, Makalu and Cho Oyu are fourth, fifth and sixth | corrected in batch 810 |
+| 245 | Which is the highest peak located entirely within India? | Nanda Devi | Nanda Devi at 7816 m lies wholly in Uttarakhand | Kangchenjunga is on the Nepal border, K2 is in occupied territory | correct |
+| 246 | Which is the longest mountain range of India? | Aravalli Range | The Aravalli runs some 670 km from Delhi to Gujarat | The Vindhya, Satpura and Shivalik are shorter ranges | correct |
+| 247 | Which is the southernmost point of mainland India? | Kanyakumari | Kanyakumari is the mainland tip in Tamil Nadu | Indira Point is in the Nicobars, not the mainland | correct |
+| 248 | Which state of India has the longest coastline? | Gujarat | Gujarat's indented coast of about 1600 km is the longest | Tamil Nadu, Andhra Pradesh and Maharashtra are shorter | correct |
+| 249 | Which is the largest freshwater lake of India? | Wular Lake | Wular in Kashmir is the largest freshwater lake | Sambhar is salt, Chilika a lagoon | corrected in batch 803 |
+| 250 | Which lake in Odisha is known for its Irrawaddy dolphins? | Chilika Lake | Chilika's brackish water holds the Irrawaddy dolphin population | Wular, Sambhar and Loktak hold no such marine dolphin | corrected in batch 804 |
+| 251 | Dal lake lies in which city? | Srinagar | Dal lake lies inside Srinagar in the Kashmir valley | Leh, Jammu and Shimla have no Dal lake | corrected in batch 804 |
+| 252 | Which state is called the Spice Garden of India? | Kerala | Kerala's cardamom, pepper and clove tracts carry the name | Punjab and Gujarat are grain and cotton states | correct |
+| 253 | Which state is called the Land of Five Rivers? | Punjab | Punjab is named for the Sutlej, Beas, Ravi, Chenab and Jhelum | Kerala and Assam are known for other crops | correct |
+| 254 | The Padma is the name of which river in Bangladesh? | Ganga | The Ganga becomes the Padma after entering Bangladesh | The Yamuna and Brahmaputra keep their names there, the Brahmaputra as the Jamuna | correct |
+| 255 | The Ganga (Padma) river finally drains into which water body? | Bay of Bengal | The Padma joins the Meghna and reaches the Bay of Bengal | The Arabian Sea is on the other coast | correct |
+| 256 | The Padma enters Bangladesh from which Indian state? | West Bengal | The Ganga leaves West Bengal as the Padma at the Rajshahi border | Bihar and Jharkhand lie upstream, before the river becomes the Padma | corrected in batch 810 |
+| 257 | The Alaknanda river rises from which place? | Satopanth Glacier | The Alaknanda starts at the Satopanth glacier below Badrinath | The Gangotri glacier feeds the Bhagirathi, the Yamunotri the Yamuna | correct |
+| 258 | The Alaknanda river finally drains into which water body? | Ganga | It joins the Bhagirathi at Devprayag to form the Ganga | The Yamuna and Ghaghara are separate channels | correct |
+| 259 | Which states does the Alaknanda river flow through? | Uttarakhand | Its whole course lies in Uttarakhand, from Satopanth to Devprayag | Bihar and UP are downstream of the Ganga it feeds | correct |
+| 260 | The Bhagirathi river rises from which place? | Gangotri Glacier | The Bhagirathi rises at Gaumukh from the Gangotri glacier | The Satopanth glacier feeds the Alaknanda, the Yamunotri the Yamuna | correct |
