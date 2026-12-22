@@ -33,3 +33,4 @@ The other three files still need their compliant second pass:
 
 A ledger may only record a gate result that the command printed in the same session. Batch 794 broke that and the register was
 written after the mistake was found.
+- exam-mock-sets/dhs-dme/set-1.json: **audited, 0 wrong** (batch 828); verified-quotes file still to be written.

@@ -1,0 +1,39 @@
+{
+ "batch": 828,
+ "file": "data/exam-mock-sets/dhs-dme/set-1.json",
+ "slug": "dhs-dme-set-1",
+ "date": "2026-12-22",
+ "schema": "dict with setNumber, title, exam, blueprint and questions[100]; items use q/options/correct/explanation",
+ "mode": "Deep scan of all 100 questions, one row each in audit/deep-scan-828.md. Every arithmetic item was recomputed by hand: SD of 2,3,6,9,10 is root ten after variance ten; 2x+3y=12 with 3x+2y=13 gives x+y=5 by addition; 0.2 cubed is 0.008; variance of 2,4,6,8,10 is 8; SP of ten equal to CP of twelve gives twenty per cent; 40 L at 25 per cent water is 3:1; SI on 1500 at 8 per cent for two years is 240; and Q99 asks mean deviation, not standard deviation, so 2.4 is right and 2.83 would be the trap. The reasoning items (10, 12, 18, 23, 49, 75) were settled by the standard assumption, course of action and weakening tests. The computer items were checked against the actual shortcuts: Esc cancels, F5 starts from the first slide, Ctrl+T opens the font dialog in PowerPoint (Ctrl+D is Word), End goes to the line end, Ctrl+A selects all.",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "21 of 100 re-solved with options hidden, all matching",
+  "gate": "scan_quality PASS 100 rows, 0 duplicated cells after four thin cells were rewritten",
+  "crosscheck": "clean",
+  "positions": {
+   "before": "A25 B25 C25 D25",
+   "after": "A25 B25 C25 D25"
+  },
+  "removal": "100->100",
+  "parity": "audit_file 100/100 clean"
+ },
+ "defects": [],
+ "notes": [
+  "**First exam-mock-set file, and it is clean**: 0 wrong answers, positions already balanced at 25 each.",
+  "**The one real trap was Q99**: the question asks mean deviation, so 2.4 is right and the standard deviation 2.83 is the distractor bait. A careless reader would call the key wrong.",
+  "**Q44 depends on the frame**: Ctrl+T opens the font dialog in PowerPoint but not in Word, and the stem does say PowerPoint, so the key holds.",
+  "**verified quotes file still to be written for this file** - the sources are Wikipedia-checkable (Digboi, Kamakhya, Jonaki, Saraighat), but the quote pass has not been run yet."
+ ]
+}
