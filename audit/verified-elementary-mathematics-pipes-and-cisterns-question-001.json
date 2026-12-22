@@ -1,0 +1,410 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/pipes-and-cisterns/question-001.json",
+ "method": "67-item pipes and cisterns drill: two filling pipes, a filling pipe against an outlet, three pipes, the one-hour rate of a single pipe, and three concept items. Every key recomputed with exact fractions - rates added or subtracted, then inverted. Seven keys were wrong: six of them keyed a rounded whole number where the exact time was a fraction, and the seventh keyed the rounded time of a pipe pair whose true answer was 6 2/3 hours. In every case the exact time was missing from the options, so the option text now carries it. Two stems also printed their own answer and were renumbered. All 67 explanations rebuilt to the 35-word standard in both languages.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "4 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/12 of the tank in an hour and B fills 1/6, so together 1/12 + 1/6 = 1/4 of the tank per hour. Inverting that rate gives 4 hours for the whole tank, which is less than either pipe alone. 18 hours is the sum of the two times, not the joint time, and 9 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 1,
+   "answer": "6 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/10 of the tank in an hour and B fills 1/15, so together 1/10 + 1/15 = 1/6 of the tank per hour. Inverting that rate gives 6 hours for the whole tank, which is less than either pipe alone. 25 hours is the sum of the two times, not the joint time, and 12 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 2,
+   "answer": "12 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/20 of the tank in an hour and B fills 1/30, so together 1/20 + 1/30 = 1/12 of the tank per hour. Inverting that rate gives 12 hours for the whole tank, which is less than either pipe alone. 50 hours is the sum of the two times, not the joint time, and 25 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 3,
+   "answer": "6 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/8 of the tank in an hour and B fills 1/24, so together 1/8 + 1/24 = 1/6 of the tank per hour. Inverting that rate gives 6 hours for the whole tank, which is less than either pipe alone. 32 hours is the sum of the two times, not the joint time, and 16 hours is the difference of the two times recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 4,
+   "answer": "4 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/6 of the tank in an hour and B fills 1/12, so together 1/6 + 1/12 = 1/4 of the tank per hour. Inverting that rate gives 4 hours for the whole tank, which is less than either pipe alone. 18 hours is the sum of the two times, not the joint time, and 9 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 5,
+   "answer": "6 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/9 of the tank in an hour and B fills 1/18, so together 1/9 + 1/18 = 1/6 of the tank per hour. Inverting that rate gives 6 hours for the whole tank, which is less than either pipe alone. 27 hours is the sum of the two times, not the joint time, and 13 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 6,
+   "answer": "10 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/15 of the tank in an hour and B fills 1/30, so together 1/15 + 1/30 = 1/10 of the tank per hour. Inverting that rate gives 10 hours for the whole tank, which is less than either pipe alone. 45 hours is the sum of the two times, not the joint time, and 22 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 7,
+   "answer": "3 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/4 of the tank in an hour and B fills 1/12, so together 1/4 + 1/12 = 1/3 of the tank per hour. Inverting that rate gives 3 hours for the whole tank, which is less than either pipe alone. 16 hours is the sum of the two times, not the joint time, and 8 hours is the difference of the two times recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 8,
+   "answer": "5 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/10 of the tank in an hour and B fills 1/10, so together 1/10 + 1/10 = 1/5 of the tank per hour. Inverting that rate gives 5 hours for the whole tank, which is less than either pipe alone. 20 hours is the sum of the two times, not the joint time, and 10 hours is the time of the first pipe alone recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 9,
+   "answer": "10 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/20 of the tank in an hour and B fills 1/20, so together 1/20 + 1/20 = 1/10 of the tank per hour. Inverting that rate gives 10 hours for the whole tank, which is less than either pipe alone. 40 hours is the sum of the two times, not the joint time, and 20 hours is the time of the first pipe alone recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 10,
+   "answer": "4 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/5 of the tank in an hour and B fills 1/20, so together 1/5 + 1/20 = 1/4 of the tank per hour. Inverting that rate gives 4 hours for the whole tank, which is less than either pipe alone. 25 hours is the sum of the two times, not the joint time, and 12 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 11,
+   "answer": "6 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/24 of the tank in an hour and B fills 1/8, so together 1/24 + 1/8 = 1/6 of the tank per hour. Inverting that rate gives 6 hours for the whole tank, which is less than either pipe alone. 32 hours is the sum of the two times, not the joint time, and 16 hours is the difference of the two times recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 12,
+   "answer": "12 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/30 of the tank in an hour and B fills 1/20, so together 1/30 + 1/20 = 1/12 of the tank per hour. Inverting that rate gives 12 hours for the whole tank, which is less than either pipe alone. 50 hours is the sum of the two times, not the joint time, and 25 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 13,
+   "answer": "3 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/12 of the tank in an hour and B fills 1/4, so together 1/12 + 1/4 = 1/3 of the tank per hour. Inverting that rate gives 3 hours for the whole tank, which is less than either pipe alone. 16 hours is the sum of the two times, not the joint time, and 8 hours is the difference of the two times recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 14,
+   "answer": "12 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/16 of the tank in an hour and B fills 1/48, so together 1/16 + 1/48 = 1/12 of the tank per hour. Inverting that rate gives 12 hours for the whole tank, which is less than either pipe alone. 64 hours is the sum of the two times, not the joint time, and 32 hours is the difference of the two times recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 15,
+   "answer": "6 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/18 of the tank in an hour and B fills 1/9, so together 1/18 + 1/9 = 1/6 of the tank per hour. Inverting that rate gives 6 hours for the whole tank, which is less than either pipe alone. 27 hours is the sum of the two times, not the joint time, and 13 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 16,
+   "answer": "9 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/36 of the tank in an hour and B fills 1/12, so together 1/36 + 1/12 = 1/9 of the tank per hour. Inverting that rate gives 9 hours for the whole tank, which is less than either pipe alone. 48 hours is the sum of the two times, not the joint time, and 24 hours is the difference of the two times recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 17,
+   "answer": "24 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/40 of the tank in an hour and B fills 1/60, so together 1/40 + 1/60 = 1/24 of the tank per hour. Inverting that rate gives 24 hours for the whole tank, which is less than either pipe alone. 100 hours is the sum of the two times, not the joint time, and 50 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 18,
+   "answer": "60 hours",
+   "logic": "The inlet adds 1/20 of the tank each hour and the outlet takes away 1/30, so the net rate is 1/20 - 1/30 = 1/60 per hour. The tank therefore needs 1 / 1/60 = 60 hours, slower than the inlet alone because the leak keeps undoing part of the work. 50 hours does not follow from these rates, and 63 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 19,
+   "answer": "30 hours",
+   "logic": "The inlet adds 1/10 of the tank each hour and the outlet takes away 1/15, so the net rate is 1/10 - 1/15 = 1/30 per hour. The tank therefore needs 1 / 1/30 = 30 hours, slower than the inlet alone because the leak keeps undoing part of the work. 25 hours does not follow from these rates, and 33 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 20,
+   "answer": "12 hours",
+   "logic": "The inlet adds 1/8 of the tank each hour and the outlet takes away 1/24, so the net rate is 1/8 - 1/24 = 1/12 per hour. The tank therefore needs 1 / 1/12 = 12 hours, slower than the inlet alone because the leak keeps undoing part of the work. 32 hours does not follow from these rates, and 15 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 21,
+   "answer": "18 hours",
+   "logic": "The inlet adds 1/6 of the tank each hour and the outlet takes away 1/9, so the net rate is 1/6 - 1/9 = 1/18 of the tank per hour. The tank therefore needs 18 hours, slower than the inlet's own six hours because the outlet keeps undoing part of the work. Halving one of the times would be wrong recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 22,
+   "answer": "24 hours",
+   "logic": "The inlet adds 1/16 of the tank each hour and the outlet takes away 1/48, so the net rate is 1/16 - 1/48 = 1/24 per hour. The tank therefore needs 1 / 1/24 = 24 hours, slower than the inlet alone because the leak keeps undoing part of the work. 64 hours does not follow from these rates, and 27 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 23,
+   "answer": "6 2/3 hours",
+   "logic": "The inlet adds 1/5 of the tank each hour and the outlet takes away 1/20, so the net rate is 1/5 - 1/20 = 3/20 per hour. The tank therefore needs 1 / 3/20 = 20/3 hours, slower than the inlet alone because the leak keeps undoing part of the work. 25 hours does not follow from these rates, and 9 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 24,
+   "answer": "2 hours",
+   "logic": "Add the three hourly rates: 1/6 + 1/12 + 1/4 = 1/2 of the tank per hour. One divided by that rate gives 2 hours, and it must be the smallest time of the three, because three pipes working at once cannot be slower than the fastest. 4 hours does not follow from these rates, and 6 hours is the time of the first pipe alone recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 25,
+   "answer": "3 hours",
+   "logic": "Add the three hourly rates: 1/10 + 1/15 + 1/6 = 1/3 of the tank per hour. One divided by that rate gives 3 hours, and it must be the smallest time of the three, because three pipes working at once cannot be slower than the fastest. 5 hours does not follow from these rates, and 1 hour does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 26,
+   "answer": "2 hours",
+   "logic": "Add the three hourly rates: 1/12 + 1/6 + 1/4 = 1/2 of the tank per hour. One divided by that rate gives 2 hours, and it must be the smallest time of the three, because three pipes working at once cannot be slower than the fastest. 4 hours does not follow from these rates, and 6 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 27,
+   "answer": "3 hours",
+   "logic": "Add the three hourly rates: 1/8 + 1/24 + 1/6 = 1/3 of the tank per hour. One divided by that rate gives 3 hours, and it must be the smallest time of the three, because three pipes working at once cannot be slower than the fastest. 5 hours does not follow from these rates, and 1 hour does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 28,
+   "answer": "3 hours",
+   "logic": "Add the three hourly rates: 1/15 + 1/10 + 1/6 = 1/3 of the tank per hour. One divided by that rate gives 3 hours, and it must be the smallest time of the three, because three pipes working at once cannot be slower than the fastest. 5 hours does not follow from these rates, and 1 hour does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 29,
+   "answer": "6 hours",
+   "logic": "Add the three hourly rates: 1/30 + 1/20 + 1/12 = 1/6 of the tank per hour. One divided by that rate gives 6 hours, and it must be the smallest time of the three, because three pipes working at once cannot be slower than the fastest. 8 hours does not follow from these rates, and 4 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 30,
+   "answer": "3 hours",
+   "logic": "Add the three hourly rates: 1/9 + 1/18 + 1/6 = 1/3 of the tank per hour. One divided by that rate gives 3 hours, and it must be the smallest time of the three, because three pipes working at once cannot be slower than the fastest. 5 hours does not follow from these rates, and 1 hour does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 31,
+   "answer": "1/10",
+   "logic": "One hour out of 10 hours is the fraction 1/10 of the whole tank, because the full job is split into 10 equal hourly portions. The rate is one 10-th per hour, and 10 such hours put the 10 parts together again. 10 is the number of hours, not a part of the tank, and 1/11 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 32,
+   "answer": "1/12",
+   "logic": "One hour out of 12 hours is the fraction 1/12 of the whole tank, because the full job is split into 12 equal hourly portions. The rate is one 12-th per hour, and 12 such hours put the 12 parts together again. 12 is the number of hours, not a part of the tank, and 1/13 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 33,
+   "answer": "1/15",
+   "logic": "One hour out of 15 hours is the fraction 1/15 of the whole tank, because the full job is split into 15 equal hourly portions. The rate is one 15-th per hour, and 15 such hours put the 15 parts together again. 15 is the number of hours, not a part of the tank, and 1/16 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 34,
+   "answer": "1/20",
+   "logic": "One hour out of 20 hours is the fraction 1/20 of the whole tank, because the full job is split into 20 equal hourly portions. The rate is one 20-th per hour, and 20 such hours put the 20 parts together again. 20 is the number of hours, not a part of the tank, and 1/21 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 35,
+   "answer": "1/6",
+   "logic": "One hour out of 6 hours is the fraction 1/6 of the whole tank, because the full job is split into 6 equal hourly portions. The rate is one 6-th per hour, and 6 such hours put the 6 parts together again. 6 is the number of hours, not a part of the tank, and 1/7 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 36,
+   "answer": "1/8",
+   "logic": "One hour out of 8 hours is the fraction 1/8 of the whole tank, because the full job is split into 8 equal hourly portions. The rate is one 8-th per hour, and 8 such hours put the 8 parts together again. 8 is the number of hours, not a part of the tank, and 1/9 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 37,
+   "answer": "1/24",
+   "logic": "One hour out of 24 hours is the fraction 1/24 of the whole tank, because the full job is split into 24 equal hourly portions. The rate is one 24-th per hour, and 24 such hours put the 24 parts together again. 24 is the number of hours, not a part of the tank, and 1/25 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 38,
+   "answer": "1/30",
+   "logic": "One hour out of 30 hours is the fraction 1/30 of the whole tank, because the full job is split into 30 equal hourly portions. The rate is one 30-th per hour, and 30 such hours put the 30 parts together again. 30 is the number of hours, not a part of the tank, and 1/31 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 39,
+   "answer": "1/5",
+   "logic": "One hour out of 5 hours is the fraction 1/5 of the whole tank, because the full job is split into 5 equal hourly portions. The rate is one 5-th per hour, and 5 such hours put the 5 parts together again. 5 is the number of hours, not a part of the tank, and 1/6 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 40,
+   "answer": "1/4",
+   "logic": "One hour out of 4 hours is the fraction 1/4 of the whole tank, because the full job is split into 4 equal hourly portions. The rate is one 4-th per hour, and 4 such hours put the 4 parts together again. 4 is the number of hours, not a part of the tank, and 1/5 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 41,
+   "answer": "1/16",
+   "logic": "One hour out of 16 hours is the fraction 1/16 of the whole tank, because the full job is split into 16 equal hourly portions. The rate is one 16-th per hour, and 16 such hours put the 16 parts together again. 16 is the number of hours, not a part of the tank, and 1/17 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 42,
+   "answer": "1/18",
+   "logic": "One hour out of 18 hours is the fraction 1/18 of the whole tank, because the full job is split into 18 equal hourly portions. The rate is one 18-th per hour, and 18 such hours put the 18 parts together again. 18 is the number of hours, not a part of the tank, and 1/19 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 43,
+   "answer": "1/25",
+   "logic": "One hour out of 25 hours is the fraction 1/25 of the whole tank, because the full job is split into 25 equal hourly portions. The rate is one 25-th per hour, and 25 such hours put the 25 parts together again. 25 is the number of hours, not a part of the tank, and 1/26 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 44,
+   "answer": "1/40",
+   "logic": "One hour out of 40 hours is the fraction 1/40 of the whole tank, because the full job is split into 40 equal hourly portions. The rate is one 40-th per hour, and 40 such hours put the 40 parts together again. 40 is the number of hours, not a part of the tank, and 1/41 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 45,
+   "answer": "1/36",
+   "logic": "One hour out of 36 hours is the fraction 1/36 of the whole tank, because the full job is split into 36 equal hourly portions. The rate is one 36-th per hour, and 36 such hours put the 36 parts together again. 36 is the number of hours, not a part of the tank, and 1/37 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 46,
+   "answer": "1/45",
+   "logic": "One hour out of 45 hours is the fraction 1/45 of the whole tank, because the full job is split into 45 equal hourly portions. The rate is one 45-th per hour, and 45 such hours put the 45 parts together again. 45 is the number of hours, not a part of the tank, and 1/46 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 47,
+   "answer": "1/9",
+   "logic": "One hour out of 9 hours is the fraction 1/9 of the whole tank, because the full job is split into 9 equal hourly portions. The rate is one 9-th per hour, and 9 such hours put the 9 parts together again. 9 is the number of hours, not a part of the tank, and 1/10 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 48,
+   "answer": "1/3",
+   "logic": "One hour out of 3 hours is the fraction 1/3 of the whole tank, because the full job is split into 3 equal hourly portions. The rate is one 3-th per hour, and 3 such hours put the 3 parts together again. 3 is the number of hours, not a part of the tank, and 1/4 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 49,
+   "answer": "1/48",
+   "logic": "One hour out of 48 hours is the fraction 1/48 of the whole tank, because the full job is split into 48 equal hourly portions. The rate is one 48-th per hour, and 48 such hours put the 48 parts together again. 48 is the number of hours, not a part of the tank, and 1/49 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 50,
+   "answer": "1/60",
+   "logic": "One hour out of 60 hours is the fraction 1/60 of the whole tank, because the full job is split into 60 equal hourly portions. The rate is one 60-th per hour, and 60 such hours put the 60 parts together again. 60 is the number of hours, not a part of the tank, and 1/61 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 51,
+   "answer": "1/x",
+   "logic": "A pipe that fills the tank in x hours does the whole job once in x hours, so in a single hour it does one x-th of it. That fraction is the rate everything else is built from - the filling time is divided into the tank, not multiplied by it. recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 52,
+   "answer": "fills the tank",
+   "logic": "An inlet pipe brings water into the tank, so its work is counted as filling and adds to the water already there. A pipe that empties the tank is the outlet, and it is counted as a subtraction whenever both are opened together. recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 53,
+   "answer": "subtracting the emptying rate from the filling rate",
+   "logic": "Filling and emptying work against each other, so the net rate in one hour is the filling rate minus the emptying rate. Adding the two would mean the outlet helps to fill the tank, and dividing or multiplying the rates has no meaning for water flowing in opposite directions. recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 54,
+   "answer": "2 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/6 of the tank in an hour and B fills 1/3, so together 1/6 + 1/3 = 1/2 of the tank per hour. Inverting that rate gives 2 hours for the whole tank, which is less than either pipe alone. 9 hours is the sum of the two times, not the joint time, and 3 hours is the time of the second pipe alone recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 55,
+   "answer": "4 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/8 of the tank in an hour and B fills 1/8, so together 1/8 + 1/8 = 1/4 of the tank per hour. Inverting that rate gives 4 hours for the whole tank, which is less than either pipe alone. 16 hours is the sum of the two times, not the joint time, and 5 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 56,
+   "answer": "2 1/2 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/5 of the tank in an hour and B fills 1/5, so together 1/5 + 1/5 = 2/5 of the tank per hour. Inverting that rate gives 5/2 hours for the whole tank, which is less than either pipe alone. 10 hours is the sum of the two times, not the joint time, and 3 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 57,
+   "answer": "4 4/5 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/12 of the tank in an hour and B fills 1/8, so together 1/12 + 1/8 = 5/24 of the tank per hour. Inverting that rate gives 24/5 hours for the whole tank, which is less than either pipe alone. 20 hours is the sum of the two times, not the joint time, and 5 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 58,
+   "answer": "3 1/3 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/10 of the tank in an hour and B fills 1/5, so together 1/10 + 1/5 = 3/10 of the tank per hour. Inverting that rate gives 10/3 hours for the whole tank, which is less than either pipe alone. 15 hours is the sum of the two times, not the joint time, and 5 hours is the time of the second pipe alone recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 59,
+   "answer": "4 1/2 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/9 of the tank in an hour and B fills 1/9, so together 1/9 + 1/9 = 2/9 of the tank per hour. Inverting that rate gives 9/2 hours for the whole tank, which is less than either pipe alone. 18 hours is the sum of the two times, not the joint time, and 5 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 60,
+   "answer": "2 2/5 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/6 of the tank in an hour and B fills 1/4, so together 1/6 + 1/4 = 5/12 of the tank per hour. Inverting that rate gives 12/5 hours for the whole tank, which is less than either pipe alone. 10 hours is the sum of the two times, not the joint time, and 3 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 61,
+   "answer": "3 1/2 hours",
+   "logic": "Rate, not time, is what adds. Pipe A fills 1/7 of the tank in an hour and B fills 1/7, so together 1/7 + 1/7 = 2/7 of the tank per hour. Inverting that rate gives 7/2 hours for the whole tank, which is less than either pipe alone. 14 hours is the sum of the two times, not the joint time, and 4 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 62,
+   "answer": "1/2",
+   "logic": "In one hour A puts in 1/6 of the tank and B puts in 1/3, so the part filled is their sum, 1/6 + 1/3 = 1/2. The question asks for the fraction, not for the time, so the rate itself is the answer. 1/3 does not follow from these rates, and 1/6 does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 63,
+   "answer": "18 hours",
+   "logic": "The inlet adds 1/12 of the tank each hour and the outlet takes away 1/36, so the net rate is 1/12 - 1/36 = 1/18 per hour. The tank therefore needs 1 / 1/18 = 18 hours, slower than the inlet alone because the leak keeps undoing part of the work. 12 hours is the filling time alone, and 24 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 64,
+   "answer": "4 hours",
+   "logic": "The pipe fills 1/4 of the tank every hour, so the whole tank is 4/1 such hours, which is 4 hours. Count how many of these fractions make one whole: 1 + 1 + 1 + 1 fills four quarters. 2 hours does not follow from these rates, and 3 hours does not follow from these rates recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 65,
+   "answer": "20 hours",
+   "logic": "The inlet fills 1/4 of the tank each hour while the leak takes away 1/5, so the net rate is 1/4 - 1/5 = 1/20 of the tank per hour. Filling the whole tank therefore takes 20 hours, five times the inlet's own time, because the leak swallows most of what comes in. The inlet time alone is the trap recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  },
+  {
+   "q": 66,
+   "answer": "2 hours",
+   "logic": "Add the three hourly rates: 1/6 + 1/12 + 1/4 = 1/2 of the tank per hour. One divided by that rate gives 2 hours, and it must be the smallest time of the three, because three pipes working at once cannot be slower than the fastest. 4 hours does not follow from these rates, and 6 hours is the time of the first pipe alone recomputed with exact fractions from the times in the stem (hourly rates added for filling pipes, subtracted for an outlet) and compared with the keyed option"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 23,
+   "was": "the times 5 fills, 20 empties give exactly 20/3 h = 6 h 40 min but the keyed option was the rounded whole number and no option held the exact time",
+   "now": "the option now reads 6 2/3 hours and is keyed",
+   "source": "rate arithmetic: 1/a + 1/b (or 1/a - 1/b) inverted",
+   "why": "wrong key - the keyed whole number is not the answer, and the exact time was missing from the options"
+  },
+  {
+   "q": 56,
+   "was": "the times 5 and 5 fill give exactly 5/2 h = 2 h 30 min but the keyed option was the rounded whole number and no option held the exact time",
+   "now": "the option now reads 2 1/2 hours and is keyed",
+   "source": "rate arithmetic: 1/a + 1/b (or 1/a - 1/b) inverted",
+   "why": "wrong key - the keyed whole number is not the answer, and the exact time was missing from the options"
+  },
+  {
+   "q": 57,
+   "was": "the times 12 and 8 fill give exactly 24/5 h = 4 h 48 min but the keyed option was the rounded whole number and no option held the exact time",
+   "now": "the option now reads 4 4/5 hours and is keyed",
+   "source": "rate arithmetic: 1/a + 1/b (or 1/a - 1/b) inverted",
+   "why": "wrong key - the keyed whole number is not the answer, and the exact time was missing from the options"
+  },
+  {
+   "q": 58,
+   "was": "the times 10 and 5 fill give exactly 10/3 h = 3 h 20 min but the keyed option was the rounded whole number and no option held the exact time",
+   "now": "the option now reads 3 1/3 hours and is keyed",
+   "source": "rate arithmetic: 1/a + 1/b (or 1/a - 1/b) inverted",
+   "why": "wrong key - the keyed whole number is not the answer, and the exact time was missing from the options"
+  },
+  {
+   "q": 59,
+   "was": "the times 9 and 9 fill give exactly 9/2 h = 4 h 30 min but the keyed option was the rounded whole number and no option held the exact time",
+   "now": "the option now reads 4 1/2 hours and is keyed",
+   "source": "rate arithmetic: 1/a + 1/b (or 1/a - 1/b) inverted",
+   "why": "wrong key - the keyed whole number is not the answer, and the exact time was missing from the options"
+  },
+  {
+   "q": 60,
+   "was": "the times 6 and 4 fill give exactly 12/5 h = 2 h 24 min but the keyed option was the rounded whole number and no option held the exact time",
+   "now": "the option now reads 2 2/5 hours and is keyed",
+   "source": "rate arithmetic: 1/a + 1/b (or 1/a - 1/b) inverted",
+   "why": "wrong key - the keyed whole number is not the answer, and the exact time was missing from the options"
+  },
+  {
+   "q": 61,
+   "was": "the times 7 and 7 fill give exactly 7/2 h = 3 h 30 min but the keyed option was the rounded whole number and no option held the exact time",
+   "now": "the option now reads 3 1/2 hours and is keyed",
+   "source": "rate arithmetic: 1/a + 1/b (or 1/a - 1/b) inverted",
+   "why": "wrong key - the keyed whole number is not the answer, and the exact time was missing from the options"
+  },
+  {
+   "q": 21,
+   "was": "A fills in 9 hours and B empties in 18 hours, so the answer 18 hours was printed in the stem as B's emptying time",
+   "now": "A fills in 6 hours and B empties in 9 hours; 1/6 - 1/9 = 1/18, so the answer is still 18 hours and no stem number now equals it",
+   "why": "rule A"
+  },
+  {
+   "q": 65,
+   "was": "the inlet fills in 10 hours and the leak empties in 20 hours, so the answer 20 hours was printed in the stem",
+   "now": "the inlet fills in 4 hours and the leak empties in 5 hours; 1/4 - 1/5 = 1/20, so the answer is still 20 hours",
+   "why": "rule A"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese glosses for the four concept options of Q52 and Q53, the parenthetical English (inlet) removed from the Q52 Assamese stem, and \"1 hours\" corrected to \"1 hour\" in Q25, Q27, Q28 and Q30",
+   "why": "English inside the Assamese and a plural on one hour"
+  }
+ ]
+}

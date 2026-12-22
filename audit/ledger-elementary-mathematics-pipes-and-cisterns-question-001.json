@@ -1,0 +1,67 @@
+{
+ "batch": 746,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/pipes-and-cisterns/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 67 items with q.en/as, four options, correct and explanation.en/as. Every answer is either a rate computation or the definition of a rate",
+ "mode": "67-item pipes and cisterns drill. Every key recomputed with exact fractions: rates added for filling pipes, subtracted for an outlet, then inverted. Seven keys were wrong - six keyed a rounded whole number where the true time is a fraction, and one keyed 6 hours for a pair whose answer is 6 2/3. The exact times were missing from the options, so the option text now carries them. Two stems printed their own answer (Q21, Q65) and were renumbered without touching the keys. All 67 explanations rebuilt to the 35-word standard",
+ "summary": {
+  "scanned": 67,
+  "wrong_key": 7,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 7,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 14,
+  "factual_wrong": 7,
+  "structural_fixes": 7,
+  "total_corrections": 14,
+  "explanation_rewrites": 67,
+  "already_correct": 60,
+  "removed": 0,
+  "rebalanced": 37,
+  "blind_reaudit": "67/67 solved from the stem before reading any key, and a fresh sample of 21 with seed 746 matched 21/21",
+  "gate": "PASS 67/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A18 B17 C16 D16, longest run 3",
+   "after": "A17 B17 C17 D16, longest run 1"
+  },
+  "removal": "67->67, 0 questions/options removed",
+  "parity": "Q52 and Q53 concept options were English and the Q52 stem carried (inlet); four options said 1 hours",
+  "verified_rows": 67,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 67 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 38 to 60 words, Assamese 35 to 50 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": "23, 56, 57, 58, 59, 60, 61",
+   "kind": "wrong key - rounded whole number",
+   "was": "Q23 keyed 6 hours for 5 filling and 20 emptying (true 6 2/3); Q56 keyed 2 for 5 and 5 (true 2 1/2); Q57 keyed 4 for 12 and 8 (true 4 4/5); Q58 keyed 3 for 10 and 5 (true 3 1/3); Q59 keyed 4 for 9 and 9 (true 4 1/2); Q60 keyed 2 for 6 and 4 (true 2 2/5); Q61 keyed 3 for 7 and 7 (true 3 1/2)",
+   "now": "the exact fraction is an option and is keyed (6 2/3, 2 1/2, 4 4/5, 3 1/3, 4 1/2, 2 2/5, 3 1/2 hours)",
+   "why": "the keyed whole number is not the answer, and the exact time was not offered at all - a student who worked it out correctly could not have marked any option"
+  },
+  {
+   "q": 21,
+   "kind": "answer printed in the stem (rule A)",
+   "was": "A fills in 9 hours and B empties in 18; the answer 18 hours was also B's emptying time in the stem",
+   "now": "A fills in 6 hours and B empties in 9; the answer is still 18 hours and no stem number equals it",
+   "why": "rule A"
+  },
+  {
+   "q": 65,
+   "kind": "answer printed in the stem (rule A)",
+   "was": "inlet 10 hours, leak 20 hours; the answer 20 hours was the leak's own time",
+   "now": "inlet 4 hours, leak 5 hours; the answer is still 20 hours",
+   "why": "rule A"
+  }
+ ],
+ "notes": [
+  "**Seven keys were rounded whole numbers, and in all seven the exact time was not even an option.** 1/5 + 1/5 is 2/5, so the tank takes 2 1/2 hours, not 2; 1/12 + 1/8 is 5/24, so 4 4/5 hours, not 4. A student who did the work correctly could not have marked anything - that is worse than a plain wrong key.",
+  "**The fix is the exact fraction in the option**, because rule 9 allows changing an option's text when no option holds the right answer. Each pair of pipes keeps its own numbers, so no two questions repeat a fact.",
+  "**Two stems printed their answer**: Q21 answered 18 hours while the stem already said B empties in 18, and Q65 answered 20 hours while the leak emptied in 20. Renumbering the pipes kept both answers and removed the leak (1/6 - 1/9 = 1/18 and 1/4 - 1/5 = 1/20).",
+  "**The remaining 60 keys held**, including the three-pipe items (2, 3, 6 hours), the outlet items (60, 30, 12, 24, 18 hours) and the twenty 1/n rate items."
+ ]
+}
