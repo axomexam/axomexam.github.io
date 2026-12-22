@@ -2256,6 +2256,15 @@
    "source": "https://en.wiktionary.org/wiki/lessen",
    "quote": "To make less; to diminish; to reduce",
    "why": "Wiktionary defines abate as 'To lessen ... in force or intensity', which is what lessen means, so the new headword keeps a clean single answer"
+  },
+  {
+   "q": 362,
+   "field": "option 3",
+   "was": "delight / celebrate / grieve / grief",
+   "now": "delight / celebrate / success / grief",
+   "source": "https://en.wiktionary.org/wiki/sorrow",
+   "quote": "To feel or express grief",
+   "why": "Wiktionary gives sorrow a verb sense 'To feel or express grief', and WordNet puts grieve and sorrow in one synset (grieve.v.01), so 'grieve' also answered the item next to the noun key 'grief'"
   }
  ],
  "bulk_corrections": [
@@ -2266,6 +2275,10 @@
   {
    "what": "397 items still carry the one-line stub explanation",
    "why": "left for the next pass on this file; the keys are unaffected"
+  },
+  {
+   "what": "a second, mechanical pass with the Princeton WordNet corpus over all 1,752 option/headword pairs",
+   "why": "to catch a distractor that shares a synset with the headword even when it reads harmless"
   }
  ]
 }

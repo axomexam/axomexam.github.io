@@ -7244,7 +7244,7 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 784 ledgers (batches 1 to 774, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
+| Audited with a ledger | 785 ledgers (batches 1 to 775, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
 | Last push | PR #133, squash `f80bfa1f`, batches 731 to 767 (37 files, 16 wrong answers, 9 second-answer repairs, 20 structural), Pages build success. Earlier: PR #132, squash `0ff11604`, batches 687 to 730 (44 files, 4,400 questions, 27 wrong answers); PR #131, squash `4fd76df3`, batches 652 to 686. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
 | Left | **592 files, 75,359 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
@@ -8537,6 +8537,15 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 775, ask a lexicon instead of your own reading
+The synonyms file was re-checked mechanically: `nltk` + Princeton **WordNet** in the sandbox, classifying all **1,752
+option/headword pairs** as *same synset* / *antonym* / *no link*. It found **one more wrong answer** the reading had passed -
+Q362 `sorrow` with `grieve` as a distractor, because Wiktionary gives sorrow the verb sense "To feel or express grief" and WordNet
+puts `grieve` and `sorrow` in one synset; the key was the noun `grief`, so both answered. Now 7 wrong keys in that file.
+**Limit measured, not guessed**: WordNet finds no synset link between headword and key in **264 of 438** items (thin adjective and
+derived-form coverage), so the corpus can only rule out the "shares a synset" species - the reading pass still carries the rest,
+and it catches cases the corpus cannot (abrupt -> steep).
+**Lesson**: for a vocabulary file never claim "0 wrong" from reading alone - run the corpus, then read what the corpus cannot see.
 ### Batch 774, the stub that names the answer twice
 Second pass on the synonyms file: **102 explanations rewritten** (95 stubs plus 7 Assamese notes under 100 characters). The stub was
 one sentence - "X is a synonym of KEY; both words have nearly the same meaning" - which names the answer twice and teaches nothing,

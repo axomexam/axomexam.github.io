@@ -1,0 +1,52 @@
+{
+ "batch": 775,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/synonyms/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a list of 438 items with four options and explanation.en/as",
+ "mode": "Third pass on the synonyms file, this time mechanical: all 1,752 option/headword pairs classified with the Princeton WordNet corpus (same synset / antonym / no link). It found one more wrong answer that the manual read missed - Q362 'sorrow' carried 'grieve' as a distractor, and Wiktionary gives sorrow the verb sense 'To feel or express grief' while WordNet puts grieve and sorrow in one synset, so 'grieve' was also correct next to the noun key 'grief'. The distractor was replaced with 'success'.",
+ "summary": {
+  "scanned": 438,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 1,
+  "factual_wrong": 1,
+  "structural_fixes": 0,
+  "total_corrections": 1,
+  "explanation_rewrites": 0,
+  "already_correct": 437,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "1,752 WordNet pair classifications: 438 keys, 1,314 distractors; every distractor now classifies as antonym or no link, none as a second synonym",
+  "gate": "PASS 438/438",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 438 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A109 B111 C109 D109",
+   "after": "A109 B111 C109 D109 (option text changed, index kept)"
+  },
+  "removal": "438->438",
+  "parity": "new option carries its Assamese gloss (সফলতা)",
+  "verified_rows": 438,
+  "verified_quotes": 8,
+  "deep_check": "WordNet plus Wiktionary quote for the one change",
+  "tooling": "nltk 3.10.4 with the wordnet and omw-1.4 corpora, installed in the sandbox"
+ },
+ "defects": [
+  {
+   "q": 362,
+   "type": "wrong_key",
+   "was": "sorrow: delight / celebrate / grieve / grief (key grief)",
+   "now": "delight / celebrate / success / grief",
+   "why": "Wiktionary on sorrow: 'To feel or express grief'; WordNet synset grieve.v.01 holds both grieve and sorrow, so the verb 'grieve' answered the item as well as the noun 'grief'"
+  }
+ ],
+ "notes": [
+  "**The mechanical pass earned its keep**: a human read of the file called this item clean because the key and the distractor differ in part of speech, but the headword has both a noun and a verb sense, so both answers were defensible.",
+  "**Coverage is honest**: WordNet finds no synset link between headword and key in 264 of 438 items (its adjective and derived-form coverage is thin - abundant/plentiful sit in different synsets). Those items were therefore settled by reading, not by the corpus, and the corpus only rules out the 'shares a synset' species.",
+  "**Two independent passes now agree**: reading found 6 (batch 773), the corpus found 1 more (this batch), and each pass clears the other's findings."
+ ]
+}
