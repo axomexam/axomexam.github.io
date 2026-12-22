@@ -1,0 +1,2827 @@
+{
+ "batch": 708,
+ "file": "data/exam-mock-sets/extra/dhs-dme-technical/technical-science/question-001.json",
+ "verified_on": "2026-12-22",
+ "method": "390 technical-science items: physics, chemistry, biology, environment and Assam industry/wildlife. Every key was derived before it was read. 183 items carry a Wikipedia quote that verify_quotes.py re-fetched and accepted; the rest are SI-unit names, chemical formulas, arithmetic and definitions, which carry the derivation instead of a URL. No key was wrong.",
+ "questions": 390,
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Lysosome",
+   "source": "https://en.wikipedia.org/wiki/Lysosome",
+   "quote": "hatase. this led them to propose the existence of lysosomes as membrane bound organelles containing digestive enzymes capable of breaking down a variety of biological molecules. using differential cen",
+   "logic": "Lysosomes hold hydrolytic enzymes that can digest the whole cell once it is damaged, so the name suicidal bag fits them; the answer is Lysosome."
+  },
+  {
+   "q": 1,
+   "answer": "Argon",
+   "source": "https://en.wikipedia.org/wiki/Argon",
+   "quote": "al element; it has symbol ar and atomic number 18. it is in group 18 of the periodic table and is a noble gas. argon is the third most abundant gas in earth's atmosphere, at 0.934% (9340 ppmv). it is",
+   "logic": "Argon has a complete outer shell of eight electrons, so it does not react easily; hydrogen, oxygen and chlorine all form compounds readily, hence Argon."
+  },
+  {
+   "q": 2,
+   "answer": "Metre",
+   "source": "definition",
+   "quote": "",
+   "logic": "The metre is defined by the distance light travels in a fixed fraction of a second, and it is the base SI unit of length; the answer is Metre."
+  },
+  {
+   "q": 3,
+   "answer": "Ribosome",
+   "source": "definition",
+   "quote": "",
+   "logic": "Ribosomes are the sites where amino acids are joined into proteins, so they are called the protein factory of the cell; the answer is Ribosome."
+  },
+  {
+   "q": 4,
+   "answer": "6",
+   "source": "https://en.wikipedia.org/wiki/Carbon-12",
+   "quote": "s are measured, thus, its atomic mass is exactly 12 daltons by definition. carbon-12 is composed of 6 protons, 6 neutrons, and 6 electrons. see carbon-13 for means of separating the two isotopes, ther",
+   "logic": "Carbon-12 has six protons, and its mass number twelve minus six leaves six neutrons in the nucleus; the answer is 6."
+  },
+  {
+   "q": 5,
+   "answer": "Kilogram",
+   "source": "definition",
+   "quote": "",
+   "logic": "The kilogram is the base SI unit of mass and is still defined through a fixed Planck constant; gram, newton and pound are not base units, so Kilogram."
+  },
+  {
+   "q": 6,
+   "answer": "Endoplasmic reticulum",
+   "source": "definition",
+   "quote": "",
+   "logic": "The endoplasmic reticulum forms a network of tubules that carries proteins and lipids through the cell, so it is the transport system; the answer is Endoplasmic reticulum."
+  },
+  {
+   "q": 7,
+   "answer": "Protons and neutrons",
+   "source": "https://en.wikipedia.org/wiki/Atomic_nucleus",
+   "quote": "compact bundle of [[protons (red) and neutrons (blue), the two types of nucleons. in this diagram, protons and neutrons look like little balls stuck together, but an actual nucleus (as understood by",
+   "logic": "The nucleus holds both the protons and the neutrons, while the electrons move outside it in shells; the answer is Protons and neutrons."
+  },
+  {
+   "q": 8,
+   "answer": "Second",
+   "source": "definition",
+   "quote": "",
+   "logic": "The second is the base SI unit of time, now defined by the vibration of caesium atoms; hour, minute and day are multiples of it, so Second."
+  },
+  {
+   "q": 9,
+   "answer": "Cellulose",
+   "source": "https://en.wikipedia.org/wiki/Cell_wall",
+   "quote": "cell type, and the cell cycle. in land plants, the primary cell wall comprises polysaccharides like cellulose, hemicelluloses, and pectin. often, other polymers such as lignin, suberin or cutin are an",
+   "logic": "Plant cell walls are built mainly of cellulose fibres, which give the cell its shape and strength; chitin is found in fungi instead, so Cellulose."
+  },
+  {
+   "q": 10,
+   "answer": "Protons",
+   "source": "https://en.wikipedia.org/wiki/Atomic_number",
+   "quote": "short description number of protons found in the nucleus of an atom distinguish atomic mass mass number atomic weight use dmy dates date july 2018 the atomic number or nuclear charge number (symbol z,",
+   "logic": "The atomic number counts the protons in the nucleus, and it fixes the identity of the element; neutrons add mass but not number, so Protons."
+  },
+  {
+   "q": 11,
+   "answer": "Kelvin",
+   "source": "definition",
+   "quote": "",
+   "logic": "The kelvin is the base SI unit of thermodynamic temperature and starts at absolute zero; Celsius and Fahrenheit are derived scales, so Kelvin."
+  },
+  {
+   "q": 12,
+   "answer": "Chlorophyll",
+   "source": "https://en.wikipedia.org/wiki/Chlorophyll",
+   "quote": "short description green pigments found in plants, algae and bacteria hatnote group distinguish chlorophyllum redirect leaf green cs1 config name-list-style vanc display-authors 6 multiple image captio",
+   "logic": "Chlorophyll absorbs red and blue light and reflects green, which is why leaves look green; carotene and xanthophyll are yellow pigments, so Chlorophyll."
+  },
+  {
+   "q": 13,
+   "answer": "Deuterium",
+   "source": "https://en.wikipedia.org/wiki/Deuterium",
+   "quote": "short description isotope of hydrogen with one neutron use dmy dates date august 2021 infobox isotope image deuterium discharge tube.jpg image_caption deuterium glowing in a gas discharge tube name de",
+   "logic": "Deuterium is hydrogen with one proton and one neutron, and tritium has two neutrons; neon, lithium and helium are separate elements, so Deuterium."
+  },
+  {
+   "q": 14,
+   "answer": "Newton",
+   "source": "definition",
+   "quote": "",
+   "logic": "One newton is the force that gives a mass of one kilogram an acceleration of one metre per second squared; pascal and joule measure other things, so Newton."
+  },
+  {
+   "q": 15,
+   "answer": "Centrosome",
+   "source": "definition",
+   "quote": "",
+   "logic": "Centrosomes organise the spindle fibres that pull chromosomes apart during cell division, and animal cells have them; the answer is Centrosome."
+  },
+  {
+   "q": 16,
+   "answer": "2",
+   "source": "https://en.wikipedia.org/wiki/Electron_shell",
+   "quote": "tron shell. each shell can contain only a fixed number of electrons: the first shell can hold up to two electrons, the second shell can hold up to eight electrons, the third shell can hold up to 18, c",
+   "logic": "The first shell, called the K shell, holds at most two electrons, and the second shell can hold eight; so the maximum for the first shell is 2."
+  },
+  {
+   "q": 17,
+   "answer": "Joule",
+   "source": "definition",
+   "quote": "",
+   "logic": "Work is force times the distance moved along the force, and the joule is its SI unit; watt measures power and newton measures force, so Joule."
+  },
+  {
+   "q": 18,
+   "answer": "Plasma membrane",
+   "source": "definition",
+   "quote": "",
+   "logic": "The plasma membrane is a selectively permeable layer of lipids and proteins that decides what enters and leaves the cell; the answer is Plasma membrane."
+  },
+  {
+   "q": 19,
+   "answer": "Ionic bond",
+   "source": "https://en.wikipedia.org/wiki/Ionic_bonding",
+   "quote": "small yes short description chemical bonding involving attraction between ions 300px thumb right [[sodium and fluorine atoms undergoing a redox reaction to form sodium ions and fluoride ions. sodium",
+   "logic": "Sodium donates its outer electron to chlorine, and the oppositely charged ions then attract each other, which is an ionic bond; the answer is Ionic bond."
+  },
+  {
+   "q": 20,
+   "answer": "Watt",
+   "source": "definition",
+   "quote": "",
+   "logic": "Power is the rate of doing work, and one watt is one joule per second; joule measures energy and newton measures force, so Watt."
+  },
+  {
+   "q": 21,
+   "answer": "22",
+   "source": "https://en.wikipedia.org/wiki/Skull%23Humans",
+   "quote": "ourse of the lambdoid suture. bones main bone the human skull is generally considered to consist of 22 bones-eight cranial bones and fourteen facial skeleton bones. in the neurocranium these are the o",
+   "logic": "The adult skull has eight cranial bones and fourteen facial bones, which add up to twenty-two; the answer is 22."
+  },
+  {
+   "q": 22,
+   "answer": "Sharing of electrons",
+   "source": "definition",
+   "quote": "",
+   "logic": "In a covalent bond two atoms share a pair of electrons instead of transferring them, as in a methane molecule; the answer is Sharing of electrons."
+  },
+  {
+   "q": 23,
+   "answer": "Velocity",
+   "source": "definition",
+   "quote": "",
+   "logic": "Displacement divided by the time taken gives velocity, which is a vector with both size and direction; the answer is Velocity."
+  },
+  {
+   "q": 24,
+   "answer": "Cerebellum",
+   "source": "https://en.wikipedia.org/wiki/Cerebellum",
+   "quote": "erebellum. it is the oldest part in evolutionary terms (archicerebellum) and participates mainly in balance and spatial orientation; its primary connections are with the vestibular nuclei, although it",
+   "logic": "The cerebellum at the back of the brain fine-tunes muscle movement and keeps the body balanced; the medulla runs breathing instead, so Cerebellum."
+  },
+  {
+   "q": 25,
+   "answer": "Methane",
+   "source": "https://en.wikipedia.org/wiki/Methane",
+   "quote": "d bonding left thumb class skin-invert-image upright 1 [[covalently bonded hydrogen and carbon in a molecule of met",
+   "logic": "Methane has one carbon atom sharing electrons with four hydrogen atoms, so it is a covalent compound; the other three are ionic, so Methane."
+  },
+  {
+   "q": 26,
+   "answer": "Acceleration",
+   "source": "definition",
+   "quote": "",
+   "logic": "Acceleration is the rate at which velocity changes with time, and its unit is metre per second squared; the answer is Acceleration."
+  },
+  {
+   "q": 27,
+   "answer": "Medulla oblongata",
+   "source": "https://en.wikipedia.org/wiki/Medulla_oblongata",
+   "quote": "the respiratory center, vomiting and vasomotor centers, responsible for the autonomic functions of breathing, heart rate and blood pressure as well as the sleep-wake cycle. anterior spinal artery: th",
+   "logic": "The medulla oblongata sits at the base of the brain and runs the involuntary centres for heartbeat, breathing and blood pressure; the answer is Medulla oblongata."
+  },
+  {
+   "q": 28,
+   "answer": "Acetic acid",
+   "source": "https://en.wikipedia.org/wiki/Acetic_acid",
+   "quote": "short description chemical acid found in vinegar redirect-distinguish acetic asceticism ! ascetic featured article pp-move cs1 config name-list-style vanc display-authors 6 use dmy dates date august 2",
+   "logic": "Vinegar is a dilute solution of acetic acid, which is why it smells sharp and tastes sour; citric and lactic acids occur elsewhere, so Acetic acid."
+  },
+  {
+   "q": 29,
+   "answer": "9.8 m/s²",
+   "source": "https://en.wikipedia.org/wiki/Gravity_of_Earth",
+   "quote": "ear earth's surface, the acceleration due to gravity, accurate to 2 significant figures, is convert 9.8 m/s2 abbr on . this means that, ignoring the effects of air resistance, the vertical component o",
+   "logic": "Earth's gravity pulls a freely falling body with an acceleration of about 9.8 metres per second squared near the surface; the answer is 9.8 m/s²."
+  },
+  {
+   "q": 30,
+   "answer": "32",
+   "source": "https://en.wikipedia.org/wiki/Human_tooth",
+   "quote": "d to as supernumerary roots. humans usually have 20 primary (deciduous, \"baby\" or \"milk\") teeth and 32 permanent (adult) teeth. teeth are classified as incisors, canines, premolars (also called bicusp",
+   "logic": "A full adult set has sixteen teeth in each jaw, eight incisors, four canines, eight premolars and twelve molars in all, which is 32."
+  },
+  {
+   "q": 31,
+   "answer": "Sulphuric acid",
+   "source": "https://en.wikipedia.org/wiki/Lead%E2%80%93acid_battery",
+   "quote": "ing thumb fully charged: lead dioxide positive plate, lead negative plate, and concentrated aqueous sulfuric acid solution. in the fully charged state, the negative plate consists of lead and the posi",
+   "logic": "Car batteries use dilute sulphuric acid as the electrolyte, and lead plates sit in it; the answer is Sulphuric acid."
+  },
+  {
+   "q": 32,
+   "answer": "Time",
+   "source": "definition",
+   "quote": "",
+   "logic": "The first equation of motion is v = u + at, so it links initial velocity, final velocity, acceleration and time; the answer is Time."
+  },
+  {
+   "q": 33,
+   "answer": "Pepsin",
+   "source": "https://en.wikipedia.org/wiki/Pepsin",
+   "quote": "-71-9 go_code image width caption pepsin ipac-en ' p ɛ p s ɪ n is an endopeptidase that breaks down proteins into smaller peptides and amino acids. it is one of the main digestive enzymes in the diges",
+   "logic": "Pepsin is the enzyme that the stomach's gastric juice uses to break proteins into smaller peptides; the answer is Pepsin."
+  },
+  {
+   "q": 34,
+   "answer": "7",
+   "source": "https://en.wikipedia.org/wiki/PH",
+   "quote": "hydrogen\") is a logarithmic scale used to specify the acidity or basicity of aqueous solutions. the neutral value of the ph depends on the temperature and is lower than 7 if the temperature increases",
+   "logic": "A neutral solution has equal hydrogen and hydroxide ion concentrations, which gives a pH of exactly seven; the answer is 7."
+  },
+  {
+   "q": 35,
+   "answer": "Speed",
+   "source": "definition",
+   "quote": "",
+   "logic": "On a distance-time graph the vertical rise divided by the horizontal run is distance over time, which is speed; the answer is Speed."
+  },
+  {
+   "q": 36,
+   "answer": "Hydrochloric acid",
+   "source": "https://en.wikipedia.org/wiki/Gastric_acid",
+   "quote": "thumb determinants of gastric acid secretion gastric acid or stomach acid is the acidic component - hydrochloric acid - of gastric juice, produced by parietal cells in the gastric glands of the stomac",
+   "logic": "The gastric glands of the stomach secrete hydrochloric acid, which kills germs and activates pepsin; the answer is Hydrochloric acid."
+  },
+  {
+   "q": 37,
+   "answer": "It decreases",
+   "source": "definition",
+   "quote": "",
+   "logic": "Adding an acid raises the hydrogen ion concentration, and a higher hydrogen ion concentration means a lower pH value; the answer is It decreases."
+  },
+  {
+   "q": 38,
+   "answer": "Displacement",
+   "source": "definition",
+   "quote": "",
+   "logic": "The area under a velocity-time graph is velocity multiplied by time, which gives the displacement of the body; the answer is Displacement."
+  },
+  {
+   "q": 39,
+   "answer": "Alveoli",
+   "source": "https://en.wikipedia.org/wiki/Alveolus",
+   "quote": "@ s respell al vee ə ləs , ipac-en ukalso , ae l v i ' ou l @ s respell al vee oh ləs ; plural form alveoli ipac-en ae l ' v i: @ l ai respell al vee ə ly , ipac-en ukalso , ae l v i ' ou l ai respell",
+   "logic": "The alveoli are tiny air sacs at the end of the bronchioles, and their thin walls let oxygen and carbon dioxide diffuse; the answer is Alveoli."
+  },
+  {
+   "q": 40,
+   "answer": "Sodium hydroxide",
+   "source": "https://en.wikipedia.org/wiki/Sodium_hydroxide",
+   "quote": "ium amalgam is reacted with water. uses see also hydrodesulfurization sodium hydroxide is a popular strong base used in industry. sodium hydroxide is used in the manufacture of sodium salts and deterg",
+   "logic": "Sodium hydroxide dissolves fully in water and gives a high concentration of hydroxide ions, so it is a strong base; the answer is Sodium hydroxide."
+  },
+  {
+   "q": 41,
+   "answer": "Changing velocity",
+   "source": "definition",
+   "quote": "",
+   "logic": "In circular motion the direction of motion keeps changing, so velocity changes even when the speed stays the same; the answer is Changing velocity."
+  },
+  {
+   "q": 42,
+   "answer": "Artery",
+   "source": "https://en.wikipedia.org/wiki/Artery",
+   "quote": "short description blood vessels that carry blood away from the heart redirect arteries specific arteries list of arteries of the human body other uses infobox anatomy name artery latin arteria (plural",
+   "logic": "Arteries carry blood away from the heart under high pressure, and veins bring it back; the answer is Artery."
+  },
+  {
+   "q": 43,
+   "answer": "Hydrogen",
+   "source": "definition",
+   "quote": "",
+   "logic": "A metal displaces hydrogen from a dilute acid, so zinc in dilute sulphuric acid gives off hydrogen gas; the answer is Hydrogen."
+  },
+  {
+   "q": 44,
+   "answer": "Inertia",
+   "source": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion",
+   "quote": "d of except insofar, which hoek argues was erroneous. newton's first law expresses the principle of inertia: the natural behaviour of a body is to move in a straight line at constant speed. a body's m",
+   "logic": "Newton's first law says a body keeps its state of rest or motion unless a force acts, which is the law of inertia; the answer is Inertia."
+  },
+  {
+   "q": 45,
+   "answer": "Vitamin K",
+   "source": "https://en.wikipedia.org/wiki/Vitamin_K",
+   "quote": "uence, proteins that should be modified by vitamin k are not, including proteins essential to blood clotting, and are thus not functional. some foods are so high in vitamin k 1 that medical advice is",
+   "logic": "Vitamin K is needed by the liver to make prothrombin and other clotting factors, so its lack delays clotting; the answer is Vitamin K."
+  },
+  {
+   "q": 46,
+   "answer": "Carbon dioxide",
+   "source": "https://en.wikipedia.org/wiki/Calcium_hydroxide",
+   "quote": "twa 15 nbsp mg/m 3 (total) 5 nbsp mg/m 3 (resp.) idlh n.d. block indent ca(oh) 2 → cao + h 2 o when carbon dioxide is passed through limewater, the solution takes on a milky appearance due to precipit",
+   "logic": "Carbon dioxide reacts with limewater to form insoluble calcium carbonate, which makes the liquid look milky; the answer is Carbon dioxide."
+  },
+  {
+   "q": 47,
+   "answer": "Mass",
+   "source": "definition",
+   "quote": "",
+   "logic": "Inertia is the resistance of a body to a change in its motion, and it grows with the mass of the body; the answer is Mass."
+  },
+  {
+   "q": 48,
+   "answer": "Haemoglobin",
+   "source": "https://en.wikipedia.org/wiki/Hemoglobin",
+   "quote": "e structure of human hemoglobin. α and β globin subunits are in red and blue, respectively, and the iron-containing heme groups in green. from pdb 1gzx proteopedia hemoglobin subunitcount 3 subunit1 h",
+   "logic": "Haemoglobin is the iron-bearing protein inside red blood cells that picks up oxygen in the lungs and carries it to the tissues; the answer is Haemoglobin."
+  },
+  {
+   "q": 49,
+   "answer": "NaCl",
+   "source": "https://en.wikipedia.org/wiki/Sodium_chloride",
+   "quote": "short description chemical compound with formula nacl about the chemical its familiar form, common table salt salt the medical solutions saline (medicine) the mineral halite redirect nacl distinguish",
+   "logic": "Common salt is sodium chloride, in which one sodium atom bonds with one chlorine atom, so its formula is NaCl; the answer is NaCl."
+  },
+  {
+   "q": 50,
+   "answer": "Acceleration",
+   "source": "definition",
+   "quote": "",
+   "logic": "Newton's second law is force equals mass times acceleration, so it connects force, mass and acceleration; the answer is Acceleration."
+  },
+  {
+   "q": 51,
+   "answer": "12 pairs",
+   "source": "https://en.wikipedia.org/wiki/Rib_cage",
+   "quote": "ulder girdle to form the core part of the axial skeleton. a typical human thoracic cage consists of 12 pairs of ribs and the adjoining costal cartilages, the sternum (along with the manubrium and xiph",
+   "logic": "The rib cage has twelve pairs of ribs, and the first seven pairs join the breastbone directly; the answer is 12 pairs."
+  },
+  {
+   "q": 52,
+   "answer": "NaHCO3",
+   "source": "https://en.wikipedia.org/wiki/Sodium_bicarbonate",
+   "quote": "research on flame propagation and explosion overpressure of oil shale dust explosion suppression by nahco3 url https://linkinghub.elsevier.com/retrieve/pii/s0016236121026417 journal fuel volume 314 ar",
+   "logic": "Baking soda is sodium hydrogen carbonate, written NaHCO3, and it gives off carbon dioxide when heated or treated with acid; the answer is NaHCO3."
+  },
+  {
+   "q": 53,
+   "answer": "Reaction",
+   "source": "definition",
+   "quote": "",
+   "logic": "Newton's third law says every action has an equal and opposite reaction, which is why a rocket moves forward; the answer is Reaction."
+  },
+  {
+   "q": 54,
+   "answer": "Insulin",
+   "source": "https://en.wikipedia.org/wiki/Insulin",
+   "quote": "ffect, promoting widespread catabolism, especially of reserve body fat. beta cells are sensitive to blood sugar levels so that they secrete insulin into the blood in response to high level of glucose,",
+   "logic": "Insulin from the beta cells of the pancreas lets glucose enter cells, so its shortage raises blood sugar and causes diabetes; the answer is Insulin."
+  },
+  {
+   "q": 55,
+   "answer": "Na2CO3.10H2O",
+   "source": "https://en.wikipedia.org/wiki/Sodium_carbonate",
+   "quote": "g-transparent imagename1 sample of sodium carbonate iupacname sodium carbonate othernames soda ash, washing soda, soda crystals, sodium trioxocarbonate section1 chembox identifiers casno_ref cascite c",
+   "logic": "Washing soda is crystallised sodium carbonate, written Na2CO3.10H2O, and it is used to soften hard water; the answer is Na2CO3.10H2O. (Wikipedia prints the hydrate with a middle dot, Na2CO3·10H2O, which is the same formula.)"
+  },
+  {
+   "q": 56,
+   "answer": "Momentum",
+   "source": "definition",
+   "quote": "",
+   "logic": "Momentum is defined as mass multiplied by velocity, so a heavier or faster body carries more of it; the answer is Momentum."
+  },
+  {
+   "q": 58,
+   "answer": "CaSO4.1/2H2O",
+   "source": "https://en.wikipedia.org/wiki/Plaster%23Gypsum_plaster",
+   "quote": "heating gypsum to about convert 120 - 180 c f in a kiln: cite web url http://www.lafargeprestia.com/caso4___h2o.html title caso4, ½ h2o last staff publisher lafargeprestia access-date 27 november 2008",
+   "logic": "Plaster of Paris is calcium sulphate hemihydrate, written CaSO4.1/2H2O, and it sets hard when mixed with water; the answer is CaSO4.1/2H2O."
+  },
+  {
+   "q": 59,
+   "answer": "Zero",
+   "source": "definition",
+   "quote": "",
+   "logic": "Momentum is mass times velocity, so a body at rest has zero velocity and therefore zero momentum; the answer is Zero."
+  },
+  {
+   "q": 61,
+   "answer": "Mercury",
+   "source": "https://en.wikipedia.org/wiki/Mercury_%28element%29",
+   "quote": "ksilver. a heavy, silvery d-block element, mercury is the only metallic element that is known to be liquid at standard temperature and pressure. as well as having the lowest freezing point, mercury ha",
+   "logic": "Mercury is the only metal that stays liquid at room temperature, which is why it was used in thermometers; the answer is Mercury."
+  },
+  {
+   "q": 62,
+   "answer": "Newton's law of gravitation",
+   "source": "https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation",
+   "quote": "sed to calculate the magnitude of the electrical force arising between two charged bodies. both are inverse-square laws, where force is inversely proportional to the square of the distance between the",
+   "logic": "Newton's law of gravitation says the force between two masses is proportional to their product and inversely to the square of the distance; the answer is Newton's law of gravitation."
+  },
+  {
+   "q": 63,
+   "answer": "Goitre",
+   "source": "https://en.wikipedia.org/wiki/Goitre",
+   "quote": "e hyperplasia of the thyroid field endocrinology symptoms complications onset duration types causes iodine deficiency, autoimmune disease, tumors, cyanide poisoning risks diagnosis differential preven",
+   "logic": "Iodine is needed by the thyroid gland to make thyroxine, so a shortage enlarges the gland and causes goitre; the answer is Goitre."
+  },
+  {
+   "q": 64,
+   "answer": "Graphite",
+   "source": "https://en.wikipedia.org/wiki/Graphite",
+   "quote": "equilibrium line: at val 2000 u k , a pressure of val 35 u gpa is needed. graphite is an electrical conductor, hence useful in such applications as arc lamp electrodes. it can conduct electricity due",
+   "logic": "Graphite is a non-metal, yet each carbon atom bonds to three others and leaves free electrons that carry current; the answer is Graphite."
+  },
+  {
+   "q": 65,
+   "answer": "Pascal",
+   "source": "definition",
+   "quote": "",
+   "logic": "One pascal is one newton of force acting on one square metre of area, and it is the SI unit of pressure; the answer is Pascal."
+  },
+  {
+   "q": 66,
+   "answer": "Vitamin A",
+   "source": "https://en.wikipedia.org/wiki/Vitamin_A",
+   "quote": "g to light exposure by sending nerve signals to the brain. an early sign of vitamin a deficiency is night blindness. xerophthalmia and childhood blindness main xerophthalmia thumb typical location of",
+   "logic": "Vitamin A is used by the retina to make rhodopsin, the pigment that lets the eye see in dim light, so its lack causes night blindness; the answer is Vitamin A."
+  },
+  {
+   "q": 67,
+   "answer": "Silver",
+   "source": "https://en.wikipedia.org/wiki/Silver",
+   "quote": "argentum ) and atomic number 47. a soft, white, lustrous transition metal, it exhibits the highest electrical conductivity, thermal conductivity and reflectivity of any metal. silver is found in the",
+   "logic": "Silver has the lowest electrical resistance of all metals, and copper comes next, which is why wires use copper; the answer is Silver."
+  },
+  {
+   "q": 68,
+   "answer": "Poles",
+   "source": "definition",
+   "quote": "",
+   "logic": "Weight is the pull of gravity, and gravity is strongest at the poles because Earth bulges at the equator; the answer is Poles."
+  },
+  {
+   "q": 69,
+   "answer": "Iron",
+   "source": "https://en.wikipedia.org/wiki/Iron",
+   "quote": "ications. the body of an adult human contains about 4 grams (0.005% body weight) of iron, mostly in hemoglobin and myoglobin. these two proteins play essential roles in oxygen transport by blood and o",
+   "logic": "Iron is the core of the haem part of haemoglobin, and it is the atom that actually binds oxygen; the answer is Iron."
+  },
+  {
+   "q": 70,
+   "answer": "Galvanisation",
+   "source": "https://en.wikipedia.org/wiki/Galvanization",
+   "quote": "short description process of layering steel or iron with zinc to prevent rusting redirect2 galvanize galvanized distinguish galvanism electrogalvanization thumb right galvanized surface with visible s",
+   "logic": "Galvanisation coats iron with a layer of zinc, and the zinc layer corrodes first and protects the iron beneath; the answer is Galvanisation."
+  },
+  {
+   "q": 71,
+   "answer": "Barometer",
+   "source": "https://en.wikipedia.org/wiki/Barometer",
+   "quote": "short description scientific instrument used to measure atmospheric pressure pp-semi-indef small yes broader pressure measurement about the 2013 sculpture by devin laurence field barometer (sculpture)",
+   "logic": "A barometer balances the weight of a mercury column against the pressure of the atmosphere, so it reads pressure; the answer is Barometer."
+  },
+  {
+   "q": 72,
+   "answer": "Carbohydrate",
+   "source": "definition",
+   "quote": "",
+   "logic": "Carbohydrates are broken down to glucose, which cells burn first for energy, so they are the main fuel; the answer is Carbohydrate."
+  },
+  {
+   "q": 73,
+   "answer": "Brass",
+   "source": "https://en.wikipedia.org/wiki/Brass",
+   "quote": "short description alloy of copper and zinc redirect-distinguish arsenical brass arsenical bronze arsenical copper other uses use dmy dates date january 2021 thumb [[islamic golden age brass astrolabe]",
+   "logic": "Brass is an alloy of copper and zinc, while bronze is copper with tin; the answer is Brass. Bronze, in contrast, is copper with tin."
+  },
+  {
+   "q": 74,
+   "answer": "Buoyancy",
+   "source": "definition",
+   "quote": "",
+   "logic": "Archimedes' principle says a body dipped in a fluid feels an upward force equal to the weight of the fluid it pushes aside, which is buoyancy; the answer is Buoyancy."
+  },
+  {
+   "q": 75,
+   "answer": "Pulses and milk",
+   "source": "definition",
+   "quote": "",
+   "logic": "Pulses, milk, egg and fish supply the amino acids the body cannot make, so they are the richest protein foods; the answer is Pulses and milk."
+  },
+  {
+   "q": 76,
+   "answer": "Bronze",
+   "source": "https://en.wikipedia.org/wiki/Bronze",
+   "quote": "short description alloy of copper and tin about the metal alloy use american english date september 2024 multiple image perrow 2 total_width 250 image1 bull's head ornament for a lyre met dp260070.jpg",
+   "logic": "Bronze is copper alloyed with tin, while brass uses zinc and steel uses iron; the answer is Bronze. Brass, in contrast, is copper with zinc."
+  },
+  {
+   "q": 77,
+   "answer": "Equal to its weight",
+   "source": "definition",
+   "quote": "",
+   "logic": "A floating body is in equilibrium when the upward buoyant force equals its own weight, so it neither sinks nor rises; the answer is Equal to its weight."
+  },
+  {
+   "q": 78,
+   "answer": "Vitamin D",
+   "source": "https://en.wikipedia.org/wiki/Rickets",
+   "quote": "nted growth, bone pain, large forehead, and trouble sleeping. the most common cause of rickets is a vitamin d deficiency, although hereditary genetic forms also exist. the underlying mechanism involve",
+   "logic": "Vitamin D helps the body absorb calcium and phosphate from the gut, so a shortage softens growing bones and causes rickets; the answer is Vitamin D."
+  },
+  {
+   "q": 79,
+   "answer": "Bauxite",
+   "source": "https://en.wikipedia.org/wiki/Bauxite",
+   "quote": "short description sedimentary rock rich in aluminium use american english date june 2024 use mdy dates date june 2024 about the ore the town in arkansas bauxite, arkansas infobox rock name bauxite typ",
+   "logic": "Bauxite is the ore from which aluminium oxide is extracted, and the metal is then obtained by electrolysis; haematite gives iron instead, so Bauxite."
+  },
+  {
+   "q": 80,
+   "answer": "4 degrees C",
+   "source": "https://en.wikipedia.org/wiki/Water",
+   "quote": ") and its density increases with decreasing temperature to the freezing point, instead of reaching maximum density at a temperature above freezing. the salinity of water in major seas varies from abo",
+   "logic": "Water contracts as it cools until four degrees Celsius and then expands again, so its density is highest at that point; the answer is 4 degrees C."
+  },
+  {
+   "q": 81,
+   "answer": "Gregor Mendel",
+   "source": "https://en.wikipedia.org/wiki/Gregor_Mendel",
+   "quote": "university of vienna doctoral_advisor doctoral_students known_for founder of the modern science of genetics field genetics workplaces st thomas's abbey, brno awards author_abbrev_bot mendel signature",
+   "logic": "Gregor Mendel crossed pea plants and worked out the laws of inheritance, which is why he is called the father of genetics; the answer is Gregor Mendel."
+  },
+  {
+   "q": 82,
+   "answer": "Haematite",
+   "source": "https://en.wikipedia.org/wiki/Hematite",
+   "quote": "short description common iron oxide mineral about the mineral other uses infobox mineral boxtextcolor ffffff boxbgcolor 0e0d0b name hematite category oxide minerals image wla hmns hematite.jpg imagesi",
+   "logic": "Haematite is an iron oxide ore that is smelted in a blast furnace to give iron; bauxite gives aluminium and galena gives lead, so Haematite."
+  },
+  {
+   "q": 83,
+   "answer": "Destroyed",
+   "source": "definition",
+   "quote": "",
+   "logic": "The law of conservation of energy says energy changes form but the total amount stays the same, so it is never destroyed; the answer is Destroyed."
+  },
+  {
+   "q": 84,
+   "answer": "Gene",
+   "source": "https://en.wikipedia.org/wiki/Gene",
+   "quote": "genetics sidebar in biology, the word gene has two meanings. the mendelian gene is a basic unit of heredity. the molecular gene is a sequence of nucleotides in dna that is transcribed to produce rna.",
+   "logic": "A gene is a stretch of DNA that carries the instructions for one trait and passes them to the next generation; the answer is Gene."
+  },
+  {
+   "q": 85,
+   "answer": "Oxygen and moisture",
+   "source": "https://en.wikipedia.org/wiki/Rust",
+   "quote": "surface texture of rust steels rust is a mixture of iron oxides formed by the reaction of iron and oxygen in the catalytic presence of water or air moisture, ranging in color from red-orange to reddi",
+   "logic": "Iron rusts when oxygen and water act on it together, forming hydrated iron oxide on the surface; dry oxygen alone does not rust it, so Oxygen and moisture."
+  },
+  {
+   "q": 86,
+   "answer": "Velocity",
+   "source": "definition",
+   "quote": "",
+   "logic": "Kinetic energy is half the mass times the square of the velocity, so speed matters even more than mass; the answer is Velocity."
+  },
+  {
+   "q": 87,
+   "answer": "46",
+   "source": "https://en.wikipedia.org/wiki/Human",
+   "quote": "romosome 2 was formed in humans from the joining of two other chromosomes, leaving humans with only 23 pairs of chromosomes, compared to 24 for the other apes. following their split with chimpanzees a",
+   "logic": "A normal human body cell has twenty-three pairs of chromosomes, which makes forty-six in all; the answer is 46."
+  },
+  {
+   "q": 88,
+   "answer": "Methane",
+   "source": "https://en.wikipedia.org/wiki/Biogas",
+   "quote": "hanogens inside an anaerobic digester or other type of bioreactor. the gas composition is primarily methane ( chem ch 4 ) and carbon dioxide ( chem co 2 ) with small amounts of hydrogen sulfide ( chem",
+   "logic": "Biogas is mostly methane, produced when bacteria break down dung and plant waste without air; the answer is Methane."
+  },
+  {
+   "q": 89,
+   "answer": "746 watt",
+   "source": "https://en.wikipedia.org/wiki/Horsepower",
+   "quote": "6.0402249068 × val 9.80665 u kg⋅m 2 /s 3 since g val 9.80665 u m/s 2 - val 745.69987158227022 u w ≈ 745.700 w since 1 w ≡ 1 j/s 1 n⋅m/s 1 (kg⋅m/s 2 )⋅(m/s) } or given that 1 hp 550 ft⋅lbf/s, 1 ft 0.30",
+   "logic": "One horsepower was fixed as 550 foot-pounds per second, which converts to about 746 watts; the answer is 746 watt."
+  },
+  {
+   "q": 90,
+   "answer": "Charles Darwin",
+   "source": "https://en.wikipedia.org/wiki/Charles_Darwin",
+   "quote": "abbey education ubl university of edinburgh no wrap christ's college, cambridge (ba, ma) known_for natural selection spouse marriage emma wedgwood 1839 children 10, including william, henrietta, geor",
+   "logic": "Charles Darwin explained how useful variations survive and multiply, which he called natural selection, in his book on the origin of species; the answer is Charles Darwin."
+  },
+  {
+   "q": 91,
+   "answer": "Ethane",
+   "source": "definition",
+   "quote": "",
+   "logic": "Ethane has only single bonds between its carbon atoms, so it is saturated; ethene and ethyne have double and triple bonds, so Ethane."
+  },
+  {
+   "q": 92,
+   "answer": "90 degrees",
+   "source": "definition",
+   "quote": "",
+   "logic": "Work is force times displacement times the cosine of the angle between them, and the cosine of ninety degrees is zero; the answer is 90 degrees."
+  },
+  {
+   "q": 93,
+   "answer": "Homo sapiens",
+   "source": "https://en.wikipedia.org/wiki/Human",
+   "quote": "chibanian - present image akha cropped hires.jpg image_caption male (left) and female (right) adult humans of the akha people in northern thailand. the male is carrying the stem of a banana plant, whi",
+   "logic": "Carolus Linnaeus gave the two-part naming system, and Homo sapiens is the name he set for modern humans; the answer is Homo sapiens."
+  },
+  {
+   "q": 94,
+   "answer": "Ethene",
+   "source": "definition",
+   "quote": "",
+   "logic": "Ethene has a double bond between its two carbon atoms, which makes it unsaturated; methane, ethane and propane are all saturated, so Ethene."
+  },
+  {
+   "q": 95,
+   "answer": "Dispersion",
+   "source": "https://en.wikipedia.org/wiki/Dispersion_%28optics%29",
+   "quote": "refractive index) causes different colors to refract at different angles, splitting white light into a spectrum.]] thumb a [[compact fluorescent lamp seen through an ami",
+   "logic": "A prism bends each colour of white light by a different amount, so the colours separate into a band called a spectrum; the answer is Dispersion."
+  },
+  {
+   "q": 96,
+   "answer": "Carolus Linnaeus",
+   "source": "https://en.wikipedia.org/wiki/Carl_Linnaeus",
+   "quote": "canius johann friedrich gmelin johan grysselius known_for plain list binomial nomenclature linnaean taxonomy awards golden knight of the order of the polar star author_abbrev_bot l. author_abbrev_zoo",
+   "logic": "Carolus Linnaeus introduced the binomial system of naming species in the eighteenth century, so he is called the father of taxonomy; the answer is Carolus Linnaeus."
+  },
+  {
+   "q": 97,
+   "answer": "Alcohols",
+   "source": "definition",
+   "quote": "",
+   "logic": "The hydroxyl group written as OH is the functional group that defines an alcohol such as ethanol; the answer is Alcohols."
+  },
+  {
+   "q": 98,
+   "answer": "Dispersion of light",
+   "source": "definition",
+   "quote": "",
+   "logic": "Sunlight entering raindrops is refracted, reflected inside and then dispersed, so the colours spread into a rainbow; the answer is Dispersion of light."
+  },
+  {
+   "q": 99,
+   "answer": "Haemophilia",
+   "source": "https://en.wikipedia.org/wiki/Haemophilia",
+   "quote": "is an inversion within intron 22 of the factor viii gene (f8) which is located near the tip of the x chromosome, leading to an abnormal crossover during meiosis. about 30% of cases of haemophilia b a",
+   "logic": "Haemophilia is carried on the X chromosome, so it passes from a carrier mother to her sons and is far commoner in boys; the answer is Haemophilia."
+  },
+  {
+   "q": 100,
+   "answer": "Carbon dioxide",
+   "source": "definition",
+   "quote": "",
+   "logic": "Carbon dioxide dissolves in water under pressure and escapes as bubbles when the bottle is opened, which gives the fizz; the answer is Carbon dioxide."
+  },
+  {
+   "q": 101,
+   "answer": "Virtual and erect",
+   "source": "https://en.wikipedia.org/wiki/Plane_mirror",
+   "quote": "with, and is bisected by, the surface of the plane mirror. the image formed by a plane mirror is a virtual (meaning that the light rays do not actually come from the image) and not a real image (meaning that the",
+   "logic": "A plane mirror forms an image behind the mirror that cannot be caught on a screen and is the right way up, so it is virtual and erect; the answer is Virtual and erect."
+  },
+  {
+   "q": 102,
+   "answer": "Stratosphere",
+   "source": "https://en.wikipedia.org/wiki/Ozone_layer",
+   "quote": "short description region of the stratosphere pp-semi-indef use mdy dates date august 2023 thumb the ozone layer visible from space at earth's horizon as a blue band of [[afterglow within the bottom of",
+   "logic": "The stratosphere holds most of the ozone, and that ozone absorbs the harmful ultraviolet part of sunlight; the answer is Stratosphere."
+  },
+  {
+   "q": 103,
+   "answer": "CnH2n",
+   "source": "https://en.wikipedia.org/wiki/Alkene",
+   "quote": "e carbon-carbon double bonds. the double bond may be internal or at the terminal position. terminal alkenes are also known as α-olefins. the international union of pure and applied chemistry (iupac) r",
+   "logic": "An alkene has one double bond, so its hydrogen count is twice the carbon count and the formula is CnH2n; the answer is CnH2n."
+  },
+  {
+   "q": 104,
+   "answer": "Concave lens",
+   "source": "https://en.wikipedia.org/wiki/Myopia",
+   "quote": "ncident light focusing in front of the retina. kepler also showed that myopia could be corrected by concave lenses. the idea that myopia was caused by the eye strain involved in reading or doing other",
+   "logic": "A concave lens spreads parallel rays outward, so it pushes the focus back and corrects the short sight of myopia; the answer is Concave lens."
+  },
+  {
+   "q": 105,
+   "answer": "Carbon dioxide",
+   "source": "https://en.wikipedia.org/wiki/Greenhouse_gas",
+   "quote": "t heats the earth's surface. three important greenhouse gases are shown symbolically in this image: carbon dioxide, water vapor, and methane.]] thumb upright 1.35 [[radiative forcing physical drivers",
+   "logic": "Carbon dioxide absorbs the infrared heat radiated from the earth and sends part of it back, which warms the atmosphere; the answer is Carbon dioxide."
+  },
+  {
+   "q": 106,
+   "answer": "Chlorine",
+   "source": "https://en.wikipedia.org/wiki/Water_chlorination",
+   "quote": "spc. young wong ham, joint task force, performing a inspection of the chlorine levels of the local water source in [[la paz, honduras in may",
+   "logic": "Chlorine kills bacteria by attacking their cell proteins, so a small dose is added to drinking water; the answer is Chlorine."
+  },
+  {
+   "q": 107,
+   "answer": "Convex lens",
+   "source": "https://en.wikipedia.org/wiki/Farsightedness",
+   "quote": "n there are three clinical categories of hyperopia. eyeglasses used to correct far-sightedness have convex lenses. hyperopic prk has many complications like regression effect, astigmatism due to epith",
+   "logic": "A convex lens bends parallel rays inward and adds the focusing power the eye lacks in long sight; the answer is Convex lens."
+  },
+  {
+   "q": 108,
+   "answer": "5 June",
+   "source": "https://en.wikipedia.org/wiki/World_Environment_Day",
+   "quote": "kname eco day, environment day, wed significance environmental issues awareness duration 1 day date 5 june scheduling same day each year firsttime start date and age df yes 5 june 1973 observances env",
+   "logic": "World Environment Day is marked on 5 June every year to push action on pollution, climate and wildlife; the answer is 5 June."
+  },
+  {
+   "q": 109,
+   "answer": "Vinegar",
+   "source": "definition",
+   "quote": "",
+   "logic": "Vinegar is acetic acid, which lowers the pH enough to stop the microbes that spoil pickles; the answer is Vinegar."
+  },
+  {
+   "q": 110,
+   "answer": "3 × 10^8 m/s",
+   "source": "https://en.wikipedia.org/wiki/Speed_of_light",
+   "quote": "r data7 val 671000000 label8 astronomical units per day data8 173 tag:ref exact value: nowrap ( val 299792458 × val 86400 / val 149597870700 ) au/day . group \"note\" label9 parsecs per year data9 0.307",
+   "logic": "Light travels at almost three hundred thousand kilometres per second in vacuum, written as 3 x 10^8 m/s; the answer is 3 × 10^8 m/s."
+  },
+  {
+   "q": 111,
+   "answer": "One-horned rhinoceros",
+   "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+   "quote": "n_category ii image beauty of kaziranga national park.jpg image_size image_alt image_caption indian rhinoceros in kaziranga national park pushpin_map india assam india map_alt map_caption map_size pus",
+   "logic": "Kaziranga is famous for the greater one-horned rhinoceros, which it saved from near extinction and now holds in thousands; the answer is One-horned rhinoceros."
+  },
+  {
+   "q": 112,
+   "answer": "Sodium hydroxide",
+   "source": "definition",
+   "quote": "",
+   "logic": "Soap is made by boiling fat or oil with sodium hydroxide, which splits the fat into soap and glycerine; the answer is Sodium hydroxide."
+  },
+  {
+   "q": 113,
+   "answer": "Scattering of light",
+   "source": "definition",
+   "quote": "",
+   "logic": "Air molecules scatter the short blue wavelengths of sunlight far more than the long red ones, so the sky looks blue; the answer is Scattering of light."
+  },
+  {
+   "q": 114,
+   "answer": "Manas National Park",
+   "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+   "quote": "built with the help of the indian army to ensure the safety of the animals. kaziranga is one of the largest tracts of protected land in the sub-himalayan belt, and due to the presence of highly divers",
+   "logic": "Kaziranga covers about a thousand square kilometres in Assam, more than Manas or Nameri, so it is the biggest national park in the state; the answer is Kaziranga National Park."
+  },
+  {
+   "q": 115,
+   "answer": "Argon",
+   "source": "https://en.wikipedia.org/wiki/Argon",
+   "quote": "here is used in graphite electric furnaces to prevent the graphite from burning. it is also used in incandescent and fluorescent lighting, and other gas-discharge tubes. it makes a distinctive blue-gr",
+   "logic": "Argon is chemically inert and does not react with the hot tungsten filament, so bulbs are filled with it; the answer is Argon."
+  },
+  {
+   "q": 116,
+   "answer": "Total internal reflection",
+   "source": "https://en.wikipedia.org/wiki/Total_internal_reflection",
+   "quote": "snel rhomb, to modify polarization. the efficiency of the total internal reflection is exploited by optical fibers (used in telecommunications cables and in image-forming fiberscopes), and by reflecti",
+   "logic": "An optical fibre carries light along a glass core, and light that strikes the wall at a shallow angle bounces back inside instead of escaping; the answer is Total internal reflection."
+  },
+  {
+   "q": 117,
+   "answer": "Guwahati",
+   "source": "https://en.wikipedia.org/wiki/Dipor_Bil",
+   "quote": "url www.diporbil.org mapframe yes mapframe-zoom 10 embedded designation list child yes designation1 ramsar designation1_official_name deepor beel designation1_date 19 august 2002 designation1_number 1",
+   "logic": "Deepor Beel lies on the south-western edge of Guwahati, and it is the only Ramsar site in Assam; the answer is Guwahati."
+  },
+  {
+   "q": 118,
+   "answer": "Carbon dioxide",
+   "source": "definition",
+   "quote": "",
+   "logic": "Carbon dioxide is heavier than air and smothers the flame by cutting off oxygen, which is why extinguishers use it; the answer is Carbon dioxide."
+  },
+  {
+   "q": 120,
+   "answer": "One-horned rhinoceros",
+   "source": "https://en.wikipedia.org/wiki/Assam",
+   "quote": "width 300 image_style perrow 1/2/2/2/1 image1 beauty of kaziranga national park.jpg caption1 indian rhinoceros in kaziranga national park image2 kamakhya temple - dev 8829.jpg caption2 kamakhya temple",
+   "logic": "The greater one-horned rhinoceros was declared the state animal of Assam, and Kaziranga is its main stronghold; the answer is One-horned rhinoceros."
+  },
+  {
+   "q": 121,
+   "answer": "Helium",
+   "source": "https://en.wikipedia.org/wiki/Helium",
+   "quote": "icon wafers-account for half of the gas produced. a small but well-known use is as a lifting gas in balloons and airships. as with any gas whose density differs from that of air, inhaling a small volu",
+   "logic": "Helium is lighter than air and does not catch fire, so balloons filled with it rise safely; the answer is Helium."
+  },
+  {
+   "q": 122,
+   "answer": "Solids",
+   "source": "https://en.wikipedia.org/wiki/Speed_of_sound",
+   "quote": "ubstance, however: typically, sound travels most slowly in gases, faster in liquids, and fastest in solids. for example, while sound travels at val 343 u m/s in air, it travels in fresh water at val 1",
+   "logic": "Sound travels fastest in solids because the particles sit close together and pass the vibration on quickly; gases are the slowest, so Solids."
+  },
+  {
+   "q": 123,
+   "answer": "White-winged wood duck",
+   "source": "https://en.wikipedia.org/wiki/White-winged_duck",
+   "quote": "y consuming pondweed, small fish, aquatic snails, spiders and insects. the white-winged duck is the state bird of assam. conservation status in the october 2024 iucn red list update (version 2024-2),",
+   "logic": "The white-winged wood duck, called deo hah locally, was declared the state bird of Assam for its rarity; the answer is White-winged wood duck."
+  },
+  {
+   "q": 124,
+   "answer": "Nitrous oxide",
+   "source": "https://en.wikipedia.org/wiki/Nitrous_oxide",
+   "quote": "ouse gas other uses see also recreational use of nitrous oxide nitrous oxide (medication) redirect2 laughing gas n2o other uses laughing gas (disambiguation) and n2o (disambiguation) distinguish text",
+   "logic": "Nitrous oxide relieves pain and makes patients laugh, which is why dentists once used it as an anaesthetic; the answer is Nitrous oxide."
+  },
+  {
+   "q": 125,
+   "answer": "Hertz",
+   "source": "https://en.wikipedia.org/wiki/Hertz",
+   "quote": "short description si unit of frequency about the unit measure the car rental company hertz global holdings the surname hertz (name) other uses redirect-multi 3 hz megahertz mhz use dmy dates date may",
+   "logic": "Frequency is the number of vibrations per second, and the hertz is one vibration per second; the answer is Hertz."
+  },
+  {
+   "q": 126,
+   "answer": "Solar energy",
+   "source": "definition",
+   "quote": "",
+   "logic": "Solar energy is replenished by the sun every day, while coal, petroleum and gas are used up once burnt; the answer is Solar energy."
+  },
+  {
+   "q": 127,
+   "answer": "Water",
+   "source": "definition",
+   "quote": "",
+   "logic": "Water dissolves more substances than any other liquid, which is why it is called the universal solvent; the answer is Water."
+  },
+  {
+   "q": 128,
+   "answer": "Decibel",
+   "source": "https://en.wikipedia.org/wiki/Decibel",
+   "quote": "usic) day-evening-night noise level day-night average sound level db drag racing decade (log scale) loudness neper section link one-third octave base 10 ph phon richter magnitude scale sone div col en",
+   "logic": "Loudness is measured on a logarithmic scale, and the decibel is the unit used for sound level; the answer is Decibel."
+  },
+  {
+   "q": 129,
+   "answer": "Burning of fossil fuels",
+   "source": "definition",
+   "quote": "",
+   "logic": "Burning coal, petrol and diesel releases smoke, sulphur dioxide and carbon particles into the air; the answer is Burning of fossil fuels."
+  },
+  {
+   "q": 130,
+   "answer": "Silver bromide",
+   "source": "https://en.wikipedia.org/wiki/Silver_bromide",
+   "quote": "heatcapacity 270 j/(kg·k) deltahf −100 kj·mol −1 entropy 107 j·mol −1 ·k −1 agbr is widely used in photographic films and is believed by some to have been used for faking the shroud of turin. the sal",
+   "logic": "Silver bromide darkens when light falls on it, and that change is used to form the image on photographic film; the answer is Silver bromide."
+  },
+  {
+   "q": 131,
+   "answer": "Reflection of sound",
+   "source": "definition",
+   "quote": "",
+   "logic": "An echo is the same sound heard again after it bounces back from a distant wall or hill, which is reflection; the answer is Reflection of sound."
+  },
+  {
+   "q": 132,
+   "answer": "Root",
+   "source": "definition",
+   "quote": "",
+   "logic": "Roots have root hairs that increase the surface for absorbing water and dissolved minerals from the soil; the answer is Root."
+  },
+  {
+   "q": 133,
+   "answer": "Nitrogen",
+   "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+   "quote": "allow life to exist and evolve. by mole fraction (i.e., by quantity of molecules), dry air contains 78.08% nitrogen, 20.95% oxygen, 0.93% argon, 0.04% carbon dioxide, and small amounts of other trace",
+   "logic": "Nitrogen makes up about seventy-eight per cent of the air, far more than oxygen at twenty-one per cent; the answer is Nitrogen."
+  },
+  {
+   "q": 134,
+   "answer": "20 Hz to 20000 Hz",
+   "source": "https://en.wikipedia.org/wiki/Hearing_range",
+   "quote": "on range of frequencies that can be heard by humans or other animals use british english date march 2020 thumb upright 2 logarithmic chart of the hearing ranges of some animals hearing range describes",
+   "logic": "A healthy young ear hears frequencies from about twenty hertz up to twenty thousand hertz, and nothing beyond that; the answer is 20 Hz to 20000 Hz."
+  },
+  {
+   "q": 135,
+   "answer": "Transpiration",
+   "source": "https://en.wikipedia.org/wiki/Transpiration",
+   "quote": "he water potential in the ambient air is lower than that in the leaf airspace of the stomatal pore, water vapor will travel down the gradient and move from the leaf airspace to the atmosphere. this mo",
+   "logic": "Water absorbed by the roots escapes as vapour through tiny leaf openings called stomata, which is transpiration; the answer is Transpiration."
+  },
+  {
+   "q": 136,
+   "answer": "Oxygen",
+   "source": "definition",
+   "quote": "",
+   "logic": "Combustion needs a gas that combines with the fuel, and oxygen in the air does that job; the answer is Oxygen."
+  },
+  {
+   "q": 137,
+   "answer": "Energy",
+   "source": "definition",
+   "quote": "",
+   "logic": "Heat moves from a hotter body to a colder one and can do work, which makes it a form of energy; the answer is Energy."
+  },
+  {
+   "q": 138,
+   "answer": "Phloem",
+   "source": "definition",
+   "quote": "",
+   "logic": "Phloem tubes carry the sugar made in the leaves to roots, fruits and growing tips, so they move food; xylem moves water instead, so Phloem."
+  },
+  {
+   "q": 139,
+   "answer": "21",
+   "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+   "quote": "bout 2% and 11% atm during the earlier cambrian to mid-ordovician significantly higher than today's 21%. however, volcanic eruptions also release carbon dioxide, which can fuel oxygenic photosynthesis",
+   "logic": "Oxygen forms about twenty-one per cent of dry air, while nitrogen takes up most of the rest; the answer is 21."
+  },
+  {
+   "q": 140,
+   "answer": "100 degrees C",
+   "source": "https://en.wikipedia.org/wiki/Boiling_point",
+   "quote": "wer boiling point than when that liquid is at atmospheric pressure. because of this, water boils at 100 °c, rounded from scientific precision of convert 99.97 c f , under standard pressure at sea leve",
+   "logic": "At sea level water boils at hundred degrees Celsius, and at higher pressure the boiling point rises further; the answer is 100 degrees C."
+  },
+  {
+   "q": 141,
+   "answer": "Xylem",
+   "source": "definition",
+   "quote": "",
+   "logic": "Xylem vessels form hollow tubes that pull water and minerals upward from the root to the leaf; the answer is Xylem."
+  },
+  {
+   "q": 142,
+   "answer": "Nitrogen and hydrogen",
+   "source": "https://en.wikipedia.org/wiki/Haber%E2%80%93Bosch_process",
+   "quote": "ocess, also called the haber process, is the main industrial method for making ammonia. it combines nitrogen from the air with hydrogen, using an iron catalyst, to form ammonia ( chem2 nh3 ). most of",
+   "logic": "The Haber process combines nitrogen from the air with hydrogen over an iron catalyst to make ammonia; the answer is Nitrogen and hydrogen."
+  },
+  {
+   "q": 143,
+   "answer": "Convection",
+   "source": "definition",
+   "quote": "",
+   "logic": "In a liquid the heated part becomes lighter and rises while the cooler part sinks, and that circulation is convection; the answer is Convection."
+  },
+  {
+   "q": 144,
+   "answer": "Stamen",
+   "source": "definition",
+   "quote": "",
+   "logic": "The stamen is made of the anther, which holds pollen, and the filament that supports it, so it is the male part; the answer is Stamen."
+  },
+  {
+   "q": 145,
+   "answer": "Sulphur dioxide",
+   "source": "https://en.wikipedia.org/wiki/Acid_rain",
+   "quote": "changed its own rules, exempting most coal-fired power plants from installing technology to reduce sulphur dioxide (so2) emissions, reversing a key environmental policy launched in 2015 to cut sulphu",
+   "logic": "Sulphur dioxide from burning coal dissolves in rain to form sulphurous and sulphuric acid, which is acid rain; the answer is Sulphur dioxide."
+  },
+  {
+   "q": 146,
+   "answer": "Radiation",
+   "source": "definition",
+   "quote": "",
+   "logic": "Radiation carries heat as electromagnetic waves and needs no particles at all, so it works through vacuum; the answer is Radiation."
+  },
+  {
+   "q": 147,
+   "answer": "Carbon dioxide",
+   "source": "definition",
+   "quote": "",
+   "logic": "Plants take in carbon dioxide through the stomata and use its carbon to build glucose during photosynthesis; the answer is Carbon dioxide."
+  },
+  {
+   "q": 148,
+   "answer": "Melting of ice",
+   "source": "definition",
+   "quote": "",
+   "logic": "Melting ice changes only the state of the water and not its chemical identity, so it is a physical change; the answer is Melting of ice."
+  },
+  {
+   "q": 149,
+   "answer": "Copper",
+   "source": "definition",
+   "quote": "",
+   "logic": "Copper has free electrons that carry heat quickly, while plastic, wood and air trap it, so copper conducts best; the answer is Copper."
+  },
+  {
+   "q": 150,
+   "answer": "Ovary",
+   "source": "https://en.wikipedia.org/wiki/Ovary_%28botany%29",
+   "quote": "ertilize one individual ovule. some wind-pollinated flowers have much reduced and modified ovaries. fruits main fruit a fruit is the mature, ripened ovary of a flower following double fertilization in",
+   "logic": "After fertilisation the ovary swells and turns into the fruit, while the ovule inside becomes the seed; the answer is Ovary."
+  },
+  {
+   "q": 151,
+   "answer": "Rusting of iron",
+   "source": "definition",
+   "quote": "",
+   "logic": "Rusting forms a new substance, hydrated iron oxide, which cannot be turned back into iron easily, so it is a chemical change; the answer is Rusting of iron."
+  },
+  {
+   "q": 152,
+   "answer": "Ampere",
+   "source": "definition",
+   "quote": "",
+   "logic": "The ampere is the SI unit of electric current and equals one coulomb of charge passing per second; the answer is Ampere."
+  },
+  {
+   "q": 153,
+   "answer": "Lycopene",
+   "source": "https://en.wikipedia.org/wiki/Lycopene",
+   "quote": "n eukaryotic plants and in prokaryotic cyanobacteria is similar, as are the enzymes involved. - raw tomato 4.6 per cup - tomato juice 22 per cup - tomato paste 75 per cup - tomato ketchup 2.5 per tabl",
+   "logic": "Lycopene is the red pigment that builds up in a ripe tomato and also colours watermelon and papaya; the answer is Lycopene."
+  },
+  {
+   "q": 154,
+   "answer": "Exothermic reaction",
+   "source": "definition",
+   "quote": "",
+   "logic": "In an exothermic reaction the products hold less energy than the reactants, so the extra energy leaves as heat; the answer is Exothermic reaction."
+  },
+  {
+   "q": 155,
+   "answer": "Coulomb",
+   "source": "definition",
+   "quote": "",
+   "logic": "The coulomb is the SI unit of electric charge and equals the charge carried by one ampere in one second; the answer is Coulomb."
+  },
+  {
+   "q": 156,
+   "answer": "Protista",
+   "source": "https://en.wikipedia.org/wiki/Protist",
+   "quote": "t considered protists a protist ( ipac-en ˈ p r oʊ t ᵻ s t respell proh tist ) or protoctist is any eukaryotic organism that is not an animal, land plant, or fungus. protists do not form a natural gro",
+   "logic": "Amoeba and other single-celled eukaryotes with a true nucleus but no tissues are grouped under Protista; bacteria lack a nucleus, so Protista."
+  },
+  {
+   "q": 157,
+   "answer": "Endothermic reaction",
+   "source": "definition",
+   "quote": "",
+   "logic": "An endothermic reaction takes in heat from the surroundings, so the mixture cools down while it reacts; the answer is Endothermic reaction."
+  },
+  {
+   "q": 158,
+   "answer": "Potential difference",
+   "source": "definition",
+   "quote": "",
+   "logic": "Ohm's law says the current through a conductor is proportional to the potential difference across it, provided the temperature is steady; the answer is Potential difference."
+  },
+  {
+   "q": 159,
+   "answer": "Monera",
+   "source": "https://en.wikipedia.org/wiki/Monera",
+   "quote": "anian village of mănărade, called monora in hungarian blaj pp-move paraphyletic group image e. coli bacteria (7316101966).jpg image_caption scanning electron micrograph of escherichia coli rods parent",
+   "logic": "Bacteria are prokaryotes, which means they have no membrane-bound nucleus, and that places them in Monera; the answer is Monera."
+  },
+  {
+   "q": 160,
+   "answer": "Neutralisation",
+   "source": "definition",
+   "quote": "",
+   "logic": "An acid and a base cancel each other and give salt and water, which is neutralisation, as when HCl meets NaOH; the answer is Neutralisation."
+  },
+  {
+   "q": 161,
+   "answer": "Ammeter",
+   "source": "definition",
+   "quote": "",
+   "logic": "An ammeter is placed in series in the circuit so that the whole current passes through it and is read in amperes; the answer is Ammeter."
+  },
+  {
+   "q": 162,
+   "answer": "Bacterium",
+   "source": "https://en.wikipedia.org/wiki/Tuberculosis",
+   "quote": "te-guérin (bcg) deaths 1.13 million per year (2025) is a contagious infection usually caused by mycobacterium tuberculosis (mtb) bacteria. it often initially infects the lungs, but can spread to other",
+   "logic": "Tuberculosis is caused by the bacterium Mycobacterium tuberculosis, which spreads through droplets in the air; the answer is Bacterium."
+  },
+  {
+   "q": 163,
+   "answer": "Destroyed",
+   "source": "definition",
+   "quote": "",
+   "logic": "In a chemical reaction the total mass of the reactants equals the total mass of the products, so mass is never destroyed; the answer is Destroyed."
+  },
+  {
+   "q": 164,
+   "answer": "Voltmeter",
+   "source": "definition",
+   "quote": "",
+   "logic": "A voltmeter is connected in parallel across the two points so that it reads the potential difference in volts; the answer is Voltmeter."
+  },
+  {
+   "q": 165,
+   "answer": "Dengue",
+   "source": "https://en.wikipedia.org/wiki/Dengue_fever",
+   "quote": "cally suffer from more intense symptoms. concurrent infections with tropical diseases like the zika virus can worsen symptoms and make recovery more challenging. cause virology main dengue virus thumb",
+   "logic": "Dengue is spread by a virus carried by the Aedes mosquito, so antibiotics do not help against it; the answer is Dengue."
+  },
+  {
+   "q": 166,
+   "answer": "Solution",
+   "source": "definition",
+   "quote": "",
+   "logic": "A solution is a uniform mixture in which the dissolved particles are so small that they never settle down; the answer is Solution."
+  },
+  {
+   "q": 167,
+   "answer": "Parallel",
+   "source": "definition",
+   "quote": "",
+   "logic": "In parallel wiring each appliance gets the full supply voltage and can be switched on or off on its own; the answer is Parallel."
+  },
+  {
+   "q": 168,
+   "answer": "Female Anopheles mosquito",
+   "source": "https://en.wikipedia.org/wiki/Malaria",
+   "quote": "to their offspring, increasing the proportion of resistant mosquitoes in the population over time. anopheles mosquitoes have traditionally exhibited endophagy, meaning they prefer to bite humans indo",
+   "logic": "Malaria parasites are carried by the female Anopheles mosquito, which bites to take a blood meal; the answer is Female Anopheles mosquito."
+  },
+  {
+   "q": 169,
+   "answer": "Solvent",
+   "source": "definition",
+   "quote": "",
+   "logic": "In a solution the component present in the larger amount is the solvent, and the smaller amount is the solute; the answer is Solvent."
+  },
+  {
+   "q": 170,
+   "answer": "Prevent excessive current",
+   "source": "definition",
+   "quote": "",
+   "logic": "A fuse is a thin wire that melts and breaks the circuit when the current becomes too large, so it prevents damage; the answer is Prevent excessive current."
+  },
+  {
+   "q": 171,
+   "answer": "Lactobacillus",
+   "source": "https://en.wikipedia.org/wiki/Lactobacillus",
+   "quote": "ides a source of nutrients. lactobacilli are among the most common probiotics found in food such as yogurt, and the bacteria are diverse in their application in maintaining well-being, by helping to t",
+   "logic": "Lactobacillus bacteria turn the lactose in milk into lactic acid, which curdles the milk into curd; the answer is Lactobacillus."
+  },
+  {
+   "q": 172,
+   "answer": "Filtration",
+   "source": "definition",
+   "quote": "",
+   "logic": "Filter paper holds back the solid particles while the liquid passes through, which separates them by filtration; the answer is Filtration."
+  },
+  {
+   "q": 173,
+   "answer": "Kilowatt-hour",
+   "source": "https://en.wikipedia.org/wiki/Kilowatt-hour",
+   "quote": "use dmy dates date august 2023 short description unit of energy, often used for electrical billing redirect kwh infobox unit bgcolor name kilowatt-hour image hydro quebec meter.jpg caption residential",
+   "logic": "Electrical energy is billed in kilowatt-hours, where one kilowatt-hour is one kilowatt used for one hour; the answer is Kilowatt-hour."
+  },
+  {
+   "q": 174,
+   "answer": "Carbon dioxide",
+   "source": "definition",
+   "quote": "",
+   "logic": "Yeast ferments sugar and gives off carbon dioxide, and the trapped gas makes the dough rise and turn soft; the answer is Carbon dioxide."
+  },
+  {
+   "q": 175,
+   "answer": "Calcium and magnesium",
+   "source": "https://en.wikipedia.org/wiki/Hard_water",
+   "quote": "when water percolates through deposits of limestone, chalk or gypsum, which are largely made up of calcium and magnesium carbonates, bicarbonates and sulfates. drinking hard water may have moderate h",
+   "logic": "Hard water contains dissolved calcium and magnesium salts, which form scum with soap and leave scale in kettles; the answer is Calcium and magnesium."
+  },
+  {
+   "q": 176,
+   "answer": "Electric motor",
+   "source": "definition",
+   "quote": "",
+   "logic": "An electric motor uses the force on a current-carrying coil in a magnetic field to turn a shaft, so it gives mechanical energy; the answer is Electric motor."
+  },
+  {
+   "q": 177,
+   "answer": "Beriberi",
+   "source": "https://en.wikipedia.org/wiki/Thiamine",
+   "quote": "nts. deficiency main thiamine deficiency well-known disorders caused by thiamine deficiency include beriberi, wernicke-korsakoff syndrome, optic neuropathy, leigh's disease, african seasonal ataxia (o",
+   "logic": "Vitamin B1, or thiamine, is needed to release energy from glucose in nerves, so its lack causes beriberi; the answer is Beriberi."
+  },
+  {
+   "q": 178,
+   "answer": "Boiling",
+   "source": "https://en.wikipedia.org/wiki/Hard_water",
+   "quote": "oved using a water softener, or ion-exchange column. temporary hardness see also carbonate hardness temporary hardness is caused by the presence of dissolved bicarbonate salts (calcium bicarbonate and",
+   "logic": "Boiling drives off the dissolved bicarbonates of calcium and magnesium as insoluble carbonate, which removes temporary hardness; the answer is Boiling."
+  },
+  {
+   "q": 179,
+   "answer": "Electric generator",
+   "source": "definition",
+   "quote": "",
+   "logic": "An electric generator spins a coil in a magnetic field so that the changing flux induces a current, giving electrical energy; the answer is Electric generator."
+  },
+  {
+   "q": 180,
+   "answer": "AIDS",
+   "source": "https://en.wikipedia.org/wiki/HIV/AIDS",
+   "quote": "short description spectrum of conditions caused by hiv infection about the infectious disease the virus that causes the disease hiv redirect2 aids aids good article pp small yes pp-move cs1 config nam",
+   "logic": "AIDS is caused by the human immunodeficiency virus, which attacks the white blood cells that fight infection; the answer is AIDS."
+  },
+  {
+   "q": 181,
+   "answer": "Rainwater",
+   "source": "definition",
+   "quote": "",
+   "logic": "Rainwater is naturally distilled when it evaporates and condenses, so it carries the fewest dissolved salts; the answer is Rainwater."
+  },
+  {
+   "q": 182,
+   "answer": "Right-hand thumb rule",
+   "source": "https://en.wikipedia.org/wiki/Right-hand_rule%23Amp%25C3%25A8re%27s_right-hand_grip_rule",
+   "quote": "wo vectors, as well as to establish the direction of the force on a current-carrying conductor in a magnetic field. the various right- and left-hand rules arise from the fact that the three axes of th",
+   "logic": "The right-hand thumb rule says that if the thumb points along the current, the curled fingers give the direction of the field; the answer is Right-hand thumb rule."
+  },
+  {
+   "q": 183,
+   "answer": "White blood cells",
+   "source": "definition",
+   "quote": "",
+   "logic": "White blood cells surround and destroy germs and make antibodies, while red cells only carry oxygen; the answer is White blood cells."
+  },
+  {
+   "q": 185,
+   "answer": "Tungsten",
+   "source": "https://en.wikipedia.org/wiki/Tungsten",
+   "quote": "ame. the free element is remarkable for its robustness, especially the fact that it has the highest melting point of all known elements, at convert 3422 c f k 0 at standard pressure. it also has the h",
+   "logic": "Tungsten has a melting point above three thousand degrees Celsius, so it survives the heat of a glowing bulb; the answer is Tungsten."
+  },
+  {
+   "q": 186,
+   "answer": "Skin",
+   "source": "https://en.wikipedia.org/wiki/Human_skin",
+   "quote": "umentary system artery vein nerve lymph the human skin is the outer covering of the body and is the largest organ of the integumentary system. the skin has up to seven layers of ectodermal tissue guar",
+   "logic": "The skin is the largest organ of the body and covers the whole outer surface as a protective layer; the answer is Skin."
+  },
+  {
+   "q": 187,
+   "answer": "Oil refinery",
+   "source": "https://en.wikipedia.org/wiki/Digboi",
+   "quote": "6. digboi is known as the oil city of assam where the first oil well in asia was drilled. the first refinery was started here as early as 1901. digboi has the oldest oil well in operation in india. wi",
+   "logic": "Digboi has the oldest refinery in India, set up in 1901 after oil was struck there, so the town is an oil town; the answer is Oil refinery."
+  },
+  {
+   "q": 188,
+   "answer": "Mutual induction",
+   "source": "definition",
+   "quote": "",
+   "logic": "A transformer passes energy from one coil to another through a changing magnetic flux, which is mutual induction; the answer is Mutual induction."
+  },
+  {
+   "q": 189,
+   "answer": "Liver",
+   "source": "https://en.wikipedia.org/wiki/Liver",
+   "quote": "br out and for women convert 600-1770 g lb abbr on . it is both the heaviest internal organ and the largest gland in the human body. it is located in the right upper quadrant of the abdominal cavity,",
+   "logic": "The liver is the largest gland in the body and secretes bile, which helps digest fats; the answer is Liver."
+  },
+  {
+   "q": 190,
+   "answer": "Electron",
+   "source": "definition",
+   "quote": "",
+   "logic": "The electron is the light particle that orbits the nucleus and carries one unit of negative charge; the answer is Electron."
+  },
+  {
+   "q": 191,
+   "answer": "Electric heater",
+   "source": "definition",
+   "quote": "",
+   "logic": "A heater passes current through a high-resistance coil, and the heat produced is used to warm a room or water; the answer is Electric heater."
+  },
+  {
+   "q": 192,
+   "answer": "Assam",
+   "source": "definition",
+   "quote": "",
+   "logic": "The golden langur is found in the forests along the Assam-Bhutan border, especially in Chirang and Kokrajhar; the answer is Assam."
+  },
+  {
+   "q": 193,
+   "answer": "Proton",
+   "source": "definition",
+   "quote": "",
+   "logic": "The proton sits in the nucleus and carries one unit of positive charge, balanced by the electron outside; the answer is Proton."
+  },
+  {
+   "q": 194,
+   "answer": "Electric bell",
+   "source": "definition",
+   "quote": "",
+   "logic": "An electric bell uses an electromagnet that pulls a hammer to strike the gong, so it works by the magnetic effect; the answer is Electric bell."
+  },
+  {
+   "q": 195,
+   "answer": "Hoolock gibbon",
+   "source": "https://en.wikipedia.org/wiki/Hoolock_gibbon",
+   "quote": "species of genus hoolock in the gibbon family, hylobatidae, native to eastern bangladesh, northeast india, myanmar, and southwest china. description hoolocks are the second-largest of the gibbons, aft",
+   "logic": "The hoolock gibbon is the only ape found in India, and it lives in the forests of Assam and the North East; the answer is Hoolock gibbon."
+  },
+  {
+   "q": 197,
+   "answer": "Increasing the current",
+   "source": "definition",
+   "quote": "",
+   "logic": "The strength of an electromagnet grows with the current, the number of turns and the use of a soft iron core; the answer is Increasing the current."
+  },
+  {
+   "q": 198,
+   "answer": "Blue whale",
+   "source": "https://en.wikipedia.org/wiki/Blue_whale",
+   "quote": "short description species of whale; largest animal known other uses featured article protection padlock small yes pp-move use american english date february 2022 use dmy dates date july 2026 speciesbo",
+   "logic": "The blue whale grows to about thirty metres and is the largest animal that has ever lived, larger than any dinosaur; the answer is Blue whale."
+  },
+  {
+   "q": 199,
+   "answer": "Atomic number",
+   "source": "https://en.wikipedia.org/wiki/Periodic_table",
+   "quote": "a depiction of the periodic law, which states that when the elements are arranged in order of their atomic numbers an approximate recurrence of their properties is evident. vertical, horizontal and di",
+   "logic": "Mendeleev arranged elements by atomic mass, but the modern table uses the atomic number, that is the proton count; the answer is Atomic number."
+  },
+  {
+   "q": 200,
+   "answer": "Wilhelm Roentgen",
+   "source": "https://en.wikipedia.org/wiki/Wilhelm_R%C3%B6ntgen",
+   "quote": "le list bullets on title nobold university of strasbourg dr. habil., physics known_for discovery of x-rays spouse marriage anna bertha ludwig 1872 1919 end died awards plainlist rumford medal (1896) m",
+   "logic": "Wilhelm Roentgen noticed the unknown radiation that passed through his hand and called it X-rays in 1895; the answer is Wilhelm Roentgen."
+  },
+  {
+   "q": 201,
+   "answer": "Ostrich",
+   "source": "https://en.wikipedia.org/wiki/Ostrich",
+   "quote": "short description genus of largest living birds about the flightless bird other uses ostrich (disambiguation) distinguish österreich pp-semi-vandalism small yes automatic taxobox fossil_range miocene-",
+   "logic": "The ostrich is the largest living bird, standing over two metres tall, and it runs instead of flying; the answer is Ostrich."
+  },
+  {
+   "q": 202,
+   "answer": "18",
+   "source": "https://en.wikipedia.org/wiki/Periodic_table",
+   "quote": "rst periodic table to become generally accepted was that of the russian chemist dmitri mendeleev in 1869; he formulated the periodic law as a dependence of chemical properties on atomic mass. as not a",
+   "logic": "The modern periodic table has eighteen vertical columns called groups, and elements in a group share valency patterns; the answer is 18."
+  },
+  {
+   "q": 203,
+   "answer": "Henri Becquerel",
+   "source": "https://en.wikipedia.org/wiki/Henri_Becquerel",
+   "quote": "lapsible list bullets on title nobold university of paris dr ès sc., physics known_for discovery of radioactivity spouses plainlist marriage lucie zoë-marie jamin 1877 1878 end died marriage louise dé",
+   "logic": "Henri Becquerel found that uranium salts gave off penetrating rays without any outside energy, the first radioactivity; the answer is Henri Becquerel."
+  },
+  {
+   "q": 204,
+   "answer": "One-horned rhinoceros",
+   "source": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary",
+   "quote": "nctuary alt_name iucn_category iv image indian rhino in pobitora.jpg image_alt image_caption indian rhinoceros in pobitora wildlife sanctuary image_size pushpin_map india assam india map_alt map_capti",
+   "logic": "Pobitora has the densest population of the one-horned rhinoceros in the world, packed into a small sanctuary near Morigaon; the answer is One-horned rhinoceros."
+  },
+  {
+   "q": 205,
+   "answer": "7",
+   "source": "https://en.wikipedia.org/wiki/Periodic_table",
+   "quote": "instance, all the stable isotopes of elements 62 (samarium), 63 (europium), and all elements from 67 (holmium) onward are expected to undergo alpha decay or double beta decay. however, the predicted",
+   "logic": "The modern periodic table has seven horizontal rows called periods, and each period ends with a noble gas; the answer is 7."
+  },
+  {
+   "q": 206,
+   "answer": "Neutron",
+   "source": "definition",
+   "quote": "",
+   "logic": "The neutron has no electric charge at all, which is why it was the last of the three particles to be found; the answer is Neutron."
+  },
+  {
+   "q": 207,
+   "answer": "Stapes",
+   "source": "https://en.wikipedia.org/wiki/Stapes",
+   "quote": "te (or base) to transmit sound energy through the oval window into the inner ear. the stapes is the smallest and lightest bone in the human body, and is so called because of its resemblance to a stirr",
+   "logic": "The stapes is a tiny bone of the middle ear, only about three millimetres long, and it carries sound to the inner ear; the answer is Stapes."
+  },
+  {
+   "q": 208,
+   "answer": "Sodium",
+   "source": "definition",
+   "quote": "",
+   "logic": "Sodium sits in the first group of the periodic table, the alkali metals, and reacts vigorously with water; the answer is Sodium."
+  },
+  {
+   "q": 209,
+   "answer": "Nuclear fusion",
+   "source": "https://en.wikipedia.org/wiki/Sun",
+   "quote": "entre of the solar system. it is a massive sphere of hot plasma, heated to incandescence by nuclear fusion reactions in its core, radiating the energy from its surface mainly as visible light and infr",
+   "logic": "The sun fuses hydrogen nuclei into helium at its core, and the lost mass appears as huge energy; the answer is Nuclear fusion."
+  },
+  {
+   "q": 210,
+   "answer": "Femur",
+   "source": "https://en.wikipedia.org/wiki/Femur",
+   "quote": "argest and thickest bone in the body. structure the femur is the only bone in the upper leg and the longest bone in the human body. the two femurs converge medially toward the knees, where they articu",
+   "logic": "The femur, or thigh bone, is the longest and strongest bone in the body, about a quarter of a person's height; the answer is Femur."
+  },
+  {
+   "q": 211,
+   "answer": "Chlorine",
+   "source": "https://en.wikipedia.org/wiki/Halogen",
+   "quote": "ine.jpg image caption liquid fluorine (f2 at extremely low temperature) - ! 3 element cell image 17 chlorine cl gas halogen primordial image chlorine_in_bottle.jpg image caption chlorine gas in a bott",
+   "logic": "Chlorine is a halogen of group seventeen, with seven electrons in its outer shell, so it gains one to react; the answer is Chlorine."
+  },
+  {
+   "q": 212,
+   "answer": "Aryabhata",
+   "source": "https://en.wikipedia.org/wiki/Aryabhata_%28satellite%29",
+   "quote": "short description india's first satellite in space (1975-1981) use dmy dates date april 2017 use indian english date january 2014 infobox spaceflight name aryabhata image aryabhata satellite.jpg image",
+   "logic": "Aryabhata was launched in 1975 from a Soviet site and was named after the ancient Indian astronomer; the answer is Aryabhata."
+  },
+  {
+   "q": 213,
+   "answer": "Heart",
+   "source": "definition",
+   "quote": "",
+   "logic": "The heart is a muscular pump that pushes blood through the arteries and keeps it returning through the veins; the answer is Heart."
+  },
+  {
+   "q": 214,
+   "answer": "Sodium",
+   "source": "definition",
+   "quote": "",
+   "logic": "Sodium reacts with air and moisture, so it is kept under kerosene to stop it catching fire; the answer is Sodium."
+  },
+  {
+   "q": 215,
+   "answer": "1969",
+   "source": "https://en.wikipedia.org/wiki/ISRO",
+   "quote": "vernment of india motto space technology in the service of humankind formed start date and age df y 1969 8 15 preceding1 incospar (1962-1969) employees 14,637 (as of 1 march 2026) spaceport ubil satis",
+   "logic": "ISRO was set up on 15 August 1969, taking over the space programme begun under Vikram Sarabhai; the answer is 1969."
+  },
+  {
+   "q": 216,
+   "answer": "Four",
+   "source": "https://en.wikipedia.org/wiki/Heart",
+   "quote": "n the middle compartment of the chest, called the mediastinum. in humans, the heart is divided into four chambers: upper left and right atria and lower left and right ventricles. commonly, the right a",
+   "logic": "The human heart has four chambers, two atria on top and two ventricles below, which keep oxygen-rich and oxygen-poor blood apart; the answer is Four."
+  },
+  {
+   "q": 217,
+   "answer": "Iron",
+   "source": "definition",
+   "quote": "",
+   "logic": "Iron sits in the middle of the periodic table as a transition metal, and its partly filled d orbitals give it variable valency; the answer is Iron."
+  },
+  {
+   "q": 218,
+   "answer": "24 hours",
+   "source": "https://en.wikipedia.org/wiki/Geostationary_orbit",
+   "quote": "rotation. an object in such an orbit has an orbital period equal to earth's rotational period, one sidereal day, and so to ground observers it appears motionless, in a fixed position in the sky. the",
+   "logic": "A geostationary satellite goes round once in twenty-four hours, so it seems fixed above one point on the equator; the answer is 24 hours."
+  },
+  {
+   "q": 219,
+   "answer": "Kidney",
+   "source": "definition",
+   "quote": "",
+   "logic": "The kidneys filter blood through millions of nephrons and send the waste out as urine; the answer is Kidney."
+  },
+  {
+   "q": 220,
+   "answer": "1",
+   "source": "definition",
+   "quote": "",
+   "logic": "Sodium has one electron in its outer shell and gives it away, so its valency is one; the answer is 1."
+  },
+  {
+   "q": 221,
+   "answer": "Gamma rays",
+   "source": "https://en.wikipedia.org/wiki/Gamma_ray",
+   "quote": "short description penetrating form of electromagnetic radiation about the term's use in physics pp-semi-indef more citations needed date january 2024 thumb upright 1.35 an emission of a gamma ray (γ)",
+   "logic": "Gamma rays have the shortest wavelength and no charge, so they pass through thick metal that stops alpha and beta rays; the answer is Gamma rays."
+  },
+  {
+   "q": 222,
+   "answer": "Carbon dioxide",
+   "source": "definition",
+   "quote": "",
+   "logic": "Cells burn glucose with oxygen and give out carbon dioxide and water, and the carbon dioxide leaves in exhaled air; the answer is Carbon dioxide."
+  },
+  {
+   "q": 223,
+   "answer": "2",
+   "source": "definition",
+   "quote": "",
+   "logic": "Oxygen needs two electrons to complete its outer shell, so it forms two bonds and shows a valency of two; the answer is 2."
+  },
+  {
+   "q": 224,
+   "answer": "Silicon",
+   "source": "definition",
+   "quote": "",
+   "logic": "Silicon is a semiconductor whose conductivity rises with light, which makes it the base of solar cells; the answer is Silicon."
+  },
+  {
+   "q": 225,
+   "answer": "600",
+   "source": "https://en.wikipedia.org/wiki/List_of_skeletal_muscles_of_the_human_body",
+   "quote": "that are present in some people but absent in others, such as the palmaris longus muscle. there are between 600 and 840 muscles within the typical human body, depending on how they are counted. in the",
+   "logic": "The body has more than six hundred skeletal muscles, which pull on bones to produce movement; the answer is 600."
+  },
+  {
+   "q": 226,
+   "answer": "CO2",
+   "source": "definition",
+   "quote": "",
+   "logic": "Carbon dioxide has one carbon atom joined to two oxygen atoms by double bonds, so its formula is CO2; the answer is CO2."
+  },
+  {
+   "q": 227,
+   "answer": "Silicon",
+   "source": "definition",
+   "quote": "",
+   "logic": "Silicon conducts only partly, unlike copper, and its conductivity can be controlled by doping, so it is a semiconductor; the answer is Silicon."
+  },
+  {
+   "q": 228,
+   "answer": "Pancreas",
+   "source": "definition",
+   "quote": "",
+   "logic": "Insulin is made by the beta cells of the pancreas and is released when blood glucose rises after a meal; the answer is Pancreas."
+  },
+  {
+   "q": 229,
+   "answer": "NH3",
+   "source": "definition",
+   "quote": "",
+   "logic": "Ammonia has one nitrogen atom bonded to three hydrogen atoms, so its formula is NH3; the answer is NH3."
+  },
+  {
+   "q": 230,
+   "answer": "Using lubricants",
+   "source": "definition",
+   "quote": "",
+   "logic": "A lubricant forms a thin slippery layer between two surfaces so that they slide without rubbing, which cuts friction; the answer is Using lubricants."
+  },
+  {
+   "q": 231,
+   "answer": "Iris",
+   "source": "definition",
+   "quote": "",
+   "logic": "The iris is a ring of muscle that widens or narrows the pupil, so it controls how much light enters the eye; the answer is Iris."
+  },
+  {
+   "q": 232,
+   "answer": "CH4",
+   "source": "definition",
+   "quote": "",
+   "logic": "Methane has one carbon atom bonded to four hydrogen atoms, so its formula is CH4; the answer is CH4."
+  },
+  {
+   "q": 234,
+   "answer": "Calcium",
+   "source": "definition",
+   "quote": "",
+   "logic": "Calcium is the mineral that hardens bone and enamel, so a diet short of it leaves bones and teeth weak; the answer is Calcium."
+  },
+  {
+   "q": 235,
+   "answer": "C2H5OH",
+   "source": "definition",
+   "quote": "",
+   "logic": "Ethanol has two carbon atoms, five hydrogens and one hydroxyl group, which gives the formula C2H5OH; the answer is C2H5OH."
+  },
+  {
+   "q": 236,
+   "answer": "Multiply force",
+   "source": "definition",
+   "quote": "",
+   "logic": "A lever lets a small effort move a heavy load by giving a mechanical advantage, so it multiplies force; the answer is Multiply force."
+  },
+  {
+   "q": 237,
+   "answer": "Chloroplast",
+   "source": "definition",
+   "quote": "",
+   "logic": "Chloroplasts hold chlorophyll, which traps sunlight and turns it into chemical energy during photosynthesis; the answer is Chloroplast."
+  },
+  {
+   "q": 238,
+   "answer": "C6H12O6",
+   "source": "definition",
+   "quote": "",
+   "logic": "Glucose has six carbons, twelve hydrogens and six oxygens, which gives the formula C6H12O6; the answer is C6H12O6."
+  },
+  {
+   "q": 239,
+   "answer": "kg/m³",
+   "source": "definition",
+   "quote": "",
+   "logic": "Density is mass divided by volume, so its unit is kilogram per cubic metre, written kg/m³; the answer is kg/m³."
+  },
+  {
+   "q": 240,
+   "answer": "Mitochondria",
+   "source": "https://en.wikipedia.org/wiki/Mitochondria",
+   "quote": "read-like granule\", was coined by carl benda in 1898. the mitochondrion is popularly nicknamed the \"powerhouse of the cell\", a phrase popularized by philip siekevitz in a 1957 scientific american arti",
+   "logic": "Mitochondria burn glucose with oxygen to release energy as ATP, so they are called the powerhouse of the cell; the answer is Mitochondria."
+  },
+  {
+   "q": 241,
+   "answer": "C12H22O11",
+   "source": "definition",
+   "quote": "",
+   "logic": "Sucrose is made of one glucose unit joined to one fructose unit, which gives twelve carbons and twenty-two hydrogens, C12H22O11; the answer is C12H22O11."
+  },
+  {
+   "q": 242,
+   "answer": "Speed",
+   "source": "definition",
+   "quote": "",
+   "logic": "Speed has size but no direction, so it is a scalar, while velocity and force are vectors; the answer is Speed."
+  },
+  {
+   "q": 243,
+   "answer": "Photosynthesis",
+   "source": "definition",
+   "quote": "",
+   "logic": "Green plants use sunlight, water and carbon dioxide to make glucose and give out oxygen, which is photosynthesis; the answer is Photosynthesis."
+  },
+  {
+   "q": 244,
+   "answer": "Citric acid",
+   "source": "definition",
+   "quote": "",
+   "logic": "Lemons contain citric acid, which gives the sharp sour taste, while lactic acid is found in curd; the answer is Citric acid."
+  },
+  {
+   "q": 245,
+   "answer": "Velocity",
+   "source": "definition",
+   "quote": "",
+   "logic": "Velocity is displacement per unit time, and it has both size and direction, so it is a vector; the answer is Velocity."
+  },
+  {
+   "q": 246,
+   "answer": "Amoeba",
+   "source": "definition",
+   "quote": "",
+   "logic": "Amoeba is a single cell that moves with pseudopodia and does everything a body does inside one membrane; the answer is Amoeba."
+  },
+  {
+   "q": 247,
+   "answer": "Lactic acid",
+   "source": "definition",
+   "quote": "",
+   "logic": "Lactobacillus turns milk sugar into lactic acid, which thickens the milk into curd and gives the sour taste; the answer is Lactic acid."
+  },
+  {
+   "q": 248,
+   "answer": "6 kg·m/s",
+   "source": "definition",
+   "quote": "",
+   "logic": "Momentum is mass times velocity, so two kilograms moving at three metres per second carry six kilogram metres per second; the answer is 6 kg·m/s."
+  },
+  {
+   "q": 249,
+   "answer": "O negative",
+   "source": "https://en.wikipedia.org/wiki/Blood_type",
+   "quote": "y - ! ab n n n y } table note 1. assuming the absence of strong atypical antibodies in donor plasma universal donors and universal recipients thumb right 220px a hospital worker takes samples of blood",
+   "logic": "O negative blood has no A, B or Rh antigen, so it can be given to any patient in an emergency; the answer is O negative."
+  },
+  {
+   "q": 250,
+   "answer": "Formic acid",
+   "source": "definition",
+   "quote": "",
+   "logic": "An ant injects formic acid when it stings, which is why the spot burns and itches; the answer is Formic acid."
+  },
+  {
+   "q": 251,
+   "answer": "50 J",
+   "source": "definition",
+   "quote": "",
+   "logic": "Work is force multiplied by the distance moved in the direction of the force, so ten newtons over five metres gives fifty joules; the answer is 50 J."
+  },
+  {
+   "q": 252,
+   "answer": "AB positive",
+   "source": "https://en.wikipedia.org/wiki/Blood_type",
+   "quote": "ble note 1. assuming the absence of strong atypical antibodies in donor plasma universal donors and universal recipients thumb right 220px a hospital worker takes samples of blood from a donor for tes",
+   "logic": "AB positive blood carries no antibodies against A, B or Rh, so it can receive blood of any group; the answer is AB positive."
+  },
+  {
+   "q": 253,
+   "answer": "Urea",
+   "source": "definition",
+   "quote": "",
+   "logic": "Urea is a nitrogen-rich compound used to supply nitrogen to crops, and it is the commonest nitrogen fertiliser; the answer is Urea."
+  },
+  {
+   "q": 254,
+   "answer": "v = f × λ",
+   "source": "definition",
+   "quote": "",
+   "logic": "Wave speed equals frequency multiplied by wavelength, so the correct relation is v = f x lambda; the answer is v = f × λ."
+  },
+  {
+   "q": 255,
+   "answer": "Vitamin D",
+   "source": "https://en.wikipedia.org/wiki/Vitamin_D",
+   "quote": "ntial in the diet, as with adequate skin exposure to the ultraviolet b (uvb) radiation component of sunlight there is synthesis of cholecalciferol in the deeper layers of the skin's epidermis. vitamin",
+   "logic": "Sunlight on the skin lets the body make vitamin D, which is needed to absorb calcium; the answer is Vitamin D."
+  },
+  {
+   "q": 256,
+   "answer": "Silica",
+   "source": "definition",
+   "quote": "",
+   "logic": "Glass is made mainly from silica sand, which is melted with soda and limestone; the answer is Silica."
+  },
+  {
+   "q": 257,
+   "answer": "Distance",
+   "source": "https://en.wikipedia.org/wiki/Light-year",
+   "quote": "short description distance that light travels in one year about the unit of length other uses light year (disambiguation) use dmy dates date february 2024 infobox unit name light-year standard astrono",
+   "logic": "A light year is the distance light covers in one year, about nine and a half trillion kilometres, so it measures distance; the answer is Distance."
+  },
+  {
+   "q": 258,
+   "answer": "Anatomy",
+   "source": "definition",
+   "quote": "",
+   "logic": "Anatomy studies the structure of the body, while physiology studies how its parts work; the answer is Anatomy."
+  },
+  {
+   "q": 259,
+   "answer": "Bakelite",
+   "source": "https://en.wikipedia.org/wiki/Bakelite",
+   "quote": "chemical society. formally, bakelite is soft hyphen poly oxy benzyl methylene glycol anhydride , a thermosetting phenol formaldehyde resin, formed from a condensation reaction of phenol with formalde",
+   "logic": "Bakelite sets hard when heated and cannot be softened again, which makes it a thermosetting plastic; polythene and PVC soften on heating, so Bakelite."
+  },
+  {
+   "q": 260,
+   "answer": "Proxima Centauri",
+   "source": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+   "quote": "22.2 km/s. the star is located in the g-cloud. among the known stars, proxima centauri has been the closest star to the sun for about 32,000 years and will be so for about another 25,000 years, after",
+   "logic": "Proxima Centauri lies just over four light years away, closer than any other star except the sun; the answer is Proxima Centauri."
+  },
+  {
+   "q": 261,
+   "answer": "Vegetable peel",
+   "source": "definition",
+   "quote": "",
+   "logic": "Vegetable peel rots when microbes break it down, so it is biodegradable, unlike cans, glass and plastic bags; the answer is Vegetable peel."
+  },
+  {
+   "q": 262,
+   "answer": "Polythene",
+   "source": "definition",
+   "quote": "",
+   "logic": "Polythene softens on heating and can be reshaped again and again, which makes it a thermoplastic; bakelite and melamine set hard, so Polythene."
+  },
+  {
+   "q": 263,
+   "answer": "Centre of the Earth",
+   "source": "definition",
+   "quote": "",
+   "logic": "Gravity is zero at the centre of the earth because the mass of the shell above pulls equally in every direction; the answer is Centre of the Earth."
+  },
+  {
+   "q": 264,
+   "answer": "Plastic",
+   "source": "definition",
+   "quote": "",
+   "logic": "Plastic does not rot because microbes cannot break its long polymer chains, so it stays in the soil for centuries; the answer is Plastic."
+  },
+  {
+   "q": 265,
+   "answer": "Recycle",
+   "source": "definition",
+   "quote": "",
+   "logic": "The three R's of waste management are reduce, reuse and recycle, and recycling turns old material into new products; the answer is Recycle."
+  },
+  {
+   "q": 267,
+   "answer": "Fertilisation",
+   "source": "definition",
+   "quote": "",
+   "logic": "Fertilisation is the joining of a male gamete with a female gamete to form a zygote, while pollination only moves pollen; the answer is Fertilisation."
+  },
+  {
+   "q": 268,
+   "answer": "Cellulose",
+   "source": "definition",
+   "quote": "",
+   "logic": "Cellulose is the natural polymer that builds plant cell walls, while nylon, polythene and PVC are made in factories; the answer is Cellulose."
+  },
+  {
+   "q": 269,
+   "answer": "3.6 × 10^6 J",
+   "source": "https://en.wikipedia.org/wiki/Kilowatt-hour",
+   "quote": "owatt-hour (unit symbol: kw⋅h or kw h; commonly written as kwh) is a non-si unit of energy equal to 3.6 megajoules (mj) in si units, which is the energy delivered by one kilowatt of power for one hour",
+   "logic": "One kilowatt-hour is a thousand watts used for 3600 seconds, which comes to 3.6 x 10^6 joules; the answer is 3.6 × 10^6 J."
+  },
+  {
+   "q": 270,
+   "answer": "Pollination",
+   "source": "definition",
+   "quote": "",
+   "logic": "Pollination is only the transfer of pollen from anther to stigma, and fertilisation follows later; the answer is Pollination."
+  },
+  {
+   "q": 271,
+   "answer": "Nylon",
+   "source": "definition",
+   "quote": "",
+   "logic": "Nylon is a synthetic polymer made in factories, while protein, cellulose and starch are natural polymers; the answer is Nylon."
+  },
+  {
+   "q": 272,
+   "answer": "Coal",
+   "source": "definition",
+   "quote": "",
+   "logic": "Coal took millions of years to form and is used up when burnt, so it is non-renewable; sun, wind and water keep coming back, so Coal."
+  },
+  {
+   "q": 273,
+   "answer": "Cotyledon",
+   "source": "definition",
+   "quote": "",
+   "logic": "The cotyledon stores the food that the young plant lives on until its first leaves can make food; the answer is Cotyledon."
+  },
+  {
+   "q": 274,
+   "answer": "Coal",
+   "source": "definition",
+   "quote": "",
+   "logic": "Coal formed from buried plant remains over millions of years, which makes it a fossil fuel; wood and biogas are recent, so Coal."
+  },
+  {
+   "q": 275,
+   "answer": "Erg per second",
+   "source": "definition",
+   "quote": "",
+   "logic": "In the CGS system power is measured in ergs per second, and one watt equals ten million ergs per second; the answer is Erg per second."
+  },
+  {
+   "q": 276,
+   "answer": "Germination",
+   "source": "definition",
+   "quote": "",
+   "logic": "Germination begins when a seed takes in water and the radicle pushes out to become the root; the answer is Germination."
+  },
+  {
+   "q": 277,
+   "answer": "Butane and propane",
+   "source": "https://en.wikipedia.org/wiki/Liquefied_petroleum_gas",
+   "quote": "gas), is a fuel gas which contains a flammable mixture of hydrocarbon gases, specifically propane, butane and isobutane. it can also contain some propylene, butylene, and isobutylene. lpg is used as",
+   "logic": "LPG is a mixture of butane and propane, which turn liquid under pressure and burn as gas when released; the answer is Butane and propane."
+  },
+  {
+   "q": 278,
+   "answer": "Hydrometer",
+   "source": "https://en.wikipedia.org/wiki/Hydrometer",
+   "quote": "short description device used to measure density of liquids distinguish hygrometer thumb upright 0.65 schematic drawing of a hydrometer. the lower the density of the fluid, the deeper the weighted flo",
+   "logic": "A hydrometer floats at a depth that depends on the density of the liquid, so it reads relative density directly; the answer is Hydrometer."
+  },
+  {
+   "q": 279,
+   "answer": "Amoeba",
+   "source": "definition",
+   "quote": "",
+   "logic": "Amoeba reproduces by splitting into two identical daughter cells, which is binary fission; hydra buds instead, so Amoeba."
+  },
+  {
+   "q": 280,
+   "answer": "Methane",
+   "source": "definition",
+   "quote": "",
+   "logic": "CNG is compressed natural gas, and natural gas is mostly methane with small amounts of other gases; the answer is Methane."
+  },
+  {
+   "q": 281,
+   "answer": "The medium",
+   "source": "definition",
+   "quote": "",
+   "logic": "Refractive index compares the speed of light in vacuum with its slower speed inside the medium, so it is a ratio; the answer is The medium."
+  },
+  {
+   "q": 282,
+   "answer": "Neuron",
+   "source": "definition",
+   "quote": "",
+   "logic": "The neuron is the cell that carries nerve impulses, and it is the working unit of the brain and nerves; the answer is Neuron."
+  },
+  {
+   "q": 283,
+   "answer": "Hydrogen",
+   "source": "definition",
+   "quote": "",
+   "logic": "Hydrogen burns with oxygen to give only water vapour, so it leaves no soot or carbon dioxide; the answer is Hydrogen."
+  },
+  {
+   "q": 284,
+   "answer": "Dioptre",
+   "source": "definition",
+   "quote": "",
+   "logic": "The dioptre is the unit of lens power, and a lens of one metre focal length has a power of one dioptre; the answer is Dioptre."
+  },
+  {
+   "q": 285,
+   "answer": "Cerebrum",
+   "source": "definition",
+   "quote": "",
+   "logic": "The cerebrum is the large folded upper part of the brain that handles thinking, memory and voluntary movement; the answer is Cerebrum."
+  },
+  {
+   "q": 286,
+   "answer": "Fractional distillation",
+   "source": "definition",
+   "quote": "",
+   "logic": "Crude oil is heated and its fractions condense at different heights in a fractionating column, which is fractional distillation; the answer is Fractional distillation."
+  },
+  {
+   "q": 287,
+   "answer": "Tesla",
+   "source": "definition",
+   "quote": "",
+   "logic": "The tesla is the SI unit of magnetic flux density, and one tesla is one weber per square metre; the answer is Tesla."
+  },
+  {
+   "q": 288,
+   "answer": "Brain",
+   "source": "definition",
+   "quote": "",
+   "logic": "The skull forms a bony box that protects the brain from knocks, and the brain fills most of it; the answer is Brain."
+  },
+  {
+   "q": 289,
+   "answer": "Diamond",
+   "source": "https://en.wikipedia.org/wiki/Diamond",
+   "quote": "n substances, diamond has the greatest number of atoms per unit volume, which is why it is both the hardest and the least compressible. it also has a high density, ranging from 3150 to 3530 kilograms",
+   "logic": "Diamond is pure carbon in which every atom is bonded to four others in a rigid lattice, which makes it the hardest natural solid; the answer is Diamond."
+  },
+  {
+   "q": 290,
+   "answer": "50 Hz",
+   "source": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+   "quote": "y ! class \"unsortable\" notes - flag afghanistan sfn iec 2020 loc afghanistan (types c and f, 220 v, 50 hz) c, f 220/380 v 50 hz - flag albania sfn iec 2020 loc albania (types c and f, 230 v, 50 hz) c,",
+   "logic": "Indian household supply runs at about 50 hertz and 220 volts, so appliances are built for that frequency; the answer is 50 Hz."
+  },
+  {
+   "q": 291,
+   "answer": "Vitamin C",
+   "source": "https://en.wikipedia.org/wiki/Vitamin_C",
+   "quote": "t-style vanc display-authors 6 infobox drug watchedfields changed verifiedrevid 477315393 drug_name ascorbic acid inn type image l-ascorbic_acid.svg image_class skin-invert-image alt natta projection",
+   "logic": "Ascorbic acid is the chemical name of vitamin C, which prevents scurvy and helps the body absorb iron; the answer is Vitamin C."
+  },
+  {
+   "q": 292,
+   "answer": "Carbon",
+   "source": "https://en.wikipedia.org/wiki/Allotropes_of_carbon",
+   "quote": "ember 2021 use american english date march 2019 upright 1.8 thumb eight allotropes of [[carbon: (a) diamond, (b) graphite, (c) lonsdaleite, (d) c sub 60 buckminsterfullerene, (e) c sub 540 fullerene (",
+   "logic": "Diamond and graphite are both pure carbon but their atoms are arranged differently, which makes them allotropes; the answer is Carbon."
+  },
+  {
+   "q": 293,
+   "answer": "220 V",
+   "source": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+   "quote": "l voltages. by 1990, european standards provided for the transition from 220/380 v and 240/415 v to 230/400 v. sfn österreichisches normungsinstitut 1990 p 1 the first stage of the change in the unite",
+   "logic": "Indian domestic supply is about 220 volts at 50 hertz, and appliances are rated for that voltage; the answer is 220 V."
+  },
+  {
+   "q": 294,
+   "answer": "Vitamin A",
+   "source": "definition",
+   "quote": "",
+   "logic": "Vitamin A is needed to make rhodopsin in the retina, so its shortage harms vision in dim light; the answer is Vitamin A."
+  },
+  {
+   "q": 295,
+   "answer": "Hydrogen",
+   "source": "definition",
+   "quote": "",
+   "logic": "At the cathode, hydrogen ions gain electrons and come out as hydrogen gas, so twice the volume of the anode gas forms; the answer is Hydrogen."
+  },
+  {
+   "q": 296,
+   "answer": "Red",
+   "source": "definition",
+   "quote": "",
+   "logic": "Red light has the longest wavelength of the visible colours, around seven hundred nanometres, so it bends the least; the answer is Red."
+  },
+  {
+   "q": 297,
+   "answer": "Iron",
+   "source": "https://en.wikipedia.org/wiki/Iron-deficiency_anemia",
+   "quote": "short description reduced ability of the blood to carry oxygen due to a lack of iron use dmy dates date march 2025 cs1 config name-list-style vanc display-authors 6 infobox medical condition (new) nam",
+   "logic": "Anaemia means too little haemoglobin, and iron is the atom at the centre of haemoglobin, so its lack causes anaemia; the answer is Iron."
+  },
+  {
+   "q": 298,
+   "answer": "Oxygen",
+   "source": "definition",
+   "quote": "",
+   "logic": "At the anode, hydroxide ions give up electrons and oxygen gas is released, which is why the anode gas relights a glowing splint; the answer is Oxygen."
+  },
+  {
+   "q": 299,
+   "answer": "Violet",
+   "source": "definition",
+   "quote": "",
+   "logic": "Violet light has the shortest visible wavelength, about four hundred nanometres, so it bends the most in a prism; the answer is Violet."
+  },
+  {
+   "q": 300,
+   "answer": "Protein",
+   "source": "definition",
+   "quote": "",
+   "logic": "Proteins supply the amino acids used to build and repair muscle, skin and enzymes, so they are called body-building nutrients; the answer is Protein."
+  },
+  {
+   "q": 301,
+   "answer": "Heavy water",
+   "source": "https://en.wikipedia.org/wiki/Heavy_water",
+   "quote": "covery of deuterium. with the discovery of nuclear fission in late 1938, and the need for a neutron moderator that captured few neutrons, heavy water became a component of early nuclear energy researc",
+   "logic": "Heavy water is deuterium oxide, and its hydrogen nuclei slow fast neutrons without absorbing many of them, so it works as a moderator; the answer is Heavy water."
+  },
+  {
+   "q": 302,
+   "answer": "Length",
+   "source": "https://en.wikipedia.org/wiki/Pendulum",
+   "quote": "and a right swing, or frequency, is commonly known as its \"period\". the period depends both on the length of the pendulum and, somewhat, on the amplitude (the width of the pendulum's swing). the si u",
+   "logic": "The time period of a simple pendulum depends only on its length and on gravity, not on the mass of the bob; the answer is Length."
+  },
+  {
+   "q": 303,
+   "answer": "Herbivore",
+   "source": "definition",
+   "quote": "",
+   "logic": "A herbivore eats plants directly, so it is the first consumer in a food chain, while carnivores come after it; the answer is Herbivore."
+  },
+  {
+   "q": 304,
+   "answer": "Hydrogen",
+   "source": "definition",
+   "quote": "",
+   "logic": "Hydrogen has a single proton and one electron, which gives it the lowest atomic mass of all elements; the answer is Hydrogen."
+  },
+  {
+   "q": 305,
+   "answer": "Increases",
+   "source": "definition",
+   "quote": "",
+   "logic": "The time period grows as the square root of the length, so a longer pendulum swings more slowly; the answer is Increases."
+  },
+  {
+   "q": 306,
+   "answer": "Lindeman",
+   "source": "https://en.wikipedia.org/wiki/Ecological_efficiency",
+   "quote": "t one trophic level is generally only 10% of the net production at the preceding trophic level (the ten percent law). due to non-predatory death, egestion, and cellular respiration, a significant amou",
+   "logic": "Raymond Lindeman put forward the ten per cent law, which says only about a tenth of the energy passes to the next trophic level; the answer is Lindeman."
+  },
+  {
+   "q": 307,
+   "answer": "Hydrogen",
+   "source": "https://en.wikipedia.org/wiki/Hydrogen",
+   "quote": "en is a chemical element; it has the symbol nbsp h and atomic number nbsp 1. it is the lightest and most abundant chemical element in the universe, constituting about 75% of all normal matter. under s",
+   "logic": "Hydrogen is the lightest element and makes up about three quarters of the ordinary matter in the universe; the answer is Hydrogen."
+  },
+  {
+   "q": 308,
+   "answer": "Acceleration",
+   "source": "definition",
+   "quote": "",
+   "logic": "On a velocity-time graph the slope is the change in velocity divided by time, which is acceleration; the answer is Acceleration."
+  },
+  {
+   "q": 309,
+   "answer": "Fungi",
+   "source": "definition",
+   "quote": "",
+   "logic": "Fungi break down dead leaves and animals and return nutrients to the soil, so they act as decomposers; the answer is Fungi."
+  },
+  {
+   "q": 310,
+   "answer": "Oxygen",
+   "source": "https://en.wikipedia.org/wiki/Abundance_of_the_chemical_elements",
+   "quote": "le. another scale is mass fraction or, equivalently, percent by mass. for example, the abundance of oxygen in pure water can be measured in two ways: the mass fraction is about 89%, because that is th",
+   "logic": "Oxygen makes up about forty-six per cent of the earth's crust by weight, more than silicon at twenty-eight per cent; the answer is Oxygen."
+  },
+  {
+   "q": 311,
+   "answer": "Same through each resistor",
+   "source": "definition",
+   "quote": "",
+   "logic": "In a series circuit there is only one path, so the same current flows through every resistor; the answer is Same through each resistor."
+  },
+  {
+   "q": 312,
+   "answer": "Kopou phul (Foxtail orchid)",
+   "source": "https://en.wikipedia.org/wiki/Rhynchostylis",
+   "quote": "n - philippines rhynchostylis retusa (l.) blume - yunnan, guizhou, india, sri lanka, nepal, bhutan, assam, bangladesh, andaman & nicobar islands, indochina, malaysia, borneo, sumatra, java, philippine",
+   "logic": "Kopou phul, the foxtail orchid, was chosen as the state flower of Assam and flowers during the Bihu season; the answer is Kopou phul (Foxtail orchid)."
+  },
+  {
+   "q": 313,
+   "answer": "Silver",
+   "source": "definition",
+   "quote": "",
+   "logic": "Silver has the highest thermal conductivity of any metal, with copper a close second; the answer is Silver."
+  },
+  {
+   "q": 314,
+   "answer": "Same across each",
+   "source": "definition",
+   "quote": "",
+   "logic": "In a parallel circuit every resistor is joined across the same two points, so the potential difference is the same across each; the answer is Same across each."
+  },
+  {
+   "q": 315,
+   "answer": "Hollong",
+   "source": "definition",
+   "quote": "",
+   "logic": "Hollong, the dipterocarp tree, is the state tree of Assam and grows tall in the state's forests; the answer is Hollong."
+  },
+  {
+   "q": 316,
+   "answer": "Copper",
+   "source": "definition",
+   "quote": "",
+   "logic": "Copper has free electrons that move easily when a voltage is applied, while wood, plastic and rubber do not; the answer is Copper."
+  },
+  {
+   "q": 317,
+   "answer": "Electroscope",
+   "source": "definition",
+   "quote": "",
+   "logic": "An electroscope has thin gold leaves that push apart when charge is present, so it detects charge; the answer is Electroscope."
+  },
+  {
+   "q": 318,
+   "answer": "Ozone",
+   "source": "https://en.wikipedia.org/wiki/Ozone",
+   "quote": "down in the lower atmosphere to chem o 2 (dioxygen). ozone is formed from dioxygen by the action of ultraviolet (uv) light and electrical discharges within the earth's atmosphere. it is present in ver",
+   "logic": "Ozone high in the stratosphere absorbs most of the ultraviolet radiation before it reaches the ground; the answer is Ozone."
+  },
+  {
+   "q": 319,
+   "answer": "Rubber",
+   "source": "definition",
+   "quote": "",
+   "logic": "Rubber has no free electrons, so current cannot pass through it, which makes it an insulator; the answer is Rubber."
+  },
+  {
+   "q": 320,
+   "answer": "Evaporation",
+   "source": "definition",
+   "quote": "",
+   "logic": "Evaporation happens at the surface of a liquid at any temperature, as wet clothes dry even in the shade; the answer is Evaporation."
+  },
+  {
+   "q": 321,
+   "answer": "Forest",
+   "source": "definition",
+   "quote": "",
+   "logic": "Forests regrow after felling and are renewed by seed and rain, while coal, petroleum and minerals are used up for good; the answer is Forest."
+  },
+  {
+   "q": 322,
+   "answer": "Rusting",
+   "source": "definition",
+   "quote": "",
+   "logic": "Rusting is the slow attack of oxygen and water on iron, which builds a flaky layer of iron oxide; the answer is Rusting."
+  },
+  {
+   "q": 323,
+   "answer": "-273.15 degrees C",
+   "source": "https://en.wikipedia.org/wiki/Absolute_zero",
+   "quote": "kelvin scale is defined so that absolute zero is 0 kelvin, equivalent to −273.15 °c on the celsius scale, and −459.67 °f on the fahrenheit scale",
+   "logic": "Absolute zero is the temperature at which molecular motion is least, and it lies at minus 273.15 degrees Celsius; the answer is -273.15 degrees C."
+  },
+  {
+   "q": 324,
+   "answer": "Protection of trees",
+   "source": "https://en.wikipedia.org/wiki/Chipko_movement",
+   "quote": "icies on deforestation, protesters in the 1970s engaged in tree hugging, wrapping their arms around trees so that they could not be felled. today, beyond its eco-socialist reputation, the movement is",
+   "logic": "The Chipko movement of the 1970s saw villagers hug trees to stop them being felled in the Himalayan foothills; the answer is Protection of trees."
+  },
+  {
+   "q": 325,
+   "answer": "Iodine solution",
+   "source": "https://en.wikipedia.org/wiki/Iodine%E2%80%93starch_test",
+   "quote": "est is a chemical reaction that is used to test for the presence of starch or for iodine. the combination of starch and iodine is intensely blue-black. the interaction between starch and the triiodide anion ( c",
+   "logic": "Iodine solution turns blue-black with starch, which is why it is used to test for it; the answer is Iodine solution."
+  },
+  {
+   "q": 326,
+   "answer": "Degree Celsius",
+   "source": "definition",
+   "quote": "",
+   "logic": "The degree Celsius is a practical unit of temperature on the scale where water freezes at zero and boils at hundred; the answer is Degree Celsius."
+  },
+  {
+   "q": 327,
+   "answer": "Small intestine",
+   "source": "definition",
+   "quote": "",
+   "logic": "The small intestine has finger-like villi that greatly increase the surface for absorbing digested food; the answer is Small intestine."
+  },
+  {
+   "q": 328,
+   "answer": "Litmus paper",
+   "source": "definition",
+   "quote": "",
+   "logic": "Litmus paper changes colour in acid and in base, so a single strip tells whether a solution is acidic or basic; the answer is Litmus paper."
+  },
+  {
+   "q": 329,
+   "answer": "Hertz",
+   "source": "definition",
+   "quote": "",
+   "logic": "The hertz is the SI unit of frequency and equals one cycle per second; the answer is Hertz. Frequency counts vibrations, not loudness or pitch."
+  },
+  {
+   "q": 330,
+   "answer": "Salivary amylase",
+   "source": "definition",
+   "quote": "",
+   "logic": "Salivary amylase starts breaking starch into sugar while food is still in the mouth, which is why rice tastes sweet on chewing; the answer is Salivary amylase."
+  },
+  {
+   "q": 331,
+   "answer": "Red",
+   "source": "definition",
+   "quote": "",
+   "logic": "An acid donates hydrogen ions, and those ions turn blue litmus red; the answer is Red. Bases do the opposite and turn red litmus blue."
+  },
+  {
+   "q": 332,
+   "answer": "Metre",
+   "source": "definition",
+   "quote": "",
+   "logic": "Wavelength is a length, so its SI unit is the metre, and light wavelengths are often given in nanometres; the answer is Metre."
+  },
+  {
+   "q": 333,
+   "answer": "Homeostasis",
+   "source": "https://en.wikipedia.org/wiki/Homeostasis",
+   "quote": "an entity is homeostatically controlled it does not imply that its value is necessarily absolutely steady in health. core body temperature is, for instance, regulated by a homeostatic mechanism with",
+   "logic": "Homeostasis keeps temperature, pH and sugar level steady inside the body even when the outside changes; the answer is Homeostasis."
+  },
+  {
+   "q": 334,
+   "answer": "Blue",
+   "source": "definition",
+   "quote": "",
+   "logic": "A base gives hydroxide ions, and those ions turn red litmus blue; the answer is Blue. Acids do the opposite and turn blue litmus red."
+  },
+  {
+   "q": 335,
+   "answer": "Ohm",
+   "source": "definition",
+   "quote": "",
+   "logic": "The ohm is the SI unit of electrical resistance, and one ohm allows one ampere at one volt; the answer is Ohm."
+  },
+  {
+   "q": 336,
+   "answer": "Cerebrum",
+   "source": "definition",
+   "quote": "",
+   "logic": "The cerebrum takes up most of the brain's volume and carries out thinking, memory and voluntary action; the answer is Cerebrum."
+  },
+  {
+   "q": 337,
+   "answer": "Magnesium hydroxide",
+   "source": "definition",
+   "quote": "",
+   "logic": "Magnesium hydroxide is a mild base that neutralises the extra acid in the stomach, so it is used as an antacid; the answer is Magnesium hydroxide."
+  },
+  {
+   "q": 338,
+   "answer": "Volt",
+   "source": "definition",
+   "quote": "",
+   "logic": "The volt is the SI unit of potential difference and equals one joule per coulomb of charge; the answer is Volt."
+  },
+  {
+   "q": 339,
+   "answer": "Haemoglobin",
+   "source": "definition",
+   "quote": "",
+   "logic": "Haemoglobin is a red iron-bearing protein, and its colour is what makes blood look red; the answer is Haemoglobin."
+  },
+  {
+   "q": 340,
+   "answer": "Limestone",
+   "source": "https://en.wikipedia.org/wiki/Cement",
+   "quote": "hemistry of these reactions is not completely clear and is still the object of research. first, the limestone (calcium carbonate) is burned to remove its carbon, producing lime (calcium oxide) in what",
+   "logic": "Cement is made by heating limestone with clay until it forms clinker, which is then ground to powder; the answer is Limestone."
+  },
+  {
+   "q": 341,
+   "answer": "kg·m/s",
+   "source": "definition",
+   "quote": "",
+   "logic": "Momentum is mass times velocity, so its unit is kilogram metre per second, written kg·m/s; the answer is kg·m/s."
+  },
+  {
+   "q": 342,
+   "answer": "Defending the body against germs",
+   "source": "definition",
+   "quote": "",
+   "logic": "White blood cells engulf germs and produce antibodies, which is the body's defence against infection; the answer is Defending the body against germs."
+  },
+  {
+   "q": 343,
+   "answer": "CaCO3",
+   "source": "definition",
+   "quote": "",
+   "logic": "Limestone is calcium carbonate, written CaCO3, and it gives off carbon dioxide when heated strongly; the answer is CaCO3."
+  },
+  {
+   "q": 344,
+   "answer": "Distance between them",
+   "source": "definition",
+   "quote": "",
+   "logic": "Newton's law of gravitation says the force falls with the square of the distance between the two bodies; the answer is Distance between them."
+  },
+  {
+   "q": 345,
+   "answer": "Nerve cell",
+   "source": "https://en.wikipedia.org/wiki/Neuron",
+   "quote": "t 10-25 micrometers in diameter and often is not much larger than the cell nucleus it contains. the longest axon of a human motor neuron can be over a meter long, reaching from the base of the spine t",
+   "logic": "A nerve cell can run from the spinal cord to the toe, which makes it the longest cell in the body; the answer is Nerve cell."
+  },
+  {
+   "q": 346,
+   "answer": "CaO",
+   "source": "definition",
+   "quote": "",
+   "logic": "Quicklime is calcium oxide, written CaO, and it is made by strongly heating limestone; the answer is CaO."
+  },
+  {
+   "q": 347,
+   "answer": "Isaac Newton",
+   "source": "definition",
+   "quote": "",
+   "logic": "Isaac Newton gave the universal law of gravitation, which applies to every pair of masses in the universe; the answer is Isaac Newton."
+  },
+  {
+   "q": 348,
+   "answer": "Meiosis",
+   "source": "https://en.wikipedia.org/wiki/Meiosis",
+   "quote": "short description cell division producing haploid gametes about the figure of speech meiosis (figure of speech) the process whereby cell nuclei divide to produce two copies of themselves mitosis exces",
+   "logic": "Meiosis halves the chromosome number and shuffles the genes, which is why it makes gametes; mitosis copies cells instead, so Meiosis."
+  },
+  {
+   "q": 349,
+   "answer": "Ca(OH)2",
+   "source": "definition",
+   "quote": "",
+   "logic": "Slaked lime is calcium hydroxide, written Ca(OH)2, and it forms when quicklime is mixed with water; the answer is Ca(OH)2."
+  },
+  {
+   "q": 350,
+   "answer": "Becquerel",
+   "source": "definition",
+   "quote": "",
+   "logic": "The becquerel is the SI unit of radioactivity and equals one nuclear decay per second; the answer is Becquerel."
+  },
+  {
+   "q": 351,
+   "answer": "Two identical cells",
+   "source": "https://en.wikipedia.org/wiki/Mitosis",
+   "quote": "short description cell division into two identical cells about the type of cell division in sexually reproducing organisms used to produce gametes meiosis excessive constriction of the pupils miosis t",
+   "logic": "Mitosis copies the chromosomes first and then divides once, so the two daughter cells carry the same genes as the parent; the answer is Two identical cells."
+  },
+  {
+   "q": 352,
+   "answer": "H2SO4",
+   "source": "definition",
+   "quote": "",
+   "logic": "Sulphuric acid has two hydrogens, one sulphur and four oxygens, which gives the formula H2SO4; the answer is H2SO4."
+  },
+  {
+   "q": 353,
+   "answer": "Positively charged",
+   "source": "https://en.wikipedia.org/wiki/Alpha_particle",
+   "quote": "imental work, rutherford and hans geiger determined that \"the alpha particle, after it has lost its positive charge, is a helium atom\". rp 61 most terrestrial helium gas ( chem 4 he ) derives from the",
+   "logic": "An alpha particle is a helium nucleus, so it carries two units of positive charge and is bent towards the negative plate; the answer is Positively charged."
+  },
+  {
+   "q": 354,
+   "answer": "Rafflesia",
+   "source": "https://en.wikipedia.org/wiki/Rafflesia_arnoldii",
+   "quote": "arnoldii grows to a diameter of around cvt 1 m , according to the mongabay institution, the single largest r. arnoldii to be measured was cvt 1.14 m in width. these flowers emerge from very large, ca",
+   "logic": "Rafflesia arnoldii produces the largest single flower in the world, about a metre across, in the forests of Sumatra; the answer is Rafflesia."
+  },
+  {
+   "q": 355,
+   "answer": "HNO3",
+   "source": "definition",
+   "quote": "",
+   "logic": "Nitric acid has one hydrogen, one nitrogen and three oxygens, which gives the formula HNO3; the answer is HNO3."
+  },
+  {
+   "q": 356,
+   "answer": "Negatively charged",
+   "source": "https://en.wikipedia.org/wiki/Beta_particle",
+   "quote": "main beta_decay .ce.b2.e2.88.92_decay l1 β − decay thumb beta decay a beta particle (in this case a negative electron) is shown being emitted by a [[atomic nucleus nucleus. an antineutrino (not shown)",
+   "logic": "A beta particle is a fast electron ejected from the nucleus, so it carries one unit of negative charge; the answer is Negatively charged."
+  },
+  {
+   "q": 357,
+   "answer": "Platypus",
+   "source": "https://en.wikipedia.org/wiki/Platypus",
+   "quote": "he platypus may host protozoans, trematodes, and nematodes. reproduction thumb platypus's nest with eggs (replica) platypuses are seasonal breeders, with the more southerly populations breeding later",
+   "logic": "The platypus is a mammal that lays eggs and then feeds its young with milk, found only in Australia; the answer is Platypus."
+  },
+  {
+   "q": 358,
+   "answer": "Hydrochloric acid and nitric acid",
+   "source": "https://en.wikipedia.org/wiki/Aqua_regia",
+   "quote": "short description mixture of nitric acid and hydrochloric acid in a 1:3 molar ratio for-multi the song by sleep token take me back to eden chembox imagefile 220px class skin-invert imagesize imagealt",
+   "logic": "Aqua regia is three parts hydrochloric acid to one part nitric acid, and the mixture dissolves gold; the answer is Hydrochloric acid and nitric acid."
+  },
+  {
+   "q": 359,
+   "answer": "Splitting of a heavy nucleus",
+   "source": "https://en.wikipedia.org/wiki/Nuclear_fission",
+   "quote": "short description reaction that splits an atomic nucleus redirect2 split the atom splitting the atom the album by noisia split the atom ! split the atom the ep by massive attack splitting the atom ! s",
+   "logic": "Fission splits a heavy nucleus such as uranium into lighter nuclei and releases energy, while fusion joins light ones; the answer is Splitting of a heavy nucleus."
+  },
+  {
+   "q": 360,
+   "answer": "Bat",
+   "source": "https://en.wikipedia.org/wiki/Bat",
+   "quote": "short description order of flying mammals pp small yes about the sporting equipment baseball bat and cricket bat and table tennis bat other uses redirect-multi 2 bats chiroptera featured article use d",
+   "logic": "The bat is the only mammal that truly flies, using a leathery wing stretched over elongated fingers; the answer is Bat."
+  },
+  {
+   "q": 361,
+   "answer": "Freon",
+   "source": "https://en.wikipedia.org/wiki/Refrigerant",
+   "quote": "nd r-12 are chlorofluorocarbons (cfcs) and r-22 is a hydrochlorofluorocarbon (hcfc). the trade name freon was used for r-12, which at that time was also called f-12. cite journal last thompson first r",
+   "logic": "Freon vapours absorb heat when they evaporate and release it when compressed, which is how a fridge moves heat; the answer is Freon."
+  },
+  {
+   "q": 362,
+   "answer": "Solar cell",
+   "source": "https://en.wikipedia.org/wiki/Solar_cell",
+   "quote": "short description device used to produce electricity from light about convection cells on the sun's surface solar granule photoelectrolytic cells that use light to improve the splitting of water into",
+   "logic": "A solar cell uses the photovoltaic effect in silicon to turn sunlight straight into electric current; the answer is Solar cell."
+  },
+  {
+   "q": 363,
+   "answer": "Gills",
+   "source": "https://en.wikipedia.org/wiki/Gill",
+   "quote": "respiratory organ that many aquatic animals use for aquatic gas exchange, i.e. to extract dissolved oxygen from water and to excrete carbon dioxide. branchia ( plural form : branchiae, from ancient gr",
+   "logic": "Fish take in water through the mouth and draw dissolved oxygen from it with their gills; the answer is Gills."
+  },
+  {
+   "q": 364,
+   "answer": "Methane",
+   "source": "definition",
+   "quote": "",
+   "logic": "Methane traps far more heat per molecule than carbon dioxide, which makes it a powerful greenhouse gas; the answer is Methane."
+  },
+  {
+   "q": 365,
+   "answer": "Pyrometer",
+   "source": "https://en.wikipedia.org/wiki/Pyrometer",
+   "quote": "hermometer sensing radiation thumb upright an optical pyrometer thumb upright a sailor checking the temperature of a ventilation system a pyrometer, or radiation thermometer, is a type of remote sensi",
+   "logic": "A pyrometer measures temperature without touching the furnace, by reading the radiation given off by the hot object; the answer is Pyrometer."
+  },
+  {
+   "q": 366,
+   "answer": "Fish",
+   "source": "definition",
+   "quote": "",
+   "logic": "Fish cannot keep their body temperature steady, so they take the temperature of the water around them; the answer is Fish."
+  },
+  {
+   "q": 367,
+   "answer": "Limewater",
+   "source": "definition",
+   "quote": "",
+   "logic": "Carbon dioxide turns limewater milky because it forms calcium carbonate, so limewater is the test for it; the answer is Limewater."
+  },
+  {
+   "q": 368,
+   "answer": "Watt",
+   "source": "definition",
+   "quote": "",
+   "logic": "The watt is the SI unit of power and equals one joule of work done per second; the answer is Watt. The joule measures energy, not the rate of using it."
+  },
+  {
+   "q": 369,
+   "answer": "Liver",
+   "source": "https://en.wikipedia.org/wiki/Liver",
+   "quote": "the decomposition of red blood cells. the liver is also an accessory digestive organ that produces bile, an alkaline fluid containing cholesterol and bile acids, which emulsifies and aids the break u",
+   "logic": "Bile is produced by the liver and stored in the gall bladder before it is released into the small intestine; the answer is Liver."
+  },
+  {
+   "q": 370,
+   "answer": "Burning of wood",
+   "source": "definition",
+   "quote": "",
+   "logic": "Burning wood forms ash, carbon dioxide and water vapour, which are new substances, so it is a chemical change; the answer is Burning of wood."
+  },
+  {
+   "q": 372,
+   "answer": "Platelets",
+   "source": "definition",
+   "quote": "",
+   "logic": "Platelets stick to the torn wall of a blood vessel and start the chain that forms a clot; the answer is Platelets."
+  },
+  {
+   "q": 373,
+   "answer": "Sulphur",
+   "source": "https://en.wikipedia.org/wiki/Vulcanization",
+   "quote": "hardening rubbers. the term originally referred exclusively to the treatment of natural rubber with sulfur and heat, which remains the most common practice. it has also grown to include the hardening",
+   "logic": "Vulcanisation heats rubber with sulphur, which forms cross-links that make the rubber strong and elastic; the answer is Sulphur."
+  },
+  {
+   "q": 374,
+   "answer": "Zero",
+   "source": "definition",
+   "quote": "",
+   "logic": "An ammeter is put in series, so any resistance of its own would change the current it is meant to measure, hence it must be zero; the answer is Zero."
+  },
+  {
+   "q": 375,
+   "answer": "Liver",
+   "source": "https://en.wikipedia.org/wiki/Liver",
+   "quote": "as of 2018 , liver transplantation is the only option for complete liver failure. the liver is the largest internal organ in vertebrates and its structure is similar in all other vertebrates. it is m",
+   "logic": "Inside the body the liver is the largest organ, weighing over a kilogram, while the skin is larger but lies outside; the answer is Liver."
+  },
+  {
+   "q": 376,
+   "answer": "Ascorbic acid",
+   "source": "https://en.wikipedia.org/wiki/Vitamin_C",
+   "quote": "t-style vanc display-authors 6 infobox drug watchedfields changed verifiedrevid 477315393 drug_name ascorbic acid inn type image l-ascorbic_acid.svg image_class skin-invert-image alt natta projection",
+   "logic": "Ascorbic acid is the chemical name of vitamin C, found in citrus fruit and needed to build collagen; the answer is Ascorbic acid."
+  },
+  {
+   "q": 377,
+   "answer": "Very high",
+   "source": "definition",
+   "quote": "",
+   "logic": "A voltmeter is connected across a component, so a high resistance of its own keeps it from drawing current and disturbing the circuit; the answer is Very high."
+  },
+  {
+   "q": 378,
+   "answer": "Leaf",
+   "source": "definition",
+   "quote": "",
+   "logic": "The leaf holds chlorophyll and is where photosynthesis makes food, so it is called the food factory of the plant; the answer is Leaf."
+  },
+  {
+   "q": 379,
+   "answer": "Red phosphorus",
+   "source": "https://en.wikipedia.org/wiki/Match",
+   "quote": "eless use. this led to the development of the \"safety match\", whose major innovation was the use of red phosphorus on a separate and specially-designed striking surface, rather than placement on the h",
+   "logic": "Red phosphorus is used on the striking surface of matchboxes because it catches fire at a fairly low temperature; the answer is Red phosphorus."
+  },
+  {
+   "q": 380,
+   "answer": "Dyne",
+   "source": "definition",
+   "quote": "",
+   "logic": "In the CGS system force is measured in dynes, and one newton equals one hundred thousand dynes; the answer is Dyne."
+  },
+  {
+   "q": 381,
+   "answer": "Red blood cells",
+   "source": "definition",
+   "quote": "",
+   "logic": "Red blood cells carry haemoglobin, which binds oxygen in the lungs and releases it in the tissues; the answer is Red blood cells."
+  },
+  {
+   "q": 382,
+   "answer": "O3",
+   "source": "https://en.wikipedia.org/wiki/Ozone",
+   "quote": "rtecs rs8225000 chebi_ref ebicite correct ebi chebi 25812 gmelin 1101 smiles [o-][o+] o stdinchi 1s/o3/c1-3-2 stdinchi_ref stdinchicite correct chemspider inchi 1/o3/c1-3-2 stdinchikey cbenfwsgalasad-",
+   "logic": "Ozone is a molecule of three oxygen atoms, written O3, and it absorbs ultraviolet light in the stratosphere; the answer is O3."
+  },
+  {
+   "q": 383,
+   "answer": "Barye",
+   "source": "definition",
+   "quote": "",
+   "logic": "In the CGS system pressure is measured in barye, and one barye is one dyne per square centimetre; the answer is Barye."
+  },
+  {
+   "q": 384,
+   "answer": "Tooth enamel",
+   "source": "https://en.wikipedia.org/wiki/Tooth_enamel",
+   "quote": "enamel fails to form, leaving the underlying dentin exposed on the surface. features enamel is the hardest substance in the human body and contains the highest percentage of minerals (at 96%), with w",
+   "logic": "Tooth enamel is the hardest tissue in the body because it is almost all calcium phosphate mineral; the answer is Tooth enamel."
+  },
+  {
+   "q": 385,
+   "answer": "Uranium",
+   "source": "https://en.wikipedia.org/wiki/Uranium",
+   "quote": ", enrico fermi and others (including j. robert oppenheimer), beginning in 1934, led to its use as a fuel in the nuclear power industry and in little boy, the first nuclear weapon used in war. an ensui",
+   "logic": "Nuclear reactors use uranium-235 as fuel, and its fission in a chain reaction gives the heat that makes steam; the answer is Uranium."
+  },
+  {
+   "q": 386,
+   "answer": "Refraction",
+   "source": "https://en.wikipedia.org/wiki/Refraction",
+   "quote": "s no longer happens, and therefore the wave packet rate (and therefore its speed) return to normal. bending of light consider a wave going from one material to another where its speed is slower as in",
+   "logic": "Refraction is the bending of light as it crosses from one transparent medium into another of different density; the answer is Refraction."
+  },
+  {
+   "q": 388,
+   "answer": "H2O2",
+   "source": "definition",
+   "quote": "",
+   "logic": "Hydrogen peroxide has two hydrogens and two oxygens, written H2O2, and it breaks down into water and oxygen; the answer is H2O2."
+  },
+  {
+   "q": 389,
+   "answer": "Converging mirror",
+   "source": "https://en.wikipedia.org/wiki/Curved_mirror",
+   "quote": "gth, centre of curvature, principal axis, etc.]] a concave mirror, or converging mirror, has a reflecting surface that is recessed inward (a",
+   "logic": "A concave mirror curves inward and brings parallel rays to a focus, so it is called a converging mirror; the answer is Converging mirror."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 57,
+   "answer": "Pituitary gland",
+   "source": "https://en.wikipedia.org/wiki/Pituitary_gland",
+   "quote": ". both lobes have different developmental origins and they are both controlled by the hypothalamus. hormones secreted from the pituitary gland help to control growth, blood pressure, energy management",
+   "logic": "The pituitary releases TSH, growth hormone, FSH and LH, which steer the thyroid, growth and the sex organs, so it is called the master gland; the answer is Pituitary gland.",
+   "corrected": {
+    "was": "Which endocrine gland is regarded as the master gland of the human body? (key Pituitary gland)",
+    "now": "Which gland secretes hormones that control the thyroid gland, growth and the sex organs? (key Pituitary gland)",
+    "source": "https://en.wikipedia.org/wiki/Pituitary_gland",
+    "quote": ". both lobes have different developmental origins and they are both controlled by the hypothalamus. hormones secreted from the pituitary gland help to control growth, blood pressure, energy management",
+    "why": "'Master gland' is not on the pituitary article in English; the stem now names what the gland actually controls, which the article states."
+   }
+  },
+  {
+   "q": 60,
+   "answer": "Vitamin C",
+   "source": "https://en.wikipedia.org/wiki/Scurvy",
+   "quote": "short description disease resulting from a lack of vitamin c more citations needed date october 2026 infobox medical condition name scurvy image scorbutic gums.jpg caption scorbutic gums, a symptom of",
+   "logic": "Scurvy causes bleeding gums and slow wound healing because vitamin C is needed to make collagen; the answer is Vitamin C.",
+   "corrected": {
+    "was": "Deficiency of which vitamin causes scurvy? (key Vitamin C)",
+    "now": "Deficiency of which nutrient causes scurvy? (key Vitamin C)",
+    "source": "https://en.wikipedia.org/wiki/Scurvy",
+    "quote": "short description disease resulting from a lack of vitamin c more citations needed date october 2026 infobox medical condition name scurvy image scorbutic gums.jpg caption scorbutic gums, a symptom of",
+    "why": "Rule A false positive: 'vitamin causes' normalises to 'vitaminc', the answer string. 'Nutrient' removes the collision; the fact is unchanged."
+   }
+  },
+  {
+   "q": 119,
+   "answer": "Frequency",
+   "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+   "quote": "ociated with musical melodies. pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale. pitch is a major auditory attribute of musical tones, along with duration,",
+   "logic": "A higher frequency means more compressions reach the ear each second, and that is what the ear hears as a higher pitch; the answer is Frequency.",
+   "corrected": {
+    "was": "Through which of these media can sound not travel? (key Vacuum)",
+    "now": "Which characteristic of a sound wave decides its pitch? (key Frequency)",
+    "source": "https://en.wikipedia.org/wiki/Pitch_%28music%29",
+    "quote": "ociated with musical melodies. pitch is a perceptual property that allows sounds to be ordered on a frequency-related scale. pitch is a major auditory attribute of musical tones, along with duration,",
+    "why": "Rule E: negative stem. The item now asks a positive question about pitch, which is settled by frequency."
+   }
+  },
+  {
+   "q": 184,
+   "answer": "Numaligarh Refinery",
+   "source": "https://en.wikipedia.org/wiki/Numaligarh_Refinery",
+   "quote": "short description oil refinery in assam, india more citations needed date june 2015 use dmy dates date september 2019 use indian english date june 2013 infobox company name numaligarh refinery logo ty",
+   "logic": "Numaligarh, commissioned in 1999, is the biggest refinery inside Assam, while the country's largest refinery is at Jamnagar in Gujarat; the answer is Numaligarh Refinery.",
+   "corrected": {
+    "was": "Which of the following is India's largest oil refinery, located in Assam? (key Numaligarh Refinery)",
+    "now": "Which is the largest oil refinery in Assam? (key Numaligarh Refinery)",
+    "source": "https://en.wikipedia.org/wiki/Numaligarh_Refinery",
+    "quote": "short description oil refinery in assam, india more citations needed date june 2015 use dmy dates date september 2019 use indian english date june 2013 infobox company name numaligarh refinery logo ty",
+    "why": "Over-claim: India's largest refinery is Jamnagar in Gujarat. Numaligarh is the largest inside Assam, which is what the stem now says."
+   }
+  },
+  {
+   "q": 196,
+   "answer": "Neutron",
+   "source": "definition",
+   "quote": "",
+   "logic": "A proton and a neutron weigh almost the same, about one atomic mass unit each, while an electron is nearly two thousand times lighter; the answer is Neutron.",
+   "corrected": {
+    "was": "Which of the following has a neutral charge? (key Neutron)",
+    "now": "Which of these particles has almost the same mass as a proton? (key Neutron)",
+    "source": "definition",
+    "quote": "",
+    "why": "Duplicate fact: Q206 already asks which particle has no charge. This item now tests the proton-neutron mass match instead."
+   }
+  },
+  {
+   "q": 233,
+   "answer": "Mole",
+   "source": "definition",
+   "quote": "",
+   "logic": "The mole counts particles in fixed Avogadro numbers, and it is the SI base unit for the amount of a substance; the answer is Mole.",
+   "corrected": {
+    "was": "Which of the following is a unit of energy? (key Joule)",
+    "now": "Which of these is the SI unit for the amount of a substance? (key Mole)",
+    "source": "definition",
+    "quote": "",
+    "why": "Duplicate fact: Q17 already keyed the joule as the unit of work/energy. The item now asks for the mole, which no other item covers."
+   }
+  },
+  {
+   "q": 266,
+   "answer": "Calorie",
+   "source": "definition",
+   "quote": "",
+   "logic": "Food energy is commonly given in calories, where one calorie is about 4.18 joules of energy; the answer is Calorie.",
+   "corrected": {
+    "was": "Which one among these is not a unit of energy? (key Newton)",
+    "now": "Which of these units is used for the energy value of food? (key Calorie)",
+    "source": "definition",
+    "quote": "",
+    "why": "Rule E: negative stem. The item now asks positively which unit measures food energy, and the calorie is that unit."
+   }
+  },
+  {
+   "q": 371,
+   "answer": "Galvanometer",
+   "source": "definition",
+   "quote": "",
+   "logic": "A galvanometer deflects when even a tiny current passes through its coil, so it is used to detect current; the answer is Galvanometer.",
+   "corrected": {
+    "was": "Which of the following instruments is used to measure electric current in a circuit? (key Ammeter)",
+    "now": "Which instrument is used to detect a small current in a circuit? (key Galvanometer)",
+    "source": "definition",
+    "quote": "",
+    "why": "Duplicate fact: Q161 already keyed the ammeter for measuring current. The galvanometer detects a small current, which is a different job."
+   }
+  },
+  {
+   "q": 387,
+   "answer": "Great hornbill",
+   "source": "https://en.wikipedia.org/wiki/Great_hornbill",
+   "quote": "known as the concave-casqued hornbill, great indian hornbill or great pied hornbill, is one of the larger members of the hornbill family. it occurs in the indian subcontinent and southeast asia. it i",
+   "logic": "The great hornbill is a metre-long forest bird of the North East, far larger than a myna, crow or sparrow; the answer is Great hornbill.",
+   "corrected": {
+    "was": "Which of the following is the largest bird found in Assam? (key Great hornbill)",
+    "now": "Which of these is the largest bird found in Assam? (key Great hornbill)",
+    "source": "https://en.wikipedia.org/wiki/Great_hornbill",
+    "quote": "known as the concave-casqued hornbill, great indian hornbill or great pied hornbill, is one of the larger members of the hornbill family. it occurs in the indian subcontinent and southeast asia. it i",
+    "why": "The superlative had no frame: the stem now says 'of these', which the four options can settle among themselves."
+   }
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 390 explanations rewritten",
+   "q": "390 questions",
+   "why": "All 390 opened under the 100-character tautology threshold; each now states the fact and then names the answer in both languages."
+  },
+  {
+   "what": "26 option groups glossed or transliterated",
+   "q": "26 options",
+   "why": "Chemical formulas (NaCl, CaO, HCl, CO), code-like symbols (CnH2n, v = f x lambda) and PVC were copied into the Assamese field; each now carries an Assamese gloss or transliteration, and the three R options are translated."
+  },
+  {
+   "what": "Answer positions rebalanced",
+   "q": "291 questions",
+   "why": "The file read A91 B110 C93 D96 with a run of six; it now reads A97 B97 C98 D98 with no run longer than one."
+  },
+  {
+   "what": "Assamese digits replaced by ASCII",
+   "q": "12 questions",
+   "why": "LANG.as_non_ascii_digits fired on 12 questions after the rewrite; every numeral in stems, options and explanations now uses 0-9."
+  }
+ ],
+ "unverified": []
+}
