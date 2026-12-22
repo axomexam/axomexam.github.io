@@ -7244,7 +7244,7 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 786 ledgers (batches 1 to 776, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
+| Audited with a ledger | 787 ledgers (batches 1 to 777, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
 | Last push | PR #133, squash `f80bfa1f`, batches 731 to 767 (37 files, 16 wrong answers, 9 second-answer repairs, 20 structural), Pages build success. Earlier: PR #132, squash `0ff11604`, batches 687 to 730 (44 files, 4,400 questions, 27 wrong answers); PR #131, squash `4fd76df3`, batches 652 to 686. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
 | Left | **592 files, 75,359 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
@@ -8537,6 +8537,14 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 777, a seven-test battery beats another careful read
+When the owner asks "are you sure", another reading pass is the wrong answer - a **new test** is. Seven tests were run over every
+item of both vocabulary files (distractor times key, same headword with different keys, reused option sets, antonym keys without
+a WordNet link, distractor containing the headword, two options sharing a synset, lemma-holder collision). The last one found
+**break**: Wiktionary gives it a destroy sense ("To destroy the strength, firmness, or consistency of") and WordNet break.v.04 is
+"ruin completely", so beside `demolish` it was a second correct answer - in **both** files (Q91 and Q227).
+**Lesson**: my own note from batch 773 ("break is only partial damage") was the bug. A test that asks a *different* question finds
+what re-reading cannot; keep the battery and re-run it on every vocabulary file.
 ### Batch 776, a defect in one file of a family is a defect in the family
 assam-police-combo synonyms-antonyms, 401 q: **two wrong keys, and both were copies of defects already fixed in the sibling
 `adre-grade-3` file** - `abrupt` with *steep* beside *sudden*, and `create` with *build* beside *produce*. Same quotes, same fix.
