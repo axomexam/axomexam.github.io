@@ -21,7 +21,7 @@ Nothing in this file is closed by saying it is closed. Every line names a number
 - explanation gate: **PASS 380/380** (batch 800)
 - crosscheck: **A0 C0 E0 F0 G0** (last flag was Q90, answer in stem, now the Bansagar item)
 - duplicate pairs: **56 -> 2** (batches 796-801)
-- read fact by fact: **0–139** (140 items); **still open: 140–380**
+- read fact by fact: **0–249** (250 items); **still open: 250–380**
 
 ## Rule this register exists to enforce
 

@@ -1,0 +1,53 @@
+{
+ "batch": 803,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Strict read of items 140-249 with keys, then three defects fixed. Clean in this stretch: Shivalik as the outermost foothills, Saramati for the Purvanchal, Nanda Devi for Garhwal, Nanda Kot for Kumaon, Kamet for the Zaskar, Indrasan for the Pir Panjal, all the state capitals, the UT capitals, and the regional placements. Three defects: Q147 was circular ('which range has Kaimur as its highest peak' -> Kaimur Range); Q235 keyed Srinagar alone for a Union Territory that has two capitals; Q249 asked for 'the largest lake' without saying freshwater, while a salt lake (Sambhar) and a lagoon (Chilika) are also in the file.",
+ "summary": {
+  "scanned": 250,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "duplicate_fact": 0,
+  "over_claim": 2,
+  "defects_total": 3,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 3,
+  "explanation_rewrites": 3,
+  "already_correct": 247,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "110 new items read with keys",
+  "gate": "PASS 380/380",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "removal": "380->380"
+ },
+ "defects": [
+  {
+   "q": 147,
+   "type": "structural",
+   "was": "circular: the range's highest peak named the same as the range",
+   "now": "the southern wall of the Ganga plain"
+  },
+  {
+   "q": 235,
+   "type": "over_claim",
+   "was": "Srinagar alone",
+   "now": "Srinagar and Jammu (summer and winter)"
+  },
+  {
+   "q": 249,
+   "type": "over_claim",
+   "was": "largest lake",
+   "now": "largest freshwater lake"
+  }
+ ],
+ "notes": [
+  "**A circular item is a defect even when the key is trivial**: Q147 asked which range has Kaimur as its peak and keyed Kaimur Range.",
+  "**Two-capital Union Territory**: keying Srinagar alone for Jammu and Kashmir hides the winter capital.",
+  "**Coverage: 0-249 of 380 read**; 130 items remain."
+ ]
+}
