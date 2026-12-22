@@ -7244,7 +7244,7 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 798 ledgers (batches 1 to 793, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
+| Audited with a ledger | 799 ledgers (batches 1 to 794, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
 | Last push | PR #133, squash `f80bfa1f`, batches 731 to 767 (37 files, 16 wrong answers, 9 second-answer repairs, 20 structural), Pages build success. Earlier: PR #132, squash `0ff11604`, batches 687 to 730 (44 files, 4,400 questions, 27 wrong answers); PR #131, squash `4fd76df3`, batches 652 to 686. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
 | Left | **592 files, 75,359 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
@@ -8537,6 +8537,14 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 794, GK strict pass: the defects are structural, not factual
+rivers-mountains-states (380): items 0-44 read with options, then a whole-file sweep. **No wrong key** - sources and drainage are
+standard - but **56 reverse-duplicate pairs** ('The Ganga rises from which place?' vs 'Which river rises from Gangotri Glacier?' - the
+same fact twice) and **11 'which states' items** whose key is a four-state list while the distractors are a single state or a
+mountain, so the answer is visible from the shape alone.
+**Lesson**: in GK the wrong-answer hunt has to be paired with a **shape check** - an option set whose options are not the same kind of
+thing gives the answer away even when the key is right. Reverse-duplicate counting is cheap: match each item's key against every
+other item's stem.
 ### Batches 790-793, assam-history read end to end
 409 items, four sittings, options included. **Two wrong keys and one over-claim** in a file whose dates and dynasties were all clean:
 Q114 keyed the Brahmaputra as the boundary river of the 1639 Asurar Ali treaty when the treaty fixed the **Barnadi** and no option
