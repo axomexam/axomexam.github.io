@@ -132,3 +132,83 @@
 | 127 | item 127 | Kachari kingdom | the Dimasa people ruled the Kachari kingdom | the other options: the Chutia held Sadiya and the Koch held Kamata | correct |
 | 128 | item 128 | Dimapur | Dimapur was the first Kachari capital in the Dhansiri valley | the other options: Maibong and Khaspur came later | correct |
 | 129 | item 129 | Maibong | the Kacharis shifted to Maibong and later to Khaspur | the other options: Dimapur was their first capital | correct |
+| 130 | item 130 | Khaspur | the Kacharis moved finally to Khaspur in the plains of Cachar | the other options: Dimapur and Maibong were earlier capitals | correct |
+| 131 | item 131 | Govinda Chandra | Govinda Chandra's death without an heir led the British to annex Cachar | the other options: Nitipal was the last Chutia king | correct |
+| 132 | item 132 | 1832 | Cachar was annexed by the British in 1832 | the other options: 1826 is Yandabo and 1838 the deposition of Purandar | correct |
+| 133 | item 133 | Suhungmung | Suhungmung defeated the Kachari king and pushed him west | the other options: Sukapha founded the kingdom centuries earlier | correct |
+| 134 | item 134 | Dimasa | Dimapur takes its name from the Dimasa people | the other options: the Chutia and Koch gave names to other capitals | correct |
+| 135 | item 135 | Dhansiri valley | the Kachari kingdom is called the kingdom of the Dhansiri valley | the other options: the Brahmaputra valley belonged to the Ahoms | correct |
+| 136 | item 136 | Suhungmung | Suhungmung built a strong navy on the Brahmaputra | the other options: Pratap Singha reorganised the army on land | correct |
+| 137 | item 137 | Western Assam and the Brahmaputra valley | the Koch and Ahom kingdoms contested western Assam and the valley | the other options: Bengal and Cachar lay outside the main contest | correct |
+| 138 | item 138 | Allah Yar Khan | Allah Yar Khan signed the Treaty of Asurar Ali for the Mughals | the other options: Mir Jumla and Ram Singh came in later campaigns | correct |
+| 139 | item 139 | The hills of Namrup and the Naga hills | the Ahom king withdrew to the hills of Namrup during Mir Jumla's invasion | the other options: Garhgaon was the capital he abandoned | correct |
+| 140 | item 140 | Mir Jumla's invasion | Mir Jumla's army was ruined by rain and disease in 1662 | the other options: Saraighat was fought in fair weather on the river | correct |
+| 141 | item 141 | Bamboo | bamboo palisades were raised quickly for temporary forts | the other options: stone and brick were used for the permanent palaces | correct |
+| 142 | item 142 | Pratap Singha | Pratap Singha concluded the treaty of 1639 with the Mughals | the other options: Jayadhwaj signed the humiliating treaty of 1663 | correct |
+| 143 | item 143 | Koch Bihar | Koch Bihar lay to the west of the Ahom kingdom | the other options: Kachari and Chutia lay east and south | correct |
+| 144 | item 144 | Sukladhwaj | Sukladhwaj, that is Chilarai, is said never to have lost a battle | the other options: Naranarayan was his brother and king | correct |
+| 145 | item 145 | Battle of Itakhuli | Itakhuli in 1682 finally settled the Mughal conflict in Ahom favour | the other options: Saraighat was the famous victory but not the last | correct |
+| 146 | item 146 | Kancheng Barpatra Gohain | Kancheng Barpatra Gohain is named as the Chutia official who betrayed his king | the other options: Nitipal was the king he betrayed | correct |
+| 147 | item 147 | Naranarayan and Chilarai | the Koch kingdom reached its widest extent under the brothers Naranarayan and Chilarai | the other options: Biswa Singha founded the line | correct |
+| 148 | item 148 | Bengal | the Ahom court exchanged envoys with Mughal Bengal | the other options: Burma and China lay across other frontiers | correct |
+| 149 | item 149 | Brahmaputra | the Brahmaputra was the great river frontier between Ahom and Mughal ground | the other options: the Dhansiri and Barnadi fixed smaller stretches | correct |
+| 150 | item 150 | Suhungmung | Suhungmung's forces defeated the Koch in the sixteenth century | the other options: Rudra Singha fought the Mughals, not the Koch | correct |
+| 151 | item 151 | Koch dynasty | the Koch dynasty took over the old Kamata kingdom | the other options: the Ahom and Kachari held other regions | correct |
+| 152 | item 152 | Kachari kings of the Dimasa period | the Dimapur fort and palace belong to the Dimasa Kachari kings | the other options: the Chutia built at Sadiya | correct |
+| 153 | item 153 | Koch kingdom under Naranarayan | the Koch rulers of Naranarayan's line used Narayan titles | the other options: the Ahom kings were Swarga Deo, a different style | correct |
+| 154 | item 154 | Moamoria rebellion | the Moamoria rebellion of 1769 drained the Ahom state | the other options: the Burmese invasions came later | correct |
+| 155 | item 155 | The Moamaria Vaishnavas | the Moamaria Vaishnavas of the Mayamara order led the rising | the other options: the Kachari and Chutia were separate peoples | correct |
+| 156 | item 156 | 1769 | the Moamoria rebellion began in 1769 | the other options: 1826 is Yandabo and 1821 the Burmese occupation | correct |
+| 157 | item 157 | Rangpur | the rebels captured Rangpur, the Ahom capital | the other options: Garhgaon and Jorhat were other capitals | correct |
+| 158 | item 158 | Captain Welsh | Captain Welsh commanded the British force that helped suppress the rebels | the other options: David Scott was the first commissioner | correct |
+| 159 | item 159 | Burma | Burma invaded Assam repeatedly in the early nineteenth century | the other options: China and Bhutan did not invade | correct |
+| 160 | item 160 | 1817 | the first Burmese invasion came in 1817 | the other options: 1821 was the major invasion and 1826 the treaty | correct |
+| 161 | item 161 | Maha Bandula | Maha Bandula led the major Burmese invasion of 1821 | the other options: Maha Silwa was another Burmese general | correct |
+| 162 | item 162 | 1821 | the Burmese occupied Assam from 1821 | the other options: 1817 was the first raid and 1826 the treaty | correct |
+| 163 | item 163 | A reign of terror | the Burmese occupation is remembered as a reign of terror | the other options: the other options describe peace and prosperity | correct |
+| 164 | item 164 | Treaty of Yandabo | the Treaty of Yandabo ended the Burmese occupation | the other options: the Treaty of Asurar Ali was an Ahom-Mughal treaty | correct |
+| 165 | item 165 | 1826 | the Treaty of Yandabo was signed in 1826 at the end of the war | 1821 and 1838 are other dates | correct |
+| 166 | item 166 | First Anglo-Burmese War | Yandabo ended the First Anglo-Burmese War | the other options: the Anglo-Maratha and Anglo-Sikh wars were fought elsewhere | correct |
+| 167 | item 167 | The British | by Yandabo Assam passed to British control | the other options: the Mughals and Burmese lost their hold | correct |
+| 168 | item 168 | 24 February 1826 | Yandabo was signed on 24 February 1826 | the other options: 24 November is Lachit Divas | correct |
+| 169 | item 169 | David Scott | David Scott was the first British Commissioner of Assam | the other options: Captain Welsh was a military officer | correct |
+| 170 | item 170 | Bengal Presidency | Assam was first placed under the Bengal Presidency | the other options: Madras and Bombay lay far away | correct |
+| 171 | item 171 | 1874 | Assam became a separate Chief Commissioner's province in 1874 | the other options: 1871 and 1875 are near misses | correct |
+| 172 | item 172 | East Bengal | the 1905 partition merged Assam with East Bengal | the other options: West Bengal stayed separate | correct |
+| 173 | item 173 | 1921 | Assam became a Governor's province in 1921 | the other options: 1874 was the Chief Commissioner's province | correct |
+| 174 | item 174 | Grant of waste land and tax exemption | waste land grants with tax exemption drew planters to Assam | the other options: the other options describe trade and currency rules | correct |
+| 175 | item 175 | Robert Bruce | Robert Bruce is credited with discovering the tea plant in Assam | the other options: Maniram Dewan was the first Assamese planter | correct |
+| 176 | item 176 | Maniram Dewan | Maniram Dewan was the first Assamese to start tea gardens | the other options: Robert Bruce was a Scottish explorer | correct |
+| 177 | item 177 | 1839 | the Assam Company was formed in 1839 | the other options: 1858 is the year of Maniram's hanging | correct |
+| 178 | item 178 | 1881 | the first railway line in Assam opened in 1881 | the other options: 1874 and 1901 are other landmarks | correct |
+| 179 | item 179 | Margherita | the first line ran from Dibrugarh to Margherita | the other options: Guwahati and Jorhat got lines later | correct |
+| 180 | item 180 | Petroleum | Digboi is famous for petroleum, the first oilfield of India | tea and coal belong to other districts | correct |
+| 181 | item 181 | 1901 | the first Indian oil refinery was set up in 1901 at Digboi | the other options: 1881 is the railway year | correct |
+| 182 | item 182 | Bengali | Bengali was imposed as the official language in 1836 | the other options: Assamese was restored in 1873 | correct |
+| 183 | item 183 | 1873 | Assamese was restored as the official language in 1873 | the other options: 1836 is the year Bengali was imposed | correct |
+| 184 | item 184 | Anandaram Dhekial Phukan | Anandaram Dhekial Phukan campaigned for the restoration of Assamese | the other options: Nathan Brown was a missionary printer | correct |
+| 185 | item 185 | Nathan Brown | Nathan Brown ran the American Baptist press at Sivasagar | the other options: David Scott was an administrator | correct |
+| 186 | item 186 | Orunodoi | Orunodoi, started in 1846, was the first Assamese monthly magazine | the other options: Dainik Batori was a later daily | correct |
+| 187 | item 187 | Dainik Batori | Dainik Batori, begun in 1935, was the first Assamese daily | the other options: Orunodoi was a monthly magazine | correct |
+| 188 | item 188 | 1901 | Cotton College was founded at Guwahati in 1901 | the other options: 1874 and 1921 are administrative dates | correct |
+| 189 | item 189 | Gauhati University | Gauhati University, set up in 1948, was the first university in Assam | the other options: Cotton College was a college, not a university | correct |
+| 190 | item 190 | Rangpur | Rangpur served as the capital before Shillong | the other options: Dispur and Jorhat came later | correct |
+| 191 | item 191 | 1973 | Dispur became the capital of Assam in 1973 | the other options: 1921 and 1874 are earlier administrative dates | correct |
+| 192 | item 192 | Shillong | Shillong was the capital before Dispur | the other options: Rangpur was the Ahom capital | correct |
+| 193 | item 193 | Gopinath Bordoloi | Gopinath Bordoloi was the first Chief Minister after independence | the other options: Bishnu Ram Medhi followed him | correct |
+| 194 | item 194 | Bharat Ratna | Gopinath Bordoloi was awarded the Bharat Ratna posthumously | the other options: the Padma awards are of lower rank | correct |
+| 195 | item 195 | Purandar Singha | Purandar Singha was reinstated as a British pensioner | the other options: Chandrakanta was deposed before him | correct |
+| 196 | item 196 | 1838 | Purandar Singha was finally deposed in 1838 | the other options: 1826 is Yandabo and 1832 the annexation of Cachar | correct |
+| 197 | item 197 | David Scott | David Scott introduced the system of collecting revenue through headmen | the other options: Captain Welsh was a soldier | correct |
+| 198 | item 198 | Commissioner | the British created the post of Commissioner for Assam | the other options: the Viceroy and Governor General ruled from Calcutta | correct |
+| 199 | item 199 | Tea | tea became the backbone of the colonial economy of Assam | the other options: oil and coal were valuable but smaller | correct |
+| 200 | item 200 | Tea plantations | labourers were brought in for the tea plantations | the other options: the railways and oilfields drew fewer workers | correct |
+| 201 | item 201 | Patkai Pass | the Burmese came through the Patkai pass into Assam | the other options: the Himalaya and Naga hills were not the main route | correct |
+| 202 | item 202 | Upper Assam | Upper Assam suffered most from the Burmese invasions | the other options: the Barak valley lay outside the main raids | correct |
+| 203 | item 203 | English | English became the language of administration under the British | the other options: Assamese and Bengali served other purposes | correct |
+| 204 | item 204 | Assam Land and Revenue Regulation | the Assam Land and Revenue Regulation governed land revenue | the other options: the other options name unrelated laws | correct |
+| 205 | item 205 | Gomdhar Konwar | Gomdhar Konwar led the first revolt against British rule in 1828 | the other options: Maniram Dewan led the 1857 plot | correct |
+| 206 | item 206 | Ahom | Gomdhar Konwar claimed descent from the Ahom royal house | the other options: the Koch and Kachari had other dynasties | correct |
+| 207 | item 207 | David Scott | David Scott's revenue and administrative measures provoked the 1828 revolt | the other options: Captain Welsh was a military officer | correct |
+| 208 | item 208 | 1858 | Maniram Dewan and Piyali Barua were hanged in 1858 | the other options: 1838 and 1832 are earlier dates | correct |
+| 209 | item 209 | Jorhat | the two were hanged at Jorhat | the other options: Guwahati and Sivasagar were other towns | correct |
