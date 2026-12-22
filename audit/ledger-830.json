@@ -1,0 +1,35 @@
+{
+ "batch": 830,
+ "file": "data/exam-mock-sets/dhs-dme/set-3.json",
+ "slug": "dhs-dme-set-3",
+ "date": "2026-12-22",
+ "schema": "dict with questions[100]",
+ "mode": "Deep scan of all 100 questions, one row each in audit/deep-scan-830.md. Arithmetic recomputed: log 1 is 0; CI on 1000 at 10 per cent for two years is 210; mean of x, x+2, x+4 equal to 12 gives x as 10; range of 15, 22, 8, 30, 18 is 22; 30 L at 4:1 gives 24 L milk; tripling in twenty years at simple interest is 10 per cent; 20 per cent of 250 is 50; 15 August 2024 is Thursday because 2024 is a leap year; 31 January 2024 from a Monday start is Wednesday; average of 100, 120, 140, 160 is 130; weighted average of 40 and 60 at 2:3 is 52; principal from SI 640 at 8 per cent for four years is 2000; SI on 5000 at 12 per cent for two years is 1200; class width of 10 to 20 is 10; distance from the origin to (3,4) is 5; DOG codes to 4-15-7.",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "total_corrections": 0,
+  "rebalanced": 0,
+  "gate": "scan_quality PASS 100 rows after nine thin cells were rewritten",
+  "crosscheck": "clean",
+  "positions": {
+   "before": "A25 B25 C25 D25",
+   "after": "A25 B25 C25 D25"
+  },
+  "removal": "100->100",
+  "parity": "audit_file PASS, 99 clean and 1 advisory"
+ },
+ "defects": [],
+ "notes": [
+  "**Third clean mock set in a row**: no wrong key, positions already balanced.",
+  "**The date items are the ones that reward care**: 2024 is a leap year so 15 August moves two days, while 31 January moves exactly two from the first.",
+  "**Q42's own test cell is the weakest line in the file** and is flagged here rather than hidden: the dictionary-order item depends on the three words offered, which the row states plainly."
+ ]
+}
