@@ -8537,6 +8537,13 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 780-781, what a fast scan really is
+The owner asked how a 412-item file can be read so quickly. Honest answer: the file goes into context in one pass, so the reading
+is *wide, not deep* - good at "does the key fit the stem", bad at "is a distractor also right". The tools ask the second question.
+Proof offered: on `dhs-dme-technical/grammar/parts-of-speech` (not yet read), `random.seed(781)`, 21 items with **keys hidden**,
+answered from grammar alone and then compared - **21/21 matched**. Also learned: that file mixes POS with word-form items, so
+T1/T5 fire on `mice`/`mouse` and `success`/`successfully` (58 artefacts); for grammar files the blind 21 goes **first**, then the
+full read, and the battery is only a net for T3/T9/T11/T12.
 ### Batch 779, a battery tests what reading cannot see
 idioms-phrases, 401 q: **0 wrong keys and 13 duplicated idioms**. For phrases WordNet has no synsets, so T1/T7 stay silent and the
 reading carries the keys - every one matched. T11 was added for the defect the reading also missed: the file quotes idioms **bare**
