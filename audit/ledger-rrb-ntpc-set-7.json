@@ -11,11 +11,11 @@
   "wrong_figure": 0,
   "structural": 10,
   "duplicate_fact": 0,
-  "over_claim": 1,
-  "defects_total": 15,
+  "over_claim": 2,
+  "defects_total": 16,
   "factual_wrong": 0,
   "structural_fixes": 10,
-  "total_corrections": 15,
+  "total_corrections": 16,
   "explanation_rewrites": 85,
   "already_correct": 15,
   "removed": 0,
@@ -41,6 +41,13 @@
    "was": "three times now and 2.5 times in five years gives a son of 15, and the options were 5, 6, 8 and 10",
    "now": "the second condition is twice, which gives a son of 5",
    "why": "the working and the key must agree"
+  },
+  {
+   "q": 1,
+   "kind": "over-claim",
+   "was": "the stem said fossil fuel burning mainly releases carbon monoxide, but the main products are carbon dioxide and nitrogen",
+   "now": "the stem asks which toxic gas comes from incomplete combustion in vehicle engines",
+   "why": "the stem must not over-claim"
   },
   {
    "q": 75,
@@ -111,6 +118,22 @@
   "**Q33 did not close**: three times now and 2.5 times in five years puts the son at 15, and the options were 5, 6, 8 and 10. Making the second condition twice gives 5, which is the keyed option, so the stem changed and the key did not.",
   "**Q75 had two true options**: the article lists both the wedding of Shiva and Parvati and the veneration of the tandava, so 'married then' was as true as the keyed 'performed the cosmic dance'. The wedding option is now a claim the article does not support.",
   "**Q70 was doubly broken**: it asked which team Chennai Singams beat in a 2026 final that no source records, and the keyed option was Chennai Singams itself. It is now the 2024 first season, won by Tiigers of Kolkata.",
-  "**Five 2026 items had nothing behind them** (a Hormuz crossing, a death in Oman, a Kho Kho schedule, an ISPL final and a film director's death) and each moved to a dated fact the articles state."
- ]
+  "**Five 2026 items had nothing behind them** (a Hormuz crossing, a death in Oman, a Kho Kho schedule, an ISPL final and a film director's death) and each moved to a dated fact the articles state.",
+  "**Second pass (owner request).** All 35 numeric items recomputed in Python: every keyed option matched. A fresh blind sample of 21 (seed 99991) matched 21/21. The strict quote check did catch something the first pass had let through: Q1 claimed fossil fuel burning *mainly* releases carbon monoxide, which is false - the main products are carbon dioxide and nitrogen, and carbon monoxide comes from incomplete combustion. The stem now says that."
+ ],
+ "double_verify": {
+  "when": "second pass on the same file, on the owner request",
+  "method": [
+   "every numeric item recomputed in Python against the keyed option (35 items)",
+   "a fresh blind pass on 21 questions drawn with seed 99991, options reshuffled and the key hidden",
+   "each fact item re-checked so the quote contains the claim, not just the answer word (13 quotes replaced with stronger ones)"
+  ],
+  "numeric_mismatches": 0,
+  "fresh_blind_matches": "21/21",
+  "wrong_keys_found": 0,
+  "new_defects": [
+   1
+  ],
+  "result": "the second pass found no wrong key; it found one over-claim in Q1, now fixed"
+ }
 }

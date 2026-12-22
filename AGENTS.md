@@ -8495,6 +8495,14 @@ Q12, Q14, Q15, Q18, Q20) because they were tautologies or under the length floor
 Gate **PASS 21/0**, crosscheck A0 C0 E0 F0, no removal 21→21 / 84→84, quotes **21/21**, blind re-audit
 **20/20 set+relationship and 21/21 including Q20 geometry**, `deep_check.py` KeyError: 'correct'.
 
+### Batch 730 second pass, the check that catches what a clean sheet hides
+The owner asked for a second pass, and it earned its keep. **All 35 numeric items were recomputed in Python** against the keyed
+option (35/35), a **fresh blind sample of 21** with seed 99991 matched 21/21, and every fact item was re-read so the quote had
+to contain the *claim* rather than just the answer word. No wrong key appeared - but **Q1 did**: "which gas is *mainly* released
+by burning fossil fuels" keyed carbon monoxide, and the main products are carbon dioxide and nitrogen; CO comes from
+*incomplete* combustion. The stem now says so.
+**Lesson**: a quote that merely contains the answer word is not a check. Anchor the quote on the claim, and recompute numbers in
+code rather than in your head.
 ### Batch 730, an age problem that closed on a number the options did not have
 **Q33 said the father is three times the son now and 2.5 times in five years.** That gives a son of **15**, and the options were
 5, 6, 8 and 10 - so stem and options could not both stand. With the second condition as *twice*, the son is 5, which is the

@@ -405,3 +405,30 @@ key was right.
 | `deep_check.py` | OK 36, QUOTE 0, ANSWER 0 |
 | `unverified_check.py` | no new open claim from this file |
 | blind re-audit | 100/100 derived; one difference, and the key was right |
+
+## Second pass, on the owner's request
+
+The owner did not trust a clean sheet, so the file was audited a second time by different means.
+
+| Check | How | Result |
+|---|---|---|
+| Numeric items | every one recomputed in Python and compared to the keyed option | **35 / 35 match** |
+| Fresh blind sample | seed 99991, options reshuffled, key hidden | **21 / 21 match** |
+| Fact items | quote must contain the *claim*, not just the answer word | 13 quotes replaced with stronger ones |
+| Wrong keys found | — | **0** |
+
+**What the second pass did catch: Q1.**
+
+> Which gas is **mainly** released by the burning of fossil fuels in vehicles? → key **Carbon monoxide**
+
+Carbon monoxide is *not* the main product — burning fossil fuel mainly gives **carbon dioxide** and **nitrogen**; CO comes from
+**incomplete** combustion. The exhaust-gas article says exactly that: *"carbon monoxide (co) from incomplete combustion"*. The
+stem now reads "Which toxic gas is produced by incomplete combustion in vehicle engines?", which the quote supports.
+
+Quotes strengthened on the second pass: Q10 (iceberg), Q11 (Newton on colours travelling at the same speed), Q18 (*"arthropoda
+is the largest animal phylum"*), Q26 (queen Chandrika of the Eastern Ganga dynasty), Q39 (formed 24 February 1952), Q46 (launched
+28 January 2009), Q50 (host cell forced to copy the virus), Q62 (*"location golaghat and nagaon districts, assam"*), Q65 (Faxian
+during Chandragupta II), Q73 (8th president of the UN General Assembly), Q90 (Vienna), Q96 (SIDBI apex regulatory body), Q1.
+
+**Q63 note:** the Fahd bin Mahmoud article's short description reads "omani politician (1940-2026)", so the March 2026 death I
+had removed as unverifiable *was* recorded. The rewrite stands (the office is the better question) but the reason was wrong.
