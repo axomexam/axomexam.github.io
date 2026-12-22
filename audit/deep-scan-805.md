@@ -89,3 +89,63 @@ called clean.
 | 78 | The Mettur dam is built on which river? | Kaveri | Mettur in Tamil Nadu stands at the Kaveri's gorge | The Vaigai and Tamaraparani are separate Tamil rivers | correct |
 | 79 | The Betwa river rises from which place? | Vindhya Range | The Betwa rises in the Vindhya hills near Bhopal | The Kaimur carries the Ken, Amarkantak the Narmada and Son | correct |
 | 80 | The Betwa river finally drains into which water body? | Yamuna | The Betwa joins the Yamuna near Hamirpur in UP | The Ganga receives it only via the Yamuna | correct |
+| 81 | Which states does the Betwa river flow through? | Madhya Pradesh, Uttar Pradesh | Rises in the Vindhya in MP and joins the Yamuna on the UP border | Rajasthan and Gujarat are the Mahi frame; a Bihar-only list is impossible | correct |
+| 82 | The Ukai dam is built on which river? | Tapti | Ukai in Gujarat stands on the Tapti | The Narmada, Mahi and Sabarmati have their own dams, not Ukai | correct |
+| 83 | The Ken river rises from which place? | Kaimur Range | The Ken starts in the Kaimur hills of MP | The Vindhya carries the Betwa, Amarkantak the Narmada and Son | correct |
+| 84 | The Ken river finally drains into which water body? | Yamuna | The Ken joins the Yamuna near Chilla in UP | The Ganga receives it only through the Yamuna | correct |
+| 85 | Which states does the Ken river flow through? | Madhya Pradesh, Uttar Pradesh | The gorge section is in MP, the mouth in UP | The Bihar and Rajasthan lists belong to other basins | correct |
+| 86 | Which range forms the southern wall of the Ganga plain in Bihar and Uttar Pradesh? | Kaimur Range | The Kaimur scarp runs along that southern edge | The Shivalik is the Himalayan foothill, the Nilgiri is far south, the Aravalli is west | correct |
+| 87 | The Gomti river rises from which place? | Pilibhit | The Gomti rises near Pilibhit in UP | Nepal, the Vindhya and Amarkantak belong to other rivers | correct |
+| 88 | The Gomti river finally drains into which water body? | Ganga | It joins the Ganga at Kaithi near Ghazipur | The Yamuna and Ghaghara are separate channels | correct |
+| 89 | Which states does the Gomti river flow through? | Uttar Pradesh | Its whole course lies in UP, past Lucknow and Jaunpur | Bihar and MP never see the Gomti | correct |
+| 90 | The Bansagar dam is built on which river? | Son | Bansagar in MP stands on the Son | The Gandak and Betwa lie elsewhere; the Ken is a Son neighbour, not its site | correct |
+| 91 | The Damodar river rises from which place? | Chota Nagpur Plateau | It rises on the Chota Nagpur plateau in Jharkhand | The Vindhya and Aravalli are west and central, Nepal is far north | correct |
+| 92 | The Damodar river finally drains into which water body? | Hooghly | The Damodar joins the Hooghly below Kolkata | The Ganga proper receives it only through the Hooghly | correct |
+| 93 | Which states does the Damodar river flow through? | Jharkhand, West Bengal | Source in Jharkhand, mouth in West Bengal | Bihar and Odisha are neighbouring but outside its course | correct |
+| 94 | Which is the highest mountain peak in India? | Kangchenjunga | At 8586 m on the Sikkim border it is the highest inside India | Nanda Devi, Anamudi and Kamet are all lower | correct |
+| 95 | The Hooghly river rises from which place? | Ganga | The Hooghly is the Ganga's western distributary, not an independent river | The Yamuna, Indus and Narmada are separate systems | correct |
+| 96 | The Hooghly river finally drains into which water body? | Bay of Bengal | It reaches the sea south of Kolkata at Sagar Island | The Arabian Sea is on the other coast | correct |
+| 97 | Which states does the Hooghly river flow through? | West Bengal | The channel lies wholly in West Bengal | Bihar and Odisha are outside the channel's course | correct |
+| 98 | Which is the highest peak of the Western Ghats? | Anamudi | Anamudi in Kerala reaches 2695 m, the range's highest | Doddabetta, Kalsubai and Guru Shikhar are lower | correct |
+| 99 | The Sabarmati river rises from which place? | Aravalli Hills | It rises in the Aravalli in Rajasthan | The Vindhya and Kaimur are other ranges; Nepal is far away | correct |
+| 100 | The Sabarmati river finally drains into which water body? | Arabian Sea | It reaches the Gulf of Khambhat near Ahmedabad | The Bay of Bengal is on the east coast | correct |
+| 101 | Which states does the Sabarmati river flow through? | Rajasthan, Gujarat | Source in Rajasthan, mouth in Gujarat | Maharashtra and MP are outside its short course | correct |
+| 102 | Which pass connects Sikkim with the Chumbi valley in Tibet? | Nathu La | Nathu La sits on the Sikkim-Tibet trade route to Chumbi | Zoji La and Rohtang are in the west Himalaya; Shipki La is in Himachal | correct |
+| 103 | The Luni river rises from which place? | Aravalli Hills | It rises near Ajmer in the Aravalli | The Vindhya and Kaimur are central ranges | correct |
+| 104 | The Luni river finally drains into which water body? | Rann of Kutch | It ends in the Rann of Kutch marsh, never reaching the sea | The Arabian Sea proper takes the Narmada and Tapti | correct |
+| 105 | Which states does the Luni river flow through? | Rajasthan | Its whole course lies in Rajasthan | Gujarat touches only the Rann, MP and Punjab are outside | correct |
+| 106 | The Tungabhadra river rises from which place? | Western Ghats | The Tunga and Bhadra rise in the Western Ghats of Karnataka | The Vindhya and Aravalli are other ranges | correct |
+| 107 | The Tungabhadra river finally drains into which water body? | Krishna | It joins the Krishna at Srisailam | The Godavari and Kaveri are separate basins | correct |
+| 108 | Which states does the Tungabhadra river flow through? | Karnataka, Andhra Pradesh | Course in Karnataka, mouth on the Andhra side of the Krishna | Maharashtra and Tamil Nadu are outside its course | correct |
+| 109 | Which pass links the Kashmir valley with Ladakh? | Zoji La | Zoji La on the Srinagar-Leh road crosses the Great Himalaya | Nathu La is Sikkim, Bomdi La is Arunachal, Rohtang is Himachal | correct |
+| 110 | Which is the highest waterfall in India? | Kunchikal Falls | Kunchikal in Karnataka drops about 455 m | Jog, Dudhsagar and Athirappilly are all shorter | correct |
+| 111 | The Bhima river rises from which place? | Western Ghats | It rises in the Bhimashankar hills of the Western Ghats | The Vindhya and Aravalli are elsewhere | correct |
+| 112 | The Bhima river finally drains into which water body? | Krishna | It joins the Krishna near Raichur after crossing Maharashtra and Karnataka | The Godavari and Pennar are separate | correct |
+| 113 | Which states does the Bhima river flow through? | Maharashtra, Karnataka, Telangana | Course through Maharashtra and Karnataka, mouth near the Telangana border | Kerala and Gujarat never see the Bhima | correct |
+| 114 | The Musi river rises from which place? | Telangana | It rises in the Ananthagiri hills west of Hyderabad | Nepal and the Aravalli are impossible frames | correct |
+| 115 | The Musi river finally drains into which water body? | Krishna | It joins the Krishna at Wadapally in Nalgonda | The Godavari and Tungabhadra are separate channels | correct |
+| 116 | Which states does the Musi river flow through? | Telangana | Its whole course is inside Telangana | Andhra and Maharashtra lie outside this small basin | correct |
+| 117 | Which bridge over the Lohit is India's longest river bridge? | Bhupen Hazarika Setu | The Dhola-Sadiya bridge spans the Lohit for about 9.15 km | Bogibeel crosses the Brahmaputra, Saraighat the Brahmaputra at Guwahati | correct |
+| 118 | Which river island is the largest in the world? | Majuli | Majuli in the Brahmaputra is the largest river island | Umananda and Peacock Island are tiny; Srirangapatna is a Kaveri island | correct |
+| 119 | The Ganga (Hooghly) river finally drains into which water body? | Bay of Bengal | The Hooghly channel reaches the Bay of Bengal at Sagar Island | The Arabian Sea is the west coast | correct |
+| 120 | Which state does the Hooghly channel flow through? | West Bengal | The channel stays inside West Bengal from Nadia to the sea | Bihar and Odisha are outside the channel's course | corrected in batch 808 |
+| 121 | Which is the highest peak of the Himalayas? | Mount Everest | Everest at 8849 m is the range's highest point | K2 is Karakoram, Kangchenjunga is lower, Nanda Devi lower still | correct |
+| 122 | The Himalayas is mainly located in which part of India? | northern India | The range walls off the north of the subcontinent | The east and west coasts and the Deccan are other regions | correct |
+| 123 | Which is the southernmost point of mainland India? | Kanyakumari | Kanyakumari is the tip of the mainland; Indira Point is in the Nicobars | Rameswaram and Dhanushkodi lie north of the tip | correct |
+| 124 | Which is the highest peak of the Karakoram? | K2 | K2 at 8611 m is the Karakoram's highest, in Pakistan-occupied territory | Everest is Himalaya, Kangchenjunga Himalaya, Nanda Devi Himalaya | correct |
+| 125 | The Karakoram is mainly located in which part of India? | Ladakh | The Indian Karakoram lies in Ladakh, with the Siachen glacier | Himachal and Sikkim hold other ranges | correct |
+| 126 | Which mountain range has K2 as its highest peak? | Karakoram | The item asks which range owns K2, and K2 is the Karakoram's highest summit at 8611 m | The Himalaya, Aravalli and Vindhya have other highest peaks | correct |
+| 127 | The Western Ghats is mainly located in which part of India? | western India | The range runs down the western edge of the Deccan | The north and east are other regions | correct |
+| 128 | Which channel of the Ganga flows past Kolkata? | Hooghly | The Hooghly is the western distributary that passes Kolkata | The Padma and Meghna run through Bangladesh; the Yamuna is a tributary | corrected in batch 805 |
+| 129 | The Eastern Ghats is mainly located in which part of India? | eastern India | The range runs along the eastern edge of the Deccan | The west and north are other regions | correct |
+| 130 | Which mountain range has Arma Konda as its highest peak? | Eastern Ghats | Arma Konda in Andhra is the Eastern Ghats' highest point | The Western Ghats' highest is Anamudi, the Aravalli's Guru Shikhar | correct |
+| 131 | The Aravalli Range is mainly located in which part of India? | Rajasthan | The range runs across Rajasthan from Delhi to Gujarat | The east and south are other regions | correct |
+| 132 | Which mountain range has Guru Shikhar as its highest peak? | Aravalli Range | Guru Shikhar near Mount Abu is the Aravalli's highest | The Vindhya, Satpura and Nilgiri have other highest points | correct |
+| 133 | Which is the highest peak of the Vindhya Range? | Amarkantak | Amarkantak, the plateau summit, is counted as the Vindhya's highest | Guru Shikhar, Dhupgarh and Doddabetta belong to other ranges | correct |
+| 134 | Which longitude is taken as the Standard Meridian of India? | 82 degrees 30 minutes East | It passes near Mirzapur and fixes Indian Standard Time | 75, 90 and 68 degrees East are used by other countries or regions | correct |
+| 135 | The Satpura Range is mainly located in which part of India? | central India | The Satpura runs across the centre of the peninsula | The coasts and the far north are other regions | correct |
+| 136 | Which mountain range has Dhupgarh as its highest peak? | Satpura Range | Dhupgarh near Pachmarhi is the Satpura's highest | The Vindhya, Aravalli and Nilgiri have other summits | correct |
+| 137 | The Nilgiri Hills is mainly located in which part of India? | Tamil Nadu | The Nilgiris stand where Tamil Nadu, Kerala and Karnataka meet | The north and east are other regions | correct |
+| 138 | Which mountain range has Doddabetta as its highest peak? | Nilgiri Hills | Doddabetta at 2637 m is the Nilgiris' highest | Anamudi belongs to the wider Western Ghats, Guru Shikhar to the Aravalli | correct |
+| 139 | Which of these peaks lies in the Shivalik Hills? | Kasauli | Kasauli sits on a Shivalik ridge in Himachal | Anamudi, Doddabetta and Guru Shikhar are in other ranges | correct |
+| 140 | The Shivalik Hills is mainly located in which part of India? | northern India | The Shivalik is the outermost Himalayan foothill belt | The Deccan and the coasts are other regions | correct |
