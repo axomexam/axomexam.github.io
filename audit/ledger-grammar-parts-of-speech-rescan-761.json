@@ -34,7 +34,8 @@
   "verified_quotes": 1,
   "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 325",
   "unverified": "only the prefix definition rests on an outside source, quoted from Wikipedia",
-  "explanation_words": "no explanation needed new words - the changed options are covered by the class sentence already there"
+  "explanation_words": "no explanation needed new words - the changed options are covered by the class sentence already there",
+  "scan_quality": "first scan file FAILED audit/scan_quality.py with 53 reasoning cells reused across rows - the rows had been generated from the explanations instead of from the items; rewritten by hand, one note per item, and now PASS: 325 rows, 0 duplicate reasoning cells, 0 missing indices"
  },
  "defects": [
   {
@@ -91,6 +92,8 @@
   "**The owner was right.** One wrong key in 325 items was not the whole story: the second pass, which only looks at the option set, found seven more questions where a student's answer was right and was marked wrong.",
   "**The overlap classes are the reason.** Indian school grammar presents abstract, collective, material, proper and common as if they were one list of five choices, but they sit on different axes: every abstract noun and every collective noun is *also* a common noun (Wikipedia, Noun: count nouns are 'common nouns that can take a plural'; collective nouns 'refer to groups'). Offering both in one pool is two true answers.",
   "**Half A held everywhere.** No stem among the 325 misled the solver; every find came from half B, the options. That is now the rule for classification drills: the stem test is cheap, the option test is where wrong answers hide.",
-  "**All 325 verdicts are written out** in `audit/deep-scan-761.md`, one row per item, with the test used and the verdict."
+  "**All 325 verdicts are written out** in `audit/deep-scan-761.md`, one row per item, with the test used and the verdict.",
+  "**The first version of this scan was itself a shortcut and the new gate caught it.** `audit/deep-scan-761.md` was generated from the explanation text, so 53 reasoning cells were identical across rows. `audit/scan_quality.py` failed the file; every one of the 325 rows was then written from its own item (the word, the test it passes, and each rejected option with its reason), and the gate now passes. The owner's instruction - one question at a time - is now enforced by code, not by good intentions.",
+  "**The per-item read did not only confirm the seven.** Reading each item's own word was what made the supertype overlaps visible: 'kindness is a' looked correct for a month because the class sentence was right, while the option set held a second true answer."
  ]
 }

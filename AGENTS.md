@@ -111,6 +111,34 @@ hearing" trio in batch 485).
 A batch closes only when every key has a mechanism quote, every distractor has been judged, the blind
 read is 100%, and no question can be shown wrong. "Gate PASS" alone is not enough.
 
+### One question at a time — no shortcuts (owner rule, 22 December 2026)
+
+**The owner's words: "Yeh tum hamesha shortcut kyu marte ho, har 1 question ko ek ek karke scan karna hai."**
+This rule exists because batch 760 was reported as "1 wrong key in 325 items". The owner refused to believe it, and
+a second pass found **7 more wrong answers**. The first pass had been a shortcut in three separate ways, and each of
+them is now banned outright.
+
+**Banned shortcut 1 - sampling instead of reading.** A `random.seed` blind read of 21 items is *in addition to*
+reading all N; it never stands in for it. Every question in the file is read, one at a time, in index order.
+
+**Banned shortcut 2 - a templated scan table.** A scan row whose reasoning is a sentence copied from another row is
+not a scan. Each row in `audit/deep-scan-<batch>.md` must carry, for **that** item only:
+`| n | the item, quoted | key | the test applied to this item's own word or numbers | each rejected option and why it fails | verdict |`.
+If two rows are identical, the batch is unfinished.
+
+**Banned shortcut 3 - one family, one sentence.** An explanation that could be pasted into another question is a
+defect. It must name this item's word, figure or sentence and the rule that settles it. The class sentence for
+`abstract noun` may be the same across items, but the item's own material must be in the sentence.
+
+**Enforced by code, not by intent:** `python3 audit/scan_quality.py audit/deep-scan-<batch>.md` fails a scan file
+that has a missing index, a duplicated reasoning cell, or a row shorter than the template. Run it before the report is
+written. A batch whose scan file fails is not reported, not committed as finished, and not called clean.
+
+**Why this keeps happening.** Classification and language files invite bulk templates: 325 items, six repeated stems,
+four repeated pools. The template is what makes the batch look finished. The seven wrong answers in batch 760 were all
+in the option sets - the one place a template never looks - and they survived because the scan rows were generated
+from the explanations rather than from the items.
+
 ### Mandatory two-pass rule — no single-pass report (owner rule, 19 December 2026)
 
 **This rule exists because batch 575 was reported after one pass with "1 wrong key". The owner had to ask
@@ -235,6 +263,9 @@ check fails.
 5. Rebuild the crawler block and confirm no drift:
    `python3 tools/render-combo-qa.py && python3 tools/render-combo-qa.py --check`
    `--check` must print `drift: 0`.
+   For a question-bank audit batch, `python3 audit/scan_quality.py audit/deep-scan-<batch>.md
+   --file <data file>` must print `RESULT: PASS` - 325 rows for 325 questions, 0 duplicated
+   reasoning cells. A scan generated from the explanations fails this gate, which is the point.
 6. Update `tools/verification/assam-police-combo-maths.md` (rules, counts,
    duplicate review) and add a session record here with the exact commands and
    results.

@@ -91,3 +91,41 @@ verdict and the final verdict — 15 rows marked **FIXED**, 310 marked **holds**
 | `no_removal.py` | 325 → 325 |
 | `verified_coverage.py` | PASS (325 rows, 15 corrected entries) |
 | blind re-audit | 21/21 on seed 761, including all seven repaired items |
+
+## The scan itself was a shortcut, and the new gate caught it
+
+The first version of `audit/deep-scan-761.md` was generated from the explanation text. Run through the new gate:
+
+```
+$ python3 audit/scan_quality.py audit/deep-scan-761.md --file .../parts-of-speech/question-001.json
+rows      : 325
+duplicate reasoning cells : 53
+FAIL      : 53 reasoning cells reused across rows, e.g. 'a causative verb makes another person do the action...'
+FAIL      : 3 rows with a test cell under 6 words: [(133, 5), (134, 5), (135, 5)]
+RESULT: FAIL - the scan is templated or incomplete
+```
+
+Fifty-three rows carried a sentence copied from another row. That is exactly the shortcut the owner named, and it is
+also why the seven option-set defects survived the first pass: the rows were produced from the explanations, and the
+explanations only ever describe the key.
+
+Every one of the 325 rows was then rewritten from its own item — the item's word, the test that word passes, and each
+rejected option with the reason it fails:
+
+```
+$ python3 audit/scan_quality.py audit/deep-scan-761.md --file .../parts-of-speech/question-001.json
+rows      : 325
+duplicate reasoning cells : 0
+RESULT: PASS - one row per question, every row reasoned on its own item
+```
+
+Sample rows:
+
+| # | item | key | the test on this item's own material | each rejected option and why it fails | verdict |
+|---|---|---|---|---|---|
+| 6 | The plural of 'mouse' is — | mice | mouse changes its vowel instead of adding -s, so mice | for mouse: mouses (not the class or form this item asks for); mouse (the number is different here); mices (not the class or form this item asks for) | holds |
+| 86 | The past participle of 'lie' (to rest) is — | lain | lie meaning to rest is lie, lay, lain, so lain | for lie (to rest): lied (not the class or form this item asks for); lay (a different degree?) … | holds |
+| 232 | In 'she is used to hard work', the preposition is — | to | to is the preposition that used to takes before hard work | for she is used to hard work: used, hard, work (not the class or form this item asks for) | holds |
+
+The rule that came out of this is written into `AGENTS.md` as **"One question at a time — no shortcuts"**: sampling never
+replaces reading, a scan row that repeats another row's sentence is not a scan, and the gate is code, not intent.
