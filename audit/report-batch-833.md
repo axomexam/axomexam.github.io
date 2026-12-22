@@ -26,3 +26,14 @@ On the average file, with `random.seed(833)`, options shuffled, keys hidden and 
 - verified-quotes files for set-1, set-2, set-3
 - `dup_answers.py` on each file rather than the whole site
 - `deep_check.py` on every file from here on, which is now the rule
+
+## 4. Verified-source files for the two math files (done here)
+
+Wikipedia cannot verify a sum, so `verified-assam-police-si-elementary-mathematics-percentage-question-001.json` and `...-average-...` record the derivation per question instead of a quote. No quote is claimed that was not read.
+
+Writing them exposed a **tooling bug**: `verified_coverage.py` built its file name from the topic, the parent and the base only, so `assam-police-si/elementary-mathematics/percentage/question-001.json` resolved to the **adre-grade-3** file of the same tail. The tool reported 69 stale entries and failed. The search now tries the exam folder as well, before the shorter names, and both files pass.
+
+```
+RESULT: PASS - every question in 1 file(s) has a source entry.   (percentage)
+RESULT: PASS - every question in 1 file(s) has a source entry.   (average)
+```
