@@ -7214,7 +7214,7 @@ items were written during batches 175 to 211 and still apply.
 |---|---|
 | Files in `data/content/gk/` | 221 |
 | Audited with a ledger | 741 ledgers (batch numbers 1 to 730, **383 was never used**) |
-| Last push | PR #131, squash `4fd76df3`, batches 652 to 686, Pages build success. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
+| Last push | PR #132, squash `0ff11604`, batches 687 to 730 (44 files, 4,400 questions, 27 wrong answers), Pages build success. Earlier: PR #131, squash `4fd76df3`, batches 652 to 686. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
 | Left | **632 files, 79,038 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 40,852 distinct (progress.py); `coverage.py` reads 740 audited files / 40,827 questions because one 25-question ledger is duplicated |
 | Wrong answers fixed | 1,376, as `python3 audit/progress.py` reports (batch 715 added **none**: a mathematics file where a solver recomputed all 150 keys, 150/150 matched. Batch 714 added **none** - no wrong key in 200 questions; batch 713 added three: Q26 Book->Bag, Q49 North->South, Q72 Saturday->Friday; batch 712 added four: Q3 Sukapha->Suhungmung, Q27 Son Beel->Deepor Beel, Q116 Bangladesh->Bhutan, Q1 wrong figure 1550->1587; batch 710 added one: Q16 3:5 to 5:7 gives x = 2, keyed 1; batch 708 added one: Q114 keyed Manas as Assam's biggest park, Kaziranga is 1,090 km2 vs Manas 850 km2) |
