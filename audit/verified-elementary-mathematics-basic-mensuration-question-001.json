@@ -1,0 +1,351 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/basic-mensuration/question-001.json",
+ "method": "66-item mensuration drill. Every item was recomputed from its own stem in Python (pi = 22/7, sqrt(3) = 1.732) and compared with the keyed option: 66/66 matched. No key was wrong. One stem was broken (Q59 asked for the area it already gave) and all 264 option glosses were Latin-only. All 66 explanations were rewritten with the formula, the substitution and an elimination of the other options.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "144 sq m",
+   "logic": "Area = side x side = 12 x 12 = 144 sq m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 1,
+   "answer": "225 sq m",
+   "logic": "Area = side x side = 15 x 15 = 225 sq m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 2,
+   "answer": "36 m",
+   "logic": "Perimeter = 4 x side = 4 x 9 = 36 m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 3,
+   "answer": "56 cm",
+   "logic": "Perimeter = 4 x side = 4 x 14 = 56 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 4,
+   "answer": "120 sq m",
+   "logic": "Area = length x breadth = 15 x 8 = 120 sq m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 5,
+   "answer": "300 sq m",
+   "logic": "Area = length x breadth = 25 x 12 = 300 sq m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 6,
+   "answer": "60 m",
+   "logic": "Perimeter = 2 x (length + breadth) = 2 x (20 + 10) = 60 m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 7,
+   "answer": "60 cm",
+   "logic": "Perimeter = 2 x (length + breadth) = 2 x (18 + 12) = 60 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 8,
+   "answer": "48 sq cm",
+   "logic": "Area = half of base x height = (12 x 8) / 2 = 48 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 9,
+   "answer": "150 sq cm",
+   "logic": "Area = half of base x height = (20 x 15) / 2 = 150 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 10,
+   "answer": "154 sq cm",
+   "logic": "Area = pi r squared = (22/7) x 7 x 7 = 154 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 11,
+   "answer": "44 cm",
+   "logic": "Circumference = 2 pi r = 2 x (22/7) x 7 = 44 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 12,
+   "answer": "616 sq cm",
+   "logic": "Area = pi r squared = (22/7) x 14 x 14 = 616 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 13,
+   "answer": "44 cm",
+   "logic": "Circumference = pi d = (22/7) x 14 = 44 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 14,
+   "answer": "60 sq cm",
+   "logic": "Area = base x height = 12 x 5 = 60 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 15,
+   "answer": "120 sq m",
+   "logic": "Area = base x height = 15 x 8 = 120 sq m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 16,
+   "answer": "32 sq cm",
+   "logic": "Area = half of (sum of parallel sides) x height = (10 + 6) x 4 / 2 = 32 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 17,
+   "answer": "50 sq cm",
+   "logic": "Area = half of (sum of parallel sides) x height = (12 + 8) x 5 / 2 = 50 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 18,
+   "answer": "64 cubic cm",
+   "logic": "Volume = side cubed = 4 x 4 x 4 = 64 cubic cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 19,
+   "answer": "125 cubic cm",
+   "logic": "Volume = side cubed = 5 x 5 x 5 = 125 cubic cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 20,
+   "answer": "54 sq cm",
+   "logic": "Total surface area = 6 x side squared = 6 x 3 x 3 = 54 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 21,
+   "answer": "216 sq cm",
+   "logic": "Total surface area = 6 x side squared = 6 x 6 x 6 = 216 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 22,
+   "answer": "120 cubic cm",
+   "logic": "Volume = length x breadth x height = 8 x 5 x 3 = 120 cubic cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 23,
+   "answer": "240 cubic cm",
+   "logic": "Volume = length x breadth x height = 10 x 6 x 4 = 240 cubic cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 24,
+   "answer": "184 sq cm",
+   "logic": "Surface area = 2(lb + bh + hl) = 2(40 + 20 + 32) = 184 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 25,
+   "answer": "1540 cubic cm",
+   "logic": "Volume = pi r squared h = (22/7) x 7 x 7 x 10 = 1540 cubic cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 26,
+   "answer": "440 sq cm",
+   "logic": "Curved surface area = 2 pi r h = 2 x (22/7) x 7 x 10 = 440 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 27,
+   "answer": "400 sq m",
+   "logic": "Area = side x side = 20 x 20 = 400 sq m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 28,
+   "answer": "10 m",
+   "logic": "Side = perimeter / 4 = 40 / 4 = 10 m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 29,
+   "answer": "13 m",
+   "logic": "Side = square root of area = square root of 169 = 13 m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 30,
+   "answer": "15 m",
+   "logic": "Length = area / breadth = 120 / 8 = 15 m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 31,
+   "answer": "12 m",
+   "logic": "Breadth = area / length = 180 / 15 = 12 m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 32,
+   "answer": "80 m",
+   "logic": "Perimeter = 2 x (length + breadth) = 2 x (25 + 15) = 80 m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 33,
+   "answer": "54 sq cm",
+   "logic": "Area = half of the product of the legs = (9 x 12) / 2 = 54 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 34,
+   "answer": "5 cm",
+   "logic": "Hypotenuse = square root of (9 + 16) = square root of 25 = 5 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 35,
+   "answer": "10 cm",
+   "logic": "Hypotenuse = square root of (36 + 64) = square root of 100 = 10 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 36,
+   "answer": "6.928 sq cm",
+   "logic": "Area = (root 3 / 4) x side squared = (1.732 / 4) x 16 = 6.928 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 37,
+   "answer": "15.588 sq cm",
+   "logic": "Area = (root 3 / 4) x side squared = (1.732 / 4) x 36 = 15.588 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 38,
+   "answer": "1386 sq cm",
+   "logic": "Area = pi r squared = (22/7) x 21 x 21 = 1386 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 39,
+   "answer": "10 cm",
+   "logic": "Radius = diameter / 2 = 20 / 2 = 10 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 40,
+   "answer": "30 cm",
+   "logic": "Diameter = 2 x radius = 2 x 15 = 30 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 41,
+   "answer": "88 cm",
+   "logic": "Circumference = 2 pi r = 2 x (22/7) x 14 = 88 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 42,
+   "answer": "1000 cubic cm",
+   "logic": "Volume = side cubed = 10 x 10 x 10 = 1000 cubic cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 43,
+   "answer": "6 cm",
+   "logic": "Side = cube root of volume = cube root of 216 = 6 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 44,
+   "answer": "600 cubic cm",
+   "logic": "Volume = length x breadth x height = 12 x 10 x 5 = 600 cubic cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 45,
+   "answer": "460 sq cm",
+   "logic": "Surface area = 2(lb + bh + hl) = 2(120 + 50 + 60) = 460 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 46,
+   "answer": "3080 cubic cm",
+   "logic": "Volume = pi r squared h = (22/7) x 7 x 7 x 20 = 3080 cubic cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 47,
+   "answer": "220 sq cm",
+   "logic": "Curved surface area = 2 pi r h = 2 x (22/7) x 7 x 5 = 220 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 48,
+   "answer": "50 sq cm",
+   "logic": "Area = half of the square of the diagonal = (10 x 10) / 2 = 50 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 49,
+   "answer": "6 sqrt(2) cm",
+   "logic": "Diagonal = side x root 2 = 6 root 2 cm, about 8.485 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 50,
+   "answer": "40 sq cm",
+   "logic": "Area = half of the product of the diagonals = (10 x 8) / 2 = 40 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 51,
+   "answer": "60 sq cm",
+   "logic": "Area = half of the product of the diagonals = (12 x 10) / 2 = 60 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 52,
+   "answer": "308 sq cm",
+   "logic": "Area = half of pi r squared = (22/7) x 14 x 14 / 2 = 308 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 53,
+   "answer": "40 m",
+   "logic": "Breadth = 96 / 12 = 8 m, so perimeter = 2 x (12 + 8) = 40 m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 54,
+   "answer": "36 cm",
+   "logic": "Side = square root of 81 = 9 cm, so perimeter = 4 x 9 = 36 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 55,
+   "answer": "256 sq cm",
+   "logic": "Side = 64 / 4 = 16 cm, so area = 16 x 16 = 256 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 56,
+   "answer": "14 cm",
+   "logic": "r squared = 616 x 7 / 22 = 196, so r = 14 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 57,
+   "answer": "5 cm",
+   "logic": "Height = 240 / (8 x 6) = 240 / 48 = 5 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 58,
+   "answer": "112 sq m",
+   "logic": "Four walls = 2 x (length + breadth) x height = 2 x (8 + 6) x 4 = 112 sq m; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 59,
+   "answer": "8 cm",
+   "logic": "Height = 2 x area / base = (2 x 64) / 16 = 8 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 60,
+   "answer": "8 cm",
+   "logic": "Height = 2 x area / (sum of parallel sides) = 120 / 15 = 8 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 61,
+   "answer": "600 sq cm",
+   "logic": "Total surface area = 6 x side squared = 6 x 10 x 10 = 600 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 62,
+   "answer": "625 sq cm",
+   "logic": "Area = side x side = 25 x 25 = 625 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 63,
+   "answer": "100 cm",
+   "logic": "Perimeter = 2 x (length + breadth) = 2 x (30 + 20) = 100 cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 64,
+   "answer": "27 cubic cm",
+   "logic": "Volume = side cubed = 3 x 3 x 3 = 27 cubic cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  },
+  {
+   "q": 65,
+   "answer": "70 sq cm",
+   "logic": "Area = half of base x height = (14 x 10) / 2 = 70 sq cm; recomputed in Python with pi = 22/7 and sqrt(3) = 1.732, and matched to the keyed option (tolerance 0.01 for rounded answers); derived before the key was read"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 59,
+   "was": "the stem asked for the area of a triangle whose base is 16 cm and area is 64 sq cm - it asked for the number it had already given, while the options were heights",
+   "now": "the height of a triangle whose base is 16 cm and area is 64 sq cm, keyed to 8 cm",
+   "why": "the stem must ask for the unknown"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese unit glosses added to all 264 options",
+   "why": "every option carried a Latin unit only",
+   "source_note": "unit names transliterated: sq m -> বৰ্গ মি., sq cm -> বৰ্গ ছে.মি., cubic cm -> ঘন ছে.মি., cm -> ছে.মি., m -> মি."
+  }
+ ]
+}

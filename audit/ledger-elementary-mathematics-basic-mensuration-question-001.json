@@ -1,0 +1,53 @@
+{
+ "batch": 735,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/basic-mensuration/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 66 items with q.en/as, four options, correct and explanation.en/as. Every item is a formula, so the whole file was recomputed rather than cited",
+ "mode": "66-item mensuration drill. Every item recomputed in Python with pi = 22/7 and sqrt(3) = 1.732 and compared with the keyed option (66/66, rounded answers within 0.01). A second pass looked for two things recomputation cannot see: a stem that asks for the quantity it already gives, and options that only differ by unit",
+ "summary": {
+  "scanned": 66,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 1,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 66,
+  "already_correct": 66,
+  "removed": 0,
+  "rebalanced": 9,
+  "blind_reaudit": "66/66 recomputed from the stem alone, and a fresh sample of 21 with seed 735 matched 21/21",
+  "gate": "PASS 66/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A18 B17 C16 D15, longest run 4",
+   "after": "A17 B17 C16 D16, longest run 1"
+  },
+  "removal": "66->66, 0 questions/options removed",
+  "parity": "264 option glosses translated (sq m, sq cm, cubic cm, cm, m into বৰ্গ মি., বৰ্গ ছে.মি., ঘন ছে.মি., ছে.মি., মি.) - every one of the 66 questions failed LANG.option_0_untranslated before this",
+  "verified_rows": 66,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 66 - correct for a formula drill",
+  "unverified": "no claim rests on a source"
+ },
+ "defects": [
+  {
+   "q": 59,
+   "kind": "stem asks for what it already gives",
+   "was": "The area of a triangle whose base is 16 cm and area is 64 sq cm is - and the four options were heights (6, 7, 10, 8 cm)",
+   "now": "The height of a triangle whose base is 16 cm and area is 64 sq cm, keyed to 8 cm",
+   "why": "the stem must ask for the unknown, and the options must be that unknown"
+  }
+ ],
+ "notes": [
+  "**No wrong key.** 66/66 recomputed: squares, rectangles, triangles, parallelograms, trapezia, circles with pi = 22/7, cubes, cuboids, cylinders, rhombi, semicircles, Pythagoras and the two equilateral-triangle items with sqrt(3) = 1.732.",
+  "**Q59 was broken**: it asked for the area of a triangle whose base is 16 cm *and area is 64 sq cm* - the number was already in the stem - while all four options were heights. The stem now asks for the height.",
+  "**The whole file failed parity**: every option was Latin-only (144 sq m, 44 cm, 1000 cubic cm). All 264 glosses now carry Assamese units.",
+  "**A near-miss trap was left standing on purpose**: Q36 offers both 6.928 sq m and 6.928 sq cm. The stem gives the side in centimetres, so sq cm is the only right unit and the other is a genuine unit-error distractor, not a second answer.",
+  "**Positions**: 18/17/16/15 with a run of four became 17/17/16/16 with no run longer than one."
+ ]
+}
