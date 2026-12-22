@@ -1,0 +1,35 @@
+{
+ "batch": 832,
+ "file": "data/exams/assam-police-si/elementary-mathematics/average/question-001.json",
+ "slug": "assam-police-si-average",
+ "date": "2026-12-22",
+ "schema": "dict with questions[20], averages",
+ "mode": "All 20 questions solved independently. Every total was recomputed rather than trusted: the five numbers average 15; the first five even numbers average 6; (n+1)/2 = 15 gives n = 29; the squares 1 to 10 average 38.5; 1 to 20 averages 10.5; the first ten even numbers average 11; 330 minus 40 over ten is 29; 300 runs to 385 needs 85; the weighted mark is 3300 over 50, that is 66; the two-speed journey is 120 km in three hours, 40; adding 5 raises the mean to 30; tripling raises it to 36; 19 20 21 gives 21; 20 to 28 gives 28; the double-counted sixth result is 30; the remaining ten average 14; the double-counted fourth is 40; the misread 53 against 35 is 13.2; 1 to 100 averages 50.5; the first twenty average 10.5.",
+ "summary": {
+  "scanned": 20,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 20,
+  "rebalanced": "none needed, already A6 B4 C5 D5",
+  "gate": "audit_file 20/20 PASS after all twenty explanations were rewritten and nine Assamese ones were extended past the threshold",
+  "positions": {
+   "before": "A6 B4 C5 D5",
+   "after": "A6 B4 C5 D5"
+  },
+  "removal": "20->20"
+ },
+ "defects": [],
+ "notes": [
+  "**Zero wrong keys in twenty questions**, and this file's distractors are built to catch a careless solver: 45 km/h instead of 40 for the average speed, 30 instead of 29 after removing a number above the mean.",
+  "**Nine Assamese explanations fell under the hundred-character line** even after being rewritten, so each got one more item-specific sentence.",
+  "**The double-counting pattern appears twice** (Q14, Q16): the two halves overlap by one term, and finding that term is the whole question."
+ ]
+}
