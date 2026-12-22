@@ -1,0 +1,43 @@
+{
+  "batch": 702,
+  "file": "data/exam-mock-sets/extra/dhs-dme-grade-4/basic-mathematics/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; arithmetic items with numeric and rupee options",
+  "mode": "60-question arithmetic deep check: every key recomputed from the stem before the key was read, plus a blind re-audit of 21 shuffled items",
+  "summary": {
+    "scanned": 60,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 4,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 4,
+    "factual_wrong": 0,
+    "structural_fixes": 4,
+    "total_corrections": 4,
+    "explanation_rewrites": 60,
+    "already_correct": 56,
+    "removed": 0,
+    "rebalanced": 48,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 60/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A8 B14 C26 D12, longest run 3",
+      "after": "A15 B15 C15 D15, longest run 1"
+    },
+    "removal": "60->60, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits; numeric options carry the same numeral in both languages",
+    "deep_check": "0 OK, 0 ANSWER, 0 QUOTE, 60 NOENTRY by design (arithmetic, no external claim)",
+    "verified_rows": 60,
+    "verified_quotes": "no quote to check; 0 MISS/PART/ERR",
+    "unverified": "none"
+  },
+  "notes": [
+    "Zero wrong keys, and this is a proved zero: all 60 were recomputed from the stem. Sample proofs: Q3 5000 x 8 x 3 / 100 = 1200; Q13 doubling in 10 years means 100/10 = 10 per cent; Q28 1000 x (1.1^2 - 1) = 210; Q31 7 workers in 10 days become 14 workers in 5; Q33 800 x 100 / (4000 x 4) = 5 per cent; Q40 180 / 0.9 = 200; Q46 800 / 0.8 = 1000; Q55 40 / 5 x 3 = 24; Q58 960 x 100 / (8000 x 2) = 6 per cent.",
+    "Four structural fixes. Q25 had two correct options, because 1/2 and 5/10 both equal 0.5; the stem now asks for the fraction in its lowest terms, so 1/2 is the only answer. Q39 and Q45 tripped rule A as substring false positives that were still real defects: 'Rs 200' sat inside the stem's 'Rs 2000' and 'Rs 500' inside 'Rs 5000', so the figures were changed and the keys recomputed (Rs 400 and Rs 1000). Q48 tripped rule C because 1320 and 1100 read as years, so the item now becomes Rs 720 in 2 years at 10 per cent with a principal of Rs 600.",
+    "All 60 explanations were rewritten: every one opened under the length floor and 44 repeated the answer inside 100 characters. Each now shows the working, names the answer and adds a rule of thumb such as 'profit per cent is always counted on the cost price'.",
+    "48 questions had their options reordered for position balance; the file now reads A15 B15 C15 D15 with no run longer than one."
+  ]
+}
