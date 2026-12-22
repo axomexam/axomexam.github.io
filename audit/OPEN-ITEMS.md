@@ -20,7 +20,8 @@ Nothing in this file is closed by saying it is closed. Every line names a number
 ### 2. `adre-grade-3/.../rivers-mountains-states` — 380 items
 - explanation gate: **PASS 380/380** (batch 800)
 - crosscheck: **A0 C0 E0 F0 G0** (last flag was Q90, answer in stem, now the Bansagar item)
-- **still open: 25 reverse-duplicate pairs, and items 45–380 not yet read fact by fact**
+- duplicate pairs: **56 -> 2** (batches 796-801)
+- **still open: items 45–380 not yet read fact by fact**
 
 ## Rule this register exists to enforce
 
