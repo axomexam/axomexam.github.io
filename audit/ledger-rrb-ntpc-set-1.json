@@ -1,0 +1,137 @@
+{
+ "batch": 717,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-1.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items (id, q en/as, options en/as or fig, correct, explanation en/as, some with a stem fig)",
+ "mode": "100-question deep check on a mixed mock set: 35 static and current-affairs items proved with a verbatim Wikipedia quote, 6 figure items solved from the SVG geometry (two cube nets parsed from cell coordinates, a 4x3 pattern grid, a 3x3 Latin square, a segment count, an embedded-figure check), 59 arithmetic and reasoning items recomputed by formula or enumeration. Every answer was derived before the keyed index was read",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 1,
+  "unsourced_claim": 1,
+  "wrong_figure": 1,
+  "structural": 9,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 12,
+  "factual_wrong": 1,
+  "structural_fixes": 9,
+  "total_corrections": 12,
+  "explanation_rewrites": 88,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 71,
+  "blind_reaudit": "100/100: the whole set was solved with the options shuffled and the key hidden; the one disagreement was Q9, where the key was wrong",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A32 B16 C23 D29, longest run 3",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "68 option glosses added (units, directions, relations, keyboard shortcuts, word orders); Assamese digits kept in ASCII",
+  "verified_rows": 100,
+  "verified_quotes": 35,
+  "deep_check": "OK 35, QUOTE 0, ANSWER 0, NOENTRY 65 (the arithmetic and reasoning items carry no source field by design)",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [
+  {
+   "q": 9,
+   "kind": "wrong key",
+   "was": "44th Amendment",
+   "now": "43rd Amendment",
+   "source": "https://en.wikipedia.org/wiki/Forty-third_Amendment_of_the_Constitution_of_India",
+   "quote": "The bill sought to amend Articles 145, 228 and 366, and omit Articles 31D, 32A, 131A, 144A, 226A and 228A of the Constitution.",
+   "why": "those are the articles the 42nd inserted to bar the courts from testing central laws; the 44th undid other 42nd changes (property right, term of the Lok Sabha) and did not restore judicial review"
+  },
+  {
+   "q": 48,
+   "kind": "no option matched the arithmetic",
+   "was": "amount 4,480 at 12% for 2 years gives a principal of 3,612.90, which no option carried",
+   "now": "amount 4,340, so the principal is exactly 3,500, the keyed option",
+   "why": "3500 x 1.24 is 4340"
+  },
+  {
+   "q": 35,
+   "kind": "qualifier",
+   "was": "asked for the largest tributary of the Ganga; the keyed Yamuna is the largest by length, but the Ghaghara is the largest by volume and was also an option",
+   "now": "asked for the longest tributary",
+   "source": "https://en.wikipedia.org/wiki/Yamuna",
+   "quote": "is the second-largest tributary river of the ganges by discharge and the longest tributary in india.",
+   "why": "the stem had to say which sense of largest it meant"
+  },
+  {
+   "q": 58,
+   "kind": "ambiguous stem",
+   "was": "spends 1/4 and then 1/3 of 120; 1/3 of the remainder gives 60, which was also an option",
+   "now": "1/3 of the original 120, so 50",
+   "why": "one reading only"
+  },
+  {
+   "q": 75,
+   "kind": "two sufficient statements",
+   "was": "statement II said the year is 1900, which settles the question by itself",
+   "now": "statement II says the year is divisible by 100, which does not settle it",
+   "why": "a data-sufficiency item needs exactly one sufficient statement"
+  },
+  {
+   "q": 20,
+   "kind": "answer printed in stem",
+   "was": "the answer Bina was named in the stem",
+   "now": "friends are A to E, answer E",
+   "why": "crosscheck rule A"
+  },
+  {
+   "q": 31,
+   "kind": "answer printed in stem",
+   "was": "the stem listed the steps in the answer order",
+   "now": "the stem lists them scrambled",
+   "why": "crosscheck rule A"
+  },
+  {
+   "q": 34,
+   "kind": "answer printed in stem",
+   "was": "lithium-ion in the stem printed the answer",
+   "now": "the stem asks for the metal in phone batteries",
+   "why": "crosscheck rule A"
+  },
+  {
+   "q": 37,
+   "kind": "answer printed in stem",
+   "was": "20 m height with a 45 degree depression made the answer equal to a number in the stem",
+   "now": "25 m and 30 degrees, answer 25 sqrt 3 m",
+   "why": "crosscheck rule A"
+  },
+  {
+   "q": 70,
+   "kind": "answer printed in stem",
+   "was": "the keyed conclusion repeated premise I word for word",
+   "now": "the keyed conclusion is the conversion, some birds are sparrows",
+   "why": "crosscheck rule A and a real syllogism"
+  },
+  {
+   "q": 43,
+   "kind": "unsourced label",
+   "was": "the stem rested on the epithet wise fool, which the article does not carry",
+   "now": "the stem names two verifiable acts, the capital moved to Daulatabad and token currency",
+   "source": "https://en.wikipedia.org/wiki/Muhammad_bin_Tughluq",
+   "quote": "during the reign of muhammad bin tughlaq (1325-1351 ce",
+   "why": "same answer, evidence that exists"
+  },
+  {
+   "q": 83,
+   "kind": "option wording",
+   "was": "The Pala kingdom, while the source calls it the Pala Empire",
+   "now": "The Pala Empire",
+   "why": "the option now matches the name the source uses"
+  }
+ ],
+ "notes": [
+  "**One wrong key in 100, and it was a near neighbour: 44th for 43rd.** The two amendments sit next to each other in the same year and both undid parts of the Emergency-era 42nd. The 43rd repealed the six articles that had barred the courts; the 44th restored the right to property as a legal right and cut the Lok Sabha term back to five years. A candidate who knows only that the 44th followed the 42nd would pick the wrong option.",
+  "**Three defects were stems that could be answered without knowing the subject.** Q35 asked for the largest tributary and gave both the largest-by-length and the largest-by-volume river as options. Q58 divided 120 twice in a way that reads two ways, and both readings were options. Q75's second statement settled the leap-year question by itself, so two options were defensible.",
+  "**Five stems printed their own answer**: a person named in the stem (Q20), the ordered list itself (Q31), lithium-ion (Q34), a number reused as the answer (Q37), and a premise restated as the conclusion (Q70).",
+  "The six figure items were solved rather than eyeballed: the two cube nets were parsed from the SVG cell coordinates (a four-face strip puts the first face opposite the third), the 4x3 pattern grid has the triangle moving one column per row, the 3x3 grid is a Latin square, the segment count is three lines, and the embedded figure is the only option whose edges all exist in the drawing.",
+  "88 explanations were rewritten in both languages; 75 questions needed option glosses because units, directions and names had been left in Latin.",
+  "Q48 was the only item where the numbers simply did not work: 4,480 at 12% for two years needs a principal of 3,612.90 and the options were 3,400 to 3,800."
+ ]
+}
