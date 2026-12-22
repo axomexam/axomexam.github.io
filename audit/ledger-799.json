@@ -1,0 +1,38 @@
+{
+ "batch": 799,
+ "file": "data/exams/assam-police/assam-history-geography-culture/assam-history/question-001.json",
+ "date": "2026-12-22",
+ "schema": "409 items, fact-recall",
+ "mode": "Explanation pass for the whole file, then the Assamese-digit rule. Every explanation now names the record the item tests and the three options that belong elsewhere, in both languages. The gate then caught two items whose Assamese text carried Assamese digits (Q278 vintage 1889, Q287 year options) - converted the whole file to ASCII digits, as rule 6 requires.",
+ "summary": {
+  "scanned": 409,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 2,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 2,
+  "explanation_rewrites": 409,
+  "already_correct": 409,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "keys were read and settled in batches 790-793",
+  "gate": "PASS 409/409",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A100 B97 C115 D97",
+  "removal": "409->409",
+  "parity": "ASCII digits throughout"
+ },
+ "corrections": [
+  "409 explanations rebuilt in both languages",
+  "Assamese digits -> ASCII across the file (Q278, Q287 were the flagged two)"
+ ],
+ "notes": [
+  "**The gate caught what I would have missed**: my own Assamese text used Assamese digits for 1889 and the year options. Rule 6 exists for exactly this.",
+  "**File now closed**: keys read end to end (batches 790-793), explanations PASS 409/409, crosscheck A0..G0, nothing removed."
+ ]
+}
