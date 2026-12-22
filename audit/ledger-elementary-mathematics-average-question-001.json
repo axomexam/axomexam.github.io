@@ -1,0 +1,94 @@
+{
+ "batch": 734,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/average/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 62 items (no wrapper object) with q.en/as, four options, correct and explanation.en/as. deep_check.py runs on it but every row is computed rather than cited, so NOENTRY is correct",
+ "mode": "62-item averages drill. Every item recomputed from its own stem with Python fractions and compared with the keyed option (62/62, the four rounded answers checked to two decimals). Then a second pass asked a different question: does any other option also answer the stem under a defensible reading? That found five questions where the zero-based value sat in the options as a marked-wrong choice",
+ "summary": {
+  "scanned": 62,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 7,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 7,
+  "factual_wrong": 0,
+  "structural_fixes": 7,
+  "total_corrections": 7,
+  "explanation_rewrites": 62,
+  "already_correct": 62,
+  "removed": 0,
+  "rebalanced": 23,
+  "blind_reaudit": "62/62 recomputed from the stem alone, and a fresh sample of 21 with seed 734 matched 21/21",
+  "gate": "PASS 62/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A17 B14 C25 D6, longest run 4",
+   "after": "A16 B16 C15 D15, longest run 1"
+  },
+  "removal": "62->62, 0 questions/options removed",
+  "parity": "no gloss needed; every option is a number",
+  "verified_rows": 62,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 62 - correct for a computed drill",
+  "unverified": "no claim rests on a source"
+ },
+ "defects": [
+  {
+   "q": 9,
+   "kind": "answer printed in the stem",
+   "was": "every value is increased by 5, and the keyed option read increases by 5",
+   "now": "the mean of a set is 24, so adding 5 to every value gives 29",
+   "why": "rule A"
+  },
+  {
+   "q": 10,
+   "kind": "answer printed in the stem",
+   "was": "every value is multiplied by 3, and the keyed option read is multiplied by 3",
+   "now": "the mean of a set is 24, so multiplying every value by 3 gives 72",
+   "why": "rule A"
+  },
+  {
+   "q": 15,
+   "kind": "second defensible answer in the options",
+   "was": "the average of 1 to 50, with 24.5 offered for the reading that starts at zero",
+   "now": "the stem writes the series out, so 25.5 is the only answer",
+   "why": "two defensible answers"
+  },
+  {
+   "q": 24,
+   "kind": "second defensible answer in the options",
+   "was": "first 5 multiples of 5, with 12.5 offered for the zero-based reading",
+   "now": "first 5 positive multiples of 5, so 15",
+   "why": "two defensible answers"
+  },
+  {
+   "q": 43,
+   "kind": "second defensible answer in the options",
+   "was": "first 15 natural numbers, with 7 offered for the zero-based reading",
+   "now": "first 15 natural numbers starting from 1, so 8",
+   "why": "two defensible answers"
+  },
+  {
+   "q": 48,
+   "kind": "second defensible answer in the options",
+   "was": "first 20 multiples of 3, with 30 offered for the zero-based reading",
+   "now": "first 20 positive multiples of 3, so 31.5",
+   "why": "two defensible answers"
+  },
+  {
+   "q": 54,
+   "kind": "second defensible answer in the options",
+   "was": "first 25 natural numbers, with 12 offered for the zero-based reading",
+   "now": "first 25 natural numbers starting from 1, so 13",
+   "why": "two defensible answers"
+  }
+ ],
+ "notes": [
+  "**No wrong key, but five questions had a second right answer sitting in the options.** Q15, Q24, Q43, Q48 and Q54 all turn on whether the series starts at 0 or at 1, and in each the zero-based value was offered as a marked-wrong choice (24.5, 12.5, 7, 30, 12). The arithmetic key was the conventional one, yet a student who read the stem the other way would be marked wrong for a defensible answer, so the stems now fix the starting point.",
+  "**Q9 and Q10 printed their own answer**: the stem named the operation and the keyed option restated it. Both are now numeric (mean 24, add 5 gives 29; mean 24, multiply by 3 gives 72).",
+  "**62/62 recomputed**: the four non-integer keys (26.67, 49.09, 73.33, 6.83) are correctly rounded to two decimals, which is why a strict equality test first flagged them and a 0.005 tolerance cleared them.",
+  "**Positions were badly skewed**: C held 25 of 62 and D only 6, with a run of 4. The file is now 16/16/15/15 with no run longer than one."
+ ]
+}

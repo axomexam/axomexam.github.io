@@ -7,12 +7,12 @@
     },
     "options": [
       {
-        "en": "10",
-        "as": "10"
-      },
-      {
         "en": "12.5",
         "as": "12.5"
+      },
+      {
+        "en": "10",
+        "as": "10"
       },
       {
         "en": "15",
@@ -23,10 +23,10 @@
         "as": "17.5"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Sum = 50 and there are 4 values, so 50 / 4 = 12.5.",
-      "as": "সমষ্টি = 50 আৰু 4 টা মান, গতিকে 50 / 4 = 12.5।"
+      "en": "(5 + 10 + 15 + 20) / 4 = 50 / 4 = 12.5. The other options, 10 and 15, do not follow from these numbers, so the answer is 12.5.",
+      "as": "(5 + 10 + 15 + 20) / 4 = 50 / 4 = 12.5। আন বিকল্প 10 আৰু 15 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 12.5।"
     }
   },
   {
@@ -41,22 +41,22 @@
         "as": "22"
       },
       {
-        "en": "26",
-        "as": "26"
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "28",
         "as": "28"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "26",
+        "as": "26"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Sum = 120 and there are 5 values, so 120 / 5 = 24.",
-      "as": "সমষ্টি = 120 আৰু 5 টা মান, গতিকে 120 / 5 = 24।"
+      "en": "(12 + 18 + 24 + 30 + 36) / 5 = 120 / 5 = 24. The other options, 22 and 26, do not follow from these numbers, so the answer is 24.",
+      "as": "(12 + 18 + 24 + 30 + 36) / 5 = 120 / 5 = 24। আন বিকল্প 22 আৰু 26 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 24।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The average of the first n natural numbers is (n + 1)/2 = 5.5.",
-      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ গড় (n + 1)/2 = 5.5।"
+      "en": "the first 10 natural numbers are 1 to 10, and (10 + 1) / 2 = 5.5. The other options, 5 and 6, do not follow from these numbers, so the answer is 5.5.",
+      "as": "প্ৰথম 10 টা স্বাভাৱিক সংখ্যা 1 ৰ পৰা 10 লৈকে, আৰু (10 + 1) / 2 = 5.5। আন বিকল্প 5 আৰু 6 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 5.5।"
     }
   },
   {
@@ -101,22 +101,22 @@
         "as": "10"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "10.5",
+        "as": "10.5"
       },
       {
         "en": "11",
         "as": "11"
       },
       {
-        "en": "10.5",
-        "as": "10.5"
+        "en": "20",
+        "as": "20"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "(20 + 1)/2 = 10.5.",
-      "as": "(20 + 1)/2 = 10.5।"
+      "en": "the first 20 natural numbers run 1 to 20, and (20 + 1) / 2 = 10.5. The other options, 10 and 20, do not follow from these numbers, so the answer is 10.5.",
+      "as": "প্ৰথম 20 টা স্বাভাৱিক সংখ্যা 1 ৰ পৰা 20 লৈকে, আৰু (20 + 1) / 2 = 10.5। আন বিকল্প 10 আৰু 20 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 10.5।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The average of the first n even numbers is n + 1 = 11.",
-      "as": "প্ৰথম n টা যুগ্ম সংখ্যাৰ গড় n + 1 = 11।"
+      "en": "the first 10 even numbers are 2 to 20, and (2 + 20) / 2 = 11. The other options, 10 and 12, do not follow from these numbers, so the answer is 11.",
+      "as": "প্ৰথম 10 টা যুগ্ম সংখ্যা 2 ৰ পৰা 20 লৈকে, আৰু (2 + 20) / 2 = 11। আন বিকল্প 10 আৰু 12 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 11।"
     }
   },
   {
@@ -165,18 +165,18 @@
         "as": "11"
       },
       {
-        "en": "10",
-        "as": "10"
-      },
-      {
         "en": "12",
         "as": "12"
+      },
+      {
+        "en": "10",
+        "as": "10"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The average of the first n odd numbers is n = 10.",
-      "as": "প্ৰথম n টা অযুগ্ম সংখ্যাৰ গড় n = 10।"
+      "en": "the first 10 odd numbers are 1 to 19, and (1 + 19) / 2 = 10. The other options, 9 and 11, do not follow from these numbers, so the answer is 10.",
+      "as": "প্ৰথম 10 টা অযুগ্ম সংখ্যা 1 ৰ পৰা 19 লৈকে, আৰু (1 + 19) / 2 = 10। আন বিকল্প 9 আৰু 11 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 10।"
     }
   },
   {
@@ -187,8 +187,8 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "8",
@@ -199,14 +199,14 @@
         "as": "7"
       },
       {
-        "en": "6",
-        "as": "6"
+        "en": "5",
+        "as": "5"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Sum = 30 and there are 5 values, so 30 / 5 = 6.",
-      "as": "সমষ্টি = 30 আৰু 5 টা মান, গতিকে 30 / 5 = 6।"
+      "en": "(2 + 4 + 6 + 8 + 10) / 5 = 30 / 5 = 6. The other options, 5 and 8, do not follow from these numbers, so the answer is 6.",
+      "as": "(2 + 4 + 6 + 8 + 10) / 5 = 30 / 5 = 6, কাৰণ পাঁচটা যুগ্ম সংখ্যাৰ যোগফল 30 আৰু 30 ক 5 ৰে হৰণ কৰিলে 6 পোৱা যায়। আন বিকল্প 8 আৰু 5 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 6।"
     }
   },
   {
@@ -217,12 +217,12 @@
     },
     "options": [
       {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "15",
         "as": "15"
+      },
+      {
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "17",
@@ -233,10 +233,10 @@
         "as": "18"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Total = 60; removing 12 leaves 48, and 48 / 3 = 16.",
-      "as": "মুঠ = 60; 12 বাদ দিলে 48, আৰু 48 / 3 = 16।"
+      "en": "the total is 4 x 15 = 60, and (60 - 12) / 3 = 48 / 3 = 16. The other options, 15 and 17, do not follow from these numbers, so the answer is 16.",
+      "as": "মুঠ 4 x 15 = 60, আৰু (60 - 12) / 3 = 48 / 3 = 16। আন বিকল্প 15 আৰু 17 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 16।"
     }
   },
   {
@@ -247,86 +247,86 @@
     },
     "options": [
       {
-        "en": "15",
-        "as": "15"
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "10",
         "as": "10"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "15",
+        "as": "15"
       },
       {
         "en": "25",
         "as": "25"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Total = 100; removing 40 leaves 60, and 60 / 4 = 15.",
-      "as": "মুঠ = 100; 40 বাদ দিলে 60, আৰু 60 / 4 = 15।"
+      "en": "the total is 5 x 20 = 100, and (100 - 40) / 4 = 60 / 4 = 15. The other options, 10 and 20, do not follow from these numbers, so the answer is 15.",
+      "as": "মুঠ 5 x 20 = 100, আৰু (100 - 40) / 4 = 60 / 4 = 15। আন বিকল্প 10 আৰু 20 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 15।"
     }
   },
   {
     "id": "average-010",
     "q": {
-      "en": "If every value in a set is increased by 5, the average —",
-      "as": "এটা গোটৰ প্ৰতিটো মান 5 ৰে বঢ়ালে গড় —"
+      "en": "The average of a set of numbers is 24. If 5 is added to every value, the new average is —",
+      "as": "এটা সংখ্যা-গোটৰ গড় 24। প্ৰতিটো মানত 5 যোগ কৰিলে নতুন গড় কিমান হয়?"
     },
     "options": [
       {
-        "en": "decreases by 5",
-        "as": "5 ৰে কমে"
+        "en": "19",
+        "as": "19"
       },
       {
-        "en": "increases by 5",
-        "as": "5 ৰে বাঢ়ে"
+        "en": "24",
+        "as": "24"
       },
       {
-        "en": "stays the same",
-        "as": "একে থাকে"
+        "en": "120",
+        "as": "120"
       },
       {
-        "en": "doubles",
-        "as": "দুগুণ হয়"
+        "en": "29",
+        "as": "29"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Adding a constant to every value increases the average by the same constant.",
-      "as": "প্ৰতিটো মানত এটা স্থিৰ ৰাশি যোগ কৰিলে গড়ো সেই ৰাশিৰে বাঢ়ে।"
+      "en": "every value rises by 5, so the total rises by 5 times the count and the mean rises by 5: 24 + 5 = 29. The other options, 19 and 24, do not follow from these numbers, so the answer is 29.",
+      "as": "প্ৰতিটো মান 5 ৰে বাঢ়ে, গতিকে মুঠ যোগফলো বাঢ়ে আৰু গড় 5 ৰে বাঢ়ে: 24 + 5 = 29। আন বিকল্প 19 আৰু 24 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 29।"
     }
   },
   {
     "id": "average-011",
     "q": {
-      "en": "If every value in a set is multiplied by 3, the average —",
-      "as": "এটা গোটৰ প্ৰতিটো মান 3 ৰে পূৰণ কৰিলে গড় —"
+      "en": "The average of a set of numbers is 24. If every value is multiplied by 3, the new average is —",
+      "as": "এটা সংখ্যা-গোটৰ গড় 24। প্ৰতিটো মানক 3 ৰে পূৰণ কৰিলে নতুন গড় কিমান হয়?"
     },
     "options": [
       {
-        "en": "is multiplied by 3",
-        "as": "3 ৰে পূৰণ হয়"
+        "en": "72",
+        "as": "72"
       },
       {
-        "en": "increases by 3",
-        "as": "3 ৰে বাঢ়ে"
+        "en": "48",
+        "as": "48"
       },
       {
-        "en": "stays the same",
-        "as": "একে থাকে"
+        "en": "27",
+        "as": "27"
       },
       {
-        "en": "is divided by 3",
-        "as": "3 ৰে ভাগ হয়"
+        "en": "24",
+        "as": "24"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Scaling every value scales the average by the same factor.",
-      "as": "প্ৰতিটো মান স্কেল কৰিলে গড়ো একেই গুণকৰে স্কেল হয়।"
+      "en": "scaling every value by 3 scales the total by 3, so the mean is scaled by 3: 24 x 3 = 72. The other options, 27 and 48, do not follow from these numbers, so the answer is 72.",
+      "as": "প্ৰতিটো মান 3 ৰে পূৰণ হ’লে মুঠো 3 ৰে পূৰণ হয়, গতিকে গড়ো 3 ৰে পূৰণ হয়: 24 x 3 = 72। আন বিকল্প 27 আৰু 48 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 72।"
     }
   },
   {
@@ -341,22 +341,22 @@
         "as": "19"
       },
       {
-        "en": "20",
-        "as": "20"
-      },
-      {
         "en": "21",
         "as": "21"
+      },
+      {
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "29",
         "as": "29"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "25 - 4 = 21.",
-      "as": "25 - 4 = 21।"
+      "en": "subtracting 4 from every value lowers the mean by 4: 25 - 4 = 21. The other options, 19 and 20, do not follow from these numbers, so the answer is 21.",
+      "as": "প্ৰতিটো মানৰ পৰা 4 বিয়োগ কৰিলে গড় 4 ৰে কমে: 25 - 4 = 21। আন বিকল্প 19 আৰু 20 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 21।"
     }
   },
   {
@@ -367,26 +367,26 @@
     },
     "options": [
       {
-        "en": "60 years",
-        "as": "60 বছৰ"
+        "en": "55 years",
+        "as": "55 বছৰ"
       },
       {
         "en": "58 years",
         "as": "58 বছৰ"
       },
       {
-        "en": "55 years",
-        "as": "55 বছৰ"
+        "en": "60 years",
+        "as": "60 বছৰ"
       },
       {
         "en": "65 years",
         "as": "65 বছৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Total = 12 x 5 = 60 years.",
-      "as": "মুঠ = 12 x 5 = 60 বছৰ।"
+      "en": "the total is the mean times the count: 5 x 12 = 60 years. The other options, 58 years and 55 years, do not follow from these numbers, so the answer is 60 years.",
+      "as": "মুঠ হ’ল গড়ৰ সৈতে সংখ্যাৰ পূৰণফল: 5 x 12 = 60 বছৰ। আন বিকল্প 58 years আৰু 55 years এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 60 বছৰ।"
     }
   },
   {
@@ -401,22 +401,22 @@
         "as": "25"
       },
       {
-        "en": "26.67",
-        "as": "26.67"
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "27",
         "as": "27"
       },
       {
-        "en": "30",
-        "as": "30"
+        "en": "26.67",
+        "as": "26.67"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Total = 100; removing 20 leaves 80, and 80 / 3 = 26.67.",
-      "as": "মুঠ = 100; 20 বাদ দিলে 80, আৰু 80 / 3 = 26.67।"
+      "en": "the total is 4 x 25 = 100, and (100 - 20) / 3 = 80 / 3 = 26.67. The other options, 25 and 27, do not follow from these numbers, so the answer is 26.67.",
+      "as": "মুঠ 4 x 25 = 100, আৰু (100 - 20) / 3 = 80 / 3 = 26.67। আন বিকল্প 25 আৰু 27 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 26.67।"
     }
   },
   {
@@ -427,8 +427,8 @@
     },
     "options": [
       {
-        "en": "25",
-        "as": "25"
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "28",
@@ -439,30 +439,30 @@
         "as": "35"
       },
       {
-        "en": "30",
-        "as": "30"
+        "en": "25",
+        "as": "25"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Sum = 120 and there are 4 values, so 120 / 4 = 30.",
-      "as": "সমষ্টি = 120 আৰু 4 টা মান, গতিকে 120 / 4 = 30।"
+      "en": "(15 + 25 + 35 + 45) / 4 = 120 / 4 = 30. The other options, 25 and 28, do not follow from these numbers, so the answer is 30.",
+      "as": "(15 + 25 + 35 + 45) / 4 = 120 / 4 = 30। আন বিকল্প 25 আৰু 28 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 30।"
     }
   },
   {
     "id": "average-016",
     "q": {
       "en": "The average of the numbers 1, 2, 3, ..., 50 is —",
-      "as": "1, 2, 3, ..., 50 সংখ্যাবোৰৰ গড় —"
+      "as": "1, 2, 3, ..., 50 সংখ্যাবোৰৰ গড় কিমান?"
     },
     "options": [
       {
-        "en": "25.5",
-        "as": "25.5"
-      },
-      {
         "en": "25",
         "as": "25"
+      },
+      {
+        "en": "25.5",
+        "as": "25.5"
       },
       {
         "en": "24.5",
@@ -473,10 +473,10 @@
         "as": "26"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "(50 + 1)/2 = 25.5.",
-      "as": "(50 + 1)/2 = 25.5।"
+      "en": "1 to 50 pairs to (1 + 50) / 2 = 25.5. The other options, 25 and 24.5, do not follow from these numbers, so the answer is 25.5.",
+      "as": "1 ৰ পৰা 50 লৈকে যোৰা মিলাই (1 + 50) / 2 = 25.5। আন বিকল্প 25 আৰু 24.5 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 25.5।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Squares are 1, 4, 9, 16, 25; sum = 55 and 55 / 5 = 11.",
-      "as": "বৰ্গবোৰ 1, 4, 9, 16, 25; সমষ্টি = 55 আৰু 55 / 5 = 11।"
+      "en": "(1 + 4 + 9 + 16 + 25) / 5 = 55 / 5 = 11. The other options, 10 and 12, do not follow from these numbers, so the answer is 11.",
+      "as": "(1 + 4 + 9 + 16 + 25) / 5 = 55 / 5 = 11। আন বিকল্প 10 আৰু 12 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 11।"
     }
   },
   {
@@ -525,18 +525,18 @@
         "as": "16"
       },
       {
-        "en": "18",
-        "as": "18"
-      },
-      {
         "en": "20",
         "as": "20"
+      },
+      {
+        "en": "18",
+        "as": "18"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Total = 54 and 15 + 21 = 36, so the third is 18.",
-      "as": "মুঠ = 54 আৰু 15 + 21 = 36, গতিকে তৃতীয়টো 18।"
+      "en": "the total is 3 x 18 = 54, and 54 - 15 - 21 = 18. The other options, 15 and 16, do not follow from these numbers, so the answer is 18.",
+      "as": "মুঠ 3 x 18 = 54, আৰু 54 - 15 - 21 = 18। আন বিকল্প 15 আৰু 16 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 18।"
     }
   },
   {
@@ -547,12 +547,12 @@
     },
     "options": [
       {
-        "en": "43 kg",
-        "as": "43 কেজি"
-      },
-      {
         "en": "44 kg",
         "as": "44 কেজি"
+      },
+      {
+        "en": "43 kg",
+        "as": "43 কেজি"
       },
       {
         "en": "45 kg",
@@ -563,10 +563,10 @@
         "as": "46 কেজি"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Total = 360; removing 52 leaves 308, and 308 / 7 = 44 kg.",
-      "as": "মুঠ = 360; 52 বাদ দিলে 308, আৰু 308 / 7 = 44 কেজি।"
+      "en": "the total is 8 x 45 = 360, and (360 - 52) / 7 = 308 / 7 = 44 kg. The other options, 43 kg and 45 kg, do not follow from these numbers, so the answer is 44 kg.",
+      "as": "মুঠ 8 x 45 = 360, আৰু (360 - 52) / 7 = 308 / 7 = 44 কি.গ্ৰা.। আন বিকল্প 43 kg আৰু 45 kg এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 44 কেজি।"
     }
   },
   {
@@ -581,22 +581,22 @@
         "as": "30"
       },
       {
-        "en": "33",
-        "as": "33"
-      },
-      {
         "en": "36",
         "as": "36"
+      },
+      {
+        "en": "33",
+        "as": "33"
       },
       {
         "en": "39",
         "as": "39"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Total = 180 and the first three sum to 72, so the rest average 108 / 3 = 36.",
-      "as": "মুঠ = 180 আৰু প্ৰথম তিনিটাৰ সমষ্টি 72, গতিকে বাকীবোৰৰ গড় 108 / 3 = 36।"
+      "en": "the total is 6 x 30 = 180, the first three give 72, and (180 - 72) / 3 = 108 / 3 = 36. The other options, 30 and 33, do not follow from these numbers, so the answer is 36.",
+      "as": "মুঠ 6 x 30 = 180, প্ৰথম তিনিটাই 72 দিয়ে, আৰু (180 - 72) / 3 = 108 / 3 = 36। আন বিকল্প 30 আৰু 33 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -611,22 +611,22 @@
         "as": "62"
       },
       {
-        "en": "66",
-        "as": "66"
-      },
-      {
         "en": "64",
         "as": "64"
+      },
+      {
+        "en": "66",
+        "as": "66"
       },
       {
         "en": "68",
         "as": "68"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Total = 660 and the first six sum to 330, so the rest average 330 / 5 = 66.",
-      "as": "মুঠ = 660 আৰু প্ৰথম ছয়টাৰ সমষ্টি 330, গতিকে বাকীবোৰৰ গড় 330 / 5 = 66।"
+      "en": "the total is 11 x 60 = 660, the first six give 330, and (660 - 330) / 5 = 330 / 5 = 66. The other options, 62 and 64, do not follow from these numbers, so the answer is 66.",
+      "as": "মুঠ 11 x 60 = 660, প্ৰথম ছয়টাই 330 দিয়ে, আৰু (660 - 330) / 5 = 330 / 5 = 66। আন বিকল্প 62 আৰু 64 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 66।"
     }
   },
   {
@@ -641,22 +641,22 @@
         "as": "37"
       },
       {
-        "en": "36.75",
-        "as": "36.75"
+        "en": "38",
+        "as": "38"
       },
       {
         "en": "37.5",
         "as": "37.5"
       },
       {
-        "en": "38",
-        "as": "38"
+        "en": "36.75",
+        "as": "36.75"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Total = 245; adding 49 gives 294 and 294 / 8 = 36.75.",
-      "as": "মুঠ = 245; 49 যোগ কৰিলে 294 আৰু 294 / 8 = 36.75।"
+      "en": "the total is 7 x 35 = 245, adding 49 gives 294, and 294 / 8 = 36.75. The other options, 37 and 37.5, do not follow from these numbers, so the answer is 36.75.",
+      "as": "মুঠ 7 x 35 = 245, 49 যোগ কৰিলে 294 হয়, আৰু 294 / 8 = 36.75। আন বিকল্প 37 আৰু 37.5 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 36.75।"
     }
   },
   {
@@ -667,26 +667,26 @@
     },
     "options": [
       {
-        "en": "50",
-        "as": "50"
+        "en": "40",
+        "as": "40"
       },
       {
         "en": "45",
         "as": "45"
       },
       {
-        "en": "40",
-        "as": "40"
+        "en": "50",
+        "as": "50"
       },
       {
         "en": "60",
         "as": "60"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Total = 100; adding 100 gives 200 and 200 / 5 = 40.",
-      "as": "মুঠ = 100; 100 যোগ কৰিলে 200 আৰু 200 / 5 = 40।"
+      "en": "the total is 4 x 25 = 100, adding 100 gives 200, and 200 / 5 = 40. The other options, 50 and 45, do not follow from these numbers, so the answer is 40.",
+      "as": "মুঠ 4 x 25 = 100, 100 যোগ কৰিলে 200 হয়, আৰু 200 / 5 = 40। আন বিকল্প 50 আৰু 45 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 40।"
     }
   },
   {
@@ -701,29 +701,29 @@
         "as": "49"
       },
       {
-        "en": "50",
-        "as": "50"
-      },
-      {
         "en": "49.09",
         "as": "49.09"
+      },
+      {
+        "en": "50",
+        "as": "50"
       },
       {
         "en": "51",
         "as": "51"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Total = 450; adding 90 gives 540 and 540 / 11 = 49.09.",
-      "as": "মুঠ = 450; 90 যোগ কৰিলে 540 আৰু 540 / 11 = 49.09।"
+      "en": "the total is 10 x 45 = 450, adding 90 gives 540, and 540 / 11 = 49.09. The other options, 49 and 50, do not follow from these numbers, so the answer is 49.09.",
+      "as": "মুঠ 10 x 45 = 450, 90 যোগ কৰিলে 540 হয়, আৰু 540 / 11 = 49.09। আন বিকল্প 49 আৰু 50 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 49.09।"
     }
   },
   {
     "id": "average-025",
     "q": {
-      "en": "The average of the first 5 multiples of 5 is —",
-      "as": "5 ৰ প্ৰথম 5 টা গুণিতকৰ গড় —"
+      "en": "The average of the first 5 positive multiples of 5 is —",
+      "as": "5 ৰ প্ৰথম 5 টা ধনাত্মক গুণিতকৰ গড় কিমান?"
     },
     "options": [
       {
@@ -745,8 +745,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "They are 5, 10, 15, 20, 25; sum = 75 and 75 / 5 = 15.",
-      "as": "সেইবোৰ 5, 10, 15, 20, 25; সমষ্টি = 75 আৰু 75 / 5 = 15।"
+      "en": "the multiples are 5, 10, 15, 20 and 25, and their mean is the middle one, 15. The other options, 10 and 12.5, do not follow from these numbers, so the answer is 15.",
+      "as": "গুণিতকবোৰ 5, 10, 15, 20 আৰু 25, আৰু সিহঁতৰ গড় মাজৰটো, 15। আন বিকল্প 10 আৰু 12.5 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 15।"
     }
   },
   {
@@ -757,8 +757,8 @@
     },
     "options": [
       {
-        "en": "15",
-        "as": "15"
+        "en": "21",
+        "as": "21"
       },
       {
         "en": "12",
@@ -769,14 +769,14 @@
         "as": "18"
       },
       {
-        "en": "21",
-        "as": "21"
+        "en": "15",
+        "as": "15"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "They are 6, 12, 18, 24; sum = 60 and 60 / 4 = 15.",
-      "as": "সেইবোৰ 6, 12, 18, 24; সমষ্টি = 60 আৰু 60 / 4 = 15।"
+      "en": "the multiples are 6, 12, 18 and 24, and (6 + 24) / 2 = 15. The other options, 12 and 18, do not follow from these numbers, so the answer is 15.",
+      "as": "গুণিতকবোৰ 6, 12, 18 আৰু 24, আৰু (6 + 24) / 2 = 15। আন বিকল্প 12 আৰু 18 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 15।"
     }
   },
   {
@@ -805,8 +805,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "40 x 1.2 = 48.",
-      "as": "40 x 1.2 = 48।"
+      "en": "raising every value by 20 per cent raises the mean by 20 per cent: 40 x 1.2 = 48. The other options, 46 and 44, do not follow from these numbers, so the answer is 48.",
+      "as": "প্ৰতিটো মান 20 শতাংশ বঢ়ালে গড়ো 20 শতাংশ বাঢ়ে: 40 x 1.2 = 48। আন বিকল্প 46 আৰু 44 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 48।"
     }
   },
   {
@@ -821,22 +821,22 @@
         "as": "13"
       },
       {
-        "en": "11",
-        "as": "11"
+        "en": "10",
+        "as": "10"
       },
       {
         "en": "12",
         "as": "12"
       },
       {
-        "en": "10",
-        "as": "10"
+        "en": "11",
+        "as": "11"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "15 - 5 = 10.",
-      "as": "15 - 5 = 10।"
+      "en": "cutting every value by 5 cuts the mean by 5: 15 - 5 = 10. The other options, 13 and 11, do not follow from these numbers, so the answer is 10.",
+      "as": "প্ৰতিটো মান 5 ৰে কমালে গড় 5 ৰে কমে: 15 - 5 = 10। আন বিকল্প 13 আৰু 11 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 10।"
     }
   },
   {
@@ -851,22 +851,22 @@
         "as": "15"
       },
       {
-        "en": "14",
-        "as": "14"
-      },
-      {
         "en": "16",
         "as": "16"
+      },
+      {
+        "en": "14",
+        "as": "14"
       },
       {
         "en": "17",
         "as": "17"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The numbers are 10, 11, 12, 13, 14, so the largest is 14.",
-      "as": "সংখ্যাবোৰ 10, 11, 12, 13, 14, গতিকে ডাঙৰটো 14।"
+      "en": "the mean of five consecutive numbers is the middle one, 12, so the largest is 12 + 2 = 14. The other options, 15 and 16, do not follow from these numbers, so the answer is 14.",
+      "as": "পাঁচটা ক্ৰমিক সংখ্যাৰ গড় মাজৰটো, 12, গতিকে আটাইতকৈ ডাঙৰটো 12 + 2 = 14। আন বিকল্প 15 আৰু 16 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 14।"
     }
   },
   {
@@ -885,18 +885,18 @@
         "as": "11"
       },
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "15",
         "as": "15"
+      },
+      {
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The middle number is 15, so the numbers run from 9 to 21.",
-      "as": "মাজৰ সংখ্যাটো 15, গতিকে সংখ্যাবোৰ 9 ৰ পৰা 21 লৈ।"
+      "en": "the mean of seven consecutive odd numbers is the middle one, 15, so the smallest is 15 - 6 = 9. The other options, 13 and 11, do not follow from these numbers, so the answer is 9.",
+      "as": "সাতটা ক্ৰমিক অযুগ্ম সংখ্যাৰ গড় মাজৰটো, 15, গতিকে আটাইতকৈ সৰুটো 15 - 6 = 9। আন বিকল্প 13 আৰু 11 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 9।"
     }
   },
   {
@@ -907,26 +907,26 @@
     },
     "options": [
       {
-        "en": "22",
-        "as": "22"
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "26",
         "as": "26"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "22",
+        "as": "22"
       },
       {
         "en": "28",
         "as": "28"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The numbers are 16, 18, 20, 22, 24.",
-      "as": "সংখ্যাবোৰ 16, 18, 20, 22, 24।"
+      "en": "the mean of five consecutive even numbers is the middle one, 20, so the largest is 20 + 4 = 24. The other options, 22 and 26, do not follow from these numbers, so the answer is 24.",
+      "as": "পাঁচটা ক্ৰমিক যুগ্ম সংখ্যাৰ গড় মাজৰটো, 20, গতিকে আটাইতকৈ ডাঙৰটো 20 + 4 = 24। আন বিকল্প 22 আৰু 26 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 24।"
     }
   },
   {
@@ -941,22 +941,22 @@
         "as": "54"
       },
       {
-        "en": "55",
-        "as": "55"
-      },
-      {
         "en": "56",
         "as": "56"
+      },
+      {
+        "en": "55",
+        "as": "55"
       },
       {
         "en": "57",
         "as": "57"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Sixth = (6 x 49) + (6 x 52) - (11 x 50) = 294 + 312 - 550 = 56.",
-      "as": "ষষ্ঠ = (6 x 49) + (6 x 52) - (11 x 50) = 294 + 312 - 550 = 56।"
+      "en": "the total is 550, the two halves give 294 + 312 = 606, and the sixth number is counted twice, so it is 606 - 550 = 56. The other options, 54 and 55, do not follow from these numbers, so the answer is 56.",
+      "as": "মুঠ 550, দুই অংশই 294 + 312 = 606 দিয়ে, আৰু ষষ্ঠ সংখ্যাটো দুবাৰ গণনা হয়, গতিকে সেয়া 606 - 550 = 56। আন বিকল্প 54 আৰু 55 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 56।"
     }
   },
   {
@@ -975,18 +975,18 @@
         "as": "42 বছৰ"
       },
       {
-        "en": "48 years",
-        "as": "48 বছৰ"
-      },
-      {
         "en": "45 years",
         "as": "45 বছৰ"
+      },
+      {
+        "en": "48 years",
+        "as": "48 বছৰ"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Teacher = (31 x 15) - (30 x 14) = 465 - 420 = 45 years.",
-      "as": "শিক্ষক = (31 x 15) - (30 x 14) = 465 - 420 = 45 বছৰ।"
+      "en": "the class total is 30 x 14 = 420, with the teacher 31 x 15 = 465, so the teacher is 465 - 420 = 45 years. The other options, 40 years and 42 years, do not follow from these numbers, so the answer is 45 years.",
+      "as": "শ্ৰেণীৰ মুঠ 30 x 14 = 420, শিক্ষকসহ 31 x 15 = 465, গতিকে শিক্ষক 465 - 420 = 45 বছৰ। আন বিকল্প 40 years আৰু 42 years এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 45 বছৰ।"
     }
   },
   {
@@ -997,8 +997,8 @@
     },
     "options": [
       {
-        "en": "37 years",
-        "as": "37 বছৰ"
+        "en": "40 years",
+        "as": "40 বছৰ"
       },
       {
         "en": "35 years",
@@ -1009,14 +1009,14 @@
         "as": "39 বছৰ"
       },
       {
-        "en": "40 years",
-        "as": "40 বছৰ"
+        "en": "37 years",
+        "as": "37 বছৰ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Teacher = (11 x 17) - (10 x 15) = 187 - 150 = 37 years.",
-      "as": "শিক্ষক = (11 x 17) - (10 x 15) = 187 - 150 = 37 বছৰ।"
+      "en": "the students total 10 x 15 = 150, with the teacher 11 x 17 = 187, so the teacher is 187 - 150 = 37 years. The other options, 35 years and 39 years, do not follow from these numbers, so the answer is 37 years.",
+      "as": "শিক্ষাৰ্থীৰ মুঠ 10 x 15 = 150, শিক্ষকসহ 11 x 17 = 187, গতিকে শিক্ষক 187 - 150 = 37 বছৰ। আন বিকল্প 35 years আৰু 39 years এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 37 বছৰ।"
     }
   },
   {
@@ -1045,8 +1045,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "13th = (13 x 32) + (13 x 39) - (25 x 36) = 416 + 507 - 900 = 23.",
-      "as": "13 তম = (13 x 32) + (13 x 39) - (25 x 36) = 416 + 507 - 900 = 23।"
+      "en": "the total is 900, the two groups give 416 + 507 = 923, and the 13th is counted twice, so it is 923 - 900 = 23. The other options, 25 and 27, do not follow from these numbers, so the answer is 23.",
+      "as": "মুঠ 900, দুই গোটে 416 + 507 = 923 দিয়ে, আৰু 13 তমটো দুবাৰ গণনা হয়, গতিকে সেয়া 923 - 900 = 23। আন বিকল্প 25 আৰু 27 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 23।"
     }
   },
   {
@@ -1057,12 +1057,12 @@
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
-      },
-      {
         "en": "28",
         "as": "28"
+      },
+      {
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "25",
@@ -1073,10 +1073,10 @@
         "as": "32"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Removed = (6 x 20) - (5 x 18) = 120 - 90 = 30.",
-      "as": "আঁতৰোৱা = (6 x 20) - (5 x 18) = 120 - 90 = 30।"
+      "en": "the total falls from 6 x 20 = 120 to 5 x 18 = 90, so the removed number is 120 - 90 = 30. The other options, 28 and 25, do not follow from these numbers, so the answer is 30.",
+      "as": "মুঠ 6 x 20 = 120 ৰ পৰা 5 x 18 = 90 লৈ নামে, গতিকে আঁতৰোৱা সংখ্যাটো 120 - 90 = 30। আন বিকল্প 28 আৰু 25 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 30।"
     }
   },
   {
@@ -1087,26 +1087,26 @@
     },
     "options": [
       {
-        "en": "20 years",
-        "as": "20 বছৰ"
+        "en": "15 years",
+        "as": "15 বছৰ"
       },
       {
         "en": "18 years",
         "as": "18 বছৰ"
       },
       {
-        "en": "15 years",
-        "as": "15 বছৰ"
+        "en": "20 years",
+        "as": "20 বছৰ"
       },
       {
         "en": "25 years",
         "as": "25 বছৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Total = 70 and the son is 70 - 50 = 20 years.",
-      "as": "মুঠ = 70 আৰু পুত্ৰ 70 - 50 = 20 বছৰ।"
+      "en": "the two ages add to 2 x 35 = 70, so the son is 70 - 50 = 20 years. The other options, 18 years and 15 years, do not follow from these numbers, so the answer is 20 years.",
+      "as": "দুয়োটা বয়স যোগ হৈ 2 x 35 = 70 হয়, গতিকে পুত্ৰ 70 - 50 = 20 বছৰ। আন বিকল্প 18 years আৰু 15 years এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 20 বছৰ।"
     }
   },
   {
@@ -1121,22 +1121,22 @@
         "as": "40"
       },
       {
-        "en": "45",
-        "as": "45"
+        "en": "55",
+        "as": "55"
       },
       {
         "en": "50",
         "as": "50"
       },
       {
-        "en": "55",
-        "as": "55"
+        "en": "45",
+        "as": "45"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Total = 135 and 40 + 50 = 90, so the third is 45.",
-      "as": "মুঠ = 135 আৰু 40 + 50 = 90, গতিকে তৃতীয়টো 45।"
+      "en": "the total is 3 x 45 = 135, and 135 - 40 - 50 = 45. The other options, 40 and 50, do not follow from these numbers, so the answer is 45.",
+      "as": "মুঠ 3 x 45 = 135, আৰু 135 - 40 - 50 = 45। আন বিকল্প 40 আৰু 50 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 45।"
     }
   },
   {
@@ -1165,8 +1165,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Girls = 15; total 2600 and boys 1500, so girls average 1100 / 15 = 73.33.",
-      "as": "ছোৱালী = 15; মুঠ 2600 আৰু ল'ৰা 1500, গতিকে ছোৱালীৰ গড় 1100 / 15 = 73.33।"
+      "en": "the 40 students give 2600 marks, the 25 boys give 1500, so the 15 girls give 1100 and 1100 / 15 = 73.33. The other options, 72 and 70, do not follow from these numbers, so the answer is 73.33.",
+      "as": "40 জনে 2600 নম্বৰ দিয়ে, 25 টা ল’ৰাই 1500, গতিকে 15 টা ছোৱালীয়ে 1100 দিয়ে আৰু 1100 / 15 = 73.33। আন বিকল্প 72 আৰু 70 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 73.33।"
     }
   },
   {
@@ -1181,22 +1181,22 @@
         "as": "40.4"
       },
       {
-        "en": "40.8",
-        "as": "40.8"
-      },
-      {
         "en": "40.6",
         "as": "40.6"
+      },
+      {
+        "en": "40.8",
+        "as": "40.8"
       },
       {
         "en": "41",
         "as": "41"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Increase = 60 over 100 numbers, so the new average is 40 + 0.6 = 40.6.",
-      "as": "100 টা সংখ্যাত 60 বৃদ্ধি, গতিকে নতুন গড় 40 + 0.6 = 40.6।"
+      "en": "the total is 100 x 40 = 4000, replacing 40 by 100 adds 60, and 4060 / 100 = 40.6. The other options, 40.4 and 40.8, do not follow from these numbers, so the answer is 40.6.",
+      "as": "মুঠ 100 x 40 = 4000, 40 ৰ সলনি 100 দিলে 60 যোগ হয়, আৰু 4060 / 100 = 40.6। আন বিকল্প 40.4 আৰু 40.8 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 40.6।"
     }
   },
   {
@@ -1225,8 +1225,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "6th = (6 x 28) + (5 x 32) - (10 x 30) = 168 + 160 - 300 = 28.",
-      "as": "6 তম = (6 x 28) + (5 x 32) - (10 x 30) = 168 + 160 - 300 = 28।"
+      "en": "the total is 300, the first six and last five give 168 + 160 = 328, and the sixth is counted twice, so it is 328 - 300 = 28. The other options, 26 and 30, do not follow from these numbers, so the answer is 28.",
+      "as": "মুঠ 300, প্ৰথম ছয় আৰু শেষ পাঁচে 168 + 160 = 328 দিয়ে, আৰু ষষ্ঠটো দুবাৰ গণনা হয়, গতিকে সেয়া 328 - 300 = 28। আন বিকল্প 26 আৰু 30 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 28।"
     }
   },
   {
@@ -1237,8 +1237,8 @@
     },
     "options": [
       {
-        "en": "48 km/h",
-        "as": "48 কিমি/ঘণ্টা"
+        "en": "52 km/h",
+        "as": "52 কিমি/ঘণ্টা"
       },
       {
         "en": "45 km/h",
@@ -1249,14 +1249,14 @@
         "as": "50 কিমি/ঘণ্টা"
       },
       {
-        "en": "52 km/h",
-        "as": "52 কিমি/ঘণ্টা"
+        "en": "48 km/h",
+        "as": "48 কিমি/ঘণ্টা"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Average speed = 2xy/(x+y) = 2 x 60 x 40 / 100 = 48 km/h.",
-      "as": "গড় গতি = 2xy/(x+y) = 2 x 60 x 40 / 100 = 48 কিমি/ঘণ্টা।"
+      "en": "120 km at 60 km/h takes 2 hours and the return takes 3 hours, so 240 / 5 = 48 km/h. The other options, 45 km/h and 50 km/h, do not follow from these numbers, so the answer is 48 km/h.",
+      "as": "60 কি.মি./ঘণ্টাত 120 কি.মি. যাবলৈ 2 ঘণ্টা, ঘূৰি আহিবলৈ 3 ঘণ্টা, গতিকে 240 / 5 = 48 কি.মি./ঘণ্টা। আন বিকল্প 45 km/h আৰু 50 km/h এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 48 কিমি/ঘণ্টা।"
     }
   },
   {
@@ -1267,42 +1267,42 @@
     },
     "options": [
       {
-        "en": "26 km/h",
-        "as": "26 কিমি/ঘণ্টা"
+        "en": "24 km/h",
+        "as": "24 কিমি/ঘণ্টা"
       },
       {
         "en": "25 km/h",
         "as": "25 কিমি/ঘণ্টা"
       },
       {
-        "en": "24 km/h",
-        "as": "24 কিমি/ঘণ্টা"
+        "en": "26 km/h",
+        "as": "26 কিমি/ঘণ্টা"
       },
       {
         "en": "27 km/h",
         "as": "27 কিমি/ঘণ্টা"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Average speed = 2 x 30 x 20 / 50 = 24 km/h.",
-      "as": "গড় গতি = 2 x 30 x 20 / 50 = 24 কিমি/ঘণ্টা।"
+      "en": "equal distances give the harmonic mean 2 x 30 x 20 / (30 + 20) = 1200 / 50 = 24 km/h. The other options, 26 km/h and 25 km/h, do not follow from these numbers, so the answer is 24 km/h.",
+      "as": "সমান দূৰত্বত হাৰমনিক গড় 2 x 30 x 20 / (30 + 20) = 1200 / 50 = 24 কি.মি./ঘণ্টা। আন বিকল্প 26 km/h আৰু 25 km/h এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 24 কিমি/ঘণ্টা।"
     }
   },
   {
     "id": "average-044",
     "q": {
-      "en": "The average of the first 15 natural numbers is —",
-      "as": "প্ৰথম 15 টা স্বাভাৱিক সংখ্যাৰ গড় —"
+      "en": "The average of the first 15 natural numbers, starting from 1, is —",
+      "as": "1 ৰ পৰা আৰম্ভ কৰি প্ৰথম 15 টা স্বাভাৱিক সংখ্যাৰ গড় কিমান?"
     },
     "options": [
       {
-        "en": "8",
-        "as": "8"
-      },
-      {
         "en": "7.5",
         "as": "7.5"
+      },
+      {
+        "en": "8",
+        "as": "8"
       },
       {
         "en": "7",
@@ -1313,10 +1313,10 @@
         "as": "8.5"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "(15 + 1)/2 = 8.",
-      "as": "(15 + 1)/2 = 8।"
+      "en": "1 to 15 pairs to (1 + 15) / 2 = 8. The other options, 7.5 and 7, do not follow from these numbers, so the answer is 8.",
+      "as": "1 ৰ পৰা 15 লৈকে যোৰা মিলাই (1 + 15) / 2 = 8। আন বিকল্প 7.5 আৰু 7 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 8।"
     }
   },
   {
@@ -1345,8 +1345,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total = 336 and the first four sum to 160, so the rest average 176 / 4 = 44.",
-      "as": "মুঠ = 336 আৰু প্ৰথম চাৰিটাৰ সমষ্টি 160, গতিকে বাকীবোৰৰ গড় 176 / 4 = 44।"
+      "en": "the total is 8 x 42 = 336, the first four give 160, and (336 - 160) / 4 = 176 / 4 = 44. The other options, 42 and 43, do not follow from these numbers, so the answer is 44.",
+      "as": "মুঠ 8 x 42 = 336, প্ৰথম চাৰিটাই 160 দিয়ে, আৰু (336 - 160) / 4 = 176 / 4 = 44। আন বিকল্প 42 আৰু 43 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 44।"
     }
   },
   {
@@ -1361,22 +1361,22 @@
         "as": "18"
       },
       {
-        "en": "36",
-        "as": "36"
+        "en": "40",
+        "as": "40"
       },
       {
         "en": "20",
         "as": "20"
       },
       {
-        "en": "40",
-        "as": "40"
+        "en": "36",
+        "as": "36"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "18 x 2 = 36.",
-      "as": "18 x 2 = 36।"
+      "en": "doubling every value doubles the mean: 18 x 2 = 36. The other options, 18 and 20, do not follow from these numbers, so the answer is 36.",
+      "as": "প্ৰতিটো মান দুগুণ কৰিলে গড়ো দুগুণ হয়: 18 x 2 = 36। আন বিকল্প 18 আৰু 20 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -1387,12 +1387,12 @@
     },
     "options": [
       {
-        "en": "6",
-        "as": "6"
-      },
-      {
         "en": "6.83",
         "as": "6.83"
+      },
+      {
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "6.5",
@@ -1403,10 +1403,10 @@
         "as": "7.5"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "They are 2, 3, 5, 7, 11, 13; sum = 41 and 41 / 6 = 6.83.",
-      "as": "সেইবোৰ 2, 3, 5, 7, 11, 13; সমষ্টি = 41 আৰু 41 / 6 = 6.83।"
+      "en": "the first six primes are 2, 3, 5, 7, 11 and 13, and 41 / 6 = 6.83. The other options, 6 and 6.5, do not follow from these numbers, so the answer is 6.83.",
+      "as": "প্ৰথম ছয়টা মৌলিক সংখ্যা 2, 3, 5, 7, 11 আৰু 13, আৰু 41 / 6 = 6.83। আন বিকল্প 6 আৰু 6.5 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 6.83।"
     }
   },
   {
@@ -1421,29 +1421,29 @@
         "as": "6"
       },
       {
-        "en": "8",
-        "as": "8"
-      },
-      {
         "en": "7.4",
         "as": "7.4"
+      },
+      {
+        "en": "8",
+        "as": "8"
       },
       {
         "en": "9",
         "as": "9"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "They are 4, 6, 8, 9, 10; sum = 37 and 37 / 5 = 7.4.",
-      "as": "সেইবোৰ 4, 6, 8, 9, 10; সমষ্টি = 37 আৰু 37 / 5 = 7.4।"
+      "en": "the first five composite numbers are 4, 6, 8, 9 and 10, and 37 / 5 = 7.4. The other options, 6 and 8, do not follow from these numbers, so the answer is 7.4.",
+      "as": "প্ৰথম পাঁচটা যৌগিক সংখ্যা 4, 6, 8, 9 আৰু 10, আৰু 37 / 5 = 7.4। আন বিকল্প 6 আৰু 8 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 7.4।"
     }
   },
   {
     "id": "average-049",
     "q": {
-      "en": "The average of the first 20 multiples of 3 is —",
-      "as": "3 ৰ প্ৰথম 20 টা গুণিতকৰ গড় —"
+      "en": "The average of the first 20 positive multiples of 3 is —",
+      "as": "3 ৰ প্ৰথম 20 টা ধনাত্মক গুণিতকৰ গড় কিমান?"
     },
     "options": [
       {
@@ -1451,22 +1451,22 @@
         "as": "30"
       },
       {
-        "en": "31.5",
-        "as": "31.5"
-      },
-      {
         "en": "32",
         "as": "32"
+      },
+      {
+        "en": "31.5",
+        "as": "31.5"
       },
       {
         "en": "33",
         "as": "33"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Average = 3 x (1 + 20)/2 = 3 x 10.5 = 31.5.",
-      "as": "গড় = 3 x (1 + 20)/2 = 3 x 10.5 = 31.5।"
+      "en": "the multiples run 3 to 60, and (3 + 60) / 2 = 31.5. The other options, 30 and 32, do not follow from these numbers, so the answer is 31.5.",
+      "as": "গুণিতকবোৰ 3 ৰ পৰা 60 লৈকে, আৰু (3 + 60) / 2 = 31.5। আন বিকল্প 30 আৰু 32 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 31.5।"
     }
   },
   {
@@ -1485,18 +1485,18 @@
         "as": "38"
       },
       {
-        "en": "37.5",
-        "as": "37.5"
-      },
-      {
         "en": "38.5",
         "as": "38.5"
+      },
+      {
+        "en": "37.5",
+        "as": "37.5"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Total = 1900; removing 100 leaves 1800 and 1800 / 48 = 37.5.",
-      "as": "মুঠ = 1900; 100 বাদ দিলে 1800 আৰু 1800 / 48 = 37.5।"
+      "en": "the total is 50 x 38 = 1900, removing 45 and 55 leaves 1800 over 48 numbers, and 1800 / 48 = 37.5. The other options, 37 and 38, do not follow from these numbers, so the answer is 37.5.",
+      "as": "মুঠ 50 x 38 = 1900, 45 আৰু 55 আঁতৰালে 48 টা সংখ্যাৰ ওপৰত 1800 থাকে, আৰু 1800 / 48 = 37.5। আন বিকল্প 37 আৰু 38 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 37.5।"
     }
   },
   {
@@ -1507,26 +1507,26 @@
     },
     "options": [
       {
-        "en": "18",
-        "as": "18"
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "22",
         "as": "22"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "18",
+        "as": "18"
       },
       {
         "en": "24",
         "as": "24"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "5th = (5 x 18) + (5 x 22) - (9 x 20) = 90 + 110 - 180 = 20.",
-      "as": "5 তম = (5 x 18) + (5 x 22) - (9 x 20) = 90 + 110 - 180 = 20।"
+      "en": "the total is 180, the first five and last five give 90 + 110 = 200, and the fifth is counted twice, so it is 200 - 180 = 20. The other options, 18 and 22, do not follow from these numbers, so the answer is 20.",
+      "as": "মুঠ 180, প্ৰথম পাঁচ আৰু শেষ পাঁচে 90 + 110 = 200 দিয়ে, আৰু পঞ্চমটো দুবাৰ গণনা হয়, গতিকে সেয়া 200 - 180 = 20। আন বিকল্প 18 আৰু 22 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 20।"
     }
   },
   {
@@ -1555,8 +1555,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "(12 + 1)/2 = 6.5.",
-      "as": "(12 + 1)/2 = 6.5।"
+      "en": "1 to 12 pairs to (1 + 12) / 2 = 6.5. The other options, 6 and 7, do not follow from these numbers, so the answer is 6.5.",
+      "as": "1 ৰ পৰা 12 লৈকে যোৰা মিলাই (1 + 12) / 2 = 6.5। আন বিকল্প 6 আৰু 7 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 6.5।"
     }
   },
   {
@@ -1567,26 +1567,26 @@
     },
     "options": [
       {
-        "en": "42",
-        "as": "42"
+        "en": "43",
+        "as": "43"
       },
       {
         "en": "41",
         "as": "41"
       },
       {
-        "en": "43",
-        "as": "43"
+        "en": "42",
+        "as": "42"
       },
       {
         "en": "44",
         "as": "44"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Total = 280; adding 56 gives 336 and 336 / 8 = 42.",
-      "as": "মুঠ = 280; 56 যোগ কৰিলে 336 আৰু 336 / 8 = 42।"
+      "en": "the total is 7 x 40 = 280, adding 56 gives 336, and 336 / 8 = 42. The other options, 41 and 43, do not follow from these numbers, so the answer is 42.",
+      "as": "মুঠ 7 x 40 = 280, 56 যোগ কৰিলে 336 হয়, আৰু 336 / 8 = 42। আন বিকল্প 41 আৰু 43 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 42।"
     }
   },
   {
@@ -1605,34 +1605,34 @@
         "as": "35,000"
       },
       {
-        "en": "40,000",
-        "as": "40,000"
-      },
-      {
         "en": "45,000",
         "as": "45,000"
+      },
+      {
+        "en": "40,000",
+        "as": "40,000"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Total = 8,000 x 5 = 40,000.",
-      "as": "মুঠ = 8,000 x 5 = 40,000।"
+      "en": "the total is the mean times the count: 5 x 8000 = 40,000. The other options, 32,000 and 35,000, do not follow from these numbers, so the answer is 40,000.",
+      "as": "মুঠ হ’ল গড়ৰ সৈতে সংখ্যাৰ পূৰণফল: 5 x 8000 = 40,000। আন বিকল্প 32,000 আৰু 35,000 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 40,000।"
     }
   },
   {
     "id": "average-055",
     "q": {
-      "en": "The average of the first 25 natural numbers is —",
-      "as": "প্ৰথম 25 টা স্বাভাৱিক সংখ্যাৰ গড় —"
+      "en": "The average of the first 25 natural numbers, starting from 1, is —",
+      "as": "1 ৰ পৰা আৰম্ভ কৰি প্ৰথম 25 টা স্বাভাৱিক সংখ্যাৰ গড় কিমান?"
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
-      },
-      {
         "en": "13",
         "as": "13"
+      },
+      {
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "12.5",
@@ -1643,10 +1643,10 @@
         "as": "13.5"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "(25 + 1)/2 = 13.",
-      "as": "(25 + 1)/2 = 13।"
+      "en": "1 to 25 pairs to (1 + 25) / 2 = 13. The other options, 12 and 12.5, do not follow from these numbers, so the answer is 13.",
+      "as": "1 ৰ পৰা 25 লৈকে যোৰা মিলাই (1 + 25) / 2 = 13। আন বিকল্প 12 আৰু 12.5 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 13।"
     }
   },
   {
@@ -1661,22 +1661,22 @@
         "as": "36"
       },
       {
-        "en": "38",
-        "as": "38"
-      },
-      {
         "en": "40",
         "as": "40"
+      },
+      {
+        "en": "38",
+        "as": "38"
       },
       {
         "en": "42",
         "as": "42"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "5th = (5 x 32) - (4 x 30) = 160 - 120 = 40.",
-      "as": "5 তম = (5 x 32) - (4 x 30) = 160 - 120 = 40।"
+      "en": "the first four total 120 and the five total 5 x 32 = 160, so the fifth is 160 - 120 = 40. The other options, 36 and 38, do not follow from these numbers, so the answer is 40.",
+      "as": "প্ৰথম চাৰিটাৰ মুঠ 120 আৰু পাঁচোটাৰ মুঠ 5 x 32 = 160, গতিকে পঞ্চমটো 160 - 120 = 40। আন বিকল্প 36 আৰু 38 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 40।"
     }
   },
   {
@@ -1691,22 +1691,22 @@
         "as": "23"
       },
       {
-        "en": "25",
-        "as": "25"
-      },
-      {
         "en": "24",
         "as": "24"
+      },
+      {
+        "en": "25",
+        "as": "25"
       },
       {
         "en": "26",
         "as": "26"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The numbers are 25, 26, 27, 28, 29.",
-      "as": "সংখ্যাবোৰ 25, 26, 27, 28, 29।"
+      "en": "the mean of five consecutive numbers is the middle one, 27, so the smallest is 27 - 2 = 25. The other options, 23 and 24, do not follow from these numbers, so the answer is 25.",
+      "as": "পাঁচটা ক্ৰমিক সংখ্যাৰ গড় মাজৰটো, 27, গতিকে আটাইতকৈ সৰুটো 27 - 2 = 25। আন বিকল্প 23 আৰু 24 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 25।"
     }
   },
   {
@@ -1717,8 +1717,8 @@
     },
     "options": [
       {
-        "en": "55",
-        "as": "55"
+        "en": "61",
+        "as": "61"
       },
       {
         "en": "56",
@@ -1729,14 +1729,14 @@
         "as": "60"
       },
       {
-        "en": "61",
-        "as": "61"
+        "en": "55",
+        "as": "55"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The numbers run from 45 to 55, so the largest is 55.",
-      "as": "সংখ্যাবোৰ 45 ৰ পৰা 55 লৈ, গতিকে ডাঙৰটো 55।"
+      "en": "the mean of eleven consecutive numbers is the middle one, 50, so the largest is 50 + 5 = 55. The other options, 56 and 60, do not follow from these numbers, so the answer is 55.",
+      "as": "এঘাৰটা ক্ৰমিক সংখ্যাৰ গড় মাজৰটো, 50, গতিকে আটাইতকৈ ডাঙৰটো 50 + 5 = 55। আন বিকল্প 56 আৰু 60 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 55।"
     }
   },
   {
@@ -1747,26 +1747,26 @@
     },
     "options": [
       {
-        "en": "42",
-        "as": "42"
+        "en": "45",
+        "as": "45"
       },
       {
         "en": "43",
         "as": "43"
       },
       {
-        "en": "45",
-        "as": "45"
+        "en": "42",
+        "as": "42"
       },
       {
         "en": "48",
         "as": "48"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Total = 540; removing 90 leaves 450 and 450 / 10 = 45.",
-      "as": "মুঠ = 540; 90 বাদ দিলে 450 আৰু 450 / 10 = 45।"
+      "en": "the total is 12 x 45 = 540, removing 30 and 60 leaves 450 over 10 numbers, and 450 / 10 = 45. The other options, 42 and 43, do not follow from these numbers, so the answer is 45.",
+      "as": "মুঠ 12 x 45 = 540, 30 আৰু 60 আঁতৰালে 10 টা সংখ্যাৰ ওপৰত 450 থাকে, আৰু 450 / 10 = 45। আন বিকল্প 42 আৰু 43 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 45।"
     }
   },
   {
@@ -1781,22 +1781,22 @@
         "as": "24"
       },
       {
-        "en": "23.5",
-        "as": "23.5"
-      },
-      {
         "en": "23",
         "as": "23"
+      },
+      {
+        "en": "23.5",
+        "as": "23.5"
       },
       {
         "en": "24.5",
         "as": "24.5"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Decrease = 30 over 30 numbers, so the new average is 24 - 1 = 23.",
-      "as": "30 টা সংখ্যাত 30 হ্ৰাস, গতিকে নতুন গড় 24 - 1 = 23।"
+      "en": "the total is 30 x 24 = 720, replacing 75 by 45 cuts 30, and 690 / 30 = 23. The other options, 24 and 23.5, do not follow from these numbers, so the answer is 23.",
+      "as": "মুঠ 30 x 24 = 720, 75 ৰ সলনি 45 দিলে 30 কমে, আৰু 690 / 30 = 23। আন বিকল্প 24 আৰু 23.5 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 23।"
     }
   },
   {
@@ -1807,26 +1807,26 @@
     },
     "options": [
       {
-        "en": "14.5",
-        "as": "14.5"
+        "en": "13",
+        "as": "13"
       },
       {
         "en": "14",
         "as": "14"
       },
       {
-        "en": "13",
-        "as": "13"
+        "en": "14.5",
+        "as": "14.5"
       },
       {
         "en": "15",
         "as": "15"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Total = 108 and the first five sum to 50, so the rest average 58 / 4 = 14.5.",
-      "as": "মুঠ = 108 আৰু প্ৰথম পাঁচটাৰ সমষ্টি 50, গতিকে বাকীবোৰৰ গড় 58 / 4 = 14.5।"
+      "en": "the total is 9 x 12 = 108, the first five give 50, and (108 - 50) / 4 = 58 / 4 = 14.5. The other options, 14 and 13, do not follow from these numbers, so the answer is 14.5.",
+      "as": "মুঠ 9 x 12 = 108, প্ৰথম পাঁচটাই 50 দিয়ে, আৰু (108 - 50) / 4 = 58 / 4 = 14.5। আন বিকল্প 14 আৰু 13 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 14.5।"
     }
   },
   {
@@ -1841,22 +1841,22 @@
         "as": "45"
       },
       {
-        "en": "43",
-        "as": "43"
+        "en": "48",
+        "as": "48"
       },
       {
         "en": "47",
         "as": "47"
       },
       {
-        "en": "48",
-        "as": "48"
+        "en": "43",
+        "as": "43"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Third = (3 x 45) + (4 x 52) - (6 x 50) = 135 + 208 - 300 = 43.",
-      "as": "তৃতীয় = (3 x 45) + (4 x 52) - (6 x 50) = 135 + 208 - 300 = 43।"
+      "en": "the total is 6 x 50 = 300, the first three and last four give 135 + 208 = 343, and the third is counted twice, so it is 343 - 300 = 43. The other options, 45 and 47, do not follow from these numbers, so the answer is 43.",
+      "as": "মুঠ 6 x 50 = 300, প্ৰথম তিনি আৰু শেষ চাৰিয়ে 135 + 208 = 343 দিয়ে, আৰু তৃতীয়টো দুবাৰ গণনা হয়, গতিকে সেয়া 343 - 300 = 43। আন বিকল্প 45 আৰু 47 এই সংখ্যাবোৰৰ পৰা নাহে, গতিকে উত্তৰটো 43।"
     }
   }
 ]
