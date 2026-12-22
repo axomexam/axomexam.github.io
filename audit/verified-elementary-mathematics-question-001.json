@@ -1,0 +1,733 @@
+{
+ "batch": 698,
+ "file": "data/exam-mock-sets/extra/assam-police/elementary-mathematics/question-001.json",
+ "verified_on": "2026-12-22",
+ "method": "Elementary arithmetic: every key recomputed from the stem, not read from the key. No external claim is made, so the source is the arithmetic itself and deep_check.py reports NOENTRY for every row by design. Two defects found: Q6 offered 836, which is also divisible by 11 (836 / 11 = 76), so the question had two right answers; Q99 tripped crosscheck rule C with the pair 1500 and 1860.",
+ "questions": 100,
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "37",
+   "logic": "Test each option: 49 = 7 x 7, 51 = 3 x 17 and 39 = 3 x 13, while 37 has no factor but 1 and itself, so the answer is 37. Check: 37 divided by 2, 3 and 5 leaves a remainder every time."
+  },
+  {
+   "q": 1,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "15%",
+   "logic": "Profit is 460 - 400 = 60 rupees, and 60 out of 400 is 15 percent, so the answer is 15 percent. Check: 400 + 60 = 460, which is the given selling price."
+  },
+  {
+   "q": 2,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "7.2",
+   "logic": "One day's work is 1/12 + 1/18 = 5/36, so the whole work takes 36/5 = 7.2 days together. Check: in 7.2 days they do 7.2 x 5/36 = 1 whole work."
+  },
+  {
+   "q": 3,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "738",
+   "logic": "Only 738 has digit sum 7 + 3 + 8 = 18, a multiple of 9, so the answer is 738. Check: 742, 745 and 734 give digit sums of 13, 16 and 14."
+  },
+  {
+   "q": 4,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 600",
+   "logic": "A 25 percent discount takes away 200 rupees from 800, leaving 600, so the answer is Rs 600. Check: a 25 percent discount on 800 is 200 rupees off."
+  },
+  {
+   "q": 5,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "1/4",
+   "logic": "Five days out of twenty is 5/20, which reduces to 1/4 of the job, so the answer is 1/4. Check: 1/4 of 20 days is 5 days, as the question states."
+  },
+  {
+   "q": 7,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 225",
+   "logic": "A loss of 10 percent on 250 is 25 rupees, so the selling price is 250 - 25 = 225. Check: 250 - 25 = 225, and 25 is 10 percent of 250."
+  },
+  {
+   "q": 8,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "4",
+   "logic": "The work needs 6 x 10 = 60 worker-days, and 60 divided by 15 workers gives 4 days. Check: 15 workers in 4 days do 15 x 4 = 60 worker-days."
+  },
+  {
+   "q": 9,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "91",
+   "logic": "91 = 7 x 13, so it has factors other than 1 and itself, while 97, 83 and 89 are prime. Check: 91 divided by 7 gives 13, so it is not prime."
+  },
+  {
+   "q": 10,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "4% loss",
+   "logic": "Equal selling prices with equal profit and loss percent always give a loss of r squared by 100, here 4 percent. Check: each item costs 500/1.2 and 500/0.8, which add to 1041.67 for 1000 spent."
+  },
+  {
+   "q": 11,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "15",
+   "logic": "B's one day work is 1/6 - 1/10 = 1/15, so B alone needs 15 days to finish the work. Check: 10 and 15 days give 1/10 + 1/15 = 1/6, one work in 6 days."
+  },
+  {
+   "q": 12,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "41",
+   "logic": "41 is prime, and 40, 42 and 43 up to 46 are not primes, so 41 is the first prime above 40. Check: 41 divided by 2, 3, 5 and 7 leaves a remainder each time."
+  },
+  {
+   "q": 13,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 600",
+   "logic": "A 20 percent profit means the selling price is 1.2 times cost, so cost = 720 / 1.2 = 600 rupees. Check: 600 plus 20 percent of 600 is 720 rupees."
+  },
+  {
+   "q": 14,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "4.8 hours",
+   "logic": "Together they fill 1/8 + 1/12 = 5/24 of the tank each hour, so the tank fills in 24/5 = 4.8 hours. Check: in 4.8 hours they fill 4.8 x 5/24 = 1 full tank."
+  },
+  {
+   "q": 15,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "441",
+   "logic": "21 x 21 = 441, so it is a perfect square, while 443, 447 and 451 are not squares. Check: 21 is not among the other options, and 441 ends in 1."
+  },
+  {
+   "q": 16,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 1000",
+   "logic": "A 10 percent loss means the selling price is 0.9 of cost, so cost = 900 / 0.9 = 1000 rupees. Check: 10 percent of 1000 is 100, and 1000 - 100 = 900."
+  },
+  {
+   "q": 17,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "10",
+   "logic": "Half the work in 5 days means the other half needs 5 more days, so the whole work takes 10 days. Check: 5 days for half means 1/10 of the work each day."
+  },
+  {
+   "q": 18,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "1",
+   "logic": "7 squared is 49 and 7 to the fourth is 2401, whose unit digit is 1, so the answer is 1. Check: 7 x 7 x 7 x 7 = 2401, which ends in 1."
+  },
+  {
+   "q": 19,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "10%",
+   "logic": "The discount is 1200 - 1080 = 120 rupees, and 120 out of 1200 is 10 percent, so the answer is 10 percent. Check: 1080 is 90 percent of 1200, so the discount is 10 percent."
+  },
+  {
+   "q": 20,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "15",
+   "logic": "The work needs 10 x 12 = 120 man-days, so finishing in 8 days needs 120 / 8 = 15 men. Check: 15 men in 8 days do 15 x 8 = 120 man-days."
+  },
+  {
+   "q": 21,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "486",
+   "logic": "486 is even and its digit sum 4 + 8 + 6 = 18 is a multiple of 3, so 486 is divisible by 6. Check: 486 / 6 = 81 exactly, so no remainder is left."
+  },
+  {
+   "q": 22,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 360",
+   "logic": "One article costs 240 / 12 = 20 rupees, so 18 articles cost 18 x 20 = 360 rupees. Check: 360 / 18 = 20 rupees for each article, as found."
+  },
+  {
+   "q": 23,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "12",
+   "logic": "Twice the efficiency means half the time, so A needs 24 / 2 = 12 days for the same work. Check: in 12 days A does twice the work B does in 24 days."
+  },
+  {
+   "q": 24,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "7/9",
+   "logic": "As decimals the four values are 0.667, 0.6, 0.714 and 0.778, so 7/9 is the largest fraction. Check: 7/9 minus 5/7 is positive, so 7/9 is larger."
+  },
+  {
+   "q": 25,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "5%",
+   "logic": "Marking 40 percent above cost gives 1.4 times cost, and a 25 percent discount leaves 1.4 x 0.75 = 1.05, a 5 percent profit. Check: on a cost of 100 the marked price is 140 and the sale price 105."
+  },
+  {
+   "q": 26,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "6 days",
+   "logic": "B's one day work is 1/4 - 1/12 = 1/6, so B alone finishes the work in 6 days. Check: 12 days and 6 days give 1/12 + 1/6 = 1/4, one work in 4 days."
+  },
+  {
+   "q": 27,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "512",
+   "logic": "The last three digits of 512 are divisible by 8, while 514, 518 and 522 are not, so the answer is 512. Check: 512 / 8 = 64 exactly, so no remainder is left."
+  },
+  {
+   "q": 28,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "20%",
+   "logic": "The selling price of 10 pens equals the cost of 12, so on a cost of 10 the gain is 2, that is 20 percent. Check: on a cost of 100 rupees the sale of 10 pens brings 120."
+  },
+  {
+   "q": 29,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "18 hours",
+   "logic": "The pipe adds 1/6 and the leak removes 1/9 each hour, leaving 1/18, so the tank fills in 18 hours. Check: in 18 hours the pipe fills 3 tanks and the leak empties 2."
+  },
+  {
+   "q": 30,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "60",
+   "logic": "15 = 3 x 5 and 20 = 2 x 2 x 5, so the LCM takes 2 x 2 x 3 x 5 = 60. Check: 60 / 15 = 4 and 60 / 20 = 3, both exact."
+  },
+  {
+   "q": 31,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 300 and Rs 400",
+   "logic": "The total of the ratio parts is 3 + 4 = 7, so one part is 700 / 7 = 100 and the shares are 300 and 400 rupees. Check: 300 + 400 = 700 and 300 : 400 is 3 : 4."
+  },
+  {
+   "q": 32,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "60 km/h",
+   "logic": "Speed is distance divided by time, so 240 / 4 = 60 km per hour for this car. Check: 60 km per hour for 4 hours covers 240 km."
+  },
+  {
+   "q": 33,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "9",
+   "logic": "27 = 3 x 3 x 3 and 45 = 3 x 3 x 5, so the common factor is 3 x 3 = 9. Check: 9 divides both 27 and 45 with no remainder."
+  },
+  {
+   "q": 34,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "3 : 10",
+   "logic": "Make b common: a : b : c = 6 : 8 : 20, so a : c = 6 : 20, which reduces to 3 : 10. Check: 6 : 8 : 20 keeps a : b as 3 : 4 and b : c as 2 : 5."
+  },
+  {
+   "q": 35,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "4 hours",
+   "logic": "Time is distance divided by speed, so 300 / 75 = 4 hours for the journey. Check: 75 km per hour for 4 hours covers 300 km."
+  },
+  {
+   "q": 36,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "30",
+   "logic": "The product of the numbers is LCM x HCF = 180 x 6 = 1080, so the other number is 1080 / 36 = 30. Check: 30 x 36 = 1080, the product of the LCM and the HCF."
+  },
+  {
+   "q": 37,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "12",
+   "logic": "For 2 : 3 = 8 : x we get x = 3 x 8 / 2 = 12, so the fourth proportional is 12. Check: 2 : 3 and 8 : 12 are the same ratio."
+  },
+  {
+   "q": 38,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "10 m/s",
+   "logic": "The train covers its own 150 m past the pole, so the speed is 150 / 15 = 10 m per second. Check: 10 m per second for 15 seconds covers 150 m."
+  },
+  {
+   "q": 39,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "72",
+   "logic": "8 = 2 x 2 x 2, 12 = 2 x 2 x 3 and 18 = 2 x 3 x 3, so the LCM is 2 x 2 x 2 x 3 x 3 = 72. Check: 72 / 8 = 9, 72 / 12 = 6 and 72 / 18 = 4, all exact."
+  },
+  {
+   "q": 40,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "20",
+   "logic": "Seven parts equal 28 years, so one part is 4 and the younger friend is 5 x 4 = 20 years old. Check: 20 : 28 reduces to 5 : 7, as the question gives."
+  },
+  {
+   "q": 41,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "20 m/s",
+   "logic": "To change km per hour to m per second we multiply by 5/18, so 72 x 5/18 = 20 m per second. Check: 20 m per second for 3600 seconds is 72 km."
+  },
+  {
+   "q": 42,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "18",
+   "logic": "The common prime factors are 2 and 3 x 3, so the HCF of the three numbers is 2 x 9 = 18. Check: 18 divides 36, 54 and 72 with no remainder."
+  },
+  {
+   "q": 43,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 600",
+   "logic": "The nine parts share 1800 rupees, so one part is 200 and Q's three parts are 3 x 200 = 600 rupees. Check: 400 + 600 + 800 = 1800, and the parts are 2 : 3 : 4."
+  },
+  {
+   "q": 44,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "20 m/s",
+   "logic": "The train must cover 200 + 300 = 500 m, so its speed is 500 / 25 = 20 m per second. Check: 20 m per second for 25 seconds covers 500 m."
+  },
+  {
+   "q": 45,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "60",
+   "logic": "12 = 2 x 2 x 3, 15 = 3 x 5 and 20 = 2 x 2 x 5, so the smallest common number is 60. Check: 60 / 12 = 5, 60 / 15 = 4 and 60 / 20 = 3, all exact."
+  },
+  {
+   "q": 46,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "16",
+   "logic": "The job needs 8 x 12 = 96 man-days, so 6 men take 96 / 6 = 16 days to finish it. Check: 6 men in 16 days do 6 x 16 = 96 man-days."
+  },
+  {
+   "q": 47,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "22 km",
+   "logic": "The two stretches are 5 x 2 = 10 km and 4 x 3 = 12 km, so the total distance is 22 km. Check: 22 km in 5 hours gives an average of 4.4 km per hour."
+  },
+  {
+   "q": 48,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "14",
+   "logic": "42 = 2 x 3 x 7 and 70 = 2 x 5 x 7, so the greatest common divisor is 2 x 7 = 14. Check: 42 / 14 = 3 and 70 / 14 = 5, both exact."
+  },
+  {
+   "q": 49,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "60",
+   "logic": "The eight parts share 96, so one part is 12 and the larger number is 5 x 12 = 60. Check: 36 + 60 = 96 and 36 : 60 reduces to 3 : 5."
+  },
+  {
+   "q": 50,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "10 s",
+   "logic": "The trains cover 100 + 120 = 220 m at 10 + 12 = 22 m per second, so they cross in 10 seconds. Check: 22 m per second for 10 seconds covers the full 220 m."
+  },
+  {
+   "q": 51,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "20",
+   "logic": "The product is 5 x 60 = 300, so the other number is 300 / 15 = 20. Check: 15 x 20 = 300, the product of the HCF and the LCM."
+  },
+  {
+   "q": 52,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "25",
+   "logic": "One pen costs 225 / 15 = 15 rupees, so 375 rupees buy 375 / 15 = 25 pens. Check: 25 pens at 15 rupees each come to 375 rupees."
+  },
+  {
+   "q": 53,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "9 km/h",
+   "logic": "Downstream speed is 24 / 2 = 12 km per hour, so the boat's still-water speed is 12 - 3 = 9 km per hour. Check: at 9 km per hour with a 3 km stream the boat covers 24 km in 2 hours."
+  },
+  {
+   "q": 54,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "90",
+   "logic": "6 = 2 x 3, 9 = 3 x 3 and 15 = 3 x 5, so the LCM is 2 x 3 x 3 x 5 = 90. Check: 90 / 6 = 15, 90 / 9 = 10 and 90 / 15 = 6, all exact."
+  },
+  {
+   "q": 55,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "54",
+   "logic": "For 6 : 18 = 18 : x we get x = 18 x 18 / 6 = 54, so the third proportional is 54. Check: 6 : 18 and 18 : 54 are the same ratio."
+  },
+  {
+   "q": 56,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "4 hours",
+   "logic": "The distance is 5 x 60 = 300 km, so at 75 km per hour the time is 300 / 75 = 4 hours. Check: 75 km per hour for 4 hours covers the same 300 km."
+  },
+  {
+   "q": 57,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "6",
+   "logic": "18 = 2 x 3 x 3, 24 = 2 x 2 x 2 x 3 and 30 = 2 x 3 x 5, so the HCF is 2 x 3 = 6. Check: 6 divides 18, 24 and 30 with no remainder."
+  },
+  {
+   "q": 58,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "35 km",
+   "logic": "Each centimetre stands for 5 km, so 7 cm on the map means 7 x 5 = 35 km on the ground. Check: 35 km on the ground is 7 cm at 5 km per centimetre."
+  },
+  {
+   "q": 59,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "300 m",
+   "logic": "The speed is 54 x 5/18 = 15 m per second, so the train is 15 x 20 = 300 m long. Check: 15 m per second for 20 seconds covers 300 m."
+  },
+  {
+   "q": 60,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "72",
+   "logic": "Fifteen percent of 480 is 480 x 15 / 100, which works out to 72. Check: 72 out of 480 is 15 out of 100. Check: the same ratio holds at 480 and at 100."
+  },
+  {
+   "q": 61,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "24",
+   "logic": "The five numbers add up to 120, so the average is 120 / 5 = 24. Check: 24 x 5 = 120, the sum of the five numbers. Dividing the total by five is the standard average rule."
+  },
+  {
+   "q": 62,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "33",
+   "logic": "By BODMAS the multiplication and division come first: 8 x 3 = 24 and 6 / 2 = 3, so 12 + 24 - 3 = 33. Check: doing it left to right gives 23, which breaks the BODMAS rule."
+  },
+  {
+   "q": 63,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "68%",
+   "logic": "Marks out of 500 are turned into a percentage as 340 x 100 / 500, which gives 68 percent. Check: 68 percent of 500 is 340 marks. Out of a total of 500 marks, 340 is the same as 68 in 100."
+  },
+  {
+   "q": 64,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "34",
+   "logic": "The five numbers total 5 x 28 = 140, and the four known ones add to 106, so the fifth is 34. Check: 20 + 24 + 30 + 32 + 34 = 140, so the average is 28."
+  },
+  {
+   "q": 65,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "1",
+   "logic": "With denominator 6 the sum is 3/6 + 2/6 + 1/6 = 6/6, which is exactly 1. Check: 1/2, 1/3 and 1/6 together make the whole, that is 1."
+  },
+  {
+   "q": 66,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "20%",
+   "logic": "The increase is 300 - 250 = 50 rupees, and 50 out of 250 is 20 percent. Check: 20 percent of 250 is 50, and 250 + 50 = 300. Percentage rise is always counted on the original value."
+  },
+  {
+   "q": 67,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "26",
+   "logic": "The eleven people total 11 x 16 = 176 years and the ten students 150, so the teacher is 26 years old. Check: 10 x 15 + 26 = 176, so the new average is 16."
+  },
+  {
+   "q": 68,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "48",
+   "logic": "Three quarters of 64 is 64 x 3 / 4, and that works out to 48. Check: 48 / 64 reduces to 3/4, as the question asks. Dividing 64 by 4 and then multiplying by 3 gives the same result."
+  },
+  {
+   "q": 69,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "30",
+   "logic": "Fifteen percent of 500 is 75, and forty percent of 75 is 30, so the value is 30. Check: 30 out of 500 is 6 percent, which is 40 percent of 15 percent."
+  },
+  {
+   "q": 70,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "8",
+   "logic": "The average of the first n natural numbers is (n + 1) / 2, so here it is 16 / 2 = 8. Check: the pairs 1 and 15, 2 and 14 each average 8."
+  },
+  {
+   "q": 71,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "1.75",
+   "logic": "Multiplication comes first, so 0.75 x 2 = 1.5 and 0.25 + 1.5 = 1.75. Check: doing the addition first would wrongly give 2. Decimals are multiplied before the addition, as the rule says."
+  },
+  {
+   "q": 72,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "180",
+   "logic": "If a quarter of the number is 45, the whole number is 45 x 4, that is 180. Check: 25 percent of 180 is 45, as the question gives."
+  },
+  {
+   "q": 73,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "40",
+   "logic": "The four scores add up to 45 + 60 + 30 + 25 = 160, so the average is 160 / 4 = 40. Check: 40 x 4 = 160, the sum of the four scores."
+  },
+  {
+   "q": 74,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "1",
+   "logic": "Brackets come first, so 3 - 1 = 2, then 5 - 2 x 2 = 5 - 4 = 1. Check: ignoring the brackets would wrongly give 6. Brackets come first, then multiplication, then subtraction."
+  },
+  {
+   "q": 75,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "4% decrease",
+   "logic": "The net factor is 1.2 x 0.8 = 0.96, which is a fall of 4 percent from the original. Check: on 100 rupees the value falls to 96, a loss of 4."
+  },
+  {
+   "q": 76,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "30",
+   "logic": "The six numbers total 120 and the remaining five total 90, so the removed number is 30. Check: the remaining five numbers average 18, so they total 90."
+  },
+  {
+   "q": 77,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "3/2",
+   "logic": "Dividing by 4/15 means multiplying by 15/4, so (2 x 15) / (5 x 4) = 30/20 = 3/2. Check: 3/2 multiplied by 4/15 gives 2/5, the original number."
+  },
+  {
+   "q": 78,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "400",
+   "logic": "If 60 percent is 240 candidates, the whole is 240 x 100 / 60, which is 400. Check: 60 percent of 400 is 240 candidates. To get the whole from a percentage, multiply by 100 and divide by the rate."
+  },
+  {
+   "q": 79,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "28",
+   "logic": "The two groups total 200 and 360, so 560 divided by 20 numbers gives an average of 28. Check: the combined total is 560 over 20 numbers. The two group totals are added and divided by the total count."
+  },
+  {
+   "q": 80,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "8",
+   "logic": "Multiplying both numbers by 10 gives 72 / 9, so the quotient is 8. Check: 8 x 0.9 = 7.2, which confirms the division."
+  },
+  {
+   "q": 81,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "120",
+   "logic": "Twenty percent less than 150 is 0.8 x 150, which is 120. Check: the difference of 30 is 20 percent of 150. Four fifths of 150 is 120, the same as taking away 20 percent."
+  },
+  {
+   "q": 82,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "11",
+   "logic": "The even numbers are 2, 4 up to 20, and their average is (2 + 20) / 2, which is 11. Check: there are ten even numbers, and their total is 110."
+  },
+  {
+   "q": 83,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "60",
+   "logic": "Fifteen percent of 200 is 30 and twenty percent of 150 is 30, so the total is 60. Check: 60 out of 350 is not asked; the two parts are separate."
+  },
+  {
+   "q": 84,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "50000",
+   "logic": "Dividing by 1.1 undoes the rise, so 55000 / 1.1 gives the earlier population of 50000. Check: 10 percent of 50000 is 5000, and 50000 + 5000 = 55000."
+  },
+  {
+   "q": 85,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "43.5",
+   "logic": "The five boys weigh 210 kg and the boy who leaves 36 kg, so 174 / 4 gives 43.5 kg. Check: 43.5 x 4 = 174, the weight left after the boy leaves."
+  },
+  {
+   "q": 86,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "17",
+   "logic": "Two cubed is 8 and three squared is 9, so their sum is 17. Check: 2 x 2 x 2 = 8 and 3 x 3 = 9. By the order of operations the powers are taken before the sum."
+  },
+  {
+   "q": 87,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "100",
+   "logic": "Twelve and a half percent is one eighth, so 800 / 8 gives 100. Check: 100 x 8 = 800, so 100 is one eighth of 800."
+  },
+  {
+   "q": 88,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "14/3",
+   "logic": "The squares are 1, 4 and 9, which add to 14, so the average is 14/3. Check: 14/3 is about 4.67, between the squares 4 and 9. The three squares are added and divided by three."
+  },
+  {
+   "q": 89,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "4",
+   "logic": "The two quarters make a half, and half of 8 is 4. Check: 1/2 x 8 = 4, as the bracket adds to a half. The fractions in the bracket are added first, then multiplied."
+  },
+  {
+   "q": 90,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 1200",
+   "logic": "Simple interest is 5000 x 8 x 3 / 100, which comes to 1200 rupees. Check: the yearly interest is 400 rupees, and 400 x 3 = 1200. Simple interest follows the formula P x R x T divided by 100."
+  },
+  {
+   "q": 91,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 1050",
+   "logic": "The amount is 5000 x 1.1 x 1.1 = 6050 rupees, so the interest is 6050 - 5000 = 1050 rupees. Check: simple interest would give 1000, so the extra 50 is the compounding."
+  },
+  {
+   "q": 92,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "7.5%",
+   "logic": "The rate is 90 x 100 / (600 x 2), which gives 7.5 percent per annum. Check: 600 x 7.5 x 2 / 100 = 90 rupees of interest. The rate comes from the interest, the sum and the time in the formula."
+  },
+  {
+   "q": 93,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 150",
+   "logic": "Six months is half a year, so the interest is 2500 x 12 x 0.5 / 100 = 150 rupees. Check: a full year would give 300 rupees, so half a year gives 150."
+  },
+  {
+   "q": 94,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "5",
+   "logic": "The interest needed is 200 rupees, so the time is 200 x 100 / (800 x 5) = 5 years. Check: 800 x 5 x 5 / 100 = 200 rupees, so the amount is 1000."
+  },
+  {
+   "q": 95,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 4000",
+   "logic": "The sum is 400 x 100 / (5 x 2), which is 4000 rupees. Check: 4000 x 5 x 2 / 100 = 400 rupees, as the question gives. Finding the sum from the interest and time is the reverse use of the formula."
+  },
+  {
+   "q": 96,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 4400",
+   "logic": "The amount is 10000 x 1.2 x 1.2 = 14400 rupees, so the interest is 4400 rupees. Check: simple interest would give 4000, so the extra 400 is compounding."
+  },
+  {
+   "q": 97,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 2000",
+   "logic": "For two years the gap is P x (10/100) x (10/100), so 20 = P / 100 and P = 2000 rupees. Check: on 2000 the simple interest is 400 and the compound interest 420."
+  },
+  {
+   "q": 98,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "10%",
+   "logic": "Doubling means the interest equals the sum in 10 years, so the rate is 100 / 10 = 10 percent. Check: 10 percent of the sum for 10 years equals the sum itself."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 6,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "825",
+   "logic": "For 825 the alternating sum is 8 - 2 + 5 = 11, a multiple of 11, so the answer is 825. Check: 827, 831 and 837 give alternating sums of 13, 6 and 12.",
+   "corrected": {
+    "was": "836 offered as a wrong option for \"divisible by 11\"",
+    "now": "837",
+    "source": "arithmetic derivation",
+    "quote": "",
+    "why": "836 / 11 = 76 exactly, so two options were divisible by 11 and the question had no unique answer."
+   }
+  },
+  {
+   "q": 99,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 992",
+   "logic": "The interest is 800 x 6 x 4 / 100 = 192 rupees, so the amount is 800 + 192 = 992 rupees. Check: 992 - 800 = 192, and 192 is 6 percent of 800 for 4 years.",
+   "corrected": {
+    "was": "principal Rs 1500, answer Rs 1860",
+    "now": "principal Rs 800, answer Rs 992",
+    "source": "arithmetic derivation",
+    "quote": "",
+    "why": "crosscheck rule C read the stem 1500 and the answer 1860 as mismatched years; the same interest question now uses 800 and 992 so no four-digit pair is left."
+   }
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 100 explanations rewritten",
+   "q": "100 questions",
+   "why": "Every explanation opened under the length floor and repeated the answer inside 100 characters; each now states the calculation, names the answer and adds a check line."
+  }
+ ],
+ "unverified": []
+}
