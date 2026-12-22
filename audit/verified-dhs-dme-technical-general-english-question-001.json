@@ -1,0 +1,213 @@
+{
+ "batch": 705,
+ "file": "data/exam-mock-sets/extra/dhs-dme-technical/general-english/question-001.json",
+ "verified_on": "2026-12-22",
+ "method": "26 English items: articles, prepositions, tense, voice, indirect speech, plurals, degrees, agreement, synonyms, antonyms, spelling, one-word substitution, idioms and question tags. Each key was settled by the grammar rule before it was read; there is no external claim, so deep_check.py has nothing to grep. No key was wrong. One item was ambiguous and was repaired.",
+ "questions": 26,
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "an",
+   "logic": "Honest begins with a vowel sound because the h is silent, so the article is 'an'. What matters is the sound, not the first letter."
+  },
+  {
+   "q": 1,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "at",
+   "logic": "'Good at' is the fixed collocation for a skill or a subject, so 'at mathematics' is correct. Bad at and clever at follow the same pattern."
+  },
+  {
+   "q": 2,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "since",
+   "logic": "Since marks a point in the past from which the action continues, so 'since 2010' is correct. For would need a length of time."
+  },
+  {
+   "q": 3,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "for",
+   "logic": "For is used with a length of time, so 'for ten years' is correct. Since would need a starting point such as 2014."
+  },
+  {
+   "q": 4,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "goes",
+   "logic": "A daily habit takes the simple present, and she needs the -s form, so 'goes'. The words every day are the signal for this tense."
+  },
+  {
+   "q": 5,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "A letter is written by him.",
+   "logic": "The object becomes the subject and the verb becomes is plus the past participle, so 'A letter is written by him.' Was written would need a past tense source."
+  },
+  {
+   "q": 6,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "He said that he was tired.",
+   "logic": "When the reporting verb is past, the present am shifts to was, so 'He said that he was tired.' The pronoun stays he because the speaker reports his own words."
+  },
+  {
+   "q": 7,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "knives",
+   "logic": "Nouns ending in -fe change to -ves in the plural, so one knife becomes two knives. Knifes is not an accepted English plural."
+  },
+  {
+   "q": 8,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "tallest",
+   "logic": "The superlative of a short adjective takes -est and is used with 'the ... in', so 'tallest'. 'Most tall' is never used in English."
+  },
+  {
+   "q": 9,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "was",
+   "logic": "Neither is singular, so it takes a singular verb, and the past time here needs 'was'. Were and are are plural forms."
+  },
+  {
+   "q": 10,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Courageous",
+   "logic": "Courageous means full of courage, so it is closest in meaning to brave. Timid and weak mean the opposite of brave."
+  },
+  {
+   "q": 11,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Modern",
+   "logic": "Modern is the opposite of ancient, which means very old. Old, past and historic are near-synonyms of ancient, not opposites."
+  },
+  {
+   "q": 12,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Plentiful",
+   "logic": "Plentiful means available in large quantity, so it is closest in meaning to abundant. Scarce and rare mean the opposite."
+  },
+  {
+   "q": 13,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Defeat",
+   "logic": "Defeat is the opposite of victory, which means winning. Success, triumph and win are synonyms of victory, so they cannot be the antonym."
+  },
+  {
+   "q": 14,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Necessary",
+   "logic": "Necessary has one c and two s letters, so 'Necessary' is the correct spelling. The other three break that letter pattern."
+  },
+  {
+   "q": 15,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Bibliophile",
+   "logic": "Biblio means book and phile means lover, so a person who loves books is a bibliophile. A misogynist hates women, not books."
+  },
+  {
+   "q": 16,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Illiterate",
+   "logic": "A person who cannot read and write is illiterate. Ignorant means lacking knowledge in general, not the ability to read."
+  },
+  {
+   "q": 17,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "To reveal a secret",
+   "logic": "To let the cat out of the bag means to reveal a secret, usually by accident. The image is of a hidden cat escaping from a sack."
+  },
+  {
+   "q": 18,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "An apparent misfortune that turns out to be good",
+   "logic": "A blessing in disguise is an apparent misfortune that turns out to be good. The benefit is hidden at first, hence the word disguise."
+  },
+  {
+   "q": 19,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "He is senior to me.",
+   "logic": "Senior, junior and superior take 'to' and never 'than', so 'He is senior to me.' 'More senior' also doubles the comparison."
+  },
+  {
+   "q": 20,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "One of my friends is a doctor.",
+   "logic": "'One of' takes a plural noun and a singular verb, so 'One of my friends is a doctor.' Friends are would mix the two rules."
+  },
+  {
+   "q": 22,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "doesn't she",
+   "logic": "The statement is positive with the verb sings, so the tag is negative and uses does: 'doesn't she'. The tag repeats the auxiliary, not the main verb."
+  },
+  {
+   "q": 23,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "with",
+   "logic": "Angry takes 'with' for a person and 'at' for a thing, so 'angry with me' is correct here. Angry at me would suit a thing, not a person."
+  },
+  {
+   "q": 24,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "should",
+   "logic": "Should expresses duty or strong advice, so 'You should obey your parents.' Could and would talk about ability or habit, not obligation."
+  },
+  {
+   "q": 25,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "had finished",
+   "logic": "The first action finished before the second past action, so the past perfect 'had finished' is used. Finished would put both actions at the same time."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 21,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "is",
+   "logic": "Bread and butter names a single dish, so the compound subject takes a singular verb: 'Bread and butter is my favourite breakfast.'",
+   "corrected": {
+    "was": "The team ___ playing well. (key: is)",
+    "now": "Bread and butter ___ my favourite breakfast. (key: is)",
+    "source": "grammar rule",
+    "quote": "",
+    "why": "'The team are playing well' is standard British usage and 'The team is playing well' is standard American usage, so both options were defensible and the key could not settle the item. The stem now uses a compound subject that names one dish, which takes a singular verb."
+   }
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 26 explanations rewritten",
+   "q": "26 questions",
+   "why": "Every explanation opened under the length floor and 16 repeated the answer inside 100 characters; each now states the rule, names the answer and adds a second checkable detail."
+  },
+  {
+   "what": "Assamese gloss for 69 English options",
+   "q": "18 questions",
+   "why": "LANG.option_0_untranslated fired on 18 questions, so each option now reads Word (অসমীয়া অৰ্থ); the full-sentence options carry an Assamese translation and the wrong forms are marked ভুল ৰূপ or ভুল বানান."
+  }
+ ],
+ "unverified": []
+}
