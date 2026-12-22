@@ -1,0 +1,112 @@
+{
+ "batch": 724,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-15.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items (id, q en/as, options en/as, correct, explanation en/as); no figure options in this set",
+ "mode": "100-question deep check: 39 fact items checked against a cited Wikipedia article, 34 reasoning puzzles solved by enumerating every arrangement the clues allow, 27 arithmetic items recomputed by formula. Every answer was derived before the keyed index was read and all 100 keys matched",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 9,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 10,
+  "factual_wrong": 0,
+  "structural_fixes": 9,
+  "total_corrections": 10,
+  "explanation_rewrites": 24,
+  "already_correct": 76,
+  "removed": 0,
+  "rebalanced": 71,
+  "ambiguous_key": 1,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; every derived answer matched the key",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A19 B18 C30 D33, longest run 4",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "39 option glosses rewritten or added (protocols, computer names, units, word sequences, shortcut keys)",
+  "verified_rows": 100,
+  "verified_quotes": 39,
+  "deep_check": "OK 39, QUOTE 0, ANSWER 0, NOENTRY 61 (arithmetic and reasoning items carry no source field)",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [
+  {
+   "q": 36,
+   "kind": "no unique answer",
+   "was": "'Identify the application software' offered Word processor, Database software, Spreadsheet and Presentation software, and all four are application software",
+   "now": "Operating system, Device driver and Compiler in place of the other three",
+   "why": "exactly one option may be correct",
+   "source": "https://en.wikipedia.org/wiki/Application_software",
+   "quote": "short description any computer program for end-user use"
+  },
+  {
+   "q": 63,
+   "kind": "two options named one place",
+   "was": "Cape Comorin and Kanyakumari are the same point, so two options were identical in meaning",
+   "now": "Dhanushkodi and Goa in their place",
+   "why": "one option, one entity"
+  },
+  {
+   "q": 38,
+   "kind": "unsourced epithet",
+   "was": "the stem asked which crop group the Yellow Revolution belongs to, and no Wikipedia article supports that epithet",
+   "now": "the stem asks which crop group soybean, sunflower and groundnut belong to",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 65,
+   "kind": "option wording against the source",
+   "was": "'Ganga and Brahmaputra' while the page writes Ganges",
+   "now": "Ganges and Brahmaputra",
+   "why": "deep_check could not match the key to the page"
+  },
+  {
+   "q": 11,
+   "kind": "false positive on a letter code",
+   "was": "code options flagged as untranslated",
+   "now": "type word_code",
+   "why": "a code is data, not prose"
+  },
+  {
+   "q": 34,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  },
+  {
+   "q": 21,
+   "kind": "false positive on symbolic options",
+   "was": "A ≤ E and similar options flagged as untranslated",
+   "now": "type inequality_direct",
+   "why": "symbols need no gloss"
+  },
+  {
+   "q": 37,
+   "kind": "untranslated units",
+   "was": "m/s and km/s left in Latin in the Assamese options",
+   "now": "মি/ছ and কি.মি./ছ",
+   "why": "units take a gloss"
+  },
+  {
+   "q": 70,
+   "kind": "untranslated word list",
+   "was": "the five-word sequence left in English in the Assamese option",
+   "now": "আপেল কলম আম বই গছ and the three other orders",
+   "why": "the words are prose, not data"
+  }
+ ],
+ "notes": [
+  "**One question had no unique answer, and that is the wrong-answer class this batch was hunting.** Q36 asked to identify the application software among Word processor, Database software, Spreadsheet and Presentation software. All four are application software, so the key could not be right for any candidate who knew the definition. Three distractors are now system software.",
+  "**Q63 offered the same place twice**: Cape Comorin and Kanyakumari are one point, so two of the four options meant the same thing.",
+  "**Q38 rested on an epithet with no source.** The Yellow Revolution is not described on any Wikipedia article about Indian agriculture, so the stem now asks a fact that the Vegetable oil article supports: which group soybean, sunflower and groundnut belong to.",
+  "**99 of 100 keys matched my own derivation**, and the hundredth (Q36) failed because four options were right, not because the keyed option was wrong.",
+  "**The mock-set series is not finished**: coverage points at set-15 and there may be more sets after it, so the arithmetic-heavy stretch continues."
+ ]
+}

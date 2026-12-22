@@ -43,26 +43,26 @@
       },
       "options": [
         {
-          "en": "2013",
-          "as": "2013"
+          "en": "2023",
+          "as": "2023"
         },
         {
           "en": "1974",
           "as": "1974"
         },
         {
-          "en": "2023",
-          "as": "2023"
+          "en": "2013",
+          "as": "2013"
         },
         {
           "en": "1526",
           "as": "1526"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Chandrayaan-3 landed near the lunar south pole on 23 August 2023. Hence the correct answer is 2023.",
-        "as": "চন্দ্ৰযান-3 য়ে 2023 চনৰ 23 আগষ্টত চন্দ্ৰৰ দক্ষিণ মেৰুৰ ওচৰত অৱতৰণ কৰিছিল। গতিকে সঠিক উত্তৰ 2023।"
+        "en": "Chandrayaan-3 landed near the lunar south pole on 23 August 2023, which made India the fourth country to soft-land on the Moon, so the year is 2023.",
+        "as": "চন্দ্ৰযান-3 2023 চনৰ 23 আগষ্টত চন্দ্ৰৰ দক্ষিণ মেৰুৰ ওচৰত অৱতৰণ কৰিছিল, আৰু ভাৰত চতুৰ্থ দেশ হিচাপে পৰিগণিত হৈছিল, গতিকে বছৰটো 2023 হয়।"
       }
     },
     {
@@ -77,19 +77,19 @@
           "as": "193"
         },
         {
-          "en": "189",
-          "as": "189"
-        },
-        {
           "en": "191",
           "as": "191"
+        },
+        {
+          "en": "189",
+          "as": "189"
         },
         {
           "en": "382",
           "as": "382"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
         "en": "In this series each term is 2 × the previous term + 1, so the next term is 191. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
         "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ + 1, গতিকে পৰৱৰ্তী পদ 191। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
@@ -104,19 +104,19 @@
       "options": [
         {
           "en": "FTP",
-          "as": "FTP"
+          "as": "এফটিপি"
         },
         {
           "en": "IMAP",
-          "as": "IMAP"
+          "as": "আইমেপ"
         },
         {
           "en": "SMTP",
-          "as": "SMTP"
+          "as": "এছএমটিপি"
         },
         {
           "en": "HTTP",
-          "as": "HTTP"
+          "as": "এইচটিটিপি"
         }
       ],
       "correct": 2,
@@ -141,15 +141,15 @@
           "as": "বিধিবদ্ধ"
         },
         {
-          "en": "Non-constitutional and non-statutory",
-          "as": "অসাংবিধানিক আৰু অবিধিবদ্ধ"
-        },
-        {
           "en": "Executive",
           "as": "কাৰ্যবাহী"
+        },
+        {
+          "en": "Non-constitutional and non-statutory",
+          "as": "অসাংবিধানিক আৰু অবিধিবদ্ধ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
         "en": "NITI Aayog was created by an executive resolution in 2015; it is neither a constitutional nor a statutory body. Hence the correct answer is Non-constitutional and non-statutory.",
         "as": "নীতি আয়োগ 2015 চনত কাৰ্যবাহী সিদ্ধান্তৰে গঠন কৰা হৈছিল; ই সাংবিধানিক বা বিধিবদ্ধ সংস্থা নহয়। গতিকে সঠিক উত্তৰ অসাংবিধানিক আৰু অবিধিবদ্ধ।"
@@ -211,8 +211,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Madhubani, also called Mithila painting, is a folk art of Bihar. Hence the correct answer is Bihar.",
-        "as": "মধুবনী, যাক মিথিলা চিত্ৰও কোৱা হয়, বিহাৰৰ লোককলা। গতিকে সঠিক উত্তৰ বিহাৰ।"
+        "en": "Madhubani painting is a folk art of the Mithila region of Bihar, painted with natural dyes on walls and cloth, so the State is Bihar.",
+        "as": "মধুবনী চিত্ৰকলা বিহাৰৰ মিথিলা অঞ্চলৰ লোকশিল্প, প্ৰাকৃতিক ৰঙেৰে বেৰ আৰু কাপোৰত অঁকা হয়, গতিকে ৰাজ্যখন বিহাৰ।"
       }
     },
     {
@@ -223,23 +223,23 @@
       },
       "options": [
         {
-          "en": "16",
-          "as": "16"
+          "en": "12",
+          "as": "12"
         },
         {
           "en": "20",
           "as": "20"
         },
         {
-          "en": "12",
-          "as": "12"
+          "en": "16",
+          "as": "16"
         },
         {
           "en": "32",
           "as": "32"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Downstream time = 60/(b + 4) and upstream time = 60/(b − 4); their sum is 8. Solving gives b = 16 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
         "as": "সোঁতৰ দিশত সময় = 60/(b + 4) আৰু বিপৰীত দিশত 60/(b − 4); যোগফল 8। সমাধান কৰিলে b = 16 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
@@ -257,19 +257,19 @@
           "as": "3"
         },
         {
-          "en": "6",
-          "as": "6"
+          "en": "2",
+          "as": "2"
         },
         {
           "en": "1",
           "as": "1"
         },
         {
-          "en": "2",
-          "as": "2"
+          "en": "6",
+          "as": "6"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is B, E, F, A, C, D. D is on floor 6.",
         "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম B, E, F, A, C, D। D য়ে 6 নম্বৰ তলাত থাকে।"
@@ -283,23 +283,23 @@
       },
       "options": [
         {
-          "en": "Verghese Kurien",
-          "as": "ভাৰ্গিজ কুৰিয়েন"
+          "en": "M.S. Swaminathan",
+          "as": "এম.এছ. স্বামীনাথন"
         },
         {
           "en": "RBI Governor",
           "as": "ভাৰতীয় ৰিজাৰ্ভ বেংকৰ গৱৰ্ণৰ"
         },
         {
-          "en": "M.S. Swaminathan",
-          "as": "এম.এছ. স্বামীনাথন"
+          "en": "Verghese Kurien",
+          "as": "ভাৰ্গিজ কুৰিয়েন"
         },
         {
           "en": "Union Finance Ministry",
           "as": "কেন্দ্ৰীয় বিত্ত মন্ত্ৰালয়"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "M.S. Swaminathan led the Green Revolution, which raised wheat and rice yields. Hence the correct answer is M.S. Swaminathan.",
         "as": "এম.এছ. স্বামীনাথনে সেউজ বিপ্লৱৰ নেতৃত্ব দিছিল, যিয়ে ঘেঁহু আৰু ধানৰ উৎপাদন বৃদ্ধি কৰিছিল। গতিকে সঠিক উত্তৰ এম.এছ. স্বামীনাথন।"
@@ -313,12 +313,12 @@
       },
       "options": [
         {
-          "en": "F",
-          "as": "F"
-        },
-        {
           "en": "B",
           "as": "B"
+        },
+        {
+          "en": "F",
+          "as": "F"
         },
         {
           "en": "C",
@@ -329,7 +329,7 @@
           "as": "A"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "The only order from left to right that satisfies every clue is B, C, E, A, D, F. A is at position 4, so two places to the right is F.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, C, E, A, D, F। A য়ে 4 নম্বৰ স্থানত আছে, গতিকে দুখন ঠাই সোঁফালে F বহে।"
@@ -351,18 +351,18 @@
           "as": "1764"
         },
         {
-          "en": "1757",
-          "as": "1757"
-        },
-        {
           "en": "1674",
           "as": "1674"
+        },
+        {
+          "en": "1757",
+          "as": "1757"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Shivaji's coronation took place at Raigad in 1674. Hence the correct answer is 1674.",
-        "as": "শিৱাজীৰ অভিষেক 1674 চনত ৰায়গড়ত হৈছিল। গতিকে সঠিক উত্তৰ 1674।"
+        "en": "Shivaji was crowned Chhatrapati at Raigad in 1674, which founded the Maratha kingdom, so the year of the coronation is 1674.",
+        "as": "শিৱাজী 1674 চনত ৰায়গড়ত ছত্ৰপতি হিচাপে অভিষিক্ত হৈছিল, যাৰ জৰিয়তে মাৰাঠা ৰাজ্যৰ আৰম্ভণি হয়, গতিকে বছৰটো 1674।"
       }
     },
     {
@@ -377,23 +377,24 @@
           "as": "VEMR"
         },
         {
-          "en": "TCKP",
-          "as": "TCKP"
+          "en": "UDLQ",
+          "as": "UDLQ"
         },
         {
           "en": "SBJO",
           "as": "SBJO"
         },
         {
-          "en": "UDLQ",
-          "as": "UDLQ"
+          "en": "TCKP",
+          "as": "TCKP"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "Comparing WIND with YKPF, every letter moves 2 place(s) forward in the alphabet. Applying the same shift to RAIN gives TCKP; shifting in the opposite direction is the trap.",
         "as": "WIND আৰু YKPF তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 2 স্থান আগলৈ যায়। RAIN ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে TCKP পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
-      }
+      },
+      "type": "word_code"
     },
     {
       "id": "hard-math-profit-and-loss-010",
@@ -403,8 +404,8 @@
       },
       "options": [
         {
-          "en": "2.5% loss",
-          "as": "2.5% লোকচান"
+          "en": "0.25% loss",
+          "as": "0.25% লোকচান"
         },
         {
           "en": "no profit, no loss",
@@ -415,11 +416,11 @@
           "as": "5% লোকচান"
         },
         {
-          "en": "0.25% loss",
-          "as": "0.25% লোকচান"
+          "en": "2.5% loss",
+          "as": "2.5% লোকচান"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Equal selling prices with equal gain and loss per cent always give 0.25% loss, because x²/100 = 5²/100 = 0.25. The two cost prices are ₹628.57 and ₹694.74, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
         "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 0.25% লোকচান দিয়ে, কাৰণ x²/100 = 5²/100 = 0.25। দুটা ক্ৰয়মূল্য ₹628.57 আৰু ₹694.74, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
@@ -433,12 +434,12 @@
       },
       "options": [
         {
-          "en": "80",
-          "as": "80"
-        },
-        {
           "en": "21",
           "as": "21"
+        },
+        {
+          "en": "80",
+          "as": "80"
         },
         {
           "en": "443",
@@ -449,10 +450,10 @@
           "as": "25"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "HTTP uses port 80 by default, while HTTPS uses port 443. Hence the correct answer is 80.",
-        "as": "HTTP য়ে ডিফল্টভাৱে প'ৰ্ট 80 ব্যৱহাৰ কৰে, আনহাতে HTTPS য়ে প'ৰ্ট 443। গতিকে সঠিক উত্তৰ 80।"
+        "en": "The HTTP service listens on port 80 by default, while 443 is used for HTTPS, 21 for FTP and 25 for SMTP, so the port is 80.",
+        "as": "HTTP সেৱাই সাধাৰণতে 80 নম্বৰ প'ৰ্টত শুনে, আনহাতে 443 HTTPS, 21 FTP আৰু 25 SMTP ৰ বাবে, গতিকে প'ৰ্টটো 80।"
       }
     },
     {
@@ -501,15 +502,15 @@
           "as": "96"
         },
         {
-          "en": "48",
-          "as": "48"
-        },
-        {
           "en": "78",
           "as": "78"
+        },
+        {
+          "en": "48",
+          "as": "48"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
         "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/18 + 1/36 − 1/24, so A = 1/48 per day and A alone takes 48 days. Treating 18 + 24 + 36 as the answer ignores that each worker appears twice.",
         "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/18 + 1/36 − 1/24, গতিকে A = দিনে 1/48 আৰু অকলে 48 দিন লাগে। 18 + 24 + 36 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
@@ -523,23 +524,23 @@
       },
       "options": [
         {
-          "en": "sister",
-          "as": "ভগী"
+          "en": "wife",
+          "as": "পত্নী"
         },
         {
           "en": "mother",
           "as": "মাক"
         },
         {
-          "en": "wife",
-          "as": "পত্নী"
+          "en": "sister",
+          "as": "ভগী"
         },
         {
           "en": "daughter",
           "as": "জীয়েক"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is wife. The other options would need a link the statements do not provide.",
         "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক পত্নী। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
@@ -571,8 +572,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Aryabhata, launched in 1975, was India's first satellite. Hence the correct answer is Aryabhata.",
-        "as": "1975 চনত উৎক্ষেপণ কৰা আৰ্যভট্ট ভাৰতৰ প্ৰথম উপগ্ৰহ আছিল। গতিকে সঠিক উত্তৰ আৰ্যভট্ট।"
+        "en": "Aryabhata was launched on 19 April 1975 and was India's first satellite, named after the astronomer, so the answer is Aryabhata.",
+        "as": "আৰ্যভট্ট 1975 চনৰ 19 এপ্ৰিলত উৎক্ষেপণ কৰা হৈছিল আৰু ভাৰতৰ প্ৰথম উপগ্ৰহ আছিল, গতিকে উত্তৰটো আৰ্যভট্ট।"
       }
     },
     {
@@ -591,15 +592,15 @@
           "as": "4"
         },
         {
-          "en": "2",
-          "as": "2"
-        },
-        {
           "en": "3",
           "as": "3"
+        },
+        {
+          "en": "2",
+          "as": "2"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is F, B, E, C, D, A. E is on floor 3.",
         "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম F, B, E, C, D, A। E য়ে 3 নম্বৰ তলাত থাকে।"
@@ -643,8 +644,8 @@
       },
       "options": [
         {
-          "en": "28",
-          "as": "28"
+          "en": "14",
+          "as": "14"
         },
         {
           "en": "7",
@@ -655,11 +656,11 @@
           "as": "38.5"
         },
         {
-          "en": "14",
-          "as": "14"
+          "en": "28",
+          "as": "28"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Cylinder volume = πr²h = 22/7 × 3.5² × 40 = 1540 cm³. The tank's rise is volume ÷ base area = 1540 ÷ (11 × 10) = 14 cm. Dividing by the cylinder's height instead of the tank's base area is the trap.",
         "as": "চুঙাৰ আয়তন = πr²h = 22/7 × 3.5² × 40 = 1540 cm³। টেংকত উচ্চতা = আয়তন ÷ ভূমি কালি = 1540 ÷ (11 × 10) = 14 cm। টেঙকৰ ভূমি কালিৰ সলনি চুঙাৰ উচ্চতাৰে হৰণ কৰাটো ভুল।"
@@ -677,23 +678,24 @@
           "as": "A ≤ E"
         },
         {
-          "en": "A ≤ D",
-          "as": "A ≤ D"
+          "en": "D > C",
+          "as": "D > C"
         },
         {
           "en": "A > E",
           "as": "A > E"
         },
         {
-          "en": "D > C",
-          "as": "D > C"
+          "en": "A ≤ D",
+          "as": "A ≤ D"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Every ordering of the four persons that satisfies E > C, D > E also satisfies D > C, so it is the only definite conclusion. The other options fail in at least one consistent ordering, so they cannot be concluded.",
         "as": "E > C, D > E সন্তুষ্ট কৰা প্ৰতিটো ক্ৰমতে D > C সত্য, গতিকে ইয়েই একমাত্ৰ নিশ্চিত সিদ্ধান্ত। আন বিকল্পবোৰ অন্ততঃ এটা সঙ্গত ক্ৰমত অসত্য, গতিকে সিদ্ধান্ত কৰিব নোৱাৰি।"
-      }
+      },
+      "type": "inequality_direct"
     },
     {
       "id": "hard-ga-history-010",
@@ -707,22 +709,22 @@
           "as": "আকবৰ"
         },
         {
-          "en": "Kautilya",
-          "as": "কৌটিল্য"
-        },
-        {
           "en": "Todar Mal",
           "as": "টোডৰ মল"
+        },
+        {
+          "en": "Kautilya",
+          "as": "কৌটিল্য"
         },
         {
           "en": "Ashoka",
           "as": "অশোক"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The Arthashastra, a treatise on statecraft and economics, is attributed to Kautilya (Chanakya). Hence the correct answer is Kautilya.",
-        "as": "ৰাজনীতি আৰু অৰ্থনীতিৰ গ্ৰন্থ অৰ্থশাস্ত্ৰ কৌটিল্য (চাণক্য) লৈ আৰোপিত। গতিকে সঠিক উত্তৰ কৌটিল্য।"
+        "en": "The Arthashastra is a treatise on statecraft and economics written by Kautilya, also called Chanakya, so the author is Kautilya.",
+        "as": "অৰ্থশাস্ত্ৰ ৰাজনীতি আৰু অৰ্থনীতিৰ গ্ৰন্থ, কৌটিল্যই ৰচনা কৰিছিল, তেওঁক চাণক্যও কোৱা হয়, গতিকে ৰচয়িতা কৌটিল্য।"
       }
     },
     {
@@ -763,12 +765,12 @@
       },
       "options": [
         {
-          "en": "45% increase",
-          "as": "45% বৃদ্ধি"
-        },
-        {
           "en": "46.25% increase",
           "as": "46.25% বৃদ্ধি"
+        },
+        {
+          "en": "45% increase",
+          "as": "45% বৃদ্ধি"
         },
         {
           "en": "48.25% increase",
@@ -779,7 +781,7 @@
           "as": "45% হ্ৰাস"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Net factor = 1.30 × 0.90 × 1.25 = 1.463, so the change is 46.25% increase. Percentage changes multiply; adding them (30 − 10 + 25 = 45%) is the trap and is not the answer.",
         "as": "মুঠ গুণক = 1.30 × 0.90 × 1.25 = 1.463, গতিকে 46.25% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (30 − 10 + 25 = 45%) ভুল উত্তৰ পোৱা যায়।"
@@ -793,12 +795,12 @@
       },
       "options": [
         {
-          "en": "21.25% decrease",
-          "as": "21.25% হ্ৰাস"
-        },
-        {
           "en": "10% increase",
           "as": "10% বৃদ্ধি"
+        },
+        {
+          "en": "21.25% decrease",
+          "as": "21.25% হ্ৰাস"
         },
         {
           "en": "19.25% decrease",
@@ -809,7 +811,7 @@
           "as": "10% হ্ৰাস"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Net factor = 1.05 × 0.60 × 1.25 = 0.7875, so the change is 21.25% decrease. Percentage changes multiply; adding them (5 − 40 + 25 = -10%) is the trap and is not the answer.",
         "as": "মুঠ গুণক = 1.05 × 0.60 × 1.25 = 0.7875, গতিকে 21.25% হ্ৰাস। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (5 − 40 + 25 = -10%) ভুল উত্তৰ পোৱা যায়।"
@@ -824,25 +826,25 @@
       "options": [
         {
           "en": "UNIVAC",
-          "as": "UNIVAC"
+          "as": "ইউনিভেক"
         },
         {
           "en": "IBM PC",
-          "as": "IBM PC"
-        },
-        {
-          "en": "EDVAC",
-          "as": "EDVAC"
+          "as": "আইবিএম পি চি"
         },
         {
           "en": "ENIAC",
-          "as": "ENIAC"
+          "as": "এনিয়াক"
+        },
+        {
+          "en": "EDVAC",
+          "as": "এডভেক"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "ENIAC, completed in 1945, was the first general-purpose electronic digital computer. Hence the correct answer is ENIAC.",
-        "as": "1945 চনত সম্পূৰ্ণ হোৱা ENIAC প্ৰথম সাধাৰণ উদ্দেশ্যৰ ইলেক্ট্ৰনিক ডিজিটেল কম্পিউটাৰ আছিল। গতিকে সঠিক উত্তৰ ENIAC।"
+        "en": "ENIAC was completed in 1946 and was the first general-purpose electronic computer, built with vacuum tubes, so the answer is ENIAC.",
+        "as": "এনিয়াক 1946 চনত সম্পূৰ্ণ হৈছিল আৰু প্ৰথম সাধাৰণ উদেশ্যৰ ইলেক্ট্ৰনিক কম্পিউটাৰ আছিল, গতিকে উত্তৰটো এনিয়াক।"
       }
     },
     {
@@ -861,15 +863,15 @@
           "as": "20% লোকচান"
         },
         {
-          "en": "16% loss",
-          "as": "16% লোকচান"
-        },
-        {
           "en": "40% loss",
           "as": "40% লোকচান"
+        },
+        {
+          "en": "16% loss",
+          "as": "16% লোকচান"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
         "en": "Equal selling prices with equal gain and loss per cent always give 16% loss, because x²/100 = 40²/100 = 16. The two cost prices are ₹1857.14 and ₹4333.33, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
         "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 16% লোকচান দিয়ে, কাৰণ x²/100 = 40²/100 = 16। দুটা ক্ৰয়মূল্য ₹1857.14 আৰু ₹4333.33, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
@@ -883,8 +885,8 @@
       },
       "options": [
         {
-          "en": "Carbon dioxide",
-          "as": "কাৰ্বন ডাইঅক্সাইড"
+          "en": "Nitrous oxide",
+          "as": "নাইট্ৰাছ অক্সাইড"
         },
         {
           "en": "Nitrogen",
@@ -895,11 +897,11 @@
           "as": "আৰ্গন"
         },
         {
-          "en": "Nitrous oxide",
-          "as": "নাইট্ৰাছ অক্সাইড"
+          "en": "Carbon dioxide",
+          "as": "কাৰ্বন ডাইঅক্সাইড"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Nitrous oxide (N2O) is called laughing gas and is used as an anaesthetic. Hence the correct answer is Nitrous oxide.",
         "as": "নাইট্ৰাছ অক্সাইড (N2O) ক হাঁহি গেছ বোলা হয় আৰু ইয়াক নিচাযুক্ত ঔষধ হিচাপে ব্যৱহাৰ কৰা হয়। গতিকে সঠিক উত্তৰ নাইট্ৰাছ অক্সাইড।"
@@ -917,22 +919,22 @@
           "as": "চিলিকা হ্ৰদ"
         },
         {
-          "en": "Wular Lake",
-          "as": "ৱুলাৰ হ্ৰদ"
-        },
-        {
           "en": "Lake Baikal",
           "as": "বৈকাল হ্ৰদ"
+        },
+        {
+          "en": "Wular Lake",
+          "as": "ৱুলাৰ হ্ৰদ"
         },
         {
           "en": "Lake Superior",
           "as": "চুপিৰিয়ৰ হ্ৰদ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Lake Baikal in Siberia is the deepest and oldest freshwater lake in the world. Hence the correct answer is Lake Baikal.",
-        "as": "চাইবেৰিয়াৰ বৈকাল হ্ৰদ পৃথিৱীৰ আটাইতকৈ গভীৰ আৰু পুৰণি মিঠা পানীৰ হ্ৰদ। গতিকে সঠিক উত্তৰ বৈকাল হ্ৰদ।"
+        "en": "Lake Baikal in Siberia is the deepest lake in the world at about 1,642 metres, deeper than any other lake, so the answer is Lake Baikal.",
+        "as": "চাইবেৰিয়াৰ বৈকাল হ্ৰদ প্ৰায় 1,642 মিটাৰ গভীৰ, পৃথিৱীৰ আটাইতকৈ গভীৰ হ্ৰদ, গতিকে উত্তৰটো বৈকাল হ্ৰদ।"
       }
     },
     {
@@ -1003,23 +1005,23 @@
       },
       "options": [
         {
-          "en": "Chief Justice of India",
-          "as": "ভাৰতৰ মুখ্য ন্যায়াধীশ"
+          "en": "Citric acid",
+          "as": "চাইট্ৰিক অম্ল"
         },
         {
           "en": "Lord Mountbatten",
           "as": "লৰ্ড মাউণ্টবেটেন"
         },
         {
-          "en": "Citric acid",
-          "as": "চাইট্ৰিক অম্ল"
+          "en": "Chief Justice of India",
+          "as": "ভাৰতৰ মুখ্য ন্যায়াধীশ"
         },
         {
           "en": "Nitrogen",
           "as": "নাইট্ৰজেন"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Lemon contains citric acid; curd contains lactic acid and vinegar contains acetic acid. Hence the correct answer is Citric acid.",
         "as": "নেমুত চাইট্ৰিক অম্ল থাকে; দৈত লেক্টিক অম্ল আৰু ভিনেগাৰত এচিটিক অম্ল থাকে। গতিকে সঠিক উত্তৰ চাইট্ৰিক অম্ল।"
@@ -1071,19 +1073,20 @@
           "as": "NGCH"
         },
         {
-          "en": "PIEJ",
-          "as": "PIEJ"
-        },
-        {
           "en": "OHDI",
           "as": "OHDI"
+        },
+        {
+          "en": "PIEJ",
+          "as": "PIEJ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "Comparing TREE with WUHH, every letter moves 3 place(s) forward in the alphabet. Applying the same shift to LEAF gives OHDI; shifting in the opposite direction is the trap.",
         "as": "TREE আৰু WUHH তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 3 স্থান আগলৈ যায়। LEAF ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে OHDI পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
-      }
+      },
+      "type": "word_code"
     },
     {
       "id": "hard-reason-floor-puzzle-004",
@@ -1127,22 +1130,22 @@
           "as": "শব্দ প্ৰক্ৰিয়াকৰণ চফ্টৱেৰ"
         },
         {
-          "en": "Database software",
-          "as": "ডেটাবেছ চফ্টৱেৰ"
+          "en": "Operating system",
+          "as": "অপাৰেটিং ছিষ্টেম"
         },
         {
-          "en": "Spreadsheet",
-          "as": "স্প্ৰেডশ্বীট"
+          "en": "Device driver",
+          "as": "ডিভাইচ ড্ৰাইভাৰ"
         },
         {
-          "en": "Presentation software",
-          "as": "প্ৰেজেণ্টেচন চফ্টৱেৰ"
+          "en": "Compiler",
+          "as": "কম্পাইলাৰ"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "A word processor is application software; an operating system is system software. Hence the correct answer is Word processor.",
-        "as": "শব্দ প্ৰক্ৰিয়াকৰণ এপ্লিকেচন চফ্টৱেৰ; অপাৰেটিং চিষ্টেম চিষ্টেম চফ্টৱেৰ। গতিকে সঠিক উত্তৰ শব্দ প্ৰক্ৰিয়াকৰণ চফ্টৱেৰ।"
+        "en": "A word processor is used to write and edit documents, which makes it application software, while an operating system, a device driver and a compiler are system software.",
+        "as": "শব্দ প্ৰক্ৰিয়ক দস্তাবেজ লিখি সম্পাদনা কৰিবলৈ ব্যৱহাৰ হয়, গতিকে ই এপ্লিকেশ্যন ছফ্টৱেৰ, আনহাতে অপাৰেটিং ছিষ্টেম, ডিভাইচ ড্ৰাইভাৰ আৰু কম্পাইলাৰ ছিষ্টেম ছফ্টৱেৰ।"
       }
     },
     {
@@ -1153,33 +1156,34 @@
       },
       "options": [
         {
-          "en": "3 × 10^8 m/s",
-          "as": "3 × 10^8 m/s"
+          "en": "343 m/s",
+          "as": "343 মি/ছ"
         },
         {
-          "en": "343 m/s",
-          "as": "343 m/s"
+          "en": "3 × 10^8 m/s",
+          "as": "3 × 10^8 মি/ছ"
         },
         {
           "en": "1.5 × 10^8 m/s",
-          "as": "1.5 × 10^8 m/s"
+          "as": "1.5 × 10^8 মি/ছ"
         },
         {
           "en": "3 × 10^5 km/s",
-          "as": "3 × 10^5 km/s"
+          "as": "3 × 10^5 কি.মি./ছ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Light travels at about 3 × 10^8 metres per second in vacuum, which is 300,000 km per second. Hence the correct answer is 3 × 10^8 m/s.",
         "as": "পোহৰে শূন্য মাধ্যমত প্ৰায় 3 × 10^8 মিটাৰ প্ৰতি ছেকেণ্ড বেগেৰে যায়, অৰ্থাৎ প্ৰতি ছেকেণ্ডত 300,000 কিমি। গতিকে সঠিক উত্তৰ 3 × 10^8 m/s।"
-      }
+      },
+      "type": "numeric_units"
     },
     {
       "id": "hard-ga-economy-020",
       "q": {
-        "en": "The Yellow Revolution is associated with which crop group?",
-        "as": "হালধীয়া বিপ্লৱ কোনটো শস্য গোটৰ সৈতে জড়িত?"
+        "en": "Soybean, sunflower and groundnut are grown mainly to produce which of the following?",
+        "as": "ছয়াবিন, সূৰ্যমুখী আৰু বাদাম মূলতঃ তলত দিয়া কোনটো উৎপাদন কৰিবলৈ খেতি কৰা হয়?"
       },
       "options": [
         {
@@ -1191,18 +1195,18 @@
           "as": "ঘেঁহু"
         },
         {
-          "en": "Pulses",
-          "as": "দাইল"
-        },
-        {
           "en": "Oilseeds",
           "as": "তেলবীজ"
+        },
+        {
+          "en": "Pulses",
+          "as": "দাইল"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "The Yellow Revolution refers to increased production of oilseeds such as mustard and sunflower. Hence the correct answer is Oilseeds.",
-        "as": "হালধীয়া বিপ্লৱে সৰিয়হ আৰু সূৰ্যমুখীৰ দৰে তেলবীজৰ উৎপাদন বৃদ্ধিক বুজায়। গতিকে সঠিক উত্তৰ তেলবীজ।"
+        "en": "Soybean, sunflower and groundnut are crushed to press cooking oil, and crops grown for this purpose form the oilseed group, so the answer is oilseeds.",
+        "as": "ছয়াবিন, সূৰ্যমুখী আৰু বাদামক চেপি ৰন্ধন তেল উলিওৱা হয়, আৰু এনে শস্যৰ শ্ৰেণীকে তৈলবীজ বোলা হয়, গতিকে উত্তৰটো তৈলবীজ।"
       }
     },
     {
@@ -1243,23 +1247,23 @@
       },
       "options": [
         {
-          "en": "24",
-          "as": "24"
+          "en": "22",
+          "as": "22"
         },
         {
           "en": "4",
           "as": "4"
         },
         {
-          "en": "22",
-          "as": "22"
+          "en": "24",
+          "as": "24"
         },
         {
           "en": "20",
           "as": "20"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Substitute a = 5 and b = 3 into the definition: 5² − 3 = 25 − 3 = 22. Hence the answer is 22. Using ordinary multiplication or addition instead of the defined operation is the trap.",
         "as": "সংজ্ঞাত a = 5 আৰু b = 3 বহুৱাওক: 5² − 3 = 25 − 3 = 22। গতিকে উত্তৰ 22। সংজ্ঞায়িত ক্ৰিয়াৰ সলনি সাধাৰণ পূৰণ বা যোগ ব্যৱহাৰ কৰাটো ভুল।"
@@ -1311,15 +1315,15 @@
           "as": "B"
         },
         {
-          "en": "C",
-          "as": "C"
-        },
-        {
           "en": "E",
           "as": "E"
+        },
+        {
+          "en": "C",
+          "as": "C"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "The only clockwise arrangement that satisfies every clue is A, D, C, E, B, F. Two seats to the right of F is E.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, D, C, E, B, F। F ৰ পৰা দুখন আসন সোঁফালে E বহে।"
@@ -1341,18 +1345,18 @@
           "as": "Ctrl + Z"
         },
         {
-          "en": "Ctrl + V",
-          "as": "Ctrl + V"
-        },
-        {
           "en": "Ctrl + C",
           "as": "Ctrl + C"
+        },
+        {
+          "en": "Ctrl + V",
+          "as": "Ctrl + V"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Ctrl + V pastes the clipboard contents at the cursor. Hence the correct answer is Ctrl + V.",
-        "as": "Ctrl + V য়ে কাৰ্ছৰৰ স্থানত ক্লিপব'ৰ্ডৰ সমল পেষ্ট কৰে। গতিকে সঠিক উত্তৰ Ctrl + V।"
+        "en": "Ctrl + V pastes whatever was last copied or cut to the clipboard, while Ctrl + C copies and Ctrl + X cuts, so the shortcut is Ctrl + V.",
+        "as": "Ctrl + V এ ক্লিপব'ৰ্ডত থকা শেষৰ সমল পेস্ট কৰে, Ctrl + C এ কপি আৰু Ctrl + X এ কাট কৰে, গতিকে চৰ্টকাটটো Ctrl + V।"
       }
     },
     {
@@ -1363,8 +1367,8 @@
       },
       "options": [
         {
-          "en": "Central Processing Unit",
-          "as": "কেন্দ্ৰীয় প্ৰক্ৰিয়াকৰণ একক"
+          "en": "HyperText Markup Language",
+          "as": "হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ"
         },
         {
           "en": "Random Access Memory",
@@ -1375,11 +1379,11 @@
           "as": "ৰিড অনলি মেম'ৰি"
         },
         {
-          "en": "HyperText Markup Language",
-          "as": "হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ"
+          "en": "Central Processing Unit",
+          "as": "কেন্দ্ৰীয় প্ৰক্ৰিয়াকৰণ একক"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "HTML is the markup language used to structure web pages. Hence the correct answer is HyperText Markup Language.",
         "as": "HTML হ'ল ৱেব পৃষ্ঠা গঠন কৰিবলৈ ব্যৱহাৰ কৰা মাৰ্কআপ ভাষা। গতিকে সঠিক উত্তৰ হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ।"
@@ -1397,19 +1401,19 @@
           "as": "ন লাভ, ন লোকচান"
         },
         {
-          "en": "8% loss",
-          "as": "8% লোকচান"
+          "en": "0.64% loss",
+          "as": "0.64% লোকচান"
         },
         {
           "en": "4% loss",
           "as": "4% লোকচান"
         },
         {
-          "en": "0.64% loss",
-          "as": "0.64% লোকচান"
+          "en": "8% loss",
+          "as": "8% লোকচান"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Equal selling prices with equal gain and loss per cent always give 0.64% loss, because x²/100 = 8²/100 = 0.64. The two cost prices are ₹814.81 and ₹956.52, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
         "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 0.64% লোকচান দিয়ে, কাৰণ x²/100 = 8²/100 = 0.64। দুটা ক্ৰয়মূল্য ₹814.81 আৰু ₹956.52, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
@@ -1427,22 +1431,22 @@
           "as": "জেনেভা"
         },
         {
-          "en": "Oslo",
-          "as": "অছল'"
-        },
-        {
           "en": "Stockholm",
           "as": "ষ্টকহ'ম"
+        },
+        {
+          "en": "Oslo",
+          "as": "অছল'"
         },
         {
           "en": "New York",
           "as": "নিউয়ৰ্ক"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The Nobel Peace Prize is awarded in Oslo, while the other Nobel prizes are awarded in Stockholm. Hence the correct answer is Oslo.",
-        "as": "শান্তিৰ ন'বেল বঁটা অছল'ত প্ৰদান কৰা হয়, আন ন'বেল বঁটা ষ্টকহ'মত। গতিকে সঠিক উত্তৰ অছল'।"
+        "en": "The Nobel Peace Prize is presented in Oslo in Norway, while the other Nobel prizes are presented in Stockholm, so the city is Oslo.",
+        "as": "শান্তিৰ ন'বেল বঁটা নৰৱেৰ ৰাজধানী অছল'ত প্ৰদান কৰা হয়, আন ন'বেল বঁটাসমূহ ষ্টকহমত দিয়া হয়, গতিকে চহৰখন অছল' হয়।"
       }
     },
     {
@@ -1453,8 +1457,8 @@
       },
       "options": [
         {
-          "en": "F5",
-          "as": "F5"
+          "en": "F2",
+          "as": "F2"
         },
         {
           "en": "F12",
@@ -1465,14 +1469,14 @@
           "as": "F1"
         },
         {
-          "en": "F2",
-          "as": "F2"
+          "en": "F5",
+          "as": "F5"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Pressing F5 reloads the current web page in most browsers. Hence the correct answer is F5.",
-        "as": "বেছিভাগ ব্ৰাউজাৰত F5 টিপিলে বৰ্তমান ৱেব পৃষ্ঠা পুনৰ ল'ড হয়। গতিকে সঠিক উত্তৰ F5।"
+        "en": "F5 reloads the current web page in a browser, while F1 opens help and F12 opens developer tools, so the function key is F5.",
+        "as": "F5 এ ব্ৰাউজাৰত চলি থকা পৃষ্ঠা পুনৰ লোড কৰে, F1 এ সহায় আৰু F12 এ ডেভেলপাৰ সঁজুলি খোলে, গতিকে ফাংচন কীটো F5 হয়।"
       }
     },
     {
@@ -1483,12 +1487,12 @@
       },
       "options": [
         {
-          "en": "C",
-          "as": "C"
-        },
-        {
           "en": "B",
           "as": "B"
+        },
+        {
+          "en": "C",
+          "as": "C"
         },
         {
           "en": "A",
@@ -1499,7 +1503,7 @@
           "as": "D"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "The only clockwise arrangement that satisfies every clue is A, B, F, D, E, C. The person opposite E, three seats away, is B.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, B, F, D, E, C। E ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত B বহে।"
@@ -1517,22 +1521,22 @@
           "as": "অথৰ্ববেদ"
         },
         {
-          "en": "Yajurveda",
-          "as": "যজুৰ্বেদ"
-        },
-        {
           "en": "Rigveda",
           "as": "ঋগ্বেদ"
+        },
+        {
+          "en": "Yajurveda",
+          "as": "যজুৰ্বেদ"
         },
         {
           "en": "Samaveda",
           "as": "সামবেদ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The Gayatri Mantra is found in the Rigveda and is dedicated to Savitr. Hence the correct answer is Rigveda.",
-        "as": "গায়ত্ৰী মন্ত্ৰ ঋগ্বেদত পোৱা যায় আৰু ই সৱিতৃক উৎসৰ্গিত। গতিকে সঠিক উত্তৰ ঋগ্বেদ।"
+        "en": "The Gayatri Mantra is a hymn of the Rigveda, addressed to the solar deity Savitr, so the Veda it appears in is the Rigveda.",
+        "as": "গায়ত্ৰী মন্ত্ৰ ঋগ্বেদৰ এটা প্ৰসিদ্ধ স্তোত্ৰ, সূৰ্য দেৱতা সবিতৃক সম্বোধন কৰা হৈছে, গতিকে ই ঋগ্বেদত পোৱা যায়।"
       }
     },
     {
@@ -1551,15 +1555,15 @@
           "as": "আকবৰ"
         },
         {
-          "en": "Kautilya",
-          "as": "কৌটিল্য"
-        },
-        {
           "en": "Ashoka",
           "as": "অশোক"
+        },
+        {
+          "en": "Kautilya",
+          "as": "কৌটিল্য"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "Ashoka fought the Kalinga war in about 261 BCE and then embraced Buddhism. Hence the correct answer is Ashoka.",
         "as": "অশোকই প্ৰায় 261 খ্ৰীষ্টপূৰ্বত কলিঙ্গ যুদ্ধ কৰিছিল আৰু তাৰ পিছত বৌদ্ধ ধৰ্ম গ্ৰহণ কৰিছিল। গতিকে সঠিক উত্তৰ অশোক।"
@@ -1603,8 +1607,8 @@
       },
       "options": [
         {
-          "en": "52",
-          "as": "52"
+          "en": "28",
+          "as": "28"
         },
         {
           "en": "14",
@@ -1615,11 +1619,11 @@
           "as": "56"
         },
         {
-          "en": "28",
-          "as": "28"
+          "en": "52",
+          "as": "52"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/7 + 1/35 − 1/10, so A = 1/28 per day and A alone takes 28 days. Treating 7 + 10 + 35 as the answer ignores that each worker appears twice.",
         "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/7 + 1/35 − 1/10, গতিকে A = দিনে 1/28 আৰু অকলে 28 দিন লাগে। 7 + 10 + 35 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
@@ -1633,12 +1637,12 @@
       },
       "options": [
         {
-          "en": "39",
-          "as": "39"
-        },
-        {
           "en": "37",
           "as": "37"
+        },
+        {
+          "en": "39",
+          "as": "39"
         },
         {
           "en": "109",
@@ -1649,7 +1653,7 @@
           "as": "41"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Substitute a = 4 and b = 5 into the definition: 4³ − 5² = 64 − 25 = 39. Hence the answer is 39. Using ordinary multiplication or addition instead of the defined operation is the trap.",
         "as": "সংজ্ঞাত a = 4 আৰু b = 5 বহুৱাওক: 4³ − 5² = 64 − 25 = 39। গতিকে উত্তৰ 39। সংজ্ঞায়িত ক্ৰিয়াৰ সলনি সাধাৰণ পূৰণ বা যোগ ব্যৱহাৰ কৰাটো ভুল।"
@@ -1741,8 +1745,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Buddha attained enlightenment under the Bodhi tree at Bodh Gaya in Bihar. Hence the correct answer is Bodh Gaya.",
-        "as": "বুদ্ধই বিহাৰৰ বোধগয়াত বোধি বৃক্ষৰ তলত বোধি লাভ কৰিছিল। গতিকে সঠিক উত্তৰ বোধগয়া।"
+        "en": "Siddhartha Gautama attained enlightenment under the Bodhi tree at Bodh Gaya in Bihar, so the place is Bodh Gaya.",
+        "as": "সিদ্ধাৰ্থ গৌতমে বিহাৰৰ বোধগয়াত বোধি বৃক্ষৰ তলত জ্ঞান লাভ কৰিছিল, সেই ঠাইকে বোধগয়া বোলা হয়, গতিকে উত্তৰটো বোধগয়া।"
       }
     },
     {
@@ -1787,19 +1791,19 @@
           "as": "5% হ্ৰাস"
         },
         {
-          "en": "1% decrease",
-          "as": "1% হ্ৰাস"
-        },
-        {
           "en": "5% increase",
           "as": "5% বৃদ্ধি"
+        },
+        {
+          "en": "1% decrease",
+          "as": "1% হ্ৰাস"
         },
         {
           "en": "1% increase",
           "as": "1% বৃদ্ধি"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "Net factor = 1.20 × 0.75 × 1.10 = 0.99, so the change is 1% decrease. Percentage changes multiply; adding them (20 − 25 + 10 = 5%) is the trap and is not the answer.",
         "as": "মুঠ গুণক = 1.20 × 0.75 × 1.10 = 0.99, গতিকে 1% হ্ৰাস। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (20 − 25 + 10 = 5%) ভুল উত্তৰ পোৱা যায়।"
@@ -1814,25 +1818,25 @@
       "options": [
         {
           "en": "RAM",
-          "as": "RAM"
+          "as": "ৰেম"
         },
         {
           "en": "CPU",
-          "as": "CPU"
-        },
-        {
-          "en": "Touch screen",
-          "as": "টাচ স্ক্ৰীন"
+          "as": "চিপিইউ"
         },
         {
           "en": "Monitor",
           "as": "মণিটৰ"
+        },
+        {
+          "en": "Touch screen",
+          "as": "টাচ স্ক্ৰীন"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "A touch screen accepts touch input and also displays output. Hence the correct answer is Touch screen.",
-        "as": "টাচ স্ক্ৰীনে স্পৰ্শ ইনপুট লয় আৰু আউটপুটও দেখুৱায়। গতিকে সঠিক উত্তৰ টাচ স্ক্ৰীন।"
+        "en": "A touch screen shows output and also accepts taps as input, while a monitor only shows output, so the device is a touch screen.",
+        "as": "টাচ স্ক্ৰীনে আউটপুট দেখুৱায় আৰু টিপিও ইনপুট হিচাপে লয়, মণিটৰে কেৱল দেখুৱায়, গতিকে যন্ত্ৰটো টাচ স্ক্ৰীন।"
       }
     },
     {
@@ -1877,19 +1881,19 @@
           "as": "ৰিড অনলি মেম'ৰি"
         },
         {
-          "en": "HyperText Markup Language",
-          "as": "হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ"
+          "en": "Central Processing Unit",
+          "as": "কেন্দ্ৰীয় প্ৰক্ৰিয়াকৰণ একক"
         },
         {
           "en": "Random Access Memory",
           "as": "ৰেণ্ডম এক্সেছ মেম'ৰি"
         },
         {
-          "en": "Central Processing Unit",
-          "as": "কেন্দ্ৰীয় প্ৰক্ৰিয়াকৰণ একক"
+          "en": "HyperText Markup Language",
+          "as": "হাইপাৰটেক্সট মাৰ্কআপ লেংগুৱেজ"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "The CPU executes instructions and is often called the brain of the computer. Hence the correct answer is Central Processing Unit.",
         "as": "CPU য়ে নিৰ্দেশনা কাৰ্যকৰী কৰে আৰু ইয়াক কম্পিউটাৰৰ মগজু বোলা হয়। গতিকে সঠিক উত্তৰ কেন্দ্ৰীয় প্ৰক্ৰিয়াকৰণ একক।"
@@ -1933,26 +1937,26 @@
       },
       "options": [
         {
-          "en": "Cape Comorin",
-          "as": "কেপ কমোৰিন"
+          "en": "Dhanushkodi",
+          "as": "ধনুষ্কোডি"
         },
         {
-          "en": "Kashmir",
-          "as": "কাশ্মীৰ"
-        },
-        {
-          "en": "Indira Point",
-          "as": "ইন্দিৰা পইণ্ট"
+          "en": "Goa",
+          "as": "গোৱা"
         },
         {
           "en": "Kanyakumari",
           "as": "কন্যাকুমাৰী"
+        },
+        {
+          "en": "Indira Point",
+          "as": "ইন্দিৰা পইণ্ট"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Indira Point on Great Nicobar is the southernmost point of India. Hence the correct answer is Indira Point.",
-        "as": "গ্ৰেট নিকোবৰৰ ইন্দিৰা পইণ্ট ভাৰতৰ আটাইতকৈ দক্ষিণৰ বিন্দু। গতিকে সঠিক উত্তৰ ইন্দিৰা পইণ্ট।"
+        "en": "Indira Point in the Nicobar Islands is the southernmost point of Indian territory, while Kanyakumari is the southernmost point of the mainland.",
+        "as": "নিকোবৰ দ্বীপপুঞ্জৰ ইন্দিৰা পইণ্ট ভাৰতীয় ভূখণ্ডৰ আটাইতকৈ দক্ষিণৰ বিন্দু, আনহাতে কন্যাকুমাৰী মূল ভূখণ্ডৰ আটাইতকৈ দক্ষিণৰ বিন্দু।"
       }
     },
     {
@@ -1963,23 +1967,23 @@
       },
       "options": [
         {
-          "en": "400",
-          "as": "400"
+          "en": "256",
+          "as": "256"
         },
         {
           "en": "128",
           "as": "128"
         },
         {
-          "en": "256",
-          "as": "256"
+          "en": "400",
+          "as": "400"
         },
         {
           "en": "200",
           "as": "200"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Each operation leaves (1 − 100/500) of the milk, so after 3 operations the milk is 500 × (400/500)^3 = 256 litres. Subtracting 100 × 3 litres is the trap, because the amount removed shrinks with the mixture.",
         "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 100/500) অংশ থাকে, গতিকে 3 বাৰৰ পিছত গাখীৰ = 500 × (400/500)^3 = 256 লিটাৰ। 100 × 3 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
@@ -1997,7 +2001,7 @@
           "as": "গংগা"
         },
         {
-          "en": "Ganga and Brahmaputra",
+          "en": "Ganges and Brahmaputra",
           "as": "গংগা আৰু ব্ৰহ্মপুত্ৰ"
         },
         {
@@ -2031,15 +2035,15 @@
           "as": "31"
         },
         {
-          "en": "-33",
-          "as": "-33"
-        },
-        {
           "en": "33",
           "as": "33"
+        },
+        {
+          "en": "-33",
+          "as": "-33"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "Substitute a = 7 and b = 4 into the definition: 7 + 4 = 11 and 7 − 4 = 3, so the value is 11 × 3 = 33. Hence the answer is 33. Using ordinary multiplication or addition instead of the defined operation is the trap.",
         "as": "সংজ্ঞাত a = 7 আৰু b = 4 বহুৱাওক: 7 + 4 = 11 and 7 − 4 = 3, so the value is 11 × 3 = 33। গতিকে উত্তৰ 33। সংজ্ঞায়িত ক্ৰিয়াৰ সলনি সাধাৰণ পূৰণ বা যোগ ব্যৱহাৰ কৰাটো ভুল।"
@@ -2053,8 +2057,8 @@
       },
       "options": [
         {
-          "en": "36% loss",
-          "as": "36% লোকচান"
+          "en": "no profit, no loss",
+          "as": "ন লাভ, ন লোকচান"
         },
         {
           "en": "30% loss",
@@ -2065,11 +2069,11 @@
           "as": "60% লোকচান"
         },
         {
-          "en": "no profit, no loss",
-          "as": "ন লাভ, ন লোকচান"
+          "en": "36% loss",
+          "as": "36% লোকচান"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Equal selling prices with equal gain and loss per cent always give 36% loss, because x²/100 = 60²/100 = 36. The two cost prices are ₹2625 and ₹10500, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
         "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 36% লোকচান দিয়ে, কাৰণ x²/100 = 60²/100 = 36। দুটা ক্ৰয়মূল্য ₹2625 আৰু ₹10500, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
@@ -2083,26 +2087,26 @@
       },
       "options": [
         {
-          "en": "Java",
-          "as": "জাভা"
+          "en": "CSS",
+          "as": "চিএছএছ"
         },
         {
           "en": "HTML",
-          "as": "HTML"
+          "as": "এইচটিএমএল"
         },
         {
           "en": "Python",
           "as": "পাইথন"
         },
         {
-          "en": "CSS",
-          "as": "CSS"
+          "en": "Java",
+          "as": "জাভা"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Cascading Style Sheets control the layout, colours and fonts of web pages. Hence the correct answer is CSS.",
-        "as": "কাস্কেডিং ষ্টাইল শ্বীটে ৱেব পৃষ্ঠাৰ বিন্যাস, ৰং আৰু ফণ্ট নিয়ন্ত্ৰণ কৰে। গতিকে সঠিক উত্তৰ CSS।"
+        "en": "CSS is the style sheet language that sets the colour, layout and fonts of a web page, while HTML gives the structure, so the answer is CSS.",
+        "as": "চিএছএছ এ ষ্টাইল ছীট ভাষা যিয়ে পৃষ্ঠাৰ ৰঙ, বিন্যাস আৰু ফণ্ট নিৰ্ধাৰণ কৰে, এইচটিএমএল এ গাঁথনি দিয়ে, গতিকে উত্তৰটো চিএছএছ।"
       }
     },
     {
@@ -2117,19 +2121,19 @@
           "as": "C"
         },
         {
-          "en": "B",
-          "as": "B"
+          "en": "F",
+          "as": "F"
         },
         {
           "en": "A",
           "as": "A"
         },
         {
-          "en": "F",
-          "as": "F"
+          "en": "B",
+          "as": "B"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "The only order from left to right that satisfies every clue is B, F, E, C, D, A. E is at position 3, so the person immediately to the left is F.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, F, E, C, D, A। E য়ে 3 নম্বৰ স্থানত আছে, গতিকে ঠিক বাওঁফালে F বহে।"
@@ -2143,27 +2147,28 @@
       },
       "options": [
         {
-          "en": "apple  pen  mango  book  tree",
-          "as": "apple  pen  mango  book  tree"
+          "en": "tree  book  mango  pen  apple",
+          "as": "গছ  বই  আম  কলম  আপেল"
         },
         {
           "en": "apple  book  mango  pen  tree",
-          "as": "apple  book  mango  pen  tree"
+          "as": "আপেল  বই  আম  কলম  গছ"
         },
         {
-          "en": "tree  book  mango  pen  apple",
-          "as": "tree  book  mango  pen  apple"
+          "en": "apple  pen  mango  book  tree",
+          "as": "আপেল  কলম  আম  বই  গছ"
         },
         {
           "en": "tree  pen  mango  book  apple",
-          "as": "tree  pen  mango  book  apple"
+          "as": "গছ  কলম  আম  বই  আপেল"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Applying the rule step by step to pen, book, tree, apple, mango gives arrange the words in reverse alphabetical order and then interchange the first and last words. The output is apple  pen  mango  book  tree. Skipping the reversal, or ordering before the arithmetic, is the trap.",
         "as": "pen, book, tree, apple, mango ত নিয়মটো এটা এটা পদক্ষেপে প্ৰয়োগ কৰিলে শব্দবোৰ ওলোটা বৰ্ণমালা ক্ৰমত সজাই তাৰ পিছত প্ৰথম আৰু শেষ শব্দ সলনি কৰি পোৱা যায়। আউটপুট apple  pen  mango  book  tree। ক্ৰম ওলোটা নকৰা বা প্ৰথমে সজোৱাটো ভুল।"
-      }
+      },
+      "type": "word_sequence"
     },
     {
       "id": "hard-math-mixture-006",
@@ -2203,23 +2208,23 @@
       },
       "options": [
         {
-          "en": "160",
-          "as": "160"
+          "en": "130",
+          "as": "130"
         },
         {
           "en": "65",
           "as": "65"
         },
         {
-          "en": "130",
-          "as": "130"
+          "en": "160",
+          "as": "160"
         },
         {
           "en": "230",
           "as": "230"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Hour hand = 30 × 3 + 0.5 × 40 = 110 degrees from 12; minute hand = 6 × 40 = 240 degrees. Their difference is 130 degrees, so the angle is 130 degrees. Taking the reflex angle instead of the smaller one is the trap.",
         "as": "ঘণ্টাৰ কাঁটা = 30 × 3 + 0.5 × 40 = 110 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 40 = 240 ডিগ্ৰী। পাৰ্থক্য 130 ডিগ্ৰী, গতিকে কোণ 130 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
@@ -2237,19 +2242,19 @@
           "as": "চুঙাকৃতি আইনা"
         },
         {
-          "en": "Concave mirror",
-          "as": "অৱতল আইনা"
+          "en": "Convex mirror",
+          "as": "উত্তল আইনা"
         },
         {
           "en": "Plane mirror",
           "as": "সমতল আইনা"
         },
         {
-          "en": "Convex mirror",
-          "as": "উত্তল আইনা"
+          "en": "Concave mirror",
+          "as": "অৱতল আইনা"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "A convex mirror gives a wider erect image and is used as a rear-view mirror. Hence the correct answer is Convex mirror.",
         "as": "উত্তল আইনাই বহল আৰু সোজা প্ৰতিবিম্ব দিয়ে, সেয়ে ইয়াক পিছলৈ চোৱা আইনা হিচাপে ব্যৱহাৰ কৰা হয়। গতিকে সঠিক উত্তৰ উত্তল আইনা।"
@@ -2293,8 +2298,8 @@
       },
       "options": [
         {
-          "en": "10",
-          "as": "10"
+          "en": "154",
+          "as": "154"
         },
         {
           "en": "20",
@@ -2305,11 +2310,11 @@
           "as": "5"
         },
         {
-          "en": "154",
-          "as": "154"
+          "en": "10",
+          "as": "10"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Cylinder volume = πr²h = 22/7 × 7² × 30 = 4620 cm³. The tank's rise is volume ÷ base area = 4620 ÷ (22 × 21) = 10 cm. Dividing by the cylinder's height instead of the tank's base area is the trap.",
         "as": "চুঙাৰ আয়তন = πr²h = 22/7 × 7² × 30 = 4620 cm³। টেংকত উচ্চতা = আয়তন ÷ ভূমি কালি = 4620 ÷ (22 × 21) = 10 cm। টেঙকৰ ভূমি কালিৰ সলনি চুঙাৰ উচ্চতাৰে হৰণ কৰাটো ভুল।"
@@ -2323,8 +2328,8 @@
       },
       "options": [
         {
-          "en": "Kerala",
-          "as": "কেৰালা"
+          "en": "Gujarat",
+          "as": "গুজৰাট"
         },
         {
           "en": "Bihar",
@@ -2335,14 +2340,14 @@
           "as": "পশ্চিমবংগ"
         },
         {
-          "en": "Gujarat",
-          "as": "গুজৰাট"
+          "en": "Kerala",
+          "as": "কেৰালা"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Gujarat has the longest coastline among Indian States, about 1,600 km. Hence the correct answer is Gujarat.",
-        "as": "ভাৰতীয় ৰাজ্যবোৰৰ ভিতৰত গুজৰাটৰ উপকূলৰেখা আটাইতকৈ দীঘল, প্ৰায় 1,600 কিমি। গতিকে সঠিক উত্তৰ গুজৰাট।"
+        "en": "Gujarat has the longest coastline of any Indian State at about 1,600 km, longer than Andhra Pradesh and Tamil Nadu, so the State is Gujarat.",
+        "as": "ভাৰতৰ ৰাজ্যসমূহৰ ভিতৰত গোৱাৰ উপকূল আটাইতকৈ দীঘল নহয়, গুজৰাটৰ উপকূল প্ৰায় 1,600 কিলোমিটাৰ, গতিকে ৰাজ্যখন গুজৰাট।"
       }
     },
     {
@@ -2391,18 +2396,18 @@
           "as": "5"
         },
         {
-          "en": "62.5",
-          "as": "62.5"
-        },
-        {
           "en": "125",
           "as": "125"
+        },
+        {
+          "en": "62.5",
+          "as": "62.5"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Volume is conserved, so n = (R/r)³ = (10/2)³ = 125. Comparing surface areas, or using R/r = 5, is the trap.",
-        "as": "আয়তন সংৰক্ষিত থাকে, গতিকে n = (R/r)³ = (10/2)³ = 125। পৃষ্ঠকালি তুলনা কৰা বা R/r = 5 লোৱাটো ভুল।"
+        "en": "The volume of the big sphere is divided by the volume of one small sphere, so 1000 divided by 8 gives 125 small spheres.",
+        "as": "ডাঙৰ গোলকৰ আয়তন সৰু গোলকতকৈ 1000 গুণ বেছি, কাৰণ 10 ÷ 2 = 5 আৰু 5 ৰ ঘনফল 125, গতিকে 125 সৰু গোলক পোৱা যায়।"
       }
     },
     {
@@ -2413,8 +2418,8 @@
       },
       "options": [
         {
-          "en": "10",
-          "as": "10"
+          "en": "20",
+          "as": "20"
         },
         {
           "en": "15",
@@ -2425,11 +2430,11 @@
           "as": "13"
         },
         {
-          "en": "20",
-          "as": "20"
+          "en": "10",
+          "as": "10"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Net rate = 1/12 + 1/20 − 1/30 = 1/10 of the tank per minute, so the tank fills in 10 minutes. Adding all three rates without subtracting the outlet is the trap.",
         "as": "মুঠ হাৰ = 1/12 + 1/20 − 1/30 = প্ৰতি মিনিটত টেংকৰ 1/10, গতিকে টেংক 10 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
@@ -2443,23 +2448,23 @@
       },
       "options": [
         {
-          "en": "42nd Amendment",
-          "as": "42 সংখ্যক সংশোধনী"
+          "en": "73rd Amendment",
+          "as": "73 সংখ্যক সংশোধনী"
         },
         {
           "en": "44th Amendment",
           "as": "44 সংখ্যক সংশোধনী"
         },
         {
-          "en": "73rd Amendment",
-          "as": "73 সংখ্যক সংশোধনী"
+          "en": "42nd Amendment",
+          "as": "42 সংখ্যক সংশোধনী"
         },
         {
           "en": "74th Amendment",
           "as": "74 সংখ্যক সংশোধনী"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "The 73rd Amendment (1992) inserted Part IX and the Eleventh Schedule for rural local government. Hence the correct answer is 73rd Amendment.",
         "as": "73 সংখ্যক সংশোধনীয়ে (1992) গ্ৰাম্য স্থানীয় শাসনৰ বাবে Part IX আৰু একাদশ অনুসূচী যোগ কৰিছিল। গতিকে সঠিক উত্তৰ 73 সংখ্যক সংশোধনী।"
@@ -2507,19 +2512,19 @@
           "as": "2023"
         },
         {
-          "en": "2013",
-          "as": "2013"
-        },
-        {
           "en": "1526",
           "as": "1526"
+        },
+        {
+          "en": "2013",
+          "as": "2013"
         },
         {
           "en": "1974",
           "as": "1974"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "Mangalyaan was launched on 5 November 2013 and entered Mars orbit in 2014. Hence the correct answer is 2013.",
         "as": "মংগলযান 2013 চনৰ 5 নৱেম্বৰত উৎক্ষেপণ কৰা হৈছিল আৰু 2014 চনত মংগল গ্ৰহৰ কক্ষপথত প্ৰৱেশ কৰিছিল। গতিকে সঠিক উত্তৰ 2013।"
@@ -2533,8 +2538,8 @@
       },
       "options": [
         {
-          "en": "Only conclusion II follows",
-          "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
+          "en": "Neither conclusion I nor II follows",
+          "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
         },
         {
           "en": "Only conclusion I follows",
@@ -2545,11 +2550,11 @@
           "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
         },
         {
-          "en": "Neither conclusion I nor II follows",
-          "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+          "en": "Only conclusion II follows",
+          "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Only conclusion II follows. Whales are mammals and no reptile is a mammal, so no whale is a reptile: conclusion II holds. Conclusion I contradicts the premises.",
         "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে। তিমি স্তন্যপায়ী আৰু কোনো সৰীসৃপ স্তন্যপায়ী নহয়, গতিকে কোনো তিমি সৰীসৃপ নহয়: সিদ্ধান্ত II সত্য। সিদ্ধান্ত I য়ে বিবৃতিক বিৰোধ কৰে।"
@@ -2563,23 +2568,23 @@
       },
       "options": [
         {
-          "en": "65",
-          "as": "65"
+          "en": "63",
+          "as": "63"
         },
         {
           "en": "126",
           "as": "126"
         },
         {
-          "en": "63",
-          "as": "63"
+          "en": "65",
+          "as": "65"
         },
         {
           "en": "61",
           "as": "61"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "In this series each term is 2 × the previous term + 1, so the next term is 63. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
         "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ + 1, গতিকে পৰৱৰ্তী পদ 63। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
@@ -2597,19 +2602,19 @@
           "as": "40% বৃদ্ধি"
         },
         {
-          "en": "40% decrease",
-          "as": "40% হ্ৰাস"
-        },
-        {
           "en": "32% increase",
           "as": "32% বৃদ্ধি"
+        },
+        {
+          "en": "40% decrease",
+          "as": "40% হ্ৰাস"
         },
         {
           "en": "34% increase",
           "as": "34% বৃদ্ধি"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
         "en": "Net factor = 1.50 × 0.80 × 1.10 = 1.32, so the change is 32% increase. Percentage changes multiply; adding them (50 − 20 + 10 = 40%) is the trap and is not the answer.",
         "as": "মুঠ গুণক = 1.50 × 0.80 × 1.10 = 1.32, গতিকে 32% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (50 − 20 + 10 = 40%) ভুল উত্তৰ পোৱা যায়।"
@@ -2653,8 +2658,8 @@
       },
       "options": [
         {
-          "en": "Article 148",
-          "as": "অনুচ্ছেদ 148"
+          "en": "Article 32",
+          "as": "অনুচ্ছেদ 32"
         },
         {
           "en": "Article 3",
@@ -2665,14 +2670,14 @@
           "as": "অনুচ্ছেদ 17"
         },
         {
-          "en": "Article 32",
-          "as": "অনুচ্ছেদ 32"
+          "en": "Article 148",
+          "as": "অনুচ্ছেদ 148"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Article 148 establishes the CAG, who is called the guardian of the public purse. Hence the correct answer is Article 148.",
-        "as": "অনুচ্ছেদ 148 য়ে ৰাজহুৱা ধনৰ ৰক্ষক বুলি কোৱা CAG প্ৰতিষ্ঠা কৰে। গতিকে সঠিক উত্তৰ অনুচ্ছেদ 148।"
+        "en": "The Comptroller and Auditor General is established by Article 148 of the Constitution, which also sets the terms of the office, so the answer is Article 148.",
+        "as": "নিয়ন্ত্ৰক আৰু মহা-হিচাপ পৰীক্ষকে সংবিধানৰ অনুচ্ছেদ 148 ৰ জৰিয়তে প্ৰতিষ্ঠা হয়, গতিকে উত্তৰটো অনুচ্ছেদ 148।"
       }
     },
     {
@@ -2781,15 +2786,15 @@
           "as": "74 সংখ্যক সংশোধনী"
         },
         {
-          "en": "42nd Amendment",
-          "as": "42 সংখ্যক সংশোধনী"
-        },
-        {
           "en": "44th Amendment",
           "as": "44 সংখ্যক সংশোধনী"
+        },
+        {
+          "en": "42nd Amendment",
+          "as": "42 সংখ্যক সংশোধনী"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
         "en": "The 42nd Amendment (1976) added 'Socialist' and 'Secular' to the Preamble. Hence the correct answer is 42nd Amendment.",
         "as": "42 সংখ্যক সংশোধনীয়ে (1976) প্ৰস্তাৱনাত 'সমাজতান্ত্ৰিক' আৰু 'ধৰ্মনিৰপেক্ষ' যোগ কৰিছিল। গতিকে সঠিক উত্তৰ 42 সংখ্যক সংশোধনী।"
@@ -2803,8 +2808,8 @@
       },
       "options": [
         {
-          "en": "13 km North",
-          "as": "13 কিমি উত্তৰ"
+          "en": "13 km South",
+          "as": "13 কিমি দক্ষিণ"
         },
         {
           "en": "14 km South",
@@ -2815,11 +2820,11 @@
           "as": "15 কিমি দক্ষিণ"
         },
         {
-          "en": "13 km South",
-          "as": "13 কিমি দক্ষিণ"
+          "en": "13 km North",
+          "as": "13 কিমি উত্তৰ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 13 km north-south. The straight distance is √(0² + 13²) = 13 km, so the answer is 13 km South. Simply adding all the distances is the trap.",
         "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 13 কিমি। পোন দূৰত্ব √(0² + 13²) = 13 কিমি, গতিকে উত্তৰ 13 কিমি দক্ষিণ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
@@ -2837,22 +2842,22 @@
           "as": "বিহাৰ"
         },
         {
-          "en": "Assam",
-          "as": "অসম"
-        },
-        {
           "en": "Kerala",
           "as": "কেৰালা"
+        },
+        {
+          "en": "Assam",
+          "as": "অসম"
         },
         {
           "en": "Tamil Nadu",
           "as": "তামিলনাডু"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Kathakali is a dance-drama of Kerala known for elaborate make-up and costumes. Hence the correct answer is Kerala.",
-        "as": "কথাকলি কেৰালাৰ নৃত্য-নাট্য, ইয়াৰ অলংকৃত সাজ-পোছাকৰ বাবে জনাজাত। গতিকে সঠিক উত্তৰ কেৰালা।"
+        "en": "Kathakali is a classical dance drama of Kerala, known for its elaborate make-up and costumes, so the State is Kerala.",
+        "as": "কথাকলি কেৰালাৰ শাস্ত্ৰীয় নৃত্য-নাট্য, ইয়াৰ সজ্জা, ৰঙীন সাজ-পোছাক আৰু মুখা বিখ্যাত, গতিকে ৰাজ্যখন কেৰালা হয়।"
       }
     },
     {
@@ -2871,15 +2876,15 @@
           "as": "মেনকা গান্ধী গোচৰ"
         },
         {
-          "en": "Minerva Mills case",
-          "as": "মিনাৰ্ভা মিলছ গোচৰ"
-        },
-        {
           "en": "Kesavananda Bharati case",
           "as": "কেশৱানন্দ ভাৰতী গোচৰ"
+        },
+        {
+          "en": "Minerva Mills case",
+          "as": "মিনাৰ্ভা মিলছ গোচৰ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "The Supreme Court laid down the basic structure doctrine in Kesavananda Bharati v. State of Kerala (1973). Hence the correct answer is Kesavananda Bharati case.",
         "as": "উচ্চতম ন্যায়ালয়ে কেশৱানন্দ ভাৰতী বনাম কেৰালা ৰাজ্য (1973) গোচৰত মৌলিক গাঁথনি তত্ত্ব প্ৰতিষ্ঠা কৰিছিল। গতিকে সঠিক উত্তৰ কেশৱানন্দ ভাৰতী গোচৰ।"
@@ -2893,8 +2898,8 @@
       },
       "options": [
         {
-          "en": "25.71",
-          "as": "25.71"
+          "en": "12.86",
+          "as": "12.86"
         },
         {
           "en": "3600",
@@ -2905,11 +2910,11 @@
           "as": "74.29"
         },
         {
-          "en": "12.86",
-          "as": "12.86"
+          "en": "25.71",
+          "as": "25.71"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Total = 700 and the largest figure = 180, so the required percentage is 180 × 100 ÷ 700 = 25.71%. Dividing by the number of items instead of the total is the trap.",
         "as": "মুঠ = 700 আৰু আটাইতকৈ ডাঙৰ সংখ্যা = 180, গতিকে নিৰ্ণেয় শতাংশ = 180 × 100 ÷ 700 = 25.71%. মুঠৰ সলনি সংখ্যাৰ সংখ্যাৰে হৰণ কৰাটো ভুল।"
@@ -2923,12 +2928,12 @@
       },
       "options": [
         {
-          "en": "337.5",
-          "as": "337.5"
-        },
-        {
           "en": "22.5",
           "as": "22.5"
+        },
+        {
+          "en": "337.5",
+          "as": "337.5"
         },
         {
           "en": "11.25",
@@ -2939,7 +2944,7 @@
           "as": "52.5"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Hour hand = 30 × 9 + 0.5 × 45 = 292.5 degrees from 12; minute hand = 6 × 45 = 270 degrees. Their difference is 22.5 degrees, so the angle is 22.5 degrees. Taking the reflex angle instead of the smaller one is the trap.",
         "as": "ঘণ্টাৰ কাঁটা = 30 × 9 + 0.5 × 45 = 292.5 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 45 = 270 ডিগ্ৰী। পাৰ্থক্য 22.5 ডিগ্ৰী, গতিকে কোণ 22.5 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
@@ -2957,19 +2962,19 @@
           "as": "11"
         },
         {
-          "en": "16",
-          "as": "16"
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "13",
           "as": "13"
         },
         {
-          "en": "8",
-          "as": "8"
+          "en": "16",
+          "as": "16"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Net rate = 1/6 + 1/24 − 1/12 = 1/8 of the tank per minute, so the tank fills in 8 minutes. Adding all three rates without subtracting the outlet is the trap.",
         "as": "মুঠ হাৰ = 1/6 + 1/24 − 1/12 = প্ৰতি মিনিটত টেংকৰ 1/8, গতিকে টেংক 8 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
@@ -3001,8 +3006,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Ctrl + C copies the selection to the clipboard; Ctrl + X cuts it. Hence the correct answer is Ctrl + C.",
-        "as": "Ctrl + C য়ে নিৰ্বাচন ক্লিপব'ৰ্ডলৈ কপি কৰে; Ctrl + X য়ে কাটে। গতিকে সঠিক উত্তৰ Ctrl + C।"
+        "en": "Ctrl + C copies the selected text to the clipboard, while Ctrl + X cuts it and Ctrl + V pastes, so the shortcut is Ctrl + C.",
+        "as": "Ctrl + C এ বাছনি কৰা লিখনিক ক্লিপব'ৰ্ডলৈ কপি কৰে, Ctrl + X এ কাটে আৰু Ctrl + V এ পেস্ট কৰে, গতিকে চৰ্টকাটটো Ctrl + C।"
       }
     },
     {
@@ -3031,8 +3036,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Arctic Ocean is the smallest and shallowest of the five oceans. Hence the correct answer is Arctic Ocean.",
-        "as": "উত্তৰ মহাসাগৰ পাঁচটা মহাসাগৰৰ ভিতৰত আটাইতকৈ সৰু আৰু অগভীৰ। গতিকে সঠিক উত্তৰ উত্তৰ মহাসাগৰ।"
+        "en": "The Arctic Ocean is the smallest of the five oceans at about 14 million square kilometres, so the answer is the Arctic Ocean.",
+        "as": "পাঁচখন মহাসাগৰৰ ভিতৰত আৰ্কটিক মহাসাগৰ আটাইতকৈ সৰু, প্ৰায় 14 নিযুত বৰ্গ কিলোমিটাৰ, গতিকে উত্তৰটো আৰ্কটিক মহাসাগৰ।"
       }
     }
   ]
