@@ -8537,6 +8537,13 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batches 802-804, rivers-mountains read end to end
+380 items read with keys. **One real wrong key** in the tail: Q250 asked the largest saltwater lake of India and keyed **Chilika**, a
+brackish lagoon - Sambhar is the salt lake, and Q153 had already keyed it; the item now asks about Chilika's Irrawaddy dolphins and
+says plainly it is a lagoon. Also fixed: Q147 circular (range whose highest peak is named after the range), Q235 keyed Srinagar alone
+for a two-capital Union Territory, Q249/Q251 both asking "largest lake" before the freshwater/salt/lagoon split was enforced.
+**Lesson**: in this bank the wrong answers sit in **category details** - a lagoon called a lake, a boundary called a Brahmaputra, a
+nomination called an inscription. Dates and capitals were clean across 380 items.
 ### Batch 798, the register replaces memory
 `audit/OPEN-ITEMS.md` now lists every open number: assam-history **405 explanation failures**, rivers-mountains **372 explanation
 failures, 25 duplicate pairs, 1 unexplained crosscheck A flag, 299 items unread**. Two files are closed and gate-verified
