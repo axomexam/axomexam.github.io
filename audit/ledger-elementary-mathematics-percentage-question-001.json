@@ -1,0 +1,53 @@
+{
+ "batch": 745,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/percentage/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 69 items with q.en/as, four options, correct and explanation.en/as. Every answer is one arithmetic step that the stem fully determines",
+ "mode": "69-item percentage drill. Every key recomputed with exact fractions: percentage of a number, fraction and decimal to percentage, reverse percentages, increase and decrease measured against the original, successive changes multiplied as factors, marks and pass marks, simple interest, discount, commission, mixture and carat. One wrong key (Q56). All 69 explanations rebuilt to the 35-word standard in both languages",
+ "summary": {
+  "scanned": 69,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 1,
+  "factual_wrong": 1,
+  "structural_fixes": 0,
+  "total_corrections": 1,
+  "explanation_rewrites": 69,
+  "already_correct": 68,
+  "removed": 0,
+  "rebalanced": 38,
+  "blind_reaudit": "69/69 solved from the stem before reading any key, and a fresh sample of 21 with seed 745 matched 21/21",
+  "gate": "PASS 69/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A11 B17 C17 D24, longest run 3",
+   "after": "A18 B17 C17 D17, longest run 1"
+  },
+  "removal": "69->69, 0 questions/options removed",
+  "parity": "no Latin left in the Assamese; every option and stem already had an Assamese gloss",
+  "verified_rows": 69,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 69 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 36 to 62 words, Assamese 35 to 52 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 56,
+   "kind": "wrong key",
+   "was": "a 10% cut in the price of rice lets a man buy 2 kg more for 720; the original price per kg was keyed 36",
+   "now": "40 is keyed",
+   "why": "with p the original price, 720/(0.9p) - 720/p = 80/p = 2, so p = 40. At 40 the money buys 18 kg and at 36 it buys 20 kg - 36 is the reduced price, so the file keyed the price after the cut instead of before it"
+  }
+ ],
+ "notes": [
+  "**One wrong key, and it is the classic off-by-one-price trap**: the question asks for the ORIGINAL price, and the keyed 36 is the price AFTER the ten per cent cut. The check settles it in one line - at 40 a man gets 18 kg for 720, and at 36 twenty kilos, exactly the two extra kilos the stem promises. 36 is a real price in the story, which is why it looked right; it is answered by a different question.",
+  "**Every other key held**: the reverse items (225, 400, 70, 120), the change items (20%, 15%, 25%, 15%), the successive items (1% decrease, 32%, no change, 16% decrease), the pass-mark algebra (120 and 500), simple interest (8%), the mixture (8 litres) and the carat item (91.67%).",
+  "**The old explanations all failed the standard** - 69 tautologies, most under 35 words - so all of them were rewritten with the rule, the substitution and what each wrong option actually is.",
+  "**Positions were badly lopsided** (A11 against D24, run of 3) and are now A18 B17 C17 D17 with no run longer than 1."
+ ]
+}
