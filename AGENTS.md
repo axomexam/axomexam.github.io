@@ -8537,6 +8537,10 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 798, the register replaces memory
+`audit/OPEN-ITEMS.md` now lists every open number: assam-history **405 explanation failures**, rivers-mountains **372 explanation
+failures, 25 duplicate pairs, 1 unexplained crosscheck A flag, 299 items unread**. Two files are closed and gate-verified
+(fill-in-the-blanks 262/262, idioms-phrases 344/344). Read that file first; it is the only place that says what is left.
 ### Batch 795, my own ledger had an unrun gate
 Batch 794 wrote `crosscheck A0 C0 E0 F0 G0` for rivers-mountains-states **without running crosscheck**. Run for real it was **A9**:
 nine stems printing their own answer (Talakaveri/Kaveri, Ganga, Kaimur, Chandigarh, Puducherry, Daman, Ramganga). Nine reworded, one
