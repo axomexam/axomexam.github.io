@@ -1,0 +1,853 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/mensuration-3d/question-001.json",
+ "method": "164-item 3-D mensuration drill: 20 cubes x (volume, total surface area), 20 cuboids x (volume, total surface area), 20 cylinders x (volume, curved surface area), 20 spheres x (volume, surface area), all with pi = 22/7, plus four formula items. Every numeric item recomputed with exact fractions and the key checked against the exact value at the precision its own option displays: 122 exact, 41 correct roundings at 1-2 dp, 1 with a scientific-notation key whose value was 3.33 away from the exact answer. The three scientific-notation options were rewritten in plain numbers, 84 option sets got Assamese glosses, and all 164 explanations were rewritten.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "27 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 3 x 3 x 3 = 27 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 1,
+   "answer": "54 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 3 x 3 = 54 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 2,
+   "answer": "64 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 4 x 4 x 4 = 64 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 3,
+   "answer": "96 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 4 x 4 = 96 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 4,
+   "answer": "125 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 5 x 5 x 5 = 125 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 5,
+   "answer": "150 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 5 x 5 = 150 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 6,
+   "answer": "216 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 6 x 6 x 6 = 216 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 7,
+   "answer": "216 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 6 x 6 = 216 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 8,
+   "answer": "343 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 7 x 7 x 7 = 343 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 9,
+   "answer": "294 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 7 x 7 = 294 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 10,
+   "answer": "512 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 8 x 8 x 8 = 512 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 11,
+   "answer": "384 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 8 x 8 = 384 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 12,
+   "answer": "729 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 9 x 9 x 9 = 729 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 13,
+   "answer": "486 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 9 x 9 = 486 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 14,
+   "answer": "1000 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 10 x 10 x 10 = 1000 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 15,
+   "answer": "600 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 10 x 10 = 600 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 16,
+   "answer": "1331 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 11 x 11 x 11 = 1331 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 17,
+   "answer": "726 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 11 x 11 = 726 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 18,
+   "answer": "1728 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 12 x 12 x 12 = 1728 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 19,
+   "answer": "864 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 12 x 12 = 864 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 20,
+   "answer": "8 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 2 x 2 x 2 = 8 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 21,
+   "answer": "24 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 2 x 2 = 24 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 22,
+   "answer": "2197 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 13 x 13 x 13 = 2197 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 23,
+   "answer": "1014 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 13 x 13 = 1014 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 24,
+   "answer": "2744 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 14 x 14 x 14 = 2744 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 25,
+   "answer": "1176 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 14 x 14 = 1176 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 26,
+   "answer": "3375 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 15 x 15 x 15 = 3375 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 27,
+   "answer": "1350 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 15 x 15 = 1350 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 28,
+   "answer": "4096 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 16 x 16 x 16 = 4096 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 29,
+   "answer": "1536 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 16 x 16 = 1536 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 30,
+   "answer": "8000 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 20 x 20 x 20 = 8000 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 31,
+   "answer": "2400 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 20 x 20 = 2400 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 32,
+   "answer": "15625 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 25 x 25 x 25 = 15625 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 33,
+   "answer": "3750 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 25 x 25 = 3750 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 34,
+   "answer": "27000 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 30 x 30 x 30 = 27000 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 35,
+   "answer": "5400 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 30 x 30 = 5400 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 36,
+   "answer": "42875 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 35 x 35 x 35 = 42875 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 37,
+   "answer": "7350 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 35 x 35 = 7350 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 38,
+   "answer": "64000 cubic cm",
+   "logic": "The volume of a cube is side cubed, so 40 x 40 x 40 = 64000 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 39,
+   "answer": "9600 sq cm",
+   "logic": "A cube has six equal square faces, so its total surface area is 6 x 40 x 40 = 9600 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 40,
+   "answer": "240 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 10 x 6 x 4 = 240 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 41,
+   "answer": "248 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(60 + 24 + 40) = 248 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 42,
+   "answer": "480 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 12 x 8 x 5 = 480 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 43,
+   "answer": "392 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(96 + 40 + 60) = 392 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 44,
+   "answer": "900 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 15 x 10 x 6 = 900 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 45,
+   "answer": "600 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(150 + 60 + 90) = 600 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 46,
+   "answer": "300 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 20 x 5 x 3 = 300 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 47,
+   "answer": "350 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(100 + 15 + 60) = 350 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 48,
+   "answer": "224 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 8 x 7 x 4 = 224 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 49,
+   "answer": "232 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(56 + 28 + 32) = 232 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 50,
+   "answer": "630 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 14 x 9 x 5 = 630 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 51,
+   "answer": "482 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(126 + 45 + 70) = 482 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 52,
+   "answer": "120 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 6 x 5 x 4 = 120 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 53,
+   "answer": "148 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(30 + 20 + 24) = 148 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 54,
+   "answer": "504 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 9 x 8 x 7 = 504 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 55,
+   "answer": "382 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(72 + 56 + 63) = 382 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 56,
+   "answer": "960 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 12 x 10 x 8 = 960 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 57,
+   "answer": "592 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(120 + 80 + 96) = 592 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 58,
+   "answer": "540 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 18 x 6 x 5 = 540 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 59,
+   "answer": "456 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(108 + 30 + 90) = 456 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 60,
+   "answer": "1920 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 16 x 12 x 10 = 1920 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 61,
+   "answer": "944 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(192 + 120 + 160) = 944 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 62,
+   "answer": "1440 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 24 x 10 x 6 = 1440 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 63,
+   "answer": "888 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(240 + 60 + 144) = 888 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 64,
+   "answer": "4500 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 30 x 15 x 10 = 4500 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 65,
+   "answer": "1800 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(450 + 150 + 300) = 1800 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 66,
+   "answer": "880 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 22 x 8 x 5 = 880 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 67,
+   "answer": "652 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(176 + 40 + 110) = 652 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 68,
+   "answer": "300 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 25 x 4 x 3 = 300 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 69,
+   "answer": "374 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(100 + 12 + 75) = 374 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 70,
+   "answer": "105 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 7 x 5 x 3 = 105 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 71,
+   "answer": "142 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(35 + 15 + 21) = 142 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 72,
+   "answer": "396 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 11 x 9 x 4 = 396 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 73,
+   "answer": "358 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(99 + 36 + 44) = 358 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 74,
+   "answer": "546 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 13 x 7 x 6 = 546 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 75,
+   "answer": "422 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(91 + 42 + 78) = 422 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 76,
+   "answer": "935 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 17 x 11 x 5 = 935 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 77,
+   "answer": "654 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(187 + 55 + 85) = 654 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 78,
+   "answer": "1911 cubic cm",
+   "logic": "The volume of a cuboid is length x breadth x height, so 21 x 13 x 7 = 1911 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 79,
+   "answer": "1022 sq cm",
+   "logic": "The total surface area is 2(lb + bh + hl) = 2(273 + 91 + 147) = 1022 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 80,
+   "answer": "1540 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 7 x 7 x 10 = 1540 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 81,
+   "answer": "440 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 7 x 10 = 440 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 82,
+   "answer": "12320 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 14 x 14 x 20 = 12320 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 83,
+   "answer": "1760 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 14 x 20 = 1760 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 84,
+   "answer": "41580 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 21 x 21 x 30 = 41580 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 85,
+   "answer": "3960 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 21 x 30 = 3960 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 86,
+   "answer": "154 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 7/2 x 7/2 x 4 = 154 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 87,
+   "answer": "88 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 7/2 x 4 = 88 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 88,
+   "answer": "4714.29 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 10 x 10 x 15 = 4714.29 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 89,
+   "answer": "942.86 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 10 x 15 = 942.86 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 90,
+   "answer": "942.86 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 5 x 5 x 12 = 942.86 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 91,
+   "answer": "377.14 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 5 x 12 = 377.14 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 92,
+   "answer": "24640 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 28 x 28 x 10 = 24640 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 93,
+   "answer": "1760 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 28 x 10 = 1760 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 94,
+   "answer": "22 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 1 x 1 x 7 = 22 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 95,
+   "answer": "44 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 1 x 7 = 44 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 96,
+   "answer": "176 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 2 x 2 x 14 = 176 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 97,
+   "answer": "176 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 2 x 14 = 176 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 98,
+   "answer": "1056 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 4 x 4 x 21 = 1056 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 99,
+   "answer": "528 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 4 x 21 = 528 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 100,
+   "answer": "3960 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 6 x 6 x 35 = 3960 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 101,
+   "answer": "1320 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 6 x 35 = 1320 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 102,
+   "answer": "1408 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 8 x 8 x 7 = 1408 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 103,
+   "answer": "352 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 8 x 7 = 352 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 104,
+   "answer": "2800.29 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 9 x 9 x 11 = 2800.29 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 105,
+   "answer": "622.29 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 9 x 11 = 622.29 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 106,
+   "answer": "4943.71 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 11 x 11 x 13 = 4943.71 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 107,
+   "answer": "898.86 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 11 x 13 = 898.86 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 108,
+   "answer": "11314.3 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 12 x 12 x 25 = 11314.29 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 109,
+   "answer": "1885.71 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 12 x 25 = 1885.71 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 110,
+   "answer": "30800 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 35 x 35 x 8 = 30800 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 111,
+   "answer": "1760 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 35 x 8 = 1760 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 112,
+   "answer": "27720 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 42 x 42 x 5 = 27720 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 113,
+   "answer": "1320 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 42 x 5 = 1320 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 114,
+   "answer": "15092 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 49 x 49 x 2 = 15092 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 115,
+   "answer": "616 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 49 x 2 = 616 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 116,
+   "answer": "9856 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 56 x 56 x 1 = 9856 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 117,
+   "answer": "352 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 56 x 1 = 352 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 118,
+   "answer": "46200 cubic cm",
+   "logic": "The volume of a cylinder is pi r squared h, so (22/7) x 70 x 70 x 3 = 46200 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 119,
+   "answer": "1320 sq cm",
+   "logic": "The curved surface of a cylinder unrolls into a rectangle of width 2 pi r and height h, so 2 x (22/7) x 70 x 3 = 1320 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 120,
+   "answer": "1437.33 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 7 x 7 x 7 = 1437.33 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 121,
+   "answer": "616 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 7 x 7 = 616 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 122,
+   "answer": "11498.7 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 14 x 14 x 14 = 11498.67 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 123,
+   "answer": "2464 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 14 x 14 = 2464 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 124,
+   "answer": "38808 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 21 x 21 x 21 = 38808 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 125,
+   "answer": "5544 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 21 x 21 = 5544 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 126,
+   "answer": "179.67 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 7/2 x 7/2 x 7/2 = 179.67 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 127,
+   "answer": "154 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 7/2 x 7/2 = 154 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 128,
+   "answer": "4190.48 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 10 x 10 x 10 = 4190.48 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 129,
+   "answer": "1257.14 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 10 x 10 = 1257.14 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 130,
+   "answer": "523.81 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 5 x 5 x 5 = 523.81 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 131,
+   "answer": "314.29 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 5 x 5 = 314.29 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 132,
+   "answer": "91989.3 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 28 x 28 x 28 = 91989.33 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 133,
+   "answer": "9856 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 28 x 28 = 9856 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 134,
+   "answer": "4.19 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 1 x 1 x 1 = 4.19 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 135,
+   "answer": "12.57 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 1 x 1 = 12.57 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 136,
+   "answer": "33.52 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 2 x 2 x 2 = 33.52 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 137,
+   "answer": "50.29 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 2 x 2 = 50.29 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 138,
+   "answer": "268.19 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 4 x 4 x 4 = 268.19 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 139,
+   "answer": "201.14 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 4 x 4 = 201.14 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 140,
+   "answer": "905.14 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 6 x 6 x 6 = 905.14 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 141,
+   "answer": "452.57 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 6 x 6 = 452.57 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 142,
+   "answer": "2145.52 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 8 x 8 x 8 = 2145.52 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 143,
+   "answer": "804.57 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 8 x 8 = 804.57 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 144,
+   "answer": "3054.86 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 9 x 9 x 9 = 3054.86 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 145,
+   "answer": "1018.29 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 9 x 9 = 1018.29 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 146,
+   "answer": "5577.52 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 11 x 11 x 11 = 5577.52 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 147,
+   "answer": "1521.14 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 11 x 11 = 1521.14 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 148,
+   "answer": "7241.14 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 12 x 12 x 12 = 7241.14 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 149,
+   "answer": "1810.29 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 12 x 12 = 1810.29 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 150,
+   "answer": "179667 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 35 x 35 x 35 = 179666.67 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 151,
+   "answer": "15400 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 35 x 35 = 15400 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 152,
+   "answer": "310464 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 42 x 42 x 42 = 310464 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 153,
+   "answer": "22176 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 42 x 42 = 22176 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 154,
+   "answer": "493005 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 49 x 49 x 49 = 493005.33 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 155,
+   "answer": "30184 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 49 x 49 = 30184 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 156,
+   "answer": "735915 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 56 x 56 x 56 = 735914.67 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 157,
+   "answer": "39424 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 56 x 56 = 39424 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 158,
+   "answer": "1437333.33 cubic cm",
+   "logic": "The volume of a sphere is (4/3) pi r cubed, so (4/3) x (22/7) x 70 x 70 x 70 = 1437333.33 cubic cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 159,
+   "answer": "61600 sq cm",
+   "logic": "The surface area of a sphere is 4 pi r squared, so 4 x (22/7) x 70 x 70 = 61600 sq cm. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 160,
+   "answer": "s^3",
+   "logic": "A cube of side s has s x s x s unit cubes, so its volume is s cubed. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 161,
+   "answer": "length x breadth x height",
+   "logic": "The volume of a cuboid is the product of its three edges, length x breadth x height. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 162,
+   "answer": "2 pi r h",
+   "logic": "The curved surface of a cylinder flattens to a rectangle of width 2 pi r and height h, so its area is 2 pi r h. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  },
+  {
+   "q": 163,
+   "answer": "1000 litres",
+   "logic": "One cubic metre is a cube 100 cm on each side, so it holds 100 x 100 x 100 = 1,000,000 cubic cm, which is 1000 litres. recomputed with exact Python fractions (pi = 22/7) and compared with the keyed option at the precision the option displays"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 158,
+   "was": "the keyed option was written in scientific notation as 1.43733e+06 cubic cm, which is 1,437,330, while (4/3) x (22/7) x 70^3 = 4,312,000/3 = 1,437,333.33 cubic cm; the exact value was in no option and the other large options were also scientific",
+   "now": "the options read 1437333.33 cubic cm (keyed), 2874666.67 cubic cm, 1437360 cubic cm and 61600 cubic cm, all in plain numbers",
+   "source": "arithmetic: (4/3) x (22/7) x 70^3 = 4312000/3 = 1437333.33",
+   "why": "wrong figure, and a form no school student can read"
+  },
+  {
+   "q": 156,
+   "was": "a distractor read 1.47183e+06 cubic cm",
+   "now": "1471830 cubic cm",
+   "why": "scientific notation removed, value unchanged"
+  },
+  {
+   "q": 159,
+   "was": "a distractor read 1.43733e+06 sq cm",
+   "now": "1437330 sq cm",
+   "why": "scientific notation removed, value unchanged"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese unit glosses for 84 option sets (cubic cm -> ঘন ছে.মি., sq cm -> বৰ্গ ছে.মি.) and the four formula/volume-unit option sets of Q160-Q163",
+   "why": "the options were English only and the parity gate fired on 83 questions"
+  }
+ ]
+}
