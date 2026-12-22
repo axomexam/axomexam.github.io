@@ -269,3 +269,63 @@ called clean.
 | 258 | The Alaknanda river finally drains into which water body? | Ganga | It joins the Bhagirathi at Devprayag to form the Ganga | The Yamuna and Ghaghara are separate channels | correct |
 | 259 | Which states does the Alaknanda river flow through? | Uttarakhand | Its whole course lies in Uttarakhand, from Satopanth to Devprayag | Bihar and UP are downstream of the Ganga it feeds | correct |
 | 260 | The Bhagirathi river rises from which place? | Gangotri Glacier | The Bhagirathi rises at Gaumukh from the Gangotri glacier | The Satopanth glacier feeds the Alaknanda, the Yamunotri the Yamuna | correct |
+| 261 | The Bhagirathi river finally drains into which water body? | Ganga | At Devprayag the Bhagirathi joins the Alaknanda and the Ganga begins | The Yamuna and Ghaghara are separate channels far to the west and east | correct |
+| 262 | Which states does the Bhagirathi river flow through? | Uttarakhand | From Gaumukh to Devprayag the river stays inside Uttarakhand | Bihar and UP lie downstream of the Ganga it becomes | correct |
+| 263 | The Dhauliganga river rises from which place? | Niti Pass | The Dhauliganga rises near the Niti pass on the Tibet border | The Satopanth glacier feeds the Alaknanda, the Gangotri the Bhagirathi | correct |
+| 264 | Which dam is the highest in India? | Tehri | Tehri's rockfill wall at 260 m is the highest dam in India | Bhakra, Hirakud and Sardar Sarovar are lower walls | correct |
+| 265 | Which states does the Dhauliganga river flow through? | Uttarakhand | Its course from Niti to Vishnuprayag lies in Uttarakhand | Himachal and UP are outside this valley | correct |
+| 266 | The Pindar river rises from which place? | Pindari Glacier | The Pindar starts at the Pindari glacier below Nanda Kot | The Gangotri and Satopanth glaciers feed other headstreams | correct |
+| 267 | The Pindar river finally drains into which water body? | Alaknanda | It joins the Alaknanda at Karnaprayag | The Bhagirathi and Yamuna are separate valleys | correct |
+| 268 | Which states does the Pindar river flow through? | Uttarakhand | The whole Pindar valley lies in Uttarakhand | Bihar and Himachal are far outside it | correct |
+| 269 | The Ramganga river rises from which place? | Kumaon Hills | It rises in the Kumaon hills near Gairsain | The Vindhya and Aravalli are central and western ranges | correct |
+| 270 | A tributary that rises in the Kumaon hills and joins the main river near Farrukhabad drains into which river? | Ganga | The Ramganga joins the Ganga near Farrukhabad in UP | The Yamuna and Ghaghara take other tributaries there | correct |
+| 271 | Which states does the Ramganga river flow through? | Uttarakhand, Uttar Pradesh | It rises in Uttarakhand and meets the Ganga in Uttar Pradesh | Bihar and MP are outside its course | correct |
+| 272 | The Saryu river rises from which place? | Uttarakhand | The Saryu rises in the Kumaon hills of Uttarakhand | Nepal and the Vindhya belong to other rivers | correct |
+| 273 | The Saryu river finally drains into which water body? | Ghaghara | The Saryu joins the Ghaghara in eastern Uttar Pradesh | The Ganga and Yamuna receive it only further downstream | correct |
+| 274 | Which states does the Saryu river flow through? | Uttar Pradesh | Its main course past Ayodhya lies in Uttar Pradesh | Bihar and Uttarakhand bracket it but the keyed course is UP | correct |
+| 275 | The Rapti river rises from which place? | Nepal | The Rapti rises in Nepal and enters Uttar Pradesh | Tibet and the Deccan are other regions | correct |
+| 276 | The Rapti river finally drains into which water body? | Ghaghara | It joins the Ghaghara near Gorakhpur | The Ganga and Saryu are separate channels there | correct |
+| 277 | Which states does the Rapti river flow through? | Uttar Pradesh | Its Indian course lies in eastern Uttar Pradesh | Bihar and MP lie outside its basin | correct |
+| 278 | The Sharda river rises from which place? | Pithoragarh | The Sharda, the Kali, rises near Kalapani in Pithoragarh | Nepal and Tibet are on its course but not its source | correct |
+| 279 | The Sharda river finally drains into which water body? | Ghaghara | The Sharda joins the Ghaghara near Bahraich | The Ganga and Yamuna are further south | correct |
+| 280 | Which states does the Sharda river flow through? | Uttarakhand, Uttar Pradesh | It forms the Nepal border in Uttarakhand and crosses into UP | Bihar and MP are outside its course | correct |
+| 281 | The Baghmati river rises from which place? | Nepal | The Baghmati rises in the Nepal hills north of Kathmandu | Tibet and the Deccan are other regions | correct |
+| 282 | The Baghmati river finally drains into which water body? | Kosi | The Baghmati joins the Kosi in north Bihar | The Ganga receives it only through the Kosi | correct |
+| 283 | Which states does the Baghmati river flow through? | Bihar | Its Indian course lies in north Bihar past Darbhanga | UP and Nepal bracket it but the keyed state is Bihar | correct |
+| 284 | The Kamla river rises from which place? | Nepal | The Kamla rises in the Nepal hills and enters Bihar | Tibet and the Deccan are other regions | correct |
+| 285 | The Kamla river finally drains into which water body? | Kosi | The Kamla joins the Kosi in north Bihar | The Ganga and Baghmati receive it only downstream | correct |
+| 286 | Which states does the Kamla river flow through? | Bihar | It crosses the Nepal border into Bihar and stays there | UP and Odisha are outside its course | correct |
+| 287 | The Falgu river rises from which place? | Chota Nagpur Plateau | The Falgu rises on the Chota Nagpur plateau where the Lilajan and Mohana meet near Gaya district | Nepal and the Vindhya are other frames | correct |
+| 288 | The Falgu (Phalgu) river flows past which pilgrimage city? | Gaya | The Falgu flows past Gaya and the Vishnupad temple | Patna, Bhagalpur and Muzaffarpur lie on other rivers | corrected in batch 811 |
+| 289 | Which states does the Falgu river flow through? | Bihar | Its whole course lies in south Bihar | UP and Jharkhand bracket it but the keyed state is Bihar | correct |
+| 290 | The Punpun river rises from which place? | Chota Nagpur Plateau | The Punpun begins on the plateau south of Gaya and runs north-east towards the Ganga | The Vindhya and Aravalli are elsewhere | correct |
+| 291 | The Punpun river finally drains into which water body? | Ganga | The Punpun joins the Ganga near Fatuha in Patna district | The Yamuna and Son are separate channels | correct |
+| 292 | Which states does the Punpun river flow through? | Bihar | Its whole course lies in Bihar | UP and Jharkhand are outside its basin | correct |
+| 293 | The Kiul river rises from which place? | Chota Nagpur Plateau | The Kiul starts in the hills of the Chota Nagpur belt above Lakhisarai | Nepal and the Deccan are other regions | correct |
+| 294 | The Kiul river finally drains into which water body? | Ganga | The Kiul reaches the Ganga through the Harohar in Bihar | The Yamuna and Son are separate channels | correct |
+| 295 | Which states does the Kiul river flow through? | Bihar | Its course lies in Bihar past Lakhisarai | UP and Odisha are outside it | correct |
+| 296 | The Mayurakshi river rises from which place? | Jharkhand | It rises in the Santhal Pargana hills of Jharkhand | Nepal and the Vindhya are other frames | correct |
+| 297 | The Mayurakshi river finally drains into which water body? | Hooghly | It joins the Hooghly near Kalna in West Bengal | The Ganga proper receives it only through the Hooghly | correct |
+| 298 | Which states does the Mayurakshi river flow through? | West Bengal | Its lower course past Suri and Bolpur lies in West Bengal | Bihar and Odisha are outside its basin | correct |
+| 299 | The Ajay river rises from which place? | Jharkhand | It rises in the Jamtara hills of Jharkhand | Nepal and the Vindhya are other frames | correct |
+| 300 | The Ajay river finally drains into which water body? | Hooghly | The Ajay joins the Hooghly near Katwa | The Ganga proper receives it only via the Hooghly | correct |
+| 301 | Which states does the Ajay river flow through? | West Bengal | Its course past Chittaranjan and Bolpur lies in West Bengal | Bihar and Odisha are outside its basin | correct |
+| 302 | The Barakar river rises from which place? | Jharkhand | It rises near Padma in the Chota Nagpur hills of Jharkhand | Nepal and the Vindhya are other frames | correct |
+| 303 | The Barakar river finally drains into which water body? | Damodar | The Barakar joins the Damodar at Chittaranjan | The Hooghly receives it only through the Damodar | correct |
+| 304 | Which states does the Barakar river flow through? | Jharkhand, West Bengal | It rises in Jharkhand and joins the Damodar on the West Bengal border | The two-state lists that drop Jharkhand miss the upper course | corrected in batch 811 |
+| 305 | The Subarnarekha river rises from which place? | Chota Nagpur Plateau | It rises near Ranchi on the Chota Nagpur plateau | The Vindhya and Aravalli are other ranges | correct |
+| 306 | The Subarnarekha river finally drains into which water body? | Bay of Bengal | It reaches the Bay of Bengal near Talsari on the Odisha border | The Arabian Sea is on the other coast | correct |
+| 307 | Which states does the Subarnarekha river flow through? | Jharkhand, West Bengal, Odisha | Course from Jharkhand through a West Bengal touch into Odisha | A two-state list drops one of the three it crosses | correct |
+| 308 | The Brahmani river rises from which place? | Chota Nagpur Plateau | The Brahmani forms where the South Koel and Sankh meet below the plateau | The Vindhya and Aravalli are other ranges | correct |
+| 309 | The Brahmani river finally drains into which water body? | Bay of Bengal | It reaches the Bay of Bengal near Dhamra in Odisha | The Arabian Sea is on the other coast | correct |
+| 310 | Which states does the Brahmani river flow through? | Odisha | Its whole course lies in Odisha past Talcher | Bihar and Jharkhand are outside its course | correct |
+| 311 | The Baitarani river rises from which place? | Odisha | It rises in the Keonjhar hills of Odisha | Jharkhand and the Vindhya are other frames | correct |
+| 312 | The Baitarani river finally drains into which water body? | Bay of Bengal | It reaches the Bay of Bengal near Dhamra | The Arabian Sea is on the other coast | correct |
+| 313 | Which states does the Baitarani river flow through? | Odisha | Its course past Anandapur lies wholly in Odisha | Jharkhand and Bengal are outside its basin | correct |
+| 314 | The Tel river rises from which place? | Odisha | It rises in the Nabarangpur hills of Odisha | Chhattisgarh and the Vindhya are other frames | correct |
+| 315 | The Tel river finally drains into which water body? | Mahanadi | The Tel joins the Mahanadi near Sonepur in Odisha | The Godavari and Brahmani are separate channels | correct |
+| 316 | Which states does the Tel river flow through? | Odisha | Its course lies in western Odisha | Chhattisgarh borders it but the keyed state is Odisha | correct |
+| 317 | The Indravati river rises from which place? | Odisha | It rises in the Kalahandi hills of Odisha | Maharashtra and the Vindhya are other frames | correct |
+| 318 | The Indravati river finally drains into which water body? | Godavari | It joins the Godavari on the Chhattisgarh-Telangana border | The Mahanadi and Tel are separate channels | correct |
+| 319 | Which states does the Indravati river flow through? | Odisha, Chhattisgarh | It rises in Odisha and runs through Chhattisgarh to the Godavari | Maharashtra and MP are outside its basin | correct |
+| 320 | The Wainganga river rises from which place? | Madhya Pradesh | It rises in the Seoni hills of Madhya Pradesh | Maharashtra is on its course but not its source | correct |
