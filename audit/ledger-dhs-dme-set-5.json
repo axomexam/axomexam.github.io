@@ -1,0 +1,46 @@
+{
+  "batch": 692,
+  "file": "data/exam-mock-sets/dhs-dme/set-5.json",
+  "date": "2026-12-22",
+  "mode": "100-question strict deep check: every key solved independently, arithmetic recomputed, grammar rules applied, Assam, polity, science and literature claims quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 0,
+    "unsourced_claim": 4,
+    "wrong_figure": 0,
+    "structural": 6,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 10,
+    "factual_wrong": 0,
+    "structural_fixes": 10,
+    "total_corrections": 10,
+    "explanation_rewrites": 100,
+    "already_correct": 90,
+    "removed": 0,
+    "rebalanced": 73,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A26 B27 C28 D19, longest run 4",
+      "after": "A25 B25 C25 D25, longest run 1"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
+    "deep_check": "30 OK, 0 ANSWER, 0 QUOTE, 70 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "30 OK, 0 MISS/PART/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged at 38 files"
+  },
+  "notes": [
+    "No wrong key: all 100 answers were derived independently and every one held, including the arithmetic (Q0 456, Q2 2, Q4 10, Q6 16 L, Q7 100, Q24 16, Q29 72, Q47 5:4, Q53 30, Q56 10 per cent, Q67 3, Q74 5.5, Q75 12, Q77 10th, Q78 10, Q83 8, Q91 30, Q98 5, Q99 25).",
+    "Four rule A leaks: Q5 printed Manipur inside the word Manipuri, Q36 and Q61 listed all four options in the stem, and Q8's quoted sentence 'I want to go' printed the keyed infinitive. Q5 became a Mohiniyattam question, Q8 now asks which word group is an infinitive, and Q36 and Q61 simply say 'Find the odd pair' and 'Which word is different'.",
+    "Q43 asked for a solid with 6 faces, 12 edges and 8 vertices, which the cuboid also satisfies; the stem now says 6 equal square faces.",
+    "Q86's keyed option said 'The Guwahati session of the INC', repeating the stem, so the question now asks the year and the options are 1921, 1926, 1930 and 1937.",
+    "Four claims had no page behind them: Bhupen Hazarika as the first Assamese Dadasaheb Phalke winner (now the 1992 winner), the East India Company first tea garden (now Chabua as the motherland of tea), Assam's more than half share of India's tea (now the Numaligarh refinery district) and Nabakanta Barua's Sonali Samay (now his title Ekhud Kokaideu). Only Q49's key moved among these.",
+    "Q24's stem now spells the Salastambha capital Harruppesvar, the spelling the Salasthamba dynasty article uses.",
+    "All 100 explanations were rewritten: the batch opened with 80 EN and 68 AS under the length floor and 81 EN / 71 AS tautologies.",
+    "73 questions only had their options reordered for position balance; comparing with git show HEAD shows exactly 10 stems, 5 option sets and 4 keys changed."
+  ]
+}
