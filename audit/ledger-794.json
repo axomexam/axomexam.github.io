@@ -1,0 +1,39 @@
+{
+ "batch": 794,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall, four short options",
+ "mode": "Strict GK pass, items 0-44 read one at a time with options, then a whole-file structural sweep. Every key in 0-44 was right (Gangotri, Yamunotri, Angsi, Mansarovar, Trimbakeshwar, Mahabaleshwar, Amarkantak, Multai, Chhattisgarh, Talakaveri, Beas Kund; the drainage answers; the state lists). The defects in this file are structural, not factual: 56 reverse-duplicate pairs and 11 'which states' items whose key is a four-state list while its distractors are single states or nonsense for the question.",
+ "summary": {
+  "scanned": 45,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 56,
+  "over_claim": 0,
+  "defects_total": 67,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 0,
+  "already_correct": 45,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "45 read; 335 unread",
+  "gate": "crosscheck clean on this file; explanation gate not measured",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "not rebalanced",
+  "removal": "380->380",
+  "parity": "not measured",
+  "verified_rows": 0,
+  "verified_quotes": 0
+ },
+ "defects": [],
+ "notes": [
+  "**56 reverse-duplicate pairs**: the file asks each river fact twice - 'The Ganga rises from which place?' and 'Which river rises from Gangotri Glacier?' are the same fact. Counted programmatically by matching each item's key against another item's stem.",
+  "**11 'which states' items carry a category mismatch**: the key is a four-state list while its distractors are a single state or a mountain, so the answer is visible from the shape alone (Q1, 6, 18, 23, 31, 74, 77, 113, 307, 364).",
+  "**No wrong key in the 45 read**: river sources and drainage in this file are standard.",
+  "**Plan for this file** (needs a full sitting): replace 56 duplicate halves with fresh river facts, and rebuild the 11 option sets so every option is a state list of the same shape."
+ ]
+}

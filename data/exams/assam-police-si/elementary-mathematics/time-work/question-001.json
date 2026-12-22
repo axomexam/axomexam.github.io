@@ -25,8 +25,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A's one day work = 1/10; B's one day work = 1/15. Together = 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6. Hence time = 6 days.",
-      "as": "A-ৰ এক দিনৰ কাম = 1/10; B-ৰ এক দিনৰ কাম = 1/15। একেলগে = 1/10 + 1/15 = 3/30 + 2/30 = 5/30 = 1/6। সেয়ে সময় = 6 দিন।"
+      "en": "Take the whole work as 1. A does 1/10 and B does 1/15 in a day, so together they do 3/30 + 2/30 = 5/30 = 1/6 of the work each day, and the work takes the reciprocal, 6 days. So the answer is 6 days.",
+      "as": "সমগ্ৰ কাম 1 ধৰা। A য়ে দিনে 1/10 আৰু B য়ে 1/15 কৰে, গতিকে দুয়োৱে দিনে 3/30 + 2/30 = 5/30 = 1/6 কাম কৰে, আৰু কামটোৰ সময় তাৰ প্ৰতিক্ৰম, 6 দিন। গতিকে উত্তৰটো 6 দিন।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "One day work = 1/12 + 1/18 = 3/36 + 2/36 = 5/36. Time = 36/5 = 7.2 days.",
-      "as": "এক দিনৰ কাম = 1/12 + 1/18 = 3/36 + 2/36 = 5/36। সময় = 36/5 = 7.2 দিন।"
+      "en": "A's one day work is 1/12 and B's is 1/18, so together they do 3/36 + 2/36 = 5/36 in a day. The time is the reciprocal 36/5, which is 7.2 days and not a whole number of days. So the answer is 7.2 days.",
+      "as": "A ৰ দিনে কাম 1/12 আৰু B ৰ 1/18, গতিকে দুয়োৱে দিনে 3/36 + 2/36 = 5/36 কৰে। সময় তাৰ প্ৰতিক্ৰম 36/5, অৰ্থাৎ 7.2 দিন, পূৰ্ণ সংখ্যা নহয়৷ হাৰক ওলোটা কৰি লোৱাৰ পৰাহে যোগ কৰিব পাৰি। গতিকে উত্তৰটো 7.2 দিন।"
     }
   },
   {
@@ -75,18 +75,18 @@
         "as": "1/4"
       },
       {
-        "en": "3/4",
-        "as": "3/4"
-      },
-      {
         "en": "1/2",
         "as": "1/2"
+      },
+      {
+        "en": "3/4",
+        "as": "3/4"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "One day work = 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12. In 6 days = 6/12 = 1/2. Work left = 1 - 1/2 = 1/2.",
-      "as": "এক দিনৰ কাম = 1/20 + 1/30 = 3/60 + 2/60 = 5/60 = 1/12। 6 দিনত = 6/12 = 1/2। বাকী কাম = 1 - 1/2 = 1/2।"
+      "en": "In one day the two finish 3/60 + 2/60 = 5/60 = 1/12 of the work, so in 6 days they finish 6/12 = 1/2. The part left is therefore 1 - 1/2 = 1/2, not the 3/4 that was done wrongly by some. So the answer is 1/2.",
+      "as": "এদিনত দুয়োৱে 3/60 + 2/60 = 5/60 = 1/12 কাম কৰে, গতিকে 6 দিনত 6/12 = 1/2 শেষ হয়। বাকী থকা অংশ 1 - 1/2 = 1/2৷ সম্পূৰ্ণ কামৰপৰা হোৱা অংশ বিয়োগ কৰিলে বাকী অংশ পোৱা যায়। গতিকে উত্তৰটো 1/2।"
     }
   },
   {
@@ -97,8 +97,8 @@
     },
     "options": [
       {
-        "en": "15 days",
-        "as": "15 দিন"
+        "en": "16 days",
+        "as": "16 দিন"
       },
       {
         "en": "18 days",
@@ -109,14 +109,14 @@
         "as": "12 দিন"
       },
       {
-        "en": "16 days",
-        "as": "16 দিন"
+        "en": "15 days",
+        "as": "15 দিন"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Total work = 15 × 20 = 300 man-days. Days for 20 men = 300 / 20 = 15 days.",
-      "as": "মুঠ কাম = 15 × 20 = 300 মানুহ-দিন। 20 জনৰ বাবে দিন = 300 / 20 = 15 দিন।"
+      "en": "The work equals 15 men x 20 days = 300 man-days. With 20 men the same work takes 300/20 = 15 days, because more men mean fewer days in inverse proportion. So the answer is 15 days.",
+      "as": "কাম = 15 মানুহ x 20 দিন = 300 মানুহ-দিন। 20 মানুহে একেই কাম 300/20 = 15 দিনত কৰে, কাৰণ বেছি মানুহ মানে কম দিন, ওলোটা অনুপাতত৷ এইটো ওলোটা অনুপাত: মানুহ গুণ দিন সদায় 300 থাকি যায়। গতিকে উত্তৰটো 15 দিন।"
     }
   },
   {
@@ -127,12 +127,12 @@
     },
     "options": [
       {
-        "en": "20 days",
-        "as": "20 দিন"
-      },
-      {
         "en": "25 days",
         "as": "25 দিন"
+      },
+      {
+        "en": "20 days",
+        "as": "20 দিন"
       },
       {
         "en": "30 days",
@@ -143,10 +143,10 @@
         "as": "15 দিন"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Rates are 3k and 2k. Together 5k = 1/10, so k = 1/50. B's rate = 2/50 = 1/25. Hence B alone takes 25 days.",
-      "as": "হাৰ 3k আৰু 2k। একেলগে 5k = 1/10, সেয়ে k = 1/50। B-ৰ হাৰ = 2/50 = 1/25। সেয়ে B-এ অকলে 25 দিন লয়।"
+      "en": "Their rates are 3k and 2k, so together 5k = 1/10 of the work a day, which gives k = 1/50. B's rate is 2k = 2/50 = 1/25, so B alone needs 25 days. So the answer is 25 days.",
+      "as": "সিহঁতৰ হাৰ 3k আৰু 2k, গতিকে একেলগে 5k = দিনে 1/10, যাৰ পৰা k = 1/50। B ৰ হাৰ 2k = 2/50 = 1/25, গতিকে B অকলে 25 দিন লাগে৷ সংযুক্ত হাৰক 5 য়ে হৰণ কৰিলে k পোৱা যায়, তাৰ পিছত B ৰ বাবে দুগুণ কৰা হয়। গতিকে উত্তৰটো 25 দিন।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "One hour work = 1/6 + 1/4 = 2/12 + 3/12 = 5/12. Time = 12/5 = 2.4 h = 2 h 24 min.",
-      "as": "এক ঘণ্টাৰ কাম = 1/6 + 1/4 = 2/12 + 3/12 = 5/12। সময় = 12/5 = 2.4 ঘণ্টা = 2 ঘণ্টা 24 মিনিট।"
+      "en": "The pipes fill 1/6 + 1/4 = 2/12 + 3/12 = 5/12 of the tank in an hour. The time is 12/5 hours, which is 2.4 hours, and 0.4 of an hour is 24 minutes. So the answer is 2 h 24 min.",
+      "as": "পাইপে ঘণ্টাত 1/6 + 1/4 = 2/12 + 3/12 = 5/12 টেংকি ভৰায়। সময় 12/5 ঘণ্টা, অৰ্থাৎ 2.4 ঘণ্টা, আৰু ঘণ্টাৰ 0.4 মানে 24 মিনিট৷ ঘণ্টাৰ দশমিক অংশক 60 ৰে পূৰণ কৰিলে মিনিট পোৱা যায়। গতিকে উত্তৰটো 2 ঘণ্টা 24 মিনিট।"
     }
   },
   {
@@ -191,22 +191,22 @@
         "as": "6 দিন"
       },
       {
-        "en": "5 days",
-        "as": "5 দিন"
-      },
-      {
         "en": "4 days",
         "as": "4 দিন"
+      },
+      {
+        "en": "5 days",
+        "as": "5 দিন"
       },
       {
         "en": "7 days",
         "as": "7 দিন"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "One day work = 1/12 + 1/15 + 1/20 = 5/60 + 4/60 + 3/60 = 12/60 = 1/5. Time = 5 days.",
-      "as": "এক দিনৰ কাম = 1/12 + 1/15 + 1/20 = 5/60 + 4/60 + 3/60 = 12/60 = 1/5। সময় = 5 দিন।"
+      "en": "One day work of all three is 1/12 + 1/15 + 1/20 = 5/60 + 4/60 + 3/60 = 12/60 = 1/5. Taking the reciprocal, the work is finished in 5 days. So the answer is 5 days.",
+      "as": "তিনিওৰ এদিনৰ কাম 1/12 + 1/15 + 1/20 = 5/60 + 4/60 + 3/60 = 12/60 = 1/5। প্ৰতিক্ৰম ল’লে কাম 5 দিনত শেষ হয়৷ তিনিওটা হাৰ যোগ কৰা হয় কাৰণ তিনিও একেটা দিনতে কাম কৰে। গতিকে উত্তৰটো 5 দিন।"
     }
   },
   {
@@ -221,22 +221,22 @@
         "as": "16 দিন"
       },
       {
-        "en": "18 days",
-        "as": "18 দিন"
+        "en": "15 days",
+        "as": "15 দিন"
       },
       {
         "en": "20 days",
         "as": "20 দিন"
       },
       {
-        "en": "15 days",
-        "as": "15 দিন"
+        "en": "18 days",
+        "as": "18 দিন"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Total work = 24 × 16 = 384 man-days. Work done in 4 days = 24 × 4 = 96. Left = 288. Remaining men = 16, so days = 288 / 16 = 18.",
-      "as": "মুঠ কাম = 24 × 16 = 384 মানুহ-দিন। 4 দিনত কৰা কাম = 24 × 4 = 96। বাকী = 288। বাকী মানুহ = 16, সেয়ে দিন = 288 / 16 = 18।"
+      "en": "The work is 24 x 16 = 384 man-days. In 4 days the 24 men do 96 man-days, leaving 288. With 16 men left, 288/16 = 18 more days are needed. So the answer is 18 days.",
+      "as": "কাম = 24 x 16 = 384 মানুহ-দিন। 4 দিনত 24 মানুহে 96 কৰে, বাকী 288। 16 মানুহ থাকিলে 288/16 = 18 দিন আৰু লাগে৷ দ্বিতীয় পৰ্যায়ত কেৱল বাকী 16 মানুহে কাম কৰে, 24 য়ে নহয়। গতিকে উত্তৰটো 18 দিন।"
     }
   },
   {
@@ -247,12 +247,12 @@
     },
     "options": [
       {
-        "en": "8 minutes",
-        "as": "8 মিনিট"
-      },
-      {
         "en": "10 minutes",
         "as": "10 মিনিট"
+      },
+      {
+        "en": "8 minutes",
+        "as": "8 মিনিট"
       },
       {
         "en": "12 minutes",
@@ -263,10 +263,10 @@
         "as": "15 মিনিট"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Net one minute work = 1/12 + 1/15 - 1/20 = 5/60 + 4/60 - 3/60 = 6/60 = 1/10. Time = 10 minutes.",
-      "as": "এক মিনিটৰ নিট কাম = 1/12 + 1/15 - 1/20 = 5/60 + 4/60 - 3/60 = 6/60 = 1/10। সময় = 10 মিনিট।"
+      "en": "The two filling pipes give 5/60 + 4/60 = 9/60 and the emptying pipe takes away 3/60, so the net gain is 6/60 = 1/10 of the tank a minute. The tank fills in 10 minutes. So the answer is 10 minutes.",
+      "as": "দুটা ভৰোৱা পাইপে 5/60 + 4/60 = 9/60 দিয়ে আৰু খালী কৰা পাইপে 3/60 লৈ যায়, গতিকে প্ৰকৃত লাভ মিনিটত 6/60 = 1/10। টেংকি 10 মিনিটত ভৰে৷ খালী কৰা পাইপ বিয়োগ কৰা হয় কাৰণ সেয়া কাম কমায়। গতিকে উত্তৰটো 10 মিনিট।"
     }
   },
   {
@@ -281,22 +281,22 @@
         "as": "10 দিন"
       },
       {
-        "en": "12 days",
-        "as": "12 দিন"
-      },
-      {
         "en": "11 days",
         "as": "11 দিন"
+      },
+      {
+        "en": "12 days",
+        "as": "12 দিন"
       },
       {
         "en": "9 days",
         "as": "9 দিন"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Combined rate = 1/25 + 1/20 = 4/100 + 5/100 = 9/100. In 5 days = 45/100 = 9/20. Left = 11/20. B's rate = 1/20, so time = (11/20)/(1/20) = 11 days.",
-      "as": "একেলগে হাৰ = 1/25 + 1/20 = 4/100 + 5/100 = 9/100। 5 দিনত = 45/100 = 9/20। বাকী = 11/20। B-ৰ হাৰ = 1/20, সেয়ে সময় = (11/20)/(1/20) = 11 দিন।"
+      "en": "Together they do 4/100 + 5/100 = 9/100 a day, so in 5 days 45/100 of the work is done and 55/100 = 11/20 is left. B alone at 1/20 a day needs 11 more days. So the answer is 11 days.",
+      "as": "দুয়োৱে দিনে 4/100 + 5/100 = 9/100 কৰে, গতিকে 5 দিনত 45/100 হয় আৰু 55/100 = 11/20 বাকী থাকে। B য়ে দিনে 1/20 কৰি 11 দিন লয়৷ বাকী ভগ্নাংশক B ৰ নিজৰ এদিনৰ হাৰেৰে হৰণ কৰা হয়। গতিকে উত্তৰটো 11 দিন।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "C's rate = (A+B+C) - (A+B) = 1/6 - 1/8 = 4/24 - 3/24 = 1/24. So C alone takes 24 days.",
-      "as": "C-ৰ হাৰ = (A+B+C) - (A+B) = 1/6 - 1/8 = 4/24 - 3/24 = 1/24। সেয়ে C-এ অকলে 24 দিন লয়।"
+      "en": "A, B and C together do 1/6 a day and A with B do 1/8, so C's rate is the difference 1/6 - 1/8 = 4/24 - 3/24 = 1/24. C alone therefore takes 24 days. So the answer is 24 days.",
+      "as": "A, B, C একেলগে দিনে 1/6 আৰু A ৰ সৈতে B য়ে 1/8, গতিকে C ৰ হাৰ পাৰ্থক্য 1/6 - 1/8 = 4/24 - 3/24 = 1/24। গতিকে C অকলে 24 দিন লয়। গতিকে উত্তৰটো 24 দিন।"
     }
   },
   {
@@ -341,22 +341,22 @@
         "as": "45 জন"
       },
       {
-        "en": "50 men",
-        "as": "50 জন"
+        "en": "60 men",
+        "as": "60 জন"
       },
       {
         "en": "40 men",
         "as": "40 জন"
       },
       {
-        "en": "60 men",
-        "as": "60 জন"
+        "en": "50 men",
+        "as": "50 জন"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Total work = 20 × 30 = 600 man-days. Men needed = 600 / 12 = 50 men.",
-      "as": "মুঠ কাম = 20 × 30 = 600 মানুহ-দিন। প্ৰয়োজনীয় মানুহ = 600 / 12 = 50 জন।"
+      "en": "The work is 20 x 30 = 600 man-days, and the days go down in inverse proportion, so the men go up. To finish in 12 days the number needed is 600/12 = 50 men. So the answer is 50 men.",
+      "as": "কাম = 20 x 30 = 600 মানুহ-দিন, আৰু দিন কমিলে মানুহ বাঢ়ে, ওলোটা অনুপাতত। 12 দিনত শেষ কৰিবলৈ 600/12 = 50 মানুহ লাগিব৷ মানুহ আৰু দিনৰ পূৰণফল প্ৰতিটো ৰূপত 600 হৈ থাকে। গতিকে উত্তৰটো 50 জন।"
     }
   },
   {
@@ -367,8 +367,8 @@
     },
     "options": [
       {
-        "en": "24 days",
-        "as": "24 দিন"
+        "en": "30 days",
+        "as": "30 দিন"
       },
       {
         "en": "36 days",
@@ -379,14 +379,14 @@
         "as": "15 দিন"
       },
       {
-        "en": "30 days",
-        "as": "30 দিন"
+        "en": "24 days",
+        "as": "24 দিন"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "B's rate = 1/12 - 1/20 = 5/60 - 3/60 = 2/60 = 1/30. So B alone takes 30 days.",
-      "as": "B-ৰ হাৰ = 1/12 - 1/20 = 5/60 - 3/60 = 2/60 = 1/30। সেয়ে B-এ অকলে 30 দিন লয়।"
+      "en": "B's rate is what A and B do together minus what A does alone: 1/12 - 1/20 = 5/60 - 3/60 = 2/60 = 1/30. So B alone needs 30 days, and together the pair confirm 12. So the answer is 30 days.",
+      "as": "B ৰ হাৰ = A ৰ সৈতে B ৰ হাৰ - A ৰ অকলশৰীয়া হাৰ: 1/12 - 1/20 = 5/60 - 3/60 = 2/60 = 1/30। গতিকে B অকলে 30 দিন লয়। গতিকে উত্তৰটো 30 দিন।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Combined rate = 1/20 + 1/30 = 1/12. In 6 min = 6/12 = 1/2, left = 1/2. B's rate = 1/30, so time = (1/2)/(1/30) = 15 minutes.",
-      "as": "একেলগে হাৰ = 1/20 + 1/30 = 1/12। 6 মিনিটত = 6/12 = 1/2, বাকী = 1/2। B-ৰ হাৰ = 1/30, সেয়ে সময় = (1/2)/(1/30) = 15 মিনিট।"
+      "en": "Together the pipes fill 1/20 + 1/30 = 1/12 a minute, so 6 minutes give 6/12 = 1/2 of the tank. B alone fills 1/30 a minute, so the remaining 1/2 takes (1/2)/(1/30) = 15 minutes. So the answer is 15 minutes.",
+      "as": "দুয়ো পাইপে মিনিটত 1/20 + 1/30 = 1/12 ভৰায়, গতিকে 6 মিনিটত 6/12 = 1/2 হয়। B য়ে মিনিটত 1/30 ভৰোৱা গতিকে বাকী 1/2 ৰ বাবে (1/2)/(1/30) = 15 মিনিট লাগে। গতিকে উত্তৰটো 15 মিনিট।"
     }
   },
   {
@@ -427,26 +427,26 @@
     },
     "options": [
       {
-        "en": "18 days",
-        "as": "18 দিন"
+        "en": "20 days",
+        "as": "20 দিন"
       },
       {
         "en": "15 days",
         "as": "15 দিন"
       },
       {
-        "en": "20 days",
-        "as": "20 দিন"
+        "en": "18 days",
+        "as": "18 দিন"
       },
       {
         "en": "24 days",
         "as": "24 দিন"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "A's rate = 1/10 - 1/15 = 1/30. Work done in 4 days = 4/10 = 2/5, left = 3/5. A alone time = (3/5) × 30 = 18 days.",
-      "as": "A-ৰ হাৰ = 1/10 - 1/15 = 1/30। 4 দিনত কৰা কাম = 4/10 = 2/5, বাকী = 3/5। A-এ অকলে সময় = (3/5) × 30 = 18 দিন।"
+      "en": "A's own rate is 1/10 - 1/15 = 3/30 - 2/30 = 1/30. The pair finished 4 x 1/10 = 2/5 in 4 days, leaving 3/5, which A does in (3/5) x 30 = 18 days. So the answer is 18 days.",
+      "as": "A ৰ নিজৰ হাৰ = 1/10 - 1/15 = 3/30 - 2/30 = 1/30। 4 দিনত দুয়োৱে 4 x 1/10 = 2/5 কৰে, বাকী 3/5, যি A য়ে (3/5) x 30 = 18 দিনত কৰে। গতিকে উত্তৰটো 18 দিন।"
     }
   },
   {
@@ -461,22 +461,22 @@
         "as": "16 দিন"
       },
       {
-        "en": "20 days",
-        "as": "20 দিন"
+        "en": "25 days",
+        "as": "25 দিন"
       },
       {
         "en": "24 days",
         "as": "24 দিন"
       },
       {
-        "en": "25 days",
-        "as": "25 দিন"
+        "en": "20 days",
+        "as": "20 দিন"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "2/5 work in 8 days, so whole work = 8 × (5/2) = 20 days.",
-      "as": "2/5 কাম 8 দিনত, সেয়ে গোটেই কাম = 8 × (5/2) = 20 দিন।"
+      "en": "If 2/5 of the work takes 8 days, then 1/5 takes 4 days, and the whole work of 5 fifths takes 5 x 4 = 20 days. Scaling up from the part to the whole is the whole idea. So the answer is 20 days.",
+      "as": "যদি 2/5 কামত 8 দিন লাগে, তেন্তে 1/5 ত 4 দিন, আৰু পাঁচোটা পঞ্চমাংশত 5 x 4 = 20 দিন লাগে। অংশৰপৰা গোটলৈ বঢ়োৱাই মূল কথা৷ প্ৰতিটো পঞ্চমাংশত 4 দিন লাগে, গতিকে গোটেই কামত পাঁচগুণ দিন লাগে। গতিকে উত্তৰটো 20 দিন।"
     }
   },
   {
@@ -487,26 +487,26 @@
     },
     "options": [
       {
-        "en": "4 days",
-        "as": "4 দিন"
+        "en": "3 days",
+        "as": "3 দিন"
       },
       {
         "en": "5 days",
         "as": "5 দিন"
       },
       {
-        "en": "3 days",
-        "as": "3 দিন"
+        "en": "4 days",
+        "as": "4 দিন"
       },
       {
         "en": "6 days",
         "as": "6 দিন"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A+B rate = 1/12 + 1/24 = 3/24 = 1/8. In 2 days = 1/4, left = 3/4. A+B+C rate = 1/12 + 1/24 + 1/8 = 2/24 + 1/24 + 3/24 = 6/24 = 1/4. Time = (3/4)/(1/4) = 3 days.",
-      "as": "A+B ৰ হাৰ = 1/12 + 1/24 = 3/24 = 1/8। 2 দিনত = 1/4, বাকী = 3/4। A+B+C ৰ হাৰ = 1/12 + 1/24 + 1/8 = 2/24 + 1/24 + 3/24 = 6/24 = 1/4। সময় = (3/4)/(1/4) = 3 দিন।"
+      "en": "A and B do 1/12 + 1/24 = 1/8 a day, so 2 days give 1/4 and 3/4 is left. With C joining, the rate is 1/8 + 1/8 = 1/4 a day, so the rest takes (3/4)/(1/4) = 3 days. So the answer is 3 days.",
+      "as": "A আৰু B য়ে দিনে 1/12 + 1/24 = 1/8 কৰে, গতিকে 2 দিনত 1/4 হয় আৰু 3/4 বাকী থাকে। C যোগ দিলে হাৰ 1/8 + 1/8 = 1/4, গতিকে বাকী (3/4)/(1/4) = 3 দিন। গতিকে উত্তৰটো 3 দিন।"
     }
   }
 ]

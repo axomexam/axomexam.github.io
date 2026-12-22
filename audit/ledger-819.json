@@ -1,0 +1,28 @@
+{
+ "batch": 819,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/idioms-phrases/question-001.json",
+ "date": "2026-12-22",
+ "schema": "344 items, idiom glosses",
+ "mode": "Row-by-row second pass, rows 0-49. Each row tests the key against the idiom's own literal image (Hercules for herculean, the closed fist for close-fisted, the snake under the grass, the golden apple of the myth, the eleventh hour) and rejects the three distractors as glosses of other idioms. No wrong key in this stretch: the fill-in-the-blank bank here is a gloss bank, and every keyed gloss is the standard meaning of its idiom.",
+ "summary": {
+  "scanned": 50,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "total_corrections": 0,
+  "already_correct": 50,
+  "removed": 0,
+  "gate": "scan_quality PASS 50 rows, 0 duplicated cells on the first try",
+  "crosscheck": "clean",
+  "second_pass_rows": "50 / 344"
+ },
+ "defects": [],
+ "notes": [
+  "**First clean first-try scan file in this session** - no thin rows, because the gloss format gives every row its own image to argue from.",
+  "**The idiom bank is the safest kind of content to audit**: the distractor pool is shared, so a wrong key would show as the same gloss appearing as the key elsewhere, and batch 813's detector already found none.",
+  "**Rows left: 294** (50-343)."
+ ]
+}

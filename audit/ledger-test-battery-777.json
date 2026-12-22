@@ -1,0 +1,55 @@
+{
+ "batch": 777,
+ "date": "2026-12-22",
+ "files": [
+  "data/exams/adre-grade-3/general-english/vocabulary/synonyms/question-001.json",
+  "data/exams/assam-police-combo/general-english/vocabulary/synonyms-antonyms/question-001.json"
+ ],
+ "mode": "Seven mechanical tests run over every item of both vocabulary files (T1 distractor times key, T2 same headword with different keys, T3 reused option sets, T4 antonym keys without a WordNet link, T5 distractor containing the headword, T6 two options sharing a synset in antonym items, T7 lemma-holder collision with the headword). T7 produced the only new defect: 'break' carries a destroy sense (Wiktionary: 'To destroy the strength, firmness, or consistency of'; WordNet break.v.04 'ruin completely'), so it was a second correct answer beside 'demolish' in a synonym-of-destroy item - and it sat in both files.",
+ "summary": {
+  "scanned": 839,
+  "wrong_key": 2,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 2,
+  "factual_wrong": 2,
+  "structural_fixes": 0,
+  "total_corrections": 2,
+  "explanation_rewrites": 0,
+  "already_correct": 837,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "7 tests x 839 items; 13 lemma collisions adjudicated one by one, 2 of them real",
+  "gate": "synonyms PASS 438/438; synonyms-antonyms keys PASS, 251 explanations still stubbed",
+  "crosscheck": "A0 C0 E0 F0 G0 on both files",
+  "verified_quotes": "OK 9 and OK 4, no misses",
+  "positions": "unchanged (option text only)",
+  "removal": "438->438 and 401->401"
+ },
+ "defects": [
+  {
+   "file": "adre-grade-3 synonyms",
+   "q": 91,
+   "type": "wrong_key",
+   "was": "destroy: break / demolish / imitate / damage",
+   "now": "ignore / demolish / imitate / damage",
+   "why": "break = 'To destroy the strength, firmness, or consistency of' (Wiktionary); a second correct answer"
+  },
+  {
+   "file": "assam-police-combo synonyms-antonyms",
+   "q": 227,
+   "type": "wrong_key",
+   "was": "destroy: break / build / create / demolish",
+   "now": "ignore / build / create / demolish",
+   "why": "the same word in the sibling file, same evidence"
+  }
+ ],
+ "notes": [
+  "**My own earlier judgement was the error**: in batch 773 I wrote that 'break is only partial damage' and passed it. The lexicon contradicted me, which is why the mechanical tests exist.",
+  "**13 lemma collisions adjudicated individually**; 11 were noise (shared lemma with an unrelated sense) and are listed with the reason.",
+  "**Test battery is now reusable**: T1 to T7 are cheap, need no network, and each asks a question reading tends to skip."
+ ]
+}

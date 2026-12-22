@@ -1,0 +1,45 @@
+{
+ "batch": 771,
+ "file": "data/exams/assam-police-si/elementary-mathematics/lcm-hcf/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 17 items with four options, correct and explanation.en/as",
+ "mode": "17 LCM and HCF items recomputed by prime factorisation and by the two remainder rules. ZERO WRONG KEYS: 36, 12, 24, 60, 35 (HCF of the differences 70, 105, 175), 1/24 (HCF of fractions), 185 (LCM + 5), 15 (HCF of 120 and 195), 360, 60 (ratio 3:4 with HCF 5), 843 (LCM + 3), 9900 (55 x 180), 252, 36 (HCFxLCM rule), 432 seconds, 960, 16 (HCF of 240 and 1024). The two remainder rules are the trap: same remainder means HCF of the differences, leaves remainder k means LCM plus k.",
+ "summary": {
+  "scanned": 17,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 17,
+  "already_correct": 17,
+  "removed": 0,
+  "rebalanced": 11,
+  "blind_reaudit": "17/17 recomputed before reading any key, options shuffled on seed 771",
+  "gate": "PASS 17/17",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 17 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A3 B3 C8 D3, run 1",
+   "after": "A5 B4 C4 D4, run 1; 11 items rotated"
+  },
+  "removal": "17->17",
+  "parity": "number options carry the digits in both languages",
+  "verified_rows": 17,
+  "verified_quotes": 0,
+  "deep_check": "no external claim: every answer is a computation",
+  "explanation_words": "English 36 to 56 words, Assamese 35 to 47 words"
+ },
+ "defects": [],
+ "notes": [
+  "**Zero wrong keys in 17 items**, all factored from scratch. Each distractor was checked too: 24 fails as the LCM of 12 and 18 because 18 does not divide 24, 30 fails for 12/15/20, 9000 is a real multiple of 180 but not the largest four-digit one, and 180 misses one factor of 2 for 8/9/12/15.",
+  "**The two remainder rules are the trap in this file**: Q4 and Q7/Q16 ask for a *same remainder* (subtract, then HCF of the differences), while Q6 and Q10 ask for *leaves remainder k* (LCM plus k). Every key follows its own rule.",
+  "**Positions were A3 B3 C8 D3** - eight of seventeen on C. Rotated to the i%4 cycle, keyed text verified unchanged.",
+  "**16 of 17 explanations were tautologies**: `LCM(12,15,18) = 180, so the number is 185` never says that the remainder is added to the LCM, which is exactly the rule being tested."
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "batch": 812,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Final compliant pass, rows 321-379, then the answer-position rebalance. The rows cover the Godavari tributaries (Wainganga, Manjra, Purna), the Krishna tributaries (Ghataprabha, Malaprabha), the Kaveri tributaries (Bhavani, Amaravati, Hemavati, Kabini), Pennar, Vaigai and Palar, Sindh, Tons, Tapi, Mahi, Banas and the Ladakh rivers (Zanskar, Shyok, Nubra). No key error in these 59. Then the position check found A=142 of 380 because the rebuilt items had all been keyed first - rebalanced to i%4, giving 95 each.",
+ "summary": {
+  "scanned": 380,
+  "wrong_key": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "total_corrections": 0,
+  "already_correct": 380,
+  "removed": 0,
+  "rebalanced": 380,
+  "gate": "scan_quality PASS 380 rows, 0 duplicated cells",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "explanation_gate": "PASS 380/380",
+  "positions": "A142 B82 C76 D80 -> A95 B95 C95 D95",
+  "removal": "380->380",
+  "second_pass_rows": "380 / 380"
+ },
+ "defects": [],
+ "notes": [
+  "**The file now has both passes**: first pass batches 794-804, compliant second pass rows 0-379 across batches 805-812.",
+  "**Position skew was my own doing**: every rebuilt item was keyed first, so A held 37 per cent. Rebalanced with option-object swaps only, semantics untouched.",
+  "**Wrong answers found in this file across the whole audit: 8** - Q250 Chilika as a salt lake, and the five partial state lists at Q1, Q6, Q18, Q27, Q74, plus Q304 Barakar and Q235 Srinagar alone. Structural repairs: Q147, Q244, Q249, Q251, Q256, Q288, Q120, Q128."
+ ]
+}

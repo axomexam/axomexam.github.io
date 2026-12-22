@@ -1,0 +1,37 @@
+{
+ "batch": 829,
+ "file": "data/exam-mock-sets/dhs-dme/set-2.json",
+ "slug": "dhs-dme-set-2",
+ "date": "2026-12-22",
+ "schema": "dict with questions[100], items use q/options/correct/explanation",
+ "mode": "Deep scan of all 100 questions, one row each in audit/deep-scan-829.md. Arithmetic recomputed by hand: roots of x squared minus five x plus six are two and three; SD of 3x+2 is fifteen because the constant does not move the spread; LCM of 12, 18, 24 is seventy two; slope of 2x+3y=6 is minus two thirds; range of 10 to 40 is thirty; 720 in 2:3:4 gives 320; saving 600 on an 80 per cent spend gives 3000 income; 20000 twice raised by ten per cent gives 24200; mean 15 over four numbers gives sum 60; 45 degrees is 12.5 per cent; two folds give four layers and four holes; the ratio (3a+2b):(4a+3b) at 3:4 is 17:24. Reasoning items (18, 23, 27, 36, 58, 83) settled by the assumption, cause and syllogism tests, and the language items by the standard rules (optative for a wish, passive for was written by, future perfect with by next year).",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 0,
+  "rebalanced": 0,
+  "gate": "scan_quality PASS 100 rows, 0 duplicated cells after nine thin cells were rewritten",
+  "crosscheck": "clean",
+  "positions": {
+   "before": "A25 B25 C25 D25",
+   "after": "A25 B25 C25 D25"
+  },
+  "removal": "100->100",
+  "parity": "audit_file PASS, 99 clean and 1 advisory"
+ },
+ "defects": [],
+ "notes": [
+  "**Second clean mock set**: no wrong key, and the positions are already balanced at 25 each.",
+  "**audit_file reports one advisory item** that does not fail the gate; the checks for Assamese digits, short explanations, duplicate options and answer-in-stem found nothing, so the advisory is a soft style note that needs the tool's own detail flag to name.",
+  "**Q99 is the classic trap of this file**: mean deviation is 2.4 while the standard deviation is 2.83, and the question asks the mean deviation."
+ ]
+}

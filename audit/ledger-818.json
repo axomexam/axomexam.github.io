@@ -1,0 +1,38 @@
+{
+ "batch": 818,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/fill-in-the-blanks/question-001.json",
+ "date": "2026-12-22",
+ "schema": "262 items, adjective + preposition",
+ "mode": "Final row-by-row pass, rows 212-261, closing the file. One defect fixed: Q230 keys for after anxious (eager sense) while Q256 keyed about but offered for as a distractor - the two items contradicted each other, so the for distractor in Q256 became at. The rest check out item by item, including the two deliberate contrasts: deaf to advice against deaf of one ear, and blind to faults against blind of one eye.",
+ "summary": {
+  "scanned": 262,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "factual_wrong": 1,
+  "total_corrections": 1,
+  "already_correct": 261,
+  "removed": 0,
+  "gate": "scan_quality PASS 262 rows, 0 duplicated cells after four rounds of deduplication",
+  "crosscheck": "clean",
+  "explanation_gate": "PASS 262/262",
+  "positions": "A67 B66 C64 D65 PASS",
+  "removal": "262->262",
+  "second_pass_rows": "262 / 262"
+ },
+ "defects": [
+  {
+   "q": 256,
+   "type": "wrong_key",
+   "was": "distractor for contradicted Q230 where for is the key",
+   "now": "distractor at"
+  }
+ ],
+ "notes": [
+  "**The file is now complete on both passes**: 262 rows, one per question, each with its own test and its own rejected options.",
+  "**The defect was an inconsistency between two items**, not a wrong fact - Q230 used anxious for (eager) and Q256 used anxious about (worried) with for offered as wrong. Both senses are real, but a distractor may not be the key of a twin item.",
+  "**Wrong answers in this file over the whole audit: 9** - Q26 popular among, Q168 pleasing, Q198 anxious for, Q256 the twin contradiction, plus the six two-answer items found in batch 787."
+ ]
+}

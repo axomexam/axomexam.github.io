@@ -1,0 +1,59 @@
+{
+ "batch": 813,
+ "date": "2026-12-22",
+ "mode": "Detection-first second pass on the three files that were closed on a single pass. Ran a programmatic detector for duplicate stems, duplicate option text, subset options and duplicate facts. Results: idioms 344 clean on every check; fill-in-the-blanks 262 had one true duplicate fact (Q106/Q157 both 'He works __ than anyone') and 44 subset-option pairs that are ordinary grammar inflections, not ambiguity on their own; assam-history 409 had four true duplicate facts (Q3/Q21 greatest-vs-last Varman both Bhaskaravarman, Q74/Q162 Burmese-installed king, Q193/Q227 first Chief Minister, Q55/Q405 Lachit Divas). All five duplicates replaced with distinct facts.",
+ "summary": {
+  "scanned": 1015,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "structural": 5,
+  "duplicate_fact": 5,
+  "defects_total": 6,
+  "factual_wrong": 0,
+  "total_corrections": 6,
+  "already_correct": 1009,
+  "removed": 0,
+  "gate": "assam-history PASS 409/409 after the Assamese digit fix; fill-in-blanks PASS 262/262",
+  "crosscheck": "assam-history A0 C0 E0 F0 G0; fill-in-blanks clean",
+  "positions": "assam-history A103 B97 C113 D96 PASS",
+  "removal": "262->262, 409->409"
+ },
+ "defects": [
+  {
+   "q": "AHOM 3",
+   "type": "duplicate_fact+over_claim",
+   "was": "'greatest ruler of the Varman dynasty' -> Bhaskaravarman (same as Q21 'last ruler')",
+   "now": "who founded the Varman dynasty -> Pushyavarman"
+  },
+  {
+   "q": "AHOM 162",
+   "type": "duplicate_fact",
+   "was": "Burmese-installed king -> Jogeswar Singha (same as Q74)",
+   "now": "the year of the second Burmese occupation -> 1821"
+  },
+  {
+   "q": "AHOM 227",
+   "type": "duplicate_fact",
+   "was": "first Chief Minister -> Bordoloi (same as Q193)",
+   "now": "first Governor of Assam -> Hydari"
+  },
+  {
+   "q": "AHOM 405",
+   "type": "duplicate_fact",
+   "was": "Lachit Divas date -> 24 November (same as Q55)",
+   "now": "the year of the Battle of Saraighat -> 1671"
+  },
+  {
+   "q": "FILL 157",
+   "type": "duplicate_fact",
+   "was": "same sentence as Q106 ('He works __ than anyone')",
+   "now": "superlative item: 'the best book I have ever read'"
+  }
+ ],
+ "notes": [
+  "**The owner was right again**: a duplicate-fact detector found five real duplicates in files that had been declared clean.",
+  "**'Greatest ruler' is an unsourced superlative** - Q3 asked it and keyed the same man Q21 already covers as the last ruler. The replacement asks the founder, which is a plain fact.",
+  "**idioms-phrases came out clean** on all four detectors, which is worth recording because it is the first file in this audit to survive a detection pass untouched.",
+  "**Still open**: the row-by-row compliant pass for these three files (1,015 rows), and the Wikipedia quotes for the rivers file."
+ ]
+}

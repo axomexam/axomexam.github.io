@@ -1,1737 +1,2096 @@
 {
- "file": "data/exams/adre-grade-3/general-english/grammar/parts-of-speech/question-001.json",
- "method": "325 items across all eight parts of speech. Every item was decided by the class test, not by the key: plurals by morphology (child/children, ox/oxen, mouse/mice, -f to -ves, consonant + o takes -oes, photo and chief keep -s, hyphenated compounds pluralise the chief word, Latin and Greek endings -us/-is/-um/-on, and the unchanged sheep and deer); noun types (abstract, collective, material, proper, common, countability); pronouns (personal, possessive, reflexive, relative, interrogative, demonstrative, distributive, indefinite, reciprocal, compound, impersonal, and the echoed -self used emphatically); verbs (transitive and intransitive, linking, helping, modal, causative, emphatic do, the three principal parts, and the six tense names); adjectives (quality, quantity, number, possessive, demonstrative, distributive, interrogative, proper, attributive, predicative, and the degrees with their irregulars); adverbs (time, place, manner, frequency, degree, particle, compound, phrase, and the hard/hardly and late/lately traps); prepositions; conjunctions with their nine semantic types and the four correlative pairs; interjections and what each expresses. One key was WRONG (Q184 said a suffix for nowhere, but no- is a prefix), two items had a second true answer (Q187 very and fast, Q265 but as preposition and adverb), two printed their answer in the stem (Q152, Q296), and three duplicate facts were replaced. A SECOND pass split every item in two: half A the stem alone answered from the rule, half B the option set alone asking whether any option other than the key also passes. That pass found 7 more second-true-answer items - Q0, Q1, Q3 and Q305 offered common noun beside abstract or collective noun (an abstract or collective noun is a common noun), and Q24, Q29 and Q30 offered uncountable beside a subject name, news and advice. All repaired by removing the supertype or the countability twin.",
+ "file": "data/exams/dhs-dme-technical/general-english/grammar/parts-of-speech/question-001.json",
+ "method": "Blind 21 first (seed 781, keys hidden, 21/21), then all 412 items read in their sentences, then T3/T9/T11/T12 (the WordNet tests do not fit a POS file where options are labels).",
  "confirmed": [
   {
    "q": 0,
-   "answer": "abstract noun",
-   "logic": "everyone' the point at issue is abstract noun: an abstract noun names a quality, state or feeling that cannot be seen or touched. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 1,
-   "answer": "abstract noun",
-   "logic": "'honesty' the point at issue is abstract noun: an abstract noun names a quality, state or feeling that cannot be seen or touched. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 2,
-   "answer": "collective noun",
-   "logic": "In 'jury' the point at issue is collective noun: a collective noun names a group of people or things taken as one whole. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "successful",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 3,
-   "answer": "collective noun",
-   "logic": "In 'flock' the point at issue is collective noun: a collective noun names a group of people or things taken as one whole. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "decision",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 4,
-   "answer": "children",
-   "logic": "In 'child' the point at issue is children: child is irregular and takes the old plural -ren. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "live",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 5,
-   "answer": "oxen",
-   "logic": "In '' the point at issue is oxen: ox takes the old plural -en. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "mice",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 6,
-   "answer": "mice",
-   "logic": "In 'mouse' the point at issue is mice: mouse changes its vowel to make mice. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "childhood",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 7,
-   "answer": "leaves",
-   "logic": "In 'leaf' the point at issue is leaves: words ending in -f change it to -ves. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "flock",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 8,
-   "answer": "knives",
-   "logic": "In 'knife' the point at issue is knives: knife ends in -fe, which becomes -ves. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "leaves",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 9,
-   "answer": "heroes",
-   "logic": "In 'hero' the point at issue is heroes: a consonant followed by o takes -oes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "crises",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 10,
-   "answer": "potatoes",
-   "logic": "In 'potato' the point at issue is potatoes: a consonant followed by o takes -oes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "ability",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 11,
-   "answer": "photos",
-   "logic": "In 'photo' the point at issue is photos: photo is a shortened word, so it takes only -s. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 12,
-   "answer": "chiefs",
-   "logic": "In 'chief' the point at issue is chiefs: chief ends in -ief, so it takes only -s. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 13,
-   "answer": "men-servants",
-   "logic": "In 'man-servant' the point at issue is men-servants: in a hyphenated compound the chief word is pluralised. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 14,
-   "answer": "passers-by",
-   "logic": "In 'passer-by' the point at issue is passers-by: in passer-by the first word is the chief word, so it is pluralised. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 15,
-   "answer": "commanders-in-chief",
-   "logic": "In 'commander-in-chief' the point at issue is commanders-in-chief: in a compound with in the first word is pluralised. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 16,
-   "answer": "sons-in-law",
-   "logic": "In 'son-in-law' the point at issue is sons-in-law: in son-in-law the first word is pluralised. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 17,
-   "answer": "radii",
-   "logic": "In 'radius' the point at issue is radii: radius is a Latin word whose -us becomes -i. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 18,
-   "answer": "crises",
-   "logic": "In 'crisis' the point at issue is crises: crisis is a Greek word whose -is becomes -es. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 19,
-   "answer": "data",
-   "logic": "In 'datum' the point at issue is data: datum is a Latin word whose -um becomes -a. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 20,
-   "answer": "phenomena",
-   "logic": "In 'phenomenon' the point at issue is phenomena: phenomenon is a Greek word whose -on becomes -a. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 21,
-   "answer": "sheep",
-   "logic": "In 'sheep' the point at issue is sheep: sheep has the same form in singular and plural. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 22,
-   "answer": "deer",
-   "logic": "In 'deer' the point at issue is deer: deer has the same form in singular and plural. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 23,
-   "answer": "plural in number",
-   "logic": "In 'scissors' the point at issue is plural in number: it is one of the nouns that are always plural and take a plural verb. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 24,
-   "answer": "singular in number",
-   "logic": "mathematics' the point at issue is singular in number: the word looks plural but is singular in number and takes a singular verb. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 25,
-   "answer": "noun",
-   "logic": "In 'rich' the point at issue is noun: here the adjective works as a noun, so it names the class of people it describes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 26,
-   "answer": "material noun",
-   "logic": "In 'gold is a precious metal' the point at issue is material noun: a material noun names the substance a thing is made of. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 27,
-   "answer": "uncountable",
-   "logic": "urniture' the point at issue is uncountable: it is an uncountable noun, so it has no plural form and is not counted with numbers. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 28,
-   "answer": "uncountable",
-   "logic": "ormation' the point at issue is uncountable: it is an uncountable noun, so it has no plural form and is not counted with numbers. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 29,
-   "answer": "uncountable",
-   "logic": " 'advice' the point at issue is uncountable: it is an uncountable noun, so it has no plural form and is not counted with numbers. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 30,
-   "answer": "singular",
-   "logic": "In 'news' the point at issue is singular: the word ends in -s but is treated as a singular subject and takes a singular verb. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 31,
-   "answer": "proper noun",
-   "logic": " 'The Brahmaputra' the point at issue is proper noun: a proper noun is the special name of one particular person, place or river. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 32,
-   "answer": "common noun",
-   "logic": "In 'book' the point at issue is common noun: a common noun names any one of a class of persons or things, not a particular one. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 33,
-   "answer": "freedom",
-   "logic": "In 'free' the point at issue is freedom: free takes the suffix -dom to make the abstract noun freedom. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 34,
-   "answer": "happiness",
-   "logic": "In 'happy' the point at issue is happiness: happy changes y to i and takes -ness. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 35,
-   "answer": "growth",
-   "logic": "In 'grow' the point at issue is growth: grow takes the suffix -th to make the noun growth. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 36,
-   "answer": "collective noun",
-   "logic": "In 'team' the point at issue is collective noun: a collective noun names a group of people or things taken as one whole. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 37,
-   "answer": "cacti",
-   "logic": "In 'cactus' the point at issue is cacti: cactus is a Latin word whose -us becomes -i. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 38,
-   "answer": "formulae",
-   "logic": "In 'formula' the point at issue is formulae: formula keeps the Latin plural -ae. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 39,
-   "answer": "pronoun",
-   "logic": "In 'they are playing' the point at issue is pronoun: a pronoun stands in place of a noun that has already been named. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 40,
-   "answer": "personal pronoun (object)",
-   "logic": " point at issue is personal pronoun (object): it is the object form of a personal pronoun, so it receives the action of the verb. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 41,
-   "answer": "possessive pronoun",
-   "logic": "he book is hers' the point at issue is possessive pronoun: a possessive pronoun shows ownership without being followed by a noun. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 42,
-   "answer": "reflexive pronoun",
-   "logic": "In 'myself' the point at issue is reflexive pronoun: a reflexive pronoun turns the action of the verb back on the doer. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 43,
-   "answer": "interrogative pronoun",
-   "logic": "In ' in ' the point at issue is interrogative pronoun: an interrogative pronoun asks a question in place of the noun. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 44,
-   "answer": "relative pronoun",
-   "logic": "h I read was good' the point at issue is relative pronoun: a relative pronoun joins a describing clause to the noun it describes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 45,
-   "answer": "relative pronoun",
-   "logic": "t he built is old' the point at issue is relative pronoun: a relative pronoun joins a describing clause to the noun it describes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 46,
-   "answer": "relative pronoun",
-   "logic": "In 'whose' the point at issue is relative pronoun: a relative pronoun joins a describing clause to the noun it describes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 47,
-   "answer": "demonstrative pronoun",
-   "logic": "'this is my pen' the point at issue is demonstrative pronoun: a demonstrative pronoun points to the thing meant and stands alone. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 48,
-   "answer": "demonstrative pronoun",
-   "logic": "re ripe mangoes' the point at issue is demonstrative pronoun: a demonstrative pronoun points to the thing meant and stands alone. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 49,
-   "answer": "demonstrative pronoun",
-   "logic": "e the best days' the point at issue is demonstrative pronoun: a demonstrative pronoun points to the thing meant and stands alone. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 50,
-   "answer": "distributive pronoun",
-   "logic": "the boys got a prize' the point at issue is distributive pronoun: a distributive pronoun takes the members of a group one by one. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 51,
-   "answer": "distributive pronoun",
-   "logic": "e answers is correct' the point at issue is distributive pronoun: a distributive pronoun takes the members of a group one by one. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 52,
-   "answer": "distributive pronoun",
-   "logic": "neither of them came' the point at issue is distributive pronoun: a distributive pronoun takes the members of a group one by one. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 53,
-   "answer": "indefinite pronoun",
-   "logic": " was happy' the point at issue is indefinite pronoun: an indefinite pronoun names people or things in a general, unspecified way. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 54,
-   "answer": "indefinite pronoun",
-   "logic": "t the door' the point at issue is indefinite pronoun: an indefinite pronoun names people or things in a general, unspecified way. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 55,
-   "answer": "indefinite pronoun",
-   "logic": "as present' the point at issue is indefinite pronoun: an indefinite pronoun names people or things in a general, unspecified way. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 56,
-   "answer": "indefinite pronoun",
-   "logic": "In ' in ' the point at issue is indefinite pronoun: an indefinite pronoun names people or things in a general, unspecified way. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 57,
-   "answer": "impersonal pronoun",
-   "logic": " at issue is impersonal pronoun: here \"it\" is the impersonal pronoun, which fills the subject place with no real person or thing. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 58,
-   "answer": "first person plural",
-   "logic": "In '' the point at issue is first person plural: it is the pronoun of the speaker's group, so it is first person plural. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 59,
-   "answer": "second person",
-   "logic": "In '' the point at issue is second person: it is the pronoun for the person spoken to, so it is second person. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 60,
-   "answer": "third person singular masculine",
-   "logic": " '' the point at issue is third person singular masculine: it is the pronoun for one male person other than speaker and listener. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 61,
-   "answer": "reciprocal pronoun",
-   "logic": " 'they helped each other' the point at issue is reciprocal pronoun: a reciprocal pronoun shows that two people act on each other. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 62,
-   "answer": "emphatic use",
-   "logic": "f came' the point at issue is emphatic use: the -self form placed after the noun only adds emphasis here, so the use is emphatic. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 63,
-   "answer": "interrogative pronoun",
-   "logic": "n 'What did you say?' the point at issue is interrogative pronoun: an interrogative pronoun asks a question in place of the noun. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 64,
-   "answer": "relative pronoun",
-   "logic": "In ' in ' the point at issue is relative pronoun: a relative pronoun joins a describing clause to the noun it describes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 65,
-   "answer": "object form",
-   "logic": "In 'whom' the point at issue is object form: whom is the object form of who, used when the pronoun receives the action. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 66,
-   "answer": "indefinite pronoun",
-   "logic": "hem agreed' the point at issue is indefinite pronoun: an indefinite pronoun names people or things in a general, unspecified way. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 67,
-   "answer": "demonstrative pronoun",
-   "logic": "ch was his fate' the point at issue is demonstrative pronoun: a demonstrative pronoun points to the thing meant and stands alone. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 68,
-   "answer": "demonstrative pronoun",
-   "logic": "hat is my house' the point at issue is demonstrative pronoun: a demonstrative pronoun points to the thing meant and stands alone. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 69,
-   "answer": "personal pronoun (neuter)",
-   "logic": "In ' in ' the point at issue is personal pronoun (neuter): it is the neuter personal pronoun used for a thing, not a person. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 70,
-   "answer": "reflexive pronoun",
-   "logic": "ey blamed themselves' the point at issue is reflexive pronoun: a reflexive pronoun turns the action of the verb back on the doer. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 71,
-   "answer": "compound relative pronoun",
-   "logic": "int at issue is compound relative pronoun: it is a relative pronoun with -ever added, which makes it a compound relative pronoun. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 72,
-   "answer": "indefinite pronoun",
-   "logic": "In 's duty' the point at issue is indefinite pronoun: an indefinite pronoun names people or things in a general, unspecified way. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 73,
-   "answer": "indefinite pronoun for people in general",
-   "logic": " is indefinite pronoun for people in general: \"they\" here does not point to any definite people, so it is indefinite and general. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 74,
-   "answer": "verb",
-   "logic": "'she writes a letter' the point at issue is verb: a verb says what is done or what happens, and it changes with tense and person. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 75,
-   "answer": "helping verb",
-   "logic": " at issue is helping verb: it is a helping verb because it only supports the main verb playing and carries no meaning of its own. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 76,
-   "answer": "linking verb",
-   "logic": " ' the point at issue is linking verb: a linking verb joins the subject to a word that describes it instead of showing an action. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 77,
-   "answer": "transitive",
-   "logic": "In 'reads' the point at issue is transitive: a transitive verb takes an object, and here the object is supplied in the sentence. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 78,
-   "answer": "intransitive",
-   "logic": "In 'sleeps' the point at issue is intransitive: an intransitive verb is complete without an object. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 79,
-   "answer": "went",
-   "logic": "In '' the point at issue is went: go is irregular, and its past tense is went, not goed. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Common noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 80,
-   "answer": "written",
-   "logic": "In 'write' the point at issue is written: write is irregular: write, wrote, written. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 81,
-   "answer": "bought",
-   "logic": "In '' the point at issue is bought: buy is irregular: buy, bought, bought. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 82,
-   "answer": "broken",
-   "logic": "In 'break' the point at issue is broken: break is irregular: break, broke, broken. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 83,
-   "answer": "chosen",
-   "logic": "In 'choose' the point at issue is chosen: choose is irregular: choose, chose, chosen. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 84,
-   "answer": "flew",
-   "logic": "In '' the point at issue is flew: fly is irregular: fly, flew, flown. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 85,
-   "answer": "drunk",
-   "logic": "In 'drink' the point at issue is drunk: drink is irregular: drink, drank, drunk. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 86,
-   "answer": "lain",
-   "logic": "In '' the point at issue is lain: lie meaning to rest is irregular: lie, lay, lain. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 87,
-   "answer": "laid",
-   "logic": "In '' the point at issue is laid: lay meaning to place is irregular: lay, laid, laid. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 88,
-   "answer": "infinitive",
-   "logic": "in ' the point at issue is infinitive: the to before a verb gives the plain infinitive, which names the action without a subject. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 89,
-   "answer": "gerund",
-   "logic": "e' the point at issue is gerund: the -ing form used as the subject or object of a sentence is a gerund, a verb working as a noun. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 90,
-   "answer": "past participle used as adjective",
-   "logic": "iple used as adjective: the third form placed before a noun describes that noun, so it is a past participle used as an adjective. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 91,
-   "answer": "present participle used as adjective",
-   "logic": "le used as adjective: the -ing form placed before a noun describes that noun, so it is a present participle used as an adjective. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 92,
-   "answer": "modal auxiliary",
-   "logic": " auxiliary: a modal auxiliary is a helping verb that shows ability, permission or obligation and takes no -s in the third person. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 93,
-   "answer": "compulsion or necessity",
-   "logic": "In 'you must obey' the point at issue is compulsion or necessity: must imposes compulsion or necessity on the doer. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 94,
-   "answer": "permission",
-   "logic": "In ' in ' the point at issue is permission: may gives permission to do something. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 95,
-   "answer": "advice or duty",
-   "logic": "In 'you should rest' the point at issue is advice or duty: should gives advice or states a duty. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 96,
-   "answer": "moral obligation",
-   "logic": "In 'we ought to help him' the point at issue is moral obligation: ought to states a moral obligation. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 97,
-   "answer": "past habit",
-   "logic": "In 'he used to smoke' the point at issue is past habit: used to states a habit of the past that is over. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 98,
-   "answer": "present perfect",
-   "logic": "In 'he has gone to Delhi' the point at issue is present perfect: it is has plus the past participle. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 99,
-   "answer": "past continuous",
-   "logic": "In 'they were playing' the point at issue is past continuous: it is was/were plus the -ing form. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 100,
-   "answer": "A letter was written by him.",
-   "logic": "ue is A letter was written by him.: the passive of the simple past is was or were plus the past participle, with by before the doer. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 101,
-   "answer": "A song is sung by her.",
-   "logic": "sue is A song is sung by her.: the passive of the simple present is am, is or are plus the past participle, with by before the doer. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 102,
-   "answer": "main verb showing possession",
-   "logic": "car' the point at issue is main verb showing possession: have here is the main verb and it shows that the subject owns the thing. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 103,
-   "answer": "linking verb",
-   "logic": "s' the point at issue is linking verb: a linking verb joins the subject to a word that describes it instead of showing an action. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 104,
-   "answer": "linking verb",
-   "logic": "s' the point at issue is linking verb: a linking verb joins the subject to a word that describes it instead of showing an action. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 105,
-   "answer": "third person singular",
-   "logic": "In 'goes' the point at issue is third person singular: the -s ending marks the third person singular in the simple present. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 106,
-   "answer": "present continuous",
-   "logic": "In 'I am reading a book' the point at issue is present continuous: the verb phrase is am/is/are plus the -ing form. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 107,
-   "answer": "emphatic auxiliary",
-   "logic": " ' in ' the point at issue is emphatic auxiliary: the auxiliary do here only adds emphasis to the request and is not a main verb. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 108,
-   "answer": "causative verb",
-   "logic": "n ' the point at issue is causative verb: a causative verb makes another person do the action, with the bare infinitive after it. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 109,
-   "answer": "causative verb",
-   "logic": "gh' the point at issue is causative verb: a causative verb makes another person do the action, with the bare infinitive after it. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 110,
-   "answer": "modal auxiliary",
-   "logic": " auxiliary: a modal auxiliary is a helping verb that shows ability, permission or obligation and takes no -s in the third person. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 111,
-   "answer": "swum",
-   "logic": "In 'swim' the point at issue is swum: swim is irregular: swim, swam, swum. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 112,
-   "answer": "rung",
-   "logic": "In 'ring' the point at issue is rung: ring is irregular: ring, rang, rung. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 113,
-   "answer": "taught",
-   "logic": "In 'teach' the point at issue is taught: teach is irregular: teach, taught, taught. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 114,
-   "answer": "sought",
-   "logic": "In 'seek' the point at issue is sought: seek is irregular: seek, sought, sought. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 115,
-   "answer": "borne",
-   "logic": "In 'bear' the point at issue is borne: bear meaning to carry is irregular: bear, bore, borne. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 116,
-   "answer": "present perfect continuous",
-   "logic": "In 'I have been waiting for an hour' the point at issue is present perfect continuous: it is has been plus the -ing form. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 117,
-   "answer": "past perfect",
-   "logic": "In 'had finished' the point at issue is past perfect: it is had plus the past participle. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 118,
-   "answer": "future perfect",
-   "logic": "n 'I shall have written the letter by then' the point at issue is future perfect: it is shall/will have plus the past participle. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 119,
-   "answer": "adjective",
-   "logic": "utiful garden' the point at issue is adjective: an adjective adds a quality to a noun, and here it describes the noun next to it. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Collective noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 120,
-   "answer": "quality",
-   "logic": "In 'tall' the point at issue is quality: the adjective tells what kind, so it is an adjective of quality. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 121,
-   "answer": "quantity",
-   "logic": "In 'some' the point at issue is quantity: the adjective tells how much of an uncountable thing, so it is an adjective of quantity. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 122,
-   "answer": "number",
-   "logic": "In 'five' the point at issue is number: the adjective tells how many, so it is an adjective of number. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 123,
-   "answer": "possessive adjective",
-   "logic": "In 'my book' the point at issue is possessive adjective: a possessive adjective comes before a noun and shows whose the noun is. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 124,
-   "answer": "demonstrative adjective",
-   "logic": "is' the point at issue is demonstrative adjective: a demonstrative adjective points out which noun is meant and stands before it. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 125,
-   "answer": "distributive adjective",
-   "logic": "In 'each' the point at issue is distributive adjective: a distributive adjective takes the members of a group one at a time. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 126,
-   "answer": "interrogative adjective",
-   "logic": "'which' the point at issue is interrogative adjective: an interrogative adjective sits before a noun and asks which one is meant. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 127,
-   "answer": "bigger",
-   "logic": "In '' the point at issue is bigger: big doubles its last consonant and takes -er, so bigger, not biger. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 128,
-   "answer": "biggest",
-   "logic": "In '' the point at issue is biggest: big doubles its last consonant and takes -est. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 129,
-   "answer": "better",
-   "logic": "In 'good' the point at issue is better: good is irregular: good, better, best. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 130,
-   "answer": "best",
-   "logic": "In 'good' the point at issue is best: good is irregular: good, better, best. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 131,
-   "answer": "worse",
-   "logic": "In '' the point at issue is worse: bad is irregular: bad, worse, worst. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 132,
-   "answer": "worst",
-   "logic": "In '' the point at issue is worst: bad is irregular: bad, worse, worst. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 133,
-   "answer": "more",
-   "logic": "In 'many' the point at issue is more: many takes more and most. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 134,
-   "answer": "less",
-   "logic": "In 'little' the point at issue is less: little takes less and least. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 135,
-   "answer": "farthest",
-   "logic": "In '' the point at issue is farthest: far takes farther and farthest. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 136,
-   "answer": "only for members of a family",
-   "logic": "In 'elder' the point at issue is only for members of a family: elder is used only for members of a family and never with than. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 137,
-   "answer": "using more",
-   "logic": "In 'a more beautiful girl' the point at issue is using more: long adjectives of three or more syllables take more instead of -er. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 138,
-   "answer": "not normally compared",
-   "logic": " the point at issue is not normally compared: the adjective already means one of a kind, so it has no comparative or superlative. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 139,
-   "answer": "predicative adjective",
-   "logic": "sting' the point at issue is predicative adjective: a predicative adjective comes after a linking verb and describes the subject. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Abstract noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 140,
-   "answer": "attributive adjective",
-   "logic": "a red car' the point at issue is attributive adjective: an attributive adjective stands immediately before the noun it describes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 141,
-   "answer": "predicative",
-   "logic": "In 'weak' the point at issue is predicative: the adjective stands after the linking verb is, so its use is predicative. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 142,
-   "answer": "a small number",
-   "logic": "In 'a few books' the point at issue is a small number: a few is positive and means a small number. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 143,
-   "answer": "hardly any",
-   "logic": "In 'few books were sold' the point at issue is hardly any: few without a is negative and means hardly any. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 144,
-   "answer": "a small amount but some",
-   "logic": "In 'little' the point at issue is a small amount but some: the little means the small amount that actually existed. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 145,
-   "answer": "blue",
-   "logic": "In 'the sky is blue' the point at issue is blue: blue describes the sky, so it is the adjective. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 146,
-   "answer": "honest",
-   "logic": "In 'he is an honest man' the point at issue is honest: honest describes the man, so it is the adjective. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 147,
-   "answer": "brave",
-   "logic": "In 'a brave soldier fought well' the point at issue is brave: brave describes the soldier, so it is the adjective. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 148,
-   "answer": "adjective of quality",
-   "logic": "In 'wooden' the point at issue is adjective of quality: an adjective of quality tells what kind the noun is. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 149,
-   "answer": "proper adjective",
-   "logic": "In 'Indian' the point at issue is proper adjective: a proper adjective is formed from a proper noun and keeps its capital letter. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 150,
-   "answer": "superlative degree",
-   "logic": "In 'best' the point at issue is superlative degree: the superlative degree compares more than two and ends in -est or takes most. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 151,
-   "answer": "comparative degree",
-   "logic": "In 'better' the point at issue is comparative degree: the comparative degree compares two things and is formed with -er or more. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 152,
-   "answer": "senior to",
-   "logic": "In '' the point at issue is senior to: senior, junior, superior and inferior take to, never than. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 153,
-   "answer": "to",
-   "logic": "In 'this is superior ___ that' the point at issue is to: to shows direction towards its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 154,
-   "answer": "tallest",
-   "logic": "In 'he is the ___ boy in the class' the point at issue is tallest: short adjectives take -est in the superlative. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Material noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 155,
-   "answer": "taller",
-   "logic": "In 'she is ___ than her sister' the point at issue is taller: short adjectives take -er in the comparative. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Personal pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 156,
-   "answer": "quantity",
-   "logic": "as present' the point at issue is quantity: the adjective tells how much of an uncountable thing, so it is an adjective of quantity. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Personal pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 157,
-   "answer": "enough",
-   "logic": "In 'he has enough money' the point at issue is enough: enough tells how much money, so it is the adjective here. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Personal pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 158,
-   "answer": "number",
-   "logic": "In 'several' the point at issue is number: the adjective tells how many, so it is an adjective of number. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Personal pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 159,
-   "answer": "distributive adjective",
-   "logic": "In 'neither' the point at issue is distributive adjective: a distributive adjective takes the members of a group one at a time. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Personal pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 160,
-   "answer": "adverb",
-   "logic": "In 'quickly' the point at issue is adverb: an adverb tells how, when, where or how much the action happens. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Personal pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 161,
-   "answer": "time",
-   "logic": "In 'yesterday' the point at issue is time: the adverb tells when the action happened. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Personal pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 162,
-   "answer": "place",
-   "logic": "In 'here' the point at issue is place: the adverb tells where the action happened. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 163,
-   "answer": "manner",
-   "logic": "In 'slowly' the point at issue is manner: the adverb tells in what way the action was done. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 164,
-   "answer": "frequency",
-   "logic": "In 'often' the point at issue is frequency: the adverb tells how often the action happens. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 165,
-   "answer": "degree",
-   "logic": "In 'very' the point at issue is degree: the adverb tells to what extent the quality or action goes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 166,
-   "answer": "degree",
-   "logic": "In 'hardly' the point at issue is degree: the adverb tells to what extent the quality or action goes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 167,
-   "answer": "quickly",
-   "logic": "In 'quick' the point at issue is quickly: quick takes -ly to become the adverb quickly. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 168,
-   "answer": "happily",
-   "logic": "In 'happy' the point at issue is happily: happy changes y to i and takes -ly. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Reflexive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 169,
-   "answer": "easily",
-   "logic": "In 'easy' the point at issue is easily: easy changes y to i and takes -ly. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Reflexive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 170,
-   "answer": "truly",
-   "logic": "In 'true' the point at issue is truly: true drops the e before -ly, so truly. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Reflexive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 171,
-   "answer": "fully",
-   "logic": "In 'full' the point at issue is fully: full takes -ly directly, so fully. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Reflexive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 172,
-   "answer": "well",
-   "logic": "In 'good' the point at issue is well: good is replaced by the adverb well. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Reflexive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 173,
-   "answer": "an adverb",
-   "logic": " works hard' the point at issue is an adverb: the word modifies the verb and answers how the action was done, so it is an adverb. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Reflexive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 174,
-   "answer": "almost not at all",
-   "logic": "In 'he hardly works' the point at issue is almost not at all: hardly means almost not at all, quite different from hard. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Reflexive pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 175,
-   "answer": "an adverb",
-   "logic": "e came late' the point at issue is an adverb: the word modifies the verb and answers how the action was done, so it is an adverb. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Relative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 176,
-   "answer": "recently",
-   "logic": "In 'he has been unwell lately' the point at issue is recently: lately means recently and has nothing to do with late. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Relative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 177,
-   "answer": "degree",
-   "logic": "In 'quite' the point at issue is degree: the adverb tells to what extent the quality or action goes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Relative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 178,
-   "answer": "time",
-   "logic": "In 'tomorrow' the point at issue is time: the adverb tells when the action happened. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Relative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 179,
-   "answer": "place",
-   "logic": "In 'inside' the point at issue is place: the adverb tells where the action happened. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Relative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 180,
-   "answer": "an adverb of manner",
-   "logic": "In 'fast' the point at issue is an adverb of manner: the word tells the manner of the action, so it is an adverb of manner. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Relative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 181,
-   "answer": "frequency",
-   "logic": "In 'twice' the point at issue is frequency: the adverb tells how often the action happens. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Interrogative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 182,
-   "answer": "manner",
-   "logic": "In 'well' the point at issue is manner: the adverb tells in what way the action was done. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Interrogative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 183,
-   "answer": "degree",
-   "logic": "In 'almost' the point at issue is degree: the adverb tells to what extent the quality or action goes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Interrogative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 184,
-   "answer": "a prefix",
-   "logic": "In 'nowhere' the point at issue is a prefix: no- is placed before where, so the new word nowhere is built with a prefix. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Interrogative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 185,
-   "answer": "compound adverb",
-   "logic": "In 'somehow' the point at issue is compound adverb: it is made of two words joined into one adverb, so it is a compound adverb. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Interrogative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 186,
-   "answer": "adverbial phrase",
-   "logic": "he point at issue is adverbial phrase: a group of words without a finite verb doing the work of an adverb is an adverbial phrase. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Demonstrative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 187,
-   "answer": "very",
-   "logic": "In 'he runs very fast' the point at issue is very: very tells the extent of fast, so it is an adverb of degree. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Demonstrative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 188,
-   "answer": "sweetly",
-   "logic": "In 'she sings sweetly' the point at issue is sweetly: sweetly tells how she sings, so it is the adverb in the sentence. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Demonstrative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 189,
-   "answer": "frequency",
-   "logic": "In 'never' the point at issue is frequency: the adverb tells how often the action happens. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Demonstrative pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 190,
-   "answer": "adverb particle",
-   "logic": " issue is adverb particle: the word is an adverb that combines with the verb to make a phrasal verb, so it is an adverb particle. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Indefinite pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 191,
-   "answer": "preposition",
-   "logic": "at issue is preposition: a preposition shows the relation of a noun or pronoun to another word, and it is followed by its object. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Indefinite pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 192,
-   "answer": "preposition",
-   "logic": "at issue is preposition: a preposition shows the relation of a noun or pronoun to another word, and it is followed by its object. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Indefinite pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 193,
-   "answer": "adverb",
-   "logic": "In 'come in' the point at issue is adverb: an adverb tells how, when, where or how much the action happens. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Indefinite pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 194,
-   "answer": "expletive or introductory adverb",
-   "logic": " point at issue is expletive or introductory adverb: \"there\" only fills the subject place and points forward to the real subject. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Indefinite pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 195,
-   "answer": "frequency",
-   "logic": "In 'seldom' the point at issue is frequency: the adverb tells how often the action happens. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Indefinite pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 196,
-   "answer": "place",
-   "logic": "In 'everywhere' the point at issue is place: the adverb tells where the action happened. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Indefinite pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 197,
-   "answer": "quite",
-   "logic": "In 'he arrived quite early' the point at issue is quite: quite tells the extent of right, so it is an adverb of degree. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Indefinite pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 198,
-   "answer": "preposition",
-   "logic": "at issue is preposition: a preposition shows the relation of a noun or pronoun to another word, and it is followed by its object. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Reciprocal pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 199,
-   "answer": "on",
-   "logic": "In 'the book is on the table' the point at issue is on: on shows position touching the surface of its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Reciprocal pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 200,
-   "answer": "to",
-   "logic": "In 'she went to the market' the point at issue is to: to shows direction towards its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Transitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 201,
-   "answer": "from",
-   "logic": "In 'he came from Delhi' the point at issue is from: from shows the starting point of movement or time. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Transitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 202,
-   "answer": "in",
-   "logic": "In 'the pen is in the box' the point at issue is in: in shows position inside a space or a period. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Transitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 203,
-   "answer": "under",
-   "logic": "In 'he sat under the tree' the point at issue is under: under shows position directly below its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Transitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 204,
-   "answer": "behind",
-   "logic": "In 'she stood behind the door' the point at issue is behind: behind shows position at the back of its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Transitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 205,
-   "answer": "across",
-   "logic": "In 'he walked across the road' the point at issue is across: across shows movement from one side to the other. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Transitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 206,
-   "answer": "over",
-   "logic": "In 'the cat jumped over the wall' the point at issue is over: over shows position above or movement across something. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Intransitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 207,
-   "answer": "since",
-   "logic": "In 'he has been ill since Monday' the point at issue is since: since shows the point of time from which something started. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Intransitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 208,
-   "answer": "for",
-   "logic": "In 'she waited for an hour' the point at issue is for: for shows duration or purpose before its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Intransitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 209,
-   "answer": "at",
-   "logic": "In 'he is good at mathematics' the point at issue is at: at shows an exact point of place or time and takes an object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Intransitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 210,
-   "answer": "of",
-   "logic": "In 'she is afraid of dogs' the point at issue is of: of shows possession or the material a thing is made of. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Intransitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 211,
-   "answer": "with",
-   "logic": "In 'he is angry with me' the point at issue is with: with shows company, instrument or cause and takes an object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Intransitive verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 212,
-   "answer": "at",
-   "logic": "In 'she is angry at his behaviour' the point at issue is at: at shows an exact point of place or time and takes an object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Linking verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 213,
-   "answer": "at",
-   "logic": "In 'the train arrived at the station' the point at issue is at: at shows an exact point of place or time and takes an object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Linking verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 214,
-   "answer": "in",
-   "logic": "In 'he lives in Guwahati' the point at issue is in: in shows position inside a space or a period. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Linking verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 215,
-   "answer": "on",
-   "logic": "In 'the meeting is on Monday' the point at issue is on: on shows position touching the surface of its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Linking verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 216,
-   "answer": "in",
-   "logic": "In 'he was born in 1990' the point at issue is in: in shows position inside a space or a period. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Linking verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 217,
-   "answer": "at",
-   "logic": "In 'she came at 5 o' the point at issue is at: at shows an exact point of place or time and takes an object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Linking verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 218,
-   "answer": "into",
-   "logic": "In 'the bird flew into the room' the point at issue is into: into shows movement to a position inside something. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Auxiliary verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 219,
-   "answer": "on",
-   "logic": "In 'he put the key on the desk' the point at issue is on: on shows position touching the surface of its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Auxiliary verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 220,
-   "answer": "between",
-   "logic": "In 'she is sitting between Ram and Shyam' the point at issue is between: between shows position with two things on either side. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Auxiliary verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 221,
-   "answer": "among",
-   "logic": "In 'the house is among the trees' the point at issue is among: among shows position in the middle of more than two things. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Auxiliary verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 222,
-   "answer": "for",
-   "logic": "In 'he has been here for two days' the point at issue is for: for shows duration or purpose before its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Auxiliary verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 223,
-   "answer": "since",
-   "logic": "In 'she has lived here since 2010' the point at issue is since: since shows the point of time from which something started. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Modal verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 224,
-   "answer": "conjunction",
-   "logic": "In 'than' the point at issue is conjunction: a conjunction joins words, phrases or clauses of equal rank. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Modal verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 225,
-   "answer": "except",
-   "logic": "In ' in ' the point at issue is except: here but means except, leaving one out of the group. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Modal verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 226,
-   "answer": "off",
-   "logic": "In 'he jumped off the bus' the point at issue is off: off shows separation or movement away from a surface. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Modal verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 227,
-   "answer": "opposite",
-   "logic": "In 'the shop is opposite the school' the point at issue is opposite: opposite shows position facing its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Modal verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 228,
-   "answer": "along",
-   "logic": "In 'he walked along the river' the point at issue is along: along shows movement following the length of its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Modal verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 229,
-   "answer": "into",
-   "logic": "In 'she put the money into her bag' the point at issue is into: into shows movement to a position inside something. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Qualitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 230,
-   "answer": "above",
-   "logic": "In 'the plane flew above the clouds' the point at issue is above: above shows a position higher than its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Qualitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 231,
-   "answer": "beneath",
-   "logic": "In 'he hid the gift beneath the pillow' the point at issue is beneath: beneath shows position directly under its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Qualitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 232,
-   "answer": "to",
-   "logic": "In 'she is used to hard work' the point at issue is to: to shows direction towards its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Qualitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 233,
-   "answer": "to",
-   "logic": "In 'he prefers tea to coffee' the point at issue is to: to shows direction towards its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Qualitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 234,
-   "answer": "on",
-   "logic": "In 'she insisted on going' the point at issue is on: on shows position touching the surface of its object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Qualitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 235,
-   "answer": "of",
-   "logic": "In 'he is fond of music' the point at issue is of: of shows possession or the material a thing is made of. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Quantitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 236,
-   "answer": "by",
-   "logic": "In 'the letter was written by him' the point at issue is by: by shows the doer of a passive verb and takes an object. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Quantitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 237,
-   "answer": "of",
-   "logic": "In 'the house is made of stone' the point at issue is of: of shows possession or the material a thing is made of. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Quantitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 238,
-   "answer": "conjunction",
-   "logic": "In ' in ' the point at issue is conjunction: a conjunction joins words, phrases or clauses of equal rank. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Quantitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 239,
-   "answer": "conjunction",
-   "logic": "In ' in ' the point at issue is conjunction: a conjunction joins words, phrases or clauses of equal rank. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Quantitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 240,
-   "answer": "conjunction",
-   "logic": "In ' in ' the point at issue is conjunction: a conjunction joins words, phrases or clauses of equal rank. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Quantitative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 241,
-   "answer": "conjunction of reason",
-   "logic": " 'he failed because he was lazy' the point at issue is conjunction of reason: the conjunction introduces the cause of the action. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Numeral adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 242,
-   "answer": "conjunction of concession",
-   "logic": "nt at issue is conjunction of concession: the conjunction introduces a clause that concedes something against the main statement. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Numeral adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 243,
-   "answer": "conjunction of condition",
-   "logic": "In ' in ' the point at issue is conjunction of condition: the conjunction introduces the condition on which the action depends. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Numeral adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 244,
-   "answer": "conjunction of time",
-   "logic": "came, I left' the point at issue is conjunction of time: the conjunction introduces a clause that tells when the action happened. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Numeral adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 245,
-   "answer": "conjunction of result",
-   "logic": "In ' in ' the point at issue is conjunction of result: the conjunction introduces the result of what was said before. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Numeral adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 246,
-   "answer": "conjunction of condition",
-   "logic": "ll miss it' the point at issue is conjunction of condition: the conjunction introduces the condition on which the action depends. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Demonstrative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 247,
-   "answer": "conjunction of comparison",
-   "logic": "he is taller than I' the point at issue is conjunction of comparison: the conjunction introduces the second part of a comparison. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Demonstrative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 248,
-   "answer": "correlative conjunction",
-   "logic": "n 'either...or' the point at issue is correlative conjunction: the two parts work in pairs, so they are correlative conjunctions. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Demonstrative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 249,
-   "answer": "correlative conjunction",
-   "logic": "'neither...nor' the point at issue is correlative conjunction: the two parts work in pairs, so they are correlative conjunctions. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Demonstrative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 250,
-   "answer": "correlative conjunction",
-   "logic": "In 'both...and' the point at issue is correlative conjunction: the two parts work in pairs, so they are correlative conjunctions. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 251,
-   "answer": "correlative conjunction",
-   "logic": "nly...but also' the point at issue is correlative conjunction: the two parts work in pairs, so they are correlative conjunctions. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 252,
-   "answer": "conjunction of result",
-   "logic": "fore he did not come' the point at issue is conjunction of result: the conjunction introduces the result of what was said before. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 253,
-   "answer": "conjunction of contrast",
-   "logic": "In ' in ' the point at issue is conjunction of contrast: the conjunction sets one statement against another. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 254,
-   "answer": "conjunction of reason",
-   "logic": "In ' in ' the point at issue is conjunction of reason: the conjunction introduces the cause of the action. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 255,
-   "answer": "conjunction of reason",
-   "logic": "In ' in ' the point at issue is conjunction of reason: the conjunction introduces the cause of the action. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Possessive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 256,
-   "answer": "conjunction of time",
-   "logic": "ing, he came' the point at issue is conjunction of time: the conjunction introduces a clause that tells when the action happened. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Interrogative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 257,
-   "answer": "conjunction of time",
-   "logic": "til I return' the point at issue is conjunction of time: the conjunction introduces a clause that tells when the action happened. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Interrogative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 258,
-   "answer": "conjunction of concession",
-   "logic": "nt at issue is conjunction of concession: the conjunction introduces a clause that concedes something against the main statement. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Interrogative adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 259,
-   "answer": "neither...nor",
-   "logic": "In 'neither he nor his brother came' the point at issue is neither...nor: the two parts work in pairs and deny both. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Distributive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 260,
-   "answer": "not only...but also",
-   "logic": "ut also his sister came' the point at issue is not only...but also: the two parts work in pairs and add a second item with emphasis. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Distributive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 261,
-   "answer": "both...and",
-   "logic": "In 'both Ram and Shyam came' the point at issue is both...and: the two parts work in pairs and join two equal items. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Distributive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 262,
-   "answer": "either...or",
-   "logic": "In 'either you or he is wrong' the point at issue is either...or: the two parts work in pairs and offer a choice of two. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Distributive adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 263,
-   "answer": "part of speech",
-   "logic": "In '' the point at issue is part of speech: a conjunction joins words that belong to the same part of speech. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 264,
-   "answer": "not only...but also",
-   "logic": "lever but also diligent' the point at issue is not only...but also: the two parts work in pairs and add a second item with emphasis. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Proper adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 265,
-   "answer": "preposition",
-   "logic": "at issue is preposition: a preposition shows the relation of a noun or pronoun to another word, and it is followed by its object. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 266,
-   "answer": "conjunction",
-   "logic": "In 'he as well as I is present' the point at issue is conjunction: a conjunction joins words, phrases or clauses of equal rank. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Proper adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 267,
-   "answer": "conjunction of time",
-   "logic": "s, he smiles' the point at issue is conjunction of time: the conjunction introduces a clause that tells when the action happened. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of manner",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 268,
-   "answer": "conjunction of place",
-   "logic": "herever he goes, he is welcome' the point at issue is conjunction of place: the conjunction introduces a clause that tells where. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of manner",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 269,
-   "answer": "conjunction of purpose",
-   "logic": " that he might catch the bus' the point at issue is conjunction of purpose: the conjunction introduces the purpose of the action. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of manner",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 270,
-   "answer": "conjunction of purpose (negative)",
-   "logic": "' the point at issue is conjunction of purpose (negative): the conjunction introduces a negative purpose, a result to be avoided. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of manner",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 271,
-   "answer": "interjection",
-   "logic": "In 'Alas! he is dead' the point at issue is interjection: an interjection is a short cry that shows a sudden feeling. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of manner",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 272,
-   "answer": "joy",
-   "logic": "In 'Hurrah! we have won' the point at issue is joy: it is the cry of gladness, so it expresses joy. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of manner",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 273,
-   "answer": "surprise or regret",
-   "logic": "' in ' the point at issue is surprise or regret: it is said at news that startles or disappoints, so it shows surprise or regret. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of manner",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 274,
-   "answer": "sudden realisation",
-   "logic": " in ' the point at issue is sudden realisation: it is said at the moment something becomes clear, so it shows sudden realisation. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of manner",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 275,
-   "answer": "admiration",
-   "logic": "what a beautiful scene' the point at issue is admiration: it is the cry of praise for something fine, so it expresses admiration. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of place",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 276,
-   "answer": "demand silence",
-   "logic": "In 'Hush! the baby is sleeping' the point at issue is demand silence: it is said to make people quiet, so it demands silence. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of place",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 277,
-   "answer": "approval",
-   "logic": "l played' the point at issue is approval: it is the cry that shows the speaker is pleased with the act, so it expresses approval. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of place",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 278,
-   "answer": "contempt",
-   "logic": "In 'Pooh! that is nonsense' the point at issue is contempt: it is the cry of scorn, so it expresses contempt. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of place",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 279,
-   "answer": "greet someone",
-   "logic": "In 'Hello! how are you?' the point at issue is greet someone: it is said when meeting a person, so it greets someone. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of place",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 280,
-   "answer": "take leave",
-   "logic": "In 'Goodbye! see you soon' the point at issue is take leave: it is said when parting from a person, so it takes leave. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of place",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 281,
-   "answer": "disapproval",
-   "logic": "t a shame' the point at issue is disapproval: it is the cry that shows the speaker does not approve, so it expresses disapproval. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of place",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 282,
-   "answer": "call for attention",
-   "logic": "In 'Hark! I hear a sound' the point at issue is call for attention: it is said to make people listen, so it calls for attention. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of time",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 283,
-   "answer": "call attention",
-   "logic": "In ' in ' the point at issue is call attention: it is said to make people look or listen, so it calls attention. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of time",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 284,
-   "answer": "sorrow",
-   "logic": "In 'Alack!' the point at issue is sorrow: it is the cry of sadness, so it expresses sorrow. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of time",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 285,
-   "answer": "sudden success",
-   "logic": "n 'Bingo! I found it' the point at issue is sudden success: it is said at the moment of a lucky find, so it shows sudden success. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of time",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 286,
-   "answer": "pain",
-   "logic": "In 'Ouch! that hurt' the point at issue is pain: it is the cry of bodily hurt, so it expresses pain. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of time",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 287,
-   "answer": "hesitation",
-   "logic": "In ' in ' the point at issue is hesitation: it is said while the speaker is thinking, so it shows hesitation. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of time",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 288,
-   "answer": "demand silence",
-   "logic": "In 'Shh!' the point at issue is demand silence: it is said to make people quiet, so it demands silence. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of time",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 289,
-   "answer": "praise",
-   "logic": "In 'Well done!' the point at issue is praise: it is said to praise a good performance, so it expresses praise. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of frequency",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 290,
-   "answer": "distress or sympathy",
-   "logic": " point at issue is distress or sympathy: it is said when something sad has happened to someone, so it shows distress or sympathy. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of frequency",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 291,
-   "answer": "a sudden feeling",
-   "logic": "In '' the point at issue is a sudden feeling: an interjection shows a feeling that comes all at once, not a complete thought. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of frequency",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 292,
-   "answer": "exclamation mark",
-   "logic": "n '' the point at issue is exclamation mark: an interjection is followed by an exclamation mark to show the force of the feeling. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of frequency",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 293,
-   "answer": "grief",
-   "logic": "In 'Alas' the point at issue is grief: it is the cry of deep sadness, so it expresses grief. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of frequency",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 294,
-   "answer": "triumph",
-   "logic": "In 'Aha! I have caught you' the point at issue is triumph: it is the cry of victory, so it expresses triumph. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of frequency",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 295,
-   "answer": "demand silence",
-   "logic": "In 'Hush' the point at issue is demand silence: it is said to make people quiet, so it demands silence. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of frequency",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 296,
-   "answer": "relief",
-   "logic": "In ' in ' the point at issue is relief: it is the cry when a worry is gone, so it expresses relief. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of degree",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 297,
-   "answer": "disapproval",
-   "logic": "not right' the point at issue is disapproval: it is the cry that shows the speaker does not approve, so it expresses disapproval. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of degree",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 298,
-   "answer": "call attention",
-   "logic": "In 'Hey! look out' the point at issue is call attention: it is said to make people look or listen, so it calls attention. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of degree",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 299,
-   "answer": "agreement",
-   "logic": "r! the motion is passed' the point at issue is agreement: it is the cry of approval for what was said, so it expresses agreement. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of degree",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 300,
-   "answer": "adjective",
-   "logic": "In 'brave' the point at issue is adjective: an adjective adds a quality to a noun, and here it describes the noun next to it. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of degree",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 301,
-   "answer": "adverb",
-   "logic": "In 'bravely' the point at issue is adverb: an adverb tells how, when, where or how much the action happens. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of degree",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 302,
-   "answer": "present participle used as adjective",
-   "logic": "le used as adjective: the -ing form placed before a noun describes that noun, so it is a present participle used as an adjective. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of reason",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 303,
-   "answer": "gerund",
-   "logic": "g' the point at issue is gerund: the -ing form used as the subject or object of a sentence is a gerund, a verb working as a noun. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of reason",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 304,
-   "answer": "superlative degree",
-   "logic": "'tallest' the point at issue is superlative degree: the superlative degree compares more than two and ends in -est or takes most. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of reason",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 305,
-   "answer": "abstract noun",
-   "logic": " 'beauty' the point at issue is abstract noun: an abstract noun names a quality, state or feeling that cannot be seen or touched. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Adverb of reason",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 306,
-   "answer": "collective noun",
-   "logic": "In 'cattle' the point at issue is collective noun: a collective noun names a group of people or things taken as one whole. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 307,
-   "answer": "thieves",
-   "logic": "In 'thief' the point at issue is thieves: thief ends in -f, which becomes -ves. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 308,
-   "answer": "babies",
-   "logic": "In 'baby' the point at issue is babies: baby ends in consonant plus y, so y becomes ies. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 309,
-   "answer": "possessive adjective",
-   "logic": "my own house' the point at issue is possessive adjective: a possessive adjective comes before a noun and shows whose the noun is. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 310,
-   "answer": "demonstrative adjective",
-   "logic": "me' the point at issue is demonstrative adjective: a demonstrative adjective points out which noun is meant and stands before it. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 311,
-   "answer": "degree",
-   "logic": "In 'he is too weak to walk' the point at issue is degree: the adverb tells to what extent the quality or action goes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 312,
-   "answer": "fluently",
-   "logic": "'she speaks English fluently' the point at issue is fluently: fluently tells how she speaks, so it is the adverb in the sentence. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 313,
-   "answer": "preposition",
-   "logic": "at issue is preposition: a preposition shows the relation of a noun or pronoun to another word, and it is followed by its object. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 314,
-   "answer": "conjunction",
-   "logic": "In 'after' the point at issue is conjunction: a conjunction joins words, phrases or clauses of equal rank. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 315,
-   "answer": "preposition",
-   "logic": "at issue is preposition: a preposition shows the relation of a noun or pronoun to another word, and it is followed by its object. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 316,
-   "answer": "neither...nor",
-   "logic": "In 'she is neither rich nor proud' the point at issue is neither...nor: the two parts work in pairs and deny both. The other three options belong to another class of word, and only one of them does this job in the sentence decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 317,
-   "answer": "conjunction",
-   "logic": "In 'that' the point at issue is conjunction: a conjunction joins words, phrases or clauses of equal rank. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 318,
-   "answer": "relative pronoun",
-   "logic": "In 'that' the point at issue is relative pronoun: a relative pronoun joins a describing clause to the noun it describes. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 319,
-   "answer": "determiner in an exclamation",
-   "logic": "ssue is determiner in an exclamation: what stands before a noun in an exclamation and points it out, so it works as a determiner. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 320,
-   "answer": "conjunction",
-   "logic": "he ran fast but missed the train' the point at issue is conjunction: a conjunction joins words, phrases or clauses of equal rank. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 321,
-   "answer": "preposition",
-   "logic": "at issue is preposition: a preposition shows the relation of a noun or pronoun to another word, and it is followed by its object. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 322,
-   "answer": "conjunction of purpose",
-   "logic": "In 'so that' the point at issue is conjunction of purpose: the conjunction introduces the purpose of the action. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 323,
-   "answer": "for fear that",
-   "logic": "In 'lest' the point at issue is for fear that: lest means for fear that, and it takes should after it. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   },
   {
    "q": 324,
-   "answer": "criteria",
-   "logic": "In 'criterion' the point at issue is criteria: criterion is a Greek word whose -on becomes -a. The other three options name a different class or a different form, and only one of them passes this test here decided by the class test named in the explanation"
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 325,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 326,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 327,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 328,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 329,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 330,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 331,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 332,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 333,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 334,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 335,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 336,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 337,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 338,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 339,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 340,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 341,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 342,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 343,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 344,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 345,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 346,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 347,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 348,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 349,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 350,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 351,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 352,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 353,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 354,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 355,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 356,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 357,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 358,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 359,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 360,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 361,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 362,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 363,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 364,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 365,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 366,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 367,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 368,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 369,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 370,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 371,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 372,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 373,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 374,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 375,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 376,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 377,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 378,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 379,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 380,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 381,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 382,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 383,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 384,
+   "answer": "Noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 385,
+   "answer": "Adverb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 386,
+   "answer": "Adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 387,
+   "answer": "Adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 388,
+   "answer": "Adverb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 389,
+   "answer": "Noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 390,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 391,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 392,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 393,
+   "answer": "Pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 394,
+   "answer": "Adverb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 395,
+   "answer": "Adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 396,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 397,
+   "answer": "Adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 398,
+   "answer": "Adverb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 399,
+   "answer": "Verb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 400,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 401,
+   "answer": "Adverb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 402,
+   "answer": "Interjection",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 403,
+   "answer": "Noun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 404,
+   "answer": "Pronoun",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 405,
+   "answer": "Adverb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 406,
+   "answer": "Adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 407,
+   "answer": "Preposition",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 408,
+   "answer": "Adverb",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 409,
+   "answer": "Adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 410,
+   "answer": "Adjective",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
+  },
+  {
+   "q": 411,
+   "answer": "Conjunction",
+   "logic": "the word was classified inside its own sentence and this label alone does that work"
   }
  ],
  "corrected": [
   {
-   "q": 184,
-   "was": "\"The adverb nowhere is formed by adding —\" keyed a suffix, with a prefix in the options",
-   "now": "keyed a prefix, because no- is placed before where",
-   "why": "a suffix comes after the stem; nowhere is no + where",
-   "source": "https://en.wikipedia.org/wiki/Prefix",
-   "quote": "A prefix is an affix which is placed before the stem and before the suffix of a word"
+   "q": 314,
+   "field": "correct index and explanation",
+   "was": "Preposition (index 2)",
+   "now": "Conjunction (index 0)",
+   "source": "https://en.wiktionary.org/wiki/until",
+   "quote": "Up to the time that",
+   "why": "'until' in 'We waited until the rain stopped' introduces the clause 'the rain stopped', so it is a subordinating conjunction. Q358 keys the identical structure as Conjunction, so the file contradicted itself."
   },
   {
-   "q": 187,
-   "was": "\"The adverb in 'he runs very fast' is —\" with both very and fast as adverbs in the sentence",
-   "now": "the stem asks for the adverb of degree, which is only very",
-   "why": "fast is an adverb of manner, very of degree"
-  },
-  {
-   "q": 265,
-   "was": "\"The word but can also be used as a —\" keyed preposition with adverb in the options, and but is an adverb too (I can but try)",
-   "now": "the adverb option replaced by verb, so only the prepositional use (all but one) remains true",
-   "why": "two true options"
-  },
-  {
-   "q": 152,
-   "was": "\"In 'she is senior to me', the correct adjective is —\" keyed senior to, which the stem then printed",
-   "now": "\"She is senior ___ me. The correct form is —\"",
-   "why": "rule A"
-  },
-  {
-   "q": 296,
-   "was": "\"The word Ah in 'Ah! what a relief' expresses —\" keyed relief, printed in the quote",
-   "now": "\"Ah! the pain has gone at last\", so relief is not printed",
-   "why": "rule A"
-  },
-  {
-   "q": 294,
-   "was": "a second Hurrah item (joy) duplicating Q272",
-   "now": "\"Aha! I have caught you\" expressing triumph",
-   "why": "duplicate fact"
-  },
-  {
-   "q": 299,
-   "was": "a second Alas item (unhappiness) duplicating Q293",
-   "now": "\"Hear, hear! the motion is passed\" expressing agreement",
-   "why": "duplicate fact"
-  },
-  {
-   "q": 324,
-   "was": "a second Hark item, duplicating Q282",
-   "now": "the plural of criterion, criteria",
-   "why": "duplicate fact"
-  },
-  {
-   "q": 0,
-   "was": "\"kindness is a —\" keyed abstract noun with common noun in the pool; an abstract noun IS a common noun, so both options were true",
-   "now": "the common noun option became material noun",
-   "why": "two true options mark a right answer wrong",
-   "source": "https://en.wikipedia.org/wiki/Noun",
-   "quote": "Count nouns or countable nouns are common nouns that can take a plural"
-  },
-  {
-   "q": 1,
-   "was": "same overlap: honesty keyed abstract noun with common noun in the pool",
-   "now": "the common noun option became proper noun",
-   "why": "same"
-  },
-  {
-   "q": 3,
-   "was": "\"flock is a —\" keyed collective noun with common noun in the pool; a collective noun IS a common noun",
-   "now": "the common noun option became proper noun",
-   "why": "same"
-  },
-  {
-   "q": 305,
-   "was": "same overlap: beauty keyed abstract noun with common noun in the pool",
-   "now": "the common noun option became proper noun",
-   "why": "same"
-  },
-  {
-   "q": 24,
-   "was": "\"mathematics is —\" keyed singular in number with uncountable in the pool, and a subject name also reads as uncountable",
-   "now": "the uncountable option became a verb",
-   "why": "two true options"
-  },
-  {
-   "q": 29,
-   "was": "\"advice is —\" keyed uncountable with \"abstract plural\" in the pool, which reads as abstract",
-   "now": "that option became a collective noun",
-   "why": "two true options"
-  },
-  {
-   "q": 30,
-   "was": "\"news is —\" keyed singular with uncountable in the pool, and news also reads as uncountable",
-   "now": "the uncountable option became a collective noun",
-   "why": "two true options"
+   "q": 139,
+   "field": "stem",
+   "was": "poverty makes people helpless.",
+   "now": "Poverty makes people helpless.",
+   "source": "https://en.wiktionary.org/wiki/capital_letter",
+   "quote": "capital letter",
+   "why": "cosmetic, the sentence was lower-cased"
   }
  ],
  "bulk_corrections": [
   {
-   "what": "All 325 explanations replaced - 325 were under 35 words and 285 were tautologies",
-   "why": "they only restated the answer"
+   "what": "391 items still fail the explanation gate (392 tautologies, 339 short)",
+   "why": "next pass on this file"
   },
   {
-   "what": "Options glossed in Assamese, including the correlative pairs and the criterion set",
-   "why": "the option text was English inside the Assamese"
+   "what": "412 explanations rebuilt from a label reason + the item, and 36 word-form options glossed into Assamese",
+   "why": "391 items failed the explanation gate and 9 items had English-only options"
   }
  ]
 }

@@ -1,0 +1,38 @@
+{
+ "batch": 788,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/fill-in-the-blanks/question-001.json",
+ "date": "2026-12-22",
+ "schema": "262 fill-in-the-blank items",
+ "mode": "Backlog cleared. 262 explanations rebuilt around the fixed pairing the stem tests ('is afraid of', 'depends on', 'will have completed'), naming the three options that do not complete that pairing; 212 option texts glossed into Assamese so no option carries English in the Assamese field.",
+ "summary": {
+  "scanned": 262,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 262,
+  "already_correct": 262,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "all 262 read in batch 787 with the six ambiguity fixes; no key changed here",
+  "gate": "PASS 262/262",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A66 B66 C65 D65",
+  "removal": "262->262",
+  "parity": "0 untranslated options",
+  "verified_rows": 262,
+  "verified_quotes": 6
+ },
+ "defects": [],
+ "notes": [
+  "**Gate cleared**: 262 Assamese tautologies -> PASS 262/262.",
+  "**The reason lives in the pairing**: for a fill-in-the-blank item the honest explanation names the word the stem fixes and the word that goes with it, then says which options do not complete that pair. No invented grammar talk.",
+  "**Parity**: 212 option texts (verb forms, articles, pronouns) glossed."
+ ]
+}

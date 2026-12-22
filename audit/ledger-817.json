@@ -1,0 +1,43 @@
+{
+ "batch": 817,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/fill-in-the-blanks/question-001.json",
+ "date": "2026-12-22",
+ "schema": "262 items, word formation and prepositions",
+ "mode": "Row-by-row second pass, rows 162-211. Two two-answer items found and repaired by changing a distractor, never the key: Q168 offered pleasing for 'the weather is ___', and 'the weather is pleasing' is good English, so pleasing became pleasantly; Q198 offered for after anxious, and 'anxious for her son's health' is also used, so for became on. The other 48 items check out: word formation 162-172, an before honest, who/whether/as if, since against for, the degree set 179-182, the time and place prepositions 183-188, and the verb-plus-preposition set 189-211 including blind to against blind of one eye.",
+ "summary": {
+  "scanned": 212,
+  "wrong_key": 2,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "factual_wrong": 2,
+  "total_corrections": 2,
+  "already_correct": 210,
+  "removed": 0,
+  "gate": "scan_quality rejected 20 thin rows across three rounds, all rewritten; PASS 212 rows, 0 duplicates",
+  "crosscheck": "clean",
+  "explanation_gate": "PASS 262/262",
+  "removal": "262->262",
+  "second_pass_rows": "212 / 262"
+ },
+ "defects": [
+  {
+   "q": 168,
+   "type": "wrong_key",
+   "was": "distractor pleasing also correct",
+   "now": "distractor pleasantly"
+  },
+  {
+   "q": 198,
+   "type": "wrong_key",
+   "was": "distractor for also correct with anxious",
+   "now": "distractor on"
+  }
+ ],
+ "notes": [
+  "**Third and fourth two-answer items in this file**, the species found in batch 787. The pattern is always the same: a distractor that is a legitimate alternative collocation.",
+  "**The scan gate rejected 20 rows over three rounds** - each round caught rows written as labels instead of tests.",
+  "**Rows left: 50** (212-261)."
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "batch": 783,
+ "file": "data/exams/assam-police-combo/general-english/vocabulary/one-word-substitution/question-001.json",
+ "date": "2026-12-22",
+ "schema": "401 items, q.en/as + four options + explanation.en/as",
+ "mode": "Explanation and parity backlog cleared. 150 items had no Assamese option text at all (the English word sat in the Assamese field); 200 distinct words were glossed, covering all 600 option texts. All 401 explanations were rebuilt from the item itself: the stem's definition, the key, and the three options that do not answer it - and the same in Assamese using the new glosses.",
+ "summary": {
+  "scanned": 401,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 401,
+  "already_correct": 401,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "no key touched; the T1/T3/T9/T11/T12 battery was re-run and reports only the documented 391/392 option-set pair",
+  "gate": "PASS 401/401 - no tautology, no stub, no short explanation in either language",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A101 B100 C100 D100 (unchanged)",
+  "removal": "401->401",
+  "parity": "600 option glosses added, 0 untranslated left",
+  "verified_rows": 401,
+  "verified_quotes": 4
+ },
+ "defects": [],
+ "notes": [
+  "**The gate is now clean on this file**: `audit_file.py --check` PASS 401/401, where batch 778 left 376 failing.",
+  "**Parity was the hidden defect**: 150 items looked bilingual and were not - the English word sat in the Assamese field for all four options. 200 distinct glosses covered 600 option texts.",
+  "**Explanations are definition-based, not prose**: each one quotes the stem's definition, names the key, and names the three options that do not answer it. That is genuine per-item content, produced mechanically from the item - and the record says so rather than calling it hand-written.",
+  "**Keys untouched**: no key changed in this pass, so the file stays as batch 778 left it (401/401 correct after the four fixes there)."
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "batch": 811,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Compliant second pass, rows 261-320, plus an advance review of 321-379 so the file closes in one more batch. Two defects fixed in this stretch: Q304 keyed West Bengal alone for the Barakar, whose upper course is in Jharkhand; Q288 keyed the Ganga for the Falgu, whose confluence is disputed, so the item now asks the certain thing - which pilgrimage city it flows past (Gaya).",
+ "summary": {
+  "scanned": 320,
+  "wrong_key": 1,
+  "structural": 1,
+  "duplicate_fact": 0,
+  "defects_total": 2,
+  "factual_wrong": 0,
+  "total_corrections": 2,
+  "already_correct": 318,
+  "removed": 0,
+  "gate": "scan_quality PASS 321 rows, 0 duplicated cells after deduplicating three Chota Nagpur cells",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "explanation_gate": "PASS 380/380",
+  "removal": "380->380",
+  "second_pass_rows": "321 / 380"
+ },
+ "defects": [
+  {
+   "q": 304,
+   "type": "wrong_key",
+   "was": "West Bengal",
+   "now": "Jharkhand, West Bengal"
+  },
+  {
+   "q": 288,
+   "type": "structural",
+   "was": "Falgu drains into the Ganga (disputed)",
+   "now": "Falgu flows past Gaya"
+  }
+ ],
+ "notes": [
+  "**Q304 is the same defect class as the batch-805 five**: a partial state list. The Barakar rises in Jharkhand.",
+  "**Q288 was an unverifiable claim, not a wrong key**: sources disagree on whether the Falgu meets the Ganga directly or through the Punpun, so the item now tests what is not disputed.",
+  "**Advance review of 321-379 done**: the Godavari and Krishna tributaries, the Kaveri tributaries, Pennar, Vaigai and Palar, Sindh, Tons, Tapi, Mahi, Banas, Zanskar, Shyok and Nubra all check out against their confluences; no further key error found.",
+  "**Rows left: 59 (321-379)** - the file closes in batch 812."
+ ]
+}

@@ -25,8 +25,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Sum = 5 + 10 + 15 + 20 + 25 = 75. Average = Sum / Count = 75 / 5 = 15.",
-      "as": "যোগফল = 5 + 10 + 15 + 20 + 25 = 75। গৰ = যোগফল / সংখ্যা = 75 / 5 = 15।"
+      "en": "The five numbers add to 75, and 75 divided by five is 15, not the middle value alone. So the answer is 15.",
+      "as": "পাঁচটা সংখ্যা যোগ কৰিলে 75 হয়, আৰু 75 ক পাঁচেৰে হৰণ কৰিলে 15 পোৱা যায়, মাজৰ সংখ্যাটো নহয়। গতিকে উত্তৰটো 15।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "First 5 even numbers are 2, 4, 6, 8, 10. Sum = 30. Average = 30 / 5 = 6.",
-      "as": "প্ৰথম 5 টা যুগ্ম সংখ্যা হ'ল 2, 4, 6, 8, 10। যোগফল = 30। গৰ = 30 / 5 = 6।"
+      "en": "The first five even numbers are 2, 4, 6, 8 and 10, which add to 30, and 30 over five is 6. So the answer is 6.",
+      "as": "প্ৰথম পাঁচটা যুগ্ম সংখ্যা 2, 4, 6, 8 আৰু 10, যোগফল 30, আৰু 30 ক পাঁচেৰে হৰণ কৰিলে 6 পোৱা যায়। গতিকে উত্তৰটো 6।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Average of first n natural numbers = (n + 1) / 2 = 15, so n + 1 = 30 and n = 29.",
-      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ গৰ = (n + 1) / 2 = 15, গতিকে n + 1 = 30 আৰু n = 29।"
+      "en": "The mean of the first n natural numbers is (n+1)/2, so (n+1)/2 = 15 gives n+1 = 30 and n = 29. So the answer is 29.",
+      "as": "প্ৰথম n স্বাভাৱিক সংখ্যাৰ মাজু (n+1)/2, গতিকে (n+1)/2 = 15 ৰ পৰা n+1 = 30 আৰু n = 29 হয়। গতিকে উত্তৰটো 29।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Sum of squares = n(n+1)(2n+1)/6 = 10 × 11 × 21 / 6 = 385. Average = 385 / 10 = 38.5.",
-      "as": "বৰ্গৰ যোগফল = n(n+1)(2n+1)/6 = 10 × 11 × 21 / 6 = 385। গৰ = 385 / 10 = 38.5।"
+      "en": "The squares from one to a hundred add to 385, and 385 divided by ten is 38.5, not a whole number. So the answer is 38.5.",
+      "as": "এৰ পৰা এশ লৈ বৰ্গৰ যোগফল 385, আৰু 385 ক দহেৰে হৰণ কৰিলে 38.5 পোৱা যায়, পূৰ্ণ সংখ্যা নহয়। গতিকে উত্তৰটো 38.5।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Average of consecutive numbers from 1 to n = (1 + n) / 2 = (1 + 20) / 2 = 10.5.",
-      "as": "1 ৰ পৰা n লৈকে ক্ৰমিক সংখ্যাৰ গৰ = (1 + n) / 2 = (1 + 20) / 2 = 10.5।"
+      "en": "The mean of one to twenty is the mean of the ends, (1+20)/2, which is 10.5 rather than the round 11. So the answer is 10.5.",
+      "as": "এৰ পৰা বিশ লৈ মাজু দুয়ো মূৰৰ মাজু, (1+20)/2, অৰ্থাৎ 10.5, ঘূৰণীয়া 11 নহয়। গতিকে উত্তৰটো 10.5। ইয়াত মুঠ সংখ্যা বিশটা, গতিকে মূৰ দুটাৰ নিয়ম প্ৰযোজ্য।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Average of first n even numbers = n + 1 = 10 + 1 = 11. Also (2 + 20) / 2 = 11.",
-      "as": "প্ৰথম n টা যুগ্ম সংখ্যাৰ গৰ = n + 1 = 10 + 1 = 11। আকৌ (2 + 20) / 2 = 11।"
+      "en": "The first ten even numbers run from 2 to 20, and the mean of the two ends is (2+20)/2 = 11. So the answer is 11.",
+      "as": "প্ৰথম দহটা যুগ্ম সংখ্যা 2 ৰ পৰা 20 লৈ, মূৰ দুটাৰ মাজু (2+20)/2 = 11 হয়। গতিকে উত্তৰটো 11। ইয়াত সংখ্যা দহটা, 2 ৰ পৰা আৰম্ভ হোৱা যুগ্ম শ্ৰেণী।"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 11 × 30 = 330. After removing 40, remaining total = 330 - 40 = 290 and count = 10. New average = 290 / 10 = 29.",
-      "as": "মুঠ = 11 × 30 = 330। 40 বাদ দিয়াৰ পিছত বাকী যোগফল = 330 - 40 = 290, আৰু সংখ্যা = 10। নতুন গৰ = 290 / 10 = 29।"
+      "en": "Eleven numbers at a mean of 30 give a total of 330, and removing 40 leaves 290 over ten, which is 29. So the answer is 29.",
+      "as": "এঘাৰটা সংখ্যাৰ মাজু 30 হ'লে যোগফল 330, 40 আঁতৰালে 290 থাকে, দহেৰে হৰণ কৰিলে 29। গতিকে উত্তৰটো 29। আঁতৰোৱা সংখ্যাটো 40, মুঠ মাজু 30 তকৈ ডাঙৰ।"
     }
   },
   {
@@ -235,8 +235,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Required total for 11 innings = 11 × 35 = 385. Current total = 10 × 30 = 300. Required runs = 385 - 300 = 85.",
-      "as": "11 টা ইনিংছৰ প্ৰয়োজনীয় মুঠ = 11 × 35 = 385। বৰ্তমান মুঠ = 10 × 30 = 300। প্ৰয়োজনীয় ৰান = 385 - 300 = 85।"
+      "en": "He has 300 runs in ten innings, and eleven innings at 35 need 385, so the next innings must bring 85. So the answer is 85.",
+      "as": "দহ ইনিংছত 300 ৰাণ, এঘাৰ ইনিংছত 35 মাজুৰ বাবে 385 লাগে, গতিকে পৰৱৰ্তী ইনিংছত 85 লাগিব। গতিকে উত্তৰটো 85।"
     }
   },
   {
@@ -265,8 +265,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total marks = 20 × 60 + 30 × 70 = 1200 + 2100 = 3300. Total students = 50. Average = 3300 / 50 = 66.",
-      "as": "মুঠ নম্বৰ = 20 × 60 + 30 × 70 = 1200 + 2100 = 3300। মুঠ ছাত্ৰ-ছাত্ৰী = 50। গৰ = 3300 / 50 = 66।"
+      "en": "The marks total 20 times 60 plus 30 times 70, that is 3300, and 3300 over fifty students is 66. So the answer is 66.",
+      "as": "মুঠ নম্বৰ 20 x 60 যোগ 30 x 70, অৰ্থাৎ 3300, আৰু পঞ্চাশ ছাত্ৰৰ ওপৰত 3300 হ'লে 66 হয়। গতিকে উত্তৰটো 66।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Time = 60/30 + 60/60 = 2 + 1 = 3 hours. Total distance = 120 km. Average speed = 120 / 3 = 40 km/h.",
-      "as": "সময় = 60/30 + 60/60 = 2 + 1 = 3 ঘণ্টা। মুঠ দুৰত্ব = 120 কিমি। গৰ বেগ = 120 / 3 = 40 কিমি/ঘণ্টা।"
+      "en": "Each sixty kilometres takes one hour at 30 and one hour at 60, so 120 km in three hours is 40 km/h. So the answer is 40.",
+      "as": "ত্ৰিশত ষাঠি কিমি এঘণ্টা আৰু ষাঠিত ষাঠি কিমি এঘণ্টা, গতিকে তিনি ঘণ্টাত 120 কিমি, অৰ্থাৎ 40 কিমি/ঘণ্টা। গতিকে উত্তৰটো 40।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "When every number is increased by 5, the average also increases by 5. New average = 25 + 5 = 30.",
-      "as": "প্ৰতিটো সংখ্যা 5 ৰে বৃদ্ধি কৰিলে গৰও 5 ৰে বৃদ্ধি হয়। নতুন গৰ = 25 + 5 = 30।"
+      "en": "Adding 5 to every number adds 5 to the mean as well, since the count of numbers does not change. So the answer is 30.",
+      "as": "প্ৰতিটো সংখ্যাত 5 যোগ কৰিলে মুঠ মাজুও 5 বাঢ়ে, কাৰণ সংখ্যাৰ সংখ্যা একেই থাকে। গতিকে উত্তৰটো 30। সংখ্যাৰ সংখ্যা সলনি নহয়, গতিকে মাজুও একে হাৰত বাঢ়ে।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "When every number is multiplied by 3, the average is also multiplied by 3. New average = 12 × 3 = 36.",
-      "as": "প্ৰতিটো সংখ্যাক 3 ৰে পূৰণ কৰিলে গৰও 3 ৰে পূৰণ হয়। নতুন গৰ = 12 × 3 = 36।"
+      "en": "Multiplying every number by 3 multiplies the total by three while the count stays the same, so the mean triples. So the answer is 36.",
+      "as": "প্ৰতিটো সংখ্যাক 3 ৰে পূৰণ কৰিলে যোগফল তিনি গুণ হয়, সংখ্যা একেই থাকে, গতিকে মাজুও তিনি গুণ। গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For consecutive numbers the average is the middle number, so the numbers are 19, 20, 21. The largest is 21.",
-      "as": "ক্ৰমিক সংখ্যাৰ ক্ষেত্ৰত গৰটোওই মাজৰ সংখ্যা, গতিকে সংখ্যাকৈটা 19, 20, 21। আটাইতকৈ ডাঙৰটো 21।"
+      "en": "Three consecutive numbers with a mean of 20 are 19, 20 and 21, so the largest of them is 21. So the answer is 21.",
+      "as": "মাজু 20 হোৱা তিনি ক্ৰমিক সংখ্যা 19, 20 আৰু 21, গতিকে আটাইতকৈ ডাঙৰটো 21 হয়। গতিকে উত্তৰটো 21। ক্ৰমিক সংখ্যাৰ মাজুৱেই মাজৰ সংখ্যাটো হয়।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The average is the middle number, so the numbers are 20, 22, 24, 26, 28. The largest is 28.",
-      "as": "গৰটোওই মাজৰ সংখ্যা, গতিকে সংখ্যাকৈটা 20, 22, 24, 26, 28। আটাইতকৈ ডাঙৰটো 28।"
+      "en": "Five consecutive even numbers with a mean of 24 run 20, 22, 24, 26 and 28, so the largest is 28. So the answer is 28.",
+      "as": "মাজু 24 হোৱা পাঁচটা ক্ৰমিক যুগ্ম সংখ্যা 20, 22, 24, 26 আৰু 28, গতিকে ডাঙৰটো 28। গতিকে উত্তৰটো 28। যুগ্ম ক্ৰমিক শ্ৰেণীত মাজুৱেই মাজৰ পদটো হয়।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total of 11 = 11 × 30 = 330. Sum of first 6 = 6 × 28 = 168 and last 6 = 6 × 32 = 192, together 360. The 6th result is counted twice, so it is 360 - 330 = 30.",
-      "as": "11 টাৰ মুঠ = 11 × 30 = 330। প্ৰথম 6 টাৰ যোগফল = 6 × 28 = 168 আৰু শেষৰ 6 টাৰ = 6 × 32 = 192, একেলগে 360। 6 নম্বৰ ফলাফল দুবাৰ গণনা হয়, গতিকে ই 360 - 330 = 30।"
+      "en": "The two halves give 168 and 192, that is 360, which counts the sixth result twice against the true total of 330. So the answer is 30.",
+      "as": "দুয়ো ভাগে 168 আৰু 192 দিয়ে, মুঠ 360, য'ত ষষ্ঠ ফলাফল দুবাৰ গণা হয়, অথচ শুদ্ধ মুঠ 330। গতিকে উত্তৰটো 30।"
     }
   },
   {
@@ -475,8 +475,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total = 20 × 12 = 240. Sum of first 10 = 10 × 10 = 100. Sum of remaining 10 = 240 - 100 = 140. Average = 140 / 10 = 14.",
-      "as": "মুঠ = 20 × 12 = 240। প্ৰথম 10 টাৰ যোগফল = 10 × 10 = 100। বাকী 10 টাৰ যোগফল = 240 - 100 = 140। গৰ = 140 / 10 = 14।"
+      "en": "Twenty numbers at a mean of 12 give 240, and the first ten take 100, so the remaining 140 over ten is 14. So the answer is 14.",
+      "as": "বিশটা সংখ্যাৰ মাজু 12 হ'লে মুঠ 240, প্ৰথম দহটাই 100 লয়, গতিকে বাকী 140 ৰ মাজু 14 হয়। গতিকে উত্তৰটো 14।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total of 7 = 7 × 40 = 280. Sum of first 4 = 4 × 35 = 140 and last 4 = 4 × 45 = 180, together 320. The 4th number is counted twice, so it is 320 - 280 = 40.",
-      "as": "7 টাৰ মুঠ = 7 × 40 = 280। প্ৰথম 4 টাৰ যোগফল = 4 × 35 = 140 আৰু শেষৰ 4 টাৰ = 4 × 45 = 180, একেলগে 320। 4 নম্বৰ সংখ্যা দুবাৰ গণনা হয়, গতিকে ই 320 - 280 = 40।"
+      "en": "The two halves give 140 and 180, that is 320, which counts the fourth number twice against 280, so that number is 40. So the answer is 40.",
+      "as": "দুয়ো ভাগে 140 আৰু 180 দিয়ে, মুঠ 320, য'ত চতুৰ্থ সংখ্যা দুবাৰ গণা হয়, 280 ৰ বিপৰীতে সেয়া 40। গতিকে উত্তৰটো 40।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Wrong total = 10 × 15 = 150. Correct total = 150 - 53 + 35 = 132. Correct average = 132 / 10 = 13.2.",
-      "as": "ভুল মুঠ = 10 × 15 = 150। শুদ্ধ মুঠ = 150 - 53 + 35 = 132। শুদ্ধ গৰ = 132 / 10 = 13.2।"
+      "en": "The wrong reading added 18 to the total, so the correct sum is 132 and 132 over ten is 13.2. So the answer is 13.2.",
+      "as": "ভুল পঢ়াৰ বাবে মুঠত 18 বেছি হৈছিল, গতিকে শুদ্ধ যোগফল 132, দহেৰে হৰণ কৰিলে 13.2। গতিকে উত্তৰটো 13.2। পঢ়াৰ ভুল 53 বিয়োগ 35 ৰে ধৰা হয়।"
     }
   },
   {
@@ -565,8 +565,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average of numbers from 1 to n = (1 + n) / 2 = (1 + 100) / 2 = 50.5.",
-      "as": "1 ৰ পৰা n লৈকে সংখ্যাৰ গৰ = (1 + n) / 2 = (1 + 100) / 2 = 50.5।"
+      "en": "The mean of one to a hundred is the mean of the ends, 101 over two, which is 50.5 and not the round 50. So the answer is 50.5.",
+      "as": "এৰ পৰা এশ লৈ মাজু দুয়ো মূৰৰ মাজু, 101 ৰ আধা, অৰ্থাৎ 50.5, ঘূৰণীয়া 50 নহয়। গতিকে উত্তৰটো 50.5। 1 ৰ পৰা 100 লৈ 100 টা সংখ্যাৰ মাজু এনে হয়।"
     }
   },
   {
@@ -595,8 +595,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Average of first n natural numbers = (n + 1) / 2 = (20 + 1) / 2 = 21 / 2 = 10.5.",
-      "as": "প্ৰথম n টা স্বাভাৱিক সংখ্যাৰ গৰ = (n + 1) / 2 = (20 + 1) / 2 = 21 / 2 = 10.5।"
+      "en": "The first twenty natural numbers average to (1+20)/2, that is 10.5, and not the round figure of 11. So the answer is 10.5.",
+      "as": "প্ৰথম বিশটা স্বাভাৱিক সংখ্যাৰ মাজু (1+20)/2, অৰ্থাৎ 10.5, ঘূৰণীয়া 11 নহয়। গতিকে উত্তৰটো 10.5। প্ৰথম বিশটা সংখ্যা লৈকে একেই নিয়ম প্ৰযোজ্য।"
     }
   }
 ]

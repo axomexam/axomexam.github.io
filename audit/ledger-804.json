@@ -1,0 +1,49 @@
+{
+ "batch": 804,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Strict read of items 250-379, the tail of the file, then two defects fixed. One of them was a genuine wrong key: Q250 asked for the largest saltwater lake of India and keyed Chilika, which is a brackish lagoon - the largest saltwater lake is Sambhar, already used at Q153. Q250 now asks about the Irrawaddy dolphins of Chilika, which is what Chilika is famous for, and its explanation says plainly that it is a lagoon and not a salt lake. Q251 repeated the freshwater-lake question Q249 had just been turned into; it now asks where Dal lake lies.",
+ "summary": {
+  "scanned": 380,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 2,
+  "factual_wrong": 1,
+  "structural_fixes": 1,
+  "total_corrections": 2,
+  "explanation_rewrites": 2,
+  "already_correct": 378,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "all 380 items now read with keys across batches 802-804",
+  "gate": "PASS 380/380",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "removal": "380->380",
+  "positions": "verified by audit_file"
+ },
+ "defects": [
+  {
+   "q": 250,
+   "type": "wrong_key",
+   "was": "largest saltwater lake -> Chilika",
+   "now": "Chilika and its Irrawaddy dolphins",
+   "why": "Chilika is a brackish lagoon; Sambhar is the salt lake and Q153 already keyed it"
+  },
+  {
+   "q": 251,
+   "type": "duplicate_fact",
+   "was": "largest freshwater lake (same as Q249 after batch 803)",
+   "now": "Dal lake lies in Srinagar"
+  }
+ ],
+ "notes": [
+  "**The file is now read end to end**: 380 of 380 items, keys and options.",
+  "**One real wrong key in the tail**: Chilika presented as a saltwater lake. The category error (lagoon vs lake) is the same species as the Barnadi boundary in assam-history - the error sits in the geography detail, not the dates.",
+  "**Clean tail otherwise**: Alaknanda, Bhagirathi, Dhauliganga, Pindar, Saryu, Rapti, Sharda, Baghmati, Kamla, Falgu, Punpun, Kiul, Mayurakshi, Ajay, Barakar, Subarnarekha, Brahmani, Baitarani, Tel, Indravati, Wainganga, Manjra, Purna, Ghataprabha, Malaprabha, Bhavani, Amaravati, Hemavati, Kabini, Pennar, Vaigai, Palar, Sindh, Tons, Tapi, Mahi, Banas, Zanskar, Shyok, Nubra."
+ ]
+}

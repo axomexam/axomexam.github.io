@@ -1,0 +1,95 @@
+{
+ "batch": 773,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/synonyms/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a list of 438 items, each with q.en/as, four options and explanation.en/as",
+ "mode": "438 synonym items, every headword matched against its four options. SIX WRONG KEYS OF ONE SPECIES: a distractor that is itself a correct synonym of the headword. Q0 abandon offered 'give up' as a distractor beside the key 'forsake', and Wiktionary defines forsake as 'To abandon, to give up'; Q2 abrupt offered 'steep' while Wiktionary gives abrupt the sense 'Extremely steep or craggy'; Q66 create offered 'build' and build is 'To form something by combining materials'; Q87 descend offered 'fall', which means 'To be moved downwards'; Q192 harmony offered 'peace' and Q301 peace offered 'harmony', and the definitions cross-reference each other. All six distractors were replaced with words that carry a different sense. Q45 also repeated Q44 in the reverse direction (careful -> cautious, then cautious -> careful), so it was given a new headword (abate -> lessen).",
+ "summary": {
+  "scanned": 438,
+  "wrong_key": 6,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 7,
+  "factual_wrong": 6,
+  "structural_fixes": 1,
+  "total_corrections": 7,
+  "explanation_rewrites": 41,
+  "already_correct": 431,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "438/438 matched against the options; 47 reciprocal pairs inventoried (A -> B and B -> A), of which the one adjacent pair (Q44/Q45) was replaced",
+  "gate": "keys PASS; 91 items still fail the explanation gate (stub text), carried to the next pass on this file",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 438 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A110 B110 C109 D109, run 6",
+   "after": "A109 B111 C109 D109, run 6 (no rotation needed)"
+  },
+  "removal": "438->438",
+  "parity": "option text carries the same words in both languages",
+  "verified_rows": 438,
+  "verified_quotes": 7,
+  "deep_check": "quotes taken from Wiktionary for the six swapped words",
+  "explanation_words": "41 rebuilt at 35 to 45 English words; 397 stubs remain"
+ },
+ "defects": [
+  {
+   "q": 0,
+   "type": "wrong_key",
+   "was": "abandon: options give up / persevere / retain / forsake, key forsake",
+   "now": "pursue / persevere / retain / forsake",
+   "why": "'give up' is a synonym of abandon - Wiktionary on forsake: 'To abandon, to give up, to leave (permanently), to renounce'"
+  },
+  {
+   "q": 2,
+   "type": "wrong_key",
+   "was": "abrupt: gradual / steep / polite / sudden",
+   "now": "gradual / smooth / polite / sudden",
+   "why": "abrupt also means steep - Wiktionary: 'Extremely steep or craggy as if broken up; precipitous'"
+  },
+  {
+   "q": 66,
+   "type": "wrong_key",
+   "was": "create: break / build / produce / damage",
+   "now": "break / imitate / produce / damage",
+   "why": "build is 'To form something by combining materials', which is what create means"
+  },
+  {
+   "q": 87,
+   "type": "wrong_key",
+   "was": "descend: fall / ascend / go down / rise",
+   "now": "climb / ascend / go down / rise",
+   "why": "fall is 'To be moved downwards', the same sense as descend"
+  },
+  {
+   "q": 192,
+   "type": "wrong_key",
+   "was": "harmony: peace / accord / discord / conflict",
+   "now": "noise / accord / discord / conflict",
+   "why": "peace is defined as 'A state of tranquility, quiet, and harmony', so it answered the item too"
+  },
+  {
+   "q": 301,
+   "type": "wrong_key",
+   "was": "peace: calm / conflict / harmony / discord",
+   "now": "calm / conflict / silence / discord",
+   "why": "the mirror of Q192 - harmony is part of the definition of peace"
+  },
+  {
+   "q": 45,
+   "type": "duplicate_fact",
+   "was": "cautious -> careful, immediately after Q44 careful -> cautious",
+   "now": "abate -> lessen",
+   "why": "two consecutive items testing one word-pair"
+  }
+ ],
+ "notes": [
+  "**Six wrong keys of one species**: a distractor that is itself a correct synonym. The student who knows the harder word is punished for it, and the wrong option is not detectable by the bank's own gates - only by reading each option's sense.",
+  "**Q192 and Q301 were the same defect twice, mirrored**, which also proves the file was assembled word-pair by word-pair without checking the reverse.",
+  "**47 reciprocal pairs inventoried**: A -> B and B -> A both appear (careful/cautious, hide/conceal, rare/scarce, victory/triumph, freedom/liberty, weak/feeble and so on). Only the adjacent pair Q44/Q45 was replaced; the rest are recorded for a later duplicate-fact pass.",
+  "**Explanation backlog stated plainly**: 397 of 438 items still say only that the key is a synonym, which fails `exp_length.py` (35 words in both languages). That is the next pass on this file, not a claim of completion."
+ ]
+}

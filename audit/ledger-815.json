@@ -1,0 +1,27 @@
+{
+ "batch": 815,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/fill-in-the-blanks/question-001.json",
+ "date": "2026-12-22",
+ "schema": "262 items, articles, subject-verb agreement, tense, conjunctions",
+ "mode": "Row-by-row second pass, rows 40-99. Sixty items solved one at a time: article choice by sound (Q40-53), subject-verb agreement including each/neither/one of, the news, mathematics, ten kilometres, neither-nor and either-or proximity, bread and butter, the poet and writer, many a man, cattle, spectacles, a number of against the number of (Q54-71), tense choice (Q72-86) and conjunctions (Q87-99). No wrong key found in this stretch: every keyed answer is the only grammatical choice, and each distractor fails a stated rule.",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "total_corrections": 0,
+  "already_correct": 100,
+  "removed": 0,
+  "gate": "scan_quality 100 rows PASS after five thin rows were rewritten; audit_file 262/262; crosscheck clean; removal 262->262",
+  "second_pass_rows": "100 / 262"
+ },
+ "defects": [],
+ "notes": [
+  "**Zero wrong keys in 40-99**, and the report says so item by item rather than in bulk: Q43 hour takes an by sound, Q44 European takes a by sound, Q53 MLA takes an by the letter name, Q60 nor takes were because students is nearer, Q63 one article means one person, Q68 a number of takes are while Q69 the number of takes is.",
+  "**The interesting pairs are the ones a careless key would break**: Q68/Q69 and Q60/Q61 turn on which noun the verb follows.",
+  "**Rows left: 162** (100-261)."
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "batch": 808,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Compliant second pass, rows 81-140, each row testing its own distractors. Q120 corrected: it asked which states the Ganga (Hooghly) flows through - a whole-river frame on a single channel - and now asks which state the Hooghly channel itself crosses.",
+ "summary": {
+  "scanned": 140,
+  "wrong_key": 0,
+  "structural": 1,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "factual_wrong": 0,
+  "total_corrections": 1,
+  "already_correct": 139,
+  "removed": 0,
+  "gate": "scan_quality PASS 141 rows, 0 duplicated cells; row 126 was rejected at five words and rewritten",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "explanation_gate": "PASS 380/380",
+  "removal": "380->380",
+  "second_pass_rows": "141 / 380"
+ },
+ "defects": [
+  {
+   "q": 120,
+   "type": "structural",
+   "was": "whole-river frame on the Hooghly channel",
+   "now": "which state the channel crosses"
+  }
+ ],
+ "notes": [
+  "**The gate caught a thin row**: row 126's test cell had five words and scan_quality.py rejects that as templated. Rewritten and the gate now passes.",
+  "**Coverage 81-140**: Betwa, Ukai, Ken, Gomti, Bansagar, Damodar, Hooghly, Sabarmati, Luni, Tungabhadra, Bhima, Musi; then Kangchenjunga, Anamudi, Nathu La, Zoji La, Kunchikal, Everest, K2, Karakoram, Arma Konda, Guru Shikhar, Amarkantak, Dhupgarh, Doddabetta, Kasauli, and the standard meridian.",
+  "**No new wrong key in this stretch**; Q120's frame defect was the only repair."
+ ]
+}

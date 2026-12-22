@@ -1,0 +1,36 @@
+{
+ "batch": 797,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Duplicate replacement, part 2. Twelve more reverse-duplicate items rebuilt as dam and tributary facts: Chambal on the Yamuna, Son on the Ganga, Dhuandhar on the Narmada, Sardar Sarovar, Hirakud, Bhakra (Sutlej), Tehri (Bhagirathi), Nagarjuna Sagar and Almatti (Krishna), Mettur (Kaveri), Ukai (Tapti), Rihand.",
+ "summary": {
+  "scanned": 45,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 12,
+  "over_claim": 0,
+  "defects_total": 12,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 12,
+  "explanation_rewrites": 12,
+  "already_correct": 33,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "twelve dam/tributary facts checked: Bhakra on the Sutlej, Tehri on the Bhagirathi, Hirakud on the Mahanadi, Nagarjuna Sagar and Almatti on the Krishna, Mettur on the Kaveri, Ukai on the Tapti",
+  "gate": "crosscheck A1 unchanged",
+  "crosscheck": "A1 C0 E0 F0 G0",
+  "duplicate_pairs_remaining": 37
+ },
+ "corrections": [
+  "Q5 Chambal/Yamuna, Q8 Son/Ganga, Q44 Dhuandhar, Q49 Sardar Sarovar, Q53 Hirakud, Q60 Bhakra, Q64 Tehri, Q68 Nagarjuna Sagar, Q71 Almatti, Q78 Mettur, Q82 Ukai, Q90 Rihand - twelve duplicate halves replaced"
+ ],
+ "notes": [
+  "**Duplicate pairs remaining: 37** (from 56, twenty-two replaced).",
+  "**Explanation gate**: the auto-built explanations name the river but are thin; this file's explanation pass is still owed.",
+  "**Nothing removed** (R54): every duplicate half became a different question about the same subject area."
+ ]
+}

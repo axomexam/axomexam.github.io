@@ -7,26 +7,26 @@
     },
     "options": [
       {
-        "en": "480 rupees",
-        "as": "480 টকা"
+        "en": "720 rupees",
+        "as": "720 টকা"
       },
       {
         "en": "600 rupees",
         "as": "600 টকা"
       },
       {
-        "en": "720 rupees",
-        "as": "720 টকা"
+        "en": "480 rupees",
+        "as": "480 টকা"
       },
       {
         "en": "800 rupees",
         "as": "800 টকা"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Total parts = 2 + 3 = 5. One part = 1200 / 5 = 240. Larger share = 3 × 240 = 720 rupees.",
-      "as": "মুঠ অংশ = 2 + 3 = 5। এটা অংশ = 1200 / 5 = 240। ডাঙৰ অংশ = 3 × 240 = 720 টকা।"
+      "en": "The ratio 2 : 3 makes 2 + 3 = 5 equal parts of the whole. One part is 1200/5 = 240 rupees, so the larger share is 3 x 240 = 720 rupees, while 480 is the smaller share. So the answer is 720 rupees.",
+      "as": "2 : 3 অনুপাতে সমগ্ৰ 2 + 3 = 5 সমান ভাগ হয়। এভাগ = 1200/5 = 240 টকা, গতিকে ডাঙৰ অংশ 3 x 240 = 720 টকা, আৰু 480 টকা সৰু অংশ। গতিকে উত্তৰটো 720 টকা।"
     }
   },
   {
@@ -37,12 +37,12 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
-      },
-      {
         "en": "25",
         "as": "25"
+      },
+      {
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "144",
@@ -53,10 +53,10 @@
         "as": "13"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Mean proportional = square root of (9 × 16) = square root of 144 = 12.",
-      "as": "মধ্যম সমানুপাত = √(9 × 16) = √144 = 12।"
+      "en": "The mean proportional b between a and c satisfies a : b = b : c, so b squared = 9 x 16 = 144. Taking the square root gives 12, while 25 is only the sum of 9 and 16. So the answer is 12.",
+      "as": "a আৰু c ৰ মাজৰ সমানুপাতিক b ৰ বাবে a : b = b : c, গতিকে b ৰ বৰ্গ = 9 x 16 = 144। বৰ্গমূল ল’লে 12 পোৱা যায়, 25 মাত্ৰ 9 আৰু 16 ৰ যোগফল। গতিকে উত্তৰটো 12।"
     }
   },
   {
@@ -67,26 +67,26 @@
     },
     "options": [
       {
-        "en": "8 : 15",
-        "as": "8 : 15"
+        "en": "6 : 15",
+        "as": "6 : 15"
       },
       {
         "en": "2 : 5",
         "as": "2 : 5"
       },
       {
-        "en": "6 : 15",
-        "as": "6 : 15"
+        "en": "8 : 15",
+        "as": "8 : 15"
       },
       {
         "en": "8 : 12",
         "as": "8 : 12"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Compound ratio = (2 × 4) : (3 × 5) = 8 : 15.",
-      "as": "মিশ্ৰ অনুপাত = (2 × 4) : (3 × 5) = 8 : 15।"
+      "en": "A compound ratio multiplies the corresponding terms of the two ratios: first terms 2 x 4 = 8 and second terms 3 x 5 = 15. So the compound ratio is 8 : 15. So the answer is 8 : 15.",
+      "as": "যৌগিক অনুপাতত দুয়ো অনুপাতৰ সম-অৱস্থানৰ পদবোৰ পূৰণ কৰা হয়: প্ৰথম পদ 2 x 4 = 8 আৰু দ্বিতীয় পদ 3 x 5 = 15। গতিকে যৌগিক অনুপাত 8 : 15। গতিকে উত্তৰটো 8 : 15।"
     }
   },
   {
@@ -101,22 +101,22 @@
         "as": "6 : 8"
       },
       {
-        "en": "9 : 16",
-        "as": "9 : 16"
+        "en": "3 : 8",
+        "as": "3 : 8"
       },
       {
         "en": "16 : 9",
         "as": "16 : 9"
       },
       {
-        "en": "3 : 8",
-        "as": "3 : 8"
+        "en": "9 : 16",
+        "as": "9 : 16"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Duplicate ratio of a : b is a squared : b squared = 3 squared : 4 squared = 9 : 16.",
-      "as": "a : b ৰ বৰ্গ অনুপাত = a² : b² = 3² : 4² = 9 : 16।"
+      "en": "The duplicate ratio squares each term of the ratio: 3 squared = 9 and 4 squared = 16, so it is 9 : 16. Note that 6 : 8 is the same ratio as 3 : 4 and not a duplicate. So the answer is 9 : 16.",
+      "as": "দ্বিগুণ অনুপাতত অনুপাতৰ প্ৰতিটো পদৰ বৰ্গ লোৱা হয়: 3 ৰ বৰ্গ 9 আৰু 4 ৰ বৰ্গ 16, গতিকে 9 : 16। মন কৰা, 6 : 8 মানে 3 : 4 ৰে একেই অনুপাত, দ্বিগুণ নহয়। গতিকে উত্তৰটো 9 : 16।"
     }
   },
   {
@@ -127,26 +127,26 @@
     },
     "options": [
       {
-        "en": "24 years",
-        "as": "24 বছৰ"
+        "en": "20 years",
+        "as": "20 বছৰ"
       },
       {
         "en": "28 years",
         "as": "28 বছৰ"
       },
       {
-        "en": "20 years",
-        "as": "20 বছৰ"
+        "en": "24 years",
+        "as": "24 বছৰ"
       },
       {
         "en": "18 years",
         "as": "18 বছৰ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Total parts = 5 + 7 = 12. One part = 48 / 12 = 4. Younger age = 5 × 4 = 20 years.",
-      "as": "মুঠ অংশ = 5 + 7 = 12। এটা অংশ = 48 / 12 = 4। সৰু ব্যক্তিৰ বয়স = 5 × 4 = 20 বছৰ।"
+      "en": "The ratio 5 : 7 gives 5 + 7 = 12 equal parts for a total of 48 years. One part is 48/12 = 4 years, so the younger age is 5 x 4 = 20 years and the elder is 28 years. So the answer is 20 years.",
+      "as": "5 : 7 অনুপাতে মুঠ 48 বছৰৰ বাবে 5 + 7 = 12 সমান ভাগ হয়। এভাগ = 48/12 = 4 বছৰ, গতিকে সৰু জনৰ বয়স 5 x 4 = 20 বছৰ আৰু ডাঙৰ জনৰ 28 বছৰ। গতিকে উত্তৰটো 20 বছৰ।"
     }
   },
   {
@@ -175,15 +175,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total parts = 3 + 4 = 7. One part = 63 / 7 = 9. Larger number = 4 × 9 = 36.",
-      "as": "মুঠ অংশ = 3 + 4 = 7। এটা অংশ = 63 / 7 = 9। ডাঙৰ সংখ্যা = 4 × 9 = 36।"
+      "en": "The ratio 3 : 4 makes 3 + 4 = 7 equal parts of 63. One part is 63/7 = 9, so the larger number is 4 x 9 = 36 and the smaller is 3 x 9 = 27. So the answer is 36.",
+      "as": "3 : 4 অনুপাতে 63 ৰ 3 + 4 = 7 সমান ভাগ হয়। এভাগ = 63/7 = 9, গতিকে ডাঙৰ সংখ্যা 4 x 9 = 36 আৰু সৰু সংখ্যা 3 x 9 = 27। গতিকে উত্তৰটো 36।"
     }
   },
   {
     "id": "ratio-proportion-007",
     "q": {
-      "en": "Find × if × : 6 = 15 : 18.",
-      "as": "x : 6 = 15 : 18 হ'লে × নিৰ্ণয় কৰা।"
+      "en": "Find x if x : 6 = 15 : 18.",
+      "as": "x : 6 = 15 : 18 হ’লে x নিৰ্ণয় কৰা।"
     },
     "options": [
       {
@@ -205,8 +205,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "x : 6 = 15 : 18 gives 18x = 90, so × = 90 / 18 = 5.",
-      "as": "x : 6 = 15 : 18 ৰ পৰা 18x = 90, গতিকে × = 90 / 18 = 5।"
+      "en": "In a proportion the product of the extremes equals the product of the means, so x times 18 equals 6 times 15. That gives 18x = 90 and x = 90/18 = 5. So the answer is 5.",
+      "as": "সমানুপাতত প্ৰান্ত পদৰ পূৰণফল মধ্য পদৰ পূৰণফলৰ সমান, গতিকে x গুণ 18 = 6 গুণ 15। ইয়াৰ পৰা 18x = 90 আৰু x = 90/18 = 5৷ ইয়াত প্ৰান্ত পদ x আৰু 18, মধ্য পদ 6 আৰু 15, সেয়ে পূৰণফলৰ নিয়ম প্ৰয়োগ কৰা হয়। গতিকে উত্তৰটো 5।"
     }
   },
   {
@@ -217,8 +217,8 @@
     },
     "options": [
       {
-        "en": "5 : 4",
-        "as": "5 : 4"
+        "en": "1 : 4",
+        "as": "1 : 4"
       },
       {
         "en": "4 : 5",
@@ -229,14 +229,14 @@
         "as": "16 : 25"
       },
       {
-        "en": "1 : 4",
-        "as": "1 : 4"
+        "en": "5 : 4",
+        "as": "5 : 4"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Inverse ratio of 4 : 5 is obtained by interchanging the terms = 5 : 4.",
-      "as": "4 : 5 ৰ ব্যস্ত অনুপাত পদ দুটা পৰস্পৰ সলনি কৰি পোৱা যায় = 5 : 4।"
+      "en": "An inverse ratio is found by interchanging the two terms, so 4 : 5 becomes 5 : 4. Squaring the terms would give the duplicate ratio 16 : 25, which is a different thing. So the answer is 5 : 4.",
+      "as": "প্ৰতিক্ৰম অনুপাতত দুয়ো পদ সলনি কৰি লোৱা হয়, গতিকে 4 : 5 ৰ পৰা 5 : 4 হয়। পদৰ বৰ্গ ল’লে দ্বিগুণ অনুপাত 16 : 25 পোৱা যায়, যি বেলেগ কথা। গতিকে উত্তৰটো 5 : 4।"
     }
   },
   {
@@ -247,26 +247,26 @@
     },
     "options": [
       {
-        "en": "1000 rupees",
-        "as": "1000 টকা"
+        "en": "2500 rupees",
+        "as": "2500 টকা"
       },
       {
         "en": "1500 rupees",
         "as": "1500 টকা"
       },
       {
-        "en": "2500 rupees",
-        "as": "2500 টকা"
+        "en": "1000 rupees",
+        "as": "1000 টকা"
       },
       {
         "en": "2000 rupees",
         "as": "2000 টকা"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Total parts = 2 + 3 + 5 = 10. One part = 5000 / 10 = 500. C's share = 5 × 500 = 2500 rupees.",
-      "as": "মুঠ অংশ = 2 + 3 + 5 = 10। এটা অংশ = 5000 / 10 = 500। C ৰ অংশ = 5 × 500 = 2500 টকা।"
+      "en": "The ratio 2 : 3 : 5 makes 2 + 3 + 5 = 10 equal parts of 5000 rupees. One part is 5000/10 = 500, so C's five parts come to 5 x 500 = 2500 rupees. So the answer is 2500 rupees.",
+      "as": "2 : 3 : 5 অনুপাতে 5000 টকাৰ 2 + 3 + 5 = 10 সমান ভাগ হয়। এভাগ = 5000/10 = 500, গতিকে C ৰ পাঁচ ভাগ = 5 x 500 = 2500 টকা। গতিকে উত্তৰটো 2500 টকা।"
     }
   },
   {
@@ -277,12 +277,12 @@
     },
     "options": [
       {
-        "en": "45",
-        "as": "45"
-      },
-      {
         "en": "72",
         "as": "72"
+      },
+      {
+        "en": "45",
+        "as": "45"
       },
       {
         "en": "36",
@@ -293,10 +293,10 @@
         "as": "54"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Difference of parts = 8 - 5 = 3. One part = 27 / 3 = 9. Smaller number = 5 × 9 = 45.",
-      "as": "অংশৰ পাৰ্থক্য = 8 - 5 = 3। এটা অংশ = 27 / 3 = 9। সৰু সংখ্যা = 5 × 9 = 45।"
+      "en": "The ratio 5 : 8 has a difference of 8 - 5 = 3 parts, and those 3 parts equal 27. One part is 27/3 = 9, so the smaller number is 5 x 9 = 45 and the larger is 72. So the answer is 45.",
+      "as": "5 : 8 অনুপাতৰ পাৰ্থক্য 8 - 5 = 3 ভাগ, আৰু সেই 3 ভাগ = 27। এভাগ = 27/3 = 9, গতিকে সৰু সংখ্যা 5 x 9 = 45 আৰু ডাঙৰ 72। গতিকে উত্তৰটো 45।"
     }
   },
   {
@@ -315,48 +315,48 @@
         "as": "15"
       },
       {
-        "en": "18",
-        "as": "18"
-      },
-      {
         "en": "16",
         "as": "16"
+      },
+      {
+        "en": "18",
+        "as": "18"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Let the third proportional be x. Then 9 : 12 = 12 : x, so × = (12 × 12) / 9 = 16.",
-      "as": "তৃতীয় সমানুপাত × ধৰা হওক। তেন্তে 9 : 12 = 12 : x, গতিকে × = (12 × 12) / 9 = 16।"
+      "en": "The third proportional x makes 9 : 12 = 12 : x, so 9x = 144 and x = 144/9 = 16. The middle term 12 is used twice, which is the point of a third proportional. So the answer is 16.",
+      "as": "তৃতীয় সমানুপাতিক x ৰ বাবে 9 : 12 = 12 : x, গতিকে 9x = 144 আৰু x = 144/9 = 16। মধ্য পদ 12 দুবাৰ ব্যৱহাৰ হয়, তৃতীয় সমানুপাতিকৰ অৰ্থই সেয়া। গতিকে উত্তৰটো 16।"
     }
   },
   {
     "id": "ratio-proportion-012",
     "q": {
-      "en": "If A : B = 2 : 3 and B : C = 4 : 5, find A : C.",
-      "as": "যদি A : B = 2 : 3 আৰু B : C = 4 : 5, তেন্তে A : C নিৰ্ণয় কৰা।"
+      "en": "If A : B = 3 : 4 and B : C = 6 : 7, find A : C.",
+      "as": "যদি A : B = 3 : 4 আৰু B : C = 6 : 7, তেন্তে A : C নিৰ্ণয় কৰা।"
     },
     "options": [
       {
-        "en": "8 : 15",
-        "as": "8 : 15"
+        "en": "2 : 3",
+        "as": "2 : 3"
       },
       {
-        "en": "2 : 5",
-        "as": "2 : 5"
+        "en": "3 : 7",
+        "as": "3 : 7"
       },
       {
-        "en": "3 : 5",
-        "as": "3 : 5"
+        "en": "18 : 24",
+        "as": "18 : 24"
       },
       {
-        "en": "8 : 12",
-        "as": "8 : 12"
+        "en": "9 : 14",
+        "as": "9 : 14"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Make B common: A : B = 2 : 3 = 8 : 12 and B : C = 4 : 5 = 12 : 15. So A : C = 8 : 15.",
-      "as": "B ৰাশিক সমান কৰা: A : B = 2 : 3 = 8 : 12 আৰু B : C = 4 : 5 = 12 : 15। গতিকে A : C = 8 : 15।"
+      "en": "B is the common term, so make its value equal in both ratios. The LCM of 4 and 6 is 12, so A : B = 3 : 4 becomes 9 : 12 and B : C = 6 : 7 becomes 12 : 14. Reading off the ends gives 9 : 14. So the answer is 9 : 14.",
+      "as": "B হ’ল সাধাৰণ পদ, গতিকে দুয়ো অনুপাতত তাৰ মান সমান কৰা। 4 আৰু 6 ৰ ল.সা.গু. 12, গতিকে A : B = 3 : 4 হয় 9 : 12 আৰু B : C = 6 : 7 হয় 12 : 14। দুই মূৰ ল’লে 9 : 14। গতিকে উত্তৰটো 9 : 14।"
     }
   },
   {
@@ -367,12 +367,12 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "3",
@@ -383,10 +383,10 @@
         "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Let × be added: (3 + x) / (5 + x) = 5 / 7, so 21 + 7x = 25 + 5x, 2x = 4, × = 2.",
-      "as": "x যোগ কৰা হওক: (3 + x) / (5 + x) = 5 / 7, গতিকে 21 + 7x = 25 + 5x, 2x = 4, × = 2।"
+      "en": "Let x be added to both terms, so (3 + x)/(5 + x) = 5/7. Cross multiplying gives 21 + 7x = 25 + 5x, so 2x = 4 and x = 2. Checking, 5/7 is indeed 5 : 7. So the answer is 2.",
+      "as": "দুয়ো পদত x যোগ কৰা হওক, গতিকে (3 + x)/(5 + x) = 5/7। ক্ৰছ গুণ কৰিলে 21 + 7x = 25 + 5x, গতিকে 2x = 4 আৰু x = 2। পৰীক্ষা: 5/7 অৰ্থাৎ 5 : 7। গতিকে উত্তৰটো 2।"
     }
   },
   {
@@ -397,12 +397,12 @@
     },
     "options": [
       {
-        "en": "6 : 1",
-        "as": "6 : 1"
-      },
-      {
         "en": "1 : 6",
         "as": "1 : 6"
+      },
+      {
+        "en": "6 : 1",
+        "as": "6 : 1"
       },
       {
         "en": "12 : 5",
@@ -413,10 +413,10 @@
         "as": "7 : 2"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Take a = 7k and b = 5k. Then a + b = 12k and a - b = 2k, so the ratio = 12k : 2k = 6 : 1.",
-      "as": "a = 7k আৰু b = 5k ধৰা হওক। তেন্তে a + b = 12k আৰু a - b = 2k, গতিকে অনুপাত = 12k : 2k = 6 : 1।"
+      "en": "Write a = 7k and b = 5k for some k, so a + b = 12k and a - b = 2k. The ratio is 12k : 2k, and cancelling 2k gives 6 : 1. So the answer is 6 : 1.",
+      "as": "কিছু k ৰ বাবে a = 7k আৰু b = 5k লিখা, গতিকে a + b = 12k আৰু a - b = 2k। অনুপাত 12k : 2k, 2k কটাৰ পিছত 6 : 1। গতিকে উত্তৰটো 6 : 1।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Sub-duplicate ratio = square root of 81 : square root of 49 = 9 : 7.",
-      "as": "বৰ্গমূল অনুপাত = √81 : √49 = 9 : 7।"
+      "en": "The sub-duplicate ratio takes the square root of each term: root of 81 is 9 and root of 49 is 7, so the ratio is 9 : 7. Its duplicate, back the other way, would be 81 : 49 again. So the answer is 9 : 7.",
+      "as": "বৰ্গমূল অনুপাতত প্ৰতিটো পদৰ বৰ্গমূল লোৱা হয়: 81 ৰ মূল 9 আৰু 49 ৰ মূল 7, গতিকে অনুপাত 9 : 7। উলটি দ্বিগুণ কৰিলে পুনৰ 81 : 49 হয়৷ অৰ্থাৎ দ্বিগুণ কৰিলে পুনৰ মূল অনুপাত পোৱা যায়। গতিকে উত্তৰটো 9 : 7।"
     }
   }
 ]

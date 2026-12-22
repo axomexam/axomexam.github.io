@@ -1,15 +1,23 @@
-# Project memory — axomexam.github.io question-bank audit
+# Project memory — axomexam question bank audit
 
-- `AGENTS.md` section "Where the audit stands" is the live status table; every number there must come
-  from `python3 audit/progress.py` and `python3 audit/index_reports.py` (they must agree).
-- One file = one batch. Push only on the owner's word; threshold is 100 *wrong answers*, not
-  explanation work.
-- Trap that cost real work in batch 687: never apply Assamese option glosses by index after a
-  position rebalance — the option objects have moved. Apply glosses by matching the English option
-  text, and afterwards compare each keyed option with `git show HEAD:` to prove no key crossed.
-- `deep_check.py` only inspects rows whose `source` contains `wikipedia.org` and requires every
-  answer word (>3 chars, 5-char prefix match) to appear on the page. A synonym in the keyed option
-  ("Lengthiest" vs the page's "longest") shows up as a false ANSWER; record such rows as
-  "local reasoning or standard reference" with the URL and quote in `logic`.
-- `audit_file.py` tautology gate: fires only when `norm(answer)` is inside `norm(explanation)` AND
-  the explanation is under 100 chars. Lengthening past 100 clears it while still naming the answer.
+## The one rule that matters
+A wrong answer in a vocabulary item is almost always **a distractor that is itself correct**. Reading a file does not find it
+reliably; a lexicon does. `audit/vocab_check.py` (T1–T10) is the mandatory first step on every vocabulary file, and it exits
+non-zero when a hard test fires. Do not start a batch without running it.
+
+## Tools built here
+- `audit/vocab_check.py` — WordNet battery: distractor==key, one headword/two keys, reused option sets, distractor contains
+  headword, two options in one synset, lemma bridge (this is how `break` beside `demolish` was found), antonym keys without a
+  link, answer printed in stem, second antonym. Needs `nltk` + `wordnet` + `omw-1.4` (already installed in this sandbox).
+- `audit/wp.py` / `audit/verify_quotes.py` — quote verification; both accept `wiktionary.org` URLs as well as wikipedia
+  (`site` argument), which is required for word senses.
+- `audit/scan_quality.py` — deep-scan sheets must have **6 columns** and a per-item reasoning cell of ≥6 words, or it fails.
+
+## Facts that cost time to learn
+- WordNet has no synset link between headword and key for roughly **60 %** of adjective/derived-form items, so the corpus cannot
+  confirm those; the reading pass carries them and catches what the corpus cannot (`abrupt` → `steep`).
+- `TAUT_MAX = 100` in `audit_file.py`: naming the answer is only safe if the explanation is long enough to also say why.
+- A defect found in one file of a family (adre-grade-3 synonyms ↔ assam-police-combo synonyms-antonyms) is nearly always
+  present in the siblings — grep the word pair across `data/` immediately.
+- Several vocabulary files copy the English word into the Assamese field; `LANG.option_0_untranslated` catches it, duplicate-option
+  tests do not.

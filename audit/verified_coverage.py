@@ -27,7 +27,12 @@ def verified_path(path):
     # extra/dhs-dme-grade-4/general-english/question-001.json and
     # extra/dhs-dme-technical/general-english/question-001.json, so the
     # three-level name is tried first and older files keep their short name.
-    for cand in (f'audit/verified-{grandparent}-{parent}-{base}.json',
+    # The exam folder above the topic can also collide: assam-police-si and
+    # adre-grade-3 both hold elementary-mathematics/percentage/question-001.json,
+    # so the four-level name is tried before the three-level one.
+    exam = os.path.basename(os.path.dirname(os.path.dirname(os.path.dirname(path))))
+    for cand in (f'audit/verified-{exam}-{grandparent}-{parent}-{base}.json',
+                 f'audit/verified-{grandparent}-{parent}-{base}.json',
                  f'audit/verified-{parent}-{base}.json',
                  f'audit/verified-{base}.json'):
         if os.path.exists(cand):

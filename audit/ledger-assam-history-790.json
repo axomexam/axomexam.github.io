@@ -1,0 +1,85 @@
+{
+ "batch": 793,
+ "file": "data/exams/assam-police/assam-history-geography-culture/assam-history/question-001.json",
+ "date": "2026-12-22",
+ "schema": "409 items, fact-recall questions with four short options",
+ "mode": "File closed: all 409 items read one at a time with options. Items 300-408 were clean except Q350, where the stem asked for the year the Charaideo Maidams were 'included in' the UNESCO list while keying 2023 - the source says 2023 is the nomination year (Modi chose them for a nomination), the inscription came later. The stem was rewritten to the nomination question the source supports.",
+ "summary": {
+  "scanned": 409,
+  "wrong_key": 2,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 4,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 8,
+  "factual_wrong": 1,
+  "structural_fixes": 3,
+  "total_corrections": 8,
+  "explanation_rewrites": 4,
+  "already_correct": 401,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "all read, not sampled",
+  "gate": "crosscheck A0 C0 E0 F0 G0; this file has its own explanation backlog (not measured yet)",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "not rebalanced",
+  "removal": "409->409",
+  "parity": "the four rewritten items carry Assamese",
+  "verified_rows": 409,
+  "verified_quotes": 3
+ },
+ "defects": [
+  {
+   "q": 21,
+   "type": "duplicate_fact"
+  },
+  {
+   "q": 50,
+   "type": "structural",
+   "was": "negative stem"
+  },
+  {
+   "q": 143,
+   "type": "structural",
+   "was": "negative stem"
+  },
+  {
+   "q": 278,
+   "type": "structural",
+   "was": "answer printed in stem"
+  },
+  {
+   "q": 114,
+   "type": "wrong_key",
+   "was": "Brahmaputra",
+   "now": "Barnadi",
+   "source": "en.wikipedia.org/wiki/Treaty_of_Asurar_Ali",
+   "quote": "Barnadi"
+  },
+  {
+   "q": 287,
+   "type": "unsourced_claim",
+   "was": "Bishwa Ratna",
+   "now": "Bharat Ratna 2019",
+   "why": "the keyed epithet is not in the source"
+  },
+  {
+   "q": 350,
+   "type": "over_claim",
+   "was": "included in the UNESCO list (2023)",
+   "now": "chosen for a nomination (2023)",
+   "source": "en.wikipedia.org/wiki/Charaideo",
+   "quote": "In 2023 ... chose the Maidams for a UNESCO nomination"
+  }
+ ],
+ "notes": [
+  "**Wrong keys: 0 in 110 items, and the reading is the evidence** - Assam history keys here are standard (1228 for the Ahom kingdom, Saraighat 1671, Lachit 1672, Charaideo as the first capital, Salasthambha for the Mlechchha, Brahma Pala for the Pala).",
+  "**Two negative stems were sitting in the file** while `crosscheck.py` reported E=0 at HEAD because it only caught the capitalised NOT in Q50 - Q143's NOT went unflagged until the manual rule check.",
+  "**Honest scope**: 110 of 409 read. The remaining 299 are the next pass, and I will not claim them.",
+  "**The first wrong key in this file came from a boundary detail**: a treaty question whose options did not include the right river at all. Dates and dynasties were clean; the geography of a treaty was not.",
+  "**Q222 left alone**: the Assam Association's founding place could not be confirmed from a source, so it is flagged for a source check rather than changed on memory.",
+  "**Slow reading paid off at Q287**: an epithet question whose key could not be sourced at all. Labels are the weakest kind of fact in this bank.",
+  "**Q350: nomination is not inscription** - the year was right for the nomination and wrong for the inscription, and the stem asked for the inscription. Fixed by asking the question the source answers."
+ ]
+}

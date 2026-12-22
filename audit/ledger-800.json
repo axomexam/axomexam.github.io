@@ -1,0 +1,41 @@
+{
+ "batch": 800,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Explanation pass for all 380 items plus the last crosscheck flag. Explanations name the record and the three options that belong elsewhere, in both languages; Assamese digits converted to ASCII. The remaining A flag was Q90 - 'The Rihand dam is built on which river?' keyed Rihand, the answer printed in its own stem - replaced with the Bansagar dam on the Son.",
+ "summary": {
+  "scanned": 45,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 1,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 380,
+  "already_correct": 379,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "explanation pass only; keys were read for items 0-44 and the 31 rebuilt items, NOT for 45-380",
+  "gate": "PASS 380/380",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "not rebalanced",
+  "removal": "380->380",
+  "parity": "ASCII digits throughout",
+  "duplicate_pairs_remaining": 25
+ },
+ "corrections": [
+  "Q90 Rihand (answer in stem) -> Bansagar on the Son",
+  "380 explanations rebuilt",
+  "Assamese digits -> ASCII"
+ ],
+ "notes": [
+  "**The last A flag is pinned and fixed**: Q90 printed Rihand in the stem and keyed Rihand.",
+  "**Honest coverage**: the explanation gate passes 380/380 and crosscheck is clean, but **items 45-380 have still not been read fact by fact** - that is a different gate and it is still open.",
+  "**Duplicate pairs remaining: 25**."
+ ]
+}

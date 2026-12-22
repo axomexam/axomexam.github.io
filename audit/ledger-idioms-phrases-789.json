@@ -1,0 +1,46 @@
+{
+ "batch": 789,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/idioms-phrases/question-001.json",
+ "date": "2026-12-22",
+ "schema": "344 idiom items, q.en/as + four meaning options + explanation",
+ "mode": "All 344 read. Keys were clean on crosscheck; the explanation gate failed on 328 items (tautology in both languages), so all 344 explanations were rebuilt from the item. T12 then caught one item with two correct answers (Q177 'pull one's socks up': the key 'to make a determined effort' sat beside 'to make the utmost effort'), the same species as Q249 in the police idioms file.",
+ "summary": {
+  "scanned": 344,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 1,
+  "factual_wrong": 1,
+  "structural_fixes": 0,
+  "total_corrections": 1,
+  "explanation_rewrites": 344,
+  "already_correct": 343,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "all 344 read; the file's meanings pool differs from the police file, so the 196-phrase gloss pool did not apply and was not needed (options already carried Assamese)",
+  "gate": "PASS 344/344",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "vocab_check": "0 hard flags after the Q177 fix",
+  "positions": "A86 B86 C86 D86",
+  "removal": "344->344",
+  "parity": "clean; the replacement option carries its Assamese gloss",
+  "verified_rows": 344,
+  "verified_quotes": 1
+ },
+ "defects": [
+  {
+   "q": 177,
+   "type": "wrong_key",
+   "was": "to make the utmost effort (also correct)",
+   "now": "to avoid taking sides",
+   "why": "same species as Q249 in the police idioms file - 'utmost effort' and 'determined effort' are indistinguishable"
+  }
+ ],
+ "notes": [
+  "**The repeated species across files**: 'utmost effort' beside 'determined effort' appears in both idioms banks (249 and 177). Fixing one did not fix the other - a defect that sits in a template sits in every file that template made.",
+  "**T12 is what caught both**: options that say the same thing are invisible to a reader holding the key."
+ ]
+}

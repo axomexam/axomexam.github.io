@@ -1,0 +1,45 @@
+{
+ "batch": 774,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/synonyms/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a list of 438 items with four options and explanation.en/as",
+ "mode": "Second pass on the synonyms file after batch 773 fixed six wrong keys: replace every remaining one-line stub explanation. 102 explanations were rewritten with the word's own sense and the reason each distractor fails; the keys were not touched and were re-verified as unchanged.",
+ "summary": {
+  "scanned": 438,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 102,
+  "already_correct": 438,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "not re-run: no key changed in this pass, and all 438 keys were verified identical to batch 773",
+  "gate": "PASS 438/438",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS (the 438-row scan written in batch 773 covers the same items)",
+  "positions": {
+   "before": "A109 B111 C109 D109",
+   "after": "A109 B111 C109 D109 (unchanged)"
+  },
+  "removal": "438->438",
+  "parity": "unchanged",
+  "verified_rows": 438,
+  "verified_quotes": 0,
+  "deep_check": "no external claim added: the senses were already quoted and verified in batch 773",
+  "explanation_words": "every item now meets MIN_EXP_EN 90 chars and MIN_EXP_AS 70 chars with the answer named; 408 items are still between 25 and 35 Assamese words, which the documented thresholds allow"
+ },
+ "defects": [],
+ "notes": [
+  "**Gate is clean**: `audit_file.py --check` reports 438/438, with no tautology, no stub and no short explanation in either language.",
+  "**The stub was the same sentence in 95 items**: 'X is a synonym of KEY; both words have nearly the same meaning' - it names the answer twice and teaches nothing, which is exactly what the tautology rule exists to catch.",
+  "**Seven Assamese explanations were under 100 characters** and so still counted as tautologies (the rule fires when the answer text appears in an explanation shorter than TAUT_MAX); they were lengthened, not shortened.",
+  "**Keys untouched**: all 438 correct indices and keyed texts are byte-identical to the batch that fixed them."
+ ]
+}

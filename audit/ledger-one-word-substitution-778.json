@@ -1,0 +1,70 @@
+{
+ "batch": 778,
+ "file": "data/exams/assam-police-combo/general-english/vocabulary/one-word-substitution/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a list of 401 items with q.en/as, four options and explanation.en/as",
+ "mode": "First batch run through audit/vocab_check.py, the new one-command battery (T1 distractor equals key, T2 one headword two keys, T3 option set reused, T5 distractor contains headword, T6 two options share a synset, T7 lemma bridge, T8 antonym key without a link, T9 answer printed in stem, T10 second antonym). The tool found four defects in the first minute: Q201 and Q230 where two options each answered the stem, and Q218/Q251 where the answer was printed inside the stem.",
+ "summary": {
+  "scanned": 401,
+  "wrong_key": 2,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 4,
+  "factual_wrong": 2,
+  "structural_fixes": 2,
+  "total_corrections": 4,
+  "explanation_rewrites": 0,
+  "already_correct": 399,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "tool battery over 401 items plus reading of every flag",
+  "gate": "keys PASS; 365 Assamese explanations still stubbed (next pass)",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A101 B100 C100 D100, run 7",
+   "after": "A101 B100 C100 D100, run 7 (option text only)"
+  },
+  "removal": "401->401",
+  "parity": "new options carry Assamese (যাযাবৰ, কৃপণ, চৰাইঘৰ)",
+  "verified_rows": 401,
+  "verified_quotes": 4
+ },
+ "defects": [
+  {
+   "q": 201,
+   "type": "wrong_key",
+   "was": "recluse / hermit / loner / ascetic (key recluse)",
+   "now": "recluse / nomad / miser / ascetic",
+   "why": "one who lives alone away from people describes recluse, hermit and loner alike; WordNet recluse.n.01 holds recluse and hermit"
+  },
+  {
+   "q": 230,
+   "type": "wrong_key",
+   "was": "gallery / granary / nursery / greenhouse (key nursery)",
+   "now": "gallery / granary / nursery / aviary",
+   "why": "a greenhouse is also a place where young plants are grown"
+  },
+  {
+   "q": 218,
+   "type": "answer_in_stem",
+   "was": "One who rules a kingdom is called —",
+   "now": "One who rules a country as its monarch is called —",
+   "why": "'king' printed inside 'kingdom'"
+  },
+  {
+   "q": 251,
+   "type": "answer_in_stem",
+   "was": "A place where prisoners are kept is called —",
+   "now": "A place where convicts are kept is called —",
+   "why": "'prison' printed inside 'prisoners'"
+  }
+ ],
+ "notes": [
+  "**The owner asked why the deep check kept getting skipped.** The answer was structural: the tests lived in my notes, not in a program. `audit/vocab_check.py` now runs all ten in one command and exits non-zero when a hard test fires, so a batch cannot pass without them.",
+  "**Two of the four defects are the same species as before** - an option that also answers the stem. In one-word substitution the ambiguity comes from near-synonym pairs (recluse/hermit, nursery/greenhouse), which is exactly what T1 detects.",
+  "**Two rule-A violations were found by the tool, not by reading**: 'king' inside 'kingdom' and 'prison' inside 'prisoners'."
+ ]
+}

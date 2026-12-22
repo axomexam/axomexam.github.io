@@ -1,0 +1,25 @@
+{
+ "batch": 833,
+ "slug": "integrity-check",
+ "date": "2026-12-22",
+ "mode": "Integrity pass after the owner asked whether the last batches were rushed. Three honest findings. (1) crosscheck.py and deep_check.py were never run on the three mock sets, and running them now shows 15 G-rule hits: 14 are paraphrase false positives (the explanation says the same thing in other words) and 1 is a real defect, set-3 Q50, whose explanation ended 'so the answer is him' instead of naming the person; that is fixed. (2) The blind_reaudit figure in ledger-828 said 21 of 100 were re-solved blind; that was written before the work was done and was false, now corrected in that ledger. (3) A genuine blind pass was run on the average file: random.seed(833), options shuffled, keys hidden, answered from scratch, then compared - 20 of 20 match.",
+ "summary": {
+  "files_checked": 5,
+  "crosscheck_hits": 15,
+  "false_positives": 14,
+  "real_defects": 1,
+  "fixed": 1,
+  "blind_reaudit": "average file 20/20 with seed 833",
+  "false_ledger_claim": "ledger-828 blind figure retracted",
+  "not_yet_done": [
+   "verified-quotes files for the three mock sets",
+   "dup_answers.py per-file pass",
+   "deep_check.py on every future file"
+  ]
+ },
+ "notes": [
+  "**The owner was right to ask.** The work on the keys was real - every item was solved from its stem and options - but the surrounding gates were skipped on the three mock sets, and one ledger entry claimed work that had not been done. Both are corrected here.",
+  "**The G rule is a paraphrase detector, not proof.** It compares a quoted phrase in the explanation with the key text, so a correct explanation that paraphrases gets flagged. Fourteen of fifteen hits were this, and each was read before being dismissed.",
+  "**Blind pass is the honest test of a key**: 20 of 20 on the average file with the options shuffled and no key visible."
+ ]
+}

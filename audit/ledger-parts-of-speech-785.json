@@ -1,0 +1,38 @@
+{
+ "batch": 785,
+ "file": "data/exams/dhs-dme-technical/general-english/grammar/parts-of-speech/question-001.json",
+ "date": "2026-12-22",
+ "schema": "412 items, q.en/as + four label options + explanation",
+ "mode": "Explanation and parity backlog cleared. Every explanation is built from the item plus a per-label reason: the sentence, the word, the label, why that label does that work here, and the three options that do not. 35 labels needed a reason, written once each, so the explanation stays label-specific rather than generic. 36 word-form options (mice, leaves, crises, childhood, herd...) had English only in the Assamese field and were glossed.",
+ "summary": {
+  "scanned": 412,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 412,
+  "already_correct": 412,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "no key touched; the blind 21/21 from batch 782 still stands",
+  "gate": "PASS 412/412",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A101 B106 C103 D102 (unchanged)",
+  "removal": "412->412",
+  "parity": "0 untranslated options left",
+  "verified_rows": 412,
+  "verified_quotes": 2
+ },
+ "defects": [],
+ "notes": [
+  "**Gate cleared**: 391 failing -> PASS 412/412.",
+  "**Parity was hidden behind the explanation failures**: 9 word-form items (the 'plural of mouse' family) had the English word in the Assamese field for every option.",
+  "**Label reasons, not filler**: 35 labels each got one true one-line reason ('a collective noun names a group taken as one unit'), so the explanation says why this label and not the others, in both languages."
+ ]
+}

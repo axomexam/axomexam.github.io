@@ -1,0 +1,35 @@
+{
+ "batch": 821,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/idioms-phrases/question-001.json",
+ "date": "2026-12-22",
+ "schema": "344 items, idiom glosses",
+ "mode": "Row-by-row second pass, rows 130-209. One duplicate found: Q199 asked 'storm in a tea cup', the same idiom as Q19 'storm in a teacup', so it now asks 'to be in two minds' with a fresh option set. The other 79 rows check out against their own images.",
+ "summary": {
+  "scanned": 210,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 1,
+  "defects_total": 1,
+  "factual_wrong": 0,
+  "total_corrections": 1,
+  "already_correct": 209,
+  "removed": 0,
+  "gate": "scan_quality PASS 210 rows, 0 duplicated cells (one reused image cell on nutshell was rewritten)",
+  "crosscheck": "clean",
+  "second_pass_rows": "210 / 344"
+ },
+ "defects": [
+  {
+   "q": 199,
+   "type": "duplicate_fact",
+   "was": "same idiom as Q19, storm in a tea cup",
+   "now": "to be in two minds -> unable to decide"
+  }
+ ],
+ "notes": [
+  "**The duplicate was the second spelling variant of one idiom**, which is how duplicates hide in this bank: tea cup against teacup.",
+  "**A partial append was caught and re-done**: the first write crashed halfway, rows 130-209 were removed and re-appended from a keyed map so no half-batch could sit in the file.",
+  "**Rows left: 134** (210-343)."
+ ]
+}

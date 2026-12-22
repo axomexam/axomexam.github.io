@@ -1,0 +1,38 @@
+{
+ "batch": 801,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Last 25 reverse-duplicate pairs replaced with distinct geography facts: Wular, Sambhar and Chilika lakes, Loktak in Manipur, Rohtang and Bomdi La passes, Guru Shikhar in Rajasthan, the Aravalli as the oldest fold range, Gujarat coastline, the 2011 census, Arunachal Pradesh by area, Ladakh as the largest Union Territory, Tamil Nadu as the southernmost state, the Bangladesh and China border answers, the Tropic of Cancer count, the Radcliffe Line, the Arabian Sea and the Bay of Bengal, the Palk Strait, the seven states bordering Assam, Meghalaya between Assam and Bangladesh, and the Tehri and Hirakud dams.",
+ "summary": {
+  "scanned": 45,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 25,
+  "over_claim": 0,
+  "defects_total": 25,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 26,
+  "explanation_rewrites": 25,
+  "already_correct": 355,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "twenty-five facts checked: Wular freshwater, Sambhar inland salt, Chilika brackish lagoon, Loktak in Manipur, Rohtang Manali-Leh, Bomdi La to Tibet, Guru Shikhar in Rajasthan, Aravalli oldest, Gujarat longest coastline, UP 2011, Arunachal largest in the north-east, Ladakh largest UT, Tamil Nadu southernmost state, West Bengal longest Bangladesh border, Bangladesh longest border, Arunachal longest China border, eight states on the Tropic of Cancer, Radcliffe Line, Arabian Sea west, Bay of Bengal east, Palk Strait, seven states around Assam, Meghalaya, Tehri highest dam, Hirakud longest dam",
+  "gate": "PASS 380/380 after converting the Assamese digits the new items introduced",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "removal": "380->380",
+  "duplicate_pairs_remaining": 2
+ },
+ "corrections": [
+  "25 duplicate halves replaced at the indices printed by the sweep",
+  "Assamese digits -> ASCII again (the new Assamese year/percent text introduced them, and the gate caught it)"
+ ],
+ "notes": [
+  "**Duplicate pairs: 56 -> 2** after four batches (796, 797, 798, 801).",
+  "**The gate caught my own Assamese digits twice in this session** - the digit rule has to be applied to every new Assamese string, not remembered.",
+  "**Still open**: items 45-380 have not been read fact by fact, so no wrong-key claim is made for that stretch beyond the 56 rebuilt items."
+ ]
+}

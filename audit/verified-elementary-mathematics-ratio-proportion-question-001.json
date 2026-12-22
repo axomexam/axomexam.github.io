@@ -1,392 +1,96 @@
 {
- "file": "data/exams/adre-grade-3/elementary-mathematics/ratio-proportion/question-001.json",
- "method": "67-item ratio and proportion drill: simplest form, combining two ratios, cross multiplication, parts division, fourth, third and mean proportionals, compound, duplicate and sub-duplicate ratios, direct and inverse proportion, work and speed, and the angle ratios of a triangle and a quadrilateral. Every key recomputed as a proportion or a parts division and substituted back. One key was wrong (Q36: the incomes-and-expenditures item keys 2,500, not 5,000, which would need a saving of 2,000). Six questions offered an option with exactly the same value as the keyed ratio and were given a different value. All 67 explanations rebuilt to the 35-word standard in both languages.",
+ "file": "data/exams/assam-police-si/elementary-mathematics/ratio-proportion/question-001.json",
+ "method": "15 ratio items recomputed from the definitions: 1200 in 2:3 gives 240 per part and 720 for the larger share; mean proportional b^2 = 9x16 = 144 so 12; compound ratio (2x4):(3x5) = 8:15; duplicate ratio 3^2:4^2 = 9:16; 5:7 of 48 gives 4 per part and 20 years; 3:4 of 63 gives 9 per part and 36; 18x = 90 so x = 5; inverse of 4:5 is 5:4; 2:3:5 of 5000 gives 500 per part and 2500 for C; 8-5 = 3 parts = 27 so 45; third proportional 144/9 = 16; A:C from 3:4 and 6:7 with B = 12 gives 9:14; (3+x)/(5+x) = 5/7 gives x = 2; 7k and 5k give 12:2 = 6:1; sub-duplicate of 81:49 is 9:7. ZERO wrong keys.",
  "confirmed": [
   {
    "q": 0,
-   "answer": "2 : 3",
-   "logic": "Divide both terms by the largest number that divides them both, which is 12: 24/12 = 2 and 36/12 = 3. The option 3 : 2 turns the pair round, and no further common factor is left, so 2 : 3 is the simplest form recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "720 rupees",
+   "logic": "2+3=5 parts; 1200/5=240; larger 3x240 = 720 rupees"
   },
   {
    "q": 1,
-   "answer": "9 : 14",
-   "logic": "The middle term b must match in both ratios. Multiply the first by 6 and the second by 4 so b becomes 24: a : b = 18 : 24 and b : c = 24 : 28. Then a : c is 18 : 28, which is 9 : 14 in lowest terms recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "12",
+   "logic": "b^2 = 9x16 = 144; b = 12 (25 is only the sum)"
   },
   {
    "q": 2,
-   "answer": "15",
-   "logic": "In a proportion the cross products are equal, so 4x = 5 x 12 = 60 and x = 15. Checking, 4 : 5 and 12 : 15 both multiply to 60 across, so the two ratios are the same recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "8 : 15",
+   "logic": "(2x4):(3x5) = 8 : 15"
   },
   {
    "q": 3,
-   "answer": "9",
-   "logic": "Cross multiply: 7 x 27 = 21x, so 189 = 21x and x = 9. Checking the simplified form, 21 : 27 divides by 3 to 7 : 9, which matches 7 : x exactly recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "9 : 16",
+   "logic": "3^2 : 4^2 = 9 : 16 (6:8 is the same ratio, not its duplicate)"
   },
   {
    "q": 4,
-   "answer": "480",
-   "logic": "The ratio 2 : 3 makes five equal parts, and 1,200/5 = 240 in one part, so A's two parts are 2 x 240 = 480. B's three parts come to 720, and 480 + 720 = 1,200 checks the total recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "20 years",
+   "logic": "5+7=12 parts; 48/12=4; younger 5x4 = 20 years"
   },
   {
    "q": 5,
-   "answer": "500",
-   "logic": "Nine parts hold 900, so one part is 100 and Q's five parts are 5 x 100 = 500. P's four parts are 400, and the two shares add back to 900 as the stem says recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "36",
+   "logic": "3+4=7 parts; 63/7=9; larger 4x9 = 36"
   },
   {
    "q": 6,
-   "answer": "40",
-   "logic": "The ratio 3 : 5 makes eight parts holding 64, so each part is 8 and the larger of the two numbers is 5 x 8 = 40. The smaller is 24, and 40 + 24 = 64 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "5",
+   "logic": "18x = 6x15 = 90; x = 5"
   },
   {
    "q": 7,
-   "answer": "30",
-   "logic": "The difference of 12 years is the gap between 5 parts and 7 parts, that is two parts, so one part is 6. The smaller number is 5 x 6 = 30 and the larger 42, whose difference is 12 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "5 : 4",
+   "logic": "interchange the terms: 4:5 -> 5 : 4"
   },
   {
    "q": 8,
-   "answer": "8 : 12 : 15",
-   "logic": "The shared term b must be the same in both ratios, so use the lcm of 3 and 4, which is 12: a : b becomes 8 : 12 and b : c becomes 12 : 15. Reading the three terms together gives 8 : 12 : 15 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "2500 rupees",
+   "logic": "2+3+5=10 parts; 5000/10=500; C 5x500 = 2500 rupees"
   },
   {
    "q": 9,
-   "answer": "13 : 8",
-   "logic": "With x = 5 parts and y = 8 parts, x + y = 13 parts, so (x + y) : y is 13 : 8. The y term does not change because the comparison is made against y itself recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "45",
+   "logic": "8-5=3 parts = 27; one part 9; smaller 5x9 = 45"
   },
   {
    "q": 10,
-   "answer": "3 : 8",
-   "logic": "A ratio needs the same unit on both sides, so turn 2 hours into 120 minutes: 45 : 120. Dividing both by 15 gives 3 : 8, and the answer 45 : 2 is meaningless because the units differ recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "16",
+   "logic": "9:12 = 12:x -> 9x = 144 -> x = 16"
   },
   {
    "q": 11,
-   "answer": "1 : 4",
-   "logic": "Two rupees is 200 paise, so the ratio is 50 : 200, which divides by 50 to 1 : 4. The option 25 : 1 compares rupees to paise the wrong way round and also inverts the terms recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "9 : 14",
+   "logic": "LCM of 4 and 6 is 12; 3:4 = 9:12 and 6:7 = 12:14; ends give 9 : 14"
   },
   {
    "q": 12,
-   "answer": "40",
-   "logic": "The fourth proportional x satisfies 3 : 8 = 15 : x, so cross multiplying gives 3x = 120 and x = 40. Checking, 8 x 15 = 120 = 3 x 40, so the proportion holds recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "2",
+   "logic": "(3+x)/(5+x)=5/7 -> 21+7x=25+5x -> x = 2"
   },
   {
    "q": 13,
-   "answer": "10",
-   "logic": "The mean proportional is the square root of the product: root of 4 x 25 = root of 100 = 10. Checking, 4 : 10 = 10 : 25, since both sides simplify to 2 : 5 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "6 : 1",
+   "logic": "a=7k, b=5k -> 12k:2k = 6 : 1"
   },
   {
    "q": 14,
-   "answer": "16",
-   "logic": "The third proportional x satisfies 9 : 12 = 12 : x, so 9x = 144 and x = 16. The middle term 12 is used twice, which is what makes it the third proportional and not the fourth recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 15,
-   "answer": "15,000",
-   "logic": "One worker earns 9,000/15 = 600 a day, so twenty-five workers earn 25 x 600 = 15,000. Earnings rise with the number of workers, so multiplying is right and dividing would be wrong recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 16,
-   "answer": "180",
-   "logic": "One pen costs 96/8 = 12 rupees, so fifteen pens cost 15 x 12 = 180. The unit price must be found first, and the total then grows in proportion to the number of pens recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 17,
-   "answer": "8 days",
-   "logic": "The work needs 6 x 12 = 72 man-days in all. With nine men the same 72 man-days are shared, so it takes 72/9 = 8 days, which is less than twelve as expected recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 18,
-   "answer": "50 hours",
-   "logic": "Ten machines doing 500 items in 5 hours means 50 machine-hours for the batch. One machine alone must therefore run all 50 hours, which is ten times as long recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 19,
-   "answer": "6 hours",
-   "logic": "The car's speed is 240/4 = 60 km an hour, so 360 km takes 360/60 = 6 hours. Distance and time rise together at a fixed speed, which is why the hours are found by division recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 20,
-   "answer": "600",
-   "logic": "Nine parts hold 1,800, so one part is 200 and B's three parts are 3 x 200 = 600. A gets 400 and C gets 800, and the three shares add to the 1,800 given recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 21,
-   "answer": "2,400",
-   "logic": "The ratio 2 : 3 : 6 makes eleven parts holding 4,400, so one part is 400 and C's six parts are 6 x 400 = 2,400. A gets 800 and B 1,200, which together make up the rest recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 22,
-   "answer": "5 : 8",
-   "logic": "A compound ratio multiplies the corresponding terms: 3 x 5 = 15 and 4 x 6 = 24, and 15 : 24 reduces by 3 to 5 : 8. Adding the terms instead would be a mistake recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 23,
-   "answer": "4 : 49",
-   "logic": "A duplicate ratio squares both terms: 2 squared is 4 and 7 squared is 49, giving 4 : 49. Cubing would give the triplicate ratio 8 : 343, which is a different ratio altogether recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 24,
-   "answer": "6 : 7",
-   "logic": "A sub-duplicate ratio takes the square root of both terms: the root of 36 is 6 and the root of 49 is 7, so the ratio is 6 : 7. Squaring 6 : 7 again returns 36 : 49, which proves it recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 25,
-   "answer": "-9",
-   "logic": "Put a = 4 parts and b = 5 parts: a + b = 9 and a - b = -1, so the value is 9 divided by -1, which is -9. The negative sign is unavoidable, because the larger term is being subtracted from the smaller recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 26,
-   "answer": "41 : 19",
-   "logic": "With a = 7 and b = 9, 2a + 3b = 14 + 27 = 41 and 4a - b = 28 - 9 = 19, so the ratio is 41 : 19. Substituting the actual parts avoids mistakes with the coefficients recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 27,
-   "answer": "15",
-   "logic": "Cross multiplying gives 3x = 5 x 9 = 45, so x = 15. Checking, 3 : 5 and 9 : 15 are the same ratio because both simplify to 3 : 5 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 28,
-   "answer": "42 and 66",
-   "logic": "The ratio 7 : 11 makes eighteen parts holding 108, so one part is 6 and the numbers are 7 x 6 = 42 and 11 x 6 = 66. Checking, 42 + 66 = 108 as the stem says recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 29,
-   "answer": "44 and 77",
-   "logic": "The difference of 33 is the gap between 4 parts and 7 parts, that is three parts, so one part is 11. The numbers are 4 x 11 = 44 and 7 x 11 = 77, whose difference is 33 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 30,
-   "answer": "18 years",
-   "logic": "Seven parts hold 42 years, so one part is 6 and A's three parts are 3 x 6 = 18 years. B is 24, and the two ages add to 42 as required recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 31,
-   "answer": "35 litres",
-   "logic": "The mixture's 60 litres are shared in twelve parts, so one part is 5 litres and the milk's seven parts are 7 x 5 = 35 litres. The water is 25 litres, and 35 + 25 = 60 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 32,
-   "answer": "60",
-   "logic": "The 50 paise coins are four parts and number 80, so one part is 20 coins. The one rupee coins are three parts, that is 60 coins, and sixty one-rupee coins are worth 60 rupees recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 33,
-   "answer": "400",
-   "logic": "Rice costs 250/5 = 50 rupees a kilogram, so eight kilograms cost 8 x 50 = 400. The price per kilogram is fixed here, which is what makes the two quantities proportional recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 34,
-   "answer": "8 days",
-   "logic": "The work needs 12 x 10 = 120 man-days, and with fifteen men the same 120 man-days are shared, so it takes 120/15 = 8 days. More men means fewer days, so the joint time must fall below either man's own time recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 35,
-   "answer": "20 minutes",
-   "logic": "Four taps take 30 minutes, so the tank needs 4 x 30 = 120 tap-minutes of filling. With six taps the same 120 tap-minutes are shared, giving 120/6 = 20 minutes, and more taps must mean less time recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 36,
-   "answer": "2,500",
-   "logic": "Let the incomes be 5x and 4x and the expenditures 3y and 2y. Equal savings give 5x - 3y = 4x - 2y, so x = y, and then each saving is 5x - 3x = 2x. With a saving of 1,000, x = 500 and A's income is 5 x 500 = 2,500 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 37,
-   "answer": "18",
-   "logic": "Let the numbers be 3x and 4x. Adding six to each gives (3x + 6)/(4x + 6) = 4/5, so 15x + 30 = 16x + 24 and x = 6. The smaller number is 3 x 6 = 18, and 24 : 30 does reduce to 4 : 5 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 38,
-   "answer": "4 : 7",
-   "logic": "The middle term b must be made the same, so multiply the first ratio by 6 and the second by 3: a : b = 12 : 18 and b : c = 18 : 21. Then a : c is 12 : 21, which divides by 3 to 4 : 7 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 39,
-   "answer": "10 : 1",
-   "logic": "Both decimals must be whole numbers first, so multiply both terms by 100: 0.5 : 0.05 becomes 50 : 5. Dividing by 5 gives 10 : 1, and the option 1 : 10 would reverse the comparison recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 40,
-   "answer": "21",
-   "logic": "Direct proportion means x/y stays constant: 12/4 = 3, so with y = 7 the value is 7 x 3 = 21. Checking, 12 : 4 and 21 : 7 are both 3 : 1, which confirms the constant recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 41,
-   "answer": "4",
-   "logic": "Inverse proportion means the product x times y stays constant: 6 x 8 = 48. With y = 12 the value is 48/12 = 4, which is smaller as an inverse relation requires recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 42,
-   "answer": "30",
-   "logic": "The work needs 18 x 20 = 360 man-days, and finishing it in twelve days needs 360/12 = 30 men. Fewer days always need more workers, so the joint number must rise above the original recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 43,
-   "answer": "5 kg",
-   "logic": "Three kilograms for 120 means 120/3 = 40 rupees a kilogram, so 200 rupees buys 200/40 = 5 kilograms. Dividing the money by the price per kilogram is the only step needed here recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 44,
-   "answer": "300 km",
-   "logic": "The train runs 180/3 = 60 km an hour, so in five hours it covers 5 x 60 = 300 km. Distance grows with time at a fixed speed, and 300/180 equals 5/3 as the two times do recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 45,
-   "answer": "30 days",
-   "logic": "Five labourers working six days give 5 x 6 = 30 labour-days for the 3,000 rupees. One labourer alone must therefore work all 30 days to earn the same amount, five times as long recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 46,
-   "answer": "504",
-   "logic": "The difference between B's seven parts and A's five parts is two parts, and those two parts are 84, so one part is 42. The total is twelve parts, that is 12 x 42 = 504, with A at 210 and B at 294 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 47,
-   "answer": "20",
-   "logic": "The ratio 5 : 4 makes nine parts holding 36 students, so one part is 4 and the boys' five parts are 5 x 4 = 20. The girls are 16, and 20 + 16 = 36 checks the class strength recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 48,
-   "answer": "55",
-   "logic": "Thirteen parts hold 143, so one part is 11 and the smaller number is 5 x 11 = 55 while the larger is 88. Check that 55 + 88 = 143 and that both divide by 11 to 5 : 8 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 49,
-   "answer": "2",
-   "logic": "The proportion 1/2 : x = 3 : 12 gives 3x = 12 x 1/2 = 6, so x = 2. Checking, 1/2 : 2 is 1 : 4, and 3 : 12 also reduces to 1 : 4 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 50,
-   "answer": "40 years",
-   "logic": "Let the ages be 4x and 5x. After ten years (4x + 10)/(5x + 10) = 5/6, so 24x + 60 = 25x + 50 and x = 10. A is 4 x 10 = 40 years old, and 50 : 60 does reduce to 5 : 6 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 51,
-   "answer": "6 : 4 : 3",
-   "logic": "Let the common value be 12, the lcm of 2, 3 and 4. Then A = 6, B = 4 and C = 3, so A : B : C is 6 : 4 : 3. Checking, 2 x 6 = 3 x 4 = 4 x 3 = 12, which is what the stem requires recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 52,
-   "answer": "5 : 8",
-   "logic": "The middle term b must be the same, so multiply the first ratio by 3 and the second by 6: a : b = 15 : 18 and b : c = 18 : 24. Then a : c is 15 : 24, which reduces to 5 : 8 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 53,
-   "answer": "140 g",
-   "logic": "Flour and sugar are in the ratio 5 : 2, so 350 grams of flour is five parts and one part is 70 grams. The sugar's two parts are 2 x 70 = 140 grams, and 350 : 140 does reduce to 5 : 2 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 54,
-   "answer": "240 km",
-   "logic": "With speeds in the ratio 3 : 4, the distances covered in the same time are also in the ratio 3 : 4. Three parts are 180 km, so one part is 60 and the faster car's four parts are 4 x 60 = 240 km recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 55,
-   "answer": "9 kg",
-   "logic": "Fifteen kilograms are shared in five parts, so one part is 3 kilograms and the larger quantity, three parts, is 3 x 3 = 9 kilograms. The smaller is 6 kilograms, and 9 + 6 = 15 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 56,
-   "answer": "420",
-   "logic": "The ratio 5 : 6 makes eleven parts holding 770, so one part is 70 and the larger share is 6 x 70 = 420. The smaller share is 350, and the two add back to 770 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 57,
-   "answer": "77",
-   "logic": "Four parts of the ratio are the 44 five-rupee coins, so one part is 11 coins and the two-rupee coins, seven parts, number 7 x 11 = 77. Checking, 44 : 77 reduces to 4 : 7 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 58,
-   "answer": "10 : 9",
-   "logic": "Three quarters of A equals five sixths of B, so A/B = (5/6) divided by (3/4) = 20/18 = 10/9. Checking, 3/4 of 10 is 7.5 and 5/6 of 9 is also 7.5, so the two are equal recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 59,
-   "answer": "90 degrees",
-   "logic": "The three angles of a triangle add to 180 degrees, and five 1 : 2 : 3 parts make six parts, so one part is 180/6 = 30 degrees. The largest angle is 3 x 30 = 90 degrees, and 30 + 60 + 90 = 180 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 60,
-   "answer": "144 degrees",
-   "logic": "The four angles of a quadrilateral add to 360 degrees, and the ratio 2 : 3 : 4 : 6 makes fifteen parts, so one part is 360/15 = 24 degrees. The largest angle is 6 x 24 = 144 degrees recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 61,
-   "answer": "2 : 3",
-   "logic": "The shared term B must match, so make it 8 in both ratios: A : B = 6 : 8 and B : C = 8 : 9. Then A : C is 6 : 9, which reduces to 2 : 3, and the option 3 : 2 reverses it recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 62,
-   "answer": "3 : 2",
-   "logic": "Twenty per cent of A equals thirty per cent of B, so A/B = 30/20 = 3/2. Checking with A = 3 and B = 2, twenty per cent of 3 is 0.6 and thirty per cent of 2 is also 0.6 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 63,
-   "answer": "4 : 9",
-   "logic": "Areas of similar figures vary as the square of the corresponding sides, so the ratio 2 : 3 becomes 2 squared to 3 squared, that is 4 : 9. Multiplying by 2 instead of squaring would keep the ratio 2 : 3, which is the trap recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 64,
-   "answer": "3 : 5",
-   "logic": "The circumference of a circle is 2 pi r, so it is proportional to the radius itself. Radii of 3 : 5 therefore give circumferences of 3 : 5, while the areas would go as 9 : 25 recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 65,
-   "answer": "3,000",
-   "logic": "Nine thousand is shared in six parts, so one part is 1,500 with A at 1,500, B at 3,000 and C at 4,500. The difference between C and A is 4,500 - 1,500 = 3,000, not C's share itself recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
-  },
-  {
-   "q": 66,
-   "answer": "32",
-   "logic": "Cross multiplying gives 5x = 8 x 20 = 160, so x = 32. Checking, 5 : 8 and 20 : 32 are the same ratio because both reduce to 5 : 8 when divided by their common factors recomputed as a proportion, a parts division or a rate, then checked by substituting the answer back"
+   "answer": "9 : 7",
+   "logic": "sqrt 81 : sqrt 49 = 9 : 7"
   }
  ],
- "corrected": [
-  {
-   "q": 36,
-   "was": "incomes 5 : 4, expenditures 3 : 2, each saving 1,000; the income of A was keyed 5,000",
-   "why": "wrong key - equal savings force 5x - 3y = 4x - 2y, so x = y and the saving is 2x. With a saving of 1,000, x = 500 and A earns 2,500. At 5,000 the saving would be 2,000 each",
-   "now": "2,500 replaces the option 5,000 and is keyed",
-   "source": "5x - 3y = 4x - 2y with saving 1,000 gives x = 500, so A = 2,500 and B = 2,000 with expenditures 1,500 and 1,000"
-  },
-  {
-   "q": 1,
-   "was": "an option carried the same value as the key (18 : 28 beside 9 : 14; 50 : 2 beside 25 : 1; 4 : 14 beside 2 : 7; 12 : 21 beside 4 : 7; 15 : 24 beside 5 : 8; 6 : 10 beside 3 : 5)",
-   "now": "12 : 21, 5 : 1, 2 : 49, 3 : 4, 4 : 5 and 3 : 10 respectively, each a different value from the key",
-   "why": "two options with the same value"
-  },
-  {
-   "q": 11,
-   "was": "an option carried the same value as the key (18 : 28 beside 9 : 14; 50 : 2 beside 25 : 1; 4 : 14 beside 2 : 7; 12 : 21 beside 4 : 7; 15 : 24 beside 5 : 8; 6 : 10 beside 3 : 5)",
-   "now": "12 : 21, 5 : 1, 2 : 49, 3 : 4, 4 : 5 and 3 : 10 respectively, each a different value from the key",
-   "why": "two options with the same value"
-  },
-  {
-   "q": 23,
-   "was": "an option carried the same value as the key (18 : 28 beside 9 : 14; 50 : 2 beside 25 : 1; 4 : 14 beside 2 : 7; 12 : 21 beside 4 : 7; 15 : 24 beside 5 : 8; 6 : 10 beside 3 : 5)",
-   "now": "12 : 21, 5 : 1, 2 : 49, 3 : 4, 4 : 5 and 3 : 10 respectively, each a different value from the key",
-   "why": "two options with the same value"
-  },
-  {
-   "q": 38,
-   "was": "an option carried the same value as the key (18 : 28 beside 9 : 14; 50 : 2 beside 25 : 1; 4 : 14 beside 2 : 7; 12 : 21 beside 4 : 7; 15 : 24 beside 5 : 8; 6 : 10 beside 3 : 5)",
-   "now": "12 : 21, 5 : 1, 2 : 49, 3 : 4, 4 : 5 and 3 : 10 respectively, each a different value from the key",
-   "why": "two options with the same value"
-  },
-  {
-   "q": 52,
-   "was": "an option carried the same value as the key (18 : 28 beside 9 : 14; 50 : 2 beside 25 : 1; 4 : 14 beside 2 : 7; 12 : 21 beside 4 : 7; 15 : 24 beside 5 : 8; 6 : 10 beside 3 : 5)",
-   "now": "12 : 21, 5 : 1, 2 : 49, 3 : 4, 4 : 5 and 3 : 10 respectively, each a different value from the key",
-   "why": "two options with the same value"
-  },
-  {
-   "q": 64,
-   "was": "an option carried the same value as the key (18 : 28 beside 9 : 14; 50 : 2 beside 25 : 1; 4 : 14 beside 2 : 7; 12 : 21 beside 4 : 7; 15 : 24 beside 5 : 8; 6 : 10 beside 3 : 5)",
-   "now": "12 : 21, 5 : 1, 2 : 49, 3 : 4, 4 : 5 and 3 : 10 respectively, each a different value from the key",
-   "why": "two options with the same value"
-  }
- ],
+ "corrected": [],
  "bulk_corrections": [
   {
-   "what": "All 67 explanations replaced; the old ones were tautologies under 35 words in both languages",
-   "why": "they only restated the answer"
+   "what": "all 15 explanations rewritten with the working shown",
+   "why": "15 were tautologies and 14 under 35 words"
+  },
+  {
+   "what": "the variable x was printed as the multiplication sign in Q6 (stem), Q10 and Q12 (explanations), EN and AS",
+   "why": "\"Find × if × : 6 = 15 : 18\" is unreadable and the × in \"so × = 144/9\" reads as a multiplication"
+  },
+  {
+   "what": "Q11 replaced: it answered 8 : 15 for A : C from 2:3 and 4:5, the same arithmetic and the same answer as Q2; now 3:4 and 6:7 with answer 9 : 14",
+   "why": "duplicate fact between two items in the same 15"
   }
  ]
 }

@@ -1,0 +1,35 @@
+{
+ "batch": 825,
+ "file": "data/exams/assam-police/assam-history-geography-culture/assam-history/question-001.json",
+ "date": "2026-12-22",
+ "schema": "409 items, Assam history, Kachari line and the colonial period",
+ "mode": "Row-by-row second pass, rows 130-209. One duplicate: Q187 asked for the first Assamese newspaper and keyed Orunodoi, which Q186 already asks as the first monthly magazine, so Q187 now asks for the first Assamese daily, Dainik Batori of 1935. The rest check out: Khaspur and Govinda Chandra with the 1832 annexation, Suhungmung against the Kachari and the Koch, the Mughal treaties and commanders (Allah Yar Khan 1639, Mir Jumla 1662, Itakhuli 1682), the Moamoria rebellion from 1769 with Captain Welsh, the Burmese invasions of 1817 and 1821 under Maha Bandula, Yandabo on 24 February 1826, David Scott, the 1874 and 1921 changes, tea (Robert Bruce, Maniram Dewan, Assam Company 1839), the 1881 railway to Margherita, Digboi oil and the 1901 refinery, the language question of 1836 and 1873, Orunodoi, Cotton College 1901, Gauhati University, Dispur 1973, Bordoloi's Bharat Ratna, and Gomdhar Konwar with the 1828 revolt.",
+ "summary": {
+  "scanned": 210,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 1,
+  "defects_total": 1,
+  "factual_wrong": 0,
+  "total_corrections": 1,
+  "already_correct": 209,
+  "removed": 0,
+  "gate": "scan_quality PASS 210 rows after two thin cells; audit_file 409/409 after Q187's Assamese digits were converted to ASCII",
+  "crosscheck": "clean",
+  "second_pass_rows": "210 / 409"
+ },
+ "defects": [
+  {
+   "q": 187,
+   "type": "duplicate_fact",
+   "was": "Orunodoi, already the answer of Q186",
+   "now": "first Assamese daily -> Dainik Batori"
+  }
+ ],
+ "notes": [
+  "**The Orunodoi pair is a real duplication problem in exam banks**: the magazine and the newspaper are often called the same name, so the second item must ask something the first does not.",
+  "**Assamese digits slipped into my own new explanation** and the LANG gate caught it - the parity rule applies to everything I write, not only to legacy text.",
+  "**Rows left: 199** (210-408)."
+ ]
+}

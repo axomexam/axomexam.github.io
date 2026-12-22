@@ -1,0 +1,34 @@
+{
+ "batch": 824,
+ "file": "data/exams/assam-police/assam-history-geography-culture/assam-history/question-001.json",
+ "date": "2026-12-22",
+ "schema": "409 items, Assam history, Ahom administration and the Koch, Chutia and Kachari kingdoms",
+ "mode": "Row-by-row second pass, rows 50-129. One duplicate: Q88 asked which king assumed the title Swarganarayan, which is Q42, so Q88 now asks who shifted the capital to Garhgaon, Suhungmung. The rest check out: the Gohain council and the four-paik got, Momai Tamuli as first Borbarua and Lachit's father, Lachit Divas on 24 November, the building kings (Rudra Singha Rangpur and Joysagar, Pramatta the Rang Ghar, Siva Singha the temples), the royal nicknames (Burha, Dihingia, Khora, Bamuni Konwar, Garga), Ahom names Sukhrungphaa and Supaatphaa, the Paik and Khel system, the Mughal wars from 1615 through Asurar Ali and Ghilajharighat to Saraighat and Itakhuli, and the Koch, Chutia and Kachari lines.",
+ "summary": {
+  "scanned": 130,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 1,
+  "defects_total": 1,
+  "factual_wrong": 0,
+  "total_corrections": 1,
+  "already_correct": 129,
+  "removed": 0,
+  "gate": "scan_quality PASS 130 rows after one thin cell; audit_file 409/409 after Q88's Assamese explanation was rewritten",
+  "crosscheck": "clean",
+  "second_pass_rows": "130 / 409"
+ },
+ "defects": [
+  {
+   "q": 88,
+   "type": "duplicate_fact",
+   "was": "same fact as Q42, the Swarganarayan title",
+   "now": "who shifted the capital to Garhgaon -> Suhungmung"
+  }
+ ],
+ "notes": [
+  "**The Swarganarayan fact sat in two items** - the title is famous enough to attract two writers independently.",
+  "**Rows left: 279** (130-408)."
+ ]
+}
