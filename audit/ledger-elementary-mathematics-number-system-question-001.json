@@ -1,0 +1,81 @@
+{
+ "batch": 743,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/number-system/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 67 items with q.en/as, four options, correct and explanation.en/as. Every answer is a computation or a definition that can be settled from the stem alone",
+ "mode": "67-item number-system drill. Every key recomputed from first principles - prime factorisation, the series formulas, long division for decimals, digit-place arithmetic, the divisibility rules - and the explanations rebuilt to the 35-word standard in both languages. One wrong key (Q20), three stem repairs (Q27 rule A, Q42 ambiguity, Q50 frame) and the Latin sqrt/pi inside the Assamese replaced by √ and π",
+ "summary": {
+  "scanned": 67,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 5,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 6,
+  "factual_wrong": 1,
+  "structural_fixes": 5,
+  "total_corrections": 6,
+  "explanation_rewrites": 67,
+  "already_correct": 61,
+  "removed": 0,
+  "rebalanced": 29,
+  "blind_reaudit": "67/67 solved from the stem alone before reading any key, and a fresh sample of 21 with seed 743 matched 21/21",
+  "gate": "PASS 67/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A22 B13 C15 D17, longest run 3",
+   "after": "A17 B16 C17 D17, longest run 1"
+  },
+  "removal": "67->67, 0 questions/options removed",
+  "parity": "Q26 and Q27 options and the Q33, Q34, Q35 stems carried sqrt() and pi in Latin; now √ and π",
+  "verified_rows": 67,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 67 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 41 to 58 words, Assamese 35 to 46 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 20,
+   "kind": "wrong key",
+   "was": "smallest number to add to 1234 to make it divisible by 9, keyed 5",
+   "now": "8 is keyed",
+   "why": "1234 + 5 = 1239, digits sum to 15; 1234 + 8 = 1242, digits sum to 9"
+  },
+  {
+   "q": 27,
+   "kind": "answer printed in the stem (rule A)",
+   "was": "the stem listed sqrt(2), pi, 22/7 and sqrt(5) and asked which is rational - the key 22/7 was in the list",
+   "now": "the stem asks which of the following is rational and the four numbers sit in the options",
+   "why": "rule A"
+  },
+  {
+   "q": 42,
+   "kind": "two defensible answers",
+   "was": "'integers between -5 and 5' keyed 9 while 11 was an option",
+   "now": "'strictly between' - 9 is the only reading",
+   "why": "the word between does not fix whether the end points count"
+  },
+  {
+   "q": 50,
+   "kind": "frame defect",
+   "was": "'the place value of the digit 0 in 5072' keyed 0, with Hundreds, Tens and Thousands as options",
+   "now": "the stem asks in which place the 0 stands and Hundreds is keyed",
+   "why": "the place value of 0 is 0 and its place is hundreds; one stem cannot ask both"
+  },
+  {
+   "q": "26, 27, 33-35",
+   "kind": "Assamese parity",
+   "was": "sqrt(25), sqrt(2), sqrt(3), sqrt(1764) and pi left in Latin inside the Assamese options and stems",
+   "now": "√25, √2, √3, √1764 and π",
+   "why": "bare Latin function names in Assamese"
+  }
+ ],
+ "notes": [
+  "**One wrong key, and it fails on its own arithmetic**: to make 1234 divisible by 9 you add 8 (digits 1 + 2 + 4 + 2 = 9); the keyed 5 gives 1239, whose digits sum to 15. The correct value was sitting in the options as a marked-wrong distractor.",
+  "**Q42 and Q50 were frame defects, not arithmetic ones**: 'between -5 and 5' leaves 9 and 11 both defensible, and 'place value of 0' is 0 while its place is hundreds. Both stems now ask one question each.",
+  "**Q27 printed its answer**: the stem listed the four candidates including 22/7, so rule A fired; the candidates now live only in the options.",
+  "**The other 61 keys hold**: prime counts (8 up to 20, 2 between 20 and 30), factor counts (9 for 36, 10 for 48), series sums (210, 110, 100, 1275, 385, 225), the three divisibility rules, digit arrangements (7530, 3057), decimal conversions (0.625 = 5/8, 3/8 = 0.375, 7/9 = 0.777...), unit digits (7^4 ends in 1, 3^5 ends in 3), roots (sqrt 1764 = 42, sqrt 0.0081 = 0.09, cbrt 343 = 7), the smallest multiplier for 72 (2) and divisor for 108 (3), and the counting items (13, 33, 180, 10)."
+ ]
+}
