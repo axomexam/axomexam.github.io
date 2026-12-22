@@ -7275,7 +7275,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `fill-in-the-blanks` is now clean at 262/262; next content file from `python3 audit/coverage.py --next` |
+| Next file, alphabetically | `data/exams/adre-grade-3/general-english/vocabulary/idioms-phrases/question-001.json` (344 q, batch 789) - 328 explanation failures (tautology in both languages), keys clean on crosscheck |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
