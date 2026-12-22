@@ -7,26 +7,26 @@
     },
     "options": [
       {
-        "en": "24",
-        "as": "24"
+        "en": "36",
+        "as": "36"
       },
       {
         "en": "32",
         "as": "32"
       },
       {
-        "en": "36",
-        "as": "36"
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "72",
         "as": "72"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "12 = 2² × 3 and 18 = 2 × 3². LCM = 2² × 3² = 36.",
-      "as": "12 = 2² × 3 আৰু 18 = 2 × 3²। ল.সা.গু. = 2² × 3² = 36।"
+      "en": "Break both numbers into primes: 12 = 2 x 2 x 3 and 18 = 2 x 3 x 3. The LCM takes the highest power of each prime, so 2 x 2 x 3 x 3 = 36, while 24 is only a common multiple of the pair. So the answer is 36.",
+      "as": "দুয়ো সংখ্যা মৌলিক উৎপাদকত ভাগ কৰা: 12 = 2 x 2 x 3 আৰু 18 = 2 x 3 x 3। ল.সা.গু.ত প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত লয়, গতিকে 2 x 2 x 3 x 3 = 36, 24 মাত্ৰ এটা সাধাৰণ গুণিতকহে। গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -37,12 +37,12 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
-      },
-      {
         "en": "6",
         "as": "6"
+      },
+      {
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "18",
@@ -53,10 +53,10 @@
         "as": "24"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "24 = 2³ × 3 and 36 = 2² × 3². HCF = 2² × 3 = 12.",
-      "as": "24 = 2³ × 3 আৰু 36 = 2² × 3²। গ.সা.গু. = 2² × 3 = 12।"
+      "en": "In prime form 24 = 2 x 2 x 2 x 3 and 36 = 2 x 2 x 3 x 3. The HCF takes the lowest power of each common prime: 2 x 2 x 3 = 12, which is why 6 and 18 are divisors but not the greatest. So the answer is 12.",
+      "as": "মৌলিক ৰূপত 24 = 2 x 2 x 2 x 3 আৰু 36 = 2 x 2 x 3 x 3। গ.সা.উ.ত সাধাৰণ মৌলিকবোৰৰ নিম্নতম ঘাত লয়: 2 x 2 x 3 = 12, সেয়ে 6 আৰু 18 উৎপাদক কিন্তু সৰ্বোচ্চ নহয়। গতিকে উত্তৰটো 12।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "LCM of 6, 8 and 12 = 24. So they ring together every 24 minutes.",
-      "as": "6, 8 আৰু 12 ৰ ল.সা.গু. = 24। সেয়ে সিহঁত প্ৰতি 24 মিনিটৰ মূৰে মূৰে একেলগে বাজে।"
+      "en": "The bells meet again after a time that is a multiple of all three intervals, and the first such time is their LCM. 6 = 2 x 3, 8 = 2 x 2 x 2, 12 = 2 x 2 x 3, so the LCM is 2 x 2 x 2 x 3 = 24 minutes. So the answer is 24.",
+      "as": "ঘণ্টাকেইটা পুনৰ একেলগে বাজিব এনে সময়ত যি তিনিওটা অন্তৰালৰ গুণিতক, আৰু প্ৰথম এনে সময় হ’ল ল.সা.গু.। 6 = 2 x 3, 8 = 2 x 2 x 2, 12 = 2 x 2 x 3, গতিকে ল.সা.গু. = 2 x 2 x 2 x 3 = 24 মিনিট। গতিকে উত্তৰটো 24।"
     }
   },
   {
@@ -97,8 +97,8 @@
     },
     "options": [
       {
-        "en": "60",
-        "as": "60"
+        "en": "180",
+        "as": "180"
       },
       {
         "en": "30",
@@ -109,14 +109,14 @@
         "as": "120"
       },
       {
-        "en": "180",
-        "as": "180"
+        "en": "60",
+        "as": "60"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "LCM of 12, 15 and 20 = 60, so the smallest number is 60.",
-      "as": "12, 15 আৰু 20 ৰ ল.সা.গু. = 60, সেয়ে আটাইতকৈ সৰু সংখ্যা 60।"
+      "en": "A number divisible by all three must be a common multiple, and the smallest one is the LCM. 12 = 2 x 2 x 3, 15 = 3 x 5, 20 = 2 x 2 x 5, so the LCM is 2 x 2 x 3 x 5 = 60, and 30 fails because 12 does not divide 30. So the answer is 60.",
+      "as": "তিনিওটাৰে বিভাজ্য সংখ্যা সাধাৰণ গুণিতক হ’ব লাগিব, আৰু আটাইতকৈ সৰুটো ল.সা.গু.। 12 = 2 x 2 x 3, 15 = 3 x 5, 20 = 2 x 2 x 5, গতিকে ল.সা.গু. = 2 x 2 x 3 x 5 = 60, আৰু 30 নহয় কাৰণ 12 য়ে 30 ক নিভাগে। গতিকে উত্তৰটো 60।"
     }
   },
   {
@@ -127,26 +127,26 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
+        "en": "35",
+        "as": "35"
       },
       {
         "en": "15",
         "as": "15"
       },
       {
-        "en": "35",
-        "as": "35"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "70",
         "as": "70"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Required number = HCF(132-62, 237-132, 237-62) = HCF(70, 105, 175) = 35.",
-      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(132-62, 237-132, 237-62) = গ.সা.গু.(70, 105, 175) = 35।"
+      "en": "If the remainder is the same, it cancels out when the numbers are subtracted, so the divisor must divide 132-62 = 70, 237-132 = 105 and 237-62 = 175. The greatest such number is HCF(70, 105, 175) = 35, since all three share 5 x 7. So the answer is 35.",
+      "as": "ভাগশেষ একেই হ’লে সংখ্যাবোৰ বিয়োগ কৰিলে সেয়া কাটি যায়, গতিকে উৎপাদকটোৱে 132-62 = 70, 237-132 = 105 আৰু 237-62 = 175 ক ভাগ কৰিব লাগিব। আটাইতকৈ ডাঙৰ এনে সংখ্যা গ.সা.উ.(70, 105, 175) = 35, কাৰণ তিনিওটাত 5 x 7 আছে। গতিকে উত্তৰটো 35।"
     }
   },
   {
@@ -161,22 +161,22 @@
         "as": "1/8"
       },
       {
-        "en": "21/24",
-        "as": "21/24"
+        "en": "1/24",
+        "as": "1/24"
       },
       {
         "en": "1/12",
         "as": "1/12"
       },
       {
-        "en": "1/24",
-        "as": "1/24"
+        "en": "21/24",
+        "as": "21/24"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "HCF of fractions = HCF of numerators / LCM of denominators = HCF(3,5,7) / LCM(4,6,8) = 1/24.",
-      "as": "ভগ্নাংশৰ গ.সা.গু. = লবসমূহৰ গ.সা.গু. / হৰসমূহৰ ল.সা.গু. = গ.সা.গু.(3,5,7) / ল.সা.গু.(4,6,8) = 1/24।"
+      "en": "For fractions the rule is HCF of the numerators over LCM of the denominators. The numerators 3, 5, 7 have HCF 1, and the denominators 4, 6, 8 have LCM 24, so the HCF of the fractions is 1/24. So the answer is 1/24.",
+      "as": "ভগ্নাংশৰ বাবে নিয়ম: লৱবোৰৰ গ.সা.উ. / হৰবোৰৰ ল.সা.গু.। লৱ 3, 5, 7 ৰ গ.সা.উ. 1, আৰু হৰ 4, 6, 8 ৰ ল.সা.গু. 24, গতিকে ভগ্নাংশবোৰৰ গ.সা.উ. 1/24৷ অৰ্থাৎ লৱবোৰৰ সাধাৰণ উৎপাদক নাই, সেয়ে ওপৰত 1 থাকে। গতিকে উত্তৰটো 1/24।"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "LCM(12,15,18) = 180. Required number = 180 + 5 = 185.",
-      "as": "ল.সা.গু.(12,15,18) = 180। প্ৰয়োজনীয় সংখ্যা = 180 + 5 = 185।"
+      "en": "The number that leaves remainder 5 must be 5 more than a common multiple of 12, 15 and 18. Their LCM is 180 because 12 = 2 x 2 x 3, 15 = 3 x 5 and 18 = 2 x 3 x 3, so the smallest such number is 185. So the answer is 185.",
+      "as": "ভাগশেষ 5 ৰখা সংখ্যাটো 12, 15 আৰু 18 ৰ সাধাৰণ গুণিতকতকৈ 5 বেছি হ’ব লাগিব। সিহঁতৰ ল.সা.গু. 180, কাৰণ 12 = 2 x 2 x 3, 15 = 3 x 5 আৰু 18 = 2 x 3 x 3, গতিকে আটাইতকৈ সৰু এনে সংখ্যা 185। গতিকে উত্তৰটো 185।"
     }
   },
   {
@@ -221,22 +221,22 @@
         "as": "5"
       },
       {
-        "en": "15",
-        "as": "15"
+        "en": "45",
+        "as": "45"
       },
       {
         "en": "25",
         "as": "25"
       },
       {
-        "en": "45",
-        "as": "45"
+        "en": "15",
+        "as": "15"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Required number = HCF(125-5, 200-5) = HCF(120,195) = 15.",
-      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(125-5, 200-5) = গ.সা.গু.(120,195) = 15।"
+      "en": "Subtract the remainder from each number first: 125-5 = 120 and 200-5 = 195. The required divisor must divide both, so it is their HCF, and HCF(120, 195) = 15 because 120 = 2 x 2 x 2 x 3 x 5 and 195 = 3 x 5 x 13. So the answer is 15.",
+      "as": "প্ৰথমে প্ৰতিটো সংখ্যাৰপৰা ভাগশেষ বিয়োগ কৰা: 125-5 = 120 আৰু 200-5 = 195। উৎপাদকটোৱে দুয়োটা ভাগ কৰিব লাগিব, গতিকে সেয়া গ.সা.উ., আৰু গ.সা.উ.(120, 195) = 15, কাৰণ 120 = 2 x 2 x 2 x 3 x 5 আৰু 195 = 3 x 5 x 13। গতিকে উত্তৰটো 15।"
     }
   },
   {
@@ -247,26 +247,26 @@
     },
     "options": [
       {
-        "en": "180",
-        "as": "180"
+        "en": "360",
+        "as": "360"
       },
       {
         "en": "240",
         "as": "240"
       },
       {
-        "en": "360",
-        "as": "360"
+        "en": "180",
+        "as": "180"
       },
       {
         "en": "720",
         "as": "720"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "8 = 2³, 9 = 3², 12 = 2² × 3, 15 = 3 × 5. LCM = 2³ × 3² × 5 = 360.",
-      "as": "8 = 2³, 9 = 3², 12 = 2² × 3, 15 = 3 × 5। ল.সা.গু. = 2³ × 3² × 5 = 360।"
+      "en": "In prime form 8 = 2 x 2 x 2, 9 = 3 x 3, 12 = 2 x 2 x 3 and 15 = 3 x 5. Taking the highest power of every prime that appears gives 2 x 2 x 2 x 3 x 3 x 5 = 360, and 180 misses the factor 2. So the answer is 360.",
+      "as": "মৌলিক ৰূপত 8 = 2 x 2 x 2, 9 = 3 x 3, 12 = 2 x 2 x 3 আৰু 15 = 3 x 5। অহা প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত ল’লে 2 x 2 x 2 x 3 x 3 x 5 = 360, আৰু 180 ত 2 ৰ এটা ঘাত কম। গতিকে উত্তৰটো 360।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Numbers are 3x5=15 and 4x5=20. LCM(15,20) = 60. Formula: LCM = 3 × 4 × 5 = 60.",
-      "as": "সংখ্যা দুটা 3x5=15 আৰু 4x5=20। ল.সা.গু.(15,20) = 60। সূত্ৰ: ল.সা.গু. = 3 × 4 × 5 = 60।"
+      "en": "Two numbers in the ratio 3 : 4 with HCF 5 are 3 x 5 = 15 and 4 x 5 = 20. Their LCM is 3 x 4 x 5 = 60, because coprime ratio terms multiply with the HCF only once, not twice. So the answer is 60.",
+      "as": "3 : 4 অনুপাত আৰু গ.সা.উ. 5 থকা সংখ্যা দুটা 3 x 5 = 15 আৰু 4 x 5 = 20। সিহঁতৰ ল.সা.গু. = 3 x 4 x 5 = 60, কাৰণ সহমৌলিক অনুপাত পদ গ.সা.উ.ৰ সৈতে মাত্ৰ এবাৰ পূৰণ হয়, দুবাৰ নহয়। গতিকে উত্তৰটো 60।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "LCM(5,6,7,8) = 840. Required number = 840 + 3 = 843.",
-      "as": "ল.সা.গু.(5,6,7,8) = 840। প্ৰয়োজনীয় সংখ্যা = 840 + 3 = 843।"
+      "en": "The number leaves remainder 3, so it is 3 more than a common multiple of 5, 6, 7 and 8. These four are pairwise coprime except 6 and 8, whose LCM is 24, so LCM(5,6,7,8) = 840 and the number is 843. So the answer is 843.",
+      "as": "সংখ্যাটোৱে ভাগশেষ 3 ৰাখে, গতিকে সেয়া 5, 6, 7 আৰু 8 ৰ সাধাৰণ গুণিতকতকৈ 3 বেছি। ইহঁতৰ ল.সা.গু. 840, গতিকে সংখ্যাটো 843৷ 5, 6, 7, 8 ৰ মাজত 6 আৰু 8 ৰ ল.সা.গু. 24, আৰু 5 আৰু 7 সহমৌলিক। গতিকে উত্তৰটো 843।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "LCM(12,15,18) = 180. Largest 4-digit multiple = 55 × 180 = 9900.",
-      "as": "ল.সা.গু.(12,15,18) = 180। আটাইতকৈ ডাঙৰ 4-অংকৰ গুণিতক = 55 × 180 = 9900।"
+      "en": "The number must be a multiple of LCM(12, 15, 18) = 180. The largest four-digit number is 9999, and 9999/180 = 55.55, so take 55 x 180 = 9900, which is a multiple of 12, 15 and 18 exactly. So the answer is 9900.",
+      "as": "সংখ্যাটো ল.সা.গু.(12, 15, 18) = 180 ৰ গুণিতক হ’ব লাগিব। আটাইতকৈ ডাঙৰ চাৰি অংকৰ সংখ্যা 9999, আৰু 9999/180 = 55.55, গতিকে 55 x 180 = 9900 লোৱা, যি 12, 15 আৰু 18 ৰে নিঃশেষে বিভাজ্য। গতিকে উত্তৰটো 9900।"
     }
   },
   {
@@ -367,26 +367,26 @@
     },
     "options": [
       {
-        "en": "126",
-        "as": "126"
+        "en": "252",
+        "as": "252"
       },
       {
         "en": "210",
         "as": "210"
       },
       {
-        "en": "252",
-        "as": "252"
+        "en": "126",
+        "as": "126"
       },
       {
         "en": "504",
         "as": "504"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "21 = 3 × 7, 28 = 2² × 7, 36 = 2² × 3². LCM = 2² × 3² × 7 = 252.",
-      "as": "21 = 3 × 7, 28 = 2² × 7, 36 = 2² × 3²। ল.সা.গু. = 2² × 3² × 7 = 252।"
+      "en": "Prime forms are 21 = 3 x 7, 28 = 2 x 2 x 7 and 36 = 2 x 2 x 3 x 3. The LCM takes the highest power of each prime: 2 x 2 x 3 x 3 x 7 = 252, while 126 is only half of it. So the answer is 252.",
+      "as": "মৌলিক ৰূপ: 21 = 3 x 7, 28 = 2 x 2 x 7 আৰু 36 = 2 x 2 x 3 x 3। ল.সা.গু.ত প্ৰতিটো মৌলিকৰ সৰ্বোচ্চ ঘাত: 2 x 2 x 3 x 3 x 7 = 252, আৰু 126 তাৰ আধা। গতিকে উত্তৰটো 252।"
     }
   },
   {
@@ -397,12 +397,12 @@
     },
     "options": [
       {
-        "en": "36",
-        "as": "36"
-      },
-      {
         "en": "54",
         "as": "54"
+      },
+      {
+        "en": "36",
+        "as": "36"
       },
       {
         "en": "12",
@@ -413,10 +413,10 @@
         "as": "18"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Other number = (HCF × LCM) / 27 = (9 × 108) / 27 = 36.",
-      "as": "আনটো সংখ্যা = (গ.সা.গু. × ল.সা.গু.) / 27 = (9 × 108) / 27 = 36।"
+      "en": "For two numbers, first x second = HCF x LCM, so 27 x other = 9 x 108 = 972. Dividing by 27 gives 36, and checking, 27 and 36 have HCF 9 and LCM 108. So the answer is 36.",
+      "as": "দুটা সংখ্যাৰ বাবে প্ৰথম x দ্বিতীয় = গ.সা.উ. x ল.সা.গু., গতিকে 27 x দ্বিতীয় = 9 x 108 = 972। 27 ৰে হৰণ কৰিলে 36, আৰু পৰীক্ষা: 27 আৰু 36 ৰ গ.সা.উ. 9 আৰু ল.সা.গু. 108। গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "LCM(48,72,108) = 432 seconds = 7 minutes 12 seconds.",
-      "as": "ল.সা.গু.(48,72,108) = 432 ছেকেণ্ড = 7 মিনিট 12 ছেকেণ্ড।"
+      "en": "The lights coincide again after a time that is a common multiple of 48, 72 and 108 seconds. 48 = 2 x 2 x 2 x 2 x 3, 72 = 2 x 2 x 2 x 3 x 3 and 108 = 2 x 2 x 3 x 3 x 3, so the LCM is 16 x 27 = 432 seconds. So the answer is 432 seconds.",
+      "as": "পোহৰকেইটা পুনৰ একেলগে হ’ব এনে সময়ত যি 48, 72 আৰু 108 ছেকেণ্ডৰ সাধাৰণ গুণিতক। 48 = 2 x 2 x 2 x 2 x 3, 72 = 2 x 2 x 2 x 3 x 3 আৰু 108 = 2 x 2 x 3 x 3 x 3, গতিকে ল.সা.গু. = 16 x 27 = 432 ছেকেণ্ড। গতিকে উত্তৰটো 432 ছেকেণ্ড।"
     }
   },
   {
@@ -461,22 +461,22 @@
         "as": "900"
       },
       {
-        "en": "960",
-        "as": "960"
+        "en": "990",
+        "as": "990"
       },
       {
         "en": "980",
         "as": "980"
       },
       {
-        "en": "990",
-        "as": "990"
+        "en": "960",
+        "as": "960"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "LCM(8,10,12) = 120. Largest 3-digit multiple = 8 × 120 = 960.",
-      "as": "ল.সা.গু.(8,10,12) = 120। আটাইতকৈ ডাঙৰ 3-অংকৰ গুণিতক = 8 × 120 = 960।"
+      "en": "The number must be a multiple of LCM(8, 10, 12) = 120. The largest three-digit multiple is 8 x 120 = 960, because 9 x 120 = 1080 has four digits, and 900 is not a multiple of 8. So the answer is 960.",
+      "as": "সংখ্যাটো ল.সা.গু.(8, 10, 12) = 120 ৰ গুণিতক হ’ব লাগিব। আটাইতকৈ ডাঙৰ তিনি অংকৰ গুণিতক 8 x 120 = 960, কাৰণ 9 x 120 = 1080 চাৰি অংকৰ, আৰু 900, 8 ৰ গুণিতক নহয়। গতিকে উত্তৰটো 960।"
     }
   },
   {
@@ -487,8 +487,8 @@
     },
     "options": [
       {
-        "en": "8",
-        "as": "8"
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "12",
@@ -499,14 +499,14 @@
         "as": "32"
       },
       {
-        "en": "16",
-        "as": "16"
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Required number = HCF(245-5, 1029-5) = HCF(240,1024) = 16. Check: 245 = 16 × 15 + 5 and 1029 = 16 × 64 + 5.",
-      "as": "প্ৰয়োজনীয় সংখ্যা = গ.সা.গু.(245-5, 1029-5) = গ.সা.গু.(240,1024) = 16। পৰীক্ষা: 245 = 16 × 15 + 5 আৰু 1029 = 16 × 64 + 5।"
+      "en": "Subtract 5 from both numbers: 240 and 1024. The largest divisor of both is their HCF. 240 = 2 x 2 x 2 x 2 x 3 x 5 and 1024 = 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2 x 2, so the common power of 2 gives 16. So the answer is 16.",
+      "as": "দুয়োটা সংখ্যাৰপৰা 5 বিয়োগ কৰা: 240 আৰু 1024। দুয়োটাৰ আটাইতকৈ ডাঙৰ উৎপাদক গ.সা.উ.। 240 = 2 x 2 x 2 x 2 x 3 x 5 আৰু 1024 = 2 দহবাৰ, গতিকে 2 ৰ সাধাৰণ ঘাত 16। গতিকে উত্তৰটো 16।"
     }
   }
 ]
