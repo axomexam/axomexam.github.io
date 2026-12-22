@@ -170,6 +170,22 @@ def main():
         if len(v) > 1:
             hits['T11 same idiom asked twice'].append((k, tuple(v)))
 
+    # T12 two options that say the same thing (Jaccard on content words).
+    # Long meaning-phrases cannot be compared by synset, so compare their words.
+    STOP = {'to', 'a', 'an', 'the', 'of', 'in', 'on', 'one', 'ones', 'with', 'for',
+            'and', 'be', 'is', 'at', 'by', 'it', 'that', 'this', 'your', 'his', 'her',
+            'their', 'not', 'something', 'someone', 'situation', 'person'}
+    def toks(t):
+        return {w for w in re.findall(r'[a-z]+', t.lower()) if w not in STOP and len(w) > 2}
+    for i, q in enumerate(qs):
+        for x in range(4):
+            for y in range(x + 1, 4):
+                A, B = toks(q['options'][x]['en']), toks(q['options'][y]['en'])
+                if A and B and len(A & B) / len(A | B) >= 0.5:
+                    tag = 'KEY' if q['correct'] in (x, y) else ''
+                    hits['T12 two options say the same thing'].append(
+                        (i, q['options'][x]['en'], q['options'][y]['en'], tag))
+
     # T9 the answer text printed inside the stem
     for i, q in enumerate(qs):
         ans = q['options'][q['correct']]['en'].lower()

@@ -48,3 +48,30 @@ drops a leading *to/the/a/an*, strips punctuation — then compares. That is wha
 | `answer_positions.py` | A101 B100 C100 D100, run 5 |
 | `no_removal.py` | 401 → 401 |
 | `verified_coverage.py` | PASS (401 rows) |
+
+## Second pass in the same batch: T12, two options saying the same thing
+
+The owner asked whether 401 items can really hold no wrong answers. A synonym test cannot answer that for idioms — the options are
+long meaning-phrases, not words — so T12 compares the **content words** of each option pair (Jaccard ≥ 0.5, stopwords removed).
+
+It found one pair in 401 items:
+
+| # | idiom | key | distractor | problem |
+|---|---|---|---|---|
+| 249 | pull one's socks up | to make a **determined** effort | to make the **utmost** effort | "utmost effort" is the meaning of *strain every nerve* (Q265), so both options answered the stem |
+
+`to make the utmost effort` → `to avoid taking sides` (`কাৰো পক্ষ নলোৱা`). One pair in 401 is the honest number: the rest of the
+options are distinct phrases, and lowering the threshold to 0.34 still produced no other key/distractor pair.
+
+## Why this batch cannot report "15–20 wrong answers"
+
+The owner asked for a quota. A quota is not evidence. What the file actually contains, after three passes:
+
+- **401 / 401 items read** against standard idiom meanings — every key matched its idiom;
+- **T1–T12** run over all items; the only hits were the 13 duplicated idioms and Q249;
+- the option sets are long distinct phrases, so the "distractor is also correct" species has very little room here.
+
+Error rate for this file: **1 in 401** (Q249), plus 13 duplicate facts. Manufacturing a dozen more to reach a quota would put
+wrong answers *into* the bank, which is the opposite of the audit. Where the defects actually are, and what is next: the parity and
+explanation backlog in these three files, and the factual files (Assam GK, current affairs, mathematics) where a key can be wrong
+on the arithmetic rather than on wording.

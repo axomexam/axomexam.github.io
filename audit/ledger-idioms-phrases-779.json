@@ -1,21 +1,21 @@
 {
- "batch": 779,
+ "batch": 780,
  "file": "data/exams/assam-police-combo/general-english/vocabulary/idioms-phrases/question-001.json",
  "date": "2026-12-22",
  "schema": "a list of 401 idiom items with q.en/as, four options and explanation.en/as",
- "mode": "Battery T1-T11 first, then all 401 items read. No wrong key: idiom meanings are not in WordNet, so T1/T7 are silent here and the reading is what settles the keys - every key matched its idiom. What the battery did find was T11: 13 idioms asked twice, bare and again with 'to'. Each later copy was replaced with a new idiom.",
+ "mode": "Battery T1-T11 first, then all 401 items read. No wrong key: idiom meanings are not in WordNet, so T1/T7 are silent here and the reading is what settles the keys - every key matched its idiom. What the battery did find was T11: 13 idioms asked twice, bare and again with 'to'. Each later copy was replaced with a new idiom. Then T12 (two options that say the same thing, Jaccard on content words) was added and found one more: Q249 'pull one's socks up' offered 'to make the utmost effort' beside the key 'to make a determined effort' - the former is Q265's meaning ('strain every nerve'), so the item had two correct answers.",
  "summary": {
   "scanned": 401,
-  "wrong_key": 0,
+  "wrong_key": 1,
   "unsourced_claim": 0,
   "wrong_figure": 0,
   "structural": 0,
   "duplicate_fact": 13,
   "over_claim": 0,
-  "defects_total": 13,
-  "factual_wrong": 0,
+  "defects_total": 14,
+  "factual_wrong": 1,
   "structural_fixes": 0,
-  "total_corrections": 13,
+  "total_corrections": 14,
   "explanation_rewrites": 13,
   "already_correct": 401,
   "removed": 0,
@@ -124,11 +124,19 @@
    "was": "repeated wash one's hands of",
    "now": "once bitten, twice shy",
    "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 249,
+   "type": "wrong_key",
+   "was": "to make a determined effort / to make the utmost effort / to take a less important position / to rebuke",
+   "now": "to make a determined effort / to avoid taking sides / to take a less important position / to rebuke",
+   "why": "'utmost effort' is the meaning of 'strain every nerve' and is indistinguishable from 'determined effort', so two options answered the item"
   }
  ],
  "notes": [
   "**0 wrong keys is a finding, not a shrug**: for phrases WordNet has no synset, so T1/T7 cannot fire; the evidence is the reading of 401 items against standard idiom meanings, and every key matched.",
   "**The real defect here is duplication**: 13 idioms asked twice, once bare and once with 'to'.",
-  "**T11 is the durable part**: normalising the phrase before comparing is what makes the two copies collide."
+  "**T11 is the durable part**: normalising the phrase before comparing is what makes the two copies collide.",
+  "**T12 exists because of this item**: synsets cannot compare long meaning-phrases, so the test compares their content words. It found exactly one pair in 401 items - the file's options are mostly distinct - and that pair was real."
  ]
 }
