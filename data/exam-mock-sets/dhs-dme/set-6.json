@@ -59,26 +59,26 @@
       },
       "options": [
         {
-          "en": "Spread",
-          "as": "বিয়পোৱা"
+          "en": "Gather",
+          "as": "সংগ্ৰহ কৰা"
         },
         {
           "en": "Divide",
           "as": "ভাগ কৰা"
         },
         {
-          "en": "Gather",
-          "as": "সংগ্ৰহ কৰা"
+          "en": "Spread",
+          "as": "বিয়পোৱা"
         },
         {
           "en": "Throw",
           "as": "দলিওৱা"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "'Scatter' means to spread apart, so its antonym is 'gather'.",
-        "as": "'Scatter' ৰ অৰ্থ আঁতৰাই বিয়পোৱা, সেয়ে ইয়াৰ বিপৰীত 'gather'।"
+        "en": "To scatter is to throw things apart, so its opposite is to gather, while spread means much the same as scatter.",
+        "as": "Scatter মানে সিঁচৰতি কৰা, গতিকে বিপৰীত gather; spread ইয়াৰ সমাৰ্থক, সেয়ে উত্তৰটো Gather।"
       }
     },
     {
@@ -89,12 +89,12 @@
       },
       "options": [
         {
-          "en": "30",
-          "as": "30"
-        },
-        {
           "en": "28",
           "as": "28"
+        },
+        {
+          "en": "30",
+          "as": "30"
         },
         {
           "en": "32",
@@ -105,10 +105,10 @@
           "as": "26"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The numbers are 26, 28 and 30, so the largest is 30.",
-        "as": "সংখ্যাকেইটা 26, 28 আৰু 30, সেয়ে ডাঙৰটো 30।"
+        "en": "The three numbers are 26, 28 and 30, which add to 84, so the largest of them is 30. Check: 26 + 28 + 30 = 84.",
+        "as": "তিনিটা সংখ্যা 26, 28 আৰু 30; যোগফল 84, গতিকে আটাইতকৈ ডাঙৰটো 30। পৰীক্ষা কৰিলে 26 + 28 + 30 = 84 হয়; সংখ্যাবোৰ সমান দূৰত্বত।"
       }
     },
     {
@@ -123,22 +123,22 @@
           "as": "গোবি"
         },
         {
-          "en": "Thar",
-          "as": "থাৰ"
-        },
-        {
           "en": "Kalahari",
           "as": "কালাহাৰী"
+        },
+        {
+          "en": "Thar",
+          "as": "থাৰ"
         },
         {
           "en": "Sahara",
           "as": "ছাহাৰা"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The Thar Desert lies in the north-western part of India.",
-        "as": "থাৰ মৰুভূমি ভাৰতৰ উত্তৰ-পশ্চিম অংশত অৱস্থিত।"
+        "en": "The Thar Desert lies in Rajasthan and the north-west of India, so the answer is Thar. Kalahari and Sahara lie in Africa.",
+        "as": "থাৰ মৰুভূমি ৰাজস্থান আৰু ভাৰতৰ উত্তৰ-পশ্চিমত আছে; সেয়ে উত্তৰটো থাৰ। কালাহাৰী আৰু ছাহাৰা আফ্ৰিকাত; ভাৰতত থাৰেই মুখ্য।"
       }
     },
     {
@@ -153,52 +153,52 @@
           "as": "ইণ্টাৰনেট গতি বঢ়ায়"
         },
         {
-          "en": "Detects and removes malicious software",
-          "as": "ক্ষতিকাৰক ছফ্টৱেৰ চিনাক্ত আৰু আঁতৰ কৰে"
+          "en": "Plays music",
+          "as": "সংগীত বজায়"
         },
         {
           "en": "Edits photographs",
           "as": "ফটোগ্ৰাফ এডিট কৰে"
         },
         {
-          "en": "Plays music",
-          "as": "সংগীত বজায়"
+          "en": "Detects and removes malicious software",
+          "as": "ক্ষতিকাৰক ছফ্টৱেৰ চিনাক্ত আৰু আঁতৰ কৰে"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "An antivirus program detects and removes malicious software.",
-        "as": "এণ্টিভাইৰাছ প্ৰ'গ্ৰামে ক্ষতিকাৰক ছফ্টৱেৰ চিনাক্ত আৰু আঁতৰ কৰে।"
+        "en": "An antivirus scans files and removes malicious software, so the answer is detects and removes malicious software.",
+        "as": "এণ্টিভাইৰাছে ফাইল পৰীক্ষা কৰি ক্ষতিকাৰক ছফ্টৱেৰ আঁতৰ কৰে; সেয়ে উত্তৰটো সেয়াই।"
       }
     },
     {
       "id": "logical-reasoning-x089",
       "q": {
-        "en": "Five friends sit in a row. P is to the left of Q and R is to the right of Q. Who is in the middle?",
-        "as": "পাঁচজন বন্ধু এটা শাৰীত বহে। P, Q ৰ বাওঁফালে আৰু R, Q ৰ সোঁফালে। মাজত কোন?"
+        "en": "Five friends sit in a row. P is second from the left and R is second from the right. Q sits between P and R. Who is in the middle?",
+        "as": "পাঁচজন বন্ধু শাৰীত বহে। P বাওঁফালৰ পৰা দ্বিতীয় আৰু R সোঁফালৰ পৰা দ্বিতীয়। Q এ P আৰু R ৰ মাজত বহে। মাজত কোন?"
       },
       "options": [
         {
-          "en": "R",
-          "as": "R"
+          "en": "Q",
+          "as": "Q (কিউ)"
         },
         {
           "en": "Cannot be determined",
           "as": "নিৰ্ণয় কৰিব নোৱাৰি"
         },
         {
-          "en": "Q",
-          "as": "Q"
+          "en": "R",
+          "as": "R (ৰবি)"
         },
         {
           "en": "P",
-          "as": "P"
+          "as": "P (পি)"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "With P on the left and R on the right, Q is between them.",
-        "as": "P বাওঁফালে আৰু R সোঁফালে হ'লে Q তেওঁলোকৰ মাজত।"
+        "en": "P is in seat 2 and R in seat 4, so Q, who sits between them, is in the middle seat 3. The other two friends sit at the ends.",
+        "as": "P দ্বিতীয় আসনত আৰু R চতুৰ্থত, গতিকে তেওঁলোকৰ মাজত বহা Q তৃতীয় অৰ্থাৎ মাজৰ আসনত। বাকী দুজন বন্ধু দুই মূৰত বহে।"
       }
     },
     {
@@ -213,22 +213,22 @@
           "as": "অতি বিপজ্জনক"
         },
         {
-          "en": "Extremely large",
-          "as": "অতি ডাঙৰ"
+          "en": "Lasting for a very short time",
+          "as": "অতি কম সময়ৰ বাবে টিকা"
         },
         {
           "en": "Very beautiful",
           "as": "অতি ধুনীয়া"
         },
         {
-          "en": "Lasting for a very short time",
-          "as": "অতি কম সময়ৰ বাবে টিকা"
+          "en": "Extremely large",
+          "as": "অতি ডাঙৰ"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "'Ephemeral' means lasting for a very short time.",
-        "as": "'ephemeral' ৰ অৰ্থ অতি কম সময়ৰ বাবে টিকা।"
+        "en": "Ephemeral things last only a very short time, like a mayfly, so the answer is lasting for a very short time.",
+        "as": "Ephemeral মানে অতি কম সময়ৰ বাবে থকা, গতিকে উত্তৰটো অতি কম সময়ৰ বাবে টিকা। ইয়াৰ জীৱন অতি চুটি, যেনে মাছিৰ জীৱন।"
       }
     },
     {
@@ -239,26 +239,26 @@
       },
       "options": [
         {
-          "en": "Gujarat",
-          "as": "গুজৰাট"
+          "en": "Maharashtra",
+          "as": "মহাৰাষ্ট্ৰ"
         },
         {
           "en": "Rajasthan",
           "as": "ৰাজস্থান"
         },
         {
-          "en": "Maharashtra",
-          "as": "মহাৰাষ্ট্ৰ"
+          "en": "Gujarat",
+          "as": "গুজৰাট"
         },
         {
           "en": "Madhya Pradesh",
           "as": "মধ্য প্ৰদেশ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The Statue of Unity is located in Gujarat.",
-        "as": "ষ্টেচু অৱ ইউনিটি গুজৰাটত অৱস্থিত।"
+        "en": "The Statue of Unity stands at Kevadiya in Gujarat, so the answer is Gujarat. Rajasthan, Maharashtra and Madhya Pradesh do not have it.",
+        "as": "একতাৰ মূৰ্তি গুজৰাটৰ খেৱাডিয়াত আছে; সেয়ে উত্তৰটো গুজৰাট। বাকী তিনিখন ৰাজ্যত এই মূৰ্তি নাই, ই গুজৰাটত।"
       }
     },
     {
@@ -273,22 +273,22 @@
           "as": "বৰ ধৃষ্ট"
         },
         {
-          "en": "Very careful about detail",
-          "as": "বিতং বিষয়ত অতি যত্নবান"
+          "en": "Very fast",
+          "as": "অতি দ্ৰুত"
         },
         {
           "en": "Careless",
           "as": "অমনোযোগী"
         },
         {
-          "en": "Very fast",
-          "as": "অতি দ্ৰুত"
+          "en": "Very careful about detail",
+          "as": "বিতং বিষয়ত অতি যত্নবান"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "'Meticulous' means showing great attention to detail.",
-        "as": "'meticulous' ৰ অৰ্থ বিতং বিষয়ত অতিশয় মনোযোগ দিয়া।"
+        "en": "Meticulous means showing great care about small details, so the answer is very careful about detail.",
+        "as": "Meticulous মানে সূক্ষ্ম বিষয়ত অতি যত্ন লোৱা; সেয়ে উত্তৰটো বিতং বিষয়ত অতি যত্নবান। Careless ইয়াৰ বিপৰীত।"
       }
     },
     {
@@ -299,12 +299,12 @@
       },
       "options": [
         {
-          "en": "32",
-          "as": "32"
-        },
-        {
           "en": "30",
           "as": "30"
+        },
+        {
+          "en": "32",
+          "as": "32"
         },
         {
           "en": "35",
@@ -315,10 +315,10 @@
           "as": "28"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Sum = 120, and 120/4 = 30.",
-        "as": "যোগফল = 120, আৰু 120/4 = 30।"
+        "en": "Sum = 15 + 25 + 35 + 45 = 120, and 120/4 = 30, so the answer is 30. The middle value is the average of these four.",
+        "as": "যোগফল = 15 + 25 + 35 + 45 = 120, আৰু 120/4 = 30; সেয়ে উত্তৰটো 30। চাৰিটা মানৰ মাজৰ মানেই গড়; যোগফল 120।"
       }
     },
     {
@@ -333,22 +333,22 @@
           "as": "19"
         },
         {
-          "en": "22",
-          "as": "22"
+          "en": "20",
+          "as": "20"
         },
         {
           "en": "21",
           "as": "21"
         },
         {
-          "en": "20",
-          "as": "20"
+          "en": "22",
+          "as": "22"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "New sum = 108 + 32 = 140 over 7, giving 20.",
-        "as": "নতুন যোগফল = 108 + 32 = 140, 7 ৰ ওপৰত, সেয়ে 20।"
+        "en": "The first six total 6 × 18 = 108, and (108 + 32)/7 = 20, so the answer is 20. Adding a value above the mean raises the average.",
+        "as": "প্ৰথম ছটাৰ যোগফল 6 × 18 = 108, আৰু (108 + 32)/7 = 20; সেয়ে উত্তৰটো 20। গড়তকৈ বেছি মান যোগ কৰিলে গড় বাঢ়ে।"
       }
     },
     {
@@ -363,22 +363,22 @@
           "as": "1298"
         },
         {
+          "en": "A1B2",
+          "as": "A1B2 (আখৰ-সংখ্যা)"
+        },
+        {
           "en": "1011",
           "as": "1011"
         },
         {
-          "en": "A1B2",
-          "as": "A1B2"
-        },
-        {
           "en": "XYZ",
-          "as": "XYZ"
+          "as": "XYZ (আক্ষৰিক)"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "1011 uses only the digits 0 and 1, so it is a binary number.",
-        "as": "1011 য়ে কেৱল 0 আৰু 1 অংক ব্যৱহাৰ কৰে, সেয়ে ই দ্বি-আধাৰ সংখ্যা।"
+        "en": "1011 uses only 0 and 1, while 1298 has 9 and 8 and A1B2 has letters, so the answer is 1011. A binary number never uses digits above one.",
+        "as": "1011 ত কেৱল 0 আৰু 1 আছে; 1298 ত 9 আৰু 8, A1B2 ত আখৰ আছে; সেয়ে উত্তৰটো 1011। বাইনাৰী সংখ্যাত 1 তকৈ ডাঙৰ অংক নাথাকে।"
       }
     },
     {
@@ -393,22 +393,22 @@
           "as": "চাকি জ্বলোৱা"
         },
         {
-          "en": "To study late into the night",
-          "as": "ৰাতি বহুপৰিয়ালৈকে পঢ়া"
+          "en": "To waste money",
+          "as": "ধন নষ্ট কৰা"
         },
         {
           "en": "To sleep early",
           "as": "সোনকালে শোৱা"
         },
         {
-          "en": "To waste money",
-          "as": "ধন নষ্ট কৰা"
+          "en": "To study late into the night",
+          "as": "ৰাতি বহুপৰিয়ালৈকে পঢ়া"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "'To burn the midnight oil' means to work or study late into the night.",
-        "as": "'to burn the midnight oil' ৰ অৰ্থ ৰাতি বহুপৰিয়ালৈকে কাম বা পঢ়া।"
+        "en": "Burning the midnight oil means working or studying late into the night, so the answer is to study late into the night.",
+        "as": "Burn the midnight oil মানে ৰাতি দেৰিলৈকে পঢ়া বা কাম কৰা; সেয়ে উত্তৰটো ৰাতি বহুপৰিয়ালৈকে পঢ়া। ই কেৱল পঢ়া বা কামৰ বাবে ব্যৱহাৰ হয়।"
       }
     },
     {
@@ -419,8 +419,8 @@
       },
       "options": [
         {
-          "en": "10",
-          "as": "10"
+          "en": "13",
+          "as": "13"
         },
         {
           "en": "11",
@@ -431,30 +431,30 @@
           "as": "12"
         },
         {
-          "en": "13",
-          "as": "13"
+          "en": "10",
+          "as": "10"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "This is the Fibonacci series, and 5 + 8 = 13.",
-        "as": "এইটো ফিব'নাচি শৃংখলা, আৰু 5 + 8 = 13।"
+        "en": "Each term is the sum of the two before it, so 5 + 8 = 13 and the answer is 13. 1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5 and 3 + 5 = 8.",
+        "as": "প্ৰতিটো পদ তাৰ আগৰ দুটাৰ যোগফল, গতিকে 5 + 8 = 13; উত্তৰটো 13। 1 + 1 = 2, 1 + 2 = 3, 2 + 3 = 5, 3 + 5 = 8।"
       }
     },
     {
       "id": "general-knowledge-x129",
       "q": {
-        "en": "Which Assamese language writer is known as 'Biswa Kabi'?",
-        "as": "কোনজন অসমীয়া সাহিত্যিক 'বিশ্ব কবি' নামেৰে জনা যায়?"
+        "en": "Who is the author of 'Gitanjali'?",
+        "as": "'গীতাঞ্জলি' ৰ ৰচয়িতা কোন?"
       },
       "options": [
         {
-          "en": "Rabindranath Tagore",
-          "as": "ৰবীন্দ্ৰনাথ ঠাকুৰ"
-        },
-        {
           "en": "Lakshminath Bezbaroa",
           "as": "লক্ষ্মীনাথ বেজবৰুৱা"
+        },
+        {
+          "en": "Rabindranath Tagore",
+          "as": "ৰবীন্দ্ৰনাথ ঠাকুৰ"
         },
         {
           "en": "Jyoti Prasad Agarwala",
@@ -465,10 +465,10 @@
           "as": "হেম বৰুৱা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Rabindranath Tagore is known as 'Biswa Kabi'.",
-        "as": "ৰবীন্দ্ৰনাথ ঠাকুৰক 'বিশ্ব কবি' বুলি জনা যায়।"
+        "en": "Gitanjali is the poetry collection that won Tagore the Nobel Prize, so the answer is Rabindranath Tagore.",
+        "as": "গীতাঞ্জলিৰ বাবে ৰবীন্দ্ৰনাথ ঠাকুৰে নোবেল বঁটা পাইছিল; সেয়ে উত্তৰটো ৰবীন্দ্ৰনাথ ঠাকুৰ। তেওঁ বাংলা সাহিত্যৰ কবি।"
       }
     },
     {
@@ -479,26 +479,26 @@
       },
       "options": [
         {
-          "en": "was",
-          "as": "was"
+          "en": "were",
+          "as": "were (ৱেৰ)"
         },
         {
           "en": "are",
-          "as": "are"
+          "as": "are (আৰ)"
         },
         {
-          "en": "were",
-          "as": "were"
+          "en": "was",
+          "as": "was (ৱাজ)"
         },
         {
           "en": "have",
-          "as": "have"
+          "as": "have (হেভ)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "'Neither of' takes a singular verb.",
-        "as": "'neither of' ৰ সৈতে একবচন ক্ৰিয়া ব্যৱহাৰ হয়।"
+        "en": "Neither of the boys is singular, so it takes the singular verb was, and the answer is was. 'Neither of' is followed by a singular verb.",
+        "as": "Neither of the boys একবচন, গতিকে একবচন ক্ৰিয়া was লাগে; উত্তৰটো was। Neither of ৰ পিছত একবচন ক্ৰিয়া আহে।"
       }
     },
     {
@@ -513,22 +513,22 @@
           "as": "13"
         },
         {
-          "en": "16",
-          "as": "16"
+          "en": "15",
+          "as": "15"
         },
         {
           "en": "14",
           "as": "14"
         },
         {
-          "en": "15",
-          "as": "15"
+          "en": "16",
+          "as": "16"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "2500 = 17 x 147 + 1, so 16 must be added.",
-        "as": "2500 = 17 x 147 + 1, সেয়ে 16 যোগ কৰিব লাগিব।"
+        "en": "2500 = 17 × 147 + 1, so 16 more is needed to reach 17 × 148 = 2516, the answer is 16. 2516 is the next multiple of 17 above 2500.",
+        "as": "2500 = 17 × 147 + 1, গতিকে 17 × 148 = 2516 লৈ যাবলৈ 16 যোগ কৰিব লাগে; উত্তৰটো 16। 2516 হ'ল 2500 ৰ পিছৰ 17 ৰ গুণিতক।"
       }
     },
     {
@@ -539,12 +539,12 @@
       },
       "options": [
         {
-          "en": "72 per cent",
-          "as": "72 শতাংশ"
-        },
-        {
           "en": "75 per cent",
           "as": "75 শতাংশ"
+        },
+        {
+          "en": "72 per cent",
+          "as": "72 শতাংশ"
         },
         {
           "en": "80 per cent",
@@ -555,10 +555,10 @@
           "as": "70 শতাংশ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "450/600 x 100 = 75 per cent.",
-        "as": "450/600 x 100 = 75 শতাংশ।"
+        "en": "450/600 × 100 = 75 per cent, so the answer is 75 per cent. The remaining 150 marks were not scored. A score of 450 out of 600 is three quarters of the paper.",
+        "as": "450/600 × 100 = 75 শতাংশ; সেয়ে উত্তৰটো 75 শতাংশ। বাকী 150 নম্বৰ তেওঁ পোৱা নাই; 600 ৰ চাৰিভাগৰ তিনিভাগ।"
       }
     },
     {
@@ -587,8 +587,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Magh Bihu, also called Bhogali Bihu, marks the harvesting season.",
-        "as": "মাঘ বিহু, যাৰ আন নাম ভোগালী বিহু, শস্য চপোৱাৰ সময়ত পালন কৰা হয়।"
+        "en": "Magh Bihu, also called Bhogali Bihu, is celebrated after the harvest in the month of Magh, so the answer is Magh Bihu.",
+        "as": "মাঘ বিহু বা ভোগালী বিহু মাঘ মাহত শস্য চপোৱাৰ পিছত পালন কৰা হয়; সেয়ে উত্তৰটো মাঘ বিহু। ই ভোগালী বিহু নামেৰেও জনা যায়।"
       }
     },
     {
@@ -599,26 +599,26 @@
       },
       "options": [
         {
-          "en": "Seven",
-          "as": "সাতটা"
+          "en": "Eight",
+          "as": "আঠটা"
         },
         {
           "en": "Six",
           "as": "ছটা"
         },
         {
-          "en": "Eight",
-          "as": "আঠটা"
+          "en": "Seven",
+          "as": "সাতটা"
         },
         {
           "en": "Five",
           "as": "পাঁচটা"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "A rainbow has seven colours.",
-        "as": "ৰামধেনুত সাতটা ৰং থাকে।"
+        "en": "A rainbow shows violet, indigo, blue, green, yellow, orange and red, that is seven colours. Newton showed that white light splits into these colours.",
+        "as": "ৰামধেনুত বেঙুনীয়া, নীলা, সেউজীয়া, হালধীয়া, কমলা আৰু ৰঙা — মুঠ সাতটা ৰং দেখা যায়। নিউটনে দেখুৱাইছিল বগা পোহৰে এই ৰঙত ভাগ হয়।"
       }
     },
     {
@@ -647,24 +647,24 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The movements cancel out, returning him to the start.",
-        "as": "গতিবোৰ কাটাকটি যায়, তেওঁ আৰম্ভণি বিন্দুলৈ ঘূৰি আহে।"
+        "en": "2 km east and 2 km west cancel, and 2 km north and 2 km south cancel, so he is at the starting point.",
+        "as": "2 কিমি পূৱ আৰু 2 কিমি পশ্চিম কটাকটি যায়, 2 কিমি উত্তৰ আৰু 2 কিমি দক্ষিণো; সেয়ে তেওঁ আৰম্ভণি বিন্দুত।"
       }
     },
     {
       "id": "logical-reasoning-x016",
       "q": {
-        "en": "Which one is different: eye, ear, nose, glove?",
-        "as": "কোনটো বেলেগ: চকু, কাণ, নাক, গ্লাভছ?"
+        "en": "Which one is different?",
+        "as": "কোনটো বেলেগ?"
       },
       "options": [
         {
-          "en": "Nose",
-          "as": "নাক"
-        },
-        {
           "en": "Glove",
           "as": "গ্লাভছ"
+        },
+        {
+          "en": "Nose",
+          "as": "নাক"
         },
         {
           "en": "Eye",
@@ -675,10 +675,10 @@
           "as": "কাণ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "A glove is worn while the others are sense organs.",
-        "as": "গ্লাভছ পিন্ধা হয়, আনবোৰ ইন্দ্ৰিয় অংগ।"
+        "en": "Eye, ear and nose are sense organs, while a glove is worn on the hand, so the different one is Glove.",
+        "as": "চকু, কাণ আৰু নাক ইন্দ্ৰিয়; গ্লাভছ হাতত পিন্ধা বস্তু; সেয়ে বেলেগটো Glove। চকু, কাণ, নাক — তিনিও ইন্দ্ৰিয়।"
       }
     },
     {
@@ -693,22 +693,22 @@
           "as": "24"
         },
         {
-          "en": "48",
-          "as": "48"
-        },
-        {
           "en": "36",
           "as": "36"
+        },
+        {
+          "en": "48",
+          "as": "48"
         },
         {
           "en": "54",
           "as": "54"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The LCM of 12 and 18 is 36.",
-        "as": "12 আৰু 18 ৰ ল.সা.গু. 36।"
+        "en": "12 = 2² × 3 and 18 = 2 × 3², so the LCM is 2² × 3² = 36, the answer. 36 is the smallest number that both 12 and 18 divide.",
+        "as": "12 = 2² × 3 আৰু 18 = 2 × 3², গতিকে ল.সা.গু. = 2² × 3² = 36। 12 আৰু 18 ৰ প্ৰতিটোৱে 36 ক ভাগ কৰে; 36 আটাইতকৈ সৰু।"
       }
     },
     {
@@ -727,48 +727,48 @@
           "as": "এণ্টিভাইৰাছ ইনষ্টল কৰা"
         },
         {
-          "en": "Scanning a document",
-          "as": "দস্তাবেজ স্কেন কৰা"
-        },
-        {
           "en": "Tricking users into revealing personal information",
           "as": "ব্যক্তিগত তথ্য প্ৰকাশ কৰাবলৈ ব্যৱহাৰকাৰীক ঠগাই দিয়া"
+        },
+        {
+          "en": "Scanning a document",
+          "as": "দস্তাবেজ স্কেন কৰা"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Phishing tricks users into revealing personal information.",
-        "as": "ফিছিঙে ব্যক্তিগত তথ্য প্ৰকাশ কৰাবলৈ ব্যৱহাৰকাৰীক ঠগায়।"
+        "en": "Phishing is a fake message that tricks a user into giving personal information, so the answer is tricking users.",
+        "as": "ফিচিঙে ভুৱা বাৰ্তাৰে ব্যৱহাৰকাৰীক ঠগাই ব্যক্তিগত তথ্য লয়; সেয়ে উত্তৰটো সেয়াই।"
       }
     },
     {
       "id": "elementary-mathematics-x036",
       "q": {
-        "en": "What sum of money will amount to Rs 1210 in 2 years at 10 per cent compound interest?",
-        "as": "বছৰি 10 শতাংশ চক্ৰবৃদ্ধি সুতত কিমান ধনে 2 বছৰত 1210 টকা হব?"
+        "en": "What sum of money will amount to Rs 605 in 2 years at 10 per cent compound interest?",
+        "as": "10 শতাংশ চক্ৰবৃদ্ধি সুদত 2 বছৰত 605 টকা হ'বলৈ কিমান মূলধন লাগিব?"
       },
       "options": [
         {
-          "en": "Rs 1150",
-          "as": "1150 টকা"
+          "en": "Rs 525",
+          "as": "525 টকা"
         },
         {
-          "en": "Rs 1050",
-          "as": "1050 টকা"
+          "en": "Rs 550",
+          "as": "550 টকা"
         },
         {
-          "en": "Rs 1100",
-          "as": "1100 টকা"
+          "en": "Rs 480",
+          "as": "480 টকা"
         },
         {
-          "en": "Rs 1000",
-          "as": "1000 টকা"
+          "en": "Rs 500",
+          "as": "500 টকা"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "Principal = 1210/1.21 = Rs 1000.",
-        "as": "মূলধন = 1210/1.21 = 1000 টকা।"
+        "en": "605 = P × 1.1 × 1.1 = 1.21P, so P = 605/1.21 = Rs 500, the answer. Interest of Rs 105 over two years confirms the rate.",
+        "as": "605 = P × 1.1 × 1.1 = 1.21P, গতিকে P = 605/1.21 = 500 টকা। দুই বছৰত সুদ 105 টকা হয়; 500 ৰ 10 শতাংশ = 50, দ্বিতীয় বছৰত 55।"
       }
     },
     {
@@ -797,8 +797,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The Davis Cup is an international tennis competition.",
-        "as": "ডেভিছ কাপ এটা আন্তৰ্জাতিক টেনিছ প্ৰতিযোগিতা।"
+        "en": "The Davis Cup is a men's international team competition in tennis, so the answer is Tennis. Cricket has the Ashes and hockey the Azlan Shah Cup.",
+        "as": "ডেভিছ কাপ পুৰুষৰ আন্তৰ্জাতিক টেনিছ দলীয় প্ৰতিযোগিতা; সেয়ে উত্তৰটো টেনিছ। ক্ৰিকেটত এছেছ আৰু হকীত আজলান শ্বাহ কাপ।"
       }
     },
     {
@@ -809,12 +809,12 @@
       },
       "options": [
         {
-          "en": "Hard disk",
-          "as": "হাৰ্ড ডিস্ক"
-        },
-        {
           "en": "Cache",
           "as": "কেশ"
+        },
+        {
+          "en": "Hard disk",
+          "as": "হাৰ্ড ডিস্ক"
         },
         {
           "en": "RAM",
@@ -825,10 +825,10 @@
           "as": "ৰেজিষ্টাৰ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A hard disk stores data permanently.",
-        "as": "হাৰ্ড ডিস্কে তথ্য স্থায়ীভাৱে সঞ্চয় কৰে।"
+        "en": "A hard disk keeps its data when the power is off, while RAM, cache and registers lose it, so the answer is Hard disk.",
+        "as": "বিদ্যুৎ বন্ধ হ'লেও হাৰ্ড ডিস্কত তথ্য থাকে; RAM, কেশ আৰু ৰেজিষ্টাৰে হেৰুৱায়; সেয়ে উত্তৰটো হাৰ্ড ডিস্ক।"
       }
     },
     {
@@ -847,18 +847,18 @@
           "as": "চাৰিখন"
         },
         {
-          "en": "Five",
-          "as": "পাঁচখন"
-        },
-        {
           "en": "Six",
           "as": "ছখন"
+        },
+        {
+          "en": "Five",
+          "as": "পাঁচখন"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Nobel Prizes are awarded in six fields, including Economic Sciences.",
-        "as": "অৰ্থনীতি বিজ্ঞানকে ধৰি ছখন ক্ষেত্ৰত নবেল বঁটা প্ৰদান কৰা হয়।"
+        "en": "The Nobel Prizes are given in physics, chemistry, medicine, literature, peace and economics, six fields.",
+        "as": "নোবেল বঁটা পদাৰ্থ, ৰসায়ন, চিকিৎসা, সাহিত্য, শান্তি আৰু অৰ্থনীতি — ছখন ক্ষেত্ৰত দিয়া হয়। অৰ্থনীতি 1968 চনৰ পৰা যোগ হয়।"
       }
     },
     {
@@ -887,8 +887,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Hydrophobia is the fear of water.",
-        "as": "জলভীতি পানীৰ ভয়।"
+        "en": "Hydrophobia joins hydro, water, with phobia, fear, so the answer is Hydrophobia. Claustrophobia is the fear of closed spaces.",
+        "as": "Hydrophobia ত hydro মানে পানী আৰু phobia মানে ভয়; সেয়ে উত্তৰটো Hydrophobia।"
       }
     },
     {
@@ -899,26 +899,26 @@
       },
       "options": [
         {
-          "en": "Nepal",
-          "as": "নেপাল"
+          "en": "Burma",
+          "as": "বাৰ্মা"
         },
         {
           "en": "Tibet",
           "as": "তিব্বত"
         },
         {
-          "en": "Burma",
-          "as": "বাৰ্মা"
+          "en": "Nepal",
+          "as": "নেপাল"
         },
         {
           "en": "Bhutan",
           "as": "ভূটান"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The Treaty of Yandabo was signed between the British and Burma in 1826.",
-        "as": "1826 চনত য়াণ্ডাবু সন্ধি ব্ৰিটিছ আৰু বাৰ্মাৰ মাজত স্বাক্ষৰিত হৈছিল।"
+        "en": "The Treaty of Yandabo was signed in 1826 after the First Anglo-Burmese War, so the answer is Burma. Burma lost Assam and other territories to the British.",
+        "as": "প্ৰথম ইংৰাজ-বাৰ্মা যুদ্ধৰ পিছত 1826 চনত য়াণ্ডাবু সন্ধি স্বাক্ষৰিত হয়; সেয়ে উত্তৰটো বাৰ্মা। বাৰ্মাই অসম আদি অঞ্চল ইংৰাজক এৰি দিছিল।"
       }
     },
     {
@@ -947,15 +947,15 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The middle position of 11 is (11+1)/2 = 6.",
-        "as": "11 ৰ মাজৰ স্থান (11+1)/2 = 6।"
+        "en": "The middle position is (11 + 1)/2 = 6, so the sixth person from the left is in the middle.",
+        "as": "মাজৰ স্থান = (11 + 1)/2 = 6, গতিকে বাওঁফালৰ পৰা ষষ্ঠজন মাজত থাকে। এঘাৰজনৰ মাজত ষষ্ঠজন মাজত পৰে; দুয়োকাষে পাঁচজন।"
       }
     },
     {
       "id": "general-knowledge-x024",
       "q": {
-        "en": "Which Assamese social reformer established the 'Assam Association'?",
-        "as": "কোন অসমীয়া সমাজ সংস্কাৰকে 'অসম এছ'চিয়েচন' প্ৰতিষ্ঠা কৰিছিল?"
+        "en": "Which Assamese scholar is known as the first graduate from upper Assam?",
+        "as": "কোন অসমীয়া পণ্ডিতক ঊজনী অসমৰ প্ৰথম স্নাতক বুলি জনা যায়?"
       },
       "options": [
         {
@@ -977,8 +977,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Jagannath Barooah established the Assam Association.",
-        "as": "জগন্নাথ বৰুৱাই অসম এছ'চিয়েচন প্ৰতিষ্ঠা কৰিছিল।"
+        "en": "Jagannath Barooah of Jorhat is known as the first graduate from upper Assam, so the answer is him. He was born at Rajhauli in Jorhat in 1851.",
+        "as": "যোৰহাটৰ জগন্নাথ বৰুৱাক ঊজনী অসমৰ প্ৰথম স্নাতক বুলি জনা যায়; সেয়ে উত্তৰটো তেওঁ। তেওঁ 1851 চনত যোৰহাটত জন্মিছিল।"
       }
     },
     {
@@ -989,8 +989,8 @@
       },
       "options": [
         {
-          "en": "To be in low spirits",
-          "as": "মনত হতাশাত থকা"
+          "en": "To be very busy",
+          "as": "অতি ব্যস্ত হোৱা"
         },
         {
           "en": "To be very happy",
@@ -1001,14 +1001,14 @@
           "as": "বিপদত থকা"
         },
         {
-          "en": "To be very busy",
-          "as": "অতি ব্যস্ত হোৱা"
+          "en": "To be in low spirits",
+          "as": "মনত হতাশাত থকা"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "'To be in the doldrums' means to be in a state of low spirits.",
-        "as": "'to be in the doldrums' ৰ অৰ্থ মনত হতাশাত থকা।"
+        "en": "To be in the doldrums means to feel low and without energy, so the answer is to be in low spirits. The word comes from the calm belt near the equator.",
+        "as": "In the doldrums মানে মনত হতাশা আৰু উৎসাহহীন অৱস্থা; সেয়ে উত্তৰটো মনত হতাশাত থকা। শব্দটো বিষুৱৰেখাৰ শান্ত অঞ্চলৰ পৰা আহিছে।"
       }
     },
     {
@@ -1037,8 +1037,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "The currency of Japan is the yen.",
-        "as": "জাপানৰ মুদ্ৰা য়েন।"
+        "en": "Japan uses the yen, while the won belongs to Korea and the yuan to China, so the answer is Yen. The ringgit belongs to Malaysia, not Japan.",
+        "as": "জাপানৰ মুদ্ৰা য়েন; ৱন কোৰিয়াৰ আৰু য়ুৱান চীনৰ; সেয়ে উত্তৰটো য়েন। ৰিংগিট মালয়েছিয়াৰ মুদ্ৰা; য়ুৱান চীনৰ।"
       }
     },
     {
@@ -1049,12 +1049,12 @@
       },
       "options": [
         {
-          "en": "4 days",
-          "as": "4 দিন"
-        },
-        {
           "en": "3 days",
           "as": "3 দিন"
+        },
+        {
+          "en": "4 days",
+          "as": "4 দিন"
         },
         {
           "en": "6 days",
@@ -1065,17 +1065,17 @@
           "as": "5 দিন"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Solving the equations gives 1 man = 2 boys, and the work takes 4 days.",
-        "as": "সমীকৰণ সমাধান কৰিলে 1 মানুহ = 2 ল'ৰা পোৱা যায়, আৰু কামটো 4 দিনত হয়।"
+        "en": "From the two equations one man does the work of two boys, and the job is 200 boy-days, so 50 boy-days a day gives 4 days.",
+        "as": "দুয়ো সমীকৰণৰ পৰা এজন মানুহ = দুজন লৰা, আৰু কাম 200 লৰা-দিন; দিনে 50 লৰা-দিনেৰে 4 দিন লাগে। দুয়ো সমীকৰণ মিলাই এজন মানুহ = দুজন লৰা পোৱা যায়।"
       }
     },
     {
       "id": "logical-reasoning-x050",
       "q": {
         "en": "A clock shows 6 o'clock. If the hour hand points north, which direction does the minute hand point?",
-        "as": "এটা ঘড়ীত 6 বাজিছে। ঘণ্টা কাঁটাই উত্তৰলৈ দেখুৱালে মিনিট কাঁটাই কোন দিশলৈ দেখুৱাব?"
+        "as": "এটা ঘড়ীত 6 বজা দেখুৱাইছে। যদি ঘণ্টাৰ কাঁইডাল উত্তৰলৈ দেখুৱায়, মিনিটৰ কাঁইডালে কোন দিশলৈ দেখুৱায়?"
       },
       "options": [
         {
@@ -1083,12 +1083,12 @@
           "as": "পশ্চিম"
         },
         {
-          "en": "South",
-          "as": "দক্ষিণ"
-        },
-        {
           "en": "North",
           "as": "উত্তৰ"
+        },
+        {
+          "en": "South",
+          "as": "দক্ষিণ"
         },
         {
           "en": "East",
@@ -1097,8 +1097,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "At 6 o'clock both hands point in the same direction.",
-        "as": "6 বজাত দুয়ো কাঁটা একে দিশলৈ দেখুৱায়।"
+        "en": "At 6 o'clock the hour hand is at 6 and the minute hand at 12, so they point opposite ways, and the minute hand points south.",
+        "as": "6 বজাত ঘণ্টাৰ কাঁইডাল 6 ত আৰু মিনিটৰ কাঁইডাল 12 ত থাকে, অৰ্থাৎ বিপৰীত দিশত; ঘণ্টাৰ কাঁইডাল উত্তৰে হ'লে মিনিটৰ কাঁইডাল দক্ষিণে।"
       }
     },
     {
@@ -1109,8 +1109,8 @@
       },
       "options": [
         {
-          "en": "an",
-          "as": "an"
+          "en": "a",
+          "as": "a (এ)"
         },
         {
           "en": "no article",
@@ -1118,24 +1118,24 @@
         },
         {
           "en": "the",
-          "as": "the"
+          "as": "the (দ্য)"
         },
         {
-          "en": "a",
-          "as": "a"
+          "en": "an",
+          "as": "an (এন)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "'Honest' begins with a vowel sound, so 'an' is used.",
-        "as": "'honest' স্বৰ ধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়।"
+        "en": "Honest begins with a vowel sound, so the article is an, and the answer is an. 'A' would be wrong before a vowel sound.",
+        "as": "Honest ৰ উচ্চাৰণ স্বৰধ্বনিৰে আৰম্ভ হয়, গতিকে an লাগে; উত্তৰটো an। স্বৰধ্বনিৰ আগত a নহয়, an লাগে; ইয়াত honest স্বৰধ্বনিৰে আৰম্ভ।"
       }
     },
     {
       "id": "general-knowledge-x007",
       "q": {
-        "en": "The oath of office to the President of India is administered by whom?",
-        "as": "ভাৰতৰ ৰাষ্ট্ৰপতিক শপত কে গ্ৰহণ কৰায়?"
+        "en": "Who presides over the sittings of the Lok Sabha?",
+        "as": "লোকসভাৰ অধিৱেশনত সভাপতিত্ব কোনে কৰে?"
       },
       "options": [
         {
@@ -1155,10 +1155,10 @@
           "as": "উপ-ৰাষ্ট্ৰপতিয়ে"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The Chief Justice of India administers the oath to the President.",
-        "as": "ভাৰতৰ প্ৰধান বিচাৰপতিয়ে ৰাষ্ট্ৰপতিক শপত গ্ৰহণ কৰায়।"
+        "en": "The Speaker is the presiding officer of the Lok Sabha and presides over its sittings, so the answer is The Speaker.",
+        "as": "অধ্যক্ষ লোকসভাৰ প্ৰিসাইডিং অফিচাৰ আৰু অধিৱেশনত সভাপতিত্ব কৰে; সেয়ে উত্তৰটো The Speaker।"
       }
     },
     {
@@ -1173,22 +1173,22 @@
           "as": "সুভাষ চন্দ্ৰ বসু"
         },
         {
-          "en": "Jawaharlal Nehru",
-          "as": "জৱাহৰলাল নেহৰু"
+          "en": "Mahatma Gandhi",
+          "as": "মহাত্মা গান্ধী"
         },
         {
           "en": "Sardar Patel",
           "as": "সৰ্দাৰ পেটেল"
         },
         {
-          "en": "Mahatma Gandhi",
-          "as": "মহাত্মা গান্ধী"
+          "en": "Jawaharlal Nehru",
+          "as": "জৱাহৰলাল নেহৰু"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Mahatma Gandhi led the Dandi March in 1930.",
-        "as": "মহাত্মা গান্ধীয়ে 1930 চনত ডাণ্ডী যাত্ৰাৰ নেতৃত্ব দিছিল।"
+        "en": "Gandhi walked from Sabarmati to Dandi in 1930 to make salt, so the answer is Mahatma Gandhi. The march covered about 385 km in 24 days.",
+        "as": "1930 চনত নিমখ বনাবলৈ গান্ধীয়ে সবৰমতীৰ পৰা দাণ্ডীলৈ খোজ কাঢ়িছিল; সেয়ে উত্তৰটো মহাত্মা গান্ধী। মাৰ্চত প্ৰায় 385 কিমি খোজ কাঢ়িছিল।"
       }
     },
     {
@@ -1203,22 +1203,22 @@
           "as": "উঠিছিল"
         },
         {
-          "en": "getting",
-          "as": "উঠা"
-        },
-        {
           "en": "gets",
           "as": "উঠে"
+        },
+        {
+          "en": "getting",
+          "as": "উঠা"
         },
         {
           "en": "get",
           "as": "উঠ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "'Used to' in the sense of being accustomed takes a gerund.",
-        "as": "অভ্যস্ত অৰ্থত 'used to' ৰ পিছত ক্ৰিয়া-বিশেষ্য আহে।"
+        "en": "Be used to takes a gerund, so the blank is getting, not get or got. 'Used to' meaning accustomed is not the past habit form.",
+        "as": "Be used to ৰ পিছত gerund লাগে, গতিকে getting; get বা got নহয়। ইয়াত used to মানে অভ্যস্ত হোৱা, পিছত gerund।"
       }
     },
     {
@@ -1229,8 +1229,8 @@
       },
       "options": [
         {
-          "en": "Gross Domestic Product",
-          "as": "মুঠ ঘৰুৱা উৎপাদন"
+          "en": "Gross Development Product",
+          "as": "মুঠ উন্নয়ন উৎপাদন"
         },
         {
           "en": "General Domestic Product",
@@ -1241,14 +1241,14 @@
           "as": "মুঠ ঘৰুৱা মূল্য"
         },
         {
-          "en": "Gross Development Product",
-          "as": "মুঠ উন্নয়ন উৎপাদন"
+          "en": "Gross Domestic Product",
+          "as": "মুঠ ঘৰুৱা উৎপাদন"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "GDP stands for Gross Domestic Product.",
-        "as": "GDP ৰ অৰ্থ মুঠ ঘৰুৱা উৎপাদন।"
+        "en": "GDP stands for Gross Domestic Product, the total value of goods and services made inside a country. It is different from GNP, which counts citizens abroad.",
+        "as": "GDP ৰ সম্পূৰ্ণ ৰূপ Gross Domestic Product, দেশৰ ভিতৰত উৎপাদিত সামগ্ৰী আৰু সেৱাৰ মুঠ মূল্য।"
       }
     },
     {
@@ -1259,26 +1259,26 @@
       },
       "options": [
         {
-          "en": "Prints documents",
-          "as": "দস্তাবেজ প্ৰিণ্ট কৰে"
+          "en": "Monitors and controls incoming and outgoing network traffic",
+          "as": "আগমন আৰু প্ৰস্থান কৰা নেটৱৰ্ক ট্ৰেফিক নিৰীক্ষণ আৰু নিয়ন্ত্ৰণ কৰে"
         },
         {
           "en": "Increases screen brightness",
           "as": "পৰ্দাৰ উজ্জ্বলতা বঢ়ায়"
         },
         {
-          "en": "Monitors and controls incoming and outgoing network traffic",
-          "as": "আগমন আৰু প্ৰস্থান কৰা নেটৱৰ্ক ট্ৰেফিক নিৰীক্ষণ আৰু নিয়ন্ত্ৰণ কৰে"
+          "en": "Prints documents",
+          "as": "দস্তাবেজ প্ৰিণ্ট কৰে"
         },
         {
           "en": "Stores files permanently",
           "as": "ফাইল স্থায়ীভাৱে সঞ্চয় কৰে"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "A firewall monitors and controls network traffic.",
-        "as": "ফায়াৰৱালে নেটৱৰ্ক ট্ৰেফিক নিৰীক্ষণ আৰু নিয়ন্ত্ৰণ কৰে।"
+        "en": "A firewall checks incoming and outgoing network traffic and blocks what the rules forbid, so the answer is that description.",
+        "as": "ফায়াৰৱালে নেটৱৰ্কলৈ অহা-যোৱা ট্ৰেফিক পৰীক্ষা কৰি নিয়ম ভংগ কৰা অংশ বন্ধ কৰে; সেয়ে উত্তৰটো সেয়াই।"
       }
     },
     {
@@ -1289,12 +1289,12 @@
       },
       "options": [
         {
-          "en": "Antonym",
-          "as": "বিপৰীত শব্দ"
-        },
-        {
           "en": "Homonym",
           "as": "সমনাম"
+        },
+        {
+          "en": "Antonym",
+          "as": "বিপৰীত শব্দ"
         },
         {
           "en": "Synonym",
@@ -1305,10 +1305,10 @@
           "as": "সংক্ষিপ্ত ৰূপ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "An antonym is a word opposite in meaning to another.",
-        "as": "বিপৰীত শব্দ হ'ল আন এটাৰ বিপৰীত অৰ্থৰ শব্দ।"
+        "en": "An antonym is a word opposite in meaning, while a synonym has a similar meaning, so the answer is Antonym.",
+        "as": "Antonym মানে বিপৰীত অৰ্থৰ শব্দ; synonym সমাৰ্থক; সেয়ে উত্তৰটো Antonym।"
       }
     },
     {
@@ -1319,26 +1319,26 @@
       },
       "options": [
         {
-          "en": "Google Drive",
-          "as": "গুগল ড্ৰাইভ"
+          "en": "Notepad",
+          "as": "ন'টপেড"
         },
         {
           "en": "Paint",
           "as": "পেইণ্ট"
         },
         {
-          "en": "Notepad",
-          "as": "ন'টপেড"
+          "en": "Google Drive",
+          "as": "গুগল ড্ৰাইভ"
         },
         {
           "en": "Calculator",
           "as": "কেলকুলেটৰ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Google Drive is an example of cloud storage.",
-        "as": "গুগল ড্ৰাইভ ক্লাউড সঞ্চয়ৰ এটা উদাহৰণ।"
+        "en": "Google Drive keeps files on remote servers, while Paint, Notepad and Calculator are local programs, so the answer is Google Drive.",
+        "as": "গুগল ড্ৰাইভে ফাইল দূৰৰ ছাৰ্ভাৰত ৰাখে; পেইণ্ট, নটপেড আৰু কেলকুলেটৰ স্থানীয়; সেয়ে উত্তৰটো গুগল ড্ৰাইভ।"
       }
     },
     {
@@ -1367,8 +1367,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Since Ravi is a poet and all poets are dreamers, Ravi is a dreamer.",
-        "as": "ৰবি কবি আৰু আটাইবোৰ কবি সপোনদৰ্শী, সেয়ে ৰবি সপোনদৰ্শী।"
+        "en": "All poets are dreamers and Ravi is a poet, so Ravi must be a dreamer. The other options contradict the two statements.",
+        "as": "সকলো কবি সপোনদৰ্শী আৰু ৰবি কবি, গতিকে ৰবি নিশ্চিতভাৱে সপোনদৰ্শী। বাকী উত্তৰবোৰে দিয়া তথ্যৰ লগত মিলে নাই।"
       }
     },
     {
@@ -1397,8 +1397,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A library is a place where books are kept.",
-        "as": "পুথিভঁৰাল কিতাপ ৰখা ঠাই।"
+        "en": "A library keeps books for reading, while a museum keeps objects and an archive keeps records, so the answer is Library.",
+        "as": "পুথিভঁৰালত পঢ়িবলৈ কিতাপ থাকে; সংগ্ৰহালয়ত বস্তু আৰু অভিলেখাগাৰত নথি; সেয়ে উত্তৰটো পুথিভঁৰাল। সংগ্ৰহালয় আৰু অভিলেখাগাৰ বেলেগ।"
       }
     },
     {
@@ -1409,12 +1409,12 @@
       },
       "options": [
         {
-          "en": "90 degrees",
-          "as": "90 ডিগ্ৰী"
-        },
-        {
           "en": "60 degrees",
           "as": "60 ডিগ্ৰী"
+        },
+        {
+          "en": "90 degrees",
+          "as": "90 ডিগ্ৰী"
         },
         {
           "en": "80 degrees",
@@ -1425,10 +1425,10 @@
           "as": "120 ডিগ্ৰী"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The angles are 30, 60 and 90 degrees.",
-        "as": "কোণবোৰ 30, 60 আৰু 90 ডিগ্ৰী।"
+        "en": "1 + 2 + 3 = 6 parts, so each part is 30 degrees and the largest angle is 3 × 30 = 90 degrees. The angles are 30, 60 and 90 degrees, adding to 180.",
+        "as": "1 + 2 + 3 = 6 ভাগ, গতিকে প্ৰতিভাগ 30 ডিগ্ৰী আৰু আটাইতকৈ ডাঙৰ কোণ 3 × 30 = 90 ডিগ্ৰী। তিনিও কোণৰ যোগফল 180 ডিগ্ৰী।"
       }
     },
     {
@@ -1443,22 +1443,22 @@
           "as": "পুনৰুজ্জীৱিত কৰা"
         },
         {
-          "en": "revise",
-          "as": "পুনৰ পঢ়া"
-        },
-        {
           "en": "reverse",
           "as": "ওলোটা কৰা"
+        },
+        {
+          "en": "revise",
+          "as": "পুনৰ পঢ়া"
         },
         {
           "en": "revert",
           "as": "ঘূৰি যোৱা"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "'Revise' means to review or study again.",
-        "as": "'revise' ৰ অৰ্থ পুনৰ পৰ্যালোচনা বা অধ্যয়ন কৰা।"
+        "en": "Revise means to go over work again, while reverse means to turn back, so the answer is revise. 'Revert' means to go back to a former state.",
+        "as": "Revise মানে পুনৰ পঢ়া; reverse মানে ওলোটা কৰা; সেয়ে উত্তৰটো revise। Revert মানে পূৰ্বাৱস্থালৈ ঘূৰি যোৱা; ইয়াত পুনৰ পঢ়া বুজাইছে।"
       }
     },
     {
@@ -1473,22 +1473,22 @@
           "as": "80 ডিগ্ৰী চেলচিয়াছ"
         },
         {
-          "en": "100 degrees Celsius",
-          "as": "100 ডিগ্ৰী চেলচিয়াছ"
+          "en": "90 degrees Celsius",
+          "as": "90 ডিগ্ৰী চেলচিয়াছ"
         },
         {
           "en": "120 degrees Celsius",
           "as": "120 ডিগ্ৰী চেলচিয়াছ"
         },
         {
-          "en": "90 degrees Celsius",
-          "as": "90 ডিগ্ৰী চেলচিয়াছ"
+          "en": "100 degrees Celsius",
+          "as": "100 ডিগ্ৰী চেলচিয়াছ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Water boils at 100 degrees Celsius at sea level.",
-        "as": "সমুদ্ৰ পৃষ্ঠত পানী 100 ডিগ্ৰী চেলচিয়াছত উতলে।"
+        "en": "At sea level water boils at 100 degrees Celsius, so the answer is 100 degrees Celsius. At high altitude water boils below 100 degrees.",
+        "as": "সমুদ্ৰপৃষ্ঠত পানী 100 ডিগ্ৰী চেলচিয়াছত উতলে; সেয়ে উত্তৰটো 100 ডিগ্ৰী চেলচিয়াছ। ওখ ঠাইত পানী 100 তকৈ কমত উতলে।"
       }
     },
     {
@@ -1517,8 +1517,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "A bit is the smallest unit of data.",
-        "as": "বিট তথ্যৰ আটাইতকৈ সৰু একক।"
+        "en": "A bit is a single 0 or 1, and eight bits make a byte, so the smallest unit is a bit. A nibble is four bits, so it is larger than a bit.",
+        "as": "বিট এটা 0 বা 1; আঠ বিটে এটা বাইট হয়; সেয়ে আটাইতকৈ সৰু একক বিট। নিবল চাৰি বিটৰ, গতিকে বিটতকৈ ডাঙৰ; বাইট আঠ বিটৰ।"
       }
     },
     {
@@ -1533,22 +1533,22 @@
           "as": "45"
         },
         {
-          "en": "55",
-          "as": "55"
-        },
-        {
           "en": "50",
           "as": "50"
+        },
+        {
+          "en": "55",
+          "as": "55"
         },
         {
           "en": "40",
           "as": "40"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "From 2:15 to 3:00 is 45 minutes, plus 5 minutes gives 50.",
-        "as": "2:15 ৰ পৰা 3:00 লৈ 45 মিনিট, যোগ 5 মিনিটে 50 দিয়ে।"
+        "en": "From 2:15 to 3:00 is 45 minutes and 3:00 to 3:05 is 5 more, so the total is 50 minutes. Count the minutes on the clock face from 2:15 onwards.",
+        "as": "2:15 ৰ পৰা 3:00 লৈ 45 মিনিট আৰু 3:00 ৰ পৰা 3:05 লৈ 5 মিনিট, মুঠ 50 মিনিট। ঘড়ীৰ কাঁইডালে 50 মিনিট আগবাঢ়ে।"
       }
     },
     {
@@ -1559,26 +1559,26 @@
       },
       "options": [
         {
-          "en": "since",
-          "as": "since"
+          "en": "during",
+          "as": "during (ডিউৰিং)"
         },
         {
           "en": "from",
-          "as": "from"
+          "as": "from (ফ্ৰম)"
         },
         {
-          "en": "during",
-          "as": "during"
+          "en": "since",
+          "as": "since (চিন্স)"
         },
         {
           "en": "for",
-          "as": "for"
+          "as": "for (ফৰ)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "'Since' is used with a point in time.",
-        "as": "সময়ৰ এটা বিন্দুৰ সৈতে 'since' ব্যৱহাৰ হয়।"
+        "en": "Since marks a point in time, her childhood, so the answer is since. 'For' would need a length of time, not a point.",
+        "as": "Since এ সময়ৰ বিন্দু বুজায়, ইয়াত শৈশৱ; সেয়ে উত্তৰটো since। for ৰ পিছত সময়ৰ দীঘ লাগে, বিন্দু নহয়; ইয়াত শৈশৱ বিন্দু।"
       }
     },
     {
@@ -1597,18 +1597,18 @@
           "as": "65 কিমি/ঘণ্টা"
         },
         {
-          "en": "60 km/h",
-          "as": "60 কিমি/ঘণ্টা"
-        },
-        {
           "en": "55 km/h",
           "as": "55 কিমি/ঘণ্টা"
+        },
+        {
+          "en": "60 km/h",
+          "as": "60 কিমি/ঘণ্টা"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "210/3.5 = 60 km/h.",
-        "as": "210/3.5 = 60 কিমি/ঘণ্টা।"
+        "en": "Speed = distance/time = 210/3.5 = 60 km/h, so the answer is 60 km/h. 210 divided by 3.5 gives the speed in km per hour.",
+        "as": "গতি = দুৰত্ব/সময় = 210/3.5 = 60 কিমি/ঘণ্টা; সেয়ে উত্তৰটো 60 কিমি/ঘণ্টা। 210 ক 3.5 ৰে ভাগ কৰিলে ঘণ্টাত কিমি পোৱা যায়।"
       }
     },
     {
@@ -1619,8 +1619,8 @@
       },
       "options": [
         {
-          "en": "Sachin Tendulkar",
-          "as": "সচিন তেণ্ডুলকাৰ"
+          "en": "Major Dhyan Chand",
+          "as": "মেজৰ ধ্যানচান্দ"
         },
         {
           "en": "P. T. Usha",
@@ -1631,14 +1631,14 @@
           "as": "মিলখা সিং"
         },
         {
-          "en": "Major Dhyan Chand",
-          "as": "মেজৰ ধ্যানচান্দ"
+          "en": "Sachin Tendulkar",
+          "as": "সচিন তেণ্ডুলকাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The Rajiv Gandhi Khel Ratna was renamed the Major Dhyan Chand Khel Ratna.",
-        "as": "ৰাজীৱ গান্ধী খেল ৰত্নৰ নাম মেজৰ ধ্যানচান্দ খেল ৰত্ন ৰখা হৈছে।"
+        "en": "The Rajiv Gandhi Khel Ratna was renamed after Major Dhyan Chand in 2021, so the answer is him. The award is India's highest sporting honour.",
+        "as": "2021 চনত ৰাজীৱ গান্ধী খেল ৰত্নৰ নাম মেজৰ ধ্যানচান্দলৈ সলনি কৰা হয়; সেয়ে উত্তৰটো তেওঁ। এই বঁটা ভাৰতৰ সৰ্বোচ্চ ক্ৰীড়া সন্মান।"
       }
     },
     {
@@ -1653,22 +1653,22 @@
           "as": "যমুনা"
         },
         {
-          "en": "Godavari",
-          "as": "গোদাবৰী"
+          "en": "Brahmaputra",
+          "as": "ব্ৰহ্মপুত্ৰ"
         },
         {
           "en": "Ganga",
           "as": "গংগা"
         },
         {
-          "en": "Brahmaputra",
-          "as": "ব্ৰহ্মপুত্ৰ"
+          "en": "Godavari",
+          "as": "গোদাবৰী"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "The Brahmaputra flows past Guwahati.",
-        "as": "ব্ৰহ্মপুত্ৰ গুৱাহাটীৰ কাষেৰে বৈ যায়।"
+        "en": "The Brahmaputra flows past Guwahati, so the answer is Brahmaputra. It enters Assam from Arunachal and flows to the sea.",
+        "as": "ব্ৰহ্মপুত্ৰই গুৱাহাটীৰ কাষেৰে বৈ যায়; সেয়ে উত্তৰটো ব্ৰহ্মপুত্ৰ। ই অৰুণাচলৰ পৰা অসমলৈ আহি সাগৰত পৰে।"
       }
     },
     {
@@ -1687,18 +1687,18 @@
           "as": "30"
         },
         {
-          "en": "36",
-          "as": "36"
-        },
-        {
           "en": "27",
           "as": "27"
+        },
+        {
+          "en": "36",
+          "as": "36"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Larger = (45+9)/2 = 27.",
-        "as": "ডাঙৰ = (45+9)/2 = 27।"
+        "en": "Larger = (45 + 9)/2 = 27 and the smaller is 18, so the answer is 27. The two numbers are 27 and 18, and 27 - 18 = 9.",
+        "as": "ডাঙৰ সংখ্যা = (45 + 9)/2 = 27, সৰুটো 18; সেয়ে উত্তৰটো 27। 27 - 18 = 9, গতিকে দুয়ো চৰ্ত পূৰ হয়; সৰু সংখ্যা 18।"
       }
     },
     {
@@ -1710,25 +1710,25 @@
       "options": [
         {
           "en": "was",
-          "as": "was"
+          "as": "was (ৱাজ)"
         },
         {
           "en": "am",
-          "as": "am"
-        },
-        {
-          "en": "were",
-          "as": "were"
+          "as": "am (এম)"
         },
         {
           "en": "is",
-          "as": "is"
+          "as": "is (ইজ)"
+        },
+        {
+          "en": "were",
+          "as": "were (ৱেৰ)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The subjunctive after 'wish' uses 'were' for all persons.",
-        "as": "'wish' ৰ পিছত ইচ্ছাৰ্থক ৰূপত সকলো পুৰুষৰ বাবে 'were' ব্যৱহাৰ হয়।"
+        "en": "A wish about the present takes the subjunctive were, so the answer is were. 'Was' is the indicative form, not the subjunctive.",
+        "as": "বৰ্তমানৰ ইচ্ছাত subjunctive were লাগে; সেয়ে উত্তৰটো were। was indicative ৰূপ, subjunctive নহয়; ইচ্ছা বুজাবলৈ were লাগে।"
       }
     },
     {
@@ -1757,8 +1757,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "1 + 4 + 9 + 16 + 25 = 55.",
-        "as": "1 + 4 + 9 + 16 + 25 = 55।"
+        "en": "1 + 4 + 9 + 16 + 25 = 55, so the answer is 55. 55 is also the sum of the first ten natural numbers. Squares of 1, 2, 3, 4 and 5 are added one by one.",
+        "as": "1 + 4 + 9 + 16 + 25 = 55; সেয়ে উত্তৰটো 55। পাঁচটা বৰ্গ যোগ কৰা হৈছে; এই যোগফল প্ৰথম দহ স্বাভাৱিক সংখ্যাৰ যোগফলো।"
       }
     },
     {
@@ -1773,22 +1773,22 @@
           "as": "জাকিৰ হুছেইন"
         },
         {
-          "en": "Jawaharlal Nehru",
-          "as": "জৱাহৰলাল নেহৰু"
+          "en": "Dr. Rajendra Prasad",
+          "as": "ড° ৰাজেন্দ্ৰ প্ৰসাদ"
         },
         {
           "en": "Dr. S. Radhakrishnan",
           "as": "ড° এছ. ৰাধাকৃষ্ণণ"
         },
         {
-          "en": "Dr. Rajendra Prasad",
-          "as": "ড° ৰাজেন্দ্ৰ প্ৰসাদ"
+          "en": "Jawaharlal Nehru",
+          "as": "জৱাহৰলাল নেহৰু"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Dr. Rajendra Prasad was the first President of India.",
-        "as": "ড° ৰাজেন্দ্ৰ প্ৰসাদ ভাৰতৰ প্ৰথম ৰাষ্ট্ৰপতি আছিল।"
+        "en": "Dr. Rajendra Prasad was the first President of India, from 1950 to 1962, so the answer is him. He held the office for two full terms.",
+        "as": "ড° ৰাজেন্দ্ৰ প্ৰসাদ 1950 ৰ পৰা 1962 লৈ ভাৰতৰ প্ৰথম ৰাষ্ট্ৰপতি; সেয়ে উত্তৰটো তেওঁ। তেওঁ দুটা কাৰ্যকাল ৰাষ্ট্ৰপতি আছিল।"
       }
     },
     {
@@ -1807,18 +1807,18 @@
           "as": "ময়ূৰ দ্বীপ"
         },
         {
-          "en": "Umananda",
-          "as": "উমানন্দ"
-        },
-        {
           "en": "Majuli",
           "as": "মাজুলী"
+        },
+        {
+          "en": "Umananda",
+          "as": "উমানন্দ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Majuli in the Brahmaputra is the largest river island in Assam.",
-        "as": "ব্ৰহ্মপুত্ৰৰ মাজুলী অসমৰ আটাইতকৈ ডাঙৰ নদী দ্বীপ।"
+        "en": "Majuli in the Brahmaputra is the largest river island, while Umananda is a much smaller one, so the answer is Majuli.",
+        "as": "ব্ৰহ্মপুত্ৰৰ মাজুলী আটাইতকৈ ডাঙৰ নদী-দ্বীপ; উমানন্দ বহুত সৰু; সেয়ে উত্তৰটো মাজুলী। উমানন্দ গুৱাহাটীৰ ওচৰৰ সৰু দ্বীপ।"
       }
     },
     {
@@ -1847,8 +1847,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Ranji Trophy is a domestic cricket tournament.",
-        "as": "ৰঞ্জী ট্ৰফী ঘৰুৱা ক্ৰিকেট প্ৰতিযোগিতা।"
+        "en": "The Ranji Trophy is a domestic first-class cricket tournament, so the answer is Cricket. It is named after Ranjitsinhji, a cricketer.",
+        "as": "ৰঞ্জী ট্ৰফী ঘৰুৱা প্ৰথম শ্ৰেণীৰ ক্ৰিকেট প্ৰতিযোগিতা; সেয়ে উত্তৰটো ক্ৰিকেট। ই ৰঞ্জিতসিংহীৰ নামেৰে; তেওঁ এজন ক্ৰিকেটাৰ আছিল।"
       }
     },
     {
@@ -1859,26 +1859,26 @@
       },
       "options": [
         {
-          "en": "A costly gift",
-          "as": "মূল্যৱান উপহাৰ"
+          "en": "Something good that seems bad at first",
+          "as": "প্ৰথমে বেয়া যেন লগা কিন্তু ভাল কথা"
         },
         {
           "en": "A false promise",
           "as": "মিছা প্ৰতিশ্ৰুতি"
         },
         {
-          "en": "Something good that seems bad at first",
-          "as": "প্ৰথমে বেয়া যেন লগা কিন্তু ভাল কথা"
+          "en": "A costly gift",
+          "as": "মূল্যৱান উপহাৰ"
         },
         {
           "en": "A hidden curse",
           "as": "লুকাই থকা শাও"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "A blessing in disguise is a good thing that seems bad at first.",
-        "as": "a blessing in disguise হ'ল প্ৰথমে বেয়া যেন লগা কিন্তু ভাল কথা।"
+        "en": "A blessing in disguise is something that looks bad at first but turns out well, so the answer is that phrase.",
+        "as": "Blessing in disguise মানে প্ৰথমে বেয়া যেন লগা কিন্তু পিছত ভাল হোৱা কথা; সেয়ে উত্তৰটো সেয়াই।"
       }
     },
     {
@@ -1893,22 +1893,22 @@
           "as": "কীবৰ্ড"
         },
         {
-          "en": "Printer",
-          "as": "প্ৰিণ্টাৰ"
+          "en": "CPU",
+          "as": "চি.পি.ইউ."
         },
         {
           "en": "Monitor",
           "as": "মনিটৰ"
         },
         {
-          "en": "CPU",
-          "as": "চি.পি.ইউ."
+          "en": "Printer",
+          "as": "প্ৰিণ্টাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "The CPU is known as the brain of a computer.",
-        "as": "চি.পি.ইউ.ক কম্পিউটাৰৰ মগজু বুলি জনা যায়।"
+        "en": "The CPU carries out calculations and controls the other units, so it is called the brain, and the answer is CPU.",
+        "as": "CPU এ গণনা কৰি অন্য একক নিয়ন্ত্ৰণ কৰে, সেয়ে ইয়াক মগজু বোলা হয়; উত্তৰটো CPU।"
       }
     },
     {
@@ -1920,7 +1920,7 @@
       "options": [
         {
           "en": "P",
-          "as": "P"
+          "as": "P (পি)"
         },
         {
           "en": "Cannot be determined",
@@ -1928,17 +1928,17 @@
         },
         {
           "en": "R",
-          "as": "R"
+          "as": "R (আৰ)"
         },
         {
           "en": "Q",
-          "as": "Q"
+          "as": "Q (কিউ)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "The order is P, Q, R, so R comes last.",
-        "as": "ক্ৰমটো P, Q, R, সেয়ে R শেষত।"
+        "en": "P comes before Q and Q before R, so the order is P, Q, R and R comes last. 'Cannot be determined' is wrong because the order is fixed.",
+        "as": "P ৰ পিছত Q আৰু Q ৰ পিছত R, গতিকে ক্ৰম P, Q, R; শেষত R। ক্ৰম নিৰ্দিষ্ট P, Q, R, গতিকে নিৰ্ণয় কৰিব পাৰি; শেষত R।"
       }
     },
     {
@@ -1957,18 +1957,18 @@
           "as": "মণিপুৰ"
         },
         {
-          "en": "Goa",
-          "as": "গোৱা"
-        },
-        {
           "en": "Tripura",
           "as": "ত্ৰিপুৰা"
+        },
+        {
+          "en": "Goa",
+          "as": "গোৱা"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Goa is the smallest Indian state by area.",
-        "as": "কালি অনুসৰি গোৱা ভাৰতৰ আটাইতকৈ সৰু ৰাজ্য।"
+        "en": "Goa, with about 3,700 square km, is the smallest state by area, so the answer is Goa. Sikkim, Tripura and Manipur are all larger than Goa.",
+        "as": "প্ৰায় 3,700 বৰ্গ কিমিৰে গোৱা আয়তনত আটাইতকৈ সৰু ৰাজ্য; সেয়ে উত্তৰটো গোৱা। ছিক্কিম, ত্ৰিপুৰা আৰু মণিপুৰ গোৱাতকৈ ডাঙৰ।"
       }
     },
     {
@@ -1979,8 +1979,8 @@
       },
       "options": [
         {
-          "en": "8",
-          "as": "8"
+          "en": "6",
+          "as": "6"
         },
         {
           "en": "7",
@@ -1991,14 +1991,14 @@
           "as": "5"
         },
         {
-          "en": "6",
-          "as": "6"
+          "en": "8",
+          "as": "8"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "B is 12th from the front, so 12 - 5 - 1 = 6 people are between them.",
-        "as": "B আগৰ পৰা 12ম, সেয়ে 12 - 5 - 1 = 6 জন মাজত আছে।"
+        "en": "B is 20 − 9 + 1 = 12th from the front, so 12 − 5 − 1 = 6 people stand between A and B. A is fifth and B twelfth, so seats six to eleven lie between.",
+        "as": "B আগৰ পৰা 20 − 9 + 1 = 12 নম্বৰ, গতিকে A আৰু B ৰ মাজত 12 − 5 − 1 = 6 জন। A পঞ্চম আৰু B দ্বাদশ, মাজত ছয়জন।"
       }
     },
     {
@@ -2013,22 +2013,22 @@
           "as": "20 শতাংশ"
         },
         {
-          "en": "30 per cent",
-          "as": "30 শতাংশ"
+          "en": "25 per cent",
+          "as": "25 শতাংশ"
         },
         {
           "en": "16 per cent",
           "as": "16 শতাংশ"
         },
         {
-          "en": "25 per cent",
-          "as": "25 শতাংশ"
+          "en": "30 per cent",
+          "as": "30 শতাংশ"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Profit = 4/16 x 100 = 25 per cent.",
-        "as": "লাভ = 4/16 x 100 = 25 শতাংশ।"
+        "en": "Selling 16 articles brings the cost of 20, so profit is 4 on 16, that is 25 per cent. Cost 20 = selling price 16 means 25 per cent gain.",
+        "as": "16 টা বিক্ৰী কৰি 20 টাৰ দাম পোৱা যায়, গতিকে 16 ত 4 লাভ, অৰ্থাৎ 25 শতাংশ। 20 টাৰ দাম 16 টাত পোৱা মানে 25 শতাংশ লাভ।"
       }
     },
     {
@@ -2039,26 +2039,26 @@
       },
       "options": [
         {
-          "en": "F1",
-          "as": "F1"
+          "en": "F12",
+          "as": "F12 (এফ টুৱেলভ)"
         },
         {
           "en": "F5",
-          "as": "F5"
+          "as": "F5 (এফ ফাইভ)"
         },
         {
-          "en": "F12",
-          "as": "F12"
+          "en": "F1",
+          "as": "F1 (এফ ৱান)"
         },
         {
           "en": "F10",
-          "as": "F10"
+          "as": "F10 (এফ টেন)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "F1 usually opens the Help menu.",
-        "as": "F1 য়ে সাধাৰণতে সহায়িকা মেনু খোলে।"
+        "en": "F1 opens Help in most Windows programs, while F5 refreshes, so the answer is F1. F12 opens the browser developer tools instead.",
+        "as": "বেছিভাগ ৱিণ্ডজ প্ৰগ্ৰামত F1 এ সহায় খোলে; F5 এ ৰিফ্ৰেছ কৰে; সেয়ে উত্তৰটো F1। F12 এ ব্ৰাউজাৰৰ ডেভেলপাৰ টুল খোলে।"
       }
     },
     {
@@ -2069,8 +2069,8 @@
       },
       "options": [
         {
-          "en": "120",
-          "as": "120"
+          "en": "140",
+          "as": "140"
         },
         {
           "en": "100",
@@ -2081,14 +2081,14 @@
           "as": "60"
         },
         {
-          "en": "140",
-          "as": "140"
+          "en": "120",
+          "as": "120"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "LCM = product/HCF = 1200/10 = 120.",
-        "as": "ল.সা.গু. = গুণফল/গ.সা.গু. = 1200/10 = 120।"
+        "en": "LCM = product/HCF = 1200/10 = 120, so the answer is 120. 120 times 10 gives back the product 1200 exactly.",
+        "as": "ল.সা.গু. = গুণফল/গ.সা.গু. = 1200/10 = 120; সেয়ে উত্তৰটো 120। 120 × 10 = 1200, গতিকে 120 শুদ্ধ; গ.সা.গু. 10 ৰে ভাগ কৰা হৈছে।"
       }
     },
     {
@@ -2099,12 +2099,12 @@
       },
       "options": [
         {
-          "en": "Milkha Singh",
-          "as": "মিলখা সিং"
-        },
-        {
           "en": "Abhinav Bindra",
           "as": "অভিনৱ বিন্দ্ৰা"
+        },
+        {
+          "en": "Milkha Singh",
+          "as": "মিলখা সিং"
         },
         {
           "en": "Neeraj Chopra",
@@ -2115,10 +2115,10 @@
           "as": "কে. ডি. যাদৱ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Abhinav Bindra won India's first individual Olympic gold in 2008.",
-        "as": "অভিনৱ বিন্দ্ৰাই 2008 চনত ভাৰতৰ প্ৰথম ব্যক্তিগত অলিম্পিক স্বৰ্ণ জয় কৰিছিল।"
+        "en": "Abhinav Bindra won the 10 m air rifle gold in 2008, India's first individual Olympic gold, so the answer is him.",
+        "as": "অভিনৱ বিন্দ্ৰাই 2008 চনত 10 মিটাৰ এয়াৰ ৰাইফুলত সোণ জিকি ভাৰতৰ প্ৰথম ব্যক্তিগত অলিম্পিক সোণ আনিছিল; সেয়ে উত্তৰটো তেওঁ।"
       }
     },
     {
@@ -2129,12 +2129,12 @@
       },
       "options": [
         {
-          "en": "Kathakali",
-          "as": "কথকালী"
-        },
-        {
           "en": "Odissi",
           "as": "ওডিছী"
+        },
+        {
+          "en": "Kathakali",
+          "as": "কথকালী"
         },
         {
           "en": "Kuchipudi",
@@ -2145,10 +2145,10 @@
           "as": "ভৰতনাট্যম"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Kathakali is a classical dance form that originated in Kerala.",
-        "as": "কথকালী কেৰালাত উৎপত্তি হোৱা শাস্ত্ৰীয় নৃত্য পৰম্পৰা।"
+        "en": "Kathakali is native to Kerala, while Odissi is from Odisha and Kuchipudi from Andhra, so the answer is Kathakali.",
+        "as": "কথকালী কেৰালাৰ; ওডিছী ওড়িশাৰ আৰু কুচিপুড়ি অন্ধ্ৰৰ; সেয়ে উত্তৰটো কথকালী। ওডিছী ওড়িশাৰ আৰু কুচিপুড়ি অন্ধ্ৰৰ।"
       }
     },
     {
@@ -2167,18 +2167,18 @@
           "as": "96 বৰ্গ ছেমি"
         },
         {
-          "en": "78 square cm",
-          "as": "78 বৰ্গ ছেমি"
-        },
-        {
           "en": "84 square cm",
           "as": "84 বৰ্গ ছেমি"
+        },
+        {
+          "en": "78 square cm",
+          "as": "78 বৰ্গ ছেমি"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Area = 12 x 7 = 84 square cm.",
-        "as": "কালি = 12 x 7 = 84 বৰ্গ ছেমি।"
+        "en": "Area = length × width = 12 × 7 = 84 square cm, so the answer is 84 square cm. 12 x 7 multiplies the two given sides.",
+        "as": "কালি = দীঘ × প্ৰস্থ = 12 × 7 = 84 বৰ্গ ছেমি; সেয়ে উত্তৰটো 84 বৰ্গ ছেমি। 12 আৰু 7 ৰ গুণফলেই কালি; বৰ্গ ছেমিত জোখা হয়।"
       }
     },
     {
@@ -2207,8 +2207,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Pacific Ocean is the largest ocean in the world.",
-        "as": "প্ৰশান্ত মহাসাগৰ বিশ্বৰ আটাইতকৈ ডাঙৰ মহাসাগৰ।"
+        "en": "The Pacific is the largest and deepest ocean, ahead of the Atlantic, so the answer is Pacific Ocean.",
+        "as": "প্ৰশান্ত মহাসাগৰ আটাইতকৈ ডাঙৰ আৰু গভীৰ; আটলাণ্টিক তাৰ পিছত; সেয়ে উত্তৰটো প্ৰশান্ত মহাসাগৰ। ই আটলাণ্টিকতকৈ বহু ডাঙৰ।"
       }
     },
     {
@@ -2219,8 +2219,8 @@
       },
       "options": [
         {
-          "en": "Peacock",
-          "as": "ময়ূৰ"
+          "en": "Tiger",
+          "as": "বাঘ"
         },
         {
           "en": "Lion",
@@ -2231,14 +2231,14 @@
           "as": "হাতী"
         },
         {
-          "en": "Tiger",
-          "as": "বাঘ"
+          "en": "Peacock",
+          "as": "ময়ূৰ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The tiger is the national animal of India.",
-        "as": "বাঘ ভাৰতৰ ৰাষ্ট্ৰীয় প্ৰাণী।"
+        "en": "The tiger is the national animal of India, while the peacock is the national bird, so the answer is Tiger.",
+        "as": "ভাৰতৰ ৰাষ্ট্ৰীয় জন্তু বাঘ; ময়ূৰ ৰাষ্ট্ৰীয় পক্ষী; সেয়ে উত্তৰটো বাঘ। ময়ূৰ ৰাষ্ট্ৰীয় পক্ষী; বাঘ 1973 চনৰ পৰা ৰাষ্ট্ৰীয় জন্তু।"
       }
     },
     {
@@ -2249,12 +2249,12 @@
       },
       "options": [
         {
-          "en": "None of these follows definitely",
-          "as": "এইবোৰৰ কোনোটোৱেই নিশ্চিতভাৱে নোলে"
-        },
-        {
           "en": "All roses fade quickly",
           "as": "আটাইবোৰ গোলাপ সোনকালে শুকায়"
+        },
+        {
+          "en": "None of these follows definitely",
+          "as": "এইবোৰৰ কোনোটোৱেই নিশ্চিতভাৱে নোলে"
         },
         {
           "en": "No rose fades quickly",
@@ -2265,10 +2265,10 @@
           "as": "আটাইবোৰ ফুল গোলাপ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "No definite conclusion follows from the given statements.",
-        "as": "দিয়া বিবৃতিবোৰৰ পৰা কোনো নিশ্চিত সিদ্ধান্ত নোলায়।"
+        "en": "Some flowers fading says nothing about roses, so no definite conclusion follows. The middle term is undistributed, so nothing follows.",
+        "as": "কিছু ফুল সোনকালে শুকায় বুলি গোলাপৰ বিষয়ে একো নিশ্চিত নহয়; সেয়ে কোনো সিদ্ধান্ত নোলায়।"
       }
     },
     {
@@ -2287,18 +2287,18 @@
           "as": "মনিটৰ"
         },
         {
-          "en": "Scanner",
-          "as": "স্কেনাৰ"
-        },
-        {
           "en": "Router",
           "as": "ৰাউটাৰ"
+        },
+        {
+          "en": "Scanner",
+          "as": "স্কেনাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "A router connects a local network to the internet.",
-        "as": "ৰাউটাৰে স্থানীয় নেটৱৰ্কক ইণ্টাৰনেটৰ সৈতে সংযোগ কৰে।"
+        "en": "A router forwards traffic between a local network and the internet, so the answer is Router. A printer, monitor and scanner do not route traffic.",
+        "as": "ৰাউটাৰে স্থানীয় নেটৱৰ্ক আৰু ইণ্টাৰনেটৰ মাজত ট্ৰেফিক পঠিয়ায়; সেয়ে উত্তৰটো ৰাউটাৰ। প্ৰিণ্টাৰ, মনিটৰ আৰু স্কেনাৰে ট্ৰেফিক নপঠিয়ায়।"
       }
     },
     {
@@ -2313,22 +2313,22 @@
           "as": "25 শতাংশ"
         },
         {
-          "en": "20 per cent",
-          "as": "20 শতাংশ"
+          "en": "15 per cent",
+          "as": "15 শতাংশ"
         },
         {
           "en": "30 per cent",
           "as": "30 শতাংশ"
         },
         {
-          "en": "15 per cent",
-          "as": "15 শতাংশ"
+          "en": "20 per cent",
+          "as": "20 শতাংশ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Required reduction = 25/(100+25) x 100 = 20 per cent.",
-        "as": "প্ৰয়োজনীয় হ্ৰাস = 25/(100+25) x 100 = 20 শতাংশ।"
+        "en": "Reduction = 25/(100 + 25) × 100 = 20 per cent, so the answer is 20 per cent. A 25 per cent rise needs only a 20 per cent cut.",
+        "as": "হ্ৰাস = 25/(100 + 25) × 100 = 20 শতাংশ; সেয়ে উত্তৰটো 20 শতাংশ। 25 শতাংশ বৃদ্ধিত 20 শতাংশ হ্ৰাসেই যথেষ্ট; খৰচ একে থাকে।"
       }
     },
     {
@@ -2339,8 +2339,8 @@
       },
       "options": [
         {
-          "en": "Shy",
-          "as": "লাজুক"
+          "en": "Frank",
+          "as": "সৰল"
         },
         {
           "en": "Rude",
@@ -2351,14 +2351,14 @@
           "as": "মৌন"
         },
         {
-          "en": "Frank",
-          "as": "সৰল"
+          "en": "Shy",
+          "as": "লাজুক"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "'Candid' means honest and straightforward, that is frank.",
-        "as": "'Candid' ৰ অৰ্থ সৎ আৰু সৰল, অৰ্থাৎ frank।"
+        "en": "Candid means open and honest, that is frank, while shy and silent are opposites. Candid speech is open and does not hide the truth.",
+        "as": "Candid মানে সৰল আৰু সৎ, অৰ্থাৎ frank; shy আৰু silent বিপৰীত; সেয়ে উত্তৰটো Frank। Candid মানে মুকলিকৈ সঁচা কোৱা।"
       }
     },
     {
@@ -2373,22 +2373,22 @@
           "as": "80"
         },
         {
-          "en": "50",
-          "as": "50"
+          "en": "60",
+          "as": "60"
         },
         {
           "en": "70",
           "as": "70"
         },
         {
-          "en": "60",
-          "as": "60"
+          "en": "50",
+          "as": "50"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "3/4 of 200 is 150, and 2/5 of 150 is 60.",
-        "as": "200 ৰ 3/4 = 150, আৰু 150 ৰ 2/5 = 60।"
+        "en": "3/4 of 200 = 150 and 2/5 of 150 = 60, so the answer is 60. Multiply the two fractions first: 3/10 of 200.",
+        "as": "200 ৰ 3/4 = 150 আৰু 150 ৰ 2/5 = 60; সেয়ে উত্তৰটো 60। প্ৰথমে 3/4 কৰি পিছত 2/5 কৰা হয়; 150 ৰ পৰা 60 পোৱা যায়।"
       }
     },
     {
@@ -2417,8 +2417,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "P is the son of R's daughter, so P is R's grandson.",
-        "as": "P, R ৰ জীয়েকৰ পুত্ৰ, সেয়ে P, R ৰ নাতি।"
+        "en": "Q is R's daughter and P is Q's son, so P is R's grandson. The chain runs R, then Q, then P. Q is the middle generation between R and P.",
+        "as": "Q, R ৰ জীয়েক আৰু P, Q ৰ পুত্ৰ; গতিকে P, R ৰ নাতি। পৰিয়ালৰ শৃংখল R, তাৰ পিছত Q, শেষত P; P নাতি, দুটা প্ৰজন্ম তলত।"
       }
     },
     {
@@ -2437,18 +2437,18 @@
           "as": "আৰ্গন"
         },
         {
-          "en": "Nitrogen",
-          "as": "নাইট্ৰ'জেন"
-        },
-        {
           "en": "Oxygen",
           "as": "অক্সিজেন"
+        },
+        {
+          "en": "Nitrogen",
+          "as": "নাইট্ৰ'জেন"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Nitrogen makes up about 78 per cent of the atmosphere.",
-        "as": "নাইট্ৰ'জেনে বায়ুমণ্ডলৰ প্ৰায় 78 শতাংশ গঠন কৰে।"
+        "en": "Nitrogen makes up about 78 per cent of the air, with oxygen about 21, so the answer is Nitrogen. Oxygen is the second most abundant gas in air.",
+        "as": "বায়ুত প্ৰায় 78 শতাংশ নাইট্ৰজেন আৰু 21 শতাংশ অক্সিজেন; সেয়ে উত্তৰটো নাইট্ৰজেন।"
       }
     },
     {
@@ -2459,12 +2459,12 @@
       },
       "options": [
         {
-          "en": "Onam",
-          "as": "ওনাম"
-        },
-        {
           "en": "Diwali",
           "as": "দীপাৱলী"
+        },
+        {
+          "en": "Onam",
+          "as": "ওনাম"
         },
         {
           "en": "Eid",
@@ -2475,10 +2475,10 @@
           "as": "হোলী"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Diwali is popularly known as the Festival of Lights.",
-        "as": "দীপাৱলীক পোহৰৰ উৎসৱ বুলি জনপ্ৰিয়ভাৱে জনা যায়।"
+        "en": "Diwali, the festival of lamps, is called the Festival of Lights, so the answer is Diwali. Onam is a harvest festival of Kerala.",
+        "as": "চাকিৰ উৎসৱ দীপাৱলীক Festival of Lights বোলা হয়; সেয়ে উত্তৰটো দীপাৱলী। ওনাম কেৰালাৰ শস্য উৎসৱ; ঈদ আৰু হোলী বেলেগ।"
       }
     },
     {
@@ -2507,8 +2507,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "'Inevitable' means that which cannot be avoided.",
-        "as": "'Inevitable' ৰ অৰ্থ যিটো এৰাই চলিব নোৱাৰি।"
+        "en": "Inevitable means that which cannot be avoided, while invisible means that which cannot be seen. 'Incredible' means hard to believe, not unavoidable.",
+        "as": "Inevitable মানে যি এৰাব নোৱাৰি; invisible মানে যি দেখা নাযায়; সেয়ে উত্তৰটো Inevitable।"
       }
     },
     {
@@ -2523,22 +2523,22 @@
           "as": "মোৰ খুড়া"
         },
         {
-          "en": "Me (if I am male)",
-          "as": "মই (যদি মই পুৰুষ)"
-        },
-        {
           "en": "My cousin",
           "as": "মোৰ খুড়ী-ভাই"
+        },
+        {
+          "en": "Me (if I am male)",
+          "as": "মই (যদি মই পুৰুষ)"
         },
         {
           "en": "My son",
           "as": "মোৰ পুত্ৰ"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "If the speaker is male, his father's only daughter is his sister.",
-        "as": "যদি কওঁতাজন পুৰুষ, তেওঁৰ পিতৃৰ একমাত্ৰ জীয়েক তেওঁৰ ভনী।"
+        "en": "My father's only daughter is my sister, and she is the sister of me when the speaker is male.",
+        "as": "মোৰ দেউতাৰ একমাত্ৰ জীয়েক মোৰ ভনী; কওঁতা পুৰুষ হ'লে তেওঁ মোৰে ভনী। কওঁতা মহিলা হ'লে তেওঁ নিজেই সেই জীয়েক।"
       }
     },
     {
@@ -2553,22 +2553,22 @@
           "as": "নিৰ্ণয় কৰিব নোৱাৰি"
         },
         {
-          "en": "C",
-          "as": "C"
+          "en": "B",
+          "as": "B (বি)"
         },
         {
           "en": "A",
-          "as": "A"
+          "as": "A (এ)"
         },
         {
-          "en": "B",
-          "as": "B"
+          "en": "C",
+          "as": "C (চি)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "C > A > B, so C is the tallest.",
-        "as": "C > A > B, সেয়ে C আটাইতকৈ ওখ।"
+        "en": "C is taller than A and A is taller than B, so the order is C, A, B and C is the tallest. B is the shortest of the three friends.",
+        "as": "C, A তকৈ ওখ আৰু A, B তকৈ ওখ; গতিকে ক্ৰম C, A, B আৰু আটাইতকৈ ওখ C। তিনিওৰে ভিতৰত B আটাইতকৈ চাপৰ; C সৰ্বোচ্চ।"
       }
     },
     {
@@ -2579,8 +2579,8 @@
       },
       "options": [
         {
-          "en": "Lamb",
-          "as": "ভেৰা-পোৱালি"
+          "en": "Puppy",
+          "as": "কুকুৰ-পোৱালি"
         },
         {
           "en": "Cub",
@@ -2591,14 +2591,14 @@
           "as": "গৰু-পোৱালি"
         },
         {
-          "en": "Puppy",
-          "as": "কুকুৰ-পোৱালি"
+          "en": "Lamb",
+          "as": "ভেৰা-পোৱালি"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "A young dog is a puppy as a young cat is a kitten.",
-        "as": "কুকুৰৰ পোৱালি puppy যেনেকৈ মেকুৰীৰ পোৱালি kitten।"
+        "en": "A young cat is a kitten and a young dog is a puppy, so the answer is Puppy. A lamb is a young sheep and a cub a young lion.",
+        "as": "মেকুৰীৰ পোৱালি kitten আৰু কুকুৰৰ পোৱালি puppy; সেয়ে উত্তৰটো Puppy। ভেৰা-পোৱালি lamb, সিংহ-পোৱালি cub, গৰু-পোৱালি calf।"
       }
     },
     {
@@ -2613,22 +2613,22 @@
           "as": "শ্বীট"
         },
         {
-          "en": "Frame",
-          "as": "ফ্ৰেম"
+          "en": "Slide",
+          "as": "স্লাইড"
         },
         {
           "en": "Page",
           "as": "পৃষ্ঠা"
         },
         {
-          "en": "Slide",
-          "as": "স্লাইড"
+          "en": "Frame",
+          "as": "ফ্ৰেম"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "A single page of a presentation is called a slide.",
-        "as": "প্ৰেজেণ্টেচনৰ এটা পৃষ্ঠাক স্লাইড বোলা হয়।"
+        "en": "A single page of a presentation is a slide, while a sheet is an Excel term, so the answer is Slide. A slide holds text, pictures and charts for the audience.",
+        "as": "প্ৰেজেণ্টেশ্যনৰ এটা পৃষ্ঠাক স্লাইড বোলা হয়; শ্বীট এক্সেলৰ শব্দ; সেয়ে উত্তৰটো স্লাইড। স্লাইডত লেখা, ছবি আৰু চাৰ্ট থাকে।"
       }
     },
     {
@@ -2639,26 +2639,26 @@
       },
       "options": [
         {
-          "en": "Vitamin D",
-          "as": "ভিটামিন ডি"
+          "en": "Vitamin C",
+          "as": "ভিটামিন চি"
         },
         {
           "en": "Vitamin B12",
           "as": "ভিটামিন বি12"
         },
         {
-          "en": "Vitamin C",
-          "as": "ভিটামিন চি"
+          "en": "Vitamin D",
+          "as": "ভিটামিন ডি"
         },
         {
           "en": "Vitamin A",
           "as": "ভিটামিন এ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Vitamin D is synthesised in the skin on exposure to sunlight.",
-        "as": "সূৰ্যৰ পোহৰত ছালত ভিটামিন ডি সংশ্লেষিত হয়।"
+        "en": "Sunlight lets the skin make vitamin D, while vitamin C comes from fruits, so the answer is Vitamin D.",
+        "as": "ৰদত ছালে ভিটামিন ডি তৈয়াৰ কৰে; ভিটামিন চি ফলৰ পৰা পোৱা যায়; সেয়ে উত্তৰটো ভিটামিন ডি। ভিটামিন চি কমলা আৰু নেমুৰ পৰা পোৱা যায়।"
       }
     },
     {
@@ -2669,8 +2669,8 @@
       },
       "options": [
         {
-          "en": "The Vice-President of India",
-          "as": "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি"
+          "en": "The Speaker",
+          "as": "অধ্যক্ষ"
         },
         {
           "en": "The Prime Minister",
@@ -2681,14 +2681,14 @@
           "as": "ভাৰতৰ ৰাষ্ট্ৰপতি"
         },
         {
-          "en": "The Speaker",
-          "as": "অধ্যক্ষ"
+          "en": "The Vice-President of India",
+          "as": "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The Vice-President of India is the ex-officio Chairman of the Rajya Sabha.",
-        "as": "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি ৰাজ্যসভাৰ পদাধিকাৰিক অধ্যক্ষ।"
+        "en": "The Vice-President of India is the ex-officio Chairman of the Rajya Sabha, so the answer is him. The Chairman does not vote except to break a tie.",
+        "as": "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি পদাধিকাৰিকভাৱে ৰাজ্যসভাৰ অধ্যক্ষ; সেয়ে উত্তৰটো তেওঁ। অধ্যক্ষই সাধাৰণতে ভোট নিদিয়ে, কেৱল সমান ভোটত।"
       }
     },
     {
@@ -2699,8 +2699,8 @@
       },
       "options": [
         {
-          "en": "Rs 360",
-          "as": "360 টকা"
+          "en": "Rs 600",
+          "as": "600 টকা"
         },
         {
           "en": "Rs 400",
@@ -2711,14 +2711,14 @@
           "as": "500 টকা"
         },
         {
-          "en": "Rs 600",
-          "as": "600 টকা"
+          "en": "Rs 360",
+          "as": "360 টকা"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Total parts = 10, so the largest share is 5/10 x 1200 = Rs 600.",
-        "as": "মুঠ অংশ = 10, সেয়ে ডাঙৰ অংশ = 5/10 x 1200 = 600 টকা।"
+        "en": "Total parts = 2 + 3 + 5 = 10, so the largest share is 5/10 × 1200 = Rs 600. The three shares are Rs 240, Rs 360 and Rs 600.",
+        "as": "মুঠ ভাগ = 2 + 3 + 5 = 10, গতিকে আটাইতকৈ ডাঙৰ অংশ 5/10 × 1200 = 600 টকা। তিনিটা অংশ 240, 360 আৰু 600 টকা।"
       }
     },
     {
@@ -2747,8 +2747,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Indian National Congress was founded in 1885.",
-        "as": "ভাৰতীয় জাতীয় কংগ্ৰেছ 1885 চনত প্ৰতিষ্ঠা হৈছিল।"
+        "en": "The Indian National Congress was founded in 1885, so the answer is 1885. A. O. Hume and other leaders founded it in Bombay.",
+        "as": "ভাৰতীয় জাতীয় কংগ্ৰেছ 1885 চনত স্থাপিত হয়; সেয়ে উত্তৰটো 1885। এইটো 1885 চনত বোম্বাইত স্থাপিত হয়; প্ৰতিষ্ঠাতাৰ ভিতৰত এ. অ. হিউম।"
       }
     },
     {
@@ -2763,22 +2763,22 @@
           "as": "ভাই"
         },
         {
-          "en": "Maternal uncle",
-          "as": "মামা"
-        },
-        {
           "en": "Father",
           "as": "পিতৃ"
+        },
+        {
+          "en": "Maternal uncle",
+          "as": "মামা"
         },
         {
           "en": "Cousin",
           "as": "খুড়ী-ভাই"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Her mother's father is her grandfather, and his son is her maternal uncle.",
-        "as": "তাইৰ মাকৰ দেউতাক তাইৰ ককা, আৰু তেওঁৰ পুত্ৰ তাইৰ মামা।"
+        "en": "Her mother's father is her grandfather, and his son is her mother's brother, the maternal uncle. A brother of her mother is called a maternal uncle.",
+        "as": "মাকৰ দেউতা তেওঁৰ ককাক, তেওঁৰ পুত্ৰ মাকৰ ভাই অৰ্থাৎ মামা; সেয়ে উত্তৰটো মামা। মাকৰ ভাইক মামা বোলা হয়; তেওঁ ককাকৰ পুত্ৰ।"
       }
     },
     {
@@ -2807,8 +2807,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Removed = 100 - 72 = 28.",
-        "as": "আঁতৰোৱা = 100 - 72 = 28।"
+        "en": "The five numbers total 100 and the four left total 72, so the removed number is 28. The total falls from 100 to 72 when the number is removed.",
+        "as": "পাঁচটা সংখ্যাৰ যোগফল 100, বাকী চাৰিটাৰ 72; গতিকে আঁতৰোৱা সংখ্যা 28। 100 ৰ পৰা 72 বিয়োগ কৰিলে 28 পোৱা যায়।"
       }
     },
     {
@@ -2837,8 +2837,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Chandragupta Maurya founded the Maurya dynasty.",
-        "as": "চন্দ্ৰগুপ্ত মৌৰ্যই মৌৰ্য বংশ প্ৰতিষ্ঠা কৰিছিল।"
+        "en": "Chandragupta Maurya founded the Maurya dynasty around 322 BCE, so the answer is him. He ruled from about 322 to 298 BCE.",
+        "as": "চন্দ্ৰগুপ্ত মৌৰ্যই খ্ৰীষ্টপূৰ্ব 322 মানে মৌৰ্য বংশ প্ৰতিষ্ঠা কৰিছিল; সেয়ে উত্তৰটো তেওঁ। তেওঁ খ্ৰীষ্টপূৰ্ব 322 ৰ পৰা 298 লৈ ৰাজত্ব কৰিছিল।"
       }
     },
     {
@@ -2853,22 +2853,22 @@
           "as": "200"
         },
         {
-          "en": "220",
-          "as": "220"
-        },
-        {
           "en": "206",
           "as": "206"
+        },
+        {
+          "en": "220",
+          "as": "220"
         },
         {
           "en": "212",
           "as": "212"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "An adult human body has 206 bones.",
-        "as": "প্ৰাপ্তবয়স্ক মানৱ শৰীৰত 206 খন হাড় থাকে।"
+        "en": "An adult human body has 206 bones, while a newborn has about 300, so the answer is 206. Many bones fuse as a child grows into an adult.",
+        "as": "প্ৰাপ্তবয়স্ক মানুহৰ শৰীৰত 206 খন হাড়; নৱজাতকৰ প্ৰায় 300; সেয়ে উত্তৰটো 206। ডাঙৰ হোৱাৰ লগে লগে বহু হাড় লগ লাগে।"
       }
     },
     {
@@ -2887,18 +2887,18 @@
           "as": "জয়ষ্টিক"
         },
         {
-          "en": "Scanner",
-          "as": "স্কেনাৰ"
-        },
-        {
           "en": "Printer",
           "as": "প্ৰিণ্টাৰ"
+        },
+        {
+          "en": "Scanner",
+          "as": "স্কেনাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "A printer is an output device.",
-        "as": "প্ৰিণ্টাৰ এটা আউটপুট সঁজুলি।"
+        "en": "A printer produces printed output, while mouse, joystick and scanner are input devices, so the answer is Printer.",
+        "as": "প্ৰিণ্টাৰে ফলাফল ছপা কৰি দিয়ে; মাউছ, জয়ষ্টিক আৰু স্কেনাৰ ইনপুট; সেয়ে উত্তৰটো প্ৰিণ্টাৰ। মাউছ, জয়ষ্টিক আৰু স্কেনাৰ ইনপুট যন্ত্ৰ।"
       }
     },
     {
@@ -2917,18 +2917,18 @@
           "as": "144 বৰ্গ ছেমি"
         },
         {
-          "en": "72 square cm",
-          "as": "72 বৰ্গ ছেমি"
-        },
-        {
           "en": "64 square cm",
           "as": "64 বৰ্গ ছেমি"
+        },
+        {
+          "en": "72 square cm",
+          "as": "72 বৰ্গ ছেমি"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Area = 1/2 x 16 x 9 = 72 square cm.",
-        "as": "কালি = 1/2 x 16 x 9 = 72 বৰ্গ ছেমি।"
+        "en": "Area = 1/2 × base × height = 1/2 × 16 × 9 = 72 square cm, so the answer is 72 square cm. The height is measured at right angles to the base.",
+        "as": "কালি = 1/2 × ভূমি × উচ্চতা = 1/2 × 16 × 9 = 72 বৰ্গ ছেমি; সেয়ে উত্তৰটো 72 বৰ্গ ছেমি। উচ্চতা ভূমিৰ লগত সমকোণত জোখা হয়।"
       }
     },
     {
@@ -2939,12 +2939,12 @@
       },
       "options": [
         {
-          "en": "3 hours",
-          "as": "3 ঘণ্টা"
-        },
-        {
           "en": "2.5 hours",
           "as": "2.5 ঘণ্টা"
+        },
+        {
+          "en": "3 hours",
+          "as": "3 ঘণ্টা"
         },
         {
           "en": "2 hours",
@@ -2955,10 +2955,10 @@
           "as": "2.75 ঘণ্টা"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Distance = 15 km, and 15/6 = 2.5 hours.",
-        "as": "দূৰত্ব = 15 কিমি, আৰু 15/6 = 2.5 ঘণ্টা।"
+        "en": "Distance = 5 × 3 = 15 km, and 15/6 = 2.5 hours, so the answer is 2.5 hours. Faster walking means less time for the same distance.",
+        "as": "দুৰত্ব = 5 × 3 = 15 কিমি, আৰু 15/6 = 2.5 ঘণ্টা; সেয়ে উত্তৰটো 2.5 ঘণ্টা। বেগী খোজেৰে একেই দুৰত্ব কম সময়ত যায়।"
       }
     },
     {
@@ -2970,7 +2970,7 @@
       "options": [
         {
           "en": "S",
-          "as": "S"
+          "as": "S (এছ)"
         },
         {
           "en": "Cannot be determined from the given data",
@@ -2978,17 +2978,17 @@
         },
         {
           "en": "T",
-          "as": "T"
+          "as": "T (টি)"
         },
         {
           "en": "R",
-          "as": "R"
+          "as": "R (আৰ)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The tallest is not named in the given information.",
-        "as": "দিয়া তথ্যত আটাইতকৈ ওখজনৰ নাম নাই।"
+        "en": "R is between S and T, and T is not the tallest, so the tallest is some unnamed friend and the answer cannot be determined.",
+        "as": "R, S আৰু T ৰ মাজত আৰু T আটাইতকৈ ওখ নহয়, গতিকে আটাইতকৈ ওখজন কোনোবা নোকোৱা বন্ধু; সেয়ে নিৰ্ণয় কৰিব নোৱাৰি।"
       }
     },
     {
@@ -2999,26 +2999,26 @@
       },
       "options": [
         {
-          "en": "360 degrees",
-          "as": "360 ডিগ্ৰী"
+          "en": "180 degrees",
+          "as": "180 ডিগ্ৰী"
         },
         {
           "en": "270 degrees",
           "as": "270 ডিগ্ৰী"
         },
         {
-          "en": "180 degrees",
-          "as": "180 ডিগ্ৰী"
+          "en": "360 degrees",
+          "as": "360 ডিগ্ৰী"
         },
         {
           "en": "540 degrees",
           "as": "540 ডিগ্ৰী"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The interior angles of a quadrilateral add up to 360 degrees.",
-        "as": "চতুৰ্ভুজৰ অন্তঃকোণবোৰৰ যোগফল 360 ডিগ্ৰী।"
+        "en": "A quadrilateral splits into two triangles, so its angles add to 2 × 180 = 360 degrees. A pentagon would give 540 degrees instead.",
+        "as": "চতুৰ্ভুজক দুটা ত্ৰিভুজত ভগাব পাৰি, গতিকে কোণৰ যোগফল 2 × 180 = 360 ডিগ্ৰী। পঞ্চভুজৰ কোণৰ যোগফল 540 ডিগ্ৰী হয়।"
       }
     },
     {
@@ -3047,8 +3047,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Assam is the largest tea-producing state in India.",
-        "as": "অসম ভাৰতৰ আটাইতকৈ বেছি চাহ উৎপাদন কৰা ৰাজ্য।"
+        "en": "Assam is the world's largest tea-growing region and leads India in tea output, so the answer is Assam.",
+        "as": "অসম পৃথিৱীৰ আটাইতকৈ ডাঙৰ চাহ উৎপাদক অঞ্চল আৰু ভাৰতত শীৰ্ষত; সেয়ে উত্তৰটো অসম। অসম চাহ উৎপাদনত ভাৰতত প্ৰথম।"
       }
     }
   ]

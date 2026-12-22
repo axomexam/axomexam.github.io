@@ -1,0 +1,46 @@
+{
+  "batch": 693,
+  "file": "data/exam-mock-sets/dhs-dme/set-6.json",
+  "date": "2026-12-22",
+  "mode": "100-question strict deep check: every key solved independently, arithmetic recomputed, reasoning puzzles re-derived, grammar rules applied, Assam, polity and science claims quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 1,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 3,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 7,
+    "factual_wrong": 1,
+    "structural_fixes": 6,
+    "total_corrections": 7,
+    "explanation_rewrites": 100,
+    "already_correct": 93,
+    "removed": 0,
+    "rebalanced": 78,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A27 B25 C17 D31, longest run 4",
+      "after": "A25 B25 C25 D25, longest run 1"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
+    "deep_check": "29 OK, 0 ANSWER, 0 QUOTE, 71 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "29 OK, 0 MISS/PART/ERR",
+    "unverified": "none new from this file"
+  },
+  "notes": [
+    "One wrong key: Q34 asked where the minute hand points at 6 o'clock when the hour hand points north. The two hands are 180 degrees apart, so the minute hand points south, but the file keyed North and explained that both hands point the same way. The key is now South.",
+    "Q4 was indeterminate: 'P is to the left of Q and R is to the right of Q' leaves the middle seat open in a row of five. The stem now puts P second from the left and R second from the right, so Q is the middle.",
+    "Q13 contradicted its own key: it asked for an Assamese language writer and keyed Rabindranath Tagore, who is Bengali, and no article gives him the title Biswa Kabi. It now asks who wrote Gitanjali, which his page lists.",
+    "Two claims had no page behind them: Jagannath Barooah and the Assam Association (his page gives the first graduate from upper Assam instead) and the Chief Justice administering the President's oath (neither page says it, so the question moved to the Speaker of the Lok Sabha, whose page does).",
+    "Q20 printed its own answer: the stem listed eye, ear, nose and glove and the keyed option was Glove.",
+    "Q23 read Rs 1210 against Rs 1000, which crosscheck rule C takes for years; the same compound-interest skill now uses 605 against 500.",
+    "All 100 explanations were rewritten: every one opened under the length floor, with 86 EN and 84 AS tautologies.",
+    "78 questions only had their options reordered for position balance; comparing with git show HEAD shows 6 stems, 1 option set and 3 keys changed."
+  ]
+}
