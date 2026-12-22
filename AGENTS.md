@@ -7244,7 +7244,7 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 797 ledgers (batches 1 to 789, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
+| Audited with a ledger | 798 ledgers (batches 1 to 793, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
 | Last push | PR #133, squash `f80bfa1f`, batches 731 to 767 (37 files, 16 wrong answers, 9 second-answer repairs, 20 structural), Pages build success. Earlier: PR #132, squash `0ff11604`, batches 687 to 730 (44 files, 4,400 questions, 27 wrong answers); PR #131, squash `4fd76df3`, batches 652 to 686. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
 | Left | **592 files, 75,359 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
@@ -7275,7 +7275,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `python3 audit/coverage.py --next`; also worth a sweep: `grep -r "utmost effort" data/` for the Q177/Q249 template defect |
+| Next file, alphabetically | `assam-history` (409) is read through end to end; its explanation backlog is open. Next: `python3 audit/coverage.py --next` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -8537,6 +8537,15 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batches 790-793, assam-history read end to end
+409 items, four sittings, options included. **Two wrong keys and one over-claim** in a file whose dates and dynasties were all clean:
+Q114 keyed the Brahmaputra as the boundary river of the 1639 Asurar Ali treaty when the treaty fixed the **Barnadi** and no option
+named it; Q287 built a question on an epithet (**Bishwa Ratna**) that no source carries; Q350 asked for the year the Maidams were
+*included* in the UNESCO list while keying 2023, which is the **nomination** year.
+**Lessons**: (1) dates and dynasties in this bank are reliable - the errors sit in **boundary geography, epithets and the border
+between nomination and inscription**. (2) `crosscheck.py` missed the second negative stem (Q143) because only the capitalised `NOT`
+was matched, so the rule-E sweep has to be a manual regex too. (3) When a stem and its key disagree by one word (*included* vs
+*nominated*), fix the stem to the sourced question rather than guessing the year.
 ### Batch 789, the same defect in a second file
 adre-grade-3 idioms, 344 q: gate **328 failing -> PASS 344/344**, and **one wrong answer** - Q177 is *the same item* as Q249 in the
 police idioms bank: `pull one's socks up` with the key 'to make a determined effort' and the distractor 'to make the utmost effort',
