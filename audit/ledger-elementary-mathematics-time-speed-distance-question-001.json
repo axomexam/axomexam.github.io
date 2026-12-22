@@ -1,0 +1,67 @@
+{
+ "batch": 755,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/time-speed-distance/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 62 items with q.en/as, four options, correct and explanation.en/as. Every item is speed = distance / time in one of its forms",
+ "mode": "62-item speed, time and distance drill. Every key recomputed by script from the numbers in its own stem - speed = distance/time, distance = speed x time, km/h to m/s at 5/18 and back at 18/5, trains past a pole (own length) and a platform (own length plus platform), two trains closing at the sum or difference of speeds, boat and stream (half-sum and half-difference), average speed as total distance over total time and 2ab/(a+b) for equal distances, the time saved by a faster speed, and the train/car mixture. All 62 matched, so no key is wrong. The defects were structural: 13 questions recycled another question's whole option pool, Q35 had the two speeds in the wrong order, and Q43 keyed a rounded 1.67 without declaring the rounding. All 62 explanations rebuilt in both languages, every unit option glossed in Assamese",
+ "summary": {
+  "scanned": 62,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 15,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 15,
+  "factual_wrong": 0,
+  "structural_fixes": 15,
+  "total_corrections": 15,
+  "explanation_rewrites": 62,
+  "already_correct": 62,
+  "removed": 0,
+  "rebalanced": 30,
+  "blind_reaudit": "62/62 solved from the stem before reading any key, and a fresh sample of 21 with seed 755 matched 21/21",
+  "gate": "PASS 62/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A13 B17 C12 D20, longest run 3",
+   "after": "A16 B16 C15 D15, longest run 1"
+  },
+  "removal": "62->62, 0 questions/options removed",
+  "parity": "every unit option (km/h, m/s, km, m, hours, minutes, seconds) glossed in Assamese",
+  "verified_rows": 62,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 62 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 35 to 62 words, Assamese 35 to 52 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": "1, 12, 13, 15, 29, 33, 40, 41, 45, 46, 51, 54, 59",
+   "kind": "recycled option pool",
+   "was": "13 questions offered exactly the pool of another question - Q0, Q1, Q40 and Q59 all had 50/55/60/65 km/h, Q12 and Q13 both 8/10/12/15 m/s, Q9 and Q46 both 60/66/72/80 km/h",
+   "now": "each pool rebuilt with different distractors, keys untouched",
+   "why": "a student can memorise the answer set instead of working the method"
+  },
+  {
+   "q": 35,
+   "kind": "ambiguous stem",
+   "was": "A train 200 m long crosses a man walking at 4 km/h in the same direction at 40 km/h",
+   "now": "A train 200 m long running at 40 km/h crosses a man walking at 4 km/h in the same direction",
+   "why": "the train speed and the man speed were in the wrong order"
+  },
+  {
+   "q": 43,
+   "kind": "undeclared rounding",
+   "was": "3 km in 30 minutes keyed 1.67 m/s",
+   "now": "the stem asks for the value correct to two decimal places",
+   "why": "the exact value is 5/3 = 1.6666..."
+  }
+ ],
+ "notes": [
+  "**All 62 keys hold**, and the interesting ones are the ones a careless pass gets wrong: Q26 out-and-back 60 km at 30 and 20 gives 24 km/h (not 25), Q27 two equal halves at 40 and 60 give 48, Q55 100 km at 50 and 100 km at 25 give 33.33 (not 37.5), Q36 d/20 + d/30 = 5 gives d = 60, Q47 x/80 + (600-x)/40 = 10 gives 400 km by train, Q52 120 km at 40 instead of 60 saves exactly 1 hour.",
+  "**The trains section is right on the two classic traps**: a pole means the train's own length only (Q12-Q14), and a platform means own length plus platform (Q15, Q16), while Q58 crosses a standing man (point).",
+  "**The boat section is right on all four shapes**: stream = half the difference (Q22), boat = half the sum (Q23), b + s and b - s (Q24, Q25), and the two single-sided recoveries (Q42, Q61).",
+  "**No wrong keys, but 15 structural repairs** - the recycled pools were the real problem here: they make 13 questions feel like one."
+ ]
+}

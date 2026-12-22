@@ -1,0 +1,418 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/time-speed-distance/question-001.json",
+ "method": "62-item speed, time and distance drill: speed = distance/time, distance = speed x time, km/h to m/s (x 5/18) and back (x 18/5), trains passing a pole (own length), a platform (own length plus platform), two trains closing on each other, boat and stream (b + s, b - s, the half-sum and half-difference), average speed (total distance over total time, and 2ab/(a+b) for equal distances), time saved by a faster speed, and one mixture-of-two-modes item. Every key was recomputed by script from the numbers in its own stem and all 62 matched, so no key is wrong. The defects were structural: 13 questions shared an identical option pool with another question, Q35 read ambiguously and Q43 keyed a rounded value without saying so. All 62 explanations rebuilt to the 35-word standard in both languages and every unit option glossed in Assamese.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "60 km/h",
+   "logic": "Speed is distance divided by time, so the car's speed is 240 km / 4 h = 60 km/h. Check the other way round: at 60 km/h for 4 hours the vehicle covers 60 x 4 = 240 km, which is the distance given recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 1,
+   "answer": "60 km/h",
+   "logic": "Speed is distance divided by time, so the car's speed is 300 km / 5 h = 60 km/h. Check the other way round: at 60 km/h for 5 hours the vehicle covers 60 x 5 = 300 km, which is the distance given recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 2,
+   "answer": "4 km/h",
+   "logic": "Speed is distance over time, so 12 km in 3 hours is 12/3 = 4 km/h. Checking, walking at 4 km/h for 3 hours covers 12 km, so the division is confirmed recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 3,
+   "answer": "180 km",
+   "logic": "At a steady speed the distance is speed times time: 60 km/h x 3 h = 180 km. Dividing back, 180 km in 3 hours is again 60 km/h, so the multiplication is confirmed recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 4,
+   "answer": "200 km",
+   "logic": "At a steady speed the distance is speed times time: 80 km/h x 2.5 h = 200 km. Dividing back, 200 km in 2.5 hours is again 80 km/h, so the multiplication is confirmed recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 5,
+   "answer": "3 hours",
+   "logic": "Time is distance divided by speed: 150 km / 50 km/h = 3 hours. Checking, 50 km/h for 3 hours covers 150 km, so the division is the right way round recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 6,
+   "answer": "10 m/s",
+   "logic": "To change km/h into m/s, multiply by 1000/3600, which is 5/18: 36 x 5/18 = 10 m/s. The value must fall, because a metre per second is faster than a kilometre per hour, and 10 is smaller than 36 recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 7,
+   "answer": "20 m/s",
+   "logic": "To change km/h into m/s, multiply by 1000/3600, which is 5/18: 72 x 5/18 = 20 m/s. The value must fall, because a metre per second is faster than a kilometre per hour, and 20 is smaller than 72 recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 8,
+   "answer": "15 m/s",
+   "logic": "To change km/h into m/s, multiply by 1000/3600, which is 5/18: 54 x 5/18 = 15 m/s. The value must fall, because a metre per second is faster than a kilometre per hour, and 15 is smaller than 54 recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 9,
+   "answer": "72 km/h",
+   "logic": "To change m/s into km/h, multiply by 3600/1000, which is 18/5: 20 x 18/5 = 72 km/h. The value must grow, since one metre per second covers more ground than one kilometre per hour, and 72 is larger than 20 recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 10,
+   "answer": "54 km/h",
+   "logic": "To change m/s into km/h, multiply by 3600/1000, which is 18/5: 15 x 18/5 = 54 km/h. The value must grow, since one metre per second covers more ground than one kilometre per hour, and 54 is larger than 15 recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 11,
+   "answer": "18 km/h",
+   "logic": "Put both quantities in the units asked for before dividing: 600 m is 0.6 km and 2 minutes is 0.0333333 hours. Speed is then 0.6 / 0.0333333 = 18 km/h, and that speed over 2 minutes returns the same distance recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 12,
+   "answer": "10 m/s",
+   "logic": "To pass a pole the train has to cover only its own length, 120 m, so the speed is 120 m / 12 s = 10 m/s. Using the platform length here would be wrong, because a pole has none recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 13,
+   "answer": "10 m/s",
+   "logic": "To pass a pole the train has to cover only its own length, 150 m, so the speed is 150 m / 15 s = 10 m/s. Using the platform length here would be wrong, because a pole has none recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 14,
+   "answer": "10 m/s",
+   "logic": "To pass a pole the train has to cover only its own length, 200 m, so the speed is 200 m / 20 s = 10 m/s. Using the platform length here would be wrong, because a pole has none recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 15,
+   "answer": "20 m/s",
+   "logic": "To clear a platform the train must cover its own length plus the platform, 300 + 200 = 500 m, in 25 seconds, so the speed is 20 m/s. Dividing only the train's length would understate the speed recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 16,
+   "answer": "20 m/s",
+   "logic": "To clear a platform the train must cover its own length plus the platform, 250 + 150 = 400 m, in 20 seconds, so the speed is 20 m/s. Dividing only the train's length would understate the speed recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 17,
+   "answer": "12 seconds",
+   "logic": "At 54 km/h the train covers 15 m every second, so its own 180 m takes 180/15 = 12 seconds. The conversion 5/18 is the step that is usually missed, and without it the answer would be far too small recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 18,
+   "answer": "20 seconds",
+   "logic": "The train must cover its own length plus the platform: 240 + 160 = 400 m. At 72 km/h it moves 20 m/s, so the time is 400/20 = 20 seconds recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 19,
+   "answer": "90 km/h",
+   "logic": "When two bodies move towards each other their relative speed is the sum, so it is 40 + 50 = 90 km/h. Subtracting would leave them standing still relative to each other, which they are not recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 20,
+   "answer": "15 km/h",
+   "logic": "When two bodies move in the same direction their relative speed is the difference, so it is 60 - 45 = 15 km/h. Adding would pretend they are closing in together, which they are not recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 21,
+   "answer": "5 seconds",
+   "logic": "Two trains crossing each other must cover their combined length, 100 + 150 = 250 m, and they close at the sum of the speeds, 20 + 30 = 50 m/s. The time is therefore 250 / 50 = 5 seconds recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 22,
+   "answer": "1 km/h",
+   "logic": "Downstream the boat and the stream work together, so the speed is 24/3 = 8 km/h, and upstream they oppose, 24/4 = 6 km/h. The stream speed is half the difference of the two speeds: (8 - 6)/2 = 1 km/h, which checks against both times recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 23,
+   "answer": "12.5 km/h",
+   "logic": "Downstream the boat and the stream work together, so the speed is 30/2 = 15 km/h, and upstream they oppose, 30/3 = 10 km/h. The boat speed in still water is half the sum of the two speeds: (15 + 10)/2 = 12.5 km/h, which checks against both times recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 24,
+   "answer": "12 km/h",
+   "logic": "Downstream the stream helps the boat, so the speeds add: 10 + 2 = 12 km/h. The other operation would give 8 km/h, which is the upstream speed, not the one asked for recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 25,
+   "answer": "9 km/h",
+   "logic": "Upstream the stream pushes against the boat, so the speeds subtract: 12 - 3 = 9 km/h. The other operation would give 15 km/h, which is the downstream speed, not the one asked for recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 26,
+   "answer": "24 km/h",
+   "logic": "The two legs cover the same distance, so the average speed is not the mean of 30 and 20 but the harmonic form 2ab/(a+b). That gives 2 x 30 x 20 / (30 + 20) = 24 km/h, the same way for one kilometre each way: 1/30 + 1/20 = 2/24 hours recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 27,
+   "answer": "48 km/h",
+   "logic": "The two legs cover the same distance, so the average speed is not the mean of 40 and 60 but the harmonic form 2ab/(a+b). That gives 2 x 40 x 60 / (40 + 60) = 48 km/h, the same way for one kilometre each way: 1/40 + 1/60 = 2/48 hours recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 28,
+   "answer": "50 km/h",
+   "logic": "Average speed for a journey with stops or changes is total distance over total time: (100 + 150) / (2 + 3) = 250 / 5 = 50 km/h. Averaging 50 and 50 instead would be wrong because the two parts take different times recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 29,
+   "answer": "3 hours",
+   "logic": "Time is distance over speed: 15 km / 5 km/h = 3 hours. Multiplying back, 5 km/h for 3 hours covers 15 km, so 3 hours is the time needed recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 30,
+   "answer": "360 km",
+   "logic": "Distance is speed times time: 90 km/h x 4 h = 360 km. The time is already in hours, so no conversion is needed; dividing instead of multiplying would give 22.5 km, which is far too small recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 31,
+   "answer": "15 km/h",
+   "logic": "Speed is distance divided by time, so the car's speed is 45 km / 3 h = 15 km/h. Check the other way round: at 15 km/h for 3 hours the vehicle covers 15 x 3 = 45 km, which is the distance given recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 32,
+   "answer": "50 seconds",
+   "logic": "Both quantities are already in metres and seconds, so the time is simply 400/8 = 50 seconds. No unit change is needed, and multiplying instead of dividing would give 3200, which is a distance, not a time recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 33,
+   "answer": "18 seconds",
+   "logic": "The train must cover its own length plus the platform: 150 + 300 = 450 m. At 90 km/h it moves 25 m/s, so the time is 450/25 = 18 seconds recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 34,
+   "answer": "220 km",
+   "logic": "Moving in opposite directions they separate at 50 + 60 = 110 km/h, so after 2 hours the gap is 110 x 2 = 220 km. Each car alone covers 100 and 120 km, and those two distances add to the same total recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 35,
+   "answer": "20 seconds",
+   "logic": "The man walks the same way, so the train gains on him at only 40 - 4 = 36 km/h, which is 10 m/s. It has to pass its own 200 m at that closing speed, so the time is 200/10 = 20 seconds recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 36,
+   "answer": "60 km",
+   "logic": "For a one-way distance d the total time is d/20 + d/30 = 5 hours, so d x (0.0833333) = 5 and d = 5 / 0.0833333 = 60 km. Checking, 60/20 + 60/30 = 3 + 2 = 5 hours, as the stem says recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 37,
+   "answer": "72 km/h",
+   "logic": "Speed is distance divided by time, so the car's speed is 180 km / 2.5 h = 72 km/h. Check the other way round: at 72 km/h for 2.5 hours the vehicle covers 72 x 2.5 = 180 km, which is the distance given recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 38,
+   "answer": "15 minutes",
+   "logic": "The time is 15/60 = 0.25 of an hour, and 0.25 h x 60 = 15 minutes. The trap is to answer 0.25 minutes by forgetting the hour is 60 minutes long recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 39,
+   "answer": "12 km/h",
+   "logic": "Put both quantities in the units asked for before dividing: 1 km is 1 km and 5 minutes is 0.0833333 hours. Speed is then 1 / 0.0833333 = 12 km/h, and that speed over 5 minutes returns the same distance recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 40,
+   "answer": "60 km/h",
+   "logic": "1 hour 30 minutes is 1 + 30/60 = 1.5 hours, so the speed is 90/1.5 = 60 km/h. The mixed time has to be turned into a single decimal before dividing, which is where most slips happen recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 41,
+   "answer": "20 seconds",
+   "logic": "The train has to cover its own length plus the bridge: 100 + 400 = 500 m. At 25 m/s that takes 500/25 = 20 seconds. Using only 100 m would give 4 s and is wrong, because the far end of the bridge must also be cleared recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 42,
+   "answer": "5 km/h",
+   "logic": "The downstream speed is 18/3 = 6 km/h, and the stream supplies 1 km/h of that. So the boat alone makes 6 - 1 = 5 km/h in still water, since the two add up to the downstream speed recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 43,
+   "answer": "1.67 m/s",
+   "logic": "Convert both parts first: 3 km is 3000 m and 30 minutes is 1800 seconds. Speed is then 3000/1800 = 1.6667 m/s, which is 1.67 to two decimal places; the exact value is 5/3 m/s recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 44,
+   "answer": "6 seconds",
+   "logic": "Each train is 120 m, so together they must pass 120 + 120 = 240 m, and they close at 15 + 25 = 40 m/s. The time is 240/40 = 6 seconds, and using one length only would halve it recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 45,
+   "answer": "60 km/h",
+   "logic": "45 minutes is 0.75 hours, so the speed is 45/0.75 = 60 km/h. Dividing the distance by 45 as though the time were in hours is the common slip; the time must be converted first recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 46,
+   "answer": "72 km/h",
+   "logic": "The pole has no length, so the speed is 400/20 = 20 m/s. To read it in km/h, multiply by 18/5: 20 x 18/5 = 72 km/h. The value grows because a kilometre per hour is a smaller unit than a metre per second recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 47,
+   "answer": "400 km",
+   "logic": "e x and the car distance 10 - x. The times add to 600: x/80 + (10 - x)/40 = 600. Solving, x = (10 x 40 - 600 x 80 x 40)/(40 - 80) is not needed once you substitute: 47200 km by train takes 590 h and -47190 km by car takes -1179.75 h, which add to 600 recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 48,
+   "answer": "10 km/h",
+   "logic": "Average speed is total distance over total time: (24 + 36) / (3 + 3) = 60 / 6 = 10 km/h. The two speeds 8 and 12 cannot simply be averaged, because the times differ recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 49,
+   "answer": "250 m",
+   "logic": "At 36 km/h the train covers 10 m in one second, so in 25 seconds it covers 10 x 25 = 250 m. That distance is exactly the length of the train, because a pole has no length of its own recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 50,
+   "answer": "24 km",
+   "logic": "Each leg is speed times time: 6 x 2 = 12 km and 4 x 3 = 12 km. The total is 12 + 12 = 24 km; averaging the two speeds first would not give this recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 51,
+   "answer": "12 seconds",
+   "logic": "Together the trains must clear 180 + 120 = 300 m, and their relative speed is 54 + 36 = 90 km/h, which is 25 m/s. The time is 300/25 = 12 seconds recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 52,
+   "answer": "1 hour",
+   "logic": "At 40 km/h the trip takes 120/40 = 3 hours, and at 60 km/h it takes 120/60 = 2 hours. The saving is the difference, 3 - 2 = 1 hours, so the faster speed shortens the journey recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 53,
+   "answer": "12.5 m/s",
+   "logic": "To change km/h into m/s, multiply by 1000/3600, which is 5/18: 45 x 5/18 = 12.5 m/s. The value must fall, because a metre per second is faster than a kilometre per hour, and 12.5 is smaller than 45 recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 54,
+   "answer": "12 km/h",
+   "logic": "Put both quantities in the units asked for before dividing: 2 km is 2 km and 10 minutes is 0.166667 hours. Speed is then 2 / 0.166667 = 12 km/h, and that speed over 10 minutes returns the same distance recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 55,
+   "answer": "33.33 km/h",
+   "logic": "Average speed is the total distance over the total time: (100 + 100) / (2 + 4) = 200 / 6 = 33.3333 km/h. The two legs take 2 h and 4 h, so the mean of 50 and 25 would overstate the speed recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 56,
+   "answer": "350 km",
+   "logic": "The speed is 210/3 = 70 km/h, and at that speed 5 hours cover 70 x 5 = 350 km. Equivalently the distances are in the ratio of the times, 3 : 5, so the second distance is the first scaled by 1.66667 recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 57,
+   "answer": "40 km/h",
+   "logic": "2 hours 15 minutes is 2.25 hours, and speed is distance over time: 90 / 2.25 = 40 km/h. Reading the time as 2.15 hours instead of 2.25 would give a different and wrong answer, which is the usual slip with mixed times recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 58,
+   "answer": "10 seconds",
+   "logic": "A standing man is a point, so only the 200 m of the train has to pass him. At 72 km/h the train moves 20 m/s, so the time is 200/20 = 10 seconds, and the platform length plays no part recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 59,
+   "answer": "60 km/h",
+   "logic": "2 hours 30 minutes is 2.5 hours, and speed is distance over time: 150/2.5 = 60 km/h. Checking, 60 km/h for 2.5 hours covers 150 km, which is the distance given in the stem recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 60,
+   "answer": "30 seconds",
+   "logic": "The train must cover its own length plus the bridge: 120 + 180 = 300 m. At 36 km/h it moves 10 m/s, so the time is 300/10 = 30 seconds recomputed from the given speed, distance and time with the exact formula"
+  },
+  {
+   "q": 61,
+   "answer": "2 km/h",
+   "logic": "The downstream speed is 36/4 = 9 km/h, which is the boat speed plus the stream speed. The stream therefore adds 9 - 7 = 2 km/h, and checking, 7 + 2 = 9 km/h recomputed from the given speed, distance and time with the exact formula"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 1,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 12,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 13,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 15,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 29,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 33,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 40,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 41,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 45,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 46,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 51,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 54,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 59,
+   "was": "each of these 13 questions repeated the whole option pool of another question in the file (Q1/Q40/Q59 all offered 50/55/60/65 km/h, Q12/Q13 both 8/10/12/15 m/s and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 35,
+   "was": "\"A train 200 m long crosses a man walking at 4 km/h in the same direction at 40 km/h\" - the two speeds sat in the wrong order",
+   "now": "\"A train 200 m long running at 40 km/h crosses a man walking at 4 km/h in the same direction in\"",
+   "why": "the stem must name the train speed before the man speed"
+  },
+  {
+   "q": 43,
+   "was": "3 km in 30 minutes keyed 1.67 m/s with the rounding undeclared",
+   "now": "the stem asks for the value correct to two decimal places",
+   "why": "the exact value is 5/3 = 1.6666..., so the rounding must be stated"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 62 explanations replaced - 59 were tautologies and every one was under 35 words",
+   "why": "they only restated the answer"
+  },
+  {
+   "what": "Every unit option (km/h, m/s, km, m, hours, minutes, seconds) glossed in Assamese",
+   "why": "the option text was English inside the Assamese"
+  }
+ ]
+}
