@@ -1,0 +1,67 @@
+{
+ "batch": 776,
+ "file": "data/exams/assam-police-combo/general-english/vocabulary/synonyms-antonyms/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a list of 401 items, each with q.en/as, four options and explanation.en/as",
+ "mode": "401 synonym and antonym items (127 synonym, 199 antonym, 75 'closest in meaning'). Two wrong answers of the same species found by reading: Q151 abrupt offered 'steep' beside the key 'sudden' (Wiktionary: abrupt = 'Extremely steep or craggy'), and Q208 create offered 'build' beside 'produce' (build = 'To form something by combining materials'). Q190 repeated Q189 in the reverse direction (careful -> cautious, then cautious -> careful) and was given a new headword. Separately, 150 items had no Assamese option text at all - the English word was copied into the Assamese field - and 600 option texts were glossed.",
+ "summary": {
+  "scanned": 401,
+  "wrong_key": 2,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 3,
+  "factual_wrong": 2,
+  "structural_fixes": 1,
+  "total_corrections": 3,
+  "explanation_rewrites": 0,
+  "already_correct": 399,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "401/401 read; 1,604 WordNet pair classifications run as a second pass and it found no further second-answer",
+  "gate": "keys PASS; 251 items still fail the explanation gate (stub text), carried to the next pass on this file",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 401 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A101 B100 C100 D100, run 4",
+   "after": "A102 B100 C100 D99, run 4 (option text changed, indices kept)"
+  },
+  "removal": "401->401",
+  "parity": "600 option glosses added; every option now carries real Assamese",
+  "verified_rows": 401,
+  "verified_quotes": 3,
+  "deep_check": "Wiktionary quotes for the two swapped words; WordNet over the whole file",
+  "explanation_words": "untouched in this pass"
+ },
+ "defects": [
+  {
+   "q": 151,
+   "type": "wrong_key",
+   "was": "abrupt: gradual / steep / polite / sudden",
+   "now": "gradual / smooth / polite / sudden",
+   "why": "abrupt has the sense 'Extremely steep or craggy', so steep was also a correct synonym"
+  },
+  {
+   "q": 208,
+   "type": "wrong_key",
+   "was": "create: break / build / produce / damage",
+   "now": "break / imitate / produce / damage",
+   "why": "build means 'To form something by combining materials', which is create"
+  },
+  {
+   "q": 190,
+   "type": "duplicate_fact",
+   "was": "cautious -> careful, right after Q189 careful -> cautious",
+   "now": "abhor -> detest",
+   "why": "two consecutive items, one word-pair"
+  }
+ ],
+ "notes": [
+  "**The same two defects as the other vocabulary file**: abrupt/steep and create/build. When one file of a family has a defect, grep the family - this one carried both.",
+  "**150 items had no Assamese at all**: the English word sat in the Assamese field (`option_0_untranslated` on every one). 163 distinct words covered all 600 options.",
+  "**Antonym direction checked as its own test**: a distractor that is also an antonym would be a second correct answer. All 199 antonym items pass; the keys are genuine antonyms (many with WordNet antonym links) and the distractors are synonyms or unrelated words.",
+  "**251 explanations still stub** ('X is a synonym of Y') and are recorded as the next pass, not as done."
+ ]
+}
