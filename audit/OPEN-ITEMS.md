@@ -18,12 +18,9 @@ Nothing in this file is closed by saying it is closed. Every line names a number
 - crosscheck A0 C0 E0 F0 G0, nothing removed
 
 ### 2. `adre-grade-3/.../rivers-mountains-states` — 380 items
-- keys read: 45 of 380 (no wrong key found in that stretch)
-- **explanation gate: 372 failing** — `EXPL.as_tautology 366`, `EXPL.en_tautology 348`, `en_too_short 346`, `as_too_short 345`, `as_stub_of_en 16`
-- **25 reverse-duplicate pairs remain** (56 found, 31 replaced with distinct facts)
-- **crosscheck A1** — one flag whose location is not yet pinned
-- **items 45–380 unread**
-- batch 797's twelve dam items have thin explanations — recorded as owed, not done
+- explanation gate: **PASS 380/380** (batch 800)
+- crosscheck: **A0 C0 E0 F0 G0** (last flag was Q90, answer in stem, now the Bansagar item)
+- **still open: 25 reverse-duplicate pairs, and items 45–380 not yet read fact by fact**
 
 ## Rule this register exists to enforce
 
