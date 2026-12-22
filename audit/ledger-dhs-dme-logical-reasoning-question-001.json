@@ -1,0 +1,81 @@
+{
+ "batch": 713,
+ "file": "data/exam-mock-sets/extra/dhs-dme/logical-reasoning/question-001.json",
+ "date": "2026-12-22",
+ "schema": "list of 97 question objects: id, q, options (en/as), correct, explanation (en/as); number series, odd one out, coding-decoding, blood relations, direction sense, syllogism, ranking, clock and calendar",
+ "mode": "97-question deep check: every key worked out from the puzzle with the options shuffled and the key hidden (seeds 7131-7132) before it was read, then each item re-solved on paper. Reasoning has no external source, so every row carries the derivation; 17 rule-A hits are inherent to the puzzle type",
+ "summary": {
+  "scanned": 97,
+  "wrong_key": 3,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 5,
+  "factual_wrong": 3,
+  "structural_fixes": 2,
+  "total_corrections": 5,
+  "explanation_rewrites": 97,
+  "already_correct": 92,
+  "removed": 0,
+  "rebalanced": 75,
+  "blind_reaudit": "97/97 worked out blind. Four disagreements with the stored key (Q25, Q26, Q49, Q72) and one item with no correct option found while re-solving (Q40)",
+  "gate": "PASS 97/0",
+  "crosscheck": "A17 (inherent) C0 E0 F0 G0",
+  "positions": {
+   "before": "A23 B26 C23 D25, longest run 3",
+   "after": "A25 B24 C24 D24, longest run 1"
+  },
+  "removal": "97->97, 0 questions/options removed",
+  "parity": "EN >=100 chars, AS >=100 chars, every explanation opens with the rule for its type; coded-word options carry an Assamese marker",
+  "deep_check": "0 OK, 0 ANSWER, 97 NOENTRY by design (reasoning rows carry the derivation, not a URL)",
+  "verified_rows": 97,
+  "verified_quotes": "0 rows to quote - reasoning has no external source",
+  "unverified": "none in this file"
+ },
+ "defects": [
+  {
+   "q": 26,
+   "kind": "wrong key",
+   "was": "Book",
+   "now": "Bag",
+   "why": "we read with a book, and the code renames a book as a bag, so the word to say is bag; the stored explanation stopped one step early"
+  },
+  {
+   "q": 49,
+   "kind": "wrong key",
+   "was": "North",
+   "now": "South",
+   "why": "at 6 o'clock the hands point in opposite directions, so if the hour hand at 6 is north, the minute hand at 12 is south; the stored explanation wrongly said both hands point the same way"
+  },
+  {
+   "q": 72,
+   "kind": "wrong key",
+   "was": "Saturday",
+   "now": "Friday",
+   "why": "yesterday Tuesday means today Wednesday and the day after tomorrow Friday; the stored explanation itself said Friday"
+  },
+  {
+   "q": 25,
+   "kind": "broken code",
+   "was": "RIVER = 5-4-6-2-5 with the explanation 'alphabet position'",
+   "now": "reverse-alphabet code: A=26, B=25, so DOG = 23-12-20",
+   "why": "RIVER's alphabet positions are 18-9-22-5-18, so the stated rule cannot produce the given code and no option was derivable"
+  },
+  {
+   "q": 40,
+   "kind": "no correct option",
+   "was": "'His wife is the only daughter of my mother', keyed Mother-in-law",
+   "now": "the same stem, with the option Wife keyed",
+   "why": "the only daughter of the woman's mother is the woman herself, so she is the man's wife; mother-in-law is not a relation the statement supports"
+  }
+ ],
+ "notes": [
+  "Three of the four blind disagreements were the bank's own explanation contradicting its key: Q26 stopped before the substitution, Q49 asserted that the hands point the same way at 6 o'clock, Q72 printed Friday and keyed Saturday. **A key that disagrees with its own explanation is a defect even when the explanation is one line.**",
+  "Q25 had a stated rule that could not produce its own example (alphabet position vs 5-4-6-2-5), so the item was rebuilt on a reverse-alphabet code that does produce the answer.",
+  "Q40 was not found by the blind pass - my first reading matched the key - but by re-solving it: the statement makes the woman the wife, and no option said so. Two of the five defects in this file were invisible to the key comparison.",
+  "Rule A fires 17 times here and every hit is inherent: an odd-one-out stem has to list the four words, and relation, direction, syllogism and date items have to name their terms. The rule protects factual answers from being printed in the stem; it cannot apply to a puzzle whose stem is the data.",
+  "Positions were rebalanced by swapping option objects, 75 moves, with the keyed text of every question asserted unchanged before and after."
+ ]
+}
