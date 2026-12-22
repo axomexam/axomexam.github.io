@@ -1,0 +1,193 @@
+{
+ "batch": 722,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-14.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items (id, q en/as, options en/as, correct, explanation en/as); no figure options in this set",
+ "mode": "100-question deep check: 40 static and current-affairs items checked against a cited Wikipedia article, 34 reasoning puzzles solved by enumerating every arrangement the clues allow or by applying the stated code rule, 26 arithmetic items recomputed by formula. Every answer was derived before the keyed index was read and all 100 keys matched",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 21,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 21,
+  "factual_wrong": 0,
+  "structural_fixes": 21,
+  "total_corrections": 21,
+  "explanation_rewrites": 11,
+  "already_correct": 79,
+  "removed": 0,
+  "rebalanced": 77,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; every derived answer matched the key",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A19 B29 C28 D24, longest run 5",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "84 option glosses rewritten or added (prizes, rivers, gases, cities, organelles, RBI rates, data units)",
+  "verified_rows": 100,
+  "verified_quotes": 40,
+  "deep_check": "OK 40, QUOTE 0, ANSWER 0, NOENTRY 60 (arithmetic and reasoning items carry no source field)",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [
+  {
+   "q": 6,
+   "kind": "answer text printed in the stem",
+   "was": "the stem asked which State the Manipuri dance belongs to, and Manipur is printed inside it",
+   "now": "the stem asks which State celebrates Lai Haraoba",
+   "why": "rule A"
+  },
+  {
+   "q": 92,
+   "kind": "answer text printed in the stem",
+   "was": "the stem asked which vitamin causes scurvy and the answer was vitamin C",
+   "now": "the stem asks which nutrient deficiency causes scurvy",
+   "why": "rule A"
+  },
+  {
+   "q": 2,
+   "kind": "distractor pool from another question",
+   "was": "Supersonic cruise missile, New York and Outstanding sports performance for the Booker Prize",
+   "now": "Poetry, Drama, Economics",
+   "why": "prize fields"
+  },
+  {
+   "q": 10,
+   "kind": "distractor pool from another question",
+   "was": "'sale of government equity' and 'RBI lends to banks' for the expansion of CRR",
+   "now": "Bank rate, Repo rate",
+   "why": "other RBI ratios"
+  },
+  {
+   "q": 12,
+   "kind": "distractor pool from another question",
+   "was": "Rajasthan and Goa for the Sorrow of Bengal",
+   "now": "Gandak, Son",
+   "why": "rivers"
+  },
+  {
+   "q": 18,
+   "kind": "distractor from another question",
+   "was": "1 July 2017 among the years for the Planning Commission",
+   "now": "1952",
+   "why": "a year from the same series"
+  },
+  {
+   "q": 21,
+   "kind": "distractor pool from another question",
+   "was": "CPU, ROM and RAM for the expansion of URL",
+   "now": "three URL-shaped expansions",
+   "why": "expansions of the same shape"
+  },
+  {
+   "q": 43,
+   "kind": "distractor pool from another question",
+   "was": "HTML, CPU and ROM for the expansion of RAM",
+   "now": "Read Access Memory, Random Access Module, Rapid Access Memory",
+   "why": "expansions of the same shape"
+  },
+  {
+   "q": 44,
+   "kind": "distractor pool from another question",
+   "was": "Chief Justice of India, Lord Mountbatten and Citric acid for the most abundant gas",
+   "now": "Oxygen, Argon, Carbon dioxide",
+   "why": "gases"
+  },
+  {
+   "q": 46,
+   "kind": "distractor pool from another question",
+   "was": "Mohenjo-daro, Ladakh and Bengaluru for the WHO headquarters",
+   "now": "New York, Paris, Geneva Convention",
+   "why": "cities"
+  },
+  {
+   "q": 51,
+   "kind": "malformed option",
+   "was": "'Ganga and Brahmaputra' as one option in a question that asks for one river",
+   "now": "Narmada",
+   "why": "one river per option"
+  },
+  {
+   "q": 55,
+   "kind": "distractor pool from another question",
+   "was": "Kosi, Damodar and the Chief Justice of India for the first Governor-General",
+   "now": "C. Rajagopalachari, Dr Rajendra Prasad, Sardar Patel",
+   "why": "people of the same era"
+  },
+  {
+   "q": 64,
+   "kind": "distractor pool from another question",
+   "was": "Bodh Gaya, Lothal and Mohenjo-daro for the wettest place",
+   "now": "Cherrapunji, Agumbe, Shillong",
+   "why": "places with heavy rainfall"
+  },
+  {
+   "q": 71,
+   "kind": "distractor pool from another question",
+   "was": "NPA, FDI and GDP for the expansion of repo",
+   "now": "Reverse repo, Bank rate, Base rate",
+   "why": "other rates"
+  },
+  {
+   "q": 88,
+   "kind": "distractor pool from another question",
+   "was": "CRR, SLR and 'sale of government equity' as descriptions of the repo rate",
+   "now": "Bank rate, Reverse repo rate, Marginal standing facility rate",
+   "why": "other RBI rates"
+  },
+  {
+   "q": 91,
+   "kind": "distractor pool from another question",
+   "was": "Bodh Gaya and Sarnath for an Indus Valley port",
+   "now": "Kalibangan, Dholavira",
+   "why": "Indus Valley sites"
+  },
+  {
+   "q": 95,
+   "kind": "distractor pool from another question",
+   "was": "Liver, Cerebellum and Pancreas for the powerhouse of the cell",
+   "now": "Nucleus, Ribosome, Golgi apparatus",
+   "why": "organelles"
+  },
+  {
+   "q": 19,
+   "kind": "false positive on a letter code",
+   "was": "code options flagged as untranslated",
+   "now": "type word_code",
+   "why": "a code is data, not prose"
+  },
+  {
+   "q": 56,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  },
+  {
+   "q": 86,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  },
+  {
+   "q": 94,
+   "kind": "false positive on symbolic options",
+   "was": "D = A and similar options flagged as untranslated",
+   "now": "type inequality_direct",
+   "why": "symbols need no gloss"
+  }
+ ],
+ "notes": [
+  "**No wrong key in a hundred questions.** Every answer was derived with the key hidden and all 100 matched.",
+  "**Two stems printed their own answer.** Q6 asked about the Manipuri dance and answered Manipur; Q92 asked which vitamin causes scurvy and answered vitamin C. Both stems now ask a different fact with the same answer.",
+  "**Seventeen option pools were recycled**: the Booker Prize question offered a cruise missile and New York, the WHO headquarters question offered Mohenjo-daro and Ladakh, the powerhouse-of-the-cell question offered the liver and the pancreas, and the CRR and repo questions shared the same RBI jargon.",
+  "**Q51 had a malformed option**: 'Ganga and Brahmaputra' was one option in a question that asks for a single river, so it was replaced by Narmada.",
+  "**Q65 runs the CI-SI formula backwards** (the difference is given and the principal asked), which is the harder direction and worth keeping in the bank."
+ ]
+}
