@@ -8495,6 +8495,29 @@ Q12, Q14, Q15, Q18, Q20) because they were tautologies or under the length floor
 Gate **PASS 21/0**, crosscheck A0 C0 E0 F0, no removal 21→21 / 84→84, quotes **21/21**, blind re-audit
 **20/20 set+relationship and 21/21 including Q20 geometry**, `deep_check.py` KeyError: 'correct'.
 
+### Batch 714 follow-up: "verify_quotes OK" is not proof
+
+After batch 714 I claimed "200 quotes OK". The owner pushed back and was right. `verify_quotes.py` only proves the
+quote **exists** in the article; it does not prove the quote **contains the answer**. A mechanical check - normalise
+both strings and ask whether the keyed answer appears inside its own quote - failed **99 of 200 rows**.
+
+Root cause: the file carried **seven generic sources for 200 questions** (`Science`, `History_of_India`,
+`Computer`, `Economy_of_India`, `Culture_of_India`, `Constitution_of_India`, `Geography_of_India`). For 66 rows the
+cited article never mentions the answer, so the source was decorative.
+
+Rules that came out of it:
+1. **Run the mechanical check every batch**: answer normalised must appear inside its own quote. A quote that does
+   not contain the answer is not evidence, however clean `verify_quotes.py` looks.
+2. **A generic per-topic source is not a source.** Give every question a topical article (search + fetch), then
+   require the quote to contain the answer.
+3. **An automatic article search is a first draft.** It produced "Article Four of the United States Constitution"
+   for Article 3 of the Indian Constitution, "2064: Read Only Memories" (a video game) for ROM, "Pornography in
+   India" for NITI Aayog and "Stratus (missile family)" for BrahMos. Check every title.
+4. This pass also found a real defect the key check could not: Q72 "India's largest freshwater lake" keyed Wular,
+   but Wular is only "one of the largest" (30-189 km2) while Loktak is 287 km2.
+
+Result after the pass: 200/200 quotes OK, 183 contain the answer verbatim, 17 contain a supporting phrase.
+
 ### Batch 714, 200 RRB NTPC general-awareness questions: no wrong key, broken options
 
 The blind pass found **no wrong key** in 200 questions - 198 keys matched the derivation exactly, and the two
