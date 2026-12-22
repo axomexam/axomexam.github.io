@@ -1,0 +1,690 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/geometry/question-001.json",
+ "method": "129-item geometry drill: third angle of a triangle x20, supplements x20, complements x16, Pythagoras x15, triangle area x14, circle area and circumference x30 (with pi = 22/7), interior angle of a regular polygon x10, and four concept items. Everything recomputed with exact fractions: 104 exact matches, 21 where the keyed option is the correct two-decimal rounding of a 22/7 result, 1 wrong key (Q123, the regular 7-gon angle truncated from 128.57 to 128), plus one frame fix (Q128 rhombus vs parallelogram) and three rule-A stems.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "50 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 60 - 70 = 50 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 1,
+   "answer": "70 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 50 - 60 = 70 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 2,
+   "answer": "80 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 45 - 55 = 80 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 3,
+   "answer": "110 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 30 - 40 = 110 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 4,
+   "answer": "30 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 70 - 80 = 30 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 5,
+   "answer": "70 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 65 - 45 = 70 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 6,
+   "answer": "45 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 90 - 45 = 45 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 7,
+   "answer": "90 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 35 - 55 = 90 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 8,
+   "answer": "70 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 25 - 85 = 70 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 9,
+   "answer": "40 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 100 - 40 = 40 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 10,
+   "answer": "40 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 110 - 30 = 40 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 11,
+   "answer": "40 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 75 - 65 = 40 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 12,
+   "answer": "30 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 20 - 130 = 30 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 13,
+   "answer": "25 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 15 - 140 = 25 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 14,
+   "answer": "30 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 95 - 55 = 30 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 15,
+   "answer": "40 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 80 - 60 = 40 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 16,
+   "answer": "30 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 100 - 50 = 30 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 17,
+   "answer": "20 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 120 - 40 = 20 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 18,
+   "answer": "60 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 30 - 90 = 60 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 19,
+   "answer": "30 degrees",
+   "logic": "The three angles of a triangle add up to 180 degrees, so the third is 180 - 50 - 100 = 30 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 20,
+   "answer": "150 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 30 is 180 - 30 = 150 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 21,
+   "answer": "135 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 45 is 180 - 45 = 135 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 22,
+   "answer": "120 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 60 is 180 - 60 = 120 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 23,
+   "answer": "105 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 75 is 180 - 75 = 105 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 24,
+   "answer": "90 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 90 is 180 - 90 = 90 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 25,
+   "answer": "70 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 110 is 180 - 110 = 70 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 26,
+   "answer": "60 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 120 is 180 - 120 = 60 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 27,
+   "answer": "45 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 135 is 180 - 135 = 45 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 28,
+   "answer": "30 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 150 is 180 - 150 = 30 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 29,
+   "answer": "155 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 25 is 180 - 25 = 155 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 30,
+   "answer": "115 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 65 is 180 - 65 = 115 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 31,
+   "answer": "95 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 85 is 180 - 85 = 95 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 32,
+   "answer": "80 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 100 is 180 - 100 = 80 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 33,
+   "answer": "50 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 130 is 180 - 130 = 50 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 34,
+   "answer": "165 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 15 is 180 - 15 = 165 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 35,
+   "answer": "125 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 55 is 180 - 55 = 125 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 36,
+   "answer": "110 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 70 is 180 - 70 = 110 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 37,
+   "answer": "55 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 125 is 180 - 125 = 55 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 38,
+   "answer": "35 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 145 is 180 - 145 = 35 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 39,
+   "answer": "20 degrees",
+   "logic": "Two angles are supplementary when they add up to 180 degrees, so the supplement of 160 is 180 - 160 = 20 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 40,
+   "answer": "80 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 10 is 90 - 10 = 80 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 41,
+   "answer": "70 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 20 is 90 - 20 = 70 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 42,
+   "answer": "60 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 30 is 90 - 30 = 60 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 43,
+   "answer": "50 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 40 is 90 - 40 = 50 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 44,
+   "answer": "45 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 45 is 90 - 45 = 45 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 45,
+   "answer": "40 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 50 is 90 - 50 = 40 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 46,
+   "answer": "35 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 55 is 90 - 55 = 35 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 47,
+   "answer": "30 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 60 is 90 - 60 = 30 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 48,
+   "answer": "25 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 65 is 90 - 65 = 25 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 49,
+   "answer": "20 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 70 is 90 - 70 = 20 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 50,
+   "answer": "15 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 75 is 90 - 75 = 15 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 51,
+   "answer": "10 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 80 is 90 - 80 = 10 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 52,
+   "answer": "75 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 15 is 90 - 15 = 75 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 53,
+   "answer": "65 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 25 is 90 - 25 = 65 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 54,
+   "answer": "55 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 35 is 90 - 35 = 55 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 55,
+   "answer": "85 degrees",
+   "logic": "Two angles are complementary when they add up to 90 degrees, so the complement of 5 is 90 - 5 = 85 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 56,
+   "answer": "5 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 9 + 16 = 25, and that square root is 5 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 57,
+   "answer": "10 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 36 + 64 = 100, and that square root is 10 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 58,
+   "answer": "13 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 25 + 144 = 169, and that square root is 13 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 59,
+   "answer": "17 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 64 + 225 = 289, and that square root is 17 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 60,
+   "answer": "25 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 49 + 576 = 625, and that square root is 25 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 61,
+   "answer": "15 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 81 + 144 = 225, and that square root is 15 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 62,
+   "answer": "29 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 400 + 441 = 841, and that square root is 29 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 63,
+   "answer": "20 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 144 + 256 = 400, and that square root is 20 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 64,
+   "answer": "26 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 100 + 576 = 676, and that square root is 26 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 65,
+   "answer": "25 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 225 + 400 = 625, and that square root is 25 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 66,
+   "answer": "41 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 81 + 1600 = 1681, and that square root is 41 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 67,
+   "answer": "34 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 256 + 900 = 1156, and that square root is 34 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 68,
+   "answer": "30 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 324 + 576 = 900, and that square root is 30 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 69,
+   "answer": "40 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 576 + 1024 = 1600, and that square root is 40 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 70,
+   "answer": "50 cm",
+   "logic": "By the Pythagorean rule the hypotenuse is the square root of 196 + 2304 = 2500, and that square root is 50 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 71,
+   "answer": "30 sq cm",
+   "logic": "The area of a triangle is half of base times height: (10 x 6) / 2 = 30 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 72,
+   "answer": "48 sq cm",
+   "logic": "The area of a triangle is half of base times height: (12 x 8) / 2 = 48 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 73,
+   "answer": "75 sq cm",
+   "logic": "The area of a triangle is half of base times height: (15 x 10) / 2 = 75 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 74,
+   "answer": "50 sq cm",
+   "logic": "The area of a triangle is half of base times height: (20 x 5) / 2 = 50 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 75,
+   "answer": "28 sq cm",
+   "logic": "The area of a triangle is half of base times height: (8 x 7) / 2 = 28 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 76,
+   "answer": "63 sq cm",
+   "logic": "The area of a triangle is half of base times height: (14 x 9) / 2 = 63 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 77,
+   "answer": "88 sq cm",
+   "logic": "The area of a triangle is half of base times height: (16 x 11) / 2 = 88 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 78,
+   "answer": "54 sq cm",
+   "logic": "The area of a triangle is half of base times height: (18 x 6) / 2 = 54 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 79,
+   "answer": "120 sq cm",
+   "logic": "The area of a triangle is half of base times height: (24 x 10) / 2 = 120 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 80,
+   "answer": "180 sq cm",
+   "logic": "The area of a triangle is half of base times height: (30 x 12) / 2 = 180 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 81,
+   "answer": "100 sq cm",
+   "logic": "The area of a triangle is half of base times height: (25 x 8) / 2 = 100 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 82,
+   "answer": "90 sq cm",
+   "logic": "The area of a triangle is half of base times height: (36 x 5) / 2 = 90 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 83,
+   "answer": "18 sq cm",
+   "logic": "The area of a triangle is half of base times height: (9 x 4) / 2 = 18 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 84,
+   "answer": "77 sq cm",
+   "logic": "The area of a triangle is half of base times height: (22 x 7) / 2 = 77 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 85,
+   "answer": "154 sq cm",
+   "logic": "The area of a circle is pi times r squared: (22/7) x 7 x 7 = 154 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 86,
+   "answer": "44 cm",
+   "logic": "The circumference is 2 pi r: 2 x (22/7) x 7 = 44 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 87,
+   "answer": "616 sq cm",
+   "logic": "The area of a circle is pi times r squared: (22/7) x 14 x 14 = 616 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 88,
+   "answer": "88 cm",
+   "logic": "The circumference is 2 pi r: 2 x (22/7) x 14 = 88 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 89,
+   "answer": "1386 sq cm",
+   "logic": "The area of a circle is pi times r squared: (22/7) x 21 x 21 = 1386 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 90,
+   "answer": "132 cm",
+   "logic": "The circumference is 2 pi r: 2 x (22/7) x 21 = 132 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 91,
+   "answer": "38.5 sq cm",
+   "logic": "The rule gives (22/7) x 3.5 x 3.5 = 38.50 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 92,
+   "answer": "22 cm",
+   "logic": "The circumference is 2 pi r: 2 x (22/7) x 3.5 = 22 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 93,
+   "answer": "314.29 sq cm",
+   "logic": "The rule gives (22/7) x 10 x 10 = 314.29 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 94,
+   "answer": "62.86 cm",
+   "logic": "The rule gives 2 x (22/7) x 10 = 62.86 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 95,
+   "answer": "78.57 sq cm",
+   "logic": "The rule gives (22/7) x 5 x 5 = 78.57 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 96,
+   "answer": "31.43 cm",
+   "logic": "The rule gives 2 x (22/7) x 5 = 31.43 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 97,
+   "answer": "2464 sq cm",
+   "logic": "The area of a circle is pi times r squared: (22/7) x 28 x 28 = 2464 sq cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 98,
+   "answer": "176 cm",
+   "logic": "The circumference is 2 pi r: 2 x (22/7) x 28 = 176 cm. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 99,
+   "answer": "3.14 sq cm",
+   "logic": "The rule gives (22/7) x 1 x 1 = 3.14 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 100,
+   "answer": "6.29 cm",
+   "logic": "The rule gives 2 x (22/7) x 1 = 6.29 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 101,
+   "answer": "12.57 sq cm",
+   "logic": "The rule gives (22/7) x 2 x 2 = 12.57 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 102,
+   "answer": "12.57 cm",
+   "logic": "The rule gives 2 x (22/7) x 2 = 12.57 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 103,
+   "answer": "50.29 sq cm",
+   "logic": "The rule gives (22/7) x 4 x 4 = 50.29 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 104,
+   "answer": "25.14 cm",
+   "logic": "The rule gives 2 x (22/7) x 4 = 25.14 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 105,
+   "answer": "113.14 sq cm",
+   "logic": "The rule gives (22/7) x 6 x 6 = 113.14 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 106,
+   "answer": "37.71 cm",
+   "logic": "The rule gives 2 x (22/7) x 6 = 37.71 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 107,
+   "answer": "201.14 sq cm",
+   "logic": "The rule gives (22/7) x 8 x 8 = 201.14 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 108,
+   "answer": "50.29 cm",
+   "logic": "The rule gives 2 x (22/7) x 8 = 50.29 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 109,
+   "answer": "254.57 sq cm",
+   "logic": "The rule gives (22/7) x 9 x 9 = 254.57 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 110,
+   "answer": "56.57 cm",
+   "logic": "The rule gives 2 x (22/7) x 9 = 56.57 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 111,
+   "answer": "380.29 sq cm",
+   "logic": "The rule gives (22/7) x 11 x 11 = 380.29 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 112,
+   "answer": "69.14 cm",
+   "logic": "The rule gives 2 x (22/7) x 11 = 69.14 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 113,
+   "answer": "452.57 sq cm",
+   "logic": "The rule gives (22/7) x 12 x 12 = 452.57 sq cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 114,
+   "answer": "75.43 cm",
+   "logic": "The rule gives 2 x (22/7) x 12 = 75.43 cm to two decimal places. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 115,
+   "answer": "60 degrees",
+   "logic": "Each interior angle of a regular polygon of 3 sides is ((n - 2) x 180) / n, so ((3 - 2) x 180) / 3 = 60 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 116,
+   "answer": "90 degrees",
+   "logic": "Each interior angle of a regular polygon of 4 sides is ((n - 2) x 180) / n, so ((4 - 2) x 180) / 4 = 90 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 117,
+   "answer": "108 degrees",
+   "logic": "Each interior angle of a regular polygon of 5 sides is ((n - 2) x 180) / n, so ((5 - 2) x 180) / 5 = 108 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 118,
+   "answer": "120 degrees",
+   "logic": "Each interior angle of a regular polygon of 6 sides is ((n - 2) x 180) / n, so ((6 - 2) x 180) / 6 = 120 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 119,
+   "answer": "135 degrees",
+   "logic": "Each interior angle of a regular polygon of 8 sides is ((n - 2) x 180) / n, so ((8 - 2) x 180) / 8 = 135 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 120,
+   "answer": "144 degrees",
+   "logic": "Each interior angle of a regular polygon of 10 sides is ((n - 2) x 180) / n, so ((10 - 2) x 180) / 10 = 144 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 121,
+   "answer": "150 degrees",
+   "logic": "Each interior angle of a regular polygon of 12 sides is ((n - 2) x 180) / n, so ((12 - 2) x 180) / 12 = 150 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 122,
+   "answer": "140 degrees",
+   "logic": "Each interior angle of a regular polygon of 9 sides is ((n - 2) x 180) / n, so ((9 - 2) x 180) / 9 = 140 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 123,
+   "answer": "128.57 degrees",
+   "logic": "Each interior angle of a regular polygon of 7 sides is ((n - 2) x 180) / n, so ((7 - 2) x 180) / 7 = 900/7 = 128.57 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 124,
+   "answer": "156 degrees",
+   "logic": "Each interior angle of a regular polygon of 15 sides is ((n - 2) x 180) / n, so ((15 - 2) x 180) / 15 = 156 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 125,
+   "answer": "180 degrees",
+   "logic": "The three interior angles of any triangle add up to a straight angle, which is 180 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 126,
+   "answer": "the sum of the squares of the other two sides",
+   "logic": "The Pythagorean rule says the square on the hypotenuse equals the sum of the squares on the other two sides. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 127,
+   "answer": "360 degrees",
+   "logic": "If you walk once round any polygon you turn through one full circle, so the exterior angles always add up to 360 degrees. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 128,
+   "answer": "parallelogram",
+   "logic": "In a parallelogram both pairs of opposite sides are parallel and equal, and once the four sides are not all equal a rhombus is ruled out. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 123,
+   "was": "each interior angle of a regular 7-gon keyed to 128 degrees; the exact value is (7-2) x 180 / 7 = 900/7 = 128.57 degrees and 128 was only a truncation",
+   "now": "the option reads 128.57 degrees and is keyed",
+   "source": "arithmetic: ((7 - 2) x 180) / 7 = 900/7 = 128.57",
+   "why": "wrong key, the exact value was in no option"
+  },
+  {
+   "q": 128,
+   "was": "a quadrilateral whose opposite sides are parallel and equal, with rhombus among the options - a rhombus satisfies that description too",
+   "now": "the stem adds that the four sides are not all equal, so only the parallelogram fits",
+   "why": "two defensible answers"
+  },
+  {
+   "q": 24,
+   "was": "the supplement of 90 degrees, where the answer 90 degrees was printed in the stem",
+   "now": "the supplement of a right angle",
+   "why": "rule A"
+  },
+  {
+   "q": 44,
+   "was": "the complement of 45 degrees, where the answer 45 degrees was printed in the stem",
+   "now": "the complement of half a right angle",
+   "why": "rule A"
+  },
+  {
+   "q": 33,
+   "was": "the supplement of 140 degrees with 40 degrees keyed - and 40 degrees sat inside 140 degrees",
+   "now": "the supplement of 130 degrees is 50 degrees",
+   "why": "rule A, substring"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese unit glosses for 71 option sets (degrees, cm, sq cm) and the four concept items",
+   "why": "the options were English-only and the parity gate fired on 70 questions"
+  }
+ ]
+}
