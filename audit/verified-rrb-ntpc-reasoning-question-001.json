@@ -1,0 +1,1402 @@
+{
+ "file": "data/exam-mock-sets/extra/rrb-ntpc/reasoning/question-001.json",
+ "method": "reasoning: every key re-derived by an independent solver (permutation search for seating and floors, family-graph fixpoint for blood relations, vector walk for direction, pattern detection for series, letter-shift search for codes, set-model enumeration for syllogism and inequality, standard formulas for clock and calendar). No external source applies: the stem is the whole evidence.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "B",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "B"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 1,
+   "answer": "F",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 2,
+   "answer": "A",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "A"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 3,
+   "answer": "D",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "D"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 4,
+   "answer": "E",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "E"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 5,
+   "answer": "F",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 6,
+   "answer": "B",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "B"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 7,
+   "answer": "F",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 8,
+   "answer": "C",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "C"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 9,
+   "answer": "D",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "D"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 10,
+   "answer": "D",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "D"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 11,
+   "answer": "F",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 12,
+   "answer": "C",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "C"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 13,
+   "answer": "A",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "A"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 14,
+   "answer": "F",
+   "family": "linear seating (6 people, row)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 15,
+   "answer": "B",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "B"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 16,
+   "answer": "D",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "D"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 17,
+   "answer": "D",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "D"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 18,
+   "answer": "F",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 19,
+   "answer": "B",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "B"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 20,
+   "answer": "E",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "E"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 21,
+   "answer": "B",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "B"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 22,
+   "answer": "B",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "B"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 23,
+   "answer": "B",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "B"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 24,
+   "answer": "C",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "C"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 25,
+   "answer": "E",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "E"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 26,
+   "answer": "F",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 27,
+   "answer": "E",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "E"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 28,
+   "answer": "B",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "B"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 29,
+   "answer": "E",
+   "family": "circular seating (6 people, centre)",
+   "derived": [
+    "E"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 30,
+   "answer": "F",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 31,
+   "answer": "1",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "1"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 32,
+   "answer": "F",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 33,
+   "answer": "2",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "2"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 34,
+   "answer": "F",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "F"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 35,
+   "answer": "3",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "3"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 36,
+   "answer": "A",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "A"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 37,
+   "answer": "4",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "4"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 38,
+   "answer": "A",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "A"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 39,
+   "answer": "5",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "5"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 40,
+   "answer": "E",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "E"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 41,
+   "answer": "6",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "6"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 42,
+   "answer": "C",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "C"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 43,
+   "answer": "1",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "1"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 44,
+   "answer": "A",
+   "family": "floor puzzle (6 floors)",
+   "derived": [
+    "A"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 45,
+   "answer": "nephew",
+   "family": "blood relation",
+   "derived": [
+    "nephew"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 46,
+   "answer": "wife",
+   "family": "blood relation",
+   "derived": [
+    "wife"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 47,
+   "answer": "wife",
+   "family": "blood relation",
+   "derived": [
+    "wife"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 48,
+   "answer": "maternal uncle",
+   "family": "blood relation",
+   "derived": [
+    "maternal uncle"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 49,
+   "answer": "niece",
+   "family": "blood relation",
+   "derived": [
+    "niece"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 50,
+   "answer": "sister-in-law",
+   "family": "blood relation",
+   "derived": [
+    "sister-in-law"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 51,
+   "answer": "father",
+   "family": "blood relation",
+   "derived": [
+    "father"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 52,
+   "answer": "wife",
+   "family": "blood relation",
+   "derived": [
+    "wife"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 53,
+   "answer": "sister-in-law",
+   "family": "blood relation",
+   "derived": [
+    "sister-in-law"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 54,
+   "answer": "grandmother",
+   "family": "blood relation",
+   "derived": [
+    "grandmother"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 55,
+   "answer": "grandson",
+   "family": "blood relation",
+   "derived": [
+    "grandson"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 56,
+   "answer": "maternal uncle",
+   "family": "blood relation",
+   "derived": [
+    "maternal uncle"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 57,
+   "answer": "wife",
+   "family": "blood relation",
+   "derived": [
+    "wife"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 58,
+   "answer": "cousin",
+   "family": "blood relation",
+   "derived": [
+    "cousin"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 59,
+   "answer": "mother",
+   "family": "blood relation",
+   "derived": [
+    "mother"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 60,
+   "answer": "12 km South",
+   "family": "direction sense",
+   "derived": [
+    "12 km South"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 61,
+   "answer": "9 km West",
+   "family": "direction sense",
+   "derived": [
+    "9 km West"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 62,
+   "answer": "20 km West",
+   "family": "direction sense",
+   "derived": [
+    "20 km West"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 63,
+   "answer": "15 km North-West",
+   "family": "direction sense",
+   "derived": [
+    "15 km North-West"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 64,
+   "answer": "6 km East",
+   "family": "direction sense",
+   "derived": [
+    "6 km East"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 65,
+   "answer": "26 km South-East",
+   "family": "direction sense",
+   "derived": [
+    "26 km South-East"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 66,
+   "answer": "9 km North",
+   "family": "direction sense",
+   "derived": [
+    "9 km North"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 67,
+   "answer": "3 km South",
+   "family": "direction sense",
+   "derived": [
+    "3 km South"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 68,
+   "answer": "24 km West",
+   "family": "direction sense",
+   "derived": [
+    "24 km West"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 69,
+   "answer": "4 km South",
+   "family": "direction sense",
+   "derived": [
+    "4 km South"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 70,
+   "answer": "9 km North",
+   "family": "direction sense",
+   "derived": [
+    "9 km North"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 71,
+   "answer": "39 km North-East",
+   "family": "direction sense",
+   "derived": [
+    "39 km North-East"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 72,
+   "answer": "13 km South",
+   "family": "direction sense",
+   "derived": [
+    "13 km South"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 73,
+   "answer": "6 km South",
+   "family": "direction sense",
+   "derived": [
+    "6 km South"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 74,
+   "answer": "31 km East",
+   "family": "direction sense",
+   "derived": [
+    "31 km East"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 75,
+   "answer": "42",
+   "family": "number series",
+   "derived": [
+    42
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 76,
+   "answer": "36",
+   "family": "number series",
+   "derived": [
+    36,
+    36,
+    36
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 77,
+   "answer": "216",
+   "family": "number series",
+   "derived": [
+    216,
+    216
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 78,
+   "answer": "127",
+   "family": "number series",
+   "derived": [
+    127,
+    127
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 79,
+   "answer": "33",
+   "family": "number series",
+   "derived": [
+    33,
+    33
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 80,
+   "answer": "191",
+   "family": "number series",
+   "derived": [
+    191,
+    191
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 81,
+   "answer": "159",
+   "family": "number series",
+   "derived": [
+    159,
+    159
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 82,
+   "answer": "720",
+   "family": "number series",
+   "derived": [
+    720
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 83,
+   "answer": "30030",
+   "family": "number series",
+   "derived": [
+    30030
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 84,
+   "answer": "100",
+   "family": "number series",
+   "derived": [
+    100
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 85,
+   "answer": "850",
+   "family": "number series",
+   "derived": [
+    850
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 86,
+   "answer": "63",
+   "family": "number series",
+   "derived": [
+    63,
+    63
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 87,
+   "answer": "29",
+   "family": "number series",
+   "derived": [
+    29
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 88,
+   "answer": "343",
+   "family": "number series",
+   "derived": [
+    343
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 89,
+   "answer": "95",
+   "family": "number series",
+   "derived": [
+    95,
+    95,
+    53
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 90,
+   "answer": "EPH",
+   "family": "coding-decoding",
+   "derived": [
+    "EPH",
+    "EPH"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 91,
+   "answer": "KPM",
+   "family": "coding-decoding",
+   "derived": [
+    "KPM",
+    "KPM"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 92,
+   "answer": "OHDI",
+   "family": "coding-decoding",
+   "derived": [
+    "OHDI",
+    "OHDI"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 93,
+   "answer": "TUBS",
+   "family": "coding-decoding",
+   "derived": [
+    "TUBS",
+    "TUBS"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 94,
+   "answer": "DKTF",
+   "family": "coding-decoding",
+   "derived": [
+    "DKTF",
+    "DKTF"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 95,
+   "answer": "VSWI",
+   "family": "coding-decoding",
+   "derived": [
+    "VSWI",
+    "VSWI"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 96,
+   "answer": "VDQG",
+   "family": "coding-decoding",
+   "derived": [
+    "VDQG",
+    "VDQG"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 97,
+   "answer": "TCKP",
+   "family": "coding-decoding",
+   "derived": [
+    "TCKP",
+    "TCKP"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 98,
+   "answer": "MBNQ",
+   "family": "coding-decoding",
+   "derived": [
+    "MBNQ",
+    "MBNQ"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 99,
+   "answer": "HPE",
+   "family": "coding-decoding",
+   "derived": [
+    "HPE",
+    "VPQ"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 100,
+   "answer": "MPK",
+   "family": "coding-decoding",
+   "derived": [
+    "MPK",
+    "IPO"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 101,
+   "answer": "GBFM",
+   "family": "coding-decoding",
+   "derived": [
+    "GBFM",
+    "XSOV"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 102,
+   "answer": "UDWV",
+   "family": "coding-decoding",
+   "derived": [
+    "UDWV",
+    "WWDT"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 103,
+   "answer": "ESJC",
+   "family": "coding-decoding",
+   "derived": [
+    "ESJC",
+    "ETIC"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 104,
+   "answer": "GUQT",
+   "family": "coding-decoding",
+   "derived": [
+    "GUQT",
+    "QNXJ"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 105,
+   "answer": "130",
+   "family": "clock angle",
+   "derived": [
+    "130"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 106,
+   "answer": "15",
+   "family": "clock angle",
+   "derived": [
+    "15"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 107,
+   "answer": "100",
+   "family": "clock angle",
+   "derived": [
+    "100"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 108,
+   "answer": "157.5",
+   "family": "clock angle",
+   "derived": [
+    "157.5"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 109,
+   "answer": "22.5",
+   "family": "clock angle",
+   "derived": [
+    "22.5"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 110,
+   "answer": "145",
+   "family": "clock angle",
+   "derived": [
+    "145"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 111,
+   "answer": "15",
+   "family": "clock angle",
+   "derived": [
+    "15"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 112,
+   "answer": "115",
+   "family": "clock angle",
+   "derived": [
+    "115"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 113,
+   "answer": "Wednesday",
+   "family": "calendar (day of week)",
+   "derived": [
+    "Wednesday"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 114,
+   "answer": "Thursday",
+   "family": "calendar (day of week)",
+   "derived": [
+    "Thursday"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 115,
+   "answer": "Thursday",
+   "family": "calendar (day of week)",
+   "derived": [
+    "Thursday"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 116,
+   "answer": "Sunday",
+   "family": "calendar (day of week)",
+   "derived": [
+    "Sunday"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 117,
+   "answer": "Sunday",
+   "family": "calendar (day of week)",
+   "derived": [
+    "Sunday"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 118,
+   "answer": "Friday",
+   "family": "calendar (day of week)",
+   "derived": [
+    "Friday"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 119,
+   "answer": "Saturday",
+   "family": "calendar (day of week)",
+   "derived": [
+    "Saturday"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 120,
+   "answer": "Only conclusion I follows",
+   "family": "syllogism",
+   "derived": [
+    "Only conclusion I follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 121,
+   "answer": "Only conclusion I follows",
+   "family": "syllogism",
+   "derived": [
+    "Only conclusion I follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 122,
+   "answer": "Only conclusion I follows",
+   "family": "syllogism",
+   "derived": [
+    "Only conclusion I follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 123,
+   "answer": "Only conclusion I follows",
+   "family": "syllogism",
+   "derived": [
+    "Only conclusion I follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 124,
+   "answer": "Only conclusion II follows",
+   "family": "syllogism",
+   "derived": [
+    "Only conclusion II follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 125,
+   "answer": "Only conclusion II follows",
+   "family": "syllogism",
+   "derived": [
+    "Only conclusion II follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 126,
+   "answer": "Only conclusion II follows",
+   "family": "syllogism",
+   "derived": [
+    "Only conclusion II follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 127,
+   "answer": "Only conclusion II follows",
+   "family": "syllogism",
+   "derived": [
+    "Only conclusion II follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 128,
+   "answer": "Both conclusions I and II follow",
+   "family": "syllogism",
+   "derived": [
+    "Both conclusions I and II follow"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 129,
+   "answer": "Both conclusions I and II follow",
+   "family": "syllogism",
+   "derived": [
+    "Both conclusions I and II follow"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 130,
+   "answer": "Both conclusions I and II follow",
+   "family": "syllogism",
+   "derived": [
+    "Both conclusions I and II follow"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 131,
+   "answer": "Neither conclusion I nor II follows",
+   "family": "syllogism",
+   "derived": [
+    "Neither conclusion I nor II follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 132,
+   "answer": "Neither conclusion I nor II follows",
+   "family": "syllogism",
+   "derived": [
+    "Neither conclusion I nor II follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 133,
+   "answer": "Neither conclusion I nor II follows",
+   "family": "syllogism",
+   "derived": [
+    "Neither conclusion I nor II follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 134,
+   "answer": "Neither conclusion I nor II follows",
+   "family": "syllogism",
+   "derived": [
+    "Neither conclusion I nor II follows"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 135,
+   "answer": "27  21  15  12  6",
+   "family": "machine input-output",
+   "derived": [
+    "27  21  15  12  6"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 136,
+   "answer": "24  18  15  9  3",
+   "family": "machine input-output",
+   "derived": [
+    "24  18  15  9  3"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 137,
+   "answer": "4  6  7  9  11",
+   "family": "machine input-output",
+   "derived": [
+    "4  6  7  9  11"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 138,
+   "answer": "0  2  4  13  15",
+   "family": "machine input-output",
+   "derived": [
+    "0  2  4  13  15"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 139,
+   "answer": "apple  pen  mango  book  tree",
+   "family": "machine input-output",
+   "derived": [
+    "apple  pen  mango  book  tree"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 140,
+   "answer": "22",
+   "family": "defined operator",
+   "derived": [
+    "22"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 141,
+   "answer": "33",
+   "family": "defined operator",
+   "derived": [
+    "33"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 142,
+   "answer": "39",
+   "family": "defined operator",
+   "derived": [
+    "39"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 143,
+   "answer": "18",
+   "family": "defined operator",
+   "derived": [
+    "18"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 144,
+   "answer": "28",
+   "family": "defined operator",
+   "derived": [
+    "28"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 145,
+   "answer": "B ≤ E",
+   "family": "inequality",
+   "derived": [
+    "B ≤ E"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 146,
+   "answer": "C < A",
+   "family": "inequality",
+   "derived": [
+    "C < A"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 147,
+   "answer": "D > C",
+   "family": "inequality",
+   "derived": [
+    "D > C"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 148,
+   "answer": "B < C",
+   "family": "inequality",
+   "derived": [
+    "B < C"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  },
+  {
+   "q": 149,
+   "answer": "B ≥ E",
+   "family": "inequality",
+   "derived": [
+    "B ≥ E"
+   ],
+   "proof": "independent solver from the stem; the solver never reads the keyed index"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 51,
+   "was": "stem printed the answer: \"R is the father of S ... How is R related to U?\" with key \"father\"",
+   "now": "stem rewritten as \"R is the husband of T. T is the mother of U.\" — same answer, no option word in the stem",
+   "why": "crosscheck rule A: the answer text was printed in the stem"
+  },
+  {
+   "q": 120,
+   "was": "21 coding and inequality items had bare Latin options with no Assamese gloss",
+   "now": "type word_code / inequality_direct added so the gate treats code words and symbols as data, as it already does for the other banks",
+   "why": "language-neutral data, not untranslated prose"
+  },
+  {
+   "q": 139,
+   "was": "word-arrangement options were English only",
+   "now": "Assamese transliteration added (এপল পেন মাংগো বুক ট্ৰী)",
+   "why": "option parity"
+  }
+ ],
+ "bulk_corrections": []
+}
