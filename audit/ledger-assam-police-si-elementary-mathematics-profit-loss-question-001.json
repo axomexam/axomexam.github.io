@@ -1,0 +1,45 @@
+{
+ "batch": 769,
+ "file": "data/exams/assam-police-si/elementary-mathematics/profit-loss/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 15 items with four options, correct and explanation.en/as",
+ "mode": "15 profit-and-loss items, each recomputed from the definitions rather than read off the key. ZERO WRONG KEYS: 50/250 = 20 percent loss, 1200x75/100 = 900, 25 percent of SP converted to 33.33 percent of CP, 200/800 = 25 percent on the short weight, 15/12 = 25 percent, 500x80/100 = 400 then 80/320 = 25 percent, 140x75/100 = 105 so 5 percent, 2000x112.5/100 = 2250, 5000x92/100 = 4600, 1120x100/112 = 1000, 110 on a cost of 90 = 22.22 percent, 11/22 = 50 percent, 40/x = 2 so Rs 20, 6/5 so 20 percent, 540/1.2 = 450. Every explanation was a tautology and under 35 words; all 15 rebuilt. The only crosscheck hit was C1, a false positive: Rs 1120 was read as a year, so the amount is now written Rs 1,120",
+ "summary": {
+  "scanned": 15,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 15,
+  "already_correct": 15,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "15/15 recomputed before reading any key, options shuffled",
+  "gate": "PASS 15/15",
+  "crosscheck": "A0 C0 E0 F0 G0 after the amount was written with a comma (C1 was a false positive on Rs 1120)",
+  "scan_quality": "PASS - 15 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A4 B4 C4 D3, run 1",
+   "after": "A4 B4 C4 D3, run 1 (already balanced, nothing rotated)"
+  },
+  "removal": "15->15",
+  "parity": "number options carry the digits in both languages",
+  "verified_rows": 15,
+  "verified_quotes": 0,
+  "deep_check": "no external claim: every answer is a computation",
+  "explanation_words": "English 35 to 58 words, Assamese 35 to 48 words"
+ },
+ "defects": [],
+ "notes": [
+  "**Zero wrong keys in 15 items.** Each was recomputed on the rule it tests: gain and loss on the cost price, discount on the marked price, the short weight on the goods actually given.",
+  "**Q2 and Q10 are the two items a student gets wrong**: Q2 gives the profit as a percentage of the selling price and asks for it on the cost (25/75 = 33.33), and Q10 stacks a 10 percent profit on a 900 g weight (110 on 90 = 22.22). Both keys are right.",
+  "**C1 was a false positive**: crosscheck's year rule read `Rs 1120` as a year, so the amount is now written `Rs 1,120`.",
+  "**12 of 15 explanations were tautologies** (\"Loss% = 50/250 x 100 = 20%\" without saying why the base is the cost price). All 15 now name the base and the trap."
+ ]
+}

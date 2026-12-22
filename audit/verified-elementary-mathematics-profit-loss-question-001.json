@@ -1,384 +1,92 @@
 {
- "file": "data/exams/adre-grade-3/elementary-mathematics/profit-loss/question-001.json",
- "method": "68-item profit and loss drill: profit or loss amounts, percentages measured on the cost price, cost from selling price and rate, marked price and discount, cost-of-n equals selling-price-of-m, per-kilogram and per-dozen trades, two-article mixes and the special cases (a price 30 less changing the rate, a dishonest weight, a cheaper cost price). Every key recomputed and then substituted back into the stem. No key was wrong: all 68 are correct. Five questions repeated a fact already asked elsewhere in the file (Q5/Q34, Q23/Q50, Q14/Q39, Q15/Q24/Q58) and were given new numbers, keeping the question forms. All 68 explanations rebuilt to the 35-word standard in both languages.",
+ "file": "data/exams/assam-police-si/elementary-mathematics/profit-loss/question-001.json",
+ "method": "15 profit-and-loss items, each recomputed from the definitions: loss and gain percent on the cost price (250-200 = 50, 50/250 = 20 percent); discount on the marked price (1200x75/100 = 900); profit given on the selling price converted to the cost base (25/75 = 33.33 percent); the short-weight fraud measured on the goods given (200/800 = 25 percent); the SP-of-12-equals-CP-of-15 item (15/12 = 1.25); mark-up then discount with two different bases (140x75/100 = 105, 5 percent); 2000 x 112.5/100 = 2250; 5000 x 92/100 = 4600; the reverse calculation 1120x100/112 = 1000; the combined 10 percent profit with 900 g (110 on a cost of 90 = 22.22 percent); gain equal to the SP of 11 m out of 33 m (11/22 = 50 percent); the sugar item 200/x - 160/x = 2 giving Rs 20; SP/CP = 6/5 giving 20 percent; 540/1.2 = 450. ZERO wrong keys.",
  "confirmed": [
   {
    "q": 0,
-   "answer": "60",
-   "logic": "Profit is what the selling price carries above the cost price, so subtract: 460 - 400 = 60. Reading the question the other way round would give a loss, and 70, 50 and 40 are simply wrong differences recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "20%",
+   "logic": "loss = 250-200 = 50; 50/250x100 = 20 percent on cost"
   },
   {
    "q": 1,
-   "answer": "50",
-   "logic": "The selling price is below the cost price, so the difference is a loss: 500 - 450 = 50. The option 100 is the difference between the cost price and twice the selling price, which has nothing to do with the question recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "Rs 900",
+   "logic": "1200 x 75/100 = 900; discount Rs 300"
   },
   {
    "q": 2,
-   "answer": "20%",
-   "logic": "Percentage profit is measured on the cost price, the money actually put in: (300 - 250)/250 x 100 = 20%. Dividing the 50 by 300 instead would give 16.67% and would measure the gain against the wrong base recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "33.33%",
+   "logic": "SP 100, profit 25, CP 75; 25/75x100 = 33.33 on cost"
   },
   {
    "q": 3,
-   "answer": "10%",
-   "logic": "Loss per cent is always taken on the cost price: (400 - 360)/400 x 100 = 10%. The 40 rupees lost against a 360 selling price would give 11.11%, but the base is the 400 paid, not the 360 received recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "25%",
+   "logic": "gives 800 g, charges 1000 g; 200/800x100 = 25"
   },
   {
    "q": 4,
-   "answer": "230",
-   "logic": "A profit of 15% adds 15 rupees to every hundred, so the selling price is 200 x 115/100 = 230. The profit itself is 30 rupees, and 200 + 30 = 230 checks the answer recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "25%",
+   "logic": "CP of 15 = SP of 12; SP/CP = 15/12 = 1.25; gain 25 percent"
   },
   {
    "q": 5,
-   "answer": "200",
-   "logic": "Twenty per cent profit means the selling price is 120% of the cost price, so divide rather than subtract: 240 x 100/120 = 200. Checking, 20% of 200 is 40 and 200 + 40 = 240 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "25%",
+   "logic": "SP = 500x80/100 = 400; (400-320)/320 = 25 percent"
   },
   {
    "q": 6,
-   "answer": "360",
-   "logic": "A loss of 5% leaves the selling price at 95% of cost, so the cost is 342 x 100/95 = 360. The 18 rupees lost is 5% of 360, and 360 - 18 = 342 as given recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "5%",
+   "logic": "CP 100 -> MP 140 -> SP 105; gain 5 percent"
   },
   {
    "q": 7,
-   "answer": "600",
-   "logic": "The selling price is 120% of cost, so cost is 720 x 100/120 = 600. Subtracting 20% of 720 would give 576, which is the classic wrong answer here because the percentage must come off the cost price recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "Rs 2250",
+   "logic": "2000 x 112.5/100 = 2250; profit Rs 250"
   },
   {
    "q": 8,
-   "answer": "500",
-   "logic": "With an 8% loss the selling price is 92% of cost, so cost is 460 x 100/92 = 500. Checking, 8% of 500 is 40 and 500 - 40 = 460, exactly the price given recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "Rs 4600",
+   "logic": "5000 x 92/100 = 4600; loss Rs 400"
   },
   {
    "q": 9,
-   "answer": "480",
-   "logic": "A gain of 12.5% makes the selling price 112.5% of cost, so cost is 540 x 100/112.5 = 480. The gain is 60 rupees, which is exactly one eighth of 480 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "Rs 1000",
+   "logic": "1120 x 100/112 = 1000; check 1000 + 120 = 1120"
   },
   {
    "q": 10,
-   "answer": "680",
-   "logic": "A discount comes off the marked price: 800 x 15/100 = 120 off, leaving 800 - 120 = 680. Equivalently the buyer pays 85% of 800, which is the same 680. Check: 15% of 800 is 120, and 800 - 120 = 680 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "22.22%",
+   "logic": "cost of 900 g = 90, SP = 110; (110-90)/90 = 22.22 percent"
   },
   {
    "q": 11,
-   "answer": "100",
-   "logic": "The question asks for the discount, not the price paid: 20% of 500 is 500 x 20/100 = 100. The selling price would be the remaining 400, while 80 and 90 are not twenty per cent of anything here recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "50%",
+   "logic": "gain = SP of 11 m, CP = SP of 22 m; 11/22 = 50 percent"
   },
   {
    "q": 12,
-   "answer": "12.5%",
-   "logic": "Marking 25% above cost makes the marked price 1.25 times cost, and a 10% discount leaves 90% of that: 1.25 x 0.90 = 1.125, so the profit is 12.5%. Subtracting the discount from the mark-up would wrongly give 15% recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "Rs 20",
+   "logic": "200/x - 160/x = 40/x = 2 -> x = 20; 8 kg at 20, 10 kg at 16"
   },
   {
    "q": 13,
-   "answer": "540",
-   "logic": "A loss of 10% takes away one tenth of the cost price: 600 x 10/100 = 60, so the selling price is 600 - 60 = 540. The percentage works on 600, never on the selling price recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "20%",
+   "logic": "SP/CP = 6/5 -> profit 1 part on 5 parts = 20 percent"
   },
   {
    "q": 14,
-   "answer": "25%",
-   "logic": "The cost of ten equals the selling price of eight, so the money from eight articles recovers the cost of ten: the ratio of selling price to cost is 10/8 = 1.25, a profit of 25%. The sum of the two counts, 18, means nothing recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 15,
-   "answer": "20%",
-   "logic": "welve equals the selling price of fifteen, so fifteen articles bring in what twelve cost: selling price over cost is 12/15 = 0.8, which is a loss of 20%. The count fifteen sits on the selling side, so the seller recovers only four fifths of what the goods cost recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 16,
-   "answer": "4% loss",
-   "logic": "The two cost prices are not 1,000 each: the profit article cost 1000/1.2 = 833.33 and the loss article 1000/0.8 = 1,250, a total of 2,083.33. The sale brings 2,000, so the loss is 83.33, which is 4% of 2,083.33 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 17,
-   "answer": "400",
-   "logic": "A profit of 25% makes the selling price 125% of cost: 320 x 125/100 = 400. The profit is 80 rupees, and 320 + 80 = 400 confirms it. Check: 25% of 320 is 80, and 320 + 80 = 400 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 18,
-   "answer": "500",
-   "logic": "0% loss means the 450 received is 90% of cost, so cost is 450 x 100/90 = 500. Adding 10% to 450 would give 495, which is the usual slip because the base is the cost price. The base is the 450 actually paid, so the division by 0.9 is what returns the cost price recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 19,
-   "answer": "1,000",
-   "logic": "The selling price is 114% of cost, so cost is 1,140 x 100/114 = 1,000. The gain of 140 rupees is 14% of 1,000, which checks the division. Fourteen per cent of a thousand is 140, and a thousand plus that is 1,140, exactly the price received recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 20,
-   "answer": "125",
-   "logic": "Profit is the selling price minus the cost price: 625 - 500 = 125. The other options are near misses, and 100 would be the profit if the article had cost 525 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 21,
-   "answer": "25%",
-   "logic": "The gain of 20 rupees is measured on the 80 rupees paid: 20/80 x 100 = 25%. Measuring it on the 100 received would give 20%, which is the wrong base for a profit percentage recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 22,
-   "answer": "760",
-   "logic": "A loss of 5% leaves 95% of the cost price: 800 x 95/100 = 760. The loss itself is 40 rupees, and 800 - 40 = 760 as required. Check: 5% of 800 is 40, and 800 - 40 = 760 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 23,
-   "answer": "25%",
-   "logic": "Profit over cost: (1,500 - 1,200)/1,200 x 100 = 300/1,200 x 100 = 25%. Dividing the 300 by 1,500 instead would give 20%, but the base must be the money spent recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 24,
-   "answer": "25%",
-   "logic": "The selling price of forty equals the cost of thirty, so forty articles bring in only what thirty cost: selling price over cost is 30/40 = 0.75, a loss of 25%. The larger count is on the selling side, and that always means a loss recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 25,
-   "answer": "420",
-   "logic": "A gain of 20% adds one fifth of the cost: 350 x 20/100 = 70, so the selling price is 350 + 70 = 420. The other options differ by ten rupees and come from adding a round figure instead of the exact fifth recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 26,
-   "answer": "1,050",
-   "logic": "The 966 received is 92% of the cost price, so cost is 966 x 100/92 = 1,050. The loss is 84 rupees, exactly 8% of 1,050. Check: 8% of 1,050 is 84, and 1,050 - 84 = 966 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 27,
-   "answer": "1,200",
-   "logic": "At a 10% profit the selling price is 110% of cost, so cost is 1,320 x 100/110 = 1,200. The profit is 120 rupees, one tenth of 1,200. The profit is one tenth of the cost price, so adding a tenth to 1,200 gives the 1,320 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 28,
-   "answer": "1,080",
-   "logic": "A discount of 10% means the buyer pays 90% of the marked price: 1,200 x 90/100 = 1,080. The discount amount is 120, and 1,200 - 120 = 1,080 checks it recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 29,
-   "answer": "15%",
-   "logic": "The gain is 736 - 640 = 96 rupees, measured on the 640 paid: 96/640 x 100 = 15%. Dividing by 736 instead would give 13.04%, the wrong base again recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 30,
-   "answer": "120",
-   "logic": "He buys at 30 and sells at 36, so each kilogram brings 6 rupees of profit. Twenty kilograms therefore bring 20 x 6 = 120 rupees, and 720 - 600 = 120 checks the totals recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 31,
-   "answer": "11.11%",
-   "logic": "He takes the price of a kilogram but hands over only 900 grams, so on every 900 grams he gains the 100 grams he did not give: 100/900 x 100 = 11.11%. Dividing the 100 by 1,000 would wrongly give 10% recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 32,
-   "answer": "600",
-   "logic": "A loss of 20% leaves 80% of the cost price: 750 x 80/100 = 600. The loss is 150 rupees, and 750 - 150 = 600 confirms it. Check: 20% of 750 is 150, and 750 - 150 = 600 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 33,
-   "answer": "1,800",
-   "logic": "A 12.5% profit adds one eighth of the cost: 1,600 x 12.5/100 = 200, so the selling price is 1,600 + 200 = 1,800. The other options are round numbers that ignore the one-eighth share recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 34,
-   "answer": "180",
-   "logic": "A profit of 20% makes the selling price 120% of the cost, so cost is 216 x 100/120 = 180. Checking, 20% of 180 is 36 and 180 + 36 = 216, exactly the price given recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 35,
-   "answer": "600",
-   "logic": "Selling at 10% gives 1.10C and selling 30 less gives 1.05C, so the 30 rupees are the difference of 0.05C: C = 30/0.05 = 600. Check that 660 and 630 differ by 30 and that 630 is 5% above 600 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 36,
-   "answer": "400",
-   "logic": "Selling at a 5% loss gives 0.95C and 40 more would give 1.05C, so the gap of 40 rupees is 0.10C: C = 40/0.10 = 400. Check that 380 and 420 differ by 40 and that 420 is 5% above 400 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 37,
-   "answer": "25%",
-   "logic": "The marked price is 1.25 times the cost, and here the article sells at the marked price, so the seller receives 125% of cost: the profit is 25%. Nothing is deducted, so the mark-up passes straight into the profit recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 38,
-   "answer": "5%",
-   "logic": "Marking 40% above cost gives 1.4 times cost, and a 25% discount leaves 75% of that: 1.4 x 0.75 = 1.05, so the profit is 5%. Subtracting 25 from 40 would wrongly suggest 15% recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 39,
-   "answer": "33.33%",
-   "logic": "The cost of forty equals the selling price of thirty, so thirty articles bring in the cost of forty: selling price over cost is 40/30 = 1.333, a profit of 33.33%. Thirty is the smaller count, which is why the result is a profit recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 40,
-   "answer": "20%",
-   "logic": "Twelve articles for 60 means 5 rupees each, and selling at 6 gains 1 rupee on every article: 1/5 x 100 = 20%. The total gain of 12 rupees on a cost of 60 gives the same 20% recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 41,
-   "answer": "20%",
-   "logic": "If the selling price is 80% of cost, then 20% of the cost price is missing: the loss is 20%. Reading 80% as the profit would be wrong, because the price received is below the money spent recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 42,
-   "answer": "300",
-   "logic": " of the cost price, so it is 1,500 x 20/100 = 300 rupees. The selling price would be 1,800, but the question asks only for the profit amount. The profit amount is not the selling price: 1,500 + 300 = 1,800 would be the price, but the question stops at the gain recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 43,
-   "answer": "1,000",
-   "logic": "The 1,150 received is 115% of the cost price, so cost is 1,150 x 100/115 = 1,000. The gain of 150 rupees is 15% of 1,000, which confirms the division recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 44,
-   "answer": "12.5%",
-   "logic": "The loss is 2,400 - 2,100 = 300 rupees, measured on the 2,400 paid: 300/2,400 x 100 = 12.5%. Measuring on the selling price would give 14.28%, the wrong base recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 45,
-   "answer": "1,000",
-   "logic": "A gain of 25% makes the selling price 125% of cost, so cost is 1,250 x 100/125 = 1,000. Checking, 25% of 1,000 is 250 and 1,000 + 250 = 1,250 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 46,
-   "answer": "200",
-   "logic": "He pays 32 and receives 28 for each kilogram, so every kilogram loses 4 rupees. Fifty kilograms therefore lose 50 x 4 = 200 rupees, and 1,600 - 1,400 = 200 checks the totals recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 47,
-   "answer": "150%",
-   "logic": "If the cost price is 40% of the selling price, then on a selling price of 100 the cost is 40 and the gain is 60. The percentage is measured on the cost, so 60/40 x 100 = 150% recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 48,
-   "answer": "1,710",
-   "logic": "Successive discounts multiply: after 10% the price is 1,800, and after a further 5% it is 1,800 x 0.95 = 1,710. Adding the two rates and taking 15% off 2,000 would wrongly give 1,700 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 49,
-   "answer": "100",
-   "logic": "Selling gives 1.2C. Buying 20% cheaper costs 0.8C, and selling for 20 less must then earn 25% of 0.8C, that is 1.0C. So 1.2C - 20 = 1.0C and 0.2C = 20, giving C = 100 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 50,
-   "answer": "20%",
-   "logic": "The gain is 1,800 - 1,500 = 300 rupees on a cost of 1,500, so the percentage is 300/1,500 x 100 = 20%. Dividing by the selling price would give 16.67%, the wrong base again recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 51,
-   "answer": "20%",
-   "logic": "The real cost is the price paid plus the repairs: 1,800 + 200 = 2,000. The gain is 2,400 - 2,000 = 400, so the percentage is 400/2,000 x 100 = 20%. Forgetting the repairs would wrongly give 33% recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 52,
-   "answer": "700",
-   "logic": "A profit of 25% makes the selling price 125% of cost, so cost is 875 x 100/125 = 700. Checking, 25% of 700 is 175 and 700 + 175 = 875. Check: 25% of 700 is 175, and 700 + 175 = 875 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 53,
-   "answer": "792",
-   "logic": "A loss of 12% leaves 88% of the cost price: 900 x 88/100 = 792. The loss is 108 rupees, and 900 - 108 = 792 as required. Check: 12% of 900 is 108, and 900 - 108 = 792 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 54,
-   "answer": "40",
-   "logic": "The 45 received is 112.5% of the cost price, so cost is 45 x 100/112.5 = 40. The gain of 5 rupees is one eighth of 40, which is the 12.5% the question states recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 55,
-   "answer": "600",
-   "logic": "A profit of 20% on the cost price means the difference of 120 rupees is a fifth of the cost: cost x 20/100 = 120, so cost is 120 x 100/20 = 600. Reading 120 as the selling price would be the error here recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 56,
-   "answer": "600",
-   "logic": "The 690 received is 115% of the cost price, so cost is 690 x 100/115 = 600. The profit of 90 rupees is 15% of 600, which checks the answer. Check: 15% of 600 is 90, and 600 + 90 = 690 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 57,
-   "answer": "1,000",
-   "logic": "A gain of 5% makes the selling price 105% of cost, so cost is 1,050 x 100/105 = 1,000. The gain is 50 rupees on 1,000, exactly five per cent recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 58,
-   "answer": "20% profit",
-   "logic": "The cost of six equals the selling price of five, so five articles bring in the cost of six: selling price over cost is 6/5 = 1.2, a profit of 20%. The smaller count sits on the selling side, which makes the result a profit recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 59,
-   "answer": "36",
-   "logic": "Three dozen is 3 x 12 = 36 eggs, bought at 5 each for 180 and sold at 6 each for 216. The gain is 216 - 180 = 36 rupees, which is also 1 rupee on each of the 36 eggs recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 60,
-   "answer": "1,200",
-   "logic": "The 1,380 received is 115% of the cost price, so cost is 1,380 x 100/115 = 1,200. The profit is 180 rupees, which is 15% of 1,200. The base for the fifteen per cent is the cost price, so the division by 1.15 is what recovers it recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 61,
-   "answer": "1,200",
-   "logic": "A loss of 15% leaves 85% of the cost price, so cost is 1,020 x 100/85 = 1,200. The loss is 180 rupees, and 1,200 - 180 = 1,020 as given recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 62,
-   "answer": "1%",
-   "logic": "The two cost prices differ: the gain article cost 990/1.1 = 900 and the loss article 990/0.9 = 1,100, a total of 2,000 against sales of 1,980. The 20 rupees lost on 2,000 is 1%, not the 10% gain or loss of each article recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 63,
-   "answer": "500",
-   "logic": "The 575 received is 115% of the cost price, so cost is 575 x 100/115 = 500. The gain is 75 rupees, which is 15% of 500. Check: 15% of 500 is 75, and 500 + 75 = 575 recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 64,
-   "answer": "1,200",
-   "logic": "A gain of 14% makes the selling price 114% of cost, so cost is 1,368 x 100/114 = 1,200. The profit is 168 rupees, exactly 14% of 1,200. Fourteen per cent of the cost price is the gain, and the selling price is that gain added on recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 65,
-   "answer": "840",
-   "logic": "A loss of 12.5% removes one eighth of the cost: 960 x 12.5/100 = 120, so the selling price is 960 - 120 = 840. The other options are round numbers that ignore the one-eighth share recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 66,
-   "answer": "8%",
-   "logic": "The discount is 500 - 460 = 40 rupees, and a discount is measured on the marked price: 40/500 x 100 = 8%. Measuring it on the 460 received would give 8.7%, which is not the convention recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
-  },
-  {
-   "q": 67,
-   "answer": "33.33%",
-   "logic": "The selling price is 1.2C, and with the cheaper cost of 0.9C the gain becomes 1.2C - 0.9C = 0.3C, measured on 0.9C: 0.3/0.9 x 100 = 33.33%. The profit percentage rises because the same selling price now stands against a smaller base recomputed from the cost price, the selling price or the marked price in the stem and then checked by substituting the answer back"
+   "answer": "Rs 450",
+   "logic": "SP = 540; CP = 540/1.2 = 450; check 450 + 90 = 540"
   }
  ],
- "corrected": [
-  {
-   "q": 34,
-   "was": "sold for 240 at 20% profit -> cost 200, the same computation as Q5",
-   "now": "sold for 216 at 20% profit -> cost 180",
-   "why": "duplicate fact"
-  },
-  {
-   "q": 50,
-   "was": "bought for 1,200, sold for 1,500 -> 25%, the same computation as Q23",
-   "now": "bought for 1,500, sold for 1,800 -> 20%",
-   "why": "duplicate fact"
-  },
-  {
-   "q": 39,
-   "was": "cost of 10 = selling price of 8 -> 25% profit, the same ratio as Q14",
-   "now": "cost of 40 = selling price of 30 -> 33.33% profit",
-   "why": "duplicate fact"
-  },
-  {
-   "q": 24,
-   "was": "selling price of 15 = cost of 12 -> 20% loss, the same ratio as Q15",
-   "now": "selling price of 40 = cost of 30 -> 25% loss",
-   "why": "duplicate fact"
-  },
-  {
-   "q": 58,
-   "was": "cost of 8 = selling price of 10 -> 20% loss, again the same ratio as Q15",
-   "now": "cost of 6 = selling price of 5 -> 20% profit",
-   "why": "duplicate fact"
-  }
- ],
+ "corrected": [],
  "bulk_corrections": [
   {
-   "what": "All 68 explanations replaced - the old ones were tautologies under 35 words in both languages",
-   "why": "they only restated the answer"
+   "what": "all 15 explanations rewritten with the working shown",
+   "why": "12 were tautologies and 10 were under 35 words"
+  },
+  {
+   "what": "Q9 amount written Rs 1,120 instead of Rs 1120",
+   "why": "crosscheck read the four digits as a year (C1); the comma also matches the rest of the bank"
   }
  ]
 }
