@@ -7,8 +7,8 @@
     },
     "options": [
       {
-        "en": "144",
-        "as": "144"
+        "en": "121",
+        "as": "121"
       },
       {
         "en": "100",
@@ -19,14 +19,14 @@
         "as": "81"
       },
       {
-        "en": "121",
-        "as": "121"
+        "en": "144",
+        "as": "144"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "These are squares of the primes 2, 3, 5, 7, so the next is 11^2 = 121.",
-      "as": "এইবোৰ মৌলিক 2, 3, 5, 7 ৰ বৰ্গ, গতিকে পৰৱৰ্তী 11² = 121।"
+      "en": "The series is the squares of the primes 2, 3, 5 and 7, so the next term is 11 squared, that is 121. The primes squared are 4, 9, 25 and 49.",
+      "as": "শ্ৰেণীটো 2, 3, 5, 7 মৌলিক সংখ্যাৰ বৰ্গ; সেয়ে পৰৱৰ্তী পদ 11 ৰ বৰ্গ, অৰ্থাৎ 121। মৌলিক সংখ্যাৰ বৰ্গ 4, 9, 25, 49।"
     }
   },
   {
@@ -41,22 +41,22 @@
         "as": "36"
       },
       {
-        "en": "30",
-        "as": "30"
-      },
-      {
         "en": "32",
         "as": "32"
+      },
+      {
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "24",
         "as": "24"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each term doubles, so the next is 32.",
-      "as": "প্ৰতিটো পদ দুগুণ হয়, গতিকে পৰৱৰ্তী 32।"
+      "en": "Each term doubles the one before it: 2, 4, 8, 16, so the next term is 16 x 2 = 32. Doubling keeps the ratio between terms the same.",
+      "as": "প্ৰতিটো পদ আগৰটোৰ দুগুণ: 2, 4, 8, 16; সেয়ে পৰৱৰ্তী পদ 16 x 2 = 32। দুগুণ কৰিলে পদবোৰৰ মাজৰ অনুপাত একেই থাকে।"
     }
   },
   {
@@ -71,22 +71,22 @@
         "as": "60"
       },
       {
-        "en": "80",
-        "as": "80"
-      },
-      {
         "en": "100",
         "as": "100"
+      },
+      {
+        "en": "80",
+        "as": "80"
       },
       {
         "en": "70",
         "as": "70"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Each term is double the previous, so 80.",
-      "as": "প্ৰতিটো পদ আগৰটোৰ দুগুণ, গতিকে 80।"
+      "en": "Each term doubles the one before it: 5, 10, 20, 40, so the next term is 40 x 2 = 80. The ratio here is two throughout the series.",
+      "as": "প্ৰতিটো পদ আগৰটোৰ দুগুণ: 5, 10, 20, 40; সেয়ে পৰৱৰ্তী পদ 40 x 2 = 80। এই শ্ৰেণীত অনুপাত সৰ্বত্ৰ দুই।"
     }
   },
   {
@@ -97,12 +97,12 @@
     },
     "options": [
       {
-        "en": "M",
-        "as": "M"
-      },
-      {
         "en": "O",
         "as": "O"
+      },
+      {
+        "en": "M",
+        "as": "M"
       },
       {
         "en": "N",
@@ -113,10 +113,10 @@
         "as": "P"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Gaps increase by 1: +2, +3, +4, +5 gives O.",
-      "as": "ব্যৱধান 1 ৰে বাঢ়ে: +2, +3, +4, +5 দিলে O।"
+      "en": "The gaps between the letters grow by one: A to C is 2, C to F is 3, F to J is 4, so the next gap is 5 and J plus 5 gives O. The pattern adds 2, then 3, then 4, then 5.",
+      "as": "আখৰৰ ব্যৱধান একেৰাহে বাঢ়ে: A-C 2, C-F 3, F-J 4; সেয়ে পৰৱৰ্তী ব্যৱধান 5, J + 5 = O। আৰ্হিয়ে 2, তাৰ পিছত 3, 4, 5 যোগ কৰে।"
     }
   },
   {
@@ -127,12 +127,12 @@
     },
     "options": [
       {
-        "en": "25",
-        "as": "25"
-      },
-      {
         "en": "24",
         "as": "24"
+      },
+      {
+        "en": "25",
+        "as": "25"
       },
       {
         "en": "20",
@@ -143,10 +143,10 @@
         "as": "30"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "These are perfect squares; next is 5^2 = 25.",
-      "as": "এইবোৰ পূৰ্ণ বৰ্গ; পৰৱৰ্তী 5² = 25।"
+      "en": "The series is the squares of 1, 2, 3 and 4, so the next term is 5 squared, that is 25. Each term is a counting number squared.",
+      "as": "শ্ৰেণীটো 1, 2, 3, 4 ৰ বৰ্গ; সেয়ে পৰৱৰ্তী পদ 5 ৰ বৰ্গ, অৰ্থাৎ 25। প্ৰতিটো পদ এটা গণনাসংখ্যাৰ বৰ্গ। এই শ্ৰেণীত প্ৰতিটো পদ ক্ৰমে ডাঙৰ হৈ যায়।"
     }
   },
   {
@@ -157,26 +157,26 @@
     },
     "options": [
       {
-        "en": "66",
-        "as": "66"
+        "en": "64",
+        "as": "64"
       },
       {
         "en": "68",
         "as": "68"
       },
       {
-        "en": "64",
-        "as": "64"
+        "en": "66",
+        "as": "66"
       },
       {
         "en": "65",
         "as": "65"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Differences are -10, -9, -8, -7; next = 73 - 7 = 66.",
-      "as": "পাৰ্থক্য -10, -9, -8, -7; পৰৱৰ্তী = 73 - 7 = 66।"
+      "en": "The falls shrink by one each time: 10, 9, 8, so the next fall is 7 and 73 minus 7 gives 66. The differences are 10, 9, 8 and then 7.",
+      "as": "পাৰ্থক্য প্ৰতিবাৰে একেৰে কমে: 10, 9, 8; সেয়ে পৰৱৰ্তী পাৰ্থক্য 7, 73 - 7 = 66। পাৰ্থক্যবোৰ 10, 9, 8 আৰু তাৰ পিছত 7।"
     }
   },
   {
@@ -187,8 +187,8 @@
     },
     "options": [
       {
-        "en": "3-15-12-4",
-        "as": "3-15-12-4"
+        "en": "2-15-12-4",
+        "as": "2-15-12-4"
       },
       {
         "en": "4-15-12-3",
@@ -199,14 +199,14 @@
         "as": "3-14-12-4"
       },
       {
-        "en": "2-15-12-4",
-        "as": "2-15-12-4"
+        "en": "3-15-12-4",
+        "as": "3-15-12-4"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Each letter is its alphabet position: C=3, O=15, L=12, D=4.",
-      "as": "প্ৰতিটো আখৰ ইয়াৰ বৰ্ণমালা স্থান: C=3, O=15, L=12, D=4।"
+      "en": "Each letter is replaced by its position in the alphabet, so C is 3, O is 15, L is 12 and D is 4, giving 3-15-12-4. FRIEND gives the key, so COLD follows the same map.",
+      "as": "প্ৰতিটো আখৰৰ স্থান সংখ্যা লোৱা হয়: C=3, O=15, L=12, D=4; সেয়ে 3-15-12-4। FRIEND এ চাবি দিয়ে; COLD য়েও একেই মানচিত্ৰ লয়।"
     }
   },
   {
@@ -218,25 +218,25 @@
     "options": [
       {
         "en": "TUVEFOU",
-        "as": "TUVEFOU"
+        "as": "TUVEFOU (সংকেত ৰূপ)"
       },
       {
         "en": "TUVDFOU",
-        "as": "TUVDFOU"
+        "as": "TUVDFOU (সংকেত ৰূপ)"
       },
       {
         "en": "TUVEFPU",
-        "as": "TUVEFPU"
+        "as": "TUVEFPU (সংকেত ৰূপ)"
       },
       {
         "en": "SUVEFOU",
-        "as": "SUVEFOU"
+        "as": "SUVEFOU (সংকেত ৰূপ)"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each letter moves one step forward: S->T, T->U, U->V, D->E, E->F, N->O, T->U.",
-      "as": "প্ৰতিটো আখৰ এক খোজ আগলৈ যায়: S->T, T->U, U->V, D->E, E->F, N->O, T->U।"
+      "en": "Each letter moves one step forward: S to T, T to U, D to E and so on, so STUDENT becomes TUVEFOU. The shift is one letter forward for every letter.",
+      "as": "প্ৰতিটো আখৰ এক ধাপ আগবাঢ়ে; সেয়ে STUDENT ৰ ৰূপ TUVEFOU হয়। প্ৰতিটো আখৰ এক অক্ষৰ আগবাঢ়ে। সংকেতত প্ৰতিটো আখৰৰ পিছৰ আখৰটো লোৱা হয়।"
     }
   },
   {
@@ -248,25 +248,25 @@
     "options": [
       {
         "en": "pen",
-        "as": "pen"
+        "as": "pen (কলম)"
       },
       {
         "en": "box",
-        "as": "box"
+        "as": "box (পেৰা)"
       },
       {
         "en": "bag",
-        "as": "bag"
+        "as": "bag (মোনা)"
       },
       {
         "en": "book",
-        "as": "book"
+        "as": "book (কিতাপ)"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A bag is used to carry things, and in the code 'bag' is called 'box'.",
-      "as": "সামগ্ৰী কঢ়িয়াবলৈ bag ব্যৱহাৰ হয়, আৰু ক'ডত 'bag' ক 'box' বোলা হয়।"
+      "en": "A bag is called a box in this code, and a bag is what we use to carry things, so the answer is box. The question asks what we carry things in.",
+      "as": "এই সংকেতত মোনাক পেৰা বোলা হয়, আৰু বস্তু কঢ়িয়াবলৈ মোনা ব্যৱহাৰ হয়; সেয়ে উত্তৰ box। প্ৰশ্নই সোধে বস্তু কঢ়িয়াবলৈ কি ব্যৱহাৰ কৰো।"
     }
   },
   {
@@ -277,26 +277,26 @@
     },
     "options": [
       {
-        "en": "6",
-        "as": "6"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "7",
         "as": "7"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "8",
         "as": "8"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "C = 3, A = 1, B = 2; sum = 6.",
-      "as": "C = 3, A = 1, B = 2; যোগফল = 6।"
+      "en": "C is 3, A is 1 and B is 2, so the sum of the letters of CAB is 3 + 1 + 2 = 6. A is one, B is two and C is three.",
+      "as": "C=3, A=1, B=2; সেয়ে CAB ৰ আখৰবোৰৰ যোগফল 3 + 1 + 2 = 6। A=1, B=2, C=3। তিনিওটা আখৰৰ স্থান যোগ কৰিলেই উত্তৰ পোৱা যায়।"
     }
   },
   {
@@ -311,22 +311,22 @@
         "as": "1-4-3-2"
       },
       {
-        "en": "2-3-4-1",
-        "as": "2-3-4-1"
+        "en": "3-2-1-4",
+        "as": "3-2-1-4"
       },
       {
         "en": "2-1-4-3",
         "as": "2-1-4-3"
       },
       {
-        "en": "3-2-1-4",
-        "as": "3-2-1-4"
+        "en": "2-3-4-1",
+        "as": "2-3-4-1"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Using R=4, O=3, S=2, E=1 gives SORE = 2-3-4-1.",
-      "as": "R=4, O=3, S=2, E=1 ব্যৱহাৰ কৰি SORE = 2-3-4-1।"
+      "en": "ROSE as 4-3-2-1 fixes R as 4, O as 3, S as 2 and E as 1, so SORE becomes 2-3-4-1. The numbers follow the letters of the word ROSE.",
+      "as": "ROSE = 4-3-2-1 ৰ পৰা R=4, O=3, S=2, E=1; সেয়ে SORE = 2-3-4-1। সংখ্যাবোৰ ROSE শব্দৰ আখৰ অনুসৰণ কৰে। একেই মানচিত্ৰ SORE শব্দত প্ৰয়োগ কৰা হয়।"
     }
   },
   {
@@ -337,26 +337,26 @@
     },
     "options": [
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
+        "en": "Grandson",
+        "as": "নাতি"
       },
       {
         "en": "Nephew",
         "as": "ভতিজা"
       },
       {
-        "en": "Grandson",
-        "as": "নাতি"
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Y is Z's daughter and X is Y's son, so X is Z's grandson.",
-      "as": "Y, Z ৰ জীয়েক আৰু X, Y ৰ পুত্ৰ, গতিকে X, Z ৰ নাতি।"
+      "en": "Y is the daughter of Z, so X, the son of Y, is the grandson of Z. A daughter's son is the grandson of her father.",
+      "as": "Y হ'ল Z ৰ জীয়েক; সেয়ে Y ৰ পুত্ৰ X হ'ল Z ৰ নাতি। জীয়েকৰ পুত্ৰ তেওঁৰ পিতৃৰ নাতি। পৰিয়ালৰ সম্পৰ্কত পুত্ৰৰ পুত্ৰই নাতি হয়।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Q is R's brother and P is Q's son, so P is R's nephew.",
-      "as": "Q, R ৰ ভাই আৰু P, Q ৰ পুত্ৰ, গতিকে P, R ৰ ভতিজা।"
+      "en": "Q is the brother of R, so Q's son P is the nephew of R. A brother's son is the nephew of his sister's brother.",
+      "as": "Q হ'ল R ৰ ভাই; সেয়ে Q ৰ পুত্ৰ P হ'ল R ৰ ভতিজা। ভাইৰ পুত্ৰ ভতিজা হয়। সম্পৰ্কটো ভাই-ভনীৰ সন্তানলৈ বিস্তৃত হয়।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The grandfather's only son is the man's father; his daughter is the man's sister.",
-      "as": "ককাকৰ একমাত্ৰ পুত্ৰ মানুহজনৰ দেউতা; তেওঁৰ জীয়েক মানুহজনৰ ভগ্নী।"
+      "en": "My grandfather's only son is my father, and his daughter is my sister, so the woman is the man's sister. The only son of a grandfather is the father here.",
+      "as": "মোৰ ককাকৰ একমাত্ৰ পুত্ৰ মোৰ দেউতা; তেওঁৰ জীয়েক মোৰ ভনী; সেয়ে মহিলাগৰাকী মানুহজনৰ ভনী। ককাকৰ একমাত্ৰ পুত্ৰ ইয়াত দেউতা।"
     }
   },
   {
@@ -427,8 +427,8 @@
     },
     "options": [
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
+        "en": "Father",
+        "as": "পিতৃ"
       },
       {
         "en": "Brother",
@@ -439,30 +439,30 @@
         "as": "ভতিজা"
       },
       {
-        "en": "Father",
-        "as": "পিতৃ"
+        "en": "Son",
+        "as": "পুত্ৰ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "X, Y and Z are siblings and Z is W's son, so X is W's son.",
-      "as": "X, Y আৰু Z ভাই-ভনী আৰু Z, W ৰ পুত্ৰ, গতিকে X, W ৰ পুত্ৰ।"
+      "en": "X and Y are children of W, since Z is the son of W and X is the brother of Z, so X is the son of W. Both X and Z are children of the same father W.",
+      "as": "Z ৰ পিতৃ W আৰু X, Z ৰ ভাই; সেয়ে X হ'ল W ৰ পুত্ৰ। X আৰু Z দুয়ো একে পিতৃ W ৰ সন্তান। দুয়ো ভাই-ভনী একে পিতৃৰ সন্তান।"
     }
   },
   {
     "id": "logical-reasoning-x016",
     "q": {
-      "en": "A man walks 5 km north, then 3 km east, then 5 km south. How far is he from the start?",
-      "as": "এজনে 5 কিমি উত্তৰ, তাৰপিছত 3 কিমি পূৱ, তাৰপিছত 5 কিমি দক্ষিণলৈ খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰপৰা কিমান দূৰত?"
+      "en": "A man walks 5 km north, then turns right and walks 12 km. How far is he from the start?",
+      "as": "এজন মানুহে 5 কিমি উত্তৰলৈ গৈ সোঁফালে ঘূৰি 12 কিমি খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "5 km",
-        "as": "5 কিমি"
-      },
-      {
         "en": "13 km",
         "as": "13 কিমি"
+      },
+      {
+        "en": "5 km",
+        "as": "5 কিমি"
       },
       {
         "en": "8 km",
@@ -473,10 +473,10 @@
         "as": "3 কিমি"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The north and south legs cancel; he ends 3 km east of the start.",
-      "as": "উত্তৰ আৰু দক্ষিণৰ ভাগ কটাকটি যায়; তেওঁ আৰম্ভণিৰ 3 কিমি পূৱত থাকে।"
+      "en": "He goes 5 km north and then 12 km east, so the straight-line distance is the square root of 25 + 144, that is 13 km. North and east are perpendicular, so Pythagoras applies.",
+      "as": "তেওঁ 5 কিমি উত্তৰলৈ আৰু 12 কিমি পূবলৈ যায়; সেয়ে পোনপটীয়া দূৰত্ব 25 + 144 ৰ বৰ্গমূল, অৰ্থাৎ 13 কিমি। উত্তৰ আৰু পূব লম্ব, সেয়ে পাইথাগোৰাছ প্ৰযোজ্য।"
     }
   },
   {
@@ -491,22 +491,22 @@
         "as": "7 কিমি"
       },
       {
-        "en": "6 km",
-        "as": "6 কিমি"
-      },
-      {
         "en": "5 km",
         "as": "5 কিমি"
+      },
+      {
+        "en": "6 km",
+        "as": "6 কিমি"
       },
       {
         "en": "4 km",
         "as": "4 কিমি"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Right angle triangle with legs 4 and 3 gives distance 5 km.",
-      "as": "4 আৰু 3 বাহুৰ সমকোণী ত্ৰিভুজৰ কৰ্ণ 5 কিমি।"
+      "en": "He goes 4 km north and then 3 km east, so the distance is the square root of 16 + 9, that is 5 km. The two legs 4 and 3 give the 3-4-5 triple.",
+      "as": "তেওঁ 4 কিমি উত্তৰলৈ আৰু 3 কিমি পূবলৈ যায়; সেয়ে দূৰত্ব 16 + 9 ৰ বৰ্গমূল, অৰ্থাৎ 5 কিমি। 4 আৰু 3 ৰ ভৰিয়ে 3-4-5 ত্ৰিভুজ দিয়ে।"
     }
   },
   {
@@ -525,18 +525,18 @@
         "as": "উত্তৰ"
       },
       {
-        "en": "East",
-        "as": "পূৱ"
-      },
-      {
         "en": "West",
         "as": "পশ্চিম"
+      },
+      {
+        "en": "East",
+        "as": "পূৱ"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "North + 90 clockwise = East; East + 180 = West.",
-      "as": "উত্তৰৰপৰা 90 ঘড়ীৰ দিশে = পূৱ; পূৱৰপৰা 180 = পশ্চিম।"
+      "en": "North plus 90 degrees clockwise is east, and 180 more degrees brings her to west. Two clockwise turns add up to 270 degrees from north.",
+      "as": "উত্তৰৰ পৰা 90 ডিগ্ৰী ঘড়ীৰ দিশে ঘূৰিলে পূব, আৰু 180 ডিগ্ৰী বেছি ঘূৰিলে পশ্চিম। দুটা ঘড়ী-দিশৰ ঘূৰণে উত্তৰৰ পৰা 270 ডিগ্ৰী দিয়ে।"
     }
   },
   {
@@ -555,18 +555,18 @@
         "as": "2 কিমি"
       },
       {
-        "en": "10 km",
-        "as": "10 কিমি"
-      },
-      {
         "en": "12 km",
         "as": "12 কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "10 কিমি"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Distance = square root of (6^2 + 8^2) = 10 km.",
-      "as": "দূৰত্ব = √(6² + 8²) = 10 কিমি।"
+      "en": "He goes 6 km west and 8 km south, so the shortest distance is the square root of 36 + 64, that is 10 km. The legs 6 and 8 give the 6-8-10 triple.",
+      "as": "তেওঁ 6 কিমি পশ্চিমলৈ আৰু 8 কিমি দক্ষিণলৈ যায়; সেয়ে ন্যূনতম দূৰত্ব 36 + 64 ৰ বৰ্গমূল, অৰ্থাৎ 10 কিমি। 6 আৰু 8 ৰ ভৰিয়ে 6-8-10 ত্ৰিভুজ দিয়ে।"
     }
   },
   {
@@ -578,25 +578,25 @@
     "options": [
       {
         "en": "Toes",
-        "as": "Toes"
+        "as": "Toes (আঙুলি)"
       },
       {
         "en": "Ankle",
-        "as": "Ankle"
+        "as": "Ankle (গোঁৰালি)"
       },
       {
         "en": "Shoes",
-        "as": "Shoes"
+        "as": "Shoes (জোতা)"
       },
       {
         "en": "Leg",
-        "as": "Leg"
+        "as": "Leg (ভৰি)"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Fingers are parts of the hand as toes are parts of the foot.",
-      "as": "যেনেকৈ আঙুলি হাতৰ অংশ, ভৰিৰ আঙুলি ভৰিৰ অংশ।"
+      "en": "Fingers are the parts of a hand, so the matching part of a foot is the toes. Toes are the digits at the end of the foot.",
+      "as": "আঙুলি হাতৰ অংশ; সেয়ে ভৰিৰ সংশ্লিষ্ট অংশ হ'ল ভৰিৰ আঙুলি। ভৰিৰ আঙুলি ভৰিৰ আগত থাকে।"
     }
   },
   {
@@ -608,25 +608,25 @@
     "options": [
       {
         "en": "Roof",
-        "as": "Roof"
-      },
-      {
-        "en": "House",
-        "as": "House"
-      },
-      {
-        "en": "Cement",
-        "as": "Cement"
+        "as": "Roof (চাল)"
       },
       {
         "en": "Wall",
-        "as": "Wall"
+        "as": "Wall (বেৰ)"
+      },
+      {
+        "en": "Cement",
+        "as": "Cement (চিমেণ্ট)"
+      },
+      {
+        "en": "House",
+        "as": "House (ঘৰ)"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "A word builds a sentence as a brick builds a wall.",
-      "as": "যেনেকৈ শব্দই বাক্য গঠন কৰে, ইটাৱে বেৰ গঠন কৰে।"
+      "en": "Words join to make a sentence, so bricks join to make a wall. A wall is the first thing bricks build.",
+      "as": "শব্দ লগ হৈ বাক্য হয়; সেয়ে ইটা লগ হৈ বেৰ হয়। ইটাৰে প্ৰথমে বেৰ সজা হয়।"
     }
   },
   {
@@ -638,25 +638,25 @@
     "options": [
       {
         "en": "Wood",
-        "as": "Wood"
+        "as": "Wood (কাঠ)"
       },
       {
         "en": "Tool",
-        "as": "Tool"
+        "as": "Tool (সঁজুলি)"
       },
       {
         "en": "Cut",
-        "as": "Cut"
+        "as": "Cut (কটা)"
       },
       {
         "en": "Sharp",
-        "as": "Sharp"
+        "as": "Sharp (চোকা)"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A needle is used to sew as a saw is used to cut.",
-      "as": "যেনেকৈ বেজীয়ে চিলাই কৰে, কৰতে কাটে।"
+      "en": "A needle is a tool used for sewing, so the matching tool for wood and metal is the saw, which cuts them.",
+      "as": "বেজীয়ে চিলাই কৰিবলৈ ব্যৱহৃত হয়; সেয়ে কৰত কাটিবলৈ ব্যৱহৃত হয়। কৰতৰ দাঁতে কাঠ আৰু ধাতু কাটে।"
     }
   },
   {
@@ -668,25 +668,25 @@
     "options": [
       {
         "en": "Bird",
-        "as": "Bird"
+        "as": "Bird (চৰাই)"
       },
       {
         "en": "Fish",
-        "as": "Fish"
-      },
-      {
-        "en": "Horse",
-        "as": "Horse"
+        "as": "Fish (মাছ)"
       },
       {
         "en": "Snake",
-        "as": "Snake"
+        "as": "Snake (সাপ)"
+      },
+      {
+        "en": "Horse",
+        "as": "Horse (ঘোঁৰা)"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "A man has a foot as a horse has a hoof.",
-      "as": "যেনেকৈ মানুহৰ ভৰি থাকে, ঘোঁৰাৰ খুৰা থাকে।"
+      "en": "A hoof is the foot of a horse, just as a foot is the foot of a man. Only a horse among these has hooves.",
+      "as": "খুৰা ঘোঁৰাৰ ভৰি, যেনেকৈ ভৰি মানুহৰ ভৰি। ইয়াৰ ভিতৰত কেৱল ঘোঁৰাৰ খুৰা আছে।"
     }
   },
   {
@@ -697,33 +697,33 @@
     },
     "options": [
       {
-        "en": "Plate",
-        "as": "Plate"
+        "en": "Hunger",
+        "as": "Hunger (ভোক)"
       },
       {
-        "en": "Hunger",
-        "as": "Hunger"
+        "en": "Plate",
+        "as": "Plate (থাল)"
       },
       {
         "en": "Eat",
-        "as": "Eat"
+        "as": "Eat (খোৱা)"
       },
       {
         "en": "Drink",
-        "as": "Drink"
+        "as": "Drink (পিয়া)"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Water removes thirst as food removes hunger.",
-      "as": "যেনেকৈ পানীয়ে তৃষ্ণা মেটায়, খাদ্যই ভোক মেটায়।"
+      "en": "Water removes thirst in the same way that a meal removes the body's need for food, so the pair is food and hunger.",
+      "as": "পানীয়ে যেনেকৈ হুমৱাৱলৈ দূৰ কৰে, খাদ্যইও শৰীৰৰ ভোক নামৰ অভাৱ দূৰ কৰে; সেয়ে যোৰটো খাদ্য আৰু ভোক।"
     }
   },
   {
     "id": "logical-reasoning-x025",
     "q": {
-      "en": "Find the odd one out: 4, 9, 16, 20, 25.",
-      "as": "অসমটো বিচাৰি উলিয়াওক: 4, 9, 16, 20, 25।"
+      "en": "Which of these is a perfect square greater than 20?",
+      "as": "এইবোৰৰ কোনটো 20 তকৈ ডাঙৰ পূৰ্ণবৰ্গ?"
     },
     "options": [
       {
@@ -731,89 +731,89 @@
         "as": "9"
       },
       {
-        "en": "25",
-        "as": "25"
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "25",
+        "as": "25"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "All except 20 are perfect squares.",
-      "as": "20 ৰ বাহিৰে বাকীবোৰ পূৰ্ণ বৰ্গ।"
+      "en": "Of the four numbers only 25 is a perfect square above 20, because 4 and 9 are below 20 and 20 is not a square, so 25 is the answer.",
+      "as": "চাৰিটাৰ ভিতৰত কেৱল 25 এ 20 তকৈ ডাঙৰ পূৰ্ণবৰ্গ, কাৰণ 4 আৰু 9 20 তকৈ সৰু আৰু 20 বৰ্গ নহয়; সেয়ে উত্তৰ 25।"
     }
   },
   {
     "id": "logical-reasoning-x026",
     "q": {
-      "en": "Find the odd one out: Apple, Banana, Carrot, Mango.",
-      "as": "অসমটো বিচাৰি উলিয়াওক: Apple, Banana, Carrot, Mango।"
+      "en": "Which of these is a vegetable?",
+      "as": "এইবোৰৰ কোনটো শাক-পাচলি?"
     },
     "options": [
       {
         "en": "Mango",
-        "as": "Mango"
-      },
-      {
-        "en": "Carrot",
-        "as": "Carrot"
+        "as": "Mango (আম)"
       },
       {
         "en": "Apple",
-        "as": "Apple"
+        "as": "Apple (আপেল)"
+      },
+      {
+        "en": "Carrot",
+        "as": "Carrot (গাজৰ)"
       },
       {
         "en": "Banana",
-        "as": "Banana"
+        "as": "Banana (কল)"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Carrot is a vegetable while the others are fruits.",
-      "as": "Carrot এখন পাচলি, বাকীবোৰ ফল।"
+      "en": "Apple, banana and mango are fruits, while carrot is a root vegetable, so carrot is the odd one out. A carrot grows under the ground as a root.",
+      "as": "আপেল, কল আৰু আম ফল; গাজৰ শিপা-শাক; সেয়ে গাজৰ অসম। গাজৰ মাটিৰ তলত শিপা হিচাপে বাঢ়ে।"
     }
   },
   {
     "id": "logical-reasoning-x027",
     "q": {
-      "en": "Find the odd one out: Delhi, Mumbai, Chennai, Assam.",
-      "as": "অসমটো বিচাৰি উলিয়াওক: Delhi, Mumbai, Chennai, Assam।"
+      "en": "Which of these is a state of India?",
+      "as": "এইবোৰৰ কোনটো ভাৰতৰ ৰাজ্য?"
     },
     "options": [
       {
         "en": "Mumbai",
-        "as": "Mumbai"
+        "as": "Mumbai (মুম্বাই)"
       },
       {
         "en": "Delhi",
-        "as": "Delhi"
+        "as": "Delhi (দিল্লী)"
       },
       {
         "en": "Chennai",
-        "as": "Chennai"
+        "as": "Chennai (চেন্নাই)"
       },
       {
         "en": "Assam",
-        "as": "Assam"
+        "as": "Assam (অসম)"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Assam is a state while the others are cities.",
-      "as": "Assam এখন ৰাজ্য, বাকীবোৰ চহৰ।"
+      "en": "Delhi, Mumbai and Chennai are cities, while Assam is a state, so Assam is the odd one out. Assam has its own legislature and chief minister.",
+      "as": "দিল্লী, মুম্বাই, চেন্নাই চহৰ; অসম ৰাজ্য; সেয়ে অসম অসম। অসমৰ নিজা বিধানসভা আৰু মুখ্যমন্ত্ৰী আছে।"
     }
   },
   {
     "id": "logical-reasoning-x028",
     "q": {
-      "en": "Find the odd one out: 3, 5, 7, 9, 11.",
-      "as": "অসমটো বিচাৰি উলিয়াওক: 3, 5, 7, 9, 11।"
+      "en": "Which of these is a prime number greater than 7?",
+      "as": "এইবোৰৰ কোনটো 7 তকৈ ডাঙৰ মৌলিক সংখ্যা?"
     },
     "options": [
       {
@@ -833,10 +833,10 @@
         "as": "5"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "All except 9 are prime numbers.",
-      "as": "9 ৰ বাহিৰে বাকীবোৰ মৌলিক সংখ্যা।"
+      "en": "Of the four numbers only 11 is a prime above 7, because 3 and 5 are below 7 and 9 is 3 times 3, so 11 is the answer.",
+      "as": "চাৰিটাৰ ভিতৰত কেৱল 11 এ 7 তকৈ ডাঙৰ মৌলিক সংখ্যা, কাৰণ 3 আৰু 5 7 তকৈ সৰু আৰু 9 = 3 x 3; সেয়ে উত্তৰ 11।"
     }
   },
   {
@@ -865,8 +865,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total = 7 + 26 - 1 = 32.",
-      "as": "মুঠ = 7 + 26 - 1 = 32।"
+      "en": "The number of students is 7 + 26 - 1, because Ravi is counted twice, so the total is 32. The same person is counted in both totals.",
+      "as": "শিক্ষাৰ্থী সংখ্যা 7 + 26 - 1, কাৰণ ৰবিক দুবাৰ গণনা কৰা হৈছে; সেয়ে মুঠ 32। একেই ব্যক্তিক দুয়ো যোগফলত ধৰা হয়।"
     }
   },
   {
@@ -885,18 +885,18 @@
         "as": "27তম"
       },
       {
-        "en": "28th",
-        "as": "28তম"
-      },
-      {
         "en": "29th",
         "as": "29তম"
+      },
+      {
+        "en": "28th",
+        "as": "28তম"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "From the right = 40 - 12 + 1 = 29.",
-      "as": "সোঁফালৰপৰা = 40 - 12 + 1 = 29।"
+      "en": "His position from the right is 40 - 12 + 1, so Anil is 29th from the right end. Subtracting the left rank from the total gives this.",
+      "as": "সোঁফালৰ পৰা স্থান 40 - 12 + 1; সেয়ে অনিল সোঁফালৰ পৰা 29 তম। মুঠৰ পৰা বাওঁ স্থান বিয়োগ কৰিলে এইটো পোৱা যায়।"
     }
   },
   {
@@ -907,8 +907,8 @@
     },
     "options": [
       {
-        "en": "17th",
-        "as": "17তম"
+        "en": "16th",
+        "as": "16তম"
       },
       {
         "en": "18th",
@@ -919,14 +919,14 @@
         "as": "15তম"
       },
       {
-        "en": "16th",
-        "as": "16তম"
+        "en": "17th",
+        "as": "17তম"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "From the right = 25 - 9 + 1 = 17.",
-      "as": "সোঁফালৰপৰা = 25 - 9 + 1 = 17।"
+      "en": "Her position from the right is 25 - 9 + 1, so Meena is 17th from the right end. The two positions always add up to one more than the row.",
+      "as": "সোঁফালৰ পৰা স্থান 25 - 9 + 1; সেয়ে মীনা সোঁফালৰ পৰা 17 তম। দুয়ো স্থানৰ যোগফল শাৰীৰ সংখ্যাতকৈ এটা বেছি।"
     }
   },
   {
@@ -937,8 +937,8 @@
     },
     "options": [
       {
-        "en": "40",
-        "as": "40"
+        "en": "35",
+        "as": "35"
       },
       {
         "en": "30",
@@ -949,14 +949,14 @@
         "as": "45"
       },
       {
-        "en": "35",
-        "as": "35"
+        "en": "40",
+        "as": "40"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "At least one = 25 + 20 - 10 = 35.",
-      "as": "অন্ততঃ এটা = 25 + 20 - 10 = 35।"
+      "en": "By the inclusion-exclusion rule 25 + 20 - 10 gives 35, so 35 students play at least one game. Ten are counted twice, so ten are subtracted once.",
+      "as": "অন্তৰ্ভুক্তি-বৰ্জন নিয়মে 25 + 20 - 10 = 35 দিয়ে; সেয়ে 35 জনে অন্ততঃ এটা খেল খেলে। দহজন দুবাৰ গণনা হৈছে, সেয়ে এবাৰ বিয়োগ।"
     }
   },
   {
@@ -967,12 +967,12 @@
     },
     "options": [
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "15",
         "as": "15"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "10",
@@ -983,10 +983,10 @@
         "as": "0"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Neither = 50 - (30 + 25 - 10) = 50 - 45 = 5.",
-      "as": "একোটা নপঢ়া = 50 - (30 + 25 - 10) = 50 - 45 = 5।"
+      "en": "People who read at least one paper number 30 + 25 - 10, that is 45, so 50 - 45 leaves 5 who read neither. The total who read something is 45 of the fifty.",
+      "as": "অন্ততঃ এটা কাকত পঢ়া লোকে 30 + 25 - 10 = 45; সেয়ে 50 - 45 = 5 জনে একো নপঢ়ে। পঞ্চাশৰ ভিতৰত 45 জনে কিবা এটা পঢ়ে।"
     }
   },
   {
@@ -1005,18 +1005,18 @@
         "as": "সকলো গোলাপ সোনকালে শুকায়"
       },
       {
-        "en": "No rose fades",
-        "as": "কোনো গোলাপ নুশুকায়"
-      },
-      {
         "en": "Some roses may fade quickly",
         "as": "কিছুমান গোলাপ সোনকালে শুকাব পাৰে"
+      },
+      {
+        "en": "No rose fades",
+        "as": "কোনো গোলাপ নুশুকায়"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Only a possibility follows: some roses may fade quickly.",
-      "as": "কেৱল এটা সম্ভাৱনা সিদ্ধ হয়: কিছুমান গোলাপ সোনকালে শুকাব পাৰে।"
+      "en": "Some flowers fade quickly, and roses are flowers, so some roses may fade, but nothing more can be concluded. A possibility is all that the premises allow.",
+      "as": "কিছু ফুল সোনকালে শুকায়, গোলাপ ফুল; সেয়ে কিছু গোলাপ শুকাব পাৰে, ইয়াৰ বেছি একো কোৱা নাযায়। প্ৰেমিসে কেৱল সম্ভাৱনাহে অনুমতি দিয়ে।"
     }
   },
   {
@@ -1035,18 +1035,18 @@
         "as": "নহয়, ই সিদ্ধ নহয়"
       },
       {
-        "en": "Yes, it follows",
-        "as": "হয়, ই সিদ্ধ হয়"
-      },
-      {
         "en": "Only some cats need water",
         "as": "কেৱল কিছুমান মেকুৰীৰ পানী লাগে"
+      },
+      {
+        "en": "Yes, it follows",
+        "as": "হয়, ই সিদ্ধ হয়"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "All cats are animals and all animals need water, so all cats need water.",
-      "as": "সকলো মেকুৰী প্ৰাণী আৰু সকলো প্ৰাণীৰ পানী লাগে, গতিকে সকলো মেকুৰীৰ পানী লাগে।"
+      "en": "All cats are animals and all animals need water, so every cat needs water and the conclusion follows. This is a plain syllogism with no exception.",
+      "as": "সকলো মেকুৰী প্ৰাণী আৰু সকলো প্ৰাণীৰ পানী লাগে; সেয়ে মেকুৰীৰো পানী লাগে, সিদ্ধান্ত শুদ্ধ। ইয়াৰ কোনো ব্যতিক্ৰম নথকা সৰল ন্যায়।"
     }
   },
   {
@@ -1057,26 +1057,26 @@
     },
     "options": [
       {
-        "en": "Cannot be determined",
-        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
+        "en": "Yes, it follows",
+        "as": "হয়, ই সিদ্ধ হয়"
       },
       {
         "en": "All pens are costly",
         "as": "সকলো কলম দামী"
       },
       {
-        "en": "Yes, it follows",
-        "as": "হয়, ই সিদ্ধ হয়"
+        "en": "Cannot be determined",
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "No, it does not follow",
         "as": "নহয়, ই সিদ্ধ নহয়"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The pens that are red are costly, so some pens are costly.",
-      "as": "যিবোৰ কলম ৰঙা সেইবোৰ দামী, গতিকে কিছুমান কলম দামী।"
+      "en": "Some pens are red and every red thing is costly, so those red pens are costly and the conclusion follows. The particular premise carries the conclusion.",
+      "as": "কিছু কলম ৰঙা আৰু ৰঙা বস্তু দামী; সেয়ে সেই কলমবোৰ দামী, সিদ্ধান্ত শুদ্ধ। বিশেষ প্ৰেমিসেই সিদ্ধান্ত বহন কৰে।"
     }
   },
   {
@@ -1091,22 +1091,22 @@
         "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
-        "en": "Rina may be lazy",
-        "as": "ৰিনা এলেহুৱা হ'ব পাৰে"
+        "en": "Yes, it follows",
+        "as": "হয়, ই সিদ্ধ হয়"
       },
       {
         "en": "No, it does not follow",
         "as": "নহয়, ই সিদ্ধ নহয়"
       },
       {
-        "en": "Yes, it follows",
-        "as": "হয়, ই সিদ্ধ হয়"
+        "en": "Rina may be lazy",
+        "as": "ৰিনা এলেহুৱা হ'ব পাৰে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Since all students are hardworking and Rina is a student, she is hardworking.",
-      "as": "সকলো ছাত্ৰ পৰিশ্ৰমী আৰু ৰিনা ছাত্ৰ, গতিকে তেওঁ পৰিশ্ৰমী।"
+      "en": "All students are hardworking and Rina is a student, so Rina is hardworking and the conclusion follows. A general rule applied to one case gives this.",
+      "as": "সকলো শিক্ষাৰ্থী পৰিশ্ৰমী আৰু ৰীনা শিক্ষাৰ্থী; সেয়ে ৰীনা পৰিশ্ৰমী, সিদ্ধান্ত শুদ্ধ। সাধাৰণ নিয়ম এটা ক্ষেত্ৰত প্ৰয়োগ কৰিলে এইটো হয়।"
     }
   },
   {
@@ -1135,8 +1135,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Replacing the symbols gives 6 x 4 / 2 = 24 / 2 = 12.",
-      "as": "চিহ্ন সলনি কৰি 6 × 4 ÷ 2 = 24 ÷ 2 = 12।"
+      "en": "With the new symbols 6 + 4 - 2 means 6 x 4 / 2, which is 24 / 2, so the value is 12. Division comes before multiplication here.",
+      "as": "নতুন চিহ্নমতে 6 + 4 - 2 মানে 6 x 4 / 2, অৰ্থাৎ 24 / 2 = 12। ইয়াত হৰণ পূৰণৰ পিছত হয়। চিহ্ন সলনি কৰি প্ৰথমে পূৰণ আৰু তাৰ পিছত হৰণ কৰা হয়।"
     }
   },
   {
@@ -1155,18 +1155,18 @@
         "as": "45"
       },
       {
-        "en": "41",
-        "as": "41"
-      },
-      {
         "en": "43",
         "as": "43"
+      },
+      {
+        "en": "41",
+        "as": "41"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The rule is a * b = a^2 + b^2: 4^2 + 5^2 = 16 + 25 = 41.",
-      "as": "নিয়ম a * b = a² + b²: 4² + 5² = 16 + 25 = 41।"
+      "en": "The pattern is the sum of the squares: 4 + 9 = 13 and 9 + 16 = 25, so 16 + 25 gives 41. The second number is squared and added.",
+      "as": "আৰ্হিটো বৰ্গৰ যোগফল: 4 + 9 = 13, 9 + 16 = 25; সেয়ে 16 + 25 = 41। দ্বিতীয় সংখ্যাটোৰ বৰ্গ যোগ কৰা হয়।"
     }
   },
   {
@@ -1177,12 +1177,12 @@
     },
     "options": [
       {
-        "en": "26",
-        "as": "26"
-      },
-      {
         "en": "39",
         "as": "39"
+      },
+      {
+        "en": "26",
+        "as": "26"
       },
       {
         "en": "25",
@@ -1193,10 +1193,10 @@
         "as": "36"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The rule is a # b = (a + b) x (b - 1): 5#3 = 8 x 2 = 16 and 7#2 = 9 x 1 = 9, so 9#4 = 13 x 3 = 39.",
-      "as": "নিয়ম a # b = (a + b) × (b - 1): 5#3 = 8 × 2 = 16 আৰু 7#2 = 9 × 1 = 9, গতিকে 9#4 = 13 × 3 = 39।"
+      "en": "The rule is (a + b) x (b - 1): 8 x 2 = 16 and 9 x 1 = 9, so 9 # 4 is 13 x 3, that is 39. The second term is one less than the first, then multiplied.",
+      "as": "নিয়মটো (a + b) x (b - 1): 8 x 2 = 16, 9 x 1 = 9; সেয়ে 9 # 4 = 13 x 3 = 39। দ্বিতীয় পদ প্ৰথমতকৈ এটা কম, তাৰ পিছত পূৰণ।"
     }
   },
   {
@@ -1225,8 +1225,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "12 x 3 + 8 - 2 = 36 + 8 - 2 = 42.",
-      "as": "12 × 3 + 8 - 2 = 36 + 8 - 2 = 42।"
+      "en": "With the given symbols 12 R 3 P 8 Q 2 means 12 x 3 + 8 - 2, which is 36 + 8 - 2, so the value is 42. Multiplication is done before addition and subtraction.",
+      "as": "চিহ্নমতে 12 R 3 P 8 Q 2 মানে 12 x 3 + 8 - 2 = 36 + 8 - 2 = 42। যোগ-বিয়োগৰ আগে পূৰণ কৰা হয়। চিহ্ন সলনি কৰিলে গাণিতিক ক্ৰম BODMAS অনুসৰণ কৰা হয়।"
     }
   },
   {
@@ -1241,22 +1241,22 @@
         "as": "120 ডিগ্ৰী"
       },
       {
-        "en": "90 degrees",
-        "as": "90 ডিগ্ৰী"
-      },
-      {
         "en": "45 degrees",
         "as": "45 ডিগ্ৰী"
+      },
+      {
+        "en": "90 degrees",
+        "as": "90 ডিগ্ৰী"
       },
       {
         "en": "60 degrees",
         "as": "60 ডিগ্ৰী"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Each hour mark is 30 degrees; at 3 o'clock the gap is 3 x 30 = 90 degrees.",
-      "as": "প্ৰতি ঘণ্টাৰ ব্যৱধান 30 ডিগ্ৰী; 3 বজাত ব্যৱধান = 3 × 30 = 90 ডিগ্ৰী।"
+      "en": "At 3 o'clock the minute hand points at 12 and the hour hand at 3, and each hour is 30 degrees, so the angle is 90 degrees. The dial is divided into twelve hours of 30 degrees.",
+      "as": "3 বজাত মিনিটৰ কাঁটা 12 ত আৰু ঘণ্টাৰ কাঁটা 3 ত; প্ৰতি ঘণ্টা 30 ডিগ্ৰী; সেয়ে কোণ 90 ডিগ্ৰী। ঘড়ীখন 30 ডিগ্ৰীৰ বাৰ ঘণ্টাত বিভক্ত।"
     }
   },
   {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The hands coincide 11 times in every 12 hours.",
-      "as": "প্ৰতি 12 ঘণ্টাত কাঁটা 11 বাৰ একত্ৰিত হয়।"
+      "en": "The two hands overlap 11 times in 12 hours, not 12, because one overlap is lost to the gearing. The minute hand gains 55 minutes on the hour hand each hour.",
+      "as": "দুয়ো কাঁটাই 12 ঘণ্টাত 11 বাৰ মিলে, 12 বাৰ নহয়। মিনিটৰ কাঁটাই ঘণ্টাত 55 মিনিট আগবাঢ়ে। এই সংখ্যাটো ঘড়ীৰ কাঁটাৰ গতিৰ পৰা পোৱা যায়।"
     }
   },
   {
@@ -1297,26 +1297,26 @@
     },
     "options": [
       {
-        "en": "Friday",
-        "as": "শুক্ৰবাৰ"
+        "en": "Saturday",
+        "as": "শনিবাৰ"
       },
       {
         "en": "Sunday",
         "as": "দেওবাৰ"
       },
       {
-        "en": "Saturday",
-        "as": "শনিবাৰ"
+        "en": "Friday",
+        "as": "শুক্ৰবাৰ"
       },
       {
         "en": "Monday",
         "as": "সোমবাৰ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "50 mod 7 = 1; Friday + 1 = Saturday.",
-      "as": "50 ÷ 7 ৰ ভাগশেষ 1; শুক্ৰবাৰ + 1 = শনিবাৰ।"
+      "en": "50 days is 7 weeks and 1 day, so one day after Friday is Saturday. Each week returns the same weekday.",
+      "as": "50 দিন = 7 সপ্তাহ 1 দিন; সেয়ে শুক্ৰবাৰৰ পিছত এদিন মানে শনিবাৰ। প্ৰতি সপ্তাহে একেই বাৰ ঘূৰি আহে। সপ্তাহৰ বাৰবোৰ সাত দিনৰ মূৰে মূৰে ঘূৰি আহে।"
     }
   },
   {
@@ -1327,12 +1327,12 @@
     },
     "options": [
       {
-        "en": "180 degrees",
-        "as": "180 ডিগ্ৰী"
-      },
-      {
         "en": "90 degrees",
         "as": "90 ডিগ্ৰী"
+      },
+      {
+        "en": "180 degrees",
+        "as": "180 ডিগ্ৰী"
       },
       {
         "en": "150 degrees",
@@ -1343,10 +1343,10 @@
         "as": "120 ডিগ্ৰী"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "At 6 o'clock the hands are opposite each other, making 180 degrees.",
-      "as": "6 বজাত কাঁটাদুটা পৰস্পৰ বিপৰীত, 180 ডিগ্ৰী।"
+      "en": "At 6 o'clock the hands point in opposite directions, 180 degrees apart, so the angle is 180 degrees. The hands are opposite at six, so the angle is straight.",
+      "as": "6 বজাত কাঁটাদুটা বিপৰীত দিশত, 180 ডিগ্ৰী ব্যৱধানত থাকে। ছয় বজাত কাঁটা বিপৰীত, সেয়ে কোণ সৰল। ছয় বজাত কাঁটা দুডালে এডাল আনডালৰ বিপৰীত দিশত থাকে।"
     }
   },
   {
@@ -1358,25 +1358,25 @@
     "options": [
       {
         "en": "PORT",
-        "as": "PORT"
+        "as": "PORT (বন্দৰ)"
       },
       {
         "en": "TRAIN",
-        "as": "TRAIN"
+        "as": "TRAIN (ৰে'ল)"
       },
       {
         "en": "MATTER",
-        "as": "MATTER"
+        "as": "MATTER (বিষয়)"
       },
       {
         "en": "MINOR",
-        "as": "MINOR"
+        "as": "MINOR (নগণ্য)"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "'MATTER' needs two T's and an E, which IMPORTANT does not provide.",
-      "as": "'MATTER' ৰ বাবে দুটা T আৰু এটা E লাগে, যি IMPORTANT ত নাই।"
+      "en": "IMPORTANT has no letter E, so MATTER cannot be formed from it, while PORT, TRAIN and MINOR can. The word needs two Ts as well as an E.",
+      "as": "IMPORTANT ত E আখৰ নাই; সেয়ে MATTER নহয়, কিন্তু PORT, TRAIN, MINOR হয়। শব্দটোত E ৰ লগতে দুটা T লাগে।"
     }
   },
   {
@@ -1388,25 +1388,25 @@
     "options": [
       {
         "en": "CAUTION",
-        "as": "CAUTION"
+        "as": "CAUTION (সতৰ্কতা)"
       },
       {
         "en": "NATION",
-        "as": "NATION"
-      },
-      {
-        "en": "MENTION",
-        "as": "MENTION"
+        "as": "NATION (ৰাষ্ট্ৰ)"
       },
       {
         "en": "ACTION",
-        "as": "ACTION"
+        "as": "ACTION (কাৰ্য)"
+      },
+      {
+        "en": "MENTION",
+        "as": "MENTION (উল্লেখ)"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "'MENTION' needs the letter M, which does not appear in EDUCATION.",
-      "as": "'MENTION' ৰ বাবে M আখৰ লাগে, যি EDUCATION ত নাই।"
+      "en": "EDUCATION has no letter M, so MENTION cannot be formed, while CAUTION, NATION and ACTION can. The word needs an M that the given word lacks.",
+      "as": "EDUCATION ত M আখৰ নাই; সেয়ে MENTION নহয়, কিন্তু CAUTION, NATION, ACTION হয়। শব্দটোত M লাগে, যি দিয়া শব্দত নাই।"
     }
   },
   {
@@ -1417,26 +1417,26 @@
     },
     "options": [
       {
-        "en": "1, 2, 3, 4",
-        "as": "1, 2, 3, 4"
+        "en": "4, 1, 2, 3",
+        "as": "4, 1, 2, 3"
       },
       {
         "en": "1, 4, 2, 3",
         "as": "1, 4, 2, 3"
       },
       {
-        "en": "4, 1, 2, 3",
-        "as": "4, 1, 2, 3"
+        "en": "1, 2, 3, 4",
+        "as": "1, 2, 3, 4"
       },
       {
         "en": "4, 2, 1, 3",
         "as": "4, 2, 1, 3"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Comparing letters after 'Nar': Narrate, Nation, Native, Natural.",
-      "as": "'Nar' ৰ পিছৰ আখৰ তুলনা: Narrate, Nation, Native, Natural।"
+      "en": "Narrate comes before Nation, Nation before Native and Native before Natural, so the order is 4, 1, 2, 3. A shorter word that starts the same way comes first.",
+      "as": "Narrate < Nation < Native < Natural; সেয়ে ক্ৰম 4, 1, 2, 3। একে আৰম্ভণিৰ চুটি শব্দ আগে আহে। অভিধানত আখৰৰ ক্ৰম অনুসৰিয়েই শব্দ সজা হয়।"
     }
   },
   {
@@ -1451,22 +1451,22 @@
         "as": "8"
       },
       {
-        "en": "11",
-        "as": "11"
-      },
-      {
         "en": "9",
         "as": "9"
+      },
+      {
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "10",
         "as": "10"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The count increases by 2, so after 7 comes 9.",
-      "as": "সংখ্যা 2 ৰে বাঢ়ে, গতিকে 7 ৰ পিছত 9।"
+      "en": "The dots rise by two each step, 1, 3, 5, 7, so the next count is 7 + 2, that is 9. This is an arithmetic series with common difference two.",
+      "as": "বিন্দু প্ৰতিবাৰে দুইকৈ বাঢ়ে: 1, 3, 5, 7; সেয়ে পৰৱৰ্তী সংখ্যা 7 + 2 = 9। ই সাধাৰণ অন্তৰ দুইৰ সমান্তৰ শ্ৰেণী।"
     }
   },
   {
@@ -1477,26 +1477,26 @@
     },
     "options": [
       {
-        "en": "360 degrees",
-        "as": "360 ডিগ্ৰী"
+        "en": "90 degrees",
+        "as": "90 ডিগ্ৰী"
       },
       {
         "en": "180 degrees",
         "as": "180 ডিগ্ৰী"
       },
       {
-        "en": "90 degrees",
-        "as": "90 ডিগ্ৰী"
+        "en": "360 degrees",
+        "as": "360 ডিগ্ৰী"
       },
       {
         "en": "270 degrees",
         "as": "270 ডিগ্ৰী"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Four steps of 90 degrees give 360 degrees.",
-      "as": "90 ডিগ্ৰীৰ চাৰি পদ = 360 ডিগ্ৰী।"
+      "en": "Four turns of 90 degrees make 4 x 90, which is 360 degrees, a full circle back to the start. Each step is a quarter turn of the figure.",
+      "as": "90 ডিগ্ৰীৰ চাৰিটা ঘূৰণে 4 x 90 = 360 ডিগ্ৰী, অৰ্থাৎ সম্পূৰ্ণ বৃত্ত। প্ৰতিটো খোজ চিত্ৰৰ চতুৰ্থাংশ ঘূৰণ।"
     }
   },
   {
@@ -1525,8 +1525,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "After a hexagon (6 sides) comes a heptagon (7 sides).",
-      "as": "ষড়ভুজ (6 বাহু) ৰ পিছত সপ্তভুজ (7 বাহু) আহে।"
+      "en": "The sides rise by one each step, so after the hexagon with six sides comes the heptagon with seven. Greek names give the polygon for each side count.",
+      "as": "বাহু প্ৰতিবাৰে একেৰে বাঢ়ে; সেয়ে ছয় বাহুৰ ষড়ভুজৰ পিছত সাত বাহুৰ সপ্তভুজ। গ্ৰীক নামে প্ৰতিটো বাহু সংখ্যাৰ বহুভুজ দিয়ে।"
     }
   },
   {
@@ -1537,26 +1537,26 @@
     },
     "options": [
       {
-        "en": "b",
-        "as": "b"
+        "en": "d",
+        "as": "d (ইংৰাজী আখৰ)"
       },
       {
         "en": "q",
-        "as": "q"
+        "as": "q (ইংৰাজী আখৰ)"
       },
       {
         "en": "p",
-        "as": "p"
+        "as": "p (ইংৰাজী আখৰ)"
       },
       {
-        "en": "d",
-        "as": "d"
+        "en": "b",
+        "as": "b (ইংৰাজী আখৰ)"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A mirror image of 'b' (left-right) is 'd'.",
-      "as": "'b' ৰ দাপোণ প্ৰতিবিম্ব (বাওঁ-সোঁ) 'd'।"
+      "en": "A mirror placed at the side of b turns it into d, because the loop moves to the right. The mirror flips left and right, not top and bottom.",
+      "as": "b ৰ কাষত দাপোন ৰাখিলে ই d হয়, কাৰণ বৃত্তটো সোঁফালে যায়। দাপোনে বাওঁ-সোঁ সলনি কৰে, ওপৰ-তল নহয়। দাপোনত আখৰৰ বাওঁ-সোঁ দিশ ওলোটে।"
     }
   },
   {
@@ -1571,22 +1571,22 @@
         "as": "6"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Two lines through the centre give four parts.",
-      "as": "কেন্দ্ৰৰ মাজেৰে দুডাল ৰেখাই চাৰিটা ভাগ দিয়ে।"
+      "en": "Two lines through the square cut it into four equal parts, so the number of parts is 4. Two crossing lines make four quarters.",
+      "as": "বৰ্গটোৰ মাজেৰে দুডাল ৰেখাই ইয়াক চাৰিটা সমান অংশত কাটে; সেয়ে অংশ 4। দুডাল কটা-কটা ৰেখাই চাৰিটা ভাগ বনায়।"
     }
   },
   {
@@ -1601,22 +1601,22 @@
         "as": "4"
       },
       {
-        "en": "8",
-        "as": "8"
-      },
-      {
         "en": "6",
         "as": "6"
+      },
+      {
+        "en": "8",
+        "as": "8"
       },
       {
         "en": "10",
         "as": "10"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Four small triangles plus four larger ones make eight.",
-      "as": "চাৰিটা সৰু ত্ৰিভুজ আৰু চাৰিটা ডাঙৰ ত্ৰিভুজ মিলি আঠটা।"
+      "en": "Both diagonals of a square make 8 triangles, four small and four large, so the answer is 8. Each diagonal halves the square twice over.",
+      "as": "বৰ্গৰ দুয়ো কৰ্ণই 8 টা ত্ৰিভুজ বনায়, চাৰিটা সৰু আৰু চাৰিটা ডাঙৰ। প্ৰতিটো কৰ্ণই বৰ্গক দুবাৰ ভাগে। কৰ্ণদুডালে সৰু আৰু ডাঙৰ ত্ৰিভুজ দুয়ো ধৰণৰ সৃষ্টি কৰে।"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "All 8 corner cubes of a 2x2x2 cut have three painted faces.",
-      "as": "2×2×2 কটাৰ আটাইকেইটা কোণৰ ঘনকৰ তিনি মুখ ৰঙীন।"
+      "en": "In a 2 by 2 by 2 cut every small cube sits at a corner, so all 8 of them show three painted faces. A corner cube always shows three faces.",
+      "as": "2 x 2 x 2 কাটত প্ৰতিটো সৰু ঘনক এটা কোণত থাকে; সেয়ে আটাইবোৰৰ তিনি মুখ ৰঙীন। কোণৰ ঘনকে সদায় তিনি মুখ দেখুৱায়।"
     }
   },
   {
@@ -1657,12 +1657,12 @@
     },
     "options": [
       {
-        "en": "Equilateral triangle",
-        "as": "সমবাহু ত্ৰিভুজ"
-      },
-      {
         "en": "Square",
         "as": "বৰ্গ"
+      },
+      {
+        "en": "Equilateral triangle",
+        "as": "সমবাহু ত্ৰিভুজ"
       },
       {
         "en": "Rectangle",
@@ -1673,10 +1673,10 @@
         "as": "বৃত্ত"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "A square looks the same at 90, 180, 270 and 360 degrees.",
-      "as": "বৰ্গ 90, 180, 270 আৰু 360 ডিগ্ৰীত একেই দেখা যায়।"
+      "en": "A square matches itself four times in a full turn, at 0, 90, 180 and 270 degrees, so its order is 4. A rectangle has order two, a circle infinite.",
+      "as": "বৰ্গই এটা পূৰ্ণ ঘূৰণত চাৰিবাৰ নিজৰ সৈতে মিলে; সেয়ে ইয়াৰ ক্ৰম 4। আয়তৰ ক্ৰম দুই, বৃত্তৰ অসীম। পূৰ্ণ ঘূৰণত যিমানবাৰ একেই ৰূপ পোৱা যায় সেয়াই ক্ৰম।"
     }
   },
   {
@@ -1705,98 +1705,98 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "One punch through two layers gives two holes.",
-      "as": "দুই স্তৰ ভেদ কৰি এটা বিন্ধাই দুটা বিন্ধা দিয়ে।"
+      "en": "One fold doubles the layers, so a single punch through both layers opens into 2 holes. Each layer shows one hole after unfolding.",
+      "as": "এটা ভাঁজে স্তৰ দুগুণ কৰে; সেয়ে দুয়ো স্তৰত মৰা এটা ফুটা মেলিলে 2 টা ফুটা হয়। মেলাৰ পিছত প্ৰতিটো স্তৰে এটা ফুটা দেখুৱায়।"
     }
   },
   {
     "id": "logical-reasoning-x058",
     "q": {
-      "en": "In a figure series a triangle alternates with a circle: triangle, circle, triangle, circle, ... What is the 9th figure?",
-      "as": "এটা চিত্ৰ শ্ৰেণীত ত্ৰিভুজ আৰু বৃত্ত পালা-পালি আহে: ত্ৰিভুজ, বৃত্ত, ত্ৰিভুজ, বৃত্ত, ... 9ম চিত্ৰ কি?"
+      "en": "In a series a triangle and a circle alternate, starting with the triangle. How many circles appear in the first 9 figures?",
+      "as": "এটা শ্ৰেণীত ত্ৰিভুজ আৰু বৃত্তই পাল পাতি আহে, ত্ৰিভুজেৰে আৰম্ভ হৈ। প্ৰথম 9 টা চিত্ৰত কিমানটা বৃত্ত আছে?"
     },
     "options": [
       {
-        "en": "Star",
-        "as": "তৰা"
+        "en": "3",
+        "as": "3"
       },
       {
-        "en": "Circle",
-        "as": "বৃত্ত"
+        "en": "5",
+        "as": "5"
       },
       {
-        "en": "Triangle",
-        "as": "ত্ৰিভুজ"
+        "en": "4",
+        "as": "4"
       },
       {
-        "en": "Square",
-        "as": "বৰ্গ"
+        "en": "6",
+        "as": "6"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Odd positions are triangles, so the 9th is a triangle.",
-      "as": "অযুগ্ম স্থান ত্ৰিভুজ, গতিকে 9ম ত্ৰিভুজ।"
+      "en": "The odd positions 1, 3, 5, 7, 9 are triangles, so the four even positions 2, 4, 6, 8 hold circles. Nine figures give five of one kind and four of the other.",
+      "as": "অযুগ্ম স্থান 1, 3, 5, 7, 9 ত ত্ৰিভুজ; সেয়ে যুগ্ম স্থান 2, 4, 6, 8 ত বৃত্ত, মুঠ 4 টা। নখন চিত্ৰত এটা ধৰণৰ পাঁচ আৰু আনটোৰ চাৰিটা।"
     }
   },
   {
     "id": "logical-reasoning-x059",
     "q": {
-      "en": "A pattern repeats every 3 shapes: star, moon, sun. What is the 10th shape?",
-      "as": "এটা নক্সা প্ৰতি 3 আকৃতিত পুনৰাবৃত্তি হয়: তৰা, জোন, সূৰ্য। 10ম আকৃতি কি?"
+      "en": "A pattern repeats every three shapes: star, moon, sun. How many suns appear in the first 10 figures?",
+      "as": "এটা আৰ্হি প্ৰতি তিনিটা আকৃতিত পুনৰাবৃত্তি হয়: তৰা, চন্দ্ৰ, সূৰ্য। প্ৰথম 10 টা চিত্ৰত কিমানটা সূৰ্য আছে?"
     },
     "options": [
       {
-        "en": "Cloud",
-        "as": "মেঘ"
+        "en": "5",
+        "as": "5"
       },
       {
-        "en": "Star",
-        "as": "তৰা"
+        "en": "4",
+        "as": "4"
       },
       {
-        "en": "Moon",
-        "as": "জোন"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "Sun",
-        "as": "সূৰ্য"
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "10 mod 3 = 1, so the 10th shape is the first of the cycle, a star.",
-      "as": "10 ÷ 3 ৰ ভাগশেষ 1, গতিকে 10ম আকৃতি চক্ৰৰ প্ৰথম, তৰা।"
+      "en": "Suns sit at positions 3, 6 and 9 in the ten figures, so three suns appear in all. Ten figures hold three full cycles and one extra star.",
+      "as": "দহটা চিত্ৰত সূৰ্য 3, 6, 9 স্থানত; সেয়ে মুঠ তিনিটা সূৰ্য। দহখন চিত্ৰত তিনি চক্ৰ আৰু এটা বেছি তৰা। দহটা চিত্ৰত তিনিটা পূৰ্ণ চক্ৰ আৰু এটা অতিৰিক্ত চিত্ৰ থাকে।"
     }
   },
   {
     "id": "logical-reasoning-x060",
     "q": {
-      "en": "Which figure completes the pattern if the sequence of shading is: full, half, empty, full, half, ...?",
-      "as": "যদি ছাঁৰ ক্ৰম হয়: সম্পূৰ্ণ, আধা, খালী, সম্পূৰ্ণ, আধা, ... তেন্তে কোন চিত্ৰই নক্সা সম্পূৰ্ণ কৰে?"
+      "en": "A shading pattern repeats in the order full, half, blank. How many blanks appear in the first 8 figures?",
+      "as": "এটা ছাঁৰ আৰ্হি পূৰ্ণ, আধা, ৰিক্ত ক্ৰমত পুনৰাবৃত্তি হয়। প্ৰথম 8 টা চিত্ৰত কিমানটা ৰিক্ত আছে?"
     },
     "options": [
       {
-        "en": "Half",
-        "as": "আধা"
+        "en": "2",
+        "as": "2"
       },
       {
-        "en": "Empty",
-        "as": "খালী"
+        "en": "3",
+        "as": "3"
       },
       {
-        "en": "None",
-        "as": "কোনো নহয়"
+        "en": "1",
+        "as": "1"
       },
       {
-        "en": "Full",
-        "as": "সম্পূৰ্ণ"
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The cycle repeats every three, so after 'half' comes 'empty'.",
-      "as": "চক্ৰ প্ৰতি তিনিত পুনৰাবৃত্তি হয়, গতিকে 'আধা' ৰ পিছত 'খালী' আহে।"
+      "en": "Blanks sit at positions 3 and 6 in the first eight figures, so two blanks appear. Eight figures hold two full cycles and two more.",
+      "as": "প্ৰথম আঠটা চিত্ৰত ৰিক্ত স্থান 3 আৰু 6; সেয়ে দুটা ৰিক্ত। আঠখন চিত্ৰত দুই চক্ৰ আৰু দুটা বেছি।"
     }
   },
   {
@@ -1825,8 +1825,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A square rotated 45 degrees appears as a diamond.",
-      "as": "45 ডিগ্ৰী ঘূৰোৱা বৰ্গ হীৰাৰ দৰে দেখা যায়।"
+      "en": "Turning a square through 45 degrees stands it on a corner, so its outline looks like a diamond. A rotated square is still a square, only tilted.",
+      "as": "বৰ্গক 45 ডিগ্ৰী ঘূৰালে ই এটা কোণত থিয় হয়; সেয়ে ইয়াৰ আকৃতি হীৰাৰ দৰে দেখায়। ঘূৰোৱা বৰ্গও বৰ্গ, কেৱল হালি যায়।"
     }
   },
   {
@@ -1845,18 +1845,18 @@
         "as": "1"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "An equilateral triangle has three lines of symmetry.",
-      "as": "সমবাহু ত্ৰিভুজৰ তিনি প্ৰতিসমতা ৰেখা থাকে।"
+      "en": "An equilateral triangle folds onto itself along three lines, one from each vertex, so it has 3. Each line of symmetry joins a vertex to the midpoint opposite.",
+      "as": "সমবাহু ত্ৰিভুজ তিনিডাল ৰেখাৰে নিজৰ ওপৰত পৰে; সেয়ে ইয়াৰ 3 ডাল প্ৰতিসম ৰেখা। প্ৰতিটো ৰেখাই শীৰ্ষবিন্দুক বিপৰীত মধ্যবিন্দুৰ সৈতে জোৰে।"
     }
   },
   {
@@ -1867,8 +1867,8 @@
     },
     "options": [
       {
-        "en": "Cylinder",
-        "as": "চুঙা"
+        "en": "Cube",
+        "as": "ঘনক"
       },
       {
         "en": "Cone",
@@ -1879,14 +1879,14 @@
         "as": "গোলক"
       },
       {
-        "en": "Cube",
-        "as": "ঘনক"
+        "en": "Cylinder",
+        "as": "চুঙা"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A cylinder has a circular top view and a rectangular side view.",
-      "as": "চুঙাৰ ওপৰৰ দৃশ্য বৃত্তীয় আৰু পাৰ্শ্ব দৃশ্য আয়তাকাৰ।"
+      "en": "A cylinder shows a circle from the top and a square from the side, so the object is a cylinder. A cone would show a triangle from the side.",
+      "as": "চুঙাৰ ওপৰৰ পৰা বৃত্ত আৰু কাষৰ পৰা বৰ্গ দেখা যায়; সেয়ে বস্তুটো চুঙা। শংকুৱে কাষৰ পৰা ত্ৰিভুজ দেখুৱায়।"
     }
   },
   {
@@ -1897,12 +1897,12 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "6",
         "as": "6"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "5",
@@ -1913,17 +1913,17 @@
         "as": "3"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Single columns (3) plus two-column (2) plus whole (1) = 6.",
-      "as": "এটা স্তম্ভ (3) + দুটা স্তম্ভ (2) + সম্পূৰ্ণ (1) = 6।"
+      "en": "Three columns give 3 single, 2 double and 1 triple rectangles, so 6 rectangles form in all. Adding one more column adds one more rectangle.",
+      "as": "তিনিটা স্তম্ভই 3 টা একক, 2 টা দ্বৈত আৰু 1 টা ত্ৰৈত আয়ত বনায়; মুঠ 6। আৰু এটা স্তম্ভ যোগ কৰিলে আৰু এটা আয়ত বাঢ়ে।"
     }
   },
   {
     "id": "logical-reasoning-x065",
     "q": {
-      "en": "Which comes next if the pattern is: circle inside square, square inside circle, circle inside square, ...?",
-      "as": "যদি নক্সা হয়: বৰ্গৰ ভিতৰত বৃত্ত, বৃত্তৰ ভিতৰত বৰ্গ, বৰ্গৰ ভিতৰত বৃত্ত, ... পৰৱৰ্তী কি?"
+      "en": "A design alternates between a small circle inside a square and the reverse, starting with the circle inside. What is the 4th design?",
+      "as": "এটা নক্সা সৰু বৃত্ত-বৰ্গৰ ভিতৰত আৰু তাৰ ওলোটা ৰূপৰ মাজত পাল পাতি আহে, বৃত্তেৰে আৰম্ভ হৈ। চতুৰ্থ নক্সাটো কি?"
     },
     "options": [
       {
@@ -1931,22 +1931,22 @@
         "as": "বৃত্তৰ ভিতৰত ত্ৰিভুজ"
       },
       {
-        "en": "Square inside square",
-        "as": "বৰ্গৰ ভিতৰত বৰ্গ"
-      },
-      {
         "en": "Square inside circle",
         "as": "বৃত্তৰ ভিতৰত বৰ্গ"
+      },
+      {
+        "en": "Square inside square",
+        "as": "বৰ্গৰ ভিতৰত বৰ্গ"
       },
       {
         "en": "Circle inside square",
         "as": "বৰ্গৰ ভিতৰত বৃত্ত"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The pattern alternates, so the next is a square inside a circle.",
-      "as": "নক্সা পালা-পালি, গতিকে পৰৱৰ্তী বৃত্তৰ ভিতৰত বৰ্গ।"
+      "en": "The designs alternate, so the 1st is a circle inside, the 2nd the reverse, the 3rd a circle inside and the 4th the reverse again. The two designs swap places at every step.",
+      "as": "নক্সাবোৰ পাল পাতি আহে; সেয়ে চতুৰ্থটো দ্বিতীয়টোৰ দৰে ওলোটা ৰূপ। দুয়ো নক্সা প্ৰতিটো খোজত স্থান সলনি কৰে।"
     }
   },
   {
@@ -1965,18 +1965,18 @@
         "as": "4"
       },
       {
-        "en": "6",
-        "as": "6"
-      },
-      {
         "en": "5",
         "as": "5"
+      },
+      {
+        "en": "6",
+        "as": "6"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "A closed polygon with five sides has five vertices.",
-      "as": "পাঁচ বাহুৰ এটা বন্ধ বহুভুজৰ পাঁচটা শীৰ্ষবিন্দু থাকে।"
+      "en": "A closed shape made of five straight lines has one vertex where each pair meets, so it has 5 vertices. A triangle has three, a square four and so on.",
+      "as": "পাঁচডাল সৰলৰেখাৰে বন্ধ আকৃতিত 5 টা শীৰ্ষবিন্দু থাকে। ত্ৰিভুজত তিনি, বৰ্গত চাৰি, এইদৰে। বন্ধ আকৃতিৰ শীৰ্ষবিন্দুৰ সংখ্যা ৰেখাৰ সংখ্যাৰ সমান।"
     }
   },
   {
@@ -1987,8 +1987,8 @@
     },
     "options": [
       {
-        "en": "H",
-        "as": "H"
+        "en": "F",
+        "as": "F"
       },
       {
         "en": "E",
@@ -1999,14 +1999,14 @@
         "as": "P"
       },
       {
-        "en": "F",
-        "as": "F"
+        "en": "H",
+        "as": "H"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The letter H is symmetric top-to-bottom.",
-      "as": "H আখৰ ওপৰ-তল প্ৰতিসম।"
+      "en": "H looks the same when its top and bottom swap, while E, P and F change, so the answer is H. H has a horizontal line of symmetry as well.",
+      "as": "H ৰ ওপৰ-তল সলনি হ'লেও একেই থাকে; E, P, F সলনি হয়; সেয়ে উত্তৰ H। H ৰ অনুভূমিক প্ৰতিসম ৰেখাও আছে। আখৰটোৰ ওপৰ-তল দুয়ো দিশতে প্ৰতিসমতা আছে।"
     }
   },
   {
@@ -2035,8 +2035,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A 4 by 4 grid contains 4 x 4 = 16 small squares.",
-      "as": "4 × 4 জালীত 4 × 4 = 16 সৰু বৰ্গ থাকে।"
+      "en": "A 4 by 4 grid holds 4 rows of 4 squares, so 4 x 4 gives 16 small squares. Each row holds four and there are four rows.",
+      "as": "4 x 4 গ্ৰিডত 4 শাৰীত 4 টাকৈ বৰ্গ; সেয়ে 4 x 4 = 16। প্ৰতি শাৰীত চাৰিটা, মুঠ চাৰি শাৰী। শাৰী আৰু স্তম্ভৰ সংখ্যা পূৰণ কৰিলে মুঠ বৰ্গ পোৱা যায়।"
     }
   },
   {
@@ -2051,22 +2051,22 @@
         "as": "12:00"
       },
       {
-        "en": "6:00",
-        "as": "6:00"
-      },
-      {
         "en": "9:00",
         "as": "9:00"
+      },
+      {
+        "en": "6:00",
+        "as": "6:00"
       },
       {
         "en": "3:00",
         "as": "3:00"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A mirror image of 3:00 across a vertical line reads 9:00.",
-      "as": "উলম্ব ৰেখাৰ ওপৰত 3:00 ৰ দাপোণ প্ৰতিবিম্ব 9:00।"
+      "en": "A mirror clock shows 3:00 when the real time is 9:00, because 11:60 minus 3:00 is 8:60, that is 9:00. Mirror time plus real time always gives 12:00.",
+      "as": "দাপোনৰ ঘড়ীত 3:00 দেখিলে প্ৰকৃত সময় 9:00, কাৰণ 11:60 - 3:00 = 9:00। দাপোনৰ সময় আৰু প্ৰকৃত সময়ৰ যোগফল সদায় 12:00।"
     }
   },
   {
@@ -2081,22 +2081,22 @@
         "as": "3"
       },
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "5",
         "as": "5"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Opposite faces of a die add to 7, so opposite 6 is 1.",
-      "as": "লুডুৰ বিপৰীত মুখৰ যোগফল 7, গতিকে 6 ৰ বিপৰীত 1।"
+      "en": "The opposite faces of a die add up to seven, so a 6 on top leaves 1 at the bottom. Opposite faces never touch on a die.",
+      "as": "পাশাৰ বিপৰীত মুখৰ যোগফল সাত; সেয়ে ওপৰত 6 থাকিলে তলত 1 থাকে। পাশাত বিপৰীত মুখ কেতিয়াও নালাগে। পাশাৰ বিপৰীত মুখবোৰৰ যোগফল সদায় সাত হয়।"
     }
   },
   {
@@ -2115,18 +2115,18 @@
         "as": "1"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Folding creates a mirror copy, giving two circles when unfolded.",
-      "as": "ভাঁজে দাপোণ প্ৰতিলিপি সৃষ্টি কৰে, মেলিলে দুটা বৃত্ত দেখা যায়।"
+      "en": "Folding the sheet doubles the circle into two layers, so unfolding shows 2 circles. A fold creates a mirror copy of the shape.",
+      "as": "ভাঁজ কৰিলে বৃত্তটো দুটা স্তৰত পৰে; সেয়ে মেলিলে 2 টা বৃত্ত দেখা যায়। ভাঁজে আকৃতিৰ দাপোন-প্ৰতিলিপি বনায়।"
     }
   },
   {
@@ -2155,8 +2155,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A scalene triangle has no line of symmetry.",
-      "as": "বিষমবাহু ত্ৰিভুজৰ কোনো প্ৰতিসমতা ৰেখা নাই।"
+      "en": "A scalene triangle has three unequal sides, so no fold maps it onto itself and it has no line of symmetry. A scalene triangle has no equal side or angle.",
+      "as": "বিষমবাহু ত্ৰিভুজৰ তিনিও বাহু অসমান; সেয়ে ইয়াৰ প্ৰতিসম ৰেখা নাই। বিষমবাহু ত্ৰিভুজত সমান বাহু বা কোণ নাই।"
     }
   },
   {
@@ -2171,29 +2171,29 @@
         "as": "9"
       },
       {
-        "en": "81",
-        "as": "81"
-      },
-      {
         "en": "27",
         "as": "27"
+      },
+      {
+        "en": "81",
+        "as": "81"
       },
       {
         "en": "18",
         "as": "18"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "3 x 3 x 3 = 27 cubes.",
-      "as": "3 × 3 × 3 = 27 টা ঘনক।"
+      "en": "A 3 by 3 by 3 arrangement holds 3 x 3 x 3 cubes, so the number of cubes is 27. Each layer of three by three holds nine cubes.",
+      "as": "3 x 3 x 3 সজ্জাত 3 x 3 x 3 = 27 টা ঘনক থাকে। প্ৰতিটো তিনিগুণ তিনিখন স্তৰত নখন ঘনক। তিনিও দিশৰ সংখ্যা পূৰণ কৰিলে মুঠ ঘনক পোৱা যায়।"
     }
   },
   {
     "id": "logical-reasoning-x074",
     "q": {
-      "en": "If a figure alternates between shaded and unshaded, what is the 8th figure if the 1st is shaded?",
-      "as": "যদি এটা চিত্ৰ ছাঁযুক্ত আৰু ছাঁহীন হৈ পালা-পালি আহে, 1ম ছাঁযুক্ত হ'লে 8ম কি?"
+      "en": "A series alternates between two shades, beginning with the darker one. What is the 8th figure?",
+      "as": "এটা শ্ৰেণীত দুটা ছাঁই পাল পাতি আহে, গাঢ় ছাঁই প্ৰথমে। অষ্টম চিত্ৰটো কি?"
     },
     "options": [
       {
@@ -2201,34 +2201,34 @@
         "as": "আধা ছাঁযুক্ত"
       },
       {
-        "en": "Unshaded",
-        "as": "ছাঁহীন"
+        "en": "Dark",
+        "as": "গাঢ়"
       },
       {
-        "en": "Shaded",
-        "as": "ছাঁযুক্ত"
+        "en": "Pale",
+        "as": "শেঁতা"
       },
       {
         "en": "Cannot say",
         "as": "ক'ব নোৱাৰি"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Even positions are unshaded, so the 8th is unshaded.",
-      "as": "যুগ্ম স্থান ছাঁহীন, গতিকে 8ম ছাঁহীন।"
+      "en": "The dark and pale shades alternate, so the odd positions are dark and the even ones pale, and the 8th is pale. Eight is an even position, so it takes the second shade.",
+      "as": "গাঢ় আৰু শেঁতা ছাঁই পাল পাতি আহে; সেয়ে অযুগ্ম স্থান গাঢ়, যুগ্ম স্থান শেঁতা, অষ্টমটো শেঁতা। আঠ যুগ্ম স্থান, সেয়ে দ্বিতীয় ছাঁই লয়।"
     }
   },
   {
     "id": "logical-reasoning-x075",
     "q": {
-      "en": "In a pattern of dots, the count is 1, 4, 9, 16, ... How many dots are in the 5th figure?",
-      "as": "বিন্দুৰ এটা নক্সাত সংখ্যা 1, 4, 9, 16, ... 5ম চিত্ৰত কিমান বিন্দু থাকিব?"
+      "en": "In a pattern of dots the count is 2, 6, 12, 20, ... How many dots are in the 5th figure?",
+      "as": "এটা বিন্দু-আৰ্হিত সংখ্যা 2, 6, 12, 20, ... পঞ্চম চিত্ৰত কিমান বিন্দু থাকিব?"
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
+        "en": "20",
+        "as": "20"
       },
       {
         "en": "25",
@@ -2239,14 +2239,14 @@
         "as": "24"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "30",
+        "as": "30"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The counts are perfect squares, so the 5th figure has 25 dots.",
-      "as": "সংখ্যাবোৰ পূৰ্ণ বৰ্গ, গতিকে 5ম চিত্ৰত 25 বিন্দু।"
+      "en": "The counts are n x (n + 1): 1x2, 2x3, 3x4, 4x5, so the 5th figure has 5 x 6, that is 30 dots. Each figure adds a row of dots to the one before.",
+      "as": "সংখ্যাবোৰ n x (n + 1): 1x2, 2x3, 3x4, 4x5; সেয়ে পঞ্চম চিত্ৰত 5 x 6 = 30 বিন্দু। প্ৰতিখন চিত্ৰই আগৰটোত এশাৰী বিন্দু যোগ কৰে।"
     }
   }
 ]

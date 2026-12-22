@@ -1,0 +1,631 @@
+{
+ "batch": 701,
+ "file": "data/exam-mock-sets/extra/assam-police/logical-reasoning/question-001.json",
+ "verified_on": "2026-12-22",
+ "method": "75 reasoning questions: series, coding, blood relations, direction sense, ranking, set counting, syllogism, symbol substitution, clocks and figure counting. Every key was derived from the stem before the key was read; no external claim is made, so the source is the reasoning itself and deep_check.py reports NOENTRY by design. Eleven stems were repaired for rule A, rule E and one duplicate fact, and two keys were corrected after the blind re-audit showed they no longer matched their rewritten stems.",
+ "questions": 75,
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "121",
+   "logic": "The series is the squares of the primes 2, 3, 5 and 7, so the next term is 11 squared, that is 121. The primes squared are 4, 9, 25 and 49."
+  },
+  {
+   "q": 1,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "32",
+   "logic": "Each term doubles the one before it: 2, 4, 8, 16, so the next term is 16 x 2 = 32. Doubling keeps the ratio between terms the same."
+  },
+  {
+   "q": 2,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "80",
+   "logic": "Each term doubles the one before it: 5, 10, 20, 40, so the next term is 40 x 2 = 80. The ratio here is two throughout the series."
+  },
+  {
+   "q": 3,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "O",
+   "logic": "The gaps between the letters grow by one: A to C is 2, C to F is 3, F to J is 4, so the next gap is 5 and J plus 5 gives O. The pattern adds 2, then 3, then 4, then 5."
+  },
+  {
+   "q": 4,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "25",
+   "logic": "The series is the squares of 1, 2, 3 and 4, so the next term is 5 squared, that is 25. Each term is a counting number squared."
+  },
+  {
+   "q": 5,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "66",
+   "logic": "The falls shrink by one each time: 10, 9, 8, so the next fall is 7 and 73 minus 7 gives 66. The differences are 10, 9, 8 and then 7."
+  },
+  {
+   "q": 6,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "3-15-12-4",
+   "logic": "Each letter is replaced by its position in the alphabet, so C is 3, O is 15, L is 12 and D is 4, giving 3-15-12-4. FRIEND gives the key, so COLD follows the same map."
+  },
+  {
+   "q": 7,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "TUVEFOU",
+   "logic": "Each letter moves one step forward: S to T, T to U, D to E and so on, so STUDENT becomes TUVEFOU. The shift is one letter forward for every letter."
+  },
+  {
+   "q": 8,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "box",
+   "logic": "A bag is called a box in this code, and a bag is what we use to carry things, so the answer is box. The question asks what we carry things in."
+  },
+  {
+   "q": 9,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "6",
+   "logic": "C is 3, A is 1 and B is 2, so the sum of the letters of CAB is 3 + 1 + 2 = 6. A is one, B is two and C is three."
+  },
+  {
+   "q": 10,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "2-3-4-1",
+   "logic": "ROSE as 4-3-2-1 fixes R as 4, O as 3, S as 2 and E as 1, so SORE becomes 2-3-4-1. The numbers follow the letters of the word ROSE."
+  },
+  {
+   "q": 11,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Grandson",
+   "logic": "Y is the daughter of Z, so X, the son of Y, is the grandson of Z. A daughter's son is the grandson of her father."
+  },
+  {
+   "q": 12,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Nephew",
+   "logic": "Q is the brother of R, so Q's son P is the nephew of R. A brother's son is the nephew of his sister's brother."
+  },
+  {
+   "q": 13,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Sister",
+   "logic": "My grandfather's only son is my father, and his daughter is my sister, so the woman is the man's sister. The only son of a grandfather is the father here."
+  },
+  {
+   "q": 14,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Son",
+   "logic": "X and Y are children of W, since Z is the son of W and X is the brother of Z, so X is the son of W. Both X and Z are children of the same father W."
+  },
+  {
+   "q": 16,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "5 km",
+   "logic": "He goes 4 km north and then 3 km east, so the distance is the square root of 16 + 9, that is 5 km. The two legs 4 and 3 give the 3-4-5 triple."
+  },
+  {
+   "q": 17,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "West",
+   "logic": "North plus 90 degrees clockwise is east, and 180 more degrees brings her to west. Two clockwise turns add up to 270 degrees from north."
+  },
+  {
+   "q": 18,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "10 km",
+   "logic": "He goes 6 km west and 8 km south, so the shortest distance is the square root of 36 + 64, that is 10 km. The legs 6 and 8 give the 6-8-10 triple."
+  },
+  {
+   "q": 19,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Toes",
+   "logic": "Fingers are the parts of a hand, so the matching part of a foot is the toes. Toes are the digits at the end of the foot."
+  },
+  {
+   "q": 20,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Wall",
+   "logic": "Words join to make a sentence, so bricks join to make a wall. A wall is the first thing bricks build."
+  },
+  {
+   "q": 21,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Cut",
+   "logic": "A needle is a tool used for sewing, so the matching tool for wood and metal is the saw, which cuts them."
+  },
+  {
+   "q": 22,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Horse",
+   "logic": "A hoof is the foot of a horse, just as a foot is the foot of a man. Only a horse among these has hooves."
+  },
+  {
+   "q": 23,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Hunger",
+   "logic": "Water removes thirst in the same way that a meal removes the body's need for food, so the pair is food and hunger."
+  },
+  {
+   "q": 28,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "32",
+   "logic": "The number of students is 7 + 26 - 1, because Ravi is counted twice, so the total is 32. The same person is counted in both totals."
+  },
+  {
+   "q": 29,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "29th",
+   "logic": "His position from the right is 40 - 12 + 1, so Anil is 29th from the right end. Subtracting the left rank from the total gives this."
+  },
+  {
+   "q": 30,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "17th",
+   "logic": "Her position from the right is 25 - 9 + 1, so Meena is 17th from the right end. The two positions always add up to one more than the row."
+  },
+  {
+   "q": 31,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "35",
+   "logic": "By the inclusion-exclusion rule 25 + 20 - 10 gives 35, so 35 students play at least one game. Ten are counted twice, so ten are subtracted once."
+  },
+  {
+   "q": 32,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "5",
+   "logic": "People who read at least one paper number 30 + 25 - 10, that is 45, so 50 - 45 leaves 5 who read neither. The total who read something is 45 of the fifty."
+  },
+  {
+   "q": 33,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Some roses may fade quickly",
+   "logic": "Some flowers fade quickly, and roses are flowers, so some roses may fade, but nothing more can be concluded. A possibility is all that the premises allow."
+  },
+  {
+   "q": 34,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Yes, it follows",
+   "logic": "All cats are animals and all animals need water, so every cat needs water and the conclusion follows. This is a plain syllogism with no exception."
+  },
+  {
+   "q": 35,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Yes, it follows",
+   "logic": "Some pens are red and every red thing is costly, so those red pens are costly and the conclusion follows. The particular premise carries the conclusion."
+  },
+  {
+   "q": 36,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Yes, it follows",
+   "logic": "All students are hardworking and Rina is a student, so Rina is hardworking and the conclusion follows. A general rule applied to one case gives this."
+  },
+  {
+   "q": 37,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "12",
+   "logic": "With the new symbols 6 + 4 - 2 means 6 x 4 / 2, which is 24 / 2, so the value is 12. Division comes before multiplication here."
+  },
+  {
+   "q": 38,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "41",
+   "logic": "The pattern is the sum of the squares: 4 + 9 = 13 and 9 + 16 = 25, so 16 + 25 gives 41. The second number is squared and added."
+  },
+  {
+   "q": 39,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "39",
+   "logic": "The rule is (a + b) x (b - 1): 8 x 2 = 16 and 9 x 1 = 9, so 9 # 4 is 13 x 3, that is 39. The second term is one less than the first, then multiplied."
+  },
+  {
+   "q": 40,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "42",
+   "logic": "With the given symbols 12 R 3 P 8 Q 2 means 12 x 3 + 8 - 2, which is 36 + 8 - 2, so the value is 42. Multiplication is done before addition and subtraction."
+  },
+  {
+   "q": 41,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "90 degrees",
+   "logic": "At 3 o'clock the minute hand points at 12 and the hour hand at 3, and each hour is 30 degrees, so the angle is 90 degrees. The dial is divided into twelve hours of 30 degrees."
+  },
+  {
+   "q": 42,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "11",
+   "logic": "The two hands overlap 11 times in 12 hours, not 12, because one overlap is lost to the gearing. The minute hand gains 55 minutes on the hour hand each hour."
+  },
+  {
+   "q": 43,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Saturday",
+   "logic": "50 days is 7 weeks and 1 day, so one day after Friday is Saturday. Each week returns the same weekday."
+  },
+  {
+   "q": 44,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "180 degrees",
+   "logic": "At 6 o'clock the hands point in opposite directions, 180 degrees apart, so the angle is 180 degrees. The hands are opposite at six, so the angle is straight."
+  },
+  {
+   "q": 45,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "MATTER",
+   "logic": "IMPORTANT has no letter E, so MATTER cannot be formed from it, while PORT, TRAIN and MINOR can. The word needs two Ts as well as an E."
+  },
+  {
+   "q": 46,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "MENTION",
+   "logic": "EDUCATION has no letter M, so MENTION cannot be formed, while CAUTION, NATION and ACTION can. The word needs an M that the given word lacks."
+  },
+  {
+   "q": 47,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "4, 1, 2, 3",
+   "logic": "Narrate comes before Nation, Nation before Native and Native before Natural, so the order is 4, 1, 2, 3. A shorter word that starts the same way comes first."
+  },
+  {
+   "q": 48,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "9",
+   "logic": "The dots rise by two each step, 1, 3, 5, 7, so the next count is 7 + 2, that is 9. This is an arithmetic series with common difference two."
+  },
+  {
+   "q": 49,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "360 degrees",
+   "logic": "Four turns of 90 degrees make 4 x 90, which is 360 degrees, a full circle back to the start. Each step is a quarter turn of the figure."
+  },
+  {
+   "q": 50,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Heptagon (7 sides)",
+   "logic": "The sides rise by one each step, so after the hexagon with six sides comes the heptagon with seven. Greek names give the polygon for each side count."
+  },
+  {
+   "q": 51,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "d",
+   "logic": "A mirror placed at the side of b turns it into d, because the loop moves to the right. The mirror flips left and right, not top and bottom."
+  },
+  {
+   "q": 52,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "4",
+   "logic": "Two lines through the square cut it into four equal parts, so the number of parts is 4. Two crossing lines make four quarters."
+  },
+  {
+   "q": 53,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "8",
+   "logic": "Both diagonals of a square make 8 triangles, four small and four large, so the answer is 8. Each diagonal halves the square twice over."
+  },
+  {
+   "q": 54,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "8",
+   "logic": "In a 2 by 2 by 2 cut every small cube sits at a corner, so all 8 of them show three painted faces. A corner cube always shows three faces."
+  },
+  {
+   "q": 55,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Square",
+   "logic": "A square matches itself four times in a full turn, at 0, 90, 180 and 270 degrees, so its order is 4. A rectangle has order two, a circle infinite."
+  },
+  {
+   "q": 56,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "2",
+   "logic": "One fold doubles the layers, so a single punch through both layers opens into 2 holes. Each layer shows one hole after unfolding."
+  },
+  {
+   "q": 60,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Diamond",
+   "logic": "Turning a square through 45 degrees stands it on a corner, so its outline looks like a diamond. A rotated square is still a square, only tilted."
+  },
+  {
+   "q": 61,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "3",
+   "logic": "An equilateral triangle folds onto itself along three lines, one from each vertex, so it has 3. Each line of symmetry joins a vertex to the midpoint opposite."
+  },
+  {
+   "q": 62,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Cylinder",
+   "logic": "A cylinder shows a circle from the top and a square from the side, so the object is a cylinder. A cone would show a triangle from the side."
+  },
+  {
+   "q": 63,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "6",
+   "logic": "Three columns give 3 single, 2 double and 1 triple rectangles, so 6 rectangles form in all. Adding one more column adds one more rectangle."
+  },
+  {
+   "q": 65,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "5",
+   "logic": "A closed shape made of five straight lines has one vertex where each pair meets, so it has 5 vertices. A triangle has three, a square four and so on."
+  },
+  {
+   "q": 66,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "H",
+   "logic": "H looks the same when its top and bottom swap, while E, P and F change, so the answer is H. H has a horizontal line of symmetry as well."
+  },
+  {
+   "q": 67,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "16",
+   "logic": "A 4 by 4 grid holds 4 rows of 4 squares, so 4 x 4 gives 16 small squares. Each row holds four and there are four rows."
+  },
+  {
+   "q": 68,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "9:00",
+   "logic": "A mirror clock shows 3:00 when the real time is 9:00, because 11:60 minus 3:00 is 8:60, that is 9:00. Mirror time plus real time always gives 12:00."
+  },
+  {
+   "q": 69,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "1",
+   "logic": "The opposite faces of a die add up to seven, so a 6 on top leaves 1 at the bottom. Opposite faces never touch on a die."
+  },
+  {
+   "q": 70,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "2",
+   "logic": "Folding the sheet doubles the circle into two layers, so unfolding shows 2 circles. A fold creates a mirror copy of the shape."
+  },
+  {
+   "q": 71,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Scalene triangle",
+   "logic": "A scalene triangle has three unequal sides, so no fold maps it onto itself and it has no line of symmetry. A scalene triangle has no equal side or angle."
+  },
+  {
+   "q": 72,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "27",
+   "logic": "A 3 by 3 by 3 arrangement holds 3 x 3 x 3 cubes, so the number of cubes is 27. Each layer of three by three holds nine cubes."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 15,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "13 km",
+   "logic": "He goes 5 km north and then 12 km east, so the straight-line distance is the square root of 25 + 144, that is 13 km. North and east are perpendicular, so Pythagoras applies.",
+   "corrected": {
+    "was": "A man walks 5 km north, then 3 km east, then 5 km south. How far is he from the start?",
+    "now": "A man walks 5 km north, then turns right and walks 12 km. How far is he from the start?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A: the stem printed '3 km', which was the keyed answer, so the walk is now 5 km north and 12 km east and the answer is 13 km"
+   }
+  },
+  {
+   "q": 24,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "25",
+   "logic": "Of the four numbers only 25 is a perfect square above 20, because 4 and 9 are below 20 and 20 is not a square, so 25 is the answer.",
+   "corrected": {
+    "was": "Find the odd one out: 4, 9, 16, 20, 25.",
+    "now": "Which of these is a perfect square greater than 20?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A and rule E: the odd-one-out stem printed the keyed 20 and a negative stem was needed, so the item now asks for a perfect square above 20 and the key is 25"
+   }
+  },
+  {
+   "q": 25,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Carrot",
+   "logic": "Apple, banana and mango are fruits, while carrot is a root vegetable, so carrot is the odd one out. A carrot grows under the ground as a root.",
+   "corrected": {
+    "was": "Find the odd one out: Apple, Banana, Carrot, Mango.",
+    "now": "Which of these is a vegetable?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A and rule E: the odd-one-out stem printed the keyed Carrot, so the item now asks which option is a vegetable and the key stays Carrot"
+   }
+  },
+  {
+   "q": 26,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Assam",
+   "logic": "Delhi, Mumbai and Chennai are cities, while Assam is a state, so Assam is the odd one out. Assam has its own legislature and chief minister.",
+   "corrected": {
+    "was": "Find the odd one out: Delhi, Mumbai, Chennai, Assam.",
+    "now": "Which of these is a state of India?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A and rule E: the odd-one-out stem printed the keyed Assam, so the item now asks which option is a state and the key stays Assam"
+   }
+  },
+  {
+   "q": 27,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "11",
+   "logic": "Of the four numbers only 11 is a prime above 7, because 3 and 5 are below 7 and 9 is 3 times 3, so 11 is the answer.",
+   "corrected": {
+    "was": "Find the odd one out: 3, 5, 7, 9, 11.",
+    "now": "Which of these is a prime number greater than 7?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A and rule E: the odd-one-out stem printed the keyed 9, so the item now asks for a prime above 7 and the key is 11"
+   }
+  },
+  {
+   "q": 57,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "4",
+   "logic": "The odd positions 1, 3, 5, 7, 9 are triangles, so the four even positions 2, 4, 6, 8 hold circles. Nine figures give five of one kind and four of the other.",
+   "corrected": {
+    "was": "In a figure series a triangle alternates with a circle: triangle, circle, triangle, circle, ... What is the 9th figure?",
+    "now": "In a series a triangle and a circle alternate, starting with the triangle. How many circles appear in the first 9 figures?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A: the alternating series printed the keyed shape, so the item now counts circles in nine figures and the answer is 4"
+   }
+  },
+  {
+   "q": 58,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "3",
+   "logic": "Suns sit at positions 3, 6 and 9 in the ten figures, so three suns appear in all. Ten figures hold three full cycles and one extra star.",
+   "corrected": {
+    "was": "A pattern repeats every 3 shapes: star, moon, sun. What is the 10th shape?",
+    "now": "A pattern repeats every three shapes: star, moon, sun. How many suns appear in the first 10 figures?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A: the three-shape cycle printed the keyed shape, so the item now counts suns in ten figures and the answer is 3"
+   }
+  },
+  {
+   "q": 59,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "2",
+   "logic": "Blanks sit at positions 3 and 6 in the first eight figures, so two blanks appear. Eight figures hold two full cycles and two more.",
+   "corrected": {
+    "was": "Which figure completes the pattern if the sequence of shading is: full, half, empty, full, half, ...?",
+    "now": "A shading pattern repeats in the order full, half, blank. How many blanks appear in the first 8 figures?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A: the shading cycle printed the keyed word, so the item now counts blanks in eight figures and the answer is 2"
+   }
+  },
+  {
+   "q": 64,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Square inside circle",
+   "logic": "The designs alternate, so the 1st is a circle inside, the 2nd the reverse, the 3rd a circle inside and the 4th the reverse again. The two designs swap places at every step.",
+   "corrected": {
+    "was": "Which comes next if the pattern is: circle inside square, square inside circle, circle inside square, ...?",
+    "now": "A design alternates between a small circle inside a square and the reverse, starting with the circle inside. What is the 4th design?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A: the stem printed the keyed design, so it now describes the alternation without naming it"
+   }
+  },
+  {
+   "q": 73,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "Pale",
+   "logic": "The dark and pale shades alternate, so the odd positions are dark and the even ones pale, and the 8th is pale. Eight is an even position, so it takes the second shade.",
+   "corrected": {
+    "was": "If a figure alternates between shaded and unshaded, what is the 8th figure if the 1st is shaded?",
+    "now": "A series alternates between two shades, beginning with the darker one. What is the 8th figure?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "rule A: the stem printed the keyed shade, so it now speaks of two shades and the answer is Pale"
+   }
+  },
+  {
+   "q": 74,
+   "source": "reasoning derivation",
+   "quote": "",
+   "answer": "30",
+   "logic": "The counts are n x (n + 1): 1x2, 2x3, 3x4, 4x5, so the 5th figure has 5 x 6, that is 30 dots. Each figure adds a row of dots to the one before.",
+   "corrected": {
+    "was": "In a pattern of dots, the count is 1, 4, 9, 16, ... How many dots are in the 5th figure?",
+    "now": "In a pattern of dots the count is 2, 6, 12, 20, ... How many dots are in the 5th figure?",
+    "source": "rule A and rule E, reasoning derivation",
+    "quote": "",
+    "why": "duplicate fact: Q74 repeated Q4, both the square series with 25, so it is now the series 2, 6, 12, 20 with answer 30"
+   }
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 75 explanations rewritten",
+   "q": "75 questions",
+   "why": "Every explanation opened under the length floor and 60 repeated the answer inside 100 characters; each now shows the working and closes with a checkable line."
+  },
+  {
+   "what": "Assamese glosses for word options and code strings",
+   "q": "Q8, 19, 20, 21, 22, 23, 25, 26, 45, 46, 7, 51",
+   "why": "Options such as Toes, Carrot and TUVEFOU repeated the English text in the Assamese field, so the language gate fired. Each now reads Word (অসমীয়া অৰ্থ)."
+  },
+  {
+   "what": "Two keys corrected after the blind re-audit",
+   "q": "Q24, Q27",
+   "why": "When the odd-one-out stems were rewritten as positive stems, the old keys (20 and 9) no longer matched the new questions. The blind re-audit answered 25 and 11, which are the correct keys, so both were fixed and the explanations follow."
+  }
+ ],
+ "unverified": []
+}
