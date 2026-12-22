@@ -1,0 +1,82 @@
+{
+ "batch": 759,
+ "file": "data/exams/adre-grade-3/general-english/grammar/narration/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 72 items with q.en/as, four options, correct and explanation.en/as. Each item converts one quoted sentence into indirect speech or picks a reporting verb",
+ "mode": "72-item narration drill, every item converted from the quoted words alone: the tense step back, the pronoun shift, the time and place words, the if/whether of a yes-no question, statement order with the auxiliary dropped in reported wh-questions, imperatives (told/ordered/requested/advised + object + to-infinitive, not + to for negatives), let us as a proposal, let me as a request for permission, exclamations and optatives, greeting and thanks, and the four exceptions (universal truths, past perfect, past continuous, would rather). Four items offered a second correct rendering (Q36, Q39, Q45, Q58) and one keyed ungrammatical English (Q53); all five repaired, all 72 explanations rebuilt",
+ "summary": {
+  "scanned": 72,
+  "wrong_key": 4,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "duplicate_fact": 0,
+  "over_claim": 4,
+  "defects_total": 5,
+  "factual_wrong": 4,
+  "structural_fixes": 1,
+  "total_corrections": 5,
+  "second_correct_answer": 4,
+  "explanation_rewrites": 72,
+  "already_correct": 67,
+  "removed": 0,
+  "rebalanced": 54,
+  "blind_reaudit": "72/72 converted from the quoted words before reading any key, and a fresh sample of 21 with seed 759 matched 21/21",
+  "gate": "PASS 72/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A18 B18 C18 D18, run 5",
+   "after": "A18 B18 C18 D18, run 1"
+  },
+  "removal": "72->72, 0 questions/options removed",
+  "parity": "options glossed in Assamese, including the five replaced ones",
+  "verified_rows": 72,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 72 - correct, the rule comes from the quoted sentence",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 38 to 62 words, Assamese 35 to 52 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 36,
+   "kind": "second correct answer",
+   "was": "'He ___ me to close the door' keyed told with asked in the pool, and 'He asked me to close the door' is correct English",
+   "now": "asked replaced by spoke",
+   "why": "a student choosing asked was right and was marked wrong"
+  },
+  {
+   "q": 39,
+   "kind": "second correct answer",
+   "was": "'She ___ me to help her' keyed requested with told in the pool, and 'She told me to help her' is correct English",
+   "now": "told replaced by suggested",
+   "why": "same"
+  },
+  {
+   "q": 45,
+   "kind": "second accepted rendering",
+   "was": "'I was reading a novel' keyed 'she was reading' with 'she had been reading' in the pool; both are accepted, since past continuous may shift to past perfect continuous",
+   "now": "the twin replaced by 'she is reading a novel'",
+   "why": "two accepted answers"
+  },
+  {
+   "q": 58,
+   "kind": "second accepted rendering",
+   "was": "'You should work harder' keyed 'She advised me that I should work harder' with 'She said that I should work harder' in the pool, which is also a correct report",
+   "now": "the said version became 'She told that I should work harder', where told lacks its object",
+   "why": "same"
+  },
+  {
+   "q": 53,
+   "kind": "ungrammatical key",
+   "was": "'He wished the sir a good morning'",
+   "now": "'He wished the gentleman good morning'",
+   "why": "the keyed option was not English"
+  }
+ ],
+ "notes": [
+  "**The 60 clean items are right on every shift at once.** The hardest ones hold: Q32 saw -> had seen with you -> me, here -> there, yesterday -> the previous day; Q34 am here now -> was there then; Q35 bought this yesterday -> had bought that the previous day; Q46 will you help me -> asked her if she would help him; Q62 we shall -> they would; Q59 let me go -> requested that he might be allowed to go.",
+  "**The four exceptions are all handled**: universal truths keep the present (Q44 the earth moves, Q47 the sun rises, Q65 two and two make four), past perfect stays (Q43), past continuous stays (Q45), would rather stays (Q71).",
+  "**The wrong-answer class here is a second valid rendering**, not a wrong tense: asked and told both fit '___ me to close the door', told and requested both fit '___ me to help her', and both 'was reading' and 'had been reading' are accepted for a past continuous. Reported speech has more than one correct answer far more often than arithmetic does.",
+  "**Q53's key was not English** ('wished the sir a good morning'), which no gate would catch because the other three options were worse."
+ ]
+}
