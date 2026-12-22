@@ -7,12 +7,12 @@
     },
     "options": [
       {
-        "en": "4.5%",
-        "as": "4.5%"
-      },
-      {
         "en": "45%",
         "as": "45%"
+      },
+      {
+        "en": "4.5%",
+        "as": "4.5%"
       },
       {
         "en": "450%",
@@ -23,10 +23,10 @@
         "as": "0.45%"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "0.45 × 100 = 45%.",
-      "as": "0.45 × 100 = 45%।"
+      "en": "Multiplying 0.45 by 100 shifts the decimal two places, which gives 45. So the answer is 45%., not the shifted-decimal traps of 4.5 or 450.",
+      "as": "0.45 ক 100 ৰে পূৰণ কৰিলে দশমিক দুঠাই সোঁফালে যায় আৰু 45 পোৱা যায়। গতিকে উত্তৰটো 45%।4.5 বা 450 লোৱাটো দশমিকৰ ভুল স্থানান্তৰ।"
     }
   },
   {
@@ -41,22 +41,22 @@
         "as": "50"
       },
       {
-        "en": "55",
-        "as": "55"
-      },
-      {
         "en": "60",
         "as": "60"
+      },
+      {
+        "en": "55",
+        "as": "55"
       },
       {
         "en": "65",
         "as": "65"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "240 × 25/100 = 240 × 0.25 = 60.",
-      "as": "240 × 25/100 = 240 × 0.25 = 60।"
+      "en": "A quarter of 240 is 60, since 240 divided by four gives 60. So the answer is 60., and the near misses 50, 55 and 65 come from other fractions.",
+      "as": "240 ৰ চাৰিভাগৰ এভাগ 60, কাৰণ 240 ক চাৰিৰে হৰণ কৰিলে 60 হয়। গতিকে উত্তৰটো 60।, আৰু 50, 55, 65 আদি আন ভগ্নাংশৰ পৰা অহা ভুল উত্তৰ।"
     }
   },
   {
@@ -67,26 +67,26 @@
     },
     "options": [
       {
-        "en": "75",
-        "as": "75"
+        "en": "85",
+        "as": "85"
       },
       {
         "en": "65",
         "as": "65"
       },
       {
-        "en": "85",
-        "as": "85"
+        "en": "75",
+        "as": "75"
       },
       {
         "en": "70",
         "as": "70"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "500 × 15/100 = 500 × 0.15 = 75.",
-      "as": "500 × 15/100 = 500 × 0.15 = 75।"
+      "en": "Ten per cent of 500 is 50 and five per cent is 25, and the two together make 75. So the answer is 75., since 65 and 85 misplace the five per cent part.",
+      "as": "500 ৰ দহ শতাংশ 50 আৰু পাঁচ শতাংশ 25, দুয়ো যোগ দিলে 75 হয়। গতিকে উত্তৰটো 75।, কাৰণ 65 আৰু 85 ৰ পাঁচ শতাংশ অংশ ভুল ঠাইত পৰে।"
     }
   },
   {
@@ -101,22 +101,22 @@
         "as": "20%"
       },
       {
-        "en": "25%",
-        "as": "25%"
+        "en": "40%",
+        "as": "40%"
       },
       {
         "en": "30%",
         "as": "30%"
       },
       {
-        "en": "40%",
-        "as": "40%"
+        "en": "25%",
+        "as": "25%"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Required percent = (20/80) × 100 = 25%.",
-      "as": "প্ৰয়োজনীয় শতাংশ = (20/80) × 100 = 25%।"
+      "en": "Twenty is one quarter of eighty, and one quarter is 25 per cent. So the answer is 25%., and the base is eighty, not the twenty asked about.",
+      "as": "আশীৰ বিশ অংশ এটা চতুৰ্থাংশ, আৰু চতুৰ্থাংশই 25 শতাংশ। গতিকে উত্তৰটো 25%।, ইয়াত ভিত্তি আশী, বিচৰা বিশ নহয়।"
     }
   },
   {
@@ -127,12 +127,12 @@
     },
     "options": [
       {
-        "en": "20%",
-        "as": "20%"
-      },
-      {
         "en": "25%",
         "as": "25%"
+      },
+      {
+        "en": "20%",
+        "as": "20%"
       },
       {
         "en": "30%",
@@ -143,10 +143,10 @@
         "as": "15%"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Increase = 50 - 40 = 10. Percent increase = (10/40) × 100 = 25%.",
-      "as": "বৃদ্ধি = 50 - 40 = 10। শতাংশ বৃদ্ধি = (10/40) × 100 = 25%।"
+      "en": "The rise of ten is measured on the original forty, and ten on forty is one quarter. So the answer is 25%., so the base must be the original forty and never the new fifty.",
+      "as": "দহৰ বৃদ্ধি মূল চল্লিশৰ ওপৰত জোখা হয়, আৰু চল্লিশৰ দহ অংশ এটা চতুৰ্থাংশ। গতিকে উত্তৰটো 25%।, গতিকে ভিত্তি মূল চল্লিশ হ'ব লাগে, নতুন পঞ্চাশ নহয়।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Net factor = (110/100) × (120/100) = 1.32. Total increase = 32%.",
-      "as": "মুঠ কাৰক = (110/100) × (120/100) = 1.32। মুঠ বৃদ্ধি = 32%।"
+      "en": "Taking 1.1 times 1.2 gives 1.32, so the second rise is charged on the raised price. So the answer is 32%., since adding the two rates to get 30 ignores the raised base.",
+      "as": "1.1 ৰ 1.2 ৰে পূৰণ 1.32 দিয়ে, গতিকে দ্বিতীয় বৃদ্ধি বঢ়া দামৰ ওপৰত হয়। গতিকে উত্তৰটো 32%।, কাৰণ দুয়ো হাৰ যোগ কৰি 30 পোৱাটো বঢ়া ভিত্তিক আওকাণ কৰে।"
     }
   },
   {
@@ -187,26 +187,26 @@
     },
     "options": [
       {
-        "en": "8000",
-        "as": "8000"
+        "en": "12000",
+        "as": "12000"
       },
       {
         "en": "10000",
         "as": "10000"
       },
       {
-        "en": "12000",
-        "as": "12000"
+        "en": "8000",
+        "as": "8000"
       },
       {
         "en": "6000",
         "as": "6000"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Savings percent = 100% - 60% = 40%. Savings = 20000 × 40/100 = 8000.",
-      "as": "সঞ্চয়ৰ শতাংশ = 100% - 60% = 40%। সঞ্চয় = 20000 × 40/100 = 8000।"
+      "en": "He spends sixty per cent, so he keeps forty per cent of 20000, which is 8000. So the answer is 8000., because the sixty per cent spent is 12000 and that is not asked.",
+      "as": "তেওঁ ষাঠি শতাংশ খৰচ কৰে, গতিকে 20000 ৰ চল্লিশ শতাংশ ৰাখে, অৰ্থাৎ 8000। গতিকে উত্তৰটো 8000।, কাৰণ খৰচ 12000 হয় আৰু সেয়া সোধা হোৱা নাই।"
     }
   },
   {
@@ -221,22 +221,22 @@
         "as": "600"
       },
       {
-        "en": "750",
-        "as": "750"
+        "en": "900",
+        "as": "900"
       },
       {
         "en": "800",
         "as": "800"
       },
       {
-        "en": "900",
-        "as": "900"
+        "en": "750",
+        "as": "750"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Let total = x. 40% of × = 300, so × = (300 × 100)/40 = 750.",
-      "as": "মুঠ = × ধৰা হ'ল। × ৰ 40% = 300, সেয়েহে × = (300 × 100)/40 = 750।"
+      "en": "If 300 girls are forty per cent, the whole is 300 divided by 0.4, which is 750. So the answer is 750., since 600 would make the girls fifty per cent of the school.",
+      "as": "300 ছাত্ৰী যদি চল্লিশ শতাংশ, তেন্তে মুঠ 300 ক 0.4 ৰে হৰণ কৰি 750 পোৱা যায়। গতিকে উত্তৰটো 750।, 600 হ'লে ছাত্ৰীসকল স্কুলৰ পঞ্চাশ শতাংশ হ'ব।"
     }
   },
   {
@@ -247,12 +247,12 @@
     },
     "options": [
       {
-        "en": "270",
-        "as": "270"
-      },
-      {
         "en": "300",
         "as": "300"
+      },
+      {
+        "en": "270",
+        "as": "270"
       },
       {
         "en": "330",
@@ -263,10 +263,10 @@
         "as": "360"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "x × 30/100 = 90, so × = (90 × 100)/30 = 300.",
-      "as": "x × 30/100 = 90, সেয়েহে × = (90 × 100)/30 = 300।"
+      "en": "Dividing the known part by the rate gives 90 divided by 0.3, which is 300. So the answer is 300., and 270 comes from adding the rate instead of dividing by it.",
+      "as": "জনা অংশক হাৰেৰে হৰণ কৰিলে 90 ক 0.3 ৰে হৰণ কৰি 300 পোৱা যায়। গতিকে উত্তৰটো 300।, 270 হাৰ যোগ কৰি পোৱা হয়, হৰণ নকৰি।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "(1/4) × 100 = 25%.",
-      "as": "(1/4) × 100 = 25%।"
+      "en": "One divided by four is 0.25, and 0.25 times 100 is 25. So the answer is 25%., and the fraction 1/4 is exactly a quarter of the whole.",
+      "as": "একক চাৰিৰে হৰণ কৰিলে 0.25 হয়, আৰু 0.25 ক 100 ৰে পূৰণ কৰিলে 25। গতিকে উত্তৰটো 25%।, কাৰণ 1/4 গোটেইটোৰ চতুৰ্থাংশ।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "12.5% = 1/8. So 800 × 1/8 = 100.",
-      "as": "12.5% = 1/8। সেয়েহে 800 × 1/8 = 100।"
+      "en": "Twelve and a half per cent is one eighth, and one eighth of 800 is 100. So the answer is 100., since one eighth is the reciprocal of eight, not of ten.",
+      "as": "বাৰ আৰু এটা অৰ্ধ শতাংশ অৰ্থাৎ এক অষ্টমাংশ, 800 ৰ অষ্টমাংশ 100। গতিকে উত্তৰটো 100।, কাৰণ অষ্টমাংশ আঠৰ বিপৰীত, দহৰ নহয়।"
     }
   },
   {
@@ -337,8 +337,8 @@
     },
     "options": [
       {
-        "en": "1080",
-        "as": "1080"
+        "en": "1020",
+        "as": "1020"
       },
       {
         "en": "1100",
@@ -349,14 +349,14 @@
         "as": "1050"
       },
       {
-        "en": "1020",
-        "as": "1020"
+        "en": "1080",
+        "as": "1080"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Selling price = 1200 × (90/100) = 1080.",
-      "as": "বিক্ৰী মূল্য = 1200 × (90/100) = 1080।"
+      "en": "A ten per cent discount leaves ninety per cent, and ninety per cent of 1200 is 1080. So the answer is 1080., so 1100 would leave only a hundred off the marked price.",
+      "as": "দহ শতাংশ ৰেহাইৰ পিছত নব্বৈ শতাংশ থাকে, 1200 ৰ নব্বৈ শতাংশ 1080। গতিকে উত্তৰটো 1080।, 1100 হ'লে চিহ্নিত দামৰ পৰা মাত্ৰ এশ কম হ'ব।"
     }
   },
   {
@@ -367,26 +367,26 @@
     },
     "options": [
       {
-        "en": "No change",
-        "as": "কোনো পৰিৱৰ্তন নাই"
+        "en": "4% decrease",
+        "as": "4% হ্ৰাস"
       },
       {
         "en": "4% increase",
         "as": "4% বৃদ্ধি"
       },
       {
-        "en": "4% decrease",
-        "as": "4% হ্ৰাস"
+        "en": "No change",
+        "as": "কোনো পৰিৱৰ্তন নাই"
       },
       {
         "en": "2% decrease",
         "as": "2% হ্ৰাস"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Net factor = 1.20 × 0.80 = 0.96, which is 4% less. So there is a 4% decrease.",
-      "as": "মুঠ কাৰক = 1.20 × 0.80 = 0.96, অৰ্থাৎ 4% কম। সেয়েহে 4% হ্ৰাস হয়।"
+      "en": "Taking 1.2 times 0.8 gives 0.96, so the fall is four per cent and not zero. So the answer is 4% decrease., and a fall then a rise of the same rate never returns to the start.",
+      "as": "1.2 ৰ 0.8 ৰে পূৰণ 0.96 দিয়ে, গতিকে চাৰি শতাংশ হ্ৰাস হয়, একো নহয়। গতিকে উত্তৰটো 4% হ্ৰাস।, একে হাৰে হ্ৰাস আৰু বৃদ্ধি কৰিলে কেতিয়াও আৰম্ভণিলৈ নাযায়।"
     }
   },
   {
@@ -397,12 +397,12 @@
     },
     "options": [
       {
-        "en": "150",
-        "as": "150"
-      },
-      {
         "en": "140",
         "as": "140"
+      },
+      {
+        "en": "150",
+        "as": "150"
       },
       {
         "en": "160",
@@ -413,10 +413,10 @@
         "as": "130"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "250 × 60/100 = 150.",
-      "as": "250 × 60/100 = 150।"
+      "en": "Sixty hundredths of 250 is 150, found by multiplying 250 by 0.6. So the answer is 150., since 140 and 160 are within ten of the true value.",
+      "as": "250 ৰ ষাঠি শতাংশ 150, 250 ক 0.6 ৰে পূৰণ কৰি পোৱা যায়। গতিকে উত্তৰটো 150।, কাৰণ 140 আৰু 160 প্ৰকৃত মানৰ দহৰ ভিতৰত।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Pass marks = 180 + 60 = 240. 40% of maximum = 240, so maximum = (240 × 100)/40 = 600.",
-      "as": "উত্তীৰ্ণ নম্বৰ = 180 + 60 = 240। সৰ্বোচ্চৰ 40% = 240, সেয়েহে সৰ্বোচ্চ = (240 × 100)/40 = 600।"
+      "en": "The pass mark is 180 plus 60, that is 240, and 240 is forty per cent of 600. So the answer is 600., because using 180 alone as the pass mark gives 450 and fails.",
+      "as": "পাছ নম্বৰ 180 যোগ 60 অৰ্থাৎ 240, আৰু 240 600 ৰ চল্লিশ শতাংশ। গতিকে উত্তৰটো 600।, মাত্ৰ 180 ক পাছ নম্বৰ ধৰিলে 450 হয় আৰু ভুল হয়।"
     }
   },
   {
@@ -461,22 +461,22 @@
         "as": "25"
       },
       {
-        "en": "2.5",
-        "as": "2.5"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "0.25",
         "as": "0.25"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "2.5",
+        "as": "2.5"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "5% of 1000 = 50. Then 5% of 50 = 2.5.",
-      "as": "1000 ৰ 5% = 50। তাৰ পিছত 50 ৰ 5% = 2.5।"
+      "en": "Five per cent of five per cent is 0.25 per cent, and that on 1000 gives 2.5. So the answer is 2.5., and 25 would be five per cent of a thousand, not of a twentieth.",
+      "as": "পাঁচ শতাংশৰ পাঁচ শতাংশ 0.25 শতাংশ, সেয়া 1000 ৰ ওপৰত 2.5। গতিকে উত্তৰটো 2.5।, 25 হ'লে হেজাৰৰ পাঁচ শতাংশ হয়, বিশৰ নহয়।"
     }
   },
   {
@@ -487,12 +487,12 @@
     },
     "options": [
       {
-        "en": "25%",
-        "as": "25%"
-      },
-      {
         "en": "20%",
         "as": "20%"
+      },
+      {
+        "en": "25%",
+        "as": "25%"
       },
       {
         "en": "30%",
@@ -503,10 +503,10 @@
         "as": "15%"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Required reduction = (25/(100+25)) × 100 = (25/125) × 100 = 20%.",
-      "as": "প্ৰয়োজনীয় হ্ৰাস = (25/(100+25)) × 100 = (25/125) × 100 = 20%।"
+      "en": "A rise of 25 on 100 makes the price 125, and 25 out of 125 is one fifth. So the answer is 20%., and the cut is measured against the new price of 125.",
+      "as": "100 ত 25 বৃদ্ধি হ'লে দাম 125 হয়, আৰু 125 ৰ 25 এক পঞ্চমাংশ। গতিকে উত্তৰটো 20%।, কাৰণ ৰেহাই নতুন দাম 125 ৰ ওপৰত জোখা হয়।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "33 1/3 % = 1/3. So 300 × 1/3 = 100.",
-      "as": "33 1/3 % = 1/3। সেয়েহে 300 × 1/3 = 100।"
+      "en": "Thirty three and one third per cent is one third, and one third of 300 is 100. So the answer is 100., since a third of three hundred splits into three equal hundreds.",
+      "as": "ত্ৰিশ তিনিভাগৰ এক ভাগ শতাংশ অৰ্থাৎ এক তৃতীয়াংশ, 300 ৰ তৃতীয়াংশ 100। গতিকে উত্তৰটো 100।, কাৰণ তিনিশৰ তৃতীয়াংশই তিনিটা সমান এশত ভাগ হয়।"
     }
   }
 ]

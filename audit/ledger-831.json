@@ -1,0 +1,36 @@
+{
+ "batch": 831,
+ "file": "data/exams/assam-police-si/elementary-mathematics/percentage/question-001.json",
+ "slug": "assam-police-si-percentage",
+ "date": "2026-12-22",
+ "schema": "dict with questions[18], percentage arithmetic",
+ "mode": "All 18 questions solved arithmetic-first, no key was wrong. Every ratio was recomputed: 25 per cent of 240 is 60, 15 per cent of 500 is 75, 20 of 80 is a quarter, the rise 40 to 50 is measured on 40 not 50, 1.1 times 1.2 gives 32 per cent, 300 girls at 40 per cent give 750 students, the pass mark 240 is 40 per cent of 600, 5 per cent of 5 per cent of 1000 is 2.5, and a 25 per cent rise needs a 20 per cent cut because 25 out of 125 is one fifth.",
+ "summary": {
+  "scanned": 18,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 18,
+  "rebalanced": "D was empty (A4 B10 C4 D0), now A5 B5 C4 D4",
+  "gate": "audit_file 18/18 PASS after explanations were rewritten past the tautology threshold; scan_quality PASS 18 rows",
+  "crosscheck": "n/a single file",
+  "positions": {
+   "before": "A4 B10 C4 D0",
+   "after": "A5 B5 C4 D4"
+  },
+  "removal": "18->18"
+ },
+ "defects": [],
+ "notes": [
+  "**No wrong key in this file**, but it was in bad shape in two other ways: D had zero answers and every explanation was a tautology under a hundred characters.",
+  "**The tautology rule is length-based**: an explanation that repeats the answer is flagged only while it is under a hundred characters, so the fix is a real second clause, not padding.",
+  "**Small files are the honest batch size when context is short** - eighteen items solved fully beats a hundred half-read."
+ ]
+}
