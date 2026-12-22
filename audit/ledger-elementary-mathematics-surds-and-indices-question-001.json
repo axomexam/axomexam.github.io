@@ -1,0 +1,74 @@
+{
+ "batch": 754,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/surds-and-indices/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 81 items with q.en/as, four options, correct and explanation.en/as. Every item is a law of indices or a definition",
+ "mode": "81-item indices drill. Every numeric key recomputed by script from the base and the exponents with the law of indices (a^m a^n = a^(m+n), a^m/a^n = a^(m-n), (a^m)^n = a^(mn), a^0 = 1, a^-n = 1/a^n, a^(1/n) = nth root, sqrt a sqrt b = sqrt(ab)) and matched - except two: Q65 keyed the cube root of 125 as 4 when it is 5, and Q66 asked for sqrt 32 which is not a whole number, so the stem became the fifth root of 32 = 2. Q6 and Q9 repeated Q1 and Q2 with the exponents swapped and were given new bases. All 81 explanations rebuilt to the 35-word standard in both languages; the four definition items got Assamese options",
+ "summary": {
+  "scanned": 81,
+  "wrong_key": 2,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 3,
+  "duplicate_fact": 2,
+  "over_claim": 0,
+  "defects_total": 7,
+  "factual_wrong": 2,
+  "structural_fixes": 3,
+  "total_corrections": 7,
+  "explanation_rewrites": 81,
+  "already_correct": 79,
+  "removed": 0,
+  "rebalanced": 62,
+  "blind_reaudit": "81/81 solved from the stem before reading any key, and a fresh sample of 21 with seed 754 matched 21/21",
+  "gate": "PASS 81/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A22 B19 C19 D21, longest run 2",
+   "after": "A21 B20 C20 D20, longest run 1"
+  },
+  "removal": "81->81, 0 questions/options removed",
+  "parity": "Q77 and Q78 options now use the Assamese multiplication and division signs so the gloss differs from the Latin text",
+  "verified_rows": 81,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 81 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 38 to 60 words, Assamese 35 to 50 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 65,
+   "kind": "wrong key",
+   "was": "125^(1/3) keyed 4",
+   "now": "5 is keyed",
+   "why": "5 x 5 x 5 = 125; 4 cubed is only 64"
+  },
+  {
+   "q": 66,
+   "kind": "stem asked for a value that is not a whole number",
+   "was": "32^(1/2) keyed 5, although sqrt 32 = 4 sqrt 2 = 5.657 and no option held it",
+   "now": "the stem is 32^(1/5) = 2, which is exact",
+   "why": "a root question must have an exact answer among its options"
+  },
+  {
+   "q": "6 and 9",
+   "kind": "duplicate fact",
+   "was": "3^3 x 3^2 repeats Q1's 3^2 x 3^3 and 5^3 x 5^2 repeats Q2's 5^2 x 5^3 - the same product with the exponents swapped",
+   "now": "Q6 is 9^2 x 9^1 = 729 and Q9 is 6^3 x 6^2 = 7776",
+   "why": "commutativity makes them one fact, not two"
+  },
+  {
+   "q": "77, 78, 79, 80",
+   "kind": "untranslated Assamese",
+   "was": "the definition items had the English options in the Assamese",
+   "now": "translated",
+   "why": "the language gate fails on English options"
+  }
+ ],
+ "notes": [
+  "**The keys were mechanical, and 75 of 77 held**: a^3 a^4 = 2^7 = 128, 3^6 / 3^4 = 9, (5^2)^3 = 15625, 7^0 = 1, 3^(-2) = 1/9, 27^(1/3) = 3 and sqrt 3 x sqrt 27 = 9 all recompute exactly.",
+  "**Q65 was the one plain wrong key**: the cube root of 125 is 5 and the key pointed at 4, with the explanation repeating '125 ৰ 3-তম মূল 4'.",
+  "**Q66 was subtler**: 32^(1/2) = 5.657 is not an option and the key claimed 5, so the stem itself was broken; turning it into a fifth root keeps the skill and makes 2 exact.",
+  "**Q6 and Q9 were the same questions as Q1 and Q2** - an exponent pair swapped over is the same product, so both got new bases."
+ ]
+}

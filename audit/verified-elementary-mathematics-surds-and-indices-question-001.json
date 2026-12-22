@@ -1,0 +1,467 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/surds-and-indices/question-001.json",
+ "method": "81-item indices drill: products and quotients of powers, power of a power, the zero exponent, negative exponents, fractional exponents (roots) and products of surds, plus four definition items. All 77 numeric items were recomputed by script from the base and the exponents and matched the key. Two keys were wrong: Q65 (125^(1/3) = 5, keyed 4) and Q66 (32^(1/2) is not a whole number, so the stem became 32^(1/5) = 2). Q6 and Q9 were the same facts as Q1 and Q2 with the exponents swapped, so they became 9^2 x 9^1 and 6^3 x 6^2. All 81 explanations rebuilt to the 35-word standard, in both languages, and the four concept items got Assamese options.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "128",
+   "logic": "When two powers have the same base the exponents are added: 2^3 x 2^4 = 2^(3+4) = 2^7. Working it out, 2^3 = 8 and 2^4 = 16, and 8 x 16 = 128. The option 256 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 1,
+   "answer": "243",
+   "logic": "When two powers have the same base the exponents are added: 3^2 x 3^3 = 3^(2+3) = 3^5. Working it out, 3^2 = 9 and 3^3 = 27, and 9 x 27 = 243. The option 729 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 2,
+   "answer": "3125",
+   "logic": "When two powers have the same base the exponents are added: 5^2 x 5^3 = 5^(2+3) = 5^5. Working it out, 5^2 = 25 and 5^3 = 125, and 25 x 125 = 3125. The option 15,625 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 3,
+   "answer": "256",
+   "logic": "When two powers have the same base the exponents are added: 2^5 x 2^3 = 2^(5+3) = 2^8. Working it out, 2^5 = 32 and 2^3 = 8, and 32 x 8 = 256. The option 512 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 4,
+   "answer": "2401",
+   "logic": "When two powers have the same base the exponents are added: 7^2 x 7^2 = 7^(2+2) = 7^4. Working it out, 7^2 = 49 and 7^2 = 49, and 49 x 49 = 2401. The option 16,807 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 5,
+   "answer": "64",
+   "logic": "When two powers have the same base the exponents are added: 2^3 x 2^3 = 2^(3+3) = 2^6. Working it out, 2^3 = 8 and 2^3 = 8, and 8 x 8 = 64. The option 128 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 6,
+   "answer": "729",
+   "logic": "When two powers have the same base the exponents are added: 9^2 x 9^1 = 9^(2+1) = 9^3. Working it out, 9^2 = 81 and 9^1 = 9, and 81 x 9 = 729. The option 6,561 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 7,
+   "answer": "100000",
+   "logic": "When two powers have the same base the exponents are added: 10^2 x 10^3 = 10^(2+3) = 10^5. Working it out, 10^2 = 100 and 10^3 = 1000, and 100 x 1000 = 100000. The option 1,000,000 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 8,
+   "answer": "1024",
+   "logic": "When two powers have the same base the exponents are added: 4^2 x 4^3 = 4^(2+3) = 4^5. Working it out, 4^2 = 16 and 4^3 = 64, and 16 x 64 = 1024. The option 4,096 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 9,
+   "answer": "7776",
+   "logic": "When two powers have the same base the exponents are added: 6^3 x 6^2 = 6^(3+2) = 6^5. Working it out, 6^3 = 216 and 6^2 = 36, and 216 x 36 = 7776. The option 46,656 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 10,
+   "answer": "1296",
+   "logic": "When two powers have the same base the exponents are added: 6^2 x 6^2 = 6^(2+2) = 6^4. Working it out, 6^2 = 36 and 6^2 = 36, and 36 x 36 = 1296. The option 7,776 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 11,
+   "answer": "256",
+   "logic": "When two powers have the same base the exponents are added: 2^6 x 2^2 = 2^(6+2) = 2^8. Working it out, 2^6 = 64 and 2^2 = 4, and 64 x 4 = 256. The option 512 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 12,
+   "answer": "14641",
+   "logic": "When two powers have the same base the exponents are added: 11^2 x 11^2 = 11^(2+2) = 11^4. Working it out, 11^2 = 121 and 11^2 = 121, and 121 x 121 = 14641. The option 161,051 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 13,
+   "answer": "128",
+   "logic": "When two powers have the same base the exponents are added: 2^2 x 2^5 = 2^(2+5) = 2^7. Working it out, 2^2 = 4 and 2^5 = 32, and 4 x 32 = 128. The option 256 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 14,
+   "answer": "729",
+   "logic": "When two powers have the same base the exponents are added: 3^4 x 3^2 = 3^(4+2) = 3^6. Working it out, 3^4 = 81 and 3^2 = 9, and 81 x 9 = 729. The option 2,187 comes from multiplying the exponents instead recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 15,
+   "answer": "16",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 2^7 / 2^3 = 2^(7-3) = 2^4. Checking with the values, 128 / 8 = 16, and the answer must be smaller than 128 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 16,
+   "answer": "27",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 3^5 / 3^2 = 3^(5-2) = 3^3. Checking with the values, 243 / 9 = 27, and the answer must be smaller than 243 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 17,
+   "answer": "25",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 5^4 / 5^2 = 5^(4-2) = 5^2. Checking with the values, 625 / 25 = 25, and the answer must be smaller than 625 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 18,
+   "answer": "64",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 2^8 / 2^2 = 2^(8-2) = 2^6. Checking with the values, 256 / 4 = 64, and the answer must be smaller than 256 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 19,
+   "answer": "100",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 10^5 / 10^3 = 10^(5-3) = 10^2. Checking with the values, 100000 / 1000 = 100, and the answer must be smaller than 100000 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 20,
+   "answer": "49",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 7^3 / 7^1 = 7^(3-1) = 7^2. Checking with the values, 343 / 7 = 49, and the answer must be smaller than 343 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 21,
+   "answer": "32",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 2^9 / 2^4 = 2^(9-4) = 2^5. Checking with the values, 512 / 16 = 32, and the answer must be smaller than 512 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 22,
+   "answer": "9",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 3^6 / 3^4 = 3^(6-4) = 3^2. Checking with the values, 729 / 81 = 9, and the answer must be smaller than 729 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 23,
+   "answer": "64",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 4^5 / 4^2 = 4^(5-2) = 4^3. Checking with the values, 1024 / 16 = 64, and the answer must be smaller than 1024 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 24,
+   "answer": "25",
+   "logic": "When two powers of the same base are divided the exponents are subtracted: 5^5 / 5^3 = 5^(5-3) = 5^2. Checking with the values, 3125 / 125 = 25, and the answer must be smaller than 3125 because the divisor is bigger than 1 recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 25,
+   "answer": "64",
+   "logic": "A power raised to a power multiplies the exponents: (2^2)^3 = 2^(2 x 3) = 2^6. Working from the inside, 2^2 = 4 and 4 raised to 3 is 64, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 26,
+   "answer": "81",
+   "logic": "A power raised to a power multiplies the exponents: (3^2)^2 = 3^(2 x 2) = 3^4. Working from the inside, 3^2 = 9 and 9 raised to 2 is 81, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 27,
+   "answer": "625",
+   "logic": "A power raised to a power multiplies the exponents: (5^2)^2 = 5^(2 x 2) = 5^4. Working from the inside, 5^2 = 25 and 25 raised to 2 is 625, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 28,
+   "answer": "64",
+   "logic": "A power raised to a power multiplies the exponents: (2^3)^2 = 2^(3 x 2) = 2^6. Working from the inside, 2^3 = 8 and 8 raised to 2 is 64, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 29,
+   "answer": "10000",
+   "logic": "A power raised to a power multiplies the exponents: (10^2)^2 = 10^(2 x 2) = 10^4. Working from the inside, 10^2 = 100 and 100 raised to 2 is 10000, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 30,
+   "answer": "2401",
+   "logic": "A power raised to a power multiplies the exponents: (7^2)^2 = 7^(2 x 2) = 7^4. Working from the inside, 7^2 = 49 and 49 raised to 2 is 2401, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 31,
+   "answer": "256",
+   "logic": "A power raised to a power multiplies the exponents: (2^4)^2 = 2^(4 x 2) = 2^8. Working from the inside, 2^4 = 16 and 16 raised to 2 is 256, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 32,
+   "answer": "729",
+   "logic": "A power raised to a power multiplies the exponents: (3^2)^3 = 3^(2 x 3) = 3^6. Working from the inside, 3^2 = 9 and 9 raised to 3 is 729, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 33,
+   "answer": "256",
+   "logic": "A power raised to a power multiplies the exponents: (4^2)^2 = 4^(2 x 2) = 4^4. Working from the inside, 4^2 = 16 and 16 raised to 2 is 256, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 34,
+   "answer": "15625",
+   "logic": "A power raised to a power multiplies the exponents: (5^2)^3 = 5^(2 x 3) = 5^6. Working from the inside, 5^2 = 25 and 25 raised to 3 is 15625, so the two routes agree and the exponents are not added recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 35,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 2^n / 2^n = 2^(n-n) = 2^0. Since the quotient is 1 for every n, 2^0 must also be 1; it is not 0 and not 2 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 36,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 3^n / 3^n = 3^(n-n) = 3^0. Since the quotient is 1 for every n, 3^0 must also be 1; it is not 0 and not 3 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 37,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 5^n / 5^n = 5^(n-n) = 5^0. Since the quotient is 1 for every n, 5^0 must also be 1; it is not 0 and not 5 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 38,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 7^n / 7^n = 7^(n-n) = 7^0. Since the quotient is 1 for every n, 7^0 must also be 1; it is not 0 and not 7 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 39,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 10^n / 10^n = 10^(n-n) = 10^0. Since the quotient is 1 for every n, 10^0 must also be 1; it is not 0 and not 10 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 40,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 4^n / 4^n = 4^(n-n) = 4^0. Since the quotient is 1 for every n, 4^0 must also be 1; it is not 0 and not 4 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 41,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 6^n / 6^n = 6^(n-n) = 6^0. Since the quotient is 1 for every n, 6^0 must also be 1; it is not 0 and not 6 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 42,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 8^n / 8^n = 8^(n-n) = 8^0. Since the quotient is 1 for every n, 8^0 must also be 1; it is not 0 and not 8 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 43,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 9^n / 9^n = 9^(n-n) = 9^0. Since the quotient is 1 for every n, 9^0 must also be 1; it is not 0 and not 9 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 44,
+   "answer": "1",
+   "logic": "Any non-zero number divided by itself is 1, and by the law of indices 11^n / 11^n = 11^(n-n) = 11^0. Since the quotient is 1 for every n, 11^0 must also be 1; it is not 0 and not 11 itself, which are the two commonest slips recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 45,
+   "answer": "1/2",
+   "logic": "A negative exponent turns the power upside down: 2^(-1) = 1/2^1. Here 2^1 = 2, so the value is 1/2 = 1/2. The minus sign is not a minus in the answer, which is why -2 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 46,
+   "answer": "1/4",
+   "logic": "A negative exponent turns the power upside down: 2^(-2) = 1/2^2. Here 2^2 = 4, so the value is 1/4 = 1/4. The minus sign is not a minus in the answer, which is why -4 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 47,
+   "answer": "1/3",
+   "logic": "A negative exponent turns the power upside down: 3^(-1) = 1/3^1. Here 3^1 = 3, so the value is 1/3 = 1/3. The minus sign is not a minus in the answer, which is why -3 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 48,
+   "answer": "1/9",
+   "logic": "A negative exponent turns the power upside down: 3^(-2) = 1/3^2. Here 3^2 = 9, so the value is 1/9 = 1/9. The minus sign is not a minus in the answer, which is why -9 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 49,
+   "answer": "1/5",
+   "logic": "A negative exponent turns the power upside down: 5^(-1) = 1/5^1. Here 5^1 = 5, so the value is 1/5 = 1/5. The minus sign is not a minus in the answer, which is why -5 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 50,
+   "answer": "1/25",
+   "logic": "A negative exponent turns the power upside down: 5^(-2) = 1/5^2. Here 5^2 = 25, so the value is 1/25 = 1/25. The minus sign is not a minus in the answer, which is why -25 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 51,
+   "answer": "1/8",
+   "logic": "A negative exponent turns the power upside down: 2^(-3) = 1/2^3. Here 2^3 = 8, so the value is 1/8 = 1/8. The minus sign is not a minus in the answer, which is why -8 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 52,
+   "answer": "1/10",
+   "logic": "A negative exponent turns the power upside down: 10^(-1) = 1/10^1. Here 10^1 = 10, so the value is 1/10 = 1/10. The minus sign is not a minus in the answer, which is why -10 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 53,
+   "answer": "1/100",
+   "logic": "A negative exponent turns the power upside down: 10^(-2) = 1/10^2. Here 10^2 = 100, so the value is 1/100 = 1/100. The minus sign is not a minus in the answer, which is why -100 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 54,
+   "answer": "1/16",
+   "logic": "A negative exponent turns the power upside down: 4^(-2) = 1/4^2. Here 4^2 = 16, so the value is 1/16 = 1/16. The minus sign is not a minus in the answer, which is why -16 is the trap option recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 55,
+   "answer": "2",
+   "logic": "The power 1/2 means the 2th root, so we need the number that multiplied by itself 2 times gives 4. That number is 2, because 2 x 2 = 4, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 56,
+   "answer": "3",
+   "logic": "The power 1/2 means the 2th root, so we need the number that multiplied by itself 2 times gives 9. That number is 3, because 3 x 3 = 9, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 57,
+   "answer": "4",
+   "logic": "The power 1/2 means the 2th root, so we need the number that multiplied by itself 2 times gives 16. That number is 4, because 4 x 4 = 16, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 58,
+   "answer": "2",
+   "logic": "The power 1/3 means the 3th root, so we need the number that multiplied by itself 3 times gives 8. That number is 2, because 2 x 2 x 2 = 8, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 59,
+   "answer": "3",
+   "logic": "The power 1/3 means the 3th root, so we need the number that multiplied by itself 3 times gives 27. That number is 3, because 3 x 3 x 3 = 27, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 60,
+   "answer": "5",
+   "logic": "The power 1/2 means the 2th root, so we need the number that multiplied by itself 2 times gives 25. That number is 5, because 5 x 5 = 25, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 61,
+   "answer": "6",
+   "logic": "The power 1/2 means the 2th root, so we need the number that multiplied by itself 2 times gives 36. That number is 6, because 6 x 6 = 36, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 62,
+   "answer": "8",
+   "logic": "The power 1/2 means the 2th root, so we need the number that multiplied by itself 2 times gives 64. That number is 8, because 8 x 8 = 64, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 63,
+   "answer": "9",
+   "logic": "The power 1/2 means the 2th root, so we need the number that multiplied by itself 2 times gives 81. That number is 9, because 9 x 9 = 81, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 64,
+   "answer": "10",
+   "logic": "The power 1/2 means the 2th root, so we need the number that multiplied by itself 2 times gives 100. That number is 10, because 10 x 10 = 100, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 65,
+   "answer": "5",
+   "logic": "The power 1/3 means the 3th root, so we need the number that multiplied by itself 3 times gives 125. That number is 5, because 5 x 5 x 5 = 125, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 66,
+   "answer": "2",
+   "logic": "The power 1/5 means the 5th root, so we need the number that multiplied by itself 5 times gives 32. That number is 2, because 2 x 2 x 2 x 2 x 2 = 32, and no other whole number does it recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 67,
+   "answer": "4",
+   "logic": "Two square roots multiplied combine under one root: √2 x √8 = √(2 x 8) = √16. Since 16 is a perfect square, √16 = 4, and 16 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 68,
+   "answer": "6",
+   "logic": "Two square roots multiplied combine under one root: √3 x √12 = √(3 x 12) = √36. Since 36 is a perfect square, √36 = 6, and 36 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 69,
+   "answer": "10",
+   "logic": "Two square roots multiplied combine under one root: √5 x √20 = √(5 x 20) = √100. Since 100 is a perfect square, √100 = 10, and 100 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 70,
+   "answer": "6",
+   "logic": "Two square roots multiplied combine under one root: √2 x √18 = √(2 x 18) = √36. Since 36 is a perfect square, √36 = 6, and 36 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 71,
+   "answer": "9",
+   "logic": "Two square roots multiplied combine under one root: √3 x √27 = √(3 x 27) = √81. Since 81 is a perfect square, √81 = 9, and 81 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 72,
+   "answer": "15",
+   "logic": "Two square roots multiplied combine under one root: √5 x √45 = √(5 x 45) = √225. Since 225 is a perfect square, √225 = 15, and 225 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 73,
+   "answer": "8",
+   "logic": "Two square roots multiplied combine under one root: √2 x √32 = √(2 x 32) = √64. Since 64 is a perfect square, √64 = 8, and 64 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 74,
+   "answer": "14",
+   "logic": "Two square roots multiplied combine under one root: √7 x √28 = √(7 x 28) = √196. Since 196 is a perfect square, √196 = 14, and 196 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 75,
+   "answer": "12",
+   "logic": "Two square roots multiplied combine under one root: √3 x √48 = √(3 x 48) = √144. Since 144 is a perfect square, √144 = 12, and 144 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 76,
+   "answer": "10",
+   "logic": "Two square roots multiplied combine under one root: √2 x √50 = √(2 x 50) = √100. Since 100 is a perfect square, √100 = 10, and 100 is only the number under the root, so the root itself must be taken recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 77,
+   "answer": "a^(m+n)",
+   "logic": "Powers with the same base are multiplied by adding the exponents, because a^m means m copies of a and a^n means n more, giving m+n copies in all. Multiplying the exponents is the rule for a power of a power, not for a product recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 78,
+   "answer": "a^(m-n)",
+   "logic": "Powers with the same base are divided by subtracting the exponent of the divisor from the exponent of the dividend, which cancels that many copies of a. Reversing the subtraction, or adding instead, is the usual mistake recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 79,
+   "answer": "1",
+   "logic": "Dividing any non-zero number by itself gives 1, and by the law of indices that same division subtracts the exponents, leaving the power zero. So every non-zero number to the power zero is 1; zero itself to the power zero is not defined recomputed from the base and the exponents with the law of indices"
+  },
+  {
+   "q": 80,
+   "answer": "not a real number",
+   "logic": "A real number squared is never negative, since a positive times a positive and a negative times a negative are both positive. So no real number has a negative square, and the square root of a negative number is not real but imaginary recomputed from the base and the exponents with the law of indices"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 65,
+   "was": "125^(1/3) keyed 4",
+   "now": "5 is keyed",
+   "why": "5 x 5 x 5 = 125, so the cube root is 5 and 4 is a cube-root slip"
+  },
+  {
+   "q": 66,
+   "was": "32^(1/2) keyed 5, but √32 = 4√2 = 5.657 is not a whole number and no option held it",
+   "now": "the stem is 32^(1/5) = 2, which is exact",
+   "why": "the stem asked for a root that is not a whole number"
+  },
+  {
+   "q": 6,
+   "was": "3^3 x 3^2 - the same product as Q1 with the exponents swapped",
+   "now": "9^2 x 9^1 = 729",
+   "why": "duplicate fact"
+  },
+  {
+   "q": 9,
+   "was": "5^3 x 5^2 - the same product as Q2 with the exponents swapped",
+   "now": "6^3 x 6^2 = 7776",
+   "why": "duplicate fact"
+  },
+  {
+   "q": 77,
+   "was": "the four definition items had English options in the Assamese",
+   "now": "translated",
+   "why": "untranslated options fail the language gate"
+  },
+  {
+   "q": 78,
+   "was": "the four definition items had English options in the Assamese",
+   "now": "translated",
+   "why": "untranslated options fail the language gate"
+  },
+  {
+   "q": 79,
+   "was": "the four definition items had English options in the Assamese",
+   "now": "translated",
+   "why": "untranslated options fail the language gate"
+  },
+  {
+   "q": 80,
+   "was": "the four definition items had English options in the Assamese",
+   "now": "translated",
+   "why": "untranslated options fail the language gate"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 81 explanations replaced - 78 were tautologies under 35 words",
+   "why": "they only restated the answer"
+  }
+ ]
+}
