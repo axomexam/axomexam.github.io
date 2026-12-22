@@ -1,6 +1,6 @@
 {
  "file": "data/exams/adre-grade-3/general-english/grammar/parts-of-speech/question-001.json",
- "method": "325 items across all eight parts of speech. Every item was decided by the class test, not by the key: plurals by morphology (child/children, ox/oxen, mouse/mice, -f to -ves, consonant + o takes -oes, photo and chief keep -s, hyphenated compounds pluralise the chief word, Latin and Greek endings -us/-is/-um/-on, and the unchanged sheep and deer); noun types (abstract, collective, material, proper, common, countability); pronouns (personal, possessive, reflexive, relative, interrogative, demonstrative, distributive, indefinite, reciprocal, compound, impersonal, and the echoed -self used emphatically); verbs (transitive and intransitive, linking, helping, modal, causative, emphatic do, the three principal parts, and the six tense names); adjectives (quality, quantity, number, possessive, demonstrative, distributive, interrogative, proper, attributive, predicative, and the degrees with their irregulars); adverbs (time, place, manner, frequency, degree, particle, compound, phrase, and the hard/hardly and late/lately traps); prepositions; conjunctions with their nine semantic types and the four correlative pairs; interjections and what each expresses. One key was WRONG (Q184 said a suffix for nowhere, but no- is a prefix), two items had a second true answer (Q187 very and fast, Q265 but as preposition and adverb), two printed their answer in the stem (Q152, Q296), and three duplicate facts were replaced.",
+ "method": "325 items across all eight parts of speech. Every item was decided by the class test, not by the key: plurals by morphology (child/children, ox/oxen, mouse/mice, -f to -ves, consonant + o takes -oes, photo and chief keep -s, hyphenated compounds pluralise the chief word, Latin and Greek endings -us/-is/-um/-on, and the unchanged sheep and deer); noun types (abstract, collective, material, proper, common, countability); pronouns (personal, possessive, reflexive, relative, interrogative, demonstrative, distributive, indefinite, reciprocal, compound, impersonal, and the echoed -self used emphatically); verbs (transitive and intransitive, linking, helping, modal, causative, emphatic do, the three principal parts, and the six tense names); adjectives (quality, quantity, number, possessive, demonstrative, distributive, interrogative, proper, attributive, predicative, and the degrees with their irregulars); adverbs (time, place, manner, frequency, degree, particle, compound, phrase, and the hard/hardly and late/lately traps); prepositions; conjunctions with their nine semantic types and the four correlative pairs; interjections and what each expresses. One key was WRONG (Q184 said a suffix for nowhere, but no- is a prefix), two items had a second true answer (Q187 very and fast, Q265 but as preposition and adverb), two printed their answer in the stem (Q152, Q296), and three duplicate facts were replaced. A SECOND pass split every item in two: half A the stem alone answered from the rule, half B the option set alone asking whether any option other than the key also passes. That pass found 7 more second-true-answer items - Q0, Q1, Q3 and Q305 offered common noun beside abstract or collective noun (an abstract or collective noun is a common noun), and Q24, Q29 and Q30 offered uncountable beside a subject name, news and advice. All repaired by removing the supertype or the countability twin.",
  "confirmed": [
   {
    "q": 0,
@@ -1678,6 +1678,50 @@
    "was": "a second Hark item, duplicating Q282",
    "now": "the plural of criterion, criteria",
    "why": "duplicate fact"
+  },
+  {
+   "q": 0,
+   "was": "\"kindness is a —\" keyed abstract noun with common noun in the pool; an abstract noun IS a common noun, so both options were true",
+   "now": "the common noun option became material noun",
+   "why": "two true options mark a right answer wrong",
+   "source": "https://en.wikipedia.org/wiki/Noun",
+   "quote": "Count nouns or countable nouns are common nouns that can take a plural"
+  },
+  {
+   "q": 1,
+   "was": "same overlap: honesty keyed abstract noun with common noun in the pool",
+   "now": "the common noun option became proper noun",
+   "why": "same"
+  },
+  {
+   "q": 3,
+   "was": "\"flock is a —\" keyed collective noun with common noun in the pool; a collective noun IS a common noun",
+   "now": "the common noun option became proper noun",
+   "why": "same"
+  },
+  {
+   "q": 305,
+   "was": "same overlap: beauty keyed abstract noun with common noun in the pool",
+   "now": "the common noun option became proper noun",
+   "why": "same"
+  },
+  {
+   "q": 24,
+   "was": "\"mathematics is —\" keyed singular in number with uncountable in the pool, and a subject name also reads as uncountable",
+   "now": "the uncountable option became a verb",
+   "why": "two true options"
+  },
+  {
+   "q": 29,
+   "was": "\"advice is —\" keyed uncountable with \"abstract plural\" in the pool, which reads as abstract",
+   "now": "that option became a collective noun",
+   "why": "two true options"
+  },
+  {
+   "q": 30,
+   "was": "\"news is —\" keyed singular with uncountable in the pool, and news also reads as uncountable",
+   "now": "the uncountable option became a collective noun",
+   "why": "two true options"
   }
  ],
  "bulk_corrections": [
