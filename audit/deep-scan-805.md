@@ -329,3 +329,62 @@ called clean.
 | 318 | The Indravati river finally drains into which water body? | Godavari | It joins the Godavari on the Chhattisgarh-Telangana border | The Mahanadi and Tel are separate channels | correct |
 | 319 | Which states does the Indravati river flow through? | Odisha, Chhattisgarh | It rises in Odisha and runs through Chhattisgarh to the Godavari | Maharashtra and MP are outside its basin | correct |
 | 320 | The Wainganga river rises from which place? | Madhya Pradesh | It rises in the Seoni hills of Madhya Pradesh | Maharashtra is on its course but not its source | correct |
+| 321 | The Wainganga river finally drains into which water body? | Godavari | The Wainganga becomes the Pranhita and joins the Godavari below Sironcha | The Mahanadi and Tel lie east of it in Odisha | correct |
+| 322 | Which states does the Wainganga river flow through? | Madhya Pradesh, Maharashtra | Source in the Seoni hills of MP, the long reach through Maharashtra | Chhattisgarh and Telangana are outside its basin | correct |
+| 323 | The Manjra river rises from which place? | Maharashtra | It rises near Ahmednagar in Maharashtra | Karnataka and Odisha are other frames | correct |
+| 324 | The Manjra river finally drains into which water body? | Godavari | The Manjra joins the Godavari at the Telangana border near Nizamabad | The Krishna and Bhima are separate basins | correct |
+| 325 | Which states does the Manjra river flow through? | Maharashtra, Telangana | Course in Maharashtra, mouth in Telangana | Karnataka and Andhra Pradesh are outside its basin | correct |
+| 326 | The Purna river rises from which place? | Maharashtra | It rises in the Ajanta hills of Maharashtra | Gujarat and MP are other frames for rivers of this name | correct |
+| 327 | The Purna river finally drains into which water body? | Godavari | The Purna joins the Godavari in Parbhani district | The Tapti and Bhima are separate channels | correct |
+| 328 | Which states does the Purna river flow through? | Maharashtra | Its whole course lies in the Marathwada region of Maharashtra | Telangana and Karnataka are outside its basin | correct |
+| 329 | The Ghataprabha river rises from which place? | Western Ghats | It rises in the Chikmagalur hills of the Western Ghats | The Vindhya and Aravalli are northern ranges | correct |
+| 330 | The Ghataprabha river finally drains into which water body? | Krishna | It joins the Krishna near Bagalkot in Karnataka | The Godavari and Tungabhadra are separate channels | correct |
+| 331 | Which states does the Ghataprabha river flow through? | Karnataka | The whole basin lies in northern Karnataka | Maharashtra and Goa are outside its course | correct |
+| 332 | The Malaprabha river rises from which place? | Western Ghats | It rises in the Khanapur hills of the Western Ghats | The Satpura and Vindhya are central ranges | correct |
+| 333 | The Malaprabha river finally drains into which water body? | Krishna | It joins the Krishna near Kudala Sangama | The Godavari and Bhima are separate channels | correct |
+| 334 | Which states does the Malaprabha river flow through? | Karnataka | Its course past Navalgund lies in Karnataka | Maharashtra and Telangana are outside it | correct |
+| 335 | The Bhavani river rises from which place? | Western Ghats | It rises in the Silent Valley slopes of the Western Ghats | The Eastern Ghats and Vindhya are other ranges | correct |
+| 336 | The Bhavani river finally drains into which water body? | Kaveri | The Bhavani joins the Kaveri at Bhavani town in Erode district | The Krishna and Vaigai are separate basins | correct |
+| 337 | Which states does the Bhavani river flow through? | Tamil Nadu | Its course past Mettupalayam and Sathyamangalam lies in Tamil Nadu | Kerala touches its source slope but the keyed state is Tamil Nadu | correct |
+| 338 | The Amaravati river rises from which place? | Western Ghats | It rises in the Anamalai hills of the Western Ghats | The Vindhya and Aravalli are other ranges | correct |
+| 339 | The Amaravati river finally drains into which water body? | Kaveri | The Amaravati joins the Kaveri near Karur in Tamil Nadu | The Vaigai and Krishna are separate channels | correct |
+| 340 | Which states does the Amaravati river flow through? | Tamil Nadu | Its course past Dharapuram and Karur lies in Tamil Nadu | Kerala and Karnataka are outside its basin | correct |
+| 341 | The Hemavati river rises from which place? | Western Ghats | It rises in the Ballalarayana Durga hills of the Western Ghats | The Satpura and Vindhya are other ranges | correct |
+| 342 | The Hemavati river finally drains into which water body? | Kaveri | The Hemavati joins the Kaveri near Krishnarajanagara | The Tungabhadra and Krishna are separate basins | correct |
+| 343 | Which states does the Hemavati river flow through? | Karnataka | Its course past Hassan and Mysuru lies in Karnataka | Tamil Nadu and Kerala are outside its course | correct |
+| 344 | The Kabini river rises from which place? | Western Ghats | It rises in the Wayanad hills of the Western Ghats | The Eastern Ghats and Vindhya are other ranges | correct |
+| 345 | The Kabini river finally drains into which water body? | Kaveri | The Kabini joins the Kaveri at Nanjangud in Karnataka | The Krishna and Pennar are separate basins | correct |
+| 346 | Which states does the Kabini river flow through? | Karnataka | Its main course past Heggadadevana Kote lies in Karnataka | Kerala is at its source only; the keyed state is Karnataka | correct |
+| 347 | The Pennar river rises from which place? | Karnataka | It rises in the Nandi hills of Karnataka | Tamil Nadu and the Vindhya are other frames | correct |
+| 348 | The Pennar river finally drains into which water body? | Bay of Bengal | It reaches the Bay of Bengal near Nellore in Andhra Pradesh | The Arabian Sea is on the other coast | correct |
+| 349 | Which states does the Pennar river flow through? | Karnataka, Andhra Pradesh | Source in Karnataka, the delta in Andhra Pradesh | Tamil Nadu and Telangana are outside its course | correct |
+| 350 | The Vaigai river rises from which place? | Western Ghats | It rises in the Varushanad hills of the Western Ghats | The Vindhya and Aravalli are other ranges | correct |
+| 351 | The Vaigai river finally drains into which water body? | Bay of Bengal | It reaches the Bay of Bengal near Ramanathapuram | The Arabian Sea is on the other coast | correct |
+| 352 | Which states does the Vaigai river flow through? | Tamil Nadu | Its whole course past Madurai lies in Tamil Nadu | Kerala and Karnataka are outside its basin | correct |
+| 353 | The Palar river rises from which place? | Karnataka | It rises near Kolar in Karnataka | Kerala and the Vindhya are other frames | correct |
+| 354 | The Palar river finally drains into which water body? | Bay of Bengal | It reaches the Bay of Bengal near Vayalur in Tamil Nadu | The Arabian Sea is on the other coast | correct |
+| 355 | Which states does the Palar river flow through? | Karnataka, Tamil Nadu | Source in Karnataka, the long reach through Tamil Nadu | Andhra Pradesh and Kerala are outside its course | correct |
+| 356 | The Sindh river rises from which place? | Madhya Pradesh | It rises in the Vidisha district of Madhya Pradesh | Rajasthan and Gujarat are other frames | correct |
+| 357 | The Sindh river finally drains into which water body? | Yamuna | The Sindh joins the Yamuna in the Bhind-Etawah tract | The Ganga receives it only through the Yamuna | correct |
+| 358 | Which states does the Sindh river flow through? | Madhya Pradesh | Its course past Shivpuri and Gwalior lies in Madhya Pradesh | Rajasthan and UP are outside its own course | correct |
+| 359 | The Tons river rises from which place? | Vindhya Range | The Tons (Tamsa) rises in the Vindhya hills of MP | The Aravalli and Kaimur carry other rivers | correct |
+| 360 | The Tons river finally drains into which water body? | Ganga | It joins the Ganga near Prayagraj after crossing the Kaimur | The Yamuna receives its own Tons further north | correct |
+| 361 | Which states does the Tons river flow through? | Madhya Pradesh, Uttar Pradesh | Source in MP, mouth in Uttar Pradesh at the Ganga | Bihar and Rajasthan are outside its course | correct |
+| 362 | The Tapi river rises from which place? | Multai | Multai in Betul district is the source of the Tapi | Mahabaleshwar is the Krishna, Amarkantak the Narmada | correct |
+| 363 | The Tapi river finally drains into which water body? | Arabian Sea | It reaches the Arabian Sea at the Gulf of Khambhat near Surat | The Bay of Bengal is on the other coast | correct |
+| 364 | Which states does the Tapi river flow through? | Madhya Pradesh, Maharashtra, Gujarat | Source in MP, the long reach in Maharashtra, the mouth in Gujarat | Rajasthan and Karnataka are outside its basin | correct |
+| 365 | The Mahi river rises from which place? | Madhya Pradesh | It rises in the Dhar district of Madhya Pradesh | The Aravalli and Vindhya are ranges, not this source | correct |
+| 366 | The Mahi river finally drains into which water body? | Arabian Sea | It reaches the Gulf of Khambhat through its own estuary | The Bay of Bengal is on the other coast | correct |
+| 367 | Which states does the Mahi river flow through? | Madhya Pradesh, Gujarat, Rajasthan | Source in MP, the Rajasthan reach, the mouth in Gujarat | Maharashtra and Karnataka are outside its basin | correct |
+| 368 | The Banas river rises from which place? | Aravalli Hills | It rises in the Aravalli near Kumbhalgarh in Rajasthan | The Vindhya and Satpura are other ranges | correct |
+| 369 | The Banas river finally drains into which water body? | Chambal | The Banas joins the Chambal in eastern Rajasthan | The Yamuna receives it only through the Chambal | correct |
+| 370 | Which states does the Banas river flow through? | Rajasthan | Its whole course past Tonk and Sawai Madhopur lies in Rajasthan | MP and Gujarat are outside its own course | correct |
+| 371 | The Zanskar river rises from which place? | Ladakh | It forms in the Zanskar valley of Ladakh from the Doda and Lungnak | Himachal and Sikkim are other regions | correct |
+| 372 | The Zanskar river finally drains into which water body? | Indus | It joins the Indus at Nimmu in Ladakh | The Sutlej and Chenab are separate Indus tributaries | correct |
+| 373 | Which states does the Zanskar river flow through? | Ladakh | Its whole gorge course lies in Ladakh | Himachal and J&K proper are outside this valley | correct |
+| 374 | The Shyok river rises from which place? | Karakoram | The Shyok rises from the Rimo glacier in the Karakoram | The Zanskar and Nubra rise elsewhere | correct |
+| 375 | The Shyok river finally drains into which water body? | Indus | The Shyok joins the Indus in Baltistan after the Nubra joins it | The Sutlej and Chenab are separate channels | correct |
+| 376 | Which states does the Shyok river flow through? | Ladakh | Its Indian course past Diskit lies in Ladakh | Himachal and Sikkim are outside its valley | correct |
+| 377 | The Nubra river rises from which place? | Ladakh | It rises from the Siachen glacier in Ladakh | The Karakoram pass is a route, not this source | correct |
+| 378 | The Nubra river finally drains into which water body? | Shyok | The Nubra joins the Shyok at Diskit in the Nubra valley | The Indus receives it only through the Shyok | correct |
+| 379 | Which states does the Nubra river flow through? | Ladakh | The whole Nubra valley lies in Ladakh | Himachal and Sikkim are outside it | correct |
