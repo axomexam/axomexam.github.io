@@ -43,12 +43,12 @@
       },
       "options": [
         {
-          "en": "no profit, no loss",
-          "as": "ন লাভ, ন লোকচান"
-        },
-        {
           "en": "1.44% loss",
           "as": "1.44% লোকচান"
+        },
+        {
+          "en": "no profit, no loss",
+          "as": "ন লাভ, ন লোকচান"
         },
         {
           "en": "6% loss",
@@ -59,7 +59,7 @@
           "as": "12% লোকচান"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Equal selling prices with equal gain and loss per cent always give 1.44% loss, because x²/100 = 12²/100 = 1.44. The two cost prices are ₹1178.57 and ₹1500, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
         "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 1.44% লোকচান দিয়ে, কাৰণ x²/100 = 12²/100 = 1.44। দুটা ক্ৰয়মূল্য ₹1178.57 আৰু ₹1500, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
@@ -133,8 +133,8 @@
       },
       "options": [
         {
-          "en": "F",
-          "as": "F"
+          "en": "C",
+          "as": "C"
         },
         {
           "en": "A",
@@ -145,11 +145,11 @@
           "as": "B"
         },
         {
-          "en": "C",
-          "as": "C"
+          "en": "F",
+          "as": "F"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "The only order from left to right that satisfies every clue is E, B, A, F, D, C. D is at position 5, so the person immediately to the left is F.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ E, B, A, F, D, C। D য়ে 5 নম্বৰ স্থানত আছে, গতিকে ঠিক বাওঁফালে F বহে।"
@@ -188,31 +188,31 @@
     {
       "id": "hard-ga-computer-023",
       "q": {
-        "en": "Which memory is directly accessible by the CPU?",
-        "as": "CPU য়ে পোনপটীয়াকৈ কোনটো মেম'ৰি ব্যৱহাৰ কৰিব পাৰে?"
+        "en": "Which memory is non-volatile and permanently stores the start-up instructions that the computer runs when it is switched on?",
+        "as": "কোনটো স্মৃতি অস্থিৰ নহয় আৰু কম্পিউটাৰ অন কৰিলে চলা আৰম্ভণিৰ নিৰ্দেশনা স্থায়ীভাৱে সাঁচি ৰাখে?"
       },
       "options": [
         {
           "en": "RAM",
-          "as": "RAM"
-        },
-        {
-          "en": "Main memory",
-          "as": "প্ৰধান মেম'ৰি"
-        },
-        {
-          "en": "Cache memory",
-          "as": "কেশ্ব মেম'ৰি"
+          "as": "ৰেম"
         },
         {
           "en": "ROM",
-          "as": "ROM"
+          "as": "ৰম"
+        },
+        {
+          "en": "Cache memory",
+          "as": "কেশ্ব স্মৃতি"
+        },
+        {
+          "en": "Main memory",
+          "as": "মুখ্য স্মৃতি"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The CPU accesses main memory (RAM) directly; secondary storage needs to be loaded first. Hence the correct answer is Main memory.",
-        "as": "CPU য়ে প্ৰধান মেম'ৰি (RAM) পোনপটীয়াকৈ ব্যৱহাৰ কৰে; গৌণ সংৰক্ষণ প্ৰথমে ল'ড কৰিব লাগে। গতিকে সঠিক উত্তৰ প্ৰধান মেম'ৰি।"
+        "en": "The BIOS firmware sits in ROM, which keeps its contents when the power is off, so the start-up instructions survive a shutdown.",
+        "as": "বায়'ছ ফাৰ্মৱেয়াৰ ৰমত থাকে, যি বিদ্যুৎ বন্ধ হ'লেও নিজৰ তথ্য ৰাখে, গতিকে আৰম্ভণিৰ নিৰ্দেশনা বন্ধ হোৱাৰ পিছতো থাকে।"
       }
     },
     {
@@ -223,23 +223,23 @@
       },
       "options": [
         {
-          "en": "68% increase",
-          "as": "68% বৃদ্ধি"
+          "en": "75% increase",
+          "as": "75% বৃদ্ধি"
         },
         {
           "en": "75% decrease",
           "as": "75% হ্ৰাস"
         },
         {
-          "en": "75% increase",
-          "as": "75% বৃদ্ধি"
+          "en": "68% increase",
+          "as": "68% বৃদ্ধি"
         },
         {
           "en": "70% increase",
           "as": "70% বৃদ্ধি"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Net factor = 1.75 × 0.80 × 1.20 = 1.68, so the change is 68% increase. Percentage changes multiply; adding them (75 − 20 + 20 = 75%) is the trap and is not the answer.",
         "as": "মুঠ গুণক = 1.75 × 0.80 × 1.20 = 1.68, গতিকে 68% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (75 − 20 + 20 = 75%) ভুল উত্তৰ পোৱা যায়।"
@@ -283,26 +283,26 @@
       },
       "options": [
         {
-          "en": "8",
-          "as": "8"
+          "en": "6",
+          "as": "6"
         },
         {
           "en": "11",
           "as": "11"
         },
         {
-          "en": "6",
-          "as": "6"
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "7",
           "as": "7"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Carbon has six protons, so its atomic number is 6; its symbol is C. Hence the correct answer is 6.",
-        "as": "কাৰ্বনত ছয়টা প্ৰ'টন আছে, গতিকে ইয়াৰ পাৰমাণৱিক সংখ্যা 6; ইয়াৰ চিহ্ন C। গতিকে সঠিক উত্তৰ 6।"
+        "en": "Carbon has six protons in its nucleus, and the number of protons is the atomic number, so the atomic number is 6.",
+        "as": "কাৰ্বনৰ নিউক্লিয়াছত ছটা প্ৰ'টন থাকে, আৰু প্ৰ'টনৰ সংখ্যাই পাৰমাণৱিক সংখ্যা, গতিকে পাৰমাণবিক সংখ্যা 6।"
       }
     },
     {
@@ -317,19 +317,19 @@
           "as": "19.2"
         },
         {
-          "en": "36",
-          "as": "36"
+          "en": "38.4",
+          "as": "38.4"
         },
         {
           "en": "48",
           "as": "48"
         },
         {
-          "en": "38.4",
-          "as": "38.4"
+          "en": "36",
+          "as": "36"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Each operation leaves (1 − 12/60) of the milk, so after 2 operations the milk is 60 × (48/60)^2 = 38.4 litres. Subtracting 12 × 2 litres is the trap, because the amount removed shrinks with the mixture.",
         "as": "প্ৰতিবাৰ ক্ৰিয়াৰ পিছত গাখীৰৰ (1 − 12/60) অংশ থাকে, গতিকে 2 বাৰৰ পিছত গাখীৰ = 60 × (48/60)^2 = 38.4 লিটাৰ। 12 × 2 লিটাৰ বিয়োগ কৰাটো ভুল, কাৰণ উলিওৱা পৰিমাণ মিশ্ৰণৰ লগত কমি যায়।"
@@ -355,8 +355,8 @@
           "as": "1974"
         },
         {
-          "en": "1526",
-          "as": "1526"
+          "en": "1998",
+          "as": "1998"
         }
       ],
       "correct": 2,
@@ -373,23 +373,23 @@
       },
       "options": [
         {
+          "en": "Lord Ripon",
+          "as": "লৰ্ড ৰিপন"
+        },
+        {
+          "en": "Lord Wellesley",
+          "as": "লৰ্ড ৱেলছলী"
+        },
+        {
+          "en": "Lord Canning",
+          "as": "লৰ্ড কেনিং"
+        },
+        {
           "en": "Lord Dalhousie",
           "as": "লৰ্ড ডালহাউছি"
-        },
-        {
-          "en": "Kautilya",
-          "as": "কৌটিল্য"
-        },
-        {
-          "en": "Todar Mal",
-          "as": "টোডৰ মল"
-        },
-        {
-          "en": "Ashoka",
-          "as": "অশোক"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Lord Dalhousie used the Doctrine of Lapse to annex Satara, Jhansi and other States. Hence the correct answer is Lord Dalhousie.",
         "as": "লৰ্ড ডালহাউছিয়ে সাতাৰা, ঝান্সী আৰু আন ৰাজ্য সংযুক্ত কৰিবলৈ স্বত্ববিলোপ নীতি ব্যৱহাৰ কৰিছিল। গতিকে সঠিক উত্তৰ লৰ্ড ডালহাউছি।"
@@ -437,22 +437,22 @@
           "as": "অষ্ট্ৰেলিয়া"
         },
         {
-          "en": "Africa",
-          "as": "আফ্ৰিকা"
+          "en": "Asia",
+          "as": "এছিয়া"
         },
         {
           "en": "Europe",
           "as": "ইউৰোপ"
         },
         {
-          "en": "Asia",
-          "as": "এছিয়া"
+          "en": "Africa",
+          "as": "আফ্ৰিকা"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Asia is the largest continent, covering about 30 per cent of the Earth's land area. Hence the correct answer is Asia.",
-        "as": "এছিয়া আটাইতকৈ ডাঙৰ মহাদেশ, পৃথিৱীৰ স্থলভাগৰ প্ৰায় 30 শতাংশ ইয়াৰ অধীনত। গতিকে সঠিক উত্তৰ এছিয়া।"
+        "en": "Asia covers about 44 million square kilometres, more than Africa and Europe together, so the largest continent is Asia.",
+        "as": "এছিয়াৰ কালি প্ৰায় 4.4 কোটি বৰ্গ কিলোমিটাৰ, আফ্ৰিকা আৰু ইউৰোপৰ যোগফলতকৈও বেছি, গতিকে আটাইতকৈ ডাঙৰ মহাদেশ এছিয়া।"
       }
     },
     {
@@ -481,8 +481,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Wular Lake in Jammu and Kashmir is the largest freshwater lake in India. Hence the correct answer is Wular Lake.",
-        "as": "জম্মু-কাশ্মীৰৰ ৱুলাৰ হ্ৰদ ভাৰতৰ আটাইতকৈ ডাঙৰ মিঠা পানীৰ হ্ৰদ। গতিকে সঠিক উত্তৰ ৱুলাৰ হ্ৰদ।"
+        "en": "Wular Lake in Jammu and Kashmir is the largest freshwater lake in India, while Chilika is a brackish lagoon, so the answer is Wular Lake.",
+        "as": "জম্মু-কাশ্মীৰৰ ৱুলাৰ হ্ৰদ ভাৰতৰ আটাইতকৈ ডাঙৰ মিঠা পানীৰ হ্ৰদ, আনহাতে চিলিকা এখন লোণা উপহ্ৰদ, গতিকে উত্তৰ ৱুলাৰ হ্ৰদ।"
       }
     },
     {
@@ -493,8 +493,8 @@
       },
       "options": [
         {
-          "en": "C",
-          "as": "C"
+          "en": "B",
+          "as": "B"
         },
         {
           "en": "A",
@@ -505,11 +505,11 @@
           "as": "D"
         },
         {
-          "en": "B",
-          "as": "B"
+          "en": "C",
+          "as": "C"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "The only clockwise arrangement that satisfies every clue is A, C, D, E, F, B. Two seats to the right of E is C.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, C, D, E, F, B। E ৰ পৰা দুখন আসন সোঁফালে C বহে।"
@@ -541,8 +541,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Volume is conserved, so n = (R/r)³ = (9/3)³ = 27. Comparing surface areas, or using R/r = 3, is the trap.",
-        "as": "আয়তন সংৰক্ষিত থাকে, গতিকে n = (R/r)³ = (9/3)³ = 27। পৃষ্ঠকালি তুলনা কৰা বা R/r = 3 লোৱাটো ভুল।"
+        "en": "The volume ratio is the cube of the radius ratio, so 9 by 3 cubed gives 27 small spheres, and 27 is the keyed option.",
+        "as": "আয়তনৰ অনুপাত ব্যাসাৰ্ধৰ অনুপাতৰ ঘন হয়, গতিকে 9 ভাগ 3 ৰ ঘন কৰিলে 27 টা সৰু গোলক পোৱা যায়, আৰু 27 উত্তৰটো।"
       }
     },
     {
@@ -557,19 +557,19 @@
           "as": "A"
         },
         {
-          "en": "B",
-          "as": "B"
+          "en": "F",
+          "as": "F"
         },
         {
           "en": "C",
           "as": "C"
         },
         {
-          "en": "F",
-          "as": "F"
+          "en": "B",
+          "as": "B"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "The only clockwise arrangement that satisfies every clue is A, D, C, F, B, E. Two seats to the right of E is F.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, D, C, F, B, E। E ৰ পৰা দুখন আসন সোঁফালে F বহে।"
@@ -587,19 +587,19 @@
           "as": "1949"
         },
         {
-          "en": "1 July 2017",
-          "as": "1 জুলাই 2017"
-        },
-        {
-          "en": "1950",
-          "as": "1950"
+          "en": "1952",
+          "as": "1952"
         },
         {
           "en": "1951",
           "as": "1951"
+        },
+        {
+          "en": "1950",
+          "as": "1950"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "The First Five-Year Plan ran from 1951 to 1956 and focused on agriculture and irrigation. Hence the correct answer is 1951.",
         "as": "প্ৰথম পঞ্চবাৰ্ষিক পৰিকল্পনা 1951 ৰ পৰা 1956 লৈ চলিছিল আৰু কৃষি আৰু জলসিঞ্চনত গুৰুত্ব দিছিল। গতিকে সঠিক উত্তৰ 1951।"
@@ -613,8 +613,8 @@
       },
       "options": [
         {
-          "en": "110",
-          "as": "110"
+          "en": "125",
+          "as": "125"
         },
         {
           "en": "120",
@@ -625,11 +625,11 @@
           "as": "113"
         },
         {
-          "en": "125",
-          "as": "125"
+          "en": "110",
+          "as": "110"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Use a³ + b³ = (a + b)³ − 3ab(a + b) with ab = 1: x³ + 1/x³ = 5³ − 3 × 5 = 110. Cubing the sum without subtracting 3(x + 1/x) overcounts.",
         "as": "a³ + b³ = (a + b)³ − 3ab(a + b) ব্যৱহাৰ কৰি, ab = 1: x³ + 1/x³ = 5³ − 3 × 5 = 110। 3(x + 1/x) নবিয়োগ কৰিলে বেছি পোৱা যায়।"
@@ -643,12 +643,12 @@
       },
       "options": [
         {
-          "en": "36",
-          "as": "36"
-        },
-        {
           "en": "18",
           "as": "18"
+        },
+        {
+          "en": "36",
+          "as": "36"
         },
         {
           "en": "9",
@@ -659,7 +659,7 @@
           "as": "50"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/8 + 1/24 − 1/18, so A = 1/18 per day and A alone takes 18 days. Treating 8 + 18 + 24 as the answer ignores that each worker appears twice.",
         "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/8 + 1/24 − 1/18, গতিকে A = দিনে 1/18 আৰু অকলে 18 দিন লাগে। 8 + 18 + 24 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
@@ -673,23 +673,23 @@
       },
       "options": [
         {
-          "en": "Coaching in sports",
-          "as": "ক্ৰীড়াত প্ৰশিক্ষণ"
-        },
-        {
           "en": "Outstanding sports performance",
           "as": "অসাধাৰণ ক্ৰীড়া প্ৰদৰ্শন"
+        },
+        {
+          "en": "Coaching in sports",
+          "as": "ক্ৰীড়াত প্ৰশিক্ষণ"
         },
         {
           "en": "Lifetime achievement in cinema",
           "as": "চিনেমাত জীৱনজোৰা অৱদান"
         },
         {
-          "en": "Fiction",
-          "as": "কল্পকাহিনী"
+          "en": "Lifetime achievement in sports",
+          "as": "ক্ৰীড়াত জীৱনজোৰা অৱদান"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "The Dronacharya Award honours coaches who have produced outstanding sportspersons. Hence the correct answer is Coaching in sports.",
         "as": "দ্ৰোণাচাৰ্য বঁটাই অসাধাৰণ খেলুৱৈ সৃষ্টি কৰা প্ৰশিক্ষকসকলক সন্মানিত কৰে। গতিকে সঠিক উত্তৰ ক্ৰীড়াত প্ৰশিক্ষণ।"
@@ -703,23 +703,23 @@
       },
       "options": [
         {
-          "en": "62% increase",
-          "as": "62% বৃদ্ধি"
+          "en": "64% increase",
+          "as": "64% বৃদ্ধি"
         },
         {
           "en": "60% increase",
           "as": "60% বৃদ্ধি"
         },
         {
-          "en": "64% increase",
-          "as": "64% বৃদ্ধি"
+          "en": "62% increase",
+          "as": "62% বৃদ্ধি"
         },
         {
           "en": "60% decrease",
           "as": "60% হ্ৰাস"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Net factor = 1.20 × 0.90 × 1.50 = 1.62, so the change is 62% increase. Percentage changes multiply; adding them (20 − 10 + 50 = 60%) is the trap and is not the answer.",
         "as": "মুঠ গুণক = 1.20 × 0.90 × 1.50 = 1.62, গতিকে 62% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (20 − 10 + 50 = 60%) ভুল উত্তৰ পোৱা যায়।"
@@ -733,8 +733,8 @@
       },
       "options": [
         {
-          "en": "Chilika Lake",
-          "as": "চিলিকা হ্ৰদ"
+          "en": "Wular Lake",
+          "as": "ৱুলাৰ হ্ৰদ"
         },
         {
           "en": "Lake Baikal",
@@ -745,14 +745,14 @@
           "as": "চুপিৰিয়ৰ হ্ৰদ"
         },
         {
-          "en": "Wular Lake",
-          "as": "ৱুলাৰ হ্ৰদ"
+          "en": "Chilika Lake",
+          "as": "চিলিকা হ্ৰদ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Chilika Lake in Odisha is the largest brackish-water lagoon in India. Hence the correct answer is Chilika Lake.",
-        "as": "ওড়িশাৰ চিলিকা হ্ৰদ ভাৰতৰ আটাইতকৈ ডাঙৰ লুণীয়া পানীৰ উপহ্ৰদ। গতিকে সঠিক উত্তৰ চিলিকা হ্ৰদ।"
+        "en": "Chilika Lake in Odisha is the largest brackish-water lagoon in India, while Wular is freshwater, so the answer is Chilika Lake.",
+        "as": "ওড়িশাৰ চিলিকা হ্ৰদ ভাৰতৰ আটাইতকৈ ডাঙৰ লোণা পানীৰ উপহ্ৰদ, আনহাতে ৱুলাৰ মিঠা পানীৰ, গতিকে উত্তৰ চিলিকা হ্ৰদ।"
       }
     },
     {
@@ -763,8 +763,8 @@
       },
       "options": [
         {
-          "en": "96",
-          "as": "96"
+          "en": "72",
+          "as": "72"
         },
         {
           "en": "8",
@@ -775,11 +775,11 @@
           "as": "216"
         },
         {
-          "en": "72",
-          "as": "72"
+          "en": "96",
+          "as": "96"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Two-face cubes lie on the edges, excluding the corners: 12 edges × (n − 2) = 12 × (8 − 2) = 72. Using 12n counts the corners twice, and 6(n − 2)² counts the one-face cubes.",
         "as": "দুটা পৃষ্ঠত ৰঙ থকা ঘনকবোৰ কাষত থাকে, চুকবোৰ বাদ দি: 12 কাষ × (n − 2) = 12 × (8 − 2) = 72। 12n ল'লে চুকবোৰ দুবাৰ গণনা হয়, 6(n − 2)² এ এক পৃষ্ঠৰ ঘনক গণনা কৰে।"
@@ -797,19 +797,19 @@
           "as": "1.22"
         },
         {
-          "en": "1.44",
-          "as": "1.44"
+          "en": "0.22",
+          "as": "0.22"
         },
         {
           "en": "0.6",
           "as": "0.6"
         },
         {
-          "en": "0.22",
-          "as": "0.22"
+          "en": "1.44",
+          "as": "1.44"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Square the relation: sin²θ + cos²θ + 2 sin θ cos θ = 1.2², so 1 + 2 sin θ cos θ = 1.44 and sin θ cos θ = (1.44 − 1)/2 = 0.22. Forgetting that sin²θ + cos²θ = 1 is the trap.",
         "as": "সম্পৰ্কৰ বৰ্গ কৰিলে: sin²θ + cos²θ + 2 sin θ cos θ = 1.2², গতিকে 1 + 2 sin θ cos θ = 1.44 আৰু sin θ cos θ = (1.44 − 1)/2 = 0.22। sin²θ + cos²θ = 1 পাহৰাটো ভুল।"
@@ -831,18 +831,18 @@
           "as": "নিউটন"
         },
         {
-          "en": "Pascal",
-          "as": "পাস্কেল"
-        },
-        {
           "en": "Watt",
           "as": "ৱাট"
+        },
+        {
+          "en": "Pascal",
+          "as": "পাস্কেল"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Power is the rate of doing work and is measured in watts, one joule per second. Hence the correct answer is Watt.",
-        "as": "শক্তি হ'ল কাম কৰাৰ হাৰ আৰু ইয়াক ৱাটত জোখা হয়, এক জুল প্ৰতি ছেকেণ্ড। গতিকে সঠিক উত্তৰ ৱাট।"
+        "en": "Power is work done per unit time, and one joule per second is one watt, so the SI unit of power is the watt.",
+        "as": "ক্ষমতা হ'ল প্ৰতি একক সময়ত কৰা কাম, আৰু প্ৰতি ছেকেণ্ডত এক জুল মানে এক ৱাট, গতিকে ক্ষমতাৰ এছ আই একক ৱাট।"
       }
     },
     {
@@ -857,19 +857,19 @@
           "as": "25% বৃদ্ধি"
         },
         {
-          "en": "20% increase",
-          "as": "20% বৃদ্ধি"
+          "en": "25% decrease",
+          "as": "25% হ্ৰাস"
         },
         {
           "en": "22% increase",
           "as": "22% বৃদ্ধি"
         },
         {
-          "en": "25% decrease",
-          "as": "25% হ্ৰাস"
+          "en": "20% increase",
+          "as": "20% বৃদ্ধি"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "Net factor = 1.25 × 0.80 × 1.20 = 1.2, so the change is 20% increase. Percentage changes multiply; adding them (25 − 20 + 20 = 25%) is the trap and is not the answer.",
         "as": "মুঠ গুণক = 1.25 × 0.80 × 1.20 = 1.2, গতিকে 20% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (25 − 20 + 20 = 25%) ভুল উত্তৰ পোৱা যায়।"
@@ -883,8 +883,8 @@
       },
       "options": [
         {
-          "en": "25% loss",
-          "as": "25% লোকচান"
+          "en": "6.25% loss",
+          "as": "6.25% লোকচান"
         },
         {
           "en": "12.5% loss",
@@ -895,11 +895,11 @@
           "as": "ন লাভ, ন লোকচান"
         },
         {
-          "en": "6.25% loss",
-          "as": "6.25% লোকচান"
+          "en": "25% loss",
+          "as": "25% লোকচান"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Equal selling prices with equal gain and loss per cent always give 6.25% loss, because x²/100 = 25²/100 = 6.25. The two cost prices are ₹1600 and ₹2666.67, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
         "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 6.25% লোকচান দিয়ে, কাৰণ x²/100 = 25²/100 = 6.25। দুটা ক্ৰয়মূল্য ₹1600 আৰু ₹2666.67, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
@@ -913,12 +913,12 @@
       },
       "options": [
         {
-          "en": "VSWI",
-          "as": "VSWI"
-        },
-        {
           "en": "WTXJ",
           "as": "WTXJ"
+        },
+        {
+          "en": "VSWI",
+          "as": "VSWI"
         },
         {
           "en": "XUYK",
@@ -929,11 +929,12 @@
           "as": "URVH"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Comparing GOLD with KSPH, every letter moves 4 place(s) forward in the alphabet. Applying the same shift to ROSE gives VSWI; shifting in the opposite direction is the trap.",
         "as": "GOLD আৰু KSPH তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 4 স্থান আগলৈ যায়। ROSE ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে VSWI পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
-      }
+      },
+      "type": "word_code"
     },
     {
       "id": "hard-reason-number-series-003",
@@ -951,15 +952,15 @@
           "as": "214"
         },
         {
-          "en": "432",
-          "as": "432"
-        },
-        {
           "en": "216",
           "as": "216"
+        },
+        {
+          "en": "432",
+          "as": "432"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "In this series the terms are 1³, 2³, 3³, 4³, 5³, so the next is 6³, so the next term is 216. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
         "as": "এই শৃংখলাত পদবোৰ 1³, 2³, 3³, 4³, 5³, গতিকে পৰৱৰ্তীটো 6³, গতিকে পৰৱৰ্তী পদ 216। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
@@ -977,19 +978,19 @@
           "as": "(√11 + √7)/4"
         },
         {
-          "en": "(√11 − √7)/4",
-          "as": "(√11 − √7)/4"
+          "en": "√11 − √7",
+          "as": "√11 − √7"
         },
         {
           "en": "(√7 − √11)/4",
           "as": "(√7 − √11)/4"
         },
         {
-          "en": "√11 − √7",
-          "as": "√11 − √7"
+          "en": "(√11 − √7)/4",
+          "as": "(√11 − √7)/4"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "Multiply by (√11 − √7)/(√11 − √7): the denominator becomes 11 − 7 = 4, so the value is (√11 − √7)/4. Rationalising with a plus sign leaves the surd in the denominator and is wrong.",
         "as": "(√11 − √7)/(√11 − √7) ৰে পূৰণ কৰিলে হৰ 11 − 7 = 4 হয়, গতিকে মান (√11 − √7)/4। যোগ চিহ্নৰে পৰিমেয় কৰাটো ভুল।"
@@ -1003,12 +1004,12 @@
       },
       "options": [
         {
-          "en": "23.5% increase",
-          "as": "23.5% বৃদ্ধি"
-        },
-        {
           "en": "21.5% increase",
           "as": "21.5% বৃদ্ধি"
+        },
+        {
+          "en": "23.5% increase",
+          "as": "23.5% বৃদ্ধি"
         },
         {
           "en": "33% increase",
@@ -1019,7 +1020,7 @@
           "as": "33% হ্ৰাস"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Net factor = 1.08 × 0.75 × 1.50 = 1.215, so the change is 21.5% increase. Percentage changes multiply; adding them (8 − 25 + 50 = 33%) is the trap and is not the answer.",
         "as": "মুঠ গুণক = 1.08 × 0.75 × 1.50 = 1.215, গতিকে 21.5% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (8 − 25 + 50 = 33%) ভুল উত্তৰ পোৱা যায়।"
@@ -1037,19 +1038,19 @@
           "as": "EXIM বেংক"
         },
         {
-          "en": "State Bank of India",
-          "as": "ভাৰতীয় ষ্টেট বেংক"
+          "en": "Reserve Bank of India",
+          "as": "ভাৰতীয় ৰিজাৰ্ভ বেংক"
         },
         {
           "en": "NABARD",
-          "as": "NABARD"
+          "as": "নাবাৰ্ড"
         },
         {
-          "en": "Reserve Bank of India",
-          "as": "ভাৰতীয় ৰিজাৰ্ভ বেংক"
+          "en": "State Bank of India",
+          "as": "ভাৰতীয় ষ্টেট বেংক"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "The Reserve Bank of India is the central bank and regulator of the banking system. Hence the correct answer is Reserve Bank of India.",
         "as": "ভাৰতীয় ৰিজাৰ্ভ বেংক হ'ল কেন্দ্ৰীয় বেংক আৰু বেংকিং ব্যৱস্থাৰ নিয়ন্ত্ৰক। গতিকে সঠিক উত্তৰ ভাৰতীয় ৰিজাৰ্ভ বেংক।"
@@ -1067,19 +1068,19 @@
           "as": "A"
         },
         {
-          "en": "E",
-          "as": "E"
-        },
-        {
           "en": "B",
           "as": "B"
+        },
+        {
+          "en": "E",
+          "as": "E"
         },
         {
           "en": "C",
           "as": "C"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "The only clockwise arrangement that satisfies every clue is A, E, B, C, D, F. The person opposite D, three seats away, is E.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, E, B, C, D, F। D ৰ তিনিখন আসন দূৰত, অৰ্থাৎ বিপৰীত E বহে।"
@@ -1097,19 +1098,19 @@
           "as": "9"
         },
         {
-          "en": "7",
-          "as": "7"
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "6",
           "as": "6"
         },
         {
-          "en": "8",
-          "as": "8"
+          "en": "7",
+          "as": "7"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "Pure water is neutral with a pH of 7 at 25°C; below 7 is acidic and above 7 is basic. Hence the correct answer is 7.",
         "as": "25°C ত খাটি পানী নিৰপেক্ষ আৰু ইয়াৰ pH 7; 7 তকৈ কম অম্লীয় আৰু 7 তকৈ বেছি ক্ষাৰকীয়। গতিকে সঠিক উত্তৰ 7।"
@@ -1153,26 +1154,26 @@
       },
       "options": [
         {
-          "en": "Mohenjo-daro",
-          "as": "মহেঞ্জোদাৰো"
-        },
-        {
-          "en": "Bodh Gaya",
-          "as": "বোধগয়া"
+          "en": "Lumbini",
+          "as": "লুম্বিনী"
         },
         {
           "en": "Sarnath",
           "as": "সাৰনাথ"
         },
         {
-          "en": "Lothal",
-          "as": "লোথাল"
+          "en": "Bodh Gaya",
+          "as": "বোধগয়া"
+        },
+        {
+          "en": "Kushinagar",
+          "as": "কুশীনগৰ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The first sermon, the Dhammachakkappavattana Sutta, was delivered at Sarnath near Varanasi. Hence the correct answer is Sarnath.",
-        "as": "প্ৰথম ধৰ্মদেশনা ধম্মচক্কপ্পৱত্তন সুত্ত সাৰনাথত, বাৰাণসীৰ ওচৰত দিয়া হৈছিল। গতিকে সঠিক উত্তৰ সাৰনাথ।"
+        "en": "The Buddha preached his first sermon at the deer park in Sarnath, which is why the event is called the Dhammachakkappavattana, so the place is Sarnath.",
+        "as": "বুদ্ধই প্ৰথম ধৰ্মদেশনা সাৰনাথৰ মৃগদাৱত দিছিল, সেয়ে ইয়াক ধৰ্মচক্ৰ প্ৰৱৰ্তন বোলা হয়, গতিকে ঠাই সাৰনাথ।"
       }
     },
     {
@@ -1213,8 +1214,8 @@
       },
       "options": [
         {
-          "en": "24 km West",
-          "as": "24 কিমি পশ্চিম"
+          "en": "24 km East",
+          "as": "24 কিমি পূব"
         },
         {
           "en": "26 km West",
@@ -1225,11 +1226,11 @@
           "as": "25 কিমি দক্ষিণ"
         },
         {
-          "en": "24 km East",
-          "as": "24 কিমি পূব"
+          "en": "24 km West",
+          "as": "24 কিমি পশ্চিম"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Resolve the walk into north-south and east-west components: the final displacement is 24 km east-west and 0 km north-south. The straight distance is √(24² + 0²) = 24 km, so the answer is 24 km West. Simply adding all the distances is the trap.",
         "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 24 কিমি আৰু উত্তৰ-দক্ষিণে 0 কিমি। পোন দূৰত্ব √(24² + 0²) = 24 কিমি, গতিকে উত্তৰ 24 কিমি পশ্চিম। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
@@ -1243,8 +1244,8 @@
       },
       "options": [
         {
-          "en": "Monday",
-          "as": "সোমবাৰ"
+          "en": "Friday",
+          "as": "শুক্ৰবাৰ"
         },
         {
           "en": "Sunday",
@@ -1255,11 +1256,11 @@
           "as": "শনিবাৰ"
         },
         {
-          "en": "Friday",
-          "as": "শুক্ৰবাৰ"
+          "en": "Monday",
+          "as": "সোমবাৰ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "From 29 February 2024 to 28 February 2025 the number of odd days decides the weekday. Counting the leap year correctly gives Friday. The answer is Friday; counting February as 28 days in a leap year is the trap.",
         "as": "29 February 2024 ৰ পৰা 28 February 2025 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে শুক্ৰবাৰ পোৱা যায়। উত্তৰ শুক্ৰবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
@@ -1277,22 +1278,22 @@
           "as": "য়েন"
         },
         {
-          "en": "US Dollar",
-          "as": "আমেৰিকান ডলাৰ"
-        },
-        {
           "en": "Taka",
           "as": "টকা"
+        },
+        {
+          "en": "US Dollar",
+          "as": "আমেৰিকান ডলাৰ"
         },
         {
           "en": "Pound Sterling",
           "as": "পাউণ্ড ষ্টাৰ্লিং"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The Bangladeshi taka is the currency of Bangladesh. Hence the correct answer is Taka.",
-        "as": "বাংলাদেশী টকা বাংলাদেশৰ মুদ্ৰা। গতিকে সঠিক উত্তৰ টকা।"
+        "en": "The currency of Bangladesh is the taka, which replaced the Pakistani rupee after independence in 1972, so the answer is the taka.",
+        "as": "বাংলাদেশৰ মুদ্ৰা টকা, যি 1972 চনত স্বাধীনতাৰ পিছত পাকিস্তানী ৰুপীৰ ঠাইত চলিবলৈ ধৰিছিল, গতিকে উত্তৰ টকা।"
       }
     },
     {
@@ -1303,23 +1304,23 @@
       },
       "options": [
         {
-          "en": "7",
-          "as": "7"
+          "en": "11",
+          "as": "11"
         },
         {
           "en": "5",
           "as": "5"
         },
         {
-          "en": "11",
-          "as": "11"
+          "en": "7",
+          "as": "7"
         },
         {
           "en": "9",
           "as": "9"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Square the given relation: (x + 1/x)² = x² + 2 + 1/x², so x² + 1/x² = 3² − 2 = 7. Forgetting to subtract the middle term 2 is the trap.",
         "as": "দিয়া সম্পৰ্কৰ বৰ্গ কৰিলে: (x + 1/x)² = x² + 2 + 1/x², গতিকে x² + 1/x² = 3² − 2 = 7। মাজৰ পদ 2 নবিয়োগ কৰাটো ভুল।"
@@ -1333,8 +1334,8 @@
       },
       "options": [
         {
-          "en": "9 km North",
-          "as": "9 কিমি উত্তৰ"
+          "en": "11 km North",
+          "as": "11 কিমি উত্তৰ"
         },
         {
           "en": "9 km South",
@@ -1345,11 +1346,11 @@
           "as": "10 কিমি দক্ষিণ"
         },
         {
-          "en": "11 km North",
-          "as": "11 কিমি উত্তৰ"
+          "en": "9 km North",
+          "as": "9 কিমি উত্তৰ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 9 km north-south. The straight distance is √(0² + 9²) = 9 km, so the answer is 9 km North. Simply adding all the distances is the trap.",
         "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 9 কিমি। পোন দূৰত্ব √(0² + 9²) = 9 কিমি, গতিকে উত্তৰ 9 কিমি উত্তৰ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
@@ -1397,19 +1398,19 @@
           "as": "32 কিমি দক্ষিণ"
         },
         {
-          "en": "31 km West",
-          "as": "31 কিমি পশ্চিম"
+          "en": "31 km East",
+          "as": "31 কিমি পূব"
         },
         {
           "en": "33 km East",
           "as": "33 কিমি পূব"
         },
         {
-          "en": "31 km East",
-          "as": "31 কিমি পূব"
+          "en": "31 km West",
+          "as": "31 কিমি পশ্চিম"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Resolve the walk into north-south and east-west components: the final displacement is 31 km east-west and 0 km north-south. The straight distance is √(31² + 0²) = 31 km, so the answer is 31 km East. Simply adding all the distances is the trap.",
         "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 31 কিমি আৰু উত্তৰ-দক্ষিণে 0 কিমি। পোন দূৰত্ব √(31² + 0²) = 31 কিমি, গতিকে উত্তৰ 31 কিমি পূব। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
@@ -1423,23 +1424,23 @@
       },
       "options": [
         {
-          "en": "Only conclusion I follows",
-          "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+          "en": "Neither conclusion I nor II follows",
+          "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
         },
         {
           "en": "Both conclusions I and II follow",
           "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
         },
         {
-          "en": "Neither conclusion I nor II follows",
-          "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+          "en": "Only conclusion I follows",
+          "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
         },
         {
           "en": "Only conclusion II follows",
           "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Only conclusion I follows. Conclusion I is the valid conversion of 'No cats are dogs'. Conclusion II wrongly makes every animal a cat, which the statements do not say.",
         "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে। সিদ্ধান্ত I 'কোনো মেকুৰী কুকুৰ নহয়' ৰ বৈধ পৰিৱৰ্তন। সিদ্ধান্ত II য়ে ভুলকৈ প্ৰতিটো প্ৰাণীক মেকুৰী কৰে, যি বিবৃতিত নাই।"
@@ -1483,8 +1484,8 @@
       },
       "options": [
         {
-          "en": "345",
-          "as": "345"
+          "en": "15",
+          "as": "15"
         },
         {
           "en": "7.5",
@@ -1495,11 +1496,11 @@
           "as": "45"
         },
         {
-          "en": "15",
-          "as": "15"
+          "en": "345",
+          "as": "345"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Hour hand = 30 × 6 + 0.5 × 30 = 195 degrees from 12; minute hand = 6 × 30 = 180 degrees. Their difference is 15 degrees, so the angle is 15 degrees. Taking the reflex angle instead of the smaller one is the trap.",
         "as": "ঘণ্টাৰ কাঁটা = 30 × 6 + 0.5 × 30 = 195 ডিগ্ৰী; মিনিটৰ কাঁটা = 6 × 30 = 180 ডিগ্ৰী। পাৰ্থক্য 15 ডিগ্ৰী, গতিকে কোণ 15 ডিগ্ৰী। সৰু কোণৰ সলনি প্ৰতিবিম্ব কোণ লোৱাটো ভুল।"
@@ -1513,12 +1514,12 @@
       },
       "options": [
         {
-          "en": "500",
-          "as": "500"
-        },
-        {
           "en": "250",
           "as": "250"
+        },
+        {
+          "en": "500",
+          "as": "500"
         },
         {
           "en": "1000",
@@ -1529,7 +1530,7 @@
           "as": "2500"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "For 2 years, CI − SI = P(r/100)² = 12500 × (20/100)² = 500. The trap is to use P × r/100, which gives one year's interest instead.",
         "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 12500 × (20/100)² = 500। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
@@ -1551,18 +1552,18 @@
           "as": "নিউটন"
         },
         {
-          "en": "Hertz",
-          "as": "হাৰ্টজ"
-        },
-        {
           "en": "Pascal",
           "as": "পাস্কেল"
+        },
+        {
+          "en": "Hertz",
+          "as": "হাৰ্টজ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Pressure is force per unit area and its SI unit is the pascal, equal to one newton per square metre. Hence the correct answer is Pascal.",
-        "as": "চাপ হ'ল একক কালিৰ বল আৰু ইয়াৰ SI একক পাস্কেল, এক নিউটন প্ৰতি বৰ্গমিটাৰ। গতিকে সঠিক উত্তৰ পাস্কেল।"
+        "en": "Pressure is force per unit area, and one newton per square metre is one pascal, so the SI unit of pressure is the pascal.",
+        "as": "চাপ হ'ল প্ৰতি একক কালিত প্ৰয়োগ হোৱা বল, আৰু প্ৰতি বৰ্গমিটাৰত এক নিউটন মানে এক পাস্কেল, গতিকে চাপৰ একক পাস্কেল।"
       }
     },
     {
@@ -1573,16 +1574,16 @@
       },
       "options": [
         {
-          "en": "Todar Mal",
-          "as": "টোডৰ মল"
+          "en": "Lord Wellesley",
+          "as": "লৰ্ড ৱেলছলী"
         },
         {
-          "en": "Ashoka",
-          "as": "অশোক"
+          "en": "Warren Hastings",
+          "as": "ৱাৰেন হেষ্টিংছ"
         },
         {
-          "en": "Kautilya",
-          "as": "কৌটিল্য"
+          "en": "Lord Curzon",
+          "as": "লৰ্ড কাৰ্জন"
         },
         {
           "en": "Lord Cornwallis",
@@ -1603,12 +1604,12 @@
       },
       "options": [
         {
-          "en": "Ammeter",
-          "as": "এমিটাৰ"
-        },
-        {
           "en": "Voltmeter",
           "as": "ভল্টমিটাৰ"
+        },
+        {
+          "en": "Ammeter",
+          "as": "এমিটাৰ"
         },
         {
           "en": "Thermometer",
@@ -1619,7 +1620,7 @@
           "as": "বাৰমিটাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "A voltmeter is connected in parallel across two points to measure potential difference. Hence the correct answer is Voltmeter.",
         "as": "ভল্টমিটাৰ দুটা বিন্দুৰ মাজত সমান্তৰালভাৱে সংযোগ কৰি বিভৱ পাৰ্থক্য জোখা হয়। গতিকে সঠিক উত্তৰ ভল্টমিটাৰ।"
@@ -1629,30 +1630,30 @@
       "id": "hard-ga-economy-008",
       "q": {
         "en": "The Goods and Services Tax came into force on which date?",
-        "as": "সামগ্ৰী আৰু সেৱা কৰ (GST) কোনটো তাৰিখত কাৰ্যকৰী হৈছিল?"
+        "as": "সামগ্ৰী আৰু সেৱা কৰ (জিএছটি) কেতিয়া প্ৰৱৰ্তন হৈছিল?"
       },
       "options": [
+        {
+          "en": "1 April 2016",
+          "as": "1 এপ্ৰিল 2016"
+        },
         {
           "en": "1 July 2017",
           "as": "1 জুলাই 2017"
         },
         {
-          "en": "1949",
-          "as": "1949"
+          "en": "1 April 2017",
+          "as": "1 এপ্ৰিল 2017"
         },
         {
-          "en": "1950",
-          "as": "1950"
-        },
-        {
-          "en": "1951",
-          "as": "1951"
+          "en": "1 January 2018",
+          "as": "1 জানুৱাৰী 2018"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "GST was launched at a midnight session of Parliament on 1 July 2017. Hence the correct answer is 1 July 2017.",
-        "as": "GST 2017 চনৰ 1 জুলাইত সংসদৰ মাজনিশা অধিৱেশনত আৰম্ভ কৰা হৈছিল। গতিকে সঠিক উত্তৰ 1 জুলাই 2017।"
+        "en": "The Goods and Services Tax replaced a dozen central and State taxes when it came into force on 1 July 2017, so the date is 1 July 2017.",
+        "as": "সামগ্ৰী আৰু সেৱা কৰে 1 জুলাই 2017 ত কাৰ্যকৰী হৈ বহু কেন্দ্ৰীয় আৰু ৰাজ্যিক কৰৰ ঠাই লৈছিল, গতিকে তাৰিখ 1 জুলাই 2017।"
       }
     },
     {
@@ -1663,23 +1664,23 @@
       },
       "options": [
         {
-          "en": "Fiction",
-          "as": "কল্পকাহিনী"
+          "en": "Lifetime achievement in cinema",
+          "as": "চিনেমাত জীৱনজোৰা অৱদান"
         },
         {
-          "en": "New York",
-          "as": "নিউয়ৰ্ক"
-        },
-        {
-          "en": "Supersonic cruise missile",
-          "as": "চুপাৰছনিক ক্ৰুজ ক্ষেপণাস্ত্ৰ"
+          "en": "Coaching in sports",
+          "as": "ক্ৰীড়াত প্ৰশিক্ষণ"
         },
         {
           "en": "Outstanding sports performance",
           "as": "অসাধাৰণ ক্ৰীড়া প্ৰদৰ্শন"
+        },
+        {
+          "en": "Bravery in civilian life",
+          "as": "সামৰিক পৰিসৰৰ বাহিৰত সাহসিকতা"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "The Arjuna Award recognises outstanding performance in sports at the national level. Hence the correct answer is Outstanding sports performance.",
         "as": "অৰ্জুন বঁটাই ৰাষ্ট্ৰীয় পৰ্যায়ত ক্ৰীড়াত অসাধাৰণ প্ৰদৰ্শনক স্বীকৃতি দিয়ে। গতিকে সঠিক উত্তৰ অসাধাৰণ ক্ৰীড়া প্ৰদৰ্শন।"
@@ -1693,8 +1694,8 @@
       },
       "options": [
         {
-          "en": "wife",
-          "as": "পত্নী"
+          "en": "daughter",
+          "as": "জীয়েক"
         },
         {
           "en": "sister",
@@ -1705,11 +1706,11 @@
           "as": "মাক"
         },
         {
-          "en": "daughter",
-          "as": "জীয়েক"
+          "en": "wife",
+          "as": "পত্নী"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is wife. The other options would need a link the statements do not provide.",
         "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক পত্নী। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
@@ -1723,12 +1724,12 @@
       },
       "options": [
         {
-          "en": "Australia",
-          "as": "অষ্ট্ৰেলিয়া"
-        },
-        {
           "en": "United States of America",
           "as": "আমেৰিকা যুক্তৰাষ্ট্ৰ"
+        },
+        {
+          "en": "Australia",
+          "as": "অষ্ট্ৰেলিয়া"
         },
         {
           "en": "United Kingdom",
@@ -1739,7 +1740,7 @@
           "as": "আয়াৰলেণ্ড"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Fundamental Rights and judicial review are modelled on the Constitution of the United States. Hence the correct answer is United States of America.",
         "as": "মৌলিক অধিকাৰ আৰু ন্যায়িক পুনৰীক্ষণ আমেৰিকা যুক্তৰাষ্ট্ৰৰ সংবিধানৰ আৰ্হিত গঢ়া। গতিকে সঠিক উত্তৰ আমেৰিকা যুক্তৰাষ্ট্ৰ।"
@@ -1757,19 +1758,19 @@
           "as": "দেওবাৰ"
         },
         {
-          "en": "Friday",
-          "as": "শুক্ৰবাৰ"
-        },
-        {
           "en": "Thursday",
           "as": "বৃহস্পতিবাৰ"
+        },
+        {
+          "en": "Friday",
+          "as": "শুক্ৰবাৰ"
         },
         {
           "en": "Saturday",
           "as": "শনিবাৰ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
         "en": "From 15 August 2023 to 15 August 2024 the number of odd days decides the weekday. Counting the leap year correctly gives Thursday. The answer is Thursday; counting February as 28 days in a leap year is the trap.",
         "as": "15 August 2023 ৰ পৰা 15 August 2024 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে বৃহস্পতিবাৰ পোৱা যায়। উত্তৰ বৃহস্পতিবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
@@ -1783,23 +1784,23 @@
       },
       "options": [
         {
-          "en": "Wholesale Price Index",
-          "as": "পাইকাৰী মূল্য সূচকাংক"
+          "en": "Index of Industrial Production",
+          "as": "শিল্প উৎপাদন সূচকাংক"
         },
         {
           "en": "Human Development Index",
           "as": "মানৱ উন্নয়ন সূচকাংক"
         },
         {
-          "en": "Index of Industrial Production",
-          "as": "শিল্প উৎপাদন সূচকাংক"
+          "en": "Wholesale Price Index",
+          "as": "পাইকাৰী মূল্য সূচকাংক"
         },
         {
           "en": "Consumer Price Index",
           "as": "গ্ৰাহক মূল্য সূচকাংক"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Wholesale inflation is measured by the Wholesale Price Index, released by the commerce ministry. Hence the correct answer is Wholesale Price Index.",
         "as": "পাইকাৰী মূল্যস্ফীতি পাইকাৰী মূল্য সূচকাংকেৰে জোখা হয়, যি বাণিজ্য মন্ত্ৰালয়ে প্ৰকাশ কৰে। গতিকে সঠিক উত্তৰ পাইকাৰী মূল্য সূচকাংক।"
@@ -1813,23 +1814,23 @@
       },
       "options": [
         {
-          "en": "Bodh Gaya",
-          "as": "বোধগয়া"
+          "en": "Delhi",
+          "as": "দিল্লী"
         },
         {
-          "en": "Lothal",
-          "as": "লোথাল"
+          "en": "Kanpur",
+          "as": "কানপুৰ"
+        },
+        {
+          "en": "Jhansi",
+          "as": "ঝাঁসী"
         },
         {
           "en": "Meerut",
           "as": "মিৰাট"
-        },
-        {
-          "en": "Mohenjo-daro",
-          "as": "মহেঞ্জোদাৰো"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
         "en": "The revolt began at Meerut on 10 May 1857 and then spread to Delhi and other regions. Hence the correct answer is Meerut.",
         "as": "বিদ্ৰোহ 1857 চনৰ 10 মে'ত মিৰাটত আৰম্ভ হৈ দিল্লী আৰু আন অঞ্চললৈ বিয়পি পৰিছিল। গতিকে সঠিক উত্তৰ মিৰাট।"
@@ -1843,12 +1844,12 @@
       },
       "options": [
         {
-          "en": "Newton's second law",
-          "as": "নিউটনৰ দ্বিতীয় নিয়ম"
-        },
-        {
           "en": "Newton's third law",
           "as": "নিউটনৰ তৃতীয় নিয়ম"
+        },
+        {
+          "en": "Newton's second law",
+          "as": "নিউটনৰ দ্বিতীয় নিয়ম"
         },
         {
           "en": "Law of gravitation",
@@ -1859,7 +1860,7 @@
           "as": "নিউটনৰ প্ৰথম নিয়ম"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Newton's third law says that forces always occur in equal and opposite pairs. Hence the correct answer is Newton's third law.",
         "as": "নিউটনৰ তৃতীয় নিয়মে কয় যে বল সদায় সমান আৰু বিপৰীত যোৰত হয়। গতিকে সঠিক উত্তৰ নিউটনৰ তৃতীয় নিয়ম।"
@@ -1873,12 +1874,12 @@
       },
       "options": [
         {
-          "en": "21",
-          "as": "21"
-        },
-        {
           "en": "10.5",
           "as": "10.5"
+        },
+        {
+          "en": "21",
+          "as": "21"
         },
         {
           "en": "27",
@@ -1889,7 +1890,7 @@
           "as": "42"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/6 + 1/14 − 1/7, so A = 1/21 per day and A alone takes 21 days. Treating 6 + 7 + 14 as the answer ignores that each worker appears twice.",
         "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/6 + 1/14 − 1/7, গতিকে A = দিনে 1/21 আৰু অকলে 21 দিন লাগে। 6 + 7 + 14 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
@@ -1963,8 +1964,8 @@
       },
       "options": [
         {
-          "en": "Arabian Sea",
-          "as": "আৰব সাগৰ"
+          "en": "Red Sea",
+          "as": "লোহিত সাগৰ"
         },
         {
           "en": "Caspian Sea",
@@ -1975,14 +1976,14 @@
           "as": "মৃত সাগৰ"
         },
         {
-          "en": "Red Sea",
-          "as": "লোহিত সাগৰ"
+          "en": "Arabian Sea",
+          "as": "আৰব সাগৰ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The Suez Canal links the Mediterranean Sea with the Red Sea through Egypt. Hence the correct answer is Red Sea.",
-        "as": "ছুৱেজ খালে মিচৰৰ মাজেৰে ভূমধ্য সাগৰক লোহিত সাগৰৰ সৈতে সংযোগ কৰে। গতিকে সঠিক উত্তৰ লোহিত সাগৰ।"
+        "en": "The Suez Canal joins the Mediterranean Sea to the Red Sea, cutting the sea route to Asia, so the sea is the Red Sea.",
+        "as": "ছুৱেজ খালে ভূমধ্য সাগৰক ৰঙা সাগৰৰ সৈতে সংযোগ কৰে, যাৰ ফলত এছিয়ালৈ সাগৰীয় পথ চুটি হয়, গতিকে সাগৰ ৰঙা সাগৰ।"
       }
     },
     {
@@ -1993,12 +1994,12 @@
       },
       "options": [
         {
-          "en": "850",
-          "as": "850"
-        },
-        {
           "en": "1700",
           "as": "1700"
+        },
+        {
+          "en": "850",
+          "as": "850"
         },
         {
           "en": "848",
@@ -2009,7 +2010,7 @@
           "as": "852"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "In this series each term is 3 × the previous term + 1, so the next term is 850. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
         "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 3 গুণ + 1, গতিকে পৰৱৰ্তী পদ 850। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
@@ -2053,16 +2054,16 @@
       },
       "options": [
         {
-          "en": "Kautilya",
-          "as": "কৌটিল্য"
+          "en": "Gopal Krishna Gokhale",
+          "as": "গোপাল কৃষ্ণ গোখলে"
         },
         {
-          "en": "Ashoka",
-          "as": "অশোক"
+          "en": "Lala Lajpat Rai",
+          "as": "লালা লাজপত ৰায়"
         },
         {
-          "en": "Todar Mal",
-          "as": "টোডৰ মল"
+          "en": "Bipin Chandra Pal",
+          "as": "বিপিন চন্দ্ৰ পাল"
         },
         {
           "en": "Bal Gangadhar Tilak",
@@ -2083,23 +2084,23 @@
       },
       "options": [
         {
-          "en": "30",
-          "as": "30"
+          "en": "15",
+          "as": "15"
         },
         {
           "en": "10",
           "as": "10"
         },
         {
-          "en": "15",
-          "as": "15"
+          "en": "30",
+          "as": "30"
         },
         {
           "en": "20",
           "as": "20"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Downstream time = 60/(b + 5) and upstream time = 60/(b − 5); their sum is 9. Solving gives b = 15 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
         "as": "সোঁতৰ দিশত সময় = 60/(b + 5) আৰু বিপৰীত দিশত 60/(b − 5); যোগফল 9। সমাধান কৰিলে b = 15 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
@@ -2113,23 +2114,23 @@
       },
       "options": [
         {
-          "en": "Kautilya",
-          "as": "কৌটিল্য"
-        },
-        {
-          "en": "Ashoka",
-          "as": "অশোক"
+          "en": "Lord Minto",
+          "as": "লৰ্ড মিণ্টো"
         },
         {
           "en": "Lord Curzon",
           "as": "লৰ্ড কাৰ্জন"
         },
         {
-          "en": "Todar Mal",
-          "as": "টোডৰ মল"
+          "en": "Lord Hardinge",
+          "as": "লৰ্ড হাৰ্ডিং"
+        },
+        {
+          "en": "Lord Ripon",
+          "as": "লৰ্ড ৰিপন"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
         "en": "Lord Curzon announced the Partition of Bengal in 1905, which was withdrawn in 1911. Hence the correct answer is Lord Curzon.",
         "as": "লৰ্ড কাৰ্জনে 1905 চনত বংগ বিভাজন ঘোষণা কৰিছিল, যি 1911 চনত প্ৰত্যাহাৰ কৰা হয়। গতিকে সঠিক উত্তৰ লৰ্ড কাৰ্জন।"
@@ -2177,19 +2178,19 @@
           "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
         },
         {
-          "en": "Only conclusion I follows",
-          "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
+          "en": "Neither conclusion I nor II follows",
+          "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
         },
         {
           "en": "Both conclusions I and II follow",
           "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
         },
         {
-          "en": "Neither conclusion I nor II follows",
-          "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+          "en": "Only conclusion I follows",
+          "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "Only conclusion I follows. Pens are tools and no tool is a toy, so no pen is a toy: conclusion I holds. Conclusion II reverses the subset relation and fails.",
         "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে। কলম সঁজুলি আৰু কোনো সঁজুলি খেলনা নহয়, গতিকে কোনো কলম খেলনা নহয়: সিদ্ধান্ত I সত্য। সিদ্ধান্ত II য়ে উপগোটৰ সম্পৰ্ক ওলোটা কৰে, গতিকে ভুল।"
@@ -2203,8 +2204,8 @@
       },
       "options": [
         {
-          "en": "15% loss",
-          "as": "15% লোকচান"
+          "en": "2.25% loss",
+          "as": "2.25% লোকচান"
         },
         {
           "en": "7.5% loss",
@@ -2215,11 +2216,11 @@
           "as": "ন লাভ, ন লোকচান"
         },
         {
-          "en": "2.25% loss",
-          "as": "2.25% লোকচান"
+          "en": "15% loss",
+          "as": "15% লোকচান"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Equal selling prices with equal gain and loss per cent always give 2.25% loss, because x²/100 = 15²/100 = 2.25. The two cost prices are ₹973.91 and ₹1317.65, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
         "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 2.25% লোকচান দিয়ে, কাৰণ x²/100 = 15²/100 = 2.25। দুটা ক্ৰয়মূল্য ₹973.91 আৰু ₹1317.65, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
@@ -2251,8 +2252,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Mahavira is regarded as the 24th and last Tirthankara of Jainism. Hence the correct answer is Jainism.",
-        "as": "মহাবীৰক জৈন ধৰ্মৰ 24 সংখ্যক আৰু শেষ তীৰ্থংকৰ বুলি গণ্য কৰা হয়। গতিকে সঠিক উত্তৰ জৈন ধৰ্ম।"
+        "en": "Mahavira was the twenty-fourth and last Tirthankara of Jainism, so the religion whose last Tirthankara he was is Jainism.",
+        "as": "মহাবীৰ জৈন ধৰ্মৰ চৌবিশতম তথা শেষ তীৰ্থংকৰ আছিল, গতিকে তেওঁ যি ধৰ্মৰ শেষ তীৰ্থংকৰ সেই ধৰ্মটো জৈন ধৰ্ম।"
       }
     },
     {
@@ -2263,23 +2264,23 @@
       },
       "options": [
         {
-          "en": "0  2  4  13  15",
-          "as": "0  2  4  13  15"
+          "en": "3  8  5  10  7",
+          "as": "3  8  5  10  7"
         },
         {
           "en": "15  13  4  2  0",
           "as": "15  13  4  2  0"
         },
         {
-          "en": "3  8  5  10  7",
-          "as": "3  8  5  10  7"
+          "en": "0  2  4  13  15",
+          "as": "0  2  4  13  15"
         },
         {
           "en": "1  3  5  14  16",
           "as": "1  3  5  14  16"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Applying the rule step by step to 3, 8, 5, 10, 7 gives add 5 to every even number and subtract 3 from every odd number, then arrange ascending. The output is 0  2  4  13  15. Skipping the reversal, or ordering before the arithmetic, is the trap.",
         "as": "3, 8, 5, 10, 7 ত নিয়মটো এটা এটা পদক্ষেপে প্ৰয়োগ কৰিলে প্ৰতিটো যুগ্ম সংখ্যাক 5 যোগ আৰু অযুগ্ম সংখ্যাক 3 বিয়োগ কৰি ঊৰ্ধ্ব ক্ৰমত সজাই পোৱা যায়। আউটপুট 0  2  4  13  15। ক্ৰম ওলোটা নকৰা বা প্ৰথমে সজোৱাটো ভুল।"
@@ -2293,23 +2294,23 @@
       },
       "options": [
         {
+          "en": "Finance Secretary",
+          "as": "বিত্ত সচিব"
+        },
+        {
+          "en": "Vice-Chairperson of NITI Aayog",
+          "as": "নীতি আয়োগৰ উপাধ্যক্ষ"
+        },
+        {
+          "en": "Chairperson of SEBI",
+          "as": "ছেবিৰ অধ্যক্ষ"
+        },
+        {
           "en": "RBI Governor",
           "as": "ভাৰতীয় ৰিজাৰ্ভ বেংকৰ গৱৰ্ণৰ"
-        },
-        {
-          "en": "Union Finance Ministry",
-          "as": "কেন্দ্ৰীয় বিত্ত মন্ত্ৰালয়"
-        },
-        {
-          "en": "M.S. Swaminathan",
-          "as": "এম.এছ. স্বামীনাথন"
-        },
-        {
-          "en": "Verghese Kurien",
-          "as": "ভাৰ্গিজ কুৰিয়েন"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "The Monetary Policy Committee has six members and is chaired by the RBI Governor. Hence the correct answer is RBI Governor.",
         "as": "মুদ্ৰা নীতি সমিতিত ছয়জন সদস্য আছে আৰু ইয়াৰ অধ্যক্ষতা RBI গৱৰ্ণৰে কৰে। গতিকে সঠিক উত্তৰ ভাৰতীয় ৰিজাৰ্ভ বেংকৰ গৱৰ্ণৰ।"
@@ -2323,8 +2324,8 @@
       },
       "options": [
         {
-          "en": "Suez Canal",
-          "as": "ছুৱেজ খাল"
+          "en": "Panama Canal",
+          "as": "পানামা খাল"
         },
         {
           "en": "Strait of Malacca",
@@ -2335,11 +2336,11 @@
           "as": "জিব্ৰাল্টাৰ জলসন্ধি"
         },
         {
-          "en": "Panama Canal",
-          "as": "পানামা খাল"
+          "en": "Suez Canal",
+          "as": "ছুৱেজ খাল"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "The Panama Canal cuts through the Isthmus of Panama to join the Atlantic and Pacific. Hence the correct answer is Panama Canal.",
         "as": "পানামা খালে পানামা সংকীৰ্ণ ভূমিখণ্ডৰ মাজেৰে আটলাণ্টিক আৰু প্ৰশান্তক সংযোগ কৰে। গতিকে সঠিক উত্তৰ পানামা খাল।"
@@ -2353,12 +2354,12 @@
       },
       "options": [
         {
-          "en": "1526",
-          "as": "1526"
-        },
-        {
           "en": "1674",
           "as": "1674"
+        },
+        {
+          "en": "1526",
+          "as": "1526"
         },
         {
           "en": "1757",
@@ -2369,7 +2370,7 @@
           "as": "1764"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Babur defeated Ibrahim Lodi at the first Battle of Panipat in 1526, founding the Mughal empire. Hence the correct answer is 1526.",
         "as": "বাবৰে 1526 চনত পানীপথৰ প্ৰথম যুদ্ধত ইব্ৰাহিম লোদীক পৰাজিত কৰি মোগল সাম্ৰাজ্য প্ৰতিষ্ঠা কৰিছিল। গতিকে সঠিক উত্তৰ 1526।"
@@ -2387,23 +2388,24 @@
           "as": "DRIB"
         },
         {
-          "en": "ESJC",
-          "as": "ESJC"
-        },
-        {
           "en": "GULE",
           "as": "GULE"
+        },
+        {
+          "en": "ESJC",
+          "as": "ESJC"
         },
         {
           "en": "FTKD",
           "as": "FTKD"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "The word is first reversed and then each letter is moved 1 place(s) forward: FISH → HSIF → ITJG. Applying the same rule to BIRD gives ESJC. Applying the shift without reversing, or reversing without the shift, gives a wrong code.",
         "as": "প্ৰথমে শব্দটো ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ 1 স্থান আগলৈ ঠেলি দিয়া হয়: FISH → HSIF → ITJG। BIRD ত সেই একে নিয়ম প্ৰয়োগ কৰিলে ESJC পোৱা যায়। ওলোটা নকৰি কেৱল ঠেলি দিয়া বা ঠেলি নিদিয়া ওলোটা কৰাটো ভুল।"
-      }
+      },
+      "type": "word_code"
     },
     {
       "id": "hard-reason-floor-puzzle-015",
@@ -2443,12 +2445,12 @@
       },
       "options": [
         {
-          "en": "216",
-          "as": "216"
-        },
-        {
           "en": "108",
           "as": "108"
+        },
+        {
+          "en": "216",
+          "as": "216"
         },
         {
           "en": "113",
@@ -2459,7 +2461,7 @@
           "as": "111"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Net rate = 1/18 + 1/27 − 1/12 = 1/108 of the tank per minute, so the tank fills in 108 minutes. Adding all three rates without subtracting the outlet is the trap.",
         "as": "মুঠ হাৰ = 1/18 + 1/27 − 1/12 = প্ৰতি মিনিটত টেংকৰ 1/108, গতিকে টেংক 108 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
@@ -2511,15 +2513,15 @@
           "as": "37 : 27"
         },
         {
-          "en": "40 : 120",
-          "as": "40 : 120"
-        },
-        {
           "en": "27 : 37",
           "as": "27 : 37"
+        },
+        {
+          "en": "40 : 120",
+          "as": "40 : 120"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "Milk left = 160 × (120/160)^3 = 67.5 litres, so water = 160 − 67.5 = 92.5 litres and the ratio is 27 : 37. Comparing with the original ratio, or with n : m, ignores the compounding of the replacement.",
         "as": "থকা গাখীৰ = 160 × (120/160)^3 = 67.5 লিটাৰ, গতিকে পানী = 160 − 67.5 = 92.5 লিটাৰ আৰু অনুপাত 27 : 37। মূল অনুপাত বা n : m ৰ লগত তুলনা কৰাটো ভুল।"
@@ -2533,26 +2535,26 @@
       },
       "options": [
         {
-          "en": "Mitochondria",
-          "as": "মাইট'কণ্ড্ৰিয়া"
+          "en": "Medulla oblongata",
+          "as": "মেডুলা অৱলংগাটা"
         },
         {
-          "en": "Liver",
-          "as": "যকৃত"
+          "en": "Hypothalamus",
+          "as": "হাইপোথেলামাছ"
+        },
+        {
+          "en": "Cerebrum",
+          "as": "চেৰিব্ৰাম"
         },
         {
           "en": "Cerebellum",
           "as": "চেৰেবেলাম"
-        },
-        {
-          "en": "Pancreas",
-          "as": "অগ্ন্যাশয়"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The cerebellum coordinates voluntary movements and maintains balance. Hence the correct answer is Cerebellum.",
-        "as": "চেৰেবেলামে স্বেচ্ছাকৃত চলন সমন্বয় কৰে আৰু ভাৰসাম্য ৰক্ষা কৰে। গতিকে সঠিক উত্তৰ চেৰেবেলাম।"
+        "en": "The cerebellum at the back of the brain coordinates posture, balance and smooth movement, so the part of the brain is the cerebellum.",
+        "as": "মগজুৰ পিছফালে থকা চেৰিবেলামে ভংগীমা, ভাৰসাম্য আৰু মসৃণ চলাচল নিয়ন্ত্ৰণ কৰে, গতিকে মগজুৰ অংশটো চেৰিবেলাম।"
       }
     },
     {
@@ -2593,12 +2595,12 @@
       },
       "options": [
         {
-          "en": "24",
-          "as": "24"
-        },
-        {
           "en": "12",
           "as": "12"
+        },
+        {
+          "en": "24",
+          "as": "24"
         },
         {
           "en": "9",
@@ -2609,7 +2611,7 @@
           "as": "48"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Distance to cover = train + platform = 150 + 250 = 400 m. Speed = 60 × 5/18 = 16.67 m/s, so time = 400 ÷ 16.67 = 24 seconds. Using only the train length is the trap.",
         "as": "পাৰ হ'বলগীয়া দূৰত্ব = ৰে'ল + প্লেটফৰ্ম = 150 + 250 = 400 মিটাৰ। বেগ = 60 × 5/18 = 16.67 m/s, গতিকে সময় = 400 ÷ 16.67 = 24 ছেকেণ্ড। কেৱল ৰে'লৰ দৈৰ্ঘ্য লোৱাটো ভুল।"
@@ -2631,18 +2633,18 @@
           "as": "232.5"
         },
         {
-          "en": "310",
-          "as": "310"
-        },
-        {
           "en": "155",
           "as": "155"
+        },
+        {
+          "en": "310",
+          "as": "310"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "For 3 years, CI − SI = P(r/100)²(3 + r/100) = 5000 × (10/100)² × (3 + 10/100) = 155.",
-        "as": "3 বছৰৰ বাবে CI − SI = P(r/100)²(3 + r/100) = 5000 × (10/100)² × (3 + 10/100) = 155।"
+        "en": "Compound interest on 5000 at 10 per cent for three years is 1655 and simple interest is 1500, so the difference works out to 155.",
+        "as": "5000 টকাৰ 10 শতাংশ হাৰে তিনি বছৰত চক্ৰবৃদ্ধি সুত 1655 আৰু সৰল সুত 1500 হয়, গতিকে পাৰ্থক্যটো 155 পোৱা যায়।"
       }
     },
     {
@@ -2683,23 +2685,23 @@
       },
       "options": [
         {
-          "en": "Suez Canal",
-          "as": "ছুৱেজ খাল"
+          "en": "Strait of Gibraltar",
+          "as": "জিব্ৰাল্টাৰ জলসন্ধি"
         },
         {
           "en": "Panama Canal",
           "as": "পানামা খাল"
         },
         {
-          "en": "Strait of Gibraltar",
-          "as": "জিব্ৰাল্টাৰ জলসন্ধি"
+          "en": "Suez Canal",
+          "as": "ছুৱেজ খাল"
         },
         {
           "en": "Strait of Malacca",
           "as": "মালাক্কা জলসন্ধি"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "The Strait of Gibraltar separates Europe from Africa and links the Mediterranean to the Atlantic. Hence the correct answer is Strait of Gibraltar.",
         "as": "জিব্ৰাল্টাৰ জলসন্ধিয়ে ইউৰোপক আফ্ৰিকাৰ পৰা পৃথক কৰি ভূমধ্য সাগৰক আটলাণ্টিকৰ সৈতে সংযোগ কৰে। গতিকে সঠিক উত্তৰ জিব্ৰাল্টাৰ জলসন্ধি।"
@@ -2731,8 +2733,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Ctrl + Z undoes the last action; Ctrl + Y often redoes it. Hence the correct answer is Ctrl + Z.",
-        "as": "Ctrl + Z য়ে শেষ কাৰ্য বাতিল কৰে; Ctrl + Y য়ে প্ৰায়ে পুনৰ কৰে। গতিকে সঠিক উত্তৰ Ctrl + Z।"
+        "en": "Ctrl and Z together undo the last action in most programs, so the shortcut that undoes the last action is Ctrl + Z.",
+        "as": "বেছিভাগ প্ৰগ্ৰামত Ctrl আৰু Z একেলগে শেহতীয়া কামটো বাতিল কৰে, গতিকে শেহতীয়া কাম বাতিল কৰা চৰ্টকাট Ctrl + Z।"
       }
     },
     {
@@ -2747,19 +2749,19 @@
           "as": "1757"
         },
         {
-          "en": "1928",
-          "as": "1928"
-        },
-        {
           "en": "1674",
           "as": "1674"
+        },
+        {
+          "en": "1928",
+          "as": "1928"
         },
         {
           "en": "1526",
           "as": "1526"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "The all-British Simon Commission arrived in 1928 and was boycotted across India. Hence the correct answer is 1928.",
         "as": "সৰ্ব-ব্ৰিটিছ চাইমন আয়োগ 1928 চনত আহিছিল আৰু সমগ্ৰ ভাৰতত ইয়াৰ বৰ্জন কৰা হৈছিল। গতিকে সঠিক উত্তৰ 1928।"
@@ -2777,22 +2779,22 @@
           "as": "বিহাৰ"
         },
         {
-          "en": "Kerala",
-          "as": "কেৰালা"
+          "en": "West Bengal",
+          "as": "পশ্চিমবংগ"
         },
         {
           "en": "Gujarat",
           "as": "গুজৰাট"
         },
         {
-          "en": "West Bengal",
-          "as": "পশ্চিমবংগ"
+          "en": "Kerala",
+          "as": "কেৰালা"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Kerala is called the Spice Garden of India because of its pepper, cardamom and other spices. Hence the correct answer is Kerala.",
-        "as": "জলকীয়া, ইলাচী আদি মছলাৰ বাবে কেৰালাক ভাৰতৰ মছলা বাগিচা বুলি কোৱা হয়। গতিকে সঠিক উত্তৰ কেৰালা।"
+        "en": "Kerala produces most of India's pepper, cardamom and other spices, which is why it is called the Spice Garden of India.",
+        "as": "ভাৰতৰ বেছিভাগ জলকীয়া, ইলাচী আৰু আন মছলা কেৰালাত উৎপন্ন হয়, সেয়ে ইয়াক ভাৰতৰ মছলা উদ্যান বোলা হয়।"
       }
     },
     {
@@ -2803,23 +2805,23 @@
       },
       "options": [
         {
-          "en": "32",
-          "as": "32"
+          "en": "34",
+          "as": "34"
         },
         {
           "en": "36",
           "as": "36"
         },
         {
-          "en": "34",
-          "as": "34"
+          "en": "32",
+          "as": "32"
         },
         {
           "en": "38",
           "as": "38"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Square the given relation: (x + 1/x)² = x² + 2 + 1/x², so x² + 1/x² = 6² − 2 = 34. Forgetting to subtract the middle term 2 is the trap.",
         "as": "দিয়া সম্পৰ্কৰ বৰ্গ কৰিলে: (x + 1/x)² = x² + 2 + 1/x², গতিকে x² + 1/x² = 6² − 2 = 34। মাজৰ পদ 2 নবিয়োগ কৰাটো ভুল।"
@@ -2837,19 +2839,19 @@
           "as": "45"
         },
         {
-          "en": "49",
-          "as": "49"
+          "en": "47",
+          "as": "47"
         },
         {
           "en": "51",
           "as": "51"
         },
         {
-          "en": "47",
-          "as": "47"
+          "en": "49",
+          "as": "49"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Square the given relation: (x + 1/x)² = x² + 2 + 1/x², so x² + 1/x² = 7² − 2 = 47. Forgetting to subtract the middle term 2 is the trap.",
         "as": "দিয়া সম্পৰ্কৰ বৰ্গ কৰিলে: (x + 1/x)² = x² + 2 + 1/x², গতিকে x² + 1/x² = 7² − 2 = 47। মাজৰ পদ 2 নবিয়োগ কৰাটো ভুল।"
@@ -2863,26 +2865,26 @@
       },
       "options": [
         {
-          "en": "Tamil Nadu",
-          "as": "তামিলনাডু"
+          "en": "Assam",
+          "as": "অসম"
         },
         {
           "en": "Kerala",
           "as": "কেৰালা"
         },
         {
-          "en": "Assam",
-          "as": "অসম"
+          "en": "Tamil Nadu",
+          "as": "তামিলনাডু"
         },
         {
           "en": "Bihar",
           "as": "বিহাৰ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Bharatanatyam is the classical dance form of Tamil Nadu. Hence the correct answer is Tamil Nadu.",
-        "as": "ভৰতনাট্যম তামিলনাডুৰ শাস্ত্ৰীয় নৃত্য। গতিকে সঠিক উত্তৰ তামিলনাডু।"
+        "en": "Bharatanatyam grew in the temples of Tamil Nadu and is that State's classical dance, so the State is Tamil Nadu.",
+        "as": "ভৰতনাট্যম তামিলনাডুৰ মন্দিৰসমূহত গঢ় লৈ উঠিছিল আৰু সেই ৰাজ্যৰ শাস্ত্ৰীয় নৃত্য, গতিকে ৰাজ্যখন তামিলনাডু।"
       }
     },
     {
@@ -2893,8 +2895,8 @@
       },
       "options": [
         {
-          "en": "4",
-          "as": "4"
+          "en": "0.25",
+          "as": "0.25"
         },
         {
           "en": "1.6",
@@ -2905,11 +2907,11 @@
           "as": "1.67"
         },
         {
-          "en": "0.25",
-          "as": "0.25"
+          "en": "4",
+          "as": "4"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Divide numerator and denominator by cos θ: (tan θ + 1)/(tan θ − 1) = (5/3 + 1)/(5/3 − 1) = 4. Using sin θ = 5 and cos θ = 3 directly is wrong unless the hypotenuse is handled.",
         "as": "লৱ আৰু হৰক cos θ ৰে হৰণ কৰিলে: (tan θ + 1)/(tan θ − 1) = (5/3 + 1)/(5/3 − 1) = 4। hypotenuse নধৰি sin θ = 5, cos θ = 3 লোৱাটো ভুল।"
@@ -2923,23 +2925,23 @@
       },
       "options": [
         {
-          "en": "Ashoka",
-          "as": "অশোক"
-        },
-        {
           "en": "Todar Mal",
           "as": "টোডৰ মল"
         },
         {
-          "en": "Kautilya",
-          "as": "কৌটিল্য"
+          "en": "Birbal",
+          "as": "বীৰবল"
         },
         {
-          "en": "Akbar",
-          "as": "আকবৰ"
+          "en": "Raja Man Singh",
+          "as": "ৰাজা মন সিং"
+        },
+        {
+          "en": "Abul Fazl",
+          "as": "আবুল ফজল"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Raja Todar Mal reorganised the revenue system and introduced the zabti or dahsala system. Hence the correct answer is Todar Mal.",
         "as": "ৰাজা টোডৰ মলে ৰাজহ ব্যৱস্থা পুনৰ্গঠিত কৰি জাবতি বা দহছালা ব্যৱস্থা প্ৰৱৰ্তন কৰিছিল। গতিকে সঠিক উত্তৰ টোডৰ মল।"
@@ -2957,19 +2959,19 @@
           "as": "1764"
         },
         {
-          "en": "1526",
-          "as": "1526"
+          "en": "1757",
+          "as": "1757"
         },
         {
           "en": "1674",
           "as": "1674"
         },
         {
-          "en": "1757",
-          "as": "1757"
+          "en": "1526",
+          "as": "1526"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Robert Clive defeated Siraj-ud-Daulah at Plassey in 1757, establishing British power in Bengal. Hence the correct answer is 1757.",
         "as": "ৰবাৰ্ট ক্লাইভে 1757 চনত পলাশীত সিৰাজ-উদ-দৌলাক পৰাজিত কৰি বংগত ব্ৰিটিছ শক্তি প্ৰতিষ্ঠা কৰিছিল। গতিকে সঠিক উত্তৰ 1757।"
@@ -3003,7 +3005,8 @@
       "explanation": {
         "en": "Comparing MILK with PLON, every letter moves 3 place(s) forward in the alphabet. Applying the same shift to SAND gives VDQG; shifting in the opposite direction is the trap.",
         "as": "MILK আৰু PLON তুলনা কৰিলে প্ৰতিটো আখৰ বৰ্ণমালাত 3 স্থান আগলৈ যায়। SAND ত সেই একে স্থানান্তৰ প্ৰয়োগ কৰিলে VDQG পোৱা যায়; ওলোটা দিশত ঠেলাটো ভুল।"
-      }
+      },
+      "type": "word_code"
     },
     {
       "id": "hard-ga-computer-004",
@@ -3013,26 +3016,26 @@
       },
       "options": [
         {
-          "en": "Chief Justice of India",
-          "as": "ভাৰতৰ মুখ্য ন্যায়াধীশ"
+          "en": "ROM",
+          "as": "ৰম"
         },
         {
-          "en": "Charles Babbage",
-          "as": "চাৰ্লছ বেবেজ"
+          "en": "Hard disk",
+          "as": "হাৰ্ড ডিস্ক"
         },
         {
-          "en": "Lord Mountbatten",
-          "as": "লৰ্ড মাউণ্টবেটেন"
+          "en": "Flash drive",
+          "as": "ফ্লেশ ড্ৰাইভ"
         },
         {
           "en": "RAM",
-          "as": "RAM"
+          "as": "ৰেম"
         }
       ],
       "correct": 3,
       "explanation": {
-        "en": "RAM is volatile memory: it retains data only while the computer is powered on. Hence the correct answer is RAM.",
-        "as": "RAM অস্থিৰ মেম'ৰি: কম্পিউটাৰ চলি থকা সময়তহে ই তথ্য ৰাখে। গতিকে সঠিক উত্তৰ RAM।"
+        "en": "RAM loses its contents the moment the power is cut, which makes it volatile, so the volatile memory among the options is RAM.",
+        "as": "বিদ্যুৎ বন্ধ হোৱাৰ লগে লগে ৰেমৰ তথ্য নোহোৱা হয়, সেয়ে ই অস্থিৰ, গতিকে দিয়া বিকল্পসমূহৰ ভিতৰত অস্থিৰ স্মৃতি ৰেম।"
       }
     }
   ]

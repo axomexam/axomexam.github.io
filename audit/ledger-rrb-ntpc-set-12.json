@@ -1,0 +1,179 @@
+{
+ "batch": 720,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-12.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items (id, q en/as, options en/as, correct, explanation en/as); no figure options in this set",
+ "mode": "100-question deep check: 40 static and current-affairs items proved with a verbatim Wikipedia quote, 26 reasoning puzzles solved by enumerating every arrangement the clues allow or by applying the stated code rule, 34 arithmetic items recomputed by formula. Every answer was derived before the keyed index was read; 99 keys matched and one item had no single answer",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 19,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 19,
+  "factual_wrong": 0,
+  "structural_fixes": 19,
+  "total_corrections": 19,
+  "explanation_rewrites": 19,
+  "already_correct": 81,
+  "removed": 0,
+  "rebalanced": 73,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; 99 matched the key and Q5 exposed two defensible answers",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A31 B20 C18 D31, longest run 3",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "78 option glosses rewritten or added (lords, viceroys, organs, awards, dates, memory types)",
+  "verified_rows": 100,
+  "verified_quotes": 40,
+  "deep_check": "OK 40, QUOTE 0, ANSWER 0, NOENTRY 60 (arithmetic and reasoning items carry no source field)",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [
+  {
+   "q": 5,
+   "kind": "two correct options, plus a synonym pair",
+   "was": "'Which memory is directly accessible by the CPU?' with Cache memory and Main memory both answering it, and RAM repeating Main memory in the same list",
+   "now": "the stem asks which non-volatile memory holds the start-up firmware and the key is ROM",
+   "why": "no single answer existed as written, so the stem moved to a fact with one answer"
+  },
+  {
+   "q": 10,
+   "kind": "distractor from another question",
+   "was": "1526, a battle year, among nuclear-test years",
+   "now": "1998",
+   "why": "another nuclear test year"
+  },
+  {
+   "q": 11,
+   "kind": "distractor pool from another question",
+   "was": "Kautilya, Todar Mal and Ashoka for the Doctrine of Lapse",
+   "now": "Lord Wellesley, Lord Canning, Lord Ripon",
+   "why": "Governors-General"
+  },
+  {
+   "q": 18,
+   "kind": "distractor from another question",
+   "was": "1 July 2017 (the GST date) among the years for the First Five-Year Plan",
+   "now": "1952",
+   "why": "a year from the same series"
+  },
+  {
+   "q": 21,
+   "kind": "distractor from another question",
+   "was": "Fiction among the purposes of a sports award",
+   "now": "Lifetime achievement in sports",
+   "why": "a plausible award category"
+  },
+  {
+   "q": 37,
+   "kind": "distractor pool from another question",
+   "was": "Mohenjo-daro and Lothal for the Buddha first sermon",
+   "now": "Lumbini and Kushinagar",
+   "why": "Buddhist sites"
+  },
+  {
+   "q": 51,
+   "kind": "distractor pool from another question",
+   "was": "Todar Mal, Ashoka and Kautilya for the Permanent Settlement",
+   "now": "Lord Wellesley, Warren Hastings, Lord Curzon",
+   "why": "British administrators"
+  },
+  {
+   "q": 53,
+   "kind": "option format did not match the key",
+   "was": "1949, 1950 and 1951, bare years, against a full date",
+   "now": "1 April 2016, 1 April 2017, 1 January 2018",
+   "why": "dates in the same format, so the format no longer gives the answer away"
+  },
+  {
+   "q": 54,
+   "kind": "distractor pool from another question",
+   "was": "Fiction, New York and Supersonic cruise missile for the Arjuna Award",
+   "now": "Lifetime achievement in cinema, Coaching in sports, Bravery in civilian life",
+   "why": "award categories"
+  },
+  {
+   "q": 59,
+   "kind": "distractor pool from another question",
+   "was": "Bodh Gaya, Lothal and Mohenjo-daro for the 1857 revolt",
+   "now": "Delhi, Kanpur, Jhansi",
+   "why": "centres of the revolt"
+  },
+  {
+   "q": 67,
+   "kind": "distractor pool from another question",
+   "was": "Kautilya, Ashoka and Todar Mal for Tilak slogan",
+   "now": "Gopal Krishna Gokhale, Lala Lajpat Rai, Bipin Chandra Pal",
+   "why": "nationalist leaders"
+  },
+  {
+   "q": 69,
+   "kind": "distractor pool from another question",
+   "was": "Kautilya, Ashoka and Todar Mal for the Partition of Bengal",
+   "now": "Lord Minto, Lord Hardinge, Lord Ripon",
+   "why": "Viceroys"
+  },
+  {
+   "q": 75,
+   "kind": "distractor pool from another question",
+   "was": "M.S. Swaminathan and Verghese Kurien for the MPC chair",
+   "now": "Chairperson of SEBI, Finance Secretary, Vice-Chairperson of NITI Aayog",
+   "why": "officials of the same rank"
+  },
+  {
+   "q": 83,
+   "kind": "distractor pool from another question",
+   "was": "Mitochondria, Liver and Pancreas for a part of the brain",
+   "now": "Medulla oblongata, Hypothalamus, Cerebrum",
+   "why": "parts of the brain"
+  },
+  {
+   "q": 96,
+   "kind": "distractor pool from another question",
+   "was": "Ashoka and Kautilya for Akbar's revenue minister, with Akbar himself among the options",
+   "now": "Birbal, Raja Man Singh, Abul Fazl",
+   "why": "officials of Akbar's court"
+  },
+  {
+   "q": 99,
+   "kind": "distractor pool from another question",
+   "was": "Chief Justice of India, Charles Babbage and Lord Mountbatten for a type of memory",
+   "now": "ROM, Hard disk, Flash drive",
+   "why": "other memory types"
+  },
+  {
+   "q": 29,
+   "kind": "false positive on a letter code",
+   "was": "code options flagged as untranslated",
+   "now": "type word_code",
+   "why": "a code is data, not prose"
+  },
+  {
+   "q": 78,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  },
+  {
+   "q": 98,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  }
+ ],
+ "notes": [
+  "**Q5 is the batch's one real finding, and it is an ambiguity, not a wrong key.** The stem asked which memory the CPU accesses directly. Cache memory is the fastest directly accessible store and Main memory is the one the CPU addresses over the bus, so two options were right; RAM also repeated Main memory in the same list. A key cannot be wrong when two options are defensible, so the stem moved to the firmware question, where ROM is the only answer.",
+  "**Fifteen more option pools were recycled from other questions.** The Doctrine of Lapse question offered Kautilya, Todar Mal and Ashoka; the Partition of Bengal question offered the same three; the Arjuna Award question offered Fiction and New York; the Akbar revenue question offered Akbar himself as an option.",
+  "**Q53 mixed formats**: a full date as the key against three bare years. The distractors are now dates too.",
+  "**Q96 asked who was Akbar's revenue minister and listed Akbar among the options**, which is the same recycling failure in its most visible form.",
+  "Coding questions were solved by finding the transformation (GOLD to KSPH is +4; FISH to ITJG is reverse then +1; MILK to PLON is +3) and applying it, not by matching the shape of the options."
+ ]
+}
