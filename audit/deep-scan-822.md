@@ -52,3 +52,83 @@
 | 47 | Who commanded the Mughal army at the Battle of Saraighat? | Ram Singh | Ram Singh led the Mughal force against Lachit | the other options: Mir Jumla campaigned earlier and Bakhtiyar Khalji much earlier | correct |
 | 48 | In which year did the Battle of Saraighat take place? | 1671 | the battle was fought in 1671 on the Brahmaputra | the other options: 1667 and 1681 belong to other campaigns | correct |
 | 49 | How many Gohains (great ministers) formed the core of Ahom administration? | Three | the three Gohains held the chief offices of the state | the other options: five and seven are not the Ahom count | correct |
+| 50 | item 50 | Burhagohain | the Burhagohain was the senior of the three Gohains in the council | the other options: the Borbarua and Borphukan held other offices | correct |
+| 51 | item 51 | Pratap Singha | the Paik system was reorganised under Pratap Singha | the other options: Sukapha founded the kingdom and Rudra Singha built later | correct |
+| 52 | item 52 | Four | four paiks were grouped into one got under the Paik roll | the other options: ten and twenty belong to other Mughal-era units | correct |
+| 53 | item 53 | Momai Tamuli Borbarua | Momai Tamuli was the first to hold the Borbarua office | the other options: Lachit held the Borphukan office | correct |
+| 54 | item 54 | Momai Tamuli Borbarua | Momai Tamuli Borbarua was the father of Lachit | the other options: Laluk Sola was another Borphukan | correct |
+| 55 | item 55 | 24 November | Lachit Divas is observed on 24 November, his birth anniversary | the other options: 21 November and 24 December belong to other observances | correct |
+| 56 | item 56 | 1672 | Lachit died in 1672, a year after Saraighat | the other options: 1667 and 1681 are other campaign years | correct |
+| 57 | item 57 | Rudra Singha | Rudra Singha moved the capital from Garhgaon to Rangpur | the other options: Gadadhar was his father and Siva his son | correct |
+| 58 | item 58 | Pramatta Singha | the Rang Ghar amphitheatre was built in Pramatta Singha's reign | the other options: Rudra Singha built the Joysagar tank | correct |
+| 59 | item 59 | Sivasagar | the Talatal Ghar stands at Sivasagar, the old Rangpur | the other options: Jorhat and Guwahati hold other monuments | correct |
+| 60 | item 60 | Rudra Singha | Joysagar tank was excavated in Rudra Singha's reign | the other options: Pramatta Singha built the Rang Ghar | correct |
+| 61 | item 61 | Phuleswari | Phuleswari Kunwari built temples and tanks and acted as regent | the other options: Joymoti was the earlier martyr | correct |
+| 62 | item 62 | Joymoti Kunwari | Joymoti endured torture rather than reveal Gadadhar Singha's hiding place | the other options: Phuleswari was a later queen regent | correct |
+| 63 | item 63 | Lakshmi Singha | the Moamoria rebellion broke out in Lakshmi Singha's reign | the other options: Gadadhar Singha ruled earlier and Purandar later | correct |
+| 64 | item 64 | Captain Thomas Welsh | Welsh led the British detachment sent to help against the rebels | the other options: Mir Jumla was a Mughal commander | correct |
+| 65 | item 65 | 17th century | Garhgaon served as capital from Suhungmung until the eighteenth century shift | the other options: the eighteenth century belongs to Rangpur and Jorhat | correct |
+| 66 | item 66 | Pratap Singha | Pratap Singha ruled so long that he was called the old king | the other options: Suhungmung was Dihingia Raja | correct |
+| 67 | item 67 | Suhungmung | Suhungmung came from Dihing and carried the name Dihingia Raja | the other options: Pratap Singha was Burha Raja | correct |
+| 68 | item 68 | Sukhaamphaa | Sukhaamphaa was called Khora Raja, the lame king | the other options: Suklenmung was Garga Raja | correct |
+| 69 | item 69 | Bamuni Konwar | Sudangphaa was born in a Brahmin household and called Bamuni Konwar | the other options: Suklenmung was Garga Raja | correct |
+| 70 | item 70 | Suklenmung | Suklenmung was known as Garga Raja after the Garhgaon area | the other options: Sudangphaa was Bamuni Konwar | correct |
+| 71 | item 71 | Gadadhar Singha | Gadadhar Singha was the father of Rudra Singha | the other options: Siva Singha was his grandson | correct |
+| 72 | item 72 | Siva Singha | the large-scale temple and tank building is credited to Siva Singha | the other options: Rudra Singha began the works and Pramatta built the Rang Ghar | correct |
+| 73 | item 73 | Purandar Singha | Purandar Singha was the last Ahom king, ruling as a British pensioner | the other options: Jogeswar was installed by the Burmese and Chandrakanta fought them | correct |
+| 74 | item 74 | Jogeswar Singha | Jogeswar Singha was installed by the Burmese occupiers | the other options: Chandrakanta Singha resisted the Burmese | correct |
+| 75 | item 75 | Chandrakanta Singha | Chandrakanta Singha was the king during the Burmese invasion | the other options: Jogeswar was the puppet installed afterwards | correct |
+| 76 | item 76 | Sukhrungphaa | Rudra Singha's Ahom name was Sukhrungphaa | the other options: Supaatphaa was Gadadhar and Suklenmung was Garga Raja | correct |
+| 77 | item 77 | Supaatphaa | Gadadhar Singha's Ahom name was Supaatphaa | the other options: Sukhrungphaa was Rudra Singha | correct |
+| 78 | item 78 | Charaideo | Charaideo was the first Ahom capital and the burial ground of kings | the other options: Rangpur and Jorhat served as capitals later | correct |
+| 79 | item 79 | Ahom and Assamese | the Buranjis were kept in Ahom and then translated into Assamese | the other options: Bengali and Sanskrit are not the chronicle languages | correct |
+| 80 | item 80 | Pratap Singha | Pratap Singha's building programme includes the road and bridge works | the other options: Pramatta Singha built the Rang Ghar | correct |
+| 81 | item 81 | Lachit Borphukan | Lachit commanded at Alaboi in 1669 as well as at Saraighat | the other options: Ram Singh commanded the Mughal army | correct |
+| 82 | item 82 | Guwahati | Itakhuli in 1682 returned Guwahati to the Ahoms | the other options: Sivasagar and Jorhat were already Ahom ground | correct |
+| 83 | item 83 | Rudra Singha | Rudra Singha planned a grand invasion of Mughal Bengal | the other options: Chakradhwaj Singha prepared the Saraighat campaign | correct |
+| 84 | item 84 | Jorhat | Jorhat was the last Ahom capital before British annexation | the other options: Garhgaon and Rangpur came earlier | correct |
+| 85 | item 85 | Paik system | the Paik system bound every adult to state labour and service | the other options: the Khel was the unit inside it, not the system | correct |
+| 86 | item 86 | Council of Gohains and nobles | the Gohains and great nobles elected or approved the king | the other options: the Paik council was a labour roll, not an electoral body | correct |
+| 87 | item 87 | Suhungmung | Suhungmung expanded the kingdom further than any earlier Ahom king | the other options: Rudra Singha expanded later in the west | correct |
+| 88 | item 88 | Suhungmung | Suhungmung moved the capital to Garhgaon as his power grew | the other options: Sukapha founded the kingdom and Rudra Singha built Rangpur | correct |
+| 89 | item 89 | Chandrakanta Singha | Chandrakanta Singha was on the throne when the Burmese first came | the other options: Jogeswar was installed after the occupation | correct |
+| 90 | item 90 | Battle of Saraighat | the Saraighat flotilla action is the classic display of Ahom naval skill | the other options: Alaboi was a land defeat and Itakhuli a later siege | correct |
+| 91 | item 91 | Chakradhwaj Singha | Chakradhwaj Singha ordered the Saraighat fortifications built | the other options: Pratap Singha fought the earlier Mughal wars | correct |
+| 92 | item 92 | Shaista Khan | Shaista Khan was Mughal governor of Bengal during the Saraighat campaign | the other options: Mir Jumla was governor earlier and Ram Singh commanded in the field | correct |
+| 93 | item 93 | Mir Jumla | Mir Jumla's 1662 invasion took and plundered Garhgaon | the other options: Ram Singh commanded at Saraighat | correct |
+| 94 | item 94 | The Mughals | the Treaty of Ghilajharighat in 1663 was concluded with the Mughals | the other options: the British and the Burmese belong to later treaties | correct |
+| 95 | item 95 | Jayadhwaj Singha | Jayadhwaj Singha signed the humiliating Treaty of Ghilajharighat | the other options: Chakradhwaj Singha repudiated it | correct |
+| 96 | item 96 | Chakradhwaj Singha | Chakradhwaj Singha succeeded Jayadhwaj and vowed to recover the lost ground | the other options: Gadadhar Singha completed the recovery later | correct |
+| 97 | item 97 | Khel | the Khel was the Ahom administrative unit made of paiks | the other options: the Paik was the individual and the Got a group of four | correct |
+| 98 | item 98 | Borphukan | the Borphukan commanded the navy and the eastern marches | the other options: the Borbarua handled justice and the Burhagohain the council | correct |
+| 99 | item 99 | Treachery against the Ahoms | Laluk Sola Borphukan was executed for conspiring with the Mughals | the other options: Momai Tamuli was a loyal minister | correct |
+| 100 | item 100 | Swarga Deo | the Ahom kings claimed divine descent and were styled Swarga Deo | the other options: Borphukan and Gohain are offices, not royal titles | correct |
+| 101 | item 101 | Ahom court chroniclers | the Assam Buranji was compiled from the court chronicles, not by a king | the other options: Sankardeva wrote devotional works, not chronicles | correct |
+| 102 | item 102 | Biswa Singha | Biswa Singha founded the Koch dynasty in the early sixteenth century | the other options: Naranarayan was his son and Chilarai his grandson | correct |
+| 103 | item 103 | Naranarayan | Naranarayan is counted the greatest Koch ruler for his conquests and works | the other options: Biswa Singha founded the line | correct |
+| 104 | item 104 | Sukladhwaj | Chilarai's real name was Sukladhwaj before he took the title | the other options: Raghudev founded the eastern Koch kingdom | correct |
+| 105 | item 105 | Naranarayan | Chilarai was the brother and general of Naranarayan | the other options: Biswa Singha was their grandfather | correct |
+| 106 | item 106 | Srimanta Sankardeva | Sankardeva received Koch patronage and founded the Vaishnava order in Assam | the other options: Madhavdev was his disciple and Chilarai his patron's brother | correct |
+| 107 | item 107 | Koch Bihar and Koch Hajo | the Koch kingdom split into Koch Bihar in the west and Koch Hajo in the east | the other options: Kamata and Kamarupa are older names | correct |
+| 108 | item 108 | Raghudev | Raghudev established the eastern Koch kingdom of Koch Hajo | the other options: Naranarayan was his uncle and Lakshmi Narayan his son | correct |
+| 109 | item 109 | Cooch Behar | Kamatapur lies in the Cooch Behar district of West Bengal | the other options: Sivasagar and Jorhat are Ahom capitals | correct |
+| 110 | item 110 | Turbak Khan | Turbak Khan was defeated and killed in the Koch campaign of 1532 | the other options: Mir Jumla and Ram Singh are Mughal commanders from a later century | correct |
+| 111 | item 111 | Turbak Khan's forces | the Ghiladhari battle of 1532 was fought against Turbak Khan's army | the other options: the Ahoms fought the Mughals in 1615 and later | correct |
+| 112 | item 112 | 1615 | the first major Ahom-Mughal clash came in 1615 | the other options: 1639 is the Asurar Ali treaty year | correct |
+| 113 | item 113 | Pratap Singha | the Treaty of Asurar Ali in 1639 was concluded under Pratap Singha | the other options: Jayadhwaj Singha signed Ghilajharighat later | correct |
+| 114 | item 114 | Barnadi | the Asurar Ali treaty fixed the Barnadi as the boundary river | the other options: the Brahmaputra and Dhansiri served other arrangements | correct |
+| 115 | item 115 | Mir Jumla | Mir Jumla commanded the 1662 Mughal invasion of Assam | the other options: Ram Singh came in 1669 for Saraighat | correct |
+| 116 | item 116 | Aurangzeb | Aurangzeb was emperor during the Saraighat campaign | the other options: Akbar and Jahangir ruled earlier | correct |
+| 117 | item 117 | Jai Singh | Ram Singh was the son of the Mughal general Jai Singh | the other options: Mir Jumla was an earlier commander | correct |
+| 118 | item 118 | Brahmaputra | Saraighat is a place on the Brahmaputra at Guwahati | the other options: the Dhansiri and Barnadi are boundary rivers | correct |
+| 119 | item 119 | Superior naval and guerrilla tactics | the Ahom flotilla and hit-and-run tactics beat a larger Mughal army | the other options: Mughal artillery and numbers were on the other side | correct |
+| 120 | item 120 | 1682 | the Battle of Itakhuli was fought in 1682 | the other options: 1671 is Saraighat and 1663 Ghilajharighat | correct |
+| 121 | item 121 | The Mughals | Itakhuli ended Mughal occupation of Guwahati | the other options: the Burmese and British came later | correct |
+| 122 | item 122 | Gadadhar Singha | Gadadhar Singha's reign completed the expulsion of the Mughals | the other options: Rudra Singha was his son | correct |
+| 123 | item 123 | Chutia kingdom | the Chutia kingdom held the Sadiya region in the east | the other options: the Kachari held Dimapur and Maibong | correct |
+| 124 | item 124 | Suhungmung | Suhungmung annexed the Chutia kingdom in the sixteenth century | the other options: Sukapha and Rudra Singha ruled other periods | correct |
+| 125 | item 125 | Nitipal | Nitipal was the last Chutia king defeated by the Ahoms | the other options: Jogeswar and Purandar were Ahom kings | correct |
+| 126 | item 126 | Sadiya | the Chutia kingdom was commonly called Sadiya after its capital | the other options: Dimapur and Maibong are Kachari capitals | correct |
+| 127 | item 127 | Kachari kingdom | the Dimasa people ruled the Kachari kingdom | the other options: the Chutia held Sadiya and the Koch held Kamata | correct |
+| 128 | item 128 | Dimapur | Dimapur was the first Kachari capital in the Dhansiri valley | the other options: Maibong and Khaspur came later | correct |
+| 129 | item 129 | Maibong | the Kacharis shifted to Maibong and later to Khaspur | the other options: Dimapur was their first capital | correct |
