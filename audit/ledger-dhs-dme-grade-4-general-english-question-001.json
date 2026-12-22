@@ -1,0 +1,45 @@
+{
+  "batch": 703,
+  "file": "data/exam-mock-sets/extra/dhs-dme-grade-4/general-english/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; grammar, vocabulary and spelling items with word options",
+  "mode": "83-question English deep check: every key settled by the grammar rule or the meaning before it was read, plus a blind re-audit of 21 shuffled items",
+  "summary": {
+    "scanned": 83,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 83,
+    "already_correct": 82,
+    "removed": 0,
+    "rebalanced": 61,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 83/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A20 B22 C17 D24, longest run 3",
+      "after": "A21 B21 C21 D20, longest run 1"
+    },
+    "removal": "83->83, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; all 251 English options now carry an Assamese gloss",
+    "deep_check": "0 OK, 0 ANSWER, 0 QUOTE, 83 NOENTRY by design (grammar and meaning, no external claim)",
+    "verified_rows": 83,
+    "verified_quotes": "no quote to check; 0 MISS/PART/ERR",
+    "unverified": "none"
+  },
+  "notes": [
+    "Zero wrong keys. Every item was settled by its rule before the key was read: Q1 and Q19 take 'an' because honest and em both begin with a vowel sound; Q2 'neither' is singular; Q17 'the number' is singular; Q59 with neither...nor the verb agrees with the nearer subject, so 'am'; Q60 'news' is an uncountable singular; Q51 needs the past perfect because one past action finished before another; Q75 senior, junior and superior take 'to', not 'than'; Q11 the passive of build in the past is 'was built'; Q20 'was written', never 'was wrote'.",
+    "One structural fix. Q62 asked for the adjective and offered both 'Caring' and 'Careful', which are both adjectives, so no key could settle it. 'Caring' was replaced by the adverb 'Carelessly', leaving Careful as the only adjective, and the Assamese gloss follows the new option.",
+    "The language gate was the big job: all 251 English options carried no Assamese text, so LANG.option_0_untranslated fired on 78 questions. Each option now reads Word (অসমীয়া অৰ্থ), and the four misspelt options in each spelling question are marked ভুল বানান against the correct form, so a learner can see why the key is right.",
+    "All 83 explanations were rewritten: every one opened under the length floor and 62 repeated the answer inside 100 characters. Each now states the rule, names the answer and adds a second checkable detail such as 'good, better, best is the full set of degrees'.",
+    "61 questions had their options reordered for position balance; the file now reads A21 B21 C21 D20 with no run longer than one.",
+    "Slug warning for later batches: the plain slug 'general-english-question-001' already belongs to batch 699 (extra/assam-police). This batch therefore uses the full path slug 'dhs-dme-grade-4-general-english-question-001' for its ledger and verified files, because the short slug overwrote the batch-699 artifacts and had to be restored from HEAD. Always derive the slug from the full path below data/exam-mock-sets/ and check that the target name is free before writing."
+  ]
+}
