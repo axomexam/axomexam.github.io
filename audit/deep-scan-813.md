@@ -164,3 +164,53 @@
 | 159 | Fill in the blank: He is a good ___ (lead). | leader | a person who leads is the noun leader | leading is a participle, lead is the verb, leadership is the quality | correct |
 | 160 | Fill in the blank: Her ___ (kind) moved us. | kindness | the possessive her needs a noun, and kindness is that noun | kind is an adjective, kindly an adverb, kinder a comparison | correct |
 | 161 | Fill in the blank: The ___ (differ) is small. | difference | the article the needs a noun, and difference is that noun | different is an adjective, differ a verb, differently an adverb | correct |
+| 162 | Fill in the blank: He spoke with great ___ (confident). | confidence | the preposition with great needs a noun | confident is an adjective, confidently an adverb, confide a verb | correct |
+| 163 | Fill in the blank: We must protect our ___ (free). | freedom | the possessive our needs a noun | free is an adjective, freely an adverb, freer a comparison | correct |
+| 164 | Fill in the blank: The ___ (difficult) of the task is great. | difficulty | the article the and the singular verb is need a singular noun | difficulties would need are, difficult and difficultly are other parts of speech | correct |
+| 165 | Fill in the blank: He is a ___ (create) writer. | creative | the adjective slot before writer needs creative | creation is a noun, create a verb, creatively an adverb | correct |
+| 166 | Fill in the blank: She completed the work ___ (success). | successfully | the verb completed needs an adverb of manner | success is a noun, successful an adjective, succeed a verb | correct |
+| 167 | Fill in the blank: His ___ (honest) is well known. | honesty | the possessive his needs the abstract noun honesty | honest is an adjective, honestly an adverb, honestest is not a word | correct |
+| 168 | Fill in the blank: The weather is ___ (please) today. | pleasant | the adjective of pleasing weather is pleasant | pleased describes a person, pleasantly an adverb, pleasure a noun | corrected in batch 817 |
+| 169 | Fill in the blank: He accepted the ___ (invite) gladly. | invitation | the article the needs the noun invitation | invite is a verb, inviting and invited are participles | correct |
+| 170 | Fill in the blank: She has a ___ (beauty) smile. | beautiful | the adjective slot before smile needs beautiful | beauty is a noun, beautifully an adverb, beautify a verb | correct |
+| 171 | Fill in the blank: His ___ (behave) was shocking. | behaviour | the possessive his needs the noun behaviour | behave is a verb, behaving and behaved are participles | correct |
+| 172 | Fill in the blank: We should use our time ___ (wise). | wisely | the verb use needs an adverb of manner | wise is an adjective, wisdom a noun, wiser a comparison | correct |
+| 173 | Fill in the blank: He is ___ honest officer. | an | honest begins with a vowel sound, so an is needed | a needs a consonant sound, the needs prior mention | correct |
+| 174 | Fill in the blank: The boy ___ is standing there is my brother. | who | the relative is the subject of is standing and refers to a person | which is for things, whom the object form, whose needs a noun | correct |
+| 175 | Fill in the blank: I do not know ___ he will come. | whether | whether introduces an indirect yes-no question | that would assert the coming, what and which do not fit | correct |
+| 176 | Fill in the blank: He behaves ___ he were a king. | as if | as if introduces the unreal comparison with were | as and like cannot take were here, so does not introduce a clause of manner | correct |
+| 177 | Fill in the blank: It has been raining ___ morning. | since | since morning marks the starting point of the rain | for needs a duration, from is not used with the perfect here, by a deadline | correct |
+| 178 | Complete the sentence: I have known him ___ ten years. | for | for ten years states the length of knowing | since needs a point in time, from and by do not fit the perfect | correct |
+| 179 | Fill in the blank: He is the ___ boy in the class. | most intelligent | the superlative of a long adjective is most intelligent before in the class | intelligent is positive, more intelligent compares two, intelligentest is not a word | correct |
+| 180 | Fill in the blank: She is ___ than her sister. | prettier | the comparison with than needs the comparative form prettier | pretty is positive, prettiest is superlative, more pretty is not idiomatic | correct |
+| 181 | Fill in the blank: This is ___ interesting book I have read. | the most | the superlative over all books read needs the most | most without the fails, more compares two, much is for mass nouns | correct |
+| 182 | Fill in the blank: He speaks English ___ fluently. | very | very marks a high degree of the adverb fluently | much fluently is not idiomatic, so needs a that clause, too means excessively | correct |
+| 183 | Fill in the blank: She lives ___ Mumbai. | in | the verb live takes in before the name of a city | at marks a point, on a surface, to shows direction | correct |
+| 184 | Fill in the blank: He arrived ___ the airport late. | at | arrive at takes a point such as an airport | in is for cities and countries, on and to do not fit arrival | correct |
+| 185 | Fill in the blank: We shall meet ___ Monday. | on | on is used before a day of the week | in is for months, at for clock times, by for a deadline | correct |
+| 186 | Fill in the blank: The meeting is ___ 5 p.m. | at | at is used before a clock time | in is for parts of the day, on for dates, by for a deadline | correct |
+| 187 | Complete the sentence: He was born ___ 1995. | in | in is used before a year | at is for clock time, on for dates, since needs the perfect | correct |
+| 188 | Fill in the blank: She has been ill ___ Monday. | since | since marks the day the illness began | for needs a duration, from and by do not fit the perfect here | correct |
+| 189 | Fill in the blank: He apologized ___ being late. | for | apologise for takes the fault, here a gerund | of, on and with are not selected by apologise | correct |
+| 190 | Fill in the blank: She is capable ___ doing the work. | of | capable is followed by of and a gerund | to, for and in are not selected by capable | correct |
+| 191 | Fill in the blank: He is not used ___ cold weather. | to | be used to takes to and a noun | with, for and of are not selected by used in this sense | correct |
+| 192 | Fill in the blank: We must abide ___ the rules. | by | abide by is the phrasal verb meaning to obey the rules | with, to and for do not give the obey sense with abide | correct |
+| 193 | Fill in the blank: He complied ___ my request. | with | comply with is the fixed collocation | to, for and by are not selected by comply | correct |
+| 194 | Fill in the blank: She is averse ___ hard work. | to | averse takes to before the thing disliked | from is the common error from the sense of turning away | correct |
+| 195 | Fill in the blank: He is endowed ___ many talents. | with | endow with names what is given | by would be the giver, of and for do not fit | correct |
+| 196 | Fill in the blank: The room is full ___ smoke. | of | full of names the substance that fills the room | on, by and in are not selected by full | correct |
+| 197 | Fill in the blank: He is devoid ___ common sense. | of | devoid of names what is missing | from, with and by are not selected by devoid | correct |
+| 198 | Fill in the blank: She is anxious ___ her son's health. | about | anxious about names the worry, and for was removed as also acceptable | of and with do not follow anxious in this sense | corrected in batch 817 |
+| 199 | Fill in the blank: He is intent ___ doing good. | on | intent on takes a gerund phrase such as doing good | in, at and for are not selected by intent | correct |
+| 200 | Fill in the blank: We congratulated him ___ his success. | on | congratulate takes on before the occasion of success | for, at and with are not selected by congratulate | correct |
+| 201 | Fill in the blank: He was admitted ___ the hospital. | to | admitted to is the standard passive form with a hospital | in, at and into are the usual wrong choices | correct |
+| 202 | Fill in the blank: She is married ___ an engineer. | to | married takes to before the name of the spouse | with, for and by are the common wrong choices | correct |
+| 203 | Fill in the blank: He is addicted ___ drugs. | to | addicted is followed by to before the substance named | with, of and for are not selected by addicted | correct |
+| 204 | Fill in the blank: The boy was accused ___ stealing. | of | accuse of takes the charge, here a gerund | for, with and on are not selected by accuse | correct |
+| 205 | Fill in the blank: She is gifted ___ a fine voice. | with | gifted with names the quality given | by would be the giver, of and for do not fit | correct |
+| 206 | Fill in the blank: He is blind ___ his own faults. | to | blind to means unable to see a fact, unlike blind of an eye | of belongs to the one-eye idiom, in and from do not fit | correct |
+| 207 | Fill in the blank: We should be loyal ___ our country. | to | loyal is followed by to before the country one is loyal to | with, for and of are not selected by loyal | correct |
+| 208 | Fill in the blank: He is confident ___ winning. | of | confident of takes a gerund phrase | on, in and at are not selected by confident here | correct |
+| 209 | Fill in the blank: She is keen ___ learning. | on | keen on takes a gerund phrase such as learning | in, at and for are not selected by keen | correct |
+| 210 | Fill in the blank: He is worthy ___ praise. | of | worthy of names what is deserved | for, to and with are not selected by worthy | correct |
+| 211 | Fill in the blank: The teacher was angry ___ the students. | with | angry with takes the people who caused the anger | at is for behaviour, on and from do not fit | correct |
