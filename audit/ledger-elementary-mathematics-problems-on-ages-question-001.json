@@ -1,0 +1,74 @@
+{
+ "batch": 747,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/problems-on-ages/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 65 items with q.en/as, four options, correct and explanation.en/as. Every answer is a linear equation in one unknown",
+ "mode": "65-item problems-on-ages drill. Every key solved as a linear equation and substituted back into each condition. Two keys were wrong (Q40 keyed 10 where 3x + 5 = 2.5(x + 5) forces 15; Q63 keyed 8 where (4x+4)/(3x+4) = 6/5 forces 6). Q47 offered 14 : 20 beside the keyed 7 : 10. Five stems printed their own answer (Q25, Q45, Q54, Q58, Q62) and were renumbered with every key preserved. All 65 explanations rebuilt to the 35-word standard and all Assamese digits converted to ASCII",
+ "summary": {
+  "scanned": 65,
+  "wrong_key": 2,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 6,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 8,
+  "factual_wrong": 2,
+  "structural_fixes": 6,
+  "total_corrections": 8,
+  "explanation_rewrites": 65,
+  "already_correct": 63,
+  "removed": 0,
+  "rebalanced": 36,
+  "blind_reaudit": "65/65 solved from the stem before reading any key, and a fresh sample of 21 with seed 747 matched 21/21",
+  "gate": "PASS 65/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A12 B17 C17 D19, longest run 3",
+   "after": "A17 B16 C16 D16, longest run 1"
+  },
+  "removal": "65->65, 0 questions/options removed",
+  "parity": "17 questions carried Assamese digits; all converted to ASCII. No Latin left in the Assamese",
+  "verified_rows": 65,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 65 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 38 to 62 words, Assamese 35 to 52 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 40,
+   "kind": "wrong key",
+   "was": "father is 3 times his son and 2.5 times in five years; keyed 10 years",
+   "now": "15 years",
+   "why": "3x + 5 = 2.5(x + 5) gives 0.5x = 7.5, so x = 15. With the son at 10 the father is 30 and in five years 35 is 2.33 times 15, not 2.5 - the key fails its own check"
+  },
+  {
+   "q": 63,
+   "kind": "wrong key",
+   "was": "ratio 4 : 3 now, 6 : 5 four years hence, younger person keyed 8",
+   "now": "6 years",
+   "why": "(4x + 4)/(3x + 4) = 6/5 gives 2x = 4, so x = 2 and the younger is 6. Age 8 gives 36 : 28 = 9 : 7"
+  },
+  {
+   "q": 47,
+   "kind": "two options with the same value",
+   "was": "the answer 7 : 10 was keyed while the option 14 : 20 is the same ratio",
+   "now": "10 : 7 replaces 14 : 20",
+   "why": "equal value, different text"
+  },
+  {
+   "q": "25, 45, 54, 58, 62",
+   "kind": "answer printed in the stem (rule A)",
+   "was": "each stem contained the answer as one of its numbers",
+   "now": "renumbered with the keys untouched",
+   "why": "rule A"
+  }
+ ],
+ "notes": [
+  "**Two wrong keys, both caught by substituting the key back**: Q40's 10 gives 35 against 15 (2.33x, not 2.5x) and Q63's 8 gives 36 : 28 = 9 : 7, not 6 : 5. The right value was already sitting in the options as a distractor both times.",
+  "**Q58 was structurally unfixable as written**: with A twice B and a difference of d, the answer equals d, so the stem always prints it. It now gives the sum (36) instead of the difference, and the answer is 12 with no leak.",
+  "**Five stems leaked their answers**, including Q62 which had a six-year gap and answered six years. All five were renumbered so the arithmetic still lands on the same keyed option - no key was changed to make a stem work.",
+  "**The remaining 63 keys held**: the two-condition items (12, 25, 16, 12, 20, 8, 15, 19, 30, 15, 12, 12, 8, 4), the ratio items (2 : 3, 30, 20, 28, 42, 24, 4 : 1, 25, 20, 7 : 10, 6) and the averages (150, 17, 25.9)."
+ ]
+}
