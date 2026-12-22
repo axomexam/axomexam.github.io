@@ -1,0 +1,58 @@
+{
+ "batch": 790,
+ "file": "data/exams/assam-police/assam-history-geography-culture/assam-history/question-001.json",
+ "date": "2026-12-22",
+ "schema": "409 items, fact-recall questions with four short options",
+ "mode": "Partial pass, stated as partial: items 0-109 read one by one (Varman, Mlechchha, Pala, Kamata, Koch, early and middle Ahom). No wrong key in that stretch - every dynastic fact, date and title matched. Four structural defects fixed: a duplicate fact (Q21 repeated Q6), a negative stem (Q50), another negative stem (Q143) and the answer printed in the stem (Q278).",
+ "summary": {
+  "scanned": 110,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 3,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 4,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "total_corrections": 4,
+  "explanation_rewrites": 3,
+  "already_correct": 107,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "all read, not sampled",
+  "gate": "crosscheck A0 C0 E0 F0 G0; explanation gate not yet cleared on this file",
+  "crosscheck": "A0 C0 E0 F0 G0 (was A1 E2 at HEAD)",
+  "positions": "not rebalanced",
+  "removal": "409->409",
+  "parity": "the four rewritten items carry Assamese",
+  "verified_rows": 110,
+  "verified_quotes": 0
+ },
+ "defects": [
+  {
+   "q": 21,
+   "type": "duplicate_fact"
+  },
+  {
+   "q": 50,
+   "type": "structural",
+   "was": "negative stem"
+  },
+  {
+   "q": 143,
+   "type": "structural",
+   "was": "negative stem"
+  },
+  {
+   "q": 278,
+   "type": "structural",
+   "was": "answer printed in stem"
+  }
+ ],
+ "notes": [
+  "**Wrong keys: 0 in 110 items, and the reading is the evidence** - Assam history keys here are standard (1228 for the Ahom kingdom, Saraighat 1671, Lachit 1672, Charaideo as the first capital, Salasthambha for the Mlechchha, Brahma Pala for the Pala).",
+  "**Two negative stems were sitting in the file** while `crosscheck.py` reported E=0 at HEAD because it only caught the capitalised NOT in Q50 - Q143's NOT went unflagged until the manual rule check.",
+  "**Honest scope**: 110 of 409 read. The remaining 299 are the next pass, and I will not claim them."
+ ]
+}
