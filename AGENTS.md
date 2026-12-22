@@ -7244,7 +7244,7 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 787 ledgers (batches 1 to 777, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
+| Audited with a ledger | 788 ledgers (batches 1 to 778, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
 | Last push | PR #133, squash `f80bfa1f`, batches 731 to 767 (37 files, 16 wrong answers, 9 second-answer repairs, 20 structural), Pages build success. Earlier: PR #132, squash `0ff11604`, batches 687 to 730 (44 files, 4,400 questions, 27 wrong answers); PR #131, squash `4fd76df3`, batches 652 to 686. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
 | Left | **592 files, 75,359 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
@@ -8537,6 +8537,13 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 778, make the deep check a program, not a habit
+The owner asked why the deep check kept getting skipped. The honest answer: it lived in a list I had to remember, and every new
+file reset the habit. It is now **`audit/vocab_check.py`** - T1 to T10 in one command, non-zero exit on a hard flag. Its first
+run, on 401 one-word-substitution items, found **four defects in a minute**: Q201 where *recluse*, *hermit* and *loner* all answer
+"one who lives alone" (WordNet `recluse.n.01` holds two of them), Q230 where *greenhouse* answers "a place where young plants are
+grown" as well as *nursery*, and Q218/Q251 where the answer was printed inside the stem ("**king**dom", "**prison**ers").
+**Lesson**: a rule that depends on remembering is not a rule. Any check worth doing twice belongs in a script with an exit code.
 ### Batch 777, a seven-test battery beats another careful read
 When the owner asks "are you sure", another reading pass is the wrong answer - a **new test** is. Seven tests were run over every
 item of both vocabulary files (distractor times key, same headword with different keys, reused option sets, antonym keys without
