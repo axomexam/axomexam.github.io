@@ -66,9 +66,10 @@ def fragment_ok(frag, body):
 
 
 def check(url, quote):
-    lang = 'as' if 'as.wikipedia.org' in url else 'en'
+    lang = 'as' if 'as.wikipedia.org' in url or 'as.wiktionary.org' in url else 'en'
+    site = 'wiktionary' if 'wiktionary.org' in url else 'wikipedia'
     try:
-        _, _, raw = wp.article(title_from_url(url), lang)
+        _, _, raw = wp.article(title_from_url(url), lang, site)
     except Exception as exc:
         return 'ERR', f'{type(exc).__name__}: {exc}', []
     body = plain(raw)

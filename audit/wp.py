@@ -22,10 +22,10 @@ UA = 'axomexam-audit/1.0 (https://axomexam.in; audit@axomexam.in)'
 CACHE = '/tmp/wp-cache'
 
 
-def article(title, lang='en'):
+def article(title, lang='en', site='wikipedia'):
     """Return (canonical_title, url, extract). Raises on a failed request."""
     os.makedirs(CACHE, exist_ok=True)
-    key = f'{lang}-{urllib.parse.quote(title, safe="")}'
+    key = f'{site}-{lang}-{urllib.parse.quote(title, safe="")}'
     path = os.path.join(CACHE, key + '.json')
     if os.path.exists(path):
         d = json.load(open(path, encoding='utf8'))
@@ -33,7 +33,7 @@ def article(title, lang='en'):
 
     # prop=extracts returns only the lead for long pages, so the full wikitext is
     # fetched instead. A fact deep in a table is otherwise invisible to the check.
-    api = (f'https://{lang}.wikipedia.org/w/index.php?action=raw&title='
+    api = (f'https://{lang}.{site}.org/w/index.php?action=raw&title='
            f'{urllib.parse.quote(title.replace(" ", "_"))}')
     req = urllib.request.Request(api, headers={'User-Agent': UA})
     with urllib.request.urlopen(req, timeout=25) as r:
@@ -43,10 +43,10 @@ def article(title, lang='en'):
 
     if text.startswith('#REDIRECT') or text.startswith('#redirect'):
         target = text.split('[[', 1)[1].split(']]', 1)[0]
-        return article(target, lang)
+        return article(target, lang, site)
 
     canon = title
-    url = f'https://{lang}.wikipedia.org/wiki/{urllib.parse.quote(title.replace(" ", "_"))}'
+    url = f'https://{lang}.{site}.org/wiki/{urllib.parse.quote(title.replace(" ", "_"))}'
     extract = text
     json.dump({'title': canon, 'url': url, 'extract': extract},
               open(path, 'w', encoding='utf8'), ensure_ascii=False)
