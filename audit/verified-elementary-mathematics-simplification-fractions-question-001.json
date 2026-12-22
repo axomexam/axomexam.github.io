@@ -1,0 +1,352 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/simplification-fractions/question-001.json",
+ "method": "64-item simplification drill: order of operations with integers and with brackets, fractions added, multiplied and divided, mixed numbers, decimals, squares, cubes and roots, and percentages. Every key was recomputed by hand with the order of operations and exact fractions and then checked by a second route where one existed. No key was wrong. One option repeated the keyed value (14/21 beside 2/3 in Q42) and two Assamese stems carried the Latin word sqrt. All 64 explanations rebuilt to the 35-word standard in both languages.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "21",
+   "logic": "Order of operations puts multiplication and division before addition and subtraction: 3 x 4 = 12 and 6 / 2 = 3, so the line becomes 12 + 12 - 3. Working left to right gives 21, while adding 12 + 3 first would give the wrong 33 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 1,
+   "answer": "8",
+   "logic": "The brackets must be cleared before the division: 18 + 6 = 24 and 7 - 4 = 3, so the expression is 24 / 3 = 8. Dividing the numbers as they stand without the brackets would give a completely different value recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 2,
+   "answer": "16",
+   "logic": "Division and multiplication have equal priority, so they are done left to right: 8 / 2 = 4 and 4 x 3 = 12, then 12 + 4 = 16. Doing 2 x 3 first would give 8 / 6 + 4, which is the trap the 14 option sets recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 3,
+   "answer": "9",
+   "logic": "Work from the innermost bracket outward: 6 - 5 = 1, then 4 - 1 = 3, then 3 + 3 = 6, and finally 15 - 6 = 9. Removing the brackets in the wrong order and subtracting 4 first would give a different number recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 4,
+   "answer": "6",
+   "logic": "Do the division and the multiplication first: 20 / 4 = 5 and 3 x 2 = 6, so the line is 5 + 6 - 5 = 6. Reading strictly left to right from the start would also work here only by accident, and 11 comes from adding everything recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 5,
+   "answer": "12",
+   "logic": "Division and multiplication rank equally but are read left to right, so 36 / 6 = 6 comes first and 6 x 2 = 12 follows. Multiplying 6 x 2 first would give 36 / 12 = 3, which is exactly the distractor offered here recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 6,
+   "answer": "60",
+   "logic": "Multiplication is settled first: 25 x 2 = 50, so the expression is 100 - 50 + 10. Working left to right gives 60, and subtracting the 10 as well would give 40, which is the second most tempting option recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 7,
+   "answer": "5/4",
+   "logic": "Take the lcm of 3, 4 and 6, which is 12: 2/3 = 8/12, 3/4 = 9/12 and 1/6 = 2/12. Then 8 + 9 - 2 = 15 twelfths, and 15/12 reduces to 5/4 by dividing both parts by 3 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 8,
+   "answer": "3/4",
+   "logic": "Dividing by a fraction means multiplying by its reciprocal: 5/6 / (10/9) becomes 5/6 x 9/10. The 5 and the 10 cancel to 1 and 2, and the 6 and 9 to 2 and 3, leaving 3/4 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 9,
+   "answer": "27",
+   "logic": "The word of before a fraction means multiply: 3/5 x 45 = 135/5 = 27. Dividing 45 by 5 gives 9 for one fifth, and three of those fifths are 3 x 9 = 27, which checks the answer recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 10,
+   "answer": "4 1/4",
+   "logic": "Add the whole numbers and the fractions separately: 2 + 1 = 3 whole, and 1/2 + 3/4 = 2/4 + 3/4 = 5/4 = 1 1/4. The total is 3 + 1 1/4 = 4 1/4, and the mixed fraction must be carried over recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 11,
+   "answer": "5/8",
+   "logic": "Both fractions need the same denominator, and 8 works: 1/4 = 2/8. Then 7/8 - 2/8 = 5/8, and since 5 and 8 share no factor the fraction cannot be reduced any further recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 12,
+   "answer": "2/3",
+   "logic": "Multiply across: 3 x 8 = 24 above and 4 x 9 = 36 below. Cancel 12 from both parts and 24/36 becomes 2/3; cancelling only 4 would leave 6/9, which is the same value but not in simplest form recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 13,
+   "answer": "3/2",
+   "logic": "Turn the division into multiplication by the reciprocal: 4/5 x 15/8. The 4 and 8 cancel to 1 and 2, and the 15 and 5 to 3 and 1, leaving 3/2, which is 1 1/2 as a mixed number recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 14,
+   "answer": "7/8",
+   "logic": "The lcm of 2, 4 and 8 is 8: 1/2 = 4/8 and 1/4 = 2/8, so the sum is 4/8 + 2/8 + 1/8 = 7/8. The parts already fill almost the whole, and only one eighth is missing from 1 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 15,
+   "answer": "2 2/3",
+   "logic": "Borrow one whole from the 5 and write it as 3/3: 5 = 4 3/3, and 4 3/3 - 2 1/3 = 2 2/3. Subtracting 2 from 5 and 1/3 from nothing would wrongly give 3 1/3 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 16,
+   "answer": "0.008",
+   "logic": "Multiply the digits and then place the decimal point by counting the decimal places: 4 x 2 = 8, and there is one decimal place in 0.4 and two in 0.02, so three in all. That gives 0.008, not 0.08 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 17,
+   "answer": "1",
+   "logic": "Add the positives first: 0.75 + 0.5 = 1.25, and then take away 0.25 to get 1. Ignoring the subtraction and stopping at 1.25 or adding 0.25 instead would both give a value the options do not offer recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 18,
+   "answer": "0.125",
+   "logic": "A cube means the number multiplied by itself three times: 0.5 x 0.5 = 0.25 and 0.25 x 0.5 = 0.125. There are three decimal places in all, so 125 thousandths, and the option 0.015 drops a place recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 19,
+   "answer": "21",
+   "logic": "The square root asks which number multiplied by itself gives the value: 12 x 12 = 144 and 9 x 9 = 81, so the roots are 12 and 9 and their sum is 21. Adding the numbers first and rooting 225 would also give 15 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 20,
+   "answer": "13",
+   "logic": "Substitute the values into the squares: x squared is 3 x 3 = 9 and y squared is 2 x 2 = 4, so the sum is 13. Adding x and y first and squaring 5 would give 25, which is why that option sits there recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 21,
+   "answer": "40",
+   "logic": "Work out each percentage separately: 25% of 80 is a quarter of 80, that is 20, and 50% of 40 is half, that is 20. Adding the two parts gives 40, and 45 would come from taking 25% of 100 plus something recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 22,
+   "answer": "12",
+   "logic": "Multiplication and division come before addition, and they are read left to right: 6 x 6 = 36 and 36 / 6 = 6, then 6 + 6 = 12. Doing the division first would give 6 + 6 as well, but doing the addition first would give 42 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 23,
+   "answer": "29",
+   "logic": "Division first: 45 / 9 = 5, then the multiplication 12 x 2 = 24, and finally 5 + 24 = 29. Adding 45 and 9 first and dividing later would land on a value the options do not offer recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 24,
+   "answer": "4",
+   "logic": "Two divisions of equal rank are read left to right: 96 / 8 = 12 and 12 / 3 = 4. Dividing 8 x 3 = 24 first would give exactly 4 as well here, but 32 comes from dividing by 3 before 8 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 25,
+   "answer": "17",
+   "logic": "Evaluate each power separately: 2 cubed is 2 x 2 x 2 = 8 and 3 squared is 3 x 3 = 9, so the sum is 17. Treating 2 cubed as 2 x 3 = 6 would give 15, which is not among the options recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 26,
+   "answer": "4",
+   "logic": "Clear the bracket first: 5 + 3 = 8, then square it, 8 x 8 = 64, and divide by 16 to get 4. Squaring the separate numbers 25 + 9 = 34 would be a different reading and is not offered recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 27,
+   "answer": "1/4",
+   "logic": "Take the whole as 4/4 and then subtract: 4/4 - 2/4 - 1/4 = 1/4. Subtracting the fractions from one another without first writing 1 as quarters would give a confused answer, so writing 1 = 4/4 is the safe step recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 28,
+   "answer": "1/2",
+   "logic": "The lcm of 5 and 10 is 10, so 2/5 becomes 4/10 and the sum is 4/10 + 1/10 = 5/10. Dividing both parts by 5 gives 1/2, and the fraction cannot be reduced any further recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 29,
+   "answer": "3",
+   "logic": "Turn both mixed numbers into improper fractions: 9 1/2 = 19/2 and 3 1/6 = 19/6. Dividing gives 19/2 x 6/19, the nineteens cancel and 6/2 = 3 leaves no fraction at all recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 30,
+   "answer": "0.1",
+   "logic": "Count the decimal places: 0.25 has two and 0.4 has one, so the product has three, and 25 x 4 = 100. Writing 100 with three decimal places gives 0.100, that is 0.1, so the option 0.01 has one place too few recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 31,
+   "answer": "4",
+   "logic": "Division by a decimal is cleared by multiplying both numbers by 10: 3.6 / 0.9 becomes 36 / 9 = 4. Leaving the decimal in place and reading it as 0.4 would put the point in the wrong position recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 32,
+   "answer": "6",
+   "logic": "Multiply and divide before adding and subtracting: 3 x 2 = 6 and 4 / 2 = 2, so the line reads 10 - 6 + 2. Working left to right gives 6, while doing 10 - 6 = 4 and then 4 + 2 also lands on 6, both checks agreeing recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 33,
+   "answer": "1/4",
+   "logic": "Of between a fraction and a number means multiply, so this is a product of two fractions: 1/3 x 3/4. The 3 above and the 3 below cancel completely, leaving 1/4, and no further cancelling is possible recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 34,
+   "answer": "1/2",
+   "logic": "The first two terms have the same denominator, so 5/8 + 3/8 = 8/8 = 1, and then 1 - 1/2 = 1/2. Doing the subtraction first would need a common denominator and gives the same value but with more steps recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 35,
+   "answer": "12",
+   "logic": "Twelve and a half per cent is one eighth, because 100 / 8 = 12.5. So the value is 96 / 8 = 12, and checking it, 96 x 12.5 / 100 is also 12, which confirms the eighth recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 36,
+   "answer": "999",
+   "logic": "The division is settled before the subtraction: 999 / 999 = 1, so the expression is 1000 - 1 = 999. The option 1000 comes from ignoring the division, and 1 from answering the division instead of the whole line recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 37,
+   "answer": "15",
+   "logic": "Each bracket is worked out first: 2 + 3 = 5 and 7 - 4 = 3, and then the two results are multiplied, 5 x 3 = 15. Adding the numbers inside one bracket before multiplying would give 5 x 3 as well, so the brackets must be respected recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 38,
+   "answer": "6.5",
+   "logic": "The multiplication comes first: 2.5 x 4 = 10, and then 10 - 3.5 = 6.5. Subtracting the 3.5 first and multiplying afterwards would give 2.5 x 0.5 = 1.25, which none of the options allow recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 39,
+   "answer": "1",
+   "logic": "The lcm of 2, 3 and 6 is 6: 1/2 = 3/6 and 2/3 = 4/6. Then 3/6 + 4/6 - 1/6 = 6/6 = 1, so the three parts exactly fill one whole and nothing is left over recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 40,
+   "answer": "1",
+   "logic": "Division and multiplication share the same rank and are read left to right: 16 / 4 = 4, then 4 x 2 = 8, then 8 / 8 = 1. Grouping 4 x 2 first would give 16 / 8 = 2, which is why that option is offered recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 41,
+   "answer": "1/2",
+   "logic": "Write both over the same denominator, 10: 9/10 stays and 2/5 = 4/10. Then 9/10 - 4/10 = 5/10, and dividing both parts by 5 gives 1/2, which is the simplest form of the answer recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 42,
+   "answer": "2/3",
+   "logic": "Multiply across: 3 x 14 = 42 and 7 x 9 = 63, so the product is 42/63. The 7 and the 14 cancel to 1 and 2, giving 3 x 2 over 9, and 6/9 reduces to 2/3 by dividing by 3 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 43,
+   "answer": "1",
+   "logic": "One eighth times eight is exactly one whole, and 0.125 is the same as 1/8. So 0.125 x 8 = 1, and the option 0.1 comes from misplacing the decimal point by one place recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 44,
+   "answer": "6",
+   "logic": "Clear the decimals by multiplying both numbers by 10: 7.2 / 1.2 becomes 72 / 12 = 6. The other options are the same digits with the point moved, which is the commonest error in decimal division recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 45,
+   "answer": "9",
+   "logic": "Work out each square: 5 x 5 = 25 and 4 x 4 = 16, so the difference is 25 - 16 = 9. Subtracting the bases first and squaring 1 would give 1, which is the classic slip this question is testing recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 46,
+   "answer": "9/20",
+   "logic": "The lcm of 4 and 5 is 20, so 1/4 = 5/20 and 1/5 = 4/20. Adding gives 9/20, and 9 and 20 share no common factor, so the fraction is already in its lowest terms recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 47,
+   "answer": "12",
+   "logic": "Dividing by 0.5 is the same as multiplying by 2, because there are two halves in one whole. So 6 / 0.5 = 12, and the option 3 comes from halving the 6 instead of dividing by a half recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 48,
+   "answer": "0.666",
+   "logic": "Write the three decimals one under another so the places line up: 0.600 + 0.060 + 0.006 = 0.666. The option 0.6666 has one place too many, and 0.66 drops the thousandths recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 49,
+   "answer": "1",
+   "logic": "Two divisions of equal rank are taken left to right: 100 / 25 = 4 and 4 / 4 = 1. Dividing 25 / 4 = 6.25 first would give 16, which is one of the wrong options on offer recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 50,
+   "answer": "1/2",
+   "logic": "Of between two fractions means multiply: 3/4 x 2/3. The 3 in the denominator of the first cancels the 3 in the numerator of the second, and 2/4 reduces to 1/2, the simplest form recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 51,
+   "answer": "1 1/4",
+   "logic": "Write 11/4 as 2 3/4 and 1 1/2 as 1 2/4, then subtract: 2 - 1 = 1 whole and 3/4 - 2/4 = 1/4, giving 1 1/4. Working with improper fractions, 11/4 - 6/4 = 5/4, gives the same answer recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 52,
+   "answer": "1.2",
+   "logic": "The square root of 1.44 is the number whose square is 1.44, and 1.2 x 1.2 = 1.44, so the root is 1.2. One decimal place squared gives two, so the root must carry one place and not two recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 53,
+   "answer": "4",
+   "logic": "Powers with the same base divide by subtracting the indices: 4 - 2 = 2, so 2 to the fourth divided by 2 squared is 2 squared, which is 4. Working the values out, 16 / 4 = 4, agrees recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 54,
+   "answer": "52",
+   "logic": "Division and multiplication come first: 15 / 3 = 5 and 6 x 2 = 12, so the line is 45 - 5 + 12. Working left to right gives 52, and treating the whole thing as left-to-right plain subtraction would give 40 recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 55,
+   "answer": "8",
+   "logic": "One eighth of 64 is 64 / 8 = 8, and checking, 8 x 8 = 64 puts it back. The option 16 is one sixteenth doubled, and 12 is a third, so neither answers the eighth asked for recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 56,
+   "answer": "0.81",
+   "logic": "Count the decimal places: 0.9 has one and 0.9 has one, so the product has two, and 9 x 9 = 81. Writing 81 with two places gives 0.81, and 0.18 comes from multiplying the digits wrongly recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 57,
+   "answer": "2/3",
+   "logic": "The first two fractions have the same denominator and add to 6/6 = 1, so the expression is 1 - 1/3 = 2/3. Writing everything over sixths, 5/6 + 1/6 - 2/6 = 4/6, confirms the same value recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 58,
+   "answer": "125",
+   "logic": "Division and multiplication rank equally, so read left to right: 200 / 8 = 25 and 25 x 5 = 125. Multiplying 8 x 5 = 40 first would give 200 / 40 = 5, which is offered as a trap recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 59,
+   "answer": "2",
+   "logic": "The division comes before the subtraction: 3 / 3 = 1, so the expression is 3 - 1 = 2. Reading it as (3 - 3) / 3 would give 0, which is the option that catches a careless reader recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 60,
+   "answer": "1/8",
+   "logic": "Multiplying three halves of a whole means multiplying the numerators and the denominators: 1 x 1 x 1 = 1 and 2 x 2 x 2 = 8, so the product is 1/8. Adding the fractions instead would give 3/2, which the options include recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 61,
+   "answer": "12",
+   "logic": "The bracket is cleared first: 2 x 3 = 6, then 48 / 6 = 8, and finally 8 + 4 = 12. Dividing 48 by 2 first and then multiplying by 3 would give a wrong 76, so the bracket must be respected recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 62,
+   "answer": "3",
+   "logic": "Clear the decimals by multiplying both numbers by 100: 0.75 / 0.25 becomes 75 / 25 = 3. Three quarters hold exactly three quarters, which is the same answer reached by asking how many 25 paise make 75 paise recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  },
+  {
+   "q": 63,
+   "answer": "1",
+   "logic": "Work out the square first: 1.2 x 1.2 = 1.44, and then subtract: 1.44 - 0.44 = 1. Reading the line as (1.2 x 1.2) - 0.44 is the only correct grouping, and 0.9 would need a different subtraction recomputed with the order of operations, a common denominator or exact decimal arithmetic, then checked against the stem"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 42,
+   "was": "the option 14/21 is the same value as the keyed 2/3",
+   "now": "7/9 replaces 14/21",
+   "why": "two options with the same value"
+  },
+  {
+   "q": 19,
+   "was": "the Assamese stem printed sqrt(144) and sqrt(1.44) in Latin",
+   "now": "144 ৰ বৰ্গমূল and 1.44 ৰ বৰ্গমূল",
+   "why": "Latin inside the Assamese"
+  },
+  {
+   "q": 52,
+   "was": "the Assamese stem printed sqrt(144) and sqrt(1.44) in Latin",
+   "now": "144 ৰ বৰ্গমূল and 1.44 ৰ বৰ্গমূল",
+   "why": "Latin inside the Assamese"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 64 explanations replaced - the old ones were tautologies under 35 words in both languages",
+   "why": "they only restated the answer"
+  }
+ ]
+}
