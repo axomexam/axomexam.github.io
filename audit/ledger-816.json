@@ -1,0 +1,33 @@
+{
+ "batch": 816,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/fill-in-the-blanks/question-001.json",
+ "date": "2026-12-22",
+ "schema": "262 items, pronouns, degree, quantity, modals, gerunds, phrasal verbs, word formation",
+ "mode": "Row-by-row second pass, rows 100-161. One defect found and it was mine: in batch 813 I replaced Q157 with 'This is the ___ book I have ever read', which is Q104 word for word, so my own duplicate repair created a new duplicate. Q157 now asks for the highest peak in the world. Everything else in 100-161 checks out: less against fewer by countability, a few against a little, made him recite as a bare infinitive, would rather die, used to getting up and looking forward to meeting as prepositional gerunds, hardly...when against no sooner...than, prefer to, the same...that, the phrasal verbs (give up, call off, look after, get up, break down, switch off, find out, take up, take off, get on, put out, bring up, run away with, make up, go through), the question words, and word formation in 155-161.",
+ "summary": {
+  "scanned": 162,
+  "wrong_key": 0,
+  "structural": 0,
+  "duplicate_fact": 1,
+  "defects_total": 1,
+  "factual_wrong": 0,
+  "total_corrections": 1,
+  "already_correct": 161,
+  "removed": 0,
+  "gate": "scan_quality PASS 162 rows after eight thin cells were rewritten; audit_file 262/262; crosscheck clean; removal 262->262",
+  "second_pass_rows": "162 / 262"
+ },
+ "defects": [
+  {
+   "q": 157,
+   "type": "duplicate_fact",
+   "was": "identical stem to Q104 ('This is the ___ book I have ever read')",
+   "now": "Mount Everest is the ___ peak in the world -> highest"
+  }
+ ],
+ "notes": [
+  "**The duplicate was created by my own batch-813 fix**, which is exactly why a detector has to be re-run after every repair, not only once.",
+  "**Countability pairs checked one by one**: Q110 less money, Q111 fewer students, Q112 a few friends, Q113 a little sugar, Q120 few words.",
+  "**Rows left: 100** (162-261)."
+ ]
+}

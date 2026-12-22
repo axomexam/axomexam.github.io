@@ -102,3 +102,65 @@
 | 97 | Fill in the blank: Both the teacher ___ the students were present. | and | both is a paired conjunction whose second half is and | or, nor and but cannot complete the both pair | correct |
 | 98 | Fill in the blank: Not only he ___ also his friends came. | but | not only is completed by but also | and, or and so break the not only pair | correct |
 | 99 | Fill in the blank: This is ___ book, not yours. | my | a possessive adjective is needed before the noun book | mine stands alone, me is an object pronoun, myself is reflexive | correct |
+| 100 | Fill in the blank: The book is ___. | mine | the predicate needs a possessive pronoun standing alone | my needs a noun after it, me is an object pronoun, myself is reflexive | correct |
+| 101 | Fill in the blank: He hurt ___ while playing. | himself | the subject and object are the same person, so the reflexive is needed | him points to another person, his is possessive, he is a subject form | correct |
+| 102 | Fill in the blank: She did the work ___. | herself | doing it alone needs the reflexive that mirrors the subject | her is an object pronoun, hers a possessive, she a subject form | correct |
+| 103 | Complete the sentence: He is taller ___ his brother. | than | a comparative degree is followed by than | then is time, to and from belong to other adjectives | correct |
+| 104 | Complete the sentence: This is the ___ book I have ever read. | best | ever read across all books needs the superlative best | better compares two, good is positive, well is an adverb | correct |
+| 105 | Complete the sentence: She sings ___ than her sister. | better | than marks a comparison of two, and the adverb is better | best is superlative, good is an adjective, well cannot take than here | correct |
+| 106 | Fill in the blank: He works ___ than anyone else. | harder | than needs the comparative of hard, which is harder | hardest is superlative, hard is positive, hardly means scarcely | correct |
+| 107 | Fill in the blank: He is the ___ of the two brothers. | elder | elder is used of two and for seniority within a family | older is for age generally, eldest and oldest need three or more | correct |
+| 108 | Fill in the blank: She spoke very ___. | softly | the verb spoke needs an adverb of manner | soft is an adjective, softness a noun, softer a comparison | correct |
+| 109 | Fill in the blank: He ran ___ to catch the train. | fast | fast is both adjective and adverb, so it modifies ran | fastly is not a word, faster and fastest need a comparison | correct |
+| 110 | Complete the sentence: I have ___ money than you. | less | money is uncountable, so the comparative is less | fewer is for countable nouns, little is positive, least superlative | correct |
+| 111 | Fill in the blank: There are ___ students today. | fewer | students are countable, so the comparative is fewer | less is for mass nouns, little positive, least superlative | correct |
+| 112 | Fill in the blank: He has ___ friends here. | a few | friends is countable and the sense is some, so a few | a little is for mass nouns, much and less do not fit countable friends | correct |
+| 113 | Fill in the blank: She has ___ sugar in her tea. | a little | sugar is uncountable and the sense is some, so a little | a few is countable, many is countable, fewer is a comparison | correct |
+| 114 | Fill in the blank: You ___ obey your parents. | should | should marks moral duty towards parents | could is ability, would is habit or condition, may is permission | correct |
+| 115 | Fill in the blank: He ___ swim when he was five. | could | past ability in a when he was five clause takes could | can is present, may is permission, must is obligation | correct |
+| 116 | Fill in the blank: ___ I come in, sir? | May | may is the modal that asks formal permission of a superior | must and should state obligation, ought would need to after it | correct |
+| 117 | Complete the sentence: You ___ not smoke here. | must | must not states a prohibition on smoking in this place | can not is ability, may not refuses permission, would not is willingness | correct |
+| 118 | Fill in the blank: She ___ be at home now. | might | might marks a present possibility about where she is now | must asserts certainty, should expectation, need does not fit the sense | correct |
+| 119 | Fill in the blank: You ___ have told me earlier. | should | should have with a past participle marks a past duty not done | would, could and might have would change the sense to hypothesis | correct |
+| 120 | Fill in the blank: He is a man of ___ words. | few | few before a plural noun means not many, the mark of a quiet man | less is mass, little is mass, much is mass and positive | correct |
+| 121 | Fill in the blank: The teacher made him ___ the poem. | recite | make takes a bare infinitive after its object | recites and recited are finite, reciting breaks the make pattern | correct |
+| 122 | Fill in the blank: I would rather ___ than beg. | die | would rather takes the bare infinitive | to die adds a to that would rather forbids, died and dying are wrong forms | correct |
+| 123 | Fill in the blank: She is used to ___ early. | getting up | used to as an adjective takes a gerund | get up is the infinitive, gets up and got up are finite | correct |
+| 124 | Fill in the blank: He is looking forward to ___ you. | meeting | the to here is a preposition, so a gerund follows | meet, met and meets are not gerunds | correct |
+| 125 | Fill in the blank: It is no use ___ over spilt milk. | crying | it is no use takes a gerund | cry, cried and cries are finite or infinitive forms | correct |
+| 126 | Fill in the blank: Hardly had he arrived ___ the meeting began. | when | hardly had is paired with when | than pairs with no sooner, then is time, that is a relative word | correct |
+| 127 | Fill in the blank: No sooner had he arrived ___ he left. | than | no sooner is paired with than | when pairs with hardly, then is time, that is relative | correct |
+| 128 | Fill in the blank: He prefers tea ___ coffee. | to | prefer takes to before the second item | than borrowed from comparison, from and over are not used with prefer | correct |
+| 129 | Fill in the blank: She is the same girl ___ came yesterday. | that | the same takes that as its relative | who is possible in speech but the same...that is the fixed pattern here, which and whom fail the subject slot | correct |
+| 130 | Fill in the blank: This is the house ___ I was born. | where | the relative replaces in which for a place | which and that need a preposition, when is for time | correct |
+| 131 | Fill in the blank: He is the boy ___ won the prize. | who | the relative is the subject of won and refers to a person | which is for things, whom is the object form, whose needs a noun after it | correct |
+| 132 | Fill in the blank: He ___ up smoking last year. | gave | give up is the phrasal verb meaning to stop | took, put and made form other phrasal verbs with up | correct |
+| 133 | Fill in the blank: The meeting was ___ off due to rain. | called | call off is the phrasal verb meaning to cancel a meeting | taken, made and kept do not mean cancelling with off | correct |
+| 134 | Fill in the blank: She ___ after her younger brother. | looks | look after means to take care of | sees, watches and takes do not carry the caring sense with after | correct |
+| 135 | Fill in the blank: He ___ up early every morning. | gets | get up means to rise from bed | takes, makes and puts form other idioms with up | correct |
+| 136 | Fill in the blank: The car ___ down on the highway. | broke | break down means to stop working | fell, took and put do not mean a vehicle failing | correct |
+| 137 | Fill in the blank: Please ___ off the light before leaving. | switch | switch off is the fixed verb for a light | shut, close and take do not collocate with off for a light | correct |
+| 138 | Fill in the blank: He ___ out the truth at last. | found | find out is the phrasal verb meaning to discover the truth | looked, took and made do not mean discovering with out | correct |
+| 139 | Fill in the blank: She ___ up the matter with her boss. | took | take up a matter means to raise it for discussion | made, put and gave do not carry that sense with up | correct |
+| 140 | Fill in the blank: The plane ___ off at six. | took | take off is the fixed phrase for a plane leaving the ground | made, got and put do not describe departure | correct |
+| 141 | Fill in the blank: He ___ on well with his colleagues. | gets | get on well with means to have a good relationship | takes, makes and puts do not form this idiom | correct |
+| 142 | Fill in the blank: She ___ out the candle before sleeping. | put | put out means to extinguish a flame | took, made and gave do not mean extinguishing | correct |
+| 143 | Fill in the blank: He was ___ up by his uncle. | brought | bring up means to raise a child | taken, made and put do not mean rearing | correct |
+| 144 | Fill in the blank: The thief ___ away with the money. | ran | run away with means to escape carrying something | took, made and got do not form this idiom | correct |
+| 145 | Fill in the blank: She ___ up the quarrel with her friend. | made | make up a quarrel means to end it | took, put and gave do not mean reconciliation | correct |
+| 146 | Fill in the blank: He ___ through his savings in a year. | went | go through money means to spend it all | took, made and put do not mean exhausting savings | correct |
+| 147 | Fill in the blank: ___ is your name? | What | the answer is a name, a thing, so what is asked | who asks for a person, whom is the object form, whose asks possession | correct |
+| 148 | Fill in the blank: ___ do you live? | Where | the answer to the question is a place, so where is asked | when asks time, why reason, how manner | correct |
+| 149 | Fill in the blank: ___ are you crying? | Why | the answer is a reason for crying | what asks a thing, where a place, which a choice | correct |
+| 150 | Fill in the blank: ___ old are you? | How | how old is the fixed phrase for age | what, which and when do not combine with old for age | correct |
+| 151 | Fill in the blank: ___ book is this? | Whose | the answer names the owner, so the possessive question word | who and whom ask the person, which asks a choice | correct |
+| 152 | Fill in the blank: ___ of the two is better? | Which | which selects one out of a stated set of two | who is for people asked openly, what for things unknown, whom the object form | correct |
+| 153 | Fill in the blank: ___ did you meet at the station? | Whom | the question word is the object of meet, so the object form | who would be the subject form, which and whose do not fit a person met | correct |
+| 154 | Fill in the blank: ___ will you return? | When | the answer to the question is a time, so when is asked | where asks place, why reason, how manner | correct |
+| 155 | Fill in the blank: He is a ___ (success) businessman. | successful | an adjective is needed before the noun businessman | success is a noun, successfully an adverb, succeed a verb | correct |
+| 156 | Fill in the blank: She sings ___ (beautiful). | beautifully | the verb sings needs an adverb of manner | beautiful is an adjective, beauty a noun, beautify a verb | correct |
+| 157 | Fill in the blank: Mount Everest is the ___ peak in the world. | highest | the superlative is needed with the before a comparison across the world | higher compares two, high is positive, highly is an adverb | corrected in batch 816 |
+| 158 | Fill in the blank: Honesty is the best ___ (politics). | policy | the proverb needs the noun policy, not the subject politics | politics is the field, politician a person, political an adjective | correct |
+| 159 | Fill in the blank: He is a good ___ (lead). | leader | a person who leads is the noun leader | leading is a participle, lead is the verb, leadership is the quality | correct |
+| 160 | Fill in the blank: Her ___ (kind) moved us. | kindness | the possessive her needs a noun, and kindness is that noun | kind is an adjective, kindly an adverb, kinder a comparison | correct |
+| 161 | Fill in the blank: The ___ (differ) is small. | difference | the article the needs a noun, and difference is that noun | different is an adjective, differ a verb, differently an adverb | correct |
