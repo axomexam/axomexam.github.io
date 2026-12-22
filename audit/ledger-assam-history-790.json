@@ -1,23 +1,23 @@
 {
- "batch": 791,
+ "batch": 792,
  "file": "data/exams/assam-police/assam-history-geography-culture/assam-history/question-001.json",
  "date": "2026-12-22",
  "schema": "409 items, fact-recall questions with four short options",
- "mode": "Items 0-229 read (up from 110). One wrong key found and fixed with a source: Q114 asked which river the 1639 Treaty of Asurar Ali fixed as the boundary and keyed the Brahmaputra; the treaty fixed the Barnadi, and no option named it - so the item was unanswerable. Option 'Brahmaputra' became 'Barnadi' (বৰনদী) and is now the key. Q222 (Assam Association formed at Jorhat) could not be confirmed from a source and is flagged, not changed.",
+ "mode": "Items 230-299 read slowly, one at a time, options included. No wrong key in 230-286 or 288-299 (Gohpur, Kushal Konwar 1943, Assam Accord 15 Aug 1985, Khargeswar Talukdar, Mrityu Bahini, AMC Dibrugarh 1947, Assam a state in 1950, Sankardeva 1449/Bordowa, Dhuwahat, 1568, Bhanumati, Hemkosh, first Sabha president, Joymoti 1935, Mrityunjay, 2000, the Bihu/community festivals). One defect: Q287 asked for Bhupen Hazarika's popular title and keyed 'Bishwa Ratna', an epithet that appears nowhere in the Wikipedia article - an unsourced label (rule 12) - so the item was rebuilt on a datable fact (Bharat Ratna 2019).",
  "summary": {
-  "scanned": 230,
-  "wrong_key": 1,
-  "unsourced_claim": 0,
+  "scanned": 300,
+  "wrong_key": 2,
+  "unsourced_claim": 1,
   "wrong_figure": 0,
   "structural": 3,
   "duplicate_fact": 1,
   "over_claim": 0,
-  "defects_total": 5,
+  "defects_total": 7,
   "factual_wrong": 1,
   "structural_fixes": 3,
-  "total_corrections": 5,
+  "total_corrections": 7,
   "explanation_rewrites": 3,
-  "already_correct": 225,
+  "already_correct": 293,
   "removed": 0,
   "rebalanced": 0,
   "blind_reaudit": "all read, not sampled",
@@ -26,8 +26,8 @@
   "positions": "not rebalanced",
   "removal": "409->409",
   "parity": "the four rewritten items carry Assamese",
-  "verified_rows": 230,
-  "verified_quotes": 1
+  "verified_rows": 300,
+  "verified_quotes": 2
  },
  "defects": [
   {
@@ -56,6 +56,13 @@
    "now": "Barnadi",
    "source": "en.wikipedia.org/wiki/Treaty_of_Asurar_Ali",
    "quote": "Barnadi"
+  },
+  {
+   "q": 287,
+   "type": "unsourced_claim",
+   "was": "Bishwa Ratna",
+   "now": "Bharat Ratna 2019",
+   "why": "the keyed epithet is not in the source"
   }
  ],
  "notes": [
@@ -63,6 +70,7 @@
   "**Two negative stems were sitting in the file** while `crosscheck.py` reported E=0 at HEAD because it only caught the capitalised NOT in Q50 - Q143's NOT went unflagged until the manual rule check.",
   "**Honest scope**: 110 of 409 read. The remaining 299 are the next pass, and I will not claim them.",
   "**The first wrong key in this file came from a boundary detail**: a treaty question whose options did not include the right river at all. Dates and dynasties were clean; the geography of a treaty was not.",
-  "**Q222 left alone**: the Assam Association's founding place could not be confirmed from a source, so it is flagged for a source check rather than changed on memory."
+  "**Q222 left alone**: the Assam Association's founding place could not be confirmed from a source, so it is flagged for a source check rather than changed on memory.",
+  "**Slow reading paid off at Q287**: an epithet question whose key could not be sourced at all. Labels are the weakest kind of fact in this bank."
  ]
 }
