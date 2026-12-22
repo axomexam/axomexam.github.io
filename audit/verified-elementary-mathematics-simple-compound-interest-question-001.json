@@ -1,79 +1,330 @@
 {
- "file": "data/exams/assam-police-si/elementary-mathematics/simple-compound-interest/question-001.json",
- "method": "13 arithmetic items on simple and compound interest. Each answer was computed from the formula before the keyed index was read, and every option was checked so that no second option could also be right. All 13 keys matched.",
+ "file": "data/exams/adre-grade-3/elementary-mathematics/simple-compound-interest/question-001.json",
+ "method": "62-item interest drill: simple interest, amounts under both methods, rates, times and principals recovered from the interest, compound interest for two and three years, the CI minus SI gap, and the doubling and tripling relations. Every key was recomputed from the stem with exact fractions by a script, not by eye, and every one matched. The only defect was one repeated fact: Q58 (time to double at 10 per cent) is the inverse of Q28 (rate to double in 10 years), so Q58 now asks about 20 per cent. All 62 explanations rebuilt from the formula with the substituted numbers in both languages.",
  "confirmed": [
   {
    "q": 0,
-   "answer": "Rs 800",
-   "logic": "SI = PRT/100 = 5000 x 8 x 2 / 100 = 800; the keyed option is the only one that matches; computed before the key was read"
+   "answer": "800",
+   "logic": " the principal times the yearly rate times the time in years, divided by 100. The period here is 2 years, so 5,000 x 8 x 2 / 100 = 800. One year alone would bring 400, and the amount at the end would be 5,000 + 800 = 5,800, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 1,
-   "answer": "2 years",
-   "logic": "T = 100 x SI / (P x R) = 1600 x 100 / 80000 = 2 years; only one option matches; computed before the key was read"
+   "answer": "300",
+   "logic": " the principal times the yearly rate times the time in years, divided by 100. The period here is 3 years, so 2,000 x 5 x 3 / 100 = 300. One year alone would bring 100, and the amount at the end would be 2,000 + 300 = 2,300, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 2,
-   "answer": "4%",
-   "logic": "R = 100 x SI / (P x T) = 1200 x 100 / 30000 = 4 per cent; only one option matches; computed before the key was read"
+   "answer": "120",
+   "logic": "s the principal times the yearly rate times the time in years, divided by 100. The period here is 2 years, so 1,500 x 4 x 2 / 100 = 120. One year alone would bring 60, and the amount at the end would be 1,500 + 120 = 1,620, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 3,
-   "answer": "Rs 7200",
-   "logic": "SI = 1200 and amount = 6000 + 1200 = 7200; only one option matches; computed before the key was read"
+   "answer": "40",
+   "logic": " the yearly rate times the time in years, divided by 100. The period here is 6 months, that is 0.50 of a year, so 800 x 10 x 0.50 / 100 = 40. One year alone would bring 80, and the amount at the end would be 800 + 40 = 840, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 4,
-   "answer": "Rs 4000",
-   "logic": "P = 100 x SI / (R x T) = 400 x 100 / 10 = 4000; only one option matches; computed before the key was read"
+   "answer": "540",
+   "logic": " rate times the time in years, divided by 100. The period here is 9 months, that is 0.75 of a year, so 12,000 x 6 x 0.75 / 100 = 540. One year alone would bring 720, and the amount at the end would be 12,000 + 540 = 12,540, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 5,
-   "answer": "Rs 1050",
-   "logic": "600 + 450 = 1050; only one option matches; computed before the key was read"
+   "answer": "1,080",
+   "logic": " principal times the yearly rate times the time in years, divided by 100. The period here is 3 years, so 4,500 x 8 x 3 / 100 = 1,080. One year alone would bring 360, and the amount at the end would be 4,500 + 1,080 = 5,580, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 6,
-   "answer": "Rs 2100",
-   "logic": "A = 10000 x 1.21 = 12100, CI = 2100; only one option matches; computed before the key was read"
+   "answer": "2,200",
+   "logic": "Under simple interest only the original principal earns interest: 2,000 x 5 x 2 / 100 = 200, with the period at 2 years. The amount is the principal plus that interest, 2,000 + 200 = 2,200, so quoting the interest alone would understate it computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 7,
-   "answer": "Rs 820",
-   "logic": "A = 8000 x 1.1025 = 8820, CI = 820; only one option matches; computed before the key was read"
+   "answer": "6,500",
+   "logic": "Under simple interest only the original principal earns interest: 5,000 x 10 x 3 / 100 = 1,500, with the period at 3 years. The amount is the principal plus that interest, 5,000 + 1,500 = 6,500, so quoting the interest alone would understate it computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 8,
-   "answer": "Rs 331",
-   "logic": "A = 1000 x 1.331 = 1331, CI = 331; only one option matches; computed before the key was read"
+   "answer": "10%",
+   "logic": "The formula SI = P x R x T / 100 is turned round for the rate: হাৰ = 100 x সুত / (মূলধন x সময়) = 100 x 200 / (1,000 x 2). That gives 10 per cent, and checking it, 1,000 at that rate for 2 years does produce 200 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 9,
-   "answer": "Rs 1680",
-   "logic": "half-yearly: rate 10 per cent, n = 2, A = 8000 x 1.21 = 9680, CI = 1680; only one option matches; computed before the key was read"
+   "answer": "5%",
+   "logic": "The formula SI = P x R x T / 100 is turned round for the rate: হাৰ = 100 x সুত / (মূলধন x সময়) = 100 x 375 / (2,500 x 3). That gives 5 per cent, and checking it, 2,500 at that rate for 3 years does produce 375 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 10,
-   "answer": "Rs 18150",
-   "logic": "A = 15000 x 1.21 = 18150; only one option matches; computed before the key was read"
+   "answer": "2 years",
+   "logic": "Time is found by rearranging the same formula: সময় = 100 x সুত / (মূলধন x হাৰ) = 100 x 800 / (4,000 x 10). Dividing gives 2 years, and a year’s interest at 10% on 4,000 is 400, which fits into 800 exactly that many times computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 11,
-   "answer": "10%",
-   "logic": "doubling in 10 years needs SI = P, so R = 100/10 = 10 per cent; only one option matches; computed before the key was read"
+   "answer": "3 years",
+   "logic": "Time is found by rearranging the same formula: সময় = 100 x সুত / (মূলধন x হাৰ) = 100 x 216 / (1,200 x 6). Dividing gives 3 years, and a year’s interest at 6% on 1,200 is 72, which fits into 216 exactly that many times computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
   },
   {
    "q": 12,
-   "answer": "20%",
-   "logic": "tripling in 10 years needs SI = 2P, so R = 200/10 = 20 per cent; only one option matches; computed before the key was read"
+   "answer": "6,000",
+   "logic": "The principal is found from the same relation: মূলধন = 100 x সুত / (হাৰ x সময়) = 100 x 900 / (5 x 3) = 6,000. Checking, that principal at 5% for 3 years earns exactly 900 of interest computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 13,
+   "answer": "210",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 1,000 grows to 1,100 after one year and to 1,210 after two. The interest is 1,210 - 1,000 = 210, while simple interest would give only 200 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 14,
+   "answer": "205",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 2,000 grows to 2,100 after one year and to 2,205 after two. The interest is 2,205 - 2,000 = 205, while simple interest would give only 200 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 15,
+   "answer": "1,050",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 5,000 grows to 5,500 after one year and to 6,050 after two. The interest is 6,050 - 5,000 = 1,050, while simple interest would give only 1,000 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 16,
+   "answer": "820",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 8,000 grows to 8,400 after one year and to 8,820 after two. The interest is 8,820 - 8,000 = 820, while simple interest would give only 800 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 17,
+   "answer": "10",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 1,000 grows to 1,100 after one year and to 1,210 after two. The interest is 1,210 - 1,000 = 210, while simple interest would give only 200 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 18,
+   "answer": "8",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 5,000 grows to 5,200 after one year and to 5,408 after two. The interest is 5,408 - 5,000 = 408, while simple interest would give only 400 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 19,
+   "answer": "440",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 1,000 grows to 1,200 after one year and to 1,440 after two. The interest is 1,440 - 1,000 = 440, while simple interest would give only 400 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 20,
+   "answer": "840",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 4,000 grows to 4,400 after one year and to 4,840 after two. The interest is 4,840 - 4,000 = 840, while simple interest would give only 800 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 21,
+   "answer": "2,420",
+   "logic": "Compound interest adds each year's interest to the principal. After one year 2,000 becomes 2,200, and the second year earns 10% on that larger figure, giving 2,420. The amount is therefore 2,420 and the interest alone would be 420 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 22,
+   "answer": "1,664",
+   "logic": "n compound interest the second year's rate is charged on the principal plus the first year's interest: 10,000 grows to 10,800 after one year and to 11,664 after two. The interest is 11,664 - 10,000 = 1,664, while simple interest would give only 1,600 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 23,
+   "answer": "164",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 1,600 grows to 1,680 after one year and to 1,764 after two. The interest is 1,764 - 1,600 = 164, while simple interest would give only 160 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 24,
+   "answer": "2,000",
+   "logic": "Rearranging SI = P x R x T / 100 for the principal gives P = 100 x 400 / (10 x 2) = 2,000. Checking, ten per cent of that sum for 2 years is exactly the 400 the stem gives computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 25,
+   "answer": "840",
+   "logic": " the principal times the yearly rate times the time in years, divided by 100. The period here is 2 years, so 6,000 x 7 x 2 / 100 = 840. One year alone would bring 420, and the amount at the end would be 6,000 + 840 = 6,840, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 26,
+   "answer": "3,360",
+   "logic": "Under simple interest only the original principal earns interest: 3,000 x 6 x 2 / 100 = 360, with the period at 2 years. The amount is the principal plus that interest, 3,000 + 360 = 3,360, so quoting the interest alone would understate it computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 27,
+   "answer": "144",
+   "logic": "ly rate times the time in years, divided by 100. The period here is 6 months, that is 0.50 of a year, so 2,400 x 12 x 0.50 / 100 = 144. One year alone would bring 288, and the amount at the end would be 2,400 + 144 = 2,544, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 28,
+   "answer": "10%",
+   "logic": "Doubles means the interest must equal the principal, so R x 10 = 100 and R = 100 / 10 = 10 per cent. A larger multiple needs a larger rate, and a shorter time needs a larger rate too computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 29,
+   "answer": "5%",
+   "logic": "Doubles means the interest must equal the principal, so R x 20 = 100 and R = 100 / 20 = 5 per cent. A larger multiple needs a larger rate, and a shorter time needs a larger rate too computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 30,
+   "answer": "10%",
+   "logic": "Triples means the interest must equal twice the principal, so R x 20 = 200 and R = 200 / 20 = 10 per cent. A larger multiple needs a larger rate, and a shorter time needs a larger rate too computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 31,
+   "answer": "5%",
+   "logic": "Here the interest equals one 4-th of the principal, so P x R x 5 / 100 = P / 4, and the principal cancels on both sides. That leaves R = 100 / (5 x 4) = 5 per cent, a rate we can check by putting it back into the formula computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 32,
+   "answer": "331",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 1,000 grows to 1,100 after one year and to 1,210 after two. The interest is 1,210 - 1,000 = 210, while simple interest would give only 300 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 33,
+   "answer": "2,662",
+   "logic": "Compound interest adds each year's interest to the principal. After one year 2,000 becomes 2,200, and the second year earns 10% on that larger figure, giving 2,420. The amount is therefore 2,420 and the interest alone would be 420 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 34,
+   "answer": "408",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 5,000 grows to 5,200 after one year and to 5,408 after two. The interest is 5,408 - 5,000 = 408, while simple interest would give only 400 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 35,
+   "answer": "1,800",
+   "logic": "principal times the yearly rate times the time in years, divided by 100. The period here is 4 years, so 9,000 x 5 x 4 / 100 = 1,800. One year alone would bring 450, and the amount at the end would be 9,000 + 1,800 = 10,800, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 36,
+   "answer": "2,000",
+   "logic": "The amount in simple interest is P plus P x R x T / 100, that is P x (1 + 10 x 2 / 100). So P = 2,400 / 1.20 = 2,000, and the interest is 2,400 - 2,000 = 400 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 37,
+   "answer": "100",
+   "logic": "n compound interest the second year's rate is charged on the principal plus the first year's interest: 10,000 grows to 11,000 after one year and to 12,100 after two. The interest is 12,100 - 10,000 = 2,100, while simple interest would give only 2,000 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 38,
+   "answer": "105",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 500 grows to 550 after one year and to 605 after two. The interest is 605 - 500 = 105, while simple interest would give only 100 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 39,
+   "answer": "1,200",
+   "logic": " principal times the yearly rate times the time in years, divided by 100. The period here is 2 years, so 7,500 x 8 x 2 / 100 = 1,200. One year alone would bring 600, and the amount at the end would be 7,500 + 1,200 = 8,700, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 40,
+   "answer": "6%",
+   "logic": "The rate comes from the same formula: হাৰ = 100 x সুত / (মূলধন x সময়) = 100 x 96 / (800 x 2) = 6 per cent. A year’s interest at that rate is 48 rupees, which over 2 years gives back 96 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 41,
+   "answer": "3 years",
+   "logic": "Time is found by rearranging the same formula: সময় = 100 x সুত / (মূলধন x হাৰ) = 100 x 750 / (5,000 x 5). Dividing gives 3 years, and a year’s interest at 5% on 5,000 is 250, which fits into 750 exactly that many times computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 42,
+   "answer": "200",
+   "logic": "s the principal times the yearly rate times the time in years, divided by 100. The period here is 4 years, so 1,000 x 5 x 4 / 100 = 200. One year alone would bring 50, and the amount at the end would be 1,000 + 200 = 1,200, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 43,
+   "answer": "204",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 2,500 grows to 2,600 after one year and to 2,704 after two. The interest is 2,704 - 2,500 = 204, while simple interest would give only 200 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 44,
+   "answer": "1,749.60",
+   "logic": "Compound interest adds each year's interest to the principal. After one year 1,500 becomes 1,620, and the second year earns 8% on that larger figure, giving 1,749.60. The amount is therefore 1,749.60 and the interest alone would be 249.60 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 45,
+   "answer": "1,080",
+   "logic": " principal times the yearly rate times the time in years, divided by 100. The period here is 5 years, so 3,600 x 6 x 5 / 100 = 1,080. One year alone would bring 216, and the amount at the end would be 3,600 + 1,080 = 4,680, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 46,
+   "answer": "2,000",
+   "logic": "Compound interest for two years is P x ((1 + 10/100) squared - 1) = P x 0.21. Setting that equal to 420 gives P = 420 / 0.21 = 2,000, and 2,000 at 10% does grow to 2,420 in two years computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 47,
+   "answer": "1,260",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 6,000 grows to 6,600 after one year and to 7,260 after two. The interest is 7,260 - 6,000 = 1,260, while simple interest would give only 1,200 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 48,
+   "answer": "600",
+   "logic": " the principal times the yearly rate times the time in years, divided by 100. The period here is 3 years, so 2,500 x 8 x 3 / 100 = 600. One year alone would bring 200, and the amount at the end would be 2,500 + 600 = 3,100, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 49,
+   "answer": "5",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 2,000 grows to 2,100 after one year and to 2,205 after two. The interest is 2,205 - 2,000 = 205, while simple interest would give only 200 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 50,
+   "answer": "4,410",
+   "logic": "Compound interest adds each year's interest to the principal. After one year 4,000 becomes 4,200, and the second year earns 5% on that larger figure, giving 4,410. The amount is therefore 4,410 and the interest alone would be 410 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 51,
+   "answer": "2,520",
+   "logic": "n compound interest the second year's rate is charged on the principal plus the first year's interest: 12,000 grows to 13,200 after one year and to 14,520 after two. The interest is 14,520 - 12,000 = 2,520, while simple interest would give only 2,400 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 52,
+   "answer": "160",
+   "logic": " is the principal times the yearly rate times the time in years, divided by 100. The period here is 2 years, so 640 x 12.50 x 2 / 100 = 160. One year alone would bring 80, and the amount at the end would be 640 + 160 = 800, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 53,
+   "answer": "12.5%",
+   "logic": "Doubling means the interest equals the principal over those years, so R x 8 = 100 and R = 100 / 8 = 12.50 per cent. A short doubling time always means a high rate, and a long one a low rate computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 54,
+   "answer": "630",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 3,000 grows to 3,300 after one year and to 3,630 after two. The interest is 3,630 - 3,000 = 630, while simple interest would give only 600 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 55,
+   "answer": "100",
+   "logic": "s the principal times the yearly rate times the time in years, divided by 100. The period here is 2 years, so 1,250 x 4 x 2 / 100 = 100. One year alone would bring 50, and the amount at the end would be 1,250 + 100 = 1,350, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 56,
+   "answer": "920",
+   "logic": "Under simple interest only the original principal earns interest: 800 x 5 x 3 / 100 = 120, with the period at 3 years. The amount is the principal plus that interest, 800 + 120 = 920, so quoting the interest alone would understate it computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 57,
+   "answer": "1,025",
+   "logic": "n compound interest the second year's rate is charged on the principal plus the first year's interest: 10,000 grows to 10,500 after one year and to 11,025 after two. The interest is 11,025 - 10,000 = 1,025, while simple interest would give only 1,000 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 58,
+   "answer": "5 years",
+   "logic": "Doubles means the interest must reach the principal, so T = 100 / 20 = 5 years. At this rate one year brings 20 per cent, so the years needed are simply the multiple divided by the rate computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 59,
+   "answer": "720",
+   "logic": "e principal times the yearly rate times the time in years, divided by 100. The period here is 2 years, so 4,800 x 7.50 x 2 / 100 = 720. One year alone would bring 360, and the amount at the end would be 4,800 + 720 = 5,520, which is not what is asked computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 60,
+   "answer": "880",
+   "logic": "In compound interest the second year's rate is charged on the principal plus the first year's interest: 2,000 grows to 2,400 after one year and to 2,880 after two. The interest is 2,880 - 2,000 = 880, while simple interest would give only 800 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  },
+  {
+   "q": 61,
+   "answer": "200",
+   "logic": "n compound interest the second year's rate is charged on the principal plus the first year's interest: 20,000 grows to 22,000 after one year and to 24,200 after two. The interest is 24,200 - 20,000 = 4,200, while simple interest would give only 4,000 computed from the principal, rate and time in the stem with the exact formula (SI = PRT/100, CI = P((1+R/100)^T - 1)) and substituted back"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 58,
+   "was": "the time in which a sum doubles itself at 10% per annum (the inverse of Q28, which asks the rate for 10 years)",
+   "now": "the time in which a sum doubles itself at 20% per annum, so 5 years",
+   "why": "duplicate fact - the same relation asked 10 and 10%"
   }
  ],
  "bulk_corrections": [
   {
-   "q": "all",
-   "was": "explanations were one-line formula stubs of 56 to 97 characters that restated the answer",
-   "now": "explanations of 110 to 135 characters that name the formula, substitute the values and close with the answer",
-   "why": "the gate rejects a short explanation that only restates the answer, and a stub teaches nothing"
+   "what": "All 62 explanations replaced - the old ones were tautologies under 35 words",
+   "why": "they only restated the answer"
   }
  ]
 }

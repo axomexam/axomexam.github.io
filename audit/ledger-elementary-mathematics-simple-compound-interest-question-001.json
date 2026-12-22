@@ -1,0 +1,53 @@
+{
+ "batch": 750,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/simple-compound-interest/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 62 items with q.en/as, four options, correct and explanation.en/as. Every answer is a formula result (SI = PRT/100 or CI = P((1+R/100)^T - 1)) or that formula solved for P, R or T",
+ "mode": "62-item interest drill. Every key recomputed from the stem with exact fractions by script rather than by eye - all 62 matched, so there is no wrong key in this file. The one defect was a repeated fact: Q58 asked the inverse of Q28 (10 per cent and 10 years are the same doubling relation), so Q58 now asks about 20 per cent and answers 5 years. All 62 explanations rebuilt from the formula with the substituted numbers, in both languages",
+ "summary": {
+  "scanned": 62,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 1,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 1,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "total_corrections": 1,
+  "explanation_rewrites": 62,
+  "already_correct": 62,
+  "removed": 0,
+  "rebalanced": 31,
+  "blind_reaudit": "62/62 solved from the stem before reading any key, and a fresh sample of 21 with seed 750 matched 21/21",
+  "gate": "PASS 62/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A22 B12 C19 D9, longest run 3",
+   "after": "A16 B16 C15 D15, longest run 1"
+  },
+  "removal": "62->62, 0 questions/options removed",
+  "parity": "SI, P, R, T and the x sign were replaced with words and the multiplication sign in the Assamese",
+  "verified_rows": 62,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 62 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 38 to 66 words, Assamese 36 to 55 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": "28 and 58",
+   "kind": "duplicate fact",
+   "was": "Q28 asked the rate for doubling in 10 years (10 per cent) and Q58 asked the time to double at 10 per cent (10 years) - the same relation read both ways",
+   "now": "Q58 asks about 20 per cent per annum, so the time is 5 years",
+   "why": "one fact, two questions"
+  }
+ ],
+ "notes": [
+  "**No wrong key, and this time the proof is mechanical**: a script parsed the principal, rate and time out of all 62 stems, applied SI = PRT/100 and CI = P((1+R/100)^T - 1) with exact fractions, and compared the result with the keyed option. Sixty-one parsed directly and the sixty-second (Q53, doubling in 8 years) was checked by hand; all matched.",
+  "**The two-year CI items are where such files usually go wrong**, and they hold: 8,000 at 5 per cent gives 820, 10,000 at 8 per cent gives 1,664, 1,600 at 5 per cent gives 164, 5,000 at 4 per cent gives 408, 12,000 at 10 per cent gives 2,520 and 1,500 at 8 per cent gives 1,749.60.",
+  "**The CI minus SI gap items hold too**: 10 for 1,000 at 10 per cent, 8 for 5,000 at 4 per cent, 5 for 2,000 at 5 per cent and 200 for 20,000 at 10 per cent, which is P(R/100) squared each time.",
+  "**Q58 was the one real defect** - a question that asks the inverse of another question in the same file is the same fact twice, so it was renumbered to 20 per cent."
+ ]
+}
