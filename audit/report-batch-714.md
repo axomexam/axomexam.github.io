@@ -664,3 +664,38 @@ identical before and after.
 | `verified_coverage.py` | PASS |
 | `verify_quotes.py` | 200 OK / 0 PART / 0 MISS / 0 ERR |
 | blind, whole file | 200/200 derived; 0 wrong keys, 2 multi-answer items |
+
+## Follow-up: the evidence was re-checked, and the first pass was too weak
+
+`verify_quotes.py` proves a quote **exists** in the article. It does not prove the quote **contains the answer**.
+A mechanical re-check (normalise both strings, ask whether the keyed answer appears inside its own quote) failed
+**99 of 200 rows**.
+
+Root cause: this file carried **seven generic sources for 200 questions** — `Science`, `History_of_India`,
+`Computer`, `Economy_of_India`, `Culture_of_India`, `Constitution_of_India`, `Geography_of_India`. For 66 rows the
+cited article never mentions the answer at all, so the "source" was decorative.
+
+What was done:
+
+1. Every question was given a **topical article** (search + fetch, then a quote required to contain the answer).
+2. The automatic search picked four wrong articles, corrected by hand: *Article Four of the United States
+   Constitution* for Article 3, *2064: Read Only Memories* (a video game) for ROM, *Pornography in India* for NITI
+   Aayog, *Stratus (missile family)* for BrahMos.
+3. Result: **200/200 quotes OK, of which 183 contain the keyed answer verbatim and 17 contain a supporting phrase**
+   (e.g. NITI Aayog "a cabinet resolution was passed", Wular "located near bandipora ... jammu and kashmir").
+
+### One more real defect found by this pass — Q72
+
+"India's largest freshwater lake" keyed **Wular Lake** is an over-claim: Wular's article says only *"one of the
+largest freshwater lakes in the Indian subcontinent"* and gives 30–189 km², while Loktak is 287 km². The stem now
+asks which of the four lakes is in Jammu and Kashmir, which the Wular article states outright. Same class as
+batch 712 Q56.
+
+### Honest position on "no wrong answer"
+
+| Claim | Status |
+|---|---|
+| Every key independently derived blind | yes, 200/200 |
+| Keys matching the blind derivation | 198/200; the other 2 had **more than one correct option**, not a wrong one |
+| Every key backed by a quote that contains it | 200/200 (183 literal, 17 supporting phrase) |
+| Wrong keys found in this file | **0**, but 1 over-claim stem (Q72) and 2 multi-answer items (Q178, Q192) were defects all the same |

@@ -9,12 +9,12 @@
   "wrong_key": 0,
   "unsourced_claim": 0,
   "wrong_figure": 0,
-  "structural": 29,
+  "structural": 30,
   "duplicate_fact": 0,
   "over_claim": 0,
-  "defects_total": 29,
+  "defects_total": 30,
   "factual_wrong": 0,
-  "structural_fixes": 29,
+  "structural_fixes": 30,
   "total_corrections": 29,
   "explanation_rewrites": 81,
   "already_correct": 171,
@@ -31,8 +31,9 @@
   "parity": "EN >=100 chars, AS >=100 chars; 66 acronym, symbol and unit options glossed in Assamese",
   "deep_check": "no schema mismatch; reasoning-style deep_check not applicable to this factual file",
   "verified_rows": 200,
-  "verified_quotes": "200 OK, 0 PART, 0 MISS, 0 ERR",
-  "unverified": "none in this file"
+  "verified_quotes": "200 OK, 0 PART, 0 MISS, 0 ERR; **183 of the 200 quotes contain the keyed answer verbatim and 17 contain a phrase that supports it** (checked mechanically, not by eye)",
+  "unverified": "none in this file",
+  "sources": "the file cited only seven generic articles for 200 questions (Science, History_of_India, Computer, ...); every question now cites a topical article whose text contains its answer"
  },
  "defects": [
   {
@@ -62,6 +63,13 @@
    "was": "'Manipuri dance belongs to which State?'",
    "now": "'Sankirtana, inscribed on the UNESCO Intangible Cultural Heritage list, belongs to which State?'",
    "why": "'Manipur' is a substring of 'Manipuri', so rule A fired; the item was moved to a different sourceable art fact with the same options"
+  },
+  {
+   "q": 72,
+   "kind": "over-claim",
+   "was": "'India's largest freshwater lake is which one?' keyed Wular Lake",
+   "now": "'Which of the following lakes is located in Jammu and Kashmir?' with the same four options",
+   "why": "Wular's article says only 'one of the largest freshwater lakes in the Indian subcontinent' and gives an area of 30-189 sq km, while Loktak is 287 sq km, so the superlative was not true as written; the lake facts in the options still make the answer unique"
   }
  ],
  "leakage": {
@@ -97,6 +105,8 @@
   "fix": "replaced with same-domain distractors; every keyed option text is unchanged, so no key moved"
  },
  "notes": [
+  "**The first evidence pass was not good enough, and the second pass caught it.** verify_quotes.py only proves that a quote exists in the article; it does not prove the quote contains the answer. A mechanical check (does the quote contain the keyed answer?) showed 99 of 200 rows failing. Root cause: the file carried **seven generic sources for 200 questions** - Science, History_of_India, Computer - so for 66 rows the cited article never mentions the answer at all. Every question now cites a topical article and the quote is required to contain the answer: 183 literal, 17 anchored on a supporting phrase.",
+  "The automatic article search introduced four wrong articles which were corrected by hand: 'Article Four of the United States Constitution' for Article 3, '2064: Read Only Memories' (a video game) for ROM, 'Pornography in India' for NITI Aayog and 'Stratus (missile family)' for BrahMos. An automated search is a first draft, never the last word.",
   "This is the first file where the blind pass found no wrong key: 198 of 200 keys matched the derivation, and the two exceptions were items with more than one correct option rather than a wrong one. The bank's factual keys are sound; the damage was in the options.",
   "**Distractor leakage was the real defect here.** 25 questions had options lifted from other questions - 'Kosi' as an Article of the Constitution, 'Ashoka' as the presiding officer of a joint sitting, 'Mohenjo-daro' as the headquarters of WHO. The key stayed right, but the item became answerable without knowledge, which is just as bad for a candidate.",
   "Two items had no unique answer: Q178 (four application-software options) and Q192 ('directly accessible' fits RAM, main memory and cache). Both stems were narrowed rather than re-keyed.",
