@@ -196,7 +196,7 @@
 | 191 | Fill in the blank: He is not used ___ cold weather. | to | be used to takes to and a noun | with, for and of are not selected by used in this sense | correct |
 | 192 | Fill in the blank: We must abide ___ the rules. | by | abide by is the phrasal verb meaning to obey the rules | with, to and for do not give the obey sense with abide | correct |
 | 193 | Fill in the blank: He complied ___ my request. | with | comply with is the fixed collocation | to, for and by are not selected by comply | correct |
-| 194 | Fill in the blank: She is averse ___ hard work. | to | averse takes to before the thing disliked | from is the common error from the sense of turning away | correct |
+| 194 | Fill in the blank: She is averse ___ hard work. | to | averse to takes to before hard work as the disliked thing | from is the common error from the sense of turning away | correct |
 | 195 | Fill in the blank: He is endowed ___ many talents. | with | endow with names what is given | by would be the giver, of and for do not fit | correct |
 | 196 | Fill in the blank: The room is full ___ smoke. | of | full of names the substance that fills the room | on, by and in are not selected by full | correct |
 | 197 | Fill in the blank: He is devoid ___ common sense. | of | devoid of names what is missing | from, with and by are not selected by devoid | correct |
@@ -214,3 +214,53 @@
 | 209 | Fill in the blank: She is keen ___ learning. | on | keen on takes a gerund phrase such as learning | in, at and for are not selected by keen | correct |
 | 210 | Fill in the blank: He is worthy ___ praise. | of | worthy of names what is deserved | for, to and with are not selected by worthy | correct |
 | 211 | Fill in the blank: The teacher was angry ___ the students. | with | angry with takes the people who caused the anger | at is for behaviour, on and from do not fit | correct |
+| 212 | Fill in the blank: He is sorry ___ the delay. | for | sorry for names the thing one regrets | of, on and at are not selected by sorry in this sense | correct |
+| 213 | Fill in the blank: She is famous ___ her singing. | for | famous for names the quality that brings fame | of, with and by are not selected by famous | correct |
+| 214 | Fill in the blank: He is guilty ___ murder. | of | guilty of names the offence the man is charged with | for, with and on are not selected by guilty | correct |
+| 215 | Fill in the blank: He is engaged ___ writing a book. | in | engaged in takes an activity, here a gerund | with would mean engaged to marry or busy with a person, on and at do not fit | correct |
+| 216 | Fill in the blank: We should not laugh ___ others. | at | laugh at means to mock someone, unlike laugh with someone | on, with and for do not carry the mocking sense | correct |
+| 217 | Fill in the blank: He is deaf ___ advice. | to | deaf to means refusing to listen, unlike deaf of one ear | of belongs to the one-ear idiom, for and with do not fit | correct |
+| 218 | Fill in the blank: She is desirous ___ fame. | of | desirous of names what is wanted | for, to and with are not selected by desirous | correct |
+| 219 | Fill in the blank: He is aware ___ the danger. | of | aware of is the fixed collocation | for, about and with are the usual wrong choices | correct |
+| 220 | Fill in the blank: She is ignorant ___ the facts. | of | ignorant of names what is not known | for, about and with are not selected by ignorant | correct |
+| 221 | Fill in the blank: He is proficient ___ English. | in | proficient in names the subject one is skilled in | at, on and for are not selected by proficient | correct |
+| 222 | Fill in the blank: She is vexed ___ his behaviour. | at | vexed at takes the thing that annoys | on is for a person in some uses, of and for do not fit behaviour | correct |
+| 223 | Fill in the blank: He is indifferent ___ praise. | to | indifferent to names what leaves one unmoved | of, for and with are not selected by indifferent | correct |
+| 224 | Fill in the blank: We must comply ___ the rules. | with | comply with names the rules that must be obeyed | to, for and by are not selected by comply | correct |
+| 225 | Fill in the blank: She is zealous ___ her work. | in | zealous in names the activity one is eager in | for would name a cause, at and on do not fit the work | correct |
+| 226 | Fill in the blank: He is notorious ___ his cruelty. | for | notorious for names the bad quality that brings the name | of, with and by are not selected by notorious | correct |
+| 227 | Fill in the blank: The house is adjacent ___ the school. | to | adjacent to names what the house stands next to | with, of and for are not selected by adjacent | correct |
+| 228 | Fill in the blank: He is envious ___ my success. | of | envious of names what is envied | for, with and at are not selected by envious | correct |
+| 229 | Fill in the blank: She is busy ___ her homework. | with | busy with names the occupation that keeps her occupied | in, on and at are not selected by busy | correct |
+| 230 | Fill in the blank: He is anxious ___ success. | for | anxious for means eager for, so for is the key here | of, with and about would change the sense to worry | correct |
+| 231 | Fill in the blank: She was pleased ___ the gift. | with | pleased with names the thing that satisfied her | for, on and at are not selected by pleased | correct |
+| 232 | Fill in the blank: He was astonished ___ the news. | at | astonished at names the cause of surprise | on, with and for are not selected by astonished | correct |
+| 233 | Fill in the blank: She is careful ___ her health. | about | careful about names what she takes care over | at, for and with are not selected by careful | correct |
+| 234 | Fill in the blank: He is ambitious ___ power. | of | ambitious of names the object of ambition | for, to and with do not fit this adjective | correct |
+| 235 | Fill in the blank: The train is bound ___ Delhi. | for | bound for names the destination of a journey | to would mean tied or certain, of and at do not fit | correct |
+| 236 | Fill in the blank: He is equal ___ the task. | to | equal to means able to meet the task | for, with and of are not selected by equal in this sense | correct |
+| 237 | Fill in the blank: She is remarkable ___ her patience. | for | remarkable for names the quality that makes her notable | of, with and in are not selected by remarkable | correct |
+| 238 | Fill in the blank: He is good ___ playing cricket. | at | good at takes skill, here with a gerund | in, on and for are not selected by good for skill | correct |
+| 239 | Fill in the blank: She was born ___ a small village. | in | born in takes a village or town | at marks an exact point, on a surface, into shows movement | correct |
+| 240 | Fill in the blank: He has been absent ___ Monday. | since | since Monday marks the day the absence began and continues | for needs a duration, from and by do not fit the perfect | correct |
+| 241 | Fill in the blank: They have lived here ___ many years. | for | for many years states the length of living | since needs a point in time, from and by do not fit | correct |
+| 242 | Fill in the blank: He apologized ___ his rudeness. | for | apologise for takes the fault apologised for | of, on and with are not selected by apologise | correct |
+| 243 | Fill in the blank: She is proficient ___ mathematics. | in | proficient in names the subject of skill | at, on and for are not selected by proficient | correct |
+| 244 | Fill in the blank: He was accused ___ cheating. | of | accused of names the charge of cheating laid against him | for, with and on are not selected by accuse | correct |
+| 245 | Fill in the blank: The child is afraid ___ the dark. | of | afraid of names the thing feared | from, with and at are not selected by afraid | correct |
+| 246 | Fill in the blank: He is married ___ my cousin. | to | married to names the spouse in a marriage | with, for and by are the usual wrong choices | correct |
+| 247 | Fill in the blank: We should abide ___ the law. | by | abide by means to obey the law that is named | with, to and for do not give the obey sense | correct |
+| 248 | Fill in the blank: He is jealous ___ his neighbour. | of | jealous of names the person envied | with, from and at are not selected by jealous | correct |
+| 249 | Fill in the blank: She is confident ___ her success. | of | confident of names what she expects to achieve | on, in and at are not selected by confident here | correct |
+| 250 | Fill in the blank: He is famous ___ his paintings. | for | famous for names what brings the fame | of, with and by are not selected by famous | correct |
+| 251 | Fill in the blank: The room was full ___ people. | of | full of names the people who filled the room | on, by and in are not selected by full | correct |
+| 252 | Fill in the blank: He is not eligible ___ the post. | for | eligible for names the post applied for | to is used of a person in marriage, in and of do not fit | correct |
+| 253 | Fill in the blank: She is afraid ___ making mistakes. | of | afraid of takes the gerund making mistakes as the fear | from, to and with are not selected by afraid | correct |
+| 254 | Fill in the blank: He was deprived ___ his property. | of | deprive of is fixed in the passive | from is the common error from the sense of taking away | correct |
+| 255 | Fill in the blank: We congratulated her ___ her marriage. | on | congratulate takes on before the occasion celebrated | for, at and with are not selected by congratulate | correct |
+| 256 | Fill in the blank: He is anxious ___ his result. | about | anxious about marks worry over the result | for was removed as it would mean eager, at, of and with do not fit | corrected in batch 818 |
+| 257 | Fill in the blank: The train arrived ___ the platform. | at | arrive at takes a point such as a platform | in is for cities, on and to do not fit arrival | correct |
+| 258 | Fill in the blank: He is endowed ___ a sharp mind. | with | endow with names the quality given | by would be the giver, of and for do not fit | correct |
+| 259 | Fill in the blank: She is averse ___ publicity. | to | averse to names publicity as the thing she turns away from | from is the common error, with and of do not fit | correct |
+| 260 | Fill in the blank: He is intent ___ winning the race. | on | intent on takes a gerund phrase such as winning the race | in, at and for are not selected by intent | correct |
+| 261 | Fill in the blank: We must comply ___ the orders. | with | comply with names the orders he must obey | to, for and by are not selected by comply | correct |
