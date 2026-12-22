@@ -1,0 +1,398 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/algebra/question-001.json",
+ "method": "78-item algebra drill. Every item is mechanical, so each was recomputed from its own stem with Python fractions (or by expanding the identity) and the result compared with the keyed option: 78/78 exact. No key was wrong. All 78 explanations were rewritten to show the working, check the answer and rule out the other three options; three option glosses were added for Assamese parity.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "5",
+   "logic": "subtract 7 and divide by 3: (22 - 7) / 3 = 5; substituting back gives 3 times the answer plus 7 equal to 22; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 1,
+   "answer": "6",
+   "logic": "subtract 8 and divide by 4: (32 - 8) / 4 = 6; substituting back gives 4 times the answer plus 8 equal to 32; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 2,
+   "answer": "7",
+   "logic": "subtract 3 and divide by 5: (38 - 3) / 5 = 7; substituting back gives 5 times the answer plus 3 equal to 38; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 3,
+   "answer": "9",
+   "logic": "subtract 4 and divide by 2: (22 - 4) / 2 = 9; substituting back gives 2 times the answer plus 4 equal to 22; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 4,
+   "answer": "4",
+   "logic": "subtract 5 and divide by 6: (29 - 5) / 6 = 4; substituting back gives 6 times the answer plus 5 equal to 29; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 5,
+   "answer": "3",
+   "logic": "subtract 2 and divide by 7: (23 - 2) / 7 = 3; substituting back gives 7 times the answer plus 2 equal to 23; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 6,
+   "answer": "5",
+   "logic": "subtract 6 and divide by 8: (46 - 6) / 8 = 5; substituting back gives 8 times the answer plus 6 equal to 46; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 7,
+   "answer": "2",
+   "logic": "subtract 3 and divide by 9: (21 - 3) / 9 = 2; substituting back gives 9 times the answer plus 3 equal to 21; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 8,
+   "answer": "12",
+   "logic": "subtract 9 and divide by 3: (45 - 9) / 3 = 12; substituting back gives 3 times the answer plus 9 equal to 45; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 9,
+   "answer": "4",
+   "logic": "subtract 7 and divide by 11: (51 - 7) / 11 = 4; substituting back gives 11 times the answer plus 7 equal to 51; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 10,
+   "answer": "3",
+   "logic": "subtract 6 and divide by 12: (42 - 6) / 12 = 3; substituting back gives 12 times the answer plus 6 equal to 42; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 11,
+   "answer": "11",
+   "logic": "subtract 2 and divide by 5: (57 - 2) / 5 = 11; substituting back gives 5 times the answer plus 2 equal to 57; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 12,
+   "answer": "6",
+   "logic": "subtract 5 and divide by 10: (65 - 5) / 10 = 6; substituting back gives 10 times the answer plus 5 equal to 65; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 13,
+   "answer": "15",
+   "logic": "subtract 3 and divide by 4: (63 - 3) / 4 = 15; substituting back gives 4 times the answer plus 3 equal to 63; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 14,
+   "answer": "2",
+   "logic": "subtract 8 and divide by 13: (34 - 8) / 13 = 2; substituting back gives 13 times the answer plus 8 equal to 34; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 15,
+   "answer": "7",
+   "logic": "add 5 and divide by 2: (9 + 5) / 2 = 7; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 16,
+   "answer": "4",
+   "logic": "add 8 and divide by 3: (4 + 8) / 3 = 4; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 17,
+   "answer": "6",
+   "logic": "add 3 and divide by 5: (27 + 3) / 5 = 6; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 18,
+   "answer": "9",
+   "logic": "add 2 and divide by 4: (34 + 2) / 4 = 9; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 19,
+   "answer": "5",
+   "logic": "add 4 and divide by 6: (26 + 4) / 6 = 5; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 20,
+   "answer": "2",
+   "logic": "add 9 and divide by 7: (5 + 9) / 7 = 2; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 21,
+   "answer": "3",
+   "logic": "add 5 and divide by 8: (19 + 5) / 8 = 3; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 22,
+   "answer": "6",
+   "logic": "add 2 and divide by 9: (52 + 2) / 9 = 6; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 23,
+   "answer": "4",
+   "logic": "add 7 and divide by 10: (33 + 7) / 10 = 4; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 24,
+   "answer": "5",
+   "logic": "add 3 and divide by 11: (52 + 3) / 11 = 5; substituting back satisfies the equation; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 25,
+   "answer": "36",
+   "logic": "x + 1 = 6 and its square is 36; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 26,
+   "answer": "64",
+   "logic": "x + 1 = 8 and its square is 64; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 27,
+   "answer": "100",
+   "logic": "x + 1 = 10 and its square is 100; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 28,
+   "answer": "144",
+   "logic": "x + 1 = 12 and its square is 144; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 29,
+   "answer": "169",
+   "logic": "x + 1 = 13 and its square is 169; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 30,
+   "answer": "256",
+   "logic": "x + 1 = 16 and its square is 256; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 31,
+   "answer": "441",
+   "logic": "x + 1 = 21 and its square is 441; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 32,
+   "answer": "676",
+   "logic": "x + 1 = 26 and its square is 676; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 33,
+   "answer": "961",
+   "logic": "x + 1 = 31 and its square is 961; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 34,
+   "answer": "196",
+   "logic": "x + 1 = 14 and its square is 196; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 35,
+   "answer": "81",
+   "logic": "x + 1 = 9 and its square is 81; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 36,
+   "answer": "49",
+   "logic": "x + 1 = 7 and its square is 49; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 37,
+   "answer": "225",
+   "logic": "x + 1 = 15 and its square is 225; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 38,
+   "answer": "289",
+   "logic": "x + 1 = 17 and its square is 289; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 39,
+   "answer": "361",
+   "logic": "x + 1 = 19 and its square is 361; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 40,
+   "answer": "7",
+   "logic": "4 squared minus 3 squared is 7, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 41,
+   "answer": "11",
+   "logic": "6 squared minus 5 squared is 11, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 42,
+   "answer": "45",
+   "logic": "7 squared minus 2 squared is 45, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 43,
+   "answer": "55",
+   "logic": "8 squared minus 3 squared is 55, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 44,
+   "answer": "65",
+   "logic": "9 squared minus 4 squared is 65, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 45,
+   "answer": "64",
+   "logic": "10 squared minus 6 squared is 64, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 46,
+   "answer": "119",
+   "logic": "12 squared minus 5 squared is 119, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 47,
+   "answer": "9",
+   "logic": "5 squared minus 4 squared is 9, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 48,
+   "answer": "112",
+   "logic": "11 squared minus 3 squared is 112, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 49,
+   "answer": "120",
+   "logic": "13 squared minus 7 squared is 120, and (a - b)(a + b) gives the same; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 50,
+   "answer": "8",
+   "logic": "2 times 2 times 2 is 8; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 51,
+   "answer": "27",
+   "logic": "3 times 3 times 3 is 27; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 52,
+   "answer": "64",
+   "logic": "4 times 4 times 4 is 64; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 53,
+   "answer": "125",
+   "logic": "5 times 5 times 5 is 125; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 54,
+   "answer": "216",
+   "logic": "6 times 6 times 6 is 216; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 55,
+   "answer": "343",
+   "logic": "7 times 7 times 7 is 343; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 56,
+   "answer": "512",
+   "logic": "8 times 8 times 8 is 512; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 57,
+   "answer": "729",
+   "logic": "9 times 9 times 9 is 729; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 58,
+   "answer": "1000",
+   "logic": "10 times 10 times 10 is 1000; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 59,
+   "answer": "1331",
+   "logic": "11 times 11 times 11 is 1331; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 60,
+   "answer": "3",
+   "logic": "eliminating y: x = (5 times 3 - 21 times 1) / (1 times 3 - 5 times 1) = 3; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 61,
+   "answer": "4",
+   "logic": "eliminating y: x = (9 times 1 - 13 times 1) / (2 times 1 - 3 times 1) = 4; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 62,
+   "answer": "5",
+   "logic": "eliminating y: x = (9 times 1 - 17 times 2) / (1 times 1 - 3 times 2) = 5; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 63,
+   "answer": "2",
+   "logic": "eliminating y: x = (9 times 1 - 7 times 1) / (3 times 1 - 2 times 1) = 2; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 64,
+   "answer": "6",
+   "logic": "eliminating y: x = (7 times 2 - 26 times 1) / (1 times 2 - 4 times 1) = 6; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 65,
+   "answer": "7",
+   "logic": "eliminating y: x = (17 times 2 - 41 times 1) / (2 times 2 - 5 times 1) = 7; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 66,
+   "answer": "66.67%",
+   "logic": "2 over 3 times 100 is 66.67 per cent; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 67,
+   "answer": "75%",
+   "logic": "3 over 4 times 100 is 75.00 per cent; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 68,
+   "answer": "80%",
+   "logic": "4 over 5 times 100 is 80.00 per cent; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 69,
+   "answer": "83.33%",
+   "logic": "5 over 6 times 100 is 83.33 per cent; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 70,
+   "answer": "50%",
+   "logic": "1 over 2 times 100 is 50.00 per cent; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 71,
+   "answer": "60%",
+   "logic": "3 over 5 times 100 is 60.00 per cent; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 72,
+   "answer": "40%",
+   "logic": "2 over 5 times 100 is 40.00 per cent; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 73,
+   "answer": "57.14%",
+   "logic": "4 over 7 times 100 is 57.14 per cent; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 74,
+   "answer": "a^2 + 2ab + b^2",
+   "logic": "expanding the product gives a squared plus twice ab plus b squared; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 75,
+   "answer": "a^2 - b^2",
+   "logic": "the middle terms cancel and the product is a squared minus b squared; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 76,
+   "answer": "21",
+   "logic": "a is 7 and b is 3, so ab is 21; derived before the key was read, and the keyed value recomputed in Python"
+  },
+  {
+   "q": 77,
+   "answer": "3",
+   "logic": "the highest power of x in the polynomial is three; derived before the key was read, and the keyed value recomputed in Python"
+  }
+ ],
+ "corrected": [],
+ "bulk_corrections": []
+}

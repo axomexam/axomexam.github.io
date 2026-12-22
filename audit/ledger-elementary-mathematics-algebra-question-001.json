@@ -1,0 +1,44 @@
+{
+ "batch": 733,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/algebra/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 78 items (no wrapper object), each with id, q.en/as, four options, correct, explanation.en/as. deep_check.py runs on it but every row is computed rather than cited, so it reports NOENTRY by design",
+ "mode": "78-item algebra drill. Each item was solved from its own stem with Python fractions, independently of the keyed index, and the result compared with the keyed option: 78/78 exact. All 78 explanations were then rewritten to show the working, substitute the answer back and rule out the other three options, in both languages",
+ "summary": {
+  "scanned": 78,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 78,
+  "already_correct": 78,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "78/78 recomputed from the stem alone, and a fresh sample of 21 with seed 733 matched 21/21",
+  "gate": "PASS 78/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A20 B20 C19 D19, longest run 1",
+   "after": "A20 B20 C19 D19, longest run 1 (78 questions, so 20/20/19/19 is the balance)"
+  },
+  "removal": "78->78, 0 questions/options removed",
+  "parity": "3 option glosses added: a^2 + b^2, (a - b)^2 and a^2 - b^2 now carry an Assamese gloss",
+  "verified_rows": 78,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 78 - correct for a computed drill, where no Wikipedia article is the source",
+  "unverified": "no claim in this file rests on a source, so nothing is parked"
+ },
+ "defects": [],
+ "notes": [
+  "**No wrong key.** Every one of the 78 items is mechanical: 25 linear equations, 15 squares of (x + 1), 10 differences of squares, 10 cubes, 6 pairs of simultaneous equations, 8 ratio-to-percentage conversions, 2 identities, 1 product from sum and difference, 1 degree. Each was recomputed with Python fractions and matched the keyed option exactly.",
+  "**The defect was the teaching, not the answer**: all 78 explanations were one-line restatements such as *3x = 22 - 7 = 15, so x = 15 / 3 = 5* - short, and in Assamese often a copy of the English. They now carry the working, a substitution check and an explicit elimination of the other three options.",
+  "**Three options were Latin-only** (a^2 + b^2, (a - b)^2, a^2 - b^2) and now carry an Assamese gloss, which is what the parity gate wants.",
+  "**Observation for the bank, not a defect**: this set is a drill with six repeated templates and different numbers each time, so it has no duplicate facts. Answer positions were already balanced at 20/20/19/19 with no run longer than one."
+ ]
+}
