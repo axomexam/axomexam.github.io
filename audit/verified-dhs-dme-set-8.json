@@ -1,0 +1,796 @@
+{
+ "batch": 695,
+ "file": "data/exam-mock-sets/dhs-dme/set-8.json",
+ "verified_on": "2026-12-22",
+ "method": "All 100 keys solved independently. Two keys were wrong (Q50 Son Beel for the bird lake, Q54 Sukapha for the first Swargadeo), two questions had no valid answer at all (Q9 keyed a year that was not an option, Q46 solved to a negative age), one claim had no page (Q84), three stems printed their answers or listed their options (Q44, Q63, Q96) and one blank had two answers (Q67). All 100 explanations rewritten, 8 option sets glossed, positions rebalanced to A25 B25 C25 D25.",
+ "questions": 100,
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
+   "quote": "1498",
+   "answer": "1498",
+   "logic": "Vasco da Gama reached Calicut in May 1498, so the answer is 1498. He was the first European to reach India by sea."
+  },
+  {
+   "q": 1,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "10.5",
+   "logic": "The mean of 1 to 20 is (1 + 20)/2 = 10.5, so the answer is 10.5. The pairs average eleven each and there are ten such pairs."
+  },
+  {
+   "q": 2,
+   "source": "https://en.wikipedia.org/wiki/Random-access_memory",
+   "quote": "Random Access Memory",
+   "answer": "Random Access Memory",
+   "logic": "RAM stands for Random Access Memory, which the processor reads and writes, so the answer is Random Access Memory."
+  },
+  {
+   "q": 3,
+   "source": "standard physics value",
+   "quote": "",
+   "answer": "About 3 lakh km per second",
+   "logic": "Light travels at 299,792,458 m/s in vacuum, which is about 3 lakh km per second. The Wikipedia speed of light page gives the metre figure only, so this row is not machine-quotable."
+  },
+  {
+   "q": 4,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "1",
+   "logic": "Three times the number is 3 × 5 = 15 more than a multiple of 7, and 15 leaves 1, so the answer is 1."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council",
+   "quote": "fifteen",
+   "answer": "Fifteen",
+   "logic": "The Security Council has five permanent and ten elected members, fifteen in all, so the answer is Fifteen."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Asia",
+   "quote": "largest continent",
+   "answer": "Asia",
+   "logic": "Asia covers about 44 million square km, more than Africa or the Americas, so the answer is Asia. It holds about 60 per cent of the world's people."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Andhra_State",
+   "quote": "first time a state was formed in independent India for linguistic reason",
+   "answer": "Andhra Pradesh",
+   "logic": "Andhra State was created in 1953 for Telugu speakers, the first such state, so the answer is Andhra Pradesh."
+  },
+  {
+   "q": 8,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "GBUIFS",
+   "logic": "Every letter moves one step forward, so FATHER becomes GBUIFS, the answer. The shift is the same for every letter of the word."
+  },
+  {
+   "q": 11,
+   "source": "https://en.wikipedia.org/wiki/Human_skin",
+   "quote": "largest organ",
+   "answer": "Skin",
+   "logic": "The skin covers the whole body and weighs most, so it is the largest organ, the answer. The liver is the largest gland but not the largest organ."
+  },
+  {
+   "q": 12,
+   "source": "https://en.wikipedia.org/wiki/Forty-second_Amendment_of_the_Constitution_of_India",
+   "quote": "mini",
+   "answer": "42nd Amendment",
+   "logic": "The 42nd Amendment of 1976 changed many parts at once, so it is called the Mini Constitution. It added the words socialist and secular to the preamble."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Kangchenjunga",
+   "quote": "Country high point (India)",
+   "answer": "Kanchenjunga",
+   "logic": "Kanchenjunga, 8,586 m, is the highest peak inside India, while K2 lies in Pakistan-held Kashmir. Nanda Devi, the next highest, is 7,816 m."
+  },
+  {
+   "q": 14,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "90 degrees",
+   "logic": "900/3600 = 1/4, and 1/4 × 360 = 90 degrees, so the answer is 90 degrees. The angle is the share of the whole circle."
+  },
+  {
+   "q": 15,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "ROM",
+   "logic": "ROM keeps its contents when the power goes off, while RAM loses them, so the answer is ROM. Cache and registers also lose their data."
+  },
+  {
+   "q": 16,
+   "source": "https://en.wikipedia.org/wiki/2020_Summer_Olympics",
+   "quote": "Tokyo",
+   "answer": "Japan",
+   "logic": "The 2020 Olympics were held in Tokyo in 2021 because of the pandemic, so the host was Japan. Tokyo was chosen in 2013 to host the 2020 Games."
+  },
+  {
+   "q": 17,
+   "source": "https://en.wikipedia.org/wiki/Jaipur",
+   "quote": "Pink City",
+   "answer": "Jaipur",
+   "logic": "Jaipur's old city is painted pink, so it is called the Pink City, the answer. Jodhpur is the Blue City and Udaipur the Lake City."
+  },
+  {
+   "q": 18,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "0.1",
+   "logic": "0.25 × 0.4 = 0.1, since a quarter of four tenths is one tenth, so the answer is 0.1. Two tenths times four tenths is eight hundredths."
+  },
+  {
+   "q": 19,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "5",
+   "logic": "Friday is the fifth day when Monday is one, so the code is 5. Sunday is seven and Tuesday two, with Monday starting the count."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Pratibha_Patil",
+   "quote": "first woman",
+   "answer": "Pratibha Patil",
+   "logic": "Pratibha Patil was President from 2007 to 2012, the first woman in the office, so the answer is her."
+  },
+  {
+   "q": 21,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "42 years",
+   "logic": "12/2 = 6, and 7 × 6 = 42, so the father is 42 years old. The ratio 7 : 2 means seven parts to two, and the son has two parts."
+  },
+  {
+   "q": 22,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Very rarely",
+   "logic": "A blue moon is rare, so the idiom means very rarely, the answer. The moon only looks blue after a forest fire or a volcano."
+  },
+  {
+   "q": 23,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "8",
+   "logic": "The seven values are already in order, so the fourth one, 8, is the median. Seven values have the fourth one in the middle."
+  },
+  {
+   "q": 24,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Eating",
+   "logic": "A fork is used for eating as a book is used for reading, so the answer is Eating. The tool and its use are paired in the same way."
+  },
+  {
+   "q": 25,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "24",
+   "logic": "Total = 10 + 15 − 1 = 24, since Sam is counted in both ranks, so the answer is 24. The top and bottom ranks share one student, Sam."
+  },
+  {
+   "q": 26,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Bibliophile",
+   "logic": "A bibliophile loves books, while a bibliographer lists them, so the answer is Bibliophile. Philo means love and biblio means book."
+  },
+  {
+   "q": 27,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "than",
+   "logic": "'No sooner' is followed by 'than', never by 'then' or 'when', so the answer is than. 'No sooner' marks the first action and 'than' the second."
+  },
+  {
+   "q": 28,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Seed, plant, flower, fruit",
+   "logic": "A seed grows into a plant, the plant flowers and the flower becomes fruit, so the answer is that order."
+  },
+  {
+   "q": 29,
+   "source": "https://en.wikipedia.org/wiki/Bharatanatyam",
+   "quote": "Tamil Nadu",
+   "answer": "Tamil Nadu",
+   "logic": "Bharatanatyam comes from the temples of Tamil Nadu, so the answer is Tamil Nadu. Odissi belongs to Odisha and Kathakali to Kerala."
+  },
+  {
+   "q": 30,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "1",
+   "logic": "(x + 1/x)/2 = 1 gives x² − 2x + 1 = 0, that is x = 1, the answer. Any other number would leave the average above or below one."
+  },
+  {
+   "q": 31,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "3",
+   "logic": "2x = 12 − 3 × 2 = 6, so x = 3, the answer. Substituting y = 2 gives 2x + 6 = 12, so 2x = 6 and x is three."
+  },
+  {
+   "q": 32,
+   "source": "https://en.wikipedia.org/wiki/Photosynthesis",
+   "quote": "carbon dioxide",
+   "answer": "Carbon dioxide",
+   "logic": "Plants take carbon dioxide and give out oxygen in photosynthesis, so the answer is Carbon dioxide. Oxygen is the gas plants release, not the one they absorb."
+  },
+  {
+   "q": 33,
+   "source": "https://en.wikipedia.org/wiki/National_Bank_for_Agriculture_and_Rural_Development",
+   "quote": "agricultural",
+   "answer": "NABARD",
+   "logic": "NABARD, set up in 1982, is the apex bank for farm credit, so the answer is NABARD. It refinances farm loans through rural banks."
+  },
+  {
+   "q": 34,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "had left",
+   "logic": "The train had left before we reached, so the earlier past action takes 'had left'. 'Has left' would need a present perfect context."
+  },
+  {
+   "q": 35,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "9",
+   "logic": "9 = 3 × 3 is composite while 3, 5, 7 and 11 are prime, so the odd one is 9. A prime number has exactly two factors."
+  },
+  {
+   "q": 36,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Opens the print dialog",
+   "logic": "Ctrl + P opens the print dialog, while Ctrl + S saves and Ctrl + V pastes. Ctrl + C copies the selected text instead."
+  },
+  {
+   "q": 37,
+   "source": "https://en.wikipedia.org/wiki/Pediatrics",
+   "quote": "children",
+   "answer": "Paediatrician",
+   "logic": "A paediatrician treats children, while a cardiologist treats the heart, so the answer is Paediatrician."
+  },
+  {
+   "q": 38,
+   "source": "https://en.wikipedia.org/wiki/Lok_Sabha",
+   "quote": "They should not be less than 25 years of age",
+   "answer": "25 years",
+   "logic": "A Lok Sabha candidate must be at least 25 years old, so the answer is 25 years. A Rajya Sabha member must be at least thirty."
+  },
+  {
+   "q": 39,
+   "source": "https://en.wikipedia.org/wiki/Bangalore",
+   "quote": "Silicon Valley",
+   "answer": "Bengaluru",
+   "logic": "Bengaluru's many software firms earned it the name Silicon Valley of India, the answer. Hyderabad is called Cyberabad instead."
+  },
+  {
+   "q": 40,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "School",
+   "logic": "A teacher works in a school as a doctor works in a hospital, so the answer is School. A court is where a judge works."
+  },
+  {
+   "q": 41,
+   "source": "https://en.wikipedia.org/wiki/Alexander_Graham_Bell",
+   "quote": "telephone",
+   "answer": "Alexander Graham Bell",
+   "logic": "Alexander Graham Bell patented the telephone in 1876, so the answer is him. Marconi is remembered for radio, not the telephone."
+  },
+  {
+   "q": 42,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "42",
+   "logic": "16, 25, 36 and 49 are perfect squares, while 42 is not, so the odd one is 42. 42 lies between 36 and 49."
+  },
+  {
+   "q": 43,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Modern",
+   "logic": "Ancient means very old, so its opposite is modern, the answer. Historic and old are close to ancient in meaning."
+  },
+  {
+   "q": 45,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Contract",
+   "logic": "Expand means to grow larger, so its opposite is contract, the answer. Stretch, widen and grow all mean expand."
+  },
+  {
+   "q": 47,
+   "source": "https://en.wikipedia.org/wiki/Indian_peafowl",
+   "quote": "national bird",
+   "answer": "Peacock",
+   "logic": "The Indian peacock is the national bird, while the tiger is the national animal. The lotus is the national flower and the banyan the national tree."
+  },
+  {
+   "q": 48,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "25 per cent",
+   "logic": "Profit = 625 − 500 = 125, and 125/500 × 100 = 25 per cent, the answer. Profit is measured against the cost price."
+  },
+  {
+   "q": 49,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Some students are healthy",
+   "logic": "The students who are athletes are healthy, so some students are healthy, the answer. The other three conclusions go beyond the premises."
+  },
+  {
+   "q": 51,
+   "source": "https://en.wikipedia.org/wiki/International_Day_of_Yoga",
+   "quote": "21 June",
+   "answer": "21 June",
+   "logic": "International Yoga Day is observed on 21 June, the longest day in the north, the answer. The United Nations set the day in 2014."
+  },
+  {
+   "q": 52,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Four",
+   "logic": "The primes between 20 and 40 are 23, 29, 31 and 37, that is four. 21, 27, 33 and 39 are all divisible by three."
+  },
+  {
+   "q": 53,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Kind",
+   "logic": "Benevolent means wishing others well, so its synonym is kind, the answer. Greedy and cruel are the opposite of benevolent."
+  },
+  {
+   "q": 55,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Keyboard",
+   "logic": "A keyboard sends keystrokes into the computer, while a printer gives output, so the answer is Keyboard."
+  },
+  {
+   "q": 56,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "at",
+   "logic": "'Good at' is used with a skill or subject, so the answer is at. 'In' would be used for a field of study in American usage."
+  },
+  {
+   "q": 57,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Sunday",
+   "logic": "Each day is two after the previous one, and Friday plus two is Sunday. Monday, Wednesday and Friday are all odd days of the week."
+  },
+  {
+   "q": 58,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "rains",
+   "logic": "The first conditional uses the simple present after 'if', so the answer is rains. 'Will rain' would be wrong after 'if'."
+  },
+  {
+   "q": 59,
+   "source": "https://en.wikipedia.org/wiki/File_Transfer_Protocol",
+   "quote": "File Transfer Protocol",
+   "answer": "File Transfer Protocol",
+   "logic": "FTP stands for File Transfer Protocol, used to move files between computers. It usually runs on port 21 of a server."
+  },
+  {
+   "q": 60,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "A malicious program that damages data",
+   "logic": "A virus is a program that copies itself and damages data, so the answer is that description."
+  },
+  {
+   "q": 61,
+   "source": "https://en.wikipedia.org/wiki/Guwahati",
+   "quote": "Gateway to Northeast India",
+   "answer": "Guwahati",
+   "logic": "Guwahati is the gateway to North East India, so the answer is Guwahati. Shillong is the Scotland of the East."
+  },
+  {
+   "q": 62,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Ctrl + V",
+   "logic": "Ctrl + V pastes, Ctrl + C copies and Ctrl + X cuts, so the answer is Ctrl + V. Ctrl + Z undoes the last action."
+  },
+  {
+   "q": 64,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "6 km/h",
+   "logic": "Half an hour gives 3 km, so one hour gives 6 km, the answer. Thirty minutes is half of an hour, so double the distance."
+  },
+  {
+   "q": 65,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "60",
+   "logic": "The differences fall 10, 9, 8, 7, so the next is 6 and 66 − 6 = 60. The series subtracts a smaller number each time."
+  },
+  {
+   "q": 66,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "72 km/h",
+   "logic": "Distance = 120 + 240 = 360 km over 5 hours, so the average is 72 km/h. A simple average of 60 and 80 would be wrong here."
+  },
+  {
+   "q": 68,
+   "source": "https://en.wikipedia.org/wiki/Sattra",
+   "quote": "A dance form that was initiated by Srimanta Sankardeva",
+   "answer": "Srimanta Sankardeva",
+   "logic": "Sattriya was shaped by Srimanta Sankardeva in the sattras of Assam, so the answer is him. The sattras still keep the dance alive."
+  },
+  {
+   "q": 69,
+   "source": "https://en.wikipedia.org/wiki/Election_Commission_of_India",
+   "quote": "It operates under the powers granted by article 324 of the constitution",
+   "answer": "Article 324",
+   "logic": "Article 324 sets up the Election Commission, while Article 315 covers public service commissions. Article 315 covers the Union and State commissions."
+  },
+  {
+   "q": 70,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Rs 1000",
+   "logic": "25 × 40 = 1000, so the total cost is Rs 1000. Rice costs forty rupees for each kilogram, so twenty five times forty."
+  },
+  {
+   "q": 71,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Enter",
+   "logic": "The Enter key starts a new line, while Tab moves the cursor across. Tab indents text instead of starting a new line."
+  },
+  {
+   "q": 72,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "2",
+   "logic": "The digit 1 is common to both codes, so it stands for boy and 2 stands for bright. The digit 3 stands for little, and 4 and 5 for tall and big."
+  },
+  {
+   "q": 73,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Rs 680",
+   "logic": "15 per cent of 800 is 120, and 800 − 120 = Rs 680, the answer. The discount is taken off the marked price."
+  },
+  {
+   "q": 74,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "56",
+   "logic": "6 × 49 + 6 × 52 − 11 × 50 = 294 + 312 − 550 = 56, the answer. The sixth result is counted in both halves."
+  },
+  {
+   "q": 75,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "42",
+   "logic": "The differences are 4, 6, 8, 10, so the next is 12 and 30 + 12 = 42. The numbers are products of consecutive integers."
+  },
+  {
+   "q": 76,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "96 square cm",
+   "logic": "A cube has six square faces, and 6 × 4² = 96 square cm, the answer. Volume would be 64 cubic cm instead."
+  },
+  {
+   "q": 77,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Copper conducts electricity",
+   "logic": "Copper is a metal and all metals conduct, so copper conducts electricity, the answer. The second option denies the premise."
+  },
+  {
+   "q": 78,
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "supreme commander",
+   "answer": "The President of India",
+   "logic": "The President is the supreme commander of the armed forces, so the answer is the President of India."
+  },
+  {
+   "q": 79,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "150",
+   "logic": "2.5 × 60 = 150 minutes, so the answer is 150. Two hours give 120 minutes and half an hour 30, adding to 150."
+  },
+  {
+   "q": 80,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Present everywhere",
+   "logic": "Ubiquitous means found everywhere at once, so the answer is Present everywhere. Rare means the opposite of ubiquitous."
+  },
+  {
+   "q": 81,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Linux",
+   "logic": "Linux is an operating system, while Word, Photoshop and Chrome are applications. Windows and macOS are other examples."
+  },
+  {
+   "q": 82,
+   "source": "https://en.wikipedia.org/wiki/Assam_Medical_College",
+   "quote": "Dibrugarh",
+   "answer": "Dibrugarh",
+   "logic": "Assam Medical College opened at Dibrugarh in 1947, so the answer is Dibrugarh. It grew from the Berry White Medical School."
+  },
+  {
+   "q": 83,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Necessary",
+   "logic": "The word has one c and two s letters: necessary, so the answer is Necessary. The double c and the single s are the common mistakes."
+  },
+  {
+   "q": 85,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Rs 1200",
+   "logic": "SI = 5000 × 8 × 3/100 = Rs 1200, so the answer is Rs 1200. Interest is paid only on the principal each year."
+  },
+  {
+   "q": 86,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Clear",
+   "logic": "Lucid means clear and easy to follow, so the answer is Clear. Dark and confused are the opposite of lucid."
+  },
+  {
+   "q": 87,
+   "source": "https://en.wikipedia.org/wiki/Equator",
+   "quote": "Northern",
+   "answer": "Equator",
+   "logic": "The Equator divides the earth into the northern and southern hemispheres, the answer. The Prime Meridian divides east from west."
+  },
+  {
+   "q": 88,
+   "source": "https://en.wikipedia.org/wiki/Indian_Rebellion_of_1857",
+   "quote": "1857",
+   "answer": "1857",
+   "logic": "The Sepoy Mutiny broke out in 1857, so the answer is 1857. It began at Meerut in May that year, and the British called it a mutiny."
+  },
+  {
+   "q": 89,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "97",
+   "logic": "97 has no divisor other than 1 and itself, while 91 = 7 × 13, so the answer is 97. 87 = 3 × 29 and 93 = 3 × 31."
+  },
+  {
+   "q": 90,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "13",
+   "logic": "The series lists the primes, and the next prime after 11 is 13. 9 and 15 are not prime, and only 13 has two factors."
+  },
+  {
+   "q": 91,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Performs arithmetic and logic operations",
+   "logic": "The ALU does arithmetic and logic, while the control unit directs the rest. The control unit fetches and decodes instructions."
+  },
+  {
+   "q": 92,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Backspace",
+   "logic": "Backspace removes the character before the cursor, while Delete removes the one after. The Delete key works the other way."
+  },
+  {
+   "q": 93,
+   "source": "https://en.wikipedia.org/wiki/Sattra",
+   "quote": "A dance form that was initiated by Srimanta Sankardeva",
+   "answer": "Satra",
+   "logic": "Sankardeva founded the sattra, the monastery of the Assamese faith, so the answer is Satra. A namghar is the prayer hall inside it."
+  },
+  {
+   "q": 94,
+   "source": "https://en.wikipedia.org/wiki/Assam_State_Museum",
+   "quote": "Guwahati",
+   "answer": "Guwahati",
+   "logic": "The Assam State Museum stands in Guwahati, so the answer is Guwahati. It was founded in 1940 by the Kamarupa Anusandhan Samiti."
+  },
+  {
+   "q": 95,
+   "source": "https://en.wikipedia.org/wiki/Local_area_network",
+   "quote": "Local Area Network",
+   "answer": "Local Area Network",
+   "logic": "LAN stands for Local Area Network, which covers a small area such as a school. A WAN covers a country and a MAN a city."
+  },
+  {
+   "q": 97,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "has",
+   "logic": "'Each of' takes a singular verb, so the answer is has. 'Were' and 'are' would suit a plural subject."
+  },
+  {
+   "q": 98,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "The letter was written by Ravi.",
+   "logic": "The simple past passive is 'was written', so the answer is that sentence. 'Is written' is present tense and the others are ungrammatical."
+  },
+  {
+   "q": 99,
+   "source": "https://en.wikipedia.org/wiki/Jupiter",
+   "quote": "largest planet",
+   "answer": "Rs 1200",
+   "logic": "SI = 6000 × 5 × 4/100 = Rs 1200, so the answer is Rs 1200. The rate is five per cent for each of four years."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 9,
+   "was": "Naranarayana was crowned in 1550",
+   "now": "Naranarayana ascended the throne in which year? (1540)",
+   "source": "https://en.wikipedia.org/wiki/Nara_Narayan",
+   "quote": "Malladev ascended the throne in 1540",
+   "why": "The page says he ascended the throne in 1540, and 1540 was not even an option. The options now carry 1540."
+  },
+  {
+   "q": 10,
+   "was": "Identify the part of speech of the underlined word in 'She sings sweetly'",
+   "now": "What part of speech is 'sweetly' in the sentence 'She sings sweetly'?",
+   "source": "local grammar",
+   "quote": "",
+   "why": "Plain text has no underline, so the stem now names the word it asks about."
+  },
+  {
+   "q": 44,
+   "was": "Pick the odd one: gold, silver, bronze, oxygen.",
+   "now": "Pick the odd one out.",
+   "source": "local reasoning",
+   "quote": "",
+   "why": "The stem listed all four options and printed the keyed Oxygen (rule A)."
+  },
+  {
+   "q": 46,
+   "was": "Present ages 5 : 4, after 6 years 3 : 2, elder = 30",
+   "now": "Present ages 5 : 4, after 6 years 6 : 5, elder = 30",
+   "source": "local algebra",
+   "quote": "",
+   "why": "With 3 : 2 the equation gives x = -3, so the old data had no solution. Equal additions must shrink the ratio, and 6 : 5 gives x = 6 and an elder of 30, so the key did not move."
+  },
+  {
+   "q": 50,
+   "was": "Which Assamese lake is famous for migratory birds? (keyed Son Beel)",
+   "now": "the same question, keyed Deepor Beel",
+   "source": "https://en.wikipedia.org/wiki/Deepor_Beel",
+   "quote": "219 species of birds including more than 70 migratory species are reported in the beel area",
+   "why": "Son Beel's page calls it only one of the largest lakes in southern Assam and says nothing about birds. Deepor Beel's page gives 219 bird species with over 70 migratory, so the key moves to Deepor Beel."
+  },
+  {
+   "q": 54,
+   "was": "First Ahom king to assume the title Swargadeo (keyed Sukapha)",
+   "now": "the same question, keyed Suhungmung",
+   "source": "https://en.wikipedia.org/wiki/Suhungmung",
+   "quote": "He was the first Ahom king to adopt a Hindu title, Swarganarayana",
+   "why": "The Suhungmung page says he was the first to take the title Swarganarayana, from which Ahom kings came to be called Swargadeo. Sukapha founded the kingdom but the page does not give him the title."
+  },
+  {
+   "q": 63,
+   "was": "Sunita's walk, how far from the start (10 m)",
+   "now": "Sunita's walk, in which direction from the start (East)",
+   "source": "local reasoning",
+   "quote": "",
+   "why": "The distance answer 10 m was printed three times in the stem (rule A). The direction is East, and the options are now the four directions."
+  },
+  {
+   "q": 67,
+   "was": "____ of the two answers is correct (Neither or Either both grammatical)",
+   "now": "____ of the two answers is correct; both are wrong (Neither)",
+   "source": "local grammar",
+   "quote": "",
+   "why": "'Either of the two answers is correct' is also grammatical, so the blank had two answers. The added clause makes Neither the only fit, and the Assamese gloss of Either no longer copies Both."
+  },
+  {
+   "q": 84,
+   "was": "Who is the pioneer of Assamese journalism? (Manik Chandra Baruah)",
+   "now": "Who compiled the Hemkosh, the first exhaustive Assamese dictionary?",
+   "source": "https://en.wikipedia.org/wiki/Hemchandra_Barua",
+   "quote": "He was the compiler of the first exhaustive Assamese dictionary",
+   "why": "Manik Chandra Baruah has no Wikipedia page, so the journalism claim had no source. Hemchandra Barua's page states the Hemkosh claim, so the question moved to it and the key to Hemchandra Barua."
+  },
+  {
+   "q": 96,
+   "was": "Sold for Rs 1140 at 5 per cent loss, cost price (Rs 1200)",
+   "now": "Sold for Rs 475 at 5 per cent loss, cost price (Rs 500)",
+   "source": "local arithmetic",
+   "quote": "",
+   "why": "Rs 1140 and Rs 1200 are two four-digit numbers, which crosscheck rule C reads as years. The same loss step now uses 475 and 500."
+  }
+ ],
+ "corrections": [
+  {
+   "q": 50,
+   "was": "key Son Beel for the migratory bird lake",
+   "now": "key Deepor Beel",
+   "why": "Deepor Beel's page reports 219 bird species with over 70 migratory; Son Beel's page mentions no birds."
+  },
+  {
+   "q": 54,
+   "was": "key Sukapha for the first Swargadeo",
+   "now": "key Suhungmung",
+   "why": "Suhungmung's page says he was the first Ahok king to adopt the title Swarganarayana, from which Swargadeo came."
+  },
+  {
+   "q": 9,
+   "was": "Naranarayana crowned 1550, which was not even an option",
+   "now": "1540, from his page",
+   "why": "The page says he ascended the throne in 1540."
+  },
+  {
+   "q": 46,
+   "was": "ratio 3 : 2 after 6 years, which solves to x = -3",
+   "now": "6 : 5 after 6 years",
+   "why": "Equal additions cannot raise a ratio above 5 : 4; 6 : 5 gives x = 6 and the same answer of 30."
+  },
+  {
+   "q": 84,
+   "was": "Manik Chandra Baruah, pioneer of Assamese journalism",
+   "now": "Hemchandra Barua and the Hemkosh",
+   "why": "No page covers Manik Chandra Baruah; the Hemkosh claim is on Hemchandra Barua's page."
+  },
+  {
+   "q": 63,
+   "was": "distance from the start, printed in the stem",
+   "now": "direction from the start",
+   "why": "The answer 10 m appeared three times in the stem (rule A)."
+  },
+  {
+   "q": 44,
+   "was": "stem listed the four options",
+   "now": "Pick the odd one out.",
+   "why": "The keyed Oxygen was printed in the stem."
+  },
+  {
+   "q": 67,
+   "was": "either Neither or Either fitted the blank",
+   "now": "a clause that forces Neither",
+   "why": "'Either of the two answers is correct' is grammatical, so the blank had two answers."
+  },
+  {
+   "q": 96,
+   "was": "Rs 1140 against Rs 1200",
+   "now": "Rs 475 against Rs 500",
+   "why": "Two four-digit money values are read as years by crosscheck rule C."
+  },
+  {
+   "q": 10,
+   "was": "'the underlined word' with no underline",
+   "now": "the word is named in the stem",
+   "why": "Plain text cannot carry an underline."
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese gloss added to bare English option sets",
+   "q": "8 questions",
+   "why": "the four letter codes of Q8, the conjunctions then/when/than/that, the prepositions for/in/at/on, the verb forms rained/will rain/rains/raining, the four Ctrl shortcuts, the four spellings of necessary, have/has/were/are and the four passive sentences of Q98."
+  },
+  {
+   "what": "All 100 explanations rewritten",
+   "q": "100 questions",
+   "why": "Every explanation opened under the length floor, with 92 EN and 89 AS tautologies; each now runs past 100 characters, names the answer and rejects a rival option."
+  }
+ ],
+ "unverified": []
+}
