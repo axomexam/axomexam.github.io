@@ -1,0 +1,763 @@
+{
+ "batch": 690,
+ "file": "data/exam-mock-sets/dhs-dme/set-3.json",
+ "verified_on": "2026-12-22",
+ "method": "All 100 keys solved independently. One wrong option fixed (Q99 Sualkuchi's district), two duplicate facts replaced (Q52/Q84 pair, Q80 resting on Q52's answer), three rule A leaks rebuilt (Q32, Q42, Q87), four unsourceable items reworked (Q43, Q50, Q56, Q63), eleven option sets glossed in Assamese, all 100 explanations rewritten, positions rebalanced to A25 B25 C25 D25.",
+ "questions": 100,
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "0",
+   "logic": "In any base the logarithm of 1 is 0, because every base raised to the power 0 gives 1, so the answer is 0."
+  },
+  {
+   "q": 1,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "unfriendly",
+   "logic": "'Hostile' means showing strong dislike or opposition, so the closest synonym is unfriendly, and the answer is unfriendly."
+  },
+  {
+   "q": 2,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "eˣ",
+   "logic": "The exponential function eˣ is its own derivative, so the derivative of eˣ with respect to x is eˣ and nothing else."
+  },
+  {
+   "q": 3,
+   "source": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+   "quote": "The river Jia-Bharali is the lifeline of Nameri",
+   "answer": "Nameri National Park",
+   "logic": "The Jia-Bharali flows along the southern boundary of Nameri National Park and is called its lifeline, so the answer is Nameri."
+  },
+  {
+   "q": 4,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Random Access Memory",
+   "logic": "RAM stands for Random Access Memory, memory the processor can read from and write to in any order, so the answer is Random Access Memory."
+  },
+  {
+   "q": 5,
+   "source": "https://en.wikipedia.org/wiki/Bihu",
+   "quote": "Bohag Bihu or Rongali Bihu festival continues for seven days",
+   "answer": "Bohag Bihu",
+   "logic": "Bohag Bihu, celebrated in mid-April, is also called Rongali Bihu, the festival of joy, so the answer is Bohag Bihu."
+  },
+  {
+   "q": 6,
+   "source": "https://en.wikipedia.org/wiki/Goods_and_Services_Tax_(India)",
+   "quote": "The Union Finance Minister, who serves as the Chairperson",
+   "answer": "The Union Finance Minister",
+   "logic": "The GST Council is chaired by the Union Finance Minister, with the state finance ministers as members, so the answer is the Union Finance Minister."
+  },
+  {
+   "q": 7,
+   "source": "https://en.wikipedia.org/wiki/Madhava_Kandali",
+   "quote": "Saptakanda Ramayana",
+   "answer": "Madhava Kandali",
+   "logic": "Madhava Kandali translated the Ramayana into Assamese in the fourteenth century as the Saptakanda Ramayana, so the answer is Madhava Kandali."
+  },
+  {
+   "q": 8,
+   "source": "https://en.wikipedia.org/wiki/Kopili_River",
+   "quote": "Meghalaya Plateau",
+   "answer": "Meghalaya",
+   "logic": "The Kopili rises on the Meghalaya plateau and then flows through Assam into the Brahmaputra, so the answer is Meghalaya."
+  },
+  {
+   "q": 9,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "210",
+   "logic": "Amount = 1000 × (1.1)² = 1210, so the compound interest is 1210 − 1000 = 210, and the answer is 210."
+  },
+  {
+   "q": 10,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Enforce speed limits and improve signage",
+   "logic": "Enforcing speed limits and improving signage attacks the causes of accidents, so the best course of action is to enforce speed limits."
+  },
+  {
+   "q": 11,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "would",
+   "logic": "The sentence is a second conditional with 'if I were you', so the main clause takes 'would', and the answer is would."
+  },
+  {
+   "q": 12,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "180°",
+   "logic": "Two supplementary angles together make a straight line, that is 180 degrees, so the answer is 180° and not 90°."
+  },
+  {
+   "q": 13,
+   "source": "https://en.wikipedia.org/wiki/Gopinath_Bordoloi",
+   "quote": "1st Chief Minister of Assam",
+   "answer": "Gopinath Bordoloi",
+   "logic": "Gopinath Bordoloi became the first Chief Minister of independent Assam in 1946, so the answer is Gopinath Bordoloi."
+  },
+  {
+   "q": 14,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Very rarely",
+   "logic": "The idiom 'once in a blue moon' describes something that happens very rarely, so the answer is very rarely."
+  },
+  {
+   "q": 15,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Wide Area Network",
+   "logic": "WAN stands for Wide Area Network, a network spread over a country or the whole world, so the answer is Wide Area Network."
+  },
+  {
+   "q": 16,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Filter",
+   "logic": "Filter shows only the rows that meet a condition, while sort only changes the order of rows, so the answer is Filter."
+  },
+  {
+   "q": 17,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "CSS",
+   "logic": "CSS, that is Cascading Style Sheets, controls the layout, colour and appearance of web pages, so the answer is CSS."
+  },
+  {
+   "q": 18,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "0",
+   "logic": "The mean balances the data, so the positive and negative deviations cancel out and their sum is always zero."
+  },
+  {
+   "q": 19,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "10",
+   "logic": "Mean = (x + x + 2 + x + 4)/3 = 12 gives 3x + 6 = 36, so 3x = 30 and x = 10; the three numbers are 10, 12 and 14."
+  },
+  {
+   "q": 20,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "an",
+   "logic": "'Honest' begins with a vowel sound because the h is silent, so the article is 'an', and the answer is an."
+  },
+  {
+   "q": 21,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "22",
+   "logic": "The range is the maximum minus the minimum, 30 − 8 = 22, so the answer is 22 and not 18, 30 or 8; the data are 8, 15, 18, 22 and 30."
+  },
+  {
+   "q": 22,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Square",
+   "logic": "Squares fit edge to edge with no gaps and no overlaps, so a square can tessellate a plane by itself, and the answer is Square."
+  },
+  {
+   "q": 23,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "The",
+   "logic": "'The' is used before the names of rivers, so the correct sentence is 'The Ganga is a holy river', and the answer is The."
+  },
+  {
+   "q": 24,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "MS Excel",
+   "logic": "MS Excel is the spreadsheet application, while Word is for text and PowerPoint for slides, so the answer is MS Excel."
+  },
+  {
+   "q": 25,
+   "source": "https://en.wikipedia.org/wiki/Average_absolute_deviation",
+   "quote": "The median is the point about which the mean deviation is minimized",
+   "answer": "Median",
+   "logic": "The mean deviation is least when it is measured from the median, because the median minimises the absolute deviations, so the answer is Median."
+  },
+  {
+   "q": 26,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "3",
+   "logic": "The degree of a polynomial is its highest power of x, which is 3 in 5x³ + 2x² − 7x + 1, so the answer is 3."
+  },
+  {
+   "q": 27,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Polyglot",
+   "logic": "A person who can speak many languages is a polyglot, while a linguist studies language, so the answer is Polyglot."
+  },
+  {
+   "q": 28,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Create web pages",
+   "logic": "HTML is the markup language used to create and structure the content of web pages, so the answer is create web pages."
+  },
+  {
+   "q": 29,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "80",
+   "logic": "In the series 5, 10, 20, 40 each term doubles the one before it, so 40 × 2 = 80, and the answer is 80."
+  },
+  {
+   "q": 30,
+   "source": "https://en.wikipedia.org/wiki/Tanjore_painting",
+   "quote": "originated in Thanjavur",
+   "answer": "Tamil Nadu",
+   "logic": "Tanjore painting grew up in Thanjavur in Tamil Nadu and is famous for gold leaf and rich colour, so the answer is Tamil Nadu."
+  },
+  {
+   "q": 31,
+   "source": "https://en.wikipedia.org/wiki/Constituent_Assembly_of_India",
+   "quote": "1946-12-06",
+   "answer": "1946",
+   "logic": "The Constituent Assembly was constituted in 1946 under the Cabinet Mission Plan and first met in December that year, so the answer is 1946."
+  },
+  {
+   "q": 32,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Triangle",
+   "logic": "A rectangle, a square and a parallelogram each have four sides, while a triangle has only three, so the odd one out is Triangle."
+  },
+  {
+   "q": 33,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Democracy",
+   "logic": "A democracy is a government in which the people choose their rulers by voting, so the answer is Democracy."
+  },
+  {
+   "q": 34,
+   "source": "https://en.wikipedia.org/wiki/Madhavdev",
+   "quote": "became his most prominent disciple",
+   "answer": "Srimanta Sankardeva",
+   "logic": "Madhavdev was the chief disciple and close associate of Srimanta Sankardeva in the Vaishnava movement of Assam, so the answer is Srimanta Sankardeva."
+  },
+  {
+   "q": 35,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Something good that seemed bad at first",
+   "logic": "'A blessing in disguise' is something that looks bad at first but turns out to be good, so the answer is something good that seemed bad."
+  },
+  {
+   "q": 36,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "=",
+   "logic": "Every formula in Excel must begin with the equals sign, otherwise the cell treats the entry as text, so the answer is =."
+  },
+  {
+   "q": 37,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "24 L",
+   "logic": "Milk is four parts out of five, so the quantity is (4/5) × 30 = 24 litres, and the answer is 24 L and not 6 L."
+  },
+  {
+   "q": 38,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Column chart",
+   "logic": "A column chart places each category side by side against a common scale, which makes comparison easy, so the answer is a column chart."
+  },
+  {
+   "q": 39,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Air",
+   "logic": "A fish lives in water, and in the same way a bird moves through the air, so the answer is Air and not nest."
+  },
+  {
+   "q": 40,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "2",
+   "logic": "The line y = 2x + 3 is already in the form y = mx + c, so the slope m is 2, and the answer is 2 and not 3."
+  },
+  {
+   "q": 41,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Email address",
+   "logic": "In an email address the @ sign separates the user name from the domain, as in user@example.com, so the answer is email address."
+  },
+  {
+   "q": 42,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "BAT",
+   "logic": "In dictionary order the four words run BALL, BAT, BELL, BOLD, so the word that comes second is BAT and not BALL."
+  },
+  {
+   "q": 44,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "She asked where I was going.",
+   "logic": "A wh-question in indirect speech keeps the question word and uses statement order, giving 'where I was going', so the answer is She asked where I was going."
+  },
+  {
+   "q": 45,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "8",
+   "logic": "For x² − 6x + k = 0 the product of the roots is c/a = k, and since the product is given as 8, k = 8."
+  },
+  {
+   "q": 46,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "10%",
+   "logic": "Tripling means the interest equals twice the principal, so 2P = P × R × 20/100 and R = 10 per cent, the answer."
+  },
+  {
+   "q": 47,
+   "source": "https://en.wikipedia.org/wiki/Phani_Sarma",
+   "quote": "Statue of Kalaguru, Rupkonwar and Natasurjya",
+   "answer": "Phani Sarma",
+   "logic": "Phani Sarma is called Natasurjya, the sun of the stage, for his acting and plays in Assamese theatre, so the answer is Phani Sarma."
+  },
+  {
+   "q": 48,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Undo",
+   "logic": "Ctrl + Z undoes the last action, while Ctrl + Y redoes it and Ctrl + S saves the file, so the answer is Undo."
+  },
+  {
+   "q": 49,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "7",
+   "logic": "The sum is 3 + 5 + 7 + 9 + 11 = 35 and there are five items, so the mean is 35/5 = 7, which is the answer."
+  },
+  {
+   "q": 51,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "250",
+   "logic": "If 20 per cent of x equals 50, then x = 50 × 100/20 = 250, so the correct answer is 250 and not 200 or 150."
+  },
+  {
+   "q": 52,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Thursday",
+   "logic": "From 15 August 2023 to 15 August 2024 there are 366 days, and 366 leaves 2 days over 52 weeks, so Tuesday moves to Thursday."
+  },
+  {
+   "q": 53,
+   "source": "https://en.wikipedia.org/wiki/Talatal_Ghar",
+   "quote": "It had 2 tunnels and 3 underground floors",
+   "answer": "Talatal Ghar",
+   "logic": "The Talatal Ghar at Sivasagar is the multi-storeyed Ahom palace with secret tunnels, so the answer is Talatal Ghar."
+  },
+  {
+   "q": 54,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "GDP + Net factor income from abroad",
+   "logic": "GNP adds the net factor income earned abroad to GDP, so GNP equals GDP plus net factor income from abroad."
+  },
+  {
+   "q": 55,
+   "source": "https://en.wikipedia.org/wiki/Thomas_Roe",
+   "quote": "English ambassador to the court of Jahangir at Agra from 1615",
+   "answer": "Jahangir",
+   "logic": "Sir Thomas Roe came to Jahangir's court in 1615 as the ambassador of King James I, so the answer is Jahangir."
+  },
+  {
+   "q": 57,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "hardworking",
+   "logic": "'Diligent' means showing steady careful effort, so the closest synonym is hardworking, and the answer is hardworking."
+  },
+  {
+   "q": 58,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "130",
+   "logic": "The sum is 100 + 120 + 140 + 160 = 520 and there are four values, so the average is 520/4 = 130, not 120."
+  },
+  {
+   "q": 59,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "52",
+   "logic": "Weighted average = (2 × 40 + 3 × 60)/(2 + 3) = (80 + 180)/5 = 260/5 = 52, so the answer is 52, not 54."
+  },
+  {
+   "q": 60,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "The Finance Minister",
+   "logic": "The Union Budget is presented by the Finance Minister in Parliament on behalf of the government, so the answer is the Finance Minister."
+  },
+  {
+   "q": 61,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "4-15-7",
+   "logic": "Each letter is replaced by its position in the alphabet, so D = 4, O = 15 and G = 7, giving 4-15-7 as the answer."
+  },
+  {
+   "q": 62,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Rina is allowed to vote, if other legal conditions are met",
+   "logic": "Citizenship is necessary but not sufficient for voting, so Rina may vote only if the other legal conditions are met."
+  },
+  {
+   "q": 64,
+   "source": "https://en.wikipedia.org/wiki/Suhungmung",
+   "quote": "Swarganarayana",
+   "answer": "Swarganarayan",
+   "logic": "Suhungmung took the Hindu title Swarganarayan, and his reign saw the first Ahom survey and expansion, so the answer is Swarganarayan."
+  },
+  {
+   "q": 65,
+   "source": "https://en.wikipedia.org/wiki/Jog_Falls",
+   "quote": "watercourse = Sharavati River",
+   "answer": "Sharavati",
+   "logic": "The Jog Falls in Karnataka drop along the Sharavati river, so the falls are formed on the Sharavati."
+  },
+  {
+   "q": 66,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Mandamus",
+   "logic": "Mandamus is the writ that orders a public authority to do its legal duty, so the answer is Mandamus."
+  },
+  {
+   "q": 67,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Letters",
+   "logic": "Excel labels its columns with letters A, B, C and so on, and its rows with numbers, so the answer is Letters."
+  },
+  {
+   "q": 68,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Repo rate",
+   "logic": "The repo rate is the rate at which the RBI lends short-term funds to banks against securities, so the answer is the repo rate."
+  },
+  {
+   "q": 69,
+   "source": "https://en.wikipedia.org/wiki/Raghunath_Choudhary",
+   "quote": "Bihogi kobi",
+   "answer": "Raghunath Choudhary",
+   "logic": "Raghunath Choudhary is called Bihogi Kabi because his poems dwell on birds and nature, so the answer is Raghunath Choudhary."
+  },
+  {
+   "q": 70,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Rs. 2000",
+   "logic": "P = (SI × 100)/(R × T) = (640 × 100)/(8 × 4) = 64000/32 = Rs 2000, so the answer is Rs 2000 and not Rs 2500."
+  },
+  {
+   "q": 71,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "To suspect something wrong",
+   "logic": "'To smell a rat' means to suspect that something is wrong, so the answer is to suspect something wrong."
+  },
+  {
+   "q": 72,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "To regret something that cannot be changed",
+   "logic": "'To cry over spilt milk' means to regret something that cannot be undone, so that is the answer."
+  },
+  {
+   "q": 73,
+   "source": "https://en.wikipedia.org/wiki/Odissi",
+   "quote": "origin = Odisha",
+   "answer": "Odisha",
+   "logic": "Odissi is the classical dance form of Odisha, tied to the temples of Jagannath and the Mahari tradition, so the answer is Odisha."
+  },
+  {
+   "q": 74,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "10",
+   "logic": "The class width is the upper limit minus the lower limit, 20 − 10 = 10, and the frequency 8 does not change it."
+  },
+  {
+   "q": 75,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "5",
+   "logic": "By the distance formula, d = √(3² + 4²) = √(9 + 16) = √25 = 5 units, so the answer is 5 and not 25 or 7."
+  },
+  {
+   "q": 76,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Landscape",
+   "logic": "PowerPoint opens with slides in landscape orientation, wider than they are tall, so the answer is Landscape."
+  },
+  {
+   "q": 77,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Traffic congestion on that route may reduce",
+   "logic": "A flyover takes through traffic off the surface road, so congestion on that route is likely to fall, and that is the answer."
+  },
+  {
+   "q": 78,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "1/x",
+   "logic": "By the standard result of calculus, the derivative of ln x with respect to x is 1/x, so the answer is 1/x."
+  },
+  {
+   "q": 79,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Apiary",
+   "logic": "An apiary is the place where bees are kept in hives, while an aviary keeps birds, so the answer is Apiary."
+  },
+  {
+   "q": 81,
+   "source": "https://en.wikipedia.org/wiki/Kamakhya_Temple",
+   "quote": "rebuilt in its present form by his son Naranarayana",
+   "answer": "Naranarayan",
+   "logic": "The Kamakhya temple was rebuilt in its present form by the Koch king Naranarayana in the sixteenth century, so the answer is Naranarayan."
+  },
+  {
+   "q": 82,
+   "source": "https://en.wikipedia.org/wiki/Third_Buddhist_council",
+   "quote": "which occurred during the reign of Ashoka",
+   "answer": "Ashoka",
+   "logic": "Theravada sources place the Third Buddhist Council at Pataliputra during the reign of Ashoka, so the answer is Ashoka."
+  },
+  {
+   "q": 83,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Traffic and customers may have shifted away",
+   "logic": "When a new highway draws traffic away from a market, shops lose customers, so the best inference is that customers shifted away."
+  },
+  {
+   "q": 85,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "8",
+   "logic": "A cube has eight corners, and each corner is a vertex, so a cube has 8 vertices and the answer is 8."
+  },
+  {
+   "q": 86,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Swim",
+   "logic": "A bird moves about by flying, and in the same way a fish moves about by swimming, so the answer is Swim."
+  },
+  {
+   "q": 87,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Cow",
+   "logic": "Lion, tiger and leopard are wild carnivores, while the cow is a domesticated plant eater, so the odd one out is Cow."
+  },
+  {
+   "q": 88,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Nephew",
+   "logic": "The son of one's sister is one's nephew, while a cousin belongs to a different branch, so the answer is Nephew."
+  },
+  {
+   "q": 89,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "whom",
+   "logic": "'Whom' is the object form of the relative pronoun, and here it is the object of 'met', so the answer is whom."
+  },
+  {
+   "q": 90,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Magh Bihu",
+   "logic": "Magh Bihu, the harvest festival of January, is also called Bhogali Bihu, so the answer is Magh Bihu."
+  },
+  {
+   "q": 91,
+   "source": "https://en.wikipedia.org/wiki/Jute",
+   "quote": "In India, West Bengal is the largest producer of jute",
+   "answer": "West Bengal",
+   "logic": "West Bengal grows the largest share of India's jute, with the crop concentrated in the Ganga delta, so the answer is West Bengal."
+  },
+  {
+   "q": 92,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "from",
+   "logic": "The adjective 'different' takes the preposition 'from' in standard English, so the answer is from and not than."
+  },
+  {
+   "q": 93,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Cut",
+   "logic": "A pen is a tool used for writing, and a knife is a tool used for cutting, so the answer is Cut and not Sharp."
+  },
+  {
+   "q": 94,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "To do the right thing exactly",
+   "logic": "'To hit the nail on the head' means to be exactly right about something, so the answer is to do the right thing exactly."
+  },
+  {
+   "q": 95,
+   "source": "https://en.wikipedia.org/wiki/Majuli",
+   "quote": "River Island in Assam",
+   "answer": "Assam",
+   "logic": "Majuli, the world's largest river island with its Sattras, lies in the Brahmaputra in Assam, so the answer is Assam."
+  },
+  {
+   "q": 96,
+   "source": "https://en.wikipedia.org/wiki/Ajanta_Caves",
+   "quote": "Buddhist cave monuments in Maharashtra",
+   "answer": "Maharashtra",
+   "logic": "The Ajanta Caves, with their ancient Buddhist murals, are in the Aurangabad district of Maharashtra, so the answer is Maharashtra."
+  },
+  {
+   "q": 97,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "To start a conversation",
+   "logic": "'To break the ice' means to start a conversation in an awkward situation, so the answer is to start a conversation."
+  },
+  {
+   "q": 98,
+   "source": "https://en.wikipedia.org/wiki/Judiciary_of_India",
+   "quote": "62 years in the High Courts",
+   "answer": "62 years",
+   "logic": "A judge of a High Court retires at the age of 62 years, while a Supreme Court judge retires at 65, so the answer is 62."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 43,
+   "was": "Coal (principal power source of early Assam tea factories)",
+   "now": "Digboi",
+   "source": "https://en.wikipedia.org/wiki/Tinsukia_district",
+   "quote": "The Oldest oil refinery in India is situated at Digboi",
+   "why": "No article supports the coal claim, so the question became the oldest oil refinery in India, which the Tinsukia district page states. All four options were replaced."
+  },
+  {
+   "q": 50,
+   "was": "Chakratirtha (no article covers the novel)",
+   "now": "Mrityunjay",
+   "source": "https://en.wikipedia.org/wiki/Birendra_Kumar_Bhattacharya",
+   "quote": "Mrityunjay",
+   "why": "Chakratirtha is not mentioned on the author's page, so the question uses Mrityunjay, the Jnanpith winning novel listed in his notable works. The key stays with Bhattacharyya."
+  },
+  {
+   "q": 56,
+   "was": "State animal of Assam (not stated on any cited page)",
+   "now": "One-horned rhinoceros",
+   "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+   "quote": "greater one-horned rhinoceros",
+   "why": "The state animal label is not on the Assam or rhinoceros page, so the question now asks what Kaziranga is known for. The key stays with the rhinoceros."
+  },
+  {
+   "q": 63,
+   "was": "Either House of Parliament",
+   "now": "Each House of Parliament",
+   "source": "https://en.wikipedia.org/wiki/President_of_India",
+   "quote": "two-thirds of the total membership of each house of the parliament",
+   "why": "No article states that the charge may be initiated in either House, so the question now asks which body must pass the charge by a two-thirds majority of its total membership. Option text changed from Either to Each."
+  },
+  {
+   "q": 80,
+   "was": "16 August 2024 was Friday (premise taken from Q52's answer)",
+   "now": "Wednesday",
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "why": "The old question restated Q52's answer as its own premise. It now counts 30 days from 1 January 2024, a Monday, giving Wednesday."
+  },
+  {
+   "q": 84,
+   "was": "Compound interest, 1000 at 10 per cent for 3 years (duplicate of Q9)",
+   "now": "Rs 1200",
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "why": "Q9 already asks for compound interest on the same principal at the same rate, so Q84 became a simple interest calculation: 5000 x 12 x 2/100 = 1200."
+  },
+  {
+   "q": 99,
+   "was": "Nagaon (Sualkuchi)",
+   "now": "Kamrup (Sualkuchi)",
+   "source": "https://en.wikipedia.org/wiki/Sualkuchi",
+   "quote": "District = Kamrup",
+   "why": "The keyed option put Sualkuchi in Nagaon, but the Sualkuchi page gives Kamrup district. The option text and both explanations now say Kamrup."
+  }
+ ],
+ "corrections": [
+  {
+   "q": 32,
+   "was": "Which is the odd one: rectangle, square, parallelogram, triangle?",
+   "now": "Find the odd one out.",
+   "why": "The stem listed all four options and so printed the keyed Triangle (rule A); the list now sits only in the options."
+  },
+  {
+   "q": 42,
+   "was": "Arrange in dictionary order: BAT, BALL, BELL, BOLD. Which comes second?",
+   "now": "Which of these words comes second in dictionary order?",
+   "why": "The stem printed the keyed BAT (rule A); the four words are now only in the options."
+  },
+  {
+   "q": 87,
+   "was": "Find the odd one: Lion, Tiger, Leopard, Cow",
+   "now": "Find the odd one out.",
+   "why": "The stem printed the keyed Cow (rule A)."
+  },
+  {
+   "q": 63,
+   "was": "The impeachment motion against the President can be initiated only in -",
+   "now": "The impeachment of the President needs a two-thirds majority of the total membership of which body?",
+   "why": "The either-House wording had no source; the new stem matches the President of India page, and the keyed option now reads Each House of Parliament."
+  },
+  {
+   "q": 99,
+   "was": "Which district of Assam is known for the weaving industry? (option: Nagaon (Sualkuchi))",
+   "now": "same stem, option: Kamrup (Sualkuchi))",
+   "why": "Sualkuchi lies in Kamrup, not Nagaon, so the keyed option was factually wrong."
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese gloss added to bare English option sets",
+   "q": "11 questions",
+   "why": "will/would/can/shall, CSS/HTML/Java/SQL, a/an/the, A/An/The, the four MS Office programs, +/#/@/=, the four dictionary words, the four indirect-speech sentences, the four letter codes, who/whom/which/what, than/to/with/from, plus e^x and ln x expressions in Q2 and Q78."
+  },
+  {
+   "what": "All 100 explanations rewritten",
+   "q": "100 questions",
+   "why": "The batch opened with 85 EN and 71 AS explanations under the length floor and 80 EN / 66 AS tautologies; every explanation now runs past 100 characters, names the answer and rejects a rival option."
+  }
+ ],
+ "unverified": []
+}

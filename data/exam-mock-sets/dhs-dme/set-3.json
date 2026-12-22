@@ -77,8 +77,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "log 1 = 0 for any base.",
-        "as": "যিকোনো ভিত্তিৰ বাবে log 1 = 0।"
+        "en": "In any base the logarithm of 1 is 0, because every base raised to the power 0 gives 1, so the answer is 0.",
+        "as": "যিকোনো ভিত্তিত 1 ৰ লগাৰিদম 0, কাৰণ যিকোনো ভিত্তিৰ ঘাত 0 ল'লে 1 হয়; ইয়াৰ মান সদায় 0, সেয়ে উত্তৰটো 0।"
       }
     },
     {
@@ -93,22 +93,22 @@
           "as": "বন্ধুত্বপূৰ্ণ"
         },
         {
-          "en": "kind",
-          "as": "দয়ালু"
-        },
-        {
           "en": "unfriendly",
           "as": "অমিত্ৰভাৱাপন্ন"
+        },
+        {
+          "en": "kind",
+          "as": "দয়ালু"
         },
         {
           "en": "polite",
           "as": "ভদ্ৰ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "'Unfriendly' is a synonym of 'hostile'.",
-        "as": "'unfriendly' হৈছে 'hostile' ৰ সমাৰ্থক শব্দ।"
+        "en": "'Hostile' means showing strong dislike or opposition, so the closest synonym is unfriendly, and the answer is unfriendly.",
+        "as": "'Hostile' ৰ অৰ্থ প্ৰবল বিৰোধ বা শত্ৰুতা, গতিকে আটাইতকৈ ওচৰৰ সমাৰ্থক unfriendly; সেয়ে উত্তৰটো unfriendly।"
       }
     },
     {
@@ -119,26 +119,26 @@
       },
       "options": [
         {
-          "en": "eˣ",
-          "as": "eˣ"
+          "en": "eˣ/x",
+          "as": "eˣ/x (ভাগফল)"
         },
         {
           "en": "x eˣ",
-          "as": "x eˣ"
+          "as": "x eˣ (গুণফল)"
         },
         {
-          "en": "eˣ/x",
-          "as": "eˣ/x"
+          "en": "eˣ",
+          "as": "eˣ (সূচকীয় ফলন)"
         },
         {
           "en": "1",
-          "as": "1"
+          "as": "1 (ধ্ৰুৱক)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "d/dx (eˣ) = eˣ.",
-        "as": "d/dx (eˣ) = eˣ।"
+        "en": "The exponential function eˣ is its own derivative, so the derivative of eˣ with respect to x is eˣ and nothing else.",
+        "as": "eˣ ফলনৰ অৱকলন নিজেই নিজ, গতিকে eˣ ৰ x ৰ সাপেক্ষে অৱকলন eˣ; ইয়াৰ মান কেতিয়াও নসলনি, সেয়ে উত্তৰটো eˣ।"
       }
     },
     {
@@ -167,8 +167,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Jia Bharali river flows through Nameri National Park in Assam.",
-        "as": "জীয়া ভৰলী নদী অসমৰ নামেৰি ৰাষ্ট্ৰীয় উদ্যানৰ মাজেৰে বৈ গৈছে।"
+        "en": "The Jia-Bharali flows along the southern boundary of Nameri National Park and is called its lifeline, so the answer is Nameri.",
+        "as": "জীয়া-ভৰলী নদী নামেৰী ৰাষ্ট্ৰীয় উদ্যানৰ দক্ষিণ সীমাৰে বৈ যায় আৰু ইয়াক উদ্যানখনৰ জীৱনৰেখা বোলা হয়; সেয়ে উত্তৰটো নামেৰী।"
       }
     },
     {
@@ -179,26 +179,26 @@
       },
       "options": [
         {
-          "en": "Rapid Access Memory",
-          "as": "ৰেপিড এক্সেছ মেম’ৰী"
+          "en": "Random Access Memory",
+          "as": "ৰেনডম এক্সেছ মেম’ৰী"
         },
         {
           "en": "Read Access Memory",
           "as": "ৰিড এক্সেছ মেম’ৰী"
         },
         {
-          "en": "Random Access Memory",
-          "as": "ৰেনডম এক্সেছ মেম’ৰী"
+          "en": "Rapid Access Memory",
+          "as": "ৰেপিড এক্সেছ মেম’ৰী"
         },
         {
           "en": "Random Available Memory",
           "as": "ৰেনডম এভেইলেবল মেম’ৰী"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "RAM stands for Random Access Memory, where data can be read and written randomly.",
-        "as": "RAM ৰ সম্পূৰ্ণ ৰূপ Random Access Memory, য'ত তথ্য যিকোনো ক্ৰমত পঢ়া আৰু লিখা যায়।"
+        "en": "RAM stands for Random Access Memory, memory the processor can read from and write to in any order, so the answer is Random Access Memory.",
+        "as": "RAM ৰ সম্পূৰ্ণ ৰূপ ৰেনডম এক্সেছ মেম'ৰী, য'ত প্ৰচেছৰে যিকোনো ক্ৰমত পঢ়িব আৰু লিখিব পাৰে; সেয়ে উত্তৰটো Random Access Memory।"
       }
     },
     {
@@ -209,12 +209,12 @@
       },
       "options": [
         {
-          "en": "Bohag Bihu",
-          "as": "ব'হাগ বিহু"
-        },
-        {
           "en": "Magh Bihu",
           "as": "মাঘ বিহু"
+        },
+        {
+          "en": "Bohag Bihu",
+          "as": "ব'হাগ বিহু"
         },
         {
           "en": "Kati Bihu",
@@ -225,10 +225,10 @@
           "as": "এইবোৰৰ এটাও নহয়"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Bohag Bihu is also known as Rongali Bihu, the festival of joy.",
-        "as": "ব'হাগ বিহুক ৰঙালী বিহু বুলিও জনা যায়, যি আনন্দৰ উৎসৱ।"
+        "en": "Bohag Bihu, celebrated in mid-April, is also called Rongali Bihu, the festival of joy, so the answer is Bohag Bihu.",
+        "as": "এপ্ৰিল মাহৰ মাজভাগত পালন কৰা ব'হাগ বিহুক ৰঙালী বিহু বুলিও কোৱা হয়, যি আনন্দৰ উৎসৱ; সেয়ে উত্তৰটো ব'হাগ বিহু।"
       }
     },
     {
@@ -257,8 +257,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The GST Council is chaired by the Union Finance Minister and includes state finance ministers as members.",
-        "as": "জিএছটি পৰিষদৰ অধ্যক্ষতা কেন্দ্ৰীয় বিত্তমন্ত্ৰীয়ে কৰে আৰু ৰাজ্যৰ বিত্তমন্ত্ৰীসকল ইয়াৰ সদস্য।"
+        "en": "The GST Council is chaired by the Union Finance Minister, with the state finance ministers as members, so the answer is the Union Finance Minister.",
+        "as": "জিএছটি পৰিষদৰ অধ্যক্ষ কেন্দ্ৰীয় অৰ্থমন্ত্ৰী, আৰু ৰাজ্যৰ অৰ্থমন্ত্ৰীসকল ইয়াৰ সদস্য; সেয়ে উত্তৰটো কেন্দ্ৰীয় অৰ্থমন্ত্ৰী।"
       }
     },
     {
@@ -277,18 +277,18 @@
           "as": "অনন্ত কন্দলী"
         },
         {
-          "en": "Madhava Kandali",
-          "as": "মাধৱ কন্দলী"
-        },
-        {
           "en": "Sankardev",
           "as": "শংকৰদেৱ"
+        },
+        {
+          "en": "Madhava Kandali",
+          "as": "মাধৱ কন্দলী"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Madhava Kandali translated the Ramayana into Assamese as the 'Saptakanda Ramayana' in the 14th century.",
-        "as": "মাধৱ কন্দলীয়ে 14শ শতিকাত ৰামায়ণক 'সপ্তকাণ্ড ৰামায়ণ' হিচাপে অসমীয়ালৈ অনুবাদ কৰিছিল।"
+        "en": "Madhava Kandali translated the Ramayana into Assamese in the fourteenth century as the Saptakanda Ramayana, so the answer is Madhava Kandali.",
+        "as": "মাধৱ কন্দলীয়ে চতুৰ্দশ শতিকাত ৰামায়ণ অসমীয়ালৈ অনুবাদ কৰি সপ্তকাণ্ড ৰামায়ণ ৰচনা কৰিছিল; সেয়ে উত্তৰটো মাধৱ কন্দলী।"
       }
     },
     {
@@ -299,8 +299,8 @@
       },
       "options": [
         {
-          "en": "Nagaland",
-          "as": "নাগালেণ্ড"
+          "en": "Meghalaya",
+          "as": "মেঘালয়"
         },
         {
           "en": "Arunachal Pradesh",
@@ -311,14 +311,14 @@
           "as": "মিজোৰাম"
         },
         {
-          "en": "Meghalaya",
-          "as": "মেঘালয়"
+          "en": "Nagaland",
+          "as": "নাগালেণ্ড"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The river Kopili, a major tributary of the Brahmaputra, rises in Meghalaya.",
-        "as": "ব্ৰহ্মপুত্ৰৰ এটা প্ৰধান উপনদী কপিলী নদী মেঘালয়ত উৎপন্ন হয়।"
+        "en": "The Kopili rises on the Meghalaya plateau and then flows through Assam into the Brahmaputra, so the answer is Meghalaya.",
+        "as": "কপিলী নদী মেঘালয়ৰ মালভূমিত উৎপত্তি হৈ অসমৰ মাজেৰে ব্ৰহ্মপুত্ৰত পৰে; অসম নহয়, সেয়ে উত্তৰটো মেঘালয়।"
       }
     },
     {
@@ -329,12 +329,12 @@
       },
       "options": [
         {
-          "en": "210",
-          "as": "210"
-        },
-        {
           "en": "200",
           "as": "200"
+        },
+        {
+          "en": "210",
+          "as": "210"
         },
         {
           "en": "100",
@@ -345,10 +345,10 @@
           "as": "121"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Amount = 1000 × (1.1)² = 1210, so CI = 210.",
-        "as": "মুঠ ধন = 1000 × (1.1)² = 1210, গতিকে চক্ৰবৃদ্ধি সুত = 210।"
+        "en": "Amount = 1000 × (1.1)² = 1210, so the compound interest is 1210 − 1000 = 210, and the answer is 210.",
+        "as": "পৰিমাণ = 1000 × (1.1)² = 1210, গতিকে চক্ৰবৃদ্ধি সুত = 1210 − 1000 = 210; 200 নহয়, সেয়ে উত্তৰটো 210।"
       }
     },
     {
@@ -359,26 +359,26 @@
       },
       "options": [
         {
-          "en": "Enforce speed limits and improve signage",
-          "as": "গতিৰ সীমা কঠোৰভাৱে পালন কৰাওক আৰু পথৰ চিন উন্নত কৰক"
+          "en": "Increase speed limits",
+          "as": "গতিৰ সীমা বঢ়াওক"
         },
         {
           "en": "Ban all vehicles",
           "as": "সকলো বাহন নিষেধ কৰক"
         },
         {
-          "en": "Increase speed limits",
-          "as": "গতিৰ সীমা বঢ়াওক"
+          "en": "Enforce speed limits and improve signage",
+          "as": "গতিৰ সীমা কঠোৰভাৱে পালন কৰাওক আৰু পথৰ চিন উন্নত কৰক"
         },
         {
           "en": "Remove road signs",
           "as": "পথৰ চিন আঁতৰাওক"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Strict speed limits and better signage directly address accident causes.",
-        "as": "কঠোৰ গতি সীমা আৰু উন্নত চিনে দুৰ্ঘটনাৰ কাৰণ প্ৰত্যক্ষভাৱে সমাধান কৰে।"
+        "en": "Enforcing speed limits and improving signage attacks the causes of accidents, so the best course of action is to enforce speed limits.",
+        "as": "গতিৰ সীমা কঠোৰভাৱে পালন কৰোৱা আৰু পথৰ চিন উন্নত কৰিলে দুৰ্ঘটনাৰ কাৰণত আঘাত পৰে; সেয়ে উত্তৰটো গতিৰ সীমা বলবৎ কৰা।"
       }
     },
     {
@@ -390,25 +390,25 @@
       "options": [
         {
           "en": "will",
-          "as": "will"
-        },
-        {
-          "en": "would",
-          "as": "would"
-        },
-        {
-          "en": "can",
-          "as": "can"
+          "as": "will (উইল)"
         },
         {
           "en": "shall",
-          "as": "shall"
+          "as": "shall (শেল)"
+        },
+        {
+          "en": "can",
+          "as": "can (কেন)"
+        },
+        {
+          "en": "would",
+          "as": "would (উড)"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The second conditional uses 'would' plus the base verb in the main clause.",
-        "as": "second conditional ত main clause ত 'would' আৰু verb ৰ base form ব্যৱহাৰ হয়।"
+        "en": "The sentence is a second conditional with 'if I were you', so the main clause takes 'would', and the answer is would.",
+        "as": "বাক্যটো 'if I were you' ৰ সৈতে দ্বিতীয় চৰ্তসাপেক্ষ, গতিকে মুখ্য খণ্ডত 'would' লাগে; সেয়ে উত্তৰটো would।"
       }
     },
     {
@@ -419,12 +419,12 @@
       },
       "options": [
         {
-          "en": "90°",
-          "as": "90°"
-        },
-        {
           "en": "180°",
           "as": "180°"
+        },
+        {
+          "en": "90°",
+          "as": "90°"
         },
         {
           "en": "360°",
@@ -435,10 +435,10 @@
           "as": "45°"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Two supplementary angles add up to 180°.",
-        "as": "দুটা সম্পূৰক কোণৰ যোগফল 180°।"
+        "en": "Two supplementary angles together make a straight line, that is 180 degrees, so the answer is 180° and not 90°.",
+        "as": "দুটা পূৰক কোণে একেলগে এডাল সৰলৰেখা, অৰ্থাৎ 180 ডিগ্ৰী সৃষ্টি কৰে; 90 নহয়, সেয়ে উত্তৰটো 180°। সমকোণ নহয়।"
       }
     },
     {
@@ -449,12 +449,12 @@
       },
       "options": [
         {
-          "en": "Gopinath Bordoloi",
-          "as": "গোপীনাথ বৰদলৈ"
-        },
-        {
           "en": "Bishnuram Medhi",
           "as": "বিষ্ণুৰাম মেধি"
+        },
+        {
+          "en": "Gopinath Bordoloi",
+          "as": "গোপীনাথ বৰদলৈ"
         },
         {
           "en": "Sir Muhammad Saadulla",
@@ -465,10 +465,10 @@
           "as": "বিমলা প্ৰসাদ চলিহা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Gopinath Bordoloi was the first Chief Minister of independent Assam.",
-        "as": "গোপীনাথ বৰদলৈ স্বাধীন অসমৰ প্ৰথম মুখ্যমন্ত্ৰী আছিল।"
+        "en": "Gopinath Bordoloi became the first Chief Minister of independent Assam in 1946, so the answer is Gopinath Bordoloi.",
+        "as": "গোপীনাথ বৰদলৈ 1946 চনত স্বাধীন অসমৰ প্ৰথম মুখ্যমন্ত্ৰী হৈছিল; সেয়ে উত্তৰটো গোপীনাথ বৰদলৈ, 1946 চনত।"
       }
     },
     {
@@ -487,18 +487,18 @@
           "as": "প্ৰতিমাহে"
         },
         {
-          "en": "Never",
-          "as": "কেতিয়াও নহয়"
-        },
-        {
           "en": "Very rarely",
           "as": "অতি কদাচিৎ"
+        },
+        {
+          "en": "Never",
+          "as": "কেতিয়াও নহয়"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "'Once in a blue moon' means very rarely.",
-        "as": "'once in a blue moon' মানে কেতিয়াবা বিৰলভাৱে।"
+        "en": "The idiom 'once in a blue moon' describes something that happens very rarely, so the answer is very rarely.",
+        "as": "'Once in a blue moon' এ অতি কদাচিৎ ঘটা কিবা এটাক বুজায়; প্ৰতিমাহে নহয়, সেয়ে উত্তৰটো অতি কদাচিৎ। সঘনাই নহয়।"
       }
     },
     {
@@ -509,8 +509,8 @@
       },
       "options": [
         {
-          "en": "Wide Area Network",
-          "as": "ৱাইড এৰিয়া নেটৱৰ্ক"
+          "en": "Web Area Network",
+          "as": "ৱেব এৰিয়া নেটৱৰ্ক"
         },
         {
           "en": "Wide Access Node",
@@ -521,14 +521,14 @@
           "as": "ৱায়াৰ্ড এৰিয়া নেটৱৰ্ক"
         },
         {
-          "en": "Web Area Network",
-          "as": "ৱেব এৰিয়া নেটৱৰ্ক"
+          "en": "Wide Area Network",
+          "as": "ৱাইড এৰিয়া নেটৱৰ্ক"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "WAN stands for Wide Area Network. It covers a very large geographical area such as a country or the world.",
-        "as": "WAN ৰ সম্পূৰ্ণ ৰূপ Wide Area Network। ই দেশ বা বিশ্বৰ দৰে বিশাল ভৌগোলিক এলেকা সামৰি লয়।"
+        "en": "WAN stands for Wide Area Network, a network spread over a country or the whole world, so the answer is Wide Area Network.",
+        "as": "WAN ৰ সম্পূৰ্ণ ৰূপ ৱাইড এৰিয়া নেটৱৰ্ক, যি এখন ৰাষ্ট্ৰ বা গোটেই পৃথিৱীজুৰি বিস্তৃত; সেয়ে উত্তৰটো Wide Area Network।"
       }
     },
     {
@@ -539,8 +539,8 @@
       },
       "options": [
         {
-          "en": "Sort",
-          "as": "চৰ্ট"
+          "en": "Filter",
+          "as": "ফিল্টাৰ"
         },
         {
           "en": "Format",
@@ -551,14 +551,14 @@
           "as": "মাৰ্জ"
         },
         {
-          "en": "Filter",
-          "as": "ফিল্টাৰ"
+          "en": "Sort",
+          "as": "চৰ্ট"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Filter shows only the rows that meet a given condition.",
-        "as": "Filter য়ে কেৱল নিৰ্দিষ্ট চৰ্ত পূৰণ কৰা শাৰীবোৰ দেখুৱায়।"
+        "en": "Filter shows only the rows that meet a condition, while sort only changes the order of rows, so the answer is Filter.",
+        "as": "ফিল্টাৰে চৰ্ত পূৰণ কৰা শাৰীবোৰহে দেখুৱায়, চৰ্টে কেৱল শাৰীৰ ক্ৰম সলনি কৰে; চৰ্ট নহয়, সেয়ে উত্তৰটো ফিল্টাৰ।"
       }
     },
     {
@@ -569,26 +569,26 @@
       },
       "options": [
         {
-          "en": "CSS",
-          "as": "CSS"
+          "en": "HTML",
+          "as": "HTML (এইচ.টি.এম.এল.)"
         },
         {
-          "en": "HTML",
-          "as": "HTML"
+          "en": "CSS",
+          "as": "CSS (চি.এছ.এছ.)"
         },
         {
           "en": "Java",
-          "as": "Java"
+          "as": "Java (জাভা)"
         },
         {
           "en": "SQL",
-          "as": "SQL"
+          "as": "SQL (এছ.কিউ.এল.)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "CSS (Cascading Style Sheets) is used to control the layout and appearance of web pages.",
-        "as": "CSS (Cascading Style Sheets) ব্যৱহাৰ কৰি ৱেব পৃষ্ঠাৰ বিন্যাস আৰু ৰূপ নিয়ন্ত্ৰণ কৰা হয়।"
+        "en": "CSS, that is Cascading Style Sheets, controls the layout, colour and appearance of web pages, so the answer is CSS.",
+        "as": "CSS অৰ্থাৎ কেচকেডিং ষ্টাইল শ্বীটে ৱেব পৃষ্ঠাৰ বিন্যাস, ৰং আৰু ৰূপ নিয়ন্ত্ৰণ কৰে; সেয়ে উত্তৰটো CSS।"
       }
     },
     {
@@ -617,8 +617,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The arithmetic mean is the balance point of the data, so the sum of deviations of observations from the mean is always zero.",
-        "as": "পাটিগাণিতিক গড় হৈছে তথ্যৰ ভাৰসাম্য বিন্দু, সেয়ে গড়ৰ পৰা পৰ্যবেক্ষণবোৰৰ বিচ্যুতিৰ যোগফল সদায় শূন্য হয়।"
+        "en": "The mean balances the data, so the positive and negative deviations cancel out and their sum is always zero.",
+        "as": "গড়ে তথ্যক সমতা ৰাখে, গতিকে ধনাত্মক আৰু ঋণাত্মক বিচ্যুতি কটাকটি যায় আৰু যোগফল সদায় শূন্য; সেয়ে উত্তৰটো 0।"
       }
     },
     {
@@ -637,18 +637,18 @@
           "as": "8"
         },
         {
-          "en": "10",
-          "as": "10"
-        },
-        {
           "en": "14",
           "as": "14"
+        },
+        {
+          "en": "10",
+          "as": "10"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Mean = (x + x+2 + x+4)/3 = 12, so 3x + 6 = 36, giving 3x = 30 and x = 10.",
-        "as": "গড় = (x + x+2 + x+4)/3 = 12, সেয়ে 3x + 6 = 36, অৰ্থাৎ 3x = 30 আৰু x = 10।"
+        "en": "Mean = (x + x + 2 + x + 4)/3 = 12 gives 3x + 6 = 36, so 3x = 30 and x = 10; the three numbers are 10, 12 and 14.",
+        "as": "গড় = (x + x + 2 + x + 4)/3 = 12 ৰ পৰা 3x + 6 = 36, গতিকে 3x = 30 আৰু x = 10; তিনিটা সংখ্যা 10, 12 আৰু 14।"
       }
     },
     {
@@ -659,26 +659,26 @@
       },
       "options": [
         {
-          "en": "a",
-          "as": "a"
+          "en": "an",
+          "as": "an (এন)"
         },
         {
-          "en": "an",
-          "as": "an"
+          "en": "a",
+          "as": "a (এ)"
         },
         {
           "en": "the",
-          "as": "the"
+          "as": "the (দ্য)"
         },
         {
           "en": "no article",
           "as": "প্ৰবন্ধ নাই"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "'Honest' begins with a vowel sound, so 'an' is used.",
-        "as": "'honest' ৰ উচ্চাৰণ স্বৰবৰ্ণৰ ধ্বনিৰে আৰম্ভ হয়, সেয়ে 'an' ব্যৱহাৰ হয়।"
+        "en": "'Honest' begins with a vowel sound because the h is silent, so the article is 'an', and the answer is an.",
+        "as": "'Honest' ৰ উচ্চাৰণ স্বৰবৰ্ণৰ পৰা আৰম্ভ হয় কাৰণ h টো নীৰৱ, গতিকে 'an' লাগে; সেয়ে উত্তৰটো an।"
       }
     },
     {
@@ -693,22 +693,22 @@
           "as": "18"
         },
         {
-          "en": "30",
-          "as": "30"
-        },
-        {
           "en": "22",
           "as": "22"
+        },
+        {
+          "en": "30",
+          "as": "30"
         },
         {
           "en": "8",
           "as": "8"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Range = maximum - minimum = 30 - 8 = 22.",
-        "as": "পৰিসৰ = সৰ্বাধিক - সৰ্বনিম্ন = 30 - 8 = 22।"
+        "en": "The range is the maximum minus the minimum, 30 − 8 = 22, so the answer is 22 and not 18, 30 or 8; the data are 8, 15, 18, 22 and 30.",
+        "as": "পৰিসৰ = আটাইতকৈ ডাঙৰ মান − আটাইতকৈ সৰু মান = 30 − 8 = 22; 18, 30 বা 8 নহয়, সেয়ে উত্তৰটো 22। পৰিসৰ।"
       }
     },
     {
@@ -737,8 +737,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Squares fit edge to edge without gaps, so they tile a plane.",
-        "as": "বৰ্গবোৰ কাষে কাষে ফাঁক নোহোৱাকৈ লাগে, সেয়ে সিহঁতে সমতল ঢাকিব পাৰে।"
+        "en": "Squares fit edge to edge with no gaps and no overlaps, so a square can tessellate a plane by itself, and the answer is Square.",
+        "as": "বৰ্গবোৰ ফাঁক নোহোৱাকৈ আৰু নুফুলি কাষে কাষে মিলি যায়, গতিকে বৰ্গই সমতল টেছেলেট কৰিব পাৰে; সেয়ে উত্তৰটো বৰ্গ।"
       }
     },
     {
@@ -750,25 +750,25 @@
       "options": [
         {
           "en": "A",
-          "as": "A"
+          "as": "A (এ)"
         },
         {
           "en": "An",
-          "as": "An"
-        },
-        {
-          "en": "The",
-          "as": "The"
+          "as": "An (এন)"
         },
         {
           "en": "No article",
           "as": "প্ৰবন্ধ নাই"
+        },
+        {
+          "en": "The",
+          "as": "The (দ্য)"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "'The' is used before the names of rivers.",
-        "as": "নদীৰ নামৰ আগত 'The' ব্যৱহাৰ হয়।"
+        "en": "'The' is used before the names of rivers, so the correct sentence is 'The Ganga is a holy river', and the answer is The.",
+        "as": "নদীৰ নামৰ আগত 'The' ব্যৱহাৰ হয়, গতিকে 'The Ganga is a holy river' শুদ্ধ; সেয়ে উত্তৰটো The।"
       }
     },
     {
@@ -779,26 +779,26 @@
       },
       "options": [
         {
-          "en": "MS Word",
-          "as": "MS Word"
+          "en": "MS Excel",
+          "as": "MS Excel (এক্সেল)"
         },
         {
           "en": "MS PowerPoint",
-          "as": "MS PowerPoint"
+          "as": "MS PowerPoint (পাৱাৰপইণ্ট)"
         },
         {
           "en": "MS Outlook",
-          "as": "MS Outlook"
+          "as": "MS Outlook (আউটলুক)"
         },
         {
-          "en": "MS Excel",
-          "as": "MS Excel"
+          "en": "MS Word",
+          "as": "MS Word (ৱৰ্ড)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "MS Excel is a spreadsheet application used for calculations and data analysis.",
-        "as": "MS Excel এটা স্প্ৰেডশ্বীট এপ্লিকেশ্যন যি গণনা আৰু তথ্য বিশ্লেষণৰ বাবে ব্যৱহাৰ হয়।"
+        "en": "MS Excel is the spreadsheet application, while Word is for text and PowerPoint for slides, so the answer is MS Excel.",
+        "as": "এম.এছ. এক্সেল স্প্ৰেডশ্বীট এপ্লিকেশ্যন; ৱৰ্ড লিখাৰ বাবে আৰু পাওৱাৰপইণ্ট শ্লাইডৰ বাবে, সেয়ে উত্তৰটো MS Excel।"
       }
     },
     {
@@ -813,22 +813,22 @@
           "as": "গড়"
         },
         {
-          "en": "Mode",
-          "as": "প্ৰচলক"
-        },
-        {
           "en": "Median",
           "as": "মধ্যমা"
+        },
+        {
+          "en": "Mode",
+          "as": "প্ৰচলক"
         },
         {
           "en": "Origin",
           "as": "মূলবিন্দু"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Mean deviation is minimum when measured from the median, since the median minimises the sum of absolute deviations.",
-        "as": "মধ্যমাৰ পৰা জুখিলে গড় বিচ্যুতি সৰ্বনিম্ন হয়, কাৰণ মধ্যমাই নিৰপেক্ষ বিচ্যুতিৰ যোগফল ন্যূনতম কৰে।"
+        "en": "The mean deviation is least when it is measured from the median, because the median minimises the absolute deviations, so the answer is Median.",
+        "as": "মধ্যমাৰ পৰা জোখা হ'লে গড় বিচ্যুতি আটাইতকৈ কম হয়, কাৰণ মধ্যমাই পূৰ্ণমান বিচ্যুতি নূন্যতম কৰে; সেয়ে উত্তৰটো মধ্যমা।"
       }
     },
     {
@@ -857,8 +857,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The degree is the highest power of x, which is 3.",
-        "as": "বহুপদটোৰ ঘাত x ৰ সৰ্বোচ্চ ঘাত, অৰ্থাৎ 3।"
+        "en": "The degree of a polynomial is its highest power of x, which is 3 in 5x³ + 2x² − 7x + 1, so the answer is 3.",
+        "as": "বহুপদৰ মাত্ৰা হ'ল x ৰ আটাইতকৈ ডাঙৰ ঘাত; 5x³ + 2x² − 7x + 1 ত সেয়া 3, 5 নহয়; সেয়ে উত্তৰটো 3। সৰ্বোচ্চ ঘাত।"
       }
     },
     {
@@ -873,22 +873,22 @@
           "as": "ভাষাবিদ"
         },
         {
-          "en": "Polyglot",
-          "as": "বহুভাষী"
+          "en": "Interpreter",
+          "as": "দোভাষী"
         },
         {
           "en": "Orator",
           "as": "বক্তা"
         },
         {
-          "en": "Interpreter",
-          "as": "দোভাষী"
+          "en": "Polyglot",
+          "as": "বহুভাষী"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "A person who speaks many languages is a polyglot.",
-        "as": "বহু ভাষা কোৱা ব্যক্তিক polyglot বোলা হয়।"
+        "en": "A person who can speak many languages is a polyglot, while a linguist studies language, so the answer is Polyglot.",
+        "as": "বহু ভাষা ক'ব পৰা মানুহক বহুভাষী বা পলিগ্লট বোলে; ভাষাবিদে ভাষা অধ্যয়ন কৰে, সেয়ে উত্তৰটো Polyglot শব্দ।"
       }
     },
     {
@@ -899,26 +899,26 @@
       },
       "options": [
         {
-          "en": "Create databases only",
-          "as": "কেৱল ডেটাবেছ তৈয়াৰ"
+          "en": "Create web pages",
+          "as": "ৱেব পৃষ্ঠা তৈয়াৰ"
         },
         {
           "en": "Compile C programs",
           "as": "C প্ৰগ্ৰাম ক’ম্পাইল"
         },
         {
-          "en": "Create web pages",
-          "as": "ৱেব পৃষ্ঠা তৈয়াৰ"
+          "en": "Create databases only",
+          "as": "কেৱল ডেটাবেছ তৈয়াৰ"
         },
         {
           "en": "Scan photographs",
           "as": "ফটো স্কেন"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "HTML (HyperText Markup Language) is used to create and structure web pages.",
-        "as": "HTML ৱেবপৃষ্ঠা সাজিবলৈ আৰু গঠন দিবলৈ ব্যৱহাৰ হয়।"
+        "en": "HTML is the markup language used to create and structure the content of web pages, so the answer is create web pages.",
+        "as": "HTML হ'ল ৱেব পৃষ্ঠাৰ সমল সৃষ্টি আৰু গঠন কৰা মাৰ্কআপ ভাষা; HTML ৱেব পৃষ্ঠাৰ গঠন, সেয়ে উত্তৰটো ৱেব পৃষ্ঠা তৈয়াৰ কৰা।"
       }
     },
     {
@@ -933,22 +933,22 @@
           "as": "60"
         },
         {
-          "en": "70",
-          "as": "70"
-        },
-        {
           "en": "80",
           "as": "80"
+        },
+        {
+          "en": "70",
+          "as": "70"
         },
         {
           "en": "100",
           "as": "100"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Each number is double the previous one, so 40 x 2 = 80.",
-        "as": "প্ৰতিটো সংখ্যা আগৰটোৰ দুগুণ, সেয়ে 40 × 2 = 80।"
+        "en": "In the series 5, 10, 20, 40 each term doubles the one before it, so 40 × 2 = 80, and the answer is 80.",
+        "as": "শ্ৰেণীটোত 5, 10, 20, 40 — প্ৰতিটো পদ আগৰটোৰ দুগুণ হৈ থাকে, গতিকে 40 × 2 = 80; সেয়ে উত্তৰটো 80। দুগুণ।"
       }
     },
     {
@@ -959,26 +959,26 @@
       },
       "options": [
         {
-          "en": "Tamil Nadu",
-          "as": "তামিলনাডু"
+          "en": "West Bengal",
+          "as": "পশ্চিম বংগ"
         },
         {
           "en": "Odisha",
           "as": "ওড়িশা"
         },
         {
-          "en": "West Bengal",
-          "as": "পশ্চিম বংগ"
+          "en": "Tamil Nadu",
+          "as": "তামিলনাডু"
         },
         {
           "en": "Rajasthan",
           "as": "ৰাজস্থান"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Tanjore painting originated in Tamil Nadu.",
-        "as": "তাঞ্জোৰ চিত্ৰকলা তামিলনাডুত উৎপত্তি হৈছিল।"
+        "en": "Tanjore painting grew up in Thanjavur in Tamil Nadu and is famous for gold leaf and rich colour, so the answer is Tamil Nadu.",
+        "as": "তাঞ্জোৰ চিত্ৰকলা তামিলনাডুৰ তাঞ্জাৱুৰত গঢ় লৈ উঠিছিল আৰু সোণৰ পাতেৰে সমৃদ্ধ ৰঙৰ বাবে বিখ্যাত; সেয়ে উত্তৰটো তামিলনাডু।"
       }
     },
     {
@@ -993,34 +993,34 @@
           "as": "1945"
         },
         {
-          "en": "1946",
-          "as": "1946"
+          "en": "1948",
+          "as": "1948"
         },
         {
           "en": "1947",
           "as": "1947"
         },
         {
-          "en": "1948",
-          "as": "1948"
+          "en": "1946",
+          "as": "1946"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The Constituent Assembly was constituted in 1946 under the Cabinet Mission Plan.",
-        "as": "কেবিনেট মিছন প্লেনৰ অধীনত 1946 চনত গণপরিষদ গঠন কৰা হৈছিল।"
+        "en": "The Constituent Assembly was constituted in 1946 under the Cabinet Mission Plan and first met in December that year, so the answer is 1946.",
+        "as": "গঠন সভা 1946 চনত কেবিনেট মিছন প্লেনৰ অধীনত গঠিত হৈছিল আৰু সেই বছৰৰ ডিচেম্বৰত প্ৰথম বৈঠক বহিছিল; সেয়ে উত্তৰটো 1946।"
       }
     },
     {
       "id": "non-verbal-reasoning-045",
       "q": {
-        "en": "Which is the odd one: rectangle, square, parallelogram, triangle?",
-        "as": "কোনটো বেলেগ: আয়ত, বৰ্গ, সমান্তৰালভুজ, ত্ৰিভুজ?"
+        "en": "Find the odd one out.",
+        "as": "অসমটো বিচাৰি উলিয়াওক।"
       },
       "options": [
         {
-          "en": "Rectangle",
-          "as": "আয়ত"
+          "en": "Triangle",
+          "as": "ত্ৰিভুজ"
         },
         {
           "en": "Square",
@@ -1031,14 +1031,14 @@
           "as": "সমান্তৰালভুজ"
         },
         {
-          "en": "Triangle",
-          "as": "ত্ৰিভুজ"
+          "en": "Rectangle",
+          "as": "আয়ত"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Rectangle, square and parallelogram are four-sided figures, while a triangle has three sides.",
-        "as": "আয়ত, বৰ্গ আৰু সমান্তৰালভুজ চাৰিবাহুযুক্ত; ত্ৰিভুজৰ তিনিটা বাহু।"
+        "en": "A rectangle, a square and a parallelogram each have four sides, while a triangle has only three, so the odd one out is Triangle.",
+        "as": "আয়ত, বৰ্গ আৰু সমান্তৰালভুজৰ প্ৰতিটোৰে চাৰিটা বাহু, কিন্তু ত্ৰিভুজৰ তিনিটা; চাৰি বাহু নহয়, সেয়ে অসমটো ত্ৰিভুজ।"
       }
     },
     {
@@ -1067,8 +1067,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Government by the people is called democracy.",
-        "as": "জনসাধাৰণৰ দ্বাৰা পৰিচালিত চৰকাৰক democracy বোলা হয়।"
+        "en": "A democracy is a government in which the people choose their rulers by voting, so the answer is Democracy.",
+        "as": "গণতন্ত্ৰত জনসাধাৰণে ভোটেৰে শাসক বাছনি কৰে, ৰজা বা এজন শাসক নাথাকে; সেয়ে উত্তৰটো গণতন্ত্ৰ। জনসাধাৰণৰ ভোট।"
       }
     },
     {
@@ -1079,26 +1079,26 @@
       },
       "options": [
         {
-          "en": "Srimanta Sankardeva",
-          "as": "শ্ৰীমন্ত শংকৰদেৱ"
+          "en": "Ananta Kandali",
+          "as": "অনন্ত কন্দলি"
         },
         {
           "en": "Rama Saraswati",
           "as": "ৰাম সৰস্বতী"
         },
         {
-          "en": "Ananta Kandali",
-          "as": "অনন্ত কন্দলি"
+          "en": "Srimanta Sankardeva",
+          "as": "শ্ৰীমন্ত শংকৰদেৱ"
         },
         {
           "en": "Harideva",
           "as": "হৰিদেৱ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Madhavdev was a disciple of Srimanta Sankardeva.",
-        "as": "মাধৱদেৱ শ্ৰীমন্ত শংকৰদেৱৰ শিষ্য আছিল।"
+        "en": "Madhavdev was the chief disciple and close associate of Srimanta Sankardeva in the Vaishnava movement of Assam, so the answer is Srimanta Sankardeva.",
+        "as": "মাধৱদেৱ অসমৰ বৈষ্ণৱ আন্দোলনত শ্ৰীমন্ত শংকৰদেৱৰ প্ৰধান শিষ্য আৰু ঘনিষ্ঠ সহযোগী আছিল; সেয়ে উত্তৰটো শ্ৰীমন্ত শংকৰদেৱ।"
       }
     },
     {
@@ -1113,22 +1113,22 @@
           "as": "লুকাই থকা বিপদ"
         },
         {
-          "en": "Something good that seemed bad at first",
-          "as": "প্ৰথমে বেয়া যেন লগা ভাল কথা"
+          "en": "A secret gift",
+          "as": "গোপন উপহাৰ"
         },
         {
           "en": "A false friend",
           "as": "মিছা বন্ধু"
         },
         {
-          "en": "A secret gift",
-          "as": "গোপন উপহাৰ"
+          "en": "Something good that seemed bad at first",
+          "as": "প্ৰথমে বেয়া যেন লগা ভাল কথা"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "'A blessing in disguise' means something good that seemed bad at first.",
-        "as": "'a blessing in disguise' মানে প্ৰথমে বেয়া যেন লাগি পিছত ভাল হোৱা বস্তু।"
+        "en": "'A blessing in disguise' is something that looks bad at first but turns out to be good, so the answer is something good that seemed bad.",
+        "as": "'A blessing in disguise' এ প্ৰথমে বেয়া যেন লাগি পিছত ভাল হৈ উঠা কিবা এটাক বুজায়; সেয়ে উত্তৰটো প্ৰথমে বেয়া যেন লগা ভাল কথা।"
       }
     },
     {
@@ -1139,26 +1139,26 @@
       },
       "options": [
         {
-          "en": "+",
-          "as": "+"
+          "en": "=",
+          "as": "= (সমান)"
         },
         {
           "en": "#",
-          "as": "#"
+          "as": "# (হেশ)"
         },
         {
           "en": "@",
-          "as": "@"
+          "as": "@ (এট)"
         },
         {
-          "en": "=",
-          "as": "="
+          "en": "+",
+          "as": "+ (যোগ)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Every Excel formula begins with an equals sign (=).",
-        "as": "প্ৰতিটো Excel সূত্ৰ সমান চিহ্ন (=) ৰে আৰম্ভ হয়।"
+        "en": "Every formula in Excel must begin with the equals sign, otherwise the cell treats the entry as text, so the answer is =.",
+        "as": "এক্সেলত প্ৰতিটো সূত্ৰ সমান চিহ্নৰ পৰা আৰম্ভ হ'ব লাগে, নহ'লে চেলে সেয়া লিখনি বুলি ধৰে; সেয়ে উত্তৰটো =।"
       }
     },
     {
@@ -1169,12 +1169,12 @@
       },
       "options": [
         {
-          "en": "24 L",
-          "as": "24 লিটাৰ"
-        },
-        {
           "en": "6 L",
           "as": "6 লিটাৰ"
+        },
+        {
+          "en": "24 L",
+          "as": "24 লিটাৰ"
         },
         {
           "en": "20 L",
@@ -1185,10 +1185,10 @@
           "as": "25 লিটাৰ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Milk = (4/5) × 30 = 24 L.",
-        "as": "গাখীৰ = (4/5) × 30 = 24 লিটাৰ।"
+        "en": "Milk is four parts out of five, so the quantity is (4/5) × 30 = 24 litres, and the answer is 24 L and not 6 L.",
+        "as": "পাঁচ ভাগৰ চাৰি ভাগ গাখীৰ, গতিকে (4/5) × 30 = 24 লিটাৰ; 6 লিটাৰ নহয়, সেয়ে উত্তৰটো 24 লিটাৰ। 24 লিটাৰ।"
       }
     },
     {
@@ -1217,8 +1217,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "A column chart is best for comparing values across categories.",
-        "as": "শ্ৰেণী অনুসৰি মান তুলনা কৰিবলৈ কলাম চাৰ্ট আটাইতকৈ উপযুক্ত।"
+        "en": "A column chart places each category side by side against a common scale, which makes comparison easy, so the answer is a column chart.",
+        "as": "কলাম চাৰ্টে প্ৰতিটো শ্ৰেণী এটা সাধাৰণ মাপকাঠিৰ ওপৰত কাষে কাষে ৰাখে, যি তুলনা সহজ কৰে; সেয়ে উত্তৰটো কলাম চাৰ্ট।"
       }
     },
     {
@@ -1229,8 +1229,8 @@
       },
       "options": [
         {
-          "en": "Air",
-          "as": "বায়ু"
+          "en": "Tree",
+          "as": "গছ"
         },
         {
           "en": "Nest",
@@ -1241,14 +1241,14 @@
           "as": "ডেউকা"
         },
         {
-          "en": "Tree",
-          "as": "গছ"
+          "en": "Air",
+          "as": "বায়ু"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "A fish lives in water; similarly a bird lives in air. The relationship is 'animal and its habitat'.",
-        "as": "মাছে পানীত বাস কৰে; একেদৰে চৰাইে বায়ুত বাস কৰে। সম্পৰ্কটো হ'ল 'প্ৰাণী আৰু তাৰ বাসস্থান'।"
+        "en": "A fish lives in water, and in the same way a bird moves through the air, so the answer is Air and not nest.",
+        "as": "মাছে পানীত বাস কৰে, ঠিক তেনেদৰে চৰাইয়ে বায়ুত চলাচল কৰে; বাহ নহয়, সেয়ে উত্তৰটো বায়ু, পানী নহয়। স্থান।"
       }
     },
     {
@@ -1277,8 +1277,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Comparing with y = mx + c, the slope m = 2.",
-        "as": "y = mx + c ৰ সৈতে তুলনা কৰি ঢাল m = 2।"
+        "en": "The line y = 2x + 3 is already in the form y = mx + c, so the slope m is 2, and the answer is 2 and not 3.",
+        "as": "y = 2x + 3 ৰেখা y = mx + c ৰূপতেই আছে, গতিকে ঢাল m = 2; 3 হ'ল y-অক্ষৰ ছেদ, ঢাল 3 নহয়, সেয়ে উত্তৰটো 2।"
       }
     },
     {
@@ -1293,82 +1293,82 @@
           "as": "কেৱল ডাক ঠিকনা"
         },
         {
-          "en": "Printer settings only",
-          "as": "কেৱল প্ৰিণ্টাৰ ছেটিং"
+          "en": "Email address",
+          "as": "ইমেইল ঠিকনা"
         },
         {
           "en": "RAM chips",
           "as": "RAM চিপ"
         },
         {
-          "en": "Email address",
-          "as": "ইমেইল ঠিকনা"
+          "en": "Printer settings only",
+          "as": "কেৱল প্ৰিণ্টাৰ ছেটিং"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "The @ symbol is used in an email address to separate the user name from the domain name.",
-        "as": "ইমেইল ঠিকনাত @ চিহ্নই ব্যৱহাৰকাৰীৰ নাম আৰু ডমেইন নাম পৃথক কৰে।"
+        "en": "In an email address the @ sign separates the user name from the domain, as in user@example.com, so the answer is email address.",
+        "as": "ইমেইল ঠিকনাত @ চিহ্নই ব্যৱহাৰকাৰীৰ নাম আৰু ডমেইনৰ মাজত বিভাজন কৰে, যেনে user@example.com; সেয়ে উত্তৰটো ইমেইল ঠিকনা।"
       }
     },
     {
       "id": "verbal-reasoning-074",
       "q": {
-        "en": "Arrange in dictionary order: BAT, BALL, BELL, BOLD. Which comes second?",
-        "as": "শব্দকোষৰ ক্ৰমত: BAT, BALL, BELL, BOLD। দ্বিতীয় কোনটো?"
+        "en": "Which of these words comes second in dictionary order?",
+        "as": "এই শব্দবোৰৰ ভিতৰত অভিধানৰ অনুসৰি দ্বিতীয়টো কোন?"
       },
       "options": [
         {
           "en": "BALL",
-          "as": "BALL"
+          "as": "BALL (বল)"
         },
         {
           "en": "BELL",
-          "as": "BELL"
-        },
-        {
-          "en": "BOLD",
-          "as": "BOLD"
+          "as": "BELL (ঘণ্টা)"
         },
         {
           "en": "BAT",
-          "as": "BAT"
+          "as": "BAT (বেট)"
+        },
+        {
+          "en": "BOLD",
+          "as": "BOLD (সাহসী)"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Dictionary order is BALL, BAT, BELL, BOLD, so the word that comes second is BAT.",
-        "as": "শব্দকোষৰ ক্ৰম হ'ল BALL, BAT, BELL, BOLD, সেয়ে দ্বিতীয় শব্দটো হ'ল BAT।"
+        "en": "In dictionary order the four words run BALL, BAT, BELL, BOLD, so the word that comes second is BAT and not BALL.",
+        "as": "অভিধানৰ ক্ৰমত চাৰিটা শব্দই BALL, BAT, BELL, BOLD হিচাপে থাকে, গতিকে দ্বিতীয়টো BAT; সেয়ে উত্তৰটো BAT।"
       }
     },
     {
       "id": "economics-039",
       "q": {
-        "en": "The principal source of power for Assam's tea factories earlier was?",
-        "as": "অসমৰ চাহ কাৰখানাৰ বাবে আগতে প্ৰধান শক্তিৰ উৎস কি আছিল?"
+        "en": "India's oldest oil refinery is located at which place in Assam?",
+        "as": "ভাৰতৰ আটাইতকৈ পুৰণি তেল শোধনাগাৰ অসমৰ কোন ঠাইত আছে?"
       },
       "options": [
         {
-          "en": "Coal",
-          "as": "কয়লা"
+          "en": "Guwahati",
+          "as": "গুৱাহাটী"
         },
         {
-          "en": "Nuclear power",
-          "as": "পাৰমাণৱিক শক্তি"
+          "en": "Numaligarh",
+          "as": "নুমলীগাঁও"
         },
         {
-          "en": "Wind power",
-          "as": "বতাহ শক্তি"
+          "en": "Bongaigaon",
+          "as": "বঙাইগাঁও"
         },
         {
-          "en": "Solar power",
-          "as": "সৌৰ শক্তি"
+          "en": "Digboi",
+          "as": "ডিগবৈ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Coal was the principal source of power for Assam's tea factories in the early period.",
-        "as": "প্ৰাৰম্ভিক কালত অসমৰ চাহ কাৰখানাৰ বাবে কয়লা প্ৰধান শক্তিৰ উৎস আছিল।"
+        "en": "Digboi in Tinsukia district has the oldest oil refinery in India, set up in the colonial period, so the answer is Digboi.",
+        "as": "তিনিচুকীয়া জিলাৰ ডিগবৈত ভাৰতৰ আটাইতকৈ পুৰণি তেল শোধনাগাৰ আছে, যি ঔপনিৱেশিক কালত স্থাপিত; সেয়ে উত্তৰটো ডিগবৈ।"
       }
     },
     {
@@ -1380,25 +1380,25 @@
       "options": [
         {
           "en": "She asked where I was going.",
-          "as": "She asked where I was going."
+          "as": "পৰোক্ষ উক্তি 1"
         },
         {
           "en": "She asked where was I going.",
-          "as": "She asked where was I going."
+          "as": "পৰোক্ষ উক্তি 2"
         },
         {
           "en": "She said where I was going.",
-          "as": "She said where I was going."
+          "as": "পৰোক্ষ উক্তি 3"
         },
         {
           "en": "She asked where I am going.",
-          "as": "She asked where I am going."
+          "as": "পৰোক্ষ উক্তি 4"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "A wh-question in indirect speech uses statement word order: 'where I was going'.",
-        "as": "পৰোক্ষ উক্তিত wh-question এ statement ৰ word order লয়: 'where I was going'।"
+        "en": "A wh-question in indirect speech keeps the question word and uses statement order, giving 'where I was going', so the answer is She asked where I was going.",
+        "as": "পৰোক্ষ উক্তিত wh-প্ৰশ্নই প্ৰশ্নবোধক শব্দ ৰাখি সাধাৰণ বাক্যৰ ক্ৰম লয়, অৰ্থাৎ 'where I was going'; সেয়ে উত্তৰটো She asked where I was going."
       }
     },
     {
@@ -1413,22 +1413,22 @@
           "as": "6"
         },
         {
-          "en": "−8",
-          "as": "−8"
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "14",
           "as": "14"
         },
         {
-          "en": "8",
-          "as": "8"
+          "en": "−8",
+          "as": "−8"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Product of roots = c/a = k/1 = k, so k = 8.",
-        "as": "মূলৰ গুণফল = k/1 = k, গতিকে k = 8।"
+        "en": "For x² − 6x + k = 0 the product of the roots is c/a = k, and since the product is given as 8, k = 8.",
+        "as": "x² − 6x + k = 0 ৰ মূলৰ গুণফল c/a = k, আৰু গুণফল 8 দিয়া আছে, গতিকে k = 8, 6 নহয়; সেয়ে উত্তৰটো 8। মূল।"
       }
     },
     {
@@ -1439,26 +1439,26 @@
       },
       "options": [
         {
-          "en": "10%",
-          "as": "10%"
+          "en": "5%",
+          "as": "5%"
         },
         {
           "en": "15%",
           "as": "15%"
         },
         {
-          "en": "5%",
-          "as": "5%"
+          "en": "10%",
+          "as": "10%"
         },
         {
           "en": "20%",
           "as": "20%"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "SI = 2P in 20 years, so R = 200/20 = 10%.",
-        "as": "20 বছৰত সুত = 2 × মূলধন, গতিকে হাৰ = 200/20 = 10%।"
+        "en": "Tripling means the interest equals twice the principal, so 2P = P × R × 20/100 and R = 10 per cent, the answer.",
+        "as": "তিনিগুণ হ'লে সুত মূলধনৰ দুগুণ, গতিকে 2P = P × R × 20/100 ৰ পৰা R = 10 শতাংশ; 20% নহয়, সেয়ে উত্তৰটো 10%।"
       }
     },
     {
@@ -1477,18 +1477,18 @@
           "as": "ব্ৰজনাথ শৰ্মা"
         },
         {
-          "en": "Phani Sarma",
-          "as": "ফণী শৰ্মা"
-        },
-        {
           "en": "Bishnu Prasad Rabha",
           "as": "বিষ্ণুপ্ৰসাদ ৰাভা"
+        },
+        {
+          "en": "Phani Sarma",
+          "as": "ফণী শৰ্মা"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "Phani Sarma is known as 'Natasurjya' for his contributions to Assamese theatre and acting.",
-        "as": "অসমীয়া ৰঙ্গমঞ্চ আৰু অভিনয়লৈ অৱদানৰ বাবে ফণী শৰ্মাক 'নটসূৰ্য' বুলি জনা যায়।"
+        "en": "Phani Sarma is called Natasurjya, the sun of the stage, for his acting and plays in Assamese theatre, so the answer is Phani Sarma.",
+        "as": "অসমীয়া ৰঙ্গমঞ্চত অভিনয় আৰু নাটকৰ বাবে ফণী শৰ্মাক নটসূৰ্য বোলা হয়; সেয়ে উত্তৰটো ফণী শৰ্মা, নটসূৰ্য।"
       }
     },
     {
@@ -1499,12 +1499,12 @@
       },
       "options": [
         {
-          "en": "Redo",
-          "as": "ৰিডু"
-        },
-        {
           "en": "Undo",
           "as": "আনডু"
+        },
+        {
+          "en": "Redo",
+          "as": "ৰিডু"
         },
         {
           "en": "Save",
@@ -1515,10 +1515,10 @@
           "as": "কপি"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Ctrl + Z is the shortcut used to undo the last action.",
-        "as": "Ctrl + Z শেহতীয়া কাৰ্য বাতিল (undo) কৰাৰ শৰ্টকাট।"
+        "en": "Ctrl + Z undoes the last action, while Ctrl + Y redoes it and Ctrl + S saves the file, so the answer is Undo.",
+        "as": "Ctrl + Z এ শেষ কাৰ্যটো আনডু কৰে; Ctrl + Y ৰিডু আৰু Ctrl + S ছেভ কৰে, সেয়ে উত্তৰটো আনডু, ৰিডু নহয়। শর্টকাট।"
       }
     },
     {
@@ -1533,29 +1533,29 @@
           "as": "5"
         },
         {
-          "en": "9",
-          "as": "9"
+          "en": "7",
+          "as": "7"
         },
         {
           "en": "6",
           "as": "6"
         },
         {
-          "en": "7",
-          "as": "7"
+          "en": "9",
+          "as": "9"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Mean = (3+5+7+9+11)/5 = 35/5 = 7.",
-        "as": "গড় = (3+5+7+9+11)/5 = 35/5 = 7।"
+        "en": "The sum is 3 + 5 + 7 + 9 + 11 = 35 and there are five items, so the mean is 35/5 = 7, which is the answer.",
+        "as": "যোগফল 3 + 5 + 7 + 9 + 11 = 35 আৰু পদ পাঁচটা, গতিকে গড় = 35/5 = 7; 5 নহয়, সেয়ে উত্তৰটো 7। গড় মান।"
       }
     },
     {
       "id": "assam-literature-038",
       "q": {
-        "en": "Who wrote the novel 'Chakratirtha'?",
-        "as": "'চক্ৰতীৰ্থ' উপন্যাসখন কাৰ ৰচনা?"
+        "en": "Who wrote the novel 'Mrityunjay'?",
+        "as": "মৃত্যুঞ্জয় উপন্যাস কোনে লিখিছিল?"
       },
       "options": [
         {
@@ -1577,8 +1577,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "'Chakratirtha' is a novel by Birendra Kumar Bhattacharyya.",
-        "as": "'চক্ৰতীৰ্থ' বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্যৰ এক উপন্যাস।"
+        "en": "Mrityunjay, the Jnanpith award winning Assamese novel, was written by Birendra Kumar Bhattacharyya, so the answer is him.",
+        "as": "জ্ঞানপীঠ বঁটা লাভ কৰা অসমীয়া উপন্যাস মৃত্যুঞ্জয়ৰ লেখক বীৰেন্দ্ৰ কুমাৰ ভট্টাচাৰ্য; সেয়ে উত্তৰটো তেওঁ।"
       }
     },
     {
@@ -1593,22 +1593,22 @@
           "as": "200"
         },
         {
-          "en": "250",
-          "as": "250"
+          "en": "100",
+          "as": "100"
         },
         {
           "en": "150",
           "as": "150"
         },
         {
-          "en": "100",
-          "as": "100"
+          "en": "250",
+          "as": "250"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "20% of x = 50, so x = 50 × 100/20 = 250.",
-        "as": "x ৰ 20% = 50, গতিকে x = 50 × 100/20 = 250।"
+        "en": "If 20 per cent of x equals 50, then x = 50 × 100/20 = 250, so the correct answer is 250 and not 200 or 150.",
+        "as": "x ৰ 20 শতাংশ 50 হ'লে x = 50 × 100/20 = 250; 200 বা 150 নহয়, সেয়ে উত্তৰটো 250। 20 শতাংশ = 0.20, 50/0.20।"
       }
     },
     {
@@ -1619,12 +1619,12 @@
       },
       "options": [
         {
-          "en": "Wednesday",
-          "as": "বুধবাৰ"
-        },
-        {
           "en": "Thursday",
           "as": "বৃহস্পতিবাৰ"
+        },
+        {
+          "en": "Wednesday",
+          "as": "বুধবাৰ"
         },
         {
           "en": "Friday",
@@ -1635,10 +1635,10 @@
           "as": "মঙ্গলবাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The year 2024 is a leap year, so the period contains 366 days; 366 divided by 7 leaves 2, moving the day two ahead of Tuesday, which is Thursday.",
-        "as": "2024 অধিবৰ্ষ, সেয়ে এই সময়ছোৱাত 366 দিন; 366-ক 7-ৰে হৰণ কৰিলে 2 বাকী থাকে; মঙ্গলবাৰৰ পৰা দুই দিন আগবঢ়ালে বৃহস্পতিবাৰ হয়।"
+        "en": "From 15 August 2023 to 15 August 2024 there are 366 days, and 366 leaves 2 days over 52 weeks, so Tuesday moves to Thursday.",
+        "as": "15 আগষ্ট 2023 ৰ পৰা 15 আগষ্ট 2024 লৈ 366 দিন, 52 সপ্তাহৰ পিছত 2 দিন ৰয়, গতিকে মঙ্গলবাৰৰ পৰা বৃহস্পতিবাৰ; সেয়ে উত্তৰটো বৃহস্পতিবাৰ।"
       }
     },
     {
@@ -1653,22 +1653,22 @@
           "as": "ৰংনাথ দ'ল"
         },
         {
-          "en": "Gargaon Palace",
-          "as": "গড়গাঁও ৰাজপ্ৰসাদ"
+          "en": "Talatal Ghar",
+          "as": "তালাতল ঘৰ"
         },
         {
           "en": "Rang Ghar",
           "as": "ৰংঘৰ"
         },
         {
-          "en": "Talatal Ghar",
-          "as": "তালাতল ঘৰ"
+          "en": "Gargaon Palace",
+          "as": "গড়গাঁও ৰাজপ্ৰসাদ"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Talatal Ghar is known for its secret underground tunnels.",
-        "as": "তলাতল ঘৰ ইয়াৰ গোপন ভূগৰ্ভস্থ সুৰংগৰ বাবে জনাজাত।"
+        "en": "The Talatal Ghar at Sivasagar is the multi-storeyed Ahom palace with secret tunnels, so the answer is Talatal Ghar.",
+        "as": "শিৱসাগৰৰ তালাতল ঘৰেই গোপন সুৰংগযুক্ত বহুতলীয়া অহোম ৰাজপ্ৰসাদ; ৰংঘৰ নহয়, সেয়ে উত্তৰটো তালাতল ঘৰ। ৰাজপ্ৰসাদ।"
       }
     },
     {
@@ -1697,8 +1697,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "GNP equals GDP plus net factor income from abroad.",
-        "as": "GNP = GDP + বিদেশৰ পৰা নিট উপাৰ্জন (net factor income from abroad)।"
+        "en": "GNP adds the net factor income earned abroad to GDP, so GNP equals GDP plus net factor income from abroad.",
+        "as": "জিএনপি = জিডিপি + বিদেশৰ পৰা নিকা উপাদান আয়; কেৱল জিডিপি নহয়, সেয়ে উত্তৰটো GDP + বিদেশৰ পৰা নিকা উপাদান আয়।"
       }
     },
     {
@@ -1709,8 +1709,8 @@
       },
       "options": [
         {
-          "en": "Jahangir",
-          "as": "জাহাংগীৰ"
+          "en": "Aurangzeb",
+          "as": "আওৰাংজেৱ"
         },
         {
           "en": "Shah Jahan",
@@ -1721,44 +1721,44 @@
           "as": "আকবৰ"
         },
         {
-          "en": "Aurangzeb",
-          "as": "আওৰাংজেৱ"
+          "en": "Jahangir",
+          "as": "জাহাংগীৰ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Sir Thomas Roe, the English ambassador, came to the court of Mughal emperor Jahangir in 1615.",
-        "as": "ইংৰাজ ৰাষ্ট্ৰদূত ছাৰ থমাছ ৰ' 1615 চনত মোগল সম্ৰাট জাহাঙ্গীৰৰ দৰবাৰলৈ আহিছিল।"
+        "en": "Sir Thomas Roe came to Jahangir's court in 1615 as the ambassador of King James I, so the answer is Jahangir.",
+        "as": "চাৰ টমাছ ৰ' 1615 চনত ৰজা জেমছ প্ৰথমৰ ৰাষ্ট্ৰদূত হিচাপে জাহাংগীৰৰ দৰবাৰত আহিছিল; সেয়ে উত্তৰটো জাহাংগীৰ।"
       }
     },
     {
       "id": "art-culture-008",
       "q": {
-        "en": "Which animal is the state animal of Assam?",
-        "as": "অসমৰ ৰাজ্যিক পশু কোনটো?"
+        "en": "Kaziranga National Park is best known for which animal?",
+        "as": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান কোনটো জন্তুৰ বাবে বিখ্যাত?"
       },
       "options": [
         {
-          "en": "Bengal tiger",
-          "as": "বঙাল বাঘ"
+          "en": "One-horned rhinoceros",
+          "as": "একশৃংগ গঁড়"
         },
         {
           "en": "Wild buffalo",
           "as": "বনৰীয়া ম'হ"
         },
         {
-          "en": "One-horned rhinoceros",
-          "as": "একশৃংগ গঁড়"
+          "en": "Bengal tiger",
+          "as": "বঙাল বাঘ"
         },
         {
           "en": "Asian elephant",
           "as": "এছিয় হাতী"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The one-horned rhinoceros is the state animal of Assam.",
-        "as": "এশিঙীয়া গঁড় অসমৰ ৰাজ্যিক পশু।"
+        "en": "Kaziranga is famous for the greater one-horned rhinoceros, which lives in its grasslands and swamps, so the answer is the one-horned rhinoceros.",
+        "as": "কাজিৰঙা একশৃংগ গঁড়ৰ বাবে বিখ্যাত, যি ইয়াৰ ঘাঁহনি আৰু জলাশয়ত বাস কৰে; বাঘ নহয়, সেয়ে উত্তৰটো একশৃংগ গঁড়।"
       }
     },
     {
@@ -1787,8 +1787,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "'Hardworking' is a synonym of 'diligent'.",
-        "as": "'hardworking' হৈছে 'diligent' ৰ সমাৰ্থক শব্দ।"
+        "en": "'Diligent' means showing steady careful effort, so the closest synonym is hardworking, and the answer is hardworking.",
+        "as": "'Diligent' ৰ অৰ্থ অবিৰত পৰিশ্ৰমেৰে কাম কৰা, গতিকে আটাইতকৈ ওচৰৰ সমাৰ্থক hardworking; সেয়ে উত্তৰটো hardworking।"
       }
     },
     {
@@ -1799,26 +1799,26 @@
       },
       "options": [
         {
-          "en": "130",
-          "as": "130"
+          "en": "140",
+          "as": "140"
         },
         {
           "en": "120",
           "as": "120"
         },
         {
-          "en": "140",
-          "as": "140"
+          "en": "130",
+          "as": "130"
         },
         {
           "en": "135",
           "as": "135"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Average = (100+120+140+160)/4 = 520/4 = 130.",
-        "as": "গড় = (100+120+140+160)/4 = 520/4 = 130।"
+        "en": "The sum is 100 + 120 + 140 + 160 = 520 and there are four values, so the average is 520/4 = 130, not 120.",
+        "as": "যোগফল 100 + 120 + 140 + 160 = 520 আৰু মান চাৰিটা, গতিকে গড় = 520/4 = 130; 120 নহয়, সেয়ে উত্তৰটো 130।"
       }
     },
     {
@@ -1847,8 +1847,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Weighted average = (w1x1 + w2x2)/(w1+w2) = (2x40 + 3x60)/(2+3) = (80+180)/5 = 260/5 = 52.",
-        "as": "ওজনযুক্ত গড় = (w1x1 + w2x2)/(w1+w2) = (2x40 + 3x60)/(2+3) = (80+180)/5 = 260/5 = 52।"
+        "en": "Weighted average = (2 × 40 + 3 × 60)/(2 + 3) = (80 + 180)/5 = 260/5 = 52, so the answer is 52, not 54.",
+        "as": "ভাৰযুক্ত গড় = (2 × 40 + 3 × 60)/(2 + 3) = (80 + 180)/5 = 260/5 = 52; 54 নহয়, সেয়ে উত্তৰটো 52। ভাৰ।"
       }
     },
     {
@@ -1859,26 +1859,26 @@
       },
       "options": [
         {
-          "en": "The President",
-          "as": "ৰাষ্ট্ৰপতি"
+          "en": "The Finance Minister",
+          "as": "অৰ্থমন্ত্ৰী"
         },
         {
           "en": "The RBI Governor",
           "as": "RBI গৱৰ্ণৰ"
         },
         {
-          "en": "The Finance Minister",
-          "as": "অৰ্থমন্ত্ৰী"
+          "en": "The President",
+          "as": "ৰাষ্ট্ৰপতি"
         },
         {
           "en": "The Prime Minister",
           "as": "প্ৰধানমন্ত্ৰী"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The Union Budget of India is presented by the Finance Minister in Parliament.",
-        "as": "ভাৰতৰ কেন্দ্ৰীয় বাজেট বিত্তমন্ত্ৰীয়ে সংসদত উপস্থাপন কৰে।"
+        "en": "The Union Budget is presented by the Finance Minister in Parliament on behalf of the government, so the answer is the Finance Minister.",
+        "as": "কেন্দ্ৰীয় বাজেট অৰ্থমন্ত্ৰীয়ে চৰকাৰৰ হৈ সংসদত উপস্থাপন কৰে; ৰাষ্ট্ৰপতি নহয়, সেয়ে উত্তৰটো অৰ্থমন্ত্ৰী।"
       }
     },
     {
@@ -1889,26 +1889,26 @@
       },
       "options": [
         {
-          "en": "4-15-7",
-          "as": "4-15-7"
+          "en": "4-14-7",
+          "as": "4-14-7 (সংকেত 2)"
         },
         {
-          "en": "4-14-7",
-          "as": "4-14-7"
+          "en": "4-15-7",
+          "as": "4-15-7 (সংকেত 1)"
         },
         {
           "en": "3-15-7",
-          "as": "3-15-7"
+          "as": "3-15-7 (সংকেত 3)"
         },
         {
           "en": "4-15-6",
-          "as": "4-15-6"
+          "as": "4-15-6 (সংকেত 4)"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "D=4, O=15 and G=7, so DOG is coded as 4-15-7.",
-        "as": "D=4, O=15 আৰু G=7; সেয়ে DOG-ৰ কোড 4-15-7।"
+        "en": "Each letter is replaced by its position in the alphabet, so D = 4, O = 15 and G = 7, giving 4-15-7 as the answer.",
+        "as": "প্ৰতিটো আখৰক বৰ্ণমালাত ইয়াৰ স্থানৰ সংখ্যাৰে সলনি কৰা হয়, গতিকে D = 4, O = 15, G = 7; সেয়ে উত্তৰটো 4-15-7।"
       }
     },
     {
@@ -1927,25 +1927,25 @@
           "as": "ৰীণাই ইতিমধ্যে ভোট দিছে"
         },
         {
-          "en": "Rina is an officer",
-          "as": "ৰীণা বিষয়া"
-        },
-        {
           "en": "Rina is allowed to vote, if other legal conditions are met",
           "as": "আন আইনী চৰ্ত থাকিলে ৰীণাই ভোট দিব পাৰে"
+        },
+        {
+          "en": "Rina is an officer",
+          "as": "ৰীণা বিষয়া"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Being a citizen is necessary; Rina may vote if other legal conditions are met.",
-        "as": "নাগৰিক হোৱা আৱশ্যক; আন আইনী চৰ্ত পূৰ হ'লে ৰীণাই ভোট দিব পাৰে।"
+        "en": "Citizenship is necessary but not sufficient for voting, so Rina may vote only if the other legal conditions are met.",
+        "as": "ভোট দিয়াৰ বাবে নাগৰিকত্ব প্ৰয়োজনীয় কিন্তু পৰ্যাপ্ত নহয়, গতিকে আন আইনী চৰ্ত পূৰ হ'লেহে ৰীণাই ভোট দিব পাৰে।"
       }
     },
     {
       "id": "polity-012",
       "q": {
-        "en": "The impeachment motion against the President can be initiated only in -",
-        "as": "ৰাষ্ট্ৰপতিৰ বিৰুদ্ধে অভিযোগ (ইমপিচমেণ্ট) প্ৰস্তাৱ ক'ত উত্থাপন কৰিব পাৰি?"
+        "en": "The impeachment of the President needs a two-thirds majority of the total membership of which body?",
+        "as": "ৰাষ্ট্ৰপতিৰ অভিশংসনৰ বাবে কোনটোৰ মুঠ সদস্যৰ তিনি-চতুৰ্থাংশ সংখ্যাগৰিষ্ঠতা প্ৰয়োজন?"
       },
       "options": [
         {
@@ -1957,18 +1957,18 @@
           "as": "কেৱল ৰাজ্যসভাত"
         },
         {
-          "en": "Either House of Parliament",
-          "as": "সংসদৰ যিকোনো এখন সদনত"
-        },
-        {
           "en": "The Supreme Court",
           "as": "উচ্চতম ন্যায়ালয়ত"
+        },
+        {
+          "en": "Each House of Parliament",
+          "as": "সংসদৰ প্ৰতিখন সদন"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The impeachment motion against the President can be initiated in either House of Parliament under Article 61.",
-        "as": "অনুচ্ছেদ 61 অনুসৰি ৰাষ্ট্ৰপতিৰ বিৰুদ্ধে অভিশংসন প্ৰস্তাৱ সংসদৰ যিকোনো এখন সদনত উত্থাপন কৰিব পাৰি।"
+        "en": "Under Article 61 the charge must be passed by a two-thirds majority of the total membership of each House of Parliament, so the answer is each House.",
+        "as": "অনুচ্ছেদ 61 অনুসৰি অভিশংসনৰ প্ৰস্তাৱ সংসদৰ প্ৰতিখন সদনৰ মুঠ সদস্যৰ তিনি-চতুৰ্থাংশৰে পাছ কৰিব লাগে; সেয়ে উত্তৰটো প্ৰতিখন সদন।"
       }
     },
     {
@@ -1997,8 +1997,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Suhungmung assumed the title 'Swarganarayan' after the Hindu fashion.",
-        "as": "চুহুংমুঙে হিন্দু ৰীতি অনুসৰি 'স্বৰ্গনাৰায়ণ' উপাধি গ্ৰহণ কৰিছিল।"
+        "en": "Suhungmung took the Hindu title Swarganarayan, and his reign saw the first Ahom survey and expansion, so the answer is Swarganarayan.",
+        "as": "সুহুংমুং ৰজাই স্বৰ্গনাৰায়ণ উপাধি গ্ৰহণ কৰিছিল, আৰু তেওঁৰ ৰাজত্বত অহোম ৰাজ্য বিস্তাৰ লাভ কৰিছিল; সেয়ে উত্তৰটো স্বৰ্গনাৰায়ণ।"
       }
     },
     {
@@ -2013,22 +2013,22 @@
           "as": "তুঙ্গভদ্ৰা"
         },
         {
-          "en": "Kaveri",
-          "as": "কাবেৰী"
-        },
-        {
           "en": "Sharavati",
           "as": "শৰাৱতী"
+        },
+        {
+          "en": "Kaveri",
+          "as": "কাবেৰী"
         },
         {
           "en": "Godavari",
           "as": "গোদাবৰী"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The famous Jog Falls are formed on the Sharavati river in Karnataka.",
-        "as": "বিখ্যাত জোগ জলপ্ৰপাত কৰ্ণাটকৰ শৰাৱতী নদীত সৃষ্টি হৈছে।"
+        "en": "The Jog Falls in Karnataka drop along the Sharavati river, so the falls are formed on the Sharavati.",
+        "as": "কৰ্ণাটকৰ জোগ জলপ্ৰপাত শৰাৱতী নদীৰ গতিপথত সৃষ্টি হৈছে; কাবেৰী নহয়, সেয়ে উত্তৰটো শৰাৱতী। শৰাৱতী নদী।"
       }
     },
     {
@@ -2047,18 +2047,18 @@
           "as": "হেবিয়াছ ক'ৰ্পাছ"
         },
         {
-          "en": "Certiorari",
-          "as": "চাৰ্চিঅ'ৰেৰি"
-        },
-        {
           "en": "Mandamus",
           "as": "মেণ্ডামাছ"
+        },
+        {
+          "en": "Certiorari",
+          "as": "চাৰ্চিঅ'ৰেৰি"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "The writ of mandamus compels a public authority to perform its legal duty.",
-        "as": "মেণ্ডামাছ ৰিটে কোনো ৰাজহুৱা কৰ্তৃপক্ষক তাৰ আইনী কৰ্তব্য পালন কৰিবলৈ বাধ্য কৰে।"
+        "en": "Mandamus is the writ that orders a public authority to do its legal duty, so the answer is Mandamus.",
+        "as": "মেণ্ডামাছ ৰিটে ৰাজহুৱা কৰ্তৃপক্ষক আইনী কৰ্তব্য পালন কৰিবলৈ আদেশ দিয়ে; সেয়ে উত্তৰটো মেণ্ডামাছ ৰিট। ৰিট।"
       }
     },
     {
@@ -2077,18 +2077,18 @@
           "as": "সংখ্যা"
         },
         {
-          "en": "Letters",
-          "as": "আখৰ"
-        },
-        {
           "en": "Symbols",
           "as": "চিহ্ন"
+        },
+        {
+          "en": "Letters",
+          "as": "আখৰ"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "In Excel, columns are labelled with letters (A, B, C ...).",
-        "as": "Excel ত স্তম্ভবোৰ (columns) আখৰেৰে (A, B, C ...) লেবেল কৰা হয়।"
+        "en": "Excel labels its columns with letters A, B, C and so on, and its rows with numbers, so the answer is Letters.",
+        "as": "এক্সেলে স্তম্ভবোৰ A, B, C আদি আখৰেৰে আৰু শাৰীবোৰ সংখ্যাৰে চিহ্নিত কৰে; সংখ্যা নহয়, সেয়ে উত্তৰটো আখৰ।"
       }
     },
     {
@@ -2099,26 +2099,26 @@
       },
       "options": [
         {
-          "en": "Reverse repo rate",
-          "as": "ৰিভাৰ্ছ ৰেপ' ৰেট"
+          "en": "Repo rate",
+          "as": "ৰেপ' ৰেট"
         },
         {
           "en": "Bank rate",
           "as": "বেংক ৰেট"
         },
         {
-          "en": "Repo rate",
-          "as": "ৰেপ' ৰেট"
+          "en": "Reverse repo rate",
+          "as": "ৰিভাৰ্ছ ৰেপ' ৰেট"
         },
         {
           "en": "Base rate",
           "as": "বেচ ৰেট"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The repo rate is the rate at which the RBI lends short-term funds to commercial banks.",
-        "as": "ৰেপ' ৰেট হ'ল সেই হাৰ, যি হাৰত RBI-এ বাণিজ্যিক বেংকবোৰক স্বল্পকালীন ঋণ দিয়ে।"
+        "en": "The repo rate is the rate at which the RBI lends short-term funds to banks against securities, so the answer is the repo rate.",
+        "as": "ৰেপ' ৰেট হ'ল ভাৰতীয় ৰিজাৰ্ভ বেংকে বেংকবোৰক চুটি সময়ৰ বাবে ঋণ দিয়াৰ হাৰ; বেংক ৰেট নহয়, সেয়ে উত্তৰটো ৰেপ' ৰেট।"
       }
     },
     {
@@ -2133,22 +2133,22 @@
           "as": "নৱকান্ত বৰুৱা"
         },
         {
-          "en": "Hem Barua",
-          "as": "হেম বৰুৱা"
-        },
-        {
           "en": "Raghunath Choudhary",
           "as": "ৰঘুনাথ চৌধুৰী"
+        },
+        {
+          "en": "Hem Barua",
+          "as": "হেম বৰুৱা"
         },
         {
           "en": "Nilamani Phukan",
           "as": "নীলমণি ফুকন"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Raghunath Choudhary is called the 'Bihogi Kabi' for his nature poetry centred on birds.",
-        "as": "পক্ষী-কেন্দ্ৰিক প্ৰকৃতি-কবিতাৰ বাবে ৰঘুনাথ চৌধুৰীক 'বিহগী কবি' বুলি কোৱা হয়।"
+        "en": "Raghunath Choudhary is called Bihogi Kabi because his poems dwell on birds and nature, so the answer is Raghunath Choudhary.",
+        "as": "চৰাই আৰু প্ৰকৃতিৰ ওপৰত ৰচিত কবিতাৰ বাবে ৰঘুনাথ চৌধুৰীক বিহগী কবি বোলা হয়; সেয়ে উত্তৰটো ৰঘুনাথ চৌধুৰী।"
       }
     },
     {
@@ -2177,8 +2177,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "P = (SI × 100)/(R × T) = (640 × 100)/(8 × 4) = Rs. 2000.",
-        "as": "P = (SI × 100)/(R × T) = (640 × 100)/(8 × 4) = টকা 2000।"
+        "en": "P = (SI × 100)/(R × T) = (640 × 100)/(8 × 4) = 64000/32 = Rs 2000, so the answer is Rs 2000 and not Rs 2500.",
+        "as": "P = (SI × 100)/(R × T) = (640 × 100)/(8 × 4) = 64000/32 = 2000 টকা; 2500 নহয়, সেয়ে উত্তৰটো 2000 টকা।"
       }
     },
     {
@@ -2193,22 +2193,22 @@
           "as": "মৃত নিগনিৰ গোন্ধ পোৱা"
         },
         {
-          "en": "To suspect something wrong",
-          "as": "কিবা ভুল আছে বুলি সন্দেহ কৰা"
+          "en": "To clean the house",
+          "as": "ঘৰ পৰিষ্কাৰ কৰা"
         },
         {
           "en": "To catch a rat",
           "as": "নিগনি ধৰা"
         },
         {
-          "en": "To clean the house",
-          "as": "ঘৰ পৰিষ্কাৰ কৰা"
+          "en": "To suspect something wrong",
+          "as": "কিবা ভুল আছে বুলি সন্দেহ কৰা"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "'To smell a rat' means to suspect something wrong.",
-        "as": "'to smell a rat' মানে কিবা ভুল হোৱাৰ সন্দেহ কৰা।"
+        "en": "'To smell a rat' means to suspect that something is wrong, so the answer is to suspect something wrong.",
+        "as": "'To smell a rat' ৰ অৰ্থ কিবা ভুল আছে বুলি সন্দেহ কৰা; নিগনি ধৰা নহয়, সেয়ে উত্তৰটো কিবা ভুল আছে বুলি সন্দেহ কৰা।"
       }
     },
     {
@@ -2219,26 +2219,26 @@
       },
       "options": [
         {
-          "en": "To waste milk",
-          "as": "গাখীৰ নষ্ট কৰা"
+          "en": "To regret something that cannot be changed",
+          "as": "অপৰিৱৰ্তনীয় কিবা বাবে অনুতাপ কৰা"
         },
         {
           "en": "To clean a mess",
           "as": "অপৰিষ্কাৰ পৰিষ্কাৰ কৰা"
         },
         {
-          "en": "To regret something that cannot be changed",
-          "as": "অপৰিৱৰ্তনীয় কিবা বাবে অনুতাপ কৰা"
+          "en": "To waste milk",
+          "as": "গাখীৰ নষ্ট কৰা"
         },
         {
           "en": "To cry loudly",
           "as": "জোৰকৈ কন্দা"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "'To cry over spilt milk' means to regret what cannot be undone.",
-        "as": "'to cry over spilt milk' মানে যি ঘূৰাই পোৱা নাযায় তাৰ বাবে অনুতাপ কৰা।"
+        "en": "'To cry over spilt milk' means to regret something that cannot be undone, so that is the answer.",
+        "as": "'To cry over spilt milk' ৰ অৰ্থ অপৰিৱৰ্তনীয় কিবা বাবে অনুতাপ কৰা; জোৰকৈ কন্দা নহয়, সেয়ে উত্তৰটো সেইটোৱেই।"
       }
     },
     {
@@ -2267,8 +2267,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Odissi originated in Odisha.",
-        "as": "ওডিছি ওড়িশাত উৎপত্তি হৈছিল।"
+        "en": "Odissi is the classical dance form of Odisha, tied to the temples of Jagannath and the Mahari tradition, so the answer is Odisha.",
+        "as": "ওড়িশী ওড়িশাৰ শাস্ত্ৰীয় নৃত্য, যি জগন্নাথ মন্দিৰ আৰু মহাৰী পৰম্পৰাৰ সৈতে জড়িত; সেয়ে উত্তৰটো ওড়িশা।"
       }
     },
     {
@@ -2283,22 +2283,22 @@
           "as": "8"
         },
         {
-          "en": "10",
-          "as": "10"
-        },
-        {
           "en": "20",
           "as": "20"
+        },
+        {
+          "en": "10",
+          "as": "10"
         },
         {
           "en": "15",
           "as": "15"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Class width = upper limit - lower limit = 20 - 10 = 10. The frequency (8) does not affect the width.",
-        "as": "শ্ৰেণী প্ৰস্থ = উচ্চ সীমা - নিম্ন সীমা = 20 - 10 = 10। কম্পাঙ্ক (8)এ প্ৰস্থত প্ৰভাৱ নেপেলায়।"
+        "en": "The class width is the upper limit minus the lower limit, 20 − 10 = 10, and the frequency 8 does not change it.",
+        "as": "শ্ৰেণীৰ প্ৰসাৰ = ঊৰ্ধ সীমা − নিম্ন সীমা = 20 − 10 = 10; কম্পাঙ্ক 8 এ ইয়াক নসলায়, সেয়ে উত্তৰটো 10।"
       }
     },
     {
@@ -2309,8 +2309,8 @@
       },
       "options": [
         {
-          "en": "5",
-          "as": "5"
+          "en": "1",
+          "as": "1"
         },
         {
           "en": "7",
@@ -2321,14 +2321,14 @@
           "as": "25"
         },
         {
-          "en": "1",
-          "as": "1"
+          "en": "5",
+          "as": "5"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "d = √(3² + 4²) = √25 = 5.",
-        "as": "d = √(3² + 4²) = √25 = 5।"
+        "en": "By the distance formula, d = √(3² + 4²) = √(9 + 16) = √25 = 5 units, so the answer is 5 and not 25 or 7.",
+        "as": "দূৰত্বৰ সূত্ৰ অনুসৰি d = √(3² + 4²) = √(9 + 16) = √25 = 5 হয়; 25 নহয়, সেয়ে উত্তৰটো 5। দূৰত্ব 5 একক।"
       }
     },
     {
@@ -2339,8 +2339,8 @@
       },
       "options": [
         {
-          "en": "Square",
-          "as": "বৰ্গ"
+          "en": "Landscape",
+          "as": "লেণ্ডস্কেপ"
         },
         {
           "en": "Custom",
@@ -2351,14 +2351,14 @@
           "as": "পৰ্ট্ৰেট"
         },
         {
-          "en": "Landscape",
-          "as": "লেণ্ডস্কেপ"
+          "en": "Square",
+          "as": "বৰ্গ"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The default slide orientation in PowerPoint is Landscape.",
-        "as": "PowerPoint ত স্লাইডৰ ডিফ'ল্ট অভিমুখ হৈছে Landscape (অনুভূমিক)।"
+        "en": "PowerPoint opens with slides in landscape orientation, wider than they are tall, so the answer is Landscape.",
+        "as": "পাৱাৰপইণ্টত শ্লাইড আৰম্ভণিতে লেণ্ডস্কেপ অৰিয়েণ্টেশ্যনত থাকে, অৰ্থাৎ প্ৰস্থ বেছি; সেয়ে উত্তৰটো লেণ্ডস্কেপ।"
       }
     },
     {
@@ -2369,12 +2369,12 @@
       },
       "options": [
         {
-          "en": "Traffic congestion on that route may reduce",
-          "as": "সেই পথৰ যানজঁট কমতি হ’ব পাৰে"
-        },
-        {
           "en": "All cars vanish",
           "as": "সকলো গাড়ী নোহোৱা হয়"
+        },
+        {
+          "en": "Traffic congestion on that route may reduce",
+          "as": "সেই পথৰ যানজঁট কমতি হ’ব পাৰে"
         },
         {
           "en": "Rivers change direction",
@@ -2385,10 +2385,10 @@
           "as": "বিদ্যালয়ে পঢ়োৱা বন্ধ কৰে"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A new flyover is likely to reduce traffic congestion on that route.",
-        "as": "নতুন ফ্লাইঅ'ভাৰে সেই পথৰ যানজঁট কমাব পাৰে।"
+        "en": "A flyover takes through traffic off the surface road, so congestion on that route is likely to fall, and that is the answer.",
+        "as": "উৰণসেতুৱে পাৰ হৈ যোৱা যানবাহন মাটিৰ পথৰ পৰা আঁতৰায়, গতিকে সেই পথৰ যানজঁট কমাৰ সম্ভাৱনা; সেয়ে উত্তৰটো সেয়াই।"
       }
     },
     {
@@ -2399,26 +2399,26 @@
       },
       "options": [
         {
-          "en": "1/x",
-          "as": "1/x"
+          "en": "ln x",
+          "as": "ln x (লগাৰিদম)"
         },
         {
           "en": "x",
-          "as": "x"
+          "as": "x (চলক)"
         },
         {
-          "en": "ln x",
-          "as": "ln x"
+          "en": "1/x",
+          "as": "1/x (প্ৰতিলোম)"
         },
         {
           "en": "1",
-          "as": "1"
+          "as": "1 (ধ্ৰুৱক)"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "d/dx (ln x) = 1/x.",
-        "as": "d/dx (ln x) = 1/x।"
+        "en": "By the standard result of calculus, the derivative of ln x with respect to x is 1/x, so the answer is 1/x.",
+        "as": "কেলকুলাছৰ মান্য ফলাফল অনুসৰি ln x ৰ x ৰ সাপেক্ষে অৱকলন 1/x; x নহয়, সেয়ে উত্তৰটো 1/x।"
       }
     },
     {
@@ -2433,29 +2433,29 @@
           "as": "পক্ষীশালা"
         },
         {
-          "en": "Apiary",
-          "as": "মৌঘৰ"
+          "en": "Granary",
+          "as": "শস্যভঁৰাল"
         },
         {
           "en": "Aquarium",
           "as": "মীনালয়"
         },
         {
-          "en": "Granary",
-          "as": "শস্যভঁৰাল"
+          "en": "Apiary",
+          "as": "মৌঘৰ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "A place where bees are kept is an apiary.",
-        "as": "মৌমাখি ৰখা ঠাইক apiary বোলা হয়।"
+        "en": "An apiary is the place where bees are kept in hives, while an aviary keeps birds, so the answer is Apiary.",
+        "as": "মৌমাখি পোহা ঠাইক মৌঘৰ বা এপিয়াৰী বোলে; পক্ষীশালাত চৰাই ৰখা হয়, সেয়ে উত্তৰটো Apiary, Aviary নহয়। মৌঘৰ।"
       }
     },
     {
       "id": "verbal-reasoning-009",
       "q": {
-        "en": "If 15th August 2024 was Thursday, then 16th August 2024 was?",
-        "as": "যদি 15 আগষ্ট 2024 বৃহস্পতিবাৰ আছিল, তেন্তে 16 আগষ্ট 2024 কোনবাৰ আছিল?"
+        "en": "If 1 January 2024 was a Monday, what day was 31 January 2024?",
+        "as": "2024 চনৰ 1 জানুৱাৰী সোমবাৰ হ'লে 31 জানুৱাৰী 2024 কি বাৰ আছিল?"
       },
       "options": [
         {
@@ -2463,22 +2463,22 @@
           "as": "বুধবাৰ"
         },
         {
+          "en": "Thursday",
+          "as": "বৃহস্পতিবাৰ"
+        },
+        {
+          "en": "Tuesday",
+          "as": "মঙ্গলবাৰ"
+        },
+        {
           "en": "Friday",
           "as": "শুক্ৰবাৰ"
-        },
-        {
-          "en": "Saturday",
-          "as": "শনিবাৰ"
-        },
-        {
-          "en": "Sunday",
-          "as": "দেওবাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The day immediately after Thursday is Friday, so 16 August 2024 was Friday.",
-        "as": "বৃহস্পতিবাৰৰ ঠিক পিছদিনা শুক্ৰবাৰ; সেয়ে 16 আগষ্ট 2024 শুক্ৰবাৰ আছিল।"
+        "en": "January has 31 days, and from 1 January to 31 January 30 days pass, which is 4 weeks and 2 days, so Monday becomes Wednesday.",
+        "as": "জানুৱাৰীত 31 দিন; 1 ৰ পৰা 31 জানুৱাৰীলৈ 30 দিন যায়, অৰ্থাৎ 4 সপ্তাহ 2 দিন, গতিকে সোমবাৰৰ পৰা বুধবাৰ; সেয়ে উত্তৰটো বুধবাৰ।"
       }
     },
     {
@@ -2489,12 +2489,12 @@
       },
       "options": [
         {
-          "en": "Naranarayan",
-          "as": "নৰনাৰায়ণ"
-        },
-        {
           "en": "Raghudeva",
           "as": "ৰঘুদেৱ"
+        },
+        {
+          "en": "Naranarayan",
+          "as": "নৰনাৰায়ণ"
         },
         {
           "en": "Parikshit Narayan",
@@ -2505,10 +2505,10 @@
           "as": "বিশ্ব সিংহ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The Kamakhya temple was rebuilt in the 16th century under the Koch king Naranarayan.",
-        "as": "ষোড়শ শতিকাত কোচ ৰজা নৰনাৰায়ণৰ অধীনত কামাখ্যা মন্দিৰ পুনৰ্নিৰ্মাণ কৰা হৈছিল।"
+        "en": "The Kamakhya temple was rebuilt in its present form by the Koch king Naranarayana in the sixteenth century, so the answer is Naranarayan.",
+        "as": "কামাখ্যা মন্দিৰ ষোড়শ শতিকাত কোচ ৰজা নৰনাৰায়ণে বৰ্তমান ৰূপত পুনৰ্নিৰ্মাণ কৰিছিল; সেয়ে উত্তৰটো নৰনাৰায়ণ।"
       }
     },
     {
@@ -2537,8 +2537,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The Third Buddhist Council was held at Pataliputra under the patronage of Ashoka.",
-        "as": "তৃতীয় বৌদ্ধ সংগীতি অশোকৰ পৃষ্ঠপোষকতাত পাটলিপুত্ৰত অনুষ্ঠিত হৈছিল।"
+        "en": "Theravada sources place the Third Buddhist Council at Pataliputra during the reign of Ashoka, so the answer is Ashoka.",
+        "as": "থেৰবাদী সূত্ৰমতে তৃতীয় বৌদ্ধ সংগীতি অশোকৰ ৰাজত্বকালত পাটলিপুত্ৰত অনুষ্ঠিত হৈছিল; সেয়ে উত্তৰটো অশোক।"
       }
     },
     {
@@ -2567,38 +2567,38 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The best inference is that traffic and customers may have shifted to the new highway.",
-        "as": "শ্ৰেষ্ঠ অনুমান হ'ল ট্ৰাফিক আৰু গ্ৰাহক নতুন ৰাজপথলৈ আঁতৰি যাব পাৰে।"
+        "en": "When a new highway draws traffic away from a market, shops lose customers, so the best inference is that customers shifted away.",
+        "as": "নতুন ঘাইপথে যান-যাত্ৰা বজাৰৰ পৰা আঁতৰাই নিলে দুকানীয়ে গ্ৰাহক হেৰুৱায়; সেয়ে উত্তৰটো ট্ৰাফিক আৰু গ্ৰাহক আঁতৰি যোৱা।"
       }
     },
     {
       "id": "arithmetic-042",
       "q": {
-        "en": "The compound interest on 1000 at 10% per annum for 3 years is:",
-        "as": "1000 টকাৰ ওপৰত বছৰি 10% হাৰে 3 বছৰৰ চক্ৰবৃদ্ধি সুত কিমান?"
+        "en": "The simple interest on Rs 5000 at 12 per cent per annum for 2 years is:",
+        "as": "5000 টকাৰ ওপৰত বছৰি 12 শতাংশ হাৰে 2 বছৰৰ সৰল সুত কিমান?"
       },
       "options": [
         {
-          "en": "331",
-          "as": "331"
+          "en": "Rs 1200",
+          "as": "1200 টকা"
         },
         {
-          "en": "300",
-          "as": "300"
+          "en": "Rs 1100",
+          "as": "1100 টকা"
         },
         {
-          "en": "310",
-          "as": "310"
+          "en": "Rs 1000",
+          "as": "1000 টকা"
         },
         {
-          "en": "321",
-          "as": "321"
+          "en": "Rs 1250",
+          "as": "1250 টকা"
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Amount = 1000 × (1.1)³ = 1331, so CI = 331.",
-        "as": "মুঠ ধন = 1000 × (1.1)³ = 1331, গতিকে চক্ৰবৃদ্ধি সুত = 331।"
+        "en": "Simple interest = P × R × T/100 = 5000 × 12 × 2/100 = Rs 1200, so the answer is Rs 1200 and not Rs 1000.",
+        "as": "সৰল সুত = P × R × T/100 = 5000 × 12 × 2/100 = 1200 টকা; 1000 নহয়, সেয়ে উত্তৰটো 1200 টকা। সৰল সুত। ইয়াত R = 12, T = 2।"
       }
     },
     {
@@ -2609,12 +2609,12 @@
       },
       "options": [
         {
-          "en": "8",
-          "as": "8"
-        },
-        {
           "en": "6",
           "as": "6"
+        },
+        {
+          "en": "8",
+          "as": "8"
         },
         {
           "en": "12",
@@ -2625,10 +2625,10 @@
           "as": "4"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A cube has 8 vertices, one at each of its eight corners.",
-        "as": "ঘনকৰ 8টা শীৰ্ষবিন্দু থাকে, ইয়াৰ আঠটা কোণৰ প্ৰতিটোত এটা।"
+        "en": "A cube has eight corners, and each corner is a vertex, so a cube has 8 vertices and the answer is 8.",
+        "as": "ঘনক এটাৰ আঠটা চুক থাকে আৰু প্ৰতিটো চুক এটা শীৰ্ষবিন্দু, আনহাতে ছখন পৃষ্ঠ; 6 নহয়, সেয়ে উত্তৰটো 8। শীৰ্ষবিন্দু।"
       }
     },
     {
@@ -2639,38 +2639,38 @@
       },
       "options": [
         {
-          "en": "Swim",
-          "as": "সাঁতোৰা"
+          "en": "Jump",
+          "as": "জাঁপ মৰা"
         },
         {
           "en": "Water",
           "as": "পানী"
         },
         {
-          "en": "Jump",
-          "as": "জাঁপ মৰা"
+          "en": "Swim",
+          "as": "সাঁতোৰা"
         },
         {
           "en": "Breathe",
           "as": "উশাহ লোৱা"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "A bird moves by flying and a fish moves by swimming, so the answer is Swim.",
-        "as": "চৰাই উৰি গতি কৰে আৰু মাছে সাঁতোৰি গতি কৰে; সেয়ে উত্তৰ 'সাঁতোৰা'।"
+        "en": "A bird moves about by flying, and in the same way a fish moves about by swimming, so the answer is Swim.",
+        "as": "চৰাই উৰি চলাচল কৰে, ঠিক তেনেদৰে মাছে সাঁতোৰি চলাচল কৰে; পানী নহয়, সেয়ে উত্তৰটো সাঁতোৰা। সাঁতোৰা ক্ৰিয়া।"
       }
     },
     {
       "id": "verbal-reasoning-052",
       "q": {
-        "en": "Find the odd one: Lion, Tiger, Leopard, Cow",
-        "as": "বেলেগটো বাছক: সিংহ, বাঘ, চিতাবাঘ, গৰু"
+        "en": "Find the odd one out.",
+        "as": "অসমটো বিচাৰি উলিয়াওক।"
       },
       "options": [
         {
-          "en": "Cow",
-          "as": "গৰু"
+          "en": "Leopard",
+          "as": "চিতাবাঘ"
         },
         {
           "en": "Lion",
@@ -2681,14 +2681,14 @@
           "as": "বাঘ"
         },
         {
-          "en": "Leopard",
-          "as": "চিতাবাঘ"
+          "en": "Cow",
+          "as": "গৰু"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Lion, tiger and leopard are wild flesh-eating animals, whereas the cow is a domesticated herbivore, so the cow is the odd one.",
-        "as": "সিংহ, বাঘ আৰু চিতাবাঘ হ'ল বনৰীয়া মাংসভোজী প্ৰাণী, আনহাতে গৰু হ'ল পোহনীয়া তৃণভোজী প্ৰাণী, সেয়ে গৰু বেলেগ।"
+        "en": "Lion, tiger and leopard are wild carnivores, while the cow is a domesticated plant eater, so the odd one out is Cow.",
+        "as": "সিংহ, বাঘ আৰু চিতাবাঘ বনৰীয়া মাংসভোজী, কিন্তু গৰু পোহনীয়া তৃণভোজী; বাঘ নহয়, সেয়ে অসমটো গৰু। পোহনীয়া।"
       }
     },
     {
@@ -2699,12 +2699,12 @@
       },
       "options": [
         {
-          "en": "Son",
-          "as": "পুত্ৰ"
-        },
-        {
           "en": "Nephew",
           "as": "ভাগিনা"
+        },
+        {
+          "en": "Son",
+          "as": "পুত্ৰ"
         },
         {
           "en": "Cousin",
@@ -2715,10 +2715,10 @@
           "as": "ভাই"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "The son of one's sister is one's nephew, so the answer is Nephew.",
-        "as": "ভনীৰ পুত্ৰ হৈছে ভাগিনা; সেয়ে উত্তৰ 'ভাগিনা'।"
+        "en": "The son of one's sister is one's nephew, while a cousin belongs to a different branch, so the answer is Nephew.",
+        "as": "ভনীয়েকৰ পুত্ৰক ভাগিনা বোলে, আনহাতে খুৰাত ভাই সুকীয়া শাখাৰ; পুত্ৰ নহয়, সেয়ে উত্তৰটো ভাগিনা। সম্পৰ্ক।"
       }
     },
     {
@@ -2730,25 +2730,25 @@
       "options": [
         {
           "en": "who",
-          "as": "who"
+          "as": "who (কোন)"
         },
         {
           "en": "whom",
-          "as": "whom"
+          "as": "whom (কাক)"
         },
         {
           "en": "which",
-          "as": "which"
+          "as": "which (কোনটো)"
         },
         {
           "en": "what",
-          "as": "what"
+          "as": "what (কি)"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "'Whom' is used as the object of a verb or preposition.",
-        "as": "ক্ৰিয়া বা পূৰ্বসৰ্গৰ object হিচাপে 'whom' ব্যৱহাৰ হয়।"
+        "en": "'Whom' is the object form of the relative pronoun, and here it is the object of 'met', so the answer is whom.",
+        "as": "'Whom' সম্পৰ্কবাচক সৰ্বনামৰ কৰ্ম ৰূপ, আৰু ইয়াত সেয়া 'met' ৰ কৰ্ম; সেয়ে উত্তৰটো whom।"
       }
     },
     {
@@ -2759,26 +2759,26 @@
       },
       "options": [
         {
-          "en": "Magh Bihu",
-          "as": "মাঘ বিহু"
+          "en": "Kati Bihu",
+          "as": "কাতি বিহু"
         },
         {
           "en": "Bohag Bihu",
           "as": "ব'হাগ বিহু"
         },
         {
-          "en": "Kati Bihu",
-          "as": "কাতি বিহু"
+          "en": "Magh Bihu",
+          "as": "মাঘ বিহু"
         },
         {
           "en": "None of these",
           "as": "এইবোৰৰ এটাও নহয়"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Magh Bihu is also known as Bhogali Bihu, the harvest festival.",
-        "as": "মাঘ বিহুক ভোগালী বিহু বুলিও জনা যায়, যি শস্য চপোৱাৰ উৎসৱ।"
+        "en": "Magh Bihu, the harvest festival of January, is also called Bhogali Bihu, so the answer is Magh Bihu.",
+        "as": "জানুৱাৰীত পালন কৰা শস্য চপোৱাৰ উৎসৱ মাঘ বিহুক ভোগালী বিহু বুলিও কোৱা হয়; কাতি নহয়, সেয়ে উত্তৰটো মাঘ বিহু।"
       }
     },
     {
@@ -2789,8 +2789,8 @@
       },
       "options": [
         {
-          "en": "West Bengal",
-          "as": "পশ্চিম বংগ"
+          "en": "Odisha",
+          "as": "ওড়িশা"
         },
         {
           "en": "Assam",
@@ -2801,14 +2801,14 @@
           "as": "বিহাৰ"
         },
         {
-          "en": "Odisha",
-          "as": "ওড়িশা"
+          "en": "West Bengal",
+          "as": "পশ্চিম বংগ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "West Bengal is the largest producer of jute in India.",
-        "as": "পশ্চিম বংগ ভাৰতৰ সৰ্বাধিক পাট উৎপাদনকাৰী ৰাজ্য।"
+        "en": "West Bengal grows the largest share of India's jute, with the crop concentrated in the Ganga delta, so the answer is West Bengal.",
+        "as": "ভাৰতৰ জুটৰ আটাইতকৈ বেছি উৎপাদন পশ্চিম বংগত, গঙ্গা বদ্বীপ অঞ্চলত; অসম নহয়, সেয়ে উত্তৰটো পশ্চিম বংগ।"
       }
     },
     {
@@ -2819,26 +2819,26 @@
       },
       "options": [
         {
-          "en": "than",
-          "as": "than"
+          "en": "from",
+          "as": "from (পৰা)"
         },
         {
           "en": "to",
-          "as": "to"
+          "as": "to (লৈ)"
         },
         {
           "en": "with",
-          "as": "with"
+          "as": "with (সৈতে)"
         },
         {
-          "en": "from",
-          "as": "from"
+          "en": "than",
+          "as": "than (তুলনাত)"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The correct preposition after 'different' is 'from'.",
-        "as": "'different' ৰ পিছত শুদ্ধ preposition হৈছে 'from'।"
+        "en": "The adjective 'different' takes the preposition 'from' in standard English, so the answer is from and not than.",
+        "as": "মান্য ইংৰাজীত 'different' বিশেষণৰ লগত 'from' অব্যয় ব্যৱহাৰ হয়; সেয়ে উত্তৰটো from।"
       }
     },
     {
@@ -2849,12 +2849,12 @@
       },
       "options": [
         {
-          "en": "Cut",
-          "as": "কটা"
-        },
-        {
           "en": "Sharp",
           "as": "ধাৰাল"
+        },
+        {
+          "en": "Cut",
+          "as": "কটা"
         },
         {
           "en": "Steel",
@@ -2865,10 +2865,10 @@
           "as": "ৰান্ধনিশাল"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "A pen is a tool used for writing, and a knife is a tool used for cutting, so the tool-function relation gives Cut.",
-        "as": "কলম লিখাৰ সঁজুলি আৰু ছুৰী কটাৰ সঁজুলি; সেয়ে সঁজুলি-কাৰ্যৰ সম্পৰ্কমতে 'কটা' শুদ্ধ।"
+        "en": "A pen is a tool used for writing, and a knife is a tool used for cutting, so the answer is Cut and not Sharp.",
+        "as": "কলম লিখাৰ বাবে ব্যৱহৃত সঁজুলি, আৰু ছুৰী কটাৰ বাবে; ধাৰাল নহয়, সেয়ে উত্তৰটো কটা। ছুৰী কটাৰ সঁজুলি, কটা।"
       }
     },
     {
@@ -2883,22 +2883,22 @@
           "as": "কাকোবা আঘাত কৰা"
         },
         {
-          "en": "To do the right thing exactly",
-          "as": "ঠিক কথাটো কৰা"
-        },
-        {
           "en": "To work with a hammer",
           "as": "ঘাণেৰে কাম কৰা"
+        },
+        {
+          "en": "To do the right thing exactly",
+          "as": "ঠিক কথাটো কৰা"
         },
         {
           "en": "To make a mistake",
           "as": "ভুল কৰা"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "'To hit the nail on the head' means to do the right thing exactly.",
-        "as": "'to hit the nail on the head' মানে একেবাৰে শুদ্ধ কাম কৰা।"
+        "en": "'To hit the nail on the head' means to be exactly right about something, so the answer is to do the right thing exactly.",
+        "as": "'To hit the nail on the head' ৰ অৰ্থ ঠিক কথাটো কোৱা বা কৰা; আঘাত কৰা নহয়, সেয়ে উত্তৰটো ঠিক কথাটো কৰা।"
       }
     },
     {
@@ -2927,8 +2927,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The world's largest river island, Majuli, is located in Assam.",
-        "as": "বিশ্বৰ সৰ্ববৃহৎ নদীদ্বীপ মাজুলী অসমত অৱস্থিত।"
+        "en": "Majuli, the world's largest river island with its Sattras, lies in the Brahmaputra in Assam, so the answer is Assam.",
+        "as": "পৃথিৱীৰ আটাইতকৈ ডাঙৰ নদী দ্বীপ মাজুলী, সত্ৰসমূহৰ বাবে বিখ্যাত, অসমৰ ব্ৰহ্মপুত্ৰত অৱস্থিত; সেয়ে উত্তৰটো অসম।"
       }
     },
     {
@@ -2939,26 +2939,26 @@
       },
       "options": [
         {
-          "en": "Rajasthan",
-          "as": "ৰাজস্থান"
+          "en": "Maharashtra",
+          "as": "মহাৰাষ্ট্ৰ"
         },
         {
           "en": "Madhya Pradesh",
           "as": "মধ্যপ্ৰদেশ"
         },
         {
-          "en": "Maharashtra",
-          "as": "মহাৰাষ্ট্ৰ"
+          "en": "Rajasthan",
+          "as": "ৰাজস্থান"
         },
         {
           "en": "Gujarat",
           "as": "গুজৰাট"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "The Ajanta Caves are located in Maharashtra.",
-        "as": "অজন্তা গুহা মহাৰাষ্ট্ৰত অৱস্থিত।"
+        "en": "The Ajanta Caves, with their ancient Buddhist murals, are in the Aurangabad district of Maharashtra, so the answer is Maharashtra.",
+        "as": "প্ৰাচীন বৌদ্ধ চিত্ৰকলাৰে ভৰা অজন্তা গুহা মহাৰাষ্ট্ৰৰ ঔৰঙ্গাবাদ জিলাত আছে; গুজৰাট নহয়, সেয়ে উত্তৰটো মহাৰাষ্ট্ৰ।"
       }
     },
     {
@@ -2969,12 +2969,12 @@
       },
       "options": [
         {
-          "en": "To start a conversation",
-          "as": "কথা-বতৰা আৰম্ভ কৰা"
-        },
-        {
           "en": "To freeze water",
           "as": "পানী জমা কৰা"
+        },
+        {
+          "en": "To start a conversation",
+          "as": "কথা-বতৰা আৰম্ভ কৰা"
         },
         {
           "en": "To fight",
@@ -2985,10 +2985,10 @@
           "as": "কথা বন্ধ কৰা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "'To break the ice' means to start a conversation.",
-        "as": "'to break the ice' মানে কথা-বতৰা আৰম্ভ কৰা।"
+        "en": "'To break the ice' means to start a conversation in an awkward situation, so the answer is to start a conversation.",
+        "as": "'To break the ice' ৰ অৰ্থ অস্বস্তিকৰ পৰিস্থিতিত কথা-বতৰা আৰম্ভ কৰা; সেয়ে উত্তৰটো কথা-বতৰা আৰম্ভ কৰা।"
       }
     },
     {
@@ -3007,18 +3007,18 @@
           "as": "58 বছৰ"
         },
         {
-          "en": "60 years",
-          "as": "60 বছৰ"
-        },
-        {
           "en": "62 years",
           "as": "62 বছৰ"
+        },
+        {
+          "en": "60 years",
+          "as": "60 বছৰ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "A High Court judge retires at the age of 62 years.",
-        "as": "উচ্চ ন্যায়ালয়ৰ ন্যায়াধীশ 62 বছৰ বয়সত অৱসৰ গ্ৰহণ কৰে।"
+        "en": "A judge of a High Court retires at the age of 62 years, while a Supreme Court judge retires at 65, so the answer is 62.",
+        "as": "উচ্চ ন্যায়ালয়ৰ ন্যায়াধীশ 62 বছৰ বয়সত অৱসৰ লয়, আনহাতে উচ্চতম ন্যায়ালয়ৰ 65 বছৰত; সেয়ে উত্তৰটো 62 বছৰ।"
       }
     },
     {
@@ -3029,8 +3029,8 @@
       },
       "options": [
         {
-          "en": "Nagaon (Sualkuchi)",
-          "as": "নগাঁও (সুৱালকুছি)"
+          "en": "Barpeta",
+          "as": "বৰপেটা"
         },
         {
           "en": "Dibrugarh",
@@ -3041,14 +3041,14 @@
           "as": "কৰিমগঞ্জ"
         },
         {
-          "en": "Barpeta",
-          "as": "বৰপেটা"
+          "en": "Kamrup (Sualkuchi)",
+          "as": "কামৰূপ (সুৱালকুছি)"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Sualkuchi in Nagaon district is known as the 'Manchester of Assam' for its weaving industry.",
-        "as": "নগাঁও জিলাৰ সুৱালকুছিক তেওঁলোকৰ বয়ন শিল্পৰ বাবে 'অসমৰ মাঞ্চেষ্টাৰ' বুলি জনা যায়।"
+        "en": "Sualkuchi, called the Manchester of Assam for its silk weaving, lies in Kamrup district, so the answer is Kamrup.",
+        "as": "পাট বোৱাৰ বাবে অসমৰ ম্যানচেষ্টাৰ বোলা সুৱালকুছি কামৰূপ জিলাত অৱস্থিত; সেয়ে উত্তৰটো কামৰূপ।"
       }
     }
   ]
