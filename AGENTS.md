@@ -16553,3 +16553,25 @@ python3 audit/flip_check.py --file <path> --trail             # every change, ol
 The tool was tested against a synthetic history that changes an answer and then
 changes it back, which it reports, and against the corpus, where it reports 0.
 Run it before a handoff and after any batch that touches a file already audited.
+
+## Where the audit stands — 22 December 2026 (second pass complete on four files)
+
+| | |
+|---|---|
+| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409 |
+| exam-mock-sets audited | dhs-dme set-1, set-2, set-3 (100 each) |
+| Ledgers | audit/ledger-808 to audit/ledger-830 |
+| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms |
+| Answer positions | all four files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
+| Push | none — everything is local |
+
+### Open items (see audit/OPEN-ITEMS.md)
+
+1. **Verified-quotes files** for the three mock sets are not written yet; the per-file quote pass is outstanding.
+2. **audit_file advisory** on dhs-dme set-2 and set-3: one item each marked advisory only, not yet named by any of the digit, length, duplicate-option or answer-in-stem checks.
+3. **dup_answers.py reports 50 conflicting duplicates across 221 files** — a whole-site pass is the next structural task.
+4. **42 of 45 dhs-dme mock sets** still to audit, and 629 exam files overall.
+
+### Batch 830, the lesson that keeps repeating
+
+The repair is more dangerous than the defect. Three times in this run a repair of mine created a new duplicate: Q157 in fill-in-the-blanks became Q104 word for word, Q3 in assam-history became Q0, and Q199 in idioms became Q19. The detector must run **after every repair**, not once at the end. The same applies to what I write fresh: Assamese digits slipped into my own new explanation twice and the LANG gate caught both.
