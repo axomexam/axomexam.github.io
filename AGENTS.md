@@ -16563,7 +16563,7 @@ Run it before a handoff and after any batch that touches a file already audited.
 | Ledgers | audit/ledger-808 to audit/ledger-830 |
 | Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms |
 | Answer positions | all four files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
-| Push | none — everything is local |
+| Last push | PR #134, squash `d3af14c2`, batches 808-833, merged 22 Dec 2026 |
 
 ### Open items (see audit/OPEN-ITEMS.md)
 
