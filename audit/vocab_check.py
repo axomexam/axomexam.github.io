@@ -43,8 +43,12 @@ def is_antonym(a, b):
 
 
 def headword(stem):
-    m = re.search(r"'([^']{1,30})'", stem)
-    return m.group(1).lower() if m else None
+    """The phrase between the outer quotes - idioms carry apostrophes
+    ('at one's wit's end'), so the first quote pair is the wrong cut."""
+    q = [i for i, ch in enumerate(stem) if ch in "'\u2018\u2019\u201c\u201d\"`"]
+    if len(q) < 2:
+        return None
+    return stem[q[0] + 1:q[-1]].strip().lower() or None
 
 
 def direction(stem):
@@ -148,6 +152,23 @@ def main():
                 no_link.append((i, hw, q['options'][q['correct']]['en']))
     if no_link:
         hits['T8 antonym key with no WordNet antonym link (read these)'] = no_link
+
+    # T11 the same idiom asked twice, once bare and once with 'to'
+    def norm_phrase(ph):
+        if not ph:
+            return None
+        ph = ph.lower()
+        ph = re.sub(r"^(to|the|a|an)\s+", '', ph)
+        ph = re.sub(r"[^a-z ]", ' ', ph)
+        return re.sub(r"\s+", ' ', ph).strip()
+    groups = defaultdict(list)
+    for i, q in enumerate(qs):
+        n = norm_phrase(headword(q['q']['en']))
+        if n:
+            groups[n].append(i)
+    for k, v in groups.items():
+        if len(v) > 1:
+            hits['T11 same idiom asked twice'].append((k, tuple(v)))
 
     # T9 the answer text printed inside the stem
     for i, q in enumerate(qs):

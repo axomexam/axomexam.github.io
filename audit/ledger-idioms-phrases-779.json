@@ -1,0 +1,134 @@
+{
+ "batch": 779,
+ "file": "data/exams/assam-police-combo/general-english/vocabulary/idioms-phrases/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a list of 401 idiom items with q.en/as, four options and explanation.en/as",
+ "mode": "Battery T1-T11 first, then all 401 items read. No wrong key: idiom meanings are not in WordNet, so T1/T7 are silent here and the reading is what settles the keys - every key matched its idiom. What the battery did find was T11: 13 idioms asked twice, bare and again with 'to'. Each later copy was replaced with a new idiom.",
+ "summary": {
+  "scanned": 401,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 13,
+  "over_claim": 0,
+  "defects_total": 13,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 13,
+  "explanation_rewrites": 13,
+  "already_correct": 401,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "T1-T11 over 401 items; all 401 read (a lexicon cannot settle idiom keys, so the reading is the primary evidence)",
+  "gate": "keys PASS; 148 unglossed option sets and 297 Assamese explanations stubbed (next pass)",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A101 B100 C100 D100, run 5",
+   "after": "A101 B100 C100 D100, run 5 (indices kept)"
+  },
+  "removal": "401->401",
+  "parity": "the 13 new items carry full Assamese (stem, options, explanation)",
+  "verified_rows": 401,
+  "verified_quotes": 13,
+  "tooling": "T11 added to vocab_check.py: normalizes the quoted phrase (drops a leading to/the/a/an, strips punctuation) so a bare and a 'to ...' copy collide"
+ },
+ "defects": [
+  {
+   "q": 112,
+   "type": "duplicate_fact",
+   "was": "repeated let the cat out of the bag",
+   "now": "bite the bullet",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 175,
+   "type": "duplicate_fact",
+   "was": "repeated bird eye view",
+   "now": "cry wolf",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 347,
+   "type": "duplicate_fact",
+   "was": "repeated drop in the ocean",
+   "now": "castles in the air",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 214,
+   "type": "duplicate_fact",
+   "was": "repeated hard nut to crack",
+   "now": "a fair-weather friend",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 315,
+   "type": "duplicate_fact",
+   "was": "repeated wet blanket",
+   "now": "break new ground",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 279,
+   "type": "duplicate_fact",
+   "was": "repeated cry over spilt milk",
+   "now": "at the end of one's tether",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 283,
+   "type": "duplicate_fact",
+   "was": "repeated have a finger in every pie",
+   "now": "have butterflies in one's stomach",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 290,
+   "type": "duplicate_fact",
+   "was": "repeated move heaven and earth",
+   "now": "kill the goose that lays the golden eggs",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 298,
+   "type": "duplicate_fact",
+   "was": "repeated take a leaf out of someone's book",
+   "now": "by the skin of one's teeth",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 299,
+   "type": "duplicate_fact",
+   "was": "repeated take the bull by the horns",
+   "now": "add insult to injury",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 224,
+   "type": "duplicate_fact",
+   "was": "repeated last straw",
+   "now": "hand over fist",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 301,
+   "type": "duplicate_fact",
+   "was": "repeated turn a deaf ear",
+   "now": "give the benefit of the doubt",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  },
+  {
+   "q": 304,
+   "type": "duplicate_fact",
+   "was": "repeated wash one's hands of",
+   "now": "once bitten, twice shy",
+   "why": "the same idiom was asked twice with different wording for the same meaning"
+  }
+ ],
+ "notes": [
+  "**0 wrong keys is a finding, not a shrug**: for phrases WordNet has no synset, so T1/T7 cannot fire; the evidence is the reading of 401 items against standard idiom meanings, and every key matched.",
+  "**The real defect here is duplication**: 13 idioms asked twice, once bare and once with 'to'.",
+  "**T11 is the durable part**: normalising the phrase before comparing is what makes the two copies collide."
+ ]
+}

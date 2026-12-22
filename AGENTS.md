@@ -7244,7 +7244,7 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 788 ledgers (batches 1 to 778, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
+| Audited with a ledger | 789 ledgers (batches 1 to 779, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
 | Last push | PR #133, squash `f80bfa1f`, batches 731 to 767 (37 files, 16 wrong answers, 9 second-answer repairs, 20 structural), Pages build success. Earlier: PR #132, squash `0ff11604`, batches 687 to 730 (44 files, 4,400 questions, 27 wrong answers); PR #131, squash `4fd76df3`, batches 652 to 686. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
 | Left | **592 files, 75,359 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
@@ -7275,7 +7275,7 @@ Every number in this table comes from `python3 audit/progress.py` or
 `python3 audit/index_reports.py`, never from memory, and the two must agree
 before a handoff is written.
 
-| Next file, alphabetically | `data/exams/assam-police-combo/general-english/vocabulary/synonyms-antonyms/question-001.json` again for its 251 stub explanations, then `python3 audit/coverage.py --next` |
+| Next file, alphabetically | the explanation/parity backlogs (251 in synonyms-antonyms, 297 + 148 in idioms-phrases, 365 in one-word-substitution), then `python3 audit/coverage.py --next` |
 
 The "next file" line must be read off `ls data/content/gk/`, never guessed. Batch
 216 was started on a guessed name (`tourism-places-assam.json`) that does not
@@ -8537,6 +8537,12 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 779, a battery tests what reading cannot see
+idioms-phrases, 401 q: **0 wrong keys and 13 duplicated idioms**. For phrases WordNet has no synsets, so T1/T7 stay silent and the
+reading carries the keys - every one matched. T11 was added for the defect the reading also missed: the file quotes idioms **bare**
+in items 0-149 and with **"to"** in items 150-400, so 13 idioms were asked twice ("last straw" at 145, "the last straw" at 224).
+T11 normalises the phrase (drop leading to/the/a/an, strip punctuation) before comparing; each later copy got a fresh idiom.
+**Lesson**: when a file was generated in two passes, the second pass repeats the first - compare *normalised* text, not literal text.
 ### Batch 778, make the deep check a program, not a habit
 The owner asked why the deep check kept getting skipped. The honest answer: it lived in a list I had to remember, and every new
 file reset the habit. It is now **`audit/vocab_check.py`** - T1 to T10 in one command, non-zero exit on a hard flag. Its first
