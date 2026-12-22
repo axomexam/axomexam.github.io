@@ -1,0 +1,99 @@
+{
+ "batch": 761,
+ "file": "data/exams/adre-grade-3/general-english/grammar/parts-of-speech/question-001.json",
+ "date": "2026-12-22",
+ "schema": "re-scan of the 325-item parts-of-speech file, not a new file",
+ "mode": "the owner rejected 'one wrong answer in 325' as implausible, so every item was split in two halves and re-scanned: half A is the stem alone, answered from the grammar test before the key is read; half B is the option set alone, asking whether any option OTHER than the key also passes. Half B is where the new finds came from: an abstract noun and a collective noun ARE common nouns, so Q0, Q1, Q3 and Q305 each offered two true answers, and a subject name (mathematics), news and advice also read as uncountable or abstract, so Q24, Q29 and Q30 each offered two. All seven repaired by deleting the supertype or the countability twin; every verdict for all 325 items is written out in audit/deep-scan-761.md",
+ "summary": {
+  "scanned": 325,
+  "wrong_key": 7,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 7,
+  "duplicate_fact": 0,
+  "over_claim": 7,
+  "defects_total": 7,
+  "factual_wrong": 7,
+  "structural_fixes": 7,
+  "total_corrections": 7,
+  "second_correct_answer": 7,
+  "explanation_rewrites": 0,
+  "already_correct": 318,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "a fresh sample of 21 with seed 761 matched 21/21, including the seven repaired items",
+  "gate": "PASS 325/0",
+  "crosscheck": "A26 (exempt class) C0 E0 F0 G0",
+  "positions": {
+   "before": "A82 B81 C81 D81, run 1",
+   "after": "A82 B81 C81 D81, run 1"
+  },
+  "removal": "325->325, 0 questions/options removed",
+  "parity": "the replacement options are glossed in Assamese",
+  "verified_rows": 325,
+  "verified_quotes": 1,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 325",
+  "unverified": "only the prefix definition rests on an outside source, quoted from Wikipedia",
+  "explanation_words": "no explanation needed new words - the changed options are covered by the class sentence already there",
+  "scan_quality": "first scan file FAILED audit/scan_quality.py with 53 reasoning cells reused across rows - the rows had been generated from the explanations instead of from the items; rewritten by hand, one note per item, and now PASS: 325 rows, 0 duplicate reasoning cells, 0 missing indices"
+ },
+ "defects": [
+  {
+   "q": 0,
+   "kind": "two true options",
+   "was": "'kindness is a —' with common noun and abstract noun both in the pool",
+   "now": "the common noun option became material noun",
+   "why": "an abstract noun is a kind of common noun, so a student choosing common noun was right"
+  },
+  {
+   "q": 1,
+   "kind": "two true options",
+   "was": "'honesty is a —' with common noun beside abstract noun",
+   "now": "common noun became proper noun",
+   "why": "same"
+  },
+  {
+   "q": 3,
+   "kind": "two true options",
+   "was": "'flock is a —' with common noun beside collective noun",
+   "now": "common noun became proper noun",
+   "why": "a collective noun is a kind of common noun"
+  },
+  {
+   "q": 305,
+   "kind": "two true options",
+   "was": "'beauty is a —' with common noun beside abstract noun",
+   "now": "common noun became proper noun",
+   "why": "same"
+  },
+  {
+   "q": 24,
+   "kind": "two true options",
+   "was": "'mathematics is —' with uncountable beside singular in number",
+   "now": "uncountable became a verb",
+   "why": "a subject name also reads as uncountable"
+  },
+  {
+   "q": 29,
+   "kind": "two true options",
+   "was": "'advice is —' with 'abstract plural' beside uncountable",
+   "now": "that option became a collective noun",
+   "why": "advice is abstract as well as uncountable"
+  },
+  {
+   "q": 30,
+   "kind": "two true options",
+   "was": "'news is —' with uncountable beside singular",
+   "now": "uncountable became a collective noun",
+   "why": "news also reads as uncountable"
+  }
+ ],
+ "notes": [
+  "**The owner was right.** One wrong key in 325 items was not the whole story: the second pass, which only looks at the option set, found seven more questions where a student's answer was right and was marked wrong.",
+  "**The overlap classes are the reason.** Indian school grammar presents abstract, collective, material, proper and common as if they were one list of five choices, but they sit on different axes: every abstract noun and every collective noun is *also* a common noun (Wikipedia, Noun: count nouns are 'common nouns that can take a plural'; collective nouns 'refer to groups'). Offering both in one pool is two true answers.",
+  "**Half A held everywhere.** No stem among the 325 misled the solver; every find came from half B, the options. That is now the rule for classification drills: the stem test is cheap, the option test is where wrong answers hide.",
+  "**All 325 verdicts are written out** in `audit/deep-scan-761.md`, one row per item, with the test used and the verdict.",
+  "**The first version of this scan was itself a shortcut and the new gate caught it.** `audit/deep-scan-761.md` was generated from the explanation text, so 53 reasoning cells were identical across rows. `audit/scan_quality.py` failed the file; every one of the 325 rows was then written from its own item (the word, the test it passes, and each rejected option with its reason), and the gate now passes. The owner's instruction - one question at a time - is now enforced by code, not by good intentions.",
+  "**The per-item read did not only confirm the seven.** Reading each item's own word was what made the supertype overlaps visible: 'kindness is a' looked correct for a month because the class sentence was right, while the option set held a second true answer."
+ ]
+}

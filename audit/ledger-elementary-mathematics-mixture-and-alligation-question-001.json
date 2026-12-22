@@ -1,0 +1,68 @@
+{
+ "batch": 742,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/mixture-and-alligation/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 65 items with q.en/as, four options, correct and explanation.en/as. Every numeric item is a short computation on numbers in its stem",
+ "mode": "65-item mixture and alligation drill. Every numeric item recomputed with exact fractions, then two further checks that arithmetic alone cannot make: whether a ratio question offers a second option of the SAME value written in an unreduced form, and whether the Assamese carries English words or Latin units. One wrong key (Q22), 14 questions with a duplicate option value, one rule-A stem (Q38), four concept option sets untranslated and Rs/kg left in the Assamese",
+ "summary": {
+  "scanned": 65,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 15,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 16,
+  "factual_wrong": 1,
+  "structural_fixes": 15,
+  "total_corrections": 16,
+  "explanation_rewrites": 65,
+  "already_correct": 50,
+  "removed": 0,
+  "rebalanced": 13,
+  "blind_reaudit": "65/65 recomputed from the stem alone, and a fresh sample of 21 with seed 742 matched 21/21",
+  "gate": "PASS 65/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A17 B17 C16 D15, longest run 1",
+   "after": "A17 B16 C16 D16, longest run 1"
+  },
+  "removal": "65->65, 0 questions/options removed",
+  "parity": "Q35, Q36, Q58, Q59 concept options and the currency and weight units (Rs/kg to টকা/কেজি) translated",
+  "verified_rows": 65,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 65 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source"
+ },
+ "defects": [
+  {
+   "q": 22,
+   "kind": "wrong key, truncated",
+   "was": "90 litres at 33% water keyed to 29 litres",
+   "now": "100 litres at 33% gives exactly 33 litres and that option is keyed",
+   "why": "90 x 33 / 100 = 29.7, and the exact value was in no option"
+  },
+  {
+   "q": 38,
+   "kind": "answer printed in the stem (rule A)",
+   "was": "varieties at Rs 10, Rs 20 and Rs 30 in 1 : 1 : 1 keyed to Rs 20, which was printed in the stem",
+   "now": "varieties at Rs 12, Rs 20 and Rs 34, mean Rs 22",
+   "why": "rule A"
+  },
+  {
+   "q": "5-14, 41-46",
+   "kind": "two options with the same value",
+   "was": "every alligation-ratio question carried the keyed ratio twice - once reduced and once unreduced (1 : 2 against 5 : 10, 2 : 1 against 10 : 5, 3 : 1 against 15 : 5, 4 : 1 against 8 : 2 and 20 : 5, 5 : 3 against 10 : 6, 2 : 1 against 20 : 10, 1 : 1 against 10 : 10, 5 : 1 against 20 : 4, and 1 : 1 against 2 : 2 / 6 : 6 / 7 : 7 / 8 : 8)",
+   "now": "18 duplicate pairs replaced with genuinely wrong ratios and 13 more options reduced to lowest terms, so only one option in each question has the keyed value",
+   "why": "the unreduced form is arithmetically the same ratio, so the question had two or three correct answers"
+  }
+ ],
+ "notes": [
+  "**The big find is not a wrong key but a duplicate value**: every one of the fourteen alligation-ratio questions offered the correct ratio twice, once in lowest terms and once unreduced (5 : 10 beside 1 : 2). A student who simplified could pick either name and be marked wrong for a right answer. text-difference checks (crosscheck F) cannot see this because the two strings differ.",
+  "**One wrong key**: Q22 asked for 33% of 90 litres (29.7) and keyed the truncated 29, with 29.7 in no option. The stem now uses 100 litres, where 33% is exactly 33.",
+  "**Q38 was a rule-A hit**: the mean of Rs 10, Rs 20 and Rs 30 is Rs 20, and Rs 20 was printed in the stem. New prices keep the mean off the stem.",
+  "**Assamese repair**: four concept option sets were English only, and the currency and weight units were Latin (Rs 20/kg) inside Assamese sentences; they now read 20 টকা/কেজি. This is the check added after the 736-741 parity repair.",
+  "**The other 50 keys were exact**: mean prices of two and three varieties, percentage quantities of water and acid, milk from a ratio, and the two water-addition problems (20 litres and 20 litres).",
+  "**Explanations rebuilt to the 35-word standard.** At the owner's instruction every explanation now carries at least 35 words in English and at least 35 in Assamese (measured: English 46 to 101 words, median 62; Assamese 36 to 73, median 50), and each one names what the wrong options actually are - the leftover that is not water, the percentage read as litres, the reversed ratio, the unweighted average - instead of saying only that they are wrong. The checker is audit/exp_length.py."
+ ]
+}

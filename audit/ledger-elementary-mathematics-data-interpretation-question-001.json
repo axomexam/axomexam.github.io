@@ -1,0 +1,113 @@
+{
+ "batch": 737,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/data-interpretation/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 64 items with q.en/as, four options, correct and explanation.en/as. Numbers are read from the table printed inside each stem, so every item can be recomputed",
+ "mode": "64-item data-interpretation drill: ten five-day sales tables x (total, average, range, highest share), ten five-subject mark tables x (average, percentage), four chart-concept items. Each numeric item recomputed with exact Python fractions. 54 exact matches; 6 wrong keys where a mark average had been truncated to a whole number and the exact value was in no option; 4 percentage items where the key is the correct rounding of a non-terminating value",
+ "summary": {
+  "scanned": 64,
+  "wrong_key": 6,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 6,
+  "factual_wrong": 6,
+  "structural_fixes": 0,
+  "total_corrections": 6,
+  "explanation_rewrites": 64,
+  "already_correct": 58,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "64/64 recomputed from the table in each stem, and a fresh sample of 21 with seed 737 matched 21/21",
+  "gate": "PASS 64/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A16 B16 C16 D16, longest run 1",
+   "after": "A16 B16 C16 D16, longest run 1"
+  },
+  "removal": "64->64, 0 questions/options removed",
+  "parity": "4 option sets (Q60-Q63 chart concepts) were English-only and now carry Assamese glosses",
+  "verified_rows": 64,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 64 - correct, every value comes from the table in its own stem",
+  "unverified": "no claim rests on an outside source"
+ },
+ "defects": [
+  {
+   "q": 44,
+   "kind": "wrong key, truncated average",
+   "was": "marks 90, 85, 95, 80, 88 total 438; keyed 87 and the explanation printed 438 / 5 = 87",
+   "now": "option 87.6 is keyed; explanation shows 438 / 5 = 87.6",
+   "why": "438/5 = 87.6, not 87"
+  },
+  {
+   "q": 48,
+   "kind": "wrong key, truncated average",
+   "was": "total 352; keyed 70, explanation printed 352 / 5 = 70",
+   "now": "option 70.4 is keyed",
+   "why": "352/5 = 70.4"
+  },
+  {
+   "q": 50,
+   "kind": "wrong key, truncated average",
+   "was": "total 462; keyed 92, explanation printed 462 / 5 = 92",
+   "now": "option 92.4 is keyed",
+   "why": "462/5 = 92.4"
+  },
+  {
+   "q": 52,
+   "kind": "wrong key, truncated average",
+   "was": "total 288; keyed 57, explanation printed 288 / 5 = 57",
+   "now": "option 57.6 is keyed",
+   "why": "288/5 = 57.6"
+  },
+  {
+   "q": 54,
+   "kind": "wrong key, truncated average",
+   "was": "total 396; keyed 79, explanation printed 396 / 5 = 79",
+   "now": "option 79.2 is keyed",
+   "why": "396/5 = 79.2"
+  },
+  {
+   "q": 58,
+   "kind": "wrong key, truncated average",
+   "was": "total 449; keyed 89, explanation printed 449 / 5 = 89",
+   "now": "option 89.8 is keyed",
+   "why": "449/5 = 89.8"
+  }
+ ],
+ "rounded_keys": [
+  {
+   "q": 15,
+   "exact": "450/1700 x 100 = 26.4706%",
+   "key": "26.5%",
+   "note": "nearest option, no exact option offered; the explanation now prints 26.47% and names 26.5% as the nearest"
+  },
+  {
+   "q": 19,
+   "exact": "125/375 x 100 = 33.3333%",
+   "key": "33.3%",
+   "note": "nearest option"
+  },
+  {
+   "q": 23,
+   "exact": "220/860 x 100 = 25.5814%",
+   "key": "25.6%",
+   "note": "nearest option"
+  },
+  {
+   "q": 39,
+   "exact": "170/630 x 100 = 26.9841%",
+   "key": "27%",
+   "note": "nearest option"
+  }
+ ],
+ "notes": [
+  "**Six wrong keys, all the same fault**: a five-subject mark average divided by 5 was truncated to a whole number, and the explanation printed the truncation as an equality (438 / 5 = 87). The exact value was in no option. Each option now carries the exact decimal and is keyed.",
+  "**Four percentage keys are rounded, not exact**: 26.47%, 33.33%, 25.58% and 26.98% have no terminating option, and the keyed value is in each case the nearest option by a wide margin. The keys stay, but the explanations now print the exact share and then name the nearest option, so the working no longer claims an equality that is false.",
+  "**Ten sales tables and ten mark tables repeated the same six question shapes**, which made the arithmetic check cheap and complete: all 64 items were recomputed, not sampled.",
+  "**This batch and batch 736 have the same root cause** - a whole-number answer assumed where the true answer is fractional. Both were caught by comparing exact fractions against the option set instead of a rounded float."
+ ]
+}

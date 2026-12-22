@@ -3,7 +3,7 @@
     "id": "data-interpretation-001",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 120, Tue = 150, Wed = 180, Thu = 90, Fri = 210. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 120, Tue = 150, Wed = 180, Thu = 90, Fri = 210। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 120, মঙ্গল = 150, বুধ = 180, বৃহস্পতি = 90, শুক্ৰ = 210। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -25,15 +25,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 120 + 150 + 180 + 90 + 210 = 750.",
-      "as": "মুঠ = 120 + 150 + 180 + 90 + 210 = 750।"
+      "en": "Adding the five days: 120 + 150 + 180 + 90 + 210 = 750 units. The other options, 150 and 210, do not come out of this data, so the answer is 750.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 120 + 150 + 180 + 90 + 210 = 750 একক। আন বিকল্প 150 আৰু 210 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 750।"
     }
   },
   {
     "id": "data-interpretation-002",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 120, Tue = 150, Wed = 180, Thu = 90, Fri = 210. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 120, Tue = 150, Wed = 180, Thu = 90, Fri = 210। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 120, মঙ্গল = 150, বুধ = 180, বৃহস্পতি = 90, শুক্ৰ = 210। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -55,15 +55,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 750 / 5 = 150.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 750 / 5 = 150।"
+      "en": "The week total is 120 + 150 + 180 + 90 + 210 = 750, and the mean is 750 / 5 = 150 units a day. The other options, 750 and 210, do not come out of this data, so the answer is 150.",
+      "as": "সপ্তাহৰ মুঠ 120 + 150 + 180 + 90 + 210 = 750, আৰু গড় 750 / 5 = 150 একক প্ৰতিদিনে। আন বিকল্প 750 আৰু 210 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 150।"
     }
   },
   {
     "id": "data-interpretation-003",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 120, Tue = 150, Wed = 180, Thu = 90, Fri = 210. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 120, Tue = 150, Wed = 180, Thu = 90, Fri = 210। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 120, মঙ্গল = 150, বুধ = 180, বৃহস্পতি = 90, শুক্ৰ = 210। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -85,15 +85,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 210 - 90 = 120.",
-      "as": "পাৰ্থক্য = 210 - 90 = 120।"
+      "en": "The highest day is 210 and the lowest is 90, so the gap is 210 - 90 = 120 units. The other options, 300 and 210, do not come out of this data, so the answer is 120.",
+      "as": "সৰ্বোচ্চ দিন 210 আৰু সৰ্বনিম্ন 90, গতিকে পাৰ্থক্য 210 - 90 = 120 একক। আন বিকল্প 300 আৰু 210 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 120।"
     }
   },
   {
     "id": "data-interpretation-004",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 120, Tue = 150, Wed = 180, Thu = 90, Fri = 210. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 120, Tue = 150, Wed = 180, Thu = 90, Fri = 210। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 120, মঙ্গল = 150, বুধ = 180, বৃহস্পতি = 90, শুক্ৰ = 210। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -115,15 +115,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 210, total = 750, so the share = (210/750) x 100 = 28%.",
-      "as": "সৰ্বাধিক = 210, মুঠ = 750, গতিকে ভাগ = (210/750) x 100 = 28%।"
+      "en": "The highest day is 210 out of a total of 750, so the share is 210 / 750 x 100 = 28%, which is exactly the keyed option. The other options, 12% and 50%, are nowhere near this share, so the answer is 28%.",
+      "as": "সৰ্বোচ্চ দিন 210 আৰু মুঠ 750, গতিকে অংশ 210 / 750 x 100 = 28%, যি ঠিক তেওঁৰে নিৰ্ধাৰিত উত্তৰ। আন বিকল্প 12% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 28%।"
     }
   },
   {
     "id": "data-interpretation-005",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 200, Tue = 250, Wed = 300, Thu = 150, Fri = 350. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 200, Tue = 250, Wed = 300, Thu = 150, Fri = 350। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 200, মঙ্গল = 250, বুধ = 300, বৃহস্পতি = 150, শুক্ৰ = 350। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -145,15 +145,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 200 + 250 + 300 + 150 + 350 = 1250.",
-      "as": "মুঠ = 200 + 250 + 300 + 150 + 350 = 1250।"
+      "en": "Adding the five days: 200 + 250 + 300 + 150 + 350 = 1250 units. The other options, 250 and 350, do not come out of this data, so the answer is 1250.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 200 + 250 + 300 + 150 + 350 = 1250 একক। আন বিকল্প 250 আৰু 350 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 1250।"
     }
   },
   {
     "id": "data-interpretation-006",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 200, Tue = 250, Wed = 300, Thu = 150, Fri = 350. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 200, Tue = 250, Wed = 300, Thu = 150, Fri = 350। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 200, মঙ্গল = 250, বুধ = 300, বৃহস্পতি = 150, শুক্ৰ = 350। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -175,15 +175,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 1250 / 5 = 250.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 1250 / 5 = 250।"
+      "en": "The week total is 200 + 250 + 300 + 150 + 350 = 1250, and the mean is 1250 / 5 = 250 units a day. The other options, 1250 and 350, do not come out of this data, so the answer is 250.",
+      "as": "সপ্তাহৰ মুঠ 200 + 250 + 300 + 150 + 350 = 1250, আৰু গড় 1250 / 5 = 250 একক প্ৰতিদিনে। আন বিকল্প 1250 আৰু 350 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 250।"
     }
   },
   {
     "id": "data-interpretation-007",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 200, Tue = 250, Wed = 300, Thu = 150, Fri = 350. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 200, Tue = 250, Wed = 300, Thu = 150, Fri = 350। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 200, মঙ্গল = 250, বুধ = 300, বৃহস্পতি = 150, শুক্ৰ = 350। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -205,15 +205,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 350 - 150 = 200.",
-      "as": "পাৰ্থক্য = 350 - 150 = 200।"
+      "en": "The highest day is 350 and the lowest is 150, so the gap is 350 - 150 = 200 units. The other options, 500 and 350, do not come out of this data, so the answer is 200.",
+      "as": "সৰ্বোচ্চ দিন 350 আৰু সৰ্বনিম্ন 150, গতিকে পাৰ্থক্য 350 - 150 = 200 একক। আন বিকল্প 500 আৰু 350 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 200।"
     }
   },
   {
     "id": "data-interpretation-008",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 200, Tue = 250, Wed = 300, Thu = 150, Fri = 350. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 200, Tue = 250, Wed = 300, Thu = 150, Fri = 350। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 200, মঙ্গল = 250, বুধ = 300, বৃহস্পতি = 150, শুক্ৰ = 350। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -235,15 +235,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 350, total = 1250, so the share = (350/1250) x 100 = 28%.",
-      "as": "সৰ্বাধিক = 350, মুঠ = 1250, গতিকে ভাগ = (350/1250) x 100 = 28%।"
+      "en": "The highest day is 350 out of a total of 1250, so the share is 350 / 1250 x 100 = 28%, which is exactly the keyed option. The other options, 12% and 50%, are nowhere near this share, so the answer is 28%.",
+      "as": "সৰ্বোচ্চ দিন 350 আৰু মুঠ 1250, গতিকে অংশ 350 / 1250 x 100 = 28%, যি ঠিক তেওঁৰে নিৰ্ধাৰিত উত্তৰ। আন বিকল্প 12% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 28%।"
     }
   },
   {
     "id": "data-interpretation-009",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 80, Tue = 100, Wed = 120, Thu = 60, Fri = 140. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 80, Tue = 100, Wed = 120, Thu = 60, Fri = 140। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 80, মঙ্গল = 100, বুধ = 120, বৃহস্পতি = 60, শুক্ৰ = 140। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -265,15 +265,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 80 + 100 + 120 + 60 + 140 = 500.",
-      "as": "মুঠ = 80 + 100 + 120 + 60 + 140 = 500।"
+      "en": "Adding the five days: 80 + 100 + 120 + 60 + 140 = 500 units. The other options, 100 and 140, do not come out of this data, so the answer is 500.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 80 + 100 + 120 + 60 + 140 = 500 একক। আন বিকল্প 100 আৰু 140 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 500।"
     }
   },
   {
     "id": "data-interpretation-010",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 80, Tue = 100, Wed = 120, Thu = 60, Fri = 140. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 80, Tue = 100, Wed = 120, Thu = 60, Fri = 140। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 80, মঙ্গল = 100, বুধ = 120, বৃহস্পতি = 60, শুক্ৰ = 140। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -295,15 +295,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 500 / 5 = 100.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 500 / 5 = 100।"
+      "en": "The week total is 80 + 100 + 120 + 60 + 140 = 500, and the mean is 500 / 5 = 100 units a day. The other options, 500 and 140, do not come out of this data, so the answer is 100.",
+      "as": "সপ্তাহৰ মুঠ 80 + 100 + 120 + 60 + 140 = 500, আৰু গড় 500 / 5 = 100 একক প্ৰতিদিনে। আন বিকল্প 500 আৰু 140 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 100।"
     }
   },
   {
     "id": "data-interpretation-011",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 80, Tue = 100, Wed = 120, Thu = 60, Fri = 140. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 80, Tue = 100, Wed = 120, Thu = 60, Fri = 140। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 80, মঙ্গল = 100, বুধ = 120, বৃহস্পতি = 60, শুক্ৰ = 140। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -325,15 +325,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 140 - 60 = 80.",
-      "as": "পাৰ্থক্য = 140 - 60 = 80।"
+      "en": "The highest day is 140 and the lowest is 60, so the gap is 140 - 60 = 80 units. The other options, 200 and 140, do not come out of this data, so the answer is 80.",
+      "as": "সৰ্বোচ্চ দিন 140 আৰু সৰ্বনিম্ন 60, গতিকে পাৰ্থক্য 140 - 60 = 80 একক। আন বিকল্প 200 আৰু 140 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 80।"
     }
   },
   {
     "id": "data-interpretation-012",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 80, Tue = 100, Wed = 120, Thu = 60, Fri = 140. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 80, Tue = 100, Wed = 120, Thu = 60, Fri = 140। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 80, মঙ্গল = 100, বুধ = 120, বৃহস্পতি = 60, শুক্ৰ = 140। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -355,15 +355,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 140, total = 500, so the share = (140/500) x 100 = 28%.",
-      "as": "সৰ্বাধিক = 140, মুঠ = 500, গতিকে ভাগ = (140/500) x 100 = 28%।"
+      "en": "The highest day is 140 out of a total of 500, so the share is 140 / 500 x 100 = 28%, which is exactly the keyed option. The other options, 12% and 50%, are nowhere near this share, so the answer is 28%.",
+      "as": "সৰ্বোচ্চ দিন 140 আৰু মুঠ 500, গতিকে অংশ 140 / 500 x 100 = 28%, যি ঠিক তেওঁৰে নিৰ্ধাৰিত উত্তৰ। আন বিকল্প 12% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 28%।"
     }
   },
   {
     "id": "data-interpretation-013",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 300, Tue = 350, Wed = 400, Thu = 200, Fri = 450. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 300, Tue = 350, Wed = 400, Thu = 200, Fri = 450। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 300, মঙ্গল = 350, বুধ = 400, বৃহস্পতি = 200, শুক্ৰ = 450। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -385,15 +385,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 300 + 350 + 400 + 200 + 450 = 1700.",
-      "as": "মুঠ = 300 + 350 + 400 + 200 + 450 = 1700।"
+      "en": "Adding the five days: 300 + 350 + 400 + 200 + 450 = 1700 units. The other options, 340 and 450, do not come out of this data, so the answer is 1700.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 300 + 350 + 400 + 200 + 450 = 1700 একক। আন বিকল্প 340 আৰু 450 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 1700।"
     }
   },
   {
     "id": "data-interpretation-014",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 300, Tue = 350, Wed = 400, Thu = 200, Fri = 450. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 300, Tue = 350, Wed = 400, Thu = 200, Fri = 450। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 300, মঙ্গল = 350, বুধ = 400, বৃহস্পতি = 200, শুক্ৰ = 450। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -415,15 +415,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 1700 / 5 = 340.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 1700 / 5 = 340।"
+      "en": "The week total is 300 + 350 + 400 + 200 + 450 = 1700, and the mean is 1700 / 5 = 340 units a day. The other options, 1700 and 450, do not come out of this data, so the answer is 340.",
+      "as": "সপ্তাহৰ মুঠ 300 + 350 + 400 + 200 + 450 = 1700, আৰু গড় 1700 / 5 = 340 একক প্ৰতিদিনে। আন বিকল্প 1700 আৰু 450 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 340।"
     }
   },
   {
     "id": "data-interpretation-015",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 300, Tue = 350, Wed = 400, Thu = 200, Fri = 450. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 300, Tue = 350, Wed = 400, Thu = 200, Fri = 450। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 300, মঙ্গল = 350, বুধ = 400, বৃহস্পতি = 200, শুক্ৰ = 450। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -445,15 +445,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 450 - 200 = 250.",
-      "as": "পাৰ্থক্য = 450 - 200 = 250।"
+      "en": "The highest day is 450 and the lowest is 200, so the gap is 450 - 200 = 250 units. The other options, 650 and 450, do not come out of this data, so the answer is 250.",
+      "as": "সৰ্বোচ্চ দিন 450 আৰু সৰ্বনিম্ন 200, গতিকে পাৰ্থক্য 450 - 200 = 250 একক। আন বিকল্প 650 আৰু 450 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 250।"
     }
   },
   {
     "id": "data-interpretation-016",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 300, Tue = 350, Wed = 400, Thu = 200, Fri = 450. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 300, Tue = 350, Wed = 400, Thu = 200, Fri = 450। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 300, মঙ্গল = 350, বুধ = 400, বৃহস্পতি = 200, শুক্ৰ = 450। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -475,15 +475,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 450, total = 1700, so the share = (450/1700) x 100 = 26.5%.",
-      "as": "সৰ্বাধিক = 450, মুঠ = 1700, গতিকে ভাগ = (450/1700) x 100 = 26.5%।"
+      "en": "The highest day is 450 out of a total of 1700, so the share is 450 / 1700 x 100 = 26.47%, and the nearest option to it is 26.5%. The other options, 11.8% and 50%, are nowhere near this share, so the answer is 26.5%.",
+      "as": "সৰ্বোচ্চ দিন 450 আৰু মুঠ 1700, গতিকে অংশ 450 / 1700 x 100 = 26.47%, আৰু ইয়াৰ আটাইতকৈ ওচৰৰ বিকল্প 26.5%। আন বিকল্প 11.8% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 26.5%।"
     }
   },
   {
     "id": "data-interpretation-017",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 50, Tue = 75, Wed = 100, Thu = 25, Fri = 125. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 50, Tue = 75, Wed = 100, Thu = 25, Fri = 125। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 50, মঙ্গল = 75, বুধ = 100, বৃহস্পতি = 25, শুক্ৰ = 125। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -505,15 +505,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 50 + 75 + 100 + 25 + 125 = 375.",
-      "as": "মুঠ = 50 + 75 + 100 + 25 + 125 = 375।"
+      "en": "Adding the five days: 50 + 75 + 100 + 25 + 125 = 375 units. The other options, 75 and 125, do not come out of this data, so the answer is 375.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 50 + 75 + 100 + 25 + 125 = 375 একক। আন বিকল্প 75 আৰু 125 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 375।"
     }
   },
   {
     "id": "data-interpretation-018",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 50, Tue = 75, Wed = 100, Thu = 25, Fri = 125. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 50, Tue = 75, Wed = 100, Thu = 25, Fri = 125। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 50, মঙ্গল = 75, বুধ = 100, বৃহস্পতি = 25, শুক্ৰ = 125। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -535,15 +535,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 375 / 5 = 75.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 375 / 5 = 75।"
+      "en": "The week total is 50 + 75 + 100 + 25 + 125 = 375, and the mean is 375 / 5 = 75 units a day. The other options, 375 and 125, do not come out of this data, so the answer is 75.",
+      "as": "সপ্তাহৰ মুঠ 50 + 75 + 100 + 25 + 125 = 375, আৰু গড় 375 / 5 = 75 একক প্ৰতিদিনে। আন বিকল্প 375 আৰু 125 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 75।"
     }
   },
   {
     "id": "data-interpretation-019",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 50, Tue = 75, Wed = 100, Thu = 25, Fri = 125. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 50, Tue = 75, Wed = 100, Thu = 25, Fri = 125। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 50, মঙ্গল = 75, বুধ = 100, বৃহস্পতি = 25, শুক্ৰ = 125। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -565,15 +565,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 125 - 25 = 100.",
-      "as": "পাৰ্থক্য = 125 - 25 = 100।"
+      "en": "The highest day is 125 and the lowest is 25, so the gap is 125 - 25 = 100 units. The other options, 150 and 125, do not come out of this data, so the answer is 100.",
+      "as": "সৰ্বোচ্চ দিন 125 আৰু সৰ্বনিম্ন 25, গতিকে পাৰ্থক্য 125 - 25 = 100 একক। আন বিকল্প 150 আৰু 125 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 100।"
     }
   },
   {
     "id": "data-interpretation-020",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 50, Tue = 75, Wed = 100, Thu = 25, Fri = 125. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 50, Tue = 75, Wed = 100, Thu = 25, Fri = 125। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 50, মঙ্গল = 75, বুধ = 100, বৃহস্পতি = 25, শুক্ৰ = 125। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -595,15 +595,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 125, total = 375, so the share = (125/375) x 100 = 33.3%.",
-      "as": "সৰ্বাধিক = 125, মুঠ = 375, গতিকে ভাগ = (125/375) x 100 = 33.3%।"
+      "en": "The highest day is 125 out of a total of 375, so the share is 125 / 375 x 100 = 33.33%, and the nearest option to it is 33.3%. The other options, 6.7% and 50%, are nowhere near this share, so the answer is 33.3%.",
+      "as": "সৰ্বোচ্চ দিন 125 আৰু মুঠ 375, গতিকে অংশ 125 / 375 x 100 = 33.33%, আৰু ইয়াৰ আটাইতকৈ ওচৰৰ বিকল্প 33.3%। আন বিকল্প 6.7% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 33.3%।"
     }
   },
   {
     "id": "data-interpretation-021",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 160, Tue = 180, Wed = 200, Thu = 100, Fri = 220. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 160, Tue = 180, Wed = 200, Thu = 100, Fri = 220। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 160, মঙ্গল = 180, বুধ = 200, বৃহস্পতি = 100, শুক্ৰ = 220। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -625,15 +625,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 160 + 180 + 200 + 100 + 220 = 860.",
-      "as": "মুঠ = 160 + 180 + 200 + 100 + 220 = 860।"
+      "en": "Adding the five days: 160 + 180 + 200 + 100 + 220 = 860 units. The other options, 172 and 220, do not come out of this data, so the answer is 860.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 160 + 180 + 200 + 100 + 220 = 860 একক। আন বিকল্প 172 আৰু 220 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 860।"
     }
   },
   {
     "id": "data-interpretation-022",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 160, Tue = 180, Wed = 200, Thu = 100, Fri = 220. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 160, Tue = 180, Wed = 200, Thu = 100, Fri = 220। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 160, মঙ্গল = 180, বুধ = 200, বৃহস্পতি = 100, শুক্ৰ = 220। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -655,15 +655,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 860 / 5 = 172.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 860 / 5 = 172।"
+      "en": "The week total is 160 + 180 + 200 + 100 + 220 = 860, and the mean is 860 / 5 = 172 units a day. The other options, 860 and 220, do not come out of this data, so the answer is 172.",
+      "as": "সপ্তাহৰ মুঠ 160 + 180 + 200 + 100 + 220 = 860, আৰু গড় 860 / 5 = 172 একক প্ৰতিদিনে। আন বিকল্প 860 আৰু 220 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 172।"
     }
   },
   {
     "id": "data-interpretation-023",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 160, Tue = 180, Wed = 200, Thu = 100, Fri = 220. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 160, Tue = 180, Wed = 200, Thu = 100, Fri = 220। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 160, মঙ্গল = 180, বুধ = 200, বৃহস্পতি = 100, শুক্ৰ = 220। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -685,15 +685,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 220 - 100 = 120.",
-      "as": "পাৰ্থক্য = 220 - 100 = 120।"
+      "en": "The highest day is 220 and the lowest is 100, so the gap is 220 - 100 = 120 units. The other options, 320 and 220, do not come out of this data, so the answer is 120.",
+      "as": "সৰ্বোচ্চ দিন 220 আৰু সৰ্বনিম্ন 100, গতিকে পাৰ্থক্য 220 - 100 = 120 একক। আন বিকল্প 320 আৰু 220 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 120।"
     }
   },
   {
     "id": "data-interpretation-024",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 160, Tue = 180, Wed = 200, Thu = 100, Fri = 220. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 160, Tue = 180, Wed = 200, Thu = 100, Fri = 220। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 160, মঙ্গল = 180, বুধ = 200, বৃহস্পতি = 100, শুক্ৰ = 220। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -715,15 +715,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 220, total = 860, so the share = (220/860) x 100 = 25.6%.",
-      "as": "সৰ্বাধিক = 220, মুঠ = 860, গতিকে ভাগ = (220/860) x 100 = 25.6%।"
+      "en": "The highest day is 220 out of a total of 860, so the share is 220 / 860 x 100 = 25.58%, and the nearest option to it is 25.6%. The other options, 11.6% and 50%, are nowhere near this share, so the answer is 25.6%.",
+      "as": "সৰ্বোচ্চ দিন 220 আৰু মুঠ 860, গতিকে অংশ 220 / 860 x 100 = 25.58%, আৰু ইয়াৰ আটাইতকৈ ওচৰৰ বিকল্প 25.6%। আন বিকল্প 11.6% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 25.6%।"
     }
   },
   {
     "id": "data-interpretation-025",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 90, Tue = 120, Wed = 150, Thu = 60, Fri = 180. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 90, Tue = 120, Wed = 150, Thu = 60, Fri = 180। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 90, মঙ্গল = 120, বুধ = 150, বৃহস্পতি = 60, শুক্ৰ = 180। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -745,15 +745,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 90 + 120 + 150 + 60 + 180 = 600.",
-      "as": "মুঠ = 90 + 120 + 150 + 60 + 180 = 600।"
+      "en": "Adding the five days: 90 + 120 + 150 + 60 + 180 = 600 units. The other options, 120 and 180, do not come out of this data, so the answer is 600.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 90 + 120 + 150 + 60 + 180 = 600 একক। আন বিকল্প 120 আৰু 180 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 600।"
     }
   },
   {
     "id": "data-interpretation-026",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 90, Tue = 120, Wed = 150, Thu = 60, Fri = 180. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 90, Tue = 120, Wed = 150, Thu = 60, Fri = 180। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 90, মঙ্গল = 120, বুধ = 150, বৃহস্পতি = 60, শুক্ৰ = 180। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -775,15 +775,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 600 / 5 = 120.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 600 / 5 = 120।"
+      "en": "The week total is 90 + 120 + 150 + 60 + 180 = 600, and the mean is 600 / 5 = 120 units a day. The other options, 600 and 180, do not come out of this data, so the answer is 120.",
+      "as": "সপ্তাহৰ মুঠ 90 + 120 + 150 + 60 + 180 = 600, আৰু গড় 600 / 5 = 120 একক প্ৰতিদিনে। আন বিকল্প 600 আৰু 180 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 120।"
     }
   },
   {
     "id": "data-interpretation-027",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 90, Tue = 120, Wed = 150, Thu = 60, Fri = 180. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 90, Tue = 120, Wed = 150, Thu = 60, Fri = 180। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 90, মঙ্গল = 120, বুধ = 150, বৃহস্পতি = 60, শুক্ৰ = 180। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -805,15 +805,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 180 - 60 = 120.",
-      "as": "পাৰ্থক্য = 180 - 60 = 120।"
+      "en": "The highest day is 180 and the lowest is 60, so the gap is 180 - 60 = 120 units. The other options, 240 and 180, do not come out of this data, so the answer is 120.",
+      "as": "সৰ্বোচ্চ দিন 180 আৰু সৰ্বনিম্ন 60, গতিকে পাৰ্থক্য 180 - 60 = 120 একক। আন বিকল্প 240 আৰু 180 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 120।"
     }
   },
   {
     "id": "data-interpretation-028",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 90, Tue = 120, Wed = 150, Thu = 60, Fri = 180. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 90, Tue = 120, Wed = 150, Thu = 60, Fri = 180। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 90, মঙ্গল = 120, বুধ = 150, বৃহস্পতি = 60, শুক্ৰ = 180। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -835,15 +835,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 180, total = 600, so the share = (180/600) x 100 = 30%.",
-      "as": "সৰ্বাধিক = 180, মুঠ = 600, গতিকে ভাগ = (180/600) x 100 = 30%।"
+      "en": "The highest day is 180 out of a total of 600, so the share is 180 / 600 x 100 = 30%, which is exactly the keyed option. The other options, 10% and 50%, are nowhere near this share, so the answer is 30%.",
+      "as": "সৰ্বোচ্চ দিন 180 আৰু মুঠ 600, গতিকে অংশ 180 / 600 x 100 = 30%, যি ঠিক তেওঁৰে নিৰ্ধাৰিত উত্তৰ। আন বিকল্প 10% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 30%।"
     }
   },
   {
     "id": "data-interpretation-029",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 400, Tue = 500, Wed = 600, Thu = 300, Fri = 700. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 400, Tue = 500, Wed = 600, Thu = 300, Fri = 700। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 400, মঙ্গল = 500, বুধ = 600, বৃহস্পতি = 300, শুক্ৰ = 700। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -865,15 +865,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 400 + 500 + 600 + 300 + 700 = 2500.",
-      "as": "মুঠ = 400 + 500 + 600 + 300 + 700 = 2500।"
+      "en": "Adding the five days: 400 + 500 + 600 + 300 + 700 = 2500 units. The other options, 500 and 700, do not come out of this data, so the answer is 2500.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 400 + 500 + 600 + 300 + 700 = 2500 একক। আন বিকল্প 500 আৰু 700 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 2500।"
     }
   },
   {
     "id": "data-interpretation-030",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 400, Tue = 500, Wed = 600, Thu = 300, Fri = 700. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 400, Tue = 500, Wed = 600, Thu = 300, Fri = 700। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 400, মঙ্গল = 500, বুধ = 600, বৃহস্পতি = 300, শুক্ৰ = 700। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -895,15 +895,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 2500 / 5 = 500.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 2500 / 5 = 500।"
+      "en": "The week total is 400 + 500 + 600 + 300 + 700 = 2500, and the mean is 2500 / 5 = 500 units a day. The other options, 2500 and 700, do not come out of this data, so the answer is 500.",
+      "as": "সপ্তাহৰ মুঠ 400 + 500 + 600 + 300 + 700 = 2500, আৰু গড় 2500 / 5 = 500 একক প্ৰতিদিনে। আন বিকল্প 2500 আৰু 700 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 500।"
     }
   },
   {
     "id": "data-interpretation-031",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 400, Tue = 500, Wed = 600, Thu = 300, Fri = 700. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 400, Tue = 500, Wed = 600, Thu = 300, Fri = 700। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 400, মঙ্গল = 500, বুধ = 600, বৃহস্পতি = 300, শুক্ৰ = 700। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -925,15 +925,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 700 - 300 = 400.",
-      "as": "পাৰ্থক্য = 700 - 300 = 400।"
+      "en": "The highest day is 700 and the lowest is 300, so the gap is 700 - 300 = 400 units. The other options, 1000 and 700, do not come out of this data, so the answer is 400.",
+      "as": "সৰ্বোচ্চ দিন 700 আৰু সৰ্বনিম্ন 300, গতিকে পাৰ্থক্য 700 - 300 = 400 একক। আন বিকল্প 1000 আৰু 700 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 400।"
     }
   },
   {
     "id": "data-interpretation-032",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 400, Tue = 500, Wed = 600, Thu = 300, Fri = 700. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 400, Tue = 500, Wed = 600, Thu = 300, Fri = 700। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 400, মঙ্গল = 500, বুধ = 600, বৃহস্পতি = 300, শুক্ৰ = 700। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -955,15 +955,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 700, total = 2500, so the share = (700/2500) x 100 = 28%.",
-      "as": "সৰ্বাধিক = 700, মুঠ = 2500, গতিকে ভাগ = (700/2500) x 100 = 28%।"
+      "en": "The highest day is 700 out of a total of 2500, so the share is 700 / 2500 x 100 = 28%, which is exactly the keyed option. The other options, 12% and 50%, are nowhere near this share, so the answer is 28%.",
+      "as": "সৰ্বোচ্চ দিন 700 আৰু মুঠ 2500, গতিকে অংশ 700 / 2500 x 100 = 28%, যি ঠিক তেওঁৰে নিৰ্ধাৰিত উত্তৰ। আন বিকল্প 12% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 28%।"
     }
   },
   {
     "id": "data-interpretation-033",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 240, Tue = 300, Wed = 360, Thu = 180, Fri = 420. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 240, Tue = 300, Wed = 360, Thu = 180, Fri = 420। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 240, মঙ্গল = 300, বুধ = 360, বৃহস্পতি = 180, শুক্ৰ = 420। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -985,15 +985,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 240 + 300 + 360 + 180 + 420 = 1500.",
-      "as": "মুঠ = 240 + 300 + 360 + 180 + 420 = 1500।"
+      "en": "Adding the five days: 240 + 300 + 360 + 180 + 420 = 1500 units. The other options, 300 and 420, do not come out of this data, so the answer is 1500.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 240 + 300 + 360 + 180 + 420 = 1500 একক। আন বিকল্প 300 আৰু 420 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 1500।"
     }
   },
   {
     "id": "data-interpretation-034",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 240, Tue = 300, Wed = 360, Thu = 180, Fri = 420. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 240, Tue = 300, Wed = 360, Thu = 180, Fri = 420। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 240, মঙ্গল = 300, বুধ = 360, বৃহস্পতি = 180, শুক্ৰ = 420। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -1015,15 +1015,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 1500 / 5 = 300.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 1500 / 5 = 300।"
+      "en": "The week total is 240 + 300 + 360 + 180 + 420 = 1500, and the mean is 1500 / 5 = 300 units a day. The other options, 1500 and 420, do not come out of this data, so the answer is 300.",
+      "as": "সপ্তাহৰ মুঠ 240 + 300 + 360 + 180 + 420 = 1500, আৰু গড় 1500 / 5 = 300 একক প্ৰতিদিনে। আন বিকল্প 1500 আৰু 420 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 300।"
     }
   },
   {
     "id": "data-interpretation-035",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 240, Tue = 300, Wed = 360, Thu = 180, Fri = 420. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 240, Tue = 300, Wed = 360, Thu = 180, Fri = 420। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 240, মঙ্গল = 300, বুধ = 360, বৃহস্পতি = 180, শুক্ৰ = 420। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -1045,15 +1045,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 420 - 180 = 240.",
-      "as": "পাৰ্থক্য = 420 - 180 = 240।"
+      "en": "The highest day is 420 and the lowest is 180, so the gap is 420 - 180 = 240 units. The other options, 600 and 420, do not come out of this data, so the answer is 240.",
+      "as": "সৰ্বোচ্চ দিন 420 আৰু সৰ্বনিম্ন 180, গতিকে পাৰ্থক্য 420 - 180 = 240 একক। আন বিকল্প 600 আৰু 420 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 240।"
     }
   },
   {
     "id": "data-interpretation-036",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 240, Tue = 300, Wed = 360, Thu = 180, Fri = 420. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 240, Tue = 300, Wed = 360, Thu = 180, Fri = 420। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 240, মঙ্গল = 300, বুধ = 360, বৃহস্পতি = 180, শুক্ৰ = 420। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -1075,15 +1075,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 420, total = 1500, so the share = (420/1500) x 100 = 28%.",
-      "as": "সৰ্বাধিক = 420, মুঠ = 1500, গতিকে ভাগ = (420/1500) x 100 = 28%।"
+      "en": "The highest day is 420 out of a total of 1500, so the share is 420 / 1500 x 100 = 28%, which is exactly the keyed option. The other options, 12% and 50%, are nowhere near this share, so the answer is 28%.",
+      "as": "সৰ্বোচ্চ দিন 420 আৰু মুঠ 1500, গতিকে অংশ 420 / 1500 x 100 = 28%, যি ঠিক তেওঁৰে নিৰ্ধাৰিত উত্তৰ। আন বিকল্প 12% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 28%।"
     }
   },
   {
     "id": "data-interpretation-037",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 110, Tue = 130, Wed = 150, Thu = 70, Fri = 170. The total units sold is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 110, Tue = 130, Wed = 150, Thu = 70, Fri = 170। মুঠ বিক্ৰী হোৱা একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 110, মঙ্গল = 130, বুধ = 150, বৃহস্পতি = 70, শুক্ৰ = 170। মুঠ বিক্ৰী হোৱা একক —"
     },
     "options": [
       {
@@ -1105,15 +1105,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 110 + 130 + 150 + 70 + 170 = 630.",
-      "as": "মুঠ = 110 + 130 + 150 + 70 + 170 = 630।"
+      "en": "Adding the five days: 110 + 130 + 150 + 70 + 170 = 630 units. The other options, 126 and 170, do not come out of this data, so the answer is 630.",
+      "as": "পাঁচোটা দিনৰ যোগফল: 110 + 130 + 150 + 70 + 170 = 630 একক। আন বিকল্প 126 আৰু 170 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 630।"
     }
   },
   {
     "id": "data-interpretation-038",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 110, Tue = 130, Wed = 150, Thu = 70, Fri = 170. The average units sold per day is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 110, Tue = 130, Wed = 150, Thu = 70, Fri = 170। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 110, মঙ্গল = 130, বুধ = 150, বৃহস্পতি = 70, শুক্ৰ = 170। প্ৰতিদিনে বিক্ৰী হোৱা গড় একক —"
     },
     "options": [
       {
@@ -1135,15 +1135,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Average = total / number of days = 630 / 5 = 126.",
-      "as": "গড় = মুঠ / দিনৰ সংখ্যা = 630 / 5 = 126।"
+      "en": "The week total is 110 + 130 + 150 + 70 + 170 = 630, and the mean is 630 / 5 = 126 units a day. The other options, 630 and 170, do not come out of this data, so the answer is 126.",
+      "as": "সপ্তাহৰ মুঠ 110 + 130 + 150 + 70 + 170 = 630, আৰু গড় 630 / 5 = 126 একক প্ৰতিদিনে। আন বিকল্প 630 আৰু 170 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 126।"
     }
   },
   {
     "id": "data-interpretation-039",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 110, Tue = 130, Wed = 150, Thu = 70, Fri = 170. The difference between the highest and the lowest day's sales is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 110, Tue = 130, Wed = 150, Thu = 70, Fri = 170। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 110, মঙ্গল = 130, বুধ = 150, বৃহস্পতি = 70, শুক্ৰ = 170। সৰ্বাধিক আৰু সৰ্বনিম্ন দিনৰ বিক্ৰীৰ পাৰ্থক্য —"
     },
     "options": [
       {
@@ -1165,15 +1165,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Difference = 170 - 70 = 100.",
-      "as": "পাৰ্থক্য = 170 - 70 = 100।"
+      "en": "The highest day is 170 and the lowest is 70, so the gap is 170 - 70 = 100 units. The other options, 240 and 170, do not come out of this data, so the answer is 100.",
+      "as": "সৰ্বোচ্চ দিন 170 আৰু সৰ্বনিম্ন 70, গতিকে পাৰ্থক্য 170 - 70 = 100 একক। আন বিকল্প 240 আৰু 170 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 100।"
     }
   },
   {
     "id": "data-interpretation-040",
     "q": {
       "en": "A shop sold the following units of a product: Mon = 110, Tue = 130, Wed = 150, Thu = 70, Fri = 170. The highest day's sales as a percentage of the weekly total is —",
-      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: Mon = 110, Tue = 130, Wed = 150, Thu = 70, Fri = 170। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
+      "as": "এখন দোকানে এটা সামগ্ৰীৰ তলত দিয়া একক বিক্ৰী কৰিলে: সোম = 110, মঙ্গল = 130, বুধ = 150, বৃহস্পতি = 70, শুক্ৰ = 170। সৰ্বাধিক দিনৰ বিক্ৰী সাপ্তাহিক মুঠৰ শতাংশ হিচাপে —"
     },
     "options": [
       {
@@ -1195,15 +1195,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Highest = 170, total = 630, so the share = (170/630) x 100 = 27%.",
-      "as": "সৰ্বাধিক = 170, মুঠ = 630, গতিকে ভাগ = (170/630) x 100 = 27%।"
+      "en": "The highest day is 170 out of a total of 630, so the share is 170 / 630 x 100 = 26.98%, and the nearest option to it is 27%. The other options, 11.1% and 50%, are nowhere near this share, so the answer is 27%.",
+      "as": "সৰ্বোচ্চ দিন 170 আৰু মুঠ 630, গতিকে অংশ 170 / 630 x 100 = 26.98%, আৰু ইয়াৰ আটাইতকৈ ওচৰৰ বিকল্প 27%। আন বিকল্প 11.1% আৰু 50% এই অংশৰ ওচৰত নহয়, গতিকে উত্তৰটো 27%।"
     }
   },
   {
     "id": "data-interpretation-041",
     "q": {
       "en": "A student scored 80, 70, 90, 60, 75 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 80, 70, 90, 60, 75 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 80, 70, 90, 60, 75 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
@@ -1225,15 +1225,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Average = total / 5 = 375 / 5 = 75.",
-      "as": "গড় = মুঠ / 5 = 375 / 5 = 75।"
+      "en": "The five marks add up to 80 + 70 + 90 + 60 + 75 = 375, and the average is 375 / 5 = 75. The other options, 375 and 90, do not come out of this data, so the answer is 75.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 80 + 70 + 90 + 60 + 75 = 375 হয়, আৰু গড় 375 / 5 = 75। আন বিকল্প 375 আৰু 90 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 75।"
     }
   },
   {
     "id": "data-interpretation-042",
     "q": {
       "en": "A student scored 80, 70, 90, 60, 75 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 80, 70, 90, 60, 75 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 80, 70, 90, 60, 75 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1255,15 +1255,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Percentage = (375 / 500) x 100 = 75%.",
-      "as": "শতাংশ = (375 / 500) x 100 = 75%।"
+      "en": "The five marks add up to 80 + 70 + 90 + 60 + 75 = 375 out of 500, so the percentage is 375 / 500 x 100 = 75%. The other options, 375% and 50%, do not come out of this data, so the answer is 75%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 80 + 70 + 90 + 60 + 75 = 375, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 375 / 500 x 100 = 75%। আন বিকল্প 375% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 75%।"
     }
   },
   {
     "id": "data-interpretation-043",
     "q": {
       "en": "A student scored 65, 75, 85, 55, 70 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 65, 75, 85, 55, 70 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 65, 75, 85, 55, 70 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
@@ -1285,15 +1285,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Average = total / 5 = 350 / 5 = 70.",
-      "as": "গড় = মুঠ / 5 = 350 / 5 = 70।"
+      "en": "The five marks add up to 65 + 75 + 85 + 55 + 70 = 350, and the average is 350 / 5 = 70. The other options, 350 and 85, do not come out of this data, so the answer is 70.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 65 + 75 + 85 + 55 + 70 = 350 হয়, আৰু গড় 350 / 5 = 70। আন বিকল্প 350 আৰু 85 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 70।"
     }
   },
   {
     "id": "data-interpretation-044",
     "q": {
       "en": "A student scored 65, 75, 85, 55, 70 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 65, 75, 85, 55, 70 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 65, 75, 85, 55, 70 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1315,20 +1315,20 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Percentage = (350 / 500) x 100 = 70%.",
-      "as": "শতাংশ = (350 / 500) x 100 = 70%।"
+      "en": "The five marks add up to 65 + 75 + 85 + 55 + 70 = 350 out of 500, so the percentage is 350 / 500 x 100 = 70%. The other options, 350% and 50%, do not come out of this data, so the answer is 70%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 65 + 75 + 85 + 55 + 70 = 350, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 350 / 500 x 100 = 70%। আন বিকল্প 350% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 70%।"
     }
   },
   {
     "id": "data-interpretation-045",
     "q": {
       "en": "A student scored 90, 85, 95, 80, 88 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 90, 85, 95, 80, 88 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 90, 85, 95, 80, 88 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
-        "en": "87",
-        "as": "87"
+        "en": "87.6",
+        "as": "87.6"
       },
       {
         "en": "438",
@@ -1345,15 +1345,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Average = total / 5 = 438 / 5 = 87.",
-      "as": "গড় = মুঠ / 5 = 438 / 5 = 87।"
+      "en": "The five marks add up to 90 + 85 + 95 + 80 + 88 = 438, and the average is 438 / 5 = 87.6. The other options, 438 and 95, do not come out of this data, so the answer is 87.6.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 90 + 85 + 95 + 80 + 88 = 438 হয়, আৰু গড় 438 / 5 = 87.6। আন বিকল্প 438 আৰু 95 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 87.6।"
     }
   },
   {
     "id": "data-interpretation-046",
     "q": {
       "en": "A student scored 90, 85, 95, 80, 88 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 90, 85, 95, 80, 88 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 90, 85, 95, 80, 88 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1375,15 +1375,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Percentage = (438 / 500) x 100 = 87.6%.",
-      "as": "শতাংশ = (438 / 500) x 100 = 87.6%।"
+      "en": "The five marks add up to 90 + 85 + 95 + 80 + 88 = 438 out of 500, so the percentage is 438 / 500 x 100 = 87.6%. The other options, 438% and 50%, do not come out of this data, so the answer is 87.6%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 90 + 85 + 95 + 80 + 88 = 438, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 438 / 500 x 100 = 87.6%। আন বিকল্প 438% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 87.6%।"
     }
   },
   {
     "id": "data-interpretation-047",
     "q": {
       "en": "A student scored 40, 55, 60, 35, 50 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 40, 55, 60, 35, 50 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 40, 55, 60, 35, 50 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
@@ -1405,15 +1405,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Average = total / 5 = 240 / 5 = 48.",
-      "as": "গড় = মুঠ / 5 = 240 / 5 = 48।"
+      "en": "The five marks add up to 40 + 55 + 60 + 35 + 50 = 240, and the average is 240 / 5 = 48. The other options, 240 and 60, do not come out of this data, so the answer is 48.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 40 + 55 + 60 + 35 + 50 = 240 হয়, আৰু গড় 240 / 5 = 48। আন বিকল্প 240 আৰু 60 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 48।"
     }
   },
   {
     "id": "data-interpretation-048",
     "q": {
       "en": "A student scored 40, 55, 60, 35, 50 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 40, 55, 60, 35, 50 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 40, 55, 60, 35, 50 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1435,20 +1435,20 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Percentage = (240 / 500) x 100 = 48%.",
-      "as": "শতাংশ = (240 / 500) x 100 = 48%।"
+      "en": "The five marks add up to 40 + 55 + 60 + 35 + 50 = 240 out of 500, so the percentage is 240 / 500 x 100 = 48%. The other options, 240% and 50%, do not come out of this data, so the answer is 48%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 40 + 55 + 60 + 35 + 50 = 240, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 240 / 500 x 100 = 48%। আন বিকল্প 240% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 48%।"
     }
   },
   {
     "id": "data-interpretation-049",
     "q": {
       "en": "A student scored 72, 68, 78, 64, 70 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 72, 68, 78, 64, 70 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 72, 68, 78, 64, 70 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
-        "en": "70",
-        "as": "70"
+        "en": "70.4",
+        "as": "70.4"
       },
       {
         "en": "352",
@@ -1465,15 +1465,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Average = total / 5 = 352 / 5 = 70.",
-      "as": "গড় = মুঠ / 5 = 352 / 5 = 70।"
+      "en": "The five marks add up to 72 + 68 + 78 + 64 + 70 = 352, and the average is 352 / 5 = 70.4. The other options, 352 and 78, do not come out of this data, so the answer is 70.4.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 72 + 68 + 78 + 64 + 70 = 352 হয়, আৰু গড় 352 / 5 = 70.4। আন বিকল্প 352 আৰু 78 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 70.4।"
     }
   },
   {
     "id": "data-interpretation-050",
     "q": {
       "en": "A student scored 72, 68, 78, 64, 70 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 72, 68, 78, 64, 70 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 72, 68, 78, 64, 70 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1495,15 +1495,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Percentage = (352 / 500) x 100 = 70.4%.",
-      "as": "শতাংশ = (352 / 500) x 100 = 70.4%।"
+      "en": "The five marks add up to 72 + 68 + 78 + 64 + 70 = 352 out of 500, so the percentage is 352 / 500 x 100 = 70.4%. The other options, 352% and 50%, do not come out of this data, so the answer is 70.4%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 72 + 68 + 78 + 64 + 70 = 352, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 352 / 500 x 100 = 70.4%। আন বিকল্প 352% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 70.4%।"
     }
   },
   {
     "id": "data-interpretation-051",
     "q": {
       "en": "A student scored 100, 90, 95, 85, 92 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 100, 90, 95, 85, 92 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 100, 90, 95, 85, 92 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
@@ -1515,8 +1515,8 @@
         "as": "100"
       },
       {
-        "en": "92",
-        "as": "92"
+        "en": "92.4",
+        "as": "92.4"
       },
       {
         "en": "97",
@@ -1525,15 +1525,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Average = total / 5 = 462 / 5 = 92.",
-      "as": "গড় = মুঠ / 5 = 462 / 5 = 92।"
+      "en": "The five marks add up to 100 + 90 + 95 + 85 + 92 = 462, and the average is 462 / 5 = 92.4. The other options, 462 and 100, do not come out of this data, so the answer is 92.4.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 100 + 90 + 95 + 85 + 92 = 462 হয়, আৰু গড় 462 / 5 = 92.4। আন বিকল্প 462 আৰু 100 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 92.4।"
     }
   },
   {
     "id": "data-interpretation-052",
     "q": {
       "en": "A student scored 100, 90, 95, 85, 92 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 100, 90, 95, 85, 92 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 100, 90, 95, 85, 92 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1555,20 +1555,20 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Percentage = (462 / 500) x 100 = 92.4%.",
-      "as": "শতাংশ = (462 / 500) x 100 = 92.4%।"
+      "en": "The five marks add up to 100 + 90 + 95 + 85 + 92 = 462 out of 500, so the percentage is 462 / 500 x 100 = 92.4%. The other options, 462% and 50%, do not come out of this data, so the answer is 92.4%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 100 + 90 + 95 + 85 + 92 = 462, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 462 / 500 x 100 = 92.4%। আন বিকল্প 462% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 92.4%।"
     }
   },
   {
     "id": "data-interpretation-053",
     "q": {
       "en": "A student scored 55, 60, 65, 50, 58 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 55, 60, 65, 50, 58 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 55, 60, 65, 50, 58 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
-        "en": "57",
-        "as": "57"
+        "en": "57.6",
+        "as": "57.6"
       },
       {
         "en": "288",
@@ -1585,15 +1585,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Average = total / 5 = 288 / 5 = 57.",
-      "as": "গড় = মুঠ / 5 = 288 / 5 = 57।"
+      "en": "The five marks add up to 55 + 60 + 65 + 50 + 58 = 288, and the average is 288 / 5 = 57.6. The other options, 288 and 65, do not come out of this data, so the answer is 57.6.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 55 + 60 + 65 + 50 + 58 = 288 হয়, আৰু গড় 288 / 5 = 57.6। আন বিকল্প 288 আৰু 65 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 57.6।"
     }
   },
   {
     "id": "data-interpretation-054",
     "q": {
       "en": "A student scored 55, 60, 65, 50, 58 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 55, 60, 65, 50, 58 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 55, 60, 65, 50, 58 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1615,15 +1615,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Percentage = (288 / 500) x 100 = 57.6%.",
-      "as": "শতাংশ = (288 / 500) x 100 = 57.6%।"
+      "en": "The five marks add up to 55 + 60 + 65 + 50 + 58 = 288 out of 500, so the percentage is 288 / 500 x 100 = 57.6%. The other options, 288% and 50%, do not come out of this data, so the answer is 57.6%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 55 + 60 + 65 + 50 + 58 = 288, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 288 / 500 x 100 = 57.6%। আন বিকল্প 288% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 57.6%।"
     }
   },
   {
     "id": "data-interpretation-055",
     "q": {
       "en": "A student scored 82, 76, 88, 70, 80 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 82, 76, 88, 70, 80 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 82, 76, 88, 70, 80 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
@@ -1635,8 +1635,8 @@
         "as": "88"
       },
       {
-        "en": "79",
-        "as": "79"
+        "en": "79.2",
+        "as": "79.2"
       },
       {
         "en": "84",
@@ -1645,15 +1645,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Average = total / 5 = 396 / 5 = 79.",
-      "as": "গড় = মুঠ / 5 = 396 / 5 = 79।"
+      "en": "The five marks add up to 82 + 76 + 88 + 70 + 80 = 396, and the average is 396 / 5 = 79.2. The other options, 396 and 88, do not come out of this data, so the answer is 79.2.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 82 + 76 + 88 + 70 + 80 = 396 হয়, আৰু গড় 396 / 5 = 79.2। আন বিকল্প 396 আৰু 88 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 79.2।"
     }
   },
   {
     "id": "data-interpretation-056",
     "q": {
       "en": "A student scored 82, 76, 88, 70, 80 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 82, 76, 88, 70, 80 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 82, 76, 88, 70, 80 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1675,15 +1675,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Percentage = (396 / 500) x 100 = 79.2%.",
-      "as": "শতাংশ = (396 / 500) x 100 = 79.2%।"
+      "en": "The five marks add up to 82 + 76 + 88 + 70 + 80 = 396 out of 500, so the percentage is 396 / 500 x 100 = 79.2%. The other options, 396% and 50%, do not come out of this data, so the answer is 79.2%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 82 + 76 + 88 + 70 + 80 = 396, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 396 / 500 x 100 = 79.2%। আন বিকল্প 396% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 79.2%।"
     }
   },
   {
     "id": "data-interpretation-057",
     "q": {
       "en": "A student scored 68, 72, 74, 66, 70 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 68, 72, 74, 66, 70 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 68, 72, 74, 66, 70 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
@@ -1705,15 +1705,15 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Average = total / 5 = 350 / 5 = 70.",
-      "as": "গড় = মুঠ / 5 = 350 / 5 = 70।"
+      "en": "The five marks add up to 68 + 72 + 74 + 66 + 70 = 350, and the average is 350 / 5 = 70. The other options, 350 and 74, do not come out of this data, so the answer is 70.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 68 + 72 + 74 + 66 + 70 = 350 হয়, আৰু গড় 350 / 5 = 70। আন বিকল্প 350 আৰু 74 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 70।"
     }
   },
   {
     "id": "data-interpretation-058",
     "q": {
       "en": "A student scored 68, 72, 74, 66, 70 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 68, 72, 74, 66, 70 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 68, 72, 74, 66, 70 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1735,15 +1735,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Percentage = (350 / 500) x 100 = 70%.",
-      "as": "শতাংশ = (350 / 500) x 100 = 70%।"
+      "en": "The five marks add up to 68 + 72 + 74 + 66 + 70 = 350 out of 500, so the percentage is 350 / 500 x 100 = 70%. The other options, 350% and 50%, do not come out of this data, so the answer is 70%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 68 + 72 + 74 + 66 + 70 = 350, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 350 / 500 x 100 = 70%। আন বিকল্প 350% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 70%।"
     }
   },
   {
     "id": "data-interpretation-059",
     "q": {
       "en": "A student scored 95, 88, 92, 84, 90 in Maths, English, Science, Social Science, Assamese. His average mark is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 95, 88, 92, 84, 90 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 95, 88, 92, 84, 90 নম্বৰ পাইছিল। তেওঁৰ গড় নম্বৰ —"
     },
     "options": [
       {
@@ -1755,8 +1755,8 @@
         "as": "95"
       },
       {
-        "en": "89",
-        "as": "89"
+        "en": "89.8",
+        "as": "89.8"
       },
       {
         "en": "94",
@@ -1765,15 +1765,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Average = total / 5 = 449 / 5 = 89.",
-      "as": "গড় = মুঠ / 5 = 449 / 5 = 89।"
+      "en": "The five marks add up to 95 + 88 + 92 + 84 + 90 = 449, and the average is 449 / 5 = 89.8. The other options, 449 and 95, do not come out of this data, so the answer is 89.8.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 95 + 88 + 92 + 84 + 90 = 449 হয়, আৰু গড় 449 / 5 = 89.8। আন বিকল্প 449 আৰু 95 এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 89.8।"
     }
   },
   {
     "id": "data-interpretation-060",
     "q": {
       "en": "A student scored 95, 88, 92, 84, 90 in Maths, English, Science, Social Science, Assamese (each out of 100). His overall percentage is —",
-      "as": "এজন ছাত্ৰই Maths, English, Science, Social Science, Assamese ত ক্ৰমে 95, 88, 92, 84, 90 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
+      "as": "এজন ছাত্ৰই গণিত, ইংৰাজী, বিজ্ঞান, সমাজ বিজ্ঞান, অসমীয়া ত ক্ৰমে 95, 88, 92, 84, 90 নম্বৰ পাইছিল (প্ৰতিটো 100 ৰ ভিতৰত)। তেওঁৰ মুঠ শতাংশ —"
     },
     "options": [
       {
@@ -1795,8 +1795,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Percentage = (449 / 500) x 100 = 89.8%.",
-      "as": "শতাংশ = (449 / 500) x 100 = 89.8%।"
+      "en": "The five marks add up to 95 + 88 + 92 + 84 + 90 = 449 out of 500, so the percentage is 449 / 500 x 100 = 89.8%. The other options, 449% and 50%, do not come out of this data, so the answer is 89.8%.",
+      "as": "পাঁচোটা নম্বৰ যোগ হৈ 95 + 88 + 92 + 84 + 90 = 449, পূৰ্ণমান 500 ৰ ভিতৰত, গতিকে শতাংশ 449 / 500 x 100 = 89.8%। আন বিকল্প 449% আৰু 50% এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 89.8%।"
     }
   },
   {
@@ -1808,25 +1808,25 @@
     "options": [
       {
         "en": "the value of the item",
-        "as": "the value of the item"
+        "as": "সামগ্ৰীটোৰ মান"
       },
       {
         "en": "the name of the item",
-        "as": "the name of the item"
+        "as": "সামগ্ৰীটোৰ নাম"
       },
       {
         "en": "the total of all items",
-        "as": "the total of all items"
+        "as": "সকলো সামগ্ৰীৰ মুঠ"
       },
       {
         "en": "the average of the items",
-        "as": "the average of the items"
+        "as": "সামগ্ৰীসমূহৰ গড়"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "In a bar graph the height (or length) of each bar shows the value it stands for.",
-      "as": "দণ্ডচিত্ৰত প্ৰতিটো দণ্ডৰ উচ্চতাই (বা দীঘই) ইয়াৰ মান দেখুৱায়।"
+      "en": "In a bar graph each bar is drawn to a height that matches the value of that item, while the name sits along the other axis. The other options, the name of the item and the total of all items, do not come out of this data, so the answer is the value of the item.",
+      "as": "দণ্ডচিত্ৰত প্ৰতিটো দণ্ডৰ উচ্চতা সেই সামগ্ৰীটোৰ মানৰ সমান, আৰু নামটো আন অক্ষত থাকে। আন বিকল্প সামগ্ৰীটোৰ নাম আৰু সকলো সামগ্ৰীৰ মুঠ এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো সামগ্ৰীটোৰ মান।"
     }
   },
   {
@@ -1838,25 +1838,25 @@
     "options": [
       {
         "en": "the number of items",
-        "as": "the number of items"
+        "as": "সামগ্ৰীৰ সংখ্যা"
       },
       {
         "en": "the share of that item in the total",
-        "as": "the share of that item in the total"
+        "as": "মুঠত সেই সামগ্ৰীৰ অংশ"
       },
       {
         "en": "the largest item",
-        "as": "the largest item"
+        "as": "আটাইতকৈ ডাঙৰ সামগ্ৰী"
       },
       {
         "en": "the average value",
-        "as": "the average value"
+        "as": "গড় মান"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each sector's angle is the item's share of the total multiplied by 360 degrees.",
-      "as": "প্ৰতিটো খণ্ডৰ কোণ হৈছে মুঠত সেই বস্তুৰ ভাগক 360 ডিগ্ৰীৰে পূৰণ কৰা ফল।"
+      "en": "A pie chart splits 360 degrees in proportion to each item, so a sector angle depends on that item share of the total. The other options, the number of items and the largest item, do not come out of this data, so the answer is the share of that item in the total.",
+      "as": "পাই চিত্ৰই 360 ডিগ্ৰী প্ৰতিটো সামগ্ৰীৰ অনুপাতত ভাগ কৰে, গতিকে খণ্ডৰ কোণ সেই সামগ্ৰীৰ মুঠ অংশৰ ওপৰত নিৰ্ভৰ কৰে। আন বিকল্প সামগ্ৰীৰ সংখ্যা আৰু আটাইতকৈ ডাঙৰ সামগ্ৰী এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো মুঠত সেই সামগ্ৰীৰ অংশ।"
     }
   },
   {
@@ -1868,25 +1868,25 @@
     "options": [
       {
         "en": "180 degrees",
-        "as": "180 degrees"
+        "as": "180 ডিগ্ৰী"
       },
       {
         "en": "90 degrees",
-        "as": "90 degrees"
+        "as": "90 ডিগ্ৰী"
       },
       {
         "en": "360 degrees",
-        "as": "360 degrees"
+        "as": "360 ডিগ্ৰী"
       },
       {
         "en": "100 degrees",
-        "as": "100 degrees"
+        "as": "100 ডিগ্ৰী"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A complete circle is 360 degrees, which stands for the whole data set.",
-      "as": "এটা সম্পূৰ্ণ বৃত্ত 360 ডিগ্ৰী, যি গোটেই তথ্য সমষ্টিক সূচায়।"
+      "en": "A pie chart is a full circle and a full circle measures 360 degrees, which is the whole set of data. The other options, 180 degrees and 90 degrees, do not come out of this data, so the answer is 360 degrees.",
+      "as": "পাই চিত্ৰ এটা সম্পূৰ্ণ বৃত্ত আৰু সম্পূৰ্ণ বৃত্তৰ জোখ 360 ডিগ্ৰী, যি সম্পূৰ্ণ তথ্য সমষ্টিক বুজায়। আন বিকল্প 180 ডিগ্ৰী আৰু 90 ডিগ্ৰী এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো 360 ডিগ্ৰী।"
     }
   },
   {
@@ -1898,25 +1898,25 @@
     "options": [
       {
         "en": "median",
-        "as": "median"
+        "as": "মধ্যমা"
       },
       {
         "en": "mode",
-        "as": "mode"
+        "as": "বহুলক"
       },
       {
         "en": "range",
-        "as": "range"
+        "as": "পৰিসৰ"
       },
       {
         "en": "arithmetic mean",
-        "as": "arithmetic mean"
+        "as": "সমান্তৰ মাধ্য (গাণিতিক গড়)"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The average is the arithmetic mean of the observations.",
-      "as": "গড় হৈছে পৰ্যবেক্ষণবোৰৰ সমান্তৰ মাধ্য।"
+      "en": "The average of a set of observations is the total divided by the count, which is the arithmetic mean of the data. The other options, median and mode, do not come out of this data, so the answer is arithmetic mean.",
+      "as": "তথ্য সমষ্টিৰ গড় মানে মুঠ যোগফলক সংখ্যাৰে হৰণ কৰা মান, যাক সমান্তৰ মাধ্য বা গাণিতিক গড় বোলে। আন বিকল্প মধ্যমা আৰু বহুলক এই তথ্যৰ পৰা নাহে, গতিকে উত্তৰটো সমান্তৰ মাধ্য (গাণিতিক গড়)।"
     }
   }
 ]

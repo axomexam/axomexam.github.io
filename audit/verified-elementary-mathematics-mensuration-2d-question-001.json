@@ -1,0 +1,733 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/mensuration-2d/question-001.json",
+ "method": "144-item 2-D mensuration drill: 20 rectangles x (area, perimeter), 20 squares x (area, perimeter), 20 triangles x area, 20 circles x (area, circumference) and 4 formula items. Every numeric item recomputed with exact Python fractions: 120 keys exact, 20 circle keys the correct two-decimal rounding of a 22/7 value, and the 4 formula keys checked against the definition. No wrong key and no duplicate fact. The 4 formula option sets were English-only and are now glossed; all 144 explanations were rewritten with the rule, the working and an elimination of the other options.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "60 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 10 x 6 = 60 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 1,
+   "answer": "32 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (10 + 6) = 32 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 2,
+   "answer": "96 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 12 x 8 = 96 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 3,
+   "answer": "40 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (12 + 8) = 40 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 4,
+   "answer": "150 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 15 x 10 = 150 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 5,
+   "answer": "50 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (15 + 10) = 50 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 6,
+   "answer": "100 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 20 x 5 = 100 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 7,
+   "answer": "50 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (20 + 5) = 50 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 8,
+   "answer": "126 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 14 x 9 = 126 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 9,
+   "answer": "46 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (14 + 9) = 46 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 10,
+   "answer": "126 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 18 x 7 = 126 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 11,
+   "answer": "50 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (18 + 7) = 50 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 12,
+   "answer": "100 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 25 x 4 = 100 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 13,
+   "answer": "58 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (25 + 4) = 58 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 14,
+   "answer": "192 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 16 x 12 = 192 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 15,
+   "answer": "56 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (16 + 12) = 56 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 16,
+   "answer": "240 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 24 x 10 = 240 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 17,
+   "answer": "68 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (24 + 10) = 68 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 18,
+   "answer": "450 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 30 x 15 = 450 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 19,
+   "answer": "90 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (30 + 15) = 90 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 20,
+   "answer": "176 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 22 x 8 = 176 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 21,
+   "answer": "60 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (22 + 8) = 60 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 22,
+   "answer": "175 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 35 x 5 = 175 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 23,
+   "answer": "80 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (35 + 5) = 80 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 24,
+   "answer": "54 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 9 x 6 = 54 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 25,
+   "answer": "30 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (9 + 6) = 30 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 26,
+   "answer": "77 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 11 x 7 = 77 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 27,
+   "answer": "36 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (11 + 7) = 36 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 28,
+   "answer": "117 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 13 x 9 = 117 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 29,
+   "answer": "44 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (13 + 9) = 44 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 30,
+   "answer": "400 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 40 x 10 = 400 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 31,
+   "answer": "100 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (40 + 10) = 100 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 32,
+   "answer": "168 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 28 x 6 = 168 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 33,
+   "answer": "68 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (28 + 6) = 68 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 34,
+   "answer": "225 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 45 x 5 = 225 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 35,
+   "answer": "100 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (45 + 5) = 100 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 36,
+   "answer": "144 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 36 x 4 = 144 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 37,
+   "answer": "80 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (36 + 4) = 80 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 38,
+   "answer": "400 sq cm",
+   "logic": "The area of a rectangle is length times breadth, so 50 x 8 = 400 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 39,
+   "answer": "116 cm",
+   "logic": "The perimeter of a rectangle is twice the sum of length and breadth, so 2 x (50 + 8) = 116 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 40,
+   "answer": "16 sq cm",
+   "logic": "The area of a square is side times side, so 4 x 4 = 16 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 41,
+   "answer": "16 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 4 = 16 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 42,
+   "answer": "25 sq cm",
+   "logic": "The area of a square is side times side, so 5 x 5 = 25 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 43,
+   "answer": "20 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 5 = 20 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 44,
+   "answer": "36 sq cm",
+   "logic": "The area of a square is side times side, so 6 x 6 = 36 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 45,
+   "answer": "24 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 6 = 24 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 46,
+   "answer": "49 sq cm",
+   "logic": "The area of a square is side times side, so 7 x 7 = 49 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 47,
+   "answer": "28 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 7 = 28 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 48,
+   "answer": "64 sq cm",
+   "logic": "The area of a square is side times side, so 8 x 8 = 64 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 49,
+   "answer": "32 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 8 = 32 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 50,
+   "answer": "81 sq cm",
+   "logic": "The area of a square is side times side, so 9 x 9 = 81 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 51,
+   "answer": "36 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 9 = 36 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 52,
+   "answer": "100 sq cm",
+   "logic": "The area of a square is side times side, so 10 x 10 = 100 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 53,
+   "answer": "40 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 10 = 40 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 54,
+   "answer": "121 sq cm",
+   "logic": "The area of a square is side times side, so 11 x 11 = 121 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 55,
+   "answer": "44 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 11 = 44 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 56,
+   "answer": "144 sq cm",
+   "logic": "The area of a square is side times side, so 12 x 12 = 144 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 57,
+   "answer": "48 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 12 = 48 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 58,
+   "answer": "169 sq cm",
+   "logic": "The area of a square is side times side, so 13 x 13 = 169 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 59,
+   "answer": "52 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 13 = 52 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 60,
+   "answer": "196 sq cm",
+   "logic": "The area of a square is side times side, so 14 x 14 = 196 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 61,
+   "answer": "56 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 14 = 56 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 62,
+   "answer": "225 sq cm",
+   "logic": "The area of a square is side times side, so 15 x 15 = 225 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 63,
+   "answer": "60 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 15 = 60 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 64,
+   "answer": "256 sq cm",
+   "logic": "The area of a square is side times side, so 16 x 16 = 256 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 65,
+   "answer": "64 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 16 = 64 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 66,
+   "answer": "324 sq cm",
+   "logic": "The area of a square is side times side, so 18 x 18 = 324 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 67,
+   "answer": "72 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 18 = 72 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 68,
+   "answer": "400 sq cm",
+   "logic": "The area of a square is side times side, so 20 x 20 = 400 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 69,
+   "answer": "80 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 20 = 80 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 70,
+   "answer": "625 sq cm",
+   "logic": "The area of a square is side times side, so 25 x 25 = 625 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 71,
+   "answer": "100 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 25 = 100 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 72,
+   "answer": "900 sq cm",
+   "logic": "The area of a square is side times side, so 30 x 30 = 900 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 73,
+   "answer": "120 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 30 = 120 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 74,
+   "answer": "1225 sq cm",
+   "logic": "The area of a square is side times side, so 35 x 35 = 1225 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 75,
+   "answer": "140 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 35 = 140 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 76,
+   "answer": "1600 sq cm",
+   "logic": "The area of a square is side times side, so 40 x 40 = 1600 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 77,
+   "answer": "160 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 40 = 160 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 78,
+   "answer": "2025 sq cm",
+   "logic": "The area of a square is side times side, so 45 x 45 = 2025 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 79,
+   "answer": "180 cm",
+   "logic": "The perimeter of a square is four times its side, so 4 x 45 = 180 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 80,
+   "answer": "30 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (10 x 6) / 2 = 30 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 81,
+   "answer": "48 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (12 x 8) / 2 = 48 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 82,
+   "answer": "75 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (15 x 10) / 2 = 75 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 83,
+   "answer": "50 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (20 x 5) / 2 = 50 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 84,
+   "answer": "28 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (8 x 7) / 2 = 28 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 85,
+   "answer": "63 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (14 x 9) / 2 = 63 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 86,
+   "answer": "88 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (16 x 11) / 2 = 88 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 87,
+   "answer": "54 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (18 x 6) / 2 = 54 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 88,
+   "answer": "120 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (24 x 10) / 2 = 120 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 89,
+   "answer": "180 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (30 x 12) / 2 = 180 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 90,
+   "answer": "100 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (25 x 8) / 2 = 100 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 91,
+   "answer": "90 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (36 x 5) / 2 = 90 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 92,
+   "answer": "18 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (9 x 4) / 2 = 18 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 93,
+   "answer": "77 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (22 x 7) / 2 = 77 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 94,
+   "answer": "126 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (28 x 9) / 2 = 126 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 95,
+   "answer": "96 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (32 x 6) / 2 = 96 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 96,
+   "answer": "240 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (40 x 12) / 2 = 240 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 97,
+   "answer": "110 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (44 x 5) / 2 = 110 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 98,
+   "answer": "168 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (48 x 7) / 2 = 168 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 99,
+   "answer": "250 sq cm",
+   "logic": "The area of a triangle is half of base times height, so (50 x 10) / 2 = 250 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 100,
+   "answer": "154 sq cm",
+   "logic": "The area of a circle is pi times r squared, so (22/7) x 7 x 7 = 154 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 101,
+   "answer": "44 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 7 = 44 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 102,
+   "answer": "616 sq cm",
+   "logic": "The area of a circle is pi times r squared, so (22/7) x 14 x 14 = 616 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 103,
+   "answer": "88 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 14 = 88 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 104,
+   "answer": "1386 sq cm",
+   "logic": "The area of a circle is pi times r squared, so (22/7) x 21 x 21 = 1386 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 105,
+   "answer": "132 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 21 = 132 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 106,
+   "answer": "38.5 sq cm",
+   "logic": "The rule gives (22/7) x 7/2 x 7/2 = 38.50 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 107,
+   "answer": "22 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 7/2 = 22 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 108,
+   "answer": "314.29 sq cm",
+   "logic": "The rule gives (22/7) x 10 x 10 = 314.29 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 109,
+   "answer": "62.86 cm",
+   "logic": "The rule gives 2 x (22/7) x 10 = 62.86 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 110,
+   "answer": "78.57 sq cm",
+   "logic": "The rule gives (22/7) x 5 x 5 = 78.57 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 111,
+   "answer": "31.43 cm",
+   "logic": "The rule gives 2 x (22/7) x 5 = 31.43 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 112,
+   "answer": "2464 sq cm",
+   "logic": "The area of a circle is pi times r squared, so (22/7) x 28 x 28 = 2464 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 113,
+   "answer": "176 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 28 = 176 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 114,
+   "answer": "3.14 sq cm",
+   "logic": "The rule gives (22/7) x 1 x 1 = 3.14 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 115,
+   "answer": "6.29 cm",
+   "logic": "The rule gives 2 x (22/7) x 1 = 6.29 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 116,
+   "answer": "12.57 sq cm",
+   "logic": "The rule gives (22/7) x 2 x 2 = 12.57 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 117,
+   "answer": "12.57 cm",
+   "logic": "The rule gives 2 x (22/7) x 2 = 12.57 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 118,
+   "answer": "50.29 sq cm",
+   "logic": "The rule gives (22/7) x 4 x 4 = 50.29 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 119,
+   "answer": "25.14 cm",
+   "logic": "The rule gives 2 x (22/7) x 4 = 25.14 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 120,
+   "answer": "113.14 sq cm",
+   "logic": "The rule gives (22/7) x 6 x 6 = 113.14 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 121,
+   "answer": "37.71 cm",
+   "logic": "The rule gives 2 x (22/7) x 6 = 37.71 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 122,
+   "answer": "201.14 sq cm",
+   "logic": "The rule gives (22/7) x 8 x 8 = 201.14 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 123,
+   "answer": "50.29 cm",
+   "logic": "The rule gives 2 x (22/7) x 8 = 50.29 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 124,
+   "answer": "254.57 sq cm",
+   "logic": "The rule gives (22/7) x 9 x 9 = 254.57 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 125,
+   "answer": "56.57 cm",
+   "logic": "The rule gives 2 x (22/7) x 9 = 56.57 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 126,
+   "answer": "380.29 sq cm",
+   "logic": "The rule gives (22/7) x 11 x 11 = 380.29 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 127,
+   "answer": "69.14 cm",
+   "logic": "The rule gives 2 x (22/7) x 11 = 69.14 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 128,
+   "answer": "452.57 sq cm",
+   "logic": "The rule gives (22/7) x 12 x 12 = 452.57 sq cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 129,
+   "answer": "75.43 cm",
+   "logic": "The rule gives 2 x (22/7) x 12 = 75.43 cm to two decimal places. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 130,
+   "answer": "3850 sq cm",
+   "logic": "The area of a circle is pi times r squared, so (22/7) x 35 x 35 = 3850 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 131,
+   "answer": "220 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 35 = 220 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 132,
+   "answer": "5544 sq cm",
+   "logic": "The area of a circle is pi times r squared, so (22/7) x 42 x 42 = 5544 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 133,
+   "answer": "264 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 42 = 264 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 134,
+   "answer": "7546 sq cm",
+   "logic": "The area of a circle is pi times r squared, so (22/7) x 49 x 49 = 7546 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 135,
+   "answer": "308 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 49 = 308 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 136,
+   "answer": "9856 sq cm",
+   "logic": "The area of a circle is pi times r squared, so (22/7) x 56 x 56 = 9856 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 137,
+   "answer": "352 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 56 = 352 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 138,
+   "answer": "15400 sq cm",
+   "logic": "The area of a circle is pi times r squared, so (22/7) x 70 x 70 = 15400 sq cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 139,
+   "answer": "440 cm",
+   "logic": "The circumference of a circle is 2 pi r, so 2 x (22/7) x 70 = 440 cm. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 140,
+   "answer": "length x breadth",
+   "logic": "The area of a rectangle is the product of its length and its breadth, which is length x breadth. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 141,
+   "answer": "4s",
+   "logic": "A square has four equal sides, so its perimeter is four times one side, which is 4s. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 142,
+   "answer": "(1/2) x base x height",
+   "logic": "A triangle is half of the rectangle on the same base and height, so its area is (1/2) x base x height. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  },
+  {
+   "q": 143,
+   "answer": "2 pi r",
+   "logic": "The circumference of a circle is pi times the diameter, and the diameter is 2r, which gives 2 pi r. recomputed with exact Python fractions and matched to the keyed option (22/7 results checked to two decimals)"
+  }
+ ],
+ "corrected": [],
+ "bulk_corrections": [
+  {
+   "what": "Assamese glosses for the option sets of Q140-Q143 (rectangle area, square perimeter, triangle area, circle circumference formulas)",
+   "why": "the options were English only and the parity gate fired on three of them"
+  }
+ ]
+}

@@ -1,0 +1,374 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/number-system/question-001.json",
+ "method": "67-item number-system drill: place and face value, natural and whole numbers, prime tests and counts, series sums, factor counts, digit arrangements, the divisibility rules for 4, 9 and 11, fraction-decimal conversions, rational and irrational numbers, unit digits, square and cube roots, identities and counting multiples. Every key recomputed from first principles - prime factorisation, the n(n+1)/2 and n(n+1)(2n+1)/6 formulas, long division for the decimals, and digit-place arithmetic - and every explanation rewritten to the 35-word standard in both languages. One wrong key (Q20), three stems repaired (Q27 rule A, Q42 ambiguity, Q50 frame) and the Latin sqrt and pi in the Assamese replaced by √ and π.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "70000",
+   "logic": "Read the places from the right: units, tens, hundreds, thousands and then ten-thousands, so the 7 in 3,74,251 sits in the ten-thousands place and is worth 7 x 10,000 = 70,000. The options 7, 700 and 7,000 are the face value and the values of the places one and two steps to its right. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 1,
+   "answer": "8",
+   "logic": "Face value asks only what the digit is, never where it stands, so the 8 in 5,863 keeps the value 8 wherever it moves. The options 80, 800 and 8,000 are place values of that same digit in the tens, hundreds and thousands places. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 2,
+   "answer": "1",
+   "logic": "Counting begins at one, so the natural numbers are 1, 2, 3, 4 and on upward, the numbers we use to count things. Zero is not a counting number and -1 is not one either, so the list starts at 1. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 3,
+   "answer": "0",
+   "logic": "The whole numbers are the natural numbers with zero joined in front, so the list is 0, 1, 2, 3 and upward. Zero is the one number that separates the whole numbers from the natural numbers, and -1 lies outside both sets. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 4,
+   "answer": "8",
+   "logic": "Check the numbers one by one: 2, 3, 5, 7, 11, 13, 17 and 19 have no divisor except 1 and themselves, and every other number up to 20 has one. That makes eight primes, so 6, 7 and 9 are one, two and one short of the count. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 5,
+   "answer": "3",
+   "logic": "The first primes are 2, 3, 5 and 7. Two is prime but it is even, so the smallest odd prime must be the next one, which is 3. One is not prime at all, and 5 is larger, so neither can be the smallest odd prime. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 6,
+   "answer": "neither prime nor composite",
+   "logic": "A prime has exactly two factors and a composite has more than two, but the number 1 has only one factor, itself, so it belongs to neither class. That is why 2 is the first prime and 4 the first composite number. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 7,
+   "answer": "210",
+   "logic": "The sum of the first n natural numbers is n(n + 1)/2, so here it is 20 x 21 / 2 = 210. The option 200 comes from 20 x 10, 190 from halving 380, and 220 from using 20 x 22, none of which is the formula. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 8,
+   "answer": "110",
+   "logic": "The tenth even number is 20, and the sum of the first n even numbers is n(n + 1), so 10 x 11 = 110. The option 100 is the sum of the first ten odd numbers and 90 is the sum of the first nine evens, so both answer a different question. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 9,
+   "answer": "100",
+   "logic": "The sum of the first n odd numbers is simply n squared, so the first ten odd numbers add to 10 x 10 = 100. The option 121 is eleven squared, while 90 and 110 are the sums of nine and ten even numbers. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 10,
+   "answer": "89",
+   "logic": "Test each number for small factors: 87 = 3 x 29, 91 = 7 x 13 and 93 = 3 x 31, so all three are composite, while 89 has no divisor other than 1 and itself. That leaves 89 as the only prime among the four. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 11,
+   "answer": "97",
+   "logic": "Work down from 99: 99 = 9 x 11 and 98 is even, so both fail, and 97 has no factor among 2, 3, 5 and 7. The option 91 = 7 x 13 is composite, and 89 is prime but smaller, so 97 is the largest two-digit prime. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 12,
+   "answer": "2",
+   "logic": "Look at 21 to 29: 21 = 3 x 7, 22, 24, 26 and 28 are even, 25 = 5 x 5 and 27 = 3 x 9, so only 23 and 29 survive as primes. That is two primes, and 1, 3 and 4 are all miscounts of this short list. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 13,
+   "answer": "9",
+   "logic": "Write the factor pairs of 36: 1 x 36, 2 x 18, 3 x 12, 4 x 9 and 6 x 6, so the factors are 1, 2, 3, 4, 6, 9, 12, 18 and 36. Counting them gives nine, and because 36 is a perfect square the middle factor 6 is taken only once. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 14,
+   "answer": "10",
+   "logic": "The pairs are 1 x 48, 2 x 24, 3 x 16, 4 x 12 and 6 x 8, so the factors run 1, 2, 3, 4, 6, 8, 12, 16, 24 and 48, ten in all. The option 9 is the count for 36, while 12 and 8 come from stopping the list early. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 15,
+   "answer": "7530",
+   "logic": "For the greatest number put the largest digit first and work down: 7, then 5, then 3, and 0 last, which gives 7530. The option 7503 puts 0 before 3, and 7350 and 7053 are smaller arrangements of the same four digits. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 16,
+   "answer": "3057",
+   "logic": "The smallest four-digit number cannot begin with 0, so the lead digit is the next smallest, 3; the rest then go in rising order, 0, 5 and 7, giving 3057. The option 0357 is only a three-digit number, and 3075 and 3507 are larger. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 17,
+   "answer": "the sum of its digits is divisible by 9",
+   "logic": "Nine divides 10 - 1, so every place contributes its digit to the remainder and the test shrinks to the sum of the digits. Being even, ending in 9 or looking at the last two digits says nothing about 9, so the digit sum is the rule. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 18,
+   "answer": "the number formed by its last two digits is divisible by 4",
+   "logic": "A hundred is a multiple of 4, so everything above the last two digits is already divisible and only those two digits matter: 4, 12, 36 and the like pass. Ending in 4 or 8 is neither necessary nor sufficient, and a digit sum is the test for 3 and 9, not for 4. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 19,
+   "answer": "the sum of the digits in odd places minus the sum in even places is 0 or a multiple of 11",
+   "logic": "Eleven divides 11 itself, while 100 = 9 x 11 + 1 and 1000 = 91 x 11 - 1, so alternate places add and the others subtract. The difference between the odd-place and even-place sums is therefore the test, and oddness, a final 1 or a digit sum of 11 proves nothing. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 20,
+   "answer": "8",
+   "logic": "Add the digits of 1234: 1 + 2 + 3 + 4 = 10, and the next multiple of nine is 18, so eight more is needed. Indeed 1234 + 8 = 1242 and 1 + 2 + 4 + 2 = 9. The five that this file used to key gives 1239, whose digits add to 15, so it could never work. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 21,
+   "answer": "990",
+   "logic": "Divide 999 by 11: 11 x 90 = 990, and the next multiple, 1001, is already four digits, so 990 is the largest three-digit multiple of eleven. The option 999 fails the alternating test because 9 - 9 + 9 = 9, and 979 and 989 are smaller. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 22,
+   "answer": "1008",
+   "logic": "The smallest four-digit number is 1000, whose digits add to 1, so eight more are needed to reach 9; 1008 works because 1 + 0 + 0 + 8 = 9. The options 1017 and 1026 are larger multiples, and 1000 itself is not divisible by nine. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 23,
+   "answer": "5/8",
+   "logic": "Write 0.625 as 625/1000 and divide top and bottom by 125, which gives 5/8. The option 3/4 is 0.75, 7/8 is 0.875 and 5/16 is 0.3125, so none of the other three matches the given decimal. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 24,
+   "answer": "0.375",
+   "logic": "Divide 3 by 8: 8 goes into 3.000 thirty-seven times with 4 left over, so 3/8 = 0.375. The option 0.625 is 5/8, 0.125 is 1/8 and 0.875 is 7/8, so all three belong to other fractions of the same family. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 25,
+   "answer": "1/3",
+   "logic": "Let x = 0.333..., then 10x = 3.333..., and subtracting one from the other gives 9x = 3, so x = 1/3. The option 3/10 is the terminating decimal 0.3, and 3/100 and 1/30 are far too small to reach one third. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 26,
+   "answer": "sqrt(3)",
+   "logic": "A rational number can be written as a fraction of two integers, and 0.125 = 1/8, sqrt(25) = 5 and 3/4 all can. Three is not a perfect square, so its square root neither terminates nor repeats, and that is what makes it the irrational one here. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 27,
+   "answer": "22/7",
+   "logic": "Twenty-two sevenths is a fraction of two integers, so by definition it is rational, even though its decimal runs on for ever without ending. Pi and the square roots of 2 and 5 are not disguised perfect squares, so all three of them are irrational. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 28,
+   "answer": "2 3/4",
+   "logic": "Keep the whole part 2 and turn 0.75 into a fraction: 0.75 = 75/100 = 3/4, so the mixed number is 2 3/4. The option 2 4/5 is 2.8, 2 7/10 is 2.7 and 2 1/2 is 2.5, so none of them equals 2.75. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 29,
+   "answer": "5/8",
+   "logic": "Compare by cross-multiplication: 3 x 8 = 24 and 5 x 5 = 25, so 5/8 is the larger because 25 beats 24. In decimals 3/5 = 0.6 and 5/8 = 0.625, which confirms that the two are close but not equal. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 30,
+   "answer": "4/5",
+   "logic": "In decimals the four fractions are 0.5, 0.667, 0.75 and 0.8, so the list rises all the way and 4/5 is the largest. Each one is a step closer to 1 than the one before, since its denominator is just one more than its numerator. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 31,
+   "answer": "1",
+   "logic": "The unit digits of the powers of 7 repeat in the cycle 7, 9, 3, 1, and the fourth power closes that cycle, so 7^4 = 2401 ends in 1. The options 7, 9 and 3 are the endings of the first, second and third powers. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 32,
+   "answer": "3",
+   "logic": "The unit digits of the powers of 3 run 3, 9, 7, 1 and then repeat, so the fifth power begins the cycle again and 3^5 = 243 ends in 3. The option 9 belongs to the second power, 7 to the third and 1 to the fourth. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 33,
+   "answer": "42",
+   "logic": "The root lies between 40 squared = 1600 and 50 squared = 2500, and 42 x 42 = 1764 exactly. The option 38 squares to 1444, 46 to 2116 and 48 to 2304, so only 42 comes back to 1764. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 34,
+   "answer": "0.09",
+   "logic": "Take the square root of 81, which is 9, and halve the number of decimal places: 0.0081 has four places, so its root has two, giving 0.09. Checking the answer, 0.09 x 0.09 = 0.0081. The option 0.9 would square to 0.81, while 0.009 and 0.03 are far too small. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 35,
+   "answer": "1.5",
+   "logic": "Fifteen squared is 225, and 2.25 has two decimal places, so its root carries one: 1.5. Checking, 1.5 x 1.5 = 2.25 exactly. The option 1.15 squares to 1.3225 and 1.25 to 1.5625, while 2.5 would give 6.25, four times the number we started from. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 36,
+   "answer": "1728",
+   "logic": "Twelve cubed is 12 x 12 x 12: the square is 144 and 144 x 12 = 1728. The option 144 is only the square, 1331 is eleven cubed and 2197 is thirteen cubed, so the neighbouring cubes and the square are all sitting there as traps. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 37,
+   "answer": "7",
+   "logic": "The cubes around 343 are 6 x 6 x 6 = 216 and 8 x 8 x 8 = 512, so the root must lie between six and eight, and 7 x 7 x 7 = 343 exactly. The options 6, 8 and 9 are the neighbouring roots whose cubes miss the target. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 38,
+   "answer": "10",
+   "logic": "A thousand is ten times ten times ten, so its cube root is 10. The option 100 is the square root of ten thousand, 20 cubed is 8000, and 31.6 is roughly the square root of a thousand, so none of them is the cube root of 1000. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 39,
+   "answer": "2",
+   "logic": "Factorise 72 as 2 x 2 x 2 x 3 x 3, where the two 3s pair up but the three 2s leave one unpaired, so a single 2 must be supplied. Then 72 x 2 = 144 = 12 squared. The options 3, 6 and 12 all leave an odd power of two behind. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 40,
+   "answer": "3",
+   "logic": "Factorise 108 as 2 x 2 x 3 x 3 x 3, where the 2s pair and the 3s leave one over, so dividing by 3 gives 36 = 6 squared. The options 2, 6 and 9 do not remove that single surplus 3, so the quotient stays a non-square. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 41,
+   "answer": "35",
+   "logic": "Add the digits one by one: 9 + 8 = 17, then plus 7 gives 24, plus 6 gives 30 and plus 5 gives 35. The option 33 drops a two somewhere in the running total, and 37 and 39 round the same list upward, so neither is the true sum. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 42,
+   "answer": "9",
+   "logic": "Strictly between means the end points are left out, so the integers are -4, -3, -2, -1, 0, 1, 2, 3 and 4, nine in all. The option 11 counts -5 and 5 as well, and 8 and 10 simply miscount this short list by one. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 43,
+   "answer": "15",
+   "logic": "The modulus of a number is its distance from zero on the number line, and -15 lies fifteen steps to the left, so its value is 15. The option -15 keeps the sign, 30 doubles the distance and 0 would only be right if the number itself were zero. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 44,
+   "answer": "990",
+   "logic": "The successor of a number is the next whole number, which you reach by adding one, so 989 + 1 = 990. The option 988 is the predecessor instead, and 989 itself and 991 are one step in the wrong direction, so only 990 follows 989. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 45,
+   "answer": "999",
+   "logic": "The predecessor is one less, so 1000 - 1 = 999. The option 1001 adds one instead, 990 jumps ten steps back, and 0 would only be right if the number were 1, so none of the other three comes just before a thousand. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 46,
+   "answer": "13",
+   "logic": "The smallest two-digit multiple is 14 = 7 x 2 and the largest is 98 = 7 x 14, so the multipliers run from 2 to 14, which is 13 numbers. The option 14 counts the multiplier itself, and 12 stops one short at 91. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 47,
+   "answer": "1275",
+   "logic": "The formula n(n + 1)/2 with n = 50 gives 50 x 51 / 2 = 1275. The option 1250 comes from 50 x 25, 1300 from rounding that upward, and 1225 is the sum of the first 49 numbers, so only 1275 is the fifty-term sum. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 48,
+   "answer": "385",
+   "logic": "The sum of the first n squares is n(n + 1)(2n + 1)/6, so with n = 10 it is 10 x 11 x 21 / 6 = 385. The option 330 is the sum of the first nine squares, and 285 and 440 come from arithmetic slips inside the same formula. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 49,
+   "answer": "225",
+   "logic": "Adding them directly, 1 + 8 + 27 + 64 + 125 = 225, and this matches the square of the sum 1 + 2 + 3 + 4 + 5 = 15, since 15 squared is 225. The option 125 is only the last cube, and 325 and 425 overshoot the total. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 50,
+   "answer": "Hundreds",
+   "logic": "Read the places from the right: 2 is in the units, 7 in the tens, 0 in the hundreds and 5 in the thousands, so the zero stands in the hundreds place. Its place value is 0 x 100 = 0, which is why 0 is offered, but the question asks for the place itself. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 51,
+   "answer": "8 and 15",
+   "logic": "Two numbers are co-prime when their highest common factor is 1. Eight and fifteen share no factor at all, since 8 = 2 x 2 x 2 and 15 = 3 x 5, while 8 and 12 share 4, 14 and 21 share 7, and 9 and 15 share 3. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 52,
+   "answer": "4",
+   "logic": "A composite number has a factor other than 1 and itself, and 4 = 2 x 2 qualifies, while 2, 3 and 5 have no such factor and are prime. That leaves 4 as the only composite number in the list of four. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 53,
+   "answer": "3.75",
+   "logic": "Keep two decimal places and look at the third digit, which is 6; since it is 5 or more, the second decimal goes up from 4 to 5. That gives 3.75. The option 3.74 simply drops the 6, 3.7 keeps one place and 3.76 jumps too far. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 54,
+   "answer": "0.777...",
+   "logic": "Dividing 7 by 9 gives 0.777... with the 7 repeating for ever, because every step leaves a remainder of 7. The option 0.77 stops after two places, 0.7 after one, and 0.79 is a rounded decimal rather than the exact recurring form. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 55,
+   "answer": "0.09",
+   "logic": "Square the digit 3 to get 9 and double the number of decimal places, from one to two, so 0.3 x 0.3 = 0.09. The option 0.9 is ten times too big, 0.03 has the wrong number of places, and 0.009 is ten times too small. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 56,
+   "answer": "0.3",
+   "logic": "Multiply 15 by 2 to get 30, then count the decimal places, one in 1.5 and one in 0.2, so the answer carries two: 0.30, which is 0.3. The options 3 and 0.03 are ten times too big and ten times too small, and 0.003 is a hundred times too small. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 57,
+   "answer": "0.111",
+   "logic": "Line up the decimal points and add place by place: one tenth, one hundredth and one thousandth give 0.111. The option 1.11 puts the digits in the wrong columns, 0.101 skips the hundredths, and 0.3 adds the three digits as whole numbers. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 58,
+   "answer": "0",
+   "logic": "The additive identity is the number that leaves any number unchanged when added, and a + 0 = a for every a, so the identity is zero. The option 1 would change the number, -1 would subtract one from it, and 10 would make it ten times larger. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 59,
+   "answer": "1",
+   "logic": "The multiplicative identity leaves a number unchanged when multiplied, and a x 1 = a for every a, so the identity is one. Zero would wipe every number out, and -1 and 10 change it, so only 1 can be the identity. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 60,
+   "answer": "1",
+   "logic": "The reciprocal of a number is one divided by it, so multiplying the two gives a x 1/a = 1 for any non-zero number. The options the number itself, its square and 0 describe squaring or nothing at all, not this pair. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 61,
+   "answer": "both 3 and 5",
+   "logic": "Fifteen is 3 x 5, so every multiple of 15 is a multiple of both 3 and 5, although not every multiple of 3 or of 5 is a multiple of fifteen. That is why the answer needs both factors together, not one of them. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 62,
+   "answer": "1",
+   "logic": "Take the common denominator 6: 1/2 = 3/6, 1/3 = 2/6 and 1/6 stays as it is, so the sum is (3 + 2 + 1)/6 = 6/6 = 1. The option 5/6 leaves out the sixth, and 1/2 and 2/3 are the first fraction and the sum of the first two only. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 63,
+   "answer": "33",
+   "logic": "The multiples are 3, 6, 9 and so on up to 99, so there are 99 / 3 = 33 of them, and 100 itself is not a multiple. The option 34 comes from rounding 100/3 upward, and 30 and 32 stop the list too early. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 64,
+   "answer": "180",
+   "logic": "The smallest is 100 and the largest is 995, and both are multiples of 5, so the count is (995 - 100)/5 + 1 = 180. The option 200 divides all three-digit numbers by five without the offset, and 190 and 210 miss the end points. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 65,
+   "answer": "28",
+   "logic": "Square each number first, 8 x 8 = 64 and 6 x 6 = 36, then subtract to get 28; the same answer comes from (8 - 6)(8 + 6) = 2 x 14. The option 14 is only the sum, 4 is only the difference, and 100 comes from adding the squares. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  },
+  {
+   "q": 66,
+   "answer": "10",
+   "logic": "The first multiple of 4 above 10 is 12 and the last below 50 is 48, so the count is (48 - 12)/4 + 1 = 10. The option 9 drops one end, 8 stops too early, and 11 counts 52 as well, which lies outside the range. every key recomputed from first principles (prime factorisation, divisibility rules, series formulas, digit-place arithmetic, exact decimal expansion) and then compared with the keyed option"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 20,
+   "was": "asked for the smallest number to add to 1234 to make it divisible by 9 and keyed 5",
+   "now": "8 is keyed; 1234 + 8 = 1242 and 1 + 2 + 4 + 2 = 9",
+   "source": "arithmetic: digits of 1234 sum to 10, next multiple of 9 is 18",
+   "why": "wrong key - 1234 + 5 = 1239 has digit sum 15, so 5 cannot be right and 8 is the only option that works"
+  },
+  {
+   "q": 27,
+   "was": "the stem listed sqrt(2), pi, 22/7 and sqrt(5) and asked which is rational, printing the key 22/7 in the stem",
+   "now": "the stem asks \"Which of the following numbers is rational?\" and the four numbers appear only in the options",
+   "why": "rule A, answer printed in the stem"
+  },
+  {
+   "q": 42,
+   "was": "\"the number of integers between -5 and 5\" with 9 keyed while 11 was also an option",
+   "now": "the stem says \"strictly between\", so the end points are excluded and 9 is the only reading",
+   "why": "two defensible answers, resolved in the stem"
+  },
+  {
+   "q": 50,
+   "was": "\"the place value of the digit 0 in 5072\" with 0 keyed, while Hundreds, Tens and Thousands were the other options",
+   "now": "the stem asks in which place the 0 stands and Hundreds is keyed",
+   "why": "a place-value question cannot offer place names as options"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese: sqrt(25), sqrt(2), sqrt(3), sqrt(5), sqrt(1764), sqrt(0.0081), sqrt(2.25) and pi replaced by √25, √2, √3, √5, √1764, √0.0081, √2.25 and π",
+   "why": "Latin function names and the word pi inside Assamese"
+  }
+ ]
+}

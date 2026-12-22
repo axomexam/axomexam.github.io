@@ -1,0 +1,81 @@
+{
+ "batch": 738,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/geometry/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 129 items with q.en/as, four options, correct and explanation.en/as. Every numeric item is a standard formula on numbers printed in the stem, so the file can be recomputed end to end",
+ "mode": "129-item geometry drill: third angle x20, supplement x20, complement x16, Pythagoras x15, triangle area x14, circle area/circumference x30 (pi = 22/7), regular-polygon interior angle x10, four concept items. Recomputed with exact fractions: 104 exact matches, 21 correct two-decimal roundings of 22/7 values, 1 wrong key (Q123 regular 7-gon angle 128.57 keyed 128), 1 frame fix (Q128 rhombus also satisfied the stem), 3 rule-A stems, 71 option sets glossed",
+ "summary": {
+  "scanned": 129,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 3,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 4,
+  "factual_wrong": 1,
+  "structural_fixes": 3,
+  "total_corrections": 4,
+  "explanation_rewrites": 129,
+  "already_correct": 128,
+  "removed": 0,
+  "rebalanced": 10,
+  "blind_reaudit": "129/129 recomputed from the stem alone, and a fresh sample of 21 with seed 738 matched 21/21",
+  "gate": "PASS 129/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A34 B31 C32 D32, longest run 2",
+   "after": "A32 B32 C32 D33, longest run 1"
+  },
+  "removal": "129->129, 0 questions/options removed",
+  "parity": "70 questions had English-only options (degrees, cm, sq cm); all were translated, plus the four concept option sets",
+  "verified_rows": 129,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 129 - correct, every value is computed from numbers in the stem",
+  "unverified": "no claim rests on an outside source"
+ },
+ "defects": [
+  {
+   "q": 123,
+   "kind": "wrong key, truncated",
+   "was": "each interior angle of a regular 7-gon keyed to 128 degrees",
+   "now": "128.57 degrees is keyed",
+   "why": "((7 - 2) x 180) / 7 = 900/7 = 128.57, and the exact value was in no option"
+  },
+  {
+   "q": 128,
+   "kind": "two defensible answers",
+   "was": "a quadrilateral whose opposite sides are parallel and equal, with rhombus in the options - a rhombus satisfies that too",
+   "now": "the stem adds that the four sides are not all equal, so only the parallelogram fits",
+   "why": "the description must single out one option"
+  },
+  {
+   "q": 24,
+   "kind": "answer printed in the stem (rule A)",
+   "was": "the supplement of 90 degrees, answer 90 degrees",
+   "now": "the supplement of a right angle",
+   "why": "rule A"
+  },
+  {
+   "q": 44,
+   "kind": "answer printed in the stem (rule A)",
+   "was": "the complement of 45 degrees, answer 45 degrees",
+   "now": "the complement of half a right angle",
+   "why": "rule A"
+  },
+  {
+   "q": 33,
+   "kind": "answer printed in the stem (rule A, substring)",
+   "was": "the supplement of 140 degrees keyed to 40 degrees, and 40 degrees sat inside 140 degrees",
+   "now": "the supplement of 130 degrees is 50 degrees",
+   "why": "rule A"
+  }
+ ],
+ "notes": [
+  "**One wrong key**: Q123 asked for the interior angle of a regular 7-gon. The exact value is 900/7 = 128.57 degrees, the key was the truncated 128, and no option carried 128.57. The option now does and is keyed - the same truncation fault as batches 736 and 737.",
+  "**Q128 was a frame defect, not a key defect**: 'opposite sides parallel and equal' describes a parallelogram *and* a rhombus, and both were options. The stem now excludes the rhombus by saying the four sides are not all equal.",
+  "**21 keys are roundings of 22/7 results** (314.29, 62.86, 78.57, 31.43, 3.14, 6.29, 12.57, 50.29, 25.14, 113.14, 37.71, 201.14, 56.57, 380.29, 69.14, 452.57, 75.43 and the exact ones). Each was checked against the exact fraction and each is the correct two-decimal rounding, so no key moved.",
+  "**The rest of the file is sound**: 104 keys were exact, including all 20 third-angle items, all 36 supplement/complement items with whole answers, all 15 Pythagorean triples and all 14 triangle areas.",
+  "**Parity was the biggest single defect count**: 70 questions had Latin-only options. Every option now carries an Assamese gloss (ডিগ্ৰী, ছেমি, বৰ্গ ছেমি)."
+ ]
+}

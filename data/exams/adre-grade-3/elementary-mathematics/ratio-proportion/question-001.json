@@ -7,12 +7,12 @@
     },
     "options": [
       {
-        "en": "3 : 2",
-        "as": "3 : 2"
-      },
-      {
         "en": "2 : 3",
         "as": "2 : 3"
+      },
+      {
+        "en": "3 : 2",
+        "as": "3 : 2"
       },
       {
         "en": "4 : 6",
@@ -23,10 +23,10 @@
         "as": "6 : 9"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Dividing both terms by 12 gives 2 : 3.",
-      "as": "দুয়োটা পদ 12 ৰে ভাগ কৰিলে 2 : 3 পোৱা যায়।"
+      "en": "Divide both terms by the largest number that divides them both, which is 12: 24/12 = 2 and 36/12 = 3. The option 3 : 2 turns the pair round, and no further common factor is left, so 2 : 3 is the simplest form. So the answer is 2 : 3.",
+      "as": "দুয়োটা পদক সৰ্ববৃহৎ সাধাৰণ গুণনীয়ক 12 ৰে হৰণ কৰা হয়: 24/12 = 2 আৰু 36/12 = 3। 3 : 2 বিকল্পই ক্ৰম ওলোটা কৰে, আৰু আৰু কোনো সাধাৰণ গুণনীয়ক নাই, গতিকে 2 : 3 হ’ল সৰলতম ৰূপ। গতিকে উত্তৰটো 2 : 3।"
     }
   },
   {
@@ -45,8 +45,8 @@
         "as": "9 : 14"
       },
       {
-        "en": "18 : 28",
-        "as": "18 : 28"
+        "en": "12 : 21",
+        "as": "12 : 21"
       },
       {
         "en": "2 : 3",
@@ -55,8 +55,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "a : c = (3 x 6) : (4 x 7) = 18 : 28 = 9 : 14.",
-      "as": "a : c = (3 x 6) : (4 x 7) = 18 : 28 = 9 : 14।"
+      "en": "The middle term b must match in both ratios. Multiply the first by 6 and the second by 4 so b becomes 24: a : b = 18 : 24 and b : c = 24 : 28. Then a : c is 18 : 28, which is 9 : 14 in lowest terms. So the answer is 9 : 14.",
+      "as": "মধ্যপদ b দুয়োটা অনুপাতে একেই হ’ব লাগে। প্ৰথমটো 6 ৰে আৰু দ্বিতীয়টো 4 ৰে পূৰণ কৰিলে b = 24 হয়: a : b = 18 : 24 আৰু b : c = 24 : 28। তেতিয়া a : c = 18 : 28, যাৰ সৰল ৰূপ 9 : 14। গতিকে উত্তৰটো 9 : 14।"
     }
   },
   {
@@ -75,18 +75,18 @@
         "as": "20"
       },
       {
-        "en": "18",
-        "as": "18"
-      },
-      {
         "en": "15",
         "as": "15"
+      },
+      {
+        "en": "18",
+        "as": "18"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "x = 5 x 12 / 4 = 15.",
-      "as": "x = 5 x 12 / 4 = 15।"
+      "en": "In a proportion the cross products are equal, so 4x = 5 x 12 = 60 and x = 15. Checking, 4 : 5 and 12 : 15 both multiply to 60 across, so the two ratios are the same. So the answer is 15.",
+      "as": "অনুপাতত ক্ৰছ গুণফল সমান হয়, গতিকে 4x = 5 x 12 = 60 আৰু x = 15। পৰীক্ষা: 4 : 5 আৰু 12 : 15 ৰ ক্ৰছ গুণফল দুয়োটা 60, গতিকে দুয়োটা অনুপাত একেই। গতিকে উত্তৰটো 15।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "x = 7 x 27 / 21 = 9.",
-      "as": "x = 7 x 27 / 21 = 9।"
+      "en": "Cross multiply: 7 x 27 = 21x, so 189 = 21x and x = 9. Checking the simplified form, 21 : 27 divides by 3 to 7 : 9, which matches 7 : x exactly. So the answer is 9.",
+      "as": "ক্ৰছ পূৰণ কৰা হয়: 7 x 27 = 21x, গতিকে 189 = 21x আৰু x = 9। সৰল ৰূপত 21 : 27 ক 3 ৰে হৰণ কৰিলে 7 : 9 হয়, যি 7 : x ৰ সৈতে ঠিক মিলে। গতিকে উত্তৰটো 9।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A = 2/5 x 1200 = 480.",
-      "as": "A = 2/5 x 1200 = 480।"
+      "en": "The ratio 2 : 3 makes five equal parts, and 1,200/5 = 240 in one part, so A's two parts are 2 x 240 = 480. B's three parts come to 720, and 480 + 720 = 1,200 checks the total. So the answer is 480.",
+      "as": "2 : 3 অনুপাতে পাঁচ সমান ভাগ হয়, আৰু এভাগত 1,200/5 = 240, গতিকে A ৰ দুই ভাগ 2 x 240 = 480। B ৰ তিনি ভাগ 720, আৰু 480 + 720 = 1,200 ৰ পৰা মুঠ মিলে। গতিকে উত্তৰটো 480।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Q = 5/9 x 900 = 500.",
-      "as": "Q = 5/9 x 900 = 500।"
+      "en": "Nine parts hold 900, so one part is 100 and Q's five parts are 5 x 100 = 500. P's four parts are 400, and the two shares add back to 900 as the stem says. So the answer is 500.",
+      "as": "ন ভাগত 900 ধৰে, গতিকে এভাগ 100 আৰু Q ৰ পাঁচ ভাগ 5 x 100 = 500। P ৰ চাৰি ভাগ 400, আৰু দুয়োটা অংশ যোগ কৰিলে 900 হয়। 480 আৰু 720 যোগ কৰিলে 900 হয়, গতিকে দুয়োটা অংশৰ যোগেই মুঠ ধন নিশ্চিত কৰে। গতিকে উত্তৰটো 500।"
     }
   },
   {
@@ -187,26 +187,26 @@
     },
     "options": [
       {
-        "en": "40",
-        "as": "40"
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "32",
         "as": "32"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "40",
+        "as": "40"
       },
       {
         "en": "48",
         "as": "48"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "5/8 x 64 = 40.",
-      "as": "5/8 x 64 = 40।"
+      "en": "The ratio 3 : 5 makes eight parts holding 64, so each part is 8 and the larger of the two numbers is 5 x 8 = 40. The smaller is 24, and 40 + 24 = 64. So the answer is 40.",
+      "as": "3 : 5 অনুপাতে আঠ ভাগত 64 ধৰে, গতিকে এভাগ 8 আৰু ডাঙৰ সংখ্যা 5 x 8 = 40। সৰুটো 24, আৰু 40 + 24 = 64। 40 : 24 ৰ সৰল ৰূপ 5 : 3, গতিকে সংখ্যা দুটা সঁচাকৈয়ে 3 : 5 অনুপাতত আছে। গতিকে উত্তৰটো 40।"
     }
   },
   {
@@ -221,22 +221,22 @@
         "as": "25"
       },
       {
-        "en": "30",
-        "as": "30"
+        "en": "42",
+        "as": "42"
       },
       {
         "en": "35",
         "as": "35"
       },
       {
-        "en": "42",
-        "as": "42"
+        "en": "30",
+        "as": "30"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Each part = 12/2 = 6, so the smaller is 5 x 6 = 30.",
-      "as": "প্ৰতিটো অংশ = 12/2 = 6, গতিকে সৰুটো 5 x 6 = 30।"
+      "en": "The difference of 12 years is the gap between 5 parts and 7 parts, that is two parts, so one part is 6. The smaller number is 5 x 6 = 30 and the larger 42, whose difference is 12. So the answer is 30.",
+      "as": "12 ৰ পাৰ্থক্য হ’ল 5 আৰু 7 ভাগৰ মাজৰ ব্যৱধান, অৰ্থাৎ দুই ভাগ, গতিকে এভাগ 6। সৰু সংখ্যা 5 x 6 = 30 আৰু ডাঙৰ 42, যাৰ পাৰ্থক্য 12। 42 - 30 = 12, গতিকে পাৰ্থক্যও প্ৰশ্নৰ সৈতে মিলে আৰু অনুপাত 5 : 7 ৰয়। গতিকে উত্তৰটো 30।"
     }
   },
   {
@@ -247,26 +247,26 @@
     },
     "options": [
       {
-        "en": "2 : 3 : 5",
-        "as": "2 : 3 : 5"
+        "en": "8 : 12 : 15",
+        "as": "8 : 12 : 15"
       },
       {
         "en": "2 : 4 : 5",
         "as": "2 : 4 : 5"
       },
       {
-        "en": "8 : 12 : 15",
-        "as": "8 : 12 : 15"
+        "en": "2 : 3 : 5",
+        "as": "2 : 3 : 5"
       },
       {
         "en": "6 : 9 : 10",
         "as": "6 : 9 : 10"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Make b common: a : b = 8 : 12 and b : c = 12 : 15, so a : b : c = 8 : 12 : 15.",
-      "as": "b সাধাৰণ কৰিলে: a : b = 8 : 12 আৰু b : c = 12 : 15, গতিকে 8 : 12 : 15।"
+      "en": "The shared term b must be the same in both ratios, so use the lcm of 3 and 4, which is 12: a : b becomes 8 : 12 and b : c becomes 12 : 15. Reading the three terms together gives 8 : 12 : 15. So the answer is 8 : 12 : 15.",
+      "as": "দুয়োটা অনুপাতত ৰাইজুটা পদ b একেই হ’ব লাগে, গতিকে 3 আৰু 4 ৰ লসাগু 12 লোৱা হয়: a : b = 8 : 12 আৰু b : c = 12 : 15। তিনিও পদ একেলগে ল’লে 8 : 12 : 15। গতিকে উত্তৰটো 8 : 12 : 15।"
     }
   },
   {
@@ -281,22 +281,22 @@
         "as": "5 : 8"
       },
       {
-        "en": "8 : 13",
-        "as": "8 : 13"
+        "en": "13 : 8",
+        "as": "13 : 8"
       },
       {
         "en": "13 : 5",
         "as": "13 : 5"
       },
       {
-        "en": "13 : 8",
-        "as": "13 : 8"
+        "en": "8 : 13",
+        "as": "8 : 13"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "(5 + 8) : 8 = 13 : 8.",
-      "as": "(5 + 8) : 8 = 13 : 8।"
+      "en": "With x = 5 parts and y = 8 parts, x + y = 13 parts, so (x + y) : y is 13 : 8. The y term does not change because the comparison is made against y itself. So the answer is 13 : 8.",
+      "as": "x = 5 ভাগ আৰু y = 8 ভাগ ধৰিলে x + y = 13 ভাগ, গতিকে (x + y) : y = 13 : 8। y পদ সলনি নহয়, কাৰণ তুলনা y ৰ সৈতেই কৰা হৈছে। গতিকে উত্তৰটো 13 : 8।"
     }
   },
   {
@@ -311,22 +311,22 @@
         "as": "3 : 4"
       },
       {
-        "en": "3 : 8",
-        "as": "3 : 8"
-      },
-      {
         "en": "9 : 16",
         "as": "9 : 16"
+      },
+      {
+        "en": "3 : 8",
+        "as": "3 : 8"
       },
       {
         "en": "45 : 2",
         "as": "45 : 2"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "2 hours = 120 minutes, so 45 : 120 = 3 : 8.",
-      "as": "2 ঘণ্টা = 120 মিনিট, গতিকে 45 : 120 = 3 : 8।"
+      "en": "A ratio needs the same unit on both sides, so turn 2 hours into 120 minutes: 45 : 120. Dividing both by 15 gives 3 : 8, and the answer 45 : 2 is meaningless because the units differ. So the answer is 3 : 8.",
+      "as": "অনুপাতৰ দুয়োফালে একেই একক লাগে, গতিকে 2 ঘণ্টাক 120 মিনিট কৰা হয়: 45 : 120। দুয়োটাকে 15 ৰে হৰণ কৰিলে 3 : 8, আৰু 45 : 2 ৰ কোনো অৰ্থ নাই কাৰণ একক বেলেগ। গতিকে উত্তৰটো 3 : 8।"
     }
   },
   {
@@ -341,22 +341,22 @@
         "as": "1 : 2"
       },
       {
-        "en": "1 : 4",
-        "as": "1 : 4"
+        "en": "5 : 1",
+        "as": "5 : 1"
       },
       {
         "en": "25 : 1",
         "as": "25 : 1"
       },
       {
-        "en": "50 : 2",
-        "as": "50 : 2"
+        "en": "1 : 4",
+        "as": "1 : 4"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "2 rupees = 200 paise, so 50 : 200 = 1 : 4.",
-      "as": "2 টকা = 200 পইচা, গতিকে 50 : 200 = 1 : 4।"
+      "en": "Two rupees is 200 paise, so the ratio is 50 : 200, which divides by 50 to 1 : 4. The option 25 : 1 compares rupees to paise the wrong way round and also inverts the terms. So the answer is 1 : 4.",
+      "as": "দুই টকা মানে 200 পইচা, গতিকে অনুপাত 50 : 200, যি 50 ৰে হৰণ কৰিলে 1 : 4 হয়। 25 : 1 বিকল্পই টকা আৰু পইচাক ওলোটা দিশত তুলনা কৰে আৰু পদবোৰো ওলোটা কৰে। গতিকে উত্তৰটো 1 : 4।"
     }
   },
   {
@@ -367,8 +367,8 @@
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
+        "en": "40",
+        "as": "40"
       },
       {
         "en": "35",
@@ -379,14 +379,14 @@
         "as": "45"
       },
       {
-        "en": "40",
-        "as": "40"
+        "en": "30",
+        "as": "30"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "3 : 8 = 15 : x, so x = 8 x 15 / 3 = 40.",
-      "as": "3 : 8 = 15 : x, গতিকে x = 8 x 15 / 3 = 40।"
+      "en": "The fourth proportional x satisfies 3 : 8 = 15 : x, so cross multiplying gives 3x = 120 and x = 40. Checking, 8 x 15 = 120 = 3 x 40, so the proportion holds. So the answer is 40.",
+      "as": "চতুৰ্থ সমানুপাতী x ৰ বাবে 3 : 8 = 15 : x, গতিকে ক্ৰছ পূৰণত 3x = 120 আৰু x = 40। পৰীক্ষা: 8 x 15 = 120 = 3 x 40, গতিকে সমানুপাত মিলে। গতিকে উত্তৰটো 40।"
     }
   },
   {
@@ -401,22 +401,22 @@
         "as": "100"
       },
       {
-        "en": "12.5",
-        "as": "12.5"
+        "en": "10",
+        "as": "10"
       },
       {
         "en": "14.5",
         "as": "14.5"
       },
       {
-        "en": "10",
-        "as": "10"
+        "en": "12.5",
+        "as": "12.5"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Mean proportional = sqrt(4 x 25) = 10.",
-      "as": "মধ্যসমানুপাতী = sqrt(4 x 25) = 10।"
+      "en": "The mean proportional is the square root of the product: root of 4 x 25 = root of 100 = 10. Checking, 4 : 10 = 10 : 25, since both sides simplify to 2 : 5. So the answer is 10.",
+      "as": "মধ্যম সমানুপাতী হ’ল গুণফলৰ বৰ্গমূল: 4 x 25 = 100 ৰ বৰ্গমূল 10। পৰীক্ষা: 4 : 10 = 10 : 25, কাৰণ দুয়োফালে 2 : 5 হয়। 4, 10 আৰু 25 লৈ গ'লে 4 x 25 = 10 x 10 = 100, গতিকে মধ্যম পদটোৱে সমানুপাত ৰক্ষা কৰে। গতিকে উত্তৰটো 10।"
     }
   },
   {
@@ -431,22 +431,22 @@
         "as": "15"
       },
       {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "18",
         "as": "18"
+      },
+      {
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "24",
         "as": "24"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "9 : 12 = 12 : x, so x = 12 x 12 / 9 = 16.",
-      "as": "9 : 12 = 12 : x, গতিকে x = 12 x 12 / 9 = 16।"
+      "en": "The third proportional x satisfies 9 : 12 = 12 : x, so 9x = 144 and x = 16. The middle term 12 is used twice, which is what makes it the third proportional and not the fourth. So the answer is 16.",
+      "as": "তৃতীয় সমানুপাতী x ৰ বাবে 9 : 12 = 12 : x, গতিকে 9x = 144 আৰু x = 16। মধ্যপদ 12 দুবাৰ ব্যৱহাৰ হয়, সেইবাবেই ই তৃতীয় সমানুপাতী, চতুৰ্থ নহয়। 9 x 16 = 144 = 12 x 12, গতিকে তিনিও পদে সমানুপাতত থাকে আৰু উত্তৰ নিশ্চিত হয়। গতিকে উত্তৰটো 16।"
     }
   },
   {
@@ -457,8 +457,8 @@
     },
     "options": [
       {
-        "en": "15,000",
-        "as": "15,000"
+        "en": "18,000",
+        "as": "18,000"
       },
       {
         "en": "14,000",
@@ -469,14 +469,14 @@
         "as": "12,000"
       },
       {
-        "en": "18,000",
-        "as": "18,000"
+        "en": "15,000",
+        "as": "15,000"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "One worker earns 9,000/15 = 600, so 25 x 600 = 15,000.",
-      "as": "এজন শ্ৰমিকে 9,000/15 = 600 উপাৰ্জন কৰে, গতিকে 25 x 600 = 15,000।"
+      "en": "One worker earns 9,000/15 = 600 a day, so twenty-five workers earn 25 x 600 = 15,000. Earnings rise with the number of workers, so multiplying is right and dividing would be wrong. So the answer is 15,000.",
+      "as": "এজন শ্ৰমিকৰ দৈনিক আয় 9,000/15 = 600, গতিকে পঁচিশজনৰ আয় 25 x 600 = 15,000। শ্ৰমিক বঢ়াৰ লগে লগে আয় বাঢ়ে, গতিকে পূৰণ শুদ্ধ আৰু হৰণ ভুল হ’ব। শ্ৰমিকৰ সংখ্যা 15 ৰ পৰা 25 লৈ বাঢ়িলে আয়ো একেই অনুপাতত, অৰ্থাৎ 5/3 গুণ বাঢ়িব লাগে। গতিকে উত্তৰটো 15,000।"
     }
   },
   {
@@ -487,12 +487,12 @@
     },
     "options": [
       {
-        "en": "160",
-        "as": "160"
-      },
-      {
         "en": "180",
         "as": "180"
+      },
+      {
+        "en": "160",
+        "as": "160"
       },
       {
         "en": "170",
@@ -503,10 +503,10 @@
         "as": "190"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "One pen = 12, so 15 x 12 = 180.",
-      "as": "এটা কলম = 12, গতিকে 15 x 12 = 180।"
+      "en": "One pen costs 96/8 = 12 rupees, so fifteen pens cost 15 x 12 = 180. The unit price must be found first, and the total then grows in proportion to the number of pens. So the answer is 180.",
+      "as": "এটা কলমৰ দাম 96/8 = 12 টকা, গতিকে পোন্ধৰটা কলমৰ দাম 15 x 12 = 180। প্ৰথমে একক দাম উলিয়াব লাগে, তাৰ পিছত কলমৰ সংখ্যাৰ অনুপাতে মুঠ দাম বাঢ়ে। 8 ৰ পৰা 15 লৈ সংখ্যা প্ৰায় দুগুণ, গতিকে দামো 96 ৰ পৰা প্ৰায় দুগুণ হোৱা স্বাভাৱিক। গতিকে উত্তৰটো 180।"
     }
   },
   {
@@ -521,22 +521,22 @@
         "as": "6 দিন"
       },
       {
-        "en": "10 days",
-        "as": "10 দিন"
+        "en": "8 days",
+        "as": "8 দিন"
       },
       {
         "en": "9 days",
         "as": "9 দিন"
       },
       {
-        "en": "8 days",
-        "as": "8 দিন"
+        "en": "10 days",
+        "as": "10 দিন"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Inverse proportion: 6 x 12 = 9 x d, so d = 8.",
-      "as": "প্ৰতিক্ৰম অনুপাত: 6 x 12 = 9 x d, গতিকে d = 8।"
+      "en": "The work needs 6 x 12 = 72 man-days in all. With nine men the same 72 man-days are shared, so it takes 72/9 = 8 days, which is less than twelve as expected. So the answer is 8 days.",
+      "as": "কামটোত মুঠ 6 x 12 = 72 মানুহ-দিন লাগে। নজন মানুহে একেই 72 মানুহ-দিন ভগাই লয়, গতিকে 72/9 = 8 দিন লাগে, যি বাৰ দিনতকৈ কম। 6 x 12 = 9 x 8 = 72, গতিকে দুয়ো ক্ষেত্ৰতে মানুহ-দিনৰ সংখ্যা একেই থাকে। গতিকে উত্তৰটো 8 দিন।"
     }
   },
   {
@@ -551,22 +551,22 @@
         "as": "25 ঘণ্টা"
       },
       {
-        "en": "50 hours",
-        "as": "50 ঘণ্টা"
-      },
-      {
         "en": "40 hours",
         "as": "40 ঘণ্টা"
+      },
+      {
+        "en": "50 hours",
+        "as": "50 ঘণ্টা"
       },
       {
         "en": "60 hours",
         "as": "60 ঘণ্টা"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Inverse proportion: 10 x 5 = 1 x t, so t = 50 hours.",
-      "as": "প্ৰতিক্ৰম অনুপাত: 10 x 5 = 1 x t, গতিকে t = 50 ঘণ্টা।"
+      "en": "Ten machines doing 500 items in 5 hours means 50 machine-hours for the batch. One machine alone must therefore run all 50 hours, which is ten times as long. So the answer is 50 hours.",
+      "as": "দহ মেচিনে 5 ঘণ্টাত 500 বস্তু কৰে মানে সেই কামত 50 মেচিন-ঘণ্টা লাগে। গতিকে এটা মেচিনে অকলে 50 ঘণ্টা চলিব লাগিব, যি দহ গুণ বেছি সময়। মেচিনৰ সংখ্যা দহ ভাগৰ এভাগ হ'লে সময় দহ গুণ, অৰ্থাৎ 5 x 10 = 50 ঘণ্টা হয়। গতিকে উত্তৰটো 50 ঘণ্টা।"
     }
   },
   {
@@ -585,18 +585,18 @@
         "as": "7 ঘণ্টা"
       },
       {
-        "en": "6 hours",
-        "as": "6 ঘণ্টা"
-      },
-      {
         "en": "8 hours",
         "as": "8 ঘণ্টা"
+      },
+      {
+        "en": "6 hours",
+        "as": "6 ঘণ্টা"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Speed = 60 km/h, so 360 / 60 = 6 hours.",
-      "as": "গতি = 60 কিমি/ঘণ্টা, গতিকে 360 / 60 = 6 ঘণ্টা।"
+      "en": "The car's speed is 240/4 = 60 km an hour, so 360 km takes 360/60 = 6 hours. Distance and time rise together at a fixed speed, which is why the hours are found by division. So the answer is 6 hours.",
+      "as": "গাড়ীৰ গতি 240/4 = 60 কিলোমিটাৰ প্ৰতি ঘণ্টা, গতিকে 360 কিলোমিটাৰত 360/60 = 6 ঘণ্টা লাগে। স্থিৰ গতিত দূৰত্ব আৰু সময় একেলগে বাঢ়ে, সেইবাবেই ঘণ্টা হৰণেৰে পোৱা যায়। 240 : 360 = 4 : 6 = 2 : 3, গতিকে সময়ৰ অনুপাতো একেই, আৰু 4 ঘণ্টাৰ পৰা 6 ঘণ্টা হয়। গতিকে উত্তৰটো 6 ঘণ্টা।"
     }
   },
   {
@@ -607,8 +607,8 @@
     },
     "options": [
       {
-        "en": "400",
-        "as": "400"
+        "en": "600",
+        "as": "600"
       },
       {
         "en": "500",
@@ -619,14 +619,14 @@
         "as": "700"
       },
       {
-        "en": "600",
-        "as": "600"
+        "en": "400",
+        "as": "400"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "B = 3/9 x 1800 = 600.",
-      "as": "B = 3/9 x 1800 = 600।"
+      "en": "Nine parts hold 1,800, so one part is 200 and B's three parts are 3 x 200 = 600. A gets 400 and C gets 800, and the three shares add to the 1,800 given. So the answer is 600.",
+      "as": "ন ভাগত 1,800 ধৰে, গতিকে এভাগ 200 আৰু B ৰ তিনি ভাগ 3 x 200 = 600। A ৰ 400 আৰু C ৰ 800, আৰু তিনিওটা অংশ যোগ কৰিলে 1,800 হয়। 400 + 600 + 800 = 1,800, গতিকে তিনিওটা অংশৰ যোগে মুঠ 1,800 নিশ্চিত কৰে। গতিকে উত্তৰটো 600।"
     }
   },
   {
@@ -637,12 +637,12 @@
     },
     "options": [
       {
-        "en": "2,400",
-        "as": "2,400"
-      },
-      {
         "en": "1,800",
         "as": "1,800"
+      },
+      {
+        "en": "2,400",
+        "as": "2,400"
       },
       {
         "en": "1,200",
@@ -653,10 +653,10 @@
         "as": "2,600"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "C = 6/11 x 4400 = 2400.",
-      "as": "C = 6/11 x 4400 = 2400।"
+      "en": "The ratio 2 : 3 : 6 makes eleven parts holding 4,400, so one part is 400 and C's six parts are 6 x 400 = 2,400. A gets 800 and B 1,200, which together make up the rest. So the answer is 2,400.",
+      "as": "2 : 3 : 6 অনুপাতে এঘাৰ ভাগত 4,400 ধৰে, গতিকে এভাগ 400 আৰু C ৰ ছয় ভাগ 6 x 400 = 2,400। A ৰ 800 আৰু B ৰ 1,200, যি বাকী অংশ গঠন কৰে। গতিকে উত্তৰটো 2,400।"
     }
   },
   {
@@ -675,18 +675,18 @@
         "as": "15 : 8"
       },
       {
-        "en": "6 : 20",
-        "as": "6 : 20"
-      },
-      {
         "en": "5 : 8",
         "as": "5 : 8"
+      },
+      {
+        "en": "6 : 20",
+        "as": "6 : 20"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Compound ratio = (3 x 5) : (4 x 6) = 15 : 24 = 5 : 8.",
-      "as": "যৌগিক অনুপাত = (3 x 5) : (4 x 6) = 15 : 24 = 5 : 8।"
+      "en": "A compound ratio multiplies the corresponding terms: 3 x 5 = 15 and 4 x 6 = 24, and 15 : 24 reduces by 3 to 5 : 8. Adding the terms instead would be a mistake. So the answer is 5 : 8.",
+      "as": "যৌগিক অনুপাতত সংশ্লিষ্ট পদবোৰ পূৰণ কৰা হয়: 3 x 5 = 15 আৰু 4 x 6 = 24, আৰু 15 : 24 ক 3 ৰে হৰণ কৰিলে 5 : 8। পদবোৰ যোগ কৰাটো ভুল হ’ব। গতিকে উত্তৰটো 5 : 8।"
     }
   },
   {
@@ -697,8 +697,8 @@
     },
     "options": [
       {
-        "en": "4 : 14",
-        "as": "4 : 14"
+        "en": "2 : 49",
+        "as": "2 : 49"
       },
       {
         "en": "2 : 7",
@@ -715,8 +715,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The duplicate ratio squares both terms: 4 : 49.",
-      "as": "বৰ্গ অনুপাতে দুয়োটা পদৰ বৰ্গ কৰে: 4 : 49।"
+      "en": "A duplicate ratio squares both terms: 2 squared is 4 and 7 squared is 49, giving 4 : 49. Cubing would give the triplicate ratio 8 : 343, which is a different ratio altogether. So the answer is 4 : 49.",
+      "as": "দ্বিগুণ অনুপাতত দুয়োটা পদৰ বৰ্গ লোৱা হয়: 2 ৰ বৰ্গ 4 আৰু 7 ৰ বৰ্গ 49, গতিকে 4 : 49। ঘন কৰিলে ত্ৰিগুণ অনুপাত 8 : 343 হ’ব, যি সম্পূৰ্ণ বেলেগ অনুপাত। গতিকে উত্তৰটো 4 : 49।"
     }
   },
   {
@@ -727,8 +727,8 @@
     },
     "options": [
       {
-        "en": "3 : 7",
-        "as": "3 : 7"
+        "en": "6 : 7",
+        "as": "6 : 7"
       },
       {
         "en": "1296 : 2401",
@@ -739,14 +739,14 @@
         "as": "18 : 24.5"
       },
       {
-        "en": "6 : 7",
-        "as": "6 : 7"
+        "en": "3 : 7",
+        "as": "3 : 7"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The sub-duplicate ratio takes square roots: 6 : 7.",
-      "as": "বৰ্গমূল অনুপাতে বৰ্গমূল লয়: 6 : 7।"
+      "en": "A sub-duplicate ratio takes the square root of both terms: the root of 36 is 6 and the root of 49 is 7, so the ratio is 6 : 7. Squaring 6 : 7 again returns 36 : 49, which proves it. So the answer is 6 : 7.",
+      "as": "উপ-দ্বিগুণ অনুপাতত দুয়োটা পদৰ বৰ্গমূল লোৱা হয়: 36 ৰ বৰ্গমূল 6 আৰু 49 ৰ 7, গতিকে অনুপাত 6 : 7। 6 : 7 ৰ পুনৰ বৰ্গ কৰিলে 36 : 49 ঘূৰি আহে, যাৰ পৰা প্ৰমাণ হয়। গতিকে উত্তৰটো 6 : 7।"
     }
   },
   {
@@ -761,22 +761,22 @@
         "as": "-1/9"
       },
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "-9",
         "as": "-9"
+      },
+      {
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "1/9",
         "as": "1/9"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Let a = 4k and b = 5k; then (9k)/(-k) = -9.",
-      "as": "a = 4k আৰু b = 5k ধৰিলে (9k)/(-k) = -9।"
+      "en": "Put a = 4 parts and b = 5 parts: a + b = 9 and a - b = -1, so the value is 9 divided by -1, which is -9. The negative sign is unavoidable, because the larger term is being subtracted from the smaller. So the answer is -9.",
+      "as": "a = 4 ভাগ আৰু b = 5 ভাগ ধৰিলে a + b = 9 আৰু a - b = -1, গতিকে মান 9 ÷ -1 = -9। ঋণাত্মক চিহ্ন এৰাব নোৱাৰি, কাৰণ সৰু পদৰ পৰা ডাঙৰ পদ বিয়োগ হৈছে। গতিকে উত্তৰটো -9।"
     }
   },
   {
@@ -787,26 +787,26 @@
     },
     "options": [
       {
-        "en": "41 : 19",
-        "as": "41 : 19"
+        "en": "41 : 37",
+        "as": "41 : 37"
       },
       {
         "en": "19 : 41",
         "as": "19 : 41"
       },
       {
-        "en": "41 : 37",
-        "as": "41 : 37"
+        "en": "41 : 19",
+        "as": "41 : 19"
       },
       {
         "en": "37 : 41",
         "as": "37 : 41"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "With a = 7k, b = 9k: (14 + 27) : (28 - 9) = 41 : 19.",
-      "as": "a = 7k, b = 9k ধৰিলে: (14 + 27) : (28 - 9) = 41 : 19।"
+      "en": "With a = 7 and b = 9, 2a + 3b = 14 + 27 = 41 and 4a - b = 28 - 9 = 19, so the ratio is 41 : 19. Substituting the actual parts avoids mistakes with the coefficients. So the answer is 41 : 19.",
+      "as": "a = 7 আৰু b = 9 ধৰিলে 2a + 3b = 14 + 27 = 41 আৰু 4a - b = 28 - 9 = 19, গতিকে অনুপাত 41 : 19। প্ৰকৃত ভাগবোৰ বহুৱালে গুণাংকৰ ভুল এৰাই যায়। গতিকে উত্তৰটো 41 : 19।"
     }
   },
   {
@@ -825,18 +825,18 @@
         "as": "18"
       },
       {
-        "en": "15",
-        "as": "15"
-      },
-      {
         "en": "21",
         "as": "21"
+      },
+      {
+        "en": "15",
+        "as": "15"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "x = 5 x 9 / 3 = 15.",
-      "as": "x = 5 x 9 / 3 = 15।"
+      "en": "Cross multiplying gives 3x = 5 x 9 = 45, so x = 15. Checking, 3 : 5 and 9 : 15 are the same ratio because both simplify to 3 : 5. So the answer is 15.",
+      "as": "ক্ৰছ পূৰণত 3x = 5 x 9 = 45, গতিকে x = 15। পৰীক্ষা: 3 : 5 আৰু 9 : 15 একেই অনুপাত, কাৰণ দুয়োটা 3 : 5 লৈ সৰল হয়। 3 x 15 = 5 x 9 = 45, গতিকে ক্ৰছ গুণফল দুয়োটা সমান আৰু x = 15 শুদ্ধ। গতিকে উত্তৰটো 15।"
     }
   },
   {
@@ -847,26 +847,26 @@
     },
     "options": [
       {
-        "en": "28 and 80",
-        "as": "28 আৰু 80"
+        "en": "42 and 66",
+        "as": "42 আৰু 66"
       },
       {
         "en": "35 and 73",
         "as": "35 আৰু 73"
       },
       {
-        "en": "42 and 66",
-        "as": "42 আৰু 66"
+        "en": "28 and 80",
+        "as": "28 আৰু 80"
       },
       {
         "en": "49 and 59",
         "as": "49 আৰু 59"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Each part = 108/18 = 6, giving 42 and 66.",
-      "as": "প্ৰতিটো অংশ = 108/18 = 6, গতিকে 42 আৰু 66।"
+      "en": "The ratio 7 : 11 makes eighteen parts holding 108, so one part is 6 and the numbers are 7 x 6 = 42 and 11 x 6 = 66. Checking, 42 + 66 = 108 as the stem says. So the answer is 42 and 66.",
+      "as": "7 : 11 অনুপাতে ওঠৰ ভাগত 108 ধৰে, গতিকে এভাগ 6 আৰু সংখ্যা দুটা 7 x 6 = 42 আৰু 11 x 6 = 66। পৰীক্ষা: 42 + 66 = 108। গতিকে উত্তৰটো 42 আৰু 66।"
     }
   },
   {
@@ -877,12 +877,12 @@
     },
     "options": [
       {
-        "en": "44 and 77",
-        "as": "44 আৰু 77"
-      },
-      {
         "en": "40 and 73",
         "as": "40 আৰু 73"
+      },
+      {
+        "en": "44 and 77",
+        "as": "44 আৰু 77"
       },
       {
         "en": "48 and 81",
@@ -893,10 +893,10 @@
         "as": "52 আৰু 85"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Each part = 33/3 = 11, giving 44 and 77.",
-      "as": "প্ৰতিটো অংশ = 33/3 = 11, গতিকে 44 আৰু 77।"
+      "en": "The difference of 33 is the gap between 4 parts and 7 parts, that is three parts, so one part is 11. The numbers are 4 x 11 = 44 and 7 x 11 = 77, whose difference is 33. So the answer is 44 and 77.",
+      "as": "33 ৰ পাৰ্থক্য হ’ল 4 আৰু 7 ভাগৰ মাজৰ ব্যৱধান, অৰ্থাৎ তিনি ভাগ, গতিকে এভাগ 11। সংখ্যা 4 x 11 = 44 আৰু 7 x 11 = 77, যাৰ পাৰ্থক্য 33। গতিকে উত্তৰটো 44 আৰু 77।"
     }
   },
   {
@@ -907,26 +907,26 @@
     },
     "options": [
       {
-        "en": "18 years",
-        "as": "18 বছৰ"
+        "en": "20 years",
+        "as": "20 বছৰ"
       },
       {
         "en": "16 years",
         "as": "16 বছৰ"
       },
       {
-        "en": "20 years",
-        "as": "20 বছৰ"
+        "en": "18 years",
+        "as": "18 বছৰ"
       },
       {
         "en": "24 years",
         "as": "24 বছৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "A = 3/7 x 42 = 18 years.",
-      "as": "A = 3/7 x 42 = 18 বছৰ।"
+      "en": "Seven parts hold 42 years, so one part is 6 and A's three parts are 3 x 6 = 18 years. B is 24, and the two ages add to 42 as required. So the answer is 18 years.",
+      "as": "সাত ভাগত 42 বছৰ ধৰে, গতিকে এভাগ 6 আৰু A ৰ তিনি ভাগ 3 x 6 = 18 বছৰ। B ৰ 24, আৰু দুয়োৰে যোগ 42 হয়। 18 : 24 ৰ সৰল ৰূপ 3 : 4, গতিকে বয়সৰ অনুপাত প্ৰশ্নৰ সৈতে মিলে। গতিকে উত্তৰটো 18 বছৰ।"
     }
   },
   {
@@ -941,22 +941,22 @@
         "as": "25 লিটাৰ"
       },
       {
-        "en": "35 litres",
-        "as": "35 লিটাৰ"
+        "en": "40 litres",
+        "as": "40 লিটাৰ"
       },
       {
         "en": "30 litres",
         "as": "30 লিটাৰ"
       },
       {
-        "en": "40 litres",
-        "as": "40 লিটাৰ"
+        "en": "35 litres",
+        "as": "35 লিটাৰ"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Milk = 7/12 x 60 = 35 litres.",
-      "as": "গাখীৰ = 7/12 x 60 = 35 লিটাৰ।"
+      "en": "The mixture's 60 litres are shared in twelve parts, so one part is 5 litres and the milk's seven parts are 7 x 5 = 35 litres. The water is 25 litres, and 35 + 25 = 60. So the answer is 35 litres.",
+      "as": "মিশ্ৰণৰ 60 লিটাৰ বাৰ ভাগত ভগাই লোৱা হয়, গতিকে এভাগ 5 লিটাৰ আৰু গাখীৰৰ সাত ভাগ 7 x 5 = 35 লিটাৰ। পানী 25 লিটাৰ, আৰু 35 + 25 = 60। গতিকে উত্তৰটো 35 লিটাৰ।"
     }
   },
   {
@@ -967,12 +967,12 @@
     },
     "options": [
       {
-        "en": "40",
-        "as": "40"
-      },
-      {
         "en": "60",
         "as": "60"
+      },
+      {
+        "en": "40",
+        "as": "40"
       },
       {
         "en": "48",
@@ -983,10 +983,10 @@
         "as": "72"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Each part = 20, so 1-rupee coins number 60, worth 60.",
-      "as": "প্ৰতিটো অংশ = 20, গতিকে 1 টকাৰ মুদ্ৰা 60 টা, মূল্য 60।"
+      "en": "The 50 paise coins are four parts and number 80, so one part is 20 coins. The one rupee coins are three parts, that is 60 coins, and sixty one-rupee coins are worth 60 rupees. So the answer is 60.",
+      "as": "50 পইচাৰ মুদ্ৰা চাৰি ভাগ আৰু সংখ্যা 80, গতিকে এভাগ 20 টা মুদ্ৰা। এক টকাৰ মুদ্ৰা তিনিভাগ, অৰ্থাৎ 60 টা, আৰু ষাঠিটা এক টকাৰ মুদ্ৰাৰ মূল্য 60 টকা। 3 : 4 : 5 অনুপাতত 3 ভাগ = 60, 4 ভাগ = 80 আৰু 5 ভাগ = 100 টা মুদ্ৰা হয়। গতিকে উত্তৰটো 60।"
     }
   },
   {
@@ -997,12 +997,12 @@
     },
     "options": [
       {
-        "en": "400",
-        "as": "400"
-      },
-      {
         "en": "380",
         "as": "380"
+      },
+      {
+        "en": "400",
+        "as": "400"
       },
       {
         "en": "350",
@@ -1013,10 +1013,10 @@
         "as": "420"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "1 kg = 50, so 8 x 50 = 400.",
-      "as": "1 কেজি = 50, গতিকে 8 x 50 = 400।"
+      "en": "Rice costs 250/5 = 50 rupees a kilogram, so eight kilograms cost 8 x 50 = 400. The price per kilogram is fixed here, which is what makes the two quantities proportional. So the answer is 400.",
+      "as": "চাউলৰ দাম 250/5 = 50 টকা কিলোগ্ৰাম, গতিকে আঠ কিলোগ্ৰামৰ দাম 8 x 50 = 400। ইয়াত প্ৰতি কিলোগ্ৰামৰ দাম স্থিৰ, সেইবাবেই দুয়ো পৰিমাণ সমানুপাতিক। 5 : 8 = 250 : 400, গতিকে দুয়োটা অনুপাত সমান আৰু একক দাম 50 টকা হয়। গতিকে উত্তৰটো 400।"
     }
   },
   {
@@ -1027,26 +1027,26 @@
     },
     "options": [
       {
-        "en": "8 days",
-        "as": "8 দিন"
+        "en": "9 days",
+        "as": "9 দিন"
       },
       {
         "en": "6 days",
         "as": "6 দিন"
       },
       {
-        "en": "9 days",
-        "as": "9 দিন"
+        "en": "8 days",
+        "as": "8 দিন"
       },
       {
         "en": "12 days",
         "as": "12 দিন"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Inverse proportion: 12 x 10 = 15 x d, so d = 8.",
-      "as": "প্ৰতিক্ৰম অনুপাত: 12 x 10 = 15 x d, গতিকে d = 8।"
+      "en": "The work needs 12 x 10 = 120 man-days, and with fifteen men the same 120 man-days are shared, so it takes 120/15 = 8 days. More men means fewer days, so the joint time must fall below either man's own time. So the answer is 8 days.",
+      "as": "কামটোত 12 x 10 = 120 মানুহ-দিন লাগে, আৰু পোন্ধৰজন মানুহে একেই 120 মানুহ-দিন ভগাই লয়, গতিকে 120/15 = 8 দিন লাগে। বেছি মানুহ মানে কম দিন, গতিকে যুটীয়া সময় যিকোনো এজনৰ নিজৰ সময়তকৈ কম হ'ব লাগে। গতিকে উত্তৰটো 8 দিন।"
     }
   },
   {
@@ -1061,22 +1061,22 @@
         "as": "15 মিনিট"
       },
       {
-        "en": "20 minutes",
-        "as": "20 মিনিট"
+        "en": "45 minutes",
+        "as": "45 মিনিট"
       },
       {
         "en": "24 minutes",
         "as": "24 মিনিট"
       },
       {
-        "en": "45 minutes",
-        "as": "45 মিনিট"
+        "en": "20 minutes",
+        "as": "20 মিনিট"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Inverse proportion: 4 x 30 = 6 x t, so t = 20.",
-      "as": "প্ৰতিক্ৰম অনুপাত: 4 x 30 = 6 x t, গতিকে t = 20।"
+      "en": "Four taps take 30 minutes, so the tank needs 4 x 30 = 120 tap-minutes of filling. With six taps the same 120 tap-minutes are shared, giving 120/6 = 20 minutes, and more taps must mean less time. So the answer is 20 minutes.",
+      "as": "চাৰি টেপে 30 মিনিট লয়, গতিকে টেংকীত 4 x 30 = 120 টেপ-মিনিট ভৰ্তি লাগে। ছয় টেপে একেই 120 টেপ-মিনিট ভগাই লয়, গতিকে 120/6 = 20 মিনিট, আৰু বেছি টেপ মানে কম সময়। গতিকে উত্তৰটো 20 মিনিট।"
     }
   },
   {
@@ -1087,12 +1087,12 @@
     },
     "options": [
       {
-        "en": "3,000",
-        "as": "3,000"
+        "en": "2,500",
+        "as": "2,500"
       },
       {
-        "en": "5,000",
-        "as": "5,000"
+        "en": "3,000",
+        "as": "3,000"
       },
       {
         "en": "4,000",
@@ -1103,10 +1103,10 @@
         "as": "6,000"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Solving 5x - 3y = 1000 and 4x - 2y = 1000 gives x = 1000, so A's income = 5,000.",
-      "as": "5x - 3y = 1000 আৰু 4x - 2y = 1000 সমাধান কৰিলে x = 1000, গতিকে A ৰ আয় = 5,000।"
+      "en": "Let the incomes be 5x and 4x and the expenditures 3y and 2y. Equal savings give 5x - 3y = 4x - 2y, so x = y, and then each saving is 5x - 3x = 2x. With a saving of 1,000, x = 500 and A's income is 5 x 500 = 2,500. So the answer is 2,500.",
+      "as": "আয় 5x আৰু 4x, খৰচ 3y আৰু 2y ধৰা হ’ল। সমান সঞ্চয়ত 5x - 3y = 4x - 2y, গতিকে x = y, আৰু তেতিয়া প্ৰত্যেকৰ সঞ্চয় 5x - 3x = 2x। সঞ্চয় 1,000 হ’লে x = 500 আৰু A ৰ আয় 5 x 500 = 2,500। গতিকে উত্তৰটো 2,500।"
     }
   },
   {
@@ -1117,12 +1117,12 @@
     },
     "options": [
       {
-        "en": "18",
-        "as": "18"
-      },
-      {
         "en": "15",
         "as": "15"
+      },
+      {
+        "en": "18",
+        "as": "18"
       },
       {
         "en": "12",
@@ -1133,10 +1133,10 @@
         "as": "24"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "3x + 6 = 4k and 4x + 6 = 5k, giving x = 6 and the smaller number 18.",
-      "as": "3x + 6 = 4k আৰু 4x + 6 = 5k, x = 6 পোৱা যায় আৰু সৰু সংখ্যা 18।"
+      "en": "Let the numbers be 3x and 4x. Adding six to each gives (3x + 6)/(4x + 6) = 4/5, so 15x + 30 = 16x + 24 and x = 6. The smaller number is 3 x 6 = 18, and 24 : 30 does reduce to 4 : 5. So the answer is 18.",
+      "as": "সংখ্যা 3x আৰু 4x ধৰা হ’ল। প্ৰতিটোত ছয় যোগ কৰিলে (3x + 6)/(4x + 6) = 4/5, গতিকে 15x + 30 = 16x + 24 আৰু x = 6। সৰু সংখ্যা 3 x 6 = 18, আৰু 24 : 30 ৰ সৰল ৰূপ 4 : 5। গতিকে উত্তৰটো 18।"
     }
   },
   {
@@ -1155,18 +1155,18 @@
         "as": "2 : 7"
       },
       {
-        "en": "12 : 21",
-        "as": "12 : 21"
-      },
-      {
         "en": "4 : 7",
         "as": "4 : 7"
+      },
+      {
+        "en": "3 : 4",
+        "as": "3 : 4"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "a : c = (2 x 6) : (3 x 7) = 12 : 21 = 4 : 7.",
-      "as": "a : c = (2 x 6) : (3 x 7) = 12 : 21 = 4 : 7।"
+      "en": "The middle term b must be made the same, so multiply the first ratio by 6 and the second by 3: a : b = 12 : 18 and b : c = 18 : 21. Then a : c is 12 : 21, which divides by 3 to 4 : 7. So the answer is 4 : 7.",
+      "as": "মধ্যপদ b একেই কৰিব লাগে, গতিকে প্ৰথম অনুপাত 6 ৰে আৰু দ্বিতীয়টো 3 ৰে পূৰণ কৰা হয়: a : b = 12 : 18 আৰু b : c = 18 : 21। তেতিয়া a : c = 12 : 21, যি 3 ৰে হৰণ কৰিলে 4 : 7। গতিকে উত্তৰটো 4 : 7।"
     }
   },
   {
@@ -1185,18 +1185,18 @@
         "as": "5 : 1"
       },
       {
-        "en": "10 : 1",
-        "as": "10 : 1"
-      },
-      {
         "en": "1 : 5",
         "as": "1 : 5"
+      },
+      {
+        "en": "10 : 1",
+        "as": "10 : 1"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "0.5 / 0.05 = 10, so the ratio is 10 : 1.",
-      "as": "0.5 / 0.05 = 10, গতিকে অনুপাত 10 : 1।"
+      "en": "Both decimals must be whole numbers first, so multiply both terms by 100: 0.5 : 0.05 becomes 50 : 5. Dividing by 5 gives 10 : 1, and the option 1 : 10 would reverse the comparison. So the answer is 10 : 1.",
+      "as": "প্ৰথমে দুয়োটা দশমিকক পূৰ্ণ সংখ্যা কৰিব লাগে, গতিকে দুয়োটা পদ 100 ৰে পূৰণ কৰা হয়: 0.5 : 0.05 = 50 : 5। 5 ৰে হৰণ কৰিলে 10 : 1, আৰু 1 : 10 বিকল্পই তুলনা ওলোটা কৰিব। গতিকে উত্তৰটো 10 : 1।"
     }
   },
   {
@@ -1207,12 +1207,12 @@
     },
     "options": [
       {
-        "en": "18",
-        "as": "18"
-      },
-      {
         "en": "21",
         "as": "21"
+      },
+      {
+        "en": "18",
+        "as": "18"
       },
       {
         "en": "24",
@@ -1223,10 +1223,10 @@
         "as": "28"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "k = 3, so x = 3 x 7 = 21.",
-      "as": "k = 3, গতিকে x = 3 x 7 = 21।"
+      "en": "Direct proportion means x/y stays constant: 12/4 = 3, so with y = 7 the value is 7 x 3 = 21. Checking, 12 : 4 and 21 : 7 are both 3 : 1, which confirms the constant. So the answer is 21.",
+      "as": "সৰল সমানুপাতে x আৰু y ৰ অনুপাত স্থিৰ থাকে: 12/4 = 3, গতিকে y = 7 হ’লে মান 7 x 3 = 21। পৰীক্ষা: 12 : 4 আৰু 21 : 7 দুয়োটা 3 : 1, যাৰ পৰা ধ্ৰুৱকটো নিশ্চিত হয়। গতিকে উত্তৰটো 21।"
     }
   },
   {
@@ -1241,22 +1241,22 @@
         "as": "3"
       },
       {
-        "en": "5",
-        "as": "5"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "9",
         "as": "9"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "xy = 48, so x = 48 / 12 = 4.",
-      "as": "xy = 48, গতিকে x = 48 / 12 = 4।"
+      "en": "Inverse proportion means the product x times y stays constant: 6 x 8 = 48. With y = 12 the value is 48/12 = 4, which is smaller as an inverse relation requires. So the answer is 4.",
+      "as": "ব্যস্ত সমানুপাতে x আৰু y ৰ গুণফল স্থিৰ থাকে: 6 x 8 = 48। y = 12 হ’লে মান 48/12 = 4, যি ব্যস্ত সম্পৰ্কৰ দৰেই সৰু। 6 x 8 = 4 x 12 = 48, গতিকে গুণফল দুয়োটা সমান আৰু ব্যস্ত সমানুপাত ৰক্ষা পায়। গতিকে উত্তৰটো 4।"
     }
   },
   {
@@ -1267,26 +1267,26 @@
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "27",
         "as": "27"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "36",
         "as": "36"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Inverse proportion: 18 x 20 = m x 12, so m = 30.",
-      "as": "প্ৰতিক্ৰম অনুপাত: 18 x 20 = m x 12, গতিকে m = 30।"
+      "en": "The work needs 18 x 20 = 360 man-days, and finishing it in twelve days needs 360/12 = 30 men. Fewer days always need more workers, so the joint number must rise above the original. So the answer is 30.",
+      "as": "কামটোত 18 x 20 = 360 মানুহ-দিন লাগে, আৰু বাৰ দিনত শেষ কৰিবলৈ 360/12 = 30 জন মানুহ লাগে। কম দিনত সদায় বেছি শ্ৰমিক লাগে, গতিকে শ্ৰমিকৰ সংখ্যা প্ৰথমতকৈ বাঢ়িব লাগিব। 18 x 20 = 30 x 12 = 360, গতিকে দুয়ো ক্ষেত্ৰতে মানুহ-দিনৰ সংখ্যা একেই থাকে। গতিকে উত্তৰটো 30।"
     }
   },
   {
@@ -1301,22 +1301,22 @@
         "as": "4 কেজি"
       },
       {
-        "en": "5 kg",
-        "as": "5 কেজি"
+        "en": "7 kg",
+        "as": "7 কেজি"
       },
       {
         "en": "6 kg",
         "as": "6 কেজি"
       },
       {
-        "en": "7 kg",
-        "as": "7 কেজি"
+        "en": "5 kg",
+        "as": "5 কেজি"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "1 kg = 40, so 200 / 40 = 5 kg.",
-      "as": "1 কেজি = 40, গতিকে 200 / 40 = 5 কেজি।"
+      "en": "Three kilograms for 120 means 120/3 = 40 rupees a kilogram, so 200 rupees buys 200/40 = 5 kilograms. Dividing the money by the price per kilogram is the only step needed here. So the answer is 5 kg.",
+      "as": "তিনি কিলোগ্ৰাম 120 টকা মানে এ কিলোগ্ৰাম 120/3 = 40 টকা, গতিকে 200 টকাত 200/40 = 5 কিলোগ্ৰাম পোৱা যায়। ধনক প্ৰতি কিলোগ্ৰামৰ দামেৰে হৰণ কৰাহে ইয়াত প্ৰয়োজন। 3 : 5 = 120 : 200, গতিকে দুয়োটা অনুপাত সমান আৰু একক দাম 40 টকা হয়। গতিকে উত্তৰটো 5 কেজি।"
     }
   },
   {
@@ -1327,26 +1327,26 @@
     },
     "options": [
       {
-        "en": "240 km",
-        "as": "240 কিমি"
+        "en": "300 km",
+        "as": "300 কিমি"
       },
       {
         "en": "280 km",
         "as": "280 কিমি"
       },
       {
-        "en": "300 km",
-        "as": "300 কিমি"
+        "en": "240 km",
+        "as": "240 কিমি"
       },
       {
         "en": "320 km",
         "as": "320 কিমি"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Speed = 60 km/h, so 5 x 60 = 300 km.",
-      "as": "গতি = 60 কিমি/ঘণ্টা, গতিকে 5 x 60 = 300 কিমি।"
+      "en": "The train runs 180/3 = 60 km an hour, so in five hours it covers 5 x 60 = 300 km. Distance grows with time at a fixed speed, and 300/180 equals 5/3 as the two times do. So the answer is 300 km.",
+      "as": "ৰে’লে 180/3 = 60 কিলোমিটাৰ প্ৰতি ঘণ্টাত চলে, গতিকে পাঁচ ঘণ্টাত 5 x 60 = 300 কিলোমিটাৰ যায়। স্থিৰ গতিত দূৰত্ব সময়ৰ লগে বাঢ়ে, আৰু 300/180 = 5/3 যিদৰে সময়ৰো। 180 : 300 = 3 : 5, গতিকে দূৰত্বৰ অনুপাত সময়ৰ অনুপাত 3 : 5 ৰ সৈতে মিলে। গতিকে উত্তৰটো 300 কিমি।"
     }
   },
   {
@@ -1357,12 +1357,12 @@
     },
     "options": [
       {
-        "en": "30 days",
-        "as": "30 দিন"
-      },
-      {
         "en": "24 days",
         "as": "24 দিন"
+      },
+      {
+        "en": "30 days",
+        "as": "30 দিন"
       },
       {
         "en": "15 days",
@@ -1373,10 +1373,10 @@
         "as": "36 দিন"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Inverse proportion: 5 x 6 = 1 x d, so d = 30 days.",
-      "as": "প্ৰতিক্ৰম অনুপাত: 5 x 6 = 1 x d, গতিকে d = 30 দিন।"
+      "en": "Five labourers working six days give 5 x 6 = 30 labour-days for the 3,000 rupees. One labourer alone must therefore work all 30 days to earn the same amount, five times as long. So the answer is 30 days.",
+      "as": "পাঁচ শ্ৰমিকে ছয় দিন কাম কৰিলে 3,000 টকাৰ বাবে 5 x 6 = 30 শ্ৰমিক-দিন হয়। গতিকে এজন শ্ৰমিকে একেই ধন উপাৰ্জন কৰিবলৈ 30 দিন কাম কৰিব লাগিব, অৰ্থাৎ পাঁচ গুণ বেছি। গতিকে উত্তৰটো 30 দিন।"
     }
   },
   {
@@ -1405,8 +1405,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "2 parts = 84, so 1 part = 42 and 12 parts = 504.",
-      "as": "2 অংশ = 84, গতিকে 1 অংশ = 42 আৰু 12 অংশ = 504।"
+      "en": "The difference between B's seven parts and A's five parts is two parts, and those two parts are 84, so one part is 42. The total is twelve parts, that is 12 x 42 = 504, with A at 210 and B at 294. So the answer is 504.",
+      "as": "B ৰ সাত ভাগ আৰু A ৰ পাঁচ ভাগৰ পাৰ্থক্য দুই ভাগ, আৰু সেই দুই ভাগ 84, গতিকে এভাগ 42। মুঠ বাৰ ভাগ, অৰ্থাৎ 12 x 42 = 504, A ৰ 210 আৰু B ৰ 294। গতিকে উত্তৰটো 504।"
     }
   },
   {
@@ -1421,22 +1421,22 @@
         "as": "16"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "18",
         "as": "18"
       },
       {
-        "en": "24",
-        "as": "24"
+        "en": "20",
+        "as": "20"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Boys = 5/9 x 36 = 20.",
-      "as": "ল'ৰা = 5/9 x 36 = 20।"
+      "en": "The ratio 5 : 4 makes nine parts holding 36 students, so one part is 4 and the boys' five parts are 5 x 4 = 20. The girls are 16, and 20 + 16 = 36 checks the class strength. So the answer is 20.",
+      "as": "5 : 4 অনুপাতে ন ভাগত 36 জন ছাত্ৰ ধৰে, গতিকে এভাগ 4 আৰু ল’ৰাৰ পাঁচ ভাগ 5 x 4 = 20। ছোৱালী 16, আৰু 20 + 16 = 36 ৰ পৰা শ্ৰেণীৰ সংখ্যা মিলে। গতিকে উত্তৰটো 20।"
     }
   },
   {
@@ -1447,8 +1447,8 @@
     },
     "options": [
       {
-        "en": "88",
-        "as": "88"
+        "en": "55",
+        "as": "55"
       },
       {
         "en": "60",
@@ -1459,14 +1459,14 @@
         "as": "65"
       },
       {
-        "en": "55",
-        "as": "55"
+        "en": "88",
+        "as": "88"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Each part = 11, so the smaller is 5 x 11 = 55.",
-      "as": "প্ৰতিটো অংশ = 11, গতিকে সৰুটো 5 x 11 = 55।"
+      "en": "Thirteen parts hold 143, so one part is 11 and the smaller number is 5 x 11 = 55 while the larger is 88. Check that 55 + 88 = 143 and that both divide by 11 to 5 : 8. So the answer is 55.",
+      "as": "তেৰ ভাগত 143 ধৰে, গতিকে এভাগ 11 আৰু সৰু সংখ্যা 5 x 11 = 55, ডাঙৰ 88। পৰীক্ষা: 55 + 88 = 143, আৰু দুয়োটাকে 11 ৰে হৰণ কৰিলে 5 : 8। গতিকে উত্তৰটো 55।"
     }
   },
   {
@@ -1481,22 +1481,22 @@
         "as": "1"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "3x = 6, so x = 2.",
-      "as": "3x = 6, গতিকে x = 2।"
+      "en": "The proportion 1/2 : x = 3 : 12 gives 3x = 12 x 1/2 = 6, so x = 2. Checking, 1/2 : 2 is 1 : 4, and 3 : 12 also reduces to 1 : 4. So the answer is 2.",
+      "as": "1/2 : x = 3 : 12 অনুপাতৰ পৰা 3x = 12 x 1/2 = 6, গতিকে x = 2। পৰীক্ষা: 1/2 : 2 = 1 : 4, আৰু 3 : 12 ৰ সৰল ৰূপো 1 : 4। গতিকে উত্তৰটো 2।"
     }
   },
   {
@@ -1515,18 +1515,18 @@
         "as": "35 বছৰ"
       },
       {
-        "en": "45 years",
-        "as": "45 বছৰ"
-      },
-      {
         "en": "40 years",
         "as": "40 বছৰ"
+      },
+      {
+        "en": "45 years",
+        "as": "45 বছৰ"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Solving gives x = 10, so A = 40 years.",
-      "as": "সমাধান কৰিলে x = 10, গতিকে A = 40 বছৰ।"
+      "en": "Let the ages be 4x and 5x. After ten years (4x + 10)/(5x + 10) = 5/6, so 24x + 60 = 25x + 50 and x = 10. A is 4 x 10 = 40 years old, and 50 : 60 does reduce to 5 : 6. So the answer is 40 years.",
+      "as": "বয়স 4x আৰু 5x ধৰা হ’ল। দহ বছৰৰ পিছত (4x + 10)/(5x + 10) = 5/6, গতিকে 24x + 60 = 25x + 50 আৰু x = 10। A ৰ বয়স 4 x 10 = 40, আৰু 50 : 60 ৰ সৰল ৰূপ 5 : 6। গতিকে উত্তৰটো 40 বছৰ।"
     }
   },
   {
@@ -1545,18 +1545,18 @@
         "as": "3 : 4 : 6"
       },
       {
-        "en": "6 : 4 : 3",
-        "as": "6 : 4 : 3"
-      },
-      {
         "en": "4 : 3 : 2",
         "as": "4 : 3 : 2"
+      },
+      {
+        "en": "6 : 4 : 3",
+        "as": "6 : 4 : 3"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Taking the LCM 12: A = 6, B = 4, C = 3, so 6 : 4 : 3.",
-      "as": "ল.সা.গু. 12 ধৰিলে: A = 6, B = 4, C = 3, গতিকে 6 : 4 : 3।"
+      "en": "Let the common value be 12, the lcm of 2, 3 and 4. Then A = 6, B = 4 and C = 3, so A : B : C is 6 : 4 : 3. Checking, 2 x 6 = 3 x 4 = 4 x 3 = 12, which is what the stem requires. So the answer is 6 : 4 : 3.",
+      "as": "সাধাৰণ মান 12, অৰ্থাৎ 2, 3, 4 ৰ লসাগু ধৰা হ’ল। তেতিয়া A = 6, B = 4 আৰু C = 3, গতিকে A : B : C = 6 : 4 : 3। পৰীক্ষা: 2 x 6 = 3 x 4 = 4 x 3 = 12। গতিকে উত্তৰটো 6 : 4 : 3।"
     }
   },
   {
@@ -1567,26 +1567,26 @@
     },
     "options": [
       {
-        "en": "8 : 5",
-        "as": "8 : 5"
+        "en": "5 : 8",
+        "as": "5 : 8"
       },
       {
         "en": "5 : 4",
         "as": "5 : 4"
       },
       {
-        "en": "15 : 24",
-        "as": "15 : 24"
+        "en": "4 : 5",
+        "as": "4 : 5"
       },
       {
-        "en": "5 : 8",
-        "as": "5 : 8"
+        "en": "8 : 5",
+        "as": "8 : 5"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "a : c = (5 x 3) : (6 x 4) = 15 : 24 = 5 : 8.",
-      "as": "a : c = (5 x 3) : (6 x 4) = 15 : 24 = 5 : 8।"
+      "en": "The middle term b must be the same, so multiply the first ratio by 3 and the second by 6: a : b = 15 : 18 and b : c = 18 : 24. Then a : c is 15 : 24, which reduces to 5 : 8. So the answer is 5 : 8.",
+      "as": "মধ্যপদ b একেই কৰিব লাগে, গতিকে প্ৰথম অনুপাত 3 ৰে আৰু দ্বিতীয়টো 6 ৰে পূৰণ কৰা হয়: a : b = 15 : 18 আৰু b : c = 18 : 24। তেতিয়া a : c = 15 : 24, যাৰ সৰল ৰূপ 5 : 8। গতিকে উত্তৰটো 5 : 8।"
     }
   },
   {
@@ -1601,22 +1601,22 @@
         "as": "100 গ্ৰাম"
       },
       {
-        "en": "175 g",
-        "as": "175 গ্ৰাম"
-      },
-      {
         "en": "140 g",
         "as": "140 গ্ৰাম"
+      },
+      {
+        "en": "175 g",
+        "as": "175 গ্ৰাম"
       },
       {
         "en": "200 g",
         "as": "200 গ্ৰাম"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Sugar = 2/5 x 350 = 140 g.",
-      "as": "চেনি = 2/5 x 350 = 140 গ্ৰাম।"
+      "en": "Flour and sugar are in the ratio 5 : 2, so 350 grams of flour is five parts and one part is 70 grams. The sugar's two parts are 2 x 70 = 140 grams, and 350 : 140 does reduce to 5 : 2. So the answer is 140 g.",
+      "as": "আটা আৰু চেনি 5 : 2 অনুপাতত, গতিকে 350 গ্ৰাম আটা পাঁচ ভাগ আৰু এভাগ 70 গ্ৰাম। চেনিৰ দুই ভাগ 2 x 70 = 140 গ্ৰাম, আৰু 350 : 140 ৰ সৰল ৰূপ 5 : 2। গতিকে উত্তৰটো 140 গ্ৰাম।"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "4/3 x 180 = 240 km.",
-      "as": "4/3 x 180 = 240 কিমি।"
+      "en": "With speeds in the ratio 3 : 4, the distances covered in the same time are also in the ratio 3 : 4. Three parts are 180 km, so one part is 60 and the faster car's four parts are 4 x 60 = 240 km. So the answer is 240 km.",
+      "as": "গতি 3 : 4 অনুপাতত হ’লে একেই সময়ত অতিক্ৰম কৰা দূৰত্বও 3 : 4 অনুপাতত থাকে। তিনি ভাগ 180 কিলোমিটাৰ, গতিকে এভাগ 60 আৰু দ্ৰুত গাড়ীৰ চাৰি ভাগ 4 x 60 = 240 কিলোমিটাৰ। গতিকে উত্তৰটো 240 কিমি।"
     }
   },
   {
@@ -1665,18 +1665,18 @@
         "as": "7.5 কেজি"
       },
       {
-        "en": "9 kg",
-        "as": "9 কেজি"
-      },
-      {
         "en": "10 kg",
         "as": "10 কেজি"
+      },
+      {
+        "en": "9 kg",
+        "as": "9 কেজি"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Larger = 3/5 x 15 = 9 kg.",
-      "as": "ডাঙৰ = 3/5 x 15 = 9 কেজি।"
+      "en": "Fifteen kilograms are shared in five parts, so one part is 3 kilograms and the larger quantity, three parts, is 3 x 3 = 9 kilograms. The smaller is 6 kilograms, and 9 + 6 = 15. So the answer is 9 kg.",
+      "as": "পোন্ধৰ কিলোগ্ৰাম পাঁচ ভাগত ভগোৱা হয়, গতিকে এভাগ 3 কিলোগ্ৰাম আৰু ডাঙৰ পৰিমাণ অৰ্থাৎ তিনিভাগ 3 x 3 = 9 কিলোগ্ৰাম। সৰুটো 6 কিলোগ্ৰাম, আৰু 9 + 6 = 15। 2 : 3 = 6 : 9, গতিকে দুয়োটা পৰিমাণৰ যোগ 15 কিলোগ্ৰাম হয়। গতিকে উত্তৰটো 9 কেজি।"
     }
   },
   {
@@ -1687,26 +1687,26 @@
     },
     "options": [
       {
-        "en": "350",
-        "as": "350"
+        "en": "420",
+        "as": "420"
       },
       {
         "en": "400",
         "as": "400"
       },
       {
-        "en": "420",
-        "as": "420"
+        "en": "350",
+        "as": "350"
       },
       {
         "en": "440",
         "as": "440"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Larger = 6/11 x 770 = 420.",
-      "as": "ডাঙৰ = 6/11 x 770 = 420।"
+      "en": "The ratio 5 : 6 makes eleven parts holding 770, so one part is 70 and the larger share is 6 x 70 = 420. The smaller share is 350, and the two add back to 770. So the answer is 420.",
+      "as": "5 : 6 অনুপাতে এঘাৰ ভাগত 770 ধৰে, গতিকে এভাগ 70 আৰু ডাঙৰ অংশ 6 x 70 = 420। সৰু অংশ 350, আৰু দুয়োটা যোগ কৰিলে 770 হয়। ইয়াত 5 : 6 = 350 : 420, গতিকে দুয়োটা অংশ যোগ কৰিলে মুঠ 770 হয়। গতিকে উত্তৰটো 420।"
     }
   },
   {
@@ -1717,12 +1717,12 @@
     },
     "options": [
       {
-        "en": "77",
-        "as": "77"
-      },
-      {
         "en": "70",
         "as": "70"
+      },
+      {
+        "en": "77",
+        "as": "77"
       },
       {
         "en": "66",
@@ -1733,10 +1733,10 @@
         "as": "84"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Each part = 11, so 2-rupee coins = 7 x 11 = 77.",
-      "as": "প্ৰতিটো অংশ = 11, গতিকে 2 টকীয়া মুদ্ৰা = 7 x 11 = 77।"
+      "en": "Four parts of the ratio are the 44 five-rupee coins, so one part is 11 coins and the two-rupee coins, seven parts, number 7 x 11 = 77. Checking, 44 : 77 reduces to 4 : 7. So the answer is 77.",
+      "as": "অনুপাতৰ চাৰি ভাগেই 44 টা পাঁচ টকাৰ মুদ্ৰা, গতিকে এভাগ 11 টা আৰু দুই টকাৰ মুদ্ৰা সাত ভাগ, অৰ্থাৎ 7 x 11 = 77 টা। পৰীক্ষা: 44 : 77 ৰ সৰল ৰূপ 4 : 7। গতিকে উত্তৰটো 77।"
     }
   },
   {
@@ -1751,22 +1751,22 @@
         "as": "9 : 10"
       },
       {
-        "en": "10 : 9",
-        "as": "10 : 9"
-      },
-      {
         "en": "5 : 6",
         "as": "5 : 6"
+      },
+      {
+        "en": "10 : 9",
+        "as": "10 : 9"
       },
       {
         "en": "6 : 5",
         "as": "6 : 5"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "(3/4)x = (5/6)y gives x : y = 10 : 9.",
-      "as": "(3/4)x = (5/6)y ৰ পৰা x : y = 10 : 9 পোৱা যায়।"
+      "en": "Three quarters of A equals five sixths of B, so A/B = (5/6) divided by (3/4) = 20/18 = 10/9. Checking, 3/4 of 10 is 7.5 and 5/6 of 9 is also 7.5, so the two are equal. So the answer is 10 : 9.",
+      "as": "A ৰ তিনিচাৰি ভাগ B ৰ পাঁচছয় ভাগৰ সমান, গতিকে A আৰু B ৰ অনুপাত = (5/6) ÷ (3/4) = 20/18 = 10/9। পৰীক্ষা: 10 ৰ 3/4 = 7.5 আৰু 9 ৰ 5/6 = 7.5, গতিকে দুয়োটা সমান। গতিকে উত্তৰটো 10 : 9।"
     }
   },
   {
@@ -1777,8 +1777,8 @@
     },
     "options": [
       {
-        "en": "90 degrees",
-        "as": "90 ডিগ্ৰী"
+        "en": "120 degrees",
+        "as": "120 ডিগ্ৰী"
       },
       {
         "en": "60 degrees",
@@ -1789,14 +1789,14 @@
         "as": "100 ডিগ্ৰী"
       },
       {
-        "en": "120 degrees",
-        "as": "120 ডিগ্ৰী"
+        "en": "90 degrees",
+        "as": "90 ডিগ্ৰী"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Largest = 3/6 x 180 = 90 degrees.",
-      "as": "ডাঙৰ = 3/6 x 180 = 90 ডিগ্ৰী।"
+      "en": "The three angles of a triangle add to 180 degrees, and five 1 : 2 : 3 parts make six parts, so one part is 180/6 = 30 degrees. The largest angle is 3 x 30 = 90 degrees, and 30 + 60 + 90 = 180. So the answer is 90 degrees.",
+      "as": "ত্ৰিভুজৰ তিনি কোণৰ যোগ 180 ডিগ্ৰী, আৰু 1 : 2 : 3 অনুপাতে ছয় ভাগ হয়, গতিকে এভাগ 180/6 = 30 ডিগ্ৰী। ডাঙৰ কোণ 3 x 30 = 90 ডিগ্ৰী, আৰু 30 + 60 + 90 = 180। গতিকে উত্তৰটো 90 ডিগ্ৰী।"
     }
   },
   {
@@ -1807,26 +1807,26 @@
     },
     "options": [
       {
-        "en": "120 degrees",
-        "as": "120 ডিগ্ৰী"
+        "en": "144 degrees",
+        "as": "144 ডিগ্ৰী"
       },
       {
         "en": "150 degrees",
         "as": "150 ডিগ্ৰী"
       },
       {
-        "en": "144 degrees",
-        "as": "144 ডিগ্ৰী"
+        "en": "120 degrees",
+        "as": "120 ডিগ্ৰী"
       },
       {
         "en": "160 degrees",
         "as": "160 ডিগ্ৰী"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Largest = 6/15 x 360 = 144 degrees.",
-      "as": "ডাঙৰ = 6/15 x 360 = 144 ডিগ্ৰী।"
+      "en": "The four angles of a quadrilateral add to 360 degrees, and the ratio 2 : 3 : 4 : 6 makes fifteen parts, so one part is 360/15 = 24 degrees. The largest angle is 6 x 24 = 144 degrees. So the answer is 144 degrees.",
+      "as": "চতুৰ্ভুজৰ চাৰি কোণৰ যোগ 360 ডিগ্ৰী, আৰু 2 : 3 : 4 : 6 অনুপাতে পোন্ধৰ ভাগ হয়, গতিকে এভাগ 360/15 = 24 ডিগ্ৰী। ডাঙৰ কোণ 6 x 24 = 144 ডিগ্ৰী। গতিকে উত্তৰটো 144 ডিগ্ৰী।"
     }
   },
   {
@@ -1855,8 +1855,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A : C = (3 x 8) : (4 x 9) = 24 : 36 = 2 : 3.",
-      "as": "A : C = (3 x 8) : (4 x 9) = 24 : 36 = 2 : 3।"
+      "en": "The shared term B must match, so make it 8 in both ratios: A : B = 6 : 8 and B : C = 8 : 9. Then A : C is 6 : 9, which reduces to 2 : 3, and the option 3 : 2 reverses it. So the answer is 2 : 3.",
+      "as": "ৰাইজুটা পদ B একেই হ’ব লাগে, গতিকে দুয়োটা অনুপাতত 8 কৰা হয়: A : B = 6 : 8 আৰু B : C = 8 : 9। তেতিয়া A : C = 6 : 9, যাৰ সৰল ৰূপ 2 : 3, আৰু 3 : 2 বিকল্পই ইয়াক ওলোটা কৰে। গতিকে উত্তৰটো 2 : 3।"
     }
   },
   {
@@ -1885,8 +1885,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "A / B = 30 / 20 = 3 : 2.",
-      "as": "A / B = 30 / 20 = 3 : 2।"
+      "en": "Twenty per cent of A equals thirty per cent of B, so A/B = 30/20 = 3/2. Checking with A = 3 and B = 2, twenty per cent of 3 is 0.6 and thirty per cent of 2 is also 0.6. So the answer is 3 : 2.",
+      "as": "A ৰ বিশ শতাংশ B ৰ ত্ৰিশ শতাংশৰ সমান, গতিকে A আৰু B ৰ অনুপাত = 30/20 = 3/2। A = 3 আৰু B = 2 ধৰি পৰীক্ষা: 3 ৰ 20% = 0.6 আৰু 2 ৰ 30% = 0.6। গতিকে উত্তৰটো 3 : 2।"
     }
   },
   {
@@ -1901,22 +1901,22 @@
         "as": "2 : 3"
       },
       {
-        "en": "4 : 9",
-        "as": "4 : 9"
+        "en": "16 : 81",
+        "as": "16 : 81"
       },
       {
         "en": "8 : 27",
         "as": "8 : 27"
       },
       {
-        "en": "16 : 81",
-        "as": "16 : 81"
+        "en": "4 : 9",
+        "as": "4 : 9"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The ratio of areas is the square of the ratio of sides: 4 : 9.",
-      "as": "কালিৰ অনুপাত বাহুৰ অনুপাতৰ বৰ্গ: 4 : 9।"
+      "en": "Areas of similar figures vary as the square of the corresponding sides, so the ratio 2 : 3 becomes 2 squared to 3 squared, that is 4 : 9. Multiplying by 2 instead of squaring would keep the ratio 2 : 3, which is the trap. So the answer is 4 : 9.",
+      "as": "সদৃশ আকৃতিৰ কালি সংশ্লিষ্ট বাহুৰ বৰ্গৰ অনুপাতে সলনি হয়, গতিকে 2 : 3 অনুপাত 2 ৰ বৰ্গ আৰু 3 ৰ বৰ্গ, অৰ্থাৎ 4 : 9 হয়। বৰ্গ নকৰি 2 ৰে পূৰণ কৰিলে 2 : 3 ৰয়, যিয়েই ফান্দ। গতিকে উত্তৰটো 4 : 9।"
     }
   },
   {
@@ -1927,26 +1927,26 @@
     },
     "options": [
       {
-        "en": "6 : 10",
-        "as": "6 : 10"
+        "en": "3 : 5",
+        "as": "3 : 5"
       },
       {
         "en": "9 : 25",
         "as": "9 : 25"
       },
       {
-        "en": "3 : 5",
-        "as": "3 : 5"
+        "en": "3 : 10",
+        "as": "3 : 10"
       },
       {
         "en": "5 : 3",
         "as": "5 : 3"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Circumference is proportional to radius, so the ratio stays 3 : 5.",
-      "as": "পৰিধি ব্যাসাৰ্ধৰ সমানুপাতী, গতিকে অনুপাত 3 : 5 থাকে।"
+      "en": "The circumference of a circle is 2 pi r, so it is proportional to the radius itself. Radii of 3 : 5 therefore give circumferences of 3 : 5, while the areas would go as 9 : 25. So the answer is 3 : 5.",
+      "as": "বৃত্তৰ পৰিধি 2 পাই r, গতিকে সেয়া ব্যাসাৰ্ধৰ সৈতে সমানুপাতিক। 3 : 5 ব্যাসাৰ্ধত পৰিধিও 3 : 5 হয়, আনহাতে কালি 9 : 25 অনুপাতত হ’ব। ইয়াত 3 : 5 অনুপাত দুয়োতে একেই থাকে, গতিকে পৰিধিৰ অনুপাতো সলনি নহয়। গতিকে উত্তৰটো 3 : 5।"
     }
   },
   {
@@ -1961,22 +1961,22 @@
         "as": "1,500"
       },
       {
-        "en": "2,000",
-        "as": "2,000"
+        "en": "3,000",
+        "as": "3,000"
       },
       {
         "en": "4,500",
         "as": "4,500"
       },
       {
-        "en": "3,000",
-        "as": "3,000"
+        "en": "2,000",
+        "as": "2,000"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "A = 1,500 and C = 4,500, so the difference is 3,000.",
-      "as": "A = 1,500 আৰু C = 4,500, গতিকে পাৰ্থক্য 3,000।"
+      "en": "Nine thousand is shared in six parts, so one part is 1,500 with A at 1,500, B at 3,000 and C at 4,500. The difference between C and A is 4,500 - 1,500 = 3,000, not C's share itself. So the answer is 3,000.",
+      "as": "ন হাজাৰ টকা ছয় ভাগত ভগোৱা হয়, গতিকে এভাগ 1,500, A ৰ 1,500, B ৰ 3,000 আৰু C ৰ 4,500। C আৰু A ৰ পাৰ্থক্য 4,500 - 1,500 = 3,000, C ৰ অংশ নিজেই নহয়। গতিকে উত্তৰটো 3,000।"
     }
   },
   {
@@ -2005,8 +2005,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "x = 8 x 20 / 5 = 32.",
-      "as": "x = 8 x 20 / 5 = 32।"
+      "en": "Cross multiplying gives 5x = 8 x 20 = 160, so x = 32. Checking, 5 : 8 and 20 : 32 are the same ratio because both reduce to 5 : 8 when divided by their common factors. So the answer is 32.",
+      "as": "ক্ৰছ পূৰণত 5x = 8 x 20 = 160, গতিকে x = 32। পৰীক্ষা: 5 : 8 আৰু 20 : 32 একেই অনুপাত, কাৰণ সাধাৰণ গুণনীয়কেৰে হৰণ কৰিলে দুয়োটা 5 : 8 হয়। গতিকে উত্তৰটো 32।"
     }
   }
 ]

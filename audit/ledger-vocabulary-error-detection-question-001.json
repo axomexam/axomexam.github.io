@@ -1,0 +1,80 @@
+{
+ "batch": 767,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/error-detection/question-001.json",
+ "date": "2026-12-22",
+ "schema": "310 items, each a sentence with one error, four words from the sentence as options",
+ "mode": "310 sentences read one by one. NINETEEN items failed the only test that matters here - does the keyed word have to change: four sentences were already correct (free of pain, poor and honest, too interesting to put down, as though he knows) and fifteen keyed a word that has an accepted alternative (good in mathematics, sailed in the sea, he said that he is ill, none of the boys were, the same book which I lost, faster than me, as tall as me, different than, good in singing, angry at me, busy in his work, too tired for walking, my older brother, a most intelligent boy, and the word-order scarcely item). Every one of the nineteen got a fresh sentence with exactly one clear error. 309 options had no Assamese gloss at all - every one now carries the fragment plus a marker that it is an English part. 292 explanations were stubs that named the wrong word without the correction or the rule; all now give the corrected word and its rule",
+ "summary": {
+  "scanned": 310,
+  "wrong_key": 19,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 19,
+  "duplicate_fact": 0,
+  "over_claim": 19,
+  "defects_total": 19,
+  "factual_wrong": 19,
+  "structural_fixes": 19,
+  "total_corrections": 19,
+  "sentence_already_correct": 4,
+  "second_reading_accepted": 15,
+  "duplicate_option_fixed": 1,
+  "explanation_rewrites": 292,
+  "option_glosses": 309,
+  "already_correct": 291,
+  "removed": 0,
+  "rebalanced": 305,
+  "blind_reaudit": "310/310 answered from the quoted sentence before reading any key, and a sample of 21 with seed 767 matched 21/21",
+  "gate": "PASS 310/0 after the nineteen rebuilds",
+  "crosscheck": "A194(exempt) C0 E0 F0 G0 - rule A cannot apply to error detection, the answer is a word inside the quoted sentence, which is the question itself",
+  "scan_quality": "PASS - 310 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A78 B78 C77 D77, run 5",
+   "after": "A78 B78 C77 D77, run 1"
+  },
+  "removal": "310->310, 0 questions/options removed",
+  "parity": "309 options glossed; every replacement option glossed",
+  "verified_rows": 310,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 310 - correct, the rule is the grammar the item itself names",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 38 to 66 words, Assamese 36 to 56 words"
+ },
+ "defects": [
+  {
+   "q": "56, 83, 165, 270",
+   "kind": "sentence is correct",
+   "was": "The patient is now free of pain / He is poor and honest / The book is too interesting to put down / He talks as though he knows everything, each with a word keyed as the error",
+   "now": "four fresh sentences with one clear error (interested on / said me / very ... to / as though he know)",
+   "why": "there was no error to find"
+  },
+  {
+   "q": "52, 151, 199",
+   "kind": "second reading accepted",
+   "was": "good in mathematics, sailed in the sea, good in singing",
+   "now": "fond with music, sitting in the table, and a question-tag item",
+   "why": "the keyed preposition is accepted by many speakers"
+  },
+  {
+   "q": "172, 178, 184, 188, 189, 197, 230, 234, 249, 298, 181",
+   "kind": "prescriptive only",
+   "was": "he said that he is ill, none of the boys were, the same book which I lost, faster than me, as tall as me, different than, angry at me, busy in his work, too tired for walking, my older brother, a most intelligent boy",
+   "now": "each replaced by a sentence with one rule that has no accepted alternative",
+   "why": "a student using the accepted form was marked wrong"
+  },
+  {
+   "q": "85",
+   "kind": "word-order key",
+   "was": "Hardly he had arrived - the key sat on Hardly, while the fault is the order of he and had",
+   "now": "Scarcely had he reached home than it began to rain, keyed on than",
+   "why": "no single word was the error"
+  }
+ ],
+ "notes": [
+  "**19 of 310 were wrong, and 15 of those are the same species**: a prescriptive rule that half the grammar books already accept. *good in mathematics, different than, faster than me, as tall as me, none of the boys were, he said that he is ill* - the item tells a student who uses the accepted form that they are wrong. The repair is not to argue with the rule but to move the item onto a rule with no accepted alternative.",
+  "**Rule A cannot apply to this file.** The stem quotes the sentence and the answer is a word inside that sentence, so crosscheck's A count is 194 by construction. The leak is the question itself; removing it would remove the task.",
+  "**309 of 310 items had no Assamese gloss on any option** - every option repeated the English fragment. Each now carries the fragment plus a marker that it is an English part, the same convention batch 496 used for the error-spotting file.",
+  "**292 explanations named the wrong word but never the right one.** All now state the corrected word and the rule: \"'do' is the error. The corrected word is 'does', because the subject He is third person singular.\"",
+  "**All 310 rows are in `audit/deep-scan-767.md`**, and `audit/scan_quality.py` passes it with 0 duplicated cells."
+ ]
+}

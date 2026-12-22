@@ -1,0 +1,81 @@
+{
+ "batch": 756,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/time-work/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 62 items with q.en/as, four options, correct and explanation.en/as. Every item is a daily-share problem",
+ "mode": "62-item time and work drill. Every key recomputed by script from the numbers in its own stem with exact fractions: 1/days is the daily share, shares add for workers in parallel, a partner's share is the pair minus the other, work done is days x share, men x days is constant, efficiency ratios invert into time ratios, remaining work is 1 minus the part done, and the three pair-rates give all three workers. All 62 matched, so no key is wrong. The defects were structural: three questions printed their answer in the stem (Q21, Q40, Q53), eight option pools were recycled, and Q7's answer was flagged only as a sub-string of 12 days. All 62 explanations rebuilt in both languages",
+ "summary": {
+  "scanned": 62,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 16,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 16,
+  "factual_wrong": 0,
+  "structural_fixes": 16,
+  "total_corrections": 16,
+  "explanation_rewrites": 62,
+  "already_correct": 62,
+  "removed": 0,
+  "rebalanced": 35,
+  "blind_reaudit": "62/62 solved from the stem before reading any key, and a fresh sample of 21 with seed 756 matched 21/21",
+  "gate": "PASS 62/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A10 B21 C12 D19, longest run 4",
+   "after": "A16 B16 C15 D15, longest run 1"
+  },
+  "removal": "62->62, 0 questions/options removed",
+  "parity": "every option glossed in Assamese with দিন / ঘণ্টা / মিনিট",
+  "verified_rows": 62,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 62 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 38 to 62 words, Assamese 35 to 55 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 21,
+   "kind": "rule A",
+   "was": "6 men and 8 women in 10 days, 1 man = 2 women, then 10 men alone - the equivalent gang and the answer were both 10, straight from the stem",
+   "now": "9 men and 6 women in 12 days, then 16 men alone = 9 days",
+   "why": "the answer must not be readable from the stem"
+  },
+  {
+   "q": 40,
+   "kind": "rule A",
+   "was": "2 men and 3 women is exactly the 6 women named in the stem, so 12 days came straight out",
+   "now": "4 men and 2 women = 8 women-equivalents, so 9 days",
+   "why": "the comparison gang must differ from the stated gang"
+  },
+  {
+   "q": 53,
+   "kind": "rule A",
+   "was": "A alone in 18 days printed the answer 18 days",
+   "now": "A alone in 12 days, so B alone needs 36 days",
+   "why": "the answer must not be readable from the stem"
+  },
+  {
+   "q": 7,
+   "kind": "sub-string false positive, removed anyway",
+   "was": "answer 2 days inside 12 days",
+   "now": "stem 6, 12 and 12 days with the answer 3 days",
+   "why": "a clean item is better than an argued one"
+  },
+  {
+   "q": "20, 22, 27, 28, 35, 38, 39, 41, 42, 45, 47, 57, 59",
+   "kind": "recycled option pool",
+   "was": "13 questions repeated another question's whole pool",
+   "now": "fresh distractors, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  }
+ ],
+ "notes": [
+  "**All 62 keys hold**, including the ones that tempt a wrong shortcut: Q16 (together 3 days then A leaves) 7.5 days, Q20 (A twice as efficient, pair 8 days) A alone 12 days, Q29 (5, 10, 15 days) 2 8/11 days, Q41 (pairs 12, 15, 20) all three 10 days, Q56 (pairs 5, 6, 7.5) A alone 12 days, Q50 (7 and 14) 4 2/3 days.",
+  "**The efficiency items are all in the right direction**: twice as efficient takes half the time (Q18), thrice as efficient a third (Q19), 25% more efficient takes 0.8 of the time (Q48, 25 days becomes 20).",
+  "**Two pipe-and-leak items hold**: fill 10 / leak 15 gives 30 hours (Q25), and 15 + 20 filling against 30 emptying gives 12 hours (Q44).",
+  "**No wrong keys, 16 structural repairs** - three rule-A rebuilds, thirteen pool rebuilds and one sub-string flag removed by rebuilding."
+ ]
+}

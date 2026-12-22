@@ -58,9 +58,12 @@ def save_state(s):
 
 
 def load_ledgers():
+    """Batch ledgers, plus sweep records (`sweep-*.json`) that report findings
+    made across files already audited. A sweep scans no new file, so it carries
+    scanned 0 - it only adds the wrong answers it uncovered."""
     out = []
     for name in sorted(os.listdir(HERE)):
-        if not (name.startswith('ledger-') and name.endswith('.json')):
+        if not (name.endswith('.json') and (name.startswith('ledger-') or name.startswith('sweep-'))):
             continue
         with open(os.path.join(HERE, name), encoding='utf8') as fh:
             d = json.load(fh)

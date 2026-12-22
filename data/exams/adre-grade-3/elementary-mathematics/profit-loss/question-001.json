@@ -7,8 +7,8 @@
     },
     "options": [
       {
-        "en": "40",
-        "as": "40"
+        "en": "60",
+        "as": "60"
       },
       {
         "en": "50",
@@ -19,14 +19,14 @@
         "as": "70"
       },
       {
-        "en": "60",
-        "as": "60"
+        "en": "40",
+        "as": "40"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Profit = 460 - 400 = 60.",
-      "as": "লাভ = 460 - 400 = 60।"
+      "en": "Profit is what the selling price carries above the cost price, so subtract: 460 - 400 = 60. Reading the question the other way round would give a loss, and 70, 50 and 40 are simply wrong differences. So the answer is 60.",
+      "as": "লাভ হ’ল বিক্ৰয় মূল্যৰ পৰা ক্ৰয় মূল্যতকৈ বেছি থকা অংশ, গতিকে বিয়োগ কৰা হয়: 460 - 400 = 60। ওলোটা ধৰিলে লোকচান হ’লহেঁতেন, আৰু 70, 50, 40 মাত্ৰ ভুল পাৰ্থক্য। ক্ৰয়তকৈ কম হ'লে এই পাৰ্থক্যটোৱেই লোকচান হ'লহেঁতেন। গতিকে উত্তৰটো 60।"
     }
   },
   {
@@ -37,12 +37,12 @@
     },
     "options": [
       {
-        "en": "50",
-        "as": "50"
-      },
-      {
         "en": "40",
         "as": "40"
+      },
+      {
+        "en": "50",
+        "as": "50"
       },
       {
         "en": "60",
@@ -53,10 +53,10 @@
         "as": "100"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Loss = 500 - 450 = 50.",
-      "as": "লোকচান = 500 - 450 = 50।"
+      "en": "The selling price is below the cost price, so the difference is a loss: 500 - 450 = 50. The option 100 is the difference between the cost price and twice the selling price, which has nothing to do with the question. So the answer is 50.",
+      "as": "বিক্ৰয় মূল্য ক্ৰয় মূল্যতকৈ কম, গতিকে পাৰ্থক্যটো লোকচান: 500 - 450 = 50। 100 বিকল্প ক্ৰয় মূল্য আৰু বিক্ৰয় মূল্যৰ দুগুণৰ পাৰ্থক্য, যাৰ প্ৰশ্নৰ সৈতে সম্পৰ্ক নাই। বিক্ৰয় মূল্য কম হোৱাৰ বাবে পাৰ্থক্যটো লোকচান, আৰু 450 + 50 = 500 ৰ পৰা ক্ৰয় মূল্য পুনৰ পোৱা যায়। গতিকে উত্তৰটো 50।"
     }
   },
   {
@@ -71,22 +71,22 @@
         "as": "16%"
       },
       {
-        "en": "20%",
-        "as": "20%"
-      },
-      {
         "en": "18%",
         "as": "18%"
+      },
+      {
+        "en": "20%",
+        "as": "20%"
       },
       {
         "en": "25%",
         "as": "25%"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Profit = 50; 50 / 250 x 100 = 20%.",
-      "as": "লাভ = 50; 50 / 250 x 100 = 20%।"
+      "en": "Percentage profit is measured on the cost price, the money actually put in: (300 - 250)/250 x 100 = 20%. Dividing the 50 by 300 instead would give 16.67% and would measure the gain against the wrong base. So the answer is 20%.",
+      "as": "শতকৰা লাভ ক্ৰয় মূল্যৰ ওপৰত মাপি লোৱা হয়, অৰ্থাৎ প্ৰকৃততে লগোৱা ধনৰ ওপৰত: (300 - 250)/250 x 100 = 20%। 50 ক 300 ৰে হৰণ কৰিলে 16.67% হয়, যি ভুল ভিত্তিত মাপা হ’ব। গতিকে উত্তৰটো 20%।"
     }
   },
   {
@@ -115,8 +115,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Loss = 40; 40 / 400 x 100 = 10%.",
-      "as": "লোকচান = 40; 40 / 400 x 100 = 10%।"
+      "en": "Loss per cent is always taken on the cost price: (400 - 360)/400 x 100 = 10%. The 40 rupees lost against a 360 selling price would give 11.11%, but the base is the 400 paid, not the 360 received. So the answer is 10%.",
+      "as": "শতকৰা লোকচান সদায় ক্ৰয় মূল্যৰ ওপৰত লোৱা হয়: (400 - 360)/400 x 100 = 10%। 360 টকা বিক্ৰয় মূল্যৰ বিপৰীতে 40 টকাৰ লোকচান ল’লে 11.11% হয়, কিন্তু ভিত্তি হ’ল দিয়া 400 টকা, পোৱা 360 নহয়। গতিকে উত্তৰটো 10%।"
     }
   },
   {
@@ -127,12 +127,12 @@
     },
     "options": [
       {
-        "en": "215",
-        "as": "215"
-      },
-      {
         "en": "230",
         "as": "230"
+      },
+      {
+        "en": "215",
+        "as": "215"
       },
       {
         "en": "220",
@@ -143,10 +143,10 @@
         "as": "235"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "SP = 200 x 1.15 = 230.",
-      "as": "বিক্ৰয় মূল্য = 200 x 1.15 = 230।"
+      "en": "A profit of 15% adds 15 rupees to every hundred, so the selling price is 200 x 115/100 = 230. The profit itself is 30 rupees, and 200 + 30 = 230 checks the answer. So the answer is 230.",
+      "as": "15% লাভ মানে প্ৰতি এশত 15 টকা যোগ হয়, গতিকে বিক্ৰয় মূল্য 200 x 115/100 = 230। লাভ নিজেই 30 টকা, আৰু 200 + 30 = 230 ৰ পৰা উত্তৰ মিলে। আনহাতে 200 ৰ 15% = 30, আৰু 200 + 30 = 230 ৰ পৰা মুঠ বিক্ৰয় মূল্য নিশ্চিত হয়। গতিকে উত্তৰটো 230।"
     }
   },
   {
@@ -157,12 +157,12 @@
     },
     "options": [
       {
-        "en": "200",
-        "as": "200"
-      },
-      {
         "en": "190",
         "as": "190"
+      },
+      {
+        "en": "200",
+        "as": "200"
       },
       {
         "en": "180",
@@ -173,10 +173,10 @@
         "as": "210"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "CP = 240 / 1.2 = 200.",
-      "as": "ক্ৰয় মূল্য = 240 / 1.2 = 200।"
+      "en": "Twenty per cent profit means the selling price is 120% of the cost price, so divide rather than subtract: 240 x 100/120 = 200. Checking, 20% of 200 is 40 and 200 + 40 = 240. So the answer is 200.",
+      "as": "বিশ শতাংশ লাভ মানে বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 120%, গতিকে বিয়োগ নকৰি হৰণ কৰা হয়: 240 x 100/120 = 200। পৰীক্ষা: 200 ৰ 20% = 40 আৰু 200 + 40 = 240। গতিকে উত্তৰটো 200।"
     }
   },
   {
@@ -205,8 +205,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "CP = 342 / 0.95 = 360.",
-      "as": "ক্ৰয় মূল্য = 342 / 0.95 = 360।"
+      "en": "A loss of 5% leaves the selling price at 95% of cost, so the cost is 342 x 100/95 = 360. The 18 rupees lost is 5% of 360, and 360 - 18 = 342 as given. So the answer is 360.",
+      "as": "5% লোকচানত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 95% থাকে, গতিকে ক্ৰয় মূল্য 342 x 100/95 = 360। লোকচান 18 টকা, যি 360 ৰ 5%, আৰু 360 - 18 = 342। ইয়াত 5% লোকচানৰ পৰিমাণ 18 টকা, যি 360 ৰ 5%, গতিকে হিচাপ সম্পূৰ্ণ মিলে। গতিকে উত্তৰটো 360।"
     }
   },
   {
@@ -217,8 +217,8 @@
     },
     "options": [
       {
-        "en": "600",
-        "as": "600"
+        "en": "620",
+        "as": "620"
       },
       {
         "en": "580",
@@ -229,14 +229,14 @@
         "as": "560"
       },
       {
-        "en": "620",
-        "as": "620"
+        "en": "600",
+        "as": "600"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "CP = 720 / 1.2 = 600.",
-      "as": "ক্ৰয় মূল্য = 720 / 1.2 = 600।"
+      "en": "The selling price is 120% of cost, so cost is 720 x 100/120 = 600. Subtracting 20% of 720 would give 576, which is the classic wrong answer here because the percentage must come off the cost price. So the answer is 600.",
+      "as": "বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 120%, গতিকে ক্ৰয় মূল্য 720 x 100/120 = 600। 720 ৰ 20% বিয়োগ কৰিলে 576 হয়, যি ইয়াৰ আটাইতকৈ সাধাৰণ ভুল, কাৰণ শতাংশ ক্ৰয় মূল্যৰ পৰা ল’ব লাগে। গতিকে উত্তৰটো 600।"
     }
   },
   {
@@ -247,8 +247,8 @@
     },
     "options": [
       {
-        "en": "480",
-        "as": "480"
+        "en": "500",
+        "as": "500"
       },
       {
         "en": "490",
@@ -259,14 +259,14 @@
         "as": "520"
       },
       {
-        "en": "500",
-        "as": "500"
+        "en": "480",
+        "as": "480"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "CP = 460 / 0.92 = 500.",
-      "as": "ক্ৰয় মূল্য = 460 / 0.92 = 500।"
+      "en": "With an 8% loss the selling price is 92% of cost, so cost is 460 x 100/92 = 500. Checking, 8% of 500 is 40 and 500 - 40 = 460, exactly the price given. So the answer is 500.",
+      "as": "8% লোকচানত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 92%, গতিকে ক্ৰয় মূল্য 460 x 100/92 = 500। পৰীক্ষা: 500 ৰ 8% = 40 আৰু 500 - 40 = 460। 8% লোকচান 40 টকা, আৰু 500 ৰ পৰা 40 বাদ দিলে 460 ৰয়। গতিকে উত্তৰটো 500।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "CP = 540 / 1.125 = 480.",
-      "as": "ক্ৰয় মূল্য = 540 / 1.125 = 480।"
+      "en": "A gain of 12.5% makes the selling price 112.5% of cost, so cost is 540 x 100/112.5 = 480. The gain is 60 rupees, which is exactly one eighth of 480. So the answer is 480.",
+      "as": "12.5% লাভত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 112.5%, গতিকে ক্ৰয় মূল্য 540 x 100/112.5 = 480। লাভ 60 টকা, যি 480 ৰ ঠিক এক অষ্টমাংশ। 540 - 480 = 60, আৰু 60/480 = 12.5%, গতিকে লাভৰ হাৰ পুনৰ মিলি যায়। গতিকে উত্তৰটো 480।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "SP = 800 x 0.85 = 680.",
-      "as": "বিক্ৰয় মূল্য = 800 x 0.85 = 680।"
+      "en": "A discount comes off the marked price: 800 x 15/100 = 120 off, leaving 800 - 120 = 680. Equivalently the buyer pays 85% of 800, which is the same 680. Check: 15% of 800 is 120, and 800 - 120 = 680. So the answer is 680.",
+      "as": "ৰেহাই ৰেহাই মূল্যৰ পৰা বাদ যায়: 800 x 15/100 = 120, গতিকে 800 - 120 = 680। অৰ্থাৎ গ্ৰাহকে 800 ৰ 85% দিয়ে, যি একেই 680। ৰেহাই 120 টকা, আৰু 800 ৰ পৰা 120 বাদ দিলে 680 ৰয়। গতিকে উত্তৰটো 680।"
     }
   },
   {
@@ -355,8 +355,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Discount = 500 x 20 / 100 = 100.",
-      "as": "ৰেহাই = 500 x 20 / 100 = 100।"
+      "en": "The question asks for the discount, not the price paid: 20% of 500 is 500 x 20/100 = 100. The selling price would be the remaining 400, while 80 and 90 are not twenty per cent of anything here. So the answer is 100.",
+      "as": "প্ৰশ্নই ৰেহাইখিনি সোধে, দিয়া দাম নহয়: 500 ৰ 20% = 500 x 20/100 = 100। বিক্ৰয় মূল্য হ’ল বাকী 400, আৰু 80 বা 90 ইয়াৰ বিশ শতাংশ নহয়। বিক্ৰয় মূল্য 400 হ'ব, কিন্তু প্ৰশ্নই ৰেহাইৰ পৰিমাণহে সোধে। গতিকে উত্তৰটো 100।"
     }
   },
   {
@@ -367,8 +367,8 @@
     },
     "options": [
       {
-        "en": "10%",
-        "as": "10%"
+        "en": "12.5%",
+        "as": "12.5%"
       },
       {
         "en": "20%",
@@ -379,14 +379,14 @@
         "as": "15%"
       },
       {
-        "en": "12.5%",
-        "as": "12.5%"
+        "en": "10%",
+        "as": "10%"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "SP = 1.25 x 0.9 = 1.125, a profit of 12.5%.",
-      "as": "বিক্ৰয় মূল্য = 1.25 x 0.9 = 1.125, লাভ 12.5%।"
+      "en": "Marking 25% above cost makes the marked price 1.25 times cost, and a 10% discount leaves 90% of that: 1.25 x 0.90 = 1.125, so the profit is 12.5%. Subtracting the discount from the mark-up would wrongly give 15%. So the answer is 12.5%.",
+      "as": "ক্ৰয় মূল্যতকৈ 25% বেছি ৰাখিলে ৰেহাই মূল্য ক্ৰয় মূল্যৰ 1.25 গুণ, আৰু 10% ৰেহাইত তাৰ 90% থাকে: 1.25 x 0.90 = 1.125, গতিকে লাভ 12.5%। ৰেহাইক মাৰ্ক-আপৰ পৰা বিয়োগ কৰিলে ভুলকৈ 15% হ’ব। গতিকে উত্তৰটো 12.5%।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "SP = 600 x 0.9 = 540.",
-      "as": "বিক্ৰয় মূল্য = 600 x 0.9 = 540।"
+      "en": "A loss of 10% takes away one tenth of the cost price: 600 x 10/100 = 60, so the selling price is 600 - 60 = 540. The percentage works on 600, never on the selling price. So the answer is 540.",
+      "as": "10% লোকচানে ক্ৰয় মূল্যৰ এক দশমাংশ আঁতৰায়: 600 x 10/100 = 60, গতিকে বিক্ৰয় মূল্য 600 - 60 = 540। শতাংশ 600 ৰ ওপৰত, বিক্ৰয় মূল্যৰ ওপৰত কেতিয়াও নহয়। লোকচান 60 টকা, আৰু 600 ৰ পৰা 60 বাদ দিলে 540 ৰয়। গতিকে উত্তৰটো 540।"
     }
   },
   {
@@ -445,8 +445,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Profit% = (10 - 8)/8 x 100 = 25%.",
-      "as": "লাভ% = (10 - 8)/8 x 100 = 25%।"
+      "en": "The cost of ten equals the selling price of eight, so the money from eight articles recovers the cost of ten: the ratio of selling price to cost is 10/8 = 1.25, a profit of 25%. The sum of the two counts, 18, means nothing. So the answer is 25%.",
+      "as": "দহটাৰ ক্ৰয় মূল্য আঠটাৰ বিক্ৰয় মূল্যৰ সমান, গতিকে আঠটাৰ পৰা দহটাৰ ক্ৰয় মূল্য উদ্ধাৰ হয়: বিক্ৰয় আৰু ক্ৰয়ৰ অনুপাত 10/8 = 1.25, অৰ্থাৎ 25% লাভ। দুয়ো সংখ্যাৰ যোগ 18 ৰ কোনো অৰ্থ নাই। গতিকে উত্তৰটো 25%।"
     }
   },
   {
@@ -461,22 +461,22 @@
         "as": "15%"
       },
       {
-        "en": "20%",
-        "as": "20%"
+        "en": "30%",
+        "as": "30%"
       },
       {
         "en": "25%",
         "as": "25%"
       },
       {
-        "en": "30%",
-        "as": "30%"
+        "en": "20%",
+        "as": "20%"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Loss% = (15 - 12)/15 x 100 = 20%.",
-      "as": "লোকচান% = (15 - 12)/15 x 100 = 20%।"
+      "en": "The cost of twelve equals the selling price of fifteen, so fifteen articles bring in what twelve cost: selling price over cost is 12/15 = 0.8, which is a loss of 20%. The count fifteen sits on the selling side, so the seller recovers only four fifths of what the goods cost. So the answer is 20%.",
+      "as": "বাৰটাৰ ক্ৰয় মূল্য পোন্ধৰটাৰ বিক্ৰয় মূল্যৰ সমান, গতিকে পোন্ধৰটাই বাৰটাৰ ক্ৰয় মূল্য আনে: বিক্ৰয় ভাগ ক্ৰয় = 12/15 = 0.8, অৰ্থাৎ 20% লোকচান। পোন্ধৰ ডাঙৰ সংখ্যা হ’লেও উত্তৰ লোকচান। ইয়াত 15 টা বস্তুৰ বিক্ৰয়ে 12 টা বস্তুৰ ক্ৰয় মূল্যহে আনে, গতিকে প্ৰতিটোত লোকচান হয়। গতিকে উত্তৰটো 20%।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "For equal SP with equal gain and loss per cent, there is always a loss of (20^2)/100 = 4%.",
-      "as": "সমান বিক্ৰয় মূল্য আৰু সমান লাভ-লোকচান শতাংশত সদায় (20^2)/100 = 4% লোকচান হয়।"
+      "en": "The two cost prices are not 1,000 each: the profit article cost 1000/1.2 = 833.33 and the loss article 1000/0.8 = 1,250, a total of 2,083.33. The sale brings 2,000, so the loss is 83.33, which is 4% of 2,083.33. So the answer is 4% loss.",
+      "as": "দুয়োটাৰ ক্ৰয় মূল্য 1,000 নহয়: লাভৰ বস্তুটোৰ 1000/1.2 = 833.33 আৰু লোকচানৰটোৰ 1000/0.8 = 1,250, মুঠ 2,083.33। বিক্ৰীত 2,000 পোৱা যায়, গতিকে লোকচান 83.33, যি 2,083.33 ৰ 4%। লাভৰ বস্তুত 20% লাভ আৰু লোকচানৰ বস্তুত 20% লোকচান সমান নহয়, কাৰণ ভিত্তি দুয়োটা বেলেগ। গতিকে উত্তৰটো 4% লোকচান।"
     }
   },
   {
@@ -521,22 +521,22 @@
         "as": "380"
       },
       {
-        "en": "390",
-        "as": "390"
+        "en": "400",
+        "as": "400"
       },
       {
         "en": "410",
         "as": "410"
       },
       {
-        "en": "400",
-        "as": "400"
+        "en": "390",
+        "as": "390"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "SP = 320 x 1.25 = 400.",
-      "as": "বিক্ৰয় মূল্য = 320 x 1.25 = 400।"
+      "en": "A profit of 25% makes the selling price 125% of cost: 320 x 125/100 = 400. The profit is 80 rupees, and 320 + 80 = 400 confirms it. Check: 25% of 320 is 80, and 320 + 80 = 400. So the answer is 400.",
+      "as": "25% লাভত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 125%: 320 x 125/100 = 400। লাভ 80 টকা, আৰু 320 + 80 = 400 ৰ পৰা নিশ্চিত হয়। 320 ৰ 25% = 80, আৰু 320 + 80 = 400 ৰ পৰা উত্তৰ মিলে। গতিকে উত্তৰটো 400।"
     }
   },
   {
@@ -565,8 +565,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "CP = 450 / 0.9 = 500.",
-      "as": "ক্ৰয় মূল্য = 450 / 0.9 = 500।"
+      "en": "Selling at a 10% loss means the 450 received is 90% of cost, so cost is 450 x 100/90 = 500. Adding 10% to 450 would give 495, which is the usual slip because the base is the cost price. The base is the 450 actually paid, so the division by 0.9 is what returns the cost price. So the answer is 500.",
+      "as": "10% লোকচানত পোৱা 450 টকা ক্ৰয় মূল্যৰ 90%, গতিকে ক্ৰয় মূল্য 450 x 100/90 = 500। 450 ত 10% যোগ কৰিলে 495 হয়, যি সাধাৰণ ভুল, কাৰণ ভিত্তি ক্ৰয় মূল্য। ইয়াত 450 টকা হ'ল ক্ৰয় মূল্যৰ 90%, আৰু 500 ৰ 10% = 50, গতিকে 500 - 50 = 450 ৰ পৰা মিলে। গতিকে উত্তৰটো 500।"
     }
   },
   {
@@ -585,18 +585,18 @@
         "as": "990"
       },
       {
-        "en": "1,000",
-        "as": "1,000"
-      },
-      {
         "en": "1,020",
         "as": "1,020"
+      },
+      {
+        "en": "1,000",
+        "as": "1,000"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "CP = 1140 / 1.14 = 1,000.",
-      "as": "ক্ৰয় মূল্য = 1140 / 1.14 = 1,000।"
+      "en": "The selling price is 114% of cost, so cost is 1,140 x 100/114 = 1,000. The gain of 140 rupees is 14% of 1,000, which checks the division. Fourteen per cent of a thousand is 140, and a thousand plus that is 1,140, exactly the price received. So the answer is 1,000.",
+      "as": "বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 114%, গতিকে ক্ৰয় মূল্য 1,140 x 100/114 = 1,000। 140 টকা লাভ 1,000 ৰ 14%, যাৰ পৰা হৰণটো মিলে। 1,140 - 1,000 = 140, আৰু 140/1,000 = 14%, গতিকে লাভৰ হাৰ মিলে। গতিকে উত্তৰটো 1,000।"
     }
   },
   {
@@ -607,8 +607,8 @@
     },
     "options": [
       {
-        "en": "100",
-        "as": "100"
+        "en": "125",
+        "as": "125"
       },
       {
         "en": "115",
@@ -619,14 +619,14 @@
         "as": "135"
       },
       {
-        "en": "125",
-        "as": "125"
+        "en": "100",
+        "as": "100"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Profit = 125.",
-      "as": "লাভ = 125।"
+      "en": "Profit is the selling price minus the cost price: 625 - 500 = 125. The other options are near misses, and 100 would be the profit if the article had cost 525. So the answer is 125.",
+      "as": "লাভ হ’ল বিক্ৰয় মূল্যৰ পৰা ক্ৰয় মূল্য বিয়োগ: 625 - 500 = 125। বাকী বিকল্পবোৰ ওচৰা-উচৰি, আৰু 525 টকাত কিনা হ’লে 100 হ’লহেঁতেন। লাভ 125 টকা, আৰু 500 + 125 = 625 ৰ পৰা বিক্ৰয় মূল্য পুনৰ পোৱা যায়, গতিকে হিচাপ মিলে। গতিকে উত্তৰটো 125।"
     }
   },
   {
@@ -637,12 +637,12 @@
     },
     "options": [
       {
-        "en": "25%",
-        "as": "25%"
-      },
-      {
         "en": "22%",
         "as": "22%"
+      },
+      {
+        "en": "25%",
+        "as": "25%"
       },
       {
         "en": "20%",
@@ -653,10 +653,10 @@
         "as": "30%"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Profit = 20; 20 / 80 x 100 = 25%.",
-      "as": "লাভ = 20; 20 / 80 x 100 = 25%।"
+      "en": "The gain of 20 rupees is measured on the 80 rupees paid: 20/80 x 100 = 25%. Measuring it on the 100 received would give 20%, which is the wrong base for a profit percentage. So the answer is 25%.",
+      "as": "20 টকা লাভ দিয়া 80 টকাৰ ওপৰত মাপি লোৱা হয়: 20/80 x 100 = 25%। পোৱা 100 ৰ ওপৰত মাপিলে 20% হয়, যি লাভৰ শতাংশৰ বাবে ভুল ভিত্তি। লাভ 20 টকা, আৰু 80 ৰ পৰা 100 লৈ যোৱা বৃদ্ধিয়েই 25%। গতিকে উত্তৰটো 25%।"
     }
   },
   {
@@ -675,18 +675,18 @@
         "as": "750"
       },
       {
-        "en": "770",
-        "as": "770"
-      },
-      {
         "en": "760",
         "as": "760"
+      },
+      {
+        "en": "770",
+        "as": "770"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "SP = 800 x 0.95 = 760.",
-      "as": "বিক্ৰয় মূল্য = 800 x 0.95 = 760।"
+      "en": "A loss of 5% leaves 95% of the cost price: 800 x 95/100 = 760. The loss itself is 40 rupees, and 800 - 40 = 760 as required. Check: 5% of 800 is 40, and 800 - 40 = 760. So the answer is 760.",
+      "as": "5% লোকচানত ক্ৰয় মূল্যৰ 95% থাকে: 800 x 95/100 = 760। লোকচান 40 টকা, আৰু 800 - 40 = 760। লোকচান 40 টকা, আৰু 800 ৰ পৰা 40 বাদ দিলে 760 ৰয়। গতিকে উত্তৰটো 760।"
     }
   },
   {
@@ -697,8 +697,8 @@
     },
     "options": [
       {
-        "en": "25%",
-        "as": "25%"
+        "en": "30%",
+        "as": "30%"
       },
       {
         "en": "22%",
@@ -709,44 +709,44 @@
         "as": "20%"
       },
       {
-        "en": "30%",
-        "as": "30%"
+        "en": "25%",
+        "as": "25%"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Profit = 300; 300 / 1200 x 100 = 25%.",
-      "as": "লাভ = 300; 300 / 1200 x 100 = 25%।"
+      "en": "Profit over cost: (1,500 - 1,200)/1,200 x 100 = 300/1,200 x 100 = 25%. Dividing the 300 by 1,500 instead would give 20%, but the base must be the money spent. So the answer is 25%.",
+      "as": "লাভ ক্ৰয় মূল্যৰ ওপৰত: (1,500 - 1,200)/1,200 x 100 = 300/1,200 x 100 = 25%। 300 ক 1,500 ৰে হৰণ কৰিলে 20% হয়, কিন্তু ভিত্তি হ’ব লাগে খৰচ কৰা ধন। 1,500 - 1,200 = 300, আৰু 300 হ'ল 1,200 ৰ এক চতুৰ্থাংশ, অৰ্থাৎ 25%। গতিকে উত্তৰটো 25%।"
     }
   },
   {
     "id": "profit-loss-025",
     "q": {
-      "en": "If the selling price of 15 articles equals the cost price of 12 articles, the loss per cent is —",
-      "as": "15 টা সামগ্ৰীৰ বিক্ৰয় মূল্য 12 টা সামগ্ৰীৰ ক্ৰয় মূল্যৰ সমান হ'লে শতকৰা লোকচান —"
+      "en": "If the selling price of 40 articles equals the cost price of 30 articles, the loss per cent is —",
+      "as": "40 টা বস্তুৰ বিক্ৰয় মূল্য 30 টা বস্তুৰ ক্ৰয় মূল্যৰ সমান হ'লে লোকচানৰ শতকৰা —"
     },
     "options": [
       {
-        "en": "15%",
-        "as": "15%"
+        "en": "25%",
+        "as": "25%"
       },
       {
         "en": "30%",
         "as": "30%"
       },
       {
-        "en": "25%",
-        "as": "25%"
+        "en": "15%",
+        "as": "15%"
       },
       {
         "en": "20%",
         "as": "20%"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Loss% = (15 - 12)/15 x 100 = 20%.",
-      "as": "লোকচান% = (15 - 12)/15 x 100 = 20%।"
+      "en": "The selling price of forty equals the cost of thirty, so forty articles bring in only what thirty cost: selling price over cost is 30/40 = 0.75, a loss of 25%. The larger count is on the selling side, and that always means a loss. So the answer is 25%.",
+      "as": "চল্লিশটাৰ বিক্ৰয় মূল্য ত্ৰিশটাৰ ক্ৰয় মূল্যৰ সমান, গতিকে চল্লিশটাই ত্ৰিশটাৰ ক্ৰয় মূল্যহে আনে: বিক্ৰয় ভাগ ক্ৰয় = 30/40 = 0.75, অৰ্থাৎ 25% লোকচান। ডাঙৰ সংখ্যা বিক্ৰয়ৰ ফালে থাকিলে সদায় লোকচান হয়। ইয়াত 40 টাৰ বিক্ৰয়ে 30 টাৰ ক্ৰয় মূল্যহে আনে, গতিকে প্ৰতি 40 টকাত 10 টকা লোকচান। গতিকে উত্তৰটো 25%।"
     }
   },
   {
@@ -761,22 +761,22 @@
         "as": "410"
       },
       {
-        "en": "430",
-        "as": "430"
-      },
-      {
         "en": "420",
         "as": "420"
+      },
+      {
+        "en": "430",
+        "as": "430"
       },
       {
         "en": "440",
         "as": "440"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "SP = 350 x 1.2 = 420.",
-      "as": "বিক্ৰয় মূল্য = 350 x 1.2 = 420।"
+      "en": "A gain of 20% adds one fifth of the cost: 350 x 20/100 = 70, so the selling price is 350 + 70 = 420. The other options differ by ten rupees and come from adding a round figure instead of the exact fifth. So the answer is 420.",
+      "as": "20% লাভত ক্ৰয় মূল্যৰ এক পঞ্চমাংশ যোগ হয়: 350 x 20/100 = 70, গতিকে বিক্ৰয় মূল্য 350 + 70 = 420। বাকী বিকল্প দহ টকাৰ ব্যৱধানত, যি এক পঞ্চমাংশৰ পৰিৱৰ্তে ঘূৰণীয়া সংখ্যা যোগ কৰাৰ পৰা আহে। 350 ৰ 20% = 70, আৰু 350 + 70 = 420 ৰ পৰা মিলে। গতিকে উত্তৰটো 420।"
     }
   },
   {
@@ -791,22 +791,22 @@
         "as": "1,040"
       },
       {
-        "en": "1,050",
-        "as": "1,050"
-      },
-      {
         "en": "1,060",
         "as": "1,060"
+      },
+      {
+        "en": "1,050",
+        "as": "1,050"
       },
       {
         "en": "1,080",
         "as": "1,080"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "CP = 966 / 0.92 = 1,050.",
-      "as": "ক্ৰয় মূল্য = 966 / 0.92 = 1,050।"
+      "en": "The 966 received is 92% of the cost price, so cost is 966 x 100/92 = 1,050. The loss is 84 rupees, exactly 8% of 1,050. Check: 8% of 1,050 is 84, and 1,050 - 84 = 966. So the answer is 1,050.",
+      "as": "পোৱা 966 টকা ক্ৰয় মূল্যৰ 92%, গতিকে ক্ৰয় মূল্য 966 x 100/92 = 1,050। লোকচান 84 টকা, যি 1,050 ৰ ঠিক 8%। ইয়াত লোকচান 84 টকা, যি 1,050 ৰ 8%, গতিকে ক্ৰয় মূল্য 1,050 হয়। গতিকে উত্তৰটো 1,050।"
     }
   },
   {
@@ -817,8 +817,8 @@
     },
     "options": [
       {
-        "en": "1,200",
-        "as": "1,200"
+        "en": "1,250",
+        "as": "1,250"
       },
       {
         "en": "1,180",
@@ -829,14 +829,14 @@
         "as": "1,220"
       },
       {
-        "en": "1,250",
-        "as": "1,250"
+        "en": "1,200",
+        "as": "1,200"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "CP = 1320 / 1.1 = 1,200.",
-      "as": "ক্ৰয় মূল্য = 1320 / 1.1 = 1,200।"
+      "en": "At a 10% profit the selling price is 110% of cost, so cost is 1,320 x 100/110 = 1,200. The profit is 120 rupees, one tenth of 1,200. The profit is one tenth of the cost price, so adding a tenth to 1,200 gives the 1,320. So the answer is 1,200.",
+      "as": "10% লাভত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 110%, গতিকে ক্ৰয় মূল্য 1,320 x 100/110 = 1,200। লাভ 120 টকা, অৰ্থাৎ 1,200 ৰ এক দশমাংশ। 1,320 - 1,200 = 120, আৰু 120/1,200 = 10%, গতিকে লাভৰ হাৰ মিলে। গতিকে উত্তৰটো 1,200।"
     }
   },
   {
@@ -847,8 +847,8 @@
     },
     "options": [
       {
-        "en": "1,060",
-        "as": "1,060"
+        "en": "1,080",
+        "as": "1,080"
       },
       {
         "en": "1,070",
@@ -859,14 +859,14 @@
         "as": "1,100"
       },
       {
-        "en": "1,080",
-        "as": "1,080"
+        "en": "1,060",
+        "as": "1,060"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "SP = 1,200 x 0.9 = 1,080.",
-      "as": "বিক্ৰয় মূল্য = 1,200 x 0.9 = 1,080।"
+      "en": "A discount of 10% means the buyer pays 90% of the marked price: 1,200 x 90/100 = 1,080. The discount amount is 120, and 1,200 - 120 = 1,080 checks it. So the answer is 1,080.",
+      "as": "10% ৰেহাইত গ্ৰাহকে ৰেহাই মূল্যৰ 90% দিয়ে: 1,200 x 90/100 = 1,080। ৰেহাই 120 টকা, আৰু 1,200 - 120 = 1,080 ৰ পৰা মিলে। ৰেহাই 120 টকা, আৰু 1,200 ৰ পৰা 120 বাদ দিলে 1,080 ৰয়। গতিকে উত্তৰটো 1,080।"
     }
   },
   {
@@ -881,22 +881,22 @@
         "as": "12%"
       },
       {
-        "en": "14%",
-        "as": "14%"
+        "en": "15%",
+        "as": "15%"
       },
       {
         "en": "16%",
         "as": "16%"
       },
       {
-        "en": "15%",
-        "as": "15%"
+        "en": "14%",
+        "as": "14%"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Profit = 96; 96 / 640 x 100 = 15%.",
-      "as": "লাভ = 96; 96 / 640 x 100 = 15%।"
+      "en": "The gain is 736 - 640 = 96 rupees, measured on the 640 paid: 96/640 x 100 = 15%. Dividing by 736 instead would give 13.04%, the wrong base again. So the answer is 15%.",
+      "as": "লাভ 736 - 640 = 96 টকা, যি দিয়া 640 ৰ ওপৰত মাপি লোৱা হয়: 96/640 x 100 = 15%। 736 ৰে হৰণ কৰিলে 13.04% হয়, আকৌ ভুল ভিত্তি। লাভ 96 টকা, আৰু 640 ৰ 15% = 96, গতিকে শতাংশ ক্ৰয় মূল্যৰ ওপৰত লোৱা হৈছে। গতিকে উত্তৰটো 15%।"
     }
   },
   {
@@ -907,26 +907,26 @@
     },
     "options": [
       {
-        "en": "120",
-        "as": "120"
+        "en": "100",
+        "as": "100"
       },
       {
         "en": "110",
         "as": "110"
       },
       {
-        "en": "100",
-        "as": "100"
+        "en": "120",
+        "as": "120"
       },
       {
         "en": "130",
         "as": "130"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Profit per kg = 6, so total = 20 x 6 = 120.",
-      "as": "প্ৰতি কেজি লাভ = 6, গতিকে মুঠ = 20 x 6 = 120।"
+      "en": "He buys at 30 and sells at 36, so each kilogram brings 6 rupees of profit. Twenty kilograms therefore bring 20 x 6 = 120 rupees, and 720 - 600 = 120 checks the totals. So the answer is 120.",
+      "as": "তেওঁ 30 ত কিনি 36 ত বিক্ৰী কৰে, গতিকে প্ৰতি কিলোগ্ৰামত 6 টকা লাভ। বিশ কিলোগ্ৰামত 20 x 6 = 120 টকা, আৰু 720 - 600 = 120 ৰ পৰা মুঠ মিলে। মুঠ ক্ৰয় 600 আৰু মুঠ বিক্ৰয় 720, গতিকে পাৰ্থক্যও 120 টকা। গতিকে উত্তৰটো 120।"
     }
   },
   {
@@ -937,8 +937,8 @@
     },
     "options": [
       {
-        "en": "11.11%",
-        "as": "11.11%"
+        "en": "12.5%",
+        "as": "12.5%"
       },
       {
         "en": "10%",
@@ -949,14 +949,14 @@
         "as": "12%"
       },
       {
-        "en": "12.5%",
-        "as": "12.5%"
+        "en": "11.11%",
+        "as": "11.11%"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Gain% = 100/900 x 100 = 11.11%.",
-      "as": "লাভ% = 100/900 x 100 = 11.11%।"
+      "en": "He takes the price of a kilogram but hands over only 900 grams, so on every 900 grams he gains the 100 grams he did not give: 100/900 x 100 = 11.11%. Dividing the 100 by 1,000 would wrongly give 10%. So the answer is 11.11%.",
+      "as": "তেওঁ এক কিলোগ্ৰামৰ দাম লয় কিন্তু মাত্ৰ 900 গ্ৰাম দিয়ে, গতিকে প্ৰতি 900 গ্ৰামত নিদিয়া 100 গ্ৰাম লাভ হয়: 100/900 x 100 = 11.11%। 100 ক 1,000 ৰে হৰণ কৰিলে ভুলকৈ 10% হ’ব। 1,000 গ্ৰামৰ দাম লৈ 900 গ্ৰাম দিয়াৰ বাবে প্ৰতি 900 গ্ৰামত 100 গ্ৰাম লাভ হয়। গতিকে উত্তৰটো 11.11%।"
     }
   },
   {
@@ -967,26 +967,26 @@
     },
     "options": [
       {
-        "en": "580",
-        "as": "580"
+        "en": "600",
+        "as": "600"
       },
       {
         "en": "590",
         "as": "590"
       },
       {
-        "en": "600",
-        "as": "600"
+        "en": "580",
+        "as": "580"
       },
       {
         "en": "610",
         "as": "610"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "SP = 750 x 0.8 = 600.",
-      "as": "বিক্ৰয় মূল্য = 750 x 0.8 = 600।"
+      "en": "A loss of 20% leaves 80% of the cost price: 750 x 80/100 = 600. The loss is 150 rupees, and 750 - 150 = 600 confirms it. Check: 20% of 750 is 150, and 750 - 150 = 600. So the answer is 600.",
+      "as": "20% লোকচানত ক্ৰয় মূল্যৰ 80% থাকে: 750 x 80/100 = 600। লোকচান 150 টকা, আৰু 750 - 150 = 600 ৰ পৰা নিশ্চিত হয়। লোকচান 150 টকা, আৰু 750 ৰ 20% = 150, গতিকে বিক্ৰয় মূল্য 600 হয়। গতিকে উত্তৰটো 600।"
     }
   },
   {
@@ -1015,15 +1015,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "SP = 1600 x 1.125 = 1,800.",
-      "as": "বিক্ৰয় মূল্য = 1600 x 1.125 = 1,800।"
+      "en": "A 12.5% profit adds one eighth of the cost: 1,600 x 12.5/100 = 200, so the selling price is 1,600 + 200 = 1,800. The other options are round numbers that ignore the one-eighth share. So the answer is 1,800.",
+      "as": "12.5% লাভত ক্ৰয় মূল্যৰ এক অষ্টমাংশ যোগ হয়: 1,600 x 12.5/100 = 200, গতিকে বিক্ৰয় মূল্য 1,600 + 200 = 1,800। বাকী বিকল্প ঘূৰণীয়া সংখ্যা, যি এক অষ্টমাংশক আওকাণ কৰে। 1,800 - 1,600 = 200, আৰু 200/1,600 = 12.5%, গতিকে লাভৰ হাৰ মিলে। গতিকে উত্তৰটো 1,800।"
     }
   },
   {
     "id": "profit-loss-035",
     "q": {
-      "en": "If an article sold for 240 gives a profit of 20%, then the cost price is —",
-      "as": "এটা সামগ্ৰী 240 টকাত বিক্ৰী কৰি 20% লাভ হ'লে ক্ৰয় মূল্য —"
+      "en": "If an article sold for 216 gives a profit of 20%, then the cost price is —",
+      "as": "এটা বস্তু 216 টকাত বিক্ৰী কৰিলে 20% লাভ হয়, তেন্তে ক্ৰয় মূল্য —"
     },
     "options": [
       {
@@ -1043,10 +1043,10 @@
         "as": "210"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "CP = 240 / 1.2 = 200.",
-      "as": "ক্ৰয় মূল্য = 240 / 1.2 = 200।"
+      "en": "A profit of 20% makes the selling price 120% of the cost, so cost is 216 x 100/120 = 180. Checking, 20% of 180 is 36 and 180 + 36 = 216, exactly the price given. So the answer is 180.",
+      "as": "20% লাভত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 120%, গতিকে ক্ৰয় মূল্য 216 x 100/120 = 180। পৰীক্ষা কৰিলে 180 ৰ 20% = 36 আৰু 180 + 36 = 216, যি দিয়া দাম। 180 ৰ 20% = 36, আৰু 180 + 36 = 216 ৰ পৰা উত্তৰ মিলে। গতিকে উত্তৰটো 180।"
     }
   },
   {
@@ -1075,8 +1075,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "5% of CP = 30, so CP = 600.",
-      "as": "ক্ৰয় মূল্যৰ 5% = 30, গতিকে ক্ৰয় মূল্য = 600।"
+      "en": "Selling at 10% gives 1.10C and selling 30 less gives 1.05C, so the 30 rupees are the difference of 0.05C: C = 30/0.05 = 600. Check that 660 and 630 differ by 30 and that 630 is 5% above 600. So the answer is 600.",
+      "as": "10% ত বিক্ৰী কৰিলে 1.10C আৰু 30 কমত 1.05C, গতিকে 30 টকা হ’ল 0.05C ৰ পাৰ্থক্য: C = 30/0.05 = 600। 660 আৰু 630 ৰ পাৰ্থক্য 30, আৰু 630 600 ৰ 5% বেছি। 600 ৰ 10% = 660 আৰু 5% = 630, আৰু দুয়োৰে পাৰ্থক্য 30 টকা। গতিকে উত্তৰটো 600।"
     }
   },
   {
@@ -1087,26 +1087,26 @@
     },
     "options": [
       {
-        "en": "300",
-        "as": "300"
+        "en": "400",
+        "as": "400"
       },
       {
         "en": "350",
         "as": "350"
       },
       {
-        "en": "400",
-        "as": "400"
+        "en": "300",
+        "as": "300"
       },
       {
         "en": "450",
         "as": "450"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "10% of CP = 40, so CP = 400.",
-      "as": "ক্ৰয় মূল্যৰ 10% = 40, গতিকে ক্ৰয় মূল্য = 400।"
+      "en": "Selling at a 5% loss gives 0.95C and 40 more would give 1.05C, so the gap of 40 rupees is 0.10C: C = 40/0.10 = 400. Check that 380 and 420 differ by 40 and that 420 is 5% above 400. So the answer is 400.",
+      "as": "5% লোকচানত বিক্ৰী 0.95C আৰু 40 বেছি হ’লে 1.05C, গতিকে 40 টকাৰ ব্যৱধান 0.10C: C = 40/0.10 = 400। 380 আৰু 420 ৰ পাৰ্থক্য 40, আৰু 420 400 ৰ 5% বেছি। 400 ৰ 5% লোকচান 380 আৰু 5% লাভ 420, আৰু দুয়োৰে পাৰ্থক্য 40 টকা। গতিকে উত্তৰটো 400।"
     }
   },
   {
@@ -1121,22 +1121,22 @@
         "as": "20%"
       },
       {
-        "en": "35%",
-        "as": "35%"
+        "en": "25%",
+        "as": "25%"
       },
       {
         "en": "30%",
         "as": "30%"
       },
       {
-        "en": "25%",
-        "as": "25%"
+        "en": "35%",
+        "as": "35%"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "SP = 1.25 CP, so the profit is 25%.",
-      "as": "বিক্ৰয় মূল্য = 1.25 ক্ৰয় মূল্য, গতিকে লাভ 25%।"
+      "en": "The marked price is 1.25 times the cost, and here the article sells at the marked price, so the seller receives 125% of cost: the profit is 25%. Nothing is deducted, so the mark-up passes straight into the profit. So the answer is 25%.",
+      "as": "ৰেহাই মূল্য ক্ৰয় মূল্যৰ 1.25 গুণ, আৰু ইয়াত বস্তুটো ৰেহাই মূল্যতে বিক্ৰী হয়, গতিকে বিক্ৰেতাই ক্ৰয় মূল্যৰ 125% পায়: লাভ 25%। একো বাদ নাযায়, গতিকে মাৰ্ক-আপ পোনপটীয়াকৈ লাভত পৰিণত হয়। ইয়াত ৰেহাই নাই, গতিকে ৰেহাই মূল্যতে বিক্ৰী হোৱা মানে ক্ৰয় মূল্যতকৈ 25% বেছি পোৱা। গতিকে উত্তৰটো 25%।"
     }
   },
   {
@@ -1155,25 +1155,25 @@
         "as": "7.5%"
       },
       {
-        "en": "10%",
-        "as": "10%"
-      },
-      {
         "en": "5%",
         "as": "5%"
+      },
+      {
+        "en": "10%",
+        "as": "10%"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "SP = 1.4 x 0.75 = 1.05, a profit of 5%.",
-      "as": "বিক্ৰয় মূল্য = 1.4 x 0.75 = 1.05, লাভ 5%।"
+      "en": "Marking 40% above cost gives 1.4 times cost, and a 25% discount leaves 75% of that: 1.4 x 0.75 = 1.05, so the profit is 5%. Subtracting 25 from 40 would wrongly suggest 15%. So the answer is 5%.",
+      "as": "ক্ৰয় মূল্যতকৈ 40% বেছি ৰাখিলে 1.4 গুণ হয়, আৰু 25% ৰেহাইত তাৰ 75% থাকে: 1.4 x 0.75 = 1.05, গতিকে লাভ 5%। 40 ৰ পৰা 25 বিয়োগ কৰিলে ভুলকৈ 15% হ’ব। 1.4 x 0.75 = 1.05, গতিকে 100 টকাৰ মালত 105 টকা পোৱা যায়। গতিকে উত্তৰটো 5%।"
     }
   },
   {
     "id": "profit-loss-040",
     "q": {
-      "en": "If the cost price of 25 articles is equal to the selling price of 20 articles, the profit per cent is —",
-      "as": "25 টা সামগ্ৰীৰ ক্ৰয় মূল্য 20 টা সামগ্ৰীৰ বিক্ৰয় মূল্যৰ সমান হ'লে শতকৰা লাভ —"
+      "en": "If the cost price of 40 articles is equal to the selling price of 30 articles, the profit per cent is —",
+      "as": "40 টা বস্তুৰ ক্ৰয় মূল্য 30 টা বস্তুৰ বিক্ৰয় মূল্যৰ সমান হ'লে লাভৰ শতকৰা —"
     },
     "options": [
       {
@@ -1193,10 +1193,10 @@
         "as": "33.33%"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Profit% = (25 - 20)/20 x 100 = 25%.",
-      "as": "লাভ% = (25 - 20)/20 x 100 = 25%।"
+      "en": "The cost of forty equals the selling price of thirty, so thirty articles bring in the cost of forty: selling price over cost is 40/30 = 1.333, a profit of 33.33%. Thirty is the smaller count, which is why the result is a profit. So the answer is 33.33%.",
+      "as": "চল্লিশটাৰ ক্ৰয় মূল্য ত্ৰিশটাৰ বিক্ৰয় মূল্যৰ সমান, গতিকে ত্ৰিশটাই চল্লিশটাৰ ক্ৰয় মূল্য আনে: বিক্ৰয় ভাগ ক্ৰয় = 40/30 = 1.333, অৰ্থাৎ 33.33% লাভ। ত্ৰিশ সৰু সংখ্যা, সেইবাবেই ফল লাভ। ইয়াত 30 টা বস্তুৱে 40 টাৰ ক্ৰয় মূল্য আনে, গতিকে প্ৰতি 30 টকাত 10 টকা লাভ। গতিকে উত্তৰটো 33.33%।"
     }
   },
   {
@@ -1207,12 +1207,12 @@
     },
     "options": [
       {
-        "en": "10%",
-        "as": "10%"
-      },
-      {
         "en": "20%",
         "as": "20%"
+      },
+      {
+        "en": "10%",
+        "as": "10%"
       },
       {
         "en": "15%",
@@ -1223,10 +1223,10 @@
         "as": "25%"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "CP each = 5 and SP each = 6, so gain = 1/5 x 100 = 20%.",
-      "as": "প্ৰতিটোৰ ক্ৰয় মূল্য = 5 আৰু বিক্ৰয় মূল্য = 6, লাভ = 1/5 x 100 = 20%।"
+      "en": "Twelve articles for 60 means 5 rupees each, and selling at 6 gains 1 rupee on every article: 1/5 x 100 = 20%. The total gain of 12 rupees on a cost of 60 gives the same 20%. So the answer is 20%.",
+      "as": "বাৰটা 60 টকাত মানে এটা 5 টকা, আৰু 6 টকাত বিক্ৰী কৰিলে প্ৰতিটোত 1 টকা লাভ: 1/5 x 100 = 20%। 60 ৰ ক্ৰয়ত মুঠ 12 টকা লাভেও একেই 20% দিয়ে। মুঠ ক্ৰয় 60 আৰু মুঠ বিক্ৰয় 72, গতিকে লাভ 12 টকা, অৰ্থাৎ 20%। গতিকে উত্তৰটো 20%।"
     }
   },
   {
@@ -1241,22 +1241,22 @@
         "as": "15%"
       },
       {
-        "en": "18%",
-        "as": "18%"
+        "en": "20%",
+        "as": "20%"
       },
       {
         "en": "25%",
         "as": "25%"
       },
       {
-        "en": "20%",
-        "as": "20%"
+        "en": "18%",
+        "as": "18%"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Loss = 20% of CP.",
-      "as": "লোকচান = ক্ৰয় মূল্যৰ 20%।"
+      "en": "If the selling price is 80% of cost, then 20% of the cost price is missing: the loss is 20%. Reading 80% as the profit would be wrong, because the price received is below the money spent. So the answer is 20%.",
+      "as": "বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 80% হ’লে ক্ৰয় মূল্যৰ 20% হেৰায়: লোকচান 20%। 80% ক লাভ বুলি ধৰাটো ভুল, কাৰণ পোৱা দাম খৰচ কৰা ধনতকৈ কম। 20% কম পোৱা মানে প্ৰতি 100 টকাত 20 টকা লোকচান, গতিকে শতাংশও 20। গতিকে উত্তৰটো 20%।"
     }
   },
   {
@@ -1271,22 +1271,22 @@
         "as": "200"
       },
       {
-        "en": "300",
-        "as": "300"
-      },
-      {
         "en": "250",
         "as": "250"
+      },
+      {
+        "en": "300",
+        "as": "300"
       },
       {
         "en": "350",
         "as": "350"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Profit = 1,500 x 20 / 100 = 300.",
-      "as": "লাভ = 1,500 x 20 / 100 = 300।"
+      "en": "The profit is 20% of the cost price, so it is 1,500 x 20/100 = 300 rupees. The selling price would be 1,800, but the question asks only for the profit amount. The profit amount is not the selling price: 1,500 + 300 = 1,800 would be the price, but the question stops at the gain. So the answer is 300.",
+      "as": "লাভ ক্ৰয় মূল্যৰ 20%, গতিকে 1,500 x 20/100 = 300 টকা। বিক্ৰয় মূল্য 1,800 হ’ব, কিন্তু প্ৰশ্নই কেৱল লাভৰ পৰিমাণ সোধে। বিক্ৰয় মূল্য 1,800 হ'ব, কিন্তু প্ৰশ্নই কেৱল লাভৰ পৰিমাণ সোধে। লাভৰ পৰিমাণ আৰু বিক্ৰয় মূল্য দুয়োটা বেলেগ, গতিকে প্ৰশ্নই যি সোধে সেয়াহে দিব লাগে। 1,500 ৰ 20% = 300, আৰু 1,500 + 300 = 1,800 হ'ব বিক্ৰয় মূল্য, গতিকে লাভ 300 টকা। গতিকে উত্তৰটো 300।"
     }
   },
   {
@@ -1301,22 +1301,22 @@
         "as": "950"
       },
       {
-        "en": "1,000",
-        "as": "1,000"
+        "en": "1,020",
+        "as": "1,020"
       },
       {
         "en": "980",
         "as": "980"
       },
       {
-        "en": "1,020",
-        "as": "1,020"
+        "en": "1,000",
+        "as": "1,000"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "CP = 1150 / 1.15 = 1,000.",
-      "as": "ক্ৰয় মূল্য = 1150 / 1.15 = 1,000।"
+      "en": "The 1,150 received is 115% of the cost price, so cost is 1,150 x 100/115 = 1,000. The gain of 150 rupees is 15% of 1,000, which confirms the division. So the answer is 1,000.",
+      "as": "পোৱা 1,150 টকা ক্ৰয় মূল্যৰ 115%, গতিকে ক্ৰয় মূল্য 1,150 x 100/115 = 1,000। 150 টকা লাভ 1,000 ৰ 15%, যাৰ পৰা হৰণটো নিশ্চিত হয়। 1,150 - 1,000 = 150, আৰু 150/1,000 = 15%, গতিকে লাভৰ হাৰ মিলে। গতিকে উত্তৰটো 1,000।"
     }
   },
   {
@@ -1327,12 +1327,12 @@
     },
     "options": [
       {
-        "en": "10%",
-        "as": "10%"
-      },
-      {
         "en": "12.5%",
         "as": "12.5%"
+      },
+      {
+        "en": "10%",
+        "as": "10%"
       },
       {
         "en": "11.5%",
@@ -1343,10 +1343,10 @@
         "as": "15%"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Loss = 300; 300 / 2400 x 100 = 12.5%.",
-      "as": "লোকচান = 300; 300 / 2400 x 100 = 12.5%।"
+      "en": "The loss is 2,400 - 2,100 = 300 rupees, measured on the 2,400 paid: 300/2,400 x 100 = 12.5%. Measuring on the selling price would give 14.28%, the wrong base. So the answer is 12.5%.",
+      "as": "লোকচান 2,400 - 2,100 = 300 টকা, যি দিয়া 2,400 ৰ ওপৰত মাপি লোৱা হয়: 300/2,400 x 100 = 12.5%। বিক্ৰয় মূল্যৰ ওপৰত মাপিলে 14.28% হয়, যি ভুল ভিত্তি। 2,400 ৰ 12.5% = 300, আৰু 2,400 ৰ পৰা 300 বাদ দিলে 2,100 ৰয়। গতিকে উত্তৰটো 12.5%।"
     }
   },
   {
@@ -1361,22 +1361,22 @@
         "as": "950"
       },
       {
-        "en": "1,050",
-        "as": "1,050"
-      },
-      {
         "en": "1,000",
         "as": "1,000"
+      },
+      {
+        "en": "1,050",
+        "as": "1,050"
       },
       {
         "en": "1,100",
         "as": "1,100"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "CP = 1250 / 1.25 = 1,000.",
-      "as": "ক্ৰয় মূল্য = 1250 / 1.25 = 1,000।"
+      "en": "A gain of 25% makes the selling price 125% of cost, so cost is 1,250 x 100/125 = 1,000. Checking, 25% of 1,000 is 250 and 1,000 + 250 = 1,250. So the answer is 1,000.",
+      "as": "25% লাভত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 125%, গতিকে ক্ৰয় মূল্য 1,250 x 100/125 = 1,000। পৰীক্ষা: 1,000 ৰ 25% = 250 আৰু 1,000 + 250 = 1,250। 1,250 - 1,000 = 250, আৰু 250/1,000 = 25%, গতিকে লাভৰ হাৰ মিলে। গতিকে উত্তৰটো 1,000।"
     }
   },
   {
@@ -1387,26 +1387,26 @@
     },
     "options": [
       {
-        "en": "200",
-        "as": "200"
+        "en": "150",
+        "as": "150"
       },
       {
         "en": "180",
         "as": "180"
       },
       {
-        "en": "150",
-        "as": "150"
+        "en": "200",
+        "as": "200"
       },
       {
         "en": "220",
         "as": "220"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Loss per kg = 4, so total = 200.",
-      "as": "প্ৰতি কেজি লোকচান = 4, গতিকে মুঠ = 200।"
+      "en": "He pays 32 and receives 28 for each kilogram, so every kilogram loses 4 rupees. Fifty kilograms therefore lose 50 x 4 = 200 rupees, and 1,600 - 1,400 = 200 checks the totals. So the answer is 200.",
+      "as": "তেওঁ প্ৰতি কিলোত 32 দি 28 পায়, গতিকে প্ৰতি কিলোত 4 টকা লোকচান। পঞ্চাশ কিলোত 50 x 4 = 200 টকা, আৰু 1,600 - 1,400 = 200 ৰ পৰা মুঠ মিলে। মুঠ ক্ৰয় 1,600 আৰু মুঠ বিক্ৰয় 1,400, গতিকে লোকচান 200 টকা। গতিকে উত্তৰটো 200।"
     }
   },
   {
@@ -1417,8 +1417,8 @@
     },
     "options": [
       {
-        "en": "150%",
-        "as": "150%"
+        "en": "200%",
+        "as": "200%"
       },
       {
         "en": "100%",
@@ -1429,14 +1429,14 @@
         "as": "60%"
       },
       {
-        "en": "200%",
-        "as": "200%"
+        "en": "150%",
+        "as": "150%"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "CP = 0.4 SP, so profit = 0.6 SP; profit% = 0.6/0.4 x 100 = 150%.",
-      "as": "ক্ৰয় মূল্য = 0.4 বিক্ৰয় মূল্য, লাভ = 0.6 বিক্ৰয় মূল্য; লাভ% = 0.6/0.4 x 100 = 150%।"
+      "en": "If the cost price is 40% of the selling price, then on a selling price of 100 the cost is 40 and the gain is 60. The percentage is measured on the cost, so 60/40 x 100 = 150%. So the answer is 150%.",
+      "as": "ক্ৰয় মূল্য বিক্ৰয় মূল্যৰ 40% হ’লে বিক্ৰয় মূল্য 100 ধৰিলে ক্ৰয় 40 আৰু লাভ 60। শতাংশ ক্ৰয় মূল্যৰ ওপৰত, গতিকে 60/40 x 100 = 150%। বিক্ৰয় মূল্য 100 হ'লে ক্ৰয় 40 আৰু লাভ 60, গতিকে শতাংশ 60/40 = 150%। গতিকে উত্তৰটো 150%।"
     }
   },
   {
@@ -1447,26 +1447,26 @@
     },
     "options": [
       {
-        "en": "1,690",
-        "as": "1,690"
+        "en": "1,710",
+        "as": "1,710"
       },
       {
         "en": "1,700",
         "as": "1,700"
       },
       {
-        "en": "1,710",
-        "as": "1,710"
+        "en": "1,690",
+        "as": "1,690"
       },
       {
         "en": "1,720",
         "as": "1,720"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "SP = 2000 x 0.9 x 0.95 = 1,710.",
-      "as": "বিক্ৰয় মূল্য = 2000 x 0.9 x 0.95 = 1,710।"
+      "en": "Successive discounts multiply: after 10% the price is 1,800, and after a further 5% it is 1,800 x 0.95 = 1,710. Adding the two rates and taking 15% off 2,000 would wrongly give 1,700. So the answer is 1,710.",
+      "as": "ক্ৰমিক ৰেহাই পূৰণ হয়: 10% ৰ পিছত দাম 1,800, আৰু তাৰ পিছত 5% ৰেহাইত 1,800 x 0.95 = 1,710। দুয়ো হাৰ যোগ কৰি 2,000 ৰ 15% ল’লে ভুলকৈ 1,700 হ’ব। 1,800 ৰ 5% = 90, আৰু 1,800 - 90 = 1,710 ৰ পৰা মিলে। গতিকে উত্তৰটো 1,710।"
     }
   },
   {
@@ -1481,29 +1481,29 @@
         "as": "200"
       },
       {
-        "en": "120",
-        "as": "120"
+        "en": "100",
+        "as": "100"
       },
       {
         "en": "150",
         "as": "150"
       },
       {
-        "en": "100",
-        "as": "100"
+        "en": "120",
+        "as": "120"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Solving gives the cost price 100.",
-      "as": "সমাধান কৰিলে ক্ৰয় মূল্য 100 পোৱা যায়।"
+      "en": "Selling gives 1.2C. Buying 20% cheaper costs 0.8C, and selling for 20 less must then earn 25% of 0.8C, that is 1.0C. So 1.2C - 20 = 1.0C and 0.2C = 20, giving C = 100. So the answer is 100.",
+      "as": "বিক্ৰীত 1.2C পোৱা যায়। 20% সস্তাত কিনিলে 0.8C খৰচ, আৰু 20 কমত বিক্ৰী কৰিলে 0.8C ৰ 25%, অৰ্থাৎ 1.0C লাভ হ’ব লাগে। গতিকে 1.2C - 20 = 1.0C, 0.2C = 20, C = 100। ক্ৰয় মূল্য 100 হ'লে বিক্ৰয় 120; 80 ত কিনি 100 ত বিক্ৰী কৰিলে 25% লাভ হয়। গতিকে উত্তৰটো 100।"
     }
   },
   {
     "id": "profit-loss-051",
     "q": {
-      "en": "The gain per cent when an article bought for 1,200 is sold for 1,500 is —",
-      "as": "1,200 টকাত কিনা সামগ্ৰী 1,500 টকাত বিক্ৰী হ'লে শতকৰা লাভ —"
+      "en": "The gain per cent when an article bought for 1,500 is sold for 1,800 is —",
+      "as": "1,500 টকাত কিনা এটা বস্তু 1,800 টকাত বিক্ৰী কৰিলে লাভৰ শতকৰা —"
     },
     "options": [
       {
@@ -1523,10 +1523,10 @@
         "as": "30%"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Gain = 300; 300 / 1200 x 100 = 25%.",
-      "as": "লাভ = 300; 300 / 1200 x 100 = 25%।"
+      "en": "The gain is 1,800 - 1,500 = 300 rupees on a cost of 1,500, so the percentage is 300/1,500 x 100 = 20%. Dividing by the selling price would give 16.67%, the wrong base again. So the answer is 20%.",
+      "as": "লাভ 1,800 - 1,500 = 300 টকা, ক্ৰয় 1,500 ৰ ওপৰত, গতিকে শতাংশ 300/1,500 x 100 = 20%। বিক্ৰয় মূল্যৰে হৰণ কৰিলে 16.67% হয়, আকৌ ভুল ভিত্তি। 1,800 - 1,500 = 300, আৰু 300/1,500 = 20%, গতিকে মিলে। গতিকে উত্তৰটো 20%।"
     }
   },
   {
@@ -1541,22 +1541,22 @@
         "as": "15%"
       },
       {
-        "en": "20%",
-        "as": "20%"
+        "en": "25%",
+        "as": "25%"
       },
       {
         "en": "18%",
         "as": "18%"
       },
       {
-        "en": "25%",
-        "as": "25%"
+        "en": "20%",
+        "as": "20%"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Total CP = 2,000 and gain = 400, so 400 / 2000 x 100 = 20%.",
-      "as": "মুঠ ক্ৰয় মূল্য = 2,000 আৰু লাভ = 400, গতিকে 400 / 2000 x 100 = 20%।"
+      "en": "The real cost is the price paid plus the repairs: 1,800 + 200 = 2,000. The gain is 2,400 - 2,000 = 400, so the percentage is 400/2,000 x 100 = 20%. Forgetting the repairs would wrongly give 33%. So the answer is 20%.",
+      "as": "প্ৰকৃত ক্ৰয় মূল্য হ’ল দিয়া দাম আৰু মেৰামতিৰ যোগ: 1,800 + 200 = 2,000। লাভ 2,400 - 2,000 = 400, গতিকে শতাংশ 400/2,000 x 100 = 20%। মেৰামতি পাহৰিলে ভুলকৈ 33% হ’ব। 2,400 - 2,000 = 400, আৰু 400/2,000 = 20%, গতিকে মিলে। গতিকে উত্তৰটো 20%।"
     }
   },
   {
@@ -1567,26 +1567,26 @@
     },
     "options": [
       {
-        "en": "650",
-        "as": "650"
+        "en": "700",
+        "as": "700"
       },
       {
         "en": "675",
         "as": "675"
       },
       {
-        "en": "700",
-        "as": "700"
+        "en": "650",
+        "as": "650"
       },
       {
         "en": "725",
         "as": "725"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "CP = 875 / 1.25 = 700.",
-      "as": "ক্ৰয় মূল্য = 875 / 1.25 = 700।"
+      "en": "A profit of 25% makes the selling price 125% of cost, so cost is 875 x 100/125 = 700. Checking, 25% of 700 is 175 and 700 + 175 = 875. Check: 25% of 700 is 175, and 700 + 175 = 875. So the answer is 700.",
+      "as": "25% লাভত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 125%, গতিকে ক্ৰয় মূল্য 875 x 100/125 = 700। পৰীক্ষা: 700 ৰ 25% = 175 আৰু 700 + 175 = 875। 875 - 700 = 175, আৰু 175/700 = 25%, গতিকে লাভৰ হাৰ মিলে। গতিকে উত্তৰটো 700।"
     }
   },
   {
@@ -1615,8 +1615,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "SP = 900 x 0.88 = 792.",
-      "as": "বিক্ৰয় মূল্য = 900 x 0.88 = 792।"
+      "en": "A loss of 12% leaves 88% of the cost price: 900 x 88/100 = 792. The loss is 108 rupees, and 900 - 108 = 792 as required. Check: 12% of 900 is 108, and 900 - 108 = 792. So the answer is 792.",
+      "as": "12% লোকচানত ক্ৰয় মূল্যৰ 88% থাকে: 900 x 88/100 = 792। লোকচান 108 টকা, আৰু 900 - 108 = 792। 900 ৰ 12% = 108, আৰু 900 ৰ পৰা 108 বাদ দিলে 792 ৰয়। গতিকে উত্তৰটো 792।"
     }
   },
   {
@@ -1627,26 +1627,26 @@
     },
     "options": [
       {
-        "en": "40",
-        "as": "40"
+        "en": "42",
+        "as": "42"
       },
       {
         "en": "38",
         "as": "38"
       },
       {
-        "en": "42",
-        "as": "42"
+        "en": "40",
+        "as": "40"
       },
       {
         "en": "44",
         "as": "44"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "CP = 45 / 1.125 = 40.",
-      "as": "ক্ৰয় মূল্য = 45 / 1.125 = 40।"
+      "en": "The 45 received is 112.5% of the cost price, so cost is 45 x 100/112.5 = 40. The gain of 5 rupees is one eighth of 40, which is the 12.5% the question states. So the answer is 40.",
+      "as": "পোৱা 45 টকা ক্ৰয় মূল্যৰ 112.5%, গতিকে ক্ৰয় মূল্য 45 x 100/112.5 = 40। 5 টকা লাভ 40 ৰ এক অষ্টমাংশ, অৰ্থাৎ প্ৰশ্নত দিয়া 12.5%। 40 ৰ 12.5% = 5, আৰু 40 + 5 = 45 ৰ পৰা মিলে। গতিকে উত্তৰটো 40।"
     }
   },
   {
@@ -1675,8 +1675,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "20% of CP = 120, so CP = 600.",
-      "as": "ক্ৰয় মূল্যৰ 20% = 120, গতিকে ক্ৰয় মূল্য = 600।"
+      "en": "A profit of 20% on the cost price means the difference of 120 rupees is a fifth of the cost: cost x 20/100 = 120, so cost is 120 x 100/20 = 600. Reading 120 as the selling price would be the error here. So the answer is 600.",
+      "as": "ক্ৰয় মূল্যৰ 20% লাভ মানে 120 টকাৰ পাৰ্থক্য ক্ৰয় মূল্যৰ এক পঞ্চমাংশ: ক্ৰয় x 20/100 = 120, গতিকে ক্ৰয় 120 x 100/20 = 600। 120 ক বিক্ৰয় মূল্য ধৰাটো ইয়াৰ ভুল। 600 ৰ 20% = 120, আৰু 600 + 120 = 720 হ'ব বিক্ৰয় মূল্য। গতিকে উত্তৰটো 600।"
     }
   },
   {
@@ -1687,26 +1687,26 @@
     },
     "options": [
       {
-        "en": "580",
-        "as": "580"
+        "en": "600",
+        "as": "600"
       },
       {
         "en": "590",
         "as": "590"
       },
       {
-        "en": "600",
-        "as": "600"
+        "en": "580",
+        "as": "580"
       },
       {
         "en": "620",
         "as": "620"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "CP = 690 / 1.15 = 600.",
-      "as": "ক্ৰয় মূল্য = 690 / 1.15 = 600।"
+      "en": "The 690 received is 115% of the cost price, so cost is 690 x 100/115 = 600. The profit of 90 rupees is 15% of 600, which checks the answer. Check: 15% of 600 is 90, and 600 + 90 = 690. So the answer is 600.",
+      "as": "পোৱা 690 টকা ক্ৰয় মূল্যৰ 115%, গতিকে ক্ৰয় মূল্য 690 x 100/115 = 600। 90 টকা লাভ 600 ৰ 15%, যাৰ পৰা উত্তৰ মিলে। 690 - 600 = 90, আৰু 90/600 = 15%, গতিকে লাভৰ হাৰ মিলে। গতিকে উত্তৰটো 600।"
     }
   },
   {
@@ -1721,52 +1721,52 @@
         "as": "980"
       },
       {
-        "en": "990",
-        "as": "990"
-      },
-      {
         "en": "1,000",
         "as": "1,000"
+      },
+      {
+        "en": "990",
+        "as": "990"
       },
       {
         "en": "1,010",
         "as": "1,010"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "CP = 1050 / 1.05 = 1,000.",
-      "as": "ক্ৰয় মূল্য = 1050 / 1.05 = 1,000।"
+      "en": "A gain of 5% makes the selling price 105% of cost, so cost is 1,050 x 100/105 = 1,000. The gain is 50 rupees on 1,000, exactly five per cent. So the answer is 1,000.",
+      "as": "5% লাভত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 105%, গতিকে ক্ৰয় মূল্য 1,050 x 100/105 = 1,000। 1,000 ৰ ওপৰত লাভ 50 টকা, অৰ্থাৎ ঠিক পাঁচ শতাংশ। 1,050 - 1,000 = 50, আৰু 50/1,000 = 5%, গতিকে লাভৰ হাৰ মিলে। গতিকে উত্তৰটো 1,000।"
     }
   },
   {
     "id": "profit-loss-059",
     "q": {
-      "en": "The profit per cent when the cost price of 8 articles equals the selling price of 10 articles is —",
-      "as": "8 টা সামগ্ৰীৰ ক্ৰয় মূল্য 10 টা সামগ্ৰীৰ বিক্ৰয় মূল্যৰ সমান হ'লে শতকৰা —"
+      "en": "The profit per cent when the cost price of 6 articles equals the selling price of 5 articles is —",
+      "as": "6 টা বস্তুৰ ক্ৰয় মূল্য 5 টা বস্তুৰ বিক্ৰয় মূল্যৰ সমান হ'লে লাভৰ শতকৰা —"
     },
     "options": [
       {
-        "en": "20% profit",
-        "as": "20% লাভ"
+        "en": "25% loss",
+        "as": "25% লোকচান"
       },
       {
         "en": "25% profit",
         "as": "25% লাভ"
       },
       {
-        "en": "25% loss",
-        "as": "25% লোকচান"
+        "en": "20% profit",
+        "as": "20% লাভ"
       },
       {
         "en": "20% loss",
         "as": "20% লোকচান"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "SP < CP, so there is a loss of (10 - 8)/10 x 100 = 20%.",
-      "as": "বিক্ৰয় মূল্য < ক্ৰয় মূল্য, গতিকে (10 - 8)/10 x 100 = 20% লোকচান।"
+      "en": "The cost of six equals the selling price of five, so five articles bring in the cost of six: selling price over cost is 6/5 = 1.2, a profit of 20%. The smaller count sits on the selling side, which makes the result a profit. So the answer is 20% profit.",
+      "as": "ছয়টাৰ ক্ৰয় মূল্য পাঁচটাৰ বিক্ৰয় মূল্যৰ সমান, গতিকে পাঁচটাই ছয়টাৰ ক্ৰয় মূল্য আনে: বিক্ৰয় ভাগ ক্ৰয় = 6/5 = 1.2, অৰ্থাৎ 20% লাভ। সৰু সংখ্যা বিক্ৰয়ৰ ফালে, সেইবাবেই ফল লাভ। ইয়াত 5 টা বস্তুৱে 6 টাৰ ক্ৰয় মূল্য আনে, গতিকে প্ৰতি 5 টকাত 1 টকা লাভ। গতিকে উত্তৰটো 20% লাভ।"
     }
   },
   {
@@ -1777,8 +1777,8 @@
     },
     "options": [
       {
-        "en": "36",
-        "as": "36"
+        "en": "40",
+        "as": "40"
       },
       {
         "en": "30",
@@ -1789,14 +1789,14 @@
         "as": "24"
       },
       {
-        "en": "40",
-        "as": "40"
+        "en": "36",
+        "as": "36"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "3 dozen = 36 eggs and profit = 36 x 1 = 36.",
-      "as": "3 ডজন = 36 টা কণী আৰু লাভ = 36 x 1 = 36।"
+      "en": "Three dozen is 3 x 12 = 36 eggs, bought at 5 each for 180 and sold at 6 each for 216. The gain is 216 - 180 = 36 rupees, which is also 1 rupee on each of the 36 eggs. So the answer is 36.",
+      "as": "তিনি ডজন মানে 3 x 12 = 36 টা কণী, 5 টকাকৈ 180 ত কিনি 6 টকাকৈ 216 ত বিক্ৰী। লাভ 216 - 180 = 36 টকা, যি 36 টা কণীৰ প্ৰতিটোত 1 টকাও। 36 টা কণীত প্ৰতিটোত 1 টকা লাভ, গতিকে মুঠ লাভ 36 টকা। গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -1807,12 +1807,12 @@
     },
     "options": [
       {
-        "en": "1,180",
-        "as": "1,180"
-      },
-      {
         "en": "1,200",
         "as": "1,200"
+      },
+      {
+        "en": "1,180",
+        "as": "1,180"
       },
       {
         "en": "1,190",
@@ -1823,10 +1823,10 @@
         "as": "1,220"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "CP = 1380 / 1.15 = 1,200.",
-      "as": "ক্ৰয় মূল্য = 1380 / 1.15 = 1,200।"
+      "en": "The 1,380 received is 115% of the cost price, so cost is 1,380 x 100/115 = 1,200. The profit is 180 rupees, which is 15% of 1,200. The base for the fifteen per cent is the cost price, so the division by 1.15 is what recovers it. So the answer is 1,200.",
+      "as": "পোৱা 1,380 টকা ক্ৰয় মূল্যৰ 115%, গতিকে ক্ৰয় মূল্য 1,380 x 100/115 = 1,200। লাভ 180 টকা, যি 1,200 ৰ 15%। 1,380 - 1,200 = 180, আৰু 180/1,200 = 15%, গতিকে মিলে। পোন্ধৰ শতাংশৰ ভিত্তি ক্ৰয় মূল্যই, গতিকে 1.15 ৰে হৰণ কৰিলে ক্ৰয় মূল্য ঘূৰি পোৱা যায়। গতিকে উত্তৰটো 1,200।"
     }
   },
   {
@@ -1841,22 +1841,22 @@
         "as": "1,100"
       },
       {
-        "en": "1,150",
-        "as": "1,150"
+        "en": "1,200",
+        "as": "1,200"
       },
       {
         "en": "1,250",
         "as": "1,250"
       },
       {
-        "en": "1,200",
-        "as": "1,200"
+        "en": "1,150",
+        "as": "1,150"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "CP = 1020 / 0.85 = 1,200.",
-      "as": "ক্ৰয় মূল্য = 1020 / 0.85 = 1,200।"
+      "en": "A loss of 15% leaves 85% of the cost price, so cost is 1,020 x 100/85 = 1,200. The loss is 180 rupees, and 1,200 - 180 = 1,020 as given. So the answer is 1,200.",
+      "as": "15% লোকচানত ক্ৰয় মূল্যৰ 85% থাকে, গতিকে ক্ৰয় মূল্য 1,020 x 100/85 = 1,200। লোকচান 180 টকা, আৰু 1,200 - 180 = 1,020। 1,200 ৰ 15% = 180, আৰু 1,200 ৰ পৰা 180 বাদ দিলে 1,020 ৰয়। গতিকে উত্তৰটো 1,200।"
     }
   },
   {
@@ -1885,8 +1885,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Overall loss% = (10^2)/100 = 1%.",
-      "as": "মুঠ লোকচান% = (10^2)/100 = 1%।"
+      "en": "The two cost prices differ: the gain article cost 990/1.1 = 900 and the loss article 990/0.9 = 1,100, a total of 2,000 against sales of 1,980. The 20 rupees lost on 2,000 is 1%, not the 10% gain or loss of each article. So the answer is 1%.",
+      "as": "দুয়োটাৰ ক্ৰয় মূল্য বেলেগ: লাভৰ বস্তু 990/1.1 = 900 আৰু লোকচানৰটো 990/0.9 = 1,100, মুঠ 2,000 ৰ বিপৰীতে বিক্ৰয় 1,980। 2,000 ৰ ওপৰত 20 টকা লোকচান 1%, প্ৰতিটোৰ 10% নহয়। 1,980 - 2,000 = -20, আৰু 20/2,000 = 1%, গতিকে সামগ্ৰিক লোকচান 1%। গতিকে উত্তৰটো 1%।"
     }
   },
   {
@@ -1901,22 +1901,22 @@
         "as": "480"
       },
       {
-        "en": "500",
-        "as": "500"
+        "en": "510",
+        "as": "510"
       },
       {
         "en": "490",
         "as": "490"
       },
       {
-        "en": "510",
-        "as": "510"
+        "en": "500",
+        "as": "500"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "CP = 575 / 1.15 = 500.",
-      "as": "ক্ৰয় মূল্য = 575 / 1.15 = 500।"
+      "en": "The 575 received is 115% of the cost price, so cost is 575 x 100/115 = 500. The gain is 75 rupees, which is 15% of 500. Check: 15% of 500 is 75, and 500 + 75 = 575. So the answer is 500.",
+      "as": "পোৱা 575 টকা ক্ৰয় মূল্যৰ 115%, গতিকে ক্ৰয় মূল্য 575 x 100/115 = 500। লাভ 75 টকা, যি 500 ৰ 15%। 575 - 500 = 75, আৰু 75/500 = 15%, গতিকে মিলে। গতিকে উত্তৰটো 500।"
     }
   },
   {
@@ -1945,8 +1945,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "CP = 1368 / 1.14 = 1,200.",
-      "as": "ক্ৰয় মূল্য = 1368 / 1.14 = 1,200।"
+      "en": "A gain of 14% makes the selling price 114% of cost, so cost is 1,368 x 100/114 = 1,200. The profit is 168 rupees, exactly 14% of 1,200. Fourteen per cent of the cost price is the gain, and the selling price is that gain added on. So the answer is 1,200.",
+      "as": "14% লাভত বিক্ৰয় মূল্য ক্ৰয় মূল্যৰ 114%, গতিকে ক্ৰয় মূল্য 1,368 x 100/114 = 1,200। লাভ 168 টকা, 1,200 ৰ ঠিক 14%। 1,368 - 1,200 = 168, আৰু 168/1,200 = 14%, গতিকে মিলে। চৈধ্য শতাংশ লাভ ক্ৰয় মূল্যৰ ওপৰত, আৰু বিক্ৰয় মূল্য তাত যোগ হৈছে। গতিকে উত্তৰটো 1,200।"
     }
   },
   {
@@ -1961,22 +1961,22 @@
         "as": "820"
       },
       {
-        "en": "830",
-        "as": "830"
+        "en": "840",
+        "as": "840"
       },
       {
         "en": "850",
         "as": "850"
       },
       {
-        "en": "840",
-        "as": "840"
+        "en": "830",
+        "as": "830"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "SP = 960 x 0.875 = 840.",
-      "as": "বিক্ৰয় মূল্য = 960 x 0.875 = 840।"
+      "en": "A loss of 12.5% removes one eighth of the cost: 960 x 12.5/100 = 120, so the selling price is 960 - 120 = 840. The other options are round numbers that ignore the one-eighth share. So the answer is 840.",
+      "as": "12.5% লোকচানে ক্ৰয় মূল্যৰ এক অষ্টমাংশ আঁতৰায়: 960 x 12.5/100 = 120, গতিকে বিক্ৰয় মূল্য 960 - 120 = 840। বাকী বিকল্প ঘূৰণীয়া সংখ্যা, যি এক অষ্টমাংশক আওকাণ কৰে। 840 + 120 = 960, গতিকে লোকচানৰ পিছত দাম 840 হয়। গতিকে উত্তৰটো 840।"
     }
   },
   {
@@ -1987,26 +1987,26 @@
     },
     "options": [
       {
-        "en": "8%",
-        "as": "8%"
+        "en": "10%",
+        "as": "10%"
       },
       {
         "en": "6%",
         "as": "6%"
       },
       {
-        "en": "10%",
-        "as": "10%"
+        "en": "8%",
+        "as": "8%"
       },
       {
         "en": "12%",
         "as": "12%"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Discount = 40; 40 / 500 x 100 = 8%.",
-      "as": "ৰেহাই = 40; 40 / 500 x 100 = 8%।"
+      "en": "The discount is 500 - 460 = 40 rupees, and a discount is measured on the marked price: 40/500 x 100 = 8%. Measuring it on the 460 received would give 8.7%, which is not the convention. So the answer is 8%.",
+      "as": "ৰেহাই 500 - 460 = 40 টকা, আৰু ৰেহাই ৰেহাই মূল্যৰ ওপৰত মাপি লোৱা হয়: 40/500 x 100 = 8%। পোৱা 460 ৰ ওপৰত মাপিলে 8.7% হয়, যি নিয়ম নহয়। 460 + 40 = 500, গতিকে ৰেহাই 40 টকা আৰু শতাংশ 8%। গতিকে উত্তৰটো 8%।"
     }
   },
   {
@@ -2021,22 +2021,22 @@
         "as": "30%"
       },
       {
-        "en": "33.33%",
-        "as": "33.33%"
+        "en": "35%",
+        "as": "35%"
       },
       {
         "en": "32%",
         "as": "32%"
       },
       {
-        "en": "35%",
-        "as": "35%"
+        "en": "33.33%",
+        "as": "33.33%"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "New CP = 0.9 CP, SP = 1.2 CP, so profit% = 0.3/0.9 x 100 = 33.33%.",
-      "as": "নতুন ক্ৰয় মূল্য = 0.9 ক্ৰয় মূল্য, বিক্ৰয় মূল্য = 1.2 ক্ৰয় মূল্য, লাভ% = 0.3/0.9 x 100 = 33.33%।"
+      "en": "The selling price is 1.2C, and with the cheaper cost of 0.9C the gain becomes 1.2C - 0.9C = 0.3C, measured on 0.9C: 0.3/0.9 x 100 = 33.33%. The profit percentage rises because the same selling price now stands against a smaller base. So the answer is 33.33%.",
+      "as": "বিক্ৰয় মূল্য 1.2C, আৰু 0.9C ৰ সস্তা ক্ৰয়ত লাভ 1.2C - 0.9C = 0.3C, যি 0.9C ৰ ওপৰত মাপি লোৱা হয়: 0.3/0.9 x 100 = 33.33%। একেই বিক্ৰয় মূল্য সৰু ভিত্তিৰ বিপৰীতে থকাৰ বাবে শতাংশ বাঢ়ে। 1.2C ৰ বিপৰীতে 0.9C ৰ ভিত্তিত লাভ 33.33%, কাৰণ ভিত্তি সৰু হৈছে। গতিকে উত্তৰটো 33.33%।"
     }
   }
 ]

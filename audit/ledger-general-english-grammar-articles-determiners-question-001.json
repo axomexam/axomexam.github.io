@@ -1,0 +1,96 @@
+{
+ "batch": 758,
+ "file": "data/exams/adre-grade-3/general-english/grammar/articles-determiners/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 75 items with q.en/as, four options, correct and explanation.en/as. Each item is one article or determiner rule",
+ "mode": "75-item articles and determiners drill, solved from the rule and not from the key: a/an by SOUND (an umbrella, an honest man, an hour, an MLA, an MBA; a useful book, a university, a European, a one-rupee stamp), the by uniqueness, superlative, rivers, ranges, oceans, newspaper titles, instruments, anaphora and class adjectives, the zero article for school, bed, church and generic or abstract nouns, some/any by polarity and by offer, much/many and (a) little/(a) few by countability and by almost-none versus some, this/that/these/those by number and distance, and each/every/either/neither/none/all/both by the number of members and verb agreement. Three questions had TWO grammatically correct options (Q46, Q47, Q54) so a right answer was marked wrong; three stems allowed a defensible second reading (Q14, Q27, Q73); one stem was negative (Q32). All rebuilt, all 75 explanations rewritten, all options glossed in Assamese",
+ "summary": {
+  "scanned": 75,
+  "wrong_key": 3,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 7,
+  "duplicate_fact": 0,
+  "over_claim": 3,
+  "defects_total": 10,
+  "factual_wrong": 3,
+  "structural_fixes": 7,
+  "total_corrections": 10,
+  "second_correct_answer": 3,
+  "explanation_rewrites": 75,
+  "already_correct": 72,
+  "removed": 0,
+  "rebalanced": 56,
+  "blind_reaudit": "75/75 filled from the rule before reading any key, and a fresh sample of 21 with seed 758 matched 21/21",
+  "gate": "PASS 75/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A19 B20 C19 D17, run 3",
+   "after": "A19 B19 C19 D18, run 1"
+  },
+  "removal": "75->75, 0 questions/options removed",
+  "parity": "every option glossed in Assamese - a (এটা / এজন), the (নিৰ্দিষ্ট), Every (প্ৰতিটো), Either (দুটাৰ এটা) and the rest",
+  "verified_rows": 75,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 75 - correct, grammar rules from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 35 to 58 words, Assamese 35 to 50 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 46,
+   "kind": "second correct answer",
+   "was": "blank before 'student must bring a pen' with Each, All, Some and Every in the pool - 'Each student must bring a pen' is as correct as 'Every student must bring a pen'",
+   "now": "pool Every / Many / Much / Few; only Every can precede a singular countable noun",
+   "why": "a student choosing Each was right and was marked wrong"
+  },
+  {
+   "q": 47,
+   "kind": "second correct answer",
+   "was": "'___ of the two answers is correct' keyed Either, with Each in the pool - 'Each of the two answers is correct' is grammatical",
+   "now": "Each replaced by Both, which needs a plural verb",
+   "why": "same"
+  },
+  {
+   "q": 54,
+   "kind": "second correct answer",
+   "was": "'___ of the two roads leads to the town' keyed Either, with Each in the pool",
+   "now": "Each replaced by Both",
+   "why": "same"
+  },
+  {
+   "q": 14,
+   "kind": "ambiguous stem",
+   "was": "'She went to ___ market' - a market and the market both read",
+   "now": "a market is introduced in the first sentence and the second sentence says 'She went to ___ market yesterday', so only the anaphoric the fits",
+   "why": "an ambiguous stem has two right answers"
+  },
+  {
+   "q": 27,
+   "kind": "ambiguous stem",
+   "was": "'I like ___ music' - the music also read",
+   "now": "'In general, I like ___ music'",
+   "why": "same"
+  },
+  {
+   "q": 73,
+   "kind": "weak distractor",
+   "was": "'___ boy in the team played well' with Some in the pool",
+   "now": "Some replaced by Many",
+   "why": "'Some boy' reads as grammatical"
+  },
+  {
+   "q": 32,
+   "kind": "rule E",
+   "was": "'There is not ___ milk left' - a negative stem",
+   "now": "'There is hardly ___ milk left', which still takes any",
+   "why": "rule E forbids negative stems"
+  }
+ ],
+ "notes": [
+  "**The a/an items are all right on sound, not spelling**: an umbrella, an honest man, an elephant, an hour, an hour's journey, an MLA, an MBA, and a useful book, a university student, a European friend, a one-rupee stamp, a ten-rupee note. Six of these are the classic trap and all six keys hold.",
+  "**The zero-article set holds**: go to school, be in bed, go to church, Mount Everest, generic music, Honesty is the best policy - each is the purpose or generic reading, which is what the exam expects.",
+  "**Three items shipped with two correct answers**, and this is the wrong-answer class in an English file: Each and Every both fit 'student must bring a pen', and Each of the two fits beside Either in the two 'of the two' items. Nothing in the old gates compares whether two options are both grammatical.",
+  "**Three more stems were only 'probably' unambiguous** (a market, the music, some boy). They were tightened rather than argued, because a defensible second reading is the same defect in slower motion."
+ ]
+}

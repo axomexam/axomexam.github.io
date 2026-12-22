@@ -1,0 +1,60 @@
+{
+ "batch": 751,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/simplification-fractions/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 64 items with q.en/as, four options, correct and explanation.en/as. Every item is an arithmetic simplification",
+ "mode": "64-item simplification drill. Every key recomputed with the order of operations, a common denominator or exact decimal arithmetic and then checked by a second route. No key was wrong, so the count of zero is stated with the working. The defects were one option holding the keyed value (Q42, where 14/21 is 2/3) and two Assamese stems printing sqrt in Latin (Q19, Q52). All 64 explanations rebuilt to the 35-word standard in both languages",
+ "summary": {
+  "scanned": 64,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 3,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 3,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "total_corrections": 3,
+  "explanation_rewrites": 64,
+  "already_correct": 64,
+  "removed": 0,
+  "rebalanced": 31,
+  "blind_reaudit": "64/64 solved from the stem before reading any key, and a fresh sample of 21 with seed 751 matched 21/21",
+  "gate": "PASS 64/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A21 B15 C16 D12, longest run 3",
+   "after": "A16 B16 C16 D16, longest run 1"
+  },
+  "removal": "64->64, 0 questions/options removed",
+  "parity": "sqrt transliterated in two Assamese stems; the multiplication sign replaced the letter x in the Assamese",
+  "verified_rows": 64,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 64 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 37 to 55 words, Assamese 35 to 50 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 42,
+   "kind": "two options with the same value",
+   "was": "14/21 sits beside the keyed 2/3 and is the same fraction",
+   "now": "7/9 replaces 14/21",
+   "why": "equal value in different words"
+  },
+  {
+   "q": "19 and 52",
+   "kind": "Latin inside the Assamese",
+   "was": "the Assamese stems printed sqrt(144) + sqrt(81) and sqrt(1.44)",
+   "now": "144 ৰ বৰ্গমূল + 81 ৰ বৰ্গমূল and 1.44 ৰ বৰ্গমূল",
+   "why": "rule 6 - bare Latin symbols fail the parity gate"
+  }
+ ],
+ "notes": [
+  "**No wrong key, and the order-of-operations items were checked twice**: once by the rule and once by the alternative reading, so that the tempting option is named. Q5 (36 / 6 x 2) is 12 left to right and 3 if the multiplication is done first; the file keys 12 and offers 3 as the distractor.",
+  "**Every fraction was taken to a common denominator** and every product cancelled before comparing with the key: 2/3 + 3/4 - 1/6 = 15/12 = 5/4, 5/6 / (10/9) = 3/4, 4/5 / (8/15) = 3/2, 9 1/2 / 3 1/6 = 3 and 11/4 - 1 1/2 = 1 1/4 all hold.",
+  "**The decimal items are the quiet trap** (0.4 x 0.02 = 0.008, 0.125 x 8 = 1, 0.75 / 0.25 = 3, 1.2 x 1.2 - 0.44 = 1) and each was checked by counting decimal places rather than trusting the digits.",
+  "**Q42 was the only option defect**: 14/21 reduces to 2/3, so it answered the question as well as the key did."
+ ]
+}

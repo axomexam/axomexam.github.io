@@ -1,0 +1,60 @@
+{
+ "batch": 752,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/statistics/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 114 items with q.en/as, four options, correct and explanation.en/as. Every item is a statistic of a listed data set, a natural-number formula, a weighted average or a definition",
+ "mode": "114-item statistics drill. Every key recomputed from the listed data by script with exact fractions, so the zero-wrong-key result is mechanical: the mean is the sum over the count, the median is the middle of the sorted list (or the mean of the two middle values), the mode is the most frequent value, the range is maximum minus minimum, and the natural-number items use (N+1)/2. All 114 matched. The defects were language only: the four definition items had English in the Assamese stem and options, and Q11's mean does not terminate so the rounding is now declared in the stem. All 114 explanations rebuilt to the 35-word standard",
+ "summary": {
+  "scanned": 114,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 5,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 5,
+  "factual_wrong": 0,
+  "structural_fixes": 5,
+  "total_corrections": 5,
+  "explanation_rewrites": 114,
+  "already_correct": 114,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "114/114 solved from the data before reading any key, and a fresh sample of 21 with seed 752 matched 21/21",
+  "gate": "PASS 114/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A29 B29 C28 D28, longest run 1",
+   "after": "A29 B29 C28 D28, longest run 1 (already balanced)"
+  },
+  "removal": "114->114, 0 questions/options removed",
+  "parity": "the four definition items translated into Assamese; the multiplication sign replaced the letter x in the Assamese",
+  "verified_rows": 114,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 114 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 35 to 60 words, Assamese 35 to 55 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": "110, 111, 112, 113",
+   "kind": "untranslated Assamese",
+   "was": "the stems read 'সংখ্যা এটা সমষ্টিৰ মাধ্য ?' with all four options in English",
+   "now": "proper Assamese stems and options for mean, median, mode and range",
+   "why": "the language gate fails on English options"
+  },
+  {
+   "q": 11,
+   "kind": "undeclared rounding",
+   "was": "the mean of 2, 3, 5, 7, 11, 13 keyed 6.83",
+   "now": "the stem states correct to two decimal places",
+   "why": "41/6 never terminates, so the rounding must be declared"
+  }
+ ],
+ "notes": [
+  "**All 114 keys are correct and the proof is mechanical**: a script took the listed numbers out of each stem and recomputed the mean, median, mode or range with exact fractions, and matched the keyed option. The natural-number items were checked against (N+1)/2 for both the mean and the median, and the weighted-average items against (a p + b r)/(a + b).",
+  "**The median items split cleanly**: odd counts take the middle value (7, 30, 6, 7, 18, 15, 21, 21, 27, 24, 35), even counts take the mean of the two middle values (14, 21, 16, 10.5, 9.5), and every one of those five even counts is right.",
+  "**Q11 was the only numerical weakness**: 41/6 = 6.8333... is keyed 6.83 without saying so, so the stem now declares the rounding.",
+  "**The four definition items were English inside the Assamese**, which the language gate flagged as untranslated options - they now read মাধ্য, মধ্যক, বহুলক and পৰিসৰ with translated options."
+ ]
+}

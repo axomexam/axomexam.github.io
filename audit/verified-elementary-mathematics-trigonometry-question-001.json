@@ -1,0 +1,592 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/trigonometry/question-001.json",
+ "method": "80-item trigonometry drill: the standard values of sine, cosine and tangent at 0, 30, 45, 60 and 90 degrees, the Pythagorean identity sin^2 + cos^2 = 1, the two companion identities 1 + tan^2 = sec^2 and 1 + cot^2 = cosec^2, the complementary-angle rule sin A = cos(90 - A), the right-triangle ratios (tan = opposite/adjacent, sin = opposite/hypotenuse), the reciprocal definitions, and angle-of-elevation heights. Every key was recomputed by an independent script (standard values, exact ratios, tan/sin of the stated angle for the pole, ladder and kite items) and all 80 matched, so no key is wrong. The defect was structural: all sixteen pole items used 45 degrees, where the height equals the distance, so the answer was printed in the stem and sixteen identical items made one fact. They were rebuilt with 30 and 60 degree elevations and with ladders and kites. Twelve ratio pools were recycled. All 80 explanations rebuilt in both languages.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "0",
+   "logic": "sin 0 is one of the standard angles, and its value is 0: opposite side 0. At 0 degrees the ratio sin takes this standard value. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 1,
+   "answer": "1/2",
+   "logic": ", and its value is 1/2: half the hypotenuse. It comes from the half-equilateral triangle, where the side opposite 30 degrees is half the hypotenuse. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 2,
+   "answer": "1/sqrt(2)",
+   "logic": " value is 1/sqrt(2): 1 divided by root 2. It comes from an isosceles right triangle whose two legs are equal, so opposite and adjacent are the same. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 3,
+   "answer": "sqrt(3)/2",
+   "logic": "n 60 is one of the standard angles, and its value is sqrt(3)/2: root 3 over 2. It is the larger leg of the half-equilateral triangle, root 3 over 2. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 4,
+   "answer": "1",
+   "logic": "sin 90 is one of the standard angles, and its value is 1: the full hypotenuse. At 90 degrees the ratio sin takes this standard value. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 5,
+   "answer": "1",
+   "logic": "cos 0 is one of the standard angles, and its value is 1: the full adjacent side. At 0 degrees the ratio cos takes this standard value. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 6,
+   "answer": "sqrt(3)/2",
+   "logic": "ne of the standard angles, and its value is sqrt(3)/2: root 3 over 2. Cosine of 30 is the other leg of the half-equilateral triangle, root 3 over 2. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 7,
+   "answer": "1/sqrt(2)",
+   "logic": "cos 45 is one of the standard angles, and its value is 1/sqrt(2): 1 divided by root 2. At 45 degrees the ratio cos takes this standard value. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 8,
+   "answer": "1/2",
+   "logic": " 60 is one of the standard angles, and its value is 1/2: half the hypotenuse. Cosine of 60 is the side adjacent to 60, which is half the hypotenuse. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 9,
+   "answer": "0",
+   "logic": "cos 90 is one of the standard angles, and its value is 0: the adjacent side falls to 0. At 90 degrees the ratio cos takes this standard value. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 10,
+   "answer": "0",
+   "logic": "tan 0 is one of the standard angles, and its value is 0: 0 divided by the adjacent side. At 0 degrees the ratio tan takes this standard value. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 11,
+   "answer": "1/sqrt(3)",
+   "logic": "is one of the standard angles, and its value is 1/sqrt(3): 1 divided by root 3. tan 30 is sin 30 over cos 30, that is (1/2)/(root 3 / 2) = 1/root 3. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 12,
+   "answer": "1",
+   "logic": "tan 45 is one of the standard angles, and its value is 1: the two legs are equal. At 45 degrees the ratio tan takes this standard value. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 13,
+   "answer": "sqrt(3)",
+   "logic": "tan 60 is one of the standard angles, and its value is sqrt(3): root 3. tan 60 is sin 60 over cos 60, that is (root 3 / 2)/(1/2) = root 3. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 14,
+   "answer": "not defined",
+   "logic": " its value is not defined: cos 90 is 0 and division by 0 is not defined. Tangent is sine over cosine, and cos 90 is 0, so the quotient has no value. The other options are the values at the neighbouring standard angles, which is why they look familiar recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 15,
+   "answer": "1",
+   "logic": "ed to the right triangle: opposite^2 + adjacent^2 = hypotenuse^2, and dividing by hypotenuse^2 gives the identity. At A = 30 degrees the two squares are the squares of the standard values and still add to 1, so the answer does not depend on the angle recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 16,
+   "answer": "1",
+   "logic": "ed to the right triangle: opposite^2 + adjacent^2 = hypotenuse^2, and dividing by hypotenuse^2 gives the identity. At A = 45 degrees the two squares are the squares of the standard values and still add to 1, so the answer does not depend on the angle recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 17,
+   "answer": "1",
+   "logic": "ed to the right triangle: opposite^2 + adjacent^2 = hypotenuse^2, and dividing by hypotenuse^2 gives the identity. At A = 60 degrees the two squares are the squares of the standard values and still add to 1, so the answer does not depend on the angle recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 18,
+   "answer": "1",
+   "logic": "ied to the right triangle: opposite^2 + adjacent^2 = hypotenuse^2, and dividing by hypotenuse^2 gives the identity. At A = 0 degrees the two squares are the squares of the standard values and still add to 1, so the answer does not depend on the angle recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 19,
+   "answer": "1",
+   "logic": "ed to the right triangle: opposite^2 + adjacent^2 = hypotenuse^2, and dividing by hypotenuse^2 gives the identity. At A = 90 degrees the two squares are the squares of the standard values and still add to 1, so the answer does not depend on the angle recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 20,
+   "answer": "sec^2 A",
+   "logic": "Divide the identity sin^2 A + cos^2 A = 1 by cos^2 A: the first term becomes tan^2 A and the second becomes 1, and the right side becomes sec^2 A. So 1 + tan^2 A = sec^2 A, and cosec^2 A, cot^2 A and sin^2 A belong to the other identities recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 21,
+   "answer": "cosec^2 A",
+   "logic": "Divide the identity sin^2 A + cos^2 A = 1 by sin^2 A: the first term becomes 1, the second becomes cot^2 A and the right side becomes cosec^2 A. So 1 + cot^2 A = cosec^2 A, the companion of 1 + tan^2 A = sec^2 A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 22,
+   "answer": "cos 60 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 30 = 60, so sin 30 degrees = cos 60 degrees, and the option cos 30 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 23,
+   "answer": "cos 45 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 45 = 45, so sin 45 degrees = cos 45 degrees, and the option cos 45 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 24,
+   "answer": "cos 30 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 60 = 30, so sin 60 degrees = cos 30 degrees, and the option cos 60 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 25,
+   "answer": "cos 70 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 20 = 70, so sin 20 degrees = cos 70 degrees, and the option cos 20 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 26,
+   "answer": "cos 20 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 70 = 20, so sin 70 degrees = cos 20 degrees, and the option cos 70 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 27,
+   "answer": "cos 75 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 15 = 75, so sin 15 degrees = cos 75 degrees, and the option cos 15 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 28,
+   "answer": "cos 15 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 75 = 15, so sin 75 degrees = cos 15 degrees, and the option cos 75 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 29,
+   "answer": "cos 80 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 10 = 80, so sin 10 degrees = cos 80 degrees, and the option cos 10 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 30,
+   "answer": "cos 10 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 80 = 10, so sin 80 degrees = cos 10 degrees, and the option cos 80 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 31,
+   "answer": "cos 65 degrees",
+   "logic": " for every acute angle, because the side opposite one acute angle is the side adjacent to the other in the same right triangle. Here 90 - 25 = 65, so sin 25 degrees = cos 65 degrees, and the option cos 25 degrees would be a different angle altogether recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 32,
+   "answer": "3/4",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 3/4. No square root and no hypotenuse is needed for tangent, and 4/3 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 33,
+   "answer": "3/5",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 3/5. The other leg is not needed: sin uses only the opposite side and the longest side, while 5/3 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 34,
+   "answer": "3/4",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 6/8 which reduces to 3/4. No square root and no hypotenuse is needed for tangent, and 8/6 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 35,
+   "answer": "3/5",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 6/10 which reduces to 3/5. The other leg is not needed: sin uses only the opposite side and the longest side, while 10/6 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 36,
+   "answer": "5/12",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 5/12. No square root and no hypotenuse is needed for tangent, and 12/5 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 37,
+   "answer": "5/13",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 5/13. The other leg is not needed: sin uses only the opposite side and the longest side, while 13/5 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 38,
+   "answer": "8/15",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 8/15. No square root and no hypotenuse is needed for tangent, and 15/8 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 39,
+   "answer": "8/17",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 8/17. The other leg is not needed: sin uses only the opposite side and the longest side, while 17/8 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 40,
+   "answer": "7/24",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 7/24. No square root and no hypotenuse is needed for tangent, and 24/7 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 41,
+   "answer": "7/25",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 7/25. The other leg is not needed: sin uses only the opposite side and the longest side, while 25/7 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 42,
+   "answer": "3/4",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 9/12 which reduces to 3/4. No square root and no hypotenuse is needed for tangent, and 12/9 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 43,
+   "answer": "3/5",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 9/15 which reduces to 3/5. The other leg is not needed: sin uses only the opposite side and the longest side, while 15/9 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 44,
+   "answer": "3/4",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 12/16 which reduces to 3/4. No square root and no hypotenuse is needed for tangent, and 16/12 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 45,
+   "answer": "3/5",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 12/20 which reduces to 3/5. The other leg is not needed: sin uses only the opposite side and the longest side, while 20/12 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 46,
+   "answer": "20/21",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 20/21. No square root and no hypotenuse is needed for tangent, and 21/20 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 47,
+   "answer": "20/29",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 20/29. The other leg is not needed: sin uses only the opposite side and the longest side, while 29/20 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 48,
+   "answer": "5/12",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 10/24 which reduces to 5/12. No square root and no hypotenuse is needed for tangent, and 24/10 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 49,
+   "answer": "5/13",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 10/26 which reduces to 5/13. The other leg is not needed: sin uses only the opposite side and the longest side, while 26/10 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 50,
+   "answer": "3/4",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 15/20 which reduces to 3/4. No square root and no hypotenuse is needed for tangent, and 20/15 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 51,
+   "answer": "3/5",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 15/25 which reduces to 3/5. The other leg is not needed: sin uses only the opposite side and the longest side, while 25/15 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 52,
+   "answer": "8/15",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 16/30 which reduces to 8/15. No square root and no hypotenuse is needed for tangent, and 30/16 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 53,
+   "answer": "8/17",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 16/34 which reduces to 8/17. The other leg is not needed: sin uses only the opposite side and the longest side, while 34/16 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 54,
+   "answer": "3/4",
+   "logic": "tan A is the opposite side over the adjacent side, so it is 18/24 which reduces to 3/4. No square root and no hypotenuse is needed for tangent, and 24/18 is the reciprocal, which would be cot A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 55,
+   "answer": "3/5",
+   "logic": "sin A is the opposite side over the hypotenuse, so it is 18/30 which reduces to 3/5. The other leg is not needed: sin uses only the opposite side and the longest side, while 30/18 would be cosec A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 56,
+   "answer": "sin A",
+   "logic": "cosec A is defined as 1/sin A, so sin A is its reciprocal. The pairing runs cosec with sin, sec with cos and cot with tan; mixing the pairs is the usual slip, and cot A is 1/tan A, not 1/cos A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 57,
+   "answer": "cos A",
+   "logic": "sec A is defined as 1/cos A, so cos A is its reciprocal. The pairing runs cosec with sin, sec with cos and cot with tan; mixing the pairs is the usual slip, and cot A is 1/tan A, not 1/cos A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 58,
+   "answer": "tan A",
+   "logic": "cot A is defined as 1/tan A, so tan A is its reciprocal. The pairing runs cosec with sin, sec with cos and cot with tan; mixing the pairs is the usual slip, and cot A is 1/tan A, not 1/cos A recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 59,
+   "answer": "45 degrees",
+   "logic": "When the shadow equals the height the two legs of the right triangle are equal, so tan of the angle of elevation is 1. The angle whose tangent is 1 is 45 degrees, and 30 or 60 would need a shadow longer or shorter than the pole recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 60,
+   "answer": "3 m",
+   "logic": "In the right triangle the height is opposite and the ground distance is adjacent, so tan 30 = height / 3√3. Here tan 30 = 0.57735 and 3√3 x that gives 3 m, which matches the keyed option; the other options are the distance doubled or halved recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 61,
+   "answer": "10 m",
+   "logic": "In the right triangle the height is opposite and the ground distance is adjacent, so tan 30 = height / 10√3. Here tan 30 = 0.57735 and 10√3 x that gives 10 m, which matches the keyed option; the other options are the distance doubled or halved recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 62,
+   "answer": "12 m",
+   "logic": "In the right triangle the height is opposite and the ground distance is adjacent, so tan 60 = height / 4√3. Here tan 60 = 1.732051 and 4√3 x that gives 12 m, which matches the keyed option; the other options are the distance doubled or halved recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 63,
+   "answer": "15 m",
+   "logic": "In the right triangle the height is opposite and the ground distance is adjacent, so tan 60 = height / 5√3. Here tan 60 = 1.732051 and 5√3 x that gives 15 m, which matches the keyed option; the other options are the distance doubled or halved recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 64,
+   "answer": "5 m",
+   "logic": "The ladder is the hypotenuse and the height reached on the wall is opposite the angle, so sin 30 = height / 10. With sin 30 = 0.5, the height is 5 m, and using cos would give the distance of the foot from the wall instead recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 65,
+   "answer": "10 m",
+   "logic": "The ladder is the hypotenuse and the height reached on the wall is opposite the angle, so sin 30 = height / 20. With sin 30 = 0.5, the height is 10 m, and using cos would give the distance of the foot from the wall instead recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 66,
+   "answer": "8 m",
+   "logic": "The ladder is the hypotenuse and the height reached on the wall is opposite the angle, so sin 30 = height / 16. With sin 30 = 0.5, the height is 8 m, and using cos would give the distance of the foot from the wall instead recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 67,
+   "answer": "15 m",
+   "logic": "The string is the hypotenuse and the height of the kite is opposite the angle of elevation, so sin 30 = height / 30. Since sin 30 = 0.5, the height is 15 m; the options that double it forget the sine recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 68,
+   "answer": "15 m",
+   "logic": "The ladder is the hypotenuse and the height reached on the wall is opposite the angle, so sin 45 = height / 15√2. With sin 45 = 0.707107, the height is 15 m, and using cos would give the distance of the foot from the wall instead recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 69,
+   "answer": "12 m",
+   "logic": "In the right triangle the height is opposite and the ground distance is adjacent, so tan 30 = height / 12√3. Here tan 30 = 0.57735 and 12√3 x that gives 12 m, which matches the keyed option; the other options are the distance doubled or halved recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 70,
+   "answer": "9 m",
+   "logic": "In the right triangle the height is opposite and the ground distance is adjacent, so tan 60 = height / 3√3. Here tan 60 = 1.732051 and 3√3 x that gives 9 m, which matches the keyed option; the other options are the distance doubled or halved recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 71,
+   "answer": "15 m",
+   "logic": "In the right triangle the height is opposite and the ground distance is adjacent, so tan 30 = height / 15√3. Here tan 30 = 0.57735 and 15√3 x that gives 15 m, which matches the keyed option; the other options are the distance doubled or halved recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 72,
+   "answer": "12 m",
+   "logic": "The ladder is the hypotenuse and the height reached on the wall is opposite the angle, so sin 30 = height / 24. With sin 30 = 0.5, the height is 12 m, and using cos would give the distance of the foot from the wall instead recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 73,
+   "answer": "18 m",
+   "logic": "In the right triangle the height is opposite and the ground distance is adjacent, so tan 60 = height / 6√3. Here tan 60 = 1.732051 and 6√3 x that gives 18 m, which matches the keyed option; the other options are the distance doubled or halved recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 74,
+   "answer": "20 m",
+   "logic": "The string is the hypotenuse and the height of the kite is opposite the angle of elevation, so sin 30 = height / 40. Since sin 30 = 0.5, the height is 20 m; the options that double it forget the sine recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 75,
+   "answer": "24 m",
+   "logic": "In the right triangle the height is opposite and the ground distance is adjacent, so tan 30 = height / 24√3. Here tan 30 = 0.57735 and 24√3 x that gives 24 m, which matches the keyed option; the other options are the distance doubled or halved recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 76,
+   "answer": "tan A",
+   "logic": "Tangent is defined as sine over cosine, so sin A / cos A = tan A for every angle where cos A is not 0. The other options are the co-functions: cot A is cos/sin, sec A is 1/cos and cosec A is 1/sin recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 77,
+   "answer": "1",
+   "logic": "This is the Pythagorean identity: sine and cosine of the same angle are two legs of a right triangle whose hypotenuse is 1, so their squares add to 1. It holds for every angle, including 0 and 90 degrees recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 78,
+   "answer": "1",
+   "logic": "Sine is the opposite side over the hypotenuse, and the opposite side can never be longer than the hypotenuse, so the ratio cannot exceed 1. It reaches 1 at 90 degrees, where the opposite side is the whole hypotenuse recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  },
+  {
+   "q": 79,
+   "answer": "-1",
+   "logic": "Cosine is the adjacent side over the hypotenuse, so it lies between -1 and 1. Its least value is -1, reached at 180 degrees, where the adjacent side points backwards and is as long as the hypotenuse recomputed from the standard values, the complementary-angle relation or the right-triangle ratio"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 60,
+   "was": "all sixteen pole items used a 45 degree elevation, so the height equalled the distance and the answer was printed in the stem (14 rule-A hits)",
+   "now": "30 degree items with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3) giving heights 3, 10, 12, 15 and 24 m, and 60 degree items (4√3, 5√3, 3√3, 6√3) giving 12, 15, 9 and 18 m",
+   "why": "at 45 degrees the answer is always the number in the stem"
+  },
+  {
+   "q": 61,
+   "was": "all sixteen pole items used a 45 degree elevation, so the height equalled the distance and the answer was printed in the stem (14 rule-A hits)",
+   "now": "30 degree items with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3) giving heights 3, 10, 12, 15 and 24 m, and 60 degree items (4√3, 5√3, 3√3, 6√3) giving 12, 15, 9 and 18 m",
+   "why": "at 45 degrees the answer is always the number in the stem"
+  },
+  {
+   "q": 62,
+   "was": "all sixteen pole items used a 45 degree elevation, so the height equalled the distance and the answer was printed in the stem (14 rule-A hits)",
+   "now": "30 degree items with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3) giving heights 3, 10, 12, 15 and 24 m, and 60 degree items (4√3, 5√3, 3√3, 6√3) giving 12, 15, 9 and 18 m",
+   "why": "at 45 degrees the answer is always the number in the stem"
+  },
+  {
+   "q": 63,
+   "was": "all sixteen pole items used a 45 degree elevation, so the height equalled the distance and the answer was printed in the stem (14 rule-A hits)",
+   "now": "30 degree items with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3) giving heights 3, 10, 12, 15 and 24 m, and 60 degree items (4√3, 5√3, 3√3, 6√3) giving 12, 15, 9 and 18 m",
+   "why": "at 45 degrees the answer is always the number in the stem"
+  },
+  {
+   "q": 69,
+   "was": "all sixteen pole items used a 45 degree elevation, so the height equalled the distance and the answer was printed in the stem (14 rule-A hits)",
+   "now": "30 degree items with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3) giving heights 3, 10, 12, 15 and 24 m, and 60 degree items (4√3, 5√3, 3√3, 6√3) giving 12, 15, 9 and 18 m",
+   "why": "at 45 degrees the answer is always the number in the stem"
+  },
+  {
+   "q": 70,
+   "was": "all sixteen pole items used a 45 degree elevation, so the height equalled the distance and the answer was printed in the stem (14 rule-A hits)",
+   "now": "30 degree items with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3) giving heights 3, 10, 12, 15 and 24 m, and 60 degree items (4√3, 5√3, 3√3, 6√3) giving 12, 15, 9 and 18 m",
+   "why": "at 45 degrees the answer is always the number in the stem"
+  },
+  {
+   "q": 71,
+   "was": "all sixteen pole items used a 45 degree elevation, so the height equalled the distance and the answer was printed in the stem (14 rule-A hits)",
+   "now": "30 degree items with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3) giving heights 3, 10, 12, 15 and 24 m, and 60 degree items (4√3, 5√3, 3√3, 6√3) giving 12, 15, 9 and 18 m",
+   "why": "at 45 degrees the answer is always the number in the stem"
+  },
+  {
+   "q": 73,
+   "was": "all sixteen pole items used a 45 degree elevation, so the height equalled the distance and the answer was printed in the stem (14 rule-A hits)",
+   "now": "30 degree items with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3) giving heights 3, 10, 12, 15 and 24 m, and 60 degree items (4√3, 5√3, 3√3, 6√3) giving 12, 15, 9 and 18 m",
+   "why": "at 45 degrees the answer is always the number in the stem"
+  },
+  {
+   "q": 75,
+   "was": "all sixteen pole items used a 45 degree elevation, so the height equalled the distance and the answer was printed in the stem (14 rule-A hits)",
+   "now": "30 degree items with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3) giving heights 3, 10, 12, 15 and 24 m, and 60 degree items (4√3, 5√3, 3√3, 6√3) giving 12, 15, 9 and 18 m",
+   "why": "at 45 degrees the answer is always the number in the stem"
+  },
+  {
+   "q": 64,
+   "was": "five more 45 degree pole items",
+   "now": "ladders at 30 degrees (10, 20, 16 and 24 m long giving 5, 10, 8 and 12 m) and one at 45 degrees with a 15√2 m ladder giving 15 m",
+   "why": "sin 30 = 1/2 and sin 45 = 1/√2 keep the answer away from the stem numbers"
+  },
+  {
+   "q": 65,
+   "was": "five more 45 degree pole items",
+   "now": "ladders at 30 degrees (10, 20, 16 and 24 m long giving 5, 10, 8 and 12 m) and one at 45 degrees with a 15√2 m ladder giving 15 m",
+   "why": "sin 30 = 1/2 and sin 45 = 1/√2 keep the answer away from the stem numbers"
+  },
+  {
+   "q": 66,
+   "was": "five more 45 degree pole items",
+   "now": "ladders at 30 degrees (10, 20, 16 and 24 m long giving 5, 10, 8 and 12 m) and one at 45 degrees with a 15√2 m ladder giving 15 m",
+   "why": "sin 30 = 1/2 and sin 45 = 1/√2 keep the answer away from the stem numbers"
+  },
+  {
+   "q": 68,
+   "was": "five more 45 degree pole items",
+   "now": "ladders at 30 degrees (10, 20, 16 and 24 m long giving 5, 10, 8 and 12 m) and one at 45 degrees with a 15√2 m ladder giving 15 m",
+   "why": "sin 30 = 1/2 and sin 45 = 1/√2 keep the answer away from the stem numbers"
+  },
+  {
+   "q": 72,
+   "was": "five more 45 degree pole items",
+   "now": "ladders at 30 degrees (10, 20, 16 and 24 m long giving 5, 10, 8 and 12 m) and one at 45 degrees with a 15√2 m ladder giving 15 m",
+   "why": "sin 30 = 1/2 and sin 45 = 1/√2 keep the answer away from the stem numbers"
+  },
+  {
+   "q": 67,
+   "was": "two more 45 degree pole items",
+   "now": "kites on 30 and 40 m of string at 30 degrees giving 15 and 20 m",
+   "why": "same"
+  },
+  {
+   "q": 74,
+   "was": "two more 45 degree pole items",
+   "now": "kites on 30 and 40 m of string at 30 degrees giving 15 and 20 m",
+   "why": "same"
+  },
+  {
+   "q": 34,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 35,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 42,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 43,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 44,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 45,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 48,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 49,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 50,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 51,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 53,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 54,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  },
+  {
+   "q": 55,
+   "was": "the 3-4-5 and 5-12-13 ratio questions repeated one option pool six times over",
+   "now": "distinct distractor ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 80 explanations replaced - 78 were under 35 words and 69 were tautologies",
+   "why": "they only restated the answer"
+  },
+  {
+   "what": "Every option glossed in Assamese, including the surds (√3/2) and the trig names",
+   "why": "Latin sqrt and English words in the options fail the language gate"
+  }
+ ]
+}

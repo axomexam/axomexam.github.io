@@ -1,0 +1,63 @@
+{
+ "batch": 765,
+ "file": "data/exams/adre-grade-3/general-english/grammar/voice-change/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 63 items with q.en/as, four options, correct and explanation.en/as. Each item asks for one voice transformation",
+ "mode": "63 voice items read one by one and checked on four things: voice swap, tense kept, third form, by-agent. ZERO WRONG KEYS, proved item by item: the transformation is mechanical, so the check is mechanical too - the keyed passive keeps the stem's tense (is written for writes, is being read for is reading, has been finished for has finished, was written for wrote, was being written for was writing, had been completed for had completed, will be written for will write, will have been completed for will have completed, will be being read for will be reading, can/must/should/may + be + participle, must have been finished, has to be written, is going to be bought), and each of the three distractors breaks one rule: wrong auxiliary (tense changed), missing be, or wrong participle. Two stems were rewritten: Q31 was a negative stem and Q32 was negative AND duplicated Q31's fact, so Q31 now asks which sentence is intransitive and Q32 became a prepositional passive (They laughed at him -> He was laughed at by them). All 63 explanations rebuilt",
+ "summary": {
+  "scanned": 63,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 3,
+  "factual_wrong": 0,
+  "structural_fixes": 2,
+  "total_corrections": 3,
+  "negative_stem": 2,
+  "duplicate_fact_replaced": 1,
+  "explanation_rewrites": 63,
+  "already_correct": 63,
+  "removed": 0,
+  "rebalanced": 23,
+  "blind_reaudit": "63/63 transformed from the stem before reading any key, and a sample of 21 with seed 765 matched 21/21",
+  "gate": "PASS 63/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 63 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A16 B16 C16 D15, run 3",
+   "after": "A16 B16 C16 D15, run 1"
+  },
+  "removal": "63->63, 0 questions/options removed",
+  "parity": "the new Q32 options are glossed in Assamese",
+  "verified_rows": 63,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 63 - correct, a transformation needs no outside source",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 40 to 62 words, Assamese 36 to 55 words"
+ },
+ "defects": [
+  {
+   "q": 31,
+   "kind": "negative stem",
+   "was": "Which sentence has no passive form?",
+   "now": "Which of these sentences is intransitive?",
+   "why": "rule E bans a negative stem"
+  },
+  {
+   "q": 32,
+   "kind": "negative stem and duplicate fact",
+   "was": "Which sentence cannot be changed into the passive? - the same fact as Q31",
+   "now": "Change to passive: They laughed at him. -> He was laughed at by them.",
+   "why": "the same fact twice, both framed negatively"
+  }
+ ],
+ "notes": [
+  "**Zero wrong keys, and here is the proof.** A passive transformation has only four places to go wrong: the voice swap, the auxiliary (tense), the participle, and the agent. Every one of the 63 keys keeps the stem's tense and uses the correct third form, and all 189 distractors break one of the three rules - the table in `audit/deep-scan-765.md` names which option breaks which rule.",
+  "**The file is a transformation drill, so the distractor pool is built from the tense ladder**, not from vocabulary: is written / was written / is wrote / written. That is why no item has a second correct answer - the wrong options are wrong in form, not merely different in meaning.",
+  "**Two stems broke rule E** (Q31, Q32) and Q32 also repeated Q31's fact. Q31 now asks which sentence is intransitive; Q32 became the prepositional passive 'They laughed at him', which tests something the file did not test before.",
+  "**All 63 rows are in `audit/deep-scan-765.md`**, and `audit/scan_quality.py` passes it with 0 duplicated cells."
+ ]
+}

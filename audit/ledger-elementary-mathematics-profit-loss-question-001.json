@@ -1,0 +1,74 @@
+{
+ "batch": 748,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/profit-loss/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 68 items with q.en/as, four options, correct and explanation.en/as. Every answer is one arithmetic step or one percentage division",
+ "mode": "68-item profit and loss drill. Every key recomputed from the cost price, selling price or marked price in the stem and then substituted back: no key was wrong, all 68 hold. The real defect was repetition - five questions asked a fact that another question already asked (Q5/Q34 with 240 at 20%, Q23/Q50 with 1,200 to 1,500, Q14/Q39 with the 5 : 4 ratio, Q15/Q24/Q58 with the 4 : 5 ratio) and were given new numbers with the same question forms. All 68 explanations rebuilt to the 35-word standard in both languages",
+ "summary": {
+  "scanned": 68,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 5,
+  "duplicate_fact": 5,
+  "over_claim": 0,
+  "defects_total": 5,
+  "factual_wrong": 0,
+  "structural_fixes": 5,
+  "total_corrections": 5,
+  "explanation_rewrites": 68,
+  "already_correct": 68,
+  "removed": 0,
+  "rebalanced": 35,
+  "blind_reaudit": "68/68 solved from the stem before reading any key, and a fresh sample of 21 with seed 748 matched 21/21",
+  "gate": "PASS 68/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A17 B16 C15 D20, longest run 3",
+   "after": "A17 B17 C17 D17, longest run 1"
+  },
+  "removal": "68->68, 0 questions/options removed",
+  "parity": "no Latin and no Assamese digits in the Assamese",
+  "verified_rows": 68,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 68 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 35 to 60 words, Assamese 35 to 50 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": "5 and 34",
+   "kind": "duplicate fact",
+   "was": "both asked 240 sold at 20% profit, cost 200",
+   "now": "Q34 reads 216 at 20% profit, cost 180",
+   "why": "the same computation twice"
+  },
+  {
+   "q": "23 and 50",
+   "kind": "duplicate fact",
+   "was": "both asked 1,200 bought and 1,500 sold, profit 25%",
+   "now": "Q50 reads 1,500 bought and 1,800 sold, profit 20%",
+   "why": "the same computation twice"
+  },
+  {
+   "q": "14 and 39",
+   "kind": "duplicate fact",
+   "was": "both asked cost of 10 = selling price of 8, which is the 5 : 4 ratio, profit 25%",
+   "now": "Q39 reads cost of 40 = selling price of 30, profit 33.33%",
+   "why": "the same ratio twice"
+  },
+  {
+   "q": "15, 24 and 58",
+   "kind": "duplicate fact",
+   "was": "all three asked the 4 : 5 ratio, loss 20% (cost of 12 = selling price of 15; selling price of 15 = cost of 12; cost of 8 = selling price of 10)",
+   "now": "Q24 reads selling price of 40 = cost of 30, loss 25%; Q58 reads cost of 6 = selling price of 5, profit 20%",
+   "why": "the same ratio three times"
+  }
+ ],
+ "notes": [
+  "**No wrong key in this file, and the count is stated as proof**: all 68 answers were recomputed from the three prices in the stem and then substituted back, and every one equals the keyed option. The percentages are all measured on the cost price and the discounts on the marked price, which the file does correctly.",
+  "**The defect was repetition, not arithmetic**: five questions asked a computation another question already asked, including the 4 : 5 ratio three times. Since the ratio alone fixes the answer, those questions had to change numbers, not wording - Q39 now gives 33.33%, Q24 25% and Q58 20% profit.",
+  "**The special cases all hold**: 30 less turning 10% into 5% gives 600, 40 more turning a 5% loss into a 5% gain gives 400, the cheaper-cost item gives 33.33%, the dishonest 900 gram weight gives 11.11% and the two-article mixes give 4% loss and 1% loss.",
+  "**Every explanation was a tautology** and most were under 35 words, so all 68 were rebuilt with the rule, the substitution and a numeric check, and then extended where the Assamese still fell short of the 35-word bar."
+ ]
+}

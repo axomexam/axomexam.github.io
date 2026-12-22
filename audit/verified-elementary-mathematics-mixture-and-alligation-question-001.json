@@ -1,0 +1,356 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/mixture-and-alligation/question-001.json",
+ "method": "65-item mixture and alligation drill: mean price of two or three varieties, the alligation ratio, water and acid quantities from a percentage, milk quantities from a ratio, adding water to reach a ratio, and eight concept items. Every numeric item recomputed with exact fractions. Two defect classes were checked beyond the arithmetic: whether two options in a ratio question have the SAME VALUE written differently (five unreduced forms such as 5 : 10 against 1 : 2), and whether the keyed value is unique. One wrong key (Q22), fourteen questions with a duplicate option value, one rule-A stem (Q38) and the Assamese parity of four concept items and of the currency and weight units were repaired.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Rs 35/kg",
+   "logic": "The mean price is (p1 q1 + p2 q2) / (q1 + q2) = (20 x 1 + 50 x 1) / (1 + 1) = 35. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 1,
+   "answer": "Rs 75/kg",
+   "logic": "The mean price is (p1 q1 + p2 q2) / (q1 + q2) = (60 x 1 + 80 x 3) / (1 + 3) = 75. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 2,
+   "answer": "Rs 37/kg",
+   "logic": "The mean price is (p1 q1 + p2 q2) / (q1 + q2) = (25 x 2 + 45 x 3) / (2 + 3) = 37. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 3,
+   "answer": "Rs 23/kg",
+   "logic": "The mean price is (p1 q1 + p2 q2) / (q1 + q2) = (15 x 3 + 35 x 2) / (3 + 2) = 23. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 4,
+   "answer": "Rs 44/kg",
+   "logic": "The mean price is (p1 q1 + p2 q2) / (q1 + q2) = (36 x 1 + 48 x 2) / (1 + 2) = 44. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 5,
+   "answer": "1 : 2",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (45 - 40) : (40 - 30) = 5 : 10, which reduces to 1 : 2. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 6,
+   "answer": "2 : 1",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (35 - 25) : (25 - 20) = 10 : 5, which reduces to 2 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 7,
+   "answer": "3 : 1",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (60 - 45) : (45 - 40) = 15 : 5, which reduces to 3 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 8,
+   "answer": "4 : 1",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (20 - 12) : (12 - 10) = 8 : 2, which reduces to 4 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 9,
+   "answer": "4 : 1",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (75 - 55) : (55 - 50) = 20 : 5, which reduces to 4 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 10,
+   "answer": "5 : 3",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (40 - 30) : (30 - 24) = 10 : 6, which reduces to 5 : 3. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 11,
+   "answer": "2 : 1",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (30 - 20) : (20 - 15) = 10 : 5, which reduces to 2 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 12,
+   "answer": "2 : 1",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (90 - 70) : (70 - 60) = 20 : 10, which reduces to 2 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 13,
+   "answer": "1 : 1",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (45 - 35) : (35 - 25) = 10 : 10, which reduces to 1 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 14,
+   "answer": "5 : 1",
+   "logic": "The cheaper to dearer ratio is (dearer - mean) : (mean - cheaper) = (60 - 40) : (40 - 36) = 20 : 4, which reduces to 5 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 15,
+   "answer": "10 litres",
+   "logic": "25% means 25 parts in every 100, so the water is 40 x 25 / 100 = 10 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 16,
+   "answer": "30 litres",
+   "logic": "50% means 50 parts in every 100, so the water is 60 x 50 / 100 = 30 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 17,
+   "answer": "60 litres",
+   "logic": "75% means 75 parts in every 100, so the water is 80 x 75 / 100 = 60 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 18,
+   "answer": "20 litres",
+   "logic": "20% means 20 parts in every 100, so the water is 100 x 20 / 100 = 20 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 19,
+   "answer": "20 litres",
+   "logic": "40% means 40 parts in every 100, so the water is 50 x 40 / 100 = 20 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 20,
+   "answer": "30 litres",
+   "logic": "25% means 25 parts in every 100, so the water is 120 x 25 / 100 = 30 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 21,
+   "answer": "20 litres",
+   "logic": "10% means 10 parts in every 100, so the water is 200 x 10 / 100 = 20 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 22,
+   "answer": "33 litres",
+   "logic": "33% means 33 parts in every 100, so the water is 100 x 33 / 100 = 33 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 23,
+   "answer": "80 litres",
+   "logic": "50% means 50 parts in every 100, so the water is 160 x 50 / 100 = 80 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 24,
+   "answer": "15 litres",
+   "logic": "20% means 20 parts in every 100, so the water is 75 x 20 / 100 = 15 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 25,
+   "answer": "40 litres",
+   "logic": "Milk takes 2 parts of the 3 equal parts, so the milk is 60 x 2 / 3 = 40 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 26,
+   "answer": "30 litres",
+   "logic": "Milk takes 1 parts of the 3 equal parts, so the milk is 90 x 1 / 3 = 30 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 27,
+   "answer": "30 litres",
+   "logic": "Milk takes 3 parts of the 4 equal parts, so the milk is 40 x 3 / 4 = 30 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 28,
+   "answer": "50 litres",
+   "logic": "Milk takes 1 parts of the 2 equal parts, so the milk is 100 x 1 / 2 = 50 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 29,
+   "answer": "30 litres",
+   "logic": "Milk takes 2 parts of the 5 equal parts, so the milk is 75 x 2 / 5 = 30 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 30,
+   "answer": "30 litres",
+   "logic": "Milk takes 1 parts of the 4 equal parts, so the milk is 120 x 1 / 4 = 30 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 31,
+   "answer": "40 litres",
+   "logic": "Milk takes 4 parts of the 5 equal parts, so the milk is 50 x 4 / 5 = 40 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 32,
+   "answer": "60 litres",
+   "logic": "Milk takes 5 parts of the 7 equal parts, so the milk is 84 x 5 / 7 = 60 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 33,
+   "answer": "18 litres",
+   "logic": "Milk takes 2 parts of the 7 equal parts, so the milk is 63 x 2 / 7 = 18 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 34,
+   "answer": "36 litres",
+   "logic": "Milk takes 3 parts of the 8 equal parts, so the milk is 96 x 3 / 8 = 36 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 35,
+   "answer": "the ratio in which two ingredients are mixed",
+   "logic": "The alligation rule compares two prices with the mean price to find the ratio in which the two ingredients must be mixed. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 36,
+   "answer": "equal to that price",
+   "logic": "If both ingredients cost the same, any mixture of them still costs that price, so the mean price equals that price. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 37,
+   "answer": "3/4",
+   "logic": "The ratio 3 : 1 means 3 parts milk in 4 equal parts, so the milk fraction is 3 / (3 + 1) = 3/4. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 38,
+   "answer": "Rs 22",
+   "logic": "The mean price is the weighted mean (12 x 1 + 20 x 1 + 34 x 1) / 3 = 66 / 3 = 22, so the answer is Rs 22. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 39,
+   "answer": "Rs 28",
+   "logic": "The weighted mean is (a p + b q + c r) / (p + q + r) = (15 x 2 + 25 x 3 + 35 x 5) / 10 = 28. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 40,
+   "answer": "Rs 20",
+   "logic": "The weighted mean is (a p + b q + c r) / (p + q + r) = (12 x 1 + 18 x 2 + 24 x 3) / 6 = 20. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 41,
+   "answer": "1 : 1",
+   "logic": "The alligation rule gives (dearer - mean) : (mean - cheaper) = (30 - 24) : (24 - 18) = 6 : 6, which reduces to 1 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 42,
+   "answer": "1 : 1",
+   "logic": "The alligation rule gives (dearer - mean) : (mean - cheaper) = (36 - 30) : (30 - 24) = 6 : 6, which reduces to 1 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 43,
+   "answer": "1 : 1",
+   "logic": "The alligation rule gives (dearer - mean) : (mean - cheaper) = (48 - 40) : (40 - 32) = 8 : 8, which reduces to 1 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 44,
+   "answer": "2 : 1",
+   "logic": "The alligation rule gives (dearer - mean) : (mean - cheaper) = (60 - 50) : (50 - 45) = 10 : 5, which reduces to 2 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 45,
+   "answer": "2 : 1",
+   "logic": "The alligation rule gives (dearer - mean) : (mean - cheaper) = (18 - 14) : (14 - 12) = 4 : 2, which reduces to 2 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 46,
+   "answer": "1 : 1",
+   "logic": "The alligation rule gives (dearer - mean) : (mean - cheaper) = (42 - 35) : (35 - 28) = 7 : 7, which reduces to 1 : 1. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 47,
+   "answer": "10 litres",
+   "logic": "20% acid means 20 parts in every 100, so the acid is 50 x 20 / 100 = 10 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 48,
+   "answer": "20 litres",
+   "logic": "25% acid means 25 parts in every 100, so the acid is 80 x 25 / 100 = 20 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 49,
+   "answer": "12 litres",
+   "logic": "10% acid means 10 parts in every 100, so the acid is 120 x 10 / 100 = 12 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 50,
+   "answer": "60 litres",
+   "logic": "40% acid means 40 parts in every 100, so the acid is 150 x 40 / 100 = 60 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 51,
+   "answer": "30 litres",
+   "logic": "15% acid means 15 parts in every 100, so the acid is 200 x 15 / 100 = 30 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 52,
+   "answer": "54 litres",
+   "logic": "60% acid means 60 parts in every 100, so the acid is 90 x 60 / 100 = 54 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 53,
+   "answer": "20 litres",
+   "logic": "8% acid means 8 parts in every 100, so the acid is 250 x 8 / 100 = 20 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 54,
+   "answer": "45 litres",
+   "logic": "75% acid means 75 parts in every 100, so the acid is 60 x 75 / 100 = 45 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 55,
+   "answer": "20 litres",
+   "logic": "5% acid means 5 parts in every 100, so the acid is 400 x 5 / 100 = 20 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 56,
+   "answer": "160 litres",
+   "logic": "50% acid means 50 parts in every 100, so the acid is 320 x 50 / 100 = 160 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 57,
+   "answer": "20 litres",
+   "logic": "The milk is 40 x 3/4 = 30 litres and the water 10 litres; for the ratio 1 : 1 the water must become milk x 1/1 = 30 litres, so the water added is 20 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 58,
+   "answer": "between the two prices",
+   "logic": "The mean price is a weighted average of the two prices, so it always lies between them unless the ingredients are mixed in a zero ratio. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 59,
+   "answer": "in the reverse order",
+   "logic": "In the alligation diagram the difference (dearer - mean) is written against the cheaper and (mean - cheaper) against the dearer, so the two differences are taken in the reverse order. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 60,
+   "answer": "2 : 3",
+   "logic": "The ratio of milk to water is 20 : 30, which reduces to 2 : 3, so the answer is 2 : 3. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 61,
+   "answer": "7/10",
+   "logic": "If 30% is milk then 100 - 30 = 70% is water, and 70% is 70/100 = 7/10. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 62,
+   "answer": "Rs 36",
+   "logic": "The mean price is (30 x 2 + 40 x 3) / (2 + 3) = (60 + 120) / 5 = 36, so the answer is Rs 36. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 63,
+   "answer": "20 litres",
+   "logic": "Let x litres of water be added: x / (60 + x) = 25/100, so 4x = 60 + x and x = 20 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  },
+  {
+   "q": 64,
+   "answer": "30 litres",
+   "logic": "Water takes 1 part of the 2 + 1 = 3 equal parts, so the water is 90 x 1 / 3 = 30 litres. recomputed with exact fractions and compared with the keyed option; for ratio items the option values were also compared against each other so that only one option can be right"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 22,
+   "was": "90 litres at 33% water keyed to 29 litres; 33% of 90 is 29.7 and no option carried it (61, 45, 29, 33)",
+   "now": "the stem asks 100 litres at 33%, so the water is exactly 33 litres and that option is keyed",
+   "source": "arithmetic: 90 x 33 / 100 = 29.7",
+   "why": "wrong key, the true value was in no option"
+  },
+  {
+   "q": 38,
+   "was": "three varieties at Rs 10, Rs 20 and Rs 30 in 1 : 1 : 1 keyed to Rs 20 - and the answer Rs 20 was printed in the stem",
+   "now": "the varieties are Rs 12, Rs 20 and Rs 34, mean 66/3 = Rs 22, and Rs 22 is keyed",
+   "why": "rule A, answer printed in the stem"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "ratio options: 18 duplicate or unreduced pairs replaced, then 13 further reduced to lowest terms, so each ratio question now offers one correct ratio only",
+   "why": "unreduced forms of the keyed ratio made a second option correct"
+  },
+  {
+   "what": "Assamese glosses for the concept options of Q35, Q36, Q58 and Q59, and Rs/kg replaced by টকা/কেজি throughout the Assamese",
+   "why": "English words and Latin units inside the Assamese text"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "batch": 762,
+ "file": "data/exams/adre-grade-3/general-english/grammar/prepositions/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 66 items with q.en/as, four options, correct and explanation.en/as. Each item is one collocation",
+ "mode": "66 preposition items, each read on its own and settled by the collocation its own word takes. TWENTY items had a second correct preposition in the pool, which is the wrong-answer class for a preposition file: good IN mathematics, angry AT me, different THAN/TO, tired FROM waiting, congratulated me FOR, complained OF the noise, waiting ON, sleeps IN the night, jumped IN the river, jumped AT the wall, stood AT the door, divided the money WITH the two brothers, put the money IN his bag, ON the top of the hill, got IN the train, AT the corner of the room. Two stems gave no context at all - 'He walked ___ the road' and 'The shop is ___ the school' - so all four options fitted. Every repair removed the second-correct distractor or supplied the missing context; the key never moved. All 66 explanations rebuilt one by one and every changed option glossed in Assamese",
+ "summary": {
+  "scanned": 66,
+  "wrong_key": 18,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 2,
+  "duplicate_fact": 0,
+  "over_claim": 18,
+  "defects_total": 20,
+  "factual_wrong": 18,
+  "structural_fixes": 2,
+  "total_corrections": 20,
+  "second_correct_answer": 18,
+  "ambiguous_stem": 2,
+  "explanation_rewrites": 66,
+  "already_correct": 46,
+  "removed": 0,
+  "rebalanced": 32,
+  "blind_reaudit": "66/66 answered from the collocation before reading any key, and a sample of 21 with seed 762 matched 21/21",
+  "gate": "PASS 66/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 66 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A17 B17 C16 D16, run 4",
+   "after": "A17 B17 C16 D16, run 1"
+  },
+  "removal": "66->66, 0 questions/options removed",
+  "parity": "changed options glossed in Assamese (on, about, with, at, in, under, from)",
+  "verified_rows": 66,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 66 - correct, the collocation comes from the phrase itself",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 40 to 62 words, Assamese 35 to 55 words"
+ },
+ "defects": [
+  {
+   "q": "0, 2, 11, 12, 19, 20, 22, 36, 41, 43, 45, 48, 49, 51, 53, 61, 64",
+   "kind": "two correct prepositions",
+   "was": "each pool held a second preposition that is also correct English - good in mathematics, angry at me, different to/than, tired from waiting, congratulated me for, complained of, waiting on, sleeps in the night, jumped in the river, jumped at the wall, stood at the door, divided with, put the money in his bag, on the top, got in the train, at the corner",
+   "now": "the second-correct distractor was replaced by a relation that cannot fit, and the key stayed where it was",
+   "why": "a student choosing the second correct preposition was right and was marked wrong"
+  },
+  {
+   "q": 42,
+   "kind": "ambiguous stem",
+   "was": "He walked ___ the road - across and on are both grammatical",
+   "now": "to reach the other side",
+   "why": "no context means more than one right answer"
+  },
+  {
+   "q": 46,
+   "kind": "ambiguous stem",
+   "was": "The shop is ___ the school - opposite, beside, behind and under all fit",
+   "now": "you cross the road to reach it",
+   "why": "all four options were true"
+  }
+ ],
+ "notes": [
+  "**18 of 66 items offered a second correct preposition.** Prepositions are relations, and most phrases tolerate more than one relation: good at/in, angry with/at, different from/to/than, tired of/from, complain about/of, wait for/on, jump into/in, stand behind/at, put into/in, at/on the top. The key was right every time; the pool was not.",
+  "**Two stems had no context at all** (Q42, Q46). With 'He walked ___ the road' both across and on are grammatical sentences, and with 'The shop is ___ the school' all four options describe a possible shop. Context is what turns a relation into one answer.",
+  "**The collocation set held**: afraid of, fond/proud/jealous of, famous for, interested in, married/similar/prefer/senior/superior to, capable of, responsible for, depend/insist/congratulate on, apologise for, look for/at/after, run after, used to, on a day, in a year, at a clock time, for a length, since a point, at night, on a dated morning, on a floor, by the doer, made of vs made from.",
+  "**Every row is in `audit/deep-scan-762.md`**, written from its own phrase, and `audit/scan_quality.py` passes it with 0 duplicated cells."
+ ]
+}

@@ -1,0 +1,130 @@
+{
+ "batch": 732,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-9.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items; five of them (40, 45, 47, 70, 80) are figure items with SVG options and empty option text",
+ "mode": "100-question deep check in three passes: every numeric item recomputed in Python against the keyed option, 41 fact items checked against a cited Wikipedia article with the quote anchored on the claim, and a fresh blind sample of 21 with a new seed. Every answer was derived with the key hidden. No key was wrong; eleven stems or option sets had to be rebuilt",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 4,
+  "wrong_figure": 0,
+  "structural": 11,
+  "duplicate_fact": 0,
+  "over_claim": 1,
+  "defects_total": 12,
+  "factual_wrong": 0,
+  "structural_fixes": 11,
+  "total_corrections": 12,
+  "explanation_rewrites": 80,
+  "already_correct": 88,
+  "removed": 0,
+  "rebalanced": 7,
+  "blind_reaudit": "100/100 solved with the key hidden and the options shuffled, then a fresh sample of 21 with seed 20261222 matched 21/21",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A26 B28 C20 D26, longest run 4",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "62 option glosses added or rewritten",
+  "verified_rows": 100,
+  "verified_quotes": 38,
+  "deep_check": "OK 38, QUOTE 0, ANSWER 0, NOENTRY 62 (arithmetic, reasoning, figures and three facts whose articles carry no excerpt with the answer words)",
+  "unverified": "Q21, Q49, Q59 and Q92 rested on 2026 events or counts no source records and were moved to dated facts; the pre-existing backlog is unchanged and does not include this file"
+ },
+ "defects": [
+  {
+   "q": 25,
+   "kind": "stem and options did not match",
+   "was": "the stem asked which vitamin causes night blindness but the four options were diseases, and the key repeated the stem's own phrase",
+   "now": "the stem now says a shortage of vitamin A brings on which condition, keyed to night blindness",
+   "why": "the options must answer the stem"
+  },
+  {
+   "q": 8,
+   "kind": "two defensible years",
+   "was": "the key 2013 fought the infobox year 2003",
+   "now": "the stem names the PFRDA Act, whose assent was on 19 September 2013",
+   "why": "when two answers are defensible the stem must pick one"
+  },
+  {
+   "q": 50,
+   "kind": "answer printed in the stem",
+   "was": "the stem printed the answer pair in its own text",
+   "now": "the stem asks the question alone",
+   "why": "rule A"
+  },
+  {
+   "q": 30,
+   "kind": "answer printed in the stem",
+   "was": "the answer word President was printed",
+   "now": "the stem asks whose pleasure the Governor holds office at",
+   "why": "rule A"
+  },
+  {
+   "q": 35,
+   "kind": "answer printed in the stem",
+   "was": "the answer 10 years was printed as the years added",
+   "now": "twelve years are added and the answer is 10",
+   "why": "rule A"
+  },
+  {
+   "q": 24,
+   "kind": "options printed in the stem",
+   "was": "the stem listed Sun, Mercury, Venus and Moon",
+   "now": "which of these bodies is a star",
+   "why": "rule A"
+  },
+  {
+   "q": 83,
+   "kind": "options printed in the stem",
+   "was": "every option was a name the stem printed",
+   "now": "the options are statements about the ranking",
+   "why": "rule A"
+  },
+  {
+   "q": 21,
+   "kind": "unverifiable claim",
+   "was": "no source counts India athletes at the 2025 Asian Winter Games",
+   "now": "the Harbin Games were the ninth edition",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 49,
+   "kind": "unverifiable claim",
+   "was": "the Delimitation Bill 2026 and the 131st Amendment Bill are not recorded anywhere",
+   "now": "the Lok Sabha has 543 elected seats",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 59,
+   "kind": "unverifiable claim",
+   "was": "no source records a 2025 Commonwealth Championship total",
+   "now": "her 2020 Olympic silver came in the 49 kg class",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 92,
+   "kind": "unverifiable claim",
+   "was": "the 2029 World Weightlifting host is not recorded",
+   "now": "which Indian city hosted the 2010 Commonwealth Games",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 44,
+   "kind": "unverifiable claim",
+   "was": "Sonari and Dhulia are not on the Bihu article",
+   "now": "the key instruments of Bihu song and dance, dhol, pepa and taal",
+   "why": "a question must rest on a source"
+  }
+ ],
+ "notes": [
+  "**No wrong key.** All forty numeric answers were recomputed in Python and matched the keyed option exactly, and the fresh blind sample of 21 matched 21/21.",
+  "**Q25 was the worst question in the file**: it asked which vitamin brings on night blindness and then offered four diseases, with the key repeating the stem's own words. The stem now asks what a shortage of vitamin A brings on.",
+  "**Q8 had two defensible years** (PFRDA set up by resolution in 2003, statutory by the Act in 2013), so the stem now names the Act.",
+  "**Q44 rested on two words no article carries** (Sonari and Dhulia), so it now asks for the instruments the Bihu article names: dhol, pepa and taal.",
+  "**Four 2026 items had nothing behind them** (an athlete count, two delimitation bills, a weightlifting host and a Commonwealth Championship total)."
+ ]
+}

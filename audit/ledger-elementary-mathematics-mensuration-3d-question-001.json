@@ -1,0 +1,67 @@
+{
+ "batch": 741,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/mensuration-3d/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 164 items with q.en/as, four options, correct and explanation.en/as. Every numeric item is a formula on numbers in its stem, so the whole file was recomputed",
+ "mode": "164-item 3-D mensuration drill: 20 cubes, 20 cuboids, 20 cylinders and 20 spheres, each asked for two quantities, plus four formula items. Every item recomputed with exact fractions (pi = 22/7) and each key compared with the exact value at the precision its own option displays. 122 exact, 41 correct roundings, 1 key written in scientific notation whose value sat 3.33 away from the exact answer. Three scientific-notation options rewritten, 84 option sets glossed, 164 explanations rewritten",
+ "summary": {
+  "scanned": 164,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 1,
+  "structural": 2,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 3,
+  "factual_wrong": 1,
+  "structural_fixes": 2,
+  "total_corrections": 3,
+  "explanation_rewrites": 164,
+  "already_correct": 163,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "164/164 recomputed from the stem alone, and a fresh sample of 21 with seed 741 matched 21/21",
+  "gate": "PASS 164/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A41 B41 C41 D41, longest run 1",
+   "after": "A41 B41 C41 D41, longest run 1"
+  },
+  "removal": "164->164, 0 questions/options removed",
+  "parity": "83 questions had English-only options (cubic cm, sq cm, formulas); all were translated",
+  "verified_rows": 164,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 164 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source"
+ },
+ "defects": [
+  {
+   "q": 158,
+   "kind": "wrong figure written in scientific notation",
+   "was": "the keyed option read 1.43733e+06 cubic cm, i.e. 1,437,330, while (4/3) x (22/7) x 70^3 = 4312000/3 = 1,437,333.33; the exact value was in no option and the sibling options were scientific too",
+   "now": "1437333.33 cubic cm is keyed, and the options read 2874666.67, 1437360 and 61600 cubic cm",
+   "why": "arithmetic, exact fraction"
+  },
+  {
+   "q": 156,
+   "kind": "answer option in scientific notation",
+   "was": "a distractor read 1.47183e+06 cubic cm",
+   "now": "1471830 cubic cm",
+   "why": "unreadable form for a school paper"
+  },
+  {
+   "q": 159,
+   "kind": "answer option in scientific notation",
+   "was": "a distractor read 1.43733e+06 sq cm - the sphere volume of Q158 pasted in as a surface-area distractor",
+   "now": "1437330 sq cm",
+   "why": "unreadable form"
+  }
+ ],
+ "notes": [
+  "**One key was off, and only the display precision showed it**: Q158's key was written 1.43733e+06, which is 1,437,330, while the exact sphere volume is 1,437,333.33. Rounded to six significant figures that loses the last three units, but every other option in the file is given to 1-2 decimals or as an integer, so the keyed figure did not match the exact answer at the file's own precision, and the exact value was in no option.",
+  "**41 keys are roundings of 22/7 results** and each was checked against its own display precision: 1 dp keys are within 0.05 and integer keys within 0.5. All pass, including the huge ones - 179667 for 179666.67, 493005 for 493005.33, 735915 for 735914.67.",
+  "**Duplicate facts and near-miss distractors were checked and were clean**: no (template, numbers) pair repeats, and in no item is a non-keyed option within the rounding tolerance of the exact value.",
+  "**Scientific notation was a real usability defect**, not only a precision one: three options were of the form 1.47183e+06, which no school student reads. All are now plain numbers.",
+  "**Parity was the largest defect count**: 83 questions had Latin-only options; all now carry ঘন ছে.মি. / বৰ্গ ছে.মি."
+ ]
+}

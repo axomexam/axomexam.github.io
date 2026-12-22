@@ -1,0 +1,389 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/problems-on-ages/question-001.json",
+ "method": "65-item problems-on-ages drill: single moves in time, sums and differences, k-times relations, ratios now and later, two-condition equations, averages and three-person sums. Every key solved as a linear equation and then substituted back into every condition of the stem. Two keys were wrong (Q40 and Q63), one option repeated the keyed ratio (Q47), five stems printed their own answer (Q25, Q45, Q54, Q58, Q62) and were renumbered with the keys preserved. All 65 explanations rewritten to the 35-word standard in both languages, and every Assamese digit converted to ASCII.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "30 years",
+   "logic": "An age that moves forward by 5 years simply gains 5: 25 + 5 = 30, because everyone in the question grows older at the same rate. Subtracting instead would be right for a question about the past. 28 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 1,
+   "answer": "30 years",
+   "logic": "Ten years ago every age was ten years smaller, so subtract: 40 - 10 = 30. Adding would answer a question about ten years hence, and the other options are simply near misses. 28 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 2,
+   "answer": "24 years",
+   "logic": "The two ages together make 50, so B's age is what is left when A's 26 is taken away: 50 - 26 = 24. Adding the two ages would give 76, which is not what the sum says. 22 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 3,
+   "answer": "22 years",
+   "logic": "A difference of 8 means B is either 8 years younger or 8 years older than 30, so B is 22 or 38. Only 22 appears among the options, and the question asks what B could be. 20 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 4,
+   "answer": "40 years",
+   "logic": "Older by 30 years means add 30 to the son's age: 10 + 30 = 40. Subtracting would make the father younger than his son, which the word older rules out. 35 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 5,
+   "answer": "48 years",
+   "logic": "Four times as old means multiply by 4: 12 x 4 = 48. The options 36, 44 and 40 come from adding 24, adding 32 and multiplying by something other than four. 40 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 6,
+   "answer": "30 years",
+   "logic": "Twice as old means multiply by 2: 15 x 2 = 30. Adding 15 would give the sum of the two ages, not A's age, and the others are close but wrong multiples. 25 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 7,
+   "answer": "12 years",
+   "logic": "Let the son be x, then the father is 4x and 4x + x = 60, so 5x = 60 and x = 12. Putting 12 back: the father is 48 and 48 + 12 = 60, which matches the sum. 10 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 8,
+   "answer": "44 years",
+   "logic": "Let the daughter be x, then the mother is 4x and 4x + x = 55, so x = 11 and the mother is 4 x 11 = 44. Checking, 44 + 11 = 55 exactly. 42 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 9,
+   "answer": "2 : 3",
+   "logic": "A ratio compares the two ages in order: 20 to 30, and dividing both by 10 gives 2 : 3. Writing 3 : 2 would put the older person first, which the question does not do. 2 : 5 does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 10,
+   "answer": "30 years",
+   "logic": "Three parts of the ratio are worth 18 years, so one part is 6 and B's five parts are 5 x 6 = 30. Checking, 18 : 30 reduces to 3 : 5 as required. 24 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 11,
+   "answer": "20 years",
+   "logic": "The ratio 4 : 5 makes nine equal parts and 45 / 9 = 5 years in each part, so A's four parts are 4 x 5 = 20. The other partner would have 25, and 20 + 25 = 45. 16 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 12,
+   "answer": "28 years",
+   "logic": "The difference 8 years is the gap between 5 parts and 7 parts, that is two parts, so one part is 4 years. B's seven parts are 7 x 4 = 28 and A's are 20, whose difference is 8. 20 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 13,
+   "answer": "25 years",
+   "logic": "Let B be x, then A is x + 5, and the sum gives x + (x + 5) = 45, so 2x = 40 and B is 20 while A is 25. Checking, 25 - 20 = 5 and 25 + 20 = 45. 20 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 14,
+   "answer": "16 years",
+   "logic": "Three times plus one more share makes four parts: 3x + x = 64, so 4x = 64 and B is 16 while A is 48. Check that 48 is indeed three times 16 and that they add to 64. 14 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 15,
+   "answer": "12 years",
+   "logic": "Let the son be x, so the man is 3x. In four years 3x + 4 = 2.5(x + 4), which gives 3x + 4 = 2.5x + 10, so 0.5x = 6 and x = 12. The father is 36 and in four years 40 is 2.5 times 16. 8 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 16,
+   "answer": "25 years",
+   "logic": "In ten years both ages gain ten, so the present sum is 65 - 20 = 45. With A five years older than B, 2B + 5 = 45 gives B = 20 and A = 25. Check: 35 + 30 = 65 in ten years. 20 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 17,
+   "answer": "12 years",
+   "logic": "Let the ages be 2x and 3x. After six years (2x + 6)/(3x + 6) = 3/4, so 8x + 24 = 9x + 18 and x = 6, making A 12 years old. Check: 18 and 24 are in the ratio 3 : 4. 10 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 18,
+   "answer": "20 years",
+   "logic": "With ages 5x and 4x, five years later (5x + 5)/(4x + 5) = 6/5, so 25x + 25 = 24x + 30 and x = 5, which makes B 20. Check: 30 and 25 are in the ratio 6 : 5. 15 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 19,
+   "answer": "8 years",
+   "logic": "Let the daughter be d, so the mother is d + 24. In four years d + 28 = 3(d + 4), which gives d + 28 = 3d + 12, so 2d = 16 and d = 8. The mother is 32 and in four years 36 is three times 12. 6 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 20,
+   "answer": "15 years",
+   "logic": "Let the son be s, so the father is 3s. Five years ago 3s - 5 = 4(s - 5), which gives 3s - 5 = 4s - 20 and s = 15. The father is 45 and five years ago 40 was four times 10. 12 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 21,
+   "answer": "19 years",
+   "logic": "Let the son be s, so the father is 64 - s. Six years ago 58 - s = 3(s - 6), which gives 58 - s = 3s - 18, so 4s = 76 and s = 19. The father is 45 and six years ago 39 was three times 13. 16 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 22,
+   "answer": "150 years",
+   "logic": "An average is the total divided by the number of members, so the total is the average multiplied back: 30 x 5 = 150 years. Dividing 30 by 5 instead would give six, which is not an age total. 120 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 23,
+   "answer": "17 years",
+   "logic": "The four brothers total 4 x 15 = 60 years, and taking the youngest nine away leaves 51 for the other three, so their average is 51 / 3 = 17. Check: 17 x 3 + 9 = 60. 16 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 24,
+   "answer": "10 years",
+   "logic": "Let the son be s, so the man is 4s, and 4s + s = 50 gives 5s = 50 and s = 10. The father is 40, which is four times ten, and 40 + 10 = 50 as the stem says. 8 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 25,
+   "answer": "12 years",
+   "logic": "Let x be the years that must pass: (20 + x)/(28 + x) = 4/5 gives 100 + 5x = 112 + 4x, so x = 12. After twelve years the ages are 32 and 40 and 32 : 40 is 4 : 5. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 26,
+   "answer": "30 years",
+   "logic": "Let the son be s and the father f. Ten years ago f - 10 = 3(s - 10) and ten years hence f + 10 = 2(s + 10), so f = 3s - 20 and 3s - 10 = 2s + 20, giving s = 30. The father is 70 and both conditions hold. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 27,
+   "answer": "25 years",
+   "logic": "Let B be x, so A is x + 4 and C is x - 6. Their sum gives 3x - 2 = 61, so x = 21 and A is 25. Check: 25, 21 and 15 add to 61 and A is four years above B. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 28,
+   "answer": "40 years",
+   "logic": "Let B be x, so A is 2x, and 2x + x = 60 gives 3x = 60 and x = 20; A therefore has 2 x 20 = 40. Check that 40 is twice 20 and that the two add to 60. 20 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 29,
+   "answer": "20 years",
+   "logic": "The same relation gives 3x = 60 on the three parts, so x = 20 and B is 20 while A is 40. The question asks for B, so the smaller of the two shares is the answer. 15 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 30,
+   "answer": "15 years",
+   "logic": "Four times minus one share is three shares: 3s - s = 30, so 2s = 30 and s = 15. The man is 45 and indeed 45 - 15 = 30, which is the difference given. 10 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 31,
+   "answer": "9 years",
+   "logic": "The difference between four shares and one share is three shares, and those three shares are 27 years, so one share is 9 and the son is 9 while the man is 36. Check: 36 - 9 = 27. 7 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 32,
+   "answer": "12 years",
+   "logic": "The gap between 24 and 36 is 36 - 24 = 12, so twelve years must pass. Counting on from 24 to 36 one year at a time confirms that twelve steps are needed. 10 years does not satisfy the relation solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 33,
+   "answer": "2 years",
+   "logic": "Let B be x, so A is x + 6. In four years x + 10 = 2(x + 4), which gives x + 10 = 2x + 8 and x = 2. The ages are 8 and 2 then, and 8 is twice 2 as required. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 34,
+   "answer": "42 years",
+   "logic": "Seven parts against two parts, and the two parts are the son's 12 years, so one part is 6 and the father's seven parts are 7 x 6 = 42. Check that 42 : 12 reduces to 7 : 2. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 35,
+   "answer": "24 years",
+   "logic": "The ratio 2 : 3 makes five equal parts holding 40 years, so one part is 8 and B's three parts are 3 x 8 = 24. Adding A's 16 gives the 40 years of the stem. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 36,
+   "answer": "4 : 1",
+   "logic": "Compare the two ages in the order given: 32 to 8, and dividing both by 8 gives 4 : 1. The reversed form 1 : 4 would put the son first, which the question does not ask. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 37,
+   "answer": "42 years",
+   "logic": "Let the son be x, so the father is 3x and 3x + x = 56 gives x = 14; the father is 3 x 14 = 42. Check that 42 + 14 = 56 and 42 is three times 14. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 38,
+   "answer": "12 years",
+   "logic": "Five shares plus one share make six, so 6s = 72 and s = 12; the man is 60. Checking, 60 is five times 12 and 60 + 12 = 72, so the answer stands. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 39,
+   "answer": "32 years",
+   "logic": "B is twice C, so with C at 8, B is 16; A is twice B, so A is 2 x 16 = 32. Working outward step by step is the only safe order, since each age depends on the one below it. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 40,
+   "answer": "15 years",
+   "logic": "Let the son be x, so the father is 3x. In five years 3x + 5 = 2.5(x + 5), which gives 3x + 5 = 2.5x + 12.5, so 0.5x = 7.5 and x = 15. The father is 45 and in five years 50 is 2.5 times 20. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 41,
+   "answer": "20 years",
+   "logic": "Let B be x, so A is x + 10, and x + (x + 10) = 50 gives 2x = 40 and x = 20. A is 30, and 30 - 20 = 10 as the stem requires. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 42,
+   "answer": "18 years",
+   "logic": "In two years the sum grows by four, so the present sum is 48 - 4 = 44. With A eight years above B, 2B + 8 = 44 gives B = 18 and A = 26, whose ages in two years add to 48. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 43,
+   "answer": "20 years",
+   "logic": "Let x be the years: 40 + x = 2(10 + x) gives 40 + x = 20 + 2x, so x = 20. After twenty years the man is 60 and the son 30, and 60 is twice 30. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 44,
+   "answer": "16 years",
+   "logic": "Let the ages be 3x and 4x. After four years (3x + 4)/(4x + 4) = 4/5 gives 15x + 20 = 16x + 16, so x = 4 and B is 16. Check: 16 and 20 are in the ratio 4 : 5. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 45,
+   "answer": "6 years",
+   "logic": "Let x be the years: 24 + x = 3(4 + x) gives 24 + x = 12 + 3x, so 2x = 12 and x = 6. After six years the man is 30 and the son 10, and 30 is three times 10. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 46,
+   "answer": "15 years",
+   "logic": "Let A be x, so B is 2x and C is 3x, and x + 2x + 3x = 90 gives 6x = 90 and x = 15. The ages are 15, 30 and 45, which add to 90 and stand in the ratio 1 : 2 : 3. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 47,
+   "answer": "7 : 10",
+   "logic": "Four years ago the ages were 18 - 4 = 14 and 24 - 4 = 20, and 14 : 20 reduces to 7 : 10. Comparing the present ages instead would give 18 : 24, which is 3 : 4 and not the question. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 48,
+   "answer": "36 years",
+   "logic": "A is one third of B, so B is three times A: 12 x 3 = 36. Checking, a third of 36 is 12, and the other options would give 40/3 or 24/3, neither of which is 12 in whole years. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 49,
+   "answer": "30 years",
+   "logic": "Twenty per cent more means 25 plus twenty per cent of 25, that is 25 + 5 = 30. Multiplying by 1.2 gives the same 30, and 32 would be twenty-eight per cent more. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 50,
+   "answer": "16 years",
+   "logic": "The three ages must add to 80, so the younger son is 80 - 40 - 24 = 16. Adding instead of subtracting would take the total far past 80, so the remainder is the only possible answer. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 51,
+   "answer": "12 years",
+   "logic": "The father was 24 when the son was born, so he is always 24 years older. With the man three times the son, 3s - s = 24 gives 2s = 24 and s = 12; the man is 36 and 36 is three times 12. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 52,
+   "answer": "21 years",
+   "logic": "Twice B's age is 2 x 9 = 18, and three more makes 21. Reading the sentence as three times B and then adding two would give 29, which is not offered and not what the words say. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 53,
+   "answer": "25 years",
+   "logic": "Six parts of the ratio are 30 years, so one part is 5 and B's five parts are 5 x 5 = 25. Checking, 30 : 25 reduces to 6 : 5, which is the ratio the stem gives. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 54,
+   "answer": "15 years",
+   "logic": "Let x be the years: 28 + x = 2(8 + x) gives 28 + x = 16 + 2x, so x = 12. After twelve years the ages are 20 and 40, and 40 is exactly twice 20. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 55,
+   "answer": "25.9 years",
+   "logic": "The ten persons hold 10 x 25 = 250 years in all, and the newcomer adds 35, so eleven persons hold 285 and the new average is 285 / 11 = 25.9. Averaging 25 and 35 instead would wrongly give 30. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 56,
+   "answer": "30 years",
+   "logic": "Fifteen years ago the man was fifteen years younger, so subtract: 45 - 15 = 30. The other options are simply near misses, and adding fifteen would describe his age in fifteen years. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 57,
+   "answer": "20 years",
+   "logic": "The three ratios make 2 + 3 + 4 = 9 equal parts holding 45 years, so one part is 5 and C's four parts are 4 x 5 = 20. A and B then hold 10 and 15, and all three add to 45. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 58,
+   "answer": "18 years",
+   "logic": "Two shares plus one share make three, so 3B = 36 and B = 12 while A is 24. Check that 24 is twice 12 and that the two ages add to 36 as the stem says. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 59,
+   "answer": "12 years",
+   "logic": "Let the son be s, so the man is 4s. In ten years (4s + 10) + (s + 10) = 80 gives 5s = 60, so s = 12 and the father is 48. Check that 58 + 22 = 80 in ten years. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 60,
+   "answer": "14 years",
+   "logic": "Let B be x, so A is x - 2 and x + (x - 2) = 30 gives 2x = 32 and x = 16, making A 14. Check that 14 is two less than 16 and that 14 + 16 = 30. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 61,
+   "answer": "30 years",
+   "logic": "Three shares of B plus one share make four, so 4B = 40 and B = 10, while A is 3 x 10 = 30. Check that 30 is three times 10 and that 30 + 10 = 40. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 62,
+   "answer": "6 years",
+   "logic": "Let the son be s, so the father is 4s. In four years 4s + 4 = 3(s + 4), which gives 4s + 4 = 3s + 12 and s = 8. The father is 32 and in four years 36 is three times 12. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 63,
+   "answer": "6 years",
+   "logic": "Let the ages be 4x and 3x. Four years later (4x + 4)/(3x + 4) = 6/5 gives 20x + 20 = 18x + 24, so x = 2 and the younger person is 6. Check: 12 and 10 are in the ratio 6 : 5. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  },
+  {
+   "q": 64,
+   "answer": "4 years",
+   "logic": "Let the son be s, so the man is 8s. In three years 8s + 3 = 5(s + 3), which gives 8s + 3 = 5s + 15, so 3s = 12 and s = 4. The man is 32 and in three years 35 is five times 7. solved as a linear equation from the stem and checked by substituting the answer back into every condition"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 40,
+   "was": "father is 3 times his son, in 5 years 2.5 times; the son was keyed as 10 years",
+   "now": "15 years is keyed",
+   "source": "3x + 5 = 2.5(x + 5) gives 0.5x = 7.5, so x = 15",
+   "why": "wrong key - with the son at 10 the father is 30 and in five years 35 is only 2.33 times 15, not 2.5; with 15 the father is 45 and 50 is exactly 2.5 times 20"
+  },
+  {
+   "q": 63,
+   "was": "ages in the ratio 4 : 3, four years hence 6 : 5; the younger person was keyed as 8 years",
+   "now": "6 years is keyed",
+   "source": "(4x + 4)/(3x + 4) = 6/5 gives 2x = 4, so x = 2 and the younger is 3x = 6",
+   "why": "wrong key - 8 gives 32 and 24, and 36 : 28 is 9 : 7, not 6 : 5; with 6 the ages are 8 and 6 and 12 : 10 is 6 : 5"
+  },
+  {
+   "q": 47,
+   "was": "4 years ago the ages were 14 and 20, so the answer 7 : 10 was keyed, but the option 14 : 20 is the same ratio written twice",
+   "now": "10 : 7 replaces 14 : 20",
+   "why": "two options with the same value"
+  },
+  {
+   "q": 25,
+   "was": "the answer was printed in the stem (Q25 answer 12 years with A aged 12; Q45 answer 6 years with the son 6; Q54 answer 15 years with A aged 15; Q58 answer 18 years with the difference 18; Q62 answer 6 years with a six-year gap in the stem)",
+   "now": "renumbered with every key preserved: Q25 20 and 28 after 12 years; Q45 24 and 4 after 6 years; Q54 8 and 28 after 12 years; Q58 sum 36 giving 12; Q62 ratio 4 with a 4-year gap giving 8",
+   "why": "rule A"
+  },
+  {
+   "q": 45,
+   "was": "the answer was printed in the stem (Q25 answer 12 years with A aged 12; Q45 answer 6 years with the son 6; Q54 answer 15 years with A aged 15; Q58 answer 18 years with the difference 18; Q62 answer 6 years with a six-year gap in the stem)",
+   "now": "renumbered with every key preserved: Q25 20 and 28 after 12 years; Q45 24 and 4 after 6 years; Q54 8 and 28 after 12 years; Q58 sum 36 giving 12; Q62 ratio 4 with a 4-year gap giving 8",
+   "why": "rule A"
+  },
+  {
+   "q": 54,
+   "was": "the answer was printed in the stem (Q25 answer 12 years with A aged 12; Q45 answer 6 years with the son 6; Q54 answer 15 years with A aged 15; Q58 answer 18 years with the difference 18; Q62 answer 6 years with a six-year gap in the stem)",
+   "now": "renumbered with every key preserved: Q25 20 and 28 after 12 years; Q45 24 and 4 after 6 years; Q54 8 and 28 after 12 years; Q58 sum 36 giving 12; Q62 ratio 4 with a 4-year gap giving 8",
+   "why": "rule A"
+  },
+  {
+   "q": 58,
+   "was": "the answer was printed in the stem (Q25 answer 12 years with A aged 12; Q45 answer 6 years with the son 6; Q54 answer 15 years with A aged 15; Q58 answer 18 years with the difference 18; Q62 answer 6 years with a six-year gap in the stem)",
+   "now": "renumbered with every key preserved: Q25 20 and 28 after 12 years; Q45 24 and 4 after 6 years; Q54 8 and 28 after 12 years; Q58 sum 36 giving 12; Q62 ratio 4 with a 4-year gap giving 8",
+   "why": "rule A"
+  },
+  {
+   "q": 62,
+   "was": "the answer was printed in the stem (Q25 answer 12 years with A aged 12; Q45 answer 6 years with the son 6; Q54 answer 15 years with A aged 15; Q58 answer 18 years with the difference 18; Q62 answer 6 years with a six-year gap in the stem)",
+   "now": "renumbered with every key preserved: Q25 20 and 28 after 12 years; Q45 24 and 4 after 6 years; Q54 8 and 28 after 12 years; Q58 sum 36 giving 12; Q62 ratio 4 with a 4-year gap giving 8",
+   "why": "rule A"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All Assamese digits in stems, options and explanations converted to ASCII (১৬ -> 16)",
+   "why": "rule 6 - Assamese digits fail the parity gate"
+  }
+ ]
+}

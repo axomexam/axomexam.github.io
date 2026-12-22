@@ -1,0 +1,93 @@
+{
+ "batch": 763,
+ "file": "data/exams/adre-grade-3/general-english/grammar/subject-verb-agreement/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 62 items with q.en/as, four options, correct and explanation.en/as. Each item is one agreement rule",
+ "mode": "62 agreement items read one by one and settled from each item's own subject. SIX had a second correct verb, which is the wrong-answer class for an agreement file: rice and dal IS (one dish), the jury WAS divided in their opinion, the committee HAVE taken a decision, the team ARE/WERE playing well, swimming and cycling IS good exercise, and none of the boys takes either number. Two stems were rebuilt (Q6, Q47) and three pools had the second-correct verb removed (Q22, Q23, Q39); the key followed the stem where the stem changed and never moved otherwise. All 62 explanations rebuilt from the rule, and the changed options glossed in Assamese",
+ "summary": {
+  "scanned": 62,
+  "wrong_key": 5,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 6,
+  "duplicate_fact": 0,
+  "over_claim": 5,
+  "defects_total": 6,
+  "factual_wrong": 5,
+  "structural_fixes": 6,
+  "total_corrections": 6,
+  "second_correct_answer": 5,
+  "stem_rebuilt": 2,
+  "pool_repaired": 3,
+  "explanation_rewrites": 62,
+  "already_correct": 56,
+  "removed": 0,
+  "rebalanced": 26,
+  "blind_reaudit": "62/62 answered from the subject before reading any key, and a sample of 21 with seed 763 matched 21/21",
+  "gate": "PASS 62/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 62 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A16 B16 C15 D15, run 4",
+   "after": "A16 B16 C15 D15, run 1"
+  },
+  "removal": "62->62, 0 questions/options removed",
+  "format": "serialization kept exactly as in HEAD (no trailing newline)",
+  "parity": "having, has and had glossed in Assamese",
+  "verified_rows": 62,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 62 - correct, every rule comes from the sentence",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 38 to 60 words, Assamese 35 to 52 words"
+ },
+ "defects": [
+  {
+   "q": 6,
+   "kind": "two correct verbs",
+   "was": "Rice and dal ___ my favourite food - are keyed, but rice and dal is also said for one dish",
+   "now": "the mangoes and the bananas ___ ripe",
+   "why": "a student choosing is was right"
+  },
+  {
+   "q": 21,
+   "kind": "two correct verbs",
+   "was": "The jury ___ divided in their opinion - are keyed, but the jury was divided is correct",
+   "now": "the jury ___ unable to agree among themselves",
+   "why": "same"
+  },
+  {
+   "q": 22,
+   "kind": "two correct verbs",
+   "was": "The committee ___ taken a decision - has keyed, but the committee have taken is correct BrE",
+   "now": "have replaced by having",
+   "why": "same"
+  },
+  {
+   "q": 23,
+   "kind": "two correct verbs",
+   "was": "The team ___ playing well today - is keyed, but the team are and the team were are correct BrE",
+   "now": "are and were replaced by has and had",
+   "why": "same"
+  },
+  {
+   "q": 39,
+   "kind": "two correct verbs",
+   "was": "Swimming and cycling ___ good exercise - are keyed, but the pair read as one idea takes is",
+   "now": "is replaced by had",
+   "why": "same"
+  },
+  {
+   "q": 47,
+   "kind": "no single answer",
+   "was": "None of the boys ___ present - were keyed, and was, is and has all fit",
+   "now": "One of the boys ___ absent yesterday keyed was",
+   "why": "none takes both numbers, so the item had four defensible answers"
+  }
+ ],
+ "notes": [
+  "**Five items offered a second correct verb**, and the reason is the same each time: BrE and Indian usage accept both numbers for a collective (the committee has/have, the team is/are), one dish read as a unit (rice and dal is), and a gerund pair read as one activity (swimming and cycling is). The key was never wrong; the pool was.",
+  "**Q47 could not be rescued by a pool edit**: 'none' takes a singular or a plural verb, so all four options were defensible. The stem was rebuilt on 'one of the boys', where only the singular works.",
+  "**The 56 clean items are the canonical rules**: bread and butter is, the poet and scholar is, the poet and the scholar are, each/every/either/neither + singular, proximity for either-or and neither-nor (Q14-17), parentheticals (Q18-20), many a and more than one + singular, a number of vs the number of, ten kilometres is, fifty rupees is, mathematics/physics/news is, there/here with the real subject, who after I (have) and after those (are), head noun against the of-phrase (Q43, Q44, Q59), police/cattle/trousers/scissors plural, furniture and hair singular.",
+  "**All 62 rows are in `audit/deep-scan-763.md`**, and `audit/scan_quality.py` passes it with 0 duplicated cells."
+ ]
+}

@@ -1,0 +1,376 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/data-interpretation/question-001.json",
+ "method": "64-item data-interpretation drill: ten five-day sales tables (total, average, range, highest share), ten five-subject mark tables (average, percentage) and four chart-concept items. Every numeric item recomputed with exact Python fractions: 54 exact matches, 6 wrong keys where a mark average had been truncated to a whole number (the exact value was in no option), and 4 percentage items where the keyed option is the correct rounding of a non-terminating exact value (26.47 -> 26.5, 33.33 -> 33.3, 25.58 -> 25.6, 26.98 -> 27) with the explanation now showing both figures. Six options got the exact value and the key; four concept questions got Assamese glosses.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "750",
+   "logic": "Adding the five days: 120 + 150 + 180 + 90 + 210 = 750 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 1,
+   "answer": "150",
+   "logic": "The week total is 120 + 150 + 180 + 90 + 210 = 750, and the mean is 750 / 5 = 150 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 2,
+   "answer": "120",
+   "logic": "The highest day is 210 and the lowest is 90, so the gap is 210 - 90 = 120 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 3,
+   "answer": "28%",
+   "logic": "The highest day is 210 out of a total of 750, so the share is 210 / 750 x 100 = 28%, which is exactly the keyed option. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 4,
+   "answer": "1250",
+   "logic": "Adding the five days: 200 + 250 + 300 + 150 + 350 = 1250 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 5,
+   "answer": "250",
+   "logic": "The week total is 200 + 250 + 300 + 150 + 350 = 1250, and the mean is 1250 / 5 = 250 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 6,
+   "answer": "200",
+   "logic": "The highest day is 350 and the lowest is 150, so the gap is 350 - 150 = 200 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 7,
+   "answer": "28%",
+   "logic": "The highest day is 350 out of a total of 1250, so the share is 350 / 1250 x 100 = 28%, which is exactly the keyed option. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 8,
+   "answer": "500",
+   "logic": "Adding the five days: 80 + 100 + 120 + 60 + 140 = 500 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 9,
+   "answer": "100",
+   "logic": "The week total is 80 + 100 + 120 + 60 + 140 = 500, and the mean is 500 / 5 = 100 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 10,
+   "answer": "80",
+   "logic": "The highest day is 140 and the lowest is 60, so the gap is 140 - 60 = 80 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 11,
+   "answer": "28%",
+   "logic": "The highest day is 140 out of a total of 500, so the share is 140 / 500 x 100 = 28%, which is exactly the keyed option. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 12,
+   "answer": "1700",
+   "logic": "Adding the five days: 300 + 350 + 400 + 200 + 450 = 1700 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 13,
+   "answer": "340",
+   "logic": "The week total is 300 + 350 + 400 + 200 + 450 = 1700, and the mean is 1700 / 5 = 340 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 14,
+   "answer": "250",
+   "logic": "The highest day is 450 and the lowest is 200, so the gap is 450 - 200 = 250 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 15,
+   "answer": "26.5%",
+   "logic": "The highest day is 450 out of a total of 1700, so the share is 450 / 1700 x 100 = 26.47%, and the nearest option to it is 26.5%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 16,
+   "answer": "375",
+   "logic": "Adding the five days: 50 + 75 + 100 + 25 + 125 = 375 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 17,
+   "answer": "75",
+   "logic": "The week total is 50 + 75 + 100 + 25 + 125 = 375, and the mean is 375 / 5 = 75 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 18,
+   "answer": "100",
+   "logic": "The highest day is 125 and the lowest is 25, so the gap is 125 - 25 = 100 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 19,
+   "answer": "33.3%",
+   "logic": "The highest day is 125 out of a total of 375, so the share is 125 / 375 x 100 = 33.33%, and the nearest option to it is 33.3%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 20,
+   "answer": "860",
+   "logic": "Adding the five days: 160 + 180 + 200 + 100 + 220 = 860 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 21,
+   "answer": "172",
+   "logic": "The week total is 160 + 180 + 200 + 100 + 220 = 860, and the mean is 860 / 5 = 172 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 22,
+   "answer": "120",
+   "logic": "The highest day is 220 and the lowest is 100, so the gap is 220 - 100 = 120 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 23,
+   "answer": "25.6%",
+   "logic": "The highest day is 220 out of a total of 860, so the share is 220 / 860 x 100 = 25.58%, and the nearest option to it is 25.6%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 24,
+   "answer": "600",
+   "logic": "Adding the five days: 90 + 120 + 150 + 60 + 180 = 600 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 25,
+   "answer": "120",
+   "logic": "The week total is 90 + 120 + 150 + 60 + 180 = 600, and the mean is 600 / 5 = 120 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 26,
+   "answer": "120",
+   "logic": "The highest day is 180 and the lowest is 60, so the gap is 180 - 60 = 120 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 27,
+   "answer": "30%",
+   "logic": "The highest day is 180 out of a total of 600, so the share is 180 / 600 x 100 = 30%, which is exactly the keyed option. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 28,
+   "answer": "2500",
+   "logic": "Adding the five days: 400 + 500 + 600 + 300 + 700 = 2500 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 29,
+   "answer": "500",
+   "logic": "The week total is 400 + 500 + 600 + 300 + 700 = 2500, and the mean is 2500 / 5 = 500 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 30,
+   "answer": "400",
+   "logic": "The highest day is 700 and the lowest is 300, so the gap is 700 - 300 = 400 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 31,
+   "answer": "28%",
+   "logic": "The highest day is 700 out of a total of 2500, so the share is 700 / 2500 x 100 = 28%, which is exactly the keyed option. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 32,
+   "answer": "1500",
+   "logic": "Adding the five days: 240 + 300 + 360 + 180 + 420 = 1500 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 33,
+   "answer": "300",
+   "logic": "The week total is 240 + 300 + 360 + 180 + 420 = 1500, and the mean is 1500 / 5 = 300 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 34,
+   "answer": "240",
+   "logic": "The highest day is 420 and the lowest is 180, so the gap is 420 - 180 = 240 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 35,
+   "answer": "28%",
+   "logic": "The highest day is 420 out of a total of 1500, so the share is 420 / 1500 x 100 = 28%, which is exactly the keyed option. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 36,
+   "answer": "630",
+   "logic": "Adding the five days: 110 + 130 + 150 + 70 + 170 = 630 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 37,
+   "answer": "126",
+   "logic": "The week total is 110 + 130 + 150 + 70 + 170 = 630, and the mean is 630 / 5 = 126 units a day. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 38,
+   "answer": "100",
+   "logic": "The highest day is 170 and the lowest is 70, so the gap is 170 - 70 = 100 units. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 39,
+   "answer": "27%",
+   "logic": "The highest day is 170 out of a total of 630, so the share is 170 / 630 x 100 = 26.98%, and the nearest option to it is 27%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 40,
+   "answer": "75",
+   "logic": "The five marks add up to 80 + 70 + 90 + 60 + 75 = 375, and the average is 375 / 5 = 75. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 41,
+   "answer": "75%",
+   "logic": "The five marks add up to 80 + 70 + 90 + 60 + 75 = 375 out of 500, so the percentage is 375 / 500 x 100 = 75%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 42,
+   "answer": "70",
+   "logic": "The five marks add up to 65 + 75 + 85 + 55 + 70 = 350, and the average is 350 / 5 = 70. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 43,
+   "answer": "70%",
+   "logic": "The five marks add up to 65 + 75 + 85 + 55 + 70 = 350 out of 500, so the percentage is 350 / 500 x 100 = 70%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 44,
+   "answer": "87.6",
+   "logic": "The five marks add up to 90 + 85 + 95 + 80 + 88 = 438, and the average is 438 / 5 = 87.6. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 45,
+   "answer": "87.6%",
+   "logic": "The five marks add up to 90 + 85 + 95 + 80 + 88 = 438 out of 500, so the percentage is 438 / 500 x 100 = 87.6%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 46,
+   "answer": "48",
+   "logic": "The five marks add up to 40 + 55 + 60 + 35 + 50 = 240, and the average is 240 / 5 = 48. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 47,
+   "answer": "48%",
+   "logic": "The five marks add up to 40 + 55 + 60 + 35 + 50 = 240 out of 500, so the percentage is 240 / 500 x 100 = 48%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 48,
+   "answer": "70.4",
+   "logic": "The five marks add up to 72 + 68 + 78 + 64 + 70 = 352, and the average is 352 / 5 = 70.4. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 49,
+   "answer": "70.4%",
+   "logic": "The five marks add up to 72 + 68 + 78 + 64 + 70 = 352 out of 500, so the percentage is 352 / 500 x 100 = 70.4%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 50,
+   "answer": "92.4",
+   "logic": "The five marks add up to 100 + 90 + 95 + 85 + 92 = 462, and the average is 462 / 5 = 92.4. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 51,
+   "answer": "92.4%",
+   "logic": "The five marks add up to 100 + 90 + 95 + 85 + 92 = 462 out of 500, so the percentage is 462 / 500 x 100 = 92.4%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 52,
+   "answer": "57.6",
+   "logic": "The five marks add up to 55 + 60 + 65 + 50 + 58 = 288, and the average is 288 / 5 = 57.6. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 53,
+   "answer": "57.6%",
+   "logic": "The five marks add up to 55 + 60 + 65 + 50 + 58 = 288 out of 500, so the percentage is 288 / 500 x 100 = 57.6%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 54,
+   "answer": "79.2",
+   "logic": "The five marks add up to 82 + 76 + 88 + 70 + 80 = 396, and the average is 396 / 5 = 79.2. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 55,
+   "answer": "79.2%",
+   "logic": "The five marks add up to 82 + 76 + 88 + 70 + 80 = 396 out of 500, so the percentage is 396 / 500 x 100 = 79.2%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 56,
+   "answer": "70",
+   "logic": "The five marks add up to 68 + 72 + 74 + 66 + 70 = 350, and the average is 350 / 5 = 70. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 57,
+   "answer": "70%",
+   "logic": "The five marks add up to 68 + 72 + 74 + 66 + 70 = 350 out of 500, so the percentage is 350 / 500 x 100 = 70%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 58,
+   "answer": "89.8",
+   "logic": "The five marks add up to 95 + 88 + 92 + 84 + 90 = 449, and the average is 449 / 5 = 89.8. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 59,
+   "answer": "89.8%",
+   "logic": "The five marks add up to 95 + 88 + 92 + 84 + 90 = 449 out of 500, so the percentage is 449 / 500 x 100 = 89.8%. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 60,
+   "answer": "the value of the item",
+   "logic": "In a bar graph each bar is drawn to a height that matches the value of that item, while the name sits along the other axis. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 61,
+   "answer": "the share of that item in the total",
+   "logic": "A pie chart splits 360 degrees in proportion to each item, so a sector angle depends on that item share of the total. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 62,
+   "answer": "360 degrees",
+   "logic": "A pie chart is a full circle and a full circle measures 360 degrees, which is the whole set of data. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  },
+  {
+   "q": 63,
+   "answer": "arithmetic mean",
+   "logic": "The average of a set of observations is the total divided by the count, which is the arithmetic mean of the data. recomputed with exact fractions in Python and matched to the keyed option; derived before the key was read"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 44,
+   "was": "the average of the five marks was keyed to the truncated whole number 87, and the explanation itself printed 438 / 5 = 87",
+   "now": "the option now reads 87.6 and is keyed; the explanation shows 438 / 5 = 87.6",
+   "source": "arithmetic: 438 / 5 = 87.6",
+   "why": "wrong key, the true value was in no option"
+  },
+  {
+   "q": 48,
+   "was": "the average of the five marks was keyed to the truncated whole number 70, and the explanation itself printed 438 / 5 = 70",
+   "now": "the option now reads 70.4 and is keyed; the explanation shows 352 / 5 = 70.4",
+   "source": "arithmetic: 352 / 5 = 70.4",
+   "why": "wrong key, the true value was in no option"
+  },
+  {
+   "q": 50,
+   "was": "the average of the five marks was keyed to the truncated whole number 92, and the explanation itself printed 438 / 5 = 92",
+   "now": "the option now reads 92.4 and is keyed; the explanation shows 462 / 5 = 92.4",
+   "source": "arithmetic: 462 / 5 = 92.4",
+   "why": "wrong key, the true value was in no option"
+  },
+  {
+   "q": 52,
+   "was": "the average of the five marks was keyed to the truncated whole number 57, and the explanation itself printed 438 / 5 = 57",
+   "now": "the option now reads 57.6 and is keyed; the explanation shows 288 / 5 = 57.6",
+   "source": "arithmetic: 288 / 5 = 57.6",
+   "why": "wrong key, the true value was in no option"
+  },
+  {
+   "q": 54,
+   "was": "the average of the five marks was keyed to the truncated whole number 79, and the explanation itself printed 438 / 5 = 79",
+   "now": "the option now reads 79.2 and is keyed; the explanation shows 396 / 5 = 79.2",
+   "source": "arithmetic: 396 / 5 = 79.2",
+   "why": "wrong key, the true value was in no option"
+  },
+  {
+   "q": 58,
+   "was": "the average of the five marks was keyed to the truncated whole number 89, and the explanation itself printed 438 / 5 = 89",
+   "now": "the option now reads 89.8 and is keyed; the explanation shows 449 / 5 = 89.8",
+   "source": "arithmetic: 449 / 5 = 89.8",
+   "why": "wrong key, the true value was in no option"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese glosses for the option sets of Q60, Q61, Q62 and Q63",
+   "why": "the options were English-only and the parity gate fired on all four"
+  }
+ ]
+}

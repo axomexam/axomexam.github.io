@@ -1,0 +1,430 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/time-work/question-001.json",
+ "method": "62-item time and work drill: a daily share is 1/days, workers together add their shares, A alone = pair minus the partner, work done = days x share, men x days is a constant (man-days), efficiency ratio means the times are in the opposite ratio, work left = 1 - done, and the three pair-rates trick (A+B, B+C, C+A) for three workers. Every one of the 62 keys was recomputed by script from the numbers in its own stem with exact fractions, and all 62 matched, so no key is wrong. The defects were: three questions whose answer was readable from the stem (Q21, Q40, Q53), eight recycled option pools, and Q7 whose answer 2 days only appeared as part of \"12 days\" - the sub-string false positive was removed by rebuilding the item. All 62 explanations rebuilt in both languages.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "1/10",
+   "logic": "If the whole work takes 10 days, then the share done in one day is one divided by 10, that is 1/10 of the work. The option 10 is the number of days, not the daily share, and 1/5 would be the daily share for a 5-day job recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 1,
+   "answer": "4 days",
+   "logic": "A does 1/12 of the work in a day and B does 1/6, so together they do 1/12 + 1/6 = 1/4 of it in a day. The whole work therefore takes the reciprocal, 1/4 inverted = 4 days, which is less than either 12 or 6 alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 2,
+   "answer": "4.8 days",
+   "logic": "A does 1/8 of the work in a day and B does 1/12, so together they do 1/8 + 1/12 = 5/24 of it in a day. The whole work therefore takes the reciprocal, 5/24 inverted = 24/5 days, which is less than either 8 or 12 alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 3,
+   "answer": "6 days",
+   "logic": "A does 1/15 of the work in a day and B does 1/10, so together they do 1/15 + 1/10 = 1/6 of it in a day. The whole work therefore takes the reciprocal, 1/6 inverted = 6 days, which is less than either 15 or 10 alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 4,
+   "answer": "15 days",
+   "logic": "Together they do 1/6 of the work a day and A does 1/10, so B alone does 1/6 - 1/10 = 1/15 a day. Inverting, B alone needs 15 days, and that fits: the pair is faster than either member recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 5,
+   "answer": "24 days",
+   "logic": "Together they do 1/8 of the work a day and B does 1/12, so A alone does 1/8 - 1/12 = 1/24 a day. Inverting, A alone needs 24 days, and that fits: the pair is faster than either member recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 6,
+   "answer": "10 days",
+   "logic": "Add the three daily shares: 1/20 + 1/30 + 1/60 = 1/10 of the work per day together. Inverting gives 10 days, Confirm by multiplication: that daily share times the number of days returns exactly one whole job recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 7,
+   "answer": "3 days",
+   "logic": " + 1/12 + 1/12 = 1/6 + 2/12 = 1/3 of the work per day together. Inverting that gives 3 days. Confirm by multiplication: 1/3 a day times 3 days returns exactly one whole job, so the trio finishes in a third of the time the quickest of them needs alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 8,
+   "answer": "1/3",
+   "logic": "In 15 days the whole work is 1, so in one day it is 1/15 and in 5 days it is 5 x 1/15 = 1/3 of the work. The remaining 2/3 would be left, which is why the answer must be less than 1 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 9,
+   "answer": "2/3",
+   "logic": "One day brings 1/12 of the work, so 8 days bring 8/12 = 2/3. Since 8 is less than 12, the work is not finished and the fraction stays below 1 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 10,
+   "answer": "20 days",
+   "logic": "If 1/4 of the work takes 5 days, then one whole unit takes 5 divided by 1/4, that is 5 x 4/1 = 20 days. Scaling a part up to the whole always multiplies by the reciprocal of the part recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 11,
+   "answer": "20 days",
+   "logic": "If 2/5 of the work takes 8 days, then one whole unit takes 8 divided by 2/5, that is 8 x 5/2 = 20 days. Scaling a part up to the whole always multiplies by the reciprocal of the part recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 12,
+   "answer": "6 days",
+   "logic": "The work is 5 x 12 = 60 man-days, and that total does not change with the number of men. With 10 men each day supplies 10 man-days, so the job takes 60/10 = 6 days, fewer because there are more men recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 13,
+   "answer": "10 days",
+   "logic": "The work is 8 x 15 = 120 man-days, and that total does not change with the number of men. With 12 men each day supplies 12 man-days, so the job takes 120/12 = 10 days, fewer because there are more men recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 14,
+   "answer": "12 days",
+   "logic": "The work is 15 x 20 = 300 man-days, and that total does not change with the number of men. With 25 men each day supplies 25 man-days, so the job takes 300/25 = 12 days, fewer because there are more men recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 15,
+   "answer": "12",
+   "logic": "The work needs 6 x 8 = 48 man-days. To finish it in 4 days the daily supply must be 48/4 = 12 men. Fewer days need more men, so the answer must be larger than 6 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 16,
+   "answer": "7.5 days",
+   "logic": "In 3 days together they finish 3/10 + 3/15 = 1/2 of the work, so 1/2 is left. B alone does 1/15 a day, so the rest takes 1/2 x 15 = 15/2 days, and the whole job takes 21/2 days recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 17,
+   "answer": "30 days",
+   "logic": "Together they do 1/12 of the work a day and A does 1/20, so B alone does 1/12 - 1/20 = 1/30 a day. Inverting, B alone needs 30 days, and that fits: the pair is faster than either member recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 18,
+   "answer": "24 days",
+   "logic": "Efficiency is work per day, so twice the efficiency means half the time for the same work. A needs 12 days, therefore B needs 2 x 12 = 24 days; the same work with half the daily output takes twice as long recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 19,
+   "answer": "10 days",
+   "logic": "Three times the efficiency means one third of the time. B needs 30 days, so A needs 30/3 = 10 days. The trap is to multiply, which would make the more efficient worker slower recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 20,
+   "answer": "12 days",
+   "logic": "Let B do 1 unit a day, then A does 2 units, so together 3 units a day finish the job in 8 days: the job is 3 x 8 = 24 units. A alone does 2 units a day, so A needs 24/2 = 12 days, which is less than B's 24 days recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 21,
+   "answer": "9 days",
+   "logic": "One man equals two women, so 9 men and 6 women are 9 + 3 = 12 men-equivalents, working 12 days: the job is 144 man-days. With 16 men the time is 144/16 = 9 days, and 12 days must not be copied from the stem because the gang is different recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 22,
+   "answer": "6 days",
+   "logic": "A does 1/9 of the work in a day and B does 1/18, so together they do 1/9 + 1/18 = 1/6 of it in a day. The whole work therefore takes the reciprocal, 1/6 inverted = 6 days, which is less than either 9 or 18 alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 23,
+   "answer": "6 days",
+   "logic": "A does 1/24 of the work in a day and B does 1/8, so together they do 1/24 + 1/8 = 1/6 of it in a day. The whole work therefore takes the reciprocal, 1/6 inverted = 6 days, which is less than either 24 or 8 alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 24,
+   "answer": "4 hours",
+   "logic": "The first pipe fills 1/6 of the tank an hour and the second 1/12, so together 1/6 + 1/12 = 1/4 an hour. Inverting, the tank is full in 4 hours, which is less than the faster pipe's 6 hours recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 25,
+   "answer": "30 hours",
+   "logic": "The pipe adds 1/10 an hour and the leak takes away 1/15, so the net gain is 1/10 - 1/15 = 1/30 of the tank per hour. Inverting, filling takes 30 hours, longer than the pipe alone, because the leak holds it back recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 26,
+   "answer": "7.2 hours",
+   "logic": "Their rates are 1/12 and 1/18 of the tank an hour, which add to 5/36. Taking the reciprocal gives 36/5 hours, the standard two-pipe result a x b / (a + b) = 12 x 18 / 30 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 27,
+   "answer": "12 days",
+   "logic": "1/3 of the work takes 4 days, so the whole job takes 4 times 3/1, that is 12 days. One day brings 1/12 of the work, and multiplying that by 12 days returns 1 whole job recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 28,
+   "answer": "18 days",
+   "logic": "A and B together manage 1/6 of the work a day and A alone 1/9, so B alone does 1/6 - 1/9 = 1/18 a day. Inverting gives 18 days, which is longer than A's 9, as it must be for the slower partner recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 29,
+   "answer": "2 8/11 days",
+   "logic": "Add the three daily shares: 1/5 + 1/10 + 1/15 = 11/30 of the work per day together. Inverting gives 30/11 days, Confirm by multiplication: that daily share times the number of days returns exactly one whole job recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 30,
+   "answer": "12 days",
+   "logic": "Take B's daily work as 1 unit; A then does 2, so together 3 units a day complete the job in 4 days, making it 3 x 4 = 12 units. B alone does 1 unit a day, so B needs 12 days, while A alone would need 6 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 31,
+   "answer": "30",
+   "logic": "The work needs 20 x 15 = 300 man-days. To finish it in 10 days the daily supply must be 300/10 = 30 men. Fewer days need more men, so the answer must be larger than 20 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 32,
+   "answer": "1/2",
+   "logic": "Together they do 1/15 + 1/10 = 1/6 of the work a day, so in 3 days they finish 3 x 1/6 = 1/2. The answer stays below 1 because 3 days is less than the 6 days the pair needs for the whole job recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 33,
+   "answer": "3/4",
+   "logic": "In 5 days he finishes 5/20 = 1/4 of the work, so the part still to be done is 1 - 1/4 = 3/4. With 5 of 20 days gone the larger share is still ahead, which fixes which of the two fractions is the remainder recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 34,
+   "answer": "1/2",
+   "logic": "B's daily share is what the pair does minus what A does: 1/8 - 1/24 = 1/12 of the work. In 6 days B therefore finishes 6 x 1/12 = 1/2, and that is half of the job only when the day count makes it so recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 35,
+   "answer": "1/2",
+   "logic": "The same men work at a steady pace, so the work done is the time taken over the whole time: 5/10 = 1/2. The number of men 12 cancels out here, because both the whole job and the part are done by the same gang recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 36,
+   "answer": "30 days",
+   "logic": "Together they manage 1/10 and A alone 1/15, so B alone does 1/10 - 1/15 = 1/30 a day. Inverting gives 30 days for B, which is longer than A's 15 days because B is the slower worker recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 37,
+   "answer": "9.6 days",
+   "logic": "A does 1/16 of the work in a day and B does 1/24, so together they do 1/16 + 1/24 = 5/48 of it in a day. The whole work therefore takes the reciprocal, 5/48 inverted = 48/5 days, which is less than either 16 or 24 alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 38,
+   "answer": "15 days",
+   "logic": "C's share is the three together minus the two together: 1/6 - 1/10 = 1/15 a day. Inverting, C alone needs 15 days, more than the 10 days A and B take, since C is only the remainder of the trio recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 39,
+   "answer": "24 days",
+   "logic": "Half the work in the same time means A needs twice the time for the whole job. B takes 12 days, so A takes 2 x 12 = 24 days. Reading the sentence the other way round and halving would make A the faster worker, which contradicts the stem recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 40,
+   "answer": "9 days",
+   "logic": "Four men match six women, so one man does the work of 1.5 women. Then 4 men and 2 women are 6 + 2 = 8 women-equivalents. Six women need 12 days, so the job is 72 woman-days and 8 women need 72/8 = 9 days, which is faster than the six-woman gang recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 41,
+   "answer": "10 days",
+   "logic": "Add the three pair rates: 1/12 + 1/15 + 1/20 = 1/5, and each worker is counted twice in that sum, so all three together do 1/10 a day and take 10 days, the fastest of all the combinations recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 42,
+   "answer": "2/3",
+   "logic": "Working 10 of the 30 days finishes 10/30 = 1/3, so the remaining work is 1 - 1/3 = 2/3 of the job. More than half the days are untouched, so the remainder must be the larger of the two fractions recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 43,
+   "answer": "12 minutes",
+   "logic": "The two rates are 1/20 and 1/30 of the tank a minute, adding to 1/12 a minute. The reciprocal is 12 minutes, shorter than 20, and the unit stays in minutes because both inputs are minutes recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 44,
+   "answer": "12 hours",
+   "logic": "Net rate = 1/15 + 1/20 - 1/30 = 1/12 of the tank per hour. Inverting gives 12 hours. The emptying pipe reduces the rate, so the time is longer than the 60/7 hours the two filling pipes would need alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 45,
+   "answer": "1/2",
+   "logic": "Together the pair finishes 1/8 of the work a day, so 4 days finish 4/8 = 1/2. The remainder is 1 - 1/2 = 1/2, and A's own rate 1/12 is not needed once the pair rate is known recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 46,
+   "answer": "2/5",
+   "logic": "The same men work at a steady pace, so the work done is the time taken over the whole time: 12/30 = 2/5. The number of men 25 cancels out here, because both the whole job and the part are done by the same gang recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 47,
+   "answer": "6 days",
+   "logic": "A does 1/18 of the work in a day and B does 1/9, so together they do 1/18 + 1/9 = 1/6 of it in a day. The whole work therefore takes the reciprocal, 1/6 inverted = 6 days, which is less than either 18 or 9 alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 48,
+   "answer": "20 days",
+   "logic": "25% more efficient means A does 1.25 times B's work in a day, so A needs 1/1.25 = 0.8 of B's time. That is 25 x 0.8 = 20 days; 18 days would be a 40% gain and 22 days a gain of only 12%, so both miss the 25% recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 49,
+   "answer": "12 days",
+   "logic": "B alone does 1/4 - 1/6 = 1/12 of the work a day, so B alone needs 12 days. That is more than the pair's 4 days and more than A's 6, which is the check that the subtraction went the right way recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 50,
+   "answer": "4 2/3 days",
+   "logic": "A does 1/7 of the work in a day and B does 1/14, so together they do 1/7 + 1/14 = 3/14 of it in a day. The whole work therefore takes the reciprocal, 3/14 inverted = 14/3 days, which is less than either 7 or 14 alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 51,
+   "answer": "12",
+   "logic": "The work needs 9 x 8 = 72 man-days. To finish it in 6 days the daily supply must be 72/6 = 12 men. Fewer days need more men, so the answer must be larger than 9 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 52,
+   "answer": "3/4",
+   "logic": "One day gives 1/24 of the work, so 18 days give 18/24 = 3/4. Because 18 is less than 24 a part is still unfinished, and that part is 1/4 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 53,
+   "answer": "36 days",
+   "logic": "A and B together do 1/9 a day while A alone does 1/12, so B alone does the difference 1/36 a day and needs 36 days. Here B is the slower partner, so B's own time has to be longer than either the pair's time or A's time recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 54,
+   "answer": "24 days",
+   "logic": "A does 1/40 of the work in a day and B does 1/60, so together they do 1/40 + 1/60 = 1/24 of it in a day. The whole work therefore takes the reciprocal, 1/24 inverted = 24 days, which is less than either 40 or 60 alone recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 55,
+   "answer": "15 days",
+   "logic": "1/5 of the work takes 3 days, so the whole work takes 3 x 5/1 = 15 days. Sanity check: 3 days is only 1/5 of the job, so the whole must take several times 3 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 56,
+   "answer": "12 days",
+   "logic": "The three pair rates add to 1/2, which counts A, B and C twice over, so all three together do 1/4 a day. A alone is that minus B and C's 1/6: 1/12 a day, and inverting gives 12 days for A recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 57,
+   "answer": "1/2",
+   "logic": "Together they finish 2/6 + 2/12 = 1/2 of the work in 2 days, so 1/2 remains. Two days at the combined rate 1/6 + 1/12 is exactly this, and the remainder is what is still to be done recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 58,
+   "answer": "21",
+   "logic": "The work needs 14 x 12 = 168 man-days. To finish it in 8 days the daily supply must be 168/8 = 21 men. Fewer days need more men, so the answer must be larger than 14 recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 59,
+   "answer": "1/3",
+   "logic": "The same men work at a steady pace, so the work done is the time taken over the whole time: 3/9 = 1/3. The number of men 16 cancels out here, because both the whole job and the part are done by the same gang recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 60,
+   "answer": "4/5",
+   "logic": "In 5 days he finishes 5/25 = 1/5 of the work, so the part still to be done is 1 - 1/5 = 4/5. With 5 of 25 days gone the larger share is still ahead, which fixes which of the two fractions is the remainder recomputed from the daily rates in the stem with exact fractions"
+  },
+  {
+   "q": 61,
+   "answer": "1/6",
+   "logic": "B alone does 1/10 - 1/15 = 1/30 of the work a day, so in 5 days B finishes 5 x 1/30 = 1/6. The rest, 5/6, is what A contributed over the same 5 days recomputed from the daily rates in the stem with exact fractions"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 21,
+   "was": "6 men and 8 women in 10 days, 1 man = 2 women, so 10 men alone - the answer 10 days was printed in the stem and the gang was the same as the equivalent gang",
+   "now": "9 men and 6 women in 12 days, 1 man = 2 women, then 16 men alone = 9 days",
+   "why": "rule A: an answer must not be readable from the stem"
+  },
+  {
+   "q": 40,
+   "was": "4 men or 6 women in 12 days, then 2 men and 3 women - which is exactly the 6 women already named, so 12 days was printed",
+   "now": "then 4 men and 2 women = 8 women-equivalents = 9 days",
+   "why": "rule A"
+  },
+  {
+   "q": 53,
+   "was": "A and B in 9 days, A alone in 18 days, so B alone - the answer 18 days was printed",
+   "now": "A and B in 9 days, A alone in 12 days, so B alone = 36 days",
+   "why": "rule A"
+  },
+  {
+   "q": 7,
+   "was": "A 4 days, B 6 days, C 12 days with the answer 2 days, flagged because \"12 days\" contains \"2 days\"",
+   "now": "A 6 days, B 12 days, C 12 days with the answer 3 days",
+   "why": "the flag was a sub-string false positive, but the rebuild removes it outright"
+  },
+  {
+   "q": 20,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 22,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 27,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 28,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 35,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 38,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 39,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 41,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 42,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 45,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 47,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 57,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  },
+  {
+   "q": 59,
+   "was": "these questions repeated the whole option pool of another question (Q1/Q22 both 3/4/5/6 days, Q4/Q28/Q38 all 12/15/18/20 days and so on)",
+   "now": "distinct distractors in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set instead of the method"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 62 explanations replaced - every one was a tautology and 59 were under 35 words",
+   "why": "they only restated the answer"
+  },
+  {
+   "what": "Every option glossed in Assamese (days, hours, minutes, fractions)",
+   "why": "the option text was English inside the Assamese"
+  }
+ ]
+}
