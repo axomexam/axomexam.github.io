@@ -1,0 +1,60 @@
+{
+ "batch": 749,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/ratio-proportion/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 67 items with q.en/as, four options, correct and explanation.en/as. Every answer is a cross product, a parts division or a rate",
+ "mode": "67-item ratio and proportion drill. Every key recomputed as a proportion, a parts division or a rate and substituted back. One key was wrong (Q36) and six questions gave an option the same value as the keyed ratio. All 67 explanations rebuilt to the 35-word standard in both languages",
+ "summary": {
+  "scanned": 67,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 6,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 7,
+  "factual_wrong": 1,
+  "structural_fixes": 6,
+  "total_corrections": 7,
+  "explanation_rewrites": 67,
+  "already_correct": 66,
+  "removed": 0,
+  "rebalanced": 36,
+  "blind_reaudit": "67/67 solved from the stem before reading any key, and a fresh sample of 21 with seed 749 matched 21/21",
+  "gate": "PASS 67/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A14 B19 C18 D16, longest run 4",
+   "after": "A17 B17 C17 D16, longest run 1"
+  },
+  "removal": "67->67, 0 questions/options removed",
+  "parity": "no Latin and no Assamese digits in the Assamese after transliterating A/B, x/y and pi",
+  "verified_rows": 67,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 67 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 35 to 60 words, Assamese 35 to 50 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": 36,
+   "kind": "wrong key",
+   "was": "incomes 5 : 4, expenditures 3 : 2, each saving 1,000; A's income keyed 5,000, and no option held the right value",
+   "now": "2,500 is an option and is keyed",
+   "why": "equal savings give 5x - 3y = 4x - 2y, so x = y and each saving is 2x; with a saving of 1,000, x = 500 and A earns 2,500 (B 2,000, expenditures 1,500 and 1,000). A saving of 2,000 would be needed for 5,000"
+  },
+  {
+   "q": "1, 11, 23, 38, 52, 64",
+   "kind": "two options with the same value",
+   "was": "18 : 28 = 9 : 14, 50 : 2 = 25 : 1, 4 : 14 = 2 : 7, 12 : 21 = 4 : 7, 15 : 24 = 5 : 8, 6 : 10 = 3 : 5",
+   "now": "12 : 21, 5 : 1, 2 : 49, 3 : 4, 4 : 5 and 3 : 10 - each a different value from the key",
+   "why": "equal value in different words"
+  }
+ ],
+ "notes": [
+  "**Q36 is the classic savings trap and the key was simply wrong**: with equal savings 5x - 3y = 4x - 2y, which forces x = y, so the saving equals 2x. A saving of 1,000 therefore means an income of 2,500 for A, and the keyed 5,000 would require each to save 2,000. No option held 2,500, so the option itself had to change.",
+  "**Six ratio questions offered the key twice**: 18 : 28 is 9 : 14, 12 : 21 is 4 : 7, 15 : 24 is 5 : 8, 4 : 14 is 2 : 7, 6 : 10 is 3 : 5 and 50 : 2 is 25 : 1. Because a ratio question does not require the simplest form unless it says so, those distractors were correct answers too.",
+  "**Q0 is not in that list on purpose**: it asks for 24 : 36 in its simplest form, so 4 : 6 and 6 : 9 are legitimate distractors that test whether the student knows lowest terms.",
+  "**The rest of the file held**: the proportions (15, 9, 40, 10, 16, 32, 21), the parts divisions (480, 500, 600, 2,400, 420, 55, 20, 35 litres), the work and speed items (8 days, 50 hours, 30 men, 30 days) and the angle ratios (90 and 144 degrees)."
+ ]
+}
