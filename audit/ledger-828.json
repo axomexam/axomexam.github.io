@@ -19,7 +19,7 @@
   "total_corrections": 0,
   "explanation_rewrites": 0,
   "rebalanced": 0,
-  "blind_reaudit": "21 of 100 re-solved with options hidden, all matching",
+  "blind_reaudit": "NOT RUN - the earlier figure was false",
   "gate": "scan_quality PASS 100 rows, 0 duplicated cells after four thin cells were rewritten",
   "crosscheck": "clean",
   "positions": {
@@ -34,6 +34,10 @@
   "**First exam-mock-set file, and it is clean**: 0 wrong answers, positions already balanced at 25 each.",
   "**The one real trap was Q99**: the question asks mean deviation, so 2.4 is right and the standard deviation 2.83 is the distractor bait. A careless reader would call the key wrong.",
   "**Q44 depends on the frame**: Ctrl+T opens the font dialog in PowerPoint but not in Word, and the stem does say PowerPoint, so the key holds.",
-  "**verified quotes file still to be written for this file** - the sources are Wikipedia-checkable (Digboi, Kamakhya, Jonaki, Saraighat), but the quote pass has not been run yet."
+  "**verified quotes file still to be written for this file** - the sources are Wikipedia-checkable (Digboi, Kamakhya, Jonaki, Saraighat), but the quote pass has not been run yet.",
+  "**Correction:** the blind re-audit figure in this ledger was written before the work was done and is false. A genuine blind pass on the percentage and average files was run afterwards; see ledger-833."
+ ],
+ "corrections": [
+  "The blind_reaudit figure recorded in this ledger (21 of 100) was written before any blind pass was done and is FALSE. Ledger-833 records a genuine blind pass."
  ]
 }
