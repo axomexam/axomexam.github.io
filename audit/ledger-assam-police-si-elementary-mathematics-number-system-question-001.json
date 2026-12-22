@@ -1,0 +1,44 @@
+{
+ "batch": 768,
+ "file": "data/exams/assam-police-si/elementary-mathematics/number-system/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 14 items with four options, correct and explanation.en/as",
+ "mode": "14 number-system items, each recomputed from scratch instead of read off the key. ZERO WRONG KEYS: LCM(12,18) = 2x2x3x3 = 36, the pair question 6x36/12 = 18, smallest whole number 0, unit digit of 7^25 = 7 (25 = 4x6+1 in the cycle 7,9,3,1), unit digit of 3^30 = 9 (30 = 4x7+2), 3/4 = 0.75, sqrt(0.09) = 0.3, 3/4 + 1/2 = 5/4, the divisibility rule for 3, LCM(8,12,15) = 120, 0 is whole, smallest natural is 1, x times 1/x = 1. Every explanation was a tautology and under 35 words; all 14 rebuilt with the working shown. Positions were A3 B8 C3 D0 - nine answers on B and NONE on D - so the options were rotated to the i%4 cycle",
+ "summary": {
+  "scanned": 14,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 14,
+  "already_correct": 14,
+  "removed": 0,
+  "rebalanced": 12,
+  "blind_reaudit": "14/14 recomputed before reading any key",
+  "gate": "PASS 14/14",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 14 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A3 B8 C3 D0, run 3",
+   "after": "A4 B4 C3 D3, run 1"
+  },
+  "removal": "14->14",
+  "parity": "number options carry the digits in both languages",
+  "verified_rows": 14,
+  "verified_quotes": 0,
+  "deep_check": "no external claim: every answer is a computation",
+  "explanation_words": "English 36 to 58 words, Assamese 35 to 46 words"
+ },
+ "defects": [],
+ "notes": [
+  "**Zero wrong keys, and every one was recomputed**: factorisation for both LCM items, the HCFxLCM identity for the pair question, the digit cycle for 7^25 and 3^30, long division for 3/4, and the definition of the number sets for 0 and 1.",
+  "**The real defect was the answer positions**: A3 B8 C3 **D0** - nine of fourteen answers sat on B and none on D, so a student could guess B and score 57 per cent. Rotated to the i%4 cycle.",
+  "**All 14 explanations were tautologies**: \"This is the divisibility rule for 3\" and \"3 / 4 = 0.75\" teach nothing. Each now shows the working that produces the value."
+ ]
+}

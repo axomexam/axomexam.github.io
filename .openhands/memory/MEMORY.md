@@ -13,3 +13,7 @@
   "local reasoning or standard reference" with the URL and quote in `logic`.
 - `audit_file.py` tautology gate: fires only when `norm(answer)` is inside `norm(explanation)` AND
   the explanation is under 100 chars. Lengthening past 100 clears it while still naming the answer.
+
+## Session 2026-12-22
+- Batches 764-767 pushed as PR #133, squash `f80bfa1f`, record `fcc6d4b4`.
+- Token quirk above.

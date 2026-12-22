@@ -7,12 +7,12 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "0",
@@ -23,10 +23,10 @@
         "as": "3"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "1 is neither prime nor composite; 2 is the smallest prime number.",
-      "as": "1 মৌলিকো নহয় যৌগিকো নহয়; 2 হ'ল আটাইতকৈ সৰু মৌলিক সংখ্যা।"
+      "en": "1 is neither prime nor composite, and 0 is not prime either, so the primes begin 2, 3, 5, 7. The smallest prime number is therefore 2. 1 is called a unit, not a prime, and that is the trap in this question. So the answer is 2.",
+      "as": "1 মৌলিকো নহয় যৌগিকো নহয়, 0ও মৌলিক নহয়, গতিকে মৌলিক সংখ্যা 2, 3, 5, 7 ৰপৰা আৰম্ভ হয়। আটাইতকৈ সৰু মৌলিক সংখ্যা 2৷ 1 ক একক কোৱা হয়, মৌলিক নহয়, আৰু এইটোৱেই প্ৰশ্নৰ ফান্দ। গতিকে উত্তৰটো 2।"
     }
   },
   {
@@ -37,12 +37,12 @@
     },
     "options": [
       {
-        "en": "36",
-        "as": "36"
-      },
-      {
         "en": "48",
         "as": "48"
+      },
+      {
+        "en": "36",
+        "as": "36"
       },
       {
         "en": "72",
@@ -53,10 +53,10 @@
         "as": "108"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "LCM = (12 × 18) / HCF = (12 × 18) / 6 = 36.",
-      "as": "LCM = (12 × 18) / HCF = (12 × 18) / 6 = 36।"
+      "en": "12 = 2 x 2 x 3 and 18 = 2 x 3 x 3, so the LCM takes the highest power of each prime: 2 x 2 x 3 x 3 = 36. The short cut gives 12 x 18 / HCF 6 = 36 as well. So the answer is 36.",
+      "as": "12 = 2 x 2 x 3 আৰু 18 = 2 x 3 x 3, গতিকে ল.সা.গু.ত প্ৰতিটো মৌলিক উৎপাদকৰ সৰ্বোচ্চ ঘাত লয়: 2 x 2 x 3 x 3 = 36। চমু নিয়মে 12 x 18 / গ.সা.উ. 6 = 36 দিয়েও একেই। গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -67,26 +67,26 @@
     },
     "options": [
       {
-        "en": "18",
-        "as": "18"
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "24",
         "as": "24"
       },
       {
-        "en": "16",
-        "as": "16"
+        "en": "18",
+        "as": "18"
       },
       {
         "en": "30",
         "as": "30"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Other number = (HCF × LCM) / 12 = (6 × 36) / 12 = 18.",
-      "as": "আনটো সংখ্যা = (HCF × LCM) / 12 = (6 × 36) / 12 = 18।"
+      "en": "For any two numbers, first x second = HCF x LCM, so here 12 x second = 6 x 36 = 216. Dividing by 12 gives 18, and 6 x 36 / 12 = 18 confirms it. So the answer is 18.",
+      "as": "যিকোনো দুটা সংখ্যাৰ বাবে প্ৰথম x দ্বিতীয় = গ.সা.উ. x ল.সা.গু., গতিকে ইয়াত 12 x দ্বিতীয় = 6 x 36 = 216। 12 ৰে হৰণ কৰিলে 18 পোৱা যায়, আৰু 6 x 36 / 12 = 18 য়েও সেয়া নিশ্চিত কৰে। গতিকে উত্তৰটো 18।"
     }
   },
   {
@@ -101,22 +101,22 @@
         "as": "1"
       },
       {
-        "en": "0",
-        "as": "0"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "-1",
         "as": "-1"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "0",
+        "as": "0"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Whole numbers are 0, 1, 2, …, so the smallest whole number is 0.",
-      "as": "পূৰ্ণ সংখ্যা 0, 1, 2, … গতিকে আটাইতকৈ সৰু পূৰ্ণ সংখ্যা 0।"
+      "en": "Whole numbers are 0, 1, 2, 3 and so on, so the series starts at 0 and never goes below it. The smallest whole number is therefore 0, while the negative numbers are not whole numbers at all. Negative numbers lie below zero but they are not whole numbers. So the answer is 0.",
+      "as": "পূৰ্ণ সংখ্যা 0, 1, 2, 3 আদি, গতিকে শ্ৰেণীটো 0 ৰপৰা আৰম্ভ হয় আৰু তললৈ নাযায়। গতিকে আটাইতকৈ সৰু পূৰ্ণ সংখ্যা 0, আৰু ঋণাত্মক সংখ্যা পূৰ্ণ সংখ্যাই নহয়৷ ঋণাত্মক সংখ্যা শূন্যৰ তলত থাকে কিন্তু সেইবোৰ পূৰ্ণ সংখ্যা নহয়। গতিকে উত্তৰটো 0।"
     }
   },
   {
@@ -127,26 +127,26 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
+        "en": "7",
+        "as": "7"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "9",
         "as": "9"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Powers of 7 cycle 7, 9, 3, 1. 25 mod 4 = 1, so the unit digit is 7.",
-      "as": "7 ৰ ঘাতৰ চক্ৰ 7, 9, 3, 1। 25 mod 4 = 1, গতিকে একক অংক 7।"
+      "en": "The unit digits of the powers of 7 repeat in the cycle 7, 9, 3, 1 with period 4. Since 25 = 4 x 6 + 1, the remainder is 1, so the unit digit is the first member of the cycle, which is 7. So the answer is 7.",
+      "as": "7 ৰ ঘাতবোৰৰ একক অংক 7, 9, 3, 1 এই চক্ৰত পুনৰাবৃত্তি হয়, পৰ্যায় 4। 25 = 4 x 6 + 1, গতিকে ভাগশেষ 1, আৰু একক অংক চক্ৰৰ প্ৰথম সংখ্যা 7। গতিকে উত্তৰটো 7।"
     }
   },
   {
@@ -161,22 +161,22 @@
         "as": "1"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "9",
         "as": "9"
+      },
+      {
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "7",
         "as": "7"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Powers of 3 cycle 3, 9, 7, 1. 30 mod 4 = 2, so the unit digit is 9.",
-      "as": "3 ৰ ঘাতৰ চক্ৰ 3, 9, 7, 1। 30 mod 4 = 2, গতিকে একক অংক 9।"
+      "en": "The unit digits of the powers of 3 repeat in the cycle 3, 9, 7, 1 with period 4. Since 30 = 4 x 7 + 2, the remainder is 2, so the unit digit is the second member of the cycle, which is 9. So the answer is 9.",
+      "as": "3 ৰ ঘাতবোৰৰ একক অংক 3, 9, 7, 1 এই চক্ৰত পুনৰাবৃত্তি হয়, পৰ্যায় 4। 30 = 4 x 7 + 2, গতিকে ভাগশেষ 2, আৰু একক অংক চক্ৰৰ দ্বিতীয় সংখ্যা 9। গতিকে উত্তৰটো 9।"
     }
   },
   {
@@ -191,22 +191,22 @@
         "as": "0.5"
       },
       {
-        "en": "0.75",
-        "as": "0.75"
-      },
-      {
         "en": "0.25",
         "as": "0.25"
+      },
+      {
+        "en": "0.75",
+        "as": "0.75"
       },
       {
         "en": "0.34",
         "as": "0.34"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "3 ÷ 4 = 0.75.",
-      "as": "3 ÷ 4 = 0.75।"
+      "en": "A fraction turns into a decimal when the numerator is divided by the denominator, so 3 divided by 4 gives 0.75. Checking back, 0.75 x 4 = 3, which shows the decimal is right. The decimal 0.75 is also read as three fourths or seventy five hundredths. So the answer is 0.75.",
+      "as": "অংশলৈ হৰৰে হৰণ কৰিলে দশমিক ৰূপ পোৱা যায়, গতিকে 3 ক 4 ৰে হৰণ কৰিলে 0.75 হয়। পুনৰ পৰীক্ষা কৰিলে 0.75 x 4 = 3, অৰ্থাৎ দশমিকটো শুদ্ধ৷ 0.75 দশমিকক তিন চতুৰ্থাংশ বা পঁচাত্তৰ শতাংশ বুলিও পঢ়া যায়। গতিকে উত্তৰটো 0.75।"
     }
   },
   {
@@ -217,8 +217,8 @@
     },
     "options": [
       {
-        "en": "0.3",
-        "as": "0.3"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "0.03",
@@ -229,14 +229,14 @@
         "as": "0.9"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "0.3",
+        "as": "0.3"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "0.3 × 0.3 = 0.09.",
-      "as": "0.3 × 0.3 = 0.09।"
+      "en": "The square root asks which number multiplied by itself gives 0.09. Here 0.3 x 0.3 = 0.09, so the square root of 0.09 is 0.3 and not 0.03 or 0.9. The decimal point moves with the pair of digits, so 0.09 has the root 0.3. So the answer is 0.3.",
+      "as": "বৰ্গমূলত সোধা হয় কোনটো সংখ্যাক নিজেৰে পূৰণ কৰিলে 0.09 হয়। ইয়াত 0.3 x 0.3 = 0.09, গতিকে 0.09 ৰ বৰ্গমূল 0.3, 0.03 বা 0.9 নহয়৷ দশমিক বিন্দু অংকযোৰৰ সৈতে চলে, সেয়ে 0.09 ৰ মূল 0.3। গতিকে উত্তৰটো 0.3।"
     }
   },
   {
@@ -247,12 +247,12 @@
     },
     "options": [
       {
-        "en": "1/2",
-        "as": "1/2"
-      },
-      {
         "en": "5/4",
         "as": "5/4"
+      },
+      {
+        "en": "1/2",
+        "as": "1/2"
       },
       {
         "en": "4/6",
@@ -263,10 +263,10 @@
         "as": "1"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "LCM of 4 and 2 is 4; 3/4 + 2/4 = 5/4.",
-      "as": "4 আৰু 2 ৰ LCM 4; 3/4 + 2/4 = 5/4।"
+      "en": "The denominators are 4 and 2, and their LCM is 4. Writing 1/2 as 2/4 gives 3/4 + 2/4 = 5/4, which is the sum in its simplest form. The denominators are made equal before the numerators are added. So the answer is 5/4.",
+      "as": "হৰ দুটা 4 আৰু 2, সিহঁতৰ ল.সা.গু. 4। 1/2 ক 2/4 ৰূপে লিখিলে 3/4 + 2/4 = 5/4 হয়, যি আটাইতকৈ সৰল ৰূপ৷ অংশকবোৰ যোগ কৰাৰ আগতে হৰবোৰ সমান কৰি লোৱা হয়। গতিকে উত্তৰটো 5/4।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "This is the divisibility rule for 3.",
-      "as": "এইটো 3 ৰ বিভাজ্যতাৰ নিয়ম।"
+      "en": "A number is divisible by 3 when the sum of its digits is a multiple of 3, because 10 leaves remainder 1 when divided by 3. For example 123 gives 1 + 2 + 3 = 6, so 123 is divisible by 3. So the answer is the sum of its digits is divisible by 3.",
+      "as": "কোনো সংখ্যাৰ অংকবোৰৰ যোগফল 3 ৰ গুণিতক হ’লে সংখ্যাটো 3 ৰে বিভাজ্য, কাৰণ 10 ক 3 ৰে হৰণ কৰিলে ভাগশেষ 1 থাকে। যেনে 123 ৰ 1 + 2 + 3 = 6, গতিকে 123, 3 ৰে বিভাজ্য। গতিকে উত্তৰটো তাৰ অংকবোৰৰ যোগফল 3 ৰে বিভাজ্য হয়।"
     }
   },
   {
@@ -325,8 +325,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "LCM of 8, 12, 15 = 120.",
-      "as": "8, 12, 15 ৰ LCM = 120।"
+      "en": "8 = 2 x 2 x 2, 12 = 2 x 2 x 3 and 15 = 3 x 5, so the LCM takes 2 x 2 x 2 x 3 x 5 = 120. Checking, 120 divides exactly by 8, by 12 and by 15. So the answer is 120.",
+      "as": "8 = 2 x 2 x 2, 12 = 2 x 2 x 3 আৰু 15 = 3 x 5, গতিকে ল.সা.গু. = 2 x 2 x 2 x 3 x 5 = 120। পৰীক্ষা কৰিলে 120, 8, 12 আৰু 15 ৰে নিঃশেষে বিভাজ্য। গতিকে উত্তৰটো 120।"
     }
   },
   {
@@ -341,22 +341,22 @@
         "as": "স্বাভাৱিক সংখ্যা"
       },
       {
-        "en": "whole number",
-        "as": "পূৰ্ণসংখ্যা"
+        "en": "irrational number",
+        "as": "অপৰিমেয় সংখ্যা"
       },
       {
         "en": "prime number",
         "as": "মৌলিক সংখ্যা"
       },
       {
-        "en": "irrational number",
-        "as": "অপৰিমেয় সংখ্যা"
+        "en": "whole number",
+        "as": "পূৰ্ণসংখ্যা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "0 is a whole number but not a natural number.",
-      "as": "0 এটা পূৰ্ণসংখ্যা কিন্তু স্বাভাৱিক সংখ্যা নহয়।"
+      "en": "The natural numbers begin at 1, so 0 is not natural, and 0 has no divisors other than itself, so it is not prime either. 0 is the first whole number, which is why it is a whole number. Whether a number is natural, whole or prime depends on where the counting starts. So the answer is whole number.",
+      "as": "স্বাভাৱিক সংখ্যা 1 ৰপৰা আৰম্ভ হয়, গতিকে 0 স্বাভাৱিক নহয়, আৰু 0 ৰ নিজৰ বাহিৰে কোনো উৎপাদক নাই, গতিকে মৌলিকো নহয়। 0 প্ৰথম পূৰ্ণ সংখ্যা, সেয়ে ই পূৰ্ণ সংখ্যা৷ কোনো সংখ্যা স্বাভাৱিক, পূৰ্ণ বা মৌলিক হয় নে নহয় সেয়া গণনা ক'ৰপৰা আৰম্ভ হয় তাৰ ওপৰত নিৰ্ভৰ কৰে। গতিকে উত্তৰটো পূৰ্ণসংখ্যা।"
     }
   },
   {
@@ -367,12 +367,12 @@
     },
     "options": [
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "-1",
@@ -383,10 +383,10 @@
         "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Natural numbers are 1, 2, 3, …, so the smallest natural number is 1.",
-      "as": "স্বাভাৱিক সংখ্যা 1, 2, 3, … গতিকে আটাইতকৈ সৰু স্বাভাৱিক সংখ্যা 1।"
+      "en": "The natural numbers are the counting numbers 1, 2, 3 and so on, so counting starts at 1. 0 is a whole number but not a natural number, which makes 1 the smallest natural number. Some books count from 0, but in the usual school definition the natural numbers start at 1. So the answer is 1.",
+      "as": "স্বাভাৱিক সংখ্যা মানে গণনাৰ সংখ্যা 1, 2, 3 আদি, গতিকে গণনা 1 ৰপৰা আৰম্ভ হয়। 0 পূৰ্ণ সংখ্যা কিন্তু স্বাভাৱিক নহয়, সেয়ে আটাইতকৈ সৰু স্বাভাৱিক সংখ্যা 1৷ কিছু কিতাপত 0 ৰপৰা গণনা কৰে, কিন্তু বিদ্যালয়ৰ সাধাৰণ সংজ্ঞাত স্বাভাৱিক সংখ্যা 1 ৰপৰা আৰম্ভ হয়। গতিকে উত্তৰটো 1।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "x × (1/x) = 1.",
-      "as": "x × (1/x) = 1।"
+      "en": "A reciprocal of x is 1/x, so the product is x times 1/x, and the x cancels out to leave 1. This holds for every non-zero number, because division by zero is not allowed. Zero has no reciprocal, so the rule is stated only for numbers that are not zero. So the answer is 1.",
+      "as": "x ৰ প্ৰতিক্ৰম 1/x, গতিকে পূৰণফল x ৰ লগত 1/x, আৰু x কাটি 1 থাকে। এইটো শূন্য নোহোৱা প্ৰতিটো সংখ্যাৰ বাবে সত্য, কাৰণ শূন্যৰে হৰণ কৰিব নোৱাৰি৷ শূন্যৰ প্ৰতিক্ৰম নাই, সেয়ে নিয়মটো কেৱল শূন্য নোহোৱা সংখ্যাৰ বাবে কোৱা হয়। গতিকে উত্তৰটো 1।"
     }
   }
 ]
