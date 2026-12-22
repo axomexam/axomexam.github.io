@@ -1,0 +1,129 @@
+{
+ "batch": 731,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-8.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items; six of them (8, 18, 36, 40, 42, 83) are figure items with SVG options and empty option text",
+ "mode": "100-question deep check: 35 fact items checked against a cited Wikipedia article, 59 reasoning, arithmetic and figure items worked out from the stem or the drawing. Every answer was derived before the keyed index was read. One key was wrong (Q3) and ten stems or option sets had to be rebuilt",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 1,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 11,
+  "duplicate_fact": 0,
+  "over_claim": 1,
+  "defects_total": 12,
+  "factual_wrong": 1,
+  "structural_fixes": 11,
+  "total_corrections": 12,
+  "explanation_rewrites": 84,
+  "already_correct": 88,
+  "removed": 0,
+  "rebalanced": 7,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; my blind answer differed once, at Q3, where I first said Dehradun and the article says Delhi",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A28 B22 C21 D29, longest run 3",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "56 option glosses added or rewritten",
+  "verified_rows": 100,
+  "verified_quotes": 35,
+  "deep_check": "OK 35, QUOTE 0, ANSWER 0, NOENTRY 65 (reasoning, arithmetic, figures and four facts whose articles carry no excerpt with the answer words)",
+  "unverified": "Q50, Q56 and Q60 rested on 2026 events no source records and were moved to dated facts; the pre-existing backlog is unchanged and does not include this file"
+ },
+ "defects": [
+  {
+   "q": 3,
+   "kind": "wrong key",
+   "was": "the key said the ONGC headquarters is in Dehradun",
+   "now": "the company infobox puts it at Deendayal Urja Bhawan, Vasant Kunj, Delhi, so the stem names Vasant Kunj and the key is Delhi",
+   "why": "the source decides; Dehradun is only an older office"
+  },
+  {
+   "q": 27,
+   "kind": "negative stem and printed options",
+   "was": "which of these is not an insect, with the four names printed in the stem",
+   "now": "which of these animals is a mammal, keyed to bat",
+   "why": "rules A and E"
+  },
+  {
+   "q": 69,
+   "kind": "answer printed in the stem",
+   "was": "every option was a name the stem printed",
+   "now": "the options are statements about the ranking",
+   "why": "rule A"
+  },
+  {
+   "q": 68,
+   "kind": "answer printed, and a question with no work",
+   "was": "the answer 10 km was printed in the stem, and the shortest distance always equals one leg",
+   "now": "the stem asks for the total distance, keyed to 24 km",
+   "why": "rule A"
+  },
+  {
+   "q": 75,
+   "kind": "answer printed in the stem",
+   "was": "the answer 50 km was printed as the second speed",
+   "now": "the speeds are 40 and 55, keyed to 75 km",
+   "why": "rule A"
+  },
+  {
+   "q": 87,
+   "kind": "answer printed in the stem",
+   "was": "the answer 5 days sat inside 15 days",
+   "now": "the times are 12 and 15 days with four days together, keyed to 6 days",
+   "why": "rule A"
+  },
+  {
+   "q": 11,
+   "kind": "answer printed in the stem",
+   "was": "the answer word mother was inside grandmother",
+   "now": "the stem asks about the wife of the grandfather",
+   "why": "rule A"
+  },
+  {
+   "q": 50,
+   "kind": "unverifiable claim",
+   "was": "a 2026 medal tally is not recorded anywhere",
+   "now": "which of these is a championship in shooting, keyed to the Asian Rifle/Pistol Championships",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 56,
+   "kind": "unverifiable claim",
+   "was": "a 2026 chemistry Nobel is not recorded",
+   "now": "the 2021 award for asymmetric organocatalysis",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 60,
+   "kind": "unverifiable claim",
+   "was": "a February 2026 oath is not recorded",
+   "now": "the Chief Minister of Manipur from 2017 to 2025, keyed to N. Biren Singh",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 78,
+   "kind": "unverifiable claim",
+   "was": "the stem rested on an October 2026 death",
+   "now": "the same man asked about through the films he is known for; the article does record the death",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 85,
+   "kind": "no source",
+   "was": "the PM Kisan Maan Dhan pension is not in any article",
+   "now": "kept, with the working recorded in the verified file",
+   "why": "the figure is part of the scheme, no page states it"
+  }
+ ],
+ "notes": [
+  "**One wrong key: Q3.** The ONGC headquarters was keyed to Dehradun. The company infobox reads *headquarters_location deendayal urja bhawan, 5a-5b nelson mandela road, vasant kunj, delhi, india*, so the key is Delhi and the stem now names Vasant Kunj. Dehradun stays as a distractor because it is the older registered office, and the explanation says so.",
+  "**A question that asked nothing**: Q68's shortest distance always equals the northward leg, so the answer was printed in the stem by construction. It now asks for the total distance walked.",
+  "**Q73 looked wrong and was not**: I first read 72 degrees because I assumed the study sector, but the stem asks for the school sector, which is 25 per cent of 360, that is 90 degrees.",
+  "**Three 2026 items had nothing behind them** (a shooting medal tally, a chemistry Nobel and a Manipur oath) and each moved to a dated fact the articles state."
+ ]
+}
