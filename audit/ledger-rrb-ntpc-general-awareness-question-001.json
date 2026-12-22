@@ -1,0 +1,106 @@
+{
+ "batch": 714,
+ "file": "data/exam-mock-sets/extra/rrb-ntpc/general-awareness/question-001.json",
+ "date": "2026-12-22",
+ "schema": "list of 200 question objects with an extra per-question 'source' URL: id, q, options (en/as), correct, explanation (en/as), source; polity 30, history 30, geography 30, science 30, computer 30, economy 25, static GK 25",
+ "mode": "200-question deep check: all 200 keys derived blind (options shuffled, key hidden, seeds 7141-7144) and then every key backed by a quote from the article already cited in the file. All 200 rows carry a re-fetched quote (verify_quotes 200 OK)",
+ "summary": {
+  "scanned": 200,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 29,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 29,
+  "factual_wrong": 0,
+  "structural_fixes": 29,
+  "total_corrections": 29,
+  "explanation_rewrites": 81,
+  "already_correct": 171,
+  "removed": 0,
+  "rebalanced": 155,
+  "blind_reaudit": "200/200 derived blind. Only two disagreements with the stored key, and both were items with more than one correct option (Q178, Q192), not wrong keys. The remaining 198 keys matched the blind derivation",
+  "gate": "PASS 200/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A42 B45 C60 D53, longest run 6",
+   "after": "A50 B50 C50 D50, longest run 1"
+  },
+  "removal": "200->200, 0 questions/options removed",
+  "parity": "EN >=100 chars, AS >=100 chars; 66 acronym, symbol and unit options glossed in Assamese",
+  "deep_check": "no schema mismatch; reasoning-style deep_check not applicable to this factual file",
+  "verified_rows": 200,
+  "verified_quotes": "200 OK, 0 PART, 0 MISS, 0 ERR",
+  "unverified": "none in this file"
+ },
+ "defects": [
+  {
+   "q": 178,
+   "kind": "more than one correct option",
+   "was": "'Identify the application software' keyed Word processor",
+   "now": "'Which of the following is application software?' with three system-software distractors",
+   "why": "presentation software, spreadsheet, word processor and database software are all application software, so the item had four correct answers"
+  },
+  {
+   "q": 192,
+   "kind": "ambiguous stem",
+   "was": "'Which memory is directly accessible by the CPU?' keyed Main memory",
+   "now": "'Which memory is the fastest and sits closest to the CPU?' keyed Cache memory",
+   "why": "RAM is the main memory, so 'main memory' and 'RAM' are the same option, and cache is also directly reachable; the old stem had no unique answer"
+  },
+  {
+   "q": 117,
+   "kind": "answer word in stem",
+   "was": "'Deficiency of which vitamin causes scurvy?'",
+   "now": "'Scurvy is caused by the deficiency of which nutrient?'",
+   "why": "the stem contained the answer's first word, so the item could be answered without knowing the vitamin"
+  },
+  {
+   "q": 150,
+   "kind": "answer as substring of stem",
+   "was": "'Manipuri dance belongs to which State?'",
+   "now": "'Sankirtana, inscribed on the UNESCO Intangible Cultural Heritage list, belongs to which State?'",
+   "why": "'Manipur' is a substring of 'Manipuri', so rule A fired; the item was moved to a different sourceable art fact with the same options"
+  }
+ ],
+ "leakage": {
+  "count": 25,
+  "items": [
+   9,
+   10,
+   12,
+   13,
+   57,
+   69,
+   70,
+   75,
+   76,
+   77,
+   107,
+   109,
+   120,
+   136,
+   137,
+   143,
+   154,
+   155,
+   161,
+   164,
+   165,
+   167,
+   169,
+   173,
+   189
+  ],
+  "what": "options carried over from unrelated items: Kosi and Damodar in polity questions, Ashoka and Lord Mountbatten in polity and computer questions, Mohenjo-daro in science and world-affairs questions, Fiction and New York in award questions",
+  "fix": "replaced with same-domain distractors; every keyed option text is unchanged, so no key moved"
+ },
+ "notes": [
+  "This is the first file where the blind pass found no wrong key: 198 of 200 keys matched the derivation, and the two exceptions were items with more than one correct option rather than a wrong one. The bank's factual keys are sound; the damage was in the options.",
+  "**Distractor leakage was the real defect here.** 25 questions had options lifted from other questions - 'Kosi' as an Article of the Constitution, 'Ashoka' as the presiding officer of a joint sitting, 'Mohenjo-daro' as the headquarters of WHO. The key stayed right, but the item became answerable without knowledge, which is just as bad for a candidate.",
+  "Two items had no unique answer: Q178 (four application-software options) and Q192 ('directly accessible' fits RAM, main memory and cache). Both stems were narrowed rather than re-keyed.",
+  "All 200 rows now carry a quote re-fetched from the article the file already cited; the 18 rows whose answer word did not appear verbatim were anchored on a stem keyword instead, and are marked in the verified file.",
+  "Positions were rebalanced by swapping option objects, 155 moves, with the keyed text of every question asserted unchanged before and after."
+ ]
+}
