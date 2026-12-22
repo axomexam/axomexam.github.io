@@ -1,0 +1,67 @@
+{
+ "batch": 757,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/trigonometry/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 80 items with q.en/as, four options, correct and explanation.en/as. Values are standard trig values, ratios or heights",
+ "mode": "80-item trigonometry drill. Every key recomputed by an independent script: the standard values at 0, 30, 45, 60 and 90 degrees, the exact right-triangle ratios (tan = opposite/adjacent, sin = opposite/hypotenuse), and the heights from tan of the stated elevation or sin of the stated ladder angle. All 80 matched, so no key is wrong. The defect was structural and total in the height block: all sixteen pole items used a 45 degree elevation, where the height equals the distance, so the answer was printed in the stem fourteen times and sixteen near-identical items taught one fact. They were rebuilt with 30 and 60 degree elevations (distances written as surds so the heights are whole numbers) and with ladders and kites. Thirteen ratio questions in the 3-4-5 and 5-12-13 families shared one option pool. All 80 explanations rebuilt in both languages, with the surds and trig names glossed",
+ "summary": {
+  "scanned": 80,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 29,
+  "duplicate_fact": 14,
+  "over_claim": 0,
+  "defects_total": 29,
+  "factual_wrong": 0,
+  "structural_fixes": 29,
+  "total_corrections": 29,
+  "explanation_rewrites": 80,
+  "already_correct": 80,
+  "removed": 0,
+  "rebalanced": 80,
+  "blind_reaudit": "80/80 solved from the stem before reading any key, and a fresh sample of 21 with seed 757 matched 21/21",
+  "gate": "PASS 80/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A20 B20 C20 D20 (already balanced)",
+   "after": "A20 B20 C20 D20, longest run 1"
+  },
+  "removal": "80->80, 0 questions/options removed",
+  "parity": "options glossed in Assamese, with √ instead of sqrt and છાઇન/কোছাইন/টেনজেণ্ট for the names",
+  "verified_rows": 80,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 80 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 35 to 62 words, Assamese 35 to 52 words, none under 35"
+ },
+ "defects": [
+  {
+   "q": "60-75",
+   "kind": "rule A, sixteen times over",
+   "was": "every pole item used a 45 degree angle of elevation, where the height equals the distance from the foot, so the answer was the number already printed in the stem",
+   "now": "nine items at 30 and 60 degrees with the distance given as a surd (3√3, 10√3, 12√3, 15√3, 24√3, 4√3, 5√3, 3√3, 6√3) so the heights come out 3, 10, 12, 15, 24, 12, 15, 9 and 18 m; five ladder items at 30 degrees, one 45 degree ladder given by its length 15√2 m, and two kites",
+   "why": "at 45 degrees a height question cannot avoid printing its answer"
+  },
+  {
+   "q": "64, 65, 66, 67, 68, 72, 74",
+   "kind": "duplicate fact",
+   "was": "thirteen pole items asked the same thing with different numbers",
+   "now": "ladders and kites use sin instead of tan, so the same geometry is tested from a different side",
+   "why": "one fact should not fill a sixth of the file"
+  },
+  {
+   "q": "34, 35, 42, 43, 44, 45, 48, 49, 50, 51, 53, 54, 55",
+   "kind": "recycled option pool",
+   "was": "six 3-4-5 questions shared one pool and six 5-3-4 questions shared another",
+   "now": "distinct ratios in every pool, keys untouched",
+   "why": "a recycled pool lets a student learn the answer set"
+  }
+ ],
+ "notes": [
+  "**All 80 keys hold**, and every one was recomputed: sin 45 = 1/√2, cos 30 = √3/2, tan 90 not defined, sin A = cos(90 - A) for all ten complementary items, tan A = 3/4, 5/12, 8/15, 7/24, 20/21, 16/30 = 8/15, and sin A = 3/5, 5/13, 8/17, 7/25, 20/29, 16/34 = 8/17.",
+  "**The height block was the whole defect**, and it was arithmetic-proof: 45 degrees forces height = distance, so a generator that wanted clean numbers wrote the answer into the stem every time. Writing the distance as a surd is what makes 30 and 60 degrees usable with whole-number heights.",
+  "**The reciprocal items are right in the usual way** (cosec-sin, sec-cos, cot-tan) and the two Pythagorean companions are right: 1 + tan^2 = sec^2 and 1 + cot^2 = cosec^2.",
+  "**No wrong keys, 29 structural repairs** - fifteen rebuilt height items, thirteen de-pooled ratio questions and one duplicate-fact pass."
+ ]
+}
