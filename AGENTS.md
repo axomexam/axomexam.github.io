@@ -8495,6 +8495,16 @@ Q12, Q14, Q15, Q18, Q20) because they were tautologies or under the length floor
 Gate **PASS 21/0**, crosscheck A0 C0 E0 F0, no removal 21→21 / 84→84, quotes **21/21**, blind re-audit
 **20/20 set+relationship and 21/21 including Q20 geometry**, `deep_check.py` KeyError: 'correct'.
 
+### Assamese parity repair, batches 736 to 741
+Asked directly whether every fix lands in both languages, the session's six files were re-scanned for Latin text inside Assamese and for
+English/Assamese digit mismatch. Six files, 645 questions, **330 Assamese strings repaired**: `km/h` and `km` inside 76 Assamese strings in
+736 (কিমি/ঘণ্টা, কিমি), the day names Mon-Tue-Wed-Thu-Fri and the subject names Maths/English/Science/Social Science/Assamese in 80 strings
+in 737, the English word "and" inside 32 Assamese LCM explanations in 739, `pi = 22/7` in the 40 Assamese circle stems of 740 and 100 in
+741, and `lb + bh + hl` in the cuboid surface explanation and option of 741. All six files now report crosscheck A0 C0 E0 F0 G0 and no
+Latin word inside Assamese except the mathematical tokens pi, s^3, lbh, l^3.
+**Lesson**: `audit_file.py` only asks whether an Assamese string differs from the English one - it cannot see an English *word* inside an
+otherwise Assamese sentence, nor a Latin unit like `km/h`. Grep the Assamese fields for `[A-Za-z]{2,}` on every file, and treat
+unit symbols, day names, subject names and Latin joiners like "and" as untranslated.
 ### Batch 741, a key wrong by three units inside scientific notation
 3-D mensuration, 164 q: **1 wrong figure**. Q158 asked the volume of a sphere of radius 70: (4/3) x (22/7) x 70^3 = 4,312,000/3 =
 **1,437,333.33 cubic cm**, and the key read `1.43733e+06`, which is **1,437,330** - three units short, with the exact value in no option. Two
