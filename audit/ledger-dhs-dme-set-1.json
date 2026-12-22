@@ -1,0 +1,44 @@
+{
+  "batch": 687,
+  "file": "data/exam-mock-sets/dhs-dme/set-1.json",
+  "date": "2026-12-22",
+  "mode": "100-question strict deep check: every key solved independently, arithmetic recomputed, grammar rules applied, Assam and science facts quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 3,
+    "duplicate_fact": 2,
+    "over_claim": 0,
+    "defects_total": 5,
+    "factual_wrong": 0,
+    "structural_fixes": 3,
+    "total_corrections": 5,
+    "explanation_rewrites": 100,
+    "already_correct": 100,
+    "removed": 0,
+    "rebalanced": 82,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A34 B31 C19 D16, longest run 7",
+      "after": "A25 B25 C25 D25, longest run 1"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
+    "deep_check": "26 OK, 0 ANSWER, 0 QUOTE, 74 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "26 OK, 0 MISS/PART/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged"
+  },
+  "notes": [
+    "No wrong key: all 100 answers were derived independently and every one held.",
+    "Q19 repeated Q62 (variance of the same five numbers), so its data set became 2, 3, 6, 9 and 10 and the key moved to the square root of 10.",
+    "Q71 repeated Q93 (the same 40 L, 25 per cent water, 3:1 mixture), so the mixture became 60 L at 2:1 and the key moved to 20 L.",
+    "Q69 listed all four months in the stem, printing the keyed June (crosscheck rule A); Q80 named Umananda, which is the keyed option; Q20 asked a 'reversed look' that the water image does not produce. All three stems were rebuilt without touching keys.",
+    "18 option sets were left in English and now carry a distinct Assamese gloss keyed to their own English text.",
+    "All 100 explanations were rewritten; 82 questions only had their options reordered for position balance, no option text changed."
+  ]
+}

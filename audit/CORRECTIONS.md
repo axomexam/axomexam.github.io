@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 697 | 363 | 36215 | 1353 | 7666 | 29285 | 1045 |
+| 698 | 363 | 36315 | 1353 | 7669 | 29385 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -628,19 +628,19 @@ every change, question by question with the old text and the new text, is in
 | 616 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 617 | `question-001.json` | 160 | 41 | 18 | 92 | 0 |
 | 618 | `question-002.json` | 1 | 1 | 0 | 1 | 0 |
+| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
+| 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `question-002.json` | 1 | 0 | 1 | 1 | 0 |
+| 619 | `question-001.json` | 1 | 0 | 1 | 1 | 0 |
 | 619 | `elementary-mathematics.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `question-003.json` | 2 | 0 | 1 | 1 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
+| 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `logical-reasoning.json` | 1 | 0 | 0 | 0 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 619 | `general-english.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-001.json` | 1 | 0 | 1 | 1 | 0 |
-| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
-| 619 | `logical-reasoning.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-003.json` | 2 | 0 | 1 | 1 | 0 |
-| 619 | `question-002.json` | 1 | 0 | 1 | 1 | 0 |
 | 620 | `question-001.json` | 170 | 13 | 9 | 74 | 0 |
 | 621 | `question-001.json` | 200 | 3 | 7 | 69 | 0 |
 | 622 | `question-001.json` | 200 | 11 | 8 | 117 | 0 |
@@ -708,6 +708,7 @@ every change, question by question with the old text and the new text, is in
 | 684 | `set-6.json` | 100 | 0 | 3 | 100 | 0 |
 | 685 | `set-7.json` | 100 | 0 | 1 | 100 | 0 |
 | 686 | `set-9.json` | 100 | 0 | 1 | 100 | 0 |
+| 687 | `set-1.json` | 100 | 0 | 3 | 100 | 0 |
 
 ## What was wrong, batch by batch
 
