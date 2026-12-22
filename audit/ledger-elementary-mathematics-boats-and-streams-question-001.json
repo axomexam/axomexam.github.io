@@ -1,0 +1,87 @@
+{
+ "batch": 736,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/boats-and-streams/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 83 items with q.en/as, four options, correct and explanation.en/as. Every item is a formula, so the file was recomputed rather than cited",
+ "mode": "83-item boats-and-streams drill. Every item recomputed from its own stem with exact Python fractions and compared with the keyed option: 81 exact matches and 2 misses where the keyed value was wrong AND the true value was in no option (Q71 27/4 h keyed 6, Q72 28/3 h keyed 9). The exact fraction was added as an option and keyed. Four rule-A stems were rebuilt and three option sets glossed",
+ "summary": {
+  "scanned": 83,
+  "wrong_key": 2,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 4,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 6,
+  "factual_wrong": 2,
+  "structural_fixes": 4,
+  "total_corrections": 6,
+  "explanation_rewrites": 83,
+  "already_correct": 81,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "83/83 recomputed from the stem alone, and a fresh sample of 21 with seed 736 matched 21/21",
+  "gate": "PASS 83/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A21 B21 C21 D20, longest run 1",
+   "after": "A20 B21 C22 D20, longest run 2 (83 questions, so 21/21/21/20 is the balance; C is one over, D one under)"
+  },
+  "removal": "83->83, 0 questions/options removed",
+  "parity": "3 option sets (Q80, Q81, Q82) had English-only options and now carry Assamese glosses",
+  "verified_rows": 83,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 83 - correct for a formula drill",
+  "unverified": "no claim rests on a source"
+ },
+ "defects": [
+  {
+   "q": 71,
+   "kind": "wrong key, true value in no option",
+   "was": "45 km each way at 20 and 10 km/h keyed to 6 hours; 45/20 + 45/10 = 2.25 + 4.5 = 6.75 h, and the options were 2, 4, 7, 6",
+   "now": "the option 7 hours became 6 3/4 hours and is keyed",
+   "why": "arithmetic, exact fractions"
+  },
+  {
+   "q": 72,
+   "kind": "wrong key, true value in no option",
+   "was": "56 km each way at 24 and 8 km/h keyed to 9 hours; 56/24 + 56/8 = 2.333 + 7 = 9.333 h, and the options were 9, 2, 7, 10",
+   "now": "the option 10 hours became 9 1/3 hours and is keyed",
+   "why": "arithmetic, exact fractions"
+  },
+  {
+   "q": 46,
+   "kind": "answer printed in stem (rule A)",
+   "was": "stream speed 4 km/h while the stem carried 24 km/h",
+   "now": "26 and 16 km/h give 5 km/h",
+   "why": "rule A"
+  },
+  {
+   "q": 52,
+   "kind": "answer printed in stem (rule A)",
+   "was": "stream speed 8 km/h while the stem carried 28 km/h",
+   "now": "26 and 12 km/h give 7 km/h",
+   "why": "rule A"
+  },
+  {
+   "q": 54,
+   "kind": "answer printed in stem (rule A)",
+   "was": "stream speed 4 km/h while the stem carried 14 km/h",
+   "now": "22 and 12 km/h give 5 km/h",
+   "why": "rule A"
+  },
+  {
+   "q": 56,
+   "kind": "answer printed in stem (rule A)",
+   "was": "stream speed 6 km/h while the stem carried 36 km/h",
+   "now": "38 and 24 km/h give 7 km/h",
+   "why": "rule A"
+  }
+ ],
+ "notes": [
+  "**Two wrong keys, both of the same kind**: a total-time item whose true answer is not a whole number, keyed to the nearest whole number instead, with the true value in no option. Q71 is 6.75 h keyed 6, Q72 is 9.33 h keyed 9. The exact fraction is now an option and is keyed, and the truncated whole number stays on as a distractor.",
+  "**81 of 83 keys were exact**, so this file is mostly sound: downstream b + s, upstream b - s, stream (d - u)/2, boat (d + u)/2 and the ratio (b + s) : (b - s) all held.",
+  "**Four rule-A hits were substring artefacts but real enough to rebuild**: 4 km/h sat inside 24 km/h, 8 inside 28, 4 inside 14 and 6 inside 36. Each stem got new numbers and the option set a matching new value.",
+  "**This is the first file in this run with wrong keys** after 78/78, 62/62 and 66/66 clean - and both faults were visible only because the time items were recomputed as exact fractions instead of rounded."
+ ]
+}
