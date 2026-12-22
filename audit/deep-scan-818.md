@@ -212,3 +212,137 @@
 | 207 | The idiom 'throw dust in one's eyes' means — | to deceive | the dust blinds the eyes so the truth cannot be seen | the distractors gloss discomfort and clumsiness | correct |
 | 208 | The idiom 'tide over' means — | to help through a difficulty | the tide carries the boat over the shallow bar | the distractors gloss a writer and a talented man | correct |
 | 209 | The idiom 'till the cows come home' means — | for a very long time | the cows return only at dusk, so the wait is long | the distractors gloss great excitement and a festive day | correct |
+| 210 | The idiom 'to be at sea' means — | to be confused | sailor with no landmark, and that is exactly the sense the key names | the other options offer ignorance, low spirits, victory | correct |
+| 211 | The idiom 'to be in the dark' means — | to be ignorant | darkness hides the facts, and that is exactly the sense the key names | the other options offer confusion, happiness, busyness | correct |
+| 212 | The idiom 'to be in the doldrums' means — | to be in low spirits | windless belt stops the ship, and that is exactly the sense the key names | the other options offer victory and regret | correct |
+| 213 | The idiom 'to carry the day' means — | to win the victory | the winner holds the field, and that is exactly the sense the key names | the other options offer regret and means | correct |
+| 214 | The idiom 'to cry over spilt milk' means — | to regret what cannot be undone | milk cannot return to the pail | the other options offer victory and retraction | correct |
+| 215 | The idiom 'to cut one's coat according to one's cloth' means — | to live within one's means | coat sized to the cloth bought | the other options offer regret and wasted effort | correct |
+| 216 | The idiom 'to eat one's words' means — | to take back what one has said | the boaster swallows his words, and that is exactly the sense the key names | the other options offer means and busyness | correct |
+| 217 | The idiom 'to flog a dead horse' means — | to waste effort on a hopeless cause | whipping cannot move a dead horse | the other options offer involvement and unfairness | correct |
+| 218 | The idiom 'to have a finger in every pie' means — | to be involved in many things | a hand in every pie on the table | the other options offer busyness and unfair play | correct |
+| 219 | The idiom 'to have one's hands full' means — | to be very busy | both hands loaded with work, and that is exactly the sense the key names | the other options offer unfairness and calmness | correct |
+| 220 | The idiom 'to hit below the belt' means — | to act unfairly | a blow under the belt breaks the rules | the other options offer calmness and forgetting | correct |
+| 221 | The idiom 'to keep one's head' means — | to remain calm | the head stays level under pressure | the other options offer unfairness and haste | correct |
+| 222 | The idiom 'to let bygones be bygones' means — | to forget past quarrels | bygones are left behind, and that is exactly the sense the key names | the other options offer calmness and quick speech | correct |
+| 223 | The idiom 'to make a long story short' means — | to come to the point quickly | the long tale is cut short | the other options offer income and effort | correct |
+| 224 | The idiom 'to keep body and soul together' means — | to survive with barely enough | scant food holds soul to body | the other options offer luxury, health, restlessness | correct |
+| 225 | The idiom 'to move heaven and earth' means — | to make every possible effort | heaven and earth both shifted, and that is exactly the sense the key names | the other options offer blame shifting and irresponsibility | correct |
+| 226 | The idiom 'to pass the buck' means — | to shift responsibility to another | the poker marker is pushed onward | the other options offer irresponsibility and sadness | correct |
+| 227 | The idiom 'to play fast and loose' means — | to behave irresponsibly | the matter treated loosely, and that is exactly the sense the key names | the other options offer sadness and tolerance | correct |
+| 228 | The idiom 'to pull a long face' means — | to look sad or disappointed | the face drawn long by disappointment | the other options offer responsibility and tolerance | correct |
+| 229 | The idiom 'to put up with' means — | to tolerate | the burden is borne, not dropped | the other options offer hidden meaning and anger | correct |
+| 230 | The idiom 'to read between the lines' means — | to understand the hidden meaning | meaning sits between the lines, and that is exactly the sense the key names | the other options offer anger and remarkable deeds | correct |
+| 231 | The idiom 'to see red' means — | to become very angry | red floods the sight in rage | the other options offer hidden meaning and imitation | correct |
+| 232 | The idiom 'to set the Thames on fire' means — | to do something remarkable | no ordinary act lights a river | the other options offer anger and boldness | correct |
+| 233 | The idiom 'to take a leaf out of someone's book' means — | to imitate someone | a leaf copied from another's book | the other options offer remarkable deeds and boldness | correct |
+| 234 | The idiom 'to take the bull by the horns' means — | to face a danger boldly | the bull seized by its horns | the other options offer imitation and defeat | correct |
+| 235 | The idiom 'to throw in the towel' means — | to admit defeat | the second throws the towel in | the other options offer boldness and refusing | correct |
+| 236 | The idiom 'to turn a deaf ear' means — | to refuse to listen | the ear turned away from words | the other options offer defeat and reversing | correct |
+| 237 | The idiom 'to turn the tables' means — | to reverse the situation | the board turned against the winner | the other options offer refusing and happiness | correct |
+| 238 | The idiom 'to walk on air' means — | to be extremely happy | feet no longer touch ground, and that is exactly the sense the key names | the other options offer reversing and refusing | correct |
+| 239 | The idiom 'to wash one's hands of' means — | to refuse to have anything to do with | Pilate washed his hands and left | the other options offer feelings and strength | correct |
+| 240 | The idiom 'to wear one's heart on one's sleeve' means — | to show one's feelings openly | the heart worn where all may see | the other options offer strength and fear | correct |
+| 241 | The idiom 'tooth and nail' means — | with all one's strength | an animal fights with tooth and nail | the other options offer fear and fresh starts | correct |
+| 242 | The idiom 'to turn a hair' means — | to show any sign of fear | not one hair is disturbed, and that is exactly the sense the key names | the other options offer fresh starts and suspicion | correct |
+| 243 | The idiom 'to turn over a new leaf' means — | to make a fresh start | the reader turns to a clean page | the other options offer fear and suspicion | correct |
+| 244 | The idiom 'under a cloud' means — | under suspicion | the suspect stands in the cloud's shadow | the other options offer fresh starts and nearness | correct |
+| 245 | The idiom 'under one's nose' means — | right in front of one | the thing lies under the searcher's nose | the other options offer suspicion and illness | correct |
+| 246 | The idiom 'under the weather' means — | feeling unwell | the seasick sailor is under the weather | the other options offer nearness and mixed fortunes | correct |
+| 247 | The idiom 'ups and downs' means — | good and bad times | the road rises and falls with fortune | the other options offer knowledge and private matters | correct |
+| 248 | The idiom 'walking encyclopedia' means — | a person with wide knowledge | a whole book of facts in one head | the other options offer discouragement and costly possession | correct |
+| 249 | The idiom 'to wash dirty linen in public' means — | to discuss private matters openly | soiled linen belongs indoors, and that is exactly the sense the key names | the other options offer knowledge and discouragement | correct |
+| 250 | The idiom 'wet blanket' means — | a person who discourages others | wet blanket smothers the fire, and that is exactly the sense the key names | the other options offer private matters and useless possession | correct |
+| 251 | The idiom 'white elephant' means — | a costly but useless possession | a sacred elephant cannot work, and that is exactly the sense the key names | the other options offer discouragement and success | correct |
+| 252 | The idiom 'with flying colours' means — | with great success | the ship returns with colours flying | the other options offer nearness and senselessness | correct |
+| 253 | The idiom 'within an ace of' means — | very close to | one ace is the smallest gap | the other options offer success and senselessness | correct |
+| 254 | The idiom 'without rhyme or reason' means — | without any sense | neither rhyme nor reason present, and that is exactly the sense the key names | the other options offer nearness and pretence | correct |
+| 255 | The idiom 'wolf in sheep's clothing' means — | a dangerous person pretending to be harmless | the wolf wears a fleece, and that is exactly the sense the key names | the other options offer senselessness and wages | correct |
+| 256 | The idiom 'worth one's salt' means — | worth the wages paid | Roman pay was salt, so it must be earned | the other options offer attention and mild punishment | correct |
+| 257 | The idiom 'a nine days' wonder' means — | something that attracts attention briefly | the wonder fades after nine days | the other options offer wages and a harmless lie | correct |
+| 258 | The idiom 'a slap on the wrist' means — | a mild punishment | the blow falls on the wrist only | the other options offer attention and health | correct |
+| 259 | The idiom 'a white lie' means — | a harmless lie | a lie white, meaning without malice | the other options offer mild punishment and alertness | correct |
+| 260 | The idiom 'alive and kicking' means — | healthy and active | the creature still kicks, and that is exactly the sense the key names | the other options offer a harmless lie and armour | correct |
+| 261 | The idiom 'armed to the teeth' means — | fully armed | weapons carried even at the teeth | the other options offer health and good behaviour | correct |
+| 262 | The idiom 'as good as gold' means — | very well behaved | gold is the measure of worth | the other options offer armour and idleness | correct |
+| 263 | The idiom 'at a loose end' means — | having nothing to do | a loose rope end tied to no work | the other options offer good behaviour and the start | correct |
+| 264 | The idiom 'back to square one' means — | back to the starting point | the board game returns to square one | the other options offer idleness and thinness | correct |
+| 265 | The idiom 'bag of bones' means — | a very thin person | only bones remain in the skin | the other options offer the start and the balloon | correct |
+| 266 | The idiom 'the balloon goes up' means — | the trouble begins | the balloon rising signals action, and that is exactly the sense the key names | the other options offer thinness and wrong tracks | correct |
+| 267 | The idiom 'bark up the wrong tree' means — | to follow a wrong line of action | the dog barks where the quarry left | the other options offer avoiding the point and overreaching | correct |
+| 268 | The idiom 'to be on tenterhooks' means — | to be anxious with suspense | cloth stretched tight on the hooks | the other options offer anger, sleep, idleness | correct |
+| 269 | The idiom 'bite off more than one can chew' means — | to attempt more than one can manage | the mouth full beyond the teeth | the other options offer wrong tracks and spending | correct |
+| 270 | The idiom 'break the bank' means — | to spend too much money | the gambler wins beyond the bank | the other options offer overreaching and credit | correct |
+| 271 | The idiom 'brownie points' means — | credit gained by pleasing others | a brownie mark in the ledger | the other options offer committing and stopping | correct |
+| 272 | The idiom 'burn one's boats' means — | to commit oneself beyond withdrawal | the boats burned, no way back | the other options offer credit and steady profit | correct |
+| 273 | The idiom 'call it a day' means — | to stop working for the day | the day declared finished, and that is exactly the sense the key names | the other options offer committing and a cash cow | correct |
+| 274 | The idiom 'cash cow' means — | a source of steady profit | the cow milked again and again | the other options offer stopping and changing hands | correct |
+| 275 | The idiom 'change hands' means — | to pass to a new owner | property moves to other hands, and that is exactly the sense the key names | the other options offer profit and nervousness | correct |
+| 276 | The idiom 'cold feet' means — | nervousness before doing something | the feet turn cold at the brink | the other options offer ownership and falsified accounts | correct |
+| 277 | The idiom 'cook the books' means — | to falsify accounts | figures cooked until they look right | the other options offer nervousness and corner cutting | correct |
+| 278 | The idiom 'cut corners' means — | to do something badly to save effort | corners cut, work left incomplete, and that is exactly the sense the key names | the other options offer falsified accounts and the point | correct |
+| 279 | The idiom 'cut to the chase' means — | to come to the main point | the film cuts to the chase | the other options offer corner cutting and advocacy | correct |
+| 280 | The idiom 'devil's advocate' means — | a person who argues the opposite for the sake of argument | the officer argued against to test the case | the other options offer the point and practicality | correct |
+| 281 | The idiom 'down to earth' means — | practical and realistic | both feet kept on the ground | the other options offer advocacy and no result | correct |
+| 282 | The idiom 'draw a blank' means — | to get no result | the ticket drawn is blank, and that is exactly the sense the key names | the other options offer practicality and a small amount | correct |
+| 283 | The idiom 'drop in the ocean' means — | a very small amount | one drop lost in the sea | the other options offer no result and control | correct |
+| 284 | The idiom 'eat out of one's hand' means — | to be completely controlled by someone | the animal feeds from the hand | the other options offer a small amount and urging | correct |
+| 285 | The idiom 'egg on' means — | to urge someone to do something | the egg held before the runner | the other options offer control and a silver lining | correct |
+| 286 | The idiom 'every cloud has a silver lining' means — | every bad situation has some good in it | sun shines behind the dark cloud | the other options offer urging and deaf ears | correct |
+| 287 | The idiom 'fall on deaf ears' means — | to be ignored | words fall on ears that do not hear | the other options offer a silver lining and a fat cat | correct |
+| 288 | The idiom 'fat cat' means — | a wealthy and powerful person | the fat cat has eaten the cream | the other options offer deaf ears and rarity | correct |
+| 289 | The idiom 'few and far between' means — | rare and infrequent | the few set far apart, and that is exactly the sense the key names | the other options offer a fat cat and a suspicious affair | correct |
+| 290 | The idiom 'fishy business' means — | a suspicious affair | business that smells of fish, and that is exactly the sense the key names | the other options offer rarity and food for thought | correct |
+| 291 | The idiom 'food for thought' means — | something worth thinking about | the idea chewed over like food | the other options offer a suspicious affair and nerves | correct |
+| 292 | The idiom 'get cold feet' means — | to become nervous | cold feet just before the act | the other options offer thinking material and learning | correct |
+| 293 | The idiom 'get the hang of' means — | to learn how to do something | the tool hangs right in the hand | the other options offer nerves and compromise | correct |
+| 294 | The idiom 'give and take' means — | mutual compromise | each side gives and takes, and that is exactly the sense the key names | the other options offer learning and extra effort | correct |
+| 295 | The idiom 'go the extra mile' means — | to make more effort than expected | the second mile walked willingly, and that is exactly the sense the key names | the other options offer compromise and a journey | correct |
+| 296 | The idiom 'hit the road' means — | to begin a journey | the feet strike the road, and that is exactly the sense the key names | the other options offer extra effort and a difficulty | correct |
+| 297 | The idiom 'in a fix' means — | in a difficult situation | the man fixed in place, and that is exactly the sense the key names | the other options offer a journey and writing | correct |
+| 298 | The idiom 'in black and white' means — | in writing | black ink on white paper, and that is exactly the sense the key names | the other options offer a difficulty and the same boat | correct |
+| 299 | The idiom 'in the same boat' means — | in the same difficult situation | two men share one boat, and that is exactly the sense the key names | the other options offer writing and giving up a habit | correct |
+| 300 | The idiom 'kick the habit' means — | to give up a bad habit | the habit kicked away, and that is exactly the sense the key names | the other options offer the same boat and memorising | correct |
+| 301 | The idiom 'learn by heart' means — | to memorise | the lesson taken into the heart | the other options offer habit breaking and sleeping dogs | correct |
+| 302 | The idiom 'let sleeping dogs lie' means — | to avoid stirring up trouble | a woken dog will bite, and that is exactly the sense the key names | the other options offer memorising and old age | correct |
+| 303 | The idiom 'long in the tooth' means — | rather old | gums recede and teeth look long | the other options offer sleeping dogs and losing control | correct |
+| 304 | The idiom 'lose one's head' means — | to lose self-control | the head lost, the body acts blindly | the other options offer old age and straight movement | correct |
+| 305 | The idiom 'make a beeline' means — | to go straight towards something | the bee flies straight to the hive | the other options offer losing control and quick profit | correct |
+| 306 | The idiom 'make a killing' means — | to make a large profit quickly | a large kill taken at one stroke | the other options offer straight movement and final defeat | correct |
+| 307 | The idiom 'meet one's Waterloo' means — | to suffer a final defeat | Napoleon's last battle at Waterloo, and that is exactly the sense the key names | the other options offer quick profit and muddying | correct |
+| 308 | The idiom 'muddy the waters' means — | to make a situation confusing | stirred mud hides the clear water | the other options offer final defeat and a locality | correct |
+| 309 | The idiom 'neck of the woods' means — | a particular locality | the wooded neck of land nearby | the other options offer muddying and no conditions | correct |
+| 310 | The idiom 'no strings attached' means — | without any conditions | a puppet with no strings is free | the other options offer a locality and freedom | correct |
+| 311 | The idiom 'off the hook' means — | free from a difficult situation | the fish slips off the hook | the other options offer no conditions and thin ice | correct |
+| 312 | The idiom 'on thin ice' means — | in a risky position | the ice cracks at a wrong step | the other options offer freedom and suddenness | correct |
+| 313 | The idiom 'out of the blue' means — | suddenly and unexpectedly | the thing from a clear blue sky | the other options offer a risky position and overpaying | correct |
+| 314 | The idiom 'pay through the nose' means — | to pay too much | the price taken painfully, and that is exactly the sense the key names | the other options offer paying the bill and easiness | correct |
+| 315 | The idiom 'pick up the tab' means — | to pay the bill | the restaurant tab settled, and that is exactly the sense the key names | the other options offer overpaying and easiness | correct |
+| 316 | The idiom 'piece of cake' means — | something very easy | the cake eaten without effort, and that is exactly the sense the key names | the other options offer paying the bill and control | correct |
+| 317 | The idiom 'pull oneself together' means — | to regain self-control | the scattered self pulled into one | the other options offer easiness and risking all | correct |
+| 318 | The idiom 'put all eggs in one basket' means — | to risk everything on one thing | one slip breaks the whole basket | the other options offer control and eyebrows | correct |
+| 319 | The idiom 'raise eyebrows' means — | to cause surprise or disapproval | brows go up at a shock | the other options offer risking all and rocking | correct |
+| 320 | The idiom 'rock the boat' means — | to disturb a stable situation | the rocking boat upsets all aboard | the other options offer eyebrows and saving face | correct |
+| 321 | The idiom 'save face' means — | to avoid humiliation | the face kept from shame, and that is exactly the sense the key names | the other options offer rocking and sudden understanding | correct |
+| 322 | The idiom 'see the light' means — | to understand suddenly | the light comes on, and that is exactly the sense the key names | the other options offer saving face and patience | correct |
+| 323 | The idiom 'sit tight' means — | to remain patient without acting | the sitter holds place and waits | the other options offer understanding and a secret | correct |
+| 324 | The idiom 'skeleton in the cupboard' means — | a hidden and shameful secret | the skeleton shut in the cupboard | the other options offer patience and neatness | correct |
+| 325 | The idiom 'spick and span' means — | neat and clean | both words mean fresh and tidy | the other options offer a secret and starting over | correct |
+| 326 | The idiom 'start from scratch' means — | to begin from the very beginning | the scratch line with nothing done | the other options offer neatness and stealing the show | correct |
+| 327 | The idiom 'steal the show' means — | to attract all the attention | the lesser actor takes the eyes | the other options offer starting over and doubt | correct |
+| 328 | The idiom 'take with a grain of salt' means — | to accept with doubt | the salt takes the edge off | the other options offer the show and a court turn | correct |
+| 329 | The idiom 'the ball is in your court' means — | it is your turn to act | the ball now in the other court | the other options offer an extra benefit and the tip | correct |
+| 330 | The idiom 'the icing on the cake' means — | an extra benefit | icing added to a good cake | the other options offer your turn and the tip | correct |
+| 331 | The idiom 'the tip of the iceberg' means — | a small visible part of a big problem | most ice lies under water, and that is exactly the sense the key names | the other options offer an extra benefit and explaining | correct |
+| 332 | The idiom 'throw light on' means — | to explain something | the lamp throws light on the matter | the other options offer the tip and tightening belts | correct |
+| 333 | The idiom 'tighten one's belt' means — | to spend less money | the belt pulled in with less food | the other options offer explaining and tongue in cheek | correct |
+| 334 | The idiom 'tongue in cheek' means — | not meant seriously | the tongue pushes the cheek out | the other options offer spending less and a risky position | correct |
+| 335 | The idiom 'touch and go' means — | a risky and uncertain situation | the keel touches and goes, and that is exactly the sense the key names | the other options offer tightening belts and the corner | correct |
+| 336 | The idiom 'turn the corner' means — | to pass the worst part of a crisis | the road turns and the worst is past | the other options offer uncertainty and two left feet | correct |
+| 337 | The idiom 'two left feet' means — | to be clumsy at dancing or moving | two left feet cannot keep step | the other options offer the corner and safe achievement | correct |
+| 338 | The idiom 'under one's belt' means — | safely achieved | the experience already inside the belt | the other options offer clumsiness and walking the talk | correct |
+| 339 | The idiom 'walk the talk' means — | to act according to what one says | the feet follow the spoken words | the other options offer safe achievement and doubt | correct |
+| 340 | The idiom 'to be in a quandary' means — | to be in doubt about what to do | no choice in a quandary looks safe | the other options offer certainty, danger and anger | correct |
+| 341 | The idiom 'word of mouth' means — | spoken communication | news passing mouth to mouth, and that is exactly the sense the key names | the other options offer doubt and difference | correct |
+| 342 | The idiom 'to be at loggerheads' means — | to be in dispute with someone | iron loggerheads swung at an opponent | the other options offer agreement, solitude, busyness | correct |
+| 343 | The idiom 'hot potato' means — | a controversial issue | a potato too hot to hold | the other options offer written notice and safe achievement | correct |

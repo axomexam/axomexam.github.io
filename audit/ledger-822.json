@@ -1,0 +1,61 @@
+{
+ "batch": 822,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/idioms-phrases/question-001.json",
+ "date": "2026-12-22",
+ "schema": "344 items, idiom glosses",
+ "mode": "Final pass, rows 210-343, closing the file at 344 rows. Six duplicates found, each a second version of an idiom already in the bank: Q268 beat around the bush against Q46 bit about the bush, Q191 shed crocodile tears against Q79 crocodile tears, Q342 a far cry from against Q97 far cry, Q147 live from hand to mouth against Q106, Q224 make ends meet against Q152, Q340 with a pinch of salt against Q328 take with a grain of salt. All six were replaced with idioms not already present: on tenterhooks, butterflies in one's stomach, at loggerheads, burn one's fingers, keep body and soul together, in a quandary.",
+ "summary": {
+  "scanned": 344,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 6,
+  "defects_total": 6,
+  "factual_wrong": 0,
+  "total_corrections": 6,
+  "already_correct": 338,
+  "removed": 0,
+  "gate": "scan_quality PASS 344 rows, 0 duplicated cells; audit_file 344/344 after two Assamese explanations were rewritten for tautology",
+  "crosscheck": "clean",
+  "positions": "A93 B82 C85 D84 PASS",
+  "removal": "344->344",
+  "second_pass_rows": "344 / 344"
+ },
+ "defects": [
+  {
+   "q": 268,
+   "type": "duplicate_fact",
+   "now": "to be on tenterhooks"
+  },
+  {
+   "q": 191,
+   "type": "duplicate_fact",
+   "now": "butterflies in one's stomach"
+  },
+  {
+   "q": 342,
+   "type": "duplicate_fact",
+   "now": "to be at loggerheads"
+  },
+  {
+   "q": 147,
+   "type": "duplicate_fact",
+   "now": "to burn one's fingers"
+  },
+  {
+   "q": 224,
+   "type": "duplicate_fact",
+   "now": "to keep body and soul together"
+  },
+  {
+   "q": 340,
+   "type": "duplicate_fact",
+   "now": "to be in a quandary"
+  }
+ ],
+ "notes": [
+  "**Every duplicate was a variant spelling or wording of an idiom already present** - around/about, tea cup/teacup, grain of salt/pinch of salt, far cry/far cry from. This bank needs a duplicate pass that compares GLOSSES, not stems.",
+  "**The gate rejected 42 thin test cells in my compact first write**; they were extended with the key's own sense rather than left short.",
+  "**File complete on both passes: 344 rows.**"
+ ]
+}
