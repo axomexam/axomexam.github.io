@@ -1,0 +1,44 @@
+{
+ "batch": 723,
+ "file": "data/exams/assam-police-si/elementary-mathematics/simple-compound-interest/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a plain list of 13 question objects (id, q en/as, options en/as, correct, explanation en/as); no set metadata and no figure options",
+ "mode": "13 arithmetic items solved from the formula before the keyed index was read, with every option checked so that no second option could also be right. All 13 keys matched",
+ "summary": {
+  "scanned": 13,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 13,
+  "already_correct": 13,
+  "removed": 0,
+  "rebalanced": 10,
+  "blind_reaudit": "13/13 solved with the options shuffled and the key hidden; every derived answer matched the key",
+  "gate": "PASS 13/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A5 B2 C2 D4",
+   "after": "A3 B3 C3 D4, longest run 1"
+  },
+  "removal": "13->13, 0 questions/options removed",
+  "parity": "no gloss changes needed; the Assamese options already carried the numerals",
+  "verified_rows": 13,
+  "verified_quotes": 0,
+  "deep_check": "no source field; every item is arithmetic and was solved from the formula",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [],
+ "notes": [
+  "**All 13 keys are right.** Each answer was computed from the formula before the key was read, and because the answers are numbers no second option can also be correct.",
+  "**The file's real defect was the explanations**: 12 of 13 were one-line formula stubs of 56 to 97 characters that restated the answer without teaching the step. All 13 now name the formula, substitute the values and close with the answer.",
+  "**Q10 needed care**: 20 per cent compounded half-yearly is 10 per cent for two periods, which gives 1680 and not the 1600 that a straight 20 per cent would give.",
+  "**This file is arithmetic**, so a wrong key can only come from a computation error. Files where the key is a fact, not a calculation, are where wrong keys actually live (see the audit log: grammar 30 per cent, analytical chemistry 12 per cent)."
+ ]
+}

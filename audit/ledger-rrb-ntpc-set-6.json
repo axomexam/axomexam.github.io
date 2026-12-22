@@ -1,0 +1,130 @@
+{
+ "batch": 729,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-6.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items; six of them (1, 5, 40, 41, 62, 88) are figure items whose options are drawn as SVG and whose option text is empty",
+ "mode": "100-question deep check: 37 fact items checked against a cited Wikipedia article, 57 reasoning and arithmetic items worked out from the stem and 6 figure items checked against the drawing. Every answer was derived before the keyed index was read. One key was wrong (Q98: the Treaty of Allahabad names Robert Clive, not Warren Hastings), one sum matched no option (Q84) and one question had two true options (Q75)",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 1,
+  "unsourced_claim": 4,
+  "wrong_figure": 0,
+  "structural": 11,
+  "duplicate_fact": 0,
+  "over_claim": 1,
+  "defects_total": 17,
+  "factual_wrong": 1,
+  "structural_fixes": 11,
+  "total_corrections": 17,
+  "explanation_rewrites": 88,
+  "already_correct": 12,
+  "removed": 0,
+  "rebalanced": 79,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; the two differences were Q0 (the ratio is asked A to B, so 5:7 is right) and Q89 (B works four of nine days, so 800 is right) - the key was correct both times",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A31 B25 C19 D25, longest run 4",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "79 option glosses rewritten or added",
+  "verified_rows": 100,
+  "verified_quotes": 37,
+  "deep_check": "OK 37, QUOTE 0, ANSWER 0, NOENTRY 63 (arithmetic, reasoning, figure, assertion-reason and three items with no article carry a logic note instead of a source)",
+  "unverified": "four stems rested on 2026 results that no source records (Q43, Q66, Q71, Q76); all four reworded to dated facts"
+ },
+ "defects": [
+  {
+   "q": 98,
+   "kind": "wrong key",
+   "was": "the key named Warren Hastings for the Treaty of Allahabad, but the treaty article names Robert Clive as the signatory and never mentions Hastings",
+   "now": "the option is Robert Clive and it is keyed",
+   "why": "the cited article names the signatory"
+  },
+  {
+   "q": 84,
+   "kind": "arithmetic did not match the options",
+   "was": "108000 at 10 per cent for two years gives 89256, which is not among the options",
+   "now": "the amount is 108900, so the sum is exactly 90000",
+   "why": "the working and the key must agree"
+  },
+  {
+   "q": 75,
+   "kind": "two true options",
+   "was": "Sattriya was inscribed in 2008 and the Bihu dance in 2023, so both were UNESCO listed",
+   "now": "the stem asks which was inscribed in 2008",
+   "why": "one question, one answer"
+  },
+  {
+   "q": 16,
+   "kind": "answer printed in the stem",
+   "was": "the train was 270 m long and the platform answer was also 270 m",
+   "now": "the train is 280 m and the platform 260 m",
+   "why": "rule A"
+  },
+  {
+   "q": 52,
+   "kind": "answer printed in the stem",
+   "was": "'20 days' was in the stem and was also the answer",
+   "now": "A needs 30 days and B 18",
+   "why": "rule A"
+  },
+  {
+   "q": 27,
+   "kind": "answer printed, negative stem",
+   "was": "'Which one is not a relation by blood: Mother, Father, Sister, Friend' printed its options and asked a negative",
+   "now": "which relation is formed by marriage, keyed to wife",
+   "why": "rules A and E"
+  },
+  {
+   "q": 36,
+   "kind": "answer printed in the stem",
+   "was": "every option was a name that the stem printed",
+   "now": "the options are statements about the ranking",
+   "why": "rule A"
+  },
+  {
+   "q": 74,
+   "kind": "answer printed in the stem",
+   "was": "the answer word mother was inside the stem's own definition",
+   "now": "the question asks how Q is related to P, so the answer is son",
+   "why": "rule A"
+  },
+  {
+   "q": 43,
+   "kind": "unverifiable claim",
+   "was": "which country first qualified for the 2026 T20 World Cup",
+   "now": "where the San Siro stadium is, keyed to Italy",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 66,
+   "kind": "unverifiable claim",
+   "was": "a 2026 landslide at Zamboye with more than 100 dead",
+   "now": "which of the countries is landlocked",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 71,
+   "kind": "unverifiable claim",
+   "was": "a gold at a 2026 ISSF World Cup stage",
+   "now": "the 2024 World University Championships mixed team gold, keyed to Palak Gulia",
+   "why": "the article records it"
+  },
+  {
+   "q": 76,
+   "kind": "unverifiable claim",
+   "was": "a United Nations resolution of October 2026 on map projections",
+   "now": "which projection was promoted as an alternative to Mercator, keyed to Gall-Peters",
+   "why": "the article records it"
+  }
+ ],
+ "notes": [
+  "**A wrong key: Q98.** The question asked which Governor General is linked to the Treaty of Allahabad and the Battle of Buxar and keyed Warren Hastings. The treaty article says it was signed on 16 August 1765 between Shah Alam II and **Robert Clive**, and Hastings appears nowhere on the page. Clive was not in the options at all, so the option set was wrong too: Dalhousie is now Robert Clive and he is keyed.",
+  "**Q84 did not close**: 108000 at 10 per cent for two years gives 89256, and the options were 85000, 88000, 90000 and 95000. The amount is now 108900 so the sum is exactly 90000.",
+  "**Q75 had two true options**: Sattriya (2008) and Bihu (2023) are both UNESCO intangible heritage of Assam. The year in the stem now fixes the answer.",
+  "**Four stems described 2026 events that no source records** - a first-time T20 qualifier, a Zamboye landslide, an ISSF stage gold and a United Nations resolution on map projections. Each moved to a dated fact, and Q71 and Q76 took new keys with their new stems.",
+  "**Q0 and Q89 were my errors, not the key's**: the partnership ratio is asked A to B (5:7) and B's share of 1800 for four of nine days is 800."
+ ]
+}

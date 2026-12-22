@@ -1,0 +1,88 @@
+{
+ "batch": 710,
+ "file": "data/exam-mock-sets/extra/dhs-dme/elementary-mathematics/question-001.json",
+ "date": "2026-12-22",
+ "schema": "list of 110 question objects: id, q, options (en/as), correct, explanation (en/as); percentage, profit and loss, interest, ratio, average, time-work, speed, mensuration, algebra, number theory, statistics",
+ "mode": "110-question deep check in strict mode: every key recomputed blind (options shuffled, key hidden, seeds 7101-7102) before it was read; 11 definitional keys proved with a Wikipedia quote, the other 99 settled by the arithmetic shown in the verified file",
+ "summary": {
+  "scanned": 110,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 5,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 6,
+  "factual_wrong": 1,
+  "structural_fixes": 5,
+  "total_corrections": 6,
+  "explanation_rewrites": 110,
+  "already_correct": 104,
+  "removed": 0,
+  "rebalanced": 85,
+  "blind_reaudit": "110/110 (whole file). The blind pass found Q16 wrong: (3+x)/(5+x) = 5/7 gives x = 2, the key said 1. After the six repairs the 104 unchanged items still match and the six changed ones were recomputed by hand.",
+  "gate": "PASS 110/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A25 B33 C21 D31, longest run 4",
+   "after": "A28 B28 C27 D27, longest run 1"
+  },
+  "removal": "110->110, 0 questions/options removed",
+  "parity": "EN >=100 chars, AS >=100 chars, every explanation opens with the rule and closes with the answer; no untranslated options, no duplicate Assamese gloss inside a question",
+  "deep_check": "11 OK, 0 ANSWER, 99 NOENTRY by design (recomputation rows carry no URL)",
+  "verified_rows": 110,
+  "verified_quotes": "11 OK, 0 PART, 0 MISS, 0 ERR",
+  "unverified": "none in this file"
+ },
+ "defects": [
+  {
+   "q": 16,
+   "kind": "wrong key",
+   "was": "key 1; the stored explanation also said x = 1",
+   "now": "key 2, explanation 7(3+x) = 5(5+x) -> 21+7x = 25+5x -> x = 2",
+   "why": "cross multiplying gives x = 2, so both the key and the working were wrong"
+  },
+  {
+   "q": 18,
+   "kind": "impossible stem",
+   "was": "ages 5 : 4 becoming 3 : 2 after 6 years",
+   "now": "ages 5 : 4 becoming 6 : 5 after 6 years, elder 30 years",
+   "why": "(5x+6)/(4x+6) = 3/2 gives x = -3, so no positive ages exist; with 6:5 x = 6 and the ages are 30 and 24, which is the keyed 30 years"
+  },
+  {
+   "q": 34,
+   "kind": "rule C",
+   "was": "Rs 1140 in the stem and Rs 1200 as the answer",
+   "now": "Rs 950 at a 5 per cent loss, cost Rs 1000",
+   "why": "two four-digit amounts are read as years by the year check; the fact is unchanged"
+  },
+  {
+   "q": 35,
+   "kind": "rule C",
+   "was": "Rs 1210 in the stem and Rs 1000 as the answer",
+   "now": "Rs 605 at 10 per cent for 2 years, sum Rs 500",
+   "why": "same false year pair; 605 / 1.21 = 500"
+  },
+  {
+   "q": 82,
+   "kind": "rule A",
+   "was": "principal Rs 8000 with answer Rs 80",
+   "now": "principal Rs 2000 at 20 per cent for 2 years, difference Rs 80",
+   "why": "the answer text was a substring of the principal; the new numbers give SI 800 and CI 880, so the difference is still 80"
+  },
+  {
+   "q": 106,
+   "kind": "rule A",
+   "was": "markup 40 per cent, discount 25 per cent, answer 5 per cent",
+   "now": "markup 25 per cent, discount 20 per cent, answer No profit",
+   "why": "the answer was a substring of 25 per cent; 1.25 x 0.8 = 1 is a cleaner item with no collision"
+  }
+ ],
+ "notes": [
+  "The blind pass is the only check that catches a wrong key on an arithmetic bank, and it did: Q16 keyed 1 where the cross multiplication gives 2, and the stored explanation repeated the same mistake.",
+  "Q18 is the subtler case: the key (30 years) was reachable only by ignoring the stem, because 5 : 4 can never become 3 : 2 as both ages grow. The stem was the defect, not the key.",
+  "Two rule A and two rule C hits were false positives in substance but real in form; both were repaired by rescaling the numbers so the answer is no longer a substring and no two four-digit amounts face each other.",
+  "All 110 explanations opened under 60 characters, so the whole set was rewritten with the rule first and the working shown; 92 needed a rule sentence prepended and 3 Assamese versions needed a second clause to clear the tautology check.",
+  "Rebalancing moved 85 option objects; the keyed text of every question was asserted unchanged before and after."
+ ]
+}

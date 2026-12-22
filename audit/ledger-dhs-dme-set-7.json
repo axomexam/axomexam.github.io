@@ -1,0 +1,46 @@
+{
+  "batch": 694,
+  "file": "data/exam-mock-sets/dhs-dme/set-7.json",
+  "date": "2026-12-22",
+  "mode": "100-question strict deep check: every key solved independently, arithmetic and reasoning re-derived, grammar applied, Assam, polity and science claims quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 1,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 6,
+    "duplicate_fact": 2,
+    "over_claim": 0,
+    "defects_total": 8,
+    "factual_wrong": 1,
+    "structural_fixes": 7,
+    "total_corrections": 8,
+    "explanation_rewrites": 100,
+    "already_correct": 92,
+    "removed": 0,
+    "rebalanced": 74,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A22 B30 C28 D20, longest run 4",
+      "after": "A25 B25 C25 D25, longest run 1"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
+    "deep_check": "35 OK, 0 ANSWER, 0 QUOTE, 65 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "35 OK, 0 MISS/PART/ERR",
+    "unverified": "none new from this file"
+  },
+  "notes": [
+    "One wrong key: Q23 said 'pen means book, book means bag, bag means table, what do we read with?' We read with a book, and the code renames book as bag, so the answer had to be Bag; the file keyed Book. The substitution puzzle also printed every mapped word in the stem, so it was replaced with a one-step letter code: BOOK to CPPL gives PEN to QFO.",
+    "One unsourceable claim: Q49 asked for the highest peak of Assam and keyed Chengheh Pahar, which has no Wikipedia page. It is now the district of Sualkuchi, whose infobox gives Kamrup.",
+    "Three answers were printed in their stems: Q22 listed rose, lotus, mango and sunflower and keyed Mango; Q50's answer 5 per cent sat inside the stem's 25 per cent, so the discount is now 20 per cent and the profit 12 per cent; Q86's displacement 3 km was the eastward leg, so the question now asks the total walk of 13 km.",
+    "Two items repeated other templates: Q52 was the n - k + 1 rank puzzle of Q1 and is now a photograph family question (Sister); Q57 repeated Q19's three-number average and its answer equalled the average printed in the stem, so it is now the median of 3, 8, 4, 9, 5.",
+    "Q72 asked the district of the Kamakhya Temple; the page gives Nilachal Hill, Guwahati, so the question now asks the city and the answer is Guwahati.",
+    "Q6's options said 'per cent of the Lok Sabha strength' while the page says '15% of the total number of members of the Lok Sabha', so the options now read '15% of the Lok Sabha members' and the answer words match the source.",
+    "All 100 explanations were rewritten: every one opened under the length floor, with 89 EN and 79 AS tautologies.",
+    "74 questions had their options reordered for position balance; comparing with git show HEAD shows 8 stems, 7 option sets and 7 keys changed."
+  ]
+}

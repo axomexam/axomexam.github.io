@@ -1,0 +1,123 @@
+{
+ "batch": 727,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-4.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items; five of them (29, 35, 48, 56, 92) are figure items whose options are drawn as SVG and whose option text is empty",
+ "mode": "100-question deep check: 41 fact items checked against a cited Wikipedia article, 53 reasoning and arithmetic items worked out from the stem, 5 figure items checked against the drawing, and one definitional item (zero error) settled by its definition. Every answer was derived before the keyed index was read; no key was found wrong",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 4,
+  "wrong_figure": 0,
+  "structural": 11,
+  "duplicate_fact": 0,
+  "over_claim": 1,
+  "defects_total": 17,
+  "factual_wrong": 0,
+  "structural_fixes": 11,
+  "total_corrections": 17,
+  "explanation_rewrites": 88,
+  "already_correct": 12,
+  "removed": 0,
+  "rebalanced": 75,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; every derived answer matched the key",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A25 B27 C18 D30, longest run 2",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "74 option glosses rewritten or added",
+  "verified_rows": 100,
+  "verified_quotes": 41,
+  "deep_check": "OK 41, QUOTE 0, ANSWER 0, NOENTRY 59",
+  "unverified": "four stems rested on events or dates that no source supports; all replaced"
+ },
+ "defects": [
+  {
+   "q": 62,
+   "kind": "three right answers",
+   "was": "'What does the W in WWW stand for?' World, Wide and Web are all W-words",
+   "now": "the stem asks for the last W",
+   "why": "one question, one answer"
+  },
+  {
+   "q": 15,
+   "kind": "answer printed, negative stem",
+   "was": "'One name here is not a flower: Rose, Lotus, Lily, Mango'",
+   "now": "which option is a fruit",
+   "why": "rules A and E"
+  },
+  {
+   "q": 61,
+   "kind": "answer printed, negative stem",
+   "was": "'Which word does not belong: Square, Circle, Triangle, Cube'",
+   "now": "which option is three-dimensional",
+   "why": "rules A and E"
+  },
+  {
+   "q": 30,
+   "kind": "answer printed in the stem",
+   "was": "the stem listed Step II, which is the question",
+   "now": "the stem gives the input and Step I only",
+   "why": "the answer must not be on screen"
+  },
+  {
+   "q": 73,
+   "kind": "answer printed in the stem",
+   "was": "'5 days' sat inside '15 days'",
+   "now": "the times are 10 and 20 days and the answer is 8 days",
+   "why": "rule A"
+  },
+  {
+   "q": 91,
+   "kind": "arithmetic did not match the options",
+   "was": "1760 at 8 per cent for 3 years gives 1419.35, which is not an option",
+   "now": "the amount is 1736 and the sum is 1400",
+   "why": "the working and the key must agree"
+  },
+  {
+   "q": 95,
+   "kind": "cipher with no rule",
+   "was": "CLOUD to FWQNE follows no single shift and no option was the coded WATER",
+   "now": "CLOUD is coded FNRXG, a plain shift of three, and WATER is ZDWHU",
+   "why": "one rule, one answer"
+  },
+  {
+   "q": 5,
+   "kind": "unsourced claim",
+   "was": "the stem said he passed away in August 2026, which the article does not say",
+   "now": "the stem asks his field of work",
+   "why": "a question must rest on a sourced fact"
+  },
+  {
+   "q": 16,
+   "kind": "unverifiable result",
+   "was": "a bronze at the 2025 BWF World Championships",
+   "now": "the first Indian doubles pair to reach number one",
+   "why": "the article states it"
+  },
+  {
+   "q": 19,
+   "kind": "event has not happened",
+   "was": "the 2026 FIH Women World Cup",
+   "now": "the 2020 Tokyo bronze medal match, after which India finished fourth",
+   "why": "the article records it"
+  },
+  {
+   "q": 26,
+   "kind": "event has not happened",
+   "was": "the 2026 Rugby League World Cup",
+   "now": "the 2021 tournament, hosted by England",
+   "why": "the article records it"
+  }
+ ],
+ "notes": [
+  "**No wrong key this time**, and two of the defects were questions with more than one right answer: Q62 asked what the W in WWW stands for, and World, Wide and Web all fit.",
+  "**Two odd-one-out stems again printed their own answers** (Q15, Q61), the same class as batch 725 Q22, Q30 and Q47.",
+  "**Two arithmetic items did not close.** Q91's amount gave 1419.35, which was not an option, so the amount is now 1736 and the sum 1400. Q95's cipher followed no rule at all, so it is now a plain shift of three.",
+  "**Three stems rested on events that have not happened or results no source records** (Q16, Q19, Q26); each moved to a dated fact the cited article states.",
+  "**Q31 is a good reminder to check before rewriting**: the Tamil Nadu chief minister item looked like a future claim, but the article's short description already says chief minister since 2026, so the key stood."
+ ]
+}

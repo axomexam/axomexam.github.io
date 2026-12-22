@@ -1,0 +1,119 @@
+{
+ "batch": 726,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-3.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items; ten of them (18, 23, 29, 35, 38, 48, 74, 79, 87, 95) are figure items whose options are drawn as SVG and whose option text is empty",
+ "mode": "100-question deep check: 43 fact items checked against a cited Wikipedia article, 46 reasoning puzzles worked out from the clues, 10 figure items checked against the drawn figure. Every answer was derived before the keyed index was read. One key was wrong (Q84), two stems carried numbers no single rule could satisfy (Q11, Q27), and four stems rested on events that have not happened",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 1,
+  "unsourced_claim": 4,
+  "wrong_figure": 0,
+  "structural": 10,
+  "duplicate_fact": 0,
+  "over_claim": 1,
+  "defects_total": 16,
+  "factual_wrong": 1,
+  "structural_fixes": 10,
+  "total_corrections": 16,
+  "explanation_rewrites": 89,
+  "already_correct": 12,
+  "removed": 0,
+  "rebalanced": 76,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; Q84 was the only place my answer and the key differed and the key was wrong",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A31 B21 C27 D21, longest run 4",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "65 option glosses rewritten or added",
+  "verified_rows": 100,
+  "verified_quotes": 43,
+  "deep_check": "OK 43, QUOTE 0, ANSWER 0, NOENTRY 57 (arithmetic, reasoning, figure and assertion-reason items carry no source field)",
+  "unverified": "four stems that rested on events that have not happened were moved to dated facts; none left open"
+ },
+ "defects": [
+  {
+   "q": 84,
+   "kind": "wrong key",
+   "was": "the key said 0.75 for the LCM of 0.25, 0.5 and 0.75, but 0.75 is not a multiple of 0.5",
+   "now": "the key is 1.5, which all three divide exactly",
+   "why": "an LCM must be a multiple of every number in the set",
+   "source": "https://en.wikipedia.org/wiki/Least_common_multiple",
+   "quote": "is the smallest positive integer that is divisible by both a and b"
+  },
+  {
+   "q": 11,
+   "kind": "numbers did not fit the key",
+   "was": "6 @ 2 = 36 and 4 @ 3 = 64 fitted a to the power b, which gives 25, and 25 was not an option",
+   "now": "the givens are 6 @ 2 = 64 and 4 @ 3 = 49, so the rule squares the sum and 49 is right",
+   "why": "examples and key must follow one rule"
+  },
+  {
+   "q": 27,
+   "kind": "ambiguous stem",
+   "was": "'Who founded the Gupta empire?' mixes the dynasty founder (Sri Gupta) with the empire",
+   "now": "whose coronation in 320 CE begins the empire",
+   "why": "the article dates the empire from the coronation of Chandragupta I"
+  },
+  {
+   "q": 28,
+   "kind": "event has not happened",
+   "was": "the scorer of the 2026 World Cup final",
+   "now": "the 2024 Kopa Trophy winner",
+   "why": "a question must rest on a fact"
+  },
+  {
+   "q": 13,
+   "kind": "unsourced claim",
+   "was": "a Nipah outbreak in West Bengal in January 2026",
+   "now": "which virus passes from fruit bats and inflames the brain",
+   "why": "the article states the bat link"
+  },
+  {
+   "q": 37,
+   "kind": "event has not happened",
+   "was": "the 2026 Commonwealth Games medal position",
+   "now": "the 2022 position",
+   "why": "the 2022 result is recorded"
+  },
+  {
+   "q": 57,
+   "kind": "event has not happened",
+   "was": "the 2026 Women Candidates winner",
+   "now": "the first Indian woman Grandmaster",
+   "why": "the article records Koneru Humpy"
+  },
+  {
+   "q": 51,
+   "kind": "meta-stem",
+   "was": "'a recently deceased dancer'",
+   "now": "the clause is gone",
+   "why": "a meta-stem cannot be verified"
+  },
+  {
+   "q": 63,
+   "kind": "unsourced claim",
+   "was": "the Punchhi Commission has no article",
+   "now": "the Sarkaria Commission, same subject, keyed answer unchanged",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 43,
+   "kind": "unsourced claim",
+   "was": "the Banaras Sanskrit College has no article",
+   "now": "which movement Raja Ram Mohan Roy founded, keyed to the Brahmo Samaj",
+   "why": "the Brahmo Samaj article names him"
+  }
+ ],
+ "notes": [
+  "**A wrong key, the first in three batches.** Q84 asked for the LCM of 0.25, 0.5 and 0.75 and keyed 0.75. 0.75 is not a multiple of 0.5, so it cannot be a common multiple at all; 1.5 is, and it is the least. The same defect had also put the answer inside the stem, because the stem lists the three numbers.",
+  "**Q11's examples could not produce its key.** 6 @ 2 = 36 and 4 @ 3 = 64 fit a to the power b, and then 5 @ 2 = 25, which was not among the options. The examples are now 64 and 49, so the rule squares the sum and 49 is right.",
+  "**Four stems described events that have not happened**: the 2026 World Cup final, the 2026 Commonwealth Games, the 2026 Women Candidates, and a January 2026 outbreak. Each moved to a dated fact the cited article records.",
+  "**Q27 mixed dynasty and empire.** Sri Gupta founded the ruling dynasty; the empire is dated from the coronation of Chandragupta I in 320 CE. The stem now says so.",
+  "**Ten figure items** have their options drawn as SVG, so their explanations were checked against the figure.",
+  "**Q77 and Q78 are assertion-reason items** whose option text is a verdict sentence, which no article can contain; they carry a logic note instead of a source."
+ ]
+}

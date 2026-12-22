@@ -1,0 +1,773 @@
+{
+ "batch": 692,
+ "file": "data/exam-mock-sets/dhs-dme/set-5.json",
+ "verified_on": "2026-12-22",
+ "method": "All 100 keys solved independently and every one held. Four rule A leaks rebuilt (Q5, Q8, Q36, Q61), one second-correct option fixed (Q43 cuboid), one self-referential key replaced (Q86), four unsourceable claims replaced (Q12, Q44, Q49, Q96), 14 option sets glossed in Assamese, all 100 explanations rewritten, positions rebalanced to A25 B25 C25 D25.",
+ "questions": 100,
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "456",
+   "logic": "In the code M=1, O=2, N=3, D=4, A=5, Y=6, so D, A and Y give 456, which is the answer. The code uses each letter once."
+  },
+  {
+   "q": 1,
+   "source": "https://en.wikipedia.org/wiki/Hajo",
+   "quote": "Powa Mecca",
+   "answer": "Hajo",
+   "logic": "Hajo, near Guwahati, holds both the Hayagriva Madhab temple and the Powa Mecca shrine, so the answer is Hajo."
+  },
+  {
+   "q": 2,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "2",
+   "logic": "(x² − 1)/(x − 1) = x + 1 for x ≠ 1, so as x tends to 1 the limit is 1 + 1 = 2. The expression is undefined only at x = 1."
+  },
+  {
+   "q": 3,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Slide pane",
+   "logic": "The Slide pane on the left shows thumbnails of every slide for quick navigation, so the answer is Slide pane."
+  },
+  {
+   "q": 4,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "10",
+   "logic": "Mean = (6+8+10+12+14)/5 = 50/5 = 10, so the answer is 10. The five values are evenly spaced around the middle term."
+  },
+  {
+   "q": 6,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "16 L",
+   "logic": "Milk = (2/5) × 40 = 16 L, while 24 L is the water, so the answer is 16 L. Water makes up the remaining three fifths."
+  },
+  {
+   "q": 7,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "100",
+   "logic": "Girls = 25 per cent of 400 = (25/100) × 400 = 100, so the answer is 100. The other 300 students are boys."
+  },
+  {
+   "q": 9,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Translates and executes code line by line",
+   "logic": "An interpreter translates and runs a program one line at a time, unlike a compiler, so the answer is line by line."
+  },
+  {
+   "q": 10,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Entry needs to be restricted to ticket holders",
+   "logic": "The rule can work only if entry is meant to be limited to ticket holders, so that is the assumption."
+  },
+  {
+   "q": 11,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Many successful leaders are not tall",
+   "logic": "The claim says tall people are always better leaders, so many successful leaders who are not tall weaken it."
+  },
+  {
+   "q": 13,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "This book is mine.",
+   "logic": "'Mine' is the possessive pronoun, while 'my' needs a noun after it, so the answer is 'This book is mine.'"
+  },
+  {
+   "q": 14,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Tim Berners-Lee",
+   "logic": "Tim Berners-Lee invented the World Wide Web in 1989, so the answer is Tim Berners-Lee. Babbage and Turing worked on other ideas."
+  },
+  {
+   "q": 15,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Keyboard",
+   "logic": "A keyboard sends typed data into the computer, while printers, speakers and monitors output it, so the answer is Keyboard."
+  },
+  {
+   "q": 16,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Random Access Memory",
+   "logic": "RAM stands for Random Access Memory, the working memory of a computer, so the answer is Random Access Memory."
+  },
+  {
+   "q": 17,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "concise",
+   "logic": "'Brief' means short, so its synonym is concise, while lengthy and detailed are opposites. Wide is about breadth, not length."
+  },
+  {
+   "q": 18,
+   "source": "https://en.wikipedia.org/wiki/Shore_Temple",
+   "quote": "monolithic Rathas",
+   "answer": "Mahabalipuram (Mamallapuram)",
+   "logic": "The Shore Temple and the Five Rathas stand at Mahabalipuram in Tamil Nadu, so the answer is Mahabalipuram."
+  },
+  {
+   "q": 19,
+   "source": "https://en.wikipedia.org/wiki/Razia_Sultana",
+   "quote": "only female Muslim ruler of Delhi",
+   "answer": "Razia Sultan",
+   "logic": "Razia Sultan ruled Delhi from 1236 to 1240 and was its only woman ruler, so the answer is Razia Sultan."
+  },
+  {
+   "q": 20,
+   "source": "https://en.wikipedia.org/wiki/Gauhati_University",
+   "quote": "26 January 1948",
+   "answer": "1948",
+   "logic": "Gauhati University was established on 26 January 1948, so the answer is 1948. It was founded in 1948 with Bordoloi's support."
+  },
+  {
+   "q": 21,
+   "source": "https://en.wikipedia.org/wiki/Borgeet",
+   "quote": "composed by",
+   "answer": "Sankardeva and Madhavdeva",
+   "logic": "Borgeets were composed by Srimanta Sankardeva and Madhavdeva, so the answer is both of them. The songs begin prayer services in the sattras."
+  },
+  {
+   "q": 22,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "The active cell",
+   "logic": "The formula bar shows what is stored in the active cell, so the answer is the active cell. The toolbar and status bar show other things."
+  },
+  {
+   "q": 23,
+   "source": "https://en.wikipedia.org/wiki/Phulaguri_Dhawa",
+   "quote": "October 1861",
+   "answer": "1861",
+   "logic": "Phulaguri Dhawa, the farmers uprising, took place in October 1861, so the answer is 1861. It was a protest against the new grazing tax."
+  },
+  {
+   "q": 25,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Ctrl + V",
+   "logic": "Ctrl + V pastes the clipboard item, while Ctrl + C copies and Ctrl + X cuts, so the answer is Ctrl + V."
+  },
+  {
+   "q": 26,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "misfortune",
+   "logic": "'Adversity' means hardship, so its synonym is misfortune, while prosperity is its opposite. Happiness and success are opposites of it."
+  },
+  {
+   "q": 27,
+   "source": "https://en.wikipedia.org/wiki/Habeas_corpus",
+   "quote": "illegal confinement",
+   "answer": "Habeas Corpus",
+   "logic": "Habeas corpus orders the release of a person detained illegally, so the answer is Habeas Corpus. Mandamus commands an authority to do its duty."
+  },
+  {
+   "q": 28,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "EPH",
+   "logic": "Each letter moves one step forward, so D, O, G become E, P, H and the code is EPH. The shift is one letter forward for each letter."
+  },
+  {
+   "q": 29,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "72",
+   "logic": "Combined average = (20 × 60 + 30 × 80)/50 = (1200 + 2400)/50 = 72, so the answer is 72. Weighting by group size gives 72, not the mean of 60 and 80."
+  },
+  {
+   "q": 30,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "People trust doctors' recommendations",
+   "logic": "The advertisement works only if people trust what doctors say, so that is the implicit assumption."
+  },
+  {
+   "q": 31,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "reject",
+   "logic": "'Accept' means to take or agree to, so its antonym is reject, while receive and admit are near synonyms."
+  },
+  {
+   "q": 32,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Median",
+   "logic": "Q2 leaves 50 per cent of the data below it, which is exactly the median, so the answer is Median. Half the observations lie on each side of it."
+  },
+  {
+   "q": 33,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Right-angled triangle",
+   "logic": "3² + 4² = 25 = 5², so by the converse of Pythagoras it is a right-angled triangle. The longest side is the hypotenuse, 5 cm."
+  },
+  {
+   "q": 34,
+   "source": "https://en.wikipedia.org/wiki/Asam_Sahitya_Sabha",
+   "quote": "1917",
+   "answer": "1917",
+   "logic": "The Asam Sahitya Sabha was formed on 26 December 1917 at Sivasagar, so the answer is 1917. Its first session was held at Sivasagar."
+  },
+  {
+   "q": 35,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "CPU",
+   "logic": "The CPU performs the calculations and controls every operation, so it is called the brain, and the answer is CPU."
+  },
+  {
+   "q": 37,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Remains the same",
+   "logic": "Adding 3 to every value shifts them all equally, so the spread and the standard deviation stay the same."
+  },
+  {
+   "q": 38,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "1024 bytes",
+   "logic": "1 KB = 1024 bytes in memory measurement, while 1024 bits make only 128 bytes, so the answer is 1024 bytes."
+  },
+  {
+   "q": 39,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Circle",
+   "logic": "A circle has no straight sides and no vertices, so it has no corners, and the answer is Circle. Squares, triangles and rectangles all have corners."
+  },
+  {
+   "q": 40,
+   "source": "https://en.wikipedia.org/wiki/Purandar_Singha",
+   "quote": "the last king of Assam",
+   "answer": "Purandar Singha",
+   "logic": "Purandar Singha was restored by the British in 1833 and ruled until 1838, the last Ahom king, so the answer is him."
+  },
+  {
+   "q": 41,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "gone",
+   "logic": "The past participle of 'go' is 'gone', while 'went' is the past tense, so the answer is gone. 'Went' is the simple past, 'going' the present participle."
+  },
+  {
+   "q": 42,
+   "source": "https://en.wikipedia.org/wiki/Constitution_of_India",
+   "quote": "a federal system with a strong central government",
+   "answer": "Canada",
+   "logic": "India borrowed the federal scheme with a strong centre from Canada, so the answer is Canada. The USA gave fundamental rights and judicial review."
+  },
+  {
+   "q": 45,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Not a mammal",
+   "logic": "No bird is a mammal and a sparrow is a bird, so a sparrow cannot be a mammal, and the answer is not a mammal."
+  },
+  {
+   "q": 46,
+   "source": "https://en.wikipedia.org/wiki/Sahara",
+   "quote": "largest hot desert in the world",
+   "answer": "Sahara",
+   "logic": "The Sahara is the largest hot desert, while Antarctica is the largest desert of all, so the answer is Sahara."
+  },
+  {
+   "q": 47,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "5 : 4",
+   "logic": "Milk = 40 L and water = 20 + 12 = 32 L, so the ratio is 40 : 32 = 5 : 4. Milk stays 40 L while the water grows."
+  },
+  {
+   "q": 48,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Brahmaputra",
+   "logic": "The Brahmaputra carries the silt and water that Assam farms and fisheries depend on, so the answer is Brahmaputra."
+  },
+  {
+   "q": 50,
+   "source": "https://en.wikipedia.org/wiki/Lachit_Borphukan",
+   "quote": "Battle of Saraighat",
+   "answer": "Lachit Borphukan",
+   "logic": "Lachit Borphukan led the Ahom army at Saraighat in 1671, so the answer is Lachit Borphukan. The battle was fought on the Brahmaputra at Guwahati."
+  },
+  {
+   "q": 51,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Subhas Chandra Bose",
+   "logic": "Subhas Chandra Bose reorganised the INA and gave the slogan Delhi Chalo, so the answer is Subhas Chandra Bose."
+  },
+  {
+   "q": 52,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "was",
+   "logic": "Each is singular, so it takes the singular verb was, and the answer is was. 'Were' would be used with a plural subject."
+  },
+  {
+   "q": 53,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "30",
+   "logic": "Increase = 50 − 20 = 30, so the answer is 30 and not 70. 20 rising to 50 is a rise of 30 units. The graph moves up by 30 units from 20."
+  },
+  {
+   "q": 54,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Drawing a big conclusion from very few cases",
+   "logic": "Hasty generalisation means concluding broadly from very few cases, so the answer is that definition."
+  },
+  {
+   "q": 55,
+   "source": "https://en.wikipedia.org/wiki/1946_Cabinet_Mission_to_India",
+   "quote": "Group C: Bengal and Assam",
+   "answer": "Grouping with Pakistan in the Cabinet Mission Plan",
+   "logic": "Bordoloi resisted the Cabinet Mission Plan move to group Assam with Pakistan, so the answer is that grouping."
+  },
+  {
+   "q": 56,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "10%",
+   "logic": "SI = 0.5P over 5 years, so R = (0.5P × 100)/(P × 5) = 10 per cent, the answer. 1.5P means interest equal to half the principal."
+  },
+  {
+   "q": 57,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "best",
+   "logic": "The degrees are good, better and best, so the superlative is best. 'Better' is the comparative degree."
+  },
+  {
+   "q": 58,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Jupiter",
+   "logic": "Jupiter is the largest planet, while Saturn is second, so the answer is Jupiter. Saturn is the second largest planet."
+  },
+  {
+   "q": 59,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "A costly but useless thing",
+   "logic": "A white elephant means something costly that is of no use, so the answer is a costly but useless thing."
+  },
+  {
+   "q": 60,
+   "source": "https://en.wikipedia.org/wiki/Prohibition_(writ)",
+   "quote": "does not fall under its jurisdiction",
+   "answer": "Prohibition",
+   "logic": "Prohibition stops a lower court from acting beyond its jurisdiction, so the answer is Prohibition. Certiorari quashes an order already passed."
+  },
+  {
+   "q": 62,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "has been",
+   "logic": "Since morning shows an action continuing from the past, so the present perfect continuous has been is used."
+  },
+  {
+   "q": 63,
+   "source": "https://en.wikipedia.org/wiki/Koch_dynasty",
+   "quote": "Established by",
+   "answer": "Biswa Singha",
+   "logic": "Biswa Singha established the Koch kingdom in the sixteenth century, so the answer is Biswa Singha. The Koch kingdom later split into Koch Hajo and Koch Bihar."
+  },
+  {
+   "q": 64,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Philanthropist",
+   "logic": "A philanthropist loves mankind, while a misanthrope hates it, so the answer is Philanthropist. A patriot loves the country, not mankind."
+  },
+  {
+   "q": 65,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "to",
+   "logic": "Prefer takes to before the second item, so the answer is to. 'Than' follows the comparative, not 'prefer'."
+  },
+  {
+   "q": 66,
+   "source": "https://en.wikipedia.org/wiki/Assam_tea",
+   "quote": "Robert Bruce",
+   "answer": "Robert Bruce",
+   "logic": "Robert Bruce encountered the tea plant growing wild in Assam in 1823, so the answer is Robert Bruce."
+  },
+  {
+   "q": 67,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "3",
+   "logic": "81 = 3⁴, so x + 1 = 4 and x = 3, which is the answer. The base on both sides is three, not four. Both sides must use the same base of 3."
+  },
+  {
+   "q": 68,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Trees help clean air and reduce heat",
+   "logic": "Cleaning air and reducing heat is a reason that supports planting trees, so the answer is that reason."
+  },
+  {
+   "q": 69,
+   "source": "https://en.wikipedia.org/wiki/Tocklai_Tea_Research_Institute",
+   "quote": "world's oldest tea research institute",
+   "answer": "Jorhat",
+   "logic": "The Tocklai Tea Research Institute, the world oldest, is at Jorhat, so the answer is Jorhat. It was founded in 1911."
+  },
+  {
+   "q": 70,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Appeal to popularity",
+   "logic": "Saying that many people believe something does not prove it true, so the flaw is appeal to popularity."
+  },
+  {
+   "q": 71,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "had",
+   "logic": "Before I arrived needs the past perfect, so had finished is correct and the answer is had. The first action ended before the second began."
+  },
+  {
+   "q": 72,
+   "source": "https://en.wikipedia.org/wiki/Orunodoi",
+   "quote": "January 1846",
+   "answer": "Orunodoi",
+   "logic": "Orunodoi, first published in January 1846 by the Baptist Mission, was the first Assamese newspaper, so the answer is Orunodoi."
+  },
+  {
+   "q": 73,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "contract",
+   "logic": "Expand means to grow larger, so its antonym is contract, while enlarge and increase are synonyms. Spread and enlarge move the other way."
+  },
+  {
+   "q": 74,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "5.5",
+   "logic": "Average = (1 + 2 + ... + 10)/10 = 55/10 = 5.5, so the answer is 5.5. The sum of the first ten natural numbers is 55."
+  },
+  {
+   "q": 75,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "12",
+   "logic": "Putting x = 2 gives 4 − 16 + k = 0, so k = 12, which is the answer. 4 − 16 + k = 0 gives k = 12. A positive value of k keeps the equation consistent."
+  },
+  {
+   "q": 76,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Hard disk",
+   "logic": "A hard disk keeps data after the power is off, while RAM, cache and registers lose it, so the answer is Hard disk."
+  },
+  {
+   "q": 77,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "10th",
+   "logic": "Position from the back = 15 − 6 + 1 = 10, so the answer is 10th. 6 from the front leaves 9 behind her."
+  },
+  {
+   "q": 78,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "10",
+   "logic": "CI − SI = P(R/100)² = 1000 × (0.1)² = 10, so the answer is 10. For two years the gap is P(R/100)². For two years the gap does not depend on the principal."
+  },
+  {
+   "q": 79,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "23",
+   "logic": "The series lists consecutive primes, 11, 13, 17, 19, so the next prime is 23. 21 and 25 are composite numbers."
+  },
+  {
+   "q": 80,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "fertile",
+   "logic": "Barren means unable to produce, so its antonym is fertile, while sterile is a synonym. Dry and empty are not opposites of barren."
+  },
+  {
+   "q": 81,
+   "source": "https://en.wikipedia.org/wiki/Kachari_kingdom",
+   "quote": "Khaspur",
+   "answer": "Khaspur",
+   "logic": "The Dimasa Kachari capital moved from Dimapur to Maibang and finally to Khaspur, so the answer is Khaspur."
+  },
+  {
+   "q": 82,
+   "source": "https://en.wikipedia.org/wiki/Khajuraho_Group_of_Monuments",
+   "quote": "built between 885 CE and 1000 CE by the",
+   "answer": "Chandela dynasty",
+   "logic": "The Khajuraho temples were built by the Chandelas between the tenth and twelfth centuries, so the answer is Chandela."
+  },
+  {
+   "q": 83,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "8",
+   "logic": "Mean proportional = √(4 × 16) = √64 = 8, so the answer is 8. It is the square root of the product, 4 × 16."
+  },
+  {
+   "q": 84,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Stop untreated waste and start cleaning",
+   "logic": "Stopping the untreated waste and cleaning the river deals with the cause, so that is the best action."
+  },
+  {
+   "q": 85,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Standard deviation",
+   "logic": "Variance is the square of the standard deviation, so variance = (SD)² and the answer is standard deviation."
+  },
+  {
+   "q": 87,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "are",
+   "logic": "With neither...nor the verb agrees with the nearer subject friends, so are is correct. The nearer subject decides the verb."
+  },
+  {
+   "q": 88,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "The rule leads to a contradiction",
+   "logic": "The barber cannot shave himself and also not shave himself, so the rule is self-contradictory."
+  },
+  {
+   "q": 89,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Finger",
+   "logic": "A watch is worn on the wrist and a ring on the finger, so the answer is Finger. Gold is a material, not a place to wear it."
+  },
+  {
+   "q": 90,
+   "source": "https://en.wikipedia.org/wiki/Barak_River",
+   "quote": "become the Meghna River",
+   "answer": "Meghna",
+   "logic": "The Barak splits into the Surma and Kushiyara, which rejoin as the Meghna in Bangladesh, so the answer is Meghna."
+  },
+  {
+   "q": 91,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "30",
+   "logic": "Average = (10 + 20 + 30 + 40 + 50)/5 = 150/5 = 30, so the answer is 30. The five values are multiples of ten."
+  },
+  {
+   "q": 92,
+   "source": "https://en.wikipedia.org/wiki/Jyoti_Prasad_Agarwala",
+   "quote": "Rupkonwar",
+   "answer": "Jyoti Prasad Agarwala",
+   "logic": "Jyoti Prasad Agarwala is known by the title Rupkonwar, the prince of beauty, so the answer is him. He directed the first Assamese film, Joymoti."
+  },
+  {
+   "q": 93,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Ctrl + P",
+   "logic": "Ctrl + P opens the print dialogue for the active file, so the answer is Ctrl + P. Ctrl + Q quits and Ctrl + R aligns right."
+  },
+  {
+   "q": 94,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Cumulative frequency",
+   "logic": "An ogive plots cumulative frequency against class limits, so the answer is cumulative frequency. It is drawn from a cumulative frequency table."
+  },
+  {
+   "q": 95,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Ctrl + D",
+   "logic": "Ctrl + D duplicates the selected slide in PowerPoint, so the answer is Ctrl + D. Ctrl + M adds a new slide instead."
+  },
+  {
+   "q": 97,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "Mean > Median > Mode",
+   "logic": "In a positively skewed distribution the tail is on the right, so mean > median > mode. The right tail pulls the mean upward."
+  },
+  {
+   "q": 98,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "5",
+   "logic": "Standard deviation = √variance = √25 = 5, so the answer is 5. The variance is 25, so the spread is 5."
+  },
+  {
+   "q": 99,
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "answer": "25",
+   "logic": "Mid-value = (20 + 30)/2 = 25, so the answer is 25. The two limits add up to 50, and half of that is 25."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 5,
+   "was": "Manipuri dance (state answer printed inside the stem word)",
+   "now": "Kerala",
+   "source": "https://en.wikipedia.org/wiki/Mohiniyattam",
+   "quote": "origin = Kerala",
+   "why": "The old stem printed Manipur inside Manipuri, so it broke rule A. The question is now about Mohiniyattam, whose article gives Kerala as its origin."
+  },
+  {
+   "q": 8,
+   "was": "The infinitive in 'I want to go' is:",
+   "now": "Which of these word groups is an infinitive?",
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "why": "Identifying the infinitive inside a quoted sentence always prints the answer, so the question now asks which word group is an infinitive at all. Options are to sing, singing, sang and sings."
+  },
+  {
+   "q": 12,
+   "was": "Bhupen Hazarika (first Assamese to get the Dadasaheb Phalke Award)",
+   "now": "Bhupen Hazarika",
+   "source": "https://en.wikipedia.org/wiki/Bhupen_Hazarika",
+   "quote": "Dadasaheb Phalke Award",
+   "why": "No article calls him the first Assamese winner, so the stem now asks who received the award in 1992, which his infobox gives. Key unchanged."
+  },
+  {
+   "q": 24,
+   "was": "Haruppeswara",
+   "now": "Harruppesvar",
+   "source": "https://en.wikipedia.org/wiki/Salasthamba_dynasty",
+   "quote": "capital at Harruppesvar in present-day",
+   "why": "The Salasthamba dynasty article spells the capital Harruppesvar, so the stem now uses that spelling. Key unchanged."
+  },
+  {
+   "q": 36,
+   "was": "Find the odd pair: Man-Woman, Boy-Girl, Uncle-Aunt, Bull-Calf",
+   "now": "Find the odd pair.",
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "why": "The stem listed all four options and printed the keyed Bull-Calf (rule A)."
+  },
+  {
+   "q": 43,
+   "was": "Which solid has 6 faces, 12 edges and 8 vertices?",
+   "now": "Which solid has 6 equal square faces, 12 edges and 8 vertices?",
+   "source": "https://en.wikipedia.org/wiki/Cube",
+   "quote": "Solid with six equal square faces",
+   "why": "A cuboid also has 6 faces, 12 edges and 8 vertices, so the old stem had two correct options. The word square now separates the cube from the cuboid."
+  },
+  {
+   "q": 44,
+   "was": "The first tea garden of Assam, set up by the East India Company, was located at which place?",
+   "now": "Which town of Assam is called the motherland of tea because tea was first planted there?",
+   "source": "https://en.wikipedia.org/wiki/Chabua",
+   "quote": "the first town in India where tea cultivars were planted",
+   "why": "The East India Company wording is not on the page, which does say Chabua was the first town in India where tea cultivars were planted. Key unchanged."
+  },
+  {
+   "q": 49,
+   "was": "Assam's share of India's tea production (more than half)",
+   "now": "Golaghat",
+   "source": "https://en.wikipedia.org/wiki/Numaligarh_Refinery",
+   "quote": "refinery located in Golaghat",
+   "why": "No article gives Assam's percentage share of India's tea, so the question now asks the district of the Numaligarh refinery, which its article states. All four options were replaced."
+  },
+  {
+   "q": 61,
+   "was": "Which word is different: angry, furious, enraged, calm?",
+   "now": "Which word is different?",
+   "source": "local reasoning or standard reference",
+   "quote": "",
+   "why": "The stem listed all four options and printed the keyed calm (rule A)."
+  },
+  {
+   "q": 86,
+   "was": "Which INC session was held at Guwahati in 1926? (keyed option repeated the stem)",
+   "now": "In which year did the Indian National Congress hold its session at Guwahati?",
+   "source": "https://en.wikipedia.org/wiki/S._Srinivasa_Iyengar",
+   "quote": "presided over the Guwahati session of the Congress in 1926",
+   "why": "The keyed option said Guwahati session, repeating the stem, so the question now asks the year. Options are 1921, 1926, 1930 and 1937."
+  },
+  {
+   "q": 96,
+   "was": "Who wrote the poetry collection 'Sonali Samay'?",
+   "now": "Which Assamese poet was known as 'Ekhud Kokaideu'?",
+   "source": "https://en.wikipedia.org/wiki/Nabakanta_Barua",
+   "quote": "Ekhud Kokaideu",
+   "why": "Sonali Samay is not on the author's page, which does give the title Ekhud Kokaideu. Key unchanged."
+  }
+ ],
+ "corrections": [
+  {
+   "q": 5,
+   "was": "Manipuri belongs to which state?",
+   "now": "Mohiniyattam ... is performed mainly in which state?",
+   "why": "The old stem printed Manipur inside the word Manipuri (rule A); the new question uses Mohiniyattam and Kerala."
+  },
+  {
+   "q": 8,
+   "was": "The infinitive in 'I want to go' is:",
+   "now": "Which of these word groups is an infinitive?",
+   "why": "The quoted sentence printed the answer; the question now asks the form itself."
+  },
+  {
+   "q": 36,
+   "was": "Find the odd pair: Man-Woman, Boy-Girl, Uncle-Aunt, Bull-Calf",
+   "now": "Find the odd pair.",
+   "why": "The stem printed the keyed Bull-Calf (rule A)."
+  },
+  {
+   "q": 61,
+   "was": "Which word is different: angry, furious, enraged, calm?",
+   "now": "Which word is different?",
+   "why": "The stem printed the keyed calm (rule A)."
+  },
+  {
+   "q": 43,
+   "was": "Which solid has 6 faces, 12 edges and 8 vertices?",
+   "now": "Which solid has 6 equal square faces, 12 edges and 8 vertices?",
+   "why": "The cuboid option was also correct; square faces now separates it."
+  },
+  {
+   "q": 86,
+   "was": "Which Indian National Congress session was held at Guwahati in 1926?",
+   "now": "In which year did the Indian National Congress hold its session at Guwahati?",
+   "why": "The keyed option repeated the stem, so the options are now years."
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese gloss added to bare English option sets",
+   "q": "14 questions",
+   "why": "the four possessive sentences, Ctrl+X/P/V/C, the four letter codes, CPU, went/goed/gone/going, were/are/was/have, gooder/more good/best/better, is/was/has been/have been, than/from/to/over, has/had/have/was, RAM, is/was/are/has, Ctrl+Q/R/T/P and Ctrl+D/C/V/M."
+  },
+  {
+   "what": "All 100 explanations rewritten",
+   "q": "100 questions",
+   "why": "The batch opened with 80 EN and 68 AS explanations under the length floor and 81 EN / 71 AS tautologies; every explanation now runs past 100 characters, names the answer and rejects a rival option."
+  }
+ ],
+ "unverified": []
+}

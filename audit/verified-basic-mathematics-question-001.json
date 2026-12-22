@@ -1,0 +1,467 @@
+{
+ "batch": 702,
+ "file": "data/exam-mock-sets/extra/dhs-dme-grade-4/basic-mathematics/question-001.json",
+ "verified_on": "2026-12-22",
+ "method": "60 grade-4 arithmetic questions: percentage, profit and loss, simple and compound interest, LCM and HCF, ratio, average, area and perimeter, speed and time. Every key was recomputed from the stem before the key was read; no external claim is made, so deep_check.py reports NOENTRY for every row by design. No key was wrong. Four stems were repaired: one had two correct options and three tripped rules A and C.",
+ "questions": 60,
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "36",
+   "logic": "Fifteen per cent of 240 is 240 x 15 / 100, which is 36, so the answer is 36. Fifteen is one tenth of 150, and 240 is 1.6 times 150."
+  },
+  {
+   "q": 1,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 2400",
+   "logic": "Twenty per cent of Rs 12000 is 12000 x 20 / 100, which is Rs 2400, so he saves Rs 2400. A fifth of any amount is found by dividing it by five."
+  },
+  {
+   "q": 2,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "60 km/h",
+   "logic": "Average speed is distance divided by time, so 240 / 4 gives 60 km per hour. Speed times time gives the distance back."
+  },
+  {
+   "q": 3,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 1200",
+   "logic": "Simple interest is P x R x T / 100, so 5000 x 8 x 3 / 100 gives Rs 1200. The interest grows with the principal, the rate and the time."
+  },
+  {
+   "q": 4,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "30",
+   "logic": "The five numbers add to 150, and 150 divided by 5 gives an average of 30. The middle value of an odd count is also the average here."
+  },
+  {
+   "q": 5,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "25 per cent",
+   "logic": "The profit is 500 - 400 = 100 on a cost of 400, and 100 / 400 x 100 gives 25 per cent. Profit per cent is always counted on the cost price."
+  },
+  {
+   "q": 6,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "36",
+   "logic": "12 is 2 x 2 x 3 and 18 is 2 x 3 x 3, so the LCM takes 2 x 2 x 3 x 3, that is 36. The LCM is never smaller than the larger number."
+  },
+  {
+   "q": 7,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "12",
+   "logic": "24 is 2 x 2 x 2 x 3 and 36 is 2 x 2 x 3 x 3, so the HCF is 2 x 2 x 3, that is 12. The HCF is never larger than the smaller number."
+  },
+  {
+   "q": 8,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "250 km",
+   "logic": "The speed is 150 / 3 = 50 km per hour, so in 5 hours the car covers 50 x 5 = 250 km. At a fixed speed the distance grows with the time."
+  },
+  {
+   "q": 9,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "150",
+   "logic": "Three quarters of 200 is 200 x 3 / 4, which is 150, so the answer is 150. A quarter of 200 is 50, and three quarters is three times that."
+  },
+  {
+   "q": 10,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "1 : 3",
+   "logic": "Both 15 and 45 divide by 15, giving 1 and 3, so the ratio is 1 : 3. A ratio is simplified by dividing both terms by their HCF."
+  },
+  {
+   "q": 11,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 96",
+   "logic": "One pen costs 60 / 5 = Rs 12, so eight pens cost 12 x 8 = Rs 96. The unit price stays the same in a proportion sum."
+  },
+  {
+   "q": 12,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "110",
+   "logic": "By BODMAS the multiplication comes first, so 25 x 4 is 100 and 100 + 10 gives 110. In a mixed sum multiplication is done before addition."
+  },
+  {
+   "q": 13,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "10 per cent",
+   "logic": "Doubling means the interest equals the principal in 10 years, so the rate is 100 / 10, that is 10 per cent. Doubling in ten years means ten per cent each year."
+  },
+  {
+   "q": 14,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "12",
+   "logic": "Twelve times twelve is 144, so the square root of 144 is 12. The square root of a perfect square is a whole number."
+  },
+  {
+   "q": 15,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "17",
+   "logic": "17 has no factor except 1 and itself, while 15, 21 and 27 are all divisible by 3, so the prime is 17. A prime has exactly two factors, one and itself."
+  },
+  {
+   "q": 16,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "96 sq m",
+   "logic": "The area of a rectangle is length times breadth, so 12 x 8 gives 96 square metres. Area is measured in square units, not in metres."
+  },
+  {
+   "q": 17,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "28 cm",
+   "logic": "The perimeter of a square is four times the side, so 4 x 7 gives 28 cm. Perimeter is a length, so it is measured in centimetres."
+  },
+  {
+   "q": 18,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "60",
+   "logic": "If the number divided by 5 is 12, the number is 12 x 5, which is 60. Multiplication undoes division, so the two steps reverse."
+  },
+  {
+   "q": 19,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "20",
+   "logic": "Twenty per cent of 500 is 100, and twenty per cent of 100 is 20, so the answer is 20. Two percentages in a row multiply, they do not add."
+  },
+  {
+   "q": 20,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 1500",
+   "logic": "One day pays 900 / 6 = Rs 150, so ten days pay 150 x 10 = Rs 1500. Daily wages are found by dividing the total by the days."
+  },
+  {
+   "q": 21,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "180 degrees",
+   "logic": "The three angles of any triangle add up to 180 degrees, so the answer is 180 degrees. This is true for every triangle, whatever its shape."
+  },
+  {
+   "q": 22,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "32",
+   "logic": "Each term doubles the one before, so 16 x 2 gives 32 as the next number. A geometric series doubles at every step."
+  },
+  {
+   "q": 23,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 50",
+   "logic": "Profit is selling price minus cost price, so 300 - 250 gives a profit of Rs 50. Profit is the money left after the cost is covered."
+  },
+  {
+   "q": 24,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "3/10",
+   "logic": "There are 3 + 7 = 10 balls in all and 3 are red, so the fraction of red balls is 3/10. The fraction compares the red balls with all the balls."
+  },
+  {
+   "q": 26,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "200",
+   "logic": "If forty per cent of the number is 80, the number is 80 x 100 / 40, which is 200. The whole is larger than its part, so the number is above 80."
+  },
+  {
+   "q": 27,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "15 m/s",
+   "logic": "The train covers its own length of 150 m in 10 s, so the speed is 150 / 10 = 15 m/s. Passing a pole means covering only the train's own length."
+  },
+  {
+   "q": 28,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 210",
+   "logic": "Compound interest is 1000 x (1.1 squared - 1), which is 1000 x 0.21, so Rs 210. Compound interest is more than simple interest for two years."
+  },
+  {
+   "q": 29,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "60 years",
+   "logic": "The total of the ages is the average times the number of boys, so 12 x 5 gives 60 years. The average multiplied by the count gives the total."
+  },
+  {
+   "q": 30,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "123",
+   "logic": "A number is divisible by 3 when its digits add to a multiple of 3, and 1 + 2 + 3 is 6, so 123 is divisible. The digit-sum test works for three and for nine."
+  },
+  {
+   "q": 31,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "5 days",
+   "logic": "Fourteen workers are twice seven, so they finish the wall in half the time, that is 5 days. Twice the workers need half the days for the same job."
+  },
+  {
+   "q": 32,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "70",
+   "logic": "Fifteen per cent of 400 is 60 and five per cent of 200 is 10, so the total is 70. Each part is found separately and then added."
+  },
+  {
+   "q": 33,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "5 per cent",
+   "logic": "Rate is interest x 100 / (P x T), so 800 x 100 / (4000 x 4) gives 5 per cent. A rate is always given for one year unless stated otherwise."
+  },
+  {
+   "q": 34,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "10",
+   "logic": "Twenty-five per cent of 200 is 50 and twenty per cent is 40, so the difference is 10. Both amounts share the same base of 200."
+  },
+  {
+   "q": 35,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "99",
+   "logic": "The greatest two-digit number is made of two nines, so it is 99 and not the three-digit 100. Ninety-nine is one less than the smallest three-digit number."
+  },
+  {
+   "q": 36,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "100",
+   "logic": "If one quarter of the number is 25, the whole number is 25 x 4, which is 100. A quarter of the whole means the whole is four quarters."
+  },
+  {
+   "q": 37,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "6 km/h",
+   "logic": "Thirty minutes is half an hour, so the speed is 3 km in 0.5 hour, that is 6 km per hour. An hour has sixty minutes, so half an hour is thirty."
+  },
+  {
+   "q": 38,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "25",
+   "logic": "Five squared means five times five, so 5 x 5 gives 25 and the answer is 25. A square number is a number multiplied by itself."
+  },
+  {
+   "q": 40,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 200",
+   "logic": "The selling price is ninety per cent of the marked price, so 180 / 0.9 gives a marked price of Rs 200. The marked price is always larger than the price after discount."
+  },
+  {
+   "q": 41,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "150",
+   "logic": "Two and a half hours is 2 x 60 plus 30, which is 150 minutes, so the answer is 150. Each hour holds sixty minutes, so multiply by sixty."
+  },
+  {
+   "q": 42,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "15",
+   "logic": "The first five natural numbers add as 1 + 2 + 3 + 4 + 5, which is 15, so the answer is 15. The sum of the first n numbers is n times n plus one by two."
+  },
+  {
+   "q": 43,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "60",
+   "logic": "The number plus 30 equals 90, so the number is 90 - 30, which is 60. Subtraction undoes the addition in the stem."
+  },
+  {
+   "q": 44,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "1/8",
+   "logic": "Twelve and a half per cent is 12.5 / 100, which reduces to one eighth, so the answer is 1/8. One eighth is half of one quarter."
+  },
+  {
+   "q": 46,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 1000",
+   "logic": "A twenty per cent loss means the selling price is eighty per cent of cost, so 800 / 0.8 gives Rs 1000. A loss makes the selling price smaller than the cost."
+  },
+  {
+   "q": 47,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "72",
+   "logic": "By BODMAS the multiplication comes first, so 9 x 9 is 81 and 81 - 9 gives 72. Squaring comes before subtracting in the order of operations."
+  },
+  {
+   "q": 49,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "2/3",
+   "logic": "Two thirds is 0.667 and three fifths is 0.6, so 2/3 is the greater fraction. Cross multiplication settles which fraction is larger."
+  },
+  {
+   "q": 50,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "90 degrees",
+   "logic": "At three o'clock the hour hand points at 3 and the minute hand at 12, three hours apart, so 90 degrees. Each hour on the dial is thirty degrees apart."
+  },
+  {
+   "q": 51,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 6",
+   "logic": "A dozen holds twelve eggs, and 72 divided by 12 gives the price of one egg, which is Rs 6, so a single egg costs six rupees."
+  },
+  {
+   "q": 52,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "54 sq cm",
+   "logic": "A cube has six square faces, so 6 x 3 x 3 gives a surface area of 54 square cm. Surface area counts all six faces of the cube."
+  },
+  {
+   "q": 53,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "12",
+   "logic": "The number is 45 + 15 = 60, and twenty per cent of 60 is 12, so the answer is 12. The number is found first, then its percentage."
+  },
+  {
+   "q": 54,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 50",
+   "logic": "Five kilograms cost Rs 250, so one kilogram costs 250 / 5, which is Rs 50. Unit price is the total divided by the quantity."
+  },
+  {
+   "q": 55,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "24",
+   "logic": "The ratio 2 : 3 makes five parts, each 40 / 5 = 8, so the girls take 3 x 8, that is 24. The larger share belongs to the larger ratio term."
+  },
+  {
+   "q": 56,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "75",
+   "logic": "Twenty-five per cent of 100 is 25, so 100 - 25 gives 75 and the answer is 75. Taking away a quarter leaves three quarters."
+  },
+  {
+   "q": 57,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 42",
+   "logic": "One pencil costs 18 / 3 = Rs 6, so seven pencils cost 6 x 7, which is Rs 42. The unit price is the same for every pencil."
+  },
+  {
+   "q": 58,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "6 per cent",
+   "logic": "Rate is interest x 100 / (P x T), so 960 x 100 / (8000 x 2) gives 6 per cent. Six per cent of 8000 for two years is 960."
+  },
+  {
+   "q": 59,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "20",
+   "logic": "Forty-five divided by nine is five, and five multiplied by four gives 20. Division comes before multiplication when written first."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 25,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "1/2",
+   "logic": "0.5 means five tenths, and five tenths reduces to one half, so the answer is 1/2. The same decimal can be written as many fractions.",
+   "corrected": {
+    "was": "What is 0.5 as a fraction?",
+    "now": "What is 0.5 as a fraction in its lowest terms?",
+    "source": "arithmetic derivation",
+    "quote": "",
+    "why": "two options were correct: 1/2 and 5/10 both equal 0.5, so the stem now asks for the fraction in its lowest terms and 1/2 is the only answer"
+   }
+  },
+  {
+   "q": 39,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 400",
+   "logic": "Simple interest is 5000 x 4 x 2 / 100, which is 5000 x 0.08, so the interest is Rs 400. Two years at four per cent gives eight per cent of the sum.",
+   "corrected": {
+    "was": "The simple interest on Rs 2000 at 5 per cent for 2 years is:",
+    "now": "The simple interest on Rs 5000 at 4 per cent per annum for 2 years is:",
+    "source": "arithmetic derivation",
+    "quote": "",
+    "why": "rule A: the answer 'Rs 200' was a substring of the stem's 'Rs 2000', so the item now uses Rs 5000 at 4 per cent for 2 years and the interest is Rs 400"
+   }
+  },
+  {
+   "q": 45,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 1000",
+   "logic": "Twenty per cent of Rs 5000 is 5000 x 20 / 100, which is Rs 1000, so the commission is Rs 1000. Commission is a percentage of the sale value.",
+   "corrected": {
+    "was": "A trader sells goods worth Rs 5000 and earns 10 per cent commission. How much is the commission?",
+    "now": "A trader sells goods worth Rs 5000 and earns 20 per cent commission. How much is the commission?",
+    "source": "arithmetic derivation",
+    "quote": "",
+    "why": "rule A: the answer 'Rs 500' was a substring of the stem's 'Rs 5000', so the commission rate is now 20 per cent and the commission is Rs 1000"
+   }
+  },
+  {
+   "q": 48,
+   "source": "arithmetic derivation",
+   "quote": "",
+   "answer": "Rs 600",
+   "logic": "The amount is principal plus interest, so 720 = P x 1.2 and P is 720 / 1.2, that is Rs 600. The interest here is one fifth of the principal.",
+   "corrected": {
+    "was": "A sum becomes Rs 1320 in 2 years at 10 per cent simple interest. What was the principal?",
+    "now": "A sum becomes Rs 720 in 2 years at 10 per cent simple interest. What was the principal?",
+    "source": "arithmetic derivation",
+    "quote": "",
+    "why": "rule C: the stem's 1320 and the answer 1100 were both read as years, so the item now becomes Rs 720 in 2 years at 10 per cent and the principal is Rs 600"
+   }
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 60 explanations rewritten",
+   "q": "60 questions",
+   "why": "Every explanation opened under the length floor and 44 repeated the answer inside 100 characters; each now shows the working, names the answer and adds a rule of thumb."
+  }
+ ],
+ "unverified": []
+}

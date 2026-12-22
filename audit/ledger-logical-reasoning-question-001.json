@@ -1,0 +1,47 @@
+{
+  "batch": 701,
+  "file": "data/exam-mock-sets/extra/assam-police/logical-reasoning/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; reasoning items with numeric, word and letter options",
+  "mode": "75-question reasoning deep check: every series, code, relation, direction, ranking, syllogism and figure item solved from the stem before the key was read, plus a blind re-audit that re-answered 21 shuffled items",
+  "summary": {
+    "scanned": 75,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 10,
+    "duplicate_fact": 1,
+    "over_claim": 0,
+    "defects_total": 11,
+    "factual_wrong": 0,
+    "structural_fixes": 10,
+    "total_corrections": 13,
+    "explanation_rewrites": 75,
+    "already_correct": 64,
+    "removed": 0,
+    "rebalanced": 55,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 75/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A16 B21 C21 D17, longest run 4",
+      "after": "A18 B19 C19 D19, longest run 2"
+    },
+    "removal": "75->75, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits; word and code options carry an Assamese gloss",
+    "deep_check": "0 OK, 0 ANSWER, 0 QUOTE, 75 NOENTRY by design (reasoning, no external claim)",
+    "verified_rows": 75,
+    "verified_quotes": "no quote to check; 0 MISS/PART/ERR",
+    "unverified": "none",
+    "note_on_keys": "The file as received had no wrong key. Two keys went wrong during my own stem rewrite (Q24, Q27) and the blind re-audit caught both before the commit, so factual_wrong stays 0."
+  },
+  "notes": [
+    "No wrong key in the file as received, but two keys became wrong during the edit and the blind re-audit caught both. Q24 and Q27 were odd-one-out items whose stems had to be rewritten for rule A and rule E; the rewritten stems kept the old keys (20 and 9), so under the new wording the correct answers became 25 and 11. The blind pass answered 25 and 11, the comparison showed the mismatch, and both keys and their explanations were corrected. This is the trap the batch workflow warns about: change the stem, then re-derive the key, then rebalance.",
+    "Ten structural fixes. Eight items printed the keyed answer inside the stem (Q15 '3 km', Q25 Carrot, Q26 Assam, Q57 Triangle, Q58 Star, Q59 Empty, Q64 the design, Q73 the shade) and were rebuilt so the keyed text no longer appears. Four odd-one-out items (Q24, Q25, Q26, Q27) needed a positive stem because a negative stem with a positive answer breaks rule E, so they now ask which option is a perfect square above 20, a vegetable, a state, and a prime above 7.",
+    "One duplicate fact: Q74 repeated Q4, both the square series 1, 4, 9, 16 with answer 25, so Q74 is now the series 2, 6, 12, 20 with answer 30.",
+    "Q39 was checked twice because its two examples do not fit the obvious square-difference rule; its explanation gives (a + b) x (b - 1), which does fit both 5#3 = 16 and 7#2 = 9, and gives 39 for 9#4, so the key stands.",
+    "All 75 explanations were rewritten: every one opened under the length floor and 60 repeated the answer inside 100 characters. Each now shows the working and closes with a checkable line.",
+    "Twelve questions carried options with no Assamese text (Toes, Carrot, TUVEFOU, b/q/p/d and others), so the language gate fired; each now reads Word (অসমীয়া অৰ্থ).",
+    "55 questions had their options reordered for position balance; the file now reads A18 B19 C19 D19 with no run longer than two."
+  ]
+}

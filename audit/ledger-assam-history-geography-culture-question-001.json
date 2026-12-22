@@ -1,0 +1,46 @@
+{
+  "batch": 697,
+  "file": "data/exam-mock-sets/extra/assam-police/assam-history-geography-culture/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects (no top-level questions key); deep_check.py and report.py read it unchanged",
+  "mode": "125-question strict deep check: every key solved independently, Assam history, geography and culture claims quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
+  "summary": {
+    "scanned": 125,
+    "wrong_key": 4,
+    "unsourced_claim": 6,
+    "wrong_figure": 0,
+    "structural": 17,
+    "duplicate_fact": 2,
+    "over_claim": 0,
+    "defects_total": 29,
+    "factual_wrong": 4,
+    "structural_fixes": 25,
+    "total_corrections": 29,
+    "explanation_rewrites": 125,
+    "already_correct": 96,
+    "removed": 0,
+    "rebalanced": 100,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 125/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A33 B32 C32 D28, longest run 3",
+      "after": "A31 B31 C31 D32, longest run 1"
+    },
+    "removal": "125->125, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
+    "deep_check": "70 OK, 0 ANSWER, 0 QUOTE, 55 NOENTRY",
+    "verified_rows": 125,
+    "verified_quotes": "70 OK, 0 MISS/PART/ERR",
+    "unverified": "none new from this file"
+  },
+  "notes": [
+    "Four wrong keys. Q60 said Queen Madambika built the Joysagar tank for her husband, while Rudra Singha's page says he dug it in memory of his mother Joymoti Konwari. Q76 keyed Suhungmung for the Garhgaon capital, while the Garhgaon page says Suklenmung built it in 1540 and Suhungmung's own page gives Bakata as his capital. Q83 keyed Madhavdeva for the Gunamala, while the Gunamala page says Sankardev wrote it in one night in 1552. Q95 keyed Madhavdeva for the Assamese Ramayana, while Madhav Kandali's page gives his Saptakanda Ramayana and Madhavdev's page never mentions a Ramayana.",
+    "Six claims had no page and were replaced: the Darranga pass (Q19, now the Treaty of Yandabo), the Assam Association of 1903 (Q50, now the Assam Accord year), Bhupen Dwip (Q67, now Silchar as the second city), Ratnapala's copper-plate grant (Q72, now Brahmapala as founder), Zu as the Bodo rice beer (Q103, now Sarthebari's bell metal) and the Rabha festival Bwisik (Q106, now the gamosa).",
+    "Five vague superlatives had no source and were rebuilt: driest district (Q55, now the Karimganj-Tripura border), highest rainfall (Q59, now the Jamuna name in Bangladesh), largest forest reserve (Q69, now the 1974 national park year), gold-filigree centre (Q110, now Assam's 14 Lok Sabha seats) and the Haflong orange orchards (Q49, now Haflong as Dima Hasao's headquarters).",
+    "Q37 asked for the widest island after Majuli while offering Majuli as an option, so it now asks about the island a British officer named Peacock Island, which is Umananda. Q30 and Q84 repeated Q32 and Q28 and became the Dhansiri-Golaghat and Kareng Ghar questions. Q88 and Q92 read the Talatal Ghar page wrongly: the present structure is Rajeswar Singha's and it began as an army base.",
+    "Four stems printed their answers: Q5's Barak sat in Barak Valley, Q48 carried 1905 next to the 1911 answer, and Q87 and Q115 printed muga and Eri silkworm. Q93, Q98 and Q113 carried unsourced or wrongly framed claims (boat-race festival, Manomati, Gitanjali-style) and were rebuilt.",
+    "All 125 explanations were rewritten: every one opened under the length floor, with 120 EN and 118 AS tautologies that repeated the answer inside 100 characters.",
+    "100 questions had their options reordered for position balance; comparing with git show HEAD shows 30 stems, 21 option sets and 22 keys changed."
+  ]
+}

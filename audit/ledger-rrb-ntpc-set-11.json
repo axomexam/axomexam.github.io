@@ -1,0 +1,215 @@
+{
+ "batch": 719,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-11.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items (id, q en/as, options en/as, correct, explanation en/as); no figure options in this set",
+ "mode": "100-question deep check: 40 static and current-affairs items proved with a verbatim Wikipedia quote, 16 reasoning puzzles solved by enumerating every arrangement the clues allow (circular and linear seating, floors, syllogisms, coding, blood relations, directions), 44 arithmetic items recomputed by formula. Every answer was derived before the keyed index was read; all 100 keys matched",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 23,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 23,
+  "factual_wrong": 0,
+  "structural_fixes": 23,
+  "total_corrections": 23,
+  "explanation_rewrites": 21,
+  "already_correct": 77,
+  "removed": 0,
+  "rebalanced": 71,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; every derived answer matched the key",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A27 B25 C23 D25, longest run 5",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "75 option glosses rewritten or added (cities, organs, enzymes, missiles, amendments, organisations)",
+  "verified_rows": 100,
+  "verified_quotes": 40,
+  "deep_check": "OK 40, QUOTE 0, ANSWER 0, NOENTRY 60 (arithmetic and reasoning items carry no source field)",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [
+  {
+   "q": 1,
+   "kind": "distractor pool from another question",
+   "was": "options Pancreas, Mitochondria and Liver for the smallest bone",
+   "now": "Femur, Malleus, Hyoid",
+   "why": "not one distractor was a bone, so the key was the only candidate"
+  },
+  {
+   "q": 5,
+   "kind": "distractor pool from another question",
+   "was": "'Sale of government equity in PSUs' and 'Transfer of RBI surplus' as options for the reverse repo rate",
+   "now": "RBI sells securities in the open market; RBI buys foreign exchange from banks",
+   "why": "same family of monetary operations"
+  },
+  {
+   "q": 11,
+   "kind": "distractor pool from another question",
+   "was": "Fiction, Outstanding sports performance and Supersonic cruise missile for the UN headquarters city",
+   "now": "Geneva, Paris, Vienna",
+   "why": "cities"
+  },
+  {
+   "q": 14,
+   "kind": "distractor pool from another question",
+   "was": "Ashoka among the options for who appoints a Governor",
+   "now": "Chief Justice of India",
+   "why": "a constitutional office"
+  },
+  {
+   "q": 18,
+   "kind": "distractor pool from another question",
+   "was": "Ashoka among the options for who decides a Money Bill",
+   "now": "Chairperson of the Rajya Sabha",
+   "why": "a presiding officer"
+  },
+  {
+   "q": 19,
+   "kind": "distractor pool from another question",
+   "was": "RAM, Chief Justice of India and Lord Mountbatten for the father of the computer",
+   "now": "Blaise Pascal, Alan Turing, John von Neumann",
+   "why": "computing pioneers"
+  },
+  {
+   "q": 26,
+   "kind": "distractor from another question",
+   "was": "1 July 2017 (the GST date) among the options for RBI nationalisation",
+   "now": "1935",
+   "why": "a year from the same series"
+  },
+  {
+   "q": 27,
+   "kind": "distractor pool from another question",
+   "was": "New York, Fiction and Outstanding sports performance for a missile description",
+   "now": "Submarine-launched ballistic missile, Anti-tank guided missile, Surface-to-air missile",
+   "why": "other missile types"
+  },
+  {
+   "q": 39,
+   "kind": "distractor pool from another question",
+   "was": "Mohenjo-daro, Geneva and Bengaluru for a festival region",
+   "now": "Sikkim, Arunachal Pradesh, Himachal Pradesh",
+   "why": "regions"
+  },
+  {
+   "q": 55,
+   "kind": "distractor pool from another question",
+   "was": "Ladakh, Mohenjo-daro and Geneva for the ISRO headquarters",
+   "now": "Hyderabad, Thiruvananthapuram, New Delhi",
+   "why": "cities"
+  },
+  {
+   "q": 57,
+   "kind": "distractor pool from another question",
+   "was": "Mitochondria, Liver and Pancreas for an enzyme of saliva",
+   "now": "Pepsin, Trypsin, Lipase",
+   "why": "other enzymes"
+  },
+  {
+   "q": 60,
+   "kind": "distractor pool from another question",
+   "was": "Damodar and Kosi, two rivers, for the most populous State",
+   "now": "Bihar, Maharashtra",
+   "why": "States"
+  },
+  {
+   "q": 69,
+   "kind": "distractor pool from another question",
+   "was": "Mitochondria and Cerebellum for the organ that makes insulin",
+   "now": "Kidney, Thyroid",
+   "why": "organs"
+  },
+  {
+   "q": 81,
+   "kind": "distractor pool from another question",
+   "was": "Damodar and Kosi for the smallest State by area",
+   "now": "Sikkim, Tripura",
+   "why": "States"
+  },
+  {
+   "q": 84,
+   "kind": "distractor pool from another question",
+   "was": "RBI Governor and Union Finance Ministry for the White Revolution",
+   "now": "Norman Borlaug, Sam Pitroda",
+   "why": "people"
+  },
+  {
+   "q": 93,
+   "kind": "distractor pool from another question",
+   "was": "SEBI, RBI and IRDAI as publishers of the Human Development Index",
+   "now": "World Bank, IMF, WHO",
+   "why": "organisations that publish indices"
+  },
+  {
+   "q": 96,
+   "kind": "distractor pool from another question",
+   "was": "CRR and SLR among the options for the meaning of disinvestment",
+   "now": "Purchase of gold by the RBI, Lending by banks to industry, Issue of new currency notes",
+   "why": "other central-bank and banking operations"
+  },
+  {
+   "q": 2,
+   "kind": "option that is not a percentage",
+   "was": "800 among three percentages",
+   "now": "33.33",
+   "why": "the odd format gave the answer away"
+  },
+  {
+   "q": 52,
+   "kind": "option wording did not match the source",
+   "was": "Gupta dynasty, while the source says Gupta Empire",
+   "now": "The Gupta Empire, with the other three dynasties in the same style",
+   "why": "deep_check could not find the key on the page"
+  },
+  {
+   "q": 63,
+   "kind": "option wording did not match the source",
+   "was": "74th Amendment in digits",
+   "now": "Seventy-fourth Amendment in words, as the source writes it",
+   "why": "same, and the four options stay consistent"
+  },
+  {
+   "q": 67,
+   "kind": "same",
+   "was": "42nd Amendment in digits",
+   "now": "Forty-second Amendment in words",
+   "why": "kept consistent with Q63"
+  },
+  {
+   "q": 16,
+   "kind": "false positive on symbolic options",
+   "was": "A <= B and similar options flagged as untranslated",
+   "now": "type inequality_direct",
+   "why": "symbols need no Assamese gloss"
+  },
+  {
+   "q": 42,
+   "kind": "same",
+   "was": "E >= D and similar options flagged",
+   "now": "type inequality_direct",
+   "why": "same"
+  },
+  {
+   "q": 38,
+   "kind": "false positive on a letter code",
+   "was": "the code options flagged as untranslated",
+   "now": "type word_code",
+   "why": "a code is data, not prose"
+  }
+ ],
+ "notes": [
+  "**No wrong key in this file.** All 100 answers were derived independently before the key was read, and every one matched. The file's problem is a different one.",
+  "**Eighteen questions carried distractors lifted from another question.** A bone question offered Mitochondria, Liver and Pancreas; the UN headquarters question offered Fiction and Outstanding sports performance; the Money Bill question offered Ashoka. With such options the answer is the only candidate in its category, so the item tests nothing. Each pool was rebuilt with same-kind rivals.",
+  "**Q96 was worse than a bad distractor**: it asked what 'disinvestment' means and offered CRR and SLR, two ratios, so the term could be guessed from the shape of the options alone.",
+  "**Two options were formatted differently from their siblings** (800 among percentages in Q2, the GST date among years in Q26), which again gave the answer away.",
+  "**Two options could not be found on the source page** because they used digits where Wikipedia uses words (74th vs Seventy-fourth) and 'dynasty' where it says 'Empire'. deep_check caught both; the option wording now matches the source.",
+  "Seating and floor puzzles were solved by enumerating every arrangement the clues allow rather than by sketching one, which is why the 16 reasoning items are marked as enumerated in the verification ledger."
+ ]
+}

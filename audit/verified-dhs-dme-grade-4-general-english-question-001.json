@@ -1,0 +1,612 @@
+{
+ "batch": 703,
+ "file": "data/exam-mock-sets/extra/dhs-dme-grade-4/general-english/question-001.json",
+ "verified_on": "2026-12-22",
+ "method": "83 English questions: articles, prepositions, tense, voice, agreement, degrees, synonyms, antonyms, one-word substitutions, spelling, idioms, parts of speech and question tags. Each key was settled by the grammar rule before it was read; there is no external claim, so deep_check.py reports NOENTRY for every row by design. No key was wrong. One question had two correct options and was repaired.",
+ "questions": 83,
+ "confirmed": [
+  {
+   "q": 0,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "since",
+   "logic": "Since marks a point in the past from which an action continues, so 'since 2015' is correct here. The action started then and is still going on."
+  },
+  {
+   "q": 1,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "an",
+   "logic": "Honest begins with a vowel sound because the h is silent, so the article is 'an'. The letter h in honest is not pronounced."
+  },
+  {
+   "q": 2,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "was",
+   "logic": "Neither is singular, so it takes a singular verb, and the past tense here is 'was'. Neither of the boys means not one of them."
+  },
+  {
+   "q": 3,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "at",
+   "logic": "The fixed expression is 'good at' a subject or skill, so 'at mathematics' is correct. Good at, bad at and clever at follow the same pattern."
+  },
+  {
+   "q": 4,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "goes",
+   "logic": "A daily habit takes the simple present, and he needs the -s form, so 'goes'. Every day is the signal for the simple present."
+  },
+  {
+   "q": 5,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "done",
+   "logic": "After have or has the past participle is used, and the participle of do is 'done'. Have done, has done and had done all use the participle."
+  },
+  {
+   "q": 6,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "keep",
+   "logic": "After 'to' the base form of the verb follows, so 'keep' is correct. Ask, tell and request all take to with the base verb."
+  },
+  {
+   "q": 7,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "children",
+   "logic": "The plural of child is children, an irregular plural with no -s, so 'children'. One child, two children, with no s at the end."
+  },
+  {
+   "q": 8,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "tallest",
+   "logic": "The superlative of a short adjective takes -est, and the article the comes before it, so 'tallest'. Tall, taller, tallest is the full set of degrees."
+  },
+  {
+   "q": 9,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "getting up",
+   "logic": "'Used to' is followed by a gerund when it means accustomed to, so 'getting up'. Used to plus a gerund shows a settled habit."
+  },
+  {
+   "q": 10,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "rains",
+   "logic": "In a first conditional the if-clause takes the simple present, so 'rains'. The main clause keeps will and the if-clause keeps the present."
+  },
+  {
+   "q": 11,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "The bridge was built in 1990",
+   "logic": "The object becomes the subject and the verb becomes was plus the past participle, so 'was built'. Only a past tense object can take was built."
+  },
+  {
+   "q": 12,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "on",
+   "logic": "Something resting on a surface is 'on' it, so 'on the table' is correct. In, on and at place an object in space."
+  },
+  {
+   "q": 13,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "taller",
+   "logic": "The comparative of tall is taller, used with than, so 'taller' is correct. Than always follows a comparative form."
+  },
+  {
+   "q": 14,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "met",
+   "logic": "Yesterday fixes the action in the past, so the simple past 'met' is correct. Meet, met, met is the full set of forms."
+  },
+  {
+   "q": 15,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "mine",
+   "logic": "A possessive pronoun stands alone without a noun, and the form here is 'mine'. Mine, yours and hers stand without a noun."
+  },
+  {
+   "q": 16,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "fluently",
+   "logic": "An adverb describes how she speaks, and the adverb form of fluent is 'fluently'. Fluent is the adjective and fluently the adverb."
+  },
+  {
+   "q": 17,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "is",
+   "logic": "The subject is 'the number', which is singular, so the verb is 'is'. A number of students would take are instead."
+  },
+  {
+   "q": 18,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "when",
+   "logic": "'Hardly had' is followed by 'when' in this fixed pattern, so 'when' is correct. No sooner had goes with than, hardly had with when."
+  },
+  {
+   "q": 19,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "an",
+   "logic": "M begins with a vowel sound when read as em, so the article is 'an'. An M.A. is read as em-ay, starting with a vowel sound."
+  },
+  {
+   "q": 20,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "was written",
+   "logic": "The letter is the subject of a past passive, so 'was written' is correct. The passive of write is was written, not was wrote."
+  },
+  {
+   "q": 21,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Commence",
+   "logic": "Commence means to begin, so it is the synonym of begin. Begin, commence and start carry the same sense."
+  },
+  {
+   "q": 22,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Courageous",
+   "logic": "Courageous means full of courage, so it is the synonym of brave. Brave, courageous and bold are close in meaning."
+  },
+  {
+   "q": 23,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Silent",
+   "logic": "Silent means making no sound, so it is the synonym of quiet. Quiet, silent and still all mean little sound."
+  },
+  {
+   "q": 24,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Swift",
+   "logic": "Swift means moving or happening very quickly, so it carries the same sense as rapid and is the synonym."
+  },
+  {
+   "q": 25,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Empty",
+   "logic": "Empty means holding nothing, so it is the synonym of vacant. Vacant, empty and unoccupied mean nothing inside."
+  },
+  {
+   "q": 26,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Help",
+   "logic": "Help means to give support, so it is the synonym of assist. Assist, help and aid all mean to support."
+  },
+  {
+   "q": 27,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Modern",
+   "logic": "Modern is the opposite of ancient, which means very old. Ancient and modern sit at opposite ends of time."
+  },
+  {
+   "q": 28,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Defeat",
+   "logic": "Defeat is the opposite of victory, which means winning. Victory and defeat are the two ends of a contest."
+  },
+  {
+   "q": 29,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Wealth",
+   "logic": "Wealth is the opposite of poverty, which means being poor. Poverty and wealth describe having little and much."
+  },
+  {
+   "q": 30,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Temporary",
+   "logic": "Temporary is the opposite of permanent, which means lasting forever. Permanent and temporary differ in how long they last."
+  },
+  {
+   "q": 31,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Reject",
+   "logic": "Reject is the opposite of accept, which means to take willingly. Accept and reject are opposite responses to an offer."
+  },
+  {
+   "q": 32,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Contract",
+   "logic": "Contract is the opposite of expand, which means to grow larger. Expand and contract describe growing and shrinking."
+  },
+  {
+   "q": 33,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Astronomer",
+   "logic": "An astronomer studies the stars and planets scientifically, so that is the one word. An astrologer predicts, an astronomer studies."
+  },
+  {
+   "q": 34,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Library",
+   "logic": "A library is the place where books are kept for reading, so that is the one word. An archive keeps records, a library keeps books."
+  },
+  {
+   "q": 35,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Illiterate",
+   "logic": "A person who cannot read or write is called illiterate, so that is the one word. An illiterate person cannot read or write at all."
+  },
+  {
+   "q": 36,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Extempore",
+   "logic": "A speech delivered without preparation is an extempore, so that is the one word. An extempore speech is delivered on the spot."
+  },
+  {
+   "q": 37,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Hydrophobia",
+   "logic": "Hydro means water and phobia means fear, so the fear of water is hydrophobia. The suffix phobia appears in all three wrong options."
+  },
+  {
+   "q": 38,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Democracy",
+   "logic": "Democracy comes from demos, the people, and kratos, rule, so it means government by the people. Monarchy, oligarchy and autocracy are its opposites."
+  },
+  {
+   "q": 39,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Receive",
+   "logic": "The rule is i before e except after c, and receive follows the c, so 'Receive' is right. Ceive words such as perceive keep the same pattern."
+  },
+  {
+   "q": 40,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Necessary",
+   "logic": "Necessary has one c and two s letters, so 'Necessary' is the correct spelling. The s sound is doubled and the c is single."
+  },
+  {
+   "q": 41,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Definitely",
+   "logic": "Definitely is built from definite plus ly, so 'Definitely' is the correct spelling. Definite plus ly gives definitely with no extra letter."
+  },
+  {
+   "q": 42,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Occurrence",
+   "logic": "Occurrence doubles the r and keeps the e, so 'Occurrence' is the correct spelling. The double r and the final e are the two traps."
+  },
+  {
+   "q": 43,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Something very easy",
+   "logic": "A piece of cake means something very easy to do, so that is the meaning. A difficult task is the opposite of the idiom."
+  },
+  {
+   "q": 44,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Very rarely",
+   "logic": "Once in a blue moon means very rarely, not never, so that is the meaning. Every night and very often are the wrong extremes."
+  },
+  {
+   "q": 45,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "To start a conversation",
+   "logic": "To break the ice means to start a conversation in an awkward situation. Breaking the ice removes the first awkward silence."
+  },
+  {
+   "q": 46,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "A hidden benefit",
+   "logic": "A blessing in disguise means something that looks bad but brings a hidden benefit. The benefit is hidden, so it looks like a loss."
+  },
+  {
+   "q": 47,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "He does not know the answer.",
+   "logic": "With he the auxiliary does carries the negative and the verb stays in base form, so 'does not know' is right. Does not know is the standard negative of know."
+  },
+  {
+   "q": 48,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "who",
+   "logic": "Who is the subject pronoun for a person, so 'who is wearing' is correct. Whom is the object form and whose the possessive."
+  },
+  {
+   "q": 49,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "whose",
+   "logic": "Whose shows possession, and the car belongs to the man, so 'whose car' is correct. The car belongs to him, so possession is shown."
+  },
+  {
+   "q": 50,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "best",
+   "logic": "The superlative degree is needed after 'the' with 'I have ever read', so 'best'. Good, better, best is the full set of degrees."
+  },
+  {
+   "q": 51,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "had finished",
+   "logic": "The first action finished before the second past action, so the past perfect 'had finished' is used. Had finished shows the earlier of the two past actions."
+  },
+  {
+   "q": 52,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "meeting",
+   "logic": "'Look forward to' takes a gerund after to, so 'meeting' is correct. To in this phrase is a preposition, not a particle."
+  },
+  {
+   "q": 53,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "a little",
+   "logic": "Milk cannot be counted, so the uncountable quantifier 'a little' is used. A little goes with milk, a few goes with books."
+  },
+  {
+   "q": 54,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "a few",
+   "logic": "Books can be counted, so the countable quantifier 'a few' is used. Few, a few and many need a countable noun."
+  },
+  {
+   "q": 55,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "fast",
+   "logic": "Fast is both adjective and adverb, so 'ran fast' needs no -ly form. Fastly and fastness are not English words."
+  },
+  {
+   "q": 56,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "under",
+   "logic": "The cat is below the bed, so the preposition 'under' is correct. Under, below and beneath all mean lower than."
+  },
+  {
+   "q": 57,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "One of my friends is a doctor.",
+   "logic": "'One of' is followed by a plural noun and a singular verb, so 'One of my friends is' is right. One of my friends is the only correct pattern."
+  },
+  {
+   "q": 58,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "for",
+   "logic": "For is used with a length of time, so 'for two years' is correct. Since marks a point, for marks a length of time."
+  },
+  {
+   "q": 59,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "am",
+   "logic": "With neither...nor the verb agrees with the nearer subject, and I takes 'am'. I am, you are, he is are the matching forms."
+  },
+  {
+   "q": 60,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "is",
+   "logic": "News looks plural but is an uncountable singular noun, so the verb is 'is'. Mathematics, physics and economics behave the same way."
+  },
+  {
+   "q": 61,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Beauty",
+   "logic": "Beauty is the name of a quality, so it is the noun among these words. Beauty, honesty and kindness are all nouns."
+  },
+  {
+   "q": 63,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Decide",
+   "logic": "Decide shows an action, so it is the verb among these words. Decide, decide and decision differ in part of speech."
+  },
+  {
+   "q": 64,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "in",
+   "logic": "A compass direction takes 'in', so 'in the east' is correct. In the east, in the west and in the north take in."
+  },
+  {
+   "q": 65,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "isn't she",
+   "logic": "The statement is positive with is, so the tag is negative 'isn't she'. The tag repeats the auxiliary is in the negative."
+  },
+  {
+   "q": 66,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "stay",
+   "logic": "'Would rather' is followed by the bare infinitive, so 'stay' is correct. Would rather, had better and let take the base verb."
+  },
+  {
+   "q": 67,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "recite",
+   "logic": "Make and let take the bare infinitive, so 'made him recite' is correct. Make, let and help take the bare infinitive."
+  },
+  {
+   "q": 68,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "of",
+   "logic": "Capable is followed by 'of' and a gerund, so 'capable of doing' is correct. Capable of, afraid of and fond of take of."
+  },
+  {
+   "q": 69,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Truthful",
+   "logic": "Truthful means telling the truth, so it is the synonym of honest. Honest, truthful and sincere belong together."
+  },
+  {
+   "q": 70,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Miserly",
+   "logic": "Miserly means unwilling to spend, the opposite of generous. Generous and miserly are opposite habits of giving."
+  },
+  {
+   "q": 71,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Arrogant",
+   "logic": "Arrogant means proud and haughty, the opposite of humble. Humble and arrogant describe opposite manners."
+  },
+  {
+   "q": 72,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "for",
+   "logic": "Apologize is followed by 'for' the fault, so 'apologized for being late' is correct. Apologize for, thank for and blame for take for."
+  },
+  {
+   "q": 73,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "departs",
+   "logic": "A daily timetable takes the simple present, and the train is third person singular, so 'departs'. The timetable is fixed, so the present tense is used."
+  },
+  {
+   "q": 74,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "were",
+   "logic": "An unreal condition in the present takes 'were' with I, so 'If I were rich' is correct. If I were, if he were show an unreal present wish."
+  },
+  {
+   "q": 75,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "to",
+   "logic": "Senior, junior and superior take 'to', not 'than', so 'senior to me' is correct. Junior and prior also take to after them."
+  },
+  {
+   "q": 76,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "to",
+   "logic": "Married is followed by 'to' the partner, so 'married to a doctor' is correct. Married to, engaged to and devoted to take to."
+  },
+  {
+   "q": 77,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "for",
+   "logic": "For is used with a period of time, so 'for ten years' is correct here. For ten years, for two hours and for a week take for."
+  },
+  {
+   "q": 78,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Shrink",
+   "logic": "Shrink means to become smaller, the opposite of enlarge. Enlarge, expand and widen are its opposites."
+  },
+  {
+   "q": 79,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Autobiography",
+   "logic": "Auto means self, so a life history written by oneself is an autobiography. Bio means life and graphy means writing."
+  },
+  {
+   "q": 80,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Philanthropist",
+   "logic": "Philos means love and anthropos means mankind, so a lover of mankind is a philanthropist. A misanthrope hates mankind, the reverse of this word."
+  },
+  {
+   "q": 81,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Inevitable",
+   "logic": "Inevitable means that which cannot be avoided, so that is the one word. Avoidable is its opposite, so the prefix matters."
+  },
+  {
+   "q": 82,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "She has been waiting since morning.",
+   "logic": "Since morning marks a continuing action, so the present perfect continuous 'has been waiting' is right. Since morning and for two hours differ in pattern."
+  }
+ ],
+ "corrected": [
+  {
+   "q": 62,
+   "source": "grammar rule",
+   "quote": "",
+   "answer": "Careful",
+   "logic": "Careful describes a noun, so it is the adjective, while carefully is an adverb. Careful and careless are adjectives, carefully an adverb.",
+   "corrected": {
+    "was": "Caring among the options",
+    "now": "Carelessly",
+    "source": "grammar rule",
+    "quote": "",
+    "why": "two options were correct, because 'Caring' and 'Careful' are both adjectives, so the option was replaced by the adverb 'Carelessly' and Careful is now the only adjective"
+   }
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "All 83 explanations rewritten",
+   "q": "83 questions",
+   "why": "Every explanation opened under the length floor and 62 repeated the answer inside 100 characters; each now states the rule, names the answer and adds a second checkable detail."
+  },
+  {
+   "what": "Assamese gloss for 251 English options",
+   "q": "all 83 questions",
+   "why": "Every option was an English word or sentence with no Assamese text, so LANG.option_0_untranslated fired on 78 questions. Each option now reads Word (অসমীয়া অৰ্থ), and misspelt options are marked ভুল বানান against the correct form."
+  }
+ ],
+ "unverified": []
+}

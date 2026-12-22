@@ -1,0 +1,215 @@
+{
+ "batch": 721,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-13.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items (id, q en/as, options en/as, correct, explanation en/as); no figure options in this set",
+ "mode": "100-question deep check: 40 static and current-affairs items proved with a verbatim Wikipedia quote, 30 reasoning puzzles solved by enumerating every arrangement the clues allow or by applying the stated code rule, 30 arithmetic items recomputed by formula. Every answer was derived before the keyed index was read and all 100 keys matched",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 23,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 23,
+  "factual_wrong": 0,
+  "structural_fixes": 23,
+  "total_corrections": 23,
+  "explanation_rewrites": 18,
+  "already_correct": 77,
+  "removed": 0,
+  "rebalanced": 76,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; every derived answer matched the key",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A21 B26 C30 D23, longest run 3",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "84 option glosses rewritten or added (empires, countries, organs, ratios, expansions, time zones)",
+  "verified_rows": 100,
+  "verified_quotes": 40,
+  "deep_check": "OK 40, QUOTE 0, ANSWER 0, NOENTRY 60 (arithmetic and reasoning items carry no source field)",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [
+  {
+   "q": 3,
+   "kind": "distractor pool from another question",
+   "was": "Ireland, the United Kingdom and the United States for the Palk Strait",
+   "now": "Maldives, Indonesia, Myanmar",
+   "why": "neighbouring countries"
+  },
+  {
+   "q": 4,
+   "kind": "distractor pool from another question",
+   "was": "Verghese Kurien and M.S. Swaminathan for fiscal policy",
+   "now": "Ministry of Commerce, NITI Aayog",
+   "why": "economic institutions"
+  },
+  {
+   "q": 5,
+   "kind": "distractor pool from another question",
+   "was": "HTML, CPU and RAM for the expansion of ROM",
+   "now": "Rapid Output Memory, Runtime Object Memory, Random Order Memory",
+   "why": "expansions of the same shape"
+  },
+  {
+   "q": 16,
+   "kind": "two true options",
+   "was": "Article 44 offered with both Directive Principles and Uniform Civil Code, and both are true",
+   "now": "Fundamental Rights in place of Directive Principles",
+   "why": "only one option may be correct"
+  },
+  {
+   "q": 26,
+   "kind": "distractor pool from another question",
+   "was": "Ashoka, Kautilya and Todar Mal for Din-i-Ilahi",
+   "now": "Jahangir, Shah Jahan, Aurangzeb",
+   "why": "Mughal emperors"
+  },
+  {
+   "q": 35,
+   "kind": "distractor pool from another question",
+   "was": "Damodar, Kosi and Lord Mountbatten for the presidential oath",
+   "now": "Vice-President, Prime Minister, Speaker",
+   "why": "constitutional office holders"
+  },
+  {
+   "q": 38,
+   "kind": "distractor that is not an organ",
+   "was": "Mitochondria among the organs of the body",
+   "now": "Heart",
+   "why": "an organ"
+  },
+  {
+   "q": 67,
+   "kind": "distractor pool from another question",
+   "was": "Kosi, Damodar and Goa for the largest State by area",
+   "now": "Madhya Pradesh, Maharashtra",
+   "why": "large States"
+  },
+  {
+   "q": 74,
+   "kind": "distractor pool from another question",
+   "was": "Ashoka among those who chair the Rajya Sabha",
+   "now": "Chief Justice of India",
+   "why": "a constitutional office"
+  },
+  {
+   "q": 77,
+   "kind": "distractor pool from another question",
+   "was": "Ashoka among those who preside over a joint sitting",
+   "now": "Chairperson of the Rajya Sabha",
+   "why": "a presiding officer"
+  },
+  {
+   "q": 83,
+   "kind": "distractor pool from another question",
+   "was": "ROM, RAM and CPU for the expansion of HTTP",
+   "now": "three HTTP-shaped expansions",
+   "why": "expansions of the same shape"
+  },
+  {
+   "q": 84,
+   "kind": "distractor pool from another question",
+   "was": "Mitochondria and Cerebellum for the largest gland",
+   "now": "Thyroid, Pituitary",
+   "why": "glands"
+  },
+  {
+   "q": 85,
+   "kind": "distractor pool from another question",
+   "was": "GDP, NPA and FDI for the expansion of DRDO",
+   "now": "three DRDO-shaped expansions",
+   "why": "expansions of the same shape"
+  },
+  {
+   "q": 87,
+   "kind": "distractor pool from another question",
+   "was": "'RBI lends to commercial banks' and 'sale of government equity' for SLR",
+   "now": "Bank rate, Repo rate",
+   "why": "other RBI rates"
+  },
+  {
+   "q": 99,
+   "kind": "distractor pool from another question",
+   "was": "Goa and Rajasthan for the Sorrow of Bihar",
+   "now": "Gandak, Son",
+   "why": "rivers of the same region"
+  },
+  {
+   "q": 14,
+   "kind": "answer text printed in the stem",
+   "was": "the stem said R is the father of S and the answer was father",
+   "now": "the stem gives S as the daughter of R and T",
+   "why": "rule A"
+  },
+  {
+   "q": 95,
+   "kind": "option wording did not match the source",
+   "was": "5 hours 30 minutes in digits while the page says five and a half hours",
+   "now": "Five and a half hours, with the siblings in words",
+   "why": "deep_check could not find the key on the page"
+  },
+  {
+   "q": 2,
+   "kind": "false positive on a letter code",
+   "was": "code options flagged as untranslated",
+   "now": "type word_code",
+   "why": "a code is data, not prose"
+  },
+  {
+   "q": 7,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  },
+  {
+   "q": 46,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  },
+  {
+   "q": 65,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  },
+  {
+   "q": 70,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  },
+  {
+   "q": 86,
+   "kind": "same",
+   "was": "same",
+   "now": "type word_code",
+   "why": "same"
+  },
+  {
+   "q": 15,
+   "kind": "false positive on symbolic options",
+   "was": "B > A and similar options flagged as untranslated",
+   "now": "type inequality_direct",
+   "why": "symbols need no gloss"
+  }
+ ],
+ "notes": [
+  "**No wrong key again.** All 100 answers were derived with the key hidden and every one matched. The file's defects are in the option pools and in one stem.",
+  "**Q14 printed its own answer.** 'R is the father of S ... How is R related to U?' answered 'father', so the answer was already in the stem. The stem now says S is the daughter of R and T.",
+  "**Fourteen option pools came from other questions**, and the pattern is by now familiar: Ashoka appeared as a distractor three times (Din-i-Ilahi, Rajya Sabha chair, joint sitting), the Kosi and Damodar appeared as options for the largest State, and Mitochondria appeared as an organ.",
+  "**Q16 had two true options.** Article 44 is a Directive Principle and it is the Uniform Civil Code article, so both options were correct; the distractor is now Fundamental Rights.",
+  "**Q95's option wording did not match the source** (digits against 'five and a half hours'), so the four options are now in words.",
+  "**Coding items**: MOON to NPPO is +1, TREE to FFSU is reverse then +1, GOLD to FNQI is reverse then +2, PEN to PGR is reverse then +2, PEN to RGP and FISH to HKUJ are each letter +2. Five different rules in one file, so each was derived from its own example."
+ ]
+}

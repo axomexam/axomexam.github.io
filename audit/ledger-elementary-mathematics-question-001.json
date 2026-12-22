@@ -1,0 +1,44 @@
+{
+  "batch": 698,
+  "file": "data/exam-mock-sets/extra/assam-police/elementary-mathematics/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; numeric options, so positions and gloss checks apply unchanged",
+  "mode": "100-question arithmetic deep check: every key recomputed from the stem before the key was read, no external claim used",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 2,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 2,
+    "factual_wrong": 0,
+    "structural_fixes": 2,
+    "total_corrections": 2,
+    "explanation_rewrites": 100,
+    "already_correct": 98,
+    "removed": 0,
+    "rebalanced": 73,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A29 B29 C20 D22, longest run 4",
+      "after": "A25 B25 C25 D25, longest run 1"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; numeric options carry the same numeral in both languages",
+    "deep_check": "0 OK, 0 ANSWER, 0 QUOTE, 100 NOENTRY by design (arithmetic, no Wikipedia claim)",
+    "verified_rows": 100,
+    "verified_quotes": "no quote to check; 0 MISS/PART/ERR",
+    "unverified": "none"
+  },
+  "notes": [
+    "Zero wrong keys, and this is a proved zero: every key was recomputed from the stem. Sample proofs: Q1 60/400 = 15 percent; Q2 1/12 + 1/18 = 5/36 so 36/5 = 7.2; Q10 equal selling prices at plus and minus 20 percent give 4 percent loss; Q28 the sale of 10 pens at the cost of 12 is a 20 percent gain; Q34 a : c from 3:4 and 2:5 is 6:20 = 3:10; Q51 other number = 5 x 60 / 15 = 20; Q97 the two-year gap P(r/100)^2 gives P = 2000; Q98 doubling in 10 years means 100/10 = 10 percent.",
+    "Two defects, both structural. Q6 asked which number is divisible by 11 and offered 836, which is 11 x 76, so both 825 and 836 were correct; 836 became 837. Q99 tripped crosscheck rule C because the stem's 1500 and the answer 1860 are both four-digit numbers that read as years; the item now uses a principal of 800 and an amount of 992, which keeps the same interest question.",
+    "Two keys were checked closely and held. Q24 asks for the largest of 2/3, 3/5, 5/7 and 7/9, and 7/9 = 0.778 is the largest. Q88 asks for the average of the squares of the first three natural numbers, and 14/3 is right, not 5 or 6.",
+    "All 100 explanations were rewritten: each opened under the length floor and repeated the answer inside 100 characters; every one now shows the calculation, names the answer and closes with a check line.",
+    "73 questions had their options reordered for position balance; the file now reads A25 B25 C25 D25 with no run longer than one."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+ "batch": 716,
+ "file": "data/exam-mock-sets/extra/rrb-ntpc/reasoning/question-001.json",
+ "date": "2026-12-22",
+ "schema": "list of 150 question objects: id, q (en/as), options (en/as), correct, explanation (en/as); 21 items now also carry type (word_code, inequality_direct); no source field",
+ "mode": "150-question deep check: every key re-derived by an independent solver - permutation search over all 720 seat orders for the 45 seating/floor puzzles, family-graph fixpoint for the 15 blood relations, vector walk for the 15 direction items, pattern detection for the 15 series, letter-shift search for the 15 codes, set-model enumeration for the 15 syllogisms and 5 inequalities, standard formulas for clock, calendar, machine and operators. No solver reads the keyed index",
+ "summary": {
+  "scanned": 150,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 23,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 23,
+  "factual_wrong": 0,
+  "structural_fixes": 23,
+  "total_corrections": 23,
+  "explanation_rewrites": 0,
+  "already_correct": 127,
+  "removed": 0,
+  "rebalanced": 116,
+  "blind_reaudit": "150/150: every answer was derived from the stem before the key was looked at; no key disagreed with the derivation",
+  "gate": "PASS 150/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A40 B33 C34 D43, longest run 5",
+   "after": "A38 B38 C37 D37, longest run 1"
+  },
+  "removal": "150->150, 0 questions/options removed",
+  "parity": "all options and explanations in both languages; Assamese digits and Latin-only options checked",
+  "verified_rows": 150,
+  "verified_quotes": "not applicable - a reasoning puzzle carries its whole evidence in the stem; the verified file records the derived answer and the solving method for all 150",
+  "deep_check": "deep_check.py reports NOENTRY 150 because the file has no source field by design",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [
+  {
+   "q": 51,
+   "kind": "answer printed in stem (rule A)",
+   "was": "'R is the father of S. S is the daughter of T. T is the mother of U.' key father",
+   "now": "'R is the husband of T. T is the mother of U.' key father",
+   "why": "the word father appeared twice in the stem, so a candidate could pick it without reasoning; the new chain reaches the same answer through husband and mother"
+  },
+  {
+   "q": "90-104",
+   "kind": "bare Latin options with no Assamese gloss",
+   "was": "code words such as EPH carried as both en and as",
+   "now": "type word_code added",
+   "why": "a code word is data, not untranslated prose; the gate already exempts this type for the other banks"
+  },
+  {
+   "q": "145-149",
+   "kind": "bare symbolic options with no Assamese gloss",
+   "was": "options such as 'D = A' carried as both en and as",
+   "now": "type inequality_direct added",
+   "why": "the symbols are the same in both languages"
+  },
+  {
+   "q": 139,
+   "kind": "English-only word-arrangement options",
+   "was": "apple  pen  mango  book  tree in both languages",
+   "now": "এপল  পেন  মাংগো  বুক  ট্ৰী",
+   "why": "option parity, while the puzzle still turns on English alphabetical order"
+  }
+ ],
+ "notes": [
+  "**No wrong key in 150 reasoning questions, and each family was proved by its own method.** The 45 seating and floor puzzles were brute-forced over all 720 orders and each had exactly one arrangement; the 15 syllogisms were checked by enumerating every set model of the premises; the 5 inequalities by enumerating every value assignment. A key that disagreed would have shown up; none did.",
+  "**My first solver run produced 9 false alarms and my second 6.** The 9 were a missing target reversal in the reverse-then-shift code rule plus three series patterns my detector did not know (cumulative prime product, doubling differences, cubes starting at 2). The 6 were a swapped parent/child branch in the family graph, a missing grandchild branch, and no gender inference for a spouse. In every case the file was right and my code was wrong.",
+  "The one real defect was Q51: the answer word 'father' was printed twice in the stem. Rewriting the chain as husband + mother keeps the same answer and removes the giveaway.",
+  "Brute force also rules out the quiet failure mode of these puzzles: an under-constrained stem where two arrangements satisfy every clue and the question therefore has more than one answer. All 45 had exactly one.",
+  "21 coding and inequality items and one word-arrangement item carried no Assamese gloss; the first two are data (code words, symbols) and now carry the type the gate expects, the third got a transliteration."
+ ]
+}

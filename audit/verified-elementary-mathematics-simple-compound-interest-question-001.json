@@ -1,0 +1,79 @@
+{
+ "file": "data/exams/assam-police-si/elementary-mathematics/simple-compound-interest/question-001.json",
+ "method": "13 arithmetic items on simple and compound interest. Each answer was computed from the formula before the keyed index was read, and every option was checked so that no second option could also be right. All 13 keys matched.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "Rs 800",
+   "logic": "SI = PRT/100 = 5000 x 8 x 2 / 100 = 800; the keyed option is the only one that matches; computed before the key was read"
+  },
+  {
+   "q": 1,
+   "answer": "2 years",
+   "logic": "T = 100 x SI / (P x R) = 1600 x 100 / 80000 = 2 years; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 2,
+   "answer": "4%",
+   "logic": "R = 100 x SI / (P x T) = 1200 x 100 / 30000 = 4 per cent; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 3,
+   "answer": "Rs 7200",
+   "logic": "SI = 1200 and amount = 6000 + 1200 = 7200; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 4,
+   "answer": "Rs 4000",
+   "logic": "P = 100 x SI / (R x T) = 400 x 100 / 10 = 4000; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 5,
+   "answer": "Rs 1050",
+   "logic": "600 + 450 = 1050; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 6,
+   "answer": "Rs 2100",
+   "logic": "A = 10000 x 1.21 = 12100, CI = 2100; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 7,
+   "answer": "Rs 820",
+   "logic": "A = 8000 x 1.1025 = 8820, CI = 820; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 8,
+   "answer": "Rs 331",
+   "logic": "A = 1000 x 1.331 = 1331, CI = 331; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 9,
+   "answer": "Rs 1680",
+   "logic": "half-yearly: rate 10 per cent, n = 2, A = 8000 x 1.21 = 9680, CI = 1680; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 10,
+   "answer": "Rs 18150",
+   "logic": "A = 15000 x 1.21 = 18150; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 11,
+   "answer": "10%",
+   "logic": "doubling in 10 years needs SI = P, so R = 100/10 = 10 per cent; only one option matches; computed before the key was read"
+  },
+  {
+   "q": 12,
+   "answer": "20%",
+   "logic": "tripling in 10 years needs SI = 2P, so R = 200/10 = 20 per cent; only one option matches; computed before the key was read"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "q": "all",
+   "was": "explanations were one-line formula stubs of 56 to 97 characters that restated the answer",
+   "now": "explanations of 110 to 135 characters that name the formula, substitute the values and close with the answer",
+   "why": "the gate rejects a short explanation that only restates the answer, and a stub teaches nothing"
+  }
+ ]
+}

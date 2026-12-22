@@ -1,0 +1,70 @@
+{
+ "batch": 709,
+ "file": "data/exam-mock-sets/extra/dhs-dme/computer-knowledge/question-001.json",
+ "date": "2026-12-22",
+ "schema": "list of 67 question objects: id, q, options (en/as), correct, explanation (en/as); computer fundamentals, hardware, memory, software, Office, internet, security",
+ "mode": "67-question deep check in strict mode: every key derived blind (options shuffled, key hidden, seed 7091) before it was read, then 42 keys proved with a Wikipedia quote re-fetched by verify_quotes.py; the remaining 25 are abbreviations, shortcut chords and file extensions whose derivation is the proof",
+ "summary": {
+  "scanned": 67,
+  "wrong_key": 0,
+  "unsourced_claim": 1,
+  "wrong_figure": 0,
+  "structural": 3,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 3,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "total_corrections": 3,
+  "explanation_rewrites": 67,
+  "already_correct": 64,
+  "removed": 0,
+  "rebalanced": 51,
+  "blind_reaudit": "67/67 (whole file, not a sample): options shuffled with seed 7091 and keys hidden, every answer derived first; after the edits the keyed texts were re-checked against the original option order and still match 67/67",
+  "gate": "PASS 67/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A16 B18 C16 D17, longest run 3",
+   "after": "A17 B17 C17 D16, longest run 1"
+  },
+  "removal": "67->67, 0 questions/options removed",
+  "parity": "EN >=100 chars, AS >=100 chars; 16 bare-Latin options transliterated in the Assamese field (Excel function names, protocols, XYZ)",
+  "deep_check": "41 OK, 1 ANSWER, 0 QUOTE, 25 NOENTRY by design; the one ANSWER row is Q65, where the key is a sentence and the page says 'software consists of computer programs that instruct the execution of a computer'",
+  "verified_rows": 67,
+  "verified_quotes": "42 OK, 0 PART, 0 MISS, 0 ERR",
+  "unverified": "none in this file"
+ },
+ "deep_check_answer_rows": {
+  "65": "the keyed option is a full sentence; the page states the same fact in different words"
+ },
+ "defects": [
+  {
+   "q": 28,
+   "kind": "rule A",
+   "was": "'which function finds the average of a range' with the answer AVERAGE",
+   "now": "'which function returns the mean of a range of numbers'",
+   "why": "the answer text was printed in the stem; the fact is unchanged"
+  },
+  {
+   "q": 1,
+   "kind": "unsourced epithet",
+   "was": "'which unit is known as the brain of a computer'",
+   "now": "'which unit executes program instructions and controls the other parts'",
+   "why": "'brain of the computer' is textbook wording, not on the CPU article; the article's short description is 'central computer component that executes instructions'"
+  },
+  {
+   "q": 62,
+   "kind": "language parity",
+   "was": "option XYZ left in Latin in the Assamese field",
+   "now": "'XYZ (এক্স ৱাই জেড)'",
+   "why": "LANG.option_3_untranslated; the other three options are numerals and exempt"
+  }
+ ],
+ "notes": [
+  "All 67 explanations were 22-40 characters and repeated the answer, so every one was rewritten past the 100-character threshold in both languages, fact first and the answer named last.",
+  "Sixteen option strings were bare Latin in the Assamese field: AVERAGE, COUNT, SUM, MAX, MIN, TOTAL, HTTP, SMTP, FTP, SNMP, POP3 and XYZ. They were transliterated rather than translated so the gloss cannot give the answer away.",
+  "The blind pass found no wrong key, which is what a bank of standard definitions should give; the defects were the explanation gate and three language/framing items.",
+  "Rule G (explanation names a different answer) is 0/67.",
+  "Positions were rebalanced by swapping option objects; the keyed text of every question was asserted unchanged before and after the swap."
+ ]
+}

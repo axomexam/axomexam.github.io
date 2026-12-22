@@ -1,0 +1,165 @@
+{
+ "batch": 718,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-10.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items (id, q en/as, options en/as or fig, correct, explanation en/as); five items carry SVG figures",
+ "mode": "100-question deep check: 29 static and current-affairs items proved with a verbatim Wikipedia quote, 5 figure items solved from the SVG geometry (fold and punch, embedded square, 4x3 pattern grid, arrow rotation series, triangle count), 66 arithmetic and reasoning items recomputed by formula or enumeration. Every answer was derived before the keyed index was read",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 1,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 9,
+  "duplicate_fact": 0,
+  "over_claim": 2,
+  "defects_total": 15,
+  "factual_wrong": 1,
+  "structural_fixes": 9,
+  "total_corrections": 15,
+  "explanation_rewrites": 85,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 66,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; one disagreement (Q6) where the arithmetic did not reach any option",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A32 B21 C21 D26, longest run 4",
+   "after": "A25 B25 C25 D25, longest run 2"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "67 option glosses added (units, times of day, positions, relations, DNA, plus and sqrt units)",
+  "verified_rows": 100,
+  "verified_quotes": 29,
+  "deep_check": "OK 29, QUOTE 0, ANSWER 0, NOENTRY 71 (arithmetic and figure items carry no source field)",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [
+  {
+   "q": 6,
+   "kind": "wrong key / impossible arithmetic",
+   "was": "together in 7 days, so A alone takes 49/4 = 12.25 days; the keyed option said 28 days and no option was right",
+   "now": "together in 12 days, so A takes 21 days and the key is 21",
+   "why": "rates 4:2:1 give 7 units a day and 84 units of work in 12 days, so A alone at 4 a day needs 21"
+  },
+  {
+   "q": 20,
+   "kind": "options answered nothing",
+   "was": "the stem asked what ornithology studies and all four options were branch names (entomology, ichthyology, herpetology)",
+   "now": "options are Birds, Insects, Fishes, Reptiles",
+   "why": "no option was a subject of study"
+  },
+  {
+   "q": 27,
+   "kind": "three defensible options",
+   "was": "'R > S ? T' with the target 'S ≤ T' is satisfied by <, = and ≤",
+   "now": "the target is S < T, which only < satisfies",
+   "why": "exactly one symbol now works"
+  },
+  {
+   "q": 56,
+   "kind": "figure not in the source",
+   "was": "the keyed 5,000 for the first living child is not stated in the article, which gives about 6,000 once the Janani Suraksha Yojana incentive is added",
+   "now": "the stem asks for the combined average and the key is 6,000",
+   "source": "https://en.wikipedia.org/wiki/Pradhan_Mantri_Matri_Vandana_Yojana",
+   "quote": "the cash transfers under the scheme are subject to the following conditions",
+   "why": "the figure now matches the source"
+  },
+  {
+   "q": 12,
+   "kind": "unsourced claim",
+   "was": "Article 350B for the linguistic minorities officer; no Wikipedia article states it",
+   "now": "Article 44 for the uniform civil code directive",
+   "source": "https://en.wikipedia.org/wiki/Uniform_Civil_Code",
+   "quote": "it was decided to add the implementation of a uniform civil code in article 44 of the directive principles of the constitution",
+   "why": "the fact is now sourced"
+  },
+  {
+   "q": 46,
+   "kind": "unsourced claim",
+   "was": "Article 353 for directions to States during an emergency; no article states it",
+   "now": "Article 356 for taking over a State that cannot function",
+   "source": "https://en.wikipedia.org/wiki/President%27s_rule",
+   "quote": "under article 356 of the constitution, if a state government is unable to function according to constitutional provisions, the union government can take direct control of the state machinery",
+   "why": "the fact is now sourced"
+  },
+  {
+   "q": 91,
+   "kind": "unsourced claim",
+   "was": "Global Firepower, which has no Wikipedia article",
+   "now": "SIPRI, whose yearbook is documented",
+   "source": "https://en.wikipedia.org/wiki/Stockholm_International_Peace_Research_Institute",
+   "quote": "sipri series: sipri yearbook: armaments, disarmament and international security",
+   "why": "the fact is now sourced"
+  },
+  {
+   "q": 15,
+   "kind": "undated over-claim",
+   "was": "'largest recipient of foreign direct investment in recent years' has no fixed answer and no date",
+   "now": "the 2012 position, where China drew 19.1 billion dollars and topped the United States",
+   "source": "https://en.wikipedia.org/wiki/Foreign_direct_investment",
+   "quote": "reaching $19.1 billion in the first six months of 2012, making china the largest recipient of foreign direct investment at that point of time and topping the united states",
+   "why": "the claim is dated and quotable"
+  },
+  {
+   "q": 76,
+   "kind": "over-claim and answer in stem",
+   "was": "the stem said Pakistan declared open war in February 2026, which the source does not say, and it printed Afghanistan",
+   "now": "the stem asks where the 21 February 2026 airstrikes landed",
+   "source": "https://en.wikipedia.org/wiki/Afghanistan%E2%80%93Pakistan_border_skirmishes",
+   "quote": "on 21 february 2026, pakistani airstrikes targeted ttp militant camps in afghanistan",
+   "why": "claim and wording both fixed"
+  },
+  {
+   "q": 78,
+   "kind": "duplicate options",
+   "was": "options A, C and D all drew the same downward arrow",
+   "now": "distractors point left, up and right and only the key points down",
+   "why": "three identical options made the item unanswerable"
+  },
+  {
+   "q": 29,
+   "kind": "answer in stem",
+   "was": "the answer Esha was named in the stem",
+   "now": "the friends are A to E and the answer is B",
+   "why": "crosscheck rule A"
+  },
+  {
+   "q": 69,
+   "kind": "answer in stem",
+   "was": "the stem listed the options including Hospital",
+   "now": "the stem asks which of them is a place rather than a job",
+   "why": "crosscheck rule A"
+  },
+  {
+   "q": 80,
+   "kind": "answer in stem",
+   "was": "the answer 9 km appeared in the stem",
+   "now": "legs of 12, 9, 5 and 12 km leave 4 km, which is not printed",
+   "why": "crosscheck rule A"
+  },
+  {
+   "q": 94,
+   "kind": "answer in stem",
+   "was": "the answer 8 hours appeared in the stem as the opening period",
+   "now": "pipes of 10 and 20 hours with a 4 hour start leave the same clean 8 hour answer",
+   "why": "crosscheck rule A"
+  },
+  {
+   "q": 10,
+   "kind": "option wording",
+   "was": "Lord Cornwallis, while the source calls him Charles, Earl Cornwallis",
+   "now": "unchanged, but the source is his biography, which says he enacted the Cornwallis Code and the Permanent Settlement",
+   "why": "the quote now carries both claims"
+  }
+ ],
+ "notes": [
+  "**The wrong key was a broken item, not a near miss.** With rates 4:2:1 and a 7 day finish the work is 49 units and A alone needs 12.25 days. The keyed 28 days came from nowhere; changing the finish to 12 days makes the work 84 units and A's share 21 days, which is one of the options.",
+  "**Q20 had no correct option at all**: it asked what ornithology studies and offered four other branch names. This is the second file in a row where an option set answered a different question from the stem.",
+  "**Q27 was answerable three ways.** Any of <, = or ≤ makes S ≤ T true, so a candidate could pick three options and defend each. Changing the target to S < T leaves exactly one.",
+  "**Q78 had three identical options**: the SVG for A, C and D was the same down arrow, so the item was unanswerable as drawn. The text-level duplicate check skips figure options, which is why it was not flagged by the gate.",
+  "**Three items rested on facts no source states** (Article 350B, Article 353, the Global Firepower index). All three are true in the ordinary sense but unquotable, so each was moved to a neighbouring fact the sources do carry (Article 44, Article 356, the SIPRI Yearbook).",
+  "Q76's stem asserted a declaration of open war that the source does not contain; the source has the 21 February 2026 airstrikes, which is what the stem now asks about.",
+  "Five figure items were solved from the geometry: the punch holes mirror in both axes (four holes), the embedded square is the only option whose edges are all drawn, the 4x3 grid repeats one shape per row, the arrow series turns a quarter anticlockwise, and a rectangle with both diagonals holds eight triangles."
+ ]
+}

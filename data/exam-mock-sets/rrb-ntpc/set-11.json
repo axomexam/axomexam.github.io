@@ -44,15 +44,15 @@
       "options": [
         {
           "en": "IRDAI",
-          "as": "IRDAI"
+          "as": "আই আৰ ডি এ আই"
         },
         {
           "en": "RBI",
-          "as": "RBI"
+          "as": "আৰ বি আই"
         },
         {
           "en": "SEBI",
-          "as": "SEBI"
+          "as": "ছেবি"
         },
         {
           "en": "Planning Commission",
@@ -73,26 +73,26 @@
       },
       "options": [
         {
+          "en": "Femur",
+          "as": "ফিমাৰ"
+        },
+        {
           "en": "Stapes",
           "as": "ষ্টেপিছ"
         },
         {
-          "en": "Pancreas",
-          "as": "অগ্ন্যাশয়"
+          "en": "Malleus",
+          "as": "মেলিয়াছ"
         },
         {
-          "en": "Mitochondria",
-          "as": "মাইট'কণ্ড্ৰিয়া"
-        },
-        {
-          "en": "Liver",
-          "as": "যকৃত"
+          "en": "Hyoid",
+          "as": "হাইঅয়েড"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The stapes, in the middle ear, is the smallest bone in the human body. Hence the correct answer is Stapes.",
-        "as": "মধ্যম কাণৰ ষ্টেপিছ মানৱ শৰীৰৰ আটাইতকৈ সৰু হাড়। গতিকে সঠিক উত্তৰ ষ্টেপিছ।"
+        "en": "The stapes, in the middle ear, is the smallest bone in the human body at about three millimetres; the pancreas and the liver are organs, not bones.",
+        "as": "মাজ কাণত থকা ষ্টেপিছ মানৱ শৰীৰৰ আটাইতকৈ সৰু হাড়, প্ৰায় তিনি মিলিমিটাৰ; পেনক্ৰিয়াছ আৰু যকৃত অংগ, হাড় নহয়।"
       }
     },
     {
@@ -107,19 +107,19 @@
           "as": "13.33"
         },
         {
-          "en": "800",
-          "as": "800"
-        },
-        {
-          "en": "73.33",
-          "as": "73.33"
+          "en": "33.33",
+          "as": "33.33"
         },
         {
           "en": "26.67",
           "as": "26.67"
+        },
+        {
+          "en": "73.33",
+          "as": "73.33"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "Total = 150 and the largest figure = 40, so the required percentage is 40 × 100 ÷ 150 = 26.67%. Dividing by the number of items instead of the total is the trap.",
         "as": "মুঠ = 150 আৰু আটাইতকৈ ডাঙৰ সংখ্যা = 40, গতিকে নিৰ্ণেয় শতাংশ = 40 × 100 ÷ 150 = 26.67%. মুঠৰ সলনি সংখ্যাৰ সংখ্যাৰে হৰণ কৰাটো ভুল।"
@@ -193,23 +193,23 @@
       },
       "options": [
         {
-          "en": "RBI borrows from commercial banks",
-          "as": "RBI য়ে বাণিজ্যিক বেংকৰ পৰা ধন লয়"
-        },
-        {
           "en": "RBI lends to commercial banks",
           "as": "RBI য়ে বাণিজ্যিক বেংকবোৰক ঋণ দিয়ে"
         },
         {
-          "en": "Sale of government equity in public sector undertakings",
-          "as": "ৰাজহুৱা খণ্ডৰ উদ্যোগত চৰকাৰী অংশ বিক্ৰী"
+          "en": "RBI borrows from commercial banks",
+          "as": "RBI য়ে বাণিজ্যিক বেংকৰ পৰা ধন লয়"
         },
         {
-          "en": "Transfer of RBI surplus to the government",
-          "as": "RBI ৰ অতিৰিক্ত ধন চৰকাৰলৈ হস্তান্তৰ"
+          "en": "RBI sells securities in the open market",
+          "as": "আৰ বি আই য়ে মুক্ত বজাৰত ছিকিউৰিটী বিক্ৰী কৰে"
+        },
+        {
+          "en": "RBI buys foreign exchange from banks",
+          "as": "আৰ বি আই য়ে বেংকৰ পৰা বৈদেশিক মুদ্ৰা কিনে"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Under the reverse repo, banks park surplus funds with the RBI and earn interest. Hence the correct answer is RBI borrows from commercial banks.",
         "as": "ৰিভাৰ্ছ ৰেপ'ৰ অধীনত বেংকবোৰে অতিৰিক্ত ধন RBI ত ৰাখি সুত পায়। গতিকে সঠিক উত্তৰ RBI য়ে বাণিজ্যিক বেংকৰ পৰা ধন লয়।"
@@ -231,15 +231,15 @@
           "as": "মাক"
         },
         {
-          "en": "sister",
-          "as": "ভগী"
-        },
-        {
           "en": "sister-in-law",
           "as": "ভাতৃবধূ"
+        },
+        {
+          "en": "sister",
+          "as": "ভগী"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is sister-in-law. The other options would need a link the statements do not provide.",
         "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক ভাতৃবধূ। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
@@ -257,19 +257,19 @@
           "as": "পেহী"
         },
         {
-          "en": "cousin",
-          "as": "কাজিন"
+          "en": "niece",
+          "as": "ভতিজী"
         },
         {
           "en": "sister",
           "as": "ভগী"
         },
         {
-          "en": "niece",
-          "as": "ভতিজী"
+          "en": "cousin",
+          "as": "কাজিন"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is cousin. The other options would need a link the statements do not provide.",
         "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক কাজিন। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
@@ -283,23 +283,23 @@
       },
       "options": [
         {
-          "en": "16% loss",
-          "as": "16% লোকচান"
+          "en": "2.56% loss",
+          "as": "2.56% লোকচান"
         },
         {
           "en": "no profit, no loss",
           "as": "ন লাভ, ন লোকচান"
         },
         {
-          "en": "2.56% loss",
-          "as": "2.56% লোকচান"
+          "en": "16% loss",
+          "as": "16% লোকচান"
         },
         {
           "en": "8% loss",
           "as": "8% লোকচান"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Equal selling prices with equal gain and loss per cent always give 2.56% loss, because x²/100 = 16²/100 = 2.56. The two cost prices are ₹1655.17 and ₹2285.71, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
         "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 2.56% লোকচান দিয়ে, কাৰণ x²/100 = 16²/100 = 2.56। দুটা ক্ৰয়মূল্য ₹1655.17 আৰু ₹2285.71, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
@@ -313,12 +313,12 @@
       },
       "options": [
         {
-          "en": "36",
-          "as": "36"
-        },
-        {
           "en": "72",
           "as": "72"
+        },
+        {
+          "en": "36",
+          "as": "36"
         },
         {
           "en": "34",
@@ -329,7 +329,7 @@
           "as": "38"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "In this series the terms are 1², 2², 3², 4², 5², so the next is 6², so the next term is 36. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
         "as": "এই শৃংখলাত পদবোৰ 1², 2², 3², 4², 5², গতিকে পৰৱৰ্তীটো 6², গতিকে পৰৱৰ্তী পদ 36। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
@@ -373,26 +373,26 @@
       },
       "options": [
         {
+          "en": "Vienna",
+          "as": "ভিয়েনা"
+        },
+        {
+          "en": "Geneva",
+          "as": "জেনেভা"
+        },
+        {
+          "en": "Paris",
+          "as": "পেৰিছ"
+        },
+        {
           "en": "New York",
           "as": "নিউয়ৰ্ক"
-        },
-        {
-          "en": "Fiction",
-          "as": "কল্পকাহিনী"
-        },
-        {
-          "en": "Outstanding sports performance",
-          "as": "অসাধাৰণ ক্ৰীড়া প্ৰদৰ্শন"
-        },
-        {
-          "en": "Supersonic cruise missile",
-          "as": "চুপাৰছনিক ক্ৰুজ ক্ষেপণাস্ত্ৰ"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "The United Nations is headquartered in New York City. Hence the correct answer is New York.",
-        "as": "ৰাষ্ট্ৰসংঘৰ মুখ্য কাৰ্যালয় নিউয়ৰ্ক চহৰত। গতিকে সঠিক উত্তৰ নিউয়ৰ্ক।"
+        "en": "The United Nations has its headquarters in New York, while Geneva, Paris and Vienna host its European and other offices, so the city is New York.",
+        "as": "ৰাষ্ট্ৰসংঘৰ মুখ্য কাৰ্যালয় নিউয়ৰ্কত, আনহাতে জেনেভা, পেৰিছ আৰু ভিয়েনাত ইয়াৰ ইউৰোপীয় আৰু আন কাৰ্যালয় আছে, গতিকে চহৰ নিউয়ৰ্ক।"
       }
     },
     {
@@ -467,19 +467,19 @@
           "as": "লোকসভাৰ অধ্যক্ষ"
         },
         {
-          "en": "Ashoka",
-          "as": "অশোক"
-        },
-        {
-          "en": "Vice-President of India",
-          "as": "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি"
+          "en": "Chief Justice of India",
+          "as": "ভাৰতৰ মুখ্য ন্যায়াধীশ"
         },
         {
           "en": "President of India",
           "as": "ভাৰতৰ ৰাষ্ট্ৰপতি"
+        },
+        {
+          "en": "Vice-President of India",
+          "as": "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "The Governor is appointed by the President and holds office during the President's pleasure. Hence the correct answer is President of India.",
         "as": "ৰাজ্যপালক ৰাষ্ট্ৰপতিয়ে নিযুক্তি দিয়ে আৰু ৰাষ্ট্ৰপতিৰ ইচ্ছাধীন কালত কাৰ্যনিৰ্বাহ কৰে। গতিকে সঠিক উত্তৰ ভাৰতৰ ৰাষ্ট্ৰপতি।"
@@ -497,19 +497,19 @@
           "as": "25"
         },
         {
-          "en": "24",
-          "as": "24"
+          "en": "50",
+          "as": "50"
         },
         {
           "en": "48",
           "as": "48"
         },
         {
-          "en": "50",
-          "as": "50"
+          "en": "24",
+          "as": "24"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "For equal distances the average speed is the harmonic mean, 2uv/(u+v) = 2 × 20 × 30 ÷ (20 + 30) = 24 km/h. The arithmetic mean 25 km/h is the trap.",
         "as": "সমান দূৰত্বৰ বাবে গড় বেগ হাৰমনিক মিন, 2uv/(u+v) = 2 × 20 × 30 ÷ (20 + 30) = 24 km/h। সাধাৰণ মিন 25 km/h ভুল উত্তৰ।"
@@ -523,27 +523,28 @@
       },
       "options": [
         {
-          "en": "A ≤ B",
-          "as": "A ≤ B"
+          "en": "C < A",
+          "as": "C < A"
         },
         {
           "en": "B = C",
           "as": "B = C"
         },
         {
-          "en": "C < A",
-          "as": "C < A"
+          "en": "A ≤ B",
+          "as": "A ≤ B"
         },
         {
           "en": "C = A",
           "as": "C = A"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Every ordering of the four persons that satisfies D = C, D < A also satisfies C < A, so it is the only definite conclusion. The other options fail in at least one consistent ordering, so they cannot be concluded.",
         "as": "D = C, D < A সন্তুষ্ট কৰা প্ৰতিটো ক্ৰমতে C < A সত্য, গতিকে ইয়েই একমাত্ৰ নিশ্চিত সিদ্ধান্ত। আন বিকল্পবোৰ অন্ততঃ এটা সঙ্গত ক্ৰমত অসত্য, গতিকে সিদ্ধান্ত কৰিব নোৱাৰি।"
-      }
+      },
+      "type": "inequality_direct"
     },
     {
       "id": "hard-math-interest-011",
@@ -557,22 +558,22 @@
           "as": "270"
         },
         {
-          "en": "1275.75",
-          "as": "1275.75"
+          "en": "850.5",
+          "as": "850.5"
         },
         {
           "en": "1701",
           "as": "1701"
         },
         {
-          "en": "850.5",
-          "as": "850.5"
+          "en": "1275.75",
+          "as": "1275.75"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "For 3 years, CI − SI = P(r/100)²(3 + r/100) = 12000 × (15/100)² × (3 + 15/100) = 850.5.",
-        "as": "3 বছৰৰ বাবে CI − SI = P(r/100)²(3 + r/100) = 12000 × (15/100)² × (3 + 15/100) = 850.5।"
+        "en": "Simple interest on 12000 at 15 per cent for three years is 5400, while compound interest gives 6250.5, so the difference is 850.5.",
+        "as": "12000 টকাৰ 15 শতাংশ হাৰে তিনি বছৰৰ সৰল সুত 5400, আৰু চক্ৰবৃদ্ধি সুত 6250.5 হয়, গতিকে পাৰ্থক্য 850.5।"
       }
     },
     {
@@ -583,23 +584,23 @@
       },
       "options": [
         {
-          "en": "Ashoka",
-          "as": "অশোক"
+          "en": "Chairperson of the Rajya Sabha",
+          "as": "ৰাজ্যসভাৰ সভাপতি"
         },
         {
           "en": "President of India",
           "as": "ভাৰতৰ ৰাষ্ট্ৰপতি"
         },
         {
-          "en": "Vice-President of India",
-          "as": "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি"
-        },
-        {
           "en": "Speaker of the Lok Sabha",
           "as": "লোকসভাৰ অধ্যক্ষ"
+        },
+        {
+          "en": "Vice-President of India",
+          "as": "ভাৰতৰ উপ-ৰাষ্ট্ৰপতি"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "The Speaker's certificate is final on whether a Bill is a Money Bill. Hence the correct answer is Speaker of the Lok Sabha.",
         "as": "বিধেয়কখন ধন বিধেয়ক হয় নে নহয় সেই বিষয়ে লোকসভাৰ অধ্যক্ষৰ প্ৰমাণপত্ৰ চূড়ান্ত। গতিকে সঠিক উত্তৰ লোকসভাৰ অধ্যক্ষ।"
@@ -613,26 +614,26 @@
       },
       "options": [
         {
-          "en": "RAM",
-          "as": "RAM"
+          "en": "Blaise Pascal",
+          "as": "ব্লেইজ পাস্কেল"
+        },
+        {
+          "en": "John von Neumann",
+          "as": "জন ভন নিউমেন"
+        },
+        {
+          "en": "Alan Turing",
+          "as": "এলান টিউৰিং"
         },
         {
           "en": "Charles Babbage",
           "as": "চাৰ্লছ বেবেজ"
-        },
-        {
-          "en": "Chief Justice of India",
-          "as": "ভাৰতৰ মুখ্য ন্যায়াধীশ"
-        },
-        {
-          "en": "Lord Mountbatten",
-          "as": "লৰ্ড মাউণ্টবেটেন"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Charles Babbage designed the Difference Engine and the Analytical Engine. Hence the correct answer is Charles Babbage.",
-        "as": "চাৰ্লছ বেবেজে ডিফাৰেন্স ইঞ্জিন আৰু এনালিটিকেল ইঞ্জিন ডিজাইন কৰিছিল। গতিকে সঠিক উত্তৰ চাৰ্লছ বেবেজ।"
+        "en": "Charles Babbage designed the Difference Engine and the Analytical Engine, the mechanical ancestors of the computer, so he is called its father.",
+        "as": "চাৰ্লছ বেবেজে ডিফাৰেন্স ইঞ্জিন আৰু এনালিটিকেল ইঞ্জিন সাজিছিল, যি আধুনিক কম্পিউটাৰৰ যান্ত্ৰিক পূৰ্বসূৰী, গতিকে তেওঁক কম্পিউটাৰৰ পিতৃ বোলে।"
       }
     },
     {
@@ -643,12 +644,12 @@
       },
       "options": [
         {
-          "en": "1000",
-          "as": "1000"
-        },
-        {
           "en": "4000",
           "as": "4000"
+        },
+        {
+          "en": "1000",
+          "as": "1000"
         },
         {
           "en": "8000",
@@ -659,10 +660,10 @@
           "as": "2000"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "P = D ÷ (r/100)² = 250 ÷ (25/100)² = ₹4000. Dividing by r/100 instead of its square is the usual mistake.",
-        "as": "P = D ÷ (r/100)² = 250 ÷ (25/100)² = ₹4000। r/100 ৰ বৰ্গৰ সলনি r/100 ৰে হৰণ কৰাটো সাধাৰণ ভুল।"
+        "en": "For two years the gap between compound and simple interest is P r squared, so P × 0.0625 = 250, and the sum works out to 4000.",
+        "as": "দুবছৰত চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য P r ৰ বৰ্গ হয়, গতিকে P × 0.0625 = 250, যাৰ পৰা মূলধন 4000 পোৱা যায়।"
       }
     },
     {
@@ -677,22 +678,22 @@
           "as": "আমেৰিকা যুক্তৰাষ্ট্ৰ"
         },
         {
-          "en": "United Kingdom",
-          "as": "যুক্তৰাজ্য"
-        },
-        {
           "en": "Ireland",
           "as": "আয়াৰলেণ্ড"
+        },
+        {
+          "en": "United Kingdom",
+          "as": "যুক্তৰাজ্য"
         },
         {
           "en": "Australia",
           "as": "অষ্ট্ৰেলিয়া"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "The Directive Principles are borrowed from the Irish Constitution. Hence the correct answer is Ireland.",
-        "as": "নিৰ্দেশাত্মক নীতিবোৰ আয়াৰলেণ্ডৰ সংবিধানৰ পৰা লোৱা হৈছে। গতিকে সঠিক উত্তৰ আয়াৰলেণ্ড।"
+        "en": "The Directive Principles of State Policy were borrowed from the Irish constitution, which carried a similar set of social and economic directives, so the country is Ireland.",
+        "as": "ৰাষ্ট্ৰ পৰিচালনাৰ নিৰ্দেশাত্মক নীতিসমূহ আয়াৰলেণ্ডৰ সংবিধানৰ পৰা লোৱা হৈছে, য'ত একে ধৰণৰ সামাজিক আৰু অৰ্থনৈতিক নিৰ্দেশনা আছিল, গতিকে দেশ আয়াৰলেণ্ড।"
       }
     },
     {
@@ -703,23 +704,23 @@
       },
       "options": [
         {
-          "en": "20",
-          "as": "20"
+          "en": "12",
+          "as": "12"
         },
         {
           "en": "40",
           "as": "40"
         },
         {
-          "en": "12",
-          "as": "12"
+          "en": "20",
+          "as": "20"
         },
         {
           "en": "10",
           "as": "10"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Distance to cover = train + platform = 240 + 160 = 400 m. Speed = 72 × 5/18 = 20 m/s, so time = 400 ÷ 20 = 20 seconds. Using only the train length is the trap.",
         "as": "পাৰ হ'বলগীয়া দূৰত্ব = ৰে'ল + প্লেটফৰ্ম = 240 + 160 = 400 মিটাৰ। বেগ = 72 × 5/18 = 20 m/s, গতিকে সময় = 400 ÷ 20 = 20 ছেকেণ্ড। কেৱল ৰে'লৰ দৈৰ্ঘ্য লোৱাটো ভুল।"
@@ -733,8 +734,8 @@
       },
       "options": [
         {
-          "en": "10.91",
-          "as": "10.91"
+          "en": "11",
+          "as": "11"
         },
         {
           "en": "10",
@@ -745,11 +746,11 @@
           "as": "12"
         },
         {
-          "en": "11",
-          "as": "11"
+          "en": "10.91",
+          "as": "10.91"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Round-trip average speed is (b² − s²)/b = (11² − 1²)/11 = 10.91 km/h. Using (b + s + b − s)/2 = b would wrongly ignore the longer upstream time.",
         "as": "উভতি অহা যাত্ৰাৰ গড় বেগ = (b² − s²)/b = (11² − 1²)/11 = 10.91 km/h। (b + s + b − s)/2 = b ল'লে ওপৰৰ দীঘল সময় আওকাণ হয়, যি ভুল।"
@@ -763,12 +764,12 @@
       },
       "options": [
         {
-          "en": "Monday",
-          "as": "সোমবাৰ"
-        },
-        {
           "en": "Saturday",
           "as": "শনিবাৰ"
+        },
+        {
+          "en": "Monday",
+          "as": "সোমবাৰ"
         },
         {
           "en": "Sunday",
@@ -779,7 +780,7 @@
           "as": "মঙ্গলবাৰ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "From 2 October 2020 to 2 October 2021 the number of odd days decides the weekday. Counting the leap year correctly gives Saturday. The answer is Saturday; counting February as 28 days in a leap year is the trap.",
         "as": "2 October 2020 ৰ পৰা 2 October 2021 লৈ অযুগ্ম দিনৰ সংখ্যাই বাৰ নিৰ্ণয় কৰে। লিপ বছৰ শুদ্ধভাৱে গণনা কৰিলে শনিবাৰ পোৱা যায়। উত্তৰ শনিবাৰ; লিপ বছৰত ফেব্ৰুৱাৰীক 28 দিন ধৰাটো ভুল।"
@@ -827,19 +828,19 @@
           "as": "1950"
         },
         {
-          "en": "1949",
-          "as": "1949"
-        },
-        {
           "en": "1951",
           "as": "1951"
         },
         {
-          "en": "1 July 2017",
-          "as": "1 জুলাই 2017"
+          "en": "1949",
+          "as": "1949"
+        },
+        {
+          "en": "1935",
+          "as": "1935"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "The RBI was established in 1935 and nationalised on 1 January 1949. Hence the correct answer is 1949.",
         "as": "RBI 1935 চনত প্ৰতিষ্ঠা হৈছিল আৰু 1949 চনৰ 1 জানুৱাৰীত ৰাষ্ট্ৰীয়কৰণ কৰা হৈছিল। গতিকে সঠিক উত্তৰ 1949।"
@@ -853,23 +854,23 @@
       },
       "options": [
         {
+          "en": "Surface-to-air missile",
+          "as": "ভূমি-পৰা-আকাশলৈ মিছাইল"
+        },
+        {
+          "en": "Submarine-launched ballistic missile",
+          "as": "ছাবমেৰিনৰ পৰা উৎক্ষেপণ কৰা বেলিষ্টিক মিছাইল"
+        },
+        {
+          "en": "Anti-tank guided missile",
+          "as": "টেংক-বিৰোধী নিৰ্দেশিত মিছাইল"
+        },
+        {
           "en": "Supersonic cruise missile",
           "as": "চুপাৰছনিক ক্ৰুজ ক্ষেপণাস্ত্ৰ"
-        },
-        {
-          "en": "New York",
-          "as": "নিউয়ৰ্ক"
-        },
-        {
-          "en": "Fiction",
-          "as": "কল্পকাহিনী"
-        },
-        {
-          "en": "Outstanding sports performance",
-          "as": "অসাধাৰণ ক্ৰীড়া প্ৰদৰ্শন"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "BrahMos is a supersonic cruise missile developed jointly by India and Russia. Hence the correct answer is Supersonic cruise missile.",
         "as": "ব্ৰহ্ম'ছ ভাৰত আৰু ৰাছিয়াই যুটীয়াভাৱে বিকশিত কৰা চুপাৰছনিক ক্ৰুজ ক্ষেপণাস্ত্ৰ। গতিকে সঠিক উত্তৰ চুপাৰছনিক ক্ৰুজ ক্ষেপণাস্ত্ৰ।"
@@ -883,12 +884,12 @@
       },
       "options": [
         {
-          "en": "17",
-          "as": "17"
-        },
-        {
           "en": "12",
           "as": "12"
+        },
+        {
+          "en": "17",
+          "as": "17"
         },
         {
           "en": "24",
@@ -899,7 +900,7 @@
           "as": "15"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Net rate = 1/14 + 1/21 − 1/28 = 1/12 of the tank per minute, so the tank fills in 12 minutes. Adding all three rates without subtracting the outlet is the trap.",
         "as": "মুঠ হাৰ = 1/14 + 1/21 − 1/28 = প্ৰতি মিনিটত টেংকৰ 1/12, গতিকে টেংক 12 মিনিটত ভৰ্তি হয়। বৰ্জ্য পাইপৰ হাৰ নবিয়োগ কৰাটো ভুল উত্তৰ।"
@@ -913,12 +914,12 @@
       },
       "options": [
         {
-          "en": "9 km North",
-          "as": "9 কিমি উত্তৰ"
-        },
-        {
           "en": "11 km North",
           "as": "11 কিমি উত্তৰ"
+        },
+        {
+          "en": "9 km North",
+          "as": "9 কিমি উত্তৰ"
         },
         {
           "en": "9 km South",
@@ -929,7 +930,7 @@
           "as": "10 কিমি দক্ষিণ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Resolve the walk into north-south and east-west components: the final displacement is 0 km east-west and 9 km north-south. The straight distance is √(0² + 9²) = 9 km, so the answer is 9 km North. Simply adding all the distances is the trap.",
         "as": "খোজবোৰ উত্তৰ-দক্ষিণ আৰু পূব-পশ্চিম উপাংশত ভাগ কৰক: শেষৰ সৰণ পূব-পশ্চিমে 0 কিমি আৰু উত্তৰ-দক্ষিণে 9 কিমি। পোন দূৰত্ব √(0² + 9²) = 9 কিমি, গতিকে উত্তৰ 9 কিমি উত্তৰ। সকলো দূৰত্ব যোগ কৰাটো ভুল।"
@@ -951,15 +952,15 @@
           "as": "1280"
         },
         {
-          "en": "51.2",
-          "as": "51.2"
-        },
-        {
           "en": "102.4",
           "as": "102.4"
+        },
+        {
+          "en": "51.2",
+          "as": "51.2"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "For 2 years, CI − SI = P(r/100)² = 16000 × (8/100)² = 102.4. The trap is to use P × r/100, which gives one year's interest instead.",
         "as": "2 বছৰৰ বাবে CI − SI = P(r/100)² = 16000 × (8/100)² = 102.4। P × r/100 ব্যৱহাৰ কৰিলে এক বছৰৰ সুত পোৱা যায়, যি ভুল উত্তৰ।"
@@ -977,19 +978,19 @@
           "as": "96"
         },
         {
-          "en": "48",
-          "as": "48"
+          "en": "50",
+          "as": "50"
         },
         {
           "en": "100",
           "as": "100"
         },
         {
-          "en": "50",
-          "as": "50"
+          "en": "48",
+          "as": "48"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "For equal distances the average speed is the harmonic mean, 2uv/(u+v) = 2 × 40 × 60 ÷ (40 + 60) = 48 km/h. The arithmetic mean 50 km/h is the trap.",
         "as": "সমান দূৰত্বৰ বাবে গড় বেগ হাৰমনিক মিন, 2uv/(u+v) = 2 × 40 × 60 ÷ (40 + 60) = 48 km/h। সাধাৰণ মিন 50 km/h ভুল উত্তৰ।"
@@ -1003,8 +1004,8 @@
       },
       "options": [
         {
-          "en": "Kharosthi",
-          "as": "খৰোষ্ঠী"
+          "en": "Brahmi",
+          "as": "ব্ৰাহ্মী"
         },
         {
           "en": "Pali",
@@ -1015,11 +1016,11 @@
           "as": "দেৱনাগৰী"
         },
         {
-          "en": "Brahmi",
-          "as": "ব্ৰাহ্মী"
+          "en": "Kharosthi",
+          "as": "খৰোষ্ঠী"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "Ashoka's edicts mostly use the Brahmi script, with Kharosthi in the north-west. Hence the correct answer is Brahmi.",
         "as": "অশোকৰ অনুশাসনবোৰত বেছিভাগ ব্ৰাহ্মী লিপি ব্যৱহাৰ হৈছে, উত্তৰ-পশ্চিমত খৰোষ্ঠী। গতিকে সঠিক উত্তৰ ব্ৰাহ্মী।"
@@ -1037,19 +1038,19 @@
           "as": "টাচ স্ক্ৰীন"
         },
         {
-          "en": "RAM",
-          "as": "RAM"
+          "en": "CPU",
+          "as": "চি পি ইউ"
         },
         {
-          "en": "CPU",
-          "as": "CPU"
+          "en": "RAM",
+          "as": "ৰেম"
         },
         {
           "en": "Monitor",
           "as": "মণিটৰ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
         "en": "The CPU performs arithmetic, logic and control operations, so it is called the brain. Hence the correct answer is CPU.",
         "as": "CPU য়ে গাণিতিক, যুক্তি আৰু নিয়ন্ত্ৰণ কাৰ্য সম্পাদন কৰে, সেয়ে ইয়াক মগজু বোলা হয়। গতিকে সঠিক উত্তৰ CPU।"
@@ -1157,19 +1158,19 @@
           "as": "শব্দ প্ৰক্ৰিয়াকৰণ চফ্টৱেৰ"
         },
         {
-          "en": "Linux",
-          "as": "লিনাক্স"
+          "en": "Operating system",
+          "as": "অপাৰেটিং চিষ্টেম"
         },
         {
           "en": "Spreadsheet",
           "as": "স্প্ৰেডশ্বীট"
         },
         {
-          "en": "Operating system",
-          "as": "অপাৰেটিং চিষ্টেম"
+          "en": "Linux",
+          "as": "লিনাক্স"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Microsoft Windows is an operating system that manages hardware and provides a user interface. Hence the correct answer is Operating system.",
         "as": "মাইক্ৰ'ছফ্ট উইণ্ড'জ এটা অপাৰেটিং চিষ্টেম যি হাৰ্ডৱেৰ পৰিচালনা কৰি ব্যৱহাৰকাৰী ইন্টাৰফেছ দিয়ে। গতিকে সঠিক উত্তৰ অপাৰেটিং চিষ্টেম।"
@@ -1183,27 +1184,28 @@
       },
       "options": [
         {
-          "en": "UDWV",
-          "as": "UDWV"
+          "en": "TCVU",
+          "as": "TCVU"
         },
         {
           "en": "VEXW",
           "as": "VEXW"
         },
         {
-          "en": "TCVU",
-          "as": "TCVU"
+          "en": "UDWV",
+          "as": "UDWV"
         },
         {
           "en": "WFYX",
           "as": "WFYX"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "The word is first reversed and then each letter is moved 3 place(s) forward: MOON → NOOM → QRRP. Applying the same rule to STAR gives UDWV. Applying the shift without reversing, or reversing without the shift, gives a wrong code.",
         "as": "প্ৰথমে শব্দটো ওলোটা কৰি তাৰ পিছত প্ৰতিটো আখৰ 3 স্থান আগলৈ ঠেলি দিয়া হয়: MOON → NOOM → QRRP। STAR ত সেই একে নিয়ম প্ৰয়োগ কৰিলে UDWV পোৱা যায়। ওলোটা নকৰি কেৱল ঠেলি দিয়া বা ঠেলি নিদিয়া ওলোটা কৰাটো ভুল।"
-      }
+      },
+      "type": "word_code"
     },
     {
       "id": "hard-ga-static-gk-010",
@@ -1213,26 +1215,26 @@
       },
       "options": [
         {
-          "en": "Mohenjo-daro",
-          "as": "মহেঞ্জোদাৰো"
+          "en": "Sikkim",
+          "as": "ছিক্কিম"
+        },
+        {
+          "en": "Himachal Pradesh",
+          "as": "হিমাচল প্ৰদেশ"
+        },
+        {
+          "en": "Arunachal Pradesh",
+          "as": "অৰুণাচল প্ৰদেশ"
         },
         {
           "en": "Ladakh",
           "as": "লাডাখ"
-        },
-        {
-          "en": "Geneva",
-          "as": "জেনেভা"
-        },
-        {
-          "en": "Bengaluru",
-          "as": "বেংগালুৰু"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The Hemis festival is held at Hemis monastery in Ladakh to mark Guru Padmasambhava's birth. Hence the correct answer is Ladakh.",
-        "as": "হেমিছ উৎসৱ লাডাখৰ হেমিছ বিহাৰত গুৰু পদ্মসম্ভৱৰ জন্ম উপলক্ষে পালন কৰা হয়। গতিকে সঠিক উত্তৰ লাডাখ।"
+        "en": "The Hemis festival, held at the Hemis monastery in Ladakh, marks the birth of Guru Padmasambhava, so the region is Ladakh.",
+        "as": "হেমিছ মহোৎসৱ লাডাখৰ হেমিছ মঠত অনুষ্ঠিত হয় আৰু গুৰু পদ্মসম্ভৱৰ জন্মৰ স্মৰণ কৰে, গতিকে অঞ্চলটো লাডাখ।"
       }
     },
     {
@@ -1243,12 +1245,12 @@
       },
       "options": [
         {
-          "en": "128",
-          "as": "128"
-        },
-        {
           "en": "64",
           "as": "64"
+        },
+        {
+          "en": "128",
+          "as": "128"
         },
         {
           "en": "32",
@@ -1259,10 +1261,10 @@
           "as": "4"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Volume is conserved, so n = (R/r)³ = (8/2)³ = 64. Comparing surface areas, or using R/r = 4, is the trap.",
-        "as": "আয়তন সংৰক্ষিত থাকে, গতিকে n = (R/r)³ = (8/2)³ = 64। পৃষ্ঠকালি তুলনা কৰা বা R/r = 4 লোৱাটো ভুল।"
+        "en": "The volume of the big sphere is 4/3 π times 512 and of each small sphere 4/3 π times 8, so the ratio is 64 and 64 small spheres are obtained.",
+        "as": "ডাঙৰ গোলকৰ আয়তন 4/3 π × 512 আৰু সৰু গোলকৰ 4/3 π × 8, গতিকে অনুপাত 64, অৰ্থাৎ 64 টা সৰু গোলক পোৱা যায়।"
       }
     },
     {
@@ -1273,12 +1275,12 @@
       },
       "options": [
         {
-          "en": "Vitamin D",
-          "as": "ভিটামিন D"
-        },
-        {
           "en": "Vitamin B12",
           "as": "ভিটামিন B12"
+        },
+        {
+          "en": "Vitamin D",
+          "as": "ভিটামিন D"
         },
         {
           "en": "Vitamin C",
@@ -1289,7 +1291,7 @@
           "as": "ভিটামিন A"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Ultraviolet light helps the skin synthesise vitamin D, which is needed for calcium absorption. Hence the correct answer is Vitamin D.",
         "as": "অতি-বেঙুনীয়া পোহৰে ছালত ভিটামিন D সংশ্লেষণ কৰাত সহায় কৰে, যি কেলচিয়াম শোষণৰ বাবে প্ৰয়োজন। গতিকে সঠিক উত্তৰ ভিটামিন D।"
@@ -1311,19 +1313,20 @@
           "as": "E ≥ B"
         },
         {
-          "en": "D < E",
-          "as": "D < E"
-        },
-        {
           "en": "B < C",
           "as": "B < C"
+        },
+        {
+          "en": "D < E",
+          "as": "D < E"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "Every ordering of the four persons that satisfies C > D, B < D also satisfies B < C, so it is the only definite conclusion. The other options fail in at least one consistent ordering, so they cannot be concluded.",
         "as": "C > D, B < D সন্তুষ্ট কৰা প্ৰতিটো ক্ৰমতে B < C সত্য, গতিকে ইয়েই একমাত্ৰ নিশ্চিত সিদ্ধান্ত। আন বিকল্পবোৰ অন্ততঃ এটা সঙ্গত ক্ৰমত অসত্য, গতিকে সিদ্ধান্ত কৰিব নোৱাৰি।"
-      }
+      },
+      "type": "inequality_direct"
     },
     {
       "id": "hard-math-time-and-work-015",
@@ -1341,15 +1344,15 @@
           "as": "21"
         },
         {
-          "en": "42",
-          "as": "42"
-        },
-        {
           "en": "78",
           "as": "78"
+        },
+        {
+          "en": "42",
+          "as": "42"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
         "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/20 + 1/30 − 1/28, so A = 1/42 per day and A alone takes 42 days. Treating 20 + 28 + 30 as the answer ignores that each worker appears twice.",
         "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/20 + 1/30 − 1/28, গতিকে A = দিনে 1/42 আৰু অকলে 42 দিন লাগে। 20 + 28 + 30 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
@@ -1363,8 +1366,8 @@
       },
       "options": [
         {
-          "en": "Prime Meridian",
-          "as": "মূল মধ্যৰেখা"
+          "en": "Equator",
+          "as": "বিষুৱৎ ৰেখা"
         },
         {
           "en": "Tropic of Capricorn",
@@ -1375,14 +1378,14 @@
           "as": "কৰ্কট ৰেখা"
         },
         {
-          "en": "Equator",
-          "as": "বিষুৱৎ ৰেখা"
+          "en": "Prime Meridian",
+          "as": "মূল মধ্যৰেখা"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "The Equator divides the Earth into the Northern and Southern Hemispheres. Hence the correct answer is Equator.",
-        "as": "বিষুৱৎ ৰেখাই পৃথিৱীক উত্তৰ আৰু দক্ষিণ গোলাৰ্ধত বিভক্ত কৰে। গতিকে সঠিক উত্তৰ বিষুৱৎ ৰেখা।"
+        "en": "The equator is the great circle of zero latitude that divides the Earth into the Northern and the Southern Hemisphere, so the line is the equator.",
+        "as": "বিষুবৰেখা শূন্য অক্ষাংশৰ মহাবৃত্ত, যি পৃথিৱীক উত্তৰ আৰু দক্ষিণ গোলাৰ্ধত ভাগ কৰে, গতিকে ৰেখাডাল বিষুবৰেখা।"
       }
     },
     {
@@ -1397,19 +1400,19 @@
           "as": "ভাই"
         },
         {
-          "en": "nephew",
-          "as": "ভাগিন"
+          "en": "grandson",
+          "as": "নাতি"
         },
         {
           "en": "son",
           "as": "পুত্ৰ"
         },
         {
-          "en": "grandson",
-          "as": "নাতি"
+          "en": "nephew",
+          "as": "ভাগিন"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Work the chain one link at a time. The stated relations fix the family tree, so the only relation that fits is grandson. The other options would need a link the statements do not provide.",
         "as": "শৃংখলাটো এটা এটা লিংকেৰে অনুসৰণ কৰক। দিয়া সম্পৰ্কবোৰে পৰিয়াল-বৃক্ষ নিৰ্ধাৰণ কৰে, গতিকে একমাত্ৰ সঠিক সম্পৰ্ক নাতি। আন বিকল্পবোৰৰ বাবে সূত্ৰত নথকা লিংক লাগিব।"
@@ -1517,22 +1520,22 @@
           "as": "800"
         },
         {
-          "en": "5000",
-          "as": "5000"
-        },
-        {
           "en": "10000",
           "as": "10000"
+        },
+        {
+          "en": "5000",
+          "as": "5000"
         },
         {
           "en": "20000",
           "as": "20000"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "P = D ÷ (r/100)² = 64 ÷ (8/100)² = ₹10000. Dividing by r/100 instead of its square is the usual mistake.",
-        "as": "P = D ÷ (r/100)² = 64 ÷ (8/100)² = ₹10000। r/100 ৰ বৰ্গৰ সলনি r/100 ৰে হৰণ কৰাটো সাধাৰণ ভুল।"
+        "en": "For two years the gap between compound and simple interest is P r squared, so P × 0.0064 = 64, and the sum works out to 10000.",
+        "as": "দুবছৰত চক্ৰবৃদ্ধি আৰু সৰল সুতৰ পাৰ্থক্য P r ৰ বৰ্গ হয়, গতিকে P × 0.0064 = 64, যাৰ পৰা মূলধন 10000 পোৱা যায়।"
       }
     },
     {
@@ -1547,19 +1550,19 @@
           "as": "0.14"
         },
         {
-          "en": "7",
-          "as": "7"
-        },
-        {
           "en": "1.33",
           "as": "1.33"
+        },
+        {
+          "en": "7",
+          "as": "7"
         },
         {
           "en": "1.75",
           "as": "1.75"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "Divide numerator and denominator by cos θ: (tan θ + 1)/(tan θ − 1) = (4/3 + 1)/(4/3 − 1) = 7. Using sin θ = 4 and cos θ = 3 directly is wrong unless the hypotenuse is handled.",
         "as": "লৱ আৰু হৰক cos θ ৰে হৰণ কৰিলে: (tan θ + 1)/(tan θ − 1) = (4/3 + 1)/(4/3 − 1) = 7। hypotenuse নধৰি sin θ = 4, cos θ = 3 লোৱাটো ভুল।"
@@ -1577,19 +1580,19 @@
           "as": "36 : 144"
         },
         {
-          "en": "16 : 9",
-          "as": "16 : 9"
+          "en": "9 : 16",
+          "as": "9 : 16"
         },
         {
           "en": "17 : 8",
           "as": "17 : 8"
         },
         {
-          "en": "9 : 16",
-          "as": "9 : 16"
+          "en": "16 : 9",
+          "as": "16 : 9"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "Milk left = 180 × (144/180)^2 = 115.2 litres, so water = 180 − 115.2 = 64.8 litres and the ratio is 16 : 9. Comparing with the original ratio, or with n : m, ignores the compounding of the replacement.",
         "as": "থকা গাখীৰ = 180 × (144/180)^2 = 115.2 লিটাৰ, গতিকে পানী = 180 − 115.2 = 64.8 লিটাৰ আৰু অনুপাত 16 : 9। মূল অনুপাত বা n : m ৰ লগত তুলনা কৰাটো ভুল।"
@@ -1603,26 +1606,26 @@
       },
       "options": [
         {
-          "en": "Maurya dynasty",
-          "as": "মৌৰ্য ৰাজবংশ"
+          "en": "The Gupta Empire",
+          "as": "গুপ্ত সাম্ৰাজ্য"
         },
         {
-          "en": "Gupta dynasty",
-          "as": "গুপ্ত ৰাজবংশ"
+          "en": "The Maurya Empire",
+          "as": "মৌৰ্য সাম্ৰাজ্য"
         },
         {
-          "en": "Mughal dynasty",
-          "as": "মোগল ৰাজবংশ"
+          "en": "The Mughal Empire",
+          "as": "মোগল সাম্ৰাজ্য"
         },
         {
-          "en": "Chola dynasty",
-          "as": "চোল ৰাজবংশ"
+          "en": "The Chola Empire",
+          "as": "চোল সাম্ৰাজ্য"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Aryabhata wrote the Aryabhatiya in 499 CE, during the Gupta period. Hence the correct answer is Gupta dynasty.",
-        "as": "আৰ্যভট্টই 499 খ্ৰীষ্টাব্দত আৰ্যভটীয় লিখিছিল, গুপ্ত যুগত। গতিকে সঠিক উত্তৰ গুপ্ত ৰাজবংশ।"
+        "en": "Aryabhata wrote the Aryabhatiya in 499 CE, when the Gupta Empire ruled much of northern India, so the answer is the Gupta Empire.",
+        "as": "আৰ্যভটে 499 খ্ৰীষ্টাব্দত আৰ্যভটীয় লিখিছিল, সেই সময়ত গুপ্ত সাম্ৰাজ্যই উত্তৰ ভাৰতৰ বেছিভাগ শাসন কৰিছিল, গতিকে উত্তৰ গুপ্ত সাম্ৰাজ্য।"
       }
     },
     {
@@ -1633,12 +1636,12 @@
       },
       "options": [
         {
-          "en": "40",
-          "as": "40"
-        },
-        {
           "en": "52",
           "as": "52"
+        },
+        {
+          "en": "40",
+          "as": "40"
         },
         {
           "en": "80",
@@ -1649,7 +1652,7 @@
           "as": "20"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/10 + 1/30 − 1/12, so A = 1/40 per day and A alone takes 40 days. Treating 10 + 12 + 30 as the answer ignores that each worker appears twice.",
         "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/10 + 1/30 − 1/12, গতিকে A = দিনে 1/40 আৰু অকলে 40 দিন লাগে। 10 + 12 + 30 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
@@ -1667,22 +1670,22 @@
           "as": "ভৰতনাট্যম"
         },
         {
-          "en": "Sattriya",
-          "as": "সত্ৰীয়া"
-        },
-        {
           "en": "Mohiniyattam",
           "as": "মোহিনীঅট্টম"
+        },
+        {
+          "en": "Sattriya",
+          "as": "সত্ৰীয়া"
         },
         {
           "en": "Kathakali",
           "as": "কথাকলি"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Sattriya dance grew in the sattras of Assam under Srimanta Sankaradeva. Hence the correct answer is Sattriya.",
-        "as": "সত্ৰীয়া নৃত্য শ্ৰীমন্ত শংকৰদেৱৰ অধীনত অসমৰ সত্ৰবোৰত বিকশিত হৈছিল। গতিকে সঠিক উত্তৰ সত্ৰীয়া।"
+        "en": "Sattriya is the classical dance of the sattras of Assam, begun by Srimanta Sankardeva, so the dance form is Sattriya.",
+        "as": "সত্ৰীয়া অসমৰ সত্ৰসমূহৰ শাস্ত্ৰীয় নৃত্য, যি শ্ৰীমন্ত শংকৰদেৱে আৰম্ভ কৰিছিল, গতিকে নৃত্যৰ ৰূপটো সত্ৰীয়া।"
       }
     },
     {
@@ -1693,26 +1696,26 @@
       },
       "options": [
         {
-          "en": "Ladakh",
-          "as": "লাডাখ"
+          "en": "Hyderabad",
+          "as": "হায়দৰাবাদ"
+        },
+        {
+          "en": "New Delhi",
+          "as": "নতুন দিল্লী"
+        },
+        {
+          "en": "Thiruvananthapuram",
+          "as": "তিৰুৱনন্তপুৰম"
         },
         {
           "en": "Bengaluru",
           "as": "বেংগালুৰু"
-        },
-        {
-          "en": "Mohenjo-daro",
-          "as": "মহেঞ্জোদাৰো"
-        },
-        {
-          "en": "Geneva",
-          "as": "জেনেভা"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The Indian Space Research Organisation is headquartered in Bengaluru. Hence the correct answer is Bengaluru.",
-        "as": "ভাৰতীয় মহাকাশ গৱেষণা সংস্থাৰ মুখ্য কাৰ্যালয় বেংগালুৰুত। গতিকে সঠিক উত্তৰ বেংগালুৰু।"
+        "en": "The Indian Space Research Organisation has its headquarters at Antariksh Bhavan in Bengaluru, so the city in the answer is Bengaluru.",
+        "as": "ভাৰতীয় মহাকাশ গৱেষণা সংস্থাৰ মুখ্য কাৰ্যালয় বেংগালুৰুৰ অন্তৰীক্ষ ভৱনত আছে, গতিকে উত্তৰত দিয়া চহৰ বেংগালুৰু।"
       }
     },
     {
@@ -1753,23 +1756,23 @@
       },
       "options": [
         {
-          "en": "Mitochondria",
-          "as": "মাইট'কণ্ড্ৰিয়া"
-        },
-        {
-          "en": "Liver",
-          "as": "যকৃত"
-        },
-        {
-          "en": "Pancreas",
-          "as": "অগ্ন্যাশয়"
+          "en": "Pepsin",
+          "as": "পেপচিন"
         },
         {
           "en": "Salivary amylase",
           "as": "লেলাউটিৰ এমাইলেজ"
+        },
+        {
+          "en": "Lipase",
+          "as": "লাইপেজ"
+        },
+        {
+          "en": "Trypsin",
+          "as": "ট্ৰিপচিন"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Salivary amylase, also called ptyalin, breaks starch into maltose in the mouth. Hence the correct answer is Salivary amylase.",
         "as": "লেলাউটিৰ এমাইলেজ, যাক টায়েলিনো কোৱা হয়, মুখত শ্বেতসাৰক মল্ট'জলৈ ভাঙে। গতিকে সঠিক উত্তৰ লেলাউটিৰ এমাইলেজ।"
@@ -1787,19 +1790,19 @@
           "as": "ন লাভ, ন লোকচান"
         },
         {
-          "en": "4% loss",
-          "as": "4% লোকচান"
-        },
-        {
           "en": "10% loss",
           "as": "10% লোকচান"
+        },
+        {
+          "en": "4% loss",
+          "as": "4% লোকচান"
         },
         {
           "en": "20% loss",
           "as": "20% লোকচান"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "Equal selling prices with equal gain and loss per cent always give 4% loss, because x²/100 = 20²/100 = 4. The two cost prices are ₹1200 and ₹1800, so they differ and the percentages cannot cancel; 'no profit, no loss' is the trap.",
         "as": "সমান বিক্ৰী মূল্য আৰু সমান শতাংশ লাভ-লোকচানে সদায় 4% লোকচান দিয়ে, কাৰণ x²/100 = 20²/100 = 4। দুটা ক্ৰয়মূল্য ₹1200 আৰু ₹1800, গতিকে সিহঁত বেলেগ আৰু শতাংশবোৰ কটাকটি নহয়; 'ন লাভ, ন লোকচান' ভুল উত্তৰ।"
@@ -1843,26 +1846,26 @@
       },
       "options": [
         {
-          "en": "Kosi",
-          "as": "কোশী"
+          "en": "Uttar Pradesh",
+          "as": "উত্তৰ প্ৰদেশ"
         },
         {
           "en": "Rajasthan",
           "as": "ৰাজস্থান"
         },
         {
-          "en": "Uttar Pradesh",
-          "as": "উত্তৰ প্ৰদেশ"
+          "en": "Bihar",
+          "as": "বিহাৰ"
         },
         {
-          "en": "Damodar",
-          "as": "দামোদৰ"
+          "en": "Maharashtra",
+          "as": "মহাৰাষ্ট্ৰ"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Uttar Pradesh is the most populous State, followed by Maharashtra and Bihar. Hence the correct answer is Uttar Pradesh.",
-        "as": "উত্তৰ প্ৰদেশ আটাইতকৈ জনবহুল ৰাজ্য, ইয়াৰ পিছত মহাৰাষ্ট্ৰ আৰু বিহাৰ। গতিকে সঠিক উত্তৰ উত্তৰ প্ৰদেশ।"
+        "en": "Uttar Pradesh, with more than two hundred million people, is the most populous State of India, so the answer is Uttar Pradesh.",
+        "as": "উত্তৰ প্ৰদেশত বিশ কোটিৰো অধিক লোক বাস কৰে, গতিকে ভাৰতৰ আটাইতকৈ জনবহুল ৰাজ্যখন হ'ল Uttar Pradesh, আৰু এই তথ্য জনগণনাৰ পৰা স্পষ্ট হয়।"
       }
     },
     {
@@ -1877,19 +1880,19 @@
           "as": "5  7  8  10  12"
         },
         {
-          "en": "7  4  9  2  6",
-          "as": "7  4  9  2  6"
+          "en": "4  6  7  9  11",
+          "as": "4  6  7  9  11"
         },
         {
           "en": "11  9  7  6  4",
           "as": "11  9  7  6  4"
         },
         {
-          "en": "4  6  7  9  11",
-          "as": "4  6  7  9  11"
+          "en": "7  4  9  2  6",
+          "as": "7  4  9  2  6"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "Applying the rule step by step to 7, 4, 9, 2, 6 gives add 5 to every even number and subtract 3 from every odd number, then arrange ascending. The output is 4  6  7  9  11. Skipping the reversal, or ordering before the arithmetic, is the trap.",
         "as": "7, 4, 9, 2, 6 ত নিয়মটো এটা এটা পদক্ষেপে প্ৰয়োগ কৰিলে প্ৰতিটো যুগ্ম সংখ্যাক 5 যোগ আৰু অযুগ্ম সংখ্যাক 3 বিয়োগ কৰি ঊৰ্ধ্ব ক্ৰমত সজাই পোৱা যায়। আউটপুট 4  6  7  9  11। ক্ৰম ওলোটা নকৰা বা প্ৰথমে সজোৱাটো ভুল।"
@@ -1933,23 +1936,23 @@
       },
       "options": [
         {
-          "en": "74th Amendment",
-          "as": "74 সংখ্যক সংশোধনী"
+          "en": "Forty-fourth Amendment",
+          "as": "চৌৱাল্লিশতম সংশোধনী"
         },
         {
-          "en": "73rd Amendment",
-          "as": "73 সংখ্যক সংশোধনী"
+          "en": "Seventy-third Amendment",
+          "as": "তেসত্তৰতম সংশোধনী"
         },
         {
-          "en": "42nd Amendment",
-          "as": "42 সংখ্যক সংশোধনী"
+          "en": "Forty-second Amendment",
+          "as": "বিয়াল্লিশতম সংশোধনী"
         },
         {
-          "en": "44th Amendment",
-          "as": "44 সংখ্যক সংশোধনী"
+          "en": "Seventy-fourth Amendment",
+          "as": "চৌসত্তৰতম সংশোধনী"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "The 74th Amendment (1992) inserted Part IXA and the Twelfth Schedule for municipalities. Hence the correct answer is 74th Amendment.",
         "as": "74 সংখ্যক সংশোধনীয়ে (1992) পৌৰসভাৰ বাবে Part IXA আৰু দ্বাদশ অনুসূচী যোগ কৰিছিল। গতিকে সঠিক উত্তৰ 74 সংখ্যক সংশোধনী।"
@@ -1963,23 +1966,23 @@
       },
       "options": [
         {
-          "en": "35% increase",
-          "as": "35% বৃদ্ধি"
+          "en": "26% increase",
+          "as": "26% বৃদ্ধি"
         },
         {
           "en": "28% increase",
           "as": "28% বৃদ্ধি"
         },
         {
-          "en": "26% increase",
-          "as": "26% বৃদ্ধি"
+          "en": "35% increase",
+          "as": "35% বৃদ্ধি"
         },
         {
           "en": "35% decrease",
           "as": "35% হ্ৰাস"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Net factor = 1.40 × 0.75 × 1.20 = 1.26, so the change is 26% increase. Percentage changes multiply; adding them (40 − 25 + 20 = 35%) is the trap and is not the answer.",
         "as": "মুঠ গুণক = 1.40 × 0.75 × 1.20 = 1.26, গতিকে 26% বৃদ্ধি। শতাংশ পৰিৱৰ্তনবোৰ গুণ কৰিব লাগে; যোগ কৰিলে (40 − 25 + 20 = 35%) ভুল উত্তৰ পোৱা যায়।"
@@ -1997,19 +2000,19 @@
           "as": "D"
         },
         {
-          "en": "C",
-          "as": "C"
+          "en": "B",
+          "as": "B"
         },
         {
           "en": "A",
           "as": "A"
         },
         {
-          "en": "B",
-          "as": "B"
+          "en": "C",
+          "as": "C"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "The only order from left to right that satisfies every clue is D, E, F, A, C, B. Counting from the right end, the first position is held by B.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, E, F, A, C, B। সোঁমূৰৰ পৰা গণনা কৰিলে প্ৰথম স্থানত B বহে।"
@@ -2023,23 +2026,23 @@
       },
       "options": [
         {
-          "en": "B",
-          "as": "B"
+          "en": "C",
+          "as": "C"
         },
         {
           "en": "A",
           "as": "A"
         },
         {
-          "en": "C",
-          "as": "C"
+          "en": "B",
+          "as": "B"
         },
         {
           "en": "D",
           "as": "D"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "The only clockwise arrangement that satisfies every clue is A, E, C, F, D, B. Two seats to the right of E is B.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, E, C, F, D, B। E ৰ পৰা দুখন আসন সোঁফালে B বহে।"
@@ -2053,20 +2056,20 @@
       },
       "options": [
         {
-          "en": "74th Amendment",
-          "as": "74 সংখ্যক সংশোধনী"
+          "en": "Seventy-fourth Amendment",
+          "as": "চৌসত্তৰতম সংশোধনী"
         },
         {
-          "en": "73rd Amendment",
-          "as": "73 সংখ্যক সংশোধনী"
+          "en": "Seventy-third Amendment",
+          "as": "তেসত্তৰতম সংশোধনী"
         },
         {
-          "en": "44th Amendment",
-          "as": "44 সংখ্যক সংশোধনী"
+          "en": "Forty-fourth Amendment",
+          "as": "চৌৱাল্লিশতম সংশোধনী"
         },
         {
-          "en": "42nd Amendment",
-          "as": "42 সংখ্যক সংশোধনী"
+          "en": "Forty-second Amendment",
+          "as": "বিয়াল্লিশতম সংশোধনী"
         }
       ],
       "correct": 3,
@@ -2083,23 +2086,23 @@
       },
       "options": [
         {
-          "en": "1674",
-          "as": "1674"
+          "en": "1942",
+          "as": "1942"
         },
         {
           "en": "1757",
           "as": "1757"
         },
         {
-          "en": "1942",
-          "as": "1942"
+          "en": "1674",
+          "as": "1674"
         },
         {
           "en": "1526",
           "as": "1526"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "The Quit India Movement began on 8 August 1942 with Gandhi's call for immediate independence. Hence the correct answer is 1942.",
         "as": "গান্ধীৰ তৎকালীন স্বাধীনতাৰ আহ্বানৰ সৈতে 1942 চনৰ 8 আগষ্টত ভাৰত ছোৱ আন্দোলন আৰম্ভ হৈছিল। গতিকে সঠিক উত্তৰ 1942।"
@@ -2121,18 +2124,18 @@
           "as": "অগ্ন্যাশয়"
         },
         {
-          "en": "Cerebellum",
-          "as": "চেৰেবেলাম"
+          "en": "Kidney",
+          "as": "বৃক্ক"
         },
         {
-          "en": "Mitochondria",
-          "as": "মাইট'কণ্ড্ৰিয়া"
+          "en": "Thyroid",
+          "as": "থাইৰয়ড"
         }
       ],
       "correct": 1,
       "explanation": {
-        "en": "The beta cells of the pancreas produce insulin, which lowers blood glucose. Hence the correct answer is Pancreas.",
-        "as": "অগ্ন্যাশয়ৰ বিটা কোষে ইনচুলিন উৎপন্ন কৰে, যি তেজৰ গ্লুক'জ কমায়। গতিকে সঠিক উত্তৰ অগ্ন্যাশয়।"
+        "en": "Insulin is made by the beta cells of the pancreas, which release it when blood sugar rises, so the organ is the pancreas.",
+        "as": "ইনচুলিন পেনক্ৰিয়াছৰ বিটা কোষে তৈয়াৰ কৰে, যি ৰক্ত শৰ্কৰা বাঢ়িলে ইয়াক মুকলি কৰে, গতিকে অংগটো পেনক্ৰিয়াছ।"
       }
     },
     {
@@ -2151,15 +2154,15 @@
           "as": "B"
         },
         {
-          "en": "D",
-          "as": "D"
-        },
-        {
           "en": "C",
           "as": "C"
+        },
+        {
+          "en": "D",
+          "as": "D"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
         "en": "Reading the floors from 1 (ground) to 6, the only order that satisfies every clue is C, A, F, D, E, B. Floor 1 is occupied by C.",
         "as": "1 (ভূমি) ৰ পৰা 6 লৈ তলাবোৰ পঢ়িলে সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম C, A, F, D, E, B। 1 নম্বৰ তলাত C থাকে।"
@@ -2173,8 +2176,8 @@
       },
       "options": [
         {
-          "en": "30",
-          "as": "30"
+          "en": "60",
+          "as": "60"
         },
         {
           "en": "15",
@@ -2185,11 +2188,11 @@
           "as": "62"
         },
         {
-          "en": "60",
-          "as": "60"
+          "en": "30",
+          "as": "30"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/12 + 1/30 − 1/20, so A = 1/30 per day and A alone takes 30 days. Treating 12 + 20 + 30 as the answer ignores that each worker appears twice.",
         "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/12 + 1/30 − 1/20, গতিকে A = দিনে 1/30 আৰু অকলে 30 দিন লাগে। 12 + 20 + 30 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
@@ -2203,8 +2206,8 @@
       },
       "options": [
         {
-          "en": "1526",
-          "as": "1526"
+          "en": "1764",
+          "as": "1764"
         },
         {
           "en": "1674",
@@ -2215,11 +2218,11 @@
           "as": "1757"
         },
         {
-          "en": "1764",
-          "as": "1764"
+          "en": "1526",
+          "as": "1526"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "The English defeated the combined forces of Mir Qasim, Shuja-ud-Daulah and Shah Alam II at Buxar in 1764. Hence the correct answer is 1764.",
         "as": "1764 চনত বক্সৰত ইংৰাজে মীৰ কাছিম, শুজা-উদ-দৌলা আৰু শাহ আলম দ্বিতীয়ৰ যুটীয়া বাহিনীক পৰাজিত কৰিছিল। গতিকে সঠিক উত্তৰ 1764।"
@@ -2323,23 +2326,23 @@
       },
       "options": [
         {
-          "en": "157",
-          "as": "157"
+          "en": "159",
+          "as": "159"
         },
         {
           "en": "318",
           "as": "318"
         },
         {
-          "en": "159",
-          "as": "159"
+          "en": "157",
+          "as": "157"
         },
         {
           "en": "161",
           "as": "161"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "In this series each term is 2 × the previous term + 1, so the next term is 159. Choosing a term that only fits the last difference, without checking the earlier terms, is the trap.",
         "as": "এই শৃংখলাত প্ৰতিটো পদ আগৰ পদৰ 2 গুণ + 1, গতিকে পৰৱৰ্তী পদ 159। কেৱল শেষৰ পাৰ্থক্য মিলাই আগৰ পদবোৰ নপৰীক্ষা কৰাটো ভুল।"
@@ -2421,15 +2424,15 @@
           "as": "16"
         },
         {
-          "en": "14",
-          "as": "14"
-        },
-        {
           "en": "12",
           "as": "12"
+        },
+        {
+          "en": "14",
+          "as": "14"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
         "en": "Downstream time = 48/(b + 2) and upstream time = 48/(b − 2); their sum is 7. Solving gives b = 14 km/h. Taking the stream speed as the boat speed, or ignoring the return trip, is the trap.",
         "as": "সোঁতৰ দিশত সময় = 48/(b + 2) আৰু বিপৰীত দিশত 48/(b − 2); যোগফল 7। সমাধান কৰিলে b = 14 km/h পোৱা যায়। সোঁতৰ বেগক নাৱৰ বেগ ধৰাটো ভুল।"
@@ -2443,23 +2446,23 @@
       },
       "options": [
         {
-          "en": "Neither conclusion I nor II follows",
-          "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
+          "en": "Both conclusions I and II follow",
+          "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
         },
         {
           "en": "Only conclusion II follows",
           "as": "কেৱল সিদ্ধান্ত II অনুসৰণ কৰে"
         },
         {
-          "en": "Both conclusions I and II follow",
-          "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে"
+          "en": "Neither conclusion I nor II follows",
+          "as": "সিদ্ধান্ত I আৰু II কোনোটোৱেই অনুসৰণ নকৰে"
         },
         {
           "en": "Only conclusion I follows",
           "as": "কেৱল সিদ্ধান্ত I অনুসৰণ কৰে"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Both conclusions I and II follow. Poets are writers and no writer is an athlete, so no poet is an athlete. Its conversion gives conclusion II, so both conclusions follow.",
         "as": "সিদ্ধান্ত I আৰু II দুয়োটাই অনুসৰণ কৰে। কবি লেখক আৰু কোনো লেখক ক্ৰীড়াবিদ নহয়, গতিকে কোনো কবি ক্ৰীড়াবিদ নহয়। ইয়াৰ পৰিৱৰ্তনে সিদ্ধান্ত II দিয়ে, গতিকে দুয়োটা সিদ্ধান্ত অনুসৰণ কৰে।"
@@ -2473,23 +2476,23 @@
       },
       "options": [
         {
-          "en": "Kosi",
-          "as": "কোশী"
-        },
-        {
-          "en": "Damodar",
-          "as": "দামোদৰ"
+          "en": "Sikkim",
+          "as": "ছিক্কিম"
         },
         {
           "en": "Goa",
           "as": "গোৱা"
         },
         {
+          "en": "Tripura",
+          "as": "ত্ৰিপুৰা"
+        },
+        {
           "en": "Rajasthan",
           "as": "ৰাজস্থান"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
         "en": "Goa is the smallest State by area; among Union Territories, Lakshadweep is smaller. Hence the correct answer is Goa.",
         "as": "কালি অনুসৰি গোৱা আটাইতকৈ সৰু ৰাজ্য; কেন্দ্ৰীয় শাসিত অঞ্চলৰ ভিতৰত লাক্ষাদ্বীপ সৰু। গতিকে সঠিক উত্তৰ গোৱা।"
@@ -2533,8 +2536,8 @@
       },
       "options": [
         {
-          "en": "C",
-          "as": "C"
+          "en": "A",
+          "as": "A"
         },
         {
           "en": "B",
@@ -2545,11 +2548,11 @@
           "as": "D"
         },
         {
-          "en": "A",
-          "as": "A"
+          "en": "C",
+          "as": "C"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
         "en": "The only order from left to right that satisfies every clue is D, E, F, B, C, A. F is at position 3, so two places to the right is C.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ D, E, F, B, C, A। F য়ে 3 নম্বৰ স্থানত আছে, গতিকে দুখন ঠাই সোঁফালে C বহে।"
@@ -2571,12 +2574,12 @@
           "as": "এম.এছ. স্বামীনাথন"
         },
         {
-          "en": "Union Finance Ministry",
-          "as": "কেন্দ্ৰীয় বিত্ত মন্ত্ৰালয়"
+          "en": "Norman Borlaug",
+          "as": "নৰ্মান বৰলাগ"
         },
         {
-          "en": "RBI Governor",
-          "as": "ভাৰতীয় ৰিজাৰ্ভ বেংকৰ গৱৰ্ণৰ"
+          "en": "Sam Pitroda",
+          "as": "ছেম পিত্ৰোদা"
         }
       ],
       "correct": 0,
@@ -2593,12 +2596,12 @@
       },
       "options": [
         {
-          "en": "Centre-State relations",
-          "as": "কেন্দ্ৰ-ৰাজ্য সম্পৰ্ক"
-        },
-        {
           "en": "Administrative reforms",
           "as": "প্ৰশাসনিক সংস্কাৰ"
+        },
+        {
+          "en": "Centre-State relations",
+          "as": "কেন্দ্ৰ-ৰাজ্য সম্পৰ্ক"
         },
         {
           "en": "Panchayati Raj",
@@ -2609,7 +2612,7 @@
           "as": "নিৰ্বাচনী সংস্কাৰ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "The Sarkaria Commission (1983) reviewed Centre-State relations and recommended greater consultation. Hence the correct answer is Centre-State relations.",
         "as": "সৰকাৰিয়া আয়োগে (1983) কেন্দ্ৰ-ৰাজ্য সম্পৰ্ক পৰ্যালোচনা কৰি অধিক পৰামৰ্শৰ পৰামৰ্শ দিছিল। গতিকে সঠিক উত্তৰ কেন্দ্ৰ-ৰাজ্য সম্পৰ্ক।"
@@ -2623,26 +2626,26 @@
       },
       "options": [
         {
-          "en": "Australia",
-          "as": "অষ্ট্ৰেলিয়া"
+          "en": "Africa",
+          "as": "আফ্ৰিকা"
         },
         {
           "en": "Asia",
           "as": "এছিয়া"
         },
         {
-          "en": "Africa",
-          "as": "আফ্ৰিকা"
+          "en": "Australia",
+          "as": "অষ্ট্ৰেলিয়া"
         },
         {
           "en": "Europe",
           "as": "ইউৰোপ"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Australia is the smallest continent, often called the island continent. Hence the correct answer is Australia.",
-        "as": "অষ্ট্ৰেলিয়া আটাইতকৈ সৰু মহাদেশ, ইয়াক দ্বীপ মহাদেশ বুলিও কোৱা হয়। গতিকে সঠিক উত্তৰ অষ্ট্ৰেলিয়া।"
+        "en": "Australia is the smallest continent by area at about 8.6 million square kilometres, smaller than Europe, so the answer is Australia.",
+        "as": "অষ্ট্ৰেলিয়া কালি অনুসৰি আটাইতকৈ সৰু মহাদেশ, প্ৰায় 86 লাখ বৰ্গ কিলোমিটাৰ, ইউৰোপতকৈও সৰু, গতিকে উত্তৰ অষ্ট্ৰেলিয়া।"
       }
     },
     {
@@ -2661,18 +2664,18 @@
           "as": "21"
         },
         {
-          "en": "443",
-          "as": "443"
-        },
-        {
           "en": "25",
           "as": "25"
+        },
+        {
+          "en": "443",
+          "as": "443"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "HTTPS, the secure version of HTTP, uses port 443 by default. Hence the correct answer is 443.",
-        "as": "HTTPS, HTTP ৰ সুৰক্ষিত সংস্কৰণ, য়ে ডিফল্টভাৱে প'ৰ্ট 443 ব্যৱহাৰ কৰে। গতিকে সঠিক উত্তৰ 443।"
+        "en": "HTTPS runs over the TLS port, which is numbered 443 by convention, while 80 carries plain HTTP, so the port is 443.",
+        "as": "HTTPS এ TLS প'ৰ্টত কাম কৰে, যাৰ নম্বৰ প্ৰথা অনুসৰি 443 হয়, আনহাতে 80 সাধাৰণ HTTP ৰ বাবে, গতিকে প'ৰ্ট 443।"
       }
     },
     {
@@ -2683,8 +2686,8 @@
       },
       "options": [
         {
-          "en": "1526",
-          "as": "1526"
+          "en": "1885",
+          "as": "1885"
         },
         {
           "en": "1757",
@@ -2695,11 +2698,11 @@
           "as": "1674"
         },
         {
-          "en": "1885",
-          "as": "1885"
+          "en": "1526",
+          "as": "1526"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
         "en": "The Indian National Congress was founded in 1885, with W.C. Bonnerjee as its first president. Hence the correct answer is 1885.",
         "as": "ভাৰতীয় জাতীয় কংগ্ৰেছ 1885 চনত প্ৰতিষ্ঠা হৈছিল, ডব্লিউ.চি. বনাৰ্জী প্ৰথম সভাপতি হৈছিল। গতিকে সঠিক উত্তৰ 1885।"
@@ -2713,12 +2716,12 @@
       },
       "options": [
         {
-          "en": "(√7 − √5)/2",
-          "as": "(√7 − √5)/2"
-        },
-        {
           "en": "√7 − √5",
           "as": "√7 − √5"
+        },
+        {
+          "en": "(√7 − √5)/2",
+          "as": "(√7 − √5)/2"
         },
         {
           "en": "(√5 − √7)/2",
@@ -2729,7 +2732,7 @@
           "as": "(√7 + √5)/2"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Multiply by (√7 − √5)/(√7 − √5): the denominator becomes 7 − 5 = 2, so the value is (√7 − √5)/2. Rationalising with a plus sign leaves the surd in the denominator and is wrong.",
         "as": "(√7 − √5)/(√7 − √5) ৰে পূৰণ কৰিলে হৰ 7 − 5 = 2 হয়, গতিকে মান (√7 − √5)/2। যোগ চিহ্নৰে পৰিমেয় কৰাটো ভুল।"
@@ -2777,19 +2780,19 @@
           "as": "B"
         },
         {
-          "en": "F",
-          "as": "F"
+          "en": "A",
+          "as": "A"
         },
         {
           "en": "C",
           "as": "C"
         },
         {
-          "en": "A",
-          "as": "A"
+          "en": "F",
+          "as": "F"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
         "en": "The only order from left to right that satisfies every clue is B, E, F, C, D, A. B is at position 1, so two places to the right is F.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ক্ৰম বাওঁৰ পৰা সোঁলৈ B, E, F, C, D, A। B য়ে 1 নম্বৰ স্থানত আছে, গতিকে দুখন ঠাই সোঁফালে F বহে।"
@@ -2833,26 +2836,26 @@
       },
       "options": [
         {
-          "en": "IRDAI",
-          "as": "IRDAI"
-        },
-        {
-          "en": "SEBI",
-          "as": "SEBI"
-        },
-        {
-          "en": "RBI",
-          "as": "RBI"
+          "en": "World Bank",
+          "as": "বিশ্ব বেংক"
         },
         {
           "en": "UNDP",
-          "as": "UNDP"
+          "as": "ইউ এন ডি পি"
+        },
+        {
+          "en": "World Health Organization",
+          "as": "বিশ্ব স্বাস্থ্য সংস্থা"
+        },
+        {
+          "en": "International Monetary Fund",
+          "as": "আন্তৰ্জাতিক মুদ্ৰা নিধি"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "The Human Development Index is published annually by the United Nations Development Programme. Hence the correct answer is UNDP.",
-        "as": "মানৱ উন্নয়ন সূচকাংক ৰাষ্ট্ৰসংঘৰ উন্নয়ন কাৰ্যসূচীয়ে প্ৰতি বছৰে প্ৰকাশ কৰে। গতিকে সঠিক উত্তৰ UNDP।"
+        "en": "The Human Development Index is published every year in the Human Development Report of the United Nations Development Programme, so the answer is UNDP.",
+        "as": "মানৱ উন্নয়ন সূচকাংক ৰাষ্ট্ৰসংঘৰ উন্নয়ন কাৰ্যসূচীৰ মানৱ উন্নয়ন প্ৰতিবেদনত প্ৰতি বছৰে প্ৰকাশ পায়, গতিকে উত্তৰ UNDP।"
       }
     },
     {
@@ -2867,19 +2870,19 @@
           "as": "C"
         },
         {
-          "en": "B",
-          "as": "B"
-        },
-        {
           "en": "A",
           "as": "A"
+        },
+        {
+          "en": "B",
+          "as": "B"
         },
         {
           "en": "D",
           "as": "D"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
         "en": "The only clockwise arrangement that satisfies every clue is A, D, C, F, E, B. Two seats to the right of D is B.",
         "as": "সকলো সূত্ৰ সন্তুষ্ট কৰা একমাত্ৰ ঘড়ীৰ কাঁটাৰ দিশত ক্ৰম A, D, C, F, E, B। D ৰ পৰা দুখন আসন সোঁফালে B বহে।"
@@ -2897,22 +2900,22 @@
           "as": "2560"
         },
         {
-          "en": "1280",
-          "as": "1280"
+          "en": "400",
+          "as": "400"
         },
         {
           "en": "1920",
           "as": "1920"
         },
         {
-          "en": "400",
-          "as": "400"
+          "en": "1280",
+          "as": "1280"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "For 3 years, CI − SI = P(r/100)²(3 + r/100) = 10000 × (20/100)² × (3 + 20/100) = 1280.",
-        "as": "3 বছৰৰ বাবে CI − SI = P(r/100)²(3 + r/100) = 10000 × (20/100)² × (3 + 20/100) = 1280।"
+        "en": "For three years the gap between compound and simple interest at 20 per cent on 10000 is 1280, since the interest is 7280 against 6000.",
+        "as": "10000 টকাৰ 20 শতাংশ হাৰে তিনি বছৰত চক্ৰবৃদ্ধি সুত 7280 আৰু সৰল সুত 6000 হয়, গতিকে পাৰ্থক্য 1280 পোৱা যায়।"
       }
     },
     {
@@ -2923,23 +2926,23 @@
       },
       "options": [
         {
-          "en": "Statutory Liquidity Ratio",
-          "as": "বিধিবদ্ধ তৰলতা অনুপাত"
-        },
-        {
           "en": "Sale of government equity in public sector undertakings",
           "as": "ৰাজহুৱা খণ্ডৰ উদ্যোগত চৰকাৰী অংশ বিক্ৰী"
         },
         {
-          "en": "RBI lends to commercial banks",
-          "as": "RBI য়ে বাণিজ্যিক বেংকবোৰক ঋণ দিয়ে"
+          "en": "Purchase of gold by the RBI",
+          "as": "আৰ বি আই য়ে সোণ কিনা"
         },
         {
-          "en": "Cash Reserve Ratio",
-          "as": "নগদ সংৰক্ষিত অনুপাত"
+          "en": "Lending by banks to industry",
+          "as": "বেংকৰ পৰা উদ্যোগলৈ ঋণ"
+        },
+        {
+          "en": "Issue of new currency notes",
+          "as": "নতুন নোট জাৰি কৰা"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "Disinvestment is the sale of part of the government's stake in public sector undertakings. Hence the correct answer is Sale of government equity in public sector undertakings.",
         "as": "বিনিয়োগ প্ৰত্যাহাৰ হ'ল ৰাজহুৱা খণ্ডৰ উদ্যোগত চৰকাৰৰ অংশৰ এটা ভাগ বিক্ৰী কৰা। গতিকে সঠিক উত্তৰ ৰাজহুৱা খণ্ডৰ উদ্যোগত চৰকাৰী অংশ বিক্ৰী।"
@@ -2953,12 +2956,12 @@
       },
       "options": [
         {
-          "en": "35",
-          "as": "35"
-        },
-        {
           "en": "17.5",
           "as": "17.5"
+        },
+        {
+          "en": "35",
+          "as": "35"
         },
         {
           "en": "70",
@@ -2969,7 +2972,7 @@
           "as": "62"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "Add the three pair rates and halve the total to isolate A: 2A = 1/14 + 1/28 − 1/20, so A = 1/35 per day and A alone takes 35 days. Treating 14 + 20 + 28 as the answer ignores that each worker appears twice.",
         "as": "তিনিটা যোৰৰ হাৰ যোগ কৰি আধা কৰিলে A ৰ হাৰ পোৱা যায়: 2A = 1/14 + 1/28 − 1/20, গতিকে A = দিনে 1/35 আৰু অকলে 35 দিন লাগে। 14 + 20 + 28 কৰাটো ভুল, কাৰণ প্ৰতিজন শ্ৰমিক দুবাৰকৈ আহে।"
@@ -3001,8 +3004,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Gandhi launched the Non-Cooperation Movement in 1920 after the Khilafat agitation. Hence the correct answer is 1920.",
-        "as": "গান্ধীয়ে খিলাফত আন্দোলনৰ পিছত 1920 চনত অসহযোগ আন্দোলন আৰম্ভ কৰিছিল। গতিকে সঠিক উত্তৰ 1920।"
+        "en": "Gandhi launched the Non-Cooperation Movement in 1920, after the Rowlatt Act and the Jallianwala Bagh massacre, so the year is 1920.",
+        "as": "ৰাওলাট আইন আৰু জালিয়ানৱালা বাগৰ হত্যাকাণ্ডৰ পিছত গান্ধীয়ে 1920 চনত অসহযোগ আন্দোলন আৰম্ভ কৰে, গতিকে বছৰ 1920।"
       }
     },
     {
@@ -3031,8 +3034,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Mercury is the only metal that is liquid at ordinary room temperature. Hence the correct answer is Mercury.",
-        "as": "পাৰদ হ'ল সাধাৰণ কোঠাৰ তাপমাত্ৰাত জুলীয়া একমাত্ৰ ধাতু। গতিকে সঠিক উত্তৰ পাৰদ।"
+        "en": "Mercury is the only metal that is liquid at room temperature, which is why it was used in thermometers, so the answer is mercury.",
+        "as": "পাৰা একমাত্ৰ ধাতু যি কোঠৰ উষ্ণতাত তৰল, সেয়ে ইয়াক উষ্ণতামাপকত ব্যৱহাৰ কৰা হৈছিল, গতিকে উত্তৰ পাৰা।"
       }
     }
   ]

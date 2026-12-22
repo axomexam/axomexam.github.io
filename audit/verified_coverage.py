@@ -22,7 +22,14 @@ import sys
 def verified_path(path):
     base = os.path.basename(path)[:-5]
     parent = os.path.basename(os.path.dirname(path))
-    for cand in (f'audit/verified-{parent}-{base}.json', f'audit/verified-{base}.json'):
+    grandparent = os.path.basename(os.path.dirname(os.path.dirname(path)))
+    # Two banks can share a parent and a base name, for example
+    # extra/dhs-dme-grade-4/general-english/question-001.json and
+    # extra/dhs-dme-technical/general-english/question-001.json, so the
+    # three-level name is tried first and older files keep their short name.
+    for cand in (f'audit/verified-{grandparent}-{parent}-{base}.json',
+                 f'audit/verified-{parent}-{base}.json',
+                 f'audit/verified-{base}.json'):
         if os.path.exists(cand):
             return cand
     return None

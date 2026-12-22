@@ -1,0 +1,49 @@
+{
+  "batch": 704,
+  "file": "data/exam-mock-sets/extra/dhs-dme-grade-4/general-knowledge/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; general knowledge with Assam history, geography and national history",
+  "mode": "110-question deep check: every key derived before it was read, then checked against a Wikipedia article with a quote; plus a blind re-audit of 21 shuffled items",
+  "summary": {
+    "scanned": 110,
+    "wrong_key": 2,
+    "unsourced_claim": 2,
+    "wrong_figure": 0,
+    "structural": 10,
+    "duplicate_fact": 0,
+    "over_claim": 1,
+    "defects_total": 12,
+    "factual_wrong": 2,
+    "structural_fixes": 10,
+    "total_corrections": 12,
+    "explanation_rewrites": 110,
+    "already_correct": 98,
+    "removed": 0,
+    "rebalanced": 85,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 110/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A19 B28 C38 D25, longest run 4",
+      "after": "A28 B28 C27 D27, longest run 1"
+    },
+    "removal": "110->110, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; Assamese digits replaced by ASCII in two explanations",
+    "deep_check": "not run for this file: the answers are historical and geographical facts, so each one was settled by a Wikipedia quote instead",
+    "verified_rows": 110,
+    "verified_quotes": "110 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none in this file; the open rows that unverified_check.py prints belong to older ledgers"
+  },
+  "notes": [
+    "Two keys were wrong. Q16 said Suhungmung was called Bamuni Konwar, but the Sudangpha article says 'He was popularly known as Bamuni Konwar (Brahman prince) because of his upbringing in a Brahman house', and Sudangpha ruled 1397-1407. Sudangpha was not in the options, so the distractor Pramatta Singha was replaced and the key moved to Sudangpha.",
+    "The second wrong key was Q96. It credited the Paik system to Suhungmung, but the Paik system article says 'The mature structure was designed by Momai Tamuli Borbarua in 1608'. Borbarua was missing from the options, so Pramatta Singha was replaced again and the stem now asks who designed the mature structure.",
+    "Q50 had two correct answers: Kaziranga and Manas were both inscribed as World Heritage Sites in 1985, and the option 'Manas only' made it worse. The stem now names the one-horned rhinoceros, which only Kaziranga matches.",
+    "Q27 was ambiguous because Sankardeva and Madhavdev both composed Borgeets; the stem now asks who created the form, which the Borgeet article settles with 'Srimanta Sankardeva, the creator of Borgeet'.",
+    "Q102 credited Lachit Borphukan with resisting the 1662 invasion, but that was Mir Jumla's campaign and Lachit became Borphukan later. The item now asks for the Treaty of Ghilajharighat (1663), which ended that invasion.",
+    "Q38 claimed Kunchikal Falls is the highest waterfall in India, but the article gives only its height (455 m). The stem now uses the Varahi River, which the article states. Q44 claimed Naranarayana held the title Kamateshwar, which his article does not say, so the stem now asks which Koch king ruled the Kamata kingdom. Q66 called Son Beel the largest freshwater lake in Assam, but the article says 'one of the largest lakes', so the item moved to the Ramsar fact that names Deepor Beel.",
+    "Q76 keyed David Scott for the 1826 annexation and no article supports it, so the item now asks for the year of the Treaty of Yandabo. Q79 was built on the sword-and-shield dance label 'Khanikar', which has no article, so it was replaced by the Mising festival Ali-Aye-Ligang.",
+    "Q53 broke rule A by printing 'Akbar the Great' in the stem of an Akbar answer, and Q100 was a tautology that asked which general was known as Lachit Borphukan. Both stems were rewritten.",
+    "All 110 explanations were rewritten because every one opened under the length floor and 107 repeated the answer inside 100 characters. Two Assamese explanations used Assamese digits for 'Dr', which the parity gate rejects, and were changed to ডাঃ.",
+    "Quotes were cut from the verifier's own plain text, so verify_quotes.py reports 110 OK. Hand-typed fragments failed the check in the first pass because they crossed template markup."
+  ]
+}

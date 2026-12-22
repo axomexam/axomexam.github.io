@@ -1,0 +1,47 @@
+{
+  "batch": 707,
+  "file": "data/exam-mock-sets/extra/dhs-dme-technical/logical-reasoning/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; number series, odd one out, analogies, letter coding, blood relations, direction, clock, syllogism, unitary method",
+  "mode": "25-question deep check: every answer derived from the rule before the stored key was read, then a blind re-audit of 21 shuffled items",
+  "summary": {
+    "scanned": 25,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 12,
+    "duplicate_fact": 2,
+    "over_claim": 0,
+    "defects_total": 12,
+    "factual_wrong": 0,
+    "structural_fixes": 12,
+    "total_corrections": 12,
+    "explanation_rewrites": 25,
+    "already_correct": 13,
+    "removed": 0,
+    "rebalanced": 21,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 25/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A10 B6 C5 D4, longest run 3",
+      "after": "A6 B6 C6 D7, longest run 1"
+    },
+    "removal": "25->25, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; 18 option groups now carry Assamese text",
+    "deep_check": "0 OK, 0 ANSWER, 0 QUOTE, 25 NOENTRY by design (pure reasoning, no external claim to re-fetch)",
+    "verified_rows": 25,
+    "verified_quotes": "no quote to check; 0 MISS/PART/ERR",
+    "unverified": "none in this file"
+  },
+  "notes": [
+    "Zero wrong keys. All 25 answers were worked out from the rule before the stored key was read and the blind re-audit (seed 707, 21 shuffled items) matched 21/21.",
+    "Rule A fired on five stems. Q5, Q6 and Q7 listed all four items inside the stem, so the keyed odd one was printed in the stem; the items now live only in the options. Q15 printed 'father' and Q20 printed 'need water', so both stems were rewritten without changing the relation or the syllogism.",
+    "Two duplicate rules were removed. The file had four doubling series (2-4-8-16, 3-6-12-24, 5-10-20-40 and 7-14-28-?-112), which teach the same thing four times. Q2 became the cube series (1, 8, 27, 64, 125) and Q21 became a growing-gap series (2, 6, 12, 20, 30, 42).",
+    "Q24 is a verbal stand-in for a mirror-image item. Its keyed option 'Reversed horizontally' is right for a plane mirror, but the item would be better with an actual image; the explanation now states the lateral inversion so the answer is not a guess.",
+    "Q18 (11 overlaps in 12 hours) and Q19 (90 degrees at 3 o'clock) are the two clock items; both were recomputed rather than trusted, since 12 and 24 are tempting wrong options.",
+    "Eighteen option groups carried no Assamese text (LANG.option_0_untranslated on 8). Analogy and odd-one-out options now carry a gloss, and the letter-code options (EPG, NPPO) are transliterated into Assamese script instead of being left in Latin letters.",
+    "All 25 explanations were rewritten because every one opened under 100 characters, which is exactly where the tautology rule fires; each now gives the rule and then names the answer.",
+    "21 questions were reordered for balance; the file now reads A6 B6 C6 D7 with no run longer than one."
+  ]
+}

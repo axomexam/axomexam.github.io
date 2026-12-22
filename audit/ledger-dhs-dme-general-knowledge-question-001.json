@@ -1,0 +1,172 @@
+{
+ "batch": 712,
+ "file": "data/exam-mock-sets/extra/dhs-dme/general-knowledge/question-001.json",
+ "date": "2026-12-22",
+ "schema": "list of 160 question objects: id, q, options (en/as), correct, explanation (en/as); Indian polity, Indian history, Assam history and geography, world affairs, science, sports",
+ "mode": "160-question deep check in strict mode: every key derived blind (options shuffled, key hidden, seeds 7121-7123) before it was read, then every doubtful fact pushed through Wikipedia. 53 keys are proved by a quote re-fetched by verify_quotes.py; the rest are settled by the fact stated in the explanation",
+ "summary": {
+  "scanned": 160,
+  "wrong_key": 3,
+  "unsourced_claim": 7,
+  "wrong_figure": 1,
+  "structural": 13,
+  "duplicate_fact": 0,
+  "over_claim": 5,
+  "defects_total": 29,
+  "factual_wrong": 4,
+  "structural_fixes": 13,
+  "total_corrections": 29,
+  "explanation_rewrites": 160,
+  "already_correct": 131,
+  "removed": 0,
+  "rebalanced": 117,
+  "blind_reaudit": "160/160 derived blind, whole file. The blind pass flagged six disagreements; three were wrong keys (Q3, Q27, Q116) and three were questions with no correct option (Q35, Q39, Q122 class). After the 18 repairs the 142 untouched items still match their blind answers",
+  "gate": "PASS 160/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A36 B34 C42 D48, longest run 4",
+   "after": "A40 B40 C40 D40, longest run 1"
+  },
+  "removal": "160->160, 0 questions/options removed",
+  "parity": "EN >=100 chars, AS >=100 chars, every explanation opens with a domain lead and closes with the answer; 4 bare Latin options transliterated (Barail, Khasi, Mikir, Naga)",
+  "deep_check": "51 OK, 2 ANSWER, 107 NOENTRY by design (rows whose source is the stated derivation)",
+  "verified_rows": 160,
+  "verified_quotes": "53 OK, 0 PART, 0 MISS, 0 ERR",
+  "unverified": "none in this file"
+ },
+ "defects": [
+  {
+   "q": 3,
+   "kind": "wrong key",
+   "was": "Sukapha",
+   "now": "Suhungmung",
+   "why": "the Suhungmung article says he was the first Ahom king to adopt a Hindu title and that Ahom kings came to be called swargadeo; Sukapha's title was Chaolung"
+  },
+  {
+   "q": 27,
+   "kind": "wrong key",
+   "was": "Son Beel",
+   "now": "Deepor Beel",
+   "why": "the Deepor Beel article describes its migratory water-fowl; the Son Beel article does not mention migratory birds"
+  },
+  {
+   "q": 116,
+   "kind": "wrong key",
+   "was": "Bangladesh",
+   "now": "Bhutan",
+   "why": "Bhutan-India border: Assam 267 km. Bangladesh-India border: Assam 262 km, so Bhutan is the longer international border"
+  },
+  {
+   "q": 1,
+   "kind": "wrong figure",
+   "was": "1550",
+   "now": "1587, with the stem asking for the year of his death",
+   "why": "Nara Narayan's article gives his death as 1587 and his accession as 1540, so 1550 is supported by nothing"
+  },
+  {
+   "q": 35,
+   "kind": "unsourced superlative",
+   "was": "'finest tea' garden: Halmari",
+   "now": "founding year of the Tocklai institute: 1911",
+   "why": "no Wikipedia article for Halmari, Mangalam, Sangsua or Jamguri, so the superlative cannot be sourced; Tocklai's founding year is stated in its article"
+  },
+  {
+   "q": 37,
+   "kind": "unsourced premise",
+   "was": "'Assam Polytechnic was established at which place'",
+   "now": "'The Assam Tribune began publication in 1939 from which city'",
+   "why": "there is no article for an Assam Polytechnic, so the premise could not be checked; the Tribune's 1939 founding and Dibrugarh origin are both in its article"
+  },
+  {
+   "q": 39,
+   "kind": "unsourced epithet",
+   "was": "'Pioneer of Assamese Journalism'",
+   "now": "who compiled Hemkosh",
+   "why": "the epithet is not on any article; Hemkosh and its compiler are"
+  },
+  {
+   "q": 21,
+   "kind": "unsourced title",
+   "was": "'Bon Konwar'",
+   "now": "who compiled Burhi Aair Sadhu",
+   "why": "'Bon Konwar' is not on the poet's article; Burhi Aair Sadhu is"
+  },
+  {
+   "q": 23,
+   "kind": "unsourced claim",
+   "was": "who founded the Assam Association",
+   "now": "who was the first Chief Minister of Assam",
+   "why": "no article for the Assam Association; Bordoloi's article records him as the 1st Chief Minister of Assam"
+  },
+  {
+   "q": 106,
+   "kind": "unsourced options",
+   "was": "highest peak of Assam with four peak names",
+   "now": "which hill range holds the highest point",
+   "why": "Assam's article gives an unnamed peak in the Barail range, Dima Hasao, at 1,960 m; none of the four peak names appears in any article"
+  },
+  {
+   "q": 118,
+   "kind": "unsourced epithet",
+   "was": "'Tea City of India'",
+   "now": "Chabua, the first tea garden, lies in which district",
+   "why": "the nickname is not on Wikipedia; the Dibrugarh article names Chabua as the first garden"
+  },
+  {
+   "q": 47,
+   "kind": "two correct options",
+   "was": "'City of Lakes' with Udaipur and Bhopal",
+   "now": "'Which city of Rajasthan is known as the City of Lakes'",
+   "why": "both infoboxes carry the nickname, so the state had to be added"
+  },
+  {
+   "q": 56,
+   "kind": "frame",
+   "was": "'India's largest freshwater lake': Wular",
+   "now": "'largest freshwater lake in North-East India': Loktak",
+   "why": "Wular's article says only 'one of the largest freshwater lakes in the Indian subcontinent', and Loktak is 287 square km; the NE-India claim is stated outright"
+  },
+  {
+   "q": 85,
+   "kind": "frame",
+   "was": "'first state formed on a linguistic basis'",
+   "now": "'... in independent India'",
+   "why": "the Andhra State article notes that Odisha was formed for linguistic reasons before independence"
+  },
+  {
+   "q": 122,
+   "kind": "no correct option",
+   "was": "pass connecting Assam with Bhutan, keyed Nathu La",
+   "now": "pass connecting Sikkim with Tibet",
+   "why": "Nathu La is on the Sikkim-China border, and the other three passes are elsewhere; no option connected Assam with Bhutan"
+  },
+  {
+   "q": 128,
+   "kind": "wrong qualifier",
+   "was": "'Which Assamese language writer is known as Biswa Kabi'",
+   "now": "who won the 1913 Nobel Prize for Gitanjali",
+   "why": "the answer is Tagore, who was not an Assamese writer, so the qualifier excluded the answer"
+  },
+  {
+   "q": 112,
+   "kind": "unsourced distractor",
+   "was": "Nagaon",
+   "now": "Dima Hasao",
+   "why": "Nagaon's area is not in its article, while Dima Hasao, Cachar and Sonitpur all are, so the four-way comparison is now fully sourced"
+  },
+  {
+   "q": 17,
+   "kind": "unsourced claim",
+   "was": "'first Assamese to win the Jnanpith'",
+   "now": "who won the Jnanpith in 1979 for Mrityunjay",
+   "why": "the award and the year are in his article; 'first Assamese' is not"
+  }
+ ],
+ "notes": [
+  "This was the batch where the blind pass and the source check disagreed three times, and in each case the source won: Q3 (Sukapha was not the first Swargadeo), Q27 (Son Beel has no migratory-bird claim), Q116 (Bhutan 267 km beats Bangladesh 262 km).",
+  "Q116 is the most instructive: the usual exam answer is Bangladesh, and the stored key followed it, but the two border articles give 267 and 262 km. When a superlative compares two neighbours, get both numbers before choosing.",
+  "Eight items rested on a premise Wikipedia does not carry: four tea-estate and peak names, two epithets, one institution and one founder. Each was rebuilt on a fact that is in an article, keeping the same option count.",
+  "Two 'largest' items needed the frame fixed rather than the key: Wular is only 'one of the largest', and Loktak is the largest in North-East India; Andhra State is the first linguistic state in independent India, not in India.",
+  "Positions were rebalanced by swapping option objects, 117 moves, with the keyed text of every question asserted unchanged before and after."
+ ]
+}

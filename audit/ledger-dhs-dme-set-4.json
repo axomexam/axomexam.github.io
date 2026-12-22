@@ -1,0 +1,45 @@
+{
+  "batch": 691,
+  "file": "data/exam-mock-sets/dhs-dme/set-4.json",
+  "date": "2026-12-22",
+  "mode": "100-question strict deep check: every key solved independently, arithmetic recomputed, grammar rules applied, Assam, polity, science and literature claims quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 0,
+    "unsourced_claim": 4,
+    "wrong_figure": 0,
+    "structural": 4,
+    "duplicate_fact": 1,
+    "over_claim": 3,
+    "defects_total": 12,
+    "factual_wrong": 0,
+    "structural_fixes": 12,
+    "total_corrections": 12,
+    "explanation_rewrites": 100,
+    "already_correct": 88,
+    "removed": 0,
+    "rebalanced": 74,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A39 B23 C14 D24, longest run 4",
+      "after": "A25 B25 C25 D25, longest run 1"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
+    "deep_check": "32 OK, 0 ANSWER, 0 QUOTE, 68 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "32 OK, 0 MISS/PART/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged at 38 files"
+  },
+  "notes": [
+    "No wrong key: all 100 answers were derived independently and every one held, including the arithmetic (Q0 11/8, Q7 65, Q12 4 per cent fall, Q16 120, Q24 20, Q29 120, Q32 17.5, Q35 5, Q41 108, Q48 20 g, Q56 14, Q57 1, Q59 6, Q65 6, Q76 100, Q84 0.375, Q88 25 per cent, Q93 60, Q94 700).",
+    "Three over-claims were qualified or reworked rather than left standing: Dehing Patkai's UNESCO tentative-list status (no article says it, so the question now asks its two districts), the Wi-Fi 'full form' (Wikipedia says Wi-Fi has no official expanded meaning; the stem now asks what early Wi-Fi Alliance material used), and Kanishka's AD 78 date (the article says historians no longer accept it, so the stem now says 'traditionally').",
+    "Four claims had no page behind them and were replaced with facts the same or a nearby page states: M. N. Roy's 1934 Constituent Assembly proposal (now the Drafting Committee chairman), Muga silk as the first GI textile (now its golden tint), Ram-Navami as the first Assamese drama (now Assam Buranji, 1887) and Bhattacharya as the first Assamese Jnanpith winner (now the 1979 winner). Keys stayed with Gunabhiram Barua, Muga and Bhattacharya and moved only for Q8.",
+    "Four rule A leaks: Q9 and Q72 printed their keyed option inside the stem, Q40 printed 'each other', and Q50's keyed Insert sat inside the word 'insert'.",
+    "One duplicate: Q80 asked the save shortcut a second time (Q62 already does), so it now asks the select-all shortcut with all four options replaced.",
+    "All 100 explanations were rewritten: the batch opened with 82 EN and 65 AS under the length floor and 77 EN / 63 AS tautologies.",
+    "74 questions only had their options reordered for position balance; comparing with git show HEAD shows exactly 13 stems, 6 option sets and 5 keys changed."
+  ]
+}

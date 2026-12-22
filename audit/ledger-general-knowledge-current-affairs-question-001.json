@@ -1,0 +1,45 @@
+{
+  "batch": 700,
+  "file": "data/exam-mock-sets/extra/assam-police/general-knowledge-current-affairs/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; GK facts, date observances, currencies and capitals, with Assamese glosses on every option",
+  "mode": "150-question GK deep check: every factual key checked against its Wikipedia article with a quote, definitional keys against the rule of the subject, plus a duplicate-fact sweep over the whole file",
+  "summary": {
+    "scanned": 150,
+    "wrong_key": 0,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 7,
+    "duplicate_fact": 2,
+    "over_claim": 1,
+    "defects_total": 7,
+    "factual_wrong": 0,
+    "structural_fixes": 7,
+    "total_corrections": 7,
+    "explanation_rewrites": 150,
+    "already_correct": 143,
+    "removed": 0,
+    "rebalanced": 111,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 150/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A36 B50 C29 D35, longest run 4",
+      "after": "A38 B37 C37 D38, longest run 1"
+    },
+    "removal": "150->150, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in Assamese text; acronym and symbol options carry an Assamese gloss",
+    "deep_check": "56 OK, 0 ANSWER, 0 QUOTE, 94 NOENTRY (definitional rows with no page to fetch)",
+    "verified_rows": 150,
+    "verified_quotes": "56 quotes checked, 0 MISS / PART / ERR",
+    "unverified": "none"
+  },
+  "notes": [
+    "Zero wrong keys, and every factual key was checked against a page rather than memory: Radhakrishnan was elected the first Vice President in 1952; Algeria has been the largest country in Africa since the division of Sudan in 2011; the Constitution guarantees six fundamental rights; the first INA was formed in 1942 under Mohan Singh; Sucheta Kripalani was India's first woman Chief Minister; Meira Kumar was the first woman to hold the Speaker's post; Sukumar Sen was the first Chief Election Commissioner; the Antarctic Desert is the largest desert by area; Saturn carries 293 formal satellites against Jupiter's 95; Australia has six World Cup titles; Abhinav Bindra is the first Indian individual Olympic gold medallist; O negative is the universal donor; the 42nd Amendment is nicknamed the Mini-Constitution.",
+    "Seven repairs, none of them a key. Q54 repeated Q6 (both Ambedkar for the same fact) and Q114 repeated Q111 (both Athens and Greece), so Q54 now asks for the first President of India and Q114 for the number of rings on the Olympic flag. Q102 was ambiguous because the page says Sri Gupta founded the dynasty while Chandragupta I is credited with the empire, so the stem now says dynasty. Q82's moon count changes with every survey, so the stem carries the date 2025. Q107 was vague because cricket also uses hat-trick. Q29 called the IMF the world's central bank for cooperation, a phrase the IMF page never uses, so the stem now asks about monetary cooperation and exchange rates. Q140 had no source at all for National Postal Day on 10 October and became World Water Day, which the page gives as 22 March.",
+    "One over-claim was left in place with a qualifier rather than deleted: Q115 asks for the national sport of India and the stem already says as per common belief, because India has no official national sport.",
+    "All 150 explanations were rewritten: every one opened under the length floor and 142 repeated the answer inside 100 characters. Each now states the fact, names the answer and adds a second checkable detail.",
+    "Seven questions had options with no Assamese text (IMF, WHO, UNDP, Au, NaCl, ICC and Na), so the language gate fired six times; every such option now reads Acronym (অসমীয়া অৰ্থ). Five explanations carried Assamese digits and were converted to ASCII.",
+    "111 questions had their options reordered for position balance; the file now reads A38 B37 C37 D38 with no run longer than one."
+  ]
+}

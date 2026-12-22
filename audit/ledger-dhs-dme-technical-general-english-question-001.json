@@ -1,0 +1,45 @@
+{
+  "batch": 705,
+  "file": "data/exam-mock-sets/extra/dhs-dme-technical/general-english/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; English grammar, vocabulary and idiom items with word or sentence options",
+  "mode": "26-question English deep check: every key settled by the grammar rule before it was read, plus a blind re-audit of 21 shuffled items",
+  "summary": {
+    "scanned": 26,
+    "wrong_key": 0,
+    "unsourced_claim": 0,
+    "wrong_figure": 0,
+    "structural": 1,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 1,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "total_corrections": 1,
+    "explanation_rewrites": 26,
+    "already_correct": 25,
+    "removed": 0,
+    "rebalanced": 17,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 26/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A11 B6 C3 D6, longest run 3",
+      "after": "A7 B7 C6 D6, longest run 1"
+    },
+    "removal": "26->26, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; 71 English options now carry an Assamese gloss",
+    "deep_check": "0 OK, 0 ANSWER, 0 QUOTE, 26 NOENTRY by design (grammar and meaning, no external claim)",
+    "verified_rows": 26,
+    "verified_quotes": "no quote to check; 0 MISS/PART/ERR",
+    "unverified": "none"
+  },
+  "notes": [
+    "Zero wrong keys. Each item was settled by its rule before the key was read: Q0 and Q1 are article and collocation, Q2/Q3 split since from for, Q4 is the third person singular, Q5 is the present passive 'is written', Q6 shifts am to was in indirect speech, Q7 is the -fe to -ves plural, Q8 is the superlative, Q9 makes neither singular, Q19 takes 'to' after senior, Q20 pairs a plural noun with a singular verb, Q22 tags a present simple verb with doesn't, Q23 uses angry with a person, Q25 needs the past perfect.",
+    "One structural fix. Q21 asked for the verb after 'the team', and both 'The team is playing well' (American) and 'The team are playing well' (British) are standard, so the key could not settle the item. The stem now reads 'Bread and butter ____ my favourite breakfast', where the compound names one dish and takes a singular verb.",
+    "The language gate was the real work again: 71 options in 18 questions carried no Assamese text, so each now reads Word (অসমীয়া অৰ্থ). The full-sentence options of Q5, Q6, Q19 and Q20 carry an Assamese translation, and the wrong forms are marked ভুল ৰূপ or ভুল বানান.",
+    "All 26 explanations were rewritten: every one opened under the length floor and 16 repeated the answer inside 100 characters.",
+    "17 questions had their options reordered for position balance; the file now reads A7 B7 C6 D6 with no run longer than one.",
+    "Tooling change: audit/verified_coverage.py now tries verified-<grandparent>-<parent>-<base>.json first. Two banks share the pair general-english/question-001 (dhs-dme-grade-4 and dhs-dme-technical), so a single short name cannot serve both. Batch 703's file was renamed to verified-dhs-dme-grade-4-general-english-question-001.json and batch 699 keeps verified-assam-police-general-english-question-001.json; a full --all run now reports 473 OK and no gaps."
+  ]
+}

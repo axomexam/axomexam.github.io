@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 697 | 363 | 36215 | 1353 | 7666 | 29285 | 1045 |
+| 715 | 363 | 38003 | 1367 | 7824 | 31073 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -628,19 +628,19 @@ every change, question by question with the old text and the new text, is in
 | 616 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 617 | `question-001.json` | 160 | 41 | 18 | 92 | 0 |
 | 618 | `question-002.json` | 1 | 1 | 0 | 1 | 0 |
+| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
+| 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `question-002.json` | 1 | 0 | 1 | 1 | 0 |
+| 619 | `question-001.json` | 1 | 0 | 1 | 1 | 0 |
 | 619 | `elementary-mathematics.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `question-003.json` | 2 | 0 | 1 | 1 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
+| 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `logical-reasoning.json` | 1 | 0 | 0 | 0 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 619 | `general-english.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-001.json` | 1 | 0 | 1 | 1 | 0 |
-| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
-| 619 | `logical-reasoning.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-003.json` | 2 | 0 | 1 | 1 | 0 |
-| 619 | `question-002.json` | 1 | 0 | 1 | 1 | 0 |
 | 620 | `question-001.json` | 170 | 13 | 9 | 74 | 0 |
 | 621 | `question-001.json` | 200 | 3 | 7 | 69 | 0 |
 | 622 | `question-001.json` | 200 | 11 | 8 | 117 | 0 |
@@ -708,6 +708,24 @@ every change, question by question with the old text and the new text, is in
 | 684 | `set-6.json` | 100 | 0 | 3 | 100 | 0 |
 | 685 | `set-7.json` | 100 | 0 | 1 | 100 | 0 |
 | 686 | `set-9.json` | 100 | 0 | 1 | 100 | 0 |
+| 687 | `set-1.json` | 100 | 0 | 3 | 100 | 0 |
+| 688 | `set-10.json` | 100 | 1 | 8 | 100 | 0 |
+| 689 | `set-2.json` | 100 | 0 | 11 | 100 | 0 |
+| 690 | `set-3.json` | 100 | 1 | 10 | 100 | 0 |
+| 691 | `set-4.json` | 100 | 0 | 12 | 100 | 0 |
+| 692 | `set-5.json` | 100 | 0 | 10 | 100 | 0 |
+| 693 | `set-6.json` | 100 | 1 | 6 | 100 | 0 |
+| 694 | `set-7.json` | 100 | 1 | 7 | 100 | 0 |
+| 695 | `set-8.json` | 100 | 2 | 8 | 100 | 0 |
+| 696 | `set-9.json` | 100 | 2 | 17 | 100 | 0 |
+| 697 | `question-001.json` | 125 | 4 | 25 | 125 | 0 |
+| 698 | `question-001.json` | 100 | 0 | 2 | 100 | 0 |
+| 699 | `question-001.json` | 85 | 0 | 7 | 85 | 0 |
+| 700 | `question-001.json` | 150 | 0 | 7 | 150 | 0 |
+| 701 | `question-001.json` | 75 | 0 | 10 | 75 | 0 |
+| 702 | `question-001.json` | 60 | 0 | 4 | 60 | 0 |
+| 703 | `question-001.json` | 83 | 0 | 1 | 83 | 0 |
+| 704 | `question-001.json` | 110 | 2 | 10 | 110 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -2240,6 +2258,38 @@ _no note recorded_
 _no note recorded_
 
 **Batch 683 — `set-8.json`**
+
+_no note recorded_
+
+**Batch 688 — `set-10.json`**
+
+_no note recorded_
+
+**Batch 690 — `set-3.json`**
+
+_no note recorded_
+
+**Batch 693 — `set-6.json`**
+
+_no note recorded_
+
+**Batch 694 — `set-7.json`**
+
+_no note recorded_
+
+**Batch 695 — `set-8.json`**
+
+_no note recorded_
+
+**Batch 696 — `set-9.json`**
+
+_no note recorded_
+
+**Batch 697 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 704 — `question-001.json`**
 
 _no note recorded_
 

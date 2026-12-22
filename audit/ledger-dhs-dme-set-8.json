@@ -1,0 +1,45 @@
+{
+  "batch": 695,
+  "file": "data/exam-mock-sets/dhs-dme/set-8.json",
+  "date": "2026-12-22",
+  "mode": "100-question strict deep check: every key solved independently, arithmetic and reasoning re-derived, grammar applied, Assam, polity and science claims quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 2,
+    "unsourced_claim": 1,
+    "wrong_figure": 0,
+    "structural": 7,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 10,
+    "factual_wrong": 2,
+    "structural_fixes": 8,
+    "total_corrections": 10,
+    "explanation_rewrites": 100,
+    "already_correct": 90,
+    "removed": 0,
+    "rebalanced": 71,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A23 B35 C24 D18, longest run 4",
+      "after": "A25 B25 C25 D25, longest run 1"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
+    "deep_check": "36 OK, 0 ANSWER, 0 QUOTE, 64 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "36 OK, 0 MISS/PART/ERR",
+    "unverified": "none new from this file"
+  },
+  "notes": [
+    "Two wrong keys. Q50 asked which Assamese lake is famous for migratory birds and keyed Son Beel, whose page calls it only one of the largest lakes in southern Assam; Deepor Beel's page reports 219 bird species with more than 70 migratory, so the key is now Deepor Beel. Q54 asked the first Ahom king to take the title Swargadeo and keyed Sukapha; the Suhungmung page says he was the first to adopt the title Swarganarayana, from which Ahom kings came to be called Swargadeo, so the key is now Suhungmung.",
+    "Two questions had no valid answer at all. Q9 keyed 1550 for Naranarayana's coronation, while his page says he ascended the throne in 1540 and 1540 was not even an option, so the options now carry 1540. Q46 gave present ages 5 : 4 and a ratio of 3 : 2 after six years, which solves to x = -3; equal additions must shrink a ratio, and 6 : 5 gives x = 6 and the same elder age of 30.",
+    "One claim had no page: Q84 keyed Manik Chandra Baruah as the pioneer of Assamese journalism and no article covers him. It now asks who compiled the Hemkosh, which Hemchandra Barua's page states, so the key moved to him.",
+    "Three stems leaked their answers: Q44 listed gold, silver, bronze and oxygen and keyed Oxygen; Q63 printed 10 m three times and asked the distance; Q96 set Rs 1140 against Rs 1200, two four-digit values that crosscheck rule C reads as years, so it now uses Rs 475 and Rs 500.",
+    "Q67 had two grammatical answers, because 'Either of the two answers is correct' is as good as Neither; the stem now adds 'both are wrong'. Q10 said 'the underlined word' although plain text has no underline, and now names the word.",
+    "All 100 explanations were rewritten: every one opened under the length floor, with 92 EN and 89 AS tautologies.",
+    "71 questions had their options reordered for position balance; comparing with git show HEAD shows 8 stems, 3 option sets and 6 keys changed."
+  ]
+}

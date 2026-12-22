@@ -1,0 +1,107 @@
+{
+ "batch": 715,
+ "file": "data/exam-mock-sets/extra/rrb-ntpc/mathematics/question-001.json",
+ "date": "2026-12-22",
+ "schema": "list of 150 question objects: id, q (en/as), options (en/as), correct, explanation (en/as); no source field",
+ "mode": "150-question deep check: every key recomputed from the stem by an independent solver (percentage, profit-loss, CI-SI, work, pipes, average speed, trains, boat, milk replacement, mensuration, algebra, trigonometry); the solver never reads the keyed index",
+ "summary": {
+  "scanned": 150,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 3,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 3,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "total_corrections": 3,
+  "explanation_rewrites": 12,
+  "already_correct": 147,
+  "removed": 0,
+  "rebalanced": 118,
+  "blind_reaudit": "150/150: the solver derives each answer from the stem alone and the value matched the keyed option in all 150; no key disagreed",
+  "gate": "PASS 150/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A35 B40 C36 D39, longest run 5",
+   "after": "A38 B38 C37 D37, longest run 1"
+  },
+  "removal": "150->150, 0 questions/options removed",
+  "parity": "every option and explanation present in both languages; Assamese digits removed",
+  "verified_rows": 150,
+  "verified_quotes": "not applicable - mathematics is proved by recomputation, not by a quote; the verified file records the derived value for all 150",
+  "deep_check": "deep_check.py reports NOENTRY 150 because the file carries no source field by design; the proof is recomputation and every derived value is recorded in the verified file",
+  "unverified": "no new open claim from this file"
+ },
+ "defects": [
+  {
+   "q": 120,
+   "kind": "fractional count offered",
+   "was": "option 13.5",
+   "now": "option 9",
+   "why": "a count of spheres must be a whole number; 9 is the area-ratio trap (R/r = 3)"
+  },
+  {
+   "q": 121,
+   "kind": "fractional count offered",
+   "was": "option 13.5",
+   "now": "option 9",
+   "why": "same fractional-count defect"
+  },
+  {
+   "q": 124,
+   "kind": "fractional count offered",
+   "was": "option 62.5",
+   "now": "option 25",
+   "why": "same; 25 is the area-ratio trap (R/r = 5)"
+  }
+ ],
+ "notes": [
+  "**No wrong key in 150 questions, and the proof is a program, not an opinion.** Every stem matches one formula family; the solver recomputes the value and compares it with the keyed option. 150/150 matched.",
+  "My first solver run reported 21 mismatches. All 21 were bugs in the solver, not in the file: a sign error in the boat quadratic (t b² − 2db − t s² = 0), a stray factor of 2 in the round-trip average speed ((b² − s²)/b), un-reduced ratios, and a 2-decimal rounding tolerance that was too tight. A mismatch is a hypothesis about the file, not a verdict.",
+  "The three real defects were fractional counts offered as options on 'how many spheres' (13.5, 13.5, 62.5). A candidate can eliminate them by parity alone.",
+  "12 explanations were too short once the answer sat inside them (Q38-41 under 90 characters in English; Q42-44 and Q120-124 under 100 in Assamese), and three of my own Assamese glosses used Assamese digits where the parity gate wants ASCII."
+ ],
+ "second_pass": {
+  "why": "the owner asked again whether the check was thorough; the first pass proved only the keys, so this pass checked the things a key check cannot see",
+  "checks": [
+   {
+    "what": "every explanation's arithmetic",
+    "how": "parsed the last 'expr = value' chain and evaluated it",
+    "result": "70 evaluable, 70 correct, 0 wrong; the other 80 are symbolic formulas, checked instead by the two checks below"
+   },
+   {
+    "what": "explanation numbers belong to its own stem",
+    "how": "every number in the stem must appear in the explanation",
+    "result": "43 flagged on the first run, all explained by shortcuts that need no substitution (x²/100 for two-article loss, 'Total =' for share questions, 12(n − 2) for cubes) or by a '2 years' that need not be repeated; no copy-paste from another question"
+   },
+   {
+    "what": "explanation uses its family's formula",
+    "how": "regex per family (CI − SI, pipes, mixture, cube, boat, sphere, algebra, trigonometry)",
+    "result": "25 flagged, all correct on inspection (pipes use 'Net rate = 1/6 + 1/8 − 1/24', mixture uses '(1 − 20/100)', trigonometry squares the relation)"
+   },
+   {
+    "what": "two options with the same value",
+    "how": "numeric compare of all six option pairs",
+    "result": "no real duplicate: the pairs found differ in direction (increase vs decrease) or format ((√7 − √3)/4 vs √7 − √3)"
+   },
+   {
+    "what": "Assamese gloss direction",
+    "how": "'increase' must carry বৃদ্ধি, 'decrease' হ্ৰাস/কম, 'loss' লোকচান/ক্ষতি",
+    "result": "0 mismatches; option numbers identical in both languages"
+   },
+   {
+    "what": "Assamese stem numbers",
+    "how": "compare digit lists",
+    "result": "0 mismatches"
+   },
+   {
+    "what": "Assamese explanation numbers",
+    "how": "compare digit sets with the English side",
+    "result": "0 mismatches"
+   }
+  ],
+  "conclusion": "no wrong key and no wrong explanation was found in 150 questions; the only real defects remain the three fractional count options fixed in the first pass. My own tooling produced 21 false alarms in the first pass and 68 in the second (43 + 25); every one was traced to a parser or keyword limitation, not to the file."
+ }
+}
