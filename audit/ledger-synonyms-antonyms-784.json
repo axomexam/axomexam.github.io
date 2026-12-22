@@ -1,0 +1,38 @@
+{
+ "batch": 784,
+ "file": "data/exams/assam-police-combo/general-english/vocabulary/synonyms-antonyms/question-001.json",
+ "date": "2026-12-22",
+ "schema": "401 items, q.en/as + four options + explanation.en/as",
+ "mode": "Explanation backlog cleared with the same recipe as batch 783: every explanation built from the item - the headword the stem quotes, the key, and the three options that do not answer the relation asked for, in both languages. Also made T11 direction-aware, because this file legitimately asks the same word once as a synonym and once as an antonym.",
+ "summary": {
+  "scanned": 401,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 401,
+  "already_correct": 401,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "no key touched; battery reports one T1 hit (Q305 sharp/abrupt) which was adjudicated in batch 776 as polysemy, not a defect",
+  "gate": "PASS 401/401",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "A102 B100 C100 D99 (unchanged)",
+  "removal": "401->401",
+  "parity": "already clean since batch 776",
+  "verified_rows": 401,
+  "verified_quotes": 4
+ },
+ "defects": [],
+ "notes": [
+  "**Gate cleared**: 251 failing -> PASS 401/401.",
+  "**T11 fixed, not the file**: it fired 149 times because the file asks the same word as a synonym and later as an antonym. Including the direction in the key removes all 149 false alarms and keeps the 13 real duplicates found in the idioms file.",
+  "**One documented T1 hit remains** (Q305 blunt -> sharp, with 'abrupt' as a distractor): adjudicated in batch 776 as polysemy of 'sharp', not a second answer."
+ ]
+}

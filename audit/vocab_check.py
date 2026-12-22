@@ -165,7 +165,9 @@ def main():
     for i, q in enumerate(qs):
         n = norm_phrase(headword(q['q']['en']))
         if n:
-            groups[n].append(i)
+            # direction matters: a synonym item and an antonym item on the same
+            # word are a legitimate pair, not a duplicate
+            groups[(n, direction(q['q']['en']))].append(i)
     for k, v in groups.items():
         if len(v) > 1:
             hits['T11 same idiom asked twice'].append((k, tuple(v)))
