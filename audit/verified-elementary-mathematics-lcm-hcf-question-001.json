@@ -1,0 +1,325 @@
+{
+ "file": "data/exams/adre-grade-3/elementary-mathematics/lcm-hcf/question-001.json",
+ "method": "61-item HCF/LCM drill. Every numeric item recomputed with Python math.gcd and math.lcm (and prime factorisations carried into the explanations): 56 numeric keys matched exactly and 5 concept keys were checked against the definition. No key was wrong. One duplicate fact (Q28 and Q52 both asked LCM 5, 10, 15 = 30) and one untranslated option set (Q16 clock times) were repaired, and all 61 explanations were rewritten with the working.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "12",
+   "logic": "The divisors common to 36 and 48 are 1, 2, 3, 4, 6, 12, and the greatest of them is 12. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 1,
+   "answer": "60",
+   "logic": "The prime factorisations are 15 = 3 x 5 and 20 = 2^2 x 5 and 30 = 2 x 3 x 5, so the LCM takes each prime the most times it appears, giving 2^2 x 3 x 5 = 60. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 2,
+   "answer": "12",
+   "logic": "The divisors common to 24 and 36 are 1, 2, 3, 4, 6, 12, and the greatest of them is 12. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 3,
+   "answer": "36",
+   "logic": "The prime factorisations are 12 = 2^2 x 3 and 18 = 2 x 3^2, so the LCM takes each prime the most times it appears, giving 2^2 x 3^2 = 36. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 4,
+   "answer": "8",
+   "logic": "The divisors common to 16 and 24 and 40 are 1, 2, 4, 8, and the greatest of them is 8. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 5,
+   "answer": "24",
+   "logic": "The prime factorisations are 4 = 2^2 and 6 = 2 x 3 and 8 = 2^3, so the LCM takes each prime the most times it appears, giving 2^3 x 3 = 24. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 6,
+   "answer": "15",
+   "logic": "The divisors common to 45 and 75 are 1, 3, 5, 15, and the greatest of them is 15. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 7,
+   "answer": "36",
+   "logic": "The prime factorisations are 9 = 3^2 and 12 = 2^2 x 3, so the LCM takes each prime the most times it appears, giving 2^2 x 3^2 = 36. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 8,
+   "answer": "the product of the numbers",
+   "logic": "For any two numbers the HCF times the LCM equals the product of the numbers, which is the standard relation tested in this chapter. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 9,
+   "answer": "1",
+   "logic": "Co-prime numbers share no factor except 1, so their highest common factor is 1 by definition. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 10,
+   "answer": "77",
+   "logic": "The prime factorisations are 7 = 7 and 11 = 11, so the LCM takes each prime the most times it appears, giving 7 x 11 = 77. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 11,
+   "answer": "their product",
+   "logic": "Co-prime numbers share only the factor 1, so their LCM is simply the product of the two numbers. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 12,
+   "answer": "4",
+   "logic": "Subtracting the remainder from each number gives 40, 88 and 180, and their HCF is 4, so 4 leaves remainder 3 in each case. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 13,
+   "answer": "35",
+   "logic": "The differences are 132 - 62 = 70, 237 - 62 = 175 and 237 - 132 = 105, and the HCF of 70, 105 and 175 is 35. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 14,
+   "answer": "185",
+   "logic": "The LCM of 12, 15 and 18 is 180, and adding the remainder 5 gives 180 + 5 = 185. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 15,
+   "answer": "25",
+   "logic": "The LCM of 6, 8 and 12 is 24, and adding the remainder 1 gives 24 + 1 = 25. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 16,
+   "answer": "8:24 a.m.",
+   "logic": "The bells meet after the LCM of 6, 8 and 12 minutes, which is 24, and 8:00 a.m. plus 24 minutes is 8:24 a.m. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 17,
+   "answer": "36 minutes",
+   "logic": "They meet again after the LCM of 9 and 12 minutes, which is 36, so the interval is 36 minutes. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 18,
+   "answer": "0.3",
+   "logic": "0.6 = 6 tenths and 0.9 = 9 tenths, so the HCF is the HCF of 6 and 9 over 10, which is 3 / 10 = 0.3. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 19,
+   "answer": "1080",
+   "logic": "The product of two numbers is HCF x LCM = 6 x 180 = 1080. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 20,
+   "answer": "36",
+   "logic": "The product of two numbers is HCF x LCM, so the LCM is 216 / 6 = 36. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 21,
+   "answer": "900",
+   "logic": "The LCM of 4, 6 and 10 is 60 = 2 x 2 x 3 x 5, and a square needs every prime in pairs, so 2 x 2 x 3 x 3 x 5 x 5 = 900. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 22,
+   "answer": "900",
+   "logic": "The LCM of 6, 9 and 15 is 90 = 2 x 3 x 3 x 5, so the smallest square is 2 x 2 x 3 x 3 x 5 x 5 = 900. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 23,
+   "answer": "9990",
+   "logic": "9999 / 15 leaves a remainder, and 15 x 666 = 9990, which is the greatest four-digit multiple of 15. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 24,
+   "answer": "99996",
+   "logic": "12 x 8333 = 99996, and 12 x 8334 = 100008 is already five digits plus one, so 99996 is the answer. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 25,
+   "answer": "1008",
+   "logic": "18 x 56 = 1008, and 18 x 55 = 990 is only three digits, so 1008 is the least four-digit multiple of 18. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 26,
+   "answer": "1 : 6",
+   "logic": "The HCF of 24 and 36 is 12 and the LCM is 72, so the ratio is 12 : 72, which reduces to 1 : 6. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 27,
+   "answer": "6",
+   "logic": "The divisors common to 12 and 18 and 24 are 1, 2, 3, 6, and the greatest of them is 6. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 28,
+   "answer": "30",
+   "logic": "The prime factorisations are 5 = 5 and 10 = 2 x 5 and 15 = 3 x 5, so the LCM takes each prime the most times it appears, giving 2 x 3 x 5 = 30. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 29,
+   "answer": "32",
+   "logic": "The other number is HCF x LCM / the known number = (8 x 96) / 24 = 768 / 24 = 32. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 30,
+   "answer": "16",
+   "logic": "Subtracting the remainder 5 leaves 240 and 1024, and the HCF of 240 and 1024 is 16. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 31,
+   "answer": "60",
+   "logic": "The prime factorisations are 12 = 2^2 x 3 and 15 = 3 x 5 and 20 = 2^2 x 5, so the LCM takes each prime the most times it appears, giving 2^2 x 3 x 5 = 60. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 32,
+   "answer": "42",
+   "logic": "The divisors common to 84 and 126 are 1, 2, 3, 6, 7, 14, 21, 42, and the greatest of them is 42. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 33,
+   "answer": "80",
+   "logic": "The prime factorisations are 16 = 2^4 and 20 = 2^2 x 5, so the LCM takes each prime the most times it appears, giving 2^4 x 5 = 80. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 34,
+   "answer": "48",
+   "logic": "The divisors common to 96 and 144 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48, and the greatest of them is 48. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 35,
+   "answer": "105",
+   "logic": "The prime factorisations are 3 = 3 and 5 = 5 and 7 = 7, so the LCM takes each prime the most times it appears, giving 3 x 5 x 7 = 105. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 36,
+   "answer": "co-prime numbers",
+   "logic": "When the highest common factor of two numbers is 1, the numbers have no common factor and are called co-prime. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 37,
+   "answer": "1",
+   "logic": "1000 / 11 leaves a remainder of 10, so the next multiple 11 x 91 = 1001 is 1 more than 1000. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 38,
+   "answer": "4",
+   "logic": "The common factors of 18 and 24 are the divisors of their HCF 6, namely 1, 2, 3 and 6, which is four factors. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 39,
+   "answer": "7",
+   "logic": "The divisors common to 7 and 14 and 21 are 1, 7, and the greatest of them is 7. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 40,
+   "answer": "24",
+   "logic": "The prime factorisations are 2 = 2 and 4 = 2^2 and 6 = 2 x 3 and 8 = 2^3, so the LCM takes each prime the most times it appears, giving 2^3 x 3 = 24. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 41,
+   "answer": "11",
+   "logic": "The divisors common to 121 and 33 are 1, 11, and the greatest of them is 11. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 42,
+   "answer": "24",
+   "logic": "The prime factorisations are 8 = 2^3 and 12 = 2^2 x 3, so the LCM takes each prime the most times it appears, giving 2^3 x 3 = 24. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 43,
+   "answer": "0.06",
+   "logic": "0.12 = 12 hundredths and 0.18 = 18 hundredths, so the HCF is the HCF of 12 and 18 over 100, which is 6 / 100 = 0.06. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 44,
+   "answer": "4",
+   "logic": "Every multiple of 12 is 12 x k = 4 x (3k), so it is always a multiple of 4, while 5, 9 and 7 do not divide 12. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 45,
+   "answer": "200",
+   "logic": "The prime factorisations are 25 = 5^2 and 40 = 2^3 x 5, so the LCM takes each prime the most times it appears, giving 2^3 x 5^2 = 200. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 46,
+   "answer": "9",
+   "logic": "The divisors common to 18 and 27 and 36 are 1, 3, 9, and the greatest of them is 9. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 47,
+   "answer": "30",
+   "logic": "The prime factorisations are 6 = 2 x 3 and 15 = 3 x 5, so the LCM takes each prime the most times it appears, giving 2 x 3 x 5 = 30. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 48,
+   "answer": "6",
+   "logic": "The HCF of 8 and 12 is 4 and the LCM is 24, and 24 / 4 = 6, so the HCF fits six times in the LCM. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 49,
+   "answer": "5",
+   "logic": "The divisors common to 25 and 45 are 1, 5, and the greatest of them is 5. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 50,
+   "answer": "22",
+   "logic": "The prime factorisations are 11 = 11 and 22 = 2 x 11, so the LCM takes each prime the most times it appears, giving 2 x 11 = 22. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 51,
+   "answer": "30",
+   "logic": "The other number is HCF x LCM / the known number = (6 x 60) / 12 = 360 / 12 = 30. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 52,
+   "answer": "45",
+   "logic": "The prime factorisations are 9 = 3^2 and 15 = 3 x 5, so the LCM takes each prime the most times it appears, giving 3^2 x 5 = 45. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 53,
+   "answer": "16",
+   "logic": "The divisors common to 64 and 80 are 1, 2, 4, 8, 16, and the greatest of them is 16. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 54,
+   "answer": "42",
+   "logic": "The prime factorisations are 14 = 2 x 7 and 21 = 3 x 7, so the LCM takes each prime the most times it appears, giving 2 x 3 x 7 = 42. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 55,
+   "answer": "48",
+   "logic": "The prime factorisations are 8 = 2^3 and 12 = 2^2 x 3 and 16 = 2^4, so the LCM takes each prime the most times it appears, giving 2^4 x 3 = 48. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 56,
+   "answer": "7",
+   "logic": "The divisors common to 105 and 154 are 1, 7, and the greatest of them is 7. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 57,
+   "answer": "1",
+   "logic": "For fractions the LCM is the LCM of the numerators over the HCF of the denominators, so here 1 / 1 = 1. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 58,
+   "answer": "1/6",
+   "logic": "For fractions the HCF is the HCF of the numerators over the LCM of the denominators, so here 1 / 6. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 59,
+   "answer": "25",
+   "logic": "The divisors common to 250 and 175 are 1, 5, 25, and the greatest of them is 25. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  },
+  {
+   "q": 60,
+   "answer": "13",
+   "logic": "The divisors common to 39 and 65 are 1, 13, and the greatest of them is 13. recomputed with Python math.gcd / math.lcm and prime factorisation, then compared with the keyed option"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 52,
+   "was": "The smallest number that is divisible by 5, 10 and 15 is - the same fact as Q28 (LCM of 5, 10 and 15 = 30), asked twice in one file",
+   "now": "The smallest number that is divisible by 9 and 15 is, keyed to 45",
+   "why": "duplicate fact"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "Assamese glosses for the four clock-time options of Q16",
+   "why": "the options were English only (8:24 a.m.)"
+  }
+ ]
+}

@@ -7,26 +7,26 @@
     },
     "options": [
       {
-        "en": "6",
-        "as": "6"
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "18",
         "as": "18"
       },
       {
-        "en": "12",
-        "as": "12"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "24",
         "as": "24"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "36 = 2^2 x 3^2 and 48 = 2^4 x 3, so HCF = 12.",
-      "as": "36 = 2^2 x 3^2 আৰু 48 = 2^4 x 3, গতিকে গ.সা.উ. = 12।"
+      "en": "The divisors common to 36 and 48 are 1, 2, 3, 4, 6, 12, and the greatest of them is 12. The other options, 6 and 18, are not that value, so the answer is 12.",
+      "as": "36 and 48 ৰ সাধাৰণ উৎপাদকবোৰ 1, 2, 3, 4, 6, 12, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 12। আন বিকল্প 6 আৰু 18 সেই মান নহয়, গতিকে উত্তৰটো 12।"
     }
   },
   {
@@ -55,8 +55,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "15 = 3x5, 20 = 2^2x5, 30 = 2x3x5, so LCM = 60.",
-      "as": "15 = 3x5, 20 = 2^2x5, 30 = 2x3x5, গতিকে ল.সা.গু. = 60।"
+      "en": "The prime factorisations are 15 = 3 x 5 and 20 = 2^2 x 5 and 30 = 2 x 3 x 5, so the LCM takes each prime the most times it appears, giving 2^2 x 3 x 5 = 60. The other options, 30 and 90, are not that value, so the answer is 60.",
+      "as": "মৌলিক উৎপাদক: 15 = 3 x 5 and 20 = 2^2 x 5 and 30 = 2 x 3 x 5, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^2 x 3 x 5 = 60। আন বিকল্প 30 আৰু 90 সেই মান নহয়, গতিকে উত্তৰটো 60।"
     }
   },
   {
@@ -67,26 +67,26 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "8",
         "as": "8"
       },
       {
-        "en": "6",
-        "as": "6"
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "18",
         "as": "18"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "24 = 2^3 x 3 and 36 = 2^2 x 3^2, so HCF = 12.",
-      "as": "24 = 2^3 x 3 আৰু 36 = 2^2 x 3^2, গতিকে গ.সা.উ. = 12।"
+      "en": "The divisors common to 24 and 36 are 1, 2, 3, 4, 6, 12, and the greatest of them is 12. The other options, 8 and 6, are not that value, so the answer is 12.",
+      "as": "24 and 36 ৰ সাধাৰণ উৎপাদকবোৰ 1, 2, 3, 4, 6, 12, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 12। আন বিকল্প 8 আৰু 6 সেই মান নহয়, গতিকে উত্তৰটো 12।"
     }
   },
   {
@@ -97,8 +97,8 @@
     },
     "options": [
       {
-        "en": "36",
-        "as": "36"
+        "en": "216",
+        "as": "216"
       },
       {
         "en": "6",
@@ -109,14 +109,14 @@
         "as": "72"
       },
       {
-        "en": "216",
-        "as": "216"
+        "en": "36",
+        "as": "36"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "12 = 2^2 x 3 and 18 = 2 x 3^2, so LCM = 2^2 x 3^2 = 36.",
-      "as": "12 = 2^2 x 3 আৰু 18 = 2 x 3^2, গতিকে ল.সা.গু. = 36।"
+      "en": "The prime factorisations are 12 = 2^2 x 3 and 18 = 2 x 3^2, so the LCM takes each prime the most times it appears, giving 2^2 x 3^2 = 36. The other options, 6 and 72, are not that value, so the answer is 36.",
+      "as": "মৌলিক উৎপাদক: 12 = 2^2 x 3 and 18 = 2 x 3^2, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^2 x 3^2 = 36। আন বিকল্প 6 আৰু 72 সেই মান নহয়, গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -127,12 +127,12 @@
     },
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
@@ -143,10 +143,10 @@
         "as": "12"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "16 = 2^4, 24 = 2^3 x 3, 40 = 2^3 x 5, so HCF = 2^3 = 8.",
-      "as": "16 = 2^4, 24 = 2^3 x 3, 40 = 2^3 x 5, গতিকে গ.সা.উ. = 8।"
+      "en": "The divisors common to 16 and 24 and 40 are 1, 2, 4, 8, and the greatest of them is 8. The other options, 2 and 4, are not that value, so the answer is 8.",
+      "as": "16 and 24 and 40 ৰ সাধাৰণ উৎপাদকবোৰ 1, 2, 4, 8, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 8। আন বিকল্প 2 আৰু 4 সেই মান নহয়, গতিকে উত্তৰটো 8।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "4 = 2^2, 6 = 2x3, 8 = 2^3, so LCM = 2^3 x 3 = 24.",
-      "as": "4 = 2^2, 6 = 2x3, 8 = 2^3, গতিকে ল.সা.গু. = 24।"
+      "en": "The prime factorisations are 4 = 2^2 and 6 = 2 x 3 and 8 = 2^3, so the LCM takes each prime the most times it appears, giving 2^3 x 3 = 24. The other options, 12 and 16, are not that value, so the answer is 24.",
+      "as": "মৌলিক উৎপাদক: 4 = 2^2 and 6 = 2 x 3 and 8 = 2^3, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^3 x 3 = 24। আন বিকল্প 12 আৰু 16 সেই মান নহয়, গতিকে উত্তৰটো 24।"
     }
   },
   {
@@ -195,18 +195,18 @@
         "as": "30"
       },
       {
-        "en": "25",
-        "as": "25"
-      },
-      {
         "en": "15",
         "as": "15"
+      },
+      {
+        "en": "25",
+        "as": "25"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "45 = 3^2 x 5 and 75 = 3 x 5^2, so HCF = 15.",
-      "as": "45 = 3^2 x 5 আৰু 75 = 3 x 5^2, গতিকে গ.সা.উ. = 15।"
+      "en": "The divisors common to 45 and 75 are 1, 3, 5, 15, and the greatest of them is 15. The other options, 5 and 30, are not that value, so the answer is 15.",
+      "as": "45 and 75 ৰ সাধাৰণ উৎপাদকবোৰ 1, 3, 5, 15, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 15। আন বিকল্প 5 আৰু 30 সেই মান নহয়, গতিকে উত্তৰটো 15।"
     }
   },
   {
@@ -221,22 +221,22 @@
         "as": "18"
       },
       {
-        "en": "36",
-        "as": "36"
+        "en": "108",
+        "as": "108"
       },
       {
         "en": "24",
         "as": "24"
       },
       {
-        "en": "108",
-        "as": "108"
+        "en": "36",
+        "as": "36"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "9 = 3^2 and 12 = 2^2 x 3, so LCM = 36.",
-      "as": "9 = 3^2 আৰু 12 = 2^2 x 3, গতিকে ল.সা.গু. = 36।"
+      "en": "The prime factorisations are 9 = 3^2 and 12 = 2^2 x 3, so the LCM takes each prime the most times it appears, giving 2^2 x 3^2 = 36. The other options, 18 and 24, are not that value, so the answer is 36.",
+      "as": "মৌলিক উৎপাদক: 9 = 3^2 and 12 = 2^2 x 3, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^2 x 3^2 = 36। আন বিকল্প 18 আৰু 24 সেই মান নহয়, গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -247,8 +247,8 @@
     },
     "options": [
       {
-        "en": "the sum of the numbers",
-        "as": "সংখ্যা দুটাৰ যোগফল"
+        "en": "the product of the numbers",
+        "as": "সংখ্যা দুটাৰ গুণফল"
       },
       {
         "en": "the difference of the numbers",
@@ -259,14 +259,14 @@
         "as": "সিহঁতৰ গড়"
       },
       {
-        "en": "the product of the numbers",
-        "as": "সংখ্যা দুটাৰ গুণফল"
+        "en": "the sum of the numbers",
+        "as": "সংখ্যা দুটাৰ যোগফল"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "For any two numbers, HCF x LCM = product of the numbers.",
-      "as": "যিকোনো দুটা সংখ্যাৰ বাবে, গ.সা.উ. x ল.সা.গু. = সংখ্যা দুটাৰ গুণফল।"
+      "en": "For any two numbers the HCF times the LCM equals the product of the numbers, which is the standard relation tested in this chapter. The other options, the sum of the numbers and the difference of the numbers, are not that value, so the answer is the product of the numbers.",
+      "as": "যিকোনো দুটা সংখ্যাৰ বাবে হ.সা.গু. গুণ ল.সা.গু. সংখ্যা দুটাৰ পূৰণফলৰ সমান, এই সম্পৰ্কই এই অধ্যায়ৰ মূল কথা। আন বিকল্প সংখ্যা দুটাৰ যোগফল আৰু সংখ্যা দুটাৰ পাৰ্থক্য সেই মান নহয়, গতিকে উত্তৰটো সংখ্যা দুটাৰ গুণফল।"
     }
   },
   {
@@ -295,8 +295,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Co-prime numbers share no common factor other than 1.",
-      "as": "সহ-মৌলিক সংখ্যাবোৰত 1 ৰ বাহিৰে কোনো সাধাৰণ উৎপাদক নাথাকে।"
+      "en": "Co-prime numbers share no factor except 1, so their highest common factor is 1 by definition. The other options, 0 and their product, are not that value, so the answer is 1.",
+      "as": "সহ-মৌলিক সংখ্যাৰ 1 ৰ বাহিৰে কোনো সাধাৰণ উৎপাদক নাথাকে, গতিকে সিহঁতৰ হ.সা.গু. সংজ্ঞামতে 1। আন বিকল্প 0 আৰু সিহঁতৰ গুণফল সেই মান নহয়, গতিকে উত্তৰটো 1।"
     }
   },
   {
@@ -307,26 +307,26 @@
     },
     "options": [
       {
-        "en": "77",
-        "as": "77"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "18",
         "as": "18"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "77",
+        "as": "77"
       },
       {
         "en": "154",
         "as": "154"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Both are prime, so LCM = 7 x 11 = 77.",
-      "as": "দুয়োটা মৌলিক, গতিকে ল.সা.গু. = 77।"
+      "en": "The prime factorisations are 7 = 7 and 11 = 11, so the LCM takes each prime the most times it appears, giving 7 x 11 = 77. The other options, 18 and 1, are not that value, so the answer is 77.",
+      "as": "মৌলিক উৎপাদক: 7 = 7 and 11 = 11, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 7 x 11 = 77। আন বিকল্প 18 আৰু 1 সেই মান নহয়, গতিকে উত্তৰটো 77।"
     }
   },
   {
@@ -337,26 +337,26 @@
     },
     "options": [
       {
-        "en": "their product",
-        "as": "সিহঁতৰ গুণফল"
-      },
-      {
         "en": "their sum",
         "as": "সিহঁতৰ যোগফল"
+      },
+      {
+        "en": "their difference",
+        "as": "সিহঁতৰ পাৰ্থক্য"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "their difference",
-        "as": "সিহঁতৰ পাৰ্থক্য"
+        "en": "their product",
+        "as": "সিহঁতৰ গুণফল"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Co-prime numbers have no common factor, so the LCM is their product.",
-      "as": "সহ-মৌলিক সংখ্যাৰ সাধাৰণ উৎপাদক নাই, গতিকে ল.সা.গু. সিহঁতৰ গুণফল।"
+      "en": "Co-prime numbers share only the factor 1, so their LCM is simply the product of the two numbers. The other options, their sum and 1, are not that value, so the answer is their product.",
+      "as": "সহ-মৌলিক সংখ্যাৰ মাত্ৰ 1 ৰ বাহিৰে সাধাৰণ উৎপাদক নাই, গতিকে সিহঁতৰ ল.সা.গু. সংখ্যা দুটাৰ পূৰণফলেই। আন বিকল্প সিহঁতৰ যোগফল আৰু 1 সেই মান নহয়, গতিকে উত্তৰটো সিহঁতৰ গুণফল।"
     }
   },
   {
@@ -385,8 +385,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Subtracting 3 gives 40, 88 and 180; their HCF is 4.",
-      "as": "3 বিয়োগ কৰিলে 40, 88 আৰু 180 পোৱা যায়; সিহঁতৰ গ.সা.উ. 4।"
+      "en": "Subtracting the remainder from each number gives 40, 88 and 180, and their HCF is 4, so 4 leaves remainder 3 in each case. The other options, 3 and 8, are not that value, so the answer is 4.",
+      "as": "প্ৰতিটো সংখ্যাৰ পৰা ভাগশেষ বিয়োগ কৰিলে 40, 88 আৰু 180 পোৱা যায়, আৰু সিহঁতৰ হ.সা.গু. 4, গতিকে 4 এ প্ৰতিটোৰ পৰা 3 ভাগশেষ ৰাখে। আন বিকল্প 3 আৰু 8 সেই মান নহয়, গতিকে উত্তৰটো 4।"
     }
   },
   {
@@ -401,22 +401,22 @@
         "as": "5"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "35",
+        "as": "35"
       },
       {
         "en": "70",
         "as": "70"
       },
       {
-        "en": "35",
-        "as": "35"
+        "en": "7",
+        "as": "7"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Differences 70, 175 and 105 have HCF 35.",
-      "as": "পাৰ্থক্য 70, 175 আৰু 105 ৰ গ.সা.উ. 35।"
+      "en": "The differences are 132 - 62 = 70, 237 - 62 = 175 and 237 - 132 = 105, and the HCF of 70, 105 and 175 is 35. The other options, 5 and 7, are not that value, so the answer is 35.",
+      "as": "পাৰ্থক্যবোৰ 132 - 62 = 70, 237 - 62 = 175 আৰু 237 - 132 = 105, আৰু 70, 105, 175 ৰ হ.সা.গু. 35। আন বিকল্প 5 আৰু 7 সেই মান নহয়, গতিকে উত্তৰটো 35।"
     }
   },
   {
@@ -435,18 +435,18 @@
         "as": "180"
       },
       {
-        "en": "195",
-        "as": "195"
-      },
-      {
         "en": "185",
         "as": "185"
+      },
+      {
+        "en": "195",
+        "as": "195"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "LCM of 12, 15, 18 = 180; add 5 to get 185.",
-      "as": "12, 15, 18 ৰ ল.সা.গু. = 180; 5 যোগ কৰিলে 185।"
+      "en": "The LCM of 12, 15 and 18 is 180, and adding the remainder 5 gives 180 + 5 = 185. The other options, 175 and 180, are not that value, so the answer is 185.",
+      "as": "12, 15 আৰু 18 ৰ ল.সা.গু. 180, আৰু ভাগশেষ 5 যোগ কৰিলে 180 + 5 = 185। আন বিকল্প 175 আৰু 180 সেই মান নহয়, গতিকে উত্তৰটো 185।"
     }
   },
   {
@@ -457,8 +457,8 @@
     },
     "options": [
       {
-        "en": "25",
-        "as": "25"
+        "en": "49",
+        "as": "49"
       },
       {
         "en": "24",
@@ -469,14 +469,14 @@
         "as": "23"
       },
       {
-        "en": "49",
-        "as": "49"
+        "en": "25",
+        "as": "25"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "LCM of 6, 8, 12 = 24; add 1 to get 25.",
-      "as": "6, 8, 12 ৰ ল.সা.গু. = 24; 1 যোগ কৰিলে 25।"
+      "en": "The LCM of 6, 8 and 12 is 24, and adding the remainder 1 gives 24 + 1 = 25. The other options, 24 and 23, are not that value, so the answer is 25.",
+      "as": "6, 8 আৰু 12 ৰ ল.সা.গু. 24, আৰু ভাগশেষ 1 যোগ কৰিলে 24 + 1 = 25। আন বিকল্প 24 আৰু 23 সেই মান নহয়, গতিকে উত্তৰটো 25।"
     }
   },
   {
@@ -487,26 +487,26 @@
     },
     "options": [
       {
-        "en": "8:36 a.m.",
-        "as": "8:36 a.m."
+        "en": "8:24 a.m.",
+        "as": "8:24 (পূৰ্বাহ্ন)"
       },
       {
-        "en": "8:24 a.m.",
-        "as": "8:24 a.m."
+        "en": "8:36 a.m.",
+        "as": "8:36 (পূৰ্বাহ্ন)"
       },
       {
         "en": "8:48 a.m.",
-        "as": "8:48 a.m."
+        "as": "8:48 (পূৰ্বাহ্ন)"
       },
       {
         "en": "9:00 a.m.",
-        "as": "9:00 a.m."
+        "as": "9:00 (পূৰ্বাহ্ন)"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "LCM of 6, 8 and 12 is 24 minutes.",
-      "as": "6, 8 আৰু 12 ৰ ল.সা.গু. 24 মিনিট।"
+      "en": "The bells meet after the LCM of 6, 8 and 12 minutes, which is 24, and 8:00 a.m. plus 24 minutes is 8:24 a.m. The other options, 8:36 a.m. and 8:48 a.m., are not that value, so the answer is 8:24 a.m..",
+      "as": "ঘণ্টাবোৰ 6, 8 আৰু 12 ৰ ল.সা.গু. মানত মিলে, যি 24, আৰু পূৰ্বাহ্ন 8:00 ত 24 মিনিট যোগ কৰিলে পূৰ্বাহ্ন 8:24। আন বিকল্প 8:36 (পূৰ্বাহ্ন) আৰু 8:48 (পূৰ্বাহ্ন) সেই মান নহয়, গতিকে উত্তৰটো 8:24 (পূৰ্বাহ্ন)।"
     }
   },
   {
@@ -521,22 +521,22 @@
         "as": "18 মিনিট"
       },
       {
-        "en": "24 minutes",
-        "as": "24 মিনিট"
-      },
-      {
         "en": "36 minutes",
         "as": "36 মিনিট"
+      },
+      {
+        "en": "24 minutes",
+        "as": "24 মিনিট"
       },
       {
         "en": "72 minutes",
         "as": "72 মিনিট"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "LCM of 9 and 12 is 36 minutes.",
-      "as": "9 আৰু 12 ৰ ল.সা.গু. 36 মিনিট।"
+      "en": "They meet again after the LCM of 9 and 12 minutes, which is 36, so the interval is 36 minutes. The other options, 18 minutes and 24 minutes, are not that value, so the answer is 36 minutes.",
+      "as": "সিহঁত 9 আৰু 12 মিনিটৰ ল.সা.গু.ৰ পিছত আকৌ মিলে, যি 36, গতিকে ব্যৱধান 36 মিনিট। আন বিকল্প 18 মিনিট আৰু 24 মিনিট সেই মান নহয়, গতিকে উত্তৰটো 36 মিনিট।"
     }
   },
   {
@@ -551,22 +551,22 @@
         "as": "0.03"
       },
       {
-        "en": "0.3",
-        "as": "0.3"
-      },
-      {
         "en": "0.1",
         "as": "0.1"
+      },
+      {
+        "en": "0.3",
+        "as": "0.3"
       },
       {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Write as 6/10 and 9/10; the HCF is 3/10 = 0.3.",
-      "as": "6/10 আৰু 9/10 হিচাপে লিখিলে গ.সা.উ. 3/10 = 0.3।"
+      "en": "0.6 = 6 tenths and 0.9 = 9 tenths, so the HCF is the HCF of 6 and 9 over 10, which is 3 / 10 = 0.3. The other options, 0.03 and 0.1, are not that value, so the answer is 0.3.",
+      "as": "0.6 = 6 দশমাংশ আৰু 0.9 = 9 দশমাংশ, গতিকে হ.সা.গু. 6 আৰু 9 ৰ হ.সা.গু. ভাগ 10, যি 3 / 10 = 0.3। আন বিকল্প 0.03 আৰু 0.1 সেই মান নহয়, গতিকে উত্তৰটো 0.3।"
     }
   },
   {
@@ -581,22 +581,22 @@
         "as": "30"
       },
       {
-        "en": "1080",
-        "as": "1080"
+        "en": "186",
+        "as": "186"
       },
       {
         "en": "900",
         "as": "900"
       },
       {
-        "en": "186",
-        "as": "186"
+        "en": "1080",
+        "as": "1080"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Product = HCF x LCM = 6 x 180 = 1080.",
-      "as": "গুণফল = গ.সা.উ. x ল.সা.গু. = 6 x 180 = 1080।"
+      "en": "The product of two numbers is HCF x LCM = 6 x 180 = 1080. The other options, 30 and 900, are not that value, so the answer is 1080.",
+      "as": "দুটা সংখ্যাৰ পূৰণফল হ.সা.গু. x ল.সা.গু. = 6 x 180 = 1080। আন বিকল্প 30 আৰু 900 সেই মান নহয়, গতিকে উত্তৰটো 1080।"
     }
   },
   {
@@ -607,12 +607,12 @@
     },
     "options": [
       {
-        "en": "6",
-        "as": "6"
-      },
-      {
         "en": "36",
         "as": "36"
+      },
+      {
+        "en": "6",
+        "as": "6"
       },
       {
         "en": "72",
@@ -623,10 +623,10 @@
         "as": "216"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "LCM = product / HCF = 216 / 6 = 36.",
-      "as": "ল.সা.গু. = গুণফল / গ.সা.উ. = 216 / 6 = 36।"
+      "en": "The product of two numbers is HCF x LCM, so the LCM is 216 / 6 = 36. The other options, 6 and 72, are not that value, so the answer is 36.",
+      "as": "দুটা সংখ্যাৰ পূৰণফল হ.সা.গু. x ল.সা.গু., গতিকে ল.সা.গু. = 216 / 6 = 36। আন বিকল্প 6 আৰু 72 সেই মান নহয়, গতিকে উত্তৰটো 36।"
     }
   },
   {
@@ -641,22 +641,22 @@
         "as": "60"
       },
       {
-        "en": "120",
-        "as": "120"
+        "en": "900",
+        "as": "900"
       },
       {
         "en": "3600",
         "as": "3600"
       },
       {
-        "en": "900",
-        "as": "900"
+        "en": "120",
+        "as": "120"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "LCM = 60 = 2^2 x 3 x 5; multiply by 15 to make a square, giving 900.",
-      "as": "ল.সা.গু. = 60 = 2^2 x 3 x 5; 15 ৰে পূৰণ কৰিলে 900।"
+      "en": "The LCM of 4, 6 and 10 is 60 = 2 x 2 x 3 x 5, and a square needs every prime in pairs, so 2 x 2 x 3 x 3 x 5 x 5 = 900. The other options, 60 and 120, are not that value, so the answer is 900.",
+      "as": "4, 6 আৰু 10 ৰ ল.সা.গু. 60 = 2 x 2 x 3 x 5, আৰু বৰ্গ সংখ্যাত প্ৰতিটো মৌলিক ৰাশি যোৰাকৈ লাগে, গতিকে 2 x 2 x 3 x 3 x 5 x 5 = 900। আন বিকল্প 60 আৰু 120 সেই মান নহয়, গতিকে উত্তৰটো 900।"
     }
   },
   {
@@ -675,18 +675,18 @@
         "as": "225"
       },
       {
-        "en": "1800",
-        "as": "1800"
-      },
-      {
         "en": "900",
         "as": "900"
+      },
+      {
+        "en": "1800",
+        "as": "1800"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "LCM = 90 = 2 x 3^2 x 5; multiply by 2 x 5 = 10, giving 900.",
-      "as": "ল.সা.গু. = 90 = 2 x 3^2 x 5; 2 x 5 = 10 ৰে পূৰণ কৰিলে 900।"
+      "en": "The LCM of 6, 9 and 15 is 90 = 2 x 3 x 3 x 5, so the smallest square is 2 x 2 x 3 x 3 x 5 x 5 = 900. The other options, 90 and 225, are not that value, so the answer is 900.",
+      "as": "6, 9 আৰু 15 ৰ ল.সা.গু. 90 = 2 x 3 x 3 x 5, গতিকে আটাইতকৈ সৰু বৰ্গ 2 x 2 x 3 x 3 x 5 x 5 = 900। আন বিকল্প 90 আৰু 225 সেই মান নহয়, গতিকে উত্তৰটো 900।"
     }
   },
   {
@@ -715,8 +715,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "9999 ÷ 15 leaves remainder 9, so 9999 - 9 = 9990.",
-      "as": "9999 ÷ 15 ৰ ভাগশেষ 9, গতিকে 9999 - 9 = 9990।"
+      "en": "9999 / 15 leaves a remainder, and 15 x 666 = 9990, which is the greatest four-digit multiple of 15. The other options, 9985 and 9999, are not that value, so the answer is 9990.",
+      "as": "9999 / 15 ত ভাগশেষ থাকে, আৰু 15 x 666 = 9990, যি 15 ৰ আটাইতকৈ ডাঙৰ চাৰি অংকৰ গুণিতক। আন বিকল্প 9985 আৰু 9999 সেই মান নহয়, গতিকে উত্তৰটো 9990।"
     }
   },
   {
@@ -727,26 +727,26 @@
     },
     "options": [
       {
-        "en": "99988",
-        "as": "99988"
+        "en": "99996",
+        "as": "99996"
       },
       {
         "en": "99984",
         "as": "99984"
       },
       {
-        "en": "99996",
-        "as": "99996"
+        "en": "99988",
+        "as": "99988"
       },
       {
         "en": "99990",
         "as": "99990"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "99999 ÷ 12 leaves remainder 3, so 99999 - 3 = 99996.",
-      "as": "99999 ÷ 12 ৰ ভাগশেষ 3, গতিকে 99999 - 3 = 99996।"
+      "en": "12 x 8333 = 99996, and 12 x 8334 = 100008 is already five digits plus one, so 99996 is the answer. The other options, 99988 and 99984, are not that value, so the answer is 99996.",
+      "as": "12 x 8333 = 99996, আৰু 12 x 8334 = 100008 ষ্ট অতিৰিক্ত, গতিকে 99996 উত্তৰ। আন বিকল্প 99988 আৰু 99984 সেই মান নহয়, গতিকে উত্তৰটো 99996।"
     }
   },
   {
@@ -757,12 +757,12 @@
     },
     "options": [
       {
-        "en": "1008",
-        "as": "1008"
-      },
-      {
         "en": "1000",
         "as": "1000"
+      },
+      {
+        "en": "1008",
+        "as": "1008"
       },
       {
         "en": "1010",
@@ -773,10 +773,10 @@
         "as": "1080"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "1000 ÷ 18 leaves remainder 10, so 1000 + 8 = 1008.",
-      "as": "1000 ÷ 18 ৰ ভাগশেষ 10, গতিকে 1000 + 8 = 1008।"
+      "en": "18 x 56 = 1008, and 18 x 55 = 990 is only three digits, so 1008 is the least four-digit multiple of 18. The other options, 1000 and 1010, are not that value, so the answer is 1008.",
+      "as": "18 x 56 = 1008, আৰু 18 x 55 = 990 মাত্ৰ তিনি অংকৰ, গতিকে 1008 হ’ল 18 ৰ আটাইতকৈ সৰু চাৰি অংকৰ গুণিতক। আন বিকল্প 1000 আৰু 1010 সেই মান নহয়, গতিকে উত্তৰটো 1008।"
     }
   },
   {
@@ -795,18 +795,18 @@
         "as": "1 : 12"
       },
       {
-        "en": "2 : 3",
-        "as": "2 : 3"
-      },
-      {
         "en": "1 : 6",
         "as": "1 : 6"
+      },
+      {
+        "en": "2 : 3",
+        "as": "2 : 3"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "HCF = 12 and LCM = 72, so 12 : 72 = 1 : 6.",
-      "as": "গ.সা.উ. = 12 আৰু ল.সা.গু. = 72, গতিকে 12 : 72 = 1 : 6।"
+      "en": "The HCF of 24 and 36 is 12 and the LCM is 72, so the ratio is 12 : 72, which reduces to 1 : 6. The other options, 3 : 2 and 1 : 12, are not that value, so the answer is 1 : 6.",
+      "as": "24 আৰু 36 ৰ হ.সা.গু. 12 আৰু ল.সা.গু. 72, গতিকে অনুপাত 12 : 72, যি 1 : 6 লৈ হ্ৰাস পায়। আন বিকল্প 3 : 2 আৰু 1 : 12 সেই মান নহয়, গতিকে উত্তৰটো 1 : 6।"
     }
   },
   {
@@ -825,18 +825,18 @@
         "as": "3"
       },
       {
-        "en": "6",
-        "as": "6"
-      },
-      {
         "en": "12",
         "as": "12"
+      },
+      {
+        "en": "6",
+        "as": "6"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "12 = 2^2x3, 18 = 2x3^2, 24 = 2^3x3, so HCF = 2x3 = 6.",
-      "as": "12 = 2^2x3, 18 = 2x3^2, 24 = 2^3x3, গতিকে গ.সা.উ. = 6।"
+      "en": "The divisors common to 12 and 18 and 24 are 1, 2, 3, 6, and the greatest of them is 6. The other options, 2 and 3, are not that value, so the answer is 6.",
+      "as": "12 and 18 and 24 ৰ সাধাৰণ উৎপাদকবোৰ 1, 2, 3, 6, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 6। আন বিকল্প 2 আৰু 3 সেই মান নহয়, গতিকে উত্তৰটো 6।"
     }
   },
   {
@@ -865,8 +865,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "LCM = 2 x 3 x 5 = 30.",
-      "as": "ল.সা.গু. = 2 x 3 x 5 = 30।"
+      "en": "The prime factorisations are 5 = 5 and 10 = 2 x 5 and 15 = 3 x 5, so the LCM takes each prime the most times it appears, giving 2 x 3 x 5 = 30. The other options, 15 and 45, are not that value, so the answer is 30.",
+      "as": "মৌলিক উৎপাদক: 5 = 5 and 10 = 2 x 5 and 15 = 3 x 5, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2 x 3 x 5 = 30। আন বিকল্প 15 আৰু 45 সেই মান নহয়, গতিকে উত্তৰটো 30।"
     }
   },
   {
@@ -881,22 +881,22 @@
         "as": "16"
       },
       {
-        "en": "64",
-        "as": "64"
+        "en": "32",
+        "as": "32"
       },
       {
         "en": "48",
         "as": "48"
       },
       {
-        "en": "32",
-        "as": "32"
+        "en": "64",
+        "as": "64"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Other = 8 x 96 / 24 = 32.",
-      "as": "আনটো = 8 x 96 / 24 = 32।"
+      "en": "The other number is HCF x LCM / the known number = (8 x 96) / 24 = 768 / 24 = 32. The other options, 16 and 64, are not that value, so the answer is 32.",
+      "as": "আন সংখ্যাটো হ.সা.গু. x ল.সা.গু. / জনা সংখ্যা = (8 x 96) / 24 = 768 / 24 = 32। আন বিকল্প 16 আৰু 64 সেই মান নহয়, গতিকে উত্তৰটো 32।"
     }
   },
   {
@@ -925,8 +925,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "240 and 1024 have HCF 16.",
-      "as": "240 আৰু 1024 ৰ গ.সা.উ. 16।"
+      "en": "Subtracting the remainder 5 leaves 240 and 1024, and the HCF of 240 and 1024 is 16. The other options, 4 and 8, are not that value, so the answer is 16.",
+      "as": "ভাগশেষ 5 বিয়োগ কৰিলে 240 আৰু 1024 থাকে, আৰু 240 আৰু 1024 ৰ হ.সা.গু. 16। আন বিকল্প 4 আৰু 8 সেই মান নহয়, গতিকে উত্তৰটো 16।"
     }
   },
   {
@@ -955,8 +955,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "LCM of 12, 15 and 20 is 60.",
-      "as": "12, 15 আৰু 20 ৰ ল.সা.গু. 60।"
+      "en": "The prime factorisations are 12 = 2^2 x 3 and 15 = 3 x 5 and 20 = 2^2 x 5, so the LCM takes each prime the most times it appears, giving 2^2 x 3 x 5 = 60. The other options, 30 and 180, are not that value, so the answer is 60.",
+      "as": "মৌলিক উৎপাদক: 12 = 2^2 x 3 and 15 = 3 x 5 and 20 = 2^2 x 5, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^2 x 3 x 5 = 60। আন বিকল্প 30 আৰু 180 সেই মান নহয়, গতিকে উত্তৰটো 60।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "84 = 2^2x3x7 and 126 = 2x3^2x7, so the HCF is 2x3x7 = 42.",
-      "as": "84 = 2^2x3x7 আৰু 126 = 2x3^2x7, গতিকে গ.সা.উ. = 42।"
+      "en": "The divisors common to 84 and 126 are 1, 2, 3, 6, 7, 14, 21, 42, and the greatest of them is 42. The other options, 21 and 14, are not that value, so the answer is 42.",
+      "as": "84 and 126 ৰ সাধাৰণ উৎপাদকবোৰ 1, 2, 3, 6, 7, 14, 21, 42, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 42। আন বিকল্প 21 আৰু 14 সেই মান নহয়, গতিকে উত্তৰটো 42।"
     }
   },
   {
@@ -1001,22 +1001,22 @@
         "as": "40"
       },
       {
-        "en": "160",
-        "as": "160"
-      },
-      {
         "en": "80",
         "as": "80"
+      },
+      {
+        "en": "160",
+        "as": "160"
       },
       {
         "en": "320",
         "as": "320"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "16 = 2^4 and 20 = 2^2 x 5, so LCM = 2^4 x 5 = 80.",
-      "as": "16 = 2^4 আৰু 20 = 2^2 x 5, গতিকে ল.সা.গু. = 80।"
+      "en": "The prime factorisations are 16 = 2^4 and 20 = 2^2 x 5, so the LCM takes each prime the most times it appears, giving 2^4 x 5 = 80. The other options, 40 and 160, are not that value, so the answer is 80.",
+      "as": "মৌলিক উৎপাদক: 16 = 2^4 and 20 = 2^2 x 5, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^4 x 5 = 80। আন বিকল্প 40 আৰু 160 সেই মান নহয়, গতিকে উত্তৰটো 80।"
     }
   },
   {
@@ -1045,8 +1045,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "96 = 2^5 x 3 and 144 = 2^4 x 3^2, so HCF = 2^4 x 3 = 48.",
-      "as": "96 = 2^5 x 3 আৰু 144 = 2^4 x 3^2, গতিকে গ.সা.উ. = 48।"
+      "en": "The divisors common to 96 and 144 are 1, 2, 3, 4, 6, 8, 12, 16, 24, 48, and the greatest of them is 48. The other options, 12 and 24, are not that value, so the answer is 48.",
+      "as": "96 and 144 ৰ সাধাৰণ উৎপাদকবোৰ 1, 2, 3, 4, 6, 8, 12, 16, 24, 48, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 48। আন বিকল্প 12 আৰু 24 সেই মান নহয়, গতিকে উত্তৰটো 48।"
     }
   },
   {
@@ -1065,18 +1065,18 @@
         "as": "35"
       },
       {
-        "en": "105",
-        "as": "105"
-      },
-      {
         "en": "210",
         "as": "210"
+      },
+      {
+        "en": "105",
+        "as": "105"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "All three are prime, so LCM = 105.",
-      "as": "তিনিওটা মৌলিক, গতিকে ল.সা.গু. = 105।"
+      "en": "The prime factorisations are 3 = 3 and 5 = 5 and 7 = 7, so the LCM takes each prime the most times it appears, giving 3 x 5 x 7 = 105. The other options, 15 and 35, are not that value, so the answer is 105.",
+      "as": "মৌলিক উৎপাদক: 3 = 3 and 5 = 5 and 7 = 7, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 3 x 5 x 7 = 105। আন বিকল্প 15 আৰু 35 সেই মান নহয়, গতিকে উত্তৰটো 105।"
     }
   },
   {
@@ -1087,8 +1087,8 @@
     },
     "options": [
       {
-        "en": "prime numbers",
-        "as": "মৌলিক সংখ্যা"
+        "en": "co-prime numbers",
+        "as": "সহ-মৌলিক সংখ্যা"
       },
       {
         "en": "composite numbers",
@@ -1099,14 +1099,14 @@
         "as": "যমজ মৌলিক"
       },
       {
-        "en": "co-prime numbers",
-        "as": "সহ-মৌলিক সংখ্যা"
+        "en": "prime numbers",
+        "as": "মৌলিক সংখ্যা"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Numbers whose only common factor is 1 are co-prime.",
-      "as": "যিবোৰ সংখ্যাৰ একমাত্ৰ সাধাৰণ উৎপাদক 1, সেইবোৰ সহ-মৌলিক।"
+      "en": "When the highest common factor of two numbers is 1, the numbers have no common factor and are called co-prime. The other options, prime numbers and composite numbers, are not that value, so the answer is co-prime numbers.",
+      "as": "দুটা সংখ্যাৰ হ.সা.গু. 1 হ’লে সিহঁতৰ সাধাৰণ উৎপাদক নাথাকে আৰু সিহঁতক সহ-মৌলিক সংখ্যা বোলে। আন বিকল্প মৌলিক সংখ্যা আৰু যৌগিক সংখ্যা সেই মান নহয়, গতিকে উত্তৰটো সহ-মৌলিক সংখ্যা।"
     }
   },
   {
@@ -1117,12 +1117,12 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
-      },
-      {
         "en": "9",
         "as": "9"
+      },
+      {
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "10",
@@ -1133,10 +1133,10 @@
         "as": "11"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "1001 = 11 x 91, so add 1.",
-      "as": "1001 = 11 x 91, গতিকে 1 যোগ কৰিব লাগে।"
+      "en": "1000 / 11 leaves a remainder of 10, so the next multiple 11 x 91 = 1001 is 1 more than 1000. The other options, 9 and 10, are not that value, so the answer is 1.",
+      "as": "1000 / 11 ত 10 ভাগশেষ থাকে, গতিকে পৰৱৰ্তী গুণিতক 11 x 91 = 1001 1000 তকৈ 1 বেছি। আন বিকল্প 9 আৰু 10 সেই মান নহয়, গতিকে উত্তৰটো 1।"
     }
   },
   {
@@ -1147,26 +1147,26 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The common factors are 1, 2, 3 and 6, so there are 4.",
-      "as": "সাধাৰণ উৎপাদকবোৰ 1, 2, 3 আৰু 6, গতিকে মুঠ 4।"
+      "en": "The common factors of 18 and 24 are the divisors of their HCF 6, namely 1, 2, 3 and 6, which is four factors. The other options, 3 and 2, are not that value, so the answer is 4.",
+      "as": "18 আৰু 24 ৰ সাধাৰণ উৎপাদক হ’ল সিহঁতৰ হ.সা.গু. 6 ৰ উৎপাদক, অৰ্থাৎ 1, 2, 3 আৰু 6, মুঠ চাৰিটা। আন বিকল্প 3 আৰু 2 সেই মান নহয়, গতিকে উত্তৰটো 4।"
     }
   },
   {
@@ -1195,8 +1195,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "All are multiples of 7 and 7 is prime.",
-      "as": "সকলো 7 ৰ গুণিতক আৰু 7 মৌলিক।"
+      "en": "The divisors common to 7 and 14 and 21 are 1, 7, and the greatest of them is 7. The other options, 1 and 21, are not that value, so the answer is 7.",
+      "as": "7 and 14 and 21 ৰ সাধাৰণ উৎপাদকবোৰ 1, 7, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 7। আন বিকল্প 1 আৰু 21 সেই মান নহয়, গতিকে উত্তৰটো 7।"
     }
   },
   {
@@ -1207,12 +1207,12 @@
     },
     "options": [
       {
-        "en": "12",
-        "as": "12"
-      },
-      {
         "en": "24",
         "as": "24"
+      },
+      {
+        "en": "12",
+        "as": "12"
       },
       {
         "en": "48",
@@ -1223,10 +1223,10 @@
         "as": "96"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "LCM = 2^3 x 3 = 24.",
-      "as": "ল.সা.গু. = 2^3 x 3 = 24।"
+      "en": "The prime factorisations are 2 = 2 and 4 = 2^2 and 6 = 2 x 3 and 8 = 2^3, so the LCM takes each prime the most times it appears, giving 2^3 x 3 = 24. The other options, 12 and 48, are not that value, so the answer is 24.",
+      "as": "মৌলিক উৎপাদক: 2 = 2 and 4 = 2^2 and 6 = 2 x 3 and 8 = 2^3, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^3 x 3 = 24। আন বিকল্প 12 আৰু 48 সেই মান নহয়, গতিকে উত্তৰটো 24।"
     }
   },
   {
@@ -1241,22 +1241,22 @@
         "as": "3"
       },
       {
-        "en": "121",
-        "as": "121"
+        "en": "11",
+        "as": "11"
       },
       {
         "en": "33",
         "as": "33"
       },
       {
-        "en": "11",
-        "as": "11"
+        "en": "121",
+        "as": "121"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "121 = 11^2 and 33 = 3 x 11, so HCF = 11.",
-      "as": "121 = 11^2 আৰু 33 = 3 x 11, গতিকে গ.সা.উ. = 11।"
+      "en": "The divisors common to 121 and 33 are 1, 11, and the greatest of them is 11. The other options, 3 and 121, are not that value, so the answer is 11.",
+      "as": "121 and 33 ৰ সাধাৰণ উৎপাদকবোৰ 1, 11, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 11। আন বিকল্প 3 আৰু 121 সেই মান নহয়, গতিকে উত্তৰটো 11।"
     }
   },
   {
@@ -1271,22 +1271,22 @@
         "as": "4"
       },
       {
-        "en": "24",
-        "as": "24"
-      },
-      {
         "en": "48",
         "as": "48"
+      },
+      {
+        "en": "24",
+        "as": "24"
       },
       {
         "en": "96",
         "as": "96"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "LCM of 8 and 12 is 24.",
-      "as": "8 আৰু 12 ৰ ল.সা.গু. 24।"
+      "en": "The prime factorisations are 8 = 2^3 and 12 = 2^2 x 3, so the LCM takes each prime the most times it appears, giving 2^3 x 3 = 24. The other options, 4 and 48, are not that value, so the answer is 24.",
+      "as": "মৌলিক উৎপাদক: 8 = 2^3 and 12 = 2^2 x 3, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^3 x 3 = 24। আন বিকল্প 4 আৰু 48 সেই মান নহয়, গতিকে উত্তৰটো 24।"
     }
   },
   {
@@ -1305,18 +1305,18 @@
         "as": "0.006"
       },
       {
-        "en": "0.06",
-        "as": "0.06"
-      },
-      {
         "en": "6",
         "as": "6"
+      },
+      {
+        "en": "0.06",
+        "as": "0.06"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Write as 12/100 and 18/100; HCF is 6/100 = 0.06.",
-      "as": "12/100 আৰু 18/100 হিচাপে লিখিলে গ.সা.উ. 6/100 = 0.06।"
+      "en": "0.12 = 12 hundredths and 0.18 = 18 hundredths, so the HCF is the HCF of 12 and 18 over 100, which is 6 / 100 = 0.06. The other options, 0.6 and 0.006, are not that value, so the answer is 0.06.",
+      "as": "0.12 = 12 শতাংশ আৰু 0.18 = 18 শতাংশ, গতিকে হ.সা.গু. 12 আৰু 18 ৰ হ.সা.গু. ভাগ 100, যি 6 / 100 = 0.06। আন বিকল্প 0.6 আৰু 0.006 সেই মান নহয়, গতিকে উত্তৰটো 0.06।"
     }
   },
   {
@@ -1345,8 +1345,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "4 is a factor of 12, so every multiple of 12 is a multiple of 4.",
-      "as": "4 হৈছে 12 ৰ উৎপাদক, গতিকে 12 ৰ প্ৰতিটো গুণিতক 4 ৰ গুণিতক।"
+      "en": "Every multiple of 12 is 12 x k = 4 x (3k), so it is always a multiple of 4, while 5, 9 and 7 do not divide 12. The other options, 7 and 9, are not that value, so the answer is 4.",
+      "as": "12 ৰ প্ৰতিটো গুণিতক 12 x k = 4 x (3k), গতিকে সেয়া সদায় 4 ৰ গুণিতক, কিন্তু 5, 9 আৰু 7 এ 12 ক নাভাগে। আন বিকল্প 7 আৰু 9 সেই মান নহয়, গতিকে উত্তৰটো 4।"
     }
   },
   {
@@ -1361,22 +1361,22 @@
         "as": "100"
       },
       {
-        "en": "400",
-        "as": "400"
-      },
-      {
         "en": "200",
         "as": "200"
+      },
+      {
+        "en": "400",
+        "as": "400"
       },
       {
         "en": "1000",
         "as": "1000"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "25 = 5^2 and 40 = 2^3 x 5, so LCM = 2^3 x 5^2 = 200.",
-      "as": "25 = 5^2 আৰু 40 = 2^3 x 5, গতিকে ল.সা.গু. = 200।"
+      "en": "The prime factorisations are 25 = 5^2 and 40 = 2^3 x 5, so the LCM takes each prime the most times it appears, giving 2^3 x 5^2 = 200. The other options, 100 and 400, are not that value, so the answer is 200.",
+      "as": "মৌলিক উৎপাদক: 25 = 5^2 and 40 = 2^3 x 5, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^3 x 5^2 = 200। আন বিকল্প 100 আৰু 400 সেই মান নহয়, গতিকে উত্তৰটো 200।"
     }
   },
   {
@@ -1387,26 +1387,26 @@
     },
     "options": [
       {
-        "en": "9",
-        "as": "9"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "6",
         "as": "6"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "18",
         "as": "18"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "18 = 2x3^2, 27 = 3^3, 36 = 2^2x3^2, so HCF = 3^2 = 9.",
-      "as": "18 = 2x3^2, 27 = 3^3, 36 = 2^2x3^2, গতিকে গ.সা.উ. = 9।"
+      "en": "The divisors common to 18 and 27 and 36 are 1, 3, 9, and the greatest of them is 9. The other options, 6 and 3, are not that value, so the answer is 9.",
+      "as": "18 and 27 and 36 ৰ সাধাৰণ উৎপাদকবোৰ 1, 3, 9, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 9। আন বিকল্প 6 আৰু 3 সেই মান নহয়, গতিকে উত্তৰটো 9।"
     }
   },
   {
@@ -1435,8 +1435,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "6 = 2x3 and 15 = 3x5, so LCM = 2x3x5 = 30.",
-      "as": "6 = 2x3 আৰু 15 = 3x5, গতিকে ল.সা.গু. = 30।"
+      "en": "The prime factorisations are 6 = 2 x 3 and 15 = 3 x 5, so the LCM takes each prime the most times it appears, giving 2 x 3 x 5 = 30. The other options, 3 and 90, are not that value, so the answer is 30.",
+      "as": "মৌলিক উৎপাদক: 6 = 2 x 3 and 15 = 3 x 5, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2 x 3 x 5 = 30। আন বিকল্প 3 আৰু 90 সেই মান নহয়, গতিকে উত্তৰটো 30।"
     }
   },
   {
@@ -1465,8 +1465,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "HCF = 4 and LCM = 24, and 24 / 4 = 6.",
-      "as": "গ.সা.উ. = 4 আৰু ল.সা.গু. = 24, আৰু 24 / 4 = 6।"
+      "en": "The HCF of 8 and 12 is 4 and the LCM is 24, and 24 / 4 = 6, so the HCF fits six times in the LCM. The other options, 4 and 3, are not that value, so the answer is 6.",
+      "as": "8 আৰু 12 ৰ হ.সা.গু. 4 আৰু ল.সা.গু. 24, আৰু 24 / 4 = 6, গতিকে হ.সা.গু. ল.সা.গু.ত ছয়বাৰ সোমায়। আন বিকল্প 4 আৰু 3 সেই মান নহয়, গতিকে উত্তৰটো 6।"
     }
   },
   {
@@ -1481,22 +1481,22 @@
         "as": "45"
       },
       {
-        "en": "9",
-        "as": "9"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "15",
         "as": "15"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "25 = 5^2 and 45 = 3^2 x 5, so the HCF is 5.",
-      "as": "25 = 5^2 আৰু 45 = 3^2 x 5, গতিকে গ.সা.উ. = 5।"
+      "en": "The divisors common to 25 and 45 are 1, 5, and the greatest of them is 5. The other options, 45 and 9, are not that value, so the answer is 5.",
+      "as": "25 and 45 ৰ সাধাৰণ উৎপাদকবোৰ 1, 5, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 5। আন বিকল্প 45 আৰু 9 সেই মান নহয়, গতিকে উত্তৰটো 5।"
     }
   },
   {
@@ -1511,22 +1511,22 @@
         "as": "11"
       },
       {
-        "en": "22",
-        "as": "22"
-      },
-      {
         "en": "33",
         "as": "33"
+      },
+      {
+        "en": "22",
+        "as": "22"
       },
       {
         "en": "242",
         "as": "242"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "22 is a multiple of 11, so the LCM is 22.",
-      "as": "22 হৈছে 11 ৰ গুণিতক, গতিকে ল.সা.গু. 22।"
+      "en": "The prime factorisations are 11 = 11 and 22 = 2 x 11, so the LCM takes each prime the most times it appears, giving 2 x 11 = 22. The other options, 11 and 33, are not that value, so the answer is 22.",
+      "as": "মৌলিক উৎপাদক: 11 = 11 and 22 = 2 x 11, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2 x 11 = 22। আন বিকল্প 11 আৰু 33 সেই মান নহয়, গতিকে উত্তৰটো 22।"
     }
   },
   {
@@ -1541,42 +1541,12 @@
         "as": "15"
       },
       {
-        "en": "30",
-        "as": "30"
+        "en": "18",
+        "as": "18"
       },
       {
         "en": "24",
         "as": "24"
-      },
-      {
-        "en": "18",
-        "as": "18"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Other = 6 x 60 / 12 = 30.",
-      "as": "আনটো = 6 x 60 / 12 = 30।"
-    }
-  },
-  {
-    "id": "lcm-hcf-053",
-    "q": {
-      "en": "The smallest number that is divisible by 5, 10 and 15 is —",
-      "as": "5, 10 আৰু 15 ৰে বিভাজ্য আটাইতকৈ সৰু সংখ্যা —"
-    },
-    "options": [
-      {
-        "en": "15",
-        "as": "15"
-      },
-      {
-        "en": "150",
-        "as": "150"
-      },
-      {
-        "en": "45",
-        "as": "45"
       },
       {
         "en": "30",
@@ -1585,8 +1555,38 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "LCM of 5, 10 and 15 is 30.",
-      "as": "5, 10 আৰু 15 ৰ ল.সা.গু. 30।"
+      "en": "The other number is HCF x LCM / the known number = (6 x 60) / 12 = 360 / 12 = 30. The other options, 15 and 24, are not that value, so the answer is 30.",
+      "as": "আন সংখ্যাটো হ.সা.গু. x ল.সা.গু. / জনা সংখ্যা = (6 x 60) / 12 = 360 / 12 = 30। আন বিকল্প 15 আৰু 24 সেই মান নহয়, গতিকে উত্তৰটো 30।"
+    }
+  },
+  {
+    "id": "lcm-hcf-053",
+    "q": {
+      "en": "The smallest number that is divisible by 9 and 15 is —",
+      "as": "9 আৰু 15 ৰে বিভাজ্য আটাইতকৈ সৰু সংখ্যা —"
+    },
+    "options": [
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "150",
+        "as": "150"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "30",
+        "as": "30"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The prime factorisations are 9 = 3^2 and 15 = 3 x 5, so the LCM takes each prime the most times it appears, giving 3^2 x 5 = 45. The other options, 15 and 150, are not that value, so the answer is 45.",
+      "as": "মৌলিক উৎপাদক: 9 = 3^2 and 15 = 3 x 5, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 3^2 x 5 = 45। আন বিকল্প 15 আৰু 150 সেই মান নহয়, গতিকে উত্তৰটো 45।"
     }
   },
   {
@@ -1597,12 +1597,12 @@
     },
     "options": [
       {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "32",
@@ -1613,10 +1613,10 @@
         "as": "40"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "64 = 2^6 and 80 = 2^4 x 5, so HCF = 2^4 = 16.",
-      "as": "64 = 2^6 আৰু 80 = 2^4 x 5, গতিকে গ.সা.উ. = 16।"
+      "en": "The divisors common to 64 and 80 are 1, 2, 4, 8, 16, and the greatest of them is 16. The other options, 8 and 32, are not that value, so the answer is 16.",
+      "as": "64 and 80 ৰ সাধাৰণ উৎপাদকবোৰ 1, 2, 4, 8, 16, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 16। আন বিকল্প 8 আৰু 32 সেই মান নহয়, গতিকে উত্তৰটো 16।"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "14 = 2x7 and 21 = 3x7, so LCM = 2x3x7 = 42.",
-      "as": "14 = 2x7 আৰু 21 = 3x7, গতিকে ল.সা.গু. = 42।"
+      "en": "The prime factorisations are 14 = 2 x 7 and 21 = 3 x 7, so the LCM takes each prime the most times it appears, giving 2 x 3 x 7 = 42. The other options, 7 and 84, are not that value, so the answer is 42.",
+      "as": "মৌলিক উৎপাদক: 14 = 2 x 7 and 21 = 3 x 7, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2 x 3 x 7 = 42। আন বিকল্প 7 আৰু 84 সেই মান নহয়, গতিকে উত্তৰটো 42।"
     }
   },
   {
@@ -1665,18 +1665,18 @@
         "as": "32"
       },
       {
-        "en": "48",
-        "as": "48"
-      },
-      {
         "en": "96",
         "as": "96"
+      },
+      {
+        "en": "48",
+        "as": "48"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "LCM of 8, 12 and 16 is 48.",
-      "as": "8, 12 আৰু 16 ৰ ল.সা.গু. 48।"
+      "en": "The prime factorisations are 8 = 2^3 and 12 = 2^2 x 3 and 16 = 2^4, so the LCM takes each prime the most times it appears, giving 2^4 x 3 = 48. The other options, 24 and 32, are not that value, so the answer is 48.",
+      "as": "মৌলিক উৎপাদক: 8 = 2^3 and 12 = 2^2 x 3 and 16 = 2^4, গতিকে ল.সা.গু. ত প্ৰতিটো মৌলিক সংখ্যা সৰ্বাধিক যিমানবাৰ আছে সিমানবাৰ লোৱা হয়, ফলাফল 2^4 x 3 = 48। আন বিকল্প 24 আৰু 32 সেই মান নহয়, গতিকে উত্তৰটো 48।"
     }
   },
   {
@@ -1687,8 +1687,8 @@
     },
     "options": [
       {
-        "en": "21",
-        "as": "21"
+        "en": "7",
+        "as": "7"
       },
       {
         "en": "11",
@@ -1699,14 +1699,14 @@
         "as": "14"
       },
       {
-        "en": "7",
-        "as": "7"
+        "en": "21",
+        "as": "21"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "105 = 3x5x7 and 154 = 2x7x11, so HCF = 7.",
-      "as": "105 = 3x5x7 আৰু 154 = 2x7x11, গতিকে গ.সা.উ. = 7।"
+      "en": "The divisors common to 105 and 154 are 1, 7, and the greatest of them is 7. The other options, 21 and 11, are not that value, so the answer is 7.",
+      "as": "105 and 154 ৰ সাধাৰণ উৎপাদকবোৰ 1, 7, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 7। আন বিকল্প 21 আৰু 11 সেই মান নহয়, গতিকে উত্তৰটো 7।"
     }
   },
   {
@@ -1721,22 +1721,22 @@
         "as": "1/6"
       },
       {
-        "en": "5/6",
-        "as": "5/6"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "5/6",
+        "as": "5/6"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "LCM of fractions = LCM of numerators / HCF of denominators = 1/1 = 1.",
-      "as": "ভগ্নাংশৰ ল.সা.গু. = লৱৰ ল.সা.গু. / হৰৰ গ.সা.উ. = 1/1 = 1।"
+      "en": "For fractions the LCM is the LCM of the numerators over the HCF of the denominators, so here 1 / 1 = 1. The other options, 1/6 and 5/6, are not that value, so the answer is 1.",
+      "as": "ভগ্নাংশৰ বাবে ল.সা.গু. হ’ল লৱবোৰৰ ল.সা.গু. ভাগ হৰবোৰৰ হ.সা.গু., গতিকে ইয়াত 1 / 1 = 1। আন বিকল্প 1/6 আৰু 5/6 সেই মান নহয়, গতিকে উত্তৰটো 1।"
     }
   },
   {
@@ -1765,8 +1765,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "HCF of fractions = HCF of numerators / LCM of denominators = 1/6.",
-      "as": "ভগ্নাংশৰ গ.সা.উ. = লৱৰ গ.সা.উ. / হৰৰ ল.সা.গু. = 1/6।"
+      "en": "For fractions the HCF is the HCF of the numerators over the LCM of the denominators, so here 1 / 6. The other options, 1/2 and 1/3, are not that value, so the answer is 1/6.",
+      "as": "ভগ্নাংশৰ বাবে হ.সা.গু. হ’ল লৱবোৰৰ হ.সা.গু. ভাগ হৰবোৰৰ ল.সা.গু., গতিকে ইয়াত 1 / 6। আন বিকল্প 1/2 আৰু 1/3 সেই মান নহয়, গতিকে উত্তৰটো 1/6।"
     }
   },
   {
@@ -1781,22 +1781,22 @@
         "as": "15"
       },
       {
-        "en": "25",
-        "as": "25"
+        "en": "50",
+        "as": "50"
       },
       {
         "en": "35",
         "as": "35"
       },
       {
-        "en": "50",
-        "as": "50"
+        "en": "25",
+        "as": "25"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "250 = 2 x 5^3 and 175 = 5^2 x 7, so the HCF is 25.",
-      "as": "250 = 2 x 5^3 আৰু 175 = 5^2 x 7, গতিকে গ.সা.উ. 25।"
+      "en": "The divisors common to 250 and 175 are 1, 5, 25, and the greatest of them is 25. The other options, 15 and 35, are not that value, so the answer is 25.",
+      "as": "250 and 175 ৰ সাধাৰণ উৎপাদকবোৰ 1, 5, 25, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 25। আন বিকল্প 15 আৰু 35 সেই মান নহয়, গতিকে উত্তৰটো 25।"
     }
   },
   {
@@ -1807,12 +1807,12 @@
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "13",
         "as": "13"
+      },
+      {
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "5",
@@ -1823,10 +1823,10 @@
         "as": "39"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "39 = 3 x 13 and 65 = 5 x 13, so the HCF is 13.",
-      "as": "39 = 3 x 13 আৰু 65 = 5 x 13, গতিকে গ.সা.উ. 13।"
+      "en": "The divisors common to 39 and 65 are 1, 13, and the greatest of them is 13. The other options, 3 and 5, are not that value, so the answer is 13.",
+      "as": "39 and 65 ৰ সাধাৰণ উৎপাদকবোৰ 1, 13, আৰু সিহঁতৰ ভিতৰত আটাইতকৈ ডাঙৰটো 13। আন বিকল্প 3 আৰু 5 সেই মান নহয়, গতিকে উত্তৰটো 13।"
     }
   }
 ]
