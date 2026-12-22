@@ -1,0 +1,48 @@
+{
+  "batch": 706,
+  "file": "data/exam-mock-sets/extra/dhs-dme-technical/general-knowledge/question-001.json",
+  "date": "2026-12-22",
+  "schema": "list of question objects; Indian polity, national symbols, awards, dates, sport, science and Assam GK",
+  "mode": "60-question strict deep check: every key derived before it was read, then proved with a Wikipedia quote that verify_quotes.py accepts; plus a blind re-audit of 21 shuffled items",
+  "summary": {
+    "scanned": 60,
+    "wrong_key": 0,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 8,
+    "duplicate_fact": 2,
+    "over_claim": 1,
+    "defects_total": 8,
+    "factual_wrong": 0,
+    "structural_fixes": 8,
+    "total_corrections": 8,
+    "explanation_rewrites": 60,
+    "already_correct": 52,
+    "removed": 0,
+    "rebalanced": 49,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 60/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A14 B15 C12 D19, longest run 4",
+      "after": "A15 B15 C15 D15, longest run 1"
+    },
+    "removal": "60->60, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; 39 fields had Assamese digits replaced by ASCII",
+    "deep_check": "60 OK, 0 ANSWER, 0 QUOTE, 0 NOENTRY",
+    "verified_rows": 60,
+    "verified_quotes": "60 OK, 0 PART, 0 MISS, 0 ERR",
+    "unverified": "none in this file"
+  },
+  "notes": [
+    "Zero wrong keys, and this time every one of the 60 was proved with a quote that verify_quotes.py re-fetched and accepted. The riskiest keys were checked twice: Q1 twelve nominated members (Article 80), Q2 552 seats, Q19 eight states for the Tropic of Cancer, Q26 Param Vir Chakra, Q58 Bordoloi as the first Assamese Bharat Ratna (1999).",
+    "Q19 needed care. The Tropic of Cancer page lists the Indian crossings in three table rows (six states, then Tripura, then Mizoram), so the count of eight is sourced, not remembered; the first row alone looks like six and would have made the key look wrong.",
+    "Q17 stays keyed to Kangchenjunga. I first wanted to add 'wholly within India', but that would have made the key wrong, because Kangchenjunga's summit is on the Nepal border and Nanda Devi is the highest peak wholly inside India. The stem keeps 'located within India' and the explanation records the K2/PoK point.",
+    "Three unsourced claims were replaced, not reworded around: Q11 'lifeline of Assam' (no article), Q49 'highest civilian award for women for bravery' (no such award, no option provable) and Q56 'Mahabir of Assam' (absent from the Lachit page in English and Assamese).",
+    "Two duplicate facts were removed: Q51 asked for the apex bank when Q32 already keyed the RBI for monetary policy, and Q52 asked who wrote the anthem's music when Q44 already keyed Tagore. They now ask about SEBI and about the Nightingale of India.",
+    "Q15 was a two-correct-option item: the Magh Bihu and Bohag Bihu articles each call themselves a harvest festival. The January dates now separate them. Q16 was ambiguous because the Brahmaputra is longer overall, so the frame is now the course inside India.",
+    "Q2 carried a stale figure. 552 was the ceiling at commencement, but the 104th Amendment ended the two nominated Anglo-Indian seats and the Lok Sabha page says the maximum can now go up to 550, so the stem is dated to before that amendment.",
+    "All 60 explanations were rewritten and 38 of them tripped LANG.as_non_ascii_digits because the Assamese text used Assamese numerals; every numeral in stems, options and explanations is now ASCII.",
+    "49 questions were reordered for balance; the file now reads A15 B15 C15 D15 with no run longer than one."
+  ]
+}
