@@ -212,3 +212,83 @@
 | 207 | item 207 | David Scott | David Scott's revenue and administrative measures provoked the 1828 revolt | the other options: Captain Welsh was a military officer | correct |
 | 208 | item 208 | 1858 | Maniram Dewan and Piyali Barua were hanged in 1858 | the other options: 1838 and 1832 are earlier dates | correct |
 | 209 | item 209 | Jorhat | the two were hanged at Jorhat | the other options: Guwahati and Sivasagar were other towns | correct |
+| 210 | item 210 | Tea planter | Maniram Dewan is remembered as the first Assamese tea planter | the other options: he was also hanged in 1858 for the 1857 plot | correct |
+| 211 | item 211 | The mutinous sepoys | Maniram went to Calcutta in 1857 to seek help from the mutinous sepoys | the other options: the British and the Burmese were the other powers | correct |
+| 212 | item 212 | Buranji Vivek Ratna | Maniram Dewan wrote the Buranji Vivek Ratna on Assam's history | the other options: Hem Chandra Baruah compiled the dictionary | correct |
+| 213 | item 213 | Dibrugarh and Golaghat | the sepoys mutinied at Dibrugarh and Golaghat in 1857 | the other options: Jorhat was the hanging town, not the mutiny site | correct |
+| 214 | item 214 | 1861 | the Phulaguri Dhewa took place in 1861 | the other options: 1894 is Patharughat and 1857 the sepoy revolt | correct |
+| 215 | item 215 | Taxation and opium policy | the Phulaguri peasants rose against taxes and the opium policy | the other options: the other options name religious and language disputes | correct |
+| 216 | item 216 | Nagaon | Phulaguri lies in present-day Nagaon district | the other options: Darrang is the Patharughat district | correct |
+| 217 | item 217 | 1894 | the Patharughat uprising broke out in 1894 | the other options: 1861 is Phulaguri and 1903 the Assam Association | correct |
+| 218 | item 218 | Darrang | Patharughat stands in Darrang district, north of the Brahmaputra | Nagaon holds Phulaguri | correct |
+| 219 | item 219 | Increase in land revenue | the peasants rose against the increase in land revenue | the other options: the other options name language and religious causes | correct |
+| 220 | item 220 | Assam | Patharughat is called the Jallianwala Bagh of Assam | the other options: Punjab and Bengal have their own such names | correct |
+| 221 | item 221 | 1903 | the Assam Association was formed in 1903 | the other options: 1917 is the Sahitya Sabha and 1921 the Congress committee | correct |
+| 222 | item 222 | Jorhat | the Assam Association was formed at Jorhat | the other options: Sivasagar hosted the first Sahitya Sabha session | correct |
+| 223 | item 223 | 1921 | the Assam Provincial Congress Committee was formed in 1921 | the other options: 1903 is the Assam Association | correct |
+| 224 | item 224 | 1921 | Gandhi first visited Assam in 1921 during non-cooperation | the other options: 1934 and 1946 are later visits | correct |
+| 225 | item 225 | Non-Cooperation Movement | the Non-Cooperation movement of 1920-22 stirred Assam strongly | the other options: Quit India came in 1942 | correct |
+| 226 | item 226 | Tarun Ram Phukan | Tarun Ram Phukan was called Deshbhakta | the other options: Kanaklata and Kushal Konwar were martyrs | correct |
+| 227 | item 227 | Muhammad Saleh Akbar Hydari | Hydari was the first Governor of Assam after independence | the other options: Bishnuram Medhi was the Chief Minister | correct |
+| 228 | item 228 | Grouping of Assam with Bengal | Bordoloi resisted the grouping of Assam with Bengal under the Cabinet Mission plan | the other options: he supported the language movement and the Congress | correct |
+| 229 | item 229 | Kanaklata Barua | Kanaklata Barua led a procession to hoist the flag at Gohpur | the other options: Chandraprabha Saikiani worked for women's education | correct |
+| 230 | item 230 | Gohpur police station | Kanaklata was shot at Gohpur police station while hoisting the flag | the other options: Jorhat jail is where Kushal Konwar was hanged | correct |
+| 231 | item 231 | Mukunda Kakati | Mukunda Kakati was a young martyr of the Quit India Movement in Assam | the other options: Kanaklata died in 1942 at Gohpur | correct |
+| 232 | item 232 | Kushal Konwar | Kushal Konwar was hanged in 1943 for the derailment case | the other options: Maniram Dewan was hanged in 1858 | correct |
+| 233 | item 233 | Jorhat Central Jail | Kushal Konwar was hanged at Jorhat Central Jail | the other options: Guwahati and Dibrugarh had other jails | correct |
+| 234 | item 234 | 1943 | Kushal Konwar was hanged in 1943 | the other options: 1858 is Maniram and 1942 is Kanaklata | correct |
+| 235 | item 235 | All Assam Students Union | the All Assam Students Union led the Assam Movement from 1979 | the other options: the Sahitya Sabha is a literary body | correct |
+| 236 | item 236 | Assam Accord | the Assam Movement ended with the Assam Accord of 1985 | the other options: the Yandabo treaty of 1826 ended the Burmese war | correct |
+| 237 | item 237 | 15 August 1985 | the Assam Accord was signed on 15 August 1985 | the other options: 24 February 1826 is Yandabo | correct |
+| 238 | item 238 | Khargeswar Talukdar | Khargeswar Talukdar is counted the first martyr of the Assam Movement | the other options: Kanaklata died in the 1942 movement | correct |
+| 239 | item 239 | Recognition of Assamese | the 1960 movement demanded recognition of Assamese | the other options: the 1979 movement was about foreigners | correct |
+| 240 | item 240 | Chandraprabha Saikiani | Chandraprabha Saikiani worked for women's education in Assam | the other options: Kanaklata was a martyr of 1942 | correct |
+| 241 | item 241 | Assam Mahila Samiti | Chandraprabha Saikiani founded the Assam Mahila Samiti | the other options: the Sahitya Sabha is a literary organisation | correct |
+| 242 | item 242 | Gopinath Bordoloi | Bordoloi was jailed during the Civil Disobedience movement | the other options: Fakhruddin Ali Ahmed became President | correct |
+| 243 | item 243 | Mrityu Bahini | the Mrityu Bahini was the volunteers' wing in the Quit India Movement | the other options: the Paik system was an Ahom institution | correct |
+| 244 | item 244 | Fakhruddin Ali Ahmed | Fakhruddin Ali Ahmed of Assam became President of India | the other options: Bordoloi was Chief Minister, not President | correct |
+| 245 | item 245 | Bishnuram Medhi | Bishnuram Medhi became Chief Minister after Bordoloi | the other options: Gopinath Bordoloi was the first Chief Minister | correct |
+| 246 | item 246 | 19th century | Anandaram Dhekial Phukan belongs to the nineteenth century | the other options: the eighteenth and twentieth centuries belong to others | correct |
+| 247 | item 247 | The Indian Mutiny | the 1857 revolt in Assam was part of the Indian Mutiny | the other options: the Quit India Movement came in 1942 | correct |
+| 248 | item 248 | Heavy land revenue and opium policy | heavy revenue and the opium policy caused the peasant unrest | the other options: the other options name language and education policies | correct |
+| 249 | item 249 | American Baptist mission | the Assamese intellectual linked with the Baptist mission press is Nathan Brown's circle | the other options: the Ahom court and the Mughals belong to earlier periods | correct |
+| 250 | item 250 | Dibrugarh | Assam's first medical college was set up at Dibrugarh | the other options: Guwahati and Jorhat got medical colleges later | correct |
+| 251 | item 251 | 1947 | Assam Medical College at Dibrugarh was established in 1947 | the other options: 1901 is Cotton College and 1948 Gauhati University | correct |
+| 252 | item 252 | Assam Sahitya Sabha | the Assam Sahitya Sabha was founded in 1917 | the other options: the Assam Association was formed in 1903 | correct |
+| 253 | item 253 | Sivasagar | the first Sahitya Sabha session was held at Sivasagar | the other options: Jorhat hosted the Assam Association | correct |
+| 254 | item 254 | 1885 | the Indian National Congress was founded in 1885 | the other options: 1917 and 1921 are Assam dates | correct |
+| 255 | item 255 | 1950 | Assam became a full state of the Union in 1950 | the other options: 1874 and 1921 were earlier administrative stages | correct |
+| 256 | item 256 | 1449 | Sankardeva was born in 1449 in the Ahom period of Assam | 1568 is the year of his death | correct |
+| 257 | item 257 | Bordowa | Sankardeva was born at Bordowa in Nagaon | the other options: Barpeta and Majuli are later centres | correct |
+| 258 | item 258 | Ek Saran Naam Dharma | Sankardeva founded the Ek Saran Naam Dharma | the other options: the Satra and Namghar are its institutions | correct |
+| 259 | item 259 | Madhavdeva | Madhavdeva was the chief disciple of Sankardeva | the other options: Madhava Kandali translated the Ramayana | correct |
+| 260 | item 260 | Kirtan Ghosha | the Kirtan Ghosha is the sacred verse work completed by Madhavdeva | the other options: the Borgeet are songs and the Ankia Naat plays | correct |
+| 261 | item 261 | Srimad Bhagavata | Sankardeva translated the Srimad Bhagavata into Assamese | the other options: the Ramayana was rendered by Madhava Kandali | correct |
+| 262 | item 262 | Borgeet | Sankardeva's devotional songs are called Borgeet | the other options: the Ghosha is verse and the Naat is drama | correct |
+| 263 | item 263 | Ankia Naat | Sankardeva introduced the one-act Ankia Naat | the other options: the Bhaona is its performance | correct |
+| 264 | item 264 | Bhaona | the performance of an Ankia Naat is called Bhaona | the other options: the Borgeet is sung and the Satra is a monastery | correct |
+| 265 | item 265 | Chihna Yatra | Chihna Yatra was Sankardeva's first Ankia Naat | the other options: Keligopal and Rukmini Haran came later | correct |
+| 266 | item 266 | Namghar | the prayer hall of the Vaishnava tradition is the Namghar | the other options: the Satra is the monastic institution | correct |
+| 267 | item 267 | Satra | the monastic institutions of the tradition are the Satras | the other options: the Namghar is the prayer hall | correct |
+| 268 | item 268 | Naranarayan | Naranarayan extended Koch patronage to Sankardeva | the other options: Biswa Singha founded the Koch line | correct |
+| 269 | item 269 | Dhuwahat | Sankardeva met his chief disciple Madhavdeva at Dhuwahat | Bordowa was his birthplace | correct |
+| 270 | item 270 | 1568 | Sankardeva passed away in 1568 at Bheladonga | 1449 is his birth year | correct |
+| 271 | item 271 | Sattriya | Sattriya was recognised as a classical dance form of Assam | the other options: Bihu and Bhortal are folk forms | correct |
+| 272 | item 272 | Madhavdeva | Madhavdeva founded the Barpeta Satra after Sankardeva's death | Sankardeva founded the earlier Satras | correct |
+| 273 | item 273 | Brahmaputra | Majuli is an island in the Brahmaputra | the other options: the Barak and Dhansiri flow elsewhere | correct |
+| 274 | item 274 | Madhava Kandali | Madhava Kandali first translated the Ramayana into Assamese | the other options: Sankardeva rendered the Bhagavata | correct |
+| 275 | item 275 | Mahamanikya | Madhava Kandali worked under the patronage of the Kachari king Mahamanikya | the other options: Naranarayan patronised Sankardeva | correct |
+| 276 | item 276 | Lakshminath Bezbaroa | Lakshminath Bezbaroa carries the title Rasaraj in Assamese letters | Jyoti Prasad is Rupkonwar | correct |
+| 277 | item 277 | Lakshminath Bezbaroa | Bezbaroa wrote the state song O Mur Apunar Desh | the other options: Bishnu Prasad Rabha is Kalaguru | correct |
+| 278 | item 278 | Jonaki | the Jonaki journal gave its name to the Jonaki era of literature | the other options: Orunodoi was the earlier missionary paper | correct |
+| 279 | item 279 | Chandrakumar Agarwala | Chandrakumar Agarwala founded the Jonaki journal in 1889 | Bezbaroa edited it later | correct |
+| 280 | item 280 | Padmanath Gohain Barua | Padmanath Gohain Barua wrote Bhanumati, the first Assamese novel | the other options: Hem Chandra Baruah compiled the dictionary | correct |
+| 281 | item 281 | Hem Chandra Baruah | Hem Chandra Baruah compiled the first comprehensive Assamese dictionary | the other options: Gohain Barua wrote the first novel | correct |
+| 282 | item 282 | Padmanath Gohain Barua | Padmanath Gohain Barua was the first president of the Assam Sahitya Sabha | the other options: Bezbaroa presided at later sessions | correct |
+| 283 | item 283 | Joymoti | Joymoti of 1935 was the first Assamese feature film | the other options: Bhaona is a stage form | correct |
+| 284 | item 284 | Jyoti Prasad Agarwala | Jyoti Prasad Agarwala directed the first Assamese film Joymoti | Bhupen Hazarika was a later film maker | correct |
+| 285 | item 285 | Rupkonwar | Jyoti Prasad Agarwala is called Rupkonwar | the other options: Kalaguru is Bishnu Prasad Rabha | correct |
+| 286 | item 286 | Kalaguru | Bishnu Prasad Rabha is called Kalaguru | the other options: Rasaraj is Bezbaroa | correct |
+| 287 | item 287 | 2019 | Bhupen Hazarika received the Bharat Ratna in 2019 | the other options: Bordoloi's award came in 1999 | correct |
+| 288 | item 288 | Birendra Kumar Bhattacharya | Birendra Kumar Bhattacharya won the Jnanpith for Mrityunjay | the other options: Indira Goswami won for other works later | correct |
+| 289 | item 289 | Indira Goswami | Indira Goswami is known as Mamoni Raisom Goswami | the other options: Bezbaroa and Rabha carry other titles | correct |
