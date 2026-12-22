@@ -20,7 +20,7 @@ Nothing in this file is closed by saying it is closed. Every line names a number
 The other three files still need their compliant second pass:
 - **fill-in-the-blanks 262: COMPLETE** (batches 814-818, 262 rows). 9 wrong answers: Q26 popular among, Q168 pleasing, Q198/Q256 anxious twins, plus the six two-answer items from batch 787. Q157 duplicate fixed.
 - **idioms-phrases 344: COMPLETE** (batches 819-822, 344 rows). 10 duplicate facts removed (Q199, Q268, Q191, Q342, Q147, Q224, Q340 and the earlier ones), all variant spellings of idioms already in the bank.; detection clean
-- assam-history 409: **rows 0-289 done** (batches 823-826), 119 left; 4 duplicates fixed in batch 813, Q3 duplicate of Q0 fixed
+- **assam-history 409: COMPLETE** (batches 823-827, 409 rows). 9 duplicate facts fixed (Q3, Q88, Q187, Q325, Q331, Q335, Q348, Q353 and the batch-813 set).; 4 duplicates fixed in batch 813, Q3 duplicate of Q0 fixed
 
 ### 1. `assam-police/.../assam-history` — **CLOSED (batch 799)**
 - keys read end to end; fixed Q114 Barnadi, Q287 epithet, Q350 nomination, Q21/Q50/Q143/Q278 structural

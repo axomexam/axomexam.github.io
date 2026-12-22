@@ -1,0 +1,51 @@
+{
+ "batch": 827,
+ "file": "data/exams/assam-police/assam-history-geography-culture/assam-history/question-001.json",
+ "date": "2026-12-22",
+ "schema": "409 items, Assam history and culture, closing pass",
+ "mode": "Final pass, rows 290-408, closing the file at 409 rows. Five duplicates found and all were pairs of items asking the same famous fact: Q325 against Q227 (first Governor), Q331 against Q285 (Rupkonwar), Q335 against Q80 (Garhgaon palace), Q348 against Q288 (first Assamese Jnanpith), Q353 against Q58 (Pramatta Singha and the Rang Ghar). They now ask: the year Assam got its first Governor, Jyoti Prasad's birth year, the emperor at the 1615 clash (Jahangir), the year of Bhattacharya's Jnanpith (1979) and the year Majuli became a district (2016). The rest of the stretch checks out: the Bihu set, the community festivals, Hajo and Kamakhya, the Ahom ranks (Saikia, Hazarika, Bora), the Ahom names (Sutanphaa, Sunenphaa, Suremphaa), the state's separation from Nagaland, Meghalaya, Mizoram and Arunachal, the Assam Movement dates with Nellie in 1983, the state symbols, Kaziranga's three dates, the Charaideo maidams and 2023, and the cultural titles.",
+ "summary": {
+  "scanned": 409,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 5,
+  "defects_total": 5,
+  "factual_wrong": 0,
+  "total_corrections": 5,
+  "already_correct": 404,
+  "removed": 0,
+  "gate": "scan_quality PASS 409 rows after three thin cells; audit_file 409/409 after two tautological explanations were rewritten",
+  "crosscheck": "clean",
+  "positions": "A108 B95 C111 D95 PASS",
+  "removal": "409->409",
+  "second_pass_rows": "409 / 409"
+ },
+ "defects": [
+  {
+   "q": 325,
+   "now": "year of the first Governor -> 1947"
+  },
+  {
+   "q": 331,
+   "now": "birth year of Jyoti Prasad -> 1903"
+  },
+  {
+   "q": 335,
+   "now": "emperor at the 1615 clash -> Jahangir"
+  },
+  {
+   "q": 348,
+   "now": "Jnanpith year -> 1979"
+  },
+  {
+   "q": 353,
+   "now": "Majuli district year -> 2016"
+  }
+ ],
+ "notes": [
+  "**All five duplicates were the same famous fact asked twice**, the pattern that has run through this whole audit: an exam bank built by many hands repeats the headline fact.",
+  "**File complete on both passes: 409 rows, every gate passing.**",
+  "**dup_answers.py reports 50 conflicting duplicates across 221 files overall** - that is the next whole-site task after the per-file work."
+ ]
+}

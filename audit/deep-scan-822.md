@@ -292,3 +292,118 @@
 | 287 | item 287 | 2019 | Bhupen Hazarika received the Bharat Ratna in 2019 | the other options: Bordoloi's award came in 1999 | correct |
 | 288 | item 288 | Birendra Kumar Bhattacharya | Birendra Kumar Bhattacharya won the Jnanpith for Mrityunjay | the other options: Indira Goswami won for other works later | correct |
 | 289 | item 289 | Indira Goswami | Indira Goswami is known as Mamoni Raisom Goswami | the other options: Bezbaroa and Rabha carry other titles | correct |
+| 290 | item 290 | 2000 | Indira Goswami won the Jnanpith in 2000 for her Assamese novels | the other options: 1979 was Bhattacharya's year | correct |
+| 291 | item 291 | Me-Dam-Me-Phi | Me-Dam-Me-Phi is the Ahom ancestral worship festival | the other options: Bihu and Bwisagu belong to other communities | correct |
+| 292 | item 292 | Bohag Bihu | Bohag Bihu is the spring festival of the Assamese new year | the other options: Magh is the harvest and Kati the sowing festival | correct |
+| 293 | item 293 | Magh Bihu | Magh Bihu marks the harvest with feasts and the Meji burning | the other options: Bohag is spring and Kati the lean season | correct |
+| 294 | item 294 | Kongali Bihu | Kati Bihu is also called Kongali, the poor Bihu | the other options: Bohag and Magh have their own names | correct |
+| 295 | item 295 | Mising | Ali-Ai-Ligang is the spring festival of the Mising people | the other options: Bodo and Rabha have other festivals | correct |
+| 296 | item 296 | Bodo | Bwisagu is the main festival of the Bodo community | the other options: Mising and Rabha celebrate differently | correct |
+| 297 | item 297 | Rabha | Baikho is the traditional festival of the Rabha community | the other options: Bodo and Mising have other names | correct |
+| 298 | item 298 | Kamakhya temple | the Ambubachi Mela is held at the Kamakhya temple | the other options: Hajo and Madan Kamdev hold other shrines | correct |
+| 299 | item 299 | Guwahati | the Kamakhya temple stands at Guwahati on Nilachal hill | the other options: Sivasagar and Tezpur have other temples | correct |
+| 300 | item 300 | Hinduism, Islam and Buddhism | Hajo holds shrines of all three faiths together | the other options: the other options name single faiths | correct |
+| 301 | item 301 | Hajo | the Hayagriva Madhava temple is at Hajo | the other options: Kamakhya is at Guwahati | correct |
+| 302 | item 302 | Mahapurushiya Dharma | Sankardeva's movement is also called the Mahapurushiya Dharma | the other options: the Ek Saran name is its doctrine, not its movement name | correct |
+| 303 | item 303 | Naranarayan himself | the Assamese Bhagavata rendering is associated with Naranarayan's patronage | the other options: Sankardeva and Madhavdeva wrote the devotional works | correct |
+| 304 | item 304 | Majuli | Majuli is the river island called the cultural capital of Assamese Vaishnavism | the other options: Umananda and Bhashmacharya are smaller islands | correct |
+| 305 | item 305 | Padmanath Gohain Barua | Padmanath Gohain Barua wrote the historical novel Piyali Phukan | the other options: Bezbaroa wrote short stories and poems | correct |
+| 306 | item 306 | Saptakanda Ramayana | Madhava Kandali's Ramayana is called the Saptakanda Ramayana for its seven books | the other options: Sankardeva's rendering is the Bhagavata | correct |
+| 307 | item 307 | Buranji | the Buranji tradition records the royal chronicles of the Ahoms | the other options: the Puranas belong to the wider Hindu tradition | correct |
+| 308 | item 308 | Sanchi bark | old Assamese manuscripts were written on sanchi bark | the other options: palm leaf was used elsewhere in India | correct |
+| 309 | item 309 | Tai-Shan | the Ahoms came as a Tai-Shan people from the east | the other options: Mongol and Aryan labels do not fit the migration | correct |
+| 310 | item 310 | 1253 | Sukapha established his first kingdom at Mong Mao in 1253 before entering Assam | the other options: 1228 is the year of the Assam foundation | correct |
+| 311 | item 311 | Saikia | a Saikia commanded about one hundred paiks | the other options: a Hazarika commanded a thousand | correct |
+| 312 | item 312 | Hazarika | a Hazarika commanded about one thousand paiks | the other options: a Saikia commanded a hundred | correct |
+| 313 | item 313 | Bora | a Bora commanded about twenty paiks | the other options: a Saikia commanded a hundred | correct |
+| 314 | item 314 | Borbarua and Borphukan | the Borbarua and Borphukan were the two most powerful officers after the Gohains | the other options: the Gohains formed the council above them | correct |
+| 315 | item 315 | Singarigharutha | the Singarigharutha was the royal consecration that legitimised Ahom rule | the other options: the Paik roll was a labour register | correct |
+| 316 | item 316 | Mula Gabharu | Mula Gabharu died fighting the Mughals and is remembered as a woman warrior | the other options: Joymoti was a martyr of a different kind | correct |
+| 317 | item 317 | Chutia kingdom | Sati Sadhani is the Chutia queen remembered for sacrifice | the other options: the Ahom and Koch had other royal women | correct |
+| 318 | item 318 | Kalicharan Brahma | Kalicharan Brahma founded the Brahma Dharma among the Bodos | the other options: Rupnath Brahma was the first Bodo graduate | correct |
+| 319 | item 319 | Rupnath Brahma | Rupnath Brahma was the first Bodo graduate of Assam | the other options: Kalicharan Brahma founded a reform movement | correct |
+| 320 | item 320 | 1952 | the Bodo Sahitya Sabha was founded in 1952 | the other options: 1917 is the Assam Sahitya Sabha | correct |
+| 321 | item 321 | 1963 | Nagaland was separated from Assam in 1963 | the other options: 1972 is Meghalaya and 1987 Mizoram | correct |
+| 322 | item 322 | 1972 | Meghalaya became a separate state in 1972 | the other options: 1963 is Nagaland and 1987 Mizoram | correct |
+| 323 | item 323 | 1987 | Mizoram and Arunachal Pradesh became states in 1987 | the other options: 1963 and 1972 belong to the other states | correct |
+| 324 | item 324 | Sylhet referendum | the 1947 Sylhet referendum decided Sylhet would join East Pakistan | the other options: the Assam Accord settled a different question | correct |
+| 326 | item 326 | Assam Movement | the Assam Movement demanded recognition and protection of Assamese interests | the other options: the language movement came in 1960 | correct |
+| 327 | item 327 | 1967 | the All Assam Students Union was formed in 1967 | the other options: 1979 is when the movement began | correct |
+| 328 | item 328 | 1979 | the Assam Movement formally began in 1979 | the other options: 1985 is the year of the Accord | correct |
+| 329 | item 329 | 1983 | the Nellie massacre took place in 1983 | the other options: 1979 and 1985 are the movement's other dates | correct |
+| 330 | item 330 | 1979 | the United Liberation Front of Asom was formed in 1979 | the other options: 1983 is Nellie and 1985 the Accord | correct |
+| 332 | item 332 | Lauhitya | the Brahmaputra was anciently called Lauhitya | the other options: Pragjyotisha was a kingdom, not the river | correct |
+| 333 | item 333 | Pragjyotishpur | Pragjyotishpur was the old capital on the site of modern Guwahati | the other options: Kamatapur and Charaideo are other capitals | correct |
+| 334 | item 334 | Pratap Singha | the Ahom-Mughal rivalry is dated from Pratap Singha's reign | the other options: Gadadhar Singha ended it | correct |
+| 336 | item 336 | Rudra Singha | Rudra Singha built the Rudrasagar tank at Sivasagar | the other options: Pramatta Singha built the Rang Ghar | correct |
+| 337 | item 337 | Bhutan | the Duars question brought Assam into conflict with Bhutan | the other options: Burma and China lay on other frontiers | correct |
+| 338 | item 338 | Sualkuchi | Sualkuchi is called the Manchester of Assam for its silk weaving | the other options: Dibrugarh is the tea city | correct |
+| 339 | item 339 | Dibrugarh | Dibrugarh is called the tea city of Assam | the other options: Sualkuchi is the silk town | correct |
+| 340 | item 340 | 1955 | Assam Engineering College was established in 1955 | the other options: 1948 is Gauhati University | correct |
+| 341 | item 341 | 1948 | Gauhati University was established in 1948 | the other options: 1901 is Cotton College | correct |
+| 342 | item 342 | Siva Singha | Siva Singha carried the Ahom name Sutanphaa | the other options: Pramatta Singha was Sunenphaa | correct |
+| 343 | item 343 | Pramatta Singha | Pramatta Singha carried the Ahom name Sunenphaa | the other options: Rajeswar Singha was Suremphaa | correct |
+| 344 | item 344 | Rajeswar Singha | Rajeswar Singha carried the Ahom name Suremphaa | the other options: Siva Singha was Sutanphaa | correct |
+| 345 | item 345 | Gaurinath Singha | Gaurinath Singha ruled during the final phase of the Moamoria troubles | the other options: Lakshmi Singha saw the rising begin | correct |
+| 346 | item 346 | David Scott | David Scott is associated with the introduction of British administration | the other options: Captain Welsh was a military officer | correct |
+| 347 | item 347 | Treaty of Yandabo | the Treaty of Yandabo of 1826 brought Assam under British control | the other options: Asurar Ali was an earlier Mughal treaty | correct |
+| 348 | item 348 | 1979 | Bhattacharya's Jnanpith came in 1979 for Mrityunjay | the other options: 1970 and 1985 are other years | correct |
+| 349 | item 349 | Charaideo | the Charaideo maidams are the UNESCO World Heritage site of Assam | the other options: Kaziranga is a natural site | correct |
+| 350 | item 350 | 2023 | the Charaideo maidams were inscribed in 2023 | the other options: 1985 is when Kaziranga was listed | correct |
+| 351 | item 351 | Kamatapur | Kamatapur was the capital of Naranarayan's Koch kingdom | the other options: Koch Bihar came after the split | correct |
+| 352 | item 352 | Koch dynasty | the present Kamakhya structure was largely built under the Koch dynasty | the other options: the Varman and Ahom kings came before and after | correct |
+| 354 | item 354 | Ahom | the name Assam is generally traced to the Ahom people | the other options: Kamarupa and Pragjyotisha are the older names | correct |
+| 355 | item 355 | About 600 years | Ahom rule ran from 1228 to 1826, about six hundred years | the other options: two centuries and a thousand years miss the span | correct |
+| 356 | item 356 | 1228 | the Ahom kingdom began in 1228 | the other options: 1826 is the year it ended | correct |
+| 357 | item 357 | 1826 | Ahom rule effectively ended under the British in 1826 | the other options: 1228 is the year it began | correct |
+| 358 | item 358 | 1268 | Sukapha died in 1268 while still reigning | the other options: 1228 is the foundation year | correct |
+| 359 | item 359 | Garhgaon | Garhgaon lies in present-day Sivasagar district | the other options: Jorhat and Guwahati hold other capitals | correct |
+| 360 | item 360 | Maidams | the burial mounds of Ahom royalty are called maidams | the other options: Namghar and Satra are religious buildings | correct |
+| 361 | item 361 | Aniruddhadeva | the Mayamara sect traces to Aniruddhadeva | the other options: Sankardeva founded the main Vaishnava order | correct |
+| 362 | item 362 | Mayamara Vaishnavism | the Matak community is linked with Mayamara Vaishnavism | the other options: the Mahapurushiya order is the parent tradition | correct |
+| 363 | item 363 | Brajavali | Sankardeva wrote his devotional verse in Brajavali | the other options: Assamese prose and Bengali served other purposes | correct |
+| 364 | item 364 | Narowa Satra | Sankardeva's last years are associated with the Narowa Satra | the other options: Barpeta Satra belongs to Madhavdeva | correct |
+| 365 | item 365 | 1838 | the first Assamese printed book appeared in 1838 from the Baptist press | the other options: 1846 is the year Orunodoi began | correct |
+| 366 | item 366 | 1900 | Hem Chandra Baruah's Assamese dictionary was published about 1900 | the other options: 1839 is the year of the Assam Company | correct |
+| 367 | item 367 | The Assam Tribune | the Assam Tribune is the English daily founded at Guwahati | the other options: Orunodoi was a missionary monthly | correct |
+| 368 | item 368 | Radha Govinda Baruah | Radha Govinda Baruah founded The Assam Tribune | the other options: Hem Chandra Baruah was a lexicographer | correct |
+| 369 | item 369 | Lokapriya | Gopinath Bordoloi is popularly called Lokapriya, friend of the people | Deshbhakt is Tarun Ram Phukan | correct |
+| 370 | item 370 | 1890 | Gopinath Bordoloi was born in 1890 | the other options: 1950 is the year of his death | correct |
+| 371 | item 371 | 1950 | Gopinath Bordoloi passed away in 1950 | the other options: 1890 is his birth year | correct |
+| 372 | item 372 | Rajiv Gandhi | the Assam Accord was signed in Rajiv Gandhi's time as Prime Minister | the other options: Nehru and Indira Gandhi held office earlier | correct |
+| 373 | item 373 | New Delhi | the Assam Accord was signed at New Delhi | the other options: Guwahati and Jorhat are Assam towns | correct |
+| 374 | item 374 | Asom Gana Parishad | the Asom Gana Parishad was formed in 1985 after the Accord | the other options: the Congress and the CPI belong to other eras | correct |
+| 375 | item 375 | Prafulla Kumar Mahanta | Prafulla Kumar Mahanta became the first Chief Minister from the AGP | the other options: Bishnuram Medhi was the earlier Congress Chief Minister | correct |
+| 376 | item 376 | 1948 | the Gauhati High Court was established in 1948 | the other options: 1955 is the engineering college | correct |
+| 377 | item 377 | Respect and honour | the gamosa is offered as a mark of respect and honour | the other options: the other options name food and dress uses | correct |
+| 378 | item 378 | Bohag Bihu | Bordoisila is the storm of the Bohag Bihu season | the other options: Kati and Magh have other weather signs | correct |
+| 379 | item 379 | Headgear | the Japi is a traditional Assamese headgear | the other options: the gamosa is cloth and the sarai a tray | correct |
+| 380 | item 380 | 1905 | Kaziranga was first reserved as a forest in 1905 | the other options: 1974 is the national park declaration | correct |
+| 381 | item 381 | 1974 | Kaziranga became a national park in 1974 | the other options: 1905 is the first reservation and 1985 the world heritage listing | correct |
+| 382 | item 382 | 1985 | Kaziranga became a UNESCO World Heritage site in 1985 | the other options: 2023 is the year of the Charaideo maidams | correct |
+| 383 | item 383 | One-horned rhinoceros | the state animal of Assam is the one-horned rhinoceros | the other options: the elephant and tiger are national symbols | correct |
+| 384 | item 384 | White-winged wood duck | the state bird of Assam is the white-winged wood duck | the other options: the peacock is the national bird | correct |
+| 385 | item 385 | Foxtail orchid (Kopou Phul) | the state flower of Assam is the foxtail orchid, Kopou Phul | the other options: the lotus is the national flower | correct |
+| 386 | item 386 | Bohag Bihu | the Bihu dance belongs above all to Bohag Bihu | the other options: Magh and Kati have other dances | correct |
+| 387 | item 387 | Samaguri Satra | mask making is centred on the Samaguri Satra of Majuli | the other options: Barpeta and Kamakhya are not mask centres | correct |
+| 388 | item 388 | Sattriya | Sattriya grew out of the satras of the Vaishnava order | the other options: Bihu and Bagurumba are folk dances | correct |
+| 389 | item 389 | Pratap Singha | the Bor Raja or Burha Raja title belongs to Pratap Singha | the other options: Suhungmung was Dihingia Raja | correct |
+| 390 | item 390 | Rajeswar Singha | Rajeswar Singha built the Talatal Ghar in its later form | the other options: Rudra Singha built the Rangpur palaces | correct |
+| 391 | item 391 | Rudra Singha | Rudra Singha built the Padum Pukhuri and the Rangpur tanks | the other options: Pramatta Singha built the Rang Ghar | correct |
+| 392 | item 392 | Kamarupa | Kamarupa was the ancient name of the Assam kingdom | the other options: Kamata was a smaller western kingdom | correct |
+| 393 | item 393 | Buranji writing | the Ahom court maintained the writing of the Buranjis | the other options: the Paik roll was an administrative list | correct |
+| 394 | item 394 | Jayadhwaj Singha | Jayadhwaj Singha faced Mir Jumla's invasion of 1662 | the other options: Chakradhwaj Singha faced Ram Singh | correct |
+| 395 | item 395 | Rudra Singha | Rudra Singha moved the capital to Rangpur | the other options: Sukapha founded Charaideo | correct |
+| 396 | item 396 | Phuleswari | Phuleswari was also known as Bar Raja | the other options: Joymoti was the earlier queen | correct |
+| 397 | item 397 | First Anglo-Burmese War | British rule in Assam began after the First Anglo-Burmese War | the other options: the Mughal wars came earlier | correct |
+| 398 | item 398 | David Scott | David Scott first brought Assam into the British administrative system | the other options: Captain Welsh was a soldier | correct |
+| 399 | item 399 | 1826 | British rule in Assam is dated from 1826 | the other options: 1874 and 1921 are later reforms | correct |
+| 400 | item 400 | The Ahom kings generally | the Singarigharutha consecration belongs to the Ahom kings as a body | the other options: the Koch and Kachari had other rites | correct |
+| 401 | item 401 | Kati Bihu | Kati Bihu is celebrated with lamps in the paddy fields | the other options: Bohag and Magh are celebrated with song and feasts | correct |
+| 402 | item 402 | Rangpur | Rangpur lies near the town of Sivasagar | the other options: Garhgaon and Jorhat are other capitals | correct |
+| 403 | item 403 | Jorhat | Jorhat is called the cultural capital of Assam | the other options: Dibrugarh is the tea city | correct |
+| 404 | item 404 | Lachit Borphukan | Lachit Borphukan is invoked as a symbol of Assamese resistance | the other options: Ram Singh commanded the other side | correct |
+| 405 | item 405 | 1671 | the Battle of Saraighat was fought in 1671 on the Brahmaputra | 1682 is Itakhuli and 1662 Mir Jumla's invasion | correct |
+| 406 | item 406 | Rudra Singha | Rudra Singha's period is called a golden age of Ahom culture | the other options: the Moamoria years were a time of decline | correct |
+| 407 | item 407 | Rudra Singha | Rudra Singha is remembered for his grand plan against Mughal Bengal | the other options: Chakradhwaj Singha planned only the defence | correct |
+| 408 | item 408 | UNESCO World Heritage | the Charaideo moidams are a UNESCO World Heritage nomination and listing | the other options: Kaziranga is a natural world heritage site | correct |
