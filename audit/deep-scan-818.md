@@ -132,3 +132,83 @@
 | 127 | The idiom 'in hot water' means — | in trouble | the water is hot enough to scald, and the man is in it | the distractors gloss learning a skill and a mistake | correct |
 | 128 | The idiom 'in the nick of time' means — | just in time | the nick is the exact notch, reached at the exact moment | the distractors gloss very late and after a delay | correct |
 | 129 | The idiom 'in the teeth of' means — | in direct opposition to | the wind blows straight into the teeth of the sailor | the distractors gloss being rather old and losing control | correct |
+| 130 | The idiom 'ins and outs' means — | full details | the entry and exit of every corner is known | the distractors gloss confusing a situation and a bargain | correct |
+| 131 | The idiom 'iron will' means — | a strong determination | iron does not bend under pressure | the distractors gloss suddenness and a hidden enemy | correct |
+| 132 | The idiom 'jack of all trades' means — | a person who can do many kinds of work | Jack stands for the common man who turns his hand to every job | the distractors gloss risking everything and a decisive test | correct |
+| 133 | The idiom 'keep one's fingers crossed' means — | to hope for good luck | the crossed fingers are a charm kept while hoping | the distractors gloss patience and a long wait | correct |
+| 134 | The idiom 'keep the wolf from the door' means — | to avoid starvation | the wolf at the door is hunger itself | the distractors gloss explaining and paying | correct |
+| 135 | The idiom 'kick the bucket' means — | to die | the bucket once stood for the beam a hanged man kicked away | the distractors gloss a risky situation and a bargain | correct |
+| 136 | The idiom 'kith and kin' means — | friends and relatives | kith means acquaintances and kin means family, so both are named | the distractors gloss safe arrival and acting according to | correct |
+| 137 | The idiom 'knock out' means — | to defeat completely | the boxer knocked out cannot rise before the count ends | the distractors gloss a miser and an unexpected winner | correct |
+| 138 | The idiom 'lame duck' means — | a person who is weak or ineffective | the lame duck waddles and cannot keep up with the flock | the distractors gloss an unexpected winner and a dead rule | correct |
+| 139 | The idiom 'last straw' means — | the final burden that causes collapse | the camel carries every straw until the last one breaks it | the distractors gloss prejudice and a bad excuse | correct |
+| 140 | The idiom 'laugh in one's sleeve' means — | to laugh secretly | the sleeve covers the mouth so the laugh is hidden | the distractors gloss a narrow escape and a festive day | correct |
+| 141 | The idiom 'lead a cat and dog life' means — | to live in constant quarrelling | the cat and the dog never stop fighting under one roof | the distractors gloss fuss over trifles and a dismissal | correct |
+| 142 | The idiom 'leave no stone unturned' means — | to try every possible means | every stone is turned in the search, so nothing is left | the distractors gloss going against inclination and a mere pretence | correct |
+| 143 | The idiom 'left handed compliment' means — | an ambiguous compliment | the praise comes from the awkward hand, so it carries a sting | the distractors gloss a cause of quarrel and a pretence | correct |
+| 144 | The idiom 'let the cat out of the bag' means — | to reveal a secret | the cat escapes the bag and the secret is out | the distractors gloss bitter enmity and freedom | correct |
+| 145 | The idiom 'lick the dust' means — | to be defeated humbly | the beaten man's face is in the dust | the distractors gloss ill feeling and noble birth | correct |
+| 146 | The idiom 'lion's share' means — | the largest share | the lion takes most of the kill for itself | the distractors gloss all one's belongings and a scolding | correct |
+| 147 | The idiom 'live from hand to mouth' means — | to live with barely enough money | the earnings pass from hand to mouth with nothing saved | the distractors gloss description beyond words and bribery | correct |
+| 148 | The idiom 'look a gift horse in the mouth' means — | to find fault with a gift | the buyer inspects a horse's teeth, but not when it is a gift | the distractors gloss changing attitude and a dispute | correct |
+| 149 | The idiom 'look before you leap' means — | think before you act | the jumper looks at the landing place first | the distractors gloss a dispute and starting a journey | correct |
+| 150 | The idiom 'lose heart' means — | to become discouraged | the heart sinks, so courage is lost | the distractors gloss fair or foul means and a bargain | correct |
+| 151 | The idiom 'make a clean breast of' means — | to confess fully | the breast is opened and nothing is kept hidden | the distractors gloss bringing disgrace and offering value | correct |
+| 152 | The idiom 'make both ends meet' means — | to live within one's income | income and expense are stretched until the two ends touch | the distractors gloss long waiting and false tears | correct |
+| 153 | The idiom 'make hay while the sun shines' means — | to seize a good opportunity | hay must be dried while the weather is dry | the distractors gloss false tears and quarrelling | correct |
+| 154 | The idiom 'make mountains out of molehills' means — | to exaggerate a small matter | a hill of a mole is blown up into a mountain | the distractors gloss dying at work and a weak person | correct |
+| 155 | The idiom 'man in the street' means — | an ordinary person | the ordinary man is met in the street, not in the hall | the distractors gloss space to move and coming to nothing | correct |
+| 156 | The idiom 'milk and honey' means — | abundance and prosperity | the promised land flows with milk and honey | the distractors gloss bearing consequences and good health | correct |
+| 157 | The idiom 'nail in the coffin' means — | something that hastens failure | each nail driven in brings the coffin nearer the grave | the distractors gloss testing opinion and a mild penalty | correct |
+| 158 | The idiom 'neck and neck' means — | very close in a race | two horses run with necks level | the distractors gloss false happiness and a bargain | correct |
+| 159 | The idiom 'nip in the bud' means — | to stop something at an early stage | the bud is nipped before it can flower | the distractors gloss fluent speech and inexperience | correct |
+| 160 | The idiom 'no love lost' means — | mutual dislike | neither side keeps any love for the other | the distractors gloss inexperience and a bargain | correct |
+| 161 | The idiom 'null and void' means — | having no legal force | both words mean empty, so the act has no effect | the distractors gloss a selfish motive and a scolding | correct |
+| 162 | The idiom 'odds and ends' means — | small leftover items | the odd pieces and the ends of things are what remain | the distractors gloss few words and deliberation | correct |
+| 163 | The idiom 'off and on' means — | occasionally | the switch goes off and on at intervals | the distractors gloss direct opposition and thoroughness | correct |
+| 164 | The idiom 'on cloud nine' means — | extremely happy | the person floats on the ninth cloud, above the earth | the distractors gloss relatives and dying | correct |
+| 165 | The idiom 'in the horns of a dilemma' means — | faced with two difficult choices | the bull's horns point two ways and both are sharp | the distractors gloss the last straw and description beyond words | correct |
+| 166 | The idiom 'on the spur of the moment' means — | without previous thought | the spur is used at once, with no planning | the distractors gloss revealing a secret and being dismissed | correct |
+| 167 | The idiom 'once in a blue moon' means — | very rarely | a blue moon is a rare sight | the distractors gloss thinking first and being weak | correct |
+| 168 | The idiom 'one's cup of tea' means — | something one likes | the drink one chooses is the one one enjoys | the distractors gloss exaggeration and a festive day | correct |
+| 169 | The idiom 'out and out' means — | thoroughly | out on both counts, so nothing is held back | the distractors gloss partly, occasionally and unwillingly | correct |
+| 170 | The idiom 'out of the frying pan into the fire' means — | from one trouble into a worse one | the pan is hot but the fire is hotter | the distractors gloss extreme happiness and a dilemma | correct |
+| 171 | The idiom 'pay lip service' means — | to support in words only | the lips move in support while the hands do nothing | the distractors gloss thoroughness and moving from trouble to worse | correct |
+| 172 | The idiom 'penny wise pound foolish' means — | careful in small matters but wasteful in large | the penny is watched while the pound is thrown away | the distractors gloss pleasing the crowd and a bargain | correct |
+| 173 | The idiom 'pick holes in' means — | to find fault with | every hole is picked in the argument until it leaks | the distractors gloss heavy rain and excess | correct |
+| 174 | The idiom 'play second fiddle' means — | to take a subordinate role | the second violin supports the first without leading | the distractors gloss resting on past success and a firm stand | correct |
+| 175 | The idiom 'play to the gallery' means — | to act to please the crowd | the cheapest seats get the performance they want | the distractors gloss complete agreement and showing feelings | correct |
+| 176 | The idiom 'pocket an insult' means — | to bear an insult quietly | the insult is put in the pocket and carried without reply | the distractors gloss revealing a secret and maintaining a stand | correct |
+| 177 | The idiom 'pull one's socks up' means — | to make a determined effort | the socks are pulled up before the hard work begins | the distractors gloss avoiding sides and a mild penalty | correct |
+| 178 | The idiom 'pull strings' means — | to use influence secretly | the unseen hands pull the strings of the puppet | the distractors gloss the final decision and dismissal | correct |
+| 179 | The idiom 'put in a nutshell' means — | to state briefly | the speaker presses the matter into a nutshell and stops | the distractors gloss being confused and ignorant | correct |
+| 180 | The idiom 'put one's foot down' means — | to be firm about something | the foot comes down hard and stays there | the distractors gloss living within means and a bargain | correct |
+| 181 | The idiom 'put one's foot in one's mouth' means — | to say something wrong | the foot in the mouth stops the words too late | the distractors gloss coming to the point and plain speech | correct |
+| 182 | The idiom 'put the cart before the horse' means — | to do things in the wrong order | the cart is hitched in front of the animal that pulls it | the distractors gloss making every effort and a firm stand | correct |
+| 183 | The idiom 'rain cats and dogs' means — | to rain very heavily | the old phrase pictures a downpour as violent as fighting animals | the distractors gloss seeing a hidden meaning and refusing | correct |
+| 184 | The idiom 'red tape' means — | excessive official routine | the old files were bound with red tape before any action | the distractors gloss admitting defeat and refusing | correct |
+| 185 | The idiom 'rest on one's laurels' means — | to be satisfied with past success | the victor's laurel wreath is worn and no new race is run | the distractors gloss showing feelings and a mild penalty | correct |
+| 186 | The idiom 'rob Peter to pay Paul' means — | to take from one to give another | one debt is cleared by creating another | the distractors gloss borrowing from a bank and a bargain | correct |
+| 187 | The idiom 'roll in money' means — | to be very rich | the person rolls about in his own money | the distractors gloss great closeness and senselessness | correct |
+| 188 | The idiom 'run amuck' means — | to behave violently | the running man attacks everyone in his path | the distractors gloss a mild punishment and a harmless lie | correct |
+| 189 | The idiom 'run counter to' means — | to act against | the runner goes counter, that is opposite, to the set direction | the distractors gloss having nothing to do and returning | correct |
+| 190 | The idiom 'see eye to eye' means — | to agree completely | two faces look eye to eye with nothing between them | the distractors gloss avoiding the main point and talking shop | correct |
+| 191 | The idiom 'shed crocodile tears' means — | to show false sorrow | the crocodile weeps while it devours | the distractors gloss overspending and credit refused | correct |
+| 192 | The idiom 'show the white feather' means — | to show cowardice | the white feather marked a poor fighting cock | the distractors gloss changing owner and nervousness | correct |
+| 193 | The idiom 'sit on the fence' means — | to avoid taking sides | the fence has a side on each hand and the sitter takes neither | the distractors gloss a tiny amount and being compelled | correct |
+| 194 | The idiom 'smell a rat' means — | to suspect something wrong | the dog smells the rat hidden in the wall | the distractors gloss a wealthy person and a mild penalty | correct |
+| 195 | The idiom 'spill the beans' means — | to reveal a secret | the beans spill out of the tipped jar | the distractors gloss learning a skill and a mistake | correct |
+| 196 | The idiom 'stand one's ground' means — | to maintain one's position | the soldier holds the ground he stands on | the distractors gloss running away and changing attitude | correct |
+| 197 | The idiom 'steal a march' means — | to gain an advantage secretly | the march is made before dawn without the enemy's knowledge | the distractors gloss giving up a habit and paying the bill | correct |
+| 198 | The idiom 'stick to one's guns' means — | to maintain one's stand firmly | the gunner keeps his piece in place under fire | the distractors gloss confusing a situation and a bargain | correct |
+| 199 | The idiom 'to be in two minds' means — | to be unable to decide | two minds pull in two directions at once | the other options describe agreement, free speech or frequent change of decision | correct |
+| 200 | The idiom 'strain every nerve' means — | to make the utmost effort | every nerve is stretched to its limit | the distractors gloss paying the bill and a small amount | correct |
+| 201 | The idiom 'take a back seat' means — | to take a less important position | the back seat of the carriage gives no control | the distractors gloss disturbing a stable situation and a firm stand | correct |
+| 202 | The idiom 'take to task' means — | to rebuke | the offender is called to the assigned task and questioned | the distractors gloss neatness and beginning from the start | correct |
+| 203 | The idiom 'talk shop' means — | to talk about one's work | the shopkeeper talks of his trade with another of the trade | the distractors gloss an extra benefit and a small value | correct |
+| 204 | The idiom 'tall talk' means — | boastful talk | the talk is taller than the fact | the distractors gloss a risky situation and a bargain | correct |
+| 205 | The idiom 'the last word' means — | the final decision | the last word closes the argument | the distractors gloss doubt and spoken comment | correct |
+| 206 | The idiom 'throw cold water' means — | to discourage | cold water puts out the enthusiasm as it puts out a fire | the distractors gloss refreshing and cooling | correct |
+| 207 | The idiom 'throw dust in one's eyes' means — | to deceive | the dust blinds the eyes so the truth cannot be seen | the distractors gloss discomfort and clumsiness | correct |
+| 208 | The idiom 'tide over' means — | to help through a difficulty | the tide carries the boat over the shallow bar | the distractors gloss a writer and a talented man | correct |
+| 209 | The idiom 'till the cows come home' means — | for a very long time | the cows return only at dusk, so the wait is long | the distractors gloss great excitement and a festive day | correct |
