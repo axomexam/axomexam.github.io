@@ -1,0 +1,45 @@
+{
+ "batch": 740,
+ "file": "data/exams/adre-grade-3/elementary-mathematics/mensuration-2d/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 144 items with q.en/as, four options, correct and explanation.en/as. Every numeric item is a formula on numbers printed in its stem, so the whole file can be recomputed",
+ "mode": "144-item 2-D mensuration drill: 20 rectangles x (area, perimeter), 20 squares x (area, perimeter), 20 triangles, 20 circles x (area, circumference, pi = 22/7) and 4 formula items. Recomputed with exact fractions: 120 exact keys, 20 correct two-decimal roundings, 4 formula keys confirmed. Then a second pass for the defect classes recomputation cannot see: duplicate facts, unit mismatches in options, and near-miss distractors at a different rounding precision",
+ "summary": {
+  "scanned": 144,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 144,
+  "already_correct": 144,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "144/144 recomputed from the stem alone, and a fresh sample of 21 with seed 740 matched 21/21",
+  "gate": "PASS 144/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A36 B36 C36 D36, longest run 1",
+   "after": "A36 B36 C36 D36, longest run 1"
+  },
+  "removal": "144->144, 0 questions/options removed",
+  "parity": "4 formula option sets (Q140-Q143) were English-only and are now glossed",
+  "verified_rows": 144,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 144 - correct, every value is computed from the stem",
+  "unverified": "no claim rests on an outside source"
+ },
+ "defects": [],
+ "notes": [
+  "**No wrong key and no duplicate fact.** The 20 circle keys that are not integers (3.14, 6.29, 12.57, 25.14, 31.43, 37.71, 50.29, 56.57, 62.86, 69.14, 75.43, 78.57, 113.14, 201.14, 254.57, 314.29, 380.29, 452.57) were each compared with the exact 22/7 fraction and each is the correct two-decimal rounding. The other 120 keys are exact integers.",
+  "**Three extra passes ran because recomputation alone leaves three other defect classes**: duplicate facts (none - all 20 rectangles, 20 squares, 20 radii are distinct and the same rectangle is asked once for area and once for perimeter, which is not a duplicate), unit mismatches (none outside the four formula items, where units do not apply), and near-miss distractors at another rounding precision (none - the only near-exact option in each circle item is the keyed one).",
+  "**Q142's stem is a formula question, not a figure question**, so the 2-D unit check correctly skips it.",
+  "**Positions were already perfect**: 36/36/36/36 with no run longer than one, so nothing was reshuffled.",
+  "**The whole file is a repetition drill** - seven templates times twenty number sets - which is why the arithmetic check could be complete rather than sampled."
+ ]
+}
