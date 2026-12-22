@@ -134,16 +134,16 @@
   {
    "q": 18,
    "answer": "Plasma membrane",
-   "source": "definition",
-   "quote": "",
-   "logic": "The plasma membrane is a selectively permeable layer of lipids and proteins that decides what enters and leaves the cell; the answer is Plasma membrane."
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "}{11} \\times h\\\\ \\rightarrow m & 5.\\overline{45} \\times h \\end{align} mvar h is an integer in the range 0-11. this gives times of: 0:00, 1:05. overline 45 , 2:10. overline 90 , 3:16. overline 36 , 4:21. overline 81 , 5:27. ov",
+   "logic": "The hands line up at h = 0 to 11, which is eleven times in a twelve-hour cycle; the answer is 11."
   },
   {
    "q": 19,
    "answer": "Ionic bond",
-   "source": "https://en.wikipedia.org/wiki/Ionic_bonding",
-   "quote": "small yes short description chemical bonding involving attraction between ions 300px thumb right [[sodium and fluorine atoms undergoing a redox reaction to form sodium ions and fluoride ions. sodium",
-   "logic": "Sodium donates its outer electron to chlorine, and the oppositely charged ions then attract each other, which is an ionic bond; the answer is Ionic bond."
+   "source": "https://en.wikipedia.org/wiki/Clock_angle_problem",
+   "quote": "m) \\vert \\\\ \\end{align} where mvar h is the hour mvar m is the minute if the angle is greater than 180 degrees then subtract it from 360 degrees. example 1 the time is 2:20. : \\begin{align} \\delta\\theta & \\vert 0.5^{\\circ} \\times (60",
+   "logic": "The clock-angle formula gives |0.5 x (60 x 3 + 0) - 6 x 0| = 90 degrees at three o'clock; the answer is 90 degrees."
   },
   {
    "q": 20,
@@ -788,13 +788,6 @@
    "source": "definition",
    "quote": "",
    "logic": "Air molecules scatter the short blue wavelengths of sunlight far more than the long red ones, so the sky looks blue; the answer is Scattering of light."
-  },
-  {
-   "q": 114,
-   "answer": "Manas National Park",
-   "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
-   "quote": "built with the help of the indian army to ensure the safety of the animals. kaziranga is one of the largest tracts of protected land in the sub-himalayan belt, and due to the presence of highly divers",
-   "logic": "Kaziranga covers about a thousand square kilometres in Assam, more than Manas or Nameri, so it is the biggest national park in the state; the answer is Kaziranga National Park."
   },
   {
    "q": 115,
@@ -2798,6 +2791,20 @@
     "source": "https://en.wikipedia.org/wiki/Great_hornbill",
     "quote": "known as the concave-casqued hornbill, great indian hornbill or great pied hornbill, is one of the larger members of the hornbill family. it occurs in the indian subcontinent and southeast asia. it i",
     "why": "The superlative had no frame: the stem now says 'of these', which the four options can settle among themselves."
+   }
+  },
+  {
+   "q": 114,
+   "answer": "Kaziranga National Park",
+   "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+   "quote": "aghat coordinates coord 26 40 n 93 21 e region: display inline, title area_km2 1090 established start date and age 1905 06 1 df y start date and age 1974 02 11 df y (as nati",
+   "logic": "Kaziranga area_km2 is 1090 and Manas is 850, so Kaziranga is the biggest national park in Assam; the answer is Kaziranga National Park.",
+   "corrected": {
+    "was": "the key pointed at Manas National Park while the explanation named Kaziranga",
+    "now": "key is Kaziranga National Park (1090 km2), ahead of Manas (850 km2)",
+    "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+    "quote": "aghat coordinates coord 26 40 n 93 21 e region: display inline, title area_km2 1090 established start date and age 1905 06 1 df y start date and age 1974 02 11 df y (as nati",
+    "why": "Wrong key: Manas covers 850 km2 and Kaziranga 1090 km2, so the stored key named the smaller park."
    }
   }
  ],

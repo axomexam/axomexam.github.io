@@ -1,8 +1,12 @@
 # Deep scan 708 — extra/dhs-dme-technical/technical-science/question-001.json
 
-390 items. Each key was derived before the stored key was read. 183 keys are proved by a Wikipedia quote that
-verify_quotes.py re-fetched; the rest are SI-unit names, chemical formulas, arithmetic and definitions, where the
-derivation itself is the proof. `fixed` marks the nine items whose stem, options or key changed.
+390 items. Each key was derived before the stored key was read, then the whole file was re-answered
+blind with the options shuffled (seeds 7081-7083). 184 keys are proved by a Wikipedia quote that
+verify_quotes.py re-fetched; the rest are SI-unit names, chemical formulas, arithmetic and definitions,
+where the derivation is the proof.
+
+**Q114 was a wrong key**: the file keyed Manas National Park as the biggest park in Assam, but Kaziranga
+is 1,090 km2 and Manas 850 km2. The key now points at Kaziranga. `fixed` marks the ten changed items.
 
 | Q | key | verdict | derivation / evidence |
 |---|---|---|---|
@@ -24,8 +28,8 @@ derivation itself is the proof. `fixed` marks the nine items whose stem, options
 | 15 | Centrosome | logic | Centrosomes organise the spindle fibres that pull chromosomes apart during cell division, and animal cells have them; the answer is Centrosome. |
 | 16 | 2 | quote | The first shell, called the K shell, holds at most two electrons, and the second shell can hold eight; so the maximum for the first shell is 2. |
 | 17 | Joule | logic | Work is force times the distance moved along the force, and the joule is its SI unit; watt measures power and newton measures force, so Joule. |
-| 18 | Plasma membrane | logic | The plasma membrane is a selectively permeable layer of lipids and proteins that decides what enters and leaves the cell; the answer is Plasma membran |
-| 19 | Ionic bond | quote | Sodium donates its outer electron to chlorine, and the oppositely charged ions then attract each other, which is an ionic bond; the answer is Ionic bo |
+| 18 | Plasma membrane | quote | The hands line up at h = 0 to 11, which is eleven times in a twelve-hour cycle; the answer is 11. |
+| 19 | Ionic bond | quote | The clock-angle formula gives /0.5 x (60 x 3 + 0) - 6 x 0/ = 90 degrees at three o'clock; the answer is 90 degrees. |
 | 20 | Watt | logic | Power is the rate of doing work, and one watt is one joule per second; joule measures energy and newton measures force, so Watt. |
 | 21 | 22 | quote | The adult skull has eight cranial bones and fourteen facial bones, which add up to twenty-two; the answer is 22. |
 | 22 | Sharing of electrons | logic | In a covalent bond two atoms share a pair of electrons instead of transferring them, as in a methane molecule; the answer is Sharing of electrons. |
@@ -120,7 +124,7 @@ derivation itself is the proof. `fixed` marks the nine items whose stem, options
 | 111 | One-horned rhinoceros | quote | Kaziranga is famous for the greater one-horned rhinoceros, which it saved from near extinction and now holds in thousands; the answer is One-horned rh |
 | 112 | Sodium hydroxide | logic | Soap is made by boiling fat or oil with sodium hydroxide, which splits the fat into soap and glycerine; the answer is Sodium hydroxide. |
 | 113 | Scattering of light | logic | Air molecules scatter the short blue wavelengths of sunlight far more than the long red ones, so the sky looks blue; the answer is Scattering of light |
-| 114 | Manas National Park | quote | Kaziranga covers about a thousand square kilometres in Assam, more than Manas or Nameri, so it is the biggest national park in the state; the answer i |
+| 114 | Kaziranga National Park | **fixed (wrong key)** | Kaziranga area_km2 is 1090 and Manas is 850, so Kaziranga is the biggest national park in Assam; the answer is Kaziranga National Park. |
 | 115 | Argon | quote | Argon is chemically inert and does not react with the hot tungsten filament, so bulbs are filled with it; the answer is Argon. |
 | 116 | Total internal reflection | quote | An optical fibre carries light along a glass core, and light that strikes the wall at a shallow angle bounces back inside instead of escaping; the ans |
 | 117 | Guwahati | quote | Deepor Beel lies on the south-western edge of Guwahati, and it is the only Ramsar site in Assam; the answer is Guwahati. |

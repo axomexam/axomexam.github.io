@@ -1384,3 +1384,47 @@ same fact; no key is wrong.
 | `deep_check.py` | 176 OK, 7 notation variants (listed above), 207 NOENTRY by design |
 | `unverified_check.py` | nothing open in this file |
 | blind re-audit (`seed(708)`, 21 shuffled) | 21/21 |
+
+## Second pass — full blind re-scan (390/390)
+
+After the first pass reported zero wrong keys, the whole file was re-answered blind: three sheets of
+130 items, options shuffled, keys hidden (`random.seed(7081..7083)`), every answer derived before looking.
+**389 of 390 matched. One did not.**
+
+| Q | Question | Stored key | Correct | Evidence |
+|---|---|---|---|---|
+| 114 | biggest national park in Assam | **Manas National Park** | **Kaziranga National Park** | Wikipedia infobox: Kaziranga `area_km2 = 1090`, Manas `area_km2 = 850` |
+
+Why the first pass missed it: the explanation I had written already named Kaziranga ("Kaziranga covers about
+a thousand square kilometres … more than Manas"), so the item *looked* consistent — the contradiction was
+between the explanation and the key, and no gate compared those two fields. `audit_file.py` only asks that
+the key point at a real option; `crosscheck.py` compares the answer with the stem, not with the explanation.
+
+The key now points at Kaziranga, and the explanation states both areas (1,090 vs 850) so the comparison is
+explicit rather than a bare superlative.
+
+### New gate: crosscheck rule G
+
+`audit/crosscheck.py` now has a sixth rule: if the explanation says "the answer is X" and X is not the keyed
+option, flag it. This file is **0/390** under rule G. Repo-wide the rule shows 2 hits, both paraphrases in
+older files (`court-scientific-literature` Q10, `human-body` Q3), which is the expected false-positive rate
+for a phrase-level test.
+
+### Two clock items re-proved from the formula
+
+Q18 and Q19 had no quote in the first pass. Both are now pinned to the clock-angle formula on Wikipedia:
+the hands are superimposed for `h = 0 … 11`, which is **11 times in 12 hours**, and
+`|0.5 x (60 x 3 + 0) - 6 x 0| = 90`, so three o'clock is **90 degrees**.
+
+### Gates after the fix
+
+| Check | Result |
+|---|---|
+| `audit_file.py --check` | PASS 390 clean / 0 failing |
+| `crosscheck.py` | A0 C0 E0 F0 **G0** |
+| `answer_positions.py` | A97 B98 C98 D97, longest run 2 |
+| `no_removal.py` | 390 → 390 |
+| `verified_coverage.py` | PASS |
+| `verify_quotes.py` | **184 OK** / 0 PART / 0 MISS / 0 ERR |
+| `deep_check.py` | 175 OK, 9 notation rows, 206 NOENTRY by design |
+| blind re-scan, 390 items | **390/390** after the fix |

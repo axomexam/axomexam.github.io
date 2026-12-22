@@ -87,6 +87,16 @@ def check_file(path):
             out.append(('F', i, 'two options are word-for-word identical'))
         if (NEG.search(s) or NEG_LOWER.search(s)) and not NEG_ANS.search(str(a)):
             out.append(('E', i, f'negative stem, answer reads positive: {a}'))
+        # G: the explanation names an answer that is not the keyed option. A bank
+        # can carry the right explanation next to the wrong key, and no other
+        # check looks at both at once.
+        ex = q.get('explanation')
+        ex = ex.get('en', '') if isinstance(ex, dict) else (ex or '')
+        m = re.search(r'the answer is\s+([^.;]+)', ex, re.I)
+        if m:
+            said, key = norm(m.group(1)), norm(a)
+            if said and key and said not in key and key not in said:
+                out.append(('G', i, f'explanation says "{m.group(1).strip()}" but the key is {a}'))
     return out
 
 
@@ -106,6 +116,7 @@ def main():
             hits[rule].append((p.split('/')[-1], i, detail))
 
     names = {'A': 'answer printed in stem', 'C': 'stem year vs answer year',
+             'G': 'explanation names a different answer',
              'E': 'negative stem, positive answer',
              'F': 'duplicate option text'}
     for rule in sorted(names):
