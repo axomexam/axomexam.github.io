@@ -1,0 +1,47 @@
+{
+  "batch": 688,
+  "file": "data/exam-mock-sets/dhs-dme/set-10.json",
+  "date": "2026-12-22",
+  "mode": "100-question strict deep check: every key solved independently, arithmetic recomputed, grammar rules applied, Assam, polity, science and current-affairs claims quoted from Wikipedia, Assamese glosses audited, positions rebalanced inside questions only",
+  "summary": {
+    "scanned": 100,
+    "wrong_key": 1,
+    "unsourced_claim": 3,
+    "wrong_figure": 0,
+    "structural": 4,
+    "duplicate_fact": 0,
+    "over_claim": 0,
+    "defects_total": 8,
+    "factual_wrong": 1,
+    "structural_fixes": 8,
+    "total_corrections": 8,
+    "explanation_rewrites": 100,
+    "already_correct": 92,
+    "removed": 0,
+    "rebalanced": 75,
+    "blind_reaudit": "21/21",
+    "gate": "PASS 100/0",
+    "crosscheck": "A0 C0 E0 F0",
+    "positions": {
+      "before": "A23 B19 C31 D27, longest run 3",
+      "after": "A25 B25 C25 D25, longest run 1"
+    },
+    "removal": "100->100, 0 questions/options removed",
+    "parity": "EN >=90 chars, AS >=70 chars, AS >=0.5 of EN; ASCII digits in AS; every glossed option distinct",
+    "deep_check": "31 OK, 0 ANSWER, 0 QUOTE, 69 NOENTRY",
+    "verified_rows": 100,
+    "verified_quotes": "31 OK, 0 MISS/PART/ERR",
+    "unverified": "none new; the global unverified_check backlog is unchanged at 38 files"
+  },
+  "notes": [
+    "One wrong key: Q30 asked which pass connects Assam with Bhutan and keyed Nathu La, while its own explanation named Jelep La. Neither pass reaches Assam - Nathu La and Jelep La are in Sikkim, Shipki La in Himachal Pradesh and Bomdi La in Arunachal Pradesh - so the stem now asks for the pass in Himachal Pradesh and the key is Shipki La.",
+    "Q52 called the Brahmaputra the lifeline of Assam, a phrase the river article does not carry; the stem now rests on the river entering the Assam Valley and flowing west.",
+    "Q58 keyed Dibrugarh as the Tea City of India, but the Dibrugarh article does not use that epithet; the stem now asks which city lies in the Barak Valley and Silchar is the only one.",
+    "Q60 asked for the estate producing the finest tea; none of the four estates has an article and finest tea cannot be sourced, so the question now asks for the world's largest tea-growing region, which the Assam tea page states.",
+    "Q44 had two correct options: Wikipedia gives City of Lakes as a nickname for both Udaipur and Bhopal. Bhopal was replaced by Mumbai (City of Dreams) and Udaipur stayed keyed.",
+    "Rule A leaks: Q22 listed all four options inside the stem and printed the keyed Guwahati, Q77's Rs 80 sat inside the Rs 8000 of the stem, and Q14's renaming puzzle printed the keyed Land, which no rewording can avoid. Q22 and Q77 were reworded or re-rated, Q14 became a series question (2, 6, 12, 20, 30 -> 42).",
+    "Ten option sets were bare English (in/on/at/of, the four prefer sentences, finish/finished/finishes/finishing, more tall/tallest/tall/taller, best/good/better/well, the four word-order options, the four punctuation options, RAIN/TABLE/ACT/SUGAR, LTMAZH/LTLAZG/LSLAZH/LTLAZH, than/when/then/that) and now carry a distinct Assamese gloss keyed to their own English text.",
+    "All 100 explanations were rewritten: the batch opened with 99 EN and 94 AS under the length floor and 86 EN / 82 AS tautologies, and every explanation now runs past 100 characters in both languages.",
+    "75 questions only had their options reordered for position balance; after the rebalance every keyed option was compared with git show HEAD and only the six intended keys differ."
+  ]
+}
