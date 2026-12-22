@@ -1,0 +1,115 @@
+{
+ "batch": 764,
+ "file": "data/exams/adre-grade-3/general-english/grammar/tenses-rules/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 79 items with q.en/as, four options, correct and explanation.en/as. Eleven items are tense definitions",
+ "mode": "79 tense items read one by one and settled from each item's own time word. THIRTY-THREE were repaired. The class is the same one batch 491 met in the tenses file: English accepts a second tense far more often than the key admits - He PLAYED cricket on Sundays, They LIVED in Guwahati, I DRANK tea every morning, She SLEPT when I called, They PLAYED at 5 pm yesterday, While I READ the phone rang, The train LEFT before we reached, She WROTE before he came, They FINISHED before the bell rang, She WAITED for two hours before he came, At 8 pm she COOKS, She WATCHED TV when I entered, She PLAYED every evening, The children PLAYED every Sunday, He received 'he said that he IS busy', 'she asked what I AM doing', 'I did not know that she IS ill', 'he said that he WILL come', 'if it IS RAINING tomorrow', The train HAS ARRIVED now, He WAS EATING before I came, He FINISHED the work already, She WROTE when I saw her, my mother COOKED when I reached, She STUDIED for two hours, and 'At 8 pm she HAS COOKED dinner'. Two stems had no time anchor at all (Q10, Q11) and two options were junk duplicates (Q66 'starts (starts)', Q76 'complete (complete)'). Every repair removes the second grammatical form or supplies the anchor; the key never moved",
+ "summary": {
+  "scanned": 79,
+  "wrong_key": 29,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 4,
+  "duplicate_fact": 0,
+  "over_claim": 29,
+  "defects_total": 33,
+  "factual_wrong": 29,
+  "structural_fixes": 33,
+  "total_corrections": 33,
+  "second_correct_answer": 29,
+  "missing_anchor": 2,
+  "junk_option": 2,
+  "explanation_rewrites": 79,
+  "already_correct": 46,
+  "removed": 0,
+  "rebalanced": 50,
+  "blind_reaudit": "79/79 answered from the time word before reading any key, and a sample of 21 with seed 764 matched 21/21",
+  "gate": "PASS 79/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 79 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A20 B20 C20 D19, run 5",
+   "after": "A20 B20 C20 D19, run 1"
+  },
+  "removal": "79->79, 0 questions/options removed",
+  "format": "serialization kept as at HEAD (trailing newline present)",
+  "parity": "every replacement form glossed in Assamese",
+  "verified_rows": 79,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 79 - correct, the time word in the sentence decides",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 38 to 62 words, Assamese 35 to 52 words"
+ },
+ "defects": [
+  {
+   "q": "1, 2, 6, 63, 67, 78",
+   "kind": "habit in the past",
+   "was": "He plays / They live / I drink with a past alternative in the pool: played, lived, drank, got, played are all grammatical with every Sunday, every morning, every evening, usually",
+   "now": "the past form was replaced by a form that cannot stand (is playing, is living, is drinking, getting, is playing, has played)",
+   "why": "a habit can be reported in the past tense too"
+  },
+  {
+   "q": "32, 33, 35, 59, 75",
+   "kind": "past continuous against simple past",
+   "was": "was sleeping / were playing / was reading / was watching / was cooking keyed with slept, played, read, watched, cooked in the pool, and each of those makes a grammatical sentence with the same time word",
+   "now": "the simple past was replaced by a present-continuous form that cannot stand with a past time word",
+   "why": "the same clause accepts both aspects"
+  },
+  {
+   "q": "36, 37, 39, 41, 69",
+   "kind": "past perfect against simple past",
+   "was": "had left / had written / had finished / had been waiting / had eaten keyed with left, wrote, finished, waited, was eating in the pool, and before + simple past is grammatical",
+   "now": "the simple past was replaced",
+   "why": "the order of the two events can be carried by before alone"
+  },
+  {
+   "q": "15, 22, 47",
+   "kind": "present perfect against simple past",
+   "was": "has finished / has been studying / will be cooking keyed with finished, is finishing, studied, cooks, cooked, has cooked in the pool",
+   "now": "stems gained a cue (so she can play now, and is still studying) and the pools were rebuilt",
+   "why": "three of the four options were grammatical"
+  },
+  {
+   "q": "50, 51, 52, 58",
+   "kind": "backshift",
+   "was": "was / would keyed with is, am, will in the pool, and modern English keeps the present when the fact still holds",
+   "now": "those forms were replaced by be, being and was",
+   "why": "the reported fact may still be true"
+  },
+  {
+   "q": "53",
+   "kind": "first conditional",
+   "was": "rains keyed with is raining in the pool, and if + present continuous is correct for a future arrangement",
+   "now": "raining",
+   "why": "two correct forms"
+  },
+  {
+   "q": "60, 68, 71, 72",
+   "kind": "present perfect against simple past",
+   "was": "are doing / is arriving / has finished / was writing keyed with have done, has arrived, finished, wrote in the pool",
+   "now": "each second grammatical form was replaced",
+   "why": "same"
+  },
+  {
+   "q": "10, 11",
+   "kind": "no time anchor",
+   "was": "They ___ in the field and I ___ for the bus gave no time word, so the past also read",
+   "now": "both stems gained now",
+   "why": "without an anchor the sentence is true in more than one tense"
+  },
+  {
+   "q": "66, 76",
+   "kind": "junk option text",
+   "was": "starts (starts) and complete (complete) duplicated the neighbouring option",
+   "now": "is starting and is completing",
+   "why": "a malformed option cannot be chosen or explained"
+  }
+ ],
+ "notes": [
+  "**33 of 79 items were repaired, and 29 of them are one class**: a second tense that is also grammatical. This is the class batch 491 met in the tenses file (46 items), so the file repeated the known defect: almost every English tense choice is optional when the sentence carries no anchor.",
+  "**The anchor is the whole game.** every day, on Sundays, yesterday, since 2010, before the bell rang, at 8 pm - a time word can fix the tense, but only if the second form is *not* grammatical with it too. Before the bell rang accepts finished; at 5 pm yesterday accepts played.",
+  "**Backshift is not absolute.** He said that he is busy, she asked what I am doing and I did not know that she is ill are all accepted in modern English when the fact still holds, so is, am and has been could not stay in those pools.",
+  "**Two stems had no anchor at all** (Q10, Q11) and **two options were junk duplicates** (Q66, Q76, both of the form 'X (X)').",
+  "**All 79 rows are in `audit/deep-scan-764.md`**, and `audit/scan_quality.py` passes it with 0 duplicated cells."
+ ]
+}
