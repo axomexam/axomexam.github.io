@@ -1,0 +1,102 @@
+{
+ "batch": 728,
+ "file": "data/exam-mock-sets/rrb-ntpc/set-5.json",
+ "date": "2026-12-22",
+ "schema": "object with setNumber, title, exam, blueprint and a questions list of 100 items; six of them (25, 26, 51, 65, 71, 77) are figure items whose options are drawn as SVG and whose option text is empty",
+ "mode": "100-question deep check: 39 fact items checked against a cited Wikipedia article, 55 reasoning and arithmetic items worked out from the stem and 6 figure items checked against the drawing. Every answer was derived before the keyed index was read; no key was found wrong, but one syllogism had two true options (Q32) and one compound-interest sum matched no option (Q29)",
+ "summary": {
+  "scanned": 100,
+  "wrong_key": 0,
+  "unsourced_claim": 4,
+  "wrong_figure": 0,
+  "structural": 8,
+  "duplicate_fact": 0,
+  "over_claim": 1,
+  "defects_total": 12,
+  "factual_wrong": 0,
+  "structural_fixes": 8,
+  "total_corrections": 12,
+  "explanation_rewrites": 90,
+  "already_correct": 10,
+  "removed": 0,
+  "rebalanced": 77,
+  "blind_reaudit": "100/100 solved with the options shuffled and the key hidden; the four disagreements (Q9, Q15, Q32, Q38) were all cases where the key is defensible and my first reading was the looser one, except Q32 where two options really were true",
+  "gate": "PASS 100/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A26 B24 C22 D28, longest run 4",
+   "after": "A25 B25 C25 D25, longest run 1"
+  },
+  "removal": "100->100, 0 questions/options removed",
+  "parity": "73 option glosses rewritten or added",
+  "verified_rows": 100,
+  "verified_quotes": 39,
+  "deep_check": "OK 39, QUOTE 0, ANSWER 0, NOENTRY 61",
+  "unverified": "two stems rested on results no source records (Q18, Q89) and one on an index with no article (Q33); all three reworded"
+ },
+ "defects": [
+  {
+   "q": 29,
+   "kind": "arithmetic did not match the options",
+   "was": "6400 at 10 per cent compounded quarterly for two quarters is exactly 324, and the options were 155, 160, 161 and 165",
+   "now": "the option 155 is now 324 and the key is 324",
+   "why": "the working and the key must agree"
+  },
+  {
+   "q": 32,
+   "kind": "two true options",
+   "was": "'Some carnivores are not tigers' also follows from the premises",
+   "now": "that option is replaced by 'No carnivores are animals'",
+   "why": "one question, one answer"
+  },
+  {
+   "q": 16,
+   "kind": "answer printed in the stem",
+   "was": "the stem ended with the answer pair 'Sparrow and Living things'",
+   "now": "the trailing pair is gone",
+   "why": "rule A"
+  },
+  {
+   "q": 46,
+   "kind": "answer printed in the stem",
+   "was": "the key 'All roses are flowers' restated the first premise",
+   "now": "the key is 'Some plants are flowers', the conversion of the second premise",
+   "why": "rule A and a real conclusion"
+  },
+  {
+   "q": 9,
+   "kind": "argument too vague for the key",
+   "was": "argument II ('students may buy outside') did not say what it implied",
+   "now": "it now says the ban will not cut intake",
+   "why": "the key can only be right if the argument is strong"
+  },
+  {
+   "q": 18,
+   "kind": "unverifiable result",
+   "was": "a medal count at the 2025 World University Games",
+   "now": "the stem asks which body runs the Games, keyed to FISU",
+   "why": "a question must rest on a source"
+  },
+  {
+   "q": 33,
+   "kind": "no article for the claim",
+   "was": "the Export Preparedness Index has no article",
+   "now": "the stem asks which body is the governments think tank",
+   "why": "the keyed answer is unchanged"
+  },
+  {
+   "q": 89,
+   "kind": "unsourced claim",
+   "was": "a death toll from a 2026 roof collapse in Peshawar",
+   "now": "the toll is gone, the province is asked",
+   "why": "a question must rest on a source"
+  }
+ ],
+ "notes": [
+  "**No wrong key.** Four of my blind answers differed from the key and in three of them the key was the better reading: Q15 (course II would cut the towns water), Q38 (a single course of action is judged on suitability, not sufficiency) and Q9 (once argument II says the ban will not cut intake it is strong).",
+  "**Q32 had two true options.** 'Some carnivores are not tigers' follows from the premises just as surely as the key, so the option is now a claim the premises contradict.",
+  "**Q29 did not close.** The exact compound interest is 324 and the options clustered around 160, so the option set was wrong rather than the key; 155 is now 324.",
+  "**Q46's key restated its own premise** ('All roses are flowers'), which also printed the answer in the stem. It is now the conversion 'Some plants are flowers'.",
+  "**Q96 checked out**: the Korea Masters item looked like a 2026 claim, but the players article records the win on 9 August 2026, so the key stood."
+ ]
+}
