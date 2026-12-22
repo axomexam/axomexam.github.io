@@ -7244,7 +7244,7 @@ items were written during batches 175 to 211 and still apply.
 | | |
 |---|---|
 | Files in `data/content/gk/` | 221 |
-| Audited with a ledger | 789 ledgers (batches 1 to 779, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
+| Audited with a ledger | 790 ledgers (batches 1 to 781, **383 was never used**), plus 1 sweep record (`audit/sweep-dup-values.json`, batch 753); batch 774 is a named second pass (`audit/ledger-synonyms-pass2-774.json`) |
 | Last push | PR #133, squash `f80bfa1f`, batches 731 to 767 (37 files, 16 wrong answers, 9 second-answer repairs, 20 structural), Pages build success. Earlier: PR #132, squash `0ff11604`, batches 687 to 730 (44 files, 4,400 questions, 27 wrong answers); PR #131, squash `4fd76df3`, batches 652 to 686. Earlier: PR #130, squash `55bddb73`, batches 631 to 651; PR #128, squash `5fd8231a`, batches 589 to 620; PR #127, squash `e9d82308`, hero count fix to **1,19,865 questions / 981 topics / 24 PDFs** |
 | Left | **592 files, 75,359 questions** (`coverage.py`). This is the owner scope of 1,372 files / 1,19,865 questions. |
 | Questions scanned | 45,294 distinct (progress.py); `coverage.py` reads 781 audited files / 45,268 questions because one 25-question ledger is duplicated and batch 761 re-scans a file already counted |
@@ -8537,6 +8537,13 @@ reduced, so exactly one option per question now holds the keyed value.
 **Lesson**: `crosscheck`'s duplicate-option test compares TEXT, so "10 : 6" and "5 : 3" pass as different options while being the same
 number. Any question whose options are ratios, fractions, percentages or decimals must be checked for **equal VALUE**, not equal text -
 this class silently makes a second option correct.
+### Batch 782, the same word keyed twice
+parts-of-speech, 412 q: blind 21 first (seed 781, keys hidden, 21/21), then a full read of all 412. **One wrong key**: Q314 keyed
+*until* in "We waited until the rain stopped" as a **Preposition**, but it introduces the clause "the rain stopped" - and Q358 keys
+the identical structure as a **Conjunction**. The file contradicted itself, which is how the error was caught.
+**Lesson**: the cheapest wrong-key test on a grammar file is **the same word in the same structure keyed twice** - inconsistent keys
+are self-proving. Also: on a label file the WordNet tests produce artefacts (mice/mouse, success/successfully), so only
+T3/T9/T11/T12 are gates there.
 ### Batch 780-781, what a fast scan really is
 The owner asked how a 412-item file can be read so quickly. Honest answer: the file goes into context in one pass, so the reading
 is *wide, not deep* - good at "does the key fit the stem", bad at "is a distractor also right". The tools ask the second question.
