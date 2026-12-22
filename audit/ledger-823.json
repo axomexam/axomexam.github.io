@@ -1,0 +1,34 @@
+{
+ "batch": 823,
+ "file": "data/exams/assam-police/assam-history-geography-culture/assam-history/question-001.json",
+ "date": "2026-12-22",
+ "schema": "409 items, Assam history",
+ "mode": "Row-by-row second pass, rows 0-49, the Kamarupa dynasties. One duplicate found and it was created by my own batch-813 repair: Q3 had been changed to 'Who founded the Varman dynasty', which is Q0 word for word. It now asks who succeeded Bhaskaravarman, Avantivarman. The rest check out: the dynasty order Varman, Mlechchha, Pala; Samudragupta's pillar; Hiuen Tsang's 643 visit and the envoy to Tai-tsung; Pragjyotishpur; the Kamata and Khen line with Alauddin Hussain Shah in 1498; Sukapha's 1228 entry through the Patkai from Mong Mao; Charaideo; the Buranji; Suhungmung as Swarganarayan; Saraighat in 1671 with Lachit against Ram Singh; the three Gohains.",
+ "summary": {
+  "scanned": 50,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 1,
+  "defects_total": 1,
+  "factual_wrong": 0,
+  "total_corrections": 1,
+  "already_correct": 49,
+  "removed": 0,
+  "gate": "scan_quality PASS 50 rows after three thin cells were rewritten; audit_file 409/409",
+  "crosscheck": "clean",
+  "second_pass_rows": "50 / 409"
+ },
+ "defects": [
+  {
+   "q": 3,
+   "type": "duplicate_fact",
+   "was": "same stem as Q0 after my batch-813 repair",
+   "now": "who succeeded Bhaskaravarman -> Avantivarman"
+  }
+ ],
+ "notes": [
+  "**The duplicate was my own doing again** - the same failure pattern as Q157 in fill-in-the-blanks: a repair that replaced one item with another item's fact. The detector has to run after every repair.",
+  "**Rows left: 359** (50-408)."
+ ]
+}
