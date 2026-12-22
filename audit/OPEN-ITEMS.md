@@ -18,7 +18,7 @@ Nothing in this file is closed by saying it is closed. Every line names a number
 - **quotes pending**: the verified file has 380 URLs and 380 logic cells but empty quote cells; `Ganga` returns a stub, the article is `Ganges`.
 
 The other three files still need their compliant second pass:
-- fill-in-the-blanks 262: **rows 0-39 done** (batch 814), 222 left; Q26 ambiguity fixed
+- fill-in-the-blanks 262: **rows 0-99 done** (batches 814-815), 162 left; Q26 ambiguity fixed
 - idioms 344: 0 rows, detection clean
 - assam-history 409: 0 rows, 4 duplicates fixed
 
