@@ -1,0 +1,37 @@
+{
+ "batch": 814,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/fill-in-the-blanks/question-001.json",
+ "date": "2026-12-22",
+ "schema": "262 items, preposition collocations",
+ "mode": "Row-by-row second pass, rows 0-39. Each row states the rule the item's own word selects and why each of the three distractors fails. One defect found: Q26 offered among as a distractor for 'popular ___ his students' while the key is with, and 'popular among his students' is equally correct - the distractor was replaced with to, which cannot follow popular.",
+ "summary": {
+  "scanned": 40,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "defects_total": 1,
+  "factual_wrong": 1,
+  "total_corrections": 1,
+  "already_correct": 39,
+  "removed": 0,
+  "gate": "scan_quality FAILED 26 thin rows first (3-5 word test cells); all rewritten; PASS 40 rows 0 duplicates",
+  "crosscheck": "clean",
+  "explanation_gate": "PASS 262/262",
+  "removal": "262->262",
+  "second_pass_rows": "40 / 262"
+ },
+ "defects": [
+  {
+   "q": 26,
+   "type": "wrong_key",
+   "was": "key with, distractors among/between/for - among also correct",
+   "now": "distractor to"
+  }
+ ],
+ "notes": [
+  "**Q26 was a two-valid-answers item**, the same species as the six found in batch 787: popular with and popular among are both standard.",
+  "**The scan gate rejected 26 of my 40 rows** for thin test cells - the rows were written as one-clause labels rather than tests. Rewritten one by one.",
+  "**Rows left: 222** (40-261)."
+ ]
+}

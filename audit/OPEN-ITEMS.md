@@ -17,7 +17,10 @@ Nothing in this file is closed by saying it is closed. Every line names a number
 - `audit/report-batch-794-812.md` is the consolidated report for that file (no per-batch reports were made while it ran - recorded, not hidden).
 - **quotes pending**: the verified file has 380 URLs and 380 logic cells but empty quote cells; `Ganga` returns a stub, the article is `Ganges`.
 
-The other three files still need their compliant second pass.
+The other three files still need their compliant second pass:
+- fill-in-the-blanks 262: **rows 0-39 done** (batch 814), 222 left; Q26 ambiguity fixed
+- idioms 344: 0 rows, detection clean
+- assam-history 409: 0 rows, 4 duplicates fixed
 
 ### 1. `assam-police/.../assam-history` — **CLOSED (batch 799)**
 - keys read end to end; fixed Q114 Barnadi, Q287 epithet, Q350 nomination, Q21/Q50/Q143/Q278 structural
