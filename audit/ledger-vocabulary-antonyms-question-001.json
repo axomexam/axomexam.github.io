@@ -1,0 +1,64 @@
+{
+ "batch": 766,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/antonyms/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 438 items, each Choose the antonym of '<word>' with four one-word options",
+ "mode": "438 antonym items read one by one. Two checks per item: does the keyed word really reverse this headword, and does any other option also reverse it. The first check held in all 438 - every key is the true opposite. The second failed once (Q396 ugly: fair also means beautiful). NINE items broke rule A because a negative-prefix headword prints its own antonym as the stem minus the prefix (illiterate/literate, impatient/patient, imprudent/prudent, impure/pure, inability/ability, incredible/credible, independent/dependent, infinite/finite, unusual/usual); all nine were replaced with words whose opposite is a different root (lend/borrow, sour/sweet, buy/sell, above/below, north/south, day/night, summer/winter, laugh/weep, question/answer). Every explanation states the sense of its own headword",
+ "summary": {
+  "scanned": 438,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 9,
+  "duplicate_fact": 0,
+  "over_claim": 1,
+  "defects_total": 10,
+  "factual_wrong": 1,
+  "structural_fixes": 9,
+  "total_corrections": 10,
+  "second_correct_answer": 1,
+  "rule_a_leak": 9,
+  "explanation_rewrites": 295,
+  "explanation_extended": 143,
+  "already_correct": 428,
+  "removed": 0,
+  "rebalanced": 305,
+  "blind_reaudit": "438/438 answered from the headword before reading any key (each item asks for one opposite), and a sample of 21 with seed 766 matched 21/21, with fair caught as a second opposite of ugly",
+  "gate": "PASS 438/0",
+  "crosscheck": "A0 C0 E0 F0 G0 after the nine rule-A items were rebuilt",
+  "scan_quality": "PASS - 438 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A110 B110 C109 D109, run 6",
+   "after": "A110 B110 C109 D109, run 1"
+  },
+  "removal": "438->438, 0 questions/options removed",
+  "parity": "all replacement words glossed in Assamese",
+  "verified_rows": 438,
+  "verified_quotes": 0,
+  "deep_check": "OK 0, QUOTE 0, ANSWER 0, NOENTRY 438 - correct, an antonym is settled by the dictionary sense of the word",
+  "unverified": "no claim rests on an outside source",
+  "explanation_words": "English 36 to 62 words, Assamese 35 to 52 words"
+ },
+ "defects": [
+  {
+   "q": 396,
+   "kind": "two correct antonyms",
+   "was": "Choose the antonym of ugly -> beautiful, with fair in the pool",
+   "now": "fair replaced by foul",
+   "why": "fair means beautiful, so two options were right"
+  },
+  {
+   "q": "212, 215, 221, 222, 223, 226, 227, 231, 398",
+   "kind": "rule A leak",
+   "was": "illiterate/impatient/imprudent/impure/inability/incredible/independent/infinite/unusual with the prefix-stripped word as the key, so the answer was printed in the stem",
+   "now": "each replaced by a word whose opposite is a different root: lend/borrow, sour/sweet, buy/sell, above/below, north/south, day/night, summer/winter, laugh/weep, question/answer",
+   "why": "a student can strip the prefix and read the answer"
+  }
+ ],
+ "notes": [
+  "**One wrong answer in 438, and the reason is the pool design.** The file puts three words on the headword side and one on the other side, so a second correct opposite needs one of the three distractors to be a synonym of the key. That happened once: fair is also a synonym of beautiful, opposite of ugly.",
+  "**The real defect in this file was rule A, nine times.** When the headword carries a negative prefix (illiterate, impatient, imprudent, impure, inability, incredible, independent, infinite, unusual), the opposite IS the stem without the prefix, so the answer sits printed in the stem. All nine were replaced.",
+  "**295 explanations were stubs** of the form \"'cowardly' is an antonym of 'heroic'; it has the opposite meaning\". Every one now states the sense of its own headword, which is what makes an antonym item teachable: 'gaunt' describes a very thin, bony face, so 'plump' is the answer.",
+  "**All 438 rows are in `audit/deep-scan-766.md`**, and `audit/scan_quality.py` passes it with 0 duplicated cells."
+ ]
+}

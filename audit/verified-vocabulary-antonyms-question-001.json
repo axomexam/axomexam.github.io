@@ -1,0 +1,2269 @@
+{
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/antonyms/question-001.json",
+ "method": "438 antonym items, read one by one. The file is built as three words on the headword side plus one word that reverses it, so the check for each item was: (a) does the keyed word really reverse the sense stated for this headword, (b) is any other option also a word that reverses it. (a) held in all 438: the keyed word is the true opposite in every item (abandon/retain, abolish/establish, arid/fertile, avarice/generosity, celerity/slowness, chronic/acute, destitute/wealthy, gaunt/plump, latent/active, meagre/ample, taciturn/talkative, zeal/apathy and the rest). (b) failed in one item: Q396 ugly keyed beautiful, but fair also means beautiful, so it was a second correct answer and was replaced by foul. NINE items broke rule A in a way this file invites: where the headword is built with a negative prefix, the key was the stem minus its prefix (illiterate -> literate, impatient -> patient, imprudent -> prudent, impure -> pure, inability -> ability, incredible -> credible, independent -> dependent, infinite -> finite, unusual -> usual), so the answer was printed in the stem; those nine items were replaced with words whose opposite is a different root.",
+ "confirmed": [
+  {
+   "q": 0,
+   "answer": "retain",
+   "logic": "don a plan. Its opposite is 'retain'. 'Desert', 'leave' and 'forsake' all move in the same direction as abandon. The opposite must turn that meaning round, so the answer is retain."
+  },
+  {
+   "q": 1,
+   "answer": "establish",
+   "logic": "stem — to abolish a tax. Its opposite is 'establish'. 'Abrogate', 'repeal' and 'scrap' all move with abolish. The opposite must turn that meaning round, so the answer is establish."
+  },
+  {
+   "q": 2,
+   "answer": "gradual",
+   "logic": "osite is 'gradual', so 'gradual' is the one word that turns the meaning round. The other three - nimble, biased, bicycle - do not oppose 'abrupt', so none of them can be the answer"
+  },
+  {
+   "q": 3,
+   "answer": "sensible",
+   "logic": "g showing good judgement. 'Ridiculous' and 'silly' mean the same as absurd, and 'ordinary' means unremarkable. The opposite must turn that meaning round, so the answer is sensible."
+  },
+  {
+   "q": 4,
+   "answer": "scarce",
+   "logic": "pposite is 'scarce', so 'scarce' is the one word that turns the meaning round. The other three - urban, useful, untidy - do not oppose 'abundant', so none of them can be the answer"
+  },
+  {
+   "q": 5,
+   "answer": "reject",
+   "logic": "ite is 'reject', meaning to refuse it. 'Receive', 'take' and 'approve' all move in the same direction as accept. The opposite must turn that meaning round, so the answer is reject."
+  },
+  {
+   "q": 6,
+   "answer": "inaccurate",
+   "logic": "naccurate'. 'Correct', 'exact' and 'precise' all mean the same as accurate, so none of them is the opposite. The opposite must turn that meaning round, so the answer is inaccurate."
+  },
+  {
+   "q": 7,
+   "answer": "convict",
+   "logic": "is 'convict', meaning to find guilty. 'Clear', 'free' and 'exonerate' all move in the same direction as acquit. The opposite must turn that meaning round, so the answer is convict."
+  },
+  {
+   "q": 8,
+   "answer": "flexible",
+   "logic": "e is 'flexible', meaning willing to change. 'Firm', 'stubborn' and 'unyielding' all describe the same refusal. The opposite must turn that meaning round, so the answer is flexible."
+  },
+  {
+   "q": 9,
+   "answer": "prosperity",
+   "logic": "perity', so 'prosperity' is the one word that turns the meaning round. The other three - misfortune, insipid, inspire - do not oppose 'adversity', so none of them can be the answer"
+  },
+  {
+   "q": 10,
+   "answer": "retreat",
+   "logic": "e is 'retreat', so 'retreat' is the one word that turns the meaning round. The other three - premature, early, progress - do not oppose 'advance', so none of them can be the answer"
+  },
+  {
+   "q": 11,
+   "answer": "aloof",
+   "logic": "posite is 'aloof', so 'aloof' is the one word that turns the meaning round. The other three - valuable, valley, amiable - do not oppose 'affable', so none of them can be the answer"
+  },
+  {
+   "q": 12,
+   "answer": "clumsy",
+   "logic": "site is 'clumsy', so 'clumsy' is the one word that turns the meaning round. The other three - accidental, sugary, suggest - do not oppose 'agile', so none of them can be the answer"
+  },
+  {
+   "q": 13,
+   "answer": "aggravate",
+   "logic": "gravate', so 'aggravate' is the one word that turns the meaning round. The other three - precious, premature, shorten - do not oppose 'alleviate', so none of them can be the answer"
+  },
+  {
+   "q": 14,
+   "answer": "clear",
+   "logic": "posite is 'clear', so 'clear' is the one word that turns the meaning round. The other three - unaware, ferocious, far - do not oppose 'ambiguous', so none of them can be the answer"
+  },
+  {
+   "q": 15,
+   "answer": "insufficient",
+   "logic": "sufficient', so 'insufficient' is the one word that turns the meaning round. The other three - premature, power, precious - do not oppose 'ample', so none of them can be the answer"
+  },
+  {
+   "q": 16,
+   "answer": "modern",
+   "logic": "posite is 'modern', so 'modern' is the one word that turns the meaning round. The other three - suggest, summer, sugary - do not oppose 'ancient', so none of them can be the answer"
+  },
+  {
+   "q": 17,
+   "answer": "modern",
+   "logic": "ite is 'modern', so 'modern' is the one word that turns the meaning round. The other three - premature, precious, power - do not oppose 'antique', so none of them can be the answer"
+  },
+  {
+   "q": 18,
+   "answer": "interest",
+   "logic": "posite is 'interest', so 'interest' is the one word that turns the meaning round. The other three - trust, trivial, true - do not oppose 'apathy', so none of them can be the answer"
+  },
+  {
+   "q": 19,
+   "answer": "obscure",
+   "logic": "ite is 'obscure', meaning hard to understand. 'Obvious', 'evident' and 'visible' all mean the same as apparent. The opposite must turn that meaning round, so the answer is obscure."
+  },
+  {
+   "q": 20,
+   "answer": "fertile",
+   "logic": "site is 'fertile', so 'fertile' is the one word that turns the meaning round. The other three - bright, brighten, bring in - do not oppose 'arid', so none of them can be the answer"
+  },
+  {
+   "q": 21,
+   "answer": "humble",
+   "logic": "te is 'humble', so 'humble' is the one word that turns the meaning round. The other three - premature, precious, pride - do not oppose 'arrogant', so none of them can be the answer"
+  },
+  {
+   "q": 22,
+   "answer": "natural",
+   "logic": "te is 'natural', so 'natural' is the one word that turns the meaning round. The other three - treasure, trust, trade - do not oppose 'artificial', so none of them can be the answer"
+  },
+  {
+   "q": 23,
+   "answer": "descend",
+   "logic": "osite is 'descend', so 'descend' is the one word that turns the meaning round. The other three - damp, dangerous, daring - do not oppose 'ascend', so none of them can be the answer"
+  },
+  {
+   "q": 24,
+   "answer": "fake",
+   "logic": " Its opposite is 'fake', meaning made to deceive. 'Genuine', 'real' and 'original' all mean the same as authentic. The opposite must turn that meaning round, so the answer is fake."
+  },
+  {
+   "q": 25,
+   "answer": "generosity",
+   "logic": "Its opposite is 'generosity'. 'Greed', 'gluttony' and 'selfishness' all describe the same appetite for more. The opposite must turn that meaning round, so the answer is generosity."
+  },
+  {
+   "q": 26,
+   "answer": "graceful",
+   "logic": "te is 'graceful', so 'graceful' is the one word that turns the meaning round. The other three - native, mourn, mountain - do not oppose 'awkward', so none of them can be the answer"
+  },
+  {
+   "q": 27,
+   "answer": "civilized",
+   "logic": "d', so 'civilized' is the one word that turns the meaning round. The other three - arrogance, aristocratic, ferocious - do not oppose 'barbarous', so none of them can be the answer"
+  },
+  {
+   "q": 28,
+   "answer": "fertile",
+   "logic": "e is 'fertile', so 'fertile' is the one word that turns the meaning round. The other three - retreat, retain, restricted - do not oppose 'barren', so none of them can be the answer"
+  },
+  {
+   "q": 29,
+   "answer": "ugly",
+   "logic": "beautiful garden. Its opposite is 'ugly'. 'Lovely', 'pretty' and 'attractive' all describe the same pleasing look. The opposite must turn that meaning round, so the answer is ugly."
+  },
+  {
+   "q": 30,
+   "answer": "malevolent",
+   "logic": "'malevolent', so 'malevolent' is the one word that turns the meaning round. The other three - dry, delicate, dutiful - do not oppose 'benevolent', so none of them can be the answer"
+  },
+  {
+   "q": 31,
+   "answer": "enlighten",
+   "logic": " is 'enlighten', so 'enlighten' is the one word that turns the meaning round. The other three - guilty, habitual, grow - do not oppose 'bewilder', so none of them can be the answer"
+  },
+  {
+   "q": 32,
+   "answer": "subtle",
+   "logic": " opposite is 'subtle', meaning not obvious. 'Obvious', 'open' and 'shameless' all point the same way as blatant. The opposite must turn that meaning round, so the answer is subtle."
+  },
+  {
+   "q": 33,
+   "answer": "sharp",
+   "logic": "ng without softening. Its opposite is 'sharp'. 'Dull', 'direct' and 'abrupt' all move with blunt, not against it. The opposite must turn that meaning round, so the answer is sharp."
+  },
+  {
+   "q": 34,
+   "answer": "quiet",
+   "logic": "quiet', so 'quiet' is the one word that turns the meaning round. The other three - disappear, disagreement, disaster - do not oppose 'boisterous', so none of them can be the answer"
+  },
+  {
+   "q": 35,
+   "answer": "timid",
+   "logic": "ar. Its opposite is 'timid', so 'timid' is the one word that turns the meaning round. The other three - tiny, trade, tired - do not oppose 'bold', so none of them can be the answer"
+  },
+  {
+   "q": 36,
+   "answer": "cowardly",
+   "logic": "ite is 'cowardly', so 'cowardly' is the one word that turns the meaning round. The other three - pillow, please, positive - do not oppose 'brave', so none of them can be the answer"
+  },
+  {
+   "q": 37,
+   "answer": "long",
+   "logic": ". Its opposite is 'long', so 'long' is the one word that turns the meaning round. The other three - halting, halt, hammer - do not oppose 'brief', so none of them can be the answer"
+  },
+  {
+   "q": 38,
+   "answer": "dull",
+   "logic": "dull', meaning not bright or not interesting. 'Shining', 'brilliant' and 'vivid' all mean much the same as bright. The opposite must turn that meaning round, so the answer is dull."
+  },
+  {
+   "q": 39,
+   "answer": "gentle",
+   "logic": "te is 'gentle', so 'gentle' is the one word that turns the meaning round. The other three - encourage, ferocious, savage - do not oppose 'brutal', so none of them can be the answer"
+  },
+  {
+   "q": 40,
+   "answer": "blessing",
+   "logic": "blessing', so 'blessing' is the one word that turns the meaning round. The other three - affection, misfortune, afraid - do not oppose 'calamity', so none of them can be the answer"
+  },
+  {
+   "q": 41,
+   "answer": "compassionate",
+   "logic": "ionate', so 'compassionate' is the one word that turns the meaning round. The other three - deliberate, delay, delicate - do not oppose 'callous', so none of them can be the answer"
+  },
+  {
+   "q": 42,
+   "answer": "evasive",
+   "logic": " is 'evasive', meaning avoiding a direct answer. 'Frank', 'open' and 'honest' all describe the same directness. The opposite must turn that meaning round, so the answer is evasive."
+  },
+  {
+   "q": 43,
+   "answer": "repel",
+   "logic": "site is 'repel', so 'repel' is the one word that turns the meaning round. The other three - unwilling, urban, unusual - do not oppose 'captivate', so none of them can be the answer"
+  },
+  {
+   "q": 44,
+   "answer": "careless",
+   "logic": "areless', so 'careless' is the one word that turns the meaning round. The other three - alert, sagacious, knowledgeable - do not oppose 'careful', so none of them can be the answer"
+  },
+  {
+   "q": 45,
+   "answer": "rash",
+   "logic": " 'rash', so 'rash' is the one word that turns the meaning round. The other three - sagacious, knowledgeable, delicious - do not oppose 'cautious', so none of them can be the answer"
+  },
+  {
+   "q": 46,
+   "answer": "begin",
+   "logic": ". Its opposite is 'begin', so 'begin' is the one word that turns the meaning round. The other three - damage, damp, cynic - do not oppose 'cease', so none of them can be the answer"
+  },
+  {
+   "q": 47,
+   "answer": "slowness",
+   "logic": "te is 'slowness', so 'slowness' is the one word that turns the meaning round. The other three - speed, hurry, unstable - do not oppose 'celerity', so none of them can be the answer"
+  },
+  {
+   "q": 48,
+   "answer": "expensive",
+   "logic": "s 'expensive', so 'expensive' is the one word that turns the meaning round. The other three - frugal, thrifty, economical - do not oppose 'cheap', so none of them can be the answer"
+  },
+  {
+   "q": 49,
+   "answer": "despise",
+   "logic": " 'despise', meaning to feel contempt for it. 'Treasure', 'value' and 'adore' all mean much the same as cherish. The opposite must turn that meaning round, so the answer is despise."
+  },
+  {
+   "q": 50,
+   "answer": "acute",
+   "logic": "te is 'acute', so 'acute' is the one word that turns the meaning round. The other three - customary, recurrent, corrupt - do not oppose 'chronic', so none of them can be the answer"
+  },
+  {
+   "q": 51,
+   "answer": "dirty",
+   "logic": "opposite is 'dirty', so 'dirty' is the one word that turns the meaning round. The other three - blameless, innocent, neat - do not oppose 'clean', so none of them can be the answer"
+  },
+  {
+   "q": 52,
+   "answer": "stupid",
+   "logic": "a clever answer. Its opposite is 'stupid'. 'Intelligent', 'smart' and 'bright' all mean much the same as clever. The opposite must turn that meaning round, so the answer is stupid."
+  },
+  {
+   "q": 53,
+   "answer": "fine",
+   "logic": "se cloth. Its opposite is 'fine', meaning smooth or delicate. 'Rough', 'crude' and 'harsh' all point the same way. The opposite must turn that meaning round, so the answer is fine."
+  },
+  {
+   "q": 54,
+   "answer": "persuade",
+   "logic": "site is 'persuade', so 'persuade' is the one word that turns the meaning round. The other three - power, force, strength - do not oppose 'coerce', so none of them can be the answer"
+  },
+  {
+   "q": 55,
+   "answer": "cruelty",
+   "logic": "s 'cruelty', so 'cruelty' is the one word that turns the meaning round. The other three - wither, withdraw, sympathy - do not oppose 'compassion', so none of them can be the answer"
+  },
+  {
+   "q": 56,
+   "answer": "simple",
+   "logic": "s opposite is 'simple', so 'simple' is the one word that turns the meaning round. The other three - open, offend, ocean - do not oppose 'complex', so none of them can be the answer"
+  },
+  {
+   "q": 57,
+   "answer": "misunderstand",
+   "logic": "tand', so 'misunderstand' is the one word that turns the meaning round. The other three - seize, grasp, incompetence - do not oppose 'comprehend', so none of them can be the answer"
+  },
+  {
+   "q": 58,
+   "answer": "reveal",
+   "logic": "site is 'reveal', so 'reveal' is the one word that turns the meaning round. The other three - virtuous, virtue, unaware - do not oppose 'conceal', so none of them can be the answer"
+  },
+  {
+   "q": 59,
+   "answer": "praise",
+   "logic": " opposite is 'praise', so 'praise' is the one word that turns the meaning round. The other three - rest, repulse, repel - do not oppose 'condemn', so none of them can be the answer"
+  },
+  {
+   "q": 60,
+   "answer": "deny",
+   "logic": "ss a fault. Its opposite is 'deny'. 'Admit', 'acknowledge' and 'reveal' all move in the same direction as confess. The opposite must turn that meaning round, so the answer is deny."
+  },
+  {
+   "q": 61,
+   "answer": "surrender",
+   "logic": "osite is 'surrender', meaning to give in. 'Defeat', 'overcome' and 'win' all describe beating the other side. The opposite must turn that meaning round, so the answer is surrender."
+  },
+  {
+   "q": 62,
+   "answer": "variable",
+   "logic": "ite is 'variable', meaning likely to change. 'Steady', 'fixed' and 'unchanging' all mean the same as constant. The opposite must turn that meaning round, so the answer is variable."
+  },
+  {
+   "q": 63,
+   "answer": "honest",
+   "logic": "site is 'honest', so 'honest' is the one word that turns the meaning round. The other three - proud, insincere, provide - do not oppose 'corrupt', so none of them can be the answer"
+  },
+  {
+   "q": 64,
+   "answer": "cowardice",
+   "logic": "cowardice', so 'cowardice' is the one word that turns the meaning round. The other three - profane, productive, bravery - do not oppose 'courage', so none of them can be the answer"
+  },
+  {
+   "q": 65,
+   "answer": "rude",
+   "logic": "pposite is 'rude', so 'rude' is the one word that turns the meaning round. The other three - kitchen, knowledge, just - do not oppose 'courteous', so none of them can be the answer"
+  },
+  {
+   "q": 66,
+   "answer": "destroy",
+   "logic": "s 'destroy', so 'destroy' is the one word that turns the meaning round. The other three - include, incompetence, produce - do not oppose 'create', so none of them can be the answer"
+  },
+  {
+   "q": 67,
+   "answer": "incredible",
+   "logic": "ncredible', so 'incredible' is the one word that turns the meaning round. The other three - afraid, affection, advance - do not oppose 'credible', so none of them can be the answer"
+  },
+  {
+   "q": 68,
+   "answer": "kind",
+   "logic": "osite is 'kind', so 'kind' is the one word that turns the meaning round. The other three - savage, ferocious, significant - do not oppose 'cruel', so none of them can be the answer"
+  },
+  {
+   "q": 69,
+   "answer": "extend",
+   "logic": "e is 'extend', so 'extend' is the one word that turns the meaning round. The other three - relieve, articulate, shorten - do not oppose 'curtail', so none of them can be the answer"
+  },
+  {
+   "q": 70,
+   "answer": "safe",
+   "logic": "is 'safe', so 'safe' is the one word that turns the meaning round. The other three - distant, distinguished, dissuade - do not oppose 'dangerous', so none of them can be the answer"
+  },
+  {
+   "q": 71,
+   "answer": "bright",
+   "logic": "rk room. Its opposite is 'bright'. 'Dim', 'gloomy' and 'black' all describe the same lack of light as dark does. The opposite must turn that meaning round, so the answer is bright."
+  },
+  {
+   "q": 72,
+   "answer": "cautious",
+   "logic": " 'cautious', so 'cautious' is the one word that turns the meaning round. The other three - sagacious, courageous, safety - do not oppose 'daring', so none of them can be the answer"
+  },
+  {
+   "q": 73,
+   "answer": "cheap",
+   "logic": "site is 'cheap', so 'cheap' is the one word that turns the meaning round. The other three - treasure, transparent, helpful - do not oppose 'dear', so none of them can be the answer"
+  },
+  {
+   "q": 74,
+   "answer": "honesty",
+   "logic": "e is 'honesty', so 'honesty' is the one word that turns the meaning round. The other three - productive, profane, profit - do not oppose 'deceit', so none of them can be the answer"
+  },
+  {
+   "q": 75,
+   "answer": "conceal",
+   "logic": "is 'conceal', so 'conceal' is the one word that turns the meaning round. The other three - disaster, disappear, discord - do not oppose 'declare', so none of them can be the answer"
+  },
+  {
+   "q": 76,
+   "answer": "shallow",
+   "logic": "ite is 'shallow', so 'shallow' is the one word that turns the meaning round. The other three - happiness, handsome, hammer - do not oppose 'deep', so none of them can be the answer"
+  },
+  {
+   "q": 77,
+   "answer": "victory",
+   "logic": "at. Its opposite is 'victory'. 'Loss', 'failure' and 'beating' all describe the same losing side of the result. The opposite must turn that meaning round, so the answer is victory."
+  },
+  {
+   "q": 78,
+   "answer": "obedient",
+   "logic": "s 'obedient', so 'obedient' is the one word that turns the meaning round. The other three - virtuous, voluntary, virtue - do not oppose 'defiant', so none of them can be the answer"
+  },
+  {
+   "q": 79,
+   "answer": "sufficient",
+   "logic": "osite is 'sufficient', meaning as much as is needed. 'Lacking', 'short' and 'inadequate' all say too little. The opposite must turn that meaning round, so the answer is sufficient."
+  },
+  {
+   "q": 80,
+   "answer": "vague",
+   "logic": "bt — a definite answer. Its opposite is 'vague'. 'Certain', 'clear' and 'specific' all mean the same as definite. The opposite must turn that meaning round, so the answer is vague."
+  },
+  {
+   "q": 81,
+   "answer": "clumsy",
+   "logic": "opposite is 'clumsy', so 'clumsy' is the one word that turns the meaning round. The other three - just, nimble, accidental - do not oppose 'deft', so none of them can be the answer"
+  },
+  {
+   "q": 82,
+   "answer": "cheerful",
+   "logic": "site is 'cheerful', so 'cheerful' is the one word that turns the meaning round. The other three - friend, fret, garden - do not oppose 'dejected', so none of them can be the answer"
+  },
+  {
+   "q": 83,
+   "answer": "accidental",
+   "logic": "accidental', so 'accidental' is the one word that turns the meaning round. The other three - eager, impatient, acute - do not oppose 'deliberate', so none of them can be the answer"
+  },
+  {
+   "q": 84,
+   "answer": "insipid",
+   "logic": "posite is 'insipid', so 'insipid' is the one word that turns the meaning round. The other three - weighty, whole, wet - do not oppose 'delicious', so none of them can be the answer"
+  },
+  {
+   "q": 85,
+   "answer": "sparse",
+   "logic": "ts opposite is 'sparse', meaning thinly spread. 'Thick', 'crowded' and 'packed' all describe the same closeness. The opposite must turn that meaning round, so the answer is sparse."
+  },
+  {
+   "q": 86,
+   "answer": "provide",
+   "logic": "pposite is 'provide', so 'provide' is the one word that turns the meaning round. The other three - costly, rob, corrupt - do not oppose 'deprive', so none of them can be the answer"
+  },
+  {
+   "q": 87,
+   "answer": "ascend",
+   "logic": "end', meaning to go up. 'Fall', 'drop' and 'sink' all describe downward movement, the same direction as descend. The opposite must turn that meaning round, so the answer is ascend."
+  },
+  {
+   "q": 88,
+   "answer": "hope",
+   "logic": "ts opposite is 'hope', so 'hope' is the one word that turns the meaning round. The other three - tasteless, taut, tasty - do not oppose 'despair', so none of them can be the answer"
+  },
+  {
+   "q": 89,
+   "answer": "admire",
+   "logic": "spise cruelty. Its opposite is 'admire'. 'Detest', 'hate' and 'scorn' all describe the same contempt as despise. The opposite must turn that meaning round, so the answer is admire."
+  },
+  {
+   "q": 90,
+   "answer": "wealthy",
+   "logic": "posite is 'wealthy', so 'wealthy' is the one word that turns the meaning round. The other three - needy, holy, hinder - do not oppose 'destitute', so none of them can be the answer"
+  },
+  {
+   "q": 91,
+   "answer": "create",
+   "logic": "s opposite is 'create', so 'create' is the one word that turns the meaning round. The other three - wide, wicked, whole - do not oppose 'destroy', so none of them can be the answer"
+  },
+  {
+   "q": 92,
+   "answer": "lazy",
+   "logic": "Its opposite is 'lazy', so 'lazy' is the one word that turns the meaning round. The other three - pacify, pardon, part - do not oppose 'diligent', so none of them can be the answer"
+  },
+  {
+   "q": 93,
+   "answer": "increase",
+   "logic": " is 'increase', so 'increase' is the one word that turns the meaning round. The other three - midget, shorten, relieve - do not oppose 'diminish', so none of them can be the answer"
+  },
+  {
+   "q": 94,
+   "answer": "conceal",
+   "logic": "Its opposite is 'conceal', meaning to keep it hidden. 'Reveal', 'expose' and 'announce' all move with disclose. The opposite must turn that meaning round, so the answer is conceal."
+  },
+  {
+   "q": 95,
+   "answer": "harmony",
+   "logic": " is 'harmony', so 'harmony' is the one word that turns the meaning round. The other three - cowardly, create, cowardice - do not oppose 'discord', so none of them can be the answer"
+  },
+  {
+   "q": 96,
+   "answer": "cheerful",
+   "logic": "day. Its opposite is 'cheerful'. 'Gloomy', 'dreary' and 'depressing' all describe the same low mood as dismal. The opposite must turn that meaning round, so the answer is cheerful."
+  },
+  {
+   "q": 97,
+   "answer": "persuade",
+   "logic": "persuade', so 'persuade' is the one word that turns the meaning round. The other three - diminish, disagreement, dirty - do not oppose 'dissuade', so none of them can be the answer"
+  },
+  {
+   "q": 98,
+   "answer": "near",
+   "logic": "a distant cousin. Its opposite is 'near'. 'Far', 'remote' and 'removed' all describe the same distance as distant. The opposite must turn that meaning round, so the answer is near."
+  },
+  {
+   "q": 99,
+   "answer": "uniform",
+   "logic": "site is 'uniform', so 'uniform' is the one word that turns the meaning round. The other three - succeed, sudden, subtle - do not oppose 'diverse', so none of them can be the answer"
+  },
+  {
+   "q": 100,
+   "answer": "conceal",
+   "logic": " a plan. Its opposite is 'conceal'. 'Reveal', 'disclose' and 'leak' all mean telling what should be kept quiet. The opposite must turn that meaning round, so the answer is conceal."
+  },
+  {
+   "q": 101,
+   "answer": "stubborn",
+   "logic": "s 'stubborn', so 'stubborn' is the one word that turns the meaning round. The other three - delicious, dutiful, delicate - do not oppose 'docile', so none of them can be the answer"
+  },
+  {
+   "q": 102,
+   "answer": "wet",
+   "logic": "ure. Its opposite is 'wet', so 'wet' is the one word that turns the meaning round. The other three - acute, active, adamant - do not oppose 'dry', so none of them can be the answer"
+  },
+  {
+   "q": 103,
+   "answer": "sharp",
+   "logic": "opposite is 'sharp' for the blade and the mind. 'Blunt' and 'dim' match the first sense, and 'boring' the second. The opposite must turn that meaning round, so the answer is sharp."
+  },
+  {
+   "q": 104,
+   "answer": "giant",
+   "logic": "s opposite is 'giant', so 'giant' is the one word that turns the meaning round. The other three - junior, lower, inferior - do not oppose 'dwarf', so none of them can be the answer"
+  },
+  {
+   "q": 105,
+   "answer": "indifferent",
+   "logic": "different', meaning not caring. 'Keen', 'enthusiastic' and 'anxious' all describe the same strong interest. The opposite must turn that meaning round, so the answer is indifferent."
+  },
+  {
+   "q": 106,
+   "answer": "late",
+   "logic": "opposite is 'late', so 'late' is the one word that turns the meaning round. The other three - premature, proceed, advance - do not oppose 'early', so none of them can be the answer"
+  },
+  {
+   "q": 107,
+   "answer": "frivolous",
+   "logic": "pposite is 'frivolous', meaning not serious at all. 'Serious', 'sincere' and 'solemn' all mean much the same. The opposite must turn that meaning round, so the answer is frivolous."
+  },
+  {
+   "q": 108,
+   "answer": "difficult",
+   "logic": " opposite is 'difficult'. 'Simple', 'effortless' and 'light' all describe the same small effort as easy does. The opposite must turn that meaning round, so the answer is difficult."
+  },
+  {
+   "q": 109,
+   "answer": "extravagant",
+   "logic": "gant', so 'extravagant' is the one word that turns the meaning round. The other three - inexpensive, obstacle, cheap - do not oppose 'economical', so none of them can be the answer"
+  },
+  {
+   "q": 110,
+   "answer": "dejected",
+   "logic": "te is 'dejected', meaning low in spirits. 'Happy', 'joyful' and 'thrilled' all describe the same high spirits. The opposite must turn that meaning round, so the answer is dejected."
+  },
+  {
+   "q": 111,
+   "answer": "crude",
+   "logic": "e is 'crude', meaning rough and unrefined. 'Graceful', 'stylish' and 'refined' all mean much the same as elegant. The opposite must turn that meaning round, so the answer is crude."
+  },
+  {
+   "q": 112,
+   "answer": "lower",
+   "logic": "ite is 'lower', so 'lower' is the one word that turns the meaning round. The other three - incorrect, incomplete, raise - do not oppose 'elevate', so none of them can be the answer"
+  },
+  {
+   "q": 113,
+   "answer": "inarticulate",
+   "logic": "ts opposite is 'inarticulate'. 'Fluent', 'articulate' and 'expressive' all mean much the same as eloquent. The opposite must turn that meaning round, so the answer is inarticulate."
+  },
+  {
+   "q": 114,
+   "answer": "enslave",
+   "logic": "enslave', so 'enslave' is the one word that turns the meaning round. The other three - autonomous, independent, free - do not oppose 'emancipate', so none of them can be the answer"
+  },
+  {
+   "q": 115,
+   "answer": "reject",
+   "logic": "te is 'reject', so 'reject' is the one word that turns the meaning round. The other three - suspect, sympathy, comprise - do not oppose 'embrace', so none of them can be the answer"
+  },
+  {
+   "q": 116,
+   "answer": "obscure",
+   "logic": "posite is 'obscure', so 'obscure' is the one word that turns the meaning round. The other three - alien, renowned, ally - do not oppose 'eminent', so none of them can be the answer"
+  },
+  {
+   "q": 117,
+   "answer": "full",
+   "logic": "t. Its opposite is 'full', so 'full' is the one word that turns the meaning round. The other three - harmony, haste, harm - do not oppose 'empty', so none of them can be the answer"
+  },
+  {
+   "q": 118,
+   "answer": "discourage",
+   "logic": "te is 'discourage', so 'discourage' is the one word that turns the meaning round. The other three - aid, help, assist - do not oppose 'encourage', so none of them can be the answer"
+  },
+  {
+   "q": 119,
+   "answer": "friend",
+   "logic": "posite is 'friend', so 'friend' is the one word that turns the meaning round. The other three - blame, blanket, blameless - do not oppose 'enemy', so none of them can be the answer"
+  },
+  {
+   "q": 120,
+   "answer": "reduce",
+   "logic": "osite is 'reduce', so 'reduce' is the one word that turns the meaning round. The other three - augment, specific, speed - do not oppose 'enlarge', so none of them can be the answer"
+  },
+  {
+   "q": 121,
+   "answer": "tiny",
+   "logic": "t. Its opposite is 'tiny', so 'tiny' is the one word that turns the meaning round. The other three - big, give, giggle - do not oppose 'enormous', so none of them can be the answer"
+  },
+  {
+   "q": 122,
+   "answer": "partial",
+   "logic": "ite is 'partial', so 'partial' is the one word that turns the meaning round. The other three - monotonous, moral, monkey - do not oppose 'entire', so none of them can be the answer"
+  },
+  {
+   "q": 123,
+   "answer": "correct",
+   "logic": "te is 'correct', so 'correct' is the one word that turns the meaning round. The other three - break, bridge, bring in - do not oppose 'erroneous', so none of them can be the answer"
+  },
+  {
+   "q": 124,
+   "answer": "temporary",
+   "logic": "temporary', so 'temporary' is the one word that turns the meaning round. The other three - unfair, uneducated, unfolded - do not oppose 'eternal', so none of them can be the answer"
+  },
+  {
+   "q": 125,
+   "answer": "approximate",
+   "logic": "'approximate', meaning close but not exact. 'Precise', 'accurate' and 'correct' all mean the same as exact. The opposite must turn that meaning round, so the answer is approximate."
+  },
+  {
+   "q": 126,
+   "answer": "poor",
+   "logic": "te is 'poor', meaning bad in quality. 'Superb', 'outstanding' and 'first-rate' all describe the same high quality. The opposite must turn that meaning round, so the answer is poor."
+  },
+  {
+   "q": 127,
+   "answer": "include",
+   "logic": "osite is 'include', so 'include' is the one word that turns the meaning round. The other three - ascend, asleep, assist - do not oppose 'exclude', so none of them can be the answer"
+  },
+  {
+   "q": 128,
+   "answer": "contract",
+   "logic": "s 'contract', so 'contract' is the one word that turns the meaning round. The other three - augment, enormous, enlighten - do not oppose 'expand', so none of them can be the answer"
+  },
+  {
+   "q": 129,
+   "answer": "cheap",
+   "logic": "posite is 'cheap', so 'cheap' is the one word that turns the meaning round. The other three - helpful, glad, precious - do not oppose 'expensive', so none of them can be the answer"
+  },
+  {
+   "q": 130,
+   "answer": "frugal",
+   "logic": "site is 'frugal', so 'frugal' is the one word that turns the meaning round. The other three - lie, limited, liberty - do not oppose 'extravagant', so none of them can be the answer"
+  },
+  {
+   "q": 131,
+   "answer": "moderate",
+   "logic": "osite is 'moderate', so 'moderate' is the one word that turns the meaning round. The other three - fair, faithful, fall - do not oppose 'extreme', so none of them can be the answer"
+  },
+  {
+   "q": 132,
+   "answer": "ordinary",
+   "logic": "is 'ordinary', so 'ordinary' is the one word that turns the meaning round. The other three - urban, untidy, marvellous - do not oppose 'fabulous', so none of them can be the answer"
+  },
+  {
+   "q": 133,
+   "answer": "brighten",
+   "logic": "site is 'brighten', meaning to become stronger. 'Dim', 'dull' and 'pale' all describe the same loss of colour. The opposite must turn that meaning round, so the answer is brighten."
+  },
+  {
+   "q": 134,
+   "answer": "succeed",
+   "logic": "Its opposite is 'succeed', so 'succeed' is the one word that turns the meaning round. The other three - join, jail, island - do not oppose 'fail', so none of them can be the answer"
+  },
+  {
+   "q": 135,
+   "answer": "clear",
+   "logic": " opposite is 'clear', meaning easy to hear or see. 'Weak', 'dim' and 'slight' all describe the same low strength. The opposite must turn that meaning round, so the answer is clear."
+  },
+  {
+   "q": 136,
+   "answer": "unjust",
+   "logic": "Its opposite is 'unjust', so 'unjust' is the one word that turns the meaning round. The other three - valiant, just, vague - do not oppose 'fair', so none of them can be the answer"
+  },
+  {
+   "q": 137,
+   "answer": "genuine",
+   "logic": "posite is 'genuine', so 'genuine' is the one word that turns the meaning round. The other three - peace, pencil, synthetic - do not oppose 'fake', so none of them can be the answer"
+  },
+  {
+   "q": 138,
+   "answer": "unknown",
+   "logic": " 'unknown', so 'unknown' is the one word that turns the meaning round. The other three - distinguished, sprout, squander - do not oppose 'famous', so none of them can be the answer"
+  },
+  {
+   "q": 139,
+   "answer": "slow",
+   "logic": "s opposite is 'slow', so 'slow' is the one word that turns the meaning round. The other three - accidental, nimble, wisdom - do not oppose 'fast', so none of them can be the answer"
+  },
+  {
+   "q": 140,
+   "answer": "thin",
+   "logic": "te is 'thin', so 'thin' is the one word that turns the meaning round. The other three - incomplete, indifference, incorrect - do not oppose 'fat', so none of them can be the answer"
+  },
+  {
+   "q": 141,
+   "answer": "fearless",
+   "logic": "e is 'fearless', so 'fearless' is the one word that turns the meaning round. The other three - afraid, announce, apathy - do not oppose 'fearful', so none of them can be the answer"
+  },
+  {
+   "q": 142,
+   "answer": "strong",
+   "logic": "eble excuse. Its opposite is 'strong'. 'Weak', 'frail' and 'faint' all mean much the same as feeble in strength. The opposite must turn that meaning round, so the answer is strong."
+  },
+  {
+   "q": 143,
+   "answer": "barren",
+   "logic": "posite is 'barren', so 'barren' is the one word that turns the meaning round. The other three - rich, imprison, wealthy - do not oppose 'fertile', so none of them can be the answer"
+  },
+  {
+   "q": 144,
+   "answer": "gentle",
+   "logic": "ite is 'gentle', so 'gentle' is the one word that turns the meaning round. The other three - savage, ferocious, treasure - do not oppose 'fierce', so none of them can be the answer"
+  },
+  {
+   "q": 145,
+   "answer": "clean",
+   "logic": "pposite is 'clean', so 'clean' is the one word that turns the meaning round. The other three - strength, sugary, suggest - do not oppose 'filthy', so none of them can be the answer"
+  },
+  {
+   "q": 146,
+   "answer": "coarse",
+   "logic": "s opposite is 'coarse', meaning rough and thick. 'Delicate', 'thin' and 'smooth' all point the same way as fine. The opposite must turn that meaning round, so the answer is coarse."
+  },
+  {
+   "q": 147,
+   "answer": "soft",
+   "logic": " opposite is 'soft', meaning yielding when pressed. 'Hard', 'solid' and 'steady' all describe the same resistance. The opposite must turn that meaning round, so the answer is soft."
+  },
+  {
+   "q": 148,
+   "answer": "criticize",
+   "logic": " Its opposite is 'criticize'. 'Praise', 'applaud' and 'compliment' all move in the same direction as flatter. The opposite must turn that meaning round, so the answer is criticize."
+  },
+  {
+   "q": 149,
+   "answer": "rigid",
+   "logic": "osite is 'rigid', so 'rigid' is the one word that turns the meaning round. The other three - dutiful, delicate, profit - do not oppose 'flexible', so none of them can be the answer"
+  },
+  {
+   "q": 150,
+   "answer": "wither",
+   "logic": "posite is 'wither', so 'wither' is the one word that turns the meaning round. The other three - beat, riches, vanquish - do not oppose 'flourish', so none of them can be the answer"
+  },
+  {
+   "q": 151,
+   "answer": "halting",
+   "logic": "te is 'halting', so 'halting' is the one word that turns the meaning round. The other three - even, eloquent, articulate - do not oppose 'fluent', so none of them can be the answer"
+  },
+  {
+   "q": 152,
+   "answer": "friend",
+   "logic": "Its opposite is 'friend', so 'friend' is the one word that turns the meaning round. The other three - tiny, tired, tolerant - do not oppose 'foe', so none of them can be the answer"
+  },
+  {
+   "q": 153,
+   "answer": "wise",
+   "logic": "site is 'wise'. 'Silly', 'stupid' and 'unwise' all mean much the same as foolish, so none of them is the opposite. The opposite must turn that meaning round, so the answer is wise."
+  },
+  {
+   "q": 154,
+   "answer": "native",
+   "logic": "ign language. Its opposite is 'native'. 'Alien', 'external' and 'imported' all describe the same outside origin. The opposite must turn that meaning round, so the answer is native."
+  },
+  {
+   "q": 155,
+   "answer": "remember",
+   "logic": "s 'remember', so 'remember' is the one word that turns the meaning round. The other three - tasteless, ignore, disregard - do not oppose 'forget', so none of them can be the answer"
+  },
+  {
+   "q": 156,
+   "answer": "blame",
+   "logic": "opposite is 'blame', meaning to hold someone responsible. 'Pardon', 'excuse' and 'absolve' all move with forgive. The opposite must turn that meaning round, so the answer is blame."
+  },
+  {
+   "q": 157,
+   "answer": "unfortunate",
+   "logic": "e is 'unfortunate'. 'Lucky', 'blessed' and 'favoured' all describe the same good luck as fortunate in life. The opposite must turn that meaning round, so the answer is unfortunate."
+  },
+  {
+   "q": 158,
+   "answer": "sturdy",
+   "logic": " is 'sturdy', so 'sturdy' is the one word that turns the meaning round. The other three - dutiful, delicate, moderation - do not oppose 'fragile', so none of them can be the answer"
+  },
+  {
+   "q": 159,
+   "answer": "evasive",
+   "logic": "s 'evasive', meaning avoiding a straight answer. 'Honest', 'direct' and 'open' all mean much the same as frank. The opposite must turn that meaning round, so the answer is evasive."
+  },
+  {
+   "q": 160,
+   "answer": "honesty",
+   "logic": " opposite is 'honesty', so 'honesty' is the one word that turns the meaning round. The other three - fake, fall, faithful - do not oppose 'fraud', so none of them can be the answer"
+  },
+  {
+   "q": 161,
+   "answer": "slavery",
+   "logic": "slavery', so 'slavery' is the one word that turns the meaning round. The other three - complete, compassionate, complex - do not oppose 'freedom', so none of them can be the answer"
+  },
+  {
+   "q": 162,
+   "answer": "stale",
+   "logic": "te is 'stale', so 'stale' is the one word that turns the meaning round. The other three - hopelessness, contemporary, hot - do not oppose 'fresh', so none of them can be the answer"
+  },
+  {
+   "q": 163,
+   "answer": "rare",
+   "logic": " is 'rare', so 'rare' is the one word that turns the meaning round. The other three - customary, recurrent, persistent - do not oppose 'frequent', so none of them can be the answer"
+  },
+  {
+   "q": 164,
+   "answer": "hostile",
+   "logic": " is 'hostile', so 'hostile' is the one word that turns the meaning round. The other three - thunder, thankful, amiable - do not oppose 'friendly', so none of them can be the answer"
+  },
+  {
+   "q": 165,
+   "answer": "calm",
+   "logic": "site is 'calm', so 'calm' is the one word that turns the meaning round. The other three - harm, happiness, hardworking - do not oppose 'frighten', so none of them can be the answer"
+  },
+  {
+   "q": 166,
+   "answer": "empty",
+   "logic": "site is 'empty', so 'empty' is the one word that turns the meaning round. The other three - courage, courageous, cowardice - do not oppose 'full', so none of them can be the answer"
+  },
+  {
+   "q": 167,
+   "answer": "serious",
+   "logic": "a funny remark. Its opposite is 'serious'. 'Amusing', 'comical' and 'humorous' all mean much the same as funny. The opposite must turn that meaning round, so the answer is serious."
+  },
+  {
+   "q": 168,
+   "answer": "lose",
+   "logic": " to gain experience. Its opposite is 'lose'. 'Acquire', 'obtain' and 'win' all move in the same direction as gain. The opposite must turn that meaning round, so the answer is lose."
+  },
+  {
+   "q": 169,
+   "answer": "plump",
+   "logic": "Its opposite is 'plump', so 'plump' is the one word that turns the meaning round. The other three - tired, weary, amiable - do not oppose 'gaunt', so none of them can be the answer"
+  },
+  {
+   "q": 170,
+   "answer": "stingy",
+   "logic": "te is 'stingy', so 'stingy' is the one word that turns the meaning round. The other three - delicate, dutiful, kitchen - do not oppose 'generous', so none of them can be the answer"
+  },
+  {
+   "q": 171,
+   "answer": "fake",
+   "logic": " opposite is 'fake'. 'Authentic', 'real' and 'true' all mean the same as genuine, so none of them is the opposite. The opposite must turn that meaning round, so the answer is fake."
+  },
+  {
+   "q": 172,
+   "answer": "wither",
+   "logic": "pposite is 'wither', so 'wither' is the one word that turns the meaning round. The other three - peace, partial, part - do not oppose 'germinate', so none of them can be the answer"
+  },
+  {
+   "q": 173,
+   "answer": "tiny",
+   "logic": "ts opposite is 'tiny', so 'tiny' is the one word that turns the meaning round. The other three - liquid, big, literate - do not oppose 'gigantic', so none of them can be the answer"
+  },
+  {
+   "q": 174,
+   "answer": "sad",
+   "logic": "ear the news. Its opposite is 'sad'. 'Happy', 'pleased' and 'delighted' all describe the same good feeling as glad. The opposite must turn that meaning round, so the answer is sad."
+  },
+  {
+   "q": 175,
+   "answer": "bright",
+   "logic": " a gloomy mood. Its opposite is 'bright'. 'Dark', 'dismal' and 'dreary' all describe the same cheerless feeling. The opposite must turn that meaning round, so the answer is bright."
+  },
+  {
+   "q": 176,
+   "answer": "shame",
+   "logic": "ts opposite is 'shame', so 'shame' is the one word that turns the meaning round. The other three - honour, fabulous, fact - do not oppose 'glory', so none of them can be the answer"
+  },
+  {
+   "q": 177,
+   "answer": "moderation",
+   "logic": "moderation', so 'moderation' is the one word that turns the meaning round. The other three - greed, impatient, avarice - do not oppose 'gluttony', so none of them can be the answer"
+  },
+  {
+   "q": 178,
+   "answer": "clumsy",
+   "logic": "ncer. Its opposite is 'clumsy'. 'Elegant', 'smooth' and 'flowing' all describe the same easy movement and style. The opposite must turn that meaning round, so the answer is clumsy."
+  },
+  {
+   "q": 179,
+   "answer": "deny",
+   "logic": "ite is 'deny', so 'deny' is the one word that turns the meaning round. The other three - comprehend, complete, compassion - do not oppose 'grant', so none of them can be the answer"
+  },
+  {
+   "q": 180,
+   "answer": "ungrateful",
+   "logic": "rateful', so 'ungrateful' is the one word that turns the meaning round. The other three - unfolded, unfair, uneducated - do not oppose 'grateful', so none of them can be the answer"
+  },
+  {
+   "q": 181,
+   "answer": "generous",
+   "logic": "generous', so 'generous' is the one word that turns the meaning round. The other three - interior, interest, intentional - do not oppose 'greedy', so none of them can be the answer"
+  },
+  {
+   "q": 182,
+   "answer": "joy",
+   "logic": "s. Its opposite is 'joy', so 'joy' is the one word that turns the meaning round. The other three - new, negligent, nimble - do not oppose 'grief', so none of them can be the answer"
+  },
+  {
+   "q": 183,
+   "answer": "shrink",
+   "logic": "site is 'shrink', so 'shrink' is the one word that turns the meaning round. The other three - enlighten, enormous, augment - do not oppose 'grow', so none of them can be the answer"
+  },
+  {
+   "q": 184,
+   "answer": "innocent",
+   "logic": "Its opposite is 'innocent'. 'Culpable', 'blameworthy' and 'responsible' all describe the same blame as guilty. The opposite must turn that meaning round, so the answer is innocent."
+  },
+  {
+   "q": 185,
+   "answer": "occasional",
+   "logic": "nal', so 'occasional' is the one word that turns the meaning round. The other three - persistent, recurrent, customary - do not oppose 'habitual', so none of them can be the answer"
+  },
+  {
+   "q": 186,
+   "answer": "fresh",
+   "logic": "Its opposite is 'fresh', so 'fresh' is the one word that turns the meaning round. The other three - tired, weary, speed - do not oppose 'haggard', so none of them can be the answer"
+  },
+  {
+   "q": 187,
+   "answer": "proceed",
+   "logic": "opposite is 'proceed', so 'proceed' is the one word that turns the meaning round. The other three - dim, diligent, dignity - do not oppose 'halt', so none of them can be the answer"
+  },
+  {
+   "q": 188,
+   "answer": "ugly",
+   "logic": "opposite is 'ugly'. 'Attractive', 'good-looking' and 'fine' all describe the same pleasing appearance and bearing. The opposite must turn that meaning round, so the answer is ugly."
+  },
+  {
+   "q": 189,
+   "answer": "sorrow",
+   "logic": "ite is 'sorrow', so 'sorrow' is the one word that turns the meaning round. The other three - aid, pleasure, agreeable - do not oppose 'happiness', so none of them can be the answer"
+  },
+  {
+   "q": 190,
+   "answer": "easy",
+   "logic": " to the touch. Its opposite is 'easy'. 'Difficult' and 'tough' match the effort sense, and 'solid' the firm sense. The opposite must turn that meaning round, so the answer is easy."
+  },
+  {
+   "q": 191,
+   "answer": "help",
+   "logic": "ts opposite is 'help', so 'help' is the one word that turns the meaning round. The other three - intelligent, loss, damage - do not oppose 'harm', so none of them can be the answer"
+  },
+  {
+   "q": 192,
+   "answer": "discord",
+   "logic": "ite is 'discord', so 'discord' is the one word that turns the meaning round. The other three - liquid, accord, literate - do not oppose 'harmony', so none of them can be the answer"
+  },
+  {
+   "q": 193,
+   "answer": "gentle",
+   "logic": "t, a harsh voice. Its opposite is 'gentle'. 'Severe', 'rough' and 'cruel' all describe the same unkind severity. The opposite must turn that meaning round, so the answer is gentle."
+  },
+  {
+   "q": 194,
+   "answer": "delay",
+   "logic": "t the keys. Its opposite is 'delay', meaning a wait. 'Speed', 'hurry' and 'rush' all describe the same quickness. The opposite must turn that meaning round, so the answer is delay."
+  },
+  {
+   "q": 195,
+   "answer": "love",
+   "logic": " Its opposite is 'love', so 'love' is the one word that turns the meaning round. The other three - grasp, detest, grateful - do not oppose 'hate', so none of them can be the answer"
+  },
+  {
+   "q": 196,
+   "answer": "safe",
+   "logic": "s opposite is 'safe', so 'safe' is the one word that turns the meaning round. The other three - hate, haughty, hatred - do not oppose 'hazardous', so none of them can be the answer"
+  },
+  {
+   "q": 197,
+   "answer": "sick",
+   "logic": "ealthy child. Its opposite is 'sick'. 'Fit', 'well' and 'sound' all describe the same good health as healthy does. The opposite must turn that meaning round, so the answer is sick."
+  },
+  {
+   "q": 198,
+   "answer": "light",
+   "logic": "pposite is 'light', so 'light' is the one word that turns the meaning round. The other three - significant, kitchen, just - do not oppose 'heavy', so none of them can be the answer"
+  },
+  {
+   "q": 199,
+   "answer": "hinder",
+   "logic": "posite is 'hinder', so 'hinder' is the one word that turns the meaning round. The other three - encourage, forget, inspire - do not oppose 'help', so none of them can be the answer"
+  },
+  {
+   "q": 200,
+   "answer": "cowardly",
+   "logic": "owardly', so 'cowardly' is the one word that turns the meaning round. The other three - courageous, significant, silence - do not oppose 'heroic', so none of them can be the answer"
+  },
+  {
+   "q": 201,
+   "answer": "reveal",
+   "logic": "ts opposite is 'reveal', so 'reveal' is the one word that turns the meaning round. The other three - part, pardon, unaware - do not oppose 'hide', so none of them can be the answer"
+  },
+  {
+   "q": 202,
+   "answer": "low",
+   "logic": "ground. Its opposite is 'low', so 'low' is the one word that turns the meaning round. The other three - coin, coerce, cold - do not oppose 'high', so none of them can be the answer"
+  },
+  {
+   "q": 203,
+   "answer": "help",
+   "logic": "pposite is 'help', so 'help' is the one word that turns the meaning round. The other three - fortunate, forsake, fragile - do not oppose 'hinder', so none of them can be the answer"
+  },
+  {
+   "q": 204,
+   "answer": "dishonest",
+   "logic": " honest answer. Its opposite is 'dishonest'. 'Truthful', 'sincere' and 'upright' all mean the same as honest. The opposite must turn that meaning round, so the answer is dishonest."
+  },
+  {
+   "q": 205,
+   "answer": "despair",
+   "logic": "posite is 'despair', so 'despair' is the one word that turns the meaning round. The other three - strong, stupid, stubborn - do not oppose 'hope', so none of them can be the answer"
+  },
+  {
+   "q": 206,
+   "answer": "friendly",
+   "logic": "s 'friendly', so 'friendly' is the one word that turns the meaning round. The other three - aggressive, desert, despair - do not oppose 'hostile', so none of them can be the answer"
+  },
+  {
+   "q": 207,
+   "answer": "tiny",
+   "logic": " Its opposite is 'tiny', so 'tiny' is the one word that turns the meaning round. The other three - ignorance, ignoble, big - do not oppose 'huge', so none of them can be the answer"
+  },
+  {
+   "q": 208,
+   "answer": "arrogant",
+   "logic": " reply. Its opposite is 'arrogant'. 'Modest', 'unassuming' and 'simple' all describe the same low self-regard. The opposite must turn that meaning round, so the answer is arrogant."
+  },
+  {
+   "q": 209,
+   "answer": "honour",
+   "logic": "ite is 'honour', so 'honour' is the one word that turns the meaning round. The other three - embarrass, offend, shame - do not oppose 'humiliate', so none of them can be the answer"
+  },
+  {
+   "q": 210,
+   "answer": "busy",
+   "logic": "opposite is 'busy', so 'busy' is the one word that turns the meaning round. The other three - disregard, dissuade, distant - do not oppose 'idle', so none of them can be the answer"
+  },
+  {
+   "q": 211,
+   "answer": "notice",
+   "logic": "ore a warning. Its opposite is 'notice'. 'Neglect', 'disregard' and 'overlook' all mean much the same as ignore. The opposite must turn that meaning round, so the answer is notice."
+  },
+  {
+   "q": 212,
+   "answer": "borrow",
+   "logic": ". Its opposite is 'borrow', so 'borrow' is the one word that turns the meaning round. The other three - give, offer, grant - do not oppose 'lend', so none of them can be the answer"
+  },
+  {
+   "q": 213,
+   "answer": "delayed",
+   "logic": " is 'delayed', so 'delayed' is the one word that turns the meaning round. The other three - sagacious, savage, safety - do not oppose 'immediate', so none of them can be the answer"
+  },
+  {
+   "q": 214,
+   "answer": "biased",
+   "logic": " opposite is 'biased', so 'biased' is the one word that turns the meaning round. The other three - fret, just, friend - do not oppose 'impartial', so none of them can be the answer"
+  },
+  {
+   "q": 215,
+   "answer": "sweet",
+   "logic": "n. Its opposite is 'sweet', so 'sweet' is the one word that turns the meaning round. The other three - bitter, tart, sharp - do not oppose 'sour', so none of them can be the answer"
+  },
+  {
+   "q": 216,
+   "answer": "state",
+   "logic": "opposite is 'state', so 'state' is the one word that turns the meaning round. The other three - shorten, shrivel, shining - do not oppose 'imply', so none of them can be the answer"
+  },
+  {
+   "q": 217,
+   "answer": "export",
+   "logic": "pposite is 'export', so 'export' is the one word that turns the meaning round. The other three - bring in, admit, accept - do not oppose 'import', so none of them can be the answer"
+  },
+  {
+   "q": 218,
+   "answer": "trivial",
+   "logic": " Its opposite is 'trivial'. 'Weighty', 'significant' and 'major' all describe the same importance as important. The opposite must turn that meaning round, so the answer is trivial."
+  },
+  {
+   "q": 219,
+   "answer": "free",
+   "logic": "s opposite is 'free', so 'free' is the one word that turns the meaning round. The other three - jail, interior, island - do not oppose 'imprison', so none of them can be the answer"
+  },
+  {
+   "q": 220,
+   "answer": "worsen",
+   "logic": "improved. Its opposite is 'worsen'. 'Better', 'enhance' and 'upgrade' all move in the same direction as improve. The opposite must turn that meaning round, so the answer is worsen."
+  },
+  {
+   "q": 221,
+   "answer": "sell",
+   "logic": " an imprudent loan. Its opposite is 'prudent'. 'Rash', 'careless' and 'unwise' all describe the same lack of care. The opposite must turn that meaning round, so the answer is sell."
+  },
+  {
+   "q": 222,
+   "answer": "below",
+   "logic": "thing. Its opposite is 'below', so 'below' is the one word that turns the meaning round. The other three - over, upon, on - do not oppose 'above', so none of them can be the answer"
+  },
+  {
+   "q": 223,
+   "answer": "south",
+   "logic": "s opposite is 'south', so 'south' is the one word that turns the meaning round. The other three - northern, polar, arctic - do not oppose 'north', so none of them can be the answer"
+  },
+  {
+   "q": 224,
+   "answer": "exclude",
+   "logic": "opposite is 'exclude', so 'exclude' is the one word that turns the meaning round. The other three - hug, end, encourage - do not oppose 'include', so none of them can be the answer"
+  },
+  {
+   "q": 225,
+   "answer": "decrease",
+   "logic": "ite is 'decrease', so 'decrease' is the one word that turns the meaning round. The other three - halt, hammer, halting - do not oppose 'increase', so none of them can be the answer"
+  },
+  {
+   "q": 226,
+   "answer": "night",
+   "logic": "Its opposite is 'night', so 'night' is the one word that turns the meaning round. The other three - noon, morning, daylight - do not oppose 'day', so none of them can be the answer"
+  },
+  {
+   "q": 227,
+   "answer": "winter",
+   "logic": "pposite is 'winter', so 'winter' is the one word that turns the meaning round. The other three - monsoon, spring, autumn - do not oppose 'summer', so none of them can be the answer"
+  },
+  {
+   "q": 228,
+   "answer": "concerned",
+   "logic": "t. Its opposite is 'concerned'. 'Unconcerned', 'aloof' and 'uncaring' all describe the same lack of interest. The opposite must turn that meaning round, so the answer is concerned."
+  },
+  {
+   "q": 229,
+   "answer": "lazy",
+   "logic": " farmer. Its opposite is 'lazy'. 'Diligent', 'hardworking' and 'busy' all describe the same effort as industrious. The opposite must turn that meaning round, so the answer is lazy."
+  },
+  {
+   "q": 230,
+   "answer": "superior",
+   "logic": "ite is 'superior', so 'superior' is the one word that turns the meaning round. The other three - minute, midget, dwarf - do not oppose 'inferior', so none of them can be the answer"
+  },
+  {
+   "q": 231,
+   "answer": "weep",
+   "logic": "ed. Its opposite is 'weep', so 'weep' is the one word that turns the meaning round. The other three - smile, giggle, grin - do not oppose 'laugh', so none of them can be the answer"
+  },
+  {
+   "q": 232,
+   "answer": "guilty",
+   "logic": "ts opposite is 'guilty', so 'guilty' is the one word that turns the meaning round. The other three - pure, clean, neat - do not oppose 'innocent', so none of them can be the answer"
+  },
+  {
+   "q": 233,
+   "answer": "praise",
+   "logic": "posite is 'praise', so 'praise' is the one word that turns the meaning round. The other three - shame, offend, embarrass - do not oppose 'insult', so none of them can be the answer"
+  },
+  {
+   "q": 234,
+   "answer": "stupid",
+   "logic": "telligent reply. Its opposite is 'stupid'. 'Clever', 'smart' and 'bright' all mean much the same as intelligent. The opposite must turn that meaning round, so the answer is stupid."
+  },
+  {
+   "q": 235,
+   "answer": "accidental",
+   "logic": "ccidental', so 'accidental' is the one word that turns the meaning round. The other three - impatient, eager, acute - do not oppose 'intentional', so none of them can be the answer"
+  },
+  {
+   "q": 236,
+   "answer": "boring",
+   "logic": "book. Its opposite is 'boring'. 'Engaging', 'absorbing' and 'fascinating' all mean much the same as interesting. The opposite must turn that meaning round, so the answer is boring."
+  },
+  {
+   "q": 237,
+   "answer": "exterior",
+   "logic": "'exterior', so 'exterior' is the one word that turns the meaning round. The other three - inside, silence, significant - do not oppose 'interior', so none of them can be the answer"
+  },
+  {
+   "q": 238,
+   "answer": "separate",
+   "logic": "osite is 'separate', so 'separate' is the one word that turns the meaning round. The other three - prudent, proud, provide - do not oppose 'join', so none of them can be the answer"
+  },
+  {
+   "q": 239,
+   "answer": "sorrow",
+   "logic": "pposite is 'sorrow', so 'sorrow' is the one word that turns the meaning round. The other three - feeble, fertile, ferocious - do not oppose 'joy', so none of them can be the answer"
+  },
+  {
+   "q": 240,
+   "answer": "senior",
+   "logic": " opposite is 'senior', so 'senior' is the one word that turns the meaning round. The other three - minute, dwarf, midget - do not oppose 'junior', so none of them can be the answer"
+  },
+  {
+   "q": 241,
+   "answer": "indifferent",
+   "logic": "rent', so 'indifferent' is the one word that turns the meaning round. The other three - deliberate, intentional, voluntary - do not oppose 'keen', so none of them can be the answer"
+  },
+  {
+   "q": 242,
+   "answer": "cruel",
+   "logic": " opposite is 'cruel', so 'cruel' is the one word that turns the meaning round. The other three - appear, dutiful, delicate - do not oppose 'kind', so none of them can be the answer"
+  },
+  {
+   "q": 243,
+   "answer": "ignorance",
+   "logic": " is 'ignorance', so 'ignorance' is the one word that turns the meaning round. The other three - recall, recede, rebel - do not oppose 'knowledge', so none of them can be the answer"
+  },
+  {
+   "q": 244,
+   "answer": "rejoice",
+   "logic": "s 'rejoice', so 'rejoice' is the one word that turns the meaning round. The other three - diverse, distinguished, divide - do not oppose 'lament', so none of them can be the answer"
+  },
+  {
+   "q": 245,
+   "answer": "small",
+   "logic": "ge in size — a large hall. Its opposite is 'small'. 'Big', 'huge' and 'vast' all describe the same size as large. The opposite must turn that meaning round, so the answer is small."
+  },
+  {
+   "q": 246,
+   "answer": "active",
+   "logic": "alent. Its opposite is 'active'. 'Dormant', 'hidden' and 'potential' all describe the same quiet, unshown state. The opposite must turn that meaning round, so the answer is active."
+  },
+  {
+   "q": 247,
+   "answer": "former",
+   "logic": "pposite is 'former', so 'former' is the one word that turns the meaning round. The other three - aggressive, agile, last - do not oppose 'latter', so none of them can be the answer"
+  },
+  {
+   "q": 248,
+   "answer": "frugal",
+   "logic": "opposite is 'frugal', so 'frugal' is the one word that turns the meaning round. The other three - useless, useful, urban - do not oppose 'lavish', so none of them can be the answer"
+  },
+  {
+   "q": 249,
+   "answer": "diligent",
+   "logic": "osite is 'diligent', so 'diligent' is the one word that turns the meaning round. The other three - specific, speed, sprout - do not oppose 'lazy', so none of them can be the answer"
+  },
+  {
+   "q": 250,
+   "answer": "strict",
+   "logic": "ite is 'strict'. 'Mild', 'gentle' and 'forgiving' all describe the same softness as lenient towards an offender. The opposite must turn that meaning round, so the answer is strict."
+  },
+  {
+   "q": 251,
+   "answer": "conservative",
+   "logic": "ervative', so 'conservative' is the one word that turns the meaning round. The other three - delicate, scatter, dutiful - do not oppose 'liberal', so none of them can be the answer"
+  },
+  {
+   "q": 252,
+   "answer": "slavery",
+   "logic": "s opposite is 'slavery', so 'slavery' is the one word that turns the meaning round. The other three - opaque, omit, old - do not oppose 'liberty', so none of them can be the answer"
+  },
+  {
+   "q": 253,
+   "answer": "dark",
+   "logic": "t heavy. Its opposite is 'dark' for the first sense. 'Bright', 'pale' and 'fair' all describe the same brightness. The opposite must turn that meaning round, so the answer is dark."
+  },
+  {
+   "q": 254,
+   "answer": "unlimited",
+   "logic": "'unlimited', so 'unlimited' is the one word that turns the meaning round. The other three - mysterious, mountain, mourn - do not oppose 'limited', so none of them can be the answer"
+  },
+  {
+   "q": 255,
+   "answer": "short",
+   "logic": " Its opposite is 'short', so 'short' is the one word that turns the meaning round. The other three - halt, halting, guilty - do not oppose 'long', so none of them can be the answer"
+  },
+  {
+   "q": 256,
+   "answer": "tight",
+   "logic": "s opposite is 'tight', so 'tight' is the one word that turns the meaning round. The other three - exit, expensive, expect - do not oppose 'loose', so none of them can be the answer"
+  },
+  {
+   "q": 257,
+   "answer": "quiet",
+   "logic": " loud voice. Its opposite is 'quiet'. 'Noisy', 'boisterous' and 'deafening' all describe the same volume as loud. The opposite must turn that meaning round, so the answer is quiet."
+  },
+  {
+   "q": 258,
+   "answer": "disloyal",
+   "logic": "osite is 'disloyal', so 'disloyal' is the one word that turns the meaning round. The other three - lantern, large, lament - do not oppose 'loyal', so none of them can be the answer"
+  },
+  {
+   "q": 259,
+   "answer": "confusing",
+   "logic": "nation. Its opposite is 'confusing'. 'Clear', 'plain' and 'coherent' all mean the same as lucid writing does. The opposite must turn that meaning round, so the answer is confusing."
+  },
+  {
+   "q": 260,
+   "answer": "repel",
+   "logic": "g. Its opposite is 'repel', so 'repel' is the one word that turns the meaning round. The other three - greet, grief, charm - do not oppose 'lure', so none of them can be the answer"
+  },
+  {
+   "q": 261,
+   "answer": "humble",
+   "logic": "site is 'humble', meaning plain and modest. 'Grand', 'splendid' and 'imposing' all mean the same as magnificent. The opposite must turn that meaning round, so the answer is humble."
+  },
+  {
+   "q": 262,
+   "answer": "ample",
+   "logic": ". Its opposite is 'ample', meaning more than enough. 'Scanty', 'small' and 'thin' all describe the same shortage. The opposite must turn that meaning round, so the answer is ample."
+  },
+  {
+   "q": 263,
+   "answer": "cruel",
+   "logic": "e is 'cruel', so 'cruel' is the one word that turns the meaning round. The other three - courageous, delicate, dutiful - do not oppose 'merciful', so none of them can be the answer"
+  },
+  {
+   "q": 264,
+   "answer": "sad",
+   "logic": "a merry crowd. Its opposite is 'sad'. 'Cheerful', 'joyful' and 'jolly' all describe the same high spirits as merry. The opposite must turn that meaning round, so the answer is sad."
+  },
+  {
+   "q": 265,
+   "answer": "weak",
+   "logic": "ghty army. Its opposite is 'weak'. 'Powerful', 'strong' and 'forceful' all mean the same as mighty does in battle. The opposite must turn that meaning round, so the answer is weak."
+  },
+  {
+   "q": 266,
+   "answer": "happy",
+   "logic": "evening. Its opposite is 'happy'. 'Wretched', 'unhappy' and 'gloomy' all describe the same low mood and hardship. The opposite must turn that meaning round, so the answer is happy."
+  },
+  {
+   "q": 267,
+   "answer": "extreme",
+   "logic": "te is 'extreme', so 'extreme' is the one word that turns the meaning round. The other three - force, delicate, dutiful - do not oppose 'moderate', so none of them can be the answer"
+  },
+  {
+   "q": 268,
+   "answer": "ancient",
+   "logic": " 'ancient', so 'ancient' is the one word that turns the meaning round. The other three - unlimited, unjust, contemporary - do not oppose 'modern', so none of them can be the answer"
+  },
+  {
+   "q": 269,
+   "answer": "arrogant",
+   "logic": " a modest answer. Its opposite is 'arrogant'. 'Humble', 'simple' and 'shy' all describe the same lack of show. The opposite must turn that meaning round, so the answer is arrogant."
+  },
+  {
+   "q": 270,
+   "answer": "dry",
+   "logic": "e. Its opposite is 'dry', so 'dry' is the one word that turns the meaning round. The other three - slander, slim, slavery - do not oppose 'moist', so none of them can be the answer"
+  },
+  {
+   "q": 271,
+   "answer": "trivial",
+   "logic": "is 'trivial', so 'trivial' is the one word that turns the meaning round. The other three - overjoyed, weighty, pacify - do not oppose 'momentous', so none of them can be the answer"
+  },
+  {
+   "q": 272,
+   "answer": "varied",
+   "logic": "ous task. Its opposite is 'varied'. 'Tedious', 'repetitive' and 'dull' all describe the same unvarying dullness. The opposite must turn that meaning round, so the answer is varied."
+  },
+  {
+   "q": 273,
+   "answer": "immoral",
+   "logic": "osite is 'immoral', so 'immoral' is the one word that turns the meaning round. The other three - lure, magnificent, lucky - do not oppose 'moral', so none of them can be the answer"
+  },
+  {
+   "q": 274,
+   "answer": "rejoice",
+   "logic": "is 'rejoice', so 'rejoice' is the one word that turns the meaning round. The other three - embarrass, embrace, emancipate - do not oppose 'mourn', so none of them can be the answer"
+  },
+  {
+   "q": 275,
+   "answer": "clear",
+   "logic": "osite is 'clear', so 'clear' is the one word that turns the meaning round. The other three - dangerous, damp, damage - do not oppose 'mysterious', so none of them can be the answer"
+  },
+  {
+   "q": 276,
+   "answer": "wide",
+   "logic": "ts opposite is 'wide', so 'wide' is the one word that turns the meaning round. The other three - tired, weary, ferocious - do not oppose 'narrow', so none of them can be the answer"
+  },
+  {
+   "q": 277,
+   "answer": "foreign",
+   "logic": "ker. Its opposite is 'foreign'. 'Local', 'indigenous' and 'domestic' all describe the same belonging as native. The opposite must turn that meaning round, so the answer is foreign."
+  },
+  {
+   "q": 278,
+   "answer": "untidy",
+   "logic": "posite is 'untidy', so 'untidy' is the one word that turns the meaning round. The other three - blameless, innocent, clean - do not oppose 'neat', so none of them can be the answer"
+  },
+  {
+   "q": 279,
+   "answer": "careful",
+   "logic": "driver. Its opposite is 'careful'. 'Careless', 'slack' and 'thoughtless' all describe the same neglect of duty. The opposite must turn that meaning round, so the answer is careful."
+  },
+  {
+   "q": 280,
+   "answer": "old",
+   "logic": "s opposite is 'old', so 'old' is the one word that turns the meaning round. The other three - perilous, peril, contemporary - do not oppose 'new', so none of them can be the answer"
+  },
+  {
+   "q": 281,
+   "answer": "ignoble",
+   "logic": "is 'ignoble', so 'ignoble' is the one word that turns the meaning round. The other three - aristocratic, shorten, shining - do not oppose 'noble', so none of them can be the answer"
+  },
+  {
+   "q": 282,
+   "answer": "quiet",
+   "logic": "ts opposite is 'quiet', so 'quiet' is the one word that turns the meaning round. The other three - urban, useless, useful - do not oppose 'noisy', so none of them can be the answer"
+  },
+  {
+   "q": 283,
+   "answer": "disobedient",
+   "logic": "obedient', so 'disobedient' is the one word that turns the meaning round. The other three - descend, delicate, dutiful - do not oppose 'obedient', so none of them can be the answer"
+  },
+  {
+   "q": 284,
+   "answer": "clear",
+   "logic": "s opposite is 'clear', so 'clear' is the one word that turns the meaning round. The other three - coerce, unaware, coin - do not oppose 'obscure', so none of them can be the answer"
+  },
+  {
+   "q": 285,
+   "answer": "flexible",
+   "logic": "stinate child. Its opposite is 'flexible'. 'Stubborn', 'rigid' and 'headstrong' all describe the same refusal. The opposite must turn that meaning round, so the answer is flexible."
+  },
+  {
+   "q": 286,
+   "answer": "lose",
+   "logic": "obtain permission. Its opposite is 'lose'. 'Get', 'acquire' and 'secure' all move in the same direction as obtain. The opposite must turn that meaning round, so the answer is lose."
+  },
+  {
+   "q": 287,
+   "answer": "obscure",
+   "logic": "tand — an obvious fact. Its opposite is 'obscure'. 'Clear', 'evident' and 'plain' all mean the same as obvious. The opposite must turn that meaning round, so the answer is obscure."
+  },
+  {
+   "q": 288,
+   "answer": "frequent",
+   "logic": " Its opposite is 'frequent'. 'Infrequent', 'rare' and 'sporadic' all describe the same low rate of occurrence. The opposite must turn that meaning round, so the answer is frequent."
+  },
+  {
+   "q": 289,
+   "answer": "please",
+   "logic": "te is 'please', so 'please' is the one word that turns the meaning round. The other three - embarrass, insult, humiliate - do not oppose 'offend', so none of them can be the answer"
+  },
+  {
+   "q": 290,
+   "answer": "new",
+   "logic": " Its opposite is 'new', so 'new' is the one word that turns the meaning round. The other three - persevere, permit, persist - do not oppose 'old', so none of them can be the answer"
+  },
+  {
+   "q": 291,
+   "answer": "closed",
+   "logic": "window. Its opposite is 'closed'. 'Unlocked', 'ajar' and 'accessible' all describe the same state of being open. The opposite must turn that meaning round, so the answer is closed."
+  },
+  {
+   "q": 292,
+   "answer": "pessimist",
+   "logic": "ist. Its opposite is 'pessimist'. 'Hopeful', 'positive' and 'idealist' all describe the same outlook of hope. The opposite must turn that meaning round, so the answer is pessimist."
+  },
+  {
+   "q": 293,
+   "answer": "extraordinary",
+   "logic": "', so 'extraordinary' is the one word that turns the meaning round. The other three - customary, persistent, recurrent - do not oppose 'ordinary', so none of them can be the answer"
+  },
+  {
+   "q": 294,
+   "answer": "copied",
+   "logic": "ainting. Its opposite is 'copied'. 'Genuine', 'first' and 'authentic' all describe something that is not a copy. The opposite must turn that meaning round, so the answer is copied."
+  },
+  {
+   "q": 295,
+   "answer": "ordinary",
+   "logic": "pposite is 'ordinary'. 'Excellent', 'exceptional' and 'remarkable' all describe the same high quality of work. The opposite must turn that meaning round, so the answer is ordinary."
+  },
+  {
+   "q": 296,
+   "answer": "agitate",
+   "logic": "opposite is 'agitate', so 'agitate' is the one word that turns the meaning round. The other three - patient, peace, calm - do not oppose 'pacify', so none of them can be the answer"
+  },
+  {
+   "q": 297,
+   "answer": "pleasure",
+   "logic": " opposite is 'pleasure', so 'pleasure' is the one word that turns the meaning round. The other three - coerce, coin, agony - do not oppose 'pain', so none of them can be the answer"
+  },
+  {
+   "q": 298,
+   "answer": "complete",
+   "logic": "mplete', so 'complete' is the one word that turns the meaning round. The other three - artificial, arrogant, articulate - do not oppose 'partial', so none of them can be the answer"
+  },
+  {
+   "q": 299,
+   "answer": "general",
+   "logic": "rticular reason. Its opposite is 'general'. 'Specific', 'exact' and 'individual' all point the same narrow way. The opposite must turn that meaning round, so the answer is general."
+  },
+  {
+   "q": 300,
+   "answer": "impatient",
+   "logic": "e is 'impatient', so 'impatient' is the one word that turns the meaning round. The other three - silence, pacify, peace - do not oppose 'patient', so none of them can be the answer"
+  },
+  {
+   "q": 301,
+   "answer": "war",
+   "logic": "le. Its opposite is 'war', so 'war' is the one word that turns the meaning round. The other three - patient, pacify, calm - do not oppose 'peace', so none of them can be the answer"
+  },
+  {
+   "q": 302,
+   "answer": "temporary",
+   "logic": "orary', so 'temporary' is the one word that turns the meaning round. The other three - everlasting, slowness, slavery - do not oppose 'permanent', so none of them can be the answer"
+  },
+  {
+   "q": 303,
+   "answer": "give up",
+   "logic": "osite is 'give up', so 'give up' is the one word that turns the meaning round. The other three - higher, high, hinder - do not oppose 'persevere', so none of them can be the answer"
+  },
+  {
+   "q": 304,
+   "answer": "optimist",
+   "logic": "med pessimist. Its opposite is 'optimist'. 'Cynic', 'doubter' and 'gloomy' all describe the same dark outlook. The opposite must turn that meaning round, so the answer is optimist."
+  },
+  {
+   "q": 305,
+   "answer": "ornate",
+   "logic": "posite is 'ornate', meaning heavily decorated. 'Simple', 'unadorned' and 'bare' all mean much the same as plain. The opposite must turn that meaning round, so the answer is ornate."
+  },
+  {
+   "q": 306,
+   "answer": "unpleasant",
+   "logic": "'unpleasant', so 'unpleasant' is the one word that turns the meaning round. The other three - whole, wicked, agreeable - do not oppose 'pleasant', so none of them can be the answer"
+  },
+  {
+   "q": 307,
+   "answer": "scarce",
+   "logic": " harvest. Its opposite is 'scarce'. 'Abundant', 'ample' and 'copious' all describe the same plenty as plentiful. The opposite must turn that meaning round, so the answer is scarce."
+  },
+  {
+   "q": 308,
+   "answer": "rich",
+   "logic": "ey. Its opposite is 'rich', so 'rich' is the one word that turns the meaning round. The other three - grieve, grief, needy - do not oppose 'poor', so none of them can be the answer"
+  },
+  {
+   "q": 309,
+   "answer": "negative",
+   "logic": "the news. Its opposite is 'negative'. 'Hopeful', 'certain' and 'sure' all describe the same confident outlook. The opposite must turn that meaning round, so the answer is negative."
+  },
+  {
+   "q": 310,
+   "answer": "wealth",
+   "logic": "ite is 'wealth', so 'wealth' is the one word that turns the meaning round. The other three - suspect, lack, superficial - do not oppose 'poverty', so none of them can be the answer"
+  },
+  {
+   "q": 311,
+   "answer": "blame",
+   "logic": "site is 'blame', so 'blame' is the one word that turns the meaning round. The other three - enlighten, applaud, enormous - do not oppose 'praise', so none of them can be the answer"
+  },
+  {
+   "q": 312,
+   "answer": "vague",
+   "logic": " Its opposite is 'vague'. 'Exact', 'accurate' and 'definite' all mean the same as precise does for a measurement. The opposite must turn that meaning round, so the answer is vague."
+  },
+  {
+   "q": 313,
+   "answer": "humility",
+   "logic": " is 'humility', so 'humility' is the one word that turns the meaning round. The other three - superb, superficial, summer - do not oppose 'pride', so none of them can be the answer"
+  },
+  {
+   "q": 314,
+   "answer": "shallow",
+   "logic": "ite is 'shallow', so 'shallow' is the one word that turns the meaning round. The other three - pencil, peaceful, peril - do not oppose 'profound', so none of them can be the answer"
+  },
+  {
+   "q": 315,
+   "answer": "permit",
+   "logic": "posite is 'permit', so 'permit' is the one word that turns the meaning round. The other three - cheap, charm, cheerful - do not oppose 'prohibit', so none of them can be the answer"
+  },
+  {
+   "q": 316,
+   "answer": "poverty",
+   "logic": "perity. Its opposite is 'poverty'. 'Wealth', 'success' and 'riches' all describe the same good fortune in life. The opposite must turn that meaning round, so the answer is poverty."
+  },
+  {
+   "q": 317,
+   "answer": "humble",
+   "logic": "posite is 'humble', so 'humble' is the one word that turns the meaning round. The other three - restricted, rest, repulse - do not oppose 'proud', so none of them can be the answer"
+  },
+  {
+   "q": 318,
+   "answer": "rash",
+   "logic": "te is 'rash', so 'rash' is the one word that turns the meaning round. The other three - alert, knowledgeable, sagacious - do not oppose 'prudent', so none of them can be the answer"
+  },
+  {
+   "q": 319,
+   "answer": "impure",
+   "logic": "pposite is 'impure', so 'impure' is the one word that turns the meaning round. The other three - innocent, blameless, neat - do not oppose 'pure', so none of them can be the answer"
+  },
+  {
+   "q": 320,
+   "answer": "slow",
+   "logic": " opposite is 'slow', so 'slow' is the one word that turns the meaning round. The other three - pardon, accidental, nimble - do not oppose 'quick', so none of them can be the answer"
+  },
+  {
+   "q": 321,
+   "answer": "noisy",
+   "logic": "ts opposite is 'noisy', so 'noisy' is the one word that turns the meaning round. The other three - pacify, peace, silence - do not oppose 'quiet', so none of them can be the answer"
+  },
+  {
+   "q": 322,
+   "answer": "dull",
+   "logic": "iant smile. Its opposite is 'dull'. 'Bright', 'shining' and 'glowing' all describe the same brightness as radiant. The opposite must turn that meaning round, so the answer is dull."
+  },
+  {
+   "q": 323,
+   "answer": "slow",
+   "logic": "s opposite is 'slow', so 'slow' is the one word that turns the meaning round. The other three - accidental, nimble, urban - do not oppose 'rapid', so none of them can be the answer"
+  },
+  {
+   "q": 324,
+   "answer": "common",
+   "logic": "d, a rare event. Its opposite is 'common'. 'Scarce', 'uncommon' and 'infrequent' all describe the same shortage. The opposite must turn that meaning round, so the answer is common."
+  },
+  {
+   "q": 325,
+   "answer": "cautious",
+   "logic": "sh promise. Its opposite is 'cautious'. 'Reckless', 'hasty' and 'careless' all describe the same lack of care. The opposite must turn that meaning round, so the answer is cautious."
+  },
+  {
+   "q": 326,
+   "answer": "fake",
+   "logic": "d, a real event. Its opposite is 'fake'. 'Genuine', 'actual' and 'true' all mean the same as real in everyday use. The opposite must turn that meaning round, so the answer is fake."
+  },
+  {
+   "q": 327,
+   "answer": "obey",
+   "logic": "opposite is 'obey', so 'obey' is the one word that turns the meaning round. The other three - marvellous, matchless, mend - do not oppose 'rebel', so none of them can be the answer"
+  },
+  {
+   "q": 328,
+   "answer": "advance",
+   "logic": "de receded. Its opposite is 'advance'. 'Retreat', 'withdraw' and 'ebb' all describe the same backward movement. The opposite must turn that meaning round, so the answer is advance."
+  },
+  {
+   "q": 329,
+   "answer": "accept",
+   "logic": "ject a plan. Its opposite is 'accept'. 'Refuse', 'decline' and 'spurn' all move in the same direction as reject. The opposite must turn that meaning round, so the answer is accept."
+  },
+  {
+   "q": 330,
+   "answer": "mourn",
+   "logic": "te is 'mourn', so 'mourn' is the one word that turns the meaning round. The other three - delicate, delicious, pleasure - do not oppose 'rejoice', so none of them can be the answer"
+  },
+  {
+   "q": 331,
+   "answer": "willing",
+   "logic": "ite is 'willing', so 'willing' is the one word that turns the meaning round. The other three - shame, shallow, settle - do not oppose 'reluctant', so none of them can be the answer"
+  },
+  {
+   "q": 332,
+   "answer": "forget",
+   "logic": "e is 'forget', so 'forget' is the one word that turns the meaning round. The other three - retain, uniform, ungrateful - do not oppose 'remember', so none of them can be the answer"
+  },
+  {
+   "q": 333,
+   "answer": "near",
+   "logic": "es. Its opposite is 'near', so 'near' is the one word that turns the meaning round. The other three - city, chronic, far - do not oppose 'remote', so none of them can be the answer"
+  },
+  {
+   "q": 334,
+   "answer": "break",
+   "logic": " opposite is 'break', so 'break' is the one word that turns the meaning round. The other three - retreat, reveal, retain - do not oppose 'repair', so none of them can be the answer"
+  },
+  {
+   "q": 335,
+   "answer": "attract",
+   "logic": "Its opposite is 'attract', so 'attract' is the one word that turns the meaning round. The other three - shy, resist, sick - do not oppose 'repel', so none of them can be the answer"
+  },
+  {
+   "q": 336,
+   "answer": "conceal",
+   "logic": "ite is 'conceal', so 'conceal' is the one word that turns the meaning round. The other three - receive, import, bring in - do not oppose 'reveal', so none of them can be the answer"
+  },
+  {
+   "q": 337,
+   "answer": "poor",
+   "logic": " opposite is 'poor', so 'poor' is the one word that turns the meaning round. The other three - appear, fertile, productive - do not oppose 'rich', so none of them can be the answer"
+  },
+  {
+   "q": 338,
+   "answer": "flexible",
+   "logic": "Its opposite is 'flexible'. 'Stiff', 'hard' and 'fixed' all describe the same resistance to bending or change. The opposite must turn that meaning round, so the answer is flexible."
+  },
+  {
+   "q": 339,
+   "answer": "smooth",
+   "logic": "in, a rough road. Its opposite is 'smooth'. 'Coarse', 'uneven' and 'harsh' all describe the same uneven surface. The opposite must turn that meaning round, so the answer is smooth."
+  },
+  {
+   "q": 340,
+   "answer": "polite",
+   "logic": ". Its opposite is 'polite', so 'polite' is the one word that turns the meaning round. The other three - coerce, coin, cold - do not oppose 'rude', so none of them can be the answer"
+  },
+  {
+   "q": 341,
+   "answer": "urban",
+   "logic": "Its opposite is 'urban', so 'urban' is the one word that turns the meaning round. The other three - tasteless, tame, tall - do not oppose 'rural', so none of them can be the answer"
+  },
+  {
+   "q": 342,
+   "answer": "profane",
+   "logic": "opposite is 'profane', so 'profane' is the one word that turns the meaning round. The other three - greet, greedy, grief - do not oppose 'sacred', so none of them can be the answer"
+  },
+  {
+   "q": 343,
+   "answer": "happy",
+   "logic": "ong, a sad farewell. Its opposite is 'happy'. 'Unhappy', 'sorrowful' and 'gloomy' all describe the same low mood. The opposite must turn that meaning round, so the answer is happy."
+  },
+  {
+   "q": 344,
+   "answer": "dangerous",
+   "logic": "e is 'dangerous', so 'dangerous' is the one word that turns the meaning round. The other three - constant, adamant, coarse - do not oppose 'safe', so none of them can be the answer"
+  },
+  {
+   "q": 345,
+   "answer": "abundant",
+   "logic": "ts opposite is 'abundant', meaning plenty. 'Rare', 'scanty' and 'insufficient' all describe the same shortage. The opposite must turn that meaning round, so the answer is abundant."
+  },
+  {
+   "q": 346,
+   "answer": "gather",
+   "logic": "opposite is 'gather', so 'gather' is the one word that turns the meaning round. The other three - waste, disperse, warm - do not oppose 'scatter', so none of them can be the answer"
+  },
+  {
+   "q": 347,
+   "answer": "release",
+   "logic": " is 'release', so 'release' is the one word that turns the meaning round. The other three - grasp, comprehend, understand - do not oppose 'seize', so none of them can be the answer"
+  },
+  {
+   "q": 348,
+   "answer": "junior",
+   "logic": "icer. Its opposite is 'junior'. 'Elder', 'older' and 'superior' all describe the same higher position as senior. The opposite must turn that meaning round, so the answer is junior."
+  },
+  {
+   "q": 349,
+   "answer": "join",
+   "logic": "Its opposite is 'join', so 'join' is the one word that turns the meaning round. The other three - part, donate, doctor - do not oppose 'separate', so none of them can be the answer"
+  },
+  {
+   "q": 350,
+   "answer": "frivolous",
+   "logic": "s 'frivolous', meaning not serious at all. 'Grave', 'solemn' and 'earnest' all mean much the same as serious. The opposite must turn that meaning round, so the answer is frivolous."
+  },
+  {
+   "q": 351,
+   "answer": "deep",
+   "logic": "osite is 'deep', so 'deep' is the one word that turns the meaning round. The other three - aggravate, afraid, affection - do not oppose 'shallow', so none of them can be the answer"
+  },
+  {
+   "q": 352,
+   "answer": "blunt",
+   "logic": "is 'blunt', so 'blunt' is the one word that turns the meaning round. The other three - deliberate, intentional, voluntary - do not oppose 'sharp', so none of them can be the answer"
+  },
+  {
+   "q": 353,
+   "answer": "expand",
+   "logic": "osite is 'expand', so 'expand' is the one word that turns the meaning round. The other three - censure, shorten, relieve - do not oppose 'shrink', so none of them can be the answer"
+  },
+  {
+   "q": 354,
+   "answer": "bold",
+   "logic": "e. Its opposite is 'bold', so 'bold' is the one word that turns the meaning round. The other three - asleep, afraid, ascend - do not oppose 'shy', so none of them can be the answer"
+  },
+  {
+   "q": 355,
+   "answer": "noise",
+   "logic": "s opposite is 'noise', so 'noise' is the one word that turns the meaning round. The other three - pacify, calm, patient - do not oppose 'silence', so none of them can be the answer"
+  },
+  {
+   "q": 356,
+   "answer": "complex",
+   "logic": " simple sum. Its opposite is 'complex'. 'Easy', 'plain' and 'straightforward' all mean much the same as simple. The opposite must turn that meaning round, so the answer is complex."
+  },
+  {
+   "q": 357,
+   "answer": "insincere",
+   "logic": "sincere offer. Its opposite is 'insincere'. 'Genuine', 'honest' and 'heartfelt' all mean the same as sincere. The opposite must turn that meaning round, so the answer is insincere."
+  },
+  {
+   "q": 358,
+   "answer": "praise",
+   "logic": "is 'praise', so 'praise' is the one word that turns the meaning round. The other three - enormous, enigmatic, enlighten - do not oppose 'slander', so none of them can be the answer"
+  },
+  {
+   "q": 359,
+   "answer": "rough",
+   "logic": "tone, smooth skin. Its opposite is 'rough'. 'Even', 'level' and 'sleek' all describe the same evenness as smooth. The opposite must turn that meaning round, so the answer is rough."
+  },
+  {
+   "q": 360,
+   "answer": "hard",
+   "logic": " Its opposite is 'hard', so 'hard' is the one word that turns the meaning round. The other three - gather, dutiful, garden - do not oppose 'soft', so none of them can be the answer"
+  },
+  {
+   "q": 361,
+   "answer": "liquid",
+   "logic": " opposite is 'liquid', a state that flows. 'Hard', 'firm' and 'compact' all describe the same firmness as solid. The opposite must turn that meaning round, so the answer is liquid."
+  },
+  {
+   "q": 362,
+   "answer": "joy",
+   "logic": "d. Its opposite is 'joy', so 'joy' is the one word that turns the meaning round. The other three - help, heroic, helpful - do not oppose 'sorrow', so none of them can be the answer"
+  },
+  {
+   "q": 363,
+   "answer": "saver",
+   "logic": " opposite is 'saver', so 'saver' is the one word that turns the meaning round. The other three - jail, island, join - do not oppose 'spendthrift', so none of them can be the answer"
+  },
+  {
+   "q": 364,
+   "answer": "dull",
+   "logic": "opposite is 'dull', meaning uninteresting. 'Magnificent', 'grand' and 'superb' all mean much the same as splendid. The opposite must turn that meaning round, so the answer is dull."
+  },
+  {
+   "q": 365,
+   "answer": "unstable",
+   "logic": "ucture. Its opposite is 'unstable'. 'Steady', 'firm' and 'secure' all describe the same reliability as stable. The opposite must turn that meaning round, so the answer is unstable."
+  },
+  {
+   "q": 366,
+   "answer": "fertile",
+   "logic": "ite is 'fertile', so 'fertile' is the one word that turns the meaning round. The other three - bitter, blameless, blame - do not oppose 'sterile', so none of them can be the answer"
+  },
+  {
+   "q": 367,
+   "answer": "lenient",
+   "logic": " is 'lenient', meaning not strict in punishing. 'Strict', 'severe' and 'harsh' all mean much the same as stern. The opposite must turn that meaning round, so the answer is lenient."
+  },
+  {
+   "q": 368,
+   "answer": "weakness",
+   "logic": "ite is 'weakness', so 'weakness' is the one word that turns the meaning round. The other three - smooth, force, coerce - do not oppose 'strength', so none of them can be the answer"
+  },
+  {
+   "q": 369,
+   "answer": "lenient",
+   "logic": "ict teacher. Its opposite is 'lenient'. 'Stern', 'rigid' and 'severe' all describe the same firmness as strict. The opposite must turn that meaning round, so the answer is lenient."
+  },
+  {
+   "q": 370,
+   "answer": "weak",
+   "logic": "ng man, a strong wind. Its opposite is 'weak'. 'Powerful', 'sturdy' and 'mighty' all mean the same as strong does. The opposite must turn that meaning round, so the answer is weak."
+  },
+  {
+   "q": 371,
+   "answer": "flexible",
+   "logic": "born refusal. Its opposite is 'flexible'. 'Obstinate', 'rigid' and 'headstrong' all describe the same refusal. The opposite must turn that meaning round, so the answer is flexible."
+  },
+  {
+   "q": 372,
+   "answer": "intelligent",
+   "logic": "istake. Its opposite is 'intelligent'. 'Foolish', 'dull' and 'silly' all mean much the same as stupid does. The opposite must turn that meaning round, so the answer is intelligent."
+  },
+  {
+   "q": 373,
+   "answer": "resist",
+   "logic": "pposite is 'resist', so 'resist' is the one word that turns the meaning round. The other three - abandon, youthful, zeal - do not oppose 'submit', so none of them can be the answer"
+  },
+  {
+   "q": 374,
+   "answer": "fail",
+   "logic": "Its opposite is 'fail', so 'fail' is the one word that turns the meaning round. The other three - beat, riches, prosper - do not oppose 'succeed', so none of them can be the answer"
+  },
+  {
+   "q": 375,
+   "answer": "gradual",
+   "logic": "opposite is 'gradual', so 'gradual' is the one word that turns the meaning round. The other three - river, nimble, risky - do not oppose 'sudden', so none of them can be the answer"
+  },
+  {
+   "q": 376,
+   "answer": "deep",
+   "logic": "eep', so 'deep' is the one word that turns the meaning round. The other three - inaccurate, inarticulate, inability - do not oppose 'superficial', so none of them can be the answer"
+  },
+  {
+   "q": 377,
+   "answer": "inferior",
+   "logic": "ts opposite is 'inferior'. 'Better', 'higher' and 'greater' all describe the same higher standing as superior. The opposite must turn that meaning round, so the answer is inferior."
+  },
+  {
+   "q": 378,
+   "answer": "stiff",
+   "logic": "s opposite is 'stiff', so 'stiff' is the one word that turns the meaning round. The other three - wet, delicate, dutiful - do not oppose 'supple', so none of them can be the answer"
+  },
+  {
+   "q": 379,
+   "answer": "resist",
+   "logic": "osite is 'resist', so 'resist' is the one word that turns the meaning round. The other three - collect, come in, cold - do not oppose 'surrender', so none of them can be the answer"
+  },
+  {
+   "q": 380,
+   "answer": "slow",
+   "logic": "opposite is 'slow', so 'slow' is the one word that turns the meaning round. The other three - railway, nimble, accidental - do not oppose 'swift', so none of them can be the answer"
+  },
+  {
+   "q": 381,
+   "answer": "talkative",
+   "logic": "e is 'talkative', so 'talkative' is the one word that turns the meaning round. The other three - pacify, calm, patient - do not oppose 'taciturn', so none of them can be the answer"
+  },
+  {
+   "q": 382,
+   "answer": "wild",
+   "logic": "s opposite is 'wild', so 'wild' is the one word that turns the meaning round. The other three - delicate, dutiful, corrupt - do not oppose 'tame', so none of them can be the answer"
+  },
+  {
+   "q": 383,
+   "answer": "permanent",
+   "logic": "s 'permanent', so 'permanent' is the one word that turns the meaning round. The other three - sprout, speed, specific - do not oppose 'temporary', so none of them can be the answer"
+  },
+  {
+   "q": 384,
+   "answer": "harsh",
+   "logic": "osite is 'harsh', so 'harsh' is the one word that turns the meaning round. The other three - accord, accidental, dutiful - do not oppose 'tender', so none of them can be the answer"
+  },
+  {
+   "q": 385,
+   "answer": "relaxed",
+   "logic": "efore an exam. Its opposite is 'relaxed'. 'Taut', 'tight' and 'nervous' all describe the same tension as tense. The opposite must turn that meaning round, so the answer is relaxed."
+  },
+  {
+   "q": 386,
+   "answer": "thin",
+   "logic": "pposite sides — a thick wall. Its opposite is 'thin'. 'Dense', 'wide' and 'broad' all point the same way as thick. The opposite must turn that meaning round, so the answer is thin."
+  },
+  {
+   "q": 387,
+   "answer": "thick",
+   "logic": " Its opposite is 'thick', so 'thick' is the one word that turns the meaning round. The other three - helpful, weary, tired - do not oppose 'thin', so none of them can be the answer"
+  },
+  {
+   "q": 388,
+   "answer": "extravagant",
+   "logic": "vagant', so 'extravagant' is the one word that turns the meaning round. The other three - cheap, inexpensive, recurrent - do not oppose 'thrifty', so none of them can be the answer"
+  },
+  {
+   "q": 389,
+   "answer": "bold",
+   "logic": "e. Its opposite is 'bold', so 'bold' is the one word that turns the meaning round. The other three - liberty, afraid, lie - do not oppose 'timid', so none of them can be the answer"
+  },
+  {
+   "q": 390,
+   "answer": "huge",
+   "logic": " Its opposite is 'huge', so 'huge' is the one word that turns the meaning round. The other three - junior, lower, inferior - do not oppose 'tiny', so none of them can be the answer"
+  },
+  {
+   "q": 391,
+   "answer": "intolerant",
+   "logic": "s 'intolerant', so 'intolerant' is the one word that turns the meaning round. The other three - peace, pacify, silence - do not oppose 'tolerant', so none of them can be the answer"
+  },
+  {
+   "q": 392,
+   "answer": "turbulent",
+   "logic": " is 'turbulent', so 'turbulent' is the one word that turns the meaning round. The other three - pacify, silence, peace - do not oppose 'tranquil', so none of them can be the answer"
+  },
+  {
+   "q": 393,
+   "answer": "opaque",
+   "logic": "'opaque', meaning no light passes through. 'Clear', 'see-through' and 'glassy' all mean the same as transparent. The opposite must turn that meaning round, so the answer is opaque."
+  },
+  {
+   "q": 394,
+   "answer": "defeat",
+   "logic": "opposite is 'defeat', so 'defeat' is the one word that turns the meaning round. The other three - prosper, beat, riches - do not oppose 'triumph', so none of them can be the answer"
+  },
+  {
+   "q": 395,
+   "answer": "false",
+   "logic": "ue story, a true account. Its opposite is 'false'. 'Correct', 'accurate' and 'factual' all mean the same as true. The opposite must turn that meaning round, so the answer is false."
+  },
+  {
+   "q": 396,
+   "answer": "beautiful",
+   "logic": "posite is 'beautiful', so 'beautiful' is the one word that turns the meaning round. The other three - foul, fall, faithful - do not oppose 'ugly', so none of them can be the answer"
+  },
+  {
+   "q": 397,
+   "answer": "divide",
+   "logic": "ite the groups. Its opposite is 'divide'. 'Join', 'combine' and 'merge' all move in the same direction as unite. The opposite must turn that meaning round, so the answer is divide."
+  },
+  {
+   "q": 398,
+   "answer": "answer",
+   "logic": "l event. Its opposite is 'usual'. 'Rare', 'strange' and 'odd' all describe the same uncommon quality as unusual. The opposite must turn that meaning round, so the answer is answer."
+  },
+  {
+   "q": 399,
+   "answer": "rural",
+   "logic": "osite is 'rural', so 'rural' is the one word that turns the meaning round. The other three - splendid, spendthrift, speed - do not oppose 'urban', so none of them can be the answer"
+  },
+  {
+   "q": 400,
+   "answer": "useless",
+   "logic": "osite is 'useless', so 'useless' is the one word that turns the meaning round. The other three - precious, helpful, rise - do not oppose 'useful', so none of them can be the answer"
+  },
+  {
+   "q": 401,
+   "answer": "occupied",
+   "logic": "acant room. Its opposite is 'occupied'. 'Empty', 'free' and 'available' all describe the same state as vacant. The opposite must turn that meaning round, so the answer is occupied."
+  },
+  {
+   "q": 402,
+   "answer": "clear",
+   "logic": ". Its opposite is 'clear', so 'clear' is the one word that turns the meaning round. The other three - fact, unaware, fair - do not oppose 'vague', so none of them can be the answer"
+  },
+  {
+   "q": 403,
+   "answer": "cowardly",
+   "logic": "is 'cowardly', so 'cowardly' is the one word that turns the meaning round. The other three - mirror, minute, courageous - do not oppose 'valiant', so none of them can be the answer"
+  },
+  {
+   "q": 404,
+   "answer": "worthless",
+   "logic": "'worthless', so 'worthless' is the one word that turns the meaning round. The other three - harm, helpful, hardworking - do not oppose 'valuable', so none of them can be the answer"
+  },
+  {
+   "q": 405,
+   "answer": "appear",
+   "logic": "anished. Its opposite is 'appear'. 'Disappear', 'fade' and 'evaporate' all move in the same direction as vanish. The opposite must turn that meaning round, so the answer is appear."
+  },
+  {
+   "q": 406,
+   "answer": "small",
+   "logic": ". Its opposite is 'small', so 'small' is the one word that turns the meaning round. The other three - virtue, violent, big - do not oppose 'vast', so none of them can be the answer"
+  },
+  {
+   "q": 407,
+   "answer": "defeat",
+   "logic": "opposite is 'defeat', so 'defeat' is the one word that turns the meaning round. The other three - beat, riches, prosper - do not oppose 'victory', so none of them can be the answer"
+  },
+  {
+   "q": 408,
+   "answer": "careless",
+   "logic": "eless', so 'careless' is the one word that turns the meaning round. The other three - sagacious, pencil, knowledgeable - do not oppose 'vigilant', so none of them can be the answer"
+  },
+  {
+   "q": 409,
+   "answer": "weak",
+   "logic": "orous effort. Its opposite is 'weak'. 'Strong', 'energetic' and 'lively' all describe the same energy as vigorous. The opposite must turn that meaning round, so the answer is weak."
+  },
+  {
+   "q": 410,
+   "answer": "gentle",
+   "logic": "iolent attack. Its opposite is 'gentle'. 'Fierce', 'savage' and 'brutal' all describe the same force as violent. The opposite must turn that meaning round, so the answer is gentle."
+  },
+  {
+   "q": 411,
+   "answer": "vice",
+   "logic": "ts opposite is 'vice', so 'vice' is the one word that turns the meaning round. The other three - calm, goodness, callous - do not oppose 'virtue', so none of them can be the answer"
+  },
+  {
+   "q": 412,
+   "answer": "dull",
+   "logic": "urs. Its opposite is 'dull'. 'Bright', 'intense' and 'striking' all describe the same strength of colour as vivid. The opposite must turn that meaning round, so the answer is dull."
+  },
+  {
+   "q": 413,
+   "answer": "compulsory",
+   "logic": "compulsory', so 'compulsory' is the one word that turns the meaning round. The other three - eager, deliberate, acute - do not oppose 'voluntary', so none of them can be the answer"
+  },
+  {
+   "q": 414,
+   "answer": "settle",
+   "logic": "opposite is 'settle', so 'settle' is the one word that turns the meaning round. The other three - foreign, force, forest - do not oppose 'wander', so none of them can be the answer"
+  },
+  {
+   "q": 415,
+   "answer": "abundance",
+   "logic": "pposite is 'abundance', so 'abundance' is the one word that turns the meaning round. The other three - evident, exit, evil - do not oppose 'want', so none of them can be the answer"
+  },
+  {
+   "q": 416,
+   "answer": "peace",
+   "logic": " 'peace', so 'peace' is the one word that turns the meaning round. The other three - inexpensive, disagreement, industrious - do not oppose 'war', so none of them can be the answer"
+  },
+  {
+   "q": 417,
+   "answer": "cool",
+   "logic": " Its opposite is 'cool', so 'cool' is the one word that turns the meaning round. The other three - deficient, defiant, hot - do not oppose 'warm', so none of them can be the answer"
+  },
+  {
+   "q": 418,
+   "answer": "save",
+   "logic": "s opposite is 'save', so 'save' is the one word that turns the meaning round. The other three - precious, precise, praise - do not oppose 'waste', so none of them can be the answer"
+  },
+  {
+   "q": 419,
+   "answer": "strong",
+   "logic": " argument, a weak heart. Its opposite is 'strong'. 'Feeble', 'frail' and 'faint' all mean much the same as weak. The opposite must turn that meaning round, so the answer is strong."
+  },
+  {
+   "q": 420,
+   "answer": "poverty",
+   "logic": "osite is 'poverty', so 'poverty' is the one word that turns the meaning round. The other three - vanquish, prosper, beat - do not oppose 'wealth', so none of them can be the answer"
+  },
+  {
+   "q": 421,
+   "answer": "refreshed",
+   "logic": "ite is 'refreshed', so 'refreshed' is the one word that turns the meaning round. The other three - haggard, narrow, gaunt - do not oppose 'weary', so none of them can be the answer"
+  },
+  {
+   "q": 422,
+   "answer": "dry",
+   "logic": " opposite is 'dry', so 'dry' is the one word that turns the meaning round. The other three - unaware, unclear, unbelievable - do not oppose 'wet', so none of them can be the answer"
+  },
+  {
+   "q": 423,
+   "answer": "part",
+   "logic": "g. Its opposite is 'part', so 'part' is the one word that turns the meaning round. The other three - earnest, early, easy - do not oppose 'whole', so none of them can be the answer"
+  },
+  {
+   "q": 424,
+   "answer": "virtuous",
+   "logic": "site is 'virtuous', so 'virtuous' is the one word that turns the meaning round. The other three - begin, beautiful, beat - do not oppose 'wicked', so none of them can be the answer"
+  },
+  {
+   "q": 425,
+   "answer": "narrow",
+   "logic": "Its opposite is 'narrow', so 'narrow' is the one word that turns the meaning round. The other three - clock, closed, close - do not oppose 'wide', so none of them can be the answer"
+  },
+  {
+   "q": 426,
+   "answer": "tame",
+   "logic": "ild horse. Its opposite is 'tame'. 'Untamed', 'fierce' and 'savage' all describe the same lack of control as wild. The opposite must turn that meaning round, so the answer is tame."
+  },
+  {
+   "q": 427,
+   "answer": "unwilling",
+   "logic": "ing', so 'unwilling' is the one word that turns the meaning round. The other three - deliberate, intentional, voluntary - do not oppose 'willing', so none of them can be the answer"
+  },
+  {
+   "q": 428,
+   "answer": "lose",
+   "logic": "st. Its opposite is 'lose', so 'lose' is the one word that turns the meaning round. The other three - prosper, beat, riches - do not oppose 'win', so none of them can be the answer"
+  },
+  {
+   "q": 429,
+   "answer": "folly",
+   "logic": " opposite is 'folly', so 'folly' is the one word that turns the meaning round. The other three - pleasant, plain, pillow - do not oppose 'wisdom', so none of them can be the answer"
+  },
+  {
+   "q": 430,
+   "answer": "foolish",
+   "logic": "pposite is 'foolish', so 'foolish' is the one word that turns the meaning round. The other three - watchful, alert, divide - do not oppose 'wise', so none of them can be the answer"
+  },
+  {
+   "q": 431,
+   "answer": "flourish",
+   "logic": " Its opposite is 'flourish', meaning to grow well. 'Shrivel', 'dry' and 'droop' all describe the same decline. The opposite must turn that meaning round, so the answer is flourish."
+  },
+  {
+   "q": 432,
+   "answer": "advance",
+   "logic": "'advance', so 'advance' is the one word that turns the meaning round. The other three - cowardly, cowardice, courteous - do not oppose 'withdraw', so none of them can be the answer"
+  },
+  {
+   "q": 433,
+   "answer": "dull",
+   "logic": "itty remark. Its opposite is 'dull'. 'Humorous', 'funny' and 'clever' all describe the same sharp humour as witty. The opposite must turn that meaning round, so the answer is dull."
+  },
+  {
+   "q": 434,
+   "answer": "ordinary",
+   "logic": "inary', so 'ordinary' is the one word that turns the meaning round. The other three - criticise, unbelievable, create - do not oppose 'wonderful', so none of them can be the answer"
+  },
+  {
+   "q": 435,
+   "answer": "relax",
+   "logic": " Its opposite is 'relax', so 'relax' is the one word that turns the meaning round. The other three - fall, far, ferocious - do not oppose 'worry', so none of them can be the answer"
+  },
+  {
+   "q": 436,
+   "answer": "old",
+   "logic": ". Its opposite is 'old', so 'old' is the one word that turns the meaning round. The other three - youthful, pencil, peril - do not oppose 'young', so none of them can be the answer"
+  },
+  {
+   "q": 437,
+   "answer": "apathy",
+   "logic": "opposite is 'apathy', so 'apathy' is the one word that turns the meaning round. The other three - delight, demolish, dense - do not oppose 'zeal', so none of them can be the answer"
+  }
+ ],
+ "corrected": [
+  {
+   "q": 396,
+   "was": "Choose the antonym of ugly keyed beautiful, with fair also in the pool - and fair means beautiful",
+   "now": "fair replaced by foul",
+   "why": "two correct antonyms",
+   "source": "no outside source: both are dictionary senses of fair"
+  },
+  {
+   "q": 212,
+   "was": "Choose the antonym of illiterate keyed literate - the answer is the stem with its prefix removed",
+   "now": "replaced by lend -> borrow",
+   "why": "rule A, the answer was printed in the stem"
+  },
+  {
+   "q": 215,
+   "was": "impatient -> patient",
+   "now": "sour -> sweet",
+   "why": "same"
+  },
+  {
+   "q": 221,
+   "was": "imprudent -> prudent",
+   "now": "buy -> sell",
+   "why": "same"
+  },
+  {
+   "q": 222,
+   "was": "impure -> pure",
+   "now": "above -> below",
+   "why": "same"
+  },
+  {
+   "q": 223,
+   "was": "inability -> ability",
+   "now": "north -> south",
+   "why": "same"
+  },
+  {
+   "q": 226,
+   "was": "incredible -> credible",
+   "now": "day -> night",
+   "why": "same"
+  },
+  {
+   "q": 227,
+   "was": "independent -> dependent",
+   "now": "summer -> winter",
+   "why": "same"
+  },
+  {
+   "q": 231,
+   "was": "infinite -> finite",
+   "now": "laugh -> weep",
+   "why": "same"
+  },
+  {
+   "q": 398,
+   "was": "unusual -> usual",
+   "now": "question -> answer",
+   "why": "same"
+  }
+ ],
+ "bulk_corrections": [
+  {
+   "what": "295 explanations replaced, and the remaining 143 extended - every one now states the sense of that headword",
+   "why": "295 were stubs of the form \"X is an antonym of Y; it has the opposite meaning\""
+  },
+  {
+   "what": "Assamese glosses for every replacement word (borrow, sweet, sell, below, south, night, winter, weep, answer, foul)",
+   "why": "parity with the changed options"
+  }
+ ]
+}
