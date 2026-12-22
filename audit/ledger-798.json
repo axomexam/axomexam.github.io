@@ -1,0 +1,36 @@
+{
+ "batch": 798,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/india-rivers-mountains-states/question-001.json",
+ "date": "2026-12-22",
+ "schema": "380 items, fact-recall",
+ "mode": "Duplicate replacement, part 3. Twelve more reverse-duplicate items rebuilt as peak, pass, waterfall, bridge, island, meridian and state-extent facts: Kangchenjunga as the highest peak in India, Anamudi for the Western Ghats, Nathu La, Zoji La, Kunchikal Falls, the Bhupen Hazarika Setu on the Lohit, Majuli, Kanyakumari as the mainland tip, the standard meridian at 82 degrees 30 minutes East, Rajasthan and Goa for state area, and the Ganga as the longest river of India.",
+ "summary": {
+  "scanned": 45,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 12,
+  "over_claim": 0,
+  "defects_total": 12,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 12,
+  "explanation_rewrites": 12,
+  "already_correct": 33,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "twelve facts checked: Kangchenjunga 8586 m, Anamudi 2695 m, Nathu La to the Chumbi valley, Zoji La to Ladakh, Kunchikal about 455 m, Dhola-Sadiya about 9.15 km, Majuli, Kanyakumari versus Indira Point, 82 degrees 30 minutes East near Mirzapur, Rajasthan 342,239 sq km, Goa 3,702 sq km, Ganga about 2525 km",
+  "gate": "crosscheck A1 unchanged",
+  "crosscheck": "A1 C0 E0 F0 G0",
+  "duplicate_pairs_remaining": 25
+ },
+ "corrections": [
+  "Q94 Kangchenjunga, Q98 Anamudi, Q102 Nathu La, Q109 Zoji La, Q110 Kunchikal, Q117 Bhupen Hazarika Setu, Q118 Majuli, Q123 Kanyakumari, Q134 standard meridian, Q144 Rajasthan, Q145 Goa, Q150 Ganga - twelve duplicate halves replaced"
+ ],
+ "notes": [
+  "**Duplicate pairs: 56 -> 25**, thirty-one replaced over three batches.",
+  "**These twelve carry real explanations with figures**, unlike the twelve dam items in batch 797 whose reasons are still thin.",
+  "**Kanyakumari item is careful about the frame**: it says 'mainland', because Indira Point is a distractor that is correct for the whole territory."
+ ]
+}
