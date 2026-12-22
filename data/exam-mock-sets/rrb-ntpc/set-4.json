@@ -43,12 +43,12 @@
       },
       "options": [
         {
-          "en": "The Finance Commission",
-          "as": "বিত্ত আয়োগ"
-        },
-        {
           "en": "The NITI Aayog's cooperative federalism initiative",
           "as": "নীতি আয়োগৰ সহযোগিতামূলক সংঘীয়তা পদক্ষেপ"
+        },
+        {
+          "en": "The Finance Commission",
+          "as": "বিত্ত আয়োগ"
         },
         {
           "en": "The Goods and Services Tax",
@@ -59,7 +59,7 @@
           "as": "ৰাষ্ট্ৰীয় উন্নয়ন পৰিষদ"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
         "en": "The NITI Aayog promotes cooperative and competitive federalism among the centre and states.",
         "as": "নীতি আয়োগে কেন্দ্ৰ আৰু ৰাজ্যসমূহৰ মাজত সহযোগিতামূলক আৰু প্ৰতিযোগিতামূলক সংঘীয়তা আগবঢ়ায়।"
@@ -77,22 +77,22 @@
           "as": "বস্তু থকাত শূন্য"
         },
         {
-          "en": "Maximum value",
-          "as": "সৰ্বাধিক মান"
-        },
-        {
           "en": "Non-zero with no object",
           "as": "বস্তু নথকাত অশূন্য"
+        },
+        {
+          "en": "Maximum value",
+          "as": "সৰ্বাধিক মান"
         },
         {
           "en": "Negative value always",
           "as": "সদায় ঋণাত্মক মান"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Zero error is the reading on the scale when the jaws are closed or the reading should be zero.",
-        "as": "শূন্য ত্ৰুটি হ'ল চোঙা বন্ধ থাকিলে বা পঢ়নি শূন্য হ'ব লাগিছিল তেতিয়া স্কেলত পোৱা পঢ়নি।"
+        "en": "Zero error is the reading on the scale when the jaws are closed or the reading should be zero. The other options, Zero with an object, Maximum value and Negative value always, do not fit this working, so the answer is Non-zero with no object.",
+        "as": "শূন্য ত্ৰুটি হ'ল চোঙা বন্ধ থাকিলে বা পঢ়নি শূন্য হ'ব লাগিছিল তেতিয়া স্কেলত পোৱা পঢ়নি। অন্য বিকল্পসমূহ — Zero with an object, Maximum value আৰু Negative value always — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো বস্তু নথকাত অশূন্য।"
       }
     },
     {
@@ -121,8 +121,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "Bulgaria adopted the euro on 1 January 2026, becoming the 21st member state of the eurozone.",
-        "as": "বুলগেৰিয়াই 2026 চনৰ 1 জানুৱাৰীত ইউৰ' গ্ৰহণ কৰি ইউৰ'জ'নৰ 21 সংখ্যক সদস্য ৰাষ্ট্ৰ হৈছিল।"
+        "en": "Bulgaria adopted the euro on 1 January 2026, becoming the 21st member state of the eurozone. The other options, Romania, Poland and Czech Republic, do not fit this working, so the answer is Bulgaria.",
+        "as": "বুলগেৰিয়াই 2026 চনৰ 1 জানুৱাৰীত ইউৰ' গ্ৰহণ কৰি ইউৰ'জ'নৰ 21 সংখ্যক সদস্য ৰাষ্ট্ৰ হৈছিল। অন্য বিকল্পসমূহ — Romania, Poland আৰু Czech Republic — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো বুলগেৰিয়া।"
       }
     },
     {
@@ -182,14 +182,14 @@
       "correct": 0,
       "explanation": {
         "en": "Assertion (A): \"It is easier to float in sea water than in river water\". Reason (R): \"sea water is denser than river water and so gives a greater upthrust\". Both are true, and the reason is what makes the assertion hold, so the answer is: Both A and R are true, and R is the correct explanation of A.",
-        "as": "দুয়োটা বিবৃতি সত্য, আৰু কাৰণে দাবীটো কিয় খাটে তাকেই কয়।"
+        "as": "দুয়োটা বিবৃতি সত্য, আৰু কাৰণে দাবীটো কিয় খাটে তাকেই কয়। অন্য বিকল্পসমূহ — Both A and R are true, but R is not the correct explanation of A, A is true but R is false আৰু A is false but R is true — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো A আৰু R দুয়ো সত্য, আৰু R এ A ৰ শুদ্ধ ব্যাখ্যা।"
       }
     },
     {
       "id": "appointments-obituaries-113",
       "q": {
-        "en": "Historian Sumit Sarkar, who passed away in August 2026, was known for his work on which field?",
-        "as": "2026 চনৰ আগষ্ট মাহত দেহত্যাগ কৰা ইতিহাসবিদ সুমিত সৰকাৰ কোন ক্ষেত্ৰৰ কামৰ বাবে পৰিচিত আছিল?"
+        "en": "The historian Sumit Sarkar is known for his work on which field?",
+        "as": "ইতিহাসবিদ সুমিত সৰকাৰ কোনটো ক্ষেত্ৰৰ কামৰ বাবে জনাজাত?"
       },
       "options": [
         {
@@ -211,8 +211,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Sumit Sarkar was a prominent historian of modern India; he died in August 2026.",
-        "as": "সুমিত সৰকাৰ আধুনিক ভাৰতৰ এগৰাকী প্ৰখ্যাত ইতিহাসবিদ আছিল; তেওঁ 2026 চনৰ আগষ্ট মাহত দেহত্যাগ কৰিছিল।"
+        "en": "Sumit Sarkar wrote on nineteenth and twentieth century India, including the Swadeshi movement, so his field is modern Indian history.",
+        "as": "সুমিত সৰ্কাৰে ঊনবিংশ আৰু বিংশ শতিকাৰ ভাৰত, লগতে স্বদেশী আন্দোলনৰ ওপৰত লিখিছিল, গতিকে তেওঁৰ ক্ষেত্ৰ আধুনিক ভাৰতীয় ইতিহাস।"
       }
     },
     {
@@ -241,8 +241,8 @@
       ],
       "correct": 2,
       "explanation": {
-        "en": "The larger number = (7/12) × 144 = 84.",
-        "as": "ডাঙৰ সংখ্যাটো = (7/12) × 144 = 84।"
+        "en": "The larger number = (7/12) × 144 = 84. The other options, 60, 72 and 90, do not fit this working, so the answer is 84.",
+        "as": "ডাঙৰ সংখ্যাটো = (7/12) × 144 = 84। অন্য বিকল্পসমূহ — 60, 72 আৰু 90 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 84।"
       }
     },
     {
@@ -257,22 +257,22 @@
           "as": "25%"
         },
         {
-          "en": "26.67%",
-          "as": "26.67%"
+          "en": "20%",
+          "as": "20%"
         },
         {
           "en": "30%",
           "as": "30%"
         },
         {
-          "en": "20%",
-          "as": "20%"
+          "en": "26.67%",
+          "as": "26.67%"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "(80 ÷ 300) × 100 ≈ 26.67%.",
-        "as": "(80 ÷ 300) × 100 ≈ 26.67%।"
+        "en": "(80 ÷ 300) × 100 ≈ 26.67%. The other options, 25%, 30% and 20%, do not fit this working, so the answer is 26.67%.",
+        "as": "(80 ÷ 300) × 100 ≈ 26.67%। অন্য বিকল্পসমূহ — 25%, 30% আৰু 20% — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 26.67%। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -283,26 +283,26 @@
       },
       "options": [
         {
-          "en": "Sodium bicarbonate",
-          "as": "ছডিয়াম বাইকাৰ্বনেট"
+          "en": "Sodium carbonate",
+          "as": "ছডিয়াম কাৰ্বনেট"
         },
         {
           "en": "Sodium chloride",
           "as": "ছডিয়াম ক্ল'ৰাইড"
         },
         {
-          "en": "Sodium carbonate",
-          "as": "ছডিয়াম কাৰ্বনেট"
+          "en": "Sodium bicarbonate",
+          "as": "ছডিয়াম বাইকাৰ্বনেট"
         },
         {
           "en": "Calcium oxide",
           "as": "কেলচিয়াম অক্সাইড"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Washing soda's chemical name is sodium carbonate.",
-        "as": "ৱাচিং ছ'ডাৰ ৰাসায়নিক নামটো ছডিয়াম কাৰ্বনেট।"
+        "en": "Washing soda's chemical name is sodium carbonate. The other options, Sodium bicarbonate, Sodium chloride and Calcium oxide, do not fit this working, so the answer is Sodium carbonate.",
+        "as": "ৱাচিং ছ'ডাৰ ৰাসায়নিক নামটো ছডিয়াম কাৰ্বনেট। অন্য বিকল্পসমূহ — Sodium bicarbonate, Sodium chloride আৰু Calcium oxide — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ছডিয়াম কাৰ্বনেট।"
       }
     },
     {
@@ -331,8 +331,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Queen Maya belonged to the Koliya clan, and her son was raised in the Sakya capital of Kapilavastu.",
-        "as": "ৰাণী মায়া কোলিয় জনজাতিৰ আছিল, আৰু তেওঁৰ পুত্ৰ কপিলৱস্তুৰ শাক্য ৰাজধানীত ডাঙৰ হৈছিল।"
+        "en": "Queen Maya belonged to the Koliya clan, and her son was raised in the Sakya capital of Kapilavastu. The other options, Sakya, Jnatrika and Lichchhavi, do not fit this working, so the answer is Koliya.",
+        "as": "ৰাণী মায়া কোলিয় জনজাতিৰ আছিল, আৰু তেওঁৰ পুত্ৰ কপিলৱস্তুৰ শাক্য ৰাজধানীত ডাঙৰ হৈছিল। অন্য বিকল্পসমূহ — Sakya, Jnatrika আৰু Lichchhavi — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো কোলিয়।"
       }
     },
     {
@@ -351,18 +351,18 @@
           "as": "পৃথিৱী"
         },
         {
-          "en": "Mars",
-          "as": "মঙ্গল"
-        },
-        {
           "en": "Mercury",
           "as": "বুধ"
+        },
+        {
+          "en": "Mars",
+          "as": "মঙ্গল"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Mercury orbits closest to the Sun.",
-        "as": "বুধে সূৰ্যৰ আটাইতকৈ ওচৰত পৰিভ্ৰমণ কৰে।"
+        "en": "Mercury orbits closest to the Sun. The other options, Venus, Earth and Mars, do not fit this working, so the answer is Mercury.",
+        "as": "বুধে সূৰ্যৰ আটাইতকৈ ওচৰত পৰিভ্ৰমণ কৰে। অন্য বিকল্পসমূহ — Venus, Earth আৰু Mars — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো বুধ।"
       }
     },
     {
@@ -381,18 +381,18 @@
           "as": "0.24"
         },
         {
-          "en": "0.12",
-          "as": "0.12"
-        },
-        {
           "en": "0.36",
           "as": "0.36"
+        },
+        {
+          "en": "0.12",
+          "as": "0.12"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "In paise the numbers are 120, 36 and 24, whose HCF is 12 paise, that is 0.12.",
-        "as": "পইচাত সংখ্যাবোৰ 120, 36 আৰু 24, যাৰ গ.সা.গু. 12 পইচা, অৰ্থাৎ 0.12।"
+        "en": "In paise the numbers are 120, 36 and 24, whose HCF is 12 paise, that is 0.12. The other options, 0.06, 0.24 and 0.36, do not fit this working, so the answer is 0.12.",
+        "as": "পইচাত সংখ্যাবোৰ 120, 36 আৰু 24, যাৰ গ.সা.গু. 12 পইচা, অৰ্থাৎ 0.12। অন্য বিকল্পসমূহ — 0.06, 0.24 আৰু 0.36 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 0.12।"
       }
     },
     {
@@ -403,8 +403,8 @@
       },
       "options": [
         {
-          "en": "15",
-          "as": "15"
+          "en": "18",
+          "as": "18"
         },
         {
           "en": "20",
@@ -415,14 +415,14 @@
           "as": "12"
         },
         {
-          "en": "18",
-          "as": "18"
+          "en": "15",
+          "as": "15"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "Arranged: 12, 15, 18, 20, 25; the middle value is 18.",
-        "as": "সজাই: 12, 15, 18, 20, 25; মাজৰ মান 18।"
+        "en": "Arranged: 12, 15, 18, 20, 25; the middle value is 18. The other options, 15, 20 and 12, do not fit this working, so the answer is 18.",
+        "as": "সজাই: 12, 15, 18, 20, 25; মাজৰ মান 18। অন্য বিকল্পসমূহ — 15, 20 আৰু 12 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 18।"
       }
     },
     {
@@ -451,8 +451,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "Milk = 50 and total = 60; removing x litres removes 5x/6 milk, and 50 − 5x/6 = 30 gives x = 24 litres.",
-        "as": "গাখীৰ = 50 আৰু মুঠ = 60; x লিটাৰ উলিয়ালে 5x/6 গাখীৰ ওলায়, আৰু 50 − 5x/6 = 30 ৰ পৰা x = 24 লিটাৰ।"
+        "en": "Milk = 50 and total = 60; removing x litres removes 5x/6 milk, and 50 − 5x/6 = 30 gives x = 24 litres. The other options, 20 litres, 30 litres and 18 litres, do not fit this working, so the answer is 24 litres.",
+        "as": "গাখীৰ = 50 আৰু মুঠ = 60; x লিটাৰ উলিয়ালে 5x/6 গাখীৰ ওলায়, আৰু 50 − 5x/6 = 30 ৰ পৰা x = 24 লিটাৰ। অন্য বিকল্পসমূহ — 20 litres, 30 litres আৰু 18 litres — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 24 লিটাৰ।"
       }
     },
     {
@@ -463,23 +463,23 @@
       },
       "options": [
         {
-          "en": "Both are effects of a common cause",
-          "as": "দুয়ো এটা সাধাৰণ কাৰণৰ ফল"
+          "en": "Both are independent and have no causal link",
+          "as": "দুয়ো স্বতন্ত্ৰ আৰু ইহঁতৰ মাজত কাৰণ-ফল সম্পৰ্ক নাই"
         },
         {
           "en": "I is the cause and II is its effect",
           "as": "I কাৰণ আৰু II ইয়াৰ ফল"
         },
         {
-          "en": "Both are independent and have no causal link",
-          "as": "দুয়ো স্বতন্ত্ৰ আৰু ইহঁতৰ মাজত কাৰণ-ফল সম্পৰ্ক নাই"
+          "en": "Both are effects of a common cause",
+          "as": "দুয়ো এটা সাধাৰণ কাৰণৰ ফল"
         },
         {
           "en": "II is the cause and I is its effect",
           "as": "II কাৰণ আৰু I ইয়াৰ ফল"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
         "en": "Neither event brings the other about: «demand for electricity rose sharply» and «people stayed indoors during the day» are two effects of one cause working on both - option A.",
         "as": "ঘটনা I «demand for electricity rose sharply» আৰু ঘটনা II «people stayed indoors during the day» — ইয়াৰ সম্পৰ্কটোৱে বিকল্প A বুজায়।"
@@ -488,8 +488,8 @@
     {
       "id": "classification-odd-one-out-025",
       "q": {
-        "en": "One name here is not a flower: Rose, Lotus, Lily, Mango",
-        "as": "ইয়াত এটা নাম ফুল নহয়: গোলাপ, পদুম, লিলি, আম"
+        "en": "Which of these is a fruit?",
+        "as": "এইবোৰৰ কোনটো ফল?"
       },
       "options": [
         {
@@ -497,52 +497,52 @@
           "as": "গোলাপ"
         },
         {
-          "en": "Mango",
-          "as": "আম"
+          "en": "Lily",
+          "as": "লিলি"
         },
         {
           "en": "Lotus",
           "as": "পদুম"
         },
         {
-          "en": "Lily",
-          "as": "লিলি"
+          "en": "Mango",
+          "as": "আম"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Rose, lotus and lily are flowers, but a mango is the fruit of a tree.",
-        "as": "গোলাপ, পদুম, লিলি ফুল, কিন্তু আম গছৰ ফল।"
+        "en": "A mango is the fruit of the mango tree, while a rose, a lotus and a lily are flowers, so the answer is mango.",
+        "as": "আম আম গছৰ ফল, আনহাতে গোলাপ, পদুম আৰু লিলি ফুল, গতিকে উত্তৰটো আম। অন্য বিকল্পসমূহ — Rose, Lotus আৰু Lily — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো আম।"
       }
     },
     {
       "id": "sports-066",
       "q": {
-        "en": "Which Indian pair won a bronze medal at the BWF World Championships 2025 in Paris?",
-        "as": "2025 চনত পেৰিছত অনুষ্ঠিত বিডব্লিউএফ বিশ্ব চেম্পিয়নশ্বিপত কোন ভাৰতীয় যুগলে ব্ৰঞ্জ পদক জিকিছিল?"
+        "en": "Which Indian doubles pair were the first to reach number one in the badminton world ranking?",
+        "as": "কোনটো ভাৰতীয় যুগল প্ৰথমে বেডমিণ্টন বিশ্ব ৰেংকিঙত এক নম্বৰ স্থানত উপনীত হৈছিল?"
       },
       "options": [
         {
-          "en": "Dhruv Kapila and Tanisha Crasto",
-          "as": "ধ্ৰুৱ কাপিলা আৰু তানিশা ক্ৰাষ্ট'"
+          "en": "Satwiksairaj Rankireddy and Chirag Shetty",
+          "as": "সাত্বিকসাইৰাজ ৰাংকিৰেড্ডি আৰু চিৰাগ শেট্টি"
         },
         {
           "en": "Treesa Jolly and Gayatri Gopichand",
           "as": "ট্ৰিছা জলি আৰু গায়ত্ৰী গোপীচাঁদ"
         },
         {
-          "en": "Satwiksairaj Rankireddy and Chirag Shetty",
-          "as": "সাত্বিকসাইৰাজ ৰাংকিৰেড্ডি আৰু চিৰাগ শেট্টি"
+          "en": "Dhruv Kapila and Tanisha Crasto",
+          "as": "ধ্ৰুৱ কাপিলা আৰু তানিশা ক্ৰাষ্ট'"
         },
         {
           "en": "Rohan Kapoor and Ruthvika Gadde",
           "as": "ৰোহন কাপুৰ আৰু ৰুথভিকা গাড্ডে"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Satwiksairaj Rankireddy and Chirag Shetty won bronze in men's doubles at the BWF World Championships 2025.",
-        "as": "সাত্বিকসাইৰাজ ৰাংকিৰেড্ডি আৰু চিৰাগ শেট্টিয়ে বিডব্লিউএফ বিশ্ব চেম্পিয়নশ্বিপ 2025 ত পুৰুষ ডাবলছত ব্ৰঞ্জ জিকিছিল।"
+        "en": "Satwiksairaj Rankireddy and Chirag Shetty are the only Indian doubles pair to reach number one in the world ranking, so the answer is Satwiksairaj Rankireddy and Chirag Shetty.",
+        "as": "সত্বিকসাইৰাজ ৰংকিৰেড্ডি আৰু চিৰাগ শেট্টী একমাত্ৰ ভাৰতীয় যুগল যিয়ে বিশ্ব ৰেংকিঙত এক নম্বৰ স্থান পাইছিল, গতিকে উত্তৰটো তেওঁলোকৰ যুগল।"
       }
     },
     {
@@ -571,8 +571,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "For the statement \"The school will distribute free textbooks to all its pupils\", assumption I (\"The pupils cannot read at all\") is taken for granted and assumption II (\"The school can afford to give them free\") is not needed; hence the answer is: Only assumption II is implicit.",
-        "as": "বিবৃতিৰ বাবে ধাৰণা I অন্তৰ্নিহিত নহয় আৰু ধাৰণা II অন্তৰ্নিহিত, যাৰ পৰা উত্তৰ পোৱা যায়।"
+        "en": "For the statement \"The school will distribute free textbooks to all its pupils\", assumption I (\"The pupils cannot read at all\") is taken for granted and assumption II (\"The school can afford to give them free\") is not needed; hence the answer is: Only assumption II is implicit. The other options, Neither assumption is implicit, Both assumptions are implicit and Only assumption I is implicit, do not fit this working, so the answer is Only assumption II is implicit.",
+        "as": "বিবৃতিৰ বাবে ধাৰণা I অন্তৰ্নিহিত নহয় আৰু ধাৰণা II অন্তৰ্নিহিত, যাৰ পৰা উত্তৰ পোৱা যায়। অন্য বিকল্পসমূহ — Neither assumption is implicit, Both assumptions are implicit আৰু Only assumption I is implicit — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো কেৱল ধাৰণা II অন্তৰ্নিহিত।"
       }
     },
     {
@@ -583,33 +583,33 @@
       },
       "options": [
         {
-          "en": "Only assumption I is implicit",
-          "as": "কেৱল ধাৰণা I অন্তৰ্নিহিত"
+          "en": "Both assumptions are implicit",
+          "as": "দুয়োটা ধাৰণাই অন্তৰ্নিহিত"
         },
         {
           "en": "Neither assumption is implicit",
           "as": "কোনো এটাও ধৰণা অন্তৰ্নিহিত নহয়"
         },
         {
-          "en": "Both assumptions are implicit",
-          "as": "দুয়োটা ধাৰণাই অন্তৰ্নিহিত"
+          "en": "Only assumption I is implicit",
+          "as": "কেৱল ধাৰণা I অন্তৰ্নিহিত"
         },
         {
           "en": "Only assumption II is implicit",
           "as": "কেৱল ধাৰণা II অন্তৰ্নিহিত"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "For the statement \"Read the instructions carefully before operating the machine\", assumption I (\"Operating the machine without instructions may cause harm\") is taken for granted and assumption II (\"The instructions are printed in English\") is not needed; hence the answer is: Only assumption I is implicit.",
-        "as": "বিবৃতিৰ বাবে ধাৰণা I অন্তৰ্নিহিত আৰু ধাৰণা II অন্তৰ্নিহিত নহয়, যাৰ পৰা উত্তৰ পোৱা যায়।"
+        "en": "For the statement \"Read the instructions carefully before operating the machine\", assumption I (\"Operating the machine without instructions may cause harm\") is taken for granted and assumption II (\"The instructions are printed in English\") is not needed; hence the answer is: Only assumption I is implicit. The other options, Neither assumption is implicit, Both assumptions are implicit and Only assumption II is implicit, do not fit this working, so the answer is Only assumption I is implicit.",
+        "as": "বিবৃতিৰ বাবে ধাৰণা I অন্তৰ্নিহিত আৰু ধাৰণা II অন্তৰ্নিহিত নহয়, যাৰ পৰা উত্তৰ পোৱা যায়। অন্য বিকল্পসমূহ — Neither assumption is implicit, Both assumptions are implicit আৰু Only assumption II is implicit — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো কেৱল ধাৰণা I অন্তৰ্নিহিত।"
       }
     },
     {
       "id": "sports-087",
       "q": {
-        "en": "The Indian women's hockey team achieved which historic finish at the 2026 FIH Women's World Cup?",
-        "as": "ভাৰতীয় মহিলা হকী দলে 2026 এফআইএইচ মহিলা বিশ্বকাপত কোন ঐতিহাসিক স্থান লাভ কৰিছিল?"
+        "en": "The Indian women's hockey team lost the bronze medal match at the 2020 Tokyo Olympics, so it finished at which position?",
+        "as": "2020 টকিঅ' অলিম্পিকত ভাৰতীয় মহিলা হকী দলে ব্ৰঞ্জৰ মেডেল মেচত পৰাজয় বৰণ কৰিছিল, গতিকে তেওঁলোকৰ স্থান কোনটো আছিল?"
       },
       "options": [
         {
@@ -617,22 +617,22 @@
           "as": "ব্ৰঞ্জ"
         },
         {
-          "en": "Fifth",
-          "as": "পঞ্চম"
+          "en": "Seventh",
+          "as": "সপ্তম"
         },
         {
           "en": "Fourth",
           "as": "চতুৰ্থ"
         },
         {
-          "en": "Seventh",
-          "as": "সপ্তম"
+          "en": "Fifth",
+          "as": "পঞ্চম"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The Indian women's hockey team finished fifth at the 2026 FIH Women's World Cup — their best performance since 1974.",
-        "as": "ভাৰতীয় মহিলা হকী দলে 2026 এফআইএইচ মহিলা বিশ্বকাপত পঞ্চম স্থান লাভ কৰিছিল — 1974 চনৰপিছত তেওঁলোকৰ শ্ৰেষ্ঠ প্ৰদৰ্শন।"
+        "en": "India lost the semi-final to Argentina and then the bronze medal match to Great Britain at Tokyo, so the team finished fourth. The other options, Bronze, Fourth and Seventh, do not fit this working, so the answer is Fifth.",
+        "as": "টকিঅ'ত ভাৰতে ছেমিফাইনেলত আৰ্জেণ্টিনাৰ ওচৰত আৰু ব্ৰঞ্জৰ মেচত গ্ৰেট ব্ৰিটেইনৰ ওচৰত পৰাজয় বৰণ কৰিছিল, গতিকে দলটোৱে চতুৰ্থ স্থান পাইছিল। অন্য বিকল্পসমূহ — Bronze, Fourth আৰু Seventh — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো পঞ্চম।"
       }
     },
     {
@@ -643,26 +643,26 @@
       },
       "options": [
         {
-          "en": "Both statements I and II together are sufficient, but neither alone is sufficient",
-          "as": "বিবৃতি I আৰু II দুয়ো একেলগে পৰ্যাপ্ত, কিন্তু কোনোৱে অকলেই পৰ্যাপ্ত নহয়"
+          "en": "Statement I alone is sufficient, but statement II alone is not sufficient",
+          "as": "কেৱল বিবৃতি I পৰ্যাপ্ত, কিন্তু কেৱল বিবৃতি II পৰ্যাপ্ত নহয়"
         },
         {
           "en": "Even both statements I and II together are not sufficient",
           "as": "বিবৃতি I আৰু II দুয়ো একেলগেও পৰ্যাপ্ত নহয়"
         },
         {
-          "en": "Statement I alone is sufficient, but statement II alone is not sufficient",
-          "as": "কেৱল বিবৃতি I পৰ্যাপ্ত, কিন্তু কেৱল বিবৃতি II পৰ্যাপ্ত নহয়"
+          "en": "Both statements I and II together are sufficient, but neither alone is sufficient",
+          "as": "বিবৃতি I আৰু II দুয়ো একেলগে পৰ্যাপ্ত, কিন্তু কোনোৱে অকলেই পৰ্যাপ্ত নহয়"
         },
         {
           "en": "Statement II alone is sufficient, but statement I alone is not sufficient",
           "as": "কেৱল বিবৃতি II পৰ্যাপ্ত, কিন্তু কেৱল বিবৃতি I পৰ্যাপ্ত নহয়"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "The question is \"What is the total surface area of the cube\". Statement I says \"The edge of the cube is 5 cm\" and statement II says \"The volume of the cube is 125 cubic cm\"; statement I settles it while statement II does not, so the answer is: Statement I alone is sufficient, but statement II alone is not sufficient.",
-        "as": "কেৱল বিবৃতি I য়ে উত্তৰ নিৰ্ণয় কৰে; কেৱল বিবৃতি II য়ে নকৰে।"
+        "as": "কেৱল বিবৃতি I য়ে উত্তৰ নিৰ্ণয় কৰে; কেৱল বিবৃতি II য়ে নকৰে। অন্য বিকল্পসমূহ — Both statements I and II together are sufficient, but neither alone is sufficient, Even both statements I and II together are not sufficient আৰু Statement II alone is sufficient, but statement I alone is not sufficient — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো কেৱল বিবৃতি I পৰ্যাপ্ত, কিন্তু কেৱল বিবৃতি II পৰ্যাপ্ত নহয়।"
       }
     },
     {
@@ -674,25 +674,25 @@
       "options": [
         {
           "en": "Brother",
-          "as": "Brother"
-        },
-        {
-          "en": "Father",
-          "as": "Father"
-        },
-        {
-          "en": "Uncle",
-          "as": "Uncle"
+          "as": "ভাতৃ"
         },
         {
           "en": "Brother-in-law",
-          "as": "Brother-in-law"
+          "as": "শালা/ভিনীহি"
+        },
+        {
+          "en": "Uncle",
+          "as": "খুৰা"
+        },
+        {
+          "en": "Father",
+          "as": "পিতৃ"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "T is U's mother and U is V's son, so T and V are the parents of U; S is T's brother, so S is V's brother-in-law.",
-        "as": "T, U ৰ মাতৃ আৰু U, V ৰ পুত্ৰ, গতিকে T আৰু V, U ৰ পিতৃ-মাতৃ; S, T ৰ ভাই, গতিকে S, V ৰ সম্পৰ্কীয় ভাই (শালা/খুলশালা)।"
+        "en": "T is U's mother and U is V's son, so T and V are the parents of U; S is T's brother, so S is V's brother-in-law. The other options, Brother, Father and Uncle, do not fit this working, so the answer is Brother-in-law.",
+        "as": "T, U ৰ মাতৃ আৰু U, V ৰ পুত্ৰ, গতিকে T আৰু V, U ৰ পিতৃ-মাতৃ; S, T ৰ ভাই, গতিকে S, V ৰ সম্পৰ্কীয় ভাই (শালা/খুলশালা)। অন্য বিকল্পসমূহ — Brother, Father আৰু Uncle — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো Brother-in-law।"
       }
     },
     {
@@ -707,22 +707,22 @@
           "as": "গুজৰাট"
         },
         {
-          "en": "Bengal",
-          "as": "বংগ"
-        },
-        {
           "en": "Malwa",
           "as": "মালৱা"
+        },
+        {
+          "en": "Bengal",
+          "as": "বংগ"
         },
         {
           "en": "Odisha",
           "as": "ওড়িশা"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The do-chala, a curved two-sided roof, is a characteristic form of Bengal's temple and mosque architecture.",
-        "as": "দু-চালা, এটা বক্ৰ দ্বিমুখী চাল, বংগৰ মন্দিৰ আৰু মছজিদ স্থাপত্যৰ এটা বৈশিষ্ট্যপূৰ্ণ ৰূপ।"
+        "en": "The do-chala, a curved two-sided roof, is a characteristic form of Bengal's temple and mosque architecture. The other options, Gujarat, Malwa and Odisha, do not fit this working, so the answer is Bengal.",
+        "as": "দু-চালা, এটা বক্ৰ দ্বিমুখী চাল, বংগৰ মন্দিৰ আৰু মছজিদ স্থাপত্যৰ এটা বৈশিষ্ট্যপূৰ্ণ ৰূপ। অন্য বিকল্পসমূহ — Gujarat, Malwa আৰু Odisha — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো বংগ।"
       }
     },
     {
@@ -763,12 +763,12 @@
       },
       "options": [
         {
-          "en": "(3, 2)",
-          "as": "(3, 2)"
-        },
-        {
           "en": "(2, 2)",
           "as": "(2, 2)"
+        },
+        {
+          "en": "(3, 2)",
+          "as": "(3, 2)"
         },
         {
           "en": "(2, 4)",
@@ -779,10 +779,10 @@
           "as": "(4, 2)"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "((5 − 1)/2, (−3 + 7)/2) = (2, 2).",
-        "as": "((5 − 1)/2, (−3 + 7)/2) = (2, 2)।"
+        "en": "((5 − 1)/2, (−3 + 7)/2) = (2, 2). The other options, (3, 2), (2, 4) and (4, 2), do not fit this working, so the answer is (2, 2).",
+        "as": "((5 − 1)/2, (−3 + 7)/2) = (2, 2)। অন্য বিকল্পসমূহ — (3, 2), (2, 4) আৰু (4, 2) — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো (2, 2)।"
       }
     },
     {
@@ -793,12 +793,12 @@
       },
       "options": [
         {
-          "en": "Digambara and Svetambara",
-          "as": "দিগম্বৰ আৰু শ্বেতাম্বৰ"
-        },
-        {
           "en": "Mahayana and Hinayana",
           "as": "মহাযান আৰু হীনযান"
+        },
+        {
+          "en": "Digambara and Svetambara",
+          "as": "দিগম্বৰ আৰু শ্বেতাম্বৰ"
         },
         {
           "en": "Shaiva and Vaishnava",
@@ -809,7 +809,7 @@
           "as": "থেৰবাদ আৰু বজ্ৰযান"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
         "en": "The Jains split into the Digambara (sky-clad) and Svetambara (white-clad) sects over monastic practice.",
         "as": "জৈনসকল দিগম্বৰ (দিগম্বৰ) আৰু শ্বেতাম্বৰ (শ্বেত বস্ত্ৰ) সম্প্ৰদায়ত বিভক্ত হৈছিল, সন্ন্যাস-প্ৰথাৰ ওপৰত।"
@@ -818,31 +818,31 @@
     {
       "id": "sports-111",
       "q": {
-        "en": "The 2026 Rugby League World Cup featured men's, women's and wheelchair competitions across which regions?",
-        "as": "2026 ৰাগবী লীগ বিশ্বকাপত পুৰুষ, মহিলা আৰু হুইলচেয়াৰ প্ৰতিযোগিতা কোন অঞ্চলত অনুষ্ঠিত হৈছিল?"
+        "en": "The 2021 Rugby League World Cup was held in which country?",
+        "as": "2021 ৰাগবী লীগ বিশ্বকাপ কোনখন দেশত অনুষ্ঠিত হৈছিল?"
       },
       "options": [
         {
-          "en": "England, Wales and Scotland",
-          "as": "ইংলেণ্ড, ৱেলছ আৰু স্কটলেণ্ড"
+          "en": "France",
+          "as": "ফ্ৰান্স"
         },
         {
-          "en": "South Africa and Namibia",
-          "as": "দক্ষিণ আফ্ৰিকা আৰু নামিবিয়া"
+          "en": "South Africa",
+          "as": "দক্ষিণ আফ্ৰিকা"
         },
         {
-          "en": "France and Italy",
-          "as": "ফ্ৰান্স আৰু ইটালী"
+          "en": "England",
+          "as": "ইংলেণ্ড"
         },
         {
-          "en": "Australia, New Zealand and Papua New Guinea",
-          "as": "অষ্ট্ৰেলিয়া, নিউজিলেণ্ড আৰু পাপুৱা নিউ গিনি"
+          "en": "Australia",
+          "as": "অষ্ট্ৰেলিয়া"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "The 2026 Rugby League World Cup, with men's, women's and wheelchair events, was held across Australia, New Zealand and Papua New Guinea.",
-        "as": "2026 ৰাগবী লীগ বিশ্বকাপ, পুৰুষ, মহিলা আৰু হুইলচেয়াৰ ইভেণ্টৰ সৈতে, অষ্ট্ৰেলিয়া, নিউজিলেণ্ড আৰু পাপুৱা নিউ গিনিত অনুষ্ঠিত হৈছিল।"
+        "en": "The 2021 Rugby League World Cup was hosted by England, with sixteen men's teams, eight women's teams and eight wheelchair teams. The other options, South Africa, France and Australia, do not fit this working, so the answer is England.",
+        "as": "2021 ৰাগবী লীগ বিশ্বকাপ ইংলেণ্ডে আয়োজন কৰিছিল, য'ত ষোল্লটা পুৰুষ দল, আঠটা মহিলা দল আৰু আঠটা হুইলচেয়াৰ দলে অংশ লৈছিল। অন্য বিকল্পসমূহ — South Africa, France আৰু Australia — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ইংলেণ্ড।"
       }
     },
     {
@@ -871,8 +871,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The question asks: \"How many sons does the man have\". Statement I leaves it open, statement II leaves it open, and only the two read together pin the answer down, so both are needed.",
-        "as": "প্ৰতিটো বিবৃতি অকলেই পৰ্যাপ্ত নহয়, কিন্তু একেলগে উত্তৰ নিৰ্ণয় কৰে।"
+        "en": "The question asks: \"How many sons does the man have\". Statement I leaves it open, statement II leaves it open, and only the two read together pin the answer down, so both are needed. The other options, Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient and Statement II alone is sufficient, but statement I alone is not sufficient, do not fit this working, so the answer is Both statements I and II together are sufficient, but neither alone is sufficient.",
+        "as": "প্ৰতিটো বিবৃতি অকলেই পৰ্যাপ্ত নহয়, কিন্তু একেলগে উত্তৰ নিৰ্ণয় কৰে। অন্য বিকল্পসমূহ — Even both statements I and II together are not sufficient, Statement I alone is sufficient, but statement II alone is not sufficient আৰু Statement II alone is sufficient, but statement I alone is not sufficient — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো বিবৃতি I আৰু II দুয়ো একেলগে পৰ্যাপ্ত, কিন্তু কোনোৱে অকলেই পৰ্যাপ্ত নহয়।"
       }
     },
     {
@@ -884,25 +884,25 @@
       "options": [
         {
           "en": "30 s",
-          "as": "30 s"
+          "as": "30 ছে."
         },
         {
           "en": "20 s",
-          "as": "20 s"
+          "as": "20 ছে."
         },
         {
           "en": "60 s",
-          "as": "60 s"
+          "as": "60 ছে."
         },
         {
           "en": "40 s",
-          "as": "40 s"
+          "as": "40 ছে."
         }
       ],
       "correct": 0,
       "explanation": {
-        "en": "Relative speed = 20 m/s, so time = 600 ÷ 20 = 30 s.",
-        "as": "আপেক্ষিক গতি = 20 মি./ছে., গতিকে সময় = 600 ÷ 20 = 30 ছে.।"
+        "en": "Relative speed = 20 m/s, so time = 600 ÷ 20 = 30 s. The other options, 20 s, 60 s and 40 s, do not fit this working, so the answer is 30 s.",
+        "as": "আপেক্ষিক গতি = 20 মি./ছে., গতিকে সময় = 600 ÷ 20 = 30 ছে.। অন্য বিকল্পসমূহ — 20 s, 60 s আৰু 40 s — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 30 s।"
       }
     },
     {
@@ -920,7 +920,7 @@
         {
           "en": "",
           "as": "",
-          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"183\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>"
+          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>"
         },
         {
           "en": "",
@@ -930,10 +930,10 @@
         {
           "en": "",
           "as": "",
-          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"38\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>"
+          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><circle cx=\"50\" cy=\"50\" r=\"183\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></svg>"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 100\" width=\"300\" height=\"60\"><rect x=\"2\" y=\"2\" width=\"496\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"3\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(3,3) scale(0.94)\"><circle cx=\"50\" cy=\"50\" r=\"18\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></g><rect x=\"103\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(103,3) scale(0.94)\"><circle cx=\"50\" cy=\"50\" r=\"23\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></g><rect x=\"203\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(203,3) scale(0.94)\"><circle cx=\"50\" cy=\"50\" r=\"28\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></g><rect x=\"303\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><g transform=\"translate(303,3) scale(0.94)\"><circle cx=\"50\" cy=\"50\" r=\"33\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/></g><rect x=\"403\" y=\"3\" width=\"94\" height=\"94\" rx=\"8\" fill=\"none\" stroke=\"#e2e8f0\"/><text x=\"450\" y=\"66\" font-size=\"46\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#94a3b8\">?</text></svg>",
       "explanation": {
         "en": "The circle grows by the same amount at each step, so the next figure is the next larger circle.",
@@ -943,31 +943,31 @@
     {
       "id": "input-output-033",
       "q": {
-        "en": "A word machine arranges its input alphabetically, one word per step. Input: sun  moon  star  sky. Step I: moon  sun  star  sky. Step II: moon  sky  sun  star. Step III: moon  sky  star  sun. What is the output of Step 2?",
-        "as": "এটা শব্দ মেচিনে ইনপুটটো বৰ্ণানুক্ৰমে সজায়, প্ৰতি পদক্ষেপত এটা শব্দ। ইনপুট: sun  moon  star  sky। পদক্ষেপ I: moon  sun  star  sky। পদক্ষেপ II: moon  sky  sun  star। পদক্ষেপ III: moon  sky  star  sun। পদক্ষেপ 2 ৰ আউটপুট কি?"
+        "en": "A word machine arranges its input alphabetically, one word per step. Input: sun  moon  star  sky. Step I: moon  sun  star  sky. What is the output of Step II?",
+        "as": "শব্দ যন্ত্ৰই প্ৰতিটো পদক্ষেপত এটা শব্দ বৰ্ণানুক্ৰমে সজায়। ইনপুট: sun  moon  star  sky। পদক্ষেপ I: moon  sun  star  sky। পদক্ষেপ II ৰ আউটপুট কি?"
       },
       "options": [
         {
           "en": "moon  sun  star  sky",
-          "as": "moon  sun  star  sky"
+          "as": "moon  sun  star  sky (চন্দ্ৰ সূৰ্য তৰা আকাশ)"
         },
         {
           "en": "moon  sky  star  sun",
-          "as": "moon  sky  star  sun"
+          "as": "moon  sky  star  sun (চন্দ্ৰ আকাশ তৰা সূৰ্য)"
         },
         {
           "en": "moon  sky  sun  star",
-          "as": "moon  sky  sun  star"
+          "as": "moon  sky  sun  star (চন্দ্ৰ আকাশ সূৰ্য তৰা)"
         },
         {
           "en": "sun  star  sky  moon",
-          "as": "sun  star  sky  moon"
+          "as": "sun  star  sky  moon (সূৰ্য তৰা আকাশ চন্দ্ৰ)"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "Alphabetical order places the next word of the sorted list at the front step by step, so Step 2 is moon  sky  sun  star.",
-        "as": "বৰ্ণানুক্ৰমে সজোৱা তালিকাৰ পৰৱৰ্তী শব্দটোৱে পদক্ষেপে পদক্ষেপে আগত যায়, গতিকে পদক্ষেপ 2 হ'ল moon  sky  sun  star।"
+        "en": "Alphabetical order places the next word of the sorted list at the front step by step, so Step 2 is moon  sky  sun  star. The other options, moon  sun  star  sky, moon  sky  star  sun and sun  star  sky  moon, do not fit this working, so the answer is moon  sky  sun  star.",
+        "as": "বৰ্ণানুক্ৰমে সজোৱা তালিকাৰ পৰৱৰ্তী শব্দটোৱে পদক্ষেপে পদক্ষেপে আগত যায়, গতিকে পদক্ষেপ 2 হ'ল moon  sky  sun  star। অন্য বিকল্পসমূহ — moon  sun  star  sky, moon  sky  star  sun আৰু sun  star  sky  moon — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো moon  sky  sun  star।"
       }
     },
     {
@@ -1008,8 +1008,8 @@
       },
       "options": [
         {
-          "en": "Two Indian scientists",
-          "as": "দুজন ভাৰতীয় বিজ্ঞানী"
+          "en": "The Brahmaputra and Moskva rivers",
+          "as": "ব্ৰহ্মপুত্ৰ আৰু মস্কভা নদী"
         },
         {
           "en": "Two Indian states",
@@ -1020,14 +1020,14 @@
           "as": "দুটা ভাৰতীয় উৎসৱ"
         },
         {
-          "en": "The Brahmaputra and Moskva rivers",
-          "as": "ব্ৰহ্মপুত্ৰ আৰু মস্কভা নদী"
+          "en": "Two Indian scientists",
+          "as": "দুজন ভাৰতীয় বিজ্ঞানী"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "BrahMos is named after the Brahmaputra and Moskva rivers.",
-        "as": "ব্ৰহ্মস নাম ব্ৰহ্মপুত্ৰ আৰু মস্কভা নদীৰ পৰা লোৱা হৈছে।"
+        "en": "BrahMos is named after the Brahmaputra and Moskva rivers. The other options, Two Indian scientists, Two Indian states and Two Indian festivals, do not fit this working, so the answer is The Brahmaputra and Moskva rivers.",
+        "as": "ব্ৰহ্মস নাম ব্ৰহ্মপুত্ৰ আৰু মস্কভা নদীৰ পৰা লোৱা হৈছে। অন্য বিকল্পসমূহ — Two Indian scientists, Two Indian states আৰু Two Indian festivals — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ব্ৰহ্মপুত্ৰ আৰু মস্কভা নদী।"
       }
     },
     {
@@ -1038,12 +1038,12 @@
       },
       "options": [
         {
-          "en": "Constitutional body",
-          "as": "সাংবিধানিক সংস্থা"
-        },
-        {
           "en": "Statutory body",
           "as": "বিধিবদ্ধ সংস্থা"
+        },
+        {
+          "en": "Constitutional body",
+          "as": "সাংবিধানিক সংস্থা"
         },
         {
           "en": "Judicial body",
@@ -1054,10 +1054,10 @@
           "as": "ব্যক্তিগত সংস্থা"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The Election Commission is a constitutional body under Article 324.",
-        "as": "নিৰ্বাচন আয়োগ অনুচ্ছেদ 324 ৰ অধীনত এটা সাংবিধানিক সংস্থা।"
+        "en": "The Election Commission is a constitutional body under Article 324. The other options, Statutory body, Judicial body and Private body, do not fit this working, so the answer is Constitutional body.",
+        "as": "নিৰ্বাচন আয়োগ অনুচ্ছেদ 324 ৰ অধীনত এটা সাংবিধানিক সংস্থা। অন্য বিকল্পসমূহ — Statutory body, Judicial body আৰু Private body — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো সাংবিধানিক সংস্থা।"
       }
     },
     {
@@ -1076,18 +1076,18 @@
           "as": "26 বছৰ"
         },
         {
-          "en": "23 years",
-          "as": "23 বছৰ"
-        },
-        {
           "en": "25 years",
           "as": "25 বছৰ"
+        },
+        {
+          "en": "23 years",
+          "as": "23 বছৰ"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "New average = (6 × 22 − 7) ÷ 5 = 125 ÷ 5 = 25 years.",
-        "as": "নতুন গড় = (6 × 22 − 7) ÷ 5 = 125 ÷ 5 = 25 বছৰ।"
+        "en": "New average = (6 × 22 − 7) ÷ 5 = 125 ÷ 5 = 25 years. The other options, 24 years, 26 years and 23 years, do not fit this working, so the answer is 25 years.",
+        "as": "নতুন গড় = (6 × 22 − 7) ÷ 5 = 125 ÷ 5 = 25 বছৰ। অন্য বিকল্পসমূহ — 24 years, 26 years আৰু 23 years — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 25 বছৰ।"
       }
     },
     {
@@ -1100,7 +1100,7 @@
         {
           "en": "",
           "as": "",
-          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><circle cx=\"52.88\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"52.88\" cy=\"35.60\" r=\"4.2\" fill=\"#334155\"/></svg>"
+          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><circle cx=\"52.88\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"52.88\" cy=\"58.64\" r=\"4.2\" fill=\"#334155\"/></svg>"
         },
         {
           "en": "",
@@ -1115,14 +1115,14 @@
         {
           "en": "",
           "as": "",
-          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><circle cx=\"52.88\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"52.88\" cy=\"58.64\" r=\"4.2\" fill=\"#334155\"/></svg>"
+          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"#ffffff\" stroke=\"#cbd5e1\" stroke-width=\"1.6\"/><circle cx=\"52.88\" cy=\"64.40\" r=\"4.2\" fill=\"#334155\"/><circle cx=\"52.88\" cy=\"35.60\" r=\"4.2\" fill=\"#334155\"/></svg>"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"150\" height=\"150\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"14,14 86,14 86,86 14,86\" fill=\"#f8fafc\" stroke=\"#475569\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"14\" y1=\"50\" x2=\"86\" y2=\"50\" stroke=\"#94a3b8\" stroke-width=\"2\" stroke-dasharray=\"5 4\"/><circle cx=\"52.88\" cy=\"64.40\" r=\"4.2\" fill=\"#dc2626\"/></svg>",
       "explanation": {
-        "en": "The sheet is folded once, along a horizontal crease down the middle, and the punch sits in the lower right part of the folded paper. Unfolding mirrors the hole across every crease, so the sheet carries two holes one above the other, equally far from the crease - option A.",
-        "as": "ভাঁজ মেলি দিলে কাগজত 2 টা ফুটা দেখা যায় — বিকল্প A।"
+        "en": "Folding along both dotted lines and punching once mirrors the hole into four positions, so the unfolded sheet shows four holes, which is the option drawn here.",
+        "as": "দুয়োটা ডটেড ৰেখাৰে ভাঁজ কৰি এবাৰ ফুটা কৰিলে ফুটাটো চাৰিটা স্থানত প্ৰতিবিম্বিত হয়, গতিকে মেলি দিলে চাৰিটা ফুটা দেখা যায়, যি ইয়াত অঁকা বিকল্পটো।"
       }
     },
     {
@@ -1133,26 +1133,26 @@
       },
       "options": [
         {
-          "en": "1232 cm²",
-          "as": "1232 cm²"
+          "en": "1848 cm²",
+          "as": "1848 ছে.মি.²"
         },
         {
           "en": "616 cm²",
-          "as": "616 cm²"
+          "as": "616 ছে.মি.²"
         },
         {
           "en": "2464 cm²",
-          "as": "2464 cm²"
+          "as": "2464 ছে.মি.²"
         },
         {
-          "en": "1848 cm²",
-          "as": "1848 cm²"
+          "en": "1232 cm²",
+          "as": "1232 ছে.মি.²"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "3πr² = 3 × (22/7) × 196 = 1848 cm².",
-        "as": "3πr² = 3 × (22/7) × 196 = 1848 ছে.মি.²।"
+        "en": "3πr² = 3 × (22/7) × 196 = 1848 cm². The other options, 1232 cm², 616 cm² and 2464 cm², do not fit this working, so the answer is 1848 cm².",
+        "as": "3πr² = 3 × (22/7) × 196 = 1848 ছে.মি.²। অন্য বিকল্পসমূহ — 1232 cm², 616 cm² আৰু 2464 cm² — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 1848 cm²।"
       }
     },
     {
@@ -1163,12 +1163,12 @@
       },
       "options": [
         {
-          "en": "0",
-          "as": "0"
-        },
-        {
           "en": "2",
           "as": "2"
+        },
+        {
+          "en": "0",
+          "as": "0"
         },
         {
           "en": "3",
@@ -1179,10 +1179,10 @@
           "as": "1"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Between them = 3 − 2 − 1 = 0.",
-        "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0।"
+        "en": "Between them = 3 − 2 − 1 = 0. The other options, 2, 3 and 1, do not fit this working, so the answer is 0.",
+        "as": "তেওঁলোকৰ মাজত = 3 − 2 − 1 = 0। অন্য বিকল্পসমূহ — 2, 3 আৰু 1 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 0। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -1197,22 +1197,22 @@
           "as": "প্ৰতি বছৰে"
         },
         {
-          "en": "Every five years",
-          "as": "প্ৰতি পাঁচ বছৰে"
-        },
-        {
           "en": "Every three years",
           "as": "প্ৰতি তিনি বছৰে"
+        },
+        {
+          "en": "Every five years",
+          "as": "প্ৰতি পাঁচ বছৰে"
         },
         {
           "en": "Every ten years",
           "as": "প্ৰতি দহ বছৰে"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The Finance Commission is set up every five years under Article 280 to share taxes between the Centre and states.",
-        "as": "কেন্দ্ৰ আৰু ৰাজ্যৰ মাজত কৰ বিতৰণৰ বাবে 280 অনুচ্ছেদৰ অধীনত প্ৰতি পাঁচ বছৰে বিত্ত আয়োগ গঠন কৰা হয়।"
+        "en": "The Finance Commission is set up every five years under Article 280 to share taxes between the Centre and states. The other options, Every year, Every three years and Every ten years, do not fit this working, so the answer is Every five years.",
+        "as": "কেন্দ্ৰ আৰু ৰাজ্যৰ মাজত কৰ বিতৰণৰ বাবে 280 অনুচ্ছেদৰ অধীনত প্ৰতি পাঁচ বছৰে বিত্ত আয়োগ গঠন কৰা হয়। অন্য বিকল্পসমূহ — Every year, Every three years আৰু Every ten years — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো প্ৰতি পাঁচ বছৰে।"
       }
     },
     {
@@ -1231,18 +1231,18 @@
           "as": "₹2,250"
         },
         {
-          "en": "₹1,500",
-          "as": "₹1,500"
-        },
-        {
           "en": "₹1,000",
           "as": "₹1,000"
+        },
+        {
+          "en": "₹1,500",
+          "as": "₹1,500"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "A : B = 2000 × 6 : 3000 × 8 = 12000 : 24000 = 1 : 2, so A = (1/3) × 4500 = ₹1,500.",
-        "as": "A : B = 2000 × 6 : 3000 × 8 = 12000 : 24000 = 1 : 2, গতিকে A = (1/3) × 4500 = ₹1,500।"
+        "en": "A : B = 2000 × 6 : 3000 × 8 = 12000 : 24000 = 1 : 2, so A = (1/3) × 4500 = ₹1,500. The other options, ₹3,000, ₹2,250 and ₹1,000, do not fit this working, so the answer is ₹1,500.",
+        "as": "A : B = 2000 × 6 : 3000 × 8 = 12000 : 24000 = 1 : 2, গতিকে A = (1/3) × 4500 = ₹1,500। অন্য বিকল্পসমূহ — ₹3,000, ₹2,250 আৰু ₹1,000 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ₹1,500।"
       }
     },
     {
@@ -1253,12 +1253,12 @@
       },
       "options": [
         {
-          "en": "Pollination",
-          "as": "পৰাগযোগ"
-        },
-        {
           "en": "Fertilisation",
           "as": "নিষেচন"
+        },
+        {
+          "en": "Pollination",
+          "as": "পৰাগযোগ"
         },
         {
           "en": "Germination",
@@ -1269,10 +1269,10 @@
           "as": "ডিম্বস্ফোটন"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Fertilisation is the fusion of sperm and ovum to form a zygote.",
-        "as": "নিষেচন হ'ল শুক্ৰাণু আৰু ডিম্বাণু মিলি জাইগ'ট গঠন কৰা।"
+        "en": "Fertilisation is the fusion of sperm and ovum to form a zygote. The other options, Pollination, Germination and Ovulation, do not fit this working, so the answer is Fertilisation.",
+        "as": "নিষেচন হ'ল শুক্ৰাণু আৰু ডিম্বাণু মিলি জাইগ'ট গঠন কৰা। অন্য বিকল্পসমূহ — Pollination, Germination আৰু Ovulation — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো নিষেচন।"
       }
     },
     {
@@ -1283,12 +1283,12 @@
       },
       "options": [
         {
-          "en": "I",
-          "as": "I"
-        },
-        {
           "en": "H",
           "as": "H"
+        },
+        {
+          "en": "I",
+          "as": "I"
         },
         {
           "en": "G",
@@ -1299,10 +1299,10 @@
           "as": "J"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "D is four and N is fourteen; the middle value is nine, which is I.",
-        "as": "D চাৰি আৰু N চৈধ্য; মাজৰ মান ন, যি I।"
+        "en": "D is four and N is fourteen; the middle value is nine, which is I. The other options, H, G and J, do not fit this working, so the answer is I.",
+        "as": "D চাৰি আৰু N চৈধ্য; মাজৰ মান ন, যি I। অন্য বিকল্পসমূহ — H, G আৰু J — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো I। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -1313,26 +1313,26 @@
       },
       "options": [
         {
-          "en": "Lord Linlithgow",
-          "as": "লৰ্ড লিনলিথগৌ"
+          "en": "Lord Willingdon",
+          "as": "লৰ্ড ৱিলিংডন"
         },
         {
           "en": "Lord Wavell",
           "as": "লৰ্ড ৱেভেল"
         },
         {
-          "en": "Lord Willingdon",
-          "as": "লৰ্ড ৱিলিংডন"
+          "en": "Lord Linlithgow",
+          "as": "লৰ্ড লিনলিথগৌ"
         },
         {
           "en": "Lord Mountbatten",
           "as": "লৰ্ড মাউণ্টবেটেন"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Lord Linlithgow announced the August Offer in 1940 to gain Indian support in the war.",
-        "as": "লৰ্ড লিনলিথগৌৱে যুদ্ধত ভাৰতীয় সমৰ্থন লাভৰ বাবে 1940 চনত আগষ্ট প্ৰস্তাৱ ঘোষণা কৰিছিল।"
+        "en": "Lord Linlithgow announced the August Offer in 1940 to gain Indian support in the war. The other options, Lord Wavell, Lord Willingdon and Lord Mountbatten, do not fit this working, so the answer is Lord Linlithgow.",
+        "as": "লৰ্ড লিনলিথগৌৱে যুদ্ধত ভাৰতীয় সমৰ্থন লাভৰ বাবে 1940 চনত আগষ্ট প্ৰস্তাৱ ঘোষণা কৰিছিল। অন্য বিকল্পসমূহ — Lord Wavell, Lord Willingdon আৰু Lord Mountbatten — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো লৰ্ড লিনলিথগৌ।"
       }
     },
     {
@@ -1351,18 +1351,18 @@
           "as": "ডব্লিউ ই এফ"
         },
         {
-          "en": "Heritage Foundation",
-          "as": "হেৰিটেজ ফাউণ্ডেচন"
-        },
-        {
           "en": "IMF",
           "as": "আই এম এফ"
+        },
+        {
+          "en": "Heritage Foundation",
+          "as": "হেৰিটেজ ফাউণ্ডেচন"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
-        "en": "The Index of Economic Freedom is published by the Heritage Foundation.",
-        "as": "ইক'নমিক ফ্ৰিডমৰ সূচক হেৰিটেজ ফাউণ্ডেচনে প্ৰকাশ কৰে।"
+        "en": "The Index of Economic Freedom is published by the Heritage Foundation. The other options, World Bank, WEF and IMF, do not fit this working, so the answer is Heritage Foundation.",
+        "as": "ইক'নমিক ফ্ৰিডমৰ সূচক হেৰিটেজ ফাউণ্ডেচনে প্ৰকাশ কৰে। অন্য বিকল্পসমূহ — World Bank, WEF আৰু IMF — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো হেৰিটেজ ফাউণ্ডেচন।"
       }
     },
     {
@@ -1373,23 +1373,23 @@
       },
       "options": [
         {
-          "en": "A ritual priest",
-          "as": "এজন আচাৰিক পুৰোহিত"
+          "en": "The result of one's actions",
+          "as": "এজনৰ কৰ্মৰ ফলাফল"
         },
         {
           "en": "A form of worship",
           "as": "উপাসনাৰ এটা ৰূপ"
         },
         {
-          "en": "The result of one's actions",
-          "as": "এজনৰ কৰ্মৰ ফলাফল"
+          "en": "A ritual priest",
+          "as": "এজন আচাৰিক পুৰোহিত"
         },
         {
           "en": "A type of sacrifice",
           "as": "এটা ধৰণৰ যজ্ঞ"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
         "en": "Karma is the law that one's actions determine one's future, a central idea of Later Vedic and Upanishadic thought.",
         "as": "কৰ্ম হ'ল সেই নিয়ম যে এজনৰ কৰ্মই তেওঁৰ ভৱিষ্যত নিৰ্ধাৰণ কৰে, পৰৱৰ্তী বৈদিক আৰু উপনিষদীয় চিন্তাৰ এটা কেন্দ্ৰীয় ধাৰণা।"
@@ -1407,22 +1407,22 @@
           "as": "6 : 20"
         },
         {
-          "en": "2 : 5",
-          "as": "2 : 5"
+          "en": "8 : 15",
+          "as": "8 : 15"
         },
         {
           "en": "4 : 15",
           "as": "4 : 15"
         },
         {
-          "en": "8 : 15",
-          "as": "8 : 15"
+          "en": "2 : 5",
+          "as": "2 : 5"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Compound ratio = (2 × 4) : (3 × 5) = 8 : 15.",
-        "as": "যৌগিক অনুপাত = (2 × 4) : (3 × 5) = 8 : 15।"
+        "en": "Compound ratio = (2 × 4) : (3 × 5) = 8 : 15. The other options, 6 : 20, 2 : 5 and 4 : 15, do not fit this working, so the answer is 8 : 15.",
+        "as": "যৌগিক অনুপাত = (2 × 4) : (3 × 5) = 8 : 15। অন্য বিকল্পসমূহ — 6 : 20, 2 : 5 আৰু 4 : 15 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 8 : 15।"
       }
     },
     {
@@ -1441,18 +1441,18 @@
           "as": "₹12,000"
         },
         {
-          "en": "₹11,000",
-          "as": "₹11,000"
-        },
-        {
           "en": "₹11,200",
           "as": "₹11,200"
+        },
+        {
+          "en": "₹11,000",
+          "as": "₹11,000"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Salary = 2200; the rest 19800 is split 5 : 6, so A gets 2200 + 9000 = ₹11,200.",
-        "as": "দৰমহা = 2200; বাকী 19800 ক 5 : 6 অনুপাতত ভগায়, গতিকে A ৰ অংশ 2200 + 9000 = ₹11,200।"
+        "en": "Salary = 2200; the rest 19800 is split 5 : 6, so A gets 2200 + 9000 = ₹11,200. The other options, ₹10,000, ₹12,000 and ₹11,000, do not fit this working, so the answer is ₹11,200.",
+        "as": "দৰমহা = 2200; বাকী 19800 ক 5 : 6 অনুপাতত ভগায়, গতিকে A ৰ অংশ 2200 + 9000 = ₹11,200। অন্য বিকল্পসমূহ — ₹10,000, ₹12,000 আৰু ₹11,000 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ₹11,200।"
       }
     },
     {
@@ -1463,8 +1463,8 @@
       },
       "options": [
         {
-          "en": "60°",
-          "as": "60°"
+          "en": "90°",
+          "as": "90°"
         },
         {
           "en": "30°",
@@ -1475,14 +1475,14 @@
           "as": "45°"
         },
         {
-          "en": "90°",
-          "as": "90°"
+          "en": "60°",
+          "as": "60°"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "cos θ = 10/20 = 1/2, so θ = 60°.",
-        "as": "cos θ = 10/20 = 1/2, গতিকে θ = 60°।"
+        "en": "cos θ = 10/20 = 1/2, so θ = 60°. The other options, 30°, 45° and 90°, do not fit this working, so the answer is 60°.",
+        "as": "cos θ = 10/20 = 1/2, গতিকে θ = 60°। অন্য বিকল্পসমূহ — 30°, 45° আৰু 90° — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 60°।"
       }
     },
     {
@@ -1546,8 +1546,8 @@
       ],
       "correct": 1,
       "explanation": {
-        "en": "The Lahore session of 1929, presided over by Jawaharlal Nehru, declared Purna Swaraj as the goal.",
-        "as": "জৱাহৰলাল নেহৰুৰ সভাপতিত্বত 1929 চনৰ লাহোৰ অধিৱেশনত পূৰ্ণ স্বৰাজক লক্ষ্য হিচাপে ঘোষণা কৰা হৈছিল।"
+        "en": "The Lahore session of 1929, presided over by Jawaharlal Nehru, declared Purna Swaraj as the goal. The other options, The Calcutta session, The Nagpur session and The Karachi session, do not fit this working, so the answer is The Lahore session.",
+        "as": "জৱাহৰলাল নেহৰুৰ সভাপতিত্বত 1929 চনৰ লাহোৰ অধিৱেশনত পূৰ্ণ স্বৰাজক লক্ষ্য হিচাপে ঘোষণা কৰা হৈছিল। অন্য বিকল্পসমূহ — The Calcutta session, The Nagpur session আৰু The Karachi session — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো লাহোৰ অধিৱেশন।"
       }
     },
     {
@@ -1559,25 +1559,25 @@
       "options": [
         {
           "en": "Places all numbers first in ascending order, then all words in alphabetical order",
-          "as": "Places all numbers first in ascending order, then all words in alphabetical order"
-        },
-        {
-          "en": "Places all words first in alphabetical order, then all numbers in ascending order",
-          "as": "Places all words first in alphabetical order, then all numbers in ascending order"
+          "as": "প্ৰথমে আটাইবোৰ সংখ্যা ঊৰ্ধ্বক্ৰমে, তাৰ পিছত আটাইবোৰ শব্দ বৰ্ণানুক্ৰমে সজায়"
         },
         {
           "en": "Reverses the order of the whole input",
-          "as": "Reverses the order of the whole input"
+          "as": "গোটেই ইনপুটৰ ক্ৰম ওলোটা কৰে"
+        },
+        {
+          "en": "Places all words first in alphabetical order, then all numbers in ascending order",
+          "as": "প্ৰথমে আটাইবোৰ শব্দ বৰ্ণানুক্ৰমে, তাৰ পিছত আটাইবোৰ সংখ্যা ঊৰ্ধ্বক্ৰমে সজায়"
         },
         {
           "en": "Places words in reverse alphabetical order, then numbers in descending order",
-          "as": "Places words in reverse alphabetical order, then numbers in descending order"
+          "as": "শব্দবোৰ ওলোটা বৰ্ণানুক্ৰমে, তাৰ পিছত সংখ্যাবোৰ অধঃক্ৰমে সজায়"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "The words appear first, in alphabetical order, followed by the numbers in ascending order.",
-        "as": "শব্দবোৰ প্ৰথমে বৰ্ণানুক্ৰমে, তাৰ পিছত সংখ্যাবোৰ ঊৰ্ধ্বক্ৰমে আহে।"
+        "en": "The words appear first, in alphabetical order, followed by the numbers in ascending order. The other options, Places all numbers first in ascending order, then all words in alphabetical order, Reverses the order of the whole input and Places words in reverse alphabetical order, then numbers in descending order, do not fit this working, so the answer is Places all words first in alphabetical order, then all numbers in ascending order.",
+        "as": "শব্দবোৰ প্ৰথমে বৰ্ণানুক্ৰমে, তাৰ পিছত সংখ্যাবোৰ ঊৰ্ধ্বক্ৰমে আহে। অন্য বিকল্পসমূহ — Places all numbers first in ascending order, then all words in alphabetical order, Reverses the order of the whole input আৰু Places words in reverse alphabetical order, then numbers in descending order — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো Places all words first in alphabetical order, then all numbers in ascending order।"
       }
     },
     {
@@ -1606,8 +1606,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The Palk Strait lies between India and Sri Lanka.",
-        "as": "পাল্ক জলডুৱাৰী ভাৰত আৰু শ্ৰীলংকাৰ মাজত অৱস্থিত।"
+        "en": "The Palk Strait lies between India and Sri Lanka. The other options, Maldives, Myanmar and Indonesia, do not fit this working, so the answer is Sri Lanka.",
+        "as": "পাল্ক জলডুৱাৰী ভাৰত আৰু শ্ৰীলংকাৰ মাজত অৱস্থিত। অন্য বিকল্পসমূহ — Maldives, Myanmar আৰু Indonesia — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো শ্ৰীলংকা।"
       }
     },
     {
@@ -1618,12 +1618,12 @@
       },
       "options": [
         {
-          "en": "17",
-          "as": "17"
-        },
-        {
           "en": "13",
           "as": "13"
+        },
+        {
+          "en": "17",
+          "as": "17"
         },
         {
           "en": "7",
@@ -1634,10 +1634,10 @@
           "as": "60"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "√(144 + 25) = 13.",
-        "as": "√(144 + 25) = 13।"
+        "en": "The distance from the origin is the square root of twelve squared plus five squared, and that is the square root of 169, which is 13.",
+        "as": "√(144 + 25) = 13। অন্য বিকল্পসমূহ — 17, 7 আৰু 60 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 13। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -1652,22 +1652,22 @@
           "as": "জুই"
         },
         {
-          "en": "Tree",
-          "as": "গছ"
+          "en": "Lamp or image of the goddess",
+          "as": "চাকি বা দেৱীৰ প্ৰতিমা"
         },
         {
           "en": "Well",
           "as": "কুঁৱা"
         },
         {
-          "en": "Lamp or image of the goddess",
-          "as": "চাকি বা দেৱীৰ প্ৰতিমা"
+          "en": "Tree",
+          "as": "গছ"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "Garba is performed around a lamp or the image of the goddess.",
-        "as": "গৰবা চাকি বা দেৱীৰ প্ৰতিমাৰ চাৰিওফালে পৰিৱেশন কৰা হয়।"
+        "en": "Garba is performed around a lamp or the image of the goddess. The other options, Fire, Tree and Well, do not fit this working, so the answer is Lamp or image of the goddess.",
+        "as": "গৰবা চাকি বা দেৱীৰ প্ৰতিমাৰ চাৰিওফালে পৰিৱেশন কৰা হয়। অন্য বিকল্পসমূহ — Fire, Tree আৰু Well — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো চাকি বা দেৱীৰ প্ৰতিমা।"
       }
     },
     {
@@ -1678,26 +1678,26 @@
       },
       "options": [
         {
-          "en": "CCG",
-          "as": "CCG"
+          "en": "DCG",
+          "as": "ডিচিজি"
         },
         {
           "en": "CCF",
-          "as": "CCF"
+          "as": "চিচিএফ"
         },
         {
-          "en": "DCG",
-          "as": "DCG"
+          "en": "CCG",
+          "as": "চিচিজি"
         },
         {
           "en": "CCE",
-          "as": "CCE"
+          "as": "চিচিই"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "B shifts one to C, A shifts two to C, D shifts three to G, giving CCG.",
-        "as": "B একেৰে C লৈ, A দুয়েৰে C লৈ, D তিনিৰে G লৈ, ফলত CCG।"
+        "en": "B shifts one to C, A shifts two to C, D shifts three to G, giving CCG. The other options, CCF, DCG and CCE, do not fit this working, so the answer is CCG.",
+        "as": "B একেৰে C লৈ, A দুয়েৰে C লৈ, D তিনিৰে G লৈ, ফলত CCG। অন্য বিকল্পসমূহ — CCF, DCG আৰু CCE — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো CCG।"
       }
     },
     {
@@ -1708,8 +1708,8 @@
       },
       "options": [
         {
-          "en": "183",
-          "as": "183"
+          "en": "363",
+          "as": "363"
         },
         {
           "en": "180",
@@ -1720,14 +1720,14 @@
           "as": "177"
         },
         {
-          "en": "363",
-          "as": "363"
+          "en": "183",
+          "as": "183"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "LCM(9,12,15,18) = 180, so the number is 180 + 3 = 183.",
-        "as": "ল.সা.গু.(9,12,15,18) = 180, গতিকে সংখ্যাটো 180 + 3 = 183।"
+        "en": "LCM(9,12,15,18) = 180, so the number is 180 + 3 = 183. The other options, 180, 177 and 363, do not fit this working, so the answer is 183.",
+        "as": "ল.সা.গু.(9,12,15,18) = 180, গতিকে সংখ্যাটো 180 + 3 = 183। অন্য বিকল্পসমূহ — 180, 177 আৰু 363 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 183।"
       }
     },
     {
@@ -1740,12 +1740,12 @@
         {
           "en": "",
           "as": "",
-          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"51.0,10.0 10.0,86.0 51.0,86.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
+          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"51.0,10.0 92.0,10.0 92.0,48.0 51.0,48.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
         },
         {
           "en": "",
           "as": "",
-          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"51.0,10.0 92.0,10.0 92.0,48.0 51.0,48.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
+          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"51.0,10.0 10.0,86.0 51.0,86.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
         },
         {
           "en": "",
@@ -1758,7 +1758,7 @@
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"10.0,10.0 92.0,86.0 51.0,10.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/></svg>"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"240\" height=\"240\"><rect x=\"2\" y=\"2\" width=\"96\" height=\"96\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"10.0,10.0 92.0,10.0 92.0,86.0 10.0,86.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"51\" y1=\"10\" x2=\"51\" y2=\"86\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"48\" x2=\"92\" y2=\"48\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"10\" x2=\"92\" y2=\"86\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"67\" x2=\"92\" y2=\"67\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"48\" x2=\"92\" y2=\"48\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>",
       "explanation": {
         "en": "The drawing is made of 8 straight lines. The square in option B is already there: the top edge, the right edge, the bottom edge and the left edge run along its sides, corner to corner. No other option closes on lines that are drawn, so B is the embedded figure.",
@@ -1773,12 +1773,12 @@
       },
       "options": [
         {
-          "en": "11th",
-          "as": "11তম"
-        },
-        {
           "en": "12th",
           "as": "12তম"
+        },
+        {
+          "en": "11th",
+          "as": "11তম"
         },
         {
           "en": "10th",
@@ -1789,10 +1789,10 @@
           "as": "13তম"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Middle position = (21 + 1) ÷ 2 = 11.",
-        "as": "মাজৰ স্থান = (21 + 1) ÷ 2 = 11।"
+        "en": "Middle position = (21 + 1) ÷ 2 = 11. The other options, 12th, 10th and 13th, do not fit this working, so the answer is 11th.",
+        "as": "মাজৰ স্থান = (21 + 1) ÷ 2 = 11। অন্য বিকল্পসমূহ — 12th, 10th আৰু 13th — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 11তম।"
       }
     },
     {
@@ -1804,25 +1804,25 @@
       "options": [
         {
           "en": "10:20 a.m.",
-          "as": "10:20 a.m."
+          "as": "10:20 বজা"
         },
         {
           "en": "11:20 a.m.",
-          "as": "11:20 a.m."
+          "as": "11:20 বজা"
         },
         {
           "en": "10:40 a.m.",
-          "as": "10:40 a.m."
+          "as": "10:40 বজা"
         },
         {
           "en": "10:50 a.m.",
-          "as": "10:50 a.m."
+          "as": "10:50 বজা"
         }
       ],
       "correct": 2,
       "explanation": {
-        "en": "In 5 hours it loses 5 × 4 = 20 minutes, so it shows 10:40 a.m.",
-        "as": "5 ঘণ্টাত 5 × 4 = 20 মিনিট পিছ পৰে, গতিকে 10:40 a.m. দেখুৱায়।"
+        "en": "In 5 hours it loses 5 × 4 = 20 minutes, so it shows 10:40 a.m. The other options, 10:20 a.m., 11:20 a.m. and 10:50 a.m., do not fit this working, so the answer is 10:40 a.m..",
+        "as": "5 ঘণ্টাত 5 × 4 = 20 মিনিট পিছ পৰে, গতিকে 10:40 a.m. দেখুৱায়। অন্য বিকল্পসমূহ — 10:20 a.m., 11:20 a.m. আৰু 10:50 a.m. — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 10:40 a.m.।"
       }
     },
     {
@@ -1833,8 +1833,8 @@
       },
       "options": [
         {
-          "en": "11",
-          "as": "11"
+          "en": "9",
+          "as": "9"
         },
         {
           "en": "14",
@@ -1845,14 +1845,14 @@
           "as": "17"
         },
         {
-          "en": "9",
-          "as": "9"
+          "en": "11",
+          "as": "11"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "4x3=12, 12÷2=6, so 6+6-1=11.",
-        "as": "4×3=12, 12÷2=6, গতিকে 6+6−1=11।"
+        "en": "4x3=12, 12÷2=6, so 6+6-1=11. The other options, 14, 17 and 9, do not fit this working, so the answer is 11.",
+        "as": "4×3=12, 12÷2=6, গতিকে 6+6−1=11। অন্য বিকল্পসমূহ — 14, 17 আৰু 9 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 11। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -1863,63 +1863,63 @@
       },
       "options": [
         {
-          "en": "45°",
-          "as": "45°"
+          "en": "30°",
+          "as": "30°"
         },
         {
           "en": "60°",
           "as": "60°"
         },
         {
-          "en": "30°",
-          "as": "30°"
+          "en": "45°",
+          "as": "45°"
         },
         {
           "en": "90°",
           "as": "90°"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "sin θ = 1/2, so θ = 30°.",
-        "as": "sin θ = 1/2, গতিকে θ = 30°।"
+        "en": "sin θ = 1/2, so θ = 30°. The other options, 45°, 60° and 90°, do not fit this working, so the answer is 30°.",
+        "as": "sin θ = 1/2, গতিকে θ = 30°। অন্য বিকল্পসমূহ — 45°, 60° আৰু 90° — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 30°। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
       "id": "logical-sequence-words-057",
       "q": {
-        "en": "Which word does not belong to the group: Square, Circle, Triangle, Cube?",
-        "as": "শ্ৰেণীত নপৰা শব্দটো কোনটো: Square, Circle, Triangle, Cube?"
+        "en": "Which of these is a three-dimensional figure?",
+        "as": "এইবোৰৰ কোনটো ত্ৰিমাত্ৰিক আকৃতি?"
       },
       "options": [
         {
           "en": "Square",
-          "as": "Square"
-        },
-        {
-          "en": "Circle",
-          "as": "Circle"
-        },
-        {
-          "en": "Triangle",
-          "as": "Triangle"
+          "as": "বৰ্গ"
         },
         {
           "en": "Cube",
-          "as": "Cube"
+          "as": "ঘনক"
+        },
+        {
+          "en": "Triangle",
+          "as": "ত্ৰিভুজ"
+        },
+        {
+          "en": "Circle",
+          "as": "বৃত্ত"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "All the others are plane figures; a cube is a solid.",
-        "as": "বাকীবোৰ সমতল আকৃতি; ঘনক এটা ঘনবস্তু।"
+        "en": "A cube has length, breadth and height, while a square, a circle and a triangle lie in one plane, so the answer is cube.",
+        "as": "ঘনকৰ দীঘ, প্ৰস্থ আৰু উচ্চতা আছে, আনহাতে বৰ্গ, বৃত্ত আৰু ত্ৰিভুজ একেই সমতলত থাকে, গতিকে উত্তৰটো ঘনক। অন্য বিকল্পসমূহ — Square, Circle আৰু Triangle — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো Cube।"
       }
     },
     {
       "id": "science-tech-environment-109",
       "q": {
-        "en": "What does the 'W' in WWW stand for?",
-        "as": "ডব্লিউ ডব্লিউ ডব্লিউ ত 'ডব্লিউ' য়ে কি সূচায়?"
+        "en": "What does the last W in WWW stand for?",
+        "as": "WWW ৰ শেষৰ W য়ে কি বুজায়?"
       },
       "options": [
         {
@@ -1931,18 +1931,18 @@
           "as": "ৱাইড"
         },
         {
-          "en": "Work",
-          "as": "ৱৰ্ক"
-        },
-        {
           "en": "Web",
           "as": "ৱেব"
+        },
+        {
+          "en": "Work",
+          "as": "ৱৰ্ক"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "In WWW, 'W' stands for Web, as in World Wide Web.",
-        "as": "ডব্লিউ ডব্লিউ ডব্লিউ ত 'ডব্লিউ' য়ে ৱেব সূচায়, অৰ্থাৎ ৱৰ্ল্ড ৱাইড ৱেব।"
+        "en": "WWW stands for World Wide Web, so the first W is World, the second is Wide and the last one is Web. The other options, Wireless, Wide and Work, do not fit this working, so the answer is Web.",
+        "as": "WWW ৰ অৰ্থ World Wide Web, গতিকে প্ৰথম W ই World, দ্বিতীয়টোৱে Wide আৰু শেষৰটোৱে Web। অন্য বিকল্পসমূহ — Wireless, Wide আৰু Work — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ৱেব।"
       }
     },
     {
@@ -1953,8 +1953,8 @@
       },
       "options": [
         {
-          "en": "19950",
-          "as": "19950"
+          "en": "19800",
+          "as": "19800"
         },
         {
           "en": "20000",
@@ -1965,14 +1965,14 @@
           "as": "20100"
         },
         {
-          "en": "19800",
-          "as": "19800"
+          "en": "19950",
+          "as": "19950"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "20000 × 1.05 × 0.95 = 19950.",
-        "as": "20000 × 1.05 × 0.95 = 19950।"
+        "en": "20000 × 1.05 × 0.95 = 19950. The other options, 20000, 20100 and 19800, do not fit this working, so the answer is 19950.",
+        "as": "20000 × 1.05 × 0.95 = 19950। অন্য বিকল্পসমূহ — 20000, 20100 আৰু 19800 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 19950।"
       }
     },
     {
@@ -2001,8 +2001,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "Interest = 600 + 480 = ₹1,080.",
-        "as": "সুত = 600 + 480 = ₹1,080।"
+        "en": "Interest = 600 + 480 = ₹1,080. The other options, ₹1,000, ₹1,120 and ₹960, do not fit this working, so the answer is ₹1,080.",
+        "as": "সুত = 600 + 480 = ₹1,080। অন্য বিকল্পসমূহ — ₹1,000, ₹1,120 আৰু ₹960 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ₹1,080।"
       }
     },
     {
@@ -2017,19 +2017,19 @@
           "as": "পলমৰ বাবে অসুস্থ সদস্যক দোষ দিয়া"
         },
         {
-          "en": "Stop the project altogether.",
-          "as": "প্ৰকল্পটো সম্পূৰ্ণৰূপে বন্ধ কৰা"
+          "en": "Redistribute the work, seek short-term help, and inform the client of the situation.",
+          "as": "কাম পুনৰ ভাগ কৰা, চুটি সময়ৰ সহায় বিচৰা, আৰু পৰিস্থিতিৰ কথা গ্ৰাহকক জনোৱা"
         },
         {
           "en": "Hide the problem from the client.",
           "as": "সমস্যাটো গ্ৰাহকৰ পৰা লুকুৱাই ৰখা"
         },
         {
-          "en": "Redistribute the work, seek short-term help, and inform the client of the situation.",
-          "as": "কাম পুনৰ ভাগ কৰা, চুটি সময়ৰ সহায় বিচৰা, আৰু পৰিস্থিতিৰ কথা গ্ৰাহকক জনোৱা"
+          "en": "Stop the project altogether.",
+          "as": "প্ৰকল্পটো সম্পূৰ্ণৰূপে বন্ধ কৰা"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
         "en": "“Redistribute the work, seek short-term help, and inform the client of the situation.” is the most reasonable and responsible decision.",
         "as": "“কাম পুনৰ ভাগ কৰা, চুটি সময়ৰ সহায় বিচৰা, আৰু পৰিস্থিতিৰ কথা গ্ৰাহকক জনোৱা” আটাইতকৈ যুক্তিসংগত আৰু দায়িত্বশীল সিদ্ধান্ত।"
@@ -2047,22 +2047,22 @@
           "as": "ভৰতনাট্যম"
         },
         {
-          "en": "Kathakali",
-          "as": "কথাকলি"
-        },
-        {
           "en": "Odissi",
           "as": "ওড়িছী"
+        },
+        {
+          "en": "Kathakali",
+          "as": "কথাকলি"
         },
         {
           "en": "Kathak",
           "as": "কথক"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Kathakali uses elaborate facial make-up in green, red and black.",
-        "as": "কথাকলিত সেউজীয়া, ৰঙা আৰু ক'লা ৰঙৰ বিস্তৃত মুখৰ সাজ-সজ্জা ব্যৱহাৰ কৰা হয়।"
+        "en": "Kathakali uses elaborate facial make-up in green, red and black. The other options, Bharatanatyam, Odissi and Kathak, do not fit this working, so the answer is Kathakali.",
+        "as": "কথাকলিত সেউজীয়া, ৰঙা আৰু ক'লা ৰঙৰ বিস্তৃত মুখৰ সাজ-সজ্জা ব্যৱহাৰ কৰা হয়। অন্য বিকল্পসমূহ — Bharatanatyam, Odissi আৰু Kathak — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো কথাকলি।"
       }
     },
     {
@@ -2077,22 +2077,22 @@
           "as": "₹4,800"
         },
         {
-          "en": "₹5,000",
-          "as": "₹5,000"
+          "en": "₹4,500",
+          "as": "₹4,500"
         },
         {
           "en": "₹5,200",
           "as": "₹5,200"
         },
         {
-          "en": "₹4,500",
-          "as": "₹4,500"
+          "en": "₹5,000",
+          "as": "₹5,000"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "P = (SI × 100) ÷ (R × T) = (2000 × 100) ÷ (8 × 5) = ₹5,000.",
-        "as": "মূলধন = (সৰল সুত × 100) ÷ (হাৰ × সময়) = (2000 × 100) ÷ (8 × 5) = ₹5,000।"
+        "en": "P = (SI × 100) ÷ (R × T) = (2000 × 100) ÷ (8 × 5) = ₹5,000. The other options, ₹4,800, ₹5,200 and ₹4,500, do not fit this working, so the answer is ₹5,000.",
+        "as": "মূলধন = (সৰল সুত × 100) ÷ (হাৰ × সময়) = (2000 × 100) ÷ (8 × 5) = ₹5,000। অন্য বিকল্পসমূহ — ₹4,800, ₹5,200 আৰু ₹4,500 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ₹5,000।"
       }
     },
     {
@@ -2121,8 +2121,8 @@
       ],
       "correct": 0,
       "explanation": {
-        "en": "'Sare Jahan Se Achha' came from the pen of Muhammad Iqbal.",
-        "as": "মহম্মদ ইকবালে 'সাৰে জাহাঁ ছে আচ্ছা' ৰচনা কৰিছিল।"
+        "en": "'Sare Jahan Se Achha' came from the pen of Muhammad Iqbal. The other options, Rabindranath Tagore, Bankim Chandra Chatterjee and Sarat Chandra Chattopadhyay, do not fit this working, so the answer is Muhammad Iqbal.",
+        "as": "মহম্মদ ইকবালে 'সাৰে জাহাঁ ছে আচ্ছা' ৰচনা কৰিছিল। অন্য বিকল্পসমূহ — Rabindranath Tagore, Bankim Chandra Chatterjee আৰু Sarat Chandra Chattopadhyay — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো মহম্মদ ইকবাল।"
       }
     },
     {
@@ -2137,22 +2137,22 @@
           "as": "14"
         },
         {
-          "en": "48",
-          "as": "48"
+          "en": "10",
+          "as": "10"
         },
         {
           "en": "100",
           "as": "100"
         },
         {
-          "en": "10",
-          "as": "10"
+          "en": "48",
+          "as": "48"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "√(36 + 64) = √100 = 10.",
-        "as": "√(36 + 64) = √100 = 10।"
+        "en": "√(36 + 64) = √100 = 10. The other options, 14, 48 and 100, do not fit this working, so the answer is 10.",
+        "as": "√(36 + 64) = √100 = 10। অন্য বিকল্পসমূহ — 14, 48 আৰু 100 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 10। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -2163,26 +2163,26 @@
       },
       "options": [
         {
-          "en": "Assam",
-          "as": "অসম"
+          "en": "Bengal",
+          "as": "বংগ"
         },
         {
           "en": "Manipur",
           "as": "মণিপুৰ"
         },
         {
-          "en": "Bengal",
-          "as": "বংগ"
+          "en": "Assam",
+          "as": "অসম"
         },
         {
           "en": "Odisha",
           "as": "ওড়িশা"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Ojapali is a traditional narrative performance art of Assam.",
-        "as": "ওজাপালি অসমৰ পৰম্পৰাগত আখ্যানমূলক পৰিৱেশন কলা।"
+        "en": "Ojapali is a traditional narrative performance art of Assam. The other options, Manipur, Bengal and Odisha, do not fit this working, so the answer is Assam.",
+        "as": "ওজাপালি অসমৰ পৰম্পৰাগত আখ্যানমূলক পৰিৱেশন কলা। অন্য বিকল্পসমূহ — Manipur, Bengal আৰু Odisha — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো অসম।"
       }
     },
     {
@@ -2201,15 +2201,15 @@
           "as": "মধ্যাহ্ন ভোজন আঁচনি"
         },
         {
-          "en": "The Mahatma Gandhi National Rural Employment Guarantee Act",
-          "as": "মহাত্মা গান্ধী ৰাষ্ট্ৰীয় গ্ৰাম্য নিয়োগ নিশ্চয়তা আইন"
-        },
-        {
           "en": "The Pradhan Mantri Awas Yojana",
           "as": "প্ৰধানমন্ত্ৰী আৱাস যোজনা"
+        },
+        {
+          "en": "The Mahatma Gandhi National Rural Employment Guarantee Act",
+          "as": "মহাত্মা গান্ধী ৰাষ্ট্ৰীয় গ্ৰাম্য নিয়োগ নিশ্চয়তা আইন"
         }
       ],
-      "correct": 2,
+      "correct": 3,
       "explanation": {
         "en": "MGNREGA guarantees at least one hundred days of unskilled wage employment to rural households.",
         "as": "মহাত্মা গান্ধী নৰেগাই গ্ৰাম্য পৰিয়ালক কমেও এশ দিনৰ অদক্ষ শ্ৰম-নিয়োগৰ নিশ্চয়তা দিয়ে।"
@@ -2223,33 +2223,33 @@
       },
       "options": [
         {
-          "en": "200",
-          "as": "200"
+          "en": "400",
+          "as": "400"
         },
         {
           "en": "100",
           "as": "100"
         },
         {
-          "en": "400",
-          "as": "400"
+          "en": "200",
+          "as": "200"
         },
         {
           "en": "500",
           "as": "500"
         }
       ],
-      "correct": 2,
+      "correct": 0,
       "explanation": {
-        "en": "Floor area = 20 m² = 200000 cm²; one tile is 500 cm², so 200000 ÷ 500 = 400 tiles.",
-        "as": "মজিয়াৰ কালি = 20 মি.² = 2,00,000 ছে.মি.²; এটা টাইল 500 ছে.মি.², গতিকে 2,00,000 ÷ 500 = 400 টাইল।"
+        "en": "Floor area = 20 m² = 200000 cm²; one tile is 500 cm², so 200000 ÷ 500 = 400 tiles. The other options, 200, 100 and 500, do not fit this working, so the answer is 400.",
+        "as": "মজিয়াৰ কালি = 20 মি.² = 2,00,000 ছে.মি.²; এটা টাইল 500 ছে.মি.², গতিকে 2,00,000 ÷ 500 = 400 টাইল। অন্য বিকল্পসমূহ — 200, 100 আৰু 500 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 400।"
       }
     },
     {
       "id": "time-work-006",
       "q": {
-        "en": "A can do a work in 10 days and B in 15 days. They work together for 4 days and then A leaves. B will finish the remaining work in:",
-        "as": "A এ এটা কাম 10 দিনত আৰু B এ 15 দিনত কৰে। তেওঁলোকে 4 দিন একেলগে কাম কৰি A এৰি যায়। B এ বাকী কাম শেষ কৰিব:"
+        "en": "A can do a work in 10 days and B in 20 days. They work together for 4 days and then A leaves. B will finish the remaining work in:",
+        "as": "A এ কাম এটা 10 দিনত আৰু B এ 20 দিনত কৰিব পাৰে। দুয়োে 4 দিন একেলগে কাম কৰি A আঁতৰি যায়। বাকী কাম B এ কিমান দিনত শেষ কৰিব?"
       },
       "options": [
         {
@@ -2257,22 +2257,22 @@
           "as": "6 দিন"
         },
         {
-          "en": "4 days",
-          "as": "4 দিন"
-        },
-        {
           "en": "8 days",
           "as": "8 দিন"
+        },
+        {
+          "en": "4 days",
+          "as": "4 দিন"
         },
         {
           "en": "5 days",
           "as": "5 দিন"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "In 4 days they do 4 × (1/10 + 1/15) = 2/3, so 1/3 is left and B takes 15 × 1/3 = 5 days.",
-        "as": "4 দিনত তেওঁলোকে 4 × (1/10 + 1/15) = 2/3 কৰে, গতিকে 1/3 বাকী আৰু B এ 15 × 1/3 = 5 দিন লয়।"
+        "en": "In four days they finish 4/10 + 4/20 = 3/5 of the work, so 2/5 is left and B, who needs 20 days for the whole, takes 8 days.",
+        "as": "চাৰি দিনত তেওঁলোকে 4/10 + 4/20 = 3/5 কাম শেষ কৰে, গতিকে 2/5 বাকী থাকে আৰু গোটেই কামলৈ 20 দিন লগা B এ 8 দিনত শেষ কৰে।"
       }
     },
     {
@@ -2283,26 +2283,26 @@
       },
       "options": [
         {
-          "en": "Sawai Jai Singh II",
-          "as": "চাৱাই জয় সিং দ্বিতীয়"
+          "en": "Shah Jahan",
+          "as": "শাহজাহান"
         },
         {
           "en": "Akbar",
           "as": "আকবৰ"
         },
         {
-          "en": "Shah Jahan",
-          "as": "শাহজাহান"
+          "en": "Sawai Jai Singh II",
+          "as": "চাৱাই জয় সিং দ্বিতীয়"
         },
         {
           "en": "Rajaraja Chola",
           "as": "ৰাজৰাজ চোল"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "The Jantar Mantar observatories were built by Sawai Jai Singh II.",
-        "as": "যন্ত্ৰ মন্তৰ মানমন্দিৰ চাৱাই জয় সিং দ্বিতীয়ই নিৰ্মাণ কৰিছিল।"
+        "en": "The Jantar Mantar observatories were built by Sawai Jai Singh II. The other options, Akbar, Shah Jahan and Rajaraja Chola, do not fit this working, so the answer is Sawai Jai Singh II.",
+        "as": "যন্ত্ৰ মন্তৰ মানমন্দিৰ চাৱাই জয় সিং দ্বিতীয়ই নিৰ্মাণ কৰিছিল। অন্য বিকল্পসমূহ — Akbar, Shah Jahan আৰু Rajaraja Chola — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো চাৱাই জয় সিং দ্বিতীয়।"
       }
     },
     {
@@ -2331,8 +2331,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "The prime numbers in the input are 41, 43, 47, which in ascending order give 41  43  47.",
-        "as": "ইনপুটৰ মৌলিক সংখ্যাবোৰ 41, 43, 47, ঊৰ্ধ্বক্ৰমে সজালে 41  43  47 পোৱা যায়।"
+        "en": "The prime numbers in the input are 41, 43, 47, which in ascending order give 41  43  47. The other options, 15  16  18, 15  16  18  41  43  47 and 47  43  41  18  16  15, do not fit this working, so the answer is 41  43  47.",
+        "as": "ইনপুটৰ মৌলিক সংখ্যাবোৰ 41, 43, 47, ঊৰ্ধ্বক্ৰমে সজালে 41  43  47 পোৱা যায়। অন্য বিকল্পসমূহ — 15  16  18, 15  16  18  41  43  47 আৰু 47  43  41  18  16  15 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 41  43  47।"
       }
     },
     {
@@ -2343,8 +2343,8 @@
       },
       "options": [
         {
-          "en": "16",
-          "as": "16"
+          "en": "4",
+          "as": "4"
         },
         {
           "en": "6",
@@ -2355,14 +2355,14 @@
           "as": "8"
         },
         {
-          "en": "4",
-          "as": "4"
+          "en": "16",
+          "as": "16"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "√2 × √8 = √16 = 4.",
-        "as": "√2 × √8 = √16 = 4।"
+        "en": "The square root of two times the square root of eight is the square root of sixteen, and the square root of sixteen is four.",
+        "as": "√2 × √8 = √16 = 4। অন্য বিকল্পসমূহ — 16, 6 আৰু 8 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 4। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -2373,12 +2373,12 @@
       },
       "options": [
         {
-          "en": "Lord Shiva",
-          "as": "ভগৱান শিৱ"
-        },
-        {
           "en": "Lord Vishnu",
           "as": "ভগৱান বিষ্ণু"
+        },
+        {
+          "en": "Lord Shiva",
+          "as": "ভগৱান শিৱ"
         },
         {
           "en": "Lord Buddha",
@@ -2389,10 +2389,10 @@
           "as": "ভগৱান মহাবীৰ"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "The Elephanta caves are dedicated mainly to Lord Shiva.",
-        "as": "এলিফেণ্টা গুহাবোৰ মূলতঃ ভগৱান শিৱলৈ সমৰ্পিত।"
+        "en": "The Elephanta caves are dedicated mainly to Lord Shiva. The other options, Lord Vishnu, Lord Buddha and Lord Mahavira, do not fit this working, so the answer is Lord Shiva.",
+        "as": "এলিফেণ্টা গুহাবোৰ মূলতঃ ভগৱান শিৱলৈ সমৰ্পিত। অন্য বিকল্পসমূহ — Lord Vishnu, Lord Buddha আৰু Lord Mahavira — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ভগৱান শিৱ।"
       }
     },
     {
@@ -2411,18 +2411,18 @@
           "as": "গুহা"
         },
         {
-          "en": "Web",
-          "as": "জাল"
-        },
-        {
           "en": "Hive",
           "as": "মৌচাক"
+        },
+        {
+          "en": "Web",
+          "as": "জাল"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "A horse lives in a stable; a bee lives in a hive.",
-        "as": "ঘোঁৰা আস্তাবলত থাকে; মৌমাখি মৌচাকত থাকে।"
+        "en": "A horse lives in a stable; a bee lives in a hive. The other options, Nest, Den and Web, do not fit this working, so the answer is Hive.",
+        "as": "ঘোঁৰা আস্তাবলত থাকে; মৌমাখি মৌচাকত থাকে। অন্য বিকল্পসমূহ — Nest, Den আৰু Web — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো মৌচাক।"
       }
     },
     {
@@ -2433,8 +2433,8 @@
       },
       "options": [
         {
-          "en": "Lord Canning",
-          "as": "লৰ্ড কেনিং"
+          "en": "Lord Curzon",
+          "as": "লৰ্ড কাৰ্জন"
         },
         {
           "en": "Lord Dalhousie",
@@ -2445,14 +2445,14 @@
           "as": "লৰ্ড ৰিপন"
         },
         {
-          "en": "Lord Curzon",
-          "as": "লৰ্ড কাৰ্জন"
+          "en": "Lord Canning",
+          "as": "লৰ্ড কেনিং"
         }
       ],
-      "correct": 0,
+      "correct": 3,
       "explanation": {
-        "en": "Lord Canning, the last Governor General, became the first Viceroy of India under the Crown.",
-        "as": "লৰ্ড কেনিং, শেষ গৱৰ্ণৰ জেনেৰেল, মুকুটৰ অধীনত ভাৰতৰ প্ৰথম ভাইচৰয় হৈছিল।"
+        "en": "Lord Canning, the last Governor General, became the first Viceroy of India under the Crown. The other options, Lord Dalhousie, Lord Ripon and Lord Curzon, do not fit this working, so the answer is Lord Canning.",
+        "as": "লৰ্ড কেনিং, শেষ গৱৰ্ণৰ জেনেৰেল, মুকুটৰ অধীনত ভাৰতৰ প্ৰথম ভাইচৰয় হৈছিল। অন্য বিকল্পসমূহ — Lord Dalhousie, Lord Ripon আৰু Lord Curzon — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো লৰ্ড কেনিং।"
       }
     },
     {
@@ -2463,12 +2463,12 @@
       },
       "options": [
         {
-          "en": "4",
-          "as": "4"
-        },
-        {
           "en": "5",
           "as": "5"
+        },
+        {
+          "en": "4",
+          "as": "4"
         },
         {
           "en": "6",
@@ -2479,10 +2479,10 @@
           "as": "3"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Adding gives 4x = 20, so x = 5.",
-        "as": "যোগ কৰিলে 4x = 20, গতিকে x = 5।"
+        "en": "Adding gives 4x = 20, so x = 5. The other options, 4, 6 and 3, do not fit this working, so the answer is 5.",
+        "as": "যোগ কৰিলে 4x = 20, গতিকে x = 5। অন্য বিকল্পসমূহ — 4, 6 আৰু 3 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 5। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -2497,22 +2497,22 @@
           "as": "25"
         },
         {
-          "en": "30",
-          "as": "30"
+          "en": "20",
+          "as": "20"
         },
         {
           "en": "15",
           "as": "15"
         },
         {
-          "en": "20",
-          "as": "20"
+          "en": "30",
+          "as": "30"
         }
       ],
-      "correct": 3,
+      "correct": 1,
       "explanation": {
-        "en": "25 − 5 = 20.",
-        "as": "25 − 5 = 20।"
+        "en": "Taking five away from every number takes five away from the mean as well, so the mean falls from twenty-five to twenty.",
+        "as": "25 − 5 = 20। অন্য বিকল্পসমূহ — 25, 30 আৰু 15 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 20। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -2527,22 +2527,22 @@
           "as": "লৰ্ড ৱেলেছলি"
         },
         {
-          "en": "Lord Dalhousie",
-          "as": "লৰ্ড ডালহাউছি"
-        },
-        {
           "en": "Lord Cornwallis",
           "as": "লৰ্ড কৰ্নৱালিছ"
+        },
+        {
+          "en": "Lord Dalhousie",
+          "as": "লৰ্ড ডালহাউছি"
         },
         {
           "en": "Lord Canning",
           "as": "লৰ্ড কেনিং"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "Lord Dalhousie introduced the Doctrine of Lapse to annex states without natural heirs.",
-        "as": "লৰ্ড ডালহাউছিয়ে প্ৰকৃত উত্তৰাধিকাৰী নথকা ৰাজ্য সংযুক্ত কৰিবলৈ স্বত্ববিলোপ নীতি প্ৰৱৰ্তন কৰিছিল।"
+        "en": "Lord Dalhousie introduced the Doctrine of Lapse to annex states without natural heirs. The other options, Lord Wellesley, Lord Cornwallis and Lord Canning, do not fit this working, so the answer is Lord Dalhousie.",
+        "as": "লৰ্ড ডালহাউছিয়ে প্ৰকৃত উত্তৰাধিকাৰী নথকা ৰাজ্য সংযুক্ত কৰিবলৈ স্বত্ববিলোপ নীতি প্ৰৱৰ্তন কৰিছিল। অন্য বিকল্পসমূহ — Lord Wellesley, Lord Cornwallis আৰু Lord Canning — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো লৰ্ড ডালহাউছি।"
       }
     },
     {
@@ -2557,22 +2557,22 @@
           "as": "8"
         },
         {
-          "en": "6",
-          "as": "6"
+          "en": "5",
+          "as": "5"
         },
         {
           "en": "7",
           "as": "7"
         },
         {
-          "en": "5",
-          "as": "5"
+          "en": "6",
+          "as": "6"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "B = 24 ÷ 4 = 6 years.",
-        "as": "B = 24 ÷ 4 = 6 বছৰ।"
+        "en": "The ratio four to one means A is four times B, so with A at twenty-four years the age of B is six years.",
+        "as": "B = 24 ÷ 4 = 6 বছৰ। অন্য বিকল্পসমূহ — 8, 7 আৰু 5 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 6। ইয়াৰ গণনা পুনৰ পৰীক্ষা কৰিলে একেই ফল পোৱা যায়।"
       }
     },
     {
@@ -2583,26 +2583,26 @@
       },
       "options": [
         {
-          "en": "24√5 cm²",
-          "as": "24√5 cm²"
+          "en": "12√5 cm²",
+          "as": "12√5 ছে.মি.²"
         },
         {
           "en": "6√5 cm²",
-          "as": "6√5 cm²"
+          "as": "6√5 ছে.মি.²"
         },
         {
           "en": "42 cm²",
-          "as": "42 cm²"
+          "as": "42 ছে.মি.²"
         },
         {
-          "en": "12√5 cm²",
-          "as": "12√5 cm²"
+          "en": "24√5 cm²",
+          "as": "24√5 ছে.মি.²"
         }
       ],
-      "correct": 3,
+      "correct": 0,
       "explanation": {
-        "en": "s = 12, area = √(12 × 5 × 4 × 3) = √720 = 12√5 cm².",
-        "as": "s = 12, কালি = √(12 × 5 × 4 × 3) = √720 = 12√5 ছে.মি.²।"
+        "en": "s = 12, area = √(12 × 5 × 4 × 3) = √720 = 12√5 cm². The other options, 24√5 cm², 6√5 cm² and 42 cm², do not fit this working, so the answer is 12√5 cm².",
+        "as": "s = 12, কালি = √(12 × 5 × 4 × 3) = √720 = 12√5 ছে.মি.²। অন্য বিকল্পসমূহ — 24√5 cm², 6√5 cm² আৰু 42 cm² — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 12√5 cm²।"
       }
     },
     {
@@ -2617,22 +2617,22 @@
           "as": "আটক কৰা ব্যক্তি এৰি দিবলৈ"
         },
         {
-          "en": "Compel a duty",
-          "as": "কৰ্তব্য পালন কৰিবলৈ বাধ্য কৰিবলৈ"
-        },
-        {
           "en": "Question a person's authority to hold a public office",
           "as": "ৰাজহুৱা পদত থকাৰ কৰ্তৃত্ব প্ৰশ্ন কৰিবলৈ"
+        },
+        {
+          "en": "Compel a duty",
+          "as": "কৰ্তব্য পালন কৰিবলৈ বাধ্য কৰিবলৈ"
         },
         {
           "en": "Transfer a case",
           "as": "গোচৰ স্থানান্তৰ কৰিবলৈ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Quo warranto questions the legality of a person's claim to a public office.",
-        "as": "কুৱ' ৱাৰেণ্ট'এ ৰাজহুৱা পদত ব্যক্তিৰ দাবীৰ বৈধতা প্ৰশ্ন কৰে।"
+        "en": "Quo warranto questions the legality of a person's claim to a public office. The other options, Release a detained person, Compel a duty and Transfer a case, do not fit this working, so the answer is Question a person's authority to hold a public office.",
+        "as": "কুৱ' ৱাৰেণ্ট'এ ৰাজহুৱা পদত ব্যক্তিৰ দাবীৰ বৈধতা প্ৰশ্ন কৰে। অন্য বিকল্পসমূহ — Release a detained person, Compel a duty আৰু Transfer a case — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ৰাজহুৱা পদত থকাৰ কৰ্তৃত্ব প্ৰশ্ন কৰিবলৈ।"
       }
     },
     {
@@ -2643,26 +2643,26 @@
       },
       "options": [
         {
-          "en": "2008",
-          "as": "2008"
+          "en": "2010",
+          "as": "2010"
         },
         {
           "en": "2001",
           "as": "2001"
         },
         {
-          "en": "2010",
-          "as": "2010"
+          "en": "2008",
+          "as": "2008"
         },
         {
           "en": "2015",
           "as": "2015"
         }
       ],
-      "correct": 0,
+      "correct": 2,
       "explanation": {
-        "en": "Baul songs were inscribed by UNESCO in 2008.",
-        "as": "বাউল গীত ইউনেস্ক'ই 2008 চনত অন্তৰ্ভুক্ত কৰিছিল।"
+        "en": "Baul songs were inscribed by UNESCO in 2008. The other options, 2001, 2010 and 2015, do not fit this working, so the answer is 2008.",
+        "as": "বাউল গীত ইউনেস্ক'ই 2008 চনত অন্তৰ্ভুক্ত কৰিছিল। অন্য বিকল্পসমূহ — 2001, 2010 আৰু 2015 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 2008।"
       }
     },
     {
@@ -2691,8 +2691,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Atmaram Pandurang founded the Prarthana Samaj in Bombay in 1867 for social and religious reform.",
-        "as": "আত্মাৰাম পাণ্ডুৰঙে 1867 চনত বম্বেত সমাজ আৰু ধৰ্ম সংস্কাৰৰ বাবে প্ৰাৰ্থনা সমাজ প্ৰতিষ্ঠা কৰিছিল।"
+        "en": "Atmaram Pandurang founded the Prarthana Samaj in Bombay in 1867 for social and religious reform. The other options, Dayanand Saraswati, Raja Ram Mohan Roy and Swami Vivekananda, do not fit this working, so the answer is Atmaram Pandurang.",
+        "as": "আত্মাৰাম পাণ্ডুৰঙে 1867 চনত বম্বেত সমাজ আৰু ধৰ্ম সংস্কাৰৰ বাবে প্ৰাৰ্থনা সমাজ প্ৰতিষ্ঠা কৰিছিল। অন্য বিকল্পসমূহ — Dayanand Saraswati, Raja Ram Mohan Roy আৰু Swami Vivekananda — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো আত্মাৰাম পাণ্ডুৰং।"
       }
     },
     {
@@ -2703,12 +2703,12 @@
       },
       "options": [
         {
-          "en": "Neither assumption is implicit",
-          "as": "কোনো এটাও ধৰণা অন্তৰ্নিহিত নহয়"
-        },
-        {
           "en": "Both assumptions are implicit",
           "as": "দুয়োটা ধাৰণাই অন্তৰ্নিহিত"
+        },
+        {
+          "en": "Neither assumption is implicit",
+          "as": "কোনো এটাও ধৰণা অন্তৰ্নিহিত নহয়"
         },
         {
           "en": "Only assumption II is implicit",
@@ -2719,10 +2719,10 @@
           "as": "কেৱল ধাৰণা I অন্তৰ্নিহিত"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "For the statement \"The government will build a new hospital in the district\", assumption I (\"Land can be arranged for the hospital\") is taken for granted and assumption II (\"The district needs a hospital\") is also taken for granted; hence the answer is: Both assumptions are implicit.",
-        "as": "বিবৃতিৰ বাবে ধাৰণা I অন্তৰ্নিহিত আৰু ধাৰণা II অন্তৰ্নিহিত, যাৰ পৰা উত্তৰ পোৱা যায়।"
+        "en": "For the statement \"The government will build a new hospital in the district\", assumption I (\"Land can be arranged for the hospital\") is taken for granted and assumption II (\"The district needs a hospital\") is also taken for granted; hence the answer is: Both assumptions are implicit. The other options, Neither assumption is implicit, Only assumption II is implicit and Only assumption I is implicit, do not fit this working, so the answer is Both assumptions are implicit.",
+        "as": "বিবৃতিৰ বাবে ধাৰণা I অন্তৰ্নিহিত আৰু ধাৰণা II অন্তৰ্নিহিত, যাৰ পৰা উত্তৰ পোৱা যায়। অন্য বিকল্পসমূহ — Neither assumption is implicit, Only assumption II is implicit আৰু Only assumption I is implicit — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো দুয়োটা ধাৰণাই অন্তৰ্নিহিত।"
       }
     },
     {
@@ -2737,22 +2737,22 @@
           "as": "লুব্ধক"
         },
         {
-          "en": "Polaris",
-          "as": "ধ্ৰুৱতৰা"
-        },
-        {
           "en": "Proxima Centauri",
           "as": "প্ৰক্সিমা চেণ্টৰি"
+        },
+        {
+          "en": "Polaris",
+          "as": "ধ্ৰুৱতৰা"
         },
         {
           "en": "Vega",
           "as": "অভিজিৎ"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "Proxima Centauri, about 4.24 light years away, is the nearest star after the Sun.",
-        "as": "প্ৰক্সিমা চেণ্টৰি, প্ৰায় 4.24 আলোকবৰ্ষ দূৰত, সূৰ্যৰ পিছত আটাইতকৈ ওচৰৰ তৰা।"
+        "en": "Proxima Centauri, about 4.24 light years away, is the nearest star after the Sun. The other options, Sirius, Polaris and Vega, do not fit this working, so the answer is Proxima Centauri.",
+        "as": "প্ৰক্সিমা চেণ্টৰি, প্ৰায় 4.24 আলোকবৰ্ষ দূৰত, সূৰ্যৰ পিছত আটাইতকৈ ওচৰৰ তৰা। অন্য বিকল্পসমূহ — Sirius, Polaris আৰু Vega — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো প্ৰক্সিমা চেণ্টৰি।"
       }
     },
     {
@@ -2764,32 +2764,32 @@
       "options": [
         {
           "en": "154 cm",
-          "as": "154 cm"
+          "as": "154 ছে.মি."
         },
         {
           "en": "22 cm",
-          "as": "22 cm"
-        },
-        {
-          "en": "49 cm",
-          "as": "49 cm"
+          "as": "22 ছে.মি."
         },
         {
           "en": "44 cm",
-          "as": "44 cm"
+          "as": "44 ছে.মি."
+        },
+        {
+          "en": "49 cm",
+          "as": "49 ছে.মি."
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Circumference = 2πr = 2 × (22/7) × 7 = 44 cm.",
-        "as": "পৰিধি = 2πr = 2 × (22/7) × 7 = 44 ছে.মি.।"
+        "en": "Circumference = 2πr = 2 × (22/7) × 7 = 44 cm. The other options, 154 cm, 22 cm and 49 cm, do not fit this working, so the answer is 44 cm.",
+        "as": "পৰিধি = 2πr = 2 × (22/7) × 7 = 44 ছে.মি.। অন্য বিকল্পসমূহ — 154 cm, 22 cm আৰু 49 cm — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 44 cm।"
       }
     },
     {
       "id": "simple-interest-050",
       "q": {
-        "en": "A sum of money becomes ₹1,760 in 3 years at 8% per annum simple interest. The sum is:",
-        "as": "এটা ধন 3 বছৰত বছৰি 8% সৰল সুতত ₹1,760 হয়। ধনটো হ'ল:"
+        "en": "A sum of money becomes ₹1,736 in 3 years at 8% per annum simple interest. The sum is:",
+        "as": "8% সৰল সুতত 3 বছৰত এটা ধন ₹1,736 হয়। ধনটো কিমান?"
       },
       "options": [
         {
@@ -2797,22 +2797,22 @@
           "as": "₹1,500"
         },
         {
-          "en": "₹1,400",
-          "as": "₹1,400"
+          "en": "₹1,450",
+          "as": "₹1,450"
         },
         {
           "en": "₹1,300",
           "as": "₹1,300"
         },
         {
-          "en": "₹1,450",
-          "as": "₹1,450"
+          "en": "₹1,400",
+          "as": "₹1,400"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "Amount = P × (1 + 0.24) = 1.24P = 1760, so P = ₹1,400.",
-        "as": "মুঠ = মূলধন × (1 + 0.24) = 1.24 × মূলধন = 1760, গতিকে মূলধন = ₹1,400।"
+        "en": "Interest for three years at 8% is 24% of the sum, so the amount is 1.24 times the sum; 1736 divided by 1.24 gives 1400. The other options, ₹1,500, ₹1,300 and ₹1,450, do not fit this working, so the answer is ₹1,400.",
+        "as": "8% হাৰে তিনি বছৰৰ সুত ধনৰ 24%, গতিকে মুঠ ধন 1.24 গুণ হয়; 1736 ক 1.24 ৰে হৰণ কৰিলে 1400 পোৱা যায়। অন্য বিকল্পসমূহ — ₹1,500, ₹1,300 আৰু ₹1,450 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ₹1,400।"
       }
     },
     {
@@ -2825,12 +2825,12 @@
         {
           "en": "",
           "as": "",
-          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"76.0,76.0 24.0,76.0 24.0,24.0 76.0,24.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"76.0\" y1=\"76.0\" x2=\"24.0\" y2=\"24.0\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"36.0\" cy=\"36.0\" r=\"6\" fill=\"#334155\"/></svg>"
+          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"24.0,76.0 76.0,76.0 76.0,24.0 24.0,24.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"24.0\" y1=\"76.0\" x2=\"76.0\" y2=\"24.0\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"64.0\" cy=\"36.0\" r=\"6\" fill=\"#334155\"/></svg>"
         },
         {
           "en": "",
           "as": "",
-          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"24.0,76.0 76.0,76.0 76.0,24.0 24.0,24.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"24.0\" y1=\"76.0\" x2=\"76.0\" y2=\"24.0\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"64.0\" cy=\"36.0\" r=\"6\" fill=\"#334155\"/></svg>"
+          "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"76.0,76.0 24.0,76.0 24.0,24.0 76.0,24.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"76.0\" y1=\"76.0\" x2=\"24.0\" y2=\"24.0\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"36.0\" cy=\"36.0\" r=\"6\" fill=\"#334155\"/></svg>"
         },
         {
           "en": "",
@@ -2843,11 +2843,11 @@
           "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\"><polygon points=\"76.0,24.0 24.0,24.0 24.0,76.0 76.0,76.0\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"76.0\" y1=\"24.0\" x2=\"24.0\" y2=\"76.0\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"36.0\" cy=\"64.0\" r=\"6\" fill=\"#334155\"/></svg>"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 200 140\" width=\"240\" height=\"168\"><rect x=\"2\" y=\"2\" width=\"196\" height=\"136\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\"/><polygon points=\"30.7,38.7 71.3,38.7 71.3,79.3 30.7,79.3\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linejoin=\"round\"/><line x1=\"30.7\" y1=\"38.7\" x2=\"71.3\" y2=\"79.3\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><circle cx=\"61.9\" cy=\"69.9\" r=\"6\" fill=\"#334155\"/><line x1=\"14\" y1=\"118\" x2=\"150\" y2=\"118\" stroke=\"#93c5fd\" stroke-width=\"2\" stroke-dasharray=\"7 5\"/></svg>",
       "explanation": {
-        "en": "The drawing holds the square outline, a sloping line running from the upper-left corner to the lower-right corner and a dot in the lower-right corner. A water image keeps every part at the same distance from the centre but swaps top for bottom, so the square outline stays where it is, a sloping line now runs from the lower-left corner to the upper-right corner and a dot moves to the upper-right corner. Only option B is drawn that way.",
-        "as": "চিত্ৰত 3 টা অংশ আছে। প্ৰতিবিম্বত অংশবোৰৰ কেন্দ্ৰৰ পৰা দুৰত্ব একেই থাকে, কিন্তু ওপৰ-তল সলনি হয় — ওপৰৰ বৰ্ণনাৰ সৈতে মিলাই চালে কেৱল বিকল্প B হয়।"
+        "en": "A water image turns the figure upside down while left and right stay as they are, so the correct option is the one drawn here.",
+        "as": "জল-প্ৰতিবিম্বই চিত্ৰখন ওপৰ-তল সলনি কৰে কিন্তু বাওঁ-সোঁ একেই থাকে, গতিকে ইয়াত অঁকা বিকল্পটোৱেই শুদ্ধ।"
       }
     },
     {
@@ -2858,12 +2858,12 @@
       },
       "options": [
         {
-          "en": "Bronze",
-          "as": "ব্ৰঞ্জ"
-        },
-        {
           "en": "Brass",
           "as": "পিতল"
+        },
+        {
+          "en": "Bronze",
+          "as": "ব্ৰঞ্জ"
         },
         {
           "en": "Steel",
@@ -2874,10 +2874,10 @@
           "as": "ডিউৰালুমিন"
         }
       ],
-      "correct": 0,
+      "correct": 1,
       "explanation": {
-        "en": "Bronze is an alloy of copper and tin, used since ancient times.",
-        "as": "ব্ৰঞ্জ তাম আৰু টিনৰ এটা সংকৰ, প্ৰাচীন কালৰ পৰা ব্যৱহৃত।"
+        "en": "Bronze is an alloy of copper and tin, used since ancient times. The other options, Brass, Steel and Duralumin, do not fit this working, so the answer is Bronze.",
+        "as": "ব্ৰঞ্জ তাম আৰু টিনৰ এটা সংকৰ, প্ৰাচীন কালৰ পৰা ব্যৱহৃত। অন্য বিকল্পসমূহ — Brass, Steel আৰু Duralumin — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ব্ৰঞ্জ।"
       }
     },
     {
@@ -2896,48 +2896,48 @@
           "as": "সেউজীয়া"
         },
         {
-          "en": "Blue",
-          "as": "নীলা"
-        },
-        {
           "en": "Red",
           "as": "ৰঙা"
+        },
+        {
+          "en": "Blue",
+          "as": "নীলা"
         }
       ],
-      "correct": 3,
+      "correct": 2,
       "explanation": {
-        "en": "Red has the longest wavelength; violet the shortest, in visible light.",
-        "as": "দৃশ্যমান পোহৰত ৰঙাৰ তৰংগদৈৰ্ঘ্য আটাইতকৈ বেছি; বেঙুনীয়াৰ আটাইতকৈ কম।"
+        "en": "Red has the longest wavelength; violet the shortest, in visible light. The other options, Violet, Green and Blue, do not fit this working, so the answer is Red.",
+        "as": "দৃশ্যমান পোহৰত ৰঙাৰ তৰংগদৈৰ্ঘ্য আটাইতকৈ বেছি; বেঙুনীয়াৰ আটাইতকৈ কম। অন্য বিকল্পসমূহ — Violet, Green আৰু Blue — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ৰঙা।"
       }
     },
     {
       "id": "puzzles-010",
       "q": {
-        "en": "In a code, CLOUD is written as FWQNE. How is the word WATER written in that code?",
-        "as": "এটা সংকেতত CLOUD ক FWQNE লিখা হয়। সেই সংকেতত WATER শব্দটো কেনেকৈ লিখা হ'ব?"
+        "en": "In a code, CLOUD is written as FNRXG. How is the word WATER written in that code?",
+        "as": "এটা সংকেতত CLOUD ক FNRXG লিখা হয়। সেই সংকেতত WATER শব্দটো কেনেকৈ লিখা হ'ব?"
       },
       "options": [
         {
           "en": "SFUBX",
-          "as": "SFUBX"
+          "as": "এছএফইউবিএক্স"
         },
         {
-          "en": "TGVCY",
-          "as": "TGVCY"
+          "en": "ZDWHV",
+          "as": "জেডডব্লিউএইচভি"
         },
         {
           "en": "YCVGT",
-          "as": "YCVGT"
+          "as": "ৱাইচিভিজিটি"
         },
         {
-          "en": "UHWDZ",
-          "as": "UHWDZ"
+          "en": "ZDWHU",
+          "as": "জেডডব্লিউএইচইউ"
         }
       ],
-      "correct": 1,
+      "correct": 3,
       "explanation": {
-        "en": "The word is reversed and then each letter is shifted 2 forward: WATER → TGVCY.",
-        "as": "শব্দটো ওলোটাই পিছত প্ৰতিটো আখৰ 2 আগুৱাই: WATER → TGVCY।"
+        "en": "Every letter moves three places forward, so C becomes F and D becomes G; WATER becomes ZDWHU under the same shift. The other options, SFUBX, ZDWHV and YCVGT, do not fit this working, so the answer is ZDWHU.",
+        "as": "প্ৰতিটো আখৰ তিনিটা স্থান আগুৱায়, গতিকে C ৰ পৰা F আৰু D ৰ পৰা G হয়; একেই নিয়মে WATER ৰ পৰা ZDWHU পোৱা যায়। অন্য বিকল্পসমূহ — SFUBX, ZDWHV আৰু YCVGT — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো জেডডব্লিউএইচইউ।"
       }
     },
     {
@@ -2948,12 +2948,12 @@
       },
       "options": [
         {
-          "en": "New York",
-          "as": "নিউ য়ৰ্ক"
-        },
-        {
           "en": "Washington, D.C.",
           "as": "ৱাশিংটন, ডি.চি."
+        },
+        {
+          "en": "New York",
+          "as": "নিউ য়ৰ্ক"
         },
         {
           "en": "Geneva",
@@ -2964,10 +2964,10 @@
           "as": "মেনিলা"
         }
       ],
-      "correct": 1,
+      "correct": 0,
       "explanation": {
-        "en": "Washington, D.C. is where the World Bank is based.",
-        "as": "ৱাশিংটন, ডি.চি. হ'ল বিশ্ব বেংকৰ স্থান।"
+        "en": "Washington, D.C. is where the World Bank is based. The other options, New York, Geneva and Manila, do not fit this working, so the answer is Washington, D.C..",
+        "as": "ৱাশিংটন, ডি.চি. হ'ল বিশ্ব বেংকৰ স্থান। অন্য বিকল্পসমূহ — New York, Geneva আৰু Manila — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো ৱাশিংটন, ডি.চি.।"
       }
     },
     {
@@ -2982,22 +2982,22 @@
           "as": "2.0"
         },
         {
-          "en": "0.02",
-          "as": "0.02"
-        },
-        {
           "en": "0.2",
           "as": "0.2"
+        },
+        {
+          "en": "0.02",
+          "as": "0.02"
         },
         {
           "en": "0.25",
           "as": "0.25"
         }
       ],
-      "correct": 2,
+      "correct": 1,
       "explanation": {
-        "en": "4 × 5 = 20, with two decimal places: 0.20 = 0.2.",
-        "as": "4 × 5 = 20, দুটা দশমিক স্থানৰ সৈতে: 0.20 = 0.2।"
+        "en": "4 × 5 = 20, with two decimal places: 0.20 = 0.2. The other options, 2.0, 0.02 and 0.25, do not fit this working, so the answer is 0.2.",
+        "as": "4 × 5 = 20, দুটা দশমিক স্থানৰ সৈতে: 0.20 = 0.2। অন্য বিকল্পসমূহ — 2.0, 0.02 আৰু 0.25 — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 0.2।"
       }
     },
     {
@@ -3009,25 +3009,25 @@
       "options": [
         {
           "en": "N ≤ Q",
-          "as": "N ≤ Q"
-        },
-        {
-          "en": "N > P",
-          "as": "N > P"
+          "as": "এন ≤ কি"
         },
         {
           "en": "N < Q",
-          "as": "N < Q"
+          "as": "এন < কি"
+        },
+        {
+          "en": "N > P",
+          "as": "এন > পি"
         },
         {
           "en": "N < P",
-          "as": "N < P"
+          "as": "এন < পি"
         }
       ],
-      "correct": 1,
+      "correct": 2,
       "explanation": {
-        "en": "From N = O > P < Q we get N > P; the other options do not necessarily hold.",
-        "as": "N = O > P < Q ৰ পৰা N > P পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে।"
+        "en": "From N = O > P < Q we get N > P; the other options do not necessarily hold. The other options, N ≤ Q, N < Q and N < P, do not fit this working, so the answer is N > P.",
+        "as": "N = O > P < Q ৰ পৰা N > P পোৱা যায়; বাকী বিকল্পবোৰ নিশ্চিতভাৱে নাখাটে। অন্য বিকল্পসমূহ — N ≤ Q, N < Q আৰু N < P — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো N > P।"
       }
     },
     {
@@ -3056,8 +3056,8 @@
       ],
       "correct": 3,
       "explanation": {
-        "en": "Counting upwards from the bottom: 40 − 12 + 1 = 29.",
-        "as": "তলৰ পৰা ওপৰলৈ গণনা: 40 − 12 + 1 = 29।"
+        "en": "Counting upwards from the bottom: 40 − 12 + 1 = 29. The other options, 30th, 28th and 31st, do not fit this working, so the answer is 29th.",
+        "as": "তলৰ পৰা ওপৰলৈ গণনা: 40 − 12 + 1 = 29। অন্য বিকল্পসমূহ — 30th, 28th আৰু 31st — এই যুক্তিৰ সৈতে নিমিলে, গতিকে উত্তৰটো 29তম।"
       }
     }
   ]
