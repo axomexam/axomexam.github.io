@@ -1,0 +1,74 @@
+{
+ "batch": 770,
+ "file": "data/exams/assam-police-si/elementary-mathematics/ratio-proportion/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 15 items with four options, correct and explanation.en/as",
+ "mode": "15 ratio and proportion items recomputed from the definitions. ZERO WRONG KEYS: 720 for the 2:3 share of 1200, 12 for the mean proportional of 9 and 16, 8:15 for the compound ratio, 9:16 for the duplicate ratio of 3:4, 20 years for the younger of 5:7 with sum 48, 36 for the larger of 3:4 with sum 63, x = 5 from 18x = 90, 5:4 for the inverse ratio, 2500 for C's share of 2:3:5, 45 for the smaller of 5:8 with difference 27, 16 for the third proportional to 9 and 12, 9:14 for A:C (after Q11 was replaced), x = 2 added to 3:5 to reach 5:7, 6:1 for (a+b):(a-b) at 7:5, 9:7 for the sub-duplicate of 81:49. Three items printed the variable x as the multiplication sign and one item (Q11) repeated Q2's arithmetic and answer.",
+ "summary": {
+  "scanned": 15,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 3,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 4,
+  "factual_wrong": 0,
+  "structural_fixes": 3,
+  "total_corrections": 3,
+  "explanation_rewrites": 15,
+  "already_correct": 15,
+  "removed": 0,
+  "rebalanced": 12,
+  "blind_reaudit": "15/15 recomputed before reading any key, options shuffled on seed 770",
+  "gate": "PASS 15/15",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 15 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A6 B3 C5 D1, run 2",
+   "after": "A4 B4 C4 D3, run 1; 12 items rotated, every keyed text preserved"
+  },
+  "removal": "15->15 (Q11 rewritten in place, option count still 4)",
+  "parity": "number and ratio options carry the digits in both languages",
+  "verified_rows": 15,
+  "verified_quotes": 0,
+  "deep_check": "no external claim: every answer is a computation",
+  "explanation_words": "English 37 to 52 words, Assamese 35 to 46 words"
+ },
+ "defects": [
+  {
+   "q": 6,
+   "type": "structural",
+   "was": "Find × if × : 6 = 15 : 18.",
+   "now": "Find x if x : 6 = 15 : 18.",
+   "why": "the variable was the multiplication sign; the same × appears in the explanations of Q10 and Q12"
+  },
+  {
+   "q": 10,
+   "type": "structural",
+   "was": "... so × = (12 × 12) / 9 = 16",
+   "now": "... so x = 144/9 = 16",
+   "why": "× stood for the variable"
+  },
+  {
+   "q": 12,
+   "type": "structural",
+   "was": "Let × be added ... 2x = 4, × = 2",
+   "now": "Let x be added ... 2x = 4, x = 2",
+   "why": "× stood for the variable"
+  },
+  {
+   "q": 11,
+   "type": "duplicate_fact",
+   "was": "A:B = 2:3, B:C = 4:5, answer 8 : 15 (same as Q2's compound ratio)",
+   "now": "A:B = 3:4, B:C = 6:7, answer 9 : 14",
+   "why": "two items in one 15-question file with identical arithmetic and identical answer"
+  }
+ ],
+ "notes": [
+  "**Zero wrong keys.** Every ratio was recomputed on its definition, and the eight distractor sets were checked for a second value that also satisfies the stem.",
+  "**Three items printed the variable as `×`**, so the stem read `Find × if × : 6 = 15 : 18`. Fixed in EN and AS.",
+  "**Q11 duplicated Q2** - the same 2:3 and 4:5 multiplication and the same 8:15 answer. Given its own numbers.",
+  "**Positions were A6 B3 C5 D1** with ten of fifteen answers on A and C; rotated to the i%4 cycle, keys verified unchanged."
+ ]
+}
