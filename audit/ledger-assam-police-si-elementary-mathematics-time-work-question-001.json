@@ -1,0 +1,45 @@
+{
+ "batch": 772,
+ "file": "data/exams/assam-police-si/elementary-mathematics/time-work/question-001.json",
+ "date": "2026-12-22",
+ "schema": "a bare list of 17 items with four options, correct and explanation.en/as",
+ "mode": "17 time-and-work items recomputed with unit rates and man-days. ZERO WRONG KEYS: 6, 7.2, 1/2 left, 15 days for 20 men, 25 days for B at efficiency 2 of 5, 2 h 24 min, 5 days for the trio, 18 more days after 8 men leave, 10 minutes with one emptying pipe, 11 more days for B, 24 days for C, 50 men, 30 days for B alone, 15 more minutes, 18 more days for A, 20 days from 2/5 in 8 days, 3 more days with C joining. The pipe items subtract the emptying rate and the men items use man-days, which is where a wrong option usually comes from.",
+ "summary": {
+  "scanned": 17,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 0,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "total_corrections": 0,
+  "explanation_rewrites": 17,
+  "already_correct": 17,
+  "removed": 0,
+  "rebalanced": 12,
+  "blind_reaudit": "17/17 recomputed before reading any key, options shuffled on seed 772",
+  "gate": "PASS 17/17",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "scan_quality": "PASS - 17 rows, 0 duplicate reasoning cells",
+  "positions": {
+   "before": "A3 B9 C3 D2, run 5",
+   "after": "A5 B4 C4 D4, run 1; 12 items rotated"
+  },
+  "removal": "17->17",
+  "parity": "number and fraction options carry the digits in both languages",
+  "verified_rows": 17,
+  "verified_quotes": 0,
+  "deep_check": "no external claim: every answer is a computation",
+  "explanation_words": "English 35 to 52 words, Assamese 35 to 46 words"
+ },
+ "defects": [],
+ "notes": [
+  "**Zero wrong keys in 17 items.** Each was recomputed with unit rates, and every distractor was checked as a plausible slip: Q2's 3/4 is the work *done* not left, Q9's 10 days forgets the fraction already finished, Q14's 15 days is B alone.",
+  "**Q10 is the constraint-heavy one**: A+B, B+C and A+B+C are given, so C = (A+B+C) - (A+B) = 1/24; the internal consistency holds (A = 1/12, B = 1/24, C = 1/24).",
+  "**Positions were A3 B9 C3 D2 with a run of five** - more than half the answers on B. Rotated to the i%4 cycle, keyed text verified unchanged.",
+  "**10 of 17 explanations were tautologies** that only restated the arithmetic; each now names the method (unit rate, man-days, fill minus empty, leftover divided by the remaining worker's rate)."
+ ]
+}
