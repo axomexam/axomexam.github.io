@@ -62,6 +62,7 @@
   "**One wrong key**: Q22 asked for 33% of 90 litres (29.7) and keyed the truncated 29, with 29.7 in no option. The stem now uses 100 litres, where 33% is exactly 33.",
   "**Q38 was a rule-A hit**: the mean of Rs 10, Rs 20 and Rs 30 is Rs 20, and Rs 20 was printed in the stem. New prices keep the mean off the stem.",
   "**Assamese repair**: four concept option sets were English only, and the currency and weight units were Latin (Rs 20/kg) inside Assamese sentences; they now read 20 টকা/কেজি. This is the check added after the 736-741 parity repair.",
-  "**The other 50 keys were exact**: mean prices of two and three varieties, percentage quantities of water and acid, milk from a ratio, and the two water-addition problems (20 litres and 20 litres)."
+  "**The other 50 keys were exact**: mean prices of two and three varieties, percentage quantities of water and acid, milk from a ratio, and the two water-addition problems (20 litres and 20 litres).",
+  "**Explanations rebuilt to the 35-word standard.** At the owner's instruction every explanation now carries at least 35 words in English and at least 35 in Assamese (measured: English 46 to 101 words, median 62; Assamese 36 to 73, median 50), and each one names what the wrong options actually are - the leftover that is not water, the percentage read as litres, the reversed ratio, the unweighted average - instead of saying only that they are wrong. The checker is audit/exp_length.py."
  ]
 }

@@ -279,8 +279,21 @@ last push                             PR 104 (batches 209 to 211)
 
 ### A good explanation
 
-State the reason, then a supporting fact the reader did not have. Roughly 130–200
-characters. Example:
+**Hard rule (from batch 742 onward, at the owner's instruction): an explanation is
+never shorter than 35 words in English AND 35 words in Assamese.** The 90/70-character
+gate in `audit_file.py` is only the floor; 35 words is the working standard, and the
+prose must read like a teacher wrote it, not like a template filled in. Check with:
+
+```bash
+python3 audit/exp_length.py <file>          # reports every explanation under 35 words
+```
+
+What 35 words buys: the rule in words, the substitution with the actual numbers, what
+each wrong option actually is (the leftover, the percentage read as a quantity, the
+reversed ratio, the doubled answer), and the answer named at the end. Say why a
+distractor is tempting, not merely that it is wrong.
+
+State the reason, then a supporting fact the reader did not have. Example:
 
 > Charaideo, near present-day Sibsagar, was built as the capital in 1253. Even
 > after the Ahom kings shifted their capital many times, Charaideo stayed the
