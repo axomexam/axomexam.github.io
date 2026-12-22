@@ -474,3 +474,21 @@ identical before and after, and the solver re-run after the swap: still 150/150.
 | `unverified_check.py` | no new open claim from this file |
 | `dup_answers.py` | no conflicting duplicate stem inside the file |
 | recomputation | 150/150 |
+
+## Second pass: what a key check cannot see
+
+The owner asked again whether the check was thorough. The first pass proved the keys; this pass looked at the things
+a key check cannot see, and **found no new defect**.
+
+| Check | Method | Result |
+|---|---|---|
+| Explanation arithmetic | parse the last `expr = value` chain and evaluate it | 70 evaluable, **70 correct**, 0 wrong; the other 80 are symbolic formulas |
+| Explanation numbers belong to its own stem | every stem number must appear in the explanation | 43 flagged, all from legitimate shortcuts (`x²/100`, `Total =`, `12(n − 2)`) or an unneeded "2 years" — **no copy-paste from another question** |
+| Explanation uses its family formula | per-family regex | 25 flagged, all correct on inspection (pipes "Net rate = 1/6 + 1/8 − 1/24", mixture "(1 − 20/100)", trigonometry squares the relation) |
+| Two options with the same value | all six pairs compared numerically | no real duplicate — the hits differ in direction (increase vs decrease) or format ((√7 − √3)/4 vs √7 − √3) |
+| Assamese gloss direction | "increase" must carry বৃদ্ধি, "decrease" হ্ৰাস/কম | **0 mismatches** |
+| Assamese stem / explanation numbers | digit lists compared with English | **0 mismatches** |
+
+**Honest tally of my own noise:** the first pass produced 21 false alarms and this pass 68 more (43 + 25). Every one
+was traced to a parser or keyword limitation, not to the file. A checker that cries wolf is as costly as one that
+stays silent, so each flag was traced to its cause before being dismissed.
