@@ -16659,6 +16659,21 @@ One thing was left open on purpose. All 46 rivers ask their source question twic
 diversified here; the other 42 are written into the ledger as an open item, because each rebuild needs a fresh sourced fact and
 a rushed rebuild is how batch 837 produced its own duplicates.
 
+### The chunk protocol (owner's instruction, 24 December 2026)
+
+A batch is one file. A big file is worked in chunks of thirty questions **inside the same batch**, and each chunk is finished
+before the next starts: every question solved, every key carried by a Wikipedia quote, EN and AS explanations, parity, then a
+chunk gate (`audit_file.py --check` plus `crosscheck.py`). Only when every chunk is done does the file get its file-level gates,
+blind pass, ledger, verified file, deep scan and report. Never leave a chunk half-done, and never call a file complete while a
+chunk is open.
+
+Two things that wasted a whole session and are now fixed: **the page cache lives in `.wp-cache.json` inside the repo** because
+/tmp is wiped between sessions, and **four matchers are tried in order** — exact key, keyword window, sentence-level match over
+all pages, then a hand-picked anchor. That took assam-folk-culture from 125 to 245 of 272 quoted items in one run.
+
+When a claim has no article at all (Bhortal, Nisukoni, Mayur nach, egg and bird fighting), the honest options are two: replace
+the question with a same-type fact that has a page, or record it as an open logic entry by number. Never manufacture a quote.
+
 ### Batch 839, the file that was not wrong, only empty
 
 Assam folk culture (272 questions) turned out to have one wrong key and 230 tautological explanations: "Kati Bihu is called
