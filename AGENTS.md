@@ -16554,18 +16554,18 @@ The tool was tested against a synthetic history that changes an answer and then
 changes it back, which it reports, and against the corpus, where it reports 0.
 Run it before a handoff and after any batch that touches a file already audited.
 
-## Where the audit stands — 23 December 2026 (seven files complete on both passes)
+## Where the audit stands — 23 December 2026 (eight files complete on both passes)
 
 | | |
 |---|---|
-| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260, assam-national-parks 277 |
+| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260, assam-national-parks 277, assam-natural-resources 228 |
 | exam-mock-sets audited | dhs-dme set-1, set-2, set-3 (100 each) |
-| Ledgers | 840 files, audit/ledger-808 to audit/ledger-836 |
-| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks |
-| Answer positions | all seven files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
-| Since the last push | 14 wrong answers of the 100 needed (`python3 audit/progress.py`) |
-| Totals (progress.py) | 59,593 scanned, 1,545 wrong answers, 8,783 structural, 40,627 explanations |
-| Next file | whatever `python3 audit/coverage.py --next` prints |
+| Ledgers | 841 files, audit/ledger-808 to audit/ledger-837 |
+| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks, 12 in assam-natural-resources |
+| Answer positions | all eight files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
+| Since the last push | 26 wrong answers of the 100 needed (`python3 audit/progress.py`) |
+| Totals (progress.py) | 59,821 scanned, 1,557 wrong answers, 8,793 structural, 40,855 explanations |
+| Next file | whatever `python3 audit/coverage.py --next` prints (assam-geography/brahmaputra-barak at the last check) |
 | Last push | PR #134, squash `d3af14c2`, batches 808-833, merged 22 Dec 2026 |
 
 ### Open items (see audit/OPEN-ITEMS.md)
@@ -16603,3 +16603,27 @@ span, plus two unsupported superlatives ("highest rhino density", "elephant corr
 population the page actually states. **Two Wikipedia pages disagree more than once** (the protected-areas list puts
 Orang in Udalguri and gives Manas a third district); the park's own article was followed and the conflict written
 into the ledger instead of being silently resolved.
+
+### Batch 837, the title that gave away the answer
+
+The natural-resources file (228 questions) is sixty-one entities — towns, refineries, sanctuaries, silk types, crops —
+each asked three ways, plus a reverse block and twenty-four direct items. The wrong keys were mostly **district
+halves**: Dehing Patkai keyed to "Dibrugarh" when its page says "the Dibrugarh and Tinsukia districts", Manas keyed
+to "Chirang" when the park page says "location chirang and baksa district". Two mineral keys had no source at all:
+Karbi Anglong was keyed "rich in coal and limestone" while its page says "feldspar and limestone reserves", and Dima
+Hasao was keyed to limestone and coal while **its page has no mineral section whatsoever** — that district's trio was
+rebuilt on the status the page does state, "one of two autonomous hill districts of Assam". Nambor was keyed to
+Golaghat; the Nambor sanctuary is in Karbi Anglong, and Golaghat holds Nambor-Doigrung, a different sanctuary. Two
+epithets were misattributed: Wikipedia gives "the rice bowl of Assam" to **Kaliabor**, not to Nagaon district, so the
+stem now says so; and "the Amazon of the East" appears on no page for Dehing Patkai, which does describe itself as a
+"dipterocarp-dominated lowland rainforest".
+
+The structural lesson is sharper than the factual one. **Eight items printed their own answer inside the entity's
+name**: "Tocklai Tea Research Institute is known as what? — tea research institute", the same for the two paper
+mills, the Umrangso cement plant, Manas Biosphere Reserve, the Guwahati Tea Auction Centre, the Lower Subansiri
+project and the Sivasagar tank. A template that asks "what kind of thing is X" and puts the kind in X's title cannot
+be rescued by rewording the options; the question has to change subject. Each was rebuilt on a sourced fact (1911,
+1970, Vinay Cement 1989, 1985, Hindustan Paper Corporation, UNESCO status, 2,000 MW, the Shivadol group), and four
+name-answer hits were left standing with a note because the place itself is in the title (Bongaigaon Refinery at
+Bongaigaon). The blind pass (seed 837, 30 of 228, options reshuffled) matched 30 of 30 — but note that most of those
+entities had been read during the scan, so that number measures recall, not independence.

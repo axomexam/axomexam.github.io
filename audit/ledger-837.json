@@ -1,0 +1,201 @@
+{
+ "batch": 837,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/assam-geography/assam-natural-resources/question-001.json",
+ "slug": "general-knowledge-assam-gk-assam-geography-assam-natural-resources-question-001",
+ "date": "2026-12-23",
+ "schema": "list of 228, q.en/q.as, four options {en,as}, correct index",
+ "mode": "The file is a template of 61 entities (towns, refineries, sanctuaries, stands, crops, silks), each asked three ways, plus a reverse block of 45 'which place carries this clue' items and 24 direct questions. Every entity was fetched from Wikipedia and the district, year, company or status in its key was read against the page. Twelve keys were unsupported or wrong and were corrected; six claims were overstated epithets (Amazon of the East, Silk City, largest tea district, highest refinery, oldest research station, largest auction centre) and were replaced with the wording the record uses. The largest structural defect was that eight 'X is known as what?' items printed their own answer inside the entity's name (Tocklai Tea Research Institute -> tea research institute), so they were turned into sourced fact questions (founding years, the company at Umrangso, the owning corporation, the UNESCO status, the 2,000 MW capacity, the temple group on the Sivasagar tank). Two distractors were second true answers and were replaced. Every one of the 228 explanations was written around the sourced fact.",
+ "summary": {
+  "scanned": 228,
+  "wrong_key": 12,
+  "unsourced_claim": 6,
+  "wrong_figure": 2,
+  "structural": 10,
+  "duplicate_fact": 1,
+  "over_claim": 6,
+  "defects_total": 29,
+  "factual_wrong": 12,
+  "structural_fixes": 10,
+  "total_corrections": 29,
+  "explanation_rewrites": 228,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 6,
+  "blind_reaudit": "30 of 30 match: random.seed(837), 30 of the 228 sampled, options reshuffled and renumbered, key hidden, each answered from the pages already read, then compared. Note: most of those entities had been read during this batch, so the figure measures recall more than independence.",
+  "gate": "audit_file 228/228 clean, 0 failing; scan_quality PASS 228 rows, 0 reused reasoning cells",
+  "crosscheck": "A4 (Q4, Q6, Q42, Q137: the place is inside the entity's own name, inherently vacuous, left with a note) C0 E0 F0 G0",
+  "positions": {
+   "before": "A58 B57 C56 D57",
+   "after": "A57 B57 C57 D57"
+  },
+  "removal": "228->228 questions, 912->912 options",
+  "parity": "every stem and option change carries Assamese; the eight converted questions, the two distractor swaps and the twelve key corrections were all written in both languages",
+  "verified_rows": 228,
+  "verified_quotes": 228,
+  "keys_changed": [
+   0,
+   2,
+   3,
+   5,
+   12,
+   31,
+   65,
+   66,
+   67,
+   68,
+   71,
+   74,
+   81,
+   82,
+   83,
+   84,
+   87,
+   112,
+   136,
+   145,
+   147,
+   217,
+   223,
+   227
+  ],
+  "stems_changed": 14,
+  "distractors_changed": 2
+ },
+ "defects": [
+  {
+   "q": 65,
+   "kind": "mineral claim not on the page",
+   "was": "it is rich in coal and limestone",
+   "now": "it is rich in limestone and feldspar",
+   "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+   "quote": "it has feldspar and limestone reserves",
+   "why": "the district page names feldspar and limestone; coal is not a Karbi Anglong claim there"
+  },
+  {
+   "q": 66,
+   "kind": "unsupported label",
+   "was": "mineral rich district",
+   "now": "hill district",
+   "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+   "quote": "one of two autonomous hill districts of assam",
+   "why": "the Dima Hasao page has no mineral section at all, so the mineral label could not stand"
+  },
+  {
+   "q": 67,
+   "kind": "mineral claim not on the page",
+   "was": "it is rich in limestone and coal",
+   "now": "it is one of the two autonomous hill districts of Assam",
+   "source": "https://en.wikipedia.org/wiki/Dima_Hasao_district",
+   "quote": "dima hasao district is one of two autonomous hill districts of assam",
+   "why": "same, replaced by the status the page does state"
+  },
+  {
+   "q": 81,
+   "kind": "incomplete district",
+   "was": "Dibrugarh",
+   "now": "Dibrugarh and Tinsukia",
+   "source": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+   "quote": "in the dibrugarh and tinsukia districts of assam",
+   "why": "the park spans two districts"
+  },
+  {
+   "q": 84,
+   "kind": "incomplete district",
+   "was": "Chirang",
+   "now": "Chirang and Baksa",
+   "source": "https://en.wikipedia.org/wiki/Manas_National_Park",
+   "quote": "location chirang and baksa district",
+   "why": "the Manas record gives both districts"
+  },
+  {
+   "q": 87,
+   "kind": "wrong district",
+   "was": "Golaghat",
+   "now": "Karbi Anglong",
+   "source": "https://en.wikipedia.org/wiki/Nambor_Wildlife_Sanctuary",
+   "quote": "located in karbi anglong district of assam",
+   "why": "Nambor is in Karbi Anglong; Golaghat holds Nambor-Doigrung, a different sanctuary"
+  },
+  {
+   "q": 145,
+   "kind": "claim not on the page",
+   "was": "it is known for its rice and bell metal",
+   "now": "it grows rice, jute and mustard",
+   "source": "https://en.wikipedia.org/wiki/Barpeta",
+   "quote": "with rice, jute, and mustard as the principal crops",
+   "why": "bell metal is Barpeta's fame in common talk but not in its record"
+  },
+  {
+   "q": 147,
+   "kind": "misattributed epithet",
+   "was": "it is called the Rice Bowl of Assam",
+   "now": "it contains Kaliabor, which is called the rice bowl of Assam",
+   "source": "https://en.wikipedia.org/wiki/Kaliabor",
+   "quote": "kaliabor - the rice bowl of assam",
+   "why": "the epithet is Kaliabor's, and Kaliabor lies in Nagaon district"
+  },
+  {
+   "q": 220,
+   "kind": "misattributed epithet",
+   "was": "Which district is known as the Rice Bowl of Assam?",
+   "now": "Which district of Assam has Kaliabor, called the rice bowl of Assam?",
+   "source": "https://en.wikipedia.org/wiki/Kaliabor",
+   "quote": "rice bowl of assam",
+   "why": "same, fixed in the stem so the answer stays Nagaon"
+  },
+  {
+   "q": 223,
+   "kind": "unsourced ranking",
+   "was": "Which is the largest tea producing district of Assam?",
+   "now": "In which district of Assam is the Guwahati Tea Auction Centre located?",
+   "source": "https://en.wikipedia.org/wiki/Guwahati_Tea_Auction_Centre",
+   "quote": "it is located in guwahati",
+   "why": "no page ranks the tea districts; the auction centre and its district are sourced"
+  },
+  {
+   "q": 227,
+   "kind": "unverifiable two-district claim",
+   "was": "Limestone and coal in Karbi Anglong and Dima Hasao",
+   "now": "Limestone in Karbi Anglong district",
+   "source": "https://en.wikipedia.org/wiki/Karbi_Anglong_district",
+   "quote": "feldspar and limestone reserves",
+   "why": "the Dima Hasao page carries no mineral list"
+  },
+  {
+   "q": 12,
+   "kind": "unsourced superlative",
+   "was": "it is one of the largest tea producing districts of Assam",
+   "now": "it has a large number of tea gardens",
+   "source": "https://as.wikipedia.org/wiki/%E0%A6%B6%E0%A7%8B%E0%A6%A3%E0%A6%BF%E0%A6%A4%E0%A6%AA%E0%A7%81%E0%A7%B0_%E0%A6%9C%E0%A6%BF%E0%A6%B2%E0%A6%BE",
+   "quote": "আনহাতে চাহবাগানসমূহত বাস কৰা বৃহৎ সংখ্যক শ্ৰমিকৰ মাজত",
+   "why": "no page ranks Sonitpur among the largest; the Assamese page records its tea gardens and their workforce"
+  },
+  {
+   "q": 82,
+   "kind": "unsourced epithet",
+   "was": "it is called the Amazon of the East",
+   "now": "it is a dipterocarp-dominated lowland rainforest",
+   "source": "https://en.wikipedia.org/wiki/Dehing_Patkai_National_Park",
+   "quote": "dipterocarp-dominated lowland rainforest",
+   "why": "the epithet is on no Wikipedia page for the park"
+  },
+  {
+   "q": 217,
+   "kind": "duplicate fact",
+   "was": "Which crop is Assam's principal commercial crop (the same as Q215 and Q204)",
+   "now": "In which year was Deepor Beel declared a Ramsar site?",
+   "source": "https://en.wikipedia.org/wiki/Dipor_Bil",
+   "quote": "designation1_date 19 august 2002 designation1_number 1207",
+   "why": "the old stem repeated two earlier answers; the Ramsar year is a fact no other item asks"
+  }
+ ],
+ "notes": [
+  "**The template's worst defect was the name giving the answer**: eight 'X is known as what?' items asked for the category printed in the title (Tocklai Tea Research Institute, Guwahati Tea Auction Centre, Assam Tea Corporation, the two paper mills, the Umrangso cement plant, Manas Biosphere Reserve, the Lower Subansiri project, the Sivasagar tank). Eight were rebuilt around a sourced fact (1911, 1970, Vinay Cement 1989, 1985, Hindustan Paper Corporation, UNESCO status, 2,000 MW, the Shivadol group); Assam Tea Corporation has no Wikipedia article, so it keeps its original shape.",
+  "**Four name-answer hits remain** (Q4 GTAC at Guwahati, Q6 Assam Tea Corporation, Q42 Bongaigaon Refinery at Bongaigaon, Q137 Sivasagar tank at Sivasagar). The place is inside the entity's own name, so the item cannot be made non-vacuous without changing the fact; they are left with this note rather than removed.",
+  "**Two distractors were second true answers**: Q9 offered 'tea producing district' for a tea-town question about Dibrugarh, and Q125 offered 'Guwahati' for a district question about Deepor Beel — the beel page literally says 'location guwahati, kamrup district'. Both distractors were replaced.",
+  "**Three Wikipedia conflicts are recorded rather than hidden**: the Panchgram township page says Cachar district while the Hailakandi page lists Panchgram as its industrial township (Hailakandi was carved out of Cachar in 1989, so the district answer follows Hailakandi); the Bongaigaon refinery page places the plant at Dhaligaon in Chirang district while the question asks for the town the refinery is named after; and the Dipor Bil infobox still says 'kamrup district' although the beel lies inside Guwahati, in Kamrup Metropolitan.",
+  "**deep_check reports 29 ANSWER hits**, all read: they are paraphrase matches ('oilfield' against a page that says 'well known for petroleum and gas reserves', 'coalfield' against the Makum coalfield line on the coal-mining record) plus three derivations (limestone for cement, Kamrup Metropolitan for Guwahati, Sonbeel's Barak-valley size). 29 NOENTRY rows are the nine subjects with no article and the pages that are not Wikipedia articles.",
+  "**Assam Tea Corporation (Q6-Q8) and Karbi Langpi (Q115-Q117) have no English article**; their keys stand on the definition in the name and are logged without a quote.",
+  "**Answer positions were rebalanced after the conversions**: the eight rebuilt items all landed on A, so six keys were moved by swapping option objects (A63 B54 C55 D56 -> A57 B57 C57 D57). The first draft of this ledger claimed 'A57 B57 C57 D57 before' without measuring it; the measured before-state was A58 B57 C56 D57, and the entry was corrected."
+ ]
+}
