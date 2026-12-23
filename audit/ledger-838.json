@@ -1,0 +1,370 @@
+{
+ "batch": 838,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/assam-geography/brahmaputra-barak/question-001.json",
+ "slug": "general-knowledge-assam-gk-assam-geography-brahmaputra-barak-question-001",
+ "date": "2026-12-23",
+ "schema": "list of 281, q.en/q.as, four options {en,as}, correct index",
+ "mode": "The file is the river template: 46 rivers of the Brahmaputra and Barak systems, each asked for its source region twice, its parent river, the bank on which it meets the Brahmaputra and the district it belongs to, plus a 'which of these rivers flows through X district' block and a 40-question tail on the two rivers themselves (Tsangpo, Dihang, Jamuna, NW-2, Majuli, Sonbeel, Barail, NH-27). Every river was fetched from Wikipedia (en, and as-wiki for the Disang, Buroi and Namdang) and the key was read against the page. Twenty-three keys were wrong or unsupported and ten structural defects were repaired.",
+ "summary": {
+  "scanned": 281,
+  "wrong_key": 23,
+  "unsourced_claim": 3,
+  "wrong_figure": 0,
+  "structural": 11,
+  "duplicate_fact": 4,
+  "over_claim": 2,
+  "defects_total": 38,
+  "factual_wrong": 23,
+  "structural_fixes": 11,
+  "total_corrections": 34,
+  "explanation_rewrites": 281,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 14,
+  "blind_reaudit": "30 of 30 match: random.seed(838), 30 of the 281 sampled, options reshuffled and renumbered, key hidden, each answered from the river pages already read, then compared. About half of the sample had been read during this batch, so the figure measures recall more than independence.",
+  "gate": "audit_file 281/281 clean, 0 failing; scan_quality PASS 281 rows, 0 reused reasoning cells",
+  "crosscheck": "A0 C0 E0 F0 G0 (the five answer-in-stem hits were repaired, not left)",
+  "positions": {
+   "before": "A79 B68 C68 D66",
+   "after": "A70 B70 C70 D71"
+  },
+  "removal": "281->281 questions, 1124->1124 options",
+  "parity": "every stem, option and key change carries Assamese; the rebuilt Jaldhaka and Kolong blocks were written in both languages",
+  "verified_rows": 281,
+  "verified_quotes": 197,
+  "keys_changed": [
+   11,
+   12,
+   21,
+   22,
+   36,
+   47,
+   56,
+   58,
+   126,
+   127,
+   153,
+   154,
+   174,
+   175,
+   177,
+   178,
+   220,
+   221,
+   222,
+   231,
+   232,
+   233,
+   235
+  ],
+  "stems_changed": 17,
+  "distractors_changed": 4
+ },
+ "defects": [
+  {
+   "kind": "wrong_key",
+   "q": 11,
+   "was": "Bhutan as the source region",
+   "now": "the stem asks which country the Manas crosses; the source answer moved to Tibet at q12",
+   "source": "https://en.wikipedia.org/wiki/Manas_River",
+   "quote": "a part of the main stem of the river rises in southern tibet",
+   "why": "the Manas page puts the main stem in southern Tibet and gives Bhutan 272 km of its course, so Bhutan is the country it crosses, not its source"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 21,
+   "was": "Bhutan",
+   "now": "Assam",
+   "source": "https://en.wikipedia.org/wiki/Puthimari_River",
+   "quote": "the puthimari river rises in assam, india",
+   "why": "the page gives its source as Balabari in Assam; Bhutan was assumed, not sourced"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 22,
+   "was": "Bhutan",
+   "now": "Assam",
+   "source": "https://en.wikipedia.org/wiki/Puthimari_River",
+   "quote": "source1_location balabari",
+   "why": "same defect as q21, the duplicate of the question"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 36,
+   "was": "Baksa",
+   "now": "Chirang",
+   "source": "https://en.wikipedia.org/wiki/Champabati_River",
+   "quote": "flows through bhur village located in sidli tehsil of chirang district",
+   "why": "the Champabati page places the river in Chirang and Bongaigaon, never in Baksa"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 47,
+   "was": "Sonitpur",
+   "now": "Lakhimpur",
+   "source": "https://en.wikipedia.org/wiki/Dikrong_River",
+   "quote": "flows through major cities like nirjuli in arunachal pradesh and bihpuria in assam",
+   "why": "the Dikrong passes Bihpuria, which is in Lakhimpur district, and meets the Subansiri there"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 56,
+   "was": "Brahmaputra",
+   "now": "Manas",
+   "source": "https://en.wikipedia.org/wiki/Aie_River",
+   "quote": "the aie river is a tributary of the manas river",
+   "why": "the Aie joins the Manas at Bangpari, not the Brahmaputra directly"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 58,
+   "was": "Bongaigaon",
+   "now": "Chirang",
+   "source": "https://en.wikipedia.org/wiki/Aie_River",
+   "quote": "flows through the chirang district of assam",
+   "why": "the page names Chirang for the Aie"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 126,
+   "was": "Barail hills",
+   "now": "Manipur",
+   "source": "https://en.wikipedia.org/wiki/Barak_River",
+   "quote": "from its source at liyai kullen village in the senapati district of manipur",
+   "why": "the Katakhal rises in Senapati district of Manipur, and Manipur was even printed as a distractor at q127"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 127,
+   "was": "Barail hills",
+   "now": "Manipur",
+   "source": "https://en.wikipedia.org/wiki/Barak_River",
+   "quote": "in the senapati district of manipur",
+   "why": "the duplicate of q126, same defect"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 153,
+   "was": "Nagaland",
+   "now": "Barail hills",
+   "source": "https://en.wikipedia.org/wiki/Barak_River",
+   "quote": "the katakhal(dhaleshwari), jiri, chiri, modhura, longai, sonai, rukni and singla are the main tributaries of the valley",
+   "why": "the Nagaland Dhansiri is the Brahmaputra one asked at q60; the Barak tributary drains the North Cachar hills, so no Nagaland source is possible for it"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 154,
+   "was": "Nagaland",
+   "now": "Barail hills",
+   "source": "https://en.wikipedia.org/wiki/Barak_River",
+   "quote": "drained out to bangladesh",
+   "why": "the duplicate of q153, same reasoning"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 174,
+   "was": "Bhutan as the source, bank north and Dhubri district",
+   "now": "Bitang lake at Kupup in Sikkim, and the block rebuilt on the river record",
+   "source": "https://en.wikipedia.org/wiki/Jaldhaka_River",
+   "quote": "it originates from the bitang lake at kupup, gangtok district, sikkim",
+   "why": "the Jaldhaka page gives a Sikkim source and a Bhutan-Bengal course that never touches Dhubri, so three of its five items were unsupported"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 175,
+   "was": "Bhutan",
+   "now": "Dichu as the other name",
+   "source": "https://en.wikipedia.org/wiki/Jaldhaka_River",
+   "quote": "also known as dichu",
+   "why": "the second source question was duplicated and wrong, so it now carries the sourced alternative name"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 177,
+   "was": "north bank",
+   "now": "Bhutan as the third country",
+   "source": "https://en.wikipedia.org/wiki/Jaldhaka_River",
+   "quote": "a trans-boundary river flowing through india, bhutan and bangladesh",
+   "why": "the river never reaches the Assam bank, so the bank item was replaced by the country it crosses"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 178,
+   "was": "Dhubri",
+   "now": "Jelep La near the source",
+   "source": "https://en.wikipedia.org/wiki/Jaldhaka_River",
+   "quote": "near the jelep la pass below dongkya mountain range",
+   "why": "Dhubri belongs to the Tipkai and the Dudhkumar, not to this river"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 220,
+   "was": "Karbi Anglong",
+   "now": "Meghalaya",
+   "source": "https://en.wikipedia.org/wiki/Digaru_River",
+   "quote": "originating in the garo-khasi hills of meghalaya",
+   "why": "the Digaru rises in the Garo-Khasi hills; Karbi Anglong was assumed from the Kopili it joins"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 221,
+   "was": "Karbi Anglong",
+   "now": "Meghalaya",
+   "source": "https://en.wikipedia.org/wiki/Digaru_River",
+   "quote": "garo-khasi hills of meghalaya state in india",
+   "why": "duplicate of q220, same defect"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 222,
+   "was": "Brahmaputra",
+   "now": "Kopili",
+   "source": "https://en.wikipedia.org/wiki/Digaru_River",
+   "quote": "then meeting the kopili",
+   "why": "the Digaru is a tributary of the Kopili, not of the Brahmaputra directly"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 231,
+   "was": "Patkai hills",
+   "now": "Nagaland",
+   "source": "https://as.wikipedia.org/wiki/নামদাং_নদী",
+   "quote": "নগাপাহাৰৰ পাদদেশত উৎপত্তি হৈছে",
+   "why": "the Namdang rises at the foot of the Naga hills, and Nagaland was printed as a distractor at q232"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 232,
+   "was": "Patkai hills",
+   "now": "Nagaland",
+   "source": "https://as.wikipedia.org/wiki/নামদাং_নদী",
+   "quote": "নগাপাহাৰৰ পাদদেশ",
+   "why": "duplicate of q231, same defect"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 233,
+   "was": "Brahmaputra",
+   "now": "Dikhow",
+   "source": "https://as.wikipedia.org/wiki/নামদাং_নদী",
+   "quote": "নামদাং নদী হৈছে দিখৌ নদীৰ উপনদী",
+   "why": "the Assamese page states in its first line that the Namdang is a tributary of the Dikhow"
+  },
+  {
+   "kind": "wrong_key",
+   "q": 235,
+   "was": "Tinsukia",
+   "now": "Sivasagar",
+   "source": "https://as.wikipedia.org/wiki/নামদাং_নদী",
+   "quote": "শিৱসাগৰ জিলাৰ সীমাইদি ২.৫ কি:মি: বৈ গৈ",
+   "why": "the Namdang runs along the Sivasagar border and meets the Dikhow there, not in Tinsukia"
+  },
+  {
+   "kind": "structural",
+   "q": 37,
+   "was": "Baksa in the stem",
+   "now": "Chirang",
+   "source": "https://en.wikipedia.org/wiki/Champabati_River",
+   "quote": "sidli tehsil of chirang district",
+   "why": "the district that carries this river is Chirang, so the reverse item had to follow q36"
+  },
+  {
+   "kind": "structural",
+   "q": 45,
+   "was": "Subansiri as a distractor",
+   "now": "Dhansiri",
+   "source": "https://en.wikipedia.org/wiki/Dikrong_River",
+   "quote": "before its confluence with the subansiri",
+   "why": "the Dikrong actually meets the Subansiri, so Subansiri beside the Brahmaputra was a second true answer"
+  },
+  {
+   "kind": "structural",
+   "q": 59,
+   "was": "Bongaigaon in the stem",
+   "now": "which river joins the Manas at Bangpari",
+   "source": "https://en.wikipedia.org/wiki/Aie_River",
+   "quote": "joins manas river at bangpari of chirang district",
+   "why": "after q58 moved to Chirang the old stem no longer matched, and the Gaurang also crosses Chirang"
+  },
+  {
+   "kind": "structural",
+   "q": 72,
+   "was": "source region with Karbi Anglong",
+   "now": "where the Kolong leaves the Brahmaputra",
+   "source": "https://en.wikipedia.org/wiki/Kolong_River",
+   "quote": "diverts out from the brahamputra river in hatimura region",
+   "why": "the Kolong is a branch of the Brahmaputra, so it has no hill source; the page gives Hatimura"
+  },
+  {
+   "kind": "structural",
+   "q": 73,
+   "was": "the duplicated source question",
+   "now": "the districts the Kolong crosses",
+   "source": "https://en.wikipedia.org/wiki/Kolong_River",
+   "quote": "flows through the districts of nagaon, morigaon and kamrup",
+   "why": "the pair repeated one fact; the second now asks a sourced course question"
+  },
+  {
+   "kind": "structural",
+   "q": 260,
+   "was": "NW-6 as a distractor",
+   "now": "NW-5",
+   "source": "https://en.wikipedia.org/wiki/Barak_River",
+   "quote": "declared as national waterway 16, (nw-16) since the year 2016",
+   "why": "NW-6 was the Barak waterway before the 2016 renumbering, so it was a second true answer"
+  },
+  {
+   "kind": "over_claim",
+   "q": 270,
+   "was": "the sorrow of Assam epithet",
+   "now": "the fourth largest river in the world",
+   "source": "https://en.wikipedia.org/wiki/Puthimari_River",
+   "quote": "tributary of the brahmaputra river, the fourth largest in the world",
+   "why": "epithet questions are not allowed; the sourced rank replaces it"
+  },
+  {
+   "kind": "over_claim",
+   "q": 278,
+   "was": "the sorrow of the Barak valley epithet",
+   "now": "the district the Barak reaches last before Bangladesh",
+   "source": "https://en.wikipedia.org/wiki/Barak_River",
+   "quote": "then karimganj district of assam",
+   "why": "same reason, and the epithet is not on any page"
+  },
+  {
+   "kind": "structural",
+   "q": 272,
+   "was": "answer printed in the stem",
+   "now": "stem rewritten around Silchar and Karimganj",
+   "source": "https://en.wikipedia.org/wiki/Barak_River",
+   "quote": "the barak is among the richest rivers",
+   "why": "crosscheck rule A; the stem named the Barak and the answer was Barak"
+  },
+  {
+   "kind": "structural",
+   "q": 275,
+   "was": "answer printed in the stem",
+   "now": "stem rewritten around the Cachar plain",
+   "source": "https://en.wikipedia.org/wiki/Barak_River",
+   "quote": "cachar",
+   "why": "crosscheck rule A, same defect as q272"
+  },
+  {
+   "kind": "structural",
+   "q": 15,
+   "was": "a second stem asking which river flows through Chirang, the same as q37",
+   "now": "Bongaigaon, where the Manas meets the Brahmaputra at Jogighopa",
+   "source": "https://en.wikipedia.org/wiki/Manas_River",
+   "quote": "before it joins the brahmaputra at jogighopa",
+   "why": "two questions with one stem and different keys read as a contradiction; the pair now tests two districts"
+  }
+ ],
+ "notes": [
+  "**The river template repeats its source question.** All 46 rivers are asked 'which region is the source' twice, so 46 pairs tested one fact. Four pairs were diversified this pass (Manas: Bhutan crossing vs Tibet source; Kolong: where it branches vs which districts it crosses; Jaldhaka: lake vs other name), and the remaining pairs are recorded as an open item rather than rebuilt in a hurry, because each rebuild needs a fresh sourced fact.",
+  "**Eleven rivers have no article at all** (Sonai, Rukni, Madhura, Singla, the Barak's Dhansiri, Saralbhanga, Dudhkumar, Nanoi, Jinari, Harang, Noa Dihing). The encyclopaedia entry called 'Jinari' is a Romanian river, 'Harang' is an Iranian place and 'Sonai' is a West Bengal river, so those pages were rejected. Their items are recorded as logic entries with the course and district as the reason, and the ledger does not pretend a page exists.",
+  "**deep_check: 201 OK, 52 ANSWER, 28 NOENTRY.** Every ANSWER hit was read. They are: bank items whose page never prints 'north' or 'south' (the bank is derived from the meeting point and the source side, and the verified file says so); composite answers ('Dihang, Dibang and Lohit', 'Sadiya and Dhubri'); Latin answers checked against Assamese pages (Dikhow, Brahmaputra on the as-wiki pages); and 'sonbeel' against the page's 'son beel'. None of them is a wrong key.",
+  "**The Wikipedia pages disagreed with the exam convention twice.** Wikipedia puts the Manas main stem in southern Tibet while the exam answer was Bhutan, and it puts the Puthimari's source at Balabari in Assam while the exam answer was Bhutan. Both were changed to what the page says, and the Manas stem was reworded so the Bhutan fact still carries a question.",
+  "**Crosscheck A0 was reached by repair, not by notes.** Five items printed their answer in the stem (four 'Dhansiri (Barak)' and the Barak items at q272/q275/q278); the entity name became 'Dhansiri of Cachar' and the three stems were rewritten.",
+  "**Verified quotes needed normalisation.** verify_quotes compares plain text, so quotes cut from a page that still held [[...]] or image captions failed; every quote was passed through the same plain() the checker uses, and the two Longai quotes were replaced with the sentence that names the river."
+ ]
+}

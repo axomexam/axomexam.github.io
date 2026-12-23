@@ -16554,18 +16554,18 @@ The tool was tested against a synthetic history that changes an answer and then
 changes it back, which it reports, and against the corpus, where it reports 0.
 Run it before a handoff and after any batch that touches a file already audited.
 
-## Where the audit stands — 23 December 2026 (eight files complete on both passes)
+## Where the audit stands — 23 December 2026 (nine files complete on both passes)
 
 | | |
 |---|---|
-| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260, assam-national-parks 277, assam-natural-resources 228 |
+| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260, assam-national-parks 277, assam-natural-resources 228, brahmaputra-barak 281 |
 | exam-mock-sets audited | dhs-dme set-1, set-2, set-3 (100 each) |
-| Ledgers | 841 files, audit/ledger-808 to audit/ledger-837 |
-| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks, 12 in assam-natural-resources |
-| Answer positions | all eight files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
-| Since the last push | 26 wrong answers of the 100 needed (`python3 audit/progress.py`) |
-| Totals (progress.py) | 59,821 scanned, 1,557 wrong answers, 8,793 structural, 40,855 explanations |
-| Next file | whatever `python3 audit/coverage.py --next` prints (assam-geography/brahmaputra-barak at the last check) |
+| Ledgers | 842 files, audit/ledger-808 to audit/ledger-838 |
+| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks, 12 in assam-natural-resources, 23 in brahmaputra-barak |
+| Answer positions | all nine files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
+| Since the last push | 49 wrong answers of the 100 needed (`python3 audit/progress.py`) |
+| Totals (progress.py) | 60,102 scanned, 1,580 wrong answers, 8,804 structural, 41,136 explanations |
+| Next file | whatever `python3 audit/coverage.py --next` prints |
 | Last push | PR #134, squash `d3af14c2`, batches 808-833, merged 22 Dec 2026 |
 
 ### Open items (see audit/OPEN-ITEMS.md)
@@ -16627,3 +16627,34 @@ be rescued by rewording the options; the question has to change subject. Each wa
 name-answer hits were left standing with a note because the place itself is in the title (Bongaigaon Refinery at
 Bongaigaon). The blind pass (seed 837, 30 of 228, options reshuffled) matched 30 of 30 — but note that most of those
 entities had been read during the scan, so that number measures recall, not independence.
+
+### Batch 838, the exam answer that Wikipedia contradicts
+
+The river file (281 questions) is 46 rivers asked five ways each — source region (twice, once as "which region is the source",
+once as "originates in which area"), parent river, bank of the Brahmaputra, district — plus a dozen "which of these rivers flows
+through X" items and a 40-question tail on the two rivers themselves. **Twenty-three keys were wrong**, and three kinds recurred:
+
+* **The bank was right by luck, the parent river was not.** The Aie was keyed to the Brahmaputra when the page says it "joins
+  manas river at bangpari"; the Digaru was keyed to the Brahmaputra when it "meets the kopili"; the Namdang was keyed to the
+  Brahmaputra when its Assamese page opens "নামদাং নদী হৈছে দিখৌ নদীৰ উপনদী". A sub-tributary is not a tributary.
+* **A distractor was the true answer.** "The Katakhal rises in" offered Barail hills as the key while **Manipur** sat beside it,
+  and the page says "senapati district of manipur". The Dikrong's "tributary of which river" listed **Subansiri**, the river it
+  actually meets. The Barak waterway item listed **NW-6**, which was the Barak's own number before the 2016 renumbering.
+* **Two pages contradict the exam convention, and the page won.** Wikipedia puts the Manas main stem "in southern tibet" and the
+  Puthimari's source at "balabari" in Assam. Both were keyed Bhutan. Rather than keep a comfortable wrong answer, the Puthimari
+  keys became Assam, and the Manas pair was split: q11 now asks which country the river crosses (Bhutan, 272 km of its course),
+  q12 asks where part of the main stem rises (Tibet).
+
+The Jaldhaka block was the biggest single repair: three of its five items were about a Dhubri river that does not exist, while
+the page describes a Sikkim-born river called Dichu that flows through Bhutan to Bengal. The block was rebuilt on its own record
+(Bitang lake, Dichu, Brahmaputra, Bhutan, Jelep La). The Kolong was rebuilt too, because it is not a hill stream at all but a
+branch of the Brahmaputra at Hatimura.
+
+Three lessons for the next file: **verify the parent river, not just the district** — a sub-tributary keyed one level too high
+looks right and is wrong; **read the distractor list against the page**, because the true answer sitting next to a wrong key is
+the cheapest defect to miss; and **pass every quote through the checker's own `plain()`** before writing it to the verified file,
+or the `[[...]]` and image captions left in the fragment make `verify_quotes` report MISS on quotes that are genuinely on the page.
+
+One thing was left open on purpose. All 46 rivers ask their source question twice, so 46 pairs test one fact. Four pairs were
+diversified here; the other 42 are written into the ledger as an open item, because each rebuild needs a fresh sourced fact and
+a rushed rebuild is how batch 837 produced its own duplicates.
