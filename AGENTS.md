@@ -7239,7 +7239,14 @@ This section is the handoff. A new session should read this before touching
 `data/content/gk/`. The table below is kept current; the rules and the open
 items were written during batches 175 to 211 and still apply.
 
-### Where the audit stands
+### The working rule for one file, one batch
+
+The full procedure lives in **`audit/ONE-FILE-ONE-BATCH.md`**: the five phases, the 30-question chunk protocol, the content
+conditions, the source conditions, the ten gates that define done, the blind re-audit, the duplicate scan, the artifact
+names, the push sequence and the stop conditions. Read it before opening a file; it is the checklist and the memory of
+every mistake that cost a session.
+
+## Where the audit stands
 
 | | |
 |---|---|
