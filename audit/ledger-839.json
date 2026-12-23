@@ -31,7 +31,7 @@
   "removal": "272->272 questions, 1088->1088 options",
   "parity": "every stem, option and explanation change carries Assamese; the fact library was written in both languages",
   "verified_rows": 272,
-  "verified_quotes": 229,
+  "verified_quotes": 245,
   "keys_changed": [
    49
   ],
@@ -167,6 +167,7 @@
   "Verification pass after the owner's challenge: 125 -> 173 of 272 items now carry a Wikipedia quote that reproduces; the remaining 99 are listed in audit/unverified-839.json for the next pass (their answers are descriptive phrases such as 'agriculture and the seasons', for which no page prints the key verbatim, so each needs a hand-picked sentence rather than a keyword window).",
   "Second verification pass: keyword windows added, so 197 of 272 items now carry a Wikipedia passage that reproduces under verify_quotes (0 MISS). The remaining 75 are in audit/unverified-839.json; they need either a page that does not yet exist in the cache or a replacement question, and they are the next action.",
   "Third verification pass: 30 Assamese-wiki pages fetched (Biyanam, Putala nach, Bhramyaman, Nao khel, Sualkuchi, Kherai, Rongker, Jhumur, utensil and ornament names). 200 of 272 items now carry a reproducing quote. The last 72 are hand-picked-sentence work and are listed by number in audit/unverified-839.json.",
-  "Automated verification in one run: page-key match, then keyword windows, then sentence-level matching over 82 fetched pages. 229 of 272 items now carry a quote that reproduces (0 MISS). The last 43 are listed in audit/unverified-839.json; they are the items whose answer is a description or whose subject has no article, and each needs a hand-written sentence or a replacement question."
+  "Automated verification in one run: page-key match, then keyword windows, then sentence-level matching over 82 fetched pages. 229 of 272 items now carry a quote that reproduces (0 MISS). The last 43 are listed in audit/unverified-839.json; they are the items whose answer is a description or whose subject has no article, and each needs a hand-written sentence or a replacement question.",
+  "Anchor pass: 245 of 272 items carry a reproducing quote (0 MISS). Page cache now lives in .wp-cache.json inside the repo, because /tmp is wiped between sessions. 27 remain, listed in audit/unverified-839.json."
  ]
 }
