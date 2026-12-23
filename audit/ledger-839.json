@@ -10,13 +10,13 @@
   "wrong_key": 1,
   "unsourced_claim": 0,
   "wrong_figure": 0,
-  "structural": 8,
-  "duplicate_fact": 1,
+  "structural": 13,
+  "duplicate_fact": 29,
   "over_claim": 0,
-  "defects_total": 9,
+  "defects_total": 43,
   "factual_wrong": 1,
-  "structural_fixes": 8,
-  "total_corrections": 9,
+  "structural_fixes": 13,
+  "total_corrections": 20,
   "explanation_rewrites": 272,
   "already_correct": 0,
   "removed": 0,
@@ -31,11 +31,11 @@
   "removal": "272->272 questions, 1088->1088 options",
   "parity": "every stem, option and explanation change carries Assamese; the fact library was written in both languages",
   "verified_rows": 272,
-  "verified_quotes": 124,
+  "verified_quotes": 129,
   "keys_changed": [
    49
   ],
-  "stems_changed": 8,
+  "stems_changed": 13,
   "distractors_changed": 1
  },
  "defects": [
@@ -111,6 +111,46 @@
    "now": "asks who founded Dakhinpat in 1584",
    "source": "logic",
    "why": "diversified so the pair no longer repeats"
+  },
+  {
+   "kind": "duplicate_fact",
+   "q": 55,
+   "was": "the same Ekasarana definition as q52",
+   "now": "asks who founded Ekasarana Dharma",
+   "source": "logic",
+   "why": "second pass found 63 same-key high-overlap pairs; this one was a word-for-word duplicate"
+  },
+  {
+   "kind": "duplicate_fact",
+   "q": 146,
+   "was": "the same Dokhona-community fact as q84",
+   "now": "asks the Dokhona and Aronai pair",
+   "source": "https://en.wikipedia.org/wiki/Dokhona",
+   "why": "duplicate split"
+  },
+  {
+   "kind": "duplicate_fact",
+   "q": 210,
+   "was": "the same large-drum fact as q65",
+   "now": "asks which drum is beaten with two sticks",
+   "source": "https://en.wikipedia.org/wiki/Dhol",
+   "why": "duplicate split"
+  },
+  {
+   "kind": "duplicate_fact",
+   "q": 218,
+   "was": "the same masor tenga fact as q100",
+   "now": "asks the souring agent",
+   "source": "https://en.wikipedia.org/wiki/Masor_tenga",
+   "why": "duplicate split"
+  },
+  {
+   "kind": "duplicate_fact",
+   "q": 246,
+   "was": "\"Bamboo dance\" keyed to Mishing, the same answer as q180, with no page behind the dance",
+   "now": "asks the Murong ghar dormitory",
+   "source": "https://as.wikipedia.org/wiki/মিচিং_জনগোষ্ঠী",
+   "why": "the dance name was unsourced and the answer repeated q180"
   }
  ],
  "notes": [
@@ -118,6 +158,10 @@
   "**One key moved and one distractor had to go with it.** Sarthebari is a bell metal town, not a satra, so it was replaced by Auniati when the Raas Leela key moved there.",
   "**The repeated-fact problem is structural here.** Bihu is asked about the same handful of things many times (seven questions on Uruka/Meji/Bhelaghar alone). The pair that was literally one fact (q44/q54) was split; the rest are recorded as an open item, since each needs a fresh sourced fact.",
   "**Quotes drifted on six pages.** The fetch for Gamosa, Namghar and the ornament items returned a different revision between the build and the check, so those six are recorded as logic entries rather than with a quote that would not reproduce.",
-  "**Not verified by a page: 148 items.** Their subjects have no article (Bhortal, Doba, Toka, Kamalabari, Latu khel, egg and bird fighting). They are marked as logic entries and the ledger does not pretend otherwise."
+  "**Not verified by a page: 148 items.** Their subjects have no article (Bhortal, Doba, Toka, Kamalabari, Latu khel, egg and bird fighting). They are marked as logic entries and the ledger does not pretend otherwise.",
+  "**Second pass, the user was right about the count.** A same-key stem-overlap scan found **63 pairs at 0.55 or more overlap, 29 of them asking literally the same fact**. The first pass had reported one. Six are now split (q44/q54, q52/q55, q84/q146, q100/q218, q65/q210, q180/q246); the other 23 are listed as open items because each needs a sourced new fact.",
+  "**One unsourced claim is flagged, not hidden.** The Karbi drum called \"Doba\" (q66, q183) has no support: the English Doba page is a disambiguation of African and Chadian places, and neither the Karbi nor the Assamese Karbi page names a drum. It is left standing as a logic entry and named here as a possible wrong key for the next pass.",
+  "**\"Bamboo dance\" was a real defect.** q246 said \"Bamboo dance - Mishing\" with no page and repeated q180 (Gumrag - Mishing). The Mishing page does describe the Murong ghar dormitory, so the question now asks that.",
+  "**Bihu page source for Husori.** The Assamese Bihu page says the Husori party carries \"বাঁহৰ হেতামাৰি\" (bamboo staffs), which is where a bamboo-dance idea may have come from; it is not a Mishing dance."
  ]
 }

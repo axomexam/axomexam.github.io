@@ -16561,10 +16561,10 @@ Run it before a handoff and after any batch that touches a file already audited.
 | Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260, assam-national-parks 277, assam-natural-resources 228, brahmaputra-barak 281, assam-folk-culture 272 |
 | exam-mock-sets audited | dhs-dme set-1, set-2, set-3 (100 each) |
 | Ledgers | 843 files, audit/ledger-808 to audit/ledger-839 |
-| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks, 12 in assam-natural-resources, 23 in brahmaputra-barak, 1 in assam-folk-culture |
+| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks, 12 in assam-natural-resources, 23 in brahmaputra-barak, 1 in assam-folk-culture (plus 29 duplicate facts found on the second pass) |
 | Answer positions | all ten files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
 | Since the last push | 50 wrong answers of the 100 needed (`python3 audit/progress.py`) |
-| Totals (progress.py) | 60,374 scanned, 1,581 wrong answers, 8,812 structural, 41,408 explanations |
+| Totals (progress.py) | 60,374 scanned, 1,581 wrong answers, 8,817 structural, 41,408 explanations |
 | Next file | whatever `python3 audit/coverage.py --next` prints |
 | Last push | PR #134, squash `d3af14c2`, batches 808-833, merged 22 Dec 2026 |
 
@@ -16677,3 +16677,9 @@ revision between build and check, so they were demoted to logic entries rather t
 for the next auditor. And **the repeated-fact problem is structural**: this file asks what Uruka, Meji and Bhelaghar are seven
 times over. One literal duplicate pair (q44/q54) was split; the rest is written down as an open item, because inventing new
 facts to fill a template is how duplicates get made.
+
+**The second pass is the lesson.** Asked whether more was wrong, a stem-overlap scan found **63 same-key pairs and 29 literal
+duplicates** where the first pass had reported one. The first pass had read the questions one by one and judged each key; it
+never compared questions with each other, so a template that asks the same thing twice looked fine 272 times. Six were split,
+23 are open, and the Karbi drum "Doba" is named in the ledger as a possible wrong key with no page behind it. **Run the
+duplicate scan before you declare a file clean — per-question reading cannot see a repeated question.**
