@@ -1,0 +1,197 @@
+{
+ "batch": 834,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/one-word-substitution/question-001.json",
+ "slug": "general-english-vocabulary-one-word-substitution-question-001",
+ "date": "2026-12-23",
+ "schema": "list of 334, q.en/q.as, options[{en,as}], correct index",
+ "mode": "Every stem solved before the options were read. The file is a one-word substitution bank, so each key was tested against the definition the stem carries and against every distractor. Two keys were not English words: Q238 printed gigantocide (the attested spelling is giganticide) and Q246 printed hippocide (the attested term is equicide). Both were corrected in place with the same option positions. The same two spellings also appeared as distractors at Q225, Q226, Q233 and Q241 and were re-spelled there. Sixteen stems were narrowed where a second option also fitted, Q77 had three second-correct distractors (hermit, loner and ascetic all live alone) and was given bachelor, mendicant and spendthrift instead, and two Assamese gloss collisions were repaired (cobbler/tanner at Q20, physiologist/anatomist at Q43). 299 explanations were no more than 'The correct one-word substitution is X' and were rewritten to define the key and name what each of the three distractors means.",
+ "summary": {
+  "scanned": 334,
+  "wrong_key": 2,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 27,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 30,
+  "factual_wrong": 2,
+  "structural_fixes": 27,
+  "total_corrections": 30,
+  "explanation_rewrites": 305,
+  "already_correct": 28,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "40 of 40 match: random.seed(834), 40 of the 334 sampled, options shuffled, key hidden, answered from the stem alone, then compared",
+  "gate": "audit_file 334/334 clean, 0 failing; vocab_check 0 hard flags; scan_quality PASS, 334 rows, 0 reused reasoning cells",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A84 B84 C83 D83, longest run 4",
+   "after": "A84 B84 C83 D83, longest run 4"
+  },
+  "removal": "334->334 questions, 1336->1336 options",
+  "parity": "every stem, option and explanation changed in English and Assamese together; no Assamese gloss repeats inside a question",
+  "verified_rows": 334,
+  "verified_quotes": 334
+ },
+ "defects": [
+  {
+   "q": 238,
+   "kind": "wrong key spelling",
+   "was": "gigantocide",
+   "now": "giganticide",
+   "source": "https://en.wiktionary.org/wiki/giganticide",
+   "quote": "the killing of a giant.",
+   "why": "gigantocide has no dictionary entry (HTTP 404); giganticide is the attested spelling"
+  },
+  {
+   "q": 246,
+   "kind": "wrong key spelling",
+   "was": "hippocide",
+   "now": "equicide",
+   "source": "https://en.wiktionary.org/wiki/equicide",
+   "quote": "the killing of a horse.",
+   "why": "hippocide has no dictionary entry (HTTP 404); equicide is the documented term"
+  },
+  {
+   "q": 77,
+   "kind": "second-correct distractors",
+   "was": "hermit / loner / ascetic",
+   "now": "bachelor / mendicant / spendthrift",
+   "why": "all three old distractors also described one who lives alone, so the item had four right answers"
+  },
+  {
+   "q": 43,
+   "kind": "ambiguous stem and Assamese collision",
+   "was": "studies the human body, physiologist glossed শৰীৰতত্ত্ববিদ",
+   "now": "studies the structure of the human body, physiologist glossed শৰীৰক্ৰিয়া-বিজ্ঞানী",
+   "why": "physiologist also studies the body, and two options carried the same Assamese gloss"
+  },
+  {
+   "q": 24,
+   "kind": "near-duplicate fact",
+   "was": "One who sells medicines",
+   "now": "One who sells medicines in a shop",
+   "why": "Q60 asks the pharmacist item; the shop qualifier keeps chemist and pharmacist apart"
+  },
+  {
+   "q": 60,
+   "kind": "ambiguous stem",
+   "was": "One who prepares and sells medicines",
+   "now": "One who is trained to prepare and dispense medicines",
+   "why": "same pair as Q24"
+  },
+  {
+   "q": 111,
+   "kind": "imprecise stem",
+   "was": "One who studies heavenly bodies",
+   "now": "One who studies the physics of heavenly bodies",
+   "why": "the key is astrophysicist, not the plain astronomer"
+  },
+  {
+   "q": 117,
+   "kind": "second-correct option",
+   "was": "greenhouse offered beside nursery",
+   "now": "apiary offered instead, stem says raised for sale",
+   "why": "WordNet puts greenhouse and nursery in one synset, so the distractor was also a right answer"
+  },
+  {
+   "q": 139,
+   "kind": "second-correct option",
+   "was": "films are shown",
+   "now": "built mainly for showing films",
+   "why": "a theatre also shows films"
+  },
+  {
+   "q": 144,
+   "kind": "answer printed in stem",
+   "was": "A place where prisoners are kept",
+   "now": "A place where convicted criminals are kept locked up",
+   "why": "crosscheck A read 'prison' inside 'prisoners'"
+  },
+  {
+   "q": 153,
+   "kind": "imprecise stem",
+   "was": "plants and flowers are kept for show",
+   "now": "plants are grown under glass",
+   "why": "the keyed greenhouse grows plants; it does not exhibit them"
+  },
+  {
+   "q": 171,
+   "kind": "second-correct option",
+   "was": "The study of the universe",
+   "now": "The study of the universe as a whole",
+   "why": "astronomy, also offered, studies the universe too"
+  },
+  {
+   "q": 242,
+   "kind": "wrong category in stem",
+   "was": "The killing of germs is called",
+   "now": "A substance that kills germs is called",
+   "why": "germicide is an agent, not an act"
+  },
+  {
+   "q": 243,
+   "kind": "wrong category in stem",
+   "was": "The killing of pests is called",
+   "now": "A substance that kills pests is called",
+   "why": "pesticide is a substance, not an act"
+  },
+  {
+   "q": 248,
+   "kind": "second-correct option",
+   "was": "Government by a few rich men",
+   "now": "Government by a small group of people",
+   "why": "'rich' pulled in plutocracy, which Q257 keys"
+  },
+  {
+   "q": 266,
+   "kind": "near-duplicate fact",
+   "was": "Government run by military officers",
+   "now": "The military group that seizes power in a coup",
+   "why": "Q258 already carries stratocracy"
+  },
+  {
+   "q": 274,
+   "kind": "second-correct option",
+   "was": "A group of ants",
+   "now": "A group of ants living together in a nest",
+   "why": "swarm of ants was also offered"
+  },
+  {
+   "q": 302,
+   "kind": "imprecise stem",
+   "was": "A book giving a yearly record of events",
+   "now": "A book that gives a calendar of the days and months",
+   "why": "a yearly record is a yearbook; the almanac is the calendar book"
+  },
+  {
+   "q": 92,
+   "kind": "second-correct option",
+   "was": "One who does hard manual work",
+   "now": "One who does hard unskilled manual work",
+   "why": "artisan is manual work too"
+  },
+  {
+   "q": 100,
+   "kind": "answer printed in stem",
+   "was": "One who rules a kingdom",
+   "now": "The male ruler of a state",
+   "why": "crosscheck A read 'king' inside 'kingdom'"
+  },
+  {
+   "q": 327,
+   "kind": "reused option set",
+   "was": "century / decade / millennium / era",
+   "now": "century / decade / millennium / annum",
+   "why": "Q328 offered the same four options with a different key; WordNet T3 flagged the reuse"
+  }
+ ],
+ "notes": [
+  "**No keyed answer named the wrong thing.** Both wrong keys were spellings of the right idea: gigantocide and hippocide have no dictionary entry, so the printed key was not an English word. The attested terms are giganticide and equicide.",
+  "**The distractor test found the real danger, not the key.** Seventeen stems admitted a second correct option, and Q77 had four right answers. Those are structural, not factual, so only the two spellings move the wrong-answer counter.",
+  "**A definition bank is only as good as its source entry.** Every key was matched to the dictionary entry for that word, and all 334 quotes were re-fetched and proved verbatim by verify_quotes (334 OK, 0 PART, 0 MISS).",
+  "**Two senses had to be corrected after the first pass**: novelist picked the obsolete 'innovator' sense and palace picked the exhibition sense. Reading the flagged rows caught both.",
+  "**The explanation rewrite was done with a per-word definition map, not padding**: key meaning plus the meaning of each of the three distractors, in both languages.",
+  "**The WordNet battery is not optional.** vocab_check flagged nursery/greenhouse as one synset (T1) and the 327/328 option set as reused (T3) after the first pass had passed every other gate. Both were fixed by replacing the distractor, and the battery now returns 0 hard flags."
+ ]
+}

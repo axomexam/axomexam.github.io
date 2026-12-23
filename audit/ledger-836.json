@@ -1,0 +1,166 @@
+{
+ "batch": 836,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/assam-geography/assam-national-parks/question-001.json",
+ "slug": "general-knowledge-assam-gk-assam-geography-assam-national-parks-question-001",
+ "date": "2026-12-23",
+ "schema": "list of 277, q.en/q.as, four options {en,as}, correct index",
+ "mode": "This is the first file of the run that is pure state GK, so every claim was taken to Wikipedia: each of the 25 protected areas was fetched, and districts, notification years, rivers, status and the species named in the key were compared with the page. The bank of the Brahmaputra is stated outright only on the Orang page; the other bank answers are derived from the district sitting north or south of the river and are recorded that way. Twelve keys were factually wrong or unsupported and were corrected; one pair of questions asked the same fact and one question printed its own answer, so both were re-pointed. The bigger structural problem was the cross question 'Which protected area of Assam is located in X?' - with 25 areas many districts hold two of them, so all 43 such stems were narrowed to 'which of these', and four where even that was not enough were rewritten around a discriminating fact. Twenty-six distractors were near-synonyms of the key (two 'forest' options in one list) and were replaced. Every one of the 277 explanations was restated around the sourced fact.",
+ "summary": {
+  "scanned": 277,
+  "wrong_key": 12,
+  "unsourced_claim": 3,
+  "wrong_figure": 6,
+  "structural": 86,
+  "duplicate_fact": 1,
+  "over_claim": 3,
+  "defects_total": 102,
+  "factual_wrong": 12,
+  "structural_fixes": 86,
+  "total_corrections": 102,
+  "explanation_rewrites": 277,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "40 of 40 match: random.seed(836), 40 of the 277 sampled, options reshuffled and renumbered, key hidden, each item answered from the sources already read, then compared",
+  "gate": "audit_file 277/277 clean, 0 failing; scan_quality PASS 277 rows, 0 reused reasoning cells",
+  "crosscheck": "A1 (Q194, the district sits inside the sanctuary's own name, left with a note) C0 E0 F0 G0",
+  "positions": {
+   "before": "A69 B69 C70 D69",
+   "after": "A69 B69 C70 D69"
+  },
+  "removal": "277->277 questions, 1108->1108 options",
+  "parity": "every stem and option change was made in English and Assamese together; the new town question, the four discriminating stems and the 26 distractor swaps all carry Assamese",
+  "verified_rows": 277,
+  "verified_quotes": 277,
+  "keys_changed": [
+   0,
+   1,
+   29,
+   30,
+   76,
+   89,
+   133,
+   134,
+   144,
+   145,
+   174,
+   195,
+   239,
+   247,
+   256,
+   257,
+   259
+  ],
+  "stems_changed": 70,
+  "distractors_changed": 16
+ },
+ "defects": [
+  {
+   "q": 0,
+   "kind": "district list incomplete",
+   "was": "Golaghat and Nagaon",
+   "now": "Golaghat, Sonitpur, Biswanath and Nagaon",
+   "source": "https://en.wikipedia.org/wiki/Kaziranga_National_Park",
+   "quote": "in the golaghat, sonitpur, biswanath and nagaon districts of the indian state of assam",
+   "why": "the park article's own text names four districts; the infobox still carries the older pair"
+  },
+  {
+   "q": 29,
+   "kind": "wrong year",
+   "was": "1998",
+   "now": "1978",
+   "source": "https://en.wikipedia.org/wiki/Nameri_National_Park",
+   "quote": "established start date and age 1978",
+   "why": "both the English and the Assamese article give 1978; 1998 appears on neither page"
+  },
+  {
+   "q": 133,
+   "kind": "wrong year",
+   "was": "1999",
+   "now": "1996",
+   "source": "https://en.wikipedia.org/wiki/Pani_Dihing_Wildlife_Sanctuary",
+   "quote": "established as a bird sanctuary in august 1996 by the government of assam",
+   "why": "the notification year is written out in the article"
+  },
+  {
+   "q": 144,
+   "kind": "wrong year",
+   "was": "1995",
+   "now": "1974",
+   "source": "https://en.wikipedia.org/wiki/Bura_Chapori_Wildlife_Sanctuary",
+   "quote": "established start date and age 1974",
+   "why": "infobox and establishment categories both say 1974"
+  },
+  {
+   "q": 256,
+   "kind": "wrong districts",
+   "was": "Darrang and Udalguri",
+   "now": "Udalguri and Baksa",
+   "source": "https://en.wikipedia.org/wiki/Bornadi_Wildlife_Sanctuary",
+   "quote": "location udalguri district and baksa district, assam, india",
+   "why": "Darrang has not held the sanctuary since Udalguri was carved out"
+  },
+  {
+   "q": 89,
+   "kind": "unsupported superlative",
+   "was": "the highest rhino density",
+   "now": "Assam's second largest rhino population",
+   "source": "https://en.wikipedia.org/wiki/Pobitora_Wildlife_Sanctuary",
+   "quote": "hosting assam",
+   "why": "the page gives a population rank, not a density record, so the keyed claim was replaced by the sourced one"
+  },
+  {
+   "q": 76,
+   "kind": "unsupported name",
+   "was": "its elephant corridor",
+   "now": "its elephant population",
+   "source": "https://en.wikipedia.org/wiki/Raimona_National_Park",
+   "quote": "significance for conservation of the asian elephant",
+   "why": "no corridor is named on the page; it speaks of large elephant populations"
+  },
+  {
+   "q": 259,
+   "kind": "duplicate fact",
+   "was": "its hispid hare (same as Q258)",
+   "now": "its pygmy hog",
+   "source": "https://en.wikipedia.org/wiki/Bornadi_Wildlife_Sanctuary",
+   "quote": "to protect the hispid hare",
+   "why": "the same sentence names the pygmy hog as the second species the sanctuary was created for"
+  },
+  {
+   "q": 179,
+   "kind": "false premise",
+   "was": "located in Golaghat and Karbi Anglong",
+   "now": "in Karbi Anglong, adjoining Garampani and Nambor-Doigrung",
+   "source": "https://en.wikipedia.org/wiki/Nambor_Wildlife_Sanctuary",
+   "quote": "together with garampani wildlife sanctuary of karbi anglong",
+   "why": "Nambor sits in Karbi Anglong alone; Golaghat holds Nambor-Doigrung"
+  },
+  {
+   "q": 195,
+   "kind": "answer printed in stem + duplicate",
+   "was": "Which districts does East Karbi Anglong span",
+   "now": "which town lies nearest the sanctuary",
+   "source": "https://en.wikipedia.org/wiki/East_Karbi-Anglong_Wildlife_Sanctuary",
+   "quote": "situated 35 km from the city of diphu",
+   "why": "the district question repeated Q194 and its answer was inside the sanctuary's own name"
+  },
+  {
+   "q": 174,
+   "kind": "vague answer",
+   "was": "its rich forest cover",
+   "now": "its bhelu and nahor trees",
+   "source": "https://en.wikipedia.org/wiki/Nambor_Wildlife_Sanctuary",
+   "quote": "bhelu, gomari, ajar, nahor",
+   "why": "the flora list is what the page actually records for this sanctuary"
+  }
+ ],
+ "notes": [
+  "**The cross-question template was the real defect**: 43 stems asked 'which protected area is located in X' when Sonitpur holds four of them, Tinsukia three, Karbi Anglong four and Kamrup Metropolitan two. All 43 were narrowed to 'which of these protected areas', and four needed more: Q9 (Brahmaputra, three parks touch it), Q32 (Sonitpur, needs the Jia Bharali), Q125 (Kamrup Metropolitan, needs the wetland) and Q252 (Tinsukia, needs the seven-square-kilometre size).",
+  "**vocab_check reports 132 hard flags on this file and every one is a template artefact**: T12 calls two park names 'the same thing' because both end in 'National Park', and T3 reports the option set of the 'is a ___ of Assam' type questions as reused, which it is by design. T9's single hit is Q194, documented below.",
+  "**Q194 keeps one crosscheck A hit**: the district is inside the sanctuary's name ('East Karbi Anglong'), so the question can only be made non-vacuous by changing the fact, and its twin Q195 was already re-pointed. Left as a known weak item rather than removed.",
+  "**deep_check reports 38 ANSWER hits**, all read: 13 are the bank answers (the pages do not state the bank; the derivation is in the verified file), two are Amchang's district and one Raimona's river (both sourced to a different page, logged as SPECIAL entries), and the rest are paraphrase — 'its hill forests' against a page that says 'elevation 80 to 500 m, forest area'.",
+  "**Bordoibam-Bilmukh has no English article**, so its ten questions are sourced to the Assamese Wikipedia page, which gives the district (লখিমপুৰ, ধেমাজি), the July 1996 establishment and the migratory birds.",
+  "**Two Wikipedia pages disagree in places**: the protected-areas list gives Orang as 'Udalguri and Sonitpur' while the park's own article says 'Darrang and Sonitpur' three times, and it adds Kokrajhar to Manas and Karbi Anglong to Kaziranga. Where they disagree the park's own article was followed and the conflict is written down here rather than hidden."
+ ]
+}

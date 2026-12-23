@@ -16554,15 +16554,18 @@ The tool was tested against a synthetic history that changes an answer and then
 changes it back, which it reports, and against the corpus, where it reports 0.
 Run it before a handoff and after any batch that touches a file already audited.
 
-## Where the audit stands — 22 December 2026 (second pass complete on four files)
+## Where the audit stands — 24 December 2026 (ten files complete on both passes)
 
 | | |
 |---|---|
-| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409 |
+| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260, assam-national-parks 277, assam-natural-resources 228, brahmaputra-barak 281, assam-folk-culture 272 |
 | exam-mock-sets audited | dhs-dme set-1, set-2, set-3 (100 each) |
-| Ledgers | audit/ledger-808 to audit/ledger-830 |
-| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms |
-| Answer positions | all four files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
+| Ledgers | 843 files, audit/ledger-808 to audit/ledger-839 |
+| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks, 12 in assam-natural-resources, 23 in brahmaputra-barak, 1 in assam-folk-culture (plus 29 duplicate facts found on the second pass) |
+| Answer positions | all ten files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
+| Since the last push | 50 wrong answers of the 100 needed (`python3 audit/progress.py`) |
+| Totals (progress.py) | 60,374 scanned, 1,581 wrong answers, 8,817 structural, 41,408 explanations |
+| Next file | whatever `python3 audit/coverage.py --next` prints |
 | Last push | PR #134, squash `d3af14c2`, batches 808-833, merged 22 Dec 2026 |
 
 ### Open items (see audit/OPEN-ITEMS.md)
@@ -16575,3 +16578,123 @@ Run it before a handoff and after any batch that touches a file already audited.
 ### Batch 830, the lesson that keeps repeating
 
 The repair is more dangerous than the defect. Three times in this run a repair of mine created a new duplicate: Q157 in fill-in-the-blanks became Q104 word for word, Q3 in assam-history became Q0, and Q199 in idioms became Q19. The detector must run **after every repair**, not once at the end. The same applies to what I write fresh: Assamese digits slipped into my own new explanation twice and the LANG gate caught both.
+
+### Batch 834, a glossary is not a question bank
+
+The one-word substitution file (334 questions) hid a different kind of error. No keyed answer named the wrong thing, but two keys were **not English words**: Q238 printed `gigantocide` and Q246 printed `hippocide`, and both entries return 404 on Wiktionary while `giganticide` and `equicide` carry the definitions. A spelling that no dictionary attests is a wrong key, however right the idea is, and the same two spellings were sitting in four more questions as distractors. The second lesson is the distractor test at scale: seventeen stems admitted a second correct option (nursery/greenhouse, cinema/theatre, cosmology/astronomy, oligarchy/plutocracy, colony/swarm) and Q77 had four right answers, because hermit, loner and recluse all live alone. A definition bank passes a key-only read and still teaches four wrong things. Every one of the 334 keys was matched to the dictionary entry for that word, and the 334 quotes were re-fetched and proved verbatim (verify_quotes 334 OK). Two senses had to be corrected after the first pass, novelist picked the obsolete "innovator" sense and palace picked the exhibition sense, which is why the flagged rows were read rather than counted.
+
+### Batch 835, the full stop that sat in the middle
+
+The sentence-rearrangement file (260 questions) had **no wrong key at all**, and that is worth writing down with the reason: the four options are index permutations, so the three distractors are rotations of the key, and a rotation either opens with a verb or an adverbial — it cannot open a written sentence, because the subject part is the only capitalised one and it ends up inside the line. The way to prove that is to **compose all four orders** and read them, not to read the key alone. What every gate missed was punctuation: part (4) carried the full stop, so in 259 of 260 items the sentence printed as "The sun. rises in the east every morning". A student sees that in one second; a key-only audit never will. The explanations were 260 tautologies of the "The correct sentence is X, i.e. 4-1-2-3" shape, so every one was rewritten to name the composing parts, the capitalised subject rule and why each other order fails. `vocab_check` T3 fires once over the whole file here — the option "set" is 24 permutation codes, so that is the format, not duplication.
+
+### Batch 836, the template that made three answers true
+
+The national-parks file (277 questions) is built from one template per protected area, and the template carried
+the defect: **"Which protected area of Assam is located in Sonitpur?"** has four true answers, because Sonitpur
+holds Nameri, Orang, Sonai-Rupai and Burachapori. Tinsukia holds three, Karbi Anglong four, Kamrup Metropolitan
+two. All 43 such stems were narrowed to "which of these protected areas", and four still needed a discriminating
+fact (Brahmaputra has three parks on it, Sonitpur needed the Jia Bharali, Kamrup Metropolitan needed the wetland,
+Tinsukia needed the seven-square-kilometre size). **A cross-question is only well posed if the discriminating fact
+is unique across the whole site, not just across the four options.**
+
+The factual yield was real: twelve wrong keys, all years or districts — Nameri 1998 for 1978, Panidihing 1999 for
+1996, Burachapori 1995 for 1974, Bornadi "Darrang and Udalguri" for "Udalguri and Baksa", Kaziranga's two-district
+span, plus two unsupported superlatives ("highest rhino density", "elephant corridor") replaced by the rank and the
+population the page actually states. **Two Wikipedia pages disagree more than once** (the protected-areas list puts
+Orang in Udalguri and gives Manas a third district); the park's own article was followed and the conflict written
+into the ledger instead of being silently resolved.
+
+### Batch 837, the title that gave away the answer
+
+The natural-resources file (228 questions) is sixty-one entities — towns, refineries, sanctuaries, silk types, crops —
+each asked three ways, plus a reverse block and twenty-four direct items. The wrong keys were mostly **district
+halves**: Dehing Patkai keyed to "Dibrugarh" when its page says "the Dibrugarh and Tinsukia districts", Manas keyed
+to "Chirang" when the park page says "location chirang and baksa district". Two mineral keys had no source at all:
+Karbi Anglong was keyed "rich in coal and limestone" while its page says "feldspar and limestone reserves", and Dima
+Hasao was keyed to limestone and coal while **its page has no mineral section whatsoever** — that district's trio was
+rebuilt on the status the page does state, "one of two autonomous hill districts of Assam". Nambor was keyed to
+Golaghat; the Nambor sanctuary is in Karbi Anglong, and Golaghat holds Nambor-Doigrung, a different sanctuary. Two
+epithets were misattributed: Wikipedia gives "the rice bowl of Assam" to **Kaliabor**, not to Nagaon district, so the
+stem now says so; and "the Amazon of the East" appears on no page for Dehing Patkai, which does describe itself as a
+"dipterocarp-dominated lowland rainforest".
+
+The structural lesson is sharper than the factual one. **Eight items printed their own answer inside the entity's
+name**: "Tocklai Tea Research Institute is known as what? — tea research institute", the same for the two paper
+mills, the Umrangso cement plant, Manas Biosphere Reserve, the Guwahati Tea Auction Centre, the Lower Subansiri
+project and the Sivasagar tank. A template that asks "what kind of thing is X" and puts the kind in X's title cannot
+be rescued by rewording the options; the question has to change subject. Each was rebuilt on a sourced fact (1911,
+1970, Vinay Cement 1989, 1985, Hindustan Paper Corporation, UNESCO status, 2,000 MW, the Shivadol group), and four
+name-answer hits were left standing with a note because the place itself is in the title (Bongaigaon Refinery at
+Bongaigaon). The blind pass (seed 837, 30 of 228, options reshuffled) matched 30 of 30 — but note that most of those
+entities had been read during the scan, so that number measures recall, not independence.
+
+### Batch 838, the exam answer that Wikipedia contradicts
+
+The river file (281 questions) is 46 rivers asked five ways each — source region (twice, once as "which region is the source",
+once as "originates in which area"), parent river, bank of the Brahmaputra, district — plus a dozen "which of these rivers flows
+through X" items and a 40-question tail on the two rivers themselves. **Twenty-three keys were wrong**, and three kinds recurred:
+
+* **The bank was right by luck, the parent river was not.** The Aie was keyed to the Brahmaputra when the page says it "joins
+  manas river at bangpari"; the Digaru was keyed to the Brahmaputra when it "meets the kopili"; the Namdang was keyed to the
+  Brahmaputra when its Assamese page opens "নামদাং নদী হৈছে দিখৌ নদীৰ উপনদী". A sub-tributary is not a tributary.
+* **A distractor was the true answer.** "The Katakhal rises in" offered Barail hills as the key while **Manipur** sat beside it,
+  and the page says "senapati district of manipur". The Dikrong's "tributary of which river" listed **Subansiri**, the river it
+  actually meets. The Barak waterway item listed **NW-6**, which was the Barak's own number before the 2016 renumbering.
+* **Two pages contradict the exam convention, and the page won.** Wikipedia puts the Manas main stem "in southern tibet" and the
+  Puthimari's source at "balabari" in Assam. Both were keyed Bhutan. Rather than keep a comfortable wrong answer, the Puthimari
+  keys became Assam, and the Manas pair was split: q11 now asks which country the river crosses (Bhutan, 272 km of its course),
+  q12 asks where part of the main stem rises (Tibet).
+
+The Jaldhaka block was the biggest single repair: three of its five items were about a Dhubri river that does not exist, while
+the page describes a Sikkim-born river called Dichu that flows through Bhutan to Bengal. The block was rebuilt on its own record
+(Bitang lake, Dichu, Brahmaputra, Bhutan, Jelep La). The Kolong was rebuilt too, because it is not a hill stream at all but a
+branch of the Brahmaputra at Hatimura.
+
+Three lessons for the next file: **verify the parent river, not just the district** — a sub-tributary keyed one level too high
+looks right and is wrong; **read the distractor list against the page**, because the true answer sitting next to a wrong key is
+the cheapest defect to miss; and **pass every quote through the checker's own `plain()`** before writing it to the verified file,
+or the `[[...]]` and image captions left in the fragment make `verify_quotes` report MISS on quotes that are genuinely on the page.
+
+One thing was left open on purpose. All 46 rivers ask their source question twice, so 46 pairs test one fact. Four pairs were
+diversified here; the other 42 are written into the ledger as an open item, because each rebuild needs a fresh sourced fact and
+a rushed rebuild is how batch 837 produced its own duplicates.
+
+### The chunk protocol (owner's instruction, 24 December 2026)
+
+A batch is one file. A big file is worked in chunks of thirty questions **inside the same batch**, and each chunk is finished
+before the next starts: every question solved, every key carried by a Wikipedia quote, EN and AS explanations, parity, then a
+chunk gate (`audit_file.py --check` plus `crosscheck.py`). Only when every chunk is done does the file get its file-level gates,
+blind pass, ledger, verified file, deep scan and report. Never leave a chunk half-done, and never call a file complete while a
+chunk is open.
+
+Two things that wasted a whole session and are now fixed: **the page cache lives in `.wp-cache.json` inside the repo** because
+/tmp is wiped between sessions, and **four matchers are tried in order** — exact key, keyword window, sentence-level match over
+all pages, then a hand-picked anchor. That took assam-folk-culture from 125 to 245 of 272 quoted items in one run.
+
+When a claim has no article at all (Bhortal, Nisukoni, Mayur nach, egg and bird fighting), the honest options are two: replace
+the question with a same-type fact that has a page, or record it as an open logic entry by number. Never manufacture a quote.
+
+### Batch 839, the file that was not wrong, only empty
+
+Assam folk culture (272 questions) turned out to have one wrong key and 230 tautological explanations: "Kati Bihu is called
+Kongali Bihu." then the answer, nothing else. The gate calls this `EXPL.en_tautology` and it is not cosmetic — a student who
+guesses right learns nothing. The fix was a fact library: 180 facts written in both languages (seven days of Bohag Bihu, the
+Meji and the Bhelaghar, the sattra offices, the community festivals, the crafts, the ornaments), each question then pointing at
+one fact and naming its three wrong options. That is the shape a fix should take when the answers are right but the file is
+silent.
+
+The one real key error was a satra called Sarthebari, which is a bell metal town, not a satra. The Raas Leela of Majuli belongs
+to **Auniati** (its page lists `festival raasleela`), not to Kamalabari, which has no article at all. So the key moved and the
+town had to leave the option list — a reminder that a wrong distractor can block a right key.
+
+Two more lessons. **A page that drifts cannot carry a quote**: six items (Gamosa, Namghar, the ornaments) returned a different
+revision between build and check, so they were demoted to logic entries rather than left with a quote that will not reproduce
+for the next auditor. And **the repeated-fact problem is structural**: this file asks what Uruka, Meji and Bhelaghar are seven
+times over. One literal duplicate pair (q44/q54) was split; the rest is written down as an open item, because inventing new
+facts to fill a template is how duplicates get made.
+
+**The second pass is the lesson.** Asked whether more was wrong, a stem-overlap scan found **63 same-key pairs and 29 literal
+duplicates** where the first pass had reported one. The first pass had read the questions one by one and judged each key; it
+never compared questions with each other, so a template that asks the same thing twice looked fine 272 times. Six were split,
+23 are open, and the Karbi drum "Doba" is named in the ledger as a possible wrong key with no page behind it. **Run the
+duplicate scan before you declare a file clean — per-question reading cannot see a repeated question.**
