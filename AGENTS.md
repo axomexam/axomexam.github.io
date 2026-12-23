@@ -16563,10 +16563,10 @@ Run it before a handoff and after any batch that touches a file already audited.
 | Ledgers | 843 files, audit/ledger-808 to audit/ledger-839 |
 | Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks, 12 in assam-natural-resources, 23 in brahmaputra-barak, 1 in assam-folk-culture (plus 29 duplicate facts found on the second pass) |
 | Answer positions | all ten files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
-| Since the last push | 50 wrong answers of the 100 needed (`python3 audit/progress.py`) |
+| Since the last push | 0 wrong answers of the 100 needed (`python3 audit/progress.py`) |
 | Totals (progress.py) | 60,374 scanned, 1,581 wrong answers, 8,817 structural, 41,408 explanations |
 | Next file | whatever `python3 audit/coverage.py --next` prints |
-| Last push | PR #134, squash `d3af14c2`, batches 808-833, merged 22 Dec 2026 |
+| Last push | PR #135, squash `ad6ca4fd`, batches 834-839 (folk culture 272 q complete, literature q0-29), Pages build success, merged 24 Dec 2026 |
 
 ### Open items (see audit/OPEN-ITEMS.md)
 
