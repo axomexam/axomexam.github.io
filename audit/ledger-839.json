@@ -31,7 +31,7 @@
   "removal": "272->272 questions, 1088->1088 options",
   "parity": "every stem, option and explanation change carries Assamese; the fact library was written in both languages",
   "verified_rows": 272,
-  "verified_quotes": 173,
+  "verified_quotes": 197,
   "keys_changed": [
    49
   ],
@@ -164,6 +164,7 @@
   "**\"Bamboo dance\" was a real defect.** q246 said \"Bamboo dance - Mishing\" with no page and repeated q180 (Gumrag - Mishing). The Mishing page does describe the Murong ghar dormitory, so the question now asks that.",
   "**Bihu page source for Husori.** The Assamese Bihu page says the Husori party carries \"বাঁহৰ হেতামাৰি\" (bamboo staffs), which is where a bamboo-dance idea may have come from; it is not a Mishing dance.",
   "Third pass on the owner's instruction: every remaining duplicate got a same-type question on a new fact, 4 options kept, count still 272. 22 stems rewritten (drum skin, taal metal, mukha mask, Dhopkhel season, Karam month Bhadra, Bwisagu mid-April, Mikir, Rabha foothills, Jonbeel 500 years, Majuli district 2016, Magh season, Kati one-day lamp, Biyanam community, serja bow, khar first course, aloo pitika, Husori floated, taal count, gogona playing, Jhumur at Karam, Bhortal at Barpeta, Ekasarana community). The same-key overlap scan now reports one pair at 0.80 or more, q222/q223, egg fighting and bird fighting, which are two different sports of the same festival.",
-  "Verification pass after the owner's challenge: 125 -> 173 of 272 items now carry a Wikipedia quote that reproduces; the remaining 99 are listed in audit/unverified-839.json for the next pass (their answers are descriptive phrases such as 'agriculture and the seasons', for which no page prints the key verbatim, so each needs a hand-picked sentence rather than a keyword window)."
+  "Verification pass after the owner's challenge: 125 -> 173 of 272 items now carry a Wikipedia quote that reproduces; the remaining 99 are listed in audit/unverified-839.json for the next pass (their answers are descriptive phrases such as 'agriculture and the seasons', for which no page prints the key verbatim, so each needs a hand-picked sentence rather than a keyword window).",
+  "Second verification pass: keyword windows added, so 197 of 272 items now carry a Wikipedia passage that reproduces under verify_quotes (0 MISS). The remaining 75 are in audit/unverified-839.json; they need either a page that does not yet exist in the cache or a replacement question, and they are the next action."
  ]
 }
