@@ -7,7 +7,7 @@ every change, question by question with the old text and the new text, is in
 
 | Batches | Files | Questions | Wrong answers | Structural | Explanations | Stems reworded |
 |---|---|---|---|---|---|---|
-| 715 | 363 | 38003 | 1367 | 7824 | 31073 | 1045 |
+| 838 | 366 | 59056 | 1529 | 8429 | 40086 | 1045 |
 
 | Batch | File | Q | Wrong | Structural | Explanations | Stems |
 |---|---|---|---|---|---|---|
@@ -630,17 +630,17 @@ every change, question by question with the old text and the new text, is in
 | 618 | `question-002.json` | 1 | 1 | 0 | 1 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-002.json` | 1 | 0 | 1 | 1 | 0 |
-| 619 | `question-001.json` | 1 | 0 | 1 | 1 | 0 |
-| 619 | `elementary-mathematics.json` | 1 | 0 | 0 | 0 | 0 |
-| 619 | `question-003.json` | 2 | 0 | 1 | 1 | 0 |
-| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
-| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
-| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 619 | `question-002.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `general-english.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `question-001.json` | 1 | 0 | 1 | 1 | 0 |
+| 619 | `question-003.json` | 2 | 0 | 1 | 1 | 0 |
 | 619 | `logical-reasoning.json` | 1 | 0 | 0 | 0 | 0 |
 | 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
-| 619 | `general-english.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
+| 619 | `question-002.json` | 1 | 0 | 1 | 1 | 0 |
+| 619 | `elementary-mathematics.json` | 1 | 0 | 0 | 0 | 0 |
+| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
+| 619 | `question-003.json` | 2 | 0 | 0 | 0 | 0 |
 | 620 | `question-001.json` | 170 | 13 | 9 | 74 | 0 |
 | 621 | `question-001.json` | 200 | 3 | 7 | 69 | 0 |
 | 622 | `question-001.json` | 200 | 11 | 8 | 117 | 0 |
@@ -726,6 +726,129 @@ every change, question by question with the old text and the new text, is in
 | 702 | `question-001.json` | 60 | 0 | 4 | 60 | 0 |
 | 703 | `question-001.json` | 83 | 0 | 1 | 83 | 0 |
 | 704 | `question-001.json` | 110 | 2 | 10 | 110 | 0 |
+| 705 | `question-001.json` | 26 | 0 | 1 | 26 | 0 |
+| 706 | `question-001.json` | 60 | 0 | 8 | 60 | 0 |
+| 707 | `question-001.json` | 25 | 0 | 12 | 25 | 0 |
+| 708 | `question-001.json` | 390 | 1 | 9 | 390 | 0 |
+| 709 | `question-001.json` | 67 | 0 | 3 | 67 | 0 |
+| 710 | `question-001.json` | 110 | 1 | 5 | 110 | 0 |
+| 711 | `question-001.json` | 101 | 0 | 2 | 101 | 0 |
+| 712 | `question-001.json` | 160 | 4 | 13 | 160 | 0 |
+| 713 | `question-001.json` | 97 | 3 | 2 | 97 | 0 |
+| 714 | `question-001.json` | 200 | 0 | 30 | 81 | 0 |
+| 715 | `question-001.json` | 150 | 0 | 3 | 12 | 0 |
+| 716 | `question-001.json` | 150 | 0 | 23 | 0 | 0 |
+| 717 | `set-1.json` | 100 | 1 | 9 | 88 | 0 |
+| 718 | `set-10.json` | 100 | 1 | 9 | 85 | 0 |
+| 719 | `set-11.json` | 100 | 0 | 23 | 21 | 0 |
+| 720 | `set-12.json` | 100 | 0 | 19 | 19 | 0 |
+| 721 | `set-13.json` | 100 | 0 | 23 | 18 | 0 |
+| 722 | `set-14.json` | 100 | 0 | 21 | 11 | 0 |
+| 723 | `question-001.json` | 13 | 0 | 0 | 13 | 0 |
+| 724 | `set-15.json` | 100 | 0 | 9 | 24 | 0 |
+| 725 | `set-2.json` | 100 | 0 | 11 | 91 | 0 |
+| 726 | `set-3.json` | 100 | 1 | 10 | 89 | 0 |
+| 727 | `set-4.json` | 100 | 0 | 11 | 88 | 0 |
+| 728 | `set-5.json` | 100 | 0 | 8 | 90 | 0 |
+| 729 | `set-6.json` | 100 | 1 | 11 | 88 | 0 |
+| 730 | `set-7.json` | 100 | 0 | 10 | 85 | 0 |
+| 731 | `set-8.json` | 100 | 1 | 11 | 84 | 0 |
+| 732 | `set-9.json` | 100 | 0 | 11 | 80 | 0 |
+| 733 | `question-001.json` | 78 | 0 | 0 | 78 | 0 |
+| 734 | `question-001.json` | 62 | 0 | 7 | 62 | 0 |
+| 735 | `question-001.json` | 66 | 0 | 1 | 66 | 0 |
+| 736 | `question-001.json` | 83 | 2 | 4 | 83 | 0 |
+| 737 | `question-001.json` | 64 | 6 | 0 | 64 | 0 |
+| 738 | `question-001.json` | 129 | 1 | 3 | 129 | 0 |
+| 739 | `question-001.json` | 61 | 0 | 0 | 61 | 0 |
+| 740 | `question-001.json` | 144 | 0 | 0 | 144 | 0 |
+| 741 | `question-001.json` | 164 | 1 | 2 | 164 | 0 |
+| 742 | `question-001.json` | 65 | 1 | 15 | 65 | 0 |
+| 743 | `question-001.json` | 67 | 1 | 5 | 67 | 0 |
+| 744 | `question-001.json` | 67 | 0 | 16 | 67 | 0 |
+| 745 | `question-001.json` | 69 | 1 | 0 | 69 | 0 |
+| 746 | `question-001.json` | 67 | 7 | 7 | 67 | 0 |
+| 747 | `question-001.json` | 65 | 2 | 6 | 65 | 0 |
+| 748 | `question-001.json` | 68 | 0 | 5 | 68 | 0 |
+| 749 | `question-001.json` | 67 | 1 | 6 | 67 | 0 |
+| 750 | `question-001.json` | 62 | 0 | 1 | 62 | 0 |
+| 751 | `question-001.json` | 64 | 0 | 3 | 64 | 0 |
+| 752 | `question-001.json` | 114 | 0 | 5 | 114 | 0 |
+| 754 | `question-001.json` | 81 | 2 | 3 | 81 | 0 |
+| 755 | `question-001.json` | 62 | 0 | 15 | 62 | 0 |
+| 756 | `question-001.json` | 62 | 0 | 16 | 62 | 0 |
+| 757 | `question-001.json` | 80 | 1 | 29 | 80 | 0 |
+| 758 | `question-001.json` | 75 | 3 | 7 | 75 | 0 |
+| 759 | `question-001.json` | 72 | 4 | 1 | 72 | 0 |
+| 760 | `question-001.json` | 325 | 1 | 6 | 325 | 0 |
+| 761 | `question-001.json` | 325 | 7 | 7 | 0 | 0 |
+| 762 | `question-001.json` | 66 | 18 | 2 | 66 | 0 |
+| 763 | `question-001.json` | 62 | 5 | 6 | 62 | 0 |
+| 764 | `question-001.json` | 79 | 29 | 33 | 79 | 0 |
+| 765 | `question-001.json` | 63 | 0 | 2 | 63 | 0 |
+| 766 | `question-001.json` | 438 | 1 | 9 | 295 | 0 |
+| 767 | `question-001.json` | 310 | 19 | 19 | 292 | 0 |
+| 768 | `question-001.json` | 14 | 0 | 0 | 14 | 0 |
+| 769 | `question-001.json` | 15 | 0 | 0 | 15 | 0 |
+| 770 | `question-001.json` | 15 | 0 | 3 | 15 | 0 |
+| 771 | `question-001.json` | 17 | 0 | 0 | 17 | 0 |
+| 772 | `question-001.json` | 17 | 0 | 0 | 17 | 0 |
+| 773 | `question-001.json` | 438 | 6 | 1 | 41 | 0 |
+| 774 | `question-001.json` | 438 | 0 | 0 | 102 | 0 |
+| 775 | `question-001.json` | 438 | 1 | 0 | 0 | 0 |
+| 776 | `question-001.json` | 401 | 2 | 1 | 0 | 0 |
+| 777 | `test-battery-777.json` | 839 | 2 | 0 | 0 | 0 |
+| 778 | `question-001.json` | 401 | 2 | 2 | 0 | 0 |
+| 780 | `question-001.json` | 401 | 1 | 0 | 13 | 0 |
+| 781 | `question-001.json` | 412 | 1 | 1 | 1 | 0 |
+| 783 | `question-001.json` | 401 | 0 | 0 | 401 | 0 |
+| 784 | `question-001.json` | 401 | 0 | 0 | 401 | 0 |
+| 785 | `question-001.json` | 412 | 0 | 0 | 412 | 0 |
+| 786 | `question-001.json` | 401 | 0 | 0 | 401 | 0 |
+| 787 | `question-001.json` | 262 | 6 | 0 | 0 | 0 |
+| 788 | `question-001.json` | 262 | 0 | 0 | 262 | 0 |
+| 789 | `question-001.json` | 344 | 1 | 0 | 344 | 0 |
+| 793 | `question-001.json` | 409 | 1 | 3 | 4 | 0 |
+| 794 | `question-001.json` | 45 | 0 | 0 | 0 | 0 |
+| 795 | `question-001.json` | 45 | 0 | 12 | 8 | 0 |
+| 796 | `question-001.json` | 45 | 0 | 0 | 10 | 0 |
+| 797 | `question-001.json` | 45 | 0 | 0 | 12 | 0 |
+| 798 | `question-001.json` | 45 | 0 | 0 | 12 | 0 |
+| 799 | `question-001.json` | 409 | 0 | 2 | 409 | 0 |
+| 800 | `question-001.json` | 45 | 0 | 1 | 380 | 0 |
+| 801 | `question-001.json` | 45 | 0 | 1 | 25 | 0 |
+| 802 | `question-001.json` | 140 | 0 | 0 | 0 | 0 |
+| 803 | `question-001.json` | 250 | 0 | 1 | 3 | 0 |
+| 804 | `question-001.json` | 380 | 1 | 1 | 2 | 0 |
+| 805 | `question-001.json` | 380 | 5 | 1 | 6 | 0 |
+| 807 | `question-001.json` | 80 | 0 | 0 | 0 | 0 |
+| 808 | `question-001.json` | 140 | 0 | 0 | 0 | 0 |
+| 809 | `question-001.json` | 200 | 0 | 0 | 0 | 0 |
+| 810 | `question-001.json` | 260 | 0 | 0 | 0 | 0 |
+| 811 | `question-001.json` | 320 | 0 | 0 | 0 | 0 |
+| 812 | `question-001.json` | 380 | 0 | 0 | 0 | 0 |
+| 813 | `813.json` | 1015 | 0 | 0 | 0 | 0 |
+| 814 | `question-001.json` | 40 | 1 | 0 | 0 | 0 |
+| 815 | `question-001.json` | 100 | 0 | 0 | 0 | 0 |
+| 816 | `question-001.json` | 162 | 0 | 0 | 0 | 0 |
+| 817 | `question-001.json` | 212 | 2 | 0 | 0 | 0 |
+| 818 | `question-001.json` | 262 | 1 | 0 | 0 | 0 |
+| 819 | `question-001.json` | 50 | 0 | 0 | 0 | 0 |
+| 820 | `question-001.json` | 130 | 0 | 0 | 0 | 0 |
+| 821 | `question-001.json` | 210 | 0 | 0 | 0 | 0 |
+| 822 | `question-001.json` | 344 | 0 | 0 | 0 | 0 |
+| 823 | `question-001.json` | 50 | 0 | 0 | 0 | 0 |
+| 824 | `question-001.json` | 130 | 0 | 0 | 0 | 0 |
+| 825 | `question-001.json` | 210 | 0 | 0 | 0 | 0 |
+| 826 | `question-001.json` | 290 | 0 | 0 | 0 | 0 |
+| 827 | `question-001.json` | 409 | 0 | 0 | 0 | 0 |
+| 828 | `set-1.json` | 100 | 0 | 0 | 0 | 0 |
+| 829 | `set-2.json` | 100 | 0 | 0 | 0 | 0 |
+| 830 | `set-3.json` | 100 | 0 | 0 | 0 | 0 |
+| 831 | `question-001.json` | 18 | 0 | 0 | 18 | 0 |
+| 832 | `question-001.json` | 20 | 0 | 0 | 20 | 0 |
+| 833 | `833.json` | 0 | 0 | 0 | 0 | 0 |
+| 834 | `question-001.json` | 334 | 2 | 27 | 305 | 0 |
 
 ## What was wrong, batch by batch
 
@@ -2290,6 +2413,190 @@ _no note recorded_
 _no note recorded_
 
 **Batch 704 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 708 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 710 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 712 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 713 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 717 — `set-1.json`**
+
+_no note recorded_
+
+**Batch 718 — `set-10.json`**
+
+_no note recorded_
+
+**Batch 726 — `set-3.json`**
+
+_no note recorded_
+
+**Batch 729 — `set-6.json`**
+
+_no note recorded_
+
+**Batch 731 — `set-8.json`**
+
+_no note recorded_
+
+**Batch 736 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 737 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 738 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 741 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 742 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 743 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 745 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 746 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 747 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 749 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 754 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 757 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 758 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 759 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 760 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 761 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 762 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 763 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 764 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 766 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 767 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 773 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 775 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 776 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 777 — `test-battery-777.json`**
+
+_no note recorded_
+
+**Batch 778 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 780 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 781 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 787 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 789 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 793 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 804 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 805 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 814 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 817 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 818 — `question-001.json`**
+
+_no note recorded_
+
+**Batch 834 — `question-001.json`**
 
 _no note recorded_
 

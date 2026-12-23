@@ -21,3 +21,17 @@ non-zero when a hard test fires. Do not start a batch without running it.
   present in the siblings — grep the word pair across `data/` immediately.
 - Several vocabulary files copy the English word into the Assamese field; `LANG.option_0_untranslated` catches it, duplicate-option
   tests do not.
+
+## Vocabulary banks (updated 2026-12-23, batch 834)
+- `audit/vocab_check.py` needs `nltk` + wordnet; in a fresh sandbox install it (`pip install nltk`,
+  `nltk.download('wordnet')`). It is the only check that catches a distractor sitting in the key's own synset
+  (nursery/greenhouse) and a reused option set with two keys (T3).
+- Definition banks: a key that no dictionary attests is a wrong key even when the idea is right
+  (gigantocide→giganticide, hippocide→equicide). Then grep the spelling across the file: it is usually in
+  other questions as a distractor.
+- Use `wp.article(word, site='wiktionary')` and quote the entry's own definition line; `verify_quotes.py` accepts
+  wiktionary URLs. `deep_check.py` only inspects wikipedia.org URLs, so a wiktionary-sourced bank reports NOENTRY —
+  that is expected, not a defect.
+- `verified_coverage.py` names verified files `<exam>-<topic>-<parent>-<base>` where exam is the folder three levels
+  above the question file (general-english here), not the top exam folder.
+- `report.py` diffs against HEAD; after the batch is committed, rebuild with `--base <pre-batch rev>`.
