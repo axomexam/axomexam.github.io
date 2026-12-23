@@ -16554,17 +16554,17 @@ The tool was tested against a synthetic history that changes an answer and then
 changes it back, which it reports, and against the corpus, where it reports 0.
 Run it before a handoff and after any batch that touches a file already audited.
 
-## Where the audit stands — 23 December 2026 (nine files complete on both passes)
+## Where the audit stands — 24 December 2026 (ten files complete on both passes)
 
 | | |
 |---|---|
-| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260, assam-national-parks 277, assam-natural-resources 228, brahmaputra-barak 281 |
+| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260, assam-national-parks 277, assam-natural-resources 228, brahmaputra-barak 281, assam-folk-culture 272 |
 | exam-mock-sets audited | dhs-dme set-1, set-2, set-3 (100 each) |
-| Ledgers | 842 files, audit/ledger-808 to audit/ledger-838 |
-| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks, 12 in assam-natural-resources, 23 in brahmaputra-barak |
-| Answer positions | all nine files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
-| Since the last push | 49 wrong answers of the 100 needed (`python3 audit/progress.py`) |
-| Totals (progress.py) | 60,102 scanned, 1,580 wrong answers, 8,804 structural, 41,136 explanations |
+| Ledgers | 843 files, audit/ledger-808 to audit/ledger-839 |
+| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks, 12 in assam-natural-resources, 23 in brahmaputra-barak, 1 in assam-folk-culture |
+| Answer positions | all ten files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
+| Since the last push | 50 wrong answers of the 100 needed (`python3 audit/progress.py`) |
+| Totals (progress.py) | 60,374 scanned, 1,581 wrong answers, 8,812 structural, 41,408 explanations |
 | Next file | whatever `python3 audit/coverage.py --next` prints |
 | Last push | PR #134, squash `d3af14c2`, batches 808-833, merged 22 Dec 2026 |
 
@@ -16658,3 +16658,22 @@ or the `[[...]]` and image captions left in the fragment make `verify_quotes` re
 One thing was left open on purpose. All 46 rivers ask their source question twice, so 46 pairs test one fact. Four pairs were
 diversified here; the other 42 are written into the ledger as an open item, because each rebuild needs a fresh sourced fact and
 a rushed rebuild is how batch 837 produced its own duplicates.
+
+### Batch 839, the file that was not wrong, only empty
+
+Assam folk culture (272 questions) turned out to have one wrong key and 230 tautological explanations: "Kati Bihu is called
+Kongali Bihu." then the answer, nothing else. The gate calls this `EXPL.en_tautology` and it is not cosmetic — a student who
+guesses right learns nothing. The fix was a fact library: 180 facts written in both languages (seven days of Bohag Bihu, the
+Meji and the Bhelaghar, the sattra offices, the community festivals, the crafts, the ornaments), each question then pointing at
+one fact and naming its three wrong options. That is the shape a fix should take when the answers are right but the file is
+silent.
+
+The one real key error was a satra called Sarthebari, which is a bell metal town, not a satra. The Raas Leela of Majuli belongs
+to **Auniati** (its page lists `festival raasleela`), not to Kamalabari, which has no article at all. So the key moved and the
+town had to leave the option list — a reminder that a wrong distractor can block a right key.
+
+Two more lessons. **A page that drifts cannot carry a quote**: six items (Gamosa, Namghar, the ornaments) returned a different
+revision between build and check, so they were demoted to logic entries rather than left with a quote that will not reproduce
+for the next auditor. And **the repeated-fact problem is structural**: this file asks what Uruka, Meji and Bhelaghar are seven
+times over. One literal duplicate pair (q44/q54) was split; the rest is written down as an open item, because inventing new
+facts to fill a template is how duplicates get made.

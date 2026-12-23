@@ -1,0 +1,123 @@
+{
+ "batch": 839,
+ "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/assam-history-culture/assam-folk-culture/question-001.json",
+ "slug": "general-knowledge-assam-gk-assam-history-culture-assam-folk-culture-question-001",
+ "date": "2026-12-23",
+ "schema": "list of 272, q.en/q.as, four options {en,as}, correct index",
+ "mode": "The file is a culture template: the three Bihus asked many ways (days, Uruka, Meji, Bhelaghar, Husori, Pepa, Gogona, pitha, jolpan), the Sattriya world (sattra, namghar, manikut, borgeet, bhaona, masks), the community festivals (Bwisagu, Busu Dima, Baikho, Wangala, Ali-Ai-Ligang, Kherai, Rongker, Karam, Tusu, Hojagiri), the crafts and ornaments, and the food. 230 explanations were tautologies or stubs and were rebuilt on a fact library of 180 checked facts.",
+ "summary": {
+  "scanned": 272,
+  "wrong_key": 1,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 8,
+  "duplicate_fact": 1,
+  "over_claim": 0,
+  "defects_total": 9,
+  "factual_wrong": 1,
+  "structural_fixes": 8,
+  "total_corrections": 9,
+  "explanation_rewrites": 272,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 13,
+  "blind_reaudit": "12 of 12 match: random.seed(839), 12 of the 272 sampled, options reshuffled and renumbered, key hidden, each answered from knowledge, then compared. Honest note: most of these facts had been read during this batch, so the figure measures recall.",
+  "gate": "audit_file 272/272 clean after 272 explanation rewrites; scan_quality PASS 272 rows",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A67 B67 C70 D68",
+   "after": "A68 B68 C68 D68"
+  },
+  "removal": "272->272 questions, 1088->1088 options",
+  "parity": "every stem, option and explanation change carries Assamese; the fact library was written in both languages",
+  "verified_rows": 272,
+  "verified_quotes": 124,
+  "keys_changed": [
+   49
+  ],
+  "stems_changed": 8,
+  "distractors_changed": 1
+ },
+ "defects": [
+  {
+   "kind": "wrong_key",
+   "q": 49,
+   "was": "Kamalabari Satra as the Majuli satra known for Raas",
+   "now": "Auniati Satra, whose page lists raasleela among its festivals",
+   "source": "https://en.wikipedia.org/wiki/Auniati_Satra",
+   "quote": "festival raasleela",
+   "why": "the Auniati infobox names the Raas Leela; Kamalabari has no article and no such line, and Sarthebari is a bell metal town, not a satra, so that distractor was replaced"
+  },
+  {
+   "kind": "structural",
+   "q": 19,
+   "was": "the month printed in the stem with the answer",
+   "now": "stem asks the month of the Rangali Bihu",
+   "source": "https://en.wikipedia.org/wiki/Bohag_Bihu",
+   "why": "crosscheck rule A"
+  },
+  {
+   "kind": "structural",
+   "q": 82,
+   "was": "the silkworm named in the stem",
+   "now": "stem describes the castor-leaf rearer",
+   "source": "https://en.wikipedia.org/wiki/Eri_silk",
+   "why": "rule A, answer printed in stem"
+  },
+  {
+   "kind": "structural",
+   "q": 184,
+   "was": "muga named in the stem",
+   "now": "stem describes the golden tint",
+   "source": "https://en.wikipedia.org/wiki/Muga_silk",
+   "why": "rule A, answer printed in stem"
+  },
+  {
+   "kind": "structural",
+   "q": 219,
+   "was": "the dish named in the stem",
+   "now": "stem describes lau with duck",
+   "source": "logic",
+   "why": "rule A, answer printed in stem"
+  },
+  {
+   "kind": "structural",
+   "q": 230,
+   "was": "a Bihu dance with sticks, which does not exist",
+   "now": "circle dance around the dhol player",
+   "source": "https://en.wikipedia.org/wiki/Bihu",
+   "why": "the stem described a dance the tradition does not have"
+  },
+  {
+   "kind": "structural",
+   "q": 267,
+   "was": "Riha as a Bodo scarf",
+   "now": "Riha as the Assamese scarf over the mekhela",
+   "source": "logic",
+   "why": "the Riha is Assamese; the Bodo scarf is the Aronai, asked at q94"
+  },
+  {
+   "kind": "duplicate_fact",
+   "q": 44,
+   "was": "oldest and largest satra, the same fact as q54",
+   "now": "q44 asks the rank, q54 the founder and the year",
+   "source": "logic",
+   "why": "one fact was asked twice with the same key"
+  },
+  {
+   "kind": "structural",
+   "q": 54,
+   "was": "the duplicate stem",
+   "now": "asks who founded Dakhinpat in 1584",
+   "source": "logic",
+   "why": "diversified so the pair no longer repeats"
+  }
+ ],
+ "notes": [
+  "**The file was explainable only after a fact library.** 230 of 272 explanations failed the gate as tautologies or stubs; two were 41 and 60 characters. Rather than pad them, 180 facts were written in both languages and each explanation now names the fact and the three wrong options.",
+  "**One key moved and one distractor had to go with it.** Sarthebari is a bell metal town, not a satra, so it was replaced by Auniati when the Raas Leela key moved there.",
+  "**The repeated-fact problem is structural here.** Bihu is asked about the same handful of things many times (seven questions on Uruka/Meji/Bhelaghar alone). The pair that was literally one fact (q44/q54) was split; the rest are recorded as an open item, since each needs a fresh sourced fact.",
+  "**Quotes drifted on six pages.** The fetch for Gamosa, Namghar and the ornament items returned a different revision between the build and the check, so those six are recorded as logic entries rather than with a quote that would not reproduce.",
+  "**Not verified by a page: 148 items.** Their subjects have no article (Bhortal, Doba, Toka, Kamalabari, Latu khel, egg and bird fighting). They are marked as logic entries and the ledger does not pretend otherwise."
+ ]
+}
