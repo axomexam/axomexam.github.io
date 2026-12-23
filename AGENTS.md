@@ -16554,18 +16554,18 @@ The tool was tested against a synthetic history that changes an answer and then
 changes it back, which it reports, and against the corpus, where it reports 0.
 Run it before a handoff and after any batch that touches a file already audited.
 
-## Where the audit stands — 23 December 2026 (six files complete on both passes)
+## Where the audit stands — 23 December 2026 (seven files complete on both passes)
 
 | | |
 |---|---|
-| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260 |
+| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260, assam-national-parks 277 |
 | exam-mock-sets audited | dhs-dme set-1, set-2, set-3 (100 each) |
-| Ledgers | 839 files, audit/ledger-808 to audit/ledger-835 |
-| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement |
-| Answer positions | all six files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
-| Since the last push | 2 wrong answers of the 100 needed (`python3 audit/progress.py`) |
-| Totals (progress.py) | 59,316 scanned, 1,533 wrong answers, 8,697 structural, 40,350 explanations |
-| Next file | `assam-national-parks/question-001.json` (277 questions) |
+| Ledgers | 840 files, audit/ledger-808 to audit/ledger-836 |
+| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement, 12 in assam-national-parks |
+| Answer positions | all seven files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
+| Since the last push | 14 wrong answers of the 100 needed (`python3 audit/progress.py`) |
+| Totals (progress.py) | 59,593 scanned, 1,545 wrong answers, 8,783 structural, 40,627 explanations |
+| Next file | whatever `python3 audit/coverage.py --next` prints |
 | Last push | PR #134, squash `d3af14c2`, batches 808-833, merged 22 Dec 2026 |
 
 ### Open items (see audit/OPEN-ITEMS.md)
@@ -16586,3 +16586,20 @@ The one-word substitution file (334 questions) hid a different kind of error. No
 ### Batch 835, the full stop that sat in the middle
 
 The sentence-rearrangement file (260 questions) had **no wrong key at all**, and that is worth writing down with the reason: the four options are index permutations, so the three distractors are rotations of the key, and a rotation either opens with a verb or an adverbial — it cannot open a written sentence, because the subject part is the only capitalised one and it ends up inside the line. The way to prove that is to **compose all four orders** and read them, not to read the key alone. What every gate missed was punctuation: part (4) carried the full stop, so in 259 of 260 items the sentence printed as "The sun. rises in the east every morning". A student sees that in one second; a key-only audit never will. The explanations were 260 tautologies of the "The correct sentence is X, i.e. 4-1-2-3" shape, so every one was rewritten to name the composing parts, the capitalised subject rule and why each other order fails. `vocab_check` T3 fires once over the whole file here — the option "set" is 24 permutation codes, so that is the format, not duplication.
+
+### Batch 836, the template that made three answers true
+
+The national-parks file (277 questions) is built from one template per protected area, and the template carried
+the defect: **"Which protected area of Assam is located in Sonitpur?"** has four true answers, because Sonitpur
+holds Nameri, Orang, Sonai-Rupai and Burachapori. Tinsukia holds three, Karbi Anglong four, Kamrup Metropolitan
+two. All 43 such stems were narrowed to "which of these protected areas", and four still needed a discriminating
+fact (Brahmaputra has three parks on it, Sonitpur needed the Jia Bharali, Kamrup Metropolitan needed the wetland,
+Tinsukia needed the seven-square-kilometre size). **A cross-question is only well posed if the discriminating fact
+is unique across the whole site, not just across the four options.**
+
+The factual yield was real: twelve wrong keys, all years or districts — Nameri 1998 for 1978, Panidihing 1999 for
+1996, Burachapori 1995 for 1974, Bornadi "Darrang and Udalguri" for "Udalguri and Baksa", Kaziranga's two-district
+span, plus two unsupported superlatives ("highest rhino density", "elephant corridor") replaced by the rank and the
+population the page actually states. **Two Wikipedia pages disagree more than once** (the protected-areas list puts
+Orang in Udalguri and gives Manas a third district); the park's own article was followed and the conflict written
+into the ledger instead of being silently resolved.
