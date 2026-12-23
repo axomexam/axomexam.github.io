@@ -35,3 +35,7 @@ non-zero when a hard test fires. Do not start a batch without running it.
 - `verified_coverage.py` names verified files `<exam>-<topic>-<parent>-<base>` where exam is the folder three levels
   above the question file (general-english here), not the top exam folder.
 - `report.py` diffs against HEAD; after the batch is committed, rebuild with `--base <pre-batch rev>`.
+- Rearrangement items (`options` are index codes like `4-1-2-3`): the distractors are rotations of the key, so
+  prove a key by composing *all four* orders. Two recurring defects there: the sentence-final full stop / danda
+  attached to one fixed part (lands mid-sentence), and explanations that only restate the code. `vocab_check` T3
+  fires on the whole file as a false positive (the option set is the 24 permutation codes).

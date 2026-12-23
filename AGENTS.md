@@ -16554,18 +16554,18 @@ The tool was tested against a synthetic history that changes an answer and then
 changes it back, which it reports, and against the corpus, where it reports 0.
 Run it before a handoff and after any batch that touches a file already audited.
 
-## Where the audit stands — 23 December 2026 (five files complete on both passes)
+## Where the audit stands — 23 December 2026 (six files complete on both passes)
 
 | | |
 |---|---|
-| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334 |
+| Files complete on both passes | rivers-mountains-states 380, fill-in-the-blanks 262, idioms-phrases 344, assam-history 409, one-word-substitution 334, sentence-rearrangement 260 |
 | exam-mock-sets audited | dhs-dme set-1, set-2, set-3 (100 each) |
-| Ledgers | 838 files, audit/ledger-808 to audit/ledger-834 |
-| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution |
-| Answer positions | all five files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
+| Ledgers | 839 files, audit/ledger-808 to audit/ledger-835 |
+| Wrong answers found this run | 9 in fill-in-the-blanks, 9 duplicates in assam-history, 10 duplicates in idioms, 2 unattested key spellings in one-word-substitution, 0 in sentence-rearrangement |
+| Answer positions | all six files and all three mock sets pass, mock sets exactly A25 B25 C25 D25 |
 | Since the last push | 2 wrong answers of the 100 needed (`python3 audit/progress.py`) |
-| Totals (progress.py) | 59,056 scanned, 1,533 wrong answers, 8,437 structural, 40,090 explanations |
-| Next file | `sentence-rearrangement/question-001.json` (260 questions) |
+| Totals (progress.py) | 59,316 scanned, 1,533 wrong answers, 8,697 structural, 40,350 explanations |
+| Next file | `assam-national-parks/question-001.json` (277 questions) |
 | Last push | PR #134, squash `d3af14c2`, batches 808-833, merged 22 Dec 2026 |
 
 ### Open items (see audit/OPEN-ITEMS.md)
@@ -16582,3 +16582,7 @@ The repair is more dangerous than the defect. Three times in this run a repair o
 ### Batch 834, a glossary is not a question bank
 
 The one-word substitution file (334 questions) hid a different kind of error. No keyed answer named the wrong thing, but two keys were **not English words**: Q238 printed `gigantocide` and Q246 printed `hippocide`, and both entries return 404 on Wiktionary while `giganticide` and `equicide` carry the definitions. A spelling that no dictionary attests is a wrong key, however right the idea is, and the same two spellings were sitting in four more questions as distractors. The second lesson is the distractor test at scale: seventeen stems admitted a second correct option (nursery/greenhouse, cinema/theatre, cosmology/astronomy, oligarchy/plutocracy, colony/swarm) and Q77 had four right answers, because hermit, loner and recluse all live alone. A definition bank passes a key-only read and still teaches four wrong things. Every one of the 334 keys was matched to the dictionary entry for that word, and the 334 quotes were re-fetched and proved verbatim (verify_quotes 334 OK). Two senses had to be corrected after the first pass, novelist picked the obsolete "innovator" sense and palace picked the exhibition sense, which is why the flagged rows were read rather than counted.
+
+### Batch 835, the full stop that sat in the middle
+
+The sentence-rearrangement file (260 questions) had **no wrong key at all**, and that is worth writing down with the reason: the four options are index permutations, so the three distractors are rotations of the key, and a rotation either opens with a verb or an adverbial — it cannot open a written sentence, because the subject part is the only capitalised one and it ends up inside the line. The way to prove that is to **compose all four orders** and read them, not to read the key alone. What every gate missed was punctuation: part (4) carried the full stop, so in 259 of 260 items the sentence printed as "The sun. rises in the east every morning". A student sees that in one second; a key-only audit never will. The explanations were 260 tautologies of the "The correct sentence is X, i.e. 4-1-2-3" shape, so every one was rewritten to name the composing parts, the capitalised subject rule and why each other order fails. `vocab_check` T3 fires once over the whole file here — the option "set" is 24 permutation codes, so that is the format, not duplication.

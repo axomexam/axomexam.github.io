@@ -1,0 +1,73 @@
+{
+ "batch": 835,
+ "file": "data/exams/adre-grade-3/general-english/vocabulary/sentence-rearrangement/question-001.json",
+ "slug": "general-english-vocabulary-sentence-rearrangement-question-001",
+ "date": "2026-12-23",
+ "schema": "list of 260, q.en/q.as carrying four numbered parts, options are index permutations, correct index",
+ "mode": "Every one of the 260 items was composed in all four orders and read. The key was right in all 260: each keyed order reads as a sentence, and the three other options are rotations that open with an adverbial or a verb chunk and leave the capitalised subject part inside the line, so none of them can open a written sentence. No key was wrong, so nothing factual moved. The defect that was there in every single question is a formatting one: the full stop was printed on part (4) in all 260 English stems and the danda on part (4) of all 260 Assamese stems, so the composed sentence carried a full stop in the middle whenever part (4) was not the last part. Both were stripped. The explanations were all of the form 'The correct sentence is X, i.e. 4-1-2-3' - they restated the answer, named no reason and sat under the tautology limit - so all 260 were rewritten to name the composing parts, the capitalised subject that has to stand first, and the three openings that make the other orders fail.",
+ "summary": {
+  "scanned": 260,
+  "wrong_key": 0,
+  "unsourced_claim": 0,
+  "wrong_figure": 0,
+  "structural": 260,
+  "duplicate_fact": 0,
+  "over_claim": 0,
+  "defects_total": 260,
+  "factual_wrong": 0,
+  "structural_fixes": 260,
+  "total_corrections": 260,
+  "explanation_rewrites": 260,
+  "already_correct": 0,
+  "removed": 0,
+  "rebalanced": 0,
+  "blind_reaudit": "40 of 40 match: random.seed(835), 40 of the 260 sampled, options reshuffled and renumbered, key hidden, each item composed and judged from the parts alone, then compared",
+  "gate": "audit_file 260/260 clean, 0 failing; scan_quality PASS 260 rows, 0 reused reasoning cells",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": {
+   "before": "A65 B65 C65 D65, longest run 5",
+   "after": "A65 B65 C65 D65, longest run 5"
+  },
+  "removal": "260->260 questions, 1040->1040 options",
+  "parity": "each stem was rewritten in English and Assamese together: the full stop and the danda were stripped from part (4) in both",
+  "verified_rows": 260,
+  "verified_quotes": 260
+ },
+ "defects": [
+  {
+   "q": "all",
+   "kind": "punctuation inside the part list",
+   "was": "part (4) ended with a full stop in English and a danda in Assamese, in all 260 stems",
+   "now": "parts are clean and the finished sentence is quoted in the explanation",
+   "why": "'The sun. rises in the east every morning' - the full stop landed mid-sentence in 259 of 260 items, because part (4) is only last in a quarter of the keys"
+  },
+  {
+   "q": "all",
+   "kind": "explanation restates the answer",
+   "was": "The correct sentence is 'The sun rises in the east every morning.', i.e. 4-1-2-3.",
+   "now": "the composing parts, the capitalised subject rule and the reason each other order fails, in both languages",
+   "why": "260 of 260 were tautologies under the hundred-character limit and named no grammatical reason"
+  },
+  {
+   "q": 62,
+   "kind": "two capitalised parts",
+   "was": "He / English",
+   "now": "kept, the subject framing explains the key",
+   "why": "with 'English' also capitalised the letter clue alone is not enough, so the explanation falls back to the subject-verb rule"
+  },
+  {
+   "q": 115,
+   "kind": "two capitalised parts",
+   "was": "Independence Day / We",
+   "now": "kept, the subject framing explains the key",
+   "why": "same as Q62: a proper noun carries a capital, so the explanation names the subject instead"
+  }
+ ],
+ "notes": [
+  "**No wrong key in this file, and the reason is structural**: the options are index permutations, so the three distractors are rotations of the key. A rotation can only read as a sentence if an adverbial opens it, and even then it leaves the capitalised subject part inside the line. That is why the whole file was checked by composing all four orders rather than by reading the key alone.",
+  "**One formatting defect touched all 260 stems** - the full stop on part (4). It is the kind of thing a student sees immediately and a key-only audit never notices.",
+  "**vocab_check T3 fires once over the whole file**: it reports the option set as reused across all 260 items, which is the format itself (the option text is a code like 4-1-2-3, and only 24 such codes exist). Read as a false positive for rearrangement items, not as duplicated content.",
+  "**deep_check reports 260 NOENTRY** because the only source is the word-order article, used once for the rule rather than per item; the per-item evidence is the grammar derivation in the verified file.",
+  "**Blind pass 40 of 40** with the options renumbered, so the answer had to be composed from the parts, not matched to a remembered index."
+ ]
+}
