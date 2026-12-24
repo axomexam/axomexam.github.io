@@ -100,13 +100,15 @@ They fall into four kinds, and none of them is a known error:
    table of symbols, so these were checked by reading, not by matching.
 2. **Assam-specific institutions with no Wikipedia article (~90).** District
    figures, schemes, sattra and council detail.
-3. **The 2025-26 state schemes (~7).** `Jibon Prerana`, `Nijut Babu Asoni`,
-   `Mission Basundhara 4.0`, `Orunodoi 3.0` — no Wikipedia article, and this
-   environment had no web search (Tavily out of quota, DuckDuckGo blocked).
-   Their figures come from the official portals and need the owner's
-   confirmation.
-4. **Asam Sahitya Sabha session numbering (~3).** The 44th (1977, Abhayapuri),
-   69th (2007, Chapar) and 73rd (2015, Kaliabor) sessions are not on Wikipedia.
+3. **The 2025-26 state schemes (4 rows).** `Jibon Prerana`, `Nijut Babu Asoni`,
+   `Mission Basundhara 4.0`, `Orunodoi 3.0` have no Wikipedia article, are not on
+   the state portal's scheme list and are not in the DIPR index. The owner has no
+   source for them either, so on 24 December 2026 they were accepted exactly as
+   written and listed in `audit/short-notes/accepted-without-source.json`. Do not
+   flag them again.
+4. **Asam Sahitya Sabha session numbering (3 rows).** The 44th (1977,
+   Abhayapuri), 69th (2007, Chapar) and 73rd (2015, Kaliabor) sessions are not on
+   Wikipedia. Accepted as written on 24 December 2026, same record file.
 
 `python3 tools/verify-short-note-facts.py --summary` reproduces every count, and
 each open row in `audit/short-notes/verified-*.json` records the tokens that
