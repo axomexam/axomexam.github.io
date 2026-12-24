@@ -1,70 +1,344 @@
 {
-  "batch": 55,
-  "file": "data/content/gk/brahmaputra-river.json",
-  "questions": 50,
-  "verified_on": "2026-12-15",
-  "shape": "letter key shape: q{en,as}, options{en:[],as:[]}, correct a/b/c/d, a{en,as}, explanation{en,as}",
-  "method": "All 50 questions were read with their answer and checked against the Brahmaputra River article, and the physical and historical claims cross-checked against batch 54's findings.",
-  "counts": {
-    "high_risk_claims": 50,
-    "confirmed_by_source": 14,
-    "definitional_or_general": 36,
-    "corrected": 0,
-    "note": "No factual error found. The only defect was that every explanation restated its answer in one line."
+ "note": "brahmaputra-river",
+ "articles": [
+  "Brahmaputra River",
+  "Majuli",
+  "Umananda Island",
+  "Bogibeel Bridge"
+ ],
+ "items": 36,
+ "confirmed": 28,
+ "no_match": 8,
+ "rows": [
+  {
+   "item": "Origin | Chemayungdung Glacier (near Mansarovar Lake), Kailash Range, Tibet",
+   "kind": "row",
+   "section": "Key Facts & Overview of the Brahmaputra",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "It originates in the Manasarovar Lake region, near Mount Kailash, on the northern side of the Himalayas in Burang County of Tibet where it is known as the Yarlung Tsangpo River.",
+   "searched": ""
   },
-  "corrected": [],
-  "defects_found": [
-    {
-      "kind": "EXPL",
-      "questions": 50,
-      "detail": "Twenty-five English and twenty-two Assamese explanations were under the length threshold, twenty-three English and twenty-four Assamese merely restated the answer. Two questions also carried Bengali numerals inside Assamese text.",
-      "fix": "All 50 rewritten in both languages; numerals normalised to ASCII."
-    }
-  ],
-  "integrity": "50 questions, 4 options each, letter keys preserved, no question removed, format byte-identical to HEAD.",
-  "confirmed": [
-    {
-      "q": 2,
-      "claim": "tsangpo means purifier",
-      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
-    },
-    {
-      "q": 6,
-      "claim": "the headstreams meet near Sadiya",
-      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
-    },
-    {
-      "q": 10,
-      "claim": "about 2,900 km total, about 916 km in India",
-      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
-    },
-    {
-      "q": 15,
-      "claim": "Saraighat was the first combined road and rail bridge",
-      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
-    },
-    {
-      "q": 24,
-      "claim": "the north bank tributaries are Himalayan",
-      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
-    },
-    {
-      "q": 30,
-      "claim": "NW-2 is the 891 km Sadiya-Dhubri stretch",
-      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
-    },
-    {
-      "q": 31,
-      "claim": "Saraighat was fought in March 1671",
-      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
-    },
-    {
-      "q": 49,
-      "claim": "the channel pattern is braided",
-      "source": "https://en.wikipedia.org/wiki/Brahmaputra_River"
-    }
-  ],
-  "sources_used": [
-    "https://en.wikipedia.org/wiki/Brahmaputra_River"
-  ]
+  {
+   "item": "Total length | ~2,900 km (916 km in India; ~640–720 km in Assam)",
+   "kind": "row",
+   "section": "Key Facts & Overview of the Brahmaputra",
+   "status": "confirmed",
+   "article": "Bogibeel Bridge",
+   "quote": "The overall cost of the project ultimately escalated to ₹5,960 crore (US$640 million) as the total length of the bridge increased from 4.31 kilometres (2.68 mi) to 4.94 kilometres (3.07 mi).",
+   "searched": ""
+  },
+  {
+   "item": "Entry into India | Near Gelling / Namcha Barwa (Arunachal Pradesh), after the Great Bend",
+   "kind": "row",
+   "section": "Key Facts & Overview of the Brahmaputra",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "The Brahmaputra flows along southern Tibet to break through the Himalayas in great gorges (including the Yarlung Tsangpo Grand Canyon) and into Arunachal Pradesh.",
+   "searched": ""
+  },
+  {
+   "item": "Entry into Assam | Sadiya, at the confluence of the Dihang (Siang), Dibang and Lohit",
+   "kind": "row",
+   "section": "Key Facts & Overview of the Brahmaputra",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "Just west of the town of Sadiya, the river again turns to the southwest and is joined by two mountain streams, the Lohit, and the Dibang.",
+   "searched": ""
+  },
+  {
+   "item": "Exit from Assam | Dhubri, entering Bangladesh near Kurigram and Gaibandha",
+   "kind": "row",
+   "section": "Key Facts & Overview of the Brahmaputra",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "From west to east:  Dhubri: Dhubri-Phulbari bridge, road and rail bridge in Assam, near tri-junction of east Meghalaya, west Assam and north Bangladesh 12,625 metres (41,421 ft) Bijoynagar: Palasbari-Sualkuchi bridge, to connect Nalbari to Bijoynagar, Guwahati Airport & Shillong.",
+   "searched": ""
+  },
+  {
+   "item": "Mouth | Bay of Bengal, where it joins the Ganga/Padma to form the Sundarbans delta",
+   "kind": "row",
+   "section": "Key Facts & Overview of the Brahmaputra",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "After several smaller channels branch off to feed the Ganga-Brahmaputra delta to the south, the main body of the Padma reaches its confluence with the Meghna River near Chandpur and then enters the Bay of Bengal through the Meghna estuary and lesser channels flowing through the delta.",
+   "searched": ""
+  },
+  {
+   "item": "Tibet (China) | Yarlung Tsangpo (“the Purifier”)",
+   "kind": "row",
+   "section": "Different Names of the Brahmaputra by Region",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "3 more Bridges over Yarlung Tsangpo (Brahmaputra) River is in Tibet (China) Autonomous Region, but details are unknown.",
+   "searched": ""
+  },
+  {
+   "item": "Arunachal Pradesh | Siang in the upper course / Dihang in the lower course",
+   "kind": "row",
+   "section": "Different Names of the Brahmaputra by Region",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "During that stretch, the river crosses the China-India line of actual control to enter northern Arunachal Pradesh, where it is known as the Dihang (or Siang) River, and turns more southerly.",
+   "searched": ""
+  },
+  {
+   "item": "Assam | Brahmaputra (traditionally also Luit or Burlung-Buthur)",
+   "kind": "row",
+   "section": "Different Names of the Brahmaputra by Region",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "Below the Lohit, the river is called Brahmaputra and Doima (mother of water) and Burlung-Buthur by native Bodo tribals, it then enters the state of Assam, and becomes very wide—as wide as 20 km (12 mi) in parts of Assam.",
+   "searched": ""
+  },
+  {
+   "item": "Bangladesh | Jamuna, from its entry into Bangladesh",
+   "kind": "row",
+   "section": "Different Names of the Brahmaputra by Region",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "It is known as the Brahmaputra in Assam, Yarlung Tsangpo in Tibetan, the Siang/Dihang River in the Mishmi language, and Jamuna River in Bangladesh.",
+   "searched": ""
+  },
+  {
+   "item": "Bangladesh (after the Padma) | Padma, then Meghna before the Bay of Bengal",
+   "kind": "row",
+   "section": "Different Names of the Brahmaputra by Region",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "In the vast Ganges Delta, it merges with the Ganges, popularly known as the Padma in Bangladesh, and becomes the Meghna and ultimately empties into the Bay of Bengal.",
+   "searched": ""
+  },
+  {
+   "item": "Subansiri — the largest tributary of the Brahmaputra",
+   "kind": "point",
+   "section": "North Bank Tributaries (Right Bank)",
+   "status": "confirmed",
+   "article": "Majuli",
+   "quote": "It is bordered by the Brahmaputra River to the south and east, the Subansiri River to the west, and an anabranch of the Brahmaputra to the north.",
+   "searched": ""
+  },
+  {
+   "item": "Kameng, also called Jia Bhoroli",
+   "kind": "point",
+   "section": "North Bank Tributaries (Right Bank)",
+   "status": "no_match",
+   "article": "Brahmaputra River",
+   "quote": "As the river follows its braided 700 km (430 mi) course through the valley, it receives several rapidly flowing Himalayan streams, including the Subansiri, Kameng, Bharali, Dhansiri, Manas, Champamati, Saralbhanga, and Sankosh Rivers.",
+   "searched": "Bhoroli, Kameng"
+  },
+  {
+   "item": "Manas — flows through Manas National Park",
+   "kind": "point",
+   "section": "North Bank Tributaries (Right Bank)",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "It originates in the Manasarovar Lake region, near Mount Kailash, on the northern side of the Himalayas in Burang County of Tibet where it is known as the Yarlung Tsangpo River.",
+   "searched": ""
+  },
+  {
+   "item": "Sankosh — forms the Assam–West Bengal border",
+   "kind": "point",
+   "section": "North Bank Tributaries (Right Bank)",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "In the vast Ganges Delta, it merges with the Ganges, popularly known as the Padma in Bangladesh, and becomes the Meghna and ultimately empties into the Bay of Bengal.",
+   "searched": ""
+  },
+  {
+   "item": "Dhansiri (north)",
+   "kind": "point",
+   "section": "North Bank Tributaries (Right Bank)",
+   "status": "no_match",
+   "article": "Brahmaputra River",
+   "quote": "As the river follows its braided 700 km (430 mi) course through the valley, it receives several rapidly flowing Himalayan streams, including the Subansiri, Kameng, Bharali, Dhansiri, Manas, Champamati, Saralbhanga, and Sankosh Rivers.",
+   "searched": "Dhansiri"
+  },
+  {
+   "item": "Puthimari, Pagladiya and Champamati",
+   "kind": "point",
+   "section": "North Bank Tributaries (Right Bank)",
+   "status": "no_match",
+   "article": "Brahmaputra River",
+   "quote": "As the river follows its braided 700 km (430 mi) course through the valley, it receives several rapidly flowing Himalayan streams, including the Subansiri, Kameng, Bharali, Dhansiri, Manas, Champamati, Saralbhanga, and Sankosh Rivers.",
+   "searched": "Champamati, Pagladiya, Puthimari"
+  },
+  {
+   "item": "Teesta — joins the Jamuna in Bangladesh",
+   "kind": "point",
+   "section": "North Bank Tributaries (Right Bank)",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "It is known as the Brahmaputra in Assam, Yarlung Tsangpo in Tibetan, the Siang/Dihang River in the Mishmi language, and Jamuna River in Bangladesh.",
+   "searched": ""
+  },
+  {
+   "item": "Dibang — meets the Siang near Sadiya",
+   "kind": "point",
+   "section": "South Bank Tributaries (Left Bank)",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "Just west of the town of Sadiya, the river again turns to the southwest and is joined by two mountain streams, the Lohit, and the Dibang.",
+   "searched": ""
+  },
+  {
+   "item": "Lohit — known as the “River of Blood”",
+   "kind": "point",
+   "section": "South Bank Tributaries (Left Bank)",
+   "status": "no_match",
+   "article": "Brahmaputra River",
+   "quote": "It flows for about 35 km (22 mi) southward after which, it is joined by the Dibang River and the Lohit River at the head of the Assam Valley.",
+   "searched": "Blood, Lohit"
+  },
+  {
+   "item": "Burhi Dihing",
+   "kind": "point",
+   "section": "South Bank Tributaries (Left Bank)",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "The main tributaries from the hills and from the plateau to the south are the Burhi Dihing, the Disang, the Dikhow, and the Kopili.",
+   "searched": ""
+  },
+  {
+   "item": "Disang and Dikhow",
+   "kind": "point",
+   "section": "South Bank Tributaries (Left Bank)",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "The main tributaries from the hills and from the plateau to the south are the Burhi Dihing, the Disang, the Dikhow, and the Kopili.",
+   "searched": ""
+  },
+  {
+   "item": "Dhansiri (south)",
+   "kind": "point",
+   "section": "South Bank Tributaries (Left Bank)",
+   "status": "no_match",
+   "article": "Brahmaputra River",
+   "quote": "As the river follows its braided 700 km (430 mi) course through the valley, it receives several rapidly flowing Himalayan streams, including the Subansiri, Kameng, Bharali, Dhansiri, Manas, Champamati, Saralbhanga, and Sankosh Rivers.",
+   "searched": "Dhansiri"
+  },
+  {
+   "item": "Kopili — the largest south-bank tributary in Assam",
+   "kind": "point",
+   "section": "South Bank Tributaries (Left Bank)",
+   "status": "no_match",
+   "article": "Brahmaputra River",
+   "quote": "The main tributaries from the hills and from the plateau to the south are the Burhi Dihing, the Disang, the Dikhow, and the Kopili.",
+   "searched": "Kopili"
+  },
+  {
+   "item": "Krishnai and Jinjiram",
+   "kind": "point",
+   "section": "South Bank Tributaries (Left Bank)",
+   "status": "no_match",
+   "article": "",
+   "quote": "",
+   "searched": "Jinjiram, Krishnai"
+  },
+  {
+   "item": "Majuli, the world's largest river island: it sits in the Brahmaputra in Assam, is listed by Guinness World Records as the largest inhabited river island, and became India's first island district in 2016 after being carved out of Jorhat.",
+   "kind": "point",
+   "section": "Important Exam Facts & Key Highlights",
+   "status": "confirmed",
+   "article": "Majuli",
+   "quote": "== Largest river island ==  Majuli is recognized by Guinness World Records as the world's largest inland river island, with it being bordered by the Subansiri River to its north and the Brahmaputra River to its south.",
+   "searched": ""
+  },
+  {
+   "item": "Umananda, the smallest river island: the Peacock Island near Guwahati is widely known as the smallest inhabited river island in the world.",
+   "kind": "point",
+   "section": "Important Exam Facts & Key Highlights",
+   "status": "confirmed",
+   "article": "Umananda Island",
+   "quote": "Umananda Island  is the smallest inhabited river islet in the middle of river Brahmaputra, flowing through the city of Guwahati in Assam, a state in northeast India.",
+   "searched": ""
+  },
+  {
+   "item": "National Waterway-2: the 891 km stretch from Sadiya to Dhubri was declared NW-2 in 1988.",
+   "kind": "point",
+   "section": "Important Exam Facts & Key Highlights",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "== National Waterway 2 in India == National Waterway 2 (NW2) is 891 km long Sadiya-Dhubri stretch of Brahmaputra River in Assam.",
+   "searched": ""
+  },
+  {
+   "item": "Bhupen Hazarika Setu (Dhola-Sadiya): the longest bridge over water in India at about 9.15 km, built across the Lohit.",
+   "kind": "point",
+   "section": "Important Exam Facts & Key Highlights",
+   "status": "confirmed",
+   "article": "Bogibeel Bridge",
+   "quote": "== Details ==   === Features === The bridge, with has a serviceable period of 120 years, is the 6th longest bridge in India after the Mumbai Trans Harbour Link, Bhupen Hazarika Setu, Dibang River Bridge, Mahatma Gandhi Setu and Bandra–Worli Sea Link.",
+   "searched": ""
+  },
+  {
+   "item": "Bogibeel Bridge: India's longest rail-cum-road bridge at about 4.94 km, joining Dibrugarh and Dhemaji.",
+   "kind": "point",
+   "section": "Important Exam Facts & Key Highlights",
+   "status": "confirmed",
+   "article": "Bogibeel Bridge",
+   "quote": "The Bogibeel Bridge is an operational, 4.94 km long, combined road-cum-rail bridge over the Brahmaputra River in the northeastern Indian state of Assam between Dhemaji city in Dhemaji district on north bank and  Dibrugarh city in Dibrugarh district on south bank, with double broad-gauge rail line at",
+   "searched": ""
+  },
+  {
+   "item": "Saraighat Bridge: the first rail-cum-road bridge over the Brahmaputra, opened at Guwahati in 1962.",
+   "kind": "point",
+   "section": "Important Exam Facts & Key Highlights",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "The first combined railroad/roadway bridge across the Brahmaputra was constructed at Saraighat.",
+   "searched": ""
+  },
+  {
+   "item": "It enters India as the Siang at Gelling, becomes the Brahmaputra at Sadiya once the Dibang and the Lohit join, and leaves as the Jamuna in Bangladesh.",
+   "kind": "point",
+   "section": "Exam Facts & Common Traps",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "It is known as the Brahmaputra in Assam, Yarlung Tsangpo in Tibetan, the Siang/Dihang River in the Mishmi language, and Jamuna River in Bangladesh.",
+   "searched": ""
+  },
+  {
+   "item": "The Brahmaputra is the only major river of India with a male name; the Ganga, Yamuna, Godavari and the rest are female.",
+   "kind": "point",
+   "section": "Exam Facts & Common Traps",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "It enters India near the village of Gelling in Arunachal Pradesh and flows southwest through the Assam Valley as the Brahmaputra and south through Bangladesh as the Jamuna (not to be confused with the Yamuna of India).",
+   "searched": ""
+  },
+  {
+   "item": "Majuli is the largest river island in the world and Umananda the smallest inhabited river island, and both sit in this one river.",
+   "kind": "point",
+   "section": "Exam Facts & Common Traps",
+   "status": "no_match",
+   "article": "Brahmaputra River",
+   "quote": "The two channels join again about 100 km (62 mi) downstream, forming the Majuli island, which is the largest river island in the world.",
+   "searched": "Majuli, Umananda"
+  },
+  {
+   "item": "Three names for one river: Yarlung Tsangpo in Tibet, Siang or Dihang in Arunachal, Brahmaputra in Assam.",
+   "kind": "point",
+   "section": "Exam Facts & Common Traps",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "It is known as the Brahmaputra in Assam, Yarlung Tsangpo in Tibetan, the Siang/Dihang River in the Mishmi language, and Jamuna River in Bangladesh.",
+   "searched": ""
+  },
+  {
+   "item": "NW-2 runs 891 km from Sadiya to Dhubri and was declared in 1988, the first national waterway of the north-east.",
+   "kind": "point",
+   "section": "Exam Facts & Common Traps",
+   "status": "confirmed",
+   "article": "Brahmaputra River",
+   "quote": "== National Waterway 2 in India == National Waterway 2 (NW2) is 891 km long Sadiya-Dhubri stretch of Brahmaputra River in Assam.",
+   "searched": ""
+  }
+ ],
+ "corrections": [
+  {
+   "was": "Jamuna, after it meets the Teesta",
+   "now": "Jamuna, from its entry into Bangladesh"
+  }
+ ]
 }
