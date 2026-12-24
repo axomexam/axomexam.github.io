@@ -67,7 +67,7 @@ URLs repaired, and 1 item re-checked with no change needed.
 | sahitya-sabha | "the 1926 session at Guwahati is the one asked most" (no such row in the note) | the seventh session at Guwahati in 1924, Lakshminath Bezbaroa in the chair | Asam Sahitya Sabha |
 | important-articles | "Article Articles 36 to 51" | "Articles 36 to 51" | Constitution of India |
 | assam-festivals | "Baikho (Khoksi)" | "Baikho" | Baikho |
-| ahom-kings | Rangpur's founding ruler and date | Rudra Singha, 1699 | Ahom kingdom |
+| ahom-kings | Rangpur founded by Rudra Singha in 1699, with no mention of the shift from Garhgaon | Rudra Singha moved the capital from Garhgaon; both years given, 1699 (Sivasagar article) and 1707 (Rangpur article) | Sivasagar, Rangpur, Assam |
 
 ### Sources repaired
 
