@@ -1,0 +1,64 @@
+{
+ "batch": 896,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/analogy/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the analogy bank. Built audit/analogy.py with the relation table for every pair in the bank, a list of the pairs that carry a defensible second answer, and a duplicate check over the pair, its reverse and the answer.",
+ "summary": {
+  "scanned": 55,
+  "confirmed_on_article": 55,
+  "no_article_found": 0,
+  "explanations_rebuilt": 55,
+  "duplicate_facts_repaired": 5,
+  "crosscheck_fixed": 2,
+  "removed": 0,
+  "factual_wrong": 8,
+  "structural_fixes": 14,
+  "explanation_rewrites": 55,
+  "total_corrections": 69,
+  "already_correct": 47,
+  "gate": "audit_file PASS 55/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A14 B14 C14 D13, longest run 3",
+  "removal": "55->55 questions, no question removed",
+  "answer_types": "one word per option, four per row",
+  "verifier": "audit/analogy.py: 55 of 55 rows matched to a relation"
+ },
+ "defects": [
+  {
+   "type": "second_true_option",
+   "rows": 6,
+   "detail": "six rows offered a second word that satisfies the same relation — an axe chops and also cuts, a carpenter makes furniture and also doors, a coach trains a trainee and also players, a composer writes music and also songs, a building is divided into floors and also rooms, a driver drives a bus and also a train"
+  },
+  {
+   "type": "duplicate_analogy",
+   "rows": 5,
+   "detail": "three analogies stood twice: cow-calf twice in opposite directions, crowd-people twice, and silk-silkworm twice"
+  },
+  {
+   "type": "mixed_relation",
+   "rows": 1,
+   "detail": "skin-touch (a sense) was joined to hand-hold (an action), so the row had no single relation"
+  },
+  {
+   "type": "answer_in_stem",
+   "rows": 2,
+   "detail": "the answer word was printed inside the stem: Speed inside Speedometer, Erase inside Eraser"
+  },
+  {
+   "type": "untranslated_option",
+   "rows": 1,
+   "detail": "one option read \"Deep\" in both languages"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 55,
+   "detail": "every sentence was ten to fifteen words"
+  }
+ ],
+ "notes": [
+  "An analogy row is only sound when the pair has one relation and exactly one option carries it; a defensible second word makes the row unanswerable, not merely imperfect.",
+  "The same analogy must not appear twice, in either direction.",
+  "An answer whose word is printed inside the stem (Speed in Speedometer) gives the row away."
+ ],
+ "final_state": "55 rows, one relation per row, no second true option, no repeated analogy, a sentence of at least 56 words in English and 47 in Assamese"
+}

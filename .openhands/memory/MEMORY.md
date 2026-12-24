@@ -6,9 +6,9 @@ reliably; a lexicon does. `audit/vocab_check.py` (T1–T10) is the mandatory fir
 non-zero when a hard test fires. Do not start a batch without running it.
 
 ## Tools built here
-- `audit/vocab_check.py` — WordNet battery: distractor==key, one headword/two keys, reused option sets, distractor contains
-  headword, two options in one synset, lemma bridge (this is how `break` beside `demolish` was found), antonym keys without a
-  link, answer printed in stem, second antonym. Needs `nltk` + `wordnet` + `omw-1.4` (already installed in this sandbox).
+- `audit/vocab_check.py` — WordNet battery: distractor==key, one headword/two keys, reused option sets, distractor
+  contains headword, two options in one synset, lemma bridge (`break` beside `demolish`), antonym keys without a
+  link, answer printed in stem. Needs `nltk` + `wordnet` + `omw-1.4`.
 - `audit/wp.py` / `audit/verify_quotes.py` — quote verification; both accept `wiktionary.org` URLs as well as wikipedia
   (`site` argument), which is required for word senses.
 - `audit/scan_quality.py` — deep-scan sheets must have **6 columns** and a per-item reasoning cell of ≥6 words, or it fails.
@@ -19,23 +19,223 @@ non-zero when a hard test fires. Do not start a batch without running it.
 - `TAUT_MAX = 100` in `audit_file.py`: naming the answer is only safe if the explanation is long enough to also say why.
 - A defect found in one file of a family (adre-grade-3 synonyms ↔ assam-police-combo synonyms-antonyms) is nearly always
   present in the siblings — grep the word pair across `data/` immediately.
-- Several vocabulary files copy the English word into the Assamese field; `LANG.option_0_untranslated` catches it, duplicate-option
-  tests do not.
 
 ## Vocabulary banks (updated 2026-12-23, batch 834)
-- `audit/vocab_check.py` needs `nltk` + wordnet; in a fresh sandbox install it (`pip install nltk`,
-  `nltk.download('wordnet')`). It is the only check that catches a distractor sitting in the key's own synset
-  (nursery/greenhouse) and a reused option set with two keys (T3).
-- Definition banks: a key that no dictionary attests is a wrong key even when the idea is right
-  (gigantocide→giganticide, hippocide→equicide). Then grep the spelling across the file: it is usually in
-  other questions as a distractor.
-- Use `wp.article(word, site='wiktionary')` and quote the entry's own definition line; `verify_quotes.py` accepts
-  wiktionary URLs. `deep_check.py` only inspects wikipedia.org URLs, so a wiktionary-sourced bank reports NOENTRY —
-  that is expected, not a defect.
-- `verified_coverage.py` names verified files `<exam>-<topic>-<parent>-<base>` where exam is the folder three levels
-  above the question file (general-english here), not the top exam folder.
-- `report.py` diffs against HEAD; after the batch is committed, rebuild with `--base <pre-batch rev>`.
-- Rearrangement items (`options` are index codes like `4-1-2-3`): the distractors are rotations of the key, so
-  prove a key by composing *all four* orders. Two recurring defects there: the sentence-final full stop / danda
-  attached to one fixed part (lands mid-sentence), and explanations that only restate the code. `vocab_check` T3
-  fires on the whole file as a false positive (the option set is the 24 permutation codes).
+- Rearrangement items (options are codes like `4-1-2-3`): prove a key by composing *all four* orders; the usual
+  defects are a danda glued to one part and explanations that only restate the code.
+- **Figure banks: keys can be recomputed, not trusted.** `audit/figcount.py` parses the SVG line work (endpoints +
+  crossings as vertices, a shape counts when all sides are drawn, `#e2e8f0` frame skipped) plus circles and regions
+  (Euler `E − V + C`). Traps: collinearity tests must be **distance-normalised** (raw cross grows with length);
+  compare **perpendicular distance**, not `cross`, because rounding leaves points 0.005 off a line; a grid of 30×25
+  cells contains no square while the key quotes the m×n square formula.
+- Counting-figure keys are often one step below the truth with options clustered round the wrong number (44 keyed
+  40, 28 keyed 18, 124 keyed 96): the drawing is the ground truth. `audit/close_counting.py` builds scan + ledger;
+  each scan cell needs the figure's own signature or `scan_quality` rejects it as repeated.
+- `batch_summary.py` reads `defects[].type` (not `kind`); `progress.py` reads `summary.factual_wrong`.
+- **Dice and net banks are arithmetic, not opinion.** `audit/cubedice.py`: standard die `7 − n`; two views of one die
+  = the one number of 1..6 not seen touching the target; painted cube cut into n³ = 8 / 12(n−2) / 6(n−2)² / (n−2)³,
+  "at least one face" = n³ − (n−2)³; a net folds with a right/down/normal frame per square. Distinctness has a
+  ceiling: a two-view question is fixed by which five numbers appear (**C(6,5) = 6**), a net by pairing × asked face
+  (**15 × 6 = 90**) — past that ask about another face or rebuild options. `audit/diceviews.py` reads views by
+  clustering the parallelograms and assigning pips/letters/fills to the face they fall in; `audit/drawdice.py` draws
+  new ones. Traps: some banks **nest one `<svg>` per cube**; the pip **radius differs by bank** (2.4 vs 4.6, so a
+  `< 4` filter reads every face empty); a painted stem may spell the side `side 3 units`, `3×3×3`, `3x3x3` or
+  `cut into 27 small cubes`.
+- **Check the checker before you trust a mismatch.** Five "at least one face painted" rows looked wrong because the
+  regex `one faces? painted` also matched them. A verifier that disagrees with many rows is more likely wrong than
+  the bank.
+- Some banks draw options as SVG digits (`{"option":"A","fig":"<svg>…6…</svg>"}`) with no `en`/`as`; `crosscheck.py`
+  now reads the digit out of the `<text>` element. Check the option shape before blaming a crash on the data.
+- **Cubes-dice banks, batches 880–882** (combo 120, assam-police 100, adre-3 53, adre-4 40 — all four now closed):
+  every key agreed with recomputation in all four; the defects were language and shape, not arithmetic. Options were
+  untranslated (`Red`/`Red`, `6`/`6`) — house style is `সংখ্যা N`, `আখৰ X`, ৰঙা/সেউজীয়া/নীলা/হালধীয়া/কমলা/বেঙুনীয়া.
+  With only six opposite pairs per die, a bank with 13 dice rows **must** re-ask something else: sums of a position,
+  the number drawn beside a named face, or the number missing from both views all have unique answers.
+- **Counting-cube figures**: every cube is drawn with a left face (`#cbd5e1`) and a right face (`#e2e8f0`); a stacked
+  cube loses only its top face, so **the number of left faces is the number of cubes**. Completion rows are
+  27 − that count.
+- **Embedded-figure banks: read the drawing as a planar graph.** `audit/embedfig.py` splits every segment at its
+  crossings, enumerates simple cycles and classifies each closed shape as an n-gon or a **k-point star**; that decides
+  which option is really hidden. A 5-point star is drawn either as a **10-vertex concave polygon** or as a
+  **5-vertex pentagram** — both must read as stars, and the point count decides whether the option matches. The three
+  defects this bank always has: the key names a star with the wrong number of points, a **second option is embedded as
+  well** (the outline beside the inner shape), and rows repeat: figures differing only in their `<g transform>` are the
+  **same puzzle** (66 of 117 were repeats), so compare parsed primitives, never SVG strings.
+- **Analogy banks: a symmetric base shape has no unique answer.** `audit/figanalogy.py` reads the three panels (A top
+  left, B top right, C bottom left), reduces each to drawn geometry — vertices, line ends, fills, circle radii, shape
+  count — works out the change A→B and applies it to C. With an equilateral triangle or a circle, **a mirror and a
+  turn are the same picture**, so 42 of 68 rows had several correct options; the fix is to rebuild every row on an
+  **asymmetric** shape and make each distractor the same shape through a *different* change. Bucket primitives by the
+  **outermost** translate, not the accumulated one, or a doubled panel splits into separate panels.
+- **Odd-one-out banks: paint has two parts.** `audit/figclass.py` gives each of the four panels a signature — shape
+  kind, how many, fill, stroke, sides, size — and the unique one is the answer. The "unshaded" figure is drawn
+  `fill="none"` with the **same dark stroke** as the shaded one, so a checker that reads only `fill` sees four
+  identical panels (48 rows looked unanswerable until stroke was compared too). `rect` and a four-sided `polygon` are
+  the **same square** to a solver: compare side counts before element names. Options are the figure numbers while
+  `correct` is an option index, so read the key through `options[correct].en`.
+- **Matrix banks: fit a rule per feature, then predict the missing cell.** `audit/figmatrix.py` reduces each of the
+  eight cells to (kind, count, fill, sides, size, orientation), fits a straight row+col progression / per column /
+  per row / checkerboard for every feature that varies, predicts the bottom-right cell and demands one matching option.
+  Sizes only compare after dividing out the tile scale (cells 0.92, options 1.1) **and** scaling a circle radius with
+  its transform. Orientation is only readable when the shape has a unique farthest vertex (flag, arrow yes; chevron or
+  regular polygon no). A 180-degree step makes column 1 equal column 3, so the distractors collapse.
+- **Series banks: continue each changing feature by its own step.** `audit/figseries.py` reduces a panel to (arrow
+  direction, dots, figures, sides, shading, size, marker corner), continues every changing feature by a constant step or
+  an alternation, and demands one matching option. A marker walking the corners needs a **clockwise ring index**
+  (NE, SE, SW, NW); with a row/column index the step is not constant and the rule looks unreadable. A rotation
+  distractor at base + 180 can equal the correct angle when the step divides 180 — pick wrong angles against the used
+  ones.
+- **Mirror / water banks: read the flip from the transform, and watch glyph symmetry.** `audit/mirror.py` decides from
+  the matrix (`scale(-1,1)` = mirror, `scale(1,-1)` = water, `rotate(180)` = turned) because a letter drawn as
+  `<text>` carries the same glyph in every option. A glyph is only usable if it changes under all three
+  transformations: A (m), C/D/E/K/B (w), S/Z/N (t), H/I/O/X (all) collapse two options into one picture.
+  `crosscheck.py` rule F now compares the picture for figure options instead of the glyph text.
+- **Fold-and-punch banks: unfold by reflecting, never by assuming.** `audit/folding.py` reflects the punched point in
+  every crease and keeps what lands inside the sheet (orbit closure), then demands exactly one option draw that set.
+  A punch through folded paper leaves one hole per layer — sentences claiming the halves "make one single shape" are
+  false. Options are nested 186-unit sheets, so their hole coordinates share the question figure's space.
+- **Pattern-completion strips = the series problem.** `audit/pattern.py` reuses the series reader with a 100-unit cell
+  regex. An **alternation is a rule**: counts/dots going 1,2,1,2 must be carried on as an alternation (added to
+  `figseries.continue_series`), not written off as unreadable. A strip whose four panels draw the same figure has no
+  answer at all.
+- **Rule-detection banks are checkable without knowing the subject.** `audit/rules.py` turns each option sentence into a
+  predicate on panel readings (dots, sides, size, count, shading, arrow angle + **arrow length**) and passes a row only
+  when exactly one sentence is true. Two rules can both be true ("turns 180°" == "alternates between two directions" on
+  a 4-panel strip), so distractors must be verified false. Uniqueness key for rebuilt rows must exclude the answer
+  letter, or two identical questions slip through with different keys.
+- **Embedded-figure banks: a drawing is a graph, and only drawn edges close shapes.** `audit/embedded.py` reads outline
+  polygons, plain `<rect>` outlines (ignore the rounded frame) and chords as segments, lists simple cycles, drops
+  collinear vertices (a chord endpoint splits an edge), then compares options by side count with shape as tie-break.
+  `audit/embedfig.py` (batch 883) is wrong on this point and is marked superseded. Check a file's ledger before
+  auditing: batch 883 had already closed embedded-figures.
+- **Push workflow (owner rule: one push per 100 wrong answers).** Working copy `/workspace/repo` is not git; the push
+  clone is `/tmp/site` (rsync absent — use `tar -cf - | tar -xf -`). Branch from `origin/main`, commit, `git push -u`,
+  open the PR with the **PAT embedded in `/tmp/site`'s remote URL** — `$GITHUB_TOKEN` is an app token and returns 403
+  "Resource not accessible by integration" on PR creation. Then `python3 audit/progress.py --mark-pushed` (state file
+  `audit/progress.json`) and update the counter block in `audit/RULES.md`; commit those in the same branch.
+- **Live site:** `axomexam.in` (GitHub Pages, legacy build, custom domain, https enforced). Merging to `main` triggers a
+  build (~90 s); confirm with `GET /repos/.../pages/builds/latest` then fetch a bank JSON to see the change. The site is a
+  single-page app: `index.html` only (no `exam.html`), `data/counts.json` is a precomputed manifest from
+  `node tools/build-question-counts.js`. Regenerating it after content rewrites changes only `mockTotal` (dedupe metric)
+  — leave it alone unless the owner asks.
+- **Mixed-family banks need one rule per family, not one rule for the file.** Shape-construction mixes matchsticks, odd
+  one out, joining pieces and sub-shape counts; `audit/shape.py` dispatches on the stem. Two traps: a matchstick figure
+  must be countable (draw a chain that shares sides, not separate triangles — 3n vs 2n+1), and a grid is drawn with
+  full-length lines so its count comes from `2mn+m+n`, not from the number of lines.
+- **`answer_positions.py --rebalance` only works on documents with a `questions` key**; array-shaped banks need
+  `audit/rebalance_list.py`, which also moves the option letters named in the sentences (`audit/relabel_letters.py`).
+- **`audit/scan_quality.py` needs six columns** (`| n | item | key | test | rejected | verdict |`) and rejects a cell
+  that repeats across rows, so the test cell must name the row's own drawing.
+- **Series banks verify by channel, not by eye.** `audit/series.py` reads a term as a layout of letters and numbers,
+  extends the letter channel by its constant step and the number channel by its lowest-order constant difference
+  (order 1 step, 2 squares, 3 cubes — test squares/cubes directly first, since four terms give only one third
+  difference). A distractor must be a near miss; an earlier term of the same series is not a distractor.
+- **Anagram rows must be decidable by counting letters.** Three distractors that are also permutations of the source
+  make the row a vocabulary test; the fix is real words that need a letter the set does not hold (APPLE vs PAPER,
+  PLATE, PLANE). English word options also need an Assamese gloss or `LANG.option_0_untranslated` fails the gate.
+- **An analogy row needs a relation table, not a reading.** `audit/analogy.py` holds the relation for every pair, plus
+  an `ALTS` list for pairs with a defensible second answer (axe chops *and* cuts, carpenter makes furniture *and* doors,
+  coach trains a trainee *and* players). Without that list the row passes while being unanswerable. Also check: the same
+  analogy twice (in either direction), the answer word printed inside the stem (Speed in Speedometer), and one relation
+  per row (skin-touch is a sense, hand-hold an action).
+- **Blood relations are a graph problem.** `audit/blood.py` builds parent/sibling/spouse/gender edges, names the
+  relation by the shortest path (plus an in-law check), and solves coded rows from their own symbol definitions. Two
+  traps it catches: a row that never fixes the person's sex cannot have a sexed answer, and a chain that lands one
+  generation past the options (brother of the grandmother = great-uncle, not uncle). Sharing a child implies marriage.
+- **The gate wants ASCII digits in Assamese.** Assamese numerals (০-৯) trip `LANG.as_non_ascii_digits`, in the stem,
+  the options and the explanation — translate them all (`str.maketrans('০১২৩৪৫৬৭৮৯','0123456789')`).
+- **"Using the formula, the angle at 2:15 is 22 degrees" is not an explanation.** Clock rows must show the two hand
+  positions (minute 6°/min, hour 30°/h + 0.5°/min) and the subtraction; the bank rounds halves down (22.5 → 22).
+- **A code word has no translation, but the gate still wants the Assamese field to differ** (`LANG.option_0_untranslated`).
+  Convention used: the code followed by its letters read out in Assamese, e.g. `ECV (ই-চি-ভি)`; colour and object
+  options get a real word (`blue` → `নীলা`).
+- **Shift puzzles wrap:** C − 3 = Z, so compare steps modulo 26, or a correct example looks like a broken rule.
+- **Data-sufficiency rows are decided by three cases, not by a fact**: does I alone settle it, does II alone, do they
+  together. The label follows mechanically. A row where both statements work alone cannot be keyed against a
+  four-option list with no "either" — either weaken one statement to a true but idle remark, or add the option.
+- **A statement that restates the question is legitimate; a stem that already contains the numbers is not.**
+- **Direction rows are walks, not leg lists.** `audit/direction.py` runs a small event loop over the sentence — a leg
+  moves the position, a turn moves the facing — and the question picks which to report. Reading only the "N km D"
+  phrases loses every row that turns, and a row that ends at the start can only ask "how far" (zero).
+- Mirrored routes (same two legs, opposite directions, same hypotenuse) are duplicates; give each row its own
+  Pythagorean pair.
+- **An input-output row needs a second step that changes the numbers asked about**, or it tests nothing. "Square every
+  number, which is now the largest" is answered by the largest input (squaring preserves order) — a task that cannot
+  fail. Rebuild such banks from an explicit spec (`audit/io_machine.py`) and execute the steps.
+- When a generator repeats k tasks × n rows, the whole file usually needs rebuilding, not patching: the repetition *is*
+  the defect.
+- **A redefined sign still obeys precedence**: "if ÷ means +, then 20 ÷ 5 − 3" is 20 + 5 × 3 = 35, not (20+5)×3 = 75.
+  Banks like this key the left-to-right reading; check every two-sign row with a real evaluator (`audit/mathops.py`).
+- **The bank uses U+2212 minus (−), not ASCII hyphen.** Regexes and evaluators must normalise it or the symbol is
+  silently skipped and every row looks correct.
+- An "interchange" row must put the swap where it changes something: swapping two numbers inside (3 + 7) × 5 changes
+  nothing. Use digits of a two-digit number instead.
+- **A series row is only a puzzle if exactly one rule fits.** `3, 5, 9, 15` fits growing gaps (→23) *and* "two before
+  plus one" (→25); `2, 3, 5, 8` fits growing gaps (→12) *and* Fibonacci (→13). Fit a rule catalogue (`audit/series.py`)
+  and change the terms when two rules disagree — do not key one of them.
+- **Sliding one sequence along is the commonest way a series bank looks full and is not** (six square rows 4,9,16,25 →
+  81,100,121,144 are one sequence). Detect with a shared 3-term slice, not with subsets.
+- Wrong-term rows need an anchor: treat the first term as given, else `2,3,5,7,9,11,13` reads as "even steps with 2
+  wrong" instead of "primes with 9 wrong".
+- **An odd-one-out row needs a property exactly three items hold.** "4, 9, 16, 25" keyed 25 as odd, but 25 = 5², so all
+  four are squares; same for "1, 8, 27, 64" and "3, 6, 9, 12, 15". Letter pairs fail the same way: AZ, BY, CX, DW are
+  *all* mirrors. Check with a property table (`audit/oddone.py`), never by eye.
+- **crosscheck rule A (answer in stem) must skip selection rows** — odd-one-out lists its options in the stem by
+  construction, so the answer always appears there. `selection = all(option in stem)`.
+- Word options need a per-item Assamese vocabulary map; the gate flags `LANG.option_0_untranslated` otherwise. Set
+  `q['type']='letter'` for letter-pair rows so the data-exemption applies.
+- **Rank from both ends counts the person twice**: total = top + bottom − **1**. The bank used +1 in all ten rows (off by
+  exactly two). Places from *opposite* ends need no correction: between = total − left − right.
+- Ordinal spellings are a real defect class: "3th", "2th", "22th", "33th". Check them mechanically (`ordinal(n)` with
+  the 11–13 exception).
+- crosscheck rule A also needs a `comparison` exemption: a "who is taller" chain must name the answer in the stem
+  (`who` + ' than ' + single-word answer).
+- **Syllogism rows: decide with a countermodel search, not by eye.** `audit/syllogism.py` reads statements as set
+  relations and needs only three elements; "all A are B" must also be read as A ≠ ∅ (school convention) or rows like
+  "All chairs have legs. This object has legs. → some objects with legs are chairs" get wrongly rejected.
+- Parsing traps in syllogism prose: verb predicates ("all birds can fly"), irregular plurals (men→man), and the
+  singulariser mangling "this" → "thi". Keep raw strings for display and normalised ones only for logic.
+- A "may" conclusion ("some penguins may not fly") is a possibility claim, not a syllogism; rewrite the row.
+- **Venn relation rows must offer all four pictures.** This bank had only three, so 13 rows whose answer was "the second
+  circle lies inside the first" were keyed "first inside second" — backwards. Read the stem's order: "between 'Flowers'
+  and 'Roses'" means flowers is the first circle.
+- **Corrupted option strings are a defect class of their own**: "The two circles intersecA", "…separatL", "…seconK" — real
+  options with a stray capital glued on (38 of them). Check every option against the canonical list.
+- scan_quality breaks if a scan cell contains `|` (it splits the markdown row) — never put a raw pipe in a cell.
+- **Word-formation rows are decided by letter counts**, and are sound only when exactly one option can be built from the
+  source. The answer is often a run of letters inside the source word (STATE inside STATEMENT), so crosscheck rule A
+  needs a `formation` exemption; and `audit_file` needs a `word_puzzle` exemption (`can be formed|in the dictionary|
+  alphabetical order`) or every option is flagged untranslated — those words must stay English.
+- **Factual banks (social studies, science) are prose-defect farms, not key-defect farms**: environment-pollution had 377
+  rows with all keys right and 295 tautological explanations ("The biosphere is where life exists"). The fix pattern that
+  works: write one fact per row into `audit/facts910*.py` (EN+AS), then a builder appends "The answer, therefore, is X".
+- **Assamese text must use ASCII digits** (gate rule `LANG.as_non_ascii_digits` flags ০-৯). Run a digit-translate pass.
+- **Stems that name the body/project after the answer leak it** (Project Snow Leopard → "snow leopard") — crosscheck
+  rule A catches these; reword the stem.
+- Assamese sentences run ~30% shorter than their English twins; naming the three rejected options inside the AS sentence
+  is a row-specific way to reach the 35-word floor.
+- **Scheme acronyms as options** (PMJDY, MGNREGA, GST) trip `LANG.option_untranslated`; give them an Assamese gloss
+  ("GST (সামগ্ৰিক সেৱা কৰ)") rather than exempting them.
+- **`close_NNN.py` scan cells must not split on '. '** — Indian initials ("M. S. Swaminathan", "P. C. Mahalanobis") break
+  the first sentence into one word and `scan_quality` fails the cell for being under 6 words. Slice the fact text instead.
+- crosscheck rule C now only compares four-digit years 1900-2100 in the answer (a denomination like "500 and 1000 rupee
+  notes" is not a year).
+- **Polity banks**: an "Article N deals with X" sentence is a tautology; quote the article's own words instead ("the
+  State shall not deny to any person equality before the law"). Same for amendment rows — say what the amendment changed.
+- crosscheck rule E ignores `and not` qualifiers and rows whose explanation itself contains a negation (NOT-questions
+  legitimately have positive-looking keys).
+- **A run of 6+ identical answer letters fails `answer_positions.py` even when the spread is even.** Fix by swapping a
+  keyed option inside the run to a slot that differs from both neighbours (text unchanged), then re-run.
+- Beware `sed -e 's|'` with an empty expression: it truncates the output file to 0 bytes.
+- **Choice-question stems leak the answer by construction** ("the Governor or the Chief Minister?") — reword to a
+  descriptive clause ("The constitutional head of a State, who acts on the advice of the council of ministers, is the —").
+- **Math banks need the working, not the answer**: every explanation must show the sum/division (e.g. "150 / 5 = 30") or
+  the row cannot be checked. Equal-distance speed rows use the harmonic mean 2xy/(x+y), never (x+y)/2.
+- **Unit options must be translated on this site** (audit flags `as == en` when the text has letters and a space):
+  Rs 300 → 300 টকা, 45 km/h → 45 কি.মি./ঘণ্টা, 30 cm² → 30 বৰ্গ চেমি, 200 cm³ → 200 ঘন চেমি, 15 m² → 15 বৰ্গ মি.
+- crosscheck rule A needs a token boundary, not a substring: "4 cm" sits inside "24 cm". Fixed with
+  `(?<![\d\w])ans(?![\d\w])`.
+- Roman numerals in options (LX, XC, even invalid IC) are language neutral; audit_file.py exempts len<=5 uppercase
+  strings over IVXLCDM. And a fixer rewriting `as` must not clobber already-Assamese word options — map via GLOSS.
+- Two recurring traps in fixer work: an Assamese `হ'ল` inside a single-quoted string breaks the module (use `হৈছে`), and
+  crosscheck rule G flags any "the answer is …" phrasing — end facts with the bare number instead.

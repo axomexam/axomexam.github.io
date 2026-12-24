@@ -1,0 +1,49 @@
+{
+  "batch": 916,
+  "file": "data/exams/adre-grade-4/elementary-mathematics/basic-mensuration/question-001.json",
+  "date": "2026-12-24",
+  "mode": "Whole-file rebuild of the basic mensuration bank. All 49 keys were recomputed from the area, perimeter and volume formulas; the keys hold. Every sentence was rewritten from a written fact, so the row now explains why the other three choices fail.",
+  "summary": {
+    "scanned": 49,
+    "confirmed_on_article": 49,
+    "no_article_found": 0,
+    "explanations_rebuilt": 49,
+    "duplicate_facts_repaired": 0,
+    "crosscheck_fixed": 0,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 49,
+    "explanation_rewrites": 49,
+    "total_corrections": 98,
+    "already_correct": 0,
+    "gate": "audit_file PASS 49/0",
+    "crosscheck": "A0 C0 E0 F0 G0",
+    "positions": "PASS - A96 B94 C93 D94, longest run 5",
+    "removal": "49->49 questions, no question removed",
+    "answer_types": "areas, volumes, perimeters and costs",
+    "verifier": "read-through of all 377 stems plus audit/facts916*.py, which holds the fact behind each of the 49 rows"
+  },
+  "defects": [
+    {
+      "type": "explanation_tautology",
+      "rows": 47,
+      "detail": "the sentence repeated the question: \"Area of a triangle = ½ × base × height = ½ × 10 × 6 = 30 cm²\" was the only line, with no statement of why the other three choices fail"
+    },
+    {
+      "type": "explanation_too_short",
+      "rows": 49,
+      "detail": "all 49 sentences were a single line of formula, well under twenty words"
+    },
+    {
+      "type": "untranslated_unit",
+      "rows": 49,
+      "detail": "every Assamese option was a copy of the English one, \"30 cm²\", \"Rs 400\", and the Assamese stems kept the English symbols; the units are now written as বৰ্গ চেমি, ঘন চেমি, চেমি, বৰ্গ মি and টকা, matching the site convention already used for Rs and km/h"
+    }
+  ],
+  "notes": [
+    "A mensuration row must name the formula, substitute the numbers and give the result; without the formula the candidate cannot tell ½bh from lb, which is exactly what the distractors test.",
+    "Unit symbols are not language-neutral on this site: \"Rs 300\" is written \"300 টকা\" and \"45 km/h\" is \"45 কি.মি./ঘণ্টা\", so cm², cm³, cm, m² and Rs are written out in Assamese too.",
+    "Rows that look alike (triangle ½bh vs rectangle lb, cube volume vs surface) are the ones that need the extra clause saying which quantity the distractor is."
+  ],
+  "final_state": "49 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+}

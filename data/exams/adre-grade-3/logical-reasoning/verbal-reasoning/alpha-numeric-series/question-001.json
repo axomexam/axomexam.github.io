@@ -3,97 +3,97 @@
     "id": "alpha-numeric-series-001",
     "q": {
       "en": "Find the next term: A1, B4, C9, D16, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A1, B4, C9, D16, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A1, B4, C9, D16, ?"
     },
     "options": [
       {
-        "en": "E25",
-        "as": "E25"
+        "en": "E26",
+        "as": "E26"
       },
       {
         "en": "F25",
         "as": "F25"
       },
       {
-        "en": "E24",
-        "as": "E24"
+        "en": "E25",
+        "as": "E25"
       },
       {
-        "en": "E26",
-        "as": "E26"
+        "en": "E24",
+        "as": "E24"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The letters move 1 step(s) forward and the numbers are the squares 1, 4, 9, 16, 25, so the next term is E25.",
-      "as": "আখৰবোৰ 1 খোজ আগলৈ যায় আৰু সংখ্যাবোৰ বৰ্গ 1, 4, 9, 16, 25, গতিকে পিছৰ পদ E25।"
+      "en": "The series is A1, B4, C9, D16. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E. The numbers are the squares of the counting numbers, so the number channel runs 1, 4, 9, 16, 25. Extending both channels one step further gives E25, so option C is right.",
+      "as": "শ্ৰেণীটো A1, B4, C9, D16। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ বৰ্গ, গতিকে সংখ্যাৰ শৃংখলা 1, 4, 9, 16, 25। দুয়োটা শৃংখল এখোজ আগবঢ়ালে E25 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-002",
     "q": {
       "en": "Find the next term: B1, D4, F9, H16, ?",
-      "as": "পিছৰ পদটো বিচাৰক: B1, D4, F9, H16, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: B1, D4, F9, H16, ?"
     },
     "options": [
       {
-        "en": "J24",
-        "as": "J24"
+        "en": "J26",
+        "as": "J26"
       },
       {
         "en": "K25",
         "as": "K25"
       },
       {
-        "en": "J26",
-        "as": "J26"
-      },
-      {
         "en": "J25",
         "as": "J25"
+      },
+      {
+        "en": "J24",
+        "as": "J24"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The letters move 2 step(s) forward and the numbers are the squares 1, 4, 9, 16, 25, so the next term is J25.",
-      "as": "আখৰবোৰ 2 খোজ আগলৈ যায় আৰু সংখ্যাবোৰ বৰ্গ 1, 4, 9, 16, 25, গতিকে পিছৰ পদ J25।"
+      "en": "The series is B1, D4, F9, H16. The letters move 2 steps forward each time, so the letter channel runs B, D, F, H, J. The numbers are the squares of the counting numbers, so the number channel runs 1, 4, 9, 16, 25. Extending both channels one step further gives J25, so option C is right.",
+      "as": "শ্ৰেণীটো B1, D4, F9, H16। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা B, D, F, H, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ বৰ্গ, গতিকে সংখ্যাৰ শৃংখলা 1, 4, 9, 16, 25। দুয়োটা শৃংখল এখোজ আগবঢ়ালে J25 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-003",
     "q": {
       "en": "Find the next term: A1, C4, E9, G16, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A1, C4, E9, G16, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A1, C4, E9, G16, ?"
     },
     "options": [
-      {
-        "en": "J25",
-        "as": "J25"
-      },
-      {
-        "en": "I25",
-        "as": "I25"
-      },
       {
         "en": "I24",
         "as": "I24"
       },
       {
+        "en": "J25",
+        "as": "J25"
+      },
+      {
         "en": "I26",
         "as": "I26"
+      },
+      {
+        "en": "I25",
+        "as": "I25"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The letters move 2 step(s) forward and the numbers are the squares 1, 4, 9, 16, 25, so the next term is I25.",
-      "as": "আখৰবোৰ 2 খোজ আগলৈ যায় আৰু সংখ্যাবোৰ বৰ্গ 1, 4, 9, 16, 25, গতিকে পিছৰ পদ I25।"
+      "en": "The series is A1, C4, E9, G16. The letters move 2 steps forward each time, so the letter channel runs A, C, E, G, I. The numbers are the squares of the counting numbers, so the number channel runs 1, 4, 9, 16, 25. Extending both channels one step further gives I25, so option D is right.",
+      "as": "শ্ৰেণীটো A1, C4, E9, G16। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, C, E, G, I। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ বৰ্গ, গতিকে সংখ্যাৰ শৃংখলা 1, 4, 9, 16, 25। দুয়োটা শৃংখল এখোজ আগবঢ়ালে I25 পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-004",
     "q": {
       "en": "Find the next term: C1, F4, I9, L16, ?",
-      "as": "পিছৰ পদটো বিচাৰক: C1, F4, I9, L16, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: C1, F4, I9, L16, ?"
     },
     "options": [
       {
@@ -101,12 +101,12 @@
         "as": "O25"
       },
       {
-        "en": "O26",
-        "as": "O26"
-      },
-      {
         "en": "P25",
         "as": "P25"
+      },
+      {
+        "en": "O26",
+        "as": "O26"
       },
       {
         "en": "O24",
@@ -115,17 +115,21 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The letters move 3 step(s) forward and the numbers are the squares 1, 4, 9, 16, 25, so the next term is O25.",
-      "as": "আখৰবোৰ 3 খোজ আগলৈ যায় আৰু সংখ্যাবোৰ বৰ্গ 1, 4, 9, 16, 25, গতিকে পিছৰ পদ O25।"
+      "en": "The series is C1, F4, I9, L16. The letters move 3 steps forward each time, so the letter channel runs C, F, I, L, O. The numbers are the squares of the counting numbers, so the number channel runs 1, 4, 9, 16, 25. Extending both channels one step further gives O25, so option A is right.",
+      "as": "শ্ৰেণীটো C1, F4, I9, L16। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা C, F, I, L, O। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ বৰ্গ, গতিকে সংখ্যাৰ শৃংখলা 1, 4, 9, 16, 25। দুয়োটা শৃংখল এখোজ আগবঢ়ালে O25 পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-005",
     "q": {
       "en": "Find the next term: E1, F4, G9, H16, ?",
-      "as": "পিছৰ পদটো বিচাৰক: E1, F4, G9, H16, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: E1, F4, G9, H16, ?"
     },
     "options": [
+      {
+        "en": "I25",
+        "as": "I25"
+      },
       {
         "en": "J25",
         "as": "J25"
@@ -135,64 +139,56 @@
         "as": "I26"
       },
       {
-        "en": "I25",
-        "as": "I25"
-      },
-      {
         "en": "I24",
         "as": "I24"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The letters move 1 step(s) forward and the numbers are the squares 1, 4, 9, 16, 25, so the next term is I25.",
-      "as": "আখৰবোৰ 1 খোজ আগলৈ যায় আৰু সংখ্যাবোৰ বৰ্গ 1, 4, 9, 16, 25, গতিকে পিছৰ পদ I25।"
+      "en": "The series is E1, F4, G9, H16. The letters move 1 step forward each time, so the letter channel runs E, F, G, H, I. The numbers are the squares of the counting numbers, so the number channel runs 1, 4, 9, 16, 25. Extending both channels one step further gives I25, so option A is right.",
+      "as": "শ্ৰেণীটো E1, F4, G9, H16। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা E, F, G, H, I। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ বৰ্গ, গতিকে সংখ্যাৰ শৃংখলা 1, 4, 9, 16, 25। দুয়োটা শৃংখল এখোজ আগবঢ়ালে I25 পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-006",
     "q": {
       "en": "Find the next term: F1, H4, J9, L16, ?",
-      "as": "পিছৰ পদটো বিচাৰক: F1, H4, J9, L16, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: F1, H4, J9, L16, ?"
     },
     "options": [
-      {
-        "en": "N26",
-        "as": "N26"
-      },
       {
         "en": "N25",
         "as": "N25"
       },
       {
-        "en": "N24",
-        "as": "N24"
-      },
-      {
         "en": "O25",
         "as": "O25"
+      },
+      {
+        "en": "N26",
+        "as": "N26"
+      },
+      {
+        "en": "N24",
+        "as": "N24"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The letters move 2 step(s) forward and the numbers are the squares 1, 4, 9, 16, 25, so the next term is N25.",
-      "as": "আখৰবোৰ 2 খোজ আগলৈ যায় আৰু সংখ্যাবোৰ বৰ্গ 1, 4, 9, 16, 25, গতিকে পিছৰ পদ N25।"
+      "en": "The series is F1, H4, J9, L16. The letters move 2 steps forward each time, so the letter channel runs F, H, J, L, N. The numbers are the squares of the counting numbers, so the number channel runs 1, 4, 9, 16, 25. Extending both channels one step further gives N25, so option A is right.",
+      "as": "শ্ৰেণীটো F1, H4, J9, L16। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা F, H, J, L, N। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ বৰ্গ, গতিকে সংখ্যাৰ শৃংখলা 1, 4, 9, 16, 25। দুয়োটা শৃংখল এখোজ আগবঢ়ালে N25 পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-007",
     "q": {
       "en": "Find the next term: 2A, 4B, 6C, 8D, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 2A, 4B, 6C, 8D, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 2A, 4B, 6C, 8D, ?"
     },
     "options": [
       {
         "en": "11E",
         "as": "11E"
-      },
-      {
-        "en": "9E",
-        "as": "9E"
       },
       {
         "en": "10F",
@@ -201,51 +197,59 @@
       {
         "en": "10E",
         "as": "10E"
+      },
+      {
+        "en": "9E",
+        "as": "9E"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The numbers increase by 2 and the letters move 1 step(s) forward, so the next term is 10E.",
-      "as": "সংখ্যাবোৰ 2 ৰে বাঢ়ে আৰু আখৰবোৰ 1 খোজ আগলৈ যায়, গতিকে পিছৰ পদ 10E।"
+      "en": "The series is 2A, 4B, 6C, 8D. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 2, 4, 6, 8, 10. Extending both channels one step further gives 10E, so option C is right.",
+      "as": "শ্ৰেণীটো 2A, 4B, 6C, 8D। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 2, 4, 6, 8, 10। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 10E পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-008",
     "q": {
       "en": "Find the next term: 3B, 6D, 9F, 12H, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 3B, 6D, 9F, 12H, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 3B, 6D, 9F, 12H, ?"
     },
     "options": [
-      {
-        "en": "15K",
-        "as": "15K"
-      },
       {
         "en": "15J",
         "as": "15J"
       },
       {
-        "en": "14J",
-        "as": "14J"
+        "en": "15K",
+        "as": "15K"
       },
       {
         "en": "16J",
         "as": "16J"
+      },
+      {
+        "en": "14J",
+        "as": "14J"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The numbers increase by 3 and the letters move 2 step(s) forward, so the next term is 15J.",
-      "as": "সংখ্যাবোৰ 3 ৰে বাঢ়ে আৰু আখৰবোৰ 2 খোজ আগলৈ যায়, গতিকে পিছৰ পদ 15J।"
+      "en": "The series is 3B, 6D, 9F, 12H. The letters move 2 steps forward each time, so the letter channel runs B, D, F, H, J. The numbers are the counting numbers, rising by 3 each time, so the number channel runs 3, 6, 9, 12, 15. Extending both channels one step further gives 15J, so option A is right.",
+      "as": "শ্ৰেণীটো 3B, 6D, 9F, 12H। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা B, D, F, H, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 3 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 3, 6, 9, 12, 15। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 15J পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-009",
     "q": {
       "en": "Find the next term: 1A, 3C, 5E, 7G, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 1A, 3C, 5E, 7G, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 1A, 3C, 5E, 7G, ?"
     },
     "options": [
+      {
+        "en": "9J",
+        "as": "9J"
+      },
       {
         "en": "9I",
         "as": "9I"
@@ -257,55 +261,55 @@
       {
         "en": "8I",
         "as": "8I"
-      },
-      {
-        "en": "9J",
-        "as": "9J"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The numbers increase by 2 and the letters move 2 step(s) forward, so the next term is 9I.",
-      "as": "সংখ্যাবোৰ 2 ৰে বাঢ়ে আৰু আখৰবোৰ 2 খোজ আগলৈ যায়, গতিকে পিছৰ পদ 9I।"
+      "en": "The series is 1A, 3C, 5E, 7G. The letters move 2 steps forward each time, so the letter channel runs A, C, E, G, I. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 1, 3, 5, 7, 9. Extending both channels one step further gives 9I, so option B is right.",
+      "as": "শ্ৰেণীটো 1A, 3C, 5E, 7G। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, C, E, G, I। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 3, 5, 7, 9। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 9I পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-010",
     "q": {
       "en": "Find the next term: 5C, 10D, 15E, 20F, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 5C, 10D, 15E, 20F, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 5C, 10D, 15E, 20F, ?"
     },
     "options": [
-      {
-        "en": "26G",
-        "as": "26G"
-      },
       {
         "en": "24G",
         "as": "24G"
       },
       {
-        "en": "25G",
-        "as": "25G"
-      },
-      {
         "en": "25H",
         "as": "25H"
+      },
+      {
+        "en": "26G",
+        "as": "26G"
+      },
+      {
+        "en": "25G",
+        "as": "25G"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The numbers increase by 5 and the letters move 1 step(s) forward, so the next term is 25G.",
-      "as": "সংখ্যাবোৰ 5 ৰে বাঢ়ে আৰু আখৰবোৰ 1 খোজ আগলৈ যায়, গতিকে পিছৰ পদ 25G।"
+      "en": "The series is 5C, 10D, 15E, 20F. The letters move 1 step forward each time, so the letter channel runs C, D, E, F, G. The numbers are the counting numbers, rising by 5 each time, so the number channel runs 5, 10, 15, 20, 25. Extending both channels one step further gives 25G, so option D is right.",
+      "as": "শ্ৰেণীটো 5C, 10D, 15E, 20F। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা C, D, E, F, G। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 5 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 5, 10, 15, 20, 25। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 25G পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-011",
     "q": {
       "en": "Find the next term: 4A, 6D, 8G, 10J, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 4A, 6D, 8G, 10J, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 4A, 6D, 8G, 10J, ?"
     },
     "options": [
+      {
+        "en": "13M",
+        "as": "13M"
+      },
       {
         "en": "12N",
         "as": "12N"
@@ -317,29 +321,21 @@
       {
         "en": "11M",
         "as": "11M"
-      },
-      {
-        "en": "13M",
-        "as": "13M"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The numbers increase by 2 and the letters move 3 step(s) forward, so the next term is 12M.",
-      "as": "সংখ্যাবোৰ 2 ৰে বাঢ়ে আৰু আখৰবোৰ 3 খোজ আগলৈ যায়, গতিকে পিছৰ পদ 12M।"
+      "en": "The series is 4A, 6D, 8G, 10J. The letters move 3 steps forward each time, so the letter channel runs A, D, G, J, M. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 4, 6, 8, 10, 12. Extending both channels one step further gives 12M, so option C is right.",
+      "as": "শ্ৰেণীটো 4A, 6D, 8G, 10J। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, D, G, J, M। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 4, 6, 8, 10, 12। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 12M পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-012",
     "q": {
       "en": "Find the next term: 6E, 9G, 12I, 15K, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 6E, 9G, 12I, 15K, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 6E, 9G, 12I, 15K, ?"
     },
     "options": [
-      {
-        "en": "19M",
-        "as": "19M"
-      },
       {
         "en": "18N",
         "as": "18N"
@@ -349,53 +345,61 @@
         "as": "18M"
       },
       {
+        "en": "19M",
+        "as": "19M"
+      },
+      {
         "en": "17M",
         "as": "17M"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The numbers increase by 3 and the letters move 2 step(s) forward, so the next term is 18M.",
-      "as": "সংখ্যাবোৰ 3 ৰে বাঢ়ে আৰু আখৰবোৰ 2 খোজ আগলৈ যায়, গতিকে পিছৰ পদ 18M।"
+      "en": "The series is 6E, 9G, 12I, 15K. The letters move 2 steps forward each time, so the letter channel runs E, G, I, K, M. The numbers are the counting numbers, rising by 3 each time, so the number channel runs 6, 9, 12, 15, 18. Extending both channels one step further gives 18M, so option B is right.",
+      "as": "শ্ৰেণীটো 6E, 9G, 12I, 15K। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা E, G, I, K, M। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 3 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 6, 9, 12, 15, 18। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 18M পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-013",
     "q": {
       "en": "Find the next term: 10A, 20B, 30C, 40D, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 10A, 20B, 30C, 40D, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 10A, 20B, 30C, 40D, ?"
     },
     "options": [
       {
-        "en": "51E",
-        "as": "51E"
+        "en": "50F",
+        "as": "50F"
       },
       {
         "en": "50E",
         "as": "50E"
       },
       {
-        "en": "49E",
-        "as": "49E"
+        "en": "51E",
+        "as": "51E"
       },
       {
-        "en": "50F",
-        "as": "50F"
+        "en": "49E",
+        "as": "49E"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The numbers increase by 10 and the letters move 1 step(s) forward, so the next term is 50E.",
-      "as": "সংখ্যাবোৰ 10 ৰে বাঢ়ে আৰু আখৰবোৰ 1 খোজ আগলৈ যায়, গতিকে পিছৰ পদ 50E।"
+      "en": "The series is 10A, 20B, 30C, 40D. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E. The numbers are the counting numbers, rising by 10 each time, so the number channel runs 10, 20, 30, 40, 50. Extending both channels one step further gives 50E, so option B is right.",
+      "as": "শ্ৰেণীটো 10A, 20B, 30C, 40D। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 10 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 10, 20, 30, 40, 50। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 50E পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-014",
     "q": {
       "en": "Find the next term: 7F, 14H, 21J, 28L, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 7F, 14H, 21J, 28L, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 7F, 14H, 21J, 28L, ?"
     },
     "options": [
+      {
+        "en": "34N",
+        "as": "34N"
+      },
       {
         "en": "35O",
         "as": "35O"
@@ -405,30 +409,26 @@
         "as": "36N"
       },
       {
-        "en": "34N",
-        "as": "34N"
-      },
-      {
         "en": "35N",
         "as": "35N"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The numbers increase by 7 and the letters move 2 step(s) forward, so the next term is 35N.",
-      "as": "সংখ্যাবোৰ 7 ৰে বাঢ়ে আৰু আখৰবোৰ 2 খোজ আগলৈ যায়, গতিকে পিছৰ পদ 35N।"
+      "en": "The series is 7F, 14H, 21J, 28L. The letters move 2 steps forward each time, so the letter channel runs F, H, J, L, N. The numbers are the counting numbers, rising by 7 each time, so the number channel runs 7, 14, 21, 28, 35. Extending both channels one step further gives 35N, so option D is right.",
+      "as": "শ্ৰেণীটো 7F, 14H, 21J, 28L। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা F, H, J, L, N। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 7 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 7, 14, 21, 28, 35। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 35N পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-015",
     "q": {
       "en": "Find the next term: A1, B2, C3, D4, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A1, B2, C3, D4, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A1, B2, C3, D4, ?"
     },
     "options": [
       {
-        "en": "E4",
-        "as": "E4"
+        "en": "E6",
+        "as": "E6"
       },
       {
         "en": "F5",
@@ -439,60 +439,60 @@
         "as": "E5"
       },
       {
-        "en": "E6",
-        "as": "E6"
+        "en": "E4",
+        "as": "E4"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each number is the position of its letter in the alphabet, so E is 5 and the next term is E5.",
-      "as": "প্ৰতিটো সংখ্যা তাৰ আখৰৰ বৰ্ণমালাৰ স্থান, গতিকে E হৈছে 5 আৰু পিছৰ পদ E5।"
+      "en": "The series is A1, B2, C3, D4. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5. Extending both channels one step further gives E5, so option C is right.",
+      "as": "শ্ৰেণীটো A1, B2, C3, D4। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5। দুয়োটা শৃংখল এখোজ আগবঢ়ালে E5 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-016",
     "q": {
       "en": "Find the next term: A1, C3, E5, G7, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A1, C3, E5, G7, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A1, C3, E5, G7, ?"
     },
     "options": [
       {
-        "en": "I9",
-        "as": "I9"
+        "en": "I10",
+        "as": "I10"
       },
       {
         "en": "J9",
         "as": "J9"
       },
       {
-        "en": "I10",
-        "as": "I10"
+        "en": "I9",
+        "as": "I9"
       },
       {
         "en": "I8",
         "as": "I8"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Each number is the position of its letter in the alphabet, so I is 9 and the next term is I9.",
-      "as": "প্ৰতিটো সংখ্যা তাৰ আখৰৰ বৰ্ণমালাৰ স্থান, গতিকে I হৈছে 9 আৰু পিছৰ পদ I9।"
+      "en": "The series is A1, C3, E5, G7. The letters move 2 steps forward each time, so the letter channel runs A, C, E, G, I. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 1, 3, 5, 7, 9. Extending both channels one step further gives I9, so option C is right.",
+      "as": "শ্ৰেণীটো A1, C3, E5, G7। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, C, E, G, I। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 3, 5, 7, 9। দুয়োটা শৃংখল এখোজ আগবঢ়ালে I9 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-017",
     "q": {
       "en": "Find the next term: B2, E5, H8, K11, ?",
-      "as": "পিছৰ পদটো বিচাৰক: B2, E5, H8, K11, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: B2, E5, H8, K11, ?"
     },
     "options": [
       {
-        "en": "O14",
-        "as": "O14"
-      },
-      {
         "en": "N15",
         "as": "N15"
+      },
+      {
+        "en": "O14",
+        "as": "O14"
       },
       {
         "en": "N14",
@@ -505,24 +505,24 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each number is the position of its letter in the alphabet, so N is 14 and the next term is N14.",
-      "as": "প্ৰতিটো সংখ্যা তাৰ আখৰৰ বৰ্ণমালাৰ স্থান, গতিকে N হৈছে 14 আৰু পিছৰ পদ N14।"
+      "en": "The series is B2, E5, H8, K11. The letters move 3 steps forward each time, so the letter channel runs B, E, H, K, N. The numbers are the counting numbers, rising by 3 each time, so the number channel runs 2, 5, 8, 11, 14. Extending both channels one step further gives N14, so option C is right.",
+      "as": "শ্ৰেণীটো B2, E5, H8, K11। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা B, E, H, K, N। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 3 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 2, 5, 8, 11, 14। দুয়োটা শৃংখল এখোজ আগবঢ়ালে N14 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-018",
     "q": {
       "en": "Find the next term: C3, E5, G7, I9, ?",
-      "as": "পিছৰ পদটো বিচাৰক: C3, E5, G7, I9, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: C3, E5, G7, I9, ?"
     },
     "options": [
       {
-        "en": "L11",
-        "as": "L11"
-      },
-      {
         "en": "K10",
         "as": "K10"
+      },
+      {
+        "en": "L11",
+        "as": "L11"
       },
       {
         "en": "K12",
@@ -535,75 +535,105 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each number is the position of its letter in the alphabet, so K is 11 and the next term is K11.",
-      "as": "প্ৰতিটো সংখ্যা তাৰ আখৰৰ বৰ্ণমালাৰ স্থান, গতিকে K হৈছে 11 আৰু পিছৰ পদ K11।"
+      "en": "The series is C3, E5, G7, I9. The letters move 2 steps forward each time, so the letter channel runs C, E, G, I, K. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 3, 5, 7, 9, 11. Extending both channels one step further gives K11, so option D is right.",
+      "as": "শ্ৰেণীটো C3, E5, G7, I9। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা C, E, G, I, K। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 3, 5, 7, 9, 11। দুয়োটা শৃংখল এখোজ আগবঢ়ালে K11 পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-019",
     "q": {
       "en": "Find the next term: A1, D4, G7, J10, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A1, D4, G7, J10, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A1, D4, G7, J10, ?"
     },
     "options": [
       {
-        "en": "M12",
-        "as": "M12"
+        "en": "M13",
+        "as": "M13"
       },
       {
         "en": "N13",
         "as": "N13"
       },
       {
-        "en": "M13",
-        "as": "M13"
-      },
-      {
         "en": "M14",
         "as": "M14"
+      },
+      {
+        "en": "M12",
+        "as": "M12"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Each number is the position of its letter in the alphabet, so M is 13 and the next term is M13.",
-      "as": "প্ৰতিটো সংখ্যা তাৰ আখৰৰ বৰ্ণমালাৰ স্থান, গতিকে M হৈছে 13 আৰু পিছৰ পদ M13।"
+      "en": "The series is A1, D4, G7, J10. The letters move 3 steps forward each time, so the letter channel runs A, D, G, J, M. The numbers are the counting numbers, rising by 3 each time, so the number channel runs 1, 4, 7, 10, 13. Extending both channels one step further gives M13, so option A is right.",
+      "as": "শ্ৰেণীটো A1, D4, G7, J10। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, D, G, J, M। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 3 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 4, 7, 10, 13। দুয়োটা শৃংখল এখোজ আগবঢ়ালে M13 পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-020",
     "q": {
       "en": "Find the next term: E5, G7, I9, K11, ?",
-      "as": "পিছৰ পদটো বিচাৰক: E5, G7, I9, K11, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: E5, G7, I9, K11, ?"
     },
     "options": [
       {
-        "en": "M13",
-        "as": "M13"
-      },
-      {
         "en": "M12",
         "as": "M12"
+      },
+      {
+        "en": "N13",
+        "as": "N13"
       },
       {
         "en": "M14",
         "as": "M14"
       },
       {
-        "en": "N13",
-        "as": "N13"
+        "en": "M13",
+        "as": "M13"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Each number is the position of its letter in the alphabet, so M is 13 and the next term is M13.",
-      "as": "প্ৰতিটো সংখ্যা তাৰ আখৰৰ বৰ্ণমালাৰ স্থান, গতিকে M হৈছে 13 আৰু পিছৰ পদ M13।"
+      "en": "The series is E5, G7, I9, K11. The letters move 2 steps forward each time, so the letter channel runs E, G, I, K, M. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 5, 7, 9, 11, 13. Extending both channels one step further gives M13, so option D is right.",
+      "as": "শ্ৰেণীটো E5, G7, I9, K11। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা E, G, I, K, M। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 5, 7, 9, 11, 13। দুয়োটা শৃংখল এখোজ আগবঢ়ালে M13 পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-021",
     "q": {
       "en": "Find the next term: G7, J10, M13, P16, ?",
-      "as": "পিছৰ পদটো বিচাৰক: G7, J10, M13, P16, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: G7, J10, M13, P16, ?"
+    },
+    "options": [
+      {
+        "en": "T19",
+        "as": "T19"
+      },
+      {
+        "en": "S19",
+        "as": "S19"
+      },
+      {
+        "en": "S20",
+        "as": "S20"
+      },
+      {
+        "en": "S18",
+        "as": "S18"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The series is G7, J10, M13, P16. The letters move 3 steps forward each time, so the letter channel runs G, J, M, P, S. The numbers are the counting numbers, rising by 3 each time, so the number channel runs 7, 10, 13, 16, 19. Extending both channels one step further gives S19, so option B is right.",
+      "as": "শ্ৰেণীটো G7, J10, M13, P16। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা G, J, M, P, S। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 3 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 7, 10, 13, 16, 19। দুয়োটা শৃংখল এখোজ আগবঢ়ালে S19 পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
+    }
+  },
+  {
+    "id": "alpha-numeric-series-022",
+    "q": {
+      "en": "Find the next term: K11, M13, O15, Q17, ?",
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: K11, M13, O15, Q17, ?"
     },
     "options": [
       {
@@ -625,51 +655,17 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each number is the position of its letter in the alphabet, so S is 19 and the next term is S19.",
-      "as": "প্ৰতিটো সংখ্যা তাৰ আখৰৰ বৰ্ণমালাৰ স্থান, গতিকে S হৈছে 19 আৰু পিছৰ পদ S19।"
-    }
-  },
-  {
-    "id": "alpha-numeric-series-022",
-    "q": {
-      "en": "Find the next term: K11, M13, O15, Q17, ?",
-      "as": "পিছৰ পদটো বিচাৰক: K11, M13, O15, Q17, ?"
-    },
-    "options": [
-      {
-        "en": "S19",
-        "as": "S19"
-      },
-      {
-        "en": "T19",
-        "as": "T19"
-      },
-      {
-        "en": "S18",
-        "as": "S18"
-      },
-      {
-        "en": "S20",
-        "as": "S20"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Each number is the position of its letter in the alphabet, so S is 19 and the next term is S19.",
-      "as": "প্ৰতিটো সংখ্যা তাৰ আখৰৰ বৰ্ণমালাৰ স্থান, গতিকে S হৈছে 19 আৰু পিছৰ পদ S19।"
+      "en": "The series is K11, M13, O15, Q17. The letters move 2 steps forward each time, so the letter channel runs K, M, O, Q, S. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 11, 13, 15, 17, 19. Extending both channels one step further gives S19, so option D is right.",
+      "as": "শ্ৰেণীটো K11, M13, O15, Q17। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা K, M, O, Q, S। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 11, 13, 15, 17, 19। দুয়োটা শৃংখল এখোজ আগবঢ়ালে S19 পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-023",
     "q": {
-      "en": "What comes next: 1A, 2B, 3C, 4D, ?",
-      "as": "পিছত কি আহে: 1A, 2B, 3C, 4D, ?"
+      "en": "Find the next term: 1A, 2B, 3C, 4D, ?",
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 1A, 2B, 3C, 4D, ?"
     },
     "options": [
-      {
-        "en": "3E",
-        "as": "3E"
-      },
       {
         "en": "5E",
         "as": "5E"
@@ -679,21 +675,25 @@
         "as": "5F"
       },
       {
-        "en": "7E",
-        "as": "7E"
+        "en": "6E",
+        "as": "6E"
+      },
+      {
+        "en": "4E",
+        "as": "4E"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The number increases by 1 and the letter advances 1 step(s), giving 5E.",
-      "as": "সংখ্যাটো 1 ৰে বাঢ়ে আৰু আখৰটো 1 খোজ আগবাঢ়ে, গতিকে 5E।"
+      "en": "The series is 1A, 2B, 3C, 4D. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5. Extending both channels one step further gives 5E, so option A is right.",
+      "as": "শ্ৰেণীটো 1A, 2B, 3C, 4D। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 5E পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-024",
     "q": {
-      "en": "What comes next: 2B, 5D, 8F, 11H, ?",
-      "as": "পিছত কি আহে: 2B, 5D, 8F, 11H, ?"
+      "en": "Find the next term: 2B, 5D, 8F, 11H, ?",
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 2B, 5D, 8F, 11H, ?"
     },
     "options": [
       {
@@ -701,38 +701,34 @@
         "as": "14J"
       },
       {
-        "en": "16J",
-        "as": "16J"
-      },
-      {
-        "en": "12J",
-        "as": "12J"
-      },
-      {
         "en": "14K",
         "as": "14K"
+      },
+      {
+        "en": "15J",
+        "as": "15J"
+      },
+      {
+        "en": "13J",
+        "as": "13J"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The number increases by 3 and the letter advances 2 step(s), giving 14J.",
-      "as": "সংখ্যাটো 3 ৰে বাঢ়ে আৰু আখৰটো 2 খোজ আগবাঢ়ে, গতিকে 14J।"
+      "en": "The series is 2B, 5D, 8F, 11H. The letters move 2 steps forward each time, so the letter channel runs B, D, F, H, J. The numbers are the counting numbers, rising by 3 each time, so the number channel runs 2, 5, 8, 11, 14. Extending both channels one step further gives 14J, so option A is right.",
+      "as": "শ্ৰেণীটো 2B, 5D, 8F, 11H। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা B, D, F, H, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 3 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 2, 5, 8, 11, 14। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 14J পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-025",
     "q": {
-      "en": "What comes next: 5A, 10C, 15E, 20G, ?",
-      "as": "পিছত কি আহে: 5A, 10C, 15E, 20G, ?"
+      "en": "Find the next term: 5A, 10C, 15E, 20G, ?",
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 5A, 10C, 15E, 20G, ?"
     },
     "options": [
       {
-        "en": "27I",
-        "as": "27I"
-      },
-      {
-        "en": "23I",
-        "as": "23I"
+        "en": "26I",
+        "as": "26I"
       },
       {
         "en": "25J",
@@ -741,79 +737,83 @@
       {
         "en": "25I",
         "as": "25I"
+      },
+      {
+        "en": "24I",
+        "as": "24I"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The number increases by 5 and the letter advances 2 step(s), giving 25I.",
-      "as": "সংখ্যাটো 5 ৰে বাঢ়ে আৰু আখৰটো 2 খোজ আগবাঢ়ে, গতিকে 25I।"
+      "en": "The series is 5A, 10C, 15E, 20G. The letters move 2 steps forward each time, so the letter channel runs A, C, E, G, I. The numbers are the counting numbers, rising by 5 each time, so the number channel runs 5, 10, 15, 20, 25. Extending both channels one step further gives 25I, so option C is right.",
+      "as": "শ্ৰেণীটো 5A, 10C, 15E, 20G। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, C, E, G, I। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 5 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 5, 10, 15, 20, 25। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 25I পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-026",
     "q": {
-      "en": "What comes next: 10C, 20D, 30E, 40F, ?",
-      "as": "পিছত কি আহে: 10C, 20D, 30E, 40F, ?"
+      "en": "Find the next term: 10C, 20D, 30E, 40F, ?",
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 10C, 20D, 30E, 40F, ?"
     },
     "options": [
       {
-        "en": "48G",
-        "as": "48G"
-      },
-      {
-        "en": "52G",
-        "as": "52G"
-      },
-      {
-        "en": "50G",
-        "as": "50G"
+        "en": "49G",
+        "as": "49G"
       },
       {
         "en": "50H",
         "as": "50H"
+      },
+      {
+        "en": "51G",
+        "as": "51G"
+      },
+      {
+        "en": "50G",
+        "as": "50G"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The number increases by 10 and the letter advances 1 step(s), giving 50G.",
-      "as": "সংখ্যাটো 10 ৰে বাঢ়ে আৰু আখৰটো 1 খোজ আগবাঢ়ে, গতিকে 50G।"
+      "en": "The series is 10C, 20D, 30E, 40F. The letters move 1 step forward each time, so the letter channel runs C, D, E, F, G. The numbers are the counting numbers, rising by 10 each time, so the number channel runs 10, 20, 30, 40, 50. Extending both channels one step further gives 50G, so option D is right.",
+      "as": "শ্ৰেণীটো 10C, 20D, 30E, 40F। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা C, D, E, F, G। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 10 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 10, 20, 30, 40, 50। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 50G পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-027",
     "q": {
-      "en": "What comes next: 3A, 7D, 11G, 15J, ?",
-      "as": "পিছত কি আহে: 3A, 7D, 11G, 15J, ?"
+      "en": "Find the next term: 3A, 7D, 11G, 15J, ?",
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 3A, 7D, 11G, 15J, ?"
     },
     "options": [
       {
-        "en": "19M",
-        "as": "19M"
-      },
-      {
-        "en": "21M",
-        "as": "21M"
-      },
-      {
-        "en": "17M",
-        "as": "17M"
+        "en": "18M",
+        "as": "18M"
       },
       {
         "en": "19N",
         "as": "19N"
+      },
+      {
+        "en": "20M",
+        "as": "20M"
+      },
+      {
+        "en": "19M",
+        "as": "19M"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The number increases by 4 and the letter advances 3 step(s), giving 19M.",
-      "as": "সংখ্যাটো 4 ৰে বাঢ়ে আৰু আখৰটো 3 খোজ আগবাঢ়ে, গতিকে 19M।"
+      "en": "The series is 3A, 7D, 11G, 15J. The letters move 3 steps forward each time, so the letter channel runs A, D, G, J, M. The numbers are the counting numbers, rising by 4 each time, so the number channel runs 3, 7, 11, 15, 19. Extending both channels one step further gives 19M, so option D is right.",
+      "as": "শ্ৰেণীটো 3A, 7D, 11G, 15J। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, D, G, J, M। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 4 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 3, 7, 11, 15, 19। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 19M পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-028",
     "q": {
-      "en": "What comes next: 20E, 40G, 60I, 80K, ?",
-      "as": "পিছত কি আহে: 20E, 40G, 60I, 80K, ?"
+      "en": "Find the next term: 20E, 40G, 60I, 80K, ?",
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 20E, 40G, 60I, 80K, ?"
     },
     "options": [
       {
@@ -821,29 +821,29 @@
         "as": "100M"
       },
       {
-        "en": "102M",
-        "as": "102M"
-      },
-      {
         "en": "100N",
         "as": "100N"
       },
       {
-        "en": "98M",
-        "as": "98M"
+        "en": "101M",
+        "as": "101M"
+      },
+      {
+        "en": "99M",
+        "as": "99M"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The number increases by 20 and the letter advances 2 step(s), giving 100M.",
-      "as": "সংখ্যাটো 20 ৰে বাঢ়ে আৰু আখৰটো 2 খোজ আগবাঢ়ে, গতিকে 100M।"
+      "en": "The series is 20E, 40G, 60I, 80K. The letters move 2 steps forward each time, so the letter channel runs E, G, I, K, M. The numbers are the counting numbers, rising by 20 each time, so the number channel runs 20, 40, 60, 80, 100. Extending both channels one step further gives 100M, so option A is right.",
+      "as": "শ্ৰেণীটো 20E, 40G, 60I, 80K। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা E, G, I, K, M। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 20 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 20, 40, 60, 80, 100। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 100M পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-029",
     "q": {
       "en": "Find the next term: Z1, Y2, X3, W4, ?",
-      "as": "পিছৰ পদটো বিচাৰক: Z1, Y2, X3, W4, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: Z1, Y2, X3, W4, ?"
     },
     "options": [
       {
@@ -851,102 +851,102 @@
         "as": "V6"
       },
       {
-        "en": "U5",
-        "as": "U5"
-      },
-      {
-        "en": "V4",
-        "as": "V4"
+        "en": "W5",
+        "as": "W5"
       },
       {
         "en": "V5",
         "as": "V5"
+      },
+      {
+        "en": "V4",
+        "as": "V4"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The letters move 1 step(s) backward and the numbers increase 1, 2, 3, 4, 5, so the next term is V5.",
-      "as": "আখৰবোৰ 1 খোজ পিছলৈ যায় আৰু সংখ্যাবোৰ 1, 2, 3, 4, 5 কৈ বাঢ়ে, গতিকে পিছৰ পদ V5।"
+      "en": "The series is Z1, Y2, X3, W4. The letters move 1 step back each time, so the letter channel runs Z, Y, X, W, V. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5. Extending both channels one step further gives V5, so option C is right.",
+      "as": "শ্ৰেণীটো Z1, Y2, X3, W4। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ পিছলৈ যায়, গতিকে আখৰৰ শৃংখলা Z, Y, X, W, V। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5। দুয়োটা শৃংখল এখোজ আগবঢ়ালে V5 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-030",
     "q": {
       "en": "Find the next term: Z1, X2, V3, T4, ?",
-      "as": "পিছৰ পদটো বিচাৰক: Z1, X2, V3, T4, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: Z1, X2, V3, T4, ?"
     },
     "options": [
       {
-        "en": "R5",
-        "as": "R5"
-      },
-      {
         "en": "R4",
         "as": "R4"
+      },
+      {
+        "en": "S5",
+        "as": "S5"
       },
       {
         "en": "R6",
         "as": "R6"
       },
       {
-        "en": "Q5",
-        "as": "Q5"
+        "en": "R5",
+        "as": "R5"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The letters move 2 step(s) backward and the numbers increase 1, 2, 3, 4, 5, so the next term is R5.",
-      "as": "আখৰবোৰ 2 খোজ পিছলৈ যায় আৰু সংখ্যাবোৰ 1, 2, 3, 4, 5 কৈ বাঢ়ে, গতিকে পিছৰ পদ R5।"
+      "en": "The series is Z1, X2, V3, T4. The letters move 2 steps back each time, so the letter channel runs Z, X, V, T, R. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5. Extending both channels one step further gives R5, so option D is right.",
+      "as": "শ্ৰেণীটো Z1, X2, V3, T4। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ পিছলৈ যায়, গতিকে আখৰৰ শৃংখলা Z, X, V, T, R। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5। দুয়োটা শৃংখল এখোজ আগবঢ়ালে R5 পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-031",
     "q": {
       "en": "Find the next term: Y1, W2, U3, S4, ?",
-      "as": "পিছৰ পদটো বিচাৰক: Y1, W2, U3, S4, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: Y1, W2, U3, S4, ?"
     },
     "options": [
       {
-        "en": "Q4",
-        "as": "Q4"
+        "en": "Q6",
+        "as": "Q6"
       },
       {
-        "en": "P5",
-        "as": "P5"
+        "en": "R5",
+        "as": "R5"
       },
       {
         "en": "Q5",
         "as": "Q5"
       },
       {
-        "en": "Q6",
-        "as": "Q6"
+        "en": "Q4",
+        "as": "Q4"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The letters move 2 step(s) backward and the numbers increase 1, 2, 3, 4, 5, so the next term is Q5.",
-      "as": "আখৰবোৰ 2 খোজ পিছলৈ যায় আৰু সংখ্যাবোৰ 1, 2, 3, 4, 5 কৈ বাঢ়ে, গতিকে পিছৰ পদ Q5।"
+      "en": "The series is Y1, W2, U3, S4. The letters move 2 steps back each time, so the letter channel runs Y, W, U, S, Q. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5. Extending both channels one step further gives Q5, so option C is right.",
+      "as": "শ্ৰেণীটো Y1, W2, U3, S4। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ পিছলৈ যায়, গতিকে আখৰৰ শৃংখলা Y, W, U, S, Q। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5। দুয়োটা শৃংখল এখোজ আগবঢ়ালে Q5 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-032",
     "q": {
       "en": "Find the next term: X1, U2, R3, O4, ?",
-      "as": "পিছৰ পদটো বিচাৰক: X1, U2, R3, O4, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: X1, U2, R3, O4, ?"
     },
     "options": [
       {
-        "en": "L6",
-        "as": "L6"
-      },
-      {
-        "en": "K5",
-        "as": "K5"
-      },
-      {
         "en": "L4",
         "as": "L4"
+      },
+      {
+        "en": "M5",
+        "as": "M5"
+      },
+      {
+        "en": "L6",
+        "as": "L6"
       },
       {
         "en": "L5",
@@ -955,58 +955,58 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The letters move 3 step(s) backward and the numbers increase 1, 2, 3, 4, 5, so the next term is L5.",
-      "as": "আখৰবোৰ 3 খোজ পিছলৈ যায় আৰু সংখ্যাবোৰ 1, 2, 3, 4, 5 কৈ বাঢ়ে, গতিকে পিছৰ পদ L5।"
+      "en": "The series is X1, U2, R3, O4. The letters move 3 steps back each time, so the letter channel runs X, U, R, O, L. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5. Extending both channels one step further gives L5, so option D is right.",
+      "as": "শ্ৰেণীটো X1, U2, R3, O4। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ পিছলৈ যায়, গতিকে আখৰৰ শৃংখলা X, U, R, O, L। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5। দুয়োটা শৃংখল এখোজ আগবঢ়ালে L5 পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-033",
     "q": {
       "en": "Find the next term: Z1, W2, T3, Q4, ?",
-      "as": "পিছৰ পদটো বিচাৰক: Z1, W2, T3, Q4, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: Z1, W2, T3, Q4, ?"
     },
     "options": [
-      {
-        "en": "N6",
-        "as": "N6"
-      },
       {
         "en": "N5",
         "as": "N5"
       },
       {
-        "en": "M5",
-        "as": "M5"
+        "en": "O5",
+        "as": "O5"
+      },
+      {
+        "en": "N6",
+        "as": "N6"
       },
       {
         "en": "N4",
         "as": "N4"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The letters move 3 step(s) backward and the numbers increase 1, 2, 3, 4, 5, so the next term is N5.",
-      "as": "আখৰবোৰ 3 খোজ পিছলৈ যায় আৰু সংখ্যাবোৰ 1, 2, 3, 4, 5 কৈ বাঢ়ে, গতিকে পিছৰ পদ N5।"
+      "en": "The series is Z1, W2, T3, Q4. The letters move 3 steps back each time, so the letter channel runs Z, W, T, Q, N. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5. Extending both channels one step further gives N5, so option A is right.",
+      "as": "শ্ৰেণীটো Z1, W2, T3, Q4। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ পিছলৈ যায়, গতিকে আখৰৰ শৃংখলা Z, W, T, Q, N। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5। দুয়োটা শৃংখল এখোজ আগবঢ়ালে N5 পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-034",
     "q": {
       "en": "Find the next term: W1, U2, S3, Q4, ?",
-      "as": "পিছৰ পদটো বিচাৰক: W1, U2, S3, Q4, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: W1, U2, S3, Q4, ?"
     },
     "options": [
-      {
-        "en": "O6",
-        "as": "O6"
-      },
       {
         "en": "O4",
         "as": "O4"
       },
       {
-        "en": "N5",
-        "as": "N5"
+        "en": "P5",
+        "as": "P5"
+      },
+      {
+        "en": "O6",
+        "as": "O6"
       },
       {
         "en": "O5",
@@ -1015,25 +1015,17 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The letters move 2 step(s) backward and the numbers increase 1, 2, 3, 4, 5, so the next term is O5.",
-      "as": "আখৰবোৰ 2 খোজ পিছলৈ যায় আৰু সংখ্যাবোৰ 1, 2, 3, 4, 5 কৈ বাঢ়ে, গতিকে পিছৰ পদ O5।"
+      "en": "The series is W1, U2, S3, Q4. The letters move 2 steps back each time, so the letter channel runs W, U, S, Q, O. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5. Extending both channels one step further gives O5, so option D is right.",
+      "as": "শ্ৰেণীটো W1, U2, S3, Q4। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ পিছলৈ যায়, গতিকে আখৰৰ শৃংখলা W, U, S, Q, O। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5। দুয়োটা শৃংখল এখোজ আগবঢ়ালে O5 পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-035",
     "q": {
       "en": "Find the next term: A2, B4, C6, D8, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A2, B4, C6, D8, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A2, B4, C6, D8, ?"
     },
     "options": [
-      {
-        "en": "E9",
-        "as": "E9"
-      },
-      {
-        "en": "E11",
-        "as": "E11"
-      },
       {
         "en": "E10",
         "as": "E10"
@@ -1041,25 +1033,29 @@
       {
         "en": "F10",
         "as": "F10"
+      },
+      {
+        "en": "E11",
+        "as": "E11"
+      },
+      {
+        "en": "E9",
+        "as": "E9"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Each number is 2 times the letter's alphabet position, so the next term is E10.",
-      "as": "প্ৰতিটো সংখ্যা আখৰৰ বৰ্ণমালাৰ স্থানৰ 2 গুণ, গতিকে পিছৰ পদ E10।"
+      "en": "The series is A2, B4, C6, D8. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 2, 4, 6, 8, 10. Extending both channels one step further gives E10, so option A is right.",
+      "as": "শ্ৰেণীটো A2, B4, C6, D8। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 2, 4, 6, 8, 10। দুয়োটা শৃংখল এখোজ আগবঢ়ালে E10 পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-036",
     "q": {
       "en": "Find the next term: B6, D12, F18, H24, ?",
-      "as": "পিছৰ পদটো বিচাৰক: B6, D12, F18, H24, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: B6, D12, F18, H24, ?"
     },
     "options": [
-      {
-        "en": "J31",
-        "as": "J31"
-      },
       {
         "en": "K30",
         "as": "K30"
@@ -1069,21 +1065,25 @@
         "as": "J30"
       },
       {
+        "en": "J31",
+        "as": "J31"
+      },
+      {
         "en": "J29",
         "as": "J29"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each number is 3 times the letter's alphabet position, so the next term is J30.",
-      "as": "প্ৰতিটো সংখ্যা আখৰৰ বৰ্ণমালাৰ স্থানৰ 3 গুণ, গতিকে পিছৰ পদ J30।"
+      "en": "The series is B6, D12, F18, H24. The letters move 2 steps forward each time, so the letter channel runs B, D, F, H, J. The numbers are the counting numbers, rising by 6 each time, so the number channel runs 6, 12, 18, 24, 30. Extending both channels one step further gives J30, so option B is right.",
+      "as": "শ্ৰেণীটো B6, D12, F18, H24। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা B, D, F, H, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 6 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 6, 12, 18, 24, 30। দুয়োটা শৃংখল এখোজ আগবঢ়ালে J30 পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-037",
     "q": {
       "en": "Find the next term: A2, C6, E10, G14, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A2, C6, E10, G14, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A2, C6, E10, G14, ?"
     },
     "options": [
       {
@@ -1105,25 +1105,17 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each number is 2 times the letter's alphabet position, so the next term is I18.",
-      "as": "প্ৰতিটো সংখ্যা আখৰৰ বৰ্ণমালাৰ স্থানৰ 2 গুণ, গতিকে পিছৰ পদ I18।"
+      "en": "The series is A2, C6, E10, G14. The letters move 2 steps forward each time, so the letter channel runs A, C, E, G, I. The numbers are the counting numbers, rising by 4 each time, so the number channel runs 2, 6, 10, 14, 18. Extending both channels one step further gives I18, so option D is right.",
+      "as": "শ্ৰেণীটো A2, C6, E10, G14। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, C, E, G, I। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 4 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 2, 6, 10, 14, 18। দুয়োটা শৃংখল এখোজ আগবঢ়ালে I18 পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-038",
     "q": {
       "en": "Find the next term: C12, D16, E20, F24, ?",
-      "as": "পিছৰ পদটো বিচাৰক: C12, D16, E20, F24, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: C12, D16, E20, F24, ?"
     },
     "options": [
-      {
-        "en": "G28",
-        "as": "G28"
-      },
-      {
-        "en": "G27",
-        "as": "G27"
-      },
       {
         "en": "G29",
         "as": "G29"
@@ -1131,25 +1123,29 @@
       {
         "en": "H28",
         "as": "H28"
+      },
+      {
+        "en": "G28",
+        "as": "G28"
+      },
+      {
+        "en": "G27",
+        "as": "G27"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Each number is 4 times the letter's alphabet position, so the next term is G28.",
-      "as": "প্ৰতিটো সংখ্যা আখৰৰ বৰ্ণমালাৰ স্থানৰ 4 গুণ, গতিকে পিছৰ পদ G28।"
+      "en": "The series is C12, D16, E20, F24. The letters move 1 step forward each time, so the letter channel runs C, D, E, F, G. The numbers are the counting numbers, rising by 4 each time, so the number channel runs 12, 16, 20, 24, 28. Extending both channels one step further gives G28, so option C is right.",
+      "as": "শ্ৰেণীটো C12, D16, E20, F24। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা C, D, E, F, G। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 4 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 12, 16, 20, 24, 28। দুয়োটা শৃংখল এখোজ আগবঢ়ালে G28 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-039",
     "q": {
       "en": "Find the next term: D8, G14, J20, M26, ?",
-      "as": "পিছৰ পদটো বিচাৰক: D8, G14, J20, M26, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: D8, G14, J20, M26, ?"
     },
     "options": [
-      {
-        "en": "P31",
-        "as": "P31"
-      },
       {
         "en": "Q32",
         "as": "Q32"
@@ -1161,19 +1157,23 @@
       {
         "en": "P33",
         "as": "P33"
+      },
+      {
+        "en": "P31",
+        "as": "P31"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each number is 2 times the letter's alphabet position, so the next term is P32.",
-      "as": "প্ৰতিটো সংখ্যা আখৰৰ বৰ্ণমালাৰ স্থানৰ 2 গুণ, গতিকে পিছৰ পদ P32।"
+      "en": "The series is D8, G14, J20, M26. The letters move 3 steps forward each time, so the letter channel runs D, G, J, M, P. The numbers are the counting numbers, rising by 6 each time, so the number channel runs 8, 14, 20, 26, 32. Extending both channels one step further gives P32, so option B is right.",
+      "as": "শ্ৰেণীটো D8, G14, J20, M26। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা D, G, J, M, P। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 6 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 8, 14, 20, 26, 32। দুয়োটা শৃংখল এখোজ আগবঢ়ালে P32 পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-040",
     "q": {
       "en": "Find the next term: 12A, 23B, 34C, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 12A, 23B, 34C, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 12A, 23B, 34C, ?"
     },
     "options": [
       {
@@ -1189,27 +1189,23 @@
         "as": "46D"
       },
       {
-        "en": "56D",
-        "as": "56D"
+        "en": "44D",
+        "as": "44D"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each term is two consecutive numbers followed by a letter moving 1 step(s), so the next term is 45D.",
-      "as": "প্ৰতিটো পদ দুটা ক্ৰমিক সংখ্যা আৰু 1 খোজ আগবঢ়া আখৰ, গতিকে পিছৰ পদ 45D।"
+      "en": "The series is 12A, 23B, 34C. The letters move 1 step forward each time, so the letter channel runs A, B, C, D. The numbers are the counting numbers, rising by 11 each time, so the number channel runs 12, 23, 34, 45. Extending both channels one step further gives 45D, so option A is right.",
+      "as": "শ্ৰেণীটো 12A, 23B, 34C। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 11 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 12, 23, 34, 45। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 45D পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-041",
     "q": {
       "en": "Find the next term: 23C, 34E, 45G, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 23C, 34E, 45G, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 23C, 34E, 45G, ?"
     },
     "options": [
-      {
-        "en": "67I",
-        "as": "67I"
-      },
       {
         "en": "56I",
         "as": "56I"
@@ -1221,291 +1217,299 @@
       {
         "en": "57I",
         "as": "57I"
+      },
+      {
+        "en": "55I",
+        "as": "55I"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Each term is two consecutive numbers followed by a letter moving 2 step(s), so the next term is 56I.",
-      "as": "প্ৰতিটো পদ দুটা ক্ৰমিক সংখ্যা আৰু 2 খোজ আগবঢ়া আখৰ, গতিকে পিছৰ পদ 56I।"
+      "en": "The series is 23C, 34E, 45G. The letters move 2 steps forward each time, so the letter channel runs C, E, G, I. The numbers are the counting numbers, rising by 11 each time, so the number channel runs 23, 34, 45, 56. Extending both channels one step further gives 56I, so option A is right.",
+      "as": "শ্ৰেণীটো 23C, 34E, 45G। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা C, E, G, I। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 11 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 23, 34, 45, 56। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 56I পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-042",
     "q": {
       "en": "Find the next term: 34B, 45C, 56D, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 34B, 45C, 56D, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 34B, 45C, 56D, ?"
     },
     "options": [
       {
-        "en": "68E",
-        "as": "68E"
-      },
-      {
-        "en": "78E",
-        "as": "78E"
+        "en": "67F",
+        "as": "67F"
       },
       {
         "en": "67E",
         "as": "67E"
       },
       {
-        "en": "67F",
-        "as": "67F"
+        "en": "68E",
+        "as": "68E"
+      },
+      {
+        "en": "66E",
+        "as": "66E"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each term is two consecutive numbers followed by a letter moving 1 step(s), so the next term is 67E.",
-      "as": "প্ৰতিটো পদ দুটা ক্ৰমিক সংখ্যা আৰু 1 খোজ আগবঢ়া আখৰ, গতিকে পিছৰ পদ 67E।"
+      "en": "The series is 34B, 45C, 56D. The letters move 1 step forward each time, so the letter channel runs B, C, D, E. The numbers are the counting numbers, rising by 11 each time, so the number channel runs 34, 45, 56, 67. Extending both channels one step further gives 67E, so option B is right.",
+      "as": "শ্ৰেণীটো 34B, 45C, 56D। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা B, C, D, E। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 11 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 34, 45, 56, 67। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 67E পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-043",
     "q": {
       "en": "Find the next term: 45A, 56D, 67G, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 45A, 56D, 67G, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 45A, 56D, 67G, ?"
     },
     "options": [
-      {
-        "en": "78K",
-        "as": "78K"
-      },
       {
         "en": "78J",
         "as": "78J"
       },
       {
-        "en": "89J",
-        "as": "89J"
+        "en": "78K",
+        "as": "78K"
       },
       {
         "en": "79J",
         "as": "79J"
+      },
+      {
+        "en": "77J",
+        "as": "77J"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Each term is two consecutive numbers followed by a letter moving 3 step(s), so the next term is 78J.",
-      "as": "প্ৰতিটো পদ দুটা ক্ৰমিক সংখ্যা আৰু 3 খোজ আগবঢ়া আখৰ, গতিকে পিছৰ পদ 78J।"
+      "en": "The series is 45A, 56D, 67G. The letters move 3 steps forward each time, so the letter channel runs A, D, G, J. The numbers are the counting numbers, rising by 11 each time, so the number channel runs 45, 56, 67, 78. Extending both channels one step further gives 78J, so option A is right.",
+      "as": "শ্ৰেণীটো 45A, 56D, 67G। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, D, G, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 11 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 45, 56, 67, 78। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 78J পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-044",
     "q": {
       "en": "Find the next term: 56E, 67G, 78I, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 56E, 67G, 78I, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 56E, 67G, 78I, ?"
     },
     "options": [
-      {
-        "en": "910K",
-        "as": "910K"
-      },
       {
         "en": "89L",
         "as": "89L"
       },
       {
-        "en": "810K",
-        "as": "810K"
-      },
-      {
         "en": "89K",
         "as": "89K"
+      },
+      {
+        "en": "90K",
+        "as": "90K"
+      },
+      {
+        "en": "88K",
+        "as": "88K"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Each term is two consecutive numbers followed by a letter moving 2 step(s), so the next term is 89K.",
-      "as": "প্ৰতিটো পদ দুটা ক্ৰমিক সংখ্যা আৰু 2 খোজ আগবঢ়া আখৰ, গতিকে পিছৰ পদ 89K।"
+      "en": "The series is 56E, 67G, 78I. The letters move 2 steps forward each time, so the letter channel runs E, G, I, K. The numbers are the counting numbers, rising by 11 each time, so the number channel runs 56, 67, 78, 89. Extending both channels one step further gives 89K, so option B is right.",
+      "as": "শ্ৰেণীটো 56E, 67G, 78I। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা E, G, I, K। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 11 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 56, 67, 78, 89। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 89K পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-045",
     "q": {
       "en": "Find the next term: A1B2, C3D4, E5F6, G7H8, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A1B2, C3D4, E5F6, G7H8, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A1B2, C3D4, E5F6, G7H8, ?"
     },
     "options": [
       {
-        "en": "G7H8",
-        "as": "G7H8"
+        "en": "I9K10",
+        "as": "I9K10"
       },
       {
         "en": "I9J10",
         "as": "I9J10"
       },
       {
-        "en": "A1B2",
-        "as": "A1B2"
+        "en": "I9J11",
+        "as": "I9J11"
       },
       {
-        "en": "C3D4",
-        "as": "C3D4"
+        "en": "I9J9",
+        "as": "I9J9"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each group carries two consecutive letters and two consecutive numbers in order, so the next term is I9J10.",
-      "as": "প্ৰতিটো দলে ক্ৰমে দুটা ক্ৰমিক আখৰ আৰু দুটা ক্ৰমিক সংখ্যা লৈ যায়, গতিকে পিছৰ পদ I9J10।"
+      "en": "The series is A1B2, C3D4, E5F6, G7H8. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E, F, G, H, I, J. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Extending both channels one step further gives I9J10, so option B is right.",
+      "as": "শ্ৰেণীটো A1B2, C3D4, E5F6, G7H8। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E, F, G, H, I, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5, 6, 7, 8, 9, 10। দুয়োটা শৃংখল এখোজ আগবঢ়ালে I9J10 পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-046",
     "q": {
       "en": "Find the next term: 1A2B, 3C4D, 5E6F, 7G8H, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 1A2B, 3C4D, 5E6F, 7G8H, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 1A2B, 3C4D, 5E6F, 7G8H, ?"
     },
     "options": [
       {
+        "en": "9I9J",
+        "as": "9I9J"
+      },
+      {
+        "en": "9I10K",
+        "as": "9I10K"
+      },
+      {
+        "en": "9I11J",
+        "as": "9I11J"
+      },
+      {
         "en": "9I10J",
         "as": "9I10J"
-      },
-      {
-        "en": "1A2B",
-        "as": "1A2B"
-      },
-      {
-        "en": "7G8H",
-        "as": "7G8H"
-      },
-      {
-        "en": "3C4D",
-        "as": "3C4D"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Each group carries two consecutive letters and two consecutive numbers in order, so the next term is 9I10J.",
-      "as": "প্ৰতিটো দলে ক্ৰমে দুটা ক্ৰমিক আখৰ আৰু দুটা ক্ৰমিক সংখ্যা লৈ যায়, গতিকে পিছৰ পদ 9I10J।"
+      "en": "The series is 1A2B, 3C4D, 5E6F, 7G8H. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E, F, G, H, I, J. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Extending both channels one step further gives 9I10J, so option D is right.",
+      "as": "শ্ৰেণীটো 1A2B, 3C4D, 5E6F, 7G8H। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E, F, G, H, I, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5, 6, 7, 8, 9, 10। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 9I10J পোৱা যায়, গতিকে বিকল্প D শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-047",
     "q": {
       "en": "Find the next term: A2B4, C6D8, E10F12, G14H16, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A2B4, C6D8, E10F12, G14H16, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A2B4, C6D8, E10F12, G14H16, ?"
     },
     "options": [
       {
-        "en": "A2B4",
-        "as": "A2B4"
-      },
-      {
-        "en": "G14H16",
-        "as": "G14H16"
+        "en": "I18K20",
+        "as": "I18K20"
       },
       {
         "en": "I18J20",
         "as": "I18J20"
       },
       {
-        "en": "C6D8",
-        "as": "C6D8"
+        "en": "I18J21",
+        "as": "I18J21"
+      },
+      {
+        "en": "I18J19",
+        "as": "I18J19"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each group carries two consecutive letters and two consecutive numbers in order, so the next term is I18J20.",
-      "as": "প্ৰতিটো দলে ক্ৰমে দুটা ক্ৰমিক আখৰ আৰু দুটা ক্ৰমিক সংখ্যা লৈ যায়, গতিকে পিছৰ পদ I18J20।"
+      "en": "The series is A2B4, C6D8, E10F12, G14H16. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E, F, G, H, I, J. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 2, 4, 6, 8, 10, 12, 14, 16, 18, 20. Extending both channels one step further gives I18J20, so option B is right.",
+      "as": "শ্ৰেণীটো A2B4, C6D8, E10F12, G14H16। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E, F, G, H, I, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 2, 4, 6, 8, 10, 12, 14, 16, 18, 20। দুয়োটা শৃংখল এখোজ আগবঢ়ালে I18J20 পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-048",
     "q": {
       "en": "Find the next term: 2A4B, 6C8D, 10E12F, 14G16H, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 2A4B, 6C8D, 10E12F, 14G16H, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 2A4B, 6C8D, 10E12F, 14G16H, ?"
     },
     "options": [
+      {
+        "en": "18I20K",
+        "as": "18I20K"
+      },
       {
         "en": "18I20J",
         "as": "18I20J"
       },
       {
-        "en": "14G16H",
-        "as": "14G16H"
+        "en": "18I21J",
+        "as": "18I21J"
       },
       {
-        "en": "6C8D",
-        "as": "6C8D"
-      },
-      {
-        "en": "2A4B",
-        "as": "2A4B"
+        "en": "18I19J",
+        "as": "18I19J"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Each group carries two consecutive letters and two consecutive numbers in order, so the next term is 18I20J.",
-      "as": "প্ৰতিটো দলে ক্ৰমে দুটা ক্ৰমিক আখৰ আৰু দুটা ক্ৰমিক সংখ্যা লৈ যায়, গতিকে পিছৰ পদ 18I20J।"
+      "en": "The series is 2A4B, 6C8D, 10E12F, 14G16H. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E, F, G, H, I, J. The numbers are the counting numbers, rising by 2 each time, so the number channel runs 2, 4, 6, 8, 10, 12, 14, 16, 18, 20. Extending both channels one step further gives 18I20J, so option B is right.",
+      "as": "শ্ৰেণীটো 2A4B, 6C8D, 10E12F, 14G16H। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E, F, G, H, I, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 2 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 2, 4, 6, 8, 10, 12, 14, 16, 18, 20। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 18I20J পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-049",
     "q": {
       "en": "Find the next term: Z1Y2, X3W4, V5U6, T7S8, ?",
-      "as": "পিছৰ পদটো বিচাৰক: Z1Y2, X3W4, V5U6, T7S8, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: Z1Y2, X3W4, V5U6, T7S8, ?"
     },
     "options": [
       {
-        "en": "T7S8",
-        "as": "T7S8"
-      },
-      {
-        "en": "X3W4",
-        "as": "X3W4"
-      },
-      {
-        "en": "Z1Y2",
-        "as": "Z1Y2"
+        "en": "R9R10",
+        "as": "R9R10"
       },
       {
         "en": "R9Q10",
         "as": "R9Q10"
+      },
+      {
+        "en": "R9Q11",
+        "as": "R9Q11"
+      },
+      {
+        "en": "R9Q9",
+        "as": "R9Q9"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Each group carries two consecutive letters and two consecutive numbers in order, so the next term is R9Q10.",
-      "as": "প্ৰতিটো দলে ক্ৰমে দুটা ক্ৰমিক আখৰ আৰু দুটা ক্ৰমিক সংখ্যা লৈ যায়, গতিকে পিছৰ পদ R9Q10।"
+      "en": "The series is Z1Y2, X3W4, V5U6, T7S8. The letters move 1 step back each time, so the letter channel runs Z, Y, X, W, V, U, T, S, R, Q. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Extending both channels one step further gives R9Q10, so option B is right.",
+      "as": "শ্ৰেণীটো Z1Y2, X3W4, V5U6, T7S8। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ পিছলৈ যায়, গতিকে আখৰৰ শৃংখলা Z, Y, X, W, V, U, T, S, R, Q। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5, 6, 7, 8, 9, 10। দুয়োটা শৃংখল এখোজ আগবঢ়ালে R9Q10 পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-050",
     "q": {
       "en": "Find the next term: 1Z2Y, 3X4W, 5V6U, 7T8S, ?",
-      "as": "পিছৰ পদটো বিচাৰক: 1Z2Y, 3X4W, 5V6U, 7T8S, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: 1Z2Y, 3X4W, 5V6U, 7T8S, ?"
     },
     "options": [
       {
-        "en": "3X4W",
-        "as": "3X4W"
+        "en": "9R11Q",
+        "as": "9R11Q"
+      },
+      {
+        "en": "9R10R",
+        "as": "9R10R"
       },
       {
         "en": "9R10Q",
         "as": "9R10Q"
       },
       {
-        "en": "7T8S",
-        "as": "7T8S"
-      },
-      {
-        "en": "1Z2Y",
-        "as": "1Z2Y"
+        "en": "9R9Q",
+        "as": "9R9Q"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Each group carries two consecutive letters and two consecutive numbers in order, so the next term is 9R10Q.",
-      "as": "প্ৰতিটো দলে ক্ৰমে দুটা ক্ৰমিক আখৰ আৰু দুটা ক্ৰমিক সংখ্যা লৈ যায়, গতিকে পিছৰ পদ 9R10Q।"
+      "en": "The series is 1Z2Y, 3X4W, 5V6U, 7T8S. The letters move 1 step back each time, so the letter channel runs Z, Y, X, W, V, U, T, S, R, Q. The numbers are the counting numbers, rising by 1 each time, so the number channel runs 1, 2, 3, 4, 5, 6, 7, 8, 9, 10. Extending both channels one step further gives 9R10Q, so option C is right.",
+      "as": "শ্ৰেণীটো 1Z2Y, 3X4W, 5V6U, 7T8S। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ পিছলৈ যায়, গতিকে আখৰৰ শৃংখলা Z, Y, X, W, V, U, T, S, R, Q। সংখ্যাবোৰ স্বাভাৱিক সংখ্যা, প্ৰতিবাৰে 1 কৰে বাঢ়ি যোৱা, গতিকে সংখ্যাৰ শৃংখলা 1, 2, 3, 4, 5, 6, 7, 8, 9, 10। দুয়োটা শৃংখল এখোজ আগবঢ়ালে 9R10Q পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-051",
     "q": {
       "en": "Find the next term: A1, B8, C27, D64, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A1, B8, C27, D64, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A1, B8, C27, D64, ?"
     },
     "options": [
+      {
+        "en": "E126",
+        "as": "E126"
+      },
       {
         "en": "F125",
         "as": "F125"
@@ -1515,138 +1519,134 @@
         "as": "E125"
       },
       {
-        "en": "E64",
-        "as": "E64"
-      },
-      {
-        "en": "E216",
-        "as": "E216"
+        "en": "E124",
+        "as": "E124"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The letters advance 1 step(s) and the numbers are the cubes 1, 8, 27, 64, 125, so the next term is E125.",
-      "as": "আখৰবোৰ 1 খোজ আগবাঢ়ে আৰু সংখ্যাবোৰ ঘন 1, 8, 27, 64, 125, গতিকে পিছৰ পদ E125।"
+      "en": "The series is A1, B8, C27, D64. The letters move 1 step forward each time, so the letter channel runs A, B, C, D, E. The numbers are the cubes of the counting numbers, so the number channel runs 1, 8, 27, 64, 125. Extending both channels one step further gives E125, so option C is right.",
+      "as": "শ্ৰেণীটো A1, B8, C27, D64। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, B, C, D, E। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ ঘন, গতিকে সংখ্যাৰ শৃংখলা 1, 8, 27, 64, 125। দুয়োটা শৃংখল এখোজ আগবঢ়ালে E125 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-052",
     "q": {
       "en": "Find the next term: B1, D8, F27, H64, ?",
-      "as": "পিছৰ পদটো বিচাৰক: B1, D8, F27, H64, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: B1, D8, F27, H64, ?"
     },
     "options": [
       {
-        "en": "J216",
-        "as": "J216"
-      },
-      {
-        "en": "J64",
-        "as": "J64"
+        "en": "K125",
+        "as": "K125"
       },
       {
         "en": "J125",
         "as": "J125"
       },
       {
-        "en": "K125",
-        "as": "K125"
+        "en": "J126",
+        "as": "J126"
+      },
+      {
+        "en": "J124",
+        "as": "J124"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The letters advance 2 step(s) and the numbers are the cubes 1, 8, 27, 64, 125, so the next term is J125.",
-      "as": "আখৰবোৰ 2 খোজ আগবাঢ়ে আৰু সংখ্যাবোৰ ঘন 1, 8, 27, 64, 125, গতিকে পিছৰ পদ J125।"
+      "en": "The series is B1, D8, F27, H64. The letters move 2 steps forward each time, so the letter channel runs B, D, F, H, J. The numbers are the cubes of the counting numbers, so the number channel runs 1, 8, 27, 64, 125. Extending both channels one step further gives J125, so option B is right.",
+      "as": "শ্ৰেণীটো B1, D8, F27, H64। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা B, D, F, H, J। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ ঘন, গতিকে সংখ্যাৰ শৃংখলা 1, 8, 27, 64, 125। দুয়োটা শৃংখল এখোজ আগবঢ়ালে J125 পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-053",
     "q": {
       "en": "Find the next term: C1, D8, E27, F64, ?",
-      "as": "পিছৰ পদটো বিচাৰক: C1, D8, E27, F64, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: C1, D8, E27, F64, ?"
     },
     "options": [
       {
-        "en": "G216",
-        "as": "G216"
+        "en": "H125",
+        "as": "H125"
       },
       {
         "en": "G125",
         "as": "G125"
       },
       {
-        "en": "G64",
-        "as": "G64"
+        "en": "G126",
+        "as": "G126"
       },
       {
-        "en": "H125",
-        "as": "H125"
+        "en": "G124",
+        "as": "G124"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The letters advance 1 step(s) and the numbers are the cubes 1, 8, 27, 64, 125, so the next term is G125.",
-      "as": "আখৰবোৰ 1 খোজ আগবাঢ়ে আৰু সংখ্যাবোৰ ঘন 1, 8, 27, 64, 125, গতিকে পিছৰ পদ G125।"
+      "en": "The series is C1, D8, E27, F64. The letters move 1 step forward each time, so the letter channel runs C, D, E, F, G. The numbers are the cubes of the counting numbers, so the number channel runs 1, 8, 27, 64, 125. Extending both channels one step further gives G125, so option B is right.",
+      "as": "শ্ৰেণীটো C1, D8, E27, F64। আখৰবোৰ প্ৰতিবাৰে 1 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা C, D, E, F, G। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ ঘন, গতিকে সংখ্যাৰ শৃংখলা 1, 8, 27, 64, 125। দুয়োটা শৃংখল এখোজ আগবঢ়ালে G125 পোৱা যায়, গতিকে বিকল্প B শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-054",
     "q": {
       "en": "Find the next term: A1, D8, G27, J64, ?",
-      "as": "পিছৰ পদটো বিচাৰক: A1, D8, G27, J64, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: A1, D8, G27, J64, ?"
     },
     "options": [
       {
-        "en": "M64",
-        "as": "M64"
-      },
-      {
-        "en": "M125",
-        "as": "M125"
+        "en": "M126",
+        "as": "M126"
       },
       {
         "en": "N125",
         "as": "N125"
       },
       {
-        "en": "M216",
-        "as": "M216"
+        "en": "M125",
+        "as": "M125"
+      },
+      {
+        "en": "M124",
+        "as": "M124"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The letters advance 3 step(s) and the numbers are the cubes 1, 8, 27, 64, 125, so the next term is M125.",
-      "as": "আখৰবোৰ 3 খোজ আগবাঢ়ে আৰু সংখ্যাবোৰ ঘন 1, 8, 27, 64, 125, গতিকে পিছৰ পদ M125।"
+      "en": "The series is A1, D8, G27, J64. The letters move 3 steps forward each time, so the letter channel runs A, D, G, J, M. The numbers are the cubes of the counting numbers, so the number channel runs 1, 8, 27, 64, 125. Extending both channels one step further gives M125, so option C is right.",
+      "as": "শ্ৰেণীটো A1, D8, G27, J64। আখৰবোৰ প্ৰতিবাৰে 3 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা A, D, G, J, M। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ ঘন, গতিকে সংখ্যাৰ শৃংখলা 1, 8, 27, 64, 125। দুয়োটা শৃংখল এখোজ আগবঢ়ালে M125 পোৱা যায়, গতিকে বিকল্প C শুদ্ধ।"
     }
   },
   {
     "id": "alpha-numeric-series-055",
     "q": {
       "en": "Find the next term: D1, F8, H27, J64, ?",
-      "as": "পিছৰ পদটো বিচাৰক: D1, F8, H27, J64, ?"
+      "as": "পৰৱৰ্তী পদটো নিৰ্ণয় কৰা: D1, F8, H27, J64, ?"
     },
     "options": [
+      {
+        "en": "L125",
+        "as": "L125"
+      },
       {
         "en": "M125",
         "as": "M125"
       },
       {
-        "en": "L216",
-        "as": "L216"
+        "en": "L126",
+        "as": "L126"
       },
       {
-        "en": "L64",
-        "as": "L64"
-      },
-      {
-        "en": "L125",
-        "as": "L125"
+        "en": "L124",
+        "as": "L124"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The letters advance 2 step(s) and the numbers are the cubes 1, 8, 27, 64, 125, so the next term is L125.",
-      "as": "আখৰবোৰ 2 খোজ আগবাঢ়ে আৰু সংখ্যাবোৰ ঘন 1, 8, 27, 64, 125, গতিকে পিছৰ পদ L125।"
+      "en": "The series is D1, F8, H27, J64. The letters move 2 steps forward each time, so the letter channel runs D, F, H, J, L. The numbers are the cubes of the counting numbers, so the number channel runs 1, 8, 27, 64, 125. Extending both channels one step further gives L125, so option A is right.",
+      "as": "শ্ৰেণীটো D1, F8, H27, J64। আখৰবোৰ প্ৰতিবাৰে 2 টা ঘৰ আগলৈ যায়, গতিকে আখৰৰ শৃংখলা D, F, H, J, L। সংখ্যাবোৰ স্বাভাৱিক সংখ্যাৰ ঘন, গতিকে সংখ্যাৰ শৃংখলা 1, 8, 27, 64, 125। দুয়োটা শৃংখল এখোজ আগবঢ়ালে L125 পোৱা যায়, গতিকে বিকল্প A শুদ্ধ।"
     }
   }
 ]

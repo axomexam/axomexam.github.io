@@ -7,26 +7,26 @@
     },
     "options": [
       {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Some doctors are men and some men are doctors, so the circles intersect.",
-      "as": "কিছুমান ডাক্তৰ পুৰুষ আৰু কিছুমান পুৰুষ ডাক্তৰ, গতিকে বৃত্ত দুটাই কটাকটি কৰে।"
+      "en": "One person or thing can be both a doctor and a man, so the two circles overlap in the middle. Neither circle can sit inside the other, because many doctors are not men and many men are not doctors, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু doctor আৰু man দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু doctors men নহয় আৰু বহু men doctors নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -45,18 +45,18 @@
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       },
       {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "All roses are flowers, so the rose circle lies inside the flower circle.",
-      "as": "সকলো গোলাপ ফুল, গতিকে গোলাপৰ বৃত্ত ফুলৰ বৃত্তৰ ভিতৰত।"
+      "en": "Every rose is a flower, so the rose circle sits wholly inside the flower circle: the second circle lies inside the first. The circles cannot be separate, because a rose is also a flower; and they cannot merely cross, because nothing that is a rose stands outside flowers.",
+      "as": "প্ৰতিটো rose এ এটা flower, গতিকে rose ৰ বৃত্তটো flower ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ rose এ এটা flower হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ rose হোৱা একোৱেই flowers ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -67,26 +67,26 @@
     },
     "options": [
       {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
+      },
+      {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
-      },
-      {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "No cat is a dog, so the two circles are separate.",
-      "as": "কোনো মেকুৰী কুকুৰ নহয়, গতিকে দুটা বৃত্ত সুকীয়া।"
+      "en": "No cat is a dog and no dog is a cat, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a cat and a dog, and a circle inside the other would make every cat a dog, so neither of those pictures fits.",
+      "as": "কোনো cat এ এটা dog নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা cat আৰু dog দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -97,10 +97,6 @@
     },
     "options": [
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
@@ -109,14 +105,18 @@
         "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "A person can be both a teacher and a musician, so the circles intersect.",
-      "as": "এজন ব্যক্তি শিক্ষক আৰু সংগীতজ্ঞ দুয়ো হ'ব পাৰে, গতিকে বৃত্ত কটাকটি কৰে।"
+      "en": "One person or thing can be both a teacher and a musician, so the two circles overlap in the middle. Neither circle can sit inside the other, because many teachers are not musicians and many musicians are not teachers, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু teacher আৰু musician দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু teachers musicians নহয় আৰু বহু musicians teachers নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -127,26 +127,26 @@
     },
     "options": [
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
-      },
-      {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
-      },
-      {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "All mangoes are fruits, so mangoes lie inside fruits.",
-      "as": "সকলো আম ফল, গতিকে আম ফলৰ ভিতৰত।"
+      "en": "Every mangoe is a fruit, so the mangoe circle sits wholly inside the fruit circle: the second circle lies inside the first. The circles cannot be separate, because a mangoe is also a fruit; and they cannot merely cross, because nothing that is a mangoe stands outside fruits.",
+      "as": "প্ৰতিটো mangoe এ এটা fruit, গতিকে mangoe ৰ বৃত্তটো fruit ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ mangoe এ এটা fruit হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ mangoe হোৱা একোৱেই fruits ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -157,26 +157,26 @@
     },
     "options": [
       {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
-      },
-      {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A person cannot be both a boy and a girl, so the circles are separate.",
-      "as": "এজন ব্যক্তি ল'ৰা আৰু ছোৱালী দুয়ো হ'ব নোৱাৰে, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No boy is a girl and no girl is a boy, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a boy and a girl, and a circle inside the other would make every boy a girl, so neither of those pictures fits.",
+      "as": "কোনো boy এ এটা girl নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা boy আৰু girl দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -191,22 +191,22 @@
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
-      },
-      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Some engineers are Indians and some Indians are engineers, so the circles intersect.",
-      "as": "কিছুমান ইঞ্জিনিয়াৰ ভাৰতীয়, গতিকে বৃত্ত কটাকটি কৰে।"
+      "en": "One person or thing can be both a engineer and a indian, so the two circles overlap in the middle. Neither circle can sit inside the other, because many engineers are not indians and many indians are not engineers, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু engineer আৰু indian দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু engineers indians নহয় আৰু বহু indians engineers নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -217,12 +217,8 @@
     },
     "options": [
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles intersect",
@@ -231,12 +227,16 @@
       {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "All parrots are birds, so parrots lie inside birds.",
-      "as": "সকলো ভাটৌ চৰাই, গতিকে ভাটৌ চৰাইৰ ভিতৰত।"
+      "en": "Every parrot is a bird, so the parrot circle sits wholly inside the bird circle: the second circle lies inside the first. The circles cannot be separate, because a parrot is also a bird; and they cannot merely cross, because nothing that is a parrot stands outside birds.",
+      "as": "প্ৰতিটো parrot এ এটা bird, গতিকে parrot ৰ বৃত্তটো bird ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ parrot এ এটা bird হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ parrot হোৱা একোৱেই birds ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -247,26 +247,26 @@
     },
     "options": [
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
-      },
-      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "No number is both odd and even, so the circles are separate.",
-      "as": "কোনো সংখ্যা অযুগ্ম আৰু যুগ্ম দুয়ো নহয়, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No odd number is a even number and no even number is a odd number, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a odd number and a even number, and a circle inside the other would make every odd number a even number, so neither of those pictures fits.",
+      "as": "কোনো odd number এ এটা even number নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা odd number আৰু even number দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -277,26 +277,26 @@
     },
     "options": [
       {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
+      },
+      {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
-      },
-      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Every square is a rectangle, so squares lie inside rectangles.",
-      "as": "প্ৰতিটো বৰ্গ এটা আয়তক্ষেত্ৰ, গতিকে বৰ্গ আয়তক্ষেত্ৰৰ ভিতৰত।"
+      "en": "Every square is a rectangle, so the square circle sits wholly inside the rectangle circle: the first circle lies inside the second. The circles cannot be separate, because a square is also a rectangle; and they cannot merely cross, because nothing that is a square stands outside rectangles.",
+      "as": "প্ৰতিটো square এ এটা rectangle, গতিকে square ৰ বৃত্তটো rectangle ৰ বৃত্তৰ ভিতৰত — প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ square এ এটা rectangle হয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -307,8 +307,8 @@
     },
     "options": [
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles are separate",
@@ -319,14 +319,14 @@
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A doctor may also be a patient, so the circles intersect.",
-      "as": "এজন ডাক্তৰ ৰোগীও হ'ব পাৰে, গতিকে বৃত্ত কটাকটি কৰে।"
+      "en": "One person or thing can be both a doctor and a patient, so the two circles overlap in the middle. Neither circle can sit inside the other, because many doctors are not patients and many patients are not doctors, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু doctor আৰু patient দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু doctors patients নহয় আৰু বহু patients doctors নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -337,26 +337,26 @@
     },
     "options": [
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
-      },
-      {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
-      },
-      {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The Ganga is a river, so it lies inside rivers.",
-      "as": "গংগা এখন নদী, গতিকে নদীৰ ভিতৰত।"
+      "en": "Every ganga is a river, so the ganga circle sits wholly inside the river circle: the second circle lies inside the first. The circles cannot be separate, because a ganga is also a river; and they cannot merely cross, because nothing that is a ganga stands outside rivers.",
+      "as": "প্ৰতিটো ganga এ এটা river, গতিকে ganga ৰ বৃত্তটো river ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ ganga এ এটা river হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ ganga হোৱা একোৱেই rivers ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -367,8 +367,8 @@
     },
     "options": [
       {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
         "en": "The two circles are separate",
@@ -379,14 +379,14 @@
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "No person is both a man and a woman, so the circles are separate.",
-      "as": "কোনো ব্যক্তি পুৰুষ আৰু মহিলা দুয়ো নহয়, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No man is a woman and no woman is a man, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a man and a woman, and a circle inside the other would make every man a woman, so neither of those pictures fits.",
+      "as": "কোনো man এ এটা woman নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা man আৰু woman দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -397,26 +397,26 @@
     },
     "options": [
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "A person can be both a singer and a dancer, so the circles intersect.",
-      "as": "এজন ব্যক্তি গায়ক আৰু নৃত্যশিল্পী দুয়ো হ'ব পাৰে, গতিকে বৃত্ত কটাকটি কৰে।"
+      "en": "One person or thing can be both a singer and a dancer, so the two circles overlap in the middle. Neither circle can sit inside the other, because many singers are not dancers and many dancers are not singers, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু singer আৰু dancer দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু singers dancers নহয় আৰু বহু dancers singers নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -427,26 +427,26 @@
     },
     "options": [
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "A banyan is a tree, so it lies inside trees.",
-      "as": "বৰগছ এজোপা গছ, গতিকে গছৰ ভিতৰত।"
+      "en": "Every banyan is a tree, so the banyan circle sits wholly inside the tree circle: the second circle lies inside the first. The circles cannot be separate, because a banyan is also a tree; and they cannot merely cross, because nothing that is a banyan stands outside trees.",
+      "as": "প্ৰতিটো banyan এ এটা tree, গতিকে banyan ৰ বৃত্তটো tree ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ banyan এ এটা tree হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ banyan হোৱা একোৱেই trees ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -457,26 +457,26 @@
     },
     "options": [
       {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
-      },
-      {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
-      },
-      {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "A pen is not a book, so the circles are separate.",
-      "as": "কলম কিতাপ নহয়, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No pen is a book and no book is a pen, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a pen and a book, and a circle inside the other would make every pen a book, so neither of those pictures fits.",
+      "as": "কোনো pen এ এটা book নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা pen আৰু book দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -487,6 +487,10 @@
     },
     "options": [
       {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+      },
+      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
       },
@@ -495,18 +499,14 @@
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A student can also be a player, so the circles intersect.",
-      "as": "এজন ছাত্ৰ খেলুৱৈও হ'ব পাৰে, গতিকে বৃত্ত কটাকটি কৰে।"
+      "en": "One person or thing can be both a student and a player, so the two circles overlap in the middle. Neither circle can sit inside the other, because many students are not players and many players are not students, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু student আৰু player দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু students players নহয় আৰু বহু players students নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -521,22 +521,22 @@
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
-      },
-      {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A whale is a mammal, so it lies inside mammals.",
-      "as": "তিমি এটা স্তন্যপায়ী, গতিকে স্তন্যপায়ীৰ ভিতৰত।"
+      "en": "Every whale is a mammal, so the whale circle sits wholly inside the mammal circle: the second circle lies inside the first. The circles cannot be separate, because a whale is also a mammal; and they cannot merely cross, because nothing that is a whale stands outside mammals.",
+      "as": "প্ৰতিটো whale এ এটা mammal, গতিকে whale ৰ বৃত্তটো mammal ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ whale এ এটা mammal হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ whale হোৱা একোৱেই mammals ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -547,12 +547,12 @@
     },
     "options": [
       {
-        "en": "40",
-        "as": "40"
-      },
-      {
         "en": "35",
         "as": "35"
+      },
+      {
+        "en": "40",
+        "as": "40"
       },
       {
         "en": "30",
@@ -563,10 +563,10 @@
         "as": "45"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "At least one = 25 + 20 − 10 = 35.",
-      "as": "অন্ততঃ এটা = 25 + 20 − 10 = 35।"
+      "en": "The union of the two groups is 25 + 20 − 10 = 35, because the 10 who are in both have been counted once in each total. That is the number in at least one group.",
+      "as": "দুয়োটা গোটৰ মিলন 25 + 20 − 10 = 35, কাৰণ দুয়োটাত থকা 10 ক দুয়োটা মুঠতে এবাৰকৈ ধৰা হৈছে। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -577,6 +577,10 @@
     },
     "options": [
       {
+        "en": "30",
+        "as": "30"
+      },
+      {
         "en": "25",
         "as": "25"
       },
@@ -585,18 +589,14 @@
         "as": "15"
       },
       {
-        "en": "30",
-        "as": "30"
-      },
-      {
         "en": "20",
         "as": "20"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Only Hindi = 30 − 10 = 20.",
-      "as": "কেৱল হিন্দী = 30 − 10 = 20।"
+      "en": "The 10 who are counted in both groups have already been included in the total for each side, so the number in this group alone is that total minus the overlap: 30 − 10 = 20. The other side has 25 in all, and that figure is not touched by this subtraction, which is why the two sides are counted separately.",
+      "as": "দুয়োটা গোটতে থকা 10 জন ইতিমধ্যে দুয়োফালৰ মুঠতে ধৰা পৰিছে, গতিকে কেৱল এই গোটটোত থকা সংখ্যা হ'ল মুঠৰ পৰা ওপৰত পৰা অংশ বাদ দিয়া: 30 − 10 = 20। আনফালৰ মুঠ 25 ৰ পৰা একো বাদ নাযায়। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -611,22 +611,22 @@
         "as": "0"
       },
       {
+        "en": "10",
+        "as": "10"
+      },
+      {
         "en": "30",
         "as": "30"
       },
       {
         "en": "20",
         "as": "20"
-      },
-      {
-        "en": "10",
-        "as": "10"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "At least one = 60 + 50 − 20 = 90, so neither = 100 − 90 = 10.",
-      "as": "অন্ততঃ এটা = 90, গতিকে একোৱেই নহয় = 10।"
+      "en": "The 60 and the 50 overlap in 20, so adding them counts those 20 twice: 60 + 50 − 20 = 90 are in at least one group. Of the 100 in the whole group, the ones left are 100 − 90 = 10, and those are the people in neither.",
+      "as": "60 আৰু 50 ৰ মাজত 20 ওপৰত পৰে, গতিকে 60 + 50 − 20 = 90। মুঠ 100 ৰ পৰা বাকী 100 − 90 = 10 য়েই কোনোটোতে নপৰা লোক। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -636,6 +636,10 @@
       "as": "এখন শ্ৰেণীত 18 জনে কেৱল ফুটবল, 12 জনে কেৱল ক্ৰিকেট আৰু 5 জনে দুয়োটা খেলে। অন্ততঃ এটা কিমানজনে খেলে?"
     },
     "options": [
+      {
+        "en": "30",
+        "as": "30"
+      },
       {
         "en": "40",
         "as": "40"
@@ -647,16 +651,12 @@
       {
         "en": "35",
         "as": "35"
-      },
-      {
-        "en": "30",
-        "as": "30"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Total = 18 + 12 + 5 = 35.",
-      "as": "মুঠ = 18 + 12 + 5 = 35।"
+      "en": "Nothing is counted twice here: 18 are in the first group only, 12 in the second group only, and 5 are in both, so the three parts are added as they stand: 18 + 12 + 5 = 35. That is the number in at least one group.",
+      "as": "ইয়াত একো দুবাৰ গণা নহয়: 18 কেৱল প্ৰথমটোত, 12 কেৱল দ্বিতীয়টোত, 5 দুয়োটোত, গতিকে 18 + 12 + 5 = 35। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -667,12 +667,12 @@
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
-      },
-      {
         "en": "15",
         "as": "15"
+      },
+      {
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "10",
@@ -683,10 +683,10 @@
         "as": "20"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Only B = 30 − 15 = 15.",
-      "as": "কেৱল B = 30 − 15 = 15।"
+      "en": "The 15 who are counted in both groups have already been included in the total for each side, so the number in this group alone is that total minus the overlap: 30 − 15 = 15. The other side has 35 in all, and that figure is not touched by this subtraction, which is why the two sides are counted separately.",
+      "as": "দুয়োটা গোটতে থকা 15 জন ইতিমধ্যে দুয়োফালৰ মুঠতে ধৰা পৰিছে, গতিকে কেৱল এই গোটটোত থকা সংখ্যা হ'ল মুঠৰ পৰা ওপৰত পৰা অংশ বাদ দিয়া: 30 − 15 = 15। আনফালৰ মুঠ 35 ৰ পৰা একো বাদ নাযায়। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -715,8 +715,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "At least one = 25 + 20 − 5 = 40, so neither = 45 − 40 = 5.",
-      "as": "অন্ততঃ এটা = 40, গতিকে একোৱেই নহয় = 5।"
+      "en": "The 25 and the 20 overlap in 5, so adding them counts those 5 twice: 25 + 20 − 5 = 40 are in at least one group. Of the 45 in the whole group, the ones left are 45 − 40 = 5, and those are the people in neither.",
+      "as": "25 আৰু 20 ৰ মাজত 5 ওপৰত পৰে, গতিকে 25 + 20 − 5 = 40। মুঠ 45 ৰ পৰা বাকী 45 − 40 = 5 য়েই কোনোটোতে নপৰা লোক। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -727,26 +727,26 @@
     },
     "options": [
       {
-        "en": "60",
-        "as": "60"
-      },
-      {
         "en": "70",
         "as": "70"
       },
       {
-        "en": "40",
-        "as": "40"
+        "en": "60",
+        "as": "60"
       },
       {
         "en": "50",
         "as": "50"
+      },
+      {
+        "en": "40",
+        "as": "40"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "At least one = 40 + 30 − 20 = 50.",
-      "as": "অন্ততঃ এটা = 40 + 30 − 20 = 50।"
+      "en": "The union of the two groups is 40 + 30 − 20 = 50, because the 20 who are in both have been counted once in each total. That is the number in at least one group.",
+      "as": "দুয়োটা গোটৰ মিলন 40 + 30 − 20 = 50, কাৰণ দুয়োটাত থকা 20 ক দুয়োটা মুঠতে এবাৰকৈ ধৰা হৈছে। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -756,6 +756,10 @@
       "as": "এটা সমীক্ষাত 70 জনে ইংৰাজী, 50 জনে অসমীয়া কাকত পঢ়ে আৰু 30 জনে দুয়োটা। কেৱল ইংৰাজী কিমানজনে পঢ়ে?"
     },
     "options": [
+      {
+        "en": "70",
+        "as": "70"
+      },
       {
         "en": "30",
         "as": "30"
@@ -767,16 +771,12 @@
       {
         "en": "40",
         "as": "40"
-      },
-      {
-        "en": "70",
-        "as": "70"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Only English = 70 − 30 = 40.",
-      "as": "কেৱল ইংৰাজী = 70 − 30 = 40।"
+      "en": "The 30 who are counted in both groups have already been included in the total for each side, so the number in this group alone is that total minus the overlap: 70 − 30 = 40. The other side has 50 in all, and that figure is not touched by this subtraction, which is why the two sides are counted separately.",
+      "as": "দুয়োটা গোটতে থকা 30 জন ইতিমধ্যে দুয়োফালৰ মুঠতে ধৰা পৰিছে, গতিকে কেৱল এই গোটটোত থকা সংখ্যা হ'ল মুঠৰ পৰা ওপৰত পৰা অংশ বাদ দিয়া: 70 − 30 = 40। আনফালৰ মুঠ 50 ৰ পৰা একো বাদ নাযায়। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -787,8 +787,8 @@
     },
     "options": [
       {
-        "en": "37",
-        "as": "37"
+        "en": "53",
+        "as": "53"
       },
       {
         "en": "33",
@@ -799,14 +799,14 @@
         "as": "45"
       },
       {
-        "en": "53",
-        "as": "53"
+        "en": "37",
+        "as": "37"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "At least one = 20 + 25 − 8 = 37.",
-      "as": "অন্ততঃ এটা = 20 + 25 − 8 = 37।"
+      "en": "The union of the two groups is 20 + 25 − 8 = 37, because the 8 who are in both have been counted once in each total. That is the number in at least one group.",
+      "as": "দুয়োটা গোটৰ মিলন 20 + 25 − 8 = 37, কাৰণ দুয়োটাত থকা 8 ক দুয়োটা মুঠতে এবাৰকৈ ধৰা হৈছে। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -816,6 +816,10 @@
       "as": "80 জনৰ দলত 45 জনে গাখীৰ আৰু 35 জনে চাহ ভাল পায়। 15 জনে দুয়োটা ভাল পায়। কিমানজনে একোৱেই ভাল নাপায়?"
     },
     "options": [
+      {
+        "en": "15",
+        "as": "15"
+      },
       {
         "en": "0",
         "as": "0"
@@ -827,16 +831,12 @@
       {
         "en": "5",
         "as": "5"
-      },
-      {
-        "en": "15",
-        "as": "15"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "At least one = 45 + 35 − 15 = 65, so neither = 80 − 65 = 15.",
-      "as": "অন্ততঃ এটা = 65, গতিকে একোৱেই নহয় = 15।"
+      "en": "The 45 and the 35 overlap in 15, so adding them counts those 15 twice: 45 + 35 − 15 = 65 are in at least one group. Of the 80 in the whole group, the ones left are 80 − 65 = 15, and those are the people in neither.",
+      "as": "45 আৰু 35 ৰ মাজত 15 ওপৰত পৰে, গতিকে 45 + 35 − 15 = 65। মুঠ 80 ৰ পৰা বাকী 80 − 65 = 15 য়েই কোনোটোতে নপৰা লোক। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -847,26 +847,26 @@
     },
     "options": [
       {
-        "en": "45",
-        "as": "45"
-      },
-      {
         "en": "30",
         "as": "30"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "45",
+        "as": "45"
       },
       {
         "en": "35",
         "as": "35"
+      },
+      {
+        "en": "20",
+        "as": "20"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Exactly one = (30−10) + (25−10) = 35.",
-      "as": "ঠিক এটা = (30−10) + (25−10) = 35।"
+      "en": "Exactly one means in the first group but not both, or in the second but not both. Those parts are 30 − 10 = 20 and 25 − 10 = 15, and together they give 35. The 10 who are in both are left out, because they are in two subjects, not one.",
+      "as": "কেৱল এটাত মানে দুয়োটা নহয়: 30 − 10 = 20 আৰু 25 − 10 = 15, মুঠ 35। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -876,6 +876,10 @@
       "as": "এটা দলত 12 জনে কেৱল চাহ, 15 জনে কেৱল কফি আৰু 8 জনে দুয়োটা ভাল পায়। কিমানজনে চাহ ভাল পায়?"
     },
     "options": [
+      {
+        "en": "15",
+        "as": "15"
+      },
       {
         "en": "8",
         "as": "8"
@@ -887,16 +891,12 @@
       {
         "en": "20",
         "as": "20"
-      },
-      {
-        "en": "15",
-        "as": "15"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Tea total = only tea + both = 12 + 8 = 20.",
-      "as": "চাহ মুঠ = কেৱল চাহ + দুয়োটা = 12 + 8 = 20।"
+      "en": "The 12 who are in the first group only and the 8 who are in both make up everyone in the first group: 12 + 8 = 20. The 15 in the second group only are left out, because they are not in the first group at all.",
+      "as": "কেৱল প্ৰথমটোত থকা 12 আৰু দুয়োটোত থকা 8 লগ হৈ প্ৰথমটো গোটটো গঠন কৰে: 12 + 8 = 20। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -907,6 +907,10 @@
     },
     "options": [
       {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+      },
+      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
       },
@@ -915,18 +919,14 @@
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
-      },
-      {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A person can be both a doctor and an engineer, so the circles intersect.",
-      "as": "এজন ব্যক্তি ডাক্তৰ আৰু ইঞ্জিনিয়াৰ দুয়ো হ'ব পাৰে, গতিকে বৃত্ত কটাকটি কৰে।"
+      "en": "One person or thing can be both a doctor and a engineer, so the two circles overlap in the middle. Neither circle can sit inside the other, because many doctors are not engineers and many engineers are not doctors, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু doctor আৰু engineer দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু doctors engineers নহয় আৰু বহু engineers doctors নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -937,26 +937,26 @@
     },
     "options": [
       {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
-      },
-      {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "All tables are furniture, so tables lie inside furniture.",
-      "as": "সকলো মেজ আচবাব, গতিকে মেজ আচবাবৰ ভিতৰত।"
+      "en": "Every table is a furniture, so the table circle sits wholly inside the furniture circle: the second circle lies inside the first. The circles cannot be separate, because a table is also a furniture; and they cannot merely cross, because nothing that is a table stands outside furniture.",
+      "as": "প্ৰতিটো table এ এটা furniture, গতিকে table ৰ বৃত্তটো furniture ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ table এ এটা furniture হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ table হোৱা একোৱেই furniture ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -967,26 +967,26 @@
     },
     "options": [
       {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
-      },
-      {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A cat is not a rat, so the circles are separate.",
-      "as": "মেকুৰী এটা নিগনী নহয়, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No cat is a rat and no rat is a cat, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a cat and a rat, and a circle inside the other would make every cat a rat, so neither of those pictures fits.",
+      "as": "কোনো cat এ এটা rat নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা cat আৰু rat দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -997,26 +997,26 @@
     },
     "options": [
       {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
-      },
-      {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
-      },
-      {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "A person can be both a painter and a poet, so the circles intersect.",
-      "as": "এজন ব্যক্তি চিত্ৰকৰ আৰু কবি দুয়ো হ'ব পাৰে, গতিকে বৃত্ত কটাকটি কৰে।"
+      "en": "One person or thing can be both a painter and a poet, so the two circles overlap in the middle. Neither circle can sit inside the other, because many painters are not poets and many poets are not painters, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু painter আৰু poet দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু painters poets নহয় আৰু বহু poets painters নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1027,26 +1027,26 @@
     },
     "options": [
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Rice is a cereal, so rice lies inside cereals.",
-      "as": "চাউল এটা শস্য, গতিকে শস্যৰ ভিতৰত।"
+      "en": "Every rice is a cereal, so the rice circle sits wholly inside the cereal circle: the second circle lies inside the first. The circles cannot be separate, because a rice is also a cereal; and they cannot merely cross, because nothing that is a rice stands outside cereals.",
+      "as": "প্ৰতিটো rice এ এটা cereal, গতিকে rice ৰ বৃত্তটো cereal ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ rice এ এটা cereal হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ rice হোৱা একোৱেই cereals ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1057,6 +1057,10 @@
     },
     "options": [
       {
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
       },
@@ -1065,18 +1069,14 @@
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
-      },
-      {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The sun and the moon are different bodies, so the circles are separate.",
-      "as": "সূৰ্য্য আৰু চন্দ্ৰ সুকীয়া, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No sun is a moon and no moon is a sun, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a sun and a moon, and a circle inside the other would make every sun a moon, so neither of those pictures fits.",
+      "as": "কোনো sun এ এটা moon নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা sun আৰু moon দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1087,26 +1087,26 @@
     },
     "options": [
       {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
-      },
-      {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
-      },
-      {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "A person can be both a politician and a writer, so the circles intersect.",
-      "as": "এজন ব্যক্তি ৰাজনীতিবিদ আৰু লেখক দুয়ো হ'ব পাৰে।"
+      "en": "One person or thing can be both a politician and a writer, so the two circles overlap in the middle. Neither circle can sit inside the other, because many politicians are not writers and many writers are not politicians, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু politician আৰু writer দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু politicians writers নহয় আৰু বহু writers politicians নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1121,22 +1121,22 @@
         "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "All humans are mammals, so humans lie inside mammals.",
-      "as": "সকলো মানুহ স্তন্যপায়ী, গতিকে মানুহ স্তন্যপায়ীৰ ভিতৰত।"
+      "en": "Every human is a mammal, so the human circle sits wholly inside the mammal circle: the second circle lies inside the first. The circles cannot be separate, because a human is also a mammal; and they cannot merely cross, because nothing that is a human stands outside mammals.",
+      "as": "প্ৰতিটো human এ এটা mammal, গতিকে human ৰ বৃত্তটো mammal ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ human এ এটা mammal হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ human হোৱা একোৱেই mammals ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1147,26 +1147,26 @@
     },
     "options": [
       {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
-      },
-      {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "A chair is not a table, so the circles are separate.",
-      "as": "চকী মেজ নহয়, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No chair is a table and no table is a chair, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a chair and a table, and a circle inside the other would make every chair a table, so neither of those pictures fits.",
+      "as": "কোনো chair এ এটা table নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা chair আৰু table দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1181,22 +1181,22 @@
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A person can be both a teacher and a writer, so the circles intersect.",
-      "as": "এজন ব্যক্তি শিক্ষক আৰু লেখক দুয়ো হ'ব পাৰে।"
+      "en": "One person or thing can be both a teacher and a writer, so the two circles overlap in the middle. Neither circle can sit inside the other, because many teachers are not writers and many writers are not teachers, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু teacher আৰু writer দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু teachers writers নহয় আৰু বহু writers teachers নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1207,26 +1207,26 @@
     },
     "options": [
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
-      },
-      {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "All cars are vehicles, so cars lie inside vehicles.",
-      "as": "সকলো গাড়ী যানবাহন, গতিকে গাড়ী যানবাহনৰ ভিতৰত।"
+      "en": "Every car is a vehicle, so the car circle sits wholly inside the vehicle circle: the second circle lies inside the first. The circles cannot be separate, because a car is also a vehicle; and they cannot merely cross, because nothing that is a car stands outside vehicles.",
+      "as": "প্ৰতিটো car এ এটা vehicle, গতিকে car ৰ বৃত্তটো vehicle ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ car এ এটা vehicle হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ car হোৱা একোৱেই vehicles ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1237,6 +1237,10 @@
     },
     "options": [
       {
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
       },
@@ -1245,18 +1249,14 @@
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
-      },
-      {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "No single game is both cricket and football, so the circles are separate.",
-      "as": "এখন খেল ক্ৰিকেট আৰু ফুটবল দুয়ো নহয়, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No cricket is a football and no football is a cricket, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a cricket and a football, and a circle inside the other would make every cricket a football, so neither of those pictures fits.",
+      "as": "কোনো cricket এ এটা football নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা cricket আৰু football দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1267,26 +1267,26 @@
     },
     "options": [
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A person can be both a scientist and a mathematician, so the circles intersect.",
-      "as": "এজন ব্যক্তি বিজ্ঞানী আৰু গণিতজ্ঞ দুয়ো হ'ব পাৰে।"
+      "en": "One person or thing can be both a scientist and a mathematician, so the two circles overlap in the middle. Neither circle can sit inside the other, because many scientists are not mathematicians and many mathematicians are not scientists, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু scientist আৰু mathematician দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু scientists mathematicians নহয় আৰু বহু mathematicians scientists নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1301,22 +1301,22 @@
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Gold is a metal, so gold lies inside metals.",
-      "as": "সোণ এটা ধাতু, গতিকে ধাতুৰ ভিতৰত।"
+      "en": "Every gold is a metal, so the gold circle sits wholly inside the metal circle: the second circle lies inside the first. The circles cannot be separate, because a gold is also a metal; and they cannot merely cross, because nothing that is a gold stands outside metals.",
+      "as": "প্ৰতিটো gold এ এটা metal, গতিকে gold ৰ বৃত্তটো metal ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ gold এ এটা metal হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ gold হোৱা একোৱেই metals ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1327,26 +1327,26 @@
     },
     "options": [
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
-      },
-      {
-        "en": "The first circle lies inside the second",
-        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
+        "en": "The first circle lies inside the second",
+        "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A boy can also be a player, so the circles intersect.",
-      "as": "এজন ল'ৰা খেলুৱৈও হ'ব পাৰে, গতিকে বৃত্ত কটাকটি কৰে।"
+      "en": "One person or thing can be both a boy and a player, so the two circles overlap in the middle. Neither circle can sit inside the other, because many boys are not players and many players are not boys, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু boy আৰু player দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু boys players নহয় আৰু বহু players boys নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1365,18 +1365,18 @@
         "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
-      },
-      {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The lotus is a flower, so it lies inside flowers.",
-      "as": "পদুম এটা ফুল, গতিকে ফুলৰ ভিতৰত।"
+      "en": "Every lotu is a flower, so the lotu circle sits wholly inside the flower circle: the second circle lies inside the first. The circles cannot be separate, because a lotu is also a flower; and they cannot merely cross, because nothing that is a lotu stands outside flowers.",
+      "as": "প্ৰতিটো lotu এ এটা flower, গতিকে lotu ৰ বৃত্তটো flower ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ lotu এ এটা flower হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ lotu হোৱা একোৱেই flowers ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1387,26 +1387,26 @@
     },
     "options": [
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
-      },
-      {
         "en": "The two circles intersect",
         "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "A mountain is not a river, so the circles are separate.",
-      "as": "পৰ্বত এখন নদী নহয়, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No mountain is a river and no river is a mountain, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a mountain and a river, and a circle inside the other would make every mountain a river, so neither of those pictures fits.",
+      "as": "কোনো mountain এ এটা river নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা mountain আৰু river দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1417,26 +1417,26 @@
     },
     "options": [
       {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
+        "en": "The two circles are separate",
+        "as": "দুটা বৃত্ত সুকীয়া"
       },
       {
-        "en": "The two circles intersecA",
-        "as": "The two circles intersecA"
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
       },
       {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
       {
-        "en": "The two circles are separate",
-        "as": "দুটা বৃত্ত সুকীয়া"
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "A person can be both a doctor and a teacher, so the circles intersect.",
-      "as": "এজন ব্যক্তি ডাক্তৰ আৰু শিক্ষক দুয়ো হ'ব পাৰে।"
+      "en": "One person or thing can be both a doctor and a teacher, so the two circles overlap in the middle. Neither circle can sit inside the other, because many doctors are not teachers and many teachers are not doctors, and the circles cannot be separate, because the overlap is not empty.",
+      "as": "এজন মানুহ বা এটা বস্তু doctor আৰু teacher দুয়োটা হ'ব পাৰে, গতিকে বৃত্ত দুটাই মাজত কটাকটি কৰে। এটা বৃত্ত আনটোৰ ভিতৰত থাকিব নোৱাৰে, কাৰণ বহু doctors teachers নহয় আৰু বহু teachers doctors নহয়। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1447,8 +1447,12 @@
     },
     "options": [
       {
-        "en": "The first circle lies inside the seconK",
-        "as": "The first circle lies inside the seconK"
+        "en": "The two circles intersect",
+        "as": "দুটা বৃত্তে কটাকটি কৰে"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       },
       {
         "en": "The two circles are separate",
@@ -1457,16 +1461,12 @@
       {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
-      },
-      {
-        "en": "The two circles intersect",
-        "as": "দুটা বৃত্তে কটাকটি কৰে"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A pine is a tree, so pines lie inside trees.",
-      "as": "পাইন এজোপা গছ, গতিকে গছৰ ভিতৰত।"
+      "en": "Every pine is a tree, so the pine circle sits wholly inside the tree circle: the second circle lies inside the first. The circles cannot be separate, because a pine is also a tree; and they cannot merely cross, because nothing that is a pine stands outside trees.",
+      "as": "প্ৰতিটো pine এ এটা tree, গতিকে pine ৰ বৃত্তটো tree ৰ বৃত্তৰ ভিতৰত সম্পূৰ্ণৰূপে থাকে — দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত। বৃত্ত দুটা সুকীয়া হ'ব নোৱাৰে, কাৰণ pine এ এটা tree হয়; আৰু কেৱল কটাকটি কৰাও নহয়, কাৰণ pine হোৱা একোৱেই trees ৰ বাহিৰত নাই। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1477,10 +1477,6 @@
     },
     "options": [
       {
-        "en": "The two circles are separatL",
-        "as": "The two circles are separatL"
-      },
-      {
         "en": "The first circle lies inside the second",
         "as": "প্ৰথম বৃত্তটো দ্বিতীয়টোৰ ভিতৰত থাকে"
       },
@@ -1491,12 +1487,16 @@
       {
         "en": "The two circles are separate",
         "as": "দুটা বৃত্ত সুকীয়া"
+      },
+      {
+        "en": "The second circle lies inside the first",
+        "as": "দ্বিতীয় বৃত্তটো প্ৰথমটোৰ ভিতৰত থাকে"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "A pen is not ink, so the circles are separate.",
-      "as": "কলম চিয়াহী নহয়, গতিকে বৃত্ত সুকীয়া।"
+      "en": "No pen is a ink and no ink is a pen, so the two circles can never share a member and must stand apart. A crossing would need one thing that is both a pen and a ink, and a circle inside the other would make every pen a ink, so neither of those pictures fits.",
+      "as": "কোনো pen এ এটা ink নহয়, গতিকে বৃত্ত দুটাই কোনো সদস্য ভাগ নলয় আৰু সুকীয়াকৈ থিয় হয়। কটাকটি হ'বলৈ এটা pen আৰু ink দুয়োটা হোৱা বস্তু লাগিলহেঁতেন, গতিকে সেই ছবি মিলে না। সেই কাৰণতে চাৰিখন ছবিৰ ভিতৰত এইখনেই শুদ্ধ, আৰু বাকী তিনিখন ছবিৰ লগত সম্পৰ্কটো মিলি নাযায়।"
     }
   },
   {
@@ -1507,26 +1507,26 @@
     },
     "options": [
       {
-        "en": "30",
-        "as": "30"
+        "en": "35",
+        "as": "35"
       },
       {
         "en": "28",
         "as": "28"
       },
       {
-        "en": "35",
-        "as": "35"
+        "en": "30",
+        "as": "30"
       },
       {
         "en": "38",
         "as": "38"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "At least one = 20 + 18 − 8 = 30.",
-      "as": "অন্ততঃ এটা = 20 + 18 − 8 = 30।"
+      "en": "The union of the two groups is 20 + 18 − 8 = 30, because the 8 who are in both have been counted once in each total. That is the number in at least one group.",
+      "as": "দুয়োটা গোটৰ মিলন 20 + 18 − 8 = 30, কাৰণ দুয়োটাত থকা 8 ক দুয়োটা মুঠতে এবাৰকৈ ধৰা হৈছে। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -1541,22 +1541,22 @@
         "as": "30"
       },
       {
-        "en": "0",
-        "as": "0"
-      },
-      {
         "en": "20",
         "as": "20"
+      },
+      {
+        "en": "0",
+        "as": "0"
       },
       {
         "en": "10",
         "as": "10"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "At least one = 50 + 40 − 20 = 70, so neither = 90 − 70 = 20.",
-      "as": "অন্ততঃ এটা = 70, গতিকে একোৱেই নহয় = 20।"
+      "en": "The 50 and the 40 overlap in 20, so adding them counts those 20 twice: 50 + 40 − 20 = 70 are in at least one group. Of the 90 in the whole group, the ones left are 90 − 70 = 20, and those are the people in neither.",
+      "as": "50 আৰু 40 ৰ মাজত 20 ওপৰত পৰে, গতিকে 50 + 40 − 20 = 70। মুঠ 90 ৰ পৰা বাকী 90 − 70 = 20 য়েই কোনোটোতে নপৰা লোক। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -1571,22 +1571,22 @@
         "as": "30"
       },
       {
-        "en": "50",
-        "as": "50"
-      },
-      {
         "en": "40",
         "as": "40"
+      },
+      {
+        "en": "50",
+        "as": "50"
       },
       {
         "en": "20",
         "as": "20"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Only English = 70 − 30 = 40.",
-      "as": "কেৱল ইংৰাজী = 70 − 30 = 40।"
+      "en": "The 30 who are counted in both groups have already been included in the total for each side, so the number in this group alone is that total minus the overlap: 70 − 30 = 40. The other side has 60 in all, and that figure is not touched by this subtraction, which is why the two sides are counted separately.",
+      "as": "দুয়োটা গোটতে থকা 30 জন ইতিমধ্যে দুয়োফালৰ মুঠতে ধৰা পৰিছে, গতিকে কেৱল এই গোটটোত থকা সংখ্যা হ'ল মুঠৰ পৰা ওপৰত পৰা অংশ বাদ দিয়া: 70 − 30 = 40। আনফালৰ মুঠ 60 ৰ পৰা একো বাদ নাযায়। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -1597,12 +1597,12 @@
     },
     "options": [
       {
-        "en": "38",
-        "as": "38"
-      },
-      {
         "en": "50",
         "as": "50"
+      },
+      {
+        "en": "38",
+        "as": "38"
       },
       {
         "en": "47",
@@ -1615,8 +1615,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total = 22 + 16 + 9 = 47.",
-      "as": "মুঠ = 22 + 16 + 9 = 47।"
+      "en": "Nothing is counted twice here: 22 are in the first group only, 16 in the second group only, and 9 are in both, so the three parts are added as they stand: 22 + 16 + 9 = 47. That is the number in at least one group.",
+      "as": "ইয়াত একো দুবাৰ গণা নহয়: 22 কেৱল প্ৰথমটোত, 16 কেৱল দ্বিতীয়টোত, 9 দুয়োটোত, গতিকে 22 + 16 + 9 = 47। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   },
   {
@@ -1627,6 +1627,10 @@
     },
     "options": [
       {
+        "en": "30",
+        "as": "30"
+      },
+      {
         "en": "35",
         "as": "35"
       },
@@ -1635,18 +1639,14 @@
         "as": "25"
       },
       {
-        "en": "30",
-        "as": "30"
-      },
-      {
         "en": "40",
         "as": "40"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "At least one = 15 + 25 − 10 = 30.",
-      "as": "অন্ততঃ এটা = 15 + 25 − 10 = 30।"
+      "en": "The union of the two groups is 15 + 25 − 10 = 30, because the 10 who are in both have been counted once in each total. That is the number in at least one group.",
+      "as": "দুয়োটা গোটৰ মিলন 15 + 25 − 10 = 30, কাৰণ দুয়োটাত থকা 10 ক দুয়োটা মুঠতে এবাৰকৈ ধৰা হৈছে। ইয়াৰ পৰাই দেখা যায় যে ওপৰত পোৱা সংখ্যাটোৱেই প্ৰশ্নৰ উত্তৰ, আৰু আন বিকল্পৰ লগত এই গণনা মিলি নাযায়।"
     }
   }
 ]

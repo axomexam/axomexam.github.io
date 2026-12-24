@@ -1,0 +1,59 @@
+{
+ "batch": 894,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/alpha-numeric-series/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 alpha-numeric series bank. Built audit/series.py, which reads a term as a layout of letters and numbers, extends each channel by its own rule and returns the next term, so every key is recomputed rather than trusted.",
+ "summary": {
+  "scanned": 55,
+  "confirmed_on_article": 55,
+  "no_article_found": 0,
+  "explanations_rebuilt": 55,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 7,
+  "explanation_rewrites": 55,
+  "total_corrections": 62,
+  "already_correct": 55,
+  "gate": "audit_file PASS 55/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A14 B14 C14 D13, longest run 3",
+  "removal": "55->55 questions, no question removed",
+  "answer_types": "letter-number terms, four per row",
+  "verifier": "audit/series.py: 55 of 55 keys recomputed and matched"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": 55,
+   "detail": "every sentence was under the 35-word floor; the shortest was thirteen words"
+  },
+  {
+   "type": "duplicate_explanation",
+   "rows": 2,
+   "detail": "two sentences were copies of another row, so the reasoning did not belong to the series"
+  },
+  {
+   "type": "generator_artefact",
+   "rows": 36,
+   "detail": "sentences carried \"1 step(s) forward\", a template placeholder left in the text"
+  },
+  {
+   "type": "stem_phrasing",
+   "rows": 2,
+   "detail": "the bank used two different stems for the same task (\"Find the next term\" and \"What comes next\")"
+  },
+  {
+   "type": "weak_distractor",
+   "rows": 6,
+   "detail": "six block rows offered earlier terms of the same series as distractors, which can be eliminated without doing the reasoning; the options are now near misses"
+  }
+ ],
+ "notes": [
+  "The number channel is decided by its lowest-order constant difference: first order for a plain step, second for the squares, third for the cubes, with a direct square and cube test first.",
+  "A block term such as A1B2 carries two pairs, so the channels are read across the whole row and the next term is rebuilt in the layout of the first term.",
+  "A distractor must be a near miss of the right answer, never another term of the series."
+ ],
+ "final_state": "55 rows, every key recomputed from its two channels, a sentence of at least 43 words in both languages, near-miss options"
+}

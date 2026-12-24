@@ -48,7 +48,6 @@ duplicate option, language and layout defects.
 | 880 | cubes-dice | 120 | 0 | 0 | 120 | 25 |
 | 881 | cubes-dice | 53 | 0 | 0 | 53 | 210 |
 | 882 | cubes-dice | 40 | 0 | 0 | 40 | 11 |
-| 883 | embedded-figures | 117 | 3 | 0 | 117 | 132 |
 | 884 | figure-analogy | 68 | 2 | 0 | 68 | 72 |
 | 885 | figure-classification | 164 | 0 | 0 | 164 | 226 |
 | 886 | figure-matrix | 66 | 0 | 0 | 66 | 91 |
@@ -58,7 +57,34 @@ duplicate option, language and layout defects.
 | 890 | pattern-completion | 57 | 0 | 0 | 57 | 47 |
 | 891 | rule-detection | 69 | 0 | 0 | 69 | 68 |
 | 892 | embedded-figures | 117 | 0 | 0 | 117 | 119 |
-| **total** | **50 batches** | **7153** | **129** | **449** | **7110** | **3580** |
+| 893 | shape-construction-grouping | 72 | 0 | 0 | 72 | 92 |
+| 894 | alpha-numeric-series | 55 | 0 | 0 | 55 | 101 |
+| 895 | alphabet-test-word-formation | 70 | 0 | 0 | 70 | 95 |
+| 896 | analogy | 55 | 0 | 0 | 55 | 70 |
+| 897 | blood-relations | 55 | 0 | 0 | 55 | 59 |
+| 898 | clock-calendar | 54 | 0 | 0 | 54 | 75 |
+| 899 | coding-decoding | 58 | 0 | 0 | 58 | 116 |
+| 900 | data-sufficiency | 55 | 3 | 0 | 55 | 57 |
+| 901 | direction-distance | 58 | 0 | 0 | 58 | 63 |
+| 902 | input-output-machine | 56 | 0 | 0 | 56 | 70 |
+| 903 | mathematical-operations | 56 | 7 | 0 | 56 | 78 |
+| 904 | number-alphabet-series | 82 | 0 | 0 | 82 | 130 |
+| 905 | odd-one-out | 56 | 3 | 0 | 56 | 100 |
+| 906 | ranking-order | 56 | 10 | 0 | 56 | 87 |
+| 907 | syllogism | 56 | 0 | 0 | 56 | 82 |
+| 908 | venn-diagrams | 55 | 13 | 0 | 55 | 71 |
+| 909 | word-formation-dictionary | 54 | 0 | 0 | 54 | 74 |
+| 910 | environment-pollution | 377 | 0 | 0 | 377 | 817 |
+| 911 | indian-assam-economy | 334 | 0 | 0 | 334 | 746 |
+| 912 | constitution-preamble-rights | 207 | 0 | 0 | 207 | 574 |
+| 913 | panchayati-raj | 194 | 0 | 0 | 194 | 513 |
+| 914 | president-pm-governor-cm | 204 | 0 | 0 | 204 | 587 |
+| 915 | average | 52 | 0 | 0 | 52 | 135 |
+| 916 | basic-mensuration | 49 | 0 | 0 | 49 | 145 |
+| 917 | lcm-hcf | 56 | 0 | 0 | 56 | 114 |
+| 918 | number-system | 58 | 0 | 0 | 58 | 117 |
+| 919 | percentage | 54 | 0 | 0 | 54 | 126 |
+| **total** | **76 batches** | **9624** | **162** | **449** | **9581** | **8742** |
 
 ## Batch 840 — assamese-literature (280 q)
 
@@ -498,17 +524,6 @@ Source check: 40 of 40 confirmed on an article.
 | 3 | position_bias | 3 | None | None |
 | 4 | duplicate_fact | 1 | None | None |
 
-## Batch 883 — embedded-figures (117 q)
-Source check: 117 of 117 confirmed on an article.
-
-| # | type | rows | what was wrong | what it is now |
-|---|---|---|---|---|
-| 1 | explanation_stub | 117 | None | None |
-| 2 | duplicate_fact | 66 | None | None |
-| 3 | ambiguous_option | 63 | None | None |
-| 4 | wrong_key | 3 | None | None |
-| 5 | shape_mismatch | 3 | None | None |
-
 ## Batch 884 — figure-analogy (68 q)
 Source check: 68 of 68 confirmed on an article.
 
@@ -594,4 +609,277 @@ Source check: 117 of 117 confirmed on an article.
 | 1 | duplicate_fact | 64 | None | None |
 | 2 | self_contradicting_sentence | 32 | None | None |
 | 3 | unverifiable_key | 23 | None | None |
+
+## Batch 893 — shape-construction-grouping (72 q)
+Source check: 72 of 72 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 72 | None | None |
+| 2 | missing_figure | 12 | None | None |
+| 3 | drawing_contradicts_answer | 7 | None | None |
+| 4 | templated_explanation | 1 | None | None |
+
+## Batch 894 — alpha-numeric-series (55 q)
+Source check: 55 of 55 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 55 | None | None |
+| 2 | generator_artefact | 36 | None | None |
+| 3 | weak_distractor | 6 | None | None |
+| 4 | duplicate_explanation | 2 | None | None |
+| 5 | stem_phrasing | 2 | None | None |
+
+## Batch 895 — alphabet-test-word-formation (70 q)
+Source check: 70 of 70 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 70 | None | None |
+| 2 | ambiguous_anagram_options | 10 | None | None |
+| 3 | untranslated_option | 10 | None | None |
+| 4 | wrong_ordinal | 4 | None | None |
+| 5 | self_answering_stem | 1 | None | None |
+
+## Batch 896 — analogy (55 q)
+Source check: 55 of 55 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 55 | None | None |
+| 2 | second_true_option | 6 | None | None |
+| 3 | duplicate_analogy | 5 | None | None |
+| 4 | answer_in_stem | 2 | None | None |
+| 5 | mixed_relation | 1 | None | None |
+| 6 | untranslated_option | 1 | None | None |
+
+## Batch 897 — blood-relations (55 q)
+Source check: 55 of 55 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 55 | None | None |
+| 2 | answer_out_of_reach | 1 | None | None |
+| 3 | sex_not_fixed | 1 | None | None |
+| 4 | self_answering_stem | 1 | None | None |
+| 5 | duplicate_item | 1 | None | None |
+
+## Batch 898 — clock-calendar (54 q)
+Source check: 54 of 54 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 54 | None | None |
+| 2 | no_working_shown | 18 | None | None |
+| 3 | duplicate_item | 3 | None | None |
+
+## Batch 899 — coding-decoding (58 q)
+Source check: 58 of 58 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 58 | None | None |
+| 2 | untranslated_option | 42 | None | None |
+| 3 | generator_artefact | 12 | None | None |
+| 4 | no_working_shown | 4 | None | None |
+
+## Batch 900 — data-sufficiency (55 q)
+Source check: 55 of 55 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 54 | None | None |
+| 2 | wrong_key | 3 | None | None |
+| 3 | unanswerable_row | 1 | None | None |
+| 4 | answer_in_stem | 1 | None | None |
+| 5 | untranslated_stem | 1 | None | None |
+
+## Batch 901 — direction-distance (58 q)
+Source check: 58 of 58 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | untranslated_option | 35 | None | None |
+| 2 | duplicate_route | 14 | None | None |
+| 3 | templated_explanation | 13 | None | None |
+| 4 | garbled_option | 1 | None | None |
+
+## Batch 902 — input-output-machine (56 q)
+Source check: 56 of 56 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | templated_bank | 52 | None | None |
+| 2 | degenerate_task | 14 | None | None |
+| 3 | templated_explanation | 4 | None | None |
+
+## Batch 903 — mathematical-operations (56 q)
+Source check: 56 of 56 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | templated_explanation | 56 | None | None |
+| 2 | vacuous_step | 10 | None | None |
+| 3 | garbled_option | 8 | None | None |
+| 4 | wrong_key | 7 | None | None |
+| 5 | no_puzzle | 4 | None | None |
+
+## Batch 904 — number-alphabet-series (82 q)
+Source check: 82 of 82 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 82 | None | None |
+| 2 | slid_window | 29 | None | None |
+| 3 | generator_artefact | 12 | None | None |
+| 4 | duplicate_letter_run | 5 | None | None |
+| 5 | ambiguous_series | 2 | None | None |
+
+## Batch 905 — odd-one-out (56 q)
+Source check: 56 of 56 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 55 | None | None |
+| 2 | untranslated_options | 26 | None | None |
+| 3 | option_count | 9 | None | None |
+| 4 | no_odd_one | 8 | None | None |
+| 5 | wrong_key | 3 | None | None |
+| 6 | duplicate_row | 2 | None | None |
+
+## Batch 906 — ranking-order (56 q)
+Source check: 56 of 56 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 56 | None | None |
+| 2 | templated_bank | 24 | None | None |
+| 3 | wrong_key | 10 | None | None |
+| 4 | ordinal_typo | 6 | None | None |
+| 5 | truncated_stem | 1 | None | None |
+
+## Batch 907 — syllogism (56 q)
+Source check: 56 of 56 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 56 | None | None |
+| 2 | no_countercase | 25 | None | None |
+| 3 | modal_conclusion | 1 | None | None |
+
+## Batch 908 — venn-diagrams (55 q)
+Source check: 55 of 55 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 55 | None | None |
+| 2 | wrong_key | 13 | None | None |
+| 3 | missing_option | 13 | None | None |
+| 4 | corrupt_option | 3 | None | None |
+
+## Batch 909 — word-formation-dictionary (54 q)
+Source check: 54 of 54 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 54 | None | None |
+| 2 | shared_distractors | 20 | None | None |
+
+## Batch 910 — environment-pollution (377 q)
+Source check: 377 of 377 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 377 | None | None |
+| 2 | explanation_too_short | 377 | None | None |
+| 3 | assamese_digits | 61 | None | None |
+| 4 | answer_in_stem | 2 | None | None |
+
+## Batch 911 — indian-assam-economy (334 q)
+Source check: 334 of 334 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 334 | None | None |
+| 2 | explanation_tautology | 329 | None | None |
+| 3 | assamese_digits | 79 | None | None |
+| 4 | answer_in_stem | 2 | None | None |
+| 5 | untranslated_option | 2 | None | None |
+
+## Batch 912 — constitution-preamble-rights (207 q)
+Source check: 207 of 207 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 207 | None | None |
+| 2 | explanation_tautology | 206 | None | None |
+| 3 | assamese_digits | 159 | None | None |
+| 4 | untranslated_option | 1 | None | None |
+| 5 | loose_stem | 1 | None | None |
+
+## Batch 913 — panchayati-raj (194 q)
+Source check: 194 of 194 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 194 | None | None |
+| 2 | explanation_too_short | 194 | None | None |
+| 3 | assamese_digits | 124 | None | None |
+| 4 | answer_position_run | 1 | None | None |
+
+## Batch 914 — president-pm-governor-cm (204 q)
+Source check: 204 of 204 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 204 | None | None |
+| 2 | explanation_tautology | 203 | None | None |
+| 3 | assamese_digits | 177 | None | None |
+| 4 | answer_in_stem | 3 | None | None |
+
+## Batch 915 — average (52 q)
+Source check: 52 of 52 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 52 | None | None |
+| 2 | no_working | 52 | None | None |
+| 3 | explanation_tautology | 31 | None | None |
+
+## Batch 916 — basic-mensuration (49 q)
+Source check: 49 of 49 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 49 | None | None |
+| 2 | untranslated_unit | 49 | None | None |
+| 3 | explanation_tautology | 47 | None | None |
+
+## Batch 917 — lcm-hcf (56 q)
+Source check: 56 of 56 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_too_short | 56 | None | None |
+| 2 | explanation_tautology | 54 | None | None |
+| 3 | untranslated_option | 4 | None | None |
+
+## Batch 918 — number-system (58 q)
+Source check: 58 of 58 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 58 | None | None |
+| 2 | explanation_too_short | 58 | None | None |
+| 3 | answer_in_stem | 1 | None | None |
+
+## Batch 919 — percentage (54 q)
+Source check: 54 of 54 confirmed on an article.
+
+| # | type | rows | what was wrong | what it is now |
+|---|---|---|---|---|
+| 1 | explanation_tautology | 54 | None | None |
+| 2 | explanation_too_short | 54 | None | None |
+| 3 | untranslated_option | 18 | None | None |
 

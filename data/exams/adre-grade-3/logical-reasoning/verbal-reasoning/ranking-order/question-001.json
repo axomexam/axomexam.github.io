@@ -3,7 +3,7 @@
     "id": "ranking-order-001",
     "q": {
       "en": "In a row, a person is 7th from the left and 5th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 7 তম আৰু সোঁৰ পৰা 5 তম। শাৰীত কিমানজন আছে?"
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 7 নম্বৰ আৰু সোঁফালৰ পৰা 5 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
     },
     "options": [
       {
@@ -25,45 +25,45 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total = 7 + 5 − 1 = 11.",
-      "as": "মুঠ = 7 + 5 − 1 = 11।"
+      "en": "Counting from the left puts the person at place 7, and counting from the right puts him at place 5. He is counted in both totals, so adding them counts him twice: 7 + 5 = 12, and taking one away gives 11. The row therefore holds 11 persons, and a row of 12 would leave 6 places on his right instead of 5.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 7 নম্বৰত, সোঁফালৰ পৰা গণিলে 5 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 7 + 5 = 12, এটা বাদ দিলে 11। গতিকে শাৰীত 11 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 11 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 11।"
     }
   },
   {
     "id": "ranking-order-002",
     "q": {
       "en": "In a row, a person is 8th from the left and 6th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 8 তম আৰু সোঁৰ পৰা 6 তম। শাৰীত কিমানজন আছে?"
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 8 নম্বৰ আৰু সোঁফালৰ পৰা 6 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
     },
     "options": [
-      {
-        "en": "14",
-        "as": "14"
-      },
-      {
-        "en": "15",
-        "as": "15"
-      },
       {
         "en": "12",
         "as": "12"
       },
       {
+        "en": "14",
+        "as": "14"
+      },
+      {
         "en": "13",
         "as": "13"
+      },
+      {
+        "en": "15",
+        "as": "15"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Total = 8 + 6 − 1 = 13.",
-      "as": "মুঠ = 8 + 6 − 1 = 13।"
+      "en": "Counting from the left puts the person at place 8, and counting from the right puts him at place 6. He is counted in both totals, so adding them counts him twice: 8 + 6 = 14, and taking one away gives 13. The row therefore holds 13 persons, and a row of 14 would leave 7 places on his right instead of 6.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 8 নম্বৰত, সোঁফালৰ পৰা গণিলে 6 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 8 + 6 = 14, এটা বাদ দিলে 13। গতিকে শাৰীত 13 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 13 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 13।"
     }
   },
   {
     "id": "ranking-order-003",
     "q": {
       "en": "In a row, a person is 10th from the left and 9th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 10 তম আৰু সোঁৰ পৰা 9 তম। শাৰীত কিমানজন আছে?"
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 10 নম্বৰ আৰু সোঁফালৰ পৰা 9 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
     },
     "options": [
       {
@@ -71,69 +71,61 @@
         "as": "18"
       },
       {
-        "en": "20",
-        "as": "20"
+        "en": "19",
+        "as": "19"
       },
       {
         "en": "17",
         "as": "17"
       },
       {
-        "en": "19",
-        "as": "19"
+        "en": "20",
+        "as": "20"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Total = 10 + 9 − 1 = 18.",
-      "as": "মুঠ = 10 + 9 − 1 = 18।"
+      "en": "Counting from the left puts the person at place 10, and counting from the right puts him at place 9. He is counted in both totals, so adding them counts him twice: 10 + 9 = 19, and taking one away gives 18. The row therefore holds 18 persons, and a row of 19 would leave 10 places on his right instead of 9.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 10 নম্বৰত, সোঁফালৰ পৰা গণিলে 9 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 10 + 9 = 19, এটা বাদ দিলে 18। গতিকে শাৰীত 18 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 18 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 18।"
     }
   },
   {
     "id": "ranking-order-004",
     "q": {
-      "en": "In a row, a person is 12th from the left and 7th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 12 তম আৰু সোঁৰ পৰা 7 তম। শাৰীত কিমানজন আছে?"
+      "en": "In a row, a person is 12th from the left and 9th from the right. How many persons are in the row?",
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 12 নম্বৰ আৰু সোঁফালৰ পৰা 9 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
     },
     "options": [
-      {
-        "en": "17",
-        "as": "17"
-      },
       {
         "en": "20",
         "as": "20"
       },
       {
-        "en": "18",
-        "as": "18"
+        "en": "21",
+        "as": "21"
       },
       {
         "en": "19",
         "as": "19"
+      },
+      {
+        "en": "22",
+        "as": "22"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Total = 12 + 7 − 1 = 18.",
-      "as": "মুঠ = 12 + 7 − 1 = 18।"
+      "en": "Counting from the left puts the person at place 12, and counting from the right puts him at place 9. He is counted in both totals, so adding them counts him twice: 12 + 9 = 21, and taking one away gives 20. The row therefore holds 20 persons, and a row of 21 would leave 10 places on his right instead of 9.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 12 নম্বৰত, সোঁফালৰ পৰা গণিলে 9 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 12 + 9 = 21, এটা বাদ দিলে 20। গতিকে শাৰীত 20 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 20 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 20।"
     }
   },
   {
     "id": "ranking-order-005",
     "q": {
-      "en": "In a row, a person is 6th from the left and 6th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 6 তম আৰু সোঁৰ পৰা 6 তম। শাৰীত কিমানজন আছে?"
+      "en": "In a row, a person is 9th from the left and 4th from the right. How many persons are in the row?",
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 9 নম্বৰ আৰু সোঁফালৰ পৰা 4 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
     },
     "options": [
-      {
-        "en": "10",
-        "as": "10"
-      },
-      {
-        "en": "11",
-        "as": "11"
-      },
       {
         "en": "12",
         "as": "12"
@@ -141,29 +133,29 @@
       {
         "en": "13",
         "as": "13"
+      },
+      {
+        "en": "11",
+        "as": "11"
+      },
+      {
+        "en": "14",
+        "as": "14"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Total = 6 + 6 − 1 = 11.",
-      "as": "মুঠ = 6 + 6 − 1 = 11।"
+      "en": "Counting from the left puts the person at place 9, and counting from the right puts him at place 4. He is counted in both totals, so adding them counts him twice: 9 + 4 = 13, and taking one away gives 12. The row therefore holds 12 persons, and a row of 13 would leave 5 places on his right instead of 4.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 9 নম্বৰত, সোঁফালৰ পৰা গণিলে 4 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 9 + 4 = 13, এটা বাদ দিলে 12। গতিকে শাৰীত 12 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 12 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 12।"
     }
   },
   {
     "id": "ranking-order-006",
     "q": {
       "en": "In a row, a person is 15th from the left and 10th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 15 তম আৰু সোঁৰ পৰা 10 তম। শাৰীত কিমানজন আছে?"
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 15 নম্বৰ আৰু সোঁফালৰ পৰা 10 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
     },
     "options": [
-      {
-        "en": "23",
-        "as": "23"
-      },
-      {
-        "en": "26",
-        "as": "26"
-      },
       {
         "en": "24",
         "as": "24"
@@ -171,25 +163,29 @@
       {
         "en": "25",
         "as": "25"
+      },
+      {
+        "en": "23",
+        "as": "23"
+      },
+      {
+        "en": "26",
+        "as": "26"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Total = 15 + 10 − 1 = 24.",
-      "as": "মুঠ = 15 + 10 − 1 = 24।"
+      "en": "Counting from the left puts the person at place 15, and counting from the right puts him at place 10. He is counted in both totals, so adding them counts him twice: 15 + 10 = 25, and taking one away gives 24. The row therefore holds 24 persons, and a row of 25 would leave 11 places on his right instead of 10.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 15 নম্বৰত, সোঁফালৰ পৰা গণিলে 10 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 15 + 10 = 25, এটা বাদ দিলে 24। গতিকে শাৰীত 24 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 24 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 24।"
     }
   },
   {
     "id": "ranking-order-007",
     "q": {
       "en": "In a row, a person is 9th from the left and 8th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 9 তম আৰু সোঁৰ পৰা 8 তম। শাৰীত কিমানজন আছে?"
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 9 নম্বৰ আৰু সোঁফালৰ পৰা 8 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
     },
     "options": [
-      {
-        "en": "18",
-        "as": "18"
-      },
       {
         "en": "15",
         "as": "15"
@@ -201,19 +197,23 @@
       {
         "en": "16",
         "as": "16"
+      },
+      {
+        "en": "18",
+        "as": "18"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Total = 9 + 8 − 1 = 16.",
-      "as": "মুঠ = 9 + 8 − 1 = 16।"
+      "en": "Counting from the left puts the person at place 9, and counting from the right puts him at place 8. He is counted in both totals, so adding them counts him twice: 9 + 8 = 17, and taking one away gives 16. The row therefore holds 16 persons, and a row of 17 would leave 9 places on his right instead of 8.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 9 নম্বৰত, সোঁফালৰ পৰা গণিলে 8 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 9 + 8 = 17, এটা বাদ দিলে 16। গতিকে শাৰীত 16 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 16 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 16।"
     }
   },
   {
     "id": "ranking-order-008",
     "q": {
       "en": "In a row, a person is 11th from the left and 4th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 11 তম আৰু সোঁৰ পৰা 4 তম। শাৰীত কিমানজন আছে?"
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 11 নম্বৰ আৰু সোঁফালৰ পৰা 4 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
     },
     "options": [
       {
@@ -235,24 +235,24 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total = 11 + 4 − 1 = 14.",
-      "as": "মুঠ = 11 + 4 − 1 = 14।"
+      "en": "Counting from the left puts the person at place 11, and counting from the right puts him at place 4. He is counted in both totals, so adding them counts him twice: 11 + 4 = 15, and taking one away gives 14. The row therefore holds 14 persons, and a row of 15 would leave 5 places on his right instead of 4.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 11 নম্বৰত, সোঁফালৰ পৰা গণিলে 4 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 11 + 4 = 15, এটা বাদ দিলে 14। গতিকে শাৰীত 14 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 14 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 14।"
     }
   },
   {
     "id": "ranking-order-009",
     "q": {
       "en": "In a row, a person is 20th from the left and 13th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 20 তম আৰু সোঁৰ পৰা 13 তম। শাৰীত কিমানজন আছে?"
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 20 নম্বৰ আৰু সোঁফালৰ পৰা 13 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
     },
     "options": [
       {
-        "en": "33",
-        "as": "33"
-      },
-      {
         "en": "31",
         "as": "31"
+      },
+      {
+        "en": "33",
+        "as": "33"
       },
       {
         "en": "32",
@@ -265,15 +265,525 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Total = 20 + 13 − 1 = 32.",
-      "as": "মুঠ = 20 + 13 − 1 = 32।"
+      "en": "Counting from the left puts the person at place 20, and counting from the right puts him at place 13. He is counted in both totals, so adding them counts him twice: 20 + 13 = 33, and taking one away gives 32. The row therefore holds 32 persons, and a row of 33 would leave 14 places on his right instead of 13.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 20 নম্বৰত, সোঁফালৰ পৰা গণিলে 13 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 20 + 13 = 33, এটা বাদ দিলে 32। গতিকে শাৰীত 32 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 32 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 32।"
     }
   },
   {
     "id": "ranking-order-010",
     "q": {
-      "en": "In a row, a person is 5th from the left and 9th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 5 তম আৰু সোঁৰ পৰা 9 তম। শাৰীত কিমানজন আছে?"
+      "en": "In a row, a person is 16th from the left and 7th from the right. How many persons are in the row?",
+      "as": "এখন শাৰীত এজন মানুহ বাওঁফালৰ পৰা 16 নম্বৰ আৰু সোঁফালৰ পৰা 7 নম্বৰত আছে। শাৰীত মুঠ কিমান জন আছে?"
+    },
+    "options": [
+      {
+        "en": "24",
+        "as": "24"
+      },
+      {
+        "en": "23",
+        "as": "23"
+      },
+      {
+        "en": "21",
+        "as": "21"
+      },
+      {
+        "en": "22",
+        "as": "22"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Counting from the left puts the person at place 16, and counting from the right puts him at place 7. He is counted in both totals, so adding them counts him twice: 16 + 7 = 23, and taking one away gives 22. The row therefore holds 22 persons, and a row of 23 would leave 8 places on his right instead of 7.",
+      "as": "বাওঁফালৰ পৰা গণিলে তেওঁ 16 নম্বৰত, সোঁফালৰ পৰা গণিলে 7 নম্বৰত। দুয়োটা গণনাতে তেওঁ ধৰা পৰে, গতিকে যোগ কৰিলে দুবাৰ গণা হয়: 16 + 7 = 23, এটা বাদ দিলে 22। গতিকে শাৰীত 22 জন আছে। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 22 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 22।"
+    }
+  },
+  {
+    "id": "ranking-order-011",
+    "q": {
+      "en": "In a row of 20 persons, a person is 7th from the left. What is his position from the right?",
+      "as": "20 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 7 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "13",
+        "as": "13"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The row holds 20 persons and the person stands at place 7 from the left, so there are 20 − 7 = 13 persons to his right. Standing next to those 13 persons makes him 14 from the right: 20 − 7 + 1 = 14. Adding the two places would give 27, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 20 জন, তেওঁ বাওঁফালৰ পৰা 7 নম্বৰত, গতিকে সোঁফালে 20 − 7 = 13 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 14 নম্বৰ: 20 − 7 + 1 = 14। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 14 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 14।"
+    }
+  },
+  {
+    "id": "ranking-order-012",
+    "q": {
+      "en": "In a row of 25 persons, a person is 10th from the left. What is his position from the right?",
+      "as": "25 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 10 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "17",
+        "as": "17"
+      },
+      {
+        "en": "16",
+        "as": "16"
+      },
+      {
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The row holds 25 persons and the person stands at place 10 from the left, so there are 25 − 10 = 15 persons to his right. Standing next to those 15 persons makes him 16 from the right: 25 − 10 + 1 = 16. Adding the two places would give 35, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 25 জন, তেওঁ বাওঁফালৰ পৰা 10 নম্বৰত, গতিকে সোঁফালে 25 − 10 = 15 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 16 নম্বৰ: 25 − 10 + 1 = 16। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 16 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 16।"
+    }
+  },
+  {
+    "id": "ranking-order-013",
+    "q": {
+      "en": "In a row of 30 persons, a person is 12th from the left. What is his position from the right?",
+      "as": "30 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 12 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "19",
+        "as": "19"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      },
+      {
+        "en": "21",
+        "as": "21"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The row holds 30 persons and the person stands at place 12 from the left, so there are 30 − 12 = 18 persons to his right. Standing next to those 18 persons makes him 19 from the right: 30 − 12 + 1 = 19. Adding the two places would give 42, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 30 জন, তেওঁ বাওঁফালৰ পৰা 12 নম্বৰত, গতিকে সোঁফালে 30 − 12 = 18 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 19 নম্বৰ: 30 − 12 + 1 = 19। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 19 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 19।"
+    }
+  },
+  {
+    "id": "ranking-order-014",
+    "q": {
+      "en": "In a row of 15 persons, a person is 6th from the left. What is his position from the right?",
+      "as": "15 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 6 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "11",
+        "as": "11"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The row holds 15 persons and the person stands at place 6 from the left, so there are 15 − 6 = 9 persons to his right. Standing next to those 9 persons makes him 10 from the right: 15 − 6 + 1 = 10. Adding the two places would give 21, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 15 জন, তেওঁ বাওঁফালৰ পৰা 6 নম্বৰত, গতিকে সোঁফালে 15 − 6 = 9 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 10 নম্বৰ: 15 − 6 + 1 = 10। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 10 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 10।"
+    }
+  },
+  {
+    "id": "ranking-order-015",
+    "q": {
+      "en": "In a row of 18 persons, a person is 11th from the left. What is his position from the right?",
+      "as": "18 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 11 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The row holds 18 persons and the person stands at place 11 from the left, so there are 18 − 11 = 7 persons to his right. Standing next to those 7 persons makes him 8 from the right: 18 − 11 + 1 = 8. Adding the two places would give 29, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 18 জন, তেওঁ বাওঁফালৰ পৰা 11 নম্বৰত, গতিকে সোঁফালে 18 − 11 = 7 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 8 নম্বৰ: 18 − 11 + 1 = 8। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 8 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 8।"
+    }
+  },
+  {
+    "id": "ranking-order-016",
+    "q": {
+      "en": "In a row of 22 persons, a person is 14th from the left. What is his position from the right?",
+      "as": "22 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 14 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "11",
+        "as": "11"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The row holds 22 persons and the person stands at place 14 from the left, so there are 22 − 14 = 8 persons to his right. Standing next to those 8 persons makes him 9 from the right: 22 − 14 + 1 = 9. Adding the two places would give 36, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 22 জন, তেওঁ বাওঁফালৰ পৰা 14 নম্বৰত, গতিকে সোঁফালে 22 − 14 = 8 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 9 নম্বৰ: 22 − 14 + 1 = 9। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 9 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 9।"
+    }
+  },
+  {
+    "id": "ranking-order-017",
+    "q": {
+      "en": "In a row of 45 persons, a person is 19th from the left. What is his position from the right?",
+      "as": "45 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 19 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "29",
+        "as": "29"
+      },
+      {
+        "en": "28",
+        "as": "28"
+      },
+      {
+        "en": "26",
+        "as": "26"
+      },
+      {
+        "en": "27",
+        "as": "27"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The row holds 45 persons and the person stands at place 19 from the left, so there are 45 − 19 = 26 persons to his right. Standing next to those 26 persons makes him 27 from the right: 45 − 19 + 1 = 27. Adding the two places would give 64, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 45 জন, তেওঁ বাওঁফালৰ পৰা 19 নম্বৰত, গতিকে সোঁফালে 45 − 19 = 26 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 27 নম্বৰ: 45 − 19 + 1 = 27। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 27 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 27।"
+    }
+  },
+  {
+    "id": "ranking-order-018",
+    "q": {
+      "en": "In a row of 50 persons, a person is 33rd from the left. What is his position from the right?",
+      "as": "50 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 33 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "20",
+        "as": "20"
+      },
+      {
+        "en": "19",
+        "as": "19"
+      },
+      {
+        "en": "17",
+        "as": "17"
+      },
+      {
+        "en": "18",
+        "as": "18"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The row holds 50 persons and the person stands at place 33 from the left, so there are 50 − 33 = 17 persons to his right. Standing next to those 17 persons makes him 18 from the right: 50 − 33 + 1 = 18. Adding the two places would give 83, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 50 জন, তেওঁ বাওঁফালৰ পৰা 33 নম্বৰত, গতিকে সোঁফালে 50 − 33 = 17 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 18 নম্বৰ: 50 − 33 + 1 = 18। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 18 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 18।"
+    }
+  },
+  {
+    "id": "ranking-order-019",
+    "q": {
+      "en": "In a row of 12 persons, a person is 2nd from the left. What is his position from the right?",
+      "as": "12 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 2 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "11",
+        "as": "11"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "13",
+        "as": "13"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The row holds 12 persons and the person stands at place 2 from the left, so there are 12 − 2 = 10 persons to his right. Standing next to those 10 persons makes him 11 from the right: 12 − 2 + 1 = 11. Adding the two places would give 14, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 12 জন, তেওঁ বাওঁফালৰ পৰা 2 নম্বৰত, গতিকে সোঁফালে 12 − 2 = 10 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 11 নম্বৰ: 12 − 2 + 1 = 11। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 11 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 11।"
+    }
+  },
+  {
+    "id": "ranking-order-020",
+    "q": {
+      "en": "In a row of 28 persons, a person is 17th from the left. What is his position from the right?",
+      "as": "28 জনৰ শাৰীত এজন মানুহ বাওঁফালৰ পৰা 17 নম্বৰত আছে। সোঁফালৰ পৰা তেওঁৰ স্থান কিমান?"
+    },
+    "options": [
+      {
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "13",
+        "as": "13"
+      },
+      {
+        "en": "11",
+        "as": "11"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The row holds 28 persons and the person stands at place 17 from the left, so there are 28 − 17 = 11 persons to his right. Standing next to those 11 persons makes him 12 from the right: 28 − 17 + 1 = 12. Adding the two places would give 45, which is more than the row holds, so the plus one is the correction that matters.",
+      "as": "শাৰীত 28 জন, তেওঁ বাওঁফালৰ পৰা 17 নম্বৰত, গতিকে সোঁফালে 28 − 17 = 11 জন আছে। সেইসকলৰ কাষত থিয় হোৱা বাবে সোঁফালৰ পৰা তেওঁ 12 নম্বৰ: 28 − 17 + 1 = 12। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 12 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 12।"
+    }
+  },
+  {
+    "id": "ranking-order-021",
+    "q": {
+      "en": "In a row, A is 5th from the left and B is 9th from the left. How many persons are there between A and B?",
+      "as": "শাৰীত A বাওঁফালৰ পৰা 5 নম্বৰ আৰু B বাওঁফালৰ পৰা 9 নম্বৰত। A আৰু B ৰ মাজত কিমান জন আছে?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Both places are counted from the same end, so the persons between them are the places from 6 to 8. Counting those places gives 8 − 5 = 3, which is the same as subtracting the two places and taking one away: 9 − 5 − 1 = 3. The places themselves are not counted, only the people standing between them.",
+      "as": "দুয়োটা স্থান একেই ফালৰ পৰা গণা হৈছে, গতিকে মাজৰ মানুহবোৰ 6 ৰ পৰা 8 লৈ স্থানত আছে। সেই স্থানবোৰ গণিলে 8 − 5 = 3: 9 − 5 − 1 = 3। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 3 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 3।"
+    }
+  },
+  {
+    "id": "ranking-order-022",
+    "q": {
+      "en": "In a row, A is 3rd from the left and B is 10th from the left. How many persons are there between A and B?",
+      "as": "শাৰীত A বাওঁফালৰ পৰা 3 নম্বৰ আৰু B বাওঁফালৰ পৰা 10 নম্বৰত। A আৰু B ৰ মাজত কিমান জন আছে?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Both places are counted from the same end, so the persons between them are the places from 4 to 9. Counting those places gives 9 − 3 = 6, which is the same as subtracting the two places and taking one away: 10 − 3 − 1 = 6. The places themselves are not counted, only the people standing between them.",
+      "as": "দুয়োটা স্থান একেই ফালৰ পৰা গণা হৈছে, গতিকে মাজৰ মানুহবোৰ 4 ৰ পৰা 9 লৈ স্থানত আছে। সেই স্থানবোৰ গণিলে 9 − 3 = 6: 10 − 3 − 1 = 6। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 6 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 6।"
+    }
+  },
+  {
+    "id": "ranking-order-023",
+    "q": {
+      "en": "In a row, A is 7th from the left and B is 12th from the left. How many persons are there between A and B?",
+      "as": "শাৰীত A বাওঁফালৰ পৰা 7 নম্বৰ আৰু B বাওঁফালৰ পৰা 12 নম্বৰত। A আৰু B ৰ মাজত কিমান জন আছে?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Both places are counted from the same end, so the persons between them are the places from 8 to 11. Counting those places gives 11 − 7 = 4, which is the same as subtracting the two places and taking one away: 12 − 7 − 1 = 4. The places themselves are not counted, only the people standing between them.",
+      "as": "দুয়োটা স্থান একেই ফালৰ পৰা গণা হৈছে, গতিকে মাজৰ মানুহবোৰ 8 ৰ পৰা 11 লৈ স্থানত আছে। সেই স্থানবোৰ গণিলে 11 − 7 = 4: 12 − 7 − 1 = 4। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 4 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 4।"
+    }
+  },
+  {
+    "id": "ranking-order-024",
+    "q": {
+      "en": "In a row, A is 6th from the left and B is 8th from the left. How many persons are there between A and B?",
+      "as": "শাৰীত A বাওঁফালৰ পৰা 6 নম্বৰ আৰু B বাওঁফালৰ পৰা 8 নম্বৰত। A আৰু B ৰ মাজত কিমান জন আছে?"
+    },
+    "options": [
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "0",
+        "as": "0"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Both places are counted from the same end, so the persons between them are the places from 7 to 7. Counting those places gives 7 − 6 = 1, which is the same as subtracting the two places and taking one away: 8 − 6 − 1 = 1. The places themselves are not counted, only the people standing between them.",
+      "as": "দুয়োটা স্থান একেই ফালৰ পৰা গণা হৈছে, গতিকে মাজৰ মানুহবোৰ 7 ৰ পৰা 7 লৈ স্থানত আছে। সেই স্থানবোৰ গণিলে 7 − 6 = 1: 8 − 6 − 1 = 1। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 1 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 1।"
+    }
+  },
+  {
+    "id": "ranking-order-025",
+    "q": {
+      "en": "In a row, A is 10th from the left and B is 16th from the left. How many persons are there between A and B?",
+      "as": "শাৰীত A বাওঁফালৰ পৰা 10 নম্বৰ আৰু B বাওঁফালৰ পৰা 16 নম্বৰত। A আৰু B ৰ মাজত কিমান জন আছে?"
+    },
+    "options": [
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Both places are counted from the same end, so the persons between them are the places from 11 to 15. Counting those places gives 15 − 10 = 5, which is the same as subtracting the two places and taking one away: 16 − 10 − 1 = 5. The places themselves are not counted, only the people standing between them.",
+      "as": "দুয়োটা স্থান একেই ফালৰ পৰা গণা হৈছে, গতিকে মাজৰ মানুহবোৰ 11 ৰ পৰা 15 লৈ স্থানত আছে। সেই স্থানবোৰ গণিলে 15 − 10 = 5: 16 − 10 − 1 = 5। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 5 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 5।"
+    }
+  },
+  {
+    "id": "ranking-order-026",
+    "q": {
+      "en": "In a row, A is 4th from the left and B is 13th from the left. How many persons are there between A and B?",
+      "as": "শাৰীত A বাওঁফালৰ পৰা 4 নম্বৰ আৰু B বাওঁফালৰ পৰা 13 নম্বৰত। A আৰু B ৰ মাজত কিমান জন আছে?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Both places are counted from the same end, so the persons between them are the places from 5 to 12. Counting those places gives 12 − 4 = 8, which is the same as subtracting the two places and taking one away: 13 − 4 − 1 = 8. The places themselves are not counted, only the people standing between them.",
+      "as": "দুয়োটা স্থান একেই ফালৰ পৰা গণা হৈছে, গতিকে মাজৰ মানুহবোৰ 5 ৰ পৰা 12 লৈ স্থানত আছে। সেই স্থানবোৰ গণিলে 12 − 4 = 8: 13 − 4 − 1 = 8। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 8 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 8।"
+    }
+  },
+  {
+    "id": "ranking-order-027",
+    "q": {
+      "en": "In a row, A is 8th from the left and B is 19th from the left. How many persons are there between A and B?",
+      "as": "শাৰীত A বাওঁফালৰ পৰা 8 নম্বৰ আৰু B বাওঁফালৰ পৰা 19 নম্বৰত। A আৰু B ৰ মাজত কিমান জন আছে?"
     },
     "options": [
       {
@@ -281,29 +791,539 @@
         "as": "12"
       },
       {
-        "en": "13",
-        "as": "13"
+        "en": "11",
+        "as": "11"
       },
       {
-        "en": "14",
-        "as": "14"
+        "en": "9",
+        "as": "9"
       },
       {
-        "en": "15",
-        "as": "15"
+        "en": "10",
+        "as": "10"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "Both places are counted from the same end, so the persons between them are the places from 9 to 18. Counting those places gives 18 − 8 = 10, which is the same as subtracting the two places and taking one away: 19 − 8 − 1 = 10. The places themselves are not counted, only the people standing between them.",
+      "as": "দুয়োটা স্থান একেই ফালৰ পৰা গণা হৈছে, গতিকে মাজৰ মানুহবোৰ 9 ৰ পৰা 18 লৈ স্থানত আছে। সেই স্থানবোৰ গণিলে 18 − 8 = 10: 19 − 8 − 1 = 10। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 10 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 10।"
+    }
+  },
+  {
+    "id": "ranking-order-028",
+    "q": {
+      "en": "In a row, A is 2nd from the left and B is 12th from the left. How many persons are there between A and B?",
+      "as": "শাৰীত A বাওঁফালৰ পৰা 2 নম্বৰ আৰু B বাওঁফালৰ পৰা 12 নম্বৰত। A আৰু B ৰ মাজত কিমান জন আছে?"
+    },
+    "options": [
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "11",
+        "as": "11"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total = 5 + 9 − 1 = 13.",
-      "as": "মুঠ = 5 + 9 − 1 = 13।"
+      "en": "Both places are counted from the same end, so the persons between them are the places from 3 to 11. Counting those places gives 11 − 2 = 9, which is the same as subtracting the two places and taking one away: 12 − 2 − 1 = 9. The places themselves are not counted, only the people standing between them.",
+      "as": "দুয়োটা স্থান একেই ফালৰ পৰা গণা হৈছে, গতিকে মাজৰ মানুহবোৰ 3 ৰ পৰা 11 লৈ স্থানত আছে। সেই স্থানবোৰ গণিলে 11 − 2 = 9: 12 − 2 − 1 = 9। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 9 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 9।"
     }
   },
   {
-    "id": "ranking-order-011",
+    "id": "ranking-order-029",
     "q": {
-      "en": "In a row, a person is 14th from the left and 12th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 14 তম আৰু সোঁৰ পৰা 12 তম। শাৰীত কিমানজন আছে?"
+      "en": "In a row of 20, A is 6th from the left and B is 9th from the right. How many persons stand between A and B?",
+      "as": "20 জনৰ শাৰীত A বাওঁফালৰ পৰা 6 নম্বৰ আৰু B সোঁফালৰ পৰা 9 নম্বৰত। A আৰু B ৰ মাজত কিমান জন থিয় হৈ আছে?"
+    },
+    "options": [
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A is 6th from the left, so 6 places are taken at that end, counting A himself. B is 9th from the right, so 9 places are taken at the other end, counting B. What is left of the row stands between them: 20 − 6 − 9 = 5. No plus one or minus one is needed here, because neither A nor B is counted twice.",
+      "as": "A বাওঁফালৰ পৰা 6 নম্বৰ, গতিকে সেইফালে 6 টা স্থান লোৱা হৈছে। B সোঁফালৰ পৰা 9 নম্বৰ, গতিকে আনফালে 9 টা স্থান। বাকী থকা স্থানবোৰেই মাজত: 20 − 6 − 9 = 5। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 5 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 5।"
+    }
+  },
+  {
+    "id": "ranking-order-030",
+    "q": {
+      "en": "In a row of 25, A is 10th from the left and B is 12th from the right. How many persons stand between A and B?",
+      "as": "25 জনৰ শাৰীত A বাওঁফালৰ পৰা 10 নম্বৰ আৰু B সোঁফালৰ পৰা 12 নম্বৰত। A আৰু B ৰ মাজত কিমান জন থিয় হৈ আছে?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      },
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "A is 10th from the left, so 10 places are taken at that end, counting A himself. B is 12th from the right, so 12 places are taken at the other end, counting B. What is left of the row stands between them: 25 − 10 − 12 = 3. No plus one or minus one is needed here, because neither A nor B is counted twice.",
+      "as": "A বাওঁফালৰ পৰা 10 নম্বৰ, গতিকে সেইফালে 10 টা স্থান লোৱা হৈছে। B সোঁফালৰ পৰা 12 নম্বৰ, গতিকে আনফালে 12 টা স্থান। বাকী থকা স্থানবোৰেই মাজত: 25 − 10 − 12 = 3। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 3 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 3।"
+    }
+  },
+  {
+    "id": "ranking-order-031",
+    "q": {
+      "en": "In a row of 30, A is 9th from the left and B is 15th from the right. How many persons stand between A and B?",
+      "as": "30 জনৰ শাৰীত A বাওঁফালৰ পৰা 9 নম্বৰ আৰু B সোঁফালৰ পৰা 15 নম্বৰত। A আৰু B ৰ মাজত কিমান জন থিয় হৈ আছে?"
+    },
+    "options": [
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A is 9th from the left, so 9 places are taken at that end, counting A himself. B is 15th from the right, so 15 places are taken at the other end, counting B. What is left of the row stands between them: 30 − 9 − 15 = 6. No plus one or minus one is needed here, because neither A nor B is counted twice.",
+      "as": "A বাওঁফালৰ পৰা 9 নম্বৰ, গতিকে সেইফালে 9 টা স্থান লোৱা হৈছে। B সোঁফালৰ পৰা 15 নম্বৰ, গতিকে আনফালে 15 টা স্থান। বাকী থকা স্থানবোৰেই মাজত: 30 − 9 − 15 = 6। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 6 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 6।"
+    }
+  },
+  {
+    "id": "ranking-order-032",
+    "q": {
+      "en": "In a row of 16, A is 5th from the left and B is 4th from the right. How many persons stand between A and B?",
+      "as": "16 জনৰ শাৰীত A বাওঁফালৰ পৰা 5 নম্বৰ আৰু B সোঁফালৰ পৰা 4 নম্বৰত। A আৰু B ৰ মাজত কিমান জন থিয় হৈ আছে?"
+    },
+    "options": [
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "A is 5th from the left, so 5 places are taken at that end, counting A himself. B is 4th from the right, so 4 places are taken at the other end, counting B. What is left of the row stands between them: 16 − 5 − 4 = 7. No plus one or minus one is needed here, because neither A nor B is counted twice.",
+      "as": "A বাওঁফালৰ পৰা 5 নম্বৰ, গতিকে সেইফালে 5 টা স্থান লোৱা হৈছে। B সোঁফালৰ পৰা 4 নম্বৰ, গতিকে আনফালে 4 টা স্থান। বাকী থকা স্থানবোৰেই মাজত: 16 − 5 − 4 = 7। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 7 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 7।"
+    }
+  },
+  {
+    "id": "ranking-order-033",
+    "q": {
+      "en": "In a row of 18, A is 6th from the left and B is 4th from the right. How many persons stand between A and B?",
+      "as": "18 জনৰ শাৰীত A বাওঁফালৰ পৰা 6 নম্বৰ আৰু B সোঁফালৰ পৰা 4 নম্বৰত। A আৰু B ৰ মাজত কিমান জন থিয় হৈ আছে?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A is 6th from the left, so 6 places are taken at that end, counting A himself. B is 4th from the right, so 4 places are taken at the other end, counting B. What is left of the row stands between them: 18 − 6 − 4 = 8. No plus one or minus one is needed here, because neither A nor B is counted twice.",
+      "as": "A বাওঁফালৰ পৰা 6 নম্বৰ, গতিকে সেইফালে 6 টা স্থান লোৱা হৈছে। B সোঁফালৰ পৰা 4 নম্বৰ, গতিকে আনফালে 4 টা স্থান। বাকী থকা স্থানবোৰেই মাজত: 18 − 6 − 4 = 8। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 8 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 8।"
+    }
+  },
+  {
+    "id": "ranking-order-034",
+    "q": {
+      "en": "In a row of 24, A is 14th from the left and B is 6th from the right. How many persons stand between A and B?",
+      "as": "24 জনৰ শাৰীত A বাওঁফালৰ পৰা 14 নম্বৰ আৰু B সোঁফালৰ পৰা 6 নম্বৰত। A আৰু B ৰ মাজত কিমান জন থিয় হৈ আছে?"
+    },
+    "options": [
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "5",
+        "as": "5"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "A is 14th from the left, so 14 places are taken at that end, counting A himself. B is 6th from the right, so 6 places are taken at the other end, counting B. What is left of the row stands between them: 24 − 14 − 6 = 4. No plus one or minus one is needed here, because neither A nor B is counted twice.",
+      "as": "A বাওঁফালৰ পৰা 14 নম্বৰ, গতিকে সেইফালে 14 টা স্থান লোৱা হৈছে। B সোঁফালৰ পৰা 6 নম্বৰ, গতিকে আনফালে 6 টা স্থান। বাকী থকা স্থানবোৰেই মাজত: 24 − 14 − 6 = 4। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 4 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 4।"
+    }
+  },
+  {
+    "id": "ranking-order-035",
+    "q": {
+      "en": "In a row of 40, A is 19th from the left and B is 12th from the right. How many persons stand between A and B?",
+      "as": "40 জনৰ শাৰীত A বাওঁফালৰ পৰা 19 নম্বৰ আৰু B সোঁফালৰ পৰা 12 নম্বৰত। A আৰু B ৰ মাজত কিমান জন থিয় হৈ আছে?"
+    },
+    "options": [
+      {
+        "en": "8",
+        "as": "8"
+      },
+      {
+        "en": "10",
+        "as": "10"
+      },
+      {
+        "en": "9",
+        "as": "9"
+      },
+      {
+        "en": "11",
+        "as": "11"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A is 19th from the left, so 19 places are taken at that end, counting A himself. B is 12th from the right, so 12 places are taken at the other end, counting B. What is left of the row stands between them: 40 − 19 − 12 = 9. No plus one or minus one is needed here, because neither A nor B is counted twice.",
+      "as": "A বাওঁফালৰ পৰা 19 নম্বৰ, গতিকে সেইফালে 19 টা স্থান লোৱা হৈছে। B সোঁফালৰ পৰা 12 নম্বৰ, গতিকে আনফালে 12 টা স্থান। বাকী থকা স্থানবোৰেই মাজত: 40 − 19 − 12 = 9। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 9 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 9।"
+    }
+  },
+  {
+    "id": "ranking-order-036",
+    "q": {
+      "en": "In a row of 12, A is 4th from the left and B is 6th from the right. How many persons stand between A and B?",
+      "as": "12 জনৰ শাৰীত A বাওঁফালৰ পৰা 4 নম্বৰ আৰু B সোঁফালৰ পৰা 6 নম্বৰত। A আৰু B ৰ মাজত কিমান জন থিয় হৈ আছে?"
+    },
+    "options": [
+      {
+        "en": "2",
+        "as": "2"
+      },
+      {
+        "en": "3",
+        "as": "3"
+      },
+      {
+        "en": "1",
+        "as": "1"
+      },
+      {
+        "en": "4",
+        "as": "4"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "A is 4th from the left, so 4 places are taken at that end, counting A himself. B is 6th from the right, so 6 places are taken at the other end, counting B. What is left of the row stands between them: 12 − 4 − 6 = 2. No plus one or minus one is needed here, because neither A nor B is counted twice.",
+      "as": "A বাওঁফালৰ পৰা 4 নম্বৰ, গতিকে সেইফালে 4 টা স্থান লোৱা হৈছে। B সোঁফালৰ পৰা 6 নম্বৰ, গতিকে আনফালে 6 টা স্থান। বাকী থকা স্থানবোৰেই মাজত: 12 − 4 − 6 = 2। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 2 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 2।"
+    }
+  },
+  {
+    "id": "ranking-order-037",
+    "q": {
+      "en": "In a class, a student ranks 12th from the top and 18th from the bottom. How many students are in the class?",
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 12 নম্বৰ আৰু তলৰ পৰা 18 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "30",
+        "as": "30"
+      },
+      {
+        "en": "29",
+        "as": "29"
+      },
+      {
+        "en": "28",
+        "as": "28"
+      },
+      {
+        "en": "31",
+        "as": "31"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The student is 12th from the top and 18th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 12 + 18 − 1 = 29. Adding without that correction would give 30, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 12 নম্বৰ আৰু তলৰ পৰা 18 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 12 + 18 − 1 = 29। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 29 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 29।"
+    }
+  },
+  {
+    "id": "ranking-order-038",
+    "q": {
+      "en": "In a class, a student ranks 15th from the top and 20th from the bottom. How many students are in the class?",
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 15 নম্বৰ আৰু তলৰ পৰা 20 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "35",
+        "as": "35"
+      },
+      {
+        "en": "33",
+        "as": "33"
+      },
+      {
+        "en": "34",
+        "as": "34"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The student is 15th from the top and 20th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 15 + 20 − 1 = 34. Adding without that correction would give 35, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 15 নম্বৰ আৰু তলৰ পৰা 20 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 15 + 20 − 1 = 34। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 34 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 34।"
+    }
+  },
+  {
+    "id": "ranking-order-039",
+    "q": {
+      "en": "In a class, a student ranks 10th from the top and 26th from the bottom. How many students are in the class?",
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 10 নম্বৰ আৰু তলৰ পৰা 26 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "37",
+        "as": "37"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "34",
+        "as": "34"
+      },
+      {
+        "en": "35",
+        "as": "35"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The student is 10th from the top and 26th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 10 + 26 − 1 = 35. Adding without that correction would give 36, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 10 নম্বৰ আৰু তলৰ পৰা 26 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 10 + 26 − 1 = 35। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 35 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 35।"
+    }
+  },
+  {
+    "id": "ranking-order-040",
+    "q": {
+      "en": "In a class, a student ranks 8th from the top and 30th from the bottom. How many students are in the class?",
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 8 নম্বৰ আৰু তলৰ পৰা 30 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "38",
+        "as": "38"
+      },
+      {
+        "en": "37",
+        "as": "37"
+      },
+      {
+        "en": "39",
+        "as": "39"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The student is 8th from the top and 30th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 8 + 30 − 1 = 37. Adding without that correction would give 38, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 8 নম্বৰ আৰু তলৰ পৰা 30 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 8 + 30 − 1 = 37। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 37 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 37।"
+    }
+  },
+  {
+    "id": "ranking-order-041",
+    "q": {
+      "en": "In a class, a student ranks 21st from the top and 16th from the bottom. How many students are in the class?",
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 21 নম্বৰ আৰু তলৰ পৰা 16 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "35",
+        "as": "35"
+      },
+      {
+        "en": "37",
+        "as": "37"
+      },
+      {
+        "en": "36",
+        "as": "36"
+      },
+      {
+        "en": "38",
+        "as": "38"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The student is 21st from the top and 16th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 21 + 16 − 1 = 36. Adding without that correction would give 37, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 21 নম্বৰ আৰু তলৰ পৰা 16 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 21 + 16 − 1 = 36। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 36 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 36।"
+    }
+  },
+  {
+    "id": "ranking-order-042",
+    "q": {
+      "en": "In a class, a student ranks 27th from the top and 12th from the bottom. How many students are in the class?",
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 27 নম্বৰ আৰু তলৰ পৰা 12 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "38",
+        "as": "38"
+      },
+      {
+        "en": "39",
+        "as": "39"
+      },
+      {
+        "en": "37",
+        "as": "37"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The student is 27th from the top and 12th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 27 + 12 − 1 = 38. Adding without that correction would give 39, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 27 নম্বৰ আৰু তলৰ পৰা 12 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 27 + 12 − 1 = 38। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 38 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 38।"
+    }
+  },
+  {
+    "id": "ranking-order-043",
+    "q": {
+      "en": "In a class, a student ranks 19th from the top and 23rd from the bottom. How many students are in the class?",
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 19 নম্বৰ আৰু তলৰ পৰা 23 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "42",
+        "as": "42"
+      },
+      {
+        "en": "41",
+        "as": "41"
+      },
+      {
+        "en": "40",
+        "as": "40"
+      },
+      {
+        "en": "43",
+        "as": "43"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The student is 19th from the top and 23rd from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 19 + 23 − 1 = 41. Adding without that correction would give 42, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 19 নম্বৰ আৰু তলৰ পৰা 23 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 19 + 23 − 1 = 41। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 41 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 41।"
+    }
+  },
+  {
+    "id": "ranking-order-044",
+    "q": {
+      "en": "In a class, a student ranks 32nd from the top and 14th from the bottom. How many students are in the class?",
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 32 নম্বৰ আৰু তলৰ পৰা 14 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
+    },
+    "options": [
+      {
+        "en": "45",
+        "as": "45"
+      },
+      {
+        "en": "46",
+        "as": "46"
+      },
+      {
+        "en": "44",
+        "as": "44"
+      },
+      {
+        "en": "47",
+        "as": "47"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The student is 32nd from the top and 14th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 32 + 14 − 1 = 45. Adding without that correction would give 46, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 32 নম্বৰ আৰু তলৰ পৰা 14 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 32 + 14 − 1 = 45। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 45 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 45।"
+    }
+  },
+  {
+    "id": "ranking-order-045",
+    "q": {
+      "en": "In a class, a student ranks 11th from the top and 15th from the bottom. How many students are in the class?",
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 11 নম্বৰ আৰু তলৰ পৰা 15 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
     },
     "options": [
       {
@@ -325,1035 +1345,15 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Total = 14 + 12 − 1 = 25.",
-      "as": "মুঠ = 14 + 12 − 1 = 25।"
-    }
-  },
-  {
-    "id": "ranking-order-012",
-    "q": {
-      "en": "In a row, a person is 3th from the left and 7th from the right. How many persons are in the row?",
-      "as": "এটা শাৰীত এজন ব্যক্তি বাওঁৰ পৰা 3 তম আৰু সোঁৰ পৰা 7 তম। শাৰীত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "10",
-        "as": "10"
-      },
-      {
-        "en": "8",
-        "as": "8"
-      },
-      {
-        "en": "9",
-        "as": "9"
-      },
-      {
-        "en": "11",
-        "as": "11"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Total = 3 + 7 − 1 = 9.",
-      "as": "মুঠ = 3 + 7 − 1 = 9।"
-    }
-  },
-  {
-    "id": "ranking-order-013",
-    "q": {
-      "en": "In a row of 20 persons, a person is 7th from the left. What is his position from the right?",
-      "as": "20 জনৰ শাৰীত এজন বাওঁৰ পৰা 7 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "14",
-        "as": "14"
-      },
-      {
-        "en": "13",
-        "as": "13"
-      },
-      {
-        "en": "7",
-        "as": "7"
-      },
-      {
-        "en": "15",
-        "as": "15"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Position from the right = 20 − 7 + 1 = 14.",
-      "as": "সোঁৰ পৰা স্থান = 20 − 7 + 1 = 14।"
-    }
-  },
-  {
-    "id": "ranking-order-014",
-    "q": {
-      "en": "In a row of 25 persons, a person is 10th from the left. What is his position from the right?",
-      "as": "25 জনৰ শাৰীত এজন বাওঁৰ পৰা 10 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "16",
-        "as": "16"
-      },
-      {
-        "en": "10",
-        "as": "10"
-      },
-      {
-        "en": "15",
-        "as": "15"
-      },
-      {
-        "en": "17",
-        "as": "17"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Position from the right = 25 − 10 + 1 = 16.",
-      "as": "সোঁৰ পৰা স্থান = 25 − 10 + 1 = 16।"
-    }
-  },
-  {
-    "id": "ranking-order-015",
-    "q": {
-      "en": "In a row of 30 persons, a person is 12th from the left. What is his position from the right?",
-      "as": "30 জনৰ শাৰীত এজন বাওঁৰ পৰা 12 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "19",
-        "as": "19"
-      },
-      {
-        "en": "18",
-        "as": "18"
-      },
-      {
-        "en": "12",
-        "as": "12"
-      },
-      {
-        "en": "20",
-        "as": "20"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Position from the right = 30 − 12 + 1 = 19.",
-      "as": "সোঁৰ পৰা স্থান = 30 − 12 + 1 = 19।"
-    }
-  },
-  {
-    "id": "ranking-order-016",
-    "q": {
-      "en": "In a row of 15 persons, a person is 6th from the left. What is his position from the right?",
-      "as": "15 জনৰ শাৰীত এজন বাওঁৰ পৰা 6 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "9",
-        "as": "9"
-      },
-      {
-        "en": "11",
-        "as": "11"
-      },
-      {
-        "en": "10",
-        "as": "10"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Position from the right = 15 − 6 + 1 = 10.",
-      "as": "সোঁৰ পৰা স্থান = 15 − 6 + 1 = 10।"
-    }
-  },
-  {
-    "id": "ranking-order-017",
-    "q": {
-      "en": "In a row of 18 persons, a person is 9th from the left. What is his position from the right?",
-      "as": "18 জনৰ শাৰীত এজন বাওঁৰ পৰা 9 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "9",
-        "as": "9"
-      },
-      {
-        "en": "12",
-        "as": "12"
-      },
-      {
-        "en": "10",
-        "as": "10"
-      },
-      {
-        "en": "11",
-        "as": "11"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Position from the right = 18 − 9 + 1 = 10.",
-      "as": "সোঁৰ পৰা স্থান = 18 − 9 + 1 = 10।"
-    }
-  },
-  {
-    "id": "ranking-order-018",
-    "q": {
-      "en": "In a row of 22 persons, a person is 14th from the left. What is his position from the right?",
-      "as": "22 জনৰ শাৰীত এজন বাওঁৰ পৰা 14 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "8",
-        "as": "8"
-      },
-      {
-        "en": "9",
-        "as": "9"
-      },
-      {
-        "en": "10",
-        "as": "10"
-      },
-      {
-        "en": "14",
-        "as": "14"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Position from the right = 22 − 14 + 1 = 9.",
-      "as": "সোঁৰ পৰা স্থান = 22 − 14 + 1 = 9।"
-    }
-  },
-  {
-    "id": "ranking-order-019",
-    "q": {
-      "en": "In a row of 40 persons, a person is 25th from the left. What is his position from the right?",
-      "as": "40 জনৰ শাৰীত এজন বাওঁৰ পৰা 25 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "25",
-        "as": "25"
-      },
-      {
-        "en": "16",
-        "as": "16"
-      },
-      {
-        "en": "17",
-        "as": "17"
-      },
-      {
-        "en": "15",
-        "as": "15"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Position from the right = 40 − 25 + 1 = 16.",
-      "as": "সোঁৰ পৰা স্থান = 40 − 25 + 1 = 16।"
-    }
-  },
-  {
-    "id": "ranking-order-020",
-    "q": {
-      "en": "In a row of 50 persons, a person is 33th from the left. What is his position from the right?",
-      "as": "50 জনৰ শাৰীত এজন বাওঁৰ পৰা 33 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "17",
-        "as": "17"
-      },
-      {
-        "en": "19",
-        "as": "19"
-      },
-      {
-        "en": "33",
-        "as": "33"
-      },
-      {
-        "en": "18",
-        "as": "18"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Position from the right = 50 − 33 + 1 = 18.",
-      "as": "সোঁৰ পৰা স্থান = 50 − 33 + 1 = 18।"
-    }
-  },
-  {
-    "id": "ranking-order-021",
-    "q": {
-      "en": "In a row of 12 persons, a person is 4th from the left. What is his position from the right?",
-      "as": "12 জনৰ শাৰীত এজন বাওঁৰ পৰা 4 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "8",
-        "as": "8"
-      },
-      {
-        "en": "4",
-        "as": "4"
-      },
-      {
-        "en": "10",
-        "as": "10"
-      },
-      {
-        "en": "9",
-        "as": "9"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Position from the right = 12 − 4 + 1 = 9.",
-      "as": "সোঁৰ পৰা স্থান = 12 − 4 + 1 = 9।"
-    }
-  },
-  {
-    "id": "ranking-order-022",
-    "q": {
-      "en": "In a row of 28 persons, a person is 15th from the left. What is his position from the right?",
-      "as": "28 জনৰ শাৰীত এজন বাওঁৰ পৰা 15 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "13",
-        "as": "13"
-      },
-      {
-        "en": "15",
-        "as": "15"
-      },
-      {
-        "en": "16",
-        "as": "16"
-      },
-      {
-        "en": "14",
-        "as": "14"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Position from the right = 28 − 15 + 1 = 14.",
-      "as": "সোঁৰ পৰা স্থান = 28 − 15 + 1 = 14।"
-    }
-  },
-  {
-    "id": "ranking-order-023",
-    "q": {
-      "en": "In a row of 35 persons, a person is 20th from the left. What is his position from the right?",
-      "as": "35 জনৰ শাৰীত এজন বাওঁৰ পৰা 20 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "15",
-        "as": "15"
-      },
-      {
-        "en": "20",
-        "as": "20"
-      },
-      {
-        "en": "17",
-        "as": "17"
-      },
-      {
-        "en": "16",
-        "as": "16"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Position from the right = 35 − 20 + 1 = 16.",
-      "as": "সোঁৰ পৰা স্থান = 35 − 20 + 1 = 16।"
-    }
-  },
-  {
-    "id": "ranking-order-024",
-    "q": {
-      "en": "In a row of 16 persons, a person is 11th from the left. What is his position from the right?",
-      "as": "16 জনৰ শাৰীত এজন বাওঁৰ পৰা 11 তম। সোঁৰ পৰা তেওঁৰ স্থান কিমান?"
-    },
-    "options": [
-      {
-        "en": "7",
-        "as": "7"
-      },
-      {
-        "en": "11",
-        "as": "11"
-      },
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "5",
-        "as": "5"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Position from the right = 16 − 11 + 1 = 6.",
-      "as": "সোঁৰ পৰা স্থান = 16 − 11 + 1 = 6।"
-    }
-  },
-  {
-    "id": "ranking-order-025",
-    "q": {
-      "en": "In a row, A is 5th from the left and B is 9th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 5 তম আৰু B বাওঁৰ পৰা 9 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "3",
-        "as": "3"
-      },
-      {
-        "en": "5",
-        "as": "5"
-      },
-      {
-        "en": "2",
-        "as": "2"
-      },
-      {
-        "en": "4",
-        "as": "4"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Persons between = 9 − 5 − 1 = 3.",
-      "as": "মাজত থকা ব্যক্তি = 9 − 5 − 1 = 3।"
-    }
-  },
-  {
-    "id": "ranking-order-026",
-    "q": {
-      "en": "In a row, A is 3th from the left and B is 10th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 3 তম আৰু B বাওঁৰ পৰা 10 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "5",
-        "as": "5"
-      },
-      {
-        "en": "8",
-        "as": "8"
-      },
-      {
-        "en": "7",
-        "as": "7"
-      },
-      {
-        "en": "6",
-        "as": "6"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Persons between = 10 − 3 − 1 = 6.",
-      "as": "মাজত থকা ব্যক্তি = 10 − 3 − 1 = 6।"
-    }
-  },
-  {
-    "id": "ranking-order-027",
-    "q": {
-      "en": "In a row, A is 7th from the left and B is 12th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 7 তম আৰু B বাওঁৰ পৰা 12 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "4",
-        "as": "4"
-      },
-      {
-        "en": "5",
-        "as": "5"
-      },
-      {
-        "en": "3",
-        "as": "3"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Persons between = 12 − 7 − 1 = 4.",
-      "as": "মাজত থকা ব্যক্তি = 12 − 7 − 1 = 4।"
-    }
-  },
-  {
-    "id": "ranking-order-028",
-    "q": {
-      "en": "In a row, A is 6th from the left and B is 8th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 6 তম আৰু B বাওঁৰ পৰা 8 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "1",
-        "as": "1"
-      },
-      {
-        "en": "0",
-        "as": "0"
-      },
-      {
-        "en": "2",
-        "as": "2"
-      },
-      {
-        "en": "3",
-        "as": "3"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Persons between = 8 − 6 − 1 = 1.",
-      "as": "মাজত থকা ব্যক্তি = 8 − 6 − 1 = 1।"
-    }
-  },
-  {
-    "id": "ranking-order-029",
-    "q": {
-      "en": "In a row, A is 10th from the left and B is 15th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 10 তম আৰু B বাওঁৰ পৰা 15 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "4",
-        "as": "4"
-      },
-      {
-        "en": "3",
-        "as": "3"
-      },
-      {
-        "en": "5",
-        "as": "5"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Persons between = 15 − 10 − 1 = 4.",
-      "as": "মাজত থকা ব্যক্তি = 15 − 10 − 1 = 4।"
-    }
-  },
-  {
-    "id": "ranking-order-030",
-    "q": {
-      "en": "In a row, A is 4th from the left and B is 11th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 4 তম আৰু B বাওঁৰ পৰা 11 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "7",
-        "as": "7"
-      },
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "5",
-        "as": "5"
-      },
-      {
-        "en": "8",
-        "as": "8"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Persons between = 11 − 4 − 1 = 6.",
-      "as": "মাজত থকা ব্যক্তি = 11 − 4 − 1 = 6।"
-    }
-  },
-  {
-    "id": "ranking-order-031",
-    "q": {
-      "en": "In a row, A is 8th from the left and B is 14th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 8 তম আৰু B বাওঁৰ পৰা 14 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "5",
-        "as": "5"
-      },
-      {
-        "en": "4",
-        "as": "4"
-      },
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "7",
-        "as": "7"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Persons between = 14 − 8 − 1 = 5.",
-      "as": "মাজত থকা ব্যক্তি = 14 − 8 − 1 = 5।"
-    }
-  },
-  {
-    "id": "ranking-order-032",
-    "q": {
-      "en": "In a row, A is 2th from the left and B is 9th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 2 তম আৰু B বাওঁৰ পৰা 9 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "5",
-        "as": "5"
-      },
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "7",
-        "as": "7"
-      },
-      {
-        "en": "8",
-        "as": "8"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Persons between = 9 − 2 − 1 = 6.",
-      "as": "মাজত থকা ব্যক্তি = 9 − 2 − 1 = 6।"
-    }
-  },
-  {
-    "id": "ranking-order-033",
-    "q": {
-      "en": "In a row, A is 12th from the left and B is 18th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 12 তম আৰু B বাওঁৰ পৰা 18 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "5",
-        "as": "5"
-      },
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "4",
-        "as": "4"
-      },
-      {
-        "en": "7",
-        "as": "7"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Persons between = 18 − 12 − 1 = 5.",
-      "as": "মাজত থকা ব্যক্তি = 18 − 12 − 1 = 5।"
-    }
-  },
-  {
-    "id": "ranking-order-034",
-    "q": {
-      "en": "In a row, A is 5th from the left and B is 13th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 5 তম আৰু B বাওঁৰ পৰা 13 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "7",
-        "as": "7"
-      },
-      {
-        "en": "9",
-        "as": "9"
-      },
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "8",
-        "as": "8"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Persons between = 13 − 5 − 1 = 7.",
-      "as": "মাজত থকা ব্যক্তি = 13 − 5 − 1 = 7।"
-    }
-  },
-  {
-    "id": "ranking-order-035",
-    "q": {
-      "en": "In a row, A is 9th from the left and B is 16th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 9 তম আৰু B বাওঁৰ পৰা 16 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "8",
-        "as": "8"
-      },
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "7",
-        "as": "7"
-      },
-      {
-        "en": "5",
-        "as": "5"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "Persons between = 16 − 9 − 1 = 6.",
-      "as": "মাজত থকা ব্যক্তি = 16 − 9 − 1 = 6।"
-    }
-  },
-  {
-    "id": "ranking-order-036",
-    "q": {
-      "en": "In a row, A is 3th from the left and B is 12th from the left. How many persons are there between A and B?",
-      "as": "এটা শাৰীত A বাওঁৰ পৰা 3 তম আৰু B বাওঁৰ পৰা 12 তম। A আৰু B ৰ মাজত কিমানজন আছে?"
-    },
-    "options": [
-      {
-        "en": "8",
-        "as": "8"
-      },
-      {
-        "en": "10",
-        "as": "10"
-      },
-      {
-        "en": "7",
-        "as": "7"
-      },
-      {
-        "en": "9",
-        "as": "9"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Persons between = 12 − 3 − 1 = 8.",
-      "as": "মাজত থকা ব্যক্তি = 12 − 3 − 1 = 8।"
-    }
-  },
-  {
-    "id": "ranking-order-037",
-    "q": {
-      "en": "In a class, a student ranks 12th from the top and 18th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 12 তম আৰু তলৰ পৰা 18 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
-    },
-    "options": [
-      {
-        "en": "32",
-        "as": "32"
-      },
-      {
-        "en": "33",
-        "as": "33"
-      },
-      {
-        "en": "31",
-        "as": "31"
-      },
-      {
-        "en": "30",
-        "as": "30"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Total = 12 + 18 + 1 = 31.",
-      "as": "মুঠ = 12 + 18 + 1 = 31।"
-    }
-  },
-  {
-    "id": "ranking-order-038",
-    "q": {
-      "en": "In a class, a student ranks 15th from the top and 20th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 15 তম আৰু তলৰ পৰা 20 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
-    },
-    "options": [
-      {
-        "en": "35",
-        "as": "35"
-      },
-      {
-        "en": "37",
-        "as": "37"
-      },
-      {
-        "en": "38",
-        "as": "38"
-      },
-      {
-        "en": "36",
-        "as": "36"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Total = 15 + 20 + 1 = 36.",
-      "as": "মুঠ = 15 + 20 + 1 = 36।"
-    }
-  },
-  {
-    "id": "ranking-order-039",
-    "q": {
-      "en": "In a class, a student ranks 10th from the top and 25th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 10 তম আৰু তলৰ পৰা 25 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
-    },
-    "options": [
-      {
-        "en": "37",
-        "as": "37"
-      },
-      {
-        "en": "35",
-        "as": "35"
-      },
-      {
-        "en": "36",
-        "as": "36"
-      },
-      {
-        "en": "38",
-        "as": "38"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Total = 10 + 25 + 1 = 36.",
-      "as": "মুঠ = 10 + 25 + 1 = 36।"
-    }
-  },
-  {
-    "id": "ranking-order-040",
-    "q": {
-      "en": "In a class, a student ranks 8th from the top and 30th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 8 তম আৰু তলৰ পৰা 30 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
-    },
-    "options": [
-      {
-        "en": "38",
-        "as": "38"
-      },
-      {
-        "en": "40",
-        "as": "40"
-      },
-      {
-        "en": "39",
-        "as": "39"
-      },
-      {
-        "en": "41",
-        "as": "41"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Total = 8 + 30 + 1 = 39.",
-      "as": "মুঠ = 8 + 30 + 1 = 39।"
-    }
-  },
-  {
-    "id": "ranking-order-041",
-    "q": {
-      "en": "In a class, a student ranks 20th from the top and 15th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 20 তম আৰু তলৰ পৰা 15 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
-    },
-    "options": [
-      {
-        "en": "38",
-        "as": "38"
-      },
-      {
-        "en": "37",
-        "as": "37"
-      },
-      {
-        "en": "36",
-        "as": "36"
-      },
-      {
-        "en": "35",
-        "as": "35"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Total = 20 + 15 + 1 = 36.",
-      "as": "মুঠ = 20 + 15 + 1 = 36।"
-    }
-  },
-  {
-    "id": "ranking-order-042",
-    "q": {
-      "en": "In a class, a student ranks 25th from the top and 10th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 25 তম আৰু তলৰ পৰা 10 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
-    },
-    "options": [
-      {
-        "en": "37",
-        "as": "37"
-      },
-      {
-        "en": "38",
-        "as": "38"
-      },
-      {
-        "en": "35",
-        "as": "35"
-      },
-      {
-        "en": "36",
-        "as": "36"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Total = 25 + 10 + 1 = 36.",
-      "as": "মুঠ = 25 + 10 + 1 = 36।"
-    }
-  },
-  {
-    "id": "ranking-order-043",
-    "q": {
-      "en": "In a class, a student ranks 18th from the top and 22th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 18 তম আৰু তলৰ পৰা 22 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
-    },
-    "options": [
-      {
-        "en": "43",
-        "as": "43"
-      },
-      {
-        "en": "42",
-        "as": "42"
-      },
-      {
-        "en": "40",
-        "as": "40"
-      },
-      {
-        "en": "41",
-        "as": "41"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Total = 18 + 22 + 1 = 41.",
-      "as": "মুঠ = 18 + 22 + 1 = 41।"
-    }
-  },
-  {
-    "id": "ranking-order-044",
-    "q": {
-      "en": "In a class, a student ranks 30th from the top and 12th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 30 তম আৰু তলৰ পৰা 12 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
-    },
-    "options": [
-      {
-        "en": "45",
-        "as": "45"
-      },
-      {
-        "en": "44",
-        "as": "44"
-      },
-      {
-        "en": "43",
-        "as": "43"
-      },
-      {
-        "en": "42",
-        "as": "42"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Total = 30 + 12 + 1 = 43.",
-      "as": "মুঠ = 30 + 12 + 1 = 43।"
-    }
-  },
-  {
-    "id": "ranking-order-045",
-    "q": {
-      "en": "In a class, a student ranks 14th from the top and 16th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 14 তম আৰু তলৰ পৰা 16 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
-    },
-    "options": [
-      {
-        "en": "31",
-        "as": "31"
-      },
-      {
-        "en": "30",
-        "as": "30"
-      },
-      {
-        "en": "32",
-        "as": "32"
-      },
-      {
-        "en": "33",
-        "as": "33"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Total = 14 + 16 + 1 = 31.",
-      "as": "মুঠ = 14 + 16 + 1 = 31।"
+      "en": "The student is 11th from the top and 15th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 11 + 15 − 1 = 25. Adding without that correction would give 26, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 11 নম্বৰ আৰু তলৰ পৰা 15 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 11 + 15 − 1 = 25। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 25 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 25।"
     }
   },
   {
     "id": "ranking-order-046",
     "q": {
       "en": "In a class, a student ranks 9th from the top and 11th from the bottom. How many students are in the class?",
-      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 9 তম আৰু তলৰ পৰা 11 তম। শ্ৰেণীত কিমানজন ছাত্ৰ আছে?"
+      "as": "এখন শ্ৰেণীত এজন ছাত্ৰ ওপৰৰ পৰা 9 নম্বৰ আৰু তলৰ পৰা 11 নম্বৰত। শ্ৰেণীত মুঠ কিমান ছাত্ৰ আছে?"
     },
     "options": [
       {
@@ -1365,25 +1365,25 @@
         "as": "20"
       },
       {
-        "en": "22",
-        "as": "22"
+        "en": "18",
+        "as": "18"
       },
       {
-        "en": "23",
-        "as": "23"
+        "en": "19",
+        "as": "19"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Total = 9 + 11 + 1 = 21.",
-      "as": "মুঠ = 9 + 11 + 1 = 21।"
+      "en": "The student is 9th from the top and 11th from the bottom, and he is one person, so he has been counted in both ranks. Adding the ranks counts him twice, and taking one away puts him back once: 9 + 11 − 1 = 19. Adding without that correction would give 20, one student too many for every class counted this way.",
+      "as": "ছাত্ৰজন ওপৰৰ পৰা 9 নম্বৰ আৰু তলৰ পৰা 11 নম্বৰ, আৰু তেওঁ এজনেই, গতিকে দুয়োটা গণনাতে ধৰা পৰিছে। যোগ কৰিলে দুবাৰ গণা হয়, এটা বাদ দিলে 9 + 11 − 1 = 19। ইয়াৰ লগত বিকল্পবোৰ মিলাই চালে কেৱল 19 য়ে গণনাৰ লগত মিলে যায়, আনবোৰ এটা-দুই গৰাকী দূৰত, গতিকে উত্তৰ 19।"
     }
   },
   {
     "id": "ranking-order-047",
     "q": {
       "en": "In a row of five friends, A is taller than B but shorter than C. D is taller than C. Who is the tallest?",
-      "as": "পাঁচজন বন্ধুৰ শাৰীত A, B তকৈ ওখ কিন্তু C তকৈ চাপৰ। D, C তকৈ ওখ। আটাইতকৈ ওখ কোন?"
+      "as": "পাঁচজন বন্ধুৰ শাৰীত A, B তকৈ ওখ কিন্তু C তকৈ চুটি। D, C তকৈ ওখ। আটাইতকৈ ওখ কোন?"
     },
     "options": [
       {
@@ -1391,29 +1391,29 @@
         "as": "C"
       },
       {
-        "en": "D",
-        "as": "D"
+        "en": "B",
+        "as": "B"
       },
       {
         "en": "A",
         "as": "A"
       },
       {
-        "en": "B",
-        "as": "B"
+        "en": "D",
+        "as": "D"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "D is taller than C, and C is taller than A, so D is the tallest.",
-      "as": "D, C তকৈ ওখ, আৰু C, A তকৈ ওখ, গতিকে D আটাইতকৈ ওখ।"
+      "en": "D is taller than C, C is taller than A, and A is taller than B, so the chain reads D > C > A > B. Every comparison points the same way, and D stands above all of them, so D is the tallest. C is second, which is why C is offered among the options.",
+      "as": "D, C, A, B ক্ৰমে ওখ: D য়ে C তকৈ, C য়ে A তকৈ, A য়ে B তকৈ ওখ, গতিকে শৃংখলাটো D > C > A > B। D সকলোতকৈ ওপৰত, গতিকে D য়েই আটাইতকৈ ওখ। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল D য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ D।"
     }
   },
   {
     "id": "ranking-order-048",
     "q": {
       "en": "If A > B, B > C and C > D in marks, who scored the lowest?",
-      "as": "যদি নম্বৰত A > B, B > C আৰু C > D, আটাইতকৈ কম নম্বৰ কোনে পাইছে?"
+      "as": "যদি নম্বৰত A > B, B > C আৰু C > D, তেন্তে আটাইতকৈ কম নম্বৰ কাৰ?"
     },
     "options": [
       {
@@ -1421,59 +1421,59 @@
         "as": "A"
       },
       {
-        "en": "B",
-        "as": "B"
-      },
-      {
         "en": "D",
         "as": "D"
+      },
+      {
+        "en": "B",
+        "as": "B"
       },
       {
         "en": "C",
         "as": "C"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The chain is A > B > C > D, so D scored the lowest.",
-      "as": "শিকলি A > B > C > D, গতিকে D আটাইতকৈ কম।"
+      "en": "The marks fall in the order A > B > C > D, so the chain has four places and D sits at the bottom. Reading the signs from left to right, each step is a fall, and the last letter in the chain is the one with the fewest marks.",
+      "as": "নম্বৰৰ ক্ৰম A > B > C > D, গতিকে শৃংখলাৰ তলত D থাকে। প্ৰতিটো চিনে এটা পতন দেখুৱায়, আৰু শৃংখলাৰ শেষ আখৰটোৱেই সকলোতকৈ কম নম্বৰ পোৱা। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল D য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ D।"
     }
   },
   {
     "id": "ranking-order-049",
     "q": {
       "en": "Ram is taller than Shyam but shorter than Mohan. Who is taller between Shyam and Mohan?",
-      "as": "ৰাম শ্যামতকৈ ওখ কিন্তু মোহনতকৈ চাপৰ। শ্যাম আৰু মোহনৰ ভিতৰত ওখ কোন?"
+      "as": "ৰাম শ্যামতকৈ ওখ কিন্তু মোহনতকৈ চুটি। শ্যাম আৰু মোহনৰ ভিতৰত কোন ওখ?"
     },
     "options": [
+      {
+        "en": "Cannot say",
+        "as": "ক'ব নোৱাৰি"
+      },
       {
         "en": "Mohan",
         "as": "মোহন"
       },
       {
-        "en": "Cannot say",
-        "as": "কোৱা নাযায়"
-      },
-      {
         "en": "Both equal",
-        "as": "দুটাই সমান"
+        "as": "দুয়ো সমান"
       },
       {
         "en": "Shyam",
         "as": "শ্যাম"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Mohan > Ram > Shyam, so Mohan is taller than Shyam.",
-      "as": "মোহন > ৰাম > শ্যাম, গতিকে মোহন শ্যামতকৈ ওখ।"
+      "en": "Ram is taller than Shyam, so Ram > Shyam. Ram is shorter than Mohan, so Mohan > Ram. Putting the two together gives Mohan > Ram > Shyam, and the question asks only about the two ends of that chain: Mohan is taller than Shyam, and the answer can be read straight off.",
+      "as": "ৰাম শ্যামতকৈ ওখ, গতিকে ৰাম > শ্যাম। ৰাম মোহনতকৈ চুটি, গতিকে মোহন > ৰাম। দুয়ো মিলাই মোহন > ৰাম > শ্যাম, গতিকে মোহন শ্যামতকৈ ওখ। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল Mohan য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ Mohan।"
     }
   },
   {
     "id": "ranking-order-050",
     "q": {
       "en": "P is heavier than Q, R is lighter than Q. Who is the lightest?",
-      "as": "P, Q তকৈ গধুৰ, R, Q তকৈ পাতল। আটাইতকৈ পাতল কোন?"
+      "as": "P, Q তকৈ গধুৰ, আৰু R, Q তকৈ পাতল। আটাইতকৈ পাতল কোন?"
     },
     "options": [
       {
@@ -1481,29 +1481,29 @@
         "as": "P"
       },
       {
-        "en": "Q",
-        "as": "Q"
+        "en": "R",
+        "as": "R"
       },
       {
         "en": "Cannot say",
-        "as": "কোৱা নাযায়"
+        "as": "ক'ব নোৱাৰি"
       },
       {
-        "en": "R",
-        "as": "R"
+        "en": "Q",
+        "as": "Q"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Q is lighter than P and heavier than R, so R is the lightest.",
-      "as": "Q, P তকৈ পাতল আৰু R তকৈ গধুৰ, গতিকে R আটাইতকৈ পাতল।"
+      "en": "P is heavier than Q, so P > Q. R is lighter than Q, which is the same as Q > R. The chain is therefore P > Q > R, and R is at the bottom of it, so R is the lightest of the three.",
+      "as": "P, Q তকৈ গধুৰ, গতিকে P > Q। R, Q তকৈ পাতল, অৰ্থাৎ Q > R। শৃংখলা P > Q > R, আৰু তলত R, গতিকে R য়েই আটাইতকৈ পাতল। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল R য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ R।"
     }
   },
   {
     "id": "ranking-order-051",
     "q": {
       "en": "In a class, A got more marks than B, C got less than B, and D got more than A. Who got the highest marks?",
-      "as": "এখন শ্ৰেণীত A য়ে B তকৈ বেছি নম্বৰ পাইছে, C য়ে B তকৈ কম, আৰু D য়ে A তকৈ বেছি। আটাইতকৈ বেছি নম্বৰ কোনে পাইছে?"
+      "as": "শ্ৰেণীত A য়ে B তকৈ বেছি নম্বৰ পাইছে, C য়ে B তকৈ কম পাইছে, আৰু D য়ে A তকৈ বেছি পাইছে। সৰ্বাধিক নম্বৰ কাৰ?"
     },
     "options": [
       {
@@ -1511,29 +1511,29 @@
         "as": "A"
       },
       {
-        "en": "D",
-        "as": "D"
-      },
-      {
         "en": "C",
         "as": "C"
+      },
+      {
+        "en": "D",
+        "as": "D"
       },
       {
         "en": "B",
         "as": "B"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "D > A > B > C, so D got the highest marks.",
-      "as": "D > A > B > C, গতিকে D আটাইতকৈ বেছি।"
+      "en": "A is above B, C is below B, and D is above A. The chain is D > A > B > C, with four places in all. D is above every other letter in it, so D scored the highest; A is next, which is why A is offered as a trap.",
+      "as": "A, B তকৈ ওপৰত, C, B তকৈ তলত, আৰু D, A তকৈ ওপৰত। শৃংখলা D > A > B > C। D সকলোতকৈ ওপৰত, গতিকে D য়ে সৰ্বাধিক নম্বৰ পাইছে। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল D য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ D।"
     }
   },
   {
     "id": "ranking-order-052",
     "q": {
-      "en": "Five students stand in a line by height. If the shortest is at the left, who is 3rd from the left if the order from shortest to tallest is E, D, C, B, A?",
-      "as": "উচ্চতা অনুসৰি পাঁচজন ছাত্ৰ শাৰীত থিয় হয়। আটাইতকৈ চাপৰ বাওঁফালে থাকিলে, চাপৰৰ পৰা ওখলৈ ক্ৰম E, D, C, B, A হ'লে বাওঁৰ পৰা 3য় কোন?"
+      "en": "Five students A, B, C, D and E stand in a line from the shortest on the left to the tallest on the right. C is taller than B, B is taller than E, D is taller than C, and A is taller than D. Who stands third from the left?",
+      "as": "পাঁচজন ছাত্ৰ A, B, C, D আৰু E চুটিতকৈ ওখলৈ বাওঁফালৰ পৰা সোঁফাললৈ থিয় হৈ আছে। C, B তকৈ ওখ, B, E তকৈ ওখ, D, C তকৈ ওখ, আৰু A, D তকৈ ওখ। বাওঁফালৰ পৰা তৃতীয়জন কোন?"
     },
     "options": [
       {
@@ -1555,15 +1555,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Counting from the shortest, the third is C.",
-      "as": "আটাইতকৈ চাপৰৰ পৰা গণিলে তৃতীয়জন C।"
+      "en": "Reading the comparisons from shortest to tallest: E is below B, B is below C, C is below D, and D is below A. The line from the left is therefore E, B, C, D, A, so the third from the left is C. Counting the other way from the tallest gives the same place, because C is third from the right as well.",
+      "as": "চুটিতকৈ ওখলৈ পঢ়িলে: E, B তকৈ তলত, B, C তকৈ তলত, C, D তকৈ তলত, D, A তকৈ তলত। গতিকে বাওঁফালৰ পৰা শাৰী E, B, C, D, A, আৰু তৃতীয়জন C। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল C য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ C।"
     }
   },
   {
     "id": "ranking-order-053",
     "q": {
       "en": "A is taller than B. C is shorter than B. Who is the tallest among the three?",
-      "as": "A, B তকৈ ওখ। C, B তকৈ চাপৰ। তিনিজনৰ ভিতৰত আটাইতকৈ ওখ কোন?"
+      "as": "A, B তকৈ ওখ। C, B তকৈ চুটি। তিনিজনৰ ভিতৰত আটাইতকৈ ওখ কোন?"
     },
     "options": [
       {
@@ -1580,43 +1580,43 @@
       },
       {
         "en": "Cannot say",
-        "as": "কোৱা নাযায়"
+        "as": "ক'ব নোৱাৰি"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A > B > C, so A is the tallest.",
-      "as": "A > B > C, গতিকে A আটাইতকৈ ওখ।"
+      "en": "A is taller than B, and C is shorter than B, so B stands between them: A > B > C. A is above both of the others, so A is the tallest, and C is the shortest of the three.",
+      "as": "A, B তকৈ ওখ, আৰু C, B তকৈ চুটি, গতিকে B মাজত: A > B > C। A দুয়োতকৈ ওপৰত, গতিকে A য়েই আটাইতকৈ ওখ। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল A য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ A।"
     }
   },
   {
     "id": "ranking-order-054",
     "q": {
       "en": "If 1st is Anil, 2nd is Bina, 3rd is Chand and 4th is Deep in a race, who finished last?",
-      "as": "দৌৰত 1ম অনিল, 2য় বীণা, 3য় চন্দ আৰু 4ৰ্থ দীপ হ'লে আটাইতকৈ শেষত কোনে শেষ কৰিলে?"
+      "as": "দৌৰত প্ৰথম অনিল, দ্বিতীয় বিনা, তৃতীয় চন্দ আৰু চতুৰ্থ দীপ হ'লে শেষত কোনে দৌৰ শেষ কৰিলে?"
     },
     "options": [
       {
         "en": "Bina",
-        "as": "বীণা"
+        "as": "বিনা"
       },
       {
-        "en": "Anil",
-        "as": "অনিল"
+        "en": "Deep",
+        "as": "দীপ"
       },
       {
         "en": "Chand",
         "as": "চন্দ"
       },
       {
-        "en": "Deep",
-        "as": "দীপ"
+        "en": "Anil",
+        "as": "অনিল"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The 4th position is the last, which is Deep.",
-      "as": "4ৰ্থ স্থান শেষ, সেয়া দীপ।"
+      "en": "The race has four places and they are given in order: Anil first, Bina second, Chand third and Deep fourth. The last place is the fourth, so Deep finished last, and Chand is the one just before him.",
+      "as": "দৌৰত চাৰিটা স্থান: প্ৰথম অনিল, দ্বিতীয় বিনা, তৃতীয় চন্দ, চতুৰ্থ দীপ। শেষ স্থান চতুৰ্থ, গতিকে দীপ শেষত আহিল। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল Deep য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ Deep।"
     }
   },
   {
@@ -1627,38 +1627,38 @@
     },
     "options": [
       {
-        "en": "Sohan",
-        "as": "সোহন"
+        "en": "Cannot say",
+        "as": "ক'ব নোৱাৰি"
       },
       {
         "en": "Mohan",
         "as": "মোহন"
       },
       {
-        "en": "Cannot say",
-        "as": "কোৱা নাযায়"
+        "en": "Sohan",
+        "as": "সোহন"
       },
       {
         "en": "Rohan",
         "as": "ৰোহন"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Rohan > Mohan > Sohan, so Sohan is the youngest.",
-      "as": "ৰোহন > মোহন > সোহন, গতিকে সোহন আটাইতকৈ সৰু।"
+      "en": "Mohan is older than Sohan, so Mohan > Sohan in age. Mohan is younger than Rohan, so Rohan > Mohan. The chain is Rohan > Mohan > Sohan, and Sohan is at the bottom, so Sohan is the youngest of the three.",
+      "as": "মোহন সোহনতকৈ ডাঙৰ, গতিকে মোহন > সোহন। মোহন ৰোহনতকৈ সৰু, গতিকে ৰোহন > মোহন। শৃংখলা ৰোহন > মোহন > সোহন, গতিকে সোহন য়েই আটাইতকৈ সৰু। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল Sohan য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ Sohan।"
     }
   },
   {
     "id": "ranking-order-056",
     "q": {
       "en": "In a line of 7, if A is 4th from the left and B is 2nd from the right, how many stand between A and B?",
-      "as": "7 জনৰ শাৰীত A বাওঁৰ পৰা 4ৰ্থ আৰু B সোঁৰ পৰা 2য় হ'লে A আৰু B ৰ মাজত কিমানজন থিয় হয়?"
+      "as": "7 জনৰ শাৰীত A বাওঁফালৰ পৰা 4 নম্বৰ আৰু B সোঁফালৰ পৰা 2 নম্বৰত থাকিলে A আৰু B ৰ মাজত কিমানজন থিয় হৈ আছে?"
     },
     "options": [
       {
-        "en": "3",
-        "as": "3"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "0",
@@ -1669,14 +1669,14 @@
         "as": "2"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A is at position 4 from the left, B is at position 6 from the left; between them is 1 person.",
-      "as": "A বাওঁৰ পৰা 4, B বাওঁৰ পৰা 6; মাজত 1 জন।"
+      "en": "B is 2nd from the right in a line of 7, so B stands at place 7 − 2 + 1 = 6 from the left. A stands at place 4, so the places between them are 5 only, which is one person. Counting 7 − 4 − 2 = 1 reaches the same number another way.",
+      "as": "7 জনৰ শাৰীত B সোঁফালৰ পৰা 2 নম্বৰ, গতিকে বাওঁফালৰ পৰা 7 − 2 + 1 = 6 নম্বৰত। A 4 নম্বৰত, গতিকে মাজত কেৱল 5 নম্বৰটো, অৰ্থাৎ এজন। প্ৰতিটো তুলনা মন দি পঢ়িলে এইটো স্পষ্ট হয়, আৰু বিকল্পবোৰৰ ভিতৰত কেৱল 1 য়ে শৃংখলাটোৰ লগত মিলে যায়, গতিকে উত্তৰ 1।"
     }
   }
 ]

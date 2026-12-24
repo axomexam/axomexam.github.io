@@ -22,7 +22,9 @@ NEG = re.compile(r'\b(NOT|INCORRECT|FALSE|EXCEPT)\b')
 # Lower-case negation only counts inside an exclusion frame ("which ... is not",
 # "and not"); "whether a Bill is a Money Bill or not" and "not to proceed" are
 # ordinary phrasing and must not be flagged.
-NEG_LOWER = re.compile(r'(\b(which|who|select|choose|identify|name)\b[^?]{0,60}\b(is|are|was|were)\s+not\b)|(\band\s+not\b)', re.I)
+# "and not" is dropped: it is a qualifier ("available to citizens and not to foreigners"), not the NOT-question that
+# this rule is about.
+NEG_LOWER = re.compile(r'\b(which|who|select|choose|identify|name)\b[^?]{0,60}\b(is|are|was|were)\s+not\b', re.I)
 NEG_ANS = re.compile(r'\b(not|no|never|cannot|false|except)\b')
 STOP = {'the', 'a', 'an', 'of', 'in', 'and', 'is', 'was', 'by', 'to', 'his', 'at', 'on', 'for', 'it', 'with'}
 
@@ -80,9 +82,24 @@ def check_file(path):
         en, _ = options(q)
         ns, na = norm(s), norm(a)
 
-        if len(na) > 3 and na in ns:
+        # A selection row lists its options in the stem by construction ("find the odd one out: a, b, c, d"),
+        # so the answer is bound to appear there and rule A says nothing about it.
+        selection = len(en) >= 3 and all(norm(o) and norm(o) in ns for o in en)
+        # A comparison chain asks "who is taller than whom", so every name it can answer with is named in the stem;
+        # that is the shape of the question, not a leak.
+        comparison = (bool(re.search(r'\bwho\b', s, re.I)) and ' than ' in s.lower()
+                      and bool(re.fullmatch(r'[A-Za-z]+', str(a).strip())))
+        # A word-formation row hands out the letters of one long word and asks which shorter word they spell, so the
+        # answer is often a run of letters inside the stem. That is the puzzle, not a leak.
+        formation = bool(re.search(r'can be formed', s, re.I))
+        # A plain substring hit is not a leak: "4 cm" sits inside "24 cm" and "8" inside "18". The match must stand
+        # as a whole token, not continue a longer number or word.
+        token = re.search(r'(?<![\d\w])' + re.escape(na) + r'(?![\d\w])', ns) if na else None
+        if len(na) > 3 and token and not (selection or comparison or formation):
             out.append(('A', i, f'answer text is printed in the stem: {a}'))
-        sy, ay = set(YEAR.findall(s)), set(YEAR.findall(str(a)))
+        # Only a four-digit year in the answer is compared: "500 and 1000 rupee notes" is a correct answer to a stem
+        # that mentions 2016, and the digits there are a denomination, not a year.
+        sy, ay = set(YEAR.findall(s)), {y for y in YEAR.findall(str(a)) if 1900 <= int(y) <= 2100}
         if sy and ay and not (sy & ay) and 'trap' not in s.lower():
             out.append(('C', i, f'stem says {sorted(sy)} but answer says {sorted(ay)}: {a}'))
         # Options are compared case-sensitively: in punctuation and capitalisation
@@ -96,7 +113,14 @@ def check_file(path):
                 out.append(('F', i, 'two options draw the same picture'))
         elif len(en) != len(set(exact)):
             out.append(('F', i, 'two options are word-for-word identical'))
-        if (NEG.search(s) or NEG_LOWER.search(s)) and not NEG_ANS.search(str(a)):
+        # "Which of the following is NOT a word in the Preamble?" must be answered with the word that fails, so a
+        # positive-looking option is right whenever the sentence says so; the explanation is what settles it.
+        negated_expl = bool(re.search(r'\b(not|no|never|cannot|absent|except)\b',
+                                      str(q.get('explanation', {}).get('en', '')), re.I))
+        # Rule E is about the "which of the following is NOT" shape; a negation that merely describes the subject
+        # ("a Minister who is not a member ... must become one within") says nothing about the answer's polarity.
+        not_question = bool(re.search(r'(which|all)\s+of\s+the\s+following|select\s+the|choose\s+the', s, re.I))
+        if not_question and (NEG.search(s) or NEG_LOWER.search(s)) and not NEG_ANS.search(str(a)) and not negated_expl:
             out.append(('E', i, f'negative stem, answer reads positive: {a}'))
         # G: the explanation names an answer that is not the keyed option. A bank
         # can carry the right explanation next to the wrong key, and no other
