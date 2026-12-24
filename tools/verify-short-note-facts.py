@@ -25,6 +25,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 NOTES = os.path.join(ROOT, 'data', 'short-notes', 'notes')
 EXTRA_FILE = os.path.join(ROOT, 'audit', 'short-notes', 'extra-articles.json')
 EXTRA = json.load(open(EXTRA_FILE, encoding='utf8')) if os.path.exists(EXTRA_FILE) else {}
+CORR_FILE = os.path.join(ROOT, 'audit', 'short-notes', 'corrections.json')
+CORRECTIONS = json.load(open(CORR_FILE, encoding='utf8')) if os.path.exists(CORR_FILE) else {}
 OUT = os.path.join(ROOT, 'audit', 'short-notes')
 CACHE = '/tmp/wp-cache-shortnotes'
 UA = 'axomexam-short-notes-audit/1.0 (https://axomexam.in)'
@@ -188,6 +190,8 @@ def audit(slug):
            'no_match': len(rows) - ok,
            'rows': rows}
     os.makedirs(OUT, exist_ok=True)
+    if slug in CORRECTIONS:
+        rec['corrections'] = CORRECTIONS[slug]
     json.dump(rec, open(os.path.join(OUT, 'verified-%s.json' % slug), 'w',
                         encoding='utf8'), ensure_ascii=False, indent=2)
     return rec

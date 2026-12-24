@@ -38,6 +38,11 @@ from 48 to 64 of 64, `tiger-reserves` from 26 to 47 of 51.
 
 ## Corrections applied
 
+Every fix below is also stored in `audit/short-notes/corrections.json` and is
+re-applied to the per-note artifacts on each verifier run, so the record cannot
+be lost by re-running the tool. 21 wrong facts were corrected, 7 broken source
+URLs repaired, and 1 item re-checked with no change needed.
+
 ### Factual errors
 
 | Note | Was | Now | Source |
