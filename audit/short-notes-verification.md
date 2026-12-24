@@ -107,6 +107,18 @@ They fall into four kinds, and none of them is a known error:
 each open row in `audit/short-notes/verified-*.json` records the tokens that
 were searched.
 
+## Official-portal checks
+
+Wikipedia has no article for most Assam schemes, so the four that matter were
+checked against `assam.gov.in` itself — official quotes are a stronger source
+than Wikipedia for a state scheme. Orunodoi (launched 2 October 2020), Atal
+Amrit Abhiyan (25 Dec 2016), Abhinandan (26 Dec 2019) and Arundhati (1 Jan 2020)
+all match the note. The pass also cleared a trap: "Swanirbhar Nari – Atmanirbhar
+Assam" is a 2020 P&RD scheme, while the note's row is the 2022 Handloom &
+Textiles scheme of almost the same name, so 2022 stands.
+
+Details and the quoted text: `audit/short-notes/official-sources.md`.
+
 ## Per-note counts
 
 | Note | Items | Confirmed | To read |
