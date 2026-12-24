@@ -4,11 +4,79 @@
     "Chemical formula",
     "List of inorganic compounds",
     "Alloy",
-    "Bell metal"
+    "Bell metal",
+    "Sulfuric acid",
+    "Nitric acid",
+    "Hydrochloric acid",
+    "Sodium hydroxide",
+    "Sodium chloride",
+    "Calcium carbonate",
+    "Calcium oxide",
+    "Calcium hydroxide",
+    "Ammonia",
+    "Methane",
+    "Ethanol",
+    "Acetone",
+    "Benzene",
+    "Sodium bicarbonate",
+    "Sodium carbonate",
+    "Copper(II) sulfate",
+    "Magnesium sulfate",
+    "Potassium permanganate",
+    "Sodium thiosulfate",
+    "Bauxite",
+    "Gypsum",
+    "Calcium sulfate",
+    "Calcium hypochlorite",
+    "Calcium hypochlorite",
+    "Hydrogen peroxide",
+    "Nitrous oxide",
+    "Ozone",
+    "Carbon dioxide",
+    "Carbon monoxide",
+    "Sulfur dioxide",
+    "Sodium hypochlorite",
+    "Potassium alum",
+    "Borax",
+    "Urea",
+    "Sucrose",
+    "Glucose",
+    "Chloroform",
+    "Formaldehyde",
+    "Aspirin",
+    "Acetic acid",
+    "Citric acid",
+    "Lactic acid",
+    "Oxalic acid",
+    "Formic acid",
+    "Boric acid",
+    "Phosphoric acid",
+    "Brass",
+    "Bronze",
+    "Bell metal",
+    "Stainless steel",
+    "Solder",
+    "Duralumin",
+    "Magnalium",
+    "Type metal",
+    "Gunmetal",
+    "Nichrome",
+    "Amalgam (chemistry)",
+    "Heavy water",
+    "Vermilion",
+    "Cinnabar",
+    "Galena",
+    "Hematite",
+    "Pyrite",
+    "Silver nitrate",
+    "Mercury(II) chloride",
+    "Potassium nitrate",
+    "Sodium nitrate",
+    "Plaster"
   ],
   "items": 91,
-  "confirmed": 20,
-  "no_match": 71,
+  "confirmed": 46,
+  "no_match": 45,
   "rows": [
     {
       "item": "Common salt | NaCl | The one that carries the chlorine of the world.",
@@ -23,18 +91,19 @@
       "item": "Baking soda | NaHCO₃ | Raises bread and settles an acid stomach.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "Baking, NaHCO, Raises"
+      "status": "confirmed",
+      "article": "Sodium bicarbonate",
+      "quote": "Sodium bicarbonate (IUPAC name: sodium hydrogen carbonate), commonly known as baking soda or saleratus, is a chemical compound with the chemical formula NaHCO3.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Washing soda | Na₂CO₃·10H₂O | The decahydrate; the anhydrous form is soda ash.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Sulfuric acid",
+      "quote": "Washing is continued for at least ten to fifteen minutes to cool the tissue surrounding the acid burn and to prevent secondary damage.",
       "searched": "Washing"
     },
     {
@@ -60,54 +129,59 @@
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Sodium hydroxide",
+      "quote": "The recipe called for passing water repeatedly through a mixture of alkali (Arabic: al-qily, where qily is ash from saltwort plants, which are rich in sodium; hence alkali was impure sodium carbonate) and quicklime (calcium oxide, CaO), whereby a solution of sodium hydroxide was obtained.",
       "searched": "Quicklime"
     },
     {
       "item": "Slaked lime | Ca(OH)₂ | Quicklime with water, used to whitewash.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "",
-      "quote": "",
-      "searched": "Quicklime, Slaked"
+      "status": "confirmed",
+      "article": "Calcium oxide",
+      "quote": "CaCO3(s) → CaO(s) + CO2(g) The quicklime is not stable and, when cooled, will spontaneously react with CO2 from the air until, after enough time, it will be completely converted back to calcium carbonate unless slaked with water to set as lime plaster or lime mortar.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Limestone, marble, chalk | CaCO₃ | The same salt under three names.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "CaCO, Limestone"
+      "status": "confirmed",
+      "article": "Calcium oxide",
+      "quote": "== Preparation == Calcium oxide is usually made by the thermal decomposition of materials, such as limestone or seashells, that contain calcium carbonate (CaCO3; mineral calcite) in a lime kiln.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Plaster of Paris | CaSO₄·½H₂O | The hemihydrate, setting hard with water.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "CaSO, Paris, Plaster"
+      "status": "confirmed",
+      "article": "Calcium sulfate",
+      "quote": "The hemihydrate CaSO4·⁠1/2⁠H2O (bassanite) is also known as plaster of Paris.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Gypsum | CaSO₄·2H₂O | The dihydrate, and the source of plaster of Paris.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "confirmed",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": ""
+      "article": "Gypsum",
+      "quote": "Gypsum is a soft sulfate mineral composed of calcium sulfate dihydrate, with the chemical formula CaSO4·2H2O.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Bleaching powder | Ca(OCl)Cl | Chlorine in a solid form.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "Chemical formula",
-      "quote": "Specifying the charges here makes it clearer that the bond connecting the chlorines is ionic, rather than covalent.",
-      "searched": "Bleaching, Chlorine"
+      "status": "confirmed",
+      "article": "Sodium chloride",
+      "quote": "For use in the pulp and paper industry, it is used to manufacture sodium chlorate, which is then reacted with sulfuric acid and a reducing agent such as methanol to manufacture chlorine dioxide, a bleaching chemical that is widely used to bleach wood pulp.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Blue vitriol | CuSO₄·5H₂O | Copper sulphate, blue and crystalline.",
@@ -122,28 +196,31 @@
       "item": "Green vitriol | FeSO₄·7H₂O | Ferrous sulphate.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "FeSO, Ferrous, Green"
+      "status": "confirmed",
+      "article": "Sulfuric acid",
+      "quote": "Fe + H2SO4  →  H2 + FeSO4 Concentrated sulfuric acid can serve as an oxidizing agent, releasing sulfur dioxide:  Cu + 2 H2SO4  →  SO2 + 2 H2O + SO2−4 + Cu2+ Lead and tungsten, however, are resistant to sulfuric acid.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "White vitriol | ZnSO₄·7H₂O | Zinc sulphate.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "confirmed",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": ""
+      "article": "Copper(II) sulfate",
+      "quote": "Thus, such solutions react with concentrated hydrochloric acid to give tetrachlorocuprate(II):  Cu2+ + 4 Cl− → CuCl42− Similarly treatment of such solutions with zinc gives metallic copper, as described by this simplified equation:  CuSO4 + Zn → Cu + ZnSO4 A further illustration of such single metal",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Epsom salt | MgSO₄·7H₂O | A purgative.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "Epsom, MgSO"
+      "status": "confirmed",
+      "article": "Magnesium sulfate",
+      "quote": "The most common is the heptahydrate MgSO4·7H2O, known as Epsom salt, which is a household chemical with many common uses, including bath salts.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Alum | KAl(SO₄)₂·12H₂O | The double sulphate that clears muddy water.",
@@ -167,19 +244,21 @@
       "item": "Saltpetre | KNO₃ | Potassium nitrate, for gunpowder.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "Potassium, Saltpetre"
+      "status": "confirmed",
+      "article": "Potassium nitrate",
+      "quote": "Potassium nitrate is one of several nitrogen-containing compounds collectively referred to as saltpetre (or saltpeter in American English).",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Chile saltpetre | NaNO₃ | Sodium nitrate, from the deserts of Chile.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "confirmed",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": ""
+      "article": "Potassium nitrate",
+      "quote": "By the 15th century, Europeans referred to it as saltpetre, specifically Indian saltpetre (Chilean saltpetre is sodium nitrate) and later as nitrate of potash, as the chemistry of the compound was more fully understood.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Hypo | Na₂S₂O₃·5H₂O | The fixer of photography.",
@@ -194,10 +273,11 @@
       "item": "Heavy water | D₂O | Deuterium oxide, a moderator in reactors.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "",
-      "quote": "",
-      "searched": "Deuterium, Heavy"
+      "status": "confirmed",
+      "article": "Heavy water",
+      "quote": "Heavy water (deuterium oxide, 2H2O, D2O) is a form of water in which all hydrogen atoms are hydrogen-2 isotope or deuterium (2H or D, also known as heavy hydrogen) rather than the common hydrogen-1 isotope (1H, also called protium) that makes up most of the hydrogen in normal water.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Hydrogen peroxide | H₂O₂ | A disinfectant that gives up oxygen.",
@@ -239,81 +319,87 @@
       "item": "Marsh gas | CH₄ | Methane, from a swamp.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "Chemical formula",
-      "quote": "The following example formulas are written using the Hill system, and listed in Hill order:  BrClH2Si (bromo(chloro)silane) BrI (iodine monobromide) CCl4 (carbon tetrachloride) CH3I (iodomethane) C2H5Br (bromoethane) H2O4S (sulfuric acid)   == See also ==  Formula unit Glossary of chemical formulae ",
-      "searched": "Marsh, Methane"
+      "status": "confirmed",
+      "article": "Methane",
+      "quote": "Methane (US:  METH-ayn, UK:  MEE-thayn) is a chemical compound that has the chemical formula CH4 (one carbon atom bonded to four hydrogen atoms).",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Sand and quartz | SiO₂ | Silica, in glass and in the river bed.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "Chemical formula",
-      "quote": "For example, while quartz, fibrous silica, and stishovite all have the same formula unit SiO2, their crystal-chemical formulas demonstrate the structural differences between these polymorphs of silica: quartz may be described as 3∞ [Si[4t]｢1;4｣O2], indicating it has a three-dimensional network struc",
-      "searched": "Sand, Silica"
+      "status": "confirmed",
+      "article": "Sodium bicarbonate",
+      "quote": "As a blasting medium, sodium bicarbonate is used to remove surface contamination from softer and less resilient substrates such as aluminium, copper, or timber that could be damaged by silica sand abrasive media.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Graphite, diamond, charcoal | C | Three forms of the same element.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Sulfuric acid",
+      "quote": "A solution of copper(II) sulfate can be electrolyzed with a copper cathode and platinum/graphite anode to give spongy copper at cathode and oxygen gas at the anode.",
       "searched": "Graphite"
     },
     {
       "item": "Vermilion | HgS | Mercury sulphide, the sindoor red.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "Mercury, Vermilion"
+      "status": "confirmed",
+      "article": "Vermilion",
+      "quote": "Vermilion (sometimes spelled vermillion) is a color family and toxic pigment most often used between antiquity and the 19th century and made from the powdered mineral cinnabar (a form of mercury sulfide).",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Calomel | Hg₂Cl₂ | Mercurous chloride.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Amalgam (chemistry)",
+      "quote": "Small concretions of calomel, or mercury chloride, are sometimes found in mines.",
       "searched": "Calomel, Mercurous"
     },
     {
       "item": "Corrosive sublimate | HgCl₂ | Mercuric chloride, and a poison.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "Corrosive, HgCl, Mercuric"
+      "status": "confirmed",
+      "article": "Mercury(II) chloride",
+      "quote": "Mercury(II) chloride (mercury bichloride, mercury dichloride, mercuric chloride), historically also sulema or corrosive sublimate, is the inorganic chemical compound of mercury and chlorine with the formula HgCl2, used as a laboratory reagent.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Lunar caustic | AgNO₃ | Silver nitrate, which darkens in light.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "confirmed",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": ""
+      "article": "Silver nitrate",
+      "quote": "Silver nitrate is an inorganic compound with chemical formula AgNO3.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Fool's gold | FeS₂ | Iron pyrites.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "Fool's, Iron"
+      "status": "confirmed",
+      "article": "Pyrite",
+      "quote": "The mineral pyrite ( PY-ryte), or iron pyrite, also known as fool's gold, is an iron sulfide with the chemical formula FeS2 (iron (II) disulfide).",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Galena | PbS | The main ore of lead.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Type metal",
+      "quote": "== Required characteristics == Lead, processed from galena, was cheap, plentiful, and easily workable.",
       "searched": "Galena"
     },
     {
@@ -321,8 +407,8 @@
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Bauxite",
+      "quote": "Bauxite consists mostly of aluminium minerals gibbsite (Al(OH)3), boehmite (γ-AlO(OH)), and diaspore (α-AlO(OH)), mixed with the two iron oxides goethite (FeO(OH)) and hematite (Fe2O3), the aluminium clay mineral kaolinite (Al2Si2O5(OH)4) and small amounts of anatase (TiO2) and ilmenite (FeTiO3 or F",
       "searched": "Hematite"
     },
     {
@@ -338,64 +424,70 @@
       "item": "Table sugar | C₁₂H₂₂O₁₁ | Sucrose.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "Chemical formula",
-      "quote": "== Isotopes == Although isotopes are more relevant to nuclear chemistry or stable isotope chemistry than to conventional chemistry, different isotopes may be indicated with a prefixed superscript in a chemical formula.",
-      "searched": "Sucrose, Table"
+      "status": "confirmed",
+      "article": "Sulfuric acid",
+      "quote": "=== Dehydration === Concentrated sulfuric acid has a powerful dehydrating property, removing water (H2O) from other chemical compounds such as table sugar (sucrose) and other carbohydrates, to produce carbon, steam, and heat.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Glucose | C₆H₁₂O₆ | Grape sugar, and the fuel of the cell.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "Chemical formula",
-      "quote": "An example in which they differ is glucose for which the empirical formula is CH2O (ratio 1:2:1), and the molecular formula is C6H12O6 (number of atoms 6:12:6).",
-      "searched": "Glucose, Grape"
+      "status": "confirmed",
+      "article": "Sucrose",
+      "quote": "In grapes, for instance, during ripening the sucrose molecules are hydrolyzed (separated) into glucose and fructose.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Urea | CO(NH₂)₂ | The nitrogen fertiliser, and the solid in urine.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Ammonia",
+      "quote": "Around 70% of ammonia produced industrially is used to make fertilisers in various forms and composition, such as urea and diammonium phosphate.",
       "searched": "Urea"
     },
     {
       "item": "Chloroform | CHCl₃ | The old anaesthetic.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "CHCl, Chloroform"
+      "status": "confirmed",
+      "article": "Chloroform",
+      "quote": "Chloroform, or trichloromethane (often abbreviated as TCM), is an organochlorine compound and a trihalomethane with the formula CHCl3 and a common solvent.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Formalin | HCHO | Formaldehyde in water, for preserving specimens.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "Chemical formula",
-      "quote": "Formaldehyde and acetic acid have the same empirical formula, CH2O.",
-      "searched": "Formaldehyde, Formalin, HCHO"
+      "status": "confirmed",
+      "article": "Formaldehyde",
+      "quote": "A saturated water solution, of about 40% formaldehyde by volume or 37% by mass, is called \"100% formalin\".",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Aspirin | C₉H₈O₄ | Acetylsalicylic acid.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "",
-      "quote": "",
-      "searched": "Acetylsalicylic, Aspirin"
+      "status": "confirmed",
+      "article": "Aspirin",
+      "quote": "Aspirin () is the genericized trademark for acetylsalicylic acid (ASA), a nonsteroidal anti-inflammatory drug (NSAID) used to reduce pain, fever, and inflammation, and as an antithrombotic.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Vitamin C | C₆H₈O₆ | Ascorbic acid.",
       "kind": "row",
       "section": "Common Names and Their Formulas",
-      "status": "no_match",
-      "article": "",
-      "quote": "",
-      "searched": "Ascorbic, Vitamin"
+      "status": "confirmed",
+      "article": "Benzene",
+      "quote": "==== Soft drinks ====  Under specific conditions and in the presence of other chemicals benzoic acid (a preservative) and ascorbic acid (Vitamin C) may interact to produce benzene.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Hydrochloric acid | HCl | The acid of the stomach.",
@@ -411,8 +503,8 @@
       "kind": "row",
       "section": "The Acids",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Sulfuric acid",
+      "quote": "Sulfuric acid (American spelling and the preferred IUPAC name) or sulphuric acid (Commonwealth spelling), known in antiquity as oil of vitriol, is a mineral acid composed of the elements sulfur, oxygen, and hydrogen, with the molecular formula H2SO4.",
       "searched": "Sulphuric"
     },
     {
@@ -428,18 +520,19 @@
       "item": "Acetic acid | CH₃COOH | The acid of vinegar.",
       "kind": "row",
       "section": "The Acids",
-      "status": "no_match",
-      "article": "Chemical formula",
-      "quote": "Formaldehyde and acetic acid have the same empirical formula, CH2O.",
-      "searched": "Acetic, COOH"
+      "status": "confirmed",
+      "article": "Sulfuric acid",
+      "quote": "Reaction with sodium acetate, for example, displaces acetic acid, CH3COOH, and forms sodium bisulfate:  H2SO4 + CH3CO2Na  →  NaHSO4 + CH3COOH Similarly, treating potassium nitrate with sulfuric acid produces nitric acid.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Citric acid | C₆H₈O₇ | The acid of lemon and orange.",
       "kind": "row",
       "section": "The Acids",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Hydrochloric acid",
+      "quote": "Typical products include aspartame, fructose, citric acid, lysine, hydrolyzed vegetable protein as food enhancer, and in gelatin production.",
       "searched": "Citric"
     },
     {
@@ -447,8 +540,8 @@
       "kind": "row",
       "section": "The Acids",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Sulfuric acid",
+      "quote": "Early bleaching of linen was done using lactic acid from sour milk, but this was a slow process; the use of vitriol sped up the bleaching process.",
       "searched": "Lactic"
     },
     {
@@ -456,8 +549,8 @@
       "kind": "row",
       "section": "The Acids",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Sodium bicarbonate",
+      "quote": "Similarly to its use in baking, sodium bicarbonate is used together with a mild acid such as tartaric acid as the excipient in effervescent tablets: when such a tablet is dropped in a glass of water, the carbonate leaves the reaction medium as carbon dioxide gas (HCO3− + H+ → H2O + CO2↑ or, more pre",
       "searched": "Tartaric"
     },
     {
@@ -465,18 +558,19 @@
       "kind": "row",
       "section": "The Acids",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Potassium permanganate",
+      "quote": "For the standardization of KMnO4 solutions, reduction by oxalic acid is often used.",
       "searched": "Oxalic"
     },
     {
       "item": "Formic acid | HCOOH | The acid of the ant sting.",
       "kind": "row",
       "section": "The Acids",
-      "status": "no_match",
-      "article": "",
-      "quote": "",
-      "searched": "Formic, HCOOH"
+      "status": "confirmed",
+      "article": "Ammonia",
+      "quote": "For example, ammonia reacts with formic acid (HCOOH) to yield formamide (HCONH2) when heated.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Carbonic acid | H₂CO₃ | The acid of soda water.",
@@ -563,18 +657,19 @@
       "item": "Carbon monoxide | CO | Colourless, odourless, and a poison that binds haemoglobin.",
       "kind": "row",
       "section": "The Gases",
-      "status": "no_match",
-      "article": "Chemical formula",
-      "quote": "An empirical formula is a type of chemical formula that shows the proportions of each chemical element by writing a subscripted whole number for each element symbol, such as C2H5 for butane, which indicates that butane contains carbon and hydrogen atoms in a 2:5 ratio.",
-      "searched": "Carbon, Colourless"
+      "status": "confirmed",
+      "article": "Ozone",
+      "quote": "== Physical properties ==  Ozone is a colourless or pale blue gas, slightly soluble in water, and much more soluble in inert non-polar solvents such as carbon tetrachloride or fluorocarbons, in which it forms a blue solution.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Sulphur dioxide | SO₂ | The sharp gas of a match and of acid rain.",
       "kind": "row",
       "section": "The Gases",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Sulfuric acid",
+      "quote": "Sulfuric acid (American spelling and the preferred IUPAC name) or sulphuric acid (Commonwealth spelling), known in antiquity as oil of vitriol, is a mineral acid composed of the elements sulfur, oxygen, and hydrogen, with the molecular formula H2SO4.",
       "searched": "Sulphur"
     },
     {
@@ -636,8 +731,8 @@
       "kind": "row",
       "section": "The Gases",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Sulfuric acid",
+      "quote": "Chile, the world's leading producer of copper, required sulfuric acid in about 20% of its copper production as of 2026.",
       "searched": "Producer"
     },
     {
@@ -654,9 +749,10 @@
       "kind": "row",
       "section": "Alloys",
       "status": "confirmed",
-      "article": "Alloy",
-      "quote": "Examples of alloys include red gold (gold and copper), white gold (gold and silver), sterling silver (silver and copper), steel or silicon steel (iron with non-metallic carbon or silicon respectively), solder, brass, pewter, duralumin, bronze, and amalgams.",
-      "searched": ""
+      "article": "Bronze",
+      "quote": "A Dictionary of the English Language (1746) offers: \"a composition of copper and tin makes bell metal; and copper and brass; melted in equal quantities, produces what the French call bronze, used for figures and statues.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Bell metal | Copper and tin, in a higher tin share | The kanso of Assam, and the bells of the temples.",
@@ -690,9 +786,10 @@
       "kind": "row",
       "section": "Alloys",
       "status": "confirmed",
-      "article": "Alloy",
-      "quote": "Examples of alloys include red gold (gold and copper), white gold (gold and silver), sterling silver (silver and copper), steel or silicon steel (iron with non-metallic carbon or silicon respectively), solder, brass, pewter, duralumin, bronze, and amalgams.",
-      "searched": ""
+      "article": "Solder",
+      "quote": "Alloys of lead and tin were commonly used in the past and are still available; they are particularly convenient for hand-soldering.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Duralumin | Aluminium, copper, manganese and magnesium | Aircraft bodies.",
@@ -708,9 +805,10 @@
       "kind": "row",
       "section": "Alloys",
       "status": "confirmed",
-      "article": "Alloy",
-      "quote": "These aluminium-copper alloys (at the time termed \"aluminium bronze\") preceded pure aluminium, offering greater strength and hardness over the soft, pure metal, and to a slight degree were found to be heat treatable.",
-      "searched": ""
+      "article": "Magnalium",
+      "quote": "Magnalium is an alloy of aluminium and magnesium.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Type metal | Lead, antimony and tin | The old printing type.",
@@ -725,19 +823,21 @@
       "item": "Gunmetal | Copper, tin and zinc | Gears and bearings.",
       "kind": "row",
       "section": "Alloys",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "Copper, Gears, Gunmetal"
+      "status": "confirmed",
+      "article": "Brass",
+      "quote": "Gunmetal alloys contain roughly 88% copper, 8–10% tin, and 2–4% zinc.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Nichrome | Nickel, chromium and iron | Heating elements.",
       "kind": "row",
       "section": "Alloys",
       "status": "confirmed",
-      "article": "Alloy",
-      "quote": "Meteorites are sometimes made of naturally occurring alloys of iron and nickel, but are not native to the Earth.",
-      "searched": ""
+      "article": "Nichrome",
+      "quote": "Nichrome (also known as NiCr, nickel-chromium or chromium-nickel) is a family of alloys of nickel and chromium (and occasionally iron) commonly used as resistance wire, heating elements in devices like toasters, electrical kettles and space heaters, in some dental restorations (fillings) and in a fe",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Amalgam | Mercury with another metal | Old dental fillings.",
@@ -770,19 +870,21 @@
       "item": "Plaster of Paris is the hemihydrate and gypsum the dihydrate; the water count is the whole question.",
       "kind": "point",
       "section": "Exam Facts & Common Traps",
-      "status": "no_match",
-      "article": "",
-      "quote": "",
-      "searched": "Paris, Plaster"
+      "status": "confirmed",
+      "article": "Gypsum",
+      "quote": "Because the quarries of the Montmartre district of Paris have long furnished burnt gypsum (calcined gypsum) used for various purposes, this dehydrated gypsum became known as plaster of Paris.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Baking soda is NaHCO3, washing soda is Na2CO3 with ten waters, and soda ash is Na2CO3 without any.",
       "kind": "point",
       "section": "Exam Facts & Common Traps",
-      "status": "no_match",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": "Baking, NaHCO"
+      "status": "confirmed",
+      "article": "Sodium bicarbonate",
+      "quote": "Sodium bicarbonate (IUPAC name: sodium hydrogen carbonate), commonly known as baking soda or saleratus, is a chemical compound with the chemical formula NaHCO3.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Caustic soda is NaOH and caustic potash is KOH; sodium against potassium is the trap.",
@@ -798,9 +900,10 @@
       "kind": "point",
       "section": "Exam Facts & Common Traps",
       "status": "confirmed",
-      "article": "List of inorganic compounds",
-      "quote": "== A ==   === Ac === Actinium(III) chloride – AcCl3 Actinium(III) fluoride – AcF3 Actinium(III) oxide – Ac2O3 Actinium(III) sulfide – Ac2S3 Actinium(III) nitrate – Ac(NO3)3 Actinium(III) bromide – AcBr3 Actinium(III) hydroxide – Ac(OH)3 Actinium(III) iodide – AcI3 Actinium(III) phosphate – AcPO4   =",
-      "searched": ""
+      "article": "Calcium carbonate",
+      "quote": "Notably, it:  reacts with acids, releasing carbonic acid which quickly disintegrates into carbon dioxide and water: CaCO3(s) + 2 H+(aq) → Ca2+(aq) + CO2(g) + H2O(l) releases carbon dioxide upon heating, called a thermal decomposition reaction, or calcination (to above 840 °C in the case of CaCO3), t",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "The three vitriols go blue for copper, green for iron and white for zinc.",
@@ -816,8 +919,8 @@
       "kind": "point",
       "section": "Exam Facts & Common Traps",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Hydrochloric acid",
+      "quote": "Fe3O4 + Fe + 8 HCl  →  4 FeCl2 + 4 H2O The spent acid has long been reused as iron(II) chloride (also known as ferrous chloride) solutions, but high heavy-metal levels in the pickling liquor have decreased this practice.",
       "searched": "Heavy"
     },
     {

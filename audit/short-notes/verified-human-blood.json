@@ -4,11 +4,28 @@
     "Blood",
     "Blood type",
     "Sickle cell disease",
-    "Assam Medical College"
+    "Assam Medical College",
+    "Blood",
+    "Red blood cell",
+    "White blood cell",
+    "Platelet",
+    "Blood plasma",
+    "Hemoglobin",
+    "Blood type",
+    "ABO blood group system",
+    "Rh blood group system",
+    "Blood transfusion",
+    "Hematocrit",
+    "Neutrophil",
+    "Lymphocyte",
+    "Monocyte",
+    "Eosinophil",
+    "Basophil",
+    "Coagulation"
   ],
   "items": 41,
-  "confirmed": 24,
-  "no_match": 17,
+  "confirmed": 25,
+  "no_match": 16,
   "rows": [
     {
       "item": "Volume in an adult | About 5 to 6 litres, roughly 7 per cent of body weight.",
@@ -51,9 +68,10 @@
       "kind": "row",
       "section": "The Numbers",
       "status": "confirmed",
-      "article": "Blood",
-      "quote": "By volume, the red blood cells constitute about 45% of whole blood, the plasma about 54.3%, and white cells about 0.7%.",
-      "searched": ""
+      "article": "ABO blood group system",
+      "quote": "The main glycoproteins carrying the ABH antigens were identified to be the Band 3 and Band 4.5 proteins and glycophorin.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Life of a red cell | About 120 days, after which the spleen and liver break it down.",
@@ -69,9 +87,10 @@
       "kind": "row",
       "section": "The Numbers",
       "status": "confirmed",
-      "article": "Sickle cell disease",
-      "quote": "Sickle cell disease has become the most common genetic disease in the country, with an overall birth prevalence of one in 2,415 in mainland France, ahead of phenylketonuria (one in 10,862), congenital hypothyroidism (one in 3,132), congenital adrenal hyperplasia (one in 19,008) and cystic fibrosis (",
-      "searched": ""
+      "article": "Hemoglobin",
+      "quote": "As of 2007 one definition of \"normal\" levels was:  Men: 13.8 to 18.0 g/dL (138 to 180 g/L, or 8.56 to 11.17 mmol/L) Women: 12.1 to 15.1 g/dL (121 to 151 g/L, or 7.51 to 9.37 mmol/L) Children: 11 to 16 g/dL (110 to 160 g/L, or 6.83 to 9.93 mmol/L) Pregnant women: 11 to 14 g/dL (110 to 140 g/L, or 6.8",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "White cells | 4,000 to 11,000 per cubic mm.",
@@ -87,18 +106,20 @@
       "kind": "row",
       "section": "The Numbers",
       "status": "confirmed",
-      "article": "Blood",
-      "quote": "The blood cells are mainly red blood cells (erythrocytes), white blood cells (leukocytes), and (in mammals) platelets (thrombocytes).",
-      "searched": ""
+      "article": "Platelet",
+      "quote": "Granule characteristics:  α granules (alpha granules) — containing P-selectin, platelet factor 4, transforming growth factor-β1, platelet-derived growth factor, fibronectin, B-thromboglobulin, vWF, fibrinogen, and coagulation factors V and XIII δ granules (delta or dense granules) — containing ADP o",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Clotting time | About 3 to 8 minutes.",
       "kind": "row",
       "section": "The Numbers",
       "status": "confirmed",
-      "article": "Blood",
-      "quote": "The total blood plasma volume in an average human is 2.7–3.0 liters (2.8–3.2 quarts).",
-      "searched": ""
+      "article": "Blood plasma",
+      "quote": "It is mostly water (up to 95% by volume), and contains important dissolved proteins (6–8%; e.g., serum albumins, globulins, and fibrinogen), glucose, clotting factors, electrolytes (Na+, Ca2+, Mg2+, HCO3−, Cl−, etc.), hormones, carbon dioxide (plasma being the main medium for excretory product trans",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Groups | The ABO system and the Rh factor, both found by Karl Landsteiner's line of work.",
@@ -141,9 +162,10 @@
       "kind": "row",
       "section": "What Blood Is Made Of",
       "status": "confirmed",
-      "article": "Blood",
-      "quote": "The blood cells are mainly red blood cells (erythrocytes), white blood cells (leukocytes), and (in mammals) platelets (thrombocytes).",
-      "searched": ""
+      "article": "Blood transfusion",
+      "quote": "Different blood components require specific storage conditions: red blood cells are typically stored at 1–6 °C, platelets at 20–24 °C with continuous agitation, and plasma is stored frozen at −18 °C or lower to preserve clotting factors.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Serum | Plasma minus the clotting factors | What is left after blood has clotted.",
@@ -195,8 +217,8 @@
       "kind": "row",
       "section": "The Blood Groups",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Red blood cell",
+      "quote": "Lipid rafts that have been implicated in cell signaling events in nonerythroid cells have been shown in erythroid cells to mediate β2-adregenic receptor signaling and increase cAMP levels, and thus regulating entry of malarial parasites into normal red cells.",
       "searched": "None"
     },
     {
@@ -204,9 +226,10 @@
       "kind": "row",
       "section": "The White Cells",
       "status": "confirmed",
-      "article": "Blood",
-      "quote": "== Functions ==  Blood performs many important functions within the body, including:  Supply of oxygen to tissues (bound to hemoglobin, which is carried in red cells) Supply of nutrients such as glucose, amino acids, and fatty acids (dissolved in the blood or bound to plasma proteins (e.g., blood li",
-      "searched": ""
+      "article": "White blood cell",
+      "quote": "=== Neutrophil ===  Neutrophils are the most abundant white blood cell, constituting 60–70% of the circulating leukocytes.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Lymphocyte | 20 to 30 per cent | Antibodies and immune memory: B cells and T cells.",
@@ -222,27 +245,30 @@
       "kind": "row",
       "section": "The White Cells",
       "status": "confirmed",
-      "article": "Blood",
-      "quote": "The total blood plasma volume in an average human is 2.7–3.0 liters (2.8–3.2 quarts).",
-      "searched": ""
+      "article": "Platelet",
+      "quote": "In a first approximation, the shape can be considered similar to oblate spheroids, with a semiaxis ratio of 2 to 8.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Eosinophil | 2 to 4 per cent | Allergy and parasites.",
       "kind": "row",
       "section": "The White Cells",
       "status": "confirmed",
-      "article": "Blood",
-      "quote": "==== Cells ====  One microliter of blood contains:  4.7 to 6.1 million (male), 4.2 to 5.4 million (female) erythrocytes: Red blood cells contain the blood's hemoglobin and distribute oxygen.",
-      "searched": ""
+      "article": "Eosinophil",
+      "quote": "After maturation, eosinophils circulate in blood and migrate to inflammatory sites in tissues, or to sites of helminth infection in response to chemokines like CCL11 (eotaxin-1), CCL24 (eotaxin-2), CCL5 (RANTES), 5-hydroxyicosatetraenoic acid and 5-oxo-eicosatetraenoic acid, and certain leukotrienes",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Basophil | 0.5 to 1 per cent | Histamine and heparin.",
       "kind": "row",
       "section": "The White Cells",
-      "status": "no_match",
-      "article": "Blood",
-      "quote": "== Functions ==  Blood performs many important functions within the body, including:  Supply of oxygen to tissues (bound to hemoglobin, which is carried in red cells) Supply of nutrients such as glucose, amino acids, and fatty acids (dissolved in the blood or bound to plasma proteins (e.g., blood li",
-      "searched": "0.5, 1, Basophil, Histamine"
+      "status": "confirmed",
+      "article": "Basophil",
+      "quote": "Basophils are the least common type of granulocyte, representing about 0.5% to 1% of circulating white blood cells.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Anaemia | Too little haemoglobin, from iron deficiency, blood loss or a red cell defect.",
@@ -303,8 +329,8 @@
       "kind": "row",
       "section": "Disorders",
       "status": "no_match",
-      "article": "",
-      "quote": "",
+      "article": "Platelet",
+      "quote": "thrombocytopenia meaning low platelets).",
       "searched": "Thrombocytopenia"
     },
     {

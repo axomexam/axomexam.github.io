@@ -28,11 +28,26 @@
     "Visceral leishmaniasis",
     "Thiamine deficiency",
     "Pellagra",
-    "Pernicious anemia"
+    "Pernicious anemia",
+    "Non-communicable disease",
+    "Epidemic",
+    "Disease vector",
+    "Chickenpox",
+    "Whooping cough",
+    "Dermatophytosis",
+    "Hypertension",
+    "Asthma",
+    "Myocardial infarction",
+    "Stroke",
+    "Alzheimer's disease",
+    "BCG vaccine",
+    "Smallpox",
+    "Kwashiorkor",
+    "Marasmus"
   ],
   "items": 66,
-  "confirmed": 49,
-  "no_match": 17,
+  "confirmed": 52,
+  "no_match": 14,
   "rows": [
     {
       "item": "Communicable | Spread from one person to another: malaria, TB, cholera, measles.",
@@ -263,10 +278,11 @@
       "item": "Chickenpox | Varicella-zoster virus | Air and direct contact.",
       "kind": "row",
       "section": "Diseases and Their Germs",
-      "status": "no_match",
-      "article": "Disease",
-      "quote": "For example, varicella zoster virus causes chickenpox in the acute phase; after recovery from chickenpox, the virus may remain dormant in nerve cells for many years, and later cause herpes zoster (shingles).",
-      "searched": "Chickenpox, Varicella-zoster"
+      "status": "confirmed",
+      "article": "Chickenpox",
+      "quote": "== See also == Measles Smallpox Monkey Pox   == References ==   == External links ==  Prevention of Varicella: Recommendations of the Advisory Committee on Immunization Practices (ACIP), 1996 Antiviral therapy of varicella-zoster virus infections, 2007 Epidemiology and Prevention of Vaccine-Preventa",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "COVID-19 | SARS-CoV-2 | Droplets and aerosol.",
@@ -283,9 +299,10 @@
       "kind": "row",
       "section": "Diseases and Their Germs",
       "status": "confirmed",
-      "article": "Disease",
-      "quote": "In epidemiology and actuarial science, the term morbidity (also morbidity rate or morbidity frequency) can refer to either the incidence rate, the prevalence of a disease or medical condition, or the percentage of people who experience a given condition within a given timeframe (e.g., 20% of people ",
-      "searched": ""
+      "article": "Smallpox",
+      "quote": "== Signs and symptoms ==  The initial symptoms were similar to other viral diseases that are still extant, such as influenza and the common cold: fever of at least 38.3 °C (101 °F), muscle pain, malaise, headache and fatigue.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Diphtheria | Corynebacterium diphtheriae | Droplets.",
@@ -301,10 +318,11 @@
       "item": "Whooping cough | Bordetella pertussis | Droplets.",
       "kind": "row",
       "section": "Diseases and Their Germs",
-      "status": "no_match",
-      "article": "Tuberculosis",
-      "quote": "=== Spread === Tuberculosis spreads through the air when people with active pulmonary TB cough, sneeze, speak, or sing, releasing tiny airborne droplets containing the bacteria.",
-      "searched": "Bordetella, Droplets, Whooping"
+      "status": "confirmed",
+      "article": "Whooping cough",
+      "quote": "Whooping cough ( or ), also known as pertussis or the 100-day cough, is a highly contagious, vaccine-preventable bacterial disease caused by the bacterium Bordetella pertussis.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Tetanus | Clostridium tetani | Spores in soil entering a wound.",
@@ -360,10 +378,11 @@
       "item": "Ringworm | A fungus, not a worm | Skin contact and shared cloth.",
       "kind": "row",
       "section": "Diseases and Their Germs",
-      "status": "no_match",
-      "article": "Disease vector",
-      "quote": "These snails release the larval form of these worms into water, which are then able to penetrate the skin of humans that have contact with this water.",
-      "searched": "Ringworm, Skin"
+      "status": "confirmed",
+      "article": "Dermatophytosis",
+      "quote": "Dermatophytosis, also known as tinea and ringworm, is a fungal infection of the skin (a dermatomycosis), that may affect skin, hair, and nails.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Scurvy | Vitamin C | Bleeding gums and slow-healing wounds.",
@@ -458,9 +477,10 @@
       "kind": "row",
       "section": "Deficiency Diseases",
       "status": "confirmed",
-      "article": "Malnutrition",
-      "quote": "== Type ==   === Undernutrition ===  Undernutrition can occur either due to protein-energy wasting or as a result of micronutrient deficiencies.",
-      "searched": ""
+      "article": "Marasmus",
+      "quote": "Protein wasting in kwashiorkor generally leads to edema and ascites, while muscular wasting and loss of subcutaneous fat are the main clinical signs of marasmus, which makes the ribs and joints protrude.",
+      "searched": "",
+      "via": "second article"
     },
     {
       "item": "Pernicious anaemia | Vitamin B12 | Nerve damage along with the anaemia.",
