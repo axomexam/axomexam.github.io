@@ -1,0 +1,49 @@
+{
+ "batch": 902,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/input-output-machine/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the input-output bank against an explicit machine spec in audit/io_machine.py: each row carries its input and its two steps, and the answer is executed from them.",
+ "summary": {
+  "scanned": 56,
+  "confirmed_on_article": 56,
+  "no_article_found": 0,
+  "explanations_rebuilt": 56,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 14,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 56,
+  "explanation_rewrites": 56,
+  "total_corrections": 70,
+  "already_correct": 56,
+  "gate": "audit_file PASS 56/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A14 B14 C14 D14, longest run 4",
+  "removal": "56->56 questions, no question removed",
+  "answer_types": "numbers, four per row",
+  "verifier": "audit/io_machine.py: 56 of 56 answers executed from the spec"
+ },
+ "defects": [
+  {
+   "type": "degenerate_task",
+   "rows": 14,
+   "detail": "the \"replace each number by its square, which is now the largest\" rows were answered by the largest input, because squaring keeps the order of positive numbers, so the key stood in the stem; those rows now square and then sort, and the question asks for the square itself"
+  },
+  {
+   "type": "templated_bank",
+   "rows": 52,
+   "detail": "only four tasks ran through all 56 rows, fourteen times each; the bank now rotates eight two-step tasks with their own inputs, from sort-and-add to digit-sum-and-difference"
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 4,
+   "detail": "four sentences covered the whole file, each ten to twenty words and each restating the key without running the steps"
+  }
+ ],
+ "notes": [
+  "An input-output row must have a second step that changes the numbers asked about; otherwise the question is about the input and the row tests nothing.",
+  "Squaring preserves order for positive numbers, so \"which is now the largest\" after squaring is the largest input — a task that cannot fail.",
+  "Digit sums and digit reversals can collide, so the option list is de-duplicated after the answer is placed."
+ ],
+ "final_state": "56 rows over eight two-step tasks, every answer executed from the spec, a sentence of at least 64 words in English and 57 in Assamese"
+}

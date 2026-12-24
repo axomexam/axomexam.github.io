@@ -1,0 +1,59 @@
+{
+ "batch": 906,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/ranking-order/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the ranking and order bank. Built audit/ranking.py, which recomputes each count from the numbers printed, checks every ordinal, and closes the \"who is tallest\" chains so the extreme can only be named when the comparisons decide it.",
+ "summary": {
+  "scanned": 56,
+  "confirmed_on_article": 56,
+  "no_article_found": 0,
+  "explanations_rebuilt": 56,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 10,
+  "structural_fixes": 7,
+  "explanation_rewrites": 56,
+  "total_corrections": 73,
+  "already_correct": 39,
+  "gate": "audit_file PASS 56/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A14 B14 C14 D14, longest run 4",
+  "removal": "56->56 questions, no question removed",
+  "answer_types": "counts and names, four per row",
+  "verifier": "audit/ranking.py: 56 of 56 counts recomputed"
+ },
+ "defects": [
+  {
+   "type": "wrong_key",
+   "rows": 10,
+   "detail": "ten rows counted a rank from top and bottom as top + bottom + 1 instead of top + bottom − 1: a student 12th from the top and 18th from the bottom is counted in both ranks, so the class holds 29, not 31. Every one of the ten was two too high"
+  },
+  {
+   "type": "ordinal_typo",
+   "rows": 6,
+   "detail": "six sentences said \"3th\", \"2th\", \"22th\" or \"33th\" where the ordinal is 3rd, 2nd, 22nd and 33rd"
+  },
+  {
+   "type": "truncated_stem",
+   "rows": 1,
+   "detail": "one stem stopped mid-sentence at \"if the order from shortest\" and never named the order it asked about, so the row could not be answered"
+  },
+  {
+   "type": "templated_bank",
+   "rows": 24,
+   "detail": "three templates ran twelve times each with only the numbers changed; two shapes are added — persons between places taken from opposite ends, and a rank counted from top and bottom"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 56,
+   "detail": "every sentence was one line, \"Total = 7 + 5 − 1 = 11\", with no reason for the minus one"
+  }
+ ],
+ "notes": [
+  "A rank counted from both ends counts the person twice, so the total is top + bottom − 1. Adding one instead of taking one away is the commonest error in this bank and it is off by exactly two.",
+  "Places taken from opposite ends need no correction: total − left − right is already the count between them, because neither end is counted twice.",
+  "The answer to a \"who is taller\" chain is a name that must appear in the stem, so crosscheck rule A is skipped for who-questions built on a comparison."
+ ],
+ "final_state": "56 rows over six counting shapes, every count recomputed, every ordinal correct, a sentence of at least 38 words in English and 40 in Assamese"
+}

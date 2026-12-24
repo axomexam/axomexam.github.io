@@ -1,0 +1,54 @@
+{
+ "batch": 901,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/direction-distance/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the direction and distance bank. Built audit/direction.py, a walker that reads the legs and turns out of each sentence in order and then answers whichever of facing, distance or direction the question asks for.",
+ "summary": {
+  "scanned": 58,
+  "confirmed_on_article": 58,
+  "no_article_found": 0,
+  "explanations_rebuilt": 58,
+  "duplicate_facts_repaired": 14,
+  "crosscheck_fixed": 1,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 49,
+  "explanation_rewrites": 58,
+  "total_corrections": 107,
+  "already_correct": 58,
+  "gate": "audit_file PASS 58/0",
+  "crosscheck": "A4 (the answer direction is a word the route must use) C0 E0 F0 G0",
+  "positions": "PASS - A15 B15 C14 D14, longest run 4",
+  "removal": "58->58 questions, no question removed",
+  "answer_types": "directions and distances, four per row",
+  "verifier": "audit/direction.py: 58 of 58 answers walked out"
+ },
+ "defects": [
+  {
+   "type": "duplicate_route",
+   "rows": 14,
+   "detail": "fourteen hypotenuse rows repeated a route already in the bank — the same two legs mirrored or merely reworded, with the same answer — and the south-then-left row repeated the walk-south-turn-left fact of row 1; each now has its own Pythagorean pair, from 16-30-34 up to 48-64-80"
+  },
+  {
+   "type": "garbled_option",
+   "rows": 1,
+   "detail": "row 26 carried the option \"5 kT\" beside the answer \"5 km\""
+  },
+  {
+   "type": "untranslated_option",
+   "rows": 35,
+   "detail": "every distance option was left as \"10 km\" in the Assamese field; they now read \"10 কিমি\""
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 13,
+   "detail": "twenty-six sentences were the identical line \"The displacement is the hypotenuse of X and Y, which is Z km\", and all 58 were ten to fifteen words"
+  }
+ ],
+ "notes": [
+  "A direction row is a walk: legs move the position, turns move the facing, and the question chooses which of the two to report. Reading only the legs loses every row that turns.",
+  "A right turn is a quarter turn clockwise and a left turn a quarter turn anticlockwise, so the same letter pair can be reached from different starts; that is not a duplicate until the legs match too.",
+  "A row that ends where it began cannot ask which direction the finish lies in — it can only ask how far, which is zero."
+ ],
+ "final_state": "58 rows, every answer walked out, no repeated route, options translated, a sentence of at least 61 words in English and 43 in Assamese"
+}

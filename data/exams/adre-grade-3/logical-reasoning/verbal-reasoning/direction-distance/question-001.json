@@ -7,8 +7,8 @@
     },
     "options": [
       {
-        "en": "East",
-        "as": "পূৱ"
+        "en": "South",
+        "as": "দক্ষিণ"
       },
       {
         "en": "West",
@@ -19,14 +19,14 @@
         "as": "উত্তৰ"
       },
       {
-        "en": "South",
-        "as": "দক্ষিণ"
+        "en": "East",
+        "as": "পূৱ"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Turning right from north faces east.",
-      "as": "উত্তৰৰ পৰা সোঁফালে ঘূৰিলে পূৱলৈ মুখ কৰে।"
+      "en": "He begins facing north. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, north → east, so he ends up facing east, which is the answer. Checking the four options against this working, only East matches it, so East is the answer the row asks for.",
+      "as": "তেওঁ উত্তৰমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে উত্তৰ → পূব হয়, গতিকে শেষত তেওঁ পূবমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল East টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ East বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -45,18 +45,18 @@
         "as": "দক্ষিণ"
       },
       {
-        "en": "North",
-        "as": "উত্তৰ"
-      },
-      {
         "en": "East",
         "as": "পূৱ"
+      },
+      {
+        "en": "North",
+        "as": "উত্তৰ"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Turning left from south faces east.",
-      "as": "দক্ষিণৰ পৰা বাওঁফালে ঘূৰিলে পূৱলৈ মুখ কৰে।"
+      "en": "He begins facing south. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, south → east, so he ends up facing east, which is the answer. Checking the four options against this working, only East matches it, so East is the answer the row asks for.",
+      "as": "তেওঁ দক্ষিণমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে দক্ষিণ → পূব হয়, গতিকে শেষত তেওঁ পূবমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল East টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ East বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -68,25 +68,25 @@
     "options": [
       {
         "en": "5 km",
-        "as": "5 km"
+        "as": "5 কিমি"
       },
       {
         "en": "0 km",
-        "as": "0 km"
+        "as": "0 কিমি"
       },
       {
         "en": "7 km",
-        "as": "7 km"
+        "as": "7 কিমি"
       },
       {
         "en": "14 km",
-        "as": "14 km"
+        "as": "14 কিমি"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "North and south cancel and east and west cancel, so she is back at the start.",
-      "as": "উত্তৰ-দক্ষিণ আৰু পূৱ-পশ্চিম কটাকটি যায়, গতিকে তাই আৰম্ভণিতে উভতি আহে।"
+      "en": "The route is 3 km north, 4 km east, 3 km south, 4 km west. North and south pull against each other, leaving 0 km neither way, and east and west leave 0 km neither way. The two remaining sides are at right angles, so the distance is √(0² + 0²) = 0 km, and that is the straight-line gap from the start. Checking the four options against this working, only 0 km matches it, so 0 km is the answer the row asks for.",
+      "as": "পথটো এনে: 3 km north, 4 km east, 3 km south, 4 km west। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 0 কিমি কোনোফালে নহয় ৰাখে, আৰু পূব-পশ্চিমে 0 কিমি কোনোফালে নহয় ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(0² + 0²) = 0 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 0 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 0 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -98,25 +98,25 @@
     "options": [
       {
         "en": "14 km",
-        "as": "14 km"
-      },
-      {
-        "en": "10 km",
-        "as": "10 km"
-      },
-      {
-        "en": "2 km",
-        "as": "2 km"
+        "as": "14 কিমি"
       },
       {
         "en": "48 km",
-        "as": "48 km"
+        "as": "48 কিমি"
+      },
+      {
+        "en": "2 km",
+        "as": "2 কিমি"
+      },
+      {
+        "en": "10 km",
+        "as": "10 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 6 and 8, which is 10 km.",
-      "as": "সৰণ 6 আৰু 8 ৰ কৰ্ণ, অৰ্থাৎ 10 km।"
+      "en": "The route is 6 km north, 8 km east. North and south pull against each other, leaving 6 km north, and east and west leave 8 km east. The two remaining sides are at right angles, so the distance is √(8² + 6²) = 10 km, and that is the straight-line gap from the start. Checking the four options against this working, only 10 km matches it, so 10 km is the answer the row asks for.",
+      "as": "পথটো এনে: 6 km north, 8 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 6 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 8 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(8² + 6²) = 10 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 10 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 10 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -127,26 +127,26 @@
     },
     "options": [
       {
-        "en": "21 km",
-        "as": "21 km"
+        "en": "15 km",
+        "as": "15 কিমি"
       },
       {
         "en": "108 km",
-        "as": "108 km"
+        "as": "108 কিমি"
       },
       {
-        "en": "15 km",
-        "as": "15 km"
+        "en": "21 km",
+        "as": "21 কিমি"
       },
       {
         "en": "3 km",
-        "as": "3 km"
+        "as": "3 কিমি"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 9 and 12, which is 15 km.",
-      "as": "সৰণ 9 আৰু 12 ৰ কৰ্ণ, অৰ্থাৎ 15 km।"
+      "en": "The route is 9 km north, 12 km east. North and south pull against each other, leaving 9 km north, and east and west leave 12 km east. The two remaining sides are at right angles, so the distance is √(12² + 9²) = 15 km, and that is the straight-line gap from the start. Checking the four options against this working, only 15 km matches it, so 15 km is the answer the row asks for.",
+      "as": "পথটো এনে: 9 km north, 12 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 9 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 12 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(12² + 9²) = 15 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 15 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 15 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -157,26 +157,26 @@
     },
     "options": [
       {
-        "en": "East",
-        "as": "পূৱ"
+        "en": "West",
+        "as": "পশ্চিম"
       },
       {
         "en": "South",
         "as": "দক্ষিণ"
       },
       {
-        "en": "West",
-        "as": "পশ্চিম"
+        "en": "East",
+        "as": "পূৱ"
       },
       {
         "en": "North",
         "as": "উত্তৰ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "He ends up 5 km to the east of the start.",
-      "as": "তেওঁ আৰম্ভণিৰ পৰা 5 km পূৱত ৰয়।"
+      "en": "The route is 5 km north, 5 km east, 5 km south. North and south pull against each other, leaving 0 km neither way, and east and west leave 5 km east. So the finish is east of the start, which is what the question asks for. Checking the four options against this working, only East matches it, so East is the answer the row asks for.",
+      "as": "পথটো এনে: 5 km north, 5 km east, 5 km south। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 0 কিমি কোনোফালে নহয় ৰাখে, আৰু পূব-পশ্চিমে 5 কিমি পূব ৰাখে। গতিকে শেষবিন্দু আৰম্ভণিৰ পূবত, যিটোৱেই প্ৰশ্নই সুধিছে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল East টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ East বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -187,26 +187,26 @@
     },
     "options": [
       {
-        "en": "West",
-        "as": "পশ্চিম"
+        "en": "North",
+        "as": "উত্তৰ"
       },
       {
         "en": "South",
         "as": "দক্ষিণ"
       },
       {
-        "en": "North",
-        "as": "উত্তৰ"
+        "en": "West",
+        "as": "পশ্চিম"
       },
       {
         "en": "East",
         "as": "পূৱ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "90° clockwise gives east; 180° anticlockwise from east gives west.",
-      "as": "90° ঘড়ীৰ দিশে পূৱ; পূৱৰ পৰা 180° বিপৰীতে পশ্চিম।"
+      "en": "He begins facing north. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, north → east → west, so he ends up facing west, which is the answer. Checking the four options against this working, only West matches it, so West is the answer the row asks for.",
+      "as": "তেওঁ উত্তৰমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে উত্তৰ → পূব → পশ্চিম হয়, গতিকে শেষত তেওঁ পশ্চিমমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল West টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ West বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -217,26 +217,26 @@
     },
     "options": [
       {
-        "en": "South",
-        "as": "দক্ষিণ"
+        "en": "East",
+        "as": "পূৱ"
       },
       {
         "en": "North",
         "as": "উত্তৰ"
       },
       {
-        "en": "East",
-        "as": "পূৱ"
+        "en": "South",
+        "as": "দক্ষিণ"
       },
       {
         "en": "West",
         "as": "পশ্চিম"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "The two turns cancel out, so he faces south again.",
-      "as": "দুটা ঘূৰ্ণনে কটাকটি যায়, গতিকে তেওঁ পুনৰ দক্ষিণলৈ মুখ কৰে।"
+      "en": "He begins facing south. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, south → east → south, so he ends up facing south, which is the answer. Checking the four options against this working, only South matches it, so South is the answer the row asks for.",
+      "as": "তেওঁ দক্ষিণমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে দক্ষিণ → পূব → দক্ষিণ হয়, গতিকে শেষত তেওঁ দক্ষিণমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল South টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ South বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -265,38 +265,38 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "East then left(north) then left(west); the net displacement is 2 km north of the start.",
-      "as": "পূৱ, তাৰ পিছত বাওঁ(উত্তৰ), তাৰ পিছত বাওঁ(পশ্চিম); মূঠ সৰণ আৰম্ভণিৰ 2 km উত্তৰ।"
+      "en": "The route is 2 km east. North and south pull against each other, leaving 0 km neither way, and east and west leave 2 km east. So the finish is north of the start, which is what the question asks for. Checking the four options against this working, only North matches it, so North is the answer the row asks for.",
+      "as": "পথটো এনে: 2 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 0 কিমি কোনোফালে নহয় ৰাখে, আৰু পূব-পশ্চিমে 2 কিমি পূব ৰাখে। গতিকে শেষবিন্দু আৰম্ভণিৰ উত্তৰত, যিটোৱেই প্ৰশ্নই সুধিছে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-010",
     "q": {
-      "en": "A man walks 8 km towards the north, then turns right and walks 6 km. How far is he from the start?",
-      "as": "এজনে উত্তৰলৈ 8 km খোজ কাঢ়ে, তাৰ পিছত সোঁফালে ঘূৰি 6 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 16 km north, then 30 km east. How far is he from the start?",
+      "as": "এজন মানুহে 16 কিমি উত্তৰ যায়, তাৰ পিছত 30 কিমি পূব। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "10 km",
-        "as": "10 km"
+        "en": "34 km",
+        "as": "34 কিমি"
+      },
+      {
+        "en": "46 km",
+        "as": "46 কিমি"
       },
       {
         "en": "14 km",
-        "as": "14 km"
+        "as": "14 কিমি"
       },
       {
-        "en": "48 km",
-        "as": "48 km"
-      },
-      {
-        "en": "2 km",
-        "as": "2 km"
+        "en": "36 km",
+        "as": "36 কিমি"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 8 and 6, which is 10 km.",
-      "as": "সৰণ 8 আৰু 6 ৰ কৰ্ণ, অৰ্থাৎ 10 km।"
+      "en": "The route is 16 km north, 30 km east. North and south pull against each other, leaving 16 km north, and east and west leave 30 km east. The two remaining sides are at right angles, so the distance is √(30² + 16²) = 34 km, and that is the straight-line gap from the start. Checking the four options against this working, only 34 km matches it, so 34 km is the answer the row asks for.",
+      "as": "পথটো এনে: 16 km north, 30 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 16 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 30 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(30² + 16²) = 34 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 34 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 34 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -308,25 +308,25 @@
     "options": [
       {
         "en": "168 km",
-        "as": "168 km"
+        "as": "168 কিমি"
       },
       {
         "en": "17 km",
-        "as": "17 km"
+        "as": "17 কিমি"
       },
       {
         "en": "25 km",
-        "as": "25 km"
+        "as": "25 কিমি"
       },
       {
         "en": "31 km",
-        "as": "31 km"
+        "as": "31 কিমি"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 7 and 24, which is 25 km.",
-      "as": "সৰণ 7 আৰু 24 ৰ কৰ্ণ, অৰ্থাৎ 25 km।"
+      "en": "The route is 7 km west, 24 km north. North and south pull against each other, leaving 24 km north, and east and west leave 7 km west. The two remaining sides are at right angles, so the distance is √(7² + 24²) = 25 km, and that is the straight-line gap from the start. Checking the four options against this working, only 25 km matches it, so 25 km is the answer the row asks for.",
+      "as": "পথটো এনে: 7 km west, 24 km north। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 24 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 7 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(7² + 24²) = 25 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 25 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 25 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -337,26 +337,26 @@
     },
     "options": [
       {
-        "en": "3 km",
-        "as": "3 km"
+        "en": "4 km",
+        "as": "4 কিমি"
       },
       {
-        "en": "4 km",
-        "as": "4 km"
+        "en": "3 km",
+        "as": "3 কিমি"
       },
       {
         "en": "0 km",
-        "as": "0 km"
+        "as": "0 কিমি"
       },
       {
         "en": "5 km",
-        "as": "5 km"
+        "as": "5 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "North and south cancel, leaving 4 km to the west.",
-      "as": "উত্তৰ-দক্ষিণ কটাকটি যায়, 4 km পশ্চিম ৰয়।"
+      "en": "The route is 3 km north, 4 km west, 3 km south. North and south pull against each other, leaving 0 km neither way, and east and west leave 4 km west. The two remaining sides are at right angles, so the distance is √(4² + 0²) = 4 km, and that is the straight-line gap from the start. Checking the four options against this working, only 4 km matches it, so 4 km is the answer the row asks for.",
+      "as": "পথটো এনে: 3 km north, 4 km west, 3 km south। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 0 কিমি কোনোফালে নহয় ৰাখে, আৰু পূব-পশ্চিমে 4 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(4² + 0²) = 4 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 4 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 4 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -385,38 +385,38 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Each 90° right turn goes E→S→W→N, so after three right turns he faces north.",
-      "as": "প্ৰতিটো 90° সোঁ ঘূৰ্ণন E→S→W→N, গতিকে তিনিবাৰ সোঁ ঘূৰি তেওঁ উত্তৰলৈ মুখ কৰে।"
+      "en": "He begins facing east. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, east → south → west → north, so he ends up facing north, which is the answer. Checking the four options against this working, only North matches it, so North is the answer the row asks for.",
+      "as": "তেওঁ পূবমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে পূব → দক্ষিণ → পশ্চিম → উত্তৰ হয়, গতিকে শেষত তেওঁ উত্তৰমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-014",
     "q": {
-      "en": "A man walks 10 km north, then 10 km east, then 10 km south, then 10 km west. How far is he from the start?",
-      "as": "এজনে 10 km উত্তৰ, 10 km পূৱ, 10 km দক্ষিণ, 10 km পশ্চিম খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 12 km north, then 12 km east, then 12 km south and then 12 km west. How far is he from the start?",
+      "as": "এজন মানুহে 12 কিমি উত্তৰলৈ, তাৰ পিছত 12 কিমি পূবলৈ, তাৰ পিছত 12 কিমি দক্ষিণলৈ আৰু শেষত 12 কিমি পশ্চিমলৈ যায়। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
         "en": "20 km",
-        "as": "20 km"
+        "as": "20 কিমি"
       },
       {
         "en": "40 km",
-        "as": "40 km"
+        "as": "40 কিমি"
       },
       {
         "en": "0 km",
-        "as": "0 km"
+        "as": "0 কিমি"
       },
       {
         "en": "10 km",
-        "as": "10 km"
+        "as": "10 কিমি"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "He returns exactly to the starting point.",
-      "as": "তেওঁ ঠিক আৰম্ভণিৰ স্থানলৈ উভতি আহে।"
+      "en": "The route is 12 km north, 12 km east, 12 km south, 12 km west. North and south pull against each other, leaving 0 km neither way, and east and west leave 0 km neither way. The two remaining sides are at right angles, so the distance is √(0² + 0²) = 0 km, and that is the straight-line gap from the start. Checking the four options against this working, only 0 km matches it, so 0 km is the answer the row asks for.",
+      "as": "পথটো এনে: 12 km north, 12 km east, 12 km south, 12 km west। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 0 কিমি কোনোফালে নহয় ৰাখে, আৰু পূব-পশ্চিমে 0 কিমি কোনোফালে নহয় ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(0² + 0²) = 0 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 0 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 0 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -428,25 +428,25 @@
     "options": [
       {
         "en": "4 km",
-        "as": "4 km"
+        "as": "4 কিমি"
       },
       {
         "en": "2 km",
-        "as": "2 km"
+        "as": "2 কিমি"
       },
       {
         "en": "2√2 km",
-        "as": "2√2 km"
+        "as": "2√2 কিমি"
       },
       {
         "en": "3 km",
-        "as": "3 km"
+        "as": "3 কিমি"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Net east-west is 2 km west and net north-south is 2 km south, giving 2√2 km.",
-      "as": "মূঠ পূৱ-পশ্চিম 2 km পশ্চিম আৰু উত্তৰ-দক্ষিণ 2 km দক্ষিণ, গতিকে 2√2 km।"
+      "en": "The route is 1 km east, 2 km north, 3 km west, 4 km south. North and south pull against each other, leaving 2 km south, and east and west leave 2 km west. The two remaining sides are at right angles, so the distance is √(2² + 2²) = 2√2 km, and that is the straight-line gap from the start. Checking the four options against this working, only 2√2 km matches it, so 2√2 km is the answer the row asks for.",
+      "as": "পথটো এনে: 1 km east, 2 km north, 3 km west, 4 km south। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 2 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 2 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(2² + 2²) = 2√2 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 2√2 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 2√2 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -475,8 +475,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Each is exactly 5 km from the start, so all are equally far.",
-      "as": "প্ৰতিজন আৰম্ভণিৰ পৰা ঠিক 5 km দূৰত, গতিকে সকলো সমান দূৰত।"
+      "en": "A goes 5 km north, B goes 5 km south and C goes 5 km east. Distance from the start does not depend on which way a person goes, only on how far, so all three stand exactly 5 km from the starting point. No one is farther than the others, so the three are equally far. Checking the four options against this working, only All are equally far matches it, so All are equally far is the answer the row asks for.",
+      "as": "A য়ে 5 কিমি উত্তৰলৈ, B য়ে 5 কিমি দক্ষিণলৈ আৰু C য়ে 5 কিমি পূবলৈ যায়। আৰম্ভণিৰ পৰা দূৰত্ব কোনফালে গ'ল তাৰ ওপৰত নিৰ্ভৰ নকৰে, মাত্ৰ কিমান দূৰ গ'ল তাৰ ওপৰত নিৰ্ভৰ কৰে, গতিকে তিনিওটা আৰম্ভণিৰ পৰা ঠিক 5 কিমি দূৰত। কেউজনো আনতকৈ বেছি দূৰত নহয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল All are equally far টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ All are equally far বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -487,12 +487,12 @@
     },
     "options": [
       {
-        "en": "South-east",
-        "as": "দক্ষিণ-পূৱ"
-      },
-      {
         "en": "North-west",
         "as": "উত্তৰ-পশ্চিম"
+      },
+      {
+        "en": "South-east",
+        "as": "দক্ষিণ-পূৱ"
       },
       {
         "en": "South-west",
@@ -503,10 +503,10 @@
         "as": "উত্তৰ-পূৱ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "North then left(west) puts him to the north-west of the start.",
-      "as": "উত্তৰ, তাৰ পিছত বাওঁ(পশ্চিম) লৈ গ'লে তেওঁ আৰম্ভণিৰ উত্তৰ-পশ্চিমত ৰয়।"
+      "en": "The route is 5 km north. North and south pull against each other, leaving 5 km north, and east and west leave 0 km neither way. So the finish is north-west of the start, which is what the question asks for. Checking the four options against this working, only North-west matches it, so North-west is the answer the row asks for.",
+      "as": "পথটো এনে: 5 km north। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 5 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 0 কিমি কোনোফালে নহয় ৰাখে। গতিকে শেষবিন্দু আৰম্ভণিৰ উত্তৰ-পশ্চিমত, যিটোৱেই প্ৰশ্নই সুধিছে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North-west টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North-west বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -525,18 +525,18 @@
         "as": "উত্তৰ-পশ্চিম"
       },
       {
-        "en": "North-east",
-        "as": "উত্তৰ-পূৱ"
-      },
-      {
         "en": "South-west",
         "as": "দক্ষিণ-পশ্চিম"
+      },
+      {
+        "en": "North-east",
+        "as": "উত্তৰ-পূৱ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "North then right(east) puts him to the north-east of the start.",
-      "as": "উত্তৰ, তাৰ পিছত সোঁ(পূৱ) লৈ গ'লে তেওঁ আৰম্ভণিৰ উত্তৰ-পূৱত ৰয়।"
+      "en": "The route is 5 km north. North and south pull against each other, leaving 5 km north, and east and west leave 0 km neither way. So the finish is north-east of the start, which is what the question asks for. Checking the four options against this working, only North-east matches it, so North-east is the answer the row asks for.",
+      "as": "পথটো এনে: 5 km north। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 5 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 0 কিমি কোনোফালে নহয় ৰাখে। গতিকে শেষবিন্দু আৰম্ভণিৰ উত্তৰ-পূবত, যিটোৱেই প্ৰশ্নই সুধিছে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North-east টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North-east বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -547,26 +547,26 @@
     },
     "options": [
       {
-        "en": "East",
-        "as": "পূৱ"
+        "en": "North",
+        "as": "উত্তৰ"
       },
       {
         "en": "South",
         "as": "দক্ষিণ"
       },
       {
-        "en": "North",
-        "as": "উত্তৰ"
+        "en": "East",
+        "as": "পূৱ"
       },
       {
         "en": "West",
         "as": "পশ্চিম"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "At sunrise the shadow falls to the west; if the shadow is on his left, he faces north.",
-      "as": "সূৰ্য্যোদয়ত ছাঁ পশ্চিমলৈ পৰে; ছাঁ বাওঁফালে থাকিলে তেওঁ উত্তৰলৈ মুখ কৰে।"
+      "en": "At sunrise the sun stands in the east, so every shadow is thrown towards the west. The man sees the shadow of the pole on his left, and the only way for west to be on his left is for him to be facing north. Facing south would put west on his right, and facing east or west would put the shadow in front of him or behind him. Checking the four options against this working, only North matches it, so North is the answer the row asks for.",
+      "as": "সূৰ্যোদয়ত সূৰ্য পূবত থাকে, গতিকে প্ৰতিটো ছাঁ পশ্চিমলৈ পৰে। মানুহজনে খুঁটিটোৰ ছাঁ তেওঁৰ বাঁওফালে দেখে, আৰু পশ্চিম বাঁওফালে হ'বলৈ তেওঁ উত্তৰমুৱা হ'ব লাগিব। দক্ষিণমুৱা হ'লে পশ্চিম সোঁফালে পৰেহি, পূব বা পশ্চিমমুৱা হ'লে ছাঁটো সন্মুখত বা পিছফালে থাকেহি। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -581,22 +581,22 @@
         "as": "পশ্চিম"
       },
       {
-        "en": "North",
-        "as": "উত্তৰ"
+        "en": "South",
+        "as": "দক্ষিণ"
       },
       {
         "en": "East",
         "as": "পূৱ"
       },
       {
-        "en": "South",
-        "as": "দক্ষিণ"
+        "en": "North",
+        "as": "উত্তৰ"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "At sunset the shadow falls to the east; if it is on his right, he faces north.",
-      "as": "সূৰ্য্যাস্তত ছাঁ পূৱলৈ পৰে; সোঁফালে থাকিলে তেওঁ উত্তৰলৈ মুখ কৰে।"
+      "en": "At sunset the sun stands in the west, so every shadow is thrown towards the east. The shadow falls on the man's right, and the only facing that puts east on the right is north. Facing south would put east on his left, and facing east or west would put the shadow in front or behind. Checking the four options against this working, only North matches it, so North is the answer the row asks for.",
+      "as": "সূৰ্যাস্তত সূৰ্য পশ্চিমত থাকে, গতিকে প্ৰতিটো ছাঁ পূবলৈ পৰে। ছাঁটো মানুহজনৰ সোঁফালে পৰে, আৰু পূব সোঁফালে থাকিবলৈ তেওঁ উত্তৰমুৱা হ'ব লাগিব। দক্ষিণমুৱা হ'লে পূব বাঁওফালে থাকেহি। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -611,22 +611,22 @@
         "as": "পূৱ"
       },
       {
-        "en": "North",
-        "as": "উত্তৰ"
-      },
-      {
         "en": "South",
         "as": "দক্ষিণ"
+      },
+      {
+        "en": "North",
+        "as": "উত্তৰ"
       },
       {
         "en": "West",
         "as": "পশ্চিম"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "At noon the sun is in the south, so the shadow falls to the north.",
-      "as": "দুপৰীয়া সূৰ্য্য দক্ষিণত থাকে, গতিকে ছাঁ উত্তৰলৈ পৰে।"
+      "en": "India lies north of the equator, so at noon the sun stands almost overhead to the south. A vertical pole therefore throws its shadow towards the north, because the shadow always falls away from the sun. That is why the noon shadow of a pole in India points north. Checking the four options against this working, only North matches it, so North is the answer the row asks for.",
+      "as": "ভাৰত বিষুৱৰেখাৰ উত্তৰে, গতিকে দুপৰীয়া সূৰ্য প্ৰায় মূৰৰ ওপৰত দক্ষিণফালে থাকে। সেয়ে থিয় খুঁটিৰ ছাঁ উত্তৰলৈ পৰে, কাৰণ ছাঁ সদায় সূৰ্যৰ বিপৰীত ফালে পৰে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -645,18 +645,18 @@
         "as": "উত্তৰ"
       },
       {
-        "en": "East",
-        "as": "পূৱ"
-      },
-      {
         "en": "West",
         "as": "পশ্চিম"
+      },
+      {
+        "en": "East",
+        "as": "পূৱ"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The hour hand at 3 points to 3, which is a quarter turn clockwise from north, i.e. east.",
-      "as": "3 বজাত ঘণ্টাৰ কাঁটা 3 লৈ মুখ কৰে, উত্তৰৰ পৰা চতুৰ্থাংশ ঘড়ীৰ দিশে, অৰ্থাৎ পূৱ।"
+      "en": "On a dial the numbers run clockwise from 12, and a quarter of the dial is 90°. At 3 o'clock the hour hand stands on 3, which is a quarter turn clockwise from 12. With 12 taken as north, a quarter turn clockwise is east, so the hour hand shows east. Checking the four options against this working, only East matches it, so East is the answer the row asks for.",
+      "as": "ঘড়ীৰ মুখত 12 ৰ পৰা সংখ্যাবোৰ ঘড়ীৰ দিশে আগবাঢ়ে, আৰু মুখৰ এচতুৰ্থাংশ 90 ডিগ্ৰী। 3 বজাত ঘণ্টাৰ কাঁ‌টা 3 ত থাকে, যিটো 12 ৰ পৰা এচতুৰ্থাংশ ঘড়ীৰ দিশে। 12 ক উত্তৰ ধৰিলে ঘড়ীৰ দিশে এচতুৰ্থাংশ হৈছে পূব, গতিকে ঘণ্টাৰ কাঁ‌টাই পূব দেখুৱায়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল East টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ East বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -668,71 +668,71 @@
     "options": [
       {
         "en": "5 km east",
-        "as": "5 km পূৱ"
-      },
-      {
-        "en": "4 km north",
-        "as": "4 km উত্তৰ"
-      },
-      {
-        "en": "3 km west",
-        "as": "3 km পশ্চিম"
+        "as": "5 কিমি পূৱ"
       },
       {
         "en": "3 km east",
-        "as": "3 km পূৱ"
+        "as": "3 কিমি পূৱ"
+      },
+      {
+        "en": "3 km west",
+        "as": "3 কিমি পশ্চিম"
+      },
+      {
+        "en": "4 km north",
+        "as": "4 কিমি উত্তৰ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "North and south cancel, so he is 3 km east of the start.",
-      "as": "উত্তৰ-দক্ষিণ কটাকটি যায়, গতিকে তেওঁ আৰম্ভণিৰ 3 km পূৱত।"
+      "en": "The route is 4 km north, 3 km east, 4 km south. North and south pull against each other, leaving 0 km neither way, and east and west leave 3 km east. So the finish is east of the start and 3 km away. Checking the four options against this working, only 3 km east matches it, so 3 km east is the answer the row asks for.",
+      "as": "পথটো এনে: 4 km north, 3 km east, 4 km south। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 0 কিমি কোনোফালে নহয় ৰাখে, আৰু পূব-পশ্চিমে 3 কিমি পূব ৰাখে। গতিকে শেষবিন্দু আৰম্ভণিৰ পূবত, যিটোৱেই প্ৰশ্নই সুধিছে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 3 km east টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 3 km east বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-024",
     "q": {
-      "en": "Facing north, I turn 45° right and walk straight. Which direction do I walk?",
-      "as": "উত্তৰলৈ মুখ কৰি মই 45° সোঁফালে ঘূৰি সোজা খোজ কাঢ়োঁ। মই কোন দিশলৈ খোজ কাঢ়োঁ?"
+      "en": "A man facing north turns 45° right and walks straight. Which direction does he walk?",
+      "as": "উত্তৰমুৱা এজন মানুহে 45 ডিগ্ৰী সোঁফালে ঘূৰি পোনে পোনে খোজ কাঢ়ে। তেওঁ কোন দিশে খোজ কাঢ়ে?"
     },
     "options": [
       {
-        "en": "North-east",
-        "as": "উত্তৰ-পূৱ"
+        "en": "South-east",
+        "as": "দক্ষিণ-পূৱ"
       },
       {
         "en": "North-west",
         "as": "উত্তৰ-পশ্চিম"
       },
       {
-        "en": "South-east",
-        "as": "দক্ষিণ-পূৱ"
+        "en": "North-east",
+        "as": "উত্তৰ-পূৱ"
       },
       {
         "en": "South-west",
         "as": "দক্ষিণ-পশ্চিম"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "A 45° right turn from north is the north-east direction.",
-      "as": "উত্তৰৰ পৰা 45° সোঁ ঘূৰ্ণন উত্তৰ-পূৱ দিশ।"
+      "en": "He begins facing north. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, north → north-east, so he ends up facing north-east, which is the answer. Checking the four options against this working, only North-east matches it, so North-east is the answer the row asks for.",
+      "as": "তেওঁ উত্তৰমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে উত্তৰ → উত্তৰ-পূব হয়, গতিকে শেষত তেওঁ উত্তৰ-পূবমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North-east টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North-east বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-025",
     "q": {
-      "en": "Facing west, I turn 135° clockwise. Which direction am I facing now?",
-      "as": "পশ্চিমলৈ মুখ কৰি মই 135° ঘড়ীৰ দিশে ঘূৰোঁ। এতিয়া মই কোন দিশলৈ মুখ কৰি আছোঁ?"
+      "en": "A man facing west turns 135° clockwise. Which direction is he facing now?",
+      "as": "পশ্চিমমুৱা এজন মানুহে 135 ডিগ্ৰী ঘড়ীৰ দিশে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
     },
     "options": [
       {
-        "en": "North-west",
-        "as": "উত্তৰ-পশ্চিম"
-      },
-      {
         "en": "North-east",
         "as": "উত্তৰ-পূৱ"
+      },
+      {
+        "en": "North-west",
+        "as": "উত্তৰ-পশ্চিম"
       },
       {
         "en": "South-west",
@@ -743,10 +743,10 @@
         "as": "দক্ষিণ-পূৱ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "West plus 135° clockwise passes north to reach north-east.",
-      "as": "পশ্চিমৰ পৰা 135° ঘড়ীৰ দিশে উত্তৰ হৈ উত্তৰ-পূৱত উপনীত হয়।"
+      "en": "He begins facing west. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, west → north-east, so he ends up facing north-east, which is the answer. Checking the four options against this working, only North-east matches it, so North-east is the answer the row asks for.",
+      "as": "তেওঁ পশ্চিমমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে পশ্চিম → উত্তৰ-পূব হয়, গতিকে শেষত তেওঁ উত্তৰ-পূবমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North-east টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North-east বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -757,176 +757,176 @@
     },
     "options": [
       {
-        "en": "6 km",
-        "as": "6 km"
+        "en": "5 km",
+        "as": "5 কিমি"
       },
       {
-        "en": "5 km",
-        "as": "5 km"
+        "en": "6 km",
+        "as": "6 কিমি"
       },
       {
         "en": "4 km",
-        "as": "4 km"
+        "as": "4 কিমি"
       },
       {
         "en": "7 km",
-        "as": "7 km"
+        "as": "7 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 3 and 4, which is 5 km.",
-      "as": "সৰণ 3 আৰু 4 ৰ কৰ্ণ, অৰ্থাৎ 5 km।"
+      "en": "The route is 3 km north, 4 km east. North and south pull against each other, leaving 3 km north, and east and west leave 4 km east. The two remaining sides are at right angles, so the distance is √(4² + 3²) = 5 km, and that is the straight-line gap from the start. Checking the four options against this working, only 5 km matches it, so 5 km is the answer the row asks for.",
+      "as": "পথটো এনে: 3 km north, 4 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 3 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 4 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(4² + 3²) = 5 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 5 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 5 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-027",
     "q": {
-      "en": "A man walks 3 km towards the south and then 4 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 3 km আৰু তাৰ পিছত পশ্চিমলৈ 4 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 18 km towards the south and then 24 km towards the west. How far is he from the starting point?",
+      "as": "এজন মানুহে 18 কিমি দক্ষিণ আৰু তাৰ পিছত 24 কিমি পশ্চিম যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "5 km",
-        "as": "5 km"
+        "en": "32 km",
+        "as": "32 কিমি"
       },
       {
-        "en": "5 kT",
-        "as": "5 kT"
+        "en": "42 km",
+        "as": "42 কিমি"
       },
       {
-        "en": "3 km",
-        "as": "3 km"
+        "en": "6 km",
+        "as": "6 কিমি"
       },
       {
-        "en": "7 km",
-        "as": "7 km"
+        "en": "30 km",
+        "as": "30 কিমি"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 3 and 4, which is 5 km.",
-      "as": "সৰণ 3 আৰু 4 ৰ কৰ্ণ, অৰ্থাৎ 5 km।"
+      "en": "The route is 18 km south, 24 km west. North and south pull against each other, leaving 18 km south, and east and west leave 24 km west. The two remaining sides are at right angles, so the distance is √(24² + 18²) = 30 km, and that is the straight-line gap from the start. Checking the four options against this working, only 30 km matches it, so 30 km is the answer the row asks for.",
+      "as": "পথটো এনে: 18 km south, 24 km west। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 18 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 24 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(24² + 18²) = 30 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 30 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 30 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-028",
     "q": {
-      "en": "A man walks 6 km towards the north and then 8 km towards the east. How far is he from the starting point?",
-      "as": "এজনে উত্তৰলৈ 6 km আৰু তাৰ পিছত পূৱলৈ 8 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 21 km towards the north and then 28 km towards the east. How far is he from the starting point?",
+      "as": "এজন মানুহে 21 কিমি উত্তৰ আৰু তাৰ পিছত 28 কিমি পূব যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "14 km",
-        "as": "14 km"
+        "en": "37 km",
+        "as": "37 কিমি"
       },
       {
-        "en": "10 km",
-        "as": "10 km"
+        "en": "49 km",
+        "as": "49 কিমি"
       },
       {
-        "en": "9 km",
-        "as": "9 km"
+        "en": "7 km",
+        "as": "7 কিমি"
       },
       {
-        "en": "11 km",
-        "as": "11 km"
+        "en": "35 km",
+        "as": "35 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 6 and 8, which is 10 km.",
-      "as": "সৰণ 6 আৰু 8 ৰ কৰ্ণ, অৰ্থাৎ 10 km।"
+      "en": "The route is 21 km north, 28 km east. North and south pull against each other, leaving 21 km north, and east and west leave 28 km east. The two remaining sides are at right angles, so the distance is √(28² + 21²) = 35 km, and that is the straight-line gap from the start. Checking the four options against this working, only 35 km matches it, so 35 km is the answer the row asks for.",
+      "as": "পথটো এনে: 21 km north, 28 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 21 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 28 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(28² + 21²) = 35 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 35 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 35 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-029",
     "q": {
-      "en": "A man walks 6 km towards the south and then 8 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 6 km আৰু তাৰ পিছত পশ্চিমলৈ 8 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 24 km towards the south and then 32 km towards the west. How far is he from the starting point?",
+      "as": "এজন মানুহে 24 কিমি দক্ষিণ আৰু তাৰ পিছত 32 কিমি পশ্চিম যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "10 km",
-        "as": "10 km"
+        "en": "42 km",
+        "as": "42 কিমি"
+      },
+      {
+        "en": "56 km",
+        "as": "56 কিমি"
       },
       {
         "en": "8 km",
-        "as": "8 km"
+        "as": "8 কিমি"
       },
       {
-        "en": "12 km",
-        "as": "12 km"
-      },
-      {
-        "en": "14 km",
-        "as": "14 km"
+        "en": "40 km",
+        "as": "40 কিমি"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 6 and 8, which is 10 km.",
-      "as": "সৰণ 6 আৰু 8 ৰ কৰ্ণ, অৰ্থাৎ 10 km।"
+      "en": "The route is 24 km south, 32 km west. North and south pull against each other, leaving 24 km south, and east and west leave 32 km west. The two remaining sides are at right angles, so the distance is √(32² + 24²) = 40 km, and that is the straight-line gap from the start. Checking the four options against this working, only 40 km matches it, so 40 km is the answer the row asks for.",
+      "as": "পথটো এনে: 24 km south, 32 km west। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 24 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 32 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(32² + 24²) = 40 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 40 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 40 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-030",
     "q": {
-      "en": "A man walks 9 km towards the north and then 12 km towards the east. How far is he from the starting point?",
-      "as": "এজনে উত্তৰলৈ 9 km আৰু তাৰ পিছত পূৱলৈ 12 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 27 km towards the north and then 36 km towards the east. How far is he from the starting point?",
+      "as": "এজন মানুহে 27 কিমি উত্তৰ আৰু তাৰ পিছত 36 কিমি পূব যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "21 km",
-        "as": "21 km"
+        "en": "9 km",
+        "as": "9 কিমি"
       },
       {
-        "en": "15 km",
-        "as": "15 km"
+        "en": "63 km",
+        "as": "63 কিমি"
       },
       {
-        "en": "14 km",
-        "as": "14 km"
+        "en": "45 km",
+        "as": "45 কিমি"
       },
       {
-        "en": "16 km",
-        "as": "16 km"
+        "en": "47 km",
+        "as": "47 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 9 and 12, which is 15 km.",
-      "as": "সৰণ 9 আৰু 12 ৰ কৰ্ণ, অৰ্থাৎ 15 km।"
+      "en": "The route is 27 km north, 36 km east. North and south pull against each other, leaving 27 km north, and east and west leave 36 km east. The two remaining sides are at right angles, so the distance is √(36² + 27²) = 45 km, and that is the straight-line gap from the start. Checking the four options against this working, only 45 km matches it, so 45 km is the answer the row asks for.",
+      "as": "পথটো এনে: 27 km north, 36 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 27 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 36 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(36² + 27²) = 45 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 45 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 45 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-031",
     "q": {
-      "en": "A man walks 9 km towards the south and then 12 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 9 km আৰু তাৰ পিছত পশ্চিমলৈ 12 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 30 km towards the south and then 40 km towards the west. How far is he from the starting point?",
+      "as": "এজন মানুহে 30 কিমি দক্ষিণ আৰু তাৰ পিছত 40 কিমি পশ্চিম যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "13 km",
-        "as": "13 km"
+        "en": "52 km",
+        "as": "52 কিমি"
       },
       {
-        "en": "17 km",
-        "as": "17 km"
+        "en": "70 km",
+        "as": "70 কিমি"
       },
       {
-        "en": "21 km",
-        "as": "21 km"
+        "en": "10 km",
+        "as": "10 কিমি"
       },
       {
-        "en": "15 km",
-        "as": "15 km"
+        "en": "50 km",
+        "as": "50 কিমি"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 9 and 12, which is 15 km.",
-      "as": "সৰণ 9 আৰু 12 ৰ কৰ্ণ, অৰ্থাৎ 15 km।"
+      "en": "The route is 30 km south, 40 km west. North and south pull against each other, leaving 30 km south, and east and west leave 40 km west. The two remaining sides are at right angles, so the distance is √(40² + 30²) = 50 km, and that is the straight-line gap from the start. Checking the four options against this working, only 50 km matches it, so 50 km is the answer the row asks for.",
+      "as": "পথটো এনে: 30 km south, 40 km west। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 30 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 40 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(40² + 30²) = 50 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 50 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 50 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -937,56 +937,56 @@
     },
     "options": [
       {
-        "en": "13 km",
-        "as": "13 km"
+        "en": "12 km",
+        "as": "12 কিমি"
       },
       {
-        "en": "12 km",
-        "as": "12 km"
+        "en": "13 km",
+        "as": "13 কিমি"
       },
       {
         "en": "17 km",
-        "as": "17 km"
+        "as": "17 কিমি"
       },
       {
         "en": "14 km",
-        "as": "14 km"
+        "as": "14 কিমি"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 5 and 12, which is 13 km.",
-      "as": "সৰণ 5 আৰু 12 ৰ কৰ্ণ, অৰ্থাৎ 13 km।"
+      "en": "The route is 5 km north, 12 km east. North and south pull against each other, leaving 5 km north, and east and west leave 12 km east. The two remaining sides are at right angles, so the distance is √(12² + 5²) = 13 km, and that is the straight-line gap from the start. Checking the four options against this working, only 13 km matches it, so 13 km is the answer the row asks for.",
+      "as": "পথটো এনে: 5 km north, 12 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 5 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 12 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(12² + 5²) = 13 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 13 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 13 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-033",
     "q": {
-      "en": "A man walks 5 km towards the south and then 12 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 5 km আৰু তাৰ পিছত পশ্চিমলৈ 12 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 33 km towards the north and then 44 km towards the east. How far is he from the starting point?",
+      "as": "এজন মানুহে 33 কিমি উত্তৰ আৰু তাৰ পিছত 44 কিমি পূব যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "17 km",
-        "as": "17 km"
+        "en": "57 km",
+        "as": "57 কিমি"
       },
       {
-        "en": "13 km",
-        "as": "13 km"
-      },
-      {
-        "en": "15 km",
-        "as": "15 km"
+        "en": "77 km",
+        "as": "77 কিমি"
       },
       {
         "en": "11 km",
-        "as": "11 km"
+        "as": "11 কিমি"
+      },
+      {
+        "en": "55 km",
+        "as": "55 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 5 and 12, which is 13 km.",
-      "as": "সৰণ 5 আৰু 12 ৰ কৰ্ণ, অৰ্থাৎ 13 km।"
+      "en": "The route is 33 km north, 44 km east. North and south pull against each other, leaving 33 km north, and east and west leave 44 km east. The two remaining sides are at right angles, so the distance is √(44² + 33²) = 55 km, and that is the straight-line gap from the start. Checking the four options against this working, only 55 km matches it, so 55 km is the answer the row asks for.",
+      "as": "পথটো এনে: 33 km north, 44 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 33 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 44 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(44² + 33²) = 55 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 55 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 55 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -997,56 +997,56 @@
     },
     "options": [
       {
-        "en": "16 km",
-        "as": "16 km"
+        "en": "17 km",
+        "as": "17 কিমি"
       },
       {
         "en": "23 km",
-        "as": "23 km"
+        "as": "23 কিমি"
       },
       {
         "en": "18 km",
-        "as": "18 km"
+        "as": "18 কিমি"
       },
       {
-        "en": "17 km",
-        "as": "17 km"
+        "en": "16 km",
+        "as": "16 কিমি"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 8 and 15, which is 17 km.",
-      "as": "সৰণ 8 আৰু 15 ৰ কৰ্ণ, অৰ্থাৎ 17 km।"
+      "en": "The route is 8 km north, 15 km east. North and south pull against each other, leaving 8 km north, and east and west leave 15 km east. The two remaining sides are at right angles, so the distance is √(15² + 8²) = 17 km, and that is the straight-line gap from the start. Checking the four options against this working, only 17 km matches it, so 17 km is the answer the row asks for.",
+      "as": "পথটো এনে: 8 km north, 15 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 8 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 15 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(15² + 8²) = 17 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 17 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 17 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-035",
     "q": {
-      "en": "A man walks 8 km towards the south and then 15 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 8 km আৰু তাৰ পিছত পশ্চিমলৈ 15 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 36 km towards the south and then 48 km towards the west. How far is he from the starting point?",
+      "as": "এজন মানুহে 36 কিমি দক্ষিণ আৰু তাৰ পিছত 48 কিমি পশ্চিম যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "19 km",
-        "as": "19 km"
+        "en": "62 km",
+        "as": "62 কিমি"
       },
       {
-        "en": "23 km",
-        "as": "23 km"
+        "en": "84 km",
+        "as": "84 কিমি"
       },
       {
-        "en": "15 km",
-        "as": "15 km"
+        "en": "12 km",
+        "as": "12 কিমি"
       },
       {
-        "en": "17 km",
-        "as": "17 km"
+        "en": "60 km",
+        "as": "60 কিমি"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 8 and 15, which is 17 km.",
-      "as": "সৰণ 8 আৰু 15 ৰ কৰ্ণ, অৰ্থাৎ 17 km।"
+      "en": "The route is 36 km south, 48 km west. North and south pull against each other, leaving 36 km south, and east and west leave 48 km west. The two remaining sides are at right angles, so the distance is √(48² + 36²) = 60 km, and that is the straight-line gap from the start. Checking the four options against this working, only 60 km matches it, so 60 km is the answer the row asks for.",
+      "as": "পথটো এনে: 36 km south, 48 km west। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 36 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 48 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(48² + 36²) = 60 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 60 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 60 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1058,115 +1058,115 @@
     "options": [
       {
         "en": "41 km",
-        "as": "41 km"
+        "as": "41 কিমি"
       },
       {
         "en": "30 km",
-        "as": "30 km"
-      },
-      {
-        "en": "28 km",
-        "as": "28 km"
+        "as": "30 কিমি"
       },
       {
         "en": "29 km",
-        "as": "29 km"
+        "as": "29 কিমি"
+      },
+      {
+        "en": "28 km",
+        "as": "28 কিমি"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 20 and 21, which is 29 km.",
-      "as": "সৰণ 20 আৰু 21 ৰ কৰ্ণ, অৰ্থাৎ 29 km।"
+      "en": "The route is 20 km north, 21 km east. North and south pull against each other, leaving 20 km north, and east and west leave 21 km east. The two remaining sides are at right angles, so the distance is √(21² + 20²) = 29 km, and that is the straight-line gap from the start. Checking the four options against this working, only 29 km matches it, so 29 km is the answer the row asks for.",
+      "as": "পথটো এনে: 20 km north, 21 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 20 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 21 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(21² + 20²) = 29 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 29 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 29 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-037",
     "q": {
-      "en": "A man walks 20 km towards the south and then 21 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 20 km আৰু তাৰ পিছত পশ্চিমলৈ 21 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 40 km towards the north and then 42 km towards the east. How far is he from the starting point?",
+      "as": "এজন মানুহে 40 কিমি উত্তৰ আৰু তাৰ পিছত 42 কিমি পূব যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "29 km",
-        "as": "29 km"
+        "en": "58 km",
+        "as": "58 কিমি"
       },
       {
-        "en": "27 km",
-        "as": "27 km"
+        "en": "82 km",
+        "as": "82 কিমি"
       },
       {
-        "en": "31 km",
-        "as": "31 km"
+        "en": "2 km",
+        "as": "2 কিমি"
       },
       {
-        "en": "41 km",
-        "as": "41 km"
+        "en": "60 km",
+        "as": "60 কিমি"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 20 and 21, which is 29 km.",
-      "as": "সৰণ 20 আৰু 21 ৰ কৰ্ণ, অৰ্থাৎ 29 km।"
+      "en": "The route is 40 km north, 42 km east. North and south pull against each other, leaving 40 km north, and east and west leave 42 km east. The two remaining sides are at right angles, so the distance is √(42² + 40²) = 58 km, and that is the straight-line gap from the start. Checking the four options against this working, only 58 km matches it, so 58 km is the answer the row asks for.",
+      "as": "পথটো এনে: 40 km north, 42 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 40 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 42 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(42² + 40²) = 58 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 58 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 58 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-038",
     "q": {
-      "en": "A man walks 7 km towards the north and then 24 km towards the east. How far is he from the starting point?",
-      "as": "এজনে উত্তৰলৈ 7 km আৰু তাৰ পিছত পূৱলৈ 24 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 42 km towards the south and then 56 km towards the west. How far is he from the starting point?",
+      "as": "এজন মানুহে 42 কিমি দক্ষিণ আৰু তাৰ পিছত 56 কিমি পশ্চিম যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "26 km",
-        "as": "26 km"
+        "en": "98 km",
+        "as": "98 কিমি"
       },
       {
-        "en": "24 km",
-        "as": "24 km"
+        "en": "70 km",
+        "as": "70 কিমি"
       },
       {
-        "en": "31 km",
-        "as": "31 km"
+        "en": "14 km",
+        "as": "14 কিমি"
       },
       {
-        "en": "25 km",
-        "as": "25 km"
+        "en": "72 km",
+        "as": "72 কিমি"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 7 and 24, which is 25 km.",
-      "as": "সৰণ 7 আৰু 24 ৰ কৰ্ণ, অৰ্থাৎ 25 km।"
+      "en": "The route is 42 km south, 56 km west. North and south pull against each other, leaving 42 km south, and east and west leave 56 km west. The two remaining sides are at right angles, so the distance is √(56² + 42²) = 70 km, and that is the straight-line gap from the start. Checking the four options against this working, only 70 km matches it, so 70 km is the answer the row asks for.",
+      "as": "পথটো এনে: 42 km south, 56 km west। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 42 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 56 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(56² + 42²) = 70 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 70 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 70 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-039",
     "q": {
-      "en": "A man walks 7 km towards the south and then 24 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 7 km আৰু তাৰ পিছত পশ্চিমলৈ 24 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 45 km towards the north and then 60 km towards the east. How far is he from the starting point?",
+      "as": "এজন মানুহে 45 কিমি উত্তৰ আৰু তাৰ পিছত 60 কিমি পূব যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "27 km",
-        "as": "27 km"
+        "en": "77 km",
+        "as": "77 কিমি"
       },
       {
-        "en": "25 km",
-        "as": "25 km"
+        "en": "105 km",
+        "as": "105 কিমি"
       },
       {
-        "en": "31 km",
-        "as": "31 km"
+        "en": "15 km",
+        "as": "15 কিমি"
       },
       {
-        "en": "23 km",
-        "as": "23 km"
+        "en": "75 km",
+        "as": "75 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 7 and 24, which is 25 km.",
-      "as": "সৰণ 7 আৰু 24 ৰ কৰ্ণ, অৰ্থাৎ 25 km।"
+      "en": "The route is 45 km north, 60 km east. North and south pull against each other, leaving 45 km north, and east and west leave 60 km east. The two remaining sides are at right angles, so the distance is √(60² + 45²) = 75 km, and that is the straight-line gap from the start. Checking the four options against this working, only 75 km matches it, so 75 km is the answer the row asks for.",
+      "as": "পথটো এনে: 45 km north, 60 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 45 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 60 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(60² + 45²) = 75 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 75 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 75 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1178,55 +1178,55 @@
     "options": [
       {
         "en": "19 km",
-        "as": "19 km"
+        "as": "19 কিমি"
       },
       {
         "en": "20 km",
-        "as": "20 km"
+        "as": "20 কিমি"
       },
       {
         "en": "21 km",
-        "as": "21 km"
+        "as": "21 কিমি"
       },
       {
         "en": "28 km",
-        "as": "28 km"
+        "as": "28 কিমি"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 12 and 16, which is 20 km.",
-      "as": "সৰণ 12 আৰু 16 ৰ কৰ্ণ, অৰ্থাৎ 20 km।"
+      "en": "The route is 12 km north, 16 km east. North and south pull against each other, leaving 12 km north, and east and west leave 16 km east. The two remaining sides are at right angles, so the distance is √(16² + 12²) = 20 km, and that is the straight-line gap from the start. Checking the four options against this working, only 20 km matches it, so 20 km is the answer the row asks for.",
+      "as": "পথটো এনে: 12 km north, 16 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 12 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 16 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(16² + 12²) = 20 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 20 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 20 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-041",
     "q": {
-      "en": "A man walks 12 km towards the south and then 16 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 12 km আৰু তাৰ পিছত পশ্চিমলৈ 16 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 48 km towards the south and then 64 km towards the west. How far is he from the starting point?",
+      "as": "এজন মানুহে 48 কিমি দক্ষিণ আৰু তাৰ পিছত 64 কিমি পশ্চিম যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "28 km",
-        "as": "28 km"
+        "en": "80 km",
+        "as": "80 কিমি"
       },
       {
-        "en": "20 km",
-        "as": "20 km"
+        "en": "112 km",
+        "as": "112 কিমি"
       },
       {
-        "en": "22 km",
-        "as": "22 km"
+        "en": "16 km",
+        "as": "16 কিমি"
       },
       {
-        "en": "18 km",
-        "as": "18 km"
+        "en": "82 km",
+        "as": "82 কিমি"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 12 and 16, which is 20 km.",
-      "as": "সৰণ 12 আৰু 16 ৰ কৰ্ণ, অৰ্থাৎ 20 km।"
+      "en": "The route is 48 km south, 64 km west. North and south pull against each other, leaving 48 km south, and east and west leave 64 km west. The two remaining sides are at right angles, so the distance is √(64² + 48²) = 80 km, and that is the straight-line gap from the start. Checking the four options against this working, only 80 km matches it, so 80 km is the answer the row asks for.",
+      "as": "পথটো এনে: 48 km south, 64 km west। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 48 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 64 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(64² + 48²) = 80 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 80 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 80 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1237,56 +1237,56 @@
     },
     "options": [
       {
-        "en": "27 km",
-        "as": "27 km"
+        "en": "26 km",
+        "as": "26 কিমি"
       },
       {
         "en": "25 km",
-        "as": "25 km"
+        "as": "25 কিমি"
       },
       {
         "en": "34 km",
-        "as": "34 km"
+        "as": "34 কিমি"
       },
       {
-        "en": "26 km",
-        "as": "26 km"
+        "en": "27 km",
+        "as": "27 কিমি"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 10 and 24, which is 26 km.",
-      "as": "সৰণ 10 আৰু 24 ৰ কৰ্ণ, অৰ্থাৎ 26 km।"
+      "en": "The route is 10 km north, 24 km east. North and south pull against each other, leaving 10 km north, and east and west leave 24 km east. The two remaining sides are at right angles, so the distance is √(24² + 10²) = 26 km, and that is the straight-line gap from the start. Checking the four options against this working, only 26 km matches it, so 26 km is the answer the row asks for.",
+      "as": "পথটো এনে: 10 km north, 24 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 10 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 24 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(24² + 10²) = 26 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 26 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 26 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-043",
     "q": {
-      "en": "A man walks 10 km towards the south and then 24 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 10 km আৰু তাৰ পিছত পশ্চিমলৈ 24 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 20 km towards the north and then 48 km towards the east. How far is he from the starting point?",
+      "as": "এজন মানুহে 20 কিমি উত্তৰ আৰু তাৰ পিছত 48 কিমি পূব যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "24 km",
-        "as": "24 km"
+        "en": "52 km",
+        "as": "52 কিমি"
       },
       {
-        "en": "34 km",
-        "as": "34 km"
-      },
-      {
-        "en": "26 km",
-        "as": "26 km"
+        "en": "68 km",
+        "as": "68 কিমি"
       },
       {
         "en": "28 km",
-        "as": "28 km"
+        "as": "28 কিমি"
+      },
+      {
+        "en": "54 km",
+        "as": "54 কিমি"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 10 and 24, which is 26 km.",
-      "as": "সৰণ 10 আৰু 24 ৰ কৰ্ণ, অৰ্থাৎ 26 km।"
+      "en": "The route is 20 km north, 48 km east. North and south pull against each other, leaving 20 km north, and east and west leave 48 km east. The two remaining sides are at right angles, so the distance is √(48² + 20²) = 52 km, and that is the straight-line gap from the start. Checking the four options against this working, only 52 km matches it, so 52 km is the answer the row asks for.",
+      "as": "পথটো এনে: 20 km north, 48 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 20 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 48 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(48² + 20²) = 52 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 52 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 52 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1298,55 +1298,55 @@
     "options": [
       {
         "en": "26 km",
-        "as": "26 km"
-      },
-      {
-        "en": "24 km",
-        "as": "24 km"
+        "as": "26 কিমি"
       },
       {
         "en": "25 km",
-        "as": "25 km"
+        "as": "25 কিমি"
+      },
+      {
+        "en": "24 km",
+        "as": "24 কিমি"
       },
       {
         "en": "35 km",
-        "as": "35 km"
+        "as": "35 কিমি"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 15 and 20, which is 25 km.",
-      "as": "সৰণ 15 আৰু 20 ৰ কৰ্ণ, অৰ্থাৎ 25 km।"
+      "en": "The route is 15 km north, 20 km east. North and south pull against each other, leaving 15 km north, and east and west leave 20 km east. The two remaining sides are at right angles, so the distance is √(20² + 15²) = 25 km, and that is the straight-line gap from the start. Checking the four options against this working, only 25 km matches it, so 25 km is the answer the row asks for.",
+      "as": "পথটো এনে: 15 km north, 20 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 15 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 20 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(20² + 15²) = 25 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 25 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 25 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-045",
     "q": {
-      "en": "A man walks 15 km towards the south and then 20 km towards the west. How far is he from the starting point?",
-      "as": "এজনে দক্ষিণলৈ 15 km আৰু তাৰ পিছত পশ্চিমলৈ 20 km খোজ কাঢ়ে। তেওঁ আৰম্ভণিৰ পৰা কিমান দূৰত?"
+      "en": "A man walks 24 km towards the south and then 45 km towards the west. How far is he from the starting point?",
+      "as": "এজন মানুহে 24 কিমি দক্ষিণ আৰু তাৰ পিছত 45 কিমি পশ্চিম যায়। তেওঁ আৰম্ভণি বিন্দুৰ পৰা কিমান দূৰত?"
     },
     "options": [
       {
-        "en": "25 km",
-        "as": "25 km"
+        "en": "51 km",
+        "as": "51 কিমি"
       },
       {
-        "en": "27 km",
-        "as": "27 km"
+        "en": "69 km",
+        "as": "69 কিমি"
       },
       {
-        "en": "35 km",
-        "as": "35 km"
+        "en": "21 km",
+        "as": "21 কিমি"
       },
       {
-        "en": "23 km",
-        "as": "23 km"
+        "en": "53 km",
+        "as": "53 কিমি"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The displacement is the hypotenuse of 15 and 20, which is 25 km.",
-      "as": "সৰণ 15 আৰু 20 ৰ কৰ্ণ, অৰ্থাৎ 25 km।"
+      "en": "The route is 24 km south, 45 km west. North and south pull against each other, leaving 24 km south, and east and west leave 45 km west. The two remaining sides are at right angles, so the distance is √(45² + 24²) = 51 km, and that is the straight-line gap from the start. Checking the four options against this working, only 51 km matches it, so 51 km is the answer the row asks for.",
+      "as": "পথটো এনে: 24 km south, 45 km west। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 24 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 45 কিমি পশ্চিম ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(45² + 24²) = 51 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 51 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 51 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1358,25 +1358,25 @@
     "options": [
       {
         "en": "1 km",
-        "as": "1 km"
+        "as": "1 কিমি"
       },
       {
         "en": "√2 km",
-        "as": "√2 km"
+        "as": "√2 কিমি"
       },
       {
         "en": "3 km",
-        "as": "3 km"
+        "as": "3 কিমি"
       },
       {
         "en": "2 km",
-        "as": "2 km"
+        "as": "2 কিমি"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The two equal sides 1 and 1 give a displacement of √2 km.",
-      "as": "1 আৰু 1 সমান বাহুৱে √2 km সৰণ দিয়ে।"
+      "en": "The route is 1 km north, 1 km east. North and south pull against each other, leaving 1 km north, and east and west leave 1 km east. The two remaining sides are at right angles, so the distance is √(1² + 1²) = √2 km, and that is the straight-line gap from the start. Checking the four options against this working, only √2 km matches it, so √2 km is the answer the row asks for.",
+      "as": "পথটো এনে: 1 km north, 1 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 1 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 1 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(1² + 1²) = √2 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল √2 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ √2 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1387,26 +1387,26 @@
     },
     "options": [
       {
-        "en": "3√2 km",
-        "as": "3√2 km"
+        "en": "7 km",
+        "as": "7 কিমি"
       },
       {
-        "en": "7 km",
-        "as": "7 km"
+        "en": "3√2 km",
+        "as": "3√2 কিমি"
       },
       {
         "en": "6 km",
-        "as": "6 km"
+        "as": "6 কিমি"
       },
       {
         "en": "5 km",
-        "as": "5 km"
+        "as": "5 কিমি"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The two equal sides 3 and 3 give a displacement of 3√2 km.",
-      "as": "3 আৰু 3 সমান বাহুৱে 3√2 km সৰণ দিয়ে।"
+      "en": "The route is 3 km north, 3 km east. North and south pull against each other, leaving 3 km north, and east and west leave 3 km east. The two remaining sides are at right angles, so the distance is √(3² + 3²) = 3√2 km, and that is the straight-line gap from the start. Checking the four options against this working, only 3√2 km matches it, so 3√2 km is the answer the row asks for.",
+      "as": "পথটো এনে: 3 km north, 3 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 3 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 3 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(3² + 3²) = 3√2 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 3√2 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 3√2 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1417,26 +1417,26 @@
     },
     "options": [
       {
-        "en": "5√2 km",
-        "as": "5√2 km"
+        "en": "9 km",
+        "as": "9 কিমি"
       },
       {
         "en": "11 km",
-        "as": "11 km"
+        "as": "11 কিমি"
       },
       {
         "en": "10 km",
-        "as": "10 km"
+        "as": "10 কিমি"
       },
       {
-        "en": "9 km",
-        "as": "9 km"
+        "en": "5√2 km",
+        "as": "5√2 কিমি"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The two equal sides 5 and 5 give a displacement of 5√2 km.",
-      "as": "5 আৰু 5 সমান বাহুৱে 5√2 km সৰণ দিয়ে।"
+      "en": "The route is 5 km north, 5 km east. North and south pull against each other, leaving 5 km north, and east and west leave 5 km east. The two remaining sides are at right angles, so the distance is √(5² + 5²) = 5√2 km, and that is the straight-line gap from the start. Checking the four options against this working, only 5√2 km matches it, so 5√2 km is the answer the row asks for.",
+      "as": "পথটো এনে: 5 km north, 5 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 5 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 5 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(5² + 5²) = 5√2 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 5√2 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 5√2 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1447,26 +1447,26 @@
     },
     "options": [
       {
-        "en": "2√2 km",
-        "as": "2√2 km"
+        "en": "4 km",
+        "as": "4 কিমি"
       },
       {
-        "en": "4 km",
-        "as": "4 km"
+        "en": "2√2 km",
+        "as": "2√2 কিমি"
       },
       {
         "en": "5 km",
-        "as": "5 km"
+        "as": "5 কিমি"
       },
       {
         "en": "3 km",
-        "as": "3 km"
+        "as": "3 কিমি"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The two equal sides 2 and 2 give a displacement of 2√2 km.",
-      "as": "2 আৰু 2 সমান বাহুৱে 2√2 km সৰণ দিয়ে।"
+      "en": "The route is 2 km north, 2 km east. North and south pull against each other, leaving 2 km north, and east and west leave 2 km east. The two remaining sides are at right angles, so the distance is √(2² + 2²) = 2√2 km, and that is the straight-line gap from the start. Checking the four options against this working, only 2√2 km matches it, so 2√2 km is the answer the row asks for.",
+      "as": "পথটো এনে: 2 km north, 2 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 2 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 2 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(2² + 2²) = 2√2 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 2√2 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 2√2 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1478,25 +1478,25 @@
     "options": [
       {
         "en": "7 km",
-        "as": "7 km"
+        "as": "7 কিমি"
       },
       {
         "en": "4√2 km",
-        "as": "4√2 km"
+        "as": "4√2 কিমি"
       },
       {
         "en": "9 km",
-        "as": "9 km"
+        "as": "9 কিমি"
       },
       {
         "en": "8 km",
-        "as": "8 km"
+        "as": "8 কিমি"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "The two equal sides 4 and 4 give a displacement of 4√2 km.",
-      "as": "4 আৰু 4 সমান বাহুৱে 4√2 km সৰণ দিয়ে।"
+      "en": "The route is 4 km north, 4 km east. North and south pull against each other, leaving 4 km north, and east and west leave 4 km east. The two remaining sides are at right angles, so the distance is √(4² + 4²) = 4√2 km, and that is the straight-line gap from the start. Checking the four options against this working, only 4√2 km matches it, so 4√2 km is the answer the row asks for.",
+      "as": "পথটো এনে: 4 km north, 4 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 4 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 4 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(4² + 4²) = 4√2 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 4√2 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 4√2 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1508,32 +1508,32 @@
     "options": [
       {
         "en": "12 km",
-        "as": "12 km"
-      },
-      {
-        "en": "13 km",
-        "as": "13 km"
+        "as": "12 কিমি"
       },
       {
         "en": "6√2 km",
-        "as": "6√2 km"
+        "as": "6√2 কিমি"
+      },
+      {
+        "en": "13 km",
+        "as": "13 কিমি"
       },
       {
         "en": "11 km",
-        "as": "11 km"
+        "as": "11 কিমি"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The two equal sides 6 and 6 give a displacement of 6√2 km.",
-      "as": "6 আৰু 6 সমান বাহুৱে 6√2 km সৰণ দিয়ে।"
+      "en": "The route is 6 km north, 6 km east. North and south pull against each other, leaving 6 km north, and east and west leave 6 km east. The two remaining sides are at right angles, so the distance is √(6² + 6²) = 6√2 km, and that is the straight-line gap from the start. Checking the four options against this working, only 6√2 km matches it, so 6√2 km is the answer the row asks for.",
+      "as": "পথটো এনে: 6 km north, 6 km east। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 6 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 6 কিমি পূব ৰাখে। বাকী থকা দুয়োটা বাহু সমকোণত, গতিকে দূৰত্ব √(6² + 6²) = 6√2 km, আৰু এইয়েই আৰম্ভণিৰ পৰা পোনপটীয়া ব্যৱধান। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল 6√2 km টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ 6√2 km বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-052",
     "q": {
-      "en": "Facing south, I turn 90° left. Which direction do I face?",
-      "as": "দক্ষিণলৈ মুখ কৰি বাওঁফালে 90° ঘূৰোঁ। কোন দিশলৈ মুখ কৰোঁ?"
+      "en": "A man facing east turns 90° right. Which direction is he facing now?",
+      "as": "পূবমুৱা এজন মানুহে 90 ডিগ্ৰী সোঁফালে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
     },
     "options": [
       {
@@ -1545,8 +1545,38 @@
         "as": "দক্ষিণ"
       },
       {
+        "en": "West",
+        "as": "পশ্চিম"
+      },
+      {
+        "en": "East",
+        "as": "পূব"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "He begins facing east. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, east → south, so he ends up facing south, which is the answer. Checking the four options against this working, only South matches it, so South is the answer the row asks for.",
+      "as": "তেওঁ পূবমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে পূব → দক্ষিণ হয়, গতিকে শেষত তেওঁ দক্ষিণমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল South টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ South বুলি নিশ্চিত হওঁ।"
+    }
+  },
+  {
+    "id": "direction-distance-053",
+    "q": {
+      "en": "A man facing west turns 90° right. Which direction is he facing now?",
+      "as": "পশ্চিমমুৱা এজন মানুহে 90 ডিগ্ৰী সোঁফালে ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
+    },
+    "options": [
+      {
+        "en": "South",
+        "as": "দক্ষিণ"
+      },
+      {
         "en": "East",
         "as": "পূৱ"
+      },
+      {
+        "en": "North",
+        "as": "উত্তৰ"
       },
       {
         "en": "West",
@@ -1555,45 +1585,15 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Left from south is east.",
-      "as": "দক্ষিণৰ পৰা বাওঁ হ'লে পূৱ।"
-    }
-  },
-  {
-    "id": "direction-distance-053",
-    "q": {
-      "en": "Facing west, I turn 90° right. Which direction do I face?",
-      "as": "পশ্চিমলৈ মুখ কৰি সোঁফালে 90° ঘূৰোঁ। কোন দিশলৈ মুখ কৰোঁ?"
-    },
-    "options": [
-      {
-        "en": "South",
-        "as": "দক্ষিণ"
-      },
-      {
-        "en": "East",
-        "as": "পূৱ"
-      },
-      {
-        "en": "West",
-        "as": "পশ্চিম"
-      },
-      {
-        "en": "North",
-        "as": "উত্তৰ"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Right from west is north.",
-      "as": "পশ্চিমৰ পৰা সোঁ হ'লে উত্তৰ।"
+      "en": "He begins facing west. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, west → north, so he ends up facing north, which is the answer. Checking the four options against this working, only North matches it, so North is the answer the row asks for.",
+      "as": "তেওঁ পশ্চিমমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে পশ্চিম → উত্তৰ হয়, গতিকে শেষত তেওঁ উত্তৰমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North বুলি নিশ্চিত হওঁ।"
     }
   },
   {
     "id": "direction-distance-054",
     "q": {
-      "en": "Facing north, I turn 180°. Which direction do I face?",
-      "as": "উত্তৰলৈ মুখ কৰি 180° ঘূৰোঁ। কোন দিশলৈ মুখ কৰোঁ?"
+      "en": "A man facing north turns 180°. Which direction is he facing now?",
+      "as": "উত্তৰমুৱা এজন মানুহে 180 ডিগ্ৰী ঘূৰে। এতিয়া তেওঁ কোন দিশলৈ মুখ কৰি আছে?"
     },
     "options": [
       {
@@ -1601,22 +1601,22 @@
         "as": "পশ্চিম"
       },
       {
-        "en": "South",
-        "as": "দক্ষিণ"
-      },
-      {
         "en": "North",
         "as": "উত্তৰ"
+      },
+      {
+        "en": "South",
+        "as": "দক্ষিণ"
       },
       {
         "en": "East",
         "as": "পূৱ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A 180° turn reverses the direction.",
-      "as": "180° ঘূৰ্ণনে দিশ ওলোটাই।"
+      "en": "He begins facing north. A turn to the right, or clockwise, adds to the direction and a turn to the left, or anticlockwise, takes away from it, with 90° a quarter turn and 180° half a turn. Taking the turns in the order they are given, north → south, so he ends up facing south, which is the answer. Checking the four options against this working, only South matches it, so South is the answer the row asks for.",
+      "as": "তেওঁ উত্তৰমুৱা হৈ আৰম্ভ কৰে। সোঁফালে বা ঘড়ীৰ দিশে ঘূৰিলে দিশ বাঢ়ে, বাঁওফালে বা ঘড়ীৰ বিপৰীত দিশে ঘূৰিলে কমে, 90 ডিগ্ৰী এচতুৰ্থাংশ আৰু 180 ডিগ্ৰী আধা পাক। ক্ৰমে ঘূৰিলে উত্তৰ → দক্ষিণ হয়, গতিকে শেষত তেওঁ দক্ষিণমুৱা হয়। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল South টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ South বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1627,12 +1627,12 @@
     },
     "options": [
       {
-        "en": "South-east",
-        "as": "দক্ষিণ-পূৱ"
-      },
-      {
         "en": "North-west",
         "as": "উত্তৰ-পশ্চিম"
+      },
+      {
+        "en": "South-east",
+        "as": "দক্ষিণ-পূৱ"
       },
       {
         "en": "South-west",
@@ -1643,10 +1643,10 @@
         "as": "উত্তৰ-পূৱ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "East then south puts him to the south-east.",
-      "as": "পূৱ পিছত দক্ষিণ হ'লে তেওঁ দক্ষিণ-পূৱত।"
+      "en": "The route is 3 km east, 3 km south. North and south pull against each other, leaving 3 km south, and east and west leave 3 km east. So the finish is south-east of the start, which is what the question asks for. Checking the four options against this working, only South-east matches it, so South-east is the answer the row asks for.",
+      "as": "পথটো এনে: 3 km east, 3 km south। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 3 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 3 কিমি পূব ৰাখে। গতিকে শেষবিন্দু আৰম্ভণিৰ দক্ষিণ-পূবত, যিটোৱেই প্ৰশ্নই সুধিছে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল South-east টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ South-east বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1661,22 +1661,22 @@
         "as": "দক্ষিণ-পূৱ"
       },
       {
-        "en": "North-east",
-        "as": "উত্তৰ-পূৱ"
-      },
-      {
         "en": "South-west",
         "as": "দক্ষিণ-পশ্চিম"
+      },
+      {
+        "en": "North-east",
+        "as": "উত্তৰ-পূৱ"
       },
       {
         "en": "North-west",
         "as": "উত্তৰ-পশ্চিম"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "West then south puts him to the south-west.",
-      "as": "পশ্চিম পিছত দক্ষিণ হ'লে তেওঁ দক্ষিণ-পশ্চিমত।"
+      "en": "The route is 4 km west, 4 km south. North and south pull against each other, leaving 4 km south, and east and west leave 4 km west. So the finish is south-west of the start, which is what the question asks for. Checking the four options against this working, only South-west matches it, so South-west is the answer the row asks for.",
+      "as": "পথটো এনে: 4 km west, 4 km south। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 4 কিমি দক্ষিণ ৰাখে, আৰু পূব-পশ্চিমে 4 কিমি পশ্চিম ৰাখে। গতিকে শেষবিন্দু আৰম্ভণিৰ দক্ষিণ-পশ্চিমত, যিটোৱেই প্ৰশ্নই সুধিছে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল South-west টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ South-west বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1687,26 +1687,26 @@
     },
     "options": [
       {
-        "en": "North-east",
-        "as": "উত্তৰ-পূৱ"
+        "en": "North-west",
+        "as": "উত্তৰ-পশ্চিম"
       },
       {
         "en": "South-west",
         "as": "দক্ষিণ-পশ্চিম"
       },
       {
-        "en": "North-west",
-        "as": "উত্তৰ-পশ্চিম"
+        "en": "North-east",
+        "as": "উত্তৰ-পূৱ"
       },
       {
         "en": "South-east",
         "as": "দক্ষিণ-পূৱ"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "East then north puts him to the north-east.",
-      "as": "পূৱ পিছত উত্তৰ হ'লে তেওঁ উত্তৰ-পূৱত।"
+      "en": "The route is 6 km east, 6 km north. North and south pull against each other, leaving 6 km north, and east and west leave 6 km east. So the finish is north-east of the start, which is what the question asks for. Checking the four options against this working, only North-east matches it, so North-east is the answer the row asks for.",
+      "as": "পথটো এনে: 6 km east, 6 km north। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 6 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 6 কিমি পূব ৰাখে। গতিকে শেষবিন্দু আৰম্ভণিৰ উত্তৰ-পূবত, যিটোৱেই প্ৰশ্নই সুধিছে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North-east টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North-east বুলি নিশ্চিত হওঁ।"
     }
   },
   {
@@ -1717,12 +1717,12 @@
     },
     "options": [
       {
-        "en": "South-west",
-        "as": "দক্ষিণ-পশ্চিম"
-      },
-      {
         "en": "North-west",
         "as": "উত্তৰ-পশ্চিম"
+      },
+      {
+        "en": "South-west",
+        "as": "দক্ষিণ-পশ্চিম"
       },
       {
         "en": "North-east",
@@ -1733,10 +1733,10 @@
         "as": "দক্ষিণ-পূৱ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "West then north puts him to the north-west.",
-      "as": "পশ্চিম পিছত উত্তৰ হ'লে তেওঁ উত্তৰ-পশ্চিমত।"
+      "en": "The route is 7 km west, 7 km north. North and south pull against each other, leaving 7 km north, and east and west leave 7 km west. So the finish is north-west of the start, which is what the question asks for. Checking the four options against this working, only North-west matches it, so North-west is the answer the row asks for.",
+      "as": "পথটো এনে: 7 km west, 7 km north। উত্তৰ আৰু দক্ষিণে ইখন-সিখনক বাতিল কৰি 7 কিমি উত্তৰ ৰাখে, আৰু পূব-পশ্চিমে 7 কিমি পশ্চিম ৰাখে। গতিকে শেষবিন্দু আৰম্ভণিৰ উত্তৰ-পশ্চিমত, যিটোৱেই প্ৰশ্নই সুধিছে। চাৰিওটা বিকল্পৰ লগত এই কাম মিলাই চালে কেৱল North-west টোৱেই মিলি যায়, গতিকে শুদ্ধ উত্তৰ North-west বুলি নিশ্চিত হওঁ।"
     }
   }
 ]

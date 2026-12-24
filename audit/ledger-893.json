@@ -1,0 +1,54 @@
+{
+ "batch": 893,
+ "file": "data/exams/adre-grade-3/logical-reasoning/non-verbal-reasoning/shape-construction-grouping/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the adre-grade-3 shape-construction bank, which mixes four families: matchstick counts, odd one out, joining two pieces and sub-shape counts. Built audit/shape.py, one rule per family, so every row is decided from its own drawing or its own arithmetic.",
+ "summary": {
+  "scanned": 72,
+  "confirmed_on_article": 72,
+  "no_article_found": 0,
+  "explanations_rebuilt": 72,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 7,
+  "structural_fixes": 19,
+  "explanation_rewrites": 72,
+  "total_corrections": 91,
+  "already_correct": 65,
+  "gate": "audit_file PASS 72/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A18 B18 C18 D18, longest run 3",
+  "removal": "72->72 questions, no question removed",
+  "answer_types": "numbers, figure numbers and words, four per row",
+  "verifier": "audit/shape.py: 72 of 72 rows pass their family rule"
+ },
+ "defects": [
+  {
+   "type": "drawing_contradicts_answer",
+   "rows": 7,
+   "detail": "seven matchstick rows drew the triangles as separate triangles, 3n sticks, while the answer gave the joined count 2n + 1: a child counting the picture got a number the key called wrong"
+  },
+  {
+   "type": "missing_figure",
+   "rows": 12,
+   "detail": "twelve counting rows had no drawing at all in a non-verbal bank, so \"a square cut by one diagonal\" was asked without the square"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 72,
+   "detail": "every sentence in the file was under the 35-word floor; the shortest was six words"
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 0,
+   "detail": "32 odd-one-out rows shared one sentence with only the figure number changed, so the reasoning was never about the shapes drawn"
+  }
+ ],
+ "notes": [
+  "A matchstick figure must be countable: the answer has to equal the sticks a child can see, so a row of triangles is drawn as a chain that shares sides, not as separate triangles.",
+  "A grid is drawn with full-length lines, so its stick count comes from the formula 2mn + m + n, not from the number of lines on the page.",
+  "In an odd-one-out row the property that groups the figures is the shape, and the odd figure must be the only one whose side count differs."
+ ],
+ "final_state": "72 rows, each with a drawing, a verified key and its own sentence of at least 35 words in both languages"
+}

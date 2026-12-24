@@ -1,0 +1,59 @@
+{
+ "batch": 904,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/number-alphabet-series/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the series bank. Built audit/series.py, a rule fitter that explains each series with the smallest rule that fits all its terms and reports a row as ambiguous when two rules fit and disagree.",
+ "summary": {
+  "scanned": 82,
+  "confirmed_on_article": 82,
+  "no_article_found": 0,
+  "explanations_rebuilt": 82,
+  "duplicate_facts_repaired": 34,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 36,
+  "explanation_rewrites": 82,
+  "total_corrections": 118,
+  "already_correct": 82,
+  "gate": "audit_file PASS 82/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A21 B21 C20 D20, longest run 3",
+  "removal": "82->82 questions, no question removed",
+  "answer_types": "numbers and letters, four per row",
+  "verifier": "audit/series.py: 82 of 82 series fitted and run forward"
+ },
+ "defects": [
+  {
+   "type": "ambiguous_series",
+   "rows": 2,
+   "detail": "two rows had no single answer: 3, 5, 9, 15 fits both growing gaps (2, 4, 6, so 23) and \"the two before plus one\" (so 25), and 2, 3, 5, 8 fits both growing gaps (so 12) and the sum of the two before (so 13); the terms were changed so only one rule fits"
+  },
+  {
+   "type": "slid_window",
+   "rows": 29,
+   "detail": "seventeen rows were one sequence slid along: six square rows from 4, 9, 16, 25 to 81, 100, 121, 144, four cube rows, four n²+1 rows and three n³−1 rows; each now has a rule of its own, from odd squares and n²−1 to even cubes and n³+3"
+  },
+  {
+   "type": "duplicate_letter_run",
+   "rows": 5,
+   "detail": "five letter rows were the same +2 run at different starts and one repeated the +1 run; they now use steps of 1, 2, 3, 4, 5 and 6 with starts that do not overlap"
+  },
+  {
+   "type": "generator_artefact",
+   "rows": 12,
+   "detail": "twelve sentences read \"the letters move 1 step(s) forward each time\""
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 82,
+   "detail": "every sentence was ten to fifteen words and restated the key without showing the gaps"
+  }
+ ],
+ "notes": [
+  "A series is only a puzzle if one rule fits it. 3, 5, 9, 15 has two, and both are defensible, so the row has to change rather than be keyed to one of them.",
+  "Sliding one sequence along is the commonest way a series bank looks full and is not: the same rule appears six times with different first terms.",
+  "A wrong-term row needs an anchor: the first term is taken as given and the fault is looked for after it, which is what keeps 2, 3, 5, 7, 9, 11, 13 a list of primes with 9 wrong instead of a list of even steps with 2 wrong."
+ ],
+ "final_state": "82 rows, every series fitted by exactly one rule, no slid window, no repeated letter run, a sentence of at least 47 words in English and 37 in Assamese"
+}

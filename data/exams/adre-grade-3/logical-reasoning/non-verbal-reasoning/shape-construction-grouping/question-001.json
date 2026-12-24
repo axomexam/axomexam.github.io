@@ -5,29 +5,29 @@
       "en": "How many matchsticks are needed to make the given figure?",
       "as": "দিয়া চিত্ৰখন সাজিবলৈ কিমানখন মাৰিবাঁহ লাগে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"36\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"72\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"33\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "5",
         "as": "5"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each new triangle in the row shares one side, so n triangles need 2n + 1 = 3 matchsticks.",
-      "as": "শাৰীত প্ৰতিটো নতুন ত্ৰিভুজে এটা বাহু ভাগ কৰে, গতিকে n ত্ৰিভুজৰ বাবে 2n + 1 = 3 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a chain of 1 triangle and each triangle after the first shares one side with the one before it, so it adds only two sticks to the first triangle's three: 2 x 1 + 1 = 3. Counting the sticks in the drawing gives exactly 3, so option B is right.",
+      "as": "চিত্ৰখন 1 টা ত্ৰিভুজৰ শাৰী আৰু প্ৰথমটোৰ পিছৰ প্ৰতিটো ত্ৰিভুজে আগৰটোৰ এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে মাত্ৰ দুখনকৈ মাৰিবাঁহ যোগ কৰে: 2 x 1 + 1 = 3। চিত্ৰত মাৰিবাঁহ গণিলে ঠিক 3 পোৱা যায়, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -36,16 +36,8 @@
       "en": "How many matchsticks are needed to make the given figure?",
       "as": "দিয়া চিত্ৰখন সাজিবলৈ কিমানখন মাৰিবাঁহ লাগে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"36\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"72\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"68\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"72\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"33\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
-      {
-        "en": "6",
-        "as": "6"
-      },
-      {
-        "en": "3",
-        "as": "3"
-      },
       {
         "en": "5",
         "as": "5"
@@ -53,12 +45,20 @@
       {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "6",
+        "as": "6"
+      },
+      {
+        "en": "7",
+        "as": "7"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Each new triangle in the row shares one side, so n triangles need 2n + 1 = 5 matchsticks.",
-      "as": "শাৰীত প্ৰতিটো নতুন ত্ৰিভুজে এটা বাহু ভাগ কৰে, গতিকে n ত্ৰিভুজৰ বাবে 2n + 1 = 5 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a chain of 2 triangles and each triangle after the first shares one side with the one before it, so it adds only two sticks to the first triangle's three: 2 x 2 + 1 = 5. Counting the sticks in the drawing gives exactly 5, so option A is right.",
+      "as": "চিত্ৰখন 2 টা ত্ৰিভুজৰ শাৰী আৰু প্ৰথমটোৰ পিছৰ প্ৰতিটো ত্ৰিভুজে আগৰটোৰ এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে মাত্ৰ দুখনকৈ মাৰিবাঁহ যোগ কৰে: 2 x 2 + 1 = 5। চিত্ৰত মাৰিবাঁহ গণিলে ঠিক 5 পোৱা যায়, গতিকে A শুদ্ধ।"
     }
   },
   {
@@ -67,29 +67,29 @@
       "en": "How many matchsticks are needed to make the given figure?",
       "as": "দিয়া চিত্ৰখন সাজিবলৈ কিমানখন মাৰিবাঁহ লাগে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"36\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"72\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"68\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"72\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"100\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"72\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"33\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
-        "en": "7",
-        "as": "7"
+        "en": "8",
+        "as": "8"
       },
       {
         "en": "6",
         "as": "6"
       },
       {
-        "en": "8",
-        "as": "8"
+        "en": "7",
+        "as": "7"
+      },
+      {
+        "en": "9",
+        "as": "9"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Each new triangle in the row shares one side, so n triangles need 2n + 1 = 7 matchsticks.",
-      "as": "শাৰীত প্ৰতিটো নতুন ত্ৰিভুজে এটা বাহু ভাগ কৰে, গতিকে n ত্ৰিভুজৰ বাবে 2n + 1 = 7 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a chain of 3 triangles and each triangle after the first shares one side with the one before it, so it adds only two sticks to the first triangle's three: 2 x 3 + 1 = 7. Counting the sticks in the drawing gives exactly 7, so option C is right.",
+      "as": "চিত্ৰখন 3 টা ত্ৰিভুজৰ শাৰী আৰু প্ৰথমটোৰ পিছৰ প্ৰতিটো ত্ৰিভুজে আগৰটোৰ এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে মাত্ৰ দুখনকৈ মাৰিবাঁহ যোগ কৰে: 2 x 3 + 1 = 7। চিত্ৰত মাৰিবাঁহ গণিলে ঠিক 7 পোৱা যায়, গতিকে C শুদ্ধ।"
     }
   },
   {
@@ -98,15 +98,11 @@
       "en": "How many matchsticks are needed to make the given figure?",
       "as": "দিয়া চিত্ৰখন সাজিবলৈ কিমানখন মাৰিবাঁহ লাগে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"36\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"72\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"68\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"72\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"100\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"72\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"132\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"132\" y1=\"72\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"33\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"100\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
         "en": "10",
         "as": "10"
-      },
-      {
-        "en": "12",
-        "as": "12"
       },
       {
         "en": "9",
@@ -115,12 +111,16 @@
       {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "11",
+        "as": "11"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each new triangle in the row shares one side, so n triangles need 2n + 1 = 9 matchsticks.",
-      "as": "শাৰীত প্ৰতিটো নতুন ত্ৰিভুজে এটা বাহু ভাগ কৰে, গতিকে n ত্ৰিভুজৰ বাবে 2n + 1 = 9 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a chain of 4 triangles and each triangle after the first shares one side with the one before it, so it adds only two sticks to the first triangle's three: 2 x 4 + 1 = 9. Counting the sticks in the drawing gives exactly 9, so option B is right.",
+      "as": "চিত্ৰখন 4 টা ত্ৰিভুজৰ শাৰী আৰু প্ৰথমটোৰ পিছৰ প্ৰতিটো ত্ৰিভুজে আগৰটোৰ এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে মাত্ৰ দুখনকৈ মাৰিবাঁহ যোগ কৰে: 2 x 4 + 1 = 9। চিত্ৰত মাৰিবাঁহ গণিলে ঠিক 9 পোৱা যায়, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -129,16 +129,8 @@
       "en": "How many matchsticks are needed to make the given figure?",
       "as": "দিয়া চিত্ৰখন সাজিবলৈ কিমানখন মাৰিবাঁহ লাগে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"36\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"72\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"68\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"72\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"100\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"72\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"132\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"132\" y1=\"72\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"100\" x2=\"164\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"72\" x2=\"180\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"33\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"100\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"100\" x2=\"98\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"68\" x2=\"98\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
-      {
-        "en": "12",
-        "as": "12"
-      },
-      {
-        "en": "15",
-        "as": "15"
-      },
       {
         "en": "11",
         "as": "11"
@@ -146,12 +138,20 @@
       {
         "en": "10",
         "as": "10"
+      },
+      {
+        "en": "12",
+        "as": "12"
+      },
+      {
+        "en": "13",
+        "as": "13"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Each new triangle in the row shares one side, so n triangles need 2n + 1 = 11 matchsticks.",
-      "as": "শাৰীত প্ৰতিটো নতুন ত্ৰিভুজে এটা বাহু ভাগ কৰে, গতিকে n ত্ৰিভুজৰ বাবে 2n + 1 = 11 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a chain of 5 triangles and each triangle after the first shares one side with the one before it, so it adds only two sticks to the first triangle's three: 2 x 5 + 1 = 11. Counting the sticks in the drawing gives exactly 11, so option A is right.",
+      "as": "চিত্ৰখন 5 টা ত্ৰিভুজৰ শাৰী আৰু প্ৰথমটোৰ পিছৰ প্ৰতিটো ত্ৰিভুজে আগৰটোৰ এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে মাত্ৰ দুখনকৈ মাৰিবাঁহ যোগ কৰে: 2 x 5 + 1 = 11। চিত্ৰত মাৰিবাঁহ গণিলে ঠিক 11 পোৱা যায়, গতিকে A শুদ্ধ।"
     }
   },
   {
@@ -160,29 +160,29 @@
       "en": "How many matchsticks are needed to make the given figure?",
       "as": "দিয়া চিত্ৰখন সাজিবলৈ কিমানখন মাৰিবাঁহ লাগে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"36\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"72\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"68\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"72\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"100\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"72\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"132\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"132\" y1=\"72\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"100\" x2=\"164\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"72\" x2=\"180\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"100\" x2=\"196\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"72\" x2=\"212\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"100\" x2=\"212\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"33\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"100\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"100\" x2=\"98\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"68\" x2=\"98\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"100\" x2=\"111\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"68\" x2=\"111\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "18",
-        "as": "18"
-      },
-      {
-        "en": "13",
-        "as": "13"
+        "en": "14",
+        "as": "14"
       },
       {
         "en": "12",
         "as": "12"
       },
       {
-        "en": "14",
-        "as": "14"
+        "en": "15",
+        "as": "15"
+      },
+      {
+        "en": "13",
+        "as": "13"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Each new triangle in the row shares one side, so n triangles need 2n + 1 = 13 matchsticks.",
-      "as": "শাৰীত প্ৰতিটো নতুন ত্ৰিভুজে এটা বাহু ভাগ কৰে, গতিকে n ত্ৰিভুজৰ বাবে 2n + 1 = 13 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a chain of 6 triangles and each triangle after the first shares one side with the one before it, so it adds only two sticks to the first triangle's three: 2 x 6 + 1 = 13. Counting the sticks in the drawing gives exactly 13, so option D is right.",
+      "as": "চিত্ৰখন 6 টা ত্ৰিভুজৰ শাৰী আৰু প্ৰথমটোৰ পিছৰ প্ৰতিটো ত্ৰিভুজে আগৰটোৰ এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে মাত্ৰ দুখনকৈ মাৰিবাঁহ যোগ কৰে: 2 x 6 + 1 = 13। চিত্ৰত মাৰিবাঁহ গণিলে ঠিক 13 পোৱা যায়, গতিকে D শুদ্ধ।"
     }
   },
   {
@@ -191,29 +191,29 @@
       "en": "How many matchsticks are needed to make the given figure?",
       "as": "দিয়া চিত্ৰখন সাজিবলৈ কিমানখন মাৰিবাঁহ লাগে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"36\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"72\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"68\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"72\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"100\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"72\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"132\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"132\" y1=\"72\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"100\" x2=\"164\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"72\" x2=\"180\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"100\" x2=\"196\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"72\" x2=\"212\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"100\" x2=\"212\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"100\" x2=\"228\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"72\" x2=\"244\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"100\" x2=\"244\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"33\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"100\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"100\" x2=\"98\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"68\" x2=\"98\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"100\" x2=\"111\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"68\" x2=\"111\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"100\" x2=\"124\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"111\" y1=\"68\" x2=\"124\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "14",
-        "as": "14"
-      },
-      {
-        "en": "21",
-        "as": "21"
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "15",
         "as": "15"
       },
       {
-        "en": "16",
-        "as": "16"
+        "en": "14",
+        "as": "14"
+      },
+      {
+        "en": "17",
+        "as": "17"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Each new triangle in the row shares one side, so n triangles need 2n + 1 = 15 matchsticks.",
-      "as": "শাৰীত প্ৰতিটো নতুন ত্ৰিভুজে এটা বাহু ভাগ কৰে, গতিকে n ত্ৰিভুজৰ বাবে 2n + 1 = 15 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a chain of 7 triangles and each triangle after the first shares one side with the one before it, so it adds only two sticks to the first triangle's three: 2 x 7 + 1 = 15. Counting the sticks in the drawing gives exactly 15, so option B is right.",
+      "as": "চিত্ৰখন 7 টা ত্ৰিভুজৰ শাৰী আৰু প্ৰথমটোৰ পিছৰ প্ৰতিটো ত্ৰিভুজে আগৰটোৰ এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে মাত্ৰ দুখনকৈ মাৰিবাঁহ যোগ কৰে: 2 x 7 + 1 = 15। চিত্ৰত মাৰিবাঁহ গণিলে ঠিক 15 পোৱা যায়, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -222,29 +222,29 @@
       "en": "How many matchsticks are needed to make the given figure?",
       "as": "দিয়া চিত্ৰখন সাজিবলৈ কিমানখন মাৰিবাঁহ লাগে?"
     },
-    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"36\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"36\" y1=\"72\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"52\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"68\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"68\" y1=\"72\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"52\" y1=\"100\" x2=\"84\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"100\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"100\" y1=\"72\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"100\" x2=\"116\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"132\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"132\" y1=\"72\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"116\" y1=\"100\" x2=\"148\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"100\" x2=\"164\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"164\" y1=\"72\" x2=\"180\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"100\" x2=\"180\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"100\" x2=\"196\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"196\" y1=\"72\" x2=\"212\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"180\" y1=\"100\" x2=\"212\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"100\" x2=\"228\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"72\" x2=\"244\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"212\" y1=\"100\" x2=\"244\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"244\" y1=\"100\" x2=\"260\" y2=\"72\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"260\" y1=\"72\" x2=\"276\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"244\" y1=\"100\" x2=\"276\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"100\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"46\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"100\" x2=\"33\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"33\" y1=\"68\" x2=\"59\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"100\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"72\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"100\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"59\" y1=\"68\" x2=\"85\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"100\" x2=\"98\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"68\" x2=\"98\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"100\" x2=\"111\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"68\" x2=\"111\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"100\" x2=\"124\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"111\" y1=\"68\" x2=\"124\" y2=\"100\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"100\" x2=\"137\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"111\" y1=\"68\" x2=\"137\" y2=\"68\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
-      {
-        "en": "24",
-        "as": "24"
-      },
       {
         "en": "18",
         "as": "18"
+      },
+      {
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "17",
         "as": "17"
       },
       {
-        "en": "16",
-        "as": "16"
+        "en": "19",
+        "as": "19"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each new triangle in the row shares one side, so n triangles need 2n + 1 = 17 matchsticks.",
-      "as": "শাৰীত প্ৰতিটো নতুন ত্ৰিভুজে এটা বাহু ভাগ কৰে, গতিকে n ত্ৰিভুজৰ বাবে 2n + 1 = 17 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a chain of 8 triangles and each triangle after the first shares one side with the one before it, so it adds only two sticks to the first triangle's three: 2 x 8 + 1 = 17. Counting the sticks in the drawing gives exactly 17, so option C is right.",
+      "as": "চিত্ৰখন 8 টা ত্ৰিভুজৰ শাৰী আৰু প্ৰথমটোৰ পিছৰ প্ৰতিটো ত্ৰিভুজে আগৰটোৰ এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে মাত্ৰ দুখনকৈ মাৰিবাঁহ যোগ কৰে: 2 x 8 + 1 = 17। চিত্ৰত মাৰিবাঁহ গণিলে ঠিক 17 পোৱা যায়, গতিকে C শুদ্ধ।"
     }
   },
   {
@@ -256,12 +256,12 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"40\" x2=\"20\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"40\" x2=\"46\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"66\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "5",
         "as": "5"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "3",
@@ -272,10 +272,10 @@
         "as": "7"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Each new square shares one side, so n squares need 3n + 1 = 4 matchsticks.",
-      "as": "প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে n বৰ্গৰ বাবে 3n + 1 = 4 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a row of 1 squares joined side by side. The first square takes four sticks and every square after it shares one side, so each adds three more: 4 + 3 x 0 = 4 sticks. Counting the sticks drawn gives 4, so option B is right.",
+      "as": "চিত্ৰখন 1 টা বৰ্গৰ শাৰী য'ত বৰ্গবোৰ কাষে-কাষে লগা আছে। প্ৰথম বৰ্গত চাৰিখন মাৰিবাঁহ লাগে আৰু প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে তিনিখনকৈ যোগ কৰে: 4 + 3 x 0 = 4। চিত্ৰত গণিলে 4 পোৱা যায়, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -287,26 +287,26 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"40\" x2=\"20\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"40\" x2=\"72\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"40\" x2=\"46\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"66\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"72\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"66\" x2=\"72\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "7",
-        "as": "7"
+        "en": "5",
+        "as": "5"
       },
       {
         "en": "8",
         "as": "8"
       },
       {
-        "en": "5",
-        "as": "5"
+        "en": "7",
+        "as": "7"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Each new square shares one side, so n squares need 3n + 1 = 7 matchsticks.",
-      "as": "প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে n বৰ্গৰ বাবে 3n + 1 = 7 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a row of 2 squares joined side by side. The first square takes four sticks and every square after it shares one side, so each adds three more: 4 + 3 x 1 = 7 sticks. Counting the sticks drawn gives 7, so option C is right.",
+      "as": "চিত্ৰখন 2 টা বৰ্গৰ শাৰী য'ত বৰ্গবোৰ কাষে-কাষে লগা আছে। প্ৰথম বৰ্গত চাৰিখন মাৰিবাঁহ লাগে আৰু প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে তিনিখনকৈ যোগ কৰে: 4 + 3 x 1 = 7। চিত্ৰত গণিলে 7 পোৱা যায়, গতিকে C শুদ্ধ।"
     }
   },
   {
@@ -326,18 +326,18 @@
         "as": "7"
       },
       {
-        "en": "10",
-        "as": "10"
-      },
-      {
         "en": "12",
         "as": "12"
+      },
+      {
+        "en": "10",
+        "as": "10"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Each new square shares one side, so n squares need 3n + 1 = 10 matchsticks.",
-      "as": "প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে n বৰ্গৰ বাবে 3n + 1 = 10 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a row of 3 squares joined side by side. The first square takes four sticks and every square after it shares one side, so each adds three more: 4 + 3 x 2 = 10 sticks. Counting the sticks drawn gives 10, so option D is right.",
+      "as": "চিত্ৰখন 3 টা বৰ্গৰ শাৰী য'ত বৰ্গবোৰ কাষে-কাষে লগা আছে। প্ৰথম বৰ্গত চাৰিখন মাৰিবাঁহ লাগে আৰু প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে তিনিখনকৈ যোগ কৰে: 4 + 3 x 2 = 10। চিত্ৰত গণিলে 10 পোৱা যায়, গতিকে D শুদ্ধ।"
     }
   },
   {
@@ -367,8 +367,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Each new square shares one side, so n squares need 3n + 1 = 13 matchsticks.",
-      "as": "প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে n বৰ্গৰ বাবে 3n + 1 = 13 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a row of 4 squares joined side by side. The first square takes four sticks and every square after it shares one side, so each adds three more: 4 + 3 x 3 = 13 sticks. Counting the sticks drawn gives 13, so option D is right.",
+      "as": "চিত্ৰখন 4 টা বৰ্গৰ শাৰী য'ত বৰ্গবোৰ কাষে-কাষে লগা আছে। প্ৰথম বৰ্গত চাৰিখন মাৰিবাঁহ লাগে আৰু প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে তিনিখনকৈ যোগ কৰে: 4 + 3 x 3 = 13। চিত্ৰত গণিলে 13 পোৱা যায়, গতিকে D শুদ্ধ।"
     }
   },
   {
@@ -380,12 +380,12 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"40\" x2=\"20\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"40\" x2=\"72\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"40\" x2=\"98\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"40\" x2=\"124\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"40\" x2=\"46\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"66\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"72\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"66\" x2=\"72\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"40\" x2=\"98\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"66\" x2=\"98\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"40\" x2=\"124\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"66\" x2=\"124\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"40\" x2=\"150\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"66\" x2=\"150\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "20",
         "as": "20"
+      },
+      {
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "11",
@@ -396,10 +396,10 @@
         "as": "15"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Each new square shares one side, so n squares need 3n + 1 = 16 matchsticks.",
-      "as": "প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে n বৰ্গৰ বাবে 3n + 1 = 16 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a row of 5 squares joined side by side. The first square takes four sticks and every square after it shares one side, so each adds three more: 4 + 3 x 4 = 16 sticks. Counting the sticks drawn gives 16, so option B is right.",
+      "as": "চিত্ৰখন 5 টা বৰ্গৰ শাৰী য'ত বৰ্গবোৰ কাষে-কাষে লগা আছে। প্ৰথম বৰ্গত চাৰিখন মাৰিবাঁহ লাগে আৰু প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে তিনিখনকৈ যোগ কৰে: 4 + 3 x 4 = 16। চিত্ৰত গণিলে 16 পোৱা যায়, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -429,8 +429,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Each new square shares one side, so n squares need 3n + 1 = 19 matchsticks.",
-      "as": "প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে n বৰ্গৰ বাবে 3n + 1 = 19 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a row of 6 squares joined side by side. The first square takes four sticks and every square after it shares one side, so each adds three more: 4 + 3 x 5 = 19 sticks. Counting the sticks drawn gives 19, so option C is right.",
+      "as": "চিত্ৰখন 6 টা বৰ্গৰ শাৰী য'ত বৰ্গবোৰ কাষে-কাষে লগা আছে। প্ৰথম বৰ্গত চাৰিখন মাৰিবাঁহ লাগে আৰু প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে তিনিখনকৈ যোগ কৰে: 4 + 3 x 5 = 19। চিত্ৰত গণিলে 19 পোৱা যায়, গতিকে C শুদ্ধ।"
     }
   },
   {
@@ -442,26 +442,26 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"40\" x2=\"20\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"40\" x2=\"72\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"40\" x2=\"98\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"40\" x2=\"124\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"40\" x2=\"176\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"40\" x2=\"202\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"40\" x2=\"46\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"66\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"72\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"66\" x2=\"72\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"40\" x2=\"98\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"66\" x2=\"98\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"40\" x2=\"124\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"66\" x2=\"124\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"40\" x2=\"150\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"66\" x2=\"150\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"40\" x2=\"176\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"66\" x2=\"176\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"40\" x2=\"202\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"66\" x2=\"202\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "28",
-        "as": "28"
+        "en": "22",
+        "as": "22"
       },
       {
         "en": "21",
         "as": "21"
       },
       {
-        "en": "22",
-        "as": "22"
+        "en": "28",
+        "as": "28"
       },
       {
         "en": "15",
         "as": "15"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Each new square shares one side, so n squares need 3n + 1 = 22 matchsticks.",
-      "as": "প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে n বৰ্গৰ বাবে 3n + 1 = 22 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a row of 7 squares joined side by side. The first square takes four sticks and every square after it shares one side, so each adds three more: 4 + 3 x 6 = 22 sticks. Counting the sticks drawn gives 22, so option A is right.",
+      "as": "চিত্ৰখন 7 টা বৰ্গৰ শাৰী য'ত বৰ্গবোৰ কাষে-কাষে লগা আছে। প্ৰথম বৰ্গত চাৰিখন মাৰিবাঁহ লাগে আৰু প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে তিনিখনকৈ যোগ কৰে: 4 + 3 x 6 = 22। চিত্ৰত গণিলে 22 পোৱা যায়, গতিকে A শুদ্ধ।"
     }
   },
   {
@@ -473,12 +473,12 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"40\" x2=\"20\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"40\" x2=\"72\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"40\" x2=\"98\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"40\" x2=\"124\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"40\" x2=\"150\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"40\" x2=\"176\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"40\" x2=\"202\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"228\" y1=\"40\" x2=\"228\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"40\" x2=\"46\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"66\" x2=\"46\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"40\" x2=\"72\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"66\" x2=\"72\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"40\" x2=\"98\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"66\" x2=\"98\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"40\" x2=\"124\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"66\" x2=\"124\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"40\" x2=\"150\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"66\" x2=\"150\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"40\" x2=\"176\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"66\" x2=\"176\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"40\" x2=\"202\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"176\" y1=\"66\" x2=\"202\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"40\" x2=\"228\" y2=\"40\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"202\" y1=\"66\" x2=\"228\" y2=\"66\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "25",
-        "as": "25"
-      },
-      {
         "en": "17",
         "as": "17"
+      },
+      {
+        "en": "25",
+        "as": "25"
       },
       {
         "en": "24",
@@ -489,10 +489,10 @@
         "as": "32"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Each new square shares one side, so n squares need 3n + 1 = 25 matchsticks.",
-      "as": "প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে n বৰ্গৰ বাবে 3n + 1 = 25 মাৰিবাঁহ লাগে।"
+      "en": "The figure is a row of 8 squares joined side by side. The first square takes four sticks and every square after it shares one side, so each adds three more: 4 + 3 x 7 = 25 sticks. Counting the sticks drawn gives 25, so option B is right.",
+      "as": "চিত্ৰখন 8 টা বৰ্গৰ শাৰী য'ত বৰ্গবোৰ কাষে-কাষে লগা আছে। প্ৰথম বৰ্গত চাৰিখন মাৰিবাঁহ লাগে আৰু প্ৰতিটো নতুন বৰ্গই এটা বাহু ভাগ কৰে, গতিকে প্ৰতিটোৱে তিনিখনকৈ যোগ কৰে: 4 + 3 x 7 = 25। চিত্ৰত গণিলে 25 পোৱা যায়, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -504,12 +504,12 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 130\" width=\"170\" height=\"130\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"126\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"72\" y2=\"30\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"56\" x2=\"72\" y2=\"56\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"82\" x2=\"72\" y2=\"82\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"30\" x2=\"20\" y2=\"82\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"30\" x2=\"46\" y2=\"82\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"30\" x2=\"72\" y2=\"82\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "8",
-        "as": "8"
-      },
-      {
         "en": "12",
         "as": "12"
+      },
+      {
+        "en": "8",
+        "as": "8"
       },
       {
         "en": "14",
@@ -520,10 +520,10 @@
         "as": "10"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "An m x n grid needs 2mn + m + n = 12 matchsticks.",
-      "as": "m x n জালিকাৰ বাবে 2mn + m + n = 12 মাৰিবাঁহ লাগে।"
+      "en": "The drawing is a grid of 2 rows and 2 columns of unit cells. A grid this size needs 2 x 2 x 2 + 2 + 2 = 12 sticks, because the 4 cells share their inside edges: 3 horizontal lines of 2 sticks and 3 vertical lines of 2 sticks. Counting them gives 12, so option A is right.",
+      "as": "চিত্ৰখন 2 শাৰী আৰু 2 স্তম্ভৰ জালিকা। এনে জালিকাত 2 x 2 x 2 + 2 + 2 = 12 খন মাৰিবাঁহ লাগে, কাৰণ 4 টা ঘৰে ভিতৰৰ বাহু ভাগ কৰে: 2 খনকৈ মাৰিবাঁহৰ 3 শাৰী আৰু 2 খনকৈ মাৰিবাঁহৰ 3 স্তম্ভ। গণিলে 12 পোৱা যায়, গতিকে A শুদ্ধ।"
     }
   },
   {
@@ -535,8 +535,8 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 130\" width=\"170\" height=\"130\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"126\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"72\" y2=\"30\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"56\" x2=\"72\" y2=\"56\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"82\" x2=\"72\" y2=\"82\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"108\" x2=\"72\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"30\" x2=\"20\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"30\" x2=\"46\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"30\" x2=\"72\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "15",
-        "as": "15"
+        "en": "17",
+        "as": "17"
       },
       {
         "en": "19",
@@ -547,14 +547,14 @@
         "as": "12"
       },
       {
-        "en": "17",
-        "as": "17"
+        "en": "15",
+        "as": "15"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "An m x n grid needs 2mn + m + n = 17 matchsticks.",
-      "as": "m x n জালিকাৰ বাবে 2mn + m + n = 17 মাৰিবাঁহ লাগে।"
+      "en": "The drawing is a grid of 3 rows and 2 columns of unit cells. A grid this size needs 2 x 3 x 2 + 3 + 2 = 17 sticks, because the 6 cells share their inside edges: 4 horizontal lines of 2 sticks and 3 vertical lines of 3 sticks. Counting them gives 17, so option A is right.",
+      "as": "চিত্ৰখন 3 শাৰী আৰু 2 স্তম্ভৰ জালিকা। এনে জালিকাত 2 x 3 x 2 + 3 + 2 = 17 খন মাৰিবাঁহ লাগে, কাৰণ 6 টা ঘৰে ভিতৰৰ বাহু ভাগ কৰে: 2 খনকৈ মাৰিবাঁহৰ 4 শাৰী আৰু 3 খনকৈ মাৰিবাঁহৰ 3 স্তম্ভ। গণিলে 17 পোৱা যায়, গতিকে A শুদ্ধ।"
     }
   },
   {
@@ -584,8 +584,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "An m x n grid needs 2mn + m + n = 24 matchsticks.",
-      "as": "m x n জালিকাৰ বাবে 2mn + m + n = 24 মাৰিবাঁহ লাগে।"
+      "en": "The drawing is a grid of 3 rows and 3 columns of unit cells. A grid this size needs 2 x 3 x 3 + 3 + 3 = 24 sticks, because the 9 cells share their inside edges: 4 horizontal lines of 3 sticks and 4 vertical lines of 3 sticks. Counting them gives 24, so option D is right.",
+      "as": "চিত্ৰখন 3 শাৰী আৰু 3 স্তম্ভৰ জালিকা। এনে জালিকাত 2 x 3 x 3 + 3 + 3 = 24 খন মাৰিবাঁহ লাগে, কাৰণ 9 টা ঘৰে ভিতৰৰ বাহু ভাগ কৰে: 3 খনকৈ মাৰিবাঁহৰ 4 শাৰী আৰু 3 খনকৈ মাৰিবাঁহৰ 4 স্তম্ভ। গণিলে 24 পোৱা যায়, গতিকে D শুদ্ধ।"
     }
   },
   {
@@ -601,22 +601,22 @@
         "as": "6"
       },
       {
-        "en": "8",
-        "as": "8"
+        "en": "10",
+        "as": "10"
       },
       {
         "en": "12",
         "as": "12"
       },
       {
-        "en": "10",
-        "as": "10"
+        "en": "8",
+        "as": "8"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "An m x n grid needs 2mn + m + n = 10 matchsticks.",
-      "as": "m x n জালিকাৰ বাবে 2mn + m + n = 10 মাৰিবাঁহ লাগে।"
+      "en": "The drawing is a grid of 1 rows and 3 columns of unit cells. A grid this size needs 2 x 1 x 3 + 1 + 3 = 10 sticks, because the 3 cells share their inside edges: 2 horizontal lines of 3 sticks and 4 vertical lines of 1 sticks. Counting them gives 10, so option B is right.",
+      "as": "চিত্ৰখন 1 শাৰী আৰু 3 স্তম্ভৰ জালিকা। এনে জালিকাত 2 x 1 x 3 + 1 + 3 = 10 খন মাৰিবাঁহ লাগে, কাৰণ 3 টা ঘৰে ভিতৰৰ বাহু ভাগ কৰে: 3 খনকৈ মাৰিবাঁহৰ 2 শাৰী আৰু 1 খনকৈ মাৰিবাঁহৰ 4 স্তম্ভ। গণিলে 10 পোৱা যায়, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -628,26 +628,26 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 130\" width=\"170\" height=\"130\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"126\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"72\" y2=\"30\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"56\" x2=\"72\" y2=\"56\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"82\" x2=\"72\" y2=\"82\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"108\" x2=\"72\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"134\" x2=\"72\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"30\" x2=\"20\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"30\" x2=\"46\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"30\" x2=\"72\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "22",
-        "as": "22"
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "24",
         "as": "24"
       },
       {
-        "en": "16",
-        "as": "16"
+        "en": "22",
+        "as": "22"
       },
       {
         "en": "20",
         "as": "20"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "An m x n grid needs 2mn + m + n = 22 matchsticks.",
-      "as": "m x n জালিকাৰ বাবে 2mn + m + n = 22 মাৰিবাঁহ লাগে।"
+      "en": "The drawing is a grid of 2 rows and 4 columns of unit cells. A grid this size needs 2 x 2 x 4 + 2 + 4 = 22 sticks, because the 8 cells share their inside edges: 3 horizontal lines of 4 sticks and 5 vertical lines of 2 sticks. Counting them gives 22, so option C is right.",
+      "as": "চিত্ৰখন 2 শাৰী আৰু 4 স্তম্ভৰ জালিকা। এনে জালিকাত 2 x 2 x 4 + 2 + 4 = 22 খন মাৰিবাঁহ লাগে, কাৰণ 8 টা ঘৰে ভিতৰৰ বাহু ভাগ কৰে: 4 খনকৈ মাৰিবাঁহৰ 3 শাৰী আৰু 2 খনকৈ মাৰিবাঁহৰ 5 স্তম্ভ। গণিলে 22 পোৱা যায়, গতিকে C শুদ্ধ।"
     }
   },
   {
@@ -677,8 +677,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "An m x n grid needs 2mn + m + n = 31 matchsticks.",
-      "as": "m x n জালিকাৰ বাবে 2mn + m + n = 31 মাৰিবাঁহ লাগে।"
+      "en": "The drawing is a grid of 4 rows and 3 columns of unit cells. A grid this size needs 2 x 4 x 3 + 4 + 3 = 31 sticks, because the 12 cells share their inside edges: 5 horizontal lines of 3 sticks and 4 vertical lines of 4 sticks. Counting them gives 31, so option D is right.",
+      "as": "চিত্ৰখন 4 শাৰী আৰু 3 স্তম্ভৰ জালিকা। এনে জালিকাত 2 x 4 x 3 + 4 + 3 = 31 খন মাৰিবাঁহ লাগে, কাৰণ 12 টা ঘৰে ভিতৰৰ বাহু ভাগ কৰে: 3 খনকৈ মাৰিবাঁহৰ 5 শাৰী আৰু 4 খনকৈ মাৰিবাঁহৰ 4 স্তম্ভ। গণিলে 31 পোৱা যায়, গতিকে D শুদ্ধ।"
     }
   },
   {
@@ -690,8 +690,8 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 130\" width=\"170\" height=\"130\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"126\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"124\" y2=\"30\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"56\" x2=\"124\" y2=\"56\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"82\" x2=\"124\" y2=\"82\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"108\" x2=\"124\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"134\" x2=\"124\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"30\" x2=\"20\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"30\" x2=\"46\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"72\" y1=\"30\" x2=\"72\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"98\" y1=\"30\" x2=\"98\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"124\" y1=\"30\" x2=\"124\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "40",
-        "as": "40"
+        "en": "38",
+        "as": "38"
       },
       {
         "en": "42",
@@ -702,14 +702,14 @@
         "as": "32"
       },
       {
-        "en": "38",
-        "as": "38"
+        "en": "40",
+        "as": "40"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "An m x n grid needs 2mn + m + n = 40 matchsticks.",
-      "as": "m x n জালিকাৰ বাবে 2mn + m + n = 40 মাৰিবাঁহ লাগে।"
+      "en": "The drawing is a grid of 4 rows and 4 columns of unit cells. A grid this size needs 2 x 4 x 4 + 4 + 4 = 40 sticks, because the 16 cells share their inside edges: 5 horizontal lines of 4 sticks and 5 vertical lines of 4 sticks. Counting them gives 40, so option D is right.",
+      "as": "চিত্ৰখন 4 শাৰী আৰু 4 স্তম্ভৰ জালিকা। এনে জালিকাত 2 x 4 x 4 + 4 + 4 = 40 খন মাৰিবাঁহ লাগে, কাৰণ 16 টা ঘৰে ভিতৰৰ বাহু ভাগ কৰে: 4 খনকৈ মাৰিবাঁহৰ 5 শাৰী আৰু 4 খনকৈ মাৰিবাঁহৰ 5 স্তম্ভ। গণিলে 40 পোৱা যায়, গতিকে D শুদ্ধ।"
     }
   },
   {
@@ -721,12 +721,12 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 130\" width=\"170\" height=\"130\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"126\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"20\" y1=\"30\" x2=\"46\" y2=\"30\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"56\" x2=\"46\" y2=\"56\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"82\" x2=\"46\" y2=\"82\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"108\" x2=\"46\" y2=\"108\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"134\" x2=\"46\" y2=\"134\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"160\" x2=\"46\" y2=\"160\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"20\" y1=\"30\" x2=\"20\" y2=\"160\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><line x1=\"46\" y1=\"30\" x2=\"46\" y2=\"160\" stroke=\"#b45309\" stroke-width=\"3.4\" stroke-linecap=\"round\"/></svg>",
     "options": [
       {
-        "en": "16",
-        "as": "16"
-      },
-      {
         "en": "14",
         "as": "14"
+      },
+      {
+        "en": "16",
+        "as": "16"
       },
       {
         "en": "10",
@@ -737,10 +737,10 @@
         "as": "18"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "An m x n grid needs 2mn + m + n = 16 matchsticks.",
-      "as": "m x n জালিকাৰ বাবে 2mn + m + n = 16 মাৰিবাঁহ লাগে।"
+      "en": "The drawing is a grid of 1 rows and 5 columns of unit cells. A grid this size needs 2 x 1 x 5 + 1 + 5 = 16 sticks, because the 5 cells share their inside edges: 2 horizontal lines of 5 sticks and 6 vertical lines of 1 sticks. Counting them gives 16, so option B is right.",
+      "as": "চিত্ৰখন 1 শাৰী আৰু 5 স্তম্ভৰ জালিকা। এনে জালিকাত 2 x 1 x 5 + 1 + 5 = 16 খন মাৰিবাঁহ লাগে, কাৰণ 5 টা ঘৰে ভিতৰৰ বাহু ভাগ কৰে: 5 খনকৈ মাৰিবাঁহৰ 2 শাৰী আৰু 1 খনকৈ মাৰিবাঁহৰ 6 স্তম্ভ। গণিলে 16 পোৱা যায়, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -770,8 +770,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "An m x n grid needs 2mn + m + n = 27 matchsticks.",
-      "as": "m x n জালিকাৰ বাবে 2mn + m + n = 27 মাৰিবাঁহ লাগে।"
+      "en": "The drawing is a grid of 5 rows and 2 columns of unit cells. A grid this size needs 2 x 5 x 2 + 5 + 2 = 27 sticks, because the 10 cells share their inside edges: 6 horizontal lines of 2 sticks and 3 vertical lines of 5 sticks. Counting them gives 27, so option A is right.",
+      "as": "চিত্ৰখন 5 শাৰী আৰু 2 স্তম্ভৰ জালিকা। এনে জালিকাত 2 x 5 x 2 + 5 + 2 = 27 খন মাৰিবাঁহ লাগে, কাৰণ 10 টা ঘৰে ভিতৰৰ বাহু ভাগ কৰে: 2 খনকৈ মাৰিবাঁহৰ 6 শাৰী আৰু 5 খনকৈ মাৰিবাঁহৰ 3 স্তম্ভ। গণিলে 27 পোৱা যায়, গতিকে A শুদ্ধ।"
     }
   },
   {
@@ -783,10 +783,10 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 352 120\" width=\"352\" height=\"120\"><rect x=\"1\" y=\"1\" width=\"350\" height=\"118\" rx=\"12\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><rect x=\"10\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(10,10)\"><polygon points=\"30,20 30,80 90,80\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></g><text x=\"176\" y=\"73\" font-size=\"34\" font-family=\"Arial, Helvetica, sans-serif\" font-weight=\"700\" text-anchor=\"middle\" fill=\"#94a3b8\"></text><rect x=\"242\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(242,10)\"><polygon points=\"30,20 30,80 90,80\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.4\" stroke-linejoin=\"round\"/></g></svg>",
     "options": [
       {
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><polygon points=\"50,24 74.727,41.966 65.282,71.034 34.718,71.034 25.273,41.966\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><rect x=\"30.201\" y=\"30.201\" width=\"39.598\" height=\"39.598\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g></svg>"
       },
       {
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><rect x=\"30.201\" y=\"30.201\" width=\"39.598\" height=\"39.598\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><polygon points=\"50,24 74.727,41.966 65.282,71.034 34.718,71.034 25.273,41.966\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g></svg>"
       },
       {
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><polygon points=\"50,22.7 56.74,40.724 75.964,41.564 60.905,53.543 66.047,72.086 50,61.466 33.953,72.086 39.095,53.543 24.036,41.564 43.26,40.724\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g></svg>"
@@ -795,10 +795,10 @@
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><circle cx=\"50\" cy=\"50\" r=\"24.44\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g></svg>"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Two identical right isosceles triangles join along their equal sides to make a square.",
-      "as": "দুটা একে সমকোণী সমদ্বিবাহু ত্ৰিভুজ সমান বাহুৰে জোৰা লগালে এটা বৰ্গ বনাব পাৰি।"
+      "en": "Both pieces are identical right isosceles triangles, and the question is which outline they make when they are joined along a matching side. Putting the two pieces together leaves an outline with 4 straight sides and no gap, so the result is a square. Of the four options only B has that outline, so B is the figure that can be made.",
+      "as": "দুয়োটা টুকুৰা একে সমকোণী সমদ্বিবাহু ত্ৰিভুজ আৰু প্ৰশ্নটো হ'ল সিহঁতক মিলা বাহুৰে জোৰা লগালে কি আকৃতি হয়। দুয়োটা টুকুৰা লগালে 4 টা পোন বাহুৰ এটা বন্ধ পৰিসীমা হয় আৰু মাজত ফাঁক নাথাকে, গতিকে ফলটো এটা বৰ্গ। চাৰিটা বিকল্পৰ মাজত কেৱল B ৰ পৰিসীমা এনে, গতিকে A শুদ্ধ।"
     }
   },
   {
@@ -824,8 +824,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Two identical equilateral triangles join base to base to make a rhombus.",
-      "as": "দুটা একে সমবাহু ত্ৰিভুজ ভূমি-ভূমি জোৰা লগালে এটা ৰম্বাছ বনাব পাৰি।"
+      "en": "Both pieces are identical equilateral triangles, and the question is which outline they make when they are joined along a matching side. Putting the two pieces together leaves an outline with 4 straight sides and no gap, so the result is a rhombus. Of the four options only B has that outline, so B is the figure that can be made.",
+      "as": "দুয়োটা টুকুৰা একে সমবাহু ত্ৰিভুজ আৰু প্ৰশ্নটো হ'ল সিহঁতক মিলা বাহুৰে জোৰা লগালে কি আকৃতি হয়। দুয়োটা টুকুৰা লগালে 4 টা পোন বাহুৰ এটা বন্ধ পৰিসীমা হয় আৰু মাজত ফাঁক নাথাকে, গতিকে ফলটো এটা ৰম্বাছ। চাৰিটা বিকল্পৰ মাজত কেৱল B ৰ পৰিসীমা এনে, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -840,19 +840,19 @@
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><circle cx=\"50\" cy=\"50\" r=\"24.44\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g></svg>"
       },
       {
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><polygon points=\"50,22.7 56.74,40.724 75.964,41.564 60.905,53.543 66.047,72.086 50,61.466 33.953,72.086 39.095,53.543 24.036,41.564 43.26,40.724\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><rect x=\"25\" y=\"40\" width=\"50\" height=\"20\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.4\"/></g></svg>"
       },
       {
         "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><polygon points=\"50,22 74.249,64 25.751,64\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g></svg>"
       },
       {
-        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><rect x=\"25\" y=\"40\" width=\"50\" height=\"20\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.4\"/></g></svg>"
+        "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 110 110\" width=\"110\" height=\"110\"><rect x=\"1\" y=\"1\" width=\"108\" height=\"108\" rx=\"8\" fill=\"#ffffff\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><g transform=\"scale(1.1)\"><polygon points=\"50,22.7 56.74,40.724 75.964,41.564 60.905,53.543 66.047,72.086 50,61.466 33.953,72.086 39.095,53.543 24.036,41.564 43.26,40.724\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g></svg>"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Two identical rectangles join along their long sides to make a larger rectangle.",
-      "as": "দুটা একে আয়ত দীঘল বাহুৰে জোৰা লগালে এটা ডাঙৰ আয়ত বনাব পাৰি।"
+      "en": "Both pieces are identical rectangles, and the question is which outline they make when they are joined along a matching side. Putting the two pieces together leaves an outline with 4 straight sides and no gap, so the result is a larger rectangle. Of the four options only D has that outline, so D is the figure that can be made.",
+      "as": "দুয়োটা টুকুৰা একে আয়ত আৰু প্ৰশ্নটো হ'ল সিহঁতক মিলা বাহুৰে জোৰা লগালে কি আকৃতি হয়। দুয়োটা টুকুৰা লগালে 4 টা পোন বাহুৰ এটা বন্ধ পৰিসীমা হয় আৰু মাজত ফাঁক নাথাকে, গতিকে ফলটো এটা ডাঙৰ আয়ত। চাৰিটা বিকল্পৰ মাজত কেৱল D ৰ পৰিসীমা এনে, গতিকে B শুদ্ধ।"
     }
   },
   {
@@ -882,8 +882,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Three figures have the same shape (triangle) and figure 1 is a square, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ত্ৰিভুজ) আৰু 1 নম্বৰটো বৰ্গ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 2, 3 and 4 are all triangles, each with 3 straight sides, while figure 1 is a square with 4 sides. Shape is the property that groups these figures, and figure 1 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "2, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা ত্ৰিভুজ, প্ৰতিটোৰে 3 টা বাহু, কিন্তু 1 নম্বৰ চিত্ৰটো বৰ্গ যাৰ 4 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 1 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -899,22 +899,22 @@
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "1",
         "as": "1"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Three figures have the same shape (triangle) and figure 2 is a square, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ত্ৰিভুজ) আৰু 2 নম্বৰটো বৰ্গ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 3 and 4 are all triangles, each with 3 straight sides, while figure 2 is a square with 4 sides. Shape is the property that groups these figures, and figure 2 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা ত্ৰিভুজ, প্ৰতিটোৰে 3 টা বাহু, কিন্তু 2 নম্বৰ চিত্ৰটো বৰ্গ যাৰ 4 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 2 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -930,22 +930,22 @@
         "as": "2"
       },
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "4",
         "as": "4"
+      },
+      {
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "1",
         "as": "1"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Three figures have the same shape (triangle) and figure 3 is a square, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ত্ৰিভুজ) আৰু 3 নম্বৰটো বৰ্গ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 4 are all triangles, each with 3 straight sides, while figure 3 is a square with 4 sides. Shape is the property that groups these figures, and figure 3 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা ত্ৰিভুজ, প্ৰতিটোৰে 3 টা বাহু, কিন্তু 3 নম্বৰ চিত্ৰটো বৰ্গ যাৰ 4 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 3 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -957,12 +957,12 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 120\" width=\"468\" height=\"120\"><rect x=\"1\" y=\"1\" width=\"466\" height=\"118\" rx=\"12\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><rect x=\"10\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(10,10)\"><polygon points=\"50,22 74.249,64 25.751,64\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"126\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(126,10)\"><polygon points=\"50,22 74.249,64 25.751,64\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"242\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(242,10)\"><polygon points=\"50,22 74.249,64 25.751,64\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"358\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(358,10)\"><rect x=\"30.201\" y=\"30.201\" width=\"39.598\" height=\"39.598\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g></svg>",
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "1",
@@ -973,10 +973,10 @@
         "as": "3"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Three figures have the same shape (triangle) and figure 4 is a square, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ত্ৰিভুজ) আৰু 4 নম্বৰটো বৰ্গ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 3 are all triangles, each with 3 straight sides, while figure 4 is a square with 4 sides. Shape is the property that groups these figures, and figure 4 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 3 নম্বৰ চিত্ৰ তিনিওটা ত্ৰিভুজ, প্ৰতিটোৰে 3 টা বাহু, কিন্তু 4 নম্বৰ চিত্ৰটো বৰ্গ যাৰ 4 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 4 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -988,8 +988,8 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 120\" width=\"468\" height=\"120\"><rect x=\"1\" y=\"1\" width=\"466\" height=\"118\" rx=\"12\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><rect x=\"10\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(10,10)\"><polygon points=\"50,22 76.63,41.348 66.458,72.652 33.542,72.652 23.37,41.348\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"126\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(126,10)\"><rect x=\"30.201\" y=\"30.201\" width=\"39.598\" height=\"39.598\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g><rect x=\"242\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(242,10)\"><rect x=\"30.201\" y=\"30.201\" width=\"39.598\" height=\"39.598\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g><rect x=\"358\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(358,10)\"><rect x=\"30.201\" y=\"30.201\" width=\"39.598\" height=\"39.598\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g></svg>",
     "options": [
       {
-        "en": "1",
-        "as": "1"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
@@ -1000,14 +1000,14 @@
         "as": "3"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "1",
+        "as": "1"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (square) and figure 1 is a pentagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (বৰ্গ) আৰু 1 নম্বৰটো পঞ্চভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 2, 3 and 4 are all squares, each with 4 straight sides, while figure 1 is a pentagon with 5 sides. Shape is the property that groups these figures, and figure 1 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "2, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা বৰ্গ, প্ৰতিটোৰে 4 টা বাহু, কিন্তু 1 নম্বৰ চিত্ৰটো পঞ্চভুজ যাৰ 5 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 1 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1027,18 +1027,18 @@
         "as": "1"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (square) and figure 2 is a pentagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (বৰ্গ) আৰু 2 নম্বৰটো পঞ্চভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 3 and 4 are all squares, each with 4 straight sides, while figure 2 is a pentagon with 5 sides. Shape is the property that groups these figures, and figure 2 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা বৰ্গ, প্ৰতিটোৰে 4 টা বাহু, কিন্তু 2 নম্বৰ চিত্ৰটো পঞ্চভুজ যাৰ 5 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 2 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1054,22 +1054,22 @@
         "as": "2"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "1",
+        "as": "1"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Three figures have the same shape (square) and figure 3 is a pentagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (বৰ্গ) আৰু 3 নম্বৰটো পঞ্চভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 4 are all squares, each with 4 straight sides, while figure 3 is a pentagon with 5 sides. Shape is the property that groups these figures, and figure 3 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা বৰ্গ, প্ৰতিটোৰে 4 টা বাহু, কিন্তু 3 নম্বৰ চিত্ৰটো পঞ্চভুজ যাৰ 5 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 3 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1085,22 +1085,22 @@
         "as": "3"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Three figures have the same shape (square) and figure 4 is a pentagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (বৰ্গ) আৰু 4 নম্বৰটো পঞ্চভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 3 are all squares, each with 4 straight sides, while figure 4 is a pentagon with 5 sides. Shape is the property that groups these figures, and figure 4 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 3 নম্বৰ চিত্ৰ তিনিওটা বৰ্গ, প্ৰতিটোৰে 4 টা বাহু, কিন্তু 4 নম্বৰ চিত্ৰটো পঞ্চভুজ যাৰ 5 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 4 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1130,8 +1130,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Three figures have the same shape (pentagon) and figure 1 is a hexagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (পঞ্চভুজ) আৰু 1 নম্বৰটো ষড়ভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 2, 3 and 4 are all pentagons, each with 5 straight sides, while figure 1 is a hexagon with 6 sides. Shape is the property that groups these figures, and figure 1 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "2, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা পঞ্চভুজ, প্ৰতিটোৰে 5 টা বাহু, কিন্তু 1 নম্বৰ চিত্ৰটো ষড়ভুজ যাৰ 6 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 1 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1151,18 +1151,18 @@
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "3",
         "as": "3"
+      },
+      {
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (pentagon) and figure 2 is a hexagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (পঞ্চভুজ) আৰু 2 নম্বৰটো ষড়ভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 3 and 4 are all pentagons, each with 5 straight sides, while figure 2 is a hexagon with 6 sides. Shape is the property that groups these figures, and figure 2 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা পঞ্চভুজ, প্ৰতিটোৰে 5 টা বাহু, কিন্তু 2 নম্বৰ চিত্ৰটো ষড়ভুজ যাৰ 6 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 2 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1192,8 +1192,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Three figures have the same shape (pentagon) and figure 3 is a hexagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (পঞ্চভুজ) আৰু 3 নম্বৰটো ষড়ভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 4 are all pentagons, each with 5 straight sides, while figure 3 is a hexagon with 6 sides. Shape is the property that groups these figures, and figure 3 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা পঞ্চভুজ, প্ৰতিটোৰে 5 টা বাহু, কিন্তু 3 নম্বৰ চিত্ৰটো ষড়ভুজ যাৰ 6 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 3 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1223,8 +1223,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Three figures have the same shape (pentagon) and figure 4 is a hexagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (পঞ্চভুজ) আৰু 4 নম্বৰটো ষড়ভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 3 are all pentagons, each with 5 straight sides, while figure 4 is a hexagon with 6 sides. Shape is the property that groups these figures, and figure 4 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 3 নম্বৰ চিত্ৰ তিনিওটা পঞ্চভুজ, প্ৰতিটোৰে 5 টা বাহু, কিন্তু 4 নম্বৰ চিত্ৰটো ষড়ভুজ যাৰ 6 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 4 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1240,22 +1240,22 @@
         "as": "3"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Three figures have the same shape (hexagon) and figure 1 is a heptagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ষড়ভুজ) আৰু 1 নম্বৰটো সপ্তভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 2, 3 and 4 are all hexagons, each with 6 straight sides, while figure 1 is a heptagon with 7 sides. Shape is the property that groups these figures, and figure 1 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "2, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা ষড়ভুজ, প্ৰতিটোৰে 6 টা বাহু, কিন্তু 1 নম্বৰ চিত্ৰটো সপ্তভুজ যাৰ 7 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 1 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1285,8 +1285,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (hexagon) and figure 2 is a heptagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ষড়ভুজ) আৰু 2 নম্বৰটো সপ্তভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 3 and 4 are all hexagons, each with 6 straight sides, while figure 2 is a heptagon with 7 sides. Shape is the property that groups these figures, and figure 2 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা ষড়ভুজ, প্ৰতিটোৰে 6 টা বাহু, কিন্তু 2 নম্বৰ চিত্ৰটো সপ্তভুজ যাৰ 7 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 2 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1298,26 +1298,26 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 120\" width=\"468\" height=\"120\"><rect x=\"1\" y=\"1\" width=\"466\" height=\"118\" rx=\"12\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><rect x=\"10\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(10,10)\"><polygon points=\"50,22 74.249,36 74.249,64 50,78 25.751,64 25.751,36\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"126\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(126,10)\"><polygon points=\"50,22 74.249,36 74.249,64 50,78 25.751,64 25.751,36\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"242\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(242,10)\"><polygon points=\"50,22 71.891,32.542 77.298,56.231 62.149,75.227 37.851,75.227 22.702,56.231 28.109,32.542\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"358\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(358,10)\"><polygon points=\"50,22 74.249,36 74.249,64 50,78 25.751,64 25.751,36\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g></svg>",
     "options": [
       {
-        "en": "3",
-        "as": "3"
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "1",
         "as": "1"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Three figures have the same shape (hexagon) and figure 3 is a heptagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ষড়ভুজ) আৰু 3 নম্বৰটো সপ্তভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 4 are all hexagons, each with 6 straight sides, while figure 3 is a heptagon with 7 sides. Shape is the property that groups these figures, and figure 3 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা ষড়ভুজ, প্ৰতিটোৰে 6 টা বাহু, কিন্তু 3 নম্বৰ চিত্ৰটো সপ্তভুজ যাৰ 7 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 3 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1347,8 +1347,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Three figures have the same shape (hexagon) and figure 4 is a heptagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ষড়ভুজ) আৰু 4 নম্বৰটো সপ্তভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 3 are all hexagons, each with 6 straight sides, while figure 4 is a heptagon with 7 sides. Shape is the property that groups these figures, and figure 4 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 3 নম্বৰ চিত্ৰ তিনিওটা ষড়ভুজ, প্ৰতিটোৰে 6 টা বাহু, কিন্তু 4 নম্বৰ চিত্ৰটো সপ্তভুজ যাৰ 7 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 4 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1360,12 +1360,12 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 120\" width=\"468\" height=\"120\"><rect x=\"1\" y=\"1\" width=\"466\" height=\"118\" rx=\"12\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><rect x=\"10\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(10,10)\"><polygon points=\"50,22 69.799,30.201 78,50 69.799,69.799 50,78 30.201,69.799 22,50 30.201,30.201\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"126\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(126,10)\"><polygon points=\"50,22 71.891,32.542 77.298,56.231 62.149,75.227 37.851,75.227 22.702,56.231 28.109,32.542\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"242\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(242,10)\"><polygon points=\"50,22 71.891,32.542 77.298,56.231 62.149,75.227 37.851,75.227 22.702,56.231 28.109,32.542\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"358\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(358,10)\"><polygon points=\"50,22 71.891,32.542 77.298,56.231 62.149,75.227 37.851,75.227 22.702,56.231 28.109,32.542\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g></svg>",
     "options": [
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
@@ -1376,10 +1376,10 @@
         "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Three figures have the same shape (heptagon) and figure 1 is a octagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (সপ্তভুজ) আৰু 1 নম্বৰটো অষ্টভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 2, 3 and 4 are all heptagons, each with 7 straight sides, while figure 1 is a octagon with 8 sides. Shape is the property that groups these figures, and figure 1 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "2, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা সপ্তভুজ, প্ৰতিটোৰে 7 টা বাহু, কিন্তু 1 নম্বৰ চিত্ৰটো অষ্টভুজ যাৰ 8 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 1 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1409,8 +1409,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Three figures have the same shape (heptagon) and figure 2 is a octagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (সপ্তভুজ) আৰু 2 নম্বৰটো অষ্টভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 3 and 4 are all heptagons, each with 7 straight sides, while figure 2 is a octagon with 8 sides. Shape is the property that groups these figures, and figure 2 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা সপ্তভুজ, প্ৰতিটোৰে 7 টা বাহু, কিন্তু 2 নম্বৰ চিত্ৰটো অষ্টভুজ যাৰ 8 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 2 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1422,8 +1422,8 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 120\" width=\"468\" height=\"120\"><rect x=\"1\" y=\"1\" width=\"466\" height=\"118\" rx=\"12\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><rect x=\"10\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(10,10)\"><polygon points=\"50,22 71.891,32.542 77.298,56.231 62.149,75.227 37.851,75.227 22.702,56.231 28.109,32.542\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"126\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(126,10)\"><polygon points=\"50,22 71.891,32.542 77.298,56.231 62.149,75.227 37.851,75.227 22.702,56.231 28.109,32.542\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"242\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(242,10)\"><polygon points=\"50,22 69.799,30.201 78,50 69.799,69.799 50,78 30.201,69.799 22,50 30.201,30.201\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g><rect x=\"358\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(358,10)\"><polygon points=\"50,22 71.891,32.542 77.298,56.231 62.149,75.227 37.851,75.227 22.702,56.231 28.109,32.542\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/></g></svg>",
     "options": [
       {
-        "en": "3",
-        "as": "3"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "4",
@@ -1434,14 +1434,14 @@
         "as": "1"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "3",
+        "as": "3"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (heptagon) and figure 3 is a octagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (সপ্তভুজ) আৰু 3 নম্বৰটো অষ্টভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 4 are all heptagons, each with 7 straight sides, while figure 3 is a octagon with 8 sides. Shape is the property that groups these figures, and figure 3 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা সপ্তভুজ, প্ৰতিটোৰে 7 টা বাহু, কিন্তু 3 নম্বৰ চিত্ৰটো অষ্টভুজ যাৰ 8 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 3 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1457,22 +1457,22 @@
         "as": "3"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "2",
         "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Three figures have the same shape (heptagon) and figure 4 is a octagon, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (সপ্তভুজ) আৰু 4 নম্বৰটো অষ্টভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 3 are all heptagons, each with 7 straight sides, while figure 4 is a octagon with 8 sides. Shape is the property that groups these figures, and figure 4 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 3 নম্বৰ চিত্ৰ তিনিওটা সপ্তভুজ, প্ৰতিটোৰে 7 টা বাহু, কিন্তু 4 নম্বৰ চিত্ৰটো অষ্টভুজ যাৰ 8 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 4 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1502,8 +1502,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Three figures have the same shape (octagon) and figure 1 is a triangle, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (অষ্টভুজ) আৰু 1 নম্বৰটো ত্ৰিভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 2, 3 and 4 are all octagons, each with 8 straight sides, while figure 1 is a triangle with 3 sides. Shape is the property that groups these figures, and figure 1 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "2, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা অষ্টভুজ, প্ৰতিটোৰে 8 টা বাহু, কিন্তু 1 নম্বৰ চিত্ৰটো ত্ৰিভুজ যাৰ 3 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 1 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1523,18 +1523,18 @@
         "as": "4"
       },
       {
-        "en": "2",
-        "as": "2"
-      },
-      {
         "en": "1",
         "as": "1"
+      },
+      {
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (octagon) and figure 2 is a triangle, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (অষ্টভুজ) আৰু 2 নম্বৰটো ত্ৰিভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 3 and 4 are all octagons, each with 8 straight sides, while figure 2 is a triangle with 3 sides. Shape is the property that groups these figures, and figure 2 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা অষ্টভুজ, প্ৰতিটোৰে 8 টা বাহু, কিন্তু 2 নম্বৰ চিত্ৰটো ত্ৰিভুজ যাৰ 3 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 2 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1564,8 +1564,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Three figures have the same shape (octagon) and figure 3 is a triangle, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (অষ্টভুজ) আৰু 3 নম্বৰটো ত্ৰিভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 4 are all octagons, each with 8 straight sides, while figure 3 is a triangle with 3 sides. Shape is the property that groups these figures, and figure 3 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা অষ্টভুজ, প্ৰতিটোৰে 8 টা বাহু, কিন্তু 3 নম্বৰ চিত্ৰটো ত্ৰিভুজ যাৰ 3 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 3 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1581,22 +1581,22 @@
         "as": "3"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "2",
         "as": "2"
       },
       {
-        "en": "1",
-        "as": "1"
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (octagon) and figure 4 is a triangle, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (অষ্টভুজ) আৰু 4 নম্বৰটো ত্ৰিভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 3 are all octagons, each with 8 straight sides, while figure 4 is a triangle with 3 sides. Shape is the property that groups these figures, and figure 4 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 3 নম্বৰ চিত্ৰ তিনিওটা অষ্টভুজ, প্ৰতিটোৰে 8 টা বাহু, কিন্তু 4 নম্বৰ চিত্ৰটো ত্ৰিভুজ যাৰ 3 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 4 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1626,8 +1626,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Three figures have the same shape (circle) and figure 1 is a square, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (বৃত্ত) আৰু 1 নম্বৰটো বৰ্গ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 2, 3 and 4 are all circles, each with 0 straight sides, while figure 1 is a square with 4 sides. Shape is the property that groups these figures, and figure 1 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "2, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা বৃত্ত, প্ৰতিটোৰে 0 টা বাহু, কিন্তু 1 নম্বৰ চিত্ৰটো বৰ্গ যাৰ 4 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 1 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1657,8 +1657,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (circle) and figure 2 is a square, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (বৃত্ত) আৰু 2 নম্বৰটো বৰ্গ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 3 and 4 are all circles, each with 0 straight sides, while figure 2 is a square with 4 sides. Shape is the property that groups these figures, and figure 2 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা বৃত্ত, প্ৰতিটোৰে 0 টা বাহু, কিন্তু 2 নম্বৰ চিত্ৰটো বৰ্গ যাৰ 4 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 2 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1670,12 +1670,12 @@
     "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 468 120\" width=\"468\" height=\"120\"><rect x=\"1\" y=\"1\" width=\"466\" height=\"118\" rx=\"12\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><rect x=\"10\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(10,10)\"><circle cx=\"50\" cy=\"50\" r=\"26.32\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g><rect x=\"126\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(126,10)\"><circle cx=\"50\" cy=\"50\" r=\"26.32\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g><rect x=\"242\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(242,10)\"><rect x=\"30.201\" y=\"30.201\" width=\"39.598\" height=\"39.598\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g><rect x=\"358\" y=\"10\" width=\"100\" height=\"100\" rx=\"8\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-width=\"1.4\"/><g transform=\"translate(358,10)\"><circle cx=\"50\" cy=\"50\" r=\"26.32\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.6\"/></g></svg>",
     "options": [
       {
-        "en": "3",
-        "as": "3"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "4",
@@ -1686,10 +1686,10 @@
         "as": "1"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Three figures have the same shape (circle) and figure 3 is a square, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (বৃত্ত) আৰু 3 নম্বৰটো বৰ্গ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 4 are all circles, each with 0 straight sides, while figure 3 is a square with 4 sides. Shape is the property that groups these figures, and figure 3 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা বৃত্ত, প্ৰতিটোৰে 0 টা বাহু, কিন্তু 3 নম্বৰ চিত্ৰটো বৰ্গ যাৰ 4 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 3 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1705,22 +1705,22 @@
         "as": "1"
       },
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "2",
         "as": "2"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "3",
         "as": "3"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Three figures have the same shape (circle) and figure 4 is a square, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (বৃত্ত) আৰু 4 নম্বৰটো বৰ্গ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 3 are all circles, each with 0 straight sides, while figure 4 is a square with 4 sides. Shape is the property that groups these figures, and figure 4 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 3 নম্বৰ চিত্ৰ তিনিওটা বৃত্ত, প্ৰতিটোৰে 0 টা বাহু, কিন্তু 4 নম্বৰ চিত্ৰটো বৰ্গ যাৰ 4 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 4 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1750,8 +1750,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Three figures have the same shape (diamond) and figure 1 is a triangle, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ৰম্বাছ) আৰু 1 নম্বৰটো ত্ৰিভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 2, 3 and 4 are all squares, each with 4 straight sides, while figure 1 is a triangle with 3 sides. Shape is the property that groups these figures, and figure 1 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "2, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা বৰ্গ, প্ৰতিটোৰে 4 টা বাহু, কিন্তু 1 নম্বৰ চিত্ৰটো ত্ৰিভুজ যাৰ 3 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 1 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1767,22 +1767,22 @@
         "as": "1"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "3",
+        "as": "3"
       },
       {
         "en": "4",
         "as": "4"
       },
       {
-        "en": "3",
-        "as": "3"
+        "en": "2",
+        "as": "2"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (diamond) and figure 2 is a triangle, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ৰম্বাছ) আৰু 2 নম্বৰটো ত্ৰিভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 3 and 4 are all squares, each with 4 straight sides, while figure 2 is a triangle with 3 sides. Shape is the property that groups these figures, and figure 2 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 3 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা বৰ্গ, প্ৰতিটোৰে 4 টা বাহু, কিন্তু 2 নম্বৰ চিত্ৰটো ত্ৰিভুজ যাৰ 3 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 2 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1812,8 +1812,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Three figures have the same shape (diamond) and figure 3 is a triangle, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ৰম্বাছ) আৰু 3 নম্বৰটো ত্ৰিভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 4 are all squares, each with 4 straight sides, while figure 3 is a triangle with 3 sides. Shape is the property that groups these figures, and figure 3 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 4 নম্বৰ চিত্ৰ তিনিওটা বৰ্গ, প্ৰতিটোৰে 4 টা বাহু, কিন্তু 3 নম্বৰ চিত্ৰটো ত্ৰিভুজ যাৰ 3 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 3 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1829,22 +1829,22 @@
         "as": "1"
       },
       {
-        "en": "4",
-        "as": "4"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "4",
+        "as": "4"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Three figures have the same shape (diamond) and figure 4 is a triangle, so it does not belong.",
-      "as": "তিনিটা চিত্ৰ একেই আকৃতি (ৰম্বাছ) আৰু 4 নম্বৰটো ত্ৰিভুজ, গতিকে ই দলৰ নহয়।"
+      "en": "Figures 1, 2 and 3 are all squares, each with 4 straight sides, while figure 4 is a triangle with 3 sides. Shape is the property that groups these figures, and figure 4 is the only one that breaks it, so it does not belong to the group; the other three match each other.",
+      "as": "1, 2 আৰু 3 নম্বৰ চিত্ৰ তিনিওটা বৰ্গ, প্ৰতিটোৰে 4 টা বাহু, কিন্তু 4 নম্বৰ চিত্ৰটো ত্ৰিভুজ যাৰ 3 টা বাহু। আকৃতিয়েই ইয়াত দল গঠন কৰা গুণ, আৰু 4 নম্বৰটোৱে মাত্ৰ সেই গুণটো ভাঙে, গতিকে ই দলৰ নহয়; বাকী তিনিটা ইটোৱে সিটোৰ লগত মিলে।"
     }
   },
   {
@@ -1873,9 +1873,10 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A 2 x 2 square is made of 4 unit squares.",
-      "as": "2 x 2 বৰ্গ 4 টা একক বৰ্গেৰে গঠিত।"
-    }
+      "en": "A 2 x 2 square is built from unit squares the way a window pane is: two rows of two, so 2 x 2 = 4 small squares fill it, and no other arrangement fits inside a square of that size. The answer is 4, option A is right.",
+      "as": "2 x 2 বৰ্গ এটা খিৰিকীৰ জালিকাৰ দৰে একক বৰ্গেৰে গঠিত: দুটা শাৰীত দুটাকৈ, গতিকে 2 x 2 = 4 টা সৰু বৰ্গই ইয়াক ভৰায়, আৰু সেই জোখৰ বৰ্গৰ ভিতৰত আন কোনো সজ্জা নাখায়। উত্তৰ 4, বিকল্প A শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"20\" x2=\"84\" y2=\"20\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"42\" x2=\"84\" y2=\"42\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"64\" x2=\"84\" y2=\"64\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"64\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"62\" y1=\"20\" x2=\"62\" y2=\"64\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"20\" x2=\"84\" y2=\"64\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-062",
@@ -1889,23 +1890,24 @@
         "as": "12"
       },
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "16",
         "as": "16"
+      },
+      {
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "6",
         "as": "6"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A 3 x 3 square is made of 9 unit squares.",
-      "as": "3 x 3 বৰ্গ 9 টা একক বৰ্গেৰে গঠিত।"
-    }
+      "en": "A 3 x 3 square holds three rows of three unit squares, which is 3 x 3 = 9 small squares in all; the rows and the columns must both be three because the big square has three units along each side. The answer is 9, option C is right.",
+      "as": "3 x 3 বৰ্গত তিনি শাৰীত তিনিকৈ একক বৰ্গ থাকে, মুঠ 3 x 3 = 9 টা সৰু বৰ্গ; শাৰী আৰু স্তম্ভ দুয়োটা তিনি হ'ব লাগে কাৰণ ডাঙৰ বৰ্গৰ প্ৰতিটো বাহু তিনি একক দীঘল। উত্তৰ 9, বিকল্প C শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"40\" y1=\"20\" x2=\"106\" y2=\"20\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"42\" x2=\"106\" y2=\"42\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"64\" x2=\"106\" y2=\"64\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"86\" x2=\"106\" y2=\"86\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"40\" y1=\"20\" x2=\"40\" y2=\"86\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"62\" y1=\"20\" x2=\"62\" y2=\"86\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"20\" x2=\"84\" y2=\"86\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"20\" x2=\"106\" y2=\"86\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-063",
@@ -1915,27 +1917,28 @@
     },
     "options": [
       {
-        "en": "1",
-        "as": "1"
+        "en": "2",
+        "as": "2"
       },
       {
         "en": "3",
         "as": "3"
       },
       {
-        "en": "2",
-        "as": "2"
+        "en": "1",
+        "as": "1"
       },
       {
         "en": "4",
         "as": "4"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "One diagonal divides a square into 2 triangles.",
-      "as": "এটা কৰ্ণই বৰ্গটো 2 টা ত্ৰিভুজত ভাগ কৰে।"
-    }
+      "en": "One diagonal runs from one corner of the square to the opposite corner and cuts the square into two matching triangles, each holding two sides of the square and the diagonal itself. Nothing else is closed, so a single cut makes 2 triangles, option A is right.",
+      "as": "এটা কৰ্ণই বৰ্গৰ এটা চুকৰ পৰা বিপৰীত চুকলৈ গৈ বৰ্গটো দুটা সমান ত্ৰিভুজত কাটে, প্ৰতিটোত বৰ্গৰ দুটা বাহু আৰু কৰ্ণটো থাকে। আন একো বন্ধ নহয়, গতিকে এটা কাটে 2 টা ত্ৰিভুজ কৰে, বিকল্প A শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><polygon points=\"55,20 125,20 125,90 55,90\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"55\" y1=\"20\" x2=\"125\" y2=\"90\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-064",
@@ -1963,9 +1966,10 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Both diagonals divide a square into 4 triangles.",
-      "as": "দুয়ো কৰ্ণই বৰ্গটো 4 টা ত্ৰিভুজত ভাগ কৰে।"
-    }
+      "en": "The two diagonals of a square cross at the middle and divide it into four matching triangles, each with one side of the square as its base and two half-diagonals as its other sides. Four triangles meet at the centre, so both diagonals make 4 triangles, option A is right.",
+      "as": "বৰ্গৰ দুয়োটা কৰ্ণে মাজত কটাকটি কৰি ইয়াক চাৰিটা সমান ত্ৰিভুজত ভাগ কৰে, প্ৰতিটোৰ ভূমি বৰ্গৰ এটা বাহু আৰু আন দুটা বাহু আধা কৰ্ণ। কেন্দ্ৰত চাৰিটা ত্ৰিভুজ মিলে, গতিকে দুয়োটা কৰ্ণই 4 টা ত্ৰিভুজ কৰে, বিকল্প A শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><polygon points=\"55,20 125,20 125,90 55,90\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"55\" y1=\"20\" x2=\"125\" y2=\"90\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"125\" y1=\"20\" x2=\"55\" y2=\"90\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-065",
@@ -1979,23 +1983,24 @@
         "as": "ত্ৰিভুজ"
       },
       {
-        "en": "rectangle",
-        "as": "আয়ত"
-      },
-      {
         "en": "circle",
         "as": "বৃত্ত"
+      },
+      {
+        "en": "rectangle",
+        "as": "আয়ত"
       },
       {
         "en": "square",
         "as": "বৰ্গ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Two squares side by side form a rectangle.",
-      "as": "দুটা বৰ্গ কাষে-কাষে থাকিলে এটা আয়ত হয়।"
-    }
+      "en": "Two identical squares placed side by side share one full side, so the outline that is left is longer than it is tall: its top and bottom are each two sides long while its ends are one side long. That outline is a rectangle, not a square, so the answer is rectangle, option C is right.",
+      "as": "দুটা একে বৰ্গ কাষে-কাষে ৰাখিলে এটা সম্পূৰ্ণ বাহু ভাগ কৰে, গতিকে বাকী পৰিসীমাটো ওখতকৈ বেচি চাপৰ: ওপৰ আৰু তলৰ বাহু দুটাকৈ, মূৰৰ বাহু এটাকৈ। সেই পৰিসীমা আয়ত, বৰ্গ নহয়, গতিকে উত্তৰ আয়ত, বিকল্প C শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><rect x=\"40\" y=\"30\" width=\"90\" height=\"60\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"85\" y1=\"30\" x2=\"85\" y2=\"90\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-066",
@@ -2005,12 +2010,12 @@
     },
     "options": [
       {
-        "en": "right triangles",
-        "as": "সমকোণী ত্ৰিভুজ"
-      },
-      {
         "en": "squares",
         "as": "বৰ্গ"
+      },
+      {
+        "en": "right triangles",
+        "as": "সমকোণী ত্ৰিভুজ"
       },
       {
         "en": "circles",
@@ -2021,11 +2026,12 @@
         "as": "পঞ্চভুজ"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "A diagonal of a rectangle makes two right triangles.",
-      "as": "আয়তৰ এটা কৰ্ণই দুটা সমকোণী ত্ৰিভুজ কৰে।"
-    }
+      "en": "A diagonal of a rectangle runs corner to corner and splits it into two triangles that are identical in shape and size. Each triangle has one right angle, the corner of the rectangle it kept, so the two pieces are right triangles, option B is right.",
+      "as": "আয়তৰ কৰ্ণই চুকৰ পৰা চুকলৈ গৈ ইয়াক আকৃতি আৰু জোখত একে দুটা ত্ৰিভুজত ভাগে। প্ৰতিটো ত্ৰিভুজত এটা সমকোণ থাকে, আয়তৰ যি চুকটো ৰাখিছে, আৰু সিহঁতৰ দুয়োটা চুক মিলি আকৌ আয়তটোৰ এটা চুক গঠন কৰে, গতিকে টুকুৰা দুটা সমকোণী ত্ৰিভুজ, বিকল্প B শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><rect x=\"40\" y=\"30\" width=\"90\" height=\"60\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"40\" y1=\"30\" x2=\"130\" y2=\"90\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-067",
@@ -2053,9 +2059,10 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Two equilateral triangles make a rhombus.",
-      "as": "দুটা সমবাহু ত্ৰিভুজে এটা ৰম্বাছ কৰে।"
-    }
+      "en": "A rhombus has four equal sides, and two equilateral triangles of the same size placed base to base make exactly that outline: the shared base disappears and the four outer sides are all equal. One triangle alone is not closed on four sides, so 2 triangles are needed, option C is right.",
+      "as": "ৰম্বাছৰ চাৰিওটা বাহু সমান, আৰু একে জোখৰ দুটা সমবাহু ত্ৰিভুজ ভূমি-ভূমি লগালে ঠিক তেনে পৰিসীমা হয়: ভাগ কৰা ভূমিটো নোহোৱা হয় আৰু বাহিৰৰ চাৰিটা বাহু সমান হয়। এটা ত্ৰিভুজেৰে চাৰি বাহুৰ বন্ধ পৰিসীমা নহয়, গতিকে 2 টা ত্ৰিভুজ লাগে, বিকল্প C শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><polygon points=\"30,60 70,20 110,60 70,100\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"70\" y1=\"20\" x2=\"70\" y2=\"100\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-068",
@@ -2083,9 +2090,10 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A regular hexagon is made of 6 equilateral triangles.",
-      "as": "সুষম ষড়ভুজ 6 টা সমবাহু ত্ৰিভুজেৰে গঠিত।"
-    }
+      "en": "A regular hexagon is made of six equilateral triangles that all meet at its centre, each one taking one side of the hexagon as its base; six such triangles fill the inside with no gap and no overlap. Fewer than six leave a gap, so 6 triangles are needed, option D is right.",
+      "as": "সুষম ষড়ভুজ ছটা সমবাহু ত্ৰিভুজেৰে গঠিত যিবোৰ কেন্দ্ৰত মিলে, প্ৰতিটোৱে ষড়ভুজৰ এটা বাহু ভূমি হিচাপে লয়; এনে ছটা ত্ৰিভুজে ভিতৰত ফাঁক নোহোৱাকৈ ভৰায়। ছটাতকৈ কম হলে ফাঁক থাকে, গতিকে 6 টা ত্ৰিভুজ লাগে, বিকল্প D শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><polygon points=\"85,22 119.64,42 119.64,82 85,102 50.36,82 50.36,42\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"85\" y1=\"22\" x2=\"85\" y2=\"102\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"119.64\" y1=\"82\" x2=\"50.36\" y2=\"42\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"50.36\" y1=\"82\" x2=\"119.64\" y2=\"42\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-069",
@@ -2095,12 +2103,12 @@
     },
     "options": [
       {
-        "en": "4",
-        "as": "4"
-      },
-      {
         "en": "8",
         "as": "8"
+      },
+      {
+        "en": "4",
+        "as": "4"
       },
       {
         "en": "2",
@@ -2111,11 +2119,12 @@
         "as": "6"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "A triangle of side 2 holds 4 unit triangles.",
-      "as": "বাহু 2 ৰ ত্ৰিভুজত 4 টা একক ত্ৰিভুজ থাকে।"
-    }
+      "en": "A triangle of side 2 is cut by joining the midpoints of its three sides, which leaves four small equilateral triangles: three at the corners and one upside down in the middle. Each small triangle has half the side of the big one, so 4 small triangles fill it, option B is right.",
+      "as": "বাহু 2 ৰ ত্ৰিভুজৰ তিনিওটা বাহুৰ মধ্যবিন্দু যোগ কৰিলে চাৰিটা সৰু সমবাহু ত্ৰিভুজ হয়: তিনিটা চুকত আৰু এটা মাজত ওলোটা। প্ৰতিটো সৰু ত্ৰিভুজৰ বাহু ডাঙৰটোৰ আধা, আৰু চাৰিওটা মিলি ডাঙৰ ত্ৰিভুজটো সম্পূৰ্ণৰূপে ভৰায়, গতিকে 4 টাই ভৰায়, বিকল্প B শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"43\" y1=\"100\" x2=\"127\" y2=\"100\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"43\" y1=\"100\" x2=\"64\" y2=\"63.6269\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"43\" y1=\"100\" x2=\"22\" y2=\"63.6269\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"100\" x2=\"106\" y2=\"63.6269\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"100\" x2=\"64\" y2=\"63.6269\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"127\" y1=\"100\" x2=\"148\" y2=\"63.6269\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"127\" y1=\"100\" x2=\"106\" y2=\"63.6269\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"64\" y1=\"63.6269\" x2=\"106\" y2=\"63.6269\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"64\" y1=\"63.6269\" x2=\"85\" y2=\"27.2539\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"64\" y1=\"63.6269\" x2=\"43\" y2=\"27.2539\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"63.6269\" x2=\"127\" y2=\"27.2539\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"63.6269\" x2=\"85\" y2=\"27.2539\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-070",
@@ -2129,23 +2138,24 @@
         "as": "6"
       },
       {
-        "en": "9",
-        "as": "9"
-      },
-      {
         "en": "12",
         "as": "12"
+      },
+      {
+        "en": "9",
+        "as": "9"
       },
       {
         "en": "16",
         "as": "16"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A triangle of side 3 holds 9 unit triangles.",
-      "as": "বাহু 3 ৰ ত্ৰিভুজত 9 টা একক ত্ৰিভুজ থাকে।"
-    }
+      "en": "A triangle of side 3 is divided into nine small equilateral triangles, arranged as one, three and five across the three rows from the top down. Each row adds two more than the row above it, so 1 + 3 + 5 = 9 small triangles fill the figure, option C is right.",
+      "as": "বাহু 3 ৰ ত্ৰিভুজ নটা সৰু সমবাহু ত্ৰিভুজত ভাগ হয়, ওপৰৰ পৰা তিনি শাৰীত 1, 3 আৰু 5 টাকৈ। প্ৰতিটো শাৰীয়ে ওপৰৰ শাৰীতকৈ দুটা বেচি যোগ কৰে, গতিকে 1 + 3 + 5 = 9 টাই চিত্ৰটো ভৰায়, বিকল্প C শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><line x1=\"43\" y1=\"100\" x2=\"127\" y2=\"100\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"43\" y1=\"100\" x2=\"57\" y2=\"75.7513\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"43\" y1=\"100\" x2=\"29\" y2=\"75.7513\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"71\" y1=\"100\" x2=\"85\" y2=\"75.7513\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"71\" y1=\"100\" x2=\"57\" y2=\"75.7513\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"99\" y1=\"100\" x2=\"113\" y2=\"75.7513\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"99\" y1=\"100\" x2=\"85\" y2=\"75.7513\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"127\" y1=\"100\" x2=\"141\" y2=\"75.7513\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"127\" y1=\"100\" x2=\"113\" y2=\"75.7513\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"57\" y1=\"75.7513\" x2=\"113\" y2=\"75.7513\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"57\" y1=\"75.7513\" x2=\"71\" y2=\"51.5026\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"57\" y1=\"75.7513\" x2=\"43\" y2=\"51.5026\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"75.7513\" x2=\"99\" y2=\"51.5026\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"75.7513\" x2=\"71\" y2=\"51.5026\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"113\" y1=\"75.7513\" x2=\"127\" y2=\"51.5026\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"113\" y1=\"75.7513\" x2=\"99\" y2=\"51.5026\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"71\" y1=\"51.5026\" x2=\"99\" y2=\"51.5026\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"71\" y1=\"51.5026\" x2=\"85\" y2=\"27.2539\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"71\" y1=\"51.5026\" x2=\"57\" y2=\"27.2539\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"99\" y1=\"51.5026\" x2=\"113\" y2=\"27.2539\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"99\" y1=\"51.5026\" x2=\"85\" y2=\"27.2539\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-071",
@@ -2155,8 +2165,8 @@
     },
     "options": [
       {
-        "en": "semicircle",
-        "as": "অৰ্ধবৃত্ত"
+        "en": "quarter circle",
+        "as": "চতুৰ্থাংশ বৃত্ত"
       },
       {
         "en": "square",
@@ -2167,15 +2177,16 @@
         "as": "ত্ৰিভুজ"
       },
       {
-        "en": "quarter circle",
-        "as": "চতুৰ্থাংশ বৃত্ত"
+        "en": "semicircle",
+        "as": "অৰ্ধবৃত্ত"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Half of a circle is a semicircle.",
-      "as": "বৃত্তৰ আধা অংশ এটা অৰ্ধবৃত্ত।"
-    }
+      "en": "A straight cut through the centre of a circle gives two halves, and each half is bounded by one straight edge, the cut, and one half of the circle's curve. A shape bounded by a diameter and a half circle is a semicircle, so each part is a semicircle, option D is right.",
+      "as": "বৃত্তৰ কেন্দ্ৰেদি পোন কাটে দুটা সমান ভাগ কৰে, আৰু প্ৰতিটো ভাগ এটা পোন বাহু (কটা ৰেখা) আৰু বৃত্তটোৰ আধা বক্ৰৰে আবদ্ধ। ব্যাস আৰু আধা বৃত্তৰে আবদ্ধ আকৃতিক অৰ্ধবৃত্ত বোলে, গতিকে প্ৰতিটো ভাগ অৰ্ধবৃত্ত, বিকল্প D শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><circle cx=\"85\" cy=\"60\" r=\"40\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"45\" y1=\"60\" x2=\"125\" y2=\"60\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   },
   {
     "id": "shape-construction-grouping-072",
@@ -2185,26 +2196,27 @@
     },
     "options": [
       {
-        "en": "triangle",
-        "as": "ত্ৰিভুজ"
+        "en": "quarter circle",
+        "as": "চতুৰ্থাংশ বৃত্ত"
       },
       {
         "en": "semicircle",
         "as": "অৰ্ধবৃত্ত"
       },
       {
-        "en": "quarter circle",
-        "as": "চতুৰ্থাংশ বৃত্ত"
+        "en": "triangle",
+        "as": "ত্ৰিভুজ"
       },
       {
         "en": "square",
         "as": "বৰ্গ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "One fourth of a circle is a quarter circle.",
-      "as": "বৃত্তৰ এক চতুৰ্থাংশ এটা চতুৰ্থাংশ বৃত্ত।"
-    }
+      "en": "Two cuts through the centre, one across and one up, divide a circle into four equal parts. Each part is bounded by two straight edges that meet at the centre and one quarter of the circle's curve, and that shape is a quarter circle, option A is right.",
+      "as": "কেন্দ্ৰেদি দুটা কটা, এটা আড়ে আৰু এটা থিয়কৈ, বৃত্তটো চাৰিটা সমান ভাগত ভাগে। প্ৰতিটো ভাগ কেন্দ্ৰত মিলা দুটা পোন বাহু আৰু বৃত্তটোৰ চাৰি ভাগৰ এভাগ বক্ৰৰে আবদ্ধ, আৰু সেই আকৃতিক চতুৰ্থাংশ বৃত্ত বোলে, বিকল্প A শুদ্ধ।"
+    },
+    "fig": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 170 120\" width=\"170\" height=\"120\"><rect x=\"2\" y=\"2\" width=\"166\" height=\"116\" rx=\"10\" fill=\"none\" stroke=\"#e2e8f0\" stroke-width=\"1.4\"/><circle cx=\"85\" cy=\"60\" r=\"40\" fill=\"none\" stroke=\"#334155\" stroke-width=\"2.2\"/><line x1=\"45\" y1=\"60\" x2=\"125\" y2=\"60\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"85\" y1=\"20\" x2=\"85\" y2=\"100\" stroke=\"#334155\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg>"
   }
 ]

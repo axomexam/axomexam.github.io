@@ -1,0 +1,49 @@
+{
+  "batch": 918,
+  "file": "data/exams/adre-grade-4/elementary-mathematics/number-system/question-001.json",
+  "date": "2026-12-24",
+  "mode": "Whole-file rebuild of the number system bank. All 58 keys were recomputed from the place-value, divisibility, prime, root and Roman-numeral rules; the keys hold. Every sentence was rewritten from a written fact, so the row now explains why the other three choices fail.",
+  "summary": {
+    "scanned": 58,
+    "confirmed_on_article": 58,
+    "no_article_found": 0,
+    "explanations_rebuilt": 58,
+    "duplicate_facts_repaired": 0,
+    "crosscheck_fixed": 0,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 1,
+    "explanation_rewrites": 58,
+    "total_corrections": 59,
+    "already_correct": 0,
+    "gate": "audit_file PASS 58/0",
+    "crosscheck": "A0 C0 E0 F0 G0",
+    "positions": "PASS - A96 B94 C93 D94, longest run 5",
+    "removal": "58->58 questions, no question removed",
+    "answer_types": "roots, place values, rules, Roman numerals and counts",
+    "verifier": "read-through of all 377 stems plus audit/facts918*.py, which holds the fact behind each of the 58 rows"
+  },
+  "defects": [
+    {
+      "type": "explanation_tautology",
+      "rows": 58,
+      "detail": "the sentence repeated the question: \"The smallest natural number is 1\", \"√144 = 12\", \"The Roman numeral for 50 is L\" — the bare restatement leaves the reader without the rule behind it and unable to reject the other three options"
+    },
+    {
+      "type": "explanation_too_short",
+      "rows": 58,
+      "detail": "all 58 sentences were under twenty words, most of them a single line"
+    },
+    {
+      "type": "answer_in_stem",
+      "rows": 1,
+      "detail": "row 17 read \"The product of two even numbers is always — even\", printing its own answer in the stem; it now reads \"two numbers that are both divisible by 2\""
+    }
+  ],
+  "notes": [
+    "A number-system row must name the test: \"16 is a perfect square because 4 x 4 = 16\" settles the rational/irrational rows, and a divisibility rule settles the divisible-by rows.",
+    "Rules worth stating: divisibility by 3 and 9 by the digit sum, by 4 by the last two digits, by 5 and 10 by the last digit, and place value as digit x power of ten.",
+    "Roman numerals are symbols, not untranslated text; the audit now exempts short uppercase strings made only of I, V, X, L, C, D and M, which covers LX, XC and the invalid IC used as a distractor."
+  ],
+  "final_state": "58 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+}

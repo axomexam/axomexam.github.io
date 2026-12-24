@@ -1,0 +1,54 @@
+{
+ "batch": 910,
+ "file": "data/exams/adre-grade-3/social-studies/economy-environment/environment-pollution/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the environment and pollution bank. All 377 stems were read against the fact they state; the keys hold. Every sentence was rewritten from a written fact gathered in audit/facts910*.py, so the row now explains why the other three choices fail.",
+ "summary": {
+  "scanned": 377,
+  "confirmed_on_article": 377,
+  "no_article_found": 0,
+  "explanations_rebuilt": 377,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 2,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 61,
+  "explanation_rewrites": 377,
+  "total_corrections": 440,
+  "already_correct": 0,
+  "gate": "audit_file PASS 377/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A96 B94 C93 D94, longest run 5",
+  "removal": "377->377 questions, no question removed",
+  "answer_types": "words, dates, Acts, animals, places and numbers",
+  "verifier": "read-through of all 377 stems plus audit/facts910*.py, which holds the fact behind each of the 377 rows"
+ },
+ "defects": [
+  {
+   "type": "explanation_tautology",
+   "rows": 377,
+   "detail": "the sentence repeated the question back: \"The environment includes all living and non-living things\", \"The biosphere is where life exists\", \"Kaziranga is famous for the one-horned rhinoceros\" — a restatement gives the reader no fact and no reason to reject the other three"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 377,
+   "detail": "every one of the 377 sentences was under twenty words, most of them a single line"
+  },
+  {
+   "type": "answer_in_stem",
+   "rows": 2,
+   "detail": "row 102 asked about \"the Project Snow Leopard\" and offered \"snow leopard\" as an option, and row 248 asked about \"the Bureau of Energy Efficiency\" and offered \"energy efficiency\": the name of the body or the project gave the answer away, so both stems were reworded"
+  },
+  {
+   "type": "assamese_digits",
+   "rows": 61,
+   "detail": "the Assamese sentences used ০-৯ where the rest of the site uses 0-9, so 61 strings were moved to ASCII digits to match the house style"
+  }
+ ],
+ "notes": [
+  "A factual row explains nothing when its sentence repeats the question; the sentence has to carry the definition, the date or the mechanism, which is what makes the wrong choices visibly wrong.",
+  "When a body or a project is named after the thing it protects, the stem leaks the answer — reword the stem instead of accepting the leak.",
+  "Assamese text on this site uses ASCII digits."
+ ],
+ "final_state": "377 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+}

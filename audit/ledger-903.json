@@ -1,0 +1,59 @@
+{
+ "batch": 903,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/mathematical-operations/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the mathematical operations bank. Built audit/mathops.py, a shunting-yard evaluator over + − × ÷ that recomputes every expression, including the redefined-sign rows, so BODMAS is applied to the expression as it is finally read.",
+ "summary": {
+  "scanned": 56,
+  "confirmed_on_article": 56,
+  "no_article_found": 0,
+  "explanations_rebuilt": 56,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 7,
+  "structural_fixes": 22,
+  "explanation_rewrites": 56,
+  "total_corrections": 85,
+  "already_correct": 27,
+  "gate": "audit_file PASS 56/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A14 B14 C14 D14, longest run 4",
+  "removal": "56->56 questions, no question removed",
+  "answer_types": "numbers and signs, four per row",
+  "verifier": "audit/mathops.py: 56 of 56 expressions evaluated"
+ },
+ "defects": [
+  {
+   "type": "wrong_key",
+   "rows": 7,
+   "detail": "seven two-sign rows ignored BODMAS: 20 ÷ 5 − 3 with ÷ read as + and − as × is 20 + 5 × 3 = 35, not 75, and 9 + 3 ÷ 2 with + read as − and ÷ as × is 9 − 3 × 2 = 3, not 12. Two of them also offered negative answers, which grade 3 does not ask for, and two divided by a larger number and left a fraction; those rows now use numbers that divide whole"
+  },
+  {
+   "type": "no_puzzle",
+   "rows": 4,
+   "detail": "four rows said \"if '+' means '+'\", which changes nothing and tests nothing"
+  },
+  {
+   "type": "vacuous_step",
+   "rows": 10,
+   "detail": "ten rows asked what happens when 3 and 7 are interchanged inside (3 + 7) × 5, where the order cannot matter, so the interchange changed nothing; they now interchange the digits of a two-digit number and ask for the difference or the sum, which the swap does change"
+  },
+  {
+   "type": "garbled_option",
+   "rows": 8,
+   "detail": "eight rows offered \"CorrecA\", \"CorrecB\", \"IncorrecA\" and \"IncorrecB\" as options, which are truncated labels; they are now four-number BODMAS rows with the left-to-right value among the choices as the trap"
+  },
+  {
+   "type": "templated_explanation",
+   "rows": 56,
+   "detail": "every sentence was a single line restating the key, four patterns over 56 rows"
+  }
+ ],
+ "notes": [
+  "A redefined sign still obeys the order of operations: only the meaning of the symbol changes, not the precedence of the operation it now stands for.",
+  "An interchange row must put the interchange where it changes something. Swapping two numbers inside a sum changes nothing, so the row asks about nothing.",
+  "Choosing numbers so the division comes out whole keeps a grade-3 row free of fractions and negative answers, which the old keys produced in four rows."
+ ],
+ "final_state": "56 rows over five kinds of task, every expression evaluated, no identity swap, no vacuous interchange, no truncated option, a sentence of at least 40 words in English and 38 in Assamese"
+}

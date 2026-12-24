@@ -1,0 +1,49 @@
+{
+ "batch": 907,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/syllogism/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the syllogism bank. Built audit/syllogism.py, which parses each statement into a set relation and decides every conclusion by searching for a three-element countermodel, so \"follows\" means \"holds in every model of the premises\" rather than \"looks true\".",
+ "summary": {
+  "scanned": 56,
+  "confirmed_on_article": 56,
+  "no_article_found": 0,
+  "explanations_rebuilt": 56,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 1,
+  "explanation_rewrites": 56,
+  "total_corrections": 57,
+  "already_correct": 56,
+  "gate": "audit_file PASS 56/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A14 B14 C14 D14, longest run 4",
+  "removal": "56->56 questions, no question removed",
+  "answer_types": "four fixed verdicts per row",
+  "verifier": "audit/syllogism.py: 56 of 56 rows decided by countermodel search"
+ },
+ "defects": [
+  {
+   "type": "modal_conclusion",
+   "rows": 1,
+   "detail": "one row asked whether \"some penguins may not fly\" follows from \"some birds cannot fly\" and \"all penguins are birds\". That is a claim about possibility, not a syllogistic conclusion, and it was the only row the countermodel search could not support; the row now asks whether some birds are penguins, which follows, and whether no penguin can fly, which does not"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 56,
+   "detail": "every sentence was ten to fifteen words long, announced the verdict and named no statement that forces it, so a reader could not tell a conclusion that follows from one that merely sounds true"
+  },
+  {
+   "type": "no_countercase",
+   "rows": 25,
+   "detail": "sentences of the form \"the rich honest people need not be students\" named a case but never said what the statements do and do not join, so the same sentence shape covered many different figures"
+  }
+ ],
+ "notes": [
+  "A conclusion follows when it holds in every model of the premises. Saying that a case exists in which it fails is the whole proof that it does not follow, and it is what the rewritten sentences give.",
+  "School syllogisms read \"all A are B\" as saying that A is not empty, so the search keeps only models in which the subject of every \"all\" statement has a member.",
+  "\"May\" turns a syllogism into a claim about possibility. \"Some birds cannot fly\" does not put a penguin among them, so \"some penguins may not fly\" is not a conclusion the statements force."
+ ],
+ "final_state": "56 rows, every conclusion decided by countermodel search, no modal wording left, a sentence of at least 45 words in English and 33 in Assamese"
+}

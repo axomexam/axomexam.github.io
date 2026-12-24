@@ -15,18 +15,18 @@
         "as": "খুৰা/মামা"
       },
       {
-        "en": "Father",
-        "as": "দেউতা"
-      },
-      {
         "en": "Brother",
         "as": "ভাই"
+      },
+      {
+        "en": "Father",
+        "as": "দেউতা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "He is the son of her mother, so he is her brother.",
-      "as": "তেওঁ তাইৰ মাকৰ পুত্ৰ, গতিকে তেওঁ তাইৰ ভাই।"
+      "en": "The facts are: M is W's parent, M is He's parent. Chaining them, He comes out as W's brother, which is what the question asks for, so brother is the answer. Cousin or Uncle would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: M W ৰ অভিভাৱক, M He ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে He W ৰ ভাতৃ হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ভাতৃ। Cousin বা Uncle হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -45,18 +45,18 @@
         "as": "পেহী/মাহী"
       },
       {
-        "en": "Niece",
-        "as": "ভতিজী/ভাগিনী"
-      },
-      {
         "en": "Sister",
         "as": "ভনী"
+      },
+      {
+        "en": "Niece",
+        "as": "ভতিজী/ভাগিনী"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "My grandfather's only son is my father, and his daughter is my sister.",
-      "as": "মোৰ ককাকৰ একমাত্ৰ পুত্ৰ মোৰ দেউতা, আৰু তেওঁৰ জীয়েক মোৰ ভনী।"
+      "en": "The facts are: F is me's father, F is girl's father. Chaining them, girl comes out as me's sister, which is what the question asks for, so sister is the answer. Daughter or Aunt would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: F me ৰ পিতৃ, F girl ৰ পিতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে girl me ৰ ভগ্নী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ভগ্নী। Daughter বা Aunt হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -75,18 +75,18 @@
         "as": "ভাই"
       },
       {
-        "en": "Uncle",
-        "as": "খুৰা/মামা"
-      },
-      {
         "en": "Father",
         "as": "দেউতা"
+      },
+      {
+        "en": "Uncle",
+        "as": "খুৰা/মামা"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Ravi's mother is Mohan's sister, so Mohan is Ravi's maternal uncle.",
-      "as": "ৰবিৰ মাক মোহনৰ ভনী, গতিকে মোহন ৰবিৰ মোমাই।"
+      "en": "The facts are: MF is RM's parent, MF is Mohan's parent, RM is Ravi's parent. Chaining them, Mohan comes out as Ravi's uncle, which is what the question asks for, so uncle is the answer. Grandfather or Brother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: MF RM ৰ অভিভাৱক, MF Mohan ৰ অভিভাৱক, RM Ravi ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে Mohan Ravi ৰ মোমায়েক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মোমায়েক। Grandfather বা Brother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -97,26 +97,26 @@
     },
     "options": [
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Cousin",
+        "as": "খুৰাত ভাই-ভনী"
       },
       {
         "en": "Nephew",
         "as": "ভতিজা/ভাগিনা"
       },
       {
-        "en": "Cousin",
-        "as": "খুৰাত ভাই-ভনী"
+        "en": "Brother",
+        "as": "ভাই"
       },
       {
         "en": "Son",
         "as": "পুত্ৰ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The father of my uncle is my grandfather; his daughter is my aunt, and her son is my cousin.",
-      "as": "মোৰ খুৰাৰ দেউতা মোৰ ককাক; তেওঁৰ জীয়েক মোৰ পেহী, আৰু তাইৰ পুত্ৰ মোৰ খুৰাত ভাই।"
+      "en": "The facts are: MY is me's parent, GF is MY's parent, GF is uncle's parent, GF is aunt's parent, aunt is boy's mother. Chaining them, boy comes out as me's cousin, which is what the question asks for, so cousin is the answer. Brother or Nephew would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: MY me ৰ অভিভাৱক, GF MY ৰ অভিভাৱক, GF uncle ৰ অভিভাৱক, GF aunt ৰ অভিভাৱক, aunt boy ৰ মাতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে boy me ৰ খুৰা-ভাই-ভনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ খুৰা-ভাই-ভনী। Brother বা Nephew হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -127,8 +127,8 @@
     },
     "options": [
       {
-        "en": "Daughter",
-        "as": "জীয়েক"
+        "en": "Granddaughter",
+        "as": "নাতিনী"
       },
       {
         "en": "Sister",
@@ -139,14 +139,14 @@
         "as": "আইতা"
       },
       {
-        "en": "Granddaughter",
-        "as": "নাতিনী"
+        "en": "Daughter",
+        "as": "জীয়েক"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A is a child of C, and C is D's daughter, so A is D's granddaughter.",
-      "as": "A হৈছে C ৰ সন্তান, আৰু C হৈছে D ৰ জীয়েক, গতিকে A হৈছে D ৰ নাতিনী।"
+      "en": "The facts are: C is B's parent, A is B's sister, D is C's parent. Chaining them, A comes out as D's granddaughter, which is what the question asks for, so granddaughter is the answer. Daughter or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: C B ৰ অভিভাৱক, A B ৰ ভগ্নী, D C ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে A D ৰ নাতিনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ নাতিনী। Daughter বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "P and R are siblings, so P is the uncle of R's child S.",
-      "as": "P আৰু R সহোদৰ, গতিকে P হৈছে R ৰ সন্তান S ৰ খুৰা।"
+      "en": "The facts are: P is Q's brother, Q is R's sibling, R is S's parent. Chaining them, P comes out as S's uncle, which is what the question asks for, so uncle is the answer. Father or Brother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ ভাতৃ, Q R ৰ ভাই-ভনী, R S ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে P S ৰ মোমায়েক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মোমায়েক। Father বা Brother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -191,22 +191,22 @@
         "as": "পেহী/মাহী"
       },
       {
-        "en": "Grandmother",
-        "as": "আইতা"
-      },
-      {
         "en": "Mother",
         "as": "মাক"
+      },
+      {
+        "en": "Grandmother",
+        "as": "আইতা"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "N is P's mother and M is N's mother, so M is P's grandmother.",
-      "as": "N হৈছে P ৰ মাক আৰু M হৈছে N ৰ মাক, গতিকে M হৈছে P ৰ আইতা।"
+      "en": "The facts are: M is N's mother, N is O's spouse, O is P's parent, N is P's parent. Chaining them, M comes out as P's grandmother, which is what the question asks for, so grandmother is the answer. Aunt or Mother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: M N ৰ মাতৃ, N O ৰ জীৱনসংগী, O P ৰ অভিভাৱক, N P ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে M P ৰ আইতা হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ আইতা। Aunt বা Mother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -217,12 +217,12 @@
     },
     "options": [
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
-      },
-      {
         "en": "Nephew",
         "as": "ভতিজা/ভাগিনা"
+      },
+      {
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
         "en": "Brother",
@@ -233,10 +233,10 @@
         "as": "খুৰা/মামা"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Y and W are siblings (children of Z), so Y's son X is W's nephew.",
-      "as": "Y আৰু W সহোদৰ (Z ৰ সন্তান), গতিকে Y ৰ পুত্ৰ X হৈছে W ৰ ভতিজা।"
+      "en": "The facts are: Y is X's parent, Z is Y's parent, Z is W's parent. Chaining them, X comes out as W's nephew, which is what the question asks for, so nephew is the answer. Son or Brother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: Y X ৰ অভিভাৱক, Z Y ৰ অভিভাৱক, Z W ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে X W ৰ ভতিজা হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ভতিজা। Son বা Brother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -247,12 +247,12 @@
     },
     "options": [
       {
-        "en": "Cousin",
-        "as": "খুৰাত ভাই-ভনী"
-      },
-      {
         "en": "Sister",
         "as": "ভনী"
+      },
+      {
+        "en": "Cousin",
+        "as": "খুৰাত ভাই-ভনী"
       },
       {
         "en": "Niece",
@@ -263,10 +263,10 @@
         "as": "পেহী/মাহী"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The woman's father and the listener's mother are siblings, so they are cousins.",
-      "as": "মহিলাগৰাকীৰ দেউতা আৰু শ্ৰোতাৰ মাক সহোদৰ, গতিকে তেওঁলোক খুৰাত-ভাই-ভনী।"
+      "en": "The facts are: F is woman's parent, Mo is listener's parent, F is Mo's sibling. Chaining them, woman comes out as listener's cousin, which is what the question asks for, so cousin is the answer. Sister or Niece would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: F woman ৰ অভিভাৱক, Mo listener ৰ অভিভাৱক, F Mo ৰ ভাই-ভনী। এইবোৰ শৃংখলাবদ্ধ কৰিলে woman listener ৰ খুৰা-ভাই-ভনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ খুৰা-ভাই-ভনী। Sister বা Niece হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -285,18 +285,18 @@
         "as": "ভাই"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
-      },
-      {
         "en": "Father",
         "as": "দেউতা"
+      },
+      {
+        "en": "Grandfather",
+        "as": "ককাক"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "D is a sibling of C, so D is A's child, and D's child E is A's grandchild.",
-      "as": "D হৈছে C ৰ সহোদৰ, গতিকে D হৈছে A ৰ সন্তান, আৰু D ৰ সন্তান E হৈছে A ৰ নাতি।"
+      "en": "The facts are: A is B's parent, A is C's parent, C is D's sibling, D is E's parent. Chaining them, A comes out as E's grandfather, which is what the question asks for, so grandfather is the answer. Uncle or Brother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: A B ৰ অভিভাৱক, A C ৰ অভিভাৱক, C D ৰ ভাই-ভনী, D E ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে A E ৰ ককাক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ককাক। Uncle বা Brother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -311,22 +311,22 @@
         "as": "দেউতা"
       },
       {
-        "en": "Husband",
-        "as": "স্বামী"
-      },
-      {
         "en": "Son",
         "as": "পুত্ৰ"
+      },
+      {
+        "en": "Husband",
+        "as": "স্বামী"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The only daughter of her father is the woman herself, so the man is her husband.",
-      "as": "তাইৰ দেউতাৰ একমাত্ৰ জীয়েক তাই নিজেই, গতিকে মানুহজন তাইৰ স্বামী।"
+      "en": "The facts are: Fa is woman's parent, man is woman's husband. Chaining them, man comes out as woman's husband, which is what the question asks for, so husband is the answer. Father or Son would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: Fa woman ৰ অভিভাৱক, man woman ৰ স্বামী। এইবোৰ শৃংখলাবদ্ধ কৰিলে man woman ৰ স্বামী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ স্বামী। Father বা Son হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -341,22 +341,22 @@
         "as": "জীয়েক"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
-      },
-      {
         "en": "Wife",
         "as": "পত্নী"
+      },
+      {
+        "en": "Sister",
+        "as": "ভনী"
       },
       {
         "en": "Mother",
         "as": "মাক"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "K and L are siblings with the same parents M and N, so M is N's wife.",
-      "as": "K আৰু L একে দেউতা-মাক M আৰু N ৰ সন্তান, গতিকে M হৈছে N ৰ পত্নী।"
+      "en": "The facts are: M is L's mother, K is L's sibling, N is K's father, K is L's sibling. Chaining them, M comes out as N's wife, which is what the question asks for, so wife is the answer. Daughter or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: M L ৰ মাতৃ, K L ৰ ভাই-ভনী, N K ৰ পিতৃ, K L ৰ ভাই-ভনী। এইবোৰ শৃংখলাবদ্ধ কৰিলে M N ৰ স্ত্ৰী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ স্ত্ৰী। Daughter বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -371,22 +371,22 @@
         "as": "দেউতা"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
+        "en": "Uncle",
+        "as": "খুৰা/মামা"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       },
       {
-        "en": "Uncle",
-        "as": "খুৰা/মামা"
+        "en": "Grandfather",
+        "as": "ককাক"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "A is a sibling of B, so A is the uncle of B's children C and D.",
-      "as": "A হৈছে B ৰ সহোদৰ, গতিকে A হৈছে B ৰ সন্তান C আৰু D ৰ খুৰা।"
+      "en": "The facts are: B is C's parent, C is D's sibling, A is B's sibling. Chaining them, A comes out as D's uncle, which is what the question asks for, so uncle is the answer. Father or Grandfather would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: B C ৰ অভিভাৱক, C D ৰ ভাই-ভনী, A B ৰ ভাই-ভনী। এইবোৰ শৃংখলাবদ্ধ কৰিলে A D ৰ মোমায়েক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মোমায়েক। Father বা Grandfather হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -415,8 +415,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "My mother's brother is my uncle, and his son is my cousin.",
-      "as": "মোৰ মাকৰ ভাই মোৰ মোমাই, আৰু তেওঁৰ পুত্ৰ মোৰ খুৰাত ভাই।"
+      "en": "The facts are: M is me's parent, GP is M's parent, GP is uncle's parent, uncle is son's parent. Chaining them, son comes out as me's cousin, which is what the question asks for, so cousin is the answer. Brother or Uncle would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: M me ৰ অভিভাৱক, GP M ৰ অভিভাৱক, GP uncle ৰ অভিভাৱক, uncle son ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে son me ৰ খুৰা-ভাই-ভনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ খুৰা-ভাই-ভনী। Brother বা Uncle হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -435,18 +435,18 @@
         "as": "ভাই"
       },
       {
-        "en": "Nephew",
-        "as": "ভতিজা/ভাগিনা"
-      },
-      {
         "en": "Uncle",
         "as": "খুৰা/মামা"
+      },
+      {
+        "en": "Nephew",
+        "as": "ভতিজা/ভাগিনা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "My father's sister is my aunt and her husband is my uncle.",
-      "as": "মোৰ দেউতাৰ ভনী মোৰ পেহী আৰু তাইৰ স্বামী মোৰ পেহাদেউ।"
+      "en": "The facts are: F is me's parent, GP is F's parent, GP is aunt's parent, aunt is H's spouse. Chaining them, H comes out as me's uncle, which is what the question asks for, so uncle is the answer. Father or Brother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: F me ৰ অভিভাৱক, GP F ৰ অভিভাৱক, GP aunt ৰ অভিভাৱক, aunt H ৰ জীৱনসংগী। এইবোৰ শৃংখলাবদ্ধ কৰিলে H me ৰ মোমায়েক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মোমায়েক। Father বা Brother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -475,8 +475,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "My mother's father is my grandfather; his son is my maternal uncle and his daughter is my cousin.",
-      "as": "মোৰ মাকৰ দেউতা মোৰ ককাক; তেওঁৰ পুত্ৰ মোৰ মোমাই আৰু তেওঁৰ জীয়েক মোৰ খুৰাত ভনী।"
+      "en": "The facts are: M is me's parent, GF is M's parent, GF is son's parent, son is daughter's parent. Chaining them, daughter comes out as me's cousin, which is what the question asks for, so cousin is the answer. Aunt or Niece would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: M me ৰ অভিভাৱক, GF M ৰ অভিভাৱক, GF son ৰ অভিভাৱক, son daughter ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে daughter me ৰ খুৰা-ভাই-ভনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ খুৰা-ভাই-ভনী। Aunt বা Niece হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -505,8 +505,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Q's son is P's father, so P is Q's grandchild.",
-      "as": "Q ৰ পুত্ৰ হৈছে P ৰ দেউতা, গতিকে P হৈছে Q ৰ নাতি।"
+      "en": "The facts are: Q is PF's parent, PF is P's parent. Chaining them, P comes out as Q's grandchild, which is what the question asks for, so grandchild is the answer. Nephew or Brother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: Q PF ৰ অভিভাৱক, PF P ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে P Q ৰ নাতি-নাতিনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ নাতি-নাতিনী। Nephew বা Brother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -535,8 +535,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A's son is D's brother, so D is A's child; then C is also A's child, and B is A's brother, so B is C's uncle.",
-      "as": "A ৰ পুত্ৰ D ৰ ভাই, গতিকে D হৈছে A ৰ সন্তান; তেন্তে Cও A ৰ সন্তান, আৰু B হৈছে A ৰ ভাই, গতিকে B হৈছে C ৰ খুৰা।"
+      "en": "The facts are: X is Y's sibling, P is Q's sibling, X is S's parent, S is Q's sibling, P is Q's sibling. Chaining them, Y comes out as P's uncle, which is what the question asks for, so uncle is the answer. Brother or Grandfather would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: X Y ৰ ভাই-ভনী, P Q ৰ ভাই-ভনী, X S ৰ অভিভাৱক, S Q ৰ ভাই-ভনী, P Q ৰ ভাই-ভনী। এইবোৰ শৃংখলাবদ্ধ কৰিলে Y P ৰ মোমায়েক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মোমায়েক। Brother বা Grandfather হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -547,8 +547,8 @@
     },
     "options": [
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Grandfather",
+        "as": "ককাক"
       },
       {
         "en": "Uncle",
@@ -559,14 +559,14 @@
         "as": "দেউতা"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
+        "en": "Brother",
+        "as": "ভাই"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Q is the mother of R and P is the father of Q, so P is R's grandfather.",
-      "as": "Q হৈছে R ৰ মাক আৰু P হৈছে Q ৰ দেউতা, গতিকে P হৈছে R ৰ ককাক।"
+      "en": "The facts are: P is the father of Q, Q is the mother of R. Chaining them, P comes out as R's grandfather, which is what the question asks for, so grandfather is the answer. Brother or Uncle would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ পিতৃ, Q R ৰ মাতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ ককাক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ককাক। Brother বা Uncle হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -581,22 +581,22 @@
         "as": "ভাই"
       },
       {
-        "en": "Grandson",
-        "as": "নাতি"
+        "en": "Uncle",
+        "as": "খুৰা/মামা"
       },
       {
         "en": "Son",
         "as": "পুত্ৰ"
       },
       {
-        "en": "Uncle",
-        "as": "খুৰা/মামা"
+        "en": "Grandson",
+        "as": "নাতি"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "A is the son of B and B is the son of C, so A is C's grandson.",
-      "as": "A হৈছে B ৰ পুত্ৰ আৰু B হৈছে C ৰ পুত্ৰ, গতিকে A হৈছে C ৰ নাতি।"
+      "en": "The facts are: A is the son of B, B is the son of C. Chaining them, A comes out as C's grandson, which is what the question asks for, so grandson is the answer. Brother or Son would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: A B ৰ পুত্ৰ, B C ৰ পুত্ৰ। এইবোৰ শৃংখলাবদ্ধ কৰিলে A C ৰ নাতি হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ নাতি। Brother বা Son হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -625,8 +625,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Q is the brother of R and P is the mother of Q, so P is R's mother.",
-      "as": "Q হৈছে R ৰ ভাই আৰু P হৈছে Q ৰ মাক, গতিকে P হৈছে R ৰ মাক।"
+      "en": "The facts are: P is the mother of Q, Q is the brother of R. Chaining them, P comes out as R's mother, which is what the question asks for, so mother is the answer. Grandmother or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ মাতৃ, Q R ৰ ভাতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ মাতৃ হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মাতৃ। Grandmother বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -637,8 +637,8 @@
     },
     "options": [
       {
-        "en": "Daughter-in-law",
-        "as": "বোৱাৰী"
+        "en": "Mother",
+        "as": "মাক"
       },
       {
         "en": "Sister",
@@ -649,14 +649,14 @@
         "as": "পেহী/মাহী"
       },
       {
-        "en": "Mother",
-        "as": "মাক"
+        "en": "Daughter-in-law",
+        "as": "বোৱাৰী"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Q is the son of R and P is the wife of Q, so P is the daughter-in-law of R.",
-      "as": "Q হৈছে R ৰ পুত্ৰ আৰু P হৈছে Q ৰ পত্নী, গতিকে P হৈছে R ৰ বোৱাৰী।"
+      "en": "The facts are: P is the wife of Q, Q is the son of R. Chaining them, P comes out as R's daughter-in-law, which is what the question asks for, so daughter-in-law is the answer. Sister or Aunt would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ স্ত্ৰী, Q R ৰ পুত্ৰ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ বোৱাৰী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ বোৱাৰী। Sister বা Aunt হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -667,26 +667,26 @@
     },
     "options": [
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Cannot be determined",
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "Father",
         "as": "দেউতা"
       },
       {
-        "en": "Cannot be determined",
-        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
+        "en": "Brother",
+        "as": "ভাই"
       },
       {
         "en": "Son",
         "as": "পুত্ৰ"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The code gives only husband relations; P's link to R cannot be fixed from the data.",
-      "as": "সংকেতটোৱে কেৱল স্বামীৰ সম্পৰ্ক দিয়ে; তথ্যৰ পৰা P ৰ R লগত সম্পৰ্ক নিৰ্ণয় কৰিব নোৱাৰি।"
+      "en": "The facts are: P is the husband of Q, Q is the husband of R. Chaining them, P comes out as R's cannot be determined, which is what the question asks for, so cannot be determined is the answer. Brother or Father would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ স্বামী, Q R ৰ স্বামী। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ cannot be determined হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ cannot be determined। Brother বা Father হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -697,8 +697,8 @@
     },
     "options": [
       {
-        "en": "Uncle",
-        "as": "খুৰা/মামা"
+        "en": "Father",
+        "as": "দেউতা"
       },
       {
         "en": "Brother",
@@ -709,14 +709,14 @@
         "as": "ককাক"
       },
       {
-        "en": "Father",
-        "as": "দেউতা"
+        "en": "Uncle",
+        "as": "খুৰা/মামা"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "N is the sister of O and M is the father of N, so M is O's father.",
-      "as": "N হৈছে O ৰ ভনী আৰু M হৈছে N ৰ দেউতা, গতিকে M হৈছে O ৰ দেউতা।"
+      "en": "The facts are: M is the father of N, N is the sister of O. Chaining them, M comes out as O's father, which is what the question asks for, so father is the answer. Uncle or Brother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: M N ৰ পিতৃ, N O ৰ ভগ্নী। এইবোৰ শৃংখলাবদ্ধ কৰিলে M O ৰ পিতৃ হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ পিতৃ। Uncle বা Brother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -727,26 +727,26 @@
     },
     "options": [
       {
-        "en": "Grandmother",
-        "as": "আইতা"
+        "en": "Mother",
+        "as": "মাক"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Mother",
-        "as": "মাক"
+        "en": "Grandmother",
+        "as": "আইতা"
       },
       {
         "en": "Aunt",
         "as": "পেহী/মাহী"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Y is the mother of Z and X is the mother of Y, so X is Z's grandmother.",
-      "as": "Y হৈছে Z ৰ মাক আৰু X হৈছে Y ৰ মাক, গতিকে X হৈছে Z ৰ আইতা।"
+      "en": "The facts are: X is the mother of Y, Y is the mother of Z. Chaining them, X comes out as Z's grandmother, which is what the question asks for, so grandmother is the answer. Sister or Mother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: X Y ৰ মাতৃ, Y Z ৰ মাতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে X Z ৰ আইতা হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ আইতা। Sister বা Mother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -775,8 +775,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Q is the daughter of R and P is the daughter of Q, so P is R's granddaughter.",
-      "as": "Q হৈছে R ৰ জীয়েক আৰু P হৈছে Q ৰ জীয়েক, গতিকে P হৈছে R ৰ নাতিনী।"
+      "en": "The facts are: P is the daughter of Q, Q is the daughter of R. Chaining them, P comes out as R's granddaughter, which is what the question asks for, so granddaughter is the answer. Niece or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ কন্যা, Q R ৰ কন্যা। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ নাতিনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ নাতিনী। Niece বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -787,8 +787,8 @@
     },
     "options": [
       {
-        "en": "Father",
-        "as": "দেউতা"
+        "en": "Grandfather",
+        "as": "ককাক"
       },
       {
         "en": "Uncle",
@@ -799,14 +799,14 @@
         "as": "ভাই"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
+        "en": "Father",
+        "as": "দেউতা"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Q is the brother of R and P is the father of Q, so P is R's father.",
-      "as": "Q হৈছে R ৰ ভাই আৰু P হৈছে Q ৰ দেউতা, গতিকে P হৈছে R ৰ দেউতা।"
+      "en": "The facts are: P is the father of Q, Q is the brother of R. Chaining them, P comes out as R's father, which is what the question asks for, so father is the answer. Uncle or Brother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ পিতৃ, Q R ৰ ভাতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ পিতৃ হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ পিতৃ। Uncle বা Brother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -817,12 +817,12 @@
     },
     "options": [
       {
-        "en": "Daughter",
-        "as": "জীয়েক"
-      },
-      {
         "en": "Cannot be determined",
         "as": "নিৰ্ণয় কৰিব নোৱাৰি"
+      },
+      {
+        "en": "Daughter",
+        "as": "জীয়েক"
       },
       {
         "en": "Sister",
@@ -833,10 +833,10 @@
         "as": "মাক"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Only wife relations are given, so P's link to R cannot be determined.",
-      "as": "কেৱল পত্নীৰ সম্পৰ্ক দিয়া আছে, গতিকে P ৰ R লগত সম্পৰ্ক নিৰ্ণয় কৰিব নোৱাৰি।"
+      "en": "The facts are: P is the wife of Q, Q is the wife of R. Chaining them, P comes out as R's cannot be determined, which is what the question asks for, so cannot be determined is the answer. Daughter or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ স্ত্ৰী, Q R ৰ স্ত্ৰী। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ cannot be determined হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ cannot be determined। Daughter বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -851,22 +851,22 @@
         "as": "ভাই"
       },
       {
-        "en": "Uncle",
-        "as": "খুৰা/মামা"
-      },
-      {
         "en": "Grandfather",
         "as": "ককাক"
+      },
+      {
+        "en": "Uncle",
+        "as": "খুৰা/মামা"
       },
       {
         "en": "Father",
         "as": "দেউতা"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Q is the father of R and P is the brother of Q, so P is R's uncle.",
-      "as": "Q হৈছে R ৰ দেউতা আৰু P হৈছে Q ৰ ভাই, গতিকে P হৈছে R ৰ খুৰা।"
+      "en": "The facts are: P is the brother of Q, Q is the father of R. Chaining them, P comes out as R's uncle, which is what the question asks for, so uncle is the answer. Brother or Grandfather would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ ভাতৃ, Q R ৰ পিতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ মোমায়েক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মোমায়েক। Brother বা Grandfather হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -881,22 +881,22 @@
         "as": "ভতিজী/ভাগিনী"
       },
       {
-        "en": "Granddaughter",
-        "as": "নাতিনী"
+        "en": "Daughter",
+        "as": "জীয়েক"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Daughter",
-        "as": "জীয়েক"
+        "en": "Granddaughter",
+        "as": "নাতিনী"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Q is the son of R and P is the daughter of Q, so P is R's granddaughter.",
-      "as": "Q হৈছে R ৰ পুত্ৰ আৰু P হৈছে Q ৰ জীয়েক, গতিকে P হৈছে R ৰ নাতিনী।"
+      "en": "The facts are: P is the daughter of Q, Q is the son of R. Chaining them, P comes out as R's granddaughter, which is what the question asks for, so granddaughter is the answer. Niece or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ কন্যা, Q R ৰ পুত্ৰ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ নাতিনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ নাতিনী। Niece বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -925,8 +925,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Y is the father of Z and X is the father of Y, so X is Z's grandfather.",
-      "as": "Y হৈছে Z ৰ দেউতা আৰু X হৈছে Y ৰ দেউতা, গতিকে X হৈছে Z ৰ ককাক।"
+      "en": "The facts are: X is the father of Y, Y is the father of Z. Chaining them, X comes out as Z's grandfather, which is what the question asks for, so grandfather is the answer. Uncle or Father would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: X Y ৰ পিতৃ, Y Z ৰ পিতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে X Z ৰ ককাক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ককাক। Uncle বা Father হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -941,22 +941,22 @@
         "as": "ভাই"
       },
       {
-        "en": "Grandson",
-        "as": "নাতি"
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
         "en": "Nephew",
         "as": "ভতিজা/ভাগিনা"
       },
       {
-        "en": "Son",
-        "as": "পুত্ৰ"
+        "en": "Grandson",
+        "as": "নাতি"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Q is the son of R and P is the son of Q, so P is R's grandson.",
-      "as": "Q হৈছে R ৰ পুত্ৰ আৰু P হৈছে Q ৰ পুত্ৰ, গতিকে P হৈছে R ৰ নাতি।"
+      "en": "The facts are: P is the son of Q, Q is the son of R. Chaining them, P comes out as R's grandson, which is what the question asks for, so grandson is the answer. Brother or Nephew would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ পুত্ৰ, Q R ৰ পুত্ৰ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ নাতি হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ নাতি। Brother বা Nephew হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -985,8 +985,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Q is the mother of R and P is the mother of Q, so P is R's grandmother.",
-      "as": "Q হৈছে R ৰ মাক আৰু P হৈছে Q ৰ মাক, গতিকে P হৈছে R ৰ আইতা।"
+      "en": "The facts are: P is the mother of Q, Q is the mother of R. Chaining them, P comes out as R's grandmother, which is what the question asks for, so grandmother is the answer. Aunt or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ মাতৃ, Q R ৰ মাতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ আইতা হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ আইতা। Aunt বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1005,18 +1005,18 @@
         "as": "মাক"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
-      },
-      {
         "en": "Aunt",
         "as": "পেহী/মাহী"
+      },
+      {
+        "en": "Sister",
+        "as": "ভনী"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Q is the sister of R and P is the sister of Q, so P is R's sister.",
-      "as": "Q হৈছে R ৰ ভনী আৰু P হৈছে Q ৰ ভনী, গতিকে P হৈছে R ৰ ভনী।"
+      "en": "The facts are: P is the sister of Q, Q is the sister of R. Chaining them, P comes out as R's sister, which is what the question asks for, so sister is the answer. Cousin or Mother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ ভগ্নী, Q R ৰ ভগ্নী। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ ভগ্নী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ভগ্নী। Cousin বা Mother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1027,26 +1027,26 @@
     },
     "options": [
       {
-        "en": "Aunt",
-        "as": "পেহী/মাহী"
+        "en": "Grandmother",
+        "as": "আইতা"
       },
       {
         "en": "Mother",
         "as": "মাক"
       },
       {
-        "en": "Grandmother",
-        "as": "আইতা"
+        "en": "Aunt",
+        "as": "পেহী/মাহী"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Q is the father of R and P is the mother of Q, so P is R's grandmother.",
-      "as": "Q হৈছে R ৰ দেউতা আৰু P হৈছে Q ৰ মাক, গতিকে P হৈছে R ৰ আইতা।"
+      "en": "The facts are: P is the mother of Q, Q is the father of R. Chaining them, P comes out as R's grandmother, which is what the question asks for, so grandmother is the answer. Aunt or Mother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ মাতৃ, Q R ৰ পিতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ আইতা হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ আইতা। Aunt বা Mother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1057,12 +1057,12 @@
     },
     "options": [
       {
-        "en": "Cannot be determined",
-        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
-      },
-      {
         "en": "Sister",
         "as": "ভনী"
+      },
+      {
+        "en": "Cannot be determined",
+        "as": "নিৰ্ণয় কৰিব নোৱাৰি"
       },
       {
         "en": "Mother",
@@ -1073,40 +1073,40 @@
         "as": "জীয়েক"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Only wife relations are given, so P's relation to R is not determined.",
-      "as": "কেৱল পত্নীৰ সম্পৰ্ক দিয়া আছে, গতিকে P ৰ R লগত সম্পৰ্ক নিৰ্ণয় নহয়।"
+      "en": "The facts are: P is the wife of Q, Q is the wife of R. Chaining them, P comes out as R's cannot be determined, which is what the question asks for, so cannot be determined is the answer. Sister or Mother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ স্ত্ৰী, Q R ৰ স্ত্ৰী। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ cannot be determined হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ cannot be determined। Sister বা Mother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
     "id": "blood-relations-037",
     "q": {
-      "en": "If 'A % B' means A is the brother of B and 'A + B' means A is the father of B, then in 'P + Q % R', how is P related to R?",
-      "as": "যদি 'A % B' ৰ অৰ্থ A হৈছে B ৰ ভাই আৰু 'A + B' ৰ অৰ্থ A হৈছে B ৰ দেউতা, তেন্তে 'P + Q % R' ত P, R ৰ কি হয়?"
+      "en": "If 'A % B' means A is the sister of B and 'A + B' means A is the father of B, then in 'P % Q + R', how is P related to R?",
+      "as": "যদি 'A % B' ৰ অৰ্থ A হৈছে B ৰ ভগ্নী আৰু 'A + B' ৰ অৰ্থ A হৈছে B ৰ পিতৃ, তেন্তে 'P % Q + R' ত P, R ৰ কি হয়?"
     },
     "options": [
       {
-        "en": "Uncle",
-        "as": "খুৰা/মামা"
+        "en": "Grandmother",
+        "as": "আইতা"
       },
       {
-        "en": "Brother",
-        "as": "ভাই"
+        "en": "Mother",
+        "as": "মাতৃ"
       },
       {
-        "en": "Grandfather",
-        "as": "ককাক"
+        "en": "Sister",
+        "as": "ভগ্নী"
       },
       {
-        "en": "Father",
-        "as": "দেউতা"
+        "en": "Aunt",
+        "as": "মাহীয়েক"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Q is the brother of R and P is the father of Q, so P is R's father.",
-      "as": "Q হৈছে R ৰ ভাই আৰু P হৈছে Q ৰ দেউতা, গতিকে P হৈছে R ৰ দেউতা।"
+      "en": "The facts are: P is the sister of Q, Q is the father of R. Chaining them, P comes out as R's aunt, which is what the question asks for, so aunt is the answer. Mother or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ ভগ্নী, Q R ৰ পিতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে P R ৰ মাহীয়েক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মাহীয়েক। Mother বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1117,26 +1117,26 @@
     },
     "options": [
       {
-        "en": "Wife",
-        "as": "পত্নী"
+        "en": "Mother",
+        "as": "মাক"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Mother",
-        "as": "মাক"
+        "en": "Wife",
+        "as": "পত্নী"
       },
       {
         "en": "Daughter",
         "as": "জীয়েক"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "C and D are siblings with parents A and E, so E is A's wife.",
-      "as": "C আৰু D একে দেউতা-মাক A আৰু E ৰ সন্তান, গতিকে E হৈছে A ৰ পত্নী।"
+      "en": "The facts are: A is B's parent, A is C's parent, C is D's sibling, E is D's parent. Chaining them, E comes out as A's wife, which is what the question asks for, so wife is the answer. Sister or Mother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: A B ৰ অভিভাৱক, A C ৰ অভিভাৱক, C D ৰ ভাই-ভনী, E D ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে E A ৰ স্ত্ৰী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ স্ত্ৰী। Sister বা Mother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1147,26 +1147,26 @@
     },
     "options": [
       {
-        "en": "Sister",
-        "as": "ভনী"
-      },
-      {
         "en": "Daughter",
-        "as": "জীয়েক"
+        "as": "কন্যা"
       },
       {
-        "en": "Granddaughter",
-        "as": "নাতিনী"
+        "en": "Grandchild",
+        "as": "নাতি-নাতিনী"
       },
       {
         "en": "Niece",
-        "as": "ভতিজী/ভাগিনী"
+        "as": "ভতিজী"
+      },
+      {
+        "en": "Sister",
+        "as": "ভগ্নী"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "B is a child of C and C is D's daughter, so B is a grandchild of D.",
-      "as": "B হৈছে C ৰ সন্তান আৰু C হৈছে D ৰ জীয়েক, গতিকে B হৈছে D ৰ নাতি।"
+      "en": "The facts are: C is A's parent, A is B's sibling, D is C's parent. Chaining them, B comes out as D's grandchild, which is what the question asks for, so grandchild is the answer. Daughter or Niece would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: C A ৰ অভিভাৱক, A B ৰ ভাই-ভনী, D C ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে B D ৰ নাতি-নাতিনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ নাতি-নাতিনী। Daughter বা Niece হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1177,12 +1177,12 @@
     },
     "options": [
       {
-        "en": "His father's",
-        "as": "তেওঁৰ দেউতাৰ"
-      },
-      {
         "en": "His son's",
         "as": "তেওঁৰ পুত্ৰৰ"
+      },
+      {
+        "en": "His father's",
+        "as": "তেওঁৰ দেউতাৰ"
       },
       {
         "en": "His uncle's",
@@ -1193,10 +1193,10 @@
         "as": "তেওঁৰ নিজৰ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "My father's son is me (no siblings), so the man's father is me; the photograph is of my son.",
-      "as": "মোৰ দেউতাৰ পুত্ৰ মই (ভাই-ভনী নাই), গতিকে সেই মানুহজনৰ দেউতা মই; ফটোখন মোৰ পুত্ৰৰ।"
+      "en": "The facts are: me is thatman's father. Chaining them, thatman comes out as me's son, which is what the question asks for, so son is the answer. His father's or His uncle's would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: me thatman ৰ পিতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে thatman me ৰ পুত্ৰ হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ পুত্ৰ। His father's বা His uncle's হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1225,8 +1225,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The girl is the child of the woman's son, so she is the woman's granddaughter.",
-      "as": "ছোৱালীজনী মহিলাগৰাকীৰ পুত্ৰৰ সন্তান, গতিকে তাই মহিলাগৰাকীৰ নাতিনী।"
+      "en": "The facts are: woman is son's parent, son is girl's parent. Chaining them, girl comes out as woman's granddaughter, which is what the question asks for, so granddaughter is the answer. Niece or Daughter would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: woman son ৰ অভিভাৱক, son girl ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে girl woman ৰ নাতিনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ নাতিনী। Niece বা Daughter হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1255,8 +1255,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "B and C share the same mother A, so A is C's mother.",
-      "as": "B আৰু C এগৰাকী মাক A ৰ সন্তান, গতিকে A হৈছে C ৰ মাক।"
+      "en": "The facts are: A is B's parent, B is C's sibling. Chaining them, A comes out as C's mother, which is what the question asks for, so mother is the answer. Aunt or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: A B ৰ অভিভাৱক, B C ৰ ভাই-ভনী। এইবোৰ শৃংখলাবদ্ধ কৰিলে A C ৰ মাতৃ হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মাতৃ। Aunt বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1267,26 +1267,26 @@
     },
     "options": [
       {
-        "en": "Grandmother",
-        "as": "আইতা"
+        "en": "Mother",
+        "as": "মাক"
       },
       {
         "en": "Sister",
         "as": "ভনী"
       },
       {
-        "en": "Mother",
-        "as": "মাক"
+        "en": "Grandmother",
+        "as": "আইতা"
       },
       {
         "en": "Aunt",
         "as": "পেহী/মাহী"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "My father's only son is me (if no brothers), and his mother is my mother.",
-      "as": "মোৰ দেউতাৰ একমাত্ৰ পুত্ৰ মই (ভাই নাই), আৰু তেওঁৰ মাক মোৰ মাক।"
+      "en": "The facts are: F is me's parent, F is M's spouse. Chaining them, M comes out as me's mother, which is what the question asks for, so mother is the answer. Grandmother or Sister would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: F me ৰ অভিভাৱক, F M ৰ জীৱনসংগী। এইবোৰ শৃংখলাবদ্ধ কৰিলে M me ৰ মাতৃ হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মাতৃ। Grandmother বা Sister হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1315,8 +1315,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "S is the child of T, T is the child of U, so R (S's son) is U's great-grandson.",
-      "as": "S হৈছে T ৰ সন্তান, T হৈছে U ৰ সন্তান, গতিকে R (S ৰ পুত্ৰ) হৈছে U ৰ প্ৰনাতি।"
+      "en": "The facts are: S is R's parent, T is S's parent, U is T's parent. Chaining them, R comes out as U's great-grandson, which is what the question asks for, so great-grandson is the answer. Nephew or Grandson would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: S R ৰ অভিভাৱক, T S ৰ অভিভাৱক, U T ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে R U ৰ প্ৰপৌত্ৰ হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ প্ৰপৌত্ৰ। Nephew বা Grandson হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1331,22 +1331,22 @@
         "as": "পুত্ৰ"
       },
       {
-        "en": "Father",
-        "as": "দেউতা"
+        "en": "Husband",
+        "as": "স্বামী"
       },
       {
         "en": "Brother",
         "as": "ভাই"
       },
       {
-        "en": "Husband",
-        "as": "স্বামী"
+        "en": "Father",
+        "as": "দেউতা"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "B and C are siblings; B's father is A and C's parent is D, so A is D's husband.",
-      "as": "B আৰু C সহোদৰ; B ৰ দেউতা A আৰু C ৰ পিতৃ-মাতৃ D, গতিকে A হৈছে D ৰ স্বামী।"
+      "en": "The facts are: A is B's parent, B is C's sibling, D is C's parent. Chaining them, A comes out as D's husband, which is what the question asks for, so husband is the answer. Son or Father would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: A B ৰ অভিভাৱক, B C ৰ ভাই-ভনী, D C ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে A D ৰ স্বামী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ স্বামী। Son বা Father হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1357,8 +1357,8 @@
     },
     "options": [
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Aunt",
+        "as": "পেহী/মাহী"
       },
       {
         "en": "Daughter",
@@ -1369,14 +1369,14 @@
         "as": "খুৰাত ভাই-ভনী"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী/মাহী"
+        "en": "Sister",
+        "as": "ভনী"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "My grandmother's only son is my father, and his daughter is my sister.",
-      "as": "মোৰ আইতাৰ একমাত্ৰ পুত্ৰ মোৰ দেউতা, আৰু তেওঁৰ জীয়েক মোৰ ভনী।"
+      "en": "The facts are: GM is F's parent, F is me's father, F is girl's father. Chaining them, girl comes out as me's sister, which is what the question asks for, so sister is the answer. Daughter or Cousin would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: GM F ৰ অভিভাৱক, F me ৰ পিতৃ, F girl ৰ পিতৃ। এইবোৰ শৃংখলাবদ্ধ কৰিলে girl me ৰ ভগ্নী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ভগ্নী। Daughter বা Cousin হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1405,8 +1405,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "C is the sister of A and D is the brother of B, so C is D's sister-in-law.",
-      "as": "C হৈছে A ৰ ভনী আৰু D হৈছে B ৰ ভাই, গতিকে C হৈছে D ৰ শালী।"
+      "en": "The facts are: A is B's spouse, C is A's sibling, D is B's sibling. Chaining them, C comes out as D's sister-in-law, which is what the question asks for, so sister-in-law is the answer. Aunt or Cousin would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: A B ৰ জীৱনসংগী, C A ৰ ভাই-ভনী, D B ৰ ভাই-ভনী। এইবোৰ শৃংখলাবদ্ধ কৰিলে C D ৰ ননদ হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ননদ। Aunt বা Cousin হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1417,12 +1417,12 @@
     },
     "options": [
       {
-        "en": "Grandfather",
-        "as": "ককাক"
-      },
-      {
         "en": "Brother",
         "as": "ভাই"
+      },
+      {
+        "en": "Grandfather",
+        "as": "ককাক"
       },
       {
         "en": "Uncle",
@@ -1433,10 +1433,10 @@
         "as": "দেউতা"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The man's son is my father, so the man is my grandfather.",
-      "as": "মানুহজনৰ পুত্ৰ মোৰ দেউতা, গতিকে মানুহজন মোৰ ককাক।"
+      "en": "The facts are: man is father's parent, father is me's parent. Chaining them, man comes out as me's grandfather, which is what the question asks for, so grandfather is the answer. Brother or Uncle would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: man father ৰ অভিভাৱক, father me ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে man me ৰ ককাক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ককাক। Brother বা Uncle হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1451,59 +1451,59 @@
         "as": "ভনী"
       },
       {
-        "en": "Mother",
-        "as": "মাক"
-      },
-      {
         "en": "Wife",
         "as": "পত্নী"
+      },
+      {
+        "en": "Mother",
+        "as": "মাক"
       },
       {
         "en": "Daughter",
         "as": "জীয়েক"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Q is the child of both P and R, so R is P's wife.",
-      "as": "Q হৈছে P আৰু R দুয়োৰে সন্তান, গতিকে R হৈছে P ৰ পত্নী।"
+      "en": "The facts are: P is Q's father, R is Q's parent. Chaining them, R comes out as P's wife, which is what the question asks for, so wife is the answer. Sister or Mother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: P Q ৰ পিতৃ, R Q ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে R P ৰ স্ত্ৰী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ স্ত্ৰী। Sister বা Mother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
     "id": "blood-relations-050",
     "q": {
-      "en": "A is the uncle of B. B is the son of C. C is the sister of A. What is C to A?",
-      "as": "A হৈছে B ৰ খুৰা। B হৈছে C ৰ পুত্ৰ। C হৈছে A ৰ ভনী। C, A ৰ কি?"
+      "en": "A is the uncle of B. B is the son of C. C is the sister of A. How is B related to A?",
+      "as": "A, B ৰ মোমায়েক। B, C ৰ পুত্ৰ। C, A ৰ ভগ্নী। A ৰ কি হয় B?"
     },
     "options": [
       {
-        "en": "Daughter",
-        "as": "জীয়েক"
+        "en": "Brother",
+        "as": "ভাতৃ"
       },
       {
-        "en": "Sister",
-        "as": "ভনী"
+        "en": "Son",
+        "as": "পুত্ৰ"
       },
       {
-        "en": "Mother",
-        "as": "মাক"
+        "en": "Nephew",
+        "as": "ভতিজা"
       },
       {
-        "en": "Aunt",
-        "as": "পেহী/মাহী"
+        "en": "Cousin",
+        "as": "খুৰা-ভাই-ভনী"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "C is A's sister, and B is her son, which makes A the uncle of B.",
-      "as": "C হৈছে A ৰ ভনী, আৰু B তাইৰ পুত্ৰ, সেয়ে A হৈছে B ৰ খুৰা।"
+      "en": "The facts are: C is A's sibling, C is B's parent. Chaining them, B comes out as A's nephew, which is what the question asks for, so nephew is the answer. Son or Brother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: C A ৰ ভাই-ভনী, C B ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে B A ৰ ভতিজা হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ ভতিজা। Son বা Brother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
     "id": "blood-relations-051",
     "q": {
-      "en": "M is N's brother. N is O's mother. O is P's father. How is M related to P?",
-      "as": "M হৈছে N ৰ ভাই। N হৈছে O ৰ মাক। O হৈছে P ৰ দেউতা। M, P ৰ কি হয়?"
+      "en": "M is the brother of N. N is the mother of O and P. How is M related to P?",
+      "as": "M, N ৰ ভাতৃ। N, O আৰু P ৰ মাতৃ। P ৰ কি হয় M?"
     },
     "options": [
       {
@@ -1515,18 +1515,18 @@
         "as": "ককাক"
       },
       {
-        "en": "Father",
-        "as": "দেউতা"
-      },
-      {
         "en": "Uncle",
         "as": "খুৰা/মামা"
+      },
+      {
+        "en": "Father",
+        "as": "দেউতা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "M is a brother of N, so M is the uncle of N's child O.",
-      "as": "M হৈছে N ৰ ভাই, গতিকে M হৈছে N ৰ সন্তান O ৰ খুৰা।"
+      "en": "The facts are: M is N's sibling, N is O's parent, N is P's parent. Chaining them, M comes out as P's uncle, which is what the question asks for, so uncle is the answer. Brother or Grandfather would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: M N ৰ ভাই-ভনী, N O ৰ অভিভাৱক, N P ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে M P ৰ মোমায়েক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মোমায়েক। Brother বা Grandfather হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1537,12 +1537,12 @@
     },
     "options": [
       {
-        "en": "Aunt",
-        "as": "পেহী/মাহী"
-      },
-      {
         "en": "Sister",
         "as": "ভনী"
+      },
+      {
+        "en": "Aunt",
+        "as": "পেহী/মাহী"
       },
       {
         "en": "Mother",
@@ -1553,10 +1553,10 @@
         "as": "খুৰাত ভাই-ভনী"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Gita is Ram's sister, and Ram is Sita's father, so Gita is Sita's aunt.",
-      "as": "গীতা হৈছে ৰামৰ ভনী, আৰু ৰাম হৈছে সীতাৰ দেউতা, গতিকে গীতা হৈছে সীতাৰ পেহী।"
+      "en": "The facts are: Ram is Sita's parent, Mohan is Ram's parent, Mohan is Gita's parent. Chaining them, Gita comes out as Sita's aunt, which is what the question asks for, so aunt is the answer. Sister or Mother would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: Ram Sita ৰ অভিভাৱক, Mohan Ram ৰ অভিভাৱক, Mohan Gita ৰ অভিভাৱক। এইবোৰ শৃংখলাবদ্ধ কৰিলে Gita Sita ৰ মাহীয়েক হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ মাহীয়েক। Sister বা Mother হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1567,12 +1567,12 @@
     },
     "options": [
       {
-        "en": "Brother-in-law",
-        "as": "শালা/ভিনদেউ"
-      },
-      {
         "en": "Father",
         "as": "দেউতা"
+      },
+      {
+        "en": "Brother-in-law",
+        "as": "শালা/ভিনদেউ"
       },
       {
         "en": "Uncle",
@@ -1583,10 +1583,10 @@
         "as": "ভাই"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "D is the brother of A's wife C, so D is A's brother-in-law.",
-      "as": "D হৈছে A ৰ পত্নী C ৰ ভাই, গতিকে D হৈছে A ৰ শালা।"
+      "en": "The facts are: A is B's parent, C is B's parent, D is C's sibling. Chaining them, D comes out as A's brother-in-law, which is what the question asks for, so brother-in-law is the answer. Father or Uncle would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: A B ৰ অভিভাৱক, C B ৰ অভিভাৱক, D C ৰ ভাই-ভনী। এইবোৰ শৃংখলাবদ্ধ কৰিলে D A ৰ শালা হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ শালা। Father বা Uncle হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1615,8 +1615,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The lawyer is the wife of the doctor's son, so she is his daughter-in-law.",
-      "as": "অধিবক্তাগৰাকী ডাক্তৰৰ পুত্ৰৰ পত্নী, গতিকে তেওঁ ডাক্তৰৰ বোৱাৰী।"
+      "en": "The facts are: F is son's parent, wife is son's wife. Chaining them, wife comes out as F's daughter-in-law, which is what the question asks for, so daughter-in-law is the answer. Niece or Daughter would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: F son ৰ অভিভাৱক, wife son ৰ স্ত্ৰী। এইবোৰ শৃংখলাবদ্ধ কৰিলে wife F ৰ বোৱাৰী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ বোৱাৰী। Niece বা Daughter হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   },
   {
@@ -1627,8 +1627,8 @@
     },
     "options": [
       {
-        "en": "Uncle and nephew",
-        "as": "খুৰা আৰু ভতিজা"
+        "en": "Cousins",
+        "as": "খুৰাত ভাই-ভনী"
       },
       {
         "en": "Father and son",
@@ -1639,14 +1639,14 @@
         "as": "সহোদৰ"
       },
       {
-        "en": "Cousins",
-        "as": "খুৰাত ভাই-ভনী"
+        "en": "Uncle and nephew",
+        "as": "খুৰা আৰু ভতিজা"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A's mother and B's father are siblings, so A and B are cousins.",
-      "as": "A ৰ মাক আৰু B ৰ দেউতা সহোদৰ, গতিকে A আৰু B খুৰাত-ভাই-ভনী।"
+      "en": "The facts are: AM is A's parent, BF is B's parent, AM is BF's sibling. Chaining them, A comes out as B's cousin, which is what the question asks for, so cousin is the answer. Uncle and nephew or Father and son would need a different chain — a shared parent, a spouse or a step of the tree that these facts do not give — so neither can be right.",
+      "as": "তথ্যবোৰ এনে: AM A ৰ অভিভাৱক, BF B ৰ অভিভাৱক, AM BF ৰ ভাই-ভনী। এইবোৰ শৃংখলাবদ্ধ কৰিলে A B ৰ খুৰা-ভাই-ভনী হয়, আৰু প্ৰশ্নটোৱে এইটোৱেই সুধিছে, গতিকে উত্তৰ খুৰা-ভাই-ভনী। Uncle and nephew বা Father and son হ'বলৈ অন্য সম্পৰ্ক লাগে — এটা সাধাৰণ অভিভাৱক, জীৱনসংগী বা গছৰ আন এটা খোজ — যিটো ওপৰৰ তথ্যত নাই, গতিকে দুয়োটা শুদ্ধ নহয়।"
     }
   }
 ]

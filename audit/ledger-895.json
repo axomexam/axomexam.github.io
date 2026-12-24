@@ -1,0 +1,59 @@
+{
+ "batch": 895,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/alphabet-test-word-formation/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the alphabet-test and word-formation bank. Built audit/alphabet.py, which decides every row from the alphabet or from the letters of the word, so the six task types each have their own test and no key is taken on trust.",
+ "summary": {
+  "scanned": 70,
+  "confirmed_on_article": 70,
+  "no_article_found": 0,
+  "explanations_rebuilt": 70,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 11,
+  "structural_fixes": 25,
+  "explanation_rewrites": 70,
+  "total_corrections": 95,
+  "already_correct": 59,
+  "gate": "audit_file PASS 70/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A18 B18 C17 D17, longest run 3",
+  "removal": "70->70 questions, no question removed",
+  "answer_types": "numbers, letters and words, four per row",
+  "verifier": "audit/alphabet.py: 70 of 70 rows decided from the letters"
+ },
+ "defects": [
+  {
+   "type": "ambiguous_anagram_options",
+   "rows": 10,
+   "detail": "ten anagram rows offered three further permutations of the source letters beside the answer, so the row could only be settled by knowing the words; the options are now real words that need a letter the set does not have, and each sentence names that letter"
+  },
+  {
+   "type": "self_answering_stem",
+   "rows": 1,
+   "detail": "one row asked to rearrange the letters of MONEY and offered MONEY, so the stem held the answer"
+  },
+  {
+   "type": "wrong_ordinal",
+   "rows": 4,
+   "detail": "stems said \"2th\", \"21th\" and \"1 places\" instead of \"2nd\", \"21st\" and \"1 place\""
+  },
+  {
+   "type": "untranslated_option",
+   "rows": 10,
+   "detail": "the anagram options carried no Assamese gloss, so the option read the same in both languages"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 70,
+   "detail": "every sentence was eight to ten words and carried the same ordinal slip as the stem"
+  }
+ ],
+ "notes": [
+  "A letter-count question is settled by the alphabet: position is distance from A plus one, and the letters between two letters is the difference of the positions minus one.",
+  "An anagram row must be decidable by counting letters, so every distractor has to need a letter the set does not hold; a permutation of the same letters is not a distractor.",
+  "English word options need an Assamese gloss, or the option is untranslated in the bilingual bank."
+ ],
+ "final_state": "70 rows, every key decided from the letters, a sentence of at least 43 words in English and 35 in Assamese, and anagram options that fail on a missing letter"
+}

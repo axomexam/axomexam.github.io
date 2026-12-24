@@ -7,26 +7,26 @@
     },
     "options": [
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
       },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Roses are inside flowers and flowers inside plants, so all roses are plants; II does not follow.",
-      "as": "গোলাপ ফুলৰ ভিতৰত আৰু ফুল উদ্ভিদৰ ভিতৰত, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that all roses are flowers and that all flowers are plants. Conclusion I — All roses are plants — it follows, because the two statements meet at flowers and together they force the conclusion whenever both of them are true. Conclusion II — All plants are roses — it does not follow, because the statements meet only at flowers and never join plants to roses; a case where some plants are not roses is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All roses are flowers আৰু All flowers are plants। সিদ্ধান্ত I — All roses are plants — ই ওলায়, কাৰণ দুয়োটা বিবৃতি flowers ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All plants are roses — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল flowers ত মিলে, plants আৰু roses ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some plants are not roses। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -41,22 +41,22 @@
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Socrates is a man and all men are mortal, so Socrates is mortal; II reverses the relation.",
-      "as": "চক্ৰেটিছ মানুহ আৰু সকলো মানুহ মৰণশীল, গতিকে I ওলায়; II সম্পৰ্ক ওলোটাই।"
+      "en": "The statements say that all men are mortal and that socrates is a man. Conclusion I — Socrates is mortal — it follows, because the two statements meet at men and together they force the conclusion whenever both of them are true. Conclusion II — All mortals are men — it does not follow, because the statements meet only at men and never join mortals to men; a case where some mortals are not a men is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All men are mortal আৰু Socrates is a man। সিদ্ধান্ত I — Socrates is mortal — ই ওলায়, কাৰণ দুয়োটা বিবৃতি men ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All mortals are men — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল men ত মিলে, mortals আৰু men ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some mortals are not a men। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -85,8 +85,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The overlap of cats and dogs is not certain, but some black things are dogs means some dogs are black.",
-      "as": "মেকুৰী আৰু কুকুৰৰ ওপৰাওপৰ নিশ্চিত নহয়, কিন্তু কিছুমান ক’লা বস্তু কুকুৰ, গতিকে II ওলায়।"
+      "en": "The statements say that some cats are black and that some black things are dogs. Conclusion I — Some cats are dogs — it does not follow, because the statements meet only at black and never join cats to dogs; a case where no cats are dogs is still allowed. Conclusion II — Some dogs are black — it follows, because the two statements meet at black and together they force the conclusion whenever both of them are true. Read together, the answer is \"Only II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some cats are black আৰু Some black things are dogs। সিদ্ধান্ত I — Some cats are dogs — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল black ত মিলে, cats আৰু dogs ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no cats are dogs। সিদ্ধান্ত II — Some dogs are black — ই ওলায়, কাৰণ দুয়োটা বিবৃতি black ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল II ওলায়\"।"
     }
   },
   {
@@ -97,12 +97,12 @@
     },
     "options": [
       {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
-      },
-      {
         "en": "Only I follows",
         "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
       },
       {
         "en": "Neither I nor II follows",
@@ -113,10 +113,10 @@
         "as": "I আৰু II দুয়ো ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Logically, if all birds fly and a penguin is a bird, then a penguin flies; II reverses it.",
-      "as": "যুক্তি অনুসৰি, সকলো চৰাই উৰে আৰু পেংগুইন চৰাই, গতিকে I ওলায়; II ওলোটাই।"
+      "en": "The statements say that all birds can fly and that a penguin is a bird. Conclusion I — A penguin can fly — it follows, because the two statements meet at birds and together they force the conclusion whenever both of them are true. Conclusion II — All flying things are birds — it does not follow, because the statements meet only at birds and never join flying things to birds; a case where some flying things are not birds is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All birds can fly আৰু A penguin is a bird। সিদ্ধান্ত I — A penguin can fly — ই ওলায়, কাৰণ দুয়োটা বিবৃতি birds ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All flying things are birds — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল birds ত মিলে, flying things আৰু birds ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some flying things are not birds। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -145,8 +145,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Kings are men and no man is perfect, so no king is perfect; II does not follow.",
-      "as": "ৰজাসকল মানুহ আৰু কোনো মানুহ নিখুঁত নহয়, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that no man is perfect and that all kings are men. Conclusion I — No king is perfect — it follows, because the two statements meet at man and together they force the conclusion whenever both of them are true. Conclusion II — All perfect beings are kings — it does not follow, because the statements meet only at man and never join perfect beings to kings; a case where some perfect beings are not kings is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No man is perfect আৰু All kings are men। সিদ্ধান্ত I — No king is perfect — ই ওলায়, কাৰণ দুয়োটা বিবৃতি man ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All perfect beings are kings — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল man ত মিলে, perfect beings আৰু kings ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some perfect beings are not kings। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -175,8 +175,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The pens that are books are also papers, so some pens are papers; II does not follow.",
-      "as": "যিবোৰ কলম কিতাপ সেয়া কাগজো, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some pens are books and that all books are papers. Conclusion I — Some pens are papers — it follows, because the two statements meet at books and together they force the conclusion whenever both of them are true. Conclusion II — All papers are pens — it does not follow, because the statements meet only at books and never join papers to pens; a case where some papers are not pens is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some pens are books আৰু All books are papers। সিদ্ধান্ত I — Some pens are papers — ই ওলায়, কাৰণ দুয়োটা বিবৃতি books ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All papers are pens — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল books ত মিলে, papers আৰু pens ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some papers are not pens। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -195,18 +195,18 @@
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The rich honest people need not be students, and honest people need not be students, so neither follows.",
-      "as": "ধনী সৎ লোকসকল ছাত্ৰ নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all students are honest and that some honest people are rich. Conclusion I — Some students are rich — it does not follow, because the statements meet only at honest and never join students to rich; a case where no students are rich is still allowed. Conclusion II — All honest people are students — it does not follow, because the statements meet only at honest and never join honest people to students; a case where some honest people are not students is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All students are honest আৰু Some honest people are rich। সিদ্ধান্ত I — Some students are rich — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল honest ত মিলে, students আৰু rich ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no students are rich। সিদ্ধান্ত II — All honest people are students — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল honest ত মিলে, honest people আৰু students ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some honest people are not students। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -221,22 +221,22 @@
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The women who are doctors are also mothers, so some doctors are mothers; II does not follow.",
-      "as": "যিবোৰ মহিলা ডাক্তৰ সেয়া মাকো, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some doctors are women and that all women are mothers. Conclusion I — Some doctors are mothers — it follows, because the two statements meet at women and together they force the conclusion whenever both of them are true. Conclusion II — All mothers are doctors — it does not follow, because the statements meet only at women and never join mothers to doctors; a case where some mothers are not doctors is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some doctors are women আৰু All women are mothers। সিদ্ধান্ত I — Some doctors are mothers — ই ওলায়, কাৰণ দুয়োটা বিবৃতি women ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All mothers are doctors — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল women ত মিলে, mothers আৰু doctors ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some mothers are not doctors। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -251,22 +251,22 @@
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Squares lie inside rectangles inside quadrilaterals, so I follows; II does not.",
-      "as": "বৰ্গ আয়তক্ষেত্ৰৰ ভিতৰত আৰু আয়তক্ষেত্ৰ চতুৰ্ভুজৰ ভিতৰত, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that all squares are rectangles and that all rectangles are quadrilaterals. Conclusion I — All squares are quadrilaterals — it follows, because the two statements meet at rectangles and together they force the conclusion whenever both of them are true. Conclusion II — All quadrilaterals are squares — it does not follow, because the statements meet only at rectangles and never join quadrilaterals to squares; a case where some quadrilaterals are not squares is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All squares are rectangles আৰু All rectangles are quadrilaterals। সিদ্ধান্ত I — All squares are quadrilaterals — ই ওলায়, কাৰণ দুয়োটা বিবৃতি rectangles ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All quadrilaterals are squares — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল rectangles ত মিলে, quadrilaterals আৰু squares ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some quadrilaterals are not squares। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -285,18 +285,18 @@
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Parrots are birds and no bird is a fish, so some parrots are not fish; II overstates it.",
-      "as": "ভাটৌ চৰাই আৰু কোনো চৰাই মাছ নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "The statements say that no fish is a bird and that some birds are parrots. Conclusion I — Some parrots are not fish — it follows, because the two statements meet at bird and together they force the conclusion whenever both of them are true. Conclusion II — No parrot is a fish — it does not follow, because the statements meet only at bird and never join parrot to fish; a case where a parrot is also a fish is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No fish is a bird আৰু Some birds are parrots। সিদ্ধান্ত I — Some parrots are not fish — ই ওলায়, কাৰণ দুয়োটা বিবৃতি bird ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — No parrot is a fish — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল bird ত মিলে, parrot আৰু fish ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত a parrot is also a fish। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -315,18 +315,18 @@
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
         "en": "Only I follows",
         "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Copper is a metal and all metals conduct, so I follows; II reverses the relation.",
-      "as": "তাম এটা ধাতু আৰু সকলো ধাতু পৰিবাহী, গতিকে I ওলায়; II ওলোটাই।"
+      "en": "The statements say that all metals conduct electricity and that copper is a metal. Conclusion I — Copper conducts electricity — it follows, because the two statements meet at metals and together they force the conclusion whenever both of them are true. Conclusion II — All conductors are metals — it does not follow, because the statements meet only at metals and never join conductors to metals; a case where some conductors are not metals is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All metals conduct electricity আৰু Copper is a metal। সিদ্ধান্ত I — Copper conducts electricity — ই ওলায়, কাৰণ দুয়োটা বিবৃতি metals ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All conductors are metals — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল metals ত মিলে, conductors আৰু metals ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some conductors are not metals। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -337,12 +337,12 @@
     },
     "options": [
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Neither I nor II follows",
@@ -353,10 +353,10 @@
         "as": "কেৱল II ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The books that are novels are also stories, so some books are stories; II does not follow.",
-      "as": "যিবোৰ কিতাপ উপন্যাস সেয়া কাহিনীও, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some books are novels and that all novels are stories. Conclusion I — Some books are stories — it follows, because the two statements meet at novels and together they force the conclusion whenever both of them are true. Conclusion II — All stories are books — it does not follow, because the statements meet only at novels and never join stories to books; a case where some stories are not books is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some books are novels আৰু All novels are stories। সিদ্ধান্ত I — Some books are stories — ই ওলায়, কাৰণ দুয়োটা বিবৃতি novels ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All stories are books — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল novels ত মিলে, stories আৰু books ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some stories are not books। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -371,22 +371,22 @@
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       },
       {
         "en": "Only I follows",
         "as": "কেৱল I ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "The researchers need not be teachers and graduates need not be teachers, so neither follows.",
-      "as": "গৱেষকসকল শিক্ষক নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all teachers are graduates and that some graduates are researchers. Conclusion I — Some teachers are researchers — it does not follow, because the statements meet only at graduates and never join teachers to researchers; a case where no teachers are researchers is still allowed. Conclusion II — All graduates are teachers — it does not follow, because the statements meet only at graduates and never join graduates to teachers; a case where some graduates are not teachers is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All teachers are graduates আৰু Some graduates are researchers। সিদ্ধান্ত I — Some teachers are researchers — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল graduates ত মিলে, teachers আৰু researchers ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no teachers are researchers। সিদ্ধান্ত II — All graduates are teachers — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল graduates ত মিলে, graduates আৰু teachers ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some graduates are not teachers। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -397,26 +397,26 @@
     },
     "options": [
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
       },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The pet dogs are not cows, so some pets are not cows; II overstates it.",
-      "as": "ঘৰচীয়া কুকুৰবোৰ গৰু নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "The statements say that no cow is a dog and that some dogs are pets. Conclusion I — Some pets are not cows — it follows, because the two statements meet at dog and together they force the conclusion whenever both of them are true. Conclusion II — No pet is a cow — it does not follow, because the statements meet only at dog and never join pet to cow; a case where a pet is also a cow is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No cow is a dog আৰু Some dogs are pets। সিদ্ধান্ত I — Some pets are not cows — ই ওলায়, কাৰণ দুয়োটা বিবৃতি dog ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — No pet is a cow — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল dog ত মিলে, pet আৰু cow ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত a pet is also a cow। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -427,36 +427,6 @@
     },
     "options": [
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
-      },
-      {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The sweet fruits need not be apples and sweet things need not be fruits, so neither follows.",
-      "as": "মিঠা ফলবোৰ আম নহ'বও পাৰে, গতিকে এটাও নোলায়।"
-    }
-  },
-  {
-    "id": "syllogism-016",
-    "q": {
-      "en": "Statements: All chairs are furniture. Some furniture is wooden. Conclusions: I. Some chairs are wooden. II. All wooden things are chairs. Which conclusion follows?",
-      "as": "বিবৃতি: All chairs are furniture. Some furniture is wooden. সিদ্ধান্ত: I. Some chairs are wooden. II. All wooden things are chairs. কোনটো সিদ্ধান্ত ওলায়?"
-    },
-    "options": [
-      {
         "en": "Only I follows",
         "as": "কেৱল I ওলায়"
       },
@@ -475,8 +445,38 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The wooden furniture need not be chairs and wooden things need not be chairs.",
-      "as": "কাঠৰ আচবাববোৰ চকী নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all apples are fruits and that some fruits are sweet. Conclusion I — Some apples are sweet — it does not follow, because the statements meet only at fruits and never join apples to sweet; a case where no apples are sweet is still allowed. Conclusion II — All sweet things are fruits — it does not follow, because the statements meet only at fruits and never join sweet things to fruits; a case where some sweet things are not fruits is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All apples are fruits আৰু Some fruits are sweet। সিদ্ধান্ত I — Some apples are sweet — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল fruits ত মিলে, apples আৰু sweet ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no apples are sweet। সিদ্ধান্ত II — All sweet things are fruits — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল fruits ত মিলে, sweet things আৰু fruits ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some sweet things are not fruits। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
+    }
+  },
+  {
+    "id": "syllogism-016",
+    "q": {
+      "en": "Statements: All chairs are furniture. Some furniture is wooden. Conclusions: I. Some chairs are wooden. II. All wooden things are chairs. Which conclusion follows?",
+      "as": "বিবৃতি: All chairs are furniture. Some furniture is wooden. সিদ্ধান্ত: I. Some chairs are wooden. II. All wooden things are chairs. কোনটো সিদ্ধান্ত ওলায়?"
+    },
+    "options": [
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The statements say that all chairs are furniture and that some furniture is wooden. Conclusion I — Some chairs are wooden — it does not follow, because the statements meet only at furniture and never join chairs to wooden; a case where no chairs are wooden is still allowed. Conclusion II — All wooden things are chairs — it does not follow, because the statements meet only at furniture and never join wooden things to chairs; a case where some wooden things are not chairs is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All chairs are furniture আৰু Some furniture is wooden। সিদ্ধান্ত I — Some chairs are wooden — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল furniture ত মিলে, chairs আৰু wooden ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no chairs are wooden। সিদ্ধান্ত II — All wooden things are chairs — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল furniture ত মিলে, wooden things আৰু chairs ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some wooden things are not chairs। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -487,8 +487,8 @@
     },
     "options": [
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       },
       {
         "en": "Both I and II follow",
@@ -499,14 +499,14 @@
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The men who are doctors are also rich, so some men are rich; II does not follow.",
-      "as": "যিবোৰ মানুহ ডাক্তৰ সেয়া ধনীও, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some men are doctors and that all doctors are rich. Conclusion I — Some men are rich — it follows, because the two statements meet at doctors and together they force the conclusion whenever both of them are true. Conclusion II — All rich men are doctors — it does not follow, because the statements meet only at doctors and never join rich men to doctors; a case where some rich men is not doctors is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some men are doctors আৰু All doctors are rich। সিদ্ধান্ত I — Some men are rich — ই ওলায়, কাৰণ দুয়োটা বিবৃতি doctors ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All rich men are doctors — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল doctors ত মিলে, rich men আৰু doctors ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some rich men is not doctors। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -525,18 +525,18 @@
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The costly beautiful things need not be flowers, and costly things need not be beautiful.",
-      "as": "দামী সুন্দৰ বস্তুবোৰ ফুল নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all flowers are beautiful and that some beautiful things are costly. Conclusion I — Some flowers are costly — it does not follow, because the statements meet only at beautiful and never join flowers to costly; a case where no flowers are costly is still allowed. Conclusion II — All costly things are beautiful — it does not follow, because the statements meet only at beautiful and never join costly things to beautiful; a case where some costly things are not a beautiful is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All flowers are beautiful আৰু Some beautiful things are costly। সিদ্ধান্ত I — Some flowers are costly — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল beautiful ত মিলে, flowers আৰু costly ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no flowers are costly। সিদ্ধান্ত II — All costly things are beautiful — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল beautiful ত মিলে, costly things আৰু beautiful ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some costly things are not a beautiful। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -547,26 +547,26 @@
     },
     "options": [
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
       },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
       },
       {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
       },
       {
         "en": "Only I follows",
         "as": "কেৱল I ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Lazy people are unhealthy, so some unhealthy people are lazy; I overstates it.",
-      "as": "আলসুৱা লোক অসুস্থ, গতিকে II ওলায়; I বেছি কয়।"
+      "en": "The statements say that no student is lazy and that all lazy people are unhealthy. Conclusion I — No student is unhealthy — it does not follow, because the statements meet only at lazy and never join student to unhealthy; a case where a student is also an unhealthy is still allowed. Conclusion II — Some unhealthy people are lazy — it follows, because the two statements meet at lazy and together they force the conclusion whenever both of them are true. Read together, the answer is \"Only II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No student is lazy আৰু All lazy people are unhealthy। সিদ্ধান্ত I — No student is unhealthy — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল lazy ত মিলে, student আৰু unhealthy ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত a student is also an unhealthy। সিদ্ধান্ত II — Some unhealthy people are lazy — ই ওলায়, কাৰণ দুয়োটা বিবৃতি lazy ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল II ওলায়\"।"
     }
   },
   {
@@ -585,18 +585,18 @@
         "as": "কেৱল I ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The expensive tools need not be pens and expensive things need not be tools.",
-      "as": "দামী সঁজুলিবোৰ কলম নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all pens are tools and that some tools are expensive. Conclusion I — Some pens are expensive — it does not follow, because the statements meet only at tools and never join pens to expensive; a case where no pens are expensive is still allowed. Conclusion II — All expensive things are tools — it does not follow, because the statements meet only at tools and never join expensive things to tools; a case where some expensive things are not tools is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All pens are tools আৰু Some tools are expensive। সিদ্ধান্ত I — Some pens are expensive — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল tools ত মিলে, pens আৰু expensive ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no pens are expensive। সিদ্ধান্ত II — All expensive things are tools — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল tools ত মিলে, expensive things আৰু tools ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some expensive things are not tools। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -625,8 +625,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Dogs are animals and animals need food, so I follows; II reverses the relation.",
-      "as": "কুকুৰ জন্তু আৰু জন্তুৰ খাদ্য লাগে, গতিকে I ওলায়; II ওলোটাই।"
+      "en": "The statements say that all dogs are animals and that all animals need food. Conclusion I — All dogs need food — it follows, because the two statements meet at animals and together they force the conclusion whenever both of them are true. Conclusion II — All animals are dogs — it does not follow, because the statements meet only at animals and never join animals to dogs; a case where some animals are not dogs is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All dogs are animals আৰু All animals need food। সিদ্ধান্ত I — All dogs need food — ই ওলায়, কাৰণ দুয়োটা বিবৃতি animals ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All animals are dogs — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল animals ত মিলে, animals আৰু dogs ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some animals are not dogs। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -634,36 +634,6 @@
     "q": {
       "en": "Statements: Some flowers are red. All red things are attractive. Conclusions: I. Some flowers are attractive. II. All attractive things are red. Which conclusion follows?",
       "as": "বিবৃতি: Some flowers are red. All red things are attractive. সিদ্ধান্ত: I. Some flowers are attractive. II. All attractive things are red. কোনটো সিদ্ধান্ত ওলায়?"
-    },
-    "options": [
-      {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
-      },
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The red flowers are attractive, so some flowers are attractive; II does not follow.",
-      "as": "ৰঙা ফুলবোৰ আকৰ্ষণীয়, গতিকে I ওলায়; II নোলায়।"
-    }
-  },
-  {
-    "id": "syllogism-023",
-    "q": {
-      "en": "Statements: No cat is a bird. All sparrows are birds. Conclusions: I. No sparrow is a cat. II. All cats are sparrows. Which conclusion follows?",
-      "as": "বিবৃতি: No cat is a bird. All sparrows are birds. সিদ্ধান্ত: I. No sparrow is a cat. II. All cats are sparrows. কোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
@@ -685,15 +655,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Sparrows are birds and no bird is a cat, so no sparrow is a cat; II does not follow.",
-      "as": "চৰাইবোৰ মেকুৰী নহয়, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some flowers are red and that all red things are attractive. Conclusion I — Some flowers are attractive — it follows, because the two statements meet at red and together they force the conclusion whenever both of them are true. Conclusion II — All attractive things are red — it does not follow, because the statements meet only at red and never join attractive things to red; a case where some attractive things are not a red is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some flowers are red আৰু All red things are attractive। সিদ্ধান্ত I — Some flowers are attractive — ই ওলায়, কাৰণ দুয়োটা বিবৃতি red ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All attractive things are red — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল red ত মিলে, attractive things আৰু red ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some attractive things are not a red। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
-    "id": "syllogism-024",
+    "id": "syllogism-023",
     "q": {
-      "en": "Statements: All rivers flow. Some flowing things are deep. Conclusions: I. Some rivers are deep. II. All deep things are rivers. Which conclusion follows?",
-      "as": "বিবৃতি: All rivers flow. Some flowing things are deep. সিদ্ধান্ত: I. Some rivers are deep. II. All deep things are rivers. কোনটো সিদ্ধান্ত ওলায়?"
+      "en": "Statements: No cat is a bird. All sparrows are birds. Conclusions: I. No sparrow is a cat. II. All cats are sparrows. Which conclusion follows?",
+      "as": "বিবৃতি: No cat is a bird. All sparrows are birds. সিদ্ধান্ত: I. No sparrow is a cat. II. All cats are sparrows. কোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
@@ -713,10 +683,40 @@
         "as": "I আৰু II দুয়ো ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The deep flowing things need not be rivers and deep things need not be rivers.",
-      "as": "গভীৰ বৈ যোৱা বস্তুবোৰ নদী নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that no cat is a bird and that all sparrows are birds. Conclusion I — No sparrow is a cat — it follows, because the two statements meet at bird and together they force the conclusion whenever both of them are true. Conclusion II — All cats are sparrows — it does not follow, because the statements meet only at bird and never join cats to sparrows; a case where some cats are not sparrows is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No cat is a bird আৰু All sparrows are birds। সিদ্ধান্ত I — No sparrow is a cat — ই ওলায়, কাৰণ দুয়োটা বিবৃতি bird ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All cats are sparrows — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল bird ত মিলে, cats আৰু sparrows ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some cats are not sparrows। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
+    }
+  },
+  {
+    "id": "syllogism-024",
+    "q": {
+      "en": "Statements: All rivers flow. Some flowing things are deep. Conclusions: I. Some rivers are deep. II. All deep things are rivers. Which conclusion follows?",
+      "as": "বিবৃতি: All rivers flow. Some flowing things are deep. সিদ্ধান্ত: I. Some rivers are deep. II. All deep things are rivers. কোনটো সিদ্ধান্ত ওলায়?"
+    },
+    "options": [
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The statements say that all rivers flow and that some flowing things are deep. Conclusion I — Some rivers are deep — it does not follow, because the statements meet only at flow and never join rivers to deep; a case where no rivers are deep is still allowed. Conclusion II — All deep things are rivers — it does not follow, because the statements meet only at flow and never join deep things to rivers; a case where some deep things are not rivers is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All rivers flow আৰু Some flowing things are deep। সিদ্ধান্ত I — Some rivers are deep — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল flow ত মিলে, rivers আৰু deep ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no rivers are deep। সিদ্ধান্ত II — All deep things are rivers — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল flow ত মিলে, deep things আৰু rivers ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some deep things are not rivers। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -735,30 +735,30 @@
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
         "en": "Only I follows",
         "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "The famous artists need not be singers and famous artists need not be singers.",
-      "as": "প্ৰখ্যাত শিল্পীবোৰ গায়ক নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all singers are artists and that some artists are famous. Conclusion I — Some singers are famous — it does not follow, because the statements meet only at artists and never join singers to famous; a case where no singers are famous is still allowed. Conclusion II — All famous artists are singers — it does not follow, because the statements meet only at artists and never join famous artists to singers; a case where some famous artists are not singers is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All singers are artists আৰু Some artists are famous। সিদ্ধান্ত I — Some singers are famous — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল artists ত মিলে, singers আৰু famous ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no singers are famous। সিদ্ধান্ত II — All famous artists are singers — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল artists ত মিলে, famous artists আৰু singers ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some famous artists are not singers। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
     "id": "syllogism-026",
     "q": {
-      "en": "Statements: Some birds cannot fly. All penguins are birds. Conclusions: I. Some penguins may not fly. II. No bird can fly. Which conclusion follows?",
-      "as": "বিবৃতি: Some birds cannot fly. All penguins are birds. সিদ্ধান্ত: I. Some penguins may not fly. II. No bird can fly. কোনটো সিদ্ধান্ত ওলায়?"
+      "en": "Statements: Some birds cannot fly. All penguins are birds. Conclusions: I. Some birds are penguins. II. No penguin can fly. Which conclusion follows?",
+      "as": "বিবৃতি: Some birds cannot fly. All penguins are birds. সিদ্ধান্ত: I. Some birds are penguins. II. No penguin can fly. কোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Only II follows",
@@ -769,14 +769,14 @@
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Since some birds cannot fly, a bird like the penguin may not fly; II is too strong.",
-      "as": "কিছুমান চৰাই উৰিব নোৱাৰে, গতিকে I ওলায়; II অত্যধিক কঠিন।"
+      "en": "The statements say that some birds cannot fly and that all penguins are birds. Conclusion I — Some birds are penguins — it follows, because the two statements meet at birds and together they force the conclusion whenever both of them are true. Conclusion II — No penguin can fly — it does not follow, because the statements meet only at birds and never join penguin to fly; a case where a penguin also fly is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some birds cannot fly আৰু All penguins are birds। সিদ্ধান্ত I — Some birds are penguins — ই ওলায়, কাৰণ দুয়োটা বিবৃতি birds ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — No penguin can fly — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল birds ত মিলে, penguin আৰু fly ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত a penguin also fly। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -791,8 +791,38 @@
         "as": "কেৱল II ওলায়"
       },
       {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
+      },
+      {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The statements say that all mangoes are sweet and that some sweet things are yellow. Conclusion I — Some mangoes are yellow — it does not follow, because the statements meet only at sweet and never join mangoes to yellow; a case where no mangoes are yellow is still allowed. Conclusion II — All yellow things are sweet — it does not follow, because the statements meet only at sweet and never join yellow things to sweet; a case where some yellow things are not a sweet is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All mangoes are sweet আৰু Some sweet things are yellow। সিদ্ধান্ত I — Some mangoes are yellow — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল sweet ত মিলে, mangoes আৰু yellow ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no mangoes are yellow। সিদ্ধান্ত II — All yellow things are sweet — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল sweet ত মিলে, yellow things আৰু sweet ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some yellow things are not a sweet। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
+    }
+  },
+  {
+    "id": "syllogism-028",
+    "q": {
+      "en": "Statements: All chairs have legs. This object has legs. Conclusions: I. This object is a chair. II. Some objects with legs are chairs. Which conclusion follows?",
+      "as": "বিবৃতি: All chairs have legs. This object has legs. সিদ্ধান্ত: I. This object is a chair. II. Some objects with legs are chairs. কোনটো সিদ্ধান্ত ওলায়?"
+    },
+    "options": [
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
       },
       {
         "en": "Both I and II follow",
@@ -805,38 +835,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The yellow sweet things need not be mangoes and yellow things need not be sweet.",
-      "as": "হালধীয়া মিঠা বস্তুবোৰ আম নহ'বও পাৰে, গতিকে এটাও নোলায়।"
-    }
-  },
-  {
-    "id": "syllogism-028",
-    "q": {
-      "en": "Statements: All chairs have legs. This object has legs. Conclusions: I. This object is a chair. II. Some objects with legs are chairs. Which conclusion follows?",
-      "as": "বিবৃতি: All chairs have legs. This object has legs. সিদ্ধান্ত: I. This object is a chair. II. Some objects with legs are chairs. কোনটো সিদ্ধান্ত ওলায়?"
-    },
-    "options": [
-      {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
-      },
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
-      },
-      {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Having legs does not make it a chair, but chairs do have legs, so II follows; I does not.",
-      "as": "ভৰি থাকিলেই চকী নহয়, কিন্তু চকীৰ ভৰি থাকে, গতিকে II ওলায়; I নোলায়।"
+      "en": "The statements say that all chairs have legs and that this object has legs. Conclusion I — This object is a chair — it does not follow, because the statements meet only at legs and never join This object to chair; a case where this object is not a chair is still allowed. Conclusion II — Some objects with legs are chairs — it follows, because the two statements meet at legs and together they force the conclusion whenever both of them are true. Read together, the answer is \"Only II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All chairs have legs আৰু This object has legs। সিদ্ধান্ত I — This object is a chair — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল legs ত মিলে, This object আৰু chair ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত this object is not a chair। সিদ্ধান্ত II — Some objects with legs are chairs — ই ওলায়, কাৰণ দুয়োটা বিবৃতি legs ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল II ওলায়\"।"
     }
   },
   {
@@ -855,18 +855,18 @@
         "as": "I বা II এটাও নোলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
-      },
-      {
         "en": "Only I follows",
         "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Cups lie inside glasses inside vessels, so I follows; II reverses it.",
-      "as": "কাপ গিলাচৰ ভিতৰত আৰু গিলাচ পাত্ৰৰ ভিতৰত, গতিকে I ওলায়; II ওলোটাই।"
+      "en": "The statements say that all cups are glasses and that all glasses are vessels. Conclusion I — All cups are vessels — it follows, because the two statements meet at glasses and together they force the conclusion whenever both of them are true. Conclusion II — All vessels are cups — it does not follow, because the statements meet only at glasses and never join vessels to cups; a case where some vessels are not cups is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All cups are glasses আৰু All glasses are vessels। সিদ্ধান্ত I — All cups are vessels — ই ওলায়, কাৰণ দুয়োটা বিবৃতি glasses ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All vessels are cups — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল glasses ত মিলে, vessels আৰু cups ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some vessels are not cups। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -895,8 +895,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The tables that are chairs are wooden, so I follows; II does not.",
-      "as": "যিবোৰ মেজ চকী সেয়া কাঠৰ, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some tables are chairs and that all chairs are wooden. Conclusion I — Some tables are wooden — it follows, because the two statements meet at chairs and together they force the conclusion whenever both of them are true. Conclusion II — All wooden things are tables — it does not follow, because the statements meet only at chairs and never join wooden things to tables; a case where some wooden things are not tables is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some tables are chairs আৰু All chairs are wooden। সিদ্ধান্ত I — Some tables are wooden — ই ওলায়, কাৰণ দুয়োটা বিবৃতি chairs ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All wooden things are tables — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল chairs ত মিলে, wooden things আৰু tables ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some wooden things are not tables। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -915,18 +915,18 @@
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
         "en": "Only I follows",
         "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The red pencils are not pens, so I follows; II overstates it.",
-      "as": "ৰঙা পেঞ্চিলবোৰ কলম নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "The statements say that no pen is a pencil and that some pencils are red. Conclusion I — Some red things are not pens — it follows, because the two statements meet at pencil and together they force the conclusion whenever both of them are true. Conclusion II — No red thing is a pen — it does not follow, because the statements meet only at pencil and never join red thing to pen; a case where a red thing is also a pen is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No pen is a pencil আৰু Some pencils are red। সিদ্ধান্ত I — Some red things are not pens — ই ওলায়, কাৰণ দুয়োটা বিবৃতি pencil ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — No red thing is a pen — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল pencil ত মিলে, red thing আৰু pen ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত a red thing is also a pen। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -937,42 +937,12 @@
     },
     "options": [
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
-      },
-      {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "The rich graduates need not be engineers, so neither follows.",
-      "as": "ধনী স্নাতকবোৰ ইঞ্জিনিয়াৰ নহ'বও পাৰে, গতিকে এটাও নোলায়।"
-    }
-  },
-  {
-    "id": "syllogism-033",
-    "q": {
-      "en": "Statements: All flowers smell. Some smelly things are colourful. Conclusions: I. Some flowers are colourful. II. All colourful things smell. Which conclusion follows?",
-      "as": "বিবৃতি: All flowers smell. Some smelly things are colourful. সিদ্ধান্ত: I. Some flowers are colourful. II. All colourful things smell. কোনটো সিদ্ধান্ত ওলায়?"
-    },
-    "options": [
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
-      },
-      {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
       },
       {
         "en": "Only I follows",
@@ -985,8 +955,38 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The colourful smelly things need not be flowers, so neither follows.",
-      "as": "ৰঙীন গোন্ধযুক্ত বস্তুবোৰ ফুল নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all engineers are graduates and that some graduates are rich. Conclusion I — Some engineers are rich — it does not follow, because the statements meet only at graduates and never join engineers to rich; a case where no engineers are rich is still allowed. Conclusion II — All rich graduates are engineers — it does not follow, because the statements meet only at graduates and never join rich graduates to engineers; a case where some rich graduates are not engineers is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All engineers are graduates আৰু Some graduates are rich। সিদ্ধান্ত I — Some engineers are rich — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল graduates ত মিলে, engineers আৰু rich ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no engineers are rich। সিদ্ধান্ত II — All rich graduates are engineers — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল graduates ত মিলে, rich graduates আৰু engineers ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some rich graduates are not engineers। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
+    }
+  },
+  {
+    "id": "syllogism-033",
+    "q": {
+      "en": "Statements: All flowers smell. Some smelly things are colourful. Conclusions: I. Some flowers are colourful. II. All colourful things smell. Which conclusion follows?",
+      "as": "বিবৃতি: All flowers smell. Some smelly things are colourful. সিদ্ধান্ত: I. Some flowers are colourful. II. All colourful things smell. কোনটো সিদ্ধান্ত ওলায়?"
+    },
+    "options": [
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The statements say that all flowers smell and that some smelly things are colourful. Conclusion I — Some flowers are colourful — it does not follow, because the statements meet only at smell and never join flowers to colourful; a case where no flowers are colourful is still allowed. Conclusion II — All colourful things smell — it does not follow, because the statements meet only at smell and never join colourful to things smell; a case where some colourful is not a things smell is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All flowers smell আৰু Some smelly things are colourful। সিদ্ধান্ত I — Some flowers are colourful — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল smell ত মিলে, flowers আৰু colourful ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no flowers are colourful। সিদ্ধান্ত II — All colourful things smell — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল smell ত মিলে, colourful আৰু things smell ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some colourful is not a things smell। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1001,22 +1001,22 @@
         "as": "I বা II এটাও নোলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
       },
       {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "The actors who are singers are also dancers, so I follows; II does not.",
-      "as": "যিবোৰ অভিনেতা গায়ক সেয়া নৃত্যশিল্পীও, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some actors are singers and that all singers are dancers. Conclusion I — Some actors are dancers — it follows, because the two statements meet at singers and together they force the conclusion whenever both of them are true. Conclusion II — All dancers are actors — it does not follow, because the statements meet only at singers and never join dancers to actors; a case where some dancers are not actors is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some actors are singers আৰু All singers are dancers। সিদ্ধান্ত I — Some actors are dancers — ই ওলায়, কাৰণ দুয়োটা বিবৃতি singers ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All dancers are actors — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল singers ত মিলে, dancers আৰু actors ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some dancers are not actors। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -1031,22 +1031,22 @@
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       },
       {
         "en": "Only I follows",
         "as": "কেৱল I ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The far twinkling things need not be stars, so neither follows.",
-      "as": "দূৰৰ জিলিকি থকা বস্তুবোৰ তৰা নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all stars twinkle and that some twinkling things are far. Conclusion I — Some stars are far — it does not follow, because the statements meet only at twinkle and never join stars to far; a case where no stars are far is still allowed. Conclusion II — All far things twinkle — it does not follow, because the statements meet only at twinkle and never join far to things twinkle; a case where some far is not a things twinkle is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All stars twinkle আৰু Some twinkling things are far। সিদ্ধান্ত I — Some stars are far — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল twinkle ত মিলে, stars আৰু far ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no stars are far। সিদ্ধান্ত II — All far things twinkle — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল twinkle ত মিলে, far আৰু things twinkle ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some far is not a things twinkle। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1057,26 +1057,26 @@
     },
     "options": [
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
       },
       {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The tall girls are not boys, so I follows; II overstates it.",
-      "as": "ওখ ছোৱালীবোৰ ল'ৰা নহয়, গতিকে I ওলায়; II বেছি কয়।"
+      "en": "The statements say that no boy is a girl and that some girls are tall. Conclusion I — Some tall people are not boys — it follows, because the two statements meet at girl and together they force the conclusion whenever both of them are true. Conclusion II — No tall person is a boy — it does not follow, because the statements meet only at girl and never join tall person to boy; a case where a tall person is also a boy is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No boy is a girl আৰু Some girls are tall। সিদ্ধান্ত I — Some tall people are not boys — ই ওলায়, কাৰণ দুয়োটা বিবৃতি girl ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — No tall person is a boy — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল girl ত মিলে, tall person আৰু boy ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত a tall person is also a boy। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -1105,8 +1105,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The deep seas need not receive rivers, so neither follows.",
-      "as": "গভীৰ সাগৰবোৰলৈ নদী নাহিবও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all rivers reach the sea and that some seas are deep. Conclusion I — Some rivers reach deep seas — it does not follow, because the statements meet only at reach the sea and never join rivers to reach deep seas; a case where no rivers are reach deep seas is still allowed. Conclusion II — All deep seas receive rivers — it does not follow, because the statements meet only at reach the sea and never join deep to seas receive rivers; a case where some deep is not seas receive rivers is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All rivers reach the sea আৰু Some seas are deep। সিদ্ধান্ত I — Some rivers reach deep seas — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল reach the sea ত মিলে, rivers আৰু reach deep seas ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no rivers are reach deep seas। সিদ্ধান্ত II — All deep seas receive rivers — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল reach the sea ত মিলে, deep আৰু seas receive rivers ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some deep is not seas receive rivers। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1117,8 +1117,8 @@
     },
     "options": [
       {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Neither I nor II follows",
@@ -1129,14 +1129,14 @@
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Having pages does not make it a book, but books do have pages, so II follows.",
-      "as": "পৃষ্ঠা থাকিলেই কিতাপ নহয়, কিন্তু কিতাপৰ পৃষ্ঠা থাকে, গতিকে II ওলায়।"
+      "en": "The statements say that all books have pages and that this object has pages. Conclusion I — This object is a book — it does not follow, because the statements meet only at pages and never join This object to book; a case where this object is not a book is still allowed. Conclusion II — Some objects with pages are books — it follows, because the two statements meet at pages and together they force the conclusion whenever both of them are true. Read together, the answer is \"Only II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All books have pages আৰু This object has pages। সিদ্ধান্ত I — This object is a book — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল pages ত মিলে, This object আৰু book ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত this object is not a book। সিদ্ধান্ত II — Some objects with pages are books — ই ওলায়, কাৰণ দুয়োটা বিবৃতি pages ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল II ওলায়\"।"
     }
   },
   {
@@ -1147,8 +1147,8 @@
     },
     "options": [
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
       },
       {
         "en": "Neither I nor II follows",
@@ -1159,14 +1159,14 @@
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "The singing birds are alive, so I follows; II does not.",
-      "as": "গাই থকা চৰাইবোৰ জীৱিত, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some birds sing and that all singing things are alive. Conclusion I — Some birds are alive — it follows, because the two statements meet at sing and together they force the conclusion whenever both of them are true. Conclusion II — All alive things sing — it does not follow, because the statements meet only at sing and never join alive to things sing; a case where some alive is not a things sing is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some birds sing আৰু All singing things are alive। সিদ্ধান্ত I — Some birds are alive — ই ওলায়, কাৰণ দুয়োটা বিবৃতি sing ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All alive things sing — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল sing ত মিলে, alive আৰু things sing ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some alive is not a things sing। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -1181,22 +1181,22 @@
         "as": "কেৱল I ওলায়"
       },
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       },
       {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The heavy hard things need not be metals, so neither follows.",
-      "as": "ভৰি থকা কঠিন বস্তুবোৰ ধাতু নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all metals are hard and that some hard things are heavy. Conclusion I — Some metals are heavy — it does not follow, because the statements meet only at hard and never join metals to heavy; a case where no metals are heavy is still allowed. Conclusion II — All heavy things are metals — it does not follow, because the statements meet only at hard and never join heavy things to metals; a case where some heavy things are not metals is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All metals are hard আৰু Some hard things are heavy। সিদ্ধান্ত I — Some metals are heavy — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল hard ত মিলে, metals আৰু heavy ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no metals are heavy। সিদ্ধান্ত II — All heavy things are metals — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল hard ত মিলে, heavy things আৰু metals ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some heavy things are not metals। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1225,8 +1225,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The statement covers roses only, not all red flowers, so neither follows.",
-      "as": "বিবৃতিটোৱে কেৱল গোলাপক সামৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that no rose is blue and that all roses are red. Conclusion I — No red flower is blue — it does not follow, because the statements meet only at rose and never join red flower to blue; a case where a red flower is also a blue is still allowed. Conclusion II — All red flowers are roses — it does not follow, because the statements meet only at rose and never join red flowers to roses; a case where some red flowers are not roses is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No rose is blue আৰু All roses are red। সিদ্ধান্ত I — No red flower is blue — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল rose ত মিলে, red flower আৰু blue ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত a red flower is also a blue। সিদ্ধান্ত II — All red flowers are roses — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল rose ত মিলে, red flowers আৰু roses ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some red flowers are not roses। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1237,12 +1237,12 @@
     },
     "options": [
       {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
       },
       {
         "en": "Only II follows",
@@ -1253,10 +1253,10 @@
         "as": "কেৱল I ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "The writing readers need not be teachers, and writers need not read, so neither follows.",
-      "as": "লিখা পাঠকবোৰ শিক্ষক নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all teachers read and that some readers write. Conclusion I — Some teachers write — it does not follow, because the statements meet only at read and never join teachers to write; a case where no teachers are write is still allowed. Conclusion II — All writers read — it does not follow, because the statements meet only at read and never join writers to read; a case where some writers are not a read is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All teachers read আৰু Some readers write। সিদ্ধান্ত I — Some teachers write — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল read ত মিলে, teachers আৰু write ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no teachers are write। সিদ্ধান্ত II — All writers read — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল read ত মিলে, writers আৰু read ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some writers are not a read। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1264,6 +1264,36 @@
     "q": {
       "en": "Statements: Some pens are costly. All costly things are rare. Conclusions: I. Some pens are rare. II. All rare things are pens. Which conclusion follows?",
       "as": "বিবৃতি: Some pens are costly. All costly things are rare. সিদ্ধান্ত: I. Some pens are rare. II. All rare things are pens. কোনটো সিদ্ধান্ত ওলায়?"
+    },
+    "options": [
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
+      },
+      {
+        "en": "Only II follows",
+        "as": "কেৱল II ওলায়"
+      },
+      {
+        "en": "Both I and II follow",
+        "as": "I আৰু II দুয়ো ওলায়"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "The statements say that some pens are costly and that all costly things are rare. Conclusion I — Some pens are rare — it follows, because the two statements meet at costly and together they force the conclusion whenever both of them are true. Conclusion II — All rare things are pens — it does not follow, because the statements meet only at costly and never join rare things to pens; a case where some rare things are not pens is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some pens are costly আৰু All costly things are rare। সিদ্ধান্ত I — Some pens are rare — ই ওলায়, কাৰণ দুয়োটা বিবৃতি costly ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All rare things are pens — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল costly ত মিলে, rare things আৰু pens ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some rare things are not pens। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
+    }
+  },
+  {
+    "id": "syllogism-044",
+    "q": {
+      "en": "Statements: All dogs bark. No cat barks. Conclusions: I. No dog is a cat. II. All barking animals are dogs. Which conclusion follows?",
+      "as": "বিবৃতি: All dogs bark. No cat barks. সিদ্ধান্ত: I. No dog is a cat. II. All barking animals are dogs. কোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
@@ -1285,38 +1315,8 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "The costly pens are rare, so I follows; II does not.",
-      "as": "দামী কলমবোৰ বিৰল, গতিকে I ওলায়; II নোলায়।"
-    }
-  },
-  {
-    "id": "syllogism-044",
-    "q": {
-      "en": "Statements: All dogs bark. No cat barks. Conclusions: I. No dog is a cat. II. All barking animals are dogs. Which conclusion follows?",
-      "as": "বিবৃতি: All dogs bark. No cat barks. সিদ্ধান্ত: I. No dog is a cat. II. All barking animals are dogs. কোনটো সিদ্ধান্ত ওলায়?"
-    },
-    "options": [
-      {
-        "en": "Only II follows",
-        "as": "কেৱল II ওলায়"
-      },
-      {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
-        "en": "Both I and II follow",
-        "as": "I আৰু II দুয়ো ওলায়"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Dogs bark and cats do not, so no dog is a cat; II reverses it.",
-      "as": "কুকুৰে ভুকুৱায় আৰু মেকুৰীয়ে নাভুকুৱায়, গতিকে I ওলায়; II ওলোটাই।"
+      "en": "The statements say that all dogs bark and that no cat barks. Conclusion I — No dog is a cat — it follows, because the two statements meet at bark and together they force the conclusion whenever both of them are true. Conclusion II — All barking animals are dogs — it does not follow, because the statements meet only at bark and never join barking animals to dogs; a case where some barking animals are not dogs is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All dogs bark আৰু No cat barks। সিদ্ধান্ত I — No dog is a cat — ই ওলায়, কাৰণ দুয়োটা বিবৃতি bark ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All barking animals are dogs — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল bark ত মিলে, barking animals আৰু dogs ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some barking animals are not dogs। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -1345,8 +1345,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The tired studying people need not be students, so neither follows.",
-      "as": "ভাগৰুৱা পঢ়ুৱা লোকসকল ছাত্ৰ নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all students study and that some studying people are tired. Conclusion I — Some students are tired — it does not follow, because the statements meet only at study and never join students to tired; a case where no students are tired is still allowed. Conclusion II — All tired people study — it does not follow, because the statements meet only at study and never join tired to people study; a case where some tired is not a people study is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All students study আৰু Some studying people are tired। সিদ্ধান্ত I — Some students are tired — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল study ত মিলে, students আৰু tired ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no students are tired। সিদ্ধান্ত II — All tired people study — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল study ত মিলে, tired আৰু people study ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some tired is not a people study। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1375,8 +1375,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The old sailing things need not be ships, so neither follows.",
-      "as": "পুৰণি চলাচলকাৰী বস্তুবোৰ জাহাজ নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all ships sail and that some sailing things are old. Conclusion I — Some ships are old — it does not follow, because the statements meet only at sail and never join ships to old; a case where no ships are old is still allowed. Conclusion II — All old things sail — it does not follow, because the statements meet only at sail and never join old to things sail; a case where some old is not a things sail is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All ships sail আৰু Some sailing things are old। সিদ্ধান্ত I — Some ships are old — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল sail ত মিলে, ships আৰু old ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no ships are old। সিদ্ধান্ত II — All old things sail — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল sail ত মিলে, old আৰু things sail ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some old is not a things sail। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1405,8 +1405,8 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The white flowers reflect light, so I follows; II does not.",
-      "as": "বগা ফুলবোৰে পোহৰ প্ৰতিফলিত কৰে, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some flowers are white and that all white things reflect light. Conclusion I — Some flowers reflect light — it follows, because the two statements meet at white and together they force the conclusion whenever both of them are true. Conclusion II — All reflecting things are white — it does not follow, because the statements meet only at white and never join reflecting things to white; a case where some reflecting things are not a white is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some flowers are white আৰু All white things reflect light। সিদ্ধান্ত I — Some flowers reflect light — ই ওলায়, কাৰণ দুয়োটা বিবৃতি white ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All reflecting things are white — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল white ত মিলে, reflecting things আৰু white ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some reflecting things are not a white। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -1435,8 +1435,8 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "The cruel rulers need not be kings, so neither follows.",
-      "as": "নিষ্ঠুৰ শাসকবোৰ ৰজা নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all kings are rulers and that some rulers are cruel. Conclusion I — Some kings are cruel — it does not follow, because the statements meet only at rulers and never join kings to cruel; a case where no kings are cruel is still allowed. Conclusion II — All cruel rulers are kings — it does not follow, because the statements meet only at rulers and never join cruel rulers to kings; a case where some cruel rulers are not kings is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All kings are rulers আৰু Some rulers are cruel। সিদ্ধান্ত I — Some kings are cruel — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল rulers ত মিলে, kings আৰু cruel ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no kings are cruel। সিদ্ধান্ত II — All cruel rulers are kings — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল rulers ত মিলে, cruel rulers আৰু kings ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some cruel rulers are not kings। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1451,22 +1451,22 @@
         "as": "I বা II এটাও নোলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Careless people make mistakes, so II follows; I overstates it.",
-      "as": "আমন কৰা লোকসকলে ভুল কৰে, গতিকে II ওলায়; I বেছি কয়।"
+      "en": "The statements say that no doctor is careless and that all careless people make mistakes. Conclusion I — No doctor makes mistakes — it does not follow, because the statements meet only at careless and never join doctor to makes mistakes; a case where a doctor also makes mistakes is still allowed. Conclusion II — Some who make mistakes are careless — it follows, because the two statements meet at careless and together they force the conclusion whenever both of them are true. Read together, the answer is \"Only II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No doctor is careless আৰু All careless people make mistakes। সিদ্ধান্ত I — No doctor makes mistakes — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল careless ত মিলে, doctor আৰু makes mistakes ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত a doctor also makes mistakes। সিদ্ধান্ত II — Some who make mistakes are careless — ই ওলায়, কাৰণ দুয়োটা বিবৃতি careless ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল II ওলায়\"।"
     }
   },
   {
@@ -1477,12 +1477,12 @@
     },
     "options": [
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
-      },
-      {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
+      },
+      {
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       },
       {
         "en": "Both I and II follow",
@@ -1493,10 +1493,10 @@
         "as": "কেৱল I ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "The comfortable seats need not be chairs, so neither follows.",
-      "as": "আৰামদায়ক আসনবোৰ চকী নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all chairs are seats and that some seats are comfortable. Conclusion I — Some chairs are comfortable — it does not follow, because the statements meet only at seats and never join chairs to comfortable; a case where no chairs are comfortable is still allowed. Conclusion II — All comfortable seats are chairs — it does not follow, because the statements meet only at seats and never join comfortable seats to chairs; a case where some comfortable seats are not chairs is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All chairs are seats আৰু Some seats are comfortable। সিদ্ধান্ত I — Some chairs are comfortable — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল seats ত মিলে, chairs আৰু comfortable ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no chairs are comfortable। সিদ্ধান্ত II — All comfortable seats are chairs — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল seats ত মিলে, comfortable seats আৰু chairs ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some comfortable seats are not chairs। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1511,22 +1511,22 @@
         "as": "I বা II এটাও নোলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "The green apples are fresh, so I follows; II does not.",
-      "as": "সেউজীয়া আমবোৰ সতেজ, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some apples are green and that all green things are fresh. Conclusion I — Some apples are fresh — it follows, because the two statements meet at green and together they force the conclusion whenever both of them are true. Conclusion II — All fresh things are green — it does not follow, because the statements meet only at green and never join fresh things to green; a case where some fresh things are not a green is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some apples are green আৰু All green things are fresh। সিদ্ধান্ত I — Some apples are fresh — ই ওলায়, কাৰণ দুয়োটা বিবৃতি green ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All fresh things are green — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল green ত মিলে, fresh things আৰু green ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some fresh things are not a green। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -1545,18 +1545,18 @@
         "as": "কেৱল II ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The flying winged things need not be birds, so neither follows.",
-      "as": "উৰা ডেউকাযুক্ত বস্তুবোৰ চৰাই নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all birds have wings and that some winged things fly. Conclusion I — Some birds fly — it does not follow, because the statements meet only at wings and never join birds to fly; a case where no birds are fly is still allowed. Conclusion II — All flying things are birds — it does not follow, because the statements meet only at wings and never join flying things to birds; a case where some flying things are not birds is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All birds have wings আৰু Some winged things fly। সিদ্ধান্ত I — Some birds fly — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল wings ত মিলে, birds আৰু fly ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no birds are fly। সিদ্ধান্ত II — All flying things are birds — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল wings ত মিলে, flying things আৰু birds ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some flying things are not birds। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1567,12 +1567,12 @@
     },
     "options": [
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Only II follows",
@@ -1583,10 +1583,10 @@
         "as": "I আৰু II দুয়ো ওলায়"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Cows do not eat meat but lions do, so no cow is a lion; II reverses it.",
-      "as": "গৰুৱে মাংস নাখায় কিন্তু সিংহই খায়, গতিকে I ওলায়; II ওলোটাই।"
+      "en": "The statements say that no cow eats meat and that all lions eat meat. Conclusion I — No cow is a lion — it follows, because the two statements meet at eats meat and together they force the conclusion whenever both of them are true. Conclusion II — All meat eaters are lions — it does not follow, because the statements meet only at eats meat and never join meat eaters to lions; a case where some meat eaters are not lions is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে No cow eats meat আৰু All lions eat meat। সিদ্ধান্ত I — No cow is a lion — ই ওলায়, কাৰণ দুয়োটা বিবৃতি eats meat ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All meat eaters are lions — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল eats meat ত মিলে, meat eaters আৰু lions ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some meat eaters are not lions। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -1601,22 +1601,22 @@
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
-      },
-      {
         "en": "Neither I nor II follows",
         "as": "I বা II এটাও নোলায়"
+      },
+      {
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The rhythmic songs need not be poems, and songs need not have rhythm, so neither follows.",
-      "as": "ছন্দময় গানবোৰ কবিতা নহ'বও পাৰে, গতিকে এটাও নোলায়।"
+      "en": "The statements say that all poems have rhythm and that some rhythmic things are songs. Conclusion I — Some poems are songs — it does not follow, because the statements meet only at rhythm and never join poems to songs; a case where no poems are songs is still allowed. Conclusion II — All songs have rhythm — it does not follow, because the statements meet only at rhythm and never join songs to rhythm; a case where some songs are not a rhythm is still allowed. Read together, the answer is \"Neither I nor II follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All poems have rhythm আৰু Some rhythmic things are songs। সিদ্ধান্ত I — Some poems are songs — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল rhythm ত মিলে, poems আৰু songs ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত no poems are songs। সিদ্ধান্ত II — All songs have rhythm — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল rhythm ত মিলে, songs আৰু rhythm ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some songs are not a rhythm। দুয়োটা একেলগে চালে উত্তৰ — \"I বা II এটাও নোলায়\"।"
     }
   },
   {
@@ -1645,8 +1645,8 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "The old houses are costly, so I follows; II does not.",
-      "as": "পুৰণি ঘৰবোৰ দামী, গতিকে I ওলায়; II নোলায়।"
+      "en": "The statements say that some houses are old and that all old things are costly. Conclusion I — Some houses are costly — it follows, because the two statements meet at old and together they force the conclusion whenever both of them are true. Conclusion II — All costly things are houses — it does not follow, because the statements meet only at old and never join costly things to houses; a case where some costly things are not houses is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে Some houses are old আৰু All old things are costly। সিদ্ধান্ত I — Some houses are costly — ই ওলায়, কাৰণ দুয়োটা বিবৃতি old ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All costly things are houses — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল old ত মিলে, costly things আৰু houses ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some costly things are not houses। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   },
   {
@@ -1657,26 +1657,26 @@
     },
     "options": [
       {
-        "en": "Neither I nor II follows",
-        "as": "I বা II এটাও নোলায়"
+        "en": "Only I follows",
+        "as": "কেৱল I ওলায়"
       },
       {
         "en": "Both I and II follow",
         "as": "I আৰু II দুয়ো ওলায়"
       },
       {
-        "en": "Only I follows",
-        "as": "কেৱল I ওলায়"
+        "en": "Neither I nor II follows",
+        "as": "I বা II এটাও নোলায়"
       },
       {
         "en": "Only II follows",
         "as": "কেৱল II ওলায়"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Iron is a metal and metals expand, so I follows; II reverses it.",
-      "as": "লো এটা ধাতু আৰু ধাতু প্ৰসাৰিত হয়, গতিকে I ওলায়; II ওলোটাই।"
+      "en": "The statements say that all metals expand on heating and that iron is a metal. Conclusion I — Iron expands on heating — it follows, because the two statements meet at metals and together they force the conclusion whenever both of them are true. Conclusion II — All things that expand are metals — it does not follow, because the statements meet only at metals and never join things that expand to metals; a case where some things that expand are not metals is still allowed. Read together, the answer is \"Only I follows\".",
+      "as": "বিবৃতিবোৰে কয় যে All metals expand on heating আৰু Iron is a metal। সিদ্ধান্ত I — Iron expands on heating — ই ওলায়, কাৰণ দুয়োটা বিবৃতি metals ত মিলে আৰু দুয়োটা সঁচা হ'লে তেওঁলোকে সিদ্ধান্তটো বাধ্য কৰে। সিদ্ধান্ত II — All things that expand are metals — ই নোলায়, কাৰণ বিবৃতি দুটা কেৱল metals ত মিলে, things that expand আৰু metals ক একেলগে নধৰে, গতিকে এনে অৱস্থাও এৰি দিয়ে য'ত some things that expand are not metals। দুয়োটা একেলগে চালে উত্তৰ — \"কেৱল I ওলায়\"।"
     }
   }
 ]

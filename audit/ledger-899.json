@@ -1,0 +1,54 @@
+{
+ "batch": 899,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/coding-decoding/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the coding-decoding bank. Built audit/coding.py, which applies the rule each row states to the word the row asks about and compares the result with the keyed option.",
+ "summary": {
+  "scanned": 58,
+  "confirmed_on_article": 58,
+  "no_article_found": 0,
+  "explanations_rebuilt": 58,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 42,
+  "explanation_rewrites": 58,
+  "total_corrections": 100,
+  "already_correct": 58,
+  "gate": "audit_file PASS 58/0",
+  "crosscheck": "A6 (the answer word is part of the substitution chain) C0 E0 F0 G0",
+  "positions": "PASS - A15 B15 C14 D14, longest run 4",
+  "removal": "58->58 questions, no question removed",
+  "answer_types": "code words, numbers and object names, four per row",
+  "verifier": "audit/coding.py: 58 of 58 codes recomputed"
+ },
+ "defects": [
+  {
+   "type": "untranslated_option",
+   "rows": 42,
+   "detail": "every code word, colour and object option carried the English text in the Assamese field; code words now spell their letters out in Assamese and the colour and object words are translated"
+  },
+  {
+   "type": "generator_artefact",
+   "rows": 12,
+   "detail": "twelve sentences said \"moves 1 step(s) forward\""
+  },
+  {
+   "type": "no_working_shown",
+   "rows": 4,
+   "detail": "the reverse-position rows said only \"Using reverse positions, HI = 37\"; each now shows both letter values and the addition"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 58,
+   "detail": "every sentence was eight to thirteen words"
+  }
+ ],
+ "notes": [
+  "A coding row is settled by applying its own rule, so the verifier reads the rule out of the sentence instead of holding a table: a shift is taken from the example pair, and the example must itself be one steady shift.",
+  "A shift wraps around the alphabet, so C − 3 is Z: compare steps modulo 26, or the wrap looks like a broken rule.",
+  "A code word has no translation, but the gate wants the Assamese field to differ, so the code is followed by its letters read out in Assamese."
+ ],
+ "final_state": "58 rows, every code recomputed, options translated, a sentence of at least 51 words in English and 40 in Assamese that shows each letter"
+}

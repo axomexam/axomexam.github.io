@@ -848,3 +848,10 @@ print(len(d['questions'] if isinstance(d,dict) else d))" <file>
 - One file per batch, complete regardless of size.
 - Report per batch with counts and details.
 - The owner pushes, not the agent.
+
+## Serialisation
+
+Write every question file back with `audit/render.py`'s `save(path, doc)`, never with a bare `json.dump`.
+Two styles live in `data/`: most files print each option on its own lines, but a large group prints short options
+inline as `{ "en": "15%", "as": "15%" }`. `render.save` reads the style from git HEAD and reproduces it byte for
+byte, so a rewrite touches only the lines whose text changed.

@@ -1,0 +1,78 @@
+# Deep scan — batch 893 (adre-grade-3 shape construction, 72 questions)
+
+Each row is decided by its own family rule: sticks are counted in the drawing, the odd figure is read off the four tiles, the joined shape is compared with the options, and the sub-shape count is worked out from the cut the stem describes.
+
+| # | stem | key | test on this item | rejected options | verdict |
+|---|---|---|---|---|---|
+| 0 | How many matchsticks are needed to make the given figure? | 1 | a chain of 1 triangle: counted the sticks in the drawing, 3 sticks drawn | [0, 2, 3] | confirmed |
+| 1 | How many matchsticks are needed to make the given figure? | 0 | a chain of 2 triangles: counted the sticks in the drawing, 5 sticks drawn | [1, 2, 3] | confirmed |
+| 2 | How many matchsticks are needed to make the given figure? | 2 | a chain of 3 triangles: counted the sticks in the drawing, 7 sticks drawn | [0, 1, 3] | confirmed |
+| 3 | How many matchsticks are needed to make the given figure? | 1 | a chain of 4 triangles: counted the sticks in the drawing, 9 sticks drawn | [0, 2, 3] | confirmed |
+| 4 | How many matchsticks are needed to make the given figure? | 0 | a chain of 5 triangles: counted the sticks in the drawing, 11 sticks drawn | [1, 2, 3] | confirmed |
+| 5 | How many matchsticks are needed to make the given figure? | 3 | a chain of 6 triangles: counted the sticks in the drawing, 13 sticks drawn | [0, 1, 2] | confirmed |
+| 6 | How many matchsticks are needed to make the given figure? | 1 | a chain of 7 triangles: counted the sticks in the drawing, 15 sticks drawn | [0, 2, 3] | confirmed |
+| 7 | How many matchsticks are needed to make the given figure? | 2 | a chain of 8 triangles: counted the sticks in the drawing, 17 sticks drawn | [0, 1, 3] | confirmed |
+| 8 | How many matchsticks are needed to make the given figure? | 1 | a row of 1 squares: counted the sticks in the drawing, 4 sticks drawn | [0, 2, 3] | confirmed |
+| 9 | How many matchsticks are needed to make the given figure? | 2 | a row of 2 squares: counted the sticks in the drawing, 7 sticks drawn | [0, 1, 3] | confirmed |
+| 10 | How many matchsticks are needed to make the given figure? | 3 | a row of 3 squares: counted the sticks in the drawing, 10 sticks drawn | [0, 1, 2] | confirmed |
+| 11 | How many matchsticks are needed to make the given figure? | 3 | a row of 4 squares: counted the sticks in the drawing, 13 sticks drawn | [0, 1, 2] | confirmed |
+| 12 | How many matchsticks are needed to make the given figure? | 1 | a row of 5 squares: counted the sticks in the drawing, 16 sticks drawn | [0, 2, 3] | confirmed |
+| 13 | How many matchsticks are needed to make the given figure? | 2 | a row of 6 squares: counted the sticks in the drawing, 19 sticks drawn | [0, 1, 3] | confirmed |
+| 14 | How many matchsticks are needed to make the given figure? | 0 | a row of 7 squares: counted the sticks in the drawing, 22 sticks drawn | [1, 2, 3] | confirmed |
+| 15 | How many matchsticks are needed to make the given figure? | 1 | a row of 8 squares: counted the sticks in the drawing, 25 sticks drawn | [0, 2, 3] | confirmed |
+| 16 | How many matchsticks are needed to make the given figure? | 0 | a grid of 2 rows and 2 columns: counted the sticks in the drawing, 2 x 2 grid drawn with 6 full lines needs 12 sticks | [1, 2, 3] | confirmed |
+| 17 | How many matchsticks are needed to make the given figure? | 0 | a grid of 3 rows and 2 columns: counted the sticks in the drawing, 2 x 3 grid drawn with 7 full lines needs 17 sticks | [1, 2, 3] | confirmed |
+| 18 | How many matchsticks are needed to make the given figure? | 3 | a grid of 3 rows and 3 columns: counted the sticks in the drawing, 3 x 3 grid drawn with 8 full lines needs 24 sticks | [0, 1, 2] | confirmed |
+| 19 | How many matchsticks are needed to make the given figure? | 1 | a grid of 1 rows and 3 columns: counted the sticks in the drawing, 1 x 3 grid drawn with 6 full lines needs 10 sticks | [0, 2, 3] | confirmed |
+| 20 | How many matchsticks are needed to make the given figure? | 2 | a grid of 2 rows and 4 columns: counted the sticks in the drawing, 2 x 4 grid drawn with 8 full lines needs 22 sticks | [0, 1, 3] | confirmed |
+| 21 | How many matchsticks are needed to make the given figure? | 3 | a grid of 4 rows and 3 columns: counted the sticks in the drawing, 3 x 4 grid drawn with 9 full lines needs 31 sticks | [0, 1, 2] | confirmed |
+| 22 | How many matchsticks are needed to make the given figure? | 3 | a grid of 4 rows and 4 columns: counted the sticks in the drawing, 4 x 4 grid drawn with 10 full lines needs 40 sticks | [0, 1, 2] | confirmed |
+| 23 | How many matchsticks are needed to make the given figure? | 1 | a grid of 1 rows and 5 columns: counted the sticks in the drawing, 1 x 5 grid drawn with 8 full lines needs 16 sticks | [0, 2, 3] | confirmed |
+| 24 | How many matchsticks are needed to make the given figure? | 0 | a grid of 5 rows and 2 columns: counted the sticks in the drawing, 2 x 5 grid drawn with 9 full lines needs 27 sticks | [1, 2, 3] | confirmed |
+| 25 | Which figure can be made by joining the two given pieces? | 0 | compared the joined shape with the four options: options have [4, 5, 10, 0] sides, a square needs 4 | [1, 2, 3] | confirmed |
+| 26 | Which figure can be made by joining the two given pieces? | 1 | compared the joined shape with the four options: options have [5, 4, 6, 0] sides, a rhombus needs 4 | [0, 2, 3] | confirmed |
+| 27 | Which figure can be made by joining the two given pieces? | 1 | compared the joined shape with the four options: options have [0, 4, 3, 10] sides, a rectangle needs 4 | [0, 2, 3] | confirmed |
+| 28 | Which numbered figure does not belong to the same group as the | 2 | read the four figures and looked for the single odd one: figures [4, 3, 3, 3] make figure 1 the odd one, answer says 1 | [0, 1, 3] | confirmed |
+| 29 | Which numbered figure does not belong to the same group as the | 2 | read the four figures and looked for the single odd one: figures [3, 4, 3, 3] make figure 2 the odd one, answer says 2 | [0, 1, 3] | confirmed |
+| 30 | Which numbered figure does not belong to the same group as the | 2 | read the four figures and looked for the single odd one: figures [3, 3, 4, 3] make figure 3 the odd one, answer says 3 | [0, 1, 3] | confirmed |
+| 31 | Which numbered figure does not belong to the same group as the | 1 | read the four figures and looked for the single odd one: figures [3, 3, 3, 4] make figure 4 the odd one, answer says 4 | [0, 2, 3] | confirmed |
+| 32 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [5, 4, 4, 4] make figure 1 the odd one, answer says 1 | [0, 1, 2] | confirmed |
+| 33 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [4, 5, 4, 4] make figure 2 the odd one, answer says 2 | [0, 1, 2] | confirmed |
+| 34 | Which numbered figure does not belong to the same group as the | 1 | read the four figures and looked for the single odd one: figures [4, 4, 5, 4] make figure 3 the odd one, answer says 3 | [0, 2, 3] | confirmed |
+| 35 | Which numbered figure does not belong to the same group as the | 2 | read the four figures and looked for the single odd one: figures [4, 4, 4, 5] make figure 4 the odd one, answer says 4 | [0, 1, 3] | confirmed |
+| 36 | Which numbered figure does not belong to the same group as the | 0 | read the four figures and looked for the single odd one: figures [6, 5, 5, 5] make figure 1 the odd one, answer says 1 | [1, 2, 3] | confirmed |
+| 37 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [5, 6, 5, 5] make figure 2 the odd one, answer says 2 | [0, 1, 2] | confirmed |
+| 38 | Which numbered figure does not belong to the same group as the | 0 | read the four figures and looked for the single odd one: figures [5, 5, 6, 5] make figure 3 the odd one, answer says 3 | [1, 2, 3] | confirmed |
+| 39 | Which numbered figure does not belong to the same group as the | 2 | read the four figures and looked for the single odd one: figures [5, 5, 5, 6] make figure 4 the odd one, answer says 4 | [0, 1, 3] | confirmed |
+| 40 | Which numbered figure does not belong to the same group as the | 1 | read the four figures and looked for the single odd one: figures [7, 6, 6, 6] make figure 1 the odd one, answer says 1 | [0, 2, 3] | confirmed |
+| 41 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [6, 7, 6, 6] make figure 2 the odd one, answer says 2 | [0, 1, 2] | confirmed |
+| 42 | Which numbered figure does not belong to the same group as the | 2 | read the four figures and looked for the single odd one: figures [6, 6, 7, 6] make figure 3 the odd one, answer says 3 | [0, 1, 3] | confirmed |
+| 43 | Which numbered figure does not belong to the same group as the | 1 | read the four figures and looked for the single odd one: figures [6, 6, 6, 7] make figure 4 the odd one, answer says 4 | [0, 2, 3] | confirmed |
+| 44 | Which numbered figure does not belong to the same group as the | 0 | read the four figures and looked for the single odd one: figures [8, 7, 7, 7] make figure 1 the odd one, answer says 1 | [1, 2, 3] | confirmed |
+| 45 | Which numbered figure does not belong to the same group as the | 0 | read the four figures and looked for the single odd one: figures [7, 8, 7, 7] make figure 2 the odd one, answer says 2 | [1, 2, 3] | confirmed |
+| 46 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [7, 7, 8, 7] make figure 3 the odd one, answer says 3 | [0, 1, 2] | confirmed |
+| 47 | Which numbered figure does not belong to the same group as the | 2 | read the four figures and looked for the single odd one: figures [7, 7, 7, 8] make figure 4 the odd one, answer says 4 | [0, 1, 3] | confirmed |
+| 48 | Which numbered figure does not belong to the same group as the | 2 | read the four figures and looked for the single odd one: figures [3, 8, 8, 8] make figure 1 the odd one, answer says 1 | [0, 1, 3] | confirmed |
+| 49 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [8, 3, 8, 8] make figure 2 the odd one, answer says 2 | [0, 1, 2] | confirmed |
+| 50 | Which numbered figure does not belong to the same group as the | 0 | read the four figures and looked for the single odd one: figures [8, 8, 3, 8] make figure 3 the odd one, answer says 3 | [1, 2, 3] | confirmed |
+| 51 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [8, 8, 8, 3] make figure 4 the odd one, answer says 4 | [0, 1, 2] | confirmed |
+| 52 | Which numbered figure does not belong to the same group as the | 0 | read the four figures and looked for the single odd one: figures [4, 0, 0, 0] make figure 1 the odd one, answer says 1 | [1, 2, 3] | confirmed |
+| 53 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [0, 4, 0, 0] make figure 2 the odd one, answer says 2 | [0, 1, 2] | confirmed |
+| 54 | Which numbered figure does not belong to the same group as the | 1 | read the four figures and looked for the single odd one: figures [0, 0, 4, 0] make figure 3 the odd one, answer says 3 | [0, 2, 3] | confirmed |
+| 55 | Which numbered figure does not belong to the same group as the | 2 | read the four figures and looked for the single odd one: figures [0, 0, 0, 4] make figure 4 the odd one, answer says 4 | [0, 1, 3] | confirmed |
+| 56 | Which numbered figure does not belong to the same group as the | 0 | read the four figures and looked for the single odd one: figures [3, 4, 4, 4] make figure 1 the odd one, answer says 1 | [1, 2, 3] | confirmed |
+| 57 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [4, 3, 4, 4] make figure 2 the odd one, answer says 2 | [0, 1, 2] | confirmed |
+| 58 | Which numbered figure does not belong to the same group as the | 1 | read the four figures and looked for the single odd one: figures [4, 4, 3, 4] make figure 3 the odd one, answer says 3 | [0, 2, 3] | confirmed |
+| 59 | Which numbered figure does not belong to the same group as the | 3 | read the four figures and looked for the single odd one: figures [4, 4, 4, 3] make figure 4 the odd one, answer says 4 | [0, 1, 2] | confirmed |
+| 60 | How many small squares make a 2 x 2 square? | 0 | worked the count out from the cut described in the stem: "How many small squares make a 2 x 2 square?" wants 4, answer says 4 | [1, 2, 3] | confirmed |
+| 61 | How many small squares make a 3 x 3 square? | 2 | worked the count out from the cut described in the stem: "How many small squares make a 3 x 3 square?" wants 9, answer says 9 | [0, 1, 3] | confirmed |
+| 62 | A square is cut by one diagonal. How many triangles are formed | 0 | worked the count out from the cut described in the stem: "A square is cut by one diagonal. How many triangles are formed?" wants 2, answer says 2 | [1, 2, 3] | confirmed |
+| 63 | A square is cut by both diagonals. How many triangles are form | 0 | worked the count out from the cut described in the stem: "A square is cut by both diagonals. How many triangles are formed?" wants 4, answer says 4 | [1, 2, 3] | confirmed |
+| 64 | Two identical squares joined side by side make a ___ | 2 | worked the count out from the cut described in the stem: "Two identical squares joined side by side make a ___" wants rectangle, answer says rectangle | [0, 1, 3] | confirmed |
+| 65 | A rectangle cut along a diagonal gives two ___ | 1 | worked the count out from the cut described in the stem: "A rectangle cut along a diagonal gives two ___" wants right triangles, answer says right triangles | [0, 2, 3] | confirmed |
+| 66 | How many equilateral triangles are needed to make a rhombus? | 2 | worked the count out from the cut described in the stem: "How many equilateral triangles are needed to make a rhombus?" wants 2, answer says 2 | [0, 1, 3] | confirmed |
+| 67 | How many equilateral triangles are needed to make a regular he | 3 | worked the count out from the cut described in the stem: "How many equilateral triangles are needed to make a regular hexagon?" wants 6, answer says 6 | [0, 1, 2] | confirmed |
+| 68 | How many small triangles are needed to build a bigger triangle | 1 | worked the count out from the cut described in the stem: "How many small triangles are needed to build a bigger triangle of side 2?" wants 4, answer says 4 | [0, 2, 3] | confirmed |
+| 69 | How many small triangles are needed to build a bigger triangle | 2 | worked the count out from the cut described in the stem: "How many small triangles are needed to build a bigger triangle of side 3?" wants 9, answer says 9 | [0, 1, 3] | confirmed |
+| 70 | A circle is cut into two equal parts. Each part is a ___ | 3 | worked the count out from the cut described in the stem: "A circle is cut into two equal parts. Each part is a ___" wants semicircle, answer says semicircle | [0, 1, 2] | confirmed |
+| 71 | A circle is cut into four equal parts. Each part is a ___ | 0 | worked the count out from the cut described in the stem: "A circle is cut into four equal parts. Each part is a ___" wants quarter circle, answer says quarter circle | [1, 2, 3] | confirmed |

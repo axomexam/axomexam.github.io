@@ -1,0 +1,44 @@
+{
+ "batch": 909,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/word-formation-dictionary/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of the word formation and dictionary bank. Built audit/wordform.py, which compares letter counts for the formation rows and sorts the four words for the dictionary rows, and rebuilt every sentence from that working.",
+ "summary": {
+  "scanned": 54,
+  "confirmed_on_article": 54,
+  "no_article_found": 0,
+  "explanations_rebuilt": 54,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 0,
+  "structural_fixes": 0,
+  "explanation_rewrites": 54,
+  "total_corrections": 54,
+  "already_correct": 54,
+  "gate": "audit_file PASS 54/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A14 B14 C13 D13, longest run 4",
+  "removal": "54->54 questions, no question removed",
+  "answer_types": "words, four per row",
+  "verifier": "audit/wordform.py: 54 of 54 rows decided by letter counts or by sorting"
+ },
+ "defects": [
+  {
+   "type": "explanation_too_short",
+   "rows": 54,
+   "detail": "every sentence was one line, \"Using only the letters of INTERNATIONAL, the word RATIONAL can be formed\", which never says why the other three cannot be formed and gives the reader nothing to check the answer against"
+  },
+  {
+   "type": "shared_distractors",
+   "rows": 20,
+   "detail": "the twenty formation rows drew their three wrong options from the same six words — NATION, RATIONAL, TRAIN, CAUTION, ACTION, COUNTRY — so the same three failures were repeated twenty times; each row now carries three words that fail on different letters"
+  }
+ ],
+ "notes": [
+  "A formation row is sound only when exactly one option can be built from the source. If two can, the row has no single answer, whatever the key says.",
+  "The answer to a formation row is often a run of letters inside the source word — STATE inside STATEMENT — so \"the answer is printed in the stem\" is the puzzle here, not a leak.",
+  "Dictionary order is settled by the first letter that differs; a word that is only the beginning of another comes first."
+ ],
+ "final_state": "54 rows, every key confirmed by letter counts or by sorting, each option accounted for in the sentence, at least 45 words in English and 35 in Assamese"
+}

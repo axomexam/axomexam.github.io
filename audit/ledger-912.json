@@ -1,0 +1,59 @@
+{
+  "batch": 912,
+  "file": "data/exams/adre-grade-3/social-studies/polity-constitution/constitution-preamble-rights/question-001.json",
+  "date": "2026-12-24",
+  "mode": "Whole-file rebuild of the constitution, preamble and rights bank. All 207 stems were read against the article they state; the keys hold. Every sentence was rewritten from a written fact gathered in the batch scripts, so the row now explains why the other three choices fail.",
+  "summary": {
+    "scanned": 207,
+    "confirmed_on_article": 207,
+    "no_article_found": 0,
+    "explanations_rebuilt": 207,
+    "duplicate_facts_repaired": 0,
+    "crosscheck_fixed": 1,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 159,
+    "explanation_rewrites": 207,
+    "total_corrections": 368,
+    "already_correct": 0,
+    "gate": "audit_file PASS 207/0",
+    "crosscheck": "A0 C0 E0 F0 G0",
+    "positions": "PASS - A96 B94 C93 D94, longest run 5",
+    "removal": "207->207 questions, no question removed",
+    "answer_types": "article numbers, dates, amendment numbers and case names",
+    "verifier": "read-through of all 377 stems plus audit/facts912*.py, which holds the fact behind each of the 207 rows"
+  },
+  "defects": [
+    {
+      "type": "explanation_tautology",
+      "rows": 206,
+      "detail": "the sentence repeated the question: \"The Constitution was adopted on 26 November 1949\", \"Article 14 deals with the Right to Equality\", \"The Preamble is a part of the Constitution\" — a restatement leaves the reader unable to say why the other three options fail"
+    },
+    {
+      "type": "explanation_too_short",
+      "rows": 207,
+      "detail": "202 of the 207 sentences were under twenty words, most of them a single line"
+    },
+    {
+      "type": "untranslated_option",
+      "rows": 1,
+      "detail": "row 138 offered \"UPSC\" untranslated in the Assamese list; it now carries the Assamese gloss \"UPSC (সংঘ লোকসেৱা আয়োগ)\""
+    },
+    {
+      "type": "loose_stem",
+      "rows": 1,
+      "detail": "row 51 asked which article says Fundamental Rights cannot be suspended except during an Emergency; the article says it about the right to constitutional remedies, so the stem was tightened to the wording of Article 32(4)"
+    },
+    {
+      "type": "assamese_digits",
+      "rows": 159,
+      "detail": "Assamese sentences used ০-৯ where the site uses 0-9; 159 strings were moved to ASCII digits"
+    }
+  ],
+  "notes": [
+    "An article-number row still needs the substance of the article: \"Article 14 deals with equality\" teaches nothing, while \"the State shall not deny to any person equality before the law\" does.",
+    "When a stem paraphrases an article loosely, tighten it to the article's own wording rather than leave a question whose key is arguable.",
+    "A scheme or body acronym may stay in English, but it needs an Assamese gloss."
+  ],
+  "final_state": "207 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+}

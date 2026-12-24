@@ -1,0 +1,54 @@
+{
+ "batch": 908,
+ "file": "data/exams/adre-grade-3/logical-reasoning/verbal-reasoning/venn-diagrams/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file rebuild of the Venn diagram bank. Built audit/venn.py, which holds the relation each pair is built on and recomputes each two-set count, so a picture and a number are both decided by a rule rather than by reading.",
+ "summary": {
+  "scanned": 55,
+  "confirmed_on_article": 55,
+  "no_article_found": 0,
+  "explanations_rebuilt": 55,
+  "duplicate_facts_repaired": 0,
+  "crosscheck_fixed": 0,
+  "removed": 0,
+  "factual_wrong": 13,
+  "structural_fixes": 3,
+  "explanation_rewrites": 55,
+  "total_corrections": 71,
+  "already_correct": 39,
+  "gate": "audit_file PASS 55/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "PASS - A14 B14 C14 D13, longest run 4",
+  "removal": "55->55 questions, no question removed",
+  "answer_types": "four pictures on the relation rows, four counts on the arithmetic rows",
+  "verifier": "audit/venn.py: 55 of 55 rows decided by rule"
+ },
+ "defects": [
+  {
+   "type": "wrong_key",
+   "rows": 13,
+   "detail": "thirteen rows keyed \"the first circle lies inside the second\" for a pair whose second set is the one inside the first: \"All roses are flowers\" was answered with roses outside flowers, and the same for mangoes and fruits, parrots and birds, Ganga and rivers, banyan and trees, whales and mammals, tables and furniture, rice and cereals, humans and mammals, cars and vehicles, gold and metals, lotus and flowers, pines and trees"
+  },
+  {
+   "type": "missing_option",
+   "rows": 13,
+   "detail": "the picture that would have been right, \"the second circle lies inside the first\", was not among the options at all, so those thirteen rows could not be answered correctly by any choice"
+  },
+  {
+   "type": "corrupt_option",
+   "rows": 3,
+   "detail": "three option strings carried a stray capital letter glued to the end — \"The two circles intersecA\", \"The two circles are separatL\", \"The first circle lies inside the seconK\" — and they stood beside the real option as if they were a different picture, thirty-eight times over"
+  },
+  {
+   "type": "explanation_too_short",
+   "rows": 55,
+   "detail": "every sentence was a single line of ten to fifteen words that named the relation and stopped"
+  }
+ ],
+ "notes": [
+  "A relation row must offer the picture it wants. With only three of the four pictures in the list, an inside relation that runs the other way can only be answered wrongly, which is what happened here.",
+  "The direction matters: in \"between 'Flowers' and 'Roses'\" the first circle is flowers, so all roses inside flowers is the second circle inside the first.",
+  "Two-set counting: the union is A + B − both; \"only\" is one side minus both; \"exactly one\" is each side minus both, added; \"neither\" is the group minus the union."
+ ],
+ "final_state": "55 rows, four distinct pictures on every relation row, every key set from what the pair means, every count recomputed, a sentence of at least 37 words in English and 35 in Assamese"
+}

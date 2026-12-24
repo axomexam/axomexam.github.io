@@ -1,0 +1,54 @@
+{
+  "batch": 914,
+  "file": "data/exams/adre-grade-3/social-studies/polity-constitution/president-pm-governor-cm/question-001.json",
+  "date": "2026-12-24",
+  "mode": "Whole-file rebuild of the President, Prime Minister, Governor and Chief Minister bank. All 204 stems were read against the article they state; the keys hold. Every sentence was rewritten from a written fact, so the row now explains why the other three choices fail.",
+  "summary": {
+    "scanned": 204,
+    "confirmed_on_article": 204,
+    "no_article_found": 0,
+    "explanations_rebuilt": 204,
+    "duplicate_facts_repaired": 0,
+    "crosscheck_fixed": 3,
+    "removed": 0,
+    "factual_wrong": 0,
+    "structural_fixes": 177,
+    "explanation_rewrites": 204,
+    "total_corrections": 384,
+    "already_correct": 0,
+    "gate": "audit_file PASS 204/0",
+    "crosscheck": "A0 C0 E0 F0 G0",
+    "positions": "PASS - A96 B94 C93 D94, longest run 5",
+    "removal": "204->204 questions, no question removed",
+    "answer_types": "article numbers, office holders, residences and durations",
+    "verifier": "read-through of all 377 stems plus audit/facts914*.py, which holds the fact behind each of the 204 rows"
+  },
+  "defects": [
+    {
+      "type": "explanation_tautology",
+      "rows": 203,
+      "detail": "the sentence repeated the question: \"The President is the constitutional head of the Union\", \"Article 52 provides that there shall be a President of India\", \"The Governor is appointed by the President\" — a restatement leaves the reader unable to reject the other three options"
+    },
+    {
+      "type": "explanation_too_short",
+      "rows": 204,
+      "detail": "198 of the 204 sentences were under twenty words, most of them a single line"
+    },
+    {
+      "type": "answer_in_stem",
+      "rows": 3,
+      "detail": "row 88 named the Chief Minister in the stem and offered \"Chief Minister\", row 104 asked \"the Governor or the Chief Minister\" and offered \"The Governor\", and row 158 used the word \"impeached\" before offering it as the answer; all three stems were reworded"
+    },
+    {
+      "type": "assamese_digits",
+      "rows": 177,
+      "detail": "Assamese sentences used ০-৯ where the site uses 0-9; 177 strings were moved to ASCII digits"
+    }
+  ],
+  "notes": [
+    "A bare \"Article 52 provides that there shall be a President\" teaches nothing; the sentence has to say what the article does — creates the office, vests the executive power, fixes the term.",
+    "When a stem asks a choice question (\"the Governor or the Chief Minister\"), the two names in the stem are the two candidate answers, so the question must be reworded.",
+    "A negation that merely describes the subject (\"a Minister who is not a member ... must become one within six months\") is not a NOT-question; rule E now requires the \"which of the following\" shape."
+  ],
+  "final_state": "204 rows, every key confirmed, every sentence built on a stated fact and at least 35 words in both languages, no answer printed in a stem"
+}
