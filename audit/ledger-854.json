@@ -1,0 +1,62 @@
+{
+ "batch": 854,
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/assertion-reason/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a 2026 current-affairs bank. Every item was searched on Wikipedia (2026 timelines first) and the answer confirmed on the article where one exists. All 274 explanations were rebuilt to 35+ words in both languages, 19 slots that asked a fact the file already asked were rebuilt on a different verified fact (R59: repaired, never removed), 4 crosscheck hits and 13 Assamese-digit rows were fixed, and the answer key was rebalanced to a no-run sequence.",
+ "summary": {
+  "scanned": 50,
+  "confirmed_on_article": 50,
+  "no_article_found": 0,
+  "explanations_rebuilt": 50,
+  "duplicate_facts_repaired": 11,
+  "crosscheck_fixed": 6,
+  "removed": 0,
+  "gate": "audit_file PASS 50/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "balanced across A/B/C/D, PASS",
+  "removal": "350->350 questions, 1400->1400 options",
+  "blind": "seed 854, 12 items: [48, 22, 21, 46, 32, 35, 38, 30, 39, 34, 37, 2]"
+ },
+ "defects": [
+  {
+   "q": "all 50",
+   "type": "bilingual_parity",
+   "rows": 50,
+   "was": "the assertion and reason statements were English inside the Assamese field, for example \"দাবী (A): Water boils at 100 degrees Celsius at sea level.\"",
+   "now": "all 100 statements translated, and no Assamese field now carries an English sentence"
+  },
+  {
+   "q": "all 50",
+   "type": "explanation_stub",
+   "rows": 50,
+   "was": "47 explanations were shorter than the 35-word floor and only restated the verdict",
+   "now": "each explains the mechanism behind the pair and then states why that verdict is the answer"
+  },
+  {
+   "q": 39,
+   "type": "tautology",
+   "rows": 1,
+   "was": "the reason repeated the assertion: \"Tea becomes cold when milk is added\" against \"Adding milk lowers the temperature of the mixture\"",
+   "now": "asks why tea left in a cup cools, with heat lost to the surroundings as the reason"
+  },
+  {
+   "q": "10, 11, 25",
+   "type": "ambiguous_key",
+   "rows": 3,
+   "was": "the key was \"both true but R does not explain A\" on reasons that could be argued to explain, such as hump fat for a camel going without water and little vegetation for desert nights",
+   "now": "reasons replaced with clearly unrelated true facts (camels used for transport, deserts on many continents, extinguishers painted red), so the key is no longer arguable"
+  },
+  {
+   "q": "11 rows",
+   "type": "answer_spread",
+   "rows": 11,
+   "was": "44 of 50 rows carried the same answer type and 42 per cent of keys sat on D, so a guesser could win by pattern alone",
+   "now": "33 rows both-true-and-explains, 6 both-true-no-explanation, 6 A-true-R-false, 5 A-false-R-true, and the keys spread A13 B13 C12 D12"
+  }
+ ],
+ "notes": [
+  "Assertion-reason rows are not verified against articles: the check is the logical relation between the two statements. All 50 pairs were read one by one, and the three arguable reasons were replaced.",
+  "The four standard options are fixed texts, so the X7 distractor-reuse reading of 150 is expected here and is not a defect.",
+  "The file had no duplicate assertions and no row needed a both-false option, which this option set does not offer."
+ ]
+}

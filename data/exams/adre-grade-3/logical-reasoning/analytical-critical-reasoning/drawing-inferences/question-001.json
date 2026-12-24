@@ -3,1500 +3,1500 @@
     "id": "drawing-inferences-001",
     "q": {
       "en": "Passage: All the windows in the hall were shut, yet the floor was wet.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: All the windows in the hall were shut, yet the floor was wet.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: হলটোৰ সকলো খিৰিকী বন্ধ আছিল, তথাপি মজিয়া তিতি আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The windows were open",
-        "as": "The windows were open"
-      },
-      {
         "en": "Water came from a source inside the hall",
-        "as": "Water came from a source inside the hall"
+        "as": "পানী হলটোৰ ভিতৰৰ উৎসৰ পৰা আহিছিল"
       },
       {
         "en": "It rained heavily outside",
-        "as": "It rained heavily outside"
+        "as": "বাহিৰত বৰ বৰষুণ হৈছিল"
+      },
+      {
+        "en": "The windows were open",
+        "as": "খিৰিকীবোৰ খোলা আছিল"
       },
       {
         "en": "The floor was dry",
-        "as": "The floor was dry"
+        "as": "মজিয়া শুকান আছিল"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "With every window shut, the water on the floor must have come from inside.",
-      "as": "সকলো খিৰিকী বন্ধ থকাৰ পৰিপ্ৰেক্ষিতত মজিয়াৰ পানী ভিতৰৰ পৰা অহা হ'ব।"
+      "en": "With every window shut, rain from outside could not have reached the floor, so the water must have come from inside the hall. The open-window and dry-floor options contradict the passage, and outside rain is ruled out by the shut windows.",
+      "as": "সকলো খিৰিকী বন্ধ থকাত বাহিৰৰ বৰষুণে মজিয়াত নপৰে, সেয়ে পানী হলৰ ভিতৰৰ পৰা অহা হ'ব। খোলা খিৰিকী আৰু শুকান মজিয়াৰ বিকল্পই অনুচ্ছেদৰ বিৰোধী, আৰু বন্ধ খিৰিকীয়ে বাহিৰৰ বৰষুণক অস্বীকাৰ কৰে।"
     }
   },
   {
     "id": "drawing-inferences-002",
     "q": {
       "en": "Passage: Every student in the class passed, but only one student scored full marks.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: Every student in the class passed, but only one student scored full marks.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: শ্ৰেণীৰ প্ৰতিজন ছাত্ৰ-ছাত্ৰীয়ে উত্তীৰ্ণ হ'ল, কিন্তু মাত্ৰ এজনেহে পূৰ্ণ নম্বৰ পালে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
+        "en": "The class had only one student",
+        "as": "শ্ৰেণীত মাত্ৰ এজন ছাত্ৰ আছিল"
+      },
+      {
         "en": "Most students scored less than full marks",
-        "as": "Most students scored less than full marks"
+        "as": "বেছিভাগ ছাত্ৰ-ছাত্ৰীয়ে পূৰ্ণ নম্বৰতকৈ কম পালে"
       },
       {
-        "en": "The class did not pass",
-        "as": "The class did not pass"
+        "en": "Every student scored full marks",
+        "as": "প্ৰতিজন ছাত্ৰ-ছাত্ৰীয়ে পূৰ্ণ নম্বৰ পালে"
       },
       {
-        "en": "No student scored full marks",
-        "as": "No student scored full marks"
-      },
-      {
-        "en": "All students scored full marks",
-        "as": "All students scored full marks"
+        "en": "No student passed",
+        "as": "কোনো ছাত্ৰ-ছাত্ৰীয়ে উত্তীৰ্ণ নহ'ল"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "If only one scored full marks, the rest must have scored less.",
-      "as": "কেৱল এজনে পূৰ্ণ নম্বৰ পোৱা মানে বাকীবোৰে কম নম্বৰ পাইছে।"
+      "en": "If only one student reached full marks while everyone passed, the rest passed with marks below the maximum. That rules out the option that everyone scored full marks and the option that nobody passed, and the passage never fixes the size of the class.",
+      "as": "মাত্ৰ এজনে পূৰ্ণ নম্বৰ পাই আৰু বাকী সকলো উত্তীৰ্ণ হোৱাৰ অৰ্থ, বাকীসকলে পূৰ্ণ নম্বৰতকৈ কম লৈ উত্তীৰ্ণ হৈছে। ই সকলে পূৰ্ণ নম্বৰ পোৱা আৰু কোনো উত্তীৰ্ণ নোহোৱা বিকল্প দুয়োটাকে অস্বীকাৰ কৰে, আৰু শ্ৰেণীৰ সংখ্যা অনুচ্ছেদত নাই।"
     }
   },
   {
     "id": "drawing-inferences-003",
     "q": {
       "en": "Passage: The shop was open, but the lights were off and the door was locked from outside.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The shop was open, but the lights were off and the door was locked from outside.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: দোকানখন খোলা আছিল, কিন্তু পোহৰ বন্ধ আছিল আৰু দুৱাৰটো বাহিৰৰ পৰা তলা লগোৱা আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The shop was empty of goods",
-        "as": "The shop was empty of goods"
+        "en": "The shop had no customers",
+        "as": "দোকানত কোনো গ্ৰাহক নাছিল"
+      },
+      {
+        "en": "The shop was closed for the day",
+        "as": "দোকানখন দিনটোৰ বাবে বন্ধ আছিল"
       },
       {
         "en": "The shopkeeper was not inside the shop",
-        "as": "The shopkeeper was not inside the shop"
+        "as": "দোকানীয়ে দোকানৰ ভিতৰত নাছিল"
       },
       {
-        "en": "The shop had no electricity",
-        "as": "The shop had no electricity"
-      },
-      {
-        "en": "The shop was closed permanently",
-        "as": "The shop was closed permanently"
+        "en": "The lights had been removed",
+        "as": "পোহৰবোৰ আঁতৰাই লোৱা হৈছিল"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A door locked from outside with lights off suggests nobody was inside.",
-      "as": "বাহিৰৰ পৰা বন্ধ দুৱাৰ আৰু নুমুৱা পোহৰে ভিতৰত কোনো নাই বুলি সূচায়।"
+      "en": "A door locked from the outside cannot be locked by a person still inside, so the shopkeeper must have been away. The passage says the shop was open, which rules out the closed-for-the-day option, and nothing is said about customers.",
+      "as": "বাহিৰৰ পৰা তলা লগোৱা দুৱাৰ ভিতৰত থকা মানুহে লগাব নোৱাৰে, সেয়ে দোকানী তাত নাছিল। অনুচ্ছেদত দোকান খোলা বুলি কোৱা হৈছে, সেয়ে দিনটোৰ বাবে বন্ধৰ বিকল্প ভুল, আৰু গ্ৰাহকৰ কথা একো নাই।"
     }
   },
   {
     "id": "drawing-inferences-004",
     "q": {
       "en": "Passage: Ravi reached the station at 9:05, but the train had already left at 9:00.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: Ravi reached the station at 9:05, but the train had already left at 9:00.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ৰৱিয়ে 9:05 বজাত ষ্টেচনত উপনীত হ'ল, কিন্তু ৰে'লগাড়ীখনে 9:00 বজাতেই এৰি দিছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "Ravi was late for the train",
-        "as": "Ravi was late for the train"
-      },
-      {
         "en": "The train was late",
-        "as": "The train was late"
+        "as": "ৰে'লগাড়ীখন দেৰি হৈছিল"
       },
       {
-        "en": "The station was closed",
-        "as": "The station was closed"
+        "en": "The train never came",
+        "as": "ৰে'লগাড়ীখন কেতিয়াও নাহিল"
       },
       {
-        "en": "Ravi missed the bus",
-        "as": "Ravi missed the bus"
+        "en": "Ravi reached before the train left",
+        "as": "ৰৱি ৰে'ল এৰাৰ আগতে উপনীত হৈছিল"
+      },
+      {
+        "en": "Ravi was late for the train",
+        "as": "ৰৱি ৰে'লগাড়ীৰ বাবে দেৰি হৈছিল"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Reaching after the departure time means Ravi was late.",
-      "as": "যাত্ৰা কৰাৰ পিছত পোৱা মানে ৰবি দেৰি হৈছিল।"
+      "en": "The train left at nine and Ravi arrived five minutes after that, so he missed it by five minutes. The options about a late train, an early arrival and a train that never came each contradict one of the two times given.",
+      "as": "ৰে'ল ন বজাত এৰি গৈছিল আৰু ৰৱি পাঁচ মিনিট পিছতহে আহি পালে, সেয়ে তেওঁ পাঁচ মিনিটৰ বাবে ৰে'ল ধৰিব নোৱাৰিলে। দেৰি ৰে'ল, আগতে উপনীত হোৱা আৰু ৰে'ল নহা — এই তিনিওটা বিকল্পই দিয়া সময়ৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "drawing-inferences-005",
     "q": {
       "en": "Passage: The plant was watered daily, but it withered within a week.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The plant was watered daily, but it withered within a week.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: গছজোপাক দৈনিক পানী দিয়া হৈছিল, কিন্তু সপ্তাহৰ ভিতৰতে শুকাই গ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The plant was never watered",
-        "as": "The plant was never watered"
-      },
-      {
-        "en": "The plant was kept in the sun",
-        "as": "The plant was kept in the sun"
-      },
-      {
         "en": "Water alone was not enough for the plant",
-        "as": "Water alone was not enough for the plant"
+        "as": "গছজোপাৰ বাবে কেৱল পানীয়েই যথেষ্ট নাছিল"
       },
       {
-        "en": "The plant was too big",
-        "as": "The plant was too big"
+        "en": "The plant was kept in sunlight",
+        "as": "গছজোপাক ৰ'দত ৰখা হৈছিল"
+      },
+      {
+        "en": "Water harms every plant",
+        "as": "পানীয়ে প্ৰতিটো গছৰ ক্ষতি কৰে"
+      },
+      {
+        "en": "The plant was never watered",
+        "as": "গছজোপাক কেতিয়াও পানী দিয়া হোৱা নাছিল"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Daily watering rules out lack of water, so something else was wrong.",
-      "as": "দৈনিক পানী দিয়া মানে পানীৰ অভাৱ নাই, গতিকে আন কিবা সমস্যা আছিল।"
+      "en": "Since the plant was watered every day and still dried up, something other than water must have been missing, such as light, soil or drainage. The passage rules out the never-watered option, and the other two are sweeping claims the passage does not support.",
+      "as": "গছজোপাক প্ৰতিদিনে পানী দিও শুকাই যোৱাৰ অৰ্থ, পানীৰ বাহিৰে পোহৰ, মাটি বা নিষ্কাশনৰ দৰে আন কিবা এটাৰ অভাৱ আছিল। পানী নিদিয়াৰ বিকল্প অনুচ্ছেদে অস্বীকাৰ কৰে, আৰু বাকী দুয়োটা অতিৰঞ্জিত দাবী।"
     }
   },
   {
     "id": "drawing-inferences-006",
     "q": {
       "en": "Passage: The road was dry in the morning, but by evening it was covered with leaves.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The road was dry in the morning, but by evening it was covered with leaves.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ৰাতিপুৱা পথ শুকান আছিল, কিন্তু সন্ধিয়া পৰা পাতৰে ঢাকি পেলালে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "It rained during the day",
-        "as": "It rained during the day"
-      },
-      {
-        "en": "Someone watered the road",
-        "as": "Someone watered the road"
-      },
-      {
-        "en": "The road was dug up",
-        "as": "The road was dug up"
+        "en": "The trees were cut down",
+        "as": "গছবোৰ কাটি পেলোৱা হৈছিল"
       },
       {
         "en": "A strong wind blew during the day",
-        "as": "A strong wind blew during the day"
+        "as": "দিনটোত বতাহ জোৰে বলিছিল"
+      },
+      {
+        "en": "Someone swept the leaves onto the road",
+        "as": "কোনোবাই পাতবোৰ পথত বাঢ়ি পেলাইছিল"
+      },
+      {
+        "en": "It rained heavily during the day",
+        "as": "দিনটোত বৰ বৰষুণ হৈছিল"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Dry road plus fallen leaves points to wind.",
-      "as": "শুকান পথ আৰু সৰা পাত একেলগে বতাহলৈ ইংগিত দিয়ে।"
+      "en": "Leaves reach the road from the trees above, and a dry road that fills with leaves points to wind rather than rain. Heavy rain would have left the road wet, and nothing in the passage suggests sweeping or felling.",
+      "as": "ওপৰৰ গছৰ পৰাই পাত পথত পৰে, আৰু শুকান পথত পাত জমা হোৱাই বৰষুণৰ সলনি বতাহৰ সূচক। বৰ বৰষুণে পথ তিতা কৰি থলেহেঁতেন, আৰু বাঢ়ি পেলোৱা বা গছ কটাৰ কথা অনুচ্ছেদত নাই।"
     }
   },
   {
     "id": "drawing-inferences-007",
     "q": {
       "en": "Passage: All the guests arrived before noon, yet the lunch was served at 3 p.m.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: All the guests arrived before noon, yet the lunch was served at 3 p.m.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: সকলো অতিথি দুপৰীয়াৰ আগতে আহি পালে, তথাপি দুপৰীয়াৰ আহাৰ 3 বজাত পৰিবেশন কৰা হ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The lunch was cancelled",
-        "as": "The lunch was cancelled"
+        "en": "The lunch was served before noon",
+        "as": "দুপৰীয়াৰ আহাৰ দুপৰীয়াৰ আগতে পৰিবেশন কৰা হৈছিল"
       },
       {
-        "en": "The guests arrived late",
-        "as": "The guests arrived late"
+        "en": "No guest came for lunch",
+        "as": "দুপৰীয়াৰ আহাৰলৈ কোনো অতিথি অহা নাছিল"
       },
       {
         "en": "There was a delay in preparing the food",
-        "as": "There was a delay in preparing the food"
+        "as": "আহাৰ প্ৰস্তুত কৰাত পলম হৈছিল"
       },
       {
-        "en": "The guests did not eat",
-        "as": "The guests did not eat"
+        "en": "The guests arrived late",
+        "as": "অতিথিসকল দেৰি আহিছিল"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Guests arrived early but food came late, so preparation was delayed.",
-      "as": "অতিথি সোনকালে আহিল কিন্তু খাদ্য দেৰিকৈ, গতিকে প্ৰস্তুতি পলম হৈছিল।"
+      "en": "Everyone was present from before noon, so the three-hour gap before the meal cannot be blamed on the guests; it points to the kitchen running behind. The late-arrival and early-lunch options contradict the passage, and the guests clearly did come.",
+      "as": "সকলোৱে দুপৰীয়াৰ আগতে উপস্থিত আছিল, সেয়ে আহাৰৰ আগৰ তিনি ঘণ্টাৰ ব্যৱধানৰ বাবে অতিথিক দোষ দিব নোৱাৰি; ই ৰন্ধা-বঢ়াত পলম হোৱাৰ সূচক। দেৰি অহা আৰু আগতে পৰিবেশনৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু অতিথি অহাই আছিল।"
     }
   },
   {
     "id": "drawing-inferences-008",
     "q": {
       "en": "Passage: Amit's shop sells only vegetables, but today he sold a large number of fruits.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: Amit's shop sells only vegetables, but today he sold a large number of fruits.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: অমিতৰ দোকানত কেৱল পাচলি বিক্ৰী হয়, কিন্তু আজি তেওঁ বহু পৰিমাণে ফল বিক্ৰী কৰিলে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "Amit's shop was closed",
-        "as": "Amit's shop was closed"
-      },
-      {
-        "en": "Amit has started selling fruits as well",
-        "as": "Amit has started selling fruits as well"
-      },
-      {
-        "en": "Amit sold only fruits today",
-        "as": "Amit sold only fruits today"
-      },
-      {
         "en": "Amit has stopped selling vegetables",
-        "as": "Amit has stopped selling vegetables"
+        "as": "অমিতে পাচলি বিক্ৰী কৰা বন্ধ কৰি দিছে"
+      },
+      {
+        "en": "Fruits are cheaper than vegetables",
+        "as": "ফল পাচলিতকৈ সস্তা"
+      },
+      {
+        "en": "Amit sold no vegetables today",
+        "as": "অমিতে আজি কোনো পাচলি বিক্ৰী কৰা নাই"
+      },
+      {
+        "en": "Amit may have started selling fruits as well",
+        "as": "অমিতে ফলো বিক্ৰী কৰিবলৈ আৰম্ভ কৰি থাকিব পাৰে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Selling fruits today shows an addition, not a replacement.",
-      "as": "আজি ফল বিক্ৰী কৰা মানে সংযোজন, প্ৰতিস্থাপন নহয়।"
+      "en": "A shop that sells only vegetables could not have fruits on the counter unless something changed, and adding a line is the cautious reading. The passage does not say he stopped selling vegetables, says nothing about prices, and does not claim he sold no vegetables.",
+      "as": "কেৱল পাচলি বিক্ৰী কৰা দোকানত কিবা সলনি নোহোৱাকৈ ফল নাথাকে, আৰু নতুন সামগ্ৰী যোগ দিয়াটোৱেই সংযত অনুমান। পাচলি বিক্ৰী বন্ধ, মূল্যৰ তুলনা বা আজি পাচলি নবিক্ৰীৰ কথা অনুচ্ছেদত নাই।"
     }
   },
   {
     "id": "drawing-inferences-009",
     "q": {
       "en": "Passage: The bus was full, but every passenger had a seat.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The bus was full, but every passenger had a seat.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: বাছখন ভৰি আছিল, কিন্তু প্ৰতিজন যাত্ৰীয়ে আসন পালে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
+        "en": "The bus had as many seats as passengers",
+        "as": "বাছত যাত্ৰীৰ সংখ্যাৰ সমান আসন আছিল"
+      },
+      {
+        "en": "Some passengers were standing",
+        "as": "কিছু যাত্ৰীয়ে থিয় হৈ আছিল"
+      },
+      {
         "en": "The bus had no seats",
-        "as": "The bus had no seats"
+        "as": "বাছত কোনো আসন নাছিল"
       },
       {
         "en": "The bus was empty",
-        "as": "The bus was empty"
-      },
-      {
-        "en": "Some passengers stood",
-        "as": "Some passengers stood"
-      },
-      {
-        "en": "The bus had as many seats as passengers",
-        "as": "The bus had as many seats as passengers"
+        "as": "বাছখন খালী আছিল"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Full with everyone seated means seats matched passengers.",
-      "as": "সকলো বহি থকা অৱস্থাত ভৰ্তি মানে আসন আৰু যাত্ৰীৰ সংখ্যা সমান।"
+      "en": "A full bus in which nobody stands means the seats ran out exactly at the last passenger, so seats and passengers matched. The standing-passenger and empty-bus options contradict the passage, and it clearly had seats.",
+      "as": "ভৰা বাছত কোনেও থিয় নাথাকিলে বুঝা যায়, শেষ যাত্ৰীজনলৈকে ঠিক ঠাই আছিল, সেয়ে আসন আৰু যাত্ৰীৰ সংখ্যা সমান। থিয় হোৱা আৰু খালী বাছৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু বাছত আসন আছিলেই।"
     }
   },
   {
     "id": "drawing-inferences-010",
     "q": {
       "en": "Passage: Meera studied for six hours daily, yet her marks did not improve.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: Meera studied for six hours daily, yet her marks did not improve.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: মীৰাই দৈনিক ছয় ঘণ্টা পঢ়িছিল, তথাপি তাইৰ নম্বৰ বঢ়া নাছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
+        "en": "She studied for only one hour daily",
+        "as": "তাই দৈনিক মাত্ৰ এঘণ্টা পঢ়িছিল"
+      },
+      {
         "en": "Her study method may not have been effective",
-        "as": "Her study method may not have been effective"
+        "as": "তাইৰ পঢ়াৰ পদ্ধতি কাৰ্যকৰী নাছিল"
       },
       {
-        "en": "Meera did not write the exam",
-        "as": "Meera did not write the exam"
+        "en": "She did not appear for the examination",
+        "as": "তাই পৰীক্ষাত বহা নাছিল"
       },
       {
-        "en": "Meera did not study at all",
-        "as": "Meera did not study at all"
-      },
-      {
-        "en": "Meera studied only one day",
-        "as": "Meera studied only one day"
+        "en": "Her marks fell sharply",
+        "as": "তাইৰ নম্বৰ বৰকৈ কমি গৈছিল"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Long study hours without improvement points to method, not effort.",
-      "as": "দীঘল সময় পঢ়িও উন্নতি নোহোৱাই পদ্ধতিলৈ ইংগিত দিয়ে, পৰিশ্ৰমলৈ নহয়।"
+      "en": "Long hours without better marks suggest the time was spent ineffectively rather than that too little was done. The one-hour and absent-from-exam options contradict the passage, and the passage says the marks did not rise, not that they crashed.",
+      "as": "দীঘল সময় পঢ়িও নম্বৰ নবঢ়াৰ অৰ্থ, সময় কম দিয়াৰ সলনি পঢ়াৰ ধৰণ ফলপ্ৰসূ নাছিল। এঘণ্টা পঢ়া আৰু পৰীক্ষাত নবহাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু অনুচ্ছেদত নম্বৰ নবঢ়াৰ কথা, কমি যোৱাৰ কথা নাই।"
     }
   },
   {
     "id": "drawing-inferences-011",
     "q": {
       "en": "Passage: The village had many wells, but people walked two kilometres for water.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The village had many wells, but people walked two kilometres for water.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: গাঁওখনত বহু কুঁৱা আছিল, কিন্তু মানুহে পানীৰ বাবে দুই কিলোমিটাৰ খোজ কাঢ়িছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The people disliked wells",
-        "as": "The people disliked wells"
+        "en": "The village had only one well",
+        "as": "গাঁওখনত মাত্ৰ এটা কুঁৱা আছিল"
+      },
+      {
+        "en": "There was no water anywhere nearby",
+        "as": "ওচৰে-পাঁজৰে ক'তো পানী নাছিল"
       },
       {
         "en": "The wells had dried up or were unusable",
-        "as": "The wells had dried up or were unusable"
+        "as": "কুঁৱাবোৰ শুকাই গৈছিল বা ব্যৱহাৰৰ অনুপযুক্ত আছিল"
       },
       {
-        "en": "The village had piped water",
-        "as": "The village had piped water"
-      },
-      {
-        "en": "The village had no wells",
-        "as": "The village had no wells"
+        "en": "The people disliked their own village",
+        "as": "মানুহে নিজৰ গাঁও অপছন্দ কৰিছিল"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Many wells plus long walks means the wells were not usable.",
-      "as": "বহু কুঁৱা আৰু দীঘল খোজ একেলগে কুঁৱা অকৰ্মণ্য বুলি সূচায়।"
+      "en": "Nobody walks two kilometres past many wells unless those wells give no usable water, so dried or spoiled wells is the inference. The passage says many wells, not one, and it never says water was absent everywhere.",
+      "as": "বহু কুঁৱা থাকিও কোনেও দুই কিলোমিটাৰ নাখোজে, যদি সেই কুঁৱাবোৰে ব্যৱহাৰযোগ্য পানী নিদিয়ে, সেয়ে কুঁৱা শুকোৱা বা নষ্ট হোৱাটোৱেই সিদ্ধান্ত। অনুচ্ছেদত বহু কুঁৱাৰ কথা, আৰু ক'তো পানী নথকাৰ কথা নাই।"
     }
   },
   {
     "id": "drawing-inferences-012",
     "q": {
       "en": "Passage: The team practised in the morning, but the match was held at night.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The team practised in the morning, but the match was held at night.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: দলটোৱে ৰাতিপুৱা অনুশীলন কৰিছিল, কিন্তু খেল ৰাতি অনুষ্ঠিত হৈছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The team did not practise",
-        "as": "The team did not practise"
-      },
-      {
-        "en": "The team practised at night",
-        "as": "The team practised at night"
-      },
-      {
         "en": "The match was cancelled",
-        "as": "The match was cancelled"
+        "as": "খেলখন বাতিল কৰা হৈছিল"
       },
       {
-        "en": "The practice time differed from the match time",
-        "as": "The practice time differed from the match time"
+        "en": "The morning practice was longer than the match",
+        "as": "ৰাতিপুৱাৰ অনুশীলন খেলতকৈ দীঘল আছিল"
+      },
+      {
+        "en": "The team did not practise at all",
+        "as": "দলটোৱে একো অনুশীলন কৰা নাছিল"
+      },
+      {
+        "en": "The team had to adjust to playing under lights",
+        "as": "দলটোৱে পোহৰত খেলাৰ অভ্যাস কৰিবলগীয়া হৈছিল"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Morning practice and a night match simply differ in timing.",
-      "as": "ৰাতিপুৱা অনুশীলন আৰু ৰাতি খেল কেৱল সময়ৰ পাৰ্থক্য।"
+      "en": "Morning practice and a night match differ in light and in body rhythm, so the side had to adapt to conditions it had not trained in. The passage states that practice did happen and that the match was held, and it says nothing about the length of either.",
+      "as": "ৰাতিপুৱাৰ অনুশীলন আৰু ৰাতিৰ খেলৰ পোহৰ আৰু শৰীৰৰ গতি বেলেগ, সেয়ে দলে যাৰ বাবে সাজু হোৱা নাই তালৈ নিজকে খাপ খুৱাবলগীয়া হৈছিল। অনুচ্ছেদত অনুশীলন হোৱা আৰু খেল অনুষ্ঠিত হোৱাৰ কথা আছে, দৈৰ্ঘ্যৰ কথা নাই।"
     }
   },
   {
     "id": "drawing-inferences-013",
     "q": {
       "en": "Passage: The teacher praised Rohan, but Rohan had not spoken in class.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The teacher praised Rohan, but Rohan had not spoken in class.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: শিক্ষকে ৰোহনক প্ৰশংসা কৰিলে, কিন্তু ৰোহনে শ্ৰেণীত কথা পতা নাছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "Rohan was absent",
-        "as": "Rohan was absent"
-      },
-      {
-        "en": "Rohan spoke a lot in class",
-        "as": "Rohan spoke a lot in class"
-      },
-      {
         "en": "Rohan may have done good work outside class",
-        "as": "Rohan may have done good work outside class"
+        "as": "ৰোহনে শ্ৰেণীৰ বাহিৰত ভাল কাম কৰি থাকিব পাৰে"
       },
       {
-        "en": "Rohan was punished",
-        "as": "Rohan was punished"
+        "en": "Rohan was punished by the teacher",
+        "as": "শিক্ষকে ৰোহনক শাস্তি দিলে"
+      },
+      {
+        "en": "Rohan never attended the class",
+        "as": "ৰোহনে শ্ৰেণীত কেতিয়াও নাছিল"
+      },
+      {
+        "en": "The teacher praised the wrong student",
+        "as": "শিক্ষকে ভুল ছাত্ৰক প্ৰশংসা কৰিলে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Praise without class participation suggests good work elsewhere.",
-      "as": "শ্ৰেণীত নোকোৱাকৈ প্ৰশংসা মানে আন ঠাইত ভাল কাম কৰিছে।"
+      "en": "Praise has to rest on something the teacher saw, and if it was not classroom speaking it was probably work done elsewhere, such as homework or a project. The passage says the teacher praised him, so the wrong-student and punishment options contradict it, and attendance is never questioned.",
+      "as": "প্ৰশংসাৰ আঁৰত শিক্ষকে দেখা কিবা এটা থাকিব লাগে, আৰু সেয়া শ্ৰেণীত কথা পতা নহ'লে গৃহকৰ্ম বা প্ৰকল্পৰ দৰে আন কাম হ'ব পাৰে। শিক্ষকে প্ৰশংসা কৰিছে বুলি কোৱা আছে, সেয়ে ভুল ছাত্ৰ আৰু শাস্তিৰ বিকল্প বিৰোধী, উপস্থিতিৰ প্ৰশ্ন নাই।"
     }
   },
   {
     "id": "drawing-inferences-014",
     "q": {
       "en": "Passage: The lights in the office were on all night, but no one was seen inside.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The lights in the office were on all night, but no one was seen inside.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: কাৰ্যালয়ৰ পোহৰ ৰাতিটো জ্বলি আছিল, কিন্তু ভিতৰত কোনেও নেদেখিলে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The office was robbed",
-        "as": "The office was robbed"
+        "en": "The lights were switched off at midnight",
+        "as": "মাজনিশা পোহৰ নুমুৱাই দিয়া হৈছিল"
       },
       {
         "en": "Someone may have forgotten to switch off the lights",
-        "as": "Someone may have forgotten to switch off the lights"
+        "as": "কোনোবাই পোহৰ নুমুৱাবলৈ পাহৰি থাকিব পাৰে"
       },
       {
-        "en": "The office was closed",
-        "as": "The office was closed"
+        "en": "The office was closed for ever",
+        "as": "কাৰ্যালয়খন চিৰদিনৰ বাবে বন্ধ হ'ল"
       },
       {
         "en": "The office had no lights",
-        "as": "The office had no lights"
+        "as": "কাৰ্যালয়ত পোহৰ নাছিল"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Lights on with nobody around suggests they were left on.",
-      "as": "পোহৰ জ্বলি থকা আৰু কোনো নথকাই নুমুৱাবলৈ পাহৰা সূচায়।"
+      "en": "Lights burning with nobody inside usually mean the last person out forgot the switch. The passage says the lights were on, so the no-lights and switched-off-at-midnight options fail, and one night's observation says nothing about the office closing for ever.",
+      "as": "ভিতৰত কোনেও নাথাকি পোহৰ জ্বলি থকাৰ অৰ্থ সাধাৰণতে, শেষত ওলোৱা মানুহজনে নুমুৱাবলৈ পাহৰিছিল। পোহৰ জ্বলি আছিল বুলি কোৱা আছে, সেয়ে পোহৰ নথকা আৰু মাজনিশা নুমুৱোৱা বিকল্প ভুল, আৰু এৰাতিৰ পৰ্যবেক্ষণে কাৰ্যালয় চিৰদিন বন্ধৰ কথা নকয়।"
     }
   },
   {
     "id": "drawing-inferences-015",
     "q": {
       "en": "Passage: The market was crowded, but the shops had few goods on display.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The market was crowded, but the shops had few goods on display.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: বজাৰখন ভিৰেৰে ভৰা আছিল, কিন্তু দোকানবোৰত দেখুৱাবলৈ সামগ্ৰী কম আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The shops were closed",
-        "as": "The shops were closed"
+        "en": "The market had no customers",
+        "as": "বজাৰত কোনো গ্ৰাহক নাছিল"
       },
       {
-        "en": "There were no customers",
-        "as": "There were no customers"
-      },
-      {
-        "en": "The market was empty",
-        "as": "The market was empty"
+        "en": "The goods were too heavy to display",
+        "as": "সামগ্ৰী দেখুৱাবলৈ অতি গধুৰ আছিল"
       },
       {
         "en": "The goods may have been sold out",
-        "as": "The goods may have been sold out"
+        "as": "সামগ্ৰীবোৰ বিক্ৰী হৈ যাব পাৰে"
+      },
+      {
+        "en": "The shops were closed",
+        "as": "দোকানবোৰ বন্ধ আছিল"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Crowds with empty shelves point to goods being sold out.",
-      "as": "ভিৰ আৰু ৰিক্ত তাক একেলগে সামগ্ৰী বিক্ৰী হোৱা সূচায়।"
+      "en": "A crowded market with empty shelves fits a day of heavy buying, which left little on display. The no-customers and closed-shop options contradict the crowd, and the passage gives no reason to think weight was the problem.",
+      "as": "ভিৰেৰে ভৰা বজাৰত তাক খালী থকাটো ভাল বিক্ৰীৰ দিনৰ সৈতে মিলে, যাৰ ফলত দেখুৱাবলৈ কম থাকিল। গ্ৰাহক নথকা আৰু দোকান বন্ধৰ বিকল্প ভিৰৰ সৈতে বিৰোধী, আৰু ওজনৰ কথা অনুচ্ছেদত নাই।"
     }
   },
   {
     "id": "drawing-inferences-016",
     "q": {
       "en": "Passage: Rita took an umbrella, but it did not rain.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: Rita took an umbrella, but it did not rain.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ৰীতাই ছাতি লৈ গৈছিল, কিন্তু বৰষুণ নহ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "It rained heavily",
-        "as": "It rained heavily"
+        "en": "Rita forgot her umbrella at home",
+        "as": "ৰীতাই ছাতি ঘৰতে পাহৰি গৈছিল"
       },
       {
-        "en": "Rita lost her umbrella",
-        "as": "Rita lost her umbrella"
+        "en": "Rita wanted to sell the umbrella",
+        "as": "ৰীতাই ছাতি বিক্ৰী কৰিব বিচাৰিছিল"
+      },
+      {
+        "en": "It rained heavily",
+        "as": "বৰ বৰষুণ হৈছিল"
       },
       {
         "en": "Rita expected rain",
-        "as": "Rita expected rain"
-      },
-      {
-        "en": "Rita got wet",
-        "as": "Rita got wet"
+        "as": "ৰীতাই বৰষুণ হোৱাৰ আশা কৰিছিল"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Carrying an umbrella shows an expectation of rain.",
-      "as": "ছাতি লৈ যোৱাই বৰষুণৰ আশা দেখুৱায়।"
+      "en": "An umbrella is carried when rain is thought likely, so carrying one shows her expectation even though the rain never came. The heavy-rain and forgot-at-home options contradict the passage, and it gives no hint of selling.",
+      "as": "বৰষুণ হোৱাৰ সম্ভাৱনা ভাবিলে ছাতি লোৱা হয়, সেয়ে বৰষুণ নহ'লেও ছাতি লৈ যোৱাই তাইৰ আশাৰ প্ৰমাণ। বৰ বৰষুণ আৰু ঘৰতে পাহৰাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু বিক্ৰীৰ কোনো ইংগিত নাই।"
     }
   },
   {
     "id": "drawing-inferences-017",
     "q": {
       "en": "Passage: The library was silent, but a book had fallen on the floor.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The library was silent, but a book had fallen on the floor.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: পুথিভঁৰাল নীৰৱ আছিল, কিন্তু এখন কিতাপ মজিয়াত পৰি আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The book was stolen",
-        "as": "The book was stolen"
-      },
-      {
-        "en": "The library was closed",
-        "as": "The library was closed"
-      },
-      {
         "en": "The book fell without anyone noticing",
-        "as": "The book fell without anyone noticing"
+        "as": "কিতাপখন কোনেও নজনাকৈ পৰিছিল"
+      },
+      {
+        "en": "The library was full of noise",
+        "as": "পুথিভঁৰালত হুলস্থুল আছিল"
       },
       {
         "en": "Someone shouted in the library",
-        "as": "Someone shouted in the library"
+        "as": "কোনোবাই পুথিভঁৰালত চিঞৰিছিল"
+      },
+      {
+        "en": "There were no books in the library",
+        "as": "পুথিভঁৰালত কোনো কিতাপ নাছিল"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Silence with a fallen book means it was not noticed.",
-      "as": "নীৰৱতা আৰু পৰা কিতাপ মানে কাকো মন কৰা নাই।"
+      "en": "In a silent room a falling book would normally be heard and picked up at once, so the book lying there means the fall went unnoticed. The noise and shouting options contradict the silence, and the passage mentions a book, so the library had books.",
+      "as": "নীৰৱ কোঠাত কিতাপ পৰিলে সাধাৰণতে শব্দ শুনি লগে লগে তুলি লোৱা হয়, সেয়ে কিতাপখন পৰি থকাৰ অৰ্থ পতনটো কাৰো মনত নপৰিল। হুলস্থুল আৰু চিঞৰৰ বিকল্প নীৰৱতাৰ বিৰোধী, আৰু কিতাপৰ উল্লেখ থকাত পুথিভঁৰালত কিতাপ আছিল।"
     }
   },
   {
     "id": "drawing-inferences-018",
     "q": {
       "en": "Passage: The train was on time, but the passengers were still waiting.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The train was on time, but the passengers were still waiting.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ৰে'লগাড়ীখন সময়মতে আহিল, কিন্তু যাত্ৰীসকল এতিয়াও ৰৈ আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The train was cancelled",
-        "as": "The train was cancelled"
+        "en": "The station was closed",
+        "as": "ষ্টেচন বন্ধ আছিল"
       },
       {
         "en": "The passengers were waiting for a different train",
-        "as": "The passengers were waiting for a different train"
+        "as": "যাত্ৰীসকলে আন এখন ৰে'লৰ বাবে ৰৈ আছিল"
       },
       {
-        "en": "The train was late",
-        "as": "The train was late"
+        "en": "The passengers had already left",
+        "as": "যাত্ৰীসকল ইতিমধ্যে গুচি গৈছিল"
       },
       {
-        "en": "The passengers had no tickets",
-        "as": "The passengers had no tickets"
+        "en": "The train had been cancelled",
+        "as": "ৰে'লগাড়ীখন বাতিল কৰা হৈছিল"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "An on-time train with waiting passengers suggests they awaited another train.",
-      "as": "সময়মতে অহা ৰে'ল আৰু অপেক্ষাৰত যাত্ৰীয়ে আন ৰে'ললৈ অপেক্ষা সূচায়।"
+      "en": "If the train came on time and they did not board, their wait must be for some other service. The cancelled and already-left options contradict the passage, and a station where a train arrives is plainly open.",
+      "as": "ৰে'ল সময়মতে আহিল আৰু তেওঁলোকে নুবুৰালে, তেন্তে তেওঁলোকৰ ৰৈ থকা আন এখন ৰে'লৰ বাবেই। বাতিল আৰু গুচি যোৱাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু ৰে'ল অহা ষ্টেচন মুকলিয়েই।"
     }
   },
   {
     "id": "drawing-inferences-019",
     "q": {
       "en": "Passage: The field was green, but the farmer had not sown any seed.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The field was green, but the farmer had not sown any seed.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: পথাৰখন সেউজীয়া আছিল, কিন্তু কৃষকে কোনো গুটি সিঁচা নাছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The field was ploughed only",
-        "as": "The field was ploughed only"
+        "en": "The field had been harvested",
+        "as": "পথাৰৰ শস্য চপোৱা হৈছিল"
       },
       {
-        "en": "The farmer sowed seeds",
-        "as": "The farmer sowed seeds"
+        "en": "The farmer sowed seeds secretly",
+        "as": "কৃষকে গোপনে গুটি সিঁচিছিল"
       },
       {
         "en": "The grass grew on its own",
-        "as": "The grass grew on its own"
+        "as": "ঘাঁহ নিজে নিজে গজি উঠিছিল"
       },
       {
-        "en": "The field was dry",
-        "as": "The field was dry"
+        "en": "The field was covered with water",
+        "as": "পথাৰখন পানীৰে ঢাকি আছিল"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Green without sowing means natural growth.",
-      "as": "নাবনাকৈ সেউজীয়া মানে প্ৰাকৃতিকভাৱে গজা।"
+      "en": "Green cover without sowing means vegetation came up by itself, as weeds and grass do. The secret-sowing option adds a fact the passage does not give, standing water would not make a field look green with plants, and a harvested field would not be green.",
+      "as": "নুসিঁচাকৈ সেউজীয়া হোৱাৰ অৰ্থ, ঘাঁহ-বনৰ দৰে উদ্ভিদ নিজে নিজে গজি উঠিছে। গোপনে সিঁচাৰ কথা অনুচ্ছেদত নাই, ৰৈ থকা পানীয়ে গছৰ সেউজীয়া ৰূপ নিদিয়ে, আৰু চপোৱা পথাৰ সেউজীয়া নাথাকে।"
     }
   },
   {
     "id": "drawing-inferences-020",
     "q": {
       "en": "Passage: The children were laughing, but the teacher was not present.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The children were laughing, but the teacher was not present.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ল'ৰা-ছোৱালীবোৰে হাঁহি আছিল, কিন্তু শিক্ষক উপস্থিত নাছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The children were studying",
-        "as": "The children were studying"
+        "en": "The teacher was laughing with them",
+        "as": "শিক্ষকে তেওঁলোকৰ সৈতে হাঁহি আছিল"
       },
       {
-        "en": "The children were sad",
-        "as": "The children were sad"
+        "en": "The children were studying quietly",
+        "as": "ল'ৰা-ছোৱালীবোৰে মনে মনে পঢ়ি আছিল"
       },
       {
-        "en": "The teacher was laughing",
-        "as": "The teacher was laughing"
+        "en": "The children were being punished",
+        "as": "ল'ৰা-ছোৱালীবোৰক শাস্তি দিয়া হৈছিল"
       },
       {
         "en": "The children were enjoying their free time",
-        "as": "The children were enjoying their free time"
+        "as": "ল'ৰা-ছোৱালীবোৰে মুক্ত সময় উপভোগ কৰি আছিল"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Laughter without the teacher shows free-time enjoyment.",
-      "as": "শিক্ষক নথকা অৱস্থাত হাঁহিয়ে অবসৰৰ আনন্দ দেখুৱায়।"
+      "en": "Laughter with no teacher in the room points to a break being enjoyed rather than a lesson. The punishment and studying-quietly options do not fit laughter, and the passage says the teacher was absent.",
+      "as": "কোঠাত শিক্ষক নাথাকি হাঁহি থকাৰ অৰ্থ, পাঠৰ সলনি বিৰতি উপভোগ কৰা। শাস্তি আৰু মনে মনে পঢ়াৰ বিকল্প হাঁহিৰ সৈতে নিমিলে, আৰু শিক্ষক অনুপস্থিত বুলি কোৱা আছে।"
     }
   },
   {
     "id": "drawing-inferences-021",
     "q": {
       "en": "Passage: The road sign said 'Hospital ahead', but no building was visible.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The road sign said 'Hospital ahead', but no building was visible.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: পথৰ চিনত লিখা আছিল 'আগত চিকিৎসালয়', কিন্তু কোনো ভৱন দেখা নগ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The hospital was closed",
-        "as": "The hospital was closed"
-      },
-      {
-        "en": "There was no road",
-        "as": "There was no road"
-      },
-      {
-        "en": "The sign was wrong",
-        "as": "The sign was wrong"
-      },
-      {
         "en": "The hospital may be further ahead",
-        "as": "The hospital may be further ahead"
+        "as": "চিকিৎসালয়খন আৰু কিছু আগত থাকিব পাৰে"
+      },
+      {
+        "en": "The hospital had been demolished",
+        "as": "চিকিৎসালয়খন ভাঙি পেলোৱা হৈছিল"
+      },
+      {
+        "en": "The road ended there",
+        "as": "পথটো তাতে শেষ হৈছিল"
+      },
+      {
+        "en": "The sign was written by mistake",
+        "as": "চিনখন ভুলকৈ লিখা হৈছিল"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A sign can point to a place beyond the view.",
-      "as": "চিনে দৃষ্টিৰ বাহিৰৰ ঠাইলৈ ইংগিত দিব পাৰে।"
+      "en": "A sign announcing something ahead does not promise that it is visible from the sign, so the building is probably beyond the bend or the rise. The mistaken-sign and demolished options read more into the passage than it says, and nothing suggests the road ends.",
+      "as": "আগত কিবা আছে বুলি জনোৱা চিনে চিনৰ পৰাই দেখা যাব বুলি নকয়, সেয়ে ভৱনটো ঘূৰণ বা ওখ ঠাইৰ পিছফালে থাকিব পাৰে। ভুল চিন আৰু ভাঙি পেলোৱাৰ বিকল্পই অনুচ্ছেদত নথকা কথা ধৰি লয়, আৰু পথ শেষ হোৱাৰ ইংগিত নাই।"
     }
   },
   {
     "id": "drawing-inferences-022",
     "q": {
       "en": "Passage: The festival was celebrated, but no fireworks were used.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The festival was celebrated, but no fireworks were used.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: উৎসৱ পালন কৰা হ'ল, কিন্তু কোনো আতচবাজী ব্যৱহাৰ কৰা নহ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
         "en": "The festival was cancelled",
-        "as": "The festival was cancelled"
+        "as": "উৎসৱ বাতিল কৰা হৈছিল"
       },
       {
-        "en": "The festival was postponed",
-        "as": "The festival was postponed"
+        "en": "Fireworks are not essential to a celebration",
+        "as": "আতচবাজী উদযাপনৰ অত্যাৱশ্যক অংশ নহয়"
       },
       {
-        "en": "The celebration was without fireworks",
-        "as": "The celebration was without fireworks"
+        "en": "The festival was celebrated twice",
+        "as": "উৎসৱ দুবাৰ পালন কৰা হৈছিল"
       },
       {
-        "en": "There were no people",
-        "as": "There were no people"
+        "en": "The fireworks were burnt before the festival",
+        "as": "উৎসৱৰ আগতেই আতচবাজী জ্বলোৱা হৈছিল"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A celebration without fireworks is still a celebration.",
-      "as": "আতচবাজী নোহোৱাকৈও উৎসৱ হয়।"
+      "en": "The passage shows a festival going ahead with no fireworks at all, which proves that fireworks are not a necessary part of a celebration. The cancelled option contradicts the passage, and the twice-celebrated and burnt-earlier options add events the passage never mentions.",
+      "as": "অনুচ্ছেদে দেখুৱায়, আতচবাজী একেবাৰে নোহোৱাকৈও উৎসৱ আগবাঢ়ে, সেয়ে আতচবাজী উদযাপনৰ অত্যাৱশ্যক অংশ নহয়। বাতিলৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু দুবাৰ পালন বা আগতে জ্বলোৱাৰ কথা অনুচ্ছেদত নাই।"
     }
   },
   {
     "id": "drawing-inferences-023",
     "q": {
       "en": "Passage: The well was deep, but the bucket touched the water easily.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The well was deep, but the bucket touched the water easily.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: কুঁৱাটো গভীৰ আছিল, কিন্তু বাল্টিটোৱে সহজেই পানী পালে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
+        "en": "The bucket was very short",
+        "as": "বাল্টিটো অতি চুটি আছিল"
+      },
+      {
         "en": "The well was shallow",
-        "as": "The well was shallow"
+        "as": "কুঁৱাটো অগভীৰ আছিল"
       },
       {
         "en": "The water level in the well was high",
-        "as": "The water level in the well was high"
+        "as": "কুঁৱাৰ পানীৰ স্তৰ ওখ আছিল"
       },
       {
-        "en": "The bucket was very long",
-        "as": "The bucket was very long"
-      },
-      {
-        "en": "The well was dry",
-        "as": "The well was dry"
+        "en": "The well had no water",
+        "as": "কুঁৱাত পানী নাছিল"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Touching water easily means the level was high.",
-      "as": "সহজে পানীত লাগা মানে পানীৰ স্তৰ ওখ আছিল।"
+      "en": "A deep well normally means a long rope, so a bucket meeting water at once shows the water was standing high in it. The no-water and shallow-well options contradict the passage, and a short bucket would not reach deeper water.",
+      "as": "গভীৰ কুঁৱাত সাধাৰণতে দীঘল ৰছী লাগে, সেয়ে বাল্টিয়ে লগে লগে পানী পোৱাৰ অৰ্থ পানীৰ স্তৰ ওখ আছিল। পানী নথকা আৰু অগভীৰ কুঁৱাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু চুটি বাল্টিয়ে গভীৰ পানী নাপায়।"
     }
   },
   {
     "id": "drawing-inferences-024",
     "q": {
       "en": "Passage: The school bell rang, but the students did not leave the classroom.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The school bell rang, but the students did not leave the classroom.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: বিদ্যালয়ৰ ঘণ্টা বাজিল, কিন্তু ছাত্ৰ-ছাত্ৰীয়ে শ্ৰেণীকোঠা এৰি নগ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The bell may not have been the closing bell",
-        "as": "The bell may not have been the closing bell"
-      },
-      {
-        "en": "The school was closed",
-        "as": "The school was closed"
-      },
-      {
-        "en": "The students were absent",
-        "as": "The students were absent"
+        "en": "The classroom was empty",
+        "as": "শ্ৰেণীকোঠা খালী আছিল"
       },
       {
         "en": "The students did not hear the bell",
-        "as": "The students did not hear the bell"
+        "as": "ছাত্ৰ-ছাত্ৰীয়ে ঘণ্টা শুনা নাছিল"
+      },
+      {
+        "en": "The school had no bell",
+        "as": "বিদ্যালয়ত ঘণ্টা নাছিল"
+      },
+      {
+        "en": "The bell may not have been the closing bell",
+        "as": "ঘণ্টাটো ছুটীৰ ঘণ্টা নাছিল"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Staying in class after a bell suggests it was not the closing bell.",
-      "as": "ঘণ্টা বজাৰ পিছতো শ্ৰেণীত থকাই ছুটীৰ ঘণ্টা নহয় বুলি সূচায়।"
+      "en": "A bell rings for many reasons, and students stay put when it signals a period change rather than the end of the day, so that is the natural inference. The passage says the bell rang and the students were in the room, which rules out the other three.",
+      "as": "ঘণ্টা বহু কাৰণত বাজে, আৰু দিনৰ শেষৰ সলনি পাঠ সলোৱাৰ ঘণ্টা হ'লে ছাত্ৰ-ছাত্ৰী বহি থাকে, সেয়ে এয়েই স্বাভাৱিক সিদ্ধান্ত। ঘণ্টা বাজিছিল আৰু ছাত্ৰ-ছাত্ৰী কোঠাত আছিল বুলি কোৱাত বাকী তিনিওটা বিকল্প অস্বীকৃত হয়।"
     }
   },
   {
     "id": "drawing-inferences-025",
     "q": {
       "en": "Passage: The river was wide, but the bridge was narrow.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The river was wide, but the bridge was narrow.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: নদীখন বহল আছিল, কিন্তু দলংখন চুটি-পাতল আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The river was dry",
-        "as": "The river was dry"
-      },
-      {
-        "en": "The river was narrow",
-        "as": "The river was narrow"
-      },
-      {
-        "en": "The bridge was closed",
-        "as": "The bridge was closed"
-      },
-      {
         "en": "Crossing the bridge may take time",
-        "as": "Crossing the bridge may take time"
+        "as": "দলং পাৰ হ'বলৈ সময় লাগিব পাৰে"
+      },
+      {
+        "en": "The bridge was wider than the river",
+        "as": "দলংখন নদীতকৈ বহল আছিল"
+      },
+      {
+        "en": "The river had dried up",
+        "as": "নদীখন শুকাই গৈছিল"
+      },
+      {
+        "en": "There was no bridge over the river",
+        "as": "নদীখনৰ ওপৰত কোনো দলং নাছিল"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "A narrow bridge across a wide river slows crossing.",
-      "as": "ওখ নদীৰ ওপৰত সৰু দলঙে পাৰ হ'বলৈ সময় লয়।"
+      "en": "A narrow bridge forces people and vehicles to go through in single file or slowly, so a crossing takes longer. The wider-bridge and no-bridge options contradict the passage, and a dried-up river would not need a bridge.",
+      "as": "পাতল দলঙে মানুহ আৰু বাহনক এশাৰীকৈ বা লেহেমীয়াকৈ যাবলৈ বাধ্য কৰে, সেয়ে পাৰ হ'বলৈ সময় বেছি লাগে। বহল দলং আৰু দলং নথকাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু শুকান নদীৰ বাবে দলঙৰ প্ৰয়োজন নহয়।"
     }
   },
   {
     "id": "drawing-inferences-026",
     "q": {
       "en": "Passage: The shopkeeper smiled, but he refused to give a discount.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The shopkeeper smiled, but he refused to give a discount.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: দোকানীয়ে মিচিকিয়াই হাঁহিলে, কিন্তু ৰেহাই দিবলৈ অস্বীকাৰ কৰিলে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "He was angry",
-        "as": "He was angry"
-      },
-      {
-        "en": "He gave a discount",
-        "as": "He gave a discount"
-      },
-      {
-        "en": "He closed the shop",
-        "as": "He closed the shop"
+        "en": "The goods were free",
+        "as": "সামগ্ৰী বিনামূলীয়া আছিল"
       },
       {
         "en": "His smile did not mean he would reduce the price",
-        "as": "His smile did not mean he would reduce the price"
+        "as": "তেওঁৰ হাঁহিৰ অৰ্থ মূল্য কমোৱা নাছিল"
+      },
+      {
+        "en": "The shopkeeper gave a large discount",
+        "as": "দোকানীয়ে ডাঙৰ ৰেহাই দিলে"
+      },
+      {
+        "en": "The shopkeeper was angry",
+        "as": "দোকানী খঙাল আছিল"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "A smile and a refusal show the two are separate.",
-      "as": "হাঁহি আৰু অস্বীকাৰে দুয়োটা বেলেগ বুলি দেখুৱায়।"
+      "en": "A smile is politeness, not a promise about price, and here the refusal shows the two are separate. The angry and free-goods options contradict the passage, and it says plainly that no discount was given.",
+      "as": "হাঁহি ভদ্ৰতা, মূল্যৰ প্ৰতিশ্ৰুতি নহয়, আৰু ইয়াত অস্বীকাৰে দুয়োটা বেলেগ বুলি দেখুৱায়। খঙাল আৰু বিনামূলীয়া সামগ্ৰীৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু ৰেহাই নিদিয়াৰ কথা স্পষ্ট।"
     }
   },
   {
     "id": "drawing-inferences-027",
     "q": {
       "en": "Passage: The fan was running, but the room felt hot.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The fan was running, but the room felt hot.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ফেন চলি আছিল, কিন্তু কোঠাটো গৰম লাগিছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The fan was switched off",
-        "as": "The fan was switched off"
+        "en": "The weather was cold",
+        "as": "বতৰ ঠাণ্ডা আছিল"
       },
       {
-        "en": "There was no fan",
-        "as": "There was no fan"
+        "en": "The fan was switched off",
+        "as": "ফেনটো বন্ধ আছিল"
       },
       {
         "en": "The fan alone could not cool the room",
-        "as": "The fan alone could not cool the room"
+        "as": "কেৱল ফেনে কোঠা ঠাণ্ডা কৰিব পৰা নাছিল"
       },
       {
-        "en": "The room was cold",
-        "as": "The room was cold"
+        "en": "The room had no fan",
+        "as": "কোঠাত ফেন নাছিল"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A running fan with a hot room means it was not enough.",
-      "as": "চলি থকা ফেন আৰু গৰম ৰুম মানে সেয়া যথেষ্ট নাছিল।"
+      "en": "A fan moves air but cannot remove heat, so a room can stay hot even with the fan running. The switched-off and no-fan options contradict the passage, and the passage says the room felt hot, not cold.",
+      "as": "ফেনে বায়ু চলাচল কৰায় কিন্তু তাপ আঁতৰাই নিনিয়ে, সেয়ে ফেন চলি থকা সত্ত্বেও কোঠা গৰম থাকিব পাৰে। বন্ধ আৰু ফেন নথকাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু কোঠা গৰম লাগিছিল বুলি কোৱা আছে, ঠাণ্ডা নহয়।"
     }
   },
   {
     "id": "drawing-inferences-028",
     "q": {
       "en": "Passage: The exam was easy, but many students failed.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The exam was easy, but many students failed.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: পৰীক্ষাটো সহজ আছিল, কিন্তু বহু ছাত্ৰ-ছাত্ৰী অনুত্তীৰ্ণ হ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "No student passed",
-        "as": "No student passed"
+        "en": "The exam was very difficult",
+        "as": "পৰীক্ষাটো অতি কঠিন আছিল"
+      },
+      {
+        "en": "The students did not sit the exam",
+        "as": "ছাত্ৰ-ছাত্ৰীসকলে পৰীক্ষাত বহা নাছিল"
+      },
+      {
+        "en": "No student failed",
+        "as": "কোনো ছাত্ৰ-ছাত্ৰী অনুত্তীৰ্ণ নহ'ল"
       },
       {
         "en": "The students were not well prepared",
-        "as": "The students were not well prepared"
-      },
-      {
-        "en": "The exam was cancelled",
-        "as": "The exam was cancelled"
-      },
-      {
-        "en": "The exam was difficult",
-        "as": "The exam was difficult"
+        "as": "ছাত্ৰ-ছাত্ৰীসকল ভালদৰে সাজু নাছিল"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "An easy exam with many failures points to poor preparation.",
-      "as": "সহজ পৰীক্ষাত বহু ব্যৰ্থতাই দুৰ্বল প্ৰস্তুতি সূচায়।"
+      "en": "If the paper was easy and many still failed, the gap is on the preparation side rather than the paper. The difficult-paper and nobody-failed options contradict the passage, and it says students failed, so they did sit the exam.",
+      "as": "প্ৰশ্নপত্ৰ সহজ আছিল আৰু তথাপি বহুৱে অনুত্তীৰ্ণ হ'লে, দুৰ্বলতাটো প্ৰশ্নপত্ৰত নহয়, সাজু হোৱাত। কঠিন প্ৰশ্নপত্ৰ আৰু কোনেও অনুত্তীৰ্ণ নোহোৱাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু অনুত্তীৰ্ণ হোৱাৰ অৰ্থ তেওঁলোকে পৰীক্ষা দিছিল।"
     }
   },
   {
     "id": "drawing-inferences-029",
     "q": {
       "en": "Passage: The gate was open, but the guard stopped the visitor.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The gate was open, but the guard stopped the visitor.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: দুৱাৰখন খোলা আছিল, কিন্তু ৰক্ষীয়ে দৰ্শনকাৰীক ৰখাই দিলে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The gate was locked",
-        "as": "The gate was locked"
-      },
-      {
         "en": "An open gate does not always mean free entry",
-        "as": "An open gate does not always mean free entry"
+        "as": "খোলা দুৱাৰৰ অৰ্থ সদায় মুক্ত প্ৰৱেশ নহয়"
       },
       {
-        "en": "The guard was absent",
-        "as": "The guard was absent"
+        "en": "The guard was asleep",
+        "as": "ৰক্ষীজন টোপনিত আছিল"
       },
       {
-        "en": "The visitor entered",
-        "as": "The visitor entered"
+        "en": "The visitor was a guard",
+        "as": "দৰ্শনকাৰীজন ৰক্ষী আছিল"
+      },
+      {
+        "en": "The gate was locked",
+        "as": "দুৱাৰখনত তলা লগোৱা আছিল"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "An open gate with a stop shows entry is not automatic.",
-      "as": "খোলা দুৱাৰ আৰু বাধাই প্ৰৱেশ স্বয়ংক্ৰিয় নহয় বুলি দেখুৱায়।"
+      "en": "The guard's refusal shows that entry is controlled by permission, not by the gate alone. The sleeping-guard and locked-gate options contradict what the passage states, and nothing suggests the visitor was staff.",
+      "as": "ৰক্ষীৰ বাধাই দেখুৱায়, প্ৰৱেশ দুৱাৰেৰে নহয়, অনুমতিৰে নিয়ন্ত্ৰিত। টোপনিত থকা ৰক্ষী আৰু তলা লগোৱা দুৱাৰৰ বিকল্প অনুচ্ছেদত কোৱাৰ বিৰোধী, আৰু দৰ্শনকাৰী কৰ্মচাৰী আছিল বুলি একো নাই।"
     }
   },
   {
     "id": "drawing-inferences-030",
     "q": {
       "en": "Passage: The lake was calm, but the fishermen did not go out.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The lake was calm, but the fishermen did not go out.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: হ্ৰদটো শান্ত আছিল, কিন্তু মাছমৰীয়াসকলে বাহিৰলৈ নগ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The fishermen were absent",
-        "as": "The fishermen were absent"
-      },
-      {
-        "en": "The lake was rough",
-        "as": "The lake was rough"
+        "en": "The fishermen caught many fish",
+        "as": "মাছমৰীয়াসকলে বহু মাছ ধৰিছিল"
       },
       {
         "en": "There may have been another reason not to go",
-        "as": "There may have been another reason not to go"
+        "as": "যোৱা নাযোৱাৰ আন এটা কাৰণ থাকিব পাৰে"
       },
       {
-        "en": "The lake was dry",
-        "as": "The lake was dry"
+        "en": "The fishermen had no boats",
+        "as": "মাছমৰীয়াসকলৰ নাৱ নাছিল"
+      },
+      {
+        "en": "The lake was full of storms",
+        "as": "হ্ৰদত ধুমুহা আছিল"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Calm water with no fishing suggests a different reason.",
-      "as": "শান্ত পানী আৰু মাছমৰীয়া নোযোৱাই আন কাৰণ সূচায়।"
+      "en": "Calm water removes weather as the reason for staying ashore, so something else, such as a festival, illness or a ban, kept them back. The storm and no-boat options add facts the passage does not give, and it says they did not go out at all.",
+      "as": "শান্ত পানীয়ে বতৰক কাৰণৰ পৰা আঁতৰাই দিয়ে, সেয়ে উৎসৱ, ৰোগ বা নিষেধাজ্ঞাৰ দৰে আন কিবা এটাই তেওঁলোকক ৰখাইছিল। ধুমুহা আৰু নাৱ নথকাৰ বিকল্পই নথকা কথা যোগ কৰে, আৰু তেওঁলোক ওলোৱাই নাই বুলি কোৱা আছে।"
     }
   },
   {
     "id": "drawing-inferences-031",
     "q": {
       "en": "Passage: The clock showed 5 o'clock, but the sun was still high.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The clock showed 5 o'clock, but the sun was still high.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ঘড়ীত 5 বজা দেখুৱাইছিল, কিন্তু সূৰ্য এতিয়াও ওখ আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "It was night",
-        "as": "It was night"
+        "en": "The sun was setting in the east",
+        "as": "সূৰ্যই পূৱত অস্ত যাইছিল"
       },
       {
-        "en": "The clock was fast",
-        "as": "The clock was fast"
+        "en": "It was midnight",
+        "as": "মাজনিশা আছিল"
       },
       {
         "en": "The clock may have been slow",
-        "as": "The clock may have been slow"
+        "as": "ঘড়ীটো লেহেমীয়া হ'ব পাৰে"
       },
       {
-        "en": "The sun was setting",
-        "as": "The sun was setting"
+        "en": "The clock was perfectly correct",
+        "as": "ঘড়ীটো একেবাৰে শুদ্ধ আছিল"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A high sun at 5 o'clock suggests the clock was behind.",
-      "as": "5 বজাতো ওখ সূৰ্যই ঘড়ী পিছ পৰা সূচায়।"
+      "en": "A high sun at five in the evening is not what the sky normally shows, so the clock reading and the sky disagree and the clock is the likelier culprit. The sunset-in-the-east and midnight options are impossible, and the clock cannot be correct if the sun is still high.",
+      "as": "আবেলি পাঁচ বজাত সূৰ্য ইমান ওখ নাথাকে, সেয়ে ঘড়ীৰ পাঠ আৰু আকাশৰ অৱস্থা নিমিলে, আৰু ঘড়ীটোৱেই সম্ভাব্য কাৰণ। পূৱত অস্ত যোৱা আৰু মাজনিশাৰ বিকল্প অসম্ভৱ, আৰু সূৰ্য ওখ থাকিলে ঘড়ী শুদ্ধ হ'ব নোৱাৰে।"
     }
   },
   {
     "id": "drawing-inferences-032",
     "q": {
       "en": "Passage: The garden had many flowers, but no bees were seen.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The garden had many flowers, but no bees were seen.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: বাগানত বহু ফুল আছিল, কিন্তু কোনো মৌমাখি নেদেখিলে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The flowers were artificial",
-        "as": "The flowers were artificial"
+        "en": "The garden had no flowers",
+        "as": "বাগানত ফুল নাছিল"
       },
       {
-        "en": "There were no flowers",
-        "as": "There were no flowers"
+        "en": "The flowers had no petals",
+        "as": "ফুলবোৰত পাহি নাছিল"
       },
       {
-        "en": "The garden was closed",
-        "as": "The garden was closed"
+        "en": "The bees lived in the flowers",
+        "as": "মৌমাখিবোৰে ফুলতে বাস কৰিছিল"
       },
       {
         "en": "The bees may have gone elsewhere that day",
-        "as": "The bees may have gone elsewhere that day"
+        "as": "সেইদিনা মৌমাখিবোৰে আন ঠাইত গৈ থাকিব পাৰে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Flowers without bees simply suggests the bees were elsewhere.",
-      "as": "ফুল আৰু মৌমাখি নথকাই মৌমাখি আন ঠাইত বুলি সূচায়।"
+      "en": "Flowers without bees on one day is a matter of where the bees were, not of the flowers themselves, so the cautious inference is that they were busy elsewhere. The no-petal and no-flower options contradict the passage, and bees nest in hives, not in flowers.",
+      "as": "এদিন ফুল থাকিও মৌমাখি নেদেখাটো মৌমাখি ক'ত আছিল তাৰ বিষয়, ফুলৰ নহয়, সেয়ে সংযত সিদ্ধান্ত তেওঁলোক আন ঠাইত ব্যস্ত আছিল। পাহি নথকা আৰু ফুল নথকাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু মৌমাখিয়ে বাহত বাস কৰে, ফুলত নহয়।"
     }
   },
   {
     "id": "drawing-inferences-033",
     "q": {
       "en": "Passage: The letter was posted on Monday, but it reached on Friday.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The letter was posted on Monday, but it reached on Friday.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: চিঠিখন সোমবাৰে ডাকত দিয়া হৈছিল, কিন্তু শুক্ৰবাৰে গৈ পালেগৈ।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
         "en": "The postal delivery took several days",
-        "as": "The postal delivery took several days"
+        "as": "ডাক যোগে পঠিওৱাত কেইবাদিনো লাগিছিল"
       },
       {
-        "en": "The letter reached on Monday",
-        "as": "The letter reached on Monday"
+        "en": "The letter never reached",
+        "as": "চিঠিখন কেতিয়াও নাপালেগৈ"
       },
       {
-        "en": "The letter was lost",
-        "as": "The letter was lost"
+        "en": "The letter was posted on Friday",
+        "as": "চিঠিখন শুক্ৰবাৰে ডাকত দিয়া হৈছিল"
       },
       {
-        "en": "The letter was not posted",
-        "as": "The letter was not posted"
+        "en": "The letter was delivered on Monday",
+        "as": "চিঠিখন সোমবাৰে গৈ পালেগৈ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Monday to Friday shows a delivery delay.",
-      "as": "সোমবাৰৰ পৰা শুক্ৰবাৰলৈকে ডাকৰ পলম দেখুৱায়।"
+      "en": "Monday to Friday is four days, so the journey through the post took that long. The other three options contradict the two dates or the fact that the letter did arrive.",
+      "as": "সোমবাৰৰ পৰা শুক্ৰবাৰলৈ চাৰিদিন, সেয়ে ডাকৰ জৰিয়তে যোৱাত সেই সময়খিনি লাগিছিল। বাকী তিনিওটা বিকল্পই দিয়া তাৰিখ বা চিঠি পোৱাৰ তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "drawing-inferences-034",
     "q": {
       "en": "Passage: The water in the pot was hot, but the fire was out.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The water in the pot was hot, but the fire was out.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: হাঁৰিটোৰ পানী গৰম আছিল, কিন্তু জুই নুমাই গৈছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The pot was cold",
-        "as": "The pot was cold"
-      },
-      {
-        "en": "The fire was burning",
-        "as": "The fire was burning"
+        "en": "The fire was burning brightly",
+        "as": "জুই জ্বলি আছিল"
       },
       {
         "en": "The water was heated earlier",
-        "as": "The water was heated earlier"
+        "as": "পানীখন আগতে গৰম কৰা হৈছিল"
       },
       {
-        "en": "There was no water",
-        "as": "There was no water"
+        "en": "The water was never heated",
+        "as": "পানীখন কেতিয়াও গৰম কৰা হোৱা নাছিল"
+      },
+      {
+        "en": "The pot was empty",
+        "as": "হাঁৰিটো খালী আছিল"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Hot water with no fire means it was heated before.",
-      "as": "গৰম পানী আৰু জুই নথকাই আগতে গৰম কৰা সূচায়।"
+      "en": "Water does not heat itself, so a hot pot over a dead fire means the heating happened before the fire went out. The never-heated, empty-pot and burning-fire options each contradict one half of the passage.",
+      "as": "পানী নিজে গৰম নহয়, সেয়ে জুই নুমুৱাৰ আগতেই গৰম কৰা হৈছিল। কেতিয়াও নগৰম কৰা, খালী হাঁৰি আৰু জ্বলি থকা জুইৰ বিকল্পই অনুচ্ছেদৰ এটা অংশৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "drawing-inferences-035",
     "q": {
       "en": "Passage: The road was busy, but no vehicle was moving.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The road was busy, but no vehicle was moving.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: পথত ভিৰ আছিল, কিন্তু কোনো বাহন নচলিছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The vehicles were fast",
-        "as": "The vehicles were fast"
+        "en": "The road was empty",
+        "as": "পথত একো নাছিল"
       },
       {
-        "en": "The road was empty",
-        "as": "The road was empty"
+        "en": "The vehicles had no wheels",
+        "as": "বাহনবোৰত চকা নাছিল"
       },
       {
         "en": "There may have been a traffic block",
-        "as": "There may have been a traffic block"
+        "as": "যানজঁটৰ বাধা থাকিব পাৰে"
       },
       {
-        "en": "The road was closed for repair",
-        "as": "The road was closed for repair"
+        "en": "The road was closed for repairs",
+        "as": "মেৰামতিৰ বাবে পথ বন্ধ আছিল"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Many vehicles standing still suggests a block.",
-      "as": "বহু বাহন থমকি থকাই বাধা সূচায়।"
+      "en": "Many vehicles standing still points to something blocking the way ahead, and a jam is the usual cause. The empty-road option contradicts the passage, and the no-wheel and closed-for-repairs options add facts that are not given.",
+      "as": "বহু বাহন ৰৈ থকাই আগত পথ বন্ধ হোৱাৰ সূচক, আৰু যানজঁটেই সাধাৰণ কাৰণ। খালী পথৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু চকা নথকা বা মেৰামতিৰ বাবে বন্ধৰ কথা অনুচ্ছেদত নাই।"
     }
   },
   {
     "id": "drawing-inferences-036",
     "q": {
       "en": "Passage: The fruit looked ripe, but it tasted sour.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The fruit looked ripe, but it tasted sour.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ফলটো পকা যেন লাগিছিল, কিন্তু সোৱাদ টেঙা আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
+        "en": "The fruit was very sweet",
+        "as": "ফলটো অতি মিঠা আছিল"
+      },
+      {
+        "en": "The fruit was perfectly ripe",
+        "as": "ফলটো সম্পূৰ্ণ পকা আছিল"
+      },
+      {
+        "en": "The fruit had no taste",
+        "as": "ফলটোত সোৱাদ নাছিল"
+      },
+      {
         "en": "Appearance does not always match taste",
-        "as": "Appearance does not always match taste"
-      },
-      {
-        "en": "The fruit was rotten",
-        "as": "The fruit was rotten"
-      },
-      {
-        "en": "The fruit was sweet",
-        "as": "The fruit was sweet"
-      },
-      {
-        "en": "The fruit was unripe",
-        "as": "The fruit was unripe"
+        "as": "দেখাত যি দেখা যায়, সোৱাদ সদায় তেনেকুৱা নহয়"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A ripe look with a sour taste shows the two can differ.",
-      "as": "পকা দেখাত কেঁচা সোৱাদে দুয়ো বেলেগ হ'ব পাৰে বুলি দেখুৱায়।"
+      "en": "A ripe look with a sour taste shows the outside and the inside can disagree. The perfectly-ripe and very sweet options contradict the sour taste, and the passage does say the fruit had a taste, a sour one.",
+      "as": "পকা যেন দেখি টেঙা সোৱাদ হোৱাই দেখুৱায়, বাহিৰ আৰু ভিতৰ মিলিব নোৱাৰে। সম্পূৰ্ণ পকা আৰু অতি মিঠা বিকল্প টেঙা সোৱাদৰ বিৰোধী, আৰু অনুচ্ছেদত ফলৰ সোৱাদ আছিল, টেঙা সোৱাদ।"
     }
   },
   {
     "id": "drawing-inferences-037",
     "q": {
       "en": "Passage: The team had strong players, but it lost the match.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The team had strong players, but it lost the match.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: দলটোত শক্তিশালী খেলুৱৈ আছিল, কিন্তু খেলত হাৰিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The team had no players",
-        "as": "The team had no players"
-      },
-      {
-        "en": "The match was not held",
-        "as": "The match was not held"
-      },
-      {
-        "en": "The team won",
-        "as": "The team won"
-      },
-      {
         "en": "Strong players alone do not guarantee a win",
-        "as": "Strong players alone do not guarantee a win"
+        "as": "কেৱল শক্তিশালী খেলুৱৈ থাকিলেই জয় নিশ্চিত নহয়"
+      },
+      {
+        "en": "The team had no players",
+        "as": "দলটোত কোনো খেলুৱৈ নাছিল"
+      },
+      {
+        "en": "The team won the match",
+        "as": "দলটোৱে খেলত জিকিছিল"
+      },
+      {
+        "en": "The players were not strong",
+        "as": "খেলুৱৈসকল শক্তিশালী নাছিল"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Losing with strong players shows team-work matters too.",
-      "as": "শক্তিশালী খেলুৱৈ থকাৰ পিছতো হৰাই দলগত কামো গুৰুত্বপূৰ্ণ বুলি দেখুৱায়।"
+      "en": "Individual strength does not decide a team game, so a strong side can still lose. The no-players and not-strong options contradict the passage, and it states plainly that the team lost.",
+      "as": "ব্যক্তিগত শক্তিৰে দলগত খেল নিৰ্ণয় নহয়, সেয়ে শক্তিশালী দলো হাৰিব পাৰে। খেলুৱৈ নথকা আৰু শক্তিশালী নোহোৱাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু দলে হাৰিছে বুলি স্পষ্ট।"
     }
   },
   {
     "id": "drawing-inferences-038",
     "q": {
       "en": "Passage: The shop was new, but it had many customers.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The shop was new, but it had many customers.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: দোকানখন নতুন আছিল, কিন্তু তাত বহু গ্ৰাহক আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The shop was closed",
-        "as": "The shop was closed"
-      },
-      {
-        "en": "The shop had no goods",
-        "as": "The shop had no goods"
-      },
-      {
-        "en": "The shop was old",
-        "as": "The shop was old"
+        "en": "The shop was very old",
+        "as": "দোকানখন অতি পুৰণি আছিল"
       },
       {
         "en": "A new shop can still attract many customers",
-        "as": "A new shop can still attract many customers"
+        "as": "নতুন দোকানো বহু গ্ৰাহক আকৰ্ষণ কৰিব পাৰে"
+      },
+      {
+        "en": "The shop had no customers",
+        "as": "দোকানত কোনো গ্ৰাহক নাছিল"
+      },
+      {
+        "en": "The customers were the owners",
+        "as": "গ্ৰাহকসকল মালিক আছিল"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "A new shop with many customers shows quality attracts.",
-      "as": "নতুন দোকান আৰু বহু গ্ৰাহকে গুণে আকৰ্ষণ কৰে বুলি দেখুৱায়।"
+      "en": "Being new and being popular are not opposites, so the two facts simply sit together. The no-customer and very-old options contradict the passage, and nothing suggests the crowd was the staff.",
+      "as": "নতুন হোৱা আৰু জনপ্ৰিয় হোৱা পৰস্পৰ বিৰোধী নহয়, সেয়ে দুয়োটা তথ্য একেলগে থাকে। গ্ৰাহক নথকা আৰু অতি পুৰণি দোকানৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু ভিৰ মালিকসকল আছিল বুলি একো নাই।"
     }
   },
   {
     "id": "drawing-inferences-039",
     "q": {
       "en": "Passage: The mountain was high, but the climbers reached the top quickly.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The mountain was high, but the climbers reached the top quickly.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: পৰ্বতটো ওখ আছিল, কিন্তু আৰোহীসকলে সোনকালে শিখৰত উপনীত হ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The mountain was closed",
-        "as": "The mountain was closed"
+        "en": "The climbers turned back",
+        "as": "আৰোহীসকলে ঘূৰি আহিছিল"
       },
       {
         "en": "The mountain was low",
-        "as": "The mountain was low"
+        "as": "পৰ্বতটো চাপৰ আছিল"
       },
       {
         "en": "The climbers were well trained",
-        "as": "The climbers were well trained"
+        "as": "আৰোহীসকল ভালদৰে প্ৰশিক্ষিত আছিল"
       },
       {
-        "en": "The climbers stopped halfway",
-        "as": "The climbers stopped halfway"
+        "en": "The climb took many weeks",
+        "as": "আৰোহণ কৰিবলৈ বহু সপ্তাহ লাগিছিল"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A quick climb of a high mountain points to good training.",
-      "as": "ওখ পৰ্বত দ্ৰুত আৰোহণে ভাল প্ৰশিক্ষণ সূচায়।"
+      "en": "Height normally costs time, so a quick ascent by a trained party is the natural explanation. The low-mountain and turned-back options contradict the passage, and it says the climb was quick, not that it took weeks.",
+      "as": "উচ্চতাই সাধাৰণতে সময় খায়, সেয়ে প্ৰশিক্ষিত দলে সোনকালে উঠাটোৱেই স্বাভাৱিক ব্যাখ্যা। চাপৰ পৰ্বত আৰু ঘূৰি অহাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু আৰোহণ সোনকালে হৈছিল, সপ্তাহ লগা নাই।"
     }
   },
   {
     "id": "drawing-inferences-040",
     "q": {
       "en": "Passage: The cake was small, but it was enough for all the guests.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The cake was small, but it was enough for all the guests.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: কেকটো সৰু আছিল, কিন্তু সকলো অতিথিৰ বাবে যথেষ্ট আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The cake was not eaten",
-        "as": "The cake was not eaten"
+        "en": "The cake was very large",
+        "as": "কেকটো অতি ডাঙৰ আছিল"
       },
       {
-        "en": "Each guest received only a small piece",
-        "as": "Each guest received only a small piece"
+        "en": "Some guests got no cake",
+        "as": "কিছু অতিথিয়ে কেক নাপালে"
       },
       {
         "en": "There were no guests",
-        "as": "There were no guests"
+        "as": "কোনো অতিথি নাছিল"
       },
       {
-        "en": "The cake was large",
-        "as": "The cake was large"
+        "en": "Each guest received only a small piece",
+        "as": "প্ৰতিজন অতিথিয়ে মাত্ৰ সৰু টুকুৰা পালে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "A small cake shared among all means small portions.",
-      "as": "সৰু কেক সকলোৰে মাজত ভগোৱা মানে সৰু অংশ।"
+      "en": "A small cake that still serves everyone means the helpings were tiny. The very-large and no-cake options contradict the passage, and it says the guests were there and were served.",
+      "as": "সৰু কেক সকলোৰে বাবে যথেষ্ট হ'লে বুঝা যায়, ভগাই দিয়া অংশবোৰ অতি সৰু আছিল। অতি ডাঙৰ আৰু কেক নোপোৱাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু অতিথি আছিল আৰু তেওঁলোকে পাইছিল।"
     }
   },
   {
     "id": "drawing-inferences-041",
     "q": {
       "en": "Passage: The shop opened at 9 a.m., but by 9:15 the shelves were empty.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The shop opened at 9 a.m., but by 9:15 the shelves were empty.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: দোকানখন ৰাতিপুৱা 9 বজাত খুলিছিল, কিন্তু 9:15 বজাত তাকবোৰ খালী হৈ গ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The shop had no shelves",
-        "as": "The shop had no shelves"
-      },
-      {
         "en": "Goods were sold very quickly",
-        "as": "Goods were sold very quickly"
+        "as": "সামগ্ৰী অতি সোনকালে বিক্ৰী হৈ গ'ল"
       },
       {
-        "en": "The shop was closed",
-        "as": "The shop was closed"
+        "en": "The shop closed at 9:15",
+        "as": "9:15 বজাত দোকান বন্ধ হ'ল"
       },
       {
-        "en": "There were no customers",
-        "as": "There were no customers"
+        "en": "The shop never opened",
+        "as": "দোকানখন কেতিয়াও নোখোলিলে"
+      },
+      {
+        "en": "The shelves were never filled",
+        "as": "তাকবোৰ কেতিয়াও ভৰা নাছিল"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Empty shelves soon after opening suggest fast sales.",
-      "as": "মুকলিৰ লগে লগে ৰিক্ত তাকে দ্ৰুত বিক্ৰী সূচায়।"
+      "en": "Fifteen minutes is too short for anything but a rush of buying, so the stock moved fast. The never-opened and closed-at-9:15 options contradict the passage, and empty shelves after opening imply they had been filled.",
+      "as": "পোন্ধৰ মিনিটত কেৱল হুৰমুৰীয়া কিনাকিনিয়েহে সম্ভৱ, সেয়ে সামগ্ৰী দ্ৰুত গুচি গ'ল। নোখোলা আৰু 9:15 বজাত বন্ধৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু খোলাৰ পিছত তাক খালী হোৱাৰ অৰ্থ তাক ভৰা আছিল।"
     }
   },
   {
     "id": "drawing-inferences-042",
     "q": {
       "en": "Passage: The garden was full of flowers, yet no fragrance could be felt.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The garden was full of flowers, yet no fragrance could be felt.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: বাগান ফুলেৰে ভৰা আছিল, তথাপি কোনো সুগন্ধি অনুভৱ কৰা নগ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The garden was closed",
-        "as": "The garden was closed"
+        "en": "The flowers had a very strong scent",
+        "as": "ফুলবোৰৰ সুগন্ধি অতি তীব্ৰ আছিল"
       },
       {
         "en": "The flowers may have had little scent",
-        "as": "The flowers may have had little scent"
+        "as": "ফুলবোৰৰ সুগন্ধি কম থাকিব পাৰে"
       },
       {
-        "en": "There were no flowers",
-        "as": "There were no flowers"
+        "en": "The flowers were made of plastic",
+        "as": "ফুলবোৰ প্লাষ্টিকৰ আছিল"
       },
       {
-        "en": "The flowers were artificial",
-        "as": "The flowers were artificial"
+        "en": "The garden had no flowers",
+        "as": "বাগানত ফুল নাছিল"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Flowers without fragrance suggest they had little scent.",
-      "as": "সুগন্ধি নথকা ফুলে কম গোন্ধ সূচায়।"
+      "en": "Many flowers carry little or no scent, so plenty of bloom with nothing to smell is normal. The plastic and no-flower options add facts the passage does not give, and a strong scent would have been felt.",
+      "as": "বহু ফুলৰ সুগন্ধি কম বা নাই, সেয়ে ফুল বেছি হোৱাৰ পিছতো গোন্ধ নোপোৱাটো স্বাভাৱিক। প্লাষ্টিক আৰু ফুল নথকাৰ বিকল্পই নথকা কথা যোগ কৰে, আৰু তীব্ৰ সুগন্ধি হ'লে অনুভৱ হ'লহেঁতেন।"
     }
   },
   {
     "id": "drawing-inferences-043",
     "q": {
       "en": "Passage: The road was wet, but the sky was clear and bright.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The road was wet, but the sky was clear and bright.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: পথ তিতি আছিল, কিন্তু আকাশ পৰিষ্কাৰ আৰু উজ্জ্বল আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
+        "en": "The sky was full of clouds",
+        "as": "আকাশ ডাৱৰেৰে ভৰা আছিল"
+      },
+      {
+        "en": "It was raining heavily",
+        "as": "বৰ বৰষুণ দি আছিল"
+      },
+      {
         "en": "The road was wet for a reason other than rain",
-        "as": "The road was wet for a reason other than rain"
-      },
-      {
-        "en": "It was raining",
-        "as": "It was raining"
-      },
-      {
-        "en": "It was night",
-        "as": "It was night"
+        "as": "বৰষুণৰ বাহিৰে আন কাৰণত পথ তিতি আছিল"
       },
       {
         "en": "The road was dry",
-        "as": "The road was dry"
+        "as": "পথ শুকান আছিল"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "A clear sky with a wet road rules out rain.",
-      "as": "পৰিষ্কাৰ আকাশ আৰু তিতা পথে বৰষুণক অস্বীকাৰ কৰে।"
+      "en": "With a clear sky, rain is not the explanation, so a water tanker, a pipe leak or washing explains the wet surface. The raining and dry-road options contradict the passage, and it says the sky was clear.",
+      "as": "আকাশ পৰিষ্কাৰ থকাত বৰষুণ কাৰণ নহয়, সেয়ে পানীৰ টেংকাৰ, পাইপৰ পৰা ওলোৱা পানী বা ধুই পেলোৱাই পথ তিতা কৰিছিল। বৰষুণ আৰু শুকান পথৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু আকাশ পৰিষ্কাৰ আছিল বুলি কোৱা আছে।"
     }
   },
   {
     "id": "drawing-inferences-044",
     "q": {
       "en": "Passage: The team won the match, but the players looked unhappy.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The team won the match, but the players looked unhappy.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: দলটোৱে খেলত জিকিল, কিন্তু খেলুৱৈসকল অসন্তুষ্ট যেন লাগিছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The players did not play",
-        "as": "The players did not play"
+        "en": "The match was not played",
+        "as": "খেলখন খেলা হোৱা নাছিল"
       },
       {
-        "en": "The team lost",
-        "as": "The team lost"
+        "en": "The players were celebrating",
+        "as": "খেলুৱৈসকলে উদযাপন কৰি আছিল"
       },
       {
-        "en": "The match was cancelled",
-        "as": "The match was cancelled"
+        "en": "The team lost the match",
+        "as": "দলটোৱে খেলত হাৰিছিল"
       },
       {
         "en": "The players may have been unhappy about something else",
-        "as": "The players may have been unhappy about something else"
+        "as": "খেলুৱৈসকল আন কিবা এটাৰ বাবে অসন্তুষ্ট আছিল"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "A win with unhappy players suggests another cause.",
-      "as": "জয়ী দল আৰু অসন্তুষ্ট খেলুৱৈয়ে আন কাৰণ সূচায়।"
+      "en": "A win and a gloomy mood can coexist when the worry lies elsewhere, such as an injury or a poor personal performance. The lost-match and no-match options contradict the passage, and unhappy faces are not a celebration.",
+      "as": "জয় আৰু মন মাৰ যোৰ মিলিব পাৰে, যদি চিন্তা আন ক'ৰবাত থাকে, যেনে আঘাত বা নিজৰ দুৰ্বল প্ৰদৰ্শন। হাৰ আৰু খেল নোহোৱাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু অসন্তুষ্ট মুখ উদযাপন নহয়।"
     }
   },
   {
     "id": "drawing-inferences-045",
     "q": {
       "en": "Passage: The temple was crowded, but no priest was seen.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The temple was crowded, but no priest was seen.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: মন্দিৰত ভিৰ আছিল, কিন্তু কোনো পুৰোহিত নেদেখিলে।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "There were no visitors",
-        "as": "There were no visitors"
+        "en": "The priest may have been away",
+        "as": "পুৰোহিতজনা বাহিৰত থাকিব পাৰে"
+      },
+      {
+        "en": "The priest was in the crowd",
+        "as": "পুৰোহিতজন ভিৰৰ মাজত আছিল"
       },
       {
         "en": "The temple was closed",
-        "as": "The temple was closed"
+        "as": "মন্দিৰখন বন্ধ আছিল"
       },
       {
-        "en": "The priest may have been away",
-        "as": "The priest may have been away"
-      },
-      {
-        "en": "The temple had no idol",
-        "as": "The temple had no idol"
+        "en": "The temple was empty",
+        "as": "মন্দিৰখন খালী আছিল"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Crowds without the priest suggest he was absent.",
-      "as": "ভিৰ আৰু পুৰোহিত নথকাই তেওঁ অনুপস্থিত বুলি সূচায়।"
+      "en": "Devotees present with no priest in sight suggests he was elsewhere at that moment. The empty and closed options contradict the crowd, and the passage says no priest was seen, so placing him in the crowd goes beyond the facts.",
+      "as": "ভক্তসকল উপস্থিত থাকি পুৰোহিত নেদেখাটোৱে তেওঁ সেই সময়ত আন ক'ৰবাত আছিল বুলি দেখুৱায়। খালী আৰু বন্ধৰ বিকল্প ভিৰৰ বিৰোধী, আৰু পুৰোহিত নেদেখিলে বুলি কোৱাত ভিৰৰ মাজত থকা বুলি কোৱা অনুচ্ছেদৰ বাহিৰৰ কথা।"
     }
   },
   {
     "id": "drawing-inferences-046",
     "q": {
       "en": "Passage: The fruit basket was full, but all the fruits were sour.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The fruit basket was full, but all the fruits were sour.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ফলৰ টোপোলাটো ভৰা আছিল, কিন্তু সকলো ফল টেঙা আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The fruits were sweet",
-        "as": "The fruits were sweet"
-      },
-      {
-        "en": "The basket was empty",
-        "as": "The basket was empty"
+        "en": "The fruits were very sweet",
+        "as": "ফলবোৰ অতি মিঠা আছিল"
       },
       {
         "en": "The fruits were not yet ripe",
-        "as": "The fruits were not yet ripe"
+        "as": "ফলবোৰ এতিয়াও পকা নাছিল"
       },
       {
-        "en": "The fruits were rotten",
-        "as": "The fruits were rotten"
+        "en": "The basket was empty",
+        "as": "টোপোলাটো খালী আছিল"
+      },
+      {
+        "en": "There were no fruits in the basket",
+        "as": "টোপোলাত কোনো ফল নাছিল"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Sour fruit usually means unripe fruit.",
-      "as": "টেঙা ফলে সাধাৰণতে কেঁচা ফল সূচায়।"
+      "en": "Sourness is the usual sign of fruit that has not ripened, so a full basket of sour fruit points to unripe produce. The empty-basket and no-fruit options contradict the passage, and the fruits were clearly not sweet.",
+      "as": "টেঙা সোৱাদ সাধাৰণতে অপক্ক ফলৰ লক্ষণ, সেয়ে টেঙা ফলৰে ভৰা টোপোলাই অপক্ক ফল দেখুৱায়। খালী টোপোলা আৰু ফল নথকাৰ বিকল্প অনুচ্ছেদৰ বিৰোধী, আৰু ফলবোৰ মিঠা আছিলেই নহয়।"
     }
   },
   {
     "id": "drawing-inferences-047",
     "q": {
       "en": "Passage: The letter had no stamp, yet it reached the destination.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The letter had no stamp, yet it reached the destination.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: চিঠিখনত ষ্টাম্প নাছিল, তথাপি গন্তব্যস্থানত গৈ পালেগৈ।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "There was no address",
-        "as": "There was no address"
+        "en": "The letter was never posted",
+        "as": "চিঠিখন কেতিয়াও ডাকত দিয়া হোৱা নাছিল"
+      },
+      {
+        "en": "The letter was returned to the sender",
+        "as": "চিঠিখন প্ৰেৰকৰ ওচৰলৈ ঘূৰি আহিছিল"
       },
       {
         "en": "Someone paid the postage on delivery",
-        "as": "Someone paid the postage on delivery"
+        "as": "কোনোবাই ডেলিভাৰীৰ সময়ত ডাক মাচুল দিছিল"
       },
       {
-        "en": "The letter was returned",
-        "as": "The letter was returned"
-      },
-      {
-        "en": "The letter was not sent",
-        "as": "The letter was not sent"
+        "en": "The stamp fell off",
+        "as": "ষ্টাম্পটো সোল খাই পৰিছিল"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "A delivered unstamped letter means postage was paid another way.",
-      "as": "মোহৰ নথকা চিঠি পালে মানে আন উপায়ে ডাক মাচুল দিয়া হৈছে।"
+      "en": "An unstamped letter still travels if the charge is collected at the other end, which is why it arrived. The never-posted and returned-to-sender options contradict the delivery, and a fallen stamp would leave a mark the passage does not mention.",
+      "as": "ষ্টাম্প নথকা চিঠিও যায়, যদি মাচুল গন্তব্যস্থানত লোৱা হয়, সেয়ে ই গৈ পালেগৈ। ডাকত নিদিয়া আৰু ঘূৰি অহাৰ বিকল্প ডেলিভাৰীৰ বিৰোধী, আৰু ষ্টাম্প সোল খাই পৰিলে এৰি যোৱা চিন থাকিলহেঁতেন, যি অনুচ্ছেদত নাই।"
     }
   },
   {
     "id": "drawing-inferences-048",
     "q": {
       "en": "Passage: The pond was full in summer, but dry in winter.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The pond was full in summer, but dry in winter.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: গ্ৰীষ্মত পুখুৰীটো ভৰা আছিল, কিন্তু শীতত শুকান হৈ গ'ল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "The water level changed with the season",
-        "as": "The water level changed with the season"
-      },
-      {
         "en": "The pond was always full",
-        "as": "The pond was always full"
-      },
-      {
-        "en": "The pond had no water in summer",
-        "as": "The pond had no water in summer"
+        "as": "পুখুৰীটো সদায় ভৰা আছিল"
       },
       {
         "en": "The pond was always dry",
-        "as": "The pond was always dry"
+        "as": "পুখুৰীটো সদায় শুকান আছিল"
+      },
+      {
+        "en": "The pond was filled with sand",
+        "as": "পুখুৰীটো বালিৰে ভৰি আছিল"
+      },
+      {
+        "en": "The water level changed with the season",
+        "as": "ঋতু অনুসৰি পানীৰ স্তৰ সলনি হৈছিল"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Full in summer and dry in winter shows seasonal change.",
-      "as": "গ্ৰীষ্মত ভৰা আৰু শীতত শুকানই ঋতুভিত্তিক সলনি সূচায়।"
+      "en": "Full in one season and dry in another is a seasonal swing in the water level. The always-full and always-dry options contradict one of the two observations, and nothing in the passage mentions sand.",
+      "as": "এক ঋতুত ভৰা আৰু আন ঋতুত শুকান হোৱাটো ঋতু অনুসৰি পানীৰ স্তৰ সলনি হোৱাৰ লক্ষণ। সদায় ভৰা আৰু সদায় শুকানৰ বিকল্পই দুটা পৰ্যবেক্ষণৰ এটাৰ সৈতে নিমিলে, আৰু বালিৰ কথা অনুচ্ছেদত নাই।"
     }
   },
   {
     "id": "drawing-inferences-049",
     "q": {
       "en": "Passage: The clock struck twelve, but it was bright daylight.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The clock struck twelve, but it was bright daylight.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: ঘড়ীত বাৰ বাজিল, কিন্তু দিনৰ পোহৰ উজ্জ্বল আছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "It was midnight",
-        "as": "It was midnight"
+        "en": "The clock may have been wrong",
+        "as": "ঘড়ীটো ভুল হ'ব পাৰে"
       },
       {
-        "en": "The clock may have been wrong",
-        "as": "The clock may have been wrong"
+        "en": "It was midnight",
+        "as": "মাজনিশা আছিল"
       },
       {
         "en": "The sun had set",
-        "as": "The sun had set"
+        "as": "সূৰ্য অস্ত গৈছিল"
       },
       {
-        "en": "The clock was correct",
-        "as": "The clock was correct"
+        "en": "The clock had stopped years ago",
+        "as": "ঘড়ীটো বছৰৰ আগতে বন্ধ হৈ গৈছিল"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Bright daylight at twelve suggests the clock was wrong.",
-      "as": "দিনৰ 12 বজাত উজ্জ্বল পোহৰে ঘড়ী ভুল সূচায়।"
+      "en": "Bright daylight and a twelve o'clock strike fit only noon, so a clock that strikes twelve at another hour is simply wrong. The midnight and sunset options contradict the daylight, and a clock stopped years ago would not strike at all.",
+      "as": "উজ্জ্বল দিনৰ পোহৰ আৰু বাৰ বজাৰ সৈতে মিলে মাত্ৰ দুপৰীয়াৰ, সেয়ে আন সময়ত বাৰ বজোৱা ঘড়ী ভুল। মাজনিশা আৰু সূৰ্যাস্তৰ বিকল্প পোহৰৰ বিৰোধী, আৰু বছৰৰ আগতে বন্ধ হোৱা ঘড়ীয়ে বাজেই নিদিয়ে।"
     }
   },
   {
     "id": "drawing-inferences-050",
     "q": {
       "en": "Passage: The dog barked loudly, but no stranger was at the gate.\nWhich inference follows?",
-      "as": "অনুচ্ছেদ: The dog barked loudly, but no stranger was at the gate.\nকোনটো সিদ্ধান্ত ওলায়?"
+      "as": "অনুচ্ছেদ: কুকুৰটোৱে জোৰে ভুকিল, কিন্তু দুৱাৰমুখত কোনো অচিনাকি মানুহ নাছিল।\nকোনটো সিদ্ধান্ত ওলায়?"
     },
     "options": [
       {
-        "en": "There was a stranger",
-        "as": "There was a stranger"
+        "en": "The dog had no voice",
+        "as": "কুকুৰটোৰ মাত নাছিল"
       },
       {
         "en": "The dog may have barked at something else",
-        "as": "The dog may have barked at something else"
-      },
-      {
-        "en": "The gate was open",
-        "as": "The gate was open"
+        "as": "কুকুৰটোৱে আন কিবা এটালৈ ভুকি থাকিব পাৰে"
       },
       {
         "en": "The dog was silent",
-        "as": "The dog was silent"
+        "as": "কুকুৰটো নীৰৱ আছিল"
+      },
+      {
+        "en": "A stranger was at the gate",
+        "as": "দুৱাৰমুখত অচিনাকি মানুহ আছিল"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Barking without a stranger suggests another trigger.",
-      "as": "অপৰিচিত নোহোৱাকৈ ভুকুৱাই আন কাৰণ সূচায়।"
+      "en": "Dogs bark at sounds, animals and familiar passers-by as well as strangers, so the barking needs another explanation here. The silent and no-voice options contradict the barking, and the passage says the gate was clear.",
+      "as": "কুকুৰে শব্দ, জীৱ-জন্তু আৰু চিনাকি লোৱা মানুহলৈকো ভুকে, অচিনাকি মানুহলৈয়েই নহয়, সেয়ে ইয়াত ভুকনিৰ আন ব্যাখ্যা লাগে। নীৰৱ আৰু মাত নথকাৰ বিকল্প ভুকনিৰ বিৰোধী, আৰু দুৱাৰমুখ খালী আছিল বুলি কোৱা আছে।"
     }
   }
 ]

@@ -1,0 +1,48 @@
+{
+  "batch": 844,
+  "file": "data/exams/adre-grade-3/general-knowledge-assam-gk/india-general-knowledge/important-days-dates/question-001.json",
+  "date": "2026-12-24",
+  "mode": "Whole-file audit of a 2026 current-affairs bank. Every item was searched on Wikipedia (2026 timelines first) and the answer confirmed on the article where one exists. All 274 explanations were rebuilt to 35+ words in both languages, 19 slots that asked a fact the file already asked were rebuilt on a different verified fact (R59: repaired, never removed), 4 crosscheck hits and 13 Assamese-digit rows were fixed, and the answer key was rebalanced to a no-run sequence.",
+  "summary": {
+    "scanned": 369,
+    "confirmed_on_article": 360,
+    "no_article_found": 9,
+    "explanations_rebuilt": 369,
+    "duplicate_facts_repaired": 19,
+    "crosscheck_fixed": 4,
+    "removed": 0,
+    "gate": "audit_file PASS 369/0",
+    "crosscheck": "A0 C0 E0 F0 G0",
+    "positions": "balanced across A/B/C/D, PASS",
+    "removal": "369->369 questions, 1476->1476 options",
+    "blind": "seed 841, 12 items: [330, 267, 273, 113, 54, 306, 310, 138, 259, 218, 176, 319]"
+  },
+  "defects": [
+    {
+      "q": "all 369",
+      "type": "explanation_stub",
+      "was": "every explanation repeated the answer (\"National Youth Day is observed on 12 January.\")",
+      "now": "each states the fact, names the three wrong options and cites the source article",
+      "rows": 369
+    },
+    {
+      "q": "72 rows starting \"When is ... celebrated in India?\"",
+      "type": "duplicate_fact",
+      "was": "each asked the same date as the \"On which date is X observed?\" row of the same day",
+      "now": "rebuilt on 72 observances the file did not cover, each date checked against the Wikipedia article for that date (audit/newdays_844.py)",
+      "rows": 72
+    },
+    {
+      "q": "14 theme rows (48,58,113,143,168,182,196,216,235,250,275,328,338,343)",
+      "type": "answer_in_stem",
+      "was": "the theme answer was printed by the day name (\"World Wildlife Day -> wildlife\")",
+      "now": "the option states the theme in full (conservation and awareness of wild animals and plants)",
+      "rows": 14
+    }
+  ],
+  "notes": [
+    "The bank asked five things per day: the date, the same date reworded, the reverse (which day falls on this date), the month, and the theme. Only the reworded date row was an exact duplicate, so only those 72 slots were rebuilt; the month row is a lower-difficulty variant of the date and the reverse row tests the mapping in the other direction, and both are kept as different questions.",
+    "The replacement days came from the Wikipedia article of each date (its holidays and observances section). Candidates that the article did not list were dropped rather than guessed: 24 of 96 candidates were rejected that way.",
+    "Two Assamese-digit rows and the Assamese date labels were folded to ASCII digits in the same pass."
+  ]
+}

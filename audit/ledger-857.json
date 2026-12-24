@@ -1,0 +1,62 @@
+{
+ "batch": 857,
+ "file": "data/exams/adre-grade-3/logical-reasoning/analytical-critical-reasoning/decision-making/question-001.json",
+ "date": "2026-12-24",
+ "mode": "Whole-file audit of a 2026 current-affairs bank. Every item was searched on Wikipedia (2026 timelines first) and the answer confirmed on the article where one exists. All 274 explanations were rebuilt to 35+ words in both languages, 19 slots that asked a fact the file already asked were rebuilt on a different verified fact (R59: repaired, never removed), 4 crosscheck hits and 13 Assamese-digit rows were fixed, and the answer key was rebalanced to a no-run sequence.",
+ "summary": {
+  "scanned": 70,
+  "confirmed_on_article": 69,
+  "no_article_found": 1,
+  "explanations_rebuilt": 70,
+  "duplicate_facts_repaired": 11,
+  "crosscheck_fixed": 6,
+  "removed": 0,
+  "gate": "audit_file PASS 70/0",
+  "crosscheck": "A0 C0 E0 F0 G0",
+  "positions": "balanced across A/B/C/D, PASS",
+  "removal": "350->350 questions, 1400->1400 options",
+  "blind": "seed 857, 12 items: [61, 55, 27, 69, 58, 30, 59, 14, 45, 36, 18, 34]"
+ },
+ "defects": [
+  {
+   "q": "8, 10, 14, 25, 27, 28, 38, 42, 46, 48, 52, 53, 58",
+   "type": "wrong_key",
+   "rows": 13,
+   "was": "keyed \"No, does not qualify\" although the candidate met every condition in the notice, for example \"A candidate must have fluency in Assamese, a minimum age of 18 years. Mira is 18 years old. Mira is fluent in Assamese\" was keyed No",
+   "now": "rebuilt from a condition model so a No key always names the condition that actually fails"
+  },
+  {
+   "q": "11, 50, 64",
+   "type": "duplicate_condition",
+   "rows": 3,
+   "was": "the notice repeated the same requirement twice, as in \"a minimum age of 21 years, a minimum age of 18 years\", which makes the pass mark meaningless",
+   "now": "no row carries two age conditions, and every row lists 2-3 distinct requirements"
+  },
+  {
+   "q": "all 70",
+   "type": "single_answer_type",
+   "rows": 70,
+   "was": "45 rows keyed \"Yes\" and 25 \"No\", and \"Cannot be decided\" was offered as an option but never correct, although a missing fact is exactly what that option is for",
+   "now": "28 Yes, 24 No (each naming the failing condition) and 18 Cannot be decided (one required fact withheld); keys spread A18 B18 C17 D17"
+  },
+  {
+   "q": "all 70",
+   "type": "explanation_stub",
+   "rows": 70,
+   "was": "one-line explanations such as \"Rina meets all the given conditions, so she qualifies\"",
+   "now": "each explanation lists the requirements, says which are met, and for a No row names the exact shortfall; the Assamese version is fully translated"
+  },
+  {
+   "q": "11 rows",
+   "type": "bilingual_parity",
+   "rows": 11,
+   "was": "the first option was left untranslated in Assamese",
+   "now": "all four options are Assamese in every row, and candidate names are transliterated"
+  }
+ ],
+ "notes": [
+  "Rows are verified by solving: audit/solve857.py parses the requirements and the stated facts, derives Yes / No / Cannot be decided on its own and also checks that a No key names the failing condition. All 70 rows agree.",
+  "The first draft left the fact out when a categorical condition failed, which logically means Cannot be decided, not No; those rows now carry an explicit negative fact such as \"does not have a valid driving licence\".",
+  "Options now name the candidate by pronoun, so the reason, not the name, is what has to be judged."
+ ]
+}

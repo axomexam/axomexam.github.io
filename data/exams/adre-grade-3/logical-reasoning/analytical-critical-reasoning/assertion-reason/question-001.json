@@ -3,42 +3,46 @@
     "id": "assertion-reason-001",
     "q": {
       "en": "Assertion (A): Water boils at 100 degrees Celsius at sea level.\nReason (R): Boiling point depends on atmospheric pressure.",
-      "as": "দাবী (A): Water boils at 100 degrees Celsius at sea level.\nকাৰণ (R): Boiling point depends on atmospheric pressure."
+      "as": "দাবী (A): পানী সমুদ্ৰপৃষ্ঠত 100 ডিগ্ৰী চেলছিয়াছত উতলে।\nকাৰণ (R): উতলাংক বায়ুমণ্ডলীয় চাপৰ ওপৰত নিৰ্ভৰ কৰে।"
     },
     "options": [
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "The dependence of boiling point on pressure is exactly why water boils at 100 degrees at sea level.",
-      "as": "উতলাংক চাপৰ ওপৰত নিৰ্ভৰশীলতাৰ বাবেই সাগৰ পৃষ্ঠত পানী 100 ডিগ্ৰীত উতলে।"
+      "en": "At sea level the air presses down with one atmosphere and water turns to vapour at 100 degrees; on a mountain the thinner air lets it boil below that, which shows the pressure link. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "সমুদ্ৰপৃষ্ঠত বায়ুৱে এটা বায়ুমণ্ডলীয় চাপ দিয়ে আৰু পানী 100 ডিগ্ৰীত বাষ্প হয়; পাহাৰত পাতল বায়ুৰ বাবে ইয়াৰ তলতে উতলে, যি চাপৰ সম্পৰ্ক প্ৰমাণ কৰে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-002",
     "q": {
       "en": "Assertion (A): The sun rises in the east.\nReason (R): The earth rotates from west to east.",
-      "as": "দাবী (A): The sun rises in the east.\nকাৰণ (R): The earth rotates from west to east."
+      "as": "দাবী (A): সূৰ্য পূৱ দিশত উদয় হয়।\nকাৰণ (R): পৃথিৱী পশ্চিমৰ পৰা পূৱলৈ ঘূৰে।"
     },
     "options": [
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
         "en": "A is false but R is true",
@@ -47,59 +51,51 @@
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
-      },
-      {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "West-to-east rotation makes the sun appear to rise in the east.",
-      "as": "পশ্চিমৰ পৰা পূৱলৈ ঘূৰণৰ বাবে সূৰ্য পূৱত উদয় হয়।"
+      "en": "The earth spins west to east once a day, so the eastern horizon turns into the sunlight first and the sun appears to come up there. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "পৃথিৱীয়ে দিনে এবাৰ পশ্চিমৰ পৰা পূৱলৈ ঘূৰে, সেয়ে পূৱ দিগন্তই প্ৰথমে সূৰ্যৰ পোহৰত পৰে আৰু সূৰ্য তাতেই উদয় হোৱা যেন লাগে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-003",
     "q": {
       "en": "Assertion (A): Iron rusts in moist air.\nReason (R): Rusting is oxidation in the presence of moisture.",
-      "as": "দাবী (A): Iron rusts in moist air.\nকাৰণ (R): Rusting is oxidation in the presence of moisture."
+      "as": "দাবী (A): লোহা সিক্ত বায়ুত মামৰে ধৰে।\nকাৰণ (R): মামৰ হ'ল সিক্ততাৰ উপস্থিতিত হোৱা জাৰণ।"
     },
     "options": [
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Oxidation with moisture is exactly the process of rusting.",
-      "as": "জলীয় বাষ্পৰ সৈতে জাৰণেই মামৰে ধৰাৰ প্ৰক্ৰিয়া।"
+      "en": "Oxygen and water together attack the iron surface and form hydrated iron oxide, the reddish flaking layer called rust, so moisture is the enabling condition. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "অক্সিজেন আৰু পানীয়ে একেলগে লোৰ পৃষ্ঠত আক্ৰমণ কৰি জলযুক্ত লো-অক্সাইড সৃষ্টি কৰে, যি ৰঙচুৱা আৱৰণ মামৰ; সেয়ে সিক্ততাই ইয়াৰ কাৰণ। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-004",
     "q": {
-      "en": "Assertion (A): Ice floats on water.\nReason (R): Ice is less dense than water.",
-      "as": "দাবী (A): Ice floats on water.\nকাৰণ (R): Ice is less dense than water."
+      "en": "Assertion (A): Ice floats on water.\nReason (R): Ice is denser than water.",
+      "as": "দাবী (A): বৰফ পানীত উটে।\nকাৰণ (R): বৰফ পানীতকৈ ঘন।"
     },
     "options": [
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
@@ -111,28 +107,28 @@
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Lower density than water is the reason ice floats.",
-      "as": "পানীতকৈ কম ঘনত্বই বৰফ ভাহি থকাৰ কাৰণ।"
+      "en": "Water expands when it freezes, so a block of ice is lighter than the same volume of water and floats; the reason says the opposite of this, so it is false while the assertion holds. The assertion is true while the reason is false.",
+      "as": "পানী জমিলে প্ৰসাৰিত হয়, সেয়ে বৰফৰ টুকুৰা সমান আয়তনৰ পানীতকৈ পাতল আৰু উটে; কাৰণটোৱে ইয়াৰ বিপৰীত কথা কয়, সেয়ে কাৰণ অসঁচা কিন্তু দাবী সঁচা। দাবীটো সঁচা কিন্তু কাৰণটো অসঁচা।"
     }
   },
   {
     "id": "assertion-reason-005",
     "q": {
       "en": "Assertion (A): A lunar eclipse occurs when the earth comes between the sun and the moon.\nReason (R): The earth casts its shadow on the moon.",
-      "as": "দাবী (A): A lunar eclipse occurs when the earth comes between the sun and the moon.\nকাৰণ (R): The earth casts its shadow on the moon."
+      "as": "দাবী (A): সূৰ্য আৰু চন্দ্ৰৰ মাজত পৃথিৱী অহা সময়ত চন্দ্ৰগ্ৰহণ হয়।\nকাৰণ (R): পৃথিৱীয়ে চন্দ্ৰত নিজৰ ছাঁ পেলায়।"
     },
     "options": [
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "A is true but R is false",
@@ -141,79 +137,83 @@
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "The earth's shadow falling on the moon is exactly the eclipse.",
-      "as": "পৃথিৱীৰ ছাঁ চন্দ্ৰত পৰাটোৱেই গ্ৰহণ।"
+      "en": "With the earth in line between sun and moon, sunlight is blocked and the moon passes through the earth's shadow, which is exactly what makes it darken. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "সূৰ্য আৰু চন্দ্ৰৰ মাজত পৃথিৱী অহাত সূৰ্যৰ পোহৰ বাধা পায় আৰু চন্দ্ৰই পৃথিৱীৰ ছাঁৰ মাজেৰে যায়, ইয়েই চন্দ্ৰক আন্ধাৰ কৰে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-006",
     "q": {
-      "en": "Assertion (A): We see lightning before we hear thunder.\nReason (R): Light travels faster than sound.",
-      "as": "দাবী (A): We see lightning before we hear thunder.\nকাৰণ (R): Light travels faster than sound."
+      "en": "Assertion (A): We see lightning before we hear thunder.\nReason (R): Sound travels faster than light.",
+      "as": "দাবী (A): আমি বিজুলী চমকণি দেখি তাৰ পিছতহে বজ্ৰৰ শব্দ শুনো।\nকাৰণ (R): শব্দ পোহৰতকৈ দ্ৰুত গতি কৰে।"
     },
     "options": [
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Light's greater speed is why lightning is seen first.",
-      "as": "পোহৰৰ বেছি গতিয়েই বিজুলী আগতে দেখা কাৰণ।"
+      "en": "Light covers about three lakh kilometres a second against some 340 metres for sound, which is why the flash arrives first; the reason reverses the two speeds and is false. The assertion is true while the reason is false.",
+      "as": "পোহৰে ছেকেণ্ডত প্ৰায় তিনিলাখ কিলোমিটাৰ আৰু শব্দই প্ৰায় 340 মিটাৰ যায়, সেয়ে চমকণি আগে পায়; কাৰণটোৱে দুয়োৰে গতি ওলোটাই কয়, সেয়ে অসঁচা। দাবীটো সঁচা কিন্তু কাৰণটো অসঁচা।"
     }
   },
   {
     "id": "assertion-reason-007",
     "q": {
       "en": "Assertion (A): A rainbow is seen after rain.\nReason (R): Water droplets split sunlight into colours.",
-      "as": "দাবী (A): A rainbow is seen after rain.\nকাৰণ (R): Water droplets split sunlight into colours."
+      "as": "দাবী (A): বৰষুণৰ পিছত ৰামধেনু দেখা যায়।\nকাৰণ (R): পানীৰ টোপালে সূৰ্যৰ পোহৰক ৰঙত বিভক্ত কৰে।"
     },
     "options": [
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Droplets splitting sunlight is the cause of the rainbow.",
-      "as": "পানীৰ টোপালে সূৰ্যৰ পোহৰ ভাঙিয়েই ৰামধেনু হয়।"
+      "en": "Sunlight entering a raindrop bends, reflects inside and bends again, and since each colour bends by a different amount the drop throws a band of colours into the sky. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "বৰষুণৰ টোপালত প্ৰৱেশ কৰা সূৰ্যৰ পোহৰ বেঁকা হৈ ভিতৰত প্ৰতিফলিত হৈ পুনৰ বেঁকা হয়, আৰু প্ৰতিটো ৰং বেলেগ বেলেগ মাত্ৰাত বেঁকা হোৱাৰ বাবে আকাশত ৰঙৰ পট্টি দেখা যায়। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-008",
     "q": {
       "en": "Assertion (A): The sky appears blue.\nReason (R): Blue light is scattered more than other colours.",
-      "as": "দাবী (A): The sky appears blue.\nকাৰণ (R): Blue light is scattered more than other colours."
+      "as": "দাবী (A): আকাশ নীলা দেখা যায়।\nকাৰণ (R): নীলা পোহৰ আন ৰঙতকৈ অধিক বিচ্ছুৰিত হয়।"
     },
     "options": [
       {
@@ -221,29 +221,29 @@
         "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Greater scattering of blue light is why the sky looks blue.",
-      "as": "নীলা পোহৰৰ বেছি বিক্ষেপণেই আকাশ নীলা দেখা কাৰণ।"
+      "en": "Air molecules scatter short wavelengths far more strongly than long ones, so blue light is spread across the whole sky and reaches the eye from every direction. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "বায়ুৰ অণুৱে চুটি তৰংগদৈৰ্ঘ্য বহু বেছি বিচ্ছুৰিত কৰে, সেয়ে নীলা পোহৰ সমগ্ৰ আকাশত বিয়পি সকলো দিশৰ পৰা চকুত পৰে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-009",
     "q": {
       "en": "Assertion (A): A needle sinks in water but a ship floats.\nReason (R): A ship displaces a large volume of water.",
-      "as": "দাবী (A): A needle sinks in water but a ship floats.\nকাৰণ (R): A ship displaces a large volume of water."
+      "as": "দাবী (A): বেজী পানীত ডুবে কিন্তু জাহাজ উটে।\nকাৰণ (R): জাহাজে বহু পৰিমাণৰ পানী অপসাৰণ কৰে।"
     },
     "options": [
       {
@@ -265,21 +265,17 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Displacing more water gives more upthrust, so the ship floats.",
-      "as": "বেছি পানী অপসাৰণে বেছি ঊৰ্ধমুখী বল দিয়ে, গতিকে জাহাজ ভাহে।"
+      "en": "Steel is denser than water, so a solid needle sinks, but a hollow ship pushes aside a volume of water whose weight equals its own and therefore floats. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "ইস্পাত পানীতকৈ ঘন, সেয়ে গোটা বেজী ডুবে, কিন্তু ফোঁপোলা জাহাজে নিজৰ ওজনৰ সমান পানী আঁতৰাই দিয়াত উটে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-010",
     "q": {
       "en": "Assertion (A): Land breeze blows at night.\nReason (R): The land cools faster than the sea at night.",
-      "as": "দাবী (A): Land breeze blows at night.\nকাৰণ (R): The land cools faster than the sea at night."
+      "as": "দাবী (A): ৰাতি স্থল বায়ু বলে।\nকাৰণ (R): ৰাতি সাগৰতকৈ স্থল দ্ৰুত শীতল হয়।"
     },
     "options": [
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
@@ -291,51 +287,59 @@
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Faster cooling of land sets up the land breeze.",
-      "as": "মাটি সোনকালে ঠাণ্ডা হোৱাৰ বাবেই স্থল বতাহ বলে।"
+      "en": "After sunset the land loses heat quickly and the sea stays warm, so air over the land becomes denser and flows out towards the sea as the land breeze. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "সূৰ্য অস্ত যোৱাৰ পিছত স্থলে দ্ৰুত তাপ হেৰুৱায় আৰু সাগৰ উষ্ণ থাকে, সেয়ে স্থলৰ ওপৰৰ বায়ু ঘন হৈ সাগৰৰ ফালে বৈ যায়, তাকেই স্থল বায়ু বোলে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-011",
     "q": {
-      "en": "Assertion (A): Camels can live for days without water.\nReason (R): Camels store fat in their humps.",
-      "as": "দাবী (A): Camels can live for days without water.\nকাৰণ (R): Camels store fat in their humps."
+      "en": "Assertion (A): Camels can live for days without water.\nReason (R): Camels are used for transport in deserts.",
+      "as": "দাবী (A): উটে কেইবা দিন পানী নাখাই থাকিব পাৰে।\nকাৰণ (R): মৰুভূমিত পৰিবহনৰ বাবে উট ব্যৱহাৰ কৰা হয়।"
     },
     "options": [
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The hump stores fat, but the ability to go without water is due to other adaptations, so R does not explain A.",
-      "as": "কুঁজত চৰ্বি জমা হয়, কিন্তু পানী নোহোৱাকৈ থকাৰ ক্ষমতা আন অভিযোজনৰ বাবে, গতিকে R এ A ব্যাখ্যা নকৰে।"
+      "en": "A camel survives because its kidneys concentrate urine and it can lose a quarter of its body water safely, while the transport use is only a fact about people and does not cause that ability. Both statements are true, but the reason is a separate fact and does not produce the assertion. That makes 'Both are true but R does not explain A' the correct choice.",
+      "as": "উটে জীয়াই থাকে কাৰণ ইয়াৰ বৃক্কে প্ৰস্ৰাৱ ঘন কৰে আৰু শৰীৰৰ চাৰিভাগৰ এভাগ পানী নিৰাপদে হেৰুৱাব পাৰে; পৰিবহনত ব্যৱহাৰ মানুহৰ অভ্যাস, সেয়ে সি এই ক্ষমতাৰ কাৰণ নহয়। দুয়োটা উক্তি সঁচা, কিন্তু কাৰণটো এটা সুকীয়া তথ্য আৰু সি দাবীটোৰ সৃষ্টি নকৰে। সেয়ে 'দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-012",
     "q": {
-      "en": "Assertion (A): Deserts are hot during the day and cold at night.\nReason (R): Deserts have little vegetation.",
-      "as": "দাবী (A): Deserts are hot during the day and cold at night.\nকাৰণ (R): Deserts have little vegetation."
+      "en": "Assertion (A): Deserts are hot during the day and cold at night.\nReason (R): Deserts are found on many continents.",
+      "as": "দাবী (A): মৰুভূমি দিনত গৰম আৰু ৰাতি ঠাণ্ডা।\nকাৰণ (R): মৰুভূমি বহু মহাদেশত আছে।"
     },
     "options": [
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
@@ -345,147 +349,147 @@
         "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Both are true, but the day-night difference is due to dry air and sand, not vegetation.",
-      "as": "দুয়োটা সঁচা, কিন্তু দিন-ৰাতিৰ পাৰ্থক্য শুকান বায়ু আৰু বালিৰ বাবে, গছ-গছনিৰ বাবে নহয়।"
+      "en": "The wide swing comes from dry air and sand, which hold little heat and let the ground radiate quickly after sunset; the number of continents has nothing to do with temperature. Both statements are true, but the reason is a separate fact and does not produce the assertion. That makes 'Both are true but R does not explain A' the correct choice.",
+      "as": "উষ্ণতাৰ ইমান পাৰ্থক্য শুকান বায়ু আৰু বালিৰ পৰা হয়, যিয়ে তাপ ধৰি নাৰাখি সূৰ্যাস্তৰ পিছত দ্ৰুত বিকিৰণ কৰে; মহাদেশৰ সংখ্যাৰ সৈতে উষ্ণতাৰ সম্পৰ্ক নাই। দুয়োটা উক্তি সঁচা, কিন্তু কাৰণটো এটা সুকীয়া তথ্য আৰু সি দাবীটোৰ সৃষ্টি নকৰে। সেয়ে 'দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-013",
     "q": {
       "en": "Assertion (A): Diamond is very hard.\nReason (R): Diamond is a form of carbon.",
-      "as": "দাবী (A): Diamond is very hard.\nকাৰণ (R): Diamond is a form of carbon."
+      "as": "দাবী (A): হীৰা অতি কঠিন।\nকাৰণ (R): হীৰা কাৰ্বনৰ এটা ৰূপ।"
     },
     "options": [
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Both are true, but being carbon does not explain hardness; the crystal structure does.",
-      "as": "দুয়োটা সঁচা, কিন্তু কাৰ্বন হোৱাই কঠিনতা ব্যাখ্যা নকৰে; স্ফটিক গঠনে কৰে।"
+      "en": "Hardness comes from each carbon atom being locked to four neighbours in a rigid three-dimensional lattice; the mere fact that the element is carbon does not by itself explain it. Both statements are true, but the reason is a separate fact and does not produce the assertion. That makes 'Both are true but R does not explain A' the correct choice.",
+      "as": "কঠিনতাৰ কাৰণ হ'ল প্ৰতিটো কাৰ্বন পৰমাণু চাৰিজন ওচৰ-চুবুৰীয়াৰ সৈতে দৃঢ় ত্ৰিমাত্ৰিক জালত বন্ধা; মাত্ৰ কাৰ্বন হোৱাটোৱে নিজে এই কঠিনতা ব্যাখ্যা নকৰে। দুয়োটা উক্তি সঁচা, কিন্তু কাৰণটো এটা সুকীয়া তথ্য আৰু সি দাবীটোৰ সৃষ্টি নকৰে। সেয়ে 'দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-014",
     "q": {
       "en": "Assertion (A): The moon has no atmosphere.\nReason (R): The moon revolves around the earth.",
-      "as": "দাবী (A): The moon has no atmosphere.\nকাৰণ (R): The moon revolves around the earth."
+      "as": "দাবী (A): চন্দ্ৰৰ বায়ুমণ্ডল নাই।\nকাৰণ (R): চন্দ্ৰই পৃথিৱীৰ চাৰিওফালে ঘূৰে।"
     },
     "options": [
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Both are true, but the lack of atmosphere is due to low gravity, not revolution.",
-      "as": "দুয়োটা সঁচা, কিন্তু বায়ুমণ্ডল নথকাটো কম মাধ্যাকৰ্ষণৰ বাবে, পৰিভ্ৰমণৰ বাবে নহয়।"
+      "en": "The moon lost its gases because its weak gravity could not hold them, and its orbit round the earth has no bearing on that loss. Both statements are true, but the reason is a separate fact and does not produce the assertion. That makes 'Both are true but R does not explain A' the correct choice.",
+      "as": "চন্দ্ৰৰ দুৰ্বল মাধ্যাকৰ্ষণে গেছ ধৰি ৰাখিব নোৱাৰাৰ বাবে ইয়াৰ বায়ুমণ্ডল নোহোৱা হয়; পৃথিৱীৰ চাৰিওফালে ঘূৰাটোৰ সৈতে এই হেৰোৱাৰ সম্পৰ্ক নাই। দুয়োটা উক্তি সঁচা, কিন্তু কাৰণটো এটা সুকীয়া তথ্য আৰু সি দাবীটোৰ সৃষ্টি নকৰে। সেয়ে 'দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-015",
     "q": {
       "en": "Assertion (A): Fish die when taken out of water.\nReason (R): Fish breathe through gills.",
-      "as": "দাবী (A): Fish die when taken out of water.\nকাৰণ (R): Fish breathe through gills."
+      "as": "দাবী (A): পানীৰ পৰা উলিয়ালে মাছ মৰে।\nকাৰণ (R): মাছে গিলৰ জৰিয়তে উশাহ লয়।"
     },
     "options": [
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
-      {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Gills take oxygen from water, so out of water the fish cannot breathe.",
-      "as": "ফুলে পানীৰ পৰা অক্সিজেন লয়, গতিকে পানীৰ বাহিৰত শ্বাস ল'ব নোৱাৰে।"
+      "en": "Gills take dissolved oxygen from water; out of water they collapse and cannot take oxygen from air, so the fish suffocates. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "গিলে পানীত দ্ৰৱীভূত অক্সিজেন লয়; পানীৰ বাহিৰত গিল জঁয় পৰে আৰু বায়ুৰ পৰা অক্সিজেন ল'ব নোৱাৰে, সেয়ে মাছৰ উশাহ বন্ধ হয়। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-016",
     "q": {
-      "en": "Assertion (A): Sound cannot travel in a vacuum.\nReason (R): Sound needs a medium to travel.",
-      "as": "দাবী (A): Sound cannot travel in a vacuum.\nকাৰণ (R): Sound needs a medium to travel."
+      "en": "Assertion (A): Sound cannot travel in a vacuum.\nReason (R): Sound can travel through empty space.",
+      "as": "দাবী (A): শূন্যত শব্দ চলিব নোৱাৰে।\nকাৰণ (R): শব্দই শূন্যৰ মাজেৰেও যাত্ৰা কৰিব পাৰে।"
     },
     "options": [
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Needing a medium is why sound cannot travel in a vacuum.",
-      "as": "মাধ্যমৰ প্ৰয়োজনীয়তাই বায়ুশূন্য স্থানত শব্দ যাব নোৱাৰাৰ কাৰণ।"
+      "en": "Sound is a vibration handed from particle to particle, and a vacuum holds no particles, so nothing carries the wave; the reason denies exactly this and is false. The assertion is true while the reason is false.",
+      "as": "শব্দ হ'ল কণাৰ পৰা কণালৈ যোৱা কম্পন, আৰু শূন্যত কণা নাথাকে, সেয়ে তৰংগ কঢ়িয়াবলৈ একো নাই; কাৰণটোৱে ইয়াকেই অস্বীকাৰ কৰে, সেয়ে অসঁচা। দাবীটো সঁচা কিন্তু কাৰণটো অসঁচা।"
     }
   },
   {
     "id": "assertion-reason-017",
     "q": {
       "en": "Assertion (A): We wear woollen clothes in winter.\nReason (R): Wool is a poor conductor of heat.",
-      "as": "দাবী (A): We wear woollen clothes in winter.\nকাৰণ (R): Wool is a poor conductor of heat."
+      "as": "দাবী (A): শীতকালত আমি ঊণৰ কাপোৰ পিন্ধো।\nকাৰণ (R): ঊণ তাপৰ দুৰ্বল পৰিবাহী।"
     },
     "options": [
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
@@ -497,153 +501,141 @@
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
-    "correct": 3,
+    "correct": 0,
     "explanation": {
-      "en": "Wool trapping body heat is why it keeps us warm.",
-      "as": "ঊণে শৰীৰৰ উষ্ণতা ৰখাই আমাক গৰম ৰাখে।"
+      "en": "Wool traps air in its fibres, and still air does not carry heat away, so body heat stays close to the skin. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "ঊণে নিজৰ আঁহত বায়ু আটকায়, আৰু স্থিৰ বায়ুৱে তাপ লৈ নাযায়, সেয়ে শৰীৰৰ তাপ ছালৰ ওচৰতে থাকে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-018",
     "q": {
       "en": "Assertion (A): A pencil appears bent in a glass of water.\nReason (R): Light bends when it passes from water to air.",
-      "as": "দাবী (A): A pencil appears bent in a glass of water.\nকাৰণ (R): Light bends when it passes from water to air."
+      "as": "দাবী (A): পানীৰ গিলাছত পেঞ্চিল বেঁকা দেখা যায়।\nকাৰণ (R): পানীৰ পৰা বায়ুলৈ যাওঁতে পোহৰ বেঁকা হয়।"
     },
     "options": [
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Refraction of light is why the pencil looks bent.",
-      "as": "পোহৰৰ প্ৰতিসৰণেই পেঞ্চিল বেঁকা দেখা কাৰণ।"
+      "en": "Light from the submerged part speeds up and bends as it leaves the water, so the rays reaching the eye seem to come from a shifted position. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "ডুব যোৱা অংশৰ পৰা অহা পোহৰে পানী এৰি যাওঁতে গতি বঢ়াই বেঁকা হয়, সেয়ে চকুত পৰা ৰশ্মি আন ঠাইৰ পৰা অহা যেন লাগে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-019",
     "q": {
       "en": "Assertion (A): The sun appears red at sunrise.\nReason (R): Light travels a longer distance through the atmosphere at sunrise.",
-      "as": "দাবী (A): The sun appears red at sunrise.\nকাৰণ (R): Light travels a longer distance through the atmosphere at sunrise."
+      "as": "দাবী (A): সূৰ্যোদয়ত সূৰ্য ৰঙা দেখা যায়।\nকাৰণ (R): সূৰ্যোদয়ত পোহৰে বায়ুমণ্ডলৰ মাজেৰে বেছি দীঘল পথ অতিক্ৰম কৰে।"
     },
     "options": [
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "The longer path scatters blue light away, leaving red.",
-      "as": "দীঘল পথে নীলা পোহৰ বিক্ষেপিত কৰিয়েই ৰঙা ৰয়।"
+      "en": "Near the horizon the sun's light crosses much more air, and the short blue wavelengths are scattered away, leaving the long red ones to reach us. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "দিগন্তৰ ওচৰত সূৰ্যৰ পোহৰে বহু বেছি বায়ু অতিক্ৰম কৰে, আৰু চুটি নীলা তৰংগ বিচ্ছুৰিত হৈ গুচি যায়, সেয়ে দীঘল ৰঙা তৰংগহে আমালৈ আহে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-020",
     "q": {
       "en": "Assertion (A): A car needs a minimum speed to climb a steep hill.\nReason (R): The engine must overcome gravity.",
-      "as": "দাবী (A): A car needs a minimum speed to climb a steep hill.\nকাৰণ (R): The engine must overcome gravity."
+      "as": "দাবী (A): খৰস্ৰোত পাহাৰত উঠিবলৈ গাড়ীৰ ন্যূনতম গতিবেগ লাগে।\nকাৰণ (R): ইঞ্জিনে মাধ্যাকৰ্ষণৰ বিৰুদ্ধে কাম কৰিব লাগে।"
     },
     "options": [
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
-      {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Overcoming gravity is why speed and power are needed.",
-      "as": "মাধ্যাকৰ্ষণ জয় কৰিবলৈয়েই গতি আৰু শক্তি লাগে।"
+      "en": "On a slope gravity pulls the car back with a force that grows with the angle, so the engine has to deliver enough power to beat it and a very slow crawl can stall. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "হাল এখনত মাধ্যাকৰ্ষণে গাড়ীক পিছলৈ টানে আৰু কোণ বাঢ়িলে এই বল বাঢ়ে, সেয়ে ইঞ্জিনে তাৰ বিৰুদ্ধে কাম কৰিবলগীয়া হয় আৰু অতি লেহেমীয়া গতিত গাড়ী বন্ধ হৈ যাব পাৰে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-021",
     "q": {
       "en": "Assertion (A): Plants look green.\nReason (R): Chlorophyll absorbs red and blue light and reflects green.",
-      "as": "দাবী (A): Plants look green.\nকাৰণ (R): Chlorophyll absorbs red and blue light and reflects green."
+      "as": "দাবী (A): গছ-গছনি সেউজীয়া দেখা যায়।\nকাৰণ (R): ক্ল'ৰ'ফিলে ৰঙা আৰু নীলা পোহৰ শোষণ কৰি সেউজীয়া প্ৰতিফলিত কৰে।"
     },
     "options": [
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Reflecting green light is why plants look green.",
-      "as": "সেউজীয়া পোহৰ প্ৰতিফলিত কৰিয়েই গছ-গছনি সেউজীয়া দেখা যায়।"
+      "en": "Chlorophyll uses red and blue light for photosynthesis and sends the middle of the spectrum back, so our eyes receive mainly green. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "ক্ল'ৰ'ফিলে পোহৰ সংশ্লেষণৰ বাবে ৰঙা আৰু নীলা পোহৰ ব্যৱহাৰ কৰি বৰ্ণালীৰ মাজৰ অংশ ঘূৰাই পঠিয়ায়, সেয়ে আমাৰ চকুত মূলতঃ সেউজীয়া পৰে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-022",
     "q": {
-      "en": "Assertion (A): Bells are made of metal.\nReason (R): Metals are sonorous.",
-      "as": "দাবী (A): Bells are made of metal.\nকাৰণ (R): Metals are sonorous."
+      "en": "Assertion (A): Bells are made of wood.\nReason (R): Metals are sonorous.",
+      "as": "দাবী (A): ঘণ্টা কাঠেৰে বনোৱা হয়।\nকাৰণ (R): ধাতু সুমিষ্ট (sonorous)।"
     },
     "options": [
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
@@ -651,58 +643,66 @@
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "The sonorous property of metals is why bells ring.",
-      "as": "ধাতুৰ নাদযুক্ত গুণৰ বাবেই ঘণ্টা বাজে।"
+      "en": "Temple and church bells are cast in bronze or brass because metals keep ringing after a strike, while wood damps the note at once; the assertion is false and the reason true. The assertion is false while the reason is true.",
+      "as": "মন্দিৰ আৰু গীৰ্জাৰ ঘণ্টা ব্ৰঞ্জ বা পিতলেৰে ঢলা হয় কাৰণ ধাতুৱে আঘাতৰ পিছত দীঘলীয়া সময় বাজি থাকে, কাঠে শব্দ লগে লগে চেপি ধৰে; সেয়ে দাবী অসঁচা কিন্তু কাৰণ সঁচা। দাবীটো অসঁচা কিন্তু কাৰণটো সঁচা।"
     }
   },
   {
     "id": "assertion-reason-023",
     "q": {
       "en": "Assertion (A): Aeroplanes have a streamlined shape.\nReason (R): Air resistance slows moving objects.",
-      "as": "দাবী (A): Aeroplanes have a streamlined shape.\nকাৰণ (R): Air resistance slows moving objects."
+      "as": "দাবী (A): বিমানৰ গঢ় ধাৰাসাৰ (streamlined)।\nকাৰণ (R): বায়ুৰ প্ৰতিৰোধে চলন্ত বস্তুৰ গতি লেহেমীয়া কৰে।"
     },
     "options": [
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Reducing air resistance is why the shape is streamlined.",
-      "as": "বায়ুৰ বাধা কমাবলৈয়েই আকৃতি মসৃণ কৰা হয়।"
+      "en": "A smooth tapering body lets the air slide past instead of piling up in front, so drag falls and the engines can push the plane faster on the same fuel. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "মসৃণ আৰু শীৰ্ষদেশ সৰু শৰীৰে বায়ুক আগত জমা নকৰি গুচি যাব দিয়ে, সেয়ে প্ৰতিৰোধ কমি একে ইন্ধনতে ইঞ্জিনে বিমানক বেগেৰে আগবঢ়ায়। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-024",
     "q": {
       "en": "Assertion (A): A clinical thermometer has a kink.\nReason (R): The kink stops mercury from falling back on its own.",
-      "as": "দাবী (A): A clinical thermometer has a kink.\nকাৰণ (R): The kink stops mercury from falling back on its own."
+      "as": "দাবী (A): ক্লিনিকেল থাৰ্ম'মিটাৰত এটা বেঁকা থাকে।\nকাৰণ (R): বেঁকাটোৱে পাৰাক নিজে ঘূৰি নহা কৰি ৰাখে।"
     },
     "options": [
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "Both are true but R does not explain A",
@@ -715,15 +715,15 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "The kink holding the reading is its exact purpose.",
-      "as": "বাঁকটোৱে পঢ়া ধৰি ৰখাই ইয়াৰ প্ৰকৃত উদ্দেশ্য।"
+      "en": "The narrow bend lets mercury pass when it expands but breaks the column when it contracts, so the reading stays until it is shaken down. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "সংকীৰ্ণ বেঁকাটোৱে পাৰা প্ৰসাৰিত হ'লে যাব দিয়ে কিন্তু সংকুচিত হ'লে স্তম্ভ ভাঙি দিয়ে, সেয়ে জোকাৰি নমুৱালৈকে পাঠ সলনি নহয়। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-025",
     "q": {
-      "en": "Assertion (A): The moon shines at night.\nReason (R): The moon reflects sunlight.",
-      "as": "দাবী (A): The moon shines at night.\nকাৰণ (R): The moon reflects sunlight."
+      "en": "Assertion (A): The moon produces its own light.\nReason (R): The moon reflects sunlight.",
+      "as": "দাবী (A): চন্দ্ৰই নিজেই পোহৰ উৎপন্ন কৰে।\nকাৰণ (R): চন্দ্ৰই সূৰ্যৰ পোহৰ প্ৰতিফলিত কৰে।"
     },
     "options": [
       {
@@ -735,30 +735,34 @@
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Reflecting sunlight is why the moon appears bright.",
-      "as": "সূৰ্যৰ পোহৰ প্ৰতিফলিত কৰিয়েই চন্দ্ৰ উজ্জ্বল দেখা যায়।"
+      "en": "The moon is a rocky body with no source of energy for light and only scatters sunlight from its surface, which is why its phases follow the sun; the assertion is false and the reason true. The assertion is false while the reason is true.",
+      "as": "চন্দ্ৰ এটা শিলাময় বস্তু, পোহৰৰ বাবে ইয়াৰ নিজস্ব শক্তিৰ উৎস নাই আৰু ই কেৱল সূৰ্যৰ পোহৰ বিচ্ছুৰিত কৰে, সেয়ে কলা সূৰ্য অনুসৰি হয়; দাবী অসঁচা কিন্তু কাৰণ সঁচা। দাবীটো অসঁচা কিন্তু কাৰণটো সঁচা।"
     }
   },
   {
     "id": "assertion-reason-026",
     "q": {
-      "en": "Assertion (A): A fire extinguisher is kept in buildings.\nReason (R): Water and sand can put out fire.",
-      "as": "দাবী (A): A fire extinguisher is kept in buildings.\nকাৰণ (R): Water and sand can put out fire."
+      "en": "Assertion (A): A fire extinguisher is kept in buildings.\nReason (R): Fire extinguishers are painted red.",
+      "as": "দাবী (A): ভৱনত অগ্নিনিৰ্বাপক যন্ত্ৰ ৰখা হয়।\nকাৰণ (R): অগ্নিনিৰ্বাপক যন্ত্ৰৰ ৰং ৰঙা।"
     },
     "options": [
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "A is false but R is true",
@@ -767,63 +771,51 @@
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Both are true, but extinguishers use foam or gas; R gives only general methods.",
-      "as": "দুয়োটা সঁচা, কিন্তু অগ্নিনিৰ্বাপকে ফেন বা গেছ ব্যৱহাৰ কৰে; R এ কেৱল সাধাৰণ পদ্ধতি দিয়ে।"
+      "en": "Extinguishers are kept ready so that a small fire can be put out at once; the red paint is only a standard signal colour and has no part in putting out a fire. Both statements are true, but the reason is a separate fact and does not produce the assertion. That makes 'Both are true but R does not explain A' the correct choice.",
+      "as": "সৰু জুই লগে লগে নুমাবলৈ অগ্নিনিৰ্বাপক যন্ত্ৰ সাজু ৰখা হয়; ৰঙা ৰং মাত্ৰ সাংকেতিক ৰং, জুই নুমোৱাত ইয়াৰ ভূমিকা নাই। দুয়োটা উক্তি সঁচা, কিন্তু কাৰণটো এটা সুকীয়া তথ্য আৰু সি দাবীটোৰ সৃষ্টি নকৰে। সেয়ে 'দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-027",
     "q": {
       "en": "Assertion (A): Bats fly at night without hitting objects.\nReason (R): Bats use echoes to find their way.",
-      "as": "দাবী (A): Bats fly at night without hitting objects.\nকাৰণ (R): Bats use echoes to find their way."
+      "as": "দাবী (A): বাদুলীয়ে বস্তুত খুন্দা নাখাই ৰাতি উৰে।\nকাৰণ (R): বাদুলীয়ে প্ৰতিধ্বনিৰে পথ বিচাৰি পায়।"
     },
     "options": [
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Echo-location is exactly how bats avoid obstacles.",
-      "as": "প্ৰতিধ্বনিৰ দ্বাৰা পথ বিচৰাই বাদুলীয়ে বাধা এৰাই চলে।"
+      "en": "A bat sends out high-pitched clicks and reads the returning echoes to judge distance and shape, so it can steer in complete darkness. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "বাদুলীয়ে উচ্চ স্বৰৰ টিপনি পঠিয়াই ঘূৰি অহা প্ৰতিধ্বনিৰ পৰা দূৰত্ব আৰু আকৃতি অনুমান কৰে, সেয়ে সম্পূৰ্ণ আন্ধাৰতো পথ ল'ব পাৰে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-028",
     "q": {
       "en": "Assertion (A): A camel has long eyelashes.\nReason (R): Long eyelashes protect the eyes from sand.",
-      "as": "দাবী (A): A camel has long eyelashes.\nকাৰণ (R): Long eyelashes protect the eyes from sand."
+      "as": "দাবী (A): উটৰ চকুৰ পতা দীঘল।\nকাৰণ (R): দীঘল পতাই বালিৰ পৰা চকু ৰক্ষা কৰে।"
     },
     "options": [
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
-      {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
@@ -831,24 +823,32 @@
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
-    "correct": 1,
+    "correct": 3,
     "explanation": {
-      "en": "Sand protection is the purpose of the long lashes.",
-      "as": "বালিৰ পৰা চকু ৰক্ষাই দীঘল চকুপতাৰ উদ্দেশ্য।"
+      "en": "In a dust storm the long lashes close over the eye like a screen, keeping blowing sand out of it. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "ধূলিৰ ধুমুহাত দীঘল পতাই পৰ্দাৰ দৰে চকু ঢাকি উৰি অহা বালি ভিতৰত সোমাব নিদিয়ে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-029",
     "q": {
-      "en": "Assertion (A): A cactus has spines.\nReason (R): Spines reduce water loss.",
-      "as": "দাবী (A): A cactus has spines.\nকাৰণ (R): Spines reduce water loss."
+      "en": "Assertion (A): A cactus has large broad leaves.\nReason (R): Spines reduce water loss.",
+      "as": "দাবী (A): কেক্টাছত ডাঙৰ বহল পতা থাকে।\nকাৰণ (R): কাঁইটে পানীৰ ক্ষয় কমায়।"
     },
     "options": [
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "Both A and R are true and R explains A",
@@ -859,30 +859,30 @@
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Reducing water loss is why the cactus has spines instead of leaves.",
-      "as": "পানীৰ ক্ষতি কমোৱাৰ বাবেই কেকটাছত পাতৰ ঠাইত কাঁইট থাকে।"
+      "en": "A cactus carries spines instead of broad leaves because a wide leaf would lose water fast in desert heat; the assertion is false and the reason true. The assertion is false while the reason is true.",
+      "as": "মৰুভূমিৰ গৰমত বহল পতাই পানী দ্ৰুত হেৰুৱাব বাবে কেক্টাছত বহল পতাৰ সলনি কাঁইট থাকে; সেয়ে দাবী অসঁচা কিন্তু কাৰণ সঁচা। দাবীটো অসঁচা কিন্তু কাৰণটো সঁচা।"
     }
   },
   {
     "id": "assertion-reason-030",
     "q": {
-      "en": "Assertion (A): Polar bears have thick fur.\nReason (R): Thick fur keeps the body warm.",
-      "as": "দাবী (A): Polar bears have thick fur.\nকাৰণ (R): Thick fur keeps the body warm."
+      "en": "Assertion (A): Polar bears have thin fur.\nReason (R): Thick fur keeps the body warm.",
+      "as": "দাবী (A): মেৰু ভালুকৰ নোম পাতল।\nকাৰণ (R): ডাঠ নোমে শৰীৰ উষ্ণ ৰাখে।"
     },
     "options": [
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "Both are true but R does not explain A",
@@ -895,45 +895,45 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Warmth from thick fur is why polar bears survive the cold.",
-      "as": "ডাঠ নোমে শৰীৰ গৰম ৰখাই মেৰু ভালুক ঠাণ্ডাত জীয়াই থাকে।"
+      "en": "Polar bears carry dense fur over a thick fat layer to survive Arctic cold, so thin fur is wrong; the assertion is false and the reason true. The assertion is false while the reason is true.",
+      "as": "মেৰু অঞ্চলৰ শীত সহিবলৈ মেৰু ভালুকৰ ডাঠ চৰ্বিৰ ওপৰত ঘন নোম থাকে, সেয়ে পাতল নোম ভুল; দাবী অসঁচা কিন্তু কাৰণ সঁচা। দাবীটো অসঁচা কিন্তু কাৰণটো সঁচা।"
     }
   },
   {
     "id": "assertion-reason-031",
     "q": {
-      "en": "Assertion (A): A rocket can move in space.\nReason (R): A rocket carries its own oxidiser.",
-      "as": "দাবী (A): A rocket can move in space.\nকাৰণ (R): A rocket carries its own oxidiser."
+      "en": "Assertion (A): A rocket can move in space.\nReason (R): A rocket pushes against the air to move forward.",
+      "as": "দাবী (A): ৰকেট মহাকাশত চলিব পাৰে।\nকাৰণ (R): ৰকেটে আগবাঢ়িবলৈ বায়ুত ঠেলা মাৰে।"
     },
     "options": [
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Carrying its own oxidiser lets the rocket burn fuel without air.",
-      "as": "নিজৰ অক্সিডাইজাৰ কঢ়িয়াই ৰকেটে বায়ু নোহোৱাকৈও ইন্ধন জ্বলাব পাৰে।"
+      "en": "A rocket moves by throwing hot gas backwards and the reaction drives it forward, which works better in vacuum; the reason describes a popular myth and is false. The assertion is true while the reason is false.",
+      "as": "ৰকেটে গৰম গেছ পিছলৈ পেলাই প্ৰতিক্ৰিয়াৰে আগবাঢ়ে, আৰু শূন্যত ই আৰু ভালকৈ চলে; কাৰণটো এটা জনপ্ৰিয় ভুল ধাৰণা, সেয়ে অসঁচা। দাবীটো সঁচা কিন্তু কাৰণটো অসঁচা।"
     }
   },
   {
     "id": "assertion-reason-032",
     "q": {
       "en": "Assertion (A): The earth is called the blue planet.\nReason (R): Most of the earth's surface is covered with water.",
-      "as": "দাবী (A): The earth is called the blue planet.\nকাৰণ (R): Most of the earth's surface is covered with water."
+      "as": "দাবী (A): পৃথিৱীক নীলা গ্ৰহ বোলা হয়।\nকাৰণ (R): পৃথিৱীৰ বেছিভাগ পৃষ্ঠ পানীৰে ঢকা।"
     },
     "options": [
       {
@@ -941,12 +941,12 @@
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "Both A and R are true and R explains A",
@@ -955,25 +955,17 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Water covering most of the surface gives the blue colour.",
-      "as": "বেছিভাগ পৃষ্ঠ পানীৰে আবৃত হোৱাই নীলা ৰং দিয়ে।"
+      "en": "About seventy per cent of the surface is ocean, and water reflects blue light strongly, so the planet looks blue from space. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "পৃষ্ঠৰ প্ৰায় সত্তৰ শতাংশ মহাসাগৰ, আৰু পানীয়ে নীলা পোহৰ বেছি প্ৰতিফলিত কৰে, সেয়ে মহাকাশৰ পৰা গ্ৰহটো নীলা দেখা যায়। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-033",
     "q": {
       "en": "Assertion (A): We use a fuse in electric circuits.\nReason (R): A fuse melts and breaks the circuit when current is too high.",
-      "as": "দাবী (A): We use a fuse in electric circuits.\nকাৰণ (R): A fuse melts and breaks the circuit when current is too high."
+      "as": "দাবী (A): বিদ্যুৎ পৰিপথত আমি ফিউজ ব্যৱহাৰ কৰো।\nকাৰণ (R): বেছি প্ৰৱাহত ফিউজ গলি পৰিপথ ভাঙে।"
     },
     "options": [
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
@@ -981,21 +973,37 @@
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Melting to break the circuit is exactly the purpose of a fuse.",
-      "as": "অতি বেছি প্ৰৱাহত গলি বৰ্তনী ভাঙাই ফিউজৰ প্ৰকৃত উদ্দেশ্য।"
+      "en": "The thin fuse wire has a low melting point, so a surge heats it first and it melts before the wiring or the appliance can be damaged. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "পাতল ফিউজ তাৰৰ গলনাংক কম, সেয়ে হঠাৎ প্ৰৱাহ বাঢ়িলে সি আগে গলি যায় আৰু তাৰ বা সঁজুলিৰ ক্ষতি হোৱাৰ আগতে পৰিপথ ভাঙে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-034",
     "q": {
       "en": "Assertion (A): The handle of a pressure cooker is made of plastic.\nReason (R): Plastic is a poor conductor of heat.",
-      "as": "দাবী (A): The handle of a pressure cooker is made of plastic.\nকাৰণ (R): Plastic is a poor conductor of heat."
+      "as": "দাবী (A): প্ৰেছাৰ কুকাৰৰ হেণ্ডেল প্লাষ্টিকৰ।\nকাৰণ (R): প্লাষ্টিক তাপৰ দুৰ্বল পৰিবাহী।"
     },
     "options": [
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
@@ -1003,27 +1011,19 @@
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
-      {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Poor heat conduction is why the handle stays cool.",
-      "as": "তাপৰ দুৰ্বল পৰিবাহী গুণৰ বাবেই হেণ্ডেল ঠাণ্ডা থাকে।"
+      "en": "Plastic does not pass heat along quickly, so the handle stays cool enough to hold even when the body of the cooker is very hot. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "প্লাষ্টিকে তাপ দ্ৰুত আগবঢ়াই নিনিয়ে, সেয়ে কুকাৰৰ গা অতি গৰম হ'লেও হেণ্ডেলৰ উষ্ণতা ধৰিব পৰাকৈ কম থাকে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-035",
     "q": {
       "en": "Assertion (A): A boat floats on water.\nReason (R): The boat is hollow and displaces water.",
-      "as": "দাবী (A): A boat floats on water.\nকাৰণ (R): The boat is hollow and displaces water."
+      "as": "দাবী (A): নাৱে পানীত উটে।\nকাৰণ (R): নাও ফোঁপোলা আৰু পানী অপসাৰণ কৰে।"
     },
     "options": [
       {
@@ -1031,69 +1031,61 @@
         "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Displacing water gives upthrust, so the boat floats.",
-      "as": "পানী অপসাৰণে ঊৰ্ধমুখী বল দিয়ে, গতিকে নাও ভাহে।"
+      "en": "The hollow hull pushes aside water whose weight is equal to the whole boat, and that upthrust balances the weight. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "ফোঁপোলা তলিখনে নাওৰ মুঠ ওজনৰ সমান পানী আঁতৰাই দিয়ে, আৰু সেই ওপৰমুখী বলেই ওজনৰ সৈতে ভাৰসাম্য ৰাখে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-036",
     "q": {
       "en": "Assertion (A): We perspire in hot weather.\nReason (R): Sweat evaporates and cools the body.",
-      "as": "দাবী (A): We perspire in hot weather.\nকাৰণ (R): Sweat evaporates and cools the body."
+      "as": "দাবী (A): গৰমত আমি ঘামো।\nকাৰণ (R): ঘাম বাষ্পীভূত হৈ শৰীৰ শীতল কৰে।"
     },
     "options": [
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Evaporative cooling is why sweating lowers body temperature.",
-      "as": "বাষ্পীভৱনৰ শীতলতাই শৰীৰৰ উষ্ণতা কমায়।"
+      "en": "Evaporation takes latent heat from the skin, so the body loses heat exactly when it is producing too much. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "বাষ্পীভৱনে ছালৰ পৰা লুকাই থকা তাপ লয়, সেয়ে শৰীৰে বেছি তাপ উৎপাদন কৰা সময়তে তাপ হেৰুৱায়। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-037",
     "q": {
       "en": "Assertion (A): An electric bulb gets hot when it glows.\nReason (R): Part of the electric energy becomes heat.",
-      "as": "দাবী (A): An electric bulb gets hot when it glows.\nকাৰণ (R): Part of the electric energy becomes heat."
+      "as": "দাবী (A): বিজুলী বাল্ব জিলিকিলে গৰম হয়।\nকাৰণ (R): বিদ্যুৎ শক্তিৰ এটা অংশ তাপলৈ ৰূপান্তৰিত হয়।"
     },
     "options": [
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
@@ -1101,49 +1093,57 @@
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Energy turning into heat is why the bulb warms up.",
-      "as": "শক্তি তাপত পৰিণত হোৱাৰ বাবেই বাল্ব গৰম হয়।"
+      "en": "In an incandescent bulb most of the power heats the filament and only a small part becomes light, which is why it is warm to touch. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "তাৰে জ্বলোৱা বাল্বত বেছিভাগ শক্তি তাৰ জুইশলা গৰম কৰে আৰু অলপ অংশহে পোহৰ হয়, সেয়ে চুলে গৰম লাগে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-038",
     "q": {
-      "en": "Assertion (A): A mirror shows our face.\nReason (R): Light is reflected by the mirror.",
-      "as": "দাবী (A): A mirror shows our face.\nকাৰণ (R): Light is reflected by the mirror."
+      "en": "Assertion (A): A mirror shows our face.\nReason (R): Light passes straight through the mirror.",
+      "as": "দাবী (A): আইনাত আমাৰ মুখ দেখা যায়।\nকাৰণ (R): পোহৰ আইনাখনৰ মাজেৰে পোনেই পাৰ হয়।"
     },
     "options": [
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Reflection of light is why we see our face.",
-      "as": "পোহৰৰ প্ৰতিফলনৰ বাবেই আমি মুখ দেখোঁ।"
+      "en": "The silvered back of a mirror returns light in an ordered way instead of letting it through, which is why an image forms; the reason is false while the assertion holds. The assertion is true while the reason is false.",
+      "as": "আইনাৰ ৰূপালী আৱৰণে পোহৰ পাৰ হ'বলৈ নিদি নিয়মিতভাৱে ঘূৰাই পঠিয়ায়, সেয়ে প্ৰতিবিম্ব গঢ়ে; কাৰণ অসঁচা কিন্তু দাবী সঁচা। দাবীটো সঁচা কিন্তু কাৰণটো অসঁচা।"
     }
   },
   {
     "id": "assertion-reason-039",
     "q": {
       "en": "Assertion (A): Ice melts when salt is added.\nReason (R): Salt lowers the freezing point of water.",
-      "as": "দাবী (A): Ice melts when salt is added.\nকাৰণ (R): Salt lowers the freezing point of water."
+      "as": "দাবী (A): নিমখ দিলে বৰফ গলে।\nকাৰণ (R): নিমখে পানীৰ হিমাংক কমায়।"
     },
     "options": [
       {
@@ -1151,42 +1151,12 @@
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "A lower freezing point is why the ice melts.",
-      "as": "হিমাংক কমাৰ বাবেই বৰফ গলে।"
-    }
-  },
-  {
-    "id": "assertion-reason-040",
-    "q": {
-      "en": "Assertion (A): Tea becomes cold when milk is added.\nReason (R): Adding milk lowers the temperature of the mixture.",
-      "as": "দাবী (A): Tea becomes cold when milk is added.\nকাৰণ (R): Adding milk lowers the temperature of the mixture."
-    },
-    "options": [
-      {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "A is false but R is true",
@@ -1195,21 +1165,17 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Both are true, but the cooling is due to heat transfer to the cooler milk; the wording of R is incomplete.",
-      "as": "দুয়োটা সঁচা, কিন্তু শীতলতা ঠাণ্ডা গাখীৰলৈ তাপ যোৱাৰ বাবে; R ৰ শব্দ অসম্পূৰ্ণ।"
+      "en": "Salt water freezes below zero, so the ice at zero is no longer at its freezing point and melts as it takes heat from its surroundings. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "নিমখীয়া পানী শূন্যৰ তলত জমে, সেয়ে শূন্য ডিগ্ৰীৰ বৰফ নিজৰ হিমাংকত নাথাকি চাৰিওফালৰ পৰা তাপ লৈ গলে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
-    "id": "assertion-reason-041",
+    "id": "assertion-reason-040",
     "q": {
-      "en": "Assertion (A): A thermometer is used to measure temperature.\nReason (R): Mercury expands with a rise in temperature.",
-      "as": "দাবী (A): A thermometer is used to measure temperature.\nকাৰণ (R): Mercury expands with a rise in temperature."
+      "en": "Assertion (A): Tea becomes cold after some time if left in a cup.\nReason (R): Heat is lost to the surroundings.",
+      "as": "দাবী (A): চাহ কিছু সময় ৰাখিলে ঠাণ্ডা হয়।\nকাৰণ (R): তাপ চাৰিওফালৰ পৰিবেশলৈ হেৰাই যায়।"
     },
     "options": [
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
       {
         "en": "A is true but R is false",
         "as": "A সঁচা কিন্তু R অসঁচা"
@@ -1219,21 +1185,55 @@
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
     "correct": 3,
     "explanation": {
-      "en": "Expansion of mercury with heat is why it measures temperature.",
-      "as": "তাপত পাৰাৰ বিস্তাৰেই উষ্ণতা মাপে।"
+      "en": "The hot cup is warmer than the room, so heat flows out through the cup and the surface until the two are at the same temperature. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "গৰম কাপটো কোঠাতকৈ উষ্ণ, সেয়ে তাপ কাপ আৰু পৃষ্ঠেদি বাহিৰলৈ যায় আৰু দুয়োৰে উষ্ণতা সমান নোহোৱালৈকে ই চলি থাকে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
+    }
+  },
+  {
+    "id": "assertion-reason-041",
+    "q": {
+      "en": "Assertion (A): A thermometer is used to measure temperature.\nReason (R): Mercury contracts when the temperature rises.",
+      "as": "দাবী (A): উষ্ণতা জুখিবলৈ থাৰ্ম'মিটাৰ ব্যৱহাৰ কৰো।\nকাৰণ (R): উষ্ণতা বাঢ়িলে পাৰা সংকুচিত হয়।"
+    },
+    "options": [
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Mercury expands as it warms and the lengthening thread climbs the scale, so the reason reverses the behaviour and is false. The assertion is true while the reason is false.",
+      "as": "পাৰা গৰম হ'লে প্ৰসাৰিত হয় আৰু দীঘল হোৱা সূতাই স্কেলত উঠে, সেয়ে কাৰণে আচৰণ ওলোটাই কৈছে আৰু অসঁচা। দাবীটো সঁচা কিন্তু কাৰণটো অসঁচা।"
     }
   },
   {
     "id": "assertion-reason-042",
     "q": {
       "en": "Assertion (A): Sound is heard louder near the source.\nReason (R): Sound spreads in all directions and weakens with distance.",
-      "as": "দাবী (A): Sound is heard louder near the source.\nকাৰণ (R): Sound spreads in all directions and weakens with distance."
+      "as": "দাবী (A): উৎসৰ ওচৰত শব্দ বেছি জোৰে শুনা যায়।\nকাৰণ (R): শব্দ চাৰিওফালে বিয়পি দূৰত্বৰ সৈতে দুৰ্বল হয়।"
     },
     "options": [
       {
@@ -1245,31 +1245,27 @@
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
-      {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Spreading and weakening with distance is why it is louder near the source.",
-      "as": "চাৰিওফালে বিয়পি দূৰত্বৰ সৈতে দুৰ্বল হোৱাৰ বাবেই ওচৰত জোৰে শুনা যায়।"
+      "en": "The same energy is spread over a growing sphere, so the amount reaching each square metre falls as the square of the distance. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "একে শক্তি বাঢ়ি যোৱা গোলকত বিয়পে, সেয়ে প্ৰতি বৰ্গমিটাৰত পৰা পৰিমাণ দূৰত্বৰ বৰ্গ অনুসৰি কমে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-043",
     "q": {
       "en": "Assertion (A): A bar magnet attracts iron nails.\nReason (R): Like poles repel and unlike poles attract.",
-      "as": "দাবী (A): A bar magnet attracts iron nails.\nকাৰণ (R): Like poles repel and unlike poles attract."
+      "as": "দাবী (A): দণ্ড চুম্বকে লোৰ কাঁইট আকৰ্ষণ কৰে।\nকাৰণ (R): সম মেৰু বিকৰ্ষণ আৰু অসম মেৰু আকৰ্ষণ কৰে।"
     },
     "options": [
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
       {
         "en": "Both A and R are true and R explains A",
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
@@ -1281,24 +1277,28 @@
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Both are true, but attraction of iron is magnetic induction, not pole interaction.",
-      "as": "দুয়োটা সঁচা, কিন্তু লো আকৰ্ষণ চুম্বকীয় প্ৰৰোচন, মেৰুৰ ক্ৰিয়া নহয়।"
+      "en": "Iron is not a magnet but becomes one by induction near a pole, and the nearest induced pole is always unlike; the rule about two magnet poles governs magnets facing each other, not a magnet and a nail. Both statements are true, but the reason is a separate fact and does not produce the assertion. That makes 'Both are true but R does not explain A' the correct choice.",
+      "as": "লোহা চুম্বক নহয়, কিন্তু মেৰুৰ ওচৰত প্ৰেৰণাৰে চুম্বক হয় আৰু ওচৰৰ উদ্ভৱ হোৱা মেৰু সদায় বিপৰীত; সম-অসম মেৰুৰ নিয়ম দুটা চুম্বকৰ ক্ষেত্ৰত, চুম্বক আৰু কাঁইটৰ ক্ষেত্ৰত নহয়। দুয়োটা উক্তি সঁচা, কিন্তু কাৰণটো এটা সুকীয়া তথ্য আৰু সি দাবীটোৰ সৃষ্টি নকৰে। সেয়ে 'দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-044",
     "q": {
       "en": "Assertion (A): Water in a glass cools when ice is added.\nReason (R): Ice absorbs heat from the water.",
-      "as": "দাবী (A): Water in a glass cools when ice is added.\nকাৰণ (R): Ice absorbs heat from the water."
+      "as": "দাবী (A): বৰফ দিলে গিলাছৰ পানী ঠাণ্ডা হয়।\nকাৰণ (R): বৰফে পানীৰ পৰা তাপ শোষণ কৰে।"
     },
     "options": [
       {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       },
       {
         "en": "A is true but R is false",
@@ -1309,81 +1309,21 @@
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Heat absorption by ice is why the water cools.",
-      "as": "বৰফে তাপ শোষণ কৰাৰ বাবেই পানী ঠাণ্ডা হয়।"
+      "en": "Ice at zero takes latent heat from the warmer water as it melts, so the water gives up heat and its temperature falls. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "শূন্য ডিগ্ৰীৰ বৰফে গলি থকা অৱস্থাত উষ্ণ পানীৰ পৰা লুকাই থকা তাপ লয়, সেয়ে পানীয়ে তাপ এৰি দি ঠাণ্ডা হয়। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-045",
     "q": {
       "en": "Assertion (A): A prism splits white light into colours.\nReason (R): Different colours bend by different amounts.",
-      "as": "দাবী (A): A prism splits white light into colours.\nকাৰণ (R): Different colours bend by different amounts."
-    },
-    "options": [
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
-      {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Different bending of colours is why the prism splits light.",
-      "as": "ৰঙে বেলেগ বেলেগ মাত্ৰাত বেঁকা হোৱাৰ বাবেই প্ৰিজমে পোহৰ ভাঙে।"
-    }
-  },
-  {
-    "id": "assertion-reason-046",
-    "q": {
-      "en": "Assertion (A): We cannot hear sound on the moon.\nReason (R): The moon has no atmosphere.",
-      "as": "দাবী (A): We cannot hear sound on the moon.\nকাৰণ (R): The moon has no atmosphere."
-    },
-    "options": [
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
-      },
-      {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
-      {
-        "en": "A is false but R is true",
-        "as": "A অসঁচা কিন্তু R সঁচা"
-      },
-      {
-        "en": "Both A and R are true and R explains A",
-        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "No atmosphere means no medium, so sound cannot travel.",
-      "as": "বায়ুমণ্ডল নথকা মানে মাধ্যম নাই, গতিকে শব্দ যাব নোৱাৰে।"
-    }
-  },
-  {
-    "id": "assertion-reason-047",
-    "q": {
-      "en": "Assertion (A): A magnet loses its magnetism when heated.\nReason (R): Heat disturbs the alignment of magnetic domains.",
-      "as": "দাবী (A): A magnet loses its magnetism when heated.\nকাৰণ (R): Heat disturbs the alignment of magnetic domains."
+      "as": "দাবী (A): প্ৰিজমে বগা পোহৰক ৰঙত বিভক্ত কৰে।\nকাৰণ (R): বিভিন্ন ৰঙে বিভিন্ন পৰিমাণে বেঁকা হয়।"
     },
     "options": [
       {
@@ -1405,20 +1345,50 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Domain disorder from heat is why magnetism is lost.",
-      "as": "তাপত ডমেইন বিশৃংখল হোৱাৰ বাবেই চুম্বকত্ব নাইকিয়া হয়।"
+      "en": "Glass slows each wavelength differently, so violet bends most and red least, and the colours fan out into a spectrum. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "কাচে প্ৰতিটো তৰংগদৈৰ্ঘ্যক বেলেগ বেলেগ মাত্ৰাত লেহেমীয়া কৰে, সেয়ে বেঙুনীয়া সৰ্বাধিক আৰু ৰঙা সৰ্বনিম্ন বেঁকা হৈ ৰঙবোৰ বৰ্ণালীলৈ মেল খায়। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
-    "id": "assertion-reason-048",
+    "id": "assertion-reason-046",
     "q": {
-      "en": "Assertion (A): A spring balance measures weight.\nReason (R): Weight is the force of gravity on a body.",
-      "as": "দাবী (A): A spring balance measures weight.\nকাৰণ (R): Weight is the force of gravity on a body."
+      "en": "Assertion (A): We can hear sound on the moon.\nReason (R): The moon has no atmosphere.",
+      "as": "দাবী (A): চন্দ্ৰত আমি শব্দ শুনিব পাৰো।\nকাৰণ (R): চন্দ্ৰৰ বায়ুমণ্ডল নাই।"
     },
     "options": [
       {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "With no air on the moon there are no particles to pass a vibration on, so a shout there is silent; the assertion is false and the reason true. The assertion is false while the reason is true.",
+      "as": "চন্দ্ৰত বায়ু নথকাত কম্পন আগবঢ়োৱা কণা নাই, সেয়ে তাত চিঞৰো নীৰৱ; দাবী অসঁচা কিন্তু কাৰণ সঁচা। দাবীটো অসঁচা কিন্তু কাৰণটো সঁচা।"
+    }
+  },
+  {
+    "id": "assertion-reason-047",
+    "q": {
+      "en": "Assertion (A): A magnet loses its magnetism when heated.\nReason (R): Heat disturbs the alignment of magnetic domains.",
+      "as": "দাবী (A): গৰম কৰিলে চুম্বকে চুম্বকত্ব হেৰুৱায়।\nকাৰণ (R): তাপে চুম্বকীয় ডমেইনৰ বিন্যাস বিঘ্নিত কৰে।"
+    },
+    "options": [
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
       },
       {
         "en": "A is true but R is false",
@@ -1429,21 +1399,21 @@
         "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
       },
       {
-        "en": "Both are true but R does not explain A",
-        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Gravitational force being weight is why a spring balance measures it.",
-      "as": "মাধ্যাকৰ্ষণ বলেই ওজন, গতিকে স্প্ৰিং বেলেন্সে মাপে।"
+      "en": "Strong heating shakes the tiny domains out of line, and once they point at random the material no longer has a net magnetic field. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "অধিক তাপে সৰু ডমেইনবোৰৰ বিন্যাস লৰচৰ কৰে, আৰু সিহঁত যাদৃচ্ছিকভাৱে ঘূৰিলে বস্তুৰ মুঠ চুম্বকীয় ক্ষেত্ৰ নাথাকে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
-    "id": "assertion-reason-049",
+    "id": "assertion-reason-048",
     "q": {
-      "en": "Assertion (A): Clothes dry faster on a windy day.\nReason (R): Wind carries away water vapour from the cloth.",
-      "as": "দাবী (A): Clothes dry faster on a windy day.\nকাৰণ (R): Wind carries away water vapour from the cloth."
+      "en": "Assertion (A): A spring balance measures weight.\nReason (R): Weight is the force of gravity on a body.",
+      "as": "দাবী (A): স্প্ৰিং তুলাই ওজন জুখে।\nকাৰণ (R): ওজন হ'ল শৰীৰৰ ওপৰত মাধ্যাকৰ্ষণৰ বল।"
     },
     "options": [
       {
@@ -1465,24 +1435,50 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Removing vapour speeds evaporation, so R explains A.",
-      "as": "বাষ্প আঁতৰালে বাষ্পীভৱন দ্ৰুত হয়, গতিকে R এ A ব্যাখ্যা কৰে।"
+      "en": "The spring stretches in proportion to the pull of gravity, so the scale reads a force in newtons or kilograms-force rather than a mass. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "স্প্ৰিং মাধ্যাকৰ্ষণৰ টানৰ অনুপাতে মেল খায়, সেয়ে স্কেলে ভৰ নহৈ নিউটন বা কিলোগ্ৰাম-বলত বল দেখুৱায়। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
+    }
+  },
+  {
+    "id": "assertion-reason-049",
+    "q": {
+      "en": "Assertion (A): Clothes dry faster on a windy day.\nReason (R): Wind carries away water vapour from the cloth.",
+      "as": "দাবী (A): বতাহ থকা দিনত কাপোৰ সোনকালে শুকায়।\nকাৰণ (R): বতাহে কাপোৰৰ পৰা জলীয় বাষ্প লৈ যায়।"
+    },
+    "options": [
+      {
+        "en": "Both A and R are true and R explains A",
+        "as": "A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
+      },
+      {
+        "en": "A is false but R is true",
+        "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "Both are true but R does not explain A",
+        "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Evaporation slows when the air just above the cloth is already full of vapour; wind replaces that damp air with dry air and keeps it going. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "কাপোৰৰ ওপৰৰ বায়ু বাষ্পেৰে ভৰি পৰিলে বাষ্পীভৱন লেহেমীয়া হয়; বতাহে সেই সিক্ত বায়ু আঁতৰাই শুকান বায়ু আনে আৰু ই চলি থাকে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   },
   {
     "id": "assertion-reason-050",
     "q": {
       "en": "Assertion (A): A submarine can travel under water.\nReason (R): It has a strong hull and ballast tanks.",
-      "as": "দাবী (A): A submarine can travel under water.\nকাৰণ (R): It has a strong hull and ballast tanks."
+      "as": "দাবী (A): ছাবমেৰিনে পানীৰ তলত চলিব পাৰে।\nকাৰণ (R): ইয়াৰ শক্তিশালী খোলা আৰু বেলাষ্ট টেংকি থাকে।"
     },
     "options": [
       {
         "en": "Both are true but R does not explain A",
         "as": "দুয়োটা সঁচা কিন্তু R এ A ব্যাখ্যা নকৰে"
-      },
-      {
-        "en": "A is true but R is false",
-        "as": "A সঁচা কিন্তু R অসঁচা"
       },
       {
         "en": "Both A and R are true and R explains A",
@@ -1491,12 +1487,16 @@
       {
         "en": "A is false but R is true",
         "as": "A অসঁচা কিন্তু R সঁচা"
+      },
+      {
+        "en": "A is true but R is false",
+        "as": "A সঁচা কিন্তু R অসঁচা"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A strong hull and ballast tanks are exactly what allow under-water travel.",
-      "as": "বলিষ্ঠ হাল আৰু বেলাষ্ট টেংকেই পানীৰ তলত চলাৰ কাৰণ।"
+      "en": "The hull resists the pressure at depth, and filling or blowing the ballast tanks changes the weight so the vessel can sink or rise on purpose. Both statements are true and the reason is the mechanism that produces the assertion. That makes 'Both A and R are true and R explains A' the correct choice.",
+      "as": "খোলাই গভীৰতাৰ চাপ সহ্য কৰে, আৰু বেলাষ্ট টেংকি পানীৰে ভৰোৱা বা খালী কৰাৰ দ্বাৰা ওজন সলনি হৈ জাহাজখন ইচ্ছাকৃতভাৱে ডুব যায় বা উঠে। দুয়োটা উক্তি সঁচা আৰু কাৰণটোৱেই দাবীটোৰ সৃষ্টি কৰা কাৰ্যপ্ৰণালী। সেয়ে 'A আৰু R দুয়োটা সঁচা আৰু R এ A ব্যাখ্যা কৰে' শুদ্ধ উত্তৰ।"
     }
   }
 ]

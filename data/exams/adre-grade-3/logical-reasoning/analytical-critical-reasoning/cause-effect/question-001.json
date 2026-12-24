@@ -3,7 +3,7 @@
     "id": "cause-effect-001",
     "q": {
       "en": "Statement I: The heavy rain continued for three days.\nStatement II: The river overflowed its banks.",
-      "as": "বিবৃতি I: The heavy rain continued for three days.\nবিবৃতি II: The river overflowed its banks."
+      "as": "বিবৃতি I: ধৰি থকা বৰষুণ তিনিদিন চলি থাকিল।\nবিবৃতি II: নদীয়ে পাৰ উপচাই পেলালে।"
     },
     "options": [
       {
@@ -25,17 +25,21 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Continuous rain raises the river level, so the flood is the effect.",
-      "as": "অবিৰত বৰষুণে নদীৰ পানী বঢ়ায়, গতিকে বান্ধ ইয়াৰ ফলাফল।"
+      "en": "Days of rain raise the level of the river until the water crosses the bank, so the flood follows the rain. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "কেইবাদিনো বৰষুণে নদীৰ পানীৰ স্তৰ বঢ়াই আনে আৰু পানী পাৰৰ ওপৰলৈ উঠিলে বানপানী হয়, সেয়ে বান বৰষুণৰ পিছত আহে। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-002",
     "q": {
       "en": "Statement I: The price of petrol increased sharply.\nStatement II: People started using public buses more.",
-      "as": "বিবৃতি I: The price of petrol increased sharply.\nবিবৃতি II: People started using public buses more."
+      "as": "বিবৃতি I: পেট্ৰ'লৰ মূল্য তীব্ৰভাৱে বাঢ়িল।\nবিবৃতি II: মানুহে ৰাজহুৱা বাছ বেছিকৈ ব্যৱহাৰ কৰিবলৈ ধৰিলে।"
     },
     "options": [
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
@@ -43,40 +47,6 @@
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      }
-    ],
-    "correct": 0,
-    "explanation": {
-      "en": "Costlier petrol makes people shift to buses, so II is the effect.",
-      "as": "মহঙা পেট্ৰলে লোকে বাছলৈ সলনি কৰে, গতিকে II ফলাফল।"
-    }
-  },
-  {
-    "id": "cause-effect-003",
-    "q": {
-      "en": "Statement I: A new factory opened in the town.\nStatement II: Many young people found jobs.",
-      "as": "বিবৃতি I: A new factory opened in the town.\nবিবৃতি II: Many young people found jobs."
-    },
-    "options": [
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Statement II is the cause and I is its effect",
@@ -85,21 +55,47 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A new factory creates jobs, so the employment is the effect.",
-      "as": "নতুন কাৰখানাই চাকৰি সৃষ্টি কৰে, গতিকে নিয়োগ ফলাফল।"
+      "en": "A higher fuel price makes every private trip costlier, so commuters shift to the cheaper bus service. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "ইন্ধনৰ মূল্য বঢ়িলে নিজৰ বাহনেৰে যোৱা প্ৰতিটো যাত্ৰাৰ খৰচ বাঢ়ে, সেয়ে যাত্ৰীয়ে সস্তা বাছলৈ গতি কৰে। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
+    }
+  },
+  {
+    "id": "cause-effect-003",
+    "q": {
+      "en": "Statement I: Many young people found jobs.\nStatement II: A new factory opened in the town.",
+      "as": "বিবৃতি I: বহু যুৱকে কাম পাইছিল।\nবিবৃতি II: চহৰত এটা নতুন কাৰখানা খোল খালে।"
+    },
+    "options": [
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "The factory needs workers, so the jobs appear because the factory has come up, not the other way round. The direction runs from II to I, which makes II the cause and I the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "কাৰখানাত কৰ্মচাৰীৰ প্ৰয়োজন হয়, সেয়ে কাৰখানা হোৱাৰ বাবেই চাকৰিৰ সৃষ্টি হয়, ইয়াৰ ওলোটাটো নহয়। দিশটো II ৰ পৰা I লৈ যায়, সেয়ে II কাৰণ আৰু I ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-004",
     "q": {
       "en": "Statement I: The teacher explained the topic clearly.\nStatement II: Students scored better in the test.",
-      "as": "বিবৃতি I: The teacher explained the topic clearly.\nবিবৃতি II: Students scored better in the test."
+      "as": "বিবৃতি I: শিক্ষকে বিষয়টো স্পষ্টভাৱে বুজাই দিলে।\nবিবৃতি II: ছাত্ৰ-ছাত্ৰীয়ে পৰীক্ষাত ভাল নম্বৰ পালে।"
     },
     "options": [
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
@@ -111,79 +107,23 @@
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "Clear teaching improves scores, so II is the effect.",
-      "as": "স্পষ্ট শিক্ষণে নম্বৰ বঢ়ায়, গতিকে II ফলাফল।"
+      "en": "A clear explanation removes confusion about the topic, and better understanding shows up as higher marks. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "স্পষ্ট ব্যাখ্যাই বিষয়ৰ বিভ্ৰান্তি দূৰ কৰে, আৰু ভাল বুজাপোৰা পৰীক্ষাৰ নম্বৰত প্ৰকাশ পায়। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-005",
     "q": {
       "en": "Statement I: The power supply failed for six hours.\nStatement II: The factory could not finish its order.",
-      "as": "বিবৃতি I: The power supply failed for six hours.\nবিবৃতি II: The factory could not finish its order."
-    },
-    "options": [
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Without power the factory stops, so the delay is the effect.",
-      "as": "বিদ্যুৎ নোহোৱাকৈ কাৰখানা বন্ধ, গতিকে পলম ফলাফল।"
-    }
-  },
-  {
-    "id": "cause-effect-006",
-    "q": {
-      "en": "Statement I: The government banned smoking in public places.\nStatement II: Cases of lung disease in the city fell.",
-      "as": "বিবৃতি I: The government banned smoking in public places.\nবিবৃতি II: Cases of lung disease in the city fell."
-    },
-    "options": [
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      }
-    ],
-    "correct": 3,
-    "explanation": {
-      "en": "Less smoking reduces lung disease, so II is the effect.",
-      "as": "কম ধূমপানে ফোঁচফোঁচ ৰোগ কমায়, গতিকে II ফলাফল।"
-    }
-  },
-  {
-    "id": "cause-effect-007",
-    "q": {
-      "en": "Statement I: The roads were dug up for repairs.\nStatement II: Traffic moved very slowly that week.",
-      "as": "বিবৃতি I: The roads were dug up for repairs.\nবিবৃতি II: Traffic moved very slowly that week."
+      "as": "বিবৃতি I: ছয় ঘণ্টা বিদ্যুৎ যোগান বন্ধ আছিল।\nবিবৃতি II: কাৰখানাই নিজৰ অৰ্ডাৰ সম্পূৰ্ণ কৰিব নোৱাৰিলে।"
     },
     "options": [
       {
@@ -191,12 +131,12 @@
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Statement II is the cause and I is its effect",
@@ -205,15 +145,75 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "Dug-up roads slow traffic, so II is the effect.",
-      "as": "খন্দা পথে যান-বাহন লেহেম কৰে, গতিকে II ফলাফল।"
+      "en": "With no power the machines stand idle for six hours, and that lost time is why the order fell behind. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বিদ্যুৎ নোহোৱাত ছয় ঘণ্টা যন্ত্ৰ বন্ধ থাকে, আৰু সেই হেৰুৱা সময়ৰ বাবেই অৰ্ডাৰ পিছ পৰি যায়। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
+    }
+  },
+  {
+    "id": "cause-effect-006",
+    "q": {
+      "en": "Statement I: Cases of lung disease in the city fell.\nStatement II: The government banned smoking in public places.",
+      "as": "বিবৃতি I: চহৰত ফুসফুসৰ ৰোগৰ ঘটনা কমি গ'ল।\nবিবৃতি II: চৰকাৰে ৰাজহুৱা স্থানত ধূমপান নিষিদ্ধ কৰিলে।"
+    },
+    "options": [
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      },
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      }
+    ],
+    "correct": 1,
+    "explanation": {
+      "en": "Second-hand smoke in public places was a major source of lung disease, so the fall follows the ban. The direction runs from II to I, which makes II the cause and I the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "ৰাজহুৱা স্থানত পৰোক্ষ ধোঁৱা ফুসফুসৰ ৰোগৰ ডাঙৰ কাৰণ আছিল, সেয়ে নিষেধাজ্ঞাৰ পিছত ঘটনা কমে। দিশটো II ৰ পৰা I লৈ যায়, সেয়ে II কাৰণ আৰু I ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
+    }
+  },
+  {
+    "id": "cause-effect-007",
+    "q": {
+      "en": "Statement I: The roads were dug up for repairs.\nStatement II: A new tax was announced on fuel.",
+      "as": "বিবৃতি I: পথ মেৰামতিৰ বাবে খান্দি পেলোৱা হৈছিল।\nবিবৃতি II: ইন্ধনৰ ওপৰত নতুন কৰ আৰোপ কৰা হ'ল।"
+    },
+    "options": [
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "A road repair and a fuel tax are two separate decisions by different authorities and neither brings about the other. Neither statement produces the other, so the two are independent causes. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "পথ মেৰামতি আৰু ইন্ধন কৰ দুটা বেলেগ কৰ্তৃপক্ষৰ সুকীয়া সিদ্ধান্ত, এটাই আনটোৰ সৃষ্টি নকৰে। এটাই আনটোৰ সৃষ্টি নকৰে, সেয়ে দুয়োটা স্বাধীন কাৰণ। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-008",
     "q": {
       "en": "Statement I: The team practised hard for months.\nStatement II: The team won the championship.",
-      "as": "বিবৃতি I: The team practised hard for months.\nবিবৃতি II: The team won the championship."
+      "as": "বিবৃতি I: দলটোৱে মাহজোৰ কঠোৰ অনুশীলন কৰিলে।\nবিবৃতি II: দলটোৱে চেম্পিয়নশ্বিপ জিকিল।"
     },
     "options": [
       {
@@ -225,34 +225,34 @@
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Practice improves performance, so the victory is the effect.",
-      "as": "অনুশীলনে ক্ৰীড়া-নৈপুণ্য বঢ়ায়, গতিকে বিজয় ফলাফল।"
+      "en": "Long practice sharpens skill and teamwork, which is what carries a side through a championship. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "দীঘলীয়া অনুশীলনে দক্ষতা আৰু দলগত সংহতি বঢ়ায়, আৰু সেইবাবেই দল এটা চেম্পিয়নশ্বিপত জয়ী হয়। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-009",
     "q": {
       "en": "Statement I: The price of vegetables doubled.\nStatement II: Many families reduced their vegetable purchases.",
-      "as": "বিবৃতি I: The price of vegetables doubled.\nবিবৃতি II: Many families reduced their vegetable purchases."
+      "as": "বিবৃতি I: পাচলিৰ মূল্য দুগুণ হ'ল।\nবিবৃতি II: বহু পৰিয়ালে পাচলি কিনা পৰিমাণ কমাই দিলে।"
     },
     "options": [
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Statement II is the cause and I is its effect",
@@ -263,26 +263,26 @@
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Higher prices reduce buying, so II is the effect.",
-      "as": "বেছি দামে ক্ৰয় কমায়, গতিকে II ফলাফল।"
+      "en": "When a staple doubles in price, a household on a fixed budget has to buy less of it. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "দৈনন্দিন খাদ্যৰ মূল্য দুগুণ হ'লে নিৰ্দিষ্ট বাজেটৰ পৰিয়ালে তাৰ পৰিমাণ কমাবলৈ বাধ্য হয়। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-010",
     "q": {
-      "en": "Statement I: A new dam was built upstream.\nStatement II: The downstream village received less water.",
-      "as": "বিবৃতি I: A new dam was built upstream.\nবিবৃতি II: The downstream village received less water."
+      "en": "Statement I: The downstream village received less water.\nStatement II: A new dam was built upstream.",
+      "as": "বিবৃতি I: তলৰ গাঁৱলৈ কম পানী পোৱা গ'ল।\nবিবৃতি II: উজনিত এটা নতুন বান্ধ নিৰ্মাণ কৰা হ'ল।"
     },
     "options": [
       {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
         "en": "Statement I is the cause and II is its effect",
@@ -293,47 +293,47 @@
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A dam stores water upstream, so less flows downstream; II is the effect.",
-      "as": "বান্ধে ওপৰত পানী ৰাখে, গতিকে তলত কম যায়; II ফলাফল।"
+      "en": "The dam holds water back at the head of the river, and the reduced flow is what the village downstream feels. Here the order is reversed: Statement II is the cause and Statement I its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বান্ধে নদীৰ মূৰত পানী ৰাখি দিয়ে, আৰু তলৰ গাঁৱে সেই কমি যোৱা প্ৰবাহহে অনুভৱ কৰে। ইয়াত ক্ৰম ওলোটা: বিবৃতি II কাৰণ আৰু বিবৃতি I তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-011",
     "q": {
       "en": "Statement I: The company raised the salary of its staff.\nStatement II: Employee satisfaction increased.",
-      "as": "বিবৃতি I: The company raised the salary of its staff.\nবিবৃতি II: Employee satisfaction increased."
+      "as": "বিবৃতি I: কোম্পানীয়ে কৰ্মচাৰীৰ দৰমহা বঢ়ালে।\nবিবৃতি II: কৰ্মচাৰীৰ সন্তুষ্টি বাঢ়িল।"
     },
     "options": [
       {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Better pay raises satisfaction, so II is the effect.",
-      "as": "ভাল দৰমহাই সন্তুষ্টি বঢ়ায়, গতিকে II ফলাফল।"
+      "en": "Better pay answers a basic grievance, so morale rises after the raise and not before it. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বেছি দৰমহাই মূল অভিযোগৰ সমাধান দিয়ে, সেয়ে দৰমহা বঢ়োৱাৰ পিছতহে মনোবল বাঢ়ে। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-012",
     "q": {
       "en": "Statement I: The city planted thousands of trees.\nStatement II: The air quality improved.",
-      "as": "বিবৃতি I: The city planted thousands of trees.\nবিবৃতি II: The air quality improved."
+      "as": "বিবৃতি I: চহৰত হাজাৰ হাজাৰ গছ ৰোৱা হ'ল।\nবিবৃতি II: বায়ুৰ গুণমান উন্নত হ'ল।"
     },
     "options": [
       {
@@ -355,20 +355,24 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Trees clean the air, so the improvement is the effect.",
-      "as": "গছে বায়ু পৰিষ্কাৰ কৰে, গতিকে উন্নতি ফলাফল।"
+      "en": "Leaves filter dust and take in carbon dioxide, so a mass planting shows up as cleaner air. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "পতাই ধূলি আটকায় আৰু কাৰ্বন ডাই-অক্সাইড লয়, সেয়ে বৃহৎ পৰিমাণে গছ ৰুলে বায়ু পৰিষ্কাৰ হয়। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-013",
     "q": {
-      "en": "Statement I: The government reduced the tax on electric cars.\nStatement II: Sales of electric cars rose.",
-      "as": "বিবৃতি I: The government reduced the tax on electric cars.\nবিবৃতি II: Sales of electric cars rose."
+      "en": "Statement I: Sales of electric cars rose.\nStatement II: The government reduced the tax on electric cars.",
+      "as": "বিবৃতি I: বিদ্যুৎচালিত গাড়ীৰ বিক্ৰী বাঢ়িল।\nবিবৃতি II: চৰকাৰে বিদ্যুৎচালিত গাড়ীৰ কৰ কমাই দিলে।"
     },
     "options": [
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Both statements are independent causes",
@@ -377,32 +381,28 @@
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "Lower tax lowers the price, so sales rise; II is the effect.",
-      "as": "কম কৰে দাম কমায়, গতিকে বিক্ৰী বাঢ়ে; II ফলাফল।"
+      "en": "A lower tax cuts the showroom price, and the cheaper price is what pulls buyers into the showroom. Here the order is reversed: Statement II is the cause and Statement I its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "কম কৰে গাড়ীৰ বিক্ৰী মূল্য কমায়, আৰু কম মূল্যই গ্ৰাহকক শ্ব'ৰুমলৈ টানে। ইয়াত ক্ৰম ওলোটা: বিবৃতি II কাৰণ আৰু বিবৃতি I তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-014",
     "q": {
-      "en": "Statement I: A famous actor visited the town.\nStatement II: A large crowd gathered at the square.",
-      "as": "বিবৃতি I: A famous actor visited the town.\nবিবৃতি II: A large crowd gathered at the square."
+      "en": "Statement I: A famous actor visited the town.\nStatement II: The town's main market shifted to a new building.",
+      "as": "বিবৃতি I: এজন বিখ্যাত অভিনেতাই চহৰলৈ আহিল।\nবিবৃতি II: চহৰৰ মূল বজাৰ নতুন ভৱনলৈ স্থানান্তৰিত হ'ল।"
     },
     "options": [
       {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
         "en": "Statement I is the cause and II is its effect",
@@ -413,17 +413,17 @@
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "A celebrity attracts a crowd, so II is the effect.",
-      "as": "চেলিব্ৰিটিয়ে ভিৰ আকৰ্ষণ কৰে, গতিকে II ফলাফল।"
+      "en": "A celebrity visit and a municipal decision to move a market have nothing to do with each other. There is no causal link in either direction, so both stand as independent causes. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বিখ্যাত অভিনেতাৰ আগমন আৰু বজাৰ স্থানান্তৰৰ পৌৰ সিদ্ধান্তৰ মাজত কোনো সম্পৰ্ক নাই। কোনো দিশতে কাৰণ-সম্পৰ্ক নাই, সেয়ে দুয়োটাই স্বাধীন কাৰণ হিচাপে থাকে। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-015",
     "q": {
       "en": "Statement I: The school introduced a free lunch scheme.\nStatement II: Attendance in the school increased.",
-      "as": "বিবৃতি I: The school introduced a free lunch scheme.\nবিবৃতি II: Attendance in the school increased."
+      "as": "বিবৃতি I: বিদ্যালয়ত বিনামূলীয়া আহাৰ আঁচনি আৰম্ভ হ'ল।\nবিবৃতি II: বিদ্যালয়ত উপস্থিতি বাঢ়িল।"
     },
     "options": [
       {
@@ -431,29 +431,29 @@
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Free lunch draws children to school, so II is the effect.",
-      "as": "বিনামূলীয়া আহাৰে শিশুক স্কুললৈ আনে, গতিকে II ফলাফল।"
+      "en": "A free meal removes one reason for children to stay away, so enrolment and attendance climb. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বিনামূলীয়া আহাৰে ল'ৰা-ছোৱালীয়ে আঁতৰি থকাৰ এটা কাৰণ আঁতৰায়, সেয়ে উপস্থিতি বাঢ়ে। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-016",
     "q": {
       "en": "Statement I: The mobile network was down for a day.\nStatement II: Online payments could not be made.",
-      "as": "বিবৃতি I: The mobile network was down for a day.\nবিবৃতি II: Online payments could not be made."
+      "as": "বিবৃতি I: মবাইল নেটৱৰ্ক এদিন বন্ধ আছিল।\nবিবৃতি II: অনলাইন পেমেন্ট কৰিব পৰা নগ'ল।"
     },
     "options": [
       {
@@ -475,17 +475,21 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Without the network, online payments fail; II is the effect.",
-      "as": "নেটৱৰ্ক নোহোৱাকৈ অনলাইন পেমেন্ট নহয়; II ফলাফল।"
+      "en": "A payment app needs a live data connection, so no network means no transaction. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "পেমেন্ট এপৰ বাবে সক্ৰিয় ডেটা সংযোগ লাগে, সেয়ে নেটৱৰ্ক নথকা মানে লেনদেনো নহয়। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-017",
     "q": {
-      "en": "Statement I: The bank reduced its interest rate.\nStatement II: More people took home loans.",
-      "as": "বিবৃতি I: The bank reduced its interest rate.\nবিবৃতি II: More people took home loans."
+      "en": "Statement I: More people took home loans.\nStatement II: The bank reduced its interest rate.",
+      "as": "বিবৃতি I: বেছি মানুহে গৃহঋণ ল'লে।\nবিবৃতি II: বেংকে নিজৰ সুতৰ হাৰ কমাই দিলে।"
     },
     "options": [
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
@@ -495,25 +499,21 @@
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Cheaper loans increase borrowing, so II is the effect.",
-      "as": "সস্তা ঋণে ধাৰ বঢ়ায়, গতিকে II ফলাফল।"
+      "en": "A lower rate shrinks the monthly instalment, and that smaller instalment is what brings borrowers in. The second statement drives the first, so II is the cause and I the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "কম সুতৰ হাৰে মাহিলী কিস্তি কমায়, আৰু সেই কমা কিস্তিয়েই ঋণগ্ৰহণকাৰীক আকৰ্ষণ কৰে। দ্বিতীয় বিবৃতিখনে প্ৰথমখনক চলায়, সেয়ে II কাৰণ আৰু I ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-018",
     "q": {
       "en": "Statement I: A terrible drought hit the region.\nStatement II: Crop production fell sharply.",
-      "as": "বিবৃতি I: A terrible drought hit the region.\nবিবৃতি II: Crop production fell sharply."
+      "as": "বিবৃতি I: অঞ্চলটোত ভয়াৱহ খৰাং পৰিল।\nবিবৃতি II: শস্য উৎপাদন তীব্ৰভাৱে কমি গ'ল।"
     },
     "options": [
       {
@@ -521,29 +521,29 @@
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Drought reduces crops, so the fall is the effect.",
-      "as": "খৰাংয়ে শস্য কমায়, গতিকে হ্ৰাস ফলাফল।"
+      "en": "Without soil moisture the plants wilt before grain forms, so the harvest collapses. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "মাটিৰ আৰ্দ্ৰতা নোহোৱাত গছ ধান্য গঢ়াৰ আগতেই শুকাই যায়, সেয়ে শস্য উৎপাদন ভাগি পৰে। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-019",
     "q": {
-      "en": "Statement I: The cinema hall cut ticket prices.\nStatement II: More people came to watch films.",
-      "as": "বিবৃতি I: The cinema hall cut ticket prices.\nবিবৃতি II: More people came to watch films."
+      "en": "Statement I: The cinema hall cut ticket prices.\nStatement II: A new shopping mall opened on the highway.",
+      "as": "বিবৃতি I: চিনেমা হালে টিকটৰ মূল্য কমাই দিলে।\nবিবৃতি II: মহাপথৰ কাষত এটা নতুন শ্বপিং মল খোল খালে।"
     },
     "options": [
       {
@@ -563,23 +563,19 @@
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Cheaper tickets attract viewers, so II is the effect.",
-      "as": "সস্তা টিকেটে দৰ্শক আকৰ্ষণ কৰে, গতিকে II ফলাফল।"
+      "en": "A ticket discount and a mall opening are separate business events, neither being the cause of the other. Neither statement produces the other, so the two are independent causes. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "টিকটত ৰেহাই আৰু মলৰ উদ্বোধন দুটা সুকীয়া ব্যৱসায়িক ঘটনা, এটা আনটোৰ কাৰণ নহয়। এটাই আনটোৰ সৃষ্টি নকৰে, সেয়ে দুয়োটা স্বাধীন কাৰণ। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-020",
     "q": {
       "en": "Statement I: The town got a new flyover.\nStatement II: Journey time across the town dropped.",
-      "as": "বিবৃতি I: The town got a new flyover.\nবিবৃতি II: Journey time across the town dropped."
+      "as": "বিবৃতি I: চহৰত নতুন উৰণসেতু হ'ল।\nবিবৃতি II: চহৰখন পাৰ হ'বলৈ সময় কমি গ'ল।"
     },
     "options": [
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
@@ -587,6 +583,10 @@
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
         "en": "Statement I is the cause and II is its effect",
@@ -595,17 +595,21 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A flyover speeds up travel, so II is the effect.",
-      "as": "উৰণসেতুৱে যাত্ৰা দ্ৰুত কৰে, গতিকে II ফলাফল।"
+      "en": "The flyover lets through traffic skip the busy junction below, so the same trip takes less time. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "উৰণসেতুৱে পোনে পোনে যোৱা যাতায়তক তলৰ ভিৰ সংযোগস্থল এৰাই যাব দিয়ে, সেয়ে সময় কম লাগে। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-021",
     "q": {
-      "en": "Statement I: The company launched a big advertising campaign.\nStatement II: Its sales went up.",
-      "as": "বিবৃতি I: The company launched a big advertising campaign.\nবিবৃতি II: Its sales went up."
+      "en": "Statement I: Its sales went up.\nStatement II: The company launched a big advertising campaign.",
+      "as": "বিবৃতি I: ইয়াৰ বিক্ৰী বাঢ়িল।\nবিবৃতি II: কোম্পানীয়ে ডাঙৰ বিজ্ঞাপন অভিযান আৰম্ভ কৰিলে।"
     },
     "options": [
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
@@ -615,30 +619,30 @@
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "Advertising raises sales, so II is the effect.",
-      "as": "বিজ্ঞাপনে বিক্ৰী বঢ়ায়, গতিকে II ফলাফল।"
+      "en": "Advertising puts the product before more buyers, and those extra buyers are what lift the sales figure. The direction runs from II to I, which makes II the cause and I the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বিজ্ঞাপনে উৎপাদনটো অধিক গ্ৰাহকৰ সন্মুখত ৰাখে, আৰু সেই অতিৰিক্ত গ্ৰাহকেই বিক্ৰী বঢ়ায়। দিশটো II ৰ পৰা I লৈ যায়, সেয়ে II কাৰণ আৰু I ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-022",
     "q": {
       "en": "Statement I: The hospital got new equipment.\nStatement II: More patients were treated successfully.",
-      "as": "বিবৃতি I: The hospital got new equipment.\nবিবৃতি II: More patients were treated successfully."
+      "as": "বিবৃতি I: চিকিৎসালয়ত নতুন সঁজুলি আহিল।\nবিবৃতি II: বেছি ৰোগীক সফলতাৰে চিকিৎসা কৰা হ'ল।"
     },
     "options": [
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Statement II is the cause and I is its effect",
@@ -647,53 +651,49 @@
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 1,
     "explanation": {
-      "en": "Better equipment improves treatment, so II is the effect.",
-      "as": "উত্তম সঁজুলিয়ে চিকিৎসা উন্নত কৰে, গতিকে II ফলাফল।"
+      "en": "Both the better results and the fall in referrals follow from the same new equipment, so neither statement causes the other. Both statements therefore flow from one common cause, not from each other. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "ভাল ফলাফল আৰু আন চহৰলৈ পঠিওৱা ৰোগী কমাৰ দুয়োটা একে নতুন সঁজুলিৰ পৰাই হয়, এটা আনটোৰ কাৰণ নহয়। সেয়ে দুয়োটা বিবৃতি একে সাধাৰণ কাৰণৰ পৰা আহে, এটা আনটোৰ পৰা নহয়। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-023",
     "q": {
       "en": "Statement I: The state built a new highway.\nStatement II: Trade with nearby towns grew.",
-      "as": "বিবৃতি I: The state built a new highway.\nবিবৃতি II: Trade with nearby towns grew."
+      "as": "বিবৃতি I: ৰাজ্যই নতুন মহাপথ নিৰ্মাণ কৰিলে।\nবিবৃতি II: ওচৰৰ নগৰৰ সৈতে বাণিজ্য বাঢ়িল।"
     },
     "options": [
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "A highway improves trade, so the growth is the effect.",
-      "as": "মহাপথে বাণিজ্য বঢ়ায়, গতিকে বৃদ্ধি ফলাফল।"
+      "en": "A highway cuts transport time and cost, which is what lets goods move between towns in bulk. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "মহাপথে পৰিবহনৰ সময় আৰু খৰচ কমায়, সেয়ে নগৰৰ মাজত সামগ্ৰী বৃহৎ পৰিমাণে চলাচল কৰিব পাৰে। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-024",
     "q": {
       "en": "Statement I: The price of gold rose sharply.\nStatement II: People sold their old gold ornaments.",
-      "as": "বিবৃতি I: The price of gold rose sharply.\nবিবৃতি II: People sold their old gold ornaments."
+      "as": "বিবৃতি I: সোণৰ মূল্য তীব্ৰভাৱে বাঢ়িল।\nবিবৃতি II: মানুহে পুৰণি সোণৰ অলংকাৰ বিক্ৰী কৰিলে।"
     },
     "options": [
       {
@@ -705,34 +705,34 @@
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "A higher price encourages selling, so II is the effect.",
-      "as": "বেছি দামে বিক্ৰী উৎসাহিত কৰে, গতিকে II ফলাফল।"
+      "en": "A record price turns household ornaments into cash, so selling follows the rise. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "ৰেকৰ্ড মূল্যই ঘৰুৱা অলংকাৰক নগদ ধনলৈ ৰূপান্তৰ কৰে, সেয়ে মূল্য বঢ়াৰ পিছত বিক্ৰী হয়। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-025",
     "q": {
       "en": "Statement I: The government announced a holiday.\nStatement II: Offices and schools stayed closed.",
-      "as": "বিবৃতি I: The government announced a holiday.\nবিবৃতি II: Offices and schools stayed closed."
+      "as": "বিবৃতি I: চৰকাৰে ৰাজহুৱা বন্ধ ঘোষণা কৰিলে।\nবিবৃতি II: কাৰ্যালয় আৰু বিদ্যালয় বন্ধ থাকিল।"
     },
     "options": [
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Statement II is the cause and I is its effect",
@@ -743,22 +743,26 @@
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "A holiday closes offices and schools, so II is the effect.",
-      "as": "বন্ধে কাৰ্যালয় আৰু বিদ্যালয় বন্ধ কৰে, গতিকে II ফলাফল।"
+      "en": "A declared holiday is an order to shut, so the closed offices are simply the order being carried out. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "ঘোষিত বন্ধ মানে বন্ধ কৰাৰ আদেশ, সেয়ে কাৰ্যালয় বন্ধ হোৱা মানে সেই আদেশ পালন কৰা। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-026",
     "q": {
-      "en": "Statement I: A big storm damaged the power lines.\nStatement II: Many villages had no electricity.",
-      "as": "বিবৃতি I: A big storm damaged the power lines.\nবিবৃতি II: Many villages had no electricity."
+      "en": "Statement I: Many villages had no electricity.\nStatement II: Fallen trees blocked the roads.",
+      "as": "বিবৃতি I: বহু গাঁৱত বিদ্যুৎ নাছিল।\nবিবৃতি II: পৰি যোৱা গছে পথ বন্ধ কৰিছিল।"
     },
     "options": [
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Statement I is the cause and II is its effect",
@@ -767,83 +771,49 @@
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "Damaged lines cut supply, so II is the effect.",
-      "as": "ক্ষতিগ্ৰস্ত লাইনে যোগান বন্ধ কৰে, গতিকে II ফলাফল।"
+      "en": "The same storm brought down both the lines and the trees, so the two statements are twin effects and neither causes the other. The two are twin effects of a single cause rather than cause and effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "একে ধুমুহাই বিদ্যুৎ লাইন আৰু গছ দুয়োটা পেলাইছিল, সেয়ে দুয়োটা একে কাৰণৰ যুগ্ম ফল, এটা আনটোৰ কাৰণ নহয়। দুয়োটাই এটা কাৰণৰ যুগ্ম ফল, কাৰণ-ফল নহয়। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-027",
     "q": {
       "en": "Statement I: The teacher was absent for a week.\nStatement II: The students could not complete the syllabus.",
-      "as": "বিবৃতি I: The teacher was absent for a week.\nবিবৃতি II: The students could not complete the syllabus."
+      "as": "বিবৃতি I: শিক্ষক এসপ্তাহ অনুপস্থিত আছিল।\nবিবৃতি II: ছাত্ৰ-ছাত্ৰীয়ে পাঠ্যক্ৰম সম্পূৰ্ণ কৰিব নোৱাৰিলে।"
     },
     "options": [
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       }
     ],
     "correct": 2,
     "explanation": {
-      "en": "Without the teacher, the syllabus stalls; II is the effect.",
-      "as": "শিক্ষক নোহোৱাকৈ পাঠ্যক্ৰম ৰয়; II ফলাফল।"
+      "en": "Lessons stopped for a week, so the planned chapters could not be finished on time. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "এসপ্তাহ পাঠ বন্ধ থাকিল, সেয়ে নিৰ্ধাৰিত অধ্যায়সমূহ সময়মতে শেষ কৰিব পৰা নগ'ল। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-028",
     "q": {
       "en": "Statement I: The shop gave a festive discount.\nStatement II: Customers bought in large numbers.",
-      "as": "বিবৃতি I: The shop gave a festive discount.\nবিবৃতি II: Customers bought in large numbers."
-    },
-    "options": [
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "A discount increases buying, so II is the effect.",
-      "as": "ৰেহাইয়ে ক্ৰয় বঢ়ায়, গতিকে II ফলাফল।"
-    }
-  },
-  {
-    "id": "cause-effect-029",
-    "q": {
-      "en": "Statement I: The railway started a new express train.\nStatement II: Passengers preferred it over the bus.",
-      "as": "বিবৃতি I: The railway started a new express train.\nবিবৃতি II: Passengers preferred it over the bus."
+      "as": "বিবৃতি I: দোকানে উৎসৱৰ ৰেহাই দিলে।\nবিবৃতি II: গ্ৰাহকে ডাঙৰ সংখ্যাত কিনাকিনি কৰিলে।"
     },
     "options": [
       {
@@ -865,15 +835,45 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "A faster train attracts passengers, so II is the effect.",
-      "as": "দ্ৰুত ট্ৰেইনে যাত্ৰী আকৰ্ষণ কৰে, গতিকে II ফলাফল।"
+      "en": "A festival discount lowers the price, and a lower price brings in crowds. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "উৎসৱৰ ৰেহাইৱে মূল্য কমায়, আৰু কম মূল্যই গ্ৰাহকৰ ভিৰ আনে। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
+    }
+  },
+  {
+    "id": "cause-effect-029",
+    "q": {
+      "en": "Statement I: Passengers preferred it over the bus.\nStatement II: The railway started a new express train.",
+      "as": "বিবৃতি I: যাত্ৰীয়ে বাছৰ সলনি তাক বেছি পছন্দ কৰিলে।\nবিবৃতি II: ৰে'লে এখন নতুন এক্সপ্ৰেছ আগবঢ়ালে।"
+    },
+    "options": [
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "The new train is faster and more comfortable, and that advantage is what makes travellers leave the bus. The second statement drives the first, so II is the cause and I the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "নতুন ৰে'লখন দ্ৰুত আৰু আৰামদায়ক, আৰু সেই সুবিধাই যাত্ৰীক বাছ এৰিবলৈ বাধ্য কৰে। দ্বিতীয় বিবৃতিখনে প্ৰথমখনক চলায়, সেয়ে II কাৰণ আৰু I ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-030",
     "q": {
       "en": "Statement I: The farmer used high-yield seeds.\nStatement II: His harvest increased.",
-      "as": "বিবৃতি I: The farmer used high-yield seeds.\nবিবৃতি II: His harvest increased."
+      "as": "বিবৃতি I: কৃষকে উচ্চ ফলনশীল গুটি ব্যৱহাৰ কৰিলে।\nবিবৃতি II: তেওঁৰ শস্য বাঢ়িল।"
     },
     "options": [
       {
@@ -895,21 +895,17 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "Better seeds raise yield, so the increase is the effect.",
-      "as": "উত্তম বীজে উৎপাদন বঢ়ায়, গতিকে বৃদ্ধি ফলাফল।"
+      "en": "The new variety gives more grain from the same field and water, so the yield rises. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "নতুন জাতিয়ে একেই পথাৰ আৰু পানীৰ পৰা বেছি ধান্য দিয়ে, সেয়ে ফলন বাঢ়ে। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-031",
     "q": {
       "en": "Statement I: The doctor advised daily exercise.\nStatement II: The patient's health improved.",
-      "as": "বিবৃতি I: The doctor advised daily exercise.\nবিবৃতি II: The patient's health improved."
+      "as": "বিবৃতি I: চিকিৎসকে দৈনিক ব্যায়ামৰ পৰামৰ্শ দিলে।\nবিবৃতি II: ৰোগীৰ স্বাস্থ্য উন্নত হ'ল।"
     },
     "options": [
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
@@ -919,21 +915,25 @@
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 0,
+    "correct": 2,
     "explanation": {
-      "en": "Exercise improves health, so II is the effect.",
-      "as": "ব্যায়ামে স্বাস্থ্য উন্নত কৰে, গতিকে II ফলাফল।"
+      "en": "Regular exercise strengthens the heart and controls weight, so the improvement follows the routine. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "নিয়মীয়া ব্যায়ামে হৃদয় সবল কৰে আৰু ওজন নিয়ন্ত্ৰণ কৰে, সেয়ে স্বাস্থ্যৰ উন্নতি অনুশীলনৰ পিছত হয়। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-032",
     "q": {
-      "en": "Statement I: The college raised its admission fee.\nStatement II: Fewer students applied.",
-      "as": "বিবৃতি I: The college raised its admission fee.\nবিবৃতি II: Fewer students applied."
+      "en": "Statement I: Fewer students applied.\nStatement II: The college raised its admission fee.",
+      "as": "বিবৃতি I: কম ছাত্ৰ-ছাত্ৰীয়ে আবেদন কৰিলে।\nবিবৃতি II: মহাবিদ্যালয়ে নামভৰ্তিৰ মাচুল বঢ়ালে।"
     },
     "options": [
       {
@@ -953,22 +953,26 @@
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "A higher fee reduces applications, so II is the effect.",
-      "as": "বেছি মাচুলে আবেদন কমায়, গতিকে II ফলাফল।"
+      "en": "A higher fee shuts out poorer applicants, and that barrier is what reduces the number of forms. The second statement drives the first, so II is the cause and I the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বেছি মাচুলে দুখীয়া আবেদনকাৰীক বাধা দিয়ে, আৰু সেই বাধাই আবেদনৰ সংখ্যা কমায়। দ্বিতীয় বিবৃতিখনে প্ৰথমখনক চলায়, সেয়ে II কাৰণ আৰু I ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-033",
     "q": {
       "en": "Statement I: The city introduced a metro train.\nStatement II: Road traffic decreased.",
-      "as": "বিবৃতি I: The city introduced a metro train.\nবিবৃতি II: Road traffic decreased."
+      "as": "বিবৃতি I: চহৰত মেট্ৰ' ৰে'ল আৰম্ভ হ'ল।\nবিবৃতি II: পথৰ যাতায়ত কমি গ'ল।"
     },
     "options": [
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
         "en": "Statement II is the cause and I is its effect",
@@ -977,23 +981,19 @@
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       }
     ],
     "correct": 0,
     "explanation": {
-      "en": "A metro shifts people off roads, so II is the effect.",
-      "as": "মেট্ৰ'ই লোক পথৰ পৰা আঁতৰায়, গতিকে II ফলাফল।"
+      "en": "The metro carries the same commuters underground, so fewer cars and buses are left on the road. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "মেট্ৰ'য়ে একেই যাত্ৰীক মাটিৰ তলেদি কঢ়িয়ায়, সেয়ে পথত গাড়ী আৰু বাছ কমি যায়। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-034",
     "q": {
-      "en": "Statement I: The government gave a subsidy on fertiliser.\nStatement II: Farmers bought more fertiliser.",
-      "as": "বিবৃতি I: The government gave a subsidy on fertiliser.\nবিবৃতি II: Farmers bought more fertiliser."
+      "en": "Statement I: Farmers bought more fertiliser.\nStatement II: The government gave a subsidy on fertiliser.",
+      "as": "বিবৃতি I: কৃষকে বেছি সাৰ কিনিলে।\nবিবৃতি II: চৰকাৰে সাৰৰ ওপৰত ৰাজসাহায্য দিলে।"
     },
     "options": [
       {
@@ -1001,39 +1001,31 @@
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "A subsidy lowers the price, so buying rises; II is the effect.",
-      "as": "ভৰ্তুকিয়ে দাম কমায়, গতিকে ক্ৰয় বাঢ়ে; II ফলাফল।"
+      "en": "The subsidy brings the price down, and the cheaper bag is what increases the quantity bought. Here the order is reversed: Statement II is the cause and Statement I its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "ৰাজসাহায্যই মূল্য কমায়, আৰু কম মূল্যৰ মোনাই কিনা পৰিমাণ বঢ়ায়। ইয়াত ক্ৰম ওলোটা: বিবৃতি II কাৰণ আৰু বিবৃতি I তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-035",
     "q": {
       "en": "Statement I: The team's captain was injured.\nStatement II: The team performed poorly.",
-      "as": "বিবৃতি I: The team's captain was injured.\nবিবৃতি II: The team performed poorly."
+      "as": "বিবৃতি I: দলটোৰ অধিনায়ক আঘাতপ্ৰাপ্ত হ'ল।\nবিবৃতি II: দলটোৱে দুৰ্বল প্ৰদৰ্শন কৰিলে।"
     },
     "options": [
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
@@ -1041,25 +1033,29 @@
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 1,
+    "correct": 2,
     "explanation": {
-      "en": "Losing the captain weakens the team, so II is the effect.",
-      "as": "অধিনায়ক হেৰুৱাই দল দুৰ্বল হয়, গতিকে II ফলাফল।"
+      "en": "Losing the captain removes the side's main batsman and decision maker, so the performance drops. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "অধিনায়ক নোহোৱা হ'লে দলৰ মূল খেলুৱৈ আৰু সিদ্ধান্ত-গ্ৰহণকাৰী নোহোৱা হয়, সেয়ে প্ৰদৰ্শন দুৰ্বল হয়। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-036",
     "q": {
       "en": "Statement I: The government banned plastic carry bags.\nStatement II: People switched to cloth bags.",
-      "as": "বিবৃতি I: The government banned plastic carry bags.\nবিবৃতি II: People switched to cloth bags."
+      "as": "বিবৃতি I: চৰকাৰে প্লাষ্টিকৰ মোনা নিষিদ্ধ কৰিলে।\nবিবৃতি II: মানুহে কাপোৰৰ মোনালৈ গ'ল।"
     },
     "options": [
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
@@ -1071,79 +1067,83 @@
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A ban forces a switch to alternatives; II is the effect.",
-      "as": "নিষিদ্ধাই বিকল্পলৈ বাধ্য কৰে; II ফলাফল।"
+      "en": "With plastic bags off the counter, shoppers have to carry their own cloth bag. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "প্লাষ্টিকৰ মোনা কাউণ্টাৰৰ পৰা আঁতৰিলে গ্ৰাহকে নিজৰ কাপোৰৰ মোনা লৈ যাবলগীয়া হয়। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-037",
     "q": {
       "en": "Statement I: A new university was set up in the district.\nStatement II: More local students enrolled in higher studies.",
-      "as": "বিবৃতি I: A new university was set up in the district.\nবিবৃতি II: More local students enrolled in higher studies."
+      "as": "বিবৃতি I: জিলাখনত নতুন বিশ্ববিদ্যালয় স্থাপন হ'ল।\nবিবৃতি II: বেছি স্থানীয় ছাত্ৰ-ছাত্ৰীয়ে উচ্চশিক্ষাত নামভৰ্তি কৰিলে।"
     },
     "options": [
       {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 0,
     "explanation": {
-      "en": "A local university increases enrolment, so II is the effect.",
-      "as": "স্থানীয় বিশ্ববিদ্যালয়ে নামভৰ্তি বঢ়ায়, গতিকে II ফলাফল।"
+      "en": "A university in the district cuts the cost of studying away from home, so more local students continue. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "জিলাত বিশ্ববিদ্যালয় হ'লে ঘৰৰ পৰা আঁতৰি পঢ়াৰ খৰচ কমে, সেয়ে বেছি স্থানীয় ছাত্ৰ-ছাত্ৰীয়ে আগবাঢ়ে। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-038",
     "q": {
-      "en": "Statement I: The river was polluted by industrial waste.\nStatement II: Fish in the river died.",
-      "as": "বিবৃতি I: The river was polluted by industrial waste.\nবিবৃতি II: Fish in the river died."
+      "en": "Statement I: Fish in the river died.\nStatement II: The river was polluted by industrial waste.",
+      "as": "বিবৃতি I: নদীৰ মাছ মৰিল।\nবিবৃতি II: উদ্যোগিক আৱৰ্জনাই নদী প্ৰদূষিত কৰিলে।"
     },
     "options": [
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Pollution kills fish, so the deaths are the effect.",
-      "as": "প্ৰদূষণে মাছ মাৰে, গতিকে মৃত্যু ফলাফল।"
+      "en": "The waste strips the water of oxygen, and that suffocation is what kills the fish. The second statement drives the first, so II is the cause and I the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "আৱৰ্জনাই পানীৰ পৰা অক্সিজেন আঁতৰায়, আৰু সেই উশাহ-বন্ধতাই মাছ মাৰে। দ্বিতীয় বিবৃতিখনে প্ৰথমখনক চলায়, সেয়ে II কাৰণ আৰু I ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-039",
     "q": {
       "en": "Statement I: The government announced a new pension scheme.\nStatement II: Elderly people felt more secure.",
-      "as": "বিবৃতি I: The government announced a new pension scheme.\nবিবৃতি II: Elderly people felt more secure."
+      "as": "বিবৃতি I: চৰকাৰে নতুন পেন্সন আঁচনি ঘোষণা কৰিলে।\nবিবৃতি II: বয়সীয়া মানুহে বেছি সুৰক্ষা অনুভৱ কৰিলে।"
     },
     "options": [
       {
@@ -1155,31 +1155,27 @@
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "A pension gives security, so II is the effect.",
-      "as": "পেঞ্চনে সুৰক্ষা দিয়ে, গতিকে II ফলাফল।"
+      "en": "A monthly pension removes the fear of old age poverty, so the sense of security follows the scheme. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "মাহিলী পেন্সনে বৃদ্ধ বয়সৰ দাৰিদ্ৰ্যৰ ভয় আঁতৰায়, সেয়ে আঁচনিৰ পিছত সুৰক্ষাৰ অনুভূতি আহে। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-040",
     "q": {
       "en": "Statement I: The government opened a new medical college.\nStatement II: More doctors became available in the region.",
-      "as": "বিবৃতি I: The government opened a new medical college.\nবিবৃতি II: More doctors became available in the region."
+      "as": "বিবৃতি I: চৰকাৰে নতুন মেডিকেল কলেজ খুলিলে।\nবিবৃতি II: অঞ্চলটোত বেছি চিকিৎসক উপলব্ধ হ'ল।"
     },
     "options": [
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
@@ -1191,25 +1187,25 @@
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 0,
+    "correct": 3,
     "explanation": {
-      "en": "A medical college produces more doctors, so II is the effect.",
-      "as": "চিকিৎসা মহাবিদ্যালয়ে বেছি ডাক্তৰ সৃষ্টি কৰে, গতিকে II ফলাফল।"
+      "en": "A medical college trains and keeps doctors in the area, so the supply of physicians rises. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "মেডিকেল কলেজে চিকিৎসক প্ৰশিক্ষণ দি অঞ্চলতে ৰাখে, সেয়ে চিকিৎসকৰ যোগান বাঢ়ে। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-041",
     "q": {
       "en": "Statement I: The city banned diesel vehicles in the centre.\nStatement II: Air quality in the centre improved.",
-      "as": "বিবৃতি I: The city banned diesel vehicles in the centre.\nবিবৃতি II: Air quality in the centre improved."
+      "as": "বিবৃতি I: চহৰে কেন্দ্ৰত ডিজেল বাহন নিষিদ্ধ কৰিলে।\nবিবৃতি II: কেন্দ্ৰত বায়ুৰ গুণমান উন্নত হ'ল।"
     },
     "options": [
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
@@ -1221,49 +1217,53 @@
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Fewer diesel vehicles reduce pollution, so II is the effect.",
-      "as": "কম ডিজেল বাহনে প্ৰদূষণ কমায়, গতিকে II ফলাফল।"
+      "en": "The ban takes the dirtiest engines off the central roads, so the measured air quality there improves. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "নিষেধাজ্ঞাই কেন্দ্ৰৰ পথৰ পৰা আটাইতকৈ প্ৰদূষক ইঞ্জিন আঁতৰায়, সেয়ে তাত জোখা বায়ুৰ গুণমান উন্নত হয়। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-042",
     "q": {
       "en": "Statement I: A new flyover was opened to traffic.\nStatement II: Congestion at the junction eased.",
-      "as": "বিবৃতি I: A new flyover was opened to traffic.\nবিবৃতি II: Congestion at the junction eased."
+      "as": "বিবৃতি I: নতুন উৰণসেতু যাতায়তৰ বাবে মুকলি হ'ল।\nবিবৃতি II: সংযোগস্থলত ভিৰ কমি গ'ল।"
     },
     "options": [
       {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
     "correct": 1,
     "explanation": {
-      "en": "A flyover diverts traffic, so the easing is the effect.",
-      "as": "উৰণসেতুৱে যান-বাহন ঘূৰায়, গতিকে হ্ৰাস ফলাফল।"
+      "en": "Cars that use the flyover no longer queue at the signal below, so the junction clears. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "উৰণসেতু ব্যৱহাৰ কৰা গাড়ীবোৰে তলৰ ছিগনেলত ৰ'ব নালাগে, সেয়ে সংযোগস্থল পৰিষ্কাৰ হয়। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-043",
     "q": {
       "en": "Statement I: The company gave a festival bonus.\nStatement II: Employees spent more on shopping.",
-      "as": "বিবৃতি I: The company gave a festival bonus.\nবিবৃতি II: Employees spent more on shopping."
+      "as": "বিবৃতি I: কোম্পানীয়ে উৎসৱৰ বোনাছ দিলে।\nবিবৃতি II: কৰ্মচাৰীয়ে কিনাকিনিত বেছি খৰচ কৰিলে।"
     },
     "options": [
       {
@@ -1285,24 +1285,20 @@
     ],
     "correct": 2,
     "explanation": {
-      "en": "Extra money raises spending, so II is the effect.",
-      "as": "অতিৰিক্ত ধনে খৰচ বঢ়ায়, গতিকে II ফলাফল।"
+      "en": "Extra money in hand during a festival season goes straight into purchases. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "উৎসৱৰ সময়ত অতিৰিক্ত ধন হাতত পৰিলে সেয়া পোনে পোনে কিনাকিনিত যায়। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-044",
     "q": {
-      "en": "Statement I: The state started a free ambulance service.\nStatement II: Fewer patients died on the way to hospital.",
-      "as": "বিবৃতি I: The state started a free ambulance service.\nবিবৃতি II: Fewer patients died on the way to hospital."
+      "en": "Statement I: Fewer patients died on the way to hospital.\nStatement II: The state started a free ambulance service.",
+      "as": "বিবৃতি I: চিকিৎসালয়লৈ যাওঁতে কম ৰোগীৰ মৃত্যু হ'ল।\nবিবৃতি II: ৰাজ্যই বিনামূলীয়া এম্বুলেন্স সেৱা আৰম্ভ কৰিলে।"
     },
     "options": [
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
         "en": "Statement I is the cause and II is its effect",
@@ -1311,54 +1307,62 @@
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 2,
+    "correct": 3,
     "explanation": {
-      "en": "Quick transport saves lives, so the fall in deaths is the effect.",
-      "as": "দ্ৰুত পৰিবহণে জীৱন ৰক্ষা কৰে, গতিকে মৃত্যু হ্ৰাস ফলাফল।"
+      "en": "A quick free ambulance shortens the time before treatment, and that delay was what killed patients. The second statement drives the first, so II is the cause and I the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "দ্ৰুত বিনামূলীয়া এম্বুলেন্সে চিকিৎসা আৰম্ভ হোৱাৰ সময় কমায়, আৰু সেই পলমেই ৰোগীৰ মৃত্যুৰ কাৰণ আছিল। দ্বিতীয় বিবৃতিখনে প্ৰথমখনক চলায়, সেয়ে II কাৰণ আৰু I ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-045",
     "q": {
-      "en": "Statement I: A big fire broke out in a market.\nStatement II: Shopkeepers suffered heavy losses.",
-      "as": "বিবৃতি I: A big fire broke out in a market.\nবিবৃতি II: Shopkeepers suffered heavy losses."
+      "en": "Statement I: A big fire broke out in a market.\nStatement II: The municipal water supply was cut for two days.",
+      "as": "বিবৃতি I: বজাৰত ডাঙৰ জুই লাগিল।\nবিবৃতি II: পৌৰ পানী যোগান দুদিন বন্ধ থাকিল।"
     },
     "options": [
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 1,
+    "correct": 0,
     "explanation": {
-      "en": "Fire destroys goods, so the losses are the effect.",
-      "as": "জুইয়ে সামগ্ৰী ধ্বংস কৰে, গতিকে লোকচান ফলাফল।"
+      "en": "A market fire and a water-supply shutdown are separate events with no causal link between them. Since neither brings about the other, both are independent causes. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বজাৰৰ জুই আৰু পানী যোগান বন্ধ দুটা সুকীয়া ঘটনা, ইহঁতৰ মাজত কাৰণ-সম্পৰ্ক নাই। এটাই আনটোৰ সৃষ্টি নকৰাৰ বাবে দুয়োটাই স্বাধীন কাৰণ। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-046",
     "q": {
-      "en": "Statement I: The government raised the import duty on electronics.\nStatement II: Prices of electronics went up.",
-      "as": "বিবৃতি I: The government raised the import duty on electronics.\nবিবৃতি II: Prices of electronics went up."
+      "en": "Statement I: Prices of electronics went up.\nStatement II: The government raised the import duty on electronics.",
+      "as": "বিবৃতি I: ইলেক্ট্ৰনিক্সৰ মূল্য বাঢ়িল।\nবিবৃতি II: চৰকাৰে ইলেক্ট্ৰনিক্সৰ আমদানি শুল্ক বঢ়ালে।"
     },
     "options": [
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
         "en": "Both statements are effects of a common cause",
@@ -1367,23 +1371,19 @@
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 0,
+    "correct": 1,
     "explanation": {
-      "en": "Higher duty raises prices, so II is the effect.",
-      "as": "বেছি কৰে দাম বঢ়ায়, গতিকে II ফলাফল।"
+      "en": "A duty is added to the landed cost, and that addition is what the buyer sees on the price tag. Here the order is reversed: Statement II is the cause and Statement I its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "শুল্ক আমদানি খৰচত যোগ হয়, আৰু সেই যোগেই গ্ৰাহকে মূল্যৰ টেগত দেখে। ইয়াত ক্ৰম ওলোটা: বিবৃতি II কাৰণ আৰু বিবৃতি I তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-047",
     "q": {
       "en": "Statement I: The school introduced smart classes.\nStatement II: Students understood lessons better.",
-      "as": "বিবৃতি I: The school introduced smart classes.\nবিবৃতি II: Students understood lessons better."
+      "as": "বিবৃতি I: বিদ্যালয়ত স্মাৰ্ট ক্লাছ আৰম্ভ হ'ল।\nবিবৃতি II: ছাত্ৰ-ছাত্ৰীয়ে পাঠ ভালদৰে বুজি পালে।"
     },
     "options": [
       {
@@ -1395,57 +1395,31 @@
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       }
     ],
-    "correct": 3,
+    "correct": 2,
     "explanation": {
-      "en": "Visual teaching improves understanding, so II is the effect.",
-      "as": "দৃশ্যমান শিক্ষণে বুজা বঢ়ায়, গতিকে II ফলাফল।"
+      "en": "Pictures and animations make abstract ideas concrete, so comprehension improves. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "ছবি আৰু এনিমেশনে বিমূৰ্ত ধাৰণা মূৰ্ত কৰে, সেয়ে বুজাপোৰা উন্নত হয়। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-048",
     "q": {
       "en": "Statement I: The municipality started a cleanliness drive.\nStatement II: The spread of disease slowed down.",
-      "as": "বিবৃতি I: The municipality started a cleanliness drive.\nবিবৃতি II: The spread of disease slowed down."
+      "as": "বিবৃতি I: পৌৰপালিকাই পৰিষ্কাৰ অভিযান আৰম্ভ কৰিলে।\nবিবৃতি II: ৰোগ বিয়পা লেহেমীয়া হ'ল।"
     },
     "options": [
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "Cleanliness reduces disease, so the slowdown is the effect.",
-      "as": "পৰিষ্কাৰতাই ৰোগ কমায়, গতিকে হ্ৰাস ফলাফল।"
-    }
-  },
-  {
-    "id": "cause-effect-049",
-    "q": {
-      "en": "Statement I: The bank launched a mobile app.\nStatement II: Customers stopped visiting branches often.",
-      "as": "বিবৃতি I: The bank launched a mobile app.\nবিবৃতি II: Customers stopped visiting branches often."
-    },
-    "options": [
+      },
       {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
@@ -1453,40 +1427,6 @@
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      }
-    ],
-    "correct": 2,
-    "explanation": {
-      "en": "An app lets people bank from home, so fewer visits is the effect.",
-      "as": "এপে ঘৰৰ পৰাই বেংকিং কৰায়, গতিকে কম ভ্ৰমণ ফলাফল।"
-    }
-  },
-  {
-    "id": "cause-effect-050",
-    "q": {
-      "en": "Statement I: The government started a mid-day meal scheme.\nStatement II: School attendance in villages improved.",
-      "as": "বিবৃতি I: The government started a mid-day meal scheme.\nবিবৃতি II: School attendance in villages improved."
-    },
-    "options": [
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      },
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
       },
       {
         "en": "Statement I is the cause and II is its effect",
@@ -1495,21 +1435,17 @@
     ],
     "correct": 3,
     "explanation": {
-      "en": "Free meals attract children to school, so II is the effect.",
-      "as": "বিনামূলীয়া আহাৰে শিশুক স্কুললৈ আনে, গতিকে II ফলাফল।"
+      "en": "The drive removed the garbage that bred flies and mosquitoes, so the diseases they carried spread more slowly. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "অভিযানে মাখি-মহ সৃষ্টি কৰা আৱৰ্জনা আঁতৰাইছিল, সেয়ে সিহঁতে কঢ়িওৱা ৰোগ লেহেমীয়া হৈ বিয়পে। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
-    "id": "cause-effect-051",
+    "id": "cause-effect-049",
     "q": {
-      "en": "Statement I: The city widened a busy road.\nStatement II: Traffic jams on that road reduced.",
-      "as": "বিবৃতি I: The city widened a busy road.\nবিবৃতি II: Traffic jams on that road reduced."
+      "en": "Statement I: The bank launched a mobile app.\nStatement II: Customers stopped visiting branches often.",
+      "as": "বিবৃতি I: বেংকে মোবাইল এপ আৰম্ভ কৰিলে।\nবিবৃতি II: গ্ৰাহকে শাখালৈ সঘনাই যোৱা বন্ধ কৰিলে।"
     },
     "options": [
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
@@ -1517,6 +1453,40 @@
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      }
+    ],
+    "correct": 0,
+    "explanation": {
+      "en": "Most routine work can be done on the phone, so the trip to the branch becomes unnecessary. Statement I is therefore the cause and Statement II its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "সাধাৰণ কামবোৰ ফোনতে কৰিব পৰা যায়, সেয়ে শাখালৈ যোৱাৰ প্ৰয়োজন নোহোৱা হয়। সেয়ে বিবৃতি I কাৰণ আৰু বিবৃতি II তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
+    }
+  },
+  {
+    "id": "cause-effect-050",
+    "q": {
+      "en": "Statement I: The government started a mid-day meal scheme.\nStatement II: School attendance in villages improved.",
+      "as": "বিবৃতি I: চৰকাৰে মধ্যাহ্ন ভোজন আঁচনি আৰম্ভ কৰিলে।\nবিবৃতি II: গাঁৱৰ বিদ্যালয়ত উপস্থিতি বাঢ়িল।"
+    },
+    "options": [
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
       },
       {
         "en": "Both statements are effects of a common cause",
@@ -1525,17 +1495,51 @@
     ],
     "correct": 1,
     "explanation": {
-      "en": "A wider road carries more vehicles, so jams reduce; II is the effect.",
-      "as": "প্ৰশস্ত পথে বেছি বাহন ধৰে, গতিকে জ্যাম কমে; II ফলাফল।"
+      "en": "A cooked meal at school offsets the wage a child would earn, so parents send them regularly. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বিদ্যালয়ত ৰন্ধা আহাৰে ল'ৰা-ছোৱালীয়ে উপাৰ্জন কৰিব পৰা মজুৰিৰ ক্ষতি পূৰাই দিয়ে, সেয়ে অভিভাৱকে নিয়মীয়াকৈ পঠিয়ায়। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
+    }
+  },
+  {
+    "id": "cause-effect-051",
+    "q": {
+      "en": "Statement I: The city widened a busy road.\nStatement II: Traffic jams on that road reduced.",
+      "as": "বিবৃতি I: চহৰে ব্যস্ত পথ এখন বহল কৰিলে।\nবিবৃতি II: সেই পথত যানজঁট কমি গ'ল।"
+    },
+    "options": [
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      }
+    ],
+    "correct": 2,
+    "explanation": {
+      "en": "More lanes carry more vehicles in the same minute, so the queue at the bottleneck shortens. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "বেছি লেনে একেই মিনিটত বেছি বাহন কঢ়িয়ায়, সেয়ে সংকীৰ্ণ স্থানৰ শাৰী চুটি হয়। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-052",
     "q": {
-      "en": "Statement I: The state gave a subsidy on solar panels.\nStatement II: More homes installed solar panels.",
-      "as": "বিবৃতি I: The state gave a subsidy on solar panels.\nবিবৃতি II: More homes installed solar panels."
+      "en": "Statement I: More homes installed solar panels.\nStatement II: The state gave a subsidy on solar panels.",
+      "as": "বিবৃতি I: বেছি ঘৰে সৌৰ পেনেল লগালে।\nবিবৃতি II: ৰাজ্যই সৌৰ পেনেলৰ ওপৰত ৰাজসাহায্য দিলে।"
     },
     "options": [
+      {
+        "en": "Both statements are independent causes",
+        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
       {
         "en": "Statement I is the cause and II is its effect",
         "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
@@ -1545,8 +1549,34 @@
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
+        "en": "Statement II is the cause and I is its effect",
+        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
+      }
+    ],
+    "correct": 3,
+    "explanation": {
+      "en": "The subsidy pays a large part of the cost, and that saving is what persuades a household to install. Here the order is reversed: Statement II is the cause and Statement I its effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "ৰাজসাহায্যই খৰচৰ ডাঙৰ অংশ বহন কৰে, আৰু সেই সাঁচতেই পৰিয়াল সঁজুলি লগাবলৈ ৰাজী হয়। ইয়াত ক্ৰম ওলোটা: বিবৃতি II কাৰণ আৰু বিবৃতি I তাৰ ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
+    }
+  },
+  {
+    "id": "cause-effect-053",
+    "q": {
+      "en": "Statement I: A new hospital opened in the district.\nStatement II: Pressure on the old hospital reduced.",
+      "as": "বিবৃতি I: জিলাখনত নতুন চিকিৎসালয় খোল খালে।\nবিবৃতি II: পুৰণি চিকিৎসালয়ৰ চাপ কমি গ'ল।"
+    },
+    "options": [
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
+      },
+      {
         "en": "Both statements are independent causes",
         "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
+      },
+      {
+        "en": "Both statements are effects of a common cause",
+        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
       },
       {
         "en": "Statement II is the cause and I is its effect",
@@ -1555,50 +1585,24 @@
     ],
     "correct": 0,
     "explanation": {
-      "en": "A subsidy lowers cost, so installations rise; II is the effect.",
-      "as": "ভৰ্তুকিয়ে খৰচ কমায়, গতিকে স্থাপন বাঢ়ে; II ফলাফল।"
-    }
-  },
-  {
-    "id": "cause-effect-053",
-    "q": {
-      "en": "Statement I: A new hospital opened in the district.\nStatement II: Pressure on the old hospital reduced.",
-      "as": "বিবৃতি I: A new hospital opened in the district.\nবিবৃতি II: Pressure on the old hospital reduced."
-    },
-    "options": [
-      {
-        "en": "Statement II is the cause and I is its effect",
-        "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Both statements are independent causes",
-        "as": "দুয়োটা বিবৃতিয়েই স্বাধীন কাৰণ"
-      },
-      {
-        "en": "Both statements are effects of a common cause",
-        "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
-      }
-    ],
-    "correct": 1,
-    "explanation": {
-      "en": "A new hospital shares the load, so II is the effect.",
-      "as": "নতুন চিকিৎসালয়ে ভাৰ ভাগে, গতিকে II ফলাফল।"
+      "en": "Patients spread over two hospitals instead of one, so the load on the older building falls. The order runs from the first statement to the second, so I is the cause and II the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "ৰোগী এটাৰ সলনি দুটা চিকিৎসালয়ত ভাগ হয়, সেয়ে পুৰণি ভৱনৰ চাপ কমে। ক্ৰমটো প্ৰথমৰ পৰা দ্বিতীয়লৈ যায়, সেয়ে I কাৰণ আৰু II ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   },
   {
     "id": "cause-effect-054",
     "q": {
       "en": "Statement I: The government banned fishing in the breeding season.\nStatement II: Fish numbers increased next year.",
-      "as": "বিবৃতি I: The government banned fishing in the breeding season.\nবিবৃতি II: Fish numbers increased next year."
+      "as": "বিবৃতি I: চৰকাৰে প্ৰজননৰ সময়ত মাছ ধৰা নিষিদ্ধ কৰিলে।\nবিবৃতি II: পৰৱৰ্তী বছৰত মাছৰ সংখ্যা বাঢ়িল।"
     },
     "options": [
       {
         "en": "Both statements are effects of a common cause",
         "as": "দুয়োটা বিবৃতিয়েই এটা সাধাৰণ কাৰণৰ ফলাফল"
+      },
+      {
+        "en": "Statement I is the cause and II is its effect",
+        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       },
       {
         "en": "Both statements are independent causes",
@@ -1607,16 +1611,12 @@
       {
         "en": "Statement II is the cause and I is its effect",
         "as": "II কাৰণ আৰু I ইয়াৰ ফলাফল"
-      },
-      {
-        "en": "Statement I is the cause and II is its effect",
-        "as": "I কাৰণ আৰু II ইয়াৰ ফলাফল"
       }
     ],
-    "correct": 3,
+    "correct": 1,
     "explanation": {
-      "en": "Protecting breeding raises fish numbers, so II is the effect.",
-      "as": "প্ৰজনন ৰক্ষাই মাছ বঢ়ায়, গতিকে II ফলাফল।"
+      "en": "Leaving the fish undisturbed while they breed lets the eggs hatch, so the stock recovers. That makes the first statement the cause and the second the effect. The other options claim the opposite order, independence, or a shared cause, which the facts do not support.",
+      "as": "প্ৰজননৰ সময়ত মাছক হেঙাৰ নিদিলে কণী ফুটি পোৱালি হয়, সেয়ে মাছৰ ভঁৰাল পুনৰ গঢ় লয়। এই অৰ্থত প্ৰথম বিবৃতিখন কাৰণ আৰু দ্বিতীয়খন ফলাফল। বাকী বিকল্পই ওলোটা ক্ৰম, স্বাধীনতা বা সাধাৰণ কাৰণ দাবী কৰে, যি তথ্যৰ সৈতে নিমিলে।"
     }
   }
 ]
